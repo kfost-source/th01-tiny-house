@@ -72,3 +72,10 @@ Crop optimizer, daylight study and roof plan together, see `reports/gate-1-plan.
 - **Unproven:** 7 of 27 rows in `requirements/compliance-matrix.csv` are UNREAD, NFPA 1192 among them. The rest were read as summaries, not word for word. No authority has been asked.
 - **Foam walls:** the design basis appears to need no gypsum board, only a tested inside surface. That is not a safety finding: a fire engineer must judge the wall.
 - **Next:** read NFPA 1192 (2015 and 2026), then pick an inspector and a first place to park.
+## Gate 1, job 5: tongue load and sway (2026-12-24)
+
+- **Result:** the baseline layout fails the sway test at 105 km/h and passes at 88 km/h. A tongue 0.3 m longer passes at 105 for the planned load with little margin, and comfortably at 88. Design towing speed is 88 km/h for now. All cargo at the rear wall makes the swing grow at 105.
+- **Files:** `reports/gate-1/tongue-load-and-sway.md`, `sim/towing/`, `decisions/DEC-012.md`, `tests/test_towing.py`.
+- **Full-size dosing machine (owner's choice):** place it over the axles. At 2,420 mm body width with the 956 kg shell the mass margin is 8.5%, under the 10% rule.
+- **Unproven:** every place, tyre and truck value is assumed. With them varied, 105 km/h does not hold reliably.
+- **Next:** the owner accepted 8.6 m overall length, and `overall_length` and `body_front_x` are set; choose a coupler and lights that fit in the 100 mm left; tyre data; repeat with the real layout.

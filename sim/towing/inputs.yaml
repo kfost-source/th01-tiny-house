@@ -1,0 +1,80 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inputs of the towing study only. Masses, sizes and limits come from params/th01.yaml and are not repeated here.
+# x = metres behind the hitch ball, z = metres above the road, len = length the mass is spread over, or box for the shell panels.
+# Everything is ASSUMED unless a line says otherwise. No layout exists yet: x and z are a first proposal.
+
+pass_limits:                    # written before the first run
+  tongue_loaded: [0.11, 0.12]   # brief, VT-01, as loaded
+  tongue_upset: [0.10, 0.15]    # brief, VT-01, upset
+  cycles_to_die_out: 3          # brief, VT-05
+  left_after_cycles: 0.05       # our reading of "dies out": 5% of the first swing, so damping ratio >= 0.157
+  speed: 29.17                  # m/s, 105 km/h
+
+# key: [[share of the budget line, x, z, len], ...]   "axle" follows the axle position
+layout:
+  chassis:       [[0.60, 4.40, 0.55, 7.5], [0.40, axle, 0.40, 0.9]]
+  shell:         [[1.0, 4.85, 2.05, box]]
+  windows_doors: [[1.0, 4.85, 2.20, box]]
+  battery:       [[1.0, 4.60, 0.85, 1.2]]
+  solar:         [[1.0, 4.85, 2.80, 6.0]]
+  power_wiring:  [[1.0, 4.00, 1.10, 1.5]]
+  climate:       [[1.0, 2.40, 1.50, 1.2]]
+  water_system:  [[1.0, 4.60, 1.00, 2.5]]
+  bathroom:      [[1.0, 2.60, 1.40, 1.5]]
+  garden_doser:  [[1.0, 5.60, 1.70, 3.0]]
+  interior:      [[1.0, 5.20, 1.50, 6.0]]
+  automation:    [[1.0, 4.00, 1.60, 3.0]]
+  safety:        [[1.0, 4.85, 1.60, 6.0]]
+water:                          # full masses add up to water.parked_total (510 kg)
+  fresh:  {full: 200, x: 4.80, z: 0.80, len: 1.2}
+  grey:   {full: 120, x: 5.60, z: 0.80, len: 0.8}
+  garden: {full: 130, x: 5.60, z: 1.40, len: 3.0}
+  waste:  {full: 60,  x: 6.00, z: 0.75, len: 0.6}
+cargo: {x: 4.80, z: 1.30, len: 5.0}
+longer_tongue: 0.30             # m. Now chosen: shell.body_front_x is 1800. The places above still describe the old 1500 baseline
+longer_tongue_steel: 10         # kg
+cargo_rear_x: 7.80
+cargo_front_x: 1.90
+design_tongue: 0.118           # chosen from the axle options, see the report
+
+trailer:
+  axle_spacing: 0.90
+  track: 2.15
+  tyre_per_load: 5.7            # cornering stiffness / vertical load, 1/rad (0.10 per degree). The published case uses 5.0
+  relaxation: 0.6               # m
+  ride_hz: 2.0
+  ride_damping: 0.25
+  friction: 0.8
+  aero_area: 18.1               # m2, body_length x wall_height
+  aero_slope: 2.0               # side-force coefficient per radian
+  aero_x: 4.18                  # 40% of the body length behind its nose
+hitch_z: 0.50
+truck:                          # light electric pickup with two people, the hard case
+  mass: 3250                    # near a dual-motor Rivian R1T (2,990 to 3,135 kg empty, press) plus two people
+  iz: 9500
+  wheelbase: 3.45               # Rivian R1T, press figure
+  front_share: 0.50
+  overhang: 1.30                # rear axle to ball
+  z: 0.75
+  track: 1.70
+  tyre_front: 7.5
+  tyre_rear: 9.5
+  relaxation: 0.5
+  ride_hz: 1.5
+  ride_damping: 0.30
+  friction: 0.9
+  aero_area: 8.0
+  aero_slope: 1.5
+
+slosh: {width: 0.6, depth: 0.25, damping: 0.02}   # free surface across the house; the moving share comes from the tank formula
+
+disturbances:
+  steer: {amp: 0.020, hz: 0.4}               # one full sine at the road wheels: an evasive lane change
+  gust:  {wind: 12.0, time: 2.0}             # m/s side wind, one minus cosine
+  pass:  {force: 2000, hz: 0.7}              # N, push then pull from a passing truck
+
+# Published case used to check both models. SOURCED: Vizi et al., "Controlling the nonlinear dynamics of
+# trailer sway", IEEE IV 2026, doi 10.1109/IV66570.2026.11623936, table I, and critical speed on page 4.
+published:
+  {m1: 2400, J1: 7647, d: 3.25, m2: 985, J2: 1416, h: 2.9, f: 5.15, c: 1.35, l: 2.8,
+   CF: 137000, CR: 256000, CT: 50000, critical_speed: 34.1}

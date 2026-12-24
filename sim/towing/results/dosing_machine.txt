@@ -1,0 +1,36 @@
+body 2.55 m, tongue +0 m, machine at front planned           axle 5.19 m  4170 kg margin 8.1%  tongue 1085 lb 11.8%  left 20.6% 3.9%  lowest wheel 0.32
+body 2.55 m, tongue +0 m, machine at front U1                axle 5.19 m  4170 kg margin 8.1%  tongue 1050 lb 11.4%  left 31.5% 5.4%  lowest wheel 0.31
+body 2.55 m, tongue +0 m, machine at front machine left full axle 5.19 m  4229 kg margin 6.8%  tongue 1155 lb 12.4%  left 14.6% 3.0%  lowest wheel 0.34
+body 2.55 m, tongue +0 m, machine at axles planned           axle 5.32 m  4170 kg margin 8.1%  tongue 1085 lb 11.8%  left 9.2% 1.9%  lowest wheel 0.36
+body 2.55 m, tongue +0 m, machine at axles U1                axle 5.32 m  4170 kg margin 8.1%  tongue 1051 lb 11.4%  left 13.4% 2.6%  lowest wheel 0.34
+body 2.55 m, tongue +0 m, machine at axles machine left full axle 5.32 m  4229 kg margin 6.8%  tongue 1085 lb 11.6%  left 9.3% 1.9%  lowest wheel 0.36
+body 2.55 m, tongue +0 m, machine at rear  planned           axle 5.42 m  4170 kg margin 8.1%  tongue 1085 lb 11.8%  left 13.9% 2.5%  lowest wheel 0.35
+body 2.55 m, tongue +0 m, machine at rear  U1                axle 5.42 m  4170 kg margin 8.1%  tongue 1052 lb 11.4%  left 20.2% 3.3%  lowest wheel 0.33
+body 2.55 m, tongue +0 m, machine at rear  machine left full axle 5.42 m  4229 kg margin 6.8%  tongue 1037 lb 11.1%  left 26.3% 4.1%  lowest wheel 0.32
+body 2.55 m, tongue +0.3 m, machine at front planned           axle 5.51 m  4180 kg margin 7.9%  tongue 1087 lb 11.8%  left 6.3% 1.4%  lowest wheel 0.38
+body 2.55 m, tongue +0.3 m, machine at front U1                axle 5.51 m  4180 kg margin 7.9%  tongue 1055 lb 11.4%  left 9.1% 1.9%  lowest wheel 0.36
+body 2.55 m, tongue +0.3 m, machine at front machine left full axle 5.51 m  4239 kg margin 6.5%  tongue 1154 lb 12.3%  left 4.6% 1.0%  lowest wheel 0.39
+body 2.55 m, tongue +0.3 m, machine at axles planned           axle 5.65 m  4180 kg margin 7.9%  tongue 1087 lb 11.8%  left 3.0% 0.6%  lowest wheel 0.41
+body 2.55 m, tongue +0.3 m, machine at axles U1                axle 5.65 m  4180 kg margin 7.9%  tongue 1056 lb 11.5%  left 4.3% 0.9%  lowest wheel 0.39
+body 2.55 m, tongue +0.3 m, machine at axles machine left full axle 5.65 m  4239 kg margin 6.5%  tongue 1088 lb 11.6%  left 3.0% 0.6%  lowest wheel 0.41
+body 2.55 m, tongue +0.3 m, machine at rear  planned           axle 5.75 m  4180 kg margin 7.9%  tongue 1087 lb 11.8%  left 4.5% 0.9%  lowest wheel 0.39
+body 2.55 m, tongue +0.3 m, machine at rear  U1                axle 5.75 m  4180 kg margin 7.9%  tongue 1056 lb 11.5%  left 6.3% 1.2%  lowest wheel 0.38
+body 2.55 m, tongue +0.3 m, machine at rear  machine left full axle 5.75 m  4239 kg margin 6.5%  tongue 1043 lb 11.2%  left 7.9% 1.5%  lowest wheel 0.37
+body 2.42 m, tongue +0 m, machine at front planned           axle 5.18 m  4140 kg margin 8.7%  tongue 1077 lb 11.8%  left 16.9% 3.4%  lowest wheel 0.29
+body 2.42 m, tongue +0 m, machine at front U1                axle 5.18 m  4140 kg margin 8.7%  tongue 1042 lb 11.4%  left 25.8% 4.6%  lowest wheel 0.28
+body 2.42 m, tongue +0 m, machine at front machine left full axle 5.18 m  4199 kg margin 7.4%  tongue 1147 lb 12.4%  left 11.9% 2.5%  lowest wheel 0.31
+body 2.42 m, tongue +0 m, machine at axles planned           axle 5.32 m  4140 kg margin 8.7%  tongue 1077 lb 11.8%  left 7.5% 1.6%  lowest wheel 0.33
+body 2.42 m, tongue +0 m, machine at axles U1                axle 5.32 m  4140 kg margin 8.7%  tongue 1043 lb 11.4%  left 11.0% 2.2%  lowest wheel 0.31
+body 2.42 m, tongue +0 m, machine at axles machine left full axle 5.32 m  4199 kg margin 7.4%  tongue 1077 lb 11.6%  left 7.6% 1.6%  lowest wheel 0.33
+body 2.42 m, tongue +0 m, machine at rear  planned           axle 5.42 m  4140 kg margin 8.7%  tongue 1077 lb 11.8%  left 11.5% 2.1%  lowest wheel 0.31
+body 2.42 m, tongue +0 m, machine at rear  U1                axle 5.42 m  4140 kg margin 8.7%  tongue 1044 lb 11.4%  left 16.8% 2.9%  lowest wheel 0.30
+body 2.42 m, tongue +0 m, machine at rear  machine left full axle 5.42 m  4199 kg margin 7.4%  tongue 1029 lb 11.1%  left 21.9% 3.5%  lowest wheel 0.29
+body 2.42 m, tongue +0.3 m, machine at front planned           axle 5.51 m  4150 kg margin 8.5%  tongue 1079 lb 11.8%  left 5.2% 1.2%  lowest wheel 0.35
+body 2.42 m, tongue +0.3 m, machine at front U1                axle 5.51 m  4150 kg margin 8.5%  tongue 1047 lb 11.4%  left 7.6% 1.6%  lowest wheel 0.33
+body 2.42 m, tongue +0.3 m, machine at front machine left full axle 5.51 m  4209 kg margin 7.2%  tongue 1146 lb 12.4%  left 3.7% 0.9%  lowest wheel 0.36
+body 2.42 m, tongue +0.3 m, machine at axles planned           axle 5.65 m  4150 kg margin 8.5%  tongue 1079 lb 11.8%  left 2.5% 0.5%  lowest wheel 0.38
+body 2.42 m, tongue +0.3 m, machine at axles U1                axle 5.65 m  4150 kg margin 8.5%  tongue 1048 lb 11.5%  left 3.6% 0.8%  lowest wheel 0.36
+body 2.42 m, tongue +0.3 m, machine at axles machine left full axle 5.65 m  4209 kg margin 7.2%  tongue 1081 lb 11.6%  left 2.5% 0.5%  lowest wheel 0.38
+body 2.42 m, tongue +0.3 m, machine at rear  planned           axle 5.75 m  4150 kg margin 8.5%  tongue 1079 lb 11.8%  left 3.8% 0.8%  lowest wheel 0.37
+body 2.42 m, tongue +0.3 m, machine at rear  U1                axle 5.75 m  4150 kg margin 8.5%  tongue 1048 lb 11.5%  left 5.3% 1.0%  lowest wheel 0.35
+body 2.42 m, tongue +0.3 m, machine at rear  machine left full axle 5.75 m  4209 kg margin 7.2%  tongue 1035 lb 11.2%  left 6.6% 1.3%  lowest wheel 0.34
