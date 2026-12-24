@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]; sys.path[:0] = [str(ROOT / "sim/cont
 import house as H, run_all as R  # noqa: E402
 L = H.L
 def pwr(**k):
-    d = {**dict(soc_bms=.9, soc_shunt=.9, frost_amps=0, cap_kwh=15, load_w=150, charge_w=0, volts=53.0), **k}; return {"batt_t_own": 10, "batt_t_ours": 10, "btn_strict": False, "shore_ok": False, "heater_full": True, **{f"{n}_{h}": v for n, v in d.items() for h in "ab"}}
+    d = {**dict(soc_bms=.9, soc_shunt=.9, frost_amps=0, cap_kwh=15, load_w=150, charge_w=0, volts=53.0), **k}; return {"batt_t_own": 10, "batt_t_ours": 10, "btn_strict": False, "shore_ok": False, "heater_full": True, "hot_tank_t": 61.0, **{f"{n}_{h}": v for n, v in d.items() for h in "ab"}}
 
 
 def test_leak_with_the_server_off():
@@ -246,6 +246,20 @@ def test_outside_screens_go_down_before_the_heat_and_come_in_for_wind_and_the_ro
     h = H.House(t_out=26, t_room=22).run(5); assert h.screens; h.wind = 15; h.run(5); assert not h.screens; h.wind = 2; h.run(5); h.knob = "TRAVEL"; h.run(5); assert not h.screens
     h = H.House(t_out=5).run(5); assert not h.screens
     h = H.House(t_out=26); h.faults = {"screens": "dead"}; h.run(200); assert any("lower the outside screens" in a for a in h.bus.d["clm_alarm"][0])
+
+
+def test_false_smoke_alarm_does_not_cook_or_freeze_the_house():
+    h = H.House(t_out=44, t_room=25, knob="AWAY", people=0, soc=1.0, sun_w=lambda now: 2500.).run(60); h.smoke = True; h.run(30); assert h.act["hp"] == "off" and not h.act["fan"] and h.act["text"]
+    h.run(4 * 3600, 10); assert h.hp_s > 0 and h.t_room < 28 and h.act["fan"], h.t_room
+    h = H.House(t_out=-22, t_room=18, knob="AWAY", people=0); h.smoke = True; h.run(12 * 3600, 20); assert h.t_room > 12 and not h.burner
+    for k in ("smoke", "co", "gas"):
+        h = H.House(t_out=40, t_room=26, soc=1.0); h.faults = {k: None}; h.run(60); assert h.bus.d["mode"][0] == "HOME" and h.act["buzzer"] and h.act["text"], k
+
+
+def test_pump_never_runs_dry_and_the_shower_lamp_wants_a_hot_tank():
+    h = H.House().run(30); assert h.out["WTR"]["pump"]; h.level["fresh"] = .02; h.run(2); assert not h.out["WTR"]["pump"]
+    h = H.House(sun_w=lambda now: 2000.).run(2400, 10); assert h.out["PWR"]["hot_clean"]
+    h.strict = True; h.run(40 * 3600, 60); assert not h.out["PWR"]["hot_clean"] and h.t_hot < 45; h.strict = False; h.run(1800, 10); assert not h.out["PWR"]["hot_clean"]; h.run(7200, 10); assert h.out["PWR"]["hot_clean"]
 
 
 def test_carbon_dioxide_alarm_needs_no_controller():

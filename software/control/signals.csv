@@ -59,9 +59,9 @@ km_h,sensor,wheel speed,TRV PNL,km/h,0..130,1,no warning on the move: walk round
 knob,button,mode knob,PNL and a road contact,position,,1,last mode stays
 road_contact,button,a second contact of the knob at Travel,CLM PNL,yes/no,,1,the house does not shut down for the road
 btn_help,button,emergency button,PNL,pressed,,1,none
-smoke,copy,alarm relay,PNL relay,yes/no,,1,counts as an alarm; the siren never needs it
-co,copy,alarm relay,PNL relay,yes/no,,1,counts as an alarm; the burner stop never needs it
-gas,copy,battery bay detector,PNL,yes/no,,1,counts as an alarm; the bay fan never needs it
+smoke,copy,alarm relay,PNL relay,yes/no,,1,alarm and message that the wire is broken; the siren and the stop relays never need it
+co,copy,alarm relay,PNL relay,yes/no,,1,alarm that the wire is broken and burner off; the burner stop never needs it
+gas,copy,battery bay detector,PNL,yes/no,,1,alarm that the wire is broken and bay fan on; the bay fan never needs it
 mode,bus,PNL,all,word,,1,last mode stays
 shed_a,bus,PWR,CLM GDN,stage,0..4,1,counts as stage 1: that lamp bank half
 shed_b,bus,PWR,CLM GDN,stage,0..4,1,counts as stage 1: that lamp bank half
@@ -130,3 +130,5 @@ wind,sensor,wind on the roof,CLM,m/s,0..60,1,counts as strong: screens come in
 screens_in_yes,sensor,first contact: outside screens in and locked,TRV PNL loop,yes/no,,1,READY stays dark
 screens_in_no,sensor,second contact: outside screens in and locked,TRV PNL,yes/no,,1,READY stays dark
 tell_out,contact,CLM and PNL one each,separate heat alarm,open/closed,,,open: people who are out get a message
+hot_tank_t,sensor,thermometer in the water heater (sensor and heater belong to the electrical design),PWR,degC,0..90,60,counts as not clean
+hot_clean,actuator,PWR,green lamp at the shower,on/off,,,dark: do not shower until the tank has been heated through

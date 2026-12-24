@@ -48,7 +48,7 @@ class House:
         self.level = {"fresh": .8, "grey": .3, "waste": .3, "garden": .8}
         self.tap = {z: False for z in L.ZONES}; self.leak = {}; self.spill = self.lost = 0.0; self.leak_t0 = None; self.drained = set()
         self.smoke = self.co = self.gas = False; self.knob = knob; self.btn = {}; self.km_h = 0.0; self.confirm = (); self.jam = set()
-        self.is_so = {k: True for k in (*L.LATCHES, *L.STATES) if k not in ("heater_cold", "water_shut")}; self.screens = False; self.wind = 2.0; self.bed = 800.0
+        self.is_so = {k: True for k in (*L.LATCHES, *L.STATES) if k not in ("heater_cold", "water_shut")}; self.screens = False; self.wind = 2.0; self.t_hot = 62.0; self.bed = 800.0
         self.win = {"desk": False, "lounge": False, "rear": False}; self.pin_share = .19; self.cargo = 0.0; self.ticket = EMPTY_KG; self.payload = 1700.0
         self.faults = dict(faults); self.nvm = {n: {} for n in L.CONTROLLERS}; self.ctl = {n: k(self.nvm[n]) for n, k in L.CONTROLLERS.items()}
         self.bus = L.Bus(); self.out = {n: {} for n in L.CONTROLLERS}; self.kick = dict.fromkeys(L.CONTROLLERS, self.now); self.trips = {n: [] for n in L.CONTROLLERS}; self.off = set(); self.was = dict.fromkeys(L.CONTROLLERS, True)
@@ -70,7 +70,7 @@ class House:
         w = self.spill > .2; where = {"tank": "tanks"}.get(next(iter(self.leak), None), next(iter(self.leak), None)); total = self.mass(); cell = (total * (1 - self.pin_share) - C["travel"]["unsprung_kg"]) / 4
         s = {**{f"{k}_{x}": v for x in "ab" for k, v in (("soc_bms", self.charge_of[x]), ("soc_shunt", self.charge_of[x]), ("cap_kwh", E_KWH * self.health / 2), ("load_w", self.load[x]), ("charge_w", self.charge[x]), ("frost_amps", self.frost_w / 96))},
              "batt_t_own": self.t_batt, "batt_t_ours": self.t_batt, "btn_strict": self.strict,
-             "flow_main": main, "flow_fill": self.fill, "wind": self.wind, "screens_down": self.screens, "ac_ok": self.ac_ok, "ac_on": self.hp != "off", "pipe_t": self.t_room - 4, "heater_full": True, "btn_long": self.btn.get("long", False), "garden_flow": self.act.get("flood", False), "volts_a": volts(self.charge_of["a"]), "volts_b": volts(self.charge_of["b"]), "shore_ok": self.shore, "uv_ok": True, "salt_us_cm": 400.0, "tank_t": self.t_tank, "t_room1": self.t_room, "t_room2": self.t_room + .2, "t_room3": self.t_room - .2, "rh_room": self.rh, "rh_garden": .72, "t_garden": self.t_room + 1, "co2_a": self.co2, "co2_b": self.co2 + 20,
+             "flow_main": main, "flow_fill": self.fill, "wind": self.wind, "screens_down": self.screens, "ac_ok": self.ac_ok, "ac_on": self.hp != "off", "pipe_t": self.t_room - 4, "heater_full": True, "hot_tank_t": self.t_hot, "btn_long": self.btn.get("long", False), "garden_flow": self.act.get("flood", False), "volts_a": volts(self.charge_of["a"]), "volts_b": volts(self.charge_of["b"]), "shore_ok": self.shore, "uv_ok": True, "salt_us_cm": 400.0, "tank_t": self.t_tank, "t_room1": self.t_room, "t_room2": self.t_room + .2, "t_room3": self.t_room - .2, "rh_room": self.rh, "rh_garden": .72, "t_garden": self.t_room + 1, "co2_a": self.co2, "co2_b": self.co2 + 20,
              "airflow1": self.air1, "airflow2": self.air2, "t_out": self.t_out(self.now), "lvl_fuel": self.fuel, "burner_on": self.burner, "bay_shut": True, "knob": self.knob, "road_contact": self.knob == "TRAVEL", "km_h": self.km_h,
              "ticket_kg": self.ticket, "ticket_age_days": 20, "truck_payload_kg": self.payload, "truck_people_kg": 300, "smoke": self.smoke, "co": self.co, "gas": self.gas, "load_pin": total * self.pin_share, **{k: cell for k in L.CELLS},
              "btn_water": self.btn.get("water", False), "btn_alarm": self.btn.get("alarm", False), "btn_help": self.btn.get("help", False), "btn_confirm": self.confirm}
@@ -133,7 +133,7 @@ class House:
             self.lv_open[x] = self.lv_held[x](now, u < C["power"]["relay_opens_v"], C["power"]["relay_opens_s"]) or (self.lv_open[x] and u < C["power"]["relay_closes_v"])
         inv = {x: half[x] and not self.lv_open[x] and not dead(f"inverter_{x}") and o("PWR", f"inverter_{x}", True) for x in "ab"}; comfort = {x: inv[x] and o("PWR", f"comfort_{x}", True) for x in "ab"}
         self.smoke_t0 = (self.smoke_t0 or now) if self.smoke else None if self.btn.get("alarm") else self.smoke_t0      # one stop for each alarm, until a person resets it
-        smoke_stop = lambda n: f.get(f"relay_smoke_{n}") == "stuck on" or (self.smoke and (now - (self.smoke_t0 or now) < 1800 or f.get(f"relay_smoke_{n}") == "never ends"))      # one relay with its own timer for each fan and the heat pump
+        smoke_stop = lambda n: f.get(f"relay_smoke_{n}") == "stuck on" or (self.smoke and (now - (self.smoke_t0 or now) < C["climate"]["smoke_unit_s" if n == "heatpump" else "smoke_stop_s"] or f.get(f"relay_smoke_{n}") == "never ends"))      # one relay with its own timer for each fan and the heat pump
         chain = not self.leak_relay and not road("water")
         by_hand = bool(self.hand.get("main_valve")) and in_time                                              # the hand position goes past the panel's contact, never past the floor relay
         soft = chain and (by_hand or pnl("water_ok", True))
@@ -193,6 +193,7 @@ class House:
         p = lambda k: bool(o("PWR", k, True)); st = self.bus.get(now, "strict") is True; frost = {x: (a + b) / max(1, sum(half.values())) * half[x] for x in "ab"}      # one warmer each on both halves
         self.load = {"a": ESSENTIAL_W["a"] + OTHER_W["a"] + lamp["a"] + frost["a"] + SERVER_W * p("server") + STARLINK_W * p("starlink") + {"heat": 1100, "cool": 900}.get(hp, 0) + comfort["a"] * (HOT_W * p("hot_water") + SOCKETS_W[st]),
                      "b": ESSENTIAL_W["b"] + OTHER_W["b"] + lamp["b"] + frost["b"] + FRIDGE_W * p("fridge") + dehum + comfort["b"] * HOB_W[st]}
+        self.t_hot = min(62.0, self.t_hot + ((1100 if comfort["a"] and p("hot_water") and self.t_hot < 62 else 0) - .875 * (self.t_hot - self.t_room)) * dt / 62800)      # 15 L tank
         may = p("charge") and (self.t_batt > C["power"]["charge_min_t"] or f.get("thermostat_charge") == "bridged")
         for x in "ab":
             self.load[x] *= half[x] / .91; self.charge[x] = self.sun_w(now) * SUN_SHARE[x] if may and half[x] else 0

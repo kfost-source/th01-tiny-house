@@ -8,7 +8,7 @@ HERE = Path(__file__).parent; sys.path.insert(0, str(HERE))
 import house as H  # noqa: E402
 L = H.L
 
-ON = {"PWR": {"room_unit": True, "comfort_a": True, "comfort_b": True, "inverter_a": True, "inverter_b": True, "server": True, "fridge": True, "charge": True, "hot_water": True, "starlink": True}, "WTR": {"main_valve": True, "pump": True, **{f"zone_{z}": True for z in L.ZONES}},
+ON = {"PWR": {"room_unit": True, "comfort_a": True, "comfort_b": True, "inverter_a": True, "inverter_b": True, "server": True, "fridge": True, "charge": True, "hot_water": True, "hot_clean": True, "starlink": True}, "WTR": {"main_valve": True, "pump": True, **{f"zone_{z}": True for z in L.ZONES}},
       "CLM": {"hp": "heat", "backup": True, "fan1": 1.0, "fan2": 1.0, "dehum": True, "damper": True, "hood_ok": True, "screens": False, "tell_out": False}, "GDN": {"lamps_a": 1.0, "lamps_b": 1.0, "flood": True, "doser": True},
       "TRV": {"ready": True, "cab_warning": False, "cab_note": False}, "PNL": {"tell_out": False, "buzzer": False, "lights_on": False, "water_ok": True, "trip_ok": True, "burner_ok": True, "bay_fan": False}}
 OFF = {n: {k: ("off" if k == "hp" else False if isinstance(v, bool) else 0) for k, v in d.items()} for n, d in ON.items()}
@@ -69,6 +69,9 @@ def daily(now): return max(0, math.sin((now / 3600 % 24 - 7) / 10 * math.pi)) * 
 def mild(now): return 12 - 6 * math.cos((now / 3600 % 24 - 3) / 24 * 2 * math.pi)
 
 
+def phoenix(now): return 39 - 7.5 * math.cos((now / 3600 % 24 - 4) / 24 * 2 * math.pi)      # 31.5 to 46.5 C, ASSUMED
+
+
 DEMANDS = {
     "night, two asleep": (6 * 3600, 30, None, dict(hour=23.0)),
     "false smoke alarm, two asleep": (6 * 3600, 30, ev(smoke=True), dict(hour=23.0)),
@@ -93,6 +96,10 @@ DEMANDS = {
     "smoke alarm that comes and goes, two asleep": (6 * 3600, 30, "chatter", dict(hour=23.0)),
     "hot day, cooling lost, pet at home": (6 * 3600, 30, ev(faults={"heatpump": "dead"}), dict(t_out=40, t_room=27.0, hour=6.0, knob="AWAY", people=0)),
     "hot day, battery runs low, pet at home": (12 * 3600, 30, None, dict(t_out=40, t_room=27.0, hour=6.0, knob="AWAY", people=0, soc=.3)),
+    "hottest day in Phoenix": (24 * 3600, 60, None, dict(t_out=phoenix, t_room=25.0, hour=5.0, soc=.8, sun_w=daily)),
+    "hottest day in Phoenix, false smoke alarm, pet at home": (12 * 3600, 60, ev(smoke=True), dict(t_out=phoenix, t_room=25.0, hour=9.0, knob="AWAY", people=0, soc=1.0, sun_w=daily)),
+    "night at -27 C, the room unit has stopped": (12 * 3600, 30, None, dict(t_out=-27, hour=20.0)),
+    "night at -22 C, false smoke alarm, nobody home": (12 * 3600, 30, ev(smoke=True), dict(t_out=-22, hour=20.0, knob="AWAY", people=0)),
     "five mild days": (5 * 86400, 120, None, dict(t_out=mild, sun_w=daily)),
 }
 # one untrue condition for every line of the departure list

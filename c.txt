@@ -1,8 +1,0 @@
-................................................                         [100%]
-============================= slowest 5 durations =============================
-1.20s call     tests/test_controls.py::test_leaking_tank_raises_an_alarm_and_normal_use_does_not
-1.04s call     tests/test_controls.py::test_hand_confirmation_runs_out
-0.75s call     tests/test_controls.py::test_co_stop_latches_and_the_wall_thermostat_cannot_beat_it
-0.72s call     tests/test_controls.py::test_garden_pump_runs_on_the_road_and_the_cab_hears_when_it_stops
-0.69s call     tests/test_controls.py::test_everyone_leaves_after_half_an_hour_without_cooling
-48 passed, 13 deselected in 11.33s
