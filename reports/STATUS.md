@@ -7,7 +7,7 @@
 See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 4.
 
 - Floor plan B, front bath (DEC-013, DEC-014): everything fits, see `reports/gate-1/layout.md`.
-- **Likely real weight 4,432 kg, margin 2.3%**, once 21 uncounted items are added (ASSUMED, `layout/uncounted.csv`). That is 350 kg short of the 10% rule.
+- **Likely real weight 4,432 kg, margin 2.3%**, once 21 uncounted items are added (ASSUMED, `layout/uncounted.csv`). That is 350 kg short of the 10% rule. The weight study found 238 kg, not yet in the shared numbers: 4,194 kg, or 4,264 with the first chassis sums, 182 kg short (DEC-016).
 - Ready to tow 4,110 kg, margin 9.4%. The rule is 10%, so 28 kg must be found.
 - Food at most about 660 g/day in the best months with the garden vented, 630 to 650 with its water kept, against 800. More shelves do not close the gap while the water is kept; more solar power would be needed. Over a year 408 to 543 g/day if the plants' water is kept, 447 to 626 if not.
 - Daylight passes in the model with a wide margin. Humidity passes only if the interior stores moisture as assumed. Sway passes at the 88 km/h design speed; at 105 km/h it is not secure.
@@ -26,8 +26,17 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 4
 ## Next
 
 1. Chassis: draw the frame around the boxes under the floor and check springs. Its limits are at the end of `reports/gate-1/layout.md`. Then rerun heat, moisture and crops with this plan.
-2. Find about 350 kg, or drop features. Draw the chassis for the full 4,536 kg.
-3. Grow trial: plant water use and yields move the results most.
+2. Owner: may the truck carry the ground panels (133 kg)? Then put the weight targets of DEC-016 into the shared numbers, after the chassis thread is done. Draw the chassis for the full 4,536 kg.
+3. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
+
+## Weight savings (2026-12-24)
+
+- **Result:** 238 of the 350 kg found; with the first, unchecked chassis sums the gap is 182 kg. The owner's settled choices were not touched.
+- **Found on the way:** windows and door are about 61 kg over budget. All tanks full is 253 kg over the cap, so the departure check must read tank levels. The dosing machine needs spreader plates on the floor.
+- **Towing:** passes at 88 km/h in every loading tried. At 105 km/h it fails with 10% of the cargo at the rear or the waste tank full. Plan for 1,060 lb on the tongue.
+- **Files:** `reports/gate-1/weight-savings.md`, `decisions/DEC-016.md`, `sim/weight/`, `tests/test_weight.py`.
+- **Checked:** by a separate reviewer, 12 findings, acted on or stated; not reviewed again.
+- **Unproven:** nearly every weight, thin root trays, light panel backing in wind, the glue line in the new floor.
 
 ## Floor plan (2026-12-24)
 

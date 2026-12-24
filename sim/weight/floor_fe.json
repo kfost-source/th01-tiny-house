@@ -1,0 +1,261 @@
+{
+ "today: 4.2 mm skin, all XPS": {
+  "coarse": {
+   "xps_push": 0.1525334,
+   "pvc_push": 0.0,
+   "xps_shear": 0.03147691307025898,
+   "pvc_shear": 0.0,
+   "skin": 12.86879,
+   "dent": 0.6812182
+  },
+  "fine": {
+   "xps_push": 0.1546879,
+   "pvc_push": 0.0,
+   "xps_shear": 0.031500580314289275,
+   "pvc_shear": 0.0,
+   "skin": 12.92031,
+   "dent": 0.6812118
+  },
+  "foam_use": 0.966799375,
+  "passes": true,
+  "kg_change": 0.0,
+  "strip": {
+   "1.2": {
+    "defl_mm": 0.55,
+    "defl_use": 0.11,
+    "skin_use": 0.07,
+    "wrinkle_use": 0.19,
+    "shear_use": 0.2
+   },
+   "1.7": {
+    "defl_mm": 1.42,
+    "defl_use": 0.2,
+    "skin_use": 0.13,
+    "wrinkle_use": 0.38,
+    "shear_use": 0.28
+   }
+  }
+ },
+ "2.0 mm skin, all XPS": {
+  "coarse": {
+   "xps_push": 0.3262576,
+   "pvc_push": 0.0,
+   "xps_shear": 0.07755942736939685,
+   "pvc_shear": 0.0,
+   "skin": 17.62748,
+   "dent": 1.130043
+  },
+  "fine": {
+   "xps_push": 0.3316649,
+   "pvc_push": 0.0,
+   "xps_shear": 0.0783098163393556,
+   "pvc_shear": 0.0,
+   "skin": 17.64965,
+   "dent": 1.129846
+  },
+  "foam_use": 2.0729056249999998,
+  "passes": false,
+  "kg_change": -67.77452,
+  "strip": {
+   "1.2": {
+    "defl_mm": 0.59,
+    "defl_use": 0.12,
+    "skin_use": 0.07,
+    "wrinkle_use": 0.19,
+    "shear_use": 0.2
+   },
+   "1.7": {
+    "defl_mm": 1.61,
+    "defl_use": 0.23,
+    "skin_use": 0.13,
+    "wrinkle_use": 0.38,
+    "shear_use": 0.28
+   }
+  }
+ },
+ "2.0 mm skin, 20 mm PVC on top": {
+  "coarse": {
+   "xps_push": 0.1764711,
+   "pvc_push": 0.3657449,
+   "xps_shear": 0.05369744282421487,
+   "pvc_shear": 0.11721885212084701,
+   "skin": 11.08249,
+   "dent": 0.7666481
+  },
+  "fine": {
+   "xps_push": 0.1798431,
+   "pvc_push": 0.3724251,
+   "xps_shear": 0.05406678068556603,
+   "pvc_shear": 0.11842395904744649,
+   "skin": 11.0817,
+   "dent": 0.7665948
+  },
+  "foam_use": 1.124019375,
+  "passes": false,
+  "kg_change": -57.23541999999999,
+  "strip": {
+   "1.2": {
+    "defl_mm": 0.59,
+    "defl_use": 0.12,
+    "skin_use": 0.07,
+    "wrinkle_use": 0.19,
+    "shear_use": 0.2
+   },
+   "1.7": {
+    "defl_mm": 1.61,
+    "defl_use": 0.23,
+    "skin_use": 0.13,
+    "wrinkle_use": 0.38,
+    "shear_use": 0.28
+   }
+  }
+ },
+ "2.6 mm skin, 20 mm PVC on top": {
+  "coarse": {
+   "xps_push": 0.1558463,
+   "pvc_push": 0.3177499,
+   "xps_shear": 0.0454384772829031,
+   "pvc_shear": 0.09772426703420192,
+   "skin": 11.78995,
+   "dent": 0.70465
+  },
+  "fine": {
+   "xps_push": 0.1587361,
+   "pvc_push": 0.3239482,
+   "xps_shear": 0.0463765573011208,
+   "pvc_shear": 0.09839098969413237,
+   "skin": 11.81195,
+   "dent": 0.7045862
+  },
+  "foam_use": 0.992100625,
+  "passes": true,
+  "kg_change": -38.75146,
+  "strip": {
+   "1.2": {
+    "defl_mm": 0.57,
+    "defl_use": 0.11,
+    "skin_use": 0.07,
+    "wrinkle_use": 0.19,
+    "shear_use": 0.2
+   },
+   "1.7": {
+    "defl_mm": 1.53,
+    "defl_use": 0.22,
+    "skin_use": 0.13,
+    "wrinkle_use": 0.38,
+    "shear_use": 0.28
+   }
+  }
+ },
+ "2.0 mm skin, 30 mm PVC on top": {
+  "coarse": {
+   "xps_push": 0.1309188,
+   "pvc_push": 0.3741541,
+   "xps_shear": 0.03850065978542732,
+   "pvc_shear": 0.10545671020991945,
+   "skin": 9.559163,
+   "dent": 0.6639321
+  },
+  "fine": {
+   "xps_push": 0.1332021,
+   "pvc_push": 0.3824579,
+   "xps_shear": 0.03931354726775293,
+   "pvc_shear": 0.10631515907808037,
+   "skin": 9.564296,
+   "dent": 0.6638838
+  },
+  "foam_use": 1.1473737000000002,
+  "passes": false,
+  "kg_change": -54.80331999999999,
+  "strip": {
+   "1.2": {
+    "defl_mm": 0.59,
+    "defl_use": 0.12,
+    "skin_use": 0.07,
+    "wrinkle_use": 0.19,
+    "shear_use": 0.2
+   },
+   "1.7": {
+    "defl_mm": 1.61,
+    "defl_use": 0.23,
+    "skin_use": 0.13,
+    "wrinkle_use": 0.38,
+    "shear_use": 0.28
+   }
+  }
+ },
+ "2.6 mm skin, 30 mm PVC on top": {
+  "coarse": {
+   "xps_push": 0.1184198,
+   "pvc_push": 0.3296176,
+   "xps_shear": 0.03432671981649636,
+   "pvc_shear": 0.08948482080895888,
+   "skin": 10.40746,
+   "dent": 0.6166498
+  },
+  "fine": {
+   "xps_push": 0.1203946,
+   "pvc_push": 0.337552,
+   "xps_shear": 0.03462583583909022,
+   "pvc_shear": 0.08987968175467559,
+   "skin": 10.41954,
+   "dent": 0.6165839
+  },
+  "foam_use": 1.012656,
+  "passes": false,
+  "kg_change": -36.31936,
+  "strip": {
+   "1.2": {
+    "defl_mm": 0.57,
+    "defl_use": 0.11,
+    "skin_use": 0.07,
+    "wrinkle_use": 0.19,
+    "shear_use": 0.2
+   },
+   "1.7": {
+    "defl_mm": 1.53,
+    "defl_use": 0.22,
+    "skin_use": 0.13,
+    "wrinkle_use": 0.38,
+    "shear_use": 0.28
+   }
+  }
+ },
+ "3.0 mm skin, 20 mm PVC on top": {
+  "coarse": {
+   "xps_push": 0.1422204,
+   "pvc_push": 0.2841417,
+   "xps_shear": 0.040848490615834704,
+   "pvc_shear": 0.08587938022576375,
+   "skin": 11.73038,
+   "dent": 0.6614875
+  },
+  "fine": {
+   "xps_push": 0.1447574,
+   "pvc_push": 0.2897617,
+   "xps_shear": 0.04139735652122275,
+   "pvc_shear": 0.08638371240889667,
+   "skin": 11.762,
+   "dent": 0.6614394
+  },
+  "foam_use": 0.90473375,
+  "passes": true,
+  "kg_change": -26.42882,
+  "strip": {
+   "1.2": {
+    "defl_mm": 0.57,
+    "defl_use": 0.11,
+    "skin_use": 0.07,
+    "wrinkle_use": 0.19,
+    "shear_use": 0.2
+   },
+   "1.7": {
+    "defl_mm": 1.49,
+    "defl_use": 0.21,
+    "skin_use": 0.13,
+    "wrinkle_use": 0.38,
+    "shear_use": 0.28
+   }
+  }
+ }
+}

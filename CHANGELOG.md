@@ -10,3 +10,4 @@
 - Gate 1 combined: `params/th01.yaml` revision 3 holds all five studies; the first baseline is frozen in `reports/gate-0/params-gate0.yaml`. Margin 9.4%.
 - Gate 1, legal path: body width 2,420 mm and overall road width 2,438 mm (DEC-004), compliance matrix added.
 - Gate 1: wall core study (`sim/wall-core/`) and DEC-005.
+- Gate 1, weight: 238 kg of savings proposed, not yet in the shared numbers (DEC-016).
