@@ -9,9 +9,9 @@ A running list, started 2026-12-24. Nothing is written or printed yet. Wording i
 | 3 | Where cargo may go, with the most for each place. This gooseneck only*: at most 140 kg (300 lb) more than planned at the front of the lower floor, or 90 kg (200 lb) more over the truck, never both | Inside the entrance door | Loading | SAF-38, SAF-05 |
 | 4 | Rated weight, tyre pressure, cargo with water counted | Federal labels | Loading | LEG-03 |
 | 5 | Ground anchors before a gust of 20 m/s (45 mph)* and whenever the house is slept in or left alone. How to release them fast, by hand | At the front legs | Arrival | SAF-17 |
-| 6 | **Cooling lost and above 28 °C outside*:** close the shades. Children, older or ill people, pregnant women and pets leave at the alarm. Everyone leaves after 30 minutes without cooling, or when the rooms reach 30 °C, whichever is first | Emergency card at the door | Emergencies | SAF-21 |
-| 7 | Air alarm: open the hand vent and a window. No way of saving power stops the fresh-air fans | At the vent | Emergencies | SAF-14 |
-| 8 | Deep cold: 5 L tank and 10 L can of diesel both full* | At the heater's filler | Winter | SAF-22 |
+| 6 | **Cooling lost, or a room above 28 °C*:** close the outside screens. Children, older or ill people, pregnant women and pets leave at the first alarm. Everyone leaves after 30 minutes without cooling, or at the loud second alarm (30 °C), whichever is first. In strong sun that can be 15 minutes | Emergency card at the door | Emergencies | SAF-21 |
+| 7 | Air alarm: open the hand vent and a window. Never close the gap at the bed space. No way of saving power stops the fresh-air fans | At the vent | Emergencies | SAF-14 |
+| 8 | Deep cold: 5 L tank and 10 L can of diesel both full, perhaps more*. How to free an iced-up heat exchanger | At the heater's filler | Winter | SAF-22 |
 | 9 | No chemicals in or under the power bay | On the bay door | Storage | SAF-39 |
 | 10 | No chlorine product aboard | Dosing bay and sink | Garden | SAF-15 |
 

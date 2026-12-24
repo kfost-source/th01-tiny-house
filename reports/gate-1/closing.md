@@ -38,7 +38,7 @@ The seventeen that are not met. Heat, storm, glue and frame figures marked * are
 | SYS-001 Weight | 8.7% margin, provisionally 6.7% | 10% until preliminary design closes |
 | SYS-011 Escape | No safe second way out of the raised bed, more than 1.9 m above the road | Two ways, without power or tools |
 | SAF-28 Room to turn | 117 mm to the cab on level ground, gone at about 7 degrees of tilt | 75 mm at 6 degrees |
-| SYS-014 Harvest | About 660 g/day at most in the best months, 298 in winter mode | 800 and 300 g/day |
+| SYS-014 Harvest | 595 to 745 g/day from March to October, short in every city. The winter 300 is met | 800 and 300 g/day |
 | SYS-003 Three days without sun | Ordinary Energy saver never reaches 72 hours on six packs. A stricter step does with a new battery: diesel heater, no hot water, no drying or cooling. Draft of the electrical study. In hot weather that step is not survivable: 44 to 48 °C in a Phoenix July * | 72 hours in every month with an aged battery |
 | SAF-38 Hitch load before every trip | All cargo at the front of the lower floor puts 1,213 to 1,247 kg on the hitch *. No loading plan | 1,191 kg at most |
 | SAF-40 Two ways out of every sleeping area | The raised bed has only its stairs | Two separate ways, with a way down to the ground |
@@ -59,8 +59,8 @@ The seventeen that are not met. Heat, storm, glue and frame figures marked * are
 2. **Bring the weight back to 10% margin** (weight search, DEC-028). At least 72 kg must come out, about 186 kg if the reworked 5,289 kg holds. Still to come on top, unless that figure already has them: wet mushroom straw (16), more power equipment (18) and new garden parts (79) from the food and electrical drafts. If it cannot be cut, DEC-020 says to go back to the longer bumper-pull.
 3. **Check the gooseneck in detail:** neck corner, twist, axles, brakes that cannot lock, legs, side wind, and softer tyres in the sway model. The limit stays 88 km/h, at least 18% on the hitch and at most 100 kg of loose things over the truck. Locked house wheels in a gentle turn swing the house out, so this comes first.
 4. **Find a safe second way out of the raised bed.** If there is none, nobody sleeps there and the trailer choice is open again.
-5. **Settle the harvest against weight and power** (DEC-021). If 800 g/day does not fit, the owner decides on the target.
-6. **Find a second way to keep one place cool** when the main cooling fails. Until then nobody who cannot leave alone, pets included, may stay behind when the forecast is above 30 °C, and everyone leaves after 30 minutes without cooling or at 30 °C in the rooms, whichever is first. At a hard noon that takes about 20 minutes *. A power-saving mode for hot weather must keep cooling on.
+5. **Settle the harvest against weight and power** (DEC-021). 800 g/day is missed in every city. The owner decides on the target after the trailer is chosen; until then it stays.
+6. **Find a second way to keep one place cool** when the main cooling fails. Until then nobody who cannot leave alone, pets included, may stay behind when the forecast is above 30 °C, and everyone leaves after 30 minutes without cooling or at 30 °C in the rooms, whichever is first. At a hard noon that takes about 15 minutes *. A power-saving mode for hot weather must keep cooling on.
 7. **Write the missing lists:** automated functions (SYS-007) and the failure table (SYS-006). Decide with the owner whether the 72 sunless hours may be met by a stricter step than Energy saver, which is weaker than the brief, and check that people can live safely in it.
 8. **Settle the open water points** (DEC-023): emptying before frost, leaks while a tap runs, and flushing. The loop shower stays locked off until germ tests pass.
 9. **Read the published NFPA 1192 and NFPA 70** before the exits, gas, fuel and electrical details are frozen.

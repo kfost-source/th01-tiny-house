@@ -81,7 +81,7 @@ STATEMENT: The house shall stop swinging by itself after a lane change, a gust o
 PASS_LIMIT: At 88 km/h (55 mph), the highest towing speed, in every loading the departure check lets through, with 10% of the cargo in the wrong place, after each of the three disturbances and with stability control switched off: 5% or less of the first swing is left after three cycles. The limit stands on a label at the coupler, on the rear and in the cab, and in the manual, and a warning sounds in the cab above it.
 PROOF: VT-05, then a road test by a specialist.
 BASIS: Speed SOURCED, owner's decision of 2026-12-24 (DEC-030), was 105 km/h. Loading SOURCED, owner's brief. The 5% is the project's reading of 'dies out'.
-STANDING: Partly met, in the model: at 88 km/h 19% leaves 1.3% and 17% leaves 4.3%, if no more than 100 kg rides over the truck and spare weight stays on the lower floor (SIMULATED, reports/gate-1/gooseneck-sway.md). No label, warning or road test yet, and the trailer may still change. Faster is not supported: at 105 km/h many cases fail.
+STANDING: Partly met, in the model: at 88 km/h 19% leaves 1.3% and 17% leaves 4.3%; later runs, still in review, ask for 18% or more. This holds if no more than 100 kg rides over the truck and spare weight stays on the lower floor (SIMULATED, reports/gate-1/gooseneck-sway.md). No label, warning or road test yet, and the trailer may still change. Faster is not supported: at 105 km/h many cases fail.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001
@@ -245,10 +245,10 @@ OWNER_ROLE: Climate
 HAZARDS: HZ-08
 TITLE: Air to breathe at night
 STATEMENT: People asleep shall have enough fresh air, also with one fan stopped.
-PASS_LIMIT: Two people asleep, doors and windows shut, eight hours: carbon dioxide at the pillow 1,500 ppm or less; with one fan stopped 2,500 ppm or less and an alarm at 2,000. The two fans have separate supplies. No power mode, the strictest included, switches both fans off, and a stopped fan sounds an alarm. A carbon dioxide alarm in every place where people sleep, a closed bed space included, runs on its own battery. One person opens a fresh-air vent by hand, without power, in 60 seconds or less.
+PASS_LIMIT: Two people asleep, doors and windows shut, eight hours: carbon dioxide at the pillow 1,500 ppm or less; with one fan stopped 2,500 ppm or less and an alarm at 2,000. The two fans have separate supplies. No power mode, the strictest included, switches both fans off, and a stopped fan sounds an alarm. Of the 15 L/s of fresh air 10 are ducted to the bed. The bed space has a curtain, or a door with a fixed gap of 100 cm² or more, never a tight door. A carbon dioxide alarm at every bed runs on its own battery, and it and the stopped-fan alarm wake people: 75 dBA or more at the pillow. One person opens a fresh-air vent by hand, without power, in 60 seconds or less.
 PROOF: VT-16, then measurement.
 BASIS: ASSUMED. Two sleepers give about 0.007 L/s, so 15 L/s adds about 470 ppm to outdoor air and 7.5 L/s about 930 (CALCULATED).
-STANDING: Partly met, by hand sum with the fans running. With no fan at all two people head for about 6,900 ppm (CALCULATED, provisional, under review), and pass 2,500 ppm after about 1.4 hours and 5,000 after 3.8 to 5.6 (SIMULATED, provisional). So the fans must stay on when power is short. That, the alarm and the hand vent are not designed, and a closed bed space has not been studied.
+STANDING: Partly met, by hand sum with the fans running. With no fan at all two people head for about 6,900 ppm (CALCULATED, provisional, under review), and pass 2,500 ppm after about 1.4 hours and 5,000 after 3.8 to 5.6 (SIMULATED, provisional). So the fans must stay on when power is short. That, the alarms, the duct to the bed and the hand vent are not designed. The bed space rule comes from the climate study and is still in review.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -350,10 +350,10 @@ OWNER_ROLE: Building physics
 HAZARDS: HZ-14
 TITLE: Heat with nobody there
 STATEMENT: When the main cooling fails on a hot day the house shall keep one place cool enough to survive, open and shade itself, and warn people.
-PASS_LIMIT: Mini-split and server lost on the hottest July day of each study city: the sleeping area stays at 35 °C or less for 24 hours by a means that does not need the mini-split, and no other room gets more than 3 °C above the outdoor air. A siren and a message start at once when cooling is lost and it is above 28 °C outside. One person closes every shade by hand, without power, in 5 minutes or less. The emergency card says: children, older or ill people, pregnant women and pets leave at the alarm; everyone leaves when cooling is not back in 30 minutes or the rooms reach 30 °C, whichever is first.
+PASS_LIMIT: Mini-split and server lost on the hottest July day of each study city: the sleeping area stays at 35 °C or less for 24 hours by a means that does not need the mini-split, and no other room gets more than 3 °C above the outdoor air. First alarm, siren and message: whenever cooling is lost in the hot season, or any room passes 28 °C, whatever the temperature outside. Second alarm, separate and louder, with its own sensor and battery: any room at 30 °C, everybody leaves now. All glass has screens on the outside that one person closes by hand, without power, in 5 minutes or less. The emergency card says: children, older or ill people, pregnant women and pets leave at the first alarm; everyone leaves when cooling is not back in 30 minutes or at the second alarm, whichever is first.
 PROOF: VT-23 with the failure added, then a test.
-BASIS: ASSUMED. The 30 minutes is the project's own choice, not a medical rule. In the hard case (cooling lost at noon, shades open, house at 28 °C) rooms pass 30 °C after about 0.3 hours and 32 °C after 0.7 in Phoenix, 0.4 and 0.8 in Atlanta (SIMULATED, provisional, climate study).
-STANDING: Not met: 41 to 49 °C by model with all cooling lost. Two climate units are now chosen (DEC-029), so one failure leaves one running, but in the hard case in Phoenix the rooms still reach 32 °C with it. No hand-closed shades are designed.
+BASIS: ASSUMED. The 30 minutes is the project's own choice, not a medical rule. In the hard case (cooling lost at noon, shades open, house at 28 °C) rooms pass 30 °C after about 15 minutes in both Phoenix and Atlanta, and 32 °C after about 35 minutes in Phoenix and 45 in Atlanta (SIMULATED, climate study, in review).
+STANDING: Not met: 41 to 49 °C by model with all cooling lost. Two climate units are now chosen (DEC-029), so one failure leaves one running, but in the hard case in Phoenix the rooms still reach 32 °C with it. No outside screens and no second alarm are designed.
 COMMENT: In Phoenix the outdoor air alone passes 40 °C, so vents and shades are not enough. Until one place is shown to stay cool enough, nobody who cannot leave alone, pets included, may be left in the house when the forecast is above 30 °C.
 RELATIONS:
 - TYPE: Parent
@@ -366,10 +366,10 @@ OWNER_ROLE: Climate
 HAZARDS: HZ-22, HZ-26, HZ-44
 TITLE: Cold with the power lost
 STATEMENT: In deep cold with all power lost, people shall stay warm and pipes whole long enough to act.
-PASS_LIMIT: Minneapolis, coldest hour on record of 2023 to 2025 (-34 °C): backup heater holds 18 °C or more in the room and above 0 °C at every water part for 18 hours. In winter the 5 L tank and a 10 L can of diesel are both full, enough for 72 hours. Alarm at 4 °C. One person drains all water in 10 minutes or less, and nothing cracks at -15 °C after that. Drained water leaves 2 m or more from the steps and ways out. The garden damper shuts by itself below 2 °C outdoors and when power is lost.
+PASS_LIMIT: Minneapolis, coldest hour on record of 2023 to 2025 (-34 °C): backup heater holds 18 °C or more in the room and above 0 °C at every water part for 18 hours. Diesel aboard in winter lasts 72 hours in the worst three days of the study cities with the fresh-air heat exchanger iced up, with 10% to spare. Alarm at 4 °C. One person drains all water in 10 minutes or less, and nothing cracks at -15 °C after that. Drained water leaves 2 m or more from the steps and ways out. The garden damper shuts by itself below 2 °C outdoors and when power is lost.
 PROOF: VT-13, then a cold test.
-BASIS: Heater figures from DEC-017, the -15 °C from the owner's brief. Times ASSUMED. Up to 10.3 L of diesel in 72 hours in Minneapolis (climate study, SIMULATED, provisional).
-STANDING: Not met: a bare pipe freezes in about 9 minutes at -18 °C with no heat, only the drinking pipes drain by themselves in the concept, and tanks and battery under the floor have no protection (DEC-023).
+BASIS: Heater figures from DEC-017, the -15 °C from the owner's brief. Times ASSUMED. Diesel in 72 hours in Minneapolis: up to 10.3 L, about 13.8 L when the heat exchanger ices up (climate study, SIMULATED, in review).
+STANDING: Not met: a bare pipe freezes in about 9 minutes at -18 °C with no heat, only the drinking pipes drain by themselves in the concept, and tanks and battery under the floor have no protection (DEC-023). The planned 15 L of diesel, a 5 L tank and a 10 L can, is about 0.2 L short of 13.8 L plus 10%, so it may not be enough.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -683,7 +683,7 @@ STATEMENT: The finished trailer shall carry the federal label, lights and tyre d
 PASS_LIMIT: Label with a rated weight of 12,500 lb or less, and never above what SAF-06 allows. Axle ratings plus the lowest planned hitch load add up to the rated weight or more. Tyres on each axle add up to the axle rating or more. Cargo label counts water as cargo. All lamps of FMVSS 108.
 PROOF: Inspection against the list by the state's inspector.
 BASIS: SOURCED, 49 CFR 567.4, 571.108 and 571.120 (S5.1.2, S10).
-STANDING: Not met: no weight can go on the label before the gooseneck's frame is checked. On paper two 7,000 lb axles and 17% on the hitch carry 16,100 lb.
+STANDING: Not met: no weight can go on the label before the gooseneck's frame is checked. On paper two 7,000 lb axles and 18% on the hitch carry 16,250 lb.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001

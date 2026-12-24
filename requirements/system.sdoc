@@ -74,7 +74,7 @@ PASS_LIMIT: Six packs, 30 kWh when new, now aged to 80%. Full at the start, neve
 PROOF: VT-11 simulation, then a test.
 BASIS: SOURCED, owner's brief for the 72 hours. Battery age, lowest charge, weather and room limits ASSUMED. 30 x 0.8 x 0.8 / 3 = 6.4 kWh/day CALCULATED. The shared number for a new battery still allows 10% charge; the electrical study (DEC-024) settles which.
 STANDING: Not met. Energy saver uses about 7.0 kWh/day in mild weather and 9.1 in a Minneapolis January (CALCULATED by the electrical study from ASSUMED loads, not reviewed). A new battery gives 8.0 a day, an aged one 6.4. A later run of that study finds that ordinary Energy saver never reaches 72 hours on six packs. A stricter step does, in 97 to 100% of cases from a full new battery: diesel heater, no hot water, no drying or cooling, one simple hot meal, little internet. Not met in hot weather even then: in a Phoenix July the rooms reach 44 to 48 °C (SIMULATED, provisional). With cooling left on, a full, aged battery lasts at least 19 hours in Phoenix and 29 in Atlanta, about 7 and 11 from half full (provisional, being run again), so people leave when the alarm says so.
-COMMENT: Open for the owner: whether the 72 hours may be met by that stricter step. That is weaker than the brief, which asks for them in Energy saver mode, so the requirement is not changed here. It would also have to be shown that people can live safely in it: humidity is not checked, and heat needs a mode with cooling at 28 °C, which is being studied. The fresh-air fan stays on in every mode (SAF-14). In deep cold the diesel heater burns up to 10.3 L in 72 hours, so the 5 L tank and a 10 L can must both be full (SAF-22).
+COMMENT: Open for the owner: whether the 72 hours may be met by that stricter step. That is weaker than the brief, which asks for them in Energy saver mode, so the requirement is not changed here. It would also have to be shown that people can live safely in it: humidity is not checked, and heat needs a mode with cooling at 28 °C, which is being studied. The fresh-air fan stays on in every mode (SAF-14). In deep cold the diesel heater burns up to 10.3 L in 72 hours, 13.8 L if the heat exchanger ices up, so 15 L aboard may be too little (SAF-22).
 
 [REQUIREMENT]
 UID: SYS-004
@@ -185,7 +185,7 @@ STATEMENT: The garden shall grow at least 15 crops from at least six food groups
 PASS_LIMIT: A count once a week from March to October in each study city: 15 or more crops alive in the house on the same day, with at least one in each of the six groups.
 PROOF: VT-21 crop plan, then the grow trial.
 BASIS: SOURCED, owner's brief. Weekly count and months ASSUMED.
-STANDING: Partly met: the crop plan holds 15, but by the moisture study only Denver and Phoenix have months with sun enough for all of them. In Seattle, Minneapolis and Atlanta the fruiting and root crops rest.
+STANDING: Partly met: the crop plan holds 15, but by the moisture study only Denver and Phoenix have months with sun enough for all of them. In Seattle, Minneapolis and Atlanta the fruiting and root crops rest. Mushrooms are the 15th crop, so the count is met only while the house stays parked: it is missed for about four weeks after each move, and in winter mode (DEC-021, garden/spare_weight.py).
 
 [REQUIREMENT]
 UID: SYS-014
@@ -196,7 +196,7 @@ STATEMENT: Edible harvest shall average at least 800 g/day at full growing and 3
 PASS_LIMIT: Weight of the parts that are eaten, fresh and trimmed, mushrooms included and jar sprouts from the dry store left out. At expected yields, for each study city: 800 g/day averaged over March to October, 300 g/day averaged over November to February. A month in which crops rest for lack of sun still counts at its season's limit.
 PROOF: VT-21 crop model, then harvest weights logged for 12 months.
 BASIS: SOURCED, owner's brief. What counts and which months ASSUMED.
-STANDING: Not met: about 660 g/day at most in the best months, 298 g/day in winter mode. A new study with the raised weight limit is running.
+STANDING: Not met in any study city: 595 to 745 g/day on average from March to October with the plan of the food study, against 800. The winter 300 g/day is met everywhere (SIMULATED from ASSUMED yields, DEC-021).
 
 [REQUIREMENT]
 UID: SYS-015
