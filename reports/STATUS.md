@@ -7,7 +7,7 @@
 - **Chosen at concept level (DEC-020):** a gooseneck with the bed area over the truck, 8.6 m overall. Likely 5,175 kg (11,409 lb, revision 11), 8.7% under the new limit, **72 kg short of the 10% rule**. Being reworked, provisionally to 5,289 kg, 6.7%.
 - **Truck:** any truck rated for it; needs 3,100 lb payload, 22,000 lb combined and an 8 ft bed. An electric pickup is no longer a condition.
 - **Way back:** a bumper-pull with an 8.0 m body, 428 kg lighter. **The trailer choice is open:** the gooseneck is not shown to be steadier, and the bumper-pulls have not had the same sway test.
-- **Hitch load:** 19% planned, never under 17%, 88 km/h (55 mph) at most, decided by the owner (DEC-030), at most 100 kg of loose things over the truck. 105 km/h is not supported (`reports/gate-1/gooseneck-sway.md`).
+- **Hitch load:** 19% planned, never under 18% (raised from 17%, in review), 88 km/h (55 mph) at most, decided by the owner (DEC-030), at most 100 kg of loose things over the truck. 105 km/h is not supported (`reports/gate-1/gooseneck-sway.md`).
 - **Unproven:** brakes that cannot lock, the neck corner, twist and side bending, braking in a turn, legs, way out of the raised part, every weight.
 - **Next:** cut weight, interior layout, sway study, 3D frame model of the neck, then CAD. `params/th01.yaml` revision 10 holds the gooseneck's weights and outer places, at concept level. The places inside still wait for DEC-022. The studies below describe the 10,000 lb bumper-pull; its numbers are frozen in `reports/gate-1/params-bumper-pull.yaml`, which `load_bumper_pull()` reads.
 - **Files:** `reports/gate-1/gooseneck.md`, `decisions/DEC-020.md`, `sim/gooseneck/`, `tests/test_gooseneck.py`.
@@ -58,7 +58,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## New weight limit and Gate 1 close-out (job 6, 2026-12-24)
 
-- **Result:** go, with conditions; the 10% weight test is not met, and the part on weight is provisional until the reworked figure is in. 61 requirements (18 top-level, 43 safety and legal), each with a pass limit, proof and owner. 49 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 16 are not met.
+- **Result:** go, with conditions; the 10% weight test is not met, and the part on weight is provisional until the reworked figure is in. 62 requirements (18 top-level, 44 safety and legal), each with a pass limit, proof and owner. 49 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 17 are not met.
 - **Law above 10,000 lb:** no federal commercial licence for private trips, but some states want a special one (California above 10,000 lb). A rear guard and reflective tape come in, unless the house counts as living quarters. A bumper hitch stops at about 10,000 lb with the present 1,100 lb limit. A gooseneck needs a heavier truck.
 - **Files:** `reports/gate-1/closing.md`, `decisions/DEC-019.md`, `requirements/`, `safety/`, `reports/gate-1/legal-path.md`, `tests/test_requirements.py`.
 - **Checked:** by a separate reviewer, 15 findings, acted on. A second check of the corrections and the gooseneck values made 8 more, also acted on.
@@ -179,7 +179,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Gooseneck sway (2026-12-24, supports DEC-020)
 
-- **Result:** with 19% of the weight planned on the hitch, the 8.6 m gooseneck passes the sway test at 88 km/h, also at 12,500 lb. 17% is a sound lowest share at 88 km/h if at most 100 kg travels over the truck and spare weight stays on the lower floor. 105 km/h is not supported.
+- **Result:** with 19% of the weight planned on the hitch, the 8.6 m gooseneck passes the sway test at 88 km/h, also at 12,500 lb. 17% was found a sound lowest share at 88 km/h, since raised to 18% by later runs in review, if at most 100 kg travels over the truck and spare weight stays on the lower floor. 105 km/h is not supported.
 - **Files:** `reports/gate-1/gooseneck-sway.md`, `sim/towing/gooseneck.yaml`, `gooseneck.py`, `gooseneck_gate.py`, `tests/test_gooseneck_sway.py`.
 - **Checked:** two hand models, the old bumper-pull numbers, and a separate reviewer with a model of their own; 7 findings, acted on and tested, not reviewed again.
 - **Unproven:** tyre stiffness, trailer springs, truck and places are assumed. Locked wheels in a turn swing the house out or fold the pair, so brakes need their own study.

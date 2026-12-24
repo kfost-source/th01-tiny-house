@@ -5,10 +5,10 @@ A running list, started 2026-12-24. Nothing is written or printed yet. Wording i
 | No. | What people must know | Label, where | Manual | From |
 | --- | --- | --- | --- | --- |
 | 1 | **Never tow faster than 55 mph (88 km/h)** | At the coupler, on the rear, and in the cab beside the brake controller | Towing | DEC-030, SAF-03 |
-| 2 | Measure the hitch load before every trip. Never over 1,191 kg (2,625 lb)*, never under 17% of the weight | At the coupler | Loading | SAF-38 |
-| 3 | Where cargo may go, with the most for each place. Not all of it at the front of the lower floor. At most 100 kg of loose things over the truck | Inside the entrance door | Loading | SAF-38, SAF-05 |
+| 2 | Measure the hitch load before every trip. Never over 1,191 kg (2,625 lb)*, never under 18% of the weight* | At the coupler | Loading | SAF-38 |
+| 3 | Where cargo may go, with the most for each place. This gooseneck only*: at most 140 kg (300 lb) more than planned at the front of the lower floor, or 90 kg (200 lb) more over the truck, never both | Inside the entrance door | Loading | SAF-38, SAF-05 |
 | 4 | Rated weight, tyre pressure, cargo with water counted | Federal labels | Loading | LEG-03 |
-| 5 | Ground anchors before a gust of 20 m/s (45 mph)* and whenever the house is slept in or left alone | At the front legs | Arrival | SAF-17 |
+| 5 | Ground anchors before a gust of 20 m/s (45 mph)* and whenever the house is slept in or left alone. How to release them fast, by hand | At the front legs | Arrival | SAF-17 |
 | 6 | **Cooling lost and above 28 °C outside*:** close the shades. Children, older or ill people, pregnant women and pets leave at the alarm. Everyone leaves after 30 minutes without cooling, or when the rooms reach 30 °C, whichever is first | Emergency card at the door | Emergencies | SAF-21 |
 | 7 | Air alarm: open the hand vent and a window. No way of saving power stops the fresh-air fans | At the vent | Emergencies | SAF-14 |
 | 8 | Deep cold: 5 L tank and 10 L can of diesel both full* | At the heater's filler | Winter | SAF-22 |

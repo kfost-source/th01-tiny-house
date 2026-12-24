@@ -6,7 +6,7 @@
 # Revision 10 changes to the gooseneck with a bed area over the truck, at concept level (DEC-020), the hot water of the water study (DEC-023), the shell joints (DEC-027) and a density for every material that will be drawn (DEC-026). The old bumper-pull's numbers are frozen in reports/gate-1/params-bumper-pull.yaml, and the studies made with it read that file. Revision 9 raises the weight limit from 10,000 to 12,500 lb and keeps what the drawn frame was checked for as its own number (DEC-019). Revision 8 puts in the redesigned axle mount, stronger axle tube and tyres (DEC-018). Revision 7 adds the backup heater and the kitchen duct (DEC-017) and the electricity of the rerun on floor plan B (DEC-007). Revision 6 applies the weight study (DEC-016). Revision 5 put in the sized chassis (DEC-015). Revision 4 added the floor plan (DEC-013). Revision 3 combined the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
 # To rerun a study on it, set the environment variable TH01_PARAMS to that file.
 
-# Revision 11, 2026-12-24: top towing speed 88 km/h (55 mph), decided by the owner (DEC-030); climate line for two units (DEC-029).
+# Revision 11, 2026-12-24: top towing speed 88 km/h (55 mph), decided by the owner (DEC-030); climate line for two units (DEC-029); lowest hitch share 18%.
 meta: {project: TH-01, revision: 11, units: mm_kg_s, stage: Concept, date: 2026-12-24}
 
 limits:
@@ -16,7 +16,7 @@ limits:
   travel_height:    {value: 4110, unit: mm, max: 4110, owner: compliance, label: SOURCED, basis: most US states}
   overall_length:   {value: 8600, unit: mm, max: 8600, owner: chassis, label: SOURCED, basis: "owner decision DEC-012, 2026-12-24; front of the coupler to the rearmost light or trim"}
   tow_speed:        {value: 88, unit: km/h, max: 88, owner: chief, label: SOURCED, basis: "owner decision of 2026-12-24, 55 mph at most, DEC-030; was 105 km/h in the brief"}
-  tongue_fraction_min: {value: 0.17, unit: "-", owner: chassis, label: SIMULATED, basis: "least hitch share, at up to 88 km/h only and with at most 100 kg over the truck; 105 km/h is not supported; reports/gate-1/gooseneck-sway.md; concept level, DEC-020 and reports/gate-1/gooseneck.md; the corrected study was checked by its author only"}
+  tongue_fraction_min: {value: 0.18, unit: "-", owner: chassis, label: SIMULATED, basis: "was 0.17; raised by the later sway runs, provisional, in review, for this gooseneck only; least hitch share, at up to 88 km/h only and with at most 100 kg over the truck; 105 km/h is not supported; reports/gate-1/gooseneck-sway.md; concept level, DEC-020 and reports/gate-1/gooseneck.md; the corrected study was checked by its author only"}
   tongue_fraction_max: {value: 0.21, unit: "-", owner: chassis, label: CALCULATED, basis: "concept level, DEC-020 and reports/gate-1/gooseneck.md; the corrected study was checked by its author only"}
   mass_margin_pdr:  {value: 0.10, unit: "-", owner: chief, label: SOURCED, basis: owner brief}
 

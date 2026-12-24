@@ -2,9 +2,9 @@
 
 ## Unreleased, Concept stage
 
-- Top towing speed 55 mph (88 km/h), decided by the owner (DEC-030), was 105 km/h. `params/th01.yaml` revision 11 has it, and 15 kg for the second climate unit (DEC-029): likely 5,175 kg. New: hitch load measured before every trip, no chemicals at the power bay, harder rules for lost cooling and stale air, `safety/labels-and-manual.md`.
+- Top towing speed 55 mph (88 km/h), decided by the owner (DEC-030), was 105 km/h. `params/th01.yaml` revision 11 has it, and 15 kg for the second climate unit (DEC-029): likely 5,175 kg. New: hitch load measured before every trip, no chemicals at the power bay, two ways out of every sleeping area, harder rules for lost cooling and stale air, `safety/labels-and-manual.md`.
 - `params/th01.yaml` revision 10: the gooseneck's weights and places, concept level (DEC-020). The old bumper-pull's numbers are frozen in `reports/gate-1/params-bumper-pull.yaml`, and the studies made with them read that file.
-- Gate 1 verdict: go, with conditions; the part on weight is provisional (`reports/gate-1/closing.md`). All 18 top-level requirements have pass limits, 43 safety and legal ones added, hazard list from 28 to 49, compliance matrix from 27 to 35 rows, risk register re-ranked, `tests/test_requirements.py`.
+- Gate 1 verdict: go, with conditions; the part on weight is provisional (`reports/gate-1/closing.md`). All 18 top-level requirements have pass limits, 44 safety and legal ones added, hazard list from 28 to 49, compliance matrix from 27 to 35 rows, risk register re-ranked, `tests/test_requirements.py`.
 - Trailer type chosen for the new limit (DEC-020): gooseneck with a bed area over the truck, 8.6 m. Likely 5,160 kg, 57 kg short of the 10% rule. Study of five trailers in `sim/gooseneck/`. Nobody outside is contacted during design.
 - Concept water system (DEC-023): `water/`, `sim/water/`, `reports/gate-1/water-system.md`. Hot water needs about 2.2 kWh/day against 0.9 budgeted; revision 10 has it.
 - Two small 115 V climate units instead of one (DEC-029), about +15 kg. Gravity toilet with its own open cup and pump, waste tank 100 L (DEC-023). Shared numbers unchanged; values proposed.

@@ -108,7 +108,7 @@ OWNER_ROLE: Chassis and towing
 HAZARDS: HZ-15, HZ-25, HZ-29
 TITLE: Departure check
 STATEMENT: The departure check shall refuse to release the house when weight, hitch load, tanks or latches are wrong.
-PASS_LIMIT: It blocks when the total is over the lower of 12,500 lb and the rated weight of the frame in use, when an axle, tyre or hitch load is over its rating, when the hitch carries less than 17% or more than 21% of the weight, planned at 19%, when more than 100 kg rides over the truck beyond shell and frame, bed, bedding and lining included, by a weighed list, when any tank is above its travel level, when a latch or panel is open, or when a sensor is lost. All of twenty planted errors are caught. Weight error 2% or less and hitch load error 2% or less, each counted against the house: it blocks from 12,250 lb shown, and lets through a shown hitch share of about 17.7 to 20.2%.
+PASS_LIMIT: It blocks when the total is over the lower of 12,500 lb and the rated weight of the frame in use, when an axle, tyre or hitch load is over its rating, when the hitch carries less than 18% or more than 21% of the weight, planned at 19%, when more than 100 kg rides over the truck beyond shell and frame, bed, bedding and lining included, by a weighed list, when any tank is above its travel level, when a latch or panel is open, or when a sensor is lost. All of twenty planted errors are caught. Weight error 2% or less and hitch load error 2% or less, each counted against the house: it blocks from 12,250 lb shown, and lets through a shown hitch share of about 18.7 to 20.2%.
 PROOF: VT-01, VT-20, VT-16, then a check against a certified scale.
 BASIS: Hitch shares and the 100 kg SIMULATED, reports/gate-1/gooseneck-sway.md; the brief's 11 to 12% was for a bumper hitch. Errors and number of tests ASSUMED.
 STANDING: Not designed.
@@ -183,7 +183,7 @@ OWNER_ROLE: Safety
 HAZARDS: HZ-05, HZ-23
 TITLE: Time to get out of a fire
 STATEMENT: In any fire that starts in one place, everyone shall be able to leave alive.
-PASS_LIMIT: For fires in kitchen, battery box, power bay, bed and entrance: an alarm sounds at the pillow (75 dBA or more) and one way out stays below 60 °C and below 1,400 ppm carbon monoxide, with 3 m of sight, for three times the measured escape time and at least 3 minutes. People in the bathroom and asleep in the raised part, where smoke gathers first, are included, with an alarm in the raised part itself. Fire extinguisher 1-A:10-B:C within 610 mm of the door. Paper emergency card beside it.
+PASS_LIMIT: For fires in kitchen, battery box, power bay, bed and entrance: an alarm sounds at the pillow (75 dBA or more) and one way out stays below 60 °C and below 1,400 ppm carbon monoxide, with 3 m of sight, for three times the measured escape time and at least 3 minutes. People in the bathroom and asleep in the raised part, where smoke gathers first, are included, with one alarm inside the raised part and one just outside it, linked so that both sound. Fire extinguisher 1-A:10-B:C within 610 mm of the door. Paper emergency card beside it.
 PROOF: VT-14 fire model, then judgment by a fire engineer.
 BASIS: ASSUMED; extinguisher SOURCED from NFPA 1192 committee papers.
 STANDING: Not studied. The bathroom of floor plan B had one way out, and the raised bed of the gooseneck has none that is safe besides the stairs.
@@ -290,7 +290,7 @@ OWNER_ROLE: Structures
 HAZARDS: HZ-16, HZ-31
 TITLE: Wind when parked
 STATEMENT: The parked house and its ground panels shall withstand a storm. Ground anchors shall be fitted whenever the wind may pass 20 m/s.
-PASS_LIMIT: Empty house with tie-downs, gust of 45 m/s from the side: 1.5 or more against tipping and sliding. Anchors are fitted before the house is left alone or slept in, and always before a forecast gust of 20 m/s (45 mph) or more; the Arrival checklist asks for them and the house warns when the forecast passes that. Without anchors at 20 m/s: 1.5 or more, lift on the roof included. Ground panels standing open with nobody home: 2.0 or more on every fixing at 45 m/s.
+PASS_LIMIT: Empty house with tie-downs, gust of 45 m/s from the side: 1.5 or more against tipping and sliding. Anchors are fitted before the house is left alone or slept in, and always before a forecast gust of 20 m/s (45 mph) or more; the Arrival checklist asks for them and the house warns when the forecast passes that. One person releases every strap by hand, without tools, in 2 minutes or less, also while it is tight, and no strap can let go by itself. Without anchors at 20 m/s: 1.5 or more, lift on the roof included. Ground panels standing open with nobody home: 2.0 or more on every fixing at 45 m/s.
 PROOF: VT-07, design by a structural engineer, pull test of the anchors.
 BASIS: Wind and panel factor SOURCED, owner's brief. 1.5 ASSUMED. The 20 m/s is ASSUMED: tipping starts near 29 m/s, and wind force grows with the square, so 20 m/s leaves about 2.1 before lift on the roof is counted.
 STANDING: Not met: no anchors are designed. By hand sum a 45 m/s side wind pushes with about 90 kNm against 38 from the weight, and tipping starts near 29 m/s, sooner with lift on the roof (CALCULATED, provisional, under review).
@@ -608,9 +608,9 @@ OWNER_ROLE: Chassis and towing
 HAZARDS: HZ-25, HZ-48
 TITLE: Hitch load measured before every trip
 STATEMENT: Cargo shall follow a loading plan, and the hitch load shall be measured before every trip.
-PASS_LIMIT: The measured hitch load is 1,191 kg or less and 17 to 21% of the measured weight, counted against the house with the scale's error of 2% or less. The reading takes one person 5 minutes or less, also without the home server, and is written down before the house leaves. The loading plan at the entrance door gives the most cargo for each place, so that a full load by the plan, with 10% of it in the worst wrong place, keeps those limits. It never lets all cargo go to the front of the lower floor.
+PASS_LIMIT: The measured hitch load is 1,191 kg or less and 18 to 21% of the measured weight, counted against the house with the scale's error of 2% or less. The reading takes one person 5 minutes or less, also without the home server, and is written down before the house leaves. The loading plan at the entrance door gives the most cargo for each place, so that a full load by the plan, with 10% of it in the worst wrong place, keeps those limits. For the present gooseneck only, with the axles 5.85 m behind the pin: at most 140 kg (300 lb) more than planned at the front of the lower floor, or 90 kg (200 lb) more over the truck, never both. Another trailer needs its own figures.
 PROOF: VT-01, loading sums for every allowed case, then a certified scale.
-BASIS: Shares and 1,191 kg from the gooseneck study (DEC-020), concept level. Error and time ASSUMED.
+BASIS: 1,191 kg from the gooseneck study (DEC-020), concept level. The 18%, 140 and 90 kg SIMULATED for up to 12,500 lb, provisional, in review; they replace an earlier 17%. Error and time ASSUMED.
 STANDING: Not met: with the axles at 5.85 m all cargo at the front of the lower floor puts 1,213 kg on the hitch, 1,247 at full weight (SIMULATED, provisional). There is no loading plan and no way of measuring yet.
 RELATIONS:
 - TYPE: Parent
@@ -630,6 +630,21 @@ STANDING: Not met: in floor plan B the dosing machine sits below the power bay. 
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-40
+STATUS: Draft
+OWNER_ROLE: Safety
+HAZARDS: HZ-05, HZ-33
+TITLE: Two ways out of every sleeping area
+STATEMENT: Every sleeping area, the raised bed included, shall have two separate ways to the outside, each with a way down to the ground.
+PASS_LIMIT: Each bed meets SYS-011 by both ways, also with anchors, panels and truck in place. One fire anywhere, kitchen and power bay included, leaves one way clear: the two share no door, stairs or passage. Where the ground is more than 1.0 m below an opening, a ladder or steps that hold 1.5 kN are fixed or tied there, ready without tools. Each way passes three trials at full height, in the dark, by both adults one after the other. A bed that fails this is not slept in.
+PROOF: VT-14 escape simulation, then trials with a rescue line.
+BASIS: Two ways SOURCED, owner's brief and NFPA 1192 committee papers, not the published edition. Height, ladder load and trials ASSUMED.
+STANDING: Not met: the raised bed has only its stairs, and its window is more than 1.9 m above the road. No hatch or ladder is designed.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-011
 
 [REQUIREMENT]
 UID: LEG-01
