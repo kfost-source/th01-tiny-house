@@ -3,20 +3,23 @@
 # Every entry needs: value, unit, owner, label. Optional: min, max, basis.
 # Labels: MEASURED SIMULATED CALCULATED SOURCED ASSUMED.
 # Check with:  python params/check_params.py
-# Revision 8 puts in the redesigned axle mount, stronger axle tube and tyres (DEC-018). Revision 7 adds the backup heater and the kitchen duct (DEC-017) and the electricity of the rerun on floor plan B (DEC-007). Revision 6 applies the weight study (DEC-016). Revision 5 put in the sized chassis (DEC-015). Revision 4 added the floor plan (DEC-013). Revision 3 combined the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
+# Revision 9 raises the weight limit from 10,000 to 12,500 lb and keeps what the drawn frame was checked for as its own number (DEC-019). Revision 8 puts in the redesigned axle mount, stronger axle tube and tyres (DEC-018). Revision 7 adds the backup heater and the kitchen duct (DEC-017) and the electricity of the rerun on floor plan B (DEC-007). Revision 6 applies the weight study (DEC-016). Revision 5 put in the sized chassis (DEC-015). Revision 4 added the floor plan (DEC-013). Revision 3 combined the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
 # To rerun a study on it, set the environment variable TH01_PARAMS to that file.
 
-meta: {project: TH-01, revision: 8, units: mm_kg_s, stage: Concept, date: 2026-12-24}
+meta: {project: TH-01, revision: 9, units: mm_kg_s, stage: Concept, date: 2026-12-24}
 
 limits:
-  loaded_mass:      {value: 4536, unit: kg, max: 4536, owner: chief, label: SOURCED, basis: owner decision (10000 lb)}
-  target_mass:      {value: 4080, unit: kg, owner: chief, label: SOURCED, basis: owner target (9000 lb)}
+  loaded_mass:      {value: 5670, unit: kg, max: 5670, owner: chief, label: SOURCED, basis: "owner decision of 2026-12-24, 12500 lb with everything aboard, DEC-019; was 10000 lb. The pound figure rules"}
+  target_mass:      {value: 5103, unit: kg, max: 5103, owner: chief, label: CALCULATED, basis: "10% under the limit, 11250 lb, DEC-019; lighter tows farther and fits more trucks"}
   travel_width:     {value: 2438, unit: mm, max: 2438, owner: compliance, label: SOURCED, basis: "DEC-004; 96 in limit kept by some states, e.g. NY VTL 385; includes fenders and lamps"}
   travel_height:    {value: 4110, unit: mm, max: 4110, owner: compliance, label: SOURCED, basis: most US states}
   overall_length:   {value: 8600, unit: mm, max: 8600, owner: chassis, label: SOURCED, basis: "owner decision DEC-012, 2026-12-24; front of the coupler to the rearmost light or trim"}
   tongue_fraction_min: {value: 0.11, unit: "-", owner: chassis, label: ASSUMED}
   tongue_fraction_max: {value: 0.12, unit: "-", owner: chassis, label: ASSUMED}
   mass_margin_pdr:  {value: 0.10, unit: "-", owner: chief, label: SOURCED, basis: owner brief}
+
+chassis:
+  design_mass:      {value: 4536, unit: kg, max: 4536, owner: chassis, label: CALCULATED, basis: "ready-to-tow weight the drawn frame, axles and tyres were checked for, DEC-015 and DEC-018. Not the project limit. Raise it only with a frame that has been checked for more"}
 
 shell:
   body_length:      {value: 6700, unit: mm, owner: structures, label: ASSUMED}
