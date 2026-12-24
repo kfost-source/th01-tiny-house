@@ -37,10 +37,10 @@
 | Outside screens, position; wind | up/down, m/s | Climate to controls | Down before the heat, in for wind and travel (C) | Message; by hand |
 | Carbon dioxide at the bed | ppm | Climate to controls | "Open the hand vent"; also sounds when fan 1 stops (C) | Own battery alarm (C) |
 | Fresh-air fan turning | on/off, each fan | Climate to controls | Wakes people when it stops (C) | Counts as stopped |
-| Refrigerant in the garden | % of limit | Climate to **nobody** | Lamps off, fan on, doors open. Not in the control logic; climate is deciding | **M-02** |
+| Refrigerant in the garden | % of limit | Climate to relays outside the garden; which design builds them is open | Garden unit and both lamp banks off; air fans, bed fan, sensor and alarm stay on; doorway fan starts (climate's answer, not reviewed) | **M-02** |
 | Backup heater running | on/off | Climate to hood and shower fan | Fans blocked | **M-01** |
-| Carbon monoxide | alarm contact | Own device to backup heater and both air fans | Heater off within 60 s (SAF-23), both fans to full, by relay too (C) | Own battery alarm |
-| Smoke | alarm contact | Own device to controls | Both air fans off for 30 minutes; room unit off for at least 10, and until the smoke clears (C). **Against carbon monoxide: M-28** | Own battery alarm |
+| Carbon monoxide | alarm contact | Own device to backup heater and both air fans | Heater off within 60 s (SAF-23), both fans to full, by relay too (C), **unless there is smoke** (M-28). Blind to slow leaks: **M-29** | Own battery alarm |
+| Smoke | alarm contact | Own device to controls | Both air fans off **until a person resets them** (was 30 minutes); room unit off for at least 10 minutes and until the smoke clears (C), its return after a false alarm is open. Bed supply fan: open. Smoke wins over carbon monoxide; both alarms sound, everybody leaves. PROVISIONAL, **M-28** | Own battery alarm |
 | Gas | alarm contact | Battery box detector to bay fan and alarm, wired | Bay fan on | Alarm |
 | Load cells, departure contacts | kg, on/off | House to controls | Departure check (C) | Not ready to leave |
 

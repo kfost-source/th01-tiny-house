@@ -18,6 +18,7 @@ These sheets say what passes between two systems of the house, who owns it, and 
 | [Load list](loads.yaml) | First full list of electrical loads, with gaps for the owners to fill (M-13) |
 | [First tests](first-tests.md), [dead pipes](dead-pipes.md) | What the first tests of the plan gave |
 | [Test plan](test-plan.md) | How each connection and each safety point will be proven. **Draft** |
+| [Test procedures](test-procedures.md) | Steps for the first five: loss of cooling, stale air, smoke, carbon monoxide, drinking water. **Draft** |
 
 ## How to read them
 
