@@ -1,178 +1,178 @@
 site,inputs,case,start,out_mean,sun,cooling_kwh_day,house_kwh_day,room_high,rh_mean
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-01,35.69,8.55,7.37,10.65,28.71,43.44
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-02,35.66,8.58,7.39,10.67,28.71,43.72
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-03,35.25,8.73,7.18,10.45,28.69,43.64
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-04,35.32,8.69,7.23,10.5,28.72,43.32
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-05,35.42,8.67,7.26,10.53,28.72,43.29
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-06,35.48,8.55,7.31,10.59,28.7,43.11
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-07,35.26,8.49,7.15,10.41,28.68,43.29
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-08,35.46,8.16,7.33,10.61,28.66,44.18
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-09,36.04,7.63,7.83,11.15,28.67,45.5
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-10,36.44,7.19,8.2,11.56,28.67,46.51
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-11,36.99,7.35,8.54,11.93,28.7,46.85
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-12,37.22,7.7,8.62,12.01,28.7,46.74
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-13,37.34,8.09,8.69,12.09,28.71,46.26
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-14,37.4,7.87,8.75,12.15,28.73,46.26
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-15,37.62,7.78,8.9,12.32,28.73,46.32
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-16,38.09,7.71,9.39,12.86,28.77,46.59
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-17,38.64,8.0,9.7,13.18,28.81,46.79
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-18,39.06,8.18,9.78,13.28,28.82,46.76
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-19,38.84,8.2,9.43,12.9,28.81,45.5
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-20,38.15,7.93,8.77,12.18,28.79,45.54
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-21,37.3,7.71,8.31,11.68,28.64,46.14
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-22,37.21,7.51,8.16,11.51,28.66,46.95
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-23,37.63,7.63,8.53,11.91,28.71,47.13
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-24,38.32,7.65,8.81,12.22,28.71,46.21
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-25,38.34,7.78,8.84,12.25,28.66,46.45
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-26,37.86,7.6,8.54,11.92,28.65,46.4
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-27,37.11,7.33,8.16,11.51,28.61,47.17
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-28,36.63,6.6,7.64,10.95,28.61,47.24
-Phoenix,expected,"shut, room unit cools only above 28 C",2023-07-29,35.5,6.75,7.09,10.34,28.6,48.08
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-01,36.38,7.63,8.25,11.61,28.69,47.68
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-02,36.67,8.35,8.49,11.87,28.71,46.82
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-03,36.67,8.51,8.35,11.72,28.77,45.85
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-04,36.63,8.6,8.28,11.64,28.77,44.98
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-05,36.76,8.55,8.38,11.75,28.75,45.06
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-06,36.98,8.54,8.43,11.81,28.76,45.21
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-07,37.2,8.46,8.56,11.94,28.76,45.51
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-08,37.3,8.41,8.49,11.87,28.76,44.92
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-09,37.26,8.17,8.56,11.95,28.74,44.98
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-10,37.42,7.91,8.58,11.97,28.74,45.34
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-11,37.48,7.79,8.62,12.01,28.72,45.65
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-12,36.81,7.77,8.39,11.76,28.7,46.4
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-13,35.76,7.83,7.92,11.25,28.68,46.52
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-14,34.9,7.81,7.66,10.97,28.65,47.28
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-15,35.0,7.61,7.55,10.85,28.67,48.2
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-16,35.68,7.1,7.74,11.06,28.67,47.72
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-17,36.38,7.11,8.06,11.4,28.7,47.94
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-18,36.24,7.19,8.12,11.47,28.7,47.49
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-19,35.7,7.5,8.13,11.47,28.69,48.58
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-20,34.99,7.39,7.81,11.13,28.65,50.78
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-21,35.66,7.43,8.1,11.45,28.65,50.56
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-22,36.28,7.44,8.21,11.57,28.65,48.82
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-23,36.75,7.13,8.19,11.54,28.61,48.04
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-24,35.8,7.14,7.79,11.11,28.59,49.53
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-25,35.21,7.26,7.72,11.03,28.59,50.98
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-26,34.78,7.66,7.63,10.94,28.63,50.35
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-27,34.69,7.65,7.26,10.53,28.63,49.15
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-28,34.55,7.51,6.82,10.05,28.57,47.78
-Phoenix,expected,"shut, room unit cools only above 28 C",2024-07-29,34.1,7.39,6.49,9.7,28.52,48.19
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-01,34.7,7.54,7.42,10.7,28.68,47.96
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-02,33.09,7.66,6.6,9.81,28.62,48.82
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-03,32.52,8.11,6.47,9.67,28.61,49.06
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-04,33.81,8.31,7.02,10.27,28.67,47.18
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-05,35.1,8.17,7.54,10.83,28.67,46.69
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-06,36.12,8.15,7.99,11.33,28.7,46.27
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-07,36.96,8.0,8.34,11.7,28.72,46.2
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-08,37.48,8.09,8.6,12.0,28.72,45.94
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-09,37.04,8.13,8.51,11.9,28.72,46.03
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-10,35.77,8.28,8.0,11.33,28.7,46.23
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-11,34.65,8.04,7.26,10.53,28.65,46.9
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-12,34.09,7.82,6.76,9.98,28.62,46.25
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-13,34.09,7.48,6.64,9.85,28.62,46.43
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-14,32.57,6.99,5.79,8.92,28.59,48.5
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-15,32.01,6.81,5.66,8.78,28.53,50.78
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-16,32.08,7.03,5.8,8.94,28.63,51.93
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-17,33.38,7.69,6.65,9.87,28.63,49.33
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-18,33.04,6.35,6.02,9.18,28.61,47.33
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-19,32.47,6.17,5.54,8.65,28.54,47.33
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-20,31.8,5.94,5.28,8.37,28.54,48.75
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-21,31.96,7.7,5.58,8.69,28.55,48.75
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-22,32.0,8.13,5.46,8.57,28.63,48.47
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-23,32.62,8.44,5.68,8.81,28.64,45.5
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-24,33.07,8.42,5.89,9.03,28.64,44.39
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-25,33.52,8.18,6.03,9.19,28.62,44.29
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-26,34.12,8.26,6.31,9.5,28.66,44.32
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-27,34.71,8.29,6.69,9.91,28.66,45.06
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-28,34.84,8.36,6.92,10.16,28.63,45.87
-Phoenix,expected,"shut, room unit cools only above 28 C",2025-07-29,34.92,8.15,7.0,10.25,28.57,46.69
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-01,35.69,8.55,7.12,10.37,28.71,40.76
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-02,35.66,8.58,7.1,10.36,28.71,41.11
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-03,35.25,8.73,6.92,10.16,28.69,39.94
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-04,35.32,8.69,7.07,10.33,28.72,40.61
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-05,35.42,8.67,7.09,10.34,28.72,41.4
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-06,35.48,8.55,7.04,10.29,28.7,40.42
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-07,35.26,8.49,6.94,10.18,28.68,40.99
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-08,35.46,8.16,7.18,10.44,28.66,42.12
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-09,36.04,7.63,7.75,11.07,28.67,44.74
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-10,36.44,7.19,8.2,11.56,28.67,46.51
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-11,36.99,7.35,8.54,11.93,28.7,46.85
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-12,37.22,7.7,8.62,12.01,28.7,46.74
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-13,37.34,8.09,8.69,12.09,28.71,46.26
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-14,37.4,7.87,8.75,12.15,28.73,46.26
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-15,37.62,7.78,8.9,12.32,28.73,46.32
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-16,38.09,7.71,9.39,12.86,28.77,46.59
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-17,38.64,8.0,9.7,13.18,28.81,46.79
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-18,39.06,8.18,9.78,13.28,28.82,46.76
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-19,38.84,8.2,9.43,12.9,28.81,45.5
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-20,38.15,7.93,8.77,12.18,28.79,45.54
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-21,37.3,7.71,8.31,11.68,28.64,46.14
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-22,37.21,7.51,8.16,11.51,28.66,46.95
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-23,37.63,7.63,8.53,11.91,28.71,47.13
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-24,38.32,7.65,8.81,12.22,28.71,46.21
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-25,38.34,7.78,8.84,12.25,28.66,46.45
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-26,37.86,7.6,8.54,11.92,28.65,46.4
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-27,37.11,7.33,8.16,11.51,28.61,47.17
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-28,36.63,6.6,7.64,10.95,28.61,47.24
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-29,35.5,6.75,6.99,10.24,28.6,48.3
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-01,36.38,7.63,8.25,11.61,28.69,47.68
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-02,36.67,8.35,8.49,11.87,28.71,46.82
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-03,36.67,8.51,8.26,11.62,28.77,45.32
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-04,36.63,8.6,8.11,11.46,28.77,43.44
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-05,36.76,8.55,8.25,11.6,28.75,43.47
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-06,36.98,8.54,8.38,11.75,28.76,44.67
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-07,37.2,8.46,8.49,11.87,28.76,44.85
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-08,37.3,8.41,8.43,11.8,28.75,44.27
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-09,37.26,8.17,8.52,11.9,28.74,44.64
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-10,37.42,7.91,8.54,11.93,28.74,45.0
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-11,37.48,7.79,8.62,12.01,28.72,45.65
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-12,36.81,7.77,8.39,11.76,28.7,46.4
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-13,35.76,7.83,7.94,11.27,28.68,46.8
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-14,34.9,7.81,7.61,10.91,28.65,47.67
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-15,35.0,7.61,7.48,10.77,28.67,48.31
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-16,35.68,7.1,7.74,11.06,28.67,47.72
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-17,36.38,7.11,8.06,11.4,28.7,47.94
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-18,36.24,7.19,8.13,11.48,28.7,47.54
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-19,35.7,7.5,8.13,11.48,28.69,48.65
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-20,34.99,7.39,7.81,11.13,28.65,51.05
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-21,35.66,7.43,8.1,11.44,28.65,50.82
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-22,36.28,7.44,8.21,11.57,28.65,48.82
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-23,36.75,7.13,8.19,11.54,28.61,48.04
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-24,35.8,7.14,7.68,10.99,28.58,50.13
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-25,35.21,7.26,7.61,10.91,28.59,51.75
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-26,34.78,7.66,7.63,10.93,28.63,50.54
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-27,34.69,7.65,7.19,10.45,28.63,49.41
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-28,34.55,7.51,6.7,9.91,28.57,47.54
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-29,34.1,7.39,6.4,9.59,28.52,47.6
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-01,34.7,7.54,7.24,10.51,28.68,48.19
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-02,33.09,7.66,6.2,9.38,28.62,48.44
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-03,32.52,8.11,6.07,9.24,28.61,48.02
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-04,33.81,8.31,6.76,9.99,28.67,46.09
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-05,35.1,8.17,7.47,10.76,28.67,46.01
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-06,36.12,8.15,7.99,11.33,28.7,46.27
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-07,36.96,8.0,8.34,11.7,28.72,46.2
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-08,37.48,8.09,8.6,12.0,28.72,45.94
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-09,37.04,8.13,8.51,11.9,28.72,46.03
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-10,35.77,8.28,7.92,11.25,28.7,45.48
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-11,34.65,8.04,7.09,10.34,28.65,45.46
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-12,34.09,7.82,6.55,9.76,28.61,44.59
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-13,34.09,7.48,6.49,9.69,28.61,45.05
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-14,32.57,6.99,5.47,8.58,28.59,47.46
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-15,32.01,6.81,5.23,8.31,28.53,50.87
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-16,32.08,7.03,5.44,8.55,28.63,51.42
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-17,33.38,7.69,6.5,9.7,28.63,48.21
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-18,33.04,6.35,5.82,8.96,28.61,45.65
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-19,32.47,6.17,5.42,8.52,28.54,45.99
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-20,31.8,5.94,5.22,8.3,28.54,48.73
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-21,31.96,7.7,5.27,8.36,28.52,47.42
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-22,32.0,8.13,4.97,8.04,28.59,44.94
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-23,32.62,8.44,5.15,8.23,28.62,40.25
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-24,33.07,8.42,5.39,8.49,28.62,38.71
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-25,33.52,8.18,5.66,8.78,28.6,40.85
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-26,34.12,8.26,6.01,9.16,28.65,42.42
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-27,34.71,8.29,6.42,9.62,28.65,44.23
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-28,34.84,8.36,6.6,9.81,28.63,45.23
-Phoenix,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-29,34.92,8.15,6.75,9.98,28.57,45.9
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-01,35.69,8.55,8.41,11.79,28.9,39.18
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-02,35.66,8.58,8.41,11.78,28.9,39.78
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-03,35.25,8.73,8.22,11.58,28.88,39.47
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-04,35.32,8.69,8.28,11.65,28.9,38.81
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-05,35.42,8.67,8.33,11.7,28.9,38.65
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-06,35.48,8.55,8.35,11.72,28.88,38.79
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-07,35.26,8.49,8.17,11.52,28.86,38.8
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-08,35.46,8.16,8.27,11.63,28.83,40.69
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-09,36.04,7.63,8.66,12.06,28.85,43.48
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-10,36.44,7.19,8.96,12.38,28.85,45.49
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-11,36.99,7.35,9.32,12.77,28.89,45.81
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-12,37.22,7.7,9.42,12.89,28.89,45.65
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-13,37.34,8.09,9.51,12.98,28.89,45.2
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-14,37.4,7.87,9.55,13.03,28.91,45.23
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-15,37.62,7.78,9.7,13.19,28.91,45.39
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-16,38.09,7.71,10.22,13.75,28.96,45.6
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-17,38.64,8.0,10.56,14.12,29.02,45.7
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-18,39.06,8.18,10.68,14.26,29.02,45.31
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-19,38.84,8.2,10.32,13.86,29.0,43.95
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-20,38.15,7.93,9.66,13.14,28.98,44.01
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-21,37.3,7.71,9.16,12.6,28.83,44.87
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-22,37.21,7.51,9.02,12.44,28.8,45.54
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-23,37.63,7.63,9.38,12.84,28.86,45.83
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-24,38.32,7.65,9.63,13.11,28.86,45.08
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-25,38.34,7.78,9.68,13.17,28.85,45.13
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-26,37.86,7.6,9.33,12.79,28.83,45.35
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-27,37.11,7.33,8.94,12.36,28.79,46.0
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-28,36.63,6.6,8.39,11.76,28.79,45.85
+Phoenix,automatic,"shut, room unit cools only above 28 C",2023-07-29,35.5,6.75,7.87,11.2,28.78,46.18
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-01,36.38,7.63,9.06,12.49,28.88,46.18
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-02,36.67,8.35,9.33,12.78,28.89,45.5
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-03,36.67,8.51,9.24,12.69,28.96,44.06
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-04,36.63,8.6,9.2,12.65,28.96,42.64
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-05,36.76,8.55,9.29,12.74,28.94,42.94
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-06,36.98,8.54,9.34,12.79,28.95,43.36
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-07,37.2,8.46,9.47,12.93,28.95,43.53
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-08,37.3,8.41,9.42,12.89,28.94,42.71
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-09,37.26,8.17,9.46,12.93,28.92,42.96
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-10,37.42,7.91,9.47,12.93,28.92,43.57
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-11,37.48,7.79,9.47,12.93,28.9,44.12
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-12,36.81,7.77,9.22,12.67,28.88,44.85
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-13,35.76,7.83,8.7,12.1,28.86,45.21
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-14,34.9,7.81,8.43,11.81,28.83,45.85
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-15,35.0,7.61,8.32,11.68,28.84,46.72
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-16,35.68,7.1,8.49,11.87,28.84,46.43
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-17,36.38,7.11,8.82,12.23,28.88,46.6
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-18,36.24,7.19,8.9,12.32,28.88,46.15
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-19,35.7,7.5,8.99,12.42,28.87,46.12
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-20,34.99,7.39,8.67,12.07,28.82,47.17
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-21,35.66,7.43,8.96,12.38,28.8,47.18
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-22,36.28,7.44,8.99,12.42,28.8,47.34
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-23,36.75,7.13,9.0,12.42,28.75,46.29
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-24,35.8,7.14,8.64,12.03,28.73,46.49
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-25,35.21,7.26,8.58,11.97,28.72,47.24
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-26,34.78,7.66,8.45,11.83,28.77,47.84
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-27,34.69,7.65,8.09,11.43,28.76,47.01
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-28,34.55,7.51,7.65,10.96,28.71,45.6
+Phoenix,automatic,"shut, room unit cools only above 28 C",2024-07-29,34.1,7.39,7.38,10.66,28.68,45.54
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-01,34.7,7.54,8.24,11.6,28.86,46.0
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-02,33.09,7.66,7.43,10.71,28.79,46.41
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-03,32.52,8.11,7.3,10.57,28.78,46.87
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-04,33.81,8.31,7.83,11.15,28.85,45.79
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-05,35.1,8.17,8.35,11.72,28.85,45.44
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-06,36.12,8.15,8.8,12.21,28.89,45.12
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-07,36.96,8.0,9.18,12.62,28.92,44.87
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-08,37.48,8.09,9.46,12.93,28.92,44.48
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-09,37.04,8.13,9.35,12.81,28.9,44.67
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-10,35.77,8.28,8.79,12.2,28.89,45.14
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-11,34.65,8.04,8.08,11.42,28.82,45.31
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-12,34.09,7.82,7.56,10.86,28.79,44.45
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-13,34.09,7.48,7.43,10.71,28.79,44.62
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-14,32.57,6.99,6.67,9.89,28.76,45.47
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-15,32.01,6.81,6.58,9.79,28.69,46.44
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-16,32.08,7.03,6.74,9.96,28.8,47.44
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-17,33.38,7.69,7.47,10.76,28.8,47.21
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-18,33.04,6.35,6.78,10.01,28.78,45.45
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-19,32.47,6.17,6.3,9.48,28.67,45.12
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-20,31.8,5.94,6.11,9.28,28.67,45.66
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-21,31.96,7.7,6.45,9.65,28.69,45.8
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-22,32.0,8.13,6.4,9.59,28.78,44.84
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-23,32.62,8.44,6.64,9.85,28.78,41.65
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-24,33.07,8.42,6.87,10.1,28.78,40.34
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-25,33.52,8.18,7.01,10.25,28.76,40.38
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-26,34.12,8.26,7.28,10.55,28.81,40.47
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-27,34.71,8.29,7.61,10.91,28.8,42.33
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-28,34.84,8.36,7.77,11.08,28.77,43.98
+Phoenix,automatic,"shut, room unit cools only above 28 C",2025-07-29,34.92,8.15,7.84,11.16,28.72,44.84
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-01,35.69,8.55,8.25,11.6,28.9,34.99
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-02,35.66,8.58,8.23,11.58,28.89,35.95
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-03,35.25,8.73,8.06,11.41,28.87,34.69
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-04,35.32,8.69,8.21,11.57,28.9,34.56
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-05,35.42,8.67,8.23,11.59,28.9,36.05
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-06,35.48,8.55,8.14,11.49,28.88,35.47
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-07,35.26,8.49,8.01,11.35,28.86,35.66
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-08,35.46,8.16,8.16,11.51,28.84,37.92
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-09,36.04,7.63,8.61,12.0,28.85,42.49
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-10,36.44,7.19,8.96,12.38,28.85,45.49
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-11,36.99,7.35,9.32,12.77,28.89,45.81
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-12,37.22,7.7,9.42,12.89,28.89,45.65
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-13,37.34,8.09,9.51,12.98,28.89,45.2
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-14,37.4,7.87,9.55,13.03,28.91,45.23
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-15,37.62,7.78,9.7,13.19,28.91,45.39
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-16,38.09,7.71,10.22,13.75,28.96,45.6
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-17,38.64,8.0,10.56,14.12,29.02,45.7
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-18,39.06,8.18,10.68,14.26,29.02,45.31
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-19,38.84,8.2,10.32,13.86,29.0,43.95
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-20,38.15,7.93,9.66,13.14,28.98,44.01
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-21,37.3,7.71,9.16,12.6,28.83,44.87
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-22,37.21,7.51,9.02,12.44,28.8,45.54
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-23,37.63,7.63,9.38,12.84,28.86,45.83
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-24,38.32,7.65,9.63,13.11,28.86,45.08
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-25,38.34,7.78,9.68,13.17,28.85,45.13
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-26,37.86,7.6,9.33,12.79,28.83,45.35
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-27,37.11,7.33,8.94,12.36,28.79,46.0
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-28,36.63,6.6,8.39,11.76,28.79,45.85
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-29,35.5,6.75,7.79,11.11,28.78,46.52
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-01,36.38,7.63,9.03,12.46,28.87,45.89
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-02,36.67,8.35,9.3,12.75,28.89,45.2
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-03,36.67,8.51,9.17,12.61,28.96,43.34
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-04,36.63,8.6,9.07,12.5,28.96,40.74
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-05,36.76,8.55,9.18,12.62,28.94,40.93
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-06,36.98,8.54,9.3,12.76,28.95,42.23
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-07,37.2,8.46,9.42,12.89,28.95,42.76
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-08,37.3,8.41,9.38,12.84,28.94,41.93
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-09,37.26,8.17,9.43,12.9,28.92,42.57
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-10,37.42,7.91,9.44,12.9,28.92,43.18
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-11,37.48,7.79,9.44,12.91,28.9,43.88
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-12,36.81,7.77,9.22,12.67,28.88,44.85
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-13,35.76,7.83,8.74,12.14,28.86,45.47
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-14,34.9,7.81,8.4,11.78,28.82,46.22
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-15,35.0,7.61,8.25,11.61,28.84,46.82
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-16,35.68,7.1,8.49,11.87,28.84,46.35
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-17,36.38,7.11,8.82,12.23,28.88,46.6
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-18,36.24,7.19,8.93,12.35,28.88,46.26
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-19,35.7,7.5,9.02,12.45,28.87,46.22
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-20,34.99,7.39,8.7,12.09,28.82,47.68
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-21,35.66,7.43,9.0,12.42,28.8,47.74
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-22,36.28,7.44,8.99,12.42,28.8,47.34
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-23,36.75,7.13,9.0,12.42,28.75,46.29
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-24,35.8,7.14,8.57,11.96,28.73,47.71
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-25,35.21,7.26,8.54,11.93,28.72,48.68
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-26,34.78,7.66,8.46,11.84,28.77,48.09
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-27,34.69,7.65,8.02,11.36,28.76,47.27
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-28,34.55,7.51,7.57,10.87,28.71,45.01
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-29,34.1,7.39,7.3,10.58,28.68,44.6
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-01,34.7,7.54,8.05,11.39,28.86,46.44
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-02,33.09,7.66,6.99,10.24,28.79,46.52
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-03,32.52,8.11,6.87,10.1,28.78,46.19
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-04,33.81,8.31,7.56,10.86,28.85,44.44
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-05,35.1,8.17,8.28,11.64,28.85,44.46
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-06,36.12,8.15,8.8,12.21,28.89,45.12
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-07,36.96,8.0,9.18,12.62,28.92,44.87
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-08,37.48,8.09,9.46,12.93,28.92,44.48
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-09,37.04,8.13,9.35,12.81,28.9,44.67
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-10,35.77,8.28,8.71,12.11,28.89,44.36
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-11,34.65,8.04,7.89,11.22,28.82,43.66
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-12,34.09,7.82,7.35,10.63,28.78,42.51
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-13,34.09,7.48,7.26,10.53,28.78,42.23
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-14,32.57,6.99,6.43,9.62,28.76,44.79
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-15,32.01,6.81,6.2,9.38,28.68,47.96
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-16,32.08,7.03,6.38,9.57,28.8,48.45
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-17,33.38,7.69,7.31,10.59,28.8,45.85
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-18,33.04,6.35,6.6,9.81,28.78,43.12
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-19,32.47,6.17,6.19,9.37,28.67,43.15
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-20,31.8,5.94,6.1,9.26,28.67,45.79
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-21,31.96,7.7,6.22,9.4,28.66,44.51
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-22,32.0,8.13,5.92,9.07,28.74,40.74
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-23,32.62,8.44,6.13,9.3,28.77,36.08
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-24,33.07,8.42,6.46,9.65,28.77,33.39
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-25,33.52,8.18,6.74,9.96,28.74,35.72
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-26,34.12,8.26,7.08,10.34,28.8,37.69
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-27,34.71,8.29,7.42,10.7,28.8,40.56
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-28,34.84,8.36,7.51,10.8,28.77,43.07
+Phoenix,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-29,34.92,8.15,7.59,10.89,28.72,44.31
 Phoenix,hard,"shut, room unit cools only above 28 C",2023-07-01,35.69,8.55,10.65,14.22,30.33,44.49
 Phoenix,hard,"shut, room unit cools only above 28 C",2023-07-02,35.66,8.58,10.66,14.24,30.32,44.76
 Phoenix,hard,"shut, room unit cools only above 28 C",2023-07-03,35.25,8.73,10.48,14.04,29.99,44.72
@@ -347,180 +347,180 @@ Phoenix,hard,"windows open when it is cooler outside, room unit cools above 28 C
 Phoenix,hard,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-27,34.71,8.29,10.15,13.68,30.15,43.3
 Phoenix,hard,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-28,34.84,8.36,10.34,13.89,30.07,44.58
 Phoenix,hard,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-29,34.92,8.15,10.51,14.07,30.05,45.25
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-01,27.24,5.89,3.94,6.91,28.42,69.72
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-02,26.78,5.39,3.53,6.46,28.35,70.23
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-03,26.5,5.17,3.2,6.1,28.32,69.78
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-04,26.85,5.77,3.49,6.42,28.44,67.02
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-05,26.72,5.51,3.46,6.38,28.44,67.37
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-06,26.62,6.09,3.6,6.54,28.41,67.18
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-07,26.15,6.12,3.32,6.24,28.4,68.39
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-08,25.65,6.33,3.09,5.98,28.38,68.85
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-09,25.25,6.68,2.82,5.69,28.37,67.02
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-10,25.76,6.9,3.0,5.88,28.4,64.09
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-11,26.68,7.24,3.64,6.59,28.46,62.61
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-12,27.43,6.54,3.94,6.91,28.46,65.86
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-13,27.91,6.2,4.15,7.14,28.39,67.19
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-14,27.76,6.39,4.04,7.02,28.45,66.97
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-15,27.6,6.13,3.67,6.61,28.45,64.07
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-16,27.23,6.25,3.45,6.38,28.37,61.96
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-17,27.46,5.87,3.54,6.48,28.37,62.7
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-18,27.68,6.07,3.96,6.94,28.44,65.36
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-19,27.48,5.64,3.87,6.83,28.44,69.37
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-20,26.62,5.24,3.35,6.26,28.35,71.2
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-21,25.93,5.7,2.98,5.87,28.39,70.01
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-22,25.57,6.39,2.95,5.83,28.39,66.31
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-23,26.04,7.31,3.32,6.23,28.4,62.87
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-24,27.05,7.2,3.8,6.75,28.45,61.76
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-25,28.25,7.11,4.35,7.36,28.48,60.66
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-26,28.81,6.21,4.35,7.36,28.48,61.31
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-27,28.54,5.58,4.0,6.98,28.4,63.54
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-28,28.07,4.95,3.64,6.59,28.36,64.9
-Atlanta,expected,"shut, room unit cools only above 28 C",2023-07-29,27.87,5.88,3.76,6.72,28.36,64.69
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-01,29.13,6.29,4.43,7.45,28.5,61.71
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-02,28.96,5.94,4.16,7.15,28.52,61.9
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-03,29.61,5.71,4.83,7.88,28.52,63.99
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-04,29.61,5.37,4.85,7.91,28.5,66.24
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-05,29.15,5.12,4.52,7.55,28.49,67.88
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-06,29.0,5.33,4.44,7.46,28.43,67.94
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-07,29.06,5.63,4.48,7.5,28.43,67.69
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-08,28.29,6.2,4.31,7.32,28.42,66.75
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-09,27.78,6.76,3.88,6.85,28.42,63.21
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-10,28.08,7.43,4.11,7.1,28.49,58.24
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-11,29.43,7.49,4.73,7.77,28.51,54.87
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-12,30.64,7.21,5.29,8.39,28.54,54.42
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-13,30.59,6.54,5.18,8.26,28.54,56.44
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-14,29.86,6.17,4.8,7.85,28.46,60.04
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-15,28.76,5.48,4.17,7.16,28.45,63.82
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-16,28.11,5.52,4.05,7.03,28.43,65.57
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-17,27.35,4.57,3.46,6.39,28.43,67.84
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-18,26.44,4.04,3.09,5.99,28.36,69.43
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-19,25.7,3.33,2.32,5.14,28.29,72.18
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-20,25.68,3.96,2.39,5.22,28.31,72.09
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-21,26.23,4.67,2.64,5.49,28.31,71.63
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-22,26.64,5.02,2.94,5.82,28.31,70.69
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-23,26.39,4.71,2.84,5.71,28.3,71.91
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-24,26.07,4.76,2.58,5.43,28.3,72.03
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-25,25.73,4.61,2.57,5.41,28.3,71.65
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-26,25.65,4.21,2.44,5.27,28.3,72.24
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-27,25.62,4.04,2.49,5.33,28.31,73.63
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-28,25.82,4.53,2.65,5.51,28.31,74.26
-Atlanta,expected,"shut, room unit cools only above 28 C",2024-07-29,26.56,5.21,3.25,6.16,28.37,72.35
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-01,26.03,6.58,3.5,6.43,28.42,67.79
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-02,26.43,7.13,3.69,6.64,28.44,66.02
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-03,26.55,7.38,3.74,6.69,28.44,65.12
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-04,27.04,7.61,3.92,6.89,28.42,63.83
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-05,27.49,7.57,4.06,7.04,28.46,62.43
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-06,28.25,7.05,4.33,7.33,28.46,61.42
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-07,28.44,6.74,4.49,7.51,28.46,62.72
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-08,27.88,5.77,4.02,6.99,28.44,65.69
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-09,27.27,5.59,3.72,6.67,28.41,67.95
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-10,27.12,5.69,3.62,6.56,28.43,68.24
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-11,27.55,6.51,4.06,7.04,28.44,66.46
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-12,28.09,7.07,4.37,7.38,28.45,64.56
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-13,28.75,6.86,4.68,7.72,28.5,63.6
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-14,28.69,6.53,4.55,7.58,28.5,65.11
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-15,28.64,6.23,4.5,7.52,28.44,65.88
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-16,28.21,6.16,4.19,7.19,28.44,66.57
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-17,28.26,6.14,4.19,7.18,28.38,66.14
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-18,28.15,6.09,4.12,7.1,28.45,66.61
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-19,28.06,5.35,4.11,7.09,28.45,66.87
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-20,28.29,5.78,4.37,7.38,28.46,66.54
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-21,27.81,5.12,4.0,6.97,28.46,67.91
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-22,27.77,5.67,3.94,6.91,28.39,66.61
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-23,27.74,5.49,3.84,6.8,28.48,66.32
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-24,28.33,6.47,4.35,7.36,28.48,64.28
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-25,28.91,7.1,4.72,7.76,28.5,63.22
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-26,29.45,7.32,5.1,8.17,28.53,62.85
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-27,30.09,7.23,5.5,8.61,28.53,63.08
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-28,29.76,6.36,5.11,8.19,28.53,65.89
-Atlanta,expected,"shut, room unit cools only above 28 C",2025-07-29,29.1,6.09,4.69,7.73,28.46,67.5
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-01,27.24,5.89,3.07,5.97,28.34,75.37
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-02,26.78,5.39,2.6,5.45,28.29,75.39
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-03,26.5,5.17,2.25,5.07,28.29,74.23
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-04,26.85,5.77,2.59,5.44,28.33,70.74
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-05,26.72,5.51,2.56,5.41,28.33,71.37
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-06,26.62,6.09,2.63,5.49,28.31,71.68
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-07,26.15,6.12,2.32,5.15,28.34,73.65
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-08,25.65,6.33,2.02,4.82,28.34,74.04
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-09,25.25,6.68,1.71,4.48,28.34,70.66
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-10,25.76,6.9,1.88,4.66,28.31,66.81
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-11,26.68,7.24,2.6,5.45,28.36,64.95
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-12,27.43,6.54,2.98,5.87,28.36,69.28
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-13,27.91,6.2,3.32,6.23,28.33,71.17
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-14,27.76,6.39,3.26,6.17,28.36,70.07
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-15,27.6,6.13,2.78,5.65,28.36,66.55
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-16,27.23,6.25,2.51,5.35,28.32,64.51
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-17,27.46,5.87,2.57,5.42,28.34,65.08
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-18,27.68,6.07,3.09,5.98,28.34,68.58
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-19,27.48,5.64,3.05,5.94,28.34,74.31
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-20,26.62,5.24,2.45,5.29,28.3,76.07
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-21,25.93,5.7,2.0,4.8,28.27,75.12
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-22,25.57,6.39,1.84,4.62,28.29,70.22
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-23,26.04,7.31,2.16,4.97,28.31,65.79
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-24,27.05,7.2,2.7,5.56,28.35,64.41
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-25,28.25,7.11,3.4,6.32,28.39,62.52
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-26,28.81,6.21,3.5,6.43,28.39,63.46
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-27,28.54,5.58,3.21,6.12,28.38,66.04
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-28,28.07,4.95,2.84,5.71,28.34,67.47
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-29,27.87,5.88,2.94,5.82,28.34,67.37
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-01,29.13,6.29,3.68,6.63,28.49,62.97
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-02,28.96,5.94,3.36,6.28,28.5,63.23
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-03,29.61,5.71,4.12,7.11,28.5,66.62
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-04,29.61,5.37,4.25,7.25,28.49,69.11
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-05,29.15,5.12,3.91,6.88,28.45,70.92
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-06,29.0,5.33,3.83,6.79,28.41,71.44
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-07,29.06,5.63,3.86,6.82,28.41,71.47
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-08,28.29,6.2,3.54,6.48,28.4,70.02
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-09,27.78,6.76,2.93,5.81,28.38,65.54
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-10,28.08,7.43,3.05,5.94,28.39,59.63
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-11,29.43,7.49,3.79,6.75,28.43,55.77
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-12,30.64,7.21,4.55,7.57,28.5,55.15
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-13,30.59,6.54,4.51,7.53,28.5,57.43
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-14,29.86,6.17,4.11,7.1,28.44,61.07
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-15,28.76,5.48,3.39,6.32,28.35,66.26
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-16,28.11,5.52,3.22,6.13,28.34,69.19
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-17,27.35,4.57,2.64,5.49,28.34,71.87
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-18,26.44,4.04,2.22,5.04,28.33,74.31
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-19,25.7,3.33,1.43,4.18,28.26,77.46
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-20,25.68,3.96,1.47,4.22,28.27,77.48
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-21,26.23,4.67,1.75,4.52,28.27,77.1
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-22,26.64,5.02,2.08,4.89,28.27,75.87
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-23,26.39,4.71,1.95,4.74,28.27,77.28
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-24,26.07,4.76,1.66,4.43,28.27,77.14
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-25,25.73,4.61,1.63,4.39,28.27,76.94
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-26,25.65,4.21,1.51,4.26,28.27,78.19
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-27,25.62,4.04,1.56,4.31,28.26,80.25
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-28,25.82,4.53,1.71,4.48,28.26,80.93
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-29,26.56,5.21,2.34,5.16,28.34,78.61
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-01,26.03,6.58,2.57,5.41,28.39,73.22
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-02,26.43,7.13,2.75,5.62,28.39,70.68
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-03,26.55,7.38,2.73,5.59,28.33,68.91
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-04,27.04,7.61,2.95,5.83,28.33,67.16
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-05,27.49,7.57,3.06,5.95,28.35,65.59
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-06,28.25,7.05,3.41,6.34,28.37,64.33
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-07,28.44,6.74,3.66,6.61,28.37,66.06
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-08,27.88,5.77,3.22,6.13,28.36,69.31
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-09,27.27,5.59,2.9,5.77,28.33,72.27
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-10,27.12,5.69,2.76,5.63,28.32,72.91
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-11,27.55,6.51,3.21,6.11,28.36,70.8
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-12,28.09,7.07,3.5,6.44,28.38,68.15
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-13,28.75,6.86,3.86,6.82,28.42,66.89
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-14,28.69,6.53,3.71,6.66,28.42,68.37
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-15,28.64,6.23,3.72,6.67,28.38,69.08
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-16,28.21,6.16,3.41,6.33,28.36,70.28
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-17,28.26,6.14,3.43,6.35,28.36,69.96
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-18,28.15,6.09,3.38,6.3,28.38,70.6
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-19,28.06,5.35,3.41,6.33,28.38,70.69
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-20,28.29,5.78,3.66,6.61,28.37,70.18
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-21,27.81,5.12,3.27,6.18,28.37,71.6
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-22,27.77,5.67,3.14,6.04,28.34,70.29
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-23,27.74,5.49,3.07,5.96,28.39,69.78
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-24,28.33,6.47,3.52,6.45,28.39,66.97
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-25,28.91,7.1,3.92,6.88,28.41,66.16
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-26,29.45,7.32,4.35,7.35,28.47,65.3
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-27,30.09,7.23,4.84,7.89,28.48,65.29
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-28,29.76,6.36,4.48,7.5,28.48,68.54
-Atlanta,expected,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-29,29.1,6.09,4.03,7.0,28.43,70.69
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-01,27.24,5.89,5.06,8.13,28.53,58.89
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-02,26.78,5.39,4.67,7.71,28.44,58.97
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-03,26.5,5.17,4.33,7.33,28.44,58.62
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-04,26.85,5.77,4.6,7.63,28.56,56.46
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-05,26.72,5.51,4.52,7.54,28.56,56.95
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-06,26.62,6.09,4.62,7.65,28.53,57.19
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-07,26.15,6.12,4.31,7.31,28.52,58.38
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-08,25.65,6.33,4.06,7.04,28.51,58.78
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-09,25.25,6.68,3.78,6.74,28.5,57.61
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-10,25.76,6.9,4.01,6.99,28.54,55.02
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-11,26.68,7.24,4.71,7.75,28.58,53.79
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-12,27.43,6.54,5.09,8.17,28.58,55.77
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-13,27.91,6.2,5.33,8.42,28.48,56.62
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-14,27.76,6.39,5.13,8.2,28.56,56.74
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-15,27.6,6.13,4.72,7.76,28.56,55.04
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-16,27.23,6.25,4.46,7.48,28.5,53.55
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-17,27.46,5.87,4.67,7.7,28.5,53.54
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-18,27.68,6.07,5.12,8.2,28.55,55.38
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-19,27.48,5.64,5.06,8.13,28.55,57.99
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-20,26.62,5.24,4.4,7.42,28.44,59.85
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-21,25.93,5.7,3.94,6.91,28.52,59.82
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-22,25.57,6.39,3.84,6.8,28.52,57.56
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-23,26.04,7.31,4.26,7.26,28.53,54.72
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-24,27.05,7.2,4.78,7.83,28.58,53.88
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-25,28.25,7.11,5.35,8.45,28.61,52.95
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-26,28.81,6.21,5.36,8.46,28.61,53.29
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-27,28.54,5.58,5.04,8.11,28.54,54.67
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-28,28.07,4.95,4.67,7.7,28.5,55.48
+Atlanta,automatic,"shut, room unit cools only above 28 C",2023-07-29,27.87,5.88,4.73,7.77,28.51,56.01
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-01,29.13,6.29,5.54,8.65,28.64,53.05
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-02,28.96,5.94,5.3,8.39,28.67,52.91
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-03,29.61,5.71,6.02,9.18,28.67,53.96
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-04,29.61,5.37,6.1,9.27,28.64,55.01
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-05,29.15,5.12,5.76,8.9,28.6,56.37
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-06,29.0,5.33,5.66,8.78,28.57,56.87
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-07,29.06,5.63,5.67,8.8,28.57,56.93
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-08,28.29,6.2,5.38,8.48,28.54,56.66
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-09,27.78,6.76,4.94,8.0,28.55,54.96
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-10,28.08,7.43,5.17,8.25,28.62,51.65
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-11,29.43,7.49,5.8,8.94,28.63,49.0
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-12,30.64,7.21,6.4,9.59,28.67,48.45
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-13,30.59,6.54,6.22,9.4,28.67,50.0
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-14,29.86,6.17,5.86,9.0,28.57,52.17
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-15,28.76,5.48,5.19,8.28,28.57,54.98
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-16,28.11,5.52,5.08,8.15,28.55,56.2
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-17,27.35,4.57,4.45,7.46,28.54,57.85
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-18,26.44,4.04,4.02,7.0,28.47,59.39
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-19,25.7,3.33,3.26,6.17,28.41,61.15
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-20,25.68,3.96,3.39,6.31,28.44,60.98
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-21,26.23,4.67,3.69,6.64,28.44,60.65
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-22,26.64,5.02,4.0,6.98,28.43,59.91
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-23,26.39,4.71,3.87,6.83,28.43,60.78
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-24,26.07,4.76,3.66,6.61,28.42,60.58
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-25,25.73,4.61,3.59,6.53,28.43,60.39
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-26,25.65,4.21,3.47,6.4,28.42,60.7
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-27,25.62,4.04,3.47,6.4,28.4,62.4
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-28,25.82,4.53,3.71,6.66,28.42,62.93
+Atlanta,automatic,"shut, room unit cools only above 28 C",2024-07-29,26.56,5.21,4.37,7.38,28.5,61.14
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-01,26.03,6.58,4.5,7.53,28.56,58.02
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-02,26.43,7.13,4.7,7.74,28.56,56.65
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-03,26.55,7.38,4.76,7.8,28.56,55.95
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-04,27.04,7.61,4.94,8.0,28.55,55.26
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-05,27.49,7.57,5.08,8.16,28.59,54.21
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-06,28.25,7.05,5.37,8.47,28.59,53.26
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-07,28.44,6.74,5.54,8.66,28.59,54.01
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-08,27.88,5.77,5.08,8.15,28.56,55.79
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-09,27.27,5.59,4.77,7.81,28.52,57.57
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-10,27.12,5.69,4.68,7.72,28.55,57.85
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-11,27.55,6.51,5.08,8.15,28.56,57.19
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-12,28.09,7.07,5.43,8.54,28.58,55.81
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-13,28.75,6.86,5.76,8.89,28.63,55.03
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-14,28.69,6.53,5.7,8.83,28.63,55.44
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-15,28.64,6.23,5.63,8.75,28.55,55.81
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-16,28.21,6.16,5.31,8.4,28.55,56.52
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-17,28.26,6.14,5.26,8.35,28.52,56.46
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-18,28.15,6.09,5.25,8.34,28.57,56.47
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-19,28.06,5.35,5.21,8.29,28.57,56.48
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-20,28.29,5.78,5.5,8.61,28.58,56.3
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-21,27.81,5.12,5.03,8.1,28.58,57.32
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-22,27.77,5.67,5.01,8.08,28.51,56.5
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-23,27.74,5.49,4.87,7.92,28.6,56.92
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-24,28.33,6.47,5.45,8.55,28.6,55.06
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-25,28.91,7.1,5.85,8.99,28.62,54.57
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-26,29.45,7.32,6.29,9.47,28.64,53.75
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-27,30.09,7.23,6.73,9.95,28.64,53.54
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-28,29.76,6.36,6.34,9.53,28.64,55.31
+Atlanta,automatic,"shut, room unit cools only above 28 C",2025-07-29,29.1,6.09,5.86,9.01,28.57,56.81
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-01,27.24,5.89,4.0,6.97,28.46,69.79
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-02,26.78,5.39,3.55,6.49,28.41,69.26
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-03,26.5,5.17,3.15,6.04,28.41,68.16
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-04,26.85,5.77,3.44,6.36,28.44,64.71
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-05,26.72,5.51,3.35,6.27,28.44,65.3
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-06,26.62,6.09,3.42,6.34,28.43,65.75
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-07,26.15,6.12,3.11,6.0,28.46,67.77
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-08,25.65,6.33,2.82,5.7,28.46,68.29
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-09,25.25,6.68,2.5,5.34,28.45,65.15
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-10,25.76,6.9,2.72,5.58,28.44,61.12
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-11,26.68,7.24,3.44,6.37,28.47,59.74
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-12,27.43,6.54,3.92,6.89,28.47,63.42
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-13,27.91,6.2,4.23,7.23,28.46,65.51
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-14,27.76,6.39,4.11,7.1,28.46,64.56
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-15,27.6,6.13,3.6,6.54,28.46,61.44
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-16,27.23,6.25,3.31,6.23,28.44,59.47
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-17,27.46,5.87,3.48,6.41,28.46,59.8
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-18,27.68,6.07,3.97,6.94,28.46,63.32
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-19,27.48,5.64,3.94,6.91,28.45,68.86
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-20,26.62,5.24,3.26,6.17,28.4,70.63
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-21,25.93,5.7,2.81,5.67,28.39,69.61
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-22,25.57,6.39,2.61,5.46,28.42,64.86
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-23,26.04,7.31,2.96,5.84,28.44,60.76
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-24,27.05,7.2,3.52,6.46,28.49,59.74
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-25,28.25,7.11,4.25,7.25,28.54,58.35
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-26,28.81,6.21,4.33,7.34,28.54,59.23
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-27,28.54,5.58,3.99,6.96,28.53,61.63
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-28,28.07,4.95,3.57,6.51,28.48,62.56
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2023-07-29,27.87,5.88,3.64,6.58,28.48,62.75
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-01,29.13,6.29,4.56,7.58,28.64,58.5
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-02,28.96,5.94,4.26,7.26,28.65,58.42
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-03,29.61,5.71,5.04,8.11,28.65,62.02
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-04,29.61,5.37,5.2,8.28,28.63,63.96
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-05,29.15,5.12,4.85,7.91,28.54,65.33
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-06,29.0,5.33,4.76,7.8,28.55,65.7
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-07,29.06,5.63,4.74,7.78,28.55,66.28
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-08,28.29,6.2,4.32,7.33,28.53,65.22
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-09,27.78,6.76,3.74,6.69,28.5,60.89
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-10,28.08,7.43,3.97,6.94,28.51,55.22
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-11,29.43,7.49,4.78,7.83,28.55,51.7
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-12,30.64,7.21,5.54,8.66,28.62,51.37
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-13,30.59,6.54,5.38,8.48,28.62,54.03
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-14,29.86,6.17,4.93,7.99,28.55,57.42
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-15,28.76,5.48,4.18,7.17,28.47,61.73
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-16,28.11,5.52,3.99,6.96,28.46,64.27
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-17,27.35,4.57,3.4,6.33,28.46,66.69
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-18,26.44,4.04,2.93,5.81,28.45,68.93
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-19,25.7,3.33,2.19,5.0,28.35,71.55
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-20,25.68,3.96,2.23,5.05,28.39,71.23
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-21,26.23,4.67,2.55,5.39,28.4,70.91
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-22,26.64,5.02,2.9,5.78,28.4,69.97
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-23,26.39,4.71,2.83,5.7,28.39,71.78
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-24,26.07,4.76,2.56,5.41,28.38,71.4
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-25,25.73,4.61,2.48,5.32,28.38,71.13
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-26,25.65,4.21,2.3,5.13,28.38,72.48
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-27,25.62,4.04,2.34,5.17,28.37,74.73
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-28,25.82,4.53,2.52,5.36,28.36,75.23
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2024-07-29,26.56,5.21,3.18,6.08,28.46,72.5
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-01,26.03,6.58,3.42,6.34,28.52,67.37
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-02,26.43,7.13,3.57,6.5,28.51,65.15
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-03,26.55,7.38,3.52,6.46,28.46,63.49
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-04,27.04,7.61,3.74,6.69,28.46,61.91
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-05,27.49,7.57,3.9,6.86,28.49,60.52
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-06,28.25,7.05,4.29,7.29,28.49,59.57
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-07,28.44,6.74,4.53,7.55,28.49,61.34
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-08,27.88,5.77,4.06,7.04,28.48,63.79
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-09,27.27,5.59,3.71,6.66,28.45,66.35
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-10,27.12,5.69,3.56,6.5,28.45,66.7
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-11,27.55,6.51,4.01,6.98,28.5,65.64
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-12,28.09,7.07,4.33,7.34,28.52,63.46
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-13,28.75,6.86,4.7,7.74,28.52,62.53
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-14,28.69,6.53,4.57,7.59,28.52,63.79
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-15,28.64,6.23,4.55,7.58,28.48,64.43
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-16,28.21,6.16,4.24,7.24,28.46,65.35
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-17,28.26,6.14,4.23,7.22,28.49,64.86
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-18,28.15,6.09,4.21,7.2,28.49,65.44
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-19,28.06,5.35,4.23,7.23,28.48,65.55
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-20,28.29,5.78,4.5,7.52,28.49,65.21
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-21,27.81,5.12,4.01,6.99,28.49,66.33
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-22,27.77,5.67,3.91,6.88,28.47,64.95
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-23,27.74,5.49,3.8,6.76,28.49,64.67
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-24,28.33,6.47,4.32,7.33,28.49,62.28
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-25,28.91,7.1,4.77,7.81,28.54,61.65
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-26,29.45,7.32,5.28,8.37,28.58,60.69
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-27,30.09,7.23,5.8,8.94,28.59,60.91
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-28,29.76,6.36,5.41,8.51,28.59,63.57
+Atlanta,automatic,"windows open when it is cooler outside, room unit cools above 28 C",2025-07-29,29.1,6.09,4.91,7.97,28.53,65.65
 Atlanta,hard,"shut, room unit cools only above 28 C",2023-07-01,27.24,5.89,6.99,10.23,28.86,62.32
 Atlanta,hard,"shut, room unit cools only above 28 C",2023-07-02,26.78,5.39,6.47,9.67,28.82,62.49
 Atlanta,hard,"shut, room unit cools only above 28 C",2023-07-03,26.5,5.17,6.02,9.18,28.74,62.14
