@@ -40,6 +40,16 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 3. Confirm the backup heater's listing. Choose foam and fire barrier for the battery box: 34 mm is there for both. The shell study must let the floor carry the frame's sideways shear.
 4. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
 
+## Water system, concept (2026-12-24)
+
+- **Result (DEC-023):** pump and pressure tank, 15 L heater held at 60 °C, holding tanks, and an open drop through air wherever drinking water meets other water. A test fails if a pipe on the drawing joins the two. Parts fit the present 156 kg. Pipe routes and tank places wait for the new layout.
+- **Shower:** 12 L each. The loop that reuses one person's own water is a later module, locked off until germ tests pass.
+- **Tanks:** keep 200 L, about 3 days. 300 L gives 4.7 days for 25 kg more on the road and 125 kg parked: leave room for it.
+- **Proposed shared numbers, not entered:** `hot_water` 0.9 to 2.2 kWh/day; 20 L a week of old nutrient water.
+- **Not met or not shown:** draining the whole house in one action, automatic flushing of every tap, any leak shut within 60 seconds (SYS-009), full emptying before frost, clean water in the loop.
+- **Files:** `reports/gate-1/water-system.md`, `water/`, `sim/water/`, `tests/test_water.py`.
+- **Checked:** by a separate reviewer, 13 findings, acted on or stated; the corrections were not reviewed again. No physical test.
+
 ## Backup heater and extraction (2026-12-24)
 
 - **Result:** a 3.5 kW diesel air heater in a steel housing under the floor, with its own battery and 5 L of fuel; hood 95 L/s and shower fan 25 L/s straight outdoors. 29 kg in all.

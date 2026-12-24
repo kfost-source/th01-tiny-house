@@ -34,6 +34,6 @@ tanks:                  # fresh, grey, waste, L
   - [400, 230, 155]
   - [500, 285, 190]
 tank_kg_per_l: {shell: 0.070, straps: 0.027, frost_cover: 0.06}     # shell and straps from sim/weight/savings.yaml, cover (12 kg on 200 L) from layout/uncounted.csv; ASSUMED
-house: {provisional_kg: 5007, cap_kg: 5670, margin: 0.10}           # coordinator's figure for the gooseneck, 2026-12-24, provisional
+house: {provisional_kg: 5160, cap_kg: 5670, margin: 0.10}           # likely weight of the gooseneck, DEC-020, provisional
 reuse: {saves_l_day: 5, kg: 25}      # small greywater plant for toilet and cleaning, reports/gate-1/weight-savings.md
 old_nutrient_l_week: 20              # nutrient water thrown away and replaced with drinking water, ASSUMED, in no tank sum before

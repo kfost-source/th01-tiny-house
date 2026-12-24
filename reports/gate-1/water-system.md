@@ -92,15 +92,15 @@ A capped port stays on the grey tank. Untreated greywater may be kept for reuse 
 
 | Drinking / grey / waste, L | Days, garden closed / vented | Road, tanks empty as planned | Road, drinking tank full | Parked: extra | Parked, every tank full | Filling at 10 L/min |
 | --- | --- | --- | --- | --- | --- | --- |
-| **200 / 120 / 80** | 3.2 / 2.9 | 5,007 kg, 11.7% | **5,177 kg** | 0 | 5,507 kg | 20 min |
-| 260 / 150 / 105 | 4.1 / 3.8 | +14 kg, 11.4% | 5,251 kg | +74 kg | 5,636 kg | 26 min |
-| **300 / 175 / 120** | 4.7 / 4.4 | +25 kg, 11.3% | 5,302 kg | +125 kg | 5,727 kg | 30 min |
-| 400 / 230 / 155 | 6.2 / 5.8 | +48 kg, 10.8% | 5,425 kg | +248 kg | 5,940 kg | 40 min |
-| 500 / 285 / 190 | 7.6 / 7.3 | +72 kg, 10.4% | 5,549 kg | +372 kg | 6,154 kg | 50 min |
+| **200 / 120 / 80** | 3.2 / 2.9 | 5,160 kg, 9.0% | 5,330 kg | 0 | 5,660 kg | 20 min |
+| 260 / 150 / 105 | 4.1 / 3.8 | +14 kg, 8.7% | 5,404 kg | +74 kg | 5,789 kg | 26 min |
+| **300 / 175 / 120** | 4.7 / 4.4 | +25 kg, 8.6% | 5,455 kg | +125 kg | 5,880 kg | 30 min |
+| 400 / 230 / 155 | 6.2 / 5.8 | +48 kg, 8.1% | 5,578 kg | +248 kg | 6,093 kg | 40 min |
+| 500 / 285 / 190 | 7.6 / 7.3 | +72 kg, 7.7% | 5,702 kg | +372 kg | 6,307 kg | 50 min |
 
-CALCULATED on the provisional gooseneck weight of 5,007 kg, which includes 30 L of drinking and 25 L of garden water. The cap is 5,670 kg, 10% margin is 5,103 kg. **With a full drinking tank every size breaks the 10% margin on the road**, though not the cap. Every extra day needs 120 L of tanks, because used water needs room too, and about 15 kg on the road. "Parked: extra" compares full drinking tanks. "Every tank full" cannot come from one fill, but it can happen after a refill without emptying, so jacks and frame must carry it.
+CALCULATED on the likely gooseneck weight of 5,160 kg (DEC-020), which includes 30 L of drinking and 25 L of garden water. The cap is 5,670 kg, 10% margin is 5,103 kg. **The house already misses the 10% margin by 57 kg**, so any added water makes that worse. A full 200 L drinking tank on the road stays under the cap with 6% left; a full 500 L tank goes over it. Every extra day needs 120 L of tanks, because used water needs room too, and about 15 kg on the road. "Parked: extra" compares full drinking tanks. "Every tank full" cannot come from one fill, but it can happen after a refill without emptying, so jacks and frame must carry it.
 
-- **Recommendation:** build 200 / 120 / 80 and ask the floor plan to leave room for 300 / 175 / 120. About 95 kg is left for all systems together, and 25 of it should go to water only if nothing for safety needs it.
+- **Recommendation:** build 200 / 120 / 80 and ask the floor plan to leave room for 300 / 175 / 120. The 25 kg should be spent only after the house is back inside its 10% margin.
 - **Old nutrient water** was in no sum before. At 20 L a week (ASSUMED), thrown out and replaced, it costs 0.15 days. That is why 200 L gives 3.2 days here and 3.3 in the moisture report.
 - **Two kinds of refill:** the table assumes the garden's water comes back. In dry air with the vent open it is the right-hand figure.
 
