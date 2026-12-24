@@ -1,0 +1,581 @@
+[DOCUMENT]
+TITLE: TH-01 safety and legal requirements
+
+[GRAMMAR]
+ELEMENTS:
+- TAG: REQUIREMENT
+  FIELDS:
+  - TITLE: UID
+    TYPE: String
+    REQUIRED: True
+  - TITLE: STATUS
+    TYPE: String
+    REQUIRED: True
+  - TITLE: OWNER_ROLE
+    TYPE: String
+    REQUIRED: True
+  - TITLE: HAZARDS
+    TYPE: String
+    REQUIRED: False
+  - TITLE: TITLE
+    TYPE: String
+    REQUIRED: True
+  - TITLE: STATEMENT
+    TYPE: String
+    REQUIRED: True
+  - TITLE: PASS_LIMIT
+    TYPE: String
+    REQUIRED: True
+  - TITLE: PROOF
+    TYPE: String
+    REQUIRED: True
+  - TITLE: BASIS
+    TYPE: String
+    REQUIRED: True
+  - TITLE: STANDING
+    TYPE: String
+    REQUIRED: True
+  - TITLE: COMMENT
+    TYPE: String
+    REQUIRED: False
+  RELATIONS:
+  - TYPE: Parent
+
+[REQUIREMENT]
+UID: SAF-01
+STATUS: Draft
+OWNER_ROLE: Electrical power
+HAZARDS: HZ-01, HZ-23
+TITLE: Battery fire stays in its box
+STATEMENT: A battery cell that overheats shall not set fire to the next pack or send gas or flame into the rooms.
+PASS_LIMIT: Maker's fire test of the chosen pack (UL 9540A or equal): no spread from pack to pack. In the box model and test: gas indoors stays below 25% of its lower explosive limit, carbon monoxide below 50 ppm and hydrogen fluoride below 3 ppm for 30 minutes, the floor above the box below 60 °C for 30 minutes. No vent within 1 m of an exit, and none whose modelled gas or flame jet reaches the way out.
+PROOF: VT-14, supplier test report, then a test of the box.
+BASIS: ASSUMED. A fire engineer must set the final limits.
+STANDING: Not studied. 34 mm is there for foam and barrier together.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-02
+STATUS: Draft
+OWNER_ROLE: Electrical power
+HAZARDS: HZ-01
+TITLE: Battery protects itself
+STATEMENT: The battery shall refuse to charge when frozen and disconnect on a fault, without the home server.
+PASS_LIMIT: No charging with any cell below 0 °C. Over-voltage, under-voltage, over-current, over-temperature and short circuit each open the disconnect within the pack maker's own limit, ten out of ten times, with the server off.
+PROOF: VT-16, supplier data, then fault injection.
+BASIS: ASSUMED.
+STANDING: Not studied.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-03
+STATUS: Draft
+OWNER_ROLE: Chassis and towing
+HAZARDS: HZ-02
+TITLE: Stable on the road
+STATEMENT: The house shall stop swinging by itself after a lane change, a gust or a passing truck.
+PASS_LIMIT: At 105 km/h, in every loading the departure check lets through, with 10% of the cargo in the wrong place, after each of the three disturbances and with stability control switched off: 5% or less of the first swing is left after three cycles.
+PROOF: VT-05, then a road test by a specialist.
+BASIS: SOURCED, owner's brief for speed and loading. The 5% is the project's reading of 'dies out'.
+STANDING: Not met. It holds at 88 km/h in simulation, the last chassis run with a sudden turn only; gust and passing truck were run on earlier weights. Not run for the heavier house or a gooseneck. Until 105 is met: 88 km/h limit on a placard at the coupler and a speed warning in the cab.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-001
+
+[REQUIREMENT]
+UID: SAF-04
+STATUS: Draft
+OWNER_ROLE: Chassis and towing
+HAZARDS: HZ-02, HZ-37
+TITLE: Brakes
+STATEMENT: The trailer shall brake on every wheel and stop by itself if it breaks away.
+PASS_LIMIT: Brakes on every wheel. Truck and house at full weight stop from 32 km/h (20 mph) within 12.2 m (40 ft). When the breakaway cable is pulled all brakes act at once and hold for 15 minutes or more, from their own battery.
+PROOF: Calculation, then a brake test.
+BASIS: SOURCED, 49 CFR 393.42, 393.43 and 393.52. Those rules bind commercial vehicles; used here as the design limit.
+STANDING: Not studied. Brake size for 12,500 lb is open.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-001
+
+[REQUIREMENT]
+UID: SAF-05
+STATUS: Draft
+OWNER_ROLE: Chassis and towing
+HAZARDS: HZ-15, HZ-25, HZ-29
+TITLE: Departure check
+STATEMENT: The departure check shall refuse to release the house when weight, hitch load, tanks or latches are wrong.
+PASS_LIMIT: It blocks when the total is over the lower of 12,500 lb and the rated weight of the frame in use, when an axle, tyre or hitch load is over its rating, when the hitch load is outside its share of the weight (bumper hitch below 10 or above 15%, planned at 11 to 12%; gooseneck below 17 or above 21%, planned at 19%), when any tank is above its travel level, when a latch or panel is open, or when a sensor is lost. All of twenty planted errors are caught. Weight error 2% or less and hitch load error 5% or less, and each error is counted against the house: at 12,500 lb it blocks from 12,250 lb shown.
+PROOF: VT-01, VT-20, VT-16, then a check against a certified scale.
+BASIS: Bumper hitch shares SOURCED, owner's brief. Gooseneck shares CALCULATED, DEC-020. Errors and number of tests ASSUMED.
+STANDING: Not designed.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-001
+
+[REQUIREMENT]
+UID: SAF-06
+STATUS: Draft
+OWNER_ROLE: Chassis and towing
+HAZARDS: HZ-02, HZ-29
+TITLE: Everything is rated for the load
+STATEMENT: Frame, coupler, axles, tyres, wheels, brakes and truck shall each be rated for the weight they carry.
+PASS_LIMIT: At the weight on the label: 1.5 or more on yield and 2.0 or more on glued joints at 3 g up and down, 0.8 g braking, 0.5 g sideways and one wheel raised; life of 80,000 km with a factor of 3; tyre and axle ratings above their worst load with 60% on one axle. The label never shows more than the weakest part allows.
+PROOF: VT-02, VT-03, VT-04, supplier ratings, then a proof test.
+BASIS: SOURCED, owner's brief (VT-02, VT-03).
+STANDING: Not met at any weight yet. Analysed at 4,536 kg (10,000 lb), axle tube, web plate and hanger use 1.0 to 1.3 times their life. At 12,500 lb with 60% on one axle, a 6,000 lb axle would carry 6,840 lb on a bumper hitch or 6,075 lb with 19% on a gooseneck, and the worst tyre 3,762 or 3,341 lb against 3,195.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-001
+
+[REQUIREMENT]
+UID: SAF-07
+STATUS: Draft
+OWNER_ROLE: Chassis and towing
+HAZARDS: HZ-30
+TITLE: Rear end seen and safe to hit
+STATEMENT: The rear shall be easy to see at night and shall stop a car from sliding under the house.
+PASS_LIMIT: A cross-bar with its lower edge 560 mm or less above the road, 305 mm or less ahead of the rearmost point and within 100 mm of both sides, strong enough for FMVSS 223. Reflective tape on sides and rear as in FMVSS 108 S8.2.
+PROOF: CAD check, calculation, supplier certificate.
+BASIS: SOURCED, 49 CFR 571.224 and 571.108. Living quarters may be exempt from both; the project does not use the exemption.
+STANDING: Not designed. The rail's underside is at 446 mm, so there is room. Its weight is not in the shared budget.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-001
+
+[REQUIREMENT]
+UID: SAF-08
+STATUS: Draft
+OWNER_ROLE: Structures
+HAZARDS: HZ-03, HZ-24
+TITLE: Nothing comes loose
+STATEMENT: Panels, glass, cargo, plants and machines shall stay in place on the road.
+PASS_LIMIT: Every item over 2 kg has two separate fixings and holds with one of them open, 1.5 or more on yield at 3 g up and down, 0.8 g forward and 0.5 g sideways. Outside panels 2.0 or more at 105 km/h plus 20 m/s of head wind. Large glass takes the VT-24 loads without breaking.
+PROOF: VT-07, VT-24, latch cycle test.
+BASIS: Loads and panel factor SOURCED, owner's brief. 2 kg and head wind ASSUMED.
+STANDING: Not studied.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-09
+STATUS: Draft
+OWNER_ROLE: Electrical power
+HAZARDS: HZ-04, HZ-20
+TITLE: No electric shock
+STATEMENT: Touching any part of the house shall be safe with one electrical fault present.
+PASS_LIMIT: Every metal part bonded with 0.1 ohm or less to the common ground. Ground-fault protection trips at 6 mA or less on every outlet. Within 30 seconds of the emergency switch solar wires carry 30 V or less inside the house and 80 V or less at the panels. Arc-fault protection on every indoor branch and on the solar strings. Surge protection on solar, shore and antenna lines. Shore power cannot be joined wrongly.
+PROOF: Design review and inspection by a licensed electrician, then measurement.
+BASIS: ASSUMED from common practice and memory of NFPA 70, which is UNREAD. Arc-fault protection SOURCED, owner's brief.
+STANDING: Not designed.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-10
+STATUS: Draft
+OWNER_ROLE: Safety
+HAZARDS: HZ-05, HZ-23
+TITLE: Time to get out of a fire
+STATEMENT: In any fire that starts in one place, everyone shall be able to leave alive.
+PASS_LIMIT: For fires in kitchen, battery box, power bay, bed and entrance: an alarm sounds at the pillow (75 dBA or more) and one way out stays below 60 °C and below 1,400 ppm carbon monoxide, with 3 m of sight, for three times the measured escape time and at least 3 minutes. People in the bathroom are included. Fire extinguisher 1-A:10-B:C within 610 mm of the door. Paper emergency card beside it.
+PROOF: VT-14 fire model, then judgment by a fire engineer.
+BASIS: ASSUMED; extinguisher SOURCED from NFPA 1192 committee papers.
+STANDING: Not studied. The bathroom has one way out, which fails if the fire is at the entrance.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-011
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-11
+STATUS: Draft
+OWNER_ROLE: Water
+HAZARDS: HZ-06
+TITLE: Drinking water stays clean
+STATEMENT: Nutrients, greywater, sewage and caught water shall not be able to reach a drinking tap.
+PASS_LIMIT: An air gap of 25 mm or more, and twice the pipe bore, at every place where drinking water meets another system. Dye at ten times working strength in each other system, with pressure lost: none at any tap after 24 hours. An accredited laboratory finds no coliform bacteria in 100 mL.
+PROOF: VT-17, drawing review by a licensed plumber, then dye and laboratory tests.
+BASIS: ASSUMED.
+STANDING: Not designed.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-12
+STATUS: Draft
+OWNER_ROLE: Water
+HAZARDS: HZ-07
+TITLE: No Legionella
+STATEMENT: Hot water, cold water, tanks and the shower loop shall not grow Legionella.
+PASS_LIMIT: Stored hot water at 60 °C or more. Drinking water in tank and cold pipes at 25 °C or less; after 24 hours above that it is flushed or disinfected before use, by an alarm that needs no server. No dead pipe longer than 1 m. Automatic flush after 3 days without use. Loop water is not kept from one shower to the next. Laboratory finds less than 1 colony per mL after a 14-day idle trial.
+PROOF: Drawing review, then laboratory tests by a water specialist.
+BASIS: ASSUMED.
+STANDING: Not designed.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-13
+STATUS: Draft
+OWNER_ROLE: Water
+HAZARDS: HZ-21
+TITLE: Caught water is not drinking water
+STATEMENT: Water caught from the air shall go to the garden only and be fit for food plants.
+PASS_LIMIT: No pipe to any tap. Filtered, treated with ultraviolet light and used or drained within 24 hours. Laboratory: lead 0.015 mg/L or less, copper 1.3 mg/L or less, E. coli not found in 100 mL.
+PROOF: Drawing review, then laboratory tests.
+BASIS: ASSUMED. Metal limits are the United States drinking water action levels, from memory.
+STANDING: Not designed.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-14
+STATUS: Draft
+OWNER_ROLE: Climate
+HAZARDS: HZ-08
+TITLE: Air to breathe at night
+STATEMENT: People asleep shall have enough fresh air, also with one fan stopped.
+PASS_LIMIT: Two people asleep, doors and windows shut, eight hours: carbon dioxide at the pillow 1,500 ppm or less; with one fan stopped 2,500 ppm or less and an alarm at 2,000. The two fans have separate supplies.
+PROOF: VT-16, then measurement.
+BASIS: ASSUMED. Two sleepers give about 0.007 L/s, so 15 L/s adds about 470 ppm to outdoor air and 7.5 L/s about 930 (CALCULATED).
+STANDING: Met by hand sum only.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-15
+STATUS: Draft
+OWNER_ROLE: Garden and dosing
+HAZARDS: HZ-09
+TITLE: Acid stays put
+STATEMENT: Nobody shall touch acid by accident, and acid shall never meet chlorine.
+PASS_LIMIT: Tray holds 110% or more of the largest bottle. Bay locked, vented outdoors, dry after the 3 g road test. No chlorine product aboard, by label at the bay and at the sink. A hardware limit stops each dose and each day's total.
+PROOF: VT-17, inspection, road shake test, review by a chemical safety specialist.
+BASIS: SOURCED, owner's brief, section 4.8.
+STANDING: Partly met: the machine has a tray, but no hardware limit per day and no road shock case (ICD-01).
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-16
+STATUS: Draft
+OWNER_ROLE: Structures
+HAZARDS: HZ-10
+TITLE: Stands safely when parked
+STATEMENT: The parked house shall not slip off its jacks or overload the frame with all tanks full.
+PASS_LIMIT: Each jack rated for 2.0 times its load with all tanks full and four guests aboard. Frame 1.5 or more on yield. Alarm when the house tilts by 1 degree. With one jack removed the house does not tip.
+PROOF: Calculation, then a load test.
+BASIS: ASSUMED; 1.5 from the owner's brief.
+STANDING: Frame met in the beam model, 3.9, for the 4,536 kg house. Jacks, tilt alarm and lost jack not studied.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-17
+STATUS: Draft
+OWNER_ROLE: Structures
+HAZARDS: HZ-16, HZ-31
+TITLE: Wind when parked
+STATEMENT: The parked house and its ground panels shall withstand a storm.
+PASS_LIMIT: Empty house with tie-downs, gust of 45 m/s from the side: 1.5 or more against tipping and sliding. Ground panels standing open with nobody home: 2.0 or more on every fixing at 45 m/s.
+PROOF: VT-07, design by a structural engineer, pull test of the anchors.
+BASIS: Wind and panel factor SOURCED, owner's brief. 1.5 ASSUMED.
+STANDING: Not met without tie-downs: the empty house could tip at about 30 m/s (CALCULATED).
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-18
+STATUS: Draft
+OWNER_ROLE: Water
+HAZARDS: HZ-11
+TITLE: No scalding
+STATEMENT: No tap or shower shall give water hot enough to scald.
+PASS_LIMIT: 49 °C or less at shower and basin at every setting, and within 5 seconds of losing the cold water, with the server off.
+PROOF: Test with a fast thermometer.
+BASIS: ASSUMED.
+STANDING: Not designed.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-19
+STATUS: Draft
+OWNER_ROLE: Food science
+HAZARDS: HZ-12
+TITLE: Food is safe to eat
+STATEMENT: The garden's food shall not make people ill.
+PASS_LIMIT: A written hygiene plan. Five sprout batches in a row with no Salmonella in 25 g and no E. coli in 10 g by an accredited laboratory before anyone eats them. A do-not-eat label on every potato and tomato plant.
+PROOF: Grow trial, laboratory.
+BASIS: ASSUMED.
+STANDING: Not started.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-013
+
+[REQUIREMENT]
+UID: SAF-20
+STATUS: Draft
+OWNER_ROLE: Climate
+HAZARDS: HZ-13
+TITLE: No mold or spores
+STATEMENT: Garden and mushroom chamber shall not put mold or spores into the rooms.
+PASS_LIMIT: Mushroom chamber 5 Pa or more below the room, filtered outdoors. Spore count indoors no higher than outdoors on three days. Water on garden glass and frames drains to a gutter, and no mold is seen after 90 days.
+PROOF: VT-08, smoke test, then air samples in the grow trial.
+BASIS: ASSUMED.
+STANDING: Not designed. Garden frames will get wet in frost (SYS-005).
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-004
+
+[REQUIREMENT]
+UID: SAF-21
+STATUS: Draft
+OWNER_ROLE: Building physics
+HAZARDS: HZ-14
+TITLE: Heat with nobody there
+STATEMENT: When the main cooling fails on a hot day the house shall keep one place cool enough to survive, open and shade itself, and warn people.
+PASS_LIMIT: Mini-split and server lost on the hottest July day of each study city: the sleeping area stays at 35 °C or less for 24 hours by a means that does not need the mini-split, and no other room gets more than 3 °C above the outdoor air. A siren and a message start at 32 °C. The emergency card says to leave at 35 °C.
+PROOF: VT-23 with the failure added, then a test.
+BASIS: ASSUMED.
+STANDING: Not met: 41 to 49 °C by model, and no second way of cooling exists.
+COMMENT: In Phoenix the outdoor air alone passes 40 °C, so vents and shades are not enough. Until a second way of cooling is shown, nobody who cannot leave alone, pets included, may be left in the house when the forecast is above 32 °C.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-22
+STATUS: Draft
+OWNER_ROLE: Climate
+HAZARDS: HZ-22, HZ-26
+TITLE: Cold with the power lost
+STATEMENT: In deep cold with all power lost, people shall stay warm and pipes whole long enough to act.
+PASS_LIMIT: Minneapolis, coldest hour on record of 2023 to 2025 (-34 °C): backup heater holds 18 °C or more in the room and above 0 °C at every water part for 18 hours. Alarm at 4 °C. One person drains all water in 10 minutes or less, and nothing cracks at -15 °C after that. The garden damper shuts by itself below 2 °C outdoors and when power is lost.
+PROOF: VT-13, then a cold test.
+BASIS: Heater figures from DEC-017, the -15 °C from the owner's brief. Times ASSUMED.
+STANDING: Not met: tanks and battery under the floor still freeze if all power is lost.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-23
+STATUS: Draft
+OWNER_ROLE: Climate
+HAZARDS: HZ-27, HZ-28
+TITLE: Backup heater and hood do no harm
+STATEMENT: The burner and the stove hood shall not put fumes in the house or start a fire.
+PASS_LIMIT: Smoke and gas tests in wind and snow: carbon monoxide at the pillow 9 ppm or less over 8 hours. The alarm stops the heater within 60 seconds. Nothing that burns gets hotter than 90 °C, no surface that can be touched hotter than 60 °C. No exhaust fan, hood or shower, can run together with the heater, and the hood runs only with a window open. With every allowed set of fans running the house is pulled down by 5 Pa or less against outdoors.
+PROOF: Drawing review by a heating professional, then tests.
+BASIS: ASSUMED.
+STANDING: Not designed beyond the concept. The heater's listing is not confirmed.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-24
+STATUS: Draft
+OWNER_ROLE: Water
+HAZARDS: HZ-17
+TITLE: No ultraviolet light on people
+STATEMENT: Ultraviolet lamps shall go out before anyone can see them.
+PASS_LIMIT: A hard-wired switch cuts the lamp within 0.5 seconds of any cover opening. Outside the closed cover 0.2 microwatt per cm² or less at 254 nm.
+PROOF: Inspection and measurement.
+BASIS: ASSUMED, from the usual 8-hour limit, quoted from memory.
+STANDING: Not designed.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-25
+STATUS: Draft
+OWNER_ROLE: Climate
+HAZARDS: HZ-18
+TITLE: Refrigerant leak
+STATEMENT: A leak of all refrigerant shall not burn or suffocate anyone.
+PASS_LIMIT: The whole charge let out into the smallest space it can reach, the closed garden included: 25% or less of its lower explosive limit, at or under the refrigerant concentration limit of ASHRAE 34, and oxygen at 19.5% or more, with every fan off.
+PROOF: Calculation, then review by a refrigeration technician.
+BASIS: ASSUMED.
+STANDING: Not studied.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-26
+STATUS: Draft
+OWNER_ROLE: Service
+HAZARDS: HZ-19
+TITLE: Work on the roof
+STATEMENT: Yearly work on the roof shall not need anyone to stand at an unprotected edge.
+PASS_LIMIT: Every planned roof task is done from a ladder or with a harness on a tested anchor that holds 22 kN.
+PROOF: VT-19, pull test.
+BASIS: ASSUMED, from memory of the usual workplace figure.
+STANDING: Not designed.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-27
+STATUS: Draft
+OWNER_ROLE: Chassis and towing
+HAZARDS: HZ-32
+TITLE: Does not roll away
+STATEMENT: The unhitched house shall not move.
+PASS_LIMIT: At full weight, unhitched on a 10% slope with wheel chocks and tongue jack down, no movement in 24 hours. The coupler locks shut and is checked by a pull test before every trip.
+PROOF: Calculation, then a test.
+BASIS: ASSUMED.
+STANDING: Not studied.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-28
+STATUS: Draft
+OWNER_ROLE: Chassis and towing
+HAZARDS: HZ-33
+TITLE: Gooseneck: room to turn and a way out
+STATEMENT: If the trailer becomes a gooseneck, it shall clear the truck and its raised part shall have its own way out.
+PASS_LIMIT: 75 mm or more between house and truck at every angle up to 90 degrees sideways and 6 degrees up, down and rolled. A bed or seat in the raised part meets SYS-011 from there. Coupler to SAE J2638 with a locked second latch. Nobody rides in the house, by label at the door.
+PROOF: CAD motion check, demonstration.
+BASIS: Coupler standard SOURCED from NFPA 1192 committee papers. Clearance and angles ASSUMED.
+STANDING: Applies only if a gooseneck is chosen (DEC-020).
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-011
+
+[REQUIREMENT]
+UID: SAF-29
+STATUS: Draft
+OWNER_ROLE: Structures
+HAZARDS: HZ-34
+TITLE: Snow and people on the roof
+STATEMENT: Snow, hail or a person on the roof shall not break it.
+PASS_LIMIT: 1.9 kPa (40 psf) of snow, or 1.0 kN on any 300 x 300 mm away from glass: 2.0 or more on glued joints, sag of 1/180 of the span or less. Hail of 25 mm does not open the roof or the skylight.
+PROOF: Finite element model, then a load test of a panel.
+BASIS: Snow and sag from the wall core study (DEC-005). The rest ASSUMED.
+STANDING: Partly met: snow in the panel model. Person and hail not studied.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-30
+STATUS: Draft
+OWNER_ROLE: Chassis and towing
+HAZARDS: HZ-35
+TITLE: Does not roll over
+STATEMENT: The house shall not tip over in a hard turn, a swerve or a side wind on the road.
+PASS_LIMIT: Every loading the departure check lets through, at the real height of the balance point: no wheel lifts at 0.5 g steady sideways, nor in a 20 m/s side gust at the towing speed limit. A wind limit for towing is on the coupler placard and in the departure check.
+PROOF: Hand sum and the 3D towing model, then a tilt test by a specialist.
+BASIS: ASSUMED. 0.5 g is the side load of the owner's brief.
+STANDING: Partly met: at 0.5 g one inner wheel still carries 22 kg (CALCULATED), so there is no reserve. Side wind, a heavier house and a raised deck not studied.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-001
+
+[REQUIREMENT]
+UID: SAF-31
+STATUS: Draft
+OWNER_ROLE: Chassis and towing
+HAZARDS: HZ-36
+TITLE: Tyre, hub and wheel failure
+STATEMENT: A failing tyre, bearing or wheel shall be noticed before it fails, and a burst tyre shall not throw the house out of its lane.
+PASS_LIMIT: The cab warns within 60 seconds when any tyre is 20% below its set pressure, or any hub is 30 °C hotter than the others or above 110 °C. One tyre burst at the towing speed limit: the house stays in a 3.7 m lane in the model. Wheel nuts are checked by torque at 80 km and before every trip. Stability control is fitted.
+PROOF: Sensor test with planted faults, 3D towing model, checklist.
+BASIS: Sensors and stability control SOURCED, owner's brief, section 4.1. Limits ASSUMED.
+STANDING: Not designed.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-001
+
+[REQUIREMENT]
+UID: SAF-32
+STATUS: Draft
+OWNER_ROLE: Chassis and towing
+HAZARDS: HZ-37
+TITLE: Stays attached if the coupler fails
+STATEMENT: The house shall stay attached to the truck and off the road if the coupler opens or breaks.
+PASS_LIMIT: Two chains, each with a breaking strength at or above the label weight, crossed on a bumper hitch, with an attachment that holds the same. With the coupler open the front end stays 50 mm or more off the road. The breakaway cable is not fastened to a chain.
+PROOF: Supplier certificates, calculation, then a pull test.
+BASIS: ASSUMED from the usual reading of SAE J684, which is UNREAD. See CM-34.
+STANDING: Not designed.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-001
+
+[REQUIREMENT]
+UID: LEG-01
+STATUS: Draft
+OWNER_ROLE: Compliance
+TITLE: Truck and driver
+STATEMENT: The house shall only be towed by a truck and a driver allowed to tow it.
+PASS_LIMIT: Any kind of truck, electric or not. Its written ratings for the hitch type in use, trailer weight, hitch load, payload, rear axle and combined weight, are each at or above the real load with people and cargo in the truck. The build guide names the licence rule: each of truck and trailer counted at the higher of its rating and its real weight, and the combined figure the higher of the truck label's and that sum. It is 26,000 lb or less, so a truck rated at 13,500 lb or less for a 12,500 lb trailer, or the driver holds the licence that heavier combinations need. California's own limits are named.
+PROOF: Published list of exact truck versions, each with its manual page.
+BASIS: SOURCED, 49 CFR 383.5 and 383.91, state examples in the compliance matrix (CM-29, CM-30). Any truck type: owner, 2026-12-24.
+STANDING: Not met: no list yet. At the planned 11% a bumper hitch reaches its 1,100 lb limit at 10,000 lb, so it cannot use the higher weight limit. The gooseneck study asks for a truck with 3,100 lb payload and 22,000 lb combined rating (CALCULATED, DEC-020).
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-001
+
+[REQUIREMENT]
+UID: LEG-02
+STATUS: Draft
+OWNER_ROLE: Compliance
+TITLE: Body size
+STATEMENT: The house shall stay below the federal size of a manufactured home.
+PASS_LIMIT: As built, measured over cladding: narrower than 2,438 mm, shorter than 12.19 m, and less than 29.7 m² (320 ft²) outside area when set up, with a raised gooseneck deck counted in full.
+PROOF: CAD check, then a tape measure.
+BASIS: SOURCED, 42 USC 5402(6) and 24 CFR 3280.2. Counting the raised deck is the project's careful reading.
+STANDING: Met on paper: 2,420 mm, 6.7 m, 16.2 m² (175 ft²). A raised deck of up to 5.4 m at full width would still fit both the area and the length.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-001
+
+[REQUIREMENT]
+UID: LEG-03
+STATUS: Draft
+OWNER_ROLE: Compliance
+TITLE: Label and lights
+STATEMENT: The finished trailer shall carry the federal label, lights and tyre data for its weight.
+PASS_LIMIT: Label with a rated weight of 12,500 lb or less, and never above what SAF-06 allows. Axle ratings plus the lowest planned hitch load add up to the rated weight or more. Tyres on each axle add up to the axle rating or more. Cargo label counts water as cargo. All lamps of FMVSS 108.
+PROOF: Inspection against the list by the state's inspector.
+BASIS: SOURCED, 49 CFR 567.4, 571.108 and 571.120 (S5.1.2, S10).
+STANDING: Not met: no weight can go on the label yet. The drawn frame was analysed at 10,000 lb and some parts miss their life there (SAF-06). Two 6,000 lb axles are also too small for 12,500 lb.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-001
+
+[REQUIREMENT]
+UID: LEG-04
+STATUS: Draft
+OWNER_ROLE: Compliance
+TITLE: Greywater
+STATEMENT: Greywater reuse shall be off as delivered, and no waste water shall reach the ground.
+PASS_LIMIT: The reuse valve is locked shut until the owner enters a local permit. Waste tanks are sized as if reuse were never allowed. Tank, valve and hose test at 2 times working pressure for 10 minutes without a drop.
+PROOF: Inspection and pressure test.
+BASIS: SOURCED, state examples in the legal path report.
+STANDING: Met on paper: no treatment unit is carried now (DEC-016).
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-009

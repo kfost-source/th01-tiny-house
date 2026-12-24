@@ -1,13 +1,14 @@
 # Status
 
-**2026-12-24. Stage: Concept. Gate 1 studies are combined, the floor plan is chosen and the chassis is sized and drawn.** Recommendation: get the weight down before detailing anything.
+**2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
 ## Where the design stands
 
-See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8.
+See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 9.
 
 - Floor plan B, front bath (DEC-013, DEC-014): everything fits, see `reports/gate-1/layout.md`.
-- **Likely weight 4,368 kg (9,630 lb), margin 3.7%, 286 kg short of the 10% rule.** The 23 small items that were in no budget line are a line of their own (301 kg), so this is the full count. The backup heater and kitchen duct added 29 kg (DEC-017), the new axle mount, stronger axle tube and tyres 59 kg (DEC-018). Before the weight study it was 4,518 kg (DEC-016). Odds of keeping 10%: 0 to 5%. Odds of staying under the cap: 61 to 74%. Nothing has been weighed.
+- **Limit 12,500 lb (5,670 kg) with everything aboard (DEC-019).** Two numbers to keep apart: `limits.loaded_mass` is the limit, `chassis.design_mass` (4,536 kg) is what the drawn frame was analysed at, not a rating. Likely weight on the drawn frame 4,368 kg (9,630 lb): 23.0% under the limit, but 3.7% under that frame's 4,536 kg. Nothing has been weighed.
+- **On the reviewed gooseneck frame the house is likely 5,160 kg: 9.0% margin, 57 kg short of the 10% rule** (DEC-020). Not in the shared numbers yet. There is no weight to spend.
 - Axles 5.64 m behind the ball for a planned 1,041 lb on the hitch. The mount reaches from 5.53 to 5.83 m. Set it after weighing.
 - Food at most about 660 g/day in the best months with the garden vented, 650 with its water kept, against 800. More shelves do not close the gap while the water is kept; more solar power would be needed. Over a year 454 to 592 g/day if the plants' water is kept, 463 to 619 if not.
 - Daylight passes in the model with a wide margin. Humidity passes only with steam extraction and if the interior stores moisture as assumed. Sway passes at the 88 km/h design speed; at 105 km/h it is not secure.
@@ -25,10 +26,19 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 
 ## Next
 
-1. **Owner: may the truck carry the ground panels (133 kg)?** Until then they ride in the house. About 153 kg would still be missing, and the chassis has nothing left to give: see the options in `reports/gate-1/weight-savings.md`.
+1. Take weight out (DEC-028), then a checked frame with bigger axles (DEC-020), then food and solar within what is left (DEC-021). The seven conditions are in `reports/gate-1/closing.md`.
 2. Chassis: a trailer engineer's review (contact needs the owner's yes), above all the axle tube and the flexible hanger. The questions are in `reports/gate-1/chassis.md`.
 3. Confirm the backup heater's listing. Choose foam and fire barrier for the battery box: 34 mm is there for both. The shell study must let the floor carry the frame's sideways shear.
 4. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
+
+## New weight limit and Gate 1 close-out (job 6, 2026-12-24)
+
+- **Result:** go, with conditions; the 10% weight test is not met. 54 requirements (18 top-level, 36 safety and legal), each with a pass limit, proof and owner. 37 hazards, all open, each tied to a requirement. 6 requirements are met on paper, 10 are not met.
+- **Law above 10,000 lb:** no federal commercial licence for private trips, but some states want a special one (California above 10,000 lb). A rear guard and reflective tape come in, unless the house counts as living quarters. A bumper hitch stops at about 10,000 lb with the present 1,100 lb limit. A gooseneck needs a heavier truck.
+- **Files:** `reports/gate-1/closing.md`, `decisions/DEC-019.md`, `requirements/`, `safety/`, `reports/gate-1/legal-path.md`, `tests/test_requirements.py`.
+- **Checked:** by a separate reviewer, 15 findings, acted on. The corrections were tested, not reviewed again.
+- **Unproven:** many pass limits are the team's first choice. State licence rules come from summaries. The published NFPA 1192 is unread.
+- **Old results** below this section were made for the 10,000 lb limit and stay as the record of their time.
 
 ## Backup heater and extraction (2026-12-24)
 
@@ -110,7 +120,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 
 - **Result:** build and inspect the house to NFPA 1192, the RV standard. Its legal category, and whether people may live in it, is decided place by place. See `reports/gate-1/legal-path.md`.
 - **Decided by the owner:** body width of 2,420 instead of 2,550 mm, now in `params/th01.yaml`, which stays under the federal manufactured-home size test (a housing lawyer should confirm). See `decisions/DEC-004.md`.
-- **Unproven:** 7 of 27 rows in `requirements/compliance-matrix.csv` are UNREAD, NFPA 1192 among them. The rest were read as summaries, not word for word. No authority has been asked.
+- **Unproven:** at that time 7 of 27 rows in `requirements/compliance-matrix.csv` were UNREAD, NFPA 1192 among them. The rest were read as summaries, not word for word. No authority has been asked.
 - **Foam walls:** the design basis appears to need no gypsum board, only a tested inside surface. That is not a safety finding: a fire engineer must judge the wall.
 - **Next:** read NFPA 1192 (2015 and 2026), then pick an inspector and a first place to park.
 
