@@ -15,7 +15,7 @@
 ## More food for more weight (2026-12-24)
 
 - **Plan (DEC-021):** better lamps, half a square metre of root trays turned into leaf trays, a second batch of mushrooms and a sixth roof panel. 475 to **620 g/day** for a net 14 kg, or 552 with four moves a year (518 if mushrooms need six weeks to restart). Fallback with four roof panels: 571, or 503.
-- **Misses the 800 g/day of SYS-014 in every city:** 595 to 745 from March to October. The 300 of winter is met. Electricity stops it first, then care time. **The owner has to settle the target:** three options in `reports/gate-1/harvest-target.md`. 800 takes a third batch of mushrooms, 106 kg if never moved or about 210 kg with four moves, and room that is not there. **SYS-013 holds only while parked** and outside winter mode: mushrooms are the 15th crop.
+- **Misses the 800 g/day of SYS-014 in every city:** 595 to 745 from March to October. The 300 of winter is met. Electricity stops it first, then care time. **The owner has to settle the target:** three options in `reports/gate-1/harvest-target.md`. 800 takes a third batch of mushrooms, 106 kg if never moved or 174 kg with four moves, and room that is not there. **SYS-013 holds only while parked** and outside winter mode: mushrooms are the 15th crop.
 - **Weight:** the house is over the 10% rule; DEC-028 owns the total and must hold six roof panels and only half a square metre of root trays gone.
 - **Variety kept:** a full square metre of leaf trays would save 10 kg more, but cost most potatoes and tomatoes.
 - **No room:** 0.95 m² of new shelves (+36 g/day, 37 kg). Power equipment took the place over the dosing machine.

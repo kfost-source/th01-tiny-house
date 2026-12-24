@@ -15,6 +15,7 @@ for u in (1, 2):
         for n in (12, 16, 20): CASES[f"{u + 1} batches, {a:g} m2 of shelves, {n} ground panels"] = D.case(swap=.5, mush=u, roof=1, add=a, panels=n)
 for a in (1.0, 1.5, 2.5):          # finer steps near the limit
     for n in (10, 12, 14): CASES[f"3 batches, {a:g} m2 of shelves, {n} ground panels"] = D.case(swap=.5, mush=2, roof=1, add=a, panels=n)
+CASES["3 batches, 2 m2 of shelves, 13 ground panels"] = D.case(swap=.5, mush=2, roof=1, add=2.0, panels=13); CASES["plan, third and fourth mushrooms"] = D.case(**PLAN | dict(mush=3))          # from the review
 
 
 def main():
