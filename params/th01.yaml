@@ -11,7 +11,7 @@ meta: {project: TH-01, revision: 2, units: mm_kg_s, stage: Concept, date: 2026-1
 limits:
   loaded_mass:      {value: 4536, unit: kg, max: 4536, owner: chief, label: SOURCED, basis: owner decision (10000 lb)}
   target_mass:      {value: 4080, unit: kg, owner: chief, label: SOURCED, basis: owner target (9000 lb)}
-  travel_width:     {value: 2590, unit: mm, max: 2590, owner: compliance, label: SOURCED, basis: US federal width standard}
+  travel_width:     {value: 2438, unit: mm, max: 2438, owner: compliance, label: SOURCED, basis: "DEC-004; 96 in limit kept by some states, e.g. NY VTL 385; includes fenders and lamps"}
   travel_height:    {value: 4110, unit: mm, max: 4110, owner: compliance, label: SOURCED, basis: most US states}
   overall_length:   {value: 8500, unit: mm, max: 8500, owner: chassis, label: ASSUMED}
   tongue_fraction_min: {value: 0.11, unit: "-", owner: chassis, label: ASSUMED}
@@ -20,7 +20,7 @@ limits:
 
 shell:
   body_length:      {value: 6700, unit: mm, owner: structures, label: ASSUMED}
-  body_width:       {value: 2550, unit: mm, max: 2590, owner: structures, label: ASSUMED}
+  body_width:       {value: 2420, unit: mm, max: 2420, owner: structures, label: SOURCED, basis: "owner decision DEC-004, 2026-12-24; largest finished width over cladding, under the 8 ft federal size test"}
   wall_height:      {value: 2700, unit: mm, owner: structures, label: ASSUMED}
   body_front_x:     {value: 1500, unit: mm, owner: chassis, label: ASSUMED, basis: distance from hitch ball to body}
   wall_core:        {value: 75, unit: mm, owner: building_physics, label: ASSUMED, basis: brief example; see gap C-03}

@@ -55,3 +55,12 @@ Job 2 is done, see the end of this page. Its follow-ups: weigh plant water in th
 - **Files:** `reports/gate-1/2-moisture-heat-water.md`, `sim/moisture/`, `tests/test_moisture.py`. Branch `gate1/moisture-heat-water`, with `gate1/roof-crop-daylight` (fd8a22e) merged in.
 - **Checked:** by a separate reviewer, 12 findings, all acted on or stated; not reviewed again after the corrections. Building part cross-checked in EnergyPlus.
 - **Unproven:** plant water use, moisture storage, every machine efficiency, all controls. No physical test.
+Crop optimizer, daylight study and roof plan together, see `reports/gate-1-plan.md`.
+
+## Gate 1, job 4: legal path (2026-12-24)
+
+- **Result:** build and inspect the house to NFPA 1192, the RV standard. Its legal category, and whether people may live in it, is decided place by place. See `reports/gate-1/legal-path.md`.
+- **Decided by the owner:** body width of 2,420 instead of 2,550 mm, now in `params/th01.yaml`, which stays under the federal manufactured-home size test (a housing lawyer should confirm). See `decisions/DEC-004.md`.
+- **Unproven:** 7 of 27 rows in `requirements/compliance-matrix.csv` are UNREAD, NFPA 1192 among them. The rest were read as summaries, not word for word. No authority has been asked.
+- **Foam walls:** the design basis appears to need no gypsum board, only a tested inside surface. That is not a safety finding: a fire engineer must judge the wall.
+- **Next:** read NFPA 1192 (2015 and 2026), then pick an inspector and a first place to park.
