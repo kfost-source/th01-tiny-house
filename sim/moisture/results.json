@@ -1,0 +1,351 @@
+{
+ "highest_level_on_the_sun": {
+  "Denver": {
+   "1": "rest, sealed",
+   "2": "full, sealed",
+   "3": "full, sealed",
+   "4": "full, sealed",
+   "5": "full, sealed",
+   "6": "full, sealed",
+   "7": "full, sealed",
+   "8": "full, vented",
+   "9": "full, sealed",
+   "10": "full, sealed",
+   "11": "rest, sealed",
+   "12": "rest, sealed"
+  },
+  "Minneapolis": {
+   "1": "winter, short 4.4 shut / 4.4 open",
+   "2": "rest, sealed",
+   "3": "rest, sealed",
+   "4": "rest, sealed",
+   "5": "full, vented",
+   "6": "rest, sealed",
+   "7": "rest, sealed",
+   "8": "rest, sealed",
+   "9": "rest, sealed",
+   "10": "rest, sealed",
+   "11": "winter, sealed",
+   "12": "winter, short 6.2 shut / 6.2 open"
+  },
+  "Seattle": {
+   "1": "winter, short 2.9 shut / 2.9 open",
+   "2": "winter, short 0.4 shut / 0.4 open",
+   "3": "rest, sealed",
+   "4": "rest, sealed",
+   "5": "full, vented",
+   "6": "full, sealed",
+   "7": "full, sealed",
+   "8": "rest, sealed",
+   "9": "rest, sealed",
+   "10": "rest, vented",
+   "11": "winter, short 2.0 shut / 2.0 open",
+   "12": "winter, short 5.0 shut / 5.0 open"
+  },
+  "Phoenix": {
+   "1": "full, vented",
+   "2": "full, sealed",
+   "3": "full, sealed",
+   "4": "full, sealed",
+   "5": "full, sealed",
+   "6": "full, vented",
+   "7": "rest, sealed",
+   "8": "rest, sealed",
+   "9": "rest, sealed",
+   "10": "full, vented",
+   "11": "full, vented",
+   "12": "full, vented"
+  },
+  "Atlanta": {
+   "1": "rest, sealed",
+   "2": "rest, sealed",
+   "3": "rest, sealed",
+   "4": "rest, sealed",
+   "5": "rest, sealed",
+   "6": "rest, sealed",
+   "7": "rest, sealed",
+   "8": "rest, sealed",
+   "9": "rest, sealed",
+   "10": "rest, sealed",
+   "11": "rest, sealed",
+   "12": "rest, sealed"
+  }
+ },
+ "size": {
+  "Denver": {
+   "worst_day_l": 22.062892614685104,
+   "day_99pct_l": 19.6788000587953,
+   "summer_mean_l": 16.45738632365348,
+   "worst_hour_l": 2.33113427027222,
+   "hours_at_full_power_pct": 0.05322384428223844,
+   "peak_evap_w": 2800.0000000000005,
+   "p99_evap_w": 2387.7496772266036,
+   "free_worst_day_l_at_0.17": 22.114983217881704,
+   "free_999_hour_l_at_0.17": 1.830175805656683,
+   "free_worst_day_l_at_0.2": 25.45696943362132,
+   "free_999_hour_l_at_0.2": 2.1970105533689095
+  },
+  "Minneapolis": {
+   "worst_day_l": 31.812439764998402,
+   "day_99pct_l": 29.361474660360635,
+   "summer_mean_l": 23.866327278534907,
+   "worst_hour_l": 2.145980119859191,
+   "hours_at_full_power_pct": 0.361161800486618,
+   "peak_evap_w": 2800.0,
+   "p99_evap_w": 2668.1010090328773,
+   "free_worst_day_l_at_0.17": 31.952626150500056,
+   "free_999_hour_l_at_0.17": 1.9701623754858002,
+   "free_worst_day_l_at_0.2": 35.27706614001981,
+   "free_999_hour_l_at_0.2": 2.3110124402677514
+  },
+  "Seattle": {
+   "worst_day_l": 25.487634407455275,
+   "day_99pct_l": 24.59789703286984,
+   "summer_mean_l": 21.638152637233592,
+   "worst_hour_l": 2.123285353103983,
+   "hours_at_full_power_pct": 0.04562043795620438,
+   "peak_evap_w": 2800.0,
+   "p99_evap_w": 2448.5053261859975,
+   "free_worst_day_l_at_0.17": 25.5177369511245,
+   "free_999_hour_l_at_0.17": 1.8427400247483432,
+   "free_worst_day_l_at_0.2": 28.835469123877385,
+   "free_999_hour_l_at_0.2": 2.1961839061435664
+  },
+  "Phoenix": {
+   "worst_day_l": 27.132776115287122,
+   "day_99pct_l": 25.479766198788912,
+   "summer_mean_l": 20.291461141294594,
+   "worst_hour_l": 2.1058930541280074,
+   "hours_at_full_power_pct": 1.3838199513381995,
+   "peak_evap_w": 2800.0,
+   "p99_evap_w": 2799.89930091231,
+   "free_worst_day_l_at_0.17": 27.191703423080742,
+   "free_999_hour_l_at_0.17": 1.7977005467593168,
+   "free_worst_day_l_at_0.2": 30.513381334982267,
+   "free_999_hour_l_at_0.2": 2.0477187667380274
+  },
+  "Atlanta": {
+   "worst_day_l": 30.980987272463718,
+   "day_99pct_l": 29.694489864159046,
+   "summer_mean_l": 26.78064878776829,
+   "worst_hour_l": 1.9911906531380725,
+   "hours_at_full_power_pct": 1.7449817518248176,
+   "peak_evap_w": 2800.0,
+   "p99_evap_w": 2800.0,
+   "free_worst_day_l_at_0.17": 31.055722276596676,
+   "free_999_hour_l_at_0.17": 2.065873128494196,
+   "free_worst_day_l_at_0.2": 34.364889638749794,
+   "free_999_hour_l_at_0.2": 2.3130218158626255
+  }
+ },
+ "per_extra_10_mol": {
+  "Denver": {
+   "vapor_l": 1.7,
+   "kwh": 1.7419354838709684
+  },
+  "Minneapolis": {
+   "vapor_l": 1.7,
+   "kwh": 1.7870967741935493
+  },
+  "Atlanta": {
+   "vapor_l": 1.7,
+   "kwh": 1.767741935483871
+  }
+ },
+ "failures": {
+  "Atlanta month 7, all working": {
+   "room_mean_c": 24.5,
+   "room_peak_c": 26.9,
+   "garden_peak_c": 23.9,
+   "room_over60_pct": 2.0
+  },
+  "Atlanta month 7, mini-split lost, lamps on": {
+   "room_mean_c": 33.5,
+   "room_peak_c": 40.3,
+   "garden_peak_c": 39.5,
+   "room_over60_pct": 0.0
+  },
+  "Atlanta month 7, mini-split lost, lamps off": {
+   "room_mean_c": 33.1,
+   "room_peak_c": 39.9,
+   "garden_peak_c": 38.6,
+   "room_over60_pct": 0.0
+  },
+  "Phoenix month 7, all working": {
+   "room_mean_c": 26.2,
+   "room_peak_c": 30.5,
+   "garden_peak_c": 24.3,
+   "room_over60_pct": 0.0
+  },
+  "Phoenix month 7, mini-split lost, lamps on": {
+   "room_mean_c": 40.4,
+   "room_peak_c": 48.9,
+   "garden_peak_c": 48.1,
+   "room_over60_pct": 0.0
+  },
+  "Phoenix month 7, mini-split lost, lamps off": {
+   "room_mean_c": 39.8,
+   "room_peak_c": 48.3,
+   "garden_peak_c": 46.8,
+   "room_over60_pct": 0.0
+  },
+  "Minneapolis month 1, all working": {
+   "room_mean_c": 21.2,
+   "room_peak_c": 24.3,
+   "garden_peak_c": 21.8,
+   "room_over60_pct": 0.0
+  },
+  "Minneapolis month 1, mini-split lost, lamps on": {
+   "room_mean_c": 20.5,
+   "room_peak_c": 24.3,
+   "garden_peak_c": 25.6,
+   "room_over60_pct": 0.0
+  },
+  "Minneapolis month 1, mini-split lost, lamps off": {
+   "room_mean_c": 20.5,
+   "room_peak_c": 24.2,
+   "garden_peak_c": 28.4,
+   "room_over60_pct": 0.0
+  }
+ },
+ "checks": {
+  "Denver": {
+   "water_in_kg": 25157.949350944924,
+   "water_out_kg": 25157.868889853213,
+   "gap_pct": 0.0003198237288270248,
+   "total_kwh_5min": 25.215638400408757,
+   "total_kwh_1min": 25.207315711411454,
+   "rh_ok_5min": 99.92396593673966,
+   "rh_ok_1min": 99.93537104622871,
+   "climate_kwh_5min": 6.306306627988777,
+   "climate_kwh_1min": 6.298671133495838
+  },
+  "Atlanta": {
+   "water_in_kg": 25125.854354871004,
+   "water_out_kg": 25124.860604472393,
+   "gap_pct": 0.003955090977500596,
+   "total_kwh_5min": 29.40662473782109,
+   "total_kwh_1min": 29.4044503336725,
+   "rh_ok_5min": 98.41849148418491,
+   "rh_ok_1min": 98.64279197080292,
+   "climate_kwh_5min": 9.533606914940012,
+   "climate_kwh_1min": 9.531612048748652
+  }
+ },
+ "condensation": {
+  "room 21 C 55%, outside -10 C, surface 0.13": 2.33,
+  "room 21 C 55%, outside -10 C, surface 0.25": 1.21,
+  "room 21 C 55%, outside -20 C, surface 0.13": 1.76,
+  "room 21 C 55%, outside -20 C, surface 0.25": 0.92,
+  "room 21 C 55%, outside -30 C, surface 0.13": 1.42,
+  "room 21 C 55%, outside -30 C, surface 0.25": 0.74,
+  "garden 22 C 70%, outside -10 C, surface 0.13": 1.38,
+  "garden 22 C 70%, outside -10 C, surface 0.25": 0.72,
+  "garden 22 C 70%, outside -20 C, surface 0.13": 1.05,
+  "garden 22 C 70%, outside -20 C, surface 0.25": 0.55,
+  "garden 22 C 70%, outside -30 C, surface 0.13": 0.85,
+  "garden 22 C 70%, outside -30 C, surface 0.25": 0.44,
+  "garden 22 C 55%, outside -10 C, surface 0.13": 2.27,
+  "garden 22 C 55%, outside -10 C, surface 0.25": 1.18,
+  "garden 22 C 55%, outside -20 C, surface 0.13": 1.73,
+  "garden 22 C 55%, outside -20 C, surface 0.25": 0.9,
+  "garden 22 C 55%, outside -30 C, surface 0.13": 1.4,
+  "garden 22 C 55%, outside -30 C, surface 0.25": 0.73
+ },
+ "tanks": {
+  "fresh_l_day": {
+   "vented": 66.30199999999999,
+   "sealed": 60.438
+  },
+  "shower_and_basin_l_day": 32.0,
+  "kitchen_toilet_rinse_l_day": 22.0,
+  "days_grey": 3.75,
+  "days_waste": 2.727272727272727,
+  "waste_tank_l": 60,
+  "days_fresh": {
+   "vented": 3.016500256402522,
+   "sealed": 3.3091763460074786
+  }
+ },
+ "inputs": {
+  "u_roof": 0.27,
+  "u_wall": 0.29,
+  "u_floor": 0.29,
+  "glass_south": 4.5,
+  "glass_front": 1.41,
+  "glass_far": 1.09,
+  "skylight": {
+   "2550": 1.4,
+   "2420": 0.7
+  },
+  "wall_t": 0.135,
+  "inside_h": 2.45,
+  "glass_angle_dirt": 0.8,
+  "shade_pass": 0.25,
+  "shade_t": 18.0,
+  "shade_sun": 200.0,
+  "garden_share_south": 0.444,
+  "garden_share_sky": 0.4,
+  "vapor_l_mol": 0.17,
+  "night_vapor": 0.1,
+  "lamp_on": 6,
+  "lamp_off": 22,
+  "garden_rh": 0.7,
+  "garden_leak_l_s": 15.0,
+  "garden_wall_w_k": 40.0,
+  "garden_max_t": 27.0,
+  "people_heat_w": 83.0,
+  "base_heat_share": 0.8,
+  "loss_heat_share": 0.9,
+  "c_room": 1000000.0,
+  "c_mass": 2500000.0,
+  "h_mass": 150.0,
+  "c_garden": 800000.0,
+  "moisture_buffer": 6.0,
+  "window_flow_l_s": 80.0,
+  "coil_fan_w": 50.0,
+  "hot_derate": 0.015,
+  "ervs": 0.75,
+  "erv_moist": 0.5,
+  "hp_evap_w": 2800.0,
+  "hp_eta_out": 0.45,
+  "hp_eta_in": 0.4,
+  "hp_heat_w": 2800.0,
+  "coil_c": 8.0,
+  "recup": 0.5,
+  "cold_air_kg_s": 0.13,
+  "cold_eff": 0.65,
+  "cold_recup": 0.6,
+  "cold_garden_kg_s": 0.045,
+  "cold_fan_w": 70.0,
+  "dehum_w": 580.0,
+  "garden_vent_l_s": 30.0,
+  "room_rh_set": 0.53
+ },
+ "geometry": {
+  "2550": {
+   "ua": 29.2051,
+   "vol": 35.91797999999999,
+   "wall": 42.95,
+   "roof": 15.685,
+   "floor": 17.085,
+   "glass": 8.4,
+   "sky": 1.4,
+   "L": 6.7,
+   "W": 2.55,
+   "H": 2.7
+  },
+  "2420": {
+   "ua": 28.072760000000002,
+   "vol": 33.870025,
+   "wall": 42.24800000000001,
+   "roof": 15.514,
+   "floor": 16.214,
+   "glass": 7.7,
+   "sky": 0.7,
+   "L": 6.7,
+   "W": 2.42,
+   "H": 2.7
+  }
+ }
+}

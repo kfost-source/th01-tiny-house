@@ -1,0 +1,31 @@
+site,room_store,extraction,rh_ok_pct,rh_over60_pct,rh_under40_pct,over26_pct,total_kwh,solar_kwh
+Denver,6.0,no extraction,98.71,0.0,1.28,0.0,22.93,24.57
+Denver,6.0,70% of steam extracted,98.56,0.0,1.44,0.0,22.71,24.57
+Denver,6.0,"70% extracted, dry to 50%",98.38,0.0,1.62,0.0,23.07,24.57
+Denver,2.0,no extraction,91.91,2.36,5.73,0.0,22.89,24.57
+Denver,2.0,70% of steam extracted,94.08,0.0,5.92,0.0,22.71,24.57
+Denver,2.0,"70% extracted, dry to 50%",94.04,0.0,5.96,0.0,22.9,24.57
+Minneapolis,6.0,no extraction,96.06,1.41,2.54,0.0,16.7,19.32
+Minneapolis,6.0,70% of steam extracted,97.03,0.0,2.96,0.0,16.4,19.32
+Minneapolis,6.0,"70% extracted, dry to 50%",96.84,0.0,3.16,0.0,17.07,19.32
+Minneapolis,2.0,no extraction,83.47,9.75,6.79,0.0,16.43,19.32
+Minneapolis,2.0,70% of steam extracted,89.16,3.83,7.01,0.0,16.24,19.32
+Minneapolis,2.0,"70% extracted, dry to 50%",91.12,1.79,7.09,0.0,16.52,19.32
+Seattle,6.0,no extraction,98.17,1.73,0.1,0.0,17.13,17.79
+Seattle,6.0,70% of steam extracted,99.88,0.0,0.12,0.0,16.73,17.79
+Seattle,6.0,"70% extracted, dry to 50%",99.88,0.0,0.12,0.0,17.78,17.79
+Seattle,2.0,no extraction,87.79,11.84,0.38,0.0,16.65,17.79
+Seattle,2.0,70% of steam extracted,97.28,2.33,0.39,0.0,16.39,17.79
+Seattle,2.0,"70% extracted, dry to 50%",98.73,0.88,0.4,0.0,16.84,17.79
+Phoenix,6.0,no extraction,97.68,0.05,2.28,1.83,26.65,28.39
+Phoenix,6.0,70% of steam extracted,97.62,0.02,2.37,1.69,26.42,28.39
+Phoenix,6.0,"70% extracted, dry to 50%",97.62,0.02,2.37,1.69,26.59,28.39
+Phoenix,2.0,no extraction,94.1,0.86,5.03,1.84,26.64,28.39
+Phoenix,2.0,70% of steam extracted,94.67,0.11,5.21,1.73,26.43,28.39
+Phoenix,2.0,"70% extracted, dry to 50%",94.75,0.03,5.22,1.73,26.51,28.39
+Atlanta,6.0,no extraction,96.23,3.71,0.06,0.0,16.83,21.91
+Atlanta,6.0,70% of steam extracted,99.9,0.02,0.08,0.0,16.47,21.91
+Atlanta,6.0,"70% extracted, dry to 50%",99.92,0.0,0.08,0.0,17.17,21.91
+Atlanta,2.0,no extraction,80.33,18.86,0.81,0.0,16.4,21.91
+Atlanta,2.0,70% of steam extracted,87.58,11.52,0.89,0.0,16.15,21.91
+Atlanta,2.0,"70% extracted, dry to 50%",93.84,5.27,0.89,0.0,16.41,21.91

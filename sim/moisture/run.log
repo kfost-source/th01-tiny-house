@@ -1,0 +1,240 @@
+                                                              caught_l  vented_garden_l  climate_kwh  total_kwh  days_on_200l  rh_ok_pct  rh_over60_pct  rh_under40_pct
+option                                                                                                                                                                 
+A vent first, plain dehumidifier                                  6.91            10.63         5.66      24.98          2.83      99.29           0.23            0.48
+B sealed, plain dehumidifier                                     14.95             0.00         8.96      28.58          3.16      99.09           0.25            0.66
+C sealed, one split heat pump                                    18.03             0.00         6.73      26.15          3.31      99.21           0.40            0.39
+D as C plus outdoor-air cold plate                               18.01             0.00         6.70      26.12          3.31      99.24           0.37            0.39
+E vent with heat recovery, split heat pump                        8.64             9.18         4.95      24.21          2.89      99.12           0.39            0.49
+F sealed, plain dehumidifier when cool, mini-split when warm     18.16             0.00         8.32      27.88          3.31      99.01           0.60            0.39
+G as F plus an exhaust damper                                    11.89             6.03         6.42      25.81          3.03      98.93           0.59            0.48
+option           A      B      C      D      E      F      G
+site                                                        
+Atlanta      99.25  99.19  98.93  98.97  98.93  98.42  98.43
+Denver       99.89  99.86  99.92  99.94  99.90  99.92  99.89
+Minneapolis  99.67  99.68  99.58  99.58  99.57  99.38  99.39
+Phoenix      97.73  96.85  98.13  98.13  97.67  98.10  97.70
+Seattle      99.90  99.87  99.48  99.57  99.53  99.21  99.25
+body width, option F:
+             climate_kwh       lamps_kwh        total_kwh        rh_ok_pct       
+width              2420  2550      2420   2550      2420   2550      2420   2550
+site                                                                            
+Atlanta            9.46  9.53     10.17  10.14     29.35  29.41     98.09  98.42
+Denver             6.24  6.31      9.54   9.53     25.15  25.22     99.92  99.92
+Minneapolis        8.34  8.42      9.89   9.88     27.83  27.91     99.21  99.38
+Phoenix            9.89  9.98     10.34  10.29     30.01  30.05     98.12  98.10
+Seattle            7.34  7.36      9.97   9.96     26.83  26.83     98.96  99.21
+                                            1                                  2             3             4             5             6             7             8             9             10                                 11                                 12
+Denver                            rest, sealed                       full, sealed  full, sealed  full, sealed  full, sealed  full, sealed  full, sealed  full, vented  full, sealed  full, sealed                       rest, sealed                       rest, sealed
+Minneapolis  winter, short 4.4 shut / 4.4 open                       rest, sealed  rest, sealed  rest, sealed  full, vented  rest, sealed  rest, sealed  rest, sealed  rest, sealed  rest, sealed                     winter, sealed  winter, short 6.2 shut / 6.2 open
+Seattle      winter, short 2.9 shut / 2.9 open  winter, short 0.4 shut / 0.4 open  rest, sealed  rest, sealed  full, vented  full, sealed  full, sealed  rest, sealed  rest, sealed  rest, vented  winter, short 2.0 shut / 2.0 open  winter, short 5.0 shut / 5.0 open
+Phoenix                           full, vented                       full, sealed  full, sealed  full, sealed  full, sealed  full, vented  rest, sealed  rest, sealed  rest, sealed  full, vented                       full, vented                       full, vented
+Atlanta                           rest, sealed                       rest, sealed  rest, sealed  rest, sealed  rest, sealed  rest, sealed  rest, sealed  rest, sealed  rest, sealed  rest, sealed                       rest, sealed                       rest, sealed
+       site  month  plant_vapor_l  caught_l  lamps_kwh  dry_kwh  cool_kwh  heat_kwh  total_kwh  solar_kwh  short_kwh  fresh_l  days_on_200l  room_rh_ok_pct
+     Denver      1           19.1      15.4        8.2      4.6       0.0       1.9       24.6       16.6        8.0     62.4           3.2            99.8
+     Denver      2           19.4      14.9        7.8      4.2       0.1       1.3       23.2       23.2       -0.0     63.2           3.2           100.0
+     Denver      3           18.8      14.1        8.8      3.9       0.2       0.9       23.4       24.6       -1.3     63.4           3.2           100.0
+     Denver      4           18.8      13.5        9.8      3.7       0.3       0.4       24.0       27.8       -3.8     64.0           3.1           100.0
+     Denver      5           18.8      13.8       10.5      3.9       0.5       0.0       24.7       27.9       -3.1     63.7           3.1           100.0
+     Denver      6           18.8      15.7       10.7      4.9       1.9       0.0       27.7       28.8       -1.1     61.8           3.2            99.9
+     Denver      7           18.8      16.7       10.8      5.4       2.8       0.0       29.4       30.0       -0.6     60.8           3.3           100.0
+     Denver      8           18.8      16.9       11.0      5.4       2.2       0.0       28.9       28.2        0.7     60.6           3.3            99.6
+     Denver      9           18.8      14.6       10.7      4.4       1.2       0.0       26.4       27.9       -1.5     62.9           3.2           100.0
+     Denver     10           18.8      13.8        9.4      3.9       0.4       0.2       23.7       24.9       -1.2     63.8           3.1           100.0
+     Denver     11           19.3      14.7        8.2      4.2       0.1       0.7       23.0       18.9        4.1     63.2           3.2           100.0
+     Denver     12           19.4      15.2        8.3      4.4       0.1       0.9       23.5       16.1        7.4     62.8           3.2            99.8
+Minneapolis      1           19.0      15.7        9.4      5.6       0.0       3.2       28.2       11.0       17.3     62.0           3.2            99.7
+Minneapolis      2           19.1      15.9        8.4      5.4       0.0       2.7       26.5       17.3        9.2     61.9           3.2            99.8
+Minneapolis      3           18.8      15.6        8.8      5.1       0.0       1.3       25.1       21.3        3.8     62.0           3.2           100.0
+Minneapolis      4           18.8      16.0        9.8      5.1       0.1       0.5       25.4       21.8        3.6     61.4           3.3            99.9
+Minneapolis      5           18.8      18.1       10.5      5.9       0.6       0.0       27.2       26.2        1.1     59.4           3.4            99.5
+Minneapolis      6           18.8      23.1       10.8      7.6       1.6       0.0       30.7       24.4        6.3     58.0           3.4            98.8
+Minneapolis      7           18.8      24.6       10.8      8.0       2.3       0.0       32.0       26.4        5.6     58.0           3.4            99.3
+Minneapolis      8           18.8      23.9       10.9      8.0       1.8       0.0       31.4       23.8        7.6     58.0           3.4            98.1
+Minneapolis      9           18.8      21.5       10.6      7.2       1.1       0.0       29.5       22.0        7.4     58.0           3.4            98.4
+Minneapolis     10           19.0      17.3        9.3      5.6       0.2       0.1       25.4       17.4        7.9     60.4           3.3            99.5
+Minneapolis     11           19.0      16.3        9.1      5.4       0.0       0.9       25.4       12.3       13.1     61.5           3.2           100.0
+Minneapolis     12           19.0      15.9       10.1      5.6       0.0       2.1       27.9        7.8       20.1     61.7           3.2            99.7
+    Seattle      1           18.8      17.0       10.0      5.8       0.0       0.5       26.4        8.1       18.3     60.5           3.3            99.9
+    Seattle      2           18.9      17.0        9.7      5.7       0.0       0.5       26.0       10.2       15.7     60.6           3.3           100.0
+    Seattle      3           18.8      17.0        9.6      5.6       0.0       0.3       25.4       14.9       10.5     60.5           3.3            99.7
+    Seattle      4           18.8      17.0        9.5      5.5       0.0       0.1       25.1       21.3        3.8     60.5           3.3            99.6
+    Seattle      5           18.8      18.7        9.9      6.0       0.2       0.0       26.3       25.9        0.5     58.8           3.4            99.6
+    Seattle      6           18.8      19.9       10.1      6.5       0.3       0.0       27.2       27.4       -0.2     58.0           3.4            99.3
+    Seattle      7           18.8      22.4       10.6      7.4       0.9       0.0       29.4       31.4       -2.0     58.0           3.4            99.2
+    Seattle      8           18.8      22.6       10.6      7.6       0.8       0.0       29.6       24.4        5.2     58.0           3.4            98.1
+    Seattle      9           18.8      20.6        9.8      6.9       0.2       0.0       27.3       20.6        6.8     58.0           3.4            97.2
+    Seattle     10           19.0      18.7        9.3      6.3       0.0       0.1       25.8       14.4       11.4     58.9           3.4            98.4
+    Seattle     11           18.8      17.7        9.8      6.0       0.0       0.2       26.2        8.5       17.6     59.9           3.3            99.9
+    Seattle     12           18.9      17.7       10.6      6.1       0.0       0.3       27.1        5.8       21.3     59.9           3.3            99.6
+    Phoenix      1           19.3      14.8        8.6      4.6       0.3       0.1       23.3       21.9        1.4     63.2           3.2            99.7
+    Phoenix      2           18.8      13.9        9.6      4.4       0.5       0.0       24.4       25.7       -1.3     63.6           3.2            98.9
+    Phoenix      3           18.8      14.3       10.4      4.6       0.6       0.0       25.6       27.6       -2.0     63.2           3.2            99.7
+    Phoenix      4           18.8      14.5       10.9      5.2       2.1       0.0       28.5       33.2       -4.7     63.0           3.2            97.3
+    Phoenix      5           18.8      16.1       10.8      6.1       4.0       0.0       31.5       33.2       -1.7     61.4           3.3            93.3
+    Phoenix      6           18.8      17.8       10.3      7.2       6.4       0.0       35.0       33.4        1.6     59.6           3.4            95.0
+    Phoenix      7           18.8      20.8       10.6      8.2       7.7       0.0       37.8       31.6        6.3     58.0           3.4            99.7
+    Phoenix      8           18.8      22.1       11.0      8.0       7.6       0.0       38.0       29.8        8.2     58.0           3.4           100.0
+    Phoenix      9           18.8      20.2       11.0      7.2       6.0       0.0       35.2       29.7        5.5     58.0           3.4            99.4
+    Phoenix     10           18.8      16.5       10.7      6.1       3.3       0.0       30.6       29.1        1.4     60.9           3.3            96.4
+    Phoenix     11           18.8      14.4       10.0      4.8       0.8       0.0       25.6       24.0        1.6     63.1           3.2            98.1
+    Phoenix     12           18.9      14.3        9.7      4.6       0.4       0.0       24.6       21.3        3.2     63.4           3.2            99.6
+    Atlanta      1           19.4      17.4        8.7      5.8       0.0       0.7       25.1       17.5        7.6     60.7           3.3            99.3
+    Atlanta      2           18.9      18.2        9.4      6.0       0.1       0.3       25.8       18.5        7.3     59.4           3.4            98.7
+    Atlanta      3           18.8      18.4       10.0      6.0       0.1       0.1       26.5       22.6        3.9     59.1           3.4            98.3
+    Atlanta      4           18.8      20.9       10.7      6.9       0.6       0.0       28.7       24.7        4.0     58.0           3.4            97.7
+    Atlanta      5           18.8      24.5       10.9      8.2       1.4       0.0       31.2       22.9        8.3     58.0           3.4            97.4
+    Atlanta      6           18.8      26.3       10.6      8.7       3.1       0.0       33.4       25.2        8.2     58.0           3.4            98.2
+    Atlanta      7           18.8      27.6       10.8      9.5       4.0       0.0       35.5       24.9       10.6     58.0           3.4            98.4
+    Atlanta      8           18.8      26.4       11.0      9.2       3.3       0.0       34.7       24.6       10.1     58.0           3.4            97.9
+    Atlanta      9           18.8      24.0       11.0      8.3       2.3       0.0       32.5       22.4       10.1     58.0           3.4            98.8
+    Atlanta     10           18.8      19.5       10.4      6.5       0.8       0.0       28.1       23.6        4.5     58.0           3.4            98.6
+    Atlanta     11           19.1      18.3        9.4      6.1       0.2       0.2       25.9       19.2        6.7     59.4           3.4            98.8
+    Atlanta     12           19.4      17.7        8.9      5.8       0.0       0.5       25.3       16.5        8.8     60.5           3.3            98.9
+                         Denver  Minneapolis  Seattle  Phoenix  Atlanta
+worst_day_l                22.1         31.8     25.5     27.1     31.0
+day_99pct_l                19.7         29.4     24.6     25.5     29.7
+summer_mean_l              16.5         23.9     21.6     20.3     26.8
+worst_hour_l                2.3          2.1      2.1      2.1      2.0
+hours_at_full_power_pct     0.1          0.4      0.0      1.4      1.7
+peak_evap_w              2800.0       2800.0   2800.0   2800.0   2800.0
+p99_evap_w               2387.7       2668.1   2448.5   2799.9   2800.0
+                                             caught_l                    climate_kwh                    total_kwh                    rh_ok_pct                    fresh_l                   
+site                                          Atlanta Denver Minneapolis     Atlanta Denver Minneapolis   Atlanta Denver Minneapolis   Atlanta Denver Minneapolis Atlanta Denver Minneapolis
+change                                                                                                                                                                                      
+base                                             21.6   15.0        18.7         9.5    6.3         8.4      29.4   25.2        27.9      98.4   99.9        99.4    58.8   62.7        60.2
+garden allowed 80%                               21.2   13.5        18.0         8.6    5.3         7.5      28.4   24.1        26.9      94.8   99.9        97.8    59.1   64.1        60.8
+garden exchanges 5 L/s with the room, not 15     22.0   16.1        19.4         9.8    6.7         8.7      29.7   25.7        28.2      99.2   99.9        99.7    58.4   61.6        59.5
+garden held at 60%                               22.0   16.4        19.4        11.5    8.2        10.4      31.6   27.3        30.1      98.8   98.6        99.4    58.4   61.2        59.5
+heat pump 20% worse                              21.6   14.9        18.7        11.6    7.5        10.0      31.7   26.5        29.6      98.5   99.9        99.4    58.8   62.7        60.2
+largest harvest, 141 mol/day                     26.5   19.9        23.7        11.2    7.9        10.1      34.9   30.6        33.4      98.3   99.9        99.3    58.8   62.9        60.3
+no air-to-air recuperator at the coil            21.6   15.0        18.7        10.2    6.7         9.2      30.1   25.7        28.8      98.1   99.9        99.2    58.7   62.7        60.2
+no moisture recovery in fresh air                22.5   13.6        18.4         9.8    5.9         8.4      29.7   24.8        27.8      90.6   88.7        91.2    58.9   64.1        60.9
+plants give off 0.10 L/mol                       13.3    5.3        10.3         6.1    3.4         5.1      25.7   22.0        24.3      96.8   99.1        98.2    59.1   64.6        60.6
+plants give off 0.20 L/mol                       24.9   18.2        22.0        10.8    7.6         9.7      30.8   26.6        29.3      98.4   99.9        99.4    58.8   62.8        60.2
+room buffer 2 instead of 6                       21.0   15.0        18.4         9.2    6.3         8.2      29.0   25.2        27.7      79.3   96.5        88.3    59.0   62.7        60.3
+shades never used                                21.5   14.8        18.6         9.8    6.6         8.6      29.6   25.5        28.1      98.7   99.9        99.5    58.8   62.8        60.2
+walls 25% leakier to heat                        21.7   15.1        18.8         9.7    6.6         8.8      29.6   25.6        28.4      98.4  100.0        99.4    58.7   62.5        60.1
+            rh_ok_pct                      over26_pct                  total_kwh                     
+coil_kw           2.0    2.8    3.5    4.5        2.0   2.8   3.5  4.5       2.0    2.8    3.5    4.5
+site                                                                                                 
+Atlanta         96.03  98.42  98.48  98.36      22.02  0.61  0.00  0.0     28.68  29.41  29.33  29.19
+Denver          99.25  99.92  99.92  99.94       4.83  0.00  0.00  0.0     25.21  25.22  25.13  25.02
+Minneapolis     97.76  99.38  99.41  99.34       9.77  0.06  0.00  0.0     27.65  27.91  27.82  27.70
+Phoenix         92.86  98.10  98.14  98.18      30.51  9.33  0.17  0.0     29.06  30.05  30.16  30.04
+Seattle         97.20  99.21  99.20  99.19       2.21  0.00  0.00  0.0     26.81  26.83  26.72  26.60
+                           Denver  Minneapolis  Seattle  Phoenix  Atlanta
+worst_day_l                 22.06        31.81    25.49    27.13    30.98
+day_99pct_l                 19.68        29.36    24.60    25.48    29.69
+summer_mean_l               16.46        23.87    21.64    20.29    26.78
+worst_hour_l                 2.33         2.15     2.12     2.11     1.99
+hours_at_full_power_pct      0.05         0.36     0.05     1.38     1.74
+peak_evap_w               2800.00      2800.00  2800.00  2800.00  2800.00
+p99_evap_w                2387.75      2668.10  2448.51  2799.90  2800.00
+free_worst_day_l_at_0.17    22.11        31.95    25.52    27.19    31.06
+free_999_hour_l_at_0.17      1.83         1.97     1.84     1.80     2.07
+free_worst_day_l_at_0.2     25.46        35.28    28.84    30.51    34.36
+free_999_hour_l_at_0.2       2.20         2.31     2.20     2.05     2.31
+                rh_ok_pct                                                                                                                 rh_under40_pct                                                                                                                
+room_store            6.0                                                            2.0                                                             6.0                                                            2.0                                                 
+extraction  no extraction 70% of steam extracted 70% extracted, dry to 50% no extraction 70% of steam extracted 70% extracted, dry to 50%  no extraction 70% of steam extracted 70% extracted, dry to 50% no extraction 70% of steam extracted 70% extracted, dry to 50%
+site                                                                                                                                                                                                                                                                    
+Atlanta             96.23                  99.90                     99.92         80.33                  87.58                     93.84           0.06                   0.08                      0.08          0.81                   0.89                      0.89
+Denver              98.71                  98.56                     98.38         91.91                  94.08                     94.04           1.28                   1.44                      1.62          5.73                   5.92                      5.96
+Minneapolis         96.06                  97.03                     96.84         83.47                  89.16                     91.12           2.54                   2.96                      3.16          6.79                   7.01                      7.09
+Phoenix             97.68                  97.62                     97.62         94.10                  94.67                     94.75           2.28                   2.37                      2.37          5.03                   5.21                      5.22
+Seattle             98.17                  99.88                     99.88         87.79                  97.28                     98.73           0.10                   0.12                      0.12          0.38                   0.39                      0.40
+                                                 room_mean_c  room_peak_c  garden_peak_c  room_over60_pct
+Atlanta month 7, all working                            24.5         26.9           23.9              2.0
+Atlanta month 7, mini-split lost, lamps on              33.5         40.3           39.5              0.0
+Atlanta month 7, mini-split lost, lamps off             33.1         39.9           38.6              0.0
+Phoenix month 7, all working                            26.2         30.5           24.3              0.0
+Phoenix month 7, mini-split lost, lamps on              40.4         48.9           48.1              0.0
+Phoenix month 7, mini-split lost, lamps off             39.8         48.3           46.8              0.0
+Minneapolis month 1, all working                        21.2         24.3           21.8              0.0
+Minneapolis month 1, mini-split lost, lamps on          20.5         24.3           25.6              0.0
+Minneapolis month 1, mini-split lost, lamps off         20.5         24.2           28.4              0.0
+{
+ "Denver": {
+  "water_in_kg": 25157.949350944924,
+  "water_out_kg": 25157.868889853213,
+  "gap_pct": 0.0003198237288270248,
+  "total_kwh_5min": 25.215638400408757,
+  "total_kwh_1min": 25.207315711411454,
+  "rh_ok_5min": 99.92396593673966,
+  "rh_ok_1min": 99.93537104622871,
+  "climate_kwh_5min": 6.306306627988777,
+  "climate_kwh_1min": 6.298671133495838
+ },
+ "Atlanta": {
+  "water_in_kg": 25125.854354871004,
+  "water_out_kg": 25124.860604472393,
+  "gap_pct": 0.003955090977500596,
+  "total_kwh_5min": 29.40662473782109,
+  "total_kwh_1min": 29.4044503336725,
+  "rh_ok_5min": 98.41849148418491,
+  "rh_ok_1min": 98.64279197080292,
+  "climate_kwh_5min": 9.533606914940012,
+  "climate_kwh_1min": 9.531612048748652
+ }
+}
+winter mode
+       site  month  plant_vapor_l  caught_l  lamps_kwh  dry_kwh  heat_kwh  total_kwh  solar_kwh  short_kwh  fresh_l  room_rh_ok_pct  rh_under40_pct
+     Denver      1            3.2       0.5        2.1      0.2       2.9       12.3       16.6       -4.3     61.4            86.1            13.9
+     Denver      2            3.2       0.5        2.1      0.2       1.7       11.4       23.2      -11.8     61.4            85.0            15.0
+     Denver     12            3.3       0.6        2.1      0.2       1.4       10.9       16.1       -5.2     61.4            89.5            10.5
+Minneapolis      1            3.2       0.6        2.1      0.4       5.9       15.4       11.0        4.4     61.3            88.9            11.1
+Minneapolis      2            3.2       0.7        2.1      0.4       4.2       13.8       17.3       -3.5     61.2            90.6             9.4
+Minneapolis     12            3.3       0.8        2.1      0.5       4.5       14.0        7.8        6.2     61.1            92.8             7.2
+    Seattle      1            3.2       2.0        2.1      1.0       1.1       11.0        8.1        2.9     60.0            99.1             0.8
+    Seattle      2            3.2       1.8        2.1      0.9       0.9       10.6       10.2        0.4     60.2            99.3             0.5
+    Seattle     12            3.3       2.6        2.1      1.3       0.6       10.8        5.8        5.0     59.4            99.8             0.0
+    Phoenix      1            3.2       0.7        2.1      0.3       0.1       10.0       21.9      -12.0     61.2            91.4             8.3
+    Phoenix      2            3.2       0.5        2.1      0.2       0.0       10.0       25.7      -15.8     61.5            91.6             8.3
+    Phoenix     12            3.3       0.5        2.1      0.2       0.0        9.8       21.3      -11.5     61.4            92.3             7.5
+    Atlanta      1            3.2       2.2        2.1      0.9       1.0       11.1       17.5       -6.4     59.8            97.5             1.6
+    Atlanta      2            3.2       3.3        2.1      1.3       0.4       11.0       18.5       -7.5     58.6            97.6             0.2
+    Atlanta     12            3.3       2.5        2.1      1.1       0.6       11.0       16.5       -5.5     59.5            97.7             1.1
+damper shut and open, year means
+                                                               total_kwh                                                                                    fresh_l                              
+option      F sealed, plain dehumidifier when cool, mini-split when warm G as F plus an exhaust damper F sealed, plain dehumidifier when cool, mini-split when warm G as F plus an exhaust damper
+site                                                                                                                                                                                             
+Atlanta                                                             29.4                          28.3                                                         58.8                          61.6
+Denver                                                              25.2                          22.3                                                         62.7                          71.9
+Minneapolis                                                         27.9                          26.6                                                         60.2                          63.7
+Phoenix                                                             30.0                          26.2                                                         61.3                          71.3
+Seattle                                                             26.8                          25.6                                                         59.3                          63.1
+{
+ "room 21 C 55%, outside -10 C, surface 0.13": 2.33,
+ "room 21 C 55%, outside -10 C, surface 0.25": 1.21,
+ "room 21 C 55%, outside -20 C, surface 0.13": 1.76,
+ "room 21 C 55%, outside -20 C, surface 0.25": 0.92,
+ "room 21 C 55%, outside -30 C, surface 0.13": 1.42,
+ "room 21 C 55%, outside -30 C, surface 0.25": 0.74,
+ "garden 22 C 70%, outside -10 C, surface 0.13": 1.38,
+ "garden 22 C 70%, outside -10 C, surface 0.25": 0.72,
+ "garden 22 C 70%, outside -20 C, surface 0.13": 1.05,
+ "garden 22 C 70%, outside -20 C, surface 0.25": 0.55,
+ "garden 22 C 70%, outside -30 C, surface 0.13": 0.85,
+ "garden 22 C 70%, outside -30 C, surface 0.25": 0.44,
+ "garden 22 C 55%, outside -10 C, surface 0.13": 2.27,
+ "garden 22 C 55%, outside -10 C, surface 0.25": 1.18,
+ "garden 22 C 55%, outside -20 C, surface 0.13": 1.73,
+ "garden 22 C 55%, outside -20 C, surface 0.25": 0.9,
+ "garden 22 C 55%, outside -30 C, surface 0.13": 1.4,
+ "garden 22 C 55%, outside -30 C, surface 0.25": 0.73
+}
+{
+ "fresh_l_day": {
+  "vented": 66.30199999999999,
+  "sealed": 60.438
+ },
+ "shower_and_basin_l_day": 32.0,
+ "kitchen_toilet_rinse_l_day": 22.0,
+ "days_grey": 3.75,
+ "days_waste": 2.727272727272727,
+ "waste_tank_l": 60,
+ "days_fresh": {
+  "vented": 3.016500256402522,
+  "sealed": 3.3091763460074786
+ }
+}

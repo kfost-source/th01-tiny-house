@@ -15,7 +15,7 @@ First work session. The project folder, parameter file, requirements, budgets ch
 
 - Mass margin with the current dosing machine: 9.3%, and 6.1% with PET foam walls. The rule is 10%.
 - 3.4 kW of solar does not fit on the roof: 2.6 to 3.0 kW does.
-- The 28 L/day drying limit is too small for humid summers.
+- The 28 L/day drying limit is too small for humid summers. Job 2 proposes 36 L/day; the shared file is not changed yet.
 - eLamX2, Smokeview, CONTAM and EMHASS are only shown to start.
 - The shared tool loader stops CalculiX and OpenCourant from starting. The way round it is in the tool check.
 - Every yield, mass and energy figure is still an assumption. Several web figures come from search summaries, not from opened datasheets.
@@ -28,15 +28,29 @@ First work session. The project folder, parameter file, requirements, budgets ch
 
 ## Next
 
-The moisture, heat and water model (job 2 in `reports/gate-1-plan.md`), using the results below.
+Job 2 is done, see the end of this page. Its follow-ups: weigh plant water in the grow trial, measure how much moisture the interior soaks up, choose real machines, and raise the drying limit in the shared file.
 
 ## Gate 1, jobs 1a to 1c: crops, daylight, roof (2026-12-24)
 
 - **Daylight:** passes, 93 to 96% of daytime hours against 50%. Plants get much less sun than Gate 0 assumed.
 - **Roof:** 2.58 kW and a 1.4 m² strip skylight (DEC-006). 6.0 kW in total with eight ground panels, 214 kg.
 - **Crops:** SYS-014 is not met on 6 m². At most about 660 g/day expected, against 800. About 8 m² could reach it in good, dry months. Humid summers and cloudy winters fall far below.
-- **Water:** in dry air the plants' water is lost with the ventilation, so a 200 L fill lasts about 2.6 days. Job 2 must solve this.
+- **Water:** in dry air the plants' water is lost with the ventilation, so a 200 L fill lasts about 2.6 days. Job 2 below brings it back.
 - **Dosing machine:** the owner keeps the current one. The mass margin is about 8% by hand sum with the wall study's shell (DEC-002), under the 10% owed at the preliminary design gate. The mass check still shows 9.9%, because the shell, battery and solar lines in the shared file hold their first budgets. A missed margin no longer stops the rebuild at Concept stage; passing the 10,000 lb cap still does.
 - **Safety:** the parked house needs ground tie-downs. By hand sum it could tip at about 30 m/s when empty.
 - **Files:** `reports/gate-1/`, `garden/`, `sim/daylight/`, `sim/roof/`. Checked by a separate reviewer, 11 findings, then again after the corrections, 12 findings. All acted on or stated in the reports.
 - **Unproven:** every yield, care time and layout dimension.
+
+## Gate 1, job 2: heat, moisture and water (2026-12-24)
+
+- **Choice (DEC-007):** a closed garden, a plain dehumidifier, a mini-split and a damper. It catches about 18 L/day. A 200 L fill lasts 3.3 days, against 2.8 with the brief's way of venting.
+- **Humidity (SYS-004):** in the band 96 to 99% of hours in all five cities if the interior stores moisture as assumed. With a third of that storage and the best controls tried, 91 to 99%, so not proven.
+- **Electricity limits the garden.** Full growing needs 25 to 30 kWh/day. Atlanta must rest crops all year. Minneapolis and Seattle are short in deep winter even in winter mode.
+- **Tanks, no reuse:** the 60 L waste tank fills first, in 2.7 days. It needs about 75 to 80 L.
+- **Drying size:** 36 L/day and 2.4 L an hour, with 3.5 kW of cooling at the coil. `moisture.removal_capacity` still says 28, because the crop optimizer reads it.
+- **More growing area later:** about 2.5 kWh/day per extra square meter of shelves; its water is nearly all caught.
+- **Body width:** 2,550 or 2,420 mm makes no difference here, so DEC-004 is not affected.
+- **Safety:** if the cooling fails in July, rooms could reach about 40 °C in Atlanta and 49 °C in Phoenix.
+- **Files:** `reports/gate-1/2-moisture-heat-water.md`, `sim/moisture/`, `tests/test_moisture.py`. Branch `gate1/moisture-heat-water`, cut from `gate1/roof-crop-daylight`.
+- **Checked:** by a separate reviewer, 12 findings, all acted on or stated; not reviewed again after the corrections. Building part cross-checked in EnergyPlus.
+- **Unproven:** plant water use, moisture storage, every machine efficiency, all controls. No physical test.
