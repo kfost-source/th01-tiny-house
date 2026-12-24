@@ -18,9 +18,13 @@ python -m pytest tests/test_cad_route.py        the rules alone, seconds
 | `spec.py` | How a part is described, and what is refused |
 | `freecad_job.py`, `step_job.py`, `blender_job.py`, `onshape.py` | One program each: build or import, save, open again, measure what was saved |
 | `check.py` | All limits, the match check, clash rows, road limits, mass roll-up |
-| `models/` | One script per model. `test_rig.py` is the pattern to copy; it is not part of the house |
+| `models/` | One script per model. `test_rig.py` is the pattern to copy; it is not part of the house. `equipment.py` and `joints.py` hold loose parts, not yet placed |
+| `equipment.yaml` | Where each loose part gets its size and weight, and the list of parts without an agreed size |
+| `equipment_weights.py` | Loose parts and joints beside the mass list; writes `cad/parts/*-weights.csv` |
 
-Results go to `cad/freecad`, `cad/step`, `cad/blender`, `cad/parts` and `cad/parity/<model>`. A build that stops early leaves `RESULT: NOT FINISHED` in the summary. Trials with `--set` need their own `--out` folder. `--detail light` is for viewing; released models use `normal`.
+A plain build writes only to `_scratch/cad/<model>/out` and checks the parts against the released list in `cad/parts`. It works in any fresh checkout. A build that stops early leaves `RESULT: NOT FINISHED` in the summary there. Trials with `--set` need their own `--out` folder.
+
+**Releasing:** `python cad/route/build.py <model> --release` copies the files to `cad/freecad`, `cad/step`, `cad/blender` and `cad/parity/<model>`, but only after every check has passed. FreeCAD and Blender files cannot be merged, so Git LFS keeps them read-only until somebody holds their lock. `--release` first looks whether main has newer inputs, then takes the locks (both need the network). It stops if another person or another checkout has them, and never clears the read-only mark itself. The files are swapped all together: if one step fails, the old ones are put back and the message says which locks are still held. `--accept-list` only works together with `--release`. Two builds of one model cannot run at once. Give the locks back after the merge: `git lfs unlock <file>`. `--detail light` is for viewing; released models use `normal`.
 
 ## Adding the house
 
@@ -29,7 +33,7 @@ Results go to `cad/freecad`, `cad/step`, `cad/blender`, `cad/parts` and `cad/par
 3. List planned overlaps (a screw in foam) in `allow` with their number, least and most volume, and the reason. Everything else above 1 mm³ is a clash.
 4. Give hinged and sliding parts a place in each state in `states`, and the way between in `moves`; `swing()` makes the steps of a hinge.
 5. Something that is only set up on arrival gets `None` in `at`. It is then checked for clashes at home but not drawn. Something carried along is drawn where it is stowed.
-6. The first run fails for want of a parts list. Read the parts, then run once with `--accept-list`. Do that again after every intended change of parts or masses.
+6. The first run fails for want of a parts list. Read the parts, then run once with `--accept-list --release`. Do that again after every intended change of parts or masses.
 
 A budget line that is only partly drawn counts with its budget or its drawn mass, whichever is larger, so a half-finished model never looks light.
 
