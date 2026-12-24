@@ -6,7 +6,7 @@
 
 - **Chosen at concept level (DEC-020):** a gooseneck with the bed area over the truck, 8.6 m overall. Likely 5,160 kg (11,376 lb), 9.0% under the new limit, **57 kg short of the 10% rule**, about 170 kg with the drafts for food and power.
 - **Truck:** any truck rated for it; needs 3,100 lb payload, 22,000 lb combined and an 8 ft bed. An electric pickup is no longer a condition.
-- **Way back:** a bumper-pull with an 8.0 m body, 428 kg lighter, less steady.
+- **Way back:** a bumper-pull with an 8.0 m body, 428 kg lighter. **The trailer choice is open:** the gooseneck is not shown to be steadier, and the bumper-pulls have not had the same sway test.
 - **Hitch load:** 19% planned, never under 17%, 88 km/h at most, at most 100 kg of loose things over the truck. 105 km/h is not supported (`reports/gate-1/gooseneck-sway.md`).
 - **Unproven:** brakes that cannot lock, the neck corner, twist and side bending, braking in a turn, legs, way out of the raised part, every weight.
 - **Next:** cut weight, interior layout, sway study, 3D frame model of the neck, then CAD. `params/th01.yaml` revision 10 holds the gooseneck's weights and outer places, at concept level. The places inside still wait for DEC-022. The studies below describe the 10,000 lb bumper-pull; its numbers are frozen in `reports/gate-1/params-bumper-pull.yaml`, which `load_bumper_pull()` reads.
@@ -39,17 +39,17 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Next
 
-1. Take weight out (DEC-028), check the gooseneck in detail, find the second way out, then food and power within what is left. The nine conditions are in `reports/gate-1/closing.md`.
+1. Run the bumper-pulls A and E through the same sway test and settle the trailer (DEC-020). Then take weight out (DEC-028), check the gooseneck in detail, find the second way out, then food and power within what is left. The ten conditions are in `reports/gate-1/closing.md`.
 2. Chassis: size the axle tube, the flexible hanger and the neck again for the gooseneck, in simulation.
 3. Confirm the backup heater's listing. Choose foam and fire barrier for the battery box: 34 mm is there for both. The shell study must let the floor carry the frame's sideways shear.
 4. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
 
 ## New weight limit and Gate 1 close-out (job 6, 2026-12-24)
 
-- **Result:** go, with conditions; the 10% weight test is not met. 57 requirements (18 top-level, 39 safety and legal), each with a pass limit, proof and owner. 44 hazards, all open, each tied to a requirement. 3 requirements are met on paper, 7 partly, 14 are not met.
+- **Result:** go, with conditions; the 10% weight test is not met. 58 requirements (18 top-level, 40 safety and legal), each with a pass limit, proof and owner. 45 hazards, all open, each tied to a requirement. 3 requirements are met on paper, 6 partly, 14 are not met.
 - **Law above 10,000 lb:** no federal commercial licence for private trips, but some states want a special one (California above 10,000 lb). A rear guard and reflective tape come in, unless the house counts as living quarters. A bumper hitch stops at about 10,000 lb with the present 1,100 lb limit. A gooseneck needs a heavier truck.
 - **Files:** `reports/gate-1/closing.md`, `decisions/DEC-019.md`, `requirements/`, `safety/`, `reports/gate-1/legal-path.md`, `tests/test_requirements.py`.
-- **Checked:** by a separate reviewer, 15 findings, acted on. The corrections were tested, not reviewed again.
+- **Checked:** by a separate reviewer, 15 findings, acted on. A second check of the corrections and the gooseneck values made 8 more, also acted on.
 - **Unproven:** many pass limits are the team's first choice. State licence rules come from summaries. The published NFPA 1192 is unread.
 - **Old results** about the trailer, layout and climate below were made for the 10,000 lb limit and stay as the record of their time.
 

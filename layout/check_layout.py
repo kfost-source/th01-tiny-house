@@ -233,6 +233,6 @@ if __name__ == "__main__":
         print("  MISSES:", r["misses"] or "none")
     q = C["plans"][CHOSEN]; b = boxes(CHOSEN); have = dict(axle_x=round(R[CHOSEN]["axle_m"] * 1000, -1), floor_above_road=round(FLOOR * 1000), bath_length=C["bath"]["length"], bed_length_x=R[CHOSEN]["bed_floor_mm"][0],
         door_x=q["door"][0], door_opening=q["door"][1] - q["door"][0], skylight_y=q["skylight"][2], machine_x=b["dosing machine"]["box"][0])
-    off = {k: (x, v("layout", k)) for k, x in have.items() if x != v("layout", k)}; print("\nshared numbers that differ from th01.yaml:", off or "none")
+    off = {k: (x, v("layout", k)) for k, x in have.items() if x != v("layout", k)}; print("\nshared numbers that differ from the frozen bumper-pull file:", off or "none")
     (HERE / "results.json").write_text(json.dumps(R, indent=1), encoding="utf-8", newline="\n"); draw(list(C["plans"]), R).savefig(HERE / "plans.png", dpi=130, facecolor="white")
     print(f"layout {CHOSEN}:", "pass" if not off and not R[CHOSEN]["misses"] else "FAIL"); sys.exit(bool(off or R[CHOSEN]["misses"]))

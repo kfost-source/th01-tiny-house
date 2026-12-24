@@ -3,7 +3,7 @@
 ## Unreleased, Concept stage
 
 - `params/th01.yaml` revision 10: the gooseneck's weights and places, concept level (DEC-020). The old bumper-pull's numbers are frozen in `reports/gate-1/params-bumper-pull.yaml`, and the studies made with them read that file.
-- Gate 1 verdict: go, with conditions, 10% weight margin not met yet (`reports/gate-1/closing.md`). All 18 top-level requirements have pass limits, 39 safety and legal ones added, hazard list from 28 to 44, compliance matrix from 27 to 35 rows, risk register re-ranked, `tests/test_requirements.py`.
+- Gate 1 verdict: go, with conditions, 10% weight margin not met yet (`reports/gate-1/closing.md`). All 18 top-level requirements have pass limits, 40 safety and legal ones added, hazard list from 28 to 45, compliance matrix from 27 to 35 rows, risk register re-ranked, `tests/test_requirements.py`.
 - Trailer type chosen for the new limit (DEC-020): gooseneck with a bed area over the truck, 8.6 m. Likely 5,160 kg, 57 kg short of the 10% rule. Study of five trailers in `sim/gooseneck/`. Nobody outside is contacted during design.
 - Concept water system (DEC-023): `water/`, `sim/water/`, `reports/gate-1/water-system.md`. Hot water needs about 2.2 kWh/day against 0.9 budgeted; revision 10 has it.
 - Weight limit raised from 10,000 to 12,500 lb by the owner (DEC-019), `params/th01.yaml` revision 9. The drawn frame stays checked to 4,536 kg only, now its own number (`chassis.design_mass`), and the mass roll-up reports both.

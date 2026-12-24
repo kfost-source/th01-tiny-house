@@ -81,7 +81,7 @@ STATEMENT: The house shall stop swinging by itself after a lane change, a gust o
 PASS_LIMIT: At 105 km/h, in every loading the departure check lets through, with 10% of the cargo in the wrong place, after each of the three disturbances and with stability control switched off: 5% or less of the first swing is left after three cycles.
 PROOF: VT-05, then a road test by a specialist.
 BASIS: SOURCED, owner's brief for speed and loading. The 5% is the project's reading of 'dies out'.
-STANDING: Not met: 105 km/h is not supported. With 19% on the hitch 4.8% is left in the worst truck tried, with 18% up to 9.3%. At 88 km/h 19% leaves 1.3% and 17% leaves 4.3%, if no more than 100 kg rides over the truck and spare weight stays on the lower floor (SIMULATED, reports/gate-1/gooseneck-sway.md). So: 88 km/h limit on a placard at the coupler and a speed warning in the cab.
+STANDING: Not met: 105 km/h is not supported. With 19% on the hitch 4.8% is left in the worst truck tried, with 18% up to 9.3%. At 88 km/h 19% leaves 1.3% and 17% leaves 4.3%, if no more than 100 kg rides over the truck and spare weight stays on the lower floor (SIMULATED, reports/gate-1/gooseneck-sway.md). No allowed share is left that passes at 105 in every loading, so either the owner accepts 88 km/h or the trailer changes. Until then: 88 km/h on a placard at the coupler and a speed warning in the cab.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001
@@ -108,7 +108,7 @@ OWNER_ROLE: Chassis and towing
 HAZARDS: HZ-15, HZ-25, HZ-29
 TITLE: Departure check
 STATEMENT: The departure check shall refuse to release the house when weight, hitch load, tanks or latches are wrong.
-PASS_LIMIT: It blocks when the total is over the lower of 12,500 lb and the rated weight of the frame in use, when an axle, tyre or hitch load is over its rating, when the hitch carries less than 17% or more than 21% of the weight, planned at 19%, when more than 100 kg of loose things ride over the truck, when any tank is above its travel level, when a latch or panel is open, or when a sensor is lost. All of twenty planted errors are caught. Weight error 2% or less and hitch load error 5% or less, and each error is counted against the house: at 12,500 lb it blocks from 12,250 lb shown.
+PASS_LIMIT: It blocks when the total is over the lower of 12,500 lb and the rated weight of the frame in use, when an axle, tyre or hitch load is over its rating, when the hitch carries less than 17% or more than 21% of the weight, planned at 19%, when more than 100 kg rides over the truck beyond shell and frame, bed, bedding and lining included, by a weighed list, when any tank is above its travel level, when a latch or panel is open, or when a sensor is lost. All of twenty planted errors are caught. Weight error 2% or less and hitch load error 2% or less, each counted against the house: it blocks from 12,250 lb shown, and lets through a shown hitch share of about 17.7 to 20.2%.
 PROOF: VT-01, VT-20, VT-16, then a check against a certified scale.
 BASIS: Hitch shares and the 100 kg SIMULATED, reports/gate-1/gooseneck-sway.md; the brief's 11 to 12% was for a bumper hitch. Errors and number of tests ASSUMED.
 STANDING: Not designed.
@@ -183,10 +183,10 @@ OWNER_ROLE: Safety
 HAZARDS: HZ-05, HZ-23
 TITLE: Time to get out of a fire
 STATEMENT: In any fire that starts in one place, everyone shall be able to leave alive.
-PASS_LIMIT: For fires in kitchen, battery box, power bay, bed and entrance: an alarm sounds at the pillow (75 dBA or more) and one way out stays below 60 °C and below 1,400 ppm carbon monoxide, with 3 m of sight, for three times the measured escape time and at least 3 minutes. People in the bathroom are included. Fire extinguisher 1-A:10-B:C within 610 mm of the door. Paper emergency card beside it.
+PASS_LIMIT: For fires in kitchen, battery box, power bay, bed and entrance: an alarm sounds at the pillow (75 dBA or more) and one way out stays below 60 °C and below 1,400 ppm carbon monoxide, with 3 m of sight, for three times the measured escape time and at least 3 minutes. People in the bathroom and asleep in the raised part, where smoke gathers first, are included, with an alarm in the raised part itself. Fire extinguisher 1-A:10-B:C within 610 mm of the door. Paper emergency card beside it.
 PROOF: VT-14 fire model, then judgment by a fire engineer.
 BASIS: ASSUMED; extinguisher SOURCED from NFPA 1192 committee papers.
-STANDING: Not studied. The bathroom has one way out, which fails if the fire is at the entrance.
+STANDING: Not studied. The bathroom of floor plan B had one way out, and the raised bed of the gooseneck has none that is safe besides the stairs.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-011
@@ -215,7 +215,7 @@ OWNER_ROLE: Water
 HAZARDS: HZ-07
 TITLE: No Legionella
 STATEMENT: Hot water, cold water, tanks and the shower loop shall not grow Legionella.
-PASS_LIMIT: Stored hot water at 60 °C or more. Drinking water in tank and cold pipes at 25 °C or less; after 24 hours above that it is flushed or disinfected before use, by an alarm that needs no server. No dead pipe longer than 1 m. Automatic flush after 3 days without use. Loop water is not kept from one shower to the next. Laboratory finds less than 1 colony per mL after a 14-day idle trial.
+PASS_LIMIT: Stored hot water at 60 °C or more. Drinking water in tank and cold pipes at 25 °C or less; after 24 hours above that an alarm that needs no server asks to empty and refill it before use. No dead pipe longer than 1 m. Automatic flush after 3 days without use. Loop water is not kept from one shower to the next. Laboratory finds less than 1 colony per mL after a 14-day idle trial.
 PROOF: Drawing review, then laboratory tests by a water specialist.
 BASIS: ASSUMED.
 STANDING: Not met: with hand taps nothing flushes by itself (DEC-023). The rest is concept: heater held at 60 °C, short branches, warning when the tank passes 25 °C.
@@ -441,7 +441,7 @@ OWNER_ROLE: Chassis and towing
 HAZARDS: HZ-32
 TITLE: Does not roll away
 STATEMENT: The unhitched house shall not move.
-PASS_LIMIT: At full weight, unhitched on a 10% slope with wheel chocks and tongue jack down, no movement in 24 hours. The coupler locks shut and is checked by a pull test before every trip.
+PASS_LIMIT: At full weight, unhitched on a 10% slope with wheel chocks and landing legs down, no movement in 24 hours. The coupler locks shut and is checked by a pull test before every trip.
 PROOF: Calculation, then a test.
 BASIS: ASSUMED.
 STANDING: Not studied.
@@ -489,7 +489,7 @@ STATEMENT: The house shall not tip over in a hard turn, a swerve or a side wind 
 PASS_LIMIT: Every loading the departure check lets through, at the real height of the balance point: no wheel lifts at 0.5 g steady sideways, nor in a 20 m/s side gust at the towing speed limit. A wind limit for towing is on the coupler placard and in the departure check.
 PROOF: Hand sum and the 3D towing model, then a tilt test by a specialist.
 BASIS: ASSUMED. 0.5 g is the side load of the owner's brief.
-STANDING: Partly met: the house tips at about 0.62 g in a rigid sum (CALCULATED); springs and tyres make it lower. Side wind on the road not studied.
+STANDING: Not studied on springs: 0.62 g in a rigid sum (CALCULATED), less on real springs and tyres, so 0.5 g is not shown. Side wind on the road not studied.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001
@@ -515,8 +515,8 @@ STATUS: Draft
 OWNER_ROLE: Chassis and towing
 HAZARDS: HZ-37
 TITLE: Stays attached if the coupler fails
-STATEMENT: The house shall stay attached to the truck and off the road if the coupler opens or breaks.
-PASS_LIMIT: Two chains, each with a breaking strength at or above the label weight, with an attachment that holds the same. With the coupler open the chains hold the hitch end over the truck bed, 50 mm or more clear of it. The breakaway cable is not fastened to a chain.
+STATEMENT: The house shall stay attached to the truck if the coupler opens or breaks.
+PASS_LIMIT: Two chains, each with a breaking strength at or above the label weight, with an attachment that holds the same. With the coupler open and the truck braking at 0.8 g the chains keep the hitch end inside the truck bed: it does not pass the tailgate, and no part of the house touches the cab. The breakaway cable is not fastened to a chain.
 PROOF: Supplier certificates, calculation, then a pull test.
 BASIS: ASSUMED from the usual reading of SAE J684, which is UNREAD. See CM-34.
 STANDING: Not designed.
@@ -570,6 +570,21 @@ RELATIONS:
   VALUE: SYS-006
 - TYPE: Parent
   VALUE: SYS-009
+
+[REQUIREMENT]
+UID: SAF-36
+STATUS: Draft
+OWNER_ROLE: Industrial design
+HAZARDS: HZ-45
+TITLE: No falls from the raised bed
+STATEMENT: Nobody shall fall from the raised bed or down its stairs at night.
+PASS_LIMIT: A guard on every open side, 350 mm or more above the mattress and holding 0.9 kN, with no gap over 100 mm. Stairs: steps 230 mm high or less and 250 mm deep or more, a handrail, and 10 lux on them within 1 second of a foot on the floor, also with the power lost.
+PROOF: CAD check, load test, then demonstration by five adults of different size.
+BASIS: ASSUMED.
+STANDING: Not designed. 33 kg of stairs and guard rail is in the budget; the raised floor is 1.06 m above the main one.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
 
 [REQUIREMENT]
 UID: LEG-01

@@ -1,6 +1,6 @@
 # Hazard list
 
-Reviewed at the end of Gate 1, 2026-12-24. **All 44 are open.** None may be closed without evidence and, where marked, a licensed or certified person. Harm runs from 1 to 5 and is ASSUMED: 5 can kill several people, 4 can kill or maim one, 3 needs a doctor. Every hazard has at least one requirement with a pass limit in `requirements/safety-and-legal.sdoc`; `tests/test_requirements.py` checks that. No hazard with harm 4 or 5 may be open when preliminary design closes (Gate 3).
+Reviewed at the end of Gate 1, 2026-12-24. **All 45 are open.** None may be closed without evidence and, where marked, a licensed or certified person. Harm runs from 1 to 5 and is ASSUMED: 5 can kill several people, 4 can kill or maim one, 3 needs a doctor. Every hazard has at least one requirement with a pass limit in `requirements/safety-and-legal.sdoc`; `tests/test_requirements.py` checks that. No hazard with harm 4 or 5 may be open when preliminary design closes (Gate 3).
 
 | ID | Hazard | Who is hurt | Harm | First control | Requirement | Needs a professional |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -48,5 +48,6 @@ Reviewed at the end of Gate 1, 2026-12-24. **All 44 are open.** None may be clos
 | HZ-42 | Heated water with no room to expand: burst pipe or heater | Occupants | 4 | Pressure tank, relief valve at 4 bar | SAF-34 | Yes, plumber |
 | HZ-43 | 200 L from a cracked tank reaches floor, battery or power bay | Occupants | 4 | Pan with a drain that keeps up, sensor | SAF-35 | Yes, plumber and electrical |
 | HZ-44 | Ice from drained water near the steps or a way out | Occupants, bystanders | 3 | Drain outlet away from steps and exits | SAF-22 | No |
+| HZ-45 | Fall from the raised bed, 1.06 m, or down its stairs at night | Occupants | 4 | Guard, handrail, light that needs no server | SAF-36 | No |
 
-HZ-29 to HZ-44 are new. HZ-38 to HZ-44 come from the water study (DEC-023). HZ-31, HZ-34 and HZ-35 were known from earlier studies but were missing from this list. The independent review found HZ-35 to HZ-37 missing.
+HZ-29 to HZ-45 are new. HZ-23 and HZ-27 still describe floor plan B of the old trailer and must be rewritten with the gooseneck's layout (DEC-022). HZ-38 to HZ-44 come from the water study (DEC-023). HZ-31, HZ-34 and HZ-35 were known from earlier studies but were missing from this list. The independent review found HZ-35 to HZ-37 missing.
