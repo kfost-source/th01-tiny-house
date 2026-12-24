@@ -1,0 +1,53 @@
+trailer study 5160 kg, 10% rule 5103 kg, axles 5.83 m behind the pin, hitch 19.0%
+neck: {'strong_to_m': 1.31, 'splice_m': 1.2, 'share_of_limit': 0.93, 'kg': -16.1, 'x': 0.425, 'len': 1.5499999999999998}
+with the drafts of other studies 5283 kg: 180 kg to find
+
+add    wet straw of the first mushroom batch      +16.0 kg (+12 to +22) at 3.89/7.10 m, hitch +0.04 points
+add    second batch of mushrooms                  +22.0 kg (+15 to +35) at 3.89/7.10 m, hitch +0.06 points
+add    1.3 m2 more shelves                        +43.0 kg (+31 to +61) at 6.60 m, hitch -0.27 points
+add    sixth roof panel                           +14.0 kg (+12 to +17) at 1.00 m, hitch +0.17 points
+add    more power equipment                       +18.0 kg (+10 to +30) at 2.12 m, hitch +0.15 points
+add    second climate unit                        +10.0 kg (+4 to +18) at 2.12 m, hitch +0.09 points
+now    neck beams lighter ahead of the corner     -16.1 kg (-20 to -6) at 0.42 m, hitch -0.22 points
+now    plain toilet straight over its tank        -21.0 kg (-24 to -15) at 2.74/7.81 m, hitch -0.13 points
+now    deck windows counted twice                 -15.0 kg (-15 to +0) at 1.15 m, hitch -0.17 points
+now    one outside blind for sun and night        -14.0 kg (-20 to +0) at 5.00 m, hitch +0.01 points
+now    water parts, newer count                   -14.0 kg (-25 to +0) at 5.20 m, hitch +0.02 points
+now    drinking water for the road, 20 L          -10.0 kg (-10 to -10) at 5.22 m, hitch +0.02 points
+now    shower on the house wall itself            -10.0 kg (-14 to -3) at 2.88/7.67 m, hitch -0.06 points
+now    thinner floor covering                      -6.0 kg (-8 to -3) at 5.30 m, hitch +0.01 points
+now    no rack for the ground panels               -6.0 kg (-8 to -2) at 5.09 m, hitch +0.01 points
+next   deck over the truck 200 mm shorter         -30.8 kg (-37 to -22) at 0.40 m, hitch -0.43 points
+next   1 m2 of root trays becomes leaf trays      -20.0 kg (-30 to -10) at 5.09 m, hitch +0.03 points
+next   1.3 m2 more shelves come later             -43.0 kg (-61 to -31) at 6.60 m, hitch +0.27 points
+option mushroom straw dry on the road             -22.0 kg (-28 to -15) at 3.89/7.10 m, hitch -0.06 points
+option no sixth roof panel                        -14.0 kg (-17 to -12) at 1.00 m, hitch -0.17 points
+option 1 m2 less glass, far side and rear         -26.0 kg (-32 to -20) at 6.50 m, hitch +0.15 points
+option one climate unit instead of two            -28.0 kg (-36 to -20) at 2.12 m, hitch -0.24 points
+option plain instead of laminated glass           -53.0 kg (-60 to -45) at 5.00 m, hitch +0.05 points
+
+nothing taken out: 5283 kg = 11648 lb, 0 kg out, -180 kg to the 10% rule, margin 6.8%; 10 to 90%: 5016 to 5807, middle 5396; odds of the rule 0% / 16%, of the limit 98% / 80%
+   bath by the stairs: hitch 19.3% = 2247 lb at 5.83 m; axles for 19% 5.81 m, for 21 to 17% 5.97 to 5.65 m
+   bath at the rear: hitch 18.9% = 2201 lb at 5.83 m; axles for 19% 5.84 m, for 21 to 17% 6.00 to 5.68 m
+cheap ones: 5171 kg = 11400 lb, 112 kg out, -68 kg to the 10% rule, margin 8.8%; 10 to 90%: 4898 to 5727, middle 5296; odds of the rule 5% / 28%, of the limit 100% / 87%
+   bath by the stairs: hitch 18.8% = 2139 lb at 5.83 m; axles for 19% 5.85 m, for 21 to 17% 6.01 to 5.69 m
+   bath at the rear: hitch 18.9% = 2151 lb at 5.83 m; axles for 19% 5.84 m, for 21 to 17% 6.01 to 5.68 m
+cheap ones and the next three: 5077 kg = 11194 lb, 206 kg out, +26 kg to the 10% rule, margin 10.5%; 10 to 90%: 4802 to 5633, middle 5202; odds of the rule 19% / 38%, of the limit 100% / 92%
+   bath by the stairs: hitch 18.6% = 2083 lb at 5.83 m; axles for 19% 5.86 m, for 21 to 17% 6.03 to 5.70 m
+   bath at the rear: hitch 18.7% = 2095 lb at 5.83 m; axles for 19% 5.85 m, for 21 to 17% 6.02 to 5.70 m
+
+all of them taken out, axles set for 19%; hitch share and sway in each state (flat model). The two baths differ only in where the changes sit; the rest is the trailer study house with the bath at the rear
+   bath by the stairs, axles 5.86 m, ready to tow: 5077 kg, 19.0% = 2127 lb, sway damping 2.0 and 2.4 times the need at 105 and 88 km/h
+   bath by the stairs, axles 5.86 m, drinking water used up: 5057 kg, 19.0% = 2124 lb, sway damping 2.0 and 2.4 times the need at 105 and 88 km/h
+   bath by the stairs, axles 5.86 m, garden water used up too: 5032 kg, 19.0% = 2112 lb, sway damping 2.0 and 2.4 times the need at 105 and 88 km/h
+   bath by the stairs, axles 5.86 m, a tenth of the cargo at the rear wall: 5077 kg, 18.8% = 2104 lb, sway damping 1.9 and 2.4 times the need at 105 and 88 km/h
+   bath by the stairs, axles 5.86 m, shelves put back: 5120 kg, 18.7% = 2115 lb, sway damping 2.0 and 2.4 times the need at 105 and 88 km/h
+   bath by the stairs, axles 5.86 m, NOT ALLOWED drinking tank full: 5257 kg, 18.6% = 2153 lb, sway damping 2.0 and 2.5 times the need at 105 and 88 km/h
+   bath by the stairs, axles 5.86 m, NOT ALLOWED all tanks full: 5612 kg, 17.5% = 2170 lb, sway damping 2.0 and 2.4 times the need at 105 and 88 km/h
+   bath at the rear, axles 5.85 m, ready to tow: 5077 kg, 19.0% = 2127 lb, sway damping 2.0 and 2.4 times the need at 105 and 88 km/h
+   bath at the rear, axles 5.85 m, drinking water used up: 5057 kg, 19.0% = 2124 lb, sway damping 2.0 and 2.4 times the need at 105 and 88 km/h
+   bath at the rear, axles 5.85 m, garden water used up too: 5032 kg, 19.0% = 2113 lb, sway damping 2.0 and 2.4 times the need at 105 and 88 km/h
+   bath at the rear, axles 5.85 m, a tenth of the cargo at the rear wall: 5077 kg, 18.8% = 2104 lb, sway damping 1.9 and 2.4 times the need at 105 and 88 km/h
+   bath at the rear, axles 5.85 m, shelves put back: 5120 kg, 18.7% = 2115 lb, sway damping 2.0 and 2.4 times the need at 105 and 88 km/h
+   bath at the rear, axles 5.85 m, NOT ALLOWED drinking tank full: 5257 kg, 18.6% = 2152 lb, sway damping 2.0 and 2.5 times the need at 105 and 88 km/h
+   bath at the rear, axles 5.85 m, NOT ALLOWED all tanks full: 5612 kg, 17.5% = 2168 lb, sway damping 2.0 and 2.4 times the need at 105 and 88 km/h

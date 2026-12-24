@@ -1,0 +1,33 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Weight to add to and take out of the gooseneck house of sim/gooseneck (option C). Read by weigh.py here. DEC-028.
+# kg: [low, likely, high]; minus takes weight out, low is the lightest result. x: metres behind the pin, z: metres above the road, len: m.
+# Places are ASSUMED: the interior is still being laid out. x may be [bath beside the stairs, bath at the rear].
+# Weights are ASSUMED unless `why` says otherwise. cost: 0 none, 1 little, 2 clear, 3 heavy, for safety, comfort, food, price, work.
+option: "C gooseneck, bed over truck, 8.6 m"
+
+add:                                                   # drafts of other studies that are not in the 5,160 kg
+  wet straw of the first mushroom batch:   {kg: [12, 16, 22], x: [3.89, 7.10], z: 1.9, len: .4, from: "food study, DEC-021"}
+  second batch of mushrooms:               {kg: [15, 22, 35], x: [3.89, 7.10], z: 1.9, len: .4, from: "food study, DEC-021"}
+  1.3 m2 more shelves:                     {kg: [31, 43, 61], x: 6.60, z: 2.0, len: .5, from: "food study, DEC-021"}
+  sixth roof panel:                        {kg: [12, 14, 17], x: 1.00, z: 3.45, len: 2.0, from: "food study, DEC-021"}
+  more power equipment:                    {kg: [10, 18, 30], x: 2.12, z: 1.3, len: .3, from: "electrical study, DEC-024"}
+  second climate unit:                     {kg: [4, 10, 18], x: 2.12, z: 1.2, len: .3, from: "climate thread, not reviewed"}
+
+save:                                                  # take: now, next (costs something), option (not proposed)
+  neck beams lighter ahead of the corner:  {take: now, kg: null, z: 1.73, cost: [0, 0, 0, 1, 1], why: "13 instead of 18 lb/ft where the load is small; length and weight from weigh.py, less 3 kg of splice plates a beam"}
+  plain toilet straight over its tank:     {take: now, kg: [-24, -21, -15], x: [2.74, 7.81], z: 1.2, len: .6, cost: [0, 1, 0, 0, 0], why: "25 kg toilet and 8 kg vacuum pump out; gravity toilet 10.3 kg SOURCED (Dometic 310), 2 kg of flange and valve"}
+  deck windows counted twice:              {take: now, kg: [-15, -15, 0], x: 1.15, z: 2.6, len: 2.6, cost: [0, 1, 0, 0, 0], why: "the trailer study adds 15 kg to a line that already pays for 7 m2 of glass; true only if all windows together stay at 7 m2"}
+  one outside blind for sun and night:     {take: now, kg: [-20, -14, 0], x: 5.00, z: 2.3, len: 4.0, cost: [0, 1, 0, 1, 1], why: "shades 14 kg and shutters 32 kg were counted; the brief asks for shutters or shades. The insulated blind stays at 3.5 kg/m2 and must also do the shading"}
+  water parts, newer count:                {take: now, kg: [-25, -14, 0], x: 5.20, z: 1.0, len: 2.0, cost: [0, 0, 0, 0, 0], why: "the water study counts 137.5 kg against 163 in the lines it covers; 11 kg kept back for parts nobody listed"}
+  drinking water for the road, 20 L:       {take: now, kg: [-10, -10, -10], x: 5.22, z: 1.0, len: 1.1, cost: [0, 1, 0, 0, 0], why: "30 L now; 20 L is about two and a half days of drinking and cooking for two"}
+  shower on the house wall itself:         {take: now, kg: [-14, -10, -3], x: [2.88, 7.67], z: 1.9, len: .9, cost: [1, 0, 0, 0, 1], why: "two of its sides are outside walls with a glass-epoxy skin: 3.5 m2 of 4 kg/m2 lining becomes 1 kg/m2 of coating"}
+  thinner floor covering:                  {take: now, kg: [-8, -6, -3], x: 5.30, z: .85, len: 5.0, cost: [0, 1, 0, 0, 0], why: "8 m2 at 1.2 instead of 2 kg/m2"}
+  no rack for the ground panels:           {take: now, kg: [-8, -6, -2], x: 5.09, z: 1.4, len: 2.0, cost: [0, 1, 0, 0, 0], why: "8 kg rack out, 2 kg of straps in; panels stand in the aisle when stored"}
+  deck over the truck 200 mm shorter:      {take: next, kg: null, cost: [0, 2, 0, 0, 0], why: "body 0.15 instead of 0.35 m ahead of the pin; shell and beams from the trailer study's own rule"}
+  1 m2 of root trays becomes leaf trays:   {take: next, kg: [-30, -20, -10], x: 5.09, z: 1.5, len: 2.0, cost: [0, 0, 1, 0, 0], why: "food study's own reserve: about 10 g/day more, but a third of the potatoes"}
+  1.3 m2 more shelves come later:          {take: next, kg: [-61, -43, -31], x: 6.60, z: 2.0, len: .5, cost: [0, 0, 2, 0, 0], undo: 1.3 m2 more shelves, why: "bolted in once the weighed chassis leaves room"}
+  mushroom straw dry on the road:          {take: option, kg: [-28, -22, -15], x: [3.89, 7.10], z: 1.9, len: .4, cost: [0, 0, 2, 0, 1], why: "about four weeks without mushrooms after every move"}
+  no sixth roof panel:                     {take: option, kg: [-17, -14, -12], x: 1.00, z: 3.45, len: 2.0, cost: [0, 0, 2, 0, 0], undo: sixth roof panel, why: "17 to 20 g/day"}
+  1 m2 less glass, far side and rear:      {take: option, kg: [-32, -26, -20], x: 6.50, z: 2.3, len: 3.0, cost: [0, 3, 0, 0, 0], why: "DEC-016 study; the brief asks for lots of light"}
+  one climate unit instead of two:         {take: option, kg: [-36, -28, -20], x: 2.12, z: 1.2, len: .3, cost: [3, 1, 0, 0, 0], why: "climate thread: one failure would leave the house dangerously hot or cold"}
+  plain instead of laminated glass:        {take: option, kg: [-60, -53, -45], x: 5.00, z: 2.3, len: 4.0, cost: [3, 0, 0, 0, 0], why: "DEC-016 study"}

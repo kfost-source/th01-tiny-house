@@ -12,6 +12,15 @@
 - **Next:** cut weight, interior layout, sway study, 3D frame model of the neck, then CAD. `params/th01.yaml` and the sections below still describe the 10,000 lb bumper-pull.
 - **Files:** `reports/gate-1/gooseneck.md`, `decisions/DEC-020.md`, `sim/gooseneck/`, `tests/test_gooseneck.py`.
 
+## Weight of the gooseneck house (2026-12-24)
+
+- **Result (DEC-028, proposed):** 206 kg found. With the food, power and climate drafts added (123 kg) and these taken out, likely 5,077 kg (11,194 lb), 10.5% under the limit, 26 kg inside the 10% rule.
+- **Not secure:** odds of keeping the rule 19 to 38%, of staying under the limit 92 to 100%. The chassis may come out up to 286 kg heavier.
+- **Price:** deck over the truck 200 mm shorter, a third of the potatoes, new growing shelves wait (about 44 g/day).
+- **Ground panels:** the owner decided to keep all eight on the house. They earn their weight.
+- **Next:** 3D frame model of the neck corner; the interior thread checks the shorter deck, 7 m² of glass in all and the waste tank under the toilet; set the axles again, now about 5.86 m behind the pin.
+- **Files:** `reports/gate-1/gooseneck-weight.md`, `decisions/DEC-028.md`, `sim/weight/gooseneck/`, `tests/test_gooseneck_weight.py`.
+
 ## Where the design stands
 
 See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8.
@@ -35,7 +44,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 
 ## Next
 
-1. **Owner: may the truck carry the ground panels (133 kg)?** Until then they ride in the house. About 153 kg would still be missing, and the chassis has nothing left to give: see the options in `reports/gate-1/weight-savings.md`.
+1. Ground panels: settled by the owner on 2026-12-24, all eight stay on the house.
 2. Chassis: size the axle tube, the flexible hanger and the neck again for the gooseneck, in simulation.
 3. Confirm the backup heater's listing. Choose foam and fire barrier for the battery box: 34 mm is there for both. The shell study must let the floor carry the frame's sideways shear.
 4. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
