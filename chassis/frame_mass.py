@@ -9,7 +9,7 @@ def weigh(opt):
     """Kilograms as [low, likely, high] for frame, jacks and coupler, and for the running gear."""
     o = P["options"][opt]; r, l = (section(C["rails"][o[k]])["kg_m"] for k in ("rail", "leg")); q = lambda k: P[k][0] * P[k][1]
     metal = dict(rails=q("rail_m") * r, tongue=q("leg_m") * l, cross=q("cross_m") * o["cross"], outriggers=q("outrigger_m") * o["cross"], battery_beam=q("battery_beam_m") * o["cross"]); m = sum(metal.values()); metal["joints"] = m * o["joints"]
-    m = sum(metal.values()); f, g = ([sum(v[i] for v in P[k].values()) for i in range(3)] for k in ("fixed", "running")); return metal, [0.92 * m + f[0], 1.05 * m + f[1], 1.20 * m + f[2]], g        # likely: 5% for what a concept forgets
+    m = sum(metal.values()); f, g = ([sum(o.get("own", {}).get(n, v)[i] for n, v in P[k].items()) for i in range(3)] for k in ("fixed", "running")); return metal, [0.92 * m + f[0], 1.05 * m + f[1], 1.20 * m + f[2]], g        # likely: 5% for what a concept forgets
 
 
 if __name__ == "__main__":
