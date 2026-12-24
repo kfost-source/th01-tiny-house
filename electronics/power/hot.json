@@ -13,27 +13,33 @@
   "no_fan_strict_mode_c": 63.0
  },
  "winter, people only": {
-  "loads_w": 127.9,
+  "loads_w": 147.5,
   "battery_box_share": 0.5,
   "battery_box_w": 100.0,
   "tanks_kept_warm": {
-   "w": 336.2,
-   "w_b": 180.3,
-   "new": 66.8,
-   "aged": 53.4,
-   "aged_charge_needed_for_72h_pct": 127.8
+   "w": 355.8,
+   "w_b": 198.8,
+   "new": 60.6,
+   "aged": 48.5,
+   "aged_charge_needed_for_72h_pct": 138.9
   },
   "tanks_drained": {
-   "w": 227.8,
-   "w_b": 126.1,
-   "new": 95.5,
-   "aged": 76.4,
-   "aged_charge_needed_for_72h_pct": 95.4
+   "w": 247.5,
+   "w_b": 144.6,
+   "new": 83.3,
+   "aged": 66.6,
+   "aged_charge_needed_for_72h_pct": 106.5
+  },
+  "tanks_drained_heater_fed_by_both_halves": {
+   "w_each": 123.7,
+   "new": 97.3,
+   "aged": 77.9,
+   "aged_charge_needed_for_72h_pct": 94.0
   },
   "no_diesel_500W": {
    "new": {
     "until_switch_h": 18.5,
-    "in_all_h": 34.4
+    "in_all_h": 34.3
    },
    "aged": {
     "until_switch_h": 14.8,
@@ -62,286 +68,326 @@
   }
  },
  "Phoenix, screens": {
-  "cooling_kwh_worst_3_days": 11.7,
+  "cooling_kwh_worst_3_days": 11.0,
   "no_sun": {
    "new": {
-    "on_a_h": 14.3,
-    "on_a_typical_h": 24.4,
-    "on_b_h": 13.2,
-    "moved_h": 30.0,
-    "half_full_h": 4.6,
-    "warning_h": 3.0
+    "on_a_h": 16.1,
+    "on_a_typical_h": 24.0,
+    "on_b_h": 15.7,
+    "moved_h": 30.8,
+    "half_full_h": 4.7,
+    "warning_h": 3.1
    },
    "aged": {
-    "on_a_h": 10.2,
-    "on_a_typical_h": 19.7,
-    "on_b_h": 9.8,
-    "moved_h": 25.2,
-    "half_full_h": 3.6,
-    "warning_h": 2.3
+    "on_a_h": 11.4,
+    "on_a_typical_h": 19.4,
+    "on_b_h": 11.2,
+    "moved_h": 25.7,
+    "half_full_h": 3.7,
+    "warning_h": 2.5
    }
   },
   "on_a": {
    "new": {
-    "worst_h": 58.0,
-    "hold_pct": 99.3
+    "worst_h": 51.0,
+    "hold_pct": 99.0,
+    "worst_start": "2023-08-18"
    },
    "aged": {
-    "worst_h": 49.0,
-    "hold_pct": 98.7
+    "worst_h": 36.0,
+    "hold_pct": 94.4,
+    "worst_start": "2024-06-21"
    }
   },
   "on_b": {
    "new": {
+    "worst_h": 55.0,
+    "hold_pct": 99.3,
+    "worst_start": "2023-08-18"
+   },
+   "aged": {
+    "worst_h": 42.0,
+    "hold_pct": 98.9,
+    "worst_start": "2023-08-19"
+   }
+  },
+  "on_b_ground_away": {
+   "new": {
+    "worst_h": 30.0,
+    "hold_pct": 31.0,
+    "worst_start": "2023-08-27"
+   },
+   "aged": {
+    "worst_h": 26.0,
+    "hold_pct": 24.1,
+    "worst_start": "2023-08-26"
+   }
+  },
+  "on_b_sixth_panel": {
+   "new": {
+    "worst_h": 62.0,
+    "hold_pct": 99.8,
+    "worst_start": "2023-08-18"
+   },
+   "aged": {
+    "worst_h": 52.0,
+    "hold_pct": 99.2,
+    "worst_start": "2023-08-18"
+   }
+  },
+  "on_b_eff_070": {
+   "new": {
+    "worst_h": 51.0,
+    "hold_pct": 99.0,
+    "worst_start": "2023-08-18"
+   },
+   "aged": {
+    "worst_h": 36.0,
+    "hold_pct": 96.3,
+    "worst_start": "2024-06-21"
+   }
+  }
+ },
+ "Phoenix, no_shades": {
+  "cooling_kwh_worst_3_days": 14.6,
+  "no_sun": {
+   "new": {
+    "on_a_h": 10.7,
+    "on_a_typical_h": 18.4,
+    "on_b_h": 10.6,
+    "moved_h": 26.4,
+    "half_full_h": 3.8,
+    "warning_h": 2.5
+   },
+   "aged": {
+    "on_a_h": 8.3,
+    "on_a_typical_h": 14.8,
+    "on_b_h": 8.2,
+    "moved_h": 19.8,
+    "half_full_h": 3.0,
+    "warning_h": 2.0
+   }
+  },
+  "on_a": {
+   "new": {
+    "worst_h": 32.0,
+    "hold_pct": 50.0,
+    "worst_start": "2024-06-21"
+   },
+   "aged": {
+    "worst_h": 27.0,
+    "hold_pct": 34.1,
+    "worst_start": "2024-06-21"
+   }
+  },
+  "on_b": {
+   "new": {
+    "worst_h": 36.0,
+    "hold_pct": 83.7,
+    "worst_start": "2024-06-21"
+   },
+   "aged": {
+    "worst_h": 30.0,
+    "hold_pct": 66.7,
+    "worst_start": "2024-06-21"
+   }
+  },
+  "on_b_ground_away": {
+   "new": {
+    "worst_h": 23.0,
+    "hold_pct": 3.6,
+    "worst_start": "2023-08-28"
+   },
+   "aged": {
+    "worst_h": 17.0,
+    "hold_pct": 1.4,
+    "worst_start": "2023-08-28"
+   }
+  },
+  "on_b_sixth_panel": {
+   "new": {
+    "worst_h": 49.0,
+    "hold_pct": 98.6,
+    "worst_start": "2023-08-18"
+   },
+   "aged": {
+    "worst_h": 34.0,
+    "hold_pct": 94.3,
+    "worst_start": "2024-06-21"
+   }
+  },
+  "on_b_eff_070": {
+   "new": {
+    "worst_h": 33.0,
+    "hold_pct": 59.8,
+    "worst_start": "2024-06-21"
+   },
+   "aged": {
+    "worst_h": 27.0,
+    "hold_pct": 41.1,
+    "worst_start": "2024-06-21"
+   }
+  }
+ },
+ "Atlanta, screens": {
+  "cooling_kwh_worst_3_days": 7.3,
+  "no_sun": {
+   "new": {
+    "on_a_h": 25.1,
+    "on_a_typical_h": 36.0,
+    "on_b_h": 24.7,
+    "moved_h": 39.2,
+    "half_full_h": 5.8,
+    "warning_h": 3.8
+   },
+   "aged": {
+    "on_a_h": 17.5,
+    "on_a_typical_h": 28.6,
+    "on_b_h": 16.7,
+    "moved_h": 30.9,
+    "half_full_h": 4.6,
+    "warning_h": 3.0
+   }
+  },
+  "on_a": {
+   "new": {
+    "worst_h": 72.0,
+    "hold_pct": 100.0,
+    "worst_start": "2023-04-01"
+   },
+   "aged": {
+    "worst_h": 72.0,
+    "hold_pct": 100.0,
+    "worst_start": "2023-04-01"
+   }
+  },
+  "on_b": {
+   "new": {
+    "worst_h": 72.0,
+    "hold_pct": 100.0,
+    "worst_start": "2023-04-01"
+   },
+   "aged": {
+    "worst_h": 72.0,
+    "hold_pct": 100.0,
+    "worst_start": "2023-04-01"
+   }
+  },
+  "on_b_ground_away": {
+   "new": {
+    "worst_h": 50.0,
+    "hold_pct": 80.6,
+    "worst_start": "2024-07-04"
+   },
+   "aged": {
+    "worst_h": 37.0,
+    "hold_pct": 56.2,
+    "worst_start": "2024-06-29"
+   }
+  },
+  "on_b_sixth_panel": {
+   "new": {
+    "worst_h": 72.0,
+    "hold_pct": 100.0,
+    "worst_start": "2023-04-01"
+   },
+   "aged": {
+    "worst_h": 72.0,
+    "hold_pct": 100.0,
+    "worst_start": "2023-04-01"
+   }
+  },
+  "on_b_eff_070": {
+   "new": {
+    "worst_h": 72.0,
+    "hold_pct": 100.0,
+    "worst_start": "2023-04-01"
+   },
+   "aged": {
+    "worst_h": 72.0,
+    "hold_pct": 100.0,
+    "worst_start": "2023-04-01"
+   }
+  }
+ },
+ "Atlanta, no_shades": {
+  "cooling_kwh_worst_3_days": 10.7,
+  "no_sun": {
+   "new": {
+    "on_a_h": 13.9,
+    "on_a_typical_h": 25.7,
+    "on_b_h": 13.5,
+    "moved_h": 30.2,
+    "half_full_h": 3.8,
+    "warning_h": 2.5
+   },
+   "aged": {
+    "on_a_h": 9.4,
+    "on_a_typical_h": 20.8,
+    "on_b_h": 9.2,
+    "moved_h": 25.7,
+    "half_full_h": 3.0,
+    "warning_h": 2.0
+   }
+  },
+  "on_a": {
+   "new": {
     "worst_h": 56.0,
-    "hold_pct": 99.3
+    "hold_pct": 98.1,
+    "worst_start": "2024-07-04"
    },
    "aged": {
     "worst_h": 41.0,
-    "hold_pct": 99.0
+    "hold_pct": 89.1,
+    "worst_start": "2024-06-29"
+   }
+  },
+  "on_b": {
+   "new": {
+    "worst_h": 72.0,
+    "hold_pct": 100.0,
+    "worst_start": "2023-04-01"
+   },
+   "aged": {
+    "worst_h": 57.0,
+    "hold_pct": 98.9,
+    "worst_start": "2024-07-04"
    }
   },
   "on_b_ground_away": {
    "new": {
     "worst_h": 31.0,
-    "hold_pct": 22.8
+    "hold_pct": 19.4,
+    "worst_start": "2023-08-26"
    },
    "aged": {
     "worst_h": 26.0,
-    "hold_pct": 15.0
-   }
-  },
-  "on_b_sixth_panel": {
-   "new": {
-    "worst_h": 64.0,
-    "hold_pct": 99.8
-   },
-   "aged": {
-    "worst_h": 53.0,
-    "hold_pct": 99.2
-   }
-  },
-  "on_b_eff_070": {
-   "new": {
-    "worst_h": 52.0,
-    "hold_pct": 99.0
-   },
-   "aged": {
-    "worst_h": 38.0,
-    "hold_pct": 97.8
-   }
-  }
- },
- "Phoenix, no_shades": {
-  "cooling_kwh_worst_3_days": 14.0,
-  "no_sun": {
-   "new": {
-    "on_a_h": 11.2,
-    "on_a_typical_h": 19.9,
-    "on_b_h": 10.8,
-    "moved_h": 27.0,
-    "half_full_h": 3.9,
-    "warning_h": 2.6
-   },
-   "aged": {
-    "on_a_h": 8.7,
-    "on_a_typical_h": 15.9,
-    "on_b_h": 8.4,
-    "moved_h": 20.9,
-    "half_full_h": 3.2,
-    "warning_h": 2.1
-   }
-  },
-  "on_a": {
-   "new": {
-    "worst_h": 37.0,
-    "hold_pct": 75.3
-   },
-   "aged": {
-    "worst_h": 30.0,
-    "hold_pct": 55.7
-   }
-  },
-  "on_b": {
-   "new": {
-    "worst_h": 38.0,
-    "hold_pct": 92.7
-   },
-   "aged": {
-    "worst_h": 32.0,
-    "hold_pct": 78.0
-   }
-  },
-  "on_b_ground_away": {
-   "new": {
-    "worst_h": 25.0,
-    "hold_pct": 5.4
-   },
-   "aged": {
-    "worst_h": 18.0,
-    "hold_pct": 2.9
-   }
-  },
-  "on_b_sixth_panel": {
-   "new": {
-    "worst_h": 52.0,
-    "hold_pct": 99.0
-   },
-   "aged": {
-    "worst_h": 36.0,
-    "hold_pct": 97.3
-   }
-  },
-  "on_b_eff_070": {
-   "new": {
-    "worst_h": 35.0,
-    "hold_pct": 72.2
-   },
-   "aged": {
-    "worst_h": 29.0,
-    "hold_pct": 52.3
-   }
-  }
- },
- "Atlanta, screens": {
-  "cooling_kwh_worst_3_days": 7.6,
-  "no_sun": {
-   "new": {
-    "on_a_h": 25.2,
-    "on_a_typical_h": 36.7,
-    "on_b_h": 23.3,
-    "moved_h": 37.5,
-    "half_full_h": 6.2,
-    "warning_h": 4.1
-   },
-   "aged": {
-    "on_a_h": 15.7,
-    "on_a_typical_h": 29.3,
-    "on_b_h": 14.1,
-    "moved_h": 30.7,
-    "half_full_h": 4.9,
-    "warning_h": 3.2
-   }
-  },
-  "on_a": {
-   "new": {
-    "worst_h": 72.0,
-    "hold_pct": 100.0
-   },
-   "aged": {
-    "worst_h": 72.0,
-    "hold_pct": 100.0
-   }
-  },
-  "on_b": {
-   "new": {
-    "worst_h": 72.0,
-    "hold_pct": 100.0
-   },
-   "aged": {
-    "worst_h": 72.0,
-    "hold_pct": 100.0
-   }
-  },
-  "on_b_ground_away": {
-   "new": {
-    "worst_h": 48.0,
-    "hold_pct": 71.6
-   },
-   "aged": {
-    "worst_h": 36.0,
-    "hold_pct": 47.1
+    "hold_pct": 10.8,
+    "worst_start": "2023-08-26"
    }
   },
   "on_b_sixth_panel": {
    "new": {
     "worst_h": 72.0,
-    "hold_pct": 100.0
+    "hold_pct": 100.0,
+    "worst_start": "2023-04-01"
    },
    "aged": {
     "worst_h": 72.0,
-    "hold_pct": 100.0
+    "hold_pct": 100.0,
+    "worst_start": "2023-04-01"
    }
   },
   "on_b_eff_070": {
    "new": {
-    "worst_h": 72.0,
-    "hold_pct": 100.0
+    "worst_h": 59.0,
+    "hold_pct": 99.1,
+    "worst_start": "2024-07-04"
    },
    "aged": {
-    "worst_h": 72.0,
-    "hold_pct": 100.0
-   }
-  }
- },
- "Atlanta, no_shades": {
-  "cooling_kwh_worst_3_days": 10.1,
-  "no_sun": {
-   "new": {
-    "on_a_h": 16.2,
-    "on_a_typical_h": 29.0,
-    "on_b_h": 14.4,
-    "moved_h": 31.2,
-    "half_full_h": 4.0,
-    "warning_h": 2.6
-   },
-   "aged": {
-    "on_a_h": 10.0,
-    "on_a_typical_h": 22.8,
-    "on_b_h": 9.5,
-    "moved_h": 26.6,
-    "half_full_h": 3.2,
-    "warning_h": 2.1
-   }
-  },
-  "on_a": {
-   "new": {
-    "worst_h": 72.0,
-    "hold_pct": 100.0
-   },
-   "aged": {
-    "worst_h": 58.0,
-    "hold_pct": 99.4
-   }
-  },
-  "on_b": {
-   "new": {
-    "worst_h": 72.0,
-    "hold_pct": 100.0
-   },
-   "aged": {
-    "worst_h": 72.0,
-    "hold_pct": 100.0
-   }
-  },
-  "on_b_ground_away": {
-   "new": {
-    "worst_h": 33.0,
-    "hold_pct": 26.2
-   },
-   "aged": {
-    "worst_h": 27.0,
-    "hold_pct": 14.4
-   }
-  },
-  "on_b_sixth_panel": {
-   "new": {
-    "worst_h": 72.0,
-    "hold_pct": 100.0
-   },
-   "aged": {
-    "worst_h": 72.0,
-    "hold_pct": 100.0
-   }
-  },
-  "on_b_eff_070": {
-   "new": {
-    "worst_h": 72.0,
-    "hold_pct": 100.0
-   },
-   "aged": {
-    "worst_h": 54.0,
-    "hold_pct": 97.8
+    "worst_h": 42.0,
+    "hold_pct": 92.6,
+    "worst_start": "2024-07-05"
    }
   }
  }

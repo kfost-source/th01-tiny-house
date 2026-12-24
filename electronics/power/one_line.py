@@ -37,7 +37,7 @@ def solar(x, h, dx, roof, ground, fault):
 solar(23, "A", 1, "ROOF A\n2 panels in a row\n116 V cold", "GROUND A\n2 x 2 panels\n116 V cold", 0)
 solar(199, "B", -1, "ROOF B\n2 x 2 panels, needs\na sixth roof panel", "GROUND B\n2 x 2 panels\n116 V cold", 0)
 # 24 V and lamps
-for h, x, xl, ess, oth in (("A", 52, 70, "essentials A: fan 1,\ncontrollers, water valve,\nescape lights, gas and\nbattery monitors", "drinking-water pump, server,\nStarlink, room lights"), ("B", 170, 152, "essentials B: fan 2,\ncontrollers, escape\nlights, gas and\nbattery monitors", "refrigerator W13, garden pumps,\nroom lights; own supply: dosing W12")):
+for h, x, xl, ess, oth in (("A", 52, 70, "essentials A: sensors,\ncontrollers, water valves,\nescape lights, gas and\nbattery monitors", "drinking-water pump, server,\nStarlink, room lights"), ("B", 170, 152, "essentials B: bed fan,\ncontrollers, escape\nlights, gas and\nbattery monitors", "refrigerator W13, garden pumps,\nroom lights; own supply: dosing W12")):
     wire([(x, 96), (x, 85)], "dc48"); fuse(x, 91.5, "dc48"); tag(x, 88, w("W10"), ha="center", fs=7.8); box(x, 82, 15, 6, "48 to 24 V\n16 A", COL["dc24"], fs=8.8); wire([(x, 79), (x, 62.5)], "dc24", 2.4)
     tag(x, 75, "W11  5 A each", ha="center", fs=7.8); box(x, 65.5, 17, 9.5, ess, COL["dc24"], "#eef8f0", 7.6); e = x + (9.6 if h == "A" else -9.6); wire([(x, 73), (e, 73), (e, 54.5)], "dc24"); fuse(e, 58, "dc24"); box(x + (4 if h == "A" else -4), 51.5, 24, 6, oth, COL["dc24"], fs=7)
     wire([(xl, 96), (xl, 72)], "dc48"); fuse(xl, 91.5, "dc48"); tag(xl, 88, w("W09"), ha="center", fs=7.8); box(xl, 82, 15, 6, "voltage relay:\noff 49.6, on 53.0 V", COL["dc48"], fs=8); box(xl, 70.5, 15, 7, f"garden lamps,\nbank {h}", COL["dc48"], fs=8.5); xf = xl + (8.6 if h == "A" else -8.6); wire([(xf, 96), (xf, 64)], "dc48"); fuse(xf, 91.5, "dc48"); box(xf - (4 if h == "A" else -4), 63, 15, 4.4, "W14, 10 A\nfrost heaters", COL["dc48"], fs=7.4)
@@ -45,7 +45,7 @@ for h, x, xl, ess, oth in (("A", 52, 70, "essentials A: fan 1,\ncontrollers, wat
 for h, x in (("A", 90), ("B", 131)):
     wire([(x, 96), (x, 84)], "dc48", 2.4); fuse(x, 91.5, "dc48"); tag(x, 87.7, w("W04"), ha="center", fs=7.8); box(x, 79, 19, 9.5, f"INVERTER / CHARGER {h}\n3 kVA, 120 V\nbonds its own neutral\nwhen off shore", COL["ac"], "#eef3fc", 7.6)
     wire([(x, 74.2), (x, 36)], "ac", 2.4); tag(x, 48, w("W18"), ha="center"); box(x, 42.5, 20, 5, "own / other inverter switch, L + N\ncontacts: hob off, position signal", COL["ac"], fs=6.4); l, q = (76, 104) if h == "A" else (117, 155); wire([(l, 36), (q, 36)], "ac", 5); ax.text(l if h == "A" else q, 38.2, f"panel {h}", fontsize=11, weight="bold", color=COL["ac"], ha="left" if h == "A" else "right"); wire([(x + 10, 42.5), (x + 13, 42.5)], "ac"); tag(x + 13, 42.5, f"from inverter {'B' if h == 'A' else 'A'}", "#1f4e9c", fs=7.4)
-for x, t in ((78, "room\nmini-split\nW19, 20 A"), (90, "water heater\n750 W\nW21, 15 A"), (102, "room\nsockets\nW22, 20 A"), (122, "garden\nmini-split\nW19, 20 A"), (132.5, "dehumidifier\nW21, 15 A"), (143, "hob\n1,800 W\nW20, 20 A"), (153.5, "kitchen\nsockets, hood\nW22, 20 A")):
+for x, t in ((78, "room\nmini-split\nW19, 20 A"), (90, "water heater\n750 W\nW21, 15 A"), (102, "room sockets,\nair exchanger\nW22, 20 A"), (122, "garden\nmini-split\nW19, 20 A"), (132.5, "dehumidifier\nW21, 15 A"), (143, "hob\n1,800 W\nW20, 20 A"), (153.5, "kitchen\nsockets, hood\nW22, 20 A")):
     wire([(x, 36), (x, 31)], "ac"); box(x, 27.4, 10, 7.4, t, COL["ac"], fs=7.2)
 tag(141, 20.8, "relays: the hob pauses the garden mini-split and dehumidifier; the room unit holds off the water heater\na refrigerant leak cuts the garden mini-split and both lamp banks", ha="center")
 # shore
@@ -54,7 +54,7 @@ wire([(110.5, 54), (110.5, 16)], "ac", 1.8); box(110.5, 13, 38, 7, "ONE 30 A, 12
 # truck
 wire([(42.6, 96), (42.6, 22)], "dc48"); fuse(42.6, 91.5, "dc48"); tag(43, 45, "15 A", ha="center", fs=7.8); box(43, 36, 17, 6, "isolated 12 to 48 V\ncharger, 360 W", COL["dc48"], fs=8.5); box(44.5, 21, 26, 7, "truck 12 V lead, W15, 60 A\nfuses at both ends; off with\nthe truck's ignition", COL["dc48"], fs=8.3)
 box(15, 34, 26, 11, "BACKUP HEATER\nits own 12 V battery, 640 Wh,\nno link to the house battery\nexcept its own charger", "#222", fs=8.3)
-box(15, 18.6, 30, 17, "ALARMS\n2 linked smoke alarms, own batteries:\ntwo relays in a row stop all air fans\ncarbon monoxide: own battery\nheat, house air: 20 Ah alarm battery\nbed alarm: own battery, own sensor,\nown contact at fan 1's airflow switch", "#222", fs=7.2)
+box(15, 18.6, 30, 17, "ALARMS\n2 linked smoke alarms, own batteries:\ntwo relays in a row stop all air fans\ncarbon monoxide: own battery\nheat, house air: 20 Ah alarm battery\nbed alarm: own battery, own sensor,\nown contact at the airflow switch", "#222", fs=7.2)
 box(73, 14.5, 32, 8, "GAS DETECTOR\nin the battery box, wired to its own\nvent fan and an alarm, no software", "#222", fs=8)
 # earth
 wire([(8, 6), (212, 6)], "pe", 4); ax.text(8, 8.4, "Earth bar, bolted to the frame at ONE place. All metal parts join here. The frame never carries working current.", fontsize=10, color=COL["pe"], va="center")

@@ -59,15 +59,16 @@ loads:
   - {n: Frost heaters,              run: 190, peak: 190, half: AB, bus: 48 V,  shed: 0, note: "coldest night, moisture model; tank and battery heaters"}
   - {n: Dosing machine,             run: 36,  peak: 237, half: B, bus: 24 V,  shed: 2, note: "S, ICD-01"}
   - {n: Garden pumps,               run: 55,  peak: 120, half: B, bus: 24 V,  shed: 4, note: "A; nutrient film stops without them. Below 35% they run a quarter of the time"}
-  - {n: "Essential: bed-space supply fan", run: 5, peak: 10, half: A, bus: 24 V, shed: 0, note: "A; asked for by the climate thread, not chosen"}
+  - {n: "Essential: bed-space supply fan", run: 5, peak: 10, half: B, bus: 24 V, shed: 0, note: "A; runs whenever the fresh-air exchanger stops. Rows marked W: water/loads-water-climate.csv"}
   - {n: Drinking-water pump,        run: 5,   peak: 80,  half: A, bus: 24 V,  shed: 0, note: "A; about 35 minutes a day. Same feed and same plug-in link as the main valve, so one half carries both"}
   - {n: Refrigerator,               run: 29,  peak: 120, half: B, bus: 24 V,  shed: 0, note: "A; DC compressor, 45 W while it runs, 0.7 kWh/day"}
   - {n: Server and Starlink,        run: 45,  peak: 90,  half: A, bus: 24 V,  shed: 4, note: "A; Starlink Mini 25 to 40 W"}
   - {n: Room lights,                run: 30,  peak: 60,  half: AB, bus: 24 V, shed: 4, note: "A; low emergency level stays on"}
   - {n: "Essential: small controllers",      run: 22, peak: 32, half: AB, bus: 24 V, shed: 0, note: "A, controls thread: six controllers 12, relay coils 4, about 70 sensors 4, gateway 1, screen 0.7. Fed by either half"}
   - {n: "Essential: alarm battery charger, bay and gas sensors", run: 3.5, peak: 17, half: AB, bus: 24 V, shed: 0, note: "A; charger 1.5 on average, three sensors 2"}
-  - {n: "Essential: fresh-air fans, low",    run: 15, peak: 40, half: AB, bus: 24 V, shed: 0, note: "A; one fan on each half"}
-  - {n: "Essential: water shutoff valve",    run: 10, peak: 20, half: A, bus: 24 V, shed: 0, note: "control system thread; closes when power is lost"}
+  - {n: "Essential: fresh-air exchanger",    run: 30, peak: 40, half: A, bus: 120 V, shed: 0, note: "A, W; 15 L/s both ways. Stops when inverter A stops, then the bed-space fan on B takes over"}
+  - {n: "Essential: water, salt and refrigerant sensors", run: 8, peak: 8, half: A, bus: 24 V, shed: 0, note: "A, W"}
+  - {n: Two main valves and hot valve, run: 28, peak: 48, half: A, bus: 24 V, shed: 4, note: "A, W; 10 + 10 + 8. All shut without power. In the strict mode opened only to draw water, 2 h a day"}
   - {n: "Essential: escape lights and radio link", run: 6, peak: 15, half: AB, bus: 24 V, shed: 0, note: A}
   - {n: "Essential: battery and gas monitors",     run: 8, peak: 10, half: AB, bus: 24 V, shed: 0, note: "A; alarms also have their own batteries"}
   - {n: "Essential: battery and solar contactor coils", run: 16, peak: 114, half: AB, bus: 48 V, shed: 0, note: "battery A, 8 W; solar S, 4 x 2 W and 0.97 A for 75 ms at closing; held closed by power, so they open when it is lost"}
@@ -75,8 +76,8 @@ loads:
 
 # what may run together, W on each inverter. Pauses are by a current-sensing relay in the panel, not by software
 together:
-  A room unit hard, heater held off: {half: A, with: [Room mini-split, Room sockets]}
-  A if that relay fails: {half: A, with: [Room mini-split, Water heater, Room sockets]}
+  A room unit hard, heater held off: {half: A, with: [Room mini-split, Room sockets, "Essential: fresh-air exchanger"]}
+  A if that relay fails: {half: A, with: [Room mini-split, Water heater, Room sockets, "Essential: fresh-air exchanger"]}
   B no cooking:      {half: B, with: [Garden mini-split, Dehumidifier, Kitchen sockets and hood]}
   B cooking:         {half: B, with: [Hob, Kitchen sockets and hood]}
   B if the pause fails: {half: B, with: [Hob, Kitchen sockets and hood, Garden mini-split, Dehumidifier]}

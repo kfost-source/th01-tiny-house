@@ -167,11 +167,11 @@ The manual gives -40 to 40 °C and 80 A from 40 °C up. We need 50 and 60 A, so 
 | Battery-box heater fed straight from a campsite post, ASSUMED | +0.5 |
 | Plug-in heater for the bed space, 1 kW, ASSUMED | +1.5 |
 | Relays for a refrigerant leak, ASSUMED | +1.0 |
-| Measures for the harmful failures (electrical.md): shutdown units on the ground panels 2.5, cooling with a dead half or dark house 1.5, exit lights 0.9, bed alarm battery 0.8, warmers 0.7, bay 0.9, inlet breaker 0.5, smoke alarms with relays 0.5, ASSUMED | +8.3 |
-| **New sum** | **191**, 75 over the 116 budgeted |
+| Measures for the harmful failures (electrical.md): shutdown units on the ground panels 2.5, cooling with a dead half or dark house 1.5, exit lights 0.9, bed alarm battery 0.8, warmers 0.7, bay 0.9, inlet breaker 0.5, smoke alarms with relays 0.6, water heater 0.6, room unit's relay 0.4, second charger for the diesel heater's battery 0.5, hot valve, waste and leak relays 0.7, lamps that show what is dead 0.3, ASSUMED | +10.9 |
+| **New sum** | **193**, 77 over the 116 budgeted |
 | Sixth roof panel, counted with the solar panels | about +8 |
 
-The gooseneck house is then about 132 kg short of the 10% rule by the figures of DEC-020, before the sixth panel. The all-in-one, with the alarm battery, would come to about 21 kg less.
+The gooseneck house is then about 134 kg short of the 10% rule by the figures of DEC-020, before the sixth panel. The all-in-one, with the alarm battery, would come to about 21 kg less.
 
 ### What could come out without touching safety
 
@@ -186,11 +186,11 @@ Largest first. CALCULATED from the wire schedule where it says so, otherwise ASS
 | Ground leads 8 m instead of 15 | about 3 kg, CALCULATED | Less freedom to place the panels in sun |
 | Shorter shore cord | about 2 kg | Reach at the campsite |
 
-**Recommended set, without the truck charger: about 23 kg, to about 168 kg.** That is still 52 over the budget. The 116 kg were set before the second inverter and the safety parts, so the budget itself needs a decision.
+**Recommended set, without the truck charger: about 23 kg, to about 170 kg.** That is still 54 over the budget. The 116 kg were set before the second inverter and the safety parts, so the budget itself needs a decision.
 
 **Not to be touched:** earth-fault device, contactors, alarm battery, locks, second fan, fuses. A single inverter would save 19 kg, but one fault then ends cooling.
 
-**Assumed weights that matter most:** fuses, breakers and contactors 19 kg; house wiring 18; sockets, boxes and bonding 10; rack 8; shore cord 7.5; panels and switches 6. Together 68 of the 191 kg. The first two should be weighed or taken from parts lists first.
+**Assumed weights that matter most:** fuses, breakers and contactors 19 kg; house wiring 18; sockets, boxes and bonding 10; rack 8; shore cord 7.5; panels and switches 6. Together 68 of the 193 kg. The first two should be weighed or taken from parts lists first.
 
 ## What would change the choice
 

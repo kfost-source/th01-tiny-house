@@ -57,7 +57,7 @@ def test_fault_current_by_hand_and_why_the_tie_stays_open():
 
 def test_every_essential_supply_exists_on_both_halves():
     """Only the water valve and pump, the bed-space fan and the refrigerator, which all have a link or second lead to the other half, sit on one half."""
-    assert sorted(l["n"] for l in S.C["loads"] if l["shed"] == 0 and l["half"] != "AB") == sorted(["Drinking-water pump", "Essential: bed-space supply fan", "Refrigerator", "Essential: water shutoff valve"])
+    assert sorted(l["n"] for l in S.C["loads"] if l["shed"] == 0 and l["half"] != "AB") == sorted(["Drinking-water pump", "Essential: bed-space supply fan", "Refrigerator", "Essential: fresh-air exchanger", "Essential: water, salt and refrigerant sensors"])
 
 
 def test_solar_is_shared_between_the_halves():
@@ -88,7 +88,7 @@ def test_heat_wave_without_sun():
     import hot as W
     d = W.no_sun("Phoenix", "no_shades", .64); q = W.summer("Phoenix"); peak = q.no_shades.max() / .93 + W.load_w(0)["A"]
     assert W.cap(.64) / peak < d["on_a_h"] < W.cap(.64) / W.load_w(14.0)["A"] and 8 < d["on_a_h"] < 10 and d["on_a_h"] < d["moved_h"] and W.alarm()["ok"] and d["warning_h"] < 3
-    assert len(q) == 3 * 92 * 24 and (q.no_shades.sum() > q.screens.sum())
+    assert len(q) == 3 * 214 * 24 and (q.no_shades.sum() > q.screens.sum())
 
 
 def test_hours_by_a_simple_loop():
@@ -102,10 +102,10 @@ def test_a_dark_august_in_phoenix_fails_and_the_ground_panels_matter():
 
 
 def test_people_only_step_in_deep_cold():
-    """Half B: about half of 93 W, 30 W for the diesel heater and half of 100 W for the battery box, 126 W. 9.63 kWh / 126 W is about 76 h."""
+    """Half B: half of 98 W, 47 W for the diesel heater's battery and half of 100 W for the battery box, 146 W at most. 9.63 kWh over that is about 67 h; shared evenly, 123 W, 78 h."""
     import hot as W
     if not (S.ROOT / "_scratch/weather").exists(): pytest.skip("weather files missing")
-    x = W.people_only(); assert x["tanks_drained"]["aged"] == pytest.approx(76, abs=2) and x["tanks_kept_warm"]["aged"] < 72 and x["no_diesel_1000W"]["aged"]["until_switch_h"] < 9
+    x = W.people_only(); assert x["tanks_drained"]["aged"] == pytest.approx(67, abs=2) and x["tanks_drained_heater_fed_by_both_halves"]["aged"] == pytest.approx(78, abs=2) and x["no_diesel_1000W"]["aged"]["until_switch_h"] < 9
 
 
 def test_solar_panels_per_half_match_the_system_file():
