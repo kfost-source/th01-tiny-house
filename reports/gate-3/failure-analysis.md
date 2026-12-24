@@ -76,4 +76,6 @@ No line is timed against the 60 seconds.
 - Lowest working temperature of packs and alarms, limits inside bought machines (makers' manuals not read here), two failures at once, road damage, real failure rates. Room temperatures come from the old floor plan.
 - Fire, electrical, plumbing, heating and refrigeration professionals must judge their rows.
 
+The interface sheets list 25 places where two designs do not fit together: `interfaces/mismatches.md` (it comes with its own branch). Read it beside this page.
+
 `tests/test_fmea.py` checks the table's form and that this page agrees with it, not whether the judgement is right.

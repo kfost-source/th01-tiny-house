@@ -6,7 +6,7 @@
 # Revision 10 changes to the gooseneck with a bed area over the truck, at concept level (DEC-020), the hot water of the water study (DEC-023), the shell joints (DEC-027) and a density for every material that will be drawn (DEC-026). The old bumper-pull's numbers are frozen in reports/gate-1/params-bumper-pull.yaml, and the studies made with it read that file. Revision 9 raises the weight limit from 10,000 to 12,500 lb and keeps what the drawn frame was checked for as its own number (DEC-019). Revision 8 puts in the redesigned axle mount, stronger axle tube and tyres (DEC-018). Revision 7 adds the backup heater and the kitchen duct (DEC-017) and the electricity of the rerun on floor plan B (DEC-007). Revision 6 applies the weight study (DEC-016). Revision 5 put in the sized chassis (DEC-015). Revision 4 added the floor plan (DEC-013). Revision 3 combined the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
 # To rerun a study on it, set the environment variable TH01_PARAMS to that file.
 
-# Revision 11, 2026-12-24: top towing speed 88 km/h (55 mph), decided by the owner (DEC-030); climate line for two units (DEC-029); lowest hitch share 18%.
+# Revision 11, 2026-12-24: top towing speed 88 km/h (55 mph), decided by the owner (DEC-030); climate line for two units (DEC-029); lowest hitch share 18%; toilet 8 L/day and waste tank 120 L (DEC-023).
 meta: {project: TH-01, revision: 11, units: mm_kg_s, stage: Concept, date: 2026-12-24}
 
 limits:
@@ -212,12 +212,12 @@ water:
   sinks:            {value: 20, unit: L/day, owner: water, label: ASSUMED}
   drinking:         {value: 8, unit: L/day, owner: water, label: ASSUMED}
   plants_net:       {value: 2.5, unit: L/day, owner: crop, label: SIMULATED, basis: "DEC-007 with the damper shut, average of five cities"}
-  toilet:           {value: 3, unit: L/day, owner: water, label: ASSUMED}
+  toilet:           {value: 8, unit: L/day, owner: water, label: ASSUMED, basis: "gravity toilet, likely 6 to 14; tanks are sized for 12; checked by a separate reviewer, DEC-023"}
   cleaning:         {value: 2, unit: L/day, owner: water, label: ASSUMED}
   vapor_recovered:  {value: 18.1, unit: L/day, owner: climate, label: SIMULATED, basis: "DEC-007 with the damper shut, average of five cities"}
   tank_fresh:       {value: 200, unit: L, owner: water, label: ASSUMED}
   tank_grey:        {value: 120, unit: L, owner: water, label: ASSUMED, basis: "see gaps C-06 and C-07"}
-  tank_waste:       {value: 80, unit: L, owner: water, label: ASSUMED, basis: "DEC-013; the moisture study asks for 75 to 80 L"}
+  tank_waste:       {value: 120, unit: L, owner: water, label: ASSUMED, basis: "sized for 12 L/day of flush water, checked by a separate reviewer, DEC-023; was 80. Empty on the road (SAF-05)"}
   tank_catch:       {value: 25, unit: L, owner: water, label: ASSUMED, basis: "water caught from the air, DEC-007"}
   garden_water:     {value: 130, unit: L, owner: crop, label: ASSUMED}
   nutrient_dump:    {value: 20, unit: L/week, owner: water, label: ASSUMED, basis: "old nutrient water thrown out and replaced, DEC-023"}

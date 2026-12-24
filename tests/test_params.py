@@ -67,4 +67,4 @@ def test_solar_parts_add_up():
 def test_live_energy_and_water_match_the_moisture_and_water_studies():
     p = load(); w = p["water"]       # 28.4 in the moisture study, then hot water from 0.9 to 2.2 (DEC-023)
     assert round(sum(v["value"] for v in p["energy_full"].values()) * 1.09, 1) == 29.9 and round(sum(v["value"] for v in load_bumper_pull()["energy_full"].values()) * 1.09, 1) == 28.4
-    assert sum(w[k]["value"] for k in ("shower", "sinks", "drinking", "plants_net", "toilet", "cleaning")) + 1 == 60.5     # 1 L rinse
+    assert sum(w[k]["value"] for k in ("shower", "sinks", "drinking", "plants_net", "toilet", "cleaning")) + 1 == 65.5     # 1 L rinse; 5 L more for the gravity toilet than the moisture study counted
