@@ -3,10 +3,10 @@
 # Every entry needs: value, unit, owner, label. Optional: min, max, basis.
 # Labels: MEASURED SIMULATED CALCULATED SOURCED ASSUMED.
 # Check with:  python params/check_params.py
-# Revision 6 applies the weight study (DEC-016). Revision 5 put in the sized chassis (DEC-015). Revision 4 added the floor plan (DEC-013). Revision 3 combined the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
+# Revision 7 adds the backup heater and the kitchen duct (DEC-017) and the electricity of the rerun on floor plan B (DEC-007). Revision 6 applies the weight study (DEC-016). Revision 5 put in the sized chassis (DEC-015). Revision 4 added the floor plan (DEC-013). Revision 3 combined the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
 # To rerun a study on it, set the environment variable TH01_PARAMS to that file.
 
-meta: {project: TH-01, revision: 6, units: mm_kg_s, stage: Concept, date: 2026-12-24}
+meta: {project: TH-01, revision: 7, units: mm_kg_s, stage: Concept, date: 2026-12-24}
 
 limits:
   loaded_mass:      {value: 4536, unit: kg, max: 4536, owner: chief, label: SOURCED, basis: owner decision (10000 lb)}
@@ -34,7 +34,7 @@ shell:
 
 layout:                           # chosen floor plan, DEC-013. Every box is in layout/layouts.yaml; these are the places other parts must meet
   axle_x:           {value: 5620, unit: mm, owner: chassis, label: CALCULATED, basis: "axle centre behind the ball at the planned tongue load, layout/check_layout.py; mount adjustable 90 mm forward and 210 mm back; set it after weighing"}
-  tongue_load:      {value: 481, unit: kg, max: 499, owner: chassis, label: CALCULATED, basis: "1,060 lb planned, so that 10% of the cargo at the front wall stays under the 1,100 lb limit; DEC-016"}
+  tongue_load:      {value: 472, unit: kg, max: 499, owner: chassis, label: CALCULATED, basis: "1,041 lb planned: the axles stay at 5.62 m and the backup heater behind them takes 19 lb off the hitch, DEC-017; with 10% of the cargo at the front wall it stays under the 1,100 lb limit, DEC-016"}
   floor_above_road: {value: 837, unit: mm, owner: chassis, label: ASSUMED, basis: "finished floor; underside of the floor at 700 mm"}
   bath_length:      {value: 936, unit: mm, owner: water, label: ASSUMED, basis: "clear, at the front"}
   bed_length_x:     {value: 1400, unit: mm, owner: industrial_design, label: ASSUMED, basis: "bed across the rear, over the lounge"}
@@ -121,16 +121,17 @@ mass_budget:
   interior:         {value: 326, unit: kg, owner: industrial_design, label: ASSUMED, basis: "counted part by part, sim/weight/savings.yaml, DEC-016; first guess was 380; honeycomb board"}
   automation:       {value: 35, unit: kg, owner: software, label: ASSUMED, basis: "counted part by part, sim/weight/savings.yaml, DEC-016; first guess was 45"}
   safety:           {value: 25, unit: kg, owner: safety, label: ASSUMED}
-  small_items:      {value: 272, unit: kg, owner: chief, label: ASSUMED, basis: "21 items that are in no other line, listed with places in layout/uncounted.csv; thin root trays, DEC-016"}
+  small_items:      {value: 301, unit: kg, owner: chief, label: ASSUMED, basis: "23 items that are in no other line, listed with places in layout/uncounted.csv; thin root trays, DEC-016; backup heater 26 kg and kitchen duct 3 kg, DEC-017"}
 load_budget:
   travel_water:     {value: 55, unit: kg, owner: water, label: ASSUMED, basis: "30 L to drink and 25 L for the garden, split in layout/layouts.yaml; the tanks are filled on arrival, DEC-016"}
   cargo:            {value: 270, unit: kg, owner: chief, label: ASSUMED}
 
 energy_full:
-  garden_lights:    {value: 9.8, unit: kWh/day, owner: crop, label: SIMULATED, basis: "DEC-007 with the damper shut, average of five cities"}
-  dehumidify:       {value: 6.0, unit: kWh/day, owner: climate, label: SIMULATED, basis: "DEC-007 with the damper shut, average of five cities"}
+  garden_lights:    {value: 10.1, unit: kWh/day, owner: crop, label: SIMULATED, basis: "DEC-007 on floor plan B with the damper shut, average of five cities, sim/moisture/options.csv"}
+  dehumidify:       {value: 6.1, unit: kWh/day, owner: climate, label: SIMULATED, basis: "DEC-007 on floor plan B with the damper shut, average of five cities, sim/moisture/options.csv"}
   automation:       {value: 1.7, unit: kWh/day, owner: software, label: ASSUMED}
-  heat_cool:        {value: 2.3, unit: kWh/day, owner: climate, label: SIMULATED, basis: "DEC-007 with the damper shut, average of five cities"}
+  heat_cool:        {value: 2.5, unit: kWh/day, owner: climate, label: SIMULATED, basis: "DEC-007 on floor plan B with the damper shut, coil fan included, average of five cities, sim/moisture/options.csv"}
+  frost:            {value: 0.1, unit: kWh/day, owner: climate, label: SIMULATED, basis: "heaters for battery and tanks under the floor, 20 mm of foam, average of five cities over the year; 1.4 in Minneapolis in January, sim/moisture/monthly.csv"}
   cooking:          {value: 1.2, unit: kWh/day, owner: industrial_design, label: ASSUMED}
   room_devices:     {value: 1.0, unit: kWh/day, owner: electrical, label: ASSUMED}
   fans:             {value: 1.0, unit: kWh/day, owner: climate, label: ASSUMED}

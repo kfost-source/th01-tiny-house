@@ -50,6 +50,8 @@ plans:
     boxes:
       <<: *under
       battery box:      {box: [1270, 2930, 350, 880, -520, -140], kind: power, kg: {battery: 316}}     # packs two high, beside the walkway, DEC-014
+      backup heater:    {box: [5400, 6050, 373, 673, -390, -150], kind: climate}     # steel housing under the floor, open to outdoor air, DEC-017. Its mass is in uncounted.csv
+      heater fuel:      {box: [5400, 5700, 1400, 1650, -340, -150], kind: climate}   # tank for 5 L of diesel in a tray, away from the exhaust
       cleaning, mushrooms: {box: [980, 1460, 0, 550, 0, 2100], kind: garden, kg: {garden_doser: 15.5, interior: 8}, front: [far, 600]}
       desk:             {box: [1480, 1980, 0, 550, 700, 740], kind: living, kg: {interior: 5}, front: [far, 600]}
       garden tanks:     {box: [2060, 2610, 20, 780, 0, 490], kind: water, liters: 155, kg: {water_system: 25}}

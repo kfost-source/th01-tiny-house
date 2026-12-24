@@ -21,7 +21,7 @@ Best nutrition gives about 100 g/day less on average. With light held at the pla
 
 **Winter mode:** 298 g/day (213 to 413) from six crops, just under the 300 asked. It needs outside power in two cities. Minneapolis: about 8 to 9 kWh/day in December and January and under 1 in November and February. Seattle: 5 to 6 in December, 4 in January, 3 in November and 2 in February.
 
-**Water is a second limit.** The Denver April mix gives off about 23 L/day. With the damper in use most of that leaves the house, and a 200 L fill lasts about 2.7 days. With the damper shut nearly all of it comes back, for 9 to 27 g/day less food over the year:
+**Water is a second limit.** The Denver April mix gives off about 23 L/day. With the damper in use most of that leaves the house, and a 200 L fill lasts about 2.7 days. With the damper shut about three quarters of it comes back in Denver in April and a fill lasts 3.1 days, for 9 to 27 g/day less food over the year. It saves about 9 L of fresh water a day in Denver and Phoenix, but only about 2 L in Atlanta, Minneapolis and Seattle, so there the damper is the better choice when power is short:
 
 | City | Damper in use | Damper shut, water kept | Cost of keeping the water |
 | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ Denver in April, with about 16 kWh/day left for the garden and climate. Each squ
 
 ## Method
 
-`garden/crop_optimizer.py`, a mixed-integer program, month by month. Harvest follows light: edible dry matter per mole from NASA chamber trials quoted in the brief, cut for losses, divided by each food's dry share (`garden/crops.csv`, `garden/nutrients_usda.csv`). Light above the planned level counts half. Limits: zone areas, 36 L/day of drying (DEC-007), 30 minutes a day, no crop above 1.2 m², five crop groups plus mushrooms, and the electricity left after the household on 5.6 kW of solar. Heating, cooling and drying come from the heat and moisture model, run at four growing levels for each city and month and joined by straight lines (within 0.4 kWh/day of that model at the chosen mixes). Sun on the crops is from the daylight study of floor plan B, with furniture, garden glass and shades in use.
+`garden/crop_optimizer.py`, a mixed-integer program, month by month. Harvest follows light: edible dry matter per mole from NASA chamber trials quoted in the brief, cut for losses, divided by each food's dry share (`garden/crops.csv`, `garden/nutrients_usda.csv`). Light above the planned level counts half. Limits: zone areas, 36 L/day of drying (DEC-007), 30 minutes a day, no crop above 1.2 m², five crop groups plus mushrooms, and the electricity left after the household on 5.6 kW of solar. Heating, cooling and drying come from the heat and moisture model, run at four growing levels for each city and month and joined by straight lines (within 0.4 kWh/day of that model for 101 of 106 chosen mixes, 0.6 at worst; lamps can be 0.4 too low in December and January). Sun on the crops is from the daylight study of floor plan B, with furniture, garden glass and shades in use.
 
 ## Checks
 

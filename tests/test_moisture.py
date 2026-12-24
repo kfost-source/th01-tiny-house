@@ -59,3 +59,12 @@ def test_crop_plan_uses_the_house_model():
     for closed in (True, False):
         for cl in C.climate(closed).values():
             fit = np.max([k * np.array(cl["light"]) + z for k, z in C.climate_lines(cl)], axis=0); assert abs(fit - cl["kwh"]).max() < 0.7
+
+
+def test_backup_heater_is_strong_enough_and_behind_the_axles():
+    """DEC-017: with all power lost in Minneapolis, the stored run needs no more than the chosen heater's 3.5 kW to hold 20 C, and more than 2 kW."""
+    import pandas as pd
+    t = pd.read_csv(H.HERE / "backup_heat.csv"); r = t[(t.site == "Minneapolis") & t.state.str.startswith("all power") & (t.hold_c == 20)].set_index("heater_w")
+    assert 2000 < r.peak_hour_w[9000] < 3500 and r.low_c[2000] < 16 < 20 < r.low_c[4000]
+    g = H.geometry(); by_hand = (g["ua"] + 15 * 1.206 + .2 * g["vol"] / 3.6 * 1.206 / 1) * 52; assert abs(by_hand - 2869) < 60          # 18 C inside, -34 C outside, no recovery
+    b = H.K.boxes(H.K.CHOSEN)["backup heater"]["box"]; assert H.K.X0 + b[0] / 1000 > H.K.v("layout", "axle_x") / 1000 and b[5] < -H.K.WALL

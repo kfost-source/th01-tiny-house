@@ -39,7 +39,7 @@ A = dict(
     c_room=1.0e6, c_mass=2.5e6, h_mass=150.0, c_garden=0.6e6, moisture_buffer=6.0,
     window_flow_l_s=80.0, coil_fan_w=50.0, hot_derate=0.015,      # garden exchange of 15 L/s brings carbon dioxide to the plants
     ervs=0.75, erv_moist=0.50,                       # FV-10VEC2 sheet: at least 84% heat at 0 C, 60% total at 35 C; moisture share ASSUMED
-    hp_evap_w=2800.0, hp_eta_out=0.45, hp_eta_in=0.40, hp_heat_w=2800.0,
+    hp_evap_w=2800.0, hp_eta_out=0.45, hp_eta_in=0.40, hp_heat_w=2800.0, garden_heat_w=1500.0, heat_cold_loss=1 / 40, heat_set=20.5,   # share of heating output lost per degree below -20 C
     coil_c=8.0, recup=0.50,
     cold_air_kg_s=0.13, cold_eff=0.65, cold_recup=0.60, cold_garden_kg_s=0.045, cold_fan_w=70.0,
     dehum_w=580.0,                                   # Santa Fe Compact70 sheet: 2.6 L/kWh at 26.7 C / 60 %, 1.96 at 18.3 C / 60 %
@@ -63,6 +63,7 @@ PLAN = {  # mol/day: vines, trays, lamp-only shelves and microgreens
     "winter": (0.0, 0.0, 1.0 * 14 + 0.5 * 10),
 }
 assert abs(sum(PLAN["full"]) - sum(a * l for a, l in map(zone, ("sun_wall", "shelves", "root_trays", "microgreens")))) < 1e-9
+CLIMATE_LINES = ("garden_lights", "dehumidify", "heat_cool", "frost")          # worked out by this model, so never part of the steady household load
 MOLKWH = val("garden", "led_efficacy") * val("garden", "led_on_canopy") * 3.6
 
 
@@ -106,7 +107,7 @@ def cold_plate(tg, wg, to, p, mg, mo, eff, r):
 def run(To, Wo, Pa, Sr, Sg, Lamp, E, Src, base_w, a, o, dt):
     """All inputs hourly. a: numbers in the order of ORDER. Returns hourly table."""
     (ua, vol, fresh, leakach, ervs, ervm, grh, gleak, gwall, gmaxt, people, bshare, lshare, cr, cm, hm, cg, buf, winflow, qmax0, eo, ei, qheat,
-     tcoil, rec, mo, ceff, crec, mg, cfan, dpow, gvent, lf, rset, cofan, derate, uag) = a
+     tcoil, rec, mo, ceff, crec, mg, cfan, dpow, gvent, lf, rset, cofan, derate, uag, gheat, cold_loss, hset) = a
     vent, split, cold, erv = o; n = len(To); N = int(3600 / dt); out = np.zeros((n, 26))
     tr, tm, tg = 21.0, 21.0, 22.0; wr = wrh(21.0, 0.5, Pa[0]); rho = 1.2
     for h in range(n):
@@ -171,11 +172,11 @@ def run(To, Wo, Pa, Sr, Sg, Lamp, E, Src, base_w, a, o, dt):
                 if wg > wmax: stop = (wg - wmax) * G; wg = wmax
             e_real = e - stop
             # heating from outdoors
-            if tr < 20.5:
-                q = clip((20.5 - tr) / 0.7, 0.0, 1.0) * qheat * clip(1 - (-20.0 - to) / 40.0 if to < -20 else 1.0, 0.0, 1.0); cop = clip(0.40 * 318.0 / (45.0 - to + 8.0), 1.3, 4.5)
+            if tr < hset:
+                q = clip((hset - tr) / 0.7, 0.0, 1.0) * qheat * clip(1 - (-20.0 - to) * cold_loss if to < -20 else 1.0, 0.0, 1.0); cop = clip(0.40 * 318.0 / (45.0 - to + 8.0), 1.3, 4.5)
                 qr += q; e_heat += q / cop
             if tg < 18.5:                                          # the garden is kept above 18 C
-                q = clip(18.5 - tg, 0.0, 1.0) * min(1500.0, qheat); qg += q; e_heat += q / clip(0.40 * 318.0 / (45.0 - to + 8.0), 1.3, 4.5)
+                q = clip(18.5 - tg, 0.0, 1.0) * min(gheat, qheat); qg += q; e_heat += q / clip(0.40 * 318.0 / (45.0 - to + 8.0), 1.3, 4.5)
             em = ervm if erv else 0.0; es = ervs
             if tr > 23.5 and to < tr: es = 0.0                      # bypass
             if (rhr > 0.52 and wo < wr) or (rhr < 0.45 and wo > wr): em = 0.0
@@ -261,14 +262,15 @@ def forcing(site, plan="full", a=A):
     d["src"] = val("moisture", "people") / 24 + sc * pulse; return d
 
 
-def simulate(site, plan="full", opt="F sealed, plain dehumidifier when cool, mini-split when warm", a=A, dt=300.0, d=None, winter_base=False):
+def simulate(site, plan="full", opt="F sealed, plain dehumidifier when cool, mini-split when warm", a=A, dt=300.0, d=None, winter_base=False, base_w=None):
     d = forcing(site, plan, a) if d is None else d; g = geometry(a); o = OPT[opt]
-    e = P["energy_full"]; base = sum(x["value"] for k, x in e.items() if k not in ("garden_lights", "dehumidify", "heat_cool")) * 1000 / 24
-    if winter_base: base = sum(x["value"] for k, x in P["energy_winter"].items() if k not in ("garden_lights", "dehumidify", "heat_cool")) * 1000 / 24
+    e = P["energy_full"]; base = sum(x["value"] for k, x in e.items() if k not in CLIMATE_LINES) * 1000 / 24
+    if winter_base: base = sum(x["value"] for k, x in P["energy_winter"].items() if k not in CLIMATE_LINES) * 1000 / 24
+    if base_w is not None: base = base_w
     lf = val("energy_common", "loss_fraction")
     arr = np.array([g["ua"], g["vol"], val("air", "fresh_air"), val("air", "leakage"), a["ervs"], a["erv_moist"], a["garden_rh"], a["garden_leak_l_s"], a["garden_wall_w_k"], a["garden_max_t"],
         a["people_heat_w"], a["base_heat_share"], a["loss_heat_share"], a["c_room"], a["c_mass"], a["h_mass"], a["c_garden"], a["moisture_buffer"], a["window_flow_l_s"], a["hp_evap_w"], a["hp_eta_out"],
-        a["hp_eta_in"], a["hp_heat_w"], a["coil_c"], a["recup"], a["cold_air_kg_s"], a["cold_eff"], a["cold_recup"], a["cold_garden_kg_s"], a["cold_fan_w"], a["dehum_w"], a["garden_vent_l_s"], lf, a["room_rh_set"], a["coil_fan_w"], a["hot_derate"], g["ua_garden"]])
+        a["hp_eta_in"], a["hp_heat_w"], a["coil_c"], a["recup"], a["cold_air_kg_s"], a["cold_eff"], a["cold_recup"], a["cold_garden_kg_s"], a["cold_fan_w"], a["dehum_w"], a["garden_vent_l_s"], lf, a["room_rh_set"], a["coil_fan_w"], a["hot_derate"], g["ua_garden"], a["garden_heat_w"], a["heat_cold_loss"], a["heat_set"]])
     c = lambda s: np.ascontiguousarray(d[s].values, dtype=float)
     r = run(c("temp_air"), c("wo"), c("pressure"), c("sun_room"), c("sun_garden"), c("lamp"), c("vapor_kg"), c("src"), base, tuple(arr), (o["vent"], o["split"], o["cold"], o["erv"]), dt)
     r = pd.DataFrame(r, columns=COLS, index=d.index)

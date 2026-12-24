@@ -70,7 +70,7 @@ def solve(cl, case="exp", o=BASE, min_g=0.0, goal="nutrition", grid=False, extra
         add([(il[i], 1), (ia[i], -C.light_plan[c])], -np.inf, 0, "plan light"); add([(ix[i], 1), (ia[i], -(C.light_max[c] - C.light_plan[c]) * extra)], -np.inf, 0, "extra light")
         add([(il[i], 1), (ia[i], -C.light_min[c])], 0, np.inf, "least light"); add([(ip[i], 1), (il[i], -1), (ix[i], -1), (ia[i], cl[C.zone[c]])], 0, np.inf, "lamps")
         add([(ia[i], 1), (ib[i], -o["cap"])], -np.inf, 0, "20% cap"); add([(ia[i], 1), (ib[i], -o["min_patch"])], 0, np.inf, "smallest patch")
-    e = P["energy_winter" if winter else "energy_full"]; keep = sum(x["value"] for k, x in e.items() if k not in ("garden_lights", "dehumidify", "heat_cool"))
+    e = P["energy_winter" if winter else "energy_full"]; keep = sum(x["value"] for k, x in e.items() if k not in ("garden_lights", "dehumidify", "heat_cool", "frost"))
     lamps = [(ip[i], 1 / MOLKWH) for i in range(n)]
     if not grid: add(lamps + [(ih, 1)], 0, cl["pv"] - keep + o["energy_extra"], "energy")
     for k, z in lines: add([(ih, 1)] + light(-k), z, np.inf, "climate")

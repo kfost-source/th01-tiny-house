@@ -90,9 +90,10 @@ Y = pd.DataFrame(rows).round(2); Y.to_csv(HERE / "year_as_run.csv", index=False)
 # 4d. one machine lost in the hottest and the coldest month
 fail = {}
 for s, m in (("Atlanta", 7), ("Phoenix", 7), ("Minneapolis", 1)):
-    d = forcing(s); off = d.copy(); off["lamp"] = 0.; off["vapor_kg"] = d.vapor_kg * .25     # lamps off: some sun and night vapor remain, ASSUMED
-    for lab, f, o, a in (("all working", d, F, A), ("mini-split lost, lamps on", d, next(k for k in OPT if k[0] == "A"), A | dict(hp_evap_w=1., hp_heat_w=0.)), ("mini-split lost, lamps off", off, next(k for k in OPT if k[0] == "A"), A | dict(hp_evap_w=1., hp_heat_w=0.))):
-        r = simulate(s, opt=o, a=a, d=f); r = r[r.month == m]; fail[f"{s} month {m}, {lab}"] = dict(room_mean_c=round(r.t_room.mean(), 1), room_peak_c=round(r.t_room.max(), 1), room_low_c=round(r.t_room.min(), 1), garden_peak_c=round(r.t_garden.max(), 1), room_over60_pct=round(float((r.rh_room > .6).mean() * 100), 0))
+    cold = m == 1; d = forcing(s, "winter" if cold else "full"); alone = next(k for k in OPT if k[0] == ("B" if cold else "A"))      # in winter the garden rests and the damper is shut
+    off = d.copy(); off["lamp"] = 0.; off["vapor_kg"] = d.vapor_kg * .25     # lamps off: some sun and night vapor remain, ASSUMED
+    for lab, f, o, a in (("all working", d, F, A), ("mini-split lost, lamps on", d, alone, A | dict(hp_evap_w=1., hp_heat_w=0.)), ("mini-split lost, lamps off", off, alone, A | dict(hp_evap_w=1., hp_heat_w=0.))):
+        r = simulate(s, opt=o, a=a, d=f, winter_base=cold); r = r[r.month == m]; fail[f"{s} month {m}, {lab}"] = dict(room_mean_c=round(r.t_room.mean(), 1), room_peak_c=round(r.t_room.max(), 1), room_low_c=round(r.t_room.min(), 1), garden_peak_c=round(r.t_garden.max(), 1), room_over60_pct=round(float((r.rh_room > .6).mean() * 100), 0))
 R["failures"] = fail; print(pd.DataFrame(fail).T.to_string())
 
 # 5. checks: water and heat books close, timestep

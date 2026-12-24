@@ -1,0 +1,37 @@
+{
+ "hand": {
+  "hold 10 C at -20 C outside, W": 1248,
+  "hold 18 C at -25 C outside, W": 1789,
+  "hold 18 C at -34 C outside, W": 2164,
+  "the same without heat recovery, 10 C at -20 C, W": 1655,
+  "the same without heat recovery, 18 C at -25 C, W": 2373,
+  "the same without heat recovery, 18 C at -34 C, W": 2869
+ },
+ "extraction, hood 95 L/s for half an hour and shower fan 25 L/s for an hour a day": {
+  "Denver": {
+   "january_heat_out_kwh_day": 2.2407291967741934,
+   "january_extra_electricity_kwh_day": 1.0024378413707076,
+   "year_extra_electricity_kwh_day": 0.21826885070561378
+  },
+  "Minneapolis": {
+   "january_heat_out_kwh_day": 2.606420491935484,
+   "january_extra_electricity_kwh_day": 1.3550229885332667,
+   "year_extra_electricity_kwh_day": 0.2291777814986425
+  },
+  "Seattle": {
+   "january_heat_out_kwh_day": 1.5133627161290322,
+   "january_extra_electricity_kwh_day": 0.3930526233992525,
+   "year_extra_electricity_kwh_day": -0.07542683021345752
+  },
+  "Phoenix": {
+   "january_heat_out_kwh_day": 0.9125007725806453,
+   "january_extra_electricity_kwh_day": -0.09451324688624478,
+   "year_extra_electricity_kwh_day": -0.1557151819596422
+  },
+  "Atlanta": {
+   "january_heat_out_kwh_day": 1.4406824129032259,
+   "january_extra_electricity_kwh_day": 0.18941846369912566,
+   "year_extra_electricity_kwh_day": -0.20208273509484007
+  }
+ }
+}

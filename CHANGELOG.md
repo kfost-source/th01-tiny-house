@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Backup heater and extraction chosen (DEC-017), `params/th01.yaml` revision 7: diesel air heater under the floor, 29 kg with ducts, likely weight 4,309 kg, margin 5.0%, hitch 1,041 lb. Electricity lines updated to the floor plan B rerun, frost heating added. Heat need corrected from 1.3 to about 3 kW after a second review.
 - Heat, moisture, water and crops rerun on floor plan B and revision 6: 28.4 kWh/day with the plants' water kept. Steam extraction and a backup heater are now required (DEC-007, HZ-26). The crop program takes its climate electricity from the house model; keeping the water costs 9 to 27 g/day of food, not 33 to 120.
 - Chassis checks rerun on revision 6 and corrected after a second review: both ends of the axle mount, planned hitch load from the shared file, fairer steel weights (DEC-015). Shared numbers unchanged.
 - Weight study applied (DEC-016), `params/th01.yaml` revision 6: likely weight 4,518 to 4,280 kg, margin 5.6%. The 21 small items are now a budget line. Planned tongue load 1,060 lb, axles at 5.62 m. Windows and door are weighed where they are drawn. Battery box, axle mount and one outrigger 50 mm forward.

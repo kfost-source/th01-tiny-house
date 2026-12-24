@@ -1,5 +1,7 @@
 # Weight savings
 
+> 2026-12-24, after this report: the backup heater and kitchen duct (DEC-017) added 29 kg. The likely weight is now 4,309 kg, 227 kg short, with 1,041 lb on the hitch. The tables below are from before.
+
 **Question:** where can about 350 kg come from, so that the house keeps 10% under its 4,536 kg cap (SYS-001)?
 **Answer: only about 238 kg was found, and the need grew.** The sized chassis (DEC-015) is 86 kg heavier than its budget, so the house stood at 4,518 kg. With the savings it is **4,280 kg (9,436 lb), a margin of 5.6%, 198 kg short**. The likely weight stays under the 10,000 lb cap, but the odds of keeping 10% are only 0 to 11%. The one big step left is to let the truck carry the ground panels, and that needs the owner's yes. CALCULATED from mostly ASSUMED weights; nothing has been weighed. The numbers are in `params/th01.yaml`, revision 6.
 
