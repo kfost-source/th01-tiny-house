@@ -57,7 +57,7 @@ power:                   # state of charge at which each stage of shedding start
   relay_opens_v: 49.6    # hard-wired low-voltage relay for everything that can be shed
   relay_closes_v: 53.0
 climate:
-  smoke_stop_s: 1800     # hard-wired timers: both fans off this long after smoke, once for each alarm. A fire engineer must agree
+  smoke_stop_s: 1800     # the backup heater may start again this long after smoke has cleared. The fans stay off until a person resets them at the house, after it has cleared: waits for a fire engineer
   smoke_unit_s: 600      # the room unit: at least this long, and never back while smoke is still detected. A fire engineer must agree
   rh_garden: {-30: 0.38, -20: 0.46, -10: 0.55, 6.7: 0.70}     # garden humidity limit by outdoor temperature, so that the skylight corner stays dry. Climate study, not yet reviewed
   rh_garden_min: 0.38    # as low as the curve goes; the coil cannot reach much below 53%, and gutters catch the rest below about -15 degC
@@ -101,6 +101,8 @@ climate:
 garden:
   dry_alarm_s: 1800      # no flow for this long: alarm, in the cab too. Food study: thin films may wilt in 1 to 4 hours
   lamp_off_t: 32
+  loop_low: 0.5          # loops under this share and no water delivered for unfed_s of open permit: alarm, whatever the machine says. ASSUMED
+  unfed_s: 21600
   doser_hours: [8, 20]   # the dosing machine is loud (55 dBA target), so it takes no water at night. Interface study, M-24
   doser_room_l: 33       # free litres in the waste tank before a batch may start: most that drains when a batch is broken off, SIMULATED there, M-05
   flood_every_s: 900

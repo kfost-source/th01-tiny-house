@@ -86,8 +86,16 @@ def test_one_false_battery_level_does_not_freeze_a_plugged_in_house():
     for k in ("soc_shunt_a", "soc_bms_a"): r = R.one((k, "", {k: 0.0}, "five cold days, plugged in", True)); assert not r["broken_rule"] and r["room_c"] > 15, r
 
 
-def test_smoke_alarm_that_comes_and_goes_stops_the_air_once():
-    r = R.one(("none", "-", {}, "smoke alarm that comes and goes, two asleep", True)); assert r["co2"] < 1500 and not r["broken_rule"], r
+def test_smoke_keeps_the_fans_off_until_a_person_resets_them_and_the_bed_alarm_sounds():
+    r = R.one(("none", "-", {}, "smoke alarm that comes and goes, two asleep", True)); assert not r["broken_rule"], r
+    h = H.House(hour=23).run(60); h.smoke = True; h.run(60); h.btn["alarm"] = True; h.run(5); h.btn = {}; h.run(5); assert not h.act["fan"], "still smoke"
+    h.smoke = False; h.run(3600, 5); assert not h.act["fan"] and h.act["air_alarm"]; h.btn["alarm"] = True; h.run(5); h.btn = {}; h.run(1800, 5); assert h.act["fan"] and not h.act["air_alarm"]
+
+
+def test_a_lying_panel_cannot_keep_danger_quiet():
+    lie = {"out": R.OFF["PNL"], "say": R.SAY["PNL"][1]}
+    h = H.House(t_out=5, t_room=29).run(5); h.faults = {"PNL": lie}; h.run(5); assert h.act["danger"]
+    h = H.House().run(60); h.faults = {"hidden_leak": True, "PNL": lie}; h.leak = {"tank": 1.0}; h.run(1200, 5); assert h.act["danger"]
 
 
 def test_garden_pump_runs_on_the_road_and_the_cab_hears_when_it_stops():
@@ -273,7 +281,7 @@ def test_outside_screens_go_down_before_the_heat_and_come_in_for_wind_and_the_ro
 
 def test_false_smoke_alarm_does_not_cook_or_freeze_the_house():
     h = H.House(t_out=44, t_room=25, knob="AWAY", people=0, soc=1.0, sun_w=lambda now: 2500.).run(60); h.smoke = True; h.run(300); assert h.act["hp"] == "off" and not h.act["fan"] and h.act["text"]; h.smoke = False
-    h.run(4 * 3600, 10); assert h.hp_s > 0 and h.t_room < 28 and h.act["fan"], h.t_room
+    h.run(4 * 3600, 10); assert h.hp_s > 0 and h.t_room < 28, h.t_room
     h = H.House(t_out=-22, t_room=18, knob="AWAY", people=0); h.smoke = True; h.run(300); h.smoke = False; h.run(12 * 3600, 20); assert h.t_room > 12 and not h.burner
     for k in ("smoke", "co", "gas"):
         h = H.House(t_out=40, t_room=26, soc=1.0); h.faults = {k: None}; h.run(60); assert h.bus.d["mode"][0] == "HOME" and h.act["buzzer"] and h.act["text"], k
@@ -299,6 +307,13 @@ def test_feeding_permit_by_day_with_room_and_the_pump_cut_only_in_an_emergency()
     def ok(hour, waste): h = H.House(hour=hour); h.level.update(waste=waste); h.run(3); return h.act["feed"], h.act["doser"]
     assert ok(12, .3) == (True, True) and ok(2, .3) == (False, True) and ok(22, .3) == (False, True) and ok(12, .75) == (False, True) and ok(12, .96) == (False, False)
     h = H.House(hour=12); h.level["waste"] = .3; h.faults = {"GDN": "unplugged"}; h.run(5); assert not h.act["feed"]
+
+
+def test_low_loops_with_nothing_delivered_and_feeding_without_a_permit_raise_alarms():
+    says = lambda h, w: any(w in a for a in h.bus.d["gdn_alarm"][0])
+    h = H.House(hour=9, soc=1.0, sun_w=lambda now: 2000.); h.level["garden"] = .4; h.run(5 * 3600, 60); assert not says(h, "nothing delivered"); h.run(2 * 3600, 60); assert says(h, "nothing delivered")
+    h.tap["garden"] = True; h.run(120, 10); assert not says(h, "nothing delivered")
+    g = L.Garden(); b = L.Bus(); s = {**H.House().sense(), "flow_garden": 1.0}; b.put(80000, {"mode": "HOME"}); [g.step(80000 + i * 60, s, b) for i in range(20)]; assert any("without a feeding permit" in a for a in g.step(81260, s, b)[1]["gdn_alarm"])
 
 
 def test_warning_comes_well_before_cooling_stops_on_the_hottest_day():
@@ -381,7 +396,7 @@ def test_every_rule_can_fire():
     h = H.House(); h.faults = {"garden_pump": "dead", "GDN": {"say": {"gdn_alarm": []}}}; go(h, 4000, 10)
     h = H.House(t_out=40, t_room=31, knob="AWAY", server=False); h.faults = {"heatpump": "dead", "heat_alarm": "dead", "PNL": {"out": {"buzzer": False, "danger": False}}}; go(h, 900, 5)
     h = H.House(people=2); h.bed = 2900; h.faults = {"co2_alarm": "dead"}; go(h, 5)
-    h = H.House(t_out=-20, t_room=6); h.faults = {"heat_alarm": "dead", "PNL": {"out": {"buzzer": False, "danger": False}}}; go(h, 5)
+    h = H.House(t_out=-20, t_room=6); h.faults = {"heat_alarm": "dead", "CLM": {"out": {"danger": False}}, "PNL": {"out": {"buzzer": False, "danger": False}}}; go(h, 5)
     assert seen == set(H.House.RULES), set(H.House.RULES) - seen
 
 

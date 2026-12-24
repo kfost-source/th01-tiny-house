@@ -135,7 +135,7 @@ hot_clean,actuator,PWR,green lamp at the shower,on/off,,,dark: do not shower unt
 heat_alarm_ok,sensor,health contact of the separate heat alarm,PNL,yes/no,,1,counts as dead: chirp and a message through the server
 btn_seen,button,"""seen"": stops the chirp of what is on the list now",PNL,pressed,,1,only the moment of pressing counts; danger cannot be silenced
 warn_out,contact,PNL,separate heat alarm second input,open/closed,,,open: a warning for people who are out
-danger,actuator,PNL,loud sounder,on/off,,,sounds
+danger,actuator,PNL PWR WTR CLM one contact each,loud sounder,on/off,,,sounds
 draw_soon,actuator,WTR,lamp at the taps,on/off,,,dark
 screen_garden,actuator,CLM,outside screen of the garden window,down/in,,,stays as it is; a person can move it by hand
 unit_needed,bus,CLM,PWR,yes/no,,1,counts as no

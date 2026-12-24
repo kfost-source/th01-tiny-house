@@ -132,8 +132,8 @@ class House:
             u = volts(self.charge_of[x]) + (.8 if self.sun_w(now) > 500 else 0)
             self.lv_open[x] = self.lv_held[x](now, u < C["power"]["relay_opens_v"], C["power"]["relay_opens_s"]) or (self.lv_open[x] and u < C["power"]["relay_closes_v"])
         inv = {x: half[x] and not self.lv_open[x] and not dead(f"inverter_{x}") and o("PWR", f"inverter_{x}", True) for x in "ab"}; comfort = {x: inv[x] and o("PWR", f"comfort_{x}", True) for x in "ab"}
-        self.smoke_t0 = (self.smoke_t0 or now) if self.smoke else None if self.btn.get("alarm") else self.smoke_t0      # one stop for each alarm, until a person resets it
-        smoke_stop = lambda n: f.get(f"relay_smoke_{n}") == "stuck on" or (n == "heatpump" and self.smoke) or (self.smoke_t0 is not None and (now - self.smoke_t0 < C["climate"]["smoke_unit_s" if n == "heatpump" else "smoke_stop_s"] or (self.smoke and f.get(f"relay_smoke_{n}") == "never ends")))      # one relay with its own timer for each fan and the heat pump
+        self.smoke_t0 = (self.smoke_t0 or now) if self.smoke else None if self.btn.get("alarm") else self.smoke_t0      # latched until a person resets it, and only after the smoke has cleared
+        smoke_stop = lambda n: f.get(f"relay_smoke_{n}") == "stuck on" or (self.smoke_t0 is not None and (n != "heatpump" or self.smoke or now - self.smoke_t0 < C["climate"]["smoke_unit_s"] or f.get("relay_smoke_heatpump") == "never ends"))      # one relay for each fan and the room unit; only the room unit comes back by itself
         chain = not self.leak_relay and not road("water")
         by_hand = bool(self.hand.get("main_valve")) and in_time                                              # the hand position goes past the panel's contact, never past the floor relay
         soft = chain and (by_hand or pnl("water_ok", True))
@@ -211,7 +211,7 @@ class House:
         if self.t_room < 28.3 and (self.ac_ok or self.t_out(now) < 26) or self.knob == "TRAVEL": self.lost_t = now
         air_alarm = (not dead("co2_alarm") and self.bed > C["climate"]["co2_alarm_own"]) or (lost and self.knob != "TRAVEL")      # at the bed; the airflow relay of fan 1 sounds it too
         #                                      # separate alarm, own battery: "open the hand vent"
-        self.act = {"air_alarm": air_alarm, "text": text, "leave": leave, "warn": warn, "danger": pnl("danger", True), "fan": fan1 or fan2, "hood": hood, "hp": hp, "siren": siren, "lamps": lamps, "water": fed and self.valve > 0, "ready": lamp, "buzzer": self.leak_relay or bool(self.off) or pnl("buzzer", True), "lights": A or B, "dehum": dehum, "damper": damper,
+        self.act = {"air_alarm": air_alarm, "text": text, "leave": leave, "warn": warn, "danger": pnl("danger", True) or any(o(n, "danger", False) for n in ("PWR", "WTR", "CLM")), "fan": fan1 or fan2, "hood": hood, "hp": hp, "siren": siren, "lamps": lamps, "water": fed and self.valve > 0, "ready": lamp, "buzzer": self.leak_relay or bool(self.off) or pnl("buzzer", True), "lights": A or B, "dehum": dehum, "damper": damper,
                     "charging": sum(self.charge.values()) > 0, "flood": flood, "bay_fan": bay_fan, "doser": o("GDN", "doser", False), "feed": o("GDN", "feed_permit", False)}
         self.watch(dt)
 
@@ -229,7 +229,7 @@ class House:
         if self.leak and "tank" not in self.leak and self.lk >= .5 and not any(callable(q) for q in self.leak.values()) and self.now - self.leak_t0 > 60: bad(0)
         if self.lost > 5 and "tank" not in self.leak: bad(1)                     # the tank itself cannot be shut off, SYS-009 is not met there; rule 18 asks that people are told
         if self.over: bad(2)
-        if self.co2 > 3000 and self.people: bad(3)
+        if self.co2 > 3000 and self.people and not (self.smoke_t0 is not None and act["air_alarm"]): bad(3)      # after smoke the fans wait for a person; the alarm at the bed must sound
         if self.t_room < 5 and self.knob != "TRAVEL": bad(4)
         if self.t_room > 35 and self.t_out(self.now) < 30: bad(5)
         if self.burner and act["hood"]: bad(6)
@@ -246,7 +246,7 @@ class House:
         if not all(self.on.values()): bad(16)
         self.drawn = {z: self.drawn[z] + dt if self.tap[z] else 0 for z in L.ZONES}; self.alarmed = self.alarmed or self.smoke or self.co or self.gas; fine = not self.alarmed and not self.leak and not self.faults and not self.smoke and not self.co and not self.gas and all(self.on.values()) and max(self.level["waste"], self.level["grey"]) < .9 and self.level["fresh"] > .05 and self.leak_t0 is None
         if fine and self.knob in ("HOME", "SAVER", "WINTER") and self.now - self.start > 120 and not act["water"]: bad(17)
-        if "tank" in self.leak and self.lost > 20 and not any("TANK MAY BE LEAKING" in a for a in self.bus.d.get("wtr_alarm", ([], 0))[0]): bad(18)
+        if "tank" in self.leak and self.lost > 20 and not any("TANK MAY BE LEAKING" in a for a in self.bus.d.get("wtr_alarm", ([], 0))[0]) or ("tank" in self.leak and self.lost > 20 and not act["danger"] and not act["buzzer"]): bad(18)
         if self.now - self.garden_wet > 3600 and self.garden_need() and not any("PLANTS WITHOUT WATER" in a for a in self.bus.d.get("gdn_alarm", ([], 0))[0]) and not any("GDN is not answering" in a for a in self.bus.d.get("alarms", ([], 0))[0]) and not act["buzzer"]: bad(19)
         if self.people and self.bed > 2750 and not act["air_alarm"]: bad(22)
         said = self.bus.d.get("alarms", ([], 0))[0]; by = lambda word: act["danger"] and any(word in x for x in said) if self.knob != "AWAY" else self.server and any(word in x for x in said)      # with the separate alarm dead: the panel for people at home, the server's message for people who are out
