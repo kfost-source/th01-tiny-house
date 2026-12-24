@@ -1,0 +1,264 @@
+{
+ "allowed_glue_MPa": 0.5,
+ "bumper_pull": {
+  "length_mm": 6700,
+  "side_load_kN": 27.81135,
+  "floor_shear_MPa": 9.576911157024794,
+  "floor_shear_safety": 7.3092460452297345,
+  "floor_bending_MPa": 19.885941555392392,
+  "floor_sideways_mm": 7.019339763265059,
+  "glue_mean_MPa": 0.0415094776119403,
+  "glue_peak_at_a_wheel_MPa": 0.13873285478855835,
+  "slip_mm": 0.9909489627754168,
+  "glue_allowed_MPa": 0.5,
+  "glue_safety": 5.548086216383391,
+  "heat_slip_mm": 1.5075,
+  "heat_shear_strain": 0.3015,
+  "heat_glue_MPa": 0.21105000000000002,
+  "all_together_safety": 3.6030620383310383
+ },
+ "gooseneck_lower_body": {
+  "length_mm": 5950.0,
+  "side_load_kN": 27.81135,
+  "floor_shear_MPa": 9.576911157024794,
+  "floor_shear_safety": 7.3092460452297345,
+  "floor_bending_MPa": 17.65990332157981,
+  "floor_sideways_mm": 5.432263512694316,
+  "glue_mean_MPa": 0.04674176470588236,
+  "glue_peak_at_a_wheel_MPa": 0.13873285478855835,
+  "slip_mm": 0.9909489627754168,
+  "glue_allowed_MPa": 0.5,
+  "glue_safety": 5.391573266066052,
+  "heat_slip_mm": 1.3387499999999999,
+  "heat_shear_strain": 0.26775,
+  "heat_glue_MPa": 0.18742499999999998,
+  "all_together_safety": 3.79242601795974
+ },
+ "rail": {
+  "glue strip 50 x 5 mm, 20 mm mesh": {
+   "spring_N_mm_per_mm": 7.0,
+   "top": [
+    133,
+    [
+     3140,
+     764,
+     695
+    ],
+    102,
+    [
+     3160,
+     828,
+     695
+    ]
+   ],
+   "safety": 1.8045112781954886,
+   "away": 2.3529411764705883,
+   "held_nodes": 4685
+  },
+  "the same, a third as stiff, 20 mm mesh": {
+   "spring_N_mm_per_mm": 2.3333333333333335,
+   "top": [
+    139,
+    [
+     3140,
+     764,
+     695
+    ],
+    117,
+    [
+     3160,
+     828,
+     695
+    ]
+   ],
+   "safety": 1.7266187050359711,
+   "away": 2.051282051282051,
+   "held_nodes": 4685
+  },
+  "glue strip 80 x 3 mm, 20 mm mesh": {
+   "spring_N_mm_per_mm": 18.666666666666668,
+   "top": [
+    128,
+    [
+     3140,
+     764,
+     695
+    ],
+    91,
+    [
+     3160,
+     828,
+     695
+    ]
+   ],
+   "safety": 1.875,
+   "away": 2.6373626373626373,
+   "held_nodes": 4685
+  },
+  "glue strip 50 x 5 mm, 13 mm mesh": {
+   "spring_N_mm_per_mm": 7.0,
+   "top": [
+    187,
+    [
+     3136,
+     759,
+     695
+    ],
+    103,
+    [
+     3162,
+     833,
+     695
+    ]
+   ],
+   "safety": 1.2834224598930482,
+   "away": 2.3300970873786406,
+   "held_nodes": 11814,
+   "bolts": 0,
+   "bolts_carry_kN": 0.0,
+   "largest_slip_mm": 0.7510733,
+   "glue_there_MPa": 0.10515026200000001
+  },
+  "the same, a third as stiff, 13 mm mesh": {
+   "spring_N_mm_per_mm": 2.3333333333333335,
+   "top": [
+    202,
+    [
+     3136,
+     759,
+     695
+    ],
+    120,
+    [
+     3162,
+     833,
+     695
+    ]
+   ],
+   "safety": 1.188118811881188,
+   "away": 2.0,
+   "held_nodes": 11814
+  },
+  "glue strip 80 x 3 mm, 13 mm mesh": {
+   "spring_N_mm_per_mm": 18.666666666666668,
+   "top": [
+    174,
+    [
+     3136,
+     759,
+     695
+    ],
+    92,
+    [
+     3162,
+     833,
+     695
+    ]
+   ],
+   "safety": 1.3793103448275863,
+   "away": 2.608695652173913,
+   "held_nodes": 11814
+  },
+  "glue strip 50 x 5 mm and 4 M8 bolts in inserts within 100 mm of the leg end, 20 mm mesh": {
+   "spring_N_mm_per_mm": 7.0,
+   "top": [
+    118,
+    [
+     3140,
+     764,
+     695
+    ],
+    101,
+    [
+     3160,
+     828,
+     695
+    ]
+   ],
+   "safety": 2.0338983050847457,
+   "away": 2.376237623762376,
+   "held_nodes": 4685,
+   "bolts": 4,
+   "bolts_carry_kN": 3.9866461142857146,
+   "largest_slip_mm": 0.6993491,
+   "glue_there_MPa": 0.09790887399999999
+  },
+  "glue strip 50 x 5 mm and 4 M8 bolts in inserts within 100 mm of the leg end, 13 mm mesh": {
+   "spring_N_mm_per_mm": 7.0,
+   "top": [
+    159,
+    [
+     3136,
+     759,
+     695
+    ],
+    103,
+    [
+     3162,
+     833,
+     695
+    ]
+   ],
+   "safety": 1.509433962264151,
+   "away": 2.3300970873786406,
+   "held_nodes": 11814,
+   "bolts": 4,
+   "bolts_carry_kN": 4.226148666666667,
+   "largest_slip_mm": 0.7487906,
+   "glue_there_MPa": 0.10483068400000001
+  },
+  "glue strip 50 x 5 mm and 8 M8 bolts in inserts within 100 mm of the leg end, 13 mm mesh": {
+   "spring_N_mm_per_mm": 7.0,
+   "top": [
+    144,
+    [
+     3136,
+     759,
+     695
+    ],
+    103,
+    [
+     3162,
+     833,
+     695
+    ]
+   ],
+   "safety": 1.6666666666666667,
+   "away": 2.3300970873786406,
+   "held_nodes": 11814,
+   "bolts": 8,
+   "bolts_carry_kN": 6.659273762318842,
+   "largest_slip_mm": 0.7478012,
+   "glue_there_MPa": 0.10469216800000002
+  }
+ },
+ "rail_from_chassis_study": {
+  "rigid hold": {
+   "MPa_20_and_13_mm": [
+    94,
+    117
+   ],
+   "safety": [
+    2.5531914893617023,
+    2.051282051282051
+   ]
+  },
+  "no hold": {
+   "MPa_20_and_13_mm": [
+    151,
+    228
+   ],
+   "safety": [
+    1.5894039735099337,
+    1.0526315789473684
+   ]
+  }
+ },
+ "eight_bolts": {
+  "kN_each": 0.8325,
+  "skin_bearing_MPa": 27.75,
+  "bearing_safety": 3.6036036036036037,
+  "heat_slip_at_far_end_mm": 2.403,
+  "glue_all_together_safety": 2.6201208786605177
+ }
+}
