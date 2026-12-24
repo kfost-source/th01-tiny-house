@@ -1,0 +1,17 @@
+truck 6.66 m; body 2.420 m wide = 7.94 ft; roof 3.40 m = 11.2 ft without roof equipment
+1 present gooseneck: overall 8.60 m = 28.2 ft; body 8.60 m = 28.2 ft; plan area 20.8 m2 = 224 ft2; with truck 13.5 m = 44.4 ft
+2 gooseneck 1.0 m shorter: overall 7.60 m = 24.9 ft; body 7.60 m = 24.9 ft; plan area 18.4 m2 = 198 ft2; with truck 12.5 m = 41.1 ft
+3 bumper-pull, 8.0 m body: overall 9.90 m = 32.5 ft; body 8.00 m = 26.2 ft; plan area 19.4 m2 = 208 ft2; with truck 16.8 m = 55.1 ft
+front, body only: 6.53 m2 = 70 ft2
+front, body only, counted down to the road over the full width (upper bound): 8.23 m2 = 89 ft2
+front, with 0.14 m of panels: 6.87 m2 = 74 ft2
+front, with 0.14 m of panels, counted down to the road over the full width (upper bound): 8.56 m2 = 92 ft2
+extra drag, floor to roof, factor 0.6: 279 N, as much pull as 474 kg more trailer on a 6% climb
+extra drag, floor to roof, factor 1.0: 465 N, as much pull as 790 kg more trailer on a 6% climb
+extra drag, road to roof, factor 0.6: 643 N, as much pull as 1093 kg more trailer on a 6% climb
+extra drag, road to roof, factor 1.0: 1072 N, as much pull as 1821 kg more trailer on a 6% climb
+front height left for 60 ft2: 2.30 m, so the roof at 3.00 m
+bumper hitch load at 12,500 lb and 13%: 1625 lb
+bumper hitch load at 12,500 lb and 15%: 1875 lb
+truck rating that keeps the pair at 26,000 lb: 13500 lb
+headroom left in a bumper-pull with a 60 ft2 front, no roof panels: 2.04 m

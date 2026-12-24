@@ -1,12 +1,10 @@
 gooseneck as drawn, 8.4 m: without chassis 3998 kg (+0). Chassis may weigh 1106 kg for 10%, 1276 for 7%, 1672 for the limit; with 1330 kg of chassis 5328 kg = 11745 lb, margin 6.0%
       without chassis, 10 to 90%: 3962 to 4164 kg, middle 4063. A chassis that weighs exactly 1040 kg gives even odds of the 10% rule, 939 nine in ten; for the 7%: 1210 and 1109
-bumper-pull, 8.0 m body: without chassis 3881 kg (-117). Chassis may weigh 1222 kg for 10%, 1393 for 7%, 1789 for the limit
-      without chassis, 10 to 90%: 3847 to 4045 kg, middle 3946. A chassis that weighs exactly 1157 kg gives even odds of the 10% rule, 1058 nine in ten; for the 7%: 1327 and 1228
+bumper-pull, 8.0 m body: without chassis 3933 kg (-65). Chassis may weigh 1170 kg for 10%, 1341 for 7%, 1737 for the limit
+      without chassis, 10 to 90%: 3898 to 4098 kg, middle 3998. A chassis that weighs exactly 1105 kg gives even odds of the 10% rule, 1005 nine in ten; for the 7%: 1275 and 1175
       one shell for two                                -9.9
       stairs                                          -26.0
-      stair wall                                      -12.0
       deck guard                                       -8.0
-      lining, wiring, heating of deck                 -20.0
       stiffer shell at the step                       -25.0
       second way out, beyond its ladder               -11.0
       second ladder at the deck                        -4.0
@@ -14,21 +12,33 @@ bumper-pull, 8.0 m body: without chassis 3881 kg (-117). Chassis may weigh 1222 
       wardrobe for the open shelf                     +11.0
       angles at the edges                              -6.0
       doublers at the step                             -2.0
-gooseneck 1.0 m shorter, no table end: without chassis 3816 kg (-181). Chassis may weigh 1287 kg for 10%, 1457 for 7%, 1854 for the limit; with 1305 kg of chassis 5121 kg = 11290 lb, margin 9.7%
-      without chassis, 10 to 90%: 3783 to 3980 kg, middle 3882. A chassis that weighs exactly 1221 kg gives even odds of the 10% rule, 1123 nine in ten; for the 7%: 1391 and 1293
+      wall between bed and bath, layout sketch        +12.0
+      bed base                                         +5.0
+      front covers for outdoor units                   +3.0
+gooseneck 1.0 m shorter, no table end: without chassis 3857 kg (-140). Chassis may weigh 1246 kg for 10%, 1416 for 7%, 1813 for the limit; with 1305 kg of chassis 5162 kg = 11380 lb, margin 9.0%
+      without chassis, 10 to 90%: 3824 to 4022 kg, middle 3923. A chassis that weighs exactly 1180 kg gives even odds of the 10% rule, 1081 nine in ten; for the 7%: 1350 and 1251
       shell                                          -116.6
       finishes                                        -10.1
       wiring and ducts                                -10.7
       sun bench                                       -15.0
       far bench                                       -15.0
       table                                           -14.0
-the same, and its sun window is lost too: without chassis 3774 kg (-223). Chassis may weigh 1329 kg for 10%, 1499 for 7%, 1896 for the limit; with 1305 kg of chassis 5079 kg = 11198 lb, margin 10.4%
-      without chassis, 10 to 90%: 3742 to 3938 kg, middle 3840. A chassis that weighs exactly 1263 kg gives even odds of the 10% rule, 1165 nine in ten; for the 7%: 1433 and 1335
+      stiffer end wall: power hatch 116 mm from the corner  +15.0
+      cupboard for what the benches held              +10.0
+      wiring that does not get shorter                 +4.0
+      fold-down table and two stools, layout sketch   +12.0
+the same, and its sun window is lost too: without chassis 3816 kg (-181). Chassis may weigh 1287 kg for 10%, 1457 for 7%, 1854 for the limit; with 1305 kg of chassis 5121 kg = 11291 lb, margin 9.7%
+      without chassis, 10 to 90%: 3784 to 3980 kg, middle 3882. A chassis that weighs exactly 1221 kg gives even odds of the 10% rule, 1123 nine in ten; for the 7%: 1391 and 1293
       shell                                          -116.6
       finishes                                        -10.1
       wiring and ducts                                -10.7
       sun bench                                       -15.0
       far bench                                       -15.0
       table                                           -14.0
+      stiffer end wall: power hatch 116 mm from the corner  +15.0
+      cupboard for what the benches held              +10.0
+      wiring that does not get shorter                 +4.0
+      fold-down table and two stools, layout sketch   +12.0
+      rear window made a way out                       +1.0
       sun window at the table                         -41.6
 storage in plan A, m3: linen cabinet 0.22, shelf over the bath 0.37, stairs 0.13, cleaning, mushrooms 0.18, kitchen 0.28, wall cupboards 0.10, shelf over the window 0.04, sun bench 0.21, far bench 0.20, clothes shelf 0.19; together 1.93

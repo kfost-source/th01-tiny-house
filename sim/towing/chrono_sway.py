@@ -59,12 +59,14 @@ def simulate(j):
         F = (mt * G - tong) / 2 / len(d); mc = F / G; w = 2 * math.pi * j["hz2"]
         for y in (-1, 1): wh[1].append(Wheel(h - x, y * j["track2"] / 2, C / 2, F, mc * w * w, 2 * j["zeta2"] * mc * w, r["sig2"], j["mu2"], False, ("t", y)))
 
-    st, gu, pa = j.get("steer"), j.get("gust"), j.get("pass"); T0 = 1.0
+    st, gu, pa = j.get("steer"), j.get("gust"), j.get("pass"); T0 = 1.0; hold, br = j.get("hold"), j.get("brake")      # hold: steady turn; brake: from a set time, in g
     hist = []; low = 9e9; use = 0.0; t = 0.0; n = 0
     head = lambda b: (lambda q: math.atan2(q.y, q.x))(b.TransformDirectionLocalToParent(V3(1, 0, 0)))
     while t < j["T"]:
         s = t - T0
         dl = st["amp"] * math.sin(2 * math.pi * st["hz"] * s) if st and 0 < s < 1 / st["hz"] else 0.0
+        if hold: dl += hold["amp"] * min(1.0, max(0.0, s / hold["ramp"]))
+        stop = br and t >= br["start"]
         wind = gu["wind"] / 2 * (1 - math.cos(2 * math.pi * s / gu["time"])) if gu and 0 < s < gu["time"] else 0.0
         push = pa["force"] * math.sin(2 * math.pi * pa["hz"] * s) if pa and 0 < s < 1 / pa["hz"] else 0.0
         psi = [head(b) for b in B]
@@ -83,8 +85,11 @@ def simulate(j):
                 ss = -math.atan2(vy, abs(vx))
                 w.a = w.a + (ss - w.a) * min(1.0, dt * abs(vx) / w.sig) if w.sig else ss
                 u = w.Fz / w.F0; C = w.C0 if flat else w.C0 * u * (1.3 - 0.3 * u)
-                Fy = fiala(max(C, 0.0), w.a, w.mu * w.Fz)
-                b.AccumulateForce(0, V3(-Fy * sw, Fy * cw, w.Fz), V3(w.q.x, w.q.y, 0.0), False)
+                bk = min((br["truck"] if i == 0 else br["trailer"]) if stop else 0.0, w.mu)       # braking uses up grip (friction circle)
+                Fy = fiala(max(C, 0.0), w.a, math.sqrt(w.mu ** 2 - bk ** 2) * w.Fz); Fb = -bk * w.Fz
+                if stop and bk >= w.mu:                                  # locked wheel: friction points against the sliding direction
+                    vv = math.hypot(vx, vy) or 1.0; Fb, Fy = -w.mu * w.Fz * vx / vv, -w.mu * w.Fz * vy / vv
+                b.AccumulateForce(0, V3(Fb * cw - Fy * sw, Fb * sw + Fy * cw, w.Fz), V3(w.q.x, w.q.y, 0.0), False)
                 low = min(low, w.Fz / w.F0); use = max(use, abs(Fy) / (w.mu * w.Fz) if w.Fz > 1 else 1.0)
             ka, xa = (r["aero1"], 0.0) if i == 0 else (r["aero"], h - r["aero_x"])
             if ka or (push and i):
@@ -92,7 +97,7 @@ def simulate(j):
                 Fa = ka * V * (wind - vy) + (push if i else 0)
                 b.AccumulateForce(0, V3(-Fa * sp, Fa * cp, 0), b.TransformPointLocalToParent(p), False)
         v = t1.GetPosDt(); cp, sp = math.cos(psi[0]), math.sin(psi[0])
-        Fx = 20 * (m1 + mt) * (V - v.x * cp - v.y * sp)               # holds the speed
+        Fx = 0.0 if stop else 20 * (m1 + mt) * (V - v.x * cp - v.y * sp)               # holds the speed
         t1.AccumulateForce(0, V3(Fx * cp, Fx * sp, 0), t1.GetPos(), False)
         if sl:
             sl.EmptyAccumulator(0); cp, sp = math.cos(psi[1]), math.sin(psi[1]); q = V3(h - r["xs"], 0, 0)
@@ -103,9 +108,10 @@ def simulate(j):
         if n % max(1, round(0.01 / dt)) == 0:
             th = psi[1] - psi[0]; tail = t2.TransformPointLocalToParent(V3(h - 8.2, 0, 0))
             hist.append([round(t, 4), th, t1.GetPos().y, tail.y, t1.GetAngVelLocal().z])
+            if stop and v.x * cp + v.y * sp < 3.0: break
             if abs(th) > 0.7: break                                  # folded up
         sys_.DoStepDynamics(dt); t += dt; n += 1
-    return dict(name=j["name"], V=V, hist=hist, lowest_wheel_load=low, tyre_use=use, folded=t < j["T"] - 0.01)
+    return dict(name=j["name"], V=V, hist=hist, lowest_wheel_load=low, tyre_use=use, folded=abs(hist[-1][1]) > 0.7)
 
 
 if __name__ == "__main__":
