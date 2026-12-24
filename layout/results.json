@@ -1,0 +1,233 @@
+{
+ "A two-sided garden": {
+  "axle_m": 5.701816764484665,
+  "load": {
+   "travel": {
+    "m": 4110.0,
+    "x": 5.029002386275474,
+    "z": 1.494145498783455,
+    "iz": 16460.218766398182,
+    "tongue": 484.9800000000004,
+    "frac": 0.1180000000000001,
+    "axles": 3625.0199999999995
+   },
+   "empty": {
+    "m": 3740.0,
+    "x": 5.045216526094171,
+    "z": 1.5180609625668449,
+    "iz": 15157.38807390083,
+    "tongue": 430.6846384254854,
+    "frac": 0.11515632043462176,
+    "axles": 3309.3153615745146
+   },
+   "parked full": {
+    "m": 4565.0,
+    "x": 5.086645083809901,
+    "z": 1.4354322015334062,
+    "iz": 17015.311718708377,
+    "tongue": 492.5199876243499,
+    "frac": 0.10789046826382254,
+    "axles": 4072.48001237565
+   }
+  },
+  "over_wheels": {
+   "vine cabinet": "only if the axles move",
+   "kitchen": "as drawn",
+   "garden tanks": "as drawn",
+   "mushrooms": "as drawn"
+  },
+  "wheel_box_x": [
+   2905,
+   4625
+  ],
+  "door_to_wheel_space_mm": -25,
+  "passage_mm": {
+   "door_to_lounge": 720,
+   "bed_to_door": 720,
+   "bed_to_bath": 660
+  },
+  "aisle_at_machine": 726,
+  "machine_can_leave": true,
+  "glass_m2": {
+   "sun": 4.47,
+   "other": 2.5045,
+   "sky": 1.99948
+  },
+  "growing_m2": {
+   "sun_wall": 1.995,
+   "root_trays": 1.504,
+   "shelves": 2.0,
+   "microgreens": 0.5
+  },
+  "garden_front_mm": 40,
+  "garden_floor_share": 0.20206384303747388,
+  "escape": {
+   "width": 1150,
+   "height": 1230,
+   "sill": 1000,
+   "above_mattress": 400,
+   "drop_to_ground_m": 1.84,
+   "door_to_window_m": 4.98
+  },
+  "bed_floor_mm": [
+   1400,
+   2146
+  ],
+  "misses": [
+   "a wheel box blocks the door",
+   "garden takes 20.2% of the floor"
+  ]
+ },
+ "B front bath": {
+  "axle_m": 5.71874885253863,
+  "load": {
+   "travel": {
+    "m": 4110.0,
+    "x": 5.043936487939071,
+    "z": 1.5357026763990267,
+    "iz": 15508.389805636194,
+    "tongue": 484.9800000000004,
+    "frac": 0.1180000000000001,
+    "axles": 3625.0199999999995
+   },
+   "empty": {
+    "m": 3740.0,
+    "x": 4.99982592658545,
+    "z": 1.5579673796791442,
+    "iz": 14577.895284511698,
+    "tongue": 470.16783083091855,
+    "frac": 0.1257133237515825,
+    "axles": 3269.8321691690817
+   },
+   "parked full": {
+    "m": 4565.0,
+    "x": 5.078863957377783,
+    "z": 1.4728473165388827,
+    "iz": 16074.686105147797,
+    "tongue": 510.78909421115037,
+    "frac": 0.1118924631349727,
+    "axles": 4054.2109057888497
+   }
+  },
+  "over_wheels": {
+   "garden tanks": "only if the axles move",
+   "kitchen": "as drawn",
+   "fridge, pantry": "as drawn",
+   "side wall 1": "as drawn",
+   "side wall 2": "as drawn"
+  },
+  "wheel_box_x": [
+   2922,
+   4642
+  ],
+  "door_to_wheel_space_mm": 1182,
+  "passage_mm": {
+   "door_to_lounge": 720,
+   "bed_to_door": 720,
+   "bed_to_bath": 660
+  },
+  "aisle_at_machine": 726,
+  "machine_can_leave": true,
+  "glass_m2": {
+   "sun": 4.487,
+   "other": 2.5045,
+   "sky": 1.99948
+  },
+  "growing_m2": {
+   "sun_wall": 2.0882,
+   "root_trays": 1.50176,
+   "shelves": 2.0,
+   "microgreens": 0.5
+  },
+  "garden_front_mm": 40,
+  "garden_floor_share": 0.17316650176690745,
+  "escape": {
+   "width": 1150,
+   "height": 1230,
+   "sill": 1000,
+   "above_mattress": 400,
+   "drop_to_ground_m": 1.84,
+   "door_to_window_m": 5.07
+  },
+  "bed_floor_mm": [
+   1400,
+   2146
+  ],
+  "misses": []
+ },
+ "C sun garden": {
+  "axle_m": 5.631240487175083,
+  "load": {
+   "travel": {
+    "m": 4110.0,
+    "x": 4.966754109688424,
+    "z": 1.51749099756691,
+    "iz": 15916.25590809453,
+    "tongue": 484.97999999999996,
+    "frac": 0.118,
+    "axles": 3625.02
+   },
+   "empty": {
+    "m": 3740.0,
+    "x": 4.998093420005193,
+    "z": 1.5359085561497325,
+    "iz": 14990.36357172264,
+    "tongue": 420.5059323266948,
+    "frac": 0.11243474126382214,
+    "axles": 3319.4940676733054
+   },
+   "parked full": {
+    "m": 4565.0,
+    "x": 5.009374455820246,
+    "z": 1.4564508214676888,
+    "iz": 16507.151892673362,
+    "tongue": 504.11955227274063,
+    "frac": 0.11043144628099466,
+    "axles": 4060.8804477272593
+   }
+  },
+  "over_wheels": {
+   "garden tanks": "as drawn",
+   "kitchen": "as drawn",
+   "fridge, pantry": "as drawn"
+  },
+  "wheel_box_x": [
+   2834,
+   4554
+  ],
+  "door_to_wheel_space_mm": 116,
+  "passage_mm": {
+   "door_to_lounge": 720,
+   "bed_to_door": 720,
+   "bed_to_bath": 660
+  },
+  "aisle_at_machine": 726,
+  "machine_can_leave": true,
+  "glass_m2": {
+   "sun": 4.496,
+   "other": 2.5045,
+   "sky": 1.99948
+  },
+  "growing_m2": {
+   "sun_wall": 2.0882,
+   "root_trays": 1.50176,
+   "shelves": 2.0,
+   "microgreens": 0.5
+  },
+  "garden_front_mm": 40,
+  "garden_floor_share": 0.17236883362644012,
+  "escape": {
+   "width": 1150,
+   "height": 1230,
+   "sill": 1000,
+   "above_mattress": 400,
+   "drop_to_ground_m": 1.84,
+   "door_to_window_m": 5.05
+  },
+  "bed_floor_mm": [
+   1400,
+   2146
+  ],
+  "misses": []
+ }
+}

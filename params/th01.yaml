@@ -3,10 +3,10 @@
 # Every entry needs: value, unit, owner, label. Optional: min, max, basis.
 # Labels: MEASURED SIMULATED CALCULATED SOURCED ASSUMED.
 # Check with:  python params/check_params.py
-# Revision 3 combines the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
+# Revision 4 adds the floor plan (DEC-013). Revision 3 combined the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
 # To rerun a study on it, set the environment variable TH01_PARAMS to that file.
 
-meta: {project: TH-01, revision: 3, units: mm_kg_s, stage: Concept, date: 2026-12-24}
+meta: {project: TH-01, revision: 4, units: mm_kg_s, stage: Concept, date: 2026-12-24}
 
 limits:
   loaded_mass:      {value: 4536, unit: kg, max: 4536, owner: chief, label: SOURCED, basis: owner decision (10000 lb)}
@@ -31,6 +31,16 @@ shell:
   floor_area:       {value: 13.8, unit: m2, owner: industrial_design, label: CALCULATED, basis: "inside, 2,420 mm body and 135 mm walls; DEC-005"}
   u_opaque:         {value: 0.30, unit: W/m2K, max: 0.30, owner: building_physics, label: ASSUMED, basis: target}
   joint_allowance:  {value: 0.20, unit: "-", owner: building_physics, label: ASSUMED}
+
+layout:                           # chosen floor plan, DEC-013. Every box is in layout/layouts.yaml; these are the places other parts must meet
+  axle_x:           {value: 5720, unit: mm, owner: chassis, label: CALCULATED, basis: "axle centre behind the ball at 11.8% tongue load, layout/check_layout.py; mount adjustable by 200 mm each way"}
+  floor_above_road: {value: 837, unit: mm, owner: chassis, label: ASSUMED, basis: "finished floor; underside of the floor at 700 mm"}
+  bath_length:      {value: 936, unit: mm, owner: water, label: ASSUMED, basis: "clear, at the front"}
+  bed_length_x:     {value: 1400, unit: mm, owner: industrial_design, label: ASSUMED, basis: "bed across the rear, over the lounge"}
+  door_x:           {value: 980, unit: mm, owner: structures, label: ASSUMED, basis: "front edge of the door opening from the inside of the front wall, curb side"}
+  door_opening:     {value: 760, unit: mm, owner: structures, label: ASSUMED, basis: "700 mm clear"}
+  skylight_y:       {value: 59, unit: mm, owner: structures, label: CALCULATED, basis: "nearest edge of the skylight glass from the sun-side inner wall; roof plan R1 mirrored"}
+  machine_x:        {value: 3500, unit: mm, owner: garden, label: ASSUMED, basis: "front edge of the dosing machine, curb side"}
 
 materials:
   skin:
@@ -149,5 +159,7 @@ water:
   vapor_recovered:  {value: 18.1, unit: L/day, owner: climate, label: SIMULATED, basis: "DEC-007 with the damper shut, average of five cities"}
   tank_fresh:       {value: 200, unit: L, owner: water, label: ASSUMED}
   tank_grey:        {value: 120, unit: L, owner: water, label: ASSUMED, basis: "see gaps C-06 and C-07"}
+  tank_waste:       {value: 80, unit: L, owner: water, label: ASSUMED, basis: "DEC-013; the moisture study asks for 75 to 80 L"}
+  tank_catch:       {value: 25, unit: L, owner: water, label: ASSUMED, basis: "water caught from the air, DEC-007"}
   garden_water:     {value: 130, unit: L, owner: crop, label: ASSUMED}
-  parked_total:     {value: 510, unit: kg, owner: water, label: ASSUMED}
+  parked_total:     {value: 510, unit: kg, owner: water, label: ASSUMED, basis: "first estimate, used by the towing baseline; the tanks now add up to 555 L"}

@@ -25,4 +25,7 @@ All are open. None may be closed without evidence and, where marked, a licensed 
 | HZ-19 | Falling from the roof | Technicians, builders | Work from the ground where possible, anchor point | No |
 | HZ-20 | Lightning and power surges | Occupants | Bonding, surge protection | Yes, electrician |
 | HZ-21 | Microbes or metals in water caught by the drying coils | Occupants | Coated coils, filter, ultraviolet light, never left standing, lab tests, never to a drinking tap | Yes, water specialist |
+| HZ-23 | Battery under the floor on the way from bed to door, power bay beside the bed window (DEC-013) | Occupants | Fire barrier, vents away from both exits, heating, drip barrier, window ladder for the 1.84 m drop | Yes, fire and electrical |
+| HZ-24 | Stack of ground panels blocks the aisle, or shifts on the road | Occupants, road users | Straps with two fixings, outside storage when parked | Yes, structural |
+| HZ-25 | Hitch overloaded by water or cargo at the front | Road users | Departure check blocks above 1,100 lb as well as below 10% | Yes, trailer engineer |
 | HZ-22 | Garden damper stuck open in frost, freezing pipes and plants | Occupants | Outdoor temperature lock, freeze alarm | No |
