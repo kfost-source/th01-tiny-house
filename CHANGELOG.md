@@ -3,6 +3,7 @@
 ## Unreleased, Concept stage
 
 - Concept electrical design (DEC-024): two halves that run apart, one-line diagram, protection study and wire schedule in `electronics/power/`. 147 kg against 116 budgeted. Solar arc and earth-fault protection is an open hazard, and 72 hours without sun works only in a strict saver mode. `params/th01.yaml` is not changed yet.
+- Legal check of the three trailers still open: `reports/gate-1/legal-three-trailers.md`, `sim/legal-sizes/`, compliance matrix rows CM-36 to CM-41. California row of the legal path corrected.
 - `params/th01.yaml` revision 10: the gooseneck's weights and places, concept level (DEC-020). The old bumper-pull's numbers are frozen in `reports/gate-1/params-bumper-pull.yaml`, and the studies made with them read that file.
 - Gate 1 verdict: go, with conditions; the part on weight is provisional (`reports/gate-1/closing.md`). All 18 top-level requirements have pass limits, 41 safety and legal ones added, hazard list from 28 to 47, compliance matrix from 27 to 35 rows, risk register re-ranked, `tests/test_requirements.py`.
 - Trailer type chosen for the new limit (DEC-020): gooseneck with a bed area over the truck, 8.6 m. Likely 5,160 kg, 57 kg short of the 10% rule. Study of five trailers in `sim/gooseneck/`. Nobody outside is contacted during design.
