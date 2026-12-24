@@ -35,8 +35,8 @@ Who does what, which signals exist, and what each part does in every mode and ev
 | CO alarm relay, **latching, with a reset of its own** | Stop loop of the backup heater | Heater stops through its own cool-down; its power is never cut. The general alarm reset does not start it again | yes |
 | Smoke alarm relays, **one with its own timer for each fan and the room unit** | Both fresh-air fans, room unit | Off for 30 minutes, **once for each alarm** until a person resets it, so a smoke alarm that comes and goes cannot keep the air off. One stuck relay stops one fan only. **A fire engineer must agree** | yes |
 | Floor strips in six places: kitchen, toilet, bath, garden, dosing tray, pan under the drinking tank and pump; latching relay | Main valve, supply pump, and the other pumps in that zone | Shut and off until a person presses the water reset | yes |
-| **Heat alarm**: a separate bought unit with its own thermometer, battery and phone link | People at home and people who are out | Siren and message at 30 °C, when the house loses power, and when the panel opens its contact or dies | yes; no unit chosen, **no message without phone coverage** |
-| **Carbon dioxide alarm**, separate, own battery | People | Sounds at 2,500 ppm: open the hand vent | yes |
+| **Heat alarm**: a separate bought unit with its own thermometer, battery and phone link | People at home and people who are out | Siren and message at 28 °C, a second, louder sound at 30 °C, and a message when the house loses power, and when the panel or the climate controller opens its contact or dies | yes; no unit chosen, **no message without phone coverage** |
+| **Carbon dioxide alarm**, separate, own battery | People | At the bed, loud enough to wake people. Sounds at 2,500 ppm there, and when fan 1 gives no air for 60 s: open the hand vent | yes |
 | Main valve, **after the pump and the pressure tank** and before the main meter | Water | Held open by power, shut by a spring. Many small "auto return" valves use a capacitor that needs about a minute to charge, so they do not qualify | yes |
 | Shore water | Drinking tank only, through an air gap and a fill valve that shuts at full and without power | It never feeds the pipes, so stopping the pump is a second way to stop water. The floor relay shuts the fill valve too. A meter on the fill | yes |
 | Fan 2 relay on an airflow switch, other feed than fan 1 | Fresh air | Starts when fan 1 gives no air for 60 s | yes |
@@ -71,8 +71,8 @@ The knob by the door sets the mode. On AUTO the server may ask for one of four. 
 | Travel | off | off | off | off, pump off. **Garden pump runs** | off | off | off |
 | Arrival | 18 / 26 °C | 15 L/s | off | on. **First 2 minutes with the zones shut**, then a leak limit of 0.1 L/min, as a pipe test | off | off | allowed |
 | Home | 20 / 25 °C | 15 L/s, more at 1,000 ppm CO2 | full plan | on | allowed | allowed | allowed |
-| Away | 12 / 28 °C, for pets | 15 L/s | full plan | garden only | off | off | allowed |
-| Energy saver | 17 / 28 °C | 15 L/s | off | on | off | allowed | allowed |
+| Away | 12 / 27 °C, for pets | 15 L/s | full plan | garden only | off | off | allowed |
+| Energy saver | 17 / 27 °C | 15 L/s | off | on | off | allowed | allowed |
 | Winter | 19 / 26 °C | 15 L/s | a quarter | on | allowed | allowed | allowed |
 | Maintenance | 18 / 26 °C | 15 L/s | half | on | off | allowed | allowed |
 | Emergency | 12 °C, no cooling | 15 L/s; none for 30 min after smoke | off | off | off | off | off |
@@ -82,25 +82,34 @@ The knob by the door sets the mode. On AUTO the server may ask for one of four. 
 - **A leak is not Emergency.** Water goes off, heat and air stay on.
 - Settings for people at home are starting points, ASSUMED.
 
-**Load shedding** by battery level, for each half by itself, released 5 points higher (DEC-024): 45% its lamps half, 35% its lamps off, on half B also the dehumidifier and dosing, 25% room unit, water heater, sockets and hob off and the strict saver on, 20% call for outside power, 12% inverters, server and internet off. Above 28 °C in the rooms the room unit stays until 12%. The panel says 36 and 12 hours ahead that outside power is needed.
+**Load shedding** by battery level, for each half by itself, released 5 points higher (DEC-024): 45% its lamps half, 35% its lamps off, on half B also the dehumidifier and dosing, 25% room unit, water heater, sockets and hob off and the strict saver on, 20% call for outside power, 12% inverters, server and internet off. Above 27 °C in the rooms the room unit stays until 12%. The panel says 36 and 12 hours ahead that outside power is needed.
 
 What stays to the end takes 113 W: 46 on half A, 67 on half B with the refrigerator. From 12% down to 5% that is about 21 hours on A and 14 on B, or 6 with the frost warmers at full power (CALCULATED, DEC-024). So when it freezes and a half is at 25% or less, the panel says to get outside power within hours or drain and leave, and at 12% the refrigerator goes off.
 
 **The two battery halves run apart,** so each sheds by its own level. Half A carries the room unit, water heater, sockets, server, fan 1 and the water valve; half B the garden unit, dehumidifier, hob, refrigerator, pumps and fan 2; the lamps are split 40 to 60. No software closes the tie between them.
 
-**Strict saver, the last step of Energy saver.** It starts by itself as soon as either half could only just finish the 72 hours in it, or when a person turns its switch. The panel says what stops: no hot water, no drying, cooling only above 28 °C, one simple hot meal a day, internet from 18 to 20 h, warmth from the diesel heater. Without fuel, or with outside power, the room unit heats again.
+**Strict saver, the last step of Energy saver.** It starts by itself as soon as either half could only just finish the 72 hours in it, or when a person turns its switch. The panel says what stops: no hot water, no drying, cooling only above 27 °C, one simple hot meal a day, internet from 18 to 20 h, warmth from the diesel heater. Without fuel, or with outside power, the room unit heats again.
 
-**Hot weather.** Rooms can pass 30 °C within about 20 minutes of losing the cooling (climate study, hard case, not reviewed again). So the alarm comes at once when it is over 28 °C outdoors, at any time of day, and goes to people who are out in the same moment, because a pet alone cannot leave.
+**Hot weather.** Rooms can pass 30 °C about 15 minutes after the cooling stops (climate study, hard case at noon, provisional). So there are two alarms, and cooling works from 27 °C at the latest, so that a healthy house sets off neither.
 
-1. **Shut the shades, by hand; they must work without power.** Open the garden doors, start the doorway fan. The lamps go off.
-2. **Children, older, ill or pregnant people and pets leave at the alarm.**
-3. **Everyone leaves** if the cooling is not back in 30 minutes, or at 30 °C in the rooms, whichever comes first. The 30 minutes are our own choice, not a medical rule. They can be made shorter, not longer.
+1. **First alarm:** cooling lost in the hot season, or any room over 28 °C in any season. Children, older, ill or pregnant people and pets leave. Open the garden doors, start the doorway fan; the lamps go off. People who are out get the message in the same moment, because a pet alone cannot leave.
+2. **Second, louder alarm at 30 °C:** everyone leaves now. Everyone also leaves if the cooling is not back in 30 minutes. That is our own choice, not a medical rule. It can be made shorter, not longer.
 
-A battery half that will not carry another hot day is told ahead, from its real charge, load and sun. The water heater waits while the room unit runs in the heat.
+"Hot season" means over 25 °C outdoors at any time in the last 7 days, our own definition. Not knowing counts as hot. A unit that the battery plan has switched off counts as lost, unless rooms are under 26 °C and it is under 24 °C outdoors.
+
+**Outside screens** go down before the heat, from 22 °C outdoors in the hot season, because they help only when already down. They come in above 10 m/s of wind and for the road, and move by hand without power. If they do not go down, the panel asks a person. Both limits are ASSUMED and adjustable.
+
+A battery half that will not carry another hot day is told ahead, from its real charge, load and sun.
+
+**A false smoke or CO alarm** must not cook or freeze the house. Smoke stops both fans for 30 minutes and the room unit for 10, once for each alarm; then heating and cooling go on, although the alarm stays until a person resets it. The backup heater stays off until then. A broken alarm wire is told, here and by message, but starts no Emergency.
+
+**Hot water.** After a day below 50 °C the green lamp at the shower stays dark until the tank has been at 60 °C for half an hour, against Legionella (times ASSUMED).
 
 **Garden humidity** follows the cold outside, so that the skylight corner stays dry: 70% down to about 7 °C outdoors, 55% at -10 °C, 46% at -20, 38% at -30. The coil cannot reach much below 53%, so gutters catch the rest below about -15 °C. Numbers from the climate study, not reviewed.
 
 **On the road** the garden pump runs, because lettuce, basil and microgreens may wilt within 1 to 4 hours (judgment, not tested). If it stops, a small steady lamp in the cab says so, without sound, apart from the safety warnings. On arrival the panel asks to top up the garden water.
+
+**The garden vent** opens for damp and for stale air. When the drinking tank is under 35% it stays shut to save water, but never at the cost of air or heat.
 
 **Tanks:** a warning at 80% waste, because nothing can stop a gravity toilet being used. The grey tank at 95% shuts shower and basin. Waste tank at 95% shuts kitchen water and the flush pump and stops dosing. The plants keep their water. Each has a float at the top as well, read by the panel too (DEC-023).
 

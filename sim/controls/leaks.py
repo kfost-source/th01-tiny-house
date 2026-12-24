@@ -20,8 +20,9 @@ def one(job):
     h.faults = {**STATES[state], "hidden_leak": not seen}; h.leak = {z: rate}; t = 0
     while t < LIMIT: 
         h.step(1); t += 1
-        if h.lk == 0 and (h.valve == 0 or z == "tank"): break                        # counted until the main valve is fully shut
-    ok = h.lk == 0 and h.valve == 0 and z != "tank"
+        rests = z in L.ZONES and not h.out["WTR"].get(f"zone_{z}", True)              # a zone at its draw limit rests alone
+        if h.lk == 0 and (h.valve == 0 or z == "tank" or rests): break               # counted until the valve is fully shut
+    ok = h.lk == 0 and (h.valve == 0 or rests) and z != "tank"
     lost = h.lost; h.run(15)                                                          # a silent controller is noticed after 10 s
     return dict(rate_l_min=rate, place=place, taps=taps, floor="seen" if seen else "hidden", state=state, stopped=ok, after_s=t if ok else "", leaked_l=round(lost, 1), alarm=bool(h.act["buzzer"]))
 

@@ -20,6 +20,8 @@ leak:
   dry_level: 0.03        # drinking tank this empty: pump off, it must not run dry
   long_draw_s: 600       # one unbroken draw, all taps together
   draw_s: {kitchen: 300, toilet: 120, bath: 300, garden: 300}   # and per zone, so that a leak behind an open tap ends sooner. Water design, judgment
+  draw_warn: 0.8         # lamp at the tap from this share of the limit
+  garden_rest_s: 600     # after a draw at the limit the garden zone rests this long, then may go on, twice
   draw_l: 25             # or this many litres in one draw, whichever comes first
   long_ok_s: 1800        # a person may allow long draws for this long, to fill or clean
   arrival_test_s: 120    # after the road: main valve open, zones shut, meter must stand still. DEC-023
@@ -42,13 +44,12 @@ power:                   # state of charge at which each stage of shedding start
   strict_margin: 1.15    # strict saver starts as soon as a half could only just finish the 72 h in it
   strict_cool_above: 27  # degC, one under the first heat alarm; one room unit stays on above this even in the strict saver: heat harms people. Climate study
   hot_day_c: 33          # a day this warm outdoors counts as hot
-  hot_load_w: 550        # half A over a hot day, only until the house has measured one: 19 h from full with an aged battery in Phoenix, electrical design
-  hot_warn_h: 24         # warn when the charge, at the load and sun of the last day, lasts less than this
-  hot_warn_now_h: 4      # or less than this at the load of the last hour
+  hot_load_w: 1200       # half A in the hot hours: about 9 h from full with an aged battery and no sun in Phoenix, electrical design, not final
+  hot_hours: [9, 22]     # hours of the day in which that load must be expected
+  hot_warn_now_h: 4      # and warn when the charge lasts less than this at the load of the moment
   strict_net_hours: [18, 20]          # internet in the strict saver
-  hot_tank_c: 59.5       # the water tank counts as clean after hot_tank_s at this heat. DEC-023 holds it at 60 degC; the times are ASSUMED
-  hot_tank_s: 1800
   hot_tank_cool_c: 50    # below this germs can grow; after hot_tank_idle_s of it: no shower until heated through
+  hot_tank_logs: 5       # heated through = this many tenfold cuts of Legionella; one takes 2 min at 60 degC and 100 min at 50. From memory, the water design must check it
   hot_tank_idle_s: 86400
   heat_pump_hard_c: 30   # outdoors above this the water heater waits while the room unit runs
   warn_hours: 36         # call for outside power this long before the normal floor is reached
@@ -57,7 +58,7 @@ power:                   # state of charge at which each stage of shedding start
   relay_closes_v: 53.0
 climate:
   smoke_stop_s: 1800     # hard-wired timers: both fans off this long after smoke, once for each alarm. A fire engineer must agree
-  smoke_unit_s: 600      # the room unit only stirs the air inside: back after 10 minutes, or a false alarm in July is a danger of its own
+  smoke_unit_s: 600      # the room unit: at least this long, and never back while smoke is still detected. A fire engineer must agree
   rh_garden: {-30: 0.38, -20: 0.46, -10: 0.55, 6.7: 0.70}     # garden humidity limit by outdoor temperature, so that the skylight corner stays dry. Climate study, not yet reviewed
   rh_garden_min: 0.38    # as low as the curve goes; the coil cannot reach much below 53%, and gutters catch the rest below about -15 degC
   rh_garden_max: 0.70
@@ -77,6 +78,13 @@ climate:
   hot_season_days: 7
   hot_unknown_c: 10      # with no memory of the last days, above this counts as the hot season
   heat_warn_c: 28        # any room this warm, whatever the season: first alarm. Also in the separate heat alarm, without software
+  cold_warn_c: 9         # rooms this cold: message "no heat, someone must come". The separate alarm does it at 8 without software
+  cold_alarm_c: 8
+  burner_light_s: 600    # asked for this long and no flame: counts as broken, the room unit heats instead
+  burner_retry_s: 21600
+  unit_min_out_c: -24    # such room units stop at -25
+  one_room_s: 900        # one thermometer alone over 28 degC must stay so this long: a sunny spot or a false reading is not a hot house
+  leave_from_c: 26       # the 30 minutes count only when rooms are this warm, or it is warmer outdoors than in
   heat_clear_s: 300      # cooling must be back this long before the 30 minutes start anew
   screens_out_c: 22      # outside screens go down from here in the hot season, before the heat: they help only when already down
   screens_wind_m_s: 10   # and come in above this wind, or when the wind is not known. ASSUMED
@@ -93,6 +101,8 @@ climate:
 garden:
   dry_alarm_s: 1800      # no flow for this long: alarm, in the cab too. Food study: thin films may wilt in 1 to 4 hours
   lamp_off_t: 32
+  doser_hours: [8, 20]   # the dosing machine is loud (55 dBA target), so it takes no water at night. Interface study, M-24
+  doser_room_l: 33       # free litres in the waste tank before a batch may start: most that drains when a batch is broken off, SIMULATED there, M-05
   flood_every_s: 900
   flood_for_s: 120
 travel:

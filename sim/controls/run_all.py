@@ -8,9 +8,9 @@ HERE = Path(__file__).parent; sys.path.insert(0, str(HERE))
 import house as H  # noqa: E402
 L = H.L
 
-ON = {"PWR": {"room_unit": True, "comfort_a": True, "comfort_b": True, "inverter_a": True, "inverter_b": True, "server": True, "fridge": True, "charge": True, "hot_water": True, "hot_clean": True, "starlink": True}, "WTR": {"main_valve": True, "pump": True, **{f"zone_{z}": True for z in L.ZONES}},
-      "CLM": {"hp": "heat", "backup": True, "fan1": 1.0, "fan2": 1.0, "dehum": True, "damper": True, "hood_ok": True, "screens": False, "tell_out": False}, "GDN": {"lamps_a": 1.0, "lamps_b": 1.0, "flood": True, "doser": True},
-      "TRV": {"ready": True, "cab_warning": False, "cab_note": False}, "PNL": {"tell_out": False, "buzzer": False, "lights_on": False, "water_ok": True, "trip_ok": True, "burner_ok": True, "bay_fan": False}}
+ON = {"PWR": {"room_unit": True, "comfort_a": True, "comfort_b": True, "inverter_a": True, "inverter_b": True, "server": True, "fridge": True, "charge": True, "hot_water": True, "hot_clean": True, "hob_ok": True, "starlink": True}, "WTR": {"main_valve": True, "pump": True, **{f"zone_{z}": True for z in L.ZONES}},
+      "CLM": {"hp": "heat", "backup": True, "fan1": 1.0, "fan2": 1.0, "dehum": True, "damper": True, "hood_ok": True, "screens": False, "screen_garden": False, "tell_out": False}, "GDN": {"lamps_a": 1.0, "lamps_b": 1.0, "flood": True, "doser": True, "feed_permit": True},
+      "TRV": {"ready": True, "cab_warning": False, "cab_note": False}, "PNL": {"tell_out": False, "warn_out": False, "danger": False, "buzzer": False, "lights_on": False, "water_ok": True, "trip_ok": True, "burner_ok": True, "bay_fan": False}}
 OFF = {n: {k: ("off" if k == "hp" else False if isinstance(v, bool) else 0) for k, v in d.items()} for n, d in ON.items()}
 SAY = {"PWR": [{"shed_a": 0, "shed_b": 0, "strict": False}, {"shed_a": 4, "shed_b": 4, "strict": True}], "WTR": [{"leak": "", "waste_full": False, "water_on": True}, {"leak": "x", "water_on": False}], "CLM": [{}, {}], "GDN": [{}, {}], "TRV": [{"missing": []}, {}], "PNL": [{"mode": "HOME"}, {"mode": "TRAVEL"}]}
 UNTRUE_BY_HAND = "nobody pressed the list"
@@ -33,6 +33,7 @@ def controller_faults():
 
 def hardware_faults():
     for k in ("feed_A", "feed_B", "half_a", "half_b", "inverter_a", "inverter_b", "fan1", "fan2", "heatpump", "backup", "relay_wet", "relay_co", "relay_air", "relay_gas", "garden_pump", "heat_alarm", "co2_alarm", "screens", "frost", "alarm_1", "thermostat_wall"): yield k, "dead", {k: "dead"}
+    yield "heatpump", "runs, does nothing", {"heatpump": "runs, does nothing"}
     yield "valve", "stuck open", {"valve": "stuck open"}
     yield "relay_pump", "stuck on", {"relay_pump": "stuck on"}
     for k in ("relay_loop", "relay_hood", "thermostat_charge"): yield k, "bridged", {k: "bridged"}
@@ -69,7 +70,8 @@ def daily(now): return max(0, math.sin((now / 3600 % 24 - 7) / 10 * math.pi)) * 
 def mild(now): return 12 - 6 * math.cos((now / 3600 % 24 - 3) / 24 * 2 * math.pi)
 
 
-def phoenix(now): return 39 - 7.5 * math.cos((now / 3600 % 24 - 4) / 24 * 2 * math.pi)      # 31.5 to 46.5 C, ASSUMED
+def phoenix(now): return 39.1 - 8.4 * math.cos((now / 3600 % 24 - 4) / 24 * 2 * math.pi)      # 30.7 to 47.5 C, 26 July 2023, from the climate study
+def minneapolis(now): return -23.2 - 10.5 * math.cos((now / 3600 % 24 - 6) / 24 * 2 * math.pi)      # -33.7 to -12.8 C, 21 January 2025, from the climate study
 
 
 DEMANDS = {
@@ -96,10 +98,13 @@ DEMANDS = {
     "smoke alarm that comes and goes, two asleep": (6 * 3600, 30, "chatter", dict(hour=23.0)),
     "hot day, cooling lost, pet at home": (6 * 3600, 30, ev(faults={"heatpump": "dead"}), dict(t_out=40, t_room=27.0, hour=6.0, knob="AWAY", people=0)),
     "hot day, battery runs low, pet at home": (12 * 3600, 30, None, dict(t_out=40, t_room=27.0, hour=6.0, knob="AWAY", people=0, soc=.3)),
+    "hottest day in Phoenix, no sun on the panels, aged battery": (18 * 3600, 60, None, dict(t_out=phoenix, t_room=25.0, hour=5.0, soc=1.0, health=.8, knob="AWAY", people=0)),
     "hottest day in Phoenix": (24 * 3600, 60, None, dict(t_out=phoenix, t_room=25.0, hour=5.0, soc=.8, sun_w=daily)),
-    "hottest day in Phoenix, false smoke alarm, pet at home": (12 * 3600, 60, ev(smoke=True), dict(t_out=phoenix, t_room=25.0, hour=9.0, knob="AWAY", people=0, soc=1.0, sun_w=daily)),
-    "night at -27 C, the room unit has stopped": (12 * 3600, 30, None, dict(t_out=-27, hour=20.0)),
-    "night at -22 C, false smoke alarm, nobody home": (12 * 3600, 30, ev(smoke=True), dict(t_out=-22, hour=20.0, knob="AWAY", people=0)),
+    "hottest day in Phoenix, false smoke alarm, pet at home": (12 * 3600, 60, "brief smoke", dict(t_out=phoenix, t_room=25.0, hour=9.0, knob="AWAY", people=0, soc=1.0, sun_w=daily)),
+    "hottest day in Phoenix, smoke alarm stuck on, pet at home": (12 * 3600, 60, ev(smoke=True), dict(t_out=phoenix, t_room=25.0, hour=9.0, knob="AWAY", people=0, soc=1.0, sun_w=daily)),
+    "coldest day in Minneapolis": (24 * 3600, 60, None, dict(t_out=minneapolis, hour=20.0, soc=.9)),
+    "coldest day in Minneapolis, false smoke alarm, plugged in, pet at home": (48 * 3600, 60, "brief smoke", dict(t_out=minneapolis, hour=20.0, knob="AWAY", people=0, shore=1500.0)),
+    "strict saver for two days, -10 C": (48 * 3600, 60, ev(strict=True), dict(t_out=-10, knob="SAVER", soc=1.0)),
     "five mild days": (5 * 86400, 120, None, dict(t_out=mild, sun_w=daily)),
 }
 # one untrue condition for every line of the departure list
@@ -123,7 +128,7 @@ def one(job):
         st = dict(st); shore = st.pop("shore", 0)
         if shore: st["sun_w"] = lambda now: shore
         h = H.House(**st); h.shore = bool(shore); h.run(60 if dt < 60 else 120, dt); h.faults = f; h.run(240, dt); ready = 0
-        each = {"hands": lambda x: x.tap.update(kitchen=(x.now - x.start) % 90 < 15), "chatter": lambda x: setattr(x, "smoke", (x.now - x.start) % 1500 > 60)}.get(event) if isinstance(event, str) else None
+        each = {"hands": lambda x: x.tap.update(kitchen=(x.now - x.start) % 90 < 15), "chatter": lambda x: setattr(x, "smoke", (x.now - x.start) % 1500 > 60), "brief smoke": lambda x: setattr(x, "smoke", x.now - x.start < 900)}.get(event) if isinstance(event, str) else None
         if event and not each: event(h)
         h.run(secs - 300, dt, each)
     return dict(part=who, fault=how, demand=demand, broken_rule="; ".join(h.harm), at_s="; ".join(str(round(v - start)) for v in h.harm.values()), leaked_l=round(h.lost, 2), room_c=round(h.t_room, 1), co2=round(h.co2), battery=round(h.soc, 2), burner_starts=h.starts, ready=bool(ready), alarm=bool(h.act["buzzer"] or h.act["siren"]))
@@ -140,7 +145,7 @@ def matrix(second):
     trips = ["leaving: all in order"] + [f"leaving: {k}" for k in UNTRUE]
     jobs = [("none", "-", {}, d, second) for d in [*DEMANDS, *trips]] + [(*f, d, second) for g in (controller_faults, hardware_faults) for f in g() for d in [*DEMANDS, *trips]]
     if second: jobs += [(*f, d, second) for f in sensor_faults() if not f[0].endswith(("_yes", "_no")) for d in DEMANDS] + [(*f, d, second) for f in sensor_faults(travel_signal) for d in trips]
-    with ProcessPoolExecutor(7) as ex: return list(ex.map(one, jobs, chunksize=25))
+    with ProcessPoolExecutor(5) as ex: return list(ex.map(one, jobs, chunksize=25))
 
 
 # ---------------------------------------------------------------- stories of section 6.4
@@ -222,7 +227,7 @@ def main():
     print("without any fault:", [(r["demand"], r["ready"]) for r in base if r["demand"] == "leaving: all in order"]); print(f"a fault keeps the lamp dark although all is in order: {sum(not r['ready'] for r in ok_trip)} of {len(ok_trip)}")
     assert next(r["ready"] for r in base if r["demand"] == "leaving: all in order"), "the lamp must light when all is in order, or the lamp tests prove nothing"
     if not second: save("matrix_without_second_opinion.csv", bad or rows[:1]); return
-    with ProcessPoolExecutor(7) as ex: st = list(ex.map(story, [(s, 30) for s in STORIES])); fine = list(ex.map(story, [(s, 10) for s in STORIES[2:]]))
+    with ProcessPoolExecutor(5) as ex: st = list(ex.map(story, [(s, 30) for s in STORIES])); fine = list(ex.map(story, [(s, 10) for s in STORIES[2:]]))
     for r in st: print(r)
     drift = max(abs(a[k] - b[k]) for a, b in zip(st[2:], fine) for k in ("room_low_c", "room_high_c", "battery_low_pct", "fuel_left_pct"))
     for a, b in zip(st[2:], fine): print("  ", a["story"], [(a[k], b[k]) for k in ("room_low_c", "room_high_c", "battery_low_pct", "burner_starts")])

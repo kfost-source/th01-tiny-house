@@ -53,10 +53,12 @@ VT-18, failing on purpose: done in simulation only. The real test needs the real
 
 ## Heat with people or pets inside
 
-- Losing the cooling is told at once in hot weather: shades shut by hand, children, older, ill or pregnant people and pets leave. Everyone leaves after 30 minutes (our own choice) or at 30 °C. The climate study finds 30 °C after about 20 minutes in the hard case. A battery that will not carry another hot day is told ahead from its real charge, load and sun.
-- The message to people who are out goes through a separate bought alarm with its own thermometer, battery and phone link. It works with every controller, the server and both battery halves dead (SIMULATED). **Without phone coverage there is no message: then do not leave a pet alone in the heat.**
-- **Its battery:** 12.8 V, 12 Ah is 154 Wh, about 130 usable (ASSUMED 85%). A 12 W siren for 4 hours takes 48. That leaves 82 for 96 hours of watching, so the unit may draw **at most 0.85 W on average** (CALCULATED). Many phone modules draw more when coverage is poor. Make it a purchase requirement, or take 20 Ah.
-- A separate carbon dioxide alarm with its own battery sounds at 2,500 ppm: open the hand vent.
+- **First alarm** when cooling is lost in the hot season or any room passes 28 °C; children, older, ill or pregnant people and pets leave. **Second, louder alarm at 30 °C;** everyone leaves, also after 30 minutes without cooling (our own choice).
+- The message to people who are out goes through a separate bought alarm with its own thermometer, battery and phone link. It works with every controller, the server and both battery halves dead (SIMULATED). The first full test showed that a lying panel could keep it quiet, so panel and climate controller now each have a contact to it.
+- **Without phone coverage there is no message: then do not leave a pet alone in the heat.**
+- **Its battery:** 12.8 V, 12 Ah is 154 Wh, about 130 usable (ASSUMED 85%). A 12 W siren for 4 hours takes 48. That leaves 82 for 96 hours of watching, so the unit may draw **at most 0.85 W on average** (CALCULATED). Many phone modules draw more when coverage is poor, so 20 Ah is asked for.
+- **A false smoke alarm** used to keep the cooling off until somebody came home. Now the room unit returns after 10 minutes. A fire engineer must agree.
+- **At the bed** a separate carbon dioxide alarm with its own battery wakes people, also when fan 1 stops.
 - The heat alarm needs a phone plan, which costs money every month. Not chosen, the owner decides later.
 
 ## What the reviews found
@@ -80,9 +82,9 @@ Without the panel's second look: @@NOSECOND@@
 | --- | --- |
 | SYS-003 | Name the strict saver, the diesel heater and enough fuel for it |
 | SYS-009 | "Any leak above 0.5 L/min with the taps of that zone shut, or that reaches a floor strip". Add: a leak in the tank raises an alarm |
-| HZ-14 | Control: heat alarm without software, at once when cooling is lost, everyone out after 30 minutes or at 30 °C |
-| HZ-15, HZ-25 | Hitch 17 to 21%, at most 1,191 kg, instead of 1,100 lb and 10% |
-| `params/th01.yaml`, limits | `pin_share_min` 0.17, `pin_share_max` 0.21, `pin_load` 1191. The logic takes them from there once they exist |
+| HZ-14 | Control: heat alarm without software, at once when cooling is lost or at 28 °C, everyone out at 30 °C or after 30 minutes |
+| New hazard | A false smoke or CO alarm keeps heating and cooling off. Control: timed return, message |
+| Shared numbers | Nothing: the logic now takes the hitch limits (17 to 21%, 1,191 kg) from them |
 | Water (DEC-023) | Order: tank, pump, pressure tank, **main valve, main meter**, filter, zones. Sixth floor strip at the toilet. Meter on the shore fill, and its valve on the floor relay |
 | Electrical (DEC-024) | Voltage of each half also to the climate controller; a fault contact and a current relay on the room unit |
 | Dosing machine (ICD-01) | Pause input, read-only data line, restart without a person after a pause; its fill valve drives the garden tap contact |

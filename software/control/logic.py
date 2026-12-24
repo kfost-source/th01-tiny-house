@@ -49,7 +49,7 @@ class Controller:
     def clock(self, now):
         """After a power cut the clock may start at zero again. Then every saved time is worthless and is thrown away."""
         if now < self.nvm.get("clock", now):
-            for k in ("by_hand", "by_hand_t", "backup", "backup_t", "arrived", "saver_t0", "t", "wet_t", "hot_t", "risk_t", "hot_clean"): self.nvm.pop(k, None)
+            for k in ("by_hand", "by_hand_t", "backup", "backup_t", "arrived", "saver_t0", "t", "wet_t", "hot_t", "risk_t", "hot_clean", "cold_t", "burner_bad", "smoke_t"): self.nvm.pop(k, None)
             self.held = {}
         self.nvm["clock"] = now
     def pressed(self, now_down, key):
@@ -82,7 +82,8 @@ class Controller:
             if self.hold(z, now, not tap[z] and f[z] >= limit, wait): why = why or f"flow with taps shut: {z}"
             run = self.hold(f"long_{z}", now, f[z] >= c["flow_l_min"], c["draw_s"][z]); step = min(120.0, max(0.0, now - self.held.get(f"d_{z}", now))); self.held[f"d_{z}"] = now
             self.held[f"l_{z}"] = self.held.get(f"l_{z}", 0.0) + f[z] * step / 60 if f[z] >= c["flow_l_min"] else 0.0
-            if (run or self.held[f"l_{z}"] > c["draw_l"]) and not long_ok: why = why or f"water ran too long: {z}"
+            over = bool((run or self.held[f"l_{z}"] > c["draw_l"]) and not long_ok); self.held["over"] = {**self.held.get("over", {}), z: over}
+            self.held["soon"] = {**self.held.get("soon", {}), z: not long_ok and (self.hold(f"soon_{z}", now, f[z] >= c["flow_l_min"], c["draw_warn"] * c["draw_s"][z]) or self.held[f"l_{z}"] > c["draw_warn"] * c["draw_l"])}
         if self.hold("main", now, idle and main >= limit, wait): why = why or "flow with all taps shut"
         slow = self.idle_litres(now, f, main, tap)
         if slow: why = why or f"water passed with taps shut: {slow}"
@@ -134,22 +135,28 @@ class Power(Controller):
         if strict: alarms.append(("strict saver chosen" if s["btn_strict"] else "STRICT SAVER STARTED") + ": no hot water or drying; cooling only above 28 C; one simple hot meal a day; internet 18 to 20 h; warmth from the diesel heater")
         h = min(hours, key=hours.get)
         if self.hold("soon", now, hours[h] < c["warn_hours"], 10800): alarms.append(f"battery {h.upper()}: outside power needed within " + ("12 hours" if hours[h] < 12 else "a day and a half"))
-        # a hot day without enough in the battery for cooling: say so while there is time to go
-        to = bus.get(now, "t_out"); hot_t = self.nvm.get("hot_t"); net = (s["load_w_a"] if s["load_w_a"] is not None else c["hot_load_w"]) - (s["charge_w_a"] or 0)
-        day = self.nvm.get("hot_day", c["hot_load_w"]); day += (net - day) * min(1.0, dt / 86400); hour = self.nvm.get("hot_hour", net); hour += (net - hour) * min(1.0, dt / 3600); self.nvm.update(hot_day=day, hot_hour=hour)
+        # a hot day without enough in the battery for cooling: say so while there is time to go. It counts the load that is coming, not the load of a cool morning
+        to = bus.get(now, "t_out"); hot_t = self.nvm.get("hot_t"); sun = s["charge_w_a"] or 0; hr = now / 3600 % 24
+        day = self.nvm.get("sun_day", 0.0); day += (sun - day) * min(1.0, dt / 86400); soon = self.nvm.get("sun_hour", sun); soon += (sun - soon) * min(1.0, dt / 3600); self.nvm.update(sun_day=day, sun_hour=soon)
         if to is not None and to > c["hot_day_c"]: hot_t = self.nvm["hot_t"] = now
-        above = left["a"] + (c["normal_floor"] - c["shed"][3]) * (s["cap_kwh_a"] or 12)
-        too_hot = hot_t is not None and now - hot_t < 86400 and not s["shore_ok"] and (above * 1000 < c["hot_warn_h"] * day or above * 1000 < c["hot_warn_now_h"] * hour)
+        above = max(0.0, (min(s[k] if s[k] is not None else .3 for k in ("soc_bms_a", "soc_shunt_a")) - c["shed"][3]) * (s["cap_kwh_a"] or 12)) * 1000
+        a, b = c["hot_hours"]; ahead = b - max(a, hr) if hr < b else b - a; light = min(1.0, max(0.0, (19 - max(7, hr)) / 12)) if hr < b else 1.0
+        come = day * 24 * light if not 10 <= hr < 16 else min(day * 24 * light, soon * (19 - hr) * .8)      # by day the sun of the last hour has the last word
+        load = s["load_w_a"] if s["load_w_a"] is not None else c["hot_load_w"]
+        too_hot = hot_t is not None and now - hot_t < 86400 and not s["shore_ok"] and (above + come < c["hot_load_w"] * ahead or above < c["hot_warn_now_h"] * max(load - soon, 0))
         if too_hot: alarms.append("NOT ENOUGH POWER TO COOL THE HOUSE FOR ANOTHER HOT DAY: get outside power, or leave with your pets before the heat")
         a, b = c["strict_net_hours"]; net = stage["a"] < 4 and (not strict or a <= now / 3600 % 24 < b)
         hot = s["heater_full"] is True and not strict and stage["a"] < 3 and not bus.get(now, "hp_hard", False)
         cool = (bus.get(now, "t_room") or 0) > c["strict_cool_above"]
-        # germs in the hot water: after a day below 50 C the lamp at the shower stays dark until the tank has been hot for half an hour. Not knowing counts as not clean
+        # germs in the hot water: after a day below 50 C the lamp at the shower stays dark until the tank has had enough heat. Not knowing counts as not clean
         th = s["hot_tank_t"]
-        if self.hold("hot", now, th is not None and 0 < th < 90 and th >= c["hot_tank_c"], c["hot_tank_s"]): self.nvm["hot_clean"] = now
-        if th is not None and c["hot_tank_cool_c"] <= th < 90 and now - self.nvm.get("hot_clean", -1e9) < c["hot_tank_idle_s"]: self.nvm["hot_clean"] = now
-        clean = th is not None and now - self.nvm.get("hot_clean", -1e9) < c["hot_tank_idle_s"]
-        return ({"comfort_a": stage["a"] < 3, "room_unit": stage["a"] < (4 if cool else 3), "comfort_b": stage["b"] < 3, "inverter_a": stage["a"] < 4, "inverter_b": stage["b"] < 4, "server": stage["a"] < 4, "fridge": fridge, "charge": charge, "hot_water": hot, "hot_clean": clean, "starlink": net},
+        if th is None or not c["hot_tank_cool_c"] <= th < 90:
+            if now - self.nvm.setdefault("cold_t", now) >= c["hot_tank_idle_s"]: self.nvm["hot_logs"] = 0.0
+        else: self.nvm.pop("cold_t", None); self.nvm["hot_logs"] = min(99.0, self.nvm.get("hot_logs", 0.0) + dt / 60 / (2 * 50 ** ((60 - min(th, 70)) / 10)))
+        hob = not (s["unit_on_b"] is not False and s["ac_on"] is not False)                     # room unit moved to half B: with the hob its inverter would be overloaded
+        clean = th is not None and self.nvm.get("hot_logs", 0.0) >= c["hot_tank_logs"]
+        need_unit = bus.get(now, "unit_needed") is True
+        return ({"comfort_a": stage["a"] < 3, "room_unit": stage["a"] < (4 if cool or need_unit else 3), "comfort_b": stage["b"] < 3, "inverter_a": stage["a"] < 4, "inverter_b": stage["b"] < 4, "server": stage["a"] < 4, "fridge": fridge, "charge": charge, "hot_water": hot, "hot_clean": clean, "hob_ok": hob, "starlink": net},
                 {"shed_a": stage["a"], "shed_b": stage["b"], "strict": strict, "hours_left": round(hours[h]), "no_power_for_cooling": too_hot, "pwr_alarm": alarms})
 
 
@@ -161,12 +168,19 @@ class Water(Controller):
         wet = [z for z in WET if s[f"wet_{z}"] is not False]           # a broken wire counts as wet
         flows = {z: s[f"flow_{z}"] for z in ZONES}; main = s["flow_main"]
         bad = main is None or None in flows.values()
+        rest = self.nvm.setdefault("rest", {})
         limit = c["arrival_l_min"] if self.mode(now, bus) == "ARRIVAL" else c["flow_l_min"]       # after the road the pipes are tested with a finer limit
         tot = max([main or 0, sum(f or 0 for f in flows.values())])
         if wet: why = why or f"floor wet: {wet[0]}"
         supply = self.nvm.get("go", False) and (s["lvl_fresh"] is None or s["lvl_fresh"] > .03); tap = self.taps(now, s, supply)
-        alarms += [f"tap contact in {z} is not believed" for z in ZONES if self.nvm.get(f"tap_{z}")]
+        alarms += [f"tap contact in {z} is not believed" for z in ZONES if self.nvm.get(f"tap_{z}") and z not in rest]
         why = why or self.leak_signs(now, s, tap, limit, c["no_fixture_s"])
+        # a draw at its limit is no leak: that zone alone rests until its tap has been shut. A leak hidden behind the tap shows itself then
+        for z in ZONES:
+            if self.held.get("over", {}).get(z): rest.setdefault(z, now)
+            elif z in rest and s[f"tap_{z}"] is not True: del rest[z]; self.nvm["again"] = 0
+            elif z == "garden" and z in rest and now - rest[z] > c["garden_rest_s"] and self.nvm.get("again", 0) < 2: del rest[z]; self.nvm["again"] = self.nvm.get("again", 0) + 1
+        if "garden" in rest and self.nvm.get("again", 0) >= 2: alarms.append("the garden refill never ends: look for a leak or a stuck valve")
         if s["salt_us_cm"] is None or s["salt_us_cm"] > c["salt_max_us_cm"]: why = why or "salt in the drinking water, or its sensor broken: do not drink"
         if not bad and sum(flows.values()) - main > max(c["mismatch_l_min"], c["mismatch_share"] * tot): alarms.append("main meter reads low")
         if bad: alarms.append("water meter broken")
@@ -194,9 +208,9 @@ class Water(Controller):
         go = why is None and not bad and s["uv_ok"] is True
         zone = {"kitchen": m["taps"] and not full["waste"], "toilet": m["taps"] and not full["waste"], "bath": m["taps"] and not full["grey"], "garden": m["garden_water"]}
         main_on = bool(go and any(zone.values()))
-        zone = {z: bool(go and v and not testing) for z, v in zone.items()}; self.nvm["go"] = any(zone.values())
-        out = {"fill": not (self.nvm.get("tank_leak") or s["wet_tanks"] is not False) and self.mode(now, bus) != "TRAVEL", "main_valve": main_on, "pump": main_on and (lvl is None or lvl > c["dry_level"]), **{f"zone_{z}": v for z, v in zone.items()}}
-        return out, {"leak": why or "", "water_on": any(zone.values()), "wtr_alarm": alarms, "waste_full": full["waste"], "levels": {k: s[f"lvl_{k}"] for k in ("fresh", "grey", "waste", "garden")}}
+        zone = {z: bool(go and v and not testing) for z, v in zone.items()}; self.nvm["go"] = any(zone.values()); zone = {z: v and z not in rest for z, v in zone.items()}
+        out = {"fill": not (self.nvm.get("tank_leak") or s["wet_tanks"] is not False) and self.mode(now, bus) != "TRAVEL", "main_valve": main_on, "pump": main_on and (lvl is None or lvl > c["dry_level"]), "draw_soon": any(self.held.get("soon", {}).values()) or any(z in rest for z in ZONES), **{f"zone_{z}": v for z, v in zone.items()}}
+        return out, {"leak": why or "", "water_on": self.nvm["go"], "wtr_alarm": alarms, "waste_full": full["waste"], "levels": {k: s[f"lvl_{k}"] for k in ("fresh", "grey", "waste", "garden")}}
 
 
 def garden_limit(t_out):
@@ -217,10 +231,15 @@ class Climate(Controller):
         if mode == "TRAVEL" and s["road_contact"] is not True: mode = "START"; m = CFG["modes"][mode]; alarms.append("panel says Travel, the knob does not: heat and air stay on")
         t, agree = vote([s["t_room1"], s["t_room2"], s["t_room3"]], -30, 60, c["sensor_disagree_k"])
         if not agree: alarms.append("room thermometers disagree")
-        heat, cool = m["heat"], max(m["cool"], CFG["power"]["strict_cool_above"]) if strict else m["cool"]; burn = strict and m["backup"] and (s["lvl_fuel"] or 0) > .05 and not s["shore_ok"]      # strict saver: warmth comes from diesel while there is any
+        lit = s["burner_on"] is True
+        if lit: self.nvm.pop("burner_bad", None)
+        elif self.hold("nolight", now, self.nvm.get("backup", False), c["burner_light_s"]): self.nvm["burner_bad"] = now
+        broken = now - self.nvm.get("burner_bad", -1e9) < c["burner_retry_s"]                  # no flame, or a stop contact is open: the room unit must heat, also in the strict saver
+        if broken: alarms.append("BURNER DID NOT START: look at its fuel, its stop contacts and its reset")
+        heat, cool = m["heat"], max(m["cool"], CFG["power"]["strict_cool_above"]) if strict else m["cool"]; burn = strict and m["backup"] and (s["lvl_fuel"] or 0) > .05 and not s["shore_ok"] and not broken      # strict saver: warmth comes from diesel while there is any
         want = "off"
         fuel_low = not (s["lvl_fuel"] or 0) > .05; fine = (s["volts_a"] or 0) > CFG["power"]["volts_fine"]      # its own look at the battery, in case the power controller is wrong
-        if t is not None and (shed_a < 3 or (shed_a < 4 and t > CFG["power"]["strict_cool_above"]) or (fine and (t < 10 or fuel_low))):
+        if t is not None and (shed_a < 3 or (shed_a < 4 and t > CFG["power"]["strict_cool_above"]) or (fine and (t < 10 or fuel_low or broken)) or (shed_a < 4 and t < 12 and (fuel_low or broken))):
             last = self.nvm.get("hp", "off")
             if t < heat - 0.3 or (last == "heat" and t < heat + 0.3): want = "off" if burn else "heat"
             elif t > cool + 0.3 or (last == "cool" and t > cool - 0.3): want = "cool"
@@ -238,7 +257,7 @@ class Climate(Controller):
         co2 = [v for v in (s["co2_a"], s["co2_b"]) if v is not None and 300 <= v <= 20000]
         worst = max(co2) if co2 else 1e9
         if len(co2) < 2 or max(co2) - min(co2) > 400: alarms.append("carbon dioxide sensors disagree")
-        air = m["air"] if mode == "TRAVEL" else max(m["air"], 1.0 if worst > c["co2_boost"] else 0, 1.7 if worst > 1.4 * c["co2_boost"] else 0)
+        air = m["air"] if mode == "TRAVEL" else max(m["air"], 1.0 if worst > c["co2_boost"] else 0, 1.7 if worst > 1.4 * c["co2_boost"] else 0, 1.7 if s["co"] is True else 0)      # carbon monoxide is not smoke: both fans at full
         if mode != "TRAVEL" and worst > c["co2_alarm"]: alarms.append("stale air: open a window")
         weak = lambda f: f is None or f < c["fresh_min_l_s"]
         fan2 = air > 1 or (mode != "TRAVEL" and self.hold("fan", now, weak(s["airflow1"]), 60))
@@ -254,23 +273,24 @@ class Climate(Controller):
         if to is not None and (to > c["hot_season_c"] or ("hot_t" not in self.nvm and to > c["hot_unknown_c"])): self.nvm["hot_t"] = now
         hot = to is None or now - self.nvm.get("hot_t", -1e9) < c["hot_season_days"] * 86400; risk = False
         saving = shed_a >= 3 and t is not None and t < 26 and to is not None and to < 24                 # the battery plan has switched the unit off and nobody needs it now
-        rooms = [v for v in (s["t_room1"], s["t_room2"], s["t_room3"]) if v is not None and -30 <= v <= 60]
+        rooms = [v for v in (s["t_room1"], s["t_room2"]) if v is not None and -30 <= v <= 60] or [v for v in (s["t_room3"],) if v is not None and -30 <= v <= 60]      # the bath counts only when the others are gone: a shower is no heat wave
         if mode != "TRAVEL":
-            warm = not rooms or max(rooms) > c["heat_warn_c"] - (.5 if self.held.get("warm") else 0); self.held["warm"] = warm
+            lim = c["heat_warn_c"] - (.5 if self.held.get("warm") else 0); warm = not rooms or min(rooms) > lim or self.hold("one_room", now, max(rooms) > lim, c["one_room_s"]); self.held["warm"] = warm
             risk = bool(warm or (hot and s["ac_ok"] is not True and not saving) or self.hold("late", now, want == "cool" and s["ac_on"] is not True, c["cooling_late_s"]))
-        if risk: alarms.append("COOLING LOST OR ROOMS OVER 28 C: children, older, ill or pregnant people and pets leave now. Open the garden doors, start the doorway fan. Everyone leaves if the cooling is not back in 30 minutes")
+        if risk: alarms.append("COOLING LOST OR ROOMS OVER 28 C: children, older, ill or pregnant people and pets leave now. Lower the garden screen, open the garden doors, start the doorway fan. Everyone leaves if the cooling is not back in 30 minutes")
         if self.hold("cool_again", now, not risk, c["heat_clear_s"]): self.nvm.pop("risk_t", None)
-        late = risk and now - self.nvm.setdefault("risk_t", now) >= c["leave_after_s"]
-        if mode != "TRAVEL" and (late or not rooms or max(rooms) > c["leave_at_c"]): alarms.append("EVERYONE LEAVE NOW: a room is over 30 C, or the cooling has been off for half an hour, or no thermometer works")
+        late = risk and now - self.nvm.setdefault("risk_t", now) >= c["leave_after_s"] and (t is None or t > c["leave_from_c"] or to is None or to > t)
+        if mode != "TRAVEL" and (late or (rooms and min(rooms) > c["leave_at_c"])): alarms.append("EVERYONE LEAVE NOW: the rooms are over 30 C, or the cooling has been off for half an hour")
         # garden vent: for damp, for stale air, and for heat when it is cooler outdoors. Saving water comes after both
         need = worst > c["co2_alarm"] or (risk and t is not None and to is not None and to < t - 1); short = s["lvl_fresh"] is None or s["lvl_fresh"] < c["water_short"]
         damper = mode not in ("TRAVEL", "EMERGENCY") and to is not None and to > c["damper_min_out"] and (need or (rg is not None and rg > .80 and not short))
         # outside screens: down before the heat, in for wind and for the road
         shade = mode != "TRAVEL" and hot and (to is None or to > c["screens_out_c"] or (t is not None and t > cool - 1)); calm = s["wind"] is not None and s["wind"] < c["screens_wind_m_s"]
         if shade and calm and self.hold("screens", now, s["screens_down"] is not True, 120): alarms.append("HOT DAY: lower the outside screens now, by hand if they do not move")
-        if t is not None and t < 5: alarms.append("house close to freezing")
+        cold = mode != "TRAVEL" and ((t is not None and t < c["cold_warn_c"]) or (broken and to is not None and to < c["unit_min_out_c"]))
+        if cold: alarms.append("NO HEAT: someone must come. After a smoke or carbon monoxide alarm the backup heater waits until a person resets it")
         return {"hp": want, "backup": bool(run), "fan1": min(air, 1.0), "fan2": 1.0 if fan2 else 0.0, "dehum": dry, "damper": damper, "hood_ok": hood,
-                "screens": shade and calm, "tell_out": risk}, {"t_room": t, "t_out": to, "heat_risk": risk, "lamps_rest": risk, "hp_hard": want != "off" and (to is None or to > CFG["power"]["heat_pump_hard_c"]), "clm_alarm": alarms}
+                "screens": shade and calm, "screen_garden": shade and calm and risk, "tell_out": risk or cold}, {"t_room": t, "t_out": to, "heat_risk": risk, "lamps_rest": risk, "unit_needed": t is not None and t < 12 and (fuel_low or broken), "hp_hard": want != "off" and (to is None or to > CFG["power"]["heat_pump_hard_c"]), "clm_alarm": alarms}
 
 
 class Garden(Controller):
@@ -287,9 +307,12 @@ class Garden(Controller):
         if spill: alarms.append("PLANTS WITHOUT WATER: garden pumps stopped, water on the garden floor")
         pump = m["garden_pump"] and shed["b"] < 4 and not dry and not spill and now % g["flood_every_s"] < g["flood_for_s"]
         doser = bool(m["doser"] and s["bay_shut"] and not spill and shed["b"] < 2 and not strict and bus.get(now, "waste_full") is False and bus.get(now, "leak") == "")
+        # "doser" is the emergency stop: it cuts the machine's feed pump, not its power, because a batch that loses power drains 16 to 33 L.
+        # The everyday permit goes to a small unit between the loop level sensors and the machine, which says "loops full" without it. A started batch then ends in its own way
+        waste = (bus.get(now, "levels") or {}).get("waste"); room = waste is not None and (1 - waste) * TANKS["waste"] >= g["doser_room_l"]; day = g["doser_hours"][0] <= now / 3600 % 24 < g["doser_hours"][1]
         if s["garden_flow"]: self.nvm["wet_t"] = now
         if now - self.nvm.setdefault("wet_t", now) > g["dry_alarm_s"] and not any("PLANTS" in a for a in alarms): alarms.append("PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours")
-        return {"lamps_a": lamp["a"], "lamps_b": lamp["b"], "flood": bool(pump), "doser": doser}, {"plants_dry": any("PLANTS" in a for a in alarms), "gdn_alarm": alarms}
+        return {"lamps_a": lamp["a"], "lamps_b": lamp["b"], "flood": bool(pump), "doser": doser, "feed_permit": bool(doser and day and room)}, {"plants_dry": any("PLANTS" in a for a in alarms), "gdn_alarm": alarms}
 
 
 TANKS = {"fresh": PARAMS["water"]["tank_fresh"]["value"], "grey": PARAMS["water"]["tank_grey"]["value"], "waste": PARAMS["water"]["tank_waste"]["value"], "garden": PARAMS["water"]["garden_water"]["value"]}
@@ -351,6 +374,12 @@ class Travel(Trip):
         return {"ready": mode == "TRAVEL" and not missing, "cab_warning": bool(alarms), "cab_note": mode == "TRAVEL" and bus.get(now, "plants_dry", True)}, {"missing": missing, "trv_alarm": alarms}
 
 
+# three levels. Danger: loud, cannot be silenced. Everything else: a chirp until a person presses "seen", then a lamp. Information: a lamp only
+DANGER = ("COOLING LOST", "EVERYONE LEAVE", "NO HEAT", "NO FRESH AIR", "THE DRINKING TANK", "freezing and battery low")
+INFORM = ("strict saver chosen", "backup heater on", "top up the garden water", "is not believed")
+def level(alarm): return 3 if any(k in alarm for k in DANGER) else 1 if any(k in alarm for k in INFORM) else 2
+
+
 class Panel(Trip):
     """Knob, buttons, lamps and buzzer by the door. It owns the mode. The server can only ask, and only with the knob on AUTO."""
     name = "PNL"
@@ -358,6 +387,7 @@ class Panel(Trip):
         self.clock(now)
         knob = s["knob"]; kinds = [k for k in ("smoke", "co", "gas") if s[k] is True] + (["person"] if s["btn_help"] else [])
         reset = self.pressed(s["btn_alarm"], "btn")
+        if s["smoke"] is True: self.nvm["smoke_t"] = now
         if kinds: self.nvm["emergency"] = sorted(set(self.nvm.get("emergency", [])) | set(kinds))
         elif reset: self.nvm["emergency"] = []
         em = self.nvm.get("emergency", [])
@@ -372,15 +402,23 @@ class Panel(Trip):
         supply = bool(bus.get(now, "water_on")) and (s["lvl_fresh"] is None or s["lvl_fresh"] > .03); tap = self.taps(now, s, supply)
         if SECOND_OPINION:
             if self.leak_signs(now, s, tap, c["flow_l_min"], c["second_opinion_s"]): self.nvm["leak"] = True
-            if self.pressed(s["btn_water"], "btn2"): self.nvm["leak"] = False; self.nvm["idle_l"] = {}; self.held = {"btn": self.held.get("btn"), "btn2": True, "btn_long": True}
+            if self.pressed(s["btn_water"], "btn2"): self.nvm["leak"] = False; self.nvm["idle_l"] = {}; self.held = {"btn": self.held.get("btn"), "btn2": True, "btn_long": True, "btn3": True, "seen": self.held.get("seen", set())}
+            for z in ZONES:
+                if self.hold(f"over_{z}", now, self.held.get("over", {}).get(z, False), 60): self.nvm["leak"] = True      # the water controller should have rested that zone by now
             for k, zs in {"waste": ("kitchen", "toilet"), "grey": ("bath",)}.items():
                 if self.hold(k, now, s[f"high_{k}"] is not False and sum(s[f"flow_{z}"] or 0 for z in zs) > .5, 15): self.nvm["leak"] = True
             water_ok = not self.nvm.get("leak"); trip_ok = base == "TRAVEL" and all(ok is True for _, ok, _ in departure(s, s["levels_raw"], by_hand))
         names = {"PWR": "pwr_alarm", "WTR": "wtr_alarm", "CLM": "clm_alarm", "GDN": "gdn_alarm", "TRV": "trv_alarm"}; alarms = [a for k in names.values() for a in bus.get(now, k, [])]
         alarms += [f"controller {c} is not answering" for c, k in names.items() if bus.get(now, k) is None] + ([f"leak: {bus.get(now, 'leak')}"] if bus.get(now, "leak") else []) + ([] if water_ok else ["water stopped by the panel: leak or full tank"]) + (["mode knob: contacts disagree"] if crossed else []) + [f"{k} alarm: wire to the panel broken. The siren and its relays still work" for k in ("smoke", "co", "gas") if s[k] is None]
         # what must reach people who are out: goes by a plain contact to the separate heat alarm, which has its own battery and phone link. A dead panel opens the contact, too
-        tell = bool(em) or None in (s["smoke"], s["co"], s["gas"]) or bus.get(now, "heat_risk") is True or bus.get(now, "no_power_for_cooling") is True or self.hold("tell", now, bus.get(now, "heat_risk") is None or bus.get(now, "no_power_for_cooling") is None, 15)      # silence is given 15 s, a real loss none
-        return {"tell_out": tell, "buzzer": bool(em or alarms), "lights_on": bool(em), "water_ok": water_ok, "trip_ok": trip_ok, "burner_ok": not {"smoke", "co"} & set(em) and s["co"] is not None and s["smoke"] is not None and base != "TRAVEL", "bay_fan": "gas" in em or s["gas"] is None}, {"mode": mode, "emergency": em, "alarms": alarms}
+        tell = bool(em) or None in (s["smoke"], s["co"], s["gas"]) or bus.get(now, "heat_risk") is True or self.hold("tell", now, bus.get(now, "heat_risk") is None, 15)      # silence is given 15 s, a real loss none
+        if s["heat_alarm_ok"] is not True: alarms.append("HEAT ALARM DOES NOT ANSWER: people who are out get no message. Leave nobody and no pet alone")
+        seen = self.held.get("seen", set()) & set(alarms)
+        if self.pressed(s["btn_seen"], "btn3"): seen = {a for a in alarms if level(a) == 2}
+        self.held["seen"] = seen; loud = bool(em) or any(level(a) == 3 for a in alarms)
+        # second contact for warnings, so that an old warning never hides a new danger
+        warn = bus.get(now, "no_power_for_cooling") is not False or any("BURNER DID NOT" in a for a in alarms)
+        return {"tell_out": tell, "warn_out": self.hold("warn", now, warn, 15), "danger": loud, "buzzer": loud or any(level(a) == 2 and a not in seen for a in alarms), "lights_on": bool(em), "water_ok": water_ok, "trip_ok": trip_ok, "burner_ok": "co" not in em and now - self.nvm.get("smoke_t", -1e9) >= CFG["climate"]["smoke_stop_s"] and base != "TRAVEL", "bay_fan": "gas" in em or s["gas"] is None}, {"mode": mode, "emergency": em, "alarms": alarms}
 
 
 SECOND_OPINION = True
