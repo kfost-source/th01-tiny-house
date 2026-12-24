@@ -1,0 +1,16 @@
+{
+ "misses": [],
+ "new_shelves_m2": {
+  "shelves at the desk place": 1.275,
+  "shelves over the machine": 1.05682
+ },
+ "garden_floor_share": 0.19310820527859068,
+ "passage_mm": {
+  "door_to_lounge": 720,
+  "bed_to_door": 720,
+  "bed_to_bath": 660
+ },
+ "machine_can_leave": true,
+ "aisle_mm": 726,
+ "panels_in_the_aisle": 13
+}

@@ -1,0 +1,84 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Names for every part: TH01-<system>-<assembly>-<4 digits>-<revision letter>, section 5.4 of the brief.
+# Each assembly names the mass budget line in params/th01.yaml that its parts count against. A code that is not here is refused.
+# Numbers 9000 to 9999 are for test parts and are refused in the house.
+CHA:
+  name: Chassis
+  assemblies:
+    FRM: {name: "Main frame: rails, cross-members, outriggers", line: chassis}
+    GNK: {name: "Gooseneck: neck, uprights, upper frame over the truck bed", line: chassis}
+    CPL: {name: "Coupler, safety chains, breakaway", line: chassis}
+    AXL: {name: "Axles, hangers, hubs, wheels, tyres", line: chassis}
+    BRK: {name: "Brakes, lines, wiring", line: chassis}
+    JCK: {name: "Landing legs, leveling jacks, steps", line: chassis}
+    LGT: {name: "Road lights, plates, reflectors", line: chassis}
+    GRD: {name: "Rear guard and reflective tape", line: rear_guard_tape}
+SHL:
+  name: Shell
+  assemblies:
+    FLR: {name: "Floor, main deck", line: shell}
+    NFL: {name: "Floor over the gooseneck", line: shell}
+    WLL: {name: "Walls, main body", line: shell}
+    NWL: {name: "Walls over the gooseneck and the step between levels", line: shell}
+    ROF: {name: "Roof", line: shell}
+    WHL: {name: "Wheel covers", line: shell}
+    WIN: {name: "Windows and shades", line: windows_doors}
+    SKY: {name: "Skylight and shutter", line: windows_doors}
+    DOR: {name: "Doors, exit hatches", line: windows_doors}
+CLI:
+  name: Climate
+  assemblies:
+    HPM: {name: "Heat pump", line: climate}
+    HRV: {name: "Heat-recovery ventilation, ducts", line: climate}
+    DEH: {name: "Dehumidifier", line: climate}
+    EXT: {name: "Kitchen and shower extraction", line: small_items}
+    HTR: {name: "Backup heater, fuel", line: small_items}
+    EXH: {name: "Backup heater exhaust", line: small_items}
+PWR:
+  name: Power
+  assemblies:
+    BAT: {name: "Battery and its box", line: battery}
+    SOL: {name: "Solar panels and mounts", line: solar}
+    INV: {name: "Inverter, chargers", line: power_wiring}
+    DST: {name: "Distribution, cables, sockets, room lights", line: power_wiring}
+WAT:
+  name: Water
+  assemblies:
+    FRS: {name: "Fresh water", line: water_system}
+    GRY: {name: "Greywater", line: water_system}
+    WST: {name: "Waste", line: water_system}
+    HOT: {name: "Hot water", line: water_system}
+BTH:
+  name: Bathroom
+  assemblies:
+    SHW: {name: "Shower", line: bathroom}
+    TOI: {name: "Toilet", line: bathroom}
+    FIX: {name: "Basin, mirror, fittings", line: bathroom}
+GRW:
+  name: Garden
+  assemblies:
+    DOS: {name: "Dosing machine and bay", line: garden_doser}
+    SHV: {name: "Shelves and trays", line: garden_doser}
+    SUN: {name: "Sun wall", line: garden_doser}
+    LED: {name: "Plant lamps", line: garden_doser}
+    MSH: {name: "Mushroom chamber", line: garden_doser}
+AUT:
+  name: Automation
+  assemblies:
+    CTL: {name: "Controllers, screens", line: automation}
+    SEN: {name: "Sensors", line: automation}
+    NET: {name: "Network, satellite link", line: automation}
+INT:
+  name: Interior
+  assemblies:
+    KIT: {name: "Kitchen", line: interior}
+    BED: {name: "Bed", line: interior}
+    LNG: {name: "Lounge, table, desk", line: interior}
+    STR: {name: "Storage", line: interior}
+    STP: {name: "Steps, ladders, rails between levels", line: raised_part}
+    LIN: {name: "Linings, trim, floor covering", line: interior}
+SAF:
+  name: Safety
+  assemblies:
+    ALM: {name: "Alarms, extinguishers", line: safety}
+    ANC: {name: "Ground anchors, tie-downs", line: small_items}

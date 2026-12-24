@@ -3,10 +3,10 @@
 # Every entry needs: value, unit, owner, label. Optional: min, max, basis.
 # Labels: MEASURED SIMULATED CALCULATED SOURCED ASSUMED.
 # Check with:  python params/check_params.py
-# Revision 9 raises the weight limit from 10,000 to 12,500 lb and keeps what the drawn frame was checked for as its own number (DEC-019). Revision 8 puts in the redesigned axle mount, stronger axle tube and tyres (DEC-018). Revision 7 adds the backup heater and the kitchen duct (DEC-017) and the electricity of the rerun on floor plan B (DEC-007). Revision 6 applies the weight study (DEC-016). Revision 5 put in the sized chassis (DEC-015). Revision 4 added the floor plan (DEC-013). Revision 3 combined the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
+# Revision 10 changes to the gooseneck with a bed area over the truck, at concept level (DEC-020), the hot water of the water study (DEC-023), the shell joints (DEC-027) and a density for every material that will be drawn (DEC-026). The old bumper-pull's numbers are frozen in reports/gate-1/params-bumper-pull.yaml, and the studies made with it read that file. Revision 9 raises the weight limit from 10,000 to 12,500 lb and keeps what the drawn frame was checked for as its own number (DEC-019). Revision 8 puts in the redesigned axle mount, stronger axle tube and tyres (DEC-018). Revision 7 adds the backup heater and the kitchen duct (DEC-017) and the electricity of the rerun on floor plan B (DEC-007). Revision 6 applies the weight study (DEC-016). Revision 5 put in the sized chassis (DEC-015). Revision 4 added the floor plan (DEC-013). Revision 3 combined the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
 # To rerun a study on it, set the environment variable TH01_PARAMS to that file.
 
-meta: {project: TH-01, revision: 9, units: mm_kg_s, stage: Concept, date: 2026-12-24}
+meta: {project: TH-01, revision: 10, units: mm_kg_s, stage: Concept, date: 2026-12-24}
 
 limits:
   loaded_mass:      {value: 5670, unit: kg, max: 5670, owner: chief, label: SOURCED, basis: "owner decision of 2026-12-24, 12500 lb with everything aboard, DEC-019; was 10000 lb. The pound figure rules"}
@@ -14,30 +14,42 @@ limits:
   travel_width:     {value: 2438, unit: mm, max: 2438, owner: compliance, label: SOURCED, basis: "DEC-004; 96 in limit kept by some states, e.g. NY VTL 385; includes fenders and lamps"}
   travel_height:    {value: 4110, unit: mm, max: 4110, owner: compliance, label: SOURCED, basis: most US states}
   overall_length:   {value: 8600, unit: mm, max: 8600, owner: chassis, label: SOURCED, basis: "owner decision DEC-012, 2026-12-24; front of the coupler to the rearmost light or trim"}
-  tongue_fraction_min: {value: 0.11, unit: "-", owner: chassis, label: ASSUMED}
-  tongue_fraction_max: {value: 0.12, unit: "-", owner: chassis, label: ASSUMED}
+  tongue_fraction_min: {value: 0.17, unit: "-", owner: chassis, label: SIMULATED, basis: "least hitch share, at up to 88 km/h only and with at most 100 kg over the truck; 105 km/h is not supported; reports/gate-1/gooseneck-sway.md; concept level, DEC-020 and reports/gate-1/gooseneck.md; the corrected study was checked by its author only"}
+  tongue_fraction_max: {value: 0.21, unit: "-", owner: chassis, label: CALCULATED, basis: "concept level, DEC-020 and reports/gate-1/gooseneck.md; the corrected study was checked by its author only"}
   mass_margin_pdr:  {value: 0.10, unit: "-", owner: chief, label: SOURCED, basis: owner brief}
 
 chassis:
-  design_mass:      {value: 4536, unit: kg, max: 4536, owner: chassis, label: CALCULATED, basis: "ready-to-tow weight the drawn frame, axles and tyres were checked for, DEC-015 and DEC-018. Not the project limit. Raise it only with a frame that has been checked for more"}
+  design_mass:      {value: 4536, unit: kg, max: 4536, owner: chassis, label: CALCULATED, basis: "weight at which a frame was last analysed in detail: the old bumper-pull, DEC-015 and DEC-018. Not a rating and not the project limit. The gooseneck frame is only sized at concept level; raise this when it has been checked in detail"}
 
 shell:
-  body_length:      {value: 6700, unit: mm, owner: structures, label: ASSUMED}
+  body_length:      {value: 5950, unit: mm, owner: structures, label: ASSUMED, basis: "lower body; concept level, DEC-020 and reports/gate-1/gooseneck.md; the corrected study was checked by its author only"}
   body_width:       {value: 2420, unit: mm, max: 2420, owner: structures, label: SOURCED, basis: "owner decision DEC-004, 2026-12-24; largest finished width over cladding, under the 8 ft federal size test"}
   wall_height:      {value: 2700, unit: mm, owner: structures, label: ASSUMED}
-  body_front_x:     {value: 1800, unit: mm, owner: chassis, label: ASSUMED, basis: "distance from hitch ball to body; longer tongue against sway, DEC-012"}
+  body_front_x:     {value: 2300, unit: mm, owner: chassis, label: ASSUMED, basis: "pin to the front wall of the lower body; concept level, DEC-020 and reports/gate-1/gooseneck.md; the corrected study was checked by its author only"}
+  raised_front_x:   {value: -350, unit: mm, owner: structures, label: ASSUMED, basis: "front of the raised part, 350 mm ahead of the pin; it ends at body_front_x; DEC-020"}
+  raised_floor:     {value: 1900, unit: mm, owner: structures, label: CALCULATED, basis: "raised floor above the road; DEC-020"}
+  raised_headroom:  {value: 1377, unit: mm, owner: structures, label: CALCULATED, basis: "sit up, not stand; DEC-020"}
+  raised_area:      {value: 5.4, unit: m2, owner: industrial_design, label: CALCULATED, basis: "floor of the raised part, inside; DEC-020"}
   wall_core:        {value: 135, unit: mm, owner: building_physics, label: CALCULATED, basis: "walls and floor, two bonded boards; DEC-005"}
   roof_core:        {value: 120, unit: mm, owner: building_physics, label: CALCULATED, basis: DEC-005}
   wall_skin_outside: {value: 1.2, unit: mm, owner: structures, label: CALCULATED, basis: DEC-005}
   wall_skin_inside: {value: 0.8, unit: mm, owner: structures, label: CALCULATED, basis: DEC-005}
-  opaque_area:      {value: 75, unit: m2, owner: building_physics, label: ASSUMED}
-  floor_area:       {value: 13.8, unit: m2, owner: industrial_design, label: CALCULATED, basis: "inside, 2,420 mm body and 135 mm walls; DEC-005"}
+  opaque_area:      {value: 75, unit: m2, owner: building_physics, label: ASSUMED, basis: "OLD bumper-pull body, larger now; follows with the new floor plan, DEC-022"}
+  floor_area:       {value: 12.2, unit: m2, owner: industrial_design, label: CALCULATED, basis: "floor with full height, stairs not taken off; DEC-020"}
   u_opaque:         {value: 0.30, unit: W/m2K, max: 0.30, owner: building_physics, label: ASSUMED, basis: target}
+  joint_mass:       {value: 73, unit: kg, owner: structures, label: CALCULATED, basis: "glass-fibre angles and glue at the panel edges, INSIDE the shell line of the mass budget, which holds about 68 for them; DEC-027, reports/gate-1/shell-joints.md, concept level"}
+  skylight_curb:    {value: 100, unit: mm, owner: structures, label: SIMULATED, basis: "firm foam all round the skylight; DEC-027, reports/gate-1/shell-joints.md, concept level"}
+  skylight_curb_height: {value: 80, unit: mm, owner: structures, label: SIMULATED, basis: "DEC-027, reports/gate-1/shell-joints.md, concept level"}
+  wheel_cover:      {value: 42, unit: mm, owner: structures, label: SIMULATED, basis: "40 mm PVC foam and skins; the old 20 mm gets wet; DEC-027, reports/gate-1/shell-joints.md, concept level"}
+  bay_partition:    {value: 50, unit: mm, owner: structures, label: SIMULATED, basis: "foam between power bay and rooms; DEC-027, reports/gate-1/shell-joints.md, concept level"}
+  bay_lining:       {value: 25, unit: mm, owner: structures, label: SIMULATED, basis: "foam lining inside the power bay; DEC-027, reports/gate-1/shell-joints.md, concept level"}
+  window_gap:       {value: 300, unit: mm, min: 300, owner: structures, label: ASSUMED, basis: "least wall between two garden windows, to start from, then a 3D check; DEC-027, reports/gate-1/shell-joints.md, concept level"}
+  furniture_gap:    {value: 20, unit: mm, owner: structures, label: ASSUMED, basis: "air gap behind furniture over wheel covers and in outer corners; DEC-027, reports/gate-1/shell-joints.md, concept level"}
   joint_allowance:  {value: 0.20, unit: "-", owner: building_physics, label: ASSUMED}
 
-layout:                           # chosen floor plan, DEC-013. Every box is in layout/layouts.yaml; these are the places other parts must meet
-  axle_x:           {value: 5640, unit: mm, owner: chassis, label: CALCULATED, basis: "axle centre behind the ball at the planned tongue load, layout/check_layout.py; mount adjustable 110 mm forward and 190 mm back; set it after weighing"}
-  tongue_load:      {value: 472, unit: kg, max: 499, owner: chassis, label: CALCULATED, basis: "1,041 lb planned: the backup heater behind the axles took 19 lb off the hitch, DEC-017; with the new axle mount the axles stand at 5.64 m for the same load, DEC-018; with 10% of the cargo at the front wall it stays under the 1,100 lb limit, DEC-016"}
+layout:                           # axle_x and tongue_load are the gooseneck's, DEC-020. The rest, from bath_length down, is still floor plan B of the old trailer (DEC-013) and follows with DEC-022
+  axle_x:           {value: 5830, unit: mm, owner: chassis, label: CALCULATED, basis: "axle centre behind the pin at the planned hitch load, mount 5,670 to 5,990; the sway study gives 5,790; set it after weighing; concept level, DEC-020 and reports/gate-1/gooseneck.md; the corrected study was checked by its author only"}
+  tongue_load:      {value: 980, unit: kg, max: 1191, owner: chassis, label: CALCULATED, basis: "19% of the likely weight planned; at most 21% of the limit weight; concept level, DEC-020 and reports/gate-1/gooseneck.md; the corrected study was checked by its author only"}
   floor_above_road: {value: 837, unit: mm, owner: chassis, label: ASSUMED, basis: "finished floor; underside of the floor at 700 mm"}
   bath_length:      {value: 936, unit: mm, owner: water, label: ASSUMED, basis: "clear, at the front"}
   bed_length_x:     {value: 1400, unit: mm, owner: industrial_design, label: ASSUMED, basis: "bed across the rear, over the lounge"}
@@ -52,6 +64,42 @@ materials:
   core:
     density:        {value: 33, unit: kg/m3, owner: materials, label: SOURCED, basis: "XPS, Ravatherm XPS LB sheet; DEC-005"}
     conductivity:   {value: 0.034, unit: W/mK, owner: materials, label: SOURCED, basis: "XPS, sim/wall-core/README.md"}
+  aluminium:
+    density:        {value: 2700, unit: kg/m3, owner: materials, label: SOURCED, basis: "6061-T6, protolabs.com 2026-026 data sheet and Smiths Advanced Metals, 2.70 g/cm3, read in search results"}
+  steel:
+    density:        {value: 7850, unit: kg/m3, owner: materials, label: SOURCED, basis: "carbon steel, amesweb.info Density_of_Steel, read in search results"}
+  stainless:
+    density:        {value: 8000, unit: kg/m3, owner: materials, label: SOURCED, basis: "grade 304, amesweb.info; other tables give 7,930 to 8,030, read in search results"}
+  glass:
+    density:        {value: 2500, unit: kg/m3, owner: materials, label: SOURCED, basis: "soda lime float glass, AGC TDS Planibel, read in search results"}
+  foam_pvc:
+    density:        {value: 48, unit: kg/m3, owner: materials, label: SOURCED, basis: "Divinycell H45: roof, top of the floor, wheel covers, skylight curb; DEC-005, sim/wall-core/README.md"}
+  glass_fibre_profile:
+    density:        {value: 1820, unit: kg/m3, owner: materials, label: SOURCED, basis: "pultruded angles and frames, Liberty Pultrusions 0.0656 lb/in3; others 1,660 to 1,940, read in search results"}
+  honeycomb_board:
+    density:        {value: 150, unit: kg/m3, owner: materials, label: SOURCED, basis: "20 mm sandwich with polypropylene honeycomb, ThermHex SP 2025 145 to 155; a 6 mm board is 280 to 290, read in search results"}
+  honeycomb_core:
+    density:        {value: 80, unit: kg/m3, owner: materials, label: SOURCED, basis: "polypropylene honeycomb without skins, ThermHex and Plascore, read in search results"}
+  polycarbonate:
+    density:        {value: 1200, unit: kg/m3, owner: materials, label: SOURCED, basis: "PALSUN and Materialise data sheets, read in search results"}
+  plywood:
+    density:        {value: 680, unit: kg/m3, owner: materials, label: ASSUMED, basis: "birch, from memory"}
+  wood:
+    density:        {value: 500, unit: kg/m3, owner: materials, label: ASSUMED, basis: "softwood, from memory"}
+  glue:
+    density:        {value: 1200, unit: kg/m3, owner: materials, label: ASSUMED, basis: "structural glue, as in sim/shell-joints/step.py"}
+  polyethylene:
+    density:        {value: 940, unit: kg/m3, owner: materials, label: ASSUMED, basis: "tanks and trays, from memory"}
+  rubber:
+    density:        {value: 1200, unit: kg/m3, owner: materials, label: ASSUMED, basis: "seals, EPDM, from memory"}
+  copper:
+    density:        {value: 8960, unit: kg/m3, owner: materials, label: ASSUMED, basis: "cables and busbars, from memory"}
+  cushion_foam:
+    density:        {value: 40, unit: kg/m3, owner: materials, label: ASSUMED, basis: "mattress and seats, from memory"}
+  water:
+    density:        {value: 1000, unit: kg/m3, owner: materials, label: ASSUMED, basis: "fresh, grey and nutrient water, from memory"}
+  diesel:
+    density:        {value: 840, unit: kg/m3, owner: materials, label: ASSUMED, basis: "from memory"}
 
 sun:
   south_glass:      {value: 4.5, unit: m2, owner: building_physics, label: ASSUMED}
@@ -64,7 +112,7 @@ air:
   fresh_air:        {value: 15, unit: L/s, owner: climate, label: ASSUMED}
   heat_recovery:    {value: 0.75, unit: "-", owner: climate, label: ASSUMED}
   leakage:          {value: 0.2, unit: 1/h, owner: climate, label: ASSUMED}
-  volume:           {value: 34, unit: m3, owner: climate, label: ASSUMED}
+  volume:           {value: 34, unit: m3, owner: climate, label: ASSUMED, basis: "OLD bumper-pull body; follows with the new floor plan, DEC-022"}
 
 moisture:
   plant_vapor:      {value: 19.0, unit: L/day, owner: crop, label: ASSUMED}
@@ -111,9 +159,10 @@ garden:
       yield_high:   {value: 160, unit: g/day, owner: crop, label: ASSUMED}
 
 mass_budget:
-  chassis:          {value: 775, unit: kg, owner: chassis, label: CALCULATED, basis: "bolted aluminium frame with coupler, jacks and axle hangers 420 kg, 6,000 lb axles with a stronger tube, brakes and load range F wheels 355 kg, spare wheel in the truck; range 660 to 955; DEC-015, DEC-018"}
-  shell:            {value: 930, unit: kg, owner: structures, label: CALCULATED, basis: "956 kg expected at 2,420 mm width, DEC-005, less 26 kg for the floor with 20 mm of firm foam under a 3.0 mm skin, DEC-016"}
-  windows_doors:    {value: 341, unit: kg, owner: building_physics, label: ASSUMED, basis: "counted part by part, sim/weight/savings.yaml, DEC-016; first guess was 280"}
+  chassis:          {value: 1242, unit: kg, owner: chassis, label: CALCULATED, basis: "gooseneck: 12 in aluminium rails, steel neck, two 7,000 lb axles with brakes, load range G tyres, landing legs; range 1,056 to 1,528; concept level, DEC-020 and reports/gate-1/gooseneck.md; the corrected study was checked by its author only"}
+  shell:            {value: 1112, unit: kg, owner: structures, label: CALCULATED, basis: "the present shell weight per square metre on the bigger body; concept level, DEC-020 and reports/gate-1/gooseneck.md; the corrected study was checked by its author only"}
+  raised_part:      {value: 93, unit: kg, owner: structures, label: ASSUMED, basis: "stairs 25, guard rail 8, second way out 15, lining and wiring 20, stiffer shell at the step 25; DEC-020"}
+  windows_doors:    {value: 356, unit: kg, owner: building_physics, label: ASSUMED, basis: "15 kg more for the raised part, DEC-020; 341 counted part by part, sim/weight/savings.yaml, DEC-016; first guess was 280"}
   battery:          {value: 316, unit: kg, owner: electrical, label: CALCULATED, basis: "six 45.2 kg packs and a 45 kg box, Gate 0"}
   solar:            {value: 180, unit: kg, owner: electrical, label: CALCULATED, basis: "13 light panels with mounts, DEC-006, and lighter backing on the ground panels, DEC-016; anchors are in small_items"}
   power_wiring:     {value: 116, unit: kg, owner: electrical, label: ASSUMED, basis: "counted part by part, sim/weight/savings.yaml, DEC-016; first guess was 140"}
@@ -124,6 +173,7 @@ mass_budget:
   interior:         {value: 326, unit: kg, owner: industrial_design, label: ASSUMED, basis: "counted part by part, sim/weight/savings.yaml, DEC-016; first guess was 380; honeycomb board"}
   automation:       {value: 35, unit: kg, owner: software, label: ASSUMED, basis: "counted part by part, sim/weight/savings.yaml, DEC-016; first guess was 45"}
   safety:           {value: 25, unit: kg, owner: safety, label: ASSUMED}
+  rear_guard_tape:  {value: 35, unit: kg, owner: chassis, label: ASSUMED, basis: "rear guard and reflective tape, asked for from 10,000 lb; DEC-020"}
   small_items:      {value: 301, unit: kg, owner: chief, label: ASSUMED, basis: "23 items that are in no other line, listed with places in layout/uncounted.csv; thin root trays, DEC-016; backup heater 26 kg and kitchen duct 3 kg, DEC-017"}
 load_budget:
   travel_water:     {value: 55, unit: kg, owner: water, label: ASSUMED, basis: "30 L to drink and 25 L for the garden, split in layout/layouts.yaml; the tanks are filled on arrival, DEC-016"}
@@ -138,7 +188,7 @@ energy_full:
   cooking:          {value: 1.2, unit: kWh/day, owner: industrial_design, label: ASSUMED}
   room_devices:     {value: 1.0, unit: kWh/day, owner: electrical, label: ASSUMED}
   fans:             {value: 1.0, unit: kWh/day, owner: climate, label: ASSUMED}
-  hot_water:        {value: 0.9, unit: kWh/day, owner: water, label: ASSUMED}
+  hot_water:        {value: 2.2, unit: kWh/day, owner: water, label: CALCULATED, basis: "DEC-023, with the tank held at 60 C; 1.7 until the loop shower is used, 2.6 with freshly filled cold water"}
   pumps:            {value: 0.8, unit: kWh/day, owner: water, label: ASSUMED}
   fridge:           {value: 0.7, unit: kWh/day, owner: industrial_design, label: ASSUMED}
 energy_winter:                    # still the first estimate; the moisture report gives winter power by city
@@ -149,7 +199,7 @@ energy_winter:                    # still the first estimate; the moisture repor
   cooking:          {value: 1.2, unit: kWh/day, owner: industrial_design, label: ASSUMED}
   room_devices:     {value: 0.8, unit: kWh/day, owner: electrical, label: ASSUMED}
   fans:             {value: 0.6, unit: kWh/day, owner: climate, label: ASSUMED}
-  hot_water:        {value: 0.9, unit: kWh/day, owner: water, label: ASSUMED}
+  hot_water:        {value: 2.2, unit: kWh/day, owner: water, label: CALCULATED, basis: "DEC-023, with the tank held at 60 C; 1.7 until the loop shower is used, 2.6 with freshly filled cold water"}
   pumps:            {value: 0.4, unit: kWh/day, owner: water, label: ASSUMED}
   fridge:           {value: 0.6, unit: kWh/day, owner: industrial_design, label: ASSUMED}
 energy_common:
@@ -168,4 +218,5 @@ water:
   tank_waste:       {value: 80, unit: L, owner: water, label: ASSUMED, basis: "DEC-013; the moisture study asks for 75 to 80 L"}
   tank_catch:       {value: 25, unit: L, owner: water, label: ASSUMED, basis: "water caught from the air, DEC-007"}
   garden_water:     {value: 130, unit: L, owner: crop, label: ASSUMED}
+  nutrient_dump:    {value: 20, unit: L/week, owner: water, label: ASSUMED, basis: "old nutrient water thrown out and replaced, DEC-023"}
   parked_total:     {value: 510, unit: kg, owner: water, label: ASSUMED, basis: "first estimate, used by the towing baseline; the tanks now add up to 555 L"}

@@ -10,7 +10,8 @@ import numpy as np, pandas as pd
 from scipy.optimize import LinearConstraint, Bounds, milp
 
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parent; sys.path.insert(0, str(ROOT / "params"))
-from check_params import load  # noqa: E402
+from check_params import load, load_bumper_pull  # noqa: E402
+if load()["garden"] != load_bumper_pull()["garden"]: print("WARNING: the garden in th01.yaml differs from the one the climate figures were made with (old bumper-pull). Rerun sim/moisture first.")
 P = load(); Z = P["garden"]["zones"]; val = lambda *k: __import__("functools").reduce(lambda d, x: d[x], k, P)["value"]
 C = pd.read_csv(HERE / "crops.csv").set_index("crop"); N = pd.read_csv(HERE / "nutrients_usda.csv").set_index("food").fillna(0)
 # Two adults, one woman and one man aged 19 to 50, per day. US dietary reference intakes; from memory, to be checked against the tables.
@@ -80,6 +81,7 @@ def solve(cl, case="exp", o=BASE, min_g=0.0, goal="nutrition", grid=False, extra
     for g_ in o["groups"]: add([(ib[i], 1) for i, c in enumerate(crops) if C.group[c] == g_], 1, np.inf, "food groups")
     mu = N.loc["oyster_mushroom", nu].astype(float).values / 100 * MUSH[case]; w = lambda i, f: [(il[i], f), (ix[i], f * EXTRA)]
     for k, u in enumerate(nu): add([(is_[k], 1)] + [t for i, c in enumerate(crops) for t in w(i, -y[i] * F[c][u] / NEED[u])], -np.inf, mu[k] / NEED[u], "nutrient")
+    for c, q in o.get("least", {}).items(): add([(il[crops.index(c)], 1), (ix[crops.index(c)], 1)], q, np.inf, "least of a crop")          # mol/day that a crop must get, used by spare_weight.py
     if min_g: add([t for i in range(n) for t in w(i, y[i])], min_g - MUSH[case], np.inf, "harvest")
     cost = np.zeros(nv); cost[is_] = -1 / m if goal == "nutrition" else -1e-4; f = 1e-6 if goal == "nutrition" else 1e-3
     cost[il] = -y * f; cost[ix] = -y * EXTRA * f; cost[ih] = 1e-6; cost[ip] = 1e-7
