@@ -1,0 +1,57 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Neck, risers and lower frame of the chosen gooseneck. mm. Everything ASSUMED unless a line says otherwise.
+# x behind the pin, y from the centre line, z above the road. The house's masses come from study.py at the 5,670 kg limit.
+neck: {sec: neck, y: 790, x: [-200, 2190], z: 1728}         # beam centre; underside 1,624
+riser: {sec: neck, x: 2190, z: [547, 1728]}                 # stands just outside the lower front wall, whose face is at 2,300, strong way fore and aft
+corner: {reach: 300, factor: 1.6}                           # cover plates on neck and riser this far from the corner, section raised by this factor
+lap: {sec: lap, x: [2190, 3000], bolts: [2350, 2450, 2900, 3000]}      # steel channel welded to the riser's foot, bolted to the rail web
+rail: {sec: C12, y: 750, x: [2300, 8230], z: 547}           # aluminium
+cross:                                                      # aluminium 5 in channels between the rails
+  {front: 2345, lap end: 3050, ahead of the axles: 5250, behind the axles: 6410, behind the waste tank: 7350, rear: 8200}
+neck_cross: {pin beam: [0, pin], neck middle: [1100, light], neck end: [2150, light]}
+diagonals: {sec: flat, from: [60, 0], to: [2150, 1]}        # two crossed braces in the plane of the neck
+foot_brace: {sec: light, z: 480, on: true}                  # between the risers, low enough to stay under the power locker, whose underside is at 544
+sections:                                                   # handbook sizes from memory
+  neck:  {mat: steel, kind: beam, d: 207, b: 133, tf: 8.4, tw: 5.8}          # 8 in, 18 lb/ft
+  pin:   {mat: steel, kind: beam, d: 207, b: 133, tf: 8.4, tw: 5.8}
+  light: {mat: steel, kind: channel, d: 102, b: 40, tf: 7.5, tw: 4.7}        # 4 in, 5.4 lb/ft
+  lap:   {mat: steel, kind: channel, d: 254, b: 66, tf: 11.1, tw: 6.1}       # 10 in, 15.3 lb/ft
+  flat:  {mat: steel, kind: bar, d: 8, b: 50}                                # lies flat, held up by the deck floor
+  arm:   {mat: steel, kind: bar, d: 300, b: 100}                             # not a part: ties the shell's twist to the beams
+  C12:   {mat: aluminium, kind: channel, d: 305, b: 102, tf: 11.9, tw: 7.4}
+  C5:    {mat: aluminium, kind: channel, d: 127, b: 57, tf: 8.1, tw: 4.8}
+shell: {gt: 1900, z: 1900, step: 600, raised: 0.25}        # help of the shell against twist only: shear stiffness times thickness of its skins, N/mm, already cut to a quarter for openings; the raised part is counted at a quarter of that again. ASSUMED
+walls: {raised: 0.5, lower: 0.25, y: 1175, E: 17000, t: 2.0}   # only for the question what the side walls would take: glass-fibre skins 1.2 + 0.8 mm (DEC-005), stiffness ASSUMED, cut for openings
+ball_z: 1050
+legs: {x: 2350, y: 750, rear: 7900, people: 400, people_x: 0, tanks: 210, tanks_x: 5200}     # landing legs under the riser feet, two jacks at the rear; four adults over the pin
+wheel: {rate: 180, y: 1010, z: 390, side: 40}               # N/mm for each wheel, about 2 Hz
+uneven: 1.10                                                # one side carries this much more than half
+cases:                                                      # g. Same set as brief VT-02, plus push in braking and one leg sinking
+  shock 3 g: {up: 3}
+  braking 0.8 g, all wheels: {up: 1, brake: 0.8}
+  house brakes dead, truck stops both at 0.5 g: {up: 1, brake: 0.5, push: true}
+  side 0.5 g: {up: 1, side: 0.5}
+  side 0.5 g and braking 0.4 g: {up: 1, side: 0.5, brake: 0.4}
+  one wheel 100 mm up: {up: 1, lift: 100}
+  parked, four people over the pin: {up: 1, legs: true}
+  "parked, people, one front leg 20 mm low": {up: 1, legs: true, sink: 20}
+mass:                                                       # kg: low, likely, high for each part of the chassis. Weights of rolled parts from their sections; the rest ASSUMED
+  neck beams and risers: [185, L, 230]                      # high: the next heavier beam
+  laps, gussets at the feet: [30, L, 60]
+  pin beam: [30, L, 55]
+  light cross-members, foot brace, diagonals: [40, L, 72]
+  cover plates, gussets, stiffeners, bolts: [32, 49, 75]
+  lower rails: [143, R, 178]                                # high: 12 in, 8.3 lb/ft over the length plus web doublers
+  aluminium cross-members, outriggers, battery beam: [55, 62, 74]
+  joints of the aluminium frame: [15, 22, 32]
+  tank cradles and battery packers: [5, 9, 15]
+  web plates, clip angles, packers: [26, 33, 41]
+  axle hangers and mounts for more load: [42, 56, 76]
+  gooseneck coupler: [30, 41, 50]
+  chains and breakaway: [5, 6, 8]
+  two landing legs: [30, 40, 60]
+  rear jacks, lights, tie-down lugs, shelf: [31, 41, 65]
+  two 7000 lb axles with brakes: [253, 290, 330]
+  four 16 in wheels with tyres: [110, 120, 132]
+  small parts and brakes that cannot lock: [6, 10, 16]
+corner_checks: {fatigue_class: 50, bolt_kN: 88, friction: 0.25, bolts_each_end: 4}    # M16 8.8 preload; class of a gusset weld. ASSUMED

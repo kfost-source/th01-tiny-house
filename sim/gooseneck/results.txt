@@ -1,90 +1,90 @@
 A bumper-pull, made stronger: overall 8.60 m, inside floor 13.8 m2
-  chassis 921 kg (783 to 1133), frame 506; house likely 4549 kg = 10029 lb, margin 19.8%, room under the 10% rule +554 kg, with the heavy chassis +342 kg
-  rails: aluminium channel 12 in, 8.3 lb/ft, 20.8 kNm at 1 g, 26.5 N/mm2, 3 g safety 3.02, life used 0.74; tongue: aluminium channel 12 in, 8.3 lb/ft, 20.8 kNm, 26.4 N/mm2, safety 3.03, life 0.74
+  chassis 926 kg (787 to 1139), frame 506; house likely 4554 kg = 10040 lb, margin 19.7%, room under the 10% rule +549 kg, with the heavy chassis +336 kg
+  rails: aluminium channel 12 in, 8.3 lb/ft, 20.8 kNm at 1 g, 26.5 N/mm2, 3 g safety 3.02, life used 0.74; tongue: aluminium channel 12 in, 8.3 lb/ft, 20.7 kNm, 26.4 N/mm2, safety 3.03, life 0.74
   with a tenth of the cargo at the rear and 13.0% on the hitch, share of 256 guessed input sets that meet the sway limit at 105 / 88 km/h: 92% / 100% (flat model)
   with a tenth of the cargo at the rear and 11.5% on the hitch, share of 256 guessed input sets that meet the sway limit at 105 / 88 km/h: 70% / 99% (flat model)
 
 E bumper-pull, longer body: overall 9.90 m, inside floor 16.6 m2
-  chassis 953 kg (810 to 1172), frame 538; house likely 4732 kg = 10433 lb, margin 16.5%, room under the 10% rule +371 kg, with the heavy chassis +152 kg
-  rails: aluminium channel 12 in, 8.3 lb/ft, 22.0 kNm at 1 g, 28.0 N/mm2, 3 g safety 2.86, life used 0.78; tongue: aluminium channel 12 in, 8.3 lb/ft, 21.5 kNm, 27.4 N/mm2, safety 2.92, life 0.77
+  chassis 958 kg (814 to 1178), frame 538; house likely 4737 kg = 10444 lb, margin 16.4%, room under the 10% rule +366 kg, with the heavy chassis +145 kg
+  rails: aluminium channel 12 in, 8.3 lb/ft, 21.9 kNm at 1 g, 27.9 N/mm2, 3 g safety 2.86, life used 0.78; tongue: aluminium channel 12 in, 8.3 lb/ft, 21.5 kNm, 27.4 N/mm2, safety 2.92, life 0.77
   with a tenth of the cargo at the rear and 13.0% on the hitch, share of 256 guessed input sets that meet the sway limit at 105 / 88 km/h: 79% / 100% (flat model)
-  with a tenth of the cargo at the rear and 11.5% on the hitch, share of 256 guessed input sets that meet the sway limit at 105 / 88 km/h: 51% / 94% (flat model)
+  with a tenth of the cargo at the rear and 11.5% on the hitch, share of 256 guessed input sets that meet the sway limit at 105 / 88 km/h: 52% / 94% (flat model)
 
 B gooseneck, open neck: overall 8.70 m, inside floor 13.8 m2
-  chassis 1296 kg (1102 to 1594), frame 881; house likely 4924 kg = 10855 lb, margin 13.2%, room under the 10% rule +179 kg, with the heavy chassis -119 kg
-  rails: aluminium channel 12 in, 11.8 lb/ft, 29.1 kNm at 1 g, 24.7 N/mm2, 3 g safety 3.24, life used 0.69; neck: steel 8 in beam, 18 lb/ft, 21.5 kNm, 48.3 N/mm2, safety 2.38, life 0.94
+  chassis 1314 kg (1117 to 1616), frame 894; house likely 4942 kg = 10894 lb, margin 12.8%, room under the 10% rule +161 kg, with the heavy chassis -141 kg
+  rails: aluminium channel 12 in, 11.8 lb/ft, 29.0 kNm at 1 g, 24.7 N/mm2, 3 g safety 3.24, life used 0.69; neck: steel 8 in beam, 18 lb/ft, 21.5 kNm, 48.3 N/mm2, safety 2.38, life 0.94
   in turns: long bed {'cab_gap': 1177, 'angle': 90, 'corner_gap': 290}, short bed {'cab_gap': 766, 'angle': 90, 'corner_gap': 290}
   with a tenth of the cargo at the rear and 19.0% on the hitch, share of 256 guessed input sets that meet the sway limit at 105 / 88 km/h: 100% / 100% (flat model)
   with a tenth of the cargo at the rear and 17.0% on the hitch, share of 256 guessed input sets that meet the sway limit at 105 / 88 km/h: 100% / 100% (flat model)
 
 C gooseneck, bed over truck, 8.6 m: overall 8.60 m, inside floor 17.6 m2
-  chassis 1242 kg (1056 to 1528), frame 827; house likely 5160 kg = 11376 lb, margin 9.0%, room under the 10% rule -57 kg, with the heavy chassis -343 kg
-  rails: aluminium channel 12 in, 8.3 lb/ft, 22.6 kNm at 1 g, 28.8 N/mm2, 3 g safety 2.78, life used 0.81; neck: steel 8 in beam, 18 lb/ft, 20.5 kNm, 46.1 N/mm2, safety 2.49, life 0.89
+  chassis 1260 kg (1071 to 1550), frame 840; house likely 5178 kg = 11415 lb, margin 8.7%, room under the 10% rule -75 kg, with the heavy chassis -365 kg
+  rails: aluminium channel 12 in, 8.3 lb/ft, 22.6 kNm at 1 g, 28.7 N/mm2, 3 g safety 2.78, life used 0.81; neck: steel 8 in beam, 18 lb/ft, 20.5 kNm, 46.1 N/mm2, safety 2.5, life 0.89
   in turns: long bed {'cab_gap': 117, 'angle': 90, 'corner_gap': 590}, short bed {'cab_gap': -294, 'angle': 27.0, 'corner_gap': 590}
   with a tenth of the cargo at the rear and 19.0% on the hitch, share of 256 guessed input sets that meet the sway limit at 105 / 88 km/h: 99% / 100% (flat model)
-  with a tenth of the cargo at the rear and 17.0% on the hitch, share of 256 guessed input sets that meet the sway limit at 105 / 88 km/h: 89% / 100% (flat model)
+  with a tenth of the cargo at the rear and 17.0% on the hitch, share of 256 guessed input sets that meet the sway limit at 105 / 88 km/h: 88% / 100% (flat model)
 
 D gooseneck, bed over truck, long: overall 9.35 m, inside floor 19.2 m2
-  chassis 1261 kg (1072 to 1551), frame 846; house likely 5266 kg = 11610 lb, margin 7.1%, room under the 10% rule -163 kg, with the heavy chassis -453 kg
-  rails: aluminium channel 12 in, 8.3 lb/ft, 22.6 kNm at 1 g, 28.8 N/mm2, 3 g safety 2.78, life used 0.81; neck: steel 8 in beam, 18 lb/ft, 20.4 kNm, 45.8 N/mm2, safety 2.51, life 0.89
+  chassis 1278 kg (1087 to 1572), frame 858; house likely 5284 kg = 11648 lb, margin 6.8%, room under the 10% rule -181 kg, with the heavy chassis -475 kg
+  rails: aluminium channel 12 in, 8.3 lb/ft, 22.4 kNm at 1 g, 28.5 N/mm2, 3 g safety 2.8, life used 0.8; neck: steel 8 in beam, 18 lb/ft, 20.3 kNm, 45.5 N/mm2, safety 2.53, life 0.88
   in turns: long bed {'cab_gap': 117, 'angle': 90, 'corner_gap': 590}, short bed {'cab_gap': -294, 'angle': 27.0, 'corner_gap': 590}
-  with a tenth of the cargo at the rear and 19.0% on the hitch, share of 256 guessed input sets that meet the sway limit at 105 / 88 km/h: 99% / 100% (flat model)
+  with a tenth of the cargo at the rear and 19.0% on the hitch, share of 256 guessed input sets that meet the sway limit at 105 / 88 km/h: 98% / 100% (flat model)
   with a tenth of the cargo at the rear and 17.0% on the hitch, share of 256 guessed input sets that meet the sway limit at 105 / 88 km/h: 84% / 100% (flat model)
 
 hitch load from 10 to 25%; tyre load is the worst wheel with 60% on one axle and sides 10% apart; swing left after three cycles, limit 5%, after a sudden lane change: planned / a tenth of the cargo at the rear wall
-A likely: 4549 kg, on the hitch 10.0% = 1003 lb, truck payload needed 1466 lb, axles 5.62 m, one axle at 60% 5416 lb, worst tyre 2979 lb, tips at 0.65 g; swing 105 km/h 7.2% / 9.5%, 88 km/h 1.6% / 2.0%
-A likely: 4549 kg, on the hitch 11.5% = 1153 lb, truck payload needed 1616 lb, axles 5.73 m, one axle at 60% 5325 lb, worst tyre 2929 lb, tips at 0.64 g; swing 105 km/h 2.3% / 3.0%, 88 km/h 0.5% / 0.7%
-A likely: 4549 kg, on the hitch 13.0% = 1304 lb, truck payload needed 1767 lb, axles 5.84 m, one axle at 60% 5235 lb, worst tyre 2879 lb, tips at 0.63 g; swing 105 km/h 0.7% / 0.9%, 88 km/h 0.2% / 0.2%
-A likely: 4549 kg, on the hitch 15.0% = 1504 lb, truck payload needed 1967 lb, axles 6.00 m, one axle at 60% 5115 lb, worst tyre 2813 lb, tips at 0.62 g; swing 105 km/h 0.1% / 0.1%, 88 km/h 0.0% / 0.0%
+A likely: 4554 kg, on the hitch 10.0% = 1004 lb, truck payload needed 1467 lb, axles 5.63 m, one axle at 60% 5422 lb, worst tyre 2982 lb, tips at 0.65 g; swing 105 km/h 7.1% / 9.4%, 88 km/h 1.6% / 2.0%
+A likely: 4554 kg, on the hitch 11.5% = 1155 lb, truck payload needed 1618 lb, axles 5.73 m, one axle at 60% 5331 lb, worst tyre 2932 lb, tips at 0.64 g; swing 105 km/h 2.3% / 3.0%, 88 km/h 0.5% / 0.7%
+A likely: 4554 kg, on the hitch 13.0% = 1305 lb, truck payload needed 1768 lb, axles 5.84 m, one axle at 60% 5241 lb, worst tyre 2882 lb, tips at 0.63 g; swing 105 km/h 0.7% / 0.9%, 88 km/h 0.2% / 0.2%
+A likely: 4554 kg, on the hitch 15.0% = 1506 lb, truck payload needed 1969 lb, axles 6.00 m, one axle at 60% 5120 lb, worst tyre 2816 lb, tips at 0.62 g; swing 105 km/h 0.1% / 0.1%, 88 km/h 0.0% / 0.0%
 A cap: 5670 kg, on the hitch 10.0% = 1250 lb, truck payload needed 1713 lb, axles 5.65 m, one axle at 60% 6750 lb, worst tyre 3713 lb, tips at 0.67 g; swing 105 km/h 6.9% / 9.0%, 88 km/h 1.5% / 1.9%
 A cap: 5670 kg, on the hitch 11.5% = 1438 lb, truck payload needed 1900 lb, axles 5.75 m, one axle at 60% 6638 lb, worst tyre 3651 lb, tips at 0.66 g; swing 105 km/h 1.8% / 2.3%, 88 km/h 0.4% / 0.5%
 A cap: 5670 kg, on the hitch 13.0% = 1625 lb, truck payload needed 2088 lb, axles 5.86 m, one axle at 60% 6525 lb, worst tyre 3589 lb, tips at 0.65 g; swing 105 km/h 0.4% / 0.5%, 88 km/h 0.1% / 0.1%
 A cap: 5670 kg, on the hitch 15.0% = 1875 lb, truck payload needed 2338 lb, axles 6.01 m, one axle at 60% 6375 lb, worst tyre 3506 lb, tips at 0.64 g; swing 105 km/h 0.0% / 0.0%, 88 km/h 0.0% / 0.0%
-A likely, heavy-duty truck: 4549 kg, on the hitch 10.0% = 1003 lb, truck payload needed 1466 lb, axles 5.62 m, one axle at 60% 5416 lb, worst tyre 2979 lb, tips at 0.65 g; swing 105 km/h 6.5% / 8.5%, 88 km/h 1.5% / 1.9%
-A likely, heavy-duty truck: 4549 kg, on the hitch 11.5% = 1153 lb, truck payload needed 1616 lb, axles 5.73 m, one axle at 60% 5325 lb, worst tyre 2929 lb, tips at 0.64 g; swing 105 km/h 2.1% / 2.8%, 88 km/h 0.5% / 0.7%
-A likely, heavy-duty truck: 4549 kg, on the hitch 13.0% = 1304 lb, truck payload needed 1767 lb, axles 5.84 m, one axle at 60% 5235 lb, worst tyre 2879 lb, tips at 0.63 g; swing 105 km/h 0.6% / 0.9%, 88 km/h 0.2% / 0.2%
-A likely, heavy-duty truck: 4549 kg, on the hitch 15.0% = 1504 lb, truck payload needed 1967 lb, axles 6.00 m, one axle at 60% 5115 lb, worst tyre 2813 lb, tips at 0.62 g; swing 105 km/h 0.1% / 0.1%, 88 km/h 0.0% / 0.0%
-E likely: 4732 kg, on the hitch 10.0% = 1043 lb, truck payload needed 1506 lb, axles 6.33 m, one axle at 60% 5634 lb, worst tyre 3099 lb, tips at 0.64 g; swing 105 km/h 14.1% / 19.7%, 88 km/h 2.3% / 3.0%
-E likely: 4732 kg, on the hitch 11.5% = 1200 lb, truck payload needed 1663 lb, axles 6.44 m, one axle at 60% 5540 lb, worst tyre 3047 lb, tips at 0.63 g; swing 105 km/h 4.3% / 5.8%, 88 km/h 0.8% / 1.0%
-E likely: 4732 kg, on the hitch 13.0% = 1356 lb, truck payload needed 1819 lb, axles 6.57 m, one axle at 60% 5446 lb, worst tyre 2995 lb, tips at 0.62 g; swing 105 km/h 1.3% / 1.8%, 88 km/h 0.2% / 0.3%
-E likely: 4732 kg, on the hitch 15.0% = 1565 lb, truck payload needed 2028 lb, axles 6.74 m, one axle at 60% 5321 lb, worst tyre 2926 lb, tips at 0.61 g; swing 105 km/h 0.2% / 0.3%, 88 km/h 0.0% / 0.1%
-E cap: 5670 kg, on the hitch 10.0% = 1250 lb, truck payload needed 1713 lb, axles 6.35 m, one axle at 60% 6750 lb, worst tyre 3713 lb, tips at 0.66 g; swing 105 km/h 15.3% / 21.0%, 88 km/h 2.4% / 3.1%
-E cap: 5670 kg, on the hitch 11.5% = 1438 lb, truck payload needed 1900 lb, axles 6.46 m, one axle at 60% 6638 lb, worst tyre 3651 lb, tips at 0.65 g; swing 105 km/h 3.9% / 5.2%, 88 km/h 0.7% / 0.9%
-E cap: 5670 kg, on the hitch 13.0% = 1625 lb, truck payload needed 2088 lb, axles 6.59 m, one axle at 60% 6525 lb, worst tyre 3589 lb, tips at 0.64 g; swing 105 km/h 1.0% / 1.3%, 88 km/h 0.2% / 0.2%
+A likely, heavy-duty truck: 4554 kg, on the hitch 10.0% = 1004 lb, truck payload needed 1467 lb, axles 5.63 m, one axle at 60% 5422 lb, worst tyre 2982 lb, tips at 0.65 g; swing 105 km/h 6.5% / 8.4%, 88 km/h 1.5% / 1.9%
+A likely, heavy-duty truck: 4554 kg, on the hitch 11.5% = 1155 lb, truck payload needed 1618 lb, axles 5.73 m, one axle at 60% 5331 lb, worst tyre 2932 lb, tips at 0.64 g; swing 105 km/h 2.1% / 2.8%, 88 km/h 0.5% / 0.7%
+A likely, heavy-duty truck: 4554 kg, on the hitch 13.0% = 1305 lb, truck payload needed 1768 lb, axles 5.84 m, one axle at 60% 5241 lb, worst tyre 2882 lb, tips at 0.63 g; swing 105 km/h 0.6% / 0.9%, 88 km/h 0.2% / 0.2%
+A likely, heavy-duty truck: 4554 kg, on the hitch 15.0% = 1506 lb, truck payload needed 1969 lb, axles 6.00 m, one axle at 60% 5120 lb, worst tyre 2816 lb, tips at 0.62 g; swing 105 km/h 0.1% / 0.1%, 88 km/h 0.0% / 0.0%
+E likely: 4737 kg, on the hitch 10.0% = 1044 lb, truck payload needed 1507 lb, axles 6.33 m, one axle at 60% 5640 lb, worst tyre 3102 lb, tips at 0.64 g; swing 105 km/h 14.0% / 19.6%, 88 km/h 2.3% / 3.0%
+E likely: 4737 kg, on the hitch 11.5% = 1201 lb, truck payload needed 1664 lb, axles 6.45 m, one axle at 60% 5546 lb, worst tyre 3050 lb, tips at 0.63 g; swing 105 km/h 4.3% / 5.7%, 88 km/h 0.8% / 1.0%
+E likely: 4737 kg, on the hitch 13.0% = 1358 lb, truck payload needed 1821 lb, axles 6.57 m, one axle at 60% 5452 lb, worst tyre 2998 lb, tips at 0.62 g; swing 105 km/h 1.3% / 1.7%, 88 km/h 0.2% / 0.3%
+E likely: 4737 kg, on the hitch 15.0% = 1567 lb, truck payload needed 2030 lb, axles 6.74 m, one axle at 60% 5326 lb, worst tyre 2930 lb, tips at 0.61 g; swing 105 km/h 0.2% / 0.3%, 88 km/h 0.0% / 0.1%
+E cap: 5670 kg, on the hitch 10.0% = 1250 lb, truck payload needed 1713 lb, axles 6.35 m, one axle at 60% 6750 lb, worst tyre 3713 lb, tips at 0.66 g; swing 105 km/h 15.1% / 20.8%, 88 km/h 2.4% / 3.1%
+E cap: 5670 kg, on the hitch 11.5% = 1438 lb, truck payload needed 1900 lb, axles 6.46 m, one axle at 60% 6638 lb, worst tyre 3651 lb, tips at 0.65 g; swing 105 km/h 3.9% / 5.1%, 88 km/h 0.7% / 0.9%
+E cap: 5670 kg, on the hitch 13.0% = 1625 lb, truck payload needed 2088 lb, axles 6.59 m, one axle at 60% 6525 lb, worst tyre 3589 lb, tips at 0.65 g; swing 105 km/h 0.9% / 1.3%, 88 km/h 0.2% / 0.2%
 E cap: 5670 kg, on the hitch 15.0% = 1875 lb, truck payload needed 2338 lb, axles 6.76 m, one axle at 60% 6375 lb, worst tyre 3506 lb, tips at 0.63 g; swing 105 km/h 0.1% / 0.1%, 88 km/h 0.0% / 0.0%
-E likely, heavy-duty truck: 4732 kg, on the hitch 10.0% = 1043 lb, truck payload needed 1506 lb, axles 6.33 m, one axle at 60% 5634 lb, worst tyre 3099 lb, tips at 0.64 g; swing 105 km/h 11.9% / 16.2%, 88 km/h 2.1% / 2.7%
-E likely, heavy-duty truck: 4732 kg, on the hitch 11.5% = 1200 lb, truck payload needed 1663 lb, axles 6.44 m, one axle at 60% 5540 lb, worst tyre 3047 lb, tips at 0.63 g; swing 105 km/h 3.8% / 5.1%, 88 km/h 0.7% / 1.0%
-E likely, heavy-duty truck: 4732 kg, on the hitch 13.0% = 1356 lb, truck payload needed 1819 lb, axles 6.57 m, one axle at 60% 5446 lb, worst tyre 2995 lb, tips at 0.62 g; swing 105 km/h 1.2% / 1.6%, 88 km/h 0.2% / 0.3%
-E likely, heavy-duty truck: 4732 kg, on the hitch 15.0% = 1565 lb, truck payload needed 2028 lb, axles 6.74 m, one axle at 60% 5321 lb, worst tyre 2926 lb, tips at 0.61 g; swing 105 km/h 0.2% / 0.3%, 88 km/h 0.0% / 0.1%
-B likely: 4924 kg, on the hitch 15.0% = 1628 lb, truck payload needed 2091 lb, axles 6.02 m, one axle at 60% 5536 lb, worst tyre 3045 lb, tips at 0.66 g; swing 105 km/h 0.7% / 0.8%, 88 km/h 0.2% / 0.2%
-B likely: 4924 kg, on the hitch 17.0% = 1845 lb, truck payload needed 2308 lb, axles 6.18 m, one axle at 60% 5406 lb, worst tyre 2973 lb, tips at 0.65 g; swing 105 km/h 0.2% / 0.2%, 88 km/h 0.1% / 0.1%
-B likely: 4924 kg, on the hitch 19.0% = 2063 lb, truck payload needed 2525 lb, axles 6.35 m, one axle at 60% 5276 lb, worst tyre 2902 lb, tips at 0.65 g; swing 105 km/h 0.0% / 0.1%, 88 km/h 0.0% / 0.0%
-B likely: 4924 kg, on the hitch 21.0% = 2280 lb, truck payload needed 2743 lb, axles 6.53 m, one axle at 60% 5145 lb, worst tyre 2830 lb, tips at 0.64 g; swing 105 km/h 0.0% / 0.0%, 88 km/h 0.0% / 0.0%
-B likely: 4924 kg, on the hitch 25.0% = 2714 lb, truck payload needed 3177 lb, axles 6.92 m, one axle at 60% 4885 lb, worst tyre 2687 lb, tips at 0.63 g; swing 105 km/h dies at once / dies at once, 88 km/h dies at once / dies at once
-B cap: 5670 kg, on the hitch 15.0% = 1875 lb, truck payload needed 2338 lb, axles 6.06 m, one axle at 60% 6375 lb, worst tyre 3506 lb, tips at 0.68 g; swing 105 km/h 0.4% / 0.5%, 88 km/h 0.1% / 0.2%
-B cap: 5670 kg, on the hitch 17.0% = 2125 lb, truck payload needed 2588 lb, axles 6.22 m, one axle at 60% 6225 lb, worst tyre 3424 lb, tips at 0.67 g; swing 105 km/h 0.1% / 0.1%, 88 km/h 0.0% / 0.0%
+E likely, heavy-duty truck: 4737 kg, on the hitch 10.0% = 1044 lb, truck payload needed 1507 lb, axles 6.33 m, one axle at 60% 5640 lb, worst tyre 3102 lb, tips at 0.64 g; swing 105 km/h 11.8% / 16.0%, 88 km/h 2.1% / 2.7%
+E likely, heavy-duty truck: 4737 kg, on the hitch 11.5% = 1201 lb, truck payload needed 1664 lb, axles 6.45 m, one axle at 60% 5546 lb, worst tyre 3050 lb, tips at 0.63 g; swing 105 km/h 3.8% / 5.0%, 88 km/h 0.7% / 0.9%
+E likely, heavy-duty truck: 4737 kg, on the hitch 13.0% = 1358 lb, truck payload needed 1821 lb, axles 6.57 m, one axle at 60% 5452 lb, worst tyre 2998 lb, tips at 0.62 g; swing 105 km/h 1.2% / 1.6%, 88 km/h 0.2% / 0.3%
+E likely, heavy-duty truck: 4737 kg, on the hitch 15.0% = 1567 lb, truck payload needed 2030 lb, axles 6.74 m, one axle at 60% 5326 lb, worst tyre 2930 lb, tips at 0.61 g; swing 105 km/h 0.2% / 0.3%, 88 km/h 0.0% / 0.1%
+B likely: 4942 kg, on the hitch 15.0% = 1634 lb, truck payload needed 2097 lb, axles 6.01 m, one axle at 60% 5556 lb, worst tyre 3056 lb, tips at 0.66 g; swing 105 km/h 0.7% / 0.8%, 88 km/h 0.2% / 0.2%
+B likely: 4942 kg, on the hitch 17.0% = 1852 lb, truck payload needed 2315 lb, axles 6.17 m, one axle at 60% 5425 lb, worst tyre 2984 lb, tips at 0.65 g; swing 105 km/h 0.2% / 0.2%, 88 km/h 0.1% / 0.1%
+B likely: 4942 kg, on the hitch 19.0% = 2070 lb, truck payload needed 2533 lb, axles 6.34 m, one axle at 60% 5295 lb, worst tyre 2912 lb, tips at 0.65 g; swing 105 km/h 0.0% / 0.1%, 88 km/h 0.0% / 0.0%
+B likely: 4942 kg, on the hitch 21.0% = 2288 lb, truck payload needed 2751 lb, axles 6.52 m, one axle at 60% 5164 lb, worst tyre 2840 lb, tips at 0.64 g; swing 105 km/h 0.0% / 0.0%, 88 km/h 0.0% / 0.0%
+B likely: 4942 kg, on the hitch 25.0% = 2724 lb, truck payload needed 3187 lb, axles 6.92 m, one axle at 60% 4902 lb, worst tyre 2696 lb, tips at 0.63 g; swing 105 km/h dies at once / dies at once, 88 km/h dies at once / dies at once
+B cap: 5670 kg, on the hitch 15.0% = 1875 lb, truck payload needed 2338 lb, axles 6.05 m, one axle at 60% 6375 lb, worst tyre 3506 lb, tips at 0.68 g; swing 105 km/h 0.5% / 0.6%, 88 km/h 0.1% / 0.2%
+B cap: 5670 kg, on the hitch 17.0% = 2125 lb, truck payload needed 2588 lb, axles 6.21 m, one axle at 60% 6225 lb, worst tyre 3424 lb, tips at 0.67 g; swing 105 km/h 0.1% / 0.1%, 88 km/h 0.0% / 0.0%
 B cap: 5670 kg, on the hitch 19.0% = 2375 lb, truck payload needed 2838 lb, axles 6.38 m, one axle at 60% 6075 lb, worst tyre 3341 lb, tips at 0.67 g; swing 105 km/h 0.0% / 0.0%, 88 km/h 0.0% / 0.0%
 B cap: 5670 kg, on the hitch 21.0% = 2625 lb, truck payload needed 3088 lb, axles 6.56 m, one axle at 60% 5925 lb, worst tyre 3259 lb, tips at 0.66 g; swing 105 km/h 0.0% / 0.0%, 88 km/h dies at once / dies at once
 B cap: 5670 kg, on the hitch 25.0% = 3125 lb, truck payload needed 3588 lb, axles 6.95 m, one axle at 60% 5625 lb, worst tyre 3094 lb, tips at 0.65 g; swing 105 km/h dies at once / dies at once, 88 km/h dies at once / dies at once
-C likely: 5160 kg, on the hitch 15.0% = 1706 lb, truck payload needed 2169 lb, axles 5.52 m, one axle at 60% 5802 lb, worst tyre 3191 lb, tips at 0.63 g; swing 105 km/h 5.5% / 6.4%, 88 km/h 1.4% / 1.5%
-C likely: 5160 kg, on the hitch 17.0% = 1934 lb, truck payload needed 2397 lb, axles 5.67 m, one axle at 60% 5665 lb, worst tyre 3116 lb, tips at 0.63 g; swing 105 km/h 1.9% / 2.2%, 88 km/h 0.5% / 0.6%
-C likely: 5160 kg, on the hitch 19.0% = 2162 lb, truck payload needed 2624 lb, axles 5.83 m, one axle at 60% 5529 lb, worst tyre 3041 lb, tips at 0.62 g; swing 105 km/h 0.6% / 0.7%, 88 km/h 0.2% / 0.2%
-C likely: 5160 kg, on the hitch 21.0% = 2389 lb, truck payload needed 2852 lb, axles 5.99 m, one axle at 60% 5392 lb, worst tyre 2966 lb, tips at 0.62 g; swing 105 km/h 0.2% / 0.2%, 88 km/h 0.0% / 0.1%
-C likely: 5160 kg, on the hitch 25.0% = 2844 lb, truck payload needed 3307 lb, axles 6.35 m, one axle at 60% 5119 lb, worst tyre 2816 lb, tips at 0.60 g; swing 105 km/h 0.0% / 0.0%, 88 km/h 0.0% / 0.0%
-C cap: 5670 kg, on the hitch 15.0% = 1875 lb, truck payload needed 2338 lb, axles 5.59 m, one axle at 60% 6375 lb, worst tyre 3506 lb, tips at 0.65 g; swing 105 km/h 3.9% / 4.5%, 88 km/h 0.9% / 1.1%
-C cap: 5670 kg, on the hitch 17.0% = 2125 lb, truck payload needed 2588 lb, axles 5.74 m, one axle at 60% 6225 lb, worst tyre 3424 lb, tips at 0.64 g; swing 105 km/h 1.2% / 1.4%, 88 km/h 0.3% / 0.3%
+C likely: 5178 kg, on the hitch 15.0% = 1712 lb, truck payload needed 2175 lb, axles 5.52 m, one axle at 60% 5822 lb, worst tyre 3202 lb, tips at 0.63 g; swing 105 km/h 5.5% / 6.4%, 88 km/h 1.4% / 1.6%
+C likely: 5178 kg, on the hitch 17.0% = 1941 lb, truck payload needed 2404 lb, axles 5.67 m, one axle at 60% 5685 lb, worst tyre 3127 lb, tips at 0.63 g; swing 105 km/h 1.9% / 2.2%, 88 km/h 0.5% / 0.6%
+C likely: 5178 kg, on the hitch 19.0% = 2169 lb, truck payload needed 2632 lb, axles 5.83 m, one axle at 60% 5548 lb, worst tyre 3051 lb, tips at 0.62 g; swing 105 km/h 0.6% / 0.7%, 88 km/h 0.2% / 0.2%
+C likely: 5178 kg, on the hitch 21.0% = 2397 lb, truck payload needed 2860 lb, axles 5.99 m, one axle at 60% 5411 lb, worst tyre 2976 lb, tips at 0.62 g; swing 105 km/h 0.2% / 0.2%, 88 km/h 0.0% / 0.1%
+C likely: 5178 kg, on the hitch 25.0% = 2854 lb, truck payload needed 3317 lb, axles 6.35 m, one axle at 60% 5137 lb, worst tyre 2825 lb, tips at 0.61 g; swing 105 km/h 0.0% / 0.0%, 88 km/h 0.0% / 0.0%
+C cap: 5670 kg, on the hitch 15.0% = 1875 lb, truck payload needed 2338 lb, axles 5.59 m, one axle at 60% 6375 lb, worst tyre 3506 lb, tips at 0.65 g; swing 105 km/h 3.9% / 4.5%, 88 km/h 1.0% / 1.1%
+C cap: 5670 kg, on the hitch 17.0% = 2125 lb, truck payload needed 2588 lb, axles 5.74 m, one axle at 60% 6225 lb, worst tyre 3424 lb, tips at 0.64 g; swing 105 km/h 1.2% / 1.4%, 88 km/h 0.3% / 0.4%
 C cap: 5670 kg, on the hitch 19.0% = 2375 lb, truck payload needed 2838 lb, axles 5.89 m, one axle at 60% 6075 lb, worst tyre 3341 lb, tips at 0.64 g; swing 105 km/h 0.3% / 0.4%, 88 km/h 0.1% / 0.1%
 C cap: 5670 kg, on the hitch 21.0% = 2625 lb, truck payload needed 3088 lb, axles 6.06 m, one axle at 60% 5925 lb, worst tyre 3259 lb, tips at 0.63 g; swing 105 km/h 0.1% / 0.1%, 88 km/h 0.0% / 0.0%
-C cap: 5670 kg, on the hitch 25.0% = 3125 lb, truck payload needed 3588 lb, axles 6.42 m, one axle at 60% 5625 lb, worst tyre 3094 lb, tips at 0.62 g; swing 105 km/h 0.0% / 0.0%, 88 km/h dies at once / dies at once
-D likely: 5266 kg, on the hitch 15.0% = 1741 lb, truck payload needed 2204 lb, axles 5.91 m, one axle at 60% 5921 lb, worst tyre 3256 lb, tips at 0.63 g; swing 105 km/h 6.6% / 7.7%, 88 km/h 1.4% / 1.7%
-D likely: 5266 kg, on the hitch 17.0% = 1974 lb, truck payload needed 2437 lb, axles 6.07 m, one axle at 60% 5782 lb, worst tyre 3180 lb, tips at 0.62 g; swing 105 km/h 2.3% / 2.7%, 88 km/h 0.5% / 0.6%
-D likely: 5266 kg, on the hitch 19.0% = 2206 lb, truck payload needed 2669 lb, axles 6.23 m, one axle at 60% 5642 lb, worst tyre 3103 lb, tips at 0.62 g; swing 105 km/h 0.7% / 0.9%, 88 km/h 0.2% / 0.2%
-D likely: 5266 kg, on the hitch 21.0% = 2438 lb, truck payload needed 2901 lb, axles 6.41 m, one axle at 60% 5503 lb, worst tyre 3027 lb, tips at 0.61 g; swing 105 km/h 0.2% / 0.3%, 88 km/h 0.0% / 0.1%
-D likely: 5266 kg, on the hitch 25.0% = 2902 lb, truck payload needed 3365 lb, axles 6.79 m, one axle at 60% 5224 lb, worst tyre 2873 lb, tips at 0.60 g; swing 105 km/h 0.0% / 0.0%, 88 km/h 0.0% / 0.0%
-D cap: 5670 kg, on the hitch 15.0% = 1875 lb, truck payload needed 2338 lb, axles 5.97 m, one axle at 60% 6375 lb, worst tyre 3506 lb, tips at 0.64 g; swing 105 km/h 5.1% / 5.9%, 88 km/h 1.1% / 1.3%
-D cap: 5670 kg, on the hitch 17.0% = 2125 lb, truck payload needed 2588 lb, axles 6.13 m, one axle at 60% 6225 lb, worst tyre 3424 lb, tips at 0.63 g; swing 105 km/h 1.6% / 1.9%, 88 km/h 0.4% / 0.4%
+C cap: 5670 kg, on the hitch 25.0% = 3125 lb, truck payload needed 3588 lb, axles 6.41 m, one axle at 60% 5625 lb, worst tyre 3094 lb, tips at 0.62 g; swing 105 km/h 0.0% / 0.0%, 88 km/h dies at once / dies at once
+D likely: 5284 kg, on the hitch 15.0% = 1747 lb, truck payload needed 2210 lb, axles 5.91 m, one axle at 60% 5941 lb, worst tyre 3267 lb, tips at 0.63 g; swing 105 km/h 6.6% / 7.8%, 88 km/h 1.5% / 1.7%
+D likely: 5284 kg, on the hitch 17.0% = 1980 lb, truck payload needed 2443 lb, axles 6.07 m, one axle at 60% 5801 lb, worst tyre 3191 lb, tips at 0.63 g; swing 105 km/h 2.3% / 2.7%, 88 km/h 0.5% / 0.6%
+D likely: 5284 kg, on the hitch 19.0% = 2213 lb, truck payload needed 2676 lb, axles 6.23 m, one axle at 60% 5661 lb, worst tyre 3114 lb, tips at 0.62 g; swing 105 km/h 0.7% / 0.9%, 88 km/h 0.2% / 0.2%
+D likely: 5284 kg, on the hitch 21.0% = 2446 lb, truck payload needed 2909 lb, axles 6.41 m, one axle at 60% 5521 lb, worst tyre 3037 lb, tips at 0.61 g; swing 105 km/h 0.2% / 0.3%, 88 km/h 0.0% / 0.1%
+D likely: 5284 kg, on the hitch 25.0% = 2912 lb, truck payload needed 3375 lb, axles 6.79 m, one axle at 60% 5242 lb, worst tyre 2883 lb, tips at 0.60 g; swing 105 km/h 0.0% / 0.0%, 88 km/h 0.0% / 0.0%
+D cap: 5670 kg, on the hitch 15.0% = 1875 lb, truck payload needed 2338 lb, axles 5.96 m, one axle at 60% 6375 lb, worst tyre 3506 lb, tips at 0.64 g; swing 105 km/h 5.2% / 6.0%, 88 km/h 1.1% / 1.3%
+D cap: 5670 kg, on the hitch 17.0% = 2125 lb, truck payload needed 2588 lb, axles 6.12 m, one axle at 60% 6225 lb, worst tyre 3424 lb, tips at 0.64 g; swing 105 km/h 1.7% / 1.9%, 88 km/h 0.4% / 0.4%
 D cap: 5670 kg, on the hitch 19.0% = 2375 lb, truck payload needed 2838 lb, axles 6.29 m, one axle at 60% 6075 lb, worst tyre 3341 lb, tips at 0.63 g; swing 105 km/h 0.5% / 0.6%, 88 km/h 0.1% / 0.1%
-D cap: 5670 kg, on the hitch 21.0% = 2625 lb, truck payload needed 3088 lb, axles 6.47 m, one axle at 60% 5925 lb, worst tyre 3259 lb, tips at 0.62 g; swing 105 km/h 0.1% / 0.1%, 88 km/h 0.0% / 0.0%
+D cap: 5670 kg, on the hitch 21.0% = 2625 lb, truck payload needed 3088 lb, axles 6.46 m, one axle at 60% 5925 lb, worst tyre 3259 lb, tips at 0.62 g; swing 105 km/h 0.1% / 0.1%, 88 km/h 0.0% / 0.0%
 D cap: 5670 kg, on the hitch 25.0% = 3125 lb, truck payload needed 3588 lb, axles 6.85 m, one axle at 60% 5625 lb, worst tyre 3094 lb, tips at 0.61 g; swing 105 km/h 0.0% / 0.0%, 88 km/h dies at once / dies at once
 
 heights over the truck bed, mm: {"neck_underside": 1624, "loft_floor": 1900.0, "for_neck_and_floor": 276, "headroom": 1377}

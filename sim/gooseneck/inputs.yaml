@@ -20,13 +20,13 @@ frame:                            # kg. The present frame is 420: rails 120, ton
   tongue_parts: 76                # legs, coupler and nose plates, tongue jack: gone on a gooseneck
   stronger_mounts: 18             # hangers, web plates and angles for a quarter more load
   coupler: {ball: 5, pin: 36}     # extra for a bigger ball coupler; adjustable gooseneck coupler
-  neck_cross: 35                  # cross-members of the neck
+  neck_cross: 66                  # pin beam and three light cross-members, raised from 35 to what neck_frame.py needs with its laps and gussets
   neck_corners: 65                # gussets, bolted joints between steel neck and aluminium rails, and cover plates that raise the corner's section 1.6 times: gusset welds are about class 50, cross-member welds 80 (classes ASSUMED)
   landing_jacks: 40               # two drop legs instead of the tongue jack
-  neck_lap: 2.4                   # m of each neck beam besides the neck itself: riser and lap on the rail
-  spread_low_high: [0.85, 1.23]   # as the present chassis range, 660 to 955 of 775 kg
+  neck_lap: 2.05                  # m of each neck beam besides the neck itself: riser and lap on the rail
+  spread_low_high: [0.85, 1.23]   # as the present chassis range, 660 to 955 of 775 kg; neck_frame.py narrows it part by part
   uneven_rails: 1.10
-running: {two 7000 lb axles with brakes: 290, four 16 in wheels with tyres: 120, small parts: 5}    # present: 355 kg in all with 6,000 lb axles
+running: {two 7000 lb axles with brakes: 290, four 16 in wheels with tyres: 120, small parts and brakes that cannot lock: 10}    # present: 355 kg in all with 6,000 lb axles
 rails:                            # d, b, tf, tw in mm, two per house. Handbook sizes from memory
   aluminium channel 10 in, 6.1 lb/ft:  {mat: aluminium, kind: channel, d: 254, b: 89, tf: 10.4, tw: 6.35}
   aluminium channel 10 in, 8.4 lb/ft:  {mat: aluminium, kind: channel, d: 254, b: 108, tf: 12.7, tw: 7.9}

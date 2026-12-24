@@ -3,67 +3,67 @@
   {
    "option": "A bumper-pull, made stronger",
    "mass": "likely",
-   "kg": 4549,
+   "kg": 4554,
    "share": 0.1,
-   "hitch_lb": 1003,
-   "payload_lb": 1466,
-   "axle_m": 5.62,
-   "axle60_lb": 5416,
-   "tyre_lb": 2979,
+   "hitch_lb": 1004,
+   "payload_lb": 1467,
+   "axle_m": 5.63,
+   "axle60_lb": 5422,
+   "tyre_lb": 2982,
    "tip_g": 0.65,
    "swing": {
-    "105": 0.0719,
-    "88": 0.016,
-    "|rear105": 0.0951,
-    "|rear88": 0.0204
+    "105": 0.0714,
+    "88": 0.0159,
+    "|rear105": 0.0944,
+    "|rear88": 0.0203
    }
   },
   {
    "option": "A bumper-pull, made stronger",
    "mass": "likely",
-   "kg": 4549,
+   "kg": 4554,
    "share": 0.115,
-   "hitch_lb": 1153,
-   "payload_lb": 1616,
+   "hitch_lb": 1155,
+   "payload_lb": 1618,
    "axle_m": 5.73,
-   "axle60_lb": 5325,
-   "tyre_lb": 2929,
+   "axle60_lb": 5331,
+   "tyre_lb": 2932,
    "tip_g": 0.64,
    "swing": {
-    "105": 0.023,
-    "88": 0.0054,
-    "|rear105": 0.0304,
-    "|rear88": 0.007
+    "105": 0.0228,
+    "88": 0.0053,
+    "|rear105": 0.0302,
+    "|rear88": 0.0069
    }
   },
   {
    "option": "A bumper-pull, made stronger",
    "mass": "likely",
-   "kg": 4549,
+   "kg": 4554,
    "share": 0.13,
-   "hitch_lb": 1304,
-   "payload_lb": 1767,
+   "hitch_lb": 1305,
+   "payload_lb": 1768,
    "axle_m": 5.84,
-   "axle60_lb": 5235,
-   "tyre_lb": 2879,
+   "axle60_lb": 5241,
+   "tyre_lb": 2882,
    "tip_g": 0.63,
    "swing": {
-    "105": 0.0066,
+    "105": 0.0065,
     "88": 0.0016,
-    "|rear105": 0.009,
+    "|rear105": 0.0089,
     "|rear88": 0.0021
    }
   },
   {
    "option": "A bumper-pull, made stronger",
    "mass": "likely",
-   "kg": 4549,
+   "kg": 4554,
    "share": 0.15,
-   "hitch_lb": 1504,
-   "payload_lb": 1967,
+   "hitch_lb": 1506,
+   "payload_lb": 1969,
    "axle_m": 6.0,
-   "axle60_lb": 5115,
-   "tyre_lb": 2813,
+   "axle60_lb": 5120,
+   "tyre_lb": 2816,
    "tip_g": 0.62,
    "swing": {
     "105": 0.0008,
@@ -84,10 +84,10 @@
    "tyre_lb": 3713,
    "tip_g": 0.67,
    "swing": {
-    "105": 0.0694,
-    "88": 0.0151,
-    "|rear105": 0.0901,
-    "|rear88": 0.019
+    "105": 0.0689,
+    "88": 0.015,
+    "|rear105": 0.0895,
+    "|rear88": 0.0189
    }
   },
   {
@@ -102,9 +102,9 @@
    "tyre_lb": 3651,
    "tip_g": 0.66,
    "swing": {
-    "105": 0.0178,
+    "105": 0.0176,
     "88": 0.0041,
-    "|rear105": 0.0233,
+    "|rear105": 0.0231,
     "|rear88": 0.0053
    }
   },
@@ -120,9 +120,9 @@
    "tyre_lb": 3589,
    "tip_g": 0.65,
    "swing": {
-    "105": 0.0038,
+    "105": 0.0037,
     "88": 0.0009,
-    "|rear105": 0.0052,
+    "|rear105": 0.0051,
     "|rear88": 0.0012
    }
   },
@@ -147,139 +147,139 @@
   {
    "option": "A bumper-pull, made stronger",
    "mass": "likely, heavy-duty truck",
-   "kg": 4549,
+   "kg": 4554,
    "share": 0.1,
-   "hitch_lb": 1003,
-   "payload_lb": 1466,
-   "axle_m": 5.62,
-   "axle60_lb": 5416,
-   "tyre_lb": 2979,
+   "hitch_lb": 1004,
+   "payload_lb": 1467,
+   "axle_m": 5.63,
+   "axle60_lb": 5422,
+   "tyre_lb": 2982,
    "tip_g": 0.65,
    "swing": {
-    "105": 0.065,
-    "88": 0.0152,
-    "|rear105": 0.0849,
-    "|rear88": 0.0193
+    "105": 0.0645,
+    "88": 0.0151,
+    "|rear105": 0.0843,
+    "|rear88": 0.0191
    }
   },
   {
    "option": "A bumper-pull, made stronger",
    "mass": "likely, heavy-duty truck",
-   "kg": 4549,
+   "kg": 4554,
    "share": 0.115,
-   "hitch_lb": 1153,
-   "payload_lb": 1616,
+   "hitch_lb": 1155,
+   "payload_lb": 1618,
    "axle_m": 5.73,
-   "axle60_lb": 5325,
-   "tyre_lb": 2929,
+   "axle60_lb": 5331,
+   "tyre_lb": 2932,
    "tip_g": 0.64,
    "swing": {
-    "105": 0.0214,
+    "105": 0.0213,
     "88": 0.0052,
-    "|rear105": 0.0282,
+    "|rear105": 0.0279,
     "|rear88": 0.0067
    }
   },
   {
    "option": "A bumper-pull, made stronger",
    "mass": "likely, heavy-duty truck",
-   "kg": 4549,
+   "kg": 4554,
    "share": 0.13,
-   "hitch_lb": 1304,
-   "payload_lb": 1767,
+   "hitch_lb": 1305,
+   "payload_lb": 1768,
    "axle_m": 5.84,
-   "axle60_lb": 5235,
-   "tyre_lb": 2879,
+   "axle60_lb": 5241,
+   "tyre_lb": 2882,
    "tip_g": 0.63,
    "swing": {
-    "105": 0.0064,
+    "105": 0.0063,
     "88": 0.0016,
-    "|rear105": 0.0087,
+    "|rear105": 0.0086,
     "|rear88": 0.0021
    }
   },
   {
    "option": "A bumper-pull, made stronger",
    "mass": "likely, heavy-duty truck",
-   "kg": 4549,
+   "kg": 4554,
    "share": 0.15,
-   "hitch_lb": 1504,
-   "payload_lb": 1967,
+   "hitch_lb": 1506,
+   "payload_lb": 1969,
    "axle_m": 6.0,
-   "axle60_lb": 5115,
-   "tyre_lb": 2813,
+   "axle60_lb": 5120,
+   "tyre_lb": 2816,
    "tip_g": 0.62,
    "swing": {
     "105": 0.0009,
     "88": 0.0002,
     "|rear105": 0.0013,
-    "|rear88": 0.0004
+    "|rear88": 0.0003
    }
   },
   {
    "option": "E bumper-pull, longer body",
    "mass": "likely",
-   "kg": 4732,
+   "kg": 4737,
    "share": 0.1,
-   "hitch_lb": 1043,
-   "payload_lb": 1506,
+   "hitch_lb": 1044,
+   "payload_lb": 1507,
    "axle_m": 6.33,
-   "axle60_lb": 5634,
-   "tyre_lb": 3099,
+   "axle60_lb": 5640,
+   "tyre_lb": 3102,
    "tip_g": 0.64,
    "swing": {
-    "105": 0.1411,
-    "88": 0.0233,
-    "|rear105": 0.1972,
-    "|rear88": 0.0302
+    "105": 0.14,
+    "88": 0.0231,
+    "|rear105": 0.1956,
+    "|rear88": 0.03
    }
   },
   {
    "option": "E bumper-pull, longer body",
    "mass": "likely",
-   "kg": 4732,
+   "kg": 4737,
    "share": 0.115,
-   "hitch_lb": 1200,
-   "payload_lb": 1663,
-   "axle_m": 6.44,
-   "axle60_lb": 5540,
-   "tyre_lb": 3047,
+   "hitch_lb": 1201,
+   "payload_lb": 1664,
+   "axle_m": 6.45,
+   "axle60_lb": 5546,
+   "tyre_lb": 3050,
    "tip_g": 0.63,
    "swing": {
-    "105": 0.0429,
+    "105": 0.0425,
     "88": 0.0078,
-    "|rear105": 0.058,
-    "|rear88": 0.0103
+    "|rear105": 0.0575,
+    "|rear88": 0.0102
    }
   },
   {
    "option": "E bumper-pull, longer body",
    "mass": "likely",
-   "kg": 4732,
+   "kg": 4737,
    "share": 0.13,
-   "hitch_lb": 1356,
-   "payload_lb": 1819,
+   "hitch_lb": 1358,
+   "payload_lb": 1821,
    "axle_m": 6.57,
-   "axle60_lb": 5446,
-   "tyre_lb": 2995,
+   "axle60_lb": 5452,
+   "tyre_lb": 2998,
    "tip_g": 0.62,
    "swing": {
-    "105": 0.0128,
-    "88": 0.0024,
-    "|rear105": 0.0175,
+    "105": 0.0127,
+    "88": 0.0023,
+    "|rear105": 0.0174,
     "|rear88": 0.0032
    }
   },
   {
    "option": "E bumper-pull, longer body",
    "mass": "likely",
-   "kg": 4732,
+   "kg": 4737,
    "share": 0.15,
-   "hitch_lb": 1565,
-   "payload_lb": 2028,
+   "hitch_lb": 1567,
+   "payload_lb": 2030,
    "axle_m": 6.74,
-   "axle60_lb": 5321,
-   "tyre_lb": 2926,
+   "axle60_lb": 5326,
+   "tyre_lb": 2930,
    "tip_g": 0.61,
    "swing": {
     "105": 0.002,
@@ -300,10 +300,10 @@
    "tyre_lb": 3713,
    "tip_g": 0.66,
    "swing": {
-    "105": 0.1526,
-    "88": 0.0242,
-    "|rear105": 0.2103,
-    "|rear88": 0.031
+    "105": 0.1514,
+    "88": 0.0241,
+    "|rear105": 0.2085,
+    "|rear88": 0.0308
    }
   },
   {
@@ -318,10 +318,10 @@
    "tyre_lb": 3651,
    "tip_g": 0.65,
    "swing": {
-    "105": 0.0388,
-    "88": 0.007,
-    "|rear105": 0.0517,
-    "|rear88": 0.0091
+    "105": 0.0385,
+    "88": 0.0069,
+    "|rear105": 0.0513,
+    "|rear88": 0.009
    }
   },
   {
@@ -334,11 +334,11 @@
    "axle_m": 6.59,
    "axle60_lb": 6525,
    "tyre_lb": 3589,
-   "tip_g": 0.64,
+   "tip_g": 0.65,
    "swing": {
     "105": 0.0095,
     "88": 0.0017,
-    "|rear105": 0.013,
+    "|rear105": 0.0129,
     "|rear88": 0.0023
    }
   },
@@ -363,107 +363,107 @@
   {
    "option": "E bumper-pull, longer body",
    "mass": "likely, heavy-duty truck",
-   "kg": 4732,
+   "kg": 4737,
    "share": 0.1,
-   "hitch_lb": 1043,
-   "payload_lb": 1506,
+   "hitch_lb": 1044,
+   "payload_lb": 1507,
    "axle_m": 6.33,
-   "axle60_lb": 5634,
-   "tyre_lb": 3099,
+   "axle60_lb": 5640,
+   "tyre_lb": 3102,
    "tip_g": 0.64,
    "swing": {
-    "105": 0.1188,
-    "88": 0.0213,
-    "|rear105": 0.1615,
-    "|rear88": 0.0274
+    "105": 0.1179,
+    "88": 0.0211,
+    "|rear105": 0.1603,
+    "|rear88": 0.0272
    }
   },
   {
    "option": "E bumper-pull, longer body",
    "mass": "likely, heavy-duty truck",
-   "kg": 4732,
+   "kg": 4737,
    "share": 0.115,
-   "hitch_lb": 1200,
-   "payload_lb": 1663,
-   "axle_m": 6.44,
-   "axle60_lb": 5540,
-   "tyre_lb": 3047,
+   "hitch_lb": 1201,
+   "payload_lb": 1664,
+   "axle_m": 6.45,
+   "axle60_lb": 5546,
+   "tyre_lb": 3050,
    "tip_g": 0.63,
    "swing": {
-    "105": 0.0381,
-    "88": 0.0073,
-    "|rear105": 0.0509,
+    "105": 0.0378,
+    "88": 0.0072,
+    "|rear105": 0.0505,
     "|rear88": 0.0095
    }
   },
   {
    "option": "E bumper-pull, longer body",
    "mass": "likely, heavy-duty truck",
-   "kg": 4732,
+   "kg": 4737,
    "share": 0.13,
-   "hitch_lb": 1356,
-   "payload_lb": 1819,
+   "hitch_lb": 1358,
+   "payload_lb": 1821,
    "axle_m": 6.57,
-   "axle60_lb": 5446,
-   "tyre_lb": 2995,
+   "axle60_lb": 5452,
+   "tyre_lb": 2998,
    "tip_g": 0.62,
    "swing": {
-    "105": 0.0119,
+    "105": 0.0118,
     "88": 0.0023,
-    "|rear105": 0.0161,
-    "|rear88": 0.0031
+    "|rear105": 0.0159,
+    "|rear88": 0.003
    }
   },
   {
    "option": "E bumper-pull, longer body",
    "mass": "likely, heavy-duty truck",
-   "kg": 4732,
+   "kg": 4737,
    "share": 0.15,
-   "hitch_lb": 1565,
-   "payload_lb": 2028,
+   "hitch_lb": 1567,
+   "payload_lb": 2030,
    "axle_m": 6.74,
-   "axle60_lb": 5321,
-   "tyre_lb": 2926,
+   "axle60_lb": 5326,
+   "tyre_lb": 2930,
    "tip_g": 0.61,
    "swing": {
     "105": 0.002,
     "88": 0.0004,
     "|rear105": 0.0029,
-    "|rear88": 0.0006
+    "|rear88": 0.0005
    }
   },
   {
    "option": "B gooseneck, open neck",
    "mass": "likely",
-   "kg": 4924,
+   "kg": 4942,
    "share": 0.15,
-   "hitch_lb": 1628,
-   "payload_lb": 2091,
-   "axle_m": 6.02,
-   "axle60_lb": 5536,
-   "tyre_lb": 3045,
+   "hitch_lb": 1634,
+   "payload_lb": 2097,
+   "axle_m": 6.01,
+   "axle60_lb": 5556,
+   "tyre_lb": 3056,
    "tip_g": 0.66,
    "swing": {
-    "105": 0.0068,
-    "88": 0.0019,
-    "|rear105": 0.0082,
+    "105": 0.0069,
+    "88": 0.002,
+    "|rear105": 0.0083,
     "|rear88": 0.0023
    }
   },
   {
    "option": "B gooseneck, open neck",
    "mass": "likely",
-   "kg": 4924,
+   "kg": 4942,
    "share": 0.17,
-   "hitch_lb": 1845,
-   "payload_lb": 2308,
-   "axle_m": 6.18,
-   "axle60_lb": 5406,
-   "tyre_lb": 2973,
+   "hitch_lb": 1852,
+   "payload_lb": 2315,
+   "axle_m": 6.17,
+   "axle60_lb": 5425,
+   "tyre_lb": 2984,
    "tip_g": 0.65,
    "swing": {
     "105": 0.0019,
-    "88": 0.0005,
+    "88": 0.0006,
     "|rear105": 0.0023,
     "|rear88": 0.0007
    }
@@ -471,13 +471,13 @@
   {
    "option": "B gooseneck, open neck",
    "mass": "likely",
-   "kg": 4924,
+   "kg": 4942,
    "share": 0.19,
-   "hitch_lb": 2063,
-   "payload_lb": 2525,
-   "axle_m": 6.35,
-   "axle60_lb": 5276,
-   "tyre_lb": 2902,
+   "hitch_lb": 2070,
+   "payload_lb": 2533,
+   "axle_m": 6.34,
+   "axle60_lb": 5295,
+   "tyre_lb": 2912,
    "tip_g": 0.65,
    "swing": {
     "105": 0.0004,
@@ -489,13 +489,13 @@
   {
    "option": "B gooseneck, open neck",
    "mass": "likely",
-   "kg": 4924,
+   "kg": 4942,
    "share": 0.21,
-   "hitch_lb": 2280,
-   "payload_lb": 2743,
-   "axle_m": 6.53,
-   "axle60_lb": 5145,
-   "tyre_lb": 2830,
+   "hitch_lb": 2288,
+   "payload_lb": 2751,
+   "axle_m": 6.52,
+   "axle60_lb": 5164,
+   "tyre_lb": 2840,
    "tip_g": 0.64,
    "swing": {
     "105": 0.0001,
@@ -507,13 +507,13 @@
   {
    "option": "B gooseneck, open neck",
    "mass": "likely",
-   "kg": 4924,
+   "kg": 4942,
    "share": 0.25,
-   "hitch_lb": 2714,
-   "payload_lb": 3177,
+   "hitch_lb": 2724,
+   "payload_lb": 3187,
    "axle_m": 6.92,
-   "axle60_lb": 4885,
-   "tyre_lb": 2687,
+   "axle60_lb": 4902,
+   "tyre_lb": 2696,
    "tip_g": 0.63,
    "swing": {
     "105": null,
@@ -529,14 +529,14 @@
    "share": 0.15,
    "hitch_lb": 1875,
    "payload_lb": 2338,
-   "axle_m": 6.06,
+   "axle_m": 6.05,
    "axle60_lb": 6375,
    "tyre_lb": 3506,
    "tip_g": 0.68,
    "swing": {
-    "105": 0.0045,
+    "105": 0.0046,
     "88": 0.0013,
-    "|rear105": 0.0054,
+    "|rear105": 0.0055,
     "|rear88": 0.0015
    }
   },
@@ -547,7 +547,7 @@
    "share": 0.17,
    "hitch_lb": 2125,
    "payload_lb": 2588,
-   "axle_m": 6.22,
+   "axle_m": 6.21,
    "axle60_lb": 6225,
    "tyre_lb": 3424,
    "tip_g": 0.67,
@@ -615,52 +615,52 @@
   {
    "option": "C gooseneck, bed over truck, 8.6 m",
    "mass": "likely",
-   "kg": 5160,
+   "kg": 5178,
    "share": 0.15,
-   "hitch_lb": 1706,
-   "payload_lb": 2169,
+   "hitch_lb": 1712,
+   "payload_lb": 2175,
    "axle_m": 5.52,
-   "axle60_lb": 5802,
-   "tyre_lb": 3191,
+   "axle60_lb": 5822,
+   "tyre_lb": 3202,
    "tip_g": 0.63,
    "swing": {
-    "105": 0.0551,
+    "105": 0.0554,
     "88": 0.0136,
-    "|rear105": 0.0637,
-    "|rear88": 0.0155
+    "|rear105": 0.0641,
+    "|rear88": 0.0156
    }
   },
   {
    "option": "C gooseneck, bed over truck, 8.6 m",
    "mass": "likely",
-   "kg": 5160,
+   "kg": 5178,
    "share": 0.17,
-   "hitch_lb": 1934,
-   "payload_lb": 2397,
+   "hitch_lb": 1941,
+   "payload_lb": 2404,
    "axle_m": 5.67,
-   "axle60_lb": 5665,
-   "tyre_lb": 3116,
+   "axle60_lb": 5685,
+   "tyre_lb": 3127,
    "tip_g": 0.63,
    "swing": {
-    "105": 0.0191,
+    "105": 0.0192,
     "88": 0.0048,
-    "|rear105": 0.0222,
+    "|rear105": 0.0223,
     "|rear88": 0.0055
    }
   },
   {
    "option": "C gooseneck, bed over truck, 8.6 m",
    "mass": "likely",
-   "kg": 5160,
+   "kg": 5178,
    "share": 0.19,
-   "hitch_lb": 2162,
-   "payload_lb": 2624,
+   "hitch_lb": 2169,
+   "payload_lb": 2632,
    "axle_m": 5.83,
-   "axle60_lb": 5529,
-   "tyre_lb": 3041,
+   "axle60_lb": 5548,
+   "tyre_lb": 3051,
    "tip_g": 0.62,
    "swing": {
-    "105": 0.006,
+    "105": 0.0061,
     "88": 0.0015,
     "|rear105": 0.0071,
     "|rear88": 0.0018
@@ -669,13 +669,13 @@
   {
    "option": "C gooseneck, bed over truck, 8.6 m",
    "mass": "likely",
-   "kg": 5160,
+   "kg": 5178,
    "share": 0.21,
-   "hitch_lb": 2389,
-   "payload_lb": 2852,
+   "hitch_lb": 2397,
+   "payload_lb": 2860,
    "axle_m": 5.99,
-   "axle60_lb": 5392,
-   "tyre_lb": 2966,
+   "axle60_lb": 5411,
+   "tyre_lb": 2976,
    "tip_g": 0.62,
    "swing": {
     "105": 0.0016,
@@ -687,14 +687,14 @@
   {
    "option": "C gooseneck, bed over truck, 8.6 m",
    "mass": "likely",
-   "kg": 5160,
+   "kg": 5178,
    "share": 0.25,
-   "hitch_lb": 2844,
-   "payload_lb": 3307,
+   "hitch_lb": 2854,
+   "payload_lb": 3317,
    "axle_m": 6.35,
-   "axle60_lb": 5119,
-   "tyre_lb": 2816,
-   "tip_g": 0.6,
+   "axle60_lb": 5137,
+   "tyre_lb": 2825,
+   "tip_g": 0.61,
    "swing": {
     "105": 0.0001,
     "88": 0.0,
@@ -714,10 +714,10 @@
    "tyre_lb": 3506,
    "tip_g": 0.65,
    "swing": {
-    "105": 0.0387,
-    "88": 0.0094,
-    "|rear105": 0.0446,
-    "|rear88": 0.0108
+    "105": 0.0395,
+    "88": 0.0096,
+    "|rear105": 0.0455,
+    "|rear88": 0.011
    }
   },
   {
@@ -732,10 +732,10 @@
    "tyre_lb": 3424,
    "tip_g": 0.64,
    "swing": {
-    "105": 0.0121,
+    "105": 0.0123,
     "88": 0.003,
-    "|rear105": 0.014,
-    "|rear88": 0.0034
+    "|rear105": 0.0143,
+    "|rear88": 0.0035
    }
   },
   {
@@ -750,9 +750,9 @@
    "tyre_lb": 3341,
    "tip_g": 0.64,
    "swing": {
-    "105": 0.0033,
+    "105": 0.0034,
     "88": 0.0008,
-    "|rear105": 0.0039,
+    "|rear105": 0.004,
     "|rear88": 0.001
    }
   },
@@ -768,10 +768,10 @@
    "tyre_lb": 3259,
    "tip_g": 0.63,
    "swing": {
-    "105": 0.0007,
+    "105": 0.0008,
     "88": 0.0002,
     "|rear105": 0.0009,
-    "|rear88": 0.0002
+    "|rear88": 0.0003
    }
   },
   {
@@ -781,7 +781,7 @@
    "share": 0.25,
    "hitch_lb": 3125,
    "payload_lb": 3588,
-   "axle_m": 6.42,
+   "axle_m": 6.41,
    "axle60_lb": 5625,
    "tyre_lb": 3094,
    "tip_g": 0.62,
@@ -795,52 +795,52 @@
   {
    "option": "D gooseneck, bed over truck, long",
    "mass": "likely",
-   "kg": 5266,
+   "kg": 5284,
    "share": 0.15,
-   "hitch_lb": 1741,
-   "payload_lb": 2204,
+   "hitch_lb": 1747,
+   "payload_lb": 2210,
    "axle_m": 5.91,
-   "axle60_lb": 5921,
-   "tyre_lb": 3256,
+   "axle60_lb": 5941,
+   "tyre_lb": 3267,
    "tip_g": 0.63,
    "swing": {
-    "105": 0.0658,
-    "88": 0.0145,
-    "|rear105": 0.0771,
-    "|rear88": 0.0167
+    "105": 0.0663,
+    "88": 0.0146,
+    "|rear105": 0.0776,
+    "|rear88": 0.0168
    }
   },
   {
    "option": "D gooseneck, bed over truck, long",
    "mass": "likely",
-   "kg": 5266,
+   "kg": 5284,
    "share": 0.17,
-   "hitch_lb": 1974,
-   "payload_lb": 2437,
+   "hitch_lb": 1980,
+   "payload_lb": 2443,
    "axle_m": 6.07,
-   "axle60_lb": 5782,
-   "tyre_lb": 3180,
-   "tip_g": 0.62,
+   "axle60_lb": 5801,
+   "tyre_lb": 3191,
+   "tip_g": 0.63,
    "swing": {
-    "105": 0.0227,
+    "105": 0.0229,
     "88": 0.0051,
-    "|rear105": 0.0266,
+    "|rear105": 0.0268,
     "|rear88": 0.0059
    }
   },
   {
    "option": "D gooseneck, bed over truck, long",
    "mass": "likely",
-   "kg": 5266,
+   "kg": 5284,
    "share": 0.19,
-   "hitch_lb": 2206,
-   "payload_lb": 2669,
+   "hitch_lb": 2213,
+   "payload_lb": 2676,
    "axle_m": 6.23,
-   "axle60_lb": 5642,
-   "tyre_lb": 3103,
+   "axle60_lb": 5661,
+   "tyre_lb": 3114,
    "tip_g": 0.62,
    "swing": {
-    "105": 0.0073,
+    "105": 0.0074,
     "88": 0.0016,
     "|rear105": 0.0087,
     "|rear88": 0.0019
@@ -849,13 +849,13 @@
   {
    "option": "D gooseneck, bed over truck, long",
    "mass": "likely",
-   "kg": 5266,
+   "kg": 5284,
    "share": 0.21,
-   "hitch_lb": 2438,
-   "payload_lb": 2901,
+   "hitch_lb": 2446,
+   "payload_lb": 2909,
    "axle_m": 6.41,
-   "axle60_lb": 5503,
-   "tyre_lb": 3027,
+   "axle60_lb": 5521,
+   "tyre_lb": 3037,
    "tip_g": 0.61,
    "swing": {
     "105": 0.0021,
@@ -867,13 +867,13 @@
   {
    "option": "D gooseneck, bed over truck, long",
    "mass": "likely",
-   "kg": 5266,
+   "kg": 5284,
    "share": 0.25,
-   "hitch_lb": 2902,
-   "payload_lb": 3365,
+   "hitch_lb": 2912,
+   "payload_lb": 3375,
    "axle_m": 6.79,
-   "axle60_lb": 5224,
-   "tyre_lb": 2873,
+   "axle60_lb": 5242,
+   "tyre_lb": 2883,
    "tip_g": 0.6,
    "swing": {
     "105": 0.0001,
@@ -889,15 +889,15 @@
    "share": 0.15,
    "hitch_lb": 1875,
    "payload_lb": 2338,
-   "axle_m": 5.97,
+   "axle_m": 5.96,
    "axle60_lb": 6375,
    "tyre_lb": 3506,
    "tip_g": 0.64,
    "swing": {
-    "105": 0.0507,
-    "88": 0.0111,
-    "|rear105": 0.0591,
-    "|rear88": 0.0128
+    "105": 0.0517,
+    "88": 0.0113,
+    "|rear105": 0.0602,
+    "|rear88": 0.013
    }
   },
   {
@@ -907,15 +907,15 @@
    "share": 0.17,
    "hitch_lb": 2125,
    "payload_lb": 2588,
-   "axle_m": 6.13,
+   "axle_m": 6.12,
    "axle60_lb": 6225,
    "tyre_lb": 3424,
-   "tip_g": 0.63,
+   "tip_g": 0.64,
    "swing": {
-    "105": 0.0163,
-    "88": 0.0036,
-    "|rear105": 0.019,
-    "|rear88": 0.0042
+    "105": 0.0166,
+    "88": 0.0037,
+    "|rear105": 0.0194,
+    "|rear88": 0.0043
    }
   },
   {
@@ -930,10 +930,10 @@
    "tyre_lb": 3341,
    "tip_g": 0.63,
    "swing": {
-    "105": 0.0047,
-    "88": 0.001,
-    "|rear105": 0.0056,
-    "|rear88": 0.0012
+    "105": 0.0049,
+    "88": 0.0011,
+    "|rear105": 0.0058,
+    "|rear88": 0.0013
    }
   },
   {
@@ -943,14 +943,14 @@
    "share": 0.21,
    "hitch_lb": 2625,
    "payload_lb": 3088,
-   "axle_m": 6.47,
+   "axle_m": 6.46,
    "axle60_lb": 5925,
    "tyre_lb": 3259,
    "tip_g": 0.62,
    "swing": {
     "105": 0.0012,
     "88": 0.0003,
-    "|rear105": 0.0014,
+    "|rear105": 0.0015,
     "|rear88": 0.0003
    }
   },
@@ -976,8 +976,8 @@
  "options": {
   "A bumper-pull, made stronger": {
    "frame": 506.06773439999995,
-   "chassis": 921.0677344,
-   "mass": 4549.0677344,
+   "chassis": 926.0677344,
+   "mass": 4554.0677344,
    "rail": [
     "aluminium channel 12 in, 8.3 lb/ft",
     12.172896,
@@ -992,17 +992,17 @@
     3.03,
     0.74
    ],
-   "rail_kNm": 20.822442563189643,
-   "neck_kNm": 20.753985733803347
+   "rail_kNm": 20.802633060008855,
+   "neck_kNm": 20.734089793382527
   },
   "E bumper-pull, longer body": {
    "frame": 537.717264,
-   "chassis": 952.717264,
-   "mass": 4732.293736892893,
+   "chassis": 957.717264,
+   "mass": 4737.293736892893,
    "rail": [
     "aluminium channel 12 in, 8.3 lb/ft",
     12.172896,
-    28.0,
+    27.9,
     2.86,
     0.78
    ],
@@ -1013,13 +1013,13 @@
     2.92,
     0.77
    ],
-   "rail_kNm": 21.95404474651839,
-   "neck_kNm": 21.502793846561755
+   "rail_kNm": 21.933473127289353,
+   "neck_kNm": 21.482274318094596
   },
   "B gooseneck, open neck": {
-   "frame": 880.936996,
-   "chassis": 1295.936996,
-   "mass": 4923.936996,
+   "frame": 893.5971038,
+   "chassis": 1313.5971038,
+   "mass": 4941.5971038,
    "rail": [
     "aluminium channel 12 in, 11.8 lb/ft",
     17.341668,
@@ -1034,17 +1034,17 @@
     2.38,
     0.94
    ],
-   "rail_kNm": 29.053526255827233,
-   "neck_kNm": 21.539137693113364
+   "rail_kNm": 29.0159897172072,
+   "neck_kNm": 21.53030603431157
   },
   "C gooseneck, bed over truck, 8.6 m": {
-   "frame": 827.475907,
-   "chassis": 1242.475907,
-   "mass": 5160.282781869484,
+   "frame": 840.1360148,
+   "chassis": 1260.1360147999999,
+   "mass": 5177.942889669484,
    "rail": [
     "aluminium channel 12 in, 8.3 lb/ft",
     12.172896,
-    28.8,
+    28.7,
     2.78,
     0.81
    ],
@@ -1052,32 +1052,32 @@
     "steel 8 in beam, 18 lb/ft",
     26.199845999999997,
     46.1,
-    2.49,
+    2.5,
     0.89
    ],
-   "rail_kNm": 22.589299842585554,
-   "neck_kNm": 20.545220646257462
+   "rail_kNm": 22.567679860643693,
+   "neck_kNm": 20.53879119757226
   },
   "D gooseneck, bed over truck, long": {
-   "frame": 845.735251,
-   "chassis": 1260.735251,
-   "mass": 5265.990091,
+   "frame": 858.3953587999999,
+   "chassis": 1278.3953588,
+   "mass": 5283.6501988,
    "rail": [
     "aluminium channel 12 in, 8.3 lb/ft",
     12.172896,
-    28.8,
-    2.78,
-    0.81
+    28.5,
+    2.8,
+    0.8
    ],
    "neck": [
     "steel 8 in beam, 18 lb/ft",
     26.199845999999997,
-    45.8,
-    2.51,
-    0.89
+    45.5,
+    2.53,
+    0.88
    ],
-   "rail_kNm": 22.633142256319346,
-   "neck_kNm": 20.415498538958268
+   "rail_kNm": 22.417106804100236,
+   "neck_kNm": 20.26988057159124
   }
  },
  "height": {
