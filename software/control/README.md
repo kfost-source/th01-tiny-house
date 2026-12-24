@@ -105,9 +105,9 @@ A battery that will not carry the coming hot hours is told ahead. The rule count
 
 **No heat.** If the backup heater is asked for and does not light in 10 minutes, the room unit heats instead, also in the strict saver, and the panel says so. Below 9 °C in the rooms, or when the heater has failed and it is under -24 °C outdoors, the alarm says "no heat, someone must come". The separate alarm does the same at 8 °C without software.
 
-**Hot water.** After a day below 50 °C the green lamp at the shower stays dark until the tank has had enough heat to kill Legionella: about 10 minutes at 60 °C or an hour at 55 °C (kill rates from memory, the water design must check them).
+**Hot water.** After a day below 50 °C the green lamp at the shower stays dark until the tank has had enough heat to kill Legionella: about 10 minutes at 60 °C or an hour at 55 °C; time below 50 °C counts against it (kill rates from memory, the water design must check them).
 
-**Three levels of alarm.** Danger is loud and cannot be silenced while its cause lasts; panel, climate, water and power controller each have their own contact to the sounder, so no single one can keep it quiet. Everything else chirps until a person presses "seen", then a lamp stays on. Information, such as a mode somebody chose, is only a lamp.
+**Three levels of alarm.** Danger is loud and cannot be silenced while its cause lasts; panel, climate, water and power controller each have their own contact to the sounder, so no single one can keep it quiet. Everything else chirps until a person presses "seen", then a lamp stays on. The same alarm does not chirp again for 12 hours. A broken wire chirps, it is not danger. Information, such as a mode somebody chose, is only a lamp.
 
 **Dosing machine.** Two signals. `feed_permit` goes to a small unit between the level sensors and the machine: from 8 to 20 h, and with 33 L free in the waste tank. Without it the machine is told that the loops are full. `doser` is the emergency stop and cuts only the feed pump. If the loops are low and nothing is delivered for 6 hours of permit, the panel says so, because the machine itself can stay silent.
 

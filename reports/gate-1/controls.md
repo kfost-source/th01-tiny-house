@@ -69,7 +69,7 @@ A separate reviewer looked three times.
 - **Second, 8 more.** The worst was made by the first repair: a rule for small leaks that shut off the water after a few hand washes.
 - **Third, 8 more.** In the strict saver the rooms fell to 1 °C at -10 °C outdoors when the diesel heater did not light, without a word. A shower thermometer could order everyone out. The buzzer sounded most of the time for small things. A long shower ended as a "leak" that stayed off.
 
-All were acted on, except when the fans may start again after smoke, which waits for a fire engineer. @@FOURTH@@
+All were acted on, except when the fans may start again after smoke, which waits for a fire engineer. A check of the repairs then found five more defects in them, the worst being that a garden refill over about 20 litres shut off all water. These are repaired and tested, but not reviewed again. The independent failure review found two faults in the bed alarm, also repaired.
 
 Without the panel's second look: @@NOSECOND@@
 
@@ -94,12 +94,16 @@ First list for the load table, all ASSUMED from typical small boards; no part is
 
 That is about **21 W all day** without the server, against 12 W in the electrical design. Electrical should check whether the last reserve still lasts.
 
-## Follow-ups
+## Follow-ups for the next version
 
-- **A last step under the strict saver** (electrical design: 186 W for heater, fans and lights, drained tanks, from 66% charge). It needs its own mode, a drain check and an early question to the people on board.
-- **One night of electric heat** at the bed when the diesel heater does not light in deep cold.
+- **Smoke alarms.** Here one smoke contact goes through relays. The interface study asks for two linked alarms with their own batteries and two relays in a row that stop the fans, bed fan included. The room unit should then wait for 30 quiet minutes with both alarms healthy; this version waits 10. **A smoke detector stuck on keeps the room unit off**: the reviewer measured under 5 °C after 29 hours at -10 °C outdoors, and over 35 °C after 9.7 hours at 40 °C, in an empty house (SIMULATED, one version earlier). The message goes out at once.
+- **Carbon monoxide.** An ordinary listed alarm may stay silent at 30 ppm, while SAF-23 allows 9. A low-level meter is needed as well.
+- **A last step under the strict saver** (electrical design: 186 W for heater, fans and lights, tanks drained). It must start at about 82% charge and then lasts about 80 hours with an aged battery. Both are provisional. It needs its own mode, a drain check and an early question to the people on board.
+- **Diesel heater out in deep frost.** The message should say: drain the pipes, use the 1 kW heater in the bed space, leave or have help coming within 15 hours.
+- **Refrigerant leak in the garden.** Garden unit and both lamp banks off, doorway fan on; fresh air, bed fan, sensor and its alarm never cut.
+- **At the bed.** The alarm sounds at 2,500 ppm of carbon dioxide, SAF-14 says 2,000. No signal yet for a sleeper with hearing loss, and none for a flat alarm battery.
+- **One program in six controllers** is one fault in all of them. The mode knob needs a lock.
 - **Leaks:** pipe trays to a floor strip, and a nightly test that holds pressure with everything shut.
-- The refrigerant sensor in the garden, once it has an owner.
 
 ## What this cannot show
 

@@ -257,6 +257,6 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Open for a fire engineer:** when fans and room unit may start again after smoke; smoke and carbon monoxide together (now: smoke wins, fans off).
 - **New hazards:** HZ-60 no heat below -25 °C after a carbon monoxide alarm or a failed diesel heater; HZ-61 one controller hiding an alarm.
 - **Files:** `reports/gate-1/controls.md`, `decisions/DEC-025.md`, `software/control/`, `sim/controls/`, `tests/test_controls.py`.
-- **Checked:** by a separate reviewer, 12, 8 and 8 findings, acted on except the one for the fire engineer. @@FOURTH@@
+- **Checked:** by a separate reviewer, 12, 8 and 8 findings, acted on except the one for the fire engineer. A check of the repairs found five more, repaired and tested but not reviewed again.
 - **Unproven:** everything is SIMULATED in a simple model; no part is chosen, bought or built. The control parts need about 21 W, more than the 12 W planned (ASSUMED).
-- **Next:** the last step under the strict saver (186 W), one night of electric heat at the bed, pipe trays to floor strips, then a bench test with real boards.
+- **Next:** two linked smoke alarms wired to the fans, a low-level carbon monoxide meter, the last step under the strict saver (186 W), refrigerant leak switching, pipe trays to floor strips, then a bench test with real boards.
