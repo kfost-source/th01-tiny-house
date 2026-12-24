@@ -78,10 +78,10 @@ OWNER_ROLE: Chassis and towing
 HAZARDS: HZ-02
 TITLE: Stable on the road
 STATEMENT: The house shall stop swinging by itself after a lane change, a gust or a passing truck.
-PASS_LIMIT: At 105 km/h, in every loading the departure check lets through, with 10% of the cargo in the wrong place, after each of the three disturbances and with stability control switched off: 5% or less of the first swing is left after three cycles.
+PASS_LIMIT: At 88 km/h (55 mph), the highest towing speed, in every loading the departure check lets through, with 10% of the cargo in the wrong place, after each of the three disturbances and with stability control switched off: 5% or less of the first swing is left after three cycles. The limit stands on a label at the coupler, on the rear and in the cab, and in the manual, and a warning sounds in the cab above it.
 PROOF: VT-05, then a road test by a specialist.
-BASIS: SOURCED, owner's brief for speed and loading. The 5% is the project's reading of 'dies out'.
-STANDING: Not met: 105 km/h is not supported. With 19% on the hitch 4.8% is left in the worst truck tried, with 18% up to 9.3%. At 88 km/h 19% leaves 1.3% and 17% leaves 4.3%, if no more than 100 kg rides over the truck and spare weight stays on the lower floor (SIMULATED, reports/gate-1/gooseneck-sway.md). No allowed share is left that passes at 105 in every loading, so either the owner accepts 88 km/h or the trailer changes. Until then: 88 km/h on a placard at the coupler and a speed warning in the cab.
+BASIS: Speed SOURCED, owner's decision of 2026-12-24 (DEC-030), was 105 km/h. Loading SOURCED, owner's brief. The 5% is the project's reading of 'dies out'.
+STANDING: Partly met, in the model: at 88 km/h 19% leaves 1.3% and 17% leaves 4.3%, if no more than 100 kg rides over the truck and spare weight stays on the lower floor (SIMULATED, reports/gate-1/gooseneck-sway.md). No label, warning or road test yet, and the trailer may still change. Faster is not supported: at 105 km/h many cases fail.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001
@@ -168,10 +168,10 @@ OWNER_ROLE: Electrical power
 HAZARDS: HZ-04, HZ-20, HZ-38, HZ-47
 TITLE: No electric shock
 STATEMENT: Touching any part of the house shall be safe with one electrical fault present.
-PASS_LIMIT: Every metal part bonded with 0.1 ohm or less to the common ground. Ground-fault protection trips at 6 mA or less on every outlet. Within 30 seconds of the emergency switch solar wires carry 30 V or less inside the house and 80 V or less at the panels. Arc-fault protection on every indoor branch and on the solar strings; for the strings a listing to UL 1699B is shown, or a licensed electrician accepts the design in writing, before anything is built. The heater of the loop shower stands outside the wet area, is earthed and has its own ground-fault breaker. Surge protection on solar, shore and antenna lines. Shore power cannot be joined wrongly.
+PASS_LIMIT: Every metal part bonded with 0.1 ohm or less to the common ground. Ground-fault protection trips at 6 mA or less on every outlet. Within 30 seconds of the emergency switch solar wires carry 30 V or less inside the house and 80 V or less at the panels. Arc-fault protection on every indoor branch and on the solar strings; for the strings a listing to UL 1699B is shown, or a licensed electrician accepts the design in writing, before anything is built. The solar controllers are rated in writing for 55 °C. A separate earth-fault device stays off after a trip until a person resets it. The red stop switch opens a contactor in each half of the solar wiring. The heater of the loop shower stands outside the wet area, is earthed and has its own ground-fault breaker. Surge protection on solar, shore and antenna lines. Shore power cannot be joined wrongly.
 PROOF: Design review and inspection by a licensed electrician, then measurement.
 BASIS: ASSUMED from common practice and memory of NFPA 70, which is UNREAD. Arc-fault protection SOURCED, owner's brief.
-STANDING: Not designed. No listing to UL 1699B, and no listed ground-fault device, has been found for the chosen solar controllers (electrical draft, DEC-024).
+STANDING: Not designed. No listing to UL 1699B, and no listed ground-fault device, has been found for the solar controllers. MidNite Classic 150 is preferred, not final: the 55 °C rating, the earth-fault device, the contactors and the arc listing are all open (DEC-024).
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -245,10 +245,10 @@ OWNER_ROLE: Climate
 HAZARDS: HZ-08
 TITLE: Air to breathe at night
 STATEMENT: People asleep shall have enough fresh air, also with one fan stopped.
-PASS_LIMIT: Two people asleep, doors and windows shut, eight hours: carbon dioxide at the pillow 1,500 ppm or less; with one fan stopped 2,500 ppm or less and an alarm at 2,000. The two fans have separate supplies. No power mode, the strictest included, switches both fans off, and a stopped fan sounds an alarm.
+PASS_LIMIT: Two people asleep, doors and windows shut, eight hours: carbon dioxide at the pillow 1,500 ppm or less; with one fan stopped 2,500 ppm or less and an alarm at 2,000. The two fans have separate supplies. No power mode, the strictest included, switches both fans off, and a stopped fan sounds an alarm. A carbon dioxide alarm in every place where people sleep, a closed bed space included, runs on its own battery. One person opens a fresh-air vent by hand, without power, in 60 seconds or less.
 PROOF: VT-16, then measurement.
 BASIS: ASSUMED. Two sleepers give about 0.007 L/s, so 15 L/s adds about 470 ppm to outdoor air and 7.5 L/s about 930 (CALCULATED).
-STANDING: Partly met, by hand sum with the fans running. With no fan at all two people head for about 6,900 ppm (CALCULATED, provisional, under review), so the fans must stay on when power is short, which is not designed yet.
+STANDING: Partly met, by hand sum with the fans running. With no fan at all two people head for about 6,900 ppm (CALCULATED, provisional, under review), and pass 2,500 ppm after about 1.4 hours and 5,000 after 3.8 to 5.6 (SIMULATED, provisional). So the fans must stay on when power is short. That, the alarm and the hand vent are not designed, and a closed bed space has not been studied.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -350,11 +350,11 @@ OWNER_ROLE: Building physics
 HAZARDS: HZ-14
 TITLE: Heat with nobody there
 STATEMENT: When the main cooling fails on a hot day the house shall keep one place cool enough to survive, open and shade itself, and warn people.
-PASS_LIMIT: Mini-split and server lost on the hottest July day of each study city: the sleeping area stays at 35 °C or less for 24 hours by a means that does not need the mini-split, and no other room gets more than 3 °C above the outdoor air. A siren and a message start at once when cooling is lost in hot weather, and again at 28 °C. The emergency card says to leave before the rooms reach 30 °C.
+PASS_LIMIT: Mini-split and server lost on the hottest July day of each study city: the sleeping area stays at 35 °C or less for 24 hours by a means that does not need the mini-split, and no other room gets more than 3 °C above the outdoor air. A siren and a message start at once when cooling is lost and it is above 28 °C outside. One person closes every shade by hand, without power, in 5 minutes or less. The emergency card says: children, older or ill people, pregnant women and pets leave at the alarm; everyone leaves when cooling is not back in 30 minutes or the rooms reach 30 °C, whichever is first.
 PROOF: VT-23 with the failure added, then a test.
-BASIS: ASSUMED. The 30 °C is provisional, under review (climate study): when cooling stops at 6 am or noon in Phoenix, rooms can pass 30 °C after 2 to 3 hours and 32 °C after 4; in Atlanta's worst case 32 °C after 4 to 5.
-STANDING: Not met: 41 to 49 °C by model, and no second way of cooling exists.
-COMMENT: In Phoenix the outdoor air alone passes 40 °C, so vents and shades are not enough. Until a second way of cooling is shown, nobody who cannot leave alone, pets included, may be left in the house when the forecast is above 30 °C.
+BASIS: ASSUMED. The 30 minutes is the project's own choice, not a medical rule. In the hard case (cooling lost at noon, shades open, house at 28 °C) rooms pass 30 °C after about 0.3 hours and 32 °C after 0.7 in Phoenix, 0.4 and 0.8 in Atlanta (SIMULATED, provisional, climate study).
+STANDING: Not met: 41 to 49 °C by model with all cooling lost. Two climate units are now chosen (DEC-029), so one failure leaves one running, but in the hard case in Phoenix the rooms still reach 32 °C with it. No hand-closed shades are designed.
+COMMENT: In Phoenix the outdoor air alone passes 40 °C, so vents and shades are not enough. Until one place is shown to stay cool enough, nobody who cannot leave alone, pets included, may be left in the house when the forecast is above 30 °C.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -366,9 +366,9 @@ OWNER_ROLE: Climate
 HAZARDS: HZ-22, HZ-26, HZ-44
 TITLE: Cold with the power lost
 STATEMENT: In deep cold with all power lost, people shall stay warm and pipes whole long enough to act.
-PASS_LIMIT: Minneapolis, coldest hour on record of 2023 to 2025 (-34 °C): backup heater holds 18 °C or more in the room and above 0 °C at every water part for 18 hours. At least 10 L of diesel is aboard in winter, enough for 72 hours. Alarm at 4 °C. One person drains all water in 10 minutes or less, and nothing cracks at -15 °C after that. Drained water leaves 2 m or more from the steps and ways out. The garden damper shuts by itself below 2 °C outdoors and when power is lost.
+PASS_LIMIT: Minneapolis, coldest hour on record of 2023 to 2025 (-34 °C): backup heater holds 18 °C or more in the room and above 0 °C at every water part for 18 hours. In winter the 5 L tank and a 10 L can of diesel are both full, enough for 72 hours. Alarm at 4 °C. One person drains all water in 10 minutes or less, and nothing cracks at -15 °C after that. Drained water leaves 2 m or more from the steps and ways out. The garden damper shuts by itself below 2 °C outdoors and when power is lost.
 PROOF: VT-13, then a cold test.
-BASIS: Heater figures from DEC-017, the -15 °C from the owner's brief. Times ASSUMED. Up to 9.2 L of diesel in 72 hours: electrical draft, provisional, under review.
+BASIS: Heater figures from DEC-017, the -15 °C from the owner's brief. Times ASSUMED. Up to 10.3 L of diesel in 72 hours in Minneapolis (climate study, SIMULATED, provisional).
 STANDING: Not met: a bare pipe freezes in about 9 minutes at -18 °C with no heat, only the drinking pipes drain by themselves in the concept, and tanks and battery under the floor have no protection (DEC-023).
 RELATIONS:
 - TYPE: Parent
@@ -597,6 +597,36 @@ PASS_LIMIT: With all glue between floor and frame gone, on both rails: frame and
 PROOF: VT-02 with the glue left out, then a pull test of the inserts.
 BASIS: Loads and the 1.5 SOURCED, owner's brief. Losing all the glue at once is ASSUMED as the worst case.
 STANDING: Not met: without the glue the present frame does not hold the body at 0.5 g sideways (CALCULATED by the shell study, provisional, under review). The frame is being changed to hold it alone, with bolts as a back-up.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-38
+STATUS: Draft
+OWNER_ROLE: Chassis and towing
+HAZARDS: HZ-25, HZ-48
+TITLE: Hitch load measured before every trip
+STATEMENT: Cargo shall follow a loading plan, and the hitch load shall be measured before every trip.
+PASS_LIMIT: The measured hitch load is 1,191 kg or less and 17 to 21% of the measured weight, counted against the house with the scale's error of 2% or less. The reading takes one person 5 minutes or less, also without the home server, and is written down before the house leaves. The loading plan at the entrance door gives the most cargo for each place, so that a full load by the plan, with 10% of it in the worst wrong place, keeps those limits. It never lets all cargo go to the front of the lower floor.
+PROOF: VT-01, loading sums for every allowed case, then a certified scale.
+BASIS: Shares and 1,191 kg from the gooseneck study (DEC-020), concept level. Error and time ASSUMED.
+STANDING: Not met: with the axles at 5.85 m all cargo at the front of the lower floor puts 1,213 kg on the hitch, 1,247 at full weight (SIMULATED, provisional). There is no loading plan and no way of measuring yet.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-001
+
+[REQUIREMENT]
+UID: SAF-39
+STATUS: Draft
+OWNER_ROLE: Electrical power
+HAZARDS: HZ-49
+TITLE: No chemicals at the power bay
+STATEMENT: No chemical shall be stored in, under or beside the power bay.
+PASS_LIMIT: The storage plan and the drawing show no acid, plant food, cleaning product or fuel in, under or within 0.5 m of the power bay, and a label on its door says so. The dosing machine stays below the bay only if its maker or a fire engineer accepts that in writing.
+PROOF: Drawing review, then inspection.
+BASIS: ASSUMED, from the solar review (DEC-024). 0.5 m ASSUMED.
+STANDING: Not met: in floor plan B the dosing machine sits below the power bay. Open question for its maker or a fire engineer; nobody has been asked.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006

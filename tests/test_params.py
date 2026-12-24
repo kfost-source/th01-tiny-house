@@ -41,7 +41,7 @@ def test_live_masses_add_up_and_stay_under_the_cap():
     # chassis 1242, shell 1112, raised part 93, windows 356, battery 316, solar 180, wiring 116, climate 132, water 156, bathroom 92,
     # garden 318, interior 326, automation 35, safety 25, rear guard 35, small items 301, then travel water 55 and cargo 270
     p = load(); s = lambda k: sum(v["value"] for v in p[k].values())
-    assert s("mass_budget") == 4835 and s("mass_budget") + s("load_budget") == 5160 <= p["limits"]["loaded_mass"]["value"]
+    assert s("mass_budget") == 4850 and s("mass_budget") + s("load_budget") == 5175 <= p["limits"]["loaded_mass"]["value"]
 
 
 def test_weight_limit_is_12500_lb_and_the_drawn_frame_is_only_good_for_less():

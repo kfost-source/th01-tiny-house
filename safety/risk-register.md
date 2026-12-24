@@ -5,7 +5,7 @@ Likelihood and harm run from 1 to 5 and are ASSUMED. Ranked by their product.
 
 | Rank | Risk | L | H | Score | First action | Owner role |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Mass grows past what the frame, the hitch or the truck may carry, or past the 12,500 lb limit. The gooseneck is at 9.0% margin, 57 kg short of the 10% rule, about 170 kg with the food and electrical drafts | 5 | 5 | 25 | Take weight out before anything is added (DEC-028); check the frame; list trucks by their manuals | Chief engineer, chassis |
+| 1 | Mass grows past what the frame, the hitch or the truck may carry, or past the 12,500 lb limit. The gooseneck is at 8.7% margin, 72 kg short of the 10% rule, and provisionally heading for 6.7% | 5 | 5 | 25 | Take weight out before anything is added (DEC-028); check the frame; list trucks by their manuals | Chief engineer, chassis |
 | 2 | Garden humidity causes mold or wet surfaces | 4 | 4 | 16 | Model rerun on floor plan B: passes only with steam extraction and if the interior soaks up enough moisture. Measure that; drip gutters and dry winter air in the garden | Climate |
 | 3 | Overheating in summer, from glass, lights and plants together | 4 | 4 | 16 | Summer budget done. If the cooling fails in July, rooms reach about 41 to 50 °C by model: alarm and windows that open by themselves | Building physics, controls |
 | 4 | Someone builds from an unproven release and is hurt | 3 | 5 | 15 | Concept label and safety notice on every page that matters | Release manager |
