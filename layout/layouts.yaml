@@ -4,11 +4,12 @@
 # road) to the far side (curb side), z from the finished floor. Under the floor z is negative.
 # box: [x0, x1, y0, y1, z0, z1]   kg: {budget line: mass}   mode: day, night or travel only; without it, always there
 # tiers: growing shelves in the box, the lowest for microgreens. Glass garden fronts take the last 40 mm of depth and slide.
+# inside: the item stands in another one and must fit there
 # front: side that must stay free, and how many mm deep.  soft: may stand in the way (a loose table or stool)
 
 common: &under                          # beneath the floor, same in every plan
   battery box:       {box: [1950, 3050, 373, 1773, -400, -140], kind: power, kg: {battery: 316}}
-  treated greywater: {box: [3270, 4170, 423, 1723, -330, -140], kind: water, liters: 120, kg: {water_system: 25}}
+  treated greywater: {box: [3270, 4170, 423, 1723, -290, -140], kind: water, liters: 120, kg: {water_system: 25}}
   waste tank:        {box: [4640, 5240, 473, 1673, -330, -140], kind: water, liters: 80, kg: {water_system: 15}}
 
 plans:
@@ -48,18 +49,21 @@ plans:
     skylight: [2012, 3942, 59, 1095]
     boxes:
       <<: *under
+      battery box:      {box: [1320, 2980, 350, 880, -520, -140], kind: power, kg: {battery: 316}}     # packs two high, beside the walkway, DEC-014
       cleaning, mushrooms: {box: [980, 1460, 0, 550, 0, 2100], kind: garden, kg: {garden_doser: 15.5, interior: 10}, front: [far, 600]}
       desk:             {box: [1480, 1980, 0, 550, 700, 740], kind: living, kg: {interior: 10}, front: [far, 600]}
-      garden tanks:     {box: [2080, 2920, 20, 780, 0, 490], kind: water, liters: 155, kg: {water_system: 55}}
+      garden tanks:     {box: [2060, 2610, 20, 780, 0, 490], kind: water, liters: 155, kg: {water_system: 55}}
+      water treatment:  {box: [2630, 2940, 240, 780, 0, 490], kind: water, kg: {water_system: 30}}
+      water heater:     {box: [1780, 2180, 1726, 2126, 100, 600], kind: water, inside: kitchen}      # its mass is in the kitchen's 45 kg
       drinking water:   {box: [2960, 3920, 80, 720, 100, 500], kind: water, liters: 200, kg: {water_system: 20}}
       root trays, vines above: {box: [1990, 3970, 0, 800, 500, 2440], kind: garden, kg: {garden_doser: 90}, front: [far, 600]}
       stacked shelves:  {box: [3975, 4975, 0, 540, 100, 2140], tiers: 5, kind: garden, kg: {garden_doser: 50}, front: [far, 600]}
       kitchen:          {box: [1760, 2980, 1546, 2146, 0, 900], kind: living, kg: {interior: 85, water_system: 45}, front: [sun, 700]}
-      fridge, pantry:   {box: [3000, 3460, 1546, 2146, 0, 2300], kind: living, kg: {interior: 45}, front: [sun, 600]}
+      fridge, pantry:   {box: [4535, 4985, 1546, 2146, 0, 2300], kind: living, kg: {interior: 45}, front: [sun, 600]}
       side wall 1:      {box: [3465, 3495, 1526, 2146, 0, 2100], kind: wall}
-      dosing machine:   {box: [3500, 4497, 1526, 2136, 100, 1180], kind: dosing, kg: {garden_doser: 162.5}, front: [sun, 700]}
+      dosing machine:   {box: [3500, 4497, 1526, 2136, 110, 1190], kind: dosing, kg: {garden_doser: 162.5}, front: [sun, 700]}
       side wall 2:      {box: [4500, 4530, 1526, 2146, 0, 2100], kind: wall}
-      power bay:        {box: [4535, 4985, 1546, 2146, 100, 2000], kind: power, kg: {power_wiring: 90, interior: 10}}      # opened from outside only
+      power bay:        {box: [3000, 3450, 1546, 2146, 110, 2000], kind: power, kg: {power_wiring: 90, interior: 10}}      # opened from outside only
       sun bench:        {box: [5026, 6426, 0, 600, 0, 450], kind: living, kg: {interior: 35}}
       far bench:        {box: [5026, 6426, 1546, 2146, 0, 450], kind: living, kg: {interior: 25}}
       table:            {box: [5176, 6076, 620, 1526, 700, 740], kind: living, mode: day, soft: true, kg: {interior: 15}}
@@ -114,6 +118,7 @@ bath:
   door: [890, 1540]                     # y range of the sliding door. The shower keeps 0.8 m clear inside 40 mm pod walls
   shower:        {box: [0, 936, 0, 880, 0, 2050], kind: bath, kg: {bathroom: 60}}
   toilet:        {box: [250, 700, 1546, 2146, 0, 800], kind: bath, kg: {bathroom: 25}}
+  catch tank:    {box: [710, 936, 1560, 2146, 100, 500], kind: water, liters: 25}        # under the basin, water caught from the air
   basin:         {box: [710, 936, 1560, 2146, 800, 950], kind: bath, kg: {bathroom: 25}}
 
 # Masses with no box of their own: [kg, x, z, spread over mm].  x "axle" and "body" as in sim/towing.
@@ -128,7 +133,7 @@ spread:
   outdoor unit:     {line: climate, kg: 35, ball_x: 1.55, z: 1.10, len: 0.8}      # on the tongue
   ducts:            {line: climate, kg: 40, ball_x: 6.00, z: 2.80, len: 3.5}
   finishes:         {line: interior, kg: 110, ball_x: 5.15, z: 1.60, len: 6.4}
-  water treatment:  {line: water_system, kg: 30, ball_x: 5.50, z: 0.65, len: 1.5}
+  water treatment:  {line: water_system, kg: 30, ball_x: 5.50, z: 0.65, len: 1.5}     # not used where a plan has a box for it
   controls:         {line: automation, kg: 45, ball_x: 4.30, z: 1.80, len: 4.0}
   alarms:           {line: safety, kg: 25, ball_x: 5.15, z: 1.80, len: 6.0}
 cargo:                                  # kg by box, 270 in all
@@ -139,7 +144,18 @@ cargo:                                  # kg by box, 270 in all
 wheel:                                  # tyre space, ASSUMED ST225/75R15 on two axles 900 mm apart
   half_length: 860                      # from the axle centre: half the axle gap, tyre radius and 50 mm clearance
   inward: 230                           # into the room from each side wall
-  top: 100                              # above the finished floor, with 100 mm of axle travel
-rails_inside: 1500                      # clear width between the frame rails, ASSUMED
-axle_adjust: 200                        # mm each way, DEC-012
+  top: 100                              # top of the cover above the finished floor, about 100 mm over the tyre at full travel
+  cover: 20                             # thickness of the cover
+under_floor:                            # space the frame and running gear need; ASSUMED until the chassis is drawn
+  rails_inside: 1500                    # clear width between the frame rails
+  rail_gap: 25                          # from a rail to any box, for flanges and brackets
+  adjust: [100, 200]                    # how far the axles can be moved forward and back, mm, DEC-012
+  gap: 900                              # between the two axles
+  tube: 80                              # axle tube, square or round
+  tube_ahead: 150                       # a torsion axle carries its tube up to this far ahead of the wheel centre; a leaf-sprung one carries it at 0
+  tube_height: 360                      # centre above the road, loaded
+  bump: 100                             # upward axle travel
+  clear: 10                             # gap that must remain
+  road: 300                             # lowest point of any box above the road
+pack: {size: [470, 442, 155], count: 6, wall: 30, plug: 60}     # battery pack from the EG4 LifePower4 V2 product page, SOURCED; wall and insulation, and room for plugs at one end, ASSUMED
 panel_stack: [2054, 360, 1093]          # eight ground panels with backing, long x thick x high (thickness ASSUMED)

@@ -20,6 +20,14 @@ def test_masses_match_the_budget():
     ("bed", [5126, 6526, 0, 2146, 450, 600], "leaves the room"),
     ("drinking water", [2960, 3920, 80, 720, 100, 300], "holds only"),
     ("battery box", [1950, 3050, 298, 1848, -400, -140], "frame rails"),
+    ("battery box", [1950, 3050, 373, 1773, -400, -140], "crosses the battery"),
+    ("battery box", [1560, 3100, 326, 796, -500, -140], "axle tube"),               # the place before the second review
+    ("battery box", [1560, 3100, 326, 796, -500, -140], "packs"),
+    ("battery box", [1320, 2980, 350, 880, -560, -140], "too close to the road"),
+    ("treated greywater", [3270, 4170, 423, 1723, -330, -140], "axle tube"),
+    ("garden tanks", [2080, 2920, 20, 780, 0, 490], "wheel box"),
+    ("garden tanks", [2060, 2850, 20, 780, 0, 490], "wheel box"),                   # clear as drawn, in the way once the axles move forward
+    ("water heater", [1780, 2180, 1726, 2126, 100, 950], "does not fit in kitchen"),
     ("stacked shelves", [3975, 4975, 0, 400, 100, 2140], "shelves only"),
 ])
 def test_bad_plans_are_caught(monkeypatch, item, box, word):

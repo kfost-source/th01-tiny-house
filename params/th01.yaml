@@ -33,7 +33,7 @@ shell:
   joint_allowance:  {value: 0.20, unit: "-", owner: building_physics, label: ASSUMED}
 
 layout:                           # chosen floor plan, DEC-013. Every box is in layout/layouts.yaml; these are the places other parts must meet
-  axle_x:           {value: 5720, unit: mm, owner: chassis, label: CALCULATED, basis: "axle centre behind the ball at 11.8% tongue load, layout/check_layout.py; mount adjustable by 200 mm each way"}
+  axle_x:           {value: 5680, unit: mm, owner: chassis, label: CALCULATED, basis: "axle centre behind the ball at 11.8% tongue load, layout/check_layout.py; mount adjustable 100 mm forward and 200 mm back"}
   floor_above_road: {value: 837, unit: mm, owner: chassis, label: ASSUMED, basis: "finished floor; underside of the floor at 700 mm"}
   bath_length:      {value: 936, unit: mm, owner: water, label: ASSUMED, basis: "clear, at the front"}
   bed_length_x:     {value: 1400, unit: mm, owner: industrial_design, label: ASSUMED, basis: "bed across the rear, over the lounge"}

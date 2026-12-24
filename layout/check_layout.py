@@ -40,7 +40,9 @@ def items(name, water=None, cargo=True):
     for k, x in b.items():
         q = x["box"]
         for l, m in x.get("kg", {}).items(): out.append((m, X0 + (q[0] + q[1]) / 2000, FLOOR + (q[4] + q[5]) / 2000, (q[1] - q[0]) / 1000)); line[l] = line.get(l, 0) + m
-    for s in C["spread"].values(): out.append((s["kg"], s["ball_x"], s["z"], s["len"])); line[s["line"]] = line.get(s["line"], 0) + s["kg"]
+    for n, s in C["spread"].items():
+        if n in b: continue
+        out.append((s["kg"], s["ball_x"], s["z"], s["len"])); line[s["line"]] = line.get(s["line"], 0) + s["kg"]
     for l, m in P["mass_budget"].items(): assert abs(line.get(l, 0) - m["value"]) < 0.6, f"{name}: {l} is {line.get(l)} kg, budget {m['value']}"
     for k, kg in (water if water is not None else {"drinking water": v("load_budget", "travel_water")}).items():
         q = b[k]["box"]; h = min(1, kg / b[k]["liters"]); out.append((kg, X0 + (q[0] + q[1]) / 2000, FLOOR + (q[4] + h * (q[5] - q[4]) / 2) / 1000, (q[1] - q[0]) / 1000))
@@ -48,6 +50,28 @@ def items(name, water=None, cargo=True):
     if cargo:
         for k, kg in cg.items(): q = b[k]["box"]; out.append((kg, X0 + (q[0] + q[1]) / 2000, FLOOR + (q[4] + q[5]) / 2000, (q[1] - q[0]) / 1000))
     return out
+
+
+def wheel_space(axi):
+    """Lengthwise room under the wheel covers, for the whole range of the axles."""
+    w, a = C["wheel"], C["under_floor"]["adjust"]; return axi - w["half_length"] - a[0], axi + w["half_length"] + a[1]
+
+
+def under(b, axi):
+    """What is wrong under the floor: axle tubes over their whole range, frame rails, ground clearance and battery packs."""
+    u = C["under_floor"]; bad = []; half, z = u["tube"] / 2, u["tube_height"] - FLOOR * 1000; lo, hi = z - half, z + half + u["bump"] + u["clear"]
+    for k, x in b.items():
+        q = x["box"]
+        if q[5] > 0: continue
+        if q[2] < (W - u["rails_inside"]) / 2 + u["rail_gap"] or q[3] > (W + u["rails_inside"]) / 2 - u["rail_gap"]: bad.append(f"{k} does not fit between the frame rails")
+        if q[4] + FLOOR * 1000 < u["road"]: bad.append(f"{k} hangs too close to the road")
+        for s in (-1, 1):
+            c = axi + s * u["gap"] / 2; a, e = c - u["adjust"][0] - u["tube_ahead"] - half - u["clear"], c + u["adjust"][1] + half + u["clear"]
+            if q[0] < e and q[1] > a and q[4] < hi and q[5] > lo: bad.append(f"{k} is in the way of an axle tube")
+    p, q = C["pack"], b["battery box"]["box"]; d = [q[1] - q[0] - 2 * p["wall"], q[3] - q[2] - 2 * p["wall"], q[5] - q[4] - 2 * p["wall"]]; best = 0
+    for i, j in ((0, 1), (1, 0)): best = max(best, d[i] // (p["size"][0] + p["plug"]) * (d[j] // p["size"][1]) * ((d[2] + 5) // (p["size"][2] + 5)))
+    if best < p["count"]: bad.append(f"battery box takes only {best:.0f} of {p['count']} packs")
+    return bad
 
 
 def free(b, mode, soft=True, head=1950):
@@ -97,23 +121,24 @@ def check(name):
         if q[0] < 0 or q[1] > L or q[2] < 0 or q[3] > W or q[5] > H: bad.append(f"{k} leaves the room")
     for i, (k, x) in enumerate(solid):
         for n, y in solid[i + 1:]:
+            if n == x.get("inside") or k == y.get("inside"): continue
             if x.get("mode", 0) and y.get("mode", 0) and x["mode"] != y["mode"]: continue
             if all(x["box"][2 * a] < y["box"][2 * a + 1] and y["box"][2 * a] < x["box"][2 * a + 1] for a in range(3)): bad.append(f"{k} overlaps {n}")
+        if "inside" in x and any(x["box"][i] < b[x["inside"]]["box"][i] if i % 2 == 0 else x["box"][i] > b[x["inside"]]["box"][i] for i in range(6)): bad.append(f"{k} does not fit in {x['inside']}")
     from loads import axle_for, props
     it = items(name); ax = axle_for(it, 0.118); r["axle_m"] = ax; axi = (ax - X0) * 1000; w = C["wheel"]
     r["load"] = {k: props(items(name, wa, ca), ax) for k, wa, ca in (("travel", None, True), ("empty", {}, False), ("parked full", {k: x["liters"] for k, x in b.items() if x.get("liters")}, True))}
-    r["over_wheels"] = {}; ends = (axi - w["half_length"], axi + w["half_length"])           # furniture that must be notched, with the axles as drawn or moved
+    r["over_wheels"] = {}; ends = wheel_space(axi)           # furniture that must be notched, for every place the axles can be moved to
     for side in ((0, w["inward"]), (W - w["inward"], W)):
         r["wheel_box_x"] = [round(z) for z in ends]; wb = [*ends, *side, 0, w["top"]]
         for k, x in solid:
             q = x["box"]; hit = lambda e: q[0] < e[1] and q[1] > e[0] and q[2] < side[1] and q[3] > side[0] and 0 <= q[4] < w["top"]
-            if hit((ends[0] - C["axle_adjust"], ends[1] + C["axle_adjust"])): r["over_wheels"][k] = "as drawn" if hit(ends) else "only if the axles move"
-            if hit(ends) and x["kind"] in ("power", "dosing"): bad.append(f"{k} sits on a wheel box")
+            if hit(ends): r["over_wheels"][k] = "cut around it"
+            if hit(ends) and x["kind"] in ("power", "dosing", "water"): bad.append(f"{k} sits on a wheel box")
         r["door_to_wheel_space_mm"] = round(max(p["door"][0] - wb[1], wb[0] - p["door"][1]))
         if side[0] and wb[0] < p["door"][1] and wb[1] > p["door"][0]: bad.append("a wheel box blocks the door")
-    for k, x in solid:
-        q = x["box"]
-        if q[5] < 0 and (q[2] < (W - C["rails_inside"]) / 2 or q[3] > (W + C["rails_inside"]) / 2): bad.append(f"{k} does not fit between the frame rails")
+    r["under_floor"] = under(b, axi)
+    if name == CHOSEN: bad += r["under_floor"]
     dx = sum(p["door"]) // 2; inn = (dx, W - 350); bathx = L - 450 if p["lounge_end"] == "front" else 450
     lx = 1700 if p["lounge_end"] == "front" else L - 1700
     day, night = free(b, "day", soft=False), free(b, "night")
@@ -126,6 +151,13 @@ def check(name):
             if k == "dosing machine": r["aisle_at_machine"] = gap
             if gap < dep: bad.append(f"{k}: {gap} mm free in front, {dep} asked")
     if min(r["passage_mm"].values()) < LIMIT["passage"]: bad.append(f"narrowest way {min(r['passage_mm'].values())} mm")
+    way = night.copy(); q = b["battery box"]["box"]; m = np.zeros_like(way); m[q[0] // GRID:q[1] // GRID, q[2] // GRID:q[3] // GRID] = True
+    r["battery_under_walkway_m2"] = round(float((way & m).sum()) * GRID ** 2 / 1e6, 2)
+    r["way_out_beside_battery_mm"] = widest(night & ~m, (lx, 1100), inn)                      # bed to door without stepping over the battery
+    if name == CHOSEN and r["way_out_beside_battery_mm"] < LIMIT["passage"]: bad.append("the way from bed to door crosses the battery")
+    q = b["power bay"]["box"]; r["power_bay_to_bed_window_m"] = round((L - q[1] if p["lounge_end"] == "rear" else q[0]) / 1000, 2)
+    tot = {k: sum(x.get("kg", {}).values()) + C["cargo"][name].get(k, 0) + (v("load_budget", "travel_water") if k == "drinking water" else 0) for k, x in b.items()}
+    r["balance_to_curb_mm"] = round(sum(m_ * ((b[k]["box"][2] + b[k]["box"][3]) / 2 - W / 2) for k, m_ in tot.items()) / r["load"]["travel"]["m"])      # glass and frame taken as even
     r["machine_can_leave"] = machine_out(b, name)
     if not r["machine_can_leave"]: bad.append("the dosing machine cannot be taken out")
     if r["aisle_at_machine"] < C["panel_stack"][1] + 100: bad.append("the panel stack does not fit in the aisle")
@@ -161,7 +193,7 @@ def draw(names, R):
         s = p["skylight"]
         for k, x in sorted(b.items(), key=lambda t: t[1]["box"][5]):
             q = x["box"]
-            if q[5] <= 0 or x["kind"] == "climate" or x.get("mode") == "night" or k in ("garden tanks", "drinking water"): continue
+            if q[5] <= 0 or x["kind"] == "climate" or x.get("mode") == "night" or k in ("garden tanks", "drinking water", "water treatment", "water heater", "catch tank"): continue
             a.add_patch(Rc((q[0], q[2]), q[1] - q[0], q[3] - q[2], fc=COL[x["kind"]], ec="#333", lw=.8, alpha=.95 if not x.get("soft") else .5))
             if x["kind"] != "wall": a.text((q[0] + q[1]) / 2, (q[2] + q[3]) / 2, k.replace(", ", ",\n"), ha="center", va="center", fontsize=8, rotation=90 if q[1] - q[0] < 500 else 0)
         bd = b["bed"]["box"]; a.add_patch(Rc((bd[0], bd[2]), bd[1] - bd[0], bd[3] - bd[2], fill=False, ec="#7b2d26", ls="--", lw=1.5)); a.text(bd[0] + 40, bd[3] - 90, "bed at night", fontsize=7.5, color="#7b2d26")
@@ -183,7 +215,7 @@ if __name__ == "__main__":
     for n in C["plans"]:
         r = R[n] = check(n); t = r["load"]["travel"]; print(f"\n{n}\n  axle {r['axle_m']:.2f} m behind the ball, {t['m']:.0f} kg, tongue {t['tongue'] * 2.20462:.0f} lb, balance height {t['z']:.2f} m, yaw inertia {t['iz']:.0f} kg m2")
         print("  tongue empty / parked full", *(f"{r['load'][k]['frac']:.1%}" for k in ("empty", "parked full")))
-        for k in ("wheel_box_x", "over_wheels", "garden_front_mm", "passage_mm", "aisle_at_machine", "machine_can_leave", "glass_m2", "growing_m2", "garden_floor_share", "escape", "door_to_wheel_space_mm"): print("  ", k, r[k])
+        for k in ("wheel_box_x", "over_wheels", "garden_front_mm", "passage_mm", "aisle_at_machine", "machine_can_leave", "glass_m2", "growing_m2", "garden_floor_share", "escape", "battery_under_walkway_m2", "way_out_beside_battery_mm", "power_bay_to_bed_window_m", "balance_to_curb_mm", "door_to_wheel_space_mm", "under_floor"): print("  ", k, r[k])
         print("  MISSES:", r["misses"] or "none")
     q = C["plans"][CHOSEN]; b = boxes(CHOSEN); have = dict(axle_x=round(R[CHOSEN]["axle_m"] * 1000, -1), floor_above_road=round(FLOOR * 1000), bath_length=C["bath"]["length"], bed_length_x=R[CHOSEN]["bed_floor_mm"][0],
         door_x=q["door"][0], door_opening=q["door"][1] - q["door"][0], skylight_y=q["skylight"][2], machine_x=b["dosing machine"]["box"][0])

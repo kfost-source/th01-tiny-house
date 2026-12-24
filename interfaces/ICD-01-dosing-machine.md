@@ -49,7 +49,7 @@ Read 2026-12-24 from the public repository `kfost-source/nutrient-dosing-machine
 
 **Owner's choice (DEC-002): this machine is used as it is.** The rows marked "does not fit" are open work, not reasons to change it. For the layout: reserve 1,000 x 610 x 1,080 mm plus access, over the axles, and empty it before towing.
 
-**Place in the house (DEC-013):** curb side, 3,500 to 4,497 mm from the inside of the front wall, about 0.2 m behind the axle centre, on a 100 mm base over a wheel space, between two full-height walls. 726 mm free in front, open above. Taking it out needs a ramp or lift.
+**Place in the house (DEC-013):** curb side, 3,500 to 4,497 mm from the inside of the front wall, about 0.2 m behind the axle centre, on a 110 mm base over a wheel space, between two full-height walls. 726 mm free in front, open above. Taking it out needs a ramp or lift.
 
 ## Requests for that project (not sent)
 

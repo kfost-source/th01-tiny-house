@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Battery moved beside the walkway and inverter bay to mid-house (DEC-014). 21 uncounted weight items estimated: likely margin 2.3%. Axle range, battery pack fit and wheel covers are now checked.
 - Floor plan B, front bath (DEC-013): `layout/`, 3D space model, sway and daylight rerun with real places, `params/th01.yaml` revision 4. `sim/towing/dosing_machine.py` runs on the live numbers again.
 - Gate 0: requirements, parameter file, budgets recalculated, 21 conflicts and gaps, risk register, hazard list, dosing machine interface sheet, first decisions, tool checks and Gate 1 plan.
 - Gate 1: daylight, roof and crop studies. Owner chose the current dosing machine (DEC-002). Garden budget line raised from 260 to 318 kg.
