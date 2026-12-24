@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Loose CAD parts: equipment, furniture, panels and the DEC-027 joints (`cad/route/models/equipment.py`, `joints.py`, `reports/gate-2/equipment-cad.md`). The CAD build no longer writes into `cad/`; `--release` does, with Git LFS locks, so it runs in a fresh checkout.
 - Interior for the gooseneck house (DEC-022): `interior/`, `reports/gate-2/interior.md`. Three plans compared, rear-window plan chosen, likely 5,260 kg. Power equipment moves above the dosing machine, six roof panels. Shared numbers unchanged; values proposed.
 - Concept electrical design (DEC-024): two halves that run apart, one-line diagram, protection study and wire schedule in `electronics/power/`. 147 kg against 116 budgeted. Solar arc and earth-fault protection is an open hazard, and 72 hours without sun works only in a strict saver mode. `params/th01.yaml` is not changed yet.
 - Legal check of the three trailers still open: `reports/gate-1/legal-three-trailers.md`, `sim/legal-sizes/`, compliance matrix rows CM-36 to CM-41. California row of the legal path corrected.

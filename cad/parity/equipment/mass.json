@@ -14,9 +14,9 @@
   },
   {
    "line": "raised_part",
-   "drawn_kg": 0,
+   "drawn_kg": 26.0,
    "budget_kg": 93,
-   "labels": ""
+   "labels": "ASSUMED 26.000"
   },
   {
    "line": "windows_doors",
@@ -32,21 +32,21 @@
   },
   {
    "line": "solar",
-   "drawn_kg": 110.4,
+   "drawn_kg": 194.4,
    "budget_kg": 180,
-   "labels": "ASSUMED 110.400"
+   "labels": "ASSUMED 194.400"
   },
   {
    "line": "power_wiring",
-   "drawn_kg": 0,
+   "drawn_kg": 38.0,
    "budget_kg": 116,
-   "labels": ""
+   "labels": "SOURCED 38.000"
   },
   {
    "line": "climate",
-   "drawn_kg": 114.8,
+   "drawn_kg": 123.8,
    "budget_kg": 132,
-   "labels": "SOURCED 49.800 ASSUMED 65.000"
+   "labels": "SOURCED 49.800 ASSUMED 74.000"
   },
   {
    "line": "water_system",
@@ -56,21 +56,21 @@
   },
   {
    "line": "bathroom",
-   "drawn_kg": 76.0,
+   "drawn_kg": 76.3,
    "budget_kg": 92,
-   "labels": "ASSUMED 64.000 CALCULATED 12.000"
+   "labels": "ASSUMED 76.300"
   },
   {
    "line": "garden_doser",
-   "drawn_kg": 328.85,
+   "drawn_kg": 341.0,
    "budget_kg": 318,
-   "labels": "SOURCED 162.500 ASSUMED 166.350"
+   "labels": "SOURCED 162.500 ASSUMED 178.500"
   },
   {
    "line": "interior",
-   "drawn_kg": 179.174,
+   "drawn_kg": 186.939,
    "budget_kg": 326,
-   "labels": "ASSUMED 159.112 CALCULATED 20.062"
+   "labels": "ASSUMED 183.000 CALCULATED 3.939"
   },
   {
    "line": "automation",
@@ -92,18 +92,18 @@
   },
   {
    "line": "small_items",
-   "drawn_kg": 14.6,
+   "drawn_kg": 15.6,
    "budget_kg": 301,
-   "labels": "ASSUMED 14.600"
+   "labels": "ASSUMED 15.600"
   }
  ],
- "drawn": 1232.2242,
+ "drawn": 1410.43888,
  "center": [
-  2967.188716144351,
-  2777.868644034097,
-  457.20661061517865
+  4428.260792952617,
+  4696.168705133824,
+  402.79756936365794
  ],
- "house": 5171.05,
+ "house": 5197.599999999999,
  "cap": 5670,
  "ok": true
 }

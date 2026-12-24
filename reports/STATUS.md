@@ -38,6 +38,16 @@
 - **Files:** `cad/route/README.md`, `cad/parity/test-rig/`, `decisions/DEC-026.md`, `tests/test_cad_route.py`.
 - **Checked:** by a separate reviewer, 12 findings, most fixed, the rest listed in DEC-026. The fixes were tested, not reviewed again.
 
+## Loose CAD parts (2026-12-24)
+
+- **Result:** 38 equipment and 85 joint part numbers drawn as separate parts, not placed. They match in FreeCAD, STEP and Blender, no clashes. Most equipment is an outline that reserves space, not a design.
+- **Weights:** mostly typed from the list, so agreement proves little. Angles by volume: 70.6 kg against 73.5 in the study.
+- **Fixed:** the CAD build failed in fresh checkouts because it wrote over read-only files. It now builds in a scratch folder; `--release` takes the locks and replaces the files in `cad/`.
+- **Not drawn:** power bay, solar controllers, and every part without an agreed size, listed in `cad/route/equipment.yaml`.
+- **Unproven:** Onshape has not run. No second person has reviewed these parts.
+- **Next:** agreed sizes for the listed parts; the house itself waits for the trailer choice.
+- **Files:** `reports/gate-2/equipment-cad.md`, `cad/route/models/equipment.py`, `joints.py`, `cad/parts/`, `tests/test_equipment_cad.py`.
+
 ## Where the design stands
 
 The points marked *old trailer* must be shown again for the gooseneck.

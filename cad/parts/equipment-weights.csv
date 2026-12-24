@@ -1,31 +1,39 @@
 number,part,pieces,drawn kg,list kg,difference kg,drawn weight is,list row,note
-TH01-GRW-DOS-0004-A,"Dosing machine, outline without road mounts",1,162.5,162.5,0.0,"typed, SOURCED","params garden_doser line, its machine share","ICD-01, empty"
-TH01-GRW-SUN-0001-A,Grow rack: root trays with vines above,1,90.0,90,0.0,"typed, ASSUMED",layouts.yaml,layout share of the garden line
-TH01-GRW-SHV-0001-A,"Grow rack: stacked shelves, five tiers",1,50.0,50,0.0,"typed, ASSUMED",layouts.yaml,layout share of the garden line
-TH01-GRW-MSH-0001-A,Mushroom rack in the cleaning cupboard,1,15.5,15.5,0.0,"typed, ASSUMED",layouts.yaml,layout share of the garden line; the cupboard's own 8 kg are not in it
-TH01-GRW-DOS-0002-A,"Garden tanks, one space for three",1,10.85,10.89,-0.04,"typed, ASSUMED",savings: four tanks,155 L at 0.07 kg/L as in savings.yaml
-TH01-WAT-FRS-0001-A,Drinking water tank 200 L with baffle,1,17.0,17.0,0.0,"typed, ASSUMED",water: tank 200 L,water/parts.yaml
-TH01-WAT-FRS-0002-A,"Water treatment and pumps, reserved space",1,48.0,48,0.0,"typed, ASSUMED",layouts.yaml,layout share of the water line
-TH01-WAT-GRY-0001-A,Greywater tank 120 L,1,8.4,8.4,-0.0,"typed, ASSUMED",water: tanks 120,120 L at 0.07 kg/L
-TH01-WAT-WST-0001-A,Waste tank 100 L,1,7.0,7.0,0.0,"typed, ASSUMED",water: tanks 120,100 L at 0.07 kg/L
-TH01-WAT-GRY-0002-A,Tank for caught water 25 L,1,4.0,4.0,0.0,"typed, ASSUMED",uncounted: Tank and pump for caught water,"layout, with pump"
-TH01-WAT-HOT-0001-A,"Water heater 15 L, reserved space",1,7.8,7.8,0.0,"typed, SOURCED",water: heater 15 L,"Bosch ES4 sheet, DEC-023; its own size was not written down"
-TH01-BTH-SHW-0001-A,"Shower, outline with 40 mm walls",1,53.0,53.0,0.0,"typed, ASSUMED",savings: shower walls; savings: shower frame,savings.yaml
-TH01-BTH-TOI-0001-A,"Toilet, gravity, over the waste tank",1,12.0,33.0,-21.0,"typed, CALCULATED",savings: toilet; uncounted: Vacuum or pumped toilet,"25 as budgeted + 8 in uncounted.csv - 21 saved by the weight study, reports/gate-1/water-system.md; its flush pump is in the water parts"
-TH01-BTH-FIX-0001-A,"Basin with tap, cabinet and mirror, outline of the basin",1,11.0,11.0,0.0,"typed, ASSUMED",savings: basin,savings.yaml
-TH01-CLI-HPM-0001-A,Outdoor unit for the rooms,1,25.0,20.0,5.0,"typed, SOURCED",savings: outdoor unit,"Gree Livo sheet, an example, DEC-029"
-TH01-CLI-HPM-0003-A,Outdoor unit for the garden,1,24.8,20.0,4.8,"typed, SOURCED",savings: outdoor unit,"ACiQ Infinity sheet, an example, DEC-029"
-TH01-CLI-HPM-0002-A,"Indoor climate units, reserved space 1",1,41.0,41,0.0,"typed, ASSUMED",layouts.yaml,"layout share, from before DEC-029"
-TH01-CLI-DEH-0001-A,"Indoor climate units, reserved space 2",1,24.0,24,0.0,"typed, ASSUMED",layouts.yaml,"layout share, from before DEC-029"
-TH01-CLI-HTR-0001-A,Backup heater in its steel housing,1,8.9,8.9,0.0,"typed, ASSUMED","uncounted: part of the 26 kg heater row, by its text","heater 5.9 + housing 3, uncounted.csv"
-TH01-CLI-HTR-0002-A,Heater fuel tank with tray and 5 L,1,5.7,5.7,0.0,"typed, ASSUMED","uncounted: part of the 26 kg heater row, by its text","tank and tray 1.5 + fuel 4.2, uncounted.csv"
-TH01-INT-KIT-0001-A,"Kitchen: cabinet, worktop, sink, hob, hood",1,68.0,68.0,0.0,"typed, ASSUMED",savings: kitchen cabinet; savings: worktop; savings: slides,savings.yaml
-TH01-INT-KIT-0004-A,Fridge and pantry cupboard,1,47.0,47.0,0.0,"typed, ASSUMED",savings: fridge,"fridge 27 SOURCED, board 20 ASSUMED"
-TH01-INT-LNG-0001-A,Bench on the sun side with cushion,1,15.0,15.0,0.0,"typed, ASSUMED",savings: two benches,savings.yaml
-TH01-INT-LNG-0002-A,Bench on the far side with cushion,1,15.0,15.0,0.0,"typed, ASSUMED",savings: two benches,savings.yaml; the layout adds 8 for the clothes cupboard
-TH01-INT-LNG-0003-A,"Table top, without its leg",1,4.89,11.0,-6.11,volume x density,savings: table,
-TH01-INT-LNG-0004-A,"Desk top, without brackets",1,1.65,5.0,-3.35,volume x density,savings: desk,
-TH01-PWR-BAT-0001-A,"Battery box, closed, wall as one block of tray, foam and barrier",1,45.0,44.8,0.2,"typed, ASSUMED",params battery line less six packs,
-TH01-PWR-BAT-0002-A,"Battery pack 5.12 kWh, EG4 LifePower4 V2",6,271.2,271.2,0.0,"typed, SOURCED",params battery line,
-TH01-INT-BED-0001-A and TH01-INT-BED-0002-A,Bed boards and mattress,1,27.63,24.0,3.63,volume x density,savings: bed boards and mattress,
-TH01-PWR-SOL-0101-A,Ground solar panel 430 W with backing,8,110.4,110,0.4,"typed, ASSUMED","layouts.yaml, solar line",
+TH01-GRW-DOS-0004-A,"Dosing machine, outline without road mounts",1,162.5,162.5,0.0,"typed, SOURCED",garden_doser: dosing machine,"ICD-01, empty"
+TH01-GRW-SUN-0001-A,Grow rack: root trays with vines above,1,90.0,90.0,0.0,"typed, ASSUMED","garden_doser: root trays, vines above",weight taken from the list
+TH01-GRW-SHV-0001-A,"Grow rack: stacked shelves, five tiers",1,50.0,50.0,0.0,"typed, ASSUMED",garden_doser: stacked shelves,weight taken from the list
+TH01-GRW-MSH-0001-A,Mushroom rack in the cleaning cupboard,1,15.5,15.5,0.0,"typed, ASSUMED","garden_doser: cleaning, mushrooms",garden share of the block; the cupboard's own 8 kg are not in it
+TH01-GRW-DOS-0002-A,"Garden tanks with nutrient loops, one space for three",1,21.0,25.0,-4.0,"typed, ASSUMED",water_system: garden tanks,"water/parts.yaml, tanks and three loops together"
+TH01-GRW-DOS-0001-A,Locked box for acids and salts,1,2.0,2.0,0.0,"typed, ASSUMED",trailer_extras: chemical box,weight taken from the list
+TH01-WAT-FRS-0001-A,Drinking water tank 200 L with baffle,1,17.0,19.0,-2.0,"typed, ASSUMED",water_system: drinking water,water/parts.yaml
+TH01-WAT-FRS-0002-A,"Water treatment and pumps, reserved space",1,48.0,48.0,0.0,"typed, ASSUMED",water_system: water treatment,weight taken from the list
+TH01-WAT-GRY-0001-A,Greywater tank 120 L,1,8.4,12.0,-3.6,"typed, ASSUMED",water_system: treated greywater,"120 L at 0.07 kg/L, water/parts.yaml"
+TH01-WAT-WST-0001-A,Waste tank 100 L,1,7.0,9.0,-2.0,"typed, ASSUMED",water_system: waste tank,"100 L at 0.07 kg/L, water/parts.yaml"
+TH01-WAT-GRY-0002-A,Tank for caught water 25 L,1,4.0,4.0,0.0,"typed, ASSUMED",water_system: catch tank,weight taken from the list
+TH01-WAT-HOT-0001-A,"Water heater 15 L, reserved space",1,7.8,,,"typed, SOURCED",no row of its own,"Bosch ES4 sheet, DEC-023; its own size was not written down. The plan has its weight inside the kitchen's 40 kg of water parts"
+TH01-BTH-SHW-0001-A,"Shower, outline",1,53.0,53.0,0.0,"typed, ASSUMED",bathroom: shower,weight taken from the list
+TH01-BTH-TOI-0001-A,"Toilet, gravity, over the waste tank",1,12.3,12.3,0.0,"typed, ASSUMED",bathroom: toilet,weight taken from the list
+TH01-BTH-FIX-0001-A,"Basin with tap, cabinet and mirror, outline of the basin",1,11.0,14.0,-3.0,"typed, ASSUMED",bathroom: basin,savings.yaml; the plan's 14 hold the 3 kg shower fan too
+TH01-CLI-HPM-0001-A,Outdoor unit for the rooms,1,25.0,25.0,0.0,"typed, SOURCED",climate: outdoor units,"Gree Livo sheet, an example, DEC-029"
+TH01-CLI-HPM-0003-A,Outdoor unit for the garden,1,24.8,25.0,-0.2,"typed, SOURCED",climate: outdoor units,"ACiQ Infinity sheet, an example, DEC-029"
+TH01-CLI-HPM-0002-A,"Indoor climate units, reserved space 1",1,41.0,41.0,0.0,"typed, ASSUMED",climate: climate units,weight taken from the list
+TH01-CLI-DEH-0001-A,"Indoor climate units, reserved space 2",1,33.0,33.0,0.0,"typed, ASSUMED",climate: climate units 2,weight taken from the list
+TH01-CLI-HTR-0001-A,Backup heater in its steel housing,1,8.9,,,"typed, ASSUMED",no row of its own,"heater 5.9 + housing 3, layout/uncounted.csv; the list has one row of 26 kg for the whole set"
+TH01-CLI-HTR-0002-A,Heater fuel tank with tray and 5 L,1,5.7,,,"typed, ASSUMED",no row of its own,"tank and tray 1.5 + fuel 4.2, layout/uncounted.csv; as above"
+TH01-CLI-HTR-0003-A,"Can for winter fuel, empty",1,1.0,1.0,0.0,"typed, ASSUMED",trailer_extras: winter fuel can,weight taken from the list
+TH01-INT-KIT-0001-A,"Kitchen: cabinet, worktop, sink, hob, fridge",1,95.0,95.0,0.0,"typed, ASSUMED",interior: kitchen,interior share of the block; its 40 kg of water parts are not in it
+TH01-INT-KIT-0002-A,Wall cupboards with hood,1,9.0,9.0,0.0,"typed, ASSUMED",interior: wall cupboards,weight taken from the list
+TH01-INT-KIT-0003-A,Shelf over the kitchen window,1,3.0,3.0,0.0,"typed, ASSUMED",interior: shelf over the window,weight taken from the list
+TH01-INT-STR-0001-A,Linen cabinet,1,9.0,9.0,0.0,"typed, ASSUMED",interior: linen cabinet,weight taken from the list
+TH01-INT-STR-0002-A,"Shelf over the bath, space for bags",1,6.0,6.0,0.0,"typed, ASSUMED",interior: shelf over the bath,weight taken from the list
+TH01-INT-STR-0003-A,Open shelf for clothes,1,3.0,3.0,0.0,"typed, ASSUMED",interior: clothes shelf,weight taken from the list
+TH01-INT-STP-0001-A,"Storage stairs, outline of the whole block",1,26.0,26.0,0.0,"typed, ASSUMED",interior: stairs,weight taken from the list
+TH01-INT-LNG-0001-A,Bench on the sun side with cushion,1,15.0,15.0,0.0,"typed, ASSUMED",interior: sun bench,weight taken from the list
+TH01-INT-LNG-0002-A,Bench on the far side with cushion,1,15.0,15.0,0.0,"typed, ASSUMED",interior: far bench,weight taken from the list
+TH01-INT-BED-0001-A,Bed with mattress,1,28.0,28.0,0.0,"typed, ASSUMED",interior: bed,weight taken from the list
+TH01-INT-LNG-0003-A,"Table top, without leg and leaves",1,3.94,14.0,-10.06,volume x density,interior: table,
+TH01-PWR-SOL-0001-A,"Roof solar panel 430 W with mount, space 35 mm high",6,84.0,84.0,0.0,"typed, ASSUMED",solar: roof panel far 1,weight taken from the list
+TH01-PWR-BAT-0001-A,"Battery box, closed, wall as one block of tray, foam and barrier",1,45.0,44.8,0.2,"typed, ASSUMED",battery line less six packs,
+TH01-PWR-BAT-0002-A,"Battery pack 5.12 kWh, EG4 LifePower4 V2",6,271.2,271.2,0.0,"typed, SOURCED",battery line,EG4 product page
+TH01-PWR-INV-0002-A,"Inverter/charger 48 V, 3 kVA, 120 V",2,38.0,38,0.0,"typed, SOURCED","part of the 85 kg power bay row, DEC-024",maker's sheet
+TH01-PWR-SOL-0101-A,Ground solar panel 430 W with backing,8,110.4,110.0,0.4,"typed, ASSUMED",solar: ground panels,"panel 7.3 SOURCED + backing 6.5 ASSUMED, savings.yaml"

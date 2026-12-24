@@ -18,15 +18,24 @@ def test_both_models_are_accepted():
     for m in (EQ, JO): assert spec.problems(m, P) == []
 
 
-def test_sizes_come_from_the_layout_file():
-    size = {q.number: q.shape.bounding_box().size for q in EQ.parts}
-    for q in equipment.E["parts"]: s = size[q["n"]]; assert [s.X, s.Y, s.Z] == pytest.approx(q["size"] if "size" in q else equipment.extent(q["box"]), abs=.01)
+def test_sizes_come_from_the_interior_plan():
+    size = {q.number: q.shape.bounding_box().size for q in EQ.parts}; B = equipment.blocks()
+    for q in equipment.E["parts"]:
+        c = B[q["block"]]; s = size[q.get("n", c["n"])]; got = [s.X, s.Y, s.Z]; assert got == pytest.approx(q.get("size", c["size"]), abs=.01)
+        if "size" in q: assert "size_from" in q and all(g <= r + 1 for g, r in zip(got, c["size"])), f"{q['block']} does not fit its place"
+    assert sum(q["size"][2] for q in equipment.E["parts"] if q["block"] == "outdoor units") <= B["outdoor units"]["size"][2]      # one above the other
 
 
-def test_every_part_has_a_reason_and_the_missing_ones_are_not_drawn():
-    for q in equipment.E["parts"]: assert ("material" in q) or (q["why"] and q["label"] in spec.LABELS)
-    names = " ".join(q.description for q in EQ.parts).lower(); assert "controller" not in names and "roof" not in names and "power bay" not in names
-    assert all(len(r) == 3 and all(r) for r in equipment.E["no_agreed_size"])
+def test_every_typed_weight_has_a_reason_and_the_held_parts_are_not_drawn():
+    for q in equipment.E["parts"]: assert ("kg" in q) == ("why" in q) == ("label" in q)
+    drawn = {q["block"] for q in equipment.E["parts"]}; assert not drawn & {"power bay", "low power box", "breaker panel", "bath wall", "stair wall", "side wall 1", "side wall 2", "door", "skylight"}
+    assert all(len(r) == 3 and all(r) for r in equipment.E["no_agreed_size"]) and "controller" not in " ".join(q.description for q in EQ.parts).lower()
+
+
+def test_every_block_of_the_plan_is_drawn_held_or_listed():
+    """A block added to the interior later must not be forgotten here."""
+    left = set(equipment.blocks()) - {q["block"] for q in equipment.E["parts"]} - {"battery box"}
+    assert {b for b in left if not b.startswith(("window ", "roof panel "))} == {"power bay", "low power box", "breaker panel", "bath wall", "stair wall", "side wall 1", "side wall 2", "door", "skylight", "deck guard"}
 
 
 def test_tanks_hold_what_they_must():
@@ -67,5 +76,4 @@ def test_joint_weights_agree_with_the_study():
 
 
 def test_mass_list_rows_are_found():
-    for q in equipment.E["parts"]:
-        for r in q.get("list", []): assert W.row(*r) > 0
+    for q in equipment.E["parts"]: assert W.listed(q)[0] >= 0

@@ -1,69 +1,77 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
 # Equipment, furniture and panels as separate parts, not yet placed in the house. Read by models/equipment.py and equipment_weights.py.
-# box:   name in layout/layouts.yaml; its size is read from there, so it follows that file. "bath/..." is the bathroom's own list.
-# size:  [along the house, across, up] mm, only where no box holds it; `size_from` says where it was agreed.
-# kg:    weight of one, with its label and reason. material instead of kg: weight is volume x density.
-# list:  rows of the mass list this part answers to, all pieces together: [file, group, start of the row]. files: savings = sim/weight/savings.yaml, water = water/parts.yaml
-# Numbers follow the draft of the gooseneck interior where it has the same part.
-plan: B front bath        # merged plan. When DEC-022 is merged, point this to the new boxes and run again
+# block: name in interior/cad_blocks.csv (plan A, DEC-022). Its part number, size and weight are read from there, so this file follows the plan.
+# size:  [along the house, across, up] mm, only where something better than the block is agreed; `size_from` says where.
+# kg:    weight of one, with its label and reason, only where something better than the block's weight is agreed. material instead: weight is volume x density.
+# list:  what the mass list has for it: rows of interior/masses.csv [budget line, item]. Without it, the rows of the block itself. share: this part's share of them
+plan: A Rear window
 
 parts:
-  - {n: TH01-GRW-DOS-0004-A, name: "Dosing machine, outline without road mounts", size: [997.1, 609.5, 1079.5], size_from: interfaces/ICD-01-dosing-machine.md, size_label: SOURCED, kg: 162.5, label: SOURCED, why: "ICD-01, empty", look: GARDEN, params: [garden_doser, 162.5]}
-  - {n: TH01-GRW-SUN-0001-A, name: "Grow rack: root trays with vines above", box: "root trays, vines above", kg: 90, label: ASSUMED, why: layout share of the garden line, look: GARDEN}
-  - {n: TH01-GRW-SHV-0001-A, name: "Grow rack: stacked shelves, five tiers", box: stacked shelves, kg: 50, label: ASSUMED, why: layout share of the garden line, look: GARDEN}
-  - {n: TH01-GRW-MSH-0001-A, name: Mushroom rack in the cleaning cupboard, box: "cleaning, mushrooms", kg: 15.5, label: ASSUMED, why: "layout share of the garden line; the cupboard's own 8 kg are not in it", look: GARDEN}
-  - {n: TH01-GRW-DOS-0002-A, name: "Garden tanks, one space for three", box: garden tanks, kg: 10.85, label: ASSUMED, why: "155 L at 0.07 kg/L as in savings.yaml", look: WATER, list: [[savings, water_system, four tanks]], share: 0.2793}
-  - {n: TH01-WAT-FRS-0001-A, name: Drinking water tank 200 L with baffle, box: drinking water, kg: 17, label: ASSUMED, why: water/parts.yaml, look: WATER, list: [[water, drinking water, tank 200 L]]}
-  - {n: TH01-WAT-FRS-0002-A, name: "Water treatment and pumps, reserved space", box: water treatment, kg: 48, label: ASSUMED, why: layout share of the water line, look: WATER}
-  - {n: TH01-WAT-GRY-0001-A, name: Greywater tank 120 L, box: treated greywater, kg: 8.4, label: ASSUMED, why: "120 L at 0.07 kg/L", look: WATER, list: [[water, grey and waste, tanks 120]], share: 0.5455}
-  - {n: TH01-WAT-WST-0001-A, name: Waste tank 100 L, box: waste tank, kg: 7.0, label: ASSUMED, why: "100 L at 0.07 kg/L", look: WATER, list: [[water, grey and waste, tanks 120]], share: 0.4545}
-  - {n: TH01-WAT-GRY-0002-A, name: Tank for caught water 25 L, box: bath/catch tank, kg: 4, label: ASSUMED, why: "layout, with pump", look: WATER, list: [[uncounted, "", Tank and pump for caught water]]}
-  - {n: TH01-WAT-HOT-0001-A, name: "Water heater 15 L, reserved space", box: water heater, kg: 7.8, label: SOURCED, why: "Bosch ES4 sheet, DEC-023; its own size was not written down", look: WATER, list: [[water, hot water, heater 15 L]]}
-  - {n: TH01-BTH-SHW-0001-A, name: "Shower, outline with 40 mm walls", box: bath/shower, kg: 53, label: ASSUMED, why: savings.yaml, look: WATER, list: [[savings, bathroom, shower walls], [savings, bathroom, shower frame]]}
-  - {n: TH01-BTH-TOI-0001-A, name: "Toilet, gravity, over the waste tank", box: bath/toilet, kg: 12, label: CALCULATED, why: "25 as budgeted + 8 in uncounted.csv - 21 saved by the weight study, reports/gate-1/water-system.md; its flush pump is in the water parts", look: WATER, list: [[savings, bathroom, toilet], [uncounted, "", Vacuum or pumped toilet]]}
-  - {n: TH01-BTH-FIX-0001-A, name: "Basin with tap, cabinet and mirror, outline of the basin", box: bath/basin, kg: 11, label: ASSUMED, why: savings.yaml, look: WATER, list: [[savings, bathroom, basin]]}
-  - {n: TH01-CLI-HPM-0001-A, name: Outdoor unit for the rooms, size: [300, 800, 500], size_from: "reports/gate-1/climate-units.md, 'about 0.8 x 0.3 x 0.5 m'", size_label: ASSUMED, kg: 25.0, label: SOURCED, why: "Gree Livo sheet, an example, DEC-029", look: CLIMATE, list: [[savings, climate, outdoor unit]], share: 0.5}
-  - {n: TH01-CLI-HPM-0003-A, name: Outdoor unit for the garden, size: [300, 800, 500], size_from: "reports/gate-1/climate-units.md, 'about 0.8 x 0.3 x 0.5 m'", size_label: ASSUMED, kg: 24.8, label: SOURCED, why: "ACiQ Infinity sheet, an example, DEC-029", look: CLIMATE, list: [[savings, climate, outdoor unit]], share: 0.5}
-  - {n: TH01-CLI-HPM-0002-A, name: "Indoor climate units, reserved space 1", box: climate units, kg: 41, label: ASSUMED, why: "layout share, from before DEC-029", look: CLIMATE}
-  - {n: TH01-CLI-DEH-0001-A, name: "Indoor climate units, reserved space 2", box: climate units 2, kg: 24, label: ASSUMED, why: "layout share, from before DEC-029", look: CLIMATE}
-  - {n: TH01-CLI-HTR-0001-A, name: Backup heater in its steel housing, box: backup heater, kg: 8.9, label: ASSUMED, why: "heater 5.9 + housing 3, uncounted.csv", look: CLIMATE}
-  - {n: TH01-CLI-HTR-0002-A, name: Heater fuel tank with tray and 5 L, box: heater fuel, kg: 5.7, label: ASSUMED, why: "tank and tray 1.5 + fuel 4.2, uncounted.csv", look: CLIMATE}
-  - {n: TH01-INT-KIT-0001-A, name: "Kitchen: cabinet, worktop, sink, hob, hood", box: kitchen, kg: 68, label: ASSUMED, why: savings.yaml, look: LIVING, list: [[savings, interior, kitchen cabinet], [savings, interior, worktop], [savings, interior, slides]]}
-  - {n: TH01-INT-KIT-0004-A, name: Fridge and pantry cupboard, box: "fridge, pantry", kg: 47, label: ASSUMED, why: "fridge 27 SOURCED, board 20 ASSUMED", look: LIVING, list: [[savings, interior, fridge]]}
-  - {n: TH01-INT-LNG-0001-A, name: Bench on the sun side with cushion, box: sun bench, kg: 15, label: ASSUMED, why: savings.yaml, look: LIVING, list: [[savings, interior, two benches]], share: 0.5}
-  - {n: TH01-INT-LNG-0002-A, name: Bench on the far side with cushion, box: far bench, kg: 15, label: ASSUMED, why: "savings.yaml; the layout adds 8 for the clothes cupboard", look: LIVING, list: [[savings, interior, two benches]], share: 0.5}
-  - {n: TH01-INT-LNG-0003-A, name: "Table top, without its leg", box: table, material: honeycomb_board, finish: FIN-BOARD-WHITE, list: [[savings, interior, table]]}
-  - {n: TH01-INT-LNG-0004-A, name: "Desk top, without brackets", box: desk, material: honeycomb_board, finish: FIN-BOARD-WHITE, list: [[savings, interior, desk]]}
+  - {block: dosing machine, name: "Dosing machine, outline without road mounts", size: [997.1, 609.5, 1079.5], size_from: interfaces/ICD-01-dosing-machine.md, kg: 162.5, label: SOURCED, why: "ICD-01, empty", look: GARDEN}
+  - {block: "root trays, vines above", name: "Grow rack: root trays with vines above", look: GARDEN}
+  - {block: stacked shelves, name: "Grow rack: stacked shelves, five tiers", look: GARDEN}
+  - {block: "cleaning, mushrooms", name: Mushroom rack in the cleaning cupboard, kg: 15.5, label: ASSUMED, why: "garden share of the block; the cupboard's own 8 kg are not in it", look: GARDEN, list: [[garden_doser, "cleaning, mushrooms"]]}
+  - {block: garden tanks, name: "Garden tanks with nutrient loops, one space for three", kg: 21, label: ASSUMED, why: "water/parts.yaml, tanks and three loops together", look: WATER}
+  - {block: chemical box, name: Locked box for acids and salts, look: GARDEN}
+  - {block: drinking water, name: Drinking water tank 200 L with baffle, kg: 17, label: ASSUMED, why: water/parts.yaml, look: WATER}
+  - {block: water treatment, name: "Water treatment and pumps, reserved space", look: WATER}
+  - {block: treated greywater, name: Greywater tank 120 L, kg: 8.4, label: ASSUMED, why: "120 L at 0.07 kg/L, water/parts.yaml", look: WATER}
+  - {block: waste tank, name: Waste tank 100 L, kg: 7.0, label: ASSUMED, why: "100 L at 0.07 kg/L, water/parts.yaml", look: WATER}
+  - {block: catch tank, name: Tank for caught water 25 L, look: WATER}
+  - {block: water heater, name: "Water heater 15 L, reserved space", kg: 7.8, label: SOURCED, why: "Bosch ES4 sheet, DEC-023; its own size was not written down. The plan has its weight inside the kitchen's 40 kg of water parts", look: WATER, list: []}
+  - {block: shower, name: "Shower, outline", look: WATER}
+  - {block: toilet, name: "Toilet, gravity, over the waste tank", look: WATER}
+  - {block: basin, name: "Basin with tap, cabinet and mirror, outline of the basin", kg: 11, label: ASSUMED, why: "savings.yaml; the plan's 14 hold the 3 kg shower fan too", look: WATER}
+  - {block: outdoor units, name: Outdoor unit for the rooms, size: [300, 800, 500], size_from: "reports/gate-1/climate-units.md, 'about 0.8 x 0.3 x 0.5 m', ASSUMED", kg: 25.0, label: SOURCED, why: "Gree Livo sheet, an example, DEC-029", look: CLIMATE, share: 0.5}
+  - {block: outdoor units, n: TH01-CLI-HPM-0003-A, name: Outdoor unit for the garden, size: [300, 800, 500], size_from: "reports/gate-1/climate-units.md, 'about 0.8 x 0.3 x 0.5 m', ASSUMED", kg: 24.8, label: SOURCED, why: "ACiQ Infinity sheet, an example, DEC-029", look: CLIMATE, share: 0.5}
+  - {block: climate units, name: "Indoor climate units, reserved space 1", look: CLIMATE}
+  - {block: climate units 2, name: "Indoor climate units, reserved space 2", look: CLIMATE}
+  - {block: backup heater, name: Backup heater in its steel housing, kg: 8.9, label: ASSUMED, why: "heater 5.9 + housing 3, layout/uncounted.csv; the list has one row of 26 kg for the whole set", look: CLIMATE, list: []}
+  - {block: heater fuel, name: Heater fuel tank with tray and 5 L, kg: 5.7, label: ASSUMED, why: "tank and tray 1.5 + fuel 4.2, layout/uncounted.csv; as above", look: CLIMATE, list: []}
+  - {block: winter fuel can, name: "Can for winter fuel, empty", look: CLIMATE}
+  - {block: kitchen, name: "Kitchen: cabinet, worktop, sink, hob, fridge", kg: 95, label: ASSUMED, why: "interior share of the block; its 40 kg of water parts are not in it", look: LIVING, list: [[interior, kitchen]]}
+  - {block: wall cupboards, name: Wall cupboards with hood, look: LIVING}
+  - {block: shelf over the window, name: Shelf over the kitchen window, look: LIVING}
+  - {block: linen cabinet, name: Linen cabinet, look: LIVING}
+  - {block: shelf over the bath, name: "Shelf over the bath, space for bags", look: LIVING}
+  - {block: clothes shelf, name: Open shelf for clothes, look: LIVING}
+  - {block: stairs, name: "Storage stairs, outline of the whole block", look: LIVING}
+  - {block: sun bench, name: Bench on the sun side with cushion, look: LIVING}
+  - {block: far bench, name: Bench on the far side with cushion, look: LIVING}
+  - {block: bed, name: Bed with mattress, look: LIVING}
+  - {block: table, name: "Table top, without leg and leaves", material: honeycomb_board, finish: FIN-BOARD-WHITE}
+  - {block: roof panel far 1, name: "Roof solar panel 430 W with mount, space 35 mm high", copies: 6, look: POWER, list: [[solar, roof panel far 1]]}
 
 # Parts built from several agreed numbers; drawn by models/equipment.py
 built:
-  battery: {box_n: TH01-PWR-BAT-0001-A, pack_n: TH01-PWR-BAT-0002-A, box: battery box, box_kg: 45, pack_kg: 45.2, box_why: "params, battery line", pack_why: "EG4 product page, SOURCED", params: battery}
-  bed: {boards_n: TH01-INT-BED-0001-A, mattress_n: TH01-INT-BED-0002-A, box: bed, mattress: [1400, 2100, 120], from: "sim/weight/savings.yaml, 'bed boards and mattress, 1.4 x 2.1 x 0.12 m'", list: [[savings, interior, bed boards]]}
-  inverters: {n: TH01-PWR-INV-0002-A, from: electronics/power/system.yaml, why: "MultiPlus-II 48/3000 120 V, maker's sheet, SOURCED, DEC-024", list: [[savings, power_wiring, main inverter], [savings, power_wiring, second small inverter]]}
-  ground_panels: {n: TH01-PWR-SOL-0101-A, count: 8, stack: panel_stack, kg: 13.8, why: "panel 7.3 SOURCED + backing 6.5 ASSUMED, savings.yaml", layout_spread: ground panels}
+  battery: {pack_n: TH01-PWR-BAT-0002-A, box: battery box, box_kg: 45, pack_kg: 45.2}       # params battery line; pack from the EG4 product page, SOURCED
+  inverters: {n: TH01-PWR-INV-0002-A, from: electronics/power/system.yaml}                  # maker's sheet, SOURCED, DEC-024
+  ground_panels: {n: TH01-PWR-SOL-0101-A, count: 8, kg: 13.8, why: "panel 7.3 SOURCED + backing 6.5 ASSUMED, savings.yaml"}      # size of the stack: panel_stack in layout/layouts.yaml
 
 no_agreed_size:           # [part, what is known, what is missing]
-  - [Power bay or locker, "450 x 600 x 1,890 mm kept free in the merged plan; the electrical design needs about 1,200 x 1,050 x 330 mm (DEC-024)", "its place. Stays an empty reserved space, not drawn"]
+  - [Power bay, "1,065 x 610 x 1,080 mm above the dosing machine, 110 kg with its fire box (DEC-022)", "a fire engineer's yes. Stays an empty reserved space, not drawn"]
+  - [Low power box and breaker panel, "330 x 280 x 1,070 and 90 x 280 x 600 mm in the plan", "power equipment, left out with the power bay"]
+  - [Roof panel mounts, "35 mm of height and 14 kg with the panel", "panel thickness, clamps, height above the roof"]
+  - [Room unit and garden unit indoors, "9.0 and 10.8 kg as examples (DEC-029)", "their own sizes; only the two reserved spaces are drawn"]
+  - [Fridge body, "Dometic NRX 130C, 27 kg", "its size in a project file; it stands inside the kitchen outline"]
+  - ["Table leg and leaves, bench boards, cushions, mattress, bed boards, stair boards", "weights of whole pieces", sizes]
+  - [Cleaning cupboard, "8 kg", "its own size; it shares the mushroom rack's space"]
+  - ["Entry steps, ladders", "12, 4 and 4 kg", size]
+  - [Deck guard, "1,638 x 930 mm, 8 kg", "its bars; the plan has only a flat space 30 mm thick"]
   - [Solar controllers, "four, 1.25 to 3.0 kg, sizes in electronics/power/system.yaml (DEC-024)", "left out on purpose until the power bay is settled"]
   - ["Fuses, bus bars, contactors, 24 V supplies, truck charger", "25 kg and more; a 300 mm wide column is assumed (DEC-024)", "chosen products and sizes; a listed solar arc detector has not been found"]
-  - [Roof solar panels, "2,054 x 1,093 mm, 7.3 kg, 430 W, five in the merged roof plan (DEC-006)", "thickness, mounts and height above the roof"]
-  - [Room unit and garden unit indoors, "9.0 and 10.8 kg as examples (DEC-029)", "their own sizes; only the two old reserved spaces are drawn"]
   - [Dehumidifier, "25 kg", "size and model; it must be switchable to either inverter"]
   - [Fresh-air exchanger with ducts, "14 kg, ducts and fans 18 kg", size]
   - [Three garden tanks one by one, "155 L and one space for all three", "size of each"]
   - [Wall thickness of every tank, "weights at 0.07 kg per liter", "thickness and fittings"]
-  - [Water heater body, "15 L, 7.8 kg", "its size; the 400 x 400 x 500 mm space is from the 12 L guess"]
-  - ["Pumps, pressure tank, filters, ultraviolet lamps, valves", "weights in water/parts.yaml", "sizes; one 310 x 540 x 490 mm space holds them"]
+  - [Water heater body, "15 L, 7.8 kg", "its size; the 400 x 400 x 500 mm space is from an earlier 12 L guess"]
+  - ["Pumps, pressure tank, filters, ultraviolet lamps, valves", "weights in water/parts.yaml", "sizes; one 280 x 525 x 490 mm space holds them"]
   - [Flush cup and flush pump, "1.0 and 2.0 kg", "size; the pump is not chosen"]
-  - [Fridge body, "Dometic NRX 130C, 27 kg", "its size in a project file; the cupboard is drawn"]
   - ["Kitchen boards, drawers, sink, hob, hood", "6.5 m2 of board", "division and board thickness"]
-  - ["Table leg, desk brackets, bench boards, cushions", "weights in savings.yaml", sizes]
   - [Shelves inside the grow racks, "five tiers", "tier height, trays, lamps"]
-  - [Cleaning cupboard and clothes cupboard, "8 kg each", "own sizes; they share the mushroom rack's and the far bench's space"]
   - [Kitchen fan and shower fan, "95 and 25 L/s", size]
   - ["Starlink dish, roof fan", "dish 384 x 306 mm", "thickness, mount, fan model"]
-  - [Dosing machine base and road mounts, "110 mm high, 20 kg likely", "design; the machine has no fixed mounting points (ICD-01)"]
-  - ["Entry steps, bed ladder", "12 and 4 kg", size]
+  - [Dosing machine base and road mounts, "175 mm high in the plan, 20 kg likely", "design; the machine has no fixed mounting points (ICD-01)"]
   - [Frame bolts in blind inserts, "eight M8 within 100 mm of one point on each rail", "insert product, bolt length and spacing"]
   - [Hollow door seals, "12 x 8 mm outside", "wall thickness"]
   - ["Glazing spacer, sealing tape under window frames", "12 x 10 mm and 5 mm thick", "material and density"]
