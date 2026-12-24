@@ -1,22 +1,37 @@
-site,month,case,room_mean,room_low,room_high,garden_low,garden_high,over28_pct,under16_pct,damp_over60_pct
-Phoenix,7,both units,25.3,25.0,25.6,24.9,27.1,0.0,0.0,0.0
-Phoenix,7,"garden unit left, doors shut",30.8,25.7,35.9,17.8,21.8,92.0,0.0,0.0
-Phoenix,7,"garden unit left, doors open",27.3,24.2,32.2,17.9,23.1,40.0,0.0,0.0
-Phoenix,7,"garden unit left, doors open and a fan",25.9,24.1,30.3,18.3,23.8,8.1,0.0,1.4
-Phoenix,7,"room unit left, doors shut",25.5,25.1,26.7,25.0,31.0,0.0,0.0,0.0
-Phoenix,7,"room unit left, doors open",25.5,25.1,26.8,25.0,28.9,0.0,0.0,0.0
-Phoenix,7,"both lost, doors open",40.7,31.1,50.1,31.2,50.8,100.0,0.0,0.0
-Atlanta,7,both units,24.6,22.0,25.4,21.9,27.1,0.0,0.0,11.0
-Atlanta,7,"garden unit left, doors shut",28.8,24.3,33.0,17.8,21.2,63.3,0.0,13.2
-Atlanta,7,"garden unit left, doors open",26.2,23.8,29.7,18.0,23.1,13.3,0.0,15.2
-Atlanta,7,"garden unit left, doors open and a fan",25.0,23.6,27.7,19.4,23.7,0.0,0.0,51.0
-Atlanta,7,"room unit left, doors shut",25.3,24.5,25.8,24.2,29.5,0.0,0.0,7.4
-Atlanta,7,"room unit left, doors open",25.3,24.5,25.8,24.4,27.8,0.0,0.0,11.8
-Atlanta,7,"both lost, doors open",33.4,24.7,41.4,24.9,42.0,97.8,0.0,23.3
-Minneapolis,1,both units,20.6,20.1,25.1,18.4,27.2,0.0,0.0,0.1
-Minneapolis,1,"garden unit left, doors shut",18.2,9.7,24.7,21.2,27.9,0.0,18.0,23.2
-Minneapolis,1,"garden unit left, doors open",20.3,17.1,24.6,20.8,27.4,0.0,0.0,13.2
-Minneapolis,1,"garden unit left, doors open and a fan",20.4,19.5,24.4,20.7,26.5,0.0,0.0,13.1
-Minneapolis,1,"room unit left, doors shut",20.5,17.3,25.2,14.8,31.6,0.0,0.0,0.0
-Minneapolis,1,"room unit left, doors open",20.5,17.1,25.3,15.6,29.2,0.0,0.0,0.0
-Minneapolis,1,"both lost, doors open",7.7,-6.4,24.1,-5.7,27.8,0.0,95.7,90.5
+site,month,plan,backup_heater,case,room_mean,room_low,room_high,garden_low,garden_high,over28_pct,under16_pct,damp_over60_pct,garden_over80_pct
+Phoenix,7,full,False,both work,25.5,25.1,27.1,21.8,27.4,0.0,0.0,0.0,0.0
+Phoenix,7,full,False,"room unit lost, doors shut",32.8,25.9,39.4,17.9,28.1,97.0,0.0,0.0,0.0
+Phoenix,7,full,False,"room unit lost, doors open",29.9,24.3,36.4,18.0,28.8,71.1,0.0,0.0,0.0
+Phoenix,7,full,False,"room unit lost, doors open and a fan",27.9,24.2,34.1,18.5,29.1,51.0,0.0,0.4,0.0
+Phoenix,7,full,False,"garden unit lost, doors open",25.5,25.1,26.4,24.6,27.1,0.0,0.0,1.2,0.0
+Phoenix,7,full,False,"both lost, doors open",40.2,30.8,49.3,30.5,48.9,100.0,0.0,0.0,0.0
+Phoenix,7,rest,False,both work,25.5,25.1,26.8,25.0,27.2,0.0,0.0,0.0,0.0
+Phoenix,7,rest,False,"room unit lost, doors shut",31.7,25.8,37.4,17.9,24.8,95.0,0.0,0.0,0.0
+Phoenix,7,rest,False,"room unit lost, doors open",28.5,24.2,34.1,18.0,25.9,59.6,0.0,0.0,0.0
+Phoenix,7,rest,False,"room unit lost, doors open and a fan",26.8,24.2,32.1,18.5,26.6,32.0,0.0,0.6,0.0
+Phoenix,7,rest,False,"garden unit lost, doors open",25.5,25.1,26.8,25.0,28.9,0.0,0.0,0.0,0.0
+Phoenix,7,rest,False,"both lost, doors open",40.7,31.1,50.1,31.2,50.8,100.0,0.0,0.0,0.0
+Atlanta,7,full,False,both work,24.5,22.0,25.7,21.7,27.2,0.0,0.0,5.9,0.0
+Atlanta,7,full,False,"room unit lost, doors shut",29.9,24.4,34.6,17.9,23.8,77.5,0.0,10.6,0.0
+Atlanta,7,full,False,"room unit lost, doors open",27.0,23.8,31.6,18.3,24.2,36.5,0.0,9.5,0.0
+Atlanta,7,full,False,"room unit lost, doors open and a fan",25.4,23.4,29.5,20.1,24.9,1.5,0.0,53.9,0.1
+Atlanta,7,full,False,"garden unit lost, doors open",25.4,24.5,25.8,24.1,27.8,0.0,0.0,27.8,0.0
+Atlanta,7,full,False,"both lost, doors open",33.1,24.6,40.7,24.4,40.2,97.4,0.0,38.5,0.0
+Atlanta,7,rest,False,both work,24.9,22.4,25.8,21.9,27.1,0.0,0.0,8.9,0.0
+Atlanta,7,rest,False,"room unit lost, doors shut",29.5,24.4,34.1,17.9,22.8,71.9,0.0,12.4,0.0
+Atlanta,7,rest,False,"room unit lost, doors open",26.7,23.9,31.0,18.2,23.4,29.3,0.0,10.3,0.0
+Atlanta,7,rest,False,"room unit lost, doors open and a fan",25.3,23.8,28.9,20.5,24.0,0.4,0.0,49.6,0.0
+Atlanta,7,rest,False,"garden unit lost, doors open",25.3,24.5,25.8,24.4,27.8,0.0,0.0,11.8,0.0
+Atlanta,7,rest,False,"both lost, doors open",33.4,24.7,41.4,24.9,42.0,97.8,0.0,23.3,0.0
+Minneapolis,1,winter,False,both work,20.3,3.0,25.1,3.3,27.2,0.0,1.8,0.7,0.4
+Minneapolis,1,winter,False,"room unit lost, doors shut",18.0,0.3,24.8,0.8,29.1,0.0,18.5,23.6,0.4
+Minneapolis,1,winter,False,"room unit lost, doors open",20.1,2.8,24.8,2.8,27.6,0.0,1.9,14.3,0.2
+Minneapolis,1,winter,False,"room unit lost, doors open and a fan",20.2,2.8,24.6,2.8,26.9,0.0,1.7,14.0,0.3
+Minneapolis,1,winter,False,"garden unit lost, doors open",20.3,3.8,25.3,3.6,29.2,0.0,1.8,0.1,0.0
+Minneapolis,1,winter,False,"both lost, doors open",7.7,-6.4,24.1,-5.7,27.8,0.0,95.7,90.5,0.0
+Minneapolis,1,winter,True,both work,20.4,16.5,25.1,13.5,27.2,0.0,0.0,0.1,0.2
+Minneapolis,1,winter,True,"room unit lost, doors shut",18.8,16.5,24.8,13.5,28.0,0.0,0.0,19.8,0.2
+Minneapolis,1,winter,True,"room unit lost, doors open",20.3,16.5,24.8,14.8,27.4,0.0,0.0,13.4,0.0
+Minneapolis,1,winter,True,"room unit lost, doors open and a fan",20.3,16.5,24.6,15.5,26.5,0.0,0.0,13.3,0.0
+Minneapolis,1,winter,True,"garden unit lost, doors open",20.5,16.5,25.3,14.8,29.2,0.0,0.0,0.0,0.0
+Minneapolis,1,winter,True,"both lost, doors open",17.3,16.4,25.3,14.7,28.6,0.0,0.0,25.6,0.0
