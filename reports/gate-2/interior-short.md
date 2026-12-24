@@ -68,6 +68,21 @@ Places ASSUMED. Fits, weights and balance CALCULATED by `interior/short/plan.py`
 - Wall strips are at least 300 mm between openings and at the rear corner, 500 at the step, so this rule allows the full 1.0 m.
 - Axles at 3,085 mm for 19% on the hitch, 116 kg over the truck. Heavy chassis: 5,417 kg, 4.5% under the limit. The garden tanks step round the wheel cover (156 L).
 
+## Parts list of the bumper-pull, 8.0 m body
+
+`interior/short/bumper.py` puts the same parts where this plan has them and counts the same things: six panels, screens 36 kg, chemicals 15 kg, third mushroom box, bath window, 120 L tank, diesel box. CALCULATED from ASSUMED weights and places. Not reviewed. No check of ways, heights or daylight as for the gooseneck.
+
+| | Kilograms | Under the limit | Axles at 13% on the ball | On the ball |
+| --- | --- | --- | --- | --- |
+| Bumper-pull | 5,074 (11,186 lb) | 10.5% | 5,159 mm | 660 kg |
+| Tongue 0.5 m longer | 5,088 (11,217 lb) | 10.3% | 5,216 mm | 661 kg |
+| Shorter gooseneck, six panels, same count | 5,159, or 5,277 with the newer chassis weight of 1,343 kg | 9.0% or 6.9% | | |
+
+- Axles from the inside of the front wall. Chassis 1,087 and 1,101 kg from the four-trailer comparison; the split into 100 kg of tongue and the rest is ASSUMED.
+- 57 mm toward the sun side, centre of mass 1.53 m above the road.
+- **Battery** at x 3,940 to 4,550, clear of the front door, the bed and the bath. With the short tongue it needs 13.5% or more on the ball to clear the front axle tube by the 150 mm we assume; with the longer one it just fits at 13%.
+- The low power box, chemical box and outdoor units stay at the front, and the greywater tank goes under the bed. The backup heater stands at the rear.
+
 ## Not known
 
-Sway; weight of the bay's lining, heat shields, duct parts, ramp, extraction and bed panel, so the total can only rise; stowed places for table and seat; the bumper-pull's weights, wheels and battery place. Its way past the bath is 594 mm, 6 under our own rule. In plan A none of these faults is fixed, and its machine gets out with only 10 mm to spare on each side.
+Sway; weight of the bay's lining, heat shields, duct parts, ramp, extraction and bed panel, so the total can only rise; stowed places for table and seat; whether two landing legs and the tongue leave room for the front boxes of the bumper-pull. Its way past the bath is 594 mm, 6 under our own rule. In plan A none of these faults is fixed, and its machine gets out with only 10 mm to spare on each side.

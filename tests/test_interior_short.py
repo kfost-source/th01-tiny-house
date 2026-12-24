@@ -20,3 +20,16 @@ assert not [x for v in sketch.V.values() for x in sketch.check(v)['misses']]
 
 def test_short_plan():                      # own process: plan.py changes the numbers of interior/check.py
     r = subprocess.run([sys.executable, "-c", CODE], cwd=ROOT, capture_output=True, text=True); assert r.returncode == 0, r.stderr[-1500:]
+
+
+def test_bumper_parts():
+    code = """
+import sys; sys.path.insert(0, 'interior/short')
+import bumper as B
+o = B.rows(); s = B.balance(o, .13); door = B.V['door']
+assert abs(sum(r[2] for r in o) - 5074) < 5 and len(o) == len({(r[0], r[1]) for r in o})
+assert all(r[3] == 'axle' or -1100 <= r[3] <= B.L + 150 for r in o)
+assert B.BATTERY[0] >= door[1], 'battery under the door'
+assert sum(r[2] for r in o if r[1].startswith('roof panel')) == 84 and sum(r[2] for r in o if r[1].startswith('screens')) == 36
+"""
+    r = subprocess.run([sys.executable, "-c", code], cwd=ROOT, capture_output=True, text=True); assert r.returncode == 0, r.stderr[-1500:]
