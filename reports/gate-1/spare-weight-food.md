@@ -96,6 +96,18 @@ Winter / spring and fall / summer.
 | Minneapolis | 298 / 454 / 475 | 408 / 573 / 599 | 408 / 592 / 639 |
 | Seattle | 298 / 402 / 551 | 408 / 519 / 673 | 408 / 542 / 688 |
 
+**Against the pass limits of SYS-014,** plan, no moves / four moves spread over the year:
+
+| City | March to October, 800 asked | November to February, 300 asked |
+| --- | --- | --- |
+| Denver | 745 / 678, missed | 577 / 510, met |
+| Phoenix | 731 / 663, missed | 713 / 646, met |
+| Minneapolis | 633 / 565, missed | 408 / 340, met |
+| Seattle | 613 / 546, missed | 408 / 340, met |
+| Atlanta | 595 / 528, missed | 554 / 486, met |
+
+From March to October the model runs 15 crops in every city, unlike the older studies, because it cuts back how much is grown before it cuts crops. So SYS-013 fails there only after moves.
+
 A month too dark for 15 crops counts as winter mode: 298 g/day, or 408 with the second mushrooms, partly on outside power. That is 8 of 60 months in every step up to 5. SYS-014 asks 300 g/day for winter mode: 408 meets it, but after a move without mushrooms it is 188.
 
 ## The same weight spent in different ways
@@ -175,7 +187,7 @@ The higher hot water use is in all three rows; the little heat it may leave indo
 - **Hot water:** 0.8 kWh/day at the same 2 to 5 g per mol and about 10 mol per kWh is 16 to 40 g/day at most; the model says 14, because less is lost in dark spells.
 - With nothing added and the older hot water figure, the month average is 534 g/day, against 535 in the crop study.
 - Tests in `tests/test_spare_weight.py`: weights of every step by hand, battery books, every step adds food, roots and fruiting crops kept in step 2, moves, and stored results belong to these inputs.
-- **Reviewed twice by someone other than the author.** First the earlier plan, 12 findings. Then this one, 8 findings: today and the plan were rerun and match, the guard on the crops works in all 60 city-months, and the hot water is counted once. The largest findings were the weight sum, SYS-013 after a move and the weight that 800 g/day takes. All are corrected or stated here; the corrections were not reviewed again.
+- **Reviewed twice by someone other than the author.** First the earlier plan, 12 findings. Then this one, 8 findings: today and the plan were rerun and match, the guard on the crops works in all 60 city-months, and the hot water is counted once. The largest findings were the weight sum, SYS-013 after a move and the weight that 800 g/day takes. All are corrected or stated here; the corrections were not reviewed again. When the shared numbers moved to revision 10 the hot water would have counted twice in the crop program; the scripts now correct for that, a test guards it, and the results stayed the same.
 
 ## What this does not cover
 
@@ -183,7 +195,7 @@ Yields, care times and every added weight are ASSUMED. Mushrooms would be about 
 
 ## Proposed values for `params/th01.yaml`
 
-Not applied here.
+Not applied here. Revision 10 already has 2.2 kWh/day for hot water, with the later loop shower; this study uses 1.7 until then.
 
 | Entry | Now | Proposed |
 | --- | --- | --- |

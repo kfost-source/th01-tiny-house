@@ -10,7 +10,8 @@ import numpy as np, pandas as pd
 from scipy.optimize import LinearConstraint, Bounds, milp
 
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parent; sys.path.insert(0, str(ROOT / "params"))
-from check_params import load  # noqa: E402
+from check_params import load, load_bumper_pull  # noqa: E402
+if load()["garden"] != load_bumper_pull()["garden"]: print("WARNING: the garden in th01.yaml differs from the one the climate figures were made with (old bumper-pull). Rerun sim/moisture first.")
 P = load(); Z = P["garden"]["zones"]; val = lambda *k: __import__("functools").reduce(lambda d, x: d[x], k, P)["value"]
 C = pd.read_csv(HERE / "crops.csv").set_index("crop"); N = pd.read_csv(HERE / "nutrients_usda.csv").set_index("food").fillna(0)
 # Two adults, one woman and one man aged 19 to 50, per day. US dietary reference intakes; from memory, to be checked against the tables.

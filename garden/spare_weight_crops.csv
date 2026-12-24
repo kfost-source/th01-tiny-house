@@ -18,11 +18,11 @@ today,roots,sweet_potato,52.0,0.061,2.9
 today,leaves,kale,75.0,0.075,4.4
 today,roots,beet,35.0,0.035,2.3
 1 better lamps,leaves,lettuce,100.0,1.155,144.7
-1 better lamps,leaves,chard,100.0,0.307,27.1
+1 better lamps,leaves,chard,100.0,0.309,27.2
 1 better lamps,leaves,spinach,69.0,0.069,4.5
 1 better lamps,herbs,basil,100.0,0.1,7.4
 1 better lamps,herbs,parsley,15.0,0.015,0.5
-1 better lamps,leaves,green_onion,96.0,0.096,5.8
+1 better lamps,leaves,green_onion,96.0,0.096,5.7
 1 better lamps,roots,radish,69.0,0.069,4.8
 1 better lamps,fruiting,tomato,100.0,0.419,33.2
 1 better lamps,fruiting,pepper,96.0,0.096,5.1
@@ -32,9 +32,9 @@ today,roots,beet,35.0,0.035,2.3
 1 better lamps,microgreens,pea_shoot,100.0,0.4,78.9
 1 better lamps,microgreens,radish_microgreen,100.0,0.1,20.0
 1 better lamps,roots,potato,54.0,0.262,12.0
-1 better lamps,roots,sweet_potato,56.0,0.069,3.4
+1 better lamps,roots,sweet_potato,58.0,0.071,3.5
 1 better lamps,leaves,kale,69.0,0.069,4.2
-1 better lamps,roots,beet,44.0,0.044,3.0
+1 better lamps,roots,beet,42.0,0.042,2.8
 2 and 0.5 m2 of roots to leaves,leaves,lettuce,100.0,1.155,143.7
 2 and 0.5 m2 of roots to leaves,leaves,chard,100.0,0.491,42.1
 2 and 0.5 m2 of roots to leaves,leaves,spinach,58.0,0.058,3.2
@@ -42,7 +42,7 @@ today,roots,beet,35.0,0.035,2.3
 2 and 0.5 m2 of roots to leaves,herbs,parsley,15.0,0.015,0.5
 2 and 0.5 m2 of roots to leaves,leaves,green_onion,100.0,0.1,5.6
 2 and 0.5 m2 of roots to leaves,roots,radish,69.0,0.069,4.8
-2 and 0.5 m2 of roots to leaves,fruiting,tomato,100.0,0.401,32.3
+2 and 0.5 m2 of roots to leaves,fruiting,tomato,100.0,0.4,32.2
 2 and 0.5 m2 of roots to leaves,fruiting,pepper,96.0,0.096,5.1
 2 and 0.5 m2 of roots to leaves,fruiting,cucumber,100.0,1.059,95.9
 2 and 0.5 m2 of roots to leaves,legumes,climbing_bean,100.0,0.1,2.7
@@ -51,8 +51,8 @@ today,roots,beet,35.0,0.035,2.3
 2 and 0.5 m2 of roots to leaves,microgreens,radish_microgreen,100.0,0.1,20.0
 2 and 0.5 m2 of roots to leaves,leaves,kale,77.0,0.077,4.4
 2 and 0.5 m2 of roots to leaves,roots,potato,54.0,0.23,10.4
-2 and 0.5 m2 of roots to leaves,roots,sweet_potato,56.0,0.06,3.0
-2 and 0.5 m2 of roots to leaves,roots,beet,44.0,0.044,3.0
+2 and 0.5 m2 of roots to leaves,roots,sweet_potato,58.0,0.062,3.0
+2 and 0.5 m2 of roots to leaves,roots,beet,42.0,0.042,2.8
 3 and second mushrooms,leaves,lettuce,100.0,1.147,142.6
 3 and second mushrooms,leaves,chard,100.0,0.483,41.2
 3 and second mushrooms,leaves,spinach,60.0,0.06,3.3

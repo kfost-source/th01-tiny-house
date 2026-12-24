@@ -32,7 +32,8 @@ KG = dict(
     leaves_for_roots=(-30, -20, -10),    # 1 m2 of root tray turned into thin leaf trays: 35 kg of wet clay on 1.5 m2 today, thin mats instead
     ceiling_duct=(3, 5, 8),      # garden air to and from the new shelves, which stand over the dosing machine and not in the garden (DEC-022)
     bigger_drier=(12, 20, 35))   # 4.5 instead of 3.5 kW at the coil, only above 2.5 m2 more
-HOT = 0.8                        # kWh a day more for hot water than th01.yaml has: 1.7 instead of 0.9 (DEC-023, water-system.md)
+HOT0, HOT = 0.9, 0.8             # hot water, kWh a day: first estimate, and what the water study adds until the loop shower is used, 1.7 in all (DEC-023)
+HOT_C, HOT_H = (x - HOT0 for x in (C.P["energy_full"]["hot_water"]["value"], H.val("energy_full", "hot_water")))      # what of it the crop program and the house model already count, so that nothing counts twice
 FIT, FIT_PANELS = 2.3, 13        # most shelves (fit_check) and ground panels (aisle, 45 mm each) that find a place in floor plan B
 
 
@@ -66,7 +67,7 @@ def climate(a):
 def run(cl, lamp, shelf, panels, care, goal="grams", case="exp", min_g=0.0, roof=0, mush=0, swap=0, hot=HOT, guard=True, relax={}):
     """One city and month. care: minutes a day. No crop above 20% of the area, as the brief asks, so the cap grows with the garden."""
     lamps(LAMPS[lamp]); C.MUSH.update({k: v * (1 + mush) for k, v in MUSH1.items()})        # mush: a second batch of 1 kg of dry straw a week, 4 min and 0.2 kWh a day (ASSUMED)
-    o = C.BASE | dict(area=C.BASE["area"] | {"shelves": 2.0 + shelf + swap, "root_trays": 1.5 - swap}, labor=care, mushroom_labor=4.0 * (1 + mush), energy_extra=-0.2 * mush - hot, cap=0.2 * (6 + shelf), drying=MACHINE(shelf)[1]) | relax
+    o = C.BASE | dict(area=C.BASE["area"] | {"shelves": 2.0 + shelf + swap, "root_trays": 1.5 - swap}, labor=care, mushroom_labor=4.0 * (1 + mush), energy_extra=-0.2 * mush - (hot - HOT_C), cap=0.2 * (6 + shelf), drying=MACHINE(shelf)[1]) | relax
     if swap and guard:                                                          # smaller root trays must not cost roots, fruiting crops or legumes: each keeps the light it gets with the full trays, as far as they hold it
         a = run(cl, lamp, shelf, panels, care, roof=roof, mush=mush, hot=hot, case=case, relax={k: v for k, v in relax.items() if k != "area"})
         if a:

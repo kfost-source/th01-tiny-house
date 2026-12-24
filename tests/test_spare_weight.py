@@ -57,3 +57,10 @@ def test_today_is_the_crop_study():
 
 def test_every_step_adds_food():
     g = [S.loc[(USE, n), "grams"] for n in list(D.CASES)[:7]]; assert all(b > a + 1 for a, b in zip(g, g[1:]))          # step 2 is there for weight and adds little
+
+
+def test_hot_water_is_counted_once():
+    """1.7 kWh a day in all, whatever the shared file and the frozen one hold; and one stored case comes out again."""
+    assert W.HOT0 + W.HOT == pytest.approx(1.7); assert W.C.P["energy_full"]["hot_water"]["value"] - W.HOT_C == pytest.approx(W.HOT0); assert W.H.val("energy_full", "hot_water") - W.HOT_H == pytest.approx(W.HOT0)
+    n = "4 and a sixth roof panel"; g = pd.DataFrame(D.one((n, D.CASES[n], "Denver", USE))).grams.mean(); q = pd.read_csv(W.HERE / "spare_weight_days.csv")
+    assert g == pytest.approx(q[(q.case == n) & (q.site == "Denver") & (q.garden == USE)].grams.mean(), abs=.5)
