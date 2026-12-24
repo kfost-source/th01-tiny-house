@@ -83,7 +83,7 @@ def frost():
 
 def tanks():
     sealed = W["shower"] + W["sinks"] + W["drinking"] + W["plants_net"] + W["toilet"] + W["cleaning"]; m = json.loads((ROOT / "sim/moisture/results.json").read_text(encoding="utf-8"))["tanks"]
-    extra = I["old_nutrient_l_week"] / 7 + I["toilet_l_day"] - W["toilet"]; fresh = {k: v + extra for k, v in m["fresh_l_day"].items()}; grey = m["shower_and_basin_l_day"]; waste = m["kitchen_toilet_rinse_l_day"] + extra; k = I["tank_kg_per_l"]; rows = []; a = I["tanks"][0]; h = I["house"]
+    extra = I["old_nutrient_l_week"] / 7 + I["toilet_l_day"] - W["toilet"] + I["dosing_rinse_l_day"] - 1.0; fresh = {k: v + extra for k, v in m["fresh_l_day"].items()}; grey = m["shower_and_basin_l_day"]; waste = m["kitchen_toilet_rinse_l_day"] + extra; k = I["tank_kg_per_l"]; rows = []; a = I["tanks"][0]; h = I["house"]
     for f, g, w in I["tanks"]:
         kg = (f + g + w - sum(a)) * (k["shell"] + k["straps"]) + (g + w - a[1] - a[2]) * k["frost_cover"]; days = [min(f / fresh["sealed"], g / grey, w / waste), min(f / fresh["vented"], g / grey, w / waste)]
         rows.append(dict(fresh=f, grey=g, waste=w, days_shut=days[0], days_open=days[1], road_empty_extra_kg=kg, road_kg=h["provisional_kg"] + kg, margin_pct=100 * (1 - (h["provisional_kg"] + kg) / h["cap_kg"]),
@@ -93,15 +93,27 @@ def tanks():
                 reuse_plant=dict(days_gained=a[0] / (s - r["saves_l_day"]) - a[0] / s, kg=r["kg"], kg_per_day_gained=r["kg"] / (a[0] / (s - r["saves_l_day"]) - a[0] / s)))
 
 
+def flush():        # litres an air-charged tank gives between its two pressures, and the longest flow at the toilet's 11.4 L/min
+    f = I["flush_tank"]; v = f["volume_l"] * (1 - (f["low_bar"] + 1.013) / (f["high_bar"] + 1.013)); return dict(store_l=v, seconds_at_11_4_l_min=v / 11.4 * 60)
+
+
+def waste():        # what the 120 L waste tank still takes: days to 95%, room for a dosing batch cut short, weight if nobody empties it
+    use = tanks()["use"]["waste"]; full = 120 * I["waste_full"]; return dict(litres_at_95=full, per_day=use, days_to_95=full / use, days_at_12_l_flush=full / (use + 4), level_that_still_takes_33_l=full - 33, days_to_that_level=(full - 33) / use, spill_after_power_cut_l=dict(pump_cut_by_switch=0.9, without=33), forgotten_full_kg=full, road_kg_with_it_full=I["house"]["provisional_kg"] + full)
+
+
+def short_leak():   # both fail-shut valves close: what is left between valve and leak, against the pressure tank left open to the leak
+    l = I["leak"]; return dict(pressure_tank_feeds_leak_s=leak()["store_l"] / l["rate_l_min"] * 60, with_second_valve_s=l["valve_s"] + 5, torn_25_mm_fitting_l_s=0.6 * math.pi * .025 ** 2 / 4 * math.sqrt(2 * 9.81 * .45) * 1000, pan_drain_50_mm_l_s=0.6 * math.pi * .050 ** 2 / 4 * math.sqrt(2 * 9.81 * .06) * 1000)
+
+
 def garden_spill():     # nutrient loops leave the tray before a level sensor can see it
     return dict(level_drop_mm_in_60_s=I["leak"]["rate_l_min"] / 1000 / (W["garden_water"] / 1000 / .35) * 1000)
 
 
 CASES = [["kitchen"], ["shower_fresh"], ["top_up"], ["basin", "kitchen"], ["shower_fresh", "kitchen"], ["shower_fresh", "kitchen", "top_up"]]
 if __name__ == "__main__":
-    R = dict(network={f"{' + '.join(c)}, pipes x{s}": network(c, s) for s in (1, 2) for c in CASES}, hand_trunk_bar_at_8=pipe_loss_bar(8, 3, 12.3), hot=hot(), leak=leak(), frost=frost(), tanks=tanks(), garden=garden_spill())
+    R = dict(network={f"{' + '.join(c)}, pipes x{s}": network(c, s) for s in (1, 2) for c in CASES}, hand_trunk_bar_at_8=pipe_loss_bar(8, 3, 12.3), hot=hot(), leak=leak(), frost=frost(), tanks=tanks(), garden=garden_spill(), flush=flush(), waste=waste(), short_leak=short_leak())
     rnd = lambda x: {k: rnd(v) for k, v in x.items()} if isinstance(x, dict) else [rnd(v) for v in x] if isinstance(x, list) else round(x, 3) if isinstance(x, float) else x
     R = json.loads(json.dumps(rnd(R))); (HERE / "results.json").write_text(json.dumps(R, indent=1) + "\n", encoding="utf-8", newline="\n")
     out = ["PRESSURE AND FLOW, pump running"] + [f"{n:50s} pump {r['pump_l_min']:5.1f} L/min at {r['pump_bar']:.2f} bar | " + ", ".join(f"{t} {v['l_min']:.1f} of {v['wanted']}" for t, v in r["taps"].items()) for n, r in R["network"].items()]
     out += ["", "TANKS"] + [f"{r['fresh']}/{r['grey']}/{r['waste']} L: {r['days_shut']:.1f} days damper shut, {r['days_open']:.1f} open; road empty +{r['road_empty_extra_kg']:.0f} kg, {r['road_kg']:.0f} kg, margin {r['margin_pct']:.1f}%; road with drinking tank full {r['road_with_drinking_tank_full_kg']:.0f}; parked +{r['parked_extra_kg']:.0f} kg, every tank full {r['parked_all_tanks_full_kg']:.0f} kg; fill {r['refill_min_at_10_l_min']:.0f} min" for r in R["tanks"]["rows"]]
-    (HERE / "results.txt").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n"); print("\n".join(out)); print(json.dumps({k: R[k] for k in R if k not in ("network",)}, indent=None)[:5200])
+    (HERE / "results.txt").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n"); print("\n".join(out)); print(json.dumps({k: R[k] for k in R if k not in ("network",)}, indent=None)[:7200])

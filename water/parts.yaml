@@ -3,6 +3,8 @@
 drinking water:
   tank 200 L with baffle and level sensor: 17
   main valve, five zone valves, hand valves: 3.9
+  second fail-shut valve, its frost valve, floor-sensor relay: 0.8
+  hot valve and heater pressure switch: 0.5
   pump 24 V with strainer: 2.2     # pump 1.9 SOURCED
   pressure tank 5 L: 1.9
   flow, pressure and salt sensors, tap switches: 1.2
@@ -22,7 +24,8 @@ shower loop:
   loop heater: 2.5
   dump valve, sensors, pipes: 2.0
 grey and waste:
-  tanks 120 and 100 L: 15.4
+  tanks 120 and 120 L: 16.8     # waste tank 120 L since the review of the toilet
+  dump valve 3 in, drop pipe, rinse port, two level sensors, level switch: 3.0
   drains, dry traps, vents, caps: 11
 garden feed:
   tank 25 L, pump, filter, lamp: 7.5
@@ -30,7 +33,8 @@ garden feed:
 shared:
   straps and mounts: 15
   flush cup and capped port: 1.0
-  flush pump: 2.0
-  leak sensors, drip pans, pan under the drinking tank: 4.0
+  flush pump: 3.6                # SOURCED for the 12 V twin, 7.9 lb (Aqua King II Premium 4.0, 4149-153-A86)
+  flush pressure tank 8 L: 2.0
+  leak sensors, drip pans, pan under the drinking tank with 50 mm drain, spill pan of the feed tank: 5.0
 water left in the parts on the road:     # heater, filters and pressure tank drained for travel
   film and low points: 5

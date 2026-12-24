@@ -15,7 +15,7 @@ def mixed(d):
     """Groups of parts joined by pipe (open-air gaps cut the join) that hold more than one kind of water."""
     g = nx.Graph(); g.add_nodes_from(d["nodes"])
     for l in d["links"]:
-        if not (len(l) > 2 and l[2].get("gap")): g.add_edge(l[0], l[1])
+        if not (len(l) > 2 and (l[2].get("gap") or l[2].get("breaker") and "drink" not in {d["nodes"][n]["kind"] for n in l[:2]})): g.add_edge(l[0], l[1])
     return [(sorted(c), sorted({d["nodes"][n]["kind"] for n in c})) for c in nx.connected_components(g) if not any({d["nodes"][n]["kind"] for n in c} <= a for a in ALLOWED.values())]
 
 

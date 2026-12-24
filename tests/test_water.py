@@ -35,10 +35,19 @@ def test_heating_the_tank_stays_under_the_relief_and_frost_valves():
     assert R["hot"]["pressure_after_heating_bar"] < 4.0 < 4.5
 
 
+def test_a_vacuum_breaker_never_guards_drinking_water():
+    d = C.load(); i = next(i for i, l in enumerate(d["links"]) if l[1] == "T-402"); d["links"][i][2] = {"breaker": True}; assert C.mixed(d)
+
+
+def test_second_valve_flush_tank_and_pan_drain():
+    s = R["short_leak"]; assert s["pressure_tank_feeds_leak_s"] > 60 > s["with_second_valve_s"] and s["pan_drain_50_mm_l_s"] > s["torn_25_mm_fitting_l_s"]
+    assert R["flush"]["store_l"] >= 2.0 and R["waste"]["road_kg_with_it_full"] < 5670
+
+
 def test_heat_by_hand():
     assert R["hot"]["tank_in_warm_room"]["shower_kwh"] == pytest.approx(24 * 4186 * 22 / 3.6e6, abs=.002)
 
 
 def test_parts_stay_inside_the_present_weight():
     import yaml
-    p = yaml.safe_load((ROOT / "water/parts.yaml").read_text(encoding="utf-8")); total = sum(v for g in p.values() for v in g.values()); assert total <= 156 + 3 + 4     # line, baffle and tank for caught water in layout/uncounted.csv
+    p = yaml.safe_load((ROOT / "water/parts.yaml").read_text(encoding="utf-8")); total = sum(v for g in p.values() for v in g.values()); assert total <= 156 + 3 + 4 + 3     # line, baffle, tank for caught water in layout/uncounted.csv, 20 L more waste tank

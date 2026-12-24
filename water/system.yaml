@@ -1,5 +1,6 @@
 # Concept water system: what is joined to what. Places and pipe routes wait for the new floor plan.
 # kind: drink, loop (one person's shower), flush (toilet cup), grey, waste, caught, feed (nutrients), air (open to the room or outside)
+# A link with breaker: true is a pipe with a vacuum breaker: it stops suction, but is NOT an open drop and never counts as the barrier for drinking water.
 # A link with gap: true is a drop through open air, not a pipe. at: position on the drawing.
 nodes:
   FILL:   {kind: drink, at: [1, 94], name: "Fill port\noutside, locked"}
@@ -11,7 +12,11 @@ nodes:
   F-101:  {kind: drink, at: [75, 94], name: "F-101\n5 µm filter"}
   UV-101: {kind: drink, at: [88, 94], name: "UV-101 two LEDs\nAT-101 salt"}
   M-1:    {kind: drink, at: [88, 80], name: "M-1, 5 zone valves\nopen without power"}
-  E-101:  {kind: drink, at: [70, 72], name: "E-101 heater, 15 L\n4 bar relief valve"}
+  E-101:  {kind: drink, at: [70, 72], name: "E-101 heater, 750 W\nits own relief valve + 4 bar"}
+  XV-105: {kind: drink, at: [84, 72], name: "XV-105 hot valve\nopens after 60 °C"}
+  XV-102: {kind: drink, at: [54, 85.5], name: "XV-102, fail-shut\nbehind the tank"}
+  DV-104: {kind: drink, at: [31, 85.5], name: "DV-104 frost\nvalve, pump"}
+  OUT-5:  {kind: air, at: [31, 76.5], name: "Outside"}
   TMV-3:  {kind: drink, at: [104, 88], name: "TMV-3 mixer\nwith checks"}
   KIT:    {kind: drink, at: [122, 88], name: "Kitchen taps"}
   TMV-2:  {kind: drink, at: [104, 76], name: "TMV-2 mixer\nwith checks"}
@@ -39,14 +44,16 @@ nodes:
   X-301:  {kind: grey, at: [36, 22], name: "Cap and valve\nto sewer"}
   SPOOL:  {kind: grey, at: [74, 22], name: "Capped port for\nlater reuse"}
   T-402:  {kind: flush, at: [140, 62], name: "T-402 flush cup\n3 L"}
-  P-402:  {kind: flush, at: [140, 49], name: "P-402\nflush pump"}
-  WC:     {kind: waste, at: [140, 35], name: "Gravity toilet\nvacuum breaker"}
+  P-402:  {kind: flush, at: [140, 49], name: "P-402 flush pump\n8 L pressure tank"}
+  WC:     {kind: waste, at: [140, 35], name: "Gravity toilet\nwith vacuum breaker"}
   KITW:   {kind: waste, at: [140, 76], name: "Kitchen drain\ndry trap"}
-  T-401:  {kind: waste, at: [140, 20], name: "T-401 waste tank\nroof vent, heated"}
-  X-401:  {kind: waste, at: [120, 20], name: "Cap and valve\nto sewer"}
+  T-401:  {kind: waste, at: [140, 20], name: "T-401 waste tank, 120 L\nLSH-401 cuts P-501"}
+  OUT-6:  {kind: air, at: [122, 62], name: "Cup overflow\nto its pan"}
+  RINSE:  {kind: waste, at: [168, 20], name: "Rinse port, own\nvacuum breaker"}
+  X-401:  {kind: waste, at: [120, 20], name: "X-401 3 in valve\nand cap to sewer"}
   COIL:   {kind: caught, at: [156, 94], name: "Drying coils"}
-  T-501:  {kind: caught, at: [156, 80], name: "T-501 feed tank\n25 L"}
-  OUT-4:  {kind: air, at: [174, 80], name: "Spare coil\nwater, outside"}
+  T-501:  {kind: caught, at: [156, 80], name: "T-501 feed tank 25 L\nopen rim, spill pan"}
+  OUT-4:  {kind: air, at: [174, 80], name: "Spill pan drain,\noutside"}
   P-501:  {kind: caught, at: [156, 67], name: "P-501 pump\nF-501, UV-501"}
   DOSE:   {kind: feed, at: [174, 54], name: "Dosing machine\nown open tank"}
   GARD:   {kind: feed, at: [174, 38], name: "Three garden\nloops and tanks"}
@@ -54,7 +61,10 @@ links:
   - [FILL, T-101, {gap: true, tag: AG-1}]
   - [T-101, XV-101]
   - [XV-101, P-101]
-  - [P-101, FT-101]
+  - [P-101, XV-102]
+  - [XV-102, FT-101]
+  - [AC-101, DV-104]
+  - [DV-104, OUT-5, {gap: true, tag: AG-15}]
   - [P-101, AC-101]
   - [FT-101, F-101]
   - [F-101, UV-101]
@@ -64,9 +74,10 @@ links:
   - [M-1, TMV-2]
   - [M-1, TMV-1, {via: [[80, 80], [80, 62]]}]
   - [M-1, XV-103, {via: [[88, 66]]}]
-  - [E-101, TMV-1, {hot: true, via: [[57, 72]]}]
-  - [E-101, TMV-2, {hot: true, via: [[96, 72], [96, 76]]}]
-  - [E-101, TMV-3, {hot: true, via: [[95, 72], [95, 88]]}]
+  - [E-101, XV-105, {hot: true}]
+  - [XV-105, TMV-1, {hot: true, via: [[84, 64], [66, 64], [66, 62]]}]
+  - [XV-105, TMV-2, {hot: true, via: [[96, 72], [96, 76]]}]
+  - [XV-105, TMV-3, {hot: true, via: [[95, 72], [95, 88]]}]
   - [TMV-3, KIT]
   - [TMV-2, BAS]
   - [TMV-1, SH-1]
@@ -96,7 +107,9 @@ links:
   - [T-301, X-301]
   - [T-301, SPOOL]
   - [T-402, P-402]
-  - [P-402, WC, {gap: true, tag: AG-9}]
+  - [P-402, WC, {breaker: true, tag: VB-402}]
+  - [T-402, OUT-6, {gap: true, tag: AG-9}]
+  - [RINSE, T-401, {breaker: true, tag: VB-403}]
   - [WC, T-401]
   - [KITW, T-401, {via: [[151, 76], [151, 20]]}]
   - [T-401, X-401]
