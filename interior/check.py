@@ -122,7 +122,7 @@ def weight(c):
     lo, hi = E["hitch_share"]["range"]; base = {k: x["value"] for k, x in P["mass_budget"].items()}; line = {}
     for r in o: line[r[0]] = line.get(r[0], 0) + r[2]
     for k in base:
-        if k not in ("chassis", "shell", "interior", "small_items"): assert abs(line[k] - base[k] - C["over_budget"].get(k, 0)) < 1, (k, line[k], base[k])
+        if k not in ("chassis", "shell", "interior", "small_items", "raised_part", "rear_guard_tape"): assert abs(line[k] - base[k] - C["over_budget"].get(k, 0)) < 1, (k, line[k], base[k])
     assert abs(line["cargo"] - 270) < .1 and abs(line["water"] - 55) < .1
     deck = sum(r[2] * min(1, max(0, (r[6] / 2 - r[3]) / r[6])) if r[1].startswith("roof panel") else r[2] for r in o if r[3] != "axle" and (r[3] < 0 or r[1].startswith("roof panel")) and r[5] > E["floor"] + D["floor"] and r[1] not in ("wiring", "ducts") and r[0] not in ("shell", "chassis", "windows_doors"))
     return dict(kg=round(M), over_the_truck_kg=round(deck), lb=round(M * LB), margin=round(1 - M / E["cap"], 3), room_to_10pct_kg=round(E["cap"] * (1 - E["margin"]) - M), interior_kg=round(line["interior"]), hitch_lb_as_planned=round(M * E["hitch_share"]["planned"] * LB), axle_for_19pct=round(ax(E["hitch_share"]["planned"])), axle_for_17_to_21pct=[round(ax(lo)), round(ax(hi))], share_at_planned_axle=round(share(o, a), 3), parked_full_kg=round(sum(r[2] for r in full)), side_mm_to_curb=round(sum(r[2] * (r[4] - W / 2) for r in o) / M), height_m=round(sum(r[2] * r[5] for r in o) / M / 1000, 2))

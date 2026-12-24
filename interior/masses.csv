@@ -58,7 +58,7 @@ A Rear window,trailer_extras,"second way out, beyond its ladder",11,-1300,1946,2
 A Rear window,trailer_extras,second ladder at the deck,4,-1300,1946,2000,500
 A Rear window,trailer_extras,ladder at the bench window,4,5776,1073,507,200
 A Rear window,trailer_extras,"handrail, blinds, curtain",6,100,1073,2037,600
-A Rear window,trailer_extras,shades worked by hand,10,2590,400,2307,1980
+A Rear window,trailer_extras,screens closed by hand,10,2590,400,2307,1980
 A Rear window,trailer_extras,air duct and grilles at the bed,3,-1300,1946,2000,500
 A Rear window,trailer_extras,hand vent in the front door,1,1570,1846,1037,700
 A Rear window,trailer_extras,frame under the power bay,12,4122,1841,2717,1065
@@ -159,7 +159,7 @@ B Front room,trailer_extras,"second way out, beyond its ladder",11,-1300,1946,20
 B Front room,trailer_extras,second ladder at the deck,4,-1300,1946,2000,500
 B Front room,trailer_extras,ladder at the bench window,4,5776,1073,507,200
 B Front room,trailer_extras,"handrail, blinds, curtain",6,100,1073,2037,600
-B Front room,trailer_extras,shades worked by hand,10,2440,400,2307,1980
+B Front room,trailer_extras,screens closed by hand,10,2440,400,2307,1980
 B Front room,trailer_extras,air duct and grilles at the bed,3,-1300,1946,2000,500
 B Front room,trailer_extras,hand vent in the front door,1,1370,1846,1037,700
 B Front room,trailer_extras,frame under the power bay,12,3922,1841,2717,1065
@@ -267,7 +267,7 @@ C Sky room,trailer_extras,"second way out, beyond its ladder",11,-1300,1946,2000
 C Sky room,trailer_extras,second ladder at the deck,4,-1300,1946,2000,500
 C Sky room,trailer_extras,ladder at the bench window,4,6116,1073,507,200
 C Sky room,trailer_extras,"handrail, blinds, curtain",6,100,1073,2037,600
-C Sky room,trailer_extras,shades worked by hand,10,2590,400,2307,1980
+C Sky room,trailer_extras,screens closed by hand,10,2590,400,2307,1980
 C Sky room,trailer_extras,air duct and grilles at the bed,3,-1300,1946,2000,500
 C Sky room,trailer_extras,hand vent in the front door,1,1570,1846,1037,700
 C Sky room,trailer_extras,frame under the power bay,12,4122,1841,2717,1065
