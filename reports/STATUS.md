@@ -65,6 +65,16 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** many pass limits are the team's first choice. State licence rules come from summaries. The published NFPA 1192 is unread.
 - **Old results** about the trailer, layout and climate below were made for the 10,000 lb limit and stay as the record of their time.
 
+## Three days without cooling, and dry windows in winter (2026-12-24)
+
+- **Result:** with cooling lost, a Phoenix or Atlanta July is dangerous. With shades open and a warm house, rooms can pass 32 °C within an hour at noon. Windows do not fix it. The room unit held at 28 °C does: 5 to 10 kWh/day in Phoenix with shades closed, 8 to 13 with them open.
+- **Leave rule:** alarm at once, shades closed first, weak people and pets leave at the alarm, everybody after 30 minutes or at 30 °C.
+- **Minneapolis January, three days:** 6 to 10 L of diesel and up to 4.0 kWh/day for the frost heaters.
+- **Fresh air:** the fan must never be switched off to save power. Carbon dioxide alarm and a vent that opens by hand.
+- **Garden humidity in winter:** the limit follows the outdoor temperature by the skylight corner, 70% at most. Almost free with winter crops. Gutters stay.
+- **Checked:** by a separate reviewer, 11 findings, runs redone; the new runs wait for a second review. Old bumper-pull body: repeat on the new layout.
+- **Files:** `reports/gate-1/dark-days-and-damp.md`, `sim/moisture/three_days.py`, `sim/moisture/garden_dry.py`.
+
 ## Climate units (2026-12-24)
 
 - **Result (DEC-029):** two small 115 V units, one for the rooms and one for the garden, and the dehumidifier stays. About +15 kg. Fallback: one unit with a plate exchanger, about -20 kg, warmer garden, no spare.
