@@ -6,7 +6,7 @@ Status: Concept. 2026-12-24. Serves gap C-19, SYS-001 and SYS-011. This is engin
 
 1. **Design basis: build and inspect the house to NFPA 1192, the recreational vehicle (RV) standard.** It is the only one of the five paths that fits a small house that moves often, and several places that allow wheeled homes ask for it.
 2. **The legal category is a separate choice, made place by place.** Building to the RV standard does not make the house a legal home. The federal RV exemption covers only vehicles designed for recreation and not as a primary residence, and our brief describes a home. Never declare it an RV in one place and a permanent home in another without checking that both can be true.
-3. **Make the body narrower than 8 ft.** At today's 2,550 mm (8.37 ft) the house meets the federal size test for a *manufactured home*, if it is designed as a dwelling. Below 2,438 mm (8.00 ft) it does not, and it also meets the 96 inch width limit that some states keep on smaller roads. We recommend **2,420 mm as the largest finished width**. This is the owner's choice: see [DEC-004](../../decisions/DEC-004.md).
+3. **Make the body narrower than 8 ft.** At the Gate 0 width of 2,550 mm (8.37 ft) the house meets the federal size test for a *manufactured home*, if it is designed as a dwelling. Below 2,438 mm (8.00 ft) it does not, and it also meets the 96 inch width limit that some states keep on smaller roads. The largest finished width is now **2,420 mm**, decided by the owner on 2026-12-24: see [DEC-004](../../decisions/DEC-004.md).
 4. **Build to the stricter of the RV standard and the tiny-house appendix of the residential code** wherever both can be met within the weight cap. That keeps the later door to a local dwelling permit as wide as possible. It does not open it.
 
 Confidence: high on the federal size test and the RV exemption, medium on state rules, low on any one city until its office answers.
@@ -15,13 +15,13 @@ Confidence: high on the federal size test and the RV exemption, medium on state 
 
 Federal law ([42 USC 5402(6)](https://uscode.house.gov/us/usc/t42/s5402/)) calls a transportable dwelling a manufactured home when it passes **any one** of these size tests. A HUD rule adds that an RV certified to the right standard, and not designed as a primary residence, is exempt ([24 CFR 3282.15](https://www.law.cornell.edu/cfr/text/24/3282.15)).
 
-| Test | Limit | TH-01 today | At 2,420 mm |
+| Test | Limit | TH-01 at Gate 0, 2,550 mm | At 2,420 mm |
 | --- | --- | --- | --- |
 | Body width on the road | 8 ft (2,438 mm) or more | 8.37 ft: **meets it** | 7.94 ft: no |
 | Body length on the road | 40 ft or more | 22 ft: no | 22 ft: no |
 | Area when set up | 320 ft² or more | 184 ft²: no | 175 ft²: no |
 
-All TH-01 figures are CALCULATED from `params/th01.yaml` (length 6,700 mm). Width counts projections that hold interior space, but not eaves ([24 CFR 3280.2](https://www.law.cornell.edu/cfr/text/24/3280.2)). A fold-out sunspace would count toward the area.
+All TH-01 figures are CALCULATED from the body length of 6,700 mm in `params/th01.yaml`. Width counts projections that hold interior space, but not eaves ([24 CFR 3280.2](https://www.law.cornell.edu/cfr/text/24/3280.2)). A fold-out sunspace would count toward the area.
 
 A July 2026 law ([Public Law 119-101](https://uscode.house.gov/us/usc/t42/s5402/)) changed the definition from "on a permanent chassis" to "with or without a permanent chassis". Removing the wheels is therefore no way out. The size tests did not change. States have about a year to accept homes without a chassis, so check again at Gate 2. HUD itself wrote in 2018 that it has no authority over tiny homes below these sizes ([83 FR 57677](https://www.govinfo.gov/content/pkg/FR-2018-11-16/html/2018-24950.htm)).
 
@@ -84,7 +84,7 @@ These examples were chosen because their sources could be read, and to show how 
 
 | Topic | Finding | Effect |
 | --- | --- | --- |
-| Whose rule is the width? | The federal 102 inch rule covers commercial vehicles. FHWA says [RVs are not covered](https://ops.fhwa.dot.gov/FREIGHT/publications/size_regs_final_rpt/), so each state decides | The basis given for 2,590 mm in the brief and `th01.yaml` is wrong for this house |
+| Whose rule is the width? | The federal 102 inch rule covers commercial vehicles. FHWA says [RVs are not covered](https://ops.fhwa.dot.gov/FREIGHT/publications/size_regs_final_rpt/), so each state decides | The basis given for 2,590 mm in the brief is wrong for this house. `th01.yaml` now uses 2,438 mm |
 | 96 inch roads | [New York](https://www.nysenate.gov/legislation/laws/VAT/385) starts from 96 inches and allows 102 on listed highways and, outside New York City, on roads with lanes of 10 ft or more. A [trade source](https://askthervengineer.com/your-know-it-all-guide-to-rv-width-and-why-it-matters/) lists AL, AZ, IL, MD, MO, NY, TN, WV and DC with 96 inch limits on some roads | A body and fenders within 2,438 mm avoid the question |
 | Weight rating | Trailers rated at 10,000 lb or less follow [FMVSS 110](https://www.law.cornell.edu/cfr/text/49/571.110): tire placard, cargo label, and water counted as cargo. Reflective tape is required on wide trailers rated [over 10,000 lb](https://www.law.cornell.edu/cfr/text/49/571.108), except those made only for living or office use | Rate the trailer at exactly 10,000 lb. Fit the tape anyway |
 | Who certifies the trailer? | NHTSA letters differ. In [1986](https://nhtsa.gov/node/57996) it said a person assembling a trailer for their own use is not governed by the federal standards. In [1970](https://www.nhtsa.gov/node/64176) and [1972](https://www.nhtsa.gov/node/65806) it said trailers built by do-it-yourselfers must meet the lighting standard | The 1972 letter answered a publisher of do-it-yourself plans: the rules bind the finished trailer, not the plans. Meet the standards anyway, and put every step needed for that in our build guide. Anyone who builds to sell must certify and [label](https://www.law.cornell.edu/cfr/text/49/567.4) each trailer |
@@ -129,8 +129,7 @@ Canada and other countries, insurance, product and publisher liability, loans, t
 
 | Action | Who |
 | --- | --- |
-| Decide the body width (DEC-004) | Owner |
-| Correct the basis of `travel_width`, and the width itself if approved, in `th01.yaml` | Chief engineer |
+| Rework layout, roof, wall and floor area at 2,420 mm | Owners of those jobs |
 | Read NFPA 1192 (2015 and 2026) and fill in the UNREAD rows. Look for free read-only access first, then ask the owner before buying | Compliance |
 | Choose the inspector, and ask them about one self-built house | Compliance, after the owner approves contact |
 | Choose the first place to park, then ask that office | Owner, then compliance |
