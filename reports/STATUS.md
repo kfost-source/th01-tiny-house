@@ -42,13 +42,14 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 6
 ## Chassis (2026-12-24)
 
 - **Result:** bolted aluminium frame, 394 kg with tongue, coupler and jacks; axles, brakes and wheels 322 kg; 716 kg in all, range 613 to 895. Steel would be 140 to 250 kg heavier. The spare wheel rides in the truck.
-- **Fits:** no clash with battery, tanks, floor or wheel covers over the whole axle range. Lowest part 305 mm above the road.
-- **Strength:** passes the brief's 3 g in both models, away from the joints, for the whole reach of the axle mount. Braking, side and raised-wheel loads pass in the simple model only. **Fails** if the axle tube is half as stiff as assumed or the web plates are not firmly fixed.
-- **Tyres:** load range E is a must; the heaviest one may carry about 2,680 of 2,830 lb.
-- **Not shown:** joint edges, the axle mount, fatigue on roads rougher than 0.20 g rms, vibration modes. The rail depends on a stiff axle tube.
-- **Towing:** the axles must be set after weighing. At the cap the drawn place gives 1,112 lb on the hitch, over the 1,100 lb limit.
+- **Fits:** no clash with battery, tanks, floor or wheel covers over the whole axle range. Lowest part about 301 mm above the road when loaded, against 300 asked.
+- **Strength:** passes the brief's 3 g in both models, away from the joints, at the planned axle place and both ends of the mount. Braking, side and raised-wheel loads pass in the simple model only. **Fails** if the axle tube is half as stiff as assumed, or the web plates or the slide plate do not act as one with the rail.
+- **Life:** 80,000 km is just met at 0.20 g rms road shake (0.97 at a bolt hole). It fails at 0.30 g, and at 0.20 g with the mount at its rear end.
+- **Tyres:** load range E is a must. With 60% on one axle each carries 2,680 to 2,750 of 2,830 lb, and a 10% side difference passes the limit.
+- **Not shown:** joint edges, the axle mount, bolt holes in the web, vibration modes. The rail depends on a stiff axle tube.
+- **Towing:** passes at 88 km/h, not secure at 105. The axles must be set after weighing. At the cap the drawn place gives 1,112 lb on the hitch, over the 1,100 lb limit.
 - **Files:** `reports/gate-1/chassis.md`, `decisions/DEC-015.md`, `chassis/`, `cad/chassis/chassis.step`, `sim/towing/chassis_sway.py`, `tests/test_chassis.py`.
-- **Checked:** by a separate reviewer twice, 12 and 10 findings, acted on or stated. Rerun on revision 6 of the shared numbers.
+- **Checked:** by a separate reviewer three times, 12, 10 and 10 findings, acted on or stated. The last corrections were tested, not reviewed again. Rerun on revision 6 of the shared numbers.
 
 ## Floor plan (2026-12-24)
 
