@@ -1,9 +1,16 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """The interface sheets name real files and real mismatches, and the check can tell an open mismatch from a closed one. A corrected design must not fail here."""
-import re, sys
+import importlib.util, re, sys
 from pathlib import Path
-ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT / "interfaces"))
-import check as C  # noqa: E402
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def own_name(name):
+    """Loads interfaces/<name>.py as interfaces_<name>, because cad/route and interior have a check.py too."""
+    spec = importlib.util.spec_from_file_location(f"interfaces_{name}", ROOT / f"interfaces/{name}.py"); m = importlib.util.module_from_spec(spec); sys.modules[spec.name] = m; spec.loader.exec_module(m); return m
+
+
+C = own_name("check")
 SHEETS = sorted((ROOT / "interfaces").glob("ICD-0[2-9]*.md"))
 FMEA = {l.split(",")[0] for l in (ROOT / "safety/fmea.csv").read_text(encoding="utf-8").splitlines()}
 LIST = (ROOT / "interfaces/mismatches.md").read_text(encoding="utf-8")
@@ -34,7 +41,7 @@ def test_a_corrected_heater_and_pump_close_their_mismatches(monkeypatch):
 def test_the_register_and_the_list_and_the_test_plan_agree():
     reg = C.load("interfaces/mismatches.yaml"); listed = set(re.findall(r"^\| \*\*(M-\d\d)\*\*", LIST, re.M)); plan = (ROOT / "interfaces/test-plan.md").read_text(encoding="utf-8")
     tests = {t: row for row in plan.splitlines() for t in re.findall(r"^\| \*\*(IT-\d\d)\*\*", row)}
-    assert set(reg) == listed and sum(m["safety"] for m in reg.values()) == 13
+    assert set(reg) == listed and sum(m["safety"] for m in reg.values()) == 34
     for n, m in reg.items():
         assert m["status"] in ("open", "answered", "decided", "closed") and (m["status"] == "open") == (m["decision"] is None), n
         assert all(f in FMEA for f in m.get("fmea", [])), n
@@ -63,7 +70,7 @@ def test_split_and_renamed_rows(monkeypatch):
 
 
 def test_first_tests_by_hand():
-    import first_tests as F
+    F = own_name("first_tests")
     s = F.survive(); assert s["half A lost"]["tap water"] is False and s["half B lost"]["fresh air"] is True and s["all house power lost"]["alarms"] is True
     assert (("overflow of T-501",), "T-501", ["drying coils"], "valve XV-104") in F.backflow()
     assert any(set(f) == {"overflow of T-501", "level switch T-501"} and "nothing" in left for f, _, _, left in F.backflow()) and s["half B lost"]["hot water"] is False
@@ -73,7 +80,7 @@ def test_first_tests_by_hand():
 
 
 def test_load_list_is_complete_or_says_so():
-    import first_tests as F
+    F = own_name("first_tests")
     assert len({l["id"] for l in F.LOADS}) == len(F.LOADS)
     for l in F.LOADS: assert l["src"] and (l.get("gap") or None not in (l["run"], l["start"], l["h"], l["half"])), l["id"]
     for d in {tuple(x) for v in F.VESSELS.values() for x in v["drops"]}: assert any(l[0] == d[0] and l[1] == d[1] and l[2]["gap"] for l in F.load("water/system.yaml")["links"] if len(l) > 2), d

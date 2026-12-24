@@ -1,6 +1,6 @@
 # Status of the mismatches
 
-Made by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit. 17 open, 8 answered, 7 decided, 0 closed. Rows FM-... are in [safety/fmea.csv](../safety/fmea.csv), explained in [the failure analysis](../reports/gate-3/failure-analysis.md). *Answered*: the owner has an answer on paper, still to be pushed and verified. *Decided*: chosen, but the design files do not show it yet.
+Made by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit. 40 open, 8 answered, 7 decided, 0 closed. Rows FM-... are in [safety/fmea.csv](../safety/fmea.csv), explained in [the failure analysis](../reports/gate-3/failure-analysis.md). *Answered*: the owner has an answer on paper, still to be pushed and verified. *Decided*: chosen, but the design files do not show it yet.
 
 | No. | Mismatch | Owner | Status | In the design files | Decision | Proof | Failure analysis |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17,6 +17,27 @@ Made by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit
 | M-30 | by hand, the vent alone does not bring enough air, and no text names the right window (safety) | climate, layout | open | not calculable |  | IT-13 | FM-C06, FM-K14 |
 | M-31 | no design cools the sleeping place when the climate units are lost (safety) | climate, layout, electrical | open | not calculable |  | IT-25 | FM-C03 |
 | M-32 | the heater's zone valve cuts it off from the pressure tank (safety) | water | open | not calculable |  | IT-06 | FM-W14 |
+| M-33 | stale-air alarm at 2,500 or 2,000 ppm (safety) | controls | open | not calculable |  | IT-26 | FM-K14 |
+| M-34 | refrigerant leak and four clear sounds: not designed (safety) | controls, climate | open | not calculable |  | IT-26 | FM-C18, FM-K09 |
+| M-35 | when the 30 minutes without cooling count (safety) | controls, requirements | open | not calculable |  | IT-26 | FM-C03 |
+| M-36 | three answers to how long people may stay in deep frost without heat (safety) | climate, requirements | open | not calculable |  | IT-26 | FM-C09 |
+| M-37 | truck must run for power, and must not run (safety) | climate, electrical | open | not calculable |  | IT-26 | FM-P01 |
+| M-38 | diesel cans have no place, and nowhere to go (safety) | layout, climate | open | not calculable |  | IT-26 | no row |
+| M-39 | red switch: one or three, and it stops the air (safety) | electrical, layout | open | not calculable |  | IT-26 | FM-P06 |
+| M-40 | a blackout does not say why, and stale air comes back after the window is shut (safety) | electrical, climate | open | not calculable |  | IT-26 | FM-K14, FM-P01 |
+| M-41 | no rule says when people may go back in (safety) | requirements | open | not calculable |  | IT-26 | FM-P01, FM-K18 |
+| M-42 | unsafe water: no way to clean the system and no other water (safety) | water, layout | open | not calculable |  | IT-26 | FM-W18 |
+| M-43 | ground panels in a storm (safety) | layout, electrical | open | not calculable |  | IT-26 | FM-P20 |
+| M-44 | outside screens: down for heat, in for wind (safety) | climate, controls | open | not calculable |  | IT-26 | FM-C03 |
+| M-45 | no wind at which people leave, nothing for tornado or lightning (safety) | requirements | open | not calculable |  | IT-26 | FM-P20 |
+| M-47 | READY lamp is softer than the rule (safety) | controls, trailer | open | not calculable |  | IT-26 | no row |
+| M-48 | green lamp for hot water follows another rule than SAF-12 (safety) | water, controls | open | not calculable |  | IT-26 | FM-W12 |
+| M-50 | doorway fan and garden doors: good for heat, doubtful for gas (safety) | climate, controls | open | not calculable |  | IT-26 | FM-C18 |
+| M-51 | no limit and no way for snow on the roof (safety) | layout | open | not calculable |  | IT-26 | no row |
+| M-52 | draining the whole house by hand: too many places, no way described (safety) | water, garden | open | not calculable |  | IT-26 | FM-W08 |
+| M-53 | no ladder, extinguisher or fire blanket drawn at the ways out (safety) | layout | open | not calculable |  | IT-26 | FM-C25, FM-P01 |
+| M-54 | heater exhaust: two places, and the windows near it not named (safety) | climate, layout | open | not calculable |  | IT-26 | FM-C09 |
+| M-55 | 15 minutes of rinsing after acid, but the water stops (safety) | garden, water | open | not calculable |  | IT-26 | no row |
 | M-03 | flow of the fresh-air fans at 15 W not stated | climate | open | not calculable |  | IT-13 | FM-C04, FM-C05 |
 | M-05 | a lost batch does not fit in the waste tank | water, electrical | decided | still there | Controls and project coordinator, 2026-12-24: no feeding permit at 95% waste, and a batch starts only with 33 L free. The permit goes through the level signal (M-04 unit). Cutting feed pump P-501 is the emergency stop only; water and electrical add a direct level switch. | IT-09 | FM-W19 |
 | M-06 | water pump and main valve on different halves | electrical | answered | still there | Electrical, 2026-12-24: Main valve and drinking pump both on half A; one link moves both to B. | IT-16 | FM-P02, FM-P03, FM-W01 |
@@ -36,3 +57,5 @@ Made by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit
 | M-24 | dosing machine may run at night | garden, controls | decided | not calculable | Controls and project coordinator, 2026-12-24: feeding from 8 to 20 h only, by the permit through the level signal. | IT-21 | no row |
 | M-25 | feed tank runs empty in Away | water, garden | open | not calculable |  | IT-11 | no row |
 | M-26 | what the voltage relay switches off | electrical, controls | open | not calculable |  | IT-16 | FM-K04 |
+| M-46 | arrival takes longer than 20 minutes | controls, layout | open | not calculable |  | IT-26 | no row |
+| M-49 | how often to test and flush | controls, water | open | not calculable |  | IT-26 | FM-K15 |

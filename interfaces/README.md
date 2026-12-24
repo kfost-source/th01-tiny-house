@@ -20,6 +20,7 @@ These sheets say what passes between two systems of the house, who owns it, and 
 | [Test plan](test-plan.md) | How each connection and each safety point will be proven. **Draft** |
 | [Test procedures](test-procedures.md) | Steps for the first five: loss of cooling, stale air, smoke, carbon monoxide, drinking water. **Draft** |
 | [Test procedures, part 2](test-procedures-2.md) | Refrigerant leak, empty water heater, hot water in every mode. **Draft** |
+| [Owner's handbook](../handbook/README.md) | Cards and routines, first draft; they rest on many of the open points here |
 
 ## How to read them
 

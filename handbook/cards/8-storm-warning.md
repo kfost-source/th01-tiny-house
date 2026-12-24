@@ -1,0 +1,21 @@
+# 8. STORM WARNING
+
+> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+
+**Gusts of 45 mph (20 m/s) or more in the forecast.***
+
+1. **Tornado or hurricane warning, or an order to go: leave early** for a solid building. This house is no shelter.† <!-- NO RULE, M-45 -->
+2. Fit every ground anchor and strap. One anchor does not hold, or the ground takes none: **nobody sleeps here.*** <!-- SAF-17 -->
+3. Ground panels: **switch off first, then unplug,** then follow the panel page.† <!-- SAF-09, M-43 -->
+4. Keep both ways out clear. Nothing stands in the aisle.† <!-- SAF-40, M-43 -->
+5. Shut windows and skylight. Leave the fresh-air fans on. <!-- SAF-14, NO RULE -->
+6. The outside screens come in above 22 mph (10 m/s). On a hot day watch the room temperature: card 3.† <!-- controls, M-44 -->
+7. Charge phones. Fill the water bottles. Put shoes and a lamp by the bed. <!-- NO RULE -->
+8. **Lightning:** stay off roof, ladder and shore lead. Nothing in this design covers a direct strike.† <!-- electrical, M-45 -->
+
+**Unanchored and empty, the house can start to tip at gusts of about 50 mph (22 m/s).*** <!-- shell -->
+
+**Leaving in a hurry:** leave the house standing on its anchors. Go by truck alone or on foot. **Never open a strap or tow the house in strong wind.** <!-- NO RULE, SAF-30 -->
+
+---
+\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-43, M-44 and M-45 in the [list](../../interfaces/mismatches.md).

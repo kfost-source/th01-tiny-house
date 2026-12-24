@@ -1,0 +1,19 @@
+# 2. CARBON MONOXIDE ALARM
+
+> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+
+**You cannot see or smell it. Get out now.**
+
+1. Everybody out, pets too. Do not look for the cause. <!-- SAF-23 -->
+2. Do not silence or reset anything. <!-- SAF-23 -->
+3. Outside, go to the side the wind comes from. Count everyone. Call the emergency number. Headache, dizzy or sick: say so. <!-- NO RULE -->
+4. A truck or generator running near the house: switch it off, if you need not go inside for it. <!-- SAF-23 -->
+5. **Do not go back in to save heat, pipes or plants.** Stay out until someone with a meter says the air is clear.† <!-- M-41 -->
+6. The heater stays off until a person has aired the house, found the cause and reset it **at the heater**. <!-- SAF-23 -->
+
+**Below -25 °C (-13 °F) the house then has no heat.** Go to your shelter or vehicle, and stay there. <!-- SAF-22, SAF-43, controls -->
+
+**Anyone has a headache, is dizzy, sick or confused, and no alarm sounds?** Everybody out, and call the emergency number. An ordinary alarm can stay silent for hours with a slow leak.† <!-- M-29, NO RULE -->
+
+---
+\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-29 and M-41 in the [list](../../interfaces/mismatches.md).

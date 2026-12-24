@@ -59,6 +59,7 @@ def test_every_step_adds_food():
     g = [S.loc[(USE, n), "grams"] for n in list(D.CASES)[:7]]; assert all(b > a + 1 for a, b in zip(g, g[1:]))          # step 2 is there for weight and adds little
 
 
+@pytest.mark.skipif(not (W.ROOT / "_scratch/weather/Denver.csv").exists(), reason="weather not fetched; run reports/gate-0/budget_check.py")
 def test_hot_water_is_counted_once():
     """1.7 kWh a day in all, whatever the shared file and the frozen one hold; and one stored case comes out again."""
     assert W.HOT0 + W.HOT == pytest.approx(1.7); assert W.C.P["energy_full"]["hot_water"]["value"] - W.HOT_C == pytest.approx(W.HOT0); assert W.H.val("energy_full", "hot_water") - W.HOT_H == pytest.approx(W.HOT0)

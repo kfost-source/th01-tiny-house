@@ -70,6 +70,12 @@ The other six are proven below: M-27 by IT-12, M-28 by IT-22, M-30 by IT-13, M-3
 | **IT-22** | M-28; every signal of ICD-07 | Each signal lost, stuck, late and wrong, one at a time, in every mode | Control design, final signal list | Control system's simulated house; Renode once there is firmware | The action in ICD-07 follows within its time, at most 60 s for safety; no single wrong signal silences an alarm | after the control design is merged |
 | **IT-23** | SYS-006, SYS-007, SYS-008: controllers and server off | 30 days without server, then without any controller | The same, list of hand controls | Control system's simulated house, then review line by line | Every safety action still happens; every automatic function has a hand way, safety ones in 60 s or less | after the control design is merged |
 
+## Owner's handbook with all others
+
+| Test | Proves | Check | Input needed | Tool | Pass | When |
+| --- | --- | --- | --- | --- | --- | --- |
+| **IT-26** | M-33, M-34, M-35, M-36, M-37, M-38, M-39, M-40, M-41, M-42, M-43, M-44, M-45, M-46, M-47, M-48, M-49, M-50, M-51, M-52, M-53, M-54, M-55 | Walk through every card and routine in `handbook/`, one step at a time: does the thing named exist, can one person reach it in time, does any other text say otherwise? Then the same with two faults at once | Answers of the owners, final layout | Table first; control system's simulated house; a trial with people in a mock-up comes later | No step without a rule and a part; no two texts disagree; no † left | table: now; rest after the trailer choice |
+
 ## Order of work
 
 1. **Now, without waiting:** IT-16 in part, IT-12 for the scheme, the list of dead pipes in IT-24, IT-03 (a) with the limits read in the standard.

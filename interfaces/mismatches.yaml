@@ -1,6 +1,6 @@
 # Running list of the mismatches in mismatches.md. python interfaces/check.py prints it, with --write it also renews status.md.
 # status: open = nobody has answered; answered = the owner has an answer on paper, still to be pushed and verified; decided = an answer exists but the design files do not show it yet; closed = the design files show it.
-# safety: one of the nine points about people's safety or health. proof: tests in test-plan.md. fmea: rows of safety/fmea.csv with the same fault; none given = that analysis has no such row yet.
+# safety: one of the points about people's safety or health. proof: tests in test-plan.md. fmea: rows of safety/fmea.csv with the same fault; none given = that analysis has no such row yet.
 # Before closing: correct ROWS, TEXT and FEED_CUT in check.py if the answer changed them, and run sim/interfaces again with the corrected design for M-04, M-05 and M-12.
 # decision: what was chosen, by whom and when. Fill it only from an answer that was really given.
 M-01: {safety: true, owner: [climate, electrical], title: no lock between backup heater and extraction fans, proof: [IT-02], fmea: [FM-C16, FM-C17], status: answered, decision: "Electrical, 2026-12-24: The backup heater cannot start until the feed to hood and shower fan is proven off, and that stays off until the heater has cooled. Relay not chosen."}
@@ -35,3 +35,26 @@ M-29: {safety: true, owner: [climate, controls], title: an ordinary carbon monox
 M-30: {safety: true, owner: [climate, layout], title: "by hand, the vent alone does not bring enough air, and no text names the right window", proof: [IT-13], fmea: [FM-C06, FM-K14], status: open, decision: null}
 M-31: {safety: true, owner: [climate, layout, electrical], title: no design cools the sleeping place when the climate units are lost, proof: [IT-25], fmea: [FM-C03], status: open, decision: null}
 M-32: {safety: true, owner: [water], title: the heater's zone valve cuts it off from the pressure tank, proof: [IT-06], fmea: [FM-W14], status: open, decision: null}
+M-33: {safety: true, owner: [controls], title: "stale-air alarm at 2,500 or 2,000 ppm", proof: [IT-26], fmea: [FM-K14], status: open, decision: null}
+M-34: {safety: true, owner: [controls, climate], title: "refrigerant leak and four clear sounds: not designed", proof: [IT-26], fmea: [FM-C18, FM-K09], status: open, decision: null}
+M-35: {safety: true, owner: [controls, requirements], title: "when the 30 minutes without cooling count", proof: [IT-26], fmea: [FM-C03], status: open, decision: null}
+M-36: {safety: true, owner: [climate, requirements], title: "three answers to how long people may stay in deep frost without heat", proof: [IT-26], fmea: [FM-C09], status: open, decision: null}
+M-37: {safety: true, owner: [climate, electrical], title: "truck must run for power, and must not run", proof: [IT-26], fmea: [FM-P01], status: open, decision: null}
+M-38: {safety: true, owner: [layout, climate], title: "diesel cans have no place, and nowhere to go", proof: [IT-26], status: open, decision: null}
+M-39: {safety: true, owner: [electrical, layout], title: "red switch: one or three, and it stops the air", proof: [IT-26], fmea: [FM-P06], status: open, decision: null}
+M-40: {safety: true, owner: [electrical, climate], title: "a blackout does not say why, and stale air comes back after the window is shut", proof: [IT-26], fmea: [FM-K14, FM-P01], status: open, decision: null}
+M-41: {safety: true, owner: [requirements], title: "no rule says when people may go back in", proof: [IT-26], fmea: [FM-P01, FM-K18], status: open, decision: null}
+M-42: {safety: true, owner: [water, layout], title: "unsafe water: no way to clean the system and no other water", proof: [IT-26], fmea: [FM-W18], status: open, decision: null}
+M-43: {safety: true, owner: [layout, electrical], title: "ground panels in a storm", proof: [IT-26], fmea: [FM-P20], status: open, decision: null}
+M-44: {safety: true, owner: [climate, controls], title: "outside screens: down for heat, in for wind", proof: [IT-26], fmea: [FM-C03], status: open, decision: null}
+M-45: {safety: true, owner: [requirements], title: "no wind at which people leave, nothing for tornado or lightning", proof: [IT-26], fmea: [FM-P20], status: open, decision: null}
+M-46: {safety: false, owner: [controls, layout], title: "arrival takes longer than 20 minutes", proof: [IT-26], status: open, decision: null}
+M-47: {safety: true, owner: [controls, trailer], title: "READY lamp is softer than the rule", proof: [IT-26], status: open, decision: null}
+M-48: {safety: true, owner: [water, controls], title: "green lamp for hot water follows another rule than SAF-12", proof: [IT-26], fmea: [FM-W12], status: open, decision: null}
+M-49: {safety: false, owner: [controls, water], title: "how often to test and flush", proof: [IT-26], fmea: [FM-K15], status: open, decision: null}
+M-50: {safety: true, owner: [climate, controls], title: "doorway fan and garden doors: good for heat, doubtful for gas", proof: [IT-26], fmea: [FM-C18], status: open, decision: null}
+M-51: {safety: true, owner: [layout], title: "no limit and no way for snow on the roof", proof: [IT-26], status: open, decision: null}
+M-52: {safety: true, owner: [water, garden], title: "draining the whole house by hand: too many places, no way described", proof: [IT-26], fmea: [FM-W08], status: open, decision: null}
+M-53: {safety: true, owner: [layout], title: "no ladder, extinguisher or fire blanket drawn at the ways out", proof: [IT-26], fmea: [FM-C25, FM-P01], status: open, decision: null}
+M-54: {safety: true, owner: [climate, layout], title: "heater exhaust: two places, and the windows near it not named", proof: [IT-26], fmea: [FM-C09], status: open, decision: null}
+M-55: {safety: true, owner: [garden, water], title: "15 minutes of rinsing after acid, but the water stops", proof: [IT-26], status: open, decision: null}
