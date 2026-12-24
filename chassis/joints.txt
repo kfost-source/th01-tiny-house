@@ -1,0 +1,16 @@
+push of one wheel on its hanger at 3 g 38.0 kN; grip of one tight bolt face M12 11.8 kN, M16 22.0 kN; life limit at a hole 36 N/mm2 at 1 g
+hanger to rail web and web plate                     10 M12  worst shock 3 g               10.3 kN a bolt, safety  2.83, held by grip; 1 g 3.4 kN
+hanger to the axle's bracket                         6 M16   worst shock 3 g               16.4 kN a bolt, safety  3.68, held by grip; 1 g 5.5 kN
+cross-member to clip angle: front                    8 M12   worst shock 3 g                6.2 kN a bolt, safety  3.58, held by grip; 1 g 2.1 kN
+cross-member to clip angle: legs end                 4 M12   worst shock 3 g                4.2 kN a bolt, safety  5.23, held by grip; 1 g 1.4 kN
+cross-member to clip angle: ahead of the axles       4 M12   worst shock 3 g                7.8 kN a bolt, safety  2.85, held by grip; 1 g 2.6 kN
+cross-member to clip angle: behind the axles         4 M12   worst shock 3 g                9.9 kN a bolt, safety  2.23, held by grip; 1 g 3.3 kN
+cross-member to clip angle: behind the waste tank    4 M12   worst shock 3 g                0.2 kN a bolt, safety 96.54, held by grip; 1 g 0.1 kN
+cross-member to clip angle: rear                     4 M12   worst shock 3 g                0.1 kN a bolt, safety 221.3, held by grip; 1 g 0.0 kN
+tongue leg to rail web                               6 M12   worst shock 3 g               11.1 kN a bolt, safety  2.64, held by grip; 1 g 3.7 kN
+tongue leg to nose plate                             6 M12   worst shock 3 g               10.4 kN a bolt, safety  2.84, held by grip; 1 g 3.5 kN
+battery beam to its cross-members                    2 M12   worst shock 3 g                2.5 kN a bolt, safety  8.83, held by grip; 1 g 0.8 kN
+battery tray: {"sheet_mm": 5, "bending_3g": 91, "safety": 1.76, "at_1g": 30, "sideways_hold_g": 8, "bolt_kN": 1.7, "bolt_safety": 9.3, "room_each_side_mm": {"length": 45.0, "width": 52.5, "height": 38.5}}
+axle tube, for the axle maker to confirm: {"worst": "front axle 60%, mount at its front end", "kNm": 8.8, "stress": 278, "safety_on_assumed_yield": 1.24, "even_axles_kNm": 6.8, "even_axles_safety": 1.59, "yield_moment_needed_kNm": 13.2}
+tyres: {"share_per_25_mm_hitch": 0.016, "hitch_mm_for_60": 155, "lb": {"50% on one axle, sides 0% apart from equal": 2240, "50% on one axle, sides 5% apart from equal": 2352, "50% on one axle, sides 10% apart from equal": 2464, "52% on one axle, sides 0% apart from equal": 2312, "52% on one axle, sides 5% apart from equal": 2428, "52% on one axle, sides 10% apart from equal": 2543, "60% on one axle, sides 0% apart from equal": 2688, "60% on one axle, sides 5% apart from equal": 2822, "60% on one axle, sides 10% apart from equal": 2957}, "use": {"ST225/75R15 load range E": 1.04, "ST225/75R15 load range F": 0.93, "ST235/80R16 load range E": 0.86}}
+joints under the asked safety: 0

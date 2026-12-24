@@ -1,111 +1,134 @@
 # Chassis
 
-> Second version, 2026-12-24: rerun on the weights and axle places of `params/th01.yaml` revision 6 (DEC-016) and corrected after a second separate review.
+> Third version, 2026-12-24: new axle mount, web plates, battery tray, frame joints and tyres (DEC-018), on `params/th01.yaml` revision 8. The earlier versions are in the repository history.
 
-**Question:** what does the frame weigh when it is sized for the full 4,536 kg, and does it fit around the floor plan? (SYS-001, VT-02, part of VT-03)
-**Answer:** the likely chassis weight is **716 kg, 86 kg over its first budget**. A bolted aluminium frame is about 394 kg with tongue, coupler and jacks. A usual welded steel one would be about 644 kg. The guess that was wrong is the axles, brakes and wheels: 322 kg, not 248, even with the spare wheel in the truck. The frame fits around the battery and tanks for every axle place.
+**Question:** what does the frame weigh when it is sized for the full 4,536 kg, does it fit around the floor plan, and can its joints carry the load? (SYS-001, VT-02, part of VT-03)
+**Answer:** the likely chassis weight is **735 kg, 19 kg more than before**, almost all of it stronger tyres and wheels. The house is now likely 4,328 kg, 246 kg short of the 10% rule. The axles now hang from the side of each rail on a steel plate that can flex. With that change every frame part and every bolt group passes the brief's loads with the asked safety of 1.5, also in the cases that failed before: a softer axle tube, plates that slide on each other, uneven axles and both ends of the mount.
 
-In the models the frame carries the brief's road loads away from the joints, **but only under three conditions: an axle tube as stiff as assumed, web plates that act as one with the web, and a slide plate that acts as one with the lower flange. Without any one of them it falls below the asked safety.** The 80,000 km life is only just met on the assumed road (0.97 of the limit at a bolt hole) and is not met on a rougher one or with the axle mount at its rear end. The joints, above all at the axle brackets, are not shown to be strong enough or to last. **Towing passes at 88 km/h and is not secure at 105 km/h.** The tyres have little to spare. CALCULATED and SIMULATED from ASSUMED sections and places. Concept only; no licensed trailer engineer has seen it.
+**One bought part is below 1.5: the axle tube.** The new mount sends most of the wheel twist into it. With 60% of the load on one axle at 3 g it sees 8.8 kNm, a safety of 1.24 if its steel is what we assume; 1.59 with even axles. The axle maker must confirm a tube that yields at 13.2 kNm or more, or supply a stronger one.
+
+**Life:** plain metal lasts 80,000 km at 0.20 g rms road shake, with more room than before. The metal right at the bolt holes beside the hangers is still not shown. **Towing passes at 88 km/h and is not secure at 105 km/h.** All CALCULATED or SIMULATED from ASSUMED sections, bolts and places. Concept only; no licensed trailer engineer has seen it.
 
 ![Chassis from above and from the side](../../chassis/chassis.png)
 
 ## Weight
 
-| kg | Low | Likely | High | Old budget |
+| kg | Low | Likely | High | Before |
 | --- | --- | --- | --- | --- |
-| Frame, tongue, coupler, jacks | 324 | 394 | 499 | 382 |
-| Two axles with brakes, four wheels | 289 | 322 | 396 | 248 |
-| **Chassis** | **613** | **716** | **895** | **630** |
+| Frame, tongue, coupler, jacks, axle hangers | 329 | 397 | 494 | 394 |
+| Two axles with brakes, four wheels | 299 | 338 | 406 | 322 |
+| **Chassis** | **628** | **735** | **900** | **716** |
 
 | House, ready to tow, all items counted | Mass | Margin to 4,536 kg |
 | --- | --- | --- |
-| Likely | 4,280 kg | 5.6% |
-| The same with the heavy chassis | 4,459 kg | 1.7%, 77 kg |
+| Likely | 4,328 kg | 4.6% |
+| The same with the heavy chassis | 4,493 kg | 0.9%, 43 kg |
 
-The project asks for 10% before the preliminary design is closed. The chassis has nothing left to give, and small parts may still be 3 to 8 kg short (the second reviewer's estimate). Hitch load cells and sway control parts are not in the list by name.
-
-A 5,200 lb torsion axle with brakes is listed at 230 lb shipping weight, a tyre on an aluminium wheel at 45 lb, a pair of 5,000 lb scissor jacks at 23 lb. These came from search summaries of seller listings; the pages were not opened. The chosen 6,000 lb axles are ASSUMED 30 lb heavier each. Coupler, tongue jack and small parts are ASSUMED. The high column has a spare wheel on board. The 3D model gives the main metal at the same weight as the hand list.
-
-Weak cross-check: a commercial 24 ft tiny-house trailer rated for 14,000 lb is listed at 1,890 lb, 857 kg. The same sums give 857 to 966 kg for steel. The first version gave 884 to 993, because it charged steel with the stiffening plates that only aluminium needs.
+The project asks for 10% before the preliminary design is closed. A usual welded steel frame would bring the chassis to about 980 kg. The 28 kg battery tray replaces the slings and is counted in the 45 kg of the battery box, whose own count must be checked. Load range F tyres and their wheels are ASSUMED 4 kg heavier each. Coupler, tongue jack and small parts are ASSUMED. The high column has a spare wheel on board. The main metal was weighed in the 3D model.
 
 ## The frame
 
-- Two rails, 10 in aluminium channel (254 x 89 mm, 6061-T6), webs 1.5 m apart facing the boxes. The 89 mm flange just fits the 93 mm beside the tyre space.
-- A-shaped tongue of 8 in channel, under the front cross-member and joined to the rails 1.3 m behind the front wall. It meets the rail at 13 degrees, so it needs a tapered packer.
-- Six cross-members, the front one doubled, placed only between the boxes. A beam beside the walkway holds the inner edge of the battery box, with two 12 mm slings under it.
-- 10 mm plates on the rail webs at every cross-member and axle bracket, and a 16 mm slide plate under each rail for the axle mount.
-- Rails and cross-members are bolted: a weld takes away more than half of this alloy's strength.
-- 6,000 lb axles, not 5,200: torsion axles do not share the load evenly. With 60% on one axle at the cap it carries about 5,360 lb.
-- Tyres of **load range E, 2,830 lb each, are a must**: that same case puts about 2,680 to 2,750 lb on each tyre if left and right are equal. A side difference of 3 to 5% uses up the rest, and 10% passes the limit.
+- Two rails, 10 in aluminium channel (254 x 89 mm, 6061-T6), webs 1.5 m apart facing the boxes. A-shaped tongue of 8 in channel, joined to the rails 1.3 m behind the front wall through a tapered packer, because it meets the rail at 13 degrees.
+- Six cross-members, the front one doubled, placed only between the boxes. Everything is bolted: a weld takes away more than half of this alloy's strength.
+- **Axle hanger**, one per wheel: a 6 mm high-strength steel plate, 400 mm wide, bolted flat on the inner face of the rail web with ten M12 bolts and to a bracket on the axle with six M16. It is stiff up and down and lengthwise, and soft in twist. So the axle tube takes 70 to 87% of the wheel twist and the rail is spared.
+- **No holes in the lower flange** and no slide plate any more. The rail web is drilled once, after the house has been weighed.
+- **Web plate** behind each hanger: 12.7 mm aluminium on the outer face, 480 mm long. It must not end beside a cross-member: there the stress rose to 320 N/mm² in a trial, so such a plate runs on 90 mm past it.
+- **Full-height angles** join the cross-members to the rail web. Without them the web is overloaded at the end of the tongue legs (270 N/mm²).
+- **Battery tray:** a bent 5 mm aluminium sheet from the sun-side rail to the beam beside the walkway. It replaces the two slings, so the weak corner joint is gone, and its bolted sides stop the battery from sliding lengthwise.
+- 6,000 lb torsion axles, 5.64 m behind the ball, mount from 5.53 to 5.83 m.
+- Tyres ST225/75R15 **load range F**, 3,195 lb each, with wheels rated to match.
+- The backup heater's exhaust is drawn by the rules of DEC-017, with its steel shield and 50 mm of air: no clash, lowest point 336 mm above the road.
 
 ## Results
 
-House at the full 4,536 kg, 1,060 lb on the hitch. N/mm² at 3 g; yield 240, so 160 is the limit for the asked safety of 1.5. "Beam" is the whole-frame model, "plate" the detailed model of one rail.
+House at the full 4,536 kg, 1,041 lb on the hitch. N/mm² at 3 g; yield 240 for aluminium, so 160 is the limit for 1.5; the hanger steel yields at 700. "Beam" is the whole-frame model, "plate" the detailed model of one rail. The plate model lets web and plates slide on each other, the bad case.
 
 | Check | Asked | Found | Label |
 | --- | --- | --- | --- |
-| 3 g, beam, planned place and both ends of the mount | 1.5 | 1.66, rail at the rear axle bracket | SIMULATED |
-| 0.8 g braking / 0.5 g side / one wheel 100 mm up, **beam only** | 1.5 | 2.5 / 2.3 / 4.3 | SIMULATED |
+| 3 g, beam, planned place and both ends of the mount | 1.5 | 2.06, front cross-member | SIMULATED |
+| 0.8 g braking / 0.5 g side / one wheel 100 mm up, beam only | 1.5 | 2.5 / 1.79 (hanger) / 4.2 | SIMULATED |
 | Parked on four jacks, tanks full, beam | 1.5 | 3.9 | SIMULATED |
-| 3 g, plate, away from joint edges, even axles | 1.5 | 1.8 | SIMULATED |
-| The same, 60% on the front axle | 1.5 | 1.6 | SIMULATED |
-| The same, mount at its front or rear end, 40, 50 and 60% on the front axle, 20 mm mesh | 1.5 | 1.7 | SIMULATED |
-| 60% on the front axle, and an axle tube half as stiff | 1.5 | **1.28, fails** (even axles 1.49, just under) | SIMULATED |
-| 60% on the front axle, and web plates that do nothing | 1.5 | **1.28, fails** (even axles 1.40, fails). 0.83 at the joint edge of the tongue leg: the metal yields | SIMULATED |
-| Even axles, no slide plate | 1.5 | **1.31, fails**. 0.97 at the joint edge | SIMULATED |
-| Right at a joint edge, 13 mm mesh | 1.5 | **not shown.** 1.4 with even axles, 1.2 with 60%, and still falling with a finer mesh | SIMULATED |
-| 80,000 km with a factor of 3, road shake 0.20 g rms, away from joint edges | 1.0 or less | 0.97 at a hole in the lower flange, 0.76 in plain metal | CALCULATED |
-| The same, hole near x 3,150, mount at its rear end | 1.0 or less | **1.07 to 1.17, fails** | CALCULATED |
-| Holes in the web near the axle brackets, 0.20 g rms | 1.0 or less | **not shown.** 1.4 if a hole sat at the most stressed place | CALCULATED |
-| Planned place at 0.30 g rms | 1.0 or less | **1.5 at a hole, 1.1 in plain metal: fails** | CALCULATED |
-| Battery slings, 3 g (second reviewer's hand sum) | 1.5 | 2.06, 116 N/mm² | CALCULATED |
-| Clashes with battery, tanks, floor, wheel covers, four axle cases | 0 | 0 | CALCULATED |
-| Lowest frame part above the road | 300 mm | 305 mm as drawn, about 301 loaded: the battery sling | CALCULATED |
-| Heaviest axle, 60% share, at the cap | 6,000 lb | about 5,360 to 5,500 lb, sides equal | CALCULATED |
-| One wheel 100 mm up: load on that tyre and axle, for a moment | 2,830 / 6,000 lb steady ratings | **about 3,840 / 6,160 lb, over both** | SIMULATED |
+| Rail, 3 g, plate: 40 to 60% on the front axle, both ends of the mount, floor that gives no sideways hold, joint edges included | 1.5 | 1.6, top flange with no hold from the floor | SIMULATED |
+| The same at the edge of the hanger, 13 mm mesh | 1.5 | 1.55, still rising with a finer mesh (131 at 20 mm, 155 at 13 mm) | SIMULATED |
+| Hanger, 60% on one axle / the same with an axle tube half as stiff | 1.5 | 2.5 / 1.6 | SIMULATED |
+| **Axle tube**, 60% on one axle / even axles | 1.5 | **1.24, fails** / 1.59, steel ASSUMED at 345 N/mm² | SIMULATED |
+| Hanger bolts to the web / to the axle bracket | 1.5 | 2.8 / 3.7 | CALCULATED |
+| Cross-member, tongue and battery beam bolts, worst | 1.5 | 2.2 | CALCULATED |
+| Battery tray, 3 g | 1.5 | 1.76 | CALCULATED |
+| Clashes with battery, tanks, floor, wheel covers, exhaust, four axle cases | 0 | 0 | CALCULATED |
+| Lowest frame part above the road | 300 mm | 305 mm as drawn, a little less loaded: the battery tray | CALCULATED |
 
-Braking, side load and a raised wheel were run only in the beam model. It cannot show the web bending at the brackets, so those three are not shown there.
+All bolt groups hold by grip alone at 3 g if the friction is 0.25 or more, which is ASSUMED and must be tested for coated steel on isolated aluminium.
+
+**Life, 80,000 km with a factor of 3.** Share of the limit used; 1.0 is the end.
+
+| Place | 0.20 g rms | 0.30 g rms |
+| --- | --- | --- |
+| Lower flange, plain metal, planned place | 0.50 | 0.75 |
+| Lower flange near x 3,150 mm, mount at its rear end, 40% on the front axle | 0.73 | **1.09, fails** |
+| Web plate at the hanger edge, plain metal, even axles | 0.70 | **1.04, fails** |
+| The same place if a bolt hole sat there | **1.3, fails** | **1.9, fails** |
+| Hanger, machined edges, even axles / 60% on one axle | 0.73 / 0.90 | **1.09 / 1.35, fails** |
+
+The bolts sit 30 mm inside the hanger edge, where the model treats plates as clamped, so the stress at the real holes is **not shown**. The drawing must keep holes away from the edge and the corners ground smooth. A cut edge left rough has a lower limit and would fail at 60%.
+
+## Tyres and hitch height
+
+| Load on the worst tyre at the cap, lb | Sides equal | Sides 10% apart |
+| --- | --- | --- |
+| Even axles | 2,240 | 2,464 |
+| Hitch 25 mm too high or low, 52% on one axle | 2,312 | 2,543 |
+| 60% on one axle | 2,688 | **2,957** |
+
+Load range E carries 2,830 lb, so the last case overloads it. Load range F carries 3,195 lb and passes with 7% left. The rating comes from two retailer listings in search summaries, not from a maker's sheet. The same size of tyre keeps the wheel space. **Hitch height: within 25 mm of level.** 60% on one axle would take about 155 mm. A wheel riding over a 100 mm bump still passes the steady tyre rating for a moment, as on any trailer.
 
 ## Where the axles go
 
-They must be set after the house is weighed. Left at the planned 5.62 m, the hitch gets 1,055 lb at 4,280 kg but **1,112 lb at 4,536 kg, over the 1,100 lb limit**. The mount reaches from 5.53 to 5.83 m. Its rear end is for a house with its weight further back: at the cap as drawn it would put about 1,400 lb on the hitch. The strength checks above use that harsher case.
+They must be set after the house is weighed, and only then is the web drilled. Left at 5.64 m, the hitch gets 1,047 lb at 4,328 kg and 1,095 lb at 4,536 kg, just under the 1,100 lb limit.
 
 | Weight, tongue as planned | Axles behind the ball | Swing left at 105 km/h: planned / 10% cargo rear / full waste tank | At 88 km/h, worst | 10% cargo front |
 | --- | --- | --- | --- | --- |
-| **4,280 kg, 1,060 lb** | **5.62 m** | 3.6 / 4.7 / **5.8%** | 1.2% | 1,099 lb |
-| 4,280 kg, 1,090 lb | 5.65 m | 2.7 / 3.6 / 4.3% | 0.9% | **1,129 lb** |
-| 4,536 kg, 1,060 lb | 5.58 m | **6.2** / **8.2** / **10.1%** | 2.0% | 1,099 lb |
-| 4,536 kg, 1,090 lb | 5.60 m | 4.7 / **6.2** / **7.6%** | 1.5% | **1,129 lb** |
+| **4,328 kg, 1,041 lb** | **5.64 m** | 4.4 / **5.8** / **7.0%** | 1.4% | 1,080 lb |
+| 4,328 kg, 1,090 lb | 5.67 m | 2.7 / 3.6 / 4.3% | 0.9% | **1,129 lb** |
+| 4,536 kg, 1,041 lb | 5.60 m | **6.8** / **9.0** / **11.0%** | 2.1% | 1,080 lb |
+| 4,536 kg, 1,090 lb | 5.64 m | 4.3 / **5.7** / **6.9%** | 1.4% | **1,129 lb** |
 
-Limit 5%, turn only. The full waste tank adds 80 kg, so in the last two rows it stands for 4,616 kg, over the cap. Gusts and passing trucks are in `weight-savings.md` and are slightly worse. 1,060 lb is planned because 1,090 leaves no room for cargo at the front (DEC-016). All pass at the 88 km/h design speed. The small items now sit at their listed places instead of being spread evenly; only the last kilograms up to the cap are still spread. SIMULATED.
+Limit 5%, turn only. The full waste tank adds 80 kg, so in the last two rows it stands for 4,616 kg, over the cap. All pass at the 88 km/h design speed. SIMULATED.
 
 ## What others must know
 
-1. **Axle mount.** The slide plate can only be bolted to the lower flange, right where holes hurt most. Next to the bracket the hole limit is likely passed. It needs another kind of saddle, which is not designed. A clamped one does not make plate and flange act as one, and a web-bolted one puts holes in the most stressed part of the web, so either needs its own strength and life check. Keep holes out of the lower flange near x 3,150 mm too, where the tongue legs end.
-2. **Web plates.** They are drawn as one piece with the web. Bolts must make that true, or the rail fails, at the end of the tongue legs as much as at the axles. Holes near the axle brackets must sit where the 3 g stress is under 108 N/mm². That place is not worked out.
-3. **Axle purchase.** The wheels stand 0.2 m outside the rails and twist them. The rail passes only because the axle tube takes about half of that twist. The tube must be at least as stiff as assumed (1.2 million mm⁴ in steel) and each bracket must pass about 4.7 kNm into it at 3 g.
-4. **Tyres and hitch height.** Load range E only, weighed wheel by wheel. Tyres with a higher rating would be better, if they fit the axle and the wheel space. A hitch set too high or low shifts load between the axles, and beyond 60% on one axle the tyres soon pass their limit. The hitch height needs a tolerance, not set yet.
-5. **Battery slings.** No holes near the middle of a span. The corners are drawn square and must become bolted angles. A stop against sliding lengthwise is missing. The gap to the battery box is 7.5 mm where 10 is asked.
-6. **Braking.** In a hard stop the push down on the hitch rises to about 1,440 kg for a moment, and the ball also takes about 10 kN lengthwise, or 36 kN if the trailer brakes fail. Real tyres may not reach 0.8 g on their own.
-7. **Tipping.** At 0.5 g sideways one inner wheel carries only 21 kg.
-8. **The floor** spans 1.5 m between the rails and hangs over them by 0.4 m. The rail edge needs a wide, soft bearing on the foam. Left to the shell study.
+1. **Axle purchase.** The tube must yield at 13.2 kNm or more per side and be about as stiff as assumed (1.2 million mm⁴ in steel). The maker must weld on a side bracket for six M16 bolts.
+2. **Floor.** Single angles cannot stop the frame from racking sideways. The floor panel must carry that shear and be bonded or bolted to rails and cross-members. This is a requirement for the shell study.
+3. **Battery box.** The walls are now 38 mm, 5 of them the tray, which leaves 33 mm for foam and fire barrier together. 30 mm of foam fits only with a barrier of 3 mm or less.
+4. **Isolation.** Steel hangers on aluminium rails corrode unless they are coated and kept apart, and the isolation must not creep, or the bolts lose their grip.
+5. **Braking.** In a hard stop the push down on the hitch rises to about 1,430 kg for a moment, and the ball also takes about 10 kN lengthwise, or 36 kN if the trailer brakes fail.
+6. **Tipping.** At 0.5 g sideways one inner wheel carries only 16 kg.
 
-## Method
+## Questions for a trailer engineer
 
-`chassis/frame_loads.py` spreads every mass of the floor plan along the rails, fills up to 4,536 kg, and sums shear and bending. `chassis/frame_mass.py` adds the parts. `chassis/frame3d.py` is a beam model of the whole frame. `chassis/rail_shell.py` models one rail in plates in CalculiX with the twist from the wheels. `chassis/chassis_model.py` draws the parts and looks for clashes. `sim/towing/chassis_sway.py` repeats the turn at two weights. The planned hitch load and the mount's reach are read from the shared files.
+Nobody has been contacted. That needs the owner's yes.
 
-## Checks
+1. Can a 6,000 lb torsion axle be had with a side bracket and a tube that yields at 13.2 kNm per side? What overhang from bracket to wheel does the maker allow?
+2. Is a flexible 6 mm steel hanger sound, or will it shake sideways or crack at its bends and bolts? Which test would show it?
+3. Are bolts that hold by grip right between coated steel and aluminium, with which isolation, tightening and checks?
+4. Is 3 g the right shock load, and what road shake should the life check use?
+5. May the bonded floor carry the frame's sideways shear?
+6. Are load range F tyres and wheels a good match for these hubs?
+7. Is the coupler and tongue joint right for a hard stop with failed trailer brakes?
+8. Which rule sets the pull a battery mount must hold? 8 g is ASSUMED.
+9. What brake size and sway control suit 4,536 kg, and which inspection intervals?
 
-- Upright bending only, 3 g, equal rails, front end of the mount: hand sum 74 N/mm², beam model 79 and 89 in the two rails. The beam model adds sideways bending from the wheel twist, which the hand sum lacks.
-- The beam model gives the textbook answer for a cantilever, and its forces balance.
-- Mesh of 40, 20 and 13 mm: web plate away from joints 116, 128, 130, close to settled; lower flange 83, 88, 91; top flange 64, 70, 83, not settled; joint edges 116, 140, 174, not settled. The slide plate and flange are modelled as one thick sheet, which flatters them.
-- Tests break the frame on purpose: a thin rail and a cross-member through the tank are caught.
-- **A separate reviewer** made 12 findings on the first version and reproduced its numbers. All were acted on or are stated here.
-- **A second separate review**, of the corrected version, made 10 findings; the concept stood. Acted on: both ends of the mount are now in the checks, small items sit at their listed places, steel is no longer charged with aluminium's plates, joint edges are given for uneven axles, and the 105 km/h result is in the answer. Stated as open: tyres, web plates, slings, small parts, and what the beam model cannot show.
-- **A third reviewer** checked this version against the stored results and reproduced the beam model: 10 findings, all corrected here. The largest: the slide plate as a third condition, the thin tyre margin with unequal sides, and web bolt holes. Those last corrections were tested, not reviewed again.
+## Method and checks
+
+- `frame_loads.py` spreads every mass along the rails up to 4,536 kg. `frame_mass.py` adds the parts. `frame3d.py` is a beam model of the whole frame. `rail_shell.py` models one rail in plates in CalculiX, 17 cases. `joints.py` sums bolts, tray, axle tube, tyres and hitch height. `chassis_model.py` draws the parts and looks for clashes. All in `chassis/`.
+- Mount options were compared at the same load: bolted under the flange as before, a stiff steel plate on the web, and the flexible plate, with several plate sizes.
+- Hand estimate for one hanger bolt: 38 kN on ten bolts plus 5.7 kNm of turning gives about 10 kN; the script gives 10.3.
+- The beam model gives the textbook answer for a cantilever, upright and level, and its forces balance. A bolt group made too small on purpose is caught by a test.
+- Mesh of 40, 20 and 13 mm, even axles: lower flange 91, 96, 101; hanger 209, 223, 226; web plate at the hanger edge 89, 120, 140, not settled.
+- REVIEWNOTE
 
 ## What this does not cover
 
-Bolts, joints, coupler, brakes, suspension, tie-downs, corrosion, heat stretch between frame and shell, buckling (by the reviewer's rough sum not critical), vibration modes, and the stiff walls, which will draw load into their joints. Fatigue uses one body-bounce frequency, no axle hop, and limits from memory. All loads are steady stand-ins for shocks. The 8 in and 5 in channel sizes must be checked against a mill's list. The spare uses about 24 kg of the truck's payload.
+Braking, side and raised-wheel loads in the plate model, stress at bolt holes, prying, the coupler, brakes, tie-downs, corrosion, heat stretch between frame and shell, buckling, vibration of the frame and of the soft hangers, and the stiff walls, which will draw load into their joints. Fatigue uses one body-bounce frequency and limits from memory. All loads are steady stand-ins for shocks. The channel sizes and the hanger steel must be checked against a mill's list.
 
-**Next:** saddle for the axle mount and joint design, then a trailer engineer's review (contacting one needs the owner's yes), ride data, and vibration modes with the shell on.
+**Next:** a trailer engineer's review once the owner agrees, a test of one hanger joint, ride data, and vibration modes with the shell on.

@@ -32,7 +32,7 @@ def test_garden_glass_comes_from_the_floor_plan():
 
 def test_frost_heaters():
     assert H.frost_w([10.0] * 48).max() == 0
-    hand = sum(max(0, ((a * b + 2 * (a + b) * c) / (.17 + .02 / .034)) * (h + 20) - a * b * .29 * (21 - h) - own) for a, b, c, h, own in ((1.66, .53, .38, 5, 30), (.9, 1.3, .15, 3, 0), (.6, 1.2, .19, 3, 0)))
+    hand = sum(max(0, ((a * b + 2 * (a + b) * c) / (.17 + .02 / .034)) * (h + 20) - a * b * .29 * (21 - h) - own) for a, b, c, h, own in ((1.68, .547, .392, 5, 30), (.9, 1.3, .15, 3, 0), (.6, 1.2, .19, 3, 0)))
     assert H.frost_w([-20.0] * 48)[-1] == pytest.approx(hand, rel=1e-3)
 
 

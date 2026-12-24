@@ -49,7 +49,7 @@ plans:
     skylight: [2012, 3942, 59, 1095]
     boxes:
       <<: *under
-      battery box:      {box: [1270, 2930, 350, 880, -520, -140], kind: power, kg: {battery: 316}}     # packs two high, beside the walkway, DEC-014
+      battery box:      {box: [1250, 2930, 350, 897, -532, -140], wall: 38, kind: power, kg: {battery: 316}}     # packs two high, beside the walkway, DEC-014
       backup heater:    {box: [5400, 6050, 373, 673, -390, -150], kind: climate}     # steel housing under the floor, open to outdoor air, DEC-017. Its mass is in uncounted.csv
       heater fuel:      {box: [5400, 5700, 1400, 1650, -340, -150], kind: climate}   # tank for 5 L of diesel in a tray, away from the exhaust
       cleaning, mushrooms: {box: [980, 1460, 0, 550, 0, 2100], kind: garden, kg: {garden_doser: 15.5, interior: 8}, front: [far, 600]}
@@ -126,8 +126,8 @@ bath:
 
 # Masses with no box of their own: [kg, x, z, spread over mm].  x "axle" and "body" as in sim/towing.
 spread:
-  chassis frame:    {line: chassis, kg: 394, ball_x: 4.15, z: 0.55, len: 7.8}     # bolted aluminium, DEC-015, chassis/mass.json; centre from the 3D model plus coupler and jacks
-  running gear:     {line: chassis, kg: 322, ball_x: axle, z: 0.40, len: 0.9}
+  chassis frame:    {line: chassis, kg: 397, ball_x: 4.28, z: 0.55, len: 7.8}     # bolted aluminium, DEC-015 and DEC-018, chassis/mass.json; centre from the 3D model plus coupler and jacks
+  running gear:     {line: chassis, kg: 338, ball_x: axle, z: 0.40, len: 0.9}
   shell:            {line: shell, kg: 930, ball_x: 5.15, z: 2.08, len: box}                # the script takes the openings out of this centre
   roof panels:      {line: solar, kg: 70, ball_x: 5.15, z: 3.45, len: 6.2}
   ground panels:    {line: solar, kg: 110, ball_x: 4.95, z: 1.45, len: 2.05}     # stacked on edge in the aisle for the road
@@ -155,7 +155,7 @@ wheel:                                  # tyre space, ASSUMED ST225/75R15 on two
 under_floor:                            # space the frame and running gear need; ASSUMED until the chassis is drawn
   rails_inside: 1500                    # clear width between the frame rails
   rail_gap: 25                          # from a rail to any box, for flanges and brackets
-  adjust: [90, 210]                     # how far the axles can be moved forward and back from layout.axle_x, mm: 5.53 to 5.83 m behind the ball, DEC-016
+  adjust: [110, 190]                    # how far the axles can be moved forward and back from layout.axle_x, mm: 5.53 to 5.83 m behind the ball, DEC-016
   gap: 900                              # between the two axles
   tube: 80                              # axle tube, square or round
   tube_ahead: 150                       # a torsion axle carries its tube up to this far ahead of the wheel centre; a leaf-sprung one carries it at 0
@@ -163,5 +163,5 @@ under_floor:                            # space the frame and running gear need;
   bump: 100                             # upward axle travel
   clear: 10                             # gap that must remain
   road: 300                             # lowest point of any box above the road
-pack: {size: [470, 442, 155], count: 6, wall: 30, plug: 60}     # battery pack from the EG4 LifePower4 V2 product page, SOURCED; wall and insulation, and room for plugs at one end, ASSUMED
+pack: {size: [470, 442, 155], count: 6, wall: 30, plug: 60}     # battery pack from the EG4 LifePower4 V2 product page, SOURCED; wall is 5 mm tray, foam and fire barrier (DEC-018); wall and room for plugs at one end, ASSUMED
 panel_stack: [2054, 360, 1093]          # eight ground panels with backing, long x thick x high (thickness ASSUMED)

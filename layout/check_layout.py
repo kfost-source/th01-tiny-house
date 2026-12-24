@@ -82,7 +82,7 @@ def under(b, axi):
         for s in (-1, 1):
             c = axi + s * u["gap"] / 2; a, e = c - u["adjust"][0] - u["tube_ahead"] - half - u["clear"], c + u["adjust"][1] + half + u["clear"]
             if q[0] < e and q[1] > a and q[4] < hi and q[5] > lo: bad.append(f"{k} is in the way of an axle tube")
-    p, q = C["pack"], b["battery box"]["box"]; d = [q[1] - q[0] - 2 * p["wall"], q[3] - q[2] - 2 * p["wall"], q[5] - q[4] - 2 * p["wall"]]; best = 0
+    p, q = {**C["pack"], **{k: x for k, x in b["battery box"].items() if k == "wall"}}, b["battery box"]["box"]; d = [q[1] - q[0] - 2 * p["wall"], q[3] - q[2] - 2 * p["wall"], q[5] - q[4] - 2 * p["wall"]]; best = 0
     for i, j in ((0, 1), (1, 0)): best = max(best, d[i] // (p["size"][0] + p["plug"]) * (d[j] // p["size"][1]) * ((d[2] + 5) // (p["size"][2] + 5)))
     if best < p["count"]: bad.append(f"battery box takes only {best:.0f} of {p['count']} packs")
     return bad

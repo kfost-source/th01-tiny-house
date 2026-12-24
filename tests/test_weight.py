@@ -11,7 +11,7 @@ def test_stored_results_are_current():
     assert r.returncode == 0, r.stderr[-800:]
     new = r.stdout.splitlines(); old = (ROOT / "sim/weight/results.txt").read_text(encoding="utf-8").splitlines()
     assert len(new) > 20 and old[:len(new)] == new
-    assert new[0].startswith("shared numbers 4309 kg, before this study 4518 kg")
+    assert new[0].startswith("shared numbers 4328 kg, before this study 4518 kg")
 
 
 def test_stored_sway_rows_belong_to_the_present_masses():

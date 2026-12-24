@@ -27,6 +27,7 @@ changes:
      why: "thin trays hold no reserve; plants give off about 19 L on a full growing day"}
   - {name: Backup diesel heater with 5 L of fuel, kind: add, item: "Backup diesel heater with housing, exhaust, own battery and 5 L of fuel", now: 0, new: [19, 26, 36], why: "DEC-017"}
   - {name: Kitchen duct and wall caps, kind: add, item: "Kitchen duct, wall caps and flaps for hood and shower fan", now: 0, new: [1.5, 3, 5], why: "DEC-017"}
+  - {name: "Axles hung from the side of the rail, stronger tyres", kind: add, line: chassis, now: 716, new: [735, 735, 735], why: "DEC-018; the spread is in chassis_range below"}
 
 # Budget parts nobody has studied. No change is proposed; the ranges only widen the odds. [low, likely, high], ASSUMED
 unstudied: {garden hardware: [125, 155, 200], battery box: [30, 45, 60], roof panels and mounts: [60, 70, 80], alarms and extinguishers: [20, 25, 35]}
@@ -106,7 +107,7 @@ parts:
     night shutters, 9 m2 at 3.5 kg/m2: 32
     shades: 14
 
-chassis_range: [613, 716, 895]         # DEC-015, frame, coupler, jacks, axles and wheels
+chassis_range: [628, 735, 900]         # DEC-015 and DEC-018, frame, coupler, jacks, axles and wheels
 shell_range: [874, 956, 1078]          # sim/wall-core/README.md
 
 # If the changes above are not enough. kg on the likely weight, ASSUMED.

@@ -33,7 +33,7 @@ def odds(kinds, together, shift=0, truck=False, n=50_000):
     """Share of draws that keep the 10% margin. Triangles; `together` is how strongly all errors lean the same way."""
     r = np.random.default_rng(1); common = r.standard_normal(n); tot = np.full(n, float(BEFORE + shift))
     def draw(a, m, b): return np.zeros(n) if a == b else triang.ppf(norm.cdf(together ** .5 * common + (1 - together) ** .5 * r.standard_normal(n)), (m - a) / (b - a), a, b - a) - m
-    done = {c["item"] for c in S["changes"] if c["kind"] == "add"} | {c["item"] for c in S["changes"] if c["kind"] in kinds and "item" in c}
+    done = {c["item"] for c in S["changes"] if c["kind"] == "add" and "item" in c} | {c["item"] for c in S["changes"] if c["kind"] in kinds and "item" in c}
     for u in U:
         if u["item"] in done or truck and u["item"] in TRUCK: continue
         old = [15, 85, 150] if u["item"].startswith("Wet root") else [u["low_kg"], u["likely_kg"], u["high_kg"]]; tot += draw(*old)

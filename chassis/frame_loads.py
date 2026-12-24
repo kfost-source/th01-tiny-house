@@ -36,6 +36,15 @@ def places(ax):
     a, (lo, hi) = K.v("layout", "axle_x"), K.C["under_floor"]["adjust"]; return [ax, a - lo, a + hi]
 
 
+def plate_ends(b):
+    """Ends of the web plate behind the hanger centred at b. A plate may not stop beside a cross-member: it then runs on past the clip angle."""
+    w = C["frame"]["web_plate"]; e = [b - w["half"], b + w["half"]]
+    for q in C["frame"]["cross"].values():
+        for i, s in enumerate((-1, 1)):
+            if abs(e[i] - q["x"]) < w["past"]: e[i] = q["x"] + s * w["past"]
+    return e
+
+
 def lines(bl, supports):
     """Shear N and bending N mm along X at 1 g for the whole house. supports: [(x, kg up)]. Sagging is positive."""
     w = np.zeros_like(X); dx = X[1] - X[0]
