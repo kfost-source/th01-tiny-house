@@ -1,0 +1,136 @@
+[DOCUMENT]
+TITLE: TH-01 top-level requirements
+
+[REQUIREMENT]
+UID: SYS-001
+STATUS: Draft
+TITLE: Loaded mass
+STATEMENT: Ready-to-tow mass shall not exceed 4,536 kg.
+COMMENT: Proven by: CAD roll-up, then certified scale.
+COMMENT: Gate 0: C-01. Margin 9.3% recalculated.
+
+[REQUIREMENT]
+UID: SYS-002
+STATUS: Draft
+TITLE: Set-up time
+STATEMENT: One person shall go from parked to Home mode in 20 minutes or less.
+COMMENT: Proven by: Timed trial.
+COMMENT: Gate 0: C-16.
+
+[REQUIREMENT]
+UID: SYS-003
+STATUS: Draft
+TITLE: Days without sun
+STATEMENT: The house shall run 72 hours without sun in Energy saver mode.
+COMMENT: Proven by: Simulation, then test.
+COMMENT: Gate 0: C-14. Passes with a new battery, fails at 80% capacity in an 8 kWh/day mode.
+
+[REQUIREMENT]
+UID: SYS-004
+STATUS: Draft
+TITLE: Humidity
+STATEMENT: Indoor relative humidity shall stay between 40 and 60% for at least 95% of occupied hours.
+COMMENT: Proven by: Annual simulation, then logged data.
+COMMENT: Gate 0: C-08 to C-10.
+
+[REQUIREMENT]
+UID: SYS-005
+STATUS: Draft
+TITLE: No condensation
+STATEMENT: No interior surface shall fall below the dew point at -10 °C outside, 21 °C and 55% relative humidity inside.
+COMMENT: Proven by: Thermal-bridge model, then infrared survey.
+
+[REQUIREMENT]
+UID: SYS-006
+STATUS: Draft
+TITLE: Single failure
+STATEMENT: Any single failure shall leave the house safe, with lights, exit, alarms, water shutoff and ventilation working.
+COMMENT: Proven by: Failure analysis, then fault injection.
+
+[REQUIREMENT]
+UID: SYS-007
+STATUS: Draft
+TITLE: Manual control
+STATEMENT: Every automated function shall have a manual control that works with the computer off.
+COMMENT: Proven by: Inspection and demonstration.
+
+[REQUIREMENT]
+UID: SYS-008
+STATUS: Draft
+TITLE: No internet
+STATEMENT: The house shall keep all essential functions for 30 days with no internet.
+COMMENT: Proven by: Test with the link removed.
+
+[REQUIREMENT]
+UID: SYS-009
+STATUS: Draft
+TITLE: Leaks
+STATEMENT: Any leak above 0.5 L/min shall be detected and isolated within 60 seconds.
+COMMENT: Proven by: Test.
+
+[REQUIREMENT]
+UID: SYS-010
+STATUS: Draft
+TITLE: Night noise
+STATEMENT: Night-time noise at the pillow shall not exceed 30 dBA.
+COMMENT: Proven by: Model, then measurement.
+COMMENT: Gate 0: C-18.
+
+[REQUIREMENT]
+UID: SYS-011
+STATUS: Draft
+TITLE: Escape
+STATEMENT: Two separate escape routes shall open without power or tools.
+COMMENT: Proven by: Demonstration.
+
+[REQUIREMENT]
+UID: SYS-012
+STATUS: Draft
+TITLE: Model parity
+STATEMENT: The FreeCAD, Onshape and Blender models shall agree within the released parity limits.
+COMMENT: Proven by: Automated parity check.
+COMMENT: Gate 0: C-20.
+
+[REQUIREMENT]
+UID: SYS-013
+STATUS: Draft
+TITLE: Crop variety
+STATEMENT: The garden shall grow at least 15 crops from at least six food groups at the same time: leaves, herbs, fruiting crops, roots, legumes or sprouts, and mushrooms.
+COMMENT: Proven by: Crop plan, then grow trial.
+
+[REQUIREMENT]
+UID: SYS-014
+STATUS: Draft
+TITLE: Harvest
+STATEMENT: Edible harvest shall average at least 800 g/day at full growing and 300 g/day in winter mode.
+COMMENT: Proven by: Crop model, then logged harvest weights.
+COMMENT: Gate 0: C-13. The midpoint of the brief's yields is 770 g/day.
+
+[REQUIREMENT]
+UID: SYS-015
+STATUS: Draft
+TITLE: Daylight
+STATEMENT: Daylight alone shall give at least 300 lux over 75% of the living floor for at least half of all daytime hours.
+COMMENT: Proven by: Annual daylight simulation, then light-meter survey.
+COMMENT: Gate 0: C-17.
+
+[REQUIREMENT]
+UID: SYS-016
+STATUS: Draft
+TITLE: Overheating
+STATEMENT: Facing south on a clear 15 °C day, the house shall stay at or below 26 °C using only shades and open windows.
+COMMENT: Proven by: Annual simulation, then test.
+
+[REQUIREMENT]
+UID: SYS-017
+STATUS: Draft
+TITLE: Any heading
+STATEMENT: The house shall stay safe, dry and comfortable parked in any direction. Facing the sun shall improve it and never be required.
+COMMENT: Proven by: Simulation at eight compass headings.
+
+[REQUIREMENT]
+UID: SYS-018
+STATUS: Draft
+TITLE: Public rebuild
+STATEMENT: A stranger shall be able to download a tagged public release and rebuild the models, drawings and parts list from it.
+COMMENT: Proven by: Rebuild on a clean computer by someone outside the team.

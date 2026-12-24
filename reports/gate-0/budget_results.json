@@ -1,0 +1,300 @@
+{
+ "mass": {
+  "dry": 3660,
+  "ready": 4030,
+  "ready_lb": 8884.619,
+  "margin": 506,
+  "margin_pct": 11.155,
+  "battery_packs": 6,
+  "battery_kwh": 30.72,
+  "battery_recalc": 316.2,
+  "solar_area_m2": 36.269,
+  "solar_recalc_light": 234.093,
+  "solar_recalc_glass": 402.222,
+  "garden_without_doser": 155,
+  "garden_with_doser": 317.5,
+  "u_wall_75mm_no_frames": 0.421,
+  "core_needed_mm": 107.553,
+  "core_needed_with_joints_mm": 130.22,
+  "shell_skins_core_45": 680.625,
+  "shell_skins_core_needed_80": 1072.82,
+  "ready_pet_walls": 4256.52,
+  "margin_pet_walls_pct": 6.161,
+  "ready_recalc": 4113.7,
+  "margin_recalc": 422.3,
+  "margin_recalc_pct": 9.31,
+  "lb_tongue_fraction_min_at_cap": 1100.017,
+  "lb_tongue_fraction_min_at_ready": 977.308,
+  "lb_tongue_fraction_max_at_cap": 1200.019,
+  "lb_tongue_fraction_max_at_ready": 1066.154,
+  "parked": 4440
+ },
+ "roof": {
+  "total": 17.085,
+  "free": 13.218,
+  "needed_light": 17.617,
+  "needed_glass": 15.111,
+  "fits_light_kw": 2.551,
+  "fits_glass_kw": 2.974,
+  "foldout_m2_light": 18.653
+ },
+ "energy": {
+  "full": 23.108,
+  "winter": 10.355,
+  "ua_w_k": 41.878,
+  "heat_at_minus20": 1716.998,
+  "days_full": 1.108,
+  "days_winter": 2.472,
+  "saver_limit_new": 8.533,
+  "saver_limit_aged_80pct": 6.827,
+  "peak_vapor": 23.0,
+  "dehum_implied_l_per_kwh": 5.61,
+  "dehum_no_free_air_kwh": {
+   "dehum_high": 6.571,
+   "dehum_l_kwh": 8.214,
+   "dehum_low": 11.5
+  },
+  "dehum_only_recovered_14L_kwh": 5.0
+ },
+ "food": {
+  "low": 530,
+  "high": 1010,
+  "mid": 770.0,
+  "target": 800,
+  "kcal_mid": 224.6,
+  "share_of_4400": 0.051,
+  "straw_kg_year": 52,
+  "mol_needed": {
+   "sun_wall": 40.0,
+   "shelves": 28.0,
+   "root_trays": 37.5,
+   "microgreens": 5.0,
+   "mushrooms": 0.0
+  },
+  "all_led_kwh": 12.18,
+  "shelf_and_micro_led_kwh": 3.638,
+  "sun_mol_implied": 35.202
+ },
+ "water": {
+  "fresh": 63,
+  "with_reuse": 58,
+  "days_from_200L": 3.448,
+  "with_reuse_no_vapor": 72,
+  "days_from_200L_no_vapor": 2.778,
+  "black_per_day": 15.0,
+  "waste_tank_implied": 60,
+  "days_to_full_waste": 4.0,
+  "grey_made": 32.0,
+  "grey_used": 5,
+  "days_to_full_grey": 4.444
+ },
+ "climate": {
+  "summer": {
+   "Denver": {
+    "pv_brief_kwh": 34.03,
+    "pv_roof_that_fits_kwh": 29.57,
+    "garden_led_kwh": 5.94,
+    "dehumidifier_kwh": 2.36,
+    "surplus_heat_full_growing_kwh": 14.81,
+    "cooling_electric_kwh": 2.8,
+    "full_growing_kwh": 20.05,
+    "winter_heat_electric_kwh": 0.0,
+    "winter_mode_kwh": 9.05
+   },
+   "Minneapolis": {
+    "pv_brief_kwh": 29.11,
+    "pv_roof_that_fits_kwh": 25.38,
+    "garden_led_kwh": 6.5,
+    "dehumidifier_kwh": 7.95,
+    "surplus_heat_full_growing_kwh": 27.44,
+    "cooling_electric_kwh": 6.42,
+    "full_growing_kwh": 30.7,
+    "winter_heat_electric_kwh": 0.0,
+    "winter_mode_kwh": 9.05
+   },
+   "Seattle": {
+    "pv_brief_kwh": 32.43,
+    "pv_roof_that_fits_kwh": 28.3,
+    "garden_led_kwh": 5.94,
+    "dehumidifier_kwh": 4.77,
+    "surplus_heat_full_growing_kwh": 16.07,
+    "cooling_electric_kwh": 0.0,
+    "full_growing_kwh": 21.26,
+    "winter_heat_electric_kwh": 0.0,
+    "winter_mode_kwh": 9.05
+   },
+   "Phoenix": {
+    "pv_brief_kwh": 37.28,
+    "pv_roof_that_fits_kwh": 32.19,
+    "garden_led_kwh": 5.89,
+    "dehumidifier_kwh": 3.03,
+    "surplus_heat_full_growing_kwh": 28.95,
+    "cooling_electric_kwh": 7.04,
+    "full_growing_kwh": 25.36,
+    "winter_heat_electric_kwh": 0.0,
+    "winter_mode_kwh": 9.05
+   },
+   "Atlanta": {
+    "pv_brief_kwh": 29.32,
+    "pv_roof_that_fits_kwh": 25.39,
+    "garden_led_kwh": 6.81,
+    "dehumidifier_kwh": 11.01,
+    "surplus_heat_full_growing_kwh": 37.63,
+    "cooling_electric_kwh": 9.55,
+    "full_growing_kwh": 37.79,
+    "winter_heat_electric_kwh": 0.0,
+    "winter_mode_kwh": 9.05
+   }
+  },
+  "spring_fall": {
+   "Denver": {
+    "pv_brief_kwh": 29.23,
+    "pv_roof_that_fits_kwh": 25.94,
+    "garden_led_kwh": 5.85,
+    "dehumidifier_kwh": 0.17,
+    "surplus_heat_full_growing_kwh": 2.35,
+    "cooling_electric_kwh": 0.0,
+    "full_growing_kwh": 16.16,
+    "winter_heat_electric_kwh": 0.0,
+    "winter_mode_kwh": 9.05
+   },
+   "Minneapolis": {
+    "pv_brief_kwh": 23.26,
+    "pv_roof_that_fits_kwh": 20.66,
+    "garden_led_kwh": 6.96,
+    "dehumidifier_kwh": 1.58,
+    "surplus_heat_full_growing_kwh": 4.13,
+    "cooling_electric_kwh": 0.72,
+    "full_growing_kwh": 19.42,
+    "winter_heat_electric_kwh": 0.32,
+    "winter_mode_kwh": 9.4
+   },
+   "Seattle": {
+    "pv_brief_kwh": 20.32,
+    "pv_roof_that_fits_kwh": 18.02,
+    "garden_led_kwh": 7.64,
+    "dehumidifier_kwh": 1.07,
+    "surplus_heat_full_growing_kwh": 2.2,
+    "cooling_electric_kwh": 0.0,
+    "full_growing_kwh": 19.09,
+    "winter_heat_electric_kwh": 0.0,
+    "winter_mode_kwh": 9.05
+   },
+   "Phoenix": {
+    "pv_brief_kwh": 34.14,
+    "pv_roof_that_fits_kwh": 30.15,
+    "garden_led_kwh": 5.39,
+    "dehumidifier_kwh": 0.75,
+    "surplus_heat_full_growing_kwh": 16.33,
+    "cooling_electric_kwh": 2.41,
+    "full_growing_kwh": 17.82,
+    "winter_heat_electric_kwh": 0.0,
+    "winter_mode_kwh": 9.05
+   },
+   "Atlanta": {
+    "pv_brief_kwh": 26.16,
+    "pv_roof_that_fits_kwh": 23.1,
+    "garden_led_kwh": 6.63,
+    "dehumidifier_kwh": 4.96,
+    "surplus_heat_full_growing_kwh": 17.83,
+    "cooling_electric_kwh": 2.33,
+    "full_growing_kwh": 24.22,
+    "winter_heat_electric_kwh": 0.0,
+    "winter_mode_kwh": 9.05
+   }
+  },
+  "winter": {
+   "Denver": {
+    "pv_brief_kwh": 21.12,
+    "pv_roof_that_fits_kwh": 19.16,
+    "garden_led_kwh": 6.72,
+    "dehumidifier_kwh": 0.0,
+    "surplus_heat_full_growing_kwh": -5.19,
+    "cooling_electric_kwh": 0.0,
+    "full_growing_kwh": 16.92,
+    "winter_heat_electric_kwh": 0.96,
+    "winter_mode_kwh": 10.09
+   },
+   "Minneapolis": {
+    "pv_brief_kwh": 13.61,
+    "pv_roof_that_fits_kwh": 12.37,
+    "garden_led_kwh": 8.51,
+    "dehumidifier_kwh": 0.0,
+    "surplus_heat_full_growing_kwh": -12.28,
+    "cooling_electric_kwh": 0.0,
+    "full_growing_kwh": 18.87,
+    "winter_heat_electric_kwh": 4.63,
+    "winter_mode_kwh": 14.09
+   },
+   "Seattle": {
+    "pv_brief_kwh": 9.12,
+    "pv_roof_that_fits_kwh": 8.28,
+    "garden_led_kwh": 9.7,
+    "dehumidifier_kwh": 0.1,
+    "surplus_heat_full_growing_kwh": -4.23,
+    "cooling_electric_kwh": 0.0,
+    "full_growing_kwh": 20.27,
+    "winter_heat_electric_kwh": 0.88,
+    "winter_mode_kwh": 10.01
+   },
+   "Phoenix": {
+    "pv_brief_kwh": 26.09,
+    "pv_roof_that_fits_kwh": 23.62,
+    "garden_led_kwh": 5.94,
+    "dehumidifier_kwh": 0.12,
+    "surplus_heat_full_growing_kwh": 8.39,
+    "cooling_electric_kwh": 0.0,
+    "full_growing_kwh": 16.19,
+    "winter_heat_electric_kwh": 0.0,
+    "winter_mode_kwh": 9.05
+   },
+   "Atlanta": {
+    "pv_brief_kwh": 19.88,
+    "pv_roof_that_fits_kwh": 17.95,
+    "garden_led_kwh": 7.14,
+    "dehumidifier_kwh": 1.31,
+    "surplus_heat_full_growing_kwh": 2.55,
+    "cooling_electric_kwh": 0.0,
+    "full_growing_kwh": 18.8,
+    "winter_heat_electric_kwh": 0.0,
+    "winter_mode_kwh": 9.05
+   }
+  }
+ },
+ "assumptions": {
+  "roof_edge_loss": 0.08,
+  "roof_other": 0.5,
+  "pv_light_w_m2": 193.0,
+  "pv_glass_w_m2": 225.0,
+  "pv_light_kg_m2": 4.8,
+  "pv_glass_kg_m2": 11.0,
+  "pv_hardware_kg": 60.0,
+  "pack_kwh": 5.12,
+  "pack_kg": 45.2,
+  "battery_box_kg": 45.0,
+  "par_share": 0.45,
+  "mol_per_mj": 4.57,
+  "glass_par": 0.6,
+  "wall_landing": 0.45,
+  "sky_landing": 0.5,
+  "dehum_l_kwh": 2.8,
+  "dehum_low": 2.0,
+  "dehum_high": 3.5,
+  "garden_exhaust": 30.0,
+  "ngt_dry": 162.5,
+  "ngt_full": 221.9,
+  "people_kwh": 2.0,
+  "heat_pump_cop": 2.5,
+  "cooling_cop": 3.5,
+  "shade_stops": 0.75,
+  "cool_above_c": 18.0,
+  "grey_yield_shower_basin": 32.0,
+  "garden_items_kg": {
+   "trays_frames": 70,
+   "lights": 15,
+   "pumps_tanks": 20,
+   "glazed_enclosure": 30,
+   "mushroom_chamber": 20
+  }
+ }
+}

@@ -1,0 +1,26 @@
+# Local only: the owner's review folder, private files, scratch output
+/REVIEW/
+/_private/
+/_scratch/
+
+# The engineering brief describes a private computer
+*master engineering prompt*.md
+TOOLS.md
+TOOLS.json
+
+# Session settings
+.claude/
+
+# Generated or temporary
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.FCBak
+*.blend1
+*.blend2
+Thumbs.db
+desktop.ini
+.env
+*.key
+*.pem

@@ -1,0 +1,15 @@
+title = "TH-01 privacy rules"
+[extend]
+useDefault = true
+
+[[rules]]
+id = "windows-user-path"
+description = "A private Windows user folder"
+regex = '''(?i)[a-z]:[\\/]+users[\\/]+[a-z0-9._ -]+'''
+
+[[rules]]
+id = "email-address"
+description = "An email address"
+regex = '''(?i)[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}'''
+  [[rules.allowlists]]
+  regexes = ['''users\.noreply\.github\.com''', '''@example\.com''', '''noreply@anthropic\.com''', '''elmeradm@csc\.fi''']

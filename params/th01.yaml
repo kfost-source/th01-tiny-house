@@ -1,0 +1,151 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# TH-01 shared numbers. The only place a shared dimension, mass, power or material value is typed.
+# Every entry needs: value, unit, owner, label. Optional: min, max, basis.
+# Labels: MEASURED SIMULATED CALCULATED SOURCED ASSUMED.
+# Check with:  python params/check_params.py
+# Values are the owner's baseline at Gate 0. Where the Gate 0 recalculation disagrees, the baseline
+# stays here and the disagreement is in reports/gate-0/budget-recalculation.md until a decision changes it.
+
+meta: {project: TH-01, revision: 1, units: mm_kg_s, stage: Concept, date: 2026-12-24}
+
+limits:
+  loaded_mass:      {value: 4536, unit: kg, max: 4536, owner: chief, label: SOURCED, basis: owner decision (10000 lb)}
+  target_mass:      {value: 4080, unit: kg, owner: chief, label: SOURCED, basis: owner target (9000 lb)}
+  travel_width:     {value: 2590, unit: mm, max: 2590, owner: compliance, label: SOURCED, basis: US federal width standard}
+  travel_height:    {value: 4110, unit: mm, max: 4110, owner: compliance, label: SOURCED, basis: most US states}
+  overall_length:   {value: 8500, unit: mm, max: 8500, owner: chassis, label: ASSUMED}
+  tongue_fraction_min: {value: 0.11, unit: "-", owner: chassis, label: ASSUMED}
+  tongue_fraction_max: {value: 0.12, unit: "-", owner: chassis, label: ASSUMED}
+  mass_margin_pdr:  {value: 0.10, unit: "-", owner: chief, label: SOURCED, basis: owner brief}
+
+shell:
+  body_length:      {value: 6700, unit: mm, owner: structures, label: ASSUMED}
+  body_width:       {value: 2550, unit: mm, max: 2590, owner: structures, label: ASSUMED}
+  wall_height:      {value: 2700, unit: mm, owner: structures, label: ASSUMED}
+  body_front_x:     {value: 1500, unit: mm, owner: chassis, label: ASSUMED, basis: distance from hitch ball to body}
+  wall_core:        {value: 75, unit: mm, owner: building_physics, label: ASSUMED, basis: brief example; see gap C-03}
+  wall_skin:        {value: 1.5, unit: mm, owner: structures, label: ASSUMED}
+  opaque_area:      {value: 75, unit: m2, owner: building_physics, label: ASSUMED}
+  floor_area:       {value: 14.8, unit: m2, owner: industrial_design, label: ASSUMED}
+  u_opaque:         {value: 0.30, unit: W/m2K, max: 0.30, owner: building_physics, label: ASSUMED, basis: target}
+  joint_allowance:  {value: 0.20, unit: "-", owner: building_physics, label: ASSUMED}
+
+materials:
+  skin:
+    density:        {value: 1900, unit: kg/m3, owner: materials, label: ASSUMED}
+  core:
+    density:        {value: 45, unit: kg/m3, owner: materials, label: ASSUMED, basis: brief example; does not belong to the same foam as the conductivity below}
+    conductivity:   {value: 0.034, unit: W/mK, owner: materials, label: SOURCED, basis: "reseller listing for ArmaPET Struct GR80 (80 kg/m3); maker datasheet to be opened"}
+
+sun:
+  south_glass:      {value: 4.5, unit: m2, owner: building_physics, label: ASSUMED}
+  skylight:         {value: 2.0, unit: m2, owner: building_physics, label: ASSUMED}
+  other_glass:      {value: 2.5, unit: m2, owner: building_physics, label: ASSUMED}
+  u_window:         {value: 0.9, unit: W/m2K, max: 0.9, owner: building_physics, label: ASSUMED}
+  shgc_south:       {value: 0.50, unit: "-", min: 0.50, owner: building_physics, label: ASSUMED}
+
+air:
+  fresh_air:        {value: 15, unit: L/s, owner: climate, label: ASSUMED}
+  heat_recovery:    {value: 0.75, unit: "-", owner: climate, label: ASSUMED}
+  leakage:          {value: 0.2, unit: 1/h, owner: climate, label: ASSUMED}
+  volume:           {value: 34, unit: m3, owner: climate, label: ASSUMED}
+
+moisture:
+  plant_vapor:      {value: 19.0, unit: L/day, owner: crop, label: ASSUMED}
+  people:           {value: 2.5, unit: L/day, owner: climate, label: ASSUMED}
+  shower_cooking:   {value: 1.5, unit: L/day, owner: climate, label: ASSUMED}
+  removal_capacity: {value: 28, unit: L/day, min: 28, owner: climate, label: ASSUMED}
+
+power:
+  battery_nominal:  {value: 30.0, unit: kWh, min: 30, owner: electrical, label: ASSUMED}
+  battery_usable:   {value: 25.6, unit: kWh, owner: electrical, label: CALCULATED, basis: 30 x 0.95 x 0.90}
+  solar_total:      {value: 7.0, unit: kW, owner: electrical, label: ASSUMED}
+  solar_roof:       {value: 3.4, unit: kW, owner: electrical, label: ASSUMED, basis: "see gap C-02: does not fit"}
+  solar_fold:       {value: 3.6, unit: kW, owner: electrical, label: ASSUMED}
+  solar_efficiency: {value: 0.78, unit: "-", owner: electrical, label: ASSUMED}
+
+garden:
+  led_efficacy:     {value: 2.8, unit: umol/J, owner: crop, label: ASSUMED}
+  led_on_canopy:    {value: 0.90, unit: "-", owner: crop, label: ASSUMED}
+  zones:
+    sun_wall:
+      area:         {value: 2.0, unit: m2, owner: crop, label: ASSUMED}
+      light:        {value: 20, unit: mol/m2/day, owner: crop, label: ASSUMED}
+      yield_low:    {value: 120, unit: g/day, owner: crop, label: ASSUMED}
+      yield_high:   {value: 250, unit: g/day, owner: crop, label: ASSUMED}
+    shelves:
+      area:         {value: 2.0, unit: m2, owner: crop, label: ASSUMED}
+      light:        {value: 14, unit: mol/m2/day, owner: crop, label: ASSUMED}
+      yield_low:    {value: 220, unit: g/day, owner: crop, label: ASSUMED}
+      yield_high:   {value: 410, unit: g/day, owner: crop, label: ASSUMED}
+    root_trays:
+      area:         {value: 1.5, unit: m2, owner: crop, label: ASSUMED}
+      light:        {value: 25, unit: mol/m2/day, owner: crop, label: ASSUMED}
+      yield_low:    {value: 40, unit: g/day, owner: crop, label: ASSUMED}
+      yield_high:   {value: 80, unit: g/day, owner: crop, label: ASSUMED}
+    microgreens:
+      area:         {value: 0.5, unit: m2, owner: crop, label: ASSUMED}
+      light:        {value: 10, unit: mol/m2/day, owner: crop, label: ASSUMED}
+      yield_low:    {value: 70, unit: g/day, owner: crop, label: ASSUMED}
+      yield_high:   {value: 110, unit: g/day, owner: crop, label: ASSUMED}
+    mushrooms:
+      area:         {value: 0.0, unit: m2, owner: crop, label: ASSUMED}
+      light:        {value: 0, unit: mol/m2/day, owner: crop, label: ASSUMED}
+      yield_low:    {value: 80, unit: g/day, owner: crop, label: ASSUMED}
+      yield_high:   {value: 160, unit: g/day, owner: crop, label: ASSUMED}
+
+mass_budget:
+  chassis:          {value: 620, unit: kg, owner: chassis, label: ASSUMED}
+  shell:            {value: 930, unit: kg, owner: structures, label: ASSUMED}
+  windows_doors:    {value: 280, unit: kg, owner: building_physics, label: ASSUMED}
+  battery:          {value: 290, unit: kg, owner: electrical, label: ASSUMED}
+  solar:            {value: 240, unit: kg, owner: electrical, label: ASSUMED}
+  power_wiring:     {value: 140, unit: kg, owner: electrical, label: ASSUMED}
+  climate:          {value: 150, unit: kg, owner: climate, label: ASSUMED}
+  water_system:     {value: 190, unit: kg, owner: water, label: ASSUMED}
+  bathroom:         {value: 110, unit: kg, owner: water, label: ASSUMED}
+  garden_doser:     {value: 260, unit: kg, owner: crop, label: ASSUMED}
+  interior:         {value: 380, unit: kg, owner: industrial_design, label: ASSUMED}
+  automation:       {value: 45, unit: kg, owner: software, label: ASSUMED}
+  safety:           {value: 25, unit: kg, owner: safety, label: ASSUMED}
+load_budget:
+  travel_water:     {value: 100, unit: kg, owner: water, label: ASSUMED}
+  cargo:            {value: 270, unit: kg, owner: chief, label: ASSUMED}
+
+energy_full:
+  garden_lights:    {value: 8.3, unit: kWh/day, owner: crop, label: ASSUMED}
+  dehumidify:       {value: 4.1, unit: kWh/day, owner: climate, label: ASSUMED}
+  automation:       {value: 1.7, unit: kWh/day, owner: software, label: ASSUMED}
+  heat_cool:        {value: 1.5, unit: kWh/day, owner: climate, label: ASSUMED}
+  cooking:          {value: 1.2, unit: kWh/day, owner: industrial_design, label: ASSUMED}
+  room_devices:     {value: 1.0, unit: kWh/day, owner: electrical, label: ASSUMED}
+  fans:             {value: 1.0, unit: kWh/day, owner: climate, label: ASSUMED}
+  hot_water:        {value: 0.9, unit: kWh/day, owner: water, label: ASSUMED}
+  pumps:            {value: 0.8, unit: kWh/day, owner: water, label: ASSUMED}
+  fridge:           {value: 0.7, unit: kWh/day, owner: industrial_design, label: ASSUMED}
+energy_winter:
+  garden_lights:    {value: 2.1, unit: kWh/day, owner: crop, label: ASSUMED}
+  dehumidify:       {value: 0.5, unit: kWh/day, owner: climate, label: ASSUMED}
+  automation:       {value: 1.2, unit: kWh/day, owner: software, label: ASSUMED}
+  heat_cool:        {value: 1.2, unit: kWh/day, owner: climate, label: ASSUMED}
+  cooking:          {value: 1.2, unit: kWh/day, owner: industrial_design, label: ASSUMED}
+  room_devices:     {value: 0.8, unit: kWh/day, owner: electrical, label: ASSUMED}
+  fans:             {value: 0.6, unit: kWh/day, owner: climate, label: ASSUMED}
+  hot_water:        {value: 0.9, unit: kWh/day, owner: water, label: ASSUMED}
+  pumps:            {value: 0.4, unit: kWh/day, owner: water, label: ASSUMED}
+  fridge:           {value: 0.6, unit: kWh/day, owner: industrial_design, label: ASSUMED}
+energy_common:
+  loss_fraction:    {value: 0.09, unit: "-", owner: electrical, label: ASSUMED}
+
+water:
+  shower:           {value: 24, unit: L/day, owner: water, label: ASSUMED}
+  sinks:            {value: 20, unit: L/day, owner: water, label: ASSUMED}
+  drinking:         {value: 8, unit: L/day, owner: water, label: ASSUMED}
+  plants_net:       {value: 6, unit: L/day, owner: crop, label: ASSUMED}
+  toilet:           {value: 3, unit: L/day, owner: water, label: ASSUMED}
+  cleaning:         {value: 2, unit: L/day, owner: water, label: ASSUMED}
+  vapor_recovered:  {value: 14, unit: L/day, owner: climate, label: ASSUMED}
+  tank_fresh:       {value: 200, unit: L, owner: water, label: ASSUMED}
+  tank_grey:        {value: 120, unit: L, owner: water, label: ASSUMED, basis: "see gaps C-06 and C-07"}
+  garden_water:     {value: 130, unit: L, owner: crop, label: ASSUMED}
+  parked_total:     {value: 510, unit: kg, owner: water, label: ASSUMED}

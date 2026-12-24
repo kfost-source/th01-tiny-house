@@ -1,0 +1,54 @@
+# Interface sheet: garden and Nutrient Dosing Machine
+
+Read 2026-12-24 from the public repository `kfost-source/nutrient-dosing-machine`, version **3.11.0**. That project is separate: nothing in it was changed. It is a design on paper, never built or run on hardware, so every value is SOURCED from its documents, not MEASURED.
+
+| Item | Recorded value |
+| --- | --- |
+| Envelope | 997.1 x 609.5 x 1,079.5 mm |
+| Mass | 162.5 kg empty, 221.9 kg full. Leaves out a filter fan, closed top tubes and a ramp chosen in December 2026 |
+| Mount | Four 125 mm locking casters. No fixed mounting points found |
+| Orientation | Stands upright; tips past 19.9 degrees at worst |
+| Vibration and road shock | No road load case found. Its own requirement MEC-09, rolling over a 20 mm step, is **not met** without ramps (frame factor 1.5 to 2.8 against 3). Its shipping test SRV-12 is still open |
+| Outlets | 8 crop zones, 6 in use, plus a drain |
+| Flow | 7.5 L/min blended, one zone at a time, through 13 mm hose |
+| Batch | 4 to 19 L mixed at three times strength; up to 57 L delivered in about 35 minutes |
+| Water supply | At least 5 L/min of house water, break tank with air gap. Below that its own simulated cases fail |
+| Drain | Needed. About 1 L of rinse water after an interruption, 8 L flush after three idle days, cleaning cycles |
+| Stock A | Calcium nitrate 259 g and iron chelate 7.4 g per 2 L pack; tank filled to 8.9 L at most |
+| Stock B | Magnesium sulfate 119 g, monopotassium phosphate 62 g, micronutrients; same tank |
+| Stock C | Potassium nitrate 202 g; same tank |
+| pH down | Sulfuric acid 1 N, 4 to 4.5 L keyed bottle, weighed. Hazard class **UNKNOWN**, "needs a specialist" |
+| pH up | Potassium bicarbonate 100 g/L, 1 L bottle |
+| EC trim | Potassium nitrate 101 g/L, 1 L bottle |
+| Never mix with | Bleach or any chlorine product: poisonous gas with the acid |
+| Sensors | Two pH probes and conductivity in the batch, a separate pH and conductivity check at the outlet, weight, level, leak. Range in the tank: conductivity 0 to 15, pH 2 to 10. Probe accuracy **UNKNOWN** |
+| Calibration | At least every 30 days; safety test every 30 days |
+| Power | 24 V DC, 21 to 30 V in. 36 W on a peak day at 40 m², 237 W peak |
+| Climate limits | 5 to 40 °C. No new batch below 3 °C water or above 50 °C in the control box |
+| Noise | Target 55 dBA, not measured |
+| Data | USB serial to a screen computer; its web page answers only on the same computer (`GET /state`, text commands by `POST`). **No MQTT, Modbus or house network interface** |
+| Alarms | 47 messages in the user guide |
+| Power loss | Valves close, everything off within 1 s (simulated); waits for a person before restarting |
+| Sensor fault | Delivery stops; broken wires read as a fault (simulated) |
+| Lost screen or network | Keeps running by itself |
+| Empty bottle | Acid is weighed. The two 1 L bottles are only counted, so a wrong "full" button press runs one dry unnoticed |
+
+## Fit to TH-01
+
+| TH-01 needs | Finding | Result |
+| --- | --- | --- |
+| Garden and dosing within 260 kg | 162.5 kg plus about 155 kg for the garden (ASSUMED) | Does not fit |
+| 6 m² garden, about 20 L/day | Sized for 40 m²; one full delivery is nearly three days of water | Seven times too large |
+| At least three nutrient loops | Eight outlets | Fits |
+| Bay stays dry at 3 g road shock | Fails its own much smaller load case unless ramps are used | Does not fit |
+| Leak tray holds 110% of the largest bottle | Tray 28.6 L on a slope, largest tank 25 L | Fits |
+| Acid and alkali apart | Separate cups, vented caps, acid under a lock | Fits |
+| Hardware dose limit software cannot override | Timer stops the main pumps after 160 to 217 s. The two fine pumps have no hardware limit; the outlet check guards them. No hardware limit per day | Partly |
+| Silent at night | 55 dBA target | Daytime only |
+| Crop kits | Built on 30 and 55 gallon drums | Not usable here |
+
+## Requests for that project (not sent)
+
+1. A small house version, see DEC-002: at most 35 kg dry, 600 x 450 x 700 mm, fixed mounts, 3 g shock, 1 to 5 L batches.
+2. A read-only data feed for the house network, with a signal timeout.
+3. A hardware limit on dose per day.
