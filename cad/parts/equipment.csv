@@ -36,4 +36,4 @@ TH01-WAT-FRS-0002-A,"Water treatment and pumps, reserved space",1,48.0000,ASSUME
 TH01-WAT-GRY-0001-A,Greywater tank 120 L,1,8.4000,ASSUMED,bought,none,L1,none,water_system
 TH01-WAT-GRY-0002-A,Tank for caught water 25 L,1,4.0000,ASSUMED,bought,none,L1,none,water_system
 TH01-WAT-HOT-0001-A,"Water heater 15 L, reserved space",1,7.8000,SOURCED,bought,none,L1,none,water_system
-TH01-WAT-WST-0001-A,Waste tank 100 L,1,7.0000,ASSUMED,bought,none,L1,none,water_system
+TH01-WAT-WST-0001-A,"Waste tank 100 L, to be updated",1,7.0000,ASSUMED,bought,none,L1,none,water_system

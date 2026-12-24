@@ -8,9 +8,9 @@
   },
   {
    "line": "shell",
-   "drawn_kg": 82.202,
+   "drawn_kg": 82.797,
    "budget_kg": 1112,
-   "labels": "ASSUMED 41.661 CALCULATED 40.542"
+   "labels": "ASSUMED 42.263 CALCULATED 40.535"
   },
   {
    "line": "raised_part",
@@ -45,7 +45,7 @@
   {
    "line": "climate",
    "drawn_kg": 0,
-   "budget_kg": 132,
+   "budget_kg": 147,
    "labels": ""
   },
   {
@@ -97,13 +97,13 @@
    "labels": ""
   }
  ],
- "drawn": 117.72935240000018,
+ "drawn": 118.3241444000002,
  "center": [
-  3810.5267326650137,
-  463.6070341252467,
-  384.3312798510393
+  3824.7554525476876,
+  463.50006084852777,
+  384.91272356012934
  ],
- "house": 5160,
+ "house": 5175,
  "cap": 5670,
  "ok": true
 }

@@ -8,7 +8,7 @@ TH01-GRW-DOS-0001-A,Locked box for acids and salts,1,2.0,2.0,0.0,"typed, ASSUMED
 TH01-WAT-FRS-0001-A,Drinking water tank 200 L with baffle,1,17.0,19.0,-2.0,"typed, ASSUMED",water_system: drinking water,water/parts.yaml
 TH01-WAT-FRS-0002-A,"Water treatment and pumps, reserved space",1,48.0,48.0,0.0,"typed, ASSUMED",water_system: water treatment,weight taken from the list
 TH01-WAT-GRY-0001-A,Greywater tank 120 L,1,8.4,12.0,-3.6,"typed, ASSUMED",water_system: treated greywater,"120 L at 0.07 kg/L, water/parts.yaml"
-TH01-WAT-WST-0001-A,Waste tank 100 L,1,7.0,9.0,-2.0,"typed, ASSUMED",water_system: waste tank,"100 L at 0.07 kg/L, water/parts.yaml"
+TH01-WAT-WST-0001-A,"Waste tank 100 L, to be updated",1,7.0,9.0,-2.0,"typed, ASSUMED",water_system: waste tank,"100 L at 0.07 kg/L, water/parts.yaml"
 TH01-WAT-GRY-0002-A,Tank for caught water 25 L,1,4.0,4.0,0.0,"typed, ASSUMED",water_system: catch tank,weight taken from the list
 TH01-WAT-HOT-0001-A,"Water heater 15 L, reserved space",1,7.8,,,"typed, SOURCED",no row of its own,"Bosch ES4 sheet, DEC-023; its own size was not written down. The plan has its weight inside the kitchen's 40 kg of water parts"
 TH01-BTH-SHW-0001-A,"Shower, outline",1,53.0,53.0,0.0,"typed, ASSUMED",bathroom: shower,weight taken from the list

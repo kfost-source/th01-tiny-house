@@ -1243,12 +1243,12 @@ FreeCAD to Blender,"source to FreeCAD center, mm",TH01-CLI-HPM-0001-A,0,0.001,PA
 FreeCAD to Blender,"source to FreeCAD box, mm",TH01-CLI-HPM-0001-A,0,0.01,PASS
 FreeCAD to Blender,in its assembly,TH01-CLI-HPM-0001-A,0,0,PASS
 FreeCAD to Blender,closed pieces of the mesh,TH01-CLI-HPM-0001-A,0,0,PASS
-FreeCAD to Blender,"volume, share",TH01-CLI-HPM-0001-A,5.46376e-08,0.005,PASS
-FreeCAD to Blender,"box, mm",TH01-CLI-HPM-0001-A,0.000240803,0.5,PASS
-FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-HPM-0001-A,0.000236726,0.5,PASS
+FreeCAD to Blender,"volume, share",TH01-CLI-HPM-0001-A,2.03251e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-CLI-HPM-0001-A,0.000241995,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-HPM-0001-A,0.000236347,0.5,PASS
 FreeCAD to Blender,"mass stored as a property, kg",TH01-CLI-HPM-0001-A,0,2.6e-08,PASS
-FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-HPM-0001-A,0.000243444,0.5,PASS
-FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-HPM-0001-A,0.000243444,0.5,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-HPM-0001-A,0.000243234,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-HPM-0001-A,0.000243234,0.5,PASS
 FreeCAD to Blender,"part properties, FreeCAD",TH01-CLI-HPM-0001-A,0,0,PASS
 FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-CLI-HPM-0001-A,0,0,PASS
 FreeCAD to Blender,"one closed solid, FreeCAD",TH01-CLI-HPM-0003-A,0,0,PASS
@@ -1258,12 +1258,12 @@ FreeCAD to Blender,"source to FreeCAD center, mm",TH01-CLI-HPM-0003-A,0,0.001,PA
 FreeCAD to Blender,"source to FreeCAD box, mm",TH01-CLI-HPM-0003-A,0,0.01,PASS
 FreeCAD to Blender,in its assembly,TH01-CLI-HPM-0003-A,0,0,PASS
 FreeCAD to Blender,closed pieces of the mesh,TH01-CLI-HPM-0003-A,0,0,PASS
-FreeCAD to Blender,"volume, share",TH01-CLI-HPM-0003-A,5.46376e-08,0.005,PASS
-FreeCAD to Blender,"box, mm",TH01-CLI-HPM-0003-A,0.000145435,0.5,PASS
-FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-HPM-0003-A,0.000142623,0.5,PASS
+FreeCAD to Blender,"volume, share",TH01-CLI-HPM-0003-A,8.91059e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-CLI-HPM-0003-A,0.000133514,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-HPM-0003-A,0.000133728,0.5,PASS
 FreeCAD to Blender,"mass stored as a property, kg",TH01-CLI-HPM-0003-A,0,2.58e-08,PASS
-FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-HPM-0003-A,0.000149768,0.5,PASS
-FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-HPM-0003-A,0.000149768,0.5,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-HPM-0003-A,0.000143527,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-HPM-0003-A,0.000143527,0.5,PASS
 FreeCAD to Blender,"part properties, FreeCAD",TH01-CLI-HPM-0003-A,0,0,PASS
 FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-CLI-HPM-0003-A,0,0,PASS
 FreeCAD to Blender,"one closed solid, FreeCAD",TH01-CLI-HPM-0002-A,0,0,PASS
@@ -1946,13 +1946,13 @@ FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-CLI-HPM-0001-A|origin co
 FreeCAD to Blender,"interface point, mm",TH01-CLI-HPM-0001-A|origin corner,0.00023012,0.5,PASS
 FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HPM-0001-A|far top corner,0,0.001,PASS
 FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-CLI-HPM-0001-A|far top corner,0,0.001,PASS
-FreeCAD to Blender,"interface point, mm",TH01-CLI-HPM-0001-A|far top corner,0.000430317,0.5,PASS
+FreeCAD to Blender,"interface point, mm",TH01-CLI-HPM-0001-A|far top corner,0.000153657,0.5,PASS
 FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HPM-0003-A|origin corner,0,0.001,PASS
 FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-CLI-HPM-0003-A|origin corner,0,0.001,PASS
 FreeCAD to Blender,"interface point, mm",TH01-CLI-HPM-0003-A|origin corner,0.000135626,0.5,PASS
 FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HPM-0003-A|far top corner,0,0.001,PASS
 FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-CLI-HPM-0003-A|far top corner,0,0.001,PASS
-FreeCAD to Blender,"interface point, mm",TH01-CLI-HPM-0003-A|far top corner,0.000337983,0.5,PASS
+FreeCAD to Blender,"interface point, mm",TH01-CLI-HPM-0003-A|far top corner,0.000161422,0.5,PASS
 FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HPM-0002-A|origin corner,0,0.001,PASS
 FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-CLI-HPM-0002-A|origin corner,0,0.001,PASS
 FreeCAD to Blender,"interface point, mm",TH01-CLI-HPM-0002-A|origin corner,4.49847e-05,0.5,PASS
@@ -2188,5 +2188,5 @@ FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0
 FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#8|far top corner,0,0.001,PASS
 FreeCAD to Blender,"interface point, mm",TH01-PWR-SOL-0101-A#8|far top corner,0.000456766,0.5,PASS
 FreeCAD to Blender,"overall box, mm",whole model,0.000375628,0.5,PASS
-FreeCAD to Blender,"center of gravity, mm",whole model,5.29145e-05,2,PASS
+FreeCAD to Blender,"center of gravity, mm",whole model,5.26443e-05,2,PASS
 FreeCAD,places tried for clashes,"6 close pairs, 1 views",0,0,PASS

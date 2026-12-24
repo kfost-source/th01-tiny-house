@@ -13,8 +13,8 @@
 
 | | Equipment | Joints |
 | --- | --- | --- |
-| FreeCAD to STEP | 1,011 of 1,011 | 1,323 of 1,323 |
-| FreeCAD to Blender | 1,179 of 1,179 | 1,587 of 1,587 |
+| FreeCAD to STEP | 1,011 of 1,011 | 1,338 of 1,338 |
+| FreeCAD to Blender | 1,179 of 1,179 | 1,605 of 1,605 |
 | Clashes | none | none |
 
 ## Weight against the mass list
