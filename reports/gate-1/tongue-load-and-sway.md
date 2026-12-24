@@ -106,6 +106,8 @@ Bold is a fail.
 
 **Narrower body.** At the 2,420 mm width proposed in DEC-004, with the same mass: tongue loads do not change, and case A leaves 9.0% at 105 and 1.9% at 88. The least loaded wheel in the lane change keeps 32% of its load instead of 35%. No obstacle to that decision.
 
+**Heavier shell.** The wall core study expects 986 kg (904 to 1,110) instead of the 930 kg budget. The conclusions hold (SIMULATED, `sim/towing/shell_mass.py`). At 986 kg the planned load leaves 11.4% at 105 and 2.2% at 88, or 3.8% and 0.8% with the longer tongue. The axle place moves by under 1 cm. The tongue load rises to 1,066 lb, 34 lb under the Cybertruck limit, and at 1,110 kg to 1,098 lb, with no room left.
+
 ## 6. Checks, including the ones that failed
 
 - **Published case:** critical speed 34.1 m/s in [Vizi and others, IEEE IV 2026](https://doi.org/10.1109/IV66570.2026.11623936), a car with a 985 kg trailer. Flat model 34.75, Chrono 34.20. Within 2%.
