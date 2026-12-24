@@ -1,74 +1,73 @@
 {
- "base": 5160.282781869484,
  "goal": 5103.0,
- "neck": {
-  "strong_to_m": 1.31,
-  "splice_m": 1.2,
-  "share_of_limit": 0.93,
-  "kg": -16.1,
-  "x": 0.425,
-  "len": 1.5499999999999998
- },
+ "list_kg": 5259.7,
+ "list_sha256": "aa68ead8afa82d81b3ac2fc794b46a853967ae1d66d42aafa9586cc1c60764b8",
  "changes": {
-  "wet straw of the first mushroom batch": {
-   "kg": 16,
-   "x": 3.89,
-   "hitch_points": 0.04,
+  "chassis, up to 1330 kg": {
+   "kg": 80.0,
+   "x": 4.08,
+   "hitch_points": 0.16,
    "take": "add"
   },
-  "second batch of mushrooms": {
-   "kg": 22,
-   "x": 3.89,
-   "hitch_points": 0.06,
+  "firmer weight, shell": {
+   "kg": -23,
+   "x": 4.35,
+   "hitch_points": -0.03,
    "take": "add"
   },
-  "1.3 m2 more shelves": {
-   "kg": 43,
-   "x": 6.6,
-   "hitch_points": -0.27,
+  "firmer weight, windows and door": {
+   "kg": 32.5,
+   "x": 4.97,
+   "hitch_points": -0.03,
    "take": "add"
   },
-  "sixth roof panel": {
-   "kg": 14,
-   "x": 1.0,
-   "hitch_points": 0.17,
+  "firmer weight, interior parts": {
+   "kg": 7,
+   "x": 4.71,
+   "hitch_points": -0.0,
    "take": "add"
   },
-  "more power equipment": {
-   "kg": 18,
-   "x": 2.12,
-   "hitch_points": 0.15,
-   "take": "add"
-  },
-  "second climate unit": {
-   "kg": 10,
-   "x": 2.12,
-   "hitch_points": 0.09,
-   "take": "add"
-  },
-  "neck beams lighter ahead of the corner": {
-   "kg": -16.1,
-   "x": 0.42,
-   "hitch_points": -0.22,
-   "take": "now"
-  },
-  "plain toilet straight over its tank": {
-   "kg": -21,
-   "x": 2.74,
-   "hitch_points": -0.13,
-   "take": "now"
-  },
-  "deck windows counted twice": {
-   "kg": -15,
-   "x": 1.15,
-   "hitch_points": -0.17,
-   "take": "now"
-  },
-  "one outside blind for sun and night": {
-   "kg": -14,
-   "x": 5.0,
+  "angles and glue at the panel edges": {
+   "kg": 6,
+   "x": 4.0,
    "hitch_points": 0.01,
-   "take": "now"
+   "take": "add"
+  },
+  "thicker wheel covers, 42 mm": {
+   "kg": 4,
+   "x": 5.83,
+   "hitch_points": -0.01,
+   "take": "add"
+  },
+  "doublers at the step and skylight curb": {
+   "kg": 4,
+   "x": 3.3,
+   "hitch_points": 0.02,
+   "take": "add"
+  },
+  "carbon dioxide alarm": {
+   "kg": 0.3,
+   "x": 2.5,
+   "hitch_points": 0.0,
+   "take": "add"
+  },
+  "wet straw of two mushroom batches": {
+   "kg": 32,
+   "x": 3.83,
+   "hitch_points": 0.09,
+   "take": "food"
+  },
+  "second mushrooms, rack, fan, dry straw": {
+   "kg": 10,
+   "x": 3.83,
+   "hitch_points": 0.03,
+   "take": "food"
+  },
+  "0.5 m2 of root trays becomes leaf trays": {
+   "kg": -10,
+   "x": 5.03,
+   "hitch_points": 0.01,
+   "take": "food"
   },
   "water parts, newer count": {
    "kg": -14,
@@ -76,304 +75,197 @@
    "hitch_points": 0.02,
    "take": "now"
   },
-  "drinking water for the road, 20 L": {
-   "kg": -10,
-   "x": 5.22,
-   "hitch_points": 0.02,
+  "outside screens, no inside shades": {
+   "kg": -14,
+   "x": 5.0,
+   "hitch_points": 0.01,
    "take": "now"
   },
-  "shower on the house wall itself": {
+  "drinking water for the road, 20 L": {
    "kg": -10,
-   "x": 2.88,
-   "hitch_points": -0.06,
+   "x": 5.16,
+   "hitch_points": 0.01,
    "take": "now"
   },
   "thinner floor covering": {
    "kg": -6,
    "x": 5.3,
    "hitch_points": 0.01,
+   "take": "never"
+  },
+  "coating instead of lining, shower sun side": {
+   "kg": -5,
+   "x": 2.85,
+   "hitch_points": -0.03,
    "take": "now"
-  },
-  "no rack for the ground panels": {
-   "kg": -6,
-   "x": 5.09,
-   "hitch_points": 0.01,
-   "take": "now"
-  },
-  "deck over the truck 200 mm shorter": {
-   "kg": -30.8,
-   "x": 0.4,
-   "hitch_points": -0.43,
-   "take": "next"
-  },
-  "1 m2 of root trays becomes leaf trays": {
-   "kg": -20,
-   "x": 5.09,
-   "hitch_points": 0.03,
-   "take": "next"
-  },
-  "1.3 m2 more shelves come later": {
-   "kg": -43,
-   "x": 6.6,
-   "hitch_points": 0.27,
-   "take": "next"
   },
   "mushroom straw dry on the road": {
-   "kg": -22,
-   "x": 3.89,
-   "hitch_points": -0.06,
-   "take": "option"
+   "kg": -32,
+   "x": 3.83,
+   "hitch_points": -0.09,
+   "take": "now"
   },
-  "no sixth roof panel": {
-   "kg": -14,
-   "x": 1.0,
+  "neck beams lighter ahead of the corner": {
+   "kg": -13,
+   "x": 0.53,
    "hitch_points": -0.17,
-   "take": "option"
+   "take": "next"
+  },
+  "garden water for the road, 15 L": {
+   "kg": -10,
+   "x": 4.31,
+   "hitch_points": -0.01,
+   "take": "never"
+  },
+  "second mushrooms after weighing": {
+   "kg": -10,
+   "x": 3.83,
+   "hitch_points": -0.03,
+   "take": "next"
+  },
+  "four instead of six roof panels": {
+   "kg": -28,
+   "x": 1.7,
+   "hitch_points": -0.27,
+   "take": "next"
+  },
+  "no dehumidifier, two climate units dry": {
+   "kg": -25,
+   "x": 2.12,
+   "hitch_points": -0.21,
+   "take": "next"
   },
   "1 m2 less glass, far side and rear": {
-   "kg": -26,
+   "kg": -30,
    "x": 6.5,
-   "hitch_points": 0.15,
-   "take": "option"
+   "hitch_points": 0.17,
+   "take": "next"
+  },
+  "30 kg fewer belongings": {
+   "kg": -30,
+   "x": 5.8,
+   "hitch_points": 0.1,
+   "take": "next"
+  },
+  "no outside storage for the ground panels": {
+   "kg": -6,
+   "x": 5.03,
+   "hitch_points": 0.01,
+   "take": "never"
   },
   "one climate unit instead of two": {
    "kg": -28,
    "x": 2.12,
-   "hitch_points": -0.24,
-   "take": "option"
+   "hitch_points": -0.23,
+   "take": "never"
   },
   "plain instead of laminated glass": {
-   "kg": -53,
+   "kg": -72,
    "x": 5.0,
-   "hitch_points": 0.05,
-   "take": "option"
+   "hitch_points": 0.07,
+   "take": "never"
   }
  },
- "cases": {
-  "nothing taken out": {
-   "kg": 5283.282781869484,
-   "saved": 0.0,
-   "to_rule": -180.2827818694841,
-   "hitch": {
-    "bath by the stairs": {
-     "share": 0.1929135455996721,
-     "lb": 2246.985772163526,
-     "axle19": 5.806777684517703,
-     "axle17": 5.652229146082209,
-     "axle21": 5.970015432980906
-    },
-    "bath at the rear": {
-     "share": 0.18895335382121559,
-     "lb": 2200.8589200880547,
-     "axle19": 5.838342257545172,
-     "axle17": 5.682953621745395,
-     "axle21": 6.002467336316532
-    }
-   },
-   "odds": [
-    {
-     "p50": 5404.121292596391,
-     "p10": 5248.116924968195,
-     "p90": 5571.149801273986,
-     "rule": 0.0037,
-     "limit": 0.9808666666666667
-    },
-    {
-     "p50": 5395.706955606107,
-     "p10": 5015.90334521939,
-     "p90": 5806.944602040007,
-     "rule": 0.16485,
-     "limit": 0.80265
-    }
-   ]
+ "steps": {
+  "the interior's list": 5259.7,
+  "with newer figures of other threads": 5370.5,
+  "and the food plan": 5402.5,
+  "CHOSEN: with the savings taken now": 5327.5,
+  "then also: neck beams lighter ahead of the corner": 5314.5,
+  "then also: second mushrooms after weighing": 5304.5,
+  "then also: four instead of six roof panels": 5276.5,
+  "then also: no dehumidifier, two climate units dry": 5251.5,
+  "then also: 1 m2 less glass, far side and rear": 5221.5,
+  "then also: 30 kg fewer belongings": 5191.5
+ },
+ "odds": {
+  "nothing taken out | old range, trailer study": {
+   "likely": 5402.5,
+   "p10": 5258.32374117478,
+   "p50": 5430.160668032167,
+   "p90": 5612.222540094604,
+   "rule": 0.00567,
+   "next": 0.122275,
+   "limit": 0.95542
   },
-  "cheap ones": {
-   "kg": 5171.182781869485,
-   "saved": 112.09999999999945,
-   "to_rule": -68.18278186948464,
-   "hitch": {
-    "bath by the stairs": {
-     "share": 0.1876165698175999,
-     "lb": 2138.9213879937165,
-     "axle19": 5.849041376213832,
-     "axle17": 5.693014424368666,
-     "axle21": 6.013861705260196
-    },
-    "bath at the rear": {
-     "share": 0.1886909364325513,
-     "lb": 2151.169697050321,
-     "axle19": 5.840458192591365,
-     "axle17": 5.684660202706219,
-     "axle21": 6.005036655824525
-    }
-   },
-   "odds": [
-    {
-     "p50": 5305.876992972733,
-     "p10": 5149.631799226489,
-     "p90": 5473.060536797857,
-     "rule": 0.045033333333333335,
-     "limit": 0.99835
-    },
-    {
-     "p50": 5296.224207388164,
-     "p10": 4898.083197762559,
-     "p90": 5727.390000917667,
-     "rule": 0.2754333333333333,
-     "limit": 0.8661166666666666
-    }
-   ]
+  "nothing taken out | reworked frame, before its second review": {
+   "likely": 5402.5,
+   "p10": 5365.961579149133,
+   "p50": 5507.233521464845,
+   "p90": 5652.082638682237,
+   "rule": 8e-05,
+   "next": 0.015675,
+   "limit": 0.9251
   },
-  "cheap ones and the next three": {
-   "kg": 5077.381723469484,
-   "saved": 205.90105839999978,
-   "to_rule": 25.618276530515686,
-   "hitch": {
-    "bath by the stairs": {
-     "share": 0.1860460981127523,
-     "lb": 2082.5437052263537,
-     "axle19": 5.861652282176918,
-     "axle17": 5.704979108950773,
-     "axle21": 6.027173735758588
-    },
-    "bath at the rear": {
-     "share": 0.18714031289573207,
-     "lb": 2094.792014282957,
-     "axle19": 5.852892733745851,
-     "axle17": 5.696453690110247,
-     "axle21": 6.018166835024922
-    }
-   },
-   "odds": [
-    {
-     "p50": 5210.732306585518,
-     "p10": 5054.91926546159,
-     "p90": 5378.431768214437,
-     "rule": 0.1906,
-     "limit": 0.9999333333333333
-    },
-    {
-     "p50": 5201.508733023611,
-     "p10": 4802.3389843574305,
-     "p90": 5633.176128745983,
-     "rule": 0.38495,
-     "limit": 0.9164666666666667
-    }
-   ]
+  "chosen | old range, trailer study": {
+   "likely": 5327.5,
+   "p10": 5185.202528264754,
+   "p50": 5357.185289927166,
+   "p90": 5538.664090683577,
+   "rule": 0.02672,
+   "next": 0.26823,
+   "limit": 0.988085
+  },
+  "chosen | reworked frame, before its second review": {
+   "likely": 5327.5,
+   "p10": 5293.413360171942,
+   "p50": 5434.2282884297265,
+   "p90": 5578.545801948655,
+   "rule": 0.000995,
+   "next": 0.07173,
+   "limit": 0.982435
+  },
+  "chosen and all candidates | old range, trailer study": {
+   "likely": 5191.5,
+   "p10": 5052.570242843527,
+   "p50": 5223.305196385498,
+   "p90": 5402.864207177497,
+   "rule": 0.186295,
+   "next": 0.639105,
+   "limit": 0.99967
+  },
+  "chosen and all candidates | reworked frame, before its second review": {
+   "likely": 5191.5,
+   "p10": 5160.797928566739,
+   "p50": 5300.342999434046,
+   "p90": 5442.366555075957,
+   "rule": 0.03441,
+   "next": 0.40232,
+   "limit": 0.99963
   }
  },
  "states": {
-  "bath by the stairs, ready to tow": {
-   "kg": 5077.381723469484,
-   "share": 0.18999999999999984,
-   "sway": [
-    1.9842988654850366,
-    2.4393847328148057
-   ]
+  "ready to tow": {
+   "kg": 5327.5,
+   "share": 0.18999999999999995,
+   "sway": 2.5183164591709657
   },
-  "bath by the stairs, drinking water used up": {
-   "kg": 5057.381723469484,
-   "share": 0.19049159096844748,
-   "sway": [
-    1.9811193311304167,
-    2.43655484331351
-   ]
+  "drinking and garden water used up": {
+   "kg": 5282.5,
+   "share": 0.1899739092080771,
+   "sway": 2.4992459185743163
   },
-  "bath by the stairs, garden water used up too": {
-   "kg": 5032.381723469484,
-   "share": 0.19040409085907095,
-   "sway": [
-    1.9678783048653192,
-    2.424798434698701
-   ]
+  "a tenth of the cargo at the rear wall": {
+   "kg": 5327.5,
+   "share": 0.1875147352786095,
+   "sway": 2.4666603223317507
   },
-  "bath by the stairs, a tenth of the cargo at the rear wall": {
-   "kg": 5077.381723469484,
-   "share": 0.18793384793217283,
-   "sway": [
-    1.9360186601323504,
-    2.3961785523378865
-   ]
+  "NOT ALLOWED drinking tank full": {
+   "kg": 5507.5,
+   "share": 0.18744456531729783,
+   "sway": 2.5653041696540217
   },
-  "bath by the stairs, shelves put back": {
-   "kg": 5120.381723469484,
-   "share": 0.18734660745849419,
-   "sway": [
-    1.9600450696303582,
-    2.4177735896093346
-   ]
+  "NOT ALLOWED waste tank full": {
+   "kg": 5427.5,
+   "share": 0.19583501392433722,
+   "sway": 2.590789462631334
   },
-  "bath by the stairs, NOT ALLOWED drinking tank full": {
-   "kg": 5257.381723469484,
-   "share": 0.18574399010949572,
-   "sway": [
-    2.013012772961476,
-    2.4648362691184555
-   ]
-  },
-  "bath by the stairs, NOT ALLOWED all tanks full": {
-   "kg": 5612.381723469484,
-   "share": 0.17536382628775915,
-   "sway": [
-    1.979292543090942,
-    2.43458310384235
-   ]
-  },
-  "bath at the rear, ready to tow": {
-   "kg": 5077.381723469484,
-   "share": 0.18999999999999984,
-   "sway": [
-    1.9754944546466509,
-    2.4306578191735952
-   ]
-  },
-  "bath at the rear, drinking water used up": {
-   "kg": 5057.381723469484,
-   "share": 0.1904971207191899,
-   "sway": [
-    1.9724108246638143,
-    2.427908404231714
-   ]
-  },
-  "bath at the rear, garden water used up too": {
-   "kg": 5032.381723469484,
-   "share": 0.19041553577443915,
-   "sway": [
-    1.9592769951832856,
-    2.416231502952888
-   ]
-  },
-  "bath at the rear, a tenth of the cargo at the rear wall": {
-   "kg": 5077.381723469484,
-   "share": 0.18793075569045126,
-   "sway": [
-    1.927213566729647,
-    2.387399113538789
-   ]
-  },
-  "bath at the rear, shelves put back": {
-   "kg": 5120.381723469484,
-   "share": 0.18733245600157822,
-   "sway": [
-    1.9510242914353944,
-    2.408829955581735
-   ]
-  },
-  "bath at the rear, NOT ALLOWED drinking tank full": {
-   "kg": 5257.381723469484,
-   "share": 0.18569611560535948,
-   "sway": [
-    2.003342196566205,
-    2.4553876598607567
-   ]
-  },
-  "bath at the rear, NOT ALLOWED all tanks full": {
-   "kg": 5612.381723469484,
-   "share": 0.17522636278925585,
-   "sway": [
-    1.9680037427722805,
-    2.4236813614827666
-   ]
+  "NOT ALLOWED all tanks full": {
+   "kg": 5882.5,
+   "share": 0.19195377632267818,
+   "sway": 2.7211735868577707
   }
- }
+ },
+ "axle_19": 5.811824759152995,
+ "share_planned": 0.19190661210192006
 }

@@ -14,11 +14,12 @@
 
 ## Weight of the gooseneck house (2026-12-24)
 
-- **Result (DEC-028, proposed):** 206 kg found. With the food, power and climate drafts added (123 kg) and these taken out, likely 5,077 kg (11,194 lb), 10.5% under the limit, 26 kg inside the 10% rule.
-- **Not secure:** odds of keeping the rule 19 to 38%, of staying under the limit 92 to 100%. The chassis may come out up to 286 kg heavier.
-- **Price:** deck over the truck 200 mm shorter, a third of the potatoes, new growing shelves wait (about 44 g/day).
+- **Result (DEC-028):** likely 5,158 kg (11,371 lb), 9.0% under the limit. **The 10% rule is missed by 55 kg** and cannot be met without giving up food, comfort or equipment.
+- **Odds:** 10% rule 5 to 10%, the 7% of the next gate 44 to 45%, staying under the limit 99% or more.
+- **Taken out, 71 kg:** dry straw on the road, newer water count, one outside blind, 20 L of drinking water on the road, thinner floor covering, one coated shower wall.
+- **Next in line:** lighter neck beams (-13) and less garden water on the road (-10), if those threads agree.
+- **Wait until the chassis is weighed:** sixth roof panel, 0.95 m² of new shelves.
 - **Ground panels:** the owner decided to keep all eight on the house. They earn their weight.
-- **Next:** 3D frame model of the neck corner; the interior thread checks the shorter deck, 7 m² of glass in all and the waste tank under the toilet; set the axles again, now about 5.86 m behind the pin.
 - **Files:** `reports/gate-1/gooseneck-weight.md`, `decisions/DEC-028.md`, `sim/weight/gooseneck/`, `tests/test_gooseneck_weight.py`.
 
 ## Where the design stands

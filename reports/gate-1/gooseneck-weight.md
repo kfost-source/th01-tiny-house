@@ -1,68 +1,73 @@
 # Weight to take out of the gooseneck house
 
-> 2026-12-24. Status: Concept, draft before separate review. Decision: DEC-028. Files: `sim/weight/gooseneck/`.
+> **The numbers below are out of date.** They are rewritten once the trailer is chosen. Current figures: `sim/weight/gooseneck/results.txt` and `alternatives.txt`; sources of the firmer weights: `firm` in `savings.yaml`.
 
-**Question:** the house is likely 5,160 kg (DEC-020) and other studies want to add 123 kg. Where can 180 kg come out, so that it stays 10% under 12,500 lb, at or below 5,103 kg? (SYS-001)
-**Answer: 206 kg is found, which gives 5,077 kg (11,194 lb), 10.5% under the limit and 26 kg inside the rule.** 112 kg of it costs very little. The other 94 kg costs something: 200 mm of the deck over the truck, most of the potatoes, and new growing shelves that wait. **On the likely weights the rule is met, but it is not secure:** the odds of keeping it are only 19 to 38%, mostly because the chassis may come out up to 286 kg heavier. The odds of staying under 12,500 lb are 92 to 100%. CALCULATED from ASSUMED weights; nothing has been weighed.
+> 2026-12-24. Status: Concept, reviewed. Decision: DEC-028. Files: `sim/weight/gooseneck/`. Base: interior plan A (DEC-022), `interior/masses.csv`, 5,193 kg.
+
+**Question:** what can come out of the house so that it stays 10% under 12,500 lb, at or below 5,103 kg, with the food plan aboard? (SYS-001)
+**Answer: not enough. The house is likely 5,158 kg (11,371 lb), 9.0% under the limit and 55 kg over the 10% rule.** 71 kg comes out at little cost, and that is counted. **The rule cannot be met without giving up food, comfort or equipment.** The odds of meeting it as designed are 5 to 10%. The odds of keeping the 7% asked for at the next gate are 44 to 45%, of staying under 12,500 lb 99% or more. CALCULATED from ASSUMED weights; nothing has been weighed.
+
+**Recommended:** report the 9.0% as it is, keep the food plan, and weigh the chassis before anything optional goes in.
 
 ## The sum
 
-| | kg |
-| --- | --- |
-| Trailer study, option C | 5,160 |
-| Food plan: wet straw 16, second mushrooms 22, 1.3 m² of shelves 43, sixth roof panel 14 | +95 |
-| More power equipment (DEC-024) | +18 |
-| Second climate unit, not reviewed | +10 |
-| **Before savings** | **5,283** |
-| Nine cheap savings | -112 |
-| Three that cost something | -94 |
-| **After savings** | **5,077** |
-| The 10% rule | 5,103 |
+| | kg | Margin |
+| --- | --- | --- |
+| Interior plan A, with the 1,250 kg chassis and 147 kg of power equipment | 5,193 | 8.4% |
+| Shell joints (DEC-027): angles and glue 6, thicker wheel covers 4, doublers and curb 4 | +14 | |
+| Food plan: wet straw 16, root to leaf trays -20, second mushrooms 26 | +22 | |
+| **Before savings** | **5,229** | **7.8%** |
+| Savings taken now | -71 | |
+| **Likely house** | **5,158** | **9.0%** |
+| The 10% rule | 5,103 | 10.0% |
+| The 7% asked for at the next gate | 5,273 | 7.0% |
 
-None of the three additions was in the 5,160 kg. The two food figures and the climate figure are other threads' drafts and still moving.
+The angles and glue weigh 73 kg, but only 6 are new: the wall study's 57 kg sit inside the shell figure, which was scaled up with the area and so holds about 67 already.
 
-## The savings, cheapest first
+**Food:** 625 g/day over the year with five roof panels and both mushroom batches, against 489 today (DEC-021, ASSUMED yields), less four weeks without mushrooms after each move.
 
-"Hitch" is the change in hitch share, in percentage points, with the axles left at 5.83 m. "Place" is metres behind the pin. Cost: 0 none, 1 little, 2 clear, 3 heavy, for safety / comfort / food / price / work, by judgement.
+## Savings taken now
+
+"Place" is metres behind the pin, "hitch" the change in hitch share in percentage points. Cost: 0 none, 1 little, 2 clear, 3 heavy, for safety / comfort / food / price / work, by judgement.
 
 | | kg (range) | Place | Hitch | Cost | What changes |
 | --- | --- | --- | --- | --- | --- |
-| **Take now** | **-112** | | | | |
-| 1. Water parts, newer count | -14 (-25 to 0) | 5.2 | +0.02 | 0/0/0/0/0 | Nothing. The water study counts 137.5 kg where the budget lines hold 163; 11 kg is kept back for forgotten parts |
-| 2. Deck windows counted twice | -15 (-15 to 0) | 1.2 | -0.17 | 0/1/0/0/0 | Only true if **all windows together stay at 7 m²** |
-| 3. Plain toilet straight over its tank | -21 (-24 to -15) | 2.7 or 7.8 | -0.13 | 0/1/0/0/0 | No vacuum pump. The waste tank must lie right under the toilet |
-| 4. Lighter neck beams near the pin | -16 (-20 to -6) | 0.4 | -0.22 | 0/0/0/1/1 | 13 instead of 18 lb/ft from the nose to 1.2 m behind the pin, then a spliced joint |
-| 5. Drinking water on the road, 20 L | -10 | 5.2 | +0.02 | 0/1/0/0/0 | About 2.5 days for two instead of 4 |
-| 6. Thinner floor covering | -6 (-8 to -3) | 5.3 | +0.01 | 0/1/0/0/0 | Harder underfoot, dents sooner |
-| 7. No rack for the ground panels | -6 (-8 to -2) | 5.1 | +0.01 | 0/1/0/0/0 | Straps instead; stored panels stand in the aisle |
-| 8. Shower on the house wall itself | -10 (-14 to -3) | 2.9 or 7.7 | -0.06 | 1/0/0/0/1 | Two sides get a coating instead of a separate lining. A crack there lets water at the wall |
-| 9. One outside blind for sun and night | -14 (-20 to 0) | 5.0 | +0.01 | 0/1/0/1/1 | One insulated blind does what shades and shutters did. It must still stop 75% of the summer sun |
-| **Take as well, at a cost** | **-94** | | | | |
-| 10. Deck over the truck 200 mm shorter | -31 (-37 to -22) | 0.4 | -0.43 | 0/2/0/0/0 | 2,450 mm inside. With a 2,030 mm bed the wardrobe gets shallow. The cab gains about 40 mm of room in a turn |
-| 11. 1 m² of root trays becomes leaf trays | -20 (-30 to -10) | 5.1 | +0.03 | 0/0/1/0/0 | About 10 g/day more food, but potatoes fall to a third. The food study's own first reserve |
-| 12. The new shelves come later | -43 (-61 to -31) | 6.6 | +0.27 | 0/0/2/0/0 | About 44 g/day less until then. Keep their place free and bolt them in once the chassis is weighed |
+| Mushroom straw travels dry | -22 (-28 to -15) | 3.8 | -0.06 | 0/0/1/0/1 | About four weeks without mushrooms after every move. Nothing while parked |
+| Water parts, newer count | -14 (-33 to +2) | 5.2 | +0.02 | 0/1/0/0/1 | The water thread's figure, 149 kg for lines that hold 163. About half of it needs heater, filters and pressure tank drained before every drive |
+| One outside blind for sun and night | -14 (-20 to 0) | 5.0 | +0.01 | 1/1/0/1/1 | One insulated blind instead of shades and shutters. It must stop 75% of the summer sun |
+| Drinking water on the road, 20 L | -10 | 5.2 | +0.01 | 0/1/0/0/0 | About 2.5 days for two instead of 4 |
+| Thinner floor covering | -6 (-8 to -3) | 5.3 | +0.01 | 0/1/0/0/0 | Harder underfoot, dents sooner |
+| Shower, sun side coated, not lined | -5 (-7 to -2) | 2.9 | -0.03 | 0/0/0/0/1 | The other sides keep their lining |
 
-**With all twelve,** the harvest is about 645 g/day over the year, against 489 today and 689 with the shelves (food study's model, ASSUMED yields). The shelves are the first thing to put back.
+**Condition for the blind:** over an escape window it must open from inside, in the dark and without power.
 
-## In reserve, not proposed
+Already in plan A, so not counted again: bed deck 200 mm shorter, plain toilet, deck windows counted once, frame overlap 300 mm shorter.
 
-| | kg | Hitch | Cost | Why not |
+## If more has to come out, in this order
+
+| | kg | House then | Margin | What it costs |
 | --- | --- | --- | --- | --- |
-| Mushroom straw travels dry | -22 | -0.06 | 0/0/2/0/1 | About four weeks without mushrooms after every move |
-| No sixth roof panel | -14 | -0.17 | 0/0/2/0/0 | Loses 17 to 20 g/day |
-| 1 m² less glass, far side and rear | -26 | +0.15 | 0/3/0/0/0 | The brief asks for lots of natural light |
-| One climate unit | -28 | -0.24 | 3/1/0/0/0 | One failure would leave the house dangerously hot or freezing |
-| Plain instead of laminated glass | -53 | +0.05 | 3/0/0/0/0 | Safety of people comes first |
+| 1. Lighter neck beams, 13 instead of 18 lb/ft to 1.2 m behind the pin | -13 | 5,145 | 9.3% | A spliced joint. The trailer thread's frame model carries it (SIMULATED, in review); the splice weld is not modelled |
+| 2. 15 instead of 25 L of garden water on the road | -10 | 5,135 | 9.4% | Plants need water sooner after arriving. For the food thread to confirm |
+| 3. Second mushrooms fitted only after weighing | -15 | 5,120 | 9.7% | 106 g/day until then |
+| 4. Four roof panels, not five | -14 | 5,106 | 10.0% | About 20 g/day. Still 3 kg over the rule |
+| 5. No dehumidifier; both climate units dry instead | -25 | 5,081 | 10.4% | 5 to 8 kWh/day that the sun does not deliver |
+| 6. 1 m² less glass, far side and rear | -26 | 5,055 | 10.9% | Less natural light, against the brief |
+| 7. 30 kg fewer belongings, 240 kg for two | -30 | 5,025 | 11.4% | Clothes, kitchen and food included |
 
-**Not touched:** fire barrier, alarms, tie-downs, ladder, guard rail, second way out, all six battery packs, the dosing machine, the skylight, the 2,420 mm width. The 35 kg rear guard also stays. Older copies of the federal rule leave out trailers that people live in ([49 CFR 571.224](https://www.law.cornell.edu/cfr/text/49/571.224), read in a search summary only; check the present text), but it keeps a car from running under the house.
+**Take 1 and 2 if those threads agree. Stop there for now.** 3 is the owner's choice. 5 is the first step that meets the rule, but the house does not have that power.
+
+**Never:** laminated to plain glass (-53), one climate unit (-28, one failure would leave the house dangerously hot or freezing), no outside storage for the ground panels (-6, in a storm eight panels would stand in the only aisle).
+
+**Wait until the chassis is weighed:** the sixth roof panel (+14, about 20 g/day) and 0.95 m² of new shelves (+34, about 32 g/day), all the place plan A has. The sixth panel also raises the load over the truck from 92 to 106 kg. The first sway study allows 100; the sway thread's newer runs on the real layout pass with 145 kg at 88 km/h (SIMULATED, in review).
 
 ## The eight ground panels stay
 
 The owner's answer on 2026-12-24 to letting the truck carry them: "Keep them on the house". They would not fit either: a panel is 2,054 mm long and the whole truck 2,031 mm wide.
 
-**Do they earn their 133 kg? Yes, more than the new shelves do.** Food model of the draft food study, five cities, whole year:
+**Do they earn their 133 kg? Yes, more than the new shelves do.** Food study's model, five cities, whole year, with six roof panels and 1.3 m² of new shelves or without them (plan A has room for only 0.95 m² of them):
 
-| Ground panels | Food with the new shelves, g/day | Without them |
+| Ground panels | Food with 1.3 m² of new shelves, g/day | Without them |
 | --- | --- | --- |
 | **8** | **689** | **645** |
 | 6 | 623 | 595 |
@@ -83,62 +88,53 @@ The weight is in the backing (6.5 kg each) and anchors. A lighter backing frame 
 
 ## Hitch load and towing
 
-| With all twelve savings | Weight | Share on the hitch |
+| Axles set to 5.84 m behind the pin | Weight | On the hitch |
 | --- | --- | --- |
-| Axles left at 5.83 m | 5,077 kg | 18.6 to 18.7%, about 2,090 lb |
-| **Axles moved to about 5.86 m** | 5,077 kg | **19.0%, 2,127 lb** |
-| Drinking and garden water used up | 5,032 kg | 19.0% |
-| A tenth of the cargo at the rear wall | 5,077 kg | 18.8% |
-| New shelves put back | 5,120 kg | 18.7% |
-| Drinking tank full: **not allowed on the road** | 5,257 kg | 18.6% |
-| All tanks full: **not allowed on the road** | 5,612 kg | 17.5% |
+| **Ready to tow** | 5,158 kg | **19.0%, 2,160 lb** |
+| Drinking and garden water used up | 5,113 kg | 19.0% |
+| A tenth of the cargo at the rear wall | 5,158 kg | 18.7% |
+| Sixth roof panel and new shelves fitted | 5,206 kg | 19.0% |
+| Drinking tank full: **not allowed on the road** | 5,338 kg | 18.7% |
+| Waste tank full: **not allowed on the road** | 5,258 kg | 19.6% |
+| All tanks full: **not allowed on the road** | 5,713 kg, over the limit | 19.2% |
 
-All stay within 17 to 21%, and swinging dies out about twice as fast as asked at 105 km/h (SIMULATED, flat model). **The hitch load does not reveal full tanks:** the share looks normal, so the departure check must read the tank levels.
-
-These shares use the trailer study's house. The interior is still being laid out, and its concepts put more or less weight up front, so the axle place must be worked out again on the chosen plan. The *changes* above hold for either.
+At the planned 5.83 m the share is 18.9%. All stay within 17 to 21%. Swinging dies out about 2.5 times as fast as asked at 88 km/h, the design speed (SIMULATED, flat model; the sway study in `gooseneck-sway.md` is the fuller one and does not support 105 km/h). **The hitch load does not reveal full tanks:** the share looks normal, so the departure check must read the tank levels.
 
 ## How sure is this?
 
-| | Likely | 10 to 90% | Odds of the 10% rule | Odds of staying under 12,500 lb |
-| --- | --- | --- | --- | --- |
-| Nothing taken out | 5,283 kg | 5,016 to 5,807 | 0 to 16% | 80 to 98% |
-| The nine cheap ones | 5,171 kg | 4,898 to 5,727 | 5 to 28% | 87 to 100% |
-| **All twelve** | **5,077 kg** | **4,802 to 5,633** | **19 to 38%** | **92 to 100%** |
+| | Chassis range | 10 to 90% | Middle | Odds of 10% | Odds of 7% | Odds of the limit |
+| --- | --- | --- | --- | --- | --- | --- |
+| **As designed, 5,158 kg** | old, trailer study: 1,062 to 1,537 kg | 5,106 to 5,487 | 5,292 | 10% | 45% | 99% |
+| | new, frame model, in review: 1,225 to 1,360 | 5,144 to 5,437 | 5,289 | 5% | 44% | over 99% |
+| All seven steps too, 5,025 kg | old | 4,978 to 5,356 | 5,163 | 34% | 77% | over 99% |
+| | new | 5,015 to 5,306 | 5,160 | 31% | 84% | over 99% |
 
-First figure: errors independent, second: errors lean the same way (the reverse for the limit). The middle of the all-twelve case is about 5,200 kg, above its likely sum, because most parts can come out much heavier but only a little lighter. **The chassis decides this.** A 3D frame model of the neck corner is worth more than another round of small savings.
-
-## Worth studying, not counted
-
-- **Overlap of neck beam and rail.** The study allows 2.4 m of beam for riser and overlap. 0.4 m less would save about 21 kg. Needs the joint worked out.
-- **The deck's side walls as part of the neck.** They are 1.7 m deep and, by a rough hand sum, stiffer than the steel beams, so they will take load whether meant to or not. That may save weight, and it may also crack the wall joints. The frame model must include them.
-- **The plain dehumidifier, 25 kg,** once the climate thread has two units that both dry. Only if one failure still leaves enough drying.
+- **More likely than not the house comes out heavier than its likely sum,** by about 130 kg, because most parts can come out much heavier but only a little lighter.
+- Every part varies on its own, and one shared error of about 125 kg either way in nine of ten cases moves the whole house (ASSUMED). The frame may need up to 40 kg more steel if the shell may not be counted on against twist; that is in the range, not in the likely sum.
+- Parts nobody has thought of, and more belongings than 270 kg, are not in these odds.
 
 ## Method and checks
 
-- `weigh.py` takes the trailer study's house item by item, adds the changes at their places and works out weight, hitch share, axle place, odds and sway damping. The shorter deck is run through the trailer study's own sizing.
-- **Neck beam:** the 13 lb/ft beam is strong enough to 1.31 m behind the pin for every axle load and hitch share of the trailer study, with the joint's lower fatigue class (71 instead of 80, ASSUMED). The joint sits at 1.2 m, at 93% of what is allowed there. By hand: 1.55 m x 2 beams x 7.2 kg/m, less 6 kg of plates = 16 kg.
-- **By hand, deck:** 0.2 m x 8.2 m around x 12.4 kg/m² = 20 kg of shell, plus 2 x 0.2 m x 26.6 kg/m = 11 kg of beam: 31 kg, as in the script.
-- **By hand, hitch:** 43 kg at 6.60 m puts 43 x (1 - 6.60/5.83) = -5.7 kg on the hitch; with the added weight the share falls 0.27 points, as in the script.
-- **Toilet:** [Dometic lists 10.3 kg](https://www.dometic.com/en-us/product/dometic-310-gravity-flush-toilet-9108923941) for the 310 with a ceramic bowl (SOURCED, from a search summary). Its water use and smell are not compared with the pumped one.
-- Four tests in `tests/test_gooseneck_weight.py`.
+- `weigh.py` takes the interior's list item by item, adds the changes at their places, and works out weight, hitch share, axle place, odds and sway damping. It adds a figure from another thread only where the list still lacks it, and stops if the deck length changes. A test fails if `interior/masses.csv` changes without a new run.
+- **By hand:** 5,193 + 14 + 22 - 71 = 5,158. Hitch: 34 kg of shelves at 6.55 m puts 34 x (1 - 6.55/5.83) = -4.2 kg on the hitch; with the added weight the share falls 0.2 points, as in the script.
+- **Separate review, 12 findings.** It confirmed sums, hitch shares, food figures and safety items. The largest findings: the shorter deck was counted twice after plan A changed; 48 kg from other threads was missing; the neck beams, the shower and the panel rack were too hopeful; new shelves have only 0.95 m² of room; the odds belonged at the top. All were acted on. For the angles and glue the study counts 6 kg, not the reviewer's 16, for the reason given above. The corrected version has not been reviewed again.
+- **Rear guard, 35 kg, stays.** Older copies of the federal rule leave out trailers that people live in ([49 CFR 571.224](https://www.law.cornell.edu/cfr/text/49/571.224), read in a search summary only; check the present text), but it keeps a car from running under the house.
 
 ## What this does not cover
 
-Strength of the splice in detail, summer comfort with one blind instead of two, water use of the plain toilet, the coated shower wall in use, every place in the house, parking on the legs with the new weights. `ground_panels.py` needs the food study's files, which are not merged yet; the food study is still being revised, and if its new version already includes the leaf trays, count item 11 only once.
+The splice weld of the lighter neck beams, summer comfort with one blind, the coated shower wall in use, food loss after a move, parking on the legs with the new weights.
 
 ## Values proposed for `params/th01.yaml`
 
-Not applied. On top of the proposals in `reports/gate-1/gooseneck.md`, DEC-021 and DEC-024.
+Not applied. On top of the proposals in DEC-020, DEC-021, DEC-022, DEC-024 and DEC-027.
 
 | Entry | Change |
 | --- | --- |
-| `mass_budget.chassis` | -16 kg for the neck beams, -11 kg for the shorter deck |
-| `mass_budget.shell`, raised part | -15 kg of windows counted twice, -20 kg for the shorter deck |
+| `mass_budget.water_system` with its rows in `layout/uncounted.csv` | 149 kg together, from 163 |
 | `mass_budget.windows_doors` | -14 kg |
-| `mass_budget.water_system` with its rows in `layout/uncounted.csv` | -14 kg together |
-| `mass_budget.bathroom` | -23 kg (toilet 13, shower 10); the vacuum pump's 8 kg row goes |
 | `mass_budget.interior` | -6 kg |
-| `mass_budget.garden_doser` | without the 43 kg of new shelves; -20 kg of wet clay in `small_items` |
-| `small_items` | panel rack 8 to 2 kg |
+| `mass_budget.bathroom` | -5 kg |
+| `mass_budget.shell` | +10 kg for joints, doublers and curb; wheel covers in `small_items` 12 to 16 kg |
+| `mass_budget.garden_doser`, `small_items` | food plan +22 kg, dry straw -22 kg |
 | `load_budget.travel_water` | 55 to 45 kg |
-| `layout.axle_x` | about 5,860 mm behind the pin, to be set again on the chosen interior |
+| `layout.axle_x` | 5,840 mm behind the pin |
