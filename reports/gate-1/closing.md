@@ -50,7 +50,7 @@ The twenty that are not met. Heat, storm, glue and frame figures marked * are pr
 | SAF-28 Room to turn | 117 mm to the cab on level ground, gone at about 7 degrees of tilt | 75 mm at 6 degrees |
 | SYS-014 Harvest | 595 to 745 g/day from March to October, short in every city. The winter 300 is met | 800 and 300 g/day |
 | SYS-003 Three days without sun | Ordinary Energy saver never reaches 72 hours on six packs. A stricter step without hot water, drying or cooling does not always do so in a Minneapolis January; the hours are being rerun. In hot weather it is not survivable: 44 to 48 °C in a Phoenix July * | 72 hours in every month with an aged battery |
-| SAF-38 Hitch load before every trip | All cargo at the front of the lower floor puts 1,213 to 1,247 kg on the hitch. No loading plan | 1,168 kg shown at most, 18.7 to 20.2% shown |
+| SAF-38 Hitch load before every trip | All cargo at the front wall overloads the hitch on every trailer studied; loads being recalculated. No loading plan | 1,167 kg shown at most, 18.7 to 20.2% shown |
 | SAF-40 Two ways out of every sleeping area | The raised bed has only its stairs | Two separate ways, with a way down to the ground |
 | SAF-39 No chemicals at the power bay | The dosing machine sits below the bay in floor plan B | Written acceptance by its maker or a fire engineer, or another place |
 | SYS-009 Leaks | Stopped in about 38 seconds with all taps shut. Not known while a tap runs. A leak at the drinking tank cannot be shut off by itself | 60 seconds, always |
@@ -106,7 +106,7 @@ The same reviewer then checked the corrections and the gooseneck's figures and m
 
 The reviewer agreed with going on under conditions, for concept work on paper only. The last corrections were tested, not reviewed again.
 
-A second reviewer read the later rules (SAF-37 to SAF-41, HZ-46 to HZ-59 and those they changed) the same day: 27 findings, 8 critical. **The worst: a rule let heat come back by itself after a false alarm, which could have restarted a burner that makes carbon monoxide.** Now a person must reset it. Others: a shock limit no house could meet, a water heater without a second cut-out, fuel for three days with a heater battery for one, loading figures that broke their own limit. Acted on, except the wind limit for anchors, which waits for the shell study. These corrections, SAF-42 to SAF-44 and HZ-62 to HZ-67 were not reviewed again.
+A second reviewer read the later rules (SAF-37 to SAF-41, HZ-46 to HZ-59 and those they changed) the same day: 27 findings, 8 critical. **The worst: a rule let heat come back by itself after a false alarm, which could have restarted a burner that makes carbon monoxide.** Now a person must reset it. Others: a shock limit no house could meet, a water heater without a second cut-out, fuel for three days with a heater battery for one, loading figures that broke their own limit. Acted on, except the wind limit for anchors, which waits for the shell study. The reviewer then rechecked the corrections, SAF-42 to SAF-44 and HZ-62 to HZ-67, and found 7 more points, also acted on; those last changes were tested, not reviewed again. One stays hard: after a carbon monoxide alarm below about -25 °C nothing aboard can heat the house, so people must leave and the water must drain by itself.
 
 ## Limits of this verdict
 

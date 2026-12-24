@@ -42,7 +42,7 @@ The **ultraviolet lamp** seen through a failed lid switch (W29) also hurts, less
 | 6 | 48 | **Shower valve fails hot:** 60 °C water burns in seconds | Valve that shuts when cold water is lost, second limit | W15 |
 | 7 | 48 | **Cooling lost, nobody home.** All help needs a person. Room unit lost, Phoenix July: 39 °C, or 34 with doors open and a fan (SIMULATED) | Door flap and fan on a thermostat; daily "all is well" message | K02, C01, P09, K08, K19 |
 | 8 | 45 | **Power bay:** only one fan is described, and water, dust or heat reaches both halves | Two fans, heat alarm, splash wall, smoke sensors in different places | P10, P11 |
-| 9 | 45 | **A false smoke or gas alarm, or a broken wire,** keeps cooling and heat off until a person resets it. So does the mode knob left on Travel | Cooling, and heat that burns nothing, return once two sensors are clear. **Never the burner after a carbon monoxide alarm.** Lock on the knob | K18, K20 |
+| 9 | 45 | **A false smoke or gas alarm, or a broken wire,** keeps cooling and heat off until a person resets it. So does the mode knob left on Travel | Cooling, and heat that burns nothing, return once two of three sensors are clear. **Never the burner after a carbon monoxide alarm.** Lock on the knob | K18, K20 |
 | 10 | 40 | **Backup heater stops only through its own electronics.** Lock-outs for hood and shower fan are drafted | Separate fuel valve closed by the CO alarm; fuel tap in reach | C08, C09, C13, C16, C17 |
 
 Also at 40: protections that can be dead for months (P08, P15, P19, C19, K15, K16, W14) and an escape window behind a stuck screen (C26). At 36: below -25 °C one diesel heater is the only heat (C07, C11, K22).
