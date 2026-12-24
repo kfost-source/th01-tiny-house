@@ -1,0 +1,9 @@
+site,cooling_lost_at,shortest_h_to_28C,middle_h_to_28C,shortest_h_to_30C,middle_h_to_30C,shortest_h_to_32C,middle_h_to_32C
+Phoenix,0,5,7.0,8,8.0,9,10.0
+Phoenix,6,2,2.0,3,3.0,4,4.0
+Phoenix,12,1,1.0,2,2.0,4,4.0
+Phoenix,18,2,2.0,9,13.0,14,15.0
+Atlanta,0,7,8.0,8,9.0,9,13.0
+Atlanta,6,2,2.0,3,3.0,5,8.0
+Atlanta,12,1,2.0,3,4.0,4,22.0
+Atlanta,18,12,14.0,14,15.0,15,19.0
