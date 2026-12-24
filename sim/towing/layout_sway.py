@@ -23,8 +23,8 @@ def shift(it, cg, share, x):
 
 js, info = [], []
 for n in K.C["plans"]:
-    cg = K.C["cargo"][n]; it = K.items(n); ax = axle_for(it, I["design_tongue"]); m = K.boxes(n)["dosing machine"]["box"]
-    full = it + [(59.4, K.X0 + (m[0] + m[1]) / 2000, 1.4, 1.0)]; empty = K.items(n, {}, False); wt = K.items(n, {"drinking water": 100, "waste tank": 80})
+    cg = K.C["cargo"][n]; it = K.items(n); ax = axle_for(it, K.v("layout", "tongue_load") / sum(i[0] for i in it)); m = K.boxes(n)["dosing machine"]["box"]
+    full = it + [(59.4, K.X0 + (m[0] + m[1]) / 2000, 1.4, 1.0)]; empty = K.items(n, {}, False); wt = K.items(n, {**K.C["travel_water"], "waste tank": 80})
     edge = brentq(lambda f: props(shift(it, cg, f, REAR), ax)["frac"] - .10, 0.01, .99)       # cargo at the rear wall until the tongue reads 10%
     for c, q, a in (("planned", it, ax), ("10% of cargo at the rear wall", shift(it, cg, .1, REAR), ax), ("10% of cargo at the front wall", shift(it, cg, .1, FRONT), ax),
                  (f"{edge:.0%} of cargo at the rear, tongue 10%", shift(it, cg, edge, REAR), ax), ("waste tank full too", wt, ax),

@@ -1,5 +1,7 @@
 # Floor plan
 
+> 2026-12-24, after this report: the weight study (DEC-016) changed the masses to 4,280 kg, the axle place to 5.62 m and the planned tongue load to 1,060 lb, and moved the battery box and axle mount 50 mm forward. Weights, axle places and sway figures below are the ones before that. See `weight-savings.md`.
+
 **Question:** do the garden, the full-size dosing machine, the tanks and two people fit in 13.8 m², with two ways out and a house that tows well?
 **Answer:** it fits, on paper. Plan B passes every space check, keeps the 6 m² garden and has walkways about 0.72 m wide. In simulation it settles at 88 km/h in every loading the departure check would let through. At 105 km/h it passes only as planned; 10% of the cargo at the rear wall already puts it a hair over the limit. **The weight is the bad news: with items nobody had counted, the likely margin is about 2%, not 9.4%.** The battery now sits beside the way out instead of all across it, and a fire engineer must still judge both ways out. CALCULATED and SIMULATED from ASSUMED places and masses.
 
@@ -141,6 +143,8 @@ Side to side, the boxes put the balance point 7 mm toward the curb on the road.
 No part is designed; these are blocks that reserve space. Frame rails, axle tubes, axle travel and brackets are ASSUMED (`under_floor` in `layout/layouts.yaml`). Kitchen, fridge cupboard and both side walls are cut around the wheel covers, 230 mm deep and 100 mm high, long enough for every axle place. Not checked: body sizes beyond walkways, noise at the pillow, summer heat with the garden under the skylight (SYS-016), pipes and ducts, frost protection of the tanks under the floor, chassis cross-members and springs against the boxes under the floor, wall strength with 4.5 m² of glass in one side wall, and road shock on the dosing machine (ICD-01). Escape sizes come from judgment, because NFPA 1192 is UNREAD. The plan has not been called safe by anyone qualified.
 
 ## What the chassis must respect
+
+The chassis is now sized and drawn: `reports/gate-1/chassis.md`. Its numbers replace the frame, axle and tongue figures in this report.
 
 - Draw it for 4,536 kg. Tongue load 1,090 lb at most as planned, never over 1,100 lb or under 10%.
 - Axle centre 5.68 m behind the ball for the budget weight, 5.65 m likely, 5.63 m at the cap. The mount moves 100 mm forward and 200 mm back.

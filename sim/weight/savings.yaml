@@ -1,29 +1,28 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-# Proposed weight changes for plan B. Nothing here is in params/th01.yaml yet. Read by weigh.py.
-# new: [low, likely, high] kg after the change. now: what layout/uncounted.csv or params/th01.yaml carries today.
-# at: a box of layout/layouts.yaml, or [metres behind the ball, metres above the road, length in metres].
+# Weight changes for plan B, applied to params/th01.yaml, layout/layouts.yaml and layout/uncounted.csv with revision 6. Read by weigh.py.
+# new: [low, likely, high] kg after the change; likely must be the figure in those files. now: what they carried before, at revision 5.
 # kind: design   a different part or method
 #       count    a first guess replaced by a parts count; no weight is removed from a real object, the guess was high or low
 #       operate  the house is used differently on the road
 # Every likely value is ASSUMED unless the evidence says SOURCED or SIMULATED.
 
 changes:
-  - {name: Root trays on a nutrient film with a thin clay layer, kind: design, item: Wet root media left in the trays, now: 85, new: [20, 35, 55], at: "root trays, vines above",
+  - {name: Root trays on a nutrient film with a thin clay layer, kind: design, item: Wet root media left in the trays, now: 85, new: [20, 35, 55],
      why: "potatoes on 3 cm of fired clay, 0.75 m2 x 30 mm x 1.0 kg/L wet = 23 kg; sweet potatoes on film alone; roots and screens 12 kg", evidence: "NASA CR-177646 p. 13 to 17, SOURCED method"}
-  - {name: Floor with a firmer top foam and a thinner skin, kind: design, line: shell, now: 0, new: [-39, -26, 0], at: [5.15, 0.80, 6.4],
+  - {name: Floor with a firmer top foam and a thinner skin, kind: design, line: shell, now: 0, new: [-39, -26, 0],
      why: "20 mm PVC foam under a 3.0 mm skin instead of XPS under 4.2 mm", evidence: "floor_fe.py, SIMULATED"}
-  - {name: Lighter backing on the ground panels, kind: design, line: solar, now: 130, new: [100, 110, 130], at: [4.95, 1.45, 2.05],
+  - {name: Lighter backing on the ground panels, kind: design, line: solar, now: 130, new: [100, 110, 130],
      why: "panels 58 kg SOURCED; backing 9 kg each now, 6.5 kg with a thin aluminium frame and light sheet"}
-  - {name: "Interior, parts count with honeycomb board", kind: count, line: interior, now: 380, new: [255, 326, 430], at: [5.60, 1.45, 5.5], why: see parts.interior}
-  - {name: "Water system, parts count, no greywater treatment", kind: count, line: water_system, now: 190, new: [125, 156, 200], at: [4.70, 1.05, 2.5], why: see parts.water_system}
-  - {name: "Power electronics and wiring, parts count", kind: count, line: power_wiring, now: 140, new: [95, 116, 150], at: power bay, why: see parts.power_wiring}
-  - {name: "Climate machines, parts count", kind: count, line: climate, now: 150, new: [115, 132, 170], at: [3.60, 2.70, 3.0], why: see parts.climate}
-  - {name: "Bathroom, parts count", kind: count, line: bathroom, now: 110, new: [78, 92, 112], at: [2.40, 1.85, 0.9], why: see parts.bathroom}
-  - {name: "Automation, parts count", kind: count, line: automation, now: 45, new: [25, 35, 50], at: [4.30, 1.80, 4.0], why: see parts.automation}
-  - {name: "Windows and door, parts count", kind: count, line: windows_doors, now: 280, new: [270, 341, 400], at: [4.90, 2.40, box], why: see parts.windows_doors}
-  - {name: Travel with 30 L of drinking water instead of 100 L, kind: operate, line: travel_water, now: 100, new: [30, 30, 30], at: drinking water,
+  - {name: "Interior, parts count with honeycomb board", kind: count, line: interior, now: 380, new: [255, 326, 430], why: see parts.interior}
+  - {name: "Water system, parts count, no greywater treatment", kind: count, line: water_system, now: 190, new: [125, 156, 200], why: see parts.water_system}
+  - {name: "Power electronics and wiring, parts count", kind: count, line: power_wiring, now: 140, new: [95, 116, 150], why: see parts.power_wiring}
+  - {name: "Climate machines, parts count", kind: count, line: climate, now: 150, new: [115, 132, 170], why: see parts.climate}
+  - {name: "Bathroom, parts count", kind: count, line: bathroom, now: 110, new: [78, 92, 112], why: see parts.bathroom}
+  - {name: "Automation, parts count", kind: count, line: automation, now: 45, new: [25, 35, 50], why: see parts.automation}
+  - {name: "Windows and door, parts count", kind: count, line: windows_doors, now: 280, new: [270, 341, 400], why: see parts.windows_doors}
+  - {name: Travel with 30 L of drinking water instead of 100 L, kind: operate, line: travel_water, now: 100, new: [30, 30, 30],
      why: "30 L is nearly four days of drinking and cooking for two; the 200 L tank is filled on arrival"}
-  - {name: Travel with 25 L of garden water, kind: operate, line: travel_water, now: 0, new: [20, 25, 30], at: garden tanks,
+  - {name: Travel with 25 L of garden water, kind: operate, line: travel_water, now: 0, new: [20, 25, 30],
      why: "thin trays hold no reserve; plants give off about 19 L on a full growing day"}
 
 # Budget parts nobody has studied. No change is proposed; the ranges only widen the odds. [low, likely, high], ASSUMED
@@ -104,8 +103,7 @@ parts:
     night shutters, 9 m2 at 3.5 kg/m2: 32
     shades: 14
 
-# From the thread "Size and draw the chassis", first hand sums, 2026-12-24, not yet checked there. [frame and tongue], [axles and wheels]
-chassis: {budget: [382, 248], provisional: [381, 319], range: [569, 700, 831]}
+chassis_range: [613, 716, 895]         # DEC-015, frame, coupler, jacks, axles and wheels
 shell_range: [874, 956, 1078]          # sim/wall-core/README.md
 
 # If the changes above are not enough. kg on the likely weight, ASSUMED.

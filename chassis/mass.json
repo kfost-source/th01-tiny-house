@@ -1,0 +1,77 @@
+{
+ "aluminium, bolted": {
+  "parts": {
+   "rails": 120.6,
+   "tongue": 48.5,
+   "cross": 41.3,
+   "outriggers": 10.7,
+   "battery_beam": 7.7,
+   "joints": 22.9
+  },
+  "frame": [
+   324,
+   394,
+   499
+  ],
+  "running": [
+   289,
+   322,
+   396
+  ],
+  "total": [
+   613,
+   716,
+   895
+  ]
+ },
+ "steel, lightest beam, bolted": {
+  "parts": {
+   "rails": 195.2,
+   "tongue": 80.1,
+   "cross": 68.2,
+   "outriggers": 17.7,
+   "battery_beam": 12.7,
+   "joints": 37.4
+  },
+  "frame": [
+   471,
+   562,
+   690
+  ],
+  "running": [
+   289,
+   322,
+   396
+  ],
+  "total": [
+   760,
+   884,
+   1086
+  ]
+ },
+ "steel, usual welded trailer": {
+  "parts": {
+   "rails": 255.4,
+   "tongue": 104.8,
+   "cross": 84.0,
+   "outriggers": 21.8,
+   "battery_beam": 15.6,
+   "joints": 33.7
+  },
+  "frame": [
+   567,
+   671,
+   815
+  ],
+  "running": [
+   289,
+   322,
+   396
+  ],
+  "total": [
+   856,
+   993,
+   1211
+  ]
+ }
+}

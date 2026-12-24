@@ -7,6 +7,7 @@ HERE = Path(__file__).resolve().parent; sys.path[:0] = [str(HERE), str(HERE.pare
 import check_layout as K
 import run_all as R, linear as L
 from loads import I, axle_for, props
+if K.P['meta']['revision'] > 4: sys.exit('This study belongs to params revision 4 (commit ae22247), before the small items joined the budget. Check that out to repeat it.')
 N, BASE = K.CHOSEN, copy.deepcopy(K.C); R.T["aero_x"] += I["longer_tongue"]; D = I["disturbances"]
 KIND = dict(turn=(dict(steer=D["steer"]), 3.5), gust=(dict(gust=D["gust"]), 1 + D["gust"]["time"]), truck=(dict(**{"pass": D["pass"]}), 1 + 1 / D["pass"]["hz"]))
 OLD = {"power bay": [4535, 4985], "fridge, pantry": [3000, 3460]}; FLAT = [1950, 3050, 373, 1773, -400, -140]

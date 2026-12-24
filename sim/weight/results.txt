@@ -1,4 +1,4 @@
-budget 4110 kg, uncounted 322 kg, goal 4082 kg (10% under 4536)
+shared numbers 4280 kg, before this study 4518 kg, goal 4082 kg (10% under 4536)
   design  Root trays on a nutrient film with a thin clay layer         85 ->   35     -50 kg   (-65 to -30)
   design  Floor with a firmer top foam and a thinner skin               0 ->  -26     -26 kg   (-39 to +0)
   design  Lighter backing on the ground panels                        130 ->  110     -20 kg   (-30 to +0)
@@ -14,44 +14,39 @@ budget 4110 kg, uncounted 322 kg, goal 4082 kg (10% under 4536)
   sum design: -96 kg
   sum count: -97 kg
   sum operate: -45 kg
-old chassis | nothing changed               4432 kg  margin  2.3%  short of the rule  +350  average 4478  10 to 90%: 4315 to 4644  odds of 10% margin 0% / 0%  odds under the cap 84% / 68%
-old chassis | design                        4336 kg  margin  4.4%  short of the rule  +254  average 4394  10 to 90%: 4239 to 4554  odds of 10% margin 0% / 0%  odds under the cap 100% / 87%
-old chassis | design + parts counts         4239 kg  margin  6.5%  short of the rule  +157  average 4323  10 to 90%: 4065 to 4590  odds of 10% margin 0% / 12%  odds under the cap 100% / 85%
-old chassis | all, with less water          4194 kg  margin  7.5%  short of the rule  +112  average 4279  10 to 90%: 4018 to 4546  odds of 10% margin 0% / 18%  odds under the cap 100% / 89%
-new chassis | nothing changed               4502 kg  margin  0.7%  short of the rule  +420  average 4548  10 to 90%: 4331 to 4767  odds of 10% margin 0% / 0%  odds under the cap 44% / 48%
-new chassis | design                        4406 kg  margin  2.9%  short of the rule  +324  average 4464  10 to 90%: 4255 to 4677  odds of 10% margin 0% / 0%  odds under the cap 83% / 68%
-new chassis | design + parts counts         4309 kg  margin  5.0%  short of the rule  +227  average 4393  10 to 90%: 4082 to 4712  odds of 10% margin 0% / 10%  odds under the cap 94% / 72%
-new chassis | all, with less water          4264 kg  margin  6.0%  short of the rule  +182  average 4349  10 to 90%: 4036 to 4668  odds of 10% margin 0% / 14%  odds under the cap 98% / 78%
-  overfilled, drinking tank full: 4434 kg, +102 kg to the cap
-  overfilled, all tanks full: 4789 kg, -253 kg to the cap
-  and the truck carries the ground panels, anchors, straps and rack  -133 -> 4131 kg  margin 8.9%  average 4209  odds of 10% margin 8% / 31%
-  and six ground panels instead of eight                              -33 -> 4231 kg  margin 6.7%  average 4316  odds of 10% margin 0% / 18%
-  and a dry separating toilet instead of a pumped one                 -23 -> 4241 kg  margin 6.5%  average 4326  odds of 10% margin 0% / 17%
-  and 1 m2 less glass on the far side and rear                        -26 -> 4238 kg  margin 6.6%  average 4323  odds of 10% margin 0% / 17%
-  and six panels, dry toilet, 1 m2 less glass and walls 100 mm lower  -99 -> 4165 kg  margin 8.2%  average 4250  odds of 10% margin 3% / 26%
-  and truck carries the panels, dry toilet, 1 m2 less glass          -182 -> 4082 kg  margin 10.0%  average 4160  odds of 10% margin 20% / 39%
-  and walls 100 mm lower                                              -17 -> 4247 kg  margin 6.4%  average 4332  odds of 10% margin 0% / 16%
-layout budget, check against layout_sway.txt  planned                         axle 5.68 m  4110 kg  tongue 1069 lb 11.8%  height 1.53 m  swing left 3.8% at 105, 0.8% at 88 km/h
-layout budget, check against layout_sway.txt  10% of cargo at the rear wall   axle 5.68 m  4110 kg  tongue 1046 lb 11.5%  height 1.53 m  swing left 5.0% at 105, 1.0% at 88 km/h
-layout budget, check against layout_sway.txt  10% of cargo at the front wall  axle 5.68 m  4110 kg  tongue 1108 lb 12.2%  height 1.53 m  swing left 3.0% at 105, 0.7% at 88 km/h
-layout budget, check against layout_sway.txt  waste tank full                 axle 5.68 m  4190 kg  tongue 1032 lb 11.2%  height 1.52 m  swing left 6.5% at 105, 1.2% at 88 km/h
-likely weight today, old chassis              planned                         axle 5.65 m  4432 kg  tongue 1090 lb 11.2%  height 1.52 m  swing left 4.0% at 105, 0.8% at 88 km/h
-likely weight today, old chassis              10% of cargo at the rear wall   axle 5.65 m  4432 kg  tongue 1067 lb 10.9%  height 1.52 m  swing left 5.8% at 105, 1.1% at 88 km/h
-likely weight today, old chassis              10% of cargo at the front wall  axle 5.65 m  4432 kg  tongue 1129 lb 11.6%  height 1.52 m  swing left 3.2% at 105, 0.7% at 88 km/h
-likely weight today, old chassis              waste tank full                 axle 5.65 m  4512 kg  tongue 1052 lb 10.6%  height 1.50 m  swing left 6.7% at 105, 1.3% at 88 km/h
-likely weight today, new chassis              planned                         axle 5.65 m  4502 kg  tongue 1090 lb 11.0%  height 1.50 m  swing left 4.7% at 105, 0.9% at 88 km/h
-likely weight today, new chassis              10% of cargo at the rear wall   axle 5.65 m  4502 kg  tongue 1067 lb 10.7%  height 1.50 m  swing left 5.9% at 105, 1.1% at 88 km/h
-likely weight today, new chassis              10% of cargo at the front wall  axle 5.65 m  4502 kg  tongue 1129 lb 11.4%  height 1.50 m  swing left 3.2% at 105, 0.7% at 88 km/h
-likely weight today, new chassis              waste tank full                 axle 5.65 m  4582 kg  tongue 1052 lb 10.4%  height 1.48 m  swing left 6.8% at 105, 1.3% at 88 km/h
-after all changes, old chassis                planned                         axle 5.67 m  4194 kg  tongue 1060 lb 11.5%  height 1.52 m  swing left 4.4% at 105, 0.9% at 88 km/h
-after all changes, old chassis                10% of cargo at the rear wall   axle 5.67 m  4194 kg  tongue 1037 lb 11.2%  height 1.52 m  swing left 6.3% at 105, 1.2% at 88 km/h
-after all changes, old chassis                10% of cargo at the front wall  axle 5.67 m  4194 kg  tongue 1099 lb 11.9%  height 1.52 m  swing left 3.5% at 105, 0.7% at 88 km/h
-after all changes, old chassis                waste tank full                 axle 5.67 m  4274 kg  tongue 1022 lb 10.9%  height 1.51 m  swing left 7.2% at 105, 1.4% at 88 km/h
-after all changes, new chassis                planned                         axle 5.67 m  4264 kg  tongue 1060 lb 11.3%  height 1.51 m  swing left 4.5% at 105, 0.9% at 88 km/h
-after all changes, new chassis                10% of cargo at the rear wall   axle 5.67 m  4264 kg  tongue 1037 lb 11.0%  height 1.50 m  swing left 6.4% at 105, 1.2% at 88 km/h
-after all changes, new chassis                10% of cargo at the front wall  axle 5.67 m  4264 kg  tongue 1099 lb 11.7%  height 1.50 m  swing left 3.6% at 105, 0.8% at 88 km/h
-after all changes, new chassis                waste tank full                 axle 5.67 m  4344 kg  tongue 1023 lb 10.7%  height 1.49 m  swing left 7.3% at 105, 1.4% at 88 km/h
-the same, ground panels in the truck          planned                         axle 5.70 m  4131 kg  tongue 1060 lb 11.6%  height 1.51 m  swing left 4.1% at 105, 0.9% at 88 km/h
-the same, ground panels in the truck          10% of cargo at the rear wall   axle 5.70 m  4131 kg  tongue 1037 lb 11.4%  height 1.51 m  swing left 5.9% at 105, 1.1% at 88 km/h
-the same, ground panels in the truck          10% of cargo at the front wall  axle 5.70 m  4131 kg  tongue 1098 lb 12.1%  height 1.51 m  swing left 3.3% at 105, 0.7% at 88 km/h
-the same, ground panels in the truck          waste tank full                 axle 5.70 m  4211 kg  tongue 1024 lb 11.0%  height 1.49 m  swing left 6.8% at 105, 1.3% at 88 km/h
+before this study         4518 kg  margin  0.4%  short of the rule  +436  average 4590  10 to 90%: 4369 to 4815  odds of 10% margin 0% / 0%  odds under the cap 26% / 40%
+design                    4422 kg  margin  2.5%  short of the rule  +340  average 4505  10 to 90%: 4293 to 4726  odds of 10% margin 0% / 0%  odds under the cap 66% / 59%
+design + parts counts     4325 kg  margin  4.7%  short of the rule  +243  average 4435  10 to 90%: 4120 to 4758  odds of 10% margin 0% / 7%  odds under the cap 86% / 67%
+all, with less water      4280 kg  margin  5.6%  short of the rule  +198  average 4390  10 to 90%: 4075 to 4716  odds of 10% margin 0% / 11%  odds under the cap 94% / 73%
+  overfilled, garden tanks full: 4410 kg, +126 kg to the cap, tongue 1123 lb with the axles at 5.62 m
+  overfilled, drinking tank full: 4450 kg, +86 kg to the cap, tongue 1071 lb with the axles at 5.62 m
+  overfilled, drinking and garden tanks full: 4580 kg, -44 kg to the cap, tongue 1140 lb with the axles at 5.62 m
+  overfilled, all tanks full: 4805 kg, -269 kg to the cap, tongue 1133 lb with the axles at 5.62 m
+  garden water at which the tongue reaches 1,100 lb: 110 L
+  and the truck carries the ground panels, anchors, straps and rack  -133 -> 4147 kg  margin 8.6%  average 4250  odds of 10% margin 3% / 26%
+  and six ground panels instead of eight                              -33 -> 4247 kg  margin 6.4%  average 4357  odds of 10% margin 0% / 14%
+  and a dry separating toilet instead of a pumped one                 -23 -> 4257 kg  margin 6.2%  average 4367  odds of 10% margin 0% / 13%
+  and 1 m2 less glass on the far side and rear                        -26 -> 4254 kg  margin 6.2%  average 4364  odds of 10% margin 0% / 13%
+  and six panels, dry toilet, 1 m2 less glass and walls 100 mm lower  -99 -> 4181 kg  margin 7.8%  average 4291  odds of 10% margin 1% / 21%
+  and truck carries the panels, dry toilet, 1 m2 less glass          -182 -> 4098 kg  margin 9.7%  average 4201  odds of 10% margin 10% / 33%
+  and walls 100 mm lower                                              -17 -> 4263 kg  margin 6.0%  average 4373  odds of 10% margin 0% / 12%
+as in the shared numbers                      planned                         axle 5.62 m  4280 kg  tongue 1060 lb 11.2%  height 1.52 m  swing left 3.6% at 105, 0.8% at 88 km/h
+as in the shared numbers                      10% of cargo at the rear wall   axle 5.62 m  4280 kg  tongue 1037 lb 11.0%  height 1.52 m  swing left 4.7% at 105, 1.0% at 88 km/h
+as in the shared numbers                      10% of cargo at the front wall  axle 5.62 m  4280 kg  tongue 1099 lb 11.7%  height 1.52 m  swing left 2.8% at 105, 0.6% at 88 km/h
+as in the shared numbers                      cargo at the rear, tongue 10%   axle 5.62 m  4280 kg  tongue 944 lb 10.0%  height 1.52 m  swing left 14.3% at 105, 2.6% at 88 km/h
+as in the shared numbers                      waste tank full                 axle 5.62 m  4360 kg  tongue 1021 lb 10.6%  height 1.50 m  swing left 5.7% at 105, 1.2% at 88 km/h
+the same, planned at 1,090 lb                 planned                         axle 5.65 m  4280 kg  tongue 1090 lb 11.6%  height 1.52 m  swing left 2.7% at 105, 0.6% at 88 km/h
+the same, planned at 1,090 lb                 10% of cargo at the rear wall   axle 5.65 m  4280 kg  tongue 1067 lb 11.3%  height 1.52 m  swing left 3.6% at 105, 0.8% at 88 km/h
+the same, planned at 1,090 lb                 10% of cargo at the front wall  axle 5.65 m  4280 kg  tongue 1129 lb 12.0%  height 1.52 m  swing left 2.1% at 105, 0.5% at 88 km/h
+the same, planned at 1,090 lb                 cargo at the rear, tongue 10%   axle 5.65 m  4280 kg  tongue 944 lb 10.0%  height 1.52 m  swing left 15.3% at 105, 3.3% at 88 km/h
+the same, planned at 1,090 lb                 waste tank full                 axle 5.65 m  4360 kg  tongue 1052 lb 10.9%  height 1.50 m  swing left 4.3% at 105, 0.9% at 88 km/h
+at the cap, spread over the floor             planned                         axle 5.58 m  4536 kg  tongue 1060 lb 10.6%  height 1.50 m  swing left 6.7% at 105, 1.3% at 88 km/h
+at the cap, spread over the floor             10% of cargo at the rear wall   axle 5.58 m  4536 kg  tongue 1037 lb 10.4%  height 1.50 m  swing left 8.3% at 105, 1.7% at 88 km/h
+at the cap, spread over the floor             10% of cargo at the front wall  axle 5.58 m  4536 kg  tongue 1100 lb 11.0%  height 1.50 m  swing left 4.9% at 105, 1.1% at 88 km/h
+at the cap, spread over the floor             cargo at the rear, tongue 10%   axle 5.58 m  4536 kg  tongue 1000 lb 10.0%  height 1.50 m  swing left 12.6% at 105, 3.0% at 88 km/h
+at the cap, spread over the floor             waste tank full                 axle 5.58 m  4616 kg  tongue 1020 lb 10.0%  height 1.49 m  swing left 10.0% at 105, 2.0% at 88 km/h
+ground panels in the truck                    planned                         axle 5.65 m  4147 kg  tongue 1060 lb 11.6%  height 1.52 m  swing left 3.3% at 105, 0.7% at 88 km/h
+ground panels in the truck                    10% of cargo at the rear wall   axle 5.65 m  4147 kg  tongue 1037 lb 11.3%  height 1.52 m  swing left 4.4% at 105, 0.9% at 88 km/h
+ground panels in the truck                    10% of cargo at the front wall  axle 5.65 m  4147 kg  tongue 1099 lb 12.0%  height 1.52 m  swing left 2.6% at 105, 0.6% at 88 km/h
+ground panels in the truck                    cargo at the rear, tongue 10%   axle 5.65 m  4147 kg  tongue 914 lb 10.0%  height 1.52 m  swing left 18.9% at 105, 3.8% at 88 km/h
+ground panels in the truck                    waste tank full                 axle 5.65 m  4227 kg  tongue 1022 lb 11.0%  height 1.51 m  swing left 5.2% at 105, 1.1% at 88 km/h

@@ -3,7 +3,7 @@
 
 Run:  python layout/check_layout.py      writes layout/results.json and layout/plans.png. CALCULATED from ASSUMED places.
 """
-import json, sys
+import csv, json, sys
 from pathlib import Path
 import numpy as np, yaml
 from scipy import ndimage as nd
@@ -18,6 +18,7 @@ H = round(v("shell", "wall_height") - WALL - v("shell", "roof_core") - SK); GRID
 X0 = (v("shell", "body_front_x") + WALL) / 1000                    # ball to the inside of the front wall, m
 FLOOR = 0.70 + WALL / 1000                                         # finished floor above the road, m; underside at 0.70 as in sim/towing
 CHOSEN = "B front bath"                                          # DEC-013
+SMALL = [(float(x["likely_kg"]), float(x["ball_x_m"]), float(x["height_m"]), 0.5) for x in csv.DictReader((HERE / "uncounted.csv").open(encoding="utf-8"))]      # the small_items line, item by item
 LIMIT = dict(passage=600, door_clear=700, egress_side=500, egress_sill=1120, garden_floor=0.20)
 # passage and escape limits are ASSUMED design targets. NFPA 1192 and the 2024 building code are UNREAD here.
 
@@ -30,8 +31,16 @@ def boxes(name):
         if isinstance(x, dict):
             q = list(x["box"]); q[:2] = [part + bt["partition"] + q[0], part + bt["partition"] + q[1]] if rear else [bt["length"] - q[1], bt["length"] - q[0]]
             b[k] = {**x, "box": q}
-    for i, (y0, y1) in enumerate(((0, bt["door"][0]), (bt["door"][1], W))): b[f"partition {i + 1}"] = dict(box=[part, part + bt["partition"], y0, y1, 0, 2100], kind="wall")
+    for i, (y0, y1) in enumerate(((0, bt["door"][0]), (bt["door"][1], W))): b[f"partition {i + 1}"] = dict(box=[part, part + bt["partition"], y0, y1, 0, 2100], kind="wall", kg=dict(interior=bt["partition_kg"] / 2))
     return b
+
+
+def openings(name):
+    """Windows, skylight and door as [kg, metres behind the ball, metres above the road, length, m2]."""
+    p = C["plans"][name]; kg = C["openings_kg"]; s, d = p["skylight"], p["door"]; end = dict(front=-WALL / 2, rear=L + WALL / 2)
+    w = [((g[2] - g[1]) * (g[4] - g[3]) / 1e6, end.get(g[0], (g[1] + g[2]) / 2), (g[3] + g[4]) / 2, .1 if g[0] in end else (g[2] - g[1]) / 1000) for g in p["glass"]]; a = sum(x[0] for x in w)
+    out = [(kg["windows"] * m / a, X0 + x / 1000, FLOOR + z / 1000, n, m) for m, x, z, n in w]
+    return out + [(kg["skylight"], X0 + (s[0] + s[1]) / 2000, FLOOR + H / 1000 + .1, (s[1] - s[0]) / 1000, (s[1] - s[0]) * (s[3] - s[2]) / 1e6), (kg["door"], X0 + sum(d) / 2000, FLOOR + 1.0, (d[1] - d[0]) / 1000, (d[1] - d[0]) * 2.05 / 1000)]
 
 
 def items(name, water=None, cargo=True):
@@ -40,11 +49,16 @@ def items(name, water=None, cargo=True):
     for k, x in b.items():
         q = x["box"]
         for l, m in x.get("kg", {}).items(): out.append((m, X0 + (q[0] + q[1]) / 2000, FLOOR + (q[4] + q[5]) / 2000, (q[1] - q[0]) / 1000)); line[l] = line.get(l, 0) + m
+    op = openings(name); out += [o[:4] for o in op]; line["windows_doors"] = sum(o[0] for o in op)
     for n, s in C["spread"].items():
         if n in b: continue
-        out.append((s["kg"], s["ball_x"], s["z"], s["len"])); line[s["line"]] = line.get(s["line"], 0) + s["kg"]
+        x = X0 + sum(C["plans"][name]["door"]) / 2000 if s["ball_x"] == "door" else s["ball_x"]
+        if n == "shell": x -= sum(o[4] * (o[1] - x) for o in op) / v("shell", "opaque_area")               # panels stop at the openings
+        out.append((s["kg"], x, s["z"], s["len"])); line[s["line"]] = line.get(s["line"], 0) + s["kg"]
+    out += SMALL; line["small_items"] = sum(i[0] for i in SMALL)
     for l, m in P["mass_budget"].items(): assert abs(line.get(l, 0) - m["value"]) < 0.6, f"{name}: {l} is {line.get(l)} kg, budget {m['value']}"
-    for k, kg in (water if water is not None else {"drinking water": v("load_budget", "travel_water")}).items():
+    assert sum(C["travel_water"].values()) == v("load_budget", "travel_water")
+    for k, kg in (water if water is not None else C["travel_water"]).items():
         q = b[k]["box"]; h = min(1, kg / b[k]["liters"]); out.append((kg, X0 + (q[0] + q[1]) / 2000, FLOOR + (q[4] + h * (q[5] - q[4]) / 2) / 1000, (q[1] - q[0]) / 1000))
     cg = C["cargo"][name]; assert sum(cg.values()) == v("load_budget", "cargo")
     if cargo:
@@ -126,7 +140,7 @@ def check(name):
             if all(x["box"][2 * a] < y["box"][2 * a + 1] and y["box"][2 * a] < x["box"][2 * a + 1] for a in range(3)): bad.append(f"{k} overlaps {n}")
         if "inside" in x and any(x["box"][i] < b[x["inside"]]["box"][i] if i % 2 == 0 else x["box"][i] > b[x["inside"]]["box"][i] for i in range(6)): bad.append(f"{k} does not fit in {x['inside']}")
     from loads import axle_for, props
-    it = items(name); ax = axle_for(it, 0.118); r["axle_m"] = ax; axi = (ax - X0) * 1000; w = C["wheel"]
+    it = items(name); ax = axle_for(it, v("layout", "tongue_load") / sum(i[0] for i in it)); r["axle_m"] = ax; axi = (ax - X0) * 1000; w = C["wheel"]
     r["load"] = {k: props(items(name, wa, ca), ax) for k, wa, ca in (("travel", None, True), ("empty", {}, False), ("parked full", {k: x["liters"] for k, x in b.items() if x.get("liters")}, True))}
     r["over_wheels"] = {}; ends = wheel_space(axi)           # furniture that must be notched, for every place the axles can be moved to
     for side in ((0, w["inward"]), (W - w["inward"], W)):
@@ -156,7 +170,7 @@ def check(name):
     r["way_out_beside_battery_mm"] = widest(night & ~m, (lx, 1100), inn)                      # bed to door without stepping over the battery
     if name == CHOSEN and r["way_out_beside_battery_mm"] < LIMIT["passage"]: bad.append("the way from bed to door crosses the battery")
     q = b["power bay"]["box"]; r["power_bay_to_bed_window_m"] = round((L - q[1] if p["lounge_end"] == "rear" else q[0]) / 1000, 2)
-    tot = {k: sum(x.get("kg", {}).values()) + C["cargo"][name].get(k, 0) + (v("load_budget", "travel_water") if k == "drinking water" else 0) for k, x in b.items()}
+    tot = {k: sum(x.get("kg", {}).values()) + C["cargo"][name].get(k, 0) + C["travel_water"].get(k, 0) for k, x in b.items()}
     r["balance_to_curb_mm"] = round(sum(m_ * ((b[k]["box"][2] + b[k]["box"][3]) / 2 - W / 2) for k, m_ in tot.items()) / r["load"]["travel"]["m"])      # glass and frame taken as even
     r["machine_can_leave"] = machine_out(b, name)
     if not r["machine_can_leave"]: bad.append("the dosing machine cannot be taken out")

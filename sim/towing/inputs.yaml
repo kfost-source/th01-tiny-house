@@ -25,6 +25,7 @@ layout:
   interior:      [[1.0, 5.20, 1.50, 6.0]]
   automation:    [[1.0, 4.00, 1.60, 3.0]]
   safety:        [[1.0, 4.85, 1.60, 6.0]]
+  small_items:   [[1.0, 4.85, 1.20, 6.0]]
 water:                          # full masses add up to water.parked_total (510 kg)
   fresh:  {full: 200, x: 4.80, z: 0.80, len: 1.2}
   grey:   {full: 120, x: 5.60, z: 0.80, len: 0.8}

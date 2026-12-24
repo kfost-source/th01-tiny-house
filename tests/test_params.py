@@ -38,10 +38,10 @@ def test_first_budget_matches_the_brief():
 
 
 def test_live_masses_add_up_and_stay_under_the_cap():
-    # chassis 630, shell 956, windows 280, battery 316, solar 200, wiring 140, climate 150, water 190, bathroom 110,
-    # garden 318, interior 380, automation 45, safety 25, then travel water 100 and cargo 270
+    # chassis 716, shell 930, windows 341, battery 316, solar 180, wiring 116, climate 132, water 156, bathroom 92,
+    # garden 318, interior 326, automation 35, safety 25, small items 272, then travel water 55 and cargo 270
     p = load(); s = lambda k: sum(v["value"] for v in p[k].values())
-    assert s("mass_budget") == 3740 and s("mass_budget") + s("load_budget") == 4110 <= p["limits"]["loaded_mass"]["value"]
+    assert s("mass_budget") == 3955 and s("mass_budget") + s("load_budget") == 4280 <= p["limits"]["loaded_mass"]["value"]
 
 
 def test_solar_parts_add_up():

@@ -1,7 +1,7 @@
 # Weight savings
 
 **Question:** where can about 350 kg come from, so that the house keeps 10% under its 4,536 kg cap (SYS-001)?
-**Answer: only about 238 kg was found.** That takes the likely weight from 4,432 to 4,194 kg, a margin of 7.5%, 112 kg short of the rule. The first chassis sums, which arrived during this study, are 70 kg heavier than the budget. With them the house comes to **4,264 kg (9,400 lb), 6.0%, 182 kg short**. It stays under the 10,000 lb cap on the likely weight, but the odds of keeping 10% are only 0 to 14%. The one big step left is to let the truck carry the ground panels, and that needs the owner's yes. CALCULATED from mostly ASSUMED weights; nothing has been weighed.
+**Answer: only about 238 kg was found, and the need grew.** The sized chassis (DEC-015) is 86 kg heavier than its budget, so the house stood at 4,518 kg. With the savings it is **4,280 kg (9,436 lb), a margin of 5.6%, 198 kg short**. The likely weight stays under the 10,000 lb cap, but the odds of keeping 10% are only 0 to 11%. The one big step left is to let the truck carry the ground panels, and that needs the owner's yes. CALCULATED from mostly ASSUMED weights; nothing has been weighed. The numbers are in `params/th01.yaml`, revision 6.
 
 ## Where the weight comes from
 
@@ -27,34 +27,40 @@ Every parts list is in `sim/weight/savings.yaml`. SOURCED: inverter 24 kg ([EG4]
 
 ## What it adds up to
 
-| Likely weight | Old chassis figure, 630 kg | Margin | First chassis sums, 700 kg | Margin |
+| | Likely weight | Margin | Average expected | 10 to 90% range |
 | --- | --- | --- | --- | --- |
-| Today | 4,432 kg | 2.3% | 4,502 kg | 0.7% |
-| Different parts | 4,336 | 4.4% | 4,406 | 2.9% |
-| And parts counted | 4,239 | 6.5% | 4,309 | 5.0% |
-| **And less travel water** | **4,194** | **7.5%** | **4,264** | **6.0%** |
-| Average expected, because surprises are mostly upward | 4,279 | 5.7% | 4,349 | 4.1% |
-| 10 to 90% range | 4,018 to 4,546 | | 4,036 to 4,668 | |
-| Odds of keeping 10% | 0 to 18% | | **0 to 14%** | |
-| Odds of staying under the cap | 89 to 100% | | **78 to 98%** | |
+| Before this study, with the sized chassis | 4,518 kg | 0.4% | 4,590 | 4,369 to 4,815 |
+| Different parts | 4,422 | 2.5% | 4,505 | 4,293 to 4,726 |
+| And parts counted | 4,325 | 4.7% | 4,435 | 4,120 to 4,758 |
+| **And less travel water** | **4,280** | **5.6%** | **4,390** | **4,075 to 4,716** |
 
-In each pair of odds, one assumes the errors are independent and the other that they half lean the same way. They cover only the ranges listed in the files, themselves ASSUMED, so real odds may be worse. The chassis sums come from the thread "Size and draw the chassis" and are first hand sums for an aluminium frame (569 to 831 kg), not checked. Light steel would add about 148 kg.
+The average is higher because surprises are mostly upward. Odds of keeping 10%: **0 to 11%**. Odds of staying under the cap: **73 to 94%**. In each pair, one assumes the errors are independent and the other that they half lean the same way. They cover only the ranges listed in the files, themselves ASSUMED, so real odds may be worse. The chassis range is 613 to 895 kg (DEC-015).
 
-**Water can break the cap.** With the drinking tank full the house weighs 4,434 kg, and with every tank full 4,789 kg, **253 kg over**. The departure check must block towing on tank level as well as on weight.
+**Water can break the cap and the hitch limit.** Axles at 5.62 m:
+
+| Tanks on the road | Weight | On the hitch (limit 1,100 lb) |
+| --- | --- | --- |
+| As planned: 30 L drinking, 25 L garden | 4,280 kg | 1,060 lb |
+| Garden tanks full, 155 L | 4,410 kg, under the cap | **1,123 lb** |
+| Drinking tank full | 4,450 kg | 1,071 lb |
+| Both full | **4,580 kg** | **1,140 lb** |
+| Every tank full | **4,805 kg, 269 over** | **1,133 lb** |
+
+The hitch limit is reached with 110 L in the garden tanks while the weight still looks fine. Garden water on the road stays at 25 L. The departure check must read the tank levels and the hitch load, not only the weight.
 
 ## What would close the gap
 
-Starting from 4,264 kg, 182 kg short:
+Starting from 4,280 kg, 198 kg short:
 
 | Step | Saves | Likely then | Odds of 10% | Cost |
 | --- | --- | --- | --- | --- |
-| **The truck carries the ground panels, anchors and rack** | **133 kg** | 4,131 kg, 8.9% | 8 to 31% | Puts 293 lb on the truck, about 1,350 lb with the tongue, before people. A 2,054 mm panel is longer than some truck beds. **It bends the rule "10,000 lb with everything aboard"** |
-| That, a dry separating toilet, and 1 m² less glass on the far side and rear | 182 kg | 4,082 kg, 10.0% | 20 to 39% | Also a daily habit, some light and view. NFPA 1192 is UNREAD |
-| Six ground panels, dry toilet, 1 m² less glass, walls 100 mm lower | 99 kg | 4,165 kg, 8.2% | 3 to 26% | 15% of the solar power, so less food; light; headroom |
+| **The truck carries the ground panels, anchors and rack** | **133 kg** | 4,147 kg, 8.6% | 3 to 26% | Puts 293 lb on the truck, about 1,350 lb with the tongue, before people. A 2,054 mm panel is longer than some truck beds. **It bends the rule "10,000 lb with everything aboard"** |
+| That, a dry separating toilet, and 1 m² less glass on the far side and rear | 182 kg | 4,098 kg, 9.7% | 10 to 33% | Also a daily habit, some light and view. NFPA 1192 is UNREAD |
+| Six ground panels, dry toilet, 1 m² less glass, walls 100 mm lower | 99 kg | 4,181 kg, 7.8% | 1 to 21% | 15% of the solar power, so less food; light; headroom |
 
 **The owner's settled choices were not touched.** For the record, the small dosing machine that was not chosen in DEC-002 would save about 128 kg.
 
-**Recommendation:** use the numbers above as weight targets now. Then let the truck carry the ground panels, if the owner agrees: it is the only big step that costs no food, light or safety equipment. The last 50 kg or so should come from the chassis, whose thread is looking at the spare wheel, axles and jacks. The 10% is owed at the preliminary design gate, not today.
+**Recommendation:** let the truck carry the ground panels, if the owner agrees: it is the only big step that costs no food, light or safety equipment. The last 65 kg would then still be missing. An earlier version hoped for 50 kg from the chassis. That is not there: its spare wheel is already in the truck, and no lighter axle or jack was found. The 10% is owed at the preliminary design gate, not today.
 
 ## What was looked at and dropped
 
@@ -98,30 +104,41 @@ Hand check: 1.2 mm less skin at 1,900 kg/m³ over 16.2 m² is 37 kg; the firmer 
 
 ## Towing
 
-Same models and limits as the layout study: 5% of the swing left at most, worst of a sudden turn, a gust and a passing truck (SIMULATED). The first check case repeats the layout study's results. Axles are set for a planned tongue load of 1,060 lb instead of 1,090, so that cargo at the front no longer breaks the 1,100 lb limit.
+Same models and limits as the layout study: 5% of the swing left at most, worst of a sudden turn, a gust and a passing truck (SIMULATED). The house keeps the ground panels aboard.
 
-| After all changes, first chassis sums | Tongue load | Swing left at 105 km/h | At 88 km/h |
+| At 4,280 kg | Tongue load | Swing left at 105 km/h | At 88 km/h |
 | --- | --- | --- | --- |
-| As planned, axles 5.67 m behind the ball | 1,060 lb, 11.3% | 4.5% | 0.9% |
-| 10% of cargo at the front wall | 1,099 lb, 11.7% | 3.6% | 0.8% |
-| 10% of cargo at the rear wall | 1,037 lb, 11.0% | **6.4%, fails** | 1.2% |
-| Waste tank full | 1,023 lb, 10.7% | **7.3%, fails** | 1.4% |
-| Panels in the truck, as planned, axles 5.70 m | 1,060 lb, 11.6% | 4.1% | 0.9% |
-| Panels in the truck, cargo at the rear / waste tank full | 1,037 / 1,024 lb | **5.9 / 6.8%, fail** | 1.1 / 1.3% |
+| **As planned, 1,060 lb, axles 5.62 m behind the ball** | 1,060 lb, 11.2% | 3.6% | 0.8% |
+| 10% of cargo at the front wall | 1,099 lb, 11.7% | 2.8% | 0.6% |
+| 10% of cargo at the rear wall | 1,037 lb, 11.0% | 4.7% | 1.0% |
+| Waste tank full | 1,021 lb, 10.6% | **5.7%, fails** | 1.2% |
+| Cargo moved to the rear until the tongue reads 10% | 944 lb, 10.0% | **14%, fails** | 2.6% |
+| Planned at 1,090 lb instead, axles 5.65 m | 1,090 lb, 11.6% | 2.7% | 0.6% |
+| The same, 10% of cargo at the front wall | **1,129 lb, over the limit** | 2.1% | 0.5% |
+| The same, waste tank full | 1,052 lb, 10.9% | 4.3% | 0.9% |
+| At the full 4,536 kg, as planned, axles 5.58 m | 1,060 lb, 10.6% | **6.7%, fails** | 1.3% |
+| At 4,536 kg, cargo to the rear until 10% | 1,000 lb, 10.0% | **13%, fails** | 3.0% |
 
-So the savings do not make 105 km/h secure, and the design speed stays 88 km/h, where every case passes. The panels were taken off the house but not added to the truck in the model. The uncertain truck, tyre and wind values were not varied again. The axle places are inside the mount's range.
+**Tongue load: 1,060 lb.** The old rule of 11.8% would give 1,113 lb at this weight, over the 1,100 lb limit. Planning for 1,090 lb is steadier at 105 km/h, but a little cargo at the front breaks the hitch limit. With 1,060 lb that case lands right at the limit, with no reserve, so the hitch must be weighed before each trip. The design speed stays 88 km/h, where every case above passes. 105 km/h is not secure. With truck, tyre and wind values varied, 99% of the planned cases pass at 88 km/h and 71% at 105.
 
-## Proposed changes to the shared numbers
+**Axles: 5.62 m behind the ball.** If the balance point is 50 mm further forward than thought, the hitch carries about 78 lb more. So the axles must be set after weighing: left at 5.62 m, a house at the cap would put 1,112 lb on the hitch. The sized frame sits further forward than the first guess and brought the axles close to the front end of the mount. The battery box, the whole mount range and one outrigger therefore moved 50 mm forward. The mount now reaches from 5.53 to 5.83 m, which is 90 mm forward of the planned place. That covers the cap (5.58 m) and the panels in the truck (5.65 m), but an error of 0.15 m in the balance point would not fit.
 
-Not made. `params/th01.yaml` stays as it is until the chassis thread is done, to avoid two threads editing it. Proposed: interior 326, water system 156, power wiring 116, climate 132, bathroom 92, automation 35, windows and door 341, shell 930, solar 180, travel water 55 kg; and a new line of 272 kg for `layout/uncounted.csv` with root media at 35. `layout/layouts.yaml` must change with it, because its masses are checked against the shared file.
+**Corrected on the way:** windows, skylight and door are now weighed where they are drawn. Before, all their weight was taken at 4.90 m, but the rear window alone sits at 8.36 m. This moved the axles 34 mm back and made the ride steadier. The yaw inertia of the side windows is taken about 1% too low (hand estimate).
+
+## In the shared numbers
+
+`params/th01.yaml` revision 6 carries every "then" figure of the first table, the planned tongue load, and a new line of 272 kg for the 21 small items of `layout/uncounted.csv`. `layout/layouts.yaml` gives each mass its place and splits the travel water. The checks stop if the files and this study disagree.
+
+The frame was checked again with the moved axles: no clash at the front, planned and rear place of the mount; lowest safety factor in the beam model 1.72 against 1.5. In the shell model the web plate, away from joints, carries 125 N/mm² with even axles and 143 with 60% on the front axle, against 160 allowed. With an axle tube half as stiff it **fails** at 177. At joint edges it reaches 159 to 193 and is not shown to pass. That is the same picture as in `reports/gate-1/chassis.md`.
 
 ## Checks
 
-- Parts lists must add up to their line, and "now" figures must equal the shared files, or the script stops. `tests/test_weight.py` also checks that the stored results belong to the present inputs.
-- **A separate reviewer** made 12 findings on the first draft, which claimed 386 kg. The largest: the glass was counted without its safety pane (+56 kg), tie-downs were cut while the text said they were not, thin trays need water on the road, and the outdoor cooling unit was too small. All are corrected or stated here. The corrected version was not reviewed again.
+- Parts lists must add up to their line, and the "then" figures must equal the shared files, or the script stops. `tests/test_weight.py` also checks that the stored results belong to the present inputs.
+- **A separate reviewer** made 12 findings on the first draft, which claimed 386 kg. The largest: the glass was counted without its safety pane (+56 kg), tie-downs were cut while the text said they were not, thin trays need water on the road, and the outdoor cooling unit was too small. All are corrected or stated here.
+- **A second review**, of the numbers as applied, made 10 findings. It confirmed the sum and the balance arithmetic. It found the misplaced window weight, the full garden tank that overloads the hitch, an unsupported claim about the frame, and tests that did not check the hitch limits. All are corrected or stated here. Its own estimate of the axle place, 5.62 m, matches the corrected file. The corrections were tested, not reviewed again.
 
 ## What this does not cover
 
-The parts lists are one engineer's count. Not studied: 155 kg of garden hardware, the 45 kg battery box, roof mounts, alarms. Greywater treatment can be added later but weighs about 25 kg. The 30 L in a 200 L tank must not slosh freely: it needs a baffle or a small travel tank. The grow trial must show the thin trays before their 50 kg counts as won.
+The parts lists are one engineer's count. Not studied: 155 kg of garden hardware, the 45 kg battery box, roof mounts, alarms. Greywater treatment can be added later but weighs about 25 kg. The 30 L in a 200 L tank must not slosh freely: 3 kg is counted for a baffle, not designed. The grow trial must show the thin trays before their 50 kg counts as won.
 
 To repeat: load the toolset, then `python sim/weight/floor_fe.py` and `python sim/weight/weigh.py`.
