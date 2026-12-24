@@ -102,6 +102,37 @@ Share of all 72-hour stretches in three years that a **full, new** battery survi
 - Moving loads means turning the own/other switch once or twice a day.
 - **Recommendation:** reword SYS-003 to name the strict mode and the backup heater. Two more packs do not meet it either.
 
+## Strict saver mode in a heat wave
+
+The climate study (SIMULATED there, in review) finds 44 to 48 °C in the rooms in a Phoenix July without cooling. So the strict mode gets a hot-weather version: **one room unit held at 28 °C, fresh-air fans always on.** No battery is added.
+
+Hours from a full battery until the half that feeds the room unit is down to 20%, nobody switching anything. `electronics/power/hot.py`; each pair is new battery / aged to 80%. No sun is CALCULATED, sun is SIMULATED hour by hour on every real summer stretch of three years within 5% of the sun given.
+
+| Stretch, sun in kWh/m² a day, cooling in kWh a day | Whole house | **No solar** | All solar works | Half the solar |
+| --- | --- | --- | --- | --- |
+| Phoenix, darkest: 5.9, 5.0 | 406 W | 41 / 33 h | 72 / 72 h | 72 / 72 h |
+| Phoenix, most cooling for its sun: 7.7, 9.2 | 594 W | 25 / 20 h | 72 / 72 h, **aged only just** | **34 / 29 h** |
+| Phoenix, most cooling of all: 8.2, 9.6 | 612 W | **24 / 19 h** | 72 / 72 h | **37 / 32 h** |
+| Atlanta, darkest: 3.3, 2.6 | 299 W | 66 / 53 h | 72 / 72 h | 72 / 72 h |
+| Atlanta, most cooling for its sun: 5.1, 5.0 | 406 W | 41 / 33 h | 72 / 72 h | 72 / **58 h** |
+| Atlanta, most cooling of all: 7.2, 5.9 | 446 W | **36 / 29 h** | 72 / 72 h | 72 / **62 h** |
+
+- **With all the solar, 72 hours hold in all six. Without solar, none does.** For a leave-the-house rule use **19 hours in Phoenix and 29 in Atlanta,** from a full battery. From half full, aged, it is about 7 and 11 hours.
+- **Half the solar is close to a house with its ground panels packed away** (6 of 14 panels, 43%). So in a Phoenix heat wave the ground panels must be out.
+- Moving the room unit to the fuller half in time stretches the no-solar case to 39 / 32 h in the hardest Phoenix stretch and 54 / 43 h in Atlanta's.
+- 72 is the longest time simulated. Colder or darker weather is not in this table.
+- The cooling figures already hold the fresh-air fan; it is counted again at 15 W, which errs on the safe side. Everything else in the house is counted from this report, not the climate study's 100 W. The cooling is a daily average, although it peaks when the sun is up. The batteries' own heat limit is not checked.
+- Hand sum: 24.1 kWh usable, half is 12.0; half A draws about 497 W with 9.6 kWh a day of cooling; 12,000 / 497 is 24 hours.
+
+**Backup supply for the cooling-loss alarm.** A small battery of its own, 12.8 V and 12 Ah, about 1.6 kg, all ASSUMED:
+
+- It holds 123 Wh usable and needs 120: 96 hours of watching at 1 W and 4 hours of siren at 6 W. That is only just enough, so the alarm must be measured, or the next size taken.
+- Both halves charge it through separate fused converters and diodes. It feeds only the sensor, siren and phone message, never the house.
+- It stays on when the red switch is pulled, so it needs its own fuse and a label at the red switch.
+- The alarm must sound on lost cooling, on 30% charge in half A, and on its own battery running low. A phone message needs network and is extra, not the alarm itself.
+
+This section was not reviewed separately.
+
 ## Solar strings
 
 Coldest hour -34 °C, 5% tolerance on the panels.

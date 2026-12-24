@@ -43,7 +43,9 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 ## Electrical (2026-12-24)
 
 - **Chosen at concept level (DEC-024):** two equal halves that run apart, each with three battery packs, a 3 kVA inverter/charger, two solar controllers and a 24 V supply. 30.7 kWh and 5.59 kW stay. One failure takes at most one half.
-- **Open hazard:** no listed solar arc detector or ground-fault device found for this design. If none exists, change to the all-in-one inverter. Nothing may be built before that.
+- **Open hazard:** no listed solar arc detector or ground-fault device found for this design. The all-in-one inverter was compared and does not close it (`reports/gate-1/solar-safety.md`). Two arc-detecting controllers are preferred, under four open conditions. **Nothing may be built until a listing is shown or a licensed electrician accepts it.**
+- **Heat wave:** strict mode keeps one room unit at 28 °C. With no solar, an aged battery lasts 19 hours in Phoenix and 29 in Atlanta in the hardest stretch; with all solar 72 hours hold, with half the solar 29 in Phoenix. The cooling-loss alarm gets its own small battery. Not reviewed separately.
+- **Bay above the dosing machine:** fits only if 957 x 520 x 980 mm is free after lining. No chemicals stored below it.
 - **Not met:** 72 hours without sun (SYS-003) works only in a strict saver mode with the backup heater, never in the ordinary one. The requirement needs a decision. How damp or hot the house gets in that mode is not checked.
 - **Weight:** 147 kg against 116 budgeted. That leaves the gooseneck house 88 kg short of the 10% rule instead of 57.
 - **For more food:** four more ground panels, about 69 kg, bring 16 to 27 points more crop light. Two more battery packs, 105 kg, bring 0 to 2.

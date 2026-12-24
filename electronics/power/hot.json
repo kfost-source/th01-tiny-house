@@ -1,0 +1,729 @@
+{
+ "alarm battery": {
+  "need_wh": 120.0,
+  "usable_wh": 123.2,
+  "ok": true
+ },
+ "Phoenix, darkest": {
+  "load_w": 406.14570496556723,
+  "no_sun": {
+   "new battery": {
+    "alone_h": 41.38724540176876,
+    "moved_h": 59.30009773719475
+   },
+   "battery aged to 80%": {
+    "alone_h": 33.109796321415004,
+    "moved_h": 47.440078189755795
+   }
+  },
+  "solar": {
+   "new battery, all solar": {
+    "stretches": 282,
+    "darkest_flat_kwh_m2_day": 5.6154574658593095,
+    "darkest_solar_kwh_day": 22.36572368565807,
+    "load_kwh_day": 9.946425427728178,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 78.57573734662631
+   },
+   "new battery, half solar": {
+    "stretches": 282,
+    "darkest_flat_kwh_m2_day": 5.6154574658593095,
+    "darkest_solar_kwh_day": 11.182861842829036,
+    "load_kwh_day": 9.946425427728178,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 65.9101179735481
+   },
+   "battery aged to 80%, all solar": {
+    "stretches": 282,
+    "darkest_flat_kwh_m2_day": 5.6154574658593095,
+    "darkest_solar_kwh_day": 22.36572368565807,
+    "load_kwh_day": 9.946425427728178,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 73.21967168328284
+   },
+   "battery aged to 80%, half solar": {
+    "stretches": 282,
+    "darkest_flat_kwh_m2_day": 5.6154574658593095,
+    "darkest_solar_kwh_day": 11.182861842829036,
+    "load_kwh_day": 9.946425427728178,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 57.38764746693497
+   },
+   "new battery, half A alone, all solar": {
+    "stretches": 282,
+    "darkest_flat_kwh_m2_day": 5.6154574658593095,
+    "darkest_solar_kwh_day": 9.337105897460809,
+    "load_kwh_day": 7.125673553219767,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 58.12077971040297
+   },
+   "new battery, half A alone, half solar": {
+    "stretches": 282,
+    "darkest_flat_kwh_m2_day": 5.6154574658593095,
+    "darkest_solar_kwh_day": 4.6685529487304045,
+    "load_kwh_day": 7.125673553219767,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 26.58781816711458
+   },
+   "battery aged to 80%, half A alone, all solar": {
+    "stretches": 282,
+    "darkest_flat_kwh_m2_day": 5.6154574658593095,
+    "darkest_solar_kwh_day": 9.337105897460809,
+    "load_kwh_day": 7.125673553219767,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 47.65097463800374
+   },
+   "battery aged to 80%, half A alone, half solar": {
+    "stretches": 282,
+    "darkest_flat_kwh_m2_day": 5.6154574658593095,
+    "darkest_solar_kwh_day": 4.6685529487304045,
+    "load_kwh_day": 7.125673553219767,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 8.234772708893182
+   }
+  }
+ },
+ "Phoenix, most cooling for its sun": {
+  "load_w": 594.3177479763199,
+  "no_sun": {
+   "new battery": {
+    "alone_h": 25.133184940775557,
+    "moved_h": 40.524584840363254
+   },
+   "battery aged to 80%": {
+    "alone_h": 20.106547952620442,
+    "moved_h": 32.419667872290596
+   }
+  },
+  "solar": {
+   "new battery, all solar": {
+    "stretches": 1633,
+    "darkest_flat_kwh_m2_day": 7.318142813431296,
+    "darkest_solar_kwh_day": 28.671964516704367,
+    "load_kwh_day": 14.554720358603753,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 68.50172690084693
+   },
+   "new battery, half solar": {
+    "stretches": 1633,
+    "darkest_flat_kwh_m2_day": 7.318142813431296,
+    "darkest_solar_kwh_day": 14.335982258352184,
+    "load_kwh_day": 14.554720358603753,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 49.976057729804104
+   },
+   "battery aged to 80%, all solar": {
+    "stretches": 1633,
+    "darkest_flat_kwh_m2_day": 7.318142813431296,
+    "darkest_solar_kwh_day": 28.671964516704367,
+    "load_kwh_day": 14.554720358603753,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 60.62715862605862
+   },
+   "battery aged to 80%, half solar": {
+    "stretches": 1633,
+    "darkest_flat_kwh_m2_day": 7.318142813431296,
+    "darkest_solar_kwh_day": 14.335982258352184,
+    "load_kwh_day": 14.554720358603753,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 37.470072162255114
+   },
+   "new battery, half A alone, all solar": {
+    "stretches": 1633,
+    "darkest_flat_kwh_m2_day": 7.318142813431296,
+    "darkest_solar_kwh_day": 11.927185235483952,
+    "load_kwh_day": 11.733968484095342,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 21.292842068758556
+   },
+   "new battery, half A alone, half solar": {
+    "stretches": 1633,
+    "darkest_flat_kwh_m2_day": 7.318142813431296,
+    "darkest_solar_kwh_day": 5.963592617741976,
+    "load_kwh_day": 11.733968484095342,
+    "pass_pct": 0.0,
+    "shortest_h": 34.0,
+    "lowest_left_pct": 0.0
+   },
+   "battery aged to 80%, half A alone, all solar": {
+    "stretches": 1633,
+    "darkest_flat_kwh_m2_day": 7.318142813431296,
+    "darkest_solar_kwh_day": 11.927185235483952,
+    "load_kwh_day": 11.733968484095342,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 1.6160525859482708
+   },
+   "battery aged to 80%, half A alone, half solar": {
+    "stretches": 1633,
+    "darkest_flat_kwh_m2_day": 7.318142813431296,
+    "darkest_solar_kwh_day": 5.963592617741976,
+    "load_kwh_day": 11.733968484095342,
+    "pass_pct": 0.0,
+    "shortest_h": 29.0,
+    "lowest_left_pct": 0.0
+   }
+  }
+ },
+ "Phoenix, most cooling of all": {
+  "load_w": 612.2388949297249,
+  "no_sun": {
+   "new battery": {
+    "alone_h": 24.227022429578824,
+    "moved_h": 39.33836971067398
+   },
+   "battery aged to 80%": {
+    "alone_h": 19.38161794366306,
+    "moved_h": 31.470695768539183
+   }
+  },
+  "solar": {
+   "new battery, all solar": {
+    "stretches": 1722,
+    "darkest_flat_kwh_m2_day": 7.790557402792552,
+    "darkest_solar_kwh_day": 30.308255312975874,
+    "load_kwh_day": 14.993605590115713,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 69.22704800493007
+   },
+   "new battery, half solar": {
+    "stretches": 1722,
+    "darkest_flat_kwh_m2_day": 7.790557402792552,
+    "darkest_solar_kwh_day": 15.154127656487937,
+    "load_kwh_day": 14.993605590115713,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 66.22307194881525
+   },
+   "battery aged to 80%, all solar": {
+    "stretches": 1722,
+    "darkest_flat_kwh_m2_day": 7.790557402792552,
+    "darkest_solar_kwh_day": 30.308255312975874,
+    "load_kwh_day": 14.993605590115713,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 61.53381000616257
+   },
+   "battery aged to 80%, half solar": {
+    "stretches": 1722,
+    "darkest_flat_kwh_m2_day": 7.790557402792552,
+    "darkest_solar_kwh_day": 15.154127656487937,
+    "load_kwh_day": 14.993605590115713,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 57.77883993601908
+   },
+   "new battery, half A alone, all solar": {
+    "stretches": 1722,
+    "darkest_flat_kwh_m2_day": 7.790557402792552,
+    "darkest_solar_kwh_day": 12.575280223677995,
+    "load_kwh_day": 12.1728537156073,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 46.03456799441931
+   },
+   "new battery, half A alone, half solar": {
+    "stretches": 1722,
+    "darkest_flat_kwh_m2_day": 7.790557402792552,
+    "darkest_solar_kwh_day": 6.287640111838997,
+    "load_kwh_day": 12.1728537156073,
+    "pass_pct": 0.0,
+    "shortest_h": 37.0,
+    "lowest_left_pct": 0.0
+   },
+   "battery aged to 80%, half A alone, all solar": {
+    "stretches": 1722,
+    "darkest_flat_kwh_m2_day": 7.790557402792552,
+    "darkest_solar_kwh_day": 12.575280223677995,
+    "load_kwh_day": 12.1728537156073,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 32.543209993024135
+   },
+   "battery aged to 80%, half A alone, half solar": {
+    "stretches": 1722,
+    "darkest_flat_kwh_m2_day": 7.790557402792552,
+    "darkest_solar_kwh_day": 6.287640111838997,
+    "load_kwh_day": 12.1728537156073,
+    "pass_pct": 0.0,
+    "shortest_h": 32.0,
+    "lowest_left_pct": 0.0
+   }
+  }
+ },
+ "Atlanta, darkest": {
+  "load_w": 298.6188232451371,
+  "no_sun": {
+   "new battery": {
+    "alone_h": 65.64742316494225,
+    "moved_h": 80.65291979343505
+   },
+   "battery aged to 80%": {
+    "alone_h": 52.517938531953796,
+    "moved_h": 64.52233583474803
+   }
+  },
+  "solar": {
+   "new battery, all solar": {
+    "stretches": 40,
+    "darkest_flat_kwh_m2_day": 3.1356712809958176,
+    "darkest_solar_kwh_day": 13.129384333537487,
+    "load_kwh_day": 7.313114038656419,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 83.55219937237685
+   },
+   "new battery, half solar": {
+    "stretches": 40,
+    "darkest_flat_kwh_m2_day": 3.1356712809958176,
+    "darkest_solar_kwh_day": 6.564692166768744,
+    "load_kwh_day": 7.313114038656419,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 58.95969084785727
+   },
+   "battery aged to 80%, all solar": {
+    "stretches": 40,
+    "darkest_flat_kwh_m2_day": 3.1356712809958176,
+    "darkest_solar_kwh_day": 13.129384333537487,
+    "load_kwh_day": 7.313114038656419,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 79.44024921547103
+   },
+   "battery aged to 80%, half solar": {
+    "stretches": 40,
+    "darkest_flat_kwh_m2_day": 3.1356712809958176,
+    "darkest_solar_kwh_day": 6.564692166768744,
+    "load_kwh_day": 7.313114038656419,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 48.69961355982118
+   },
+   "new battery, half A alone, all solar": {
+    "stretches": 40,
+    "darkest_flat_kwh_m2_day": 3.1356712809958176,
+    "darkest_solar_kwh_day": 5.534022102075667,
+    "load_kwh_day": 4.492362164148008,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 66.81437299306768
+   },
+   "new battery, half A alone, half solar": {
+    "stretches": 40,
+    "darkest_flat_kwh_m2_day": 3.1356712809958176,
+    "darkest_solar_kwh_day": 2.7670110510378336,
+    "load_kwh_day": 4.492362164148008,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 34.83892254403897
+   },
+   "battery aged to 80%, half A alone, all solar": {
+    "stretches": 40,
+    "darkest_flat_kwh_m2_day": 3.1356712809958176,
+    "darkest_solar_kwh_day": 5.534022102075667,
+    "load_kwh_day": 4.492362164148008,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 58.51796624133454
+   },
+   "battery aged to 80%, half A alone, half solar": {
+    "stretches": 40,
+    "darkest_flat_kwh_m2_day": 3.1356712809958176,
+    "darkest_solar_kwh_day": 2.7670110510378336,
+    "load_kwh_day": 4.492362164148008,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 18.548653180048717
+   }
+  }
+ },
+ "Atlanta, most cooling for its sun": {
+  "load_w": 406.14570496556723,
+  "no_sun": {
+   "new battery": {
+    "alone_h": 41.38724540176876,
+    "moved_h": 59.30009773719475
+   },
+   "battery aged to 80%": {
+    "alone_h": 33.109796321415004,
+    "moved_h": 47.440078189755795
+   }
+  },
+  "solar": {
+   "new battery, all solar": {
+    "stretches": 591,
+    "darkest_flat_kwh_m2_day": 4.845707163983993,
+    "darkest_solar_kwh_day": 19.70002086046993,
+    "load_kwh_day": 9.946425427728178,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 76.17526302947678
+   },
+   "new battery, half solar": {
+    "stretches": 591,
+    "darkest_flat_kwh_m2_day": 4.845707163983993,
+    "darkest_solar_kwh_day": 9.850010430234965,
+    "load_kwh_day": 9.946425427728178,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 63.68198556426139
+   },
+   "battery aged to 80%, all solar": {
+    "stretches": 591,
+    "darkest_flat_kwh_m2_day": 4.845707163983993,
+    "darkest_solar_kwh_day": 19.70002086046993,
+    "load_kwh_day": 9.946425427728178,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 70.21907878684593
+   },
+   "battery aged to 80%, half solar": {
+    "stretches": 591,
+    "darkest_flat_kwh_m2_day": 4.845707163983993,
+    "darkest_solar_kwh_day": 9.850010430234965,
+    "load_kwh_day": 9.946425427728178,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 54.60248195532652
+   },
+   "new battery, half A alone, all solar": {
+    "stretches": 591,
+    "darkest_flat_kwh_m2_day": 4.845707163983993,
+    "darkest_solar_kwh_day": 8.255821624433231,
+    "load_kwh_day": 7.125673553219767,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 55.53507426824825
+   },
+   "new battery, half A alone, half solar": {
+    "stretches": 591,
+    "darkest_flat_kwh_m2_day": 4.845707163983993,
+    "darkest_solar_kwh_day": 4.127910812216616,
+    "load_kwh_day": 7.125673553219767,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 9.026981672939577
+   },
+   "battery aged to 80%, half A alone, all solar": {
+    "stretches": 591,
+    "darkest_flat_kwh_m2_day": 4.845707163983993,
+    "darkest_solar_kwh_day": 8.255821624433231,
+    "load_kwh_day": 7.125673553219767,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 44.41884283531032
+   },
+   "battery aged to 80%, half A alone, half solar": {
+    "stretches": 591,
+    "darkest_flat_kwh_m2_day": 4.845707163983993,
+    "darkest_solar_kwh_day": 4.127910812216616,
+    "load_kwh_day": 7.125673553219767,
+    "pass_pct": 85.95600676818951,
+    "shortest_h": 58.0,
+    "lowest_left_pct": 0.0
+   }
+  }
+ },
+ "Atlanta, most cooling of all": {
+  "load_w": 446.4682856107285,
+  "no_sun": {
+   "new battery": {
+    "alone_h": 36.34980777763541,
+    "moved_h": 53.944436315458766
+   },
+   "battery aged to 80%": {
+    "alone_h": 29.07984622210833,
+    "moved_h": 43.155549052367014
+   }
+  },
+  "solar": {
+   "new battery, all solar": {
+    "stretches": 1229,
+    "darkest_flat_kwh_m2_day": 6.8412362807637255,
+    "darkest_solar_kwh_day": 27.01521762212339,
+    "load_kwh_day": 10.933917198630086,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 77.18435670218138
+   },
+   "new battery, half solar": {
+    "stretches": 1229,
+    "darkest_flat_kwh_m2_day": 6.8412362807637255,
+    "darkest_solar_kwh_day": 13.507608811061695,
+    "load_kwh_day": 10.933917198630086,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 72.28107495072588
+   },
+   "battery aged to 80%, all solar": {
+    "stretches": 1229,
+    "darkest_flat_kwh_m2_day": 6.8412362807637255,
+    "darkest_solar_kwh_day": 27.01521762212339,
+    "load_kwh_day": 10.933917198630086,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 71.48044587772672
+   },
+   "battery aged to 80%, half solar": {
+    "stretches": 1229,
+    "darkest_flat_kwh_m2_day": 6.8412362807637255,
+    "darkest_solar_kwh_day": 13.507608811061695,
+    "load_kwh_day": 10.933917198630086,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 65.35134368840734
+   },
+   "new battery, half A alone, all solar": {
+    "stretches": 1229,
+    "darkest_flat_kwh_m2_day": 6.8412362807637255,
+    "darkest_solar_kwh_day": 11.230385332252434,
+    "load_kwh_day": 8.113165324121674,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 63.794529451988005
+   },
+   "new battery, half A alone, half solar": {
+    "stretches": 1229,
+    "darkest_flat_kwh_m2_day": 6.8412362807637255,
+    "darkest_solar_kwh_day": 5.615192666126217,
+    "load_kwh_day": 8.113165324121674,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 18.922026803110132
+   },
+   "battery aged to 80%, half A alone, all solar": {
+    "stretches": 1229,
+    "darkest_flat_kwh_m2_day": 6.8412362807637255,
+    "darkest_solar_kwh_day": 11.230385332252434,
+    "load_kwh_day": 8.113165324121674,
+    "pass_pct": 100.0,
+    "shortest_h": 72,
+    "lowest_left_pct": 54.74316181498501
+   },
+   "battery aged to 80%, half A alone, half solar": {
+    "stretches": 1229,
+    "darkest_flat_kwh_m2_day": 6.8412362807637255,
+    "darkest_solar_kwh_day": 5.615192666126217,
+    "load_kwh_day": 8.113165324121674,
+    "pass_pct": 99.59316517493897,
+    "shortest_h": 62.0,
+    "lowest_left_pct": 0.0
+   }
+  }
+ },
+ "Phoenix, room unit 5.0 kWh/day, new battery": {
+  "load_w": 406.14570496556723,
+  "no_sun": {
+   "alone_h": 41.38724540176876,
+   "moved_h": 59.30009773719475
+  },
+  "all_solar": {
+   "stretches": 6408,
+   "darkest_flat_kwh_m2_day": 2.620781456008552,
+   "darkest_solar_kwh_day": 11.176020038024078,
+   "load_kwh_day": 9.946425427728178,
+   "pass_pct": 100.0,
+   "shortest_h": 72,
+   "lowest_left_pct": 78.18765324194791
+  },
+  "half_solar": {
+   "stretches": 6408,
+   "darkest_flat_kwh_m2_day": 2.620781456008552,
+   "darkest_solar_kwh_day": 5.588010019012039,
+   "load_kwh_day": 9.946425427728178,
+   "pass_pct": 100.0,
+   "shortest_h": 72,
+   "lowest_left_pct": 38.249283055524
+  }
+ },
+ "Phoenix, room unit 5.0 kWh/day, battery aged to 80%": {
+  "load_w": 406.14570496556723,
+  "no_sun": {
+   "alone_h": 33.109796321415004,
+   "moved_h": 47.440078189755795
+  },
+  "all_solar": {
+   "stretches": 6408,
+   "darkest_flat_kwh_m2_day": 2.620781456008552,
+   "darkest_solar_kwh_day": 11.176020038024078,
+   "load_kwh_day": 9.946425427728178,
+   "pass_pct": 100.0,
+   "shortest_h": 72,
+   "lowest_left_pct": 72.73456655243479
+  },
+  "half_solar": {
+   "stretches": 6408,
+   "darkest_flat_kwh_m2_day": 2.620781456008552,
+   "darkest_solar_kwh_day": 5.588010019012039,
+   "load_kwh_day": 9.946425427728178,
+   "pass_pct": 100.0,
+   "shortest_h": 72,
+   "lowest_left_pct": 22.811603819404795
+  }
+ },
+ "Phoenix, room unit 9.5 kWh/day, new battery": {
+  "load_w": 607.7586081913737,
+  "no_sun": {
+   "alone_h": 24.447381495293758,
+   "moved_h": 39.628365070258575
+  },
+  "all_solar": {
+   "stretches": 6408,
+   "darkest_flat_kwh_m2_day": 2.620781456008552,
+   "darkest_solar_kwh_day": 11.176020038024078,
+   "load_kwh_day": 14.883884282237723,
+   "pass_pct": 100.0,
+   "shortest_h": 72,
+   "lowest_left_pct": 31.48821874385651
+  },
+  "half_solar": {
+   "stretches": 6408,
+   "darkest_flat_kwh_m2_day": 2.620781456008552,
+   "darkest_solar_kwh_day": 5.588010019012039,
+   "load_kwh_day": 14.883884282237723,
+   "pass_pct": 99.32896379525593,
+   "shortest_h": 57.0,
+   "lowest_left_pct": 0.0
+  }
+ },
+ "Phoenix, room unit 9.5 kWh/day, battery aged to 80%": {
+  "load_w": 607.7586081913737,
+  "no_sun": {
+   "alone_h": 19.557905196235005,
+   "moved_h": 31.702692056206857
+  },
+  "all_solar": {
+   "stretches": 6408,
+   "darkest_flat_kwh_m2_day": 2.620781456008552,
+   "darkest_solar_kwh_day": 11.176020038024078,
+   "load_kwh_day": 14.883884282237723,
+   "pass_pct": 100.0,
+   "shortest_h": 72,
+   "lowest_left_pct": 14.360273429820758
+  },
+  "half_solar": {
+   "stretches": 6408,
+   "darkest_flat_kwh_m2_day": 2.620781456008552,
+   "darkest_solar_kwh_day": 5.588010019012039,
+   "load_kwh_day": 14.883884282237723,
+   "pass_pct": 98.67353308364545,
+   "shortest_h": 49.0,
+   "lowest_left_pct": 0.0
+  }
+ },
+ "Atlanta, room unit 2.6 kWh/day, new battery": {
+  "load_w": 298.6188232451371,
+  "no_sun": {
+   "alone_h": 65.64742316494225,
+   "moved_h": 80.65291979343505
+  },
+  "all_solar": {
+   "stretches": 6408,
+   "darkest_flat_kwh_m2_day": 1.7938283404234099,
+   "darkest_solar_kwh_day": 7.5566119146961706,
+   "load_kwh_day": 7.313114038656419,
+   "pass_pct": 100.0,
+   "shortest_h": 72,
+   "lowest_left_pct": 81.58683600436744
+  },
+  "half_solar": {
+   "stretches": 6408,
+   "darkest_flat_kwh_m2_day": 1.7938283404234099,
+   "darkest_solar_kwh_day": 3.7783059573480853,
+   "load_kwh_day": 7.313114038656419,
+   "pass_pct": 100.0,
+   "shortest_h": 72,
+   "lowest_left_pct": 53.17579238153218
+  }
+ },
+ "Atlanta, room unit 2.6 kWh/day, battery aged to 80%": {
+  "load_w": 298.6188232451371,
+  "no_sun": {
+   "alone_h": 52.517938531953796,
+   "moved_h": 64.52233583474803
+  },
+  "all_solar": {
+   "stretches": 6408,
+   "darkest_flat_kwh_m2_day": 1.7938283404234099,
+   "darkest_solar_kwh_day": 7.5566119146961706,
+   "load_kwh_day": 7.313114038656419,
+   "pass_pct": 100.0,
+   "shortest_h": 72,
+   "lowest_left_pct": 76.98354500545923
+  },
+  "half_solar": {
+   "stretches": 6408,
+   "darkest_flat_kwh_m2_day": 1.7938283404234099,
+   "darkest_solar_kwh_day": 3.7783059573480853,
+   "load_kwh_day": 7.313114038656419,
+   "pass_pct": 100.0,
+   "shortest_h": 72,
+   "lowest_left_pct": 41.4697404769149
+  }
+ },
+ "Atlanta, room unit 5.0 kWh/day, new battery": {
+  "load_w": 406.14570496556723,
+  "no_sun": {
+   "alone_h": 41.38724540176876,
+   "moved_h": 59.30009773719475
+  },
+  "all_solar": {
+   "stretches": 6408,
+   "darkest_flat_kwh_m2_day": 1.7938283404234099,
+   "darkest_solar_kwh_day": 7.5566119146961706,
+   "load_kwh_day": 9.946425427728178,
+   "pass_pct": 100.0,
+   "shortest_h": 72,
+   "lowest_left_pct": 56.038123452769014
+  },
+  "half_solar": {
+   "stretches": 6408,
+   "darkest_flat_kwh_m2_day": 1.7938283404234099,
+   "darkest_solar_kwh_day": 3.7783059573480853,
+   "load_kwh_day": 9.946425427728178,
+   "pass_pct": 100.0,
+   "shortest_h": 72,
+   "lowest_left_pct": 23.95186784887274
+  }
+ },
+ "Atlanta, room unit 5.0 kWh/day, battery aged to 80%": {
+  "load_w": 406.14570496556723,
+  "no_sun": {
+   "alone_h": 33.109796321415004,
+   "moved_h": 47.440078189755795
+  },
+  "all_solar": {
+   "stretches": 6408,
+   "darkest_flat_kwh_m2_day": 1.7938283404234099,
+   "darkest_solar_kwh_day": 7.5566119146961706,
+   "load_kwh_day": 9.946425427728178,
+   "pass_pct": 100.0,
+   "shortest_h": 72,
+   "lowest_left_pct": 45.04765431596093
+  },
+  "half_solar": {
+   "stretches": 6408,
+   "darkest_flat_kwh_m2_day": 1.7938283404234099,
+   "darkest_solar_kwh_day": 3.7783059573480853,
+   "load_kwh_day": 9.946425427728178,
+   "pass_pct": 100.0,
+   "shortest_h": 72,
+   "lowest_left_pct": 4.939834811090703
+  }
+ }
+}

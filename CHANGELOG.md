@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Solar safety compared (DEC-024 addition): two inverters stay, all-in-one is lighter but not safer. Arc-detecting controllers preferred under four conditions; the hazard stays open. Heat-wave version of the strict saver mode: `electronics/power/hot.py`, `reports/gate-1/solar-safety.md`.
 - Concept electrical design (DEC-024): two halves that run apart, one-line diagram, protection study and wire schedule in `electronics/power/`. 147 kg against 116 budgeted. Solar arc and earth-fault protection is an open hazard, and 72 hours without sun works only in a strict saver mode. `params/th01.yaml` is not changed yet.
 - Shell joints and dew-point map (DEC-027): `sim/shell-joints/`, `reports/gate-1/shell-joints.md`. Foam to foam with glass-fibre angles; wheel covers, skylight curb and inverter bay need more foam than planned. Shared numbers unchanged.
 - Concept water system (DEC-023): `water/`, `sim/water/`, `reports/gate-1/water-system.md`. Shared numbers unchanged; hot water needs about 2.2 kWh/day against 0.9 budgeted.

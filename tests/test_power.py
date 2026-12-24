@@ -72,3 +72,18 @@ def test_locker_by_hand():
     """Two inverters side by side: 2 x 277 + 3 x 100 + 40 mm of walls = 894 mm, more than the 611 mm offered."""
     l = S.locker(); assert l["two_inverters_mm"][0] == 894 and not l["two_fit"] and not l["two_stacked_fit"]
     assert l["flow_l_s"][5] == pytest.approx(380 / (1.07 * 1.006 * 5), abs=.2)
+
+
+def test_all_in_one_comparison():
+    """Hand sums: two in a row 116 V, five in a row 290 V; 688 + 500 + 100 mm is more than the 980 mm of the bay."""
+    import compare as K
+    s = K.strings(); w = K.weights(); assert max(r["v_cold_tol"] for n, r in s.items() if n.startswith("two")) < K.CLASSIC["v_max"]
+    assert s["all-in-one, roof: 5 in a row"]["v_cold"] == pytest.approx(290.1, abs=.2) and w["all-in-one and small spare"] < w["present"]
+    f = K.fit(); assert f["inverter_on_side_wall"]["ok"] and f["controllers_side_by_side"]["ok"] and not f["all_in_one"]["ok"]
+    c = K.cables(); assert c["awg_2_0"]["kg"] == pytest.approx(2 * 4 * 2.8 * 67.4 * .00896, abs=.1) and c["inverter_run_m"] > 5
+
+
+def test_heat_wave_without_sun():
+    """Hand sum: 24.1 kWh usable, half A with the room unit at 9.5 kWh/day draws about 484 W, so about 25 h."""
+    import hot as W
+    a, b = W.load_w(9.5); d = W.dark(9.5, .8); assert a > b and d["alone_h"] == pytest.approx(24.4, abs=.5) and d["alone_h"] < d["moved_h"] < 72
