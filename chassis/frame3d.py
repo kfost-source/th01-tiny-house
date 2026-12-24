@@ -7,7 +7,7 @@ Left out: help from the floor and walls, local stress at bolts, and the twist of
 import sys
 from pathlib import Path
 import numpy as np
-from frame_loads import C, G, HERE, K, LB, axle_place, blocks
+from frame_loads import C, G, HERE, K, TONGUE, axle_place, blocks, places
 F = C["frame"]; MAT = C["materials"]["aluminium"]; E, NU = MAT["E"], 0.33; YC = K.W / 2
 
 
@@ -65,7 +65,7 @@ def add(d, k, v): d[k] = d.get(k, 0) + v
 def build(case, step=100, water=None, shift=0.0, share=None):
     """Frame with one load case. Masses from the floor plan, each split between the two rails by its place across the house."""
     c = C["cases"][case]; f = Frame(step); S = F["sections"]; r, l = F["rail"], F["leg"]; P = {k: props(v) for k, v in S.items()}; top = F["top"]; full = "jacks" in c
-    bx = K.boxes(K.CHOSEN); wat = {k: x["liters"] for k, x in bx.items() if x.get("liters")} if full else water; bl, run = blocks(wat, K.v("limits", "loaded_mass") + (sum(wat.values()) - K.v("load_budget", "travel_water") if full else 0)); ax = axle_place(blocks()[0], run, 1090 / LB) + shift; gap = K.C["under_floor"]["gap"]
+    bx = K.boxes(K.CHOSEN); wat = {k: x["liters"] for k, x in bx.items() if x.get("liters")} if full else water; bl, run = blocks(wat, K.v("limits", "loaded_mass") + (sum(wat.values()) - K.v("load_budget", "travel_water") if full else 0)); ax = axle_place(blocks()[0], run, TONGUE) + shift; gap = K.C["under_floor"]["gap"]
     yr = r["inside"] + P["C10"]["c"]; zr = top - S["C10"]["d"] / 2; zc = top - S["C5"]["d"] / 2; zl = l["top"] - S["C8"]["d"] / 2; x0, x1 = r["x"]; at = lambda x: (x - x0) / (x1 - x0)
     brk = [ax + a - C["wheel"]["arm"] for a in (-gap / 2, gap / 2)]; cr = {k: dict(q) for k, q in F["cross"].items()}; stops = [at(x) for x in [q["x"] for q in cr.values()] + brk + [l["x"][1]] + list(c.get("jacks", []))]
     rail = {s: f.member("rail", (x0, s * yr, zr), (x1, s * yr, zr), P["C10"], stops) for s in (-1, 1)}
@@ -129,9 +129,10 @@ def report(case, **kw):
 
 if __name__ == "__main__":
     step = float(sys.argv[1]) if len(sys.argv) > 1 else 100; out = []; say = lambda t: (print(t), out.append(t)); bad = 0
+    b0, r0 = blocks(); AX = axle_place(b0, r0, TONGUE); say("axle centres tried, mm behind the ball: " + ", ".join(f"{a:.0f}" for a in places(AX)))
     for c in C["cases"]:
         worst = {}
-        for sh in ([0] if "parked" in c else (-50, 0, 50)):
+        for sh in ([0] if "parked" in c else (a - AX for a in places(AX))):
             f, st, R, b, Pz = report(c, step=step, shift=sh)
             for k, v in st.items():
                 if v[0] > worst.get(k, (0,))[0]: worst[k] = v

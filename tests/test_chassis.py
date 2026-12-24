@@ -33,3 +33,9 @@ def test_weak_rail_is_caught(monkeypatch):
 def test_clash_is_caught(monkeypatch):
     import chassis_model as D
     ho = D.house(); fr = {"beam": D.blk(5250, 5310, -750, 750, 573, 700)}; assert any("greywater" in c[1] for c in D.clashes(fr, ho))        # a cross-member in the middle of the tank
+
+
+def test_checks_use_the_shared_tongue_load_and_reach_both_ends_of_the_mount():
+    b, run = L.blocks(); p = L.places(L.axle_place(b, run, L.TONGUE)); a, (lo, hi) = L.K.v("layout", "axle_x"), L.K.C["under_floor"]["adjust"]
+    assert L.TONGUE == L.K.v("layout", "tongue_load") and p[1:] == [a - lo, a + hi] and p[1] <= p[0] <= p[2]
+    s = L.C["frame"]["slide"]["x"]; g = L.K.C["under_floor"]["gap"] / 2; arm = L.C["wheel"]["arm"]; assert s[0] <= p[1] - g - arm - 75 and p[2] + g - arm + 75 <= s[1]        # both brackets stay on the slide plate

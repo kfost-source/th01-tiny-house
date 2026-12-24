@@ -1,51 +1,52 @@
-shock 3 g: 4214 kg on the frame, balance error 0.0 N, ball 1547 kg, wheels or jacks 2540, 2655, 2841, 3059 kg, largest sag 273.1 mm
-   rail                                     140 N/mm2 at x 5861 y 776, safety on yield 1.72
-   cross-member, front                      100 N/mm2 at x 1845 y -451, safety on yield 2.40
-   tongue leg                                92 N/mm2 at x 1845 y -451, safety on yield 2.60
-   cross-member, ahead of the axles          60 N/mm2 at x 5060 y -750, safety on yield 3.98
-   cross-member, behind the axles            51 N/mm2 at x 6150 y 750, safety on yield 4.72
-   battery beam                              23 N/mm2 at x 4192 y -150, safety on yield 10.33
-   cross-member, legs end                    23 N/mm2 at x 3130 y -150, safety on yield 10.64
-   cross-member, behind the waste tank        8 N/mm2 at x 7260 y -750, safety on yield 30.88
-   cross-member, rear                         3 N/mm2 at x 8450 y 750, safety on yield 91.97
-braking 0.8 g: 4214 kg on the frame, balance error 0.0 N, ball 1450 kg, wheels or jacks 733, 776, 589, 666 kg, largest sag 51.5 mm
-   cross-member, front                       92 N/mm2 at x 1845 y -451, safety on yield 2.61
-   rail                                      84 N/mm2 at x 3130 y -776, safety on yield 2.84
-   tongue leg                                82 N/mm2 at x 1845 y -451, safety on yield 2.91
-   cross-member, legs end                    32 N/mm2 at x 3130 y -750, safety on yield 7.42
-   cross-member, ahead of the axles          17 N/mm2 at x 5060 y -750, safety on yield 13.83
-   cross-member, behind the axles            15 N/mm2 at x 6150 y 750, safety on yield 15.87
-   battery beam                               9 N/mm2 at x 3902 y -150, safety on yield 26.33
-   cross-member, behind the waste tank        2 N/mm2 at x 7260 y -750, safety on yield 156.51
-   cross-member, rear                         1 N/mm2 at x 8450 y 750, safety on yield 382.33
-side 0.5 g: 4214 kg on the frame, balance error 0.0 N, ball 516 kg, wheels or jacks 18, 1713, 190, 1777 kg, largest sag 122.2 mm
-   rail                                     104 N/mm2 at x 5861 y 776, safety on yield 2.31
-   cross-member, ahead of the axles          68 N/mm2 at x 5060 y 750, safety on yield 3.53
-   battery beam                              59 N/mm2 at x 5060 y -150, safety on yield 4.09
-   tongue leg                                55 N/mm2 at x 1845 y 451, safety on yield 4.37
-   cross-member, behind the waste tank       52 N/mm2 at x 7260 y -750, safety on yield 4.64
-   cross-member, legs end                    51 N/mm2 at x 3130 y 750, safety on yield 4.73
-   cross-member, front                       41 N/mm2 at x 1845 y 451, safety on yield 5.80
-   cross-member, rear                        36 N/mm2 at x 8450 y 750, safety on yield 6.62
-   cross-member, behind the axles            30 N/mm2 at x 6150 y 750, safety on yield 7.92
-one wheel 100 mm up: 4214 kg on the frame, balance error 0.0 N, ball 382 kg, wheels or jacks 1658, 972, 203, 999 kg, largest sag 70.5 mm
-   rail                                      53 N/mm2 at x 5060 y -776, safety on yield 4.53
-   cross-member, ahead of the axles          39 N/mm2 at x 5060 y -750, safety on yield 6.21
-   tongue leg                                30 N/mm2 at x 1845 y 451, safety on yield 7.93
-   cross-member, front                       30 N/mm2 at x 1845 y 451, safety on yield 7.98
-   cross-member, behind the axles            19 N/mm2 at x 6150 y -750, safety on yield 12.41
-   cross-member, legs end                    14 N/mm2 at x 3130 y 750, safety on yield 16.65
-   battery beam                              10 N/mm2 at x 4578 y -150, safety on yield 25.17
-   cross-member, behind the waste tank        5 N/mm2 at x 7260 y 750, safety on yield 45.92
-   cross-member, rear                         3 N/mm2 at x 8450 y -750, safety on yield 91.71
-parked on four jacks, tanks full: 4739 kg on the frame, balance error -0.0 N, ball 0 kg, wheels or jacks 1247, 1168, 1139, 1185 kg, largest sag 19.8 mm
+axle centres tried, mm behind the ball: 5591, 5530, 5830
+shock 3 g: 4214 kg on the frame, balance error 0.0 N, ball 1510 kg, wheels or jacks 2544, 2658, 2855, 3075 kg, largest sag 277.6 mm
+   rail                                     145 N/mm2 at x 5830 y 776, safety on yield 1.66
+   cross-member, front                      119 N/mm2 at x 1845 y -451, safety on yield 2.02
+   tongue leg                               108 N/mm2 at x 1845 y -451, safety on yield 2.22
+   cross-member, ahead of the axles          69 N/mm2 at x 5060 y -750, safety on yield 3.49
+   cross-member, behind the axles            49 N/mm2 at x 6150 y 750, safety on yield 4.94
+   cross-member, legs end                    29 N/mm2 at x 3130 y -150, safety on yield 8.39
+   battery beam                              24 N/mm2 at x 4192 y -150, safety on yield 10.05
+   cross-member, behind the waste tank        8 N/mm2 at x 7260 y -750, safety on yield 30.51
+   cross-member, rear                         3 N/mm2 at x 8450 y 750, safety on yield 91.79
+braking 0.8 g: 4214 kg on the frame, balance error 0.0 N, ball 1441 kg, wheels or jacks 734, 776, 593, 670 kg, largest sag 51.3 mm
+   cross-member, front                       96 N/mm2 at x 1845 y -451, safety on yield 2.49
+   rail                                      88 N/mm2 at x 3130 y -776, safety on yield 2.72
+   tongue leg                                86 N/mm2 at x 1845 y -451, safety on yield 2.78
+   cross-member, legs end                    32 N/mm2 at x 3130 y -750, safety on yield 7.40
+   cross-member, ahead of the axles          17 N/mm2 at x 5060 y -750, safety on yield 14.14
+   cross-member, behind the axles            15 N/mm2 at x 6150 y 750, safety on yield 15.89
+   battery beam                               9 N/mm2 at x 3902 y -150, safety on yield 26.16
+   cross-member, behind the waste tank        3 N/mm2 at x 7260 y 750, safety on yield 87.52
+   cross-member, rear                         1 N/mm2 at x 8450 y -750, safety on yield 251.61
+side 0.5 g: 4214 kg on the frame, balance error 0.0 N, ball 503 kg, wheels or jacks 21, 1712, 191, 1786 kg, largest sag 124.5 mm
+   rail                                     106 N/mm2 at x 5830 y 776, safety on yield 2.26
+   cross-member, ahead of the axles          92 N/mm2 at x 5060 y 750, safety on yield 2.61
+   tongue leg                                67 N/mm2 at x 1845 y 451, safety on yield 3.60
+   battery beam                              66 N/mm2 at x 5060 y -150, safety on yield 3.65
+   cross-member, legs end                    54 N/mm2 at x 3130 y 750, safety on yield 4.42
+   cross-member, behind the waste tank       53 N/mm2 at x 7260 y -750, safety on yield 4.49
+   cross-member, front                       44 N/mm2 at x 1845 y 451, safety on yield 5.39
+   cross-member, rear                        37 N/mm2 at x 8450 y 750, safety on yield 6.47
+   cross-member, behind the axles            33 N/mm2 at x 6150 y 750, safety on yield 7.18
+one wheel 100 mm up: 4214 kg on the frame, balance error 0.0 N, ball 369 kg, wheels or jacks 1660, 973, 208, 1004 kg, largest sag 71.8 mm
+   rail                                      56 N/mm2 at x 5060 y -776, safety on yield 4.32
+   cross-member, ahead of the axles          41 N/mm2 at x 5060 y -750, safety on yield 5.89
+   cross-member, front                       37 N/mm2 at x 1845 y 451, safety on yield 6.45
+   tongue leg                                36 N/mm2 at x 1845 y 451, safety on yield 6.65
+   cross-member, behind the axles            23 N/mm2 at x 6150 y -750, safety on yield 10.38
+   cross-member, legs end                    16 N/mm2 at x 3130 y 750, safety on yield 15.48
+   battery beam                              10 N/mm2 at x 4578 y -150, safety on yield 24.90
+   cross-member, behind the waste tank        6 N/mm2 at x 7260 y 750, safety on yield 39.57
+   cross-member, rear                         3 N/mm2 at x 8450 y -750, safety on yield 78.70
+parked on four jacks, tanks full: 4739 kg on the frame, balance error 0.0 N, ball 0 kg, wheels or jacks 1248, 1167, 1139, 1185 kg, largest sag 19.8 mm
    rail                                      62 N/mm2 at x 5060 y -776, safety on yield 3.88
    cross-member, ahead of the axles          13 N/mm2 at x 5060 y -150, safety on yield 18.82
-   cross-member, legs end                    12 N/mm2 at x 3130 y -150, safety on yield 19.73
-   battery beam                               8 N/mm2 at x 3998 y -150, safety on yield 28.46
-   cross-member, front                        6 N/mm2 at x 1845 y -451, safety on yield 41.36
-   tongue leg                                 6 N/mm2 at x 1845 y -451, safety on yield 41.96
-   cross-member, behind the axles             1 N/mm2 at x 6150 y 750, safety on yield 340.24
-   cross-member, behind the waste tank        0 N/mm2 at x 7260 y -750, safety on yield 1071.08
-   cross-member, rear                         0 N/mm2 at x 8450 y 750, safety on yield 2479.01
+   cross-member, legs end                    12 N/mm2 at x 3130 y -150, safety on yield 19.75
+   battery beam                               8 N/mm2 at x 3998 y -150, safety on yield 28.47
+   cross-member, front                        6 N/mm2 at x 1845 y -451, safety on yield 41.43
+   tongue leg                                 6 N/mm2 at x 1845 y -451, safety on yield 42.04
+   cross-member, behind the axles             1 N/mm2 at x 6150 y 750, safety on yield 338.44
+   cross-member, behind the waste tank        0 N/mm2 at x 7260 y -750, safety on yield 1058.77
+   cross-member, rear                         0 N/mm2 at x 8450 y 750, safety on yield 2451.46
 bars under the asked safety of 1.5: 0

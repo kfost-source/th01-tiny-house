@@ -12,7 +12,7 @@ HERE = Path(__file__).resolve().parent; ROOT = HERE.parent
 for d in ("params", "sim/towing", "layout"): sys.path.insert(0, str(ROOT / d))
 import check_layout as K  # noqa: E402
 C = yaml.safe_load((HERE / "chassis.yaml").read_text(encoding="utf-8")); G = 9.81
-CAP = K.v("limits", "loaded_mass"); LB = 2.20462; BODY = (K.v("shell", "body_front_x"), K.v("shell", "body_front_x") + K.v("shell", "body_length"))
+CAP = K.v("limits", "loaded_mass"); TONGUE = K.v("layout", "tongue_load"); BODY = (K.v("shell", "body_front_x"), K.v("shell", "body_front_x") + K.v("shell", "body_length"))
 X = np.arange(0, 8501, 10.0)                                     # mm behind the ball
 
 
@@ -31,6 +31,11 @@ def axle_place(bl, run, tongue_kg):
     m = sum(b[0] for b in bl); s = sum(b[0] * (b[1] + b[2]) / 2 for b in bl); return s / (m - tongue_kg)
 
 
+def places(ax):
+    """Axle centres to check: as planned for this mass, and both ends of the mount."""
+    a, (lo, hi) = K.v("layout", "axle_x"), K.C["under_floor"]["adjust"]; return [ax, a - lo, a + hi]
+
+
 def lines(bl, supports):
     """Shear N and bending N mm along X at 1 g for the whole house. supports: [(x, kg up)]. Sagging is positive."""
     w = np.zeros_like(X); dx = X[1] - X[0]
@@ -42,7 +47,7 @@ def lines(bl, supports):
 def envelope(bl, run, tongue_kg):
     """Largest sagging and hogging moment and shear at every place, all axle cases, 1 g, whole house."""
     ax = axle_place(bl, run, tongue_kg); m = sum(b[0] for b in bl); s = sum(b[0] * (b[1] + b[2]) / 2 for b in bl); lo, hi, vm = [], [], []; gap = K.C["under_floor"]["gap"]
-    for d in C["loads"]["axle_shift"]:
+    for d in (a - ax for a in places(ax)):
         for f in C["loads"]["axle_share"]:
             eff = ax + d + (0.5 - f) * gap                       # centre of push of the two axles
             t = m - s / eff; A = m - t; V, M, r = lines(bl, [(0, t), (ax + d - gap / 2, f * A), (ax + d + gap / 2, (1 - f) * A)]); lo.append(M); hi.append(M); vm.append(abs(V))
@@ -61,7 +66,7 @@ def fatigue_1g(detail, rms):
 
 
 if __name__ == "__main__":
-    bl, run = blocks(); T = K.C; tongue = 1090 / LB; ax, hi, lo, V = envelope(bl, run, tongue); L = C["loads"]
+    bl, run = blocks(); T = K.C; tongue = TONGUE; ax, hi, lo, V = envelope(bl, run, tongue); L = C["loads"]
     print(f"on the frame {sum(b[0] for b in bl):.0f} kg, running gear {run} kg, axle centre {ax:.0f} mm behind the ball at {tongue:.0f} kg tongue load")
     i, j = np.argmax(hi), np.argmin(lo); print(f"1 g, whole house: sagging {hi[i]/1e6:.1f} kNm at x {X[i]:.0f}, hogging {lo[j]/1e6:.1f} kNm at x {X[j]:.0f}, shear {V.max()/1e3:.1f} kN; at the body front {hi[180]/1e6:.1f} kNm")
     one = max(hi.max(), -lo.min()) * L["uneven_rails"] / 2; print(f"one rail, 1 g: {one/1e6:.2f} kNm; at 3 g {3*one/1e6:.1f} kNm")
