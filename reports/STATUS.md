@@ -87,7 +87,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 - **Chosen at concept level (DEC-024):** two equal halves that run apart, each with three battery packs, a 3 kVA inverter/charger, two solar controllers and a 24 V supply. 30.7 kWh and 5.59 kW stay. One failure takes at most one half.
 - **Open hazard:** no listed solar arc detector or ground-fault device found for this design. If none exists, change to the all-in-one inverter. Nothing may be built before that.
-- **Not met:** 72 hours without sun (SYS-003) never works in the ordinary saver mode, and in the strict one with the backup heater only in about 66% of cases in a Minneapolis January (worst about 57 hours, 46 with an aged battery; provisional). With cooling on, an aged battery lasts at most 9 to 10 hours. The requirement needs a decision. How damp or hot the house gets in that mode is not checked.
+- **Not met:** 72 hours without sun (SYS-003) never works in the ordinary saver mode, and not always in the strict one with the backup heater. The hours are being rerun, because a review found them too long. The requirement needs a decision. How damp or hot the house gets in that mode is not checked.
 - **Weight:** 147 kg against 116 budgeted. That leaves the gooseneck house 88 kg short of the 10% rule instead of 57.
 - **For more food:** four more ground panels, about 69 kg, bring 16 to 27 points more crop light. Two more battery packs, 105 kg, bring 0 to 2.
 - **Unproven:** every load, pack resistance, fuse curves, wire lengths on the gooseneck, codes unread. `params/th01.yaml` is not changed; proposed values are in the report.
@@ -98,13 +98,15 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## First failure analysis (Gate 3 work, 2026-12-24)
 
-- **Result:** SYS-006 is not met. 90 failures in water, power, climate and controls: 44 can alone hurt somebody or stop something people need, 11 could not be judged. Worst pattern: house power goes off at night, the air stops and nobody is woken.
+- **Result:** SYS-006 is not met. 106 failures in water, power, climate and controls: at least 57 can alone hurt somebody or stop something people need, 17 could not be judged. Worst pattern: house power goes off at night, the air stops and nobody is woken.
 - **Files:** `reports/gate-3/failure-analysis.md`, `safety/fmea.csv`, `tests/test_fmea.py`.
+- **Reviewed once** by someone else, as were the newer safety rules (27 findings, 8 critical); the corrections were not reviewed again. The burner must never restart by itself after a carbon monoxide alarm.
+- **Next:** each thread takes the dangers without a fix, listed at the top of the report.
 - **Unproven:** all scores are judgement. Much rests on drafts of the power, control and layout designs. Trailer, frame and shell are left out until the trailer is chosen.
 
 ## New weight limit and Gate 1 close-out (job 6, 2026-12-24)
 
-- **Result:** go, with conditions; the 10% weight test is not met. 63 requirements (18 top-level, 45 safety and legal), each with a pass limit, proof and owner. 59 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 19 are not met.
+- **Result:** go, with conditions; the 10% weight test is not met. 66 requirements (18 top-level, 48 safety and legal), each with a pass limit, proof and owner. 65 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 20 are not met.
 - **Law above 10,000 lb:** no federal commercial licence for private trips, but some states want a special one (California above 10,000 lb). A rear guard and reflective tape come in, unless the house counts as living quarters. A bumper hitch stops at about 10,000 lb with the present 1,100 lb limit. A gooseneck needs a heavier truck.
 - **Files:** `reports/gate-1/closing.md`, `decisions/DEC-019.md`, `requirements/`, `safety/`, `reports/gate-1/legal-path.md`, `tests/test_requirements.py`.
 - **Checked:** by a separate reviewer, 15 findings, acted on. A second check of the corrections and the gooseneck values made 8 more, also acted on.
