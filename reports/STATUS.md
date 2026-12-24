@@ -4,13 +4,40 @@
 
 ## New direction: gooseneck, 12,500 lb (2026-12-24)
 
-- **Chosen at concept level (DEC-020):** a gooseneck with the bed area over the truck, 8.6 m overall. Likely 5,160 kg (11,376 lb), 9.0% under the new limit, **57 kg short of the 10% rule**, about 170 kg with the drafts for food and power.
+- **Chosen at concept level (DEC-020):** a gooseneck with the bed area over the truck, 8.6 m overall. Newest likely weights: present gooseneck 5,368 kg, 5.3% under the limit; a gooseneck 1.0 m shorter 5,161 kg, 9.0%; a bumper-pull with an 8.0 m body 4,966 kg, 12.4% (DEC-028, CALCULATED from ASSUMED parts). **Only the last keeps the 10% rule.** The owner has been asked which trailer. The shared numbers still add up to 5,175 kg until then.
 - **Truck:** any truck rated for it; needs 3,100 lb payload, 22,000 lb combined and an 8 ft bed. An electric pickup is no longer a condition.
 - **Way back:** a bumper-pull with an 8.0 m body, 428 kg lighter. **The trailer choice is open:** the gooseneck is not shown to be steadier, and the bumper-pulls have not had the same sway test.
-- **Hitch load:** 19% planned, never under 17%, 88 km/h at most, at most 100 kg of loose things over the truck. 105 km/h is not supported (`reports/gate-1/gooseneck-sway.md`).
+- **Hitch load:** 19% planned, never under 18% (raised from 17%, in review), 88 km/h (55 mph) at most, decided by the owner (DEC-030), at most 100 kg of loose things over the truck. 105 km/h is not supported (`reports/gate-1/gooseneck-sway.md`).
 - **Unproven:** brakes that cannot lock, the neck corner, twist and side bending, braking in a turn, legs, way out of the raised part, every weight.
 - **Next:** cut weight, interior layout, sway study, 3D frame model of the neck, then CAD. `params/th01.yaml` revision 10 holds the gooseneck's weights and outer places, at concept level. The places inside still wait for DEC-022. The studies below describe the 10,000 lb bumper-pull; its numbers are frozen in `reports/gate-1/params-bumper-pull.yaml`, which `load_bumper_pull()` reads.
 - **Files:** `reports/gate-1/gooseneck.md`, `decisions/DEC-020.md`, `sim/gooseneck/`, `tests/test_gooseneck.py`.
+
+## More food for more weight (2026-12-24)
+
+- **Plan (DEC-021):** better lamps, half a square metre of root trays turned into leaf trays, a second batch of mushrooms and a sixth roof panel. 475 to **620 g/day** for a net 14 kg, or 552 with four moves a year (518 if mushrooms need six weeks to restart). Fallback with four roof panels: 571, or 503.
+- **Misses the 800 g/day of SYS-014 in every city:** 595 to 745 from March to October. The 300 of winter is met. Electricity stops it first, then care time. **The owner has to settle the target:** three options in `reports/gate-1/harvest-target.md`. 800 takes a third batch of mushrooms, 106 kg if never moved or 174 kg with four moves, and room that is not there. **SYS-013 holds only while parked** and outside winter mode: mushrooms are the 15th crop.
+- **Weight:** the house is over the 10% rule; DEC-028 owns the total and must hold six roof panels and only half a square metre of root trays gone.
+- **Variety kept:** a full square metre of leaf trays would save 10 kg more, but cost most potatoes and tomatoes.
+- **No room:** 0.95 m² of new shelves (+36 g/day, 37 kg). Power equipment took the place over the dosing machine.
+- **Correction:** the food figures in the sections below are month averages with 0.9 kWh/day of hot water. Hour by hour and with 1.7 kWh they are about 11% lower.
+- **Power:** still about 0.8 kWh/day of outside power in months with the full garden.
+- **Files:** `reports/gate-1/spare-weight-food.md`, `decisions/DEC-021.md`, `garden/spare_weight.py`, `garden/spare_weight_days.py`, `garden/spare_weight_crops.csv`, `tests/test_spare_weight.py`. Proposed shared numbers are in the report, not applied.
+- **Checked:** by a separate reviewer twice, 12 and 8 findings, corrected or stated. The last corrections were not reviewed again.
+- **Unproven:** every yield, care time and added weight; four weeks of rest after a move; 15 L of garden water on the road; the house model on the gooseneck body.
+
+## Interior of the gooseneck house (2026-12-24)
+
+- **Chosen (DEC-022): plan A, rear window.** Bed over the truck, bath beside the stairs, garden and kitchen in the middle, table for two to eat and work at a big rear window. Replaces floor plan B.
+- **Likely 5,260 kg (11,596 lb), 157 kg over the 10% rule,** with the 1,250 kg chassis and 158 kg of power equipment in it. Heavy end 5,546 kg. 19.0% on the hitch with axles at 3,390 mm.
+- **Load over the truck 115 kg, aim 100.** The sway thread passed 145, but must run again with these places.
+- **Daylight:** the lower floor is lit well 91% of daytime hours in the worst case, the bed area 84% (50% asked).
+- **Power equipment** sits in a closed bay above the dosing machine, opened only from outside. Daily switches are low outside and at eye level inside.
+- **Missed:** headroom over the top two stairs, 1,802 and 1,590 mm against 1,880.
+- **Provisional:** rear window and power hatch, until the shell work confirms them.
+- **Unproven:** all ways out, legs and fire barrier of the power bay, whether the dosing machine may stand below it, a battery fire with someone in the bath, two people working a full day at the table. No mock-up exists.
+- **Checked:** twice by a separate reviewer, 12 and 11 findings, fixed or stated. The last changes were tested, not reviewed.
+- **Next:** sway, trailer and shell with `interior/masses.csv`; CAD from `interior/cad_blocks.csv`; mock-up of stairs, bath and work table.
+- **Files:** `reports/gate-2/interior.md`, `interior/`, `tests/test_interior.py`.
 
 ## CAD route (2026-12-24)
 
@@ -24,6 +51,19 @@
 - **Files:** `cad/route/README.md`, `cad/parity/test-rig/`, `decisions/DEC-026.md`, `tests/test_cad_route.py`.
 - **Checked:** by a separate reviewer, 12 findings, most fixed, the rest listed in DEC-026. The fixes were tested, not reviewed again.
 
+## Loose CAD parts (2026-12-24)
+
+- **Result:** 38 equipment and 86 joint part numbers drawn as separate parts, not placed. They match in FreeCAD, STEP and Blender, no clashes. Most equipment is an outline that reserves space, not a design.
+- **Weights:** mostly typed from the list, so agreement proves little. Angles by volume: 70.6 kg against 73.5 in the study.
+- **Fixed:** the CAD build failed in fresh checkouts because it wrote over read-only files. It now builds in a scratch folder; `--release` takes the locks and replaces the files in `cad/`.
+- **Not drawn:** power bay, solar controllers, and every part without an agreed size, listed in `cad/route/equipment.yaml`.
+- **Conflicts found:** the outdoor climate units need about 406 mm of depth, the plan gives 330; the greywater tank is too light or holds too little once insulated.
+- **To be updated:** waste tank 120 L, outside screens, bed fan, alarm battery, power bay place.
+- **Unproven:** Onshape has not run.
+- **Checked:** by a separate reviewer, 10 findings, fixed or stated; the fixes were tested, not reviewed again.
+- **Next:** agreed sizes for the listed parts; the house itself waits for the trailer choice.
+- **Files:** `reports/gate-2/equipment-cad.md`, `cad/route/models/equipment.py`, `joints.py`, `cad/parts/`, `tests/test_equipment_cad.py`.
+
 ## Where the design stands
 
 The points marked *old trailer* must be shown again for the gooseneck.
@@ -31,7 +71,7 @@ The points marked *old trailer* must be shown again for the gooseneck.
 See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 10.
 
 - *Old trailer:* floor plan B, front bath (DEC-013, DEC-014), see `reports/gate-1/layout.md`.
-- **Limit 12,500 lb (5,670 kg) with everything aboard (DEC-019). Likely 5,160 kg on the gooseneck: 9.0% margin, 57 kg short of the 10% rule.** The food and electrical drafts would make that about 170 kg. No frame has been checked in detail for this weight (`chassis.design_mass` is still the old frame's 4,536 kg). Nothing has been weighed.
+- **Limit 12,500 lb (5,670 kg) with everything aboard (DEC-019). Likely 5,368 kg on the present gooseneck: 5.3% margin, 265 kg over the 10% rule (DEC-028).** No frame has been checked in detail for this weight (`chassis.design_mass` is still the old frame's 4,536 kg). Nothing has been weighed.
 - **No safe second way out of the raised bed is known yet** (SYS-011).
 - Axles about 5.83 m behind the pin for 19% on the hitch, 980 kg. Set them after weighing.
 - Hot water needs 2.2 kWh/day, 1.3 more than the moisture and crop results below assume. `garden/crop_optimizer.py` reads the live file, so its next run will show less harvest.
@@ -65,6 +105,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Failure analysis, five points:** acted on in the report: water pump, smoke sensors, bay fans, hot-water tank, alarm battery.
 - **Bay above the dosing machine:** fits only if 957 x 520 x 980 mm is free after lining. No chemicals stored below it.
 - **Not met:** 72 hours without sun (SYS-003). In January in Minneapolis the strict mode with the backup heater holds in 19% of stretches, 23% with loads moved, and never with an aged battery. A last step for people only, tanks drained, lasts 66 hours aged as drawn, about 77 once both halves charge the diesel heater's battery, and only from 94% charge. The requirement needs a decision.
+
 - **Weight:** 147 kg against 116 budgeted. That leaves the gooseneck house 88 kg short of the 10% rule instead of 57.
 - **For more food:** four more ground panels, about 69 kg, bring 16 to 27 points more crop light. Two more battery packs, 105 kg, bring 0 to 2.
 - **Unproven:** every load, pack resistance, fuse curves, wire lengths on the gooseneck, codes unread. `params/th01.yaml` is not changed; proposed values are in the report.
@@ -73,9 +114,17 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Files:** `reports/gate-1/electrical.md`, `decisions/DEC-024.md`, `electronics/power/`, `tests/test_power.py`.
 - **Checked:** by a separate reviewer twice, 12 and 8 findings, acted on or stated. The last corrections and the locker study were tested, not reviewed again.
 
+## First failure analysis (Gate 3 work, 2026-12-24)
+
+- **Result:** SYS-006 is not met. 106 failures in water, power, climate and controls: at least 57 can alone hurt somebody or stop something people need, 17 could not be judged. Worst pattern: house power goes off at night, the air stops and nobody is woken.
+- **Files:** `reports/gate-3/failure-analysis.md`, `safety/fmea.csv`, `tests/test_fmea.py`.
+- **Reviewed once** by someone else, as were the newer safety rules (27 findings, 8 critical); the corrections were not reviewed again. The burner must never restart by itself after a carbon monoxide alarm.
+- **Next:** each thread takes the dangers without a fix, listed at the top of the report.
+- **Unproven:** all scores are judgement. Much rests on drafts of the power, control and layout designs. Trailer, frame and shell are left out until the trailer is chosen.
+
 ## New weight limit and Gate 1 close-out (job 6, 2026-12-24)
 
-- **Result:** go, with conditions; the 10% weight test is not met, and the part on weight is provisional until the reworked figure is in. 59 requirements (18 top-level, 41 safety and legal), each with a pass limit, proof and owner. 47 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 8 partly, 15 are not met.
+- **Result:** go, with conditions; the 10% weight test is not met. 66 requirements (18 top-level, 48 safety and legal), each with a pass limit, proof and owner. 65 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 20 are not met.
 - **Law above 10,000 lb:** no federal commercial licence for private trips, but some states want a special one (California above 10,000 lb). A rear guard and reflective tape come in, unless the house counts as living quarters. A bumper hitch stops at about 10,000 lb with the present 1,100 lb limit. A gooseneck needs a heavier truck.
 - **Files:** `reports/gate-1/closing.md`, `decisions/DEC-019.md`, `requirements/`, `safety/`, `reports/gate-1/legal-path.md`, `tests/test_requirements.py`.
 - **Checked:** by a separate reviewer, 15 findings, acted on. A second check of the corrections and the gooseneck values made 8 more, also acted on.
@@ -94,7 +143,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Result (DEC-029):** two small 115 V units, one for the rooms and one for the garden, and the dehumidifier stays. About +15 kg. Fallback: one unit with a plate exchanger, about -20 kg, warmer garden, no spare.
 - **One unit lost:** with garden doors open and a fan, a Phoenix July peaks at 34 °C in the rooms, against 49 with no cooling.
 - **Deep cold:** the units stop at -25 °C, so the backup heater is needed in Minneapolis even when both work.
-- **Proposed shared number, not entered:** climate line 132 to 147 kg.
+- **Shared number, entered in revision 11:** climate line 132 to 147 kg, likely house 5,175 kg.
 - **Unproven:** exact models, control by the room's sensor, refrigerant in a small closed garden, a wall unit in damp air.
 - **Files:** `reports/gate-1/climate-units.md`, `sim/moisture/units.py`, `sim/moisture/unit_lost.py`.
 
@@ -203,7 +252,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Gooseneck sway (2026-12-24, supports DEC-020)
 
-- **Result:** with 19% of the weight planned on the hitch, the 8.6 m gooseneck passes the sway test at 88 km/h, also at 12,500 lb. 17% is a sound lowest share at 88 km/h if at most 100 kg travels over the truck and spare weight stays on the lower floor. 105 km/h is not supported.
+- **Result:** with 19% of the weight planned on the hitch, the 8.6 m gooseneck passes the sway test at 88 km/h, also at 12,500 lb. 17% was found a sound lowest share at 88 km/h, since raised to 18% by later runs in review, if at most 100 kg travels over the truck and spare weight stays on the lower floor. 105 km/h is not supported.
 - **Files:** `reports/gate-1/gooseneck-sway.md`, `sim/towing/gooseneck.yaml`, `gooseneck.py`, `gooseneck_gate.py`, `tests/test_gooseneck_sway.py`.
 - **Checked:** two hand models, the old bumper-pull numbers, and a separate reviewer with a model of their own; 7 findings, acted on and tested, not reviewed again.
 - **Unproven:** tyre stiffness, trailer springs, truck and places are assumed. Locked wheels in a turn swing the house out or fold the pair, so brakes need their own study.
