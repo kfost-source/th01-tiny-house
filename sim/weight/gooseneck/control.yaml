@@ -34,7 +34,7 @@ items:
   battery box heating and stone guard: [electrical, 12, ASSUMED, "draw it in CAD", all, ["Battery box heating and stone guard"]]
   fire barrier: [electrical, 25, "ASSUMED; 10 mm fire board would be about 50 kg, a ceramic blanket about 25", "choose blanket or board against a battery fire", all, ["Fire barrier over the battery and around the power bay"]]
   "inverters, controllers, chargers, converters": [electrical, 50, SOURCED, "nothing", all, ["power equipment: inverters, controllers, chargers, converters"]]
-  "cables, fuses, boxes, rack": [electrical, 108, "CALCULATED cable schedule, rest ASSUMED", "cable routes from CAD; maker's sheets for fuses and boxes", scaled, ["power equipment: cables, fuses, boxes, rack"]]
+  "cables, fuses, boxes, rack, solar safety parts, plug-in heater": [electrical, 120.5, "CALCULATED cable schedule, rest ASSUMED", "cable routes from CAD; maker's sheets for fuses and boxes", scaled, ["power equipment: cables, fuses, boxes, rack"]]
   roof panels and mounts: [electrical, 84, "panels SOURCED, mounts ASSUMED", "choose the mount", all, ["roof panels and mounts"]]
   ground panels with backing: [electrical, 110, "panels SOURCED, backing ASSUMED", "build and weigh one ground panel", all, ["ground panels: eight panels with backing"]]
   ground panel anchors and straps: [electrical, 15, ASSUMED, "wind check, then maker's sheets", all, ["Ground panel anchors and road straps"]]
@@ -44,7 +44,8 @@ items:
   dehumidifier: [climate, 25, SOURCED, "nothing", all, ["climate machines: dehumidifier"]]
   "ducts, fans, air exchanger, mounts": [climate, 56, ASSUMED, "duct routes from CAD; maker's sheet for the exchanger", scaled, ["climate machines: ducts, fans, exchanger, mounts"]]
   diesel heater with 5 L of fuel: [climate, 26, "part SOURCED", "maker's sheets for housing, tank and battery", all, ["Backup diesel heater with housing, exhaust, own battery and 5 L of fuel"]]
-  "tanks, pumps, pipes, filters, heater": [water, 143, "part SOURCED, tanks and pipes ASSUMED", "maker's sheets for tanks; pipe routes from CAD; try how much water stays after draining", all, ["water parts, newer count"]]
+  second empty diesel can: [climate, 2, ASSUMED, "weigh a can", all, ["two empty 10 L diesel cans, one counted"]]
+  "tanks, pumps, pipes, filters, heater": [water, 144.4, "part SOURCED, tanks and pipes ASSUMED", "maker's sheets for tanks; pipe routes from CAD; try how much water stays after draining", all, ["water parts, newer count", "waste tank 120 instead of 100 L"]]
   heated covers for two tanks: [water, 12, ASSUMED, "draw them in CAD", all, ["Heated covers for the two tanks under the floor"]]
   drip barrier and pipe insulation: [water, 6, ASSUMED, "draw them in CAD", all, ["Drip barrier and pipe insulation under the floor"]]
   baffle in the drinking tank: [water, 3, ASSUMED, "maker's sheet", all, ["Baffle in the drinking tank"]]
@@ -69,4 +70,4 @@ items:
   belongings: [Kurt, 270, "a rule: 270 kg for two", "weigh what you would really take", all, []]
 blocks:                                                # kept together in the odds: one guess for all of them, 60 to 150%. The interior list names the parts
   trailer extras: [interior and shell, "ASSUMED, one shared guess of 60 to 150%", "draw them in CAD, the rear guard (35 kg) first", gooseneck mostly]
-settled: ["firmer weight, shell", "firmer weight, windows and door", "firmer weight, interior parts", "chassis, up to 1330 kg", "wet straw of two mushroom batches", "mushroom straw dry on the road"]     # corrections already inside the likely weights above
+settled: ["firmer weight, shell", "firmer weight, windows and door", "firmer weight, interior parts", "chassis, up to 1330 kg", "power_wiring, up to 170.5 kg", "wet straw of two mushroom batches", "mushroom straw dry on the road"]     # corrections already inside the likely weights above

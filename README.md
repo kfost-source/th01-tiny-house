@@ -9,7 +9,7 @@ TH-01 is an open design for one towable, highly automated tiny house for two peo
 
 ## What we know so far
 
-- The first mass budget adds up to 4,030 kg ready to tow. Our own recalculation gives 4,114 kg, a margin of 9.3% (CALCULATED from ASSUMED inputs). With the floor plan, a sized chassis, small items and the weight savings it is now 4,368 kg. That was the first, bumper-pull trailer under a 10,000 lb limit. The limit is now 12,500 lb and the trailer a gooseneck: likely 5,160 kg, a margin of 9.0%, 57 kg short of the 10% goal.
+- The first mass budget adds up to 4,030 kg ready to tow. Our own recalculation gives 4,114 kg, a margin of 9.3% (CALCULATED from ASSUMED inputs). With the floor plan, a sized chassis, small items and the weight savings it is now 4,368 kg. That was the first, bumper-pull trailer under a 10,000 lb limit. The limit is now 12,500 lb and the trailer a gooseneck: likely 5,368 kg, a margin of 5.3% against a goal of 10%. A shorter gooseneck (9.0%) and a normal trailer with an 8.0 m body (12.4%) are the other two candidates.
 - The planned 7 kW of solar does not fit. Five roof panels and eight loose ground panels give about 5.6 kW beside the 2 m² skylight.
 - Daylight lights the room easily, even without the skylight. The plants get far less sun than first assumed, so lamps do most of the work.
 - 6 m² of garden gives at most about 660 g of food a day on assumed yields, short of the 800 g target. About 8 m² could reach it in the best months, but only by venting the garden and losing its water, or with more solar power.

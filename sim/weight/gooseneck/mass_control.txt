@@ -1,7 +1,7 @@
-64 items, likely 5368 kg, mean 5469, 10 to 90% about 331 kg wide; goal 5103, limit 5670
-share of the spread: chassis 45%, one error common to all weights (1.5%, ASSUMED) 39%, the other 63 items 16%
+65 items, likely 5383 kg, mean 5485, 10 to 90% about 332 kg wide; goal 5103, limit 5670
+share of the spread: chassis 45%, one error common to all weights (1.5%, ASSUMED) 39%, the other 64 items 16%
    item                                              owner                  low  likely  high  share  narrows  leans
- 1 chassis                                           trailer               1250    1370  1540  45.1%  85.7 kg  +19.8
+ 1 chassis                                           trailer               1250    1370  1540  45.0%  85.6 kg  +19.8
  2 trailer extras                                    interior and shell      86     143   214   4.1%   6.9 kg   +4.8
      chemical box                                    interior and shell       1       2     3   one guess with the row above
      winter fuel can                                 interior and shell       1       1     2   one guess with the row above
@@ -23,14 +23,14 @@ share of the spread: chassis 45%, one error common to all weights (1.5%, ASSUMED
  6 frames round openings                             shell                   50      71   100   0.6%   1.0 kg   +2.7
  7 hard points, plates, sealant, trim                shell                   29      47    76   0.6%   0.9 kg   +3.7
  8 extra neck steel if the shell may not help        trailer                  0       0    40   0.5%   0.9 kg  +13.3
- 9 cables, fuses, boxes, rack                        electrical              88     108   134   0.5%   0.9 kg   +2.0
+ 9 cables, fuses, boxes, rack, solar safety parts, plug-in heaterelectrical             100     120   146   0.5%   0.9 kg   +2.0
 10 interior parts nobody has listed                  interior                 0      20    45   0.5%   0.8 kg   +1.7
 11 window glass                                      shell                  171     196   215   0.5%   0.8 kg   -1.6
 12 skins and foam                                    shell                  782     803   824   0.4%   0.7 kg   +0.0
 13 fire barrier                                      electrical              10      25    50   0.4%   0.7 kg   +3.3
 14 coatings, ceiling felt, trim, lamps               interior                30      45    65   0.3%   0.5 kg   +1.7
 15 wet root media                                    garden                  20      35    55   0.3%   0.5 kg   +1.7
-16 tanks, pumps, pipes, filters, heater              water                  124     143   159   0.3%   0.5 kg   -1.0
+16 tanks, pumps, pipes, filters, heater              water                  125     144   160   0.3%   0.5 kg   -0.9
 17 bathroom: shower, basin, toilet, fan              interior                60      74    95   0.3%   0.5 kg   +2.3
 18 ground panels with backing                        electrical             100     110   130   0.2%   0.4 kg   +3.3
 19 window frames, hinges, locks                      shell                   34      48    64   0.2%   0.4 kg   +0.7
@@ -75,13 +75,14 @@ share of the spread: chassis 45%, one error common to all weights (1.5%, ASSUMED
 58 baffle in the drinking tank                       water                    1       3     5   0.0%   0.0 kg   +0.0
 59 tank and pump for caught water                    water                    2       4     6   0.0%   0.0 kg   +0.0
 60 kitchen duct, wall caps, flaps                    interior                 2       3     5   0.0%   0.0 kg   +0.2
-61 battery packs                                     electrical             271     271   271   0.0%   0.0 kg   +0.0
-62 water on the road                                 water                   45      45    45   0.0%   0.0 kg   +0.0
-63 dosing machine                                    garden                 162     162   162   0.0%   0.0 kg   +0.0
-64 belongings                                        Kurt                   270     270   270   0.0%   0.0 kg   +0.0
-the first 10 together: range 331 to 221 kg wide; without the chassis among them 314. Lean of the 10: +59 kg
-everything known, the common error gone too: 0; only the common error left: 206 kg wide
+61 second empty diesel can                           climate                  1       2     3   0.0%   0.0 kg   +0.0
+62 battery packs                                     electrical             271     271   271   0.0%   0.0 kg   +0.0
+63 water on the road                                 water                   45      45    45   0.0%   0.0 kg   +0.0
+64 dosing machine                                    garden                 162     162   162   0.0%   0.0 kg   +0.0
+65 belongings                                        Kurt                   270     270   270   0.0%   0.0 kg   +0.0
+the first 10 together: range 332 to 222 kg wide; without the chassis among them 314. Lean of the 10: +59 kg
+everything known, the common error gone too: 0; only the common error left: 207 kg wide
 known as SOURCED: 656 kg
-known as CALCULATED: 2620 kg
-known as ASSUMED: 1412 kg
+known as CALCULATED: 2633 kg
+known as ASSUMED: 1414 kg
 known as a rule: 315 kg

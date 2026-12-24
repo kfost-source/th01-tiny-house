@@ -6,6 +6,7 @@ import yaml
 HERE = Path(__file__).parent; ROOT = HERE.parent.parent
 I = yaml.safe_load((HERE / "inputs.yaml").read_text(encoding="utf-8")); P = yaml.safe_load((ROOT / "params/th01.yaml").read_text(encoding="utf-8"))
 W = {k: v["value"] for k, v in P["water"].items()}
+COUNTED = yaml.safe_load((ROOT / "reports/gate-1/params-bumper-pull.yaml").read_text(encoding="utf-8"))["water"]["toilet"]["value"]     # flush water already in the moisture study's water figures
 warnings.filterwarnings("ignore", message="Changing the headloss")
 BAR = 10.197; CP = 4186 / 3.6e6     # m of water per bar; kWh per kg and K
 
@@ -83,7 +84,7 @@ def frost():
 
 def tanks():
     sealed = W["shower"] + W["sinks"] + W["drinking"] + W["plants_net"] + W["toilet"] + W["cleaning"]; m = json.loads((ROOT / "sim/moisture/results.json").read_text(encoding="utf-8"))["tanks"]
-    extra = I["old_nutrient_l_week"] / 7 + I["toilet_l_day"] - W["toilet"]; fresh = {k: v + extra for k, v in m["fresh_l_day"].items()}; grey = m["shower_and_basin_l_day"]; waste = m["kitchen_toilet_rinse_l_day"] + extra; k = I["tank_kg_per_l"]; rows = []; a = I["tanks"][0]; h = I["house"]
+    extra = I["old_nutrient_l_week"] / 7 + I["toilet_l_day"] - COUNTED; fresh = {k: v + extra for k, v in m["fresh_l_day"].items()}; grey = m["shower_and_basin_l_day"]; waste = m["kitchen_toilet_rinse_l_day"] + extra; k = I["tank_kg_per_l"]; rows = []; a = I["tanks"][0]; h = I["house"]
     for f, g, w in I["tanks"]:
         kg = (f + g + w - sum(a)) * (k["shell"] + k["straps"]) + (g + w - a[1] - a[2]) * k["frost_cover"]; days = [min(f / fresh["sealed"], g / grey, w / waste), min(f / fresh["vented"], g / grey, w / waste)]
         rows.append(dict(fresh=f, grey=g, waste=w, days_shut=days[0], days_open=days[1], road_empty_extra_kg=kg, road_kg=h["provisional_kg"] + kg, margin_pct=100 * (1 - (h["provisional_kg"] + kg) / h["cap_kg"]),

@@ -3,6 +3,12 @@
  "list_kg": 5259.7,
  "list_sha256": "dd9f3e605f194ab98ca480576d51d01ea5c7a47e665b35246d9f8fc601803571",
  "changes": {
+  "power_wiring, up to 170.5 kg": {
+   "kg": 12.5,
+   "x": 5.65,
+   "hitch_points": -0.04,
+   "take": "add"
+  },
   "chassis, up to 1330 kg": {
    "kg": 80.0,
    "x": 4.08,
@@ -24,7 +30,7 @@
   "firmer weight, interior parts": {
    "kg": 7,
    "x": 4.71,
-   "hitch_points": -0.0,
+   "hitch_points": 0.0,
    "take": "add"
   },
   "angles and glue at the panel edges": {
@@ -43,6 +49,18 @@
    "kg": 4,
    "x": 3.3,
    "hitch_points": 0.02,
+   "take": "add"
+  },
+  "waste tank 120 instead of 100 L": {
+   "kg": 1.4,
+   "x": 2.87,
+   "hitch_points": 0.01,
+   "take": "add"
+  },
+  "two empty 10 L diesel cans, one counted": {
+   "kg": 2,
+   "x": 7.8,
+   "hitch_points": -0.02,
    "take": "add"
   },
   "carbon dioxide alarm": {
@@ -168,104 +186,104 @@
  },
  "steps": {
   "the interior's list": 5259.7,
-  "with newer figures of other threads": 5370.5,
-  "and the food plan": 5402.5,
-  "CHOSEN: with the savings taken now": 5327.5,
-  "then also: neck beams lighter ahead of the corner": 5314.5,
-  "then also: second mushrooms after weighing": 5304.5,
-  "then also: four instead of six roof panels": 5276.5,
-  "then also: no dehumidifier, two climate units dry": 5251.5,
-  "then also: 1 m2 less glass, far side and rear": 5221.5,
-  "then also: 30 kg fewer belongings": 5191.5
+  "with newer figures of other threads": 5386.4,
+  "and the food plan": 5418.4,
+  "CHOSEN: with the savings taken now": 5343.4,
+  "then also: neck beams lighter ahead of the corner": 5330.4,
+  "then also: second mushrooms after weighing": 5320.4,
+  "then also: four instead of six roof panels": 5292.4,
+  "then also: no dehumidifier, two climate units dry": 5267.4,
+  "then also: 1 m2 less glass, far side and rear": 5237.4,
+  "then also: 30 kg fewer belongings": 5207.4
  },
  "odds": {
   "nothing taken out | old range, trailer study": {
-   "likely": 5402.5,
-   "p10": 5260.61338747089,
-   "p50": 5432.7008428921035,
-   "p90": 5614.873897737914,
-   "rule": 0.005315,
-   "next": 0.11835,
-   "limit": 0.95425
+   "likely": 5418.4,
+   "p10": 5276.468555152514,
+   "p50": 5448.279431584007,
+   "p90": 5629.95930956934,
+   "rule": 0.003635,
+   "next": 0.09565,
+   "limit": 0.941995
   },
   "nothing taken out | reworked frame, before its second review": {
-   "likely": 5402.5,
-   "p10": 5368.293451297008,
-   "p50": 5509.689048152721,
-   "p90": 5655.113204836798,
-   "rule": 0.000115,
-   "next": 0.015265,
-   "limit": 0.921065
+   "likely": 5418.4,
+   "p10": 5383.979405328487,
+   "p50": 5525.429266201387,
+   "p90": 5670.817815050133,
+   "rule": 2.5e-05,
+   "next": 0.01034,
+   "limit": 0.898745
   },
   "chosen | old range, trailer study": {
-   "likely": 5327.5,
-   "p10": 5186.3028976396,
-   "p50": 5359.176453350685,
-   "p90": 5539.888420174171,
-   "rule": 0.025795,
-   "next": 0.266605,
-   "limit": 0.98773
+   "likely": 5343.4,
+   "p10": 5202.460079947039,
+   "p50": 5374.175324881102,
+   "p90": 5556.6059899556985,
+   "rule": 0.018945,
+   "next": 0.229405,
+   "limit": 0.98322
   },
   "chosen | reworked frame, before its second review": {
-   "likely": 5327.5,
-   "p10": 5294.368955090953,
-   "p50": 5436.079583509125,
-   "p90": 5580.247161982522,
-   "rule": 0.00103,
-   "next": 0.06949,
-   "limit": 0.98131
+   "likely": 5343.4,
+   "p10": 5310.509971511291,
+   "p50": 5451.061920756314,
+   "p90": 5596.608191046972,
+   "rule": 0.00057,
+   "next": 0.05189,
+   "limit": 0.973325
   },
   "chosen and all candidates | old range, trailer study": {
-   "likely": 5191.5,
-   "p10": 5055.406981057705,
-   "p50": 5225.142138177036,
-   "p90": 5404.660854105133,
-   "rule": 0.181705,
-   "next": 0.634595,
-   "limit": 0.999595
+   "likely": 5207.4,
+   "p10": 5070.3352401601005,
+   "p50": 5240.985224678156,
+   "p90": 5421.328718394545,
+   "rule": 0.151355,
+   "next": 0.590695,
+   "limit": 0.999425
   },
   "chosen and all candidates | reworked frame, before its second review": {
-   "likely": 5191.5,
-   "p10": 5163.430606321011,
-   "p50": 5302.158132423314,
-   "p90": 5444.361838505936,
-   "rule": 0.032145,
-   "next": 0.39555,
-   "limit": 0.999585
+   "likely": 5207.4,
+   "p10": 5178.633761686092,
+   "p50": 5318.267553106529,
+   "p90": 5461.636259242364,
+   "rule": 0.023135,
+   "next": 0.341,
+   "limit": 0.999275
   }
  },
  "states": {
   "ready to tow": {
-   "kg": 5327.5,
-   "share": 0.18999999999999995,
-   "sway": 2.5183164591709657
+   "kg": 5343.4,
+   "share": 0.19000000000000006,
+   "sway": 2.52425405006277
   },
   "drinking and garden water used up": {
-   "kg": 5282.5,
-   "share": 0.1899739092080771,
-   "sway": 2.4992459185743163
+   "kg": 5298.4,
+   "share": 0.18996936666539832,
+   "sway": 2.5051358747718426
   },
   "a tenth of the cargo at the rear wall": {
-   "kg": 5327.5,
-   "share": 0.1875147352786095,
-   "sway": 2.4666603223317507
+   "kg": 5343.4,
+   "share": 0.18752380118953516,
+   "sway": 2.472672078814894
   },
   "NOT ALLOWED drinking tank full": {
-   "kg": 5507.5,
-   "share": 0.18744456531729783,
-   "sway": 2.5653041696540217
+   "kg": 5523.4,
+   "share": 0.1874714372783556,
+   "sway": 2.5715007367648917
   },
   "NOT ALLOWED waste tank full": {
-   "kg": 5427.5,
-   "share": 0.19583501392433722,
-   "sway": 2.590789462631334
+   "kg": 5443.4,
+   "share": 0.19582408027164835,
+   "sway": 2.596693425881888
   },
-  "NOT ALLOWED all tanks full": {
-   "kg": 5882.5,
-   "share": 0.19195377632267818,
-   "sway": 2.7211735868577707
+  "NOT ALLOWED all tanks and two diesel cans full": {
+   "kg": 5935.2,
+   "share": 0.19155092840672872,
+   "sway": 2.715408895204497
   }
  },
- "axle_19": 5.811824759152995,
- "share_planned": 0.19190661210192006
+ "axle_19": 5.815745956589438,
+ "share_planned": 0.19141440186877934
 }
