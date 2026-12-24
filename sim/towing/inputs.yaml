@@ -31,7 +31,7 @@ water:                          # full masses add up to water.parked_total (510 
   garden: {full: 130, x: 5.60, z: 1.40, len: 3.0}
   waste:  {full: 60,  x: 6.00, z: 0.75, len: 0.6}
 cargo: {x: 4.80, z: 1.30, len: 5.0}
-longer_tongue: 0.30             # m. Ball to rear wall is then 8.5 m; the coupler and lights come on top
+longer_tongue: 0.30             # m. Now chosen: shell.body_front_x is 1800. The places above still describe the old 1500 baseline
 longer_tongue_steel: 10         # kg
 cargo_rear_x: 7.80
 cargo_front_x: 1.90

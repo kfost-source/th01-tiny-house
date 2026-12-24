@@ -13,7 +13,7 @@ limits:
   target_mass:      {value: 4080, unit: kg, owner: chief, label: SOURCED, basis: owner target (9000 lb)}
   travel_width:     {value: 2590, unit: mm, max: 2590, owner: compliance, label: SOURCED, basis: US federal width standard}
   travel_height:    {value: 4110, unit: mm, max: 4110, owner: compliance, label: SOURCED, basis: most US states}
-  overall_length:   {value: 8500, unit: mm, max: 8500, owner: chassis, label: ASSUMED}
+  overall_length:   {value: 8600, unit: mm, max: 8600, owner: chassis, label: SOURCED, basis: "owner decision DEC-012, 2026-12-24; front of the coupler to the rearmost light or trim"}
   tongue_fraction_min: {value: 0.11, unit: "-", owner: chassis, label: ASSUMED}
   tongue_fraction_max: {value: 0.12, unit: "-", owner: chassis, label: ASSUMED}
   mass_margin_pdr:  {value: 0.10, unit: "-", owner: chief, label: SOURCED, basis: owner brief}
@@ -22,7 +22,7 @@ shell:
   body_length:      {value: 6700, unit: mm, owner: structures, label: ASSUMED}
   body_width:       {value: 2550, unit: mm, max: 2590, owner: structures, label: ASSUMED}
   wall_height:      {value: 2700, unit: mm, owner: structures, label: ASSUMED}
-  body_front_x:     {value: 1500, unit: mm, owner: chassis, label: ASSUMED, basis: distance from hitch ball to body}
+  body_front_x:     {value: 1800, unit: mm, owner: chassis, label: ASSUMED, basis: "distance from hitch ball to body; longer tongue against sway, DEC-012"}
   wall_core:        {value: 75, unit: mm, owner: building_physics, label: ASSUMED, basis: brief example; see gap C-03}
   wall_skin:        {value: 1.5, unit: mm, owner: structures, label: ASSUMED}
   opaque_area:      {value: 75, unit: m2, owner: building_physics, label: ASSUMED}

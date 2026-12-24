@@ -10,7 +10,7 @@ Where do the axles go, does the tongue load stay in its limits for three water a
 
 - **The baseline layout fails the sway test at 105 km/h (65 mph) and passes at 88 km/h (55 mph).** Loaded as planned, 10.5% of the swing is left after three cycles at 105, and 2.1% at 88 (SIMULATED). The limit is 5%.
 - **A tongue 0.3 m longer helps a lot but leaves little margin at 105.** The planned load then leaves 3.5% at 105, but 10% of the cargo at the rear wall already leaves 5.1%. At 88 all but the grossly wrong loads leave 1.4% or less (SIMULATED).
-- **That length does not fit yet.** Ball to rear wall becomes exactly 8.5 m, and the coupler and rear lights add more, perhaps 0.1 m (ASSUMED). The 8.5 m limit is itself an assumption, so either it moves a little or the body loses that length.
+- **The length is settled.** The owner accepted 8.6 m overall. Ball to rear wall is 8.5 m, which leaves 100 mm in total for the coupler and the rear lights (ASSUMED enough, to be checked on the chosen parts).
 - **With uncertain inputs, 105 km/h is still not proven.** Over the guessed input ranges, 71% of combinations meet the limit at 105 with the longer tongue and the planned load, and 99% at 88 (CALCULATED, share of guesses, not a probability). Plan for 88 km/h until tyres and the finished house are measured.
 - **Put the axle centre where the loaded tongue is 11.8%**: 5.32 m behind the ball now, 5.65 m with the longer tongue (CALCULATED, ±0.17 m for a balance point that is off by 0.15 m).
 - **All cargo at the rear wall is dangerous.** The tongue falls to 8.0%, and at 105 km/h the swing grows until wheels lift (SIMULATED). The longer tongue does not cure this. Towing must be blocked when the measured tongue load is too low: under 11% on the baseline, under 10% with the longer tongue and 88 km/h.
@@ -67,7 +67,7 @@ Baseline geometry, axle at 5.32 m. "Left" is the share of the swing after three 
 | Option | A | B | U1 | U2 | Cost |
 | --- | --- | --- | --- | --- | --- |
 | Baseline | 101 | 99 | 97 | 76 | Lower speed limit |
-| **Tongue 0.3 m longer (chosen)** | 112 | 110 | 108 | 83 | Uses all spare length and more, 10 kg (ASSUMED) |
+| **Tongue 0.3 m longer (chosen)** | 112 | 110 | 108 | 83 | Overall length 8.6 m, 10 kg (ASSUMED) |
 | Tyres 25% stiffer | 115 | 113 | 111 | 85 | Needs tyre data that we do not have |
 | Tongue share 13% | 111 | 108 | 107 | 82 | 1,155 lb: over the Cybertruck limit |
 | Longer tongue and stiffer tyres | 129 | 126 | 124 | 93 | Both of the above |
@@ -151,7 +151,7 @@ Bold is a fail.
 
 | Action | Owner role |
 | --- | --- |
-| Say what the 8.5 m is measured between, find the missing length, then set `body_front_x` to 1,800 mm in `params/th01.yaml` once the running studies are merged (DEC-012) | Chassis |
+| Choose a coupler and rear lights that fit in the 100 mm left of the 8.6 m overall length | Chassis |
 | Get side-stiffness data for the chosen trailer tyre | Chassis |
 | Repeat with the real layout and CAD masses | Chassis, CAD |
 | Read the Rivian and GM owner manuals, trim by trim | Chassis |
