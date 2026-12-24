@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Look of each finish ID in Blender, tied to its engineering material. All values ASSUMED placeholders: replace with measured or supplier values, and name the source, before any realistic picture.
+FIN-SKIN-WHITE:  {material: skin,      color: [0.80, 0.80, 0.77], roughness: 0.45, metallic: 0.0, label: ASSUMED}
+FIN-CORE-RAW:    {material: core,      color: [0.35, 0.55, 0.70], roughness: 0.90, metallic: 0.0, label: ASSUMED}
+FIN-ALU-MILL:    {material: aluminium, color: [0.77, 0.78, 0.78], roughness: 0.35, metallic: 1.0, label: ASSUMED}
+FIN-STEEL-ZINC:  {material: steel,     color: [0.60, 0.61, 0.62], roughness: 0.40, metallic: 1.0, label: ASSUMED}

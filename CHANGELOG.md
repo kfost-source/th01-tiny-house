@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- CAD route (DEC-026): `cad/route/` builds a FreeCAD master, STEP AP242 and a Blender twin from `params/th01.yaml`, then checks that they match, looks for clashes and adds up the mass. Proven on test parts with 20 planted faults. The Onshape part is written but has never run.
 - Trailer type chosen for the new limit (DEC-020): gooseneck with a bed area over the truck, 8.6 m. Likely 5,160 kg, 57 kg short of the 10% rule. Study of five trailers in `sim/gooseneck/`. `params/th01.yaml` is not changed yet. Nobody outside is contacted during design.
 - Weight limit raised from 10,000 to 12,500 lb by the owner (DEC-019), `params/th01.yaml` revision 9. The drawn frame stays checked to 4,536 kg only, now its own number (`chassis.design_mass`), and the mass roll-up reports both.
 - Axle mount, frame joints and battery tray designed (DEC-018), `params/th01.yaml` revision 8: axles hang from the side of the rail on flexible steel plates, stronger axle tube, load range F tyres, heater exhaust drawn. Chassis 716 to 775 kg, likely weight 4,368 kg, margin 3.7%, axles at 5.64 m. Battery box walls 38 mm.
