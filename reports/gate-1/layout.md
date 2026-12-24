@@ -142,6 +142,8 @@ No part is designed; these are blocks that reserve space. Frame rails, axle tube
 
 ## What the chassis must respect
 
+The chassis is now sized and drawn: `reports/gate-1/chassis.md`. Its numbers replace the frame, axle and tongue figures in this report.
+
 - Draw it for 4,536 kg. Tongue load 1,090 lb at most as planned, never over 1,100 lb or under 10%.
 - Axle centre 5.68 m behind the ball for the budget weight, 5.65 m likely, 5.63 m at the cap. The mount moves 100 mm forward and 200 mm back.
 - Rails at least 1.5 m apart inside, with 25 mm free to every box. Between rail and tyre space there are only 93 mm for rail and spring.

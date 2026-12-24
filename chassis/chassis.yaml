@@ -1,0 +1,87 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inputs of the chassis study only. Shared numbers come from params/th01.yaml, places from layout/layouts.yaml.
+# x = mm behind the hitch ball. Everything is ASSUMED unless a line says otherwise.
+loads:
+  shock: 3.0                     # brief 4.1 and VT-02
+  safety_yield: 1.5              # brief VT-02
+  uneven_rails: 1.10             # one rail may carry this much more than half; checked later in the 3D frame model
+  axle_share: [0.40, 0.50, 0.60] # share of the front axle: torsion axles do not equalise
+  axle_shift: [-50, 0, 50]       # mm around the place that gives the wanted tongue load
+fatigue:
+  km: 80000                      # brief VT-03
+  life_factor: 3                 # brief VT-03
+  km_h: 70
+  hz: 2.5                        # body bounce
+  rms_g: {low: 0.14, used: 0.20, high: 0.30}   # published truck trailer beds 0.08 to 0.14 g rms (OSTI 548620, search summary only); light trailers ride harder
+materials:                       # N/mm2, kg/m3. Handbook values from memory, not opened: ASSUMED
+  steel:     {fy: 345, E: 210000, rho: 7850}   # hot-rolled or tube, 50 ksi
+  aluminium: {fy: 240, E: 69000, rho: 2700}    # 6061-T6 away from welds; about 105 to 115 at a weld
+fatigue_details:                 # allowed stress range S at N cycles: S = C * (ref / N)^(1/m)
+  steel, welded cross-member on the flange: {C: 80, ref: 2000000, m: 3}       # detail class 80, EN 1993-1-9; 80 for a welded transverse stiffener SOURCED from guidance GN 2.12
+  steel, no weld on the flange:   {C: 125, ref: 2000000, m: 3}
+  aluminium, plain flange, holes only in the web: {C: 665, ref: 1.0, m: 6.85, ksi: 96.5}   # Aluminum Design Manual class A
+  aluminium, bolt holes in the flange:            {C: 896, ref: 1.0, m: 4.84, ksi: 130}    # class B
+rails:                           # d depth, b flange, tf, tw in mm; kind channel or beam or tube
+  steel 8 in beam, 10 lb/ft:      {mat: steel, kind: beam, d: 200, b: 100, tf: 5.2, tw: 4.3}
+  steel 8 in beam, 13 lb/ft:      {mat: steel, kind: beam, d: 203, b: 102, tf: 6.5, tw: 5.8}
+  steel 10 in junior beam, 9 lb/ft: {mat: steel, kind: beam, d: 254, b: 68, tf: 5.2, tw: 4.0}
+  steel tube 8x3x3/16 in:         {mat: steel, kind: tube, d: 203, b: 76, tf: 4.4, tw: 4.4}
+  aluminium 8 in channel, 5.8 lb/ft: {mat: aluminium, kind: channel, d: 203, b: 89, tf: 11.9, tw: 6.4}
+  aluminium 10 in channel, 6.1 lb/ft: {mat: aluminium, kind: channel, d: 254, b: 89, tf: 10.4, tw: 6.35}
+parts:                           # kg/m or kg each. [count, length m, {option: [low, likely, high]}]; "rail" and "leg" weights come from the sections above
+  options:
+    aluminium, bolted:   {rail: "aluminium 10 in channel, 6.1 lb/ft", leg: "aluminium 8 in channel, 5.8 lb/ft", cross: 3.93, joints: 0.10}  # 5 in channel; share of the metal for bolts, small brackets, isolation
+    steel, lightest beam, bolted: {rail: "steel 8 in beam, 10 lb/ft", leg: "steel 8 in beam, 10 lb/ft", cross: 6.5, joints: 0.10}
+    steel, usual welded trailer:  {rail: "steel 8 in beam, 13 lb/ft", leg: "steel 8 in beam, 13 lb/ft", cross: 8.0, joints: 0.07}
+  rail_m: [2, 6.70]
+  leg_m: [2, 2.75]               # A-shaped tongue from the coupler to the rails behind the bathroom floor's front half
+  cross_m: [7, 1.50]             # front (a pair), end of the tongue legs, two between the boxes, two at the rear
+  outrigger_m: [8, 0.34]
+  battery_beam_m: [1, 1.95]      # carries the walkway side of the battery box between two cross-members
+  fixed:                         # kg in all: low, likely, high
+    battery slings and tank cradles: [12, 18, 28]
+    plates on the rail webs, tongue packers and gussets: [12, 16, 24]
+    axle slide plates and saddles, both sides: [14, 20, 30]
+    coupler and nose plates: [12, 18, 24]
+    chains and breakaway: [5, 6, 8]
+    tongue jack: [7, 11, 18]     # 14 lb is a listed low
+    four parked jacks and mounts: [22, 27, 45]   # 23 lb a pair for a listed 5,000 lb scissor jack; high end is a motor-driven set
+    rear light bar, tie-down lugs, cooling-unit shelf: [9, 14, 20]
+  running:                       # kg in all
+    two 6,000 lb torsion axles with brakes: [208, 235, 260]     # a 5,200 lb one is listed at 230 lb ship weight (Northern Tool 129296); 30 lb more for this size ASSUMED
+    four wheels with tyres: [78, 82, 100]        # 45 lb each, seller's figure for ST225/75R15 on aluminium
+    spare wheel and carrier: [0, 0, 28]          # about 24 kg, carried in the truck, DEC-015
+    nuts, hub sensors, brake wiring: [3, 5, 8]
+frame:                           # the chosen frame, option "aluminium, bolted". x behind the ball, y from the centre line (minus = sun side), z above the road. Channels: web side given by "open"
+  top: 700                       # underside of the floor, so top of rails and cross-members
+  rail: {sec: C10, inside: 750, x: [1800, 8480]}                       # webs face the boxes, flanges point outward
+  leg: {sec: C8, x: [330, 3100], y: [95, 745], top: 573}               # passes under the front cross-members, bolted to the rail web at its end
+  cross:                         # centre x, section, two back to back or one
+    front: {x: 1845, sec: C5, n: 2}
+    legs end: {x: 3130, sec: C5, n: 1}
+    ahead of the axles: {x: 5060, sec: C5, n: 1}
+    behind the axles: {x: 6150, sec: C5, n: 1}
+    behind the waste tank: {x: 7260, sec: C5, n: 1}
+    rear: {x: 8450, sec: C5, n: 1}
+  battery_beam: {sec: C5, y: -150, x: [3130, 5060]}
+  outrigger: {sec: C5, x: [1845, 4640, 6790, 8450], reach: 1190}       # clear of the wheel opening for every axle place
+  sections:                      # aluminium 6061-T6 channels, mm. Weight per foot of C10 confirmed at 6.136 lb by a seller's list; other sizes ASSUMED
+    C10: {d: 254, b: 89, tf: 10.4, tw: 6.35, kind: channel}
+    C8:  {d: 203, b: 89, tf: 11.9, tw: 6.4, kind: channel}
+    C5:  {d: 127, b: 57, tf: 8.1, tw: 4.8, kind: channel}
+  slide: {x: [4850, 6300], t: 16}  # plate under each rail with the hole rows that let the axles move
+  cleat: {t: 10, half: 60, bracket: 140}      # plates on the rail web at every cross-member and axle bracket
+  tube: {I: 1200000, half: 38, z: 360}       # axle tube, steel, 76 mm square, mm4
+ball_z: 500
+wheel:
+  z: 345                         # wheel centre above the road, loaded
+  y: 1010                        # tyre centre from the centre line, track 2,020
+  tyre: [720, 225]               # diameter, width
+  rate: 160                      # N/mm at each wheel, 2 Hz ride, as in sim/towing
+  arm: 150                       # tube ahead of the wheel centre
+cases:                           # brief VT-02, each with 1 g down except the shock
+  shock 3 g: {up: 3.0}
+  braking 0.8 g: {up: 1.0, brake: 0.8}
+  side 0.5 g: {up: 1.0, side: 0.5}
+  one wheel 100 mm up: {up: 1.0, lift: 100}      # height ASSUMED
+  parked on four jacks, tanks full: {up: 1.0, jacks: [2300, 7700]}

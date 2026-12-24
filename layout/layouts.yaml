@@ -123,8 +123,8 @@ bath:
 
 # Masses with no box of their own: [kg, x, z, spread over mm].  x "axle" and "body" as in sim/towing.
 spread:
-  chassis frame:    {line: chassis, kg: 382, ball_x: 4.55, z: 0.55, len: 7.8}
-  running gear:     {line: chassis, kg: 248, ball_x: axle, z: 0.40, len: 0.9}
+  chassis frame:    {line: chassis, kg: 394, ball_x: 4.15, z: 0.55, len: 7.8}     # bolted aluminium, DEC-015, chassis/mass.json; centre from the 3D model plus coupler and jacks
+  running gear:     {line: chassis, kg: 322, ball_x: axle, z: 0.40, len: 0.9}
   shell:            {line: shell, kg: 956, ball_x: 5.15, z: 2.05, len: box}
   glass and door:   {line: windows_doors, kg: 280, ball_x: 4.90, z: 2.40, len: box}
   roof panels:      {line: solar, kg: 70, ball_x: 5.15, z: 3.45, len: 6.2}
@@ -149,7 +149,7 @@ wheel:                                  # tyre space, ASSUMED ST225/75R15 on two
 under_floor:                            # space the frame and running gear need; ASSUMED until the chassis is drawn
   rails_inside: 1500                    # clear width between the frame rails
   rail_gap: 25                          # from a rail to any box, for flanges and brackets
-  adjust: [100, 200]                    # how far the axles can be moved forward and back, mm, DEC-012
+  adjust: [60, 240]                     # how far the axles can be moved forward and back, mm, DEC-012
   gap: 900                              # between the two axles
   tube: 80                              # axle tube, square or round
   tube_ahead: 150                       # a torsion axle carries its tube up to this far ahead of the wheel centre; a leaf-sprung one carries it at 0

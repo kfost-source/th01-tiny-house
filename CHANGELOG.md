@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Chassis sized and drawn (DEC-015): `chassis/`, `cad/chassis/chassis.step`, `reports/gate-1/chassis.md`. Chassis line 630 to 716 kg, `params/th01.yaml` revision 5. Likely margin 0.4%. Joints and axle mount are not shown.
 - Battery moved beside the walkway and inverter bay to mid-house (DEC-014). 21 uncounted weight items estimated: likely margin 2.3%. Axle range, battery pack fit and wheel covers are now checked.
 - Floor plan B, front bath (DEC-013): `layout/`, 3D space model, sway and daylight rerun with real places, `params/th01.yaml` revision 4. `sim/towing/dosing_machine.py` runs on the live numbers again.
 - Gate 0: requirements, parameter file, budgets recalculated, 21 conflicts and gaps, risk register, hazard list, dosing machine interface sheet, first decisions, tool checks and Gate 1 plan.
