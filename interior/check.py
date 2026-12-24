@@ -202,11 +202,11 @@ def check(name, length=None):
     vi, tr = c["vines"], c["trays"]; sh = b["stacked shelves"]; q = sh["box"]; one = (q[1] - q[0]) * (q[3] - q[2] - 40) / 1e6; gr = r["growing_m2"] = dict(sun_wall=round((vi[1] - vi[0]) * (vi[4] - vi[3]) / 1e6, 2), root_trays=round((tr[1] - tr[0]) * (tr[3] - tr[2]) / 1e6, 2), shelves=round((sh["tiers"] - 1) * one, 2), microgreens=round(one, 2))
     for k, z in gr.items():
         if z < P["garden"]["zones"][k]["area"]["value"] - .011: bad.append(f"{k} only {z} m2")
-    p = b["power bay"]; q, h, m = p["box"], p["open"], b["dosing machine"]["box"]; r["power_bay"] = dict(inside=[q[1] - q[0] - 40, q[3] - q[2] - 40, q[5] - q[4] - 40], opening=[h[1] - h[0], h[3] - h[2]], opening_above_road_m=[round((z + E["floor"]) / 1000, 2) for z in h[2:]], over_the_machine=q[4] - m[5], strip_to_window=min([h[0] - g[2] for g in c["glass"] if g[0] == "far" and g[2] <= h[0]] + [g[1] - h[1] for g in c["glass"] if g[0] == "far" and g[1] >= h[1]] + [n - h[1]]))
+    p = b["power bay"]; q, h, m = p["box"], p["open"], b["dosing machine"]["box"]; r["power_bay"] = dict(clear_after_lining=[q[1] - q[0] - 108, q[3] - q[2] - 90, q[5] - q[4] - 100], opening=[h[1] - h[0], h[3] - h[2]], opening_above_road_m=[round((z + E["floor"]) / 1000, 2) for z in h[2:]], over_the_machine=q[4] - m[5], strip_to_window=min([h[0] - g[2] for g in c["glass"] if g[0] == "far" and g[2] <= h[0]] + [g[1] - h[1] for g in c["glass"] if g[0] == "far" and g[1] >= h[1]] + [n - h[1]]))
     if r["power_bay"]["strip_to_window"] < Sx["between_openings"]: bad.append("power bay door too near an opening")
     if any(q[0] < C["roof"]["fan"][1] and q[1] > C["roof"]["fan"][0] for _ in "1"): bad.append("roof fan over the power bay")
-    if q[1] - q[0] - 40 < 2 * 148 + 300 + 186 + 100 or q[5] - q[4] - 40 < 3 * 130 + 4 * 100: bad.append("fuses and three small controllers do not fit on the back wall of the power bay")
-    if q[1] - q[0] - 40 < 2 * 148 + 580 or q[3] - q[2] - 40 < 277 + 200 or q[5] - q[4] - 40 < 578 + 200: bad.append("power bay too small for two inverters on its side walls and 580 of back wall")
+    if q[1] - q[0] - 108 < 2 * 148 + 300 + 186 + 100 or q[5] - q[4] - 100 < 3 * 130 + 4 * 100: bad.append("fuses and three small controllers do not fit on the back wall of the power bay")
+    if q[1] - q[0] - 108 < 2 * 148 + 580 or q[3] - q[2] - 90 < 277 + 200 or q[5] - q[4] - 100 < 578 + 200: bad.append("power bay too small for two inverters on its side walls and 580 of back wall")
     s = c["skylight"]; r["roof"] = roof(c)
     fl = (n * W - F0 * W) / 1e6; r["floor_m2"] = round(fl, 1); r["garden_floor_share"] = round(sum((x["box"][1] - x["box"][0]) * (x["box"][3] - x["box"][2]) for x in b.values() if x["kind"] == "garden" and not x.get("later")) / 1e6 / fl, 3)
     for k, x in b.items():

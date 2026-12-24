@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Interior for the gooseneck house (DEC-022): `interior/`, `reports/gate-2/interior.md`. Three plans compared, rear-window plan chosen, likely 5,260 kg. Power equipment moves above the dosing machine, six roof panels. Shared numbers unchanged; values proposed.
 - Two small 115 V climate units instead of one (DEC-029), about +15 kg. Gravity toilet with its own open cup and pump, waste tank 100 L (DEC-023). Shared numbers unchanged; values proposed.
 - CAD route (DEC-026): `cad/route/` builds a FreeCAD master, STEP AP242 and a Blender twin from `params/th01.yaml`, then checks that they match, looks for clashes and adds up the mass. Proven on test parts with 20 planted faults. The Onshape part is written but has never run.
 - Shell joints and dew-point map (DEC-027): `sim/shell-joints/`, `reports/gate-1/shell-joints.md`. Foam to foam with glass-fibre angles; wheel covers, skylight curb and inverter bay need more foam than planned. Shared numbers unchanged.

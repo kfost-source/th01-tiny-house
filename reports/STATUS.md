@@ -12,6 +12,20 @@
 - **Next:** cut weight, interior layout, sway study, 3D frame model of the neck, then CAD. `params/th01.yaml` and the sections below still describe the 10,000 lb bumper-pull.
 - **Files:** `reports/gate-1/gooseneck.md`, `decisions/DEC-020.md`, `sim/gooseneck/`, `tests/test_gooseneck.py`.
 
+## Interior of the gooseneck house (2026-12-24)
+
+- **Chosen (DEC-022): plan A, rear window.** Bed over the truck, bath beside the stairs, garden and kitchen in the middle, table for two to eat and work at a big rear window. Replaces floor plan B.
+- **Likely 5,260 kg (11,596 lb), 157 kg over the 10% rule,** with the 1,250 kg chassis and 158 kg of power equipment in it. Heavy end 5,546 kg. 19.0% on the hitch with axles at 3,390 mm.
+- **Load over the truck 115 kg, aim 100.** The sway thread passed 145, but must run again with these places.
+- **Daylight:** the lower floor is lit well 91% of daytime hours in the worst case, the bed area 84% (50% asked).
+- **Power equipment** sits in a closed bay above the dosing machine, opened only from outside. Daily switches are low outside and at eye level inside.
+- **Missed:** headroom over the top two stairs, 1,802 and 1,590 mm against 1,880.
+- **Provisional:** rear window and power hatch, until the shell work confirms them.
+- **Unproven:** all ways out, legs and fire barrier of the power bay, whether the dosing machine may stand below it, a battery fire with someone in the bath, two people working a full day at the table. No mock-up exists.
+- **Checked:** twice by a separate reviewer, 12 and 11 findings, fixed or stated. The last changes were tested, not reviewed.
+- **Next:** sway, trailer and shell with `interior/masses.csv`; CAD from `interior/cad_blocks.csv`; mock-up of stairs, bath and work table.
+- **Files:** `reports/gate-2/interior.md`, `interior/`, `tests/test_interior.py`.
+
 ## CAD route (2026-12-24)
 
 - **Result:** one command builds a FreeCAD master, a STEP file and a Blender model from the shared numbers, then checks match, clashes and mass (DEC-026). Test parts only; the house is not drawn.

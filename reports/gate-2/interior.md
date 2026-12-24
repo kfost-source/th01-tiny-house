@@ -4,7 +4,7 @@
 
 **Answer: plan A, "Rear window".** The bed goes over the truck, the bath stands beside the stairs, the garden and kitchen face each other in the middle, and the table sits at a big window at the rear.
 - **It fits,** with one stated miss: headroom over the top two stairs is 1,802 and 1,590 mm where the code text we read asks for 1,880.
-- **Weight is not finished:** likely 5,244 kg (11,561 lb), 7.5% under the limit and 141 kg over our own 10% margin rule. At the heavy end of the chassis guess it is 5,530 kg.
+- **Weight is not finished:** likely 5,260 kg (11,596 lb), 7.2% under the limit and 157 kg over our own 10% margin rule. At the heavy end of the chassis guess it is 5,546 kg.
 - **Ways out:** each person in bed has a window to climb through, on opposite sides of the house, and the table end has one over the bench. All are 1.8 to 2.3 m above the road. A fire engineer must judge them; nobody has tried them.
 
 Places and weights are ASSUMED, results CALCULATED or SIMULATED. Nothing was measured or tried by people. The trailer is provisional (DEC-020).
@@ -19,9 +19,9 @@ Places and weights are ASSUMED, results CALCULATED or SIMULATED. Nothing was mea
 | --- | --- | --- | --- |
 | Reason to love it | Dinner at the big rear window, bath one step from the stairs | One tall room at the door, stairs that are also seats | A window seat above the truck, a bed you never climb to |
 | Lower room length | 5,676 mm | 5,676 mm | **6,016 mm** |
-| Likely weight, over the 10% rule | 5,244 kg, 141 kg over | 5,223 kg, 120 kg over | 5,311 kg, 208 kg over |
-| Load over the truck beyond shell and frame, aim 100 kg | 112 kg | 112 kg | **131 kg** |
-| Share on the hitch with axles at the planned 3,390 (17 to 21% allowed) | 19.0% | 20.0% | 18.1% |
+| Likely weight, over the 10% rule | 5,260 kg, 157 kg over | 5,239 kg, 136 kg over | 5,327 kg, 224 kg over |
+| Load over the truck beyond shell and frame, aim 100 kg | 115 kg | 115 kg | **134 kg** |
+| Share on the hitch with axles at the planned 3,390 (17 to 21% allowed) | 19.0% | 20.1% | 18.1% |
 | Bed to bath | 2.1 m and 5 steps | 5.0 m and 5 steps | 3.7 m, no steps |
 | Kitchen to table | 2.3 m | 1.3 m | 3.2 m and 5 steps, carrying food |
 | Hours of daylight that light 75% of the lower floor, worst case (50% asked) | 91% | 90% | 91% |
@@ -62,9 +62,16 @@ Pictures are illustrations of the plan, not evidence.
 - **Bath.** Shower 820 x 846 outside, about 800 clear. Toilet with 381 mm to each side and 540 mm in front, both just above code minimums as reported. Its ceiling at 2.1 m carries a shelf that is reached from the deck.
 - **Stairs.** Five risers of 213 mm, treads 240 mm, 508 mm wide, a light under each edge. The water heater and catch tank stand inside and are reached by lift-up treads. **Headroom is 1,802 mm on the third step and 1,590 on the fourth; the code text we read asks for 1,880.** People will duck. One long handrail and a grab handle at the top; two rails would narrow it too much. A full-size mock-up comes before CAD is frozen.
 
+## Heat and air when the power is off
+
+- **Shades** outside every window and the skylight, about 10 kg (ASSUMED), each moved by a cord or rod that a short person reaches from the floor or the bed, without power. The climate thread finds that in Phoenix rooms can pass 30 °C in about 20 minutes if cooling fails with them open.
+- **Hand vent** of about 300 x 200 mm in the front door, 1.5 m above the floor, with a baffle and an insulated flap. Smoke from a battery fire under the entrance could enter there, so it must also shut by hand. The high outlet for it is a window on the other side.
+- **Air at the bed with its curtain closed.** Fresh air enters at the pillows through a quiet grille and leaves around the curtain, which stops 100 mm above the deck and 150 mm below the ceiling: about 0.5 m² of gap across the house. Two sleepers breathe out about 0.007 L/s of carbon dioxide (ASSUMED). With all 15 L/s of the house's fresh air sent to the bed, it settles about 480 ppm above outdoors (CALCULATED). With no air exchange at all it would climb by about 3,600 ppm an hour in the bed area's 7.2 m³.
+- **So with the fan dead, open a bed window.** A battery-backed carbon dioxide alarm belongs at the pillow. Not simulated: how much air really passes the curtain, and the noise of the grille.
+
 ## Weight that rides over the truck
 
-`interior/masses.csv` lists every item with its weight and place. Beyond shell, windows and frame, plan A has **112 kg** there: bed 28, lining, wiring and heating 20, two ladders and way-out parts 19, guard rail 8, clothes shelf 3, and 34 kg of roof panels, counted by the part of each panel that lies over the deck. Not in it: a share of the 80 kg of house wiring and ducts, perhaps 10 to 20 kg. **So the 100 kg aim is missed by fixed parts alone.** The sway thread's run still passes with 145 kg (SIMULATED there, not reviewed), but it must be run again with these places.
+`interior/masses.csv` lists every item with its weight and place. Beyond shell, windows and frame, plan A has **115 kg** there: bed 28, lining, wiring and heating 20, air duct 3, two ladders and way-out parts 19, guard rail 8, clothes shelf 3, and 34 kg of roof panels, counted by the part of each panel that lies over the deck. Not in it: a share of the 80 kg of house wiring and ducts, perhaps 10 to 20 kg. **So the 100 kg aim is missed by fixed parts alone.** The sway thread's run still passes with 145 kg (SIMULATED there, not reviewed), but it must be run again with these places.
 
 **So people may add nothing on the road, and this is how the design keeps it so:** the deck has no closed storage, only an open shelf. Clothes and bedding live in fixed-size cassettes whose road locks are on the lower floor by the axles. A travel bar across the deck closes only when the shelf is empty, and the bar gives the "ready to tow" signal. A hitch scale is no check: weight on the deck raises the hitch share and so looks safer. None of this is designed in detail.
 
@@ -81,12 +88,12 @@ The inverters were drawn in a small locker outside, under the bed, where they do
 | Height of the centre of mass | About 40 mm higher | Lower |
 | Work on it | **From a platform: door 2.3 to 3.2 m above the road** | **From the ground** |
 
-- **Size.** Inside 957 x 520 x 980 mm. The two inverters face each other on the side walls; the 300 mm fuse column and three small controllers fit on the back wall, by box sizes with the maker's 100 mm gaps. The electrical thread says it works, tightly, on paper. Truck charger and converters go to the low box.
+- **Size.** 957 x 520 x 980 mm stay clear after lining and insulation, which get 54 mm on each side, 45 front and back and 50 top and bottom. The box is 1,065 x 610 x 1,080 mm outside, rests on the two side walls and their posts, and leaves 85 mm above the dosing machine. The two inverters face each other on the side walls; the 300 mm fuse column and three small controllers fit on the back wall, by box sizes with the maker's 100 mm gaps. The electrical thread says it works, tightly, on paper. Truck charger and converters go to the low box. **The solar controllers are reserved space, not a final choice.**
 - **Used every day, at normal height:**
   - *Low box outside,* on the front wall under the deck, opened from the sun side: red switch, start button, solar and tie switches, shore inlet and main breaker at 1.0 to 1.6 m above the road. No inverter and no battery in it. A second red switch belongs beside the front door and a third at the pillow.
   - *Breaker panel inside,* at eye level on the bath wall opposite the front door, with the inverters' hand panel. It covers 72 mm of the mushroom cabinet's 400 mm front. Most of the floor right in front of it is taken by the cabinet and trays, so people stand a little to the side; an electrician must accept that.
 - **The high bay is for service only,** with two people, all power off, a rain cover, and a lifting aid for the 19 kg inverters. **The work platform does not travel with the house.** A planned service uses a hired or borrowed one, guarded and rated for two people; anything lighter on board would not hold two safely. In an emergency nobody climbs: the red switches cut the power from the ground, and the house runs on one half until service.
-- **Fire.** Mineral board on all five inner faces, 30 minutes (ASSUMED). The floor is one closed metal sheet without holes; cables leave at the back and the bay drains outside. No dry nitrate salts below it, and the acid bottles are vented outdoors. A smoke and heat sensor cuts the power and sounds at the bed.
+- **Fire.** Mineral board on all five inner faces, 30 minutes (ASSUMED). The floor is one closed metal sheet without holes; cables leave at the back and the bay drains outside. **No chemicals are stored below it.** Acids and dry salts get a locked box of their own under the front deck, on the door side, kept apart from each other and vented outdoors (2 kg empty; how it copes with frost is open). **Open question: may the dosing machine itself, with nutrients and acid inside, stand under the power bay?** Its maker or a fire engineer must say; it stays there for now. A smoke and heat sensor cuts the power and sounds at the bed.
 - **Heat.** Insulated from the room, about 71 L/s of outdoor air in a Phoenix July, vents shut on the road. Intake low and outlet high, both at the rear edge of its door. The kitchen hood blows out at the front edge of its cupboard, about 1.4 m from that intake.
 - **It needs its own legs.** 110 kg up there means 3.2 kN at 3 g. Four posts to the floor beams, tied to the curb wall and roof, are in the weight list at 12 kg. **They are not designed.** The posts must leave the dosing machine its way out.
 - **Hatch** 880 x 900 mm in the curb wall. The shell thread finds a safety of 4.2 at 3 g with glass fibre patches at its corners (SIMULATED there, one mesh, not reviewed).
@@ -96,9 +103,9 @@ The inverters were drawn in a small locker outside, under the bed, where they do
 
 Other places were judged, not calculated: under the far bench (a fire beside the table), under the floor behind the axles (spray, no way to work on it), under the stairs (a fire takes the stairs), in place of the mushroom cabinet (opposite the front door, next to the bath's only door), low in the stacked shelves (no room for a door between the windows).
 
-New here and not in the shared file: 42 kg of power equipment, 19 kg more for its fire-rated boxes, 14 kg for a sixth roof panel, 19 kg for a second climate unit, 127 kg of trailer extras (from the gooseneck study, plus ladders, handrail, blinds, curtain, posts under the power bay, wall patches), and 1 kg for a 100 L waste tank. Off: 13 kg for a gravity toilet with its flush pump, 8 kg for the vacuum pump.
+New here and not in the shared file: 42 kg of power equipment, 19 kg more for its fire-rated boxes, 14 kg for a sixth roof panel, 19 kg for a second climate unit, 143 kg of trailer extras (from the gooseneck study, plus ladders, handrail, blinds, curtain, posts under the power bay, wall patches), and 1 kg for a 100 L waste tank. Off: 13 kg for a gravity toilet with its flush pump, 8 kg for the vacuum pump.
 
-**Parked with all tanks full the house weighs about 5,790 kg, more than the 5,670 kg limit.** It must stand on jacks when filled and never be towed full.
+**Parked with all tanks full the house weighs about 5,800 kg, more than the 5,670 kg limit.** It must stand on jacks when filled and never be towed full.
 
 ## Room kept for later
 
@@ -132,7 +139,7 @@ Light by task (IES figures as quoted in a US energy department guide): 540 lux t
 ## What is not solved
 
 1. **Ways out.** Door; bed windows on both sides, 780 x 680 mm clear if frames take 60 mm a side (ASSUMED); window over the sun bench, 656 x 1,175 mm clear. Each needs a sash that opens without key, tool or power, a fixed drop ladder and a handle that works in the dark. The rear window is for the view only. The battery box still lies under the entrance floor: a fire there takes the door and leaves the windows. **The bath has only its door, and it opens onto the floor above the battery. A battery fire could trap someone there.** That strip needs the longest-rated barrier, the battery vents away from it, and the bath needs its own alarm. The bed windows meet the size in the check with nothing to spare: 780 x 680 mm clear is a purchase requirement. The heater's fuel stands at the door side under the far bench, its exhaust leaves at the rear on the door side, and the heater must stop when the bench window opens.
-2. **Weight:** 141 kg over the rule, 427 kg over at the heavy end of the chassis guess.
+2. **Weight:** 157 kg over the rule, 443 kg over at the heavy end of the chassis guess.
 3. **Stair headroom.**
 4. **The power bay:** posts, fire barrier, cooling, road shock and safe work at height are not designed.
 5. **Walls.** Openings keep 300 mm of wall between them and 500 mm from the inside corner of the step. The shell thread finds the rear window, 1,150 x 1,030 mm, strong enough in a 45 m/s storm with 2 mm more glass fibre at its corners: safety 2.5 against 2.0 asked, only 1.2 without (SIMULATED there, one mesh, not reviewed). **Rear window and power hatch are provisional.**
@@ -147,7 +154,7 @@ Body sizes: [ANSUR II, US Army](https://tools.openlab.psu.edu/publicData/ANSURII
 
 ## Method and checks
 
-`interior/concepts.yaml` holds every box; the trailer's sizes stand in one block at the top. `interior/check.py` tests fit, walkways on a 10 mm grid, body sizes, tanks, wheels, rails, neck, ways out, the dosing machine's way to the door, views, weight and balance. `interior/daylight.py` uses Radiance with the weather of Denver and Seattle, the house turned 0, 90 and 180 degrees. Three times the rays changed the mean by 0.1% and the worst point by 2.9%. Drawn into it: the power bay; not the breaker panel. `interior/render.py` makes the pictures in Blender.
+`interior/concepts.yaml` holds every box; the trailer's sizes stand in one block at the top. `interior/check.py` tests fit, walkways on a 10 mm grid, body sizes, tanks, wheels, rails, neck, ways out, the dosing machine's way to the door, views, weight and balance. `interior/daylight.py` uses Radiance with the weather of Denver and Seattle, the house turned 0, 90 and 180 degrees. Three times the rays changed the mean by 0.1% and the worst point by 2.9%. Drawn into it: the power bay; not the breaker panel. The bay later grew 50 mm deeper toward the room; that was not run again. `interior/render.py` makes the pictures in Blender.
 
 **Separate review.** A second engineer checked the plan twice. The first time: 12 findings, the worst being the power locker beside the stairs, escape windows measured without frames, a table before the rear way out and a cupboard too low over the hob. The second time: 11, the worst being a roof fan drawn into the new power bay, equipment that did not fit as described, no legs under it, and no safe way to work on it. All were fixed or are stated above. They confirmed the weights, balance and scores with their own sums. **What came after the second check was tested, not reviewed:** the low box, the eye-level panel, the sixth panel, the posts and the moved fan and fuel.
 
@@ -157,4 +164,4 @@ Body sizes: [ANSUR II, US Army](https://tools.openlab.psu.edu/publicData/ANSURII
 
 ## Proposed for the shared file (not changed here)
 
-Lower room 5,676 mm, deck 2,450 mm inside, deck floor 1,063 mm above the lower one, skylight 1,870 x 1,070 mm. `mass_budget`: interior 383 kg instead of 326, bathroom 79.3 instead of 92, power_wiring 158 instead of 116, solar 194 instead of 180, climate 151 instead of 132, water_system 157 instead of 156, small_items 293 instead of 301, trailer extras 127 new. The chassis is 1,250 kg from the trailer thread's neck model, shorter neck included: do not add that again. `interior/masses.csv` has the detail.
+Lower room 5,676 mm, deck 2,450 mm inside, deck floor 1,063 mm above the lower one, skylight 1,870 x 1,070 mm. `mass_budget`: interior 383 kg instead of 326, bathroom 79.3 instead of 92, power_wiring 158 instead of 116, solar 194 instead of 180, climate 151 instead of 132, water_system 157 instead of 156, small_items 293 instead of 301, trailer extras 143 new. The chassis is 1,250 kg from the trailer thread's neck model, shorter neck included: do not add that again. `interior/masses.csv` has the detail.

@@ -1,6 +1,7 @@
 concept,budget_line,item,kg,room_x_mm,y_mm,above_road_mm,length_mm
 A Rear window,power_wiring,low power box,10,-322,503,1082,330
 A Rear window,interior,low power box,4,-322,503,1082,330
+A Rear window,trailer_extras,chemical box,2,-322,1643,1327,330
 A Rear window,climate,outdoor units,50,-322,1073,1082,330
 A Rear window,battery,battery box,316,1625,624,501,1680
 A Rear window,water_system,treated greywater,12,3350,1073,622,900
@@ -27,8 +28,8 @@ A Rear window,water_system,kitchen,40,2780,1866,1287,1600
 A Rear window,interior,wall cupboards,9,3315,1986,2762,530
 A Rear window,interior,shelf over the window,3,2510,2036,2837,1060
 A Rear window,garden_doser,dosing machine,162.5,4124,1831,1552,997
-A Rear window,power_wiring,power bay,85,4124,1866,2747,997
-A Rear window,interior,power bay,25,4124,1866,2747,997
+A Rear window,power_wiring,power bay,85,4122,1841,2717,1065
+A Rear window,interior,power bay,25,4122,1841,2717,1065
 A Rear window,interior,sun bench,15,5140,275,1062,1071
 A Rear window,interior,far bench,15,5173,1871,1062,1006
 A Rear window,interior,table,14,5190,1073,1567,880
@@ -57,8 +58,11 @@ A Rear window,trailer_extras,"second way out, beyond its ladder",11,-1300,1946,2
 A Rear window,trailer_extras,second ladder at the deck,4,-1300,1946,2000,500
 A Rear window,trailer_extras,ladder at the bench window,4,5776,1073,507,200
 A Rear window,trailer_extras,"handrail, blinds, curtain",6,100,1073,2037,600
-A Rear window,trailer_extras,frame under the power bay,12,4124,1866,2747,997
-A Rear window,trailer_extras,patches at rear window and hatch,9,4124,1866,2747,997
+A Rear window,trailer_extras,shades worked by hand,10,2590,400,2307,1980
+A Rear window,trailer_extras,air duct and grilles at the bed,3,-1300,1946,2000,500
+A Rear window,trailer_extras,hand vent in the front door,1,1570,1846,1037,700
+A Rear window,trailer_extras,frame under the power bay,12,4122,1841,2717,1065
+A Rear window,trailer_extras,patches at rear window and hatch,9,4122,1841,2717,1065
 A Rear window,small_items,Wet root media left in the trays,35.0,2590,400,2307,1980
 A Rear window,small_items,Living plants,15.0,2590,400,2307,1980
 A Rear window,small_items,Water left in channels and pipes,8.0,4085,270,2032,1000
@@ -103,6 +107,7 @@ A Rear window,chassis,lower frame,584.5,2838,1073,547,5676
 A Rear window,chassis,axles and wheels,415.0,axle,1073,397,900
 B Front room,power_wiring,low power box,10,-322,503,1082,330
 B Front room,interior,low power box,4,-322,503,1082,330
+B Front room,trailer_extras,chemical box,2,-322,1643,1327,330
 B Front room,climate,outdoor units,50,-322,1073,1082,330
 B Front room,battery,battery box,316,1625,624,501,1680
 B Front room,water_system,treated greywater,12,3350,1073,622,900
@@ -120,10 +125,10 @@ B Front room,interior,kitchen,95,2580,1866,1287,1600
 B Front room,water_system,kitchen,40,2580,1866,1287,1600
 B Front room,interior,wall cupboards,12,2580,1996,2937,1600
 B Front room,garden_doser,dosing machine,162.5,3924,1831,1552,997
-B Front room,power_wiring,power bay,85,3924,1866,2747,997
-B Front room,interior,power bay,25,3924,1866,2747,997
+B Front room,power_wiring,power bay,85,3922,1841,2717,1065
+B Front room,interior,power bay,25,3922,1841,2717,1065
 B Front room,interior,bath wall 1,10,4455,450,2057,30
-B Front room,interior,bath wall 2,10,4455,1836,2057,30
+B Front room,interior,bath wall 2,10,4455,1836,1504,30
 B Front room,garden_doser,"cleaning, mushrooms",15.5,4680,1846,1887,400
 B Front room,interior,"cleaning, mushrooms",8,4680,1846,1887,400
 B Front room,bathroom,shower,53,5236,440,1862,880
@@ -154,8 +159,11 @@ B Front room,trailer_extras,"second way out, beyond its ladder",11,-1300,1946,20
 B Front room,trailer_extras,second ladder at the deck,4,-1300,1946,2000,500
 B Front room,trailer_extras,ladder at the bench window,4,5776,1073,507,200
 B Front room,trailer_extras,"handrail, blinds, curtain",6,100,1073,2037,600
-B Front room,trailer_extras,frame under the power bay,12,3924,1866,2747,997
-B Front room,trailer_extras,patches at rear window and hatch,9,3924,1866,2747,997
+B Front room,trailer_extras,shades worked by hand,10,2440,400,2307,1980
+B Front room,trailer_extras,air duct and grilles at the bed,3,-1300,1946,2000,500
+B Front room,trailer_extras,hand vent in the front door,1,1370,1846,1037,700
+B Front room,trailer_extras,frame under the power bay,12,3922,1841,2717,1065
+B Front room,trailer_extras,patches at rear window and hatch,9,3922,1841,2717,1065
 B Front room,small_items,Wet root media left in the trays,35.0,2440,400,2307,1980
 B Front room,small_items,Living plants,15.0,2440,400,2307,1980
 B Front room,small_items,Water left in channels and pipes,8.0,3935,270,2032,1000
@@ -201,6 +209,7 @@ B Front room,chassis,lower frame,584.5,2838,1073,547,5676
 B Front room,chassis,axles and wheels,415.0,axle,1073,397,900
 C Sky room,power_wiring,low power box,10,-322,503,1082,330
 C Sky room,interior,low power box,4,-322,503,1082,330
+C Sky room,trailer_extras,chemical box,2,-322,1643,1327,330
 C Sky room,climate,outdoor units,50,-322,1073,1082,330
 C Sky room,battery,battery box,316,1625,624,501,1680
 C Sky room,water_system,treated greywater,12,3350,1073,622,900
@@ -227,8 +236,8 @@ C Sky room,water_system,kitchen,40,2780,1866,1287,1600
 C Sky room,interior,wall cupboards,9,3315,1986,2762,530
 C Sky room,interior,shelf over the window,3,2510,2036,2837,1060
 C Sky room,garden_doser,dosing machine,162.5,4124,1831,1552,997
-C Sky room,power_wiring,power bay,85,4124,1866,2747,997
-C Sky room,interior,power bay,25,4124,1866,2747,997
+C Sky room,power_wiring,power bay,85,4122,1841,2717,1065
+C Sky room,interior,power bay,25,4122,1841,2717,1065
 C Sky room,interior,sun bench,22,-2120,1073,2000,600
 C Sky room,interior,far bench,14,-1075,360,2000,1350
 C Sky room,interior,table,11,-1250,1070,2220,900
@@ -258,8 +267,11 @@ C Sky room,trailer_extras,"second way out, beyond its ladder",11,-1300,1946,2000
 C Sky room,trailer_extras,second ladder at the deck,4,-1300,1946,2000,500
 C Sky room,trailer_extras,ladder at the bench window,4,6116,1073,507,200
 C Sky room,trailer_extras,"handrail, blinds, curtain",6,100,1073,2037,600
-C Sky room,trailer_extras,frame under the power bay,12,4124,1866,2747,997
-C Sky room,trailer_extras,patches at rear window and hatch,9,4124,1866,2747,997
+C Sky room,trailer_extras,shades worked by hand,10,2590,400,2307,1980
+C Sky room,trailer_extras,air duct and grilles at the bed,3,-1300,1946,2000,500
+C Sky room,trailer_extras,hand vent in the front door,1,1570,1846,1037,700
+C Sky room,trailer_extras,frame under the power bay,12,4122,1841,2717,1065
+C Sky room,trailer_extras,patches at rear window and hatch,9,4122,1841,2717,1065
 C Sky room,small_items,Wet root media left in the trays,35.0,2590,400,2307,1980
 C Sky room,small_items,Living plants,15.0,2590,400,2307,1980
 C Sky room,small_items,Water left in channels and pipes,8.0,4085,270,2032,1000

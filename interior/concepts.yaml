@@ -34,6 +34,7 @@ common:
     treated greywater: {box: [2900, 3800, 423, 1723, -290, -140], kind: water, liters: 120, kg: {water_system: 12}}
   outside: &outside                       # on the lower front wall under the deck, at most 350 deep, opened from outside. Between the neck's two risers and under its beams, 787. Two small outdoor units stacked, one for the rooms and one for the garden. On rubber mounts on the lower wall, not on the deck: the pillow is 2 m away
     low power box:     {box: [-487, -157, 363, 643, -290, 780], kind: power, outside: true, kg: {power_wiring: 10, interior: 4}}      # opened from the sun side. Top 600, 1.0 to 1.6 m above the road: red switch, start button, solar and tie switches, shore inlet, main breaker. Below: truck charger, 48 to 24 V converters. No inverter
+    chemical box:      {box: [-487, -157, 1503, 1783, 200, 780], kind: dosing, outside: true, kg: {trailer_extras: 2}}      # acids below, dry salts above, apart, vented outdoors, locked; nothing is stored under the power bay
     outdoor units:     {box: [-487, -157, 653, 1493, -290, 780], kind: climate, outside: true, kg: {climate: 50}}
 
 concepts:
@@ -67,10 +68,10 @@ concepts:
       kitchen:           {box: [1980, 3580, 1586, 2146, 0, 900], kind: living, store: 0.35, kg: {interior: 95, water_system: 40}, front: [sun, 700]}     # sink, drawers, induction, fridge under the counter
       wall cupboards:    {box: [3050, 3580, 1826, 2146, 1550, 2300], kind: living, store: 0.8, kg: {interior: 9}}      # hood in its underside, 650 over the hob; pans, no dry food
       shelf over the window: {box: [1980, 3040, 1926, 2146, 1860, 2140], kind: living, store: 0.6, kg: {interior: 3}}
-      side wall 1:       {box: [3590, 3620, 1526, 2146, 0, 2100], kind: wall}
+      side wall 1:       {box: [3590, 3620, 1526, 2146, 0, 1335], kind: wall}
       dosing machine:    {box: [3625, 4622, 1526, 2136, 175, 1255], kind: dosing, kg: {garden_doser: 162.5}, front: [sun, 700]}
-      power bay:         {box: [3625, 4622, 1586, 2146, 1400, 2420], kind: power, kg: {power_wiring: 85, interior: 25}, open: [3680, 4560, 1450, 2350]}      # closed metal box with mineral board, opened only from outside. Inverters, solar controllers, fuses, DEC-024. Room side flush with the kitchen
-      side wall 2:       {box: [4625, 4655, 1526, 2146, 0, 2100], kind: wall}
+      power bay:         {box: [3590, 4655, 1536, 2146, 1340, 2420], kind: power, kg: {power_wiring: 85, interior: 25}, open: [3680, 4560, 1450, 2350]}      # closed metal box with mineral board, opened only from outside. Inverters, solar controllers, fuses, DEC-024. Rests on the two side walls and their posts. Walls, lining and insulation: 54 each side, 45 front and back, 50 top and bottom
+      side wall 2:       {box: [4625, 4655, 1526, 2146, 0, 1335], kind: wall}
       sun bench:         {box: [4605, 5676, 0, 550, 0, 450], kind: living, store: 0.8, seat: true, kg: {interior: 15}}
       far bench:         {box: [4670, 5676, 1596, 2146, 0, 450], kind: living, store: 0.8, seat: true, kg: {interior: 15}}
       table:             {box: [4750, 5630, 700, 1446, 710, 750], kind: living, soft: true, kg: {interior: 14}}       # two leaves of 150 fold up for work: 880 x 1,046
@@ -126,11 +127,11 @@ concepts:
       kitchen:           {box: [1780, 3380, 1586, 2146, 0, 900], kind: living, store: 0.35, kg: {interior: 95, water_system: 40}, front: [sun, 700]}
       water heater:      {box: [1800, 2200, 1720, 2120, 100, 600], kind: water, inside: kitchen}
       wall cupboards:    {box: [1780, 3380, 1846, 2146, 1900, 2300], kind: living, store: 0.8, kg: {interior: 12}}
-      side wall 1:       {box: [3390, 3420, 1526, 2146, 0, 2100], kind: wall}
+      side wall 1:       {box: [3390, 3420, 1526, 2146, 0, 1335], kind: wall}
       dosing machine:    {box: [3425, 4422, 1526, 2136, 175, 1255], kind: dosing, kg: {garden_doser: 162.5}, front: [sun, 700]}
-      power bay:         {box: [3425, 4422, 1586, 2146, 1400, 2420], kind: power, kg: {power_wiring: 85, interior: 25}, open: [3480, 4360, 1450, 2350]}
+      power bay:         {box: [3390, 4455, 1536, 2146, 1340, 2420], kind: power, kg: {power_wiring: 85, interior: 25}, open: [3480, 4360, 1450, 2350]}
       bath wall 1:       {box: [4440, 4470, 0, 900, 0, 2440], kind: wall, kg: {interior: 10}}
-      bath wall 2:       {box: [4440, 4470, 1526, 2146, 0, 2440], kind: wall, kg: {interior: 10}}
+      bath wall 2:       {box: [4440, 4470, 1526, 2146, 0, 1335], kind: wall, kg: {interior: 10}}
       cleaning, mushrooms: {box: [4480, 4880, 1546, 2146, 0, 2100], kind: garden, store: 0.35, kg: {garden_doser: 15.5, interior: 8}, front: [sun, 600]}
       shower:            {box: [4796, 5676, 0, 880, 0, 2050], kind: bath, kg: {bathroom: 53}}
       toilet:            {box: [5076, 5676, 1060, 1520, 0, 800], kind: bath, kg: {bathroom: 12.3}}
@@ -221,6 +222,9 @@ spread:
   second ladder at the deck:       {line: trailer_extras, kg: 4, x: deck}
   ladder at the bench window:      {line: trailer_extras, kg: 4, x: rear}
   handrail, blinds, curtain:       {line: trailer_extras, kg: 6, x: step}
+  shades worked by hand:           {line: trailer_extras, kg: 10, x: "root trays, vines above"}      # outside every window and the skylight, about 1 kg/m2; safety
+  air duct and grilles at the bed: {line: trailer_extras, kg: 3, x: deck}      # safety
+  hand vent in the front door:     {line: trailer_extras, kg: 1, x: door}
   frame under the power bay:       {line: trailer_extras, kg: 12, x: power bay}      # four posts to the floor beams, tied to curb wall and roof. Not designed
   patches at rear window and hatch: {line: trailer_extras, kg: 9, x: power bay}      # 2 mm glass fibre on both faces within 250 mm of the corners, shell thread, provisional
 small_items:       {Wet root media: root trays, Living plants: root trays, Water left: stacked shelves, Garden front: root trays, Fire barrier: battery box, Battery box: battery box, Heated covers: treated greywater, Dosing machine: dosing machine, Side walls of the dosing: dosing machine, Ground panel: aisle, House tie: aisle, Outside storage: aisle, Baffle: drinking water, Tank and pump: catch tank, Vacuum: toilet, Ladder: deck, Wet media: stacked shelves, Wheel covers: axle, Outside doors: battery box, Drip barrier: garden tanks, Backup diesel: backup heater, Kitchen duct: kitchen}
@@ -265,6 +269,7 @@ cad_names:
   dosing machine: GRW-DOS
   power bay: PWR-INV
   low power box: PWR-DST
+  chemical box: GRW-DOS
   breaker panel: PWR-DST
   side wall 2: GRW-DOS
   sun bench: INT-LNG

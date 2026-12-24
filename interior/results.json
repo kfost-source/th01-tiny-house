@@ -87,7 +87,7 @@
    "microgreens": 0.5
   },
   "power_bay": {
-   "inside": [
+   "clear_after_lining": [
     957,
     520,
     980
@@ -100,7 +100,7 @@
     2.29,
     3.19
    ],
-   "over_the_machine": 145,
+   "over_the_machine": 85,
    "strip_to_window": 650
   },
   "roof": {
@@ -141,28 +141,28 @@
    "kitchen to table": 0
   },
   "weight": {
-   "kg": 5244,
-   "over_the_truck_kg": 112,
-   "lb": 11561,
-   "margin": 0.075,
-   "room_to_10pct_kg": -141,
+   "kg": 5260,
+   "over_the_truck_kg": 115,
+   "lb": 11596,
+   "margin": 0.072,
+   "room_to_10pct_kg": -157,
    "interior_kg": 383,
-   "hitch_lb_as_planned": 2197,
-   "axle_for_19pct": 3393,
+   "hitch_lb_as_planned": 2203,
+   "axle_for_19pct": 3390,
    "axle_for_17_to_21pct": [
-    3238,
-    3557
+    3235,
+    3554
    ],
    "share_at_planned_axle": 0.19,
-   "parked_full_kg": 5789,
-   "side_mm_to_curb": -14,
+   "parked_full_kg": 5805,
+   "side_mm_to_curb": -15,
    "height_m": 1.59,
-   "kg_heavy_chassis": 5530
+   "kg_heavy_chassis": 5546
   },
   "score": 3.48,
   "misses": [
    "stair headroom 1590 mm, 1880 asked",
-   "141 kg over the 10% margin"
+   "157 kg over the 10% margin"
   ]
  },
  "B Front room": {
@@ -249,7 +249,7 @@
    "microgreens": 0.5
   },
   "power_bay": {
-   "inside": [
+   "clear_after_lining": [
     957,
     520,
     980
@@ -262,7 +262,7 @@
     2.29,
     3.19
    ],
-   "over_the_machine": 145,
+   "over_the_machine": 85,
    "strip_to_window": 180
   },
   "roof": {
@@ -305,23 +305,23 @@
    "kitchen to table": 0
   },
   "weight": {
-   "kg": 5223,
-   "over_the_truck_kg": 112,
-   "lb": 11514,
-   "margin": 0.079,
-   "room_to_10pct_kg": -120,
+   "kg": 5239,
+   "over_the_truck_kg": 115,
+   "lb": 11550,
+   "margin": 0.076,
+   "room_to_10pct_kg": -136,
    "interior_kg": 363,
-   "hitch_lb_as_planned": 2188,
-   "axle_for_19pct": 3308,
+   "hitch_lb_as_planned": 2194,
+   "axle_for_19pct": 3305,
    "axle_for_17_to_21pct": [
-    3155,
-    3470
+    3152,
+    3466
    ],
-   "share_at_planned_axle": 0.2,
-   "parked_full_kg": 5768,
-   "side_mm_to_curb": -13,
+   "share_at_planned_axle": 0.201,
+   "parked_full_kg": 5784,
+   "side_mm_to_curb": -14,
    "height_m": 1.59,
-   "kg_heavy_chassis": 5509
+   "kg_heavy_chassis": 5525
   },
   "score": 3.02,
   "misses": [
@@ -329,7 +329,7 @@
    "escape window at the room too small or high",
    "sun glass 4.25 m2",
    "power bay door too near an opening",
-   "120 kg over the 10% margin"
+   "136 kg over the 10% margin"
   ]
  },
  "C Sky room": {
@@ -414,7 +414,7 @@
    "microgreens": 0.5
   },
   "power_bay": {
-   "inside": [
+   "clear_after_lining": [
     957,
     520,
     980
@@ -427,7 +427,7 @@
     2.29,
     3.19
    ],
-   "over_the_machine": 145,
+   "over_the_machine": 85,
    "strip_to_window": 650
   },
   "roof": {
@@ -468,29 +468,29 @@
    "kitchen to table": 5
   },
   "weight": {
-   "kg": 5311,
-   "over_the_truck_kg": 131,
-   "lb": 11709,
-   "margin": 0.063,
-   "room_to_10pct_kg": -208,
+   "kg": 5327,
+   "over_the_truck_kg": 134,
+   "lb": 11744,
+   "margin": 0.061,
+   "room_to_10pct_kg": -224,
    "interior_kg": 402,
-   "hitch_lb_as_planned": 2225,
-   "axle_for_19pct": 3462,
+   "hitch_lb_as_planned": 2231,
+   "axle_for_19pct": 3458,
    "axle_for_17_to_21pct": [
-    3305,
-    3628
+    3301,
+    3624
    ],
    "share_at_planned_axle": 0.181,
-   "parked_full_kg": 5856,
-   "side_mm_to_curb": -13,
+   "parked_full_kg": 5872,
+   "side_mm_to_curb": -14,
    "height_m": 1.6,
-   "kg_heavy_chassis": 5597
+   "kg_heavy_chassis": 5613
   },
   "score": 2.77,
   "misses": [
    "stair headroom 1590 mm, 1880 asked",
    "opening 100 mm from the end corner, south",
-   "208 kg over the 10% margin"
+   "224 kg over the 10% margin"
   ]
  },
  "bigger tanks later": {
