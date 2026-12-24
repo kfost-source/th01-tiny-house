@@ -81,7 +81,7 @@ STATEMENT: The house shall stop swinging by itself after a lane change, a gust o
 PASS_LIMIT: At 105 km/h, in every loading the departure check lets through, with 10% of the cargo in the wrong place, after each of the three disturbances and with stability control switched off: 5% or less of the first swing is left after three cycles.
 PROOF: VT-05, then a road test by a specialist.
 BASIS: SOURCED, owner's brief for speed and loading. The 5% is the project's reading of 'dies out'.
-STANDING: Not met. It holds at 88 km/h in simulation, the last chassis run with a sudden turn only; gust and passing truck were run on earlier weights. Not run for the heavier house or a gooseneck. Until 105 is met: 88 km/h limit on a placard at the coupler and a speed warning in the cab.
+STANDING: Partly met in simulation, provisional while the sway study is in review. At 105 km/h 1.5 to 1.7% is left with 19% on the hitch. With 18% it passes, except with the reserve weight on the raised part, 6.2%. With 17% it fails, up to 6.6%. At 88 km/h all pass. Until the review and a checked frame: 88 km/h limit on a placard at the coupler and a speed warning in the cab.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001
@@ -93,10 +93,10 @@ OWNER_ROLE: Chassis and towing
 HAZARDS: HZ-02, HZ-37
 TITLE: Brakes
 STATEMENT: The trailer shall brake on every wheel and stop by itself if it breaks away.
-PASS_LIMIT: Brakes on every wheel. Truck and house at full weight stop from 32 km/h (20 mph) within 12.2 m (40 ft). When the breakaway cable is pulled all brakes act at once and hold for 15 minutes or more, from their own battery.
+PASS_LIMIT: Brakes on every wheel. Truck and house at full weight stop from 32 km/h (20 mph) within 12.2 m (40 ft). In a full stop from 88 km/h in a 0.18 g turn no house wheel locks and the house stays in its lane. When the breakaway cable is pulled all brakes act at once and hold for 15 minutes or more, from their own battery.
 PROOF: Calculation, then a brake test.
-BASIS: SOURCED, 49 CFR 393.42, 393.43 and 393.52. Those rules bind commercial vehicles; used here as the design limit.
-STANDING: Not studied. Brake size for 12,500 lb is open.
+BASIS: SOURCED, 49 CFR 393.42, 393.43 and 393.52. Those rules bind commercial vehicles; used here as the design limit. The turn case ASSUMED.
+STANDING: Not studied. By the sway study (provisional) locked house wheels in a gentle turn swing the house out in about 2 seconds.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001
@@ -108,9 +108,9 @@ OWNER_ROLE: Chassis and towing
 HAZARDS: HZ-15, HZ-25, HZ-29
 TITLE: Departure check
 STATEMENT: The departure check shall refuse to release the house when weight, hitch load, tanks or latches are wrong.
-PASS_LIMIT: It blocks when the total is over the lower of 12,500 lb and the rated weight of the frame in use, when an axle, tyre or hitch load is over its rating, when the hitch load is outside its share of the weight (bumper hitch below 10 or above 15%, planned at 11 to 12%; gooseneck below 17 or above 21%, planned at 19%), when any tank is above its travel level, when a latch or panel is open, or when a sensor is lost. All of twenty planted errors are caught. Weight error 2% or less and hitch load error 5% or less, and each error is counted against the house: at 12,500 lb it blocks from 12,250 lb shown.
+PASS_LIMIT: It blocks when the total is over the lower of 12,500 lb and the rated weight of the frame in use, when an axle, tyre or hitch load is over its rating, when the hitch carries less than 17% or more than 21% of the weight, planned at 19%; between 17 and 18% it releases at 88 km/h at most, when any tank is above its travel level, when a latch or panel is open, or when a sensor is lost. All of twenty planted errors are caught. Weight error 2% or less and hitch load error 5% or less, and each error is counted against the house: at 12,500 lb it blocks from 12,250 lb shown.
 PROOF: VT-01, VT-20, VT-16, then a check against a certified scale.
-BASIS: Bumper hitch shares SOURCED, owner's brief. Gooseneck shares CALCULATED, DEC-020. Errors and number of tests ASSUMED.
+BASIS: Hitch shares SIMULATED, provisional, DEC-020; the brief's 11 to 12% was for a bumper hitch. Errors and number of tests ASSUMED.
 STANDING: Not designed.
 RELATIONS:
 - TYPE: Parent
@@ -126,7 +126,7 @@ STATEMENT: Frame, coupler, axles, tyres, wheels, brakes and truck shall each be 
 PASS_LIMIT: At the weight on the label: 1.5 or more on yield and 2.0 or more on glued joints at 3 g up and down, 0.8 g braking, 0.5 g sideways and one wheel raised; life of 80,000 km with a factor of 3; tyre and axle ratings above their worst load with 60% on one axle. The label never shows more than the weakest part allows.
 PROOF: VT-02, VT-03, VT-04, supplier ratings, then a proof test.
 BASIS: SOURCED, owner's brief (VT-02, VT-03).
-STANDING: Not met at any weight yet. Analysed at 4,536 kg (10,000 lb), axle tube, web plate and hanger use 1.0 to 1.3 times their life. At 12,500 lb with 60% on one axle, a 6,000 lb axle would carry 6,840 lb on a bumper hitch or 6,075 lb with 19% on a gooseneck, and the worst tyre 3,762 or 3,341 lb against 3,195.
+STANDING: Not met yet. The gooseneck's rails and neck pass at concept level, 0.81 and 0.89 of their life, with two 7,000 lb axles and load range G tyres. Neck corner, twist, hanger, bolts, axle tube and brakes are not checked. The only frame checked in detail is the old one, at 4,536 kg.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001
@@ -141,7 +141,7 @@ STATEMENT: The rear shall be easy to see at night and shall stop a car from slid
 PASS_LIMIT: A cross-bar with its lower edge 560 mm or less above the road, 305 mm or less ahead of the rearmost point and within 100 mm of both sides, strong enough for FMVSS 223. Reflective tape on sides and rear as in FMVSS 108 S8.2.
 PROOF: CAD check, calculation, supplier certificate.
 BASIS: SOURCED, 49 CFR 571.224 and 571.108. Living quarters may be exempt from both; the project does not use the exemption.
-STANDING: Not designed. The rail's underside is at 446 mm, so there is room. Its weight is not in the shared budget.
+STANDING: Not designed. 35 kg is in the budget for it.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001
@@ -275,10 +275,10 @@ OWNER_ROLE: Structures
 HAZARDS: HZ-10
 TITLE: Stands safely when parked
 STATEMENT: The parked house shall not slip off its jacks or overload the frame with all tanks full.
-PASS_LIMIT: Each jack rated for 2.0 times its load with all tanks full and four guests aboard. Frame 1.5 or more on yield. Alarm when the house tilts by 1 degree. With one jack removed the house does not tip.
+PASS_LIMIT: Each jack rated for 2.0 times its load with all tanks full and four guests aboard. Frame 1.5 or more on yield. With four people of 100 kg over the hitch end the house does not tip forward, and the legs carry 2.0 times that load. Nobody can enter the raised part before the legs are locked down. Alarm when the house tilts by 1 degree. With one jack removed the house does not tip.
 PROOF: Calculation, then a load test.
 BASIS: ASSUMED; 1.5 from the owner's brief.
-STANDING: Frame met in the beam model, 3.9, for the 4,536 kg house. Jacks, tilt alarm and lost jack not studied.
+STANDING: Not studied for the gooseneck. By hand sum it does not tip forward with 400 kg of people over the pin; the front legs then carry about 2,190 kg.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -455,11 +455,11 @@ STATUS: Draft
 OWNER_ROLE: Chassis and towing
 HAZARDS: HZ-33
 TITLE: Gooseneck: room to turn and a way out
-STATEMENT: If the trailer becomes a gooseneck, it shall clear the truck and its raised part shall have its own way out.
+STATEMENT: The house shall clear the truck and its raised part shall have its own way out.
 PASS_LIMIT: 75 mm or more between house and truck at every angle up to 90 degrees sideways and 6 degrees up, down and rolled. A bed or seat in the raised part meets SYS-011 from there. Coupler to SAE J2638 with a locked second latch. Nobody rides in the house, by label at the door.
 PROOF: CAD motion check, demonstration.
 BASIS: Coupler standard SOURCED from NFPA 1192 committee papers. Clearance and angles ASSUMED.
-STANDING: Applies only if a gooseneck is chosen (DEC-020).
+STANDING: Not met: 117 mm to the cab on level ground with an 8 ft bed, all gone when truck and house tilt about 7 degrees toward each other; the neck meets the tailgate at about 6. No second way out of the raised part yet.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-011
@@ -489,7 +489,7 @@ STATEMENT: The house shall not tip over in a hard turn, a swerve or a side wind 
 PASS_LIMIT: Every loading the departure check lets through, at the real height of the balance point: no wheel lifts at 0.5 g steady sideways, nor in a 20 m/s side gust at the towing speed limit. A wind limit for towing is on the coupler placard and in the departure check.
 PROOF: Hand sum and the 3D towing model, then a tilt test by a specialist.
 BASIS: ASSUMED. 0.5 g is the side load of the owner's brief.
-STANDING: Partly met: at 0.5 g one inner wheel still carries 22 kg (CALCULATED), so there is no reserve. Side wind, a heavier house and a raised deck not studied.
+STANDING: Partly met: the house tips at about 0.62 g in a rigid sum (CALCULATED); springs and tyres make it lower. Side wind on the road not studied.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001
@@ -516,7 +516,7 @@ OWNER_ROLE: Chassis and towing
 HAZARDS: HZ-37
 TITLE: Stays attached if the coupler fails
 STATEMENT: The house shall stay attached to the truck and off the road if the coupler opens or breaks.
-PASS_LIMIT: Two chains, each with a breaking strength at or above the label weight, crossed on a bumper hitch, with an attachment that holds the same. With the coupler open the front end stays 50 mm or more off the road. The breakaway cable is not fastened to a chain.
+PASS_LIMIT: Two chains, each with a breaking strength at or above the label weight, with an attachment that holds the same. With the coupler open the chains hold the hitch end over the truck bed, 50 mm or more clear of it. The breakaway cable is not fastened to a chain.
 PROOF: Supplier certificates, calculation, then a pull test.
 BASIS: ASSUMED from the usual reading of SAE J684, which is UNREAD. See CM-34.
 STANDING: Not designed.
@@ -533,7 +533,7 @@ STATEMENT: The house shall only be towed by a truck and a driver allowed to tow 
 PASS_LIMIT: Any kind of truck, electric or not. Its written ratings for the hitch type in use, trailer weight, hitch load, payload, rear axle and combined weight, are each at or above the real load with people and cargo in the truck. The build guide names the licence rule: each of truck and trailer counted at the higher of its rating and its real weight, and the combined figure the higher of the truck label's and that sum. It is 26,000 lb or less, so a truck rated at 13,500 lb or less for a 12,500 lb trailer, or the driver holds the licence that heavier combinations need. California's own limits are named.
 PROOF: Published list of exact truck versions, each with its manual page.
 BASIS: SOURCED, 49 CFR 383.5 and 383.91, state examples in the compliance matrix (CM-29, CM-30). Any truck type: owner, 2026-12-24.
-STANDING: Not met: no list yet. At the planned 11% a bumper hitch reaches its 1,100 lb limit at 10,000 lb, so it cannot use the higher weight limit. The gooseneck study asks for a truck with 3,100 lb payload and 22,000 lb combined rating (CALCULATED, DEC-020).
+STANDING: Not met: no list yet. The gooseneck needs 3,100 lb payload, 22,000 lb combined and an own rating of about 11,300 to 13,500 lb (CALCULATED, DEC-020). A 2025 Ford F-350 fits on paper; many F-250s do not.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001
@@ -547,7 +547,7 @@ STATEMENT: The house shall stay below the federal size of a manufactured home.
 PASS_LIMIT: As built, measured over cladding: narrower than 2,438 mm, shorter than 12.19 m, and less than 29.7 m² (320 ft²) outside area when set up, with a raised gooseneck deck counted in full.
 PROOF: CAD check, then a tape measure.
 BASIS: SOURCED, 42 USC 5402(6) and 24 CFR 3280.2. Counting the raised deck is the project's careful reading.
-STANDING: Met on paper: 2,420 mm, 6.7 m, 16.2 m² (175 ft²). A raised deck of up to 5.4 m at full width would still fit both the area and the length.
+STANDING: Met on paper: 2,420 mm wide, 8.6 m long, 20.8 m² (224 ft²) with the raised part counted in full.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001
@@ -561,7 +561,7 @@ STATEMENT: The finished trailer shall carry the federal label, lights and tyre d
 PASS_LIMIT: Label with a rated weight of 12,500 lb or less, and never above what SAF-06 allows. Axle ratings plus the lowest planned hitch load add up to the rated weight or more. Tyres on each axle add up to the axle rating or more. Cargo label counts water as cargo. All lamps of FMVSS 108.
 PROOF: Inspection against the list by the state's inspector.
 BASIS: SOURCED, 49 CFR 567.4, 571.108 and 571.120 (S5.1.2, S10).
-STANDING: Not met: no weight can go on the label yet. The drawn frame was analysed at 10,000 lb and some parts miss their life there (SAF-06). Two 6,000 lb axles are also too small for 12,500 lb.
+STANDING: Not met: no weight can go on the label before the gooseneck's frame is checked. On paper two 7,000 lb axles and 17% on the hitch carry 16,100 lb.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001

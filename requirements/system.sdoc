@@ -50,8 +50,8 @@ STATEMENT: Ready-to-tow mass shall not exceed 5,670 kg (12,500 lb) with everythi
 PASS_LIMIT: Certified scale, axles plus hitch, with the travel water, the full cargo list and all loose parts aboard: 12,500 lb or less after adding the scale's own error. On paper before that: 10% margin until preliminary design closes, 7% until critical design closes, 3% until weighed.
 PROOF: VT-01 mass roll-up from CAD, then a certified scale.
 BASIS: SOURCED, owner's decision of 2026-12-24 (DEC-019), was 10,000 lb. Margins from the owner's brief.
-STANDING: Not met with its 10% margin. 4,368 kg likely is 23% under the limit, but on a frame checked to 4,536 kg only, where the margin is 3.7%. With the reviewed gooseneck frame 5,160 kg, 9.0%, which is 57 kg short of the 10% (CALCULATED from ASSUMED parts, DEC-020).
-COMMENT: The present frame was only checked to 4,536 kg, so SAF-06 holds the house to that weight until a new frame is checked.
+STANDING: Not met with its 10% margin. 5,160 kg likely on the gooseneck, a margin of 9.0%, 57 kg short; with the heavy end of the chassis 343 kg short (CALCULATED from ASSUMED parts, DEC-020). The food and electrical drafts would add about 113 kg.
+COMMENT: Only the old bumper-pull frame was checked in detail, at 4,536 kg, so nothing may be towed at the new weight before the gooseneck's frame is checked (SAF-06).
 
 [REQUIREMENT]
 UID: SYS-002
@@ -84,7 +84,7 @@ STATEMENT: Indoor relative humidity shall stay between 40 and 60% for at least 9
 PASS_LIMIT: Hourly values over one year with two people and the garden growing, in the living and the sleeping zone separately, in each of the five study cities separately: 95% or more of the hours in the band. The closed garden box is not a living zone.
 PROOF: VT-08 and VT-10 annual simulation, then 30 days of logged data.
 BASIS: SOURCED, owner's brief. Zones and averaging ASSUMED.
-STANDING: Met in the model with steam extraction, 96 to 99.9%, if the interior stores moisture as assumed. With a third of that storage only Seattle passes, so not proven.
+STANDING: Partly met: in the model with steam extraction, 96 to 99.9%, if the interior stores moisture as assumed. With a third of that storage only Seattle passes. That was floor plan B on the old trailer; it must be run again for the gooseneck.
 
 [REQUIREMENT]
 UID: SYS-005
@@ -162,7 +162,7 @@ STATEMENT: Two separate escape routes shall open without power or tools.
 PASS_LIMIT: Power off and dark, from the bed: a person of 5th-percentile strength opens each route in 10 seconds or less with 89 N or less and no key, and stands on the ground within 60 seconds. Each opening passes an oval of 610 x 432 mm, each way is 330 mm wide or more, the window sill is 914 mm or less above the mattress, and the two openings are on different walls.
 PROOF: Demonstration by five adults of different size, after VT-14.
 BASIS: Statement SOURCED, owner's brief. Force, opening, width, sill and walls SOURCED from NFPA 1192 committee papers (compliance matrix CM-28), not the published edition. Times ASSUMED.
-STANDING: Met on paper: 660 mm way, window 1,150 x 1,230 mm, 0.4 m above the mattress, 1.84 m down to the ground. The bathroom has one way out.
+STANDING: Not met: no safe second way out of the raised bed has been found, its window is more than 1.9 m above the road. Floor plan B of the old trailer met it on paper.
 
 [REQUIREMENT]
 UID: SYS-012
@@ -206,7 +206,7 @@ STATEMENT: Daylight alone shall give at least 300 lux over 75% of the living flo
 PASS_LIMIT: Lamps off, plants fully grown, 0.75 m above the floor that is left free by furniture and garden, every hour with the sun up over a year, in each study city: 50% or more of those hours have 300 lux on 75% of the points.
 PROOF: VT-22 annual simulation, then a light-meter survey.
 BASIS: SOURCED, owner's brief. Height and floor area as in the daylight study.
-STANDING: Met in the model: 92 to 95% of hours on floor plan B.
+STANDING: Partly met: 92 to 95% of hours in the model. That was floor plan B on the old trailer; it must be run again for the gooseneck.
 
 [REQUIREMENT]
 UID: SYS-016

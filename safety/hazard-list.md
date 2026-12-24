@@ -5,7 +5,7 @@ Reviewed at the end of Gate 1, 2026-12-24. **All 37 are open.** None may be clos
 | ID | Hazard | Who is hurt | Harm | First control | Requirement | Needs a professional |
 | --- | --- | --- | --- | --- | --- | --- |
 | HZ-01 | Lithium battery fire or gas | Occupants | 5 | Listed cells, sealed bay vented outside, fire barrier, automatic disconnect | SAF-01, SAF-02 | Yes, electrical and fire |
-| HZ-02 | Trailer sway, brake or hitch failure | Road users | 5 | Sway model, brakes on every wheel, breakaway system, 88 km/h limit on a placard and in the cab | SAF-03, SAF-04, SAF-06 | Yes, trailer engineer |
+| HZ-02 | Trailer sway, brake or hitch failure. House wheels that lock in a turn swing it out in about 2 seconds (simulated, provisional) | Road users | 5 | Sway model, brakes on every wheel that cannot lock, breakaway system, 88 km/h limit on a placard and in the cab | SAF-03, SAF-04, SAF-06 | Yes, trailer engineer |
 | HZ-03 | Panel, glass or cargo comes loose on the road | Road users | 5 | Two independent latches, position sensors | SAF-08 | Yes, structural |
 | HZ-04 | Electric shock from battery, solar or shore power | Occupants, builders | 4 | Protection devices, bonding, rapid shutdown | SAF-09 | Yes, electrician |
 | HZ-05 | Smoke or fire with one blocked exit | Occupants | 5 | Two exits that open without power | SAF-10 | Yes, fire |
@@ -13,7 +13,7 @@ Reviewed at the end of Gate 1, 2026-12-24. **All 37 are open.** None may be clos
 | HZ-07 | *Legionella* in warm water or the shower loop | Occupants | 4 | Temperature control, no dead legs, flushing | SAF-12 | Yes, water specialist |
 | HZ-08 | Stale air or carbon dioxide while asleep | Occupants | 4 | Two fans on separate supplies, opening vent | SAF-14 | No |
 | HZ-09 | Acid contact, or acid meeting a chlorine product | Occupants | 4 | Locked bay, stores kept apart, never bleach | SAF-15 | Yes, chemical safety |
-| HZ-10 | House falls off its jacks, or parked water overloads the frame | Occupants | 4 | Jack rating, level sensors | SAF-16 | Yes, structural |
+| HZ-10 | House falls off its jacks or legs, tips forward with people in the raised part, or parked water overloads the frame | Occupants | 4 | Jack rating, level sensors | SAF-16 | Yes, structural |
 | HZ-11 | Scalding | Occupants | 3 | Mixing valve that limits temperature | SAF-18 | Yes, plumber |
 | HZ-12 | Food poisoning from sprouts, or eating potato and tomato leaves | Occupants | 3 | Hygiene plan, plant labels | SAF-19 | No |
 | HZ-13 | Mold and mushroom spores | Occupants | 3 | Humidity control, sealed chamber under suction | SAF-20 | No |
@@ -32,13 +32,13 @@ Reviewed at the end of Gate 1, 2026-12-24. **All 37 are open.** None may be clos
 | HZ-26 | Heating lost in deep cold: with the mini-split down in a Minneapolis January, rooms average about 9 °C and fall to about -5 °C by model; with all power lost -2 and -18 °C | Occupants, water system, plants | 4 | Diesel backup heater with its own battery (DEC-017), freeze alarm, drain-down plan for tanks and pipes | SAF-22 | Yes, heating |
 | HZ-27 | Backup heater under the bed end: exhaust fumes indoors, fire from hot exhaust or diesel, supply air near 100 °C close to bedding (DEC-017) | Occupants | 5 | Burner outside the living space, exhaust past any skirt, carbon monoxide alarm at the bed that stops the heater, contacts on the lounge and rear windows, guarded outlet with heat cut-out, separate fuel tank, heat shields | SAF-23 | Yes, heating and fire |
 | HZ-28 | Stove hood pulls exhaust, sewer or soil air into the tight house | Occupants | 5 | Hood runs only with the desk window open, no exhaust fan with the backup heater, 5 Pa limit, water traps | SAF-23 | Yes, ventilation |
-| HZ-29 | House loaded to the new 12,500 lb limit on a frame, axles, tyres, hitch or truck good for less. The drawn frame was only analysed at 10,000 lb and misses its life there in places (DEC-018, DEC-019) | Road users | 5 | The rated weight on the label never passes the weakest part; departure check; no use of the extra weight before a new frame is checked | SAF-05, SAF-06 | Yes, trailer engineer |
+| HZ-29 | House loaded to the new 12,500 lb limit on a frame, axles, tyres, hitch or truck good for less. The gooseneck's frame is only sized at concept level (DEC-020) | Road users | 5 | The rated weight on the label never passes the weakest part; departure check; no use of the extra weight before a new frame is checked | SAF-05, SAF-06 | Yes, trailer engineer |
 | HZ-30 | Car runs into or under the high rear end, or does not see the parked or slow house at night | Road users | 5 | Low cross-bar at the rear, reflective tape, full lighting | SAF-07 | Yes, trailer engineer |
 | HZ-31 | Parked house tips or slides in a storm. When empty it could tip at about 30 m/s by hand sum | Occupants, bystanders | 5 | Ground tie-downs | SAF-17 | Yes, structural |
 | HZ-32 | House rolls away when unhitched, or drops off the hitch because the coupler was not locked | Bystanders, road users | 5 | Wheel chocks, locked coupler, pull test before every trip | SAF-27 | Yes, trailer engineer |
-| HZ-33 | Only with a gooseneck: raised deck hits the truck in a tight turn or a dip, and people asleep in the raised part have one way out | Occupants, road users | 5 | Clearance check, second way out from the raised part, nobody rides in the house | SAF-28 | Yes, trailer engineer and fire |
+| HZ-33 | Raised deck hits the truck in a tight turn or when the two tilt about 6 to 7 degrees toward each other, and people asleep in the raised part have one way out more than 1.9 m above the road | Occupants, road users | 5 | Clearance check, second way out from the raised part, nobody rides in the house | SAF-28 | Yes, trailer engineer and fire |
 | HZ-34 | Roof breaks under snow, hail or a person | Occupants, technicians | 4 | Roof sized for 1.9 kPa of snow (DEC-005) | SAF-29 | Yes, structural |
-| HZ-35 | House rolls over in a hard turn, a swerve or a side wind. At 0.5 g sideways one inner wheel is down to 22 kg | Road users | 5 | Low balance point, wind and speed limit for towing, tipping sum for every frame | SAF-30 | Yes, trailer engineer |
+| HZ-35 | House rolls over in a hard turn, a swerve or a side wind. The gooseneck tips at about 0.62 g in a rigid sum, less on real springs | Road users | 5 | Low balance point, wind and speed limit for towing, tipping sum for every frame | SAF-30 | Yes, trailer engineer |
 | HZ-36 | Tyre bursts, bearing seizes or a wheel comes off on the road | Road users | 5 | Pressure and hub temperature sensors, stability control, torque check | SAF-31 | Yes, trailer engineer |
 | HZ-37 | Coupler opens or breaks and the house comes loose | Road users | 5 | Two rated chains, breakaway brakes, locked coupler | SAF-32, SAF-04 | Yes, trailer engineer |
 

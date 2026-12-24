@@ -9,7 +9,7 @@ import numpy as np, yaml
 from scipy import ndimage as nd
 from scipy.signal import fftconvolve
 HERE = Path(__file__).resolve().parent; sys.path.insert(0, str(HERE.parent / "params")); sys.path.insert(0, str(HERE.parent / "sim/towing"))
-from check_params import load  # noqa: E402
+from check_params import load_bumper_pull as load  # noqa: E402
 P = load(); C = yaml.safe_load((HERE / "layouts.yaml").read_text(encoding="utf-8"))
 v = lambda *k: __import__("functools").reduce(lambda a, b: a[b], k, P)["value"]
 SK = v("shell", "wall_skin_outside") + v("shell", "wall_skin_inside"); WALL = v("shell", "wall_core") + SK

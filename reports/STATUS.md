@@ -2,16 +2,28 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## New direction: gooseneck, 12,500 lb (2026-12-24)
+
+- **Chosen at concept level (DEC-020):** a gooseneck with the bed area over the truck, 8.6 m overall. Likely 5,160 kg (11,376 lb), 9.0% under the new limit, **57 kg short of the 10% rule**, about 170 kg with the drafts for food and power.
+- **Truck:** any truck rated for it; needs 3,100 lb payload, 22,000 lb combined and an 8 ft bed. An electric pickup is no longer a condition.
+- **Way back:** a bumper-pull with an 8.0 m body, 428 kg lighter, less steady.
+- **Hitch load:** 19% planned, never under 17%, 18% before 105 km/h is allowed (provisional, sway study).
+- **Unproven:** brakes that cannot lock, the neck corner, twist and side bending, braking in a turn, legs, way out of the raised part, every weight.
+- **Next:** cut weight, interior layout, sway study, 3D frame model of the neck, then CAD. `params/th01.yaml` revision 10 holds the gooseneck's weights and outer places, at concept level. The places inside still wait for DEC-022. The studies below describe the 10,000 lb bumper-pull; its numbers are frozen in `reports/gate-1/params-bumper-pull.yaml`, which `load_bumper_pull()` reads.
+- **Files:** `reports/gate-1/gooseneck.md`, `decisions/DEC-020.md`, `sim/gooseneck/`, `tests/test_gooseneck.py`.
+
 ## Where the design stands
 
-See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 9.
+The points marked *old trailer* must be shown again for the gooseneck.
 
-- Floor plan B, front bath (DEC-013, DEC-014): everything fits, see `reports/gate-1/layout.md`.
-- **Limit 12,500 lb (5,670 kg) with everything aboard (DEC-019).** Two numbers to keep apart: `limits.loaded_mass` is the limit, `chassis.design_mass` (4,536 kg) is what the drawn frame was analysed at, not a rating. Likely weight on the drawn frame 4,368 kg (9,630 lb): 23.0% under the limit, but 3.7% under that frame's 4,536 kg. Nothing has been weighed.
-- **On the reviewed gooseneck frame the house is likely 5,160 kg: 9.0% margin, 57 kg short of the 10% rule** (DEC-020). Not in the shared numbers yet. There is no weight to spend.
-- Axles 5.64 m behind the ball for a planned 1,041 lb on the hitch. The mount reaches from 5.53 to 5.83 m. Set it after weighing.
+See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 10.
+
+- *Old trailer:* floor plan B, front bath (DEC-013, DEC-014), see `reports/gate-1/layout.md`.
+- **Limit 12,500 lb (5,670 kg) with everything aboard (DEC-019). Likely 5,160 kg on the gooseneck: 9.0% margin, 57 kg short of the 10% rule.** The food and electrical drafts would make that about 170 kg. No frame has been checked in detail for this weight (`chassis.design_mass` is still the old frame's 4,536 kg). Nothing has been weighed.
+- **No safe second way out of the raised bed is known yet** (SYS-011).
+- Axles about 5.83 m behind the pin for 19% on the hitch, 980 kg. Set them after weighing.
 - Food at most about 660 g/day in the best months with the garden vented, 650 with its water kept, against 800. More shelves do not close the gap while the water is kept; more solar power would be needed. Over a year 454 to 592 g/day if the plants' water is kept, 463 to 619 if not.
-- Daylight passes in the model with a wide margin. Humidity passes only with steam extraction and if the interior stores moisture as assumed. Sway passes at the 88 km/h design speed; at 105 km/h it is not secure.
+- *Old trailer:* daylight passes in the model with a wide margin. Humidity passes only with steam extraction and if the interior stores moisture as assumed.
 - Winter power falls short in Minneapolis and Seattle, by up to about 10 kWh/day with the heat that extraction takes. A cooling failure in summer is dangerous, and a heating failure in deep cold freezes the house. A diesel backup heater under the floor is chosen (DEC-017), not bought or tested.
 - Nothing has been built or measured.
 
@@ -22,18 +34,18 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 9
 ## Open conditions
 
 1. Owner confirms the license table before the first tagged release.
-2. Read NFPA 1192. Ask a fire engineer, a trailer engineer and a housing lawyer; contacting them needs the owner's yes.
+2. Read NFPA 1192. The owner decided on 2026-12-24: design and test in simulation first, contact nobody unless it is absolutely necessary. A licensed review is still needed before anything is built or towed.
 
 ## Next
 
-1. Take weight out (DEC-028), then a checked frame with bigger axles (DEC-020), then food and solar within what is left (DEC-021). The seven conditions are in `reports/gate-1/closing.md`.
-2. Chassis: a trailer engineer's review (contact needs the owner's yes), above all the axle tube and the flexible hanger. The questions are in `reports/gate-1/chassis.md`.
+1. Take weight out (DEC-028), check the gooseneck in detail, find the second way out, then food and power within what is left. The eight conditions are in `reports/gate-1/closing.md`.
+2. Chassis: size the axle tube, the flexible hanger and the neck again for the gooseneck, in simulation.
 3. Confirm the backup heater's listing. Choose foam and fire barrier for the battery box: 34 mm is there for both. The shell study must let the floor carry the frame's sideways shear.
 4. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
 
 ## New weight limit and Gate 1 close-out (job 6, 2026-12-24)
 
-- **Result:** go, with conditions; the 10% weight test is not met. 54 requirements (18 top-level, 36 safety and legal), each with a pass limit, proof and owner. 37 hazards, all open, each tied to a requirement. 6 requirements are met on paper, 10 are not met.
+- **Result:** go, with conditions; the 10% weight test is not met. 54 requirements (18 top-level, 36 safety and legal), each with a pass limit, proof and owner. 37 hazards, all open, each tied to a requirement. 3 requirements are met on paper, 7 partly, 11 are not met.
 - **Law above 10,000 lb:** no federal commercial licence for private trips, but some states want a special one (California above 10,000 lb). A rear guard and reflective tape come in, unless the house counts as living quarters. A bumper hitch stops at about 10,000 lb with the present 1,100 lb limit. A gooseneck needs a heavier truck.
 - **Files:** `reports/gate-1/closing.md`, `decisions/DEC-019.md`, `requirements/`, `safety/`, `reports/gate-1/legal-path.md`, `tests/test_requirements.py`.
 - **Checked:** by a separate reviewer, 15 findings, acted on. The corrections were tested, not reviewed again.
