@@ -46,19 +46,17 @@ def plate_ends(b):
 
 
 def columns(b, half=170, near=40):
-    """x of the hanger's bolt columns, for a hanger centred at b. Inside the hanger the paired angles of a cross-member set two of them; the rest go as far out as they fit.
-    Second result: False if an angle's bolts would cut the hanger's edge, so this axle place cannot be used."""
-    f = C["frame"]; tw = f["sections"]["C5"]["tw"]; g, leg = f["clip"]["gauge"], f["clip"]["leg"]; got = []; ok = True; shut = []
+    """x of the hanger's bolt columns, for a hanger centred at b, and the hanger's two ends. The paired angles of a cross-member beside it set two columns; the rest go as far out as they fit.
+    If an angle's bolts would cut the hanger's edge, the plate is left wider on that side. It is cut to size after the house is weighed."""
+    f = C["frame"]; tw = f["sections"]["C5"]["tw"]; g, leg = f["clip"]["gauge"], f["clip"]["leg"]; got = []; end = [b - f["hanger"]["half"], b + f["hanger"]["half"]]; shut = []
     for k in f["clip"]["short"]:
         w = f["cross"][k]["x"] - f["sections"]["C5"]["b"] / 2
-        for lo, hi, x in ((w - leg, w, w - g), (w + tw, w + tw + leg, w + tw + g)):
-            d = abs(x - b)
-            if d <= half + 5: got.append(x)
-            elif d < f["hanger"]["half"] + 20: ok = False
+        for x in (w - g, w + tw + g):
+            if abs(x - b) < f["hanger"]["half"] + 20: got.append(x); end = [min(end[0], x - 25), max(end[1], x + 25)]
         shut.append((w - leg - 18, w + tw + leg + 18))
     for x in sorted((b + q for q in range(-half, half + 1, 5)), key=lambda x: -abs(x - b)):
         if len(got) < 5 and all(abs(x - y) >= near for y in got) and not any(p < x < q for p, q in shut): got.append(x)
-    return sorted(got), ok
+    return sorted(got), end
 
 
 def lines(bl, supports):

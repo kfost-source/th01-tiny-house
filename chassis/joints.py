@@ -40,18 +40,18 @@ def rows():
             for c, v in env[k]: out[c] = max(out.get(c, 0), f(v))
         return out
     # hanger to web: the 3 g push comes from the plate model (one axle takes 60%), the rest from the beam model. Worst usable axle place, bolts shared with the cross-member's angles
-    push = max(max(s["reactions"]) for s in shells()); gap = K.C["under_floor"]["gap"] / 2; lo, hi = places(0)[1:]; pat = [c for a in range(round(lo), round(hi) + 1, 10) for c, ok in [columns(b) for b in (a - gap - W["arm"], a + gap - W["arm"])] if ok]
+    push = max(max(s["reactions"]) for s in shells()); gap = K.C["under_floor"]["gap"] / 2; lo, hi = places(0)[1:]; pat = [(columns(b)[0], b) for a in range(round(lo), round(hi) + 1, 2) for b in (a - gap - W["arm"], a + gap - W["arm"])]
     tw = F["sections"]["C5"]["tw"]; q = [(x, z) for x in (0, J["cross"][1]) for z in (0, J["cross"][0])]; E = lambda k, f: per([(f"cross-member, {k}", s) for s in ("start", "end")], f); short = F["clip"]["short"]; extra = max(max(E(k, lambda v: np.hypot(v[1], v[2]) / 4).values()) for k in short)
-    def top(Vx, Vz, M): return max(group([(x, z) for x in c for z in J["hanger_z"]], Vx, Vz, M) for c in pat) + extra
+    def top(Vx, Vz, M): return max(group([(x, z) for x in c for z in J["hanger_z"]], Vx, Vz, M + Vz * abs(sum(c) / len(c) - b)) for c, b in pat) + extra
     V = per([("hanger", "start"), ("hanger", "end")], lambda v: top(v[1], v[0], v[5])); V["shock 3 g"] = top(0, push, push * W["arm"]); dz = J["hanger_z"][1] - J["hanger_z"][0]
     legs = {}                                                          # the angle's leg on the rail web, bent open by the end moment: fixed at the heel and at the tight bolt
     for k in F["cross"]:
-        s = k in short; z = J["hanger_z"] if s else J["clip_z"]; t = F["clip"]["t_short" if s else "t"]; m = 2 if s or F["cross"][k]["n"] == 2 else 1; f = max(E(k, lambda v: v[4] / (z[1] - z[0]) / m + abs(v[0]) / 2 / m).values()); legs[k] = (round(f / 1e3, 1), round(f * (F["clip"]["gauge"] - t) / 2 / (55 * t * t / 6)))
+        s = k in short; z = J["hanger_z"] if s else J["clip_z"]; t = F["clip"]["t_short" if s else "t"]; zz = F["clip"]["z_short"] if s else [F["top"] - 254 + 12, F["top"] - 12]; strip = min(55, (z[1] - z[0]) / 2 + min(z[0] - zz[0], zz[1] - z[1])); m = 2 if s or F["cross"][k]["n"] == 2 else 1; f = max(E(k, lambda v: v[4] / (z[1] - z[0]) / m + abs(v[0]) / 2 / m).values()); legs[k] = (round(f / 1e3, 1), round(f * (F["clip"]["gauge"] - t) / 2 / (strip * t * t / 6)))
     pull = max(m * 1e6 / dz / 5 + f * 1e3 / 10 for s in shells() for f, m in zip(s["side_kN"], s["bolt_moment_kNm"])) + 1e3 * max(legs[k][0] for k in short); add("hanger to rail web and web plate, worst place", 16, 10, V, [shear(16), bearing(16, F["sections"]["C10"]["tw"], AL)], slip=1 - pull / (0.7 * 800 * AREA[16]))
     e = [(x, 0) for x in J["ear_x"]]; V2 = per([("hanger", "end"), ("hanger", "start")], lambda v: group(e, v[1], v[0], v[5])); V2["shock 3 g"] = group(e, 0, push, push * W["arm"]); add("hanger to the axle's bracket", 16, len(e), V2, [shear(16), bearing(16, H["t"], H["fy"])])
     for k in F["cross"]:                                               # paired angles grip on two faces
         n = F["cross"][k]["n"]; add(f"cross-member to clip angle: {k}", 12, 4 * n, E(k, lambda v: group(q, v[0] / n, v[2] / n, (v[4] + v[2] * J["cross"][2]) / n)), [shear(12), bearing(12, tw, AL)], slip=2 if k in short else 1)
-    info = (legs, dict(pull_kN=round(pull / 1e3, 1), extra_kN=round(extra / 1e3, 1), fewest_columns=min(map(len, pat))))
+    info = (legs, dict(pull_kN=round(pull / 1e3, 1), extra_kN=round(extra / 1e3, 1), fewest_columns=min(len(c) for c, _ in pat)))
     lap = [(x, z) for x in J["leg_x"] for z in J["leg_z"]]; add("tongue leg to rail web", 16, len(lap), per([("tongue leg", "end")], lambda v: group(lap, v[0], v[2], v[4])), [shear(16), bearing(16, min(F["sections"]["C8"]["tw"], F["sections"]["C10"]["tw"]), AL)])
     nose = [(x, z) for x in J["nose_x"] for z in J["nose_z"]]; add("tongue leg to nose plate", 12, len(nose), per([("tongue leg", "start")], lambda v: group(nose, v[0], v[2], v[4])), [shear(12), bearing(12, F["sections"]["C8"]["tw"], AL)])
     add("battery beam to its cross-members", 12, 2, per([("battery beam", s) for s in ("start", "end")], lambda v: group([(0, 0), (0, J["cross"][0])], v[0], v[2], v[2] * J["cross"][2])), [shear(12), bearing(12, tw, AL)])
@@ -69,7 +69,7 @@ def tray():
 def axle_tube():
     """The axle tube just outside the hanger, where it carries the whole wheel moment and the twist from the trailing arm. What the axle maker must confirm."""
     t = F["tube"]; Am = (2 * t["half"] - t["wall"]) ** 2; arm = W["y"] - F["rail"]["inside"] + H["t"] / 2; fy = C["materials"]["steel"]["fy"]; lim = [fatigue_1g("steel, welded cross-member on the flange", r) for r in (C["fatigue"]["rms_g"]["used"], C["fatigue"]["rms_g"]["high"])]
-    def one(R): M, q = R * arm, R * W["arm"]; s, tau = M * t["half"] / t["I"], q / (2 * Am * t["wall"]); v = (s * s + 3 * tau * tau) ** .5; return dict(bending_kNm=round(M / 1e6, 1), twist_kNm=round(q / 1e6, 1), stress=round(v), safety=round(fy / v, 2), life_used=[round(s / 3 / x, 2) for x in lim])
+    def one(R): M, q = R * arm, R * W["arm"]; s, tau = M * t["half"] / t["I"], q / (2 * Am * t["wall"]); v = (s * s + 3 * tau * tau) ** .5; return dict(bending_kNm=round(M / 1e6, 1), twist_kNm=round(q / 1e6, 1), stress=round(v), safety=round(fy / v, 2), life_used=[round((s / 2 + (s * s / 4 + tau * tau) ** .5) / 3 / x, 2) for x in lim])
     r = [max(s["reactions"]) for s in shells()]; even = next(max(s["reactions"]) for n, s in shells(True) if n == "axles even"); return {"60% on one axle": one(max(r)), "even axles": one(even), "smaller 76 x 5 mm tube, 60%": round(fy / (((max(r) * arm * 38 / 1.2e6) ** 2 + 3 * (max(r) * W["arm"] / (2 * 71 ** 2 * 5)) ** 2) ** .5), 2)}
 
 

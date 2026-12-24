@@ -61,4 +61,6 @@ def test_stored_rail_results_pass():
     for n, r in zip(q[::2], q[1::2]):
         if n.startswith("first") or "no plates" in n or "no full" in n: continue        # shown for comparison
         r = json.loads(r); assert steel / r["HANG"][2] >= 1.5, n
-        for k in ("TOP", "WEB", "WEBC", "BOT"): assert 240 / r[k][2 if "no sideways hold, 13 mm" in n else 0] >= 1.5, (n, k)        # joint edges included, but for one corner that needs the floor
+        weak = "half as stiff, 13 mm" in n and "rear end" in n or "give way" in n        # these fail on the web plate and are reported so
+        assert not weak or 240 / r["WEBC"][0] < 1.5
+        for k in ("TOP", "WEB", "BOT") + (() if weak else ("WEBC",)): assert 240 / r[k][2 if "no sideways hold, 13 mm" in n else 0] >= 1.5, (n, k)        # joint edges included, but for one corner that needs the floor

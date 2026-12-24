@@ -41,7 +41,7 @@ parts:                           # kg/m or kg each. [count, length m, {option: [
   battery_beam_m: [1, 1.95]      # carries the walkway side of the battery box between two cross-members
   fixed:                         # kg in all: low, likely, high
     tank cradles and battery tray packers: [5, 9, 15]          # the tray itself is the outside of the battery box and in the 45 kg of that box
-    web plates, clip angles, tongue packers and gussets: [23, 30, 38]    # plates and angles as drawn in chassis_model.py, plus packers, gussets, bolts
+    web plates, clip angles, tongue packers and gussets: [26, 33, 41]    # plates and angles as drawn in chassis_model.py, plus packers, gussets, bolts
     "axle hangers, bolts and shims": [32, 38, 46]          # 24.5 kg of plate drawn; 40 and 24 M16 bolts, about 13 kg
     coupler and nose plates: [12, 18, 24]
     chains and breakaway: [5, 6, 8]
@@ -72,7 +72,7 @@ frame:                           # the chosen frame, option "aluminium, bolted".
     C5:  {d: 127, b: 57, tf: 8.1, tw: 4.8, kind: channel}
   hanger: {t: 6, half: 200, patch: [578, 684], clamp: [345, 412], notch: 42, fy: 700}   # steel plate on the inner face of the rail web, one per wheel: bolted between "patch" heights, flexes, holds the axle tube between "clamp" heights. S700MC. DEC-018
   web_plate: {t: 12.7, half: 240, past: 90}  # "past": how far it runs on if it would end beside a cross-member; aluminium plate on the outer face of the web behind every hanger, drilled after the house is weighed
-  clip: {leg: 76, t: 9.5, t_short: 12.7, gauge: 45, short: [ahead of the axles, behind the axles]}    # angle that joins every cross-member end to the rail web, full height of the rail; the "short" ones come in pairs, stop above the hangers and share their bolts
+  clip: {leg: 76, leg_cross: 102, t: 9.5, t_short: 12.7, z_short: [575, 690], gauge: 45, short: [ahead of the axles, behind the axles]}    # angle that joins every cross-member end to the rail web, full height of the rail; the "short" ones come in pairs, stop above the hangers and share their bolts
   tray: {t: 4, up: 660, ribs: 6, rib: [30, 3]}            # bent 5052-H32 sheet with 30 x 30 x 3 mm 6061 angles across it, inside the foam, between the sun-side rail and the battery beam, the outside of the battery box; sides end at height "up"
   exhaust: {x: 7600, z: 366, out: -1215, shield: 30, air: 50}    # backup heater, DEC-017: centre line, end at the body side, radius of the steel shield, free air around it
   tube: {I: 2395000, half: 44.45, wall: 6.35, z: 360}       # axle tube, steel, 89 mm (3.5 in) square, mm4
@@ -81,7 +81,7 @@ joints:                          # concept bolt patterns, mm. All ASSUMED
   hanger_z: [600, 662]           # M16 rows; the five columns are worked out for every axle place, joints.py
   clip_z: [480, 662]             # M12 rows of a full-height angle on the rail web
   ear_x: [-170, -120, -70, 70, 120, 170]     # one row, to the bracket the axle maker welds on
-  cross: [64, 36, 45]            # bolt spacing up, along, and distance from the rail web to the middle of the pattern
+  cross: [64, 36, 63]            # bolt spacing up, along, and distance from the rail web to the middle of the pattern
   leg_x: [0, 55, 110]            # tongue leg on the rail web
   leg_z: [0, 70]
   nose_x: [0, 60, 120]

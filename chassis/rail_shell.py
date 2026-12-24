@@ -85,7 +85,7 @@ def run(h=20, floor=True, tube_I=F["tube"]["I"], plate=0, place=None, front=0.5,
             for q in bars:
                 if q[0] == n: e += 1; t.append(f"{e},{q[1]},{q[2]},{q[3]}")
         t += ["*MATERIAL, NAME=AL", "*ELASTIC", f"{E},0.33"]
-        for k, th in (("WEB", c10["tw"]), ("WEBC", tc), ("TOP", c10["tf"]), ("BOT", c10["tf"]), ("BOTP", c10["tf"] + plate), ("CWEB", c5["tw"]), ("CWEB2", 2 * c5["tw"]), ("RIB", rib), ("END", 1.5 if soft else c5["tw"])):
+        for k, th in (("WEB", c10["tw"]), ("WEBC", tc), ("TOP", c10["tf"]), ("BOT", c10["tf"]), ("BOTP", c10["tf"] + plate), ("CWEB", c5["tw"]), ("CWEB2", 2 * c5["tw"]), ("RIB", rib), ("END", 0.05 if soft else c5["tw"])):
             if k in els: t += [f"*SHELL SECTION, ELSET={k}, MATERIAL=AL", f"{th}"]
         bf = c5["b"] - c5["tw"]
         for n in (1, 2): t += [f"*BEAM SECTION, ELSET=BAR{n}, MATERIAL=AL, SECTION=RECT", f"{bf * n },{c5['tf']}", "1,0,0"]
@@ -121,7 +121,8 @@ if __name__ == "__main__":
     A, B, R = "axles even", "front axle 60%", "mount at its rear end"; cases = ((A + ", 40 mm mesh", dict(h=40)), (A, {}), (A + ", 13 mm mesh", dict(h=13)), (B, dict(front=.6)), (B + ", 13 mm mesh", dict(front=.6, h=13)), ("front axle 40%", dict(front=.4)),
         (B + ", axle tube half as stiff", dict(front=.6, tube_I=F["tube"]["I"] / 2)), (B + ", floor gives no sideways hold", dict(front=.6, floor=False)), (B + ", mount at its front end", dict(place=1, front=.6)), (B + ", " + R, dict(place=2, front=.6)), ("front axle 40%, " + R, dict(place=2, front=.4)),
         ("front axle 40%, " + R + ", 13 mm mesh", dict(place=2, front=.4, h=13)), ("front axle 40%, " + R + ", floor gives no sideways hold", dict(place=2, front=.4, floor=False)), ("front axle 40%, " + R + ", floor gives no sideways hold, 13 mm mesh", dict(place=2, front=.4, floor=False, h=13)), (B + ", no plates on the web", dict(front=.6, cleat=0)), (B + ", no full-height angles", dict(front=.6, rib=0)),
-        (B + ", cross-member joints give way", dict(front=.6, soft=True)), (B + ", mount at its front end, 13 mm mesh", dict(place=1, front=.6, h=13)), (B + ", axle tube half as stiff, 13 mm mesh", dict(front=.6, tube_I=F["tube"]["I"] / 2, h=13)),
+        (B + ", cross-member joints give way, 13 mm mesh", dict(front=.6, soft=True, h=13)), (B + ", " + R + ", 13 mm mesh", dict(place=2, front=.6, h=13)), (B + ", " + R + ", axle tube three quarters as stiff, 13 mm mesh", dict(place=2, front=.6, tube_I=.75 * F["tube"]["I"], h=13)),
+        (B + ", " + R + ", axle tube half as stiff, 13 mm mesh", dict(place=2, front=.6, tube_I=F["tube"]["I"] / 2, h=13)), ("front axle 40%, " + R + ", axle tube half as stiff, 13 mm mesh", dict(place=2, front=.4, tube_I=F["tube"]["I"] / 2, h=13)), (B + ", mount at its front end, 13 mm mesh", dict(place=1, front=.6, h=13)), (B + ", axle tube half as stiff, 13 mm mesh", dict(front=.6, tube_I=F["tube"]["I"] / 2, h=13)),
         ("first version, " + B + ", plates as one with the web", dict(OLD, front=.6, loose=False, tube_I=1.2e6)), ("first version, " + B + ", plates slide", dict(OLD, front=.6, tube_I=1.2e6)))
     with ThreadPoolExecutor(4) as ex: out = [n + "\n   " + json.dumps(r) for (n, _), r in zip(cases, ex.map(lambda c: (lambda q: (print(c[0], q, flush=True), q)[1])(run(**c[1])), cases))]
     (HERE / "rail_shell.txt").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")

@@ -11,7 +11,7 @@ def test_chosen_plan_has_no_misses():
 
 
 def test_masses_match_the_budget():
-    assert sum(i[0] for i in K.items(K.CHOSEN)) == pytest.approx(4365, abs=1)
+    assert sum(i[0] for i in K.items(K.CHOSEN)) == pytest.approx(4368, abs=1)
 
 
 @pytest.mark.parametrize("item, box, word", [

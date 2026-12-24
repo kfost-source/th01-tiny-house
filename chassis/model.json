@@ -4,7 +4,7 @@
   "tongue leg": 50.0,
   "outrigger": 11.2,
   "cross-member": 40.0,
-  "clip angle": 8.0,
+  "clip angle": 10.8,
   "battery beam": 7.4,
   "battery tray": 24.2
  },
@@ -12,12 +12,13 @@
   "hanger": 24.5,
   "web plate": 16.3
  },
- "metal": 261.1,
- "centre_x": 4334,
+ "metal": 263.5,
+ "centre_x": 4346,
  "lowest": 305,
  "clashes": {
   "frame in itself": [],
   "frame and house": [],
+  "cross-member bolts": [],
   "exhaust and frame": [],
   "exhaust and house": [],
   "50 mm of air round the exhaust": [],
