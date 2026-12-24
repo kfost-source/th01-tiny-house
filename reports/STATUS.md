@@ -208,12 +208,12 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 ## Sway, tipping and ride at 88 km/h (2026-12-24, supports DEC-020)
 
 - **Owner's decision:** 88 km/h (55 mph) is the limit. 105 km/h is dropped.
-- **Result:** the gooseneck with the draft layout and the 1,330 kg chassis passes with 20% planned on the hitch and never under 18% (was 17%). Axles 5.85 m behind the pin. The hitch may never pass 1,191 kg: at most 140 kg extra at the front of the lower floor, or 90 kg over the truck. A house wheel lifts at about 0.63 g in a tightening turn. 0.20 g rms is a fair guess for the frame's life with 2.0 Hz springs.
-- **Three trailers at 5,670 kg:** all pass on sway at their chosen axle places (gooseneck 5.85 m, 1 m shorter 5.35 m, bumper-pull 6.66 m with 14% on the hitch). The bumper-pull has the least in hand and fails at 13%. The present gooseneck and the bumper-pull need a loading rule for the front wall.
-- **Files:** `reports/gate-2/sway-88.md`, `sim/towing/layout_final.py`, `ride.py`, `compare_cases.py`, `tests/test_sway_88.py`.
-- **Checked:** a first review found too little weight over the truck; corrected and rerun. Second review pending.
-- **Unproven:** trailer tyre side stiffness (no data found for this size), springs, trucks, places.
-- **Next:** last rerun when the layout is merged; three-trailer comparison again if the trailer study's weights change.
+- **Result:** the gooseneck with the merged layout and the 1,330 kg chassis passes with 20% planned on the hitch and 18% as the lowest share (was 17%). Axles 5.85 m behind the pin, to be set after weighing. The hitch may never pass 1,191 kg: at most 100 kg extra at the front of the lower floor, or 60 kg over the truck. A house wheel lifts at about 0.56 g in a tightening turn. 0.20 g rms is a fair guess for the frame's life with 2.0 Hz springs.
+- **Three trailers at 5,670 kg:** all pass on sway at their chosen axle places (gooseneck 5.85 m, 1 m shorter 5.35 m, bumper-pull 6.66 m with 14% on the hitch). The shorter gooseneck is the most forgiving as drawn, the bumper-pull the least; a 0.5 m longer tongue would cure that. None may carry all belongings at the front wall.
+- **Files:** `reports/gate-2/sway-88.md`, `sim/towing/layout_final.py`, `ride.py`, `compare_cases.py`, `bumper_ways.py`, `tests/test_sway_88.py`.
+- **Checked:** two separate reviews; findings fixed and rerun. The last reruns are not reviewed again.
+- **Unproven:** trailer tyre side stiffness (no data found for this size), springs, trucks, places, the bumper-pull's 907 kg hitch limit, brakes in a turn.
+- **Next:** `params/th01.yaml` and DEC-020 still say 17%; their owner must change them. Rerun if the trailer choice changes the weights.
 
 ## Shell joints (2026-12-24, DEC-027)
 

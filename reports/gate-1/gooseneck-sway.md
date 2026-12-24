@@ -1,6 +1,6 @@
 # Gooseneck sway, first model (SYS-001, VT-01, VT-05, supports DEC-020)
 
-> **Changed later on 2026-12-24, see `../gate-2/sway-88.md`:** the lowest hitch share is now 18%, not 17%. The share of varied cases passing at 88 km/h given here (93 to 95% at 17%) is too high: it used the body-roll loss of 105 km/h, which is smaller than that of 88. The owner has set 88 km/h (55 mph) as the limit.
+> **Changed later on 2026-12-24, see `../gate-2/sway-88.md`:** the lowest hitch share is now 18%, not 17%. The share of varied cases passing at 88 km/h given here (93 to 95% at 17%) is too high: it used the body-roll loss of 105 km/h, and the 3D model left out the weight that shifts when the house leans. All 3D figures here are therefore somewhat too kind. The owner has set 88 km/h (55 mph) as the limit.
 
 **Question.** At up to 12,500 lb (5,670 kg), how do axle place, load on the truck and length affect the sway of a gooseneck house at 88 and 105 km/h, also when it is loaded wrong?
 

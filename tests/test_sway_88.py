@@ -54,6 +54,11 @@ def test_spring_bars_move_load_to_the_front_axle():
     assert h["truck_axles"][0][1] > g["truck_axles"][0][1] and h["truck_axles"][1][1] < g["truck_axles"][1][1] and h["trailer_axles"][0][1] > g["trailer_axles"][0][1]
 
 
+def test_leaning_house_lifts_a_wheel_no_later_than_a_stiff_one():
+    t = props(A.load(), 5.85); stiff = 1.01 * t["x"] / 5.85 / (t["z"] - C.Q.N["hitch_z"] * (1 - t["x"] / 5.85))       # half track over height, less what the hitch holds
+    assert .45 < J("layout_final_tip")["merged layout|88"]["turn_lift_g"] < stiff
+
+
 def test_ride_model_rests_on_its_wheels():
     q = ride.model(2.0, .25, 2.0); assert q["m"].sum() + 2 * ride.AXLE["un"] == pytest.approx(sum(r[0] for r in ride.ROWS), rel=1e-3)
     assert ride.road(2.2) * 1e6 == pytest.approx(16, rel=.1)            # ISO 8608 class A, whose IRI is 2.2 by the usual formula

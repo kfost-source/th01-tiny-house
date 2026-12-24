@@ -1,14 +1,18 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
 # Trailers compared at 88 km/h, all at the 12,500 lb limit. Whole house: kg, cg_x (metres behind the ball or pin), cg_z (metres above the road).
 # front, rear: walls of the lower body. nose: front of the raised part. axles: metres behind ball or pin, one run for each.
-# iz: kg m2 about the centre of mass, from the item lists. The layout's list of the present gooseneck has its centre 9 cm higher and 11% more yaw inertia than the trailer study's
-# list of the same house (24,175 kg m2), so the "high" rows add as much to the other two.
+# iz: kg m2 about the centre of mass. place: planned place of the belongings, as a share of the lower floor.
+# The layout's list of the present gooseneck has its centre 9 cm higher and 11% more yaw inertia than the trailer study's list of the same house (24,175 kg m2). About a third of the
+# 11% is the upper front wall, which only a gooseneck has and which the trailer study puts 2.45 m too far back; the rest is another interior. So each of the other trailers is run
+# twice: with its own list, and "high": 9 cm and the other interior's inertia added. The shorter gooseneck's front wall (50 kg) is put at its nose in both.
 speed: 24.44
-cargo: {kg: 270, place: 0.555}                # belongings that can all go to the rear or front wall; planned place as a share of the lower floor, as in layout_c.csv
+cargo: 270                                    # kg of belongings that can all go to the rear or front wall
 bars: [0.5, 1.0]                              # spring bars of the bumper-pull, as the share of the lost front axle load they give back; run for the axle place in bars_at
 trailers:
-  gooseneck now:               {kind: pin,  nose: -0.15, front: 2.30, rear: 8.25, kg: 5670, cg_x: 4.702, cg_z: 1.562, iz: 26873, axles: [5.85], hitch_max: 1191, status: "layout list with the 1,330 kg chassis"}
-  gooseneck 1 m shorter:       {kind: pin,  nose: -0.15, front: 2.30, rear: 7.25, kg: 5670, cg_x: 4.35, cg_z: 1.46, iz: 18290, axles: [5.35], hitch_max: 1191, status: "trailer study's list"}
-  gooseneck 1 m shorter, high: {kind: pin,  nose: -0.15, front: 2.30, rear: 7.25, kg: 5670, cg_x: 4.35, cg_z: 1.55, iz: 20300, axles: [5.35], hitch_max: 1191, status: "the same, centre 9 cm higher and 11% more yaw inertia"}
-  bumper-pull 8.0 m:           {kind: ball, nose: 1.80, front: 1.80, rear: 9.80, kg: 5670, cg_x: 5.73, cg_z: 1.42, iz: 28630, axles: [6.58, 6.66, 6.75], hitch_max: 907, status: "trailer study's list"}
-  bumper-pull 8.0 m, high:     {kind: ball, nose: 1.80, front: 1.80, rear: 9.80, kg: 5670, cg_x: 5.73, cg_z: 1.51, iz: 31780, axles: [6.58, 6.66, 6.75], bars_at: 6.66, hitch_max: 907, status: "the same, centre 9 cm higher and 11% more yaw inertia"}
+  gooseneck now:                {kind: pin,  nose: -0.15, front: 2.30, rear: 8.25, kg: 5670, cg_x: 4.697, cg_z: 1.564, iz: 26880, place: 0.555, axles: [5.85], hitch_max: 1191}
+  gooseneck 1 m shorter:        {kind: pin,  nose: -0.15, front: 2.30, rear: 7.25, kg: 5670, cg_x: 4.328, cg_z: 1.46, iz: 19090, place: 0.555, axles: [5.35], hitch_max: 1191}
+  gooseneck 1 m shorter, high:  {kind: pin,  nose: -0.15, front: 2.30, rear: 7.25, kg: 5670, cg_x: 4.328, cg_z: 1.55, iz: 20300, place: 0.555, axles: [5.35], hitch_max: 1191}
+  bumper-pull 8.0 m:            {kind: ball, nose: 1.80, front: 1.80, rear: 9.80, kg: 5670, cg_x: 5.73, cg_z: 1.42, iz: 28630, place: 0.608, axles: [6.58, 6.66, 6.75], bars_at: 6.66, hitch_max: 907}
+  bumper-pull 8.0 m, high:      {kind: ball, nose: 1.80, front: 1.80, rear: 9.80, kg: 5670, cg_x: 5.73, cg_z: 1.51, iz: 31780, place: 0.608, axles: [6.58, 6.66, 6.75], bars_at: 6.66, hitch_max: 907}
+  "bumper-pull, tongue 0.5 m longer":       {kind: ball, nose: 2.30, front: 2.30, rear: 10.30, kg: 5670, cg_x: 6.23, cg_z: 1.42, iz: 28630, place: 0.608, axles: [7.24], hitch_max: 907}
+  "bumper-pull, tongue 0.5 m longer, high": {kind: ball, nose: 2.30, front: 2.30, rear: 10.30, kg: 5670, cg_x: 6.23, cg_z: 1.51, iz: 31780, place: 0.608, axles: [7.24], hitch_max: 907}

@@ -1,6 +1,7 @@
 budget_line,item,kg,room_x_mm,y_mm,above_road_mm,length_mm
 power_wiring,low power box,10,-322,503,1082,330
 interior,low power box,4,-322,503,1082,330
+trailer_extras,chemical box,2,-322,1643,1327,330
 climate,outdoor units,50,-322,1073,1082,330
 battery,battery box,316,1625,624,501,1680
 water_system,treated greywater,12,3350,1073,622,900
@@ -27,8 +28,8 @@ water_system,kitchen,40,2780,1866,1287,1600
 interior,wall cupboards,9,3315,1986,2762,530
 interior,shelf over the window,3,2510,2036,2837,1060
 garden_doser,dosing machine,162.5,4124,1831,1552,997
-power_wiring,power bay,85,4124,1866,2747,997
-interior,power bay,25,4124,1866,2747,997
+power_wiring,power bay,85,4122,1841,2717,1065
+interior,power bay,25,4122,1841,2717,1065
 interior,sun bench,15,5140,275,1062,1071
 interior,far bench,15,5173,1871,1062,1006
 interior,table,14,5190,1073,1567,880
@@ -57,8 +58,11 @@ trailer_extras,"second way out, beyond its ladder",11,-1300,1946,2000,500
 trailer_extras,second ladder at the deck,4,-1300,1946,2000,500
 trailer_extras,ladder at the bench window,4,5776,1073,507,200
 trailer_extras,"handrail, blinds, curtain",6,100,1073,2037,600
-trailer_extras,frame under the power bay,12,4124,1866,2747,997
-trailer_extras,patches at rear window and hatch,9,4124,1866,2747,997
+trailer_extras,screens closed by hand,10,2590,400,2307,1980
+trailer_extras,air duct and grilles at the bed,3,-1300,1946,2000,500
+trailer_extras,hand vent in the front door,1,1570,1846,1037,700
+trailer_extras,frame under the power bay,12,4122,1841,2717,1065
+trailer_extras,patches at rear window and hatch,9,4122,1841,2717,1065
 small_items,Wet root media left in the trays,35.0,2590,400,2307,1980
 small_items,Living plants,15.0,2590,400,2307,1980
 small_items,Water left in channels and pipes,8.0,4085,270,2032,1000
@@ -98,6 +102,6 @@ cargo,belongings in kitchen,90,2780,1866,1287,1600
 cargo,belongings in aisle,45,2590,1163,1437,2050
 shell,lower shell,842.6,2838,1073,2077,5676
 shell,deck shell,248.9,-1225,1073,2550,2450
-chassis,neck,292,-1150,1073,1737,2300
-chassis,lower frame,623,2838,1073,547,5676
+chassis,neck,292.5,-1150,1073,1737,2300
+chassis,lower frame,622.5,2838,1073,547,5676
 chassis,axles and wheels,415.0,axle,1073,397,900

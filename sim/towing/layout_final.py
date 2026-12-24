@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""The nearly final interior with the heavier chassis (layout_c.csv: concept A of interior/masses.csv, 2026-12-24; chassis 1,330 kg, its extra 80 kg split 42 neck, 38 lower frame by us).
+"""The merged interior with the heavier chassis (layout_c.csv: "A Rear window" of interior/masses.csv, 2026-12-24; chassis 1,330 kg, its extra 80 kg split 42 neck, 38 lower frame by us).
 Sway at 88 km/h, varied inputs, hitch load and loading rule, tipping. SIMULATED from ASSUMED places, tyres, springs and trucks.
 Run with the toolset loaded:  python sim/towing/layout_final.py [sway|inputs|direct|tip|hitch]     writes results/layout_final_*.{txt,json}"""
 import csv, json, sys
@@ -35,9 +35,11 @@ def nudges(key, t, a, s="88", **kw): return [{**j, "name": f"{key}|{tn}|nudge{s}
 
 
 def left(q, after):
-    """Swing left after three cycles. Too few swings to count: 0 if under 0.5% of the peak angle is left after 8 s, otherwise unread (nan). Folded: endless."""
+    """Swing left after three cycles. Too few swings to count: 0 if under 0.5% of the peak angle is left after 8 s, otherwise worked out from the damping of the swings there are. Folded: endless."""
     if q["folded"]: return float("inf")
-    x = R.decay(q, after)["left"]; h = np.abs(np.array(q["hist"])); return 0.0 if x != x and h[h[:, 0] > 8, 1].max() < .005 * h[:, 1].max() else x
+    d = R.decay(q, after); x, z = d["left"], d["zeta"]
+    if x == x: return x
+    h = np.abs(np.array(q["hist"])); return 0.0 if h[h[:, 0] > 8, 1].max() < .005 * h[:, 1].max() else float(np.exp(-2 * np.pi * R.NC * z / np.sqrt(1 - z * z)))
 
 
 def worst(o, key, s, tn): v = [left(o[f"{key}|{tn}|{k}|{s}"], f) for k, (_, f) in KINDS.items()]; return float("nan") if any(x != x for x in v) else max(v)
@@ -114,7 +116,7 @@ def inputs():
 def tip():
     """A swerve (one sine of steering) that gets sharper until a house wheel leaves the road, and a slow steady turn that tightens."""
     out, info, res = base(); say = lambda s: (print(s), out.append(s)); js = []; amps = (.02, .03, .04, .05, .06, .08, .10, .12)
-    cs = {"nearly final layout": ({}, 1), "power bay on the floor": (dict(power_z=1.15), 1), "nearly final layout, 12,500 lb": (dict(total=Q.CAP), 1), "nearly final layout, softer springs": ({}, .75), "nearly final layout, stiffer springs": ({}, 1.25)}
+    cs = {"merged layout": ({}, 1), "power bay on the floor": (dict(power_z=1.15), 1), "merged layout, 12,500 lb": (dict(total=Q.CAP), 1), "merged layout, softer springs": ({}, .75), "merged layout, stiffer springs": ({}, 1.25)}
     for n, (kw, h) in cs.items():
         t = props(load(**kw), AX); info.append((n, t)); g = Q.rig(t, AX, SHORT)
         for s, u in SP.items():
@@ -157,9 +159,9 @@ def hitch(limit=1191):
     """How much may be carried at the front of the lower floor (0.4 m behind its front wall) before the hitch passes the limit: belongings moved there from their planned places, or extra things put there."""
     out, _, res = base(); say = lambda s: (print(s), out.append(s)); cargo = sum(r[2] for r in B if r[0] == "cargo"); say(f"belongings in the list {cargo:.0f} kg; hitch limit {limit} kg")
     for wn, tot in (("own weight", None), ("12,500 lb", Q.CAP)):
-        for a in (5.70, 5.75, 5.80, 5.85, 5.90, 5.96, 6.03):
-            t = props(load(tot), a); room = limit - t["tongue"]; full = props(load(tot, cargo_front=1), a)["tongue"] - t["tongue"]; add = room / (1 - (F + .4) / a); deck = room / (1 - .98 / a)
-            r = res[f"{wn}|{a:.2f}"] = dict(share=t["frac"], hitch_kg=t["tongue"], moved_kg=cargo * room / full, extra_front_kg=add, extra_deck_kg=deck); say(f"{wn:10} axles {a:.2f} m: planned {t['frac']:.1%} = {t['tongue']:.0f} kg, room {room:.0f} kg; belongings that may move to the front {r['moved_kg']:.0f} kg of {cargo:.0f}; or extra weight at the front {add:.0f} kg, or over the truck {deck:.0f} kg" + ("" if t["m"] < Q.CAP - 1 else " (already at the weight limit, so only instead of something else)"))
+        for a in (5.75, 5.80, 5.85, 5.90, 5.96):
+            t = props(load(tot), a); room = limit - t["tongue"]; full = props(load(tot, cargo_front=1), a)["tongue"] - t["tongue"]; back = t["tongue"] - props(load(tot, cargo_rear=1), a)["tongue"]; rear = cargo * (t["tongue"] - .18 * t["m"]) / back; add = room / (1 - (F + .4) / a); deck = room / (1 - .98 / a)
+            r = res[f"{wn}|{a:.2f}"] = dict(share=t["frac"], hitch_kg=t["tongue"], moved_kg=cargo * room / full, extra_front_kg=add, extra_deck_kg=deck, rear_kg=rear); say(f"{wn:10} axles {a:.2f} m: planned {t['frac']:.1%} = {t['tongue']:.0f} kg, room {room:.0f} kg; belongings that may move to the front {r['moved_kg']:.0f} kg of {cargo:.0f}; or extra weight at the front {add:.0f} kg, or over the truck {deck:.0f} kg; belongings that may move to the rear wall before the share falls to 18% {rear:.0f} kg" + ("" if t["m"] < Q.CAP - 1 else " (already at the weight limit, so only instead of something else)"))
     save("hitch", out, res)
 
 

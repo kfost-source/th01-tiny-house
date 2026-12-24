@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """The trailers of compare_cases.yaml through the same tests at 88 km/h: sway loaded as planned, with all belongings at the rear or front wall, and with the hitch share two points lower; varied inputs; tipping. SIMULATED.
-Run with the toolset loaded:  python sim/towing/compare_cases.py     writes results/compare_cases.{txt,json}"""
-import json
+Run with the toolset loaded:  python sim/towing/compare_cases.py [direct]     writes results/compare_cases.{txt,json}"""
+import json, sys
 import numpy as np, yaml
 from scipy.stats import qmc
 import gooseneck as Q, linear as L, layout_final as A, run_all as R
@@ -11,7 +11,7 @@ C = yaml.safe_load((A.HERE / "compare_cases.yaml").read_text(encoding="utf-8"));
 def state(d, a, load="planned"):
     """House numbers with the axles at a. rear, front: all belongings 0.4 m from that wall. low: load slid from the middle of the lower floor to the rear wall until the hitch share is two points lower."""
     m, x, f, r = d["kg"], d["cg_x"], d["front"], d["rear"]; iz = d["iz"]; k, b, c = 0, x, x
-    if load in ("rear", "front"): k, c, b = C["cargo"]["kg"], f + C["cargo"]["place"] * (r - f), r - .4 if load == "rear" else f + .4
+    if load in ("rear", "front"): k, c, b = C["cargo"], f + d["place"] * (r - f), r - .4 if load == "rear" else f + .4
     if load == "low": c, b = (f + r) / 2, r - .4; k = m * .02 * a / (b - c)
     x2 = x + k * (b - c) / m; iz += k * ((b - x) ** 2 - (c - x) ** 2) - m * (x2 - x) ** 2; s = 1 - x2 / a
     return dict(m=m, x=x2, z=d["cg_z"], iz=iz, tongue=m * s, frac=s, axles=m * (1 - s))
@@ -25,7 +25,7 @@ def setup(d):
 
 def rule(d, a):
     """Belongings that may move from their planned places to the front wall, and what may be added at the front wall, before the hitch passes its limit. kg."""
-    t = state(d, a); f, r = d["front"], d["rear"]; room = d["hitch_max"] - t["tongue"]; place = f + C["cargo"]["place"] * (r - f)
+    t = state(d, a); f, r = d["front"], d["rear"]; room = d["hitch_max"] - t["tongue"]; place = f + d["place"] * (r - f)
     return dict(room=room, move=room * a / (place - f - .4), add=room / (1 - (f + .4) / a), per_cm=t["m"] * .01 / a)
 
 
@@ -52,7 +52,7 @@ def main():
                 if w == "planned": g = Q.rig(t, a, A.SHORT, tk=dict(overhang=ov)); js += [{**Q.job(f"{k}|swerve|{x}", g, t, V, steer=dict(amp=x, hz=.5)), "T": 8, "zh": zh} for x in amps] + [{**Q.job(f"{k}|turn", g, t, V, hold=dict(amp=.16, ramp=16.0)), "T": 17, "zh": zh}]
     o = R.chrono(js); X = qmc.scale(qmc.Sobol(8, seed=1).random(512), A.LO, A.HI); say("88 km/h, 5,670 kg. Swing left (limit 5%): long bed / short bed / short bed with soft springs; varied: 512 input sets that pass, with the body-roll loss of normal / soft springs")
     for k, d, t, a, w, ov in info:
-        setup(d); v = A.show(o, k)["88"]; r = res[k] = dict(status=d["status"], kg=t["m"], axle=a, share=t["frac"], hitch_kg=t["tongue"], left=v); line = f"{k:42} {t['frac']:.1%} = {t['tongue']:.0f} kg{' OVER ' + str(d['hitch_max']) if t['tongue'] > d.get('hitch_max', 1e9) + 1 else ''}: " + " / ".join("UNREAD" if x != x else f"{x:.1%}" for x in v)
+        setup(d); v = A.show(o, k)["88"]; r = res[k] = dict(kg=t["m"], axle=a, share=t["frac"], hitch_kg=t["tongue"], left=v); line = f"{k:42} {t['frac']:.1%} = {t['tongue']:.0f} kg{' OVER ' + str(d['hitch_max']) if t['tongue'] > d.get('hitch_max', 1e9) + 1 else ''}: " + " / ".join("UNREAD" if x != x else f"{x:.1%}" for x in v)
         if w in ("rear", "low"):
             z = []; gap = [L.sway(Q.rig(t, a, A.TR[tn][0], tk=dict(overhang=ov)), V)[0] - R.decay(o[f"{k}|{tn}|nudge88"], 3.2)["zeta"] for tn in A.HARD]
             for x in X: Q.T["aero_x"] = d["nose"] + x[6] * (d["rear"] - d["nose"]); z.append(L.sway(Q.rig(t, a, tk=dict(overhang=ov + x[3], wheelbase=x[4], mass=x[5], stiff=(x[1], x[7])), tyre=x[0], iz=x[2]), V)[0])
@@ -63,8 +63,21 @@ def main():
         if a == d.get("bars_at"):
             for q in C["bars"]: v = A.show(o, f"{k}|bars{q}")["88"]; r[f"bars{q}"] = v; line += f"; spring bars giving back {q:.0%}: " + " / ".join("UNREAD" if x != x else f"{x:.1%}" for x in v)
         say(line)
-        if w == "planned": r["rule"] = u = rule(d, a); say(f"    room to {d['hitch_max']} kg: {u['room']:.0f} kg; of {C['cargo']['kg']} kg belongings {u['move']:.0f} may move to the front wall, or {u['add']:.0f} kg may be added there; centre of mass 1 cm further forward puts {u['per_cm']:.0f} kg on the hitch")
+        if w == "planned": r["rule"] = u = rule(d, a); say(f"    room to {d['hitch_max']} kg: {u['room']:.0f} kg; of {C['cargo']} kg belongings {u['move']:.0f} may move to the front wall, or {u['add']:.0f} kg may be added there; centre of mass 1 cm further forward puts {u['per_cm']:.0f} kg on the hitch")
     (R.OUT / "compare_cases.txt").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n"); (R.OUT / "compare_cases.json").write_text(json.dumps(res, indent=1), encoding="utf-8", newline="\n")
 
 
-if __name__ == "__main__": main()
+def direct(n=64):
+    """64 varied input sets in the 3D model itself, all belongings at the rear wall, lane change only."""
+    out, js, info, res = [], [], [], {}; say = lambda s: (print(s), out.append(s)); X = qmc.scale(qmc.Sobol(8, seed=1).random(n), A.LO, A.HI)
+    for k, a in (("gooseneck now", 5.85), ("gooseneck 1 m shorter, high", 5.35), ("bumper-pull 8.0 m, high", 6.66), ("bumper-pull 8.0 m, high", 6.75), ("bumper-pull, tongue 0.5 m longer, high", 7.24)):
+        d = C["trailers"][k]; ov, zh = setup(d); t = state(d, a, "rear"); info.append(f"{k}|{a}")
+        for i, x in enumerate(X):
+            Q.T["aero_x"] = d["nose"] + x[6] * (d["rear"] - d["nose"]); g = Q.rig(t, a, tk=dict(overhang=ov + x[3], wheelbase=x[4], mass=x[5], stiff=(x[1], x[7])), tyre=x[0], iz=x[2])
+            js += [{**Q.job(f"{k}|{a}|{i}|{h}", g, t, V, steer=dict(A.D["steer"])), "T": 14, "hz2": h, "zh": zh} for h in (2.0, 1.5)]
+    o = R.chrono(js); say(f"{n} varied input sets in the 3D model, 88 km/h, 5,670 kg, all belongings at the rear wall, lane change: sets that pass with normal / soft springs")
+    for k in info: v = [np.array([A.left(o[f"{k}|{i}|{h}"], A.KINDS["turn"][1]) for i in range(n)]) for h in (2.0, 1.5)]; res[k] = [float((q <= .05).mean()) for q in v]; say(f"{k:46} {res[k][0]:.0%} / {res[k][1]:.0%}; middle {np.nanmedian(v[0]):.1%} / {np.nanmedian(v[1]):.1%}; unread {sum(int(np.isnan(q).sum()) for q in v)}")
+    (R.OUT / "compare_direct.txt").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n"); (R.OUT / "compare_direct.json").write_text(json.dumps(res, indent=1), encoding="utf-8", newline="\n")
+
+
+if __name__ == "__main__": direct() if sys.argv[1:] == ["direct"] else main()

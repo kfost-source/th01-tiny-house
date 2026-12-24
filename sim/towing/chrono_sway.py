@@ -77,7 +77,7 @@ def simulate(j):
             for w in wh[i]:                                          # vertical: tandem axles share load evenly
                 p = V3(w.x, w.y, 0); q = b.TransformPointLocalToParent(p); v = b.PointSpeedLocalToParent(p)
                 w.r = b.PointSpeedLocalToParent(V3(w.x, w.y, -z0))       # slip is felt at the road, where the force acts
-                w.q, w.v = q, v; w.Fz = w.F0 - w.k * (q.z - z0) - w.cd * v.z; g.setdefault(w.group, []).append(w)
+                w.g = b.TransformPointLocalToParent(V3(w.x, w.y, -z0)); w.q, w.v = q, v; w.Fz = w.F0 - w.k * (q.z - z0) - w.cd * v.z; g.setdefault(w.group, []).append(w)
             for ws in g.values():
                 f = max(0.0, sum(w.Fz for w in ws) / len(ws))
                 for w in ws: w.Fz = f
@@ -91,7 +91,7 @@ def simulate(j):
                 Fy = fiala(max(C, 0.0), w.a, math.sqrt(w.mu ** 2 - bk ** 2) * w.Fz); Fb = -bk * w.Fz
                 if stop and bk >= w.mu:                                  # locked wheel: friction points against the sliding direction
                     vv = math.hypot(vx, vy) or 1.0; Fb, Fy = -w.mu * w.Fz * vx / vv, -w.mu * w.Fz * vy / vv
-                b.AccumulateForce(0, V3(Fb * cw - Fy * sw, Fb * sw + Fy * cw, w.Fz), V3(w.q.x, w.q.y, 0.0), False)
+                b.AccumulateForce(0, V3(Fb * cw - Fy * sw, Fb * sw + Fy * cw, w.Fz), V3(w.g.x, w.g.y, 0.0), False)      # the tyre stays on the road under the body, so a leaning body moves its weight sideways (roll centre at the road)
                 low = min(low, w.Fz / w.F0); use = max(use, abs(Fy) / (w.mu * w.Fz) if w.Fz > 1 else 1.0)
             if bars: b.AccumulateTorque(0, V3(0, bars if i == 0 else -bars, 0), True)
             ka, xa = (r["aero1"], 0.0) if i == 0 else (r["aero"], h - r["aero_x"])

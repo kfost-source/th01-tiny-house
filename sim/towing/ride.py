@@ -68,7 +68,7 @@ CASES = {"2.0 Hz springs": (2.0, .25, 2.0), "2.5 Hz springs": (2.5, .25, 2.0), "
 
 def main():
     out, res = [], {}; say = lambda s: (print(s), out.append(s)); say("ride = rms of the changing bending moment / moment at rest. life = the mix of roads by damage (cube), and corrected from 2.5 waves per second, as the chassis study counts, to the waves found")
-    for wn, tot in (("5,324 kg", None), ("5,670 kg", 5670)):
+    for wn, tot in (("5,340 kg", None), ("5,670 kg", 5670)):
         for c, (hz, ze, st) in CASES.items():
             if tot and "Hz springs" not in c: continue
             q = model(hz, ze, st, tot); ev = np.linalg.eigvals(np.linalg.solve(q["M"], q["K"].real)).real; mid = (q["x"][:-1] + q["x"][1:]) / 2
