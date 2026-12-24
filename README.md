@@ -10,7 +10,7 @@ TH-01 is an open design for one towable, highly automated tiny house for two peo
 ## What we know so far
 
 - The first mass budget adds up to 4,030 kg ready to tow. Our own recalculation gives 4,114 kg, a margin of 9.3% (CALCULATED from ASSUMED inputs). The wall study makes it lower, about 8%.
-- The planned 7 kW of solar does not fit. Six roof panels and eight loose ground panels give about 6 kW.
+- The planned 7 kW of solar does not fit. Five roof panels and eight loose ground panels give about 5.6 kW beside the 2 m² skylight.
 - Daylight lights the room easily, even without the skylight. The plants get far less sun than first assumed, so lamps do most of the work.
 - 6 m² of garden gives at most about 660 g of food a day on assumed yields, short of the 800 g target. About 8 m² could reach it in good months, at a cost in mass, drying and power.
 - The owner keeps the full-size dosing machine, so the mass margin is under the 10% goal for now.

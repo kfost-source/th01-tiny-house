@@ -12,8 +12,8 @@ from pathlib import Path
 import numpy as np, pandas as pd, pvlib
 
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parent.parent; W = ROOT / "_scratch" / "daylight"
-WIDTH = float(sys.argv[sys.argv.index("--width") + 1]) if "--width" in sys.argv else 2550.0     # outside width, mm
-SUF = "" if WIDTH == 2550 else f"_{WIDTH:.0f}"
+WIDTH = float(sys.argv[sys.argv.index("--width") + 1]) if "--width" in sys.argv else 2420.0     # outside width, mm, owner choice DEC-004
+SUF = "" if WIDTH == 2420 else f"_{WIDTH:.0f}"
 D = round(WIDTH / 1000 - 0.20, 3); H, BATH = 2.45, 5.3     # inside size; a closed bathroom fills x > BATH
 TVIS, DIRT = 0.65, 0.92                       # glass visible transmission, dirt
 REFL = dict(ceiling=0.85, wall=0.75, floor=0.40, cabinet=0.60, soil=0.10, closed=0.10)

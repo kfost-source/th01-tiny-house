@@ -2,62 +2,62 @@
  "glass_m2": {
   "A block of vines": {
    "south": 4.5,
-   "sky": 2.0,
+   "sky": 1.81,
    "other": 2.5
   },
   "B low hedge": {
    "south": 4.5,
-   "sky": 2.0,
+   "sky": 1.81,
    "other": 2.5
   },
   "C block of vines, roof strip": {
    "south": 4.5,
-   "sky": 1.41,
+   "sky": 0.74,
    "other": 2.5
   }
  },
  "sensors": {
-  "A block of vines": 150,
-  "B low hedge": 141,
-  "C block of vines, roof strip": 159
+  "A block of vines": 151,
+  "B low hedge": 142,
+  "C block of vines, roof strip": 143
  },
  "checks": {
   "outdoor_horizontal_from_unit_sky_should_be_pi": 3.1415929794311523,
   "daylight_factor": {
    "south": {
-    "radiance": 0.0894,
-    "hand": 0.0976
+    "radiance": 0.0917,
+    "hand": 0.0981
    },
    "sky": {
-    "radiance": 0.0566,
-    "hand": 0.0657
+    "radiance": 0.0533,
+    "hand": 0.0617
    },
    "other": {
-    "radiance": 0.0501,
+    "radiance": 0.05,
     "hand": 0.0559
    }
   },
   "daylight_factor_total": {
-   "radiance": 0.1961,
-   "hand": 0.2192
+   "radiance": 0.195,
+   "hand": 0.2157
   },
   "Seattle A, base": {
-   "hours_75pct_lit": 0.9421737814108386,
-   "mean_lux": 5553.0654296875,
-   "vines_lux": 11793.8779296875,
-   "trays_lux": 6931.015625
+   "hours_75pct_lit": 0.9361186799878898,
+   "mean_lux": 5447.98583984375,
+   "vines_lux": 11781.138671875,
+   "trays_lux": 6702.61669921875
   },
   "Seattle A, finer rays": {
-   "hours_75pct_lit": 0.9426279140175597,
-   "mean_lux": 5590.5400390625,
-   "vines_lux": 11791.5185546875,
-   "trays_lux": 6955.4501953125
+   "hours_75pct_lit": 0.9372540115046927,
+   "mean_lux": 5478.9306640625,
+   "vines_lux": 11793.603515625,
+   "trays_lux": 6730.99609375
   },
   "Seattle A, sensors on the floor": {
-   "hours_75pct_lit": 0.9119739630638813,
-   "mean_lux": 4141.80810546875,
-   "vines_lux": 11767.9287109375,
-   "trays_lux": 6919.01025390625
+   "hours_75pct_lit": 0.9029669996972449,
+   "mean_lux": 3962.411376953125,
+   "vines_lux": 11800.5830078125,
+   "trays_lux": 6699.67138671875
   }
  }
 }

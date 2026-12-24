@@ -1,301 +1,301 @@
 layout_r,site,month,roof_kwh,lamps,extra_heat_kwh,net
-"R1 light panels, 2 m2 skylight",Denver,1,4.45,7.72,0.29,-3.56
-"R1 light panels, 2 m2 skylight",Denver,2,6.52,6.89,0.24,-0.61
-"R1 light panels, 2 m2 skylight",Denver,3,8.0,8.43,0.21,-0.64
-"R1 light panels, 2 m2 skylight",Denver,4,10.01,9.44,0.15,0.42
-"R1 light panels, 2 m2 skylight",Denver,5,10.86,10.15,0.1,0.62
-"R1 light panels, 2 m2 skylight",Denver,6,11.59,10.53,0.02,1.04
-"R1 light panels, 2 m2 skylight",Denver,7,11.9,10.68,0.0,1.21
-"R1 light panels, 2 m2 skylight",Denver,8,10.44,10.81,0.0,-0.37
-"R1 light panels, 2 m2 skylight",Denver,9,9.23,10.66,0.04,-1.46
+"R1 light panels, 2 m2 skylight",Denver,1,4.45,7.68,0.29,-3.52
+"R1 light panels, 2 m2 skylight",Denver,2,6.52,6.85,0.24,-0.57
+"R1 light panels, 2 m2 skylight",Denver,3,8.0,8.44,0.21,-0.65
+"R1 light panels, 2 m2 skylight",Denver,4,10.01,9.53,0.15,0.33
+"R1 light panels, 2 m2 skylight",Denver,5,10.86,10.19,0.1,0.57
+"R1 light panels, 2 m2 skylight",Denver,6,11.59,10.56,0.02,1.01
+"R1 light panels, 2 m2 skylight",Denver,7,11.9,10.71,0.0,1.18
+"R1 light panels, 2 m2 skylight",Denver,8,10.44,10.84,0.0,-0.4
+"R1 light panels, 2 m2 skylight",Denver,9,9.23,10.67,0.04,-1.48
 "R1 light panels, 2 m2 skylight",Denver,10,7.12,9.16,0.11,-2.16
-"R1 light panels, 2 m2 skylight",Denver,11,4.86,7.6,0.2,-2.93
-"R1 light panels, 2 m2 skylight",Denver,12,3.91,7.66,0.22,-3.98
-"R1 light panels, 2 m2 skylight",Minneapolis,1,2.74,9.05,0.35,-6.66
-"R1 light panels, 2 m2 skylight",Minneapolis,2,4.78,7.81,0.32,-3.35
-"R1 light panels, 2 m2 skylight",Minneapolis,3,6.76,8.38,0.24,-1.86
-"R1 light panels, 2 m2 skylight",Minneapolis,4,7.69,9.45,0.16,-1.93
-"R1 light panels, 2 m2 skylight",Minneapolis,5,9.91,10.29,0.07,-0.44
-"R1 light panels, 2 m2 skylight",Minneapolis,6,9.53,10.67,0.01,-1.15
-"R1 light panels, 2 m2 skylight",Minneapolis,7,10.15,10.69,0.0,-0.54
-"R1 light panels, 2 m2 skylight",Minneapolis,8,8.63,10.8,0.0,-2.17
-"R1 light panels, 2 m2 skylight",Minneapolis,9,7.19,10.62,0.02,-3.46
-"R1 light panels, 2 m2 skylight",Minneapolis,10,4.96,8.91,0.12,-4.07
-"R1 light panels, 2 m2 skylight",Minneapolis,11,3.02,8.75,0.22,-5.94
-"R1 light panels, 2 m2 skylight",Minneapolis,12,1.92,9.85,0.3,-8.24
-"R1 light panels, 2 m2 skylight",Seattle,1,1.98,9.8,0.2,-8.03
+"R1 light panels, 2 m2 skylight",Denver,11,4.86,7.57,0.2,-2.9
+"R1 light panels, 2 m2 skylight",Denver,12,3.91,7.62,0.22,-3.93
+"R1 light panels, 2 m2 skylight",Minneapolis,1,2.74,9.04,0.35,-6.65
+"R1 light panels, 2 m2 skylight",Minneapolis,2,4.78,7.79,0.32,-3.33
+"R1 light panels, 2 m2 skylight",Minneapolis,3,6.76,8.39,0.24,-1.87
+"R1 light panels, 2 m2 skylight",Minneapolis,4,7.69,9.5,0.16,-1.98
+"R1 light panels, 2 m2 skylight",Minneapolis,5,9.91,10.33,0.07,-0.48
+"R1 light panels, 2 m2 skylight",Minneapolis,6,9.53,10.69,0.01,-1.17
+"R1 light panels, 2 m2 skylight",Minneapolis,7,10.15,10.71,0.0,-0.56
+"R1 light panels, 2 m2 skylight",Minneapolis,8,8.63,10.83,0.0,-2.19
+"R1 light panels, 2 m2 skylight",Minneapolis,9,7.19,10.63,0.02,-3.46
+"R1 light panels, 2 m2 skylight",Minneapolis,10,4.96,8.9,0.12,-4.06
+"R1 light panels, 2 m2 skylight",Minneapolis,11,3.02,8.71,0.22,-5.91
+"R1 light panels, 2 m2 skylight",Minneapolis,12,1.92,9.83,0.3,-8.22
+"R1 light panels, 2 m2 skylight",Seattle,1,1.98,9.79,0.2,-8.02
 "R1 light panels, 2 m2 skylight",Seattle,2,2.95,9.44,0.19,-6.69
-"R1 light panels, 2 m2 skylight",Seattle,3,4.87,9.24,0.17,-4.55
-"R1 light panels, 2 m2 skylight",Seattle,4,7.51,9.19,0.14,-1.82
-"R1 light panels, 2 m2 skylight",Seattle,5,9.73,9.52,0.09,0.12
-"R1 light panels, 2 m2 skylight",Seattle,6,10.63,9.74,0.07,0.82
-"R1 light panels, 2 m2 skylight",Seattle,7,11.98,10.33,0.04,1.61
-"R1 light panels, 2 m2 skylight",Seattle,8,8.72,10.52,0.04,-1.84
-"R1 light panels, 2 m2 skylight",Seattle,9,6.58,9.66,0.07,-3.15
-"R1 light panels, 2 m2 skylight",Seattle,10,4.06,8.88,0.13,-4.95
-"R1 light panels, 2 m2 skylight",Seattle,11,2.18,9.7,0.17,-7.69
-"R1 light panels, 2 m2 skylight",Seattle,12,1.42,10.41,0.18,-9.16
-"R1 light panels, 2 m2 skylight",Phoenix,1,5.8,7.88,0.12,-2.2
-"R1 light panels, 2 m2 skylight",Phoenix,2,7.58,9.46,0.08,-1.97
-"R1 light panels, 2 m2 skylight",Phoenix,3,9.29,10.29,0.06,-1.06
-"R1 light panels, 2 m2 skylight",Phoenix,4,12.42,10.67,0.0,1.75
-"R1 light panels, 2 m2 skylight",Phoenix,5,13.53,10.65,0.0,2.89
-"R1 light panels, 2 m2 skylight",Phoenix,6,14.19,10.41,0.0,3.77
+"R1 light panels, 2 m2 skylight",Seattle,3,4.87,9.25,0.17,-4.55
+"R1 light panels, 2 m2 skylight",Seattle,4,7.51,9.23,0.14,-1.86
+"R1 light panels, 2 m2 skylight",Seattle,5,9.73,9.58,0.09,0.06
+"R1 light panels, 2 m2 skylight",Seattle,6,10.63,9.8,0.07,0.76
+"R1 light panels, 2 m2 skylight",Seattle,7,11.98,10.38,0.04,1.56
+"R1 light panels, 2 m2 skylight",Seattle,8,8.72,10.55,0.04,-1.87
+"R1 light panels, 2 m2 skylight",Seattle,9,6.58,9.67,0.07,-3.16
+"R1 light panels, 2 m2 skylight",Seattle,10,4.06,8.87,0.13,-4.94
+"R1 light panels, 2 m2 skylight",Seattle,11,2.18,9.67,0.17,-7.66
+"R1 light panels, 2 m2 skylight",Seattle,12,1.42,10.39,0.18,-9.15
+"R1 light panels, 2 m2 skylight",Phoenix,1,5.8,7.83,0.12,-2.15
+"R1 light panels, 2 m2 skylight",Phoenix,2,7.58,9.47,0.08,-1.97
+"R1 light panels, 2 m2 skylight",Phoenix,3,9.29,10.32,0.06,-1.09
+"R1 light panels, 2 m2 skylight",Phoenix,4,12.42,10.69,0.0,1.72
+"R1 light panels, 2 m2 skylight",Phoenix,5,13.53,10.66,0.0,2.87
+"R1 light panels, 2 m2 skylight",Phoenix,6,14.19,10.39,0.0,3.79
 "R1 light panels, 2 m2 skylight",Phoenix,7,13.05,10.55,0.0,2.5
-"R1 light panels, 2 m2 skylight",Phoenix,8,11.46,10.8,0.0,0.65
-"R1 light panels, 2 m2 skylight",Phoenix,9,10.23,10.92,0.0,-0.69
-"R1 light panels, 2 m2 skylight",Phoenix,10,8.66,10.78,0.0,-2.12
-"R1 light panels, 2 m2 skylight",Phoenix,11,6.42,9.92,0.04,-3.54
-"R1 light panels, 2 m2 skylight",Phoenix,12,5.43,9.42,0.07,-4.06
-"R1 light panels, 2 m2 skylight",Atlanta,1,4.71,7.84,0.19,-3.31
-"R1 light panels, 2 m2 skylight",Atlanta,2,5.67,8.98,0.13,-3.44
-"R1 light panels, 2 m2 skylight",Atlanta,3,7.68,9.87,0.1,-2.29
-"R1 light panels, 2 m2 skylight",Atlanta,4,9.25,10.4,0.05,-1.2
-"R1 light panels, 2 m2 skylight",Atlanta,5,9.12,10.72,0.01,-1.61
-"R1 light panels, 2 m2 skylight",Atlanta,6,10.33,10.63,0.0,-0.3
-"R1 light panels, 2 m2 skylight",Atlanta,7,10.06,10.7,0.0,-0.64
-"R1 light panels, 2 m2 skylight",Atlanta,8,9.41,10.86,0.0,-1.45
-"R1 light panels, 2 m2 skylight",Atlanta,9,7.95,10.93,0.0,-2.97
-"R1 light panels, 2 m2 skylight",Atlanta,10,7.24,10.39,0.05,-3.2
-"R1 light panels, 2 m2 skylight",Atlanta,11,5.27,8.94,0.1,-3.77
-"R1 light panels, 2 m2 skylight",Atlanta,12,4.28,8.07,0.16,-3.95
-"R2 glass panels, 2 m2 skylight",Denver,1,5.46,7.72,0.29,-2.54
-"R2 glass panels, 2 m2 skylight",Denver,2,8.01,6.89,0.24,0.88
-"R2 glass panels, 2 m2 skylight",Denver,3,9.82,8.43,0.21,1.18
-"R2 glass panels, 2 m2 skylight",Denver,4,12.29,9.44,0.15,2.7
-"R2 glass panels, 2 m2 skylight",Denver,5,13.34,10.15,0.1,3.09
-"R2 glass panels, 2 m2 skylight",Denver,6,14.23,10.53,0.02,3.68
-"R2 glass panels, 2 m2 skylight",Denver,7,14.61,10.68,0.0,3.92
-"R2 glass panels, 2 m2 skylight",Denver,8,12.82,10.81,0.0,2.01
-"R2 glass panels, 2 m2 skylight",Denver,9,11.34,10.66,0.04,0.64
-"R2 glass panels, 2 m2 skylight",Denver,10,8.74,9.16,0.11,-0.54
-"R2 glass panels, 2 m2 skylight",Denver,11,5.97,7.6,0.2,-1.82
-"R2 glass panels, 2 m2 skylight",Denver,12,4.8,7.66,0.22,-3.08
-"R2 glass panels, 2 m2 skylight",Minneapolis,1,3.36,9.05,0.35,-6.03
-"R2 glass panels, 2 m2 skylight",Minneapolis,2,5.87,7.81,0.32,-2.26
-"R2 glass panels, 2 m2 skylight",Minneapolis,3,8.3,8.38,0.24,-0.32
-"R2 glass panels, 2 m2 skylight",Minneapolis,4,9.44,9.45,0.16,-0.18
-"R2 glass panels, 2 m2 skylight",Minneapolis,5,12.17,10.29,0.07,1.82
-"R2 glass panels, 2 m2 skylight",Minneapolis,6,11.7,10.67,0.01,1.02
-"R2 glass panels, 2 m2 skylight",Minneapolis,7,12.47,10.69,0.0,1.78
-"R2 glass panels, 2 m2 skylight",Minneapolis,8,10.6,10.8,0.0,-0.2
-"R2 glass panels, 2 m2 skylight",Minneapolis,9,8.83,10.62,0.02,-1.82
-"R2 glass panels, 2 m2 skylight",Minneapolis,10,6.08,8.91,0.12,-2.94
-"R2 glass panels, 2 m2 skylight",Minneapolis,11,3.71,8.75,0.22,-5.25
-"R2 glass panels, 2 m2 skylight",Minneapolis,12,2.35,9.85,0.3,-7.8
-"R2 glass panels, 2 m2 skylight",Seattle,1,2.43,9.8,0.2,-7.58
-"R2 glass panels, 2 m2 skylight",Seattle,2,3.62,9.44,0.19,-6.02
-"R2 glass panels, 2 m2 skylight",Seattle,3,5.98,9.24,0.17,-3.44
-"R2 glass panels, 2 m2 skylight",Seattle,4,9.22,9.19,0.14,-0.11
-"R2 glass panels, 2 m2 skylight",Seattle,5,11.95,9.52,0.09,2.34
-"R2 glass panels, 2 m2 skylight",Seattle,6,13.05,9.74,0.07,3.24
-"R2 glass panels, 2 m2 skylight",Seattle,7,14.71,10.33,0.04,4.34
-"R2 glass panels, 2 m2 skylight",Seattle,8,10.71,10.52,0.04,0.15
-"R2 glass panels, 2 m2 skylight",Seattle,9,8.08,9.66,0.07,-1.65
-"R2 glass panels, 2 m2 skylight",Seattle,10,4.99,8.88,0.13,-4.02
-"R2 glass panels, 2 m2 skylight",Seattle,11,2.68,9.7,0.17,-7.19
-"R2 glass panels, 2 m2 skylight",Seattle,12,1.74,10.41,0.18,-8.84
-"R2 glass panels, 2 m2 skylight",Phoenix,1,7.12,7.88,0.12,-0.88
-"R2 glass panels, 2 m2 skylight",Phoenix,2,9.31,9.46,0.08,-0.24
-"R2 glass panels, 2 m2 skylight",Phoenix,3,11.41,10.29,0.06,1.06
-"R2 glass panels, 2 m2 skylight",Phoenix,4,15.25,10.67,0.0,4.58
-"R2 glass panels, 2 m2 skylight",Phoenix,5,16.62,10.65,0.0,5.97
-"R2 glass panels, 2 m2 skylight",Phoenix,6,17.42,10.41,0.0,7.0
+"R1 light panels, 2 m2 skylight",Phoenix,8,11.46,10.83,0.0,0.63
+"R1 light panels, 2 m2 skylight",Phoenix,9,10.23,10.95,0.0,-0.72
+"R1 light panels, 2 m2 skylight",Phoenix,10,8.66,10.79,0.0,-2.13
+"R1 light panels, 2 m2 skylight",Phoenix,11,6.42,9.9,0.04,-3.52
+"R1 light panels, 2 m2 skylight",Phoenix,12,5.43,9.4,0.07,-4.05
+"R1 light panels, 2 m2 skylight",Atlanta,1,4.71,7.8,0.19,-3.28
+"R1 light panels, 2 m2 skylight",Atlanta,2,5.67,9.0,0.13,-3.46
+"R1 light panels, 2 m2 skylight",Atlanta,3,7.68,9.91,0.1,-2.33
+"R1 light panels, 2 m2 skylight",Atlanta,4,9.25,10.43,0.05,-1.24
+"R1 light panels, 2 m2 skylight",Atlanta,5,9.12,10.74,0.01,-1.63
+"R1 light panels, 2 m2 skylight",Atlanta,6,10.33,10.64,0.0,-0.31
+"R1 light panels, 2 m2 skylight",Atlanta,7,10.06,10.72,0.0,-0.66
+"R1 light panels, 2 m2 skylight",Atlanta,8,9.41,10.88,0.0,-1.47
+"R1 light panels, 2 m2 skylight",Atlanta,9,7.95,10.95,0.0,-3.0
+"R1 light panels, 2 m2 skylight",Atlanta,10,7.24,10.4,0.05,-3.21
+"R1 light panels, 2 m2 skylight",Atlanta,11,5.27,8.9,0.1,-3.74
+"R1 light panels, 2 m2 skylight",Atlanta,12,4.28,8.04,0.16,-3.92
+"R2 glass panels, 2 m2 skylight",Denver,1,5.46,7.68,0.26,-2.48
+"R2 glass panels, 2 m2 skylight",Denver,2,8.01,6.85,0.22,0.94
+"R2 glass panels, 2 m2 skylight",Denver,3,9.82,8.44,0.19,1.19
+"R2 glass panels, 2 m2 skylight",Denver,4,12.29,9.53,0.14,2.62
+"R2 glass panels, 2 m2 skylight",Denver,5,13.34,10.19,0.09,3.06
+"R2 glass panels, 2 m2 skylight",Denver,6,14.23,10.56,0.02,3.65
+"R2 glass panels, 2 m2 skylight",Denver,7,14.61,10.71,0.0,3.89
+"R2 glass panels, 2 m2 skylight",Denver,8,12.82,10.84,0.0,1.98
+"R2 glass panels, 2 m2 skylight",Denver,9,11.34,10.67,0.04,0.63
+"R2 glass panels, 2 m2 skylight",Denver,10,8.74,9.16,0.1,-0.53
+"R2 glass panels, 2 m2 skylight",Denver,11,5.97,7.57,0.18,-1.78
+"R2 glass panels, 2 m2 skylight",Denver,12,4.8,7.62,0.2,-3.02
+"R2 glass panels, 2 m2 skylight",Minneapolis,1,3.36,9.04,0.32,-5.99
+"R2 glass panels, 2 m2 skylight",Minneapolis,2,5.87,7.79,0.29,-2.21
+"R2 glass panels, 2 m2 skylight",Minneapolis,3,8.3,8.39,0.22,-0.3
+"R2 glass panels, 2 m2 skylight",Minneapolis,4,9.44,9.5,0.15,-0.21
+"R2 glass panels, 2 m2 skylight",Minneapolis,5,12.17,10.33,0.06,1.78
+"R2 glass panels, 2 m2 skylight",Minneapolis,6,11.7,10.69,0.01,1.01
+"R2 glass panels, 2 m2 skylight",Minneapolis,7,12.47,10.71,0.0,1.75
+"R2 glass panels, 2 m2 skylight",Minneapolis,8,10.6,10.83,0.0,-0.23
+"R2 glass panels, 2 m2 skylight",Minneapolis,9,8.83,10.63,0.02,-1.82
+"R2 glass panels, 2 m2 skylight",Minneapolis,10,6.08,8.9,0.11,-2.92
+"R2 glass panels, 2 m2 skylight",Minneapolis,11,3.71,8.71,0.2,-5.2
+"R2 glass panels, 2 m2 skylight",Minneapolis,12,2.35,9.83,0.27,-7.75
+"R2 glass panels, 2 m2 skylight",Seattle,1,2.43,9.79,0.18,-7.55
+"R2 glass panels, 2 m2 skylight",Seattle,2,3.62,9.44,0.18,-6.0
+"R2 glass panels, 2 m2 skylight",Seattle,3,5.98,9.25,0.15,-3.42
+"R2 glass panels, 2 m2 skylight",Seattle,4,9.22,9.23,0.13,-0.14
+"R2 glass panels, 2 m2 skylight",Seattle,5,11.95,9.58,0.09,2.28
+"R2 glass panels, 2 m2 skylight",Seattle,6,13.05,9.8,0.07,3.19
+"R2 glass panels, 2 m2 skylight",Seattle,7,14.71,10.38,0.03,4.29
+"R2 glass panels, 2 m2 skylight",Seattle,8,10.71,10.55,0.03,0.12
+"R2 glass panels, 2 m2 skylight",Seattle,9,8.08,9.67,0.07,-1.65
+"R2 glass panels, 2 m2 skylight",Seattle,10,4.99,8.87,0.12,-4.0
+"R2 glass panels, 2 m2 skylight",Seattle,11,2.68,9.67,0.15,-7.15
+"R2 glass panels, 2 m2 skylight",Seattle,12,1.74,10.39,0.16,-8.81
+"R2 glass panels, 2 m2 skylight",Phoenix,1,7.12,7.83,0.11,-0.82
+"R2 glass panels, 2 m2 skylight",Phoenix,2,9.31,9.47,0.08,-0.24
+"R2 glass panels, 2 m2 skylight",Phoenix,3,11.41,10.32,0.06,1.04
+"R2 glass panels, 2 m2 skylight",Phoenix,4,15.25,10.69,0.0,4.55
+"R2 glass panels, 2 m2 skylight",Phoenix,5,16.62,10.66,0.0,5.96
+"R2 glass panels, 2 m2 skylight",Phoenix,6,17.42,10.39,0.0,7.03
 "R2 glass panels, 2 m2 skylight",Phoenix,7,16.02,10.55,0.0,5.47
-"R2 glass panels, 2 m2 skylight",Phoenix,8,14.07,10.8,0.0,3.27
-"R2 glass panels, 2 m2 skylight",Phoenix,9,12.56,10.92,0.0,1.64
-"R2 glass panels, 2 m2 skylight",Phoenix,10,10.63,10.78,0.0,-0.15
-"R2 glass panels, 2 m2 skylight",Phoenix,11,7.88,9.92,0.04,-2.08
-"R2 glass panels, 2 m2 skylight",Phoenix,12,6.66,9.42,0.07,-2.82
-"R2 glass panels, 2 m2 skylight",Atlanta,1,5.78,7.84,0.19,-2.24
-"R2 glass panels, 2 m2 skylight",Atlanta,2,6.96,8.98,0.13,-2.15
-"R2 glass panels, 2 m2 skylight",Atlanta,3,9.43,9.87,0.1,-0.54
-"R2 glass panels, 2 m2 skylight",Atlanta,4,11.35,10.4,0.05,0.9
-"R2 glass panels, 2 m2 skylight",Atlanta,5,11.2,10.72,0.01,0.47
-"R2 glass panels, 2 m2 skylight",Atlanta,6,12.68,10.63,0.0,2.05
-"R2 glass panels, 2 m2 skylight",Atlanta,7,12.35,10.7,0.0,1.65
-"R2 glass panels, 2 m2 skylight",Atlanta,8,11.56,10.86,0.0,0.7
-"R2 glass panels, 2 m2 skylight",Atlanta,9,9.77,10.93,0.0,-1.16
-"R2 glass panels, 2 m2 skylight",Atlanta,10,8.89,10.39,0.05,-1.55
-"R2 glass panels, 2 m2 skylight",Atlanta,11,6.47,8.94,0.1,-2.57
-"R2 glass panels, 2 m2 skylight",Atlanta,12,5.26,8.07,0.16,-2.97
-"R5 light panels, no skylight",Denver,1,5.34,7.98,0.0,-2.64
-"R5 light panels, no skylight",Denver,2,7.83,7.24,0.0,0.58
-"R5 light panels, no skylight",Denver,3,9.6,8.92,0.0,0.68
-"R5 light panels, no skylight",Denver,4,12.01,10.1,0.0,1.91
-"R5 light panels, no skylight",Denver,5,13.03,10.82,0.0,2.22
-"R5 light panels, no skylight",Denver,6,13.91,11.1,0.0,2.81
-"R5 light panels, no skylight",Denver,7,14.27,11.18,0.0,3.09
-"R5 light panels, no skylight",Denver,8,12.53,11.17,0.0,1.36
-"R5 light panels, no skylight",Denver,9,11.08,10.88,0.0,0.2
-"R5 light panels, no skylight",Denver,10,8.54,9.38,0.0,-0.83
-"R5 light panels, no skylight",Denver,11,5.84,7.82,0.0,-1.98
-"R5 light panels, no skylight",Denver,12,4.69,7.86,0.0,-3.17
-"R5 light panels, no skylight",Minneapolis,1,3.29,9.2,0.0,-5.92
-"R5 light panels, no skylight",Minneapolis,2,5.74,8.08,0.0,-2.34
-"R5 light panels, no skylight",Minneapolis,3,8.11,8.8,0.0,-0.69
-"R5 light panels, no skylight",Minneapolis,4,9.23,9.98,0.0,-0.75
-"R5 light panels, no skylight",Minneapolis,5,11.89,10.8,0.0,1.09
-"R5 light panels, no skylight",Minneapolis,6,11.43,11.09,0.0,0.34
-"R5 light panels, no skylight",Minneapolis,7,12.18,11.09,0.0,1.09
-"R5 light panels, no skylight",Minneapolis,8,10.36,11.09,0.0,-0.73
-"R5 light panels, no skylight",Minneapolis,9,8.63,10.83,0.0,-2.2
-"R5 light panels, no skylight",Minneapolis,10,5.95,9.12,0.0,-3.18
-"R5 light panels, no skylight",Minneapolis,11,3.63,8.9,0.0,-5.27
-"R5 light panels, no skylight",Minneapolis,12,2.3,9.96,0.0,-7.66
-"R5 light panels, no skylight",Seattle,1,2.37,9.92,0.0,-7.55
-"R5 light panels, no skylight",Seattle,2,3.54,9.63,0.0,-6.09
-"R5 light panels, no skylight",Seattle,3,5.84,9.58,0.0,-3.74
-"R5 light panels, no skylight",Seattle,4,9.01,9.71,0.0,-0.7
-"R5 light panels, no skylight",Seattle,5,11.68,10.22,0.0,1.46
-"R5 light panels, no skylight",Seattle,6,12.76,10.49,0.0,2.27
-"R5 light panels, no skylight",Seattle,7,14.38,10.84,0.0,3.53
-"R5 light panels, no skylight",Seattle,8,10.46,10.84,0.0,-0.38
-"R5 light panels, no skylight",Seattle,9,7.9,9.93,0.0,-2.03
-"R5 light panels, no skylight",Seattle,10,4.88,9.1,0.0,-4.22
-"R5 light panels, no skylight",Seattle,11,2.61,9.82,0.0,-7.21
-"R5 light panels, no skylight",Seattle,12,1.7,10.49,0.0,-8.79
-"R5 light panels, no skylight",Phoenix,1,6.96,8.1,0.0,-1.15
-"R5 light panels, no skylight",Phoenix,2,9.09,9.7,0.0,-0.6
-"R5 light panels, no skylight",Phoenix,3,11.15,10.59,0.0,0.56
-"R5 light panels, no skylight",Phoenix,4,14.9,11.09,0.0,3.81
+"R2 glass panels, 2 m2 skylight",Phoenix,8,14.07,10.83,0.0,3.24
+"R2 glass panels, 2 m2 skylight",Phoenix,9,12.56,10.95,0.0,1.61
+"R2 glass panels, 2 m2 skylight",Phoenix,10,10.63,10.79,0.0,-0.15
+"R2 glass panels, 2 m2 skylight",Phoenix,11,7.88,9.9,0.04,-2.06
+"R2 glass panels, 2 m2 skylight",Phoenix,12,6.66,9.4,0.07,-2.8
+"R2 glass panels, 2 m2 skylight",Atlanta,1,5.78,7.8,0.17,-2.19
+"R2 glass panels, 2 m2 skylight",Atlanta,2,6.96,9.0,0.12,-2.16
+"R2 glass panels, 2 m2 skylight",Atlanta,3,9.43,9.91,0.1,-0.57
+"R2 glass panels, 2 m2 skylight",Atlanta,4,11.35,10.43,0.05,0.87
+"R2 glass panels, 2 m2 skylight",Atlanta,5,11.2,10.74,0.01,0.45
+"R2 glass panels, 2 m2 skylight",Atlanta,6,12.68,10.64,0.0,2.04
+"R2 glass panels, 2 m2 skylight",Atlanta,7,12.35,10.72,0.0,1.63
+"R2 glass panels, 2 m2 skylight",Atlanta,8,11.56,10.88,0.0,0.68
+"R2 glass panels, 2 m2 skylight",Atlanta,9,9.77,10.95,0.0,-1.18
+"R2 glass panels, 2 m2 skylight",Atlanta,10,8.89,10.4,0.04,-1.55
+"R2 glass panels, 2 m2 skylight",Atlanta,11,6.47,8.9,0.09,-2.53
+"R2 glass panels, 2 m2 skylight",Atlanta,12,5.26,8.04,0.15,-2.93
+"R5 light panels, no skylight",Denver,1,5.34,7.92,0.0,-2.58
+"R5 light panels, no skylight",Denver,2,7.83,7.17,0.0,0.66
+"R5 light panels, no skylight",Denver,3,9.6,8.89,0.0,0.71
+"R5 light panels, no skylight",Denver,4,12.01,10.1,0.0,1.92
+"R5 light panels, no skylight",Denver,5,13.03,10.81,0.0,2.23
+"R5 light panels, no skylight",Denver,6,13.91,11.09,0.0,2.82
+"R5 light panels, no skylight",Denver,7,14.27,11.17,0.0,3.1
+"R5 light panels, no skylight",Denver,8,12.53,11.16,0.0,1.37
+"R5 light panels, no skylight",Denver,9,11.08,10.87,0.0,0.21
+"R5 light panels, no skylight",Denver,10,8.54,9.35,0.0,-0.81
+"R5 light panels, no skylight",Denver,11,5.84,7.77,0.0,-1.94
+"R5 light panels, no skylight",Denver,12,4.69,7.8,0.0,-3.11
+"R5 light panels, no skylight",Minneapolis,1,3.29,9.18,0.0,-5.89
+"R5 light panels, no skylight",Minneapolis,2,5.74,8.04,0.0,-2.3
+"R5 light panels, no skylight",Minneapolis,3,8.11,8.77,0.0,-0.65
+"R5 light panels, no skylight",Minneapolis,4,9.23,9.97,0.0,-0.74
+"R5 light panels, no skylight",Minneapolis,5,11.89,10.79,0.0,1.1
+"R5 light panels, no skylight",Minneapolis,6,11.43,11.08,0.0,0.35
+"R5 light panels, no skylight",Minneapolis,7,12.18,11.08,0.0,1.1
+"R5 light panels, no skylight",Minneapolis,8,10.36,11.08,0.0,-0.72
+"R5 light panels, no skylight",Minneapolis,9,8.63,10.82,0.0,-2.19
+"R5 light panels, no skylight",Minneapolis,10,5.95,9.1,0.0,-3.15
+"R5 light panels, no skylight",Minneapolis,11,3.63,8.85,0.0,-5.23
+"R5 light panels, no skylight",Minneapolis,12,2.3,9.93,0.0,-7.63
+"R5 light panels, no skylight",Seattle,1,2.37,9.9,0.0,-7.52
+"R5 light panels, no skylight",Seattle,2,3.54,9.61,0.0,-6.07
+"R5 light panels, no skylight",Seattle,3,5.84,9.55,0.0,-3.71
+"R5 light panels, no skylight",Seattle,4,9.01,9.7,0.0,-0.69
+"R5 light panels, no skylight",Seattle,5,11.68,10.2,0.0,1.47
+"R5 light panels, no skylight",Seattle,6,12.76,10.48,0.0,2.28
+"R5 light panels, no skylight",Seattle,7,14.38,10.84,0.0,3.54
+"R5 light panels, no skylight",Seattle,8,10.46,10.83,0.0,-0.37
+"R5 light panels, no skylight",Seattle,9,7.9,9.92,0.0,-2.02
+"R5 light panels, no skylight",Seattle,10,4.88,9.07,0.0,-4.19
+"R5 light panels, no skylight",Seattle,11,2.61,9.79,0.0,-7.17
+"R5 light panels, no skylight",Seattle,12,1.7,10.47,0.0,-8.76
+"R5 light panels, no skylight",Phoenix,1,6.96,8.03,0.0,-1.08
+"R5 light panels, no skylight",Phoenix,2,9.09,9.67,0.0,-0.58
+"R5 light panels, no skylight",Phoenix,3,11.15,10.58,0.0,0.57
+"R5 light panels, no skylight",Phoenix,4,14.9,11.08,0.0,3.82
 "R5 light panels, no skylight",Phoenix,5,16.24,11.24,0.0,5.0
-"R5 light panels, no skylight",Phoenix,6,17.02,11.15,0.0,5.87
-"R5 light panels, no skylight",Phoenix,7,15.65,11.19,0.0,4.47
-"R5 light panels, no skylight",Phoenix,8,13.75,11.25,0.0,2.5
-"R5 light panels, no skylight",Phoenix,9,12.27,11.17,0.0,1.1
-"R5 light panels, no skylight",Phoenix,10,10.39,10.91,0.0,-0.52
-"R5 light panels, no skylight",Phoenix,11,7.7,10.05,0.0,-2.35
-"R5 light panels, no skylight",Phoenix,12,6.51,9.55,0.0,-3.03
-"R5 light panels, no skylight",Atlanta,1,5.65,8.08,0.0,-2.43
-"R5 light panels, no skylight",Atlanta,2,6.8,9.3,0.0,-2.49
-"R5 light panels, no skylight",Atlanta,3,9.22,10.27,0.0,-1.05
-"R5 light panels, no skylight",Atlanta,4,11.1,10.9,0.0,0.2
-"R5 light panels, no skylight",Atlanta,5,10.95,11.2,0.0,-0.26
-"R5 light panels, no skylight",Atlanta,6,12.39,11.16,0.0,1.23
-"R5 light panels, no skylight",Atlanta,7,12.07,11.2,0.0,0.87
-"R5 light panels, no skylight",Atlanta,8,11.29,11.24,0.0,0.05
-"R5 light panels, no skylight",Atlanta,9,9.55,11.18,0.0,-1.63
-"R5 light panels, no skylight",Atlanta,10,8.69,10.57,0.0,-1.88
-"R5 light panels, no skylight",Atlanta,11,6.32,9.13,0.0,-2.81
-"R5 light panels, no skylight",Atlanta,12,5.14,8.28,0.0,-3.14
-"R4 glass panels, no skylight",Denver,1,6.37,7.98,0.0,-1.61
-"R4 glass panels, no skylight",Denver,2,9.34,7.24,0.0,2.1
-"R4 glass panels, no skylight",Denver,3,11.46,8.92,0.0,2.54
+"R5 light panels, no skylight",Phoenix,6,17.02,11.14,0.0,5.88
+"R5 light panels, no skylight",Phoenix,7,15.65,11.18,0.0,4.48
+"R5 light panels, no skylight",Phoenix,8,13.75,11.24,0.0,2.51
+"R5 light panels, no skylight",Phoenix,9,12.27,11.16,0.0,1.11
+"R5 light panels, no skylight",Phoenix,10,10.39,10.9,0.0,-0.51
+"R5 light panels, no skylight",Phoenix,11,7.7,10.02,0.0,-2.32
+"R5 light panels, no skylight",Phoenix,12,6.51,9.52,0.0,-3.01
+"R5 light panels, no skylight",Atlanta,1,5.65,8.03,0.0,-2.38
+"R5 light panels, no skylight",Atlanta,2,6.8,9.28,0.0,-2.48
+"R5 light panels, no skylight",Atlanta,3,9.22,10.25,0.0,-1.03
+"R5 light panels, no skylight",Atlanta,4,11.1,10.88,0.0,0.21
+"R5 light panels, no skylight",Atlanta,5,10.95,11.2,0.0,-0.25
+"R5 light panels, no skylight",Atlanta,6,12.39,11.15,0.0,1.24
+"R5 light panels, no skylight",Atlanta,7,12.07,11.19,0.0,0.88
+"R5 light panels, no skylight",Atlanta,8,11.29,11.23,0.0,0.06
+"R5 light panels, no skylight",Atlanta,9,9.55,11.17,0.0,-1.63
+"R5 light panels, no skylight",Atlanta,10,8.69,10.56,0.0,-1.88
+"R5 light panels, no skylight",Atlanta,11,6.32,9.08,0.0,-2.75
+"R5 light panels, no skylight",Atlanta,12,5.14,8.23,0.0,-3.09
+"R4 glass panels, no skylight",Denver,1,6.37,7.92,0.0,-1.54
+"R4 glass panels, no skylight",Denver,2,9.34,7.17,0.0,2.18
+"R4 glass panels, no skylight",Denver,3,11.46,8.89,0.0,2.57
 "R4 glass panels, no skylight",Denver,4,14.34,10.1,0.0,4.24
-"R4 glass panels, no skylight",Denver,5,15.56,10.82,0.0,4.74
-"R4 glass panels, no skylight",Denver,6,16.6,11.1,0.0,5.51
-"R4 glass panels, no skylight",Denver,7,17.04,11.18,0.0,5.86
-"R4 glass panels, no skylight",Denver,8,14.96,11.17,0.0,3.79
-"R4 glass panels, no skylight",Denver,9,13.23,10.88,0.0,2.35
-"R4 glass panels, no skylight",Denver,10,10.2,9.38,0.0,0.82
-"R4 glass panels, no skylight",Denver,11,6.97,7.82,0.0,-0.85
-"R4 glass panels, no skylight",Denver,12,5.6,7.86,0.0,-2.26
-"R4 glass panels, no skylight",Minneapolis,1,3.92,9.2,0.0,-5.28
-"R4 glass panels, no skylight",Minneapolis,2,6.85,8.08,0.0,-1.23
-"R4 glass panels, no skylight",Minneapolis,3,9.68,8.8,0.0,0.88
-"R4 glass panels, no skylight",Minneapolis,4,11.02,9.98,0.0,1.03
-"R4 glass panels, no skylight",Minneapolis,5,14.2,10.8,0.0,3.4
-"R4 glass panels, no skylight",Minneapolis,6,13.65,11.09,0.0,2.56
-"R4 glass panels, no skylight",Minneapolis,7,14.55,11.09,0.0,3.45
-"R4 glass panels, no skylight",Minneapolis,8,12.37,11.09,0.0,1.28
-"R4 glass panels, no skylight",Minneapolis,9,10.3,10.83,0.0,-0.52
-"R4 glass panels, no skylight",Minneapolis,10,7.1,9.12,0.0,-2.03
-"R4 glass panels, no skylight",Minneapolis,11,4.33,8.9,0.0,-4.57
-"R4 glass panels, no skylight",Minneapolis,12,2.74,9.96,0.0,-7.21
-"R4 glass panels, no skylight",Seattle,1,2.83,9.92,0.0,-7.09
-"R4 glass panels, no skylight",Seattle,2,4.22,9.63,0.0,-5.4
-"R4 glass panels, no skylight",Seattle,3,6.97,9.58,0.0,-2.61
-"R4 glass panels, no skylight",Seattle,4,10.76,9.71,0.0,1.05
-"R4 glass panels, no skylight",Seattle,5,13.94,10.22,0.0,3.72
-"R4 glass panels, no skylight",Seattle,6,15.23,10.49,0.0,4.74
+"R4 glass panels, no skylight",Denver,5,15.56,10.81,0.0,4.75
+"R4 glass panels, no skylight",Denver,6,16.6,11.09,0.0,5.51
+"R4 glass panels, no skylight",Denver,7,17.04,11.17,0.0,5.87
+"R4 glass panels, no skylight",Denver,8,14.96,11.16,0.0,3.8
+"R4 glass panels, no skylight",Denver,9,13.23,10.87,0.0,2.36
+"R4 glass panels, no skylight",Denver,10,10.2,9.35,0.0,0.84
+"R4 glass panels, no skylight",Denver,11,6.97,7.77,0.0,-0.81
+"R4 glass panels, no skylight",Denver,12,5.6,7.8,0.0,-2.2
+"R4 glass panels, no skylight",Minneapolis,1,3.92,9.18,0.0,-5.26
+"R4 glass panels, no skylight",Minneapolis,2,6.85,8.04,0.0,-1.19
+"R4 glass panels, no skylight",Minneapolis,3,9.68,8.77,0.0,0.92
+"R4 glass panels, no skylight",Minneapolis,4,11.02,9.97,0.0,1.05
+"R4 glass panels, no skylight",Minneapolis,5,14.2,10.79,0.0,3.41
+"R4 glass panels, no skylight",Minneapolis,6,13.65,11.08,0.0,2.57
+"R4 glass panels, no skylight",Minneapolis,7,14.55,11.08,0.0,3.46
+"R4 glass panels, no skylight",Minneapolis,8,12.37,11.08,0.0,1.29
+"R4 glass panels, no skylight",Minneapolis,9,10.3,10.82,0.0,-0.52
+"R4 glass panels, no skylight",Minneapolis,10,7.1,9.1,0.0,-2.0
+"R4 glass panels, no skylight",Minneapolis,11,4.33,8.85,0.0,-4.52
+"R4 glass panels, no skylight",Minneapolis,12,2.74,9.93,0.0,-7.19
+"R4 glass panels, no skylight",Seattle,1,2.83,9.9,0.0,-7.07
+"R4 glass panels, no skylight",Seattle,2,4.22,9.61,0.0,-5.38
+"R4 glass panels, no skylight",Seattle,3,6.97,9.55,0.0,-2.58
+"R4 glass panels, no skylight",Seattle,4,10.76,9.7,0.0,1.06
+"R4 glass panels, no skylight",Seattle,5,13.94,10.2,0.0,3.74
+"R4 glass panels, no skylight",Seattle,6,15.23,10.48,0.0,4.75
 "R4 glass panels, no skylight",Seattle,7,17.16,10.84,0.0,6.32
-"R4 glass panels, no skylight",Seattle,8,12.49,10.84,0.0,1.65
-"R4 glass panels, no skylight",Seattle,9,9.43,9.93,0.0,-0.5
-"R4 glass panels, no skylight",Seattle,10,5.82,9.1,0.0,-3.28
-"R4 glass panels, no skylight",Seattle,11,3.12,9.82,0.0,-6.7
-"R4 glass panels, no skylight",Seattle,12,2.03,10.49,0.0,-8.46
-"R4 glass panels, no skylight",Phoenix,1,8.3,8.1,0.0,0.2
-"R4 glass panels, no skylight",Phoenix,2,10.86,9.7,0.0,1.16
-"R4 glass panels, no skylight",Phoenix,3,13.32,10.59,0.0,2.72
-"R4 glass panels, no skylight",Phoenix,4,17.79,11.09,0.0,6.7
+"R4 glass panels, no skylight",Seattle,8,12.49,10.83,0.0,1.66
+"R4 glass panels, no skylight",Seattle,9,9.43,9.92,0.0,-0.49
+"R4 glass panels, no skylight",Seattle,10,5.82,9.07,0.0,-3.25
+"R4 glass panels, no skylight",Seattle,11,3.12,9.79,0.0,-6.67
+"R4 glass panels, no skylight",Seattle,12,2.03,10.47,0.0,-8.43
+"R4 glass panels, no skylight",Phoenix,1,8.3,8.03,0.0,0.27
+"R4 glass panels, no skylight",Phoenix,2,10.86,9.67,0.0,1.19
+"R4 glass panels, no skylight",Phoenix,3,13.32,10.58,0.0,2.73
+"R4 glass panels, no skylight",Phoenix,4,17.79,11.08,0.0,6.71
 "R4 glass panels, no skylight",Phoenix,5,19.39,11.24,0.0,8.15
-"R4 glass panels, no skylight",Phoenix,6,20.32,11.15,0.0,9.17
-"R4 glass panels, no skylight",Phoenix,7,18.69,11.19,0.0,7.5
-"R4 glass panels, no skylight",Phoenix,8,16.41,11.25,0.0,5.17
-"R4 glass panels, no skylight",Phoenix,9,14.65,11.17,0.0,3.48
-"R4 glass panels, no skylight",Phoenix,10,12.41,10.91,0.0,1.5
-"R4 glass panels, no skylight",Phoenix,11,9.19,10.05,0.0,-0.85
-"R4 glass panels, no skylight",Phoenix,12,7.77,9.55,0.0,-1.77
-"R4 glass panels, no skylight",Atlanta,1,6.74,8.08,0.0,-1.34
-"R4 glass panels, no skylight",Atlanta,2,8.12,9.3,0.0,-1.18
-"R4 glass panels, no skylight",Atlanta,3,11.01,10.27,0.0,0.73
-"R4 glass panels, no skylight",Atlanta,4,13.25,10.9,0.0,2.35
+"R4 glass panels, no skylight",Phoenix,6,20.32,11.14,0.0,9.18
+"R4 glass panels, no skylight",Phoenix,7,18.69,11.18,0.0,7.51
+"R4 glass panels, no skylight",Phoenix,8,16.41,11.24,0.0,5.17
+"R4 glass panels, no skylight",Phoenix,9,14.65,11.16,0.0,3.49
+"R4 glass panels, no skylight",Phoenix,10,12.41,10.9,0.0,1.5
+"R4 glass panels, no skylight",Phoenix,11,9.19,10.02,0.0,-0.82
+"R4 glass panels, no skylight",Phoenix,12,7.77,9.52,0.0,-1.74
+"R4 glass panels, no skylight",Atlanta,1,6.74,8.03,0.0,-1.28
+"R4 glass panels, no skylight",Atlanta,2,8.12,9.28,0.0,-1.16
+"R4 glass panels, no skylight",Atlanta,3,11.01,10.25,0.0,0.75
+"R4 glass panels, no skylight",Atlanta,4,13.25,10.88,0.0,2.36
 "R4 glass panels, no skylight",Atlanta,5,13.07,11.2,0.0,1.87
-"R4 glass panels, no skylight",Atlanta,6,14.79,11.16,0.0,3.64
-"R4 glass panels, no skylight",Atlanta,7,14.41,11.2,0.0,3.21
-"R4 glass panels, no skylight",Atlanta,8,13.48,11.24,0.0,2.24
-"R4 glass panels, no skylight",Atlanta,9,11.4,11.18,0.0,0.22
-"R4 glass panels, no skylight",Atlanta,10,10.37,10.57,0.0,-0.2
-"R4 glass panels, no skylight",Atlanta,11,7.55,9.13,0.0,-1.58
-"R4 glass panels, no skylight",Atlanta,12,6.14,8.28,0.0,-2.14
-"R6 light panels crosswise, strip skylight",Denver,1,5.34,8.03,0.2,-2.89
-"R6 light panels crosswise, strip skylight",Denver,2,7.83,7.44,0.17,0.21
-"R6 light panels crosswise, strip skylight",Denver,3,9.6,8.75,0.15,0.7
-"R6 light panels crosswise, strip skylight",Denver,4,12.01,9.85,0.11,2.06
-"R6 light panels crosswise, strip skylight",Denver,5,13.03,10.46,0.07,2.51
-"R6 light panels crosswise, strip skylight",Denver,6,13.91,10.67,0.01,3.23
-"R6 light panels crosswise, strip skylight",Denver,7,14.27,10.81,0.0,3.46
+"R4 glass panels, no skylight",Atlanta,6,14.79,11.15,0.0,3.65
+"R4 glass panels, no skylight",Atlanta,7,14.41,11.19,0.0,3.22
+"R4 glass panels, no skylight",Atlanta,8,13.48,11.23,0.0,2.25
+"R4 glass panels, no skylight",Atlanta,9,11.4,11.17,0.0,0.22
+"R4 glass panels, no skylight",Atlanta,10,10.37,10.56,0.0,-0.19
+"R4 glass panels, no skylight",Atlanta,11,7.55,9.08,0.0,-1.53
+"R4 glass panels, no skylight",Atlanta,12,6.14,8.23,0.0,-2.1
+"R6 light panels crosswise, strip skylight",Denver,1,5.34,8.01,0.11,-2.78
+"R6 light panels crosswise, strip skylight",Denver,2,7.83,7.4,0.09,0.33
+"R6 light panels crosswise, strip skylight",Denver,3,9.6,8.78,0.08,0.74
+"R6 light panels crosswise, strip skylight",Denver,4,12.01,9.86,0.06,2.1
+"R6 light panels crosswise, strip skylight",Denver,5,13.03,10.55,0.04,2.45
+"R6 light panels crosswise, strip skylight",Denver,6,13.91,10.81,0.01,3.09
+"R6 light panels crosswise, strip skylight",Denver,7,14.27,10.92,0.0,3.36
 "R6 light panels crosswise, strip skylight",Denver,8,12.53,10.96,0.0,1.57
-"R6 light panels crosswise, strip skylight",Denver,9,11.08,10.68,0.03,0.37
-"R6 light panels crosswise, strip skylight",Denver,10,8.54,9.36,0.08,-0.89
-"R6 light panels crosswise, strip skylight",Denver,11,5.84,7.93,0.14,-2.24
-"R6 light panels crosswise, strip skylight",Denver,12,4.69,7.9,0.16,-3.36
-"R6 light panels crosswise, strip skylight",Minneapolis,1,3.29,9.21,0.24,-6.17
-"R6 light panels crosswise, strip skylight",Minneapolis,2,5.74,8.16,0.22,-2.65
-"R6 light panels crosswise, strip skylight",Minneapolis,3,8.11,8.75,0.17,-0.81
-"R6 light panels crosswise, strip skylight",Minneapolis,4,9.23,9.75,0.12,-0.64
-"R6 light panels crosswise, strip skylight",Minneapolis,5,11.89,10.52,0.05,1.33
-"R6 light panels crosswise, strip skylight",Minneapolis,6,11.43,10.79,0.0,0.64
-"R6 light panels crosswise, strip skylight",Minneapolis,7,12.18,10.81,0.0,1.37
-"R6 light panels crosswise, strip skylight",Minneapolis,8,10.36,10.89,0.0,-0.53
-"R6 light panels crosswise, strip skylight",Minneapolis,9,8.63,10.64,0.02,-2.03
-"R6 light panels crosswise, strip skylight",Minneapolis,10,5.95,9.19,0.08,-3.33
-"R6 light panels crosswise, strip skylight",Minneapolis,11,3.63,8.9,0.15,-5.43
-"R6 light panels crosswise, strip skylight",Minneapolis,12,2.3,9.96,0.21,-7.88
-"R6 light panels crosswise, strip skylight",Seattle,1,2.37,9.92,0.14,-7.69
-"R6 light panels crosswise, strip skylight",Seattle,2,3.54,9.63,0.14,-6.23
-"R6 light panels crosswise, strip skylight",Seattle,3,5.84,9.54,0.12,-3.81
-"R6 light panels crosswise, strip skylight",Seattle,4,9.01,9.49,0.1,-0.58
-"R6 light panels crosswise, strip skylight",Seattle,5,11.68,9.9,0.07,1.71
-"R6 light panels crosswise, strip skylight",Seattle,6,12.76,10.12,0.05,2.59
-"R6 light panels crosswise, strip skylight",Seattle,7,14.38,10.55,0.03,3.8
-"R6 light panels crosswise, strip skylight",Seattle,8,10.46,10.64,0.03,-0.2
-"R6 light panels crosswise, strip skylight",Seattle,9,7.9,9.83,0.05,-1.99
-"R6 light panels crosswise, strip skylight",Seattle,10,4.88,9.16,0.09,-4.37
-"R6 light panels crosswise, strip skylight",Seattle,11,2.61,9.82,0.12,-7.32
-"R6 light panels crosswise, strip skylight",Seattle,12,1.7,10.49,0.12,-8.91
-"R6 light panels crosswise, strip skylight",Phoenix,1,6.96,8.24,0.09,-1.37
-"R6 light panels crosswise, strip skylight",Phoenix,2,9.09,9.59,0.06,-0.56
-"R6 light panels crosswise, strip skylight",Phoenix,3,11.15,10.35,0.05,0.76
-"R6 light panels crosswise, strip skylight",Phoenix,4,14.9,10.91,0.0,3.99
-"R6 light panels crosswise, strip skylight",Phoenix,5,16.24,10.78,0.0,5.46
-"R6 light panels crosswise, strip skylight",Phoenix,6,17.02,10.33,0.0,6.69
-"R6 light panels crosswise, strip skylight",Phoenix,7,15.65,10.58,0.0,5.08
-"R6 light panels crosswise, strip skylight",Phoenix,8,13.75,11.01,0.0,2.74
-"R6 light panels crosswise, strip skylight",Phoenix,9,12.27,11.0,0.0,1.27
-"R6 light panels crosswise, strip skylight",Phoenix,10,10.39,10.68,0.0,-0.29
-"R6 light panels crosswise, strip skylight",Phoenix,11,7.7,9.97,0.03,-2.29
-"R6 light panels crosswise, strip skylight",Phoenix,12,6.51,9.52,0.05,-3.06
-"R6 light panels crosswise, strip skylight",Atlanta,1,5.65,8.27,0.13,-2.75
-"R6 light panels crosswise, strip skylight",Atlanta,2,6.8,9.28,0.09,-2.57
-"R6 light panels crosswise, strip skylight",Atlanta,3,9.22,10.04,0.07,-0.89
-"R6 light panels crosswise, strip skylight",Atlanta,4,11.1,10.68,0.04,0.37
-"R6 light panels crosswise, strip skylight",Atlanta,5,10.95,10.87,0.01,0.07
-"R6 light panels crosswise, strip skylight",Atlanta,6,12.39,10.63,0.0,1.76
-"R6 light panels crosswise, strip skylight",Atlanta,7,12.07,10.76,0.0,1.31
-"R6 light panels crosswise, strip skylight",Atlanta,8,11.29,11.02,0.0,0.28
-"R6 light panels crosswise, strip skylight",Atlanta,9,9.55,11.0,0.0,-1.45
-"R6 light panels crosswise, strip skylight",Atlanta,10,8.69,10.38,0.03,-1.73
-"R6 light panels crosswise, strip skylight",Atlanta,11,6.32,9.19,0.07,-2.94
-"R6 light panels crosswise, strip skylight",Atlanta,12,5.14,8.43,0.11,-3.4
+"R6 light panels crosswise, strip skylight",Denver,9,11.08,10.64,0.02,0.42
+"R6 light panels crosswise, strip skylight",Denver,10,8.54,9.33,0.04,-0.83
+"R6 light panels crosswise, strip skylight",Denver,11,5.84,7.88,0.07,-2.12
+"R6 light panels crosswise, strip skylight",Denver,12,4.69,7.89,0.08,-3.28
+"R6 light panels crosswise, strip skylight",Minneapolis,1,3.29,9.22,0.13,-6.06
+"R6 light panels crosswise, strip skylight",Minneapolis,2,5.74,8.13,0.12,-2.51
+"R6 light panels crosswise, strip skylight",Minneapolis,3,8.11,8.79,0.09,-0.76
+"R6 light panels crosswise, strip skylight",Minneapolis,4,9.23,9.76,0.06,-0.6
+"R6 light panels crosswise, strip skylight",Minneapolis,5,11.89,10.56,0.02,1.31
+"R6 light panels crosswise, strip skylight",Minneapolis,6,11.43,10.85,0.0,0.58
+"R6 light panels crosswise, strip skylight",Minneapolis,7,12.18,10.86,0.0,1.32
+"R6 light panels crosswise, strip skylight",Minneapolis,8,10.36,10.88,0.0,-0.52
+"R6 light panels crosswise, strip skylight",Minneapolis,9,8.63,10.63,0.01,-2.01
+"R6 light panels crosswise, strip skylight",Minneapolis,10,5.95,9.15,0.04,-3.24
+"R6 light panels crosswise, strip skylight",Minneapolis,11,3.63,8.9,0.08,-5.36
+"R6 light panels crosswise, strip skylight",Minneapolis,12,2.3,9.96,0.11,-7.78
+"R6 light panels crosswise, strip skylight",Seattle,1,2.37,9.93,0.07,-7.63
+"R6 light panels crosswise, strip skylight",Seattle,2,3.54,9.62,0.07,-6.15
+"R6 light panels crosswise, strip skylight",Seattle,3,5.84,9.56,0.06,-3.78
+"R6 light panels crosswise, strip skylight",Seattle,4,9.01,9.51,0.05,-0.55
+"R6 light panels crosswise, strip skylight",Seattle,5,11.68,9.95,0.04,1.69
+"R6 light panels crosswise, strip skylight",Seattle,6,12.76,10.21,0.03,2.52
+"R6 light panels crosswise, strip skylight",Seattle,7,14.38,10.59,0.01,3.77
+"R6 light panels crosswise, strip skylight",Seattle,8,10.46,10.63,0.01,-0.18
+"R6 light panels crosswise, strip skylight",Seattle,9,7.9,9.83,0.03,-1.95
+"R6 light panels crosswise, strip skylight",Seattle,10,4.88,9.12,0.05,-4.29
+"R6 light panels crosswise, strip skylight",Seattle,11,2.61,9.82,0.06,-7.26
+"R6 light panels crosswise, strip skylight",Seattle,12,1.7,10.48,0.07,-8.85
+"R6 light panels crosswise, strip skylight",Phoenix,1,6.96,8.21,0.05,-1.3
+"R6 light panels crosswise, strip skylight",Phoenix,2,9.09,9.58,0.03,-0.51
+"R6 light panels crosswise, strip skylight",Phoenix,3,11.15,10.33,0.02,0.8
+"R6 light panels crosswise, strip skylight",Phoenix,4,14.9,10.88,0.0,4.02
+"R6 light panels crosswise, strip skylight",Phoenix,5,16.24,10.97,0.0,5.27
+"R6 light panels crosswise, strip skylight",Phoenix,6,17.02,10.72,0.0,6.3
+"R6 light panels crosswise, strip skylight",Phoenix,7,15.65,10.85,0.0,4.8
+"R6 light panels crosswise, strip skylight",Phoenix,8,13.75,11.05,0.0,2.7
+"R6 light panels crosswise, strip skylight",Phoenix,9,12.27,10.94,0.0,1.34
+"R6 light panels crosswise, strip skylight",Phoenix,10,10.39,10.66,0.0,-0.26
+"R6 light panels crosswise, strip skylight",Phoenix,11,7.7,9.94,0.02,-2.26
+"R6 light panels crosswise, strip skylight",Phoenix,12,6.51,9.5,0.03,-3.01
+"R6 light panels crosswise, strip skylight",Atlanta,1,5.65,8.22,0.07,-2.64
+"R6 light panels crosswise, strip skylight",Atlanta,2,6.8,9.29,0.05,-2.54
+"R6 light panels crosswise, strip skylight",Atlanta,3,9.22,10.03,0.04,-0.85
+"R6 light panels crosswise, strip skylight",Atlanta,4,11.1,10.69,0.02,0.39
+"R6 light panels crosswise, strip skylight",Atlanta,5,10.95,10.97,0.0,-0.03
+"R6 light panels crosswise, strip skylight",Atlanta,6,12.39,10.83,0.0,1.56
+"R6 light panels crosswise, strip skylight",Atlanta,7,12.07,10.92,0.0,1.15
+"R6 light panels crosswise, strip skylight",Atlanta,8,11.29,11.05,0.0,0.24
+"R6 light panels crosswise, strip skylight",Atlanta,9,9.55,10.97,0.0,-1.43
+"R6 light panels crosswise, strip skylight",Atlanta,10,8.69,10.38,0.02,-1.71
+"R6 light panels crosswise, strip skylight",Atlanta,11,6.32,9.17,0.04,-2.88
+"R6 light panels crosswise, strip skylight",Atlanta,12,5.14,8.38,0.06,-3.3

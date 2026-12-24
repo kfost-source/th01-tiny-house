@@ -1,6 +1,0 @@
-layout,modules,roof_kw,total_kw_with_8,solar_kg_with_8,panel_kg,skylight_m2,roof_kwh_year_avg,lamps_kwh_year_avg,net_year_avg,net_winter,net_worst_month
-"R1 light panels, 2 m2 skylight",5,2.15,5.59,200,70.2,2.0,7.63,9.7,-2.17,-4.59,-9.16
-"R2 glass panels, 2 m2 skylight",6,2.64,6.08,287,156.6,1.82,9.37,9.7,-0.42,-3.6,-8.82
-"R5 light panels, no skylight",6,2.58,6.02,214,84.2,0.0,9.16,10.02,-0.86,-3.72,-8.77
-"R4 glass panels, no skylight",7,3.08,6.52,313,182.7,0.0,10.93,10.02,0.91,-2.73,-8.44
-"R6 light panels crosswise, strip skylight",6,2.58,6.02,214,84.2,0.74,9.16,9.91,-0.79,-3.86,-8.85

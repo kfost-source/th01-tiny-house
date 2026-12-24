@@ -35,8 +35,8 @@ LF = 1 + val("energy_common", "loss_fraction"); COOL, HEAT = 3.5, 2.5      # uni
 
 def climate():
     """Each city and month: sun on the crops, solar power, and the terms of a simple heat and moisture balance."""
-    D = pd.read_csv(ROOT / "sim/daylight/crop_light.csv"); D = D[(D.layout == "C block of vines, roof strip") & (D.shades == "managed shades")]
-    G = pd.read_csv(ROOT / "reports/gate-0/climate_monthly.csv"); R = pd.read_csv(ROOT / "sim/roof/roof_monthly.csv"); R = R[R.layout_r.str.startswith("R6")]
+    D = pd.read_csv(ROOT / "sim/daylight/crop_light.csv"); D = D[(D.layout == "A block of vines") & (D.shades == "managed shades")]
+    G = pd.read_csv(ROOT / "reports/gate-0/climate_monthly.csv"); R = pd.read_csv(ROOT / "sim/roof/roof_monthly.csv"); R = R[R.layout_r.str.startswith("R1")]
     fo = json.load(open(ROOT / "sim/roof/roof_results.json"))["foldouts"]["F1 loose panels on ground frames, sun side"]["kw"]
     ua = json.load(open(ROOT / "reports/gate-0/budget_results.json"))["energy"]["ua_w_k"]; out = {}
     for r in D.merge(G, on=["site", "month"]).merge(R[["site", "month", "roof_kwh"]], on=["site", "month"]).itertuples():
@@ -124,7 +124,7 @@ def main():
     more = []; ar = lambda z: dict(area=BASE["area"] | {z: BASE["area"][z] + 1})
     var = {"1 kWh/day more electricity": dict(energy_extra=1), "1 m2 more shelves": ar("shelves"), "1 m2 more sun wall": ar("sun_wall"), "10 min/day more care": dict(labor=40),
            "1 m2 more shelves and 4 min more care": ar("shelves") | dict(labor=34), "10% more drying": dict(drying=BASE["drying"] * 1.1), "12 crops instead of 15": dict(min_crops=12), "no 20% cap": dict(cap=9.0)}
-    for city, m in (("Denver", 4), ("Seattle", 4), ("Atlanta", 7)):
+    for city, m in (("Denver", 4), ("Seattle", 4), ("Atlanta", 6)):
         cl = CL[city, m]; b, bg = keepres[city, m, "nutrition", "exp", True], keepres[city, m, "grams", "exp", True]
         if not b: continue
         for k, d in var.items():
