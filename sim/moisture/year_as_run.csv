@@ -1,31 +1,31 @@
 site,room_store,extraction,rh_ok_pct,rh_over60_pct,rh_under40_pct,over26_pct,total_kwh,solar_kwh
-Denver,6.0,no extraction,98.62,0.0,1.37,0.0,22.85,24.57
-Denver,6.0,70% of steam extracted,98.49,0.0,1.51,0.0,22.63,24.57
-Denver,6.0,"70% extracted, dry to 50%",98.27,0.0,1.73,0.0,22.98,24.57
-Denver,2.0,no extraction,91.81,2.44,5.75,0.0,22.81,24.57
-Denver,2.0,70% of steam extracted,94.05,0.0,5.95,0.0,22.62,24.57
-Denver,2.0,"70% extracted, dry to 50%",93.99,0.0,6.01,0.0,22.8,24.57
-Minneapolis,6.0,no extraction,95.72,1.69,2.6,0.0,16.53,19.32
-Minneapolis,6.0,70% of steam extracted,96.95,0.0,3.05,0.0,16.23,19.32
-Minneapolis,6.0,"70% extracted, dry to 50%",96.78,0.0,3.22,0.0,16.91,19.32
-Minneapolis,2.0,no extraction,82.96,10.27,6.76,0.0,16.26,19.32
-Minneapolis,2.0,70% of steam extracted,88.8,4.22,6.98,0.0,16.06,19.32
-Minneapolis,2.0,"70% extracted, dry to 50%",90.97,1.98,7.05,0.0,16.34,19.32
-Seattle,6.0,no extraction,97.83,2.07,0.1,0.0,17.09,17.79
-Seattle,6.0,70% of steam extracted,99.89,0.0,0.11,0.0,16.68,17.79
-Seattle,6.0,"70% extracted, dry to 50%",99.87,0.0,0.13,0.0,17.73,17.79
-Seattle,2.0,no extraction,87.38,12.25,0.37,0.0,16.6,17.79
-Seattle,2.0,70% of steam extracted,97.22,2.4,0.38,0.0,16.34,17.79
-Seattle,2.0,"70% extracted, dry to 50%",98.7,0.91,0.39,0.0,16.79,17.79
-Phoenix,6.0,no extraction,97.7,0.05,2.25,1.14,26.51,28.39
-Phoenix,6.0,70% of steam extracted,97.59,0.02,2.39,1.04,26.28,28.39
-Phoenix,6.0,"70% extracted, dry to 50%",97.59,0.02,2.39,1.04,26.45,28.39
-Phoenix,2.0,no extraction,94.03,0.97,5.0,1.16,26.5,28.39
-Phoenix,2.0,70% of steam extracted,94.7,0.12,5.18,1.07,26.29,28.39
-Phoenix,2.0,"70% extracted, dry to 50%",94.77,0.03,5.19,1.07,26.37,28.39
-Atlanta,6.0,no extraction,95.66,4.28,0.06,0.0,16.65,21.91
-Atlanta,6.0,70% of steam extracted,99.89,0.03,0.08,0.0,16.28,21.91
-Atlanta,6.0,"70% extracted, dry to 50%",99.91,0.0,0.09,0.0,16.98,21.91
-Atlanta,2.0,no extraction,79.36,19.83,0.81,0.0,16.22,21.91
-Atlanta,2.0,70% of steam extracted,86.77,12.35,0.88,0.0,15.97,21.91
-Atlanta,2.0,"70% extracted, dry to 50%",92.97,6.12,0.9,0.0,16.22,21.91
+Denver,6.0,no extraction,98.62,0.0,1.37,0.0,22.78,22.92
+Denver,6.0,70% of steam extracted,98.49,0.0,1.51,0.0,22.56,22.92
+Denver,6.0,"70% extracted, dry to 50%",98.27,0.0,1.73,0.0,22.91,22.92
+Denver,2.0,no extraction,91.86,2.42,5.71,0.0,22.74,22.92
+Denver,2.0,70% of steam extracted,94.1,0.0,5.9,0.0,22.55,22.92
+Denver,2.0,"70% extracted, dry to 50%",94.02,0.0,5.98,0.0,22.73,22.92
+Minneapolis,6.0,no extraction,95.47,1.76,2.76,0.0,15.45,18.03
+Minneapolis,6.0,70% of steam extracted,96.64,0.01,3.35,0.0,15.16,18.03
+Minneapolis,6.0,"70% extracted, dry to 50%",96.47,0.0,3.53,0.0,15.75,18.03
+Minneapolis,2.0,no extraction,83.01,9.95,7.04,0.0,15.2,18.03
+Minneapolis,2.0,70% of steam extracted,88.67,4.07,7.27,0.0,15.02,18.03
+Minneapolis,2.0,"70% extracted, dry to 50%",90.56,2.11,7.33,0.0,15.27,18.03
+Seattle,6.0,no extraction,97.3,2.6,0.1,0.0,14.81,16.57
+Seattle,6.0,70% of steam extracted,99.88,0.0,0.12,0.0,14.42,16.57
+Seattle,6.0,"70% extracted, dry to 50%",99.87,0.0,0.13,0.0,15.4,16.57
+Seattle,2.0,no extraction,86.86,12.77,0.37,0.0,14.34,16.57
+Seattle,2.0,70% of steam extracted,96.28,3.33,0.38,0.0,14.09,16.57
+Seattle,2.0,"70% extracted, dry to 50%",98.24,1.37,0.39,0.0,14.52,16.57
+Phoenix,6.0,no extraction,96.3,0.05,3.65,0.31,24.74,26.42
+Phoenix,6.0,70% of steam extracted,96.01,0.0,3.99,0.3,24.53,26.42
+Phoenix,6.0,"70% extracted, dry to 50%",95.98,0.0,4.02,0.3,24.68,26.42
+Phoenix,2.0,no extraction,92.11,0.93,6.96,0.33,24.74,26.42
+Phoenix,2.0,70% of steam extracted,92.66,0.11,7.22,0.33,24.54,26.42
+Phoenix,2.0,"70% extracted, dry to 50%",92.76,0.02,7.22,0.33,24.62,26.42
+Atlanta,6.0,no extraction,95.54,4.4,0.06,0.0,16.89,20.39
+Atlanta,6.0,70% of steam extracted,99.87,0.05,0.08,0.0,16.55,20.39
+Atlanta,6.0,"70% extracted, dry to 50%",99.91,0.0,0.09,0.0,17.18,20.39
+Atlanta,2.0,no extraction,80.03,19.16,0.81,0.0,16.5,20.39
+Atlanta,2.0,70% of steam extracted,87.18,11.94,0.87,0.0,16.26,20.39
+Atlanta,2.0,"70% extracted, dry to 50%",93.04,6.08,0.89,0.0,16.49,20.39

@@ -1,0 +1,63 @@
+{
+ "glass_m2": {
+  "A block of vines": {
+   "south": 4.5,
+   "sky": 2.0,
+   "other": 2.5
+  },
+  "B low hedge": {
+   "south": 4.5,
+   "sky": 2.0,
+   "other": 2.5
+  },
+  "C block of vines, roof strip": {
+   "south": 4.5,
+   "sky": 1.41,
+   "other": 2.5
+  }
+ },
+ "sensors": {
+  "A block of vines": 150,
+  "B low hedge": 141,
+  "C block of vines, roof strip": 159
+ },
+ "checks": {
+  "outdoor_horizontal_from_unit_sky_should_be_pi": 3.1415929794311523,
+  "daylight_factor": {
+   "south": {
+    "radiance": 0.0894,
+    "hand": 0.0976
+   },
+   "sky": {
+    "radiance": 0.0566,
+    "hand": 0.0657
+   },
+   "other": {
+    "radiance": 0.0501,
+    "hand": 0.0559
+   }
+  },
+  "daylight_factor_total": {
+   "radiance": 0.1961,
+   "hand": 0.2192
+  },
+  "Seattle A, base": {
+   "hours_75pct_lit": 0.9418710263396912,
+   "mean_lux": 5556.697265625,
+   "vines_lux": 11774.8505859375,
+   "trays_lux": 6918.23046875
+  },
+  "Seattle A, finer rays": {
+   "hours_75pct_lit": 0.9427792915531336,
+   "mean_lux": 5593.61474609375,
+   "vines_lux": 11789.71875,
+   "trays_lux": 6960.35498046875
+  },
+  "Seattle A, sensors on the floor": {
+   "hours_75pct_lit": 0.9125037844383893,
+   "mean_lux": 4144.0166015625,
+   "vines_lux": 11781.494140625,
+   "trays_lux": 6939.32666015625
+  }
+ }
+}

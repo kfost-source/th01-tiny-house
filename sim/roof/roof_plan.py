@@ -13,8 +13,8 @@ HERE = Path(__file__).resolve().parent; ROOT = HERE.parent.parent
 sys.path.insert(0, str(ROOT / "params"))
 from check_params import load  # noqa: E402
 P = load(); RL = P["shell"]["body_length"]["value"]
-RW = float(sys.argv[sys.argv.index("--width") + 1]) if "--width" in sys.argv else P["shell"]["body_width"]["value"]
-SUF = "" if RW == P["shell"]["body_width"]["value"] else f"_{RW:.0f}"
+RW = float(sys.argv[sys.argv.index("--width") + 1]) if "--width" in sys.argv else 2420.0     # outside width, mm, owner choice DEC-004
+SUF = "" if RW == 2420 else f"_{RW:.0f}"
 EDGE, GAP = 30, 10
 # SOURCED from maker datasheets opened 2026-12-24
 MOD = {"light": dict(name="Sunman SMF430F-12X12UW, frameless", l=2054, w=1093, watt=430, kg=7.3, load_pa=2400),

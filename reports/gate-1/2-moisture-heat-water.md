@@ -1,9 +1,9 @@
 # Heat, moisture and water in one model
 
 **Question (SYS-004, gaps C-06 to C-11 and C-21):** can the house stay between 40 and 60% humidity all year, summer included, and stop losing the plants' water, and what does that cost in electricity?
-**Answer:** probably yes, with a closed garden box that has its own drying machine. Humidity stays in the band for 96 to 99% of hours in all five cities, **but only if walls and furniture soak up moisture as assumed**. If they soak up a third of that, the best controls tried here give 91 to 99%, and 95% is asked. The plants' water comes back, yet **one 200 L fill lasts about 3.3 days instead of 2.8**, because showers and sinks now use most of it. **Electricity, not humidity, limits the garden**: full growing all year needs 25 to 30 kWh/day, and the sun gives 18 to 28. CALCULATED from ASSUMED crops and equipment, about ±25% on climate electricity.
+**Answer:** probably yes, with a closed garden box that has its own drying machine. Humidity stays in the band for 95 to 99% of hours in all five cities, **but only if walls and furniture soak up moisture as assumed**. If they soak up a third of that, the best controls tried here give 91 to 98%, and 95% is asked. The plants' water comes back, yet **one 200 L fill lasts about 3.3 days instead of 2.8**, because showers and sinks now use most of it. **Electricity, not humidity, limits the garden**: full growing all year needs 25 to 30 kWh/day, and the sun gives 17 to 26. CALCULATED from ASSUMED crops and equipment, about ±25% on climate electricity.
 
-All results are for the finished body width of 2,420 mm that the owner chose (DEC-004, branch `compliance/legal-path`), unless a line says otherwise. They assume the 6 m² garden still fits at that width, which the layout must show.
+All results are for the owner's choices, unless a line says otherwise: a finished body width of 2,420 mm (DEC-004, branch `compliance/legal-path`), and a 2 m² skylight with five roof panels (DEC-006). They assume the 6 m² garden still fits at that width, which the layout must show.
 
 ## What to build
 
@@ -20,29 +20,29 @@ Decision: [DEC-007](../../decisions/DEC-007.md).
 
 | Option | Water caught, L/day | Whole house, kWh/day | Days on 200 L | Hours at 40 to 60%, worst city |
 | --- | --- | --- | --- | --- |
-| A. Vent garden air, plain dehumidifier for the rest (the brief) | 7.0 | 24.9 | 2.8 | 98% |
-| B. Closed garden, plain dehumidifier, separate cooling | 15.0 | 28.5 | 3.2 | 97% |
-| C. Closed garden, one special heat pump with heat recovery at the coil | 18.1 | 26.1 | 3.3 | 98% |
-| D. As C, plus a plate cooled by outdoor air | 18.1 | 26.1 | 3.3 | 98% |
-| E. As C, but venting through a heat recovery core | 8.7 | 24.1 | 2.9 | 98% |
-| **F. Closed garden, two catalog machines, damper shut** | **18.2** | **27.8** | **3.3** | **98%** |
-| **G. The same with the damper in use** | **12.0** | **25.8** | **3.0** | **98%** |
+| A. Vent garden air, plain dehumidifier for the rest (the brief) | 6.9 | 24.8 | 2.8 | 98% |
+| B. Closed garden, plain dehumidifier, separate cooling | 14.9 | 28.4 | 3.2 | 97% |
+| C. Closed garden, one special heat pump with heat recovery at the coil | 18.0 | 26.0 | 3.3 | 98% |
+| D. As C, plus a plate cooled by outdoor air | 17.9 | 25.9 | 3.3 | 98% |
+| E. As C, but venting through a heat recovery core | 8.6 | 24.0 | 2.9 | 98% |
+| **F. Closed garden, two catalog machines, damper shut** | **18.1** | **27.7** | **3.3** | **98%** |
+| **G. The same with the damper in use** | **11.8** | **25.6** | **3.0** | **98%** |
 
 - Every option passes on humidity. **The choice is water against electricity**: closing the garden costs about 2.9 kWh/day more than the brief's way and saves about 11 L/day.
-- **The damper lets the house choose each day.** Using it saves about 2.1 kWh/day and costs about 6 L on average. It helps most in Phoenix (3.9 kWh) and Denver (2.9), and does almost nothing in humid summers (0.2 in Atlanta in July).
+- **The damper lets the house choose each day.** Using it saves about 2.1 kWh/day and costs about 6 L on average. It helps most in Phoenix (3.7 kWh) and Denver (3.0), and does almost nothing in humid summers (0.2 in Atlanta in July).
 - D is dropped: its fan uses nearly all it saves.
 - A small air-to-air core ahead of the mini-split coil could bring F close to C, up to 1.7 kWh/day better. Not counted here; it is the next thing to test.
 
 ## Month by month: how much garden the sun can power
 
-Highest growing level whose average day is covered by 6.0 kW of panels. "Rest" means only shelves and microgreens grow.
+Highest growing level whose average day is covered by 5.6 kW of panels. "Rest" means only shelves and microgreens grow.
 
 | City | Full, damper shut | Full, only with the damper in use | Rest | Winter mode | Winter mode and still short, kWh/day |
 | --- | --- | --- | --- | --- | --- |
-| Denver | Feb to Jul, Sep, Oct | Aug | Nov to Jan | | |
-| Phoenix | Feb to May | Jan, Jun, Oct to Dec | Jul to Sep | | |
-| Seattle | Jun, Jul | May | Mar, Apr, Aug to Oct | | Nov 1.9, Dec 4.9, Jan 2.7, Feb 0.3 |
-| Minneapolis | | May | Feb to Apr, Jun to Oct | Nov | Dec 5.9, Jan 4.1 |
+| Denver | Mar to May, Oct | Feb, Jun to Sep | Nov to Jan | | |
+| Phoenix | Mar, Apr | Jan, Feb, May, Oct, Nov | Jun to Sep, Dec | | |
+| Seattle | | Jul | Mar (damper in use), Apr to Jun, Aug, Sep | Oct | Nov 2.4, Dec 5.2, Jan 3.2, Feb 0.9 |
+| Minneapolis | | | Mar to Oct | Nov, Feb | Dec 6.4, Jan 4.7 |
 | Atlanta | | | all year | | |
 
 Month averages hide dark weeks, so real life is somewhat worse. The crop plan reaches more in some months because it may plant any area between these steps.
@@ -53,11 +53,11 @@ Share of hours at 40 to 60%, by city.
 
 | | Atlanta | Denver | Minneapolis | Phoenix | Seattle |
 | --- | --- | --- | --- | --- | --- |
-| Room stores 6 times the moisture of its air (ASSUMED) | 96% | 99% | 96% | 98% | 98% |
-| Room stores only 2 times | **79%** | **92%** | **83%** | **94%** | **87%** |
-| The same, 70% of shower and stove steam extracted, drying to 50% | **93%** | **94%** | **91%** | **94.8%** | 99% |
+| Room stores 6 times the moisture of its air (ASSUMED) | 96% | 99% | 95% | 96% | 97% |
+| Room stores only 2 times | **80%** | **92%** | **83%** | **92%** | **87%** |
+| The same, 70% of shower and stove steam extracted, drying to 50% | **93%** | **94%** | **91%** | **93%** | 98% |
 
-In the last row the misses are mostly winter air that is too dry, except in Atlanta. Humidity never passed 65%, apart from the first hours of the model run.
+In the last row the misses are mostly winter air that is too dry, except in Atlanta. In that row humidity passed 65% for only one hour in three years.
 
 ## The hardest month, Atlanta in July, full growing
 
@@ -65,17 +65,17 @@ In the last row the misses are mostly winter air that is too dry, except in Atla
 | --- | --- |
 | Water from plants / people, showers and cooking | 18.8 / 4.0 L |
 | Water the machines remove | 27.5 L, the rest comes in with outdoor air |
-| Lamps, drying, cooling, coil fan | 10.9, 9.5, 3.9, 1.0 kWh |
-| Whole house against sun | 35.5 against 24.9 kWh, **10.5 short** |
-| With vines and root crops resting, June to August | 20.2 against 24.9 kWh, covered |
+| Lamps, drying, cooling, coil fan | 10.7, 9.4, 4.2, 1.0 kWh |
+| Whole house against sun | 35.5 against 22.9 kWh, **12.6 short** |
+| With vines and root crops resting, June to August | 20.6 against 22.9 kWh, covered |
 
-**Machine size.** Unlimited machines would remove 32 L on the worst day and 2.0 L in a busy hour. If plants give off the high end of water, that is 35 L and 2.3 L. The brief's 28 L/day is too small. **Plan for 36 L/day and 2.4 L an hour.** The mini-split should give 3.5 kW at the coil:
+**Machine size.** Unlimited machines would remove 32 L on the worst day and 2.1 L in a busy hour. If plants give off the high end of water, that is 35 L and 2.4 L. The brief's 28 L/day is too small. **Plan for 36 L/day and 2.4 L an hour.** The mini-split should give 3.5 kW at the coil:
 
 | Coil cooling | Phoenix, hours in band / above 26 °C | Atlanta, hours in band / above 26 °C |
 | --- | --- | --- |
-| 2.0 kW | 95% / 30% | 96% / 21% |
-| 2.8 kW (used in the tables above) | 98% / 7% | 98% / 0.2% |
-| **3.5 kW** | 98% / 0% | 98% / 0% |
+| 2.0 kW | 92% / 31% | 96% / 23% |
+| 2.8 kW (used in the tables above) | 98% / 11% | 98% / 1% |
+| **3.5 kW** | 98% / 0.4% | 98% / 0% |
 
 ## Water and tanks, no greywater reuse
 
@@ -105,18 +105,18 @@ So the 0.9 glass stays dry only in the open, and only down to about -27 °C. Fra
 
 ## If a machine stops
 
-- **Mini-split lost in July:** the room averages 33 °C in Atlanta and peaks near 40 °C (Phoenix 40 and 48 °C) with windows kept shut by the humidity rule. Switching the lamps off barely helps. This is a danger to people and pets (HZ-14). The control must raise an alarm, open windows and vents, and drop the humidity rule.
+- **Mini-split lost in July:** the room averages 34 °C in Atlanta and peaks near 41 °C (Phoenix 41 and 50 °C) with windows kept shut by the humidity rule. Switching the lamps off barely helps. This is a danger to people and pets (HZ-14). The control must raise an alarm, open windows and vents, and drop the humidity rule.
 - **Dehumidifier lost:** the mini-split still dries, but the garden gets cold unless it is heated.
 - **Both lost:** garden air is soaked within minutes. Lamps off, damper open.
 - **The damper must not simply fail open.** At -20 °C full flow could bring the garden near 2 °C. It needs a freeze lock.
 
 ## If the garden grows later
 
-The owner keeps the large dosing machine to leave room for more plants (DEC-002). **Water and humidity do not stand in the way; electricity does.** One more square meter of shelves at 14 mol/day gives off about 2.4 L/day, nearly all of it caught, and needs about 2.5 kWh/day for lamps and drying. Two more, the crop plan's way to 800 g/day, need about 5 kWh/day. With 28% more light and plant water, humidity still passed in the three cities tried, but Atlanta's room was above 26 °C for half of July with the 2.8 kW machine.
+The owner keeps the large dosing machine to leave room for more plants (DEC-002). **Water and humidity do not stand in the way; electricity does.** One more square meter of shelves at 14 mol/day gives off about 2.4 L/day, nearly all of it caught, and needs about 2.5 kWh/day for lamps and drying. Two more, the crop plan's way to 800 g/day, need about 5 kWh/day. With 28% more light and plant water, humidity still passed in the three cities tried, but Atlanta's room was above 26 °C for just over half of July with the 2.8 kW machine.
 
 ## Body width and length
 
-At the 2,550 mm first drawn, climate electricity is the same 8.3 kWh/day and humidity differs by at most 0.4 points. **The narrower body costs nothing in heat, humidity or water.** An overall length of 8.5 or 8.6 m comes from the tongue, not the body, and changes nothing here.
+At the 2,550 mm first drawn, with the same skylight, climate electricity is 8.4 instead of 8.3 kWh/day and humidity differs by at most 0.3 points. **The narrower body costs nothing in heat, humidity or water.** An overall length of 8.5 or 8.6 m comes from the tongue, not the body, and changes nothing here.
 
 ## Main inputs
 
@@ -142,15 +142,15 @@ All others are in `sim/moisture/house.py` and `results.json`.
 | --- | --- |
 | Reviewer's own sum, Atlanta in July | 27.5 L/day against 27.5 here; 33.8 kWh/day against 34.6 at 2,550 mm, before the coil fan was added |
 | Reviewer's own sum, Minneapolis in January | 17.6 L/day against 17.0 at 2,550 mm, before the corrections |
-| EnergyPlus, three cities, both widths, one year | Yearly: water within 7%, sun through the glass within 9%, heating and cooling within 1.1 kWh/day. Single months differ by up to 16%, 24% and 1.9 kWh/day |
+| EnergyPlus, three cities, both widths, one year | Yearly: water within 7%, sun through the glass within 10%, heating and cooling within 1.0 kWh/day. Single months differ by up to 16%, **27%** and 1.9 kWh/day. The 27% is just over our 25% limit, in a summer month where this model lets in more sun, so it leans to the hot side |
 | Water in against water out over three years | Closes within 0.004% |
 | 1-minute steps instead of 5 | Electricity changes under 0.1% |
-| Plants giving off 0.10 or 0.20 L/mol | Climate electricity in Atlanta 6.0 or 10.8 instead of 9.5 kWh/day |
+| Plants giving off 0.10 or 0.20 L/mol | Climate electricity in Atlanta 6.1 or 10.8 instead of 9.5 kWh/day |
 | Heat pump 20% worse | 1.2 to 2.1 kWh/day more |
 
 The EnergyPlus run tests only the shell, glass, outdoor air and moisture balance, on option C with heat recovery and windows switched off. It does not test the crops, machine efficiencies or controls.
 
-**Independent review:** 12 findings, all acted on or stated here. The largest: the first draft said the brief's way fails on humidity, because it had been denied the moisture-recovering exchanger. That was wrong and is withdrawn. The review also found the waste tank error, the summer heat danger, the missing carbon dioxide and the damper's freeze risk. Not reviewed again after the corrections or the change of lead width.
+**Independent review:** 12 findings, all acted on or stated here. The largest: the first draft said the brief's way fails on humidity, because it had been denied the moisture-recovering exchanger. That was wrong and is withdrawn. The review also found the waste tank error, the summer heat danger, the missing carbon dioxide and the damper's freeze risk. Not reviewed again after the corrections or the move to the 2,420 mm body and the 2 m² skylight.
 
 ## What this does not cover
 

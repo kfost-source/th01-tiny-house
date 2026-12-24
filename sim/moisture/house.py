@@ -20,8 +20,8 @@ HFG, CP = 2.45e6, 1006.0
 # ---- inputs that are not in the shared file ------------------------------------------------------------------------
 A = dict(
     u_roof=0.27, u_wall=0.29, u_floor=0.29,          # wall study, joints counted inside (branch gate1/wall-core)
-    glass_south=4.5, glass_front=1.41, glass_far=1.09,  # daylight study, layout C
-    skylight={2550: 1.4, 2420: 0.7}, wall_t=0.135, inside_h=2.45,
+    glass_south=4.5, glass_front=1.41, glass_far=1.09,  # daylight study, layout A
+    skylight={2550: 2.0, 2420: 2.0}, wall_t=0.135, inside_h=2.45,
     glass_angle_dirt=0.80,                           # angle and dirt on top of the solar heat gain coefficient
     shade_pass=0.25, shade_t=18.0, shade_sun=200.0,  # as in the daylight study
     garden_share_south=0.444, garden_share_sky=0.40, # vines cover 1.33 of 3.0 m of sun-side glass
@@ -214,8 +214,8 @@ def weather(site, a=A):
 
 
 def crop_sun(site, width):
-    D = pd.read_csv(ROOT / "sim/daylight" / ("crop_light.csv" if width == 2550 else f"crop_light_{width}.csv"))
-    D = D[(D.site == site) & (D.layout == "C block of vines, roof strip") & (D.shades == "managed shades")].set_index("month"); return D.vines_mol, D.trays_mol
+    D = pd.read_csv(ROOT / "sim/daylight" / ("crop_light.csv" if width == WIDTH else f"crop_light_{width}.csv"))
+    D = D[(D.site == site) & (D.layout == "A block of vines") & (D.shades == "managed shades")].set_index("month"); return D.vines_mol, D.trays_mol
 
 
 def forcing(site, width=WIDTH, plan="full", a=A):
@@ -254,7 +254,7 @@ def simulate(site, width=WIDTH, plan="full", opt="F sealed, plain dehumidifier w
 
 
 ROOF_KW = json.load(open(ROOT / "sim/roof/roof_results.json"))["foldouts"]["F1 loose panels on ground frames, sun side"]["kw"]
-PV = pd.read_csv(ROOT / "sim/roof/roof_monthly.csv"); PV = PV[PV.layout_r.str.startswith("R6")].set_index(["site", "month"]).roof_kwh
+PV = pd.read_csv(ROOT / "sim/roof/roof_monthly.csv"); PV = PV[PV.layout_r.str.startswith("R1")].set_index(["site", "month"]).roof_kwh
 HOUSE_WATER = sum(val("water", k) for k in ("shower", "sinks", "drinking", "toilet", "cleaning")); HARVEST_WATER, RINSE = 0.7, 1.0   # L/day in food, dosing machine rinse: ASSUMED
 
 
