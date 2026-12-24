@@ -16,13 +16,13 @@ extras:                           # kg, not in the present house. In every optio
   loft: {stairs: 25, guard rail: 8, second way out with ladder: 15, lining wiring and heating: 20, stiffer shell at the step: 25}
 loft: {floor: 1.90, inside_top: 3.277, bed_kg: 24, windows_kg: 15, wall_kg_m2: 12.4}    # 12.4 is the present shell, 930 kg over 75 m2
 frame:                            # kg. The present frame is 420: rails 120, tongue legs 47, the rest 253 (chassis/mass.json)
-  rest: 253
+  rest: 300                       # 253 before; closed tubes instead of channels across the frame 30, heavier joints 5, coating 12
   tongue_parts: 76                # legs, coupler and nose plates, tongue jack: gone on a gooseneck
   stronger_mounts: 18             # hangers, web plates and angles for a quarter more load
   coupler: {ball: 5, pin: 36}     # extra for a bigger ball coupler; adjustable gooseneck coupler
-  neck_cross: 66                  # pin beam and three light cross-members, raised from 35 to what neck_frame.py needs with its laps and gussets
+  neck_cross: 93                  # pin beam and three light cross-members, closed pin beam 54, and edge beams of the raised part 15
   neck_corners: 65                # gussets, bolted joints between steel neck and aluminium rails, and cover plates that raise the corner's section 1.6 times: gusset welds are about class 50, cross-member welds 80 (classes ASSUMED)
-  landing_jacks: 40               # two drop legs instead of the tongue jack
+  landing_jacks: 44               # two drop legs instead of the tongue jack
   neck_lap: 2.05                  # m of each neck beam besides the neck itself: riser and lap on the rail
   spread_low_high: [0.85, 1.23]   # as the present chassis range, 660 to 955 of 775 kg; neck_frame.py narrows it part by part
   uneven_rails: 1.10

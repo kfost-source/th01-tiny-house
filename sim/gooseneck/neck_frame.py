@@ -1,7 +1,8 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """3D beam model of neck, risers and lower frame of the chosen gooseneck: strength, fatigue at the corner, parked on its legs, and the weight. SIMULATED from ASSUMED places and sections.
 Run with the toolset loaded:  python sim/gooseneck/neck_frame.py [bar length mm]     writes neck.txt and neck.json
-Left out: help from floor and walls, warping of open sections, local stress in welds and at bolts."""
+Twist stress is counted: closed tubes by their enclosed area, open beams as plain twist, which is an upper bound because their flanges share it.
+Left out: help from floor and walls, local stress in welds and at bolts."""
 import json, sys
 import numpy as np, yaml
 import study as S
@@ -15,8 +16,9 @@ def sec(name, f=1.0, up=False):
     r = Q["sections"][name]; k = MT[r["mat"]]["E"] / E; d, b = r["d"], r["b"]
     if r["kind"] == "channel": p = props(r)
     elif r["kind"] == "bar": p = dict(A=d * b, Iy=b * d ** 3 / 12, Iz=d * b ** 3 / 12, J=d * b ** 3 / 3, zy=d / 2, yz=b / 2, Aw=d * b)
+    elif r["kind"] == "tube": t = r["t"]; a = (d - t) * (b - t); p = dict(A=2 * t * (d + b - 2 * t), Iy=(b * d ** 3 - (b - 2 * t) * (d - 2 * t) ** 3) / 12, Iz=(d * b ** 3 - (d - 2 * t) * (b - 2 * t) ** 3) / 12, J=2 * a * a * t / (d + b - 2 * t), zy=d / 2, yz=b / 2, Aw=2 * (d - 2 * t) * t)
     else: h = d - 2 * r["tf"]; p = dict(A=2 * b * r["tf"] + h * r["tw"], Iy=2 * (b * r["tf"] ** 3 / 12 + b * r["tf"] * ((d - r["tf"]) / 2) ** 2) + r["tw"] * h ** 3 / 12, Iz=2 * r["tf"] * b ** 3 / 12 + h * r["tw"] ** 3 / 12, J=(2 * b * r["tf"] ** 3 + h * r["tw"] ** 3) / 3, zy=d / 2, yz=b / 2, Aw=h * r["tw"])
-    kg = p["A"] * 1e-6 * MT[r["mat"]]["rho"]; q = {n: p[n] * k * (f if n != "J" else 1) for n in ("A", "Iy", "Iz", "J", "Aw")}; q.update(zy=p["zy"], yz=p["yz"], mat=r["mat"], k=k, kg=kg)
+    kg = p["A"] * 1e-6 * MT[r["mat"]]["rho"]; q = {n: p[n] * k * (f if n != "J" else 1) for n in ("A", "Iy", "Iz", "J", "Aw")}; q.update(zy=p["zy"], yz=p["yz"], mat=r["mat"], k=k, kg=kg, Wt=2 * (d - r["t"]) * (b - r["t"]) * r["t"] if r["kind"] == "tube" else p["J"] / max(r.get("tf", b), r.get("tw", b)))
     if up: q.update(Iy=q["Iz"], Iz=q["Iy"], zy=q["yz"], yz=q["zy"])
     return q
 
@@ -29,7 +31,8 @@ def items():
     return [(m, 1000 * x, 1000 * z, 1000 * max(l, .05)) for m, x, z, l in DES["full"] if x != "axle"]
 
 
-def build(case, step=100, share=.19, shell=True, walls=False):
+def build(case, step=100, share=.19, shell=True, walls=False, joint="clamped"):
+    """joint: how the shell holds the beams against twist. clamped, or hinged: passes only up and down forces. The truth lies between."""
     c = Q["cases"][case]; f = Frame(step); near = lambda ids, x, a=0: min(ids, key=lambda i: abs(f.n[i][a] - x)); L = f.links.append; nk, rs, rl, lp, co = (Q[k] for k in ("neck", "riser", "rail", "lap", "corner")); ax = 1000 * S.axle_for(DES["full"], share); gap = 1000 * S.GAP; wx = [ax - gap / 2, ax + gap / 2]
     N, R, W = {}, {}, {}; fr = lambda q, a, b: (q - a) / (b - a)
     for s in (-1, 1):
@@ -39,7 +42,7 @@ def build(case, step=100, share=.19, shell=True, walls=False):
         t = f.member("riser corner", (x1, s * nk["y"], nk["z"]), (x1, s * nk["y"], nk["z"] - co["reach"]), sec("neck", co["factor"], up=True)); L((e[-1], t[0]))
         r = f.member("riser", (x1, s * nk["y"], nk["z"] - co["reach"]), (x1, s * nk["y"], rs["z"][0]), sec("neck", up=True)); L((t[-1], r[0])); W[s] = r
         k = lp["x"][0] + co["reach"]; a = f.member("lap corner", (lp["x"][0], s * nk["y"], rl["z"]), (k, s * nk["y"], rl["z"]), sec("lap", co["factor"]), [fr(q, lp["x"][0], k) for q in lp["bolts"] if q < k]); b = f.member("lap", (k, s * nk["y"], rl["z"]), (lp["x"][1], s * nk["y"], rl["z"]), sec("lap"), [fr(q, k, lp["x"][1]) for q in lp["bolts"] if q > k]); L((r[-1], a[0])); L((a[-1], b[0])); a += b
-        R[s] = f.member("rail", (rl["x"][0], s * rl["y"], rl["z"]), (rl["x"][1], s * rl["y"], rl["z"]), sec("C12"), [fr(q, *rl["x"]) for q in [*Q["cross"].values(), *wx, *lp["bolts"], Q["legs"]["x"], Q["legs"]["rear"]]])
+        R[s] = f.member("rail", (rl["x"][0], s * rl["y"], rl["z"]), (rl["x"][1], s * rl["y"], rl["z"]), sec("C12"), [fr(q, *rl["x"]) for q in [*Q["cross"].values(), *[x - Q["axle"]["arm"] for x in wx], *lp["bolts"], Q["legs"]["x"], Q["legs"]["rear"]]])
         for q in lp["bolts"]: L((near(a, q), near(R[s], q)))
     for n, x in Q["cross"].items(): z = 700 - 63.5; i = f.member("cross-members", (x, -rl["y"], z), (x, rl["y"], z), sec("C5")); L((near(R[-1], x), i[0])); L((near(R[1], x), i[-1]))
     for n, (x, q) in Q["neck_cross"].items():
@@ -49,15 +52,20 @@ def build(case, step=100, share=.19, shell=True, walls=False):
     d = Q["diagonals"]
     for s in (-1, 1): i = f.member("diagonals", (d["from"][0], -s * nk["y"], nk["z"]), (d["to"][0], s * nk["y"], nk["z"]), sec("flat")); L((near(N[-s], d["from"][0]), i[0])); L((near(N[s], d["to"][0]), i[-1]))
     if walls:                                                      # side walls as deep beams tied to neck and rails; only to learn what they would take
-        q = Q["walls"]; H1, H2 = 1650, 1000 * S.H; mk = lambda h, o: (lambda g: dict(A=q["t"] * h * g, Iy=q["t"] * h ** 3 / 12 * g, Iz=1e3, J=1e6, zy=h / 2, yz=1, Aw=q["t"] * h * g, mat="aluminium", k=1, kg=0))(o * q["E"] / E)
+        q = Q["walls"]; H1, H2 = 1650, 1000 * S.H; mk = lambda h, o: (lambda g: dict(A=q["t"] * h * g, Iy=q["t"] * h ** 3 / 12 * g, Iz=1e3, J=1e6, zy=h / 2, yz=1, Aw=q["t"] * h * g, Wt=1e9, mat="aluminium", k=1, kg=0))(o * q["E"] / E)
         for s in (-1, 1):
             xa, xb = np.linspace(-150, nk["x"][1] - 40, 6), np.linspace(rl["x"][0] + 60, rl["x"][1] - 60, 9); a = f.member("wall, raised part", (xa[0], s * q["y"], 2600), (xa[-1], s * q["y"], 2600), mk(H1, q["raised"]), [fr(x, xa[0], xa[-1]) for x in xa]); b = f.member("wall, lower", (xb[0], s * q["y"], 2000), (xb[-1], s * q["y"], 2000), mk(H2, q["lower"]), [fr(x, xb[0], xb[-1]) for x in xb]); L((a[-1], b[0]))
             for w_, ids, xx in ((a, N[s], xa), (b, R[s], xb)): [L((near(ids, x), near(w_, x))) for x in xx]
     if shell:                                                      # the box of walls, floor and roof: stiff in twist, no help in bending
-        h = Q["shell"]; tw = lambda b, d, g: dict(A=1, Iy=1e3, Iz=1e3, J=4 * (b * d) ** 2 * g / (2 * (b + d)) / (E / 2.66), zy=1e-6, yz=1e-6, Aw=1e9, mat="steel", k=1, kg=0); ar = sec("arm"); last = None
+        h = Q["shell"]; tw = lambda b, d, g: dict(A=1, Iy=1e3, Iz=1e3, J=4 * (b * d) ** 2 * g / (2 * (b + d)) / (E / 2.66), zy=1e-6, yz=1e-6, Aw=1e9, Wt=1, mat="steel", k=1, kg=0); ar = sec("arm"); last = None
         for nm, ids, y, xx, q in (("shell, raised part", N, nk["y"], np.linspace(0, nk["x"][1] - 50, 5), tw(1000 * S.W, 1650, h["gt"] * h["raised"])), ("shell", R, rl["y"], np.linspace(rl["x"][0] + 50, rl["x"][1] - 30, 11), tw(1000 * S.W, 1000 * S.H, h["gt"]))):
             for x in xx:
-                z = f.n[ids[1][0]][2]; i = f.member("arm", (x, -y, z), (x, y, z), ar, [.5]); L((near(ids[-1], x), i[0])); L((near(ids[1], x), i[-1])); m = min(i, key=lambda n: abs(f.n[n][1]))
+                z = f.n[ids[1][0]][2]; hi = 200 if joint == "hinged" else 0; i = f.member("arm", (x, -y, z + hi), (x, y, z + hi), ar, [.5])
+                for s, e in ((-1, 0), (1, -1)):
+                    if not hi: L((near(ids[s], x), i[e])); continue
+                    a = f.node(x, s * y, z, new=True); b = f.node(x, s * y, z + hi, new=True); f.bars.append(("arm", a, b, dict(A=1e5, Iy=1, Iz=1, J=1, zy=1, yz=1, Aw=1, Wt=1, mat="steel", k=1, kg=0))); L((near(ids[s], x), a)); L((i[e], b))
+                if hi: f.k.update({(n, a): 1.0 if a < 2 else 1e4 for n in i for a in (0, 1, 3, 4, 5)})
+                m = min(i, key=lambda n: abs(f.n[n][1]))
                 if last is not None:
                     a = f.node(*f.n[last], new=True); b = f.node(f.n[m][0], 0, f.n[last][2], new=True); f.bars.append((nm, a, b, q)); L((last, a)); L((m, b))
                 last = m
@@ -75,13 +83,16 @@ def build(case, step=100, share=.19, shell=True, walls=False):
     else:
         for a in (0, 1, 2): f.k[pin, a] = big
         for x in wx:
-            for s in (-1, 1): h = f.node(x, s * w["y"], 0, new=True); L((near(R[s], x), h)); g = c.get("lift", 0) if (x, s) == (wx[0], -1) else 0; f.k[h, 2] = w["rate"]; f.k[h, 1] = w["side"]; add(f.f, (h, 2), w["rate"] * g); f.sup.append((h, g, w["rate"])); add(f.f, (h, 0), 0 if c.get("push") else tot * G * br / 4)
+            q = Q["axle"]; b, t = q["plate"]; k = MT["steel"]["E"] / E; u = q["side"]; v = u - 2 * q["wall"]; I = (u ** 4 - v ** 4) / 12 * k; A = (u * u - v * v) * k; r = x - q["arm"]
+            tb = f.member("axle tube", (r, -q["y"], q["tube_z"]), (r, q["y"], q["tube_z"]), dict(A=A, Iy=I, Iz=I, J=(u - q["wall"]) ** 3 * q["wall"] * k, zy=u / 2, yz=u / 2, Aw=A / 2, Wt=2 * (u - q["wall"]) ** 2 * q["wall"], mat="steel", k=k, kg=0))
+            for s, e in ((-1, 0), (1, -1)):
+                m = f.member("hanger", (r, s * q["y"], q["top"]), (r, s * q["y"], q["foot"]), dict(A=k * b * t, Iy=k * b * t ** 3 / 12, Iz=k * t * b ** 3 / 12, J=k * b * t ** 3 / 3, zy=t / 2, yz=b / 2, Aw=k * b * t, Wt=b * t * t / 3, mat="steel", k=k, kg=0)); L((near(R[s], r), m[0])); L((m[-1], tb[e])); h = f.node(x, s * w["y"], 0, new=True); L((tb[e], h)); g = c.get("lift", 0) if (x, s) == (wx[0], -1) else 0; f.k[h, 2] = w["rate"]; f.k[h, 1] = w["side"]; add(f.f, (h, 2), w["rate"] * g); f.sup.append((h, g, w["rate"])); add(f.f, (h, 0), -Q["axle"]["kg"] * G * br / 4 if c.get("push") else tot * G * br / 4)
     f.tot, f.ax = tot, ax; return f
 
 
 def run(case, **kw):
     f = build(case, **kw).solve(); st = {}; f.twist = {}
-    if Q["cases"][case].get("legs"):                               # a leg can push, not pull: take away the ones that would pull
+    if True:                                                       # legs and tyres push, they do not pull: take away the ones that would
         for _ in range(3):
             up = [(i, g, k) for i, g, k in f.sup if k * (g - f.u[6 * i + 2]) < -1]
             if not up: break
@@ -91,8 +102,8 @@ def run(case, **kw):
         if n.startswith("shell"): f.twist[n] = max(f.twist.get(n, 0), abs(v[3]) / 1e6); continue
         if n == "arm": continue
         for o, p in ((0, a), (6, b)):
-            s = (abs(v[o]) / q["A"] + abs(v[o + 4]) * q["zy"] / q["Iy"] + abs(v[o + 5]) * q["yz"] / q["Iz"]) * q["k"]; t = max(abs(v[o + 1]), abs(v[o + 2])) / q["Aw"] * q["k"]; e = (s * s + 3 * t * t) ** .5
-            if e > st.get(n, (0,))[0]: st[n] = (float(e), MT[q["mat"]]["fy"], [round(float(z)) for z in p], [round(float(z) / 1e3, 1) for z in v[o:o + 3]], [round(float(z) / 1e6, 2) for z in v[o + 3:o + 6]])
+            s = (abs(v[o]) / q["A"] + abs(v[o + 4]) * q["zy"] / q["Iy"] + abs(v[o + 5]) * q["yz"] / q["Iz"]) * q["k"]; t = max(abs(v[o + 1]), abs(v[o + 2])) / q["Aw"] * q["k"] + abs(v[o + 3]) / q["Wt"]; e = (s * s + 3 * t * t) ** .5
+            if e > st.get(n, (0,))[0]: st[n] = (float(e), 700 if n == "hanger" else MT[q["mat"]]["fy"], [round(float(z)) for z in p], [round(float(z) / 1e3, 1) for z in v[o:o + 3]], [round(float(z) / 1e6, 2) for z in v[o + 3:o + 6]])
     P = [-f.k.get((f.pin, a), 0) * f.u[6 * f.pin + a] / 1000 for a in range(3)]; sup = [k * (g - f.u[6 * i + 2]) / 1000 for i, g, k in f.sup]; f.lifted = 4 - len(f.sup); ext = sum(v for (i, a), v in f.f.items() if a == 2) / 1000 - sum(k * g for i, g, k in f.sup) / 1000; return f, st, P, sup, ext + P[2] + sum(sup)
 
 

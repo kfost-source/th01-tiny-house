@@ -13,17 +13,18 @@ diagonals: {sec: flat, from: [60, 0], to: [2150, 1]}        # two crossed braces
 foot_brace: {sec: light, z: 480, on: true}                  # between the risers, low enough to stay under the power locker, whose underside is at 544
 sections:                                                   # handbook sizes from memory
   neck:  {mat: steel, kind: beam, d: 207, b: 133, tf: 8.4, tw: 5.8}          # 8 in, 18 lb/ft
-  pin:   {mat: steel, kind: beam, d: 207, b: 133, tf: 8.4, tw: 5.8}
+  pin:   {mat: steel, kind: tube, d: 203, b: 152, t: 6.35}                   # closed tube 8x6x1/4 in: the push of the house at the coupler twists it
   light: {mat: steel, kind: channel, d: 102, b: 40, tf: 7.5, tw: 4.7}        # 4 in, 5.4 lb/ft
   lap:   {mat: steel, kind: channel, d: 254, b: 66, tf: 11.1, tw: 6.1}       # 10 in, 15.3 lb/ft
   flat:  {mat: steel, kind: bar, d: 8, b: 50}                                # lies flat, held up by the deck floor
   arm:   {mat: steel, kind: bar, d: 300, b: 100}                             # not a part: ties the shell's twist to the beams
   C12:   {mat: aluminium, kind: channel, d: 305, b: 102, tf: 11.9, tw: 7.4}
-  C5:    {mat: aluminium, kind: channel, d: 127, b: 57, tf: 8.1, tw: 4.8}
+  C5:    {mat: aluminium, kind: tube, d: 127, b: 102, t: 6.35}               # closed tube 5x4x1/4 in, was a 5 in channel: carries side loads without help of the shell
 shell: {gt: 1900, z: 1900, step: 600, raised: 0.25}        # help of the shell against twist only: shear stiffness times thickness of its skins, N/mm, already cut to a quarter for openings; the raised part is counted at a quarter of that again. ASSUMED
 walls: {raised: 0.5, lower: 0.25, y: 1175, E: 17000, t: 2.0}   # only for the question what the side walls would take: glass-fibre skins 1.2 + 0.8 mm (DEC-005), stiffness ASSUMED, cut for openings
 ball_z: 1050
 legs: {x: 2350, y: 750, rear: 7900, people: 400, people_x: 0, tanks: 210, tanks_x: 5200}     # landing legs under the riser feet, two jacks at the rear; four adults over the pin
+axle: {y: 747, top: 578, foot: 412, tube_z: 360, plate: [400, 6], side: 89, wall: 6.35, arm: 150, kg: 420}     # hanger plates and square axle tubes of the drawn chassis; the wheel trails its bracket by "arm"; kg of axles and wheels
 wheel: {rate: 180, y: 1010, z: 390, side: 40}               # N/mm for each wheel, about 2 Hz
 uneven: 1.10                                                # one side carries this much more than half
 cases:                                                      # g. Same set as brief VT-02, plus push in braking and one leg sinking
@@ -38,18 +39,20 @@ cases:                                                      # g. Same set as bri
 mass:                                                       # kg: low, likely, high for each part of the chassis. Weights of rolled parts from their sections; the rest ASSUMED
   neck beams and risers: [172, L, 225]                      # high: the next heavier beam
   laps, gussets at the feet: [30, L, 60]
-  pin beam: [30, L, 55]
+  pin beam: [48, L, 62]
   light cross-members, foot brace, diagonals: [40, L, 72]
   cover plates, gussets, stiffeners, bolts: [32, 49, 75]
   lower rails: [143, R, 178]                                # high: 12 in, 8.3 lb/ft over the length plus web doublers
-  aluminium cross-members, outriggers, battery beam: [55, 62, 74]
-  joints of the aluminium frame: [15, 22, 32]
+  aluminium cross-members, outriggers, battery beam: [82, 92, 108]      # closed tubes add 30
+  joints of the aluminium frame: [18, 27, 38]
+  coating of the steel: [6, 12, 20]
+  edge beams and outriggers of the raised part: [0, 15, 35]
   tank cradles and battery packers: [5, 9, 15]
   web plates, clip angles, packers: [26, 33, 41]
   axle hangers and mounts for more load: [42, 56, 76]
   gooseneck coupler: [30, 41, 50]
   chains and breakaway: [5, 6, 8]
-  two landing legs: [30, 40, 60]
+  two landing legs, 40 kN each: [32, 44, 64]
   rear jacks, lights, tie-down lugs, shelf: [31, 41, 65]
   two 7000 lb axles with brakes: [253, 290, 330]
   four 16 in wheels with tyres: [110, 120, 132]

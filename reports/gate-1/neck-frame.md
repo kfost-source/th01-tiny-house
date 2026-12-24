@@ -21,6 +21,7 @@
 1.5 is asked. In the side cases the frame alone falls short at the light cross-members, the overlap, the lower cross-members and the rail.
 
 - **Life:** at 1 g the most used places are at 0.90 (overlap), 0.80 (neck corner) and 0.79 (riser) of what lasts 80,000 km at 0.20 g rms, **if the shell helps against twist.** Without it, uneven load side to side takes the overlap to about 1.7 times its limit. Gusset welds are counted as class 50, cross-member welds as class 80 (ASSUMED).
+- **The 0.20 g is a guess the 80,000 km hangs on.** With today's sizes and 21% on the hitch the overlap is the first part to miss that life, at a ride of about 0.22 g rms. The neck corner and riser follow at about 0.25 g. The sway study is working out the real ride.
 - **Corner web:** 130 N/mm² of shear at 3 g against 133 allowed. Nothing to spare: draw a stiffener in.
 - **Overlap bolts:** four M16 at each end hold by friction with 1.56 (friction 0.25 ASSUMED, must be tested).
 
