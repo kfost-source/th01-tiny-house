@@ -31,5 +31,5 @@ def test_nothing_that_costs_safety_is_taken():
 
 def test_control_sheet_adds_up_to_the_chosen_house():
     rows = list(csv.DictReader((HERE / "mass_control.csv").open(encoding="utf-8"))); main = [r for r in rows if r["rank"]]
-    assert sum(float(r["likely_kg"]) for r in main) == pytest.approx(R["steps"][CHOSEN] - D["targets"]["chassis"] + D["reviewed"]["gooseneck as drawn, 8.4 m"][1], abs=1)
+    assert sum(float(r["likely_kg"]) for r in main) == pytest.approx(R["steps"][CHOSEN] - D["targets"]["chassis"] + D["reviewed"]["present gooseneck, 8.4 m"][1], abs=1)
     assert all(r["owner"] and r["how_known"] and r["what_settles_it"] for r in rows) and all(float(r["low_kg"]) <= float(r["likely_kg"]) <= float(r["high_kg"]) for r in rows)

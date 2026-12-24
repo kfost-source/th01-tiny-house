@@ -4,7 +4,7 @@ Run:  python sim/weight/gooseneck/control.py [interior folder]       writes mass
 from trailers import BASE_ROWS, CAP, D, ends
 import csv, math, yaml
 from weigh import GOAL, HERE, MASS, items, kg, line, ranges
-X = yaml.safe_load((HERE / "control.yaml").read_text(encoding="utf-8")); CH = D["reviewed"]["gooseneck as drawn, 8.4 m"]; Q = ranges(BASE_ROWS, ends(*CH)); TOTAL = kg(items(BASE_ROWS)) - D["targets"]["chassis"] + CH[1]
+X = yaml.safe_load((HERE / "control.yaml").read_text(encoding="utf-8")); CH = D["reviewed"]["present gooseneck, 8.4 m"]; Q = ranges(BASE_ROWS, ends(*CH)); TOTAL = kg(items(BASE_ROWS)) - D["targets"]["chassis"] + CH[1]
 var = lambda a, m, b: (a * a + m * m + b * b - a * m - a * b - m * b) / 18; lean = lambda a, m, b: (a + b - 2 * m) / 3             # a triangle's variance, and its mean less its likely value
 rows = []; used = set(X["settled"])
 for n, (own, m, how, act, where, keys) in X["items"].items():

@@ -5,7 +5,7 @@
 interior: A Rear window
 option: "C gooseneck, bed over truck, 8.6 m"             # sizes for the sway model; its nose is 200 mm shorter now
 deck: 2450                                             # mm; weigh.py stops if the interior's deck shell says otherwise
-targets: {power_wiring: 170.5, chassis: 1330, solar: 194}     # kg, newest figures of the electrical thread (169 kg with solar, earth-fault and alarm parts, plus 1.5 for a plug-in heater, reports/gate-1/electrical.md and solar-safety.md of that thread, not merged yet; and an even number of roof panels, so six of 14 kg beside 110 for the ground panels) and the trailer thread; weigh.py adds only what the interior's list still lacks
+targets: {power_wiring: 178, chassis: 1330, solar: 194}     # kg, newest figures of the electrical thread (178 kg with solar, earth-fault and alarm parts and a plug-in heater, by its message of 2026-12-24; 169 without the last parts in reports/gate-1/electrical.md and solar-safety.md of that thread, not merged yet; and an even number of roof panels, so six of 14 kg beside 110 for the ground panels) and the trailer thread; weigh.py adds only what the interior's list still lacks
 
 missing:                                               # shell joints study, DEC-027: in no line. `skip`: left out when the interior's list has an item with this word
   angles and glue at the panel edges:      {kg: [2, 6, 16], x: 4.00, z: 2.0, len: 8.0, skip: angles, why: "73 kg; 57 kg for the same edges is inside the 930 kg shell, which was scaled up with the area, so about 67 kg is there already"}
@@ -13,8 +13,12 @@ missing:                                               # shell joints study, DEC
   inverter bay, thicker and lined:         {kg: [1, 3, 6], x: 4.10, z: .60, len: 1.0, skip: power bay}
   doublers at the step and skylight curb:  {kg: [3, 4, 7], x: 3.30, z: 2.5, len: 2.0, skip: angles}
   empty 10 L diesel can:                   {kg: [1, 1.5, 2], x: 6.90, z: .50, len: .3, skip: fuel can, why: "filled on arrival, DEC-017"}
-  waste tank 120 instead of 100 L:         {kg: [1, 1.4, 2], x: 2.87, z: .39, len: 1.2, skip: waste tank 120, why: "DEC-023 and params revision 11; 0.07 kg per litre"}
-  two empty 10 L diesel cans, one counted: {kg: [1, 2, 3], x: 7.80, z: .59, len: .3, skip: two fuel cans, why: "1.5 kg each, the interior list has 1 kg for one. Filled on arrival in hard frost: 17 kg more, parked only"}
+  waste tank 120 instead of 100 L:         {kg: [1, 3, 4], x: 2.87, z: .39, len: 1.2, skip: waste tank 120, why: "DEC-023 and params revision 11; 12 instead of 9 kg in the layout's list of the shorter house"}
+  two empty 10 L diesel cans and their box: {kg: [3, 5, 8], x: 7.80, z: .59, len: .3, skip: two diesel cans, why: "1.5 kg a can, box 3 kg, less the 1 kg the list has for one can. Filled on arrival in hard frost: 17 kg more, parked only"}
+  outside screens as real products:        {kg: [17, 26, 35], x: 5.03, z: 2.3, len: 4.0, skip: weighed screens, why: "27 to 45 kg by the layout's reviewer, a judgement; middle 36, less the 10 kg in the list"}
+  corner patches and back-up bolts:        {kg: [8, 18, 35], x: 4.40, z: 1.5, len: 6.0, skip: back-up bolts, why: "shell thread, deck-shell.md: patches 14, 108 bolts of 0.12 kg 13, less the 9 kg in the list. Provisional; patches everywhere would weigh 66"}
+  anchor strap points and rail brackets:   {kg: [5, 10, 20], x: 5.00, z: .60, len: 6.0, skip: strap points, why: "an equal allowance for every trailer, three to eight points a side, ASSUMED"}
+  third mushroom box:                      {kg: [6, 10, 18], x: 4.94, z: .80, len: 1.1, skip: third mushroom, why: "layout list of the shorter house; travels with dry straw"}
   carbon dioxide alarm:                    {kg: [.2, .3, .5], x: 2.50, z: 2.0, len: 1.0, skip: dioxide, why: "safety, 2026-12-24; the 25 kg for alarms and extinguishers does not name it"}
 food:                                                  # food study, DEC-021 and its final figures; none of it is in interior/masses.csv
   wet straw of two mushroom batches:       {kg: [32, 32, 32], x: 3.83, z: 1.9, len: .4}
@@ -86,12 +90,11 @@ chassis:                                               # ranges for the odds, kg
   reworked frame, before its second review: [1235, 1330, 1510]
 frame_reserve: [0, 0, 40]                              # more steel for the neck's cross-members and the overlap if the shell may not be counted on, ASSUMED
 shared: .015                                           # one error that moves the whole empty house the same way, standard deviation, ASSUMED: about 125 kg either way in 9 of 10 cases
-reviewed:                                              # chassis weights after the review of the trailer comparison, 2026-12-24, low, likely, high kg
-  "gooseneck as drawn, 8.4 m": [1250, 1370, 1540]
-  "bumper-pull, 8.0 m body": [990, 1085, 1230]
-  "gooseneck 1.0 m shorter, no table end": [1225, 1345, 1510]
-  "the same, and its sun window is lost too": [1225, 1345, 1510]
-stronger_axle: 20                                      # kg, stronger axle tube and joints, being designed; shown on top of the ranges
+reviewed:                                              # chassis weights of the trailer comparison's full run, 2026-12-24: 5%, likely, 95% point, kg. No unproven savings
+  "present gooseneck, 8.4 m": [1267, 1367, 1562]
+  "gooseneck 1.0 m shorter": [1243, 1343, 1534]
+  "bumper-pull, 8.0 m body": [1020, 1087, 1235]
+  "bumper-pull, tongue 0.5 m longer": [1033, 1101, 1255]     # +13, +14, +20, the trailer thread's sum, not reviewed
 shorter_ideas:                                         # for the 1.0 m shorter gooseneck, 2026-12-24. NOT counted: fire and strength are not shown
   foam-core board for cupboards: {kg: [-20, -10, 0], fire: "no class on Voehringer's XPS board sheet (search summary), so not with an XPS core in a sleeping space. A PET core is offered: its board weighs 12.1 kg for 3.05 m2, 4.0 kg/m2; one core maker claims ASTM E84 class A for the core alone. The whole board needs a class", strength: "18 mm XPS board 9.4 N/mm2, one screw 187 N, SOURCED, search summary. A 500 mm shelf with 20 kg on it at 3 g sees 2.3 N/mm2, CALCULATED: enough. Screws are the weak part: hinges, latches and road loads need solid strips. Not for stairs, stair wall or anything people hold"}
   lighter night covers:          {kg: [-16, -12, 0], fire: "no maker's sheet found that gives weight, insulation and a flame test for one cover. A single insulated fabric with NFPA 701 and FMVSS 302 weighs 340 g/m2, Ennis Energyshield 200, SOURCED, search summary", strength: "none needed inside; an inside cover makes the glass colder and wetter, so damp must be checked. Must open from inside, in the dark"}
