@@ -1,0 +1,23 @@
+hitch shares are planned / lowest; load slid back to the lowest. 105 km/h, swing left (limit 5%): long bed / short bed / short bed with soft springs. Then the share of 512 sets of varied inputs that passes, with the body-roll loss of normal / of soft springs
+draft weight|as drawn, 19 / 17%                                    5127 kg, axles 5.76 m, on the hitch 872 kg, planned 974: 3.7% / 4.5% / 6.5%; varied 74% / 64%
+draft weight|as drawn, 20 / 18%                                    5127 kg, axles 5.84 m, on the hitch 923 kg, planned 1025: 1.9% / 2.3% / 3.4%; varied 86% / 77%
+draft weight|as drawn, 20 / 19%                                    5127 kg, axles 5.84 m, on the hitch 974 kg, planned 1025: 1.0% / 1.1% / 1.7%; varied 95% / 89%
+draft weight|as drawn, 21 / 20%                                    5127 kg, axles 5.93 m, on the hitch 1025 kg, planned 1077: 0.6% / 0.6% / 0.9%; varied 98% / 96%
+draft weight|locker down, 19 / 17%                                 5127 kg, axles 5.89 m, on the hitch 872 kg, planned 974: 1.8% / 2.2% / 3.3%; varied 87% / 79%
+draft weight|locker down, 20 / 18%                                 5127 kg, axles 5.97 m, on the hitch 923 kg, planned 1025: 1.0% / 1.1% / 1.8%; varied 95% / 89%
+draft weight|locker down, 20 / 19%                                 5127 kg, axles 5.97 m, on the hitch 974 kg, planned 1025: 0.5% / 0.5% / 0.9%; varied 99% / 96%
+draft weight|as drawn, 20 / 19%, stiffer springs                   5127 kg, axles 5.84 m, on the hitch 974 kg, planned 1025: 0.8% / 0.9% / 1.2%; varied 96% / 94%
+draft weight|locker down, 20 / 18%, stiffer springs                5127 kg, axles 5.97 m, on the hitch 923 kg, planned 1025: 0.8% / 0.9% / 1.2%; varied 96% / 95%
+draft weight|locker down, 20 / 19%, stiffer springs                5127 kg, axles 5.97 m, on the hitch 974 kg, planned 1025: 0.4% / 0.4% / 0.6%; varied 100% / 99%
+draft weight|locker down, 20 / 19%, stiffer springs, sway control  5127 kg, axles 5.97 m, on the hitch 974 kg, planned 1025: 0.3% / 0.3% / 0.4%
+12,500 lb|as drawn, 19 / 17%                                       5670 kg, axles 5.84 m, on the hitch 964 kg, planned 1077: 2.6% / 3.0% / 4.3%; varied 84% / 74%
+12,500 lb|as drawn, 20 / 18%                                       5670 kg, axles 5.92 m, on the hitch 1021 kg, planned 1134: 1.2% / 1.4% / 2.1%; varied 92% / 86%
+12,500 lb|as drawn, 20 / 19%                                       5670 kg, axles 5.92 m, on the hitch 1077 kg, planned 1134: 0.6% / 0.6% / 1.0%; varied 98% / 95%
+12,500 lb|as drawn, 21 / 20%                                       5670 kg, axles 6.00 m, on the hitch 1134 kg, planned 1191: 0.3% / 0.3% / 0.5%; varied 100% / 99%
+12,500 lb|locker down, 19 / 17%                                    5670 kg, axles 5.96 m, on the hitch 964 kg, planned 1077: 1.2% / 1.4% / 2.1%; varied 93% / 86%
+12,500 lb|locker down, 20 / 18%                                    5670 kg, axles 6.04 m, on the hitch 1021 kg, planned 1134: 0.6% / 0.7% / 1.1%; varied 98% / 94%
+12,500 lb|locker down, 20 / 19%                                    5670 kg, axles 6.04 m, on the hitch 1077 kg, planned 1134: 0.3% / 0.3% / 0.5%; varied 100% / 99%
+12,500 lb|as drawn, 20 / 19%, stiffer springs                      5670 kg, axles 5.92 m, on the hitch 1077 kg, planned 1134: 0.5% / 0.5% / 0.7%; varied 99% / 98%
+12,500 lb|locker down, 20 / 18%, stiffer springs                   5670 kg, axles 6.04 m, on the hitch 1021 kg, planned 1134: 0.5% / 0.5% / 0.7%; varied 99% / 97%
+12,500 lb|locker down, 20 / 19%, stiffer springs                   5670 kg, axles 6.04 m, on the hitch 1077 kg, planned 1134: 0.2% / 0.2% / 0.3%; varied 100% / 100%
+12,500 lb|locker down, 20 / 19%, stiffer springs, sway control     5670 kg, axles 6.04 m, on the hitch 1077 kg, planned 1134: 0.2% / 0.1% / 0.2%

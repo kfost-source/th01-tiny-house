@@ -149,3 +149,10 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 - **Checked:** two hand models, the old bumper-pull numbers, and a separate reviewer with a model of their own; 7 findings, acted on and tested, not reviewed again.
 - **Unproven:** tyre stiffness, trailer springs, truck and places are assumed. Locked wheels in a turn swing the house out or fold the pair, so brakes need their own study.
 - **Next:** repeat with the real layout and CAD masses. `params/th01.yaml` was not touched.
+
+## Sway: C against E, and 105 km/h (2026-12-24, supports DEC-020, not reviewed yet)
+
+- **Result:** as planned, the gooseneck is about as steady as the 8.0 m bumper-pull, not clearly steadier; loaded wrong, it is more forgiving. The draft layout passes at 88 km/h. 105 km/h looks reachable for about 5 kg: power locker and climate units on the lower floor, 20% planned and never under 18% on the hitch, stiffer trailer springs. Until that is confirmed, 88 km/h stays the limit.
+- **Files:** `reports/gate-2/sway-105.md`, `sim/towing/reach_105.py`, `bumper_or_gooseneck.py`, `tests/test_reach_105.py`.
+- **Unproven:** everything rests on assumed tyres, springs and trucks and an unfinished layout. At 12,500 lb the hitch may carry only 18 to 21%; wrong loading can break the 1,191 kg limit.
+- **Next:** review, then rerun with the final layout and CAD masses.

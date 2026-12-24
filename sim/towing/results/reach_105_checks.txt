@@ -1,0 +1,13 @@
+locker and units on the lower floor, axles for 20%, springs 1.25 times the ride frequency; hitch limit 1191 kg. Swing left: long bed / short bed / short bed with soft springs
+draft weight|as planned                                            20.0% = 1025 kg on the hitch; 105: 0.2% / 0.2% / 0.2%; 88: 0.0% / 0.0% / 0.1%
+draft weight|all cargo at the rear wall                            18.0% = 923 kg on the hitch; 105: 0.8% / 0.9% / 1.2%; 88: 0.1% / 0.1% / 0.2%
+draft weight|all cargo at the front of the lower floor             22.3% = 1142 kg on the hitch; 105: 0.1% / 0.1% / 0.1%; 88: 0.0% / 0.0% / 0.0%
+draft weight|100 kg more over the truck                            21.4% = 1097 kg on the hitch; 105: 0.2% / 0.1% / 0.2%; 88: 0.0% / 0.0% / 0.1%
+draft weight|trailer tyres 20% softer                              20.0% = 1025 kg on the hitch; 105: 0.7% / 0.7% / 0.8%; 88: 0.1% / 0.1% / 0.2%
+draft weight|all cargo at the rear wall, trailer tyres 20% softer  18.0% = 923 kg on the hitch; 105: 2.1% / 2.5% / 3.0%; 88: 0.4% / 0.4% / 0.6%
+12,500 lb|as planned                                               20.0% = 1134 kg on the hitch; 105: 0.1% / 0.1% / 0.1%; 88: 0.0% / 0.0% / 0.0%
+12,500 lb|all cargo at the rear wall                               18.2% = 1033 kg on the hitch; 105: 0.4% / 0.4% / 0.6%; 88: 0.1% / 0.1% / 0.1%
+12,500 lb|all cargo at the front of the lower floor                22.0% = 1249 kg on the hitch OVER THE LIMIT; 105: 0.1% / 0.0% / 0.1%; 88: 0.0% / 0.0% / 0.0%
+12,500 lb|100 kg more over the truck                               21.3% = 1205 kg on the hitch OVER THE LIMIT; 105: 0.1% / 0.1% / 0.1%; 88: 0.0% / 0.0% / 0.0%
+12,500 lb|trailer tyres 20% softer                                 20.0% = 1134 kg on the hitch; 105: 0.4% / 0.4% / 0.5%; 88: 0.1% / 0.1% / 0.1%
+12,500 lb|all cargo at the rear wall, trailer tyres 20% softer     18.2% = 1033 kg on the hitch; 105: 1.2% / 1.4% / 1.7%; 88: 0.2% / 0.2% / 0.3%

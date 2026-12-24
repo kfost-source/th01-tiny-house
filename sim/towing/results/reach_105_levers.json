@@ -1,0 +1,197 @@
+{
+ "nothing changed": {
+  "added_kg": 0,
+  "plan": [
+   0.19,
+   0.17
+  ],
+  "axle": 5.762769407390223,
+  "left": [
+   0.0369,
+   0.0649
+  ],
+  "sway_brake": 0.0
+ },
+ "locker and units down to the lower floor": {
+  "added_kg": 0,
+  "plan": [
+   0.19,
+   0.17
+  ],
+  "axle": 5.891232097328533,
+  "left": [
+   0.0178,
+   0.0327
+  ],
+  "sway_brake": 0.0
+ },
+ "hitch share 20%, never under 18%": {
+  "added_kg": 0,
+  "plan": [
+   0.2,
+   0.18
+  ],
+  "axle": 5.842913100311075,
+  "left": [
+   0.0188,
+   0.0341
+  ],
+  "sway_brake": 0.0
+ },
+ "hitch share 20%, never under 19%": {
+  "added_kg": 0,
+  "plan": [
+   0.2,
+   0.19
+  ],
+  "axle": 5.842913100311075,
+  "left": [
+   0.0102,
+   0.0173
+  ],
+  "sway_brake": 0.0
+ },
+ "house springs 1.25 times the ride frequency": {
+  "added_kg": 5,
+  "plan": [
+   0.19,
+   0.17
+  ],
+  "axle": 5.762769407390223,
+  "left": [
+   0.0306,
+   0.0481
+  ],
+  "sway_brake": 0.0
+ },
+ "twice the shock absorbers": {
+  "added_kg": 15,
+  "plan": [
+   0.19,
+   0.17
+  ],
+  "axle": 5.762769407390223,
+  "left": [
+   0.0362,
+   0.0598
+  ],
+  "sway_brake": 0.0
+ },
+ "both springs and shock absorbers": {
+  "added_kg": 20,
+  "plan": [
+   0.19,
+   0.17
+  ],
+  "axle": 5.762769407390223,
+  "left": [
+   0.0305,
+   0.0469
+  ],
+  "sway_brake": 0.0
+ },
+ "wheels 100 mm further apart": {
+  "added_kg": 10,
+  "plan": [
+   0.19,
+   0.17
+  ],
+  "axle": 5.762769407390223,
+  "left": [
+   0.0351,
+   0.0599
+  ],
+  "sway_brake": 0.0
+ },
+ "tyres 15% stiffer sideways": {
+  "added_kg": 25,
+  "plan": [
+   0.19,
+   0.17
+  ],
+  "axle": 5.762769407390223,
+  "left": [
+   0.0189,
+   0.0405
+  ],
+  "sway_brake": 0.0
+ },
+ "axles 1.25 m apart instead of 0.90": {
+  "added_kg": 10,
+  "plan": [
+   0.19,
+   0.17
+  ],
+  "axle": 5.762769407390223,
+  "left": [
+   0.0332,
+   0.0586
+  ],
+  "sway_brake": 0.0
+ },
+ "three axles": {
+  "added_kg": 170,
+  "plan": [
+   0.19,
+   0.17
+  ],
+  "axle": 5.762769407390223,
+  "left": [
+   0.021,
+   0.0375
+  ],
+  "sway_brake": 0.0
+ },
+ "ball 150 mm ahead of the truck's axle": {
+  "added_kg": 0,
+  "plan": [
+   0.19,
+   0.17
+  ],
+  "axle": 5.762769407390223,
+  "left": [
+   0.0305,
+   0.059
+  ],
+  "sway_brake": 0.0
+ },
+ "sway control, brake lag 0.15 s": {
+  "added_kg": 8,
+  "plan": [
+   0.19,
+   0.17
+  ],
+  "axle": 5.762769407390223,
+  "left": [
+   0.0244,
+   0.0454
+  ],
+  "sway_brake": 0.3496075806751166
+ },
+ "sway control, brake lag 0.30 s": {
+  "added_kg": 8,
+  "plan": [
+   0.19,
+   0.17
+  ],
+  "axle": 5.762769407390223,
+  "left": [
+   0.0182,
+   0.0422
+  ],
+  "sway_brake": 0.33865782573404474
+ },
+ "sway control, brake lag 0.60 s": {
+  "added_kg": 8,
+  "plan": [
+   0.19,
+   0.17
+  ],
+  "axle": 5.762769407390223,
+  "left": [
+   0.025,
+   0.0448
+  ],
+  "sway_brake": 0.28877010872810843
+ }
+}

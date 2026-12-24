@@ -59,7 +59,7 @@ def simulate(j):
         F = (mt * G - tong) / 2 / len(d); mc = F / G; w = 2 * math.pi * j["hz2"]
         for y in (-1, 1): wh[1].append(Wheel(h - x, y * j["track2"] / 2, C / 2, F, mc * w * w, 2 * j["zeta2"] * mc * w, r["sig2"], j["mu2"], False, ("t", y)))
 
-    st, gu, pa = j.get("steer"), j.get("gust"), j.get("pass"); T0 = 1.0; hold, br = j.get("hold"), j.get("brake")      # hold: steady turn; brake: from a set time, in g
+    st, gu, pa = j.get("steer"), j.get("gust"), j.get("pass"); T0 = 1.0; hold, br = j.get("hold"), j.get("brake"); sc = j.get("sway_control"); cmd = 0.0; worked = 0.0      # sway_control: brakes one side of the trailer against its yaw rate; hold: steady turn; brake: from a set time, in g
     hist = []; low = 9e9; use = 0.0; t = 0.0; n = 0
     head = lambda b: (lambda q: math.atan2(q.y, q.x))(b.TransformDirectionLocalToParent(V3(1, 0, 0)))
     while t < j["T"]:
@@ -70,6 +70,8 @@ def simulate(j):
         wind = gu["wind"] / 2 * (1 - math.cos(2 * math.pi * s / gu["time"])) if gu and 0 < s < gu["time"] else 0.0
         push = pa["force"] * math.sin(2 * math.pi * pa["hz"] * s) if pa and 0 < s < 1 / pa["hz"] else 0.0
         psi = [head(b) for b in B]
+        if sc:                                                       # wanted brake force / wheel load, first-order lag, nothing below the threshold, never more than max
+            yr = t2.GetAngVelLocal().z; want = 0.0 if abs(yr) < sc["threshold"] else max(-sc["max"], min(sc["max"], sc["gain"] * yr)); cmd += (want - cmd) * dt / sc["lag"]; worked = max(worked, abs(cmd))
         for i, (b, z0) in enumerate(((t1, z1), (t2, z2))):
             b.EmptyAccumulator(0); cp, sp = math.cos(psi[i]), math.sin(psi[i]); g = {}
             for w in wh[i]:                                          # vertical: tandem axles share load evenly
@@ -85,7 +87,7 @@ def simulate(j):
                 ss = -math.atan2(vy, abs(vx))
                 w.a = w.a + (ss - w.a) * min(1.0, dt * abs(vx) / w.sig) if w.sig else ss
                 u = w.Fz / w.F0; C = w.C0 if flat else w.C0 * u * (1.3 - 0.3 * u)
-                bk = min((br["truck"] if i == 0 else br["trailer"]) if stop else 0.0, w.mu)       # braking uses up grip (friction circle)
+                bk = min((br["truck"] if i == 0 else br["trailer"]) if stop else max(0.0, -cmd if w.y > 0 else cmd) if sc and i else 0.0, w.mu)       # braking uses up grip (friction circle)
                 Fy = fiala(max(C, 0.0), w.a, math.sqrt(w.mu ** 2 - bk ** 2) * w.Fz); Fb = -bk * w.Fz
                 if stop and bk >= w.mu:                                  # locked wheel: friction points against the sliding direction
                     vv = math.hypot(vx, vy) or 1.0; Fb, Fy = -w.mu * w.Fz * vx / vv, -w.mu * w.Fz * vy / vv
@@ -111,7 +113,7 @@ def simulate(j):
             if stop and v.x * cp + v.y * sp < 3.0: break
             if abs(th) > 0.7: break                                  # folded up
         sys_.DoStepDynamics(dt); t += dt; n += 1
-    return dict(name=j["name"], V=V, hist=hist, lowest_wheel_load=low, tyre_use=use, folded=abs(hist[-1][1]) > 0.7)
+    return dict(name=j["name"], V=V, hist=hist, lowest_wheel_load=low, tyre_use=use, sway_brake=worked, folded=abs(hist[-1][1]) > 0.7)
 
 
 if __name__ == "__main__":
