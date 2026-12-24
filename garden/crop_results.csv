@@ -1,541 +1,541 @@
-site,month,season,goal,yields,light,score,grams,crops,area,mol,lamp_kwh,dry_kwh,heat_cool_kwh,left_kwh,vapor,machine_l,water_lost_l,care_min,full
-Denver,1,winter,nutrition,low,plan and extra,0.182,215.81,15.0,2.302,30.023,2.516,0.0,4.606,7.122,9.104,0.0,5.104,17.005,energy + area microgreens
-Denver,1,winter,nutrition,exp,plan and extra,0.229,299.163,15.0,2.316,30.023,2.516,0.0,4.606,7.122,9.104,0.0,5.104,17.048,energy + area microgreens
-Denver,1,winter,nutrition,high,plan and extra,0.286,403.12,15.0,2.373,30.023,2.516,0.0,4.606,7.122,9.104,0.0,5.104,17.219,energy + area microgreens
-Denver,1,winter,grams,low,plan and extra,0.166,245.277,15.0,2.316,30.023,2.516,0.0,4.606,7.122,9.104,0.0,5.104,17.864,energy + area microgreens
-Denver,1,winter,grams,exp,plan and extra,0.211,346.567,15.0,2.316,30.023,2.516,0.0,4.606,7.122,9.104,0.0,5.104,17.864,energy + area microgreens
-Denver,1,winter,grams,high,plan and extra,0.259,478.044,15.0,2.387,30.023,2.516,0.0,4.606,7.122,9.104,0.0,5.104,18.149,energy + area microgreens
-Denver,1,winter,nutrition,exp,plan only,0.229,294.699,15.0,2.373,30.023,2.516,0.0,4.606,7.122,9.104,0.0,5.104,17.219,energy + area microgreens
-Denver,1,winter,grams,exp,plan only,0.21,345.937,15.0,2.387,30.023,2.516,0.0,4.606,7.122,9.104,0.0,5.104,18.149,energy + area microgreens
-Denver,1,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Denver,2,winter,nutrition,low,plan and extra,0.28,344.552,15.0,4.908,97.23,6.464,0.0,6.323,12.787,20.529,0.0,16.529,29.14,energy + area sun_wall + area shelves + area microgreens
-Denver,2,winter,nutrition,exp,plan and extra,0.358,501.849,15.0,5.417,97.187,6.47,0.0,6.317,12.787,20.522,0.0,16.522,30.0,energy + care time + area shelves + area microgreens
-Denver,2,winter,nutrition,high,plan and extra,0.44,683.611,15.0,5.417,97.187,6.47,0.0,6.317,12.787,20.522,0.0,16.522,30.0,energy + care time + area shelves + area microgreens
-Denver,2,winter,grams,low,plan and extra,0.216,429.307,15.0,4.733,97.207,6.467,0.0,6.32,12.787,20.525,0.0,16.525,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Denver,2,winter,grams,exp,plan and extra,0.281,626.396,15.0,4.733,97.207,6.467,0.0,6.32,12.787,20.525,0.0,16.525,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Denver,2,winter,grams,high,plan and extra,0.359,869.861,15.0,4.733,97.207,6.467,0.0,6.32,12.787,20.525,0.0,16.525,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Denver,2,winter,nutrition,exp,plan only,0.35,492.268,15.0,5.425,97.802,6.377,0.0,6.41,12.787,20.626,0.0,16.626,30.0,energy + care time + area shelves + area microgreens
-Denver,2,winter,grams,exp,plan only,0.276,586.03,15.0,5.449,98.217,6.314,0.0,6.473,12.787,20.697,0.0,16.697,30.0,energy + care time + area shelves + area microgreens
-Denver,2,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Denver,3,spring_fall,nutrition,low,plan and extra,0.285,346.632,15.0,5.437,105.763,8.461,0.0,5.388,13.849,21.98,0.0,17.98,30.0,energy + care time + area shelves + area microgreens
-Denver,3,spring_fall,nutrition,exp,plan and extra,0.364,516.101,15.0,5.417,105.284,8.531,0.0,5.319,13.849,21.898,0.0,17.898,30.0,energy + care time + area shelves + area microgreens
-Denver,3,spring_fall,nutrition,high,plan and extra,0.448,703.383,15.0,5.417,105.284,8.531,0.0,5.319,13.849,21.898,0.0,17.898,30.0,energy + care time + area shelves + area microgreens
-Denver,3,spring_fall,grams,low,plan and extra,0.222,437.369,15.0,4.838,104.944,8.58,0.0,5.269,13.849,21.841,0.0,17.841,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Denver,3,spring_fall,grams,exp,plan and extra,0.289,638.493,15.0,4.75,104.722,8.612,0.0,5.237,13.849,21.803,0.0,17.803,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Denver,3,spring_fall,grams,high,plan and extra,0.369,885.644,15.0,4.75,104.722,8.612,0.0,5.237,13.849,21.803,0.0,17.803,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Denver,3,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,8.084,0.0,5.21,13.849,21.312,0.0,17.312,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,3,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,8.097,0.0,5.232,13.849,21.368,0.0,17.368,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,3,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Denver,4,spring_fall,nutrition,low,plan and extra,0.296,367.602,15.0,5.642,135.03,12.548,0.0,3.785,16.333,26.955,0.0,22.955,30.0,energy + care time + area shelves + area root_trays + area microgreens
-Denver,4,spring_fall,nutrition,exp,plan and extra,0.376,555.919,15.0,5.567,134.757,12.585,0.0,3.749,16.333,26.909,0.0,22.909,30.0,energy + care time + area shelves + area root_trays + area microgreens
-Denver,4,spring_fall,nutrition,high,plan and extra,0.463,752.691,15.0,5.46,134.529,12.615,0.0,3.718,16.333,26.87,0.0,22.87,30.0,energy + care time + area shelves + area microgreens
-Denver,4,spring_fall,grams,low,plan and extra,0.227,451.177,15.0,5.499,134.75,12.586,0.0,3.748,16.333,26.907,0.0,22.907,30.0,energy + care time + area shelves + area microgreens
-Denver,4,spring_fall,grams,exp,plan and extra,0.298,658.714,15.0,5.499,134.75,12.586,0.0,3.748,16.333,26.907,0.0,22.907,30.0,energy + care time + area shelves + area microgreens
-Denver,4,spring_fall,grams,high,plan and extra,0.379,912.899,15.0,5.493,134.665,12.597,0.0,3.736,16.333,26.893,0.0,22.893,30.0,energy + care time + area shelves + area microgreens
-Denver,4,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,8.956,0.0,2.674,16.333,21.312,0.0,17.312,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,4,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,8.978,0.0,2.691,16.333,21.368,0.0,17.368,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,4,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Denver,5,spring_fall,nutrition,low,plan and extra,0.297,372.274,15.0,5.639,140.479,13.699,0.494,0.9,16.276,27.881,1.382,22.698,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,5,spring_fall,nutrition,exp,plan and extra,0.377,561.516,15.0,5.567,139.6,13.643,0.491,0.863,16.276,27.732,1.375,22.556,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,5,spring_fall,nutrition,high,plan and extra,0.464,762.859,15.0,5.567,139.6,13.643,0.491,0.863,16.276,27.732,1.375,22.556,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,5,spring_fall,grams,low,plan and extra,0.229,451.664,15.0,5.6,138.8,13.536,0.489,0.852,16.276,27.596,1.368,22.426,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,5,spring_fall,grams,exp,plan and extra,0.301,660.51,15.0,5.6,138.8,13.536,0.489,0.852,16.276,27.596,1.368,22.426,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,5,spring_fall,grams,high,plan and extra,0.364,915.924,15.0,5.783,148.0,14.325,0.516,1.161,16.276,29.16,1.445,23.913,30.0,care time + area sun_wall + area shelves + area root_trays
-Denver,5,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.48,0.377,0.0,16.276,21.312,1.056,16.454,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,5,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.507,0.378,0.0,16.276,21.368,1.059,16.507,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,5,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Denver,6,summer,nutrition,low,plan and extra,0.294,361.251,15.0,5.644,126.367,12.466,1.911,2.593,16.971,25.482,5.351,16.971,30.0,energy + care time + area shelves + area root_trays + area microgreens
-Denver,6,summer,nutrition,exp,plan and extra,0.373,538.728,15.0,5.45,125.392,12.453,1.899,2.619,16.971,25.317,5.316,16.84,30.0,energy + care time + area shelves + area microgreens
-Denver,6,summer,nutrition,high,plan and extra,0.459,732.968,15.0,5.45,125.392,12.453,1.899,2.619,16.971,25.317,5.316,16.84,30.0,energy + care time + area shelves + area microgreens
-Denver,6,summer,grams,low,plan and extra,0.224,446.642,15.0,5.212,124.003,12.433,1.881,2.656,16.971,25.081,5.267,16.654,30.0,energy + care time + area shelves + area microgreens
-Denver,6,summer,grams,exp,plan and extra,0.293,651.929,15.0,5.212,124.003,12.433,1.881,2.656,16.971,25.081,5.267,16.654,30.0,energy + care time + area shelves + area microgreens
-Denver,6,summer,grams,high,plan and extra,0.372,903.537,15.0,5.212,124.033,12.434,1.881,2.655,16.971,25.086,5.268,16.658,30.0,energy + care time + area shelves + area microgreens
-Denver,6,summer,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.796,1.598,2.555,16.971,21.312,4.475,13.676,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,6,summer,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.825,1.603,2.553,16.971,21.368,4.487,13.721,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,6,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Denver,7,summer,nutrition,low,plan and extra,0.288,351.294,15.0,5.5,110.999,10.977,2.372,4.718,18.067,22.87,6.642,13.389,30.0,energy + care time + area shelves + area microgreens
-Denver,7,summer,nutrition,exp,plan and extra,0.367,521.209,15.0,5.417,110.689,10.977,2.367,4.724,18.067,22.817,6.627,13.352,30.0,energy + care time + area shelves + area microgreens
-Denver,7,summer,nutrition,high,plan and extra,0.451,710.193,15.0,5.417,110.689,10.977,2.367,4.724,18.067,22.817,6.627,13.352,30.0,energy + care time + area shelves + area microgreens
-Denver,7,summer,grams,low,plan and extra,0.221,439.63,15.0,4.9,108.404,10.971,2.326,4.77,18.067,22.429,6.514,13.076,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Denver,7,summer,grams,exp,plan and extra,0.291,641.407,15.0,4.85,108.198,10.971,2.323,4.774,18.067,22.394,6.504,13.052,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Denver,7,summer,grams,high,plan and extra,0.364,888.993,15.0,4.8,107.992,10.97,2.319,4.778,18.067,22.359,6.494,13.027,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Denver,7,summer,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.932,2.211,4.598,18.067,21.312,6.19,12.284,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,7,summer,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.962,2.216,4.6,18.067,21.368,6.206,12.324,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,7,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Denver,8,summer,nutrition,low,plan and extra,0.278,328.759,15.0,4.745,93.817,9.468,2.565,4.621,16.654,19.949,7.182,10.207,27.378,energy + area shelves + area microgreens
-Denver,8,summer,nutrition,exp,plan and extra,0.357,498.276,15.0,5.4,95.901,9.463,2.61,4.58,16.654,20.303,7.309,10.434,29.9,energy + area shelves + area microgreens
-Denver,8,summer,nutrition,high,plan and extra,0.439,674.991,15.0,5.4,95.901,9.463,2.61,4.58,16.654,20.303,7.309,10.434,29.9,energy + area shelves + area microgreens
-Denver,8,summer,grams,low,plan and extra,0.215,425.209,15.0,4.733,93.931,9.468,2.567,4.619,16.654,19.968,7.189,10.22,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Denver,8,summer,grams,exp,plan and extra,0.279,620.202,15.0,4.733,93.931,9.468,2.567,4.619,16.654,19.968,7.189,10.22,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Denver,8,summer,grams,high,plan and extra,0.356,861.792,15.0,4.729,93.917,9.468,2.567,4.619,16.654,19.966,7.188,10.218,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Denver,8,summer,nutrition,exp,plan only,0.349,487.709,15.0,5.428,96.0,9.463,2.613,4.578,16.654,20.32,7.315,10.445,30.0,energy + care time + area shelves + area microgreens
-Denver,8,summer,grams,exp,plan only,0.275,584.183,15.0,5.362,95.835,9.464,2.609,4.582,16.654,20.292,7.305,10.427,30.0,energy + care time + area shelves + area microgreens
-Denver,8,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Denver,9,spring_fall,nutrition,low,plan and extra,0.297,372.274,15.0,5.639,140.479,14.168,0.628,0.809,16.578,27.881,1.758,22.376,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,9,spring_fall,nutrition,exp,plan and extra,0.377,561.516,15.0,5.567,139.6,14.11,0.624,0.828,16.578,27.732,1.748,22.236,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,9,spring_fall,nutrition,high,plan and extra,0.464,762.859,15.0,5.567,139.6,14.11,0.624,0.828,16.578,27.732,1.748,22.236,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,9,spring_fall,grams,low,plan and extra,0.229,451.664,15.0,5.6,138.8,14.004,0.621,0.829,16.578,27.596,1.74,22.108,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,9,spring_fall,grams,exp,plan and extra,0.301,660.51,15.0,5.6,138.8,14.004,0.621,0.829,16.578,27.596,1.74,22.108,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,9,spring_fall,grams,high,plan and extra,0.364,915.924,15.0,5.783,148.0,14.808,0.657,0.688,16.578,29.16,1.838,23.574,30.0,care time + area sun_wall + area shelves + area root_trays
-Denver,9,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.947,0.48,1.153,16.578,21.312,1.344,16.22,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,9,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.975,0.481,1.148,16.578,21.368,1.347,16.273,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,9,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Denver,10,spring_fall,nutrition,low,plan and extra,0.297,372.274,15.0,5.639,140.479,12.884,0.126,0.518,14.248,27.881,0.352,23.58,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,10,spring_fall,nutrition,exp,plan and extra,0.377,561.516,15.0,5.567,139.6,12.871,0.125,0.46,14.248,27.732,0.35,23.433,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,10,spring_fall,nutrition,high,plan and extra,0.464,762.859,15.0,5.567,139.6,12.871,0.125,0.46,14.248,27.732,0.35,23.433,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,10,spring_fall,grams,low,plan and extra,0.229,451.664,15.0,5.6,138.8,12.744,0.124,0.454,14.248,27.596,0.348,23.298,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,10,spring_fall,grams,exp,plan and extra,0.301,660.51,15.0,5.6,138.8,12.744,0.124,0.454,14.248,27.596,0.348,23.298,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,10,spring_fall,grams,high,plan and extra,0.365,915.864,15.0,5.77,147.361,13.257,0.131,0.861,14.248,29.051,0.366,24.735,30.0,energy + care time + area shelves + area root_trays
-Denver,10,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,8.708,0.096,0.0,14.248,21.312,0.269,17.093,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,10,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,8.725,0.096,0.0,14.248,21.368,0.269,17.149,30.0,care time + area shelves + area root_trays + area microgreens
-Denver,10,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Denver,11,spring_fall,nutrition,low,plan and extra,0.269,321.044,15.0,4.7,81.219,5.363,0.0,3.809,9.172,17.807,0.0,13.807,28.092,energy + area sun_wall + area shelves + area microgreens
-Denver,11,spring_fall,nutrition,exp,plan and extra,0.343,467.481,15.0,4.611,79.318,5.634,0.0,3.537,9.172,17.484,0.0,13.484,27.534,energy + area shelves + area microgreens
-Denver,11,spring_fall,nutrition,high,plan and extra,0.42,636.537,15.0,4.925,80.234,5.503,0.0,3.668,9.172,17.64,0.0,13.64,28.476,energy + area shelves + area microgreens
-Denver,11,spring_fall,grams,low,plan and extra,0.211,406.6,15.0,4.7,81.428,5.333,0.0,3.839,9.172,17.843,0.0,13.843,29.9,energy + area sun_wall + area shelves + area microgreens
-Denver,11,spring_fall,grams,exp,plan and extra,0.273,591.989,15.0,4.7,81.467,5.327,0.0,3.845,9.172,17.849,0.0,13.849,29.9,energy + area sun_wall + area shelves + area microgreens
-Denver,11,spring_fall,grams,high,plan and extra,0.344,821.814,15.0,4.7,81.428,5.333,0.0,3.839,9.172,17.843,0.0,13.843,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Denver,11,spring_fall,nutrition,exp,plan only,0.336,455.656,15.0,5.103,80.753,5.429,0.0,3.742,9.172,17.728,0.0,13.728,28.892,energy + area shelves + area microgreens
-Denver,11,spring_fall,grams,exp,plan only,0.269,573.384,15.0,4.856,81.91,5.264,0.0,3.908,9.172,17.925,0.0,13.925,30.0,energy + care time + area shelves + area microgreens
-Denver,11,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Denver,12,winter,nutrition,low,plan and extra,0.226,256.23,15.0,3.521,48.546,3.638,0.0,3.112,6.749,12.253,0.0,8.253,21.904,energy + area shelves + area microgreens
-Denver,12,winter,nutrition,exp,plan and extra,0.295,369.773,15.0,3.521,48.546,3.638,0.0,3.112,6.749,12.253,0.0,8.253,22.27,energy + area shelves + area microgreens
-Denver,12,winter,nutrition,high,plan and extra,0.371,514.583,15.0,3.153,45.653,4.065,0.0,2.684,6.749,11.761,0.0,7.761,20.766,energy + area shelves + area microgreens
-Denver,12,winter,grams,low,plan and extra,0.189,323.722,15.0,3.695,51.079,3.263,0.0,3.486,6.749,12.684,0.0,8.684,25.17,energy + area microgreens
-Denver,12,winter,grams,exp,plan and extra,0.239,466.124,15.0,3.695,51.079,3.263,0.0,3.486,6.749,12.684,0.0,8.684,25.17,energy + area microgreens
-Denver,12,winter,grams,high,plan and extra,0.3,647.902,15.0,3.695,51.079,3.263,0.0,3.486,6.749,12.684,0.0,8.684,25.17,energy + area microgreens
-Denver,12,winter,nutrition,exp,plan only,0.294,366.026,15.0,3.631,49.291,3.527,0.0,3.222,6.749,12.379,0.0,8.379,22.847,energy + area shelves + area microgreens
-Denver,12,winter,grams,exp,plan only,0.235,464.803,15.0,3.805,51.825,3.153,0.0,3.597,6.749,12.81,0.0,8.81,25.83,energy + area microgreens
-Denver,12,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Minneapolis,1,winter,nutrition,low,plan and extra,,,,,,,,,,,,,,
-Minneapolis,1,winter,nutrition,exp,plan and extra,,,,,,,,,,,,,,
-Minneapolis,1,winter,nutrition,high,plan and extra,,,,,,,,,,,,,,
-Minneapolis,1,winter,grams,low,plan and extra,,,,,,,,,,,,,,
-Minneapolis,1,winter,grams,exp,plan and extra,,,,,,,,,,,,,,
-Minneapolis,1,winter,grams,high,plan and extra,,,,,,,,,,,,,,
-Minneapolis,1,winter,nutrition,exp,plan only,,,,,,,,,,,,,,
-Minneapolis,1,winter,grams,exp,plan only,,,,,,,,,,,,,,
-Minneapolis,1,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Minneapolis,2,winter,nutrition,low,plan and extra,0.17,207.228,15.0,2.023,26.122,2.086,0.0,5.585,7.67,8.441,0.0,4.441,16.169,energy + area microgreens
-Minneapolis,2,winter,nutrition,exp,plan and extra,0.211,285.823,15.0,2.037,26.122,2.086,0.0,5.585,7.67,8.441,0.0,4.441,16.212,energy + area microgreens
-Minneapolis,2,winter,nutrition,high,plan and extra,0.259,384.085,15.0,2.094,26.122,2.086,0.0,5.585,7.67,8.441,0.0,4.441,16.383,energy + area microgreens
-Minneapolis,2,winter,grams,low,plan and extra,0.15,224.292,15.0,2.037,26.122,2.086,0.0,5.585,7.67,8.441,0.0,4.441,16.749,energy + area microgreens
-Minneapolis,2,winter,grams,exp,plan and extra,0.199,313.918,15.0,2.037,26.122,2.086,0.0,5.585,7.67,8.441,0.0,4.441,16.749,energy + area microgreens
-Minneapolis,2,winter,grams,high,plan and extra,0.242,431.431,15.0,2.109,26.122,2.086,0.0,5.585,7.67,8.441,0.0,4.441,17.035,energy + area microgreens
-Minneapolis,2,winter,nutrition,exp,plan only,0.21,281.359,15.0,2.094,26.122,2.086,0.0,5.585,7.67,8.441,0.0,4.441,16.383,energy + area microgreens
-Minneapolis,2,winter,grams,exp,plan only,0.197,313.288,15.0,2.109,26.122,2.086,0.0,5.585,7.67,8.441,0.0,4.441,17.035,energy + area microgreens
-Minneapolis,2,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Minneapolis,3,spring_fall,nutrition,low,plan and extra,0.262,297.808,15.0,4.3,71.627,5.535,0.04,5.414,10.989,16.177,0.113,12.092,25.543,energy + area shelves + area microgreens
-Minneapolis,3,spring_fall,nutrition,exp,plan and extra,0.335,451.254,15.0,4.3,71.627,5.535,0.04,5.414,10.989,16.177,0.113,12.092,26.6,energy + area shelves + area microgreens
-Minneapolis,3,spring_fall,nutrition,high,plan and extra,0.411,615.354,15.0,4.541,72.235,5.441,0.04,5.507,10.989,16.28,0.113,12.195,27.323,energy + area shelves + area microgreens
-Minneapolis,3,spring_fall,grams,low,plan and extra,0.205,388.711,15.0,4.5,73.261,5.282,0.041,5.665,10.989,16.454,0.114,12.368,29.4,energy + area sun_wall + area shelves + area microgreens
-Minneapolis,3,spring_fall,grams,exp,plan and extra,0.264,564.508,15.0,4.5,73.261,5.282,0.041,5.665,10.989,16.454,0.114,12.368,29.4,energy + area sun_wall + area shelves + area microgreens
-Minneapolis,3,spring_fall,grams,high,plan and extra,0.329,786.037,15.0,4.5,73.233,5.287,0.041,5.661,10.989,16.45,0.114,12.363,29.8,energy + area sun_wall + area shelves + area microgreens
-Minneapolis,3,spring_fall,nutrition,exp,plan only,0.328,439.473,15.0,4.644,72.496,5.4,0.041,5.548,10.989,16.324,0.114,12.239,27.494,energy + area shelves + area microgreens
-Minneapolis,3,spring_fall,grams,exp,plan only,0.26,558.126,15.0,4.6,73.514,5.243,0.041,5.704,10.989,16.497,0.115,12.41,29.7,energy + area sun_wall + area shelves + area microgreens
-Minneapolis,3,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Minneapolis,4,spring_fall,nutrition,low,plan and extra,0.275,329.817,15.0,4.558,89.672,8.036,0.305,2.959,11.3,19.244,0.853,14.568,27.613,energy + area shelves + area microgreens
-Minneapolis,4,spring_fall,nutrition,exp,plan and extra,0.353,488.783,15.0,5.274,90.789,7.879,0.308,3.113,11.3,19.434,0.862,14.75,29.523,energy + area shelves + area microgreens
-Minneapolis,4,spring_fall,nutrition,high,plan and extra,0.433,662.785,15.0,5.4,91.057,7.842,0.309,3.15,11.3,19.48,0.864,14.793,29.9,energy + area shelves + area microgreens
-Minneapolis,4,spring_fall,grams,low,plan and extra,0.214,419.973,15.0,4.7,90.202,7.962,0.306,3.032,11.3,19.334,0.857,14.654,29.9,energy + area sun_wall + area shelves + area microgreens
-Minneapolis,4,spring_fall,grams,exp,plan and extra,0.278,612.228,15.0,4.7,90.202,7.962,0.306,3.032,11.3,19.334,0.857,14.654,29.9,energy + area sun_wall + area shelves + area microgreens
-Minneapolis,4,spring_fall,grams,high,plan and extra,0.352,850.711,15.0,4.7,90.202,7.962,0.306,3.032,11.3,19.334,0.857,14.654,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Minneapolis,4,spring_fall,nutrition,exp,plan only,0.345,475.853,15.0,5.4,91.057,7.842,0.309,3.15,11.3,19.48,0.864,14.793,29.811,energy + area shelves + area microgreens
-Minneapolis,4,spring_fall,grams,exp,plan only,0.273,580.41,15.0,5.185,90.97,7.854,0.308,3.138,11.3,19.465,0.863,14.779,30.0,energy + care time + area shelves + area microgreens
-Minneapolis,4,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Minneapolis,5,spring_fall,nutrition,low,plan and extra,0.291,355.03,15.0,5.563,117.625,11.351,2.448,1.113,14.912,23.996,6.855,14.284,30.0,energy + care time + area shelves + area microgreens
-Minneapolis,5,spring_fall,nutrition,exp,plan and extra,0.369,527.791,15.0,5.417,116.838,11.341,2.434,1.137,14.912,23.862,6.816,14.189,30.0,energy + care time + area shelves + area microgreens
-Minneapolis,5,spring_fall,nutrition,high,plan and extra,0.454,718.38,15.0,5.45,116.983,11.343,2.437,1.132,14.912,23.887,6.823,14.206,30.0,energy + care time + area shelves + area microgreens
-Minneapolis,5,spring_fall,grams,low,plan and extra,0.222,442.852,15.0,4.973,115.022,11.319,2.403,1.191,14.912,23.554,6.728,13.968,30.0,energy + care time + area shelves + area microgreens
-Minneapolis,5,spring_fall,grams,exp,plan and extra,0.29,646.259,15.0,4.973,115.022,11.319,2.403,1.191,14.912,23.554,6.728,13.968,30.0,energy + care time + area shelves + area microgreens
-Minneapolis,5,spring_fall,grams,high,plan and extra,0.367,895.366,15.0,4.97,114.96,11.318,2.402,1.193,14.912,23.543,6.725,13.961,30.0,energy + care time + area shelves + area microgreens
-Minneapolis,5,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.621,2.174,1.133,14.912,21.312,6.088,12.367,30.0,care time + area shelves + area root_trays + area microgreens
-Minneapolis,5,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.648,2.18,1.13,14.912,21.368,6.104,12.407,30.0,care time + area shelves + area root_trays + area microgreens
-Minneapolis,5,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Minneapolis,6,summer,nutrition,low,plan and extra,0.22,249.986,15.0,3.166,43.983,4.56,3.612,5.161,13.333,11.477,10.115,0.888,20.028,energy + area shelves + area microgreens
-Minneapolis,6,summer,nutrition,exp,plan and extra,0.287,353.505,15.0,3.166,43.983,4.56,3.612,5.161,13.333,11.477,10.115,0.888,20.028,energy + area shelves + area microgreens
-Minneapolis,6,summer,nutrition,high,plan and extra,0.365,508.083,15.0,3.166,43.983,4.56,3.612,5.161,13.333,11.477,10.115,0.888,20.805,energy + area shelves + area microgreens
-Minneapolis,6,summer,grams,low,plan and extra,0.189,307.305,15.0,3.297,44.362,4.541,3.633,5.159,13.333,11.541,10.172,0.895,22.285,energy + area shelves + area microgreens
-Minneapolis,6,summer,grams,exp,plan and extra,0.239,441.589,15.0,3.297,44.362,4.541,3.633,5.159,13.333,11.541,10.172,0.895,22.285,energy + area shelves + area microgreens
-Minneapolis,6,summer,grams,high,plan and extra,0.3,613.266,15.0,3.306,44.384,4.54,3.634,5.159,13.333,11.545,10.175,0.896,22.534,energy + area shelves + area microgreens
-Minneapolis,6,summer,nutrition,exp,plan only,0.285,347.81,15.0,3.247,44.208,4.549,3.624,5.16,13.333,11.515,10.148,0.892,20.436,energy + area shelves + area microgreens
-Minneapolis,6,summer,grams,exp,plan only,0.235,437.976,15.0,3.379,44.586,4.53,3.645,5.158,13.333,11.58,10.205,0.9,22.774,energy + area shelves + area microgreens
-Minneapolis,6,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Minneapolis,7,summer,nutrition,low,plan and extra,0.215,246.005,15.0,3.026,41.594,4.355,4.482,6.246,15.083,11.071,12.551,0.0,19.431,energy + area shelves + area microgreens
-Minneapolis,7,summer,nutrition,exp,plan and extra,0.281,342.93,15.0,3.0,41.504,4.361,4.477,6.246,15.083,11.056,12.536,0.0,19.001,energy + area shelves + area microgreens
-Minneapolis,7,summer,nutrition,high,plan and extra,0.357,489.427,15.0,3.1,41.758,4.345,4.492,6.246,15.083,11.099,12.579,0.0,20.358,energy + area shelves + area microgreens
-Minneapolis,7,summer,grams,low,plan and extra,0.188,299.952,15.0,3.131,41.861,4.339,4.499,6.246,15.083,11.116,12.596,0.0,21.284,energy + area shelves + area microgreens
-Minneapolis,7,summer,grams,exp,plan and extra,0.238,430.585,15.0,3.131,41.861,4.339,4.499,6.246,15.083,11.116,12.596,0.0,21.284,energy + area shelves + area microgreens
-Minneapolis,7,summer,grams,high,plan and extra,0.302,597.537,15.0,3.115,41.82,4.341,4.496,6.246,15.083,11.109,12.589,0.0,21.288,energy + area shelves + area microgreens
-Minneapolis,7,summer,nutrition,exp,plan only,0.279,339.827,15.0,3.1,41.758,4.345,4.492,6.246,15.083,11.099,12.579,0.0,19.7,energy + area shelves + area microgreens
-Minneapolis,7,summer,grams,exp,plan only,0.234,426.887,15.0,3.211,42.066,4.327,4.511,6.246,15.083,11.151,12.631,0.0,21.766,energy + area shelves + area microgreens
-Minneapolis,7,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Minneapolis,8,summer,nutrition,low,plan and extra,0.206,229.796,15.0,2.8,36.852,3.932,3.51,5.509,12.95,10.265,9.828,0.267,17.9,energy + area shelves + area microgreens
-Minneapolis,8,summer,nutrition,exp,plan and extra,0.265,322.165,15.0,2.8,36.852,3.932,3.51,5.509,12.95,10.265,9.828,0.267,17.9,energy + area shelves + area microgreens
-Minneapolis,8,summer,nutrition,high,plan and extra,0.335,457.282,15.0,2.8,36.852,3.932,3.51,5.509,12.95,10.265,9.828,0.267,18.455,energy + area shelves + area microgreens
-Minneapolis,8,summer,grams,low,plan and extra,0.187,285.193,15.0,2.8,36.852,3.932,3.51,5.509,12.95,10.265,9.828,0.267,19.3,energy + area shelves + area microgreens
-Minneapolis,8,summer,grams,exp,plan and extra,0.236,408.486,15.0,2.8,36.852,3.932,3.51,5.509,12.95,10.265,9.828,0.267,19.3,energy + area shelves + area microgreens
-Minneapolis,8,summer,grams,high,plan and extra,0.295,565.397,15.0,2.8,36.852,3.932,3.51,5.509,12.95,10.265,9.828,0.267,19.3,energy + area shelves + area microgreens
-Minneapolis,8,summer,nutrition,exp,plan only,0.265,320.392,15.0,2.9,37.113,3.917,3.525,5.508,12.95,10.309,9.87,0.269,18.6,energy + area shelves + area microgreens
-Minneapolis,8,summer,grams,exp,plan only,0.232,404.828,15.0,2.877,37.052,3.921,3.521,5.508,12.95,10.299,9.86,0.268,19.761,energy + area shelves + area microgreens
-Minneapolis,8,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Minneapolis,9,spring_fall,nutrition,low,plan and extra,0.224,253.983,15.0,3.401,46.822,4.669,2.83,4.08,11.58,11.96,7.925,2.686,21.307,energy + area shelves + area microgreens
-Minneapolis,9,spring_fall,nutrition,exp,plan and extra,0.293,360.648,15.0,3.322,46.327,4.682,2.81,4.087,11.58,11.876,7.869,2.657,20.849,energy + area shelves + area microgreens
-Minneapolis,9,spring_fall,nutrition,high,plan and extra,0.371,514.691,15.0,3.161,45.684,4.699,2.784,4.097,11.58,11.766,7.796,2.62,20.806,energy + area shelves + area microgreens
-Minneapolis,9,spring_fall,grams,low,plan and extra,0.19,315.945,15.0,3.529,47.732,4.646,2.867,4.068,11.58,12.114,8.027,2.738,23.873,energy + area microgreens
-Minneapolis,9,spring_fall,grams,exp,plan and extra,0.241,454.264,15.0,3.529,47.732,4.646,2.867,4.068,11.58,12.114,8.027,2.738,23.873,energy + area microgreens
-Minneapolis,9,spring_fall,grams,high,plan and extra,0.3,631.165,15.0,3.556,47.841,4.643,2.871,4.066,11.58,12.133,8.039,2.744,24.137,energy + area microgreens
-Minneapolis,9,spring_fall,nutrition,exp,plan only,0.291,355.268,15.0,3.413,46.691,4.673,2.825,4.082,11.58,11.937,7.91,2.678,21.3,energy + area shelves + area microgreens
-Minneapolis,9,spring_fall,grams,exp,plan only,0.237,451.266,15.0,3.62,48.096,4.636,2.881,4.062,11.58,12.176,8.068,2.759,24.419,energy + area microgreens
-Minneapolis,9,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Minneapolis,10,spring_fall,nutrition,low,plan and extra,0.272,326.897,15.0,5.099,86.982,6.784,1.027,0.0,7.811,18.787,2.875,12.524,29.267,energy + area sun_wall + area shelves + area microgreens
-Minneapolis,10,spring_fall,nutrition,exp,plan and extra,0.347,489.756,15.0,5.115,86.562,6.788,1.023,0.0,7.811,18.716,2.864,12.463,30.0,energy + care time + area shelves + area microgreens
-Minneapolis,10,spring_fall,nutrition,high,plan and extra,0.426,654.167,15.0,5.334,86.209,6.791,1.02,0.0,7.811,18.655,2.855,12.413,30.0,energy + care time + area shelves + area microgreens
-Minneapolis,10,spring_fall,grams,low,plan and extra,0.214,412.677,15.0,4.733,85.374,6.799,1.012,0.0,7.811,18.514,2.833,12.292,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Minneapolis,10,spring_fall,grams,exp,plan and extra,0.277,601.419,15.0,4.733,85.374,6.799,1.012,0.0,7.811,18.514,2.833,12.292,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Minneapolis,10,spring_fall,grams,high,plan and extra,0.35,835.064,15.0,4.7,85.227,6.8,1.011,0.0,7.811,18.489,2.83,12.271,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Minneapolis,10,spring_fall,nutrition,exp,plan only,0.341,468.015,15.0,5.417,86.267,6.791,1.02,0.0,7.811,18.665,2.857,12.421,30.0,energy + care time + area shelves + area microgreens
-Minneapolis,10,spring_fall,grams,exp,plan only,0.271,576.64,15.0,5.008,86.108,6.792,1.019,0.0,7.811,18.638,2.852,12.398,30.0,energy + care time + area shelves + area microgreens
-Minneapolis,10,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Minneapolis,11,spring_fall,nutrition,low,plan and extra,0.108,137.788,15.0,1.423,17.122,1.221,0.013,2.163,3.397,6.911,0.036,2.896,11.669,energy
-Minneapolis,11,spring_fall,nutrition,exp,plan and extra,0.152,205.7,15.0,1.432,17.122,1.221,0.013,2.163,3.397,6.911,0.036,2.896,11.986,energy
-Minneapolis,11,spring_fall,nutrition,high,plan and extra,0.184,294.823,15.0,1.452,17.122,1.221,0.013,2.163,3.397,6.911,0.036,2.896,12.426,energy
-Minneapolis,11,spring_fall,grams,low,plan and extra,0.098,149.442,15.0,1.452,17.122,1.221,0.013,2.163,3.397,6.911,0.036,2.896,12.426,energy
-Minneapolis,11,spring_fall,grams,exp,plan and extra,0.144,210.242,15.0,1.452,17.122,1.221,0.013,2.163,3.397,6.911,0.036,2.896,12.426,energy
-Minneapolis,11,spring_fall,grams,high,plan and extra,0.18,294.955,15.0,1.452,17.122,1.221,0.013,2.163,3.397,6.911,0.036,2.896,12.426,energy
-Minneapolis,11,spring_fall,nutrition,exp,plan only,0.152,205.7,15.0,1.432,17.122,1.221,0.013,2.163,3.397,6.911,0.036,2.896,11.986,energy
-Minneapolis,11,spring_fall,grams,exp,plan only,0.144,210.242,15.0,1.452,17.122,1.221,0.013,2.163,3.397,6.911,0.036,2.896,12.426,energy
-Minneapolis,11,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Minneapolis,12,winter,nutrition,low,plan and extra,,,,,,,,,,,,,,
-Minneapolis,12,winter,nutrition,exp,plan and extra,,,,,,,,,,,,,,
-Minneapolis,12,winter,nutrition,high,plan and extra,,,,,,,,,,,,,,
-Minneapolis,12,winter,grams,low,plan and extra,,,,,,,,,,,,,,
-Minneapolis,12,winter,grams,exp,plan and extra,,,,,,,,,,,,,,
-Minneapolis,12,winter,grams,high,plan and extra,,,,,,,,,,,,,,
-Minneapolis,12,winter,nutrition,exp,plan only,,,,,,,,,,,,,,
-Minneapolis,12,winter,grams,exp,plan only,,,,,,,,,,,,,,
-Minneapolis,12,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,1,winter,nutrition,low,plan and extra,,,,,,,,,,,,,,
-Seattle,1,winter,nutrition,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,1,winter,nutrition,high,plan and extra,,,,,,,,,,,,,,
-Seattle,1,winter,grams,low,plan and extra,,,,,,,,,,,,,,
-Seattle,1,winter,grams,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,1,winter,grams,high,plan and extra,,,,,,,,,,,,,,
-Seattle,1,winter,nutrition,exp,plan only,,,,,,,,,,,,,,
-Seattle,1,winter,grams,exp,plan only,,,,,,,,,,,,,,
-Seattle,1,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,2,winter,nutrition,low,plan and extra,,,,,,,,,,,,,,
-Seattle,2,winter,nutrition,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,2,winter,nutrition,high,plan and extra,,,,,,,,,,,,,,
-Seattle,2,winter,grams,low,plan and extra,,,,,,,,,,,,,,
-Seattle,2,winter,grams,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,2,winter,grams,high,plan and extra,,,,,,,,,,,,,,
-Seattle,2,winter,nutrition,exp,plan only,,,,,,,,,,,,,,
-Seattle,2,winter,grams,exp,plan only,,,,,,,,,,,,,,
-Seattle,2,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,3,spring_fall,nutrition,low,plan and extra,0.211,239.291,15.0,2.956,39.59,3.829,0.048,1.611,5.488,10.73,0.135,6.645,19.126,energy + area microgreens
-Seattle,3,spring_fall,nutrition,exp,plan and extra,0.274,335.955,15.0,2.971,39.59,3.829,0.048,1.611,5.488,10.73,0.135,6.645,19.183,energy + area microgreens
-Seattle,3,spring_fall,nutrition,high,plan and extra,0.347,476.289,15.0,3.0,39.59,3.829,0.048,1.611,5.488,10.73,0.135,6.645,19.891,energy + area shelves + area microgreens
-Seattle,3,spring_fall,grams,low,plan and extra,0.188,293.438,15.0,3.018,40.077,3.756,0.049,1.684,5.488,10.813,0.136,6.727,20.811,energy + area microgreens
-Seattle,3,spring_fall,grams,exp,plan and extra,0.238,420.58,15.0,3.018,40.077,3.756,0.049,1.684,5.488,10.813,0.136,6.727,20.811,energy + area microgreens
-Seattle,3,spring_fall,grams,high,plan and extra,0.295,583.039,15.0,3.046,40.19,3.739,0.049,1.701,5.488,10.832,0.137,6.746,21.076,energy + area microgreens
-Seattle,3,spring_fall,nutrition,exp,plan only,0.273,332.571,15.0,3.0,39.59,3.829,0.048,1.611,5.488,10.73,0.135,6.645,19.3,energy + area shelves + area microgreens
-Seattle,3,spring_fall,grams,exp,plan only,0.233,417.643,15.0,3.11,40.455,3.699,0.049,1.74,5.488,10.877,0.137,6.791,21.362,energy + area microgreens
-Seattle,3,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,4,spring_fall,nutrition,low,plan and extra,0.277,335.647,15.0,4.703,91.854,7.916,0.161,2.811,10.889,19.615,0.452,15.255,28.496,energy + area sun_wall + area shelves + area microgreens
-Seattle,4,spring_fall,nutrition,exp,plan and extra,0.354,492.216,15.0,5.381,92.638,7.803,0.163,2.923,10.889,19.748,0.455,15.385,29.844,energy + area shelves + area microgreens
-Seattle,4,spring_fall,nutrition,high,plan and extra,0.435,666.874,15.0,5.4,92.68,7.797,0.163,2.929,10.889,19.756,0.455,15.392,29.9,energy + area shelves + area microgreens
-Seattle,4,spring_fall,grams,low,plan and extra,0.214,422.391,15.0,4.7,91.847,7.917,0.161,2.81,10.889,19.614,0.452,15.254,29.9,energy + area sun_wall + area shelves + area microgreens
-Seattle,4,spring_fall,grams,exp,plan and extra,0.278,615.846,15.0,4.7,91.847,7.917,0.161,2.81,10.889,19.614,0.452,15.254,29.9,energy + area sun_wall + area shelves + area microgreens
-Seattle,4,spring_fall,grams,high,plan and extra,0.352,855.884,15.0,4.7,91.847,7.917,0.161,2.81,10.889,19.614,0.452,15.254,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Seattle,4,spring_fall,nutrition,exp,plan only,0.347,479.034,15.0,5.4,92.68,7.797,0.163,2.929,10.889,19.756,0.455,15.392,29.815,energy + area shelves + area microgreens
-Seattle,4,spring_fall,grams,exp,plan only,0.274,581.761,15.0,5.249,92.711,7.793,0.163,2.934,10.889,19.761,0.455,15.398,30.0,energy + care time + area shelves + area microgreens
-Seattle,4,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,5,spring_fall,nutrition,low,plan and extra,0.296,368.915,15.0,5.641,136.017,12.69,1.958,0.0,14.649,27.123,5.484,18.448,30.0,energy + care time + area shelves + area root_trays + area microgreens
-Seattle,5,spring_fall,nutrition,exp,plan and extra,0.376,557.128,15.0,5.567,135.513,12.697,1.952,0.0,14.649,27.037,5.466,18.38,30.0,energy + care time + area shelves + area root_trays + area microgreens
-Seattle,5,spring_fall,nutrition,high,plan and extra,0.463,753.362,15.0,5.474,135.063,12.702,1.947,0.0,14.649,26.961,5.451,18.319,30.0,energy + care time + area shelves + area microgreens
-Seattle,5,spring_fall,grams,low,plan and extra,0.228,451.273,15.0,5.516,135.44,12.697,1.951,0.0,14.649,27.025,5.464,18.37,30.0,energy + care time + area shelves + area microgreens
-Seattle,5,spring_fall,grams,exp,plan and extra,0.298,659.028,15.0,5.516,135.44,12.697,1.951,0.0,14.649,27.025,5.464,18.37,30.0,energy + care time + area shelves + area microgreens
-Seattle,5,spring_fall,grams,high,plan and extra,0.38,913.349,15.0,5.509,135.31,12.699,1.95,0.0,14.649,27.003,5.459,18.352,30.0,energy + care time + area shelves + area microgreens
-Seattle,5,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,8.984,1.539,0.0,14.649,21.312,4.309,13.812,30.0,care time + area shelves + area root_trays + area microgreens
-Seattle,5,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.007,1.543,0.0,14.649,21.368,4.32,13.857,30.0,care time + area shelves + area root_trays + area microgreens
-Seattle,5,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,6,summer,nutrition,low,plan and extra,0.293,360.198,15.0,5.645,124.551,11.597,3.229,1.018,15.844,25.174,9.041,13.57,30.0,energy + care time + area shelves + area root_trays + area microgreens
-Seattle,6,summer,nutrition,exp,plan and extra,0.372,535.893,15.0,5.45,123.292,11.587,3.201,1.055,15.844,24.96,8.964,13.432,30.0,energy + care time + area shelves + area microgreens
-Seattle,6,summer,nutrition,high,plan and extra,0.458,729.325,15.0,5.45,123.292,11.587,3.201,1.055,15.844,24.96,8.964,13.432,30.0,energy + care time + area shelves + area microgreens
-Seattle,6,summer,grams,low,plan and extra,0.224,445.582,15.0,5.145,121.492,11.574,3.162,1.108,15.844,24.654,8.854,13.236,30.0,energy + care time + area shelves + area microgreens
-Seattle,6,summer,grams,exp,plan and extra,0.292,650.344,15.0,5.145,121.492,11.574,3.162,1.108,15.844,24.654,8.854,13.236,30.0,energy + care time + area shelves + area microgreens
-Seattle,6,summer,grams,high,plan and extra,0.374,901.375,15.0,5.467,123.431,11.589,3.204,1.051,15.844,24.983,8.972,13.447,30.0,energy + care time + area shelves + area microgreens
-Seattle,6,summer,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.148,2.733,1.015,15.844,21.312,7.654,11.095,30.0,care time + area shelves + area root_trays + area microgreens
-Seattle,6,summer,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.173,2.741,1.012,15.844,21.368,7.674,11.131,30.0,care time + area shelves + area root_trays + area microgreens
-Seattle,6,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,7,summer,nutrition,low,plan and extra,0.28,333.019,15.0,4.946,97.435,9.471,5.016,4.81,19.298,20.564,14.046,5.25,27.99,energy + area shelves + area microgreens
-Seattle,7,summer,nutrition,exp,plan and extra,0.36,504.066,15.0,5.4,99.019,9.429,5.082,4.787,19.298,20.833,14.23,5.335,29.9,energy + area shelves + area microgreens
-Seattle,7,summer,nutrition,high,plan and extra,0.442,685.622,15.0,5.4,99.019,9.429,5.082,4.787,19.298,20.833,14.23,5.335,29.9,energy + area shelves + area microgreens
-Seattle,7,summer,grams,low,plan and extra,0.216,428.961,15.0,4.733,96.872,9.486,4.993,4.818,19.298,20.468,13.981,5.22,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Seattle,7,summer,grams,exp,plan and extra,0.281,625.842,15.0,4.733,96.872,9.486,4.993,4.818,19.298,20.468,13.981,5.22,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Seattle,7,summer,grams,high,plan and extra,0.358,869.1,15.0,4.733,96.872,9.486,4.993,4.818,19.298,20.468,13.981,5.22,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Seattle,7,summer,nutrition,exp,plan only,0.35,493.814,15.0,5.471,99.265,9.422,5.092,4.783,19.298,20.875,14.259,5.349,30.0,energy + care time + area shelves + area microgreens
-Seattle,7,summer,grams,exp,plan only,0.277,586.886,15.0,5.49,99.368,9.419,5.097,4.782,19.298,20.892,14.27,5.354,30.0,energy + care time + area shelves + area microgreens
-Seattle,7,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,8,summer,nutrition,low,plan and extra,0.247,281.333,15.0,4.2,61.398,5.867,3.607,4.051,13.525,14.438,10.1,3.136,25.2,energy + area shelves + area microgreens
-Seattle,8,summer,nutrition,exp,plan and extra,0.322,411.604,15.0,3.903,60.24,5.9,3.558,4.067,13.525,14.241,9.962,3.077,24.513,energy + area shelves + area microgreens
-Seattle,8,summer,nutrition,high,plan and extra,0.395,576.46,15.0,3.813,59.889,5.91,3.543,4.072,13.525,14.181,9.921,3.059,24.363,energy + area shelves + area microgreens
-Seattle,8,summer,grams,low,plan and extra,0.2,358.295,15.0,4.5,62.691,5.83,3.662,4.033,13.525,14.657,10.254,3.202,29.4,energy + area sun_wall + area shelves + area microgreens
-Seattle,8,summer,grams,exp,plan and extra,0.255,518.509,15.0,4.481,62.618,5.832,3.659,4.034,13.525,14.645,10.245,3.198,29.287,energy + area shelves + area microgreens
-Seattle,8,summer,grams,high,plan and extra,0.315,720.779,15.0,4.445,62.477,5.836,3.653,4.036,13.525,14.621,10.228,3.191,29.471,energy + area shelves + area microgreens
-Seattle,8,summer,nutrition,exp,plan only,0.318,408.414,15.0,4.3,61.664,5.859,3.618,4.047,13.525,14.483,10.132,3.149,26.2,energy + area shelves + area microgreens
-Seattle,8,summer,grams,exp,plan only,0.252,514.262,15.0,4.5,62.691,5.83,3.662,4.033,13.525,14.657,10.254,3.202,29.4,energy + area sun_wall + area shelves + area microgreens
-Seattle,8,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,9,spring_fall,nutrition,low,plan and extra,0.265,310.017,15.0,4.58,76.295,6.6,2.453,1.303,10.356,16.97,6.869,7.72,27.274,energy + area shelves + area microgreens
-Seattle,9,spring_fall,nutrition,exp,plan and extra,0.339,472.661,15.0,4.95,78.392,6.608,2.505,1.243,10.356,17.327,7.014,7.932,29.749,energy + area sun_wall + area shelves + area microgreens
-Seattle,9,spring_fall,nutrition,high,plan and extra,0.415,645.33,15.0,4.95,78.392,6.608,2.505,1.243,10.356,17.327,7.014,7.932,29.749,energy + area sun_wall + area shelves + area microgreens
-Seattle,9,spring_fall,grams,low,plan and extra,0.209,397.11,15.0,4.6,76.904,6.602,2.468,1.285,10.356,17.074,6.911,7.782,29.7,energy + area sun_wall + area shelves + area microgreens
-Seattle,9,spring_fall,grams,exp,plan and extra,0.269,577.559,15.0,4.6,76.904,6.602,2.468,1.285,10.356,17.074,6.911,7.782,29.7,energy + area sun_wall + area shelves + area microgreens
-Seattle,9,spring_fall,grams,high,plan and extra,0.335,802.981,15.0,4.6,76.904,6.602,2.468,1.285,10.356,17.074,6.911,7.782,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Seattle,9,spring_fall,nutrition,exp,plan only,0.333,445.907,15.0,5.386,79.298,6.611,2.527,1.217,10.356,17.481,7.076,8.024,30.0,energy + care time + area shelves + area microgreens
-Seattle,9,spring_fall,grams,exp,plan only,0.263,568.365,15.0,4.733,77.472,6.604,2.482,1.269,10.356,17.17,6.95,7.839,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Seattle,9,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,10,spring_fall,nutrition,low,plan and extra,0.237,268.939,15.0,4.008,55.517,4.23,0.565,0.368,5.164,13.438,1.583,8.326,24.339,energy + area shelves + area microgreens
-Seattle,10,spring_fall,nutrition,exp,plan and extra,0.31,394.908,15.0,3.909,54.738,4.34,0.56,0.264,5.164,13.305,1.568,8.209,24.462,energy + area shelves + area microgreens
-Seattle,10,spring_fall,nutrition,high,plan and extra,0.384,540.621,15.0,3.513,52.759,4.618,0.546,0.0,5.164,12.969,1.528,7.912,22.601,energy + area shelves + area microgreens
-Seattle,10,spring_fall,grams,low,plan and extra,0.193,340.641,15.0,4.118,56.565,4.082,0.573,0.508,5.164,13.616,1.604,8.483,27.406,energy + area microgreens
-Seattle,10,spring_fall,grams,exp,plan and extra,0.242,491.56,15.0,4.148,57.214,3.991,0.578,0.595,5.164,13.726,1.617,8.58,27.886,energy + area microgreens
-Seattle,10,spring_fall,grams,high,plan and extra,0.305,684.897,15.0,4.063,55.978,4.165,0.569,0.43,5.164,13.516,1.593,8.395,27.213,energy + area microgreens
-Seattle,10,spring_fall,nutrition,exp,plan only,0.309,390.107,15.0,4.009,55.237,4.269,0.563,0.331,5.164,13.39,1.578,8.284,24.969,energy + area shelves + area microgreens
-Seattle,10,spring_fall,grams,exp,plan only,0.239,488.302,15.0,4.248,57.714,3.921,0.581,0.662,5.164,13.811,1.627,8.655,28.485,energy + area microgreens
-Seattle,10,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,11,spring_fall,nutrition,low,plan and extra,,,,,,,,,,,,,,
-Seattle,11,spring_fall,nutrition,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,11,spring_fall,nutrition,high,plan and extra,,,,,,,,,,,,,,
-Seattle,11,spring_fall,grams,low,plan and extra,,,,,,,,,,,,,,
-Seattle,11,spring_fall,grams,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,11,spring_fall,grams,high,plan and extra,,,,,,,,,,,,,,
-Seattle,11,spring_fall,nutrition,exp,plan only,,,,,,,,,,,,,,
-Seattle,11,spring_fall,grams,exp,plan only,,,,,,,,,,,,,,
-Seattle,11,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,12,winter,nutrition,low,plan and extra,,,,,,,,,,,,,,
-Seattle,12,winter,nutrition,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,12,winter,nutrition,high,plan and extra,,,,,,,,,,,,,,
-Seattle,12,winter,grams,low,plan and extra,,,,,,,,,,,,,,
-Seattle,12,winter,grams,exp,plan and extra,,,,,,,,,,,,,,
-Seattle,12,winter,grams,high,plan and extra,,,,,,,,,,,,,,
-Seattle,12,winter,nutrition,exp,plan only,,,,,,,,,,,,,,
-Seattle,12,winter,grams,exp,plan only,,,,,,,,,,,,,,
-Seattle,12,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Phoenix,1,winter,nutrition,low,plan and extra,0.295,363.823,15.0,5.643,130.74,10.655,0.118,0.984,11.757,26.226,0.331,21.946,30.0,energy + care time + area shelves + area root_trays + area microgreens
-Phoenix,1,winter,nutrition,exp,plan and extra,0.375,547.044,15.0,5.45,129.997,10.747,0.118,0.893,11.757,26.099,0.329,21.821,30.0,energy + care time + area shelves + area microgreens
-Phoenix,1,winter,nutrition,high,plan and extra,0.462,744.223,15.0,5.45,129.997,10.747,0.118,0.893,11.757,26.099,0.329,21.821,30.0,energy + care time + area shelves + area microgreens
-Phoenix,1,winter,grams,low,plan and extra,0.226,449.375,15.0,5.385,130.48,10.687,0.118,0.952,11.757,26.182,0.33,21.902,30.0,energy + care time + area shelves + area microgreens
-Phoenix,1,winter,grams,exp,plan and extra,0.296,656.018,15.0,5.385,130.48,10.687,0.118,0.952,11.757,26.182,0.33,21.902,30.0,energy + care time + area shelves + area microgreens
-Phoenix,1,winter,grams,high,plan and extra,0.376,909.147,15.0,5.378,130.261,10.714,0.118,0.925,11.757,26.144,0.33,21.865,30.0,energy + care time + area shelves + area microgreens
-Phoenix,1,winter,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,7.597,0.096,0.184,11.757,21.312,0.269,17.093,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,1,winter,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,7.606,0.096,0.204,11.757,21.368,0.269,17.149,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,1,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Phoenix,2,winter,nutrition,low,plan and extra,0.297,372.274,15.0,5.639,140.479,13.145,0.091,0.0,14.892,27.881,0.255,23.663,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,2,winter,nutrition,exp,plan and extra,0.377,561.516,15.0,5.567,139.6,13.123,0.09,0.0,14.892,27.732,0.253,23.515,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,2,winter,nutrition,high,plan and extra,0.464,762.859,15.0,5.567,139.6,13.123,0.09,0.0,14.892,27.732,0.253,23.515,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,2,winter,grams,low,plan and extra,0.229,451.664,15.0,5.6,138.8,13.0,0.09,0.0,14.892,27.596,0.252,23.381,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,2,winter,grams,exp,plan and extra,0.301,660.51,15.0,5.6,138.8,13.0,0.09,0.0,14.892,27.596,0.252,23.381,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,2,winter,grams,high,plan and extra,0.364,915.924,15.0,5.783,148.0,13.6,0.095,0.0,14.892,29.16,0.266,24.93,30.0,care time + area sun_wall + area shelves + area root_trays
-Phoenix,2,winter,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,8.96,0.069,0.0,14.892,21.312,0.195,17.154,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,2,winter,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,8.98,0.07,0.0,14.892,21.368,0.195,17.21,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,2,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Phoenix,3,spring_fall,nutrition,low,plan and extra,0.297,372.274,15.0,5.639,140.479,13.858,0.203,0.686,16.337,27.881,0.57,23.393,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,3,spring_fall,nutrition,exp,plan and extra,0.377,561.516,15.0,5.567,139.6,13.808,0.202,0.65,16.337,27.732,0.567,23.247,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,3,spring_fall,nutrition,high,plan and extra,0.464,762.859,15.0,5.567,139.6,13.808,0.202,0.65,16.337,27.732,0.567,23.247,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,3,spring_fall,grams,low,plan and extra,0.229,451.664,15.0,5.6,138.8,13.698,0.201,0.645,16.337,27.596,0.564,23.114,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,3,spring_fall,grams,exp,plan and extra,0.301,660.51,15.0,5.6,138.8,13.698,0.201,0.645,16.337,27.596,0.564,23.114,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,3,spring_fall,grams,high,plan and extra,0.364,915.924,15.0,5.783,148.0,14.451,0.213,0.919,16.337,29.16,0.596,24.646,30.0,care time + area sun_wall + area shelves + area root_trays
-Phoenix,3,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.645,0.156,0.021,16.337,21.312,0.435,16.958,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,3,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.671,0.156,0.014,16.337,21.368,0.437,17.013,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,3,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Phoenix,4,spring_fall,nutrition,low,plan and extra,0.297,372.274,15.0,5.639,140.479,14.148,0.022,2.142,20.932,27.881,0.061,23.829,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,4,spring_fall,nutrition,exp,plan and extra,0.377,561.516,15.0,5.567,139.6,14.082,0.022,2.155,20.932,27.732,0.06,23.68,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,4,spring_fall,nutrition,high,plan and extra,0.464,762.859,15.0,5.567,139.6,14.082,0.022,2.155,20.932,27.732,0.06,23.68,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,4,spring_fall,grams,low,plan and extra,0.229,451.664,15.0,5.6,138.8,13.979,0.021,2.155,20.932,27.596,0.06,23.545,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,4,spring_fall,grams,exp,plan and extra,0.301,660.51,15.0,5.6,138.8,13.979,0.021,2.155,20.932,27.596,0.06,23.545,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,4,spring_fall,grams,high,plan and extra,0.364,915.924,15.0,5.783,148.0,14.824,0.023,2.058,20.932,29.16,0.063,25.105,30.0,care time + area sun_wall + area shelves + area root_trays
-Phoenix,4,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.919,0.017,2.347,20.932,21.312,0.046,17.274,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,4,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.948,0.017,2.343,20.932,21.368,0.046,17.331,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,4,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Phoenix,5,spring_fall,nutrition,low,plan and extra,0.297,372.274,15.0,5.639,140.479,14.098,0.294,4.79,20.67,27.881,0.824,23.175,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,5,spring_fall,nutrition,exp,plan and extra,0.377,561.516,15.0,5.567,139.6,14.028,0.293,4.794,20.67,27.732,0.82,23.03,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,5,spring_fall,nutrition,high,plan and extra,0.464,762.859,15.0,5.567,139.6,14.028,0.293,4.794,20.67,27.732,0.82,23.03,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,5,spring_fall,grams,low,plan and extra,0.229,451.664,15.0,5.6,138.8,13.927,0.291,4.787,20.67,27.596,0.816,22.898,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,5,spring_fall,grams,exp,plan and extra,0.301,660.51,15.0,5.6,138.8,13.927,0.291,4.787,20.67,27.596,0.816,22.898,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,5,spring_fall,grams,high,plan and extra,0.364,915.924,15.0,5.783,148.0,14.795,0.308,4.782,20.67,29.16,0.862,24.416,30.0,care time + area sun_wall + area shelves + area root_trays
-Phoenix,5,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.865,0.225,4.637,20.67,21.312,0.63,16.8,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,5,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.895,0.226,4.637,20.67,21.368,0.632,16.855,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,5,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Phoenix,6,summer,nutrition,low,plan and extra,0.293,359.26,15.0,5.645,122.933,11.908,0.997,7.878,20.784,24.899,2.793,18.554,30.0,energy + care time + area shelves + area root_trays + area microgreens
-Phoenix,6,summer,nutrition,exp,plan and extra,0.372,533.899,15.0,5.45,121.814,11.9,0.99,7.894,20.784,24.708,2.772,18.386,30.0,energy + care time + area shelves + area microgreens
-Phoenix,6,summer,nutrition,high,plan and extra,0.457,726.762,15.0,5.45,121.814,11.9,0.99,7.894,20.784,24.708,2.772,18.386,30.0,energy + care time + area shelves + area microgreens
-Phoenix,6,summer,grams,low,plan and extra,0.223,444.411,15.0,5.087,118.826,11.879,0.97,7.935,20.784,24.2,2.715,17.934,30.0,energy + care time + area shelves + area microgreens
-Phoenix,6,summer,grams,exp,plan and extra,0.291,648.583,15.0,5.071,118.702,11.878,0.969,7.937,20.784,24.179,2.712,17.916,30.0,energy + care time + area shelves + area microgreens
-Phoenix,6,summer,grams,high,plan and extra,0.373,899.608,15.0,5.467,121.764,11.9,0.99,7.895,20.784,24.7,2.771,18.378,30.0,energy + care time + area shelves + area microgreens
-Phoenix,6,summer,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.614,0.854,7.533,20.784,21.312,2.391,15.37,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,6,summer,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.644,0.856,7.537,20.784,21.368,2.397,15.42,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,6,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Phoenix,7,summer,nutrition,low,plan and extra,0.261,296.22,15.0,4.3,70.732,7.054,2.239,10.001,19.295,16.024,6.27,7.319,25.53,energy + area shelves + area microgreens
-Phoenix,7,summer,nutrition,exp,plan and extra,0.334,447.227,15.0,4.508,71.614,7.034,2.26,10.0,19.295,16.174,6.329,7.41,27.191,energy + area shelves + area microgreens
-Phoenix,7,summer,nutrition,high,plan and extra,0.411,608.822,15.0,4.456,71.905,7.027,2.267,10.0,19.295,16.224,6.348,7.441,26.267,energy + area shelves + area microgreens
-Phoenix,7,summer,grams,low,plan and extra,0.203,382.809,15.0,4.5,71.066,7.047,2.247,10.001,19.295,16.081,6.293,7.354,29.4,energy + area sun_wall + area shelves + area microgreens
-Phoenix,7,summer,grams,exp,plan and extra,0.262,555.474,15.0,4.6,71.49,7.037,2.257,10.0,19.295,16.153,6.321,7.398,29.7,energy + area sun_wall + area shelves + area microgreens
-Phoenix,7,summer,grams,high,plan and extra,0.324,773.129,15.0,4.5,71.066,7.047,2.247,10.001,19.295,16.081,6.293,7.354,29.8,energy + area sun_wall + area shelves + area microgreens
-Phoenix,7,summer,nutrition,exp,plan only,0.329,430.518,15.0,5.058,73.943,6.98,2.316,9.999,19.295,16.57,6.484,7.652,28.474,energy + area shelves + area microgreens
-Phoenix,7,summer,grams,exp,plan only,0.258,550.376,15.0,4.6,71.49,7.037,2.257,10.0,19.295,16.153,6.321,7.398,29.7,energy + area sun_wall + area shelves + area microgreens
-Phoenix,7,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Phoenix,8,summer,nutrition,low,plan and extra,0.234,266.653,15.0,3.783,53.243,5.397,2.815,9.722,17.934,13.051,7.882,3.585,23.114,energy + area shelves + area microgreens
-Phoenix,8,summer,nutrition,exp,plan and extra,0.308,390.279,15.0,3.783,53.243,5.397,2.815,9.722,17.934,13.051,7.882,3.585,23.69,energy + area shelves + area microgreens
-Phoenix,8,summer,nutrition,high,plan and extra,0.384,537.645,15.0,3.258,51.998,5.446,2.769,9.72,17.934,12.84,7.754,3.501,21.115,energy + area shelves + area microgreens
-Phoenix,8,summer,grams,low,plan and extra,0.192,334.197,15.0,3.9,53.494,5.387,2.824,9.723,17.934,13.094,7.908,3.602,25.9,energy + area shelves + area microgreens
-Phoenix,8,summer,grams,exp,plan and extra,0.244,481.865,15.0,3.876,53.434,5.39,2.822,9.723,17.934,13.084,7.901,3.598,25.754,energy + area shelves + area microgreens
-Phoenix,8,summer,grams,high,plan and extra,0.31,670.848,15.0,3.876,53.434,5.39,2.822,9.723,17.934,13.084,7.901,3.598,25.854,energy + area shelves + area microgreens
-Phoenix,8,summer,nutrition,exp,plan only,0.306,384.171,15.0,3.862,53.437,5.39,2.822,9.723,17.934,13.084,7.902,3.598,24.072,energy + area shelves + area microgreens
-Phoenix,8,summer,grams,exp,plan only,0.244,478.075,15.0,3.955,53.628,5.382,2.829,9.723,17.934,13.117,7.921,3.611,26.131,energy + area shelves + area microgreens
-Phoenix,8,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Phoenix,9,spring_fall,nutrition,low,plan and extra,0.266,304.359,15.0,4.3,75.328,7.621,2.088,8.377,18.086,16.806,5.845,8.352,25.641,energy + area shelves + area microgreens
-Phoenix,9,spring_fall,nutrition,exp,plan and extra,0.339,460.502,15.0,4.394,75.56,7.618,2.093,8.375,18.086,16.845,5.859,8.377,26.882,energy + area shelves + area microgreens
-Phoenix,9,spring_fall,nutrition,high,plan and extra,0.416,626.126,15.0,4.778,76.51,7.606,2.113,8.368,18.086,17.007,5.915,8.483,28.035,energy + area shelves + area microgreens
-Phoenix,9,spring_fall,grams,low,plan and extra,0.207,395.948,15.0,4.5,76.09,7.611,2.104,8.371,18.086,16.935,5.891,8.436,29.4,energy + area sun_wall + area shelves + area microgreens
-Phoenix,9,spring_fall,grams,exp,plan and extra,0.266,575.427,15.0,4.5,76.09,7.611,2.104,8.371,18.086,16.935,5.891,8.436,29.4,energy + area sun_wall + area shelves + area microgreens
-Phoenix,9,spring_fall,grams,high,plan and extra,0.334,800.185,15.0,4.6,76.337,7.608,2.109,8.369,18.086,16.977,5.905,8.463,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Phoenix,9,spring_fall,nutrition,exp,plan only,0.332,447.839,15.0,4.881,76.764,7.602,2.118,8.366,18.086,17.05,5.93,8.511,28.216,energy + area shelves + area microgreens
-Phoenix,9,spring_fall,grams,exp,plan only,0.262,566.833,15.0,4.731,76.661,7.604,2.116,8.367,18.086,17.032,5.924,8.499,29.993,energy + care time + area sun_wall + area shelves + area microgreens
-Phoenix,9,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Phoenix,10,spring_fall,nutrition,low,plan and extra,0.29,357.174,15.0,5.498,115.716,11.566,0.897,5.365,17.827,23.672,2.511,17.585,30.0,energy + care time + area shelves + area microgreens
-Phoenix,10,spring_fall,nutrition,exp,plan and extra,0.369,525.694,15.0,5.417,115.284,11.559,0.894,5.374,17.827,23.598,2.503,17.519,30.0,energy + care time + area shelves + area microgreens
-Phoenix,10,spring_fall,nutrition,high,plan and extra,0.454,716.15,15.0,5.417,115.284,11.559,0.894,5.374,17.827,23.598,2.503,17.519,30.0,energy + care time + area shelves + area microgreens
-Phoenix,10,spring_fall,grams,low,plan and extra,0.222,442.864,15.0,4.973,115.05,11.556,0.893,5.379,17.827,23.558,2.499,17.484,30.0,energy + care time + area shelves + area microgreens
-Phoenix,10,spring_fall,grams,exp,plan and extra,0.29,646.277,15.0,4.973,115.05,11.556,0.893,5.379,17.827,23.558,2.499,17.484,30.0,energy + care time + area shelves + area microgreens
-Phoenix,10,spring_fall,grams,high,plan and extra,0.367,895.32,15.0,4.968,114.909,11.554,0.892,5.382,17.827,23.535,2.497,17.462,30.0,energy + care time + area shelves + area microgreens
-Phoenix,10,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,10.052,0.807,5.27,17.827,21.312,2.261,15.475,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,10,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,10.08,0.81,5.27,17.827,21.368,2.267,15.526,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,10,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Phoenix,11,spring_fall,nutrition,low,plan and extra,0.294,362.59,15.0,5.644,128.674,12.218,0.37,0.92,13.508,25.875,1.035,21.0,30.0,energy + care time + area shelves + area root_trays + area microgreens
-Phoenix,11,spring_fall,nutrition,exp,plan and extra,0.374,542.375,15.0,5.417,127.534,12.184,0.367,0.957,13.508,25.681,1.027,20.814,30.0,energy + care time + area shelves + area microgreens
-Phoenix,11,spring_fall,nutrition,high,plan and extra,0.46,737.71,15.0,5.417,127.534,12.184,0.367,0.957,13.508,25.681,1.027,20.814,30.0,energy + care time + area shelves + area microgreens
-Phoenix,11,spring_fall,grams,low,plan and extra,0.226,448.459,15.0,5.327,128.308,12.207,0.369,0.932,13.508,25.812,1.032,20.94,30.0,energy + care time + area shelves + area microgreens
-Phoenix,11,spring_fall,grams,exp,plan and extra,0.295,654.647,15.0,5.327,128.308,12.207,0.369,0.932,13.508,25.812,1.032,20.94,30.0,energy + care time + area shelves + area microgreens
-Phoenix,11,spring_fall,grams,high,plan and extra,0.374,907.075,15.0,5.316,127.96,12.196,0.368,0.943,13.508,25.753,1.03,20.883,30.0,energy + care time + area shelves + area microgreens
-Phoenix,11,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.327,0.304,1.159,13.508,21.312,0.852,16.619,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,11,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.349,0.305,1.152,13.508,21.368,0.855,16.674,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,11,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Phoenix,12,winter,nutrition,low,plan and extra,0.291,357.783,15.0,5.498,115.941,10.408,0.177,0.66,11.245,23.71,0.495,19.299,30.0,energy + care time + area shelves + area microgreens
-Phoenix,12,winter,nutrition,exp,plan and extra,0.369,526.048,15.0,5.417,115.547,10.452,0.176,0.617,11.245,23.643,0.493,19.233,30.0,energy + care time + area shelves + area microgreens
-Phoenix,12,winter,nutrition,high,plan and extra,0.454,716.606,15.0,5.417,115.547,10.452,0.176,0.617,11.245,23.643,0.493,19.233,30.0,energy + care time + area shelves + area microgreens
-Phoenix,12,winter,grams,low,plan and extra,0.222,443.153,15.0,4.992,115.736,10.431,0.176,0.638,11.245,23.675,0.494,19.264,30.0,energy + care time + area shelves + area microgreens
-Phoenix,12,winter,grams,exp,plan and extra,0.29,646.71,15.0,4.992,115.736,10.431,0.176,0.638,11.245,23.675,0.494,19.264,30.0,energy + care time + area shelves + area microgreens
-Phoenix,12,winter,grams,high,plan and extra,0.368,895.929,15.0,4.986,115.585,10.448,0.176,0.622,11.245,23.649,0.494,19.239,30.0,energy + care time + area shelves + area microgreens
-Phoenix,12,winter,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,8.91,0.159,0.387,11.245,21.312,0.445,16.95,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,12,winter,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,8.928,0.159,0.401,11.245,21.368,0.446,17.006,30.0,care time + area shelves + area root_trays + area microgreens
-Phoenix,12,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Atlanta,1,winter,nutrition,low,plan and extra,0.257,291.538,15.0,4.3,68.091,4.739,0.583,2.555,7.877,15.575,1.632,10.363,25.4,energy + area shelves + area microgreens
-Atlanta,1,winter,nutrition,exp,plan and extra,0.331,440.881,15.0,4.3,68.091,4.739,0.583,2.555,7.877,15.575,1.632,10.363,26.572,energy + area shelves + area microgreens
-Atlanta,1,winter,nutrition,high,plan and extra,0.406,605.063,15.0,4.304,68.101,4.737,0.583,2.557,7.877,15.577,1.632,10.364,26.612,energy + area shelves + area microgreens
-Atlanta,1,winter,grams,low,plan and extra,0.202,380.747,15.0,4.5,70.307,4.42,0.597,2.86,7.877,15.952,1.672,10.7,29.4,energy + area sun_wall + area shelves + area microgreens
-Atlanta,1,winter,grams,exp,plan and extra,0.259,552.107,15.0,4.5,70.307,4.42,0.597,2.86,7.877,15.952,1.672,10.7,29.4,energy + area sun_wall + area shelves + area microgreens
-Atlanta,1,winter,grams,high,plan and extra,0.322,767.7,15.0,4.5,70.172,4.439,0.596,2.842,7.877,15.929,1.669,10.679,29.8,energy + area sun_wall + area shelves + area microgreens
-Atlanta,1,winter,nutrition,exp,plan only,0.325,431.471,15.0,4.417,68.414,4.692,0.585,2.6,7.877,15.63,1.638,10.412,26.802,energy + area shelves + area microgreens
-Atlanta,1,winter,grams,exp,plan only,0.257,546.812,15.0,4.6,70.582,4.38,0.599,2.898,7.877,15.999,1.676,10.742,29.7,energy + area sun_wall + area shelves + area microgreens
-Atlanta,1,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Atlanta,2,winter,nutrition,low,plan and extra,0.273,328.423,15.0,4.967,87.634,7.018,1.617,0.0,8.635,18.898,4.527,11.329,28.975,energy + area sun_wall + area shelves + area microgreens
-Atlanta,2,winter,nutrition,exp,plan and extra,0.349,489.855,15.0,5.158,87.634,7.018,1.617,0.0,8.635,18.898,4.527,11.329,29.927,energy + area shelves + area microgreens
-Atlanta,2,winter,nutrition,high,plan and extra,0.428,655.189,15.0,5.395,87.488,7.02,1.615,0.0,8.635,18.873,4.521,11.31,30.0,energy + care time + area shelves + area microgreens
-Atlanta,2,winter,grams,low,plan and extra,0.214,414.551,15.0,4.733,86.648,7.032,1.603,0.0,8.635,18.73,4.487,11.201,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Atlanta,2,winter,grams,exp,plan and extra,0.278,604.223,15.0,4.733,86.648,7.032,1.603,0.0,8.635,18.73,4.487,11.201,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Atlanta,2,winter,grams,high,plan and extra,0.351,839.092,15.0,4.7,86.508,7.034,1.6,0.0,8.635,18.706,4.481,11.183,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Atlanta,2,winter,nutrition,exp,plan only,0.342,470.148,15.0,5.432,87.614,7.018,1.617,0.0,8.635,18.894,4.526,11.326,30.0,energy + care time + area shelves + area microgreens
-Atlanta,2,winter,grams,exp,plan only,0.271,577.685,15.0,5.057,87.455,7.02,1.614,0.0,8.635,18.867,4.52,11.306,30.0,energy + care time + area shelves + area microgreens
-Atlanta,2,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Atlanta,3,spring_fall,nutrition,low,plan and extra,0.285,346.663,15.0,5.451,106.059,9.748,2.306,0.0,12.054,22.03,6.456,12.746,30.0,energy + care time + area shelves + area microgreens
-Atlanta,3,spring_fall,nutrition,exp,plan and extra,0.364,516.338,15.0,5.417,105.534,9.758,2.296,0.0,12.054,21.941,6.43,12.683,30.0,energy + care time + area shelves + area microgreens
-Atlanta,3,spring_fall,nutrition,high,plan and extra,0.448,703.698,15.0,5.417,105.534,9.758,2.296,0.0,12.054,21.941,6.43,12.683,30.0,energy + care time + area shelves + area microgreens
-Atlanta,3,spring_fall,grams,low,plan and extra,0.222,437.195,15.0,4.85,104.814,9.771,2.283,0.0,12.054,21.818,6.394,12.597,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Atlanta,3,spring_fall,grams,exp,plan and extra,0.289,638.265,15.0,4.75,104.481,9.777,2.278,0.0,12.054,21.762,6.377,12.557,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Atlanta,3,spring_fall,grams,high,plan and extra,0.369,885.34,15.0,4.75,104.481,9.777,2.278,0.0,12.054,21.762,6.377,12.557,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Atlanta,3,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.305,2.23,0.0,12.054,21.312,6.245,12.239,30.0,care time + area shelves + area root_trays + area microgreens
-Atlanta,3,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.329,2.236,0.0,12.054,21.368,6.262,12.279,30.0,care time + area shelves + area root_trays + area microgreens
-Atlanta,3,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Atlanta,4,spring_fall,nutrition,low,plan and extra,0.263,298.247,15.0,4.3,71.875,6.987,3.496,3.185,13.667,16.219,9.788,4.845,25.546,energy + area shelves + area microgreens
-Atlanta,4,spring_fall,nutrition,exp,plan and extra,0.335,449.727,15.0,4.579,72.888,6.969,3.533,3.165,13.667,16.391,9.892,4.913,27.406,energy + area shelves + area microgreens
-Atlanta,4,spring_fall,nutrition,high,plan and extra,0.411,616.979,15.0,4.577,72.88,6.969,3.532,3.166,13.667,16.39,9.891,4.913,27.43,energy + area shelves + area microgreens
-Atlanta,4,spring_fall,grams,low,plan and extra,0.204,387.458,15.0,4.5,72.794,6.97,3.529,3.167,13.667,16.375,9.882,4.907,29.4,energy + area sun_wall + area shelves + area microgreens
-Atlanta,4,spring_fall,grams,exp,plan and extra,0.265,562.566,15.0,4.5,72.794,6.97,3.529,3.167,13.667,16.375,9.882,4.907,29.4,energy + area sun_wall + area shelves + area microgreens
-Atlanta,4,spring_fall,grams,high,plan and extra,0.328,783.454,15.0,4.5,72.794,6.97,3.529,3.167,13.667,16.375,9.882,4.907,29.8,energy + area sun_wall + area shelves + area microgreens
-Atlanta,4,spring_fall,nutrition,exp,plan only,0.329,432.139,15.0,5.106,74.801,6.934,3.603,3.13,13.667,16.716,10.088,5.042,28.617,energy + area shelves + area microgreens
-Atlanta,4,spring_fall,grams,exp,plan only,0.26,556.763,15.0,4.6,73.158,6.964,3.543,3.16,13.667,16.437,9.919,4.931,29.7,energy + area sun_wall + area shelves + area microgreens
-Atlanta,4,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Atlanta,5,spring_fall,nutrition,low,plan and extra,0.186,215.371,15.0,2.357,30.404,3.235,3.803,4.984,12.021,9.169,10.649,0.0,16.572,energy + area microgreens
-Atlanta,5,spring_fall,nutrition,exp,plan and extra,0.235,299.234,15.0,2.372,30.404,3.235,3.803,4.984,12.021,9.169,10.649,0.0,16.615,energy + area microgreens
-Atlanta,5,spring_fall,nutrition,high,plan and extra,0.295,408.31,15.0,2.443,30.404,3.235,3.803,4.984,12.021,9.169,10.649,0.0,17.029,energy + area microgreens
-Atlanta,5,spring_fall,grams,low,plan and extra,0.174,250.758,15.0,2.35,30.404,3.235,3.803,4.984,12.021,9.169,10.649,0.0,17.501,energy + area microgreens
-Atlanta,5,spring_fall,grams,exp,plan and extra,0.215,354.984,15.0,2.381,30.631,3.221,3.817,4.984,12.021,9.207,10.687,0.0,17.923,energy + area microgreens
-Atlanta,5,spring_fall,grams,high,plan and extra,0.265,490.647,15.0,2.452,30.631,3.221,3.817,4.984,12.021,9.207,10.687,0.0,18.209,energy + area microgreens
-Atlanta,5,spring_fall,nutrition,exp,plan only,0.235,294.77,15.0,2.429,30.404,3.235,3.803,4.984,12.021,9.169,10.649,0.0,16.787,energy + area microgreens
-Atlanta,5,spring_fall,grams,exp,plan only,0.213,354.354,15.0,2.452,30.631,3.221,3.817,4.984,12.021,9.207,10.687,0.0,18.209,energy + area microgreens
-Atlanta,5,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Atlanta,6,summer,nutrition,low,plan and extra,0.163,198.985,15.0,1.825,22.956,2.408,5.179,6.356,13.944,7.902,14.502,0.0,14.976,energy + area microgreens
-Atlanta,6,summer,nutrition,exp,plan and extra,0.2,273.761,15.0,1.84,22.956,2.408,5.179,6.356,13.944,7.902,14.502,0.0,15.019,energy + area microgreens
-Atlanta,6,summer,nutrition,high,plan and extra,0.244,371.963,15.0,1.911,22.956,2.408,5.179,6.356,13.944,7.902,14.502,0.0,15.433,energy + area microgreens
-Atlanta,6,summer,grams,low,plan and extra,0.145,210.687,15.0,1.818,22.956,2.408,5.179,6.356,13.944,7.902,14.502,0.0,15.373,energy + area microgreens
-Atlanta,6,summer,grams,exp,plan and extra,0.192,292.728,15.0,1.85,23.193,2.394,5.194,6.356,13.944,7.943,14.543,0.0,15.798,energy + area microgreens
-Atlanta,6,summer,grams,high,plan and extra,0.232,401.764,15.0,1.921,23.193,2.394,5.194,6.356,13.944,7.943,14.543,0.0,16.084,energy + area microgreens
-Atlanta,6,summer,nutrition,exp,plan only,0.2,269.297,15.0,1.897,22.956,2.408,5.179,6.356,13.944,7.902,14.502,0.0,15.19,energy + area microgreens
-Atlanta,6,summer,grams,exp,plan only,0.19,292.098,15.0,1.921,23.193,2.394,5.194,6.356,13.944,7.943,14.543,0.0,16.084,energy + area microgreens
-Atlanta,6,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Atlanta,7,summer,nutrition,low,plan and extra,,,,,,,,,,,,,,
-Atlanta,7,summer,nutrition,exp,plan and extra,,,,,,,,,,,,,,
-Atlanta,7,summer,nutrition,high,plan and extra,,,,,,,,,,,,,,
-Atlanta,7,summer,grams,low,plan and extra,,,,,,,,,,,,,,
-Atlanta,7,summer,grams,exp,plan and extra,,,,,,,,,,,,,,
-Atlanta,7,summer,grams,high,plan and extra,,,,,,,,,,,,,,
-Atlanta,7,summer,nutrition,exp,plan only,,,,,,,,,,,,,,
-Atlanta,7,summer,grams,exp,plan only,,,,,,,,,,,,,,
-Atlanta,7,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Atlanta,8,summer,nutrition,low,plan and extra,0.134,148.244,15.0,1.53,18.322,1.909,4.948,6.686,13.543,7.115,13.855,0.0,11.822,energy
-Atlanta,8,summer,nutrition,exp,plan and extra,0.172,237.067,15.0,1.612,18.322,1.909,4.948,6.686,13.543,7.115,13.855,0.0,13.747,energy
-Atlanta,8,summer,nutrition,high,plan and extra,0.207,327.48,15.0,1.612,18.322,1.909,4.948,6.686,13.543,7.115,13.855,0.0,13.747,energy
-Atlanta,8,summer,grams,low,plan and extra,0.118,173.893,15.0,1.624,18.538,1.896,4.961,6.686,13.543,7.152,13.892,0.0,14.286,energy
-Atlanta,8,summer,grams,exp,plan and extra,0.168,241.948,15.0,1.624,18.538,1.896,4.961,6.686,13.543,7.152,13.892,0.0,14.286,energy
-Atlanta,8,summer,grams,high,plan and extra,0.203,334.461,15.0,1.624,18.538,1.896,4.961,6.686,13.543,7.152,13.892,0.0,14.286,energy
-Atlanta,8,summer,nutrition,exp,plan only,0.172,237.067,15.0,1.612,18.322,1.909,4.948,6.686,13.543,7.115,13.855,0.0,13.747,energy
-Atlanta,8,summer,grams,exp,plan only,0.168,241.948,15.0,1.624,18.538,1.896,4.961,6.686,13.543,7.152,13.892,0.0,14.286,energy
-Atlanta,8,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Atlanta,9,spring_fall,nutrition,low,plan and extra,0.18,211.034,15.0,2.217,28.432,3.015,3.073,5.722,11.81,8.833,8.603,0.126,16.15,energy + area microgreens
-Atlanta,9,spring_fall,nutrition,exp,plan and extra,0.226,292.491,15.0,2.231,28.432,3.015,3.073,5.722,11.81,8.833,8.603,0.126,16.193,energy + area microgreens
-Atlanta,9,spring_fall,nutrition,high,plan and extra,0.281,398.689,15.0,2.302,28.432,3.015,3.073,5.722,11.81,8.833,8.603,0.126,16.607,energy + area microgreens
-Atlanta,9,spring_fall,grams,low,plan and extra,0.168,240.151,15.0,2.209,28.432,3.015,3.073,5.722,11.81,8.833,8.603,0.126,16.938,energy + area microgreens
-Atlanta,9,spring_fall,grams,exp,plan and extra,0.209,338.54,15.0,2.24,28.667,3.002,3.086,5.721,11.81,8.873,8.642,0.127,17.362,energy + area microgreens
-Atlanta,9,spring_fall,grams,high,plan and extra,0.256,467.171,15.0,2.312,28.667,3.002,3.086,5.721,11.81,8.873,8.642,0.127,17.648,energy + area microgreens
-Atlanta,9,spring_fall,nutrition,exp,plan only,0.225,288.027,15.0,2.288,28.432,3.015,3.073,5.722,11.81,8.833,8.603,0.126,16.364,energy + area microgreens
-Atlanta,9,spring_fall,grams,exp,plan only,0.207,337.91,15.0,2.312,28.667,3.002,3.086,5.721,11.81,8.873,8.642,0.127,17.648,energy + area microgreens
-Atlanta,9,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Atlanta,10,spring_fall,nutrition,low,plan and extra,0.269,321.457,15.0,4.7,81.912,7.634,2.633,2.762,13.029,17.925,7.373,8.198,28.128,energy + area sun_wall + area shelves + area microgreens
-Atlanta,10,spring_fall,nutrition,exp,plan and extra,0.344,469.723,15.0,4.681,80.526,7.635,2.598,2.795,13.029,17.689,7.276,8.059,27.743,energy + area shelves + area microgreens
-Atlanta,10,spring_fall,nutrition,high,plan and extra,0.422,638.771,15.0,5.057,81.528,7.634,2.623,2.771,13.029,17.86,7.346,8.159,28.871,energy + area shelves + area microgreens
-Atlanta,10,spring_fall,grams,low,plan and extra,0.212,407.49,15.0,4.7,81.912,7.634,2.633,2.762,13.029,17.925,7.373,8.198,29.9,energy + area sun_wall + area shelves + area microgreens
-Atlanta,10,spring_fall,grams,exp,plan and extra,0.274,593.366,15.0,4.7,81.912,7.634,2.633,2.762,13.029,17.925,7.373,8.198,29.9,energy + area sun_wall + area shelves + area microgreens
-Atlanta,10,spring_fall,grams,high,plan and extra,0.345,823.846,15.0,4.7,81.912,7.634,2.633,2.762,13.029,17.925,7.373,8.198,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Atlanta,10,spring_fall,nutrition,exp,plan only,0.337,457.72,15.0,5.161,81.806,7.634,2.63,2.765,13.029,17.907,7.365,8.187,29.07,energy + area shelves + area microgreens
-Atlanta,10,spring_fall,grams,exp,plan only,0.269,573.712,15.0,4.871,82.333,7.633,2.644,2.752,13.029,17.997,7.402,8.24,30.0,energy + care time + area shelves + area microgreens
-Atlanta,10,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Atlanta,11,spring_fall,nutrition,low,plan and extra,0.277,336.042,15.0,5.299,94.016,7.442,1.958,0.0,9.4,19.983,5.482,11.598,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Atlanta,11,spring_fall,nutrition,exp,plan and extra,0.354,493.153,15.0,5.377,92.3,7.471,1.929,0.0,9.4,19.691,5.402,11.386,30.0,energy + care time + area shelves + area microgreens
-Atlanta,11,spring_fall,nutrition,high,plan and extra,0.434,666.33,15.0,5.417,92.225,7.472,1.928,0.0,9.4,19.678,5.399,11.377,30.0,energy + care time + area shelves + area microgreens
-Atlanta,11,spring_fall,grams,low,plan and extra,0.214,422.056,15.0,4.7,91.619,7.482,1.918,0.0,9.4,19.575,5.37,11.302,29.9,energy + area sun_wall + area shelves + area microgreens
-Atlanta,11,spring_fall,grams,exp,plan and extra,0.279,615.452,15.0,4.733,91.752,7.48,1.92,0.0,9.4,19.598,5.377,11.319,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Atlanta,11,spring_fall,grams,high,plan and extra,0.352,855.166,15.0,4.7,91.619,7.482,1.918,0.0,9.4,19.575,5.37,11.302,30.0,energy + care time + area sun_wall + area shelves + area microgreens
-Atlanta,11,spring_fall,nutrition,exp,plan only,0.346,479.386,15.0,5.43,92.361,7.47,1.93,0.0,9.4,19.701,5.405,11.394,30.0,energy + care time + area shelves + area microgreens
-Atlanta,11,spring_fall,grams,exp,plan only,0.274,581.702,15.0,5.246,92.636,7.465,1.935,0.0,9.4,19.748,5.418,11.428,30.0,energy + care time + area shelves + area microgreens
-Atlanta,11,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
-Atlanta,12,winter,nutrition,low,plan and extra,0.258,292.461,15.0,4.3,68.612,4.952,0.742,1.321,7.015,15.664,2.077,10.117,25.4,energy + area shelves + area microgreens
-Atlanta,12,winter,nutrition,exp,plan and extra,0.332,443.112,15.0,4.3,68.612,4.952,0.742,1.321,7.015,15.664,2.077,10.117,26.6,energy + area shelves + area microgreens
-Atlanta,12,winter,nutrition,high,plan and extra,0.406,606.545,15.0,4.347,68.74,4.934,0.743,1.337,7.015,15.686,2.08,10.136,26.74,energy + area shelves + area microgreens
-Atlanta,12,winter,grams,low,plan and extra,0.202,381.786,15.0,4.5,70.686,4.668,0.759,1.588,7.015,16.017,2.124,10.423,29.4,energy + area sun_wall + area shelves + area microgreens
-Atlanta,12,winter,grams,exp,plan and extra,0.26,553.734,15.0,4.5,70.686,4.668,0.759,1.588,7.015,16.017,2.124,10.423,29.4,energy + area sun_wall + area shelves + area microgreens
-Atlanta,12,winter,grams,high,plan and extra,0.323,770.278,15.0,4.5,70.589,4.681,0.758,1.576,7.015,16.0,2.122,10.409,29.8,energy + area sun_wall + area shelves + area microgreens
-Atlanta,12,winter,nutrition,exp,plan only,0.325,432.674,15.0,4.452,69.028,4.895,0.745,1.375,7.015,15.735,2.087,10.179,26.906,energy + area shelves + area microgreens
-Atlanta,12,winter,grams,exp,plan only,0.258,548.348,15.0,4.6,70.961,4.63,0.761,1.624,7.015,16.063,2.13,10.464,29.7,energy + area sun_wall + area shelves + area microgreens
-Atlanta,12,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,,,
+site,month,season,goal,yields,light,score,grams,crops,area,mol,lamp_kwh,climate_kwh,left_kwh,vapor,machine_l,care_min,full
+Denver,1,winter,nutrition,low,plan and extra,0.174,212.945,15.0,2.526,32.897,2.025,4.488,6.513,9.592,1.322,19.141,energy + area microgreens
+Denver,1,winter,nutrition,exp,plan and extra,0.221,305.118,15.0,2.787,36.501,1.96,4.553,6.513,10.205,1.75,20.634,energy + area microgreens
+Denver,1,winter,nutrition,high,plan and extra,0.269,411.75,15.0,2.787,36.501,1.96,4.553,6.513,10.205,1.75,20.634,energy + area microgreens
+Denver,1,winter,grams,low,plan and extra,0.131,239.312,15.0,2.828,36.918,1.952,4.561,6.513,10.276,1.799,22.167,energy + area microgreens
+Denver,1,winter,grams,exp,plan and extra,0.186,336.249,15.0,2.828,36.918,1.952,4.561,6.513,10.276,1.799,22.167,energy + area microgreens
+Denver,1,winter,grams,high,plan and extra,0.225,464.181,15.0,2.873,37.373,1.944,4.569,6.513,10.353,1.853,22.437,energy + area microgreens
+Denver,1,winter,nutrition,exp,plan only,0.221,305.118,15.0,2.787,36.501,1.96,4.553,6.513,10.205,1.75,20.634,energy + area microgreens
+Denver,1,winter,grams,exp,plan only,0.186,336.249,15.0,2.828,36.918,1.952,4.561,6.513,10.276,1.799,22.167,energy + area microgreens
+Denver,1,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Denver,2,winter,nutrition,low,plan and extra,0.282,346.44,15.0,5.259,102.237,7.697,4.836,12.533,21.38,7.477,30.0,energy + care time + area shelves + area microgreens
+Denver,2,winter,nutrition,exp,plan and extra,0.362,508.396,15.0,5.417,101.102,7.739,4.794,12.533,21.187,7.368,30.0,energy + care time + area shelves + area microgreens
+Denver,2,winter,nutrition,high,plan and extra,0.444,693.518,15.0,5.417,101.247,7.734,4.8,12.533,21.212,7.382,30.0,energy + care time + area shelves + area microgreens
+Denver,2,winter,grams,low,plan and extra,0.217,432.925,15.0,4.733,99.98,7.78,4.753,12.533,20.997,7.26,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Denver,2,winter,grams,exp,plan and extra,0.282,631.795,15.0,4.733,99.98,7.78,4.753,12.533,20.997,7.26,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Denver,2,winter,grams,high,plan and extra,0.36,876.762,15.0,4.733,99.98,7.78,4.753,12.533,20.997,7.26,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Denver,2,winter,nutrition,exp,plan only,0.351,499.554,15.0,5.567,101.713,7.717,4.817,12.533,21.291,7.426,30.0,energy + care time + area shelves + area root_trays + area microgreens
+Denver,2,winter,grams,exp,plan only,0.28,588.393,15.0,5.574,101.892,7.71,4.823,12.533,21.322,7.444,30.0,energy + care time + area shelves + area microgreens
+Denver,2,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Denver,3,spring_fall,nutrition,low,plan and extra,0.289,353.17,15.0,5.5,112.605,9.474,4.274,13.748,23.143,7.142,30.0,energy + care time + area shelves + area microgreens
+Denver,3,spring_fall,nutrition,exp,plan and extra,0.367,522.344,15.0,5.417,111.889,9.499,4.249,13.748,23.021,7.085,30.0,energy + care time + area shelves + area microgreens
+Denver,3,spring_fall,nutrition,high,plan and extra,0.452,711.707,15.0,5.417,111.889,9.499,4.249,13.748,23.021,7.085,30.0,energy + care time + area shelves + area microgreens
+Denver,3,spring_fall,grams,low,plan and extra,0.221,441.21,15.0,4.9,111.355,9.518,4.23,13.748,22.93,7.043,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Denver,3,spring_fall,grams,exp,plan and extra,0.289,643.789,15.0,4.9,111.355,9.518,4.23,13.748,22.93,7.043,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Denver,3,spring_fall,grams,high,plan and extra,0.365,891.858,15.0,4.866,111.066,9.528,4.22,13.748,22.881,7.02,30.0,energy + care time + area shelves + area microgreens
+Denver,3,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,8.329,3.943,13.748,21.312,6.283,30.0,care time + area shelves + area root_trays + area microgreens
+Denver,3,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,8.345,3.953,13.748,21.368,6.31,30.0,care time + area shelves + area root_trays + area microgreens
+Denver,3,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Denver,4,spring_fall,nutrition,low,plan and extra,0.296,365.527,15.0,5.643,133.74,12.697,3.625,16.322,26.736,6.368,30.0,energy + care time + area shelves + area root_trays + area microgreens
+Denver,4,spring_fall,nutrition,exp,plan and extra,0.376,550.751,15.0,5.45,132.907,12.721,3.602,16.322,26.594,6.321,30.0,energy + care time + area shelves + area microgreens
+Denver,4,spring_fall,nutrition,high,plan and extra,0.463,749.229,15.0,5.45,132.907,12.721,3.602,16.322,26.594,6.321,30.0,energy + care time + area shelves + area microgreens
+Denver,4,spring_fall,grams,low,plan and extra,0.227,450.474,15.0,5.454,133.084,12.716,3.607,16.322,26.624,6.331,30.0,energy + care time + area shelves + area microgreens
+Denver,4,spring_fall,grams,exp,plan and extra,0.297,657.662,15.0,5.454,133.084,12.716,3.607,16.322,26.624,6.331,30.0,energy + care time + area shelves + area microgreens
+Denver,4,spring_fall,grams,high,plan and extra,0.377,911.62,15.0,5.451,133.007,12.718,3.604,16.322,26.611,6.327,30.0,energy + care time + area shelves + area microgreens
+Denver,4,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.236,2.81,16.322,21.312,4.549,30.0,care time + area shelves + area root_trays + area microgreens
+Denver,4,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.261,2.817,16.322,21.368,4.568,30.0,care time + area shelves + area root_trays + area microgreens
+Denver,4,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Denver,5,spring_fall,nutrition,low,plan and extra,0.296,365.263,15.0,5.643,133.284,13.13,3.148,16.278,26.658,6.137,30.0,energy + care time + area shelves + area root_trays + area microgreens
+Denver,5,spring_fall,nutrition,exp,plan and extra,0.376,550.517,15.0,5.45,132.614,13.152,3.126,16.278,26.544,6.099,30.0,energy + care time + area shelves + area microgreens
+Denver,5,spring_fall,nutrition,high,plan and extra,0.462,748.919,15.0,5.45,132.614,13.152,3.126,16.278,26.544,6.099,30.0,energy + care time + area shelves + area microgreens
+Denver,5,spring_fall,grams,low,plan and extra,0.227,450.267,15.0,5.441,132.592,13.152,3.126,16.278,26.541,6.098,30.0,energy + care time + area shelves + area microgreens
+Denver,5,spring_fall,grams,exp,plan and extra,0.297,657.352,15.0,5.441,132.592,13.152,3.126,16.278,26.541,6.098,30.0,energy + care time + area shelves + area microgreens
+Denver,5,spring_fall,grams,high,plan and extra,0.377,911.238,15.0,5.44,132.583,13.153,3.125,16.278,26.539,6.098,30.0,energy + care time + area shelves + area microgreens
+Denver,5,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.702,2.248,16.278,21.312,4.362,30.0,care time + area shelves + area root_trays + area microgreens
+Denver,5,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.73,2.254,16.278,21.368,4.38,30.0,care time + area shelves + area root_trays + area microgreens
+Denver,5,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Denver,6,summer,nutrition,low,plan and extra,0.293,360.763,15.0,5.644,125.525,12.497,4.478,16.975,25.339,6.486,30.0,energy + care time + area shelves + area root_trays + area microgreens
+Denver,6,summer,nutrition,exp,plan and extra,0.373,538.617,15.0,5.417,124.857,12.521,4.454,16.975,25.226,6.453,30.0,energy + care time + area shelves + area microgreens
+Denver,6,summer,nutrition,high,plan and extra,0.459,732.759,15.0,5.417,124.857,12.521,4.454,16.975,25.226,6.453,30.0,energy + care time + area shelves + area microgreens
+Denver,6,summer,grams,low,plan and extra,0.225,446.754,15.0,5.219,124.269,12.542,4.433,16.975,25.126,6.423,30.0,energy + care time + area shelves + area microgreens
+Denver,6,summer,grams,exp,plan and extra,0.293,652.097,15.0,5.219,124.269,12.542,4.433,16.975,25.126,6.423,30.0,energy + care time + area shelves + area microgreens
+Denver,6,summer,grams,high,plan and extra,0.372,903.748,15.0,5.218,124.266,12.542,4.433,16.975,25.125,6.423,30.0,energy + care time + area shelves + area microgreens
+Denver,6,summer,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.919,3.808,16.975,21.312,5.302,30.0,care time + area shelves + area root_trays + area microgreens
+Denver,6,summer,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.948,3.813,16.975,21.368,5.319,30.0,care time + area shelves + area root_trays + area microgreens
+Denver,6,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Denver,7,summer,nutrition,low,plan and extra,0.293,360.464,15.0,5.645,125.009,12.58,5.478,18.058,25.252,6.815,30.0,energy + care time + area shelves + area root_trays + area microgreens
+Denver,7,summer,nutrition,exp,plan and extra,0.373,538.031,15.0,5.417,124.423,12.602,5.455,18.058,25.152,6.789,30.0,energy + care time + area shelves + area microgreens
+Denver,7,summer,nutrition,high,plan and extra,0.459,732.006,15.0,5.417,124.423,12.602,5.455,18.058,25.152,6.789,30.0,energy + care time + area shelves + area microgreens
+Denver,7,summer,grams,low,plan and extra,0.224,446.596,15.0,5.209,123.893,12.622,5.435,18.058,25.062,6.766,30.0,energy + care time + area shelves + area microgreens
+Denver,7,summer,grams,exp,plan and extra,0.293,651.86,15.0,5.209,123.893,12.622,5.435,18.058,25.062,6.766,30.0,energy + care time + area shelves + area microgreens
+Denver,7,summer,grams,high,plan and extra,0.372,903.407,15.0,5.208,123.889,12.622,5.435,18.058,25.061,6.766,30.0,energy + care time + area shelves + area microgreens
+Denver,7,summer,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,10.055,4.834,18.058,21.312,5.807,30.0,care time + area shelves + area root_trays + area microgreens
+Denver,7,summer,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,10.086,4.838,18.058,21.368,5.822,30.0,care time + area shelves + area root_trays + area microgreens
+Denver,7,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Denver,8,summer,nutrition,low,plan and extra,0.29,356.916,15.0,5.498,115.621,11.8,4.863,16.663,23.656,7.601,30.0,energy + care time + area shelves + area microgreens
+Denver,8,summer,nutrition,exp,plan and extra,0.369,525.913,15.0,5.417,115.446,11.809,4.855,16.663,23.626,7.59,30.0,energy + care time + area shelves + area microgreens
+Denver,8,summer,nutrition,high,plan and extra,0.454,716.432,15.0,5.417,115.446,11.809,4.855,16.663,23.626,7.59,30.0,energy + care time + area shelves + area microgreens
+Denver,8,summer,grams,low,plan and extra,0.222,442.738,15.0,4.965,114.752,11.842,4.822,16.663,23.508,7.547,30.0,energy + care time + area shelves + area microgreens
+Denver,8,summer,grams,exp,plan and extra,0.29,646.089,15.0,4.965,114.752,11.842,4.822,16.663,23.508,7.547,30.0,energy + care time + area shelves + area microgreens
+Denver,8,summer,grams,high,plan and extra,0.367,895.16,15.0,4.964,114.732,11.843,4.821,16.663,23.504,7.545,30.0,energy + care time + area shelves + area microgreens
+Denver,8,summer,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,10.268,4.45,16.663,21.312,6.745,30.0,care time + area shelves + area root_trays + area microgreens
+Denver,8,summer,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,10.299,4.457,16.663,21.368,6.766,30.0,care time + area shelves + area root_trays + area microgreens
+Denver,8,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Denver,9,spring_fall,nutrition,low,plan and extra,0.295,363.784,15.0,5.643,130.733,13.238,3.334,16.572,26.225,5.109,30.0,energy + care time + area shelves + area root_trays + area microgreens
+Denver,9,spring_fall,nutrition,exp,plan and extra,0.375,547.699,15.0,5.45,130.297,13.25,3.321,16.572,26.15,5.09,30.0,energy + care time + area shelves + area microgreens
+Denver,9,spring_fall,nutrition,high,plan and extra,0.462,744.974,15.0,5.45,130.297,13.25,3.321,16.572,26.15,5.09,30.0,energy + care time + area shelves + area microgreens
+Denver,9,spring_fall,grams,low,plan and extra,0.226,449.336,15.0,5.382,130.387,13.248,3.324,16.572,26.166,5.094,30.0,energy + care time + area shelves + area microgreens
+Denver,9,spring_fall,grams,exp,plan and extra,0.296,655.96,15.0,5.382,130.387,13.248,3.324,16.572,26.166,5.094,30.0,energy + care time + area shelves + area microgreens
+Denver,9,spring_fall,grams,high,plan and extra,0.376,909.194,15.0,5.379,130.313,13.25,3.322,16.572,26.153,5.091,30.0,energy + care time + area shelves + area microgreens
+Denver,9,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,10.088,2.624,16.572,21.312,3.878,30.0,care time + area shelves + area root_trays + area microgreens
+Denver,9,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,10.117,2.628,16.572,21.368,3.893,30.0,care time + area shelves + area root_trays + area microgreens
+Denver,9,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Denver,10,spring_fall,nutrition,low,plan and extra,0.292,358.456,15.0,5.646,121.92,11.329,2.902,14.23,24.726,5.546,30.0,energy + care time + area shelves + area root_trays + area microgreens
+Denver,10,spring_fall,nutrition,exp,plan and extra,0.371,533.571,15.0,5.417,121.119,11.352,2.878,14.23,24.59,5.501,30.0,energy + care time + area shelves + area microgreens
+Denver,10,spring_fall,nutrition,high,plan and extra,0.457,726.274,15.0,5.417,121.119,11.352,2.878,14.23,24.59,5.501,30.0,energy + care time + area shelves + area microgreens
+Denver,10,spring_fall,grams,low,plan and extra,0.224,445.443,15.0,5.136,121.161,11.351,2.88,14.23,24.597,5.503,30.0,energy + care time + area shelves + area microgreens
+Denver,10,spring_fall,grams,exp,plan and extra,0.292,650.135,15.0,5.136,121.161,11.351,2.88,14.23,24.597,5.503,30.0,energy + care time + area shelves + area microgreens
+Denver,10,spring_fall,grams,high,plan and extra,0.371,900.791,15.0,5.13,120.984,11.356,2.874,14.23,24.567,5.494,30.0,energy + care time + area shelves + area microgreens
+Denver,10,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.186,2.4,14.23,21.312,4.418,30.0,care time + area shelves + area root_trays + area microgreens
+Denver,10,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.208,2.407,14.23,21.368,4.437,30.0,care time + area shelves + area root_trays + area microgreens
+Denver,10,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Denver,11,spring_fall,nutrition,low,plan and extra,0.267,315.689,15.0,4.7,78.519,5.941,3.147,9.088,17.348,4.891,28.032,energy + area sun_wall + area shelves + area microgreens
+Denver,11,spring_fall,nutrition,exp,plan and extra,0.34,475.396,15.0,5.03,79.84,5.897,3.191,9.088,17.573,5.007,29.99,energy + care time + area sun_wall + area shelves + area microgreens
+Denver,11,spring_fall,nutrition,high,plan and extra,0.417,648.977,15.0,5.03,79.84,5.897,3.191,9.088,17.573,5.007,29.99,energy + care time + area sun_wall + area shelves + area microgreens
+Denver,11,spring_fall,grams,low,plan and extra,0.209,400.208,15.0,4.6,78.119,5.954,3.134,9.088,17.28,4.856,29.7,energy + area sun_wall + area shelves + area microgreens
+Denver,11,spring_fall,grams,exp,plan and extra,0.27,582.212,15.0,4.6,78.119,5.954,3.134,9.088,17.28,4.856,29.7,energy + area sun_wall + area shelves + area microgreens
+Denver,11,spring_fall,grams,high,plan and extra,0.336,808.607,15.0,4.6,78.119,5.954,3.134,9.088,17.28,4.856,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Denver,11,spring_fall,nutrition,exp,plan only,0.334,449.346,15.0,5.363,80.183,5.885,3.203,9.088,17.631,5.037,30.0,energy + care time + area shelves + area microgreens
+Denver,11,spring_fall,grams,exp,plan only,0.264,570.321,15.0,4.733,78.652,5.936,3.152,9.088,17.371,4.903,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Denver,11,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Denver,12,winter,nutrition,low,plan and extra,0.222,258.642,15.0,4.088,55.423,3.426,3.209,6.635,13.422,3.427,25.765,energy + area sun_wall + area microgreens
+Denver,12,winter,nutrition,exp,plan and extra,0.288,380.117,15.0,4.074,55.423,3.426,3.209,6.635,13.422,3.427,26.406,energy + area sun_wall + area microgreens
+Denver,12,winter,nutrition,high,plan and extra,0.353,502.048,15.0,3.516,46.735,3.523,3.112,6.635,11.945,2.524,23.178,energy + area microgreens
+Denver,12,winter,grams,low,plan and extra,0.185,324.614,15.0,4.022,55.423,3.426,3.209,6.635,13.422,3.427,27.687,energy + area sun_wall + area microgreens
+Denver,12,winter,grams,exp,plan and extra,0.232,466.307,15.0,4.022,55.423,3.426,3.209,6.635,13.422,3.427,27.687,energy + area sun_wall + area microgreens
+Denver,12,winter,grams,high,plan and extra,0.288,645.904,15.0,4.093,55.423,3.426,3.209,6.635,13.422,3.427,27.973,energy + area sun_wall + area microgreens
+Denver,12,winter,nutrition,exp,plan only,0.288,375.34,15.0,4.131,55.423,3.426,3.209,6.635,13.422,3.427,26.562,energy + area sun_wall + area microgreens
+Denver,12,winter,grams,exp,plan only,0.23,465.677,15.0,4.093,55.423,3.426,3.209,6.635,13.422,3.427,27.973,energy + area sun_wall + area microgreens
+Denver,12,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Minneapolis,1,winter,nutrition,low,plan and extra,,,,,,,,,,,,
+Minneapolis,1,winter,nutrition,exp,plan and extra,,,,,,,,,,,,
+Minneapolis,1,winter,nutrition,high,plan and extra,,,,,,,,,,,,
+Minneapolis,1,winter,grams,low,plan and extra,,,,,,,,,,,,
+Minneapolis,1,winter,grams,exp,plan and extra,,,,,,,,,,,,
+Minneapolis,1,winter,grams,high,plan and extra,,,,,,,,,,,,
+Minneapolis,1,winter,nutrition,exp,plan only,,,,,,,,,,,,
+Minneapolis,1,winter,grams,exp,plan only,,,,,,,,,,,,
+Minneapolis,1,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Minneapolis,2,winter,nutrition,low,plan and extra,0.115,138.74,15.0,1.454,17.554,1.309,5.284,6.592,6.984,-0.16,11.762,energy
+Minneapolis,2,winter,nutrition,exp,plan and extra,0.156,213.485,15.0,1.475,17.554,1.309,5.284,6.592,6.984,-0.16,12.505,energy
+Minneapolis,2,winter,nutrition,high,plan and extra,0.189,304.338,15.0,1.495,17.554,1.309,5.284,6.592,6.984,-0.16,12.945,energy
+Minneapolis,2,winter,grams,low,plan and extra,0.102,155.497,15.0,1.495,17.554,1.309,5.284,6.592,6.984,-0.16,12.945,energy
+Minneapolis,2,winter,grams,exp,plan and extra,0.149,218.027,15.0,1.495,17.554,1.309,5.284,6.592,6.984,-0.16,12.945,energy
+Minneapolis,2,winter,grams,high,plan and extra,0.185,304.47,15.0,1.495,17.554,1.309,5.284,6.592,6.984,-0.16,12.945,energy
+Minneapolis,2,winter,nutrition,exp,plan only,0.156,213.485,15.0,1.475,17.554,1.309,5.284,6.592,6.984,-0.16,12.505,energy
+Minneapolis,2,winter,grams,exp,plan only,0.149,218.027,15.0,1.495,17.554,1.309,5.284,6.592,6.984,-0.16,12.945,energy
+Minneapolis,2,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Minneapolis,3,spring_fall,nutrition,low,plan and extra,0.266,307.934,15.0,4.462,75.934,6.148,4.596,10.744,16.909,6.488,26.584,energy + area shelves + area microgreens
+Minneapolis,3,spring_fall,nutrition,exp,plan and extra,0.339,473.346,15.0,4.97,78.755,6.018,4.726,10.744,17.388,6.816,29.809,energy + area sun_wall + area shelves + area microgreens
+Minneapolis,3,spring_fall,nutrition,high,plan and extra,0.416,626.014,15.0,4.776,76.465,6.124,4.62,10.744,16.999,6.55,28.028,energy + area shelves + area microgreens
+Minneapolis,3,spring_fall,grams,low,plan and extra,0.209,398.321,15.0,4.6,77.379,6.081,4.662,10.744,17.154,6.656,29.7,energy + area sun_wall + area shelves + area microgreens
+Minneapolis,3,spring_fall,grams,exp,plan and extra,0.27,579.378,15.0,4.6,77.379,6.081,4.662,10.744,17.154,6.656,29.7,energy + area sun_wall + area shelves + area microgreens
+Minneapolis,3,spring_fall,grams,high,plan and extra,0.335,805.322,15.0,4.6,77.379,6.081,4.662,10.744,17.154,6.656,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Minneapolis,3,spring_fall,nutrition,exp,plan only,0.333,448.915,15.0,5.33,79.456,5.986,4.758,10.744,17.507,6.898,30.0,energy + care time + area shelves + area microgreens
+Minneapolis,3,spring_fall,grams,exp,plan only,0.263,569.07,15.0,4.733,77.875,6.059,4.685,10.744,17.239,6.714,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Minneapolis,3,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Minneapolis,4,spring_fall,nutrition,low,plan and extra,0.272,325.97,15.0,4.7,85.07,7.618,3.649,11.267,18.462,7.374,28.243,energy + area sun_wall + area shelves + area microgreens
+Minneapolis,4,spring_fall,nutrition,exp,plan and extra,0.348,478.209,15.0,4.945,85.095,7.617,3.651,11.267,18.466,7.377,28.536,energy + area shelves + area microgreens
+Minneapolis,4,spring_fall,nutrition,high,plan and extra,0.427,650.896,15.0,5.324,86.339,7.557,3.71,11.267,18.678,7.516,29.673,energy + area shelves + area microgreens
+Minneapolis,4,spring_fall,grams,low,plan and extra,0.214,412.43,15.0,4.7,85.07,7.618,3.649,11.267,18.462,7.374,29.9,energy + area sun_wall + area shelves + area microgreens
+Minneapolis,4,spring_fall,grams,exp,plan and extra,0.277,600.993,15.0,4.733,85.18,7.613,3.655,11.267,18.481,7.387,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Minneapolis,4,spring_fall,grams,high,plan and extra,0.35,834.572,15.0,4.7,85.07,7.618,3.649,11.267,18.462,7.374,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Minneapolis,4,spring_fall,nutrition,exp,plan only,0.341,468.485,15.0,5.433,86.759,7.537,3.73,11.267,18.749,7.562,30.0,energy + care time + area shelves + area microgreens
+Minneapolis,4,spring_fall,grams,exp,plan only,0.271,576.488,15.0,5.001,85.912,7.577,3.69,11.267,18.605,7.468,30.0,energy + care time + area shelves + area microgreens
+Minneapolis,4,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Minneapolis,5,spring_fall,nutrition,low,plan and extra,0.283,337.941,15.0,5.179,101.616,9.995,4.907,14.902,21.275,11.673,28.698,energy + area shelves + area microgreens
+Minneapolis,5,spring_fall,nutrition,exp,plan and extra,0.363,510.89,15.0,5.404,102.153,9.963,4.939,14.902,21.366,11.744,29.921,energy + area shelves + area microgreens
+Minneapolis,5,spring_fall,nutrition,high,plan and extra,0.446,696.573,15.0,5.404,102.153,9.963,4.939,14.902,21.366,11.744,29.921,energy + area shelves + area microgreens
+Minneapolis,5,spring_fall,grams,low,plan and extra,0.217,433.801,15.0,4.733,100.746,10.046,4.856,14.902,21.127,11.558,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Minneapolis,5,spring_fall,grams,exp,plan and extra,0.283,633.244,15.0,4.733,100.746,10.046,4.856,14.902,21.127,11.558,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Minneapolis,5,spring_fall,grams,high,plan and extra,0.36,878.651,15.0,4.733,100.746,10.046,4.856,14.902,21.127,11.558,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Minneapolis,5,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.865,4.92,14.902,21.312,11.702,30.0,care time + area shelves + area root_trays + area microgreens
+Minneapolis,5,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.894,4.94,14.902,21.368,11.746,30.0,care time + area shelves + area root_trays + area microgreens
+Minneapolis,5,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Minneapolis,6,summer,nutrition,low,plan and extra,0.257,291.293,15.0,4.2,67.842,6.812,6.531,13.342,15.533,13.871,25.2,energy + area shelves + area microgreens
+Minneapolis,6,summer,nutrition,exp,plan and extra,0.331,440.628,15.0,4.3,68.033,6.799,6.543,13.342,15.566,13.903,26.568,energy + area shelves + area microgreens
+Minneapolis,6,summer,nutrition,high,plan and extra,0.406,598.544,15.0,4.228,67.761,6.817,6.525,13.342,15.519,13.858,25.606,energy + area shelves + area microgreens
+Minneapolis,6,summer,grams,low,plan and extra,0.201,375.789,15.0,4.5,68.554,6.765,6.577,13.342,15.654,13.989,29.4,energy + area sun_wall + area shelves + area microgreens
+Minneapolis,6,summer,grams,exp,plan and extra,0.259,544.658,15.0,4.5,68.554,6.765,6.577,13.342,15.654,13.989,29.4,energy + area sun_wall + area shelves + area microgreens
+Minneapolis,6,summer,grams,high,plan and extra,0.323,758.884,15.0,4.143,67.749,6.818,6.525,13.342,15.517,13.856,27.66,energy + area shelves + area microgreens
+Minneapolis,6,summer,nutrition,exp,plan only,0.325,431.129,15.0,4.408,68.239,6.786,6.557,13.342,15.601,13.937,26.773,energy + area shelves + area microgreens
+Minneapolis,6,summer,grams,exp,plan only,0.255,539.985,15.0,4.5,68.554,6.765,6.577,13.342,15.654,13.989,29.4,energy + area sun_wall + area shelves + area microgreens
+Minneapolis,6,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Minneapolis,7,summer,nutrition,low,plan and extra,0.261,295.041,15.0,4.2,70.665,7.133,7.943,15.076,16.013,16.289,25.2,energy + area shelves + area microgreens
+Minneapolis,7,summer,nutrition,exp,plan and extra,0.334,449.141,15.0,4.3,70.845,7.121,7.955,15.076,16.044,16.319,26.6,energy + area shelves + area microgreens
+Minneapolis,7,summer,nutrition,high,plan and extra,0.409,612.672,15.0,4.482,71.171,7.1,7.977,15.076,16.099,16.373,27.145,energy + area shelves + area microgreens
+Minneapolis,7,summer,grams,low,plan and extra,0.203,383.621,15.0,4.5,71.368,7.086,7.99,15.076,16.133,16.406,29.4,energy + area sun_wall + area shelves + area microgreens
+Minneapolis,7,summer,grams,exp,plan and extra,0.263,556.597,15.0,4.5,71.368,7.086,7.99,15.076,16.133,16.406,29.4,energy + area sun_wall + area shelves + area microgreens
+Minneapolis,7,summer,grams,high,plan and extra,0.327,775.257,15.0,4.349,71.035,7.109,7.968,15.076,16.076,16.351,28.894,energy + area shelves + area microgreens
+Minneapolis,7,summer,nutrition,exp,plan only,0.327,437.222,15.0,4.58,71.348,7.088,7.988,15.076,16.129,16.403,27.299,energy + area shelves + area microgreens
+Minneapolis,7,summer,grams,exp,plan only,0.256,550.895,15.0,4.5,71.368,7.086,7.99,15.076,16.133,16.406,29.4,energy + area sun_wall + area shelves + area microgreens
+Minneapolis,7,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Minneapolis,8,summer,nutrition,low,plan and extra,0.249,283.299,15.0,4.2,62.491,6.267,6.69,12.957,14.623,13.946,25.2,energy + area shelves + area microgreens
+Minneapolis,8,summer,nutrition,exp,plan and extra,0.325,416.917,15.0,3.975,62.019,6.299,6.658,12.957,14.543,13.866,24.873,energy + area shelves + area microgreens
+Minneapolis,8,summer,nutrition,high,plan and extra,0.398,583.223,15.0,3.893,61.789,6.315,6.642,12.957,14.504,13.828,24.563,energy + area shelves + area microgreens
+Minneapolis,8,summer,grams,low,plan and extra,0.199,359.972,15.0,4.467,63.109,6.226,6.731,12.957,14.728,14.049,29.203,energy + area shelves + area microgreens
+Minneapolis,8,summer,grams,exp,plan and extra,0.257,520.995,15.0,4.49,63.157,6.222,6.735,12.957,14.737,14.057,29.343,energy + area shelves + area microgreens
+Minneapolis,8,summer,grams,high,plan and extra,0.313,726.959,15.0,4.1,62.34,6.277,6.679,12.957,14.598,13.92,27.4,energy + area shelves + area microgreens
+Minneapolis,8,summer,nutrition,exp,plan only,0.319,415.469,15.0,4.2,62.491,6.267,6.69,12.957,14.623,13.946,26.074,energy + area shelves + area microgreens
+Minneapolis,8,summer,grams,exp,plan only,0.252,516.402,15.0,4.5,63.177,6.221,6.736,12.957,14.74,14.061,29.4,energy + area sun_wall + area shelves + area microgreens
+Minneapolis,8,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Minneapolis,9,spring_fall,nutrition,low,plan and extra,0.255,289.317,15.0,4.2,66.047,6.478,5.112,11.59,15.228,11.456,25.2,energy + area shelves + area microgreens
+Minneapolis,9,spring_fall,nutrition,exp,plan and extra,0.329,436.236,15.0,4.2,66.047,6.478,5.112,11.59,15.228,11.456,26.3,energy + area shelves + area microgreens
+Minneapolis,9,spring_fall,nutrition,high,plan and extra,0.403,597.185,15.0,4.161,65.812,6.494,5.096,11.59,15.188,11.419,25.904,energy + area shelves + area microgreens
+Minneapolis,9,spring_fall,grams,low,plan and extra,0.2,371.208,15.0,4.5,66.996,6.415,5.175,11.59,15.389,11.606,29.4,energy + area sun_wall + area shelves + area microgreens
+Minneapolis,9,spring_fall,grams,exp,plan and extra,0.258,537.803,15.0,4.5,66.996,6.415,5.175,11.59,15.389,11.606,29.4,energy + area sun_wall + area shelves + area microgreens
+Minneapolis,9,spring_fall,grams,high,plan and extra,0.317,748.676,15.0,4.312,66.481,6.449,5.141,11.59,15.302,11.525,28.672,energy + area shelves + area microgreens
+Minneapolis,9,spring_fall,nutrition,exp,plan only,0.323,426.85,15.0,4.3,66.194,6.468,5.121,11.59,15.253,11.479,26.437,energy + area shelves + area microgreens
+Minneapolis,9,spring_fall,grams,exp,plan only,0.254,533.203,15.0,4.5,66.996,6.415,5.175,11.59,15.389,11.606,29.4,energy + area sun_wall + area shelves + area microgreens
+Minneapolis,9,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Minneapolis,10,spring_fall,nutrition,low,plan and extra,0.243,275.436,15.0,4.2,59.011,4.947,2.844,7.791,14.032,5.59,25.2,energy + area shelves + area microgreens
+Minneapolis,10,spring_fall,nutrition,exp,plan and extra,0.317,409.274,15.0,4.139,58.582,4.957,2.834,7.791,13.959,5.538,25.694,energy + area shelves + area microgreens
+Minneapolis,10,spring_fall,nutrition,high,plan and extra,0.387,555.99,15.0,3.689,55.428,5.035,2.756,7.791,13.423,5.15,23.641,energy + area shelves + area microgreens
+Minneapolis,10,spring_fall,grams,low,plan and extra,0.197,353.941,15.0,4.434,61.48,4.885,2.906,7.791,14.452,5.893,29.203,energy + area sun_wall + area microgreens
+Minneapolis,10,spring_fall,grams,exp,plan and extra,0.251,511.639,15.0,4.427,61.48,4.885,2.906,7.791,14.452,5.893,29.181,energy + area sun_wall + area microgreens
+Minneapolis,10,spring_fall,grams,high,plan and extra,0.31,710.267,15.0,4.427,61.48,4.885,2.906,7.791,14.452,5.893,29.436,energy + area sun_wall + area microgreens
+Minneapolis,10,spring_fall,nutrition,exp,plan only,0.315,406.423,15.0,4.264,59.458,4.935,2.855,7.791,14.108,5.645,26.383,energy + area shelves + area microgreens
+Minneapolis,10,spring_fall,grams,exp,plan only,0.249,508.359,15.0,4.499,61.48,4.885,2.906,7.791,14.452,5.893,29.396,energy + area sun_wall + area shelves + area microgreens
+Minneapolis,10,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Minneapolis,11,spring_fall,nutrition,low,plan and extra,,,,,,,,,,,,
+Minneapolis,11,spring_fall,nutrition,exp,plan and extra,,,,,,,,,,,,
+Minneapolis,11,spring_fall,nutrition,high,plan and extra,,,,,,,,,,,,
+Minneapolis,11,spring_fall,grams,low,plan and extra,,,,,,,,,,,,
+Minneapolis,11,spring_fall,grams,exp,plan and extra,,,,,,,,,,,,
+Minneapolis,11,spring_fall,grams,high,plan and extra,,,,,,,,,,,,
+Minneapolis,11,spring_fall,nutrition,exp,plan only,,,,,,,,,,,,
+Minneapolis,11,spring_fall,grams,exp,plan only,,,,,,,,,,,,
+Minneapolis,11,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Minneapolis,12,winter,nutrition,low,plan and extra,,,,,,,,,,,,
+Minneapolis,12,winter,nutrition,exp,plan and extra,,,,,,,,,,,,
+Minneapolis,12,winter,nutrition,high,plan and extra,,,,,,,,,,,,
+Minneapolis,12,winter,grams,low,plan and extra,,,,,,,,,,,,
+Minneapolis,12,winter,grams,exp,plan and extra,,,,,,,,,,,,
+Minneapolis,12,winter,grams,high,plan and extra,,,,,,,,,,,,
+Minneapolis,12,winter,nutrition,exp,plan only,,,,,,,,,,,,
+Minneapolis,12,winter,grams,exp,plan only,,,,,,,,,,,,
+Minneapolis,12,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Seattle,1,winter,nutrition,low,plan and extra,,,,,,,,,,,,
+Seattle,1,winter,nutrition,exp,plan and extra,,,,,,,,,,,,
+Seattle,1,winter,nutrition,high,plan and extra,,,,,,,,,,,,
+Seattle,1,winter,grams,low,plan and extra,,,,,,,,,,,,
+Seattle,1,winter,grams,exp,plan and extra,,,,,,,,,,,,
+Seattle,1,winter,grams,high,plan and extra,,,,,,,,,,,,
+Seattle,1,winter,nutrition,exp,plan only,,,,,,,,,,,,
+Seattle,1,winter,grams,exp,plan only,,,,,,,,,,,,
+Seattle,1,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Seattle,2,winter,nutrition,low,plan and extra,,,,,,,,,,,,
+Seattle,2,winter,nutrition,exp,plan and extra,,,,,,,,,,,,
+Seattle,2,winter,nutrition,high,plan and extra,,,,,,,,,,,,
+Seattle,2,winter,grams,low,plan and extra,,,,,,,,,,,,
+Seattle,2,winter,grams,exp,plan and extra,,,,,,,,,,,,
+Seattle,2,winter,grams,high,plan and extra,,,,,,,,,,,,
+Seattle,2,winter,nutrition,exp,plan only,,,,,,,,,,,,
+Seattle,2,winter,grams,exp,plan only,,,,,,,,,,,,
+Seattle,2,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Seattle,3,spring_fall,nutrition,low,plan and extra,0.196,225.691,15.0,2.622,34.514,3.359,2.13,5.489,9.867,2.449,17.967,energy + area microgreens
+Seattle,3,spring_fall,nutrition,exp,plan and extra,0.25,314.524,15.0,2.637,34.514,3.359,2.13,5.489,9.867,2.449,18.01,energy + area microgreens
+Seattle,3,spring_fall,nutrition,high,plan and extra,0.315,433.842,15.0,2.665,34.514,3.359,2.13,5.489,9.867,2.449,18.367,energy + area microgreens
+Seattle,3,spring_fall,grams,low,plan and extra,0.18,269.442,15.0,2.637,34.514,3.359,2.13,5.489,9.867,2.449,19.147,energy + area microgreens
+Seattle,3,spring_fall,grams,exp,plan and extra,0.225,384.161,15.0,2.637,34.514,3.359,2.13,5.489,9.867,2.449,19.147,energy + area microgreens
+Seattle,3,spring_fall,grams,high,plan and extra,0.279,531.717,15.0,2.708,34.514,3.359,2.13,5.489,9.867,2.449,19.433,energy + area microgreens
+Seattle,3,spring_fall,nutrition,exp,plan only,0.25,310.06,15.0,2.694,34.514,3.359,2.13,5.489,9.867,2.449,18.182,energy + area microgreens
+Seattle,3,spring_fall,grams,exp,plan only,0.224,383.531,15.0,2.708,34.514,3.359,2.13,5.489,9.867,2.449,19.433,energy + area microgreens
+Seattle,3,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Seattle,4,spring_fall,nutrition,low,plan and extra,0.272,326.174,15.0,4.7,85.213,7.396,3.488,10.883,18.486,8.323,28.248,energy + area sun_wall + area shelves + area microgreens
+Seattle,4,spring_fall,nutrition,exp,plan and extra,0.348,478.181,15.0,4.944,85.08,7.403,3.48,10.883,18.464,8.306,28.533,energy + area shelves + area microgreens
+Seattle,4,spring_fall,nutrition,high,plan and extra,0.427,650.875,15.0,5.324,86.331,7.332,3.552,10.883,18.676,8.465,29.672,energy + area shelves + area microgreens
+Seattle,4,spring_fall,grams,low,plan and extra,0.214,412.64,15.0,4.7,85.213,7.396,3.488,10.883,18.486,8.323,29.9,energy + area sun_wall + area shelves + area microgreens
+Seattle,4,spring_fall,grams,exp,plan and extra,0.277,601.308,15.0,4.733,85.323,7.389,3.494,10.883,18.505,8.337,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Seattle,4,spring_fall,grams,high,plan and extra,0.35,835.021,15.0,4.7,85.213,7.396,3.488,10.883,18.486,8.323,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Seattle,4,spring_fall,nutrition,exp,plan only,0.341,468.5,15.0,5.433,86.767,7.307,3.576,10.883,18.75,8.52,30.0,energy + care time + area shelves + area microgreens
+Seattle,4,spring_fall,grams,exp,plan only,0.271,576.586,15.0,5.006,86.038,7.349,3.535,10.883,18.627,8.428,30.0,energy + care time + area shelves + area microgreens
+Seattle,4,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Seattle,5,spring_fall,nutrition,low,plan and extra,0.282,337.225,15.0,5.145,101.008,9.439,5.215,14.654,21.171,12.569,28.595,energy + area shelves + area microgreens
+Seattle,5,spring_fall,nutrition,exp,plan and extra,0.363,509.98,15.0,5.4,101.838,9.388,5.266,14.654,21.312,12.691,29.9,energy + area shelves + area microgreens
+Seattle,5,spring_fall,nutrition,high,plan and extra,0.445,695.403,15.0,5.4,101.838,9.388,5.266,14.654,21.312,12.691,29.9,energy + area shelves + area microgreens
+Seattle,5,spring_fall,grams,low,plan and extra,0.217,432.931,15.0,4.733,99.985,9.502,5.152,14.654,20.997,12.418,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Seattle,5,spring_fall,grams,exp,plan and extra,0.282,631.804,15.0,4.733,99.985,9.502,5.152,14.654,20.997,12.418,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Seattle,5,spring_fall,grams,high,plan and extra,0.36,876.774,15.0,4.733,99.985,9.502,5.152,14.654,20.997,12.418,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Seattle,5,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.299,5.266,14.654,21.312,12.69,30.0,care time + area shelves + area root_trays + area microgreens
+Seattle,5,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.324,5.287,14.654,21.368,12.739,30.0,care time + area shelves + area root_trays + area microgreens
+Seattle,5,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Seattle,6,summer,nutrition,low,plan and extra,0.283,339.361,15.0,5.246,102.822,9.73,6.126,15.856,21.48,14.867,28.902,energy + area shelves + area microgreens
+Seattle,6,summer,nutrition,exp,plan and extra,0.363,514.293,15.0,5.417,103.37,9.697,6.159,15.856,21.573,14.955,30.0,energy + care time + area shelves + area microgreens
+Seattle,6,summer,nutrition,high,plan and extra,0.447,700.972,15.0,5.417,103.37,9.697,6.159,15.856,21.573,14.955,30.0,energy + care time + area shelves + area microgreens
+Seattle,6,summer,grams,low,plan and extra,0.217,434.474,15.0,4.733,101.368,9.819,6.037,15.856,21.233,14.633,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Seattle,6,summer,grams,exp,plan and extra,0.283,634.314,15.0,4.733,101.368,9.819,6.037,15.856,21.233,14.633,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Seattle,6,summer,grams,high,plan and extra,0.361,880.098,15.0,4.733,101.368,9.819,6.037,15.856,21.233,14.633,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Seattle,6,summer,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.45,6.065,15.856,21.312,14.708,30.0,care time + area shelves + area root_trays + area microgreens
+Seattle,6,summer,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.476,6.086,15.856,21.368,14.762,30.0,care time + area shelves + area root_trays + area microgreens
+Seattle,6,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Seattle,7,summer,nutrition,low,plan and extra,0.287,349.445,15.0,5.501,109.415,10.751,8.546,19.296,22.601,20.185,30.0,energy + care time + area shelves + area microgreens
+Seattle,7,summer,nutrition,exp,plan and extra,0.366,519.797,15.0,5.417,109.195,10.766,8.531,19.296,22.563,20.147,30.0,energy + care time + area shelves + area microgreens
+Seattle,7,summer,nutrition,high,plan and extra,0.45,708.311,15.0,5.417,109.195,10.766,8.531,19.296,22.563,20.147,30.0,energy + care time + area shelves + area microgreens
+Seattle,7,summer,grams,low,plan and extra,0.223,439.547,15.0,4.85,108.067,10.842,8.454,19.296,22.371,19.95,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Seattle,7,summer,grams,exp,plan and extra,0.291,641.303,15.0,4.85,108.067,10.842,8.454,19.296,22.371,19.95,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Seattle,7,summer,grams,high,plan and extra,0.364,888.954,15.0,4.8,107.955,10.85,8.447,19.296,22.352,19.93,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Seattle,7,summer,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.898,8.032,19.296,21.312,18.863,30.0,care time + area shelves + area root_trays + area microgreens
+Seattle,7,summer,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.927,8.054,19.296,21.368,18.921,30.0,care time + area shelves + area root_trays + area microgreens
+Seattle,7,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Seattle,8,summer,nutrition,low,plan and extra,0.265,301.262,15.0,4.3,73.465,7.291,6.244,13.535,16.489,14.291,25.583,energy + area shelves + area microgreens
+Seattle,8,summer,nutrition,exp,plan and extra,0.337,456.216,15.0,4.3,73.465,7.291,6.244,13.535,16.489,14.291,26.6,energy + area shelves + area microgreens
+Seattle,8,summer,nutrition,high,plan and extra,0.413,619.99,15.0,4.643,74.075,7.25,6.285,13.535,16.593,14.396,27.629,energy + area shelves + area microgreens
+Seattle,8,summer,grams,low,plan and extra,0.206,391.024,15.0,4.5,74.159,7.244,6.291,13.535,16.607,14.411,29.4,energy + area sun_wall + area shelves + area microgreens
+Seattle,8,summer,grams,exp,plan and extra,0.265,568.031,15.0,4.5,74.159,7.244,6.291,13.535,16.607,14.411,29.4,energy + area sun_wall + area shelves + area microgreens
+Seattle,8,summer,grams,high,plan and extra,0.33,790.656,15.0,4.5,74.159,7.244,6.291,13.535,16.607,14.411,29.8,energy + area sun_wall + area shelves + area microgreens
+Seattle,8,summer,nutrition,exp,plan only,0.33,442.911,15.0,4.742,74.25,7.238,6.297,13.535,16.623,14.427,27.791,energy + area shelves + area microgreens
+Seattle,8,summer,grams,exp,plan only,0.261,560.649,15.0,4.602,74.34,7.232,6.303,13.535,16.638,14.442,29.707,energy + area sun_wall + area shelves + area microgreens
+Seattle,8,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Seattle,9,spring_fall,nutrition,low,plan and extra,0.255,289.561,15.0,4.2,66.268,5.987,4.383,10.37,15.266,10.109,25.2,energy + area shelves + area microgreens
+Seattle,9,spring_fall,nutrition,exp,plan and extra,0.329,436.684,15.0,4.2,66.268,5.987,4.383,10.37,15.266,10.109,26.3,energy + area shelves + area microgreens
+Seattle,9,spring_fall,nutrition,high,plan and extra,0.403,597.35,15.0,4.164,65.86,6.012,4.358,10.37,15.196,10.042,25.92,energy + area shelves + area microgreens
+Seattle,9,spring_fall,grams,low,plan and extra,0.201,373.889,15.0,4.5,67.907,5.887,4.483,10.37,15.544,10.375,29.4,energy + area sun_wall + area shelves + area microgreens
+Seattle,9,spring_fall,grams,exp,plan and extra,0.259,541.815,15.0,4.5,67.907,5.887,4.483,10.37,15.544,10.375,29.4,energy + area sun_wall + area shelves + area microgreens
+Seattle,9,spring_fall,grams,high,plan and extra,0.319,753.815,15.0,4.5,67.907,5.887,4.483,10.37,15.544,10.375,29.8,energy + area sun_wall + area shelves + area microgreens
+Seattle,9,spring_fall,nutrition,exp,plan only,0.323,427.764,15.0,4.312,66.522,5.972,4.398,10.37,15.309,10.15,26.482,energy + area shelves + area microgreens
+Seattle,9,spring_fall,grams,exp,plan only,0.254,537.215,15.0,4.5,67.907,5.887,4.483,10.37,15.544,10.375,29.4,energy + area sun_wall + area shelves + area microgreens
+Seattle,9,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Seattle,10,spring_fall,nutrition,low,plan and extra,0.187,219.513,15.0,2.422,31.706,3.016,2.152,5.168,9.39,3.109,17.366,energy + area microgreens
+Seattle,10,spring_fall,nutrition,exp,plan and extra,0.237,304.92,15.0,2.436,31.706,3.016,2.152,5.168,9.39,3.109,17.408,energy + area microgreens
+Seattle,10,spring_fall,nutrition,high,plan and extra,0.297,411.688,15.0,2.481,31.706,3.016,2.152,5.168,9.39,3.109,17.544,energy + area microgreens
+Seattle,10,spring_fall,grams,low,plan and extra,0.174,254.334,15.0,2.436,31.706,3.016,2.152,5.168,9.39,3.109,18.345,energy + area microgreens
+Seattle,10,spring_fall,grams,exp,plan and extra,0.217,360.657,15.0,2.436,31.706,3.016,2.152,5.168,9.39,3.109,18.345,energy + area microgreens
+Seattle,10,spring_fall,grams,high,plan and extra,0.267,498.16,15.0,2.508,31.706,3.016,2.152,5.168,9.39,3.109,18.63,energy + area microgreens
+Seattle,10,spring_fall,nutrition,exp,plan only,0.237,300.456,15.0,2.493,31.706,3.016,2.152,5.168,9.39,3.109,17.58,energy + area microgreens
+Seattle,10,spring_fall,grams,exp,plan only,0.215,360.027,15.0,2.508,31.706,3.016,2.152,5.168,9.39,3.109,18.63,energy + area microgreens
+Seattle,10,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Seattle,11,spring_fall,nutrition,low,plan and extra,,,,,,,,,,,,
+Seattle,11,spring_fall,nutrition,exp,plan and extra,,,,,,,,,,,,
+Seattle,11,spring_fall,nutrition,high,plan and extra,,,,,,,,,,,,
+Seattle,11,spring_fall,grams,low,plan and extra,,,,,,,,,,,,
+Seattle,11,spring_fall,grams,exp,plan and extra,,,,,,,,,,,,
+Seattle,11,spring_fall,grams,high,plan and extra,,,,,,,,,,,,
+Seattle,11,spring_fall,nutrition,exp,plan only,,,,,,,,,,,,
+Seattle,11,spring_fall,grams,exp,plan only,,,,,,,,,,,,
+Seattle,11,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Seattle,12,winter,nutrition,low,plan and extra,,,,,,,,,,,,
+Seattle,12,winter,nutrition,exp,plan and extra,,,,,,,,,,,,
+Seattle,12,winter,nutrition,high,plan and extra,,,,,,,,,,,,
+Seattle,12,winter,grams,low,plan and extra,,,,,,,,,,,,
+Seattle,12,winter,grams,exp,plan and extra,,,,,,,,,,,,
+Seattle,12,winter,grams,high,plan and extra,,,,,,,,,,,,
+Seattle,12,winter,nutrition,exp,plan only,,,,,,,,,,,,
+Seattle,12,winter,grams,exp,plan only,,,,,,,,,,,,
+Seattle,12,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Phoenix,1,winter,nutrition,low,plan and extra,0.285,346.641,15.0,5.441,105.845,8.831,2.933,11.764,21.994,6.251,30.0,energy + care time + area shelves + area microgreens
+Phoenix,1,winter,nutrition,exp,plan and extra,0.364,515.905,15.0,5.417,105.076,8.855,2.909,11.764,21.863,6.191,30.0,energy + care time + area shelves + area microgreens
+Phoenix,1,winter,nutrition,high,plan and extra,0.448,703.122,15.0,5.417,105.076,8.855,2.909,11.764,21.863,6.191,30.0,energy + care time + area shelves + area microgreens
+Phoenix,1,winter,grams,low,plan and extra,0.221,436.964,15.0,4.75,104.167,8.884,2.881,11.764,21.708,6.12,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Phoenix,1,winter,grams,exp,plan and extra,0.288,637.969,15.0,4.75,104.167,8.884,2.881,11.764,21.708,6.12,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Phoenix,1,winter,grams,high,plan and extra,0.368,884.945,15.0,4.75,104.167,8.884,2.881,11.764,21.708,6.12,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Phoenix,1,winter,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,8.445,2.807,11.764,21.312,5.938,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,1,winter,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,8.461,2.818,11.764,21.368,5.964,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,1,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Phoenix,2,winter,nutrition,low,plan and extra,0.293,360.708,15.0,5.644,125.43,11.842,3.059,14.902,25.323,5.906,30.0,energy + care time + area shelves + area root_trays + area microgreens
+Phoenix,2,winter,nutrition,exp,plan and extra,0.373,538.44,15.0,5.417,124.726,11.868,3.034,14.902,25.203,5.864,30.0,energy + care time + area shelves + area microgreens
+Phoenix,2,winter,nutrition,high,plan and extra,0.459,732.532,15.0,5.417,124.726,11.868,3.034,14.902,25.203,5.864,30.0,energy + care time + area shelves + area microgreens
+Phoenix,2,winter,grams,low,plan and extra,0.225,447.016,15.0,5.236,124.889,11.862,3.04,14.902,25.231,5.874,30.0,energy + care time + area shelves + area microgreens
+Phoenix,2,winter,grams,exp,plan and extra,0.294,652.489,15.0,5.236,124.889,11.862,3.04,14.902,25.231,5.874,30.0,energy + care time + area shelves + area microgreens
+Phoenix,2,winter,grams,high,plan and extra,0.373,904.166,15.0,5.23,124.731,11.868,3.034,14.902,25.204,5.865,30.0,energy + care time + area shelves + area microgreens
+Phoenix,2,winter,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.307,2.328,14.902,21.312,4.504,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,2,winter,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.33,2.335,14.902,21.368,4.524,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,2,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Phoenix,3,spring_fall,nutrition,low,plan and extra,0.295,363.549,15.0,5.643,130.33,12.912,3.412,16.324,26.156,6.373,30.0,energy + care time + area shelves + area root_trays + area microgreens
+Phoenix,3,spring_fall,nutrition,exp,plan and extra,0.375,546.771,15.0,5.45,129.812,12.931,3.393,16.324,26.068,6.342,30.0,energy + care time + area shelves + area microgreens
+Phoenix,3,spring_fall,nutrition,high,plan and extra,0.462,743.778,15.0,5.45,129.812,12.931,3.393,16.324,26.068,6.342,30.0,energy + care time + area shelves + area microgreens
+Phoenix,3,spring_fall,grams,low,plan and extra,0.226,449.121,15.0,5.369,129.877,12.929,3.395,16.324,26.079,6.346,30.0,energy + care time + area shelves + area microgreens
+Phoenix,3,spring_fall,grams,exp,plan and extra,0.296,655.638,15.0,5.369,129.877,12.929,3.395,16.324,26.079,6.346,30.0,energy + care time + area shelves + area microgreens
+Phoenix,3,spring_fall,grams,high,plan and extra,0.375,908.727,15.0,5.365,129.795,12.932,3.392,16.324,26.065,6.341,30.0,energy + care time + area shelves + area microgreens
+Phoenix,3,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.815,2.475,16.324,21.312,4.689,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,3,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.842,2.483,16.324,21.368,4.709,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,3,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Phoenix,4,spring_fall,nutrition,low,plan and extra,0.297,372.274,15.0,5.639,140.479,14.39,4.331,20.92,27.881,4.142,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,4,spring_fall,nutrition,exp,plan and extra,0.377,561.516,15.0,5.567,139.6,14.319,4.314,20.92,27.732,4.122,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,4,spring_fall,nutrition,high,plan and extra,0.464,762.859,15.0,5.567,139.6,14.319,4.314,20.92,27.732,4.122,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,4,spring_fall,grams,low,plan and extra,0.229,451.664,15.0,5.6,138.8,14.219,4.299,20.92,27.596,4.104,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,4,spring_fall,grams,exp,plan and extra,0.301,660.51,15.0,5.6,138.8,14.219,4.299,20.92,27.596,4.104,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,4,spring_fall,grams,high,plan and extra,0.364,915.924,15.0,5.783,148.0,15.089,4.472,20.92,29.16,4.31,30.0,care time + area sun_wall + area shelves + area root_trays
+Phoenix,4,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,10.156,3.712,20.92,21.312,3.276,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,4,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,10.187,3.714,20.92,21.368,3.283,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,4,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Phoenix,5,spring_fall,nutrition,low,plan and extra,0.296,369.299,15.0,5.641,136.404,13.759,6.923,20.682,27.189,5.273,30.0,energy + care time + area shelves + area root_trays + area microgreens
+Phoenix,5,spring_fall,nutrition,exp,plan and extra,0.376,557.663,15.0,5.567,136.185,13.763,6.919,20.682,27.152,5.269,30.0,energy + care time + area shelves + area root_trays + area microgreens
+Phoenix,5,spring_fall,nutrition,high,plan and extra,0.463,754.476,15.0,5.497,135.949,13.767,6.914,20.682,27.111,5.265,30.0,energy + care time + area shelves + area microgreens
+Phoenix,5,spring_fall,grams,low,plan and extra,0.228,451.34,15.0,5.53,136.017,13.766,6.916,20.682,27.123,5.266,30.0,energy + care time + area shelves + area microgreens
+Phoenix,5,spring_fall,grams,exp,plan and extra,0.299,659.283,15.0,5.53,136.017,13.766,6.916,20.682,27.123,5.266,30.0,energy + care time + area shelves + area microgreens
+Phoenix,5,spring_fall,grams,high,plan and extra,0.381,913.856,15.0,5.528,136.036,13.766,6.916,20.682,27.126,5.267,30.0,energy + care time + area shelves + area microgreens
+Phoenix,5,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.976,6.394,20.682,21.312,4.689,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,5,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,10.007,6.396,20.682,21.368,4.694,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,5,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Phoenix,6,summer,nutrition,low,plan and extra,0.283,338.84,15.0,5.4,102.946,9.926,10.856,20.783,21.501,6.961,29.276,energy + area shelves + area microgreens
+Phoenix,6,summer,nutrition,exp,plan and extra,0.363,513.908,15.0,5.423,103.036,9.925,10.858,20.783,21.516,6.963,30.0,energy + care time + area shelves + area microgreens
+Phoenix,6,summer,nutrition,high,plan and extra,0.446,700.47,15.0,5.423,103.036,9.925,10.858,20.783,21.516,6.963,30.0,energy + care time + area shelves + area microgreens
+Phoenix,6,summer,grams,low,plan and extra,0.217,432.49,15.0,4.733,99.639,9.967,10.815,20.783,20.939,6.881,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Phoenix,6,summer,grams,exp,plan and extra,0.282,631.142,15.0,4.733,99.639,9.967,10.815,20.783,20.939,6.881,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Phoenix,6,summer,grams,high,plan and extra,0.36,875.921,15.0,4.733,99.639,9.967,10.815,20.783,20.939,6.881,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Phoenix,6,summer,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.709,10.843,20.783,21.312,6.934,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,6,summer,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.738,10.847,20.783,21.368,6.942,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,6,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Phoenix,7,summer,nutrition,low,plan and extra,0.25,283.1,15.0,4.3,63.12,6.197,13.108,19.306,14.73,9.15,25.4,energy + area shelves + area microgreens
+Phoenix,7,summer,nutrition,exp,plan and extra,0.325,417.305,15.0,4.012,62.186,6.22,13.086,19.306,14.572,9.109,25.062,energy + area shelves + area microgreens
+Phoenix,7,summer,nutrition,high,plan and extra,0.399,583.55,15.0,3.899,61.883,6.227,13.078,19.306,14.52,9.095,24.594,energy + area shelves + area microgreens
+Phoenix,7,summer,grams,low,plan and extra,0.2,361.353,15.0,4.5,63.643,6.184,13.121,19.306,14.819,9.173,29.4,energy + area sun_wall + area shelves + area microgreens
+Phoenix,7,summer,grams,exp,plan and extra,0.257,523.053,15.0,4.5,63.643,6.184,13.121,19.306,14.819,9.173,29.4,energy + area sun_wall + area shelves + area microgreens
+Phoenix,7,summer,grams,high,plan and extra,0.313,727.396,15.0,4.1,62.41,6.214,13.091,19.306,14.61,9.119,27.4,energy + area shelves + area microgreens
+Phoenix,7,summer,nutrition,exp,plan only,0.319,411.371,15.0,4.495,63.813,6.18,13.125,19.306,14.848,9.181,26.785,energy + area shelves + area microgreens
+Phoenix,7,summer,grams,exp,plan only,0.253,518.453,15.0,4.5,63.643,6.184,13.121,19.306,14.819,9.173,29.4,energy + area sun_wall + area shelves + area microgreens
+Phoenix,7,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Phoenix,8,summer,nutrition,low,plan and extra,0.24,272.884,15.0,4.014,56.705,5.743,12.195,17.939,13.64,10.149,24.268,energy + area shelves + area microgreens
+Phoenix,8,summer,nutrition,exp,plan and extra,0.315,403.757,15.0,3.968,56.594,5.747,12.192,17.939,13.621,10.141,24.839,energy + area shelves + area microgreens
+Phoenix,8,summer,nutrition,high,plan and extra,0.389,561.294,15.0,3.521,55.519,5.778,12.161,17.939,13.438,10.067,22.906,energy + area shelves + area microgreens
+Phoenix,8,summer,grams,low,plan and extra,0.196,343.839,15.0,4.045,56.782,5.741,12.197,17.939,13.653,10.154,26.673,energy + area shelves + area microgreens
+Phoenix,8,summer,grams,exp,plan and extra,0.25,496.676,15.0,4.045,56.782,5.741,12.197,17.939,13.653,10.154,26.673,energy + area shelves + area microgreens
+Phoenix,8,summer,grams,high,plan and extra,0.308,692.556,15.0,4.1,56.913,5.737,12.201,17.939,13.675,10.163,27.4,energy + area shelves + area microgreens
+Phoenix,8,summer,nutrition,exp,plan only,0.313,398.421,15.0,4.093,56.896,5.738,12.201,17.939,13.672,10.162,25.465,energy + area shelves + area microgreens
+Phoenix,8,summer,grams,exp,plan only,0.248,492.36,15.0,4.149,57.031,5.734,12.205,17.939,13.695,10.171,27.292,energy + area shelves + area microgreens
+Phoenix,8,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Phoenix,9,spring_fall,nutrition,low,plan and extra,0.27,312.353,15.0,4.3,80.923,8.363,9.731,18.094,17.757,9.404,25.844,energy + area shelves + area microgreens
+Phoenix,9,spring_fall,nutrition,exp,plan and extra,0.345,471.91,15.0,4.749,81.703,8.343,9.752,18.094,17.889,9.446,27.947,energy + area shelves + area microgreens
+Phoenix,9,spring_fall,nutrition,high,plan and extra,0.423,640.751,15.0,5.101,82.313,8.326,9.768,18.094,17.993,9.479,29.002,energy + area shelves + area microgreens
+Phoenix,9,spring_fall,grams,low,plan and extra,0.212,407.391,15.0,4.7,81.857,8.338,9.756,18.094,17.916,9.454,29.9,energy + area sun_wall + area shelves + area microgreens
+Phoenix,9,spring_fall,grams,exp,plan and extra,0.274,593.218,15.0,4.7,81.857,8.338,9.756,18.094,17.916,9.454,29.9,energy + area sun_wall + area shelves + area microgreens
+Phoenix,9,spring_fall,grams,high,plan and extra,0.345,823.621,15.0,4.7,81.857,8.338,9.756,18.094,17.916,9.454,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Phoenix,9,spring_fall,nutrition,exp,plan only,0.337,459.049,15.0,5.199,82.484,8.322,9.773,18.094,18.022,9.488,29.185,energy + area shelves + area microgreens
+Phoenix,9,spring_fall,grams,exp,plan only,0.269,573.561,15.0,4.864,82.137,8.331,9.763,18.094,17.963,9.47,30.0,energy + care time + area shelves + area microgreens
+Phoenix,9,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Phoenix,10,spring_fall,nutrition,low,plan and extra,0.291,357.896,15.0,5.497,115.983,11.758,6.08,17.838,23.717,6.43,30.0,energy + care time + area shelves + area microgreens
+Phoenix,10,spring_fall,nutrition,exp,plan and extra,0.369,526.295,15.0,5.417,115.73,11.766,6.072,17.838,23.674,6.421,30.0,energy + care time + area shelves + area microgreens
+Phoenix,10,spring_fall,nutrition,high,plan and extra,0.454,716.924,15.0,5.417,115.73,11.766,6.072,17.838,23.674,6.421,30.0,energy + care time + area shelves + area microgreens
+Phoenix,10,spring_fall,grams,low,plan and extra,0.222,443.111,15.0,4.989,115.636,11.769,6.069,17.838,23.658,6.417,30.0,energy + care time + area shelves + area microgreens
+Phoenix,10,spring_fall,grams,exp,plan and extra,0.29,646.646,15.0,4.989,115.636,11.769,6.069,17.838,23.658,6.417,30.0,energy + care time + area shelves + area microgreens
+Phoenix,10,spring_fall,grams,high,plan and extra,0.368,895.899,15.0,4.985,115.552,11.771,6.066,17.838,23.644,6.414,30.0,energy + care time + area shelves + area microgreens
+Phoenix,10,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,10.213,5.794,17.838,21.312,5.912,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,10,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,10.243,5.798,17.838,21.368,5.925,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,10,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Phoenix,11,spring_fall,nutrition,low,plan and extra,0.288,351.681,15.0,5.5,111.33,10.748,2.759,13.507,22.926,5.067,30.0,energy + care time + area shelves + area microgreens
+Phoenix,11,spring_fall,nutrition,exp,plan and extra,0.367,521.462,15.0,5.417,110.956,10.761,2.746,13.507,22.863,5.047,30.0,energy + care time + area shelves + area microgreens
+Phoenix,11,spring_fall,nutrition,high,plan and extra,0.451,710.53,15.0,5.417,110.956,10.761,2.746,13.507,22.863,5.047,30.0,energy + care time + area shelves + area microgreens
+Phoenix,11,spring_fall,grams,low,plan and extra,0.223,440.851,15.0,4.86,110.616,10.773,2.734,13.507,22.805,5.028,30.0,energy + care time + area shelves + area microgreens
+Phoenix,11,spring_fall,grams,exp,plan and extra,0.288,643.28,15.0,4.9,110.715,10.77,2.738,13.507,22.822,5.034,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Phoenix,11,spring_fall,grams,high,plan and extra,0.365,891.394,15.0,4.852,110.55,10.776,2.732,13.507,22.794,5.025,30.0,energy + care time + area shelves + area microgreens
+Phoenix,11,spring_fall,nutrition,exp,plan only,0.351,500.084,15.0,5.567,101.833,9.725,2.551,13.507,21.312,4.548,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,11,spring_fall,grams,exp,plan only,0.28,588.556,15.0,5.583,102.167,9.751,2.558,13.507,21.368,4.567,30.0,care time + area shelves + area root_trays + area microgreens
+Phoenix,11,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Phoenix,12,winter,nutrition,low,plan and extra,0.28,343.346,15.0,5.066,98.393,9.07,2.18,11.25,20.727,4.64,29.603,energy + area sun_wall + area shelves + area microgreens
+Phoenix,12,winter,nutrition,exp,plan and extra,0.359,502.847,15.0,5.417,98.114,9.077,2.173,11.25,20.679,4.622,30.0,energy + care time + area shelves + area microgreens
+Phoenix,12,winter,nutrition,high,plan and extra,0.441,682.848,15.0,5.417,98.114,9.077,2.173,11.25,20.679,4.622,30.0,energy + care time + area shelves + area microgreens
+Phoenix,12,winter,grams,low,plan and extra,0.216,429.771,15.0,4.733,97.507,9.092,2.158,11.25,20.576,4.584,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Phoenix,12,winter,grams,exp,plan and extra,0.281,627.058,15.0,4.733,97.507,9.092,2.158,11.25,20.576,4.584,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Phoenix,12,winter,grams,high,plan and extra,0.359,870.665,15.0,4.733,97.507,9.092,2.158,11.25,20.576,4.584,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Phoenix,12,winter,nutrition,exp,plan only,0.35,490.5,15.0,5.478,98.225,9.075,2.176,11.25,20.698,4.629,30.0,energy + care time + area shelves + area microgreens
+Phoenix,12,winter,grams,exp,plan only,0.276,586.23,15.0,5.458,98.475,9.068,2.182,11.25,20.741,4.645,30.0,energy + care time + area shelves + area microgreens
+Phoenix,12,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Atlanta,1,winter,nutrition,low,plan and extra,0.239,270.863,15.0,4.099,56.686,4.257,3.548,7.805,13.637,5.497,24.796,energy + area shelves + area microgreens
+Atlanta,1,winter,nutrition,exp,plan and extra,0.311,402.223,15.0,4.062,56.33,4.265,3.54,7.805,13.576,5.452,25.51,energy + area shelves + area microgreens
+Atlanta,1,winter,nutrition,high,plan and extra,0.379,551.666,15.0,3.902,54.325,4.311,3.494,7.805,13.235,5.199,24.808,energy + area shelves + area microgreens
+Atlanta,1,winter,grams,low,plan and extra,0.193,348.633,15.0,4.328,60.088,4.134,3.671,7.805,14.215,5.927,28.883,energy + area sun_wall + area microgreens
+Atlanta,1,winter,grams,exp,plan and extra,0.246,503.675,15.0,4.328,60.088,4.134,3.671,7.805,14.215,5.927,28.883,energy + area sun_wall + area microgreens
+Atlanta,1,winter,grams,high,plan and extra,0.308,698.489,15.0,4.328,60.088,4.134,3.671,7.805,14.215,5.927,28.938,energy + area sun_wall + area microgreens
+Atlanta,1,winter,nutrition,exp,plan only,0.311,400.006,15.0,4.1,56.686,4.257,3.548,7.805,13.637,5.497,25.7,energy + area shelves + area microgreens
+Atlanta,1,winter,grams,exp,plan only,0.245,500.395,15.0,4.399,60.088,4.134,3.671,7.805,14.215,5.927,29.097,energy + area sun_wall + area microgreens
+Atlanta,1,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Atlanta,2,winter,nutrition,low,plan and extra,0.247,280.382,15.0,4.3,61.61,5.088,3.537,8.626,14.474,7.223,25.4,energy + area shelves + area microgreens
+Atlanta,2,winter,nutrition,exp,plan and extra,0.321,416.051,15.0,4.2,61.262,5.098,3.528,8.626,14.415,7.177,26.0,energy + area shelves + area microgreens
+Atlanta,2,winter,nutrition,high,plan and extra,0.392,574.038,15.0,3.962,59.533,5.146,3.479,8.626,14.121,6.948,25.111,energy + area shelves + area microgreens
+Atlanta,2,winter,grams,low,plan and extra,0.2,361.879,15.0,4.5,63.822,5.027,3.599,8.626,14.85,7.516,29.4,energy + area sun_wall + area shelves + area microgreens
+Atlanta,2,winter,grams,exp,plan and extra,0.257,523.841,15.0,4.5,63.822,5.027,3.599,8.626,14.85,7.516,29.4,energy + area sun_wall + area shelves + area microgreens
+Atlanta,2,winter,grams,high,plan and extra,0.316,728.121,15.0,4.5,63.822,5.027,3.599,8.626,14.85,7.516,29.8,energy + area sun_wall + area shelves + area microgreens
+Atlanta,2,winter,nutrition,exp,plan only,0.318,414.469,15.0,4.469,62.842,5.054,3.572,8.626,14.683,7.386,27.217,energy + area shelves + area microgreens
+Atlanta,2,winter,grams,exp,plan only,0.253,519.241,15.0,4.5,63.822,5.027,3.599,8.626,14.85,7.516,29.4,energy + area sun_wall + area shelves + area microgreens
+Atlanta,2,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Atlanta,3,spring_fall,nutrition,low,plan and extra,0.271,314.705,15.0,4.3,82.57,7.842,4.216,12.058,18.037,10.076,25.904,energy + area shelves + area microgreens
+Atlanta,3,spring_fall,nutrition,exp,plan and extra,0.347,476.373,15.0,4.888,84.106,7.756,4.302,12.058,18.298,10.281,28.364,energy + area shelves + area microgreens
+Atlanta,3,spring_fall,nutrition,high,plan and extra,0.426,647.674,15.0,5.253,85.061,7.702,4.355,12.058,18.46,10.409,29.46,energy + area shelves + area microgreens
+Atlanta,3,spring_fall,grams,low,plan and extra,0.213,411.346,15.0,4.7,84.334,7.743,4.315,12.058,18.337,10.311,29.9,energy + area sun_wall + area shelves + area microgreens
+Atlanta,3,spring_fall,grams,exp,plan and extra,0.277,599.322,15.0,4.733,84.421,7.738,4.32,12.058,18.352,10.323,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Atlanta,3,spring_fall,grams,high,plan and extra,0.35,832.254,15.0,4.7,84.334,7.743,4.315,12.058,18.337,10.311,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Atlanta,3,spring_fall,nutrition,exp,plan only,0.34,464.632,15.0,5.357,85.332,7.687,4.371,12.058,18.506,10.445,29.667,energy + area shelves + area microgreens
+Atlanta,3,spring_fall,grams,exp,plan only,0.27,575.721,15.0,4.965,84.923,7.71,4.348,12.058,18.437,10.39,30.0,energy + care time + area shelves + area microgreens
+Atlanta,3,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Atlanta,4,spring_fall,nutrition,low,plan and extra,0.27,311.81,15.0,4.3,80.544,8.102,5.561,13.663,17.692,13.213,25.83,energy + area shelves + area microgreens
+Atlanta,4,spring_fall,nutrition,exp,plan and extra,0.344,471.615,15.0,4.74,81.544,8.042,5.621,13.663,17.863,13.362,27.92,energy + area shelves + area microgreens
+Atlanta,4,spring_fall,nutrition,high,plan and extra,0.423,634.853,15.0,5.026,82.088,8.009,5.654,13.663,17.955,13.443,28.029,energy + area shelves + area microgreens
+Atlanta,4,spring_fall,grams,low,plan and extra,0.211,406.861,15.0,4.7,81.567,8.04,5.623,13.663,17.866,13.365,29.9,energy + area sun_wall + area shelves + area microgreens
+Atlanta,4,spring_fall,grams,exp,plan and extra,0.273,592.399,15.0,4.7,81.567,8.04,5.623,13.663,17.866,13.365,29.9,energy + area sun_wall + area shelves + area microgreens
+Atlanta,4,spring_fall,grams,high,plan and extra,0.345,822.439,15.0,4.7,81.567,8.04,5.623,13.663,17.866,13.365,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Atlanta,4,spring_fall,nutrition,exp,plan only,0.338,459.284,15.0,5.206,82.604,7.978,5.685,13.663,18.043,13.52,29.205,energy + area shelves + area microgreens
+Atlanta,4,spring_fall,grams,exp,plan only,0.269,573.394,15.0,4.856,81.922,8.019,5.644,13.663,17.927,13.418,30.0,energy + care time + area shelves + area microgreens
+Atlanta,4,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Atlanta,5,spring_fall,nutrition,low,plan and extra,0.239,271.756,15.0,3.972,56.078,5.637,6.375,12.012,13.533,14.055,24.059,energy + area shelves + area microgreens
+Atlanta,5,spring_fall,nutrition,exp,plan and extra,0.314,402.426,15.0,3.972,56.078,5.637,6.375,12.012,13.533,14.055,24.855,energy + area shelves + area microgreens
+Atlanta,5,spring_fall,nutrition,high,plan and extra,0.389,559.038,15.0,3.445,54.968,5.71,6.302,12.012,13.345,13.87,22.523,energy + area shelves + area microgreens
+Atlanta,5,spring_fall,grams,low,plan and extra,0.196,342.225,15.0,4.003,56.149,5.633,6.379,12.012,13.545,14.067,26.42,energy + area shelves + area microgreens
+Atlanta,5,spring_fall,grams,exp,plan and extra,0.249,494.252,15.0,4.003,56.149,5.633,6.379,12.012,13.545,14.067,26.42,energy + area shelves + area microgreens
+Atlanta,5,spring_fall,grams,high,plan and extra,0.307,688.459,15.0,4.058,56.263,5.625,6.387,12.012,13.565,14.086,27.145,energy + area shelves + area microgreens
+Atlanta,5,spring_fall,nutrition,exp,plan only,0.312,396.186,15.0,4.049,56.241,5.626,6.385,12.012,13.561,14.082,25.224,energy + area shelves + area microgreens
+Atlanta,5,spring_fall,grams,exp,plan only,0.247,489.797,15.0,4.104,56.361,5.619,6.393,12.012,13.581,14.102,27.025,energy + area shelves + area microgreens
+Atlanta,5,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Atlanta,6,summer,nutrition,low,plan and extra,0.236,268.839,15.0,3.864,54.457,5.461,8.486,13.948,13.258,15.877,23.519,energy + area shelves + area microgreens
+Atlanta,6,summer,nutrition,exp,plan and extra,0.31,395.482,15.0,3.864,54.457,5.461,8.486,13.948,13.258,15.877,24.189,energy + area shelves + area microgreens
+Atlanta,6,summer,nutrition,high,plan and extra,0.386,552.517,15.0,3.38,53.369,5.534,8.414,13.948,13.073,15.696,22.169,energy + area shelves + area microgreens
+Atlanta,6,summer,grams,low,plan and extra,0.195,337.727,15.0,3.989,54.739,5.443,8.505,13.948,13.306,15.924,26.335,energy + area shelves + area microgreens
+Atlanta,6,summer,grams,exp,plan and extra,0.247,487.261,15.0,3.926,54.597,5.452,8.496,13.948,13.282,15.9,25.959,energy + area shelves + area microgreens
+Atlanta,6,summer,grams,high,plan and extra,0.31,678.608,15.0,3.958,54.668,5.447,8.5,13.948,13.294,15.912,26.347,energy + area shelves + area microgreens
+Atlanta,6,summer,nutrition,exp,plan only,0.308,389.298,15.0,3.942,54.633,5.45,8.498,13.948,13.288,15.906,24.564,energy + area shelves + area microgreens
+Atlanta,6,summer,grams,exp,plan only,0.243,483.418,15.0,4.0,54.763,5.441,8.506,13.948,13.31,15.928,26.4,energy + area shelves + area microgreens
+Atlanta,6,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Atlanta,7,summer,nutrition,low,plan and extra,0.216,243.192,15.0,3.009,41.641,4.397,9.339,13.737,11.079,15.306,19.047,energy + area shelves + area microgreens
+Atlanta,7,summer,nutrition,exp,plan and extra,0.281,343.301,15.0,3.009,41.641,4.397,9.339,13.737,11.079,15.306,19.047,energy + area shelves + area microgreens
+Atlanta,7,summer,nutrition,high,plan and extra,0.357,490.32,15.0,3.1,41.837,4.385,9.352,13.737,11.112,15.338,20.366,energy + area shelves + area microgreens
+Atlanta,7,summer,grams,low,plan and extra,0.188,300.108,15.0,3.134,41.914,4.38,9.357,13.737,11.125,15.351,21.305,energy + area shelves + area microgreens
+Atlanta,7,summer,grams,exp,plan and extra,0.239,430.877,15.0,3.103,41.846,4.384,9.353,13.737,11.114,15.34,21.118,energy + area shelves + area microgreens
+Atlanta,7,summer,grams,high,plan and extra,0.303,597.958,15.0,3.103,41.846,4.384,9.353,13.737,11.114,15.34,21.218,energy + area shelves + area microgreens
+Atlanta,7,summer,nutrition,exp,plan only,0.28,340.485,15.0,3.1,41.837,4.385,9.352,13.737,11.112,15.338,19.7,energy + area shelves + area microgreens
+Atlanta,7,summer,grams,exp,plan only,0.235,427.018,15.0,3.181,42.015,4.373,9.364,13.737,11.142,15.367,21.586,energy + area shelves + area microgreens
+Atlanta,7,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Atlanta,8,summer,nutrition,low,plan and extra,0.226,257.451,15.0,3.442,48.13,4.996,8.548,13.544,12.182,14.797,21.41,energy + area shelves + area microgreens
+Atlanta,8,summer,nutrition,exp,plan and extra,0.297,368.377,15.0,3.442,48.13,4.996,8.548,13.544,12.182,14.797,21.59,energy + area shelves + area microgreens
+Atlanta,8,summer,nutrition,high,plan and extra,0.377,520.07,15.0,3.1,47.487,5.039,8.505,13.544,12.073,14.692,20.5,energy + area shelves + area microgreens
+Atlanta,8,summer,grams,low,plan and extra,0.19,319.129,15.0,3.55,48.352,4.981,8.563,13.544,12.22,14.833,23.801,energy + area shelves + area microgreens
+Atlanta,8,summer,grams,exp,plan and extra,0.244,459.402,15.0,3.504,48.266,4.987,8.557,13.544,12.205,14.819,23.426,energy + area shelves + area microgreens
+Atlanta,8,summer,grams,high,plan and extra,0.307,638.7,15.0,3.535,48.323,4.983,8.561,13.544,12.215,14.828,23.809,energy + area shelves + area microgreens
+Atlanta,8,summer,nutrition,exp,plan only,0.295,362.051,15.0,3.518,48.274,4.987,8.557,13.544,12.207,14.82,21.951,energy + area shelves + area microgreens
+Atlanta,8,summer,grams,exp,plan only,0.24,455.433,15.0,3.581,48.409,4.978,8.566,13.544,12.23,14.842,23.884,energy + area shelves + area microgreens
+Atlanta,8,summer,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Atlanta,9,spring_fall,nutrition,low,plan and extra,0.232,264.44,15.0,3.701,52.013,5.342,6.468,11.81,12.842,12.035,22.704,energy + area shelves + area microgreens
+Atlanta,9,spring_fall,nutrition,exp,plan and extra,0.305,385.011,15.0,3.701,52.013,5.342,6.468,11.81,12.842,12.035,23.185,energy + area shelves + area microgreens
+Atlanta,9,spring_fall,nutrition,high,plan and extra,0.383,537.683,15.0,3.186,50.918,5.393,6.417,11.81,12.656,11.856,21.056,energy + area shelves + area microgreens
+Atlanta,9,spring_fall,grams,low,plan and extra,0.191,330.79,15.0,3.83,52.35,5.326,6.484,11.81,12.899,12.091,25.48,energy + area shelves + area microgreens
+Atlanta,9,spring_fall,grams,exp,plan and extra,0.243,476.802,15.0,3.799,52.284,5.329,6.481,11.81,12.888,12.08,25.293,energy + area shelves + area microgreens
+Atlanta,9,spring_fall,grams,high,plan and extra,0.309,663.61,15.0,3.799,52.284,5.329,6.481,11.81,12.888,12.08,25.393,energy + area shelves + area microgreens
+Atlanta,9,spring_fall,nutrition,exp,plan only,0.303,378.78,15.0,3.779,52.179,5.334,6.476,11.81,12.87,12.062,23.555,energy + area shelves + area microgreens
+Atlanta,9,spring_fall,grams,exp,plan only,0.239,472.93,15.0,3.877,52.449,5.322,6.488,11.81,12.916,12.107,25.76,energy + area shelves + area microgreens
+Atlanta,9,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Atlanta,10,spring_fall,nutrition,low,plan and extra,0.272,316.854,15.0,4.3,84.075,8.297,4.742,13.039,18.293,10.965,25.958,energy + area shelves + area microgreens
+Atlanta,10,spring_fall,nutrition,exp,plan and extra,0.348,478.286,15.0,4.948,85.137,8.236,4.804,13.039,18.473,11.105,28.543,energy + area shelves + area microgreens
+Atlanta,10,spring_fall,nutrition,high,plan and extra,0.427,649.275,15.0,5.289,85.696,8.203,4.836,13.039,18.568,11.179,29.566,energy + area shelves + area microgreens
+Atlanta,10,spring_fall,grams,low,plan and extra,0.214,412.967,15.0,4.7,85.436,8.218,4.821,13.039,18.524,11.145,29.9,energy + area sun_wall + area shelves + area microgreens
+Atlanta,10,spring_fall,grams,exp,plan and extra,0.277,601.743,15.0,4.7,85.436,8.218,4.821,13.039,18.524,11.145,29.9,energy + area sun_wall + area shelves + area microgreens
+Atlanta,10,spring_fall,grams,high,plan and extra,0.35,835.722,15.0,4.7,85.436,8.218,4.821,13.039,18.524,11.145,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Atlanta,10,spring_fall,nutrition,exp,plan only,0.341,465.659,15.0,5.386,85.856,8.194,4.845,13.039,18.596,11.2,29.756,energy + area shelves + area microgreens
+Atlanta,10,spring_fall,grams,exp,plan only,0.271,576.396,15.0,4.997,85.794,8.198,4.842,13.039,18.585,11.192,30.0,energy + care time + area shelves + area microgreens
+Atlanta,10,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Atlanta,11,spring_fall,nutrition,low,plan and extra,0.258,291.97,15.0,4.3,68.335,5.95,3.447,9.397,15.617,7.824,25.4,energy + area shelves + area microgreens
+Atlanta,11,spring_fall,nutrition,exp,plan and extra,0.331,441.953,15.0,4.3,68.335,5.95,3.447,9.397,15.617,7.824,26.586,energy + area shelves + area microgreens
+Atlanta,11,spring_fall,nutrition,high,plan and extra,0.406,605.764,15.0,4.329,68.43,5.947,3.45,9.397,15.633,7.836,26.688,energy + area shelves + area microgreens
+Atlanta,11,spring_fall,grams,low,plan and extra,0.202,381.036,15.0,4.5,70.407,5.894,3.504,9.397,15.969,8.088,29.4,energy + area sun_wall + area shelves + area microgreens
+Atlanta,11,spring_fall,grams,exp,plan and extra,0.261,552.575,15.0,4.5,70.407,5.894,3.504,9.397,15.969,8.088,29.4,energy + area sun_wall + area shelves + area microgreens
+Atlanta,11,spring_fall,grams,high,plan and extra,0.322,769.19,15.0,4.5,70.407,5.894,3.504,9.397,15.969,8.088,29.8,energy + area sun_wall + area shelves + area microgreens
+Atlanta,11,spring_fall,nutrition,exp,plan only,0.325,424.096,15.0,4.698,69.623,5.915,3.482,9.397,15.836,7.988,27.395,energy + area shelves + area microgreens
+Atlanta,11,spring_fall,grams,exp,plan only,0.257,547.452,15.0,4.6,70.731,5.885,3.512,9.397,16.024,8.129,29.7,energy + area sun_wall + area shelves + area microgreens
+Atlanta,11,spring_fall,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,
+Atlanta,12,winter,nutrition,low,plan and extra,0.224,257.099,15.0,3.778,51.79,3.825,3.177,7.002,12.804,5.006,23.634,energy + area microgreens
+Atlanta,12,winter,nutrition,exp,plan and extra,0.291,376.718,15.0,3.764,51.79,3.825,3.177,7.002,12.804,5.006,24.296,energy + area microgreens
+Atlanta,12,winter,nutrition,high,plan and extra,0.362,507.218,15.0,3.262,44.371,3.994,3.008,7.002,11.543,4.072,21.511,energy + area shelves + area microgreens
+Atlanta,12,winter,grams,low,plan and extra,0.184,324.205,15.0,4.017,55.332,3.745,3.257,7.002,13.407,5.451,27.666,energy + area sun_wall + area microgreens
+Atlanta,12,winter,grams,exp,plan and extra,0.232,465.666,15.0,4.017,55.332,3.745,3.257,7.002,13.407,5.451,27.666,energy + area sun_wall + area microgreens
+Atlanta,12,winter,grams,high,plan and extra,0.288,644.987,15.0,4.088,55.332,3.745,3.257,7.002,13.407,5.451,27.952,energy + area sun_wall + area microgreens
+Atlanta,12,winter,nutrition,exp,plan only,0.291,371.941,15.0,3.821,51.79,3.825,3.177,7.002,12.804,5.006,24.452,energy + area microgreens
+Atlanta,12,winter,grams,exp,plan only,0.23,465.036,15.0,4.088,55.332,3.745,3.257,7.002,13.407,5.451,27.952,energy + area sun_wall + area microgreens
+Atlanta,12,winter,nutrition with 800 g,exp,plan and extra,,,,,,,,,,,,

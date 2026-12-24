@@ -9,9 +9,9 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 6
 - Floor plan B, front bath (DEC-013, DEC-014): everything fits, see `reports/gate-1/layout.md`.
 - **Likely weight 4,280 kg (9,436 lb), margin 5.6%, 198 kg short of the 10% rule.** The 21 small items that were in no budget line are now a line of their own (272 kg), so this is the full count. Before the weight study it was 4,518 kg (DEC-016). Odds of keeping 10%: 0 to 11%. Odds of staying under the cap: 73 to 94%. Nothing has been weighed.
 - Axles 5.62 m behind the ball for a planned 1,060 lb on the hitch. The mount reaches from 5.53 to 5.83 m. Set it after weighing.
-- Food at most about 660 g/day in the best months with the garden vented, 630 to 650 with its water kept, against 800. More shelves do not close the gap while the water is kept; more solar power would be needed. Over a year 408 to 543 g/day if the plants' water is kept, 447 to 626 if not.
-- Daylight passes in the model with a wide margin. Humidity passes only if the interior stores moisture as assumed. Sway passes at the 88 km/h design speed; at 105 km/h it is not secure.
-- Winter power falls short in Minneapolis and Seattle. A cooling failure in summer is dangerous.
+- Food at most about 660 g/day in the best months with the garden vented, 650 with its water kept, against 800. More shelves do not close the gap while the water is kept; more solar power would be needed. Over a year 454 to 592 g/day if the plants' water is kept, 463 to 619 if not.
+- Daylight passes in the model with a wide margin. Humidity passes only with steam extraction and if the interior stores moisture as assumed. Sway passes at the 88 km/h design speed; at 105 km/h it is not secure.
+- Winter power falls short in Minneapolis and Seattle, by up to 9 kWh/day. A cooling failure in summer is dangerous, and a heating failure in deep cold freezes the house. A backup heater is needed and not yet weighed.
 - Nothing has been built or measured.
 
 ## Standing instruction from the owner
@@ -26,8 +26,9 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 6
 ## Next
 
 1. **Owner: may the truck carry the ground panels (133 kg)?** Until then they ride in the house. The last 50 to 65 kg would still be missing, and the chassis has nothing left to give: see the options in `reports/gate-1/weight-savings.md`.
-2. Chassis: corrections from its second review, the axle mount and the joints, then a trailer engineer's review (contact needs the owner's yes). Rerun heat, moisture and crops with this floor plan.
-3. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
+2. Chassis: corrections from its second review, the axle mount and the joints, then a trailer engineer's review (contact needs the owner's yes).
+3. Choose a backup heater, and make room for 30 mm of foam around the boxes under the floor.
+4. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
 
 ## Weight savings (2026-12-24)
 
@@ -76,18 +77,19 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 6
 - **Files:** `reports/gate-1/`, `garden/`, `sim/daylight/`, `sim/roof/`. Checked by a separate reviewer, 11 findings, then again after the corrections, 12 findings. All acted on or stated in the reports.
 - **Unproven:** every yield, care time and layout dimension.
 
-## Gate 1, job 2: heat, moisture and water (2026-12-24)
+## Gate 1, job 2: heat, moisture and water (rerun on floor plan B, 2026-12-24)
 
-- **Choice (DEC-007):** a closed garden, a plain dehumidifier, a mini-split and a damper. It catches about 18 L/day. A 200 L fill lasts 3.3 days, against 2.8 with the brief's way of venting.
-- **Humidity (SYS-004):** in the band 95 to 99% of hours in all five cities if the interior stores moisture as assumed. With a third of that storage and the best controls tried, 91 to 98%, so not proven.
-- **Electricity limits the garden.** Full growing needs 25 to 30 kWh/day. Atlanta must rest crops all year. Minneapolis and Seattle are short in deep winter even in winter mode.
-- **Tanks, no reuse:** the 60 L waste tank fills first, in 2.7 days. It needs about 75 to 80 L.
-- **Drying size:** 36 L/day and 2.4 L an hour, with 3.5 kW of cooling at the coil. The shared file now says 36.
-- **More growing area later:** about 2.5 kWh/day per extra square meter of shelves; its water is nearly all caught.
-- **Body width:** results are for 2,420 mm, the width the owner chose (DEC-004), and for the 2 m² skylight with five roof panels (DEC-006). 2,550 mm gives nearly the same.
-- **Safety:** if the cooling fails in July, rooms could reach about 41 °C in Atlanta and 50 °C in Phoenix.
-- **Files:** `reports/gate-1/2-moisture-heat-water.md`, `sim/moisture/`, `tests/test_moisture.py`.
-- **Checked:** by a separate reviewer, 12 findings, all acted on or stated; not reviewed again after the corrections. Building part cross-checked in EnergyPlus.
+- **Choice (DEC-007) stands:** a closed garden, a plain dehumidifier, a mini-split and a damper. It catches about 18 L/day. A 200 L fill lasts 3.3 days, against 2.8 with the brief's way of venting.
+- **New musts:** extraction at the shower and stove, and a backup heater that does not depend on the mini-split.
+- **Humidity (SYS-004):** 96 to 99.9% of hours in the band with extraction, if the interior stores moisture as assumed; without extraction Atlanta and Minneapolis fail. With a third of that storage only Seattle passes, so not proven.
+- **Electricity limits the garden.** Full growing needs 26 to 30 kWh/day, 0.7 more than before the floor plan. Atlanta must rest crops all year by whole steps. Winter mode is short by up to 9.2 kWh/day in Minneapolis and 5.9 in Seattle.
+- **What the plan changed:** the vented inverter bay takes its heat outdoors, bay and wheel covers leak heat, and the battery and tanks under the floor need up to 1.4 kWh/day of frost heating in a Minneapolis January.
+- **Food:** keeping the plants' water costs 9 to 27 g/day over the year, not 33 to 120. The old crop program overcharged drying in warm months.
+- **Drying size:** 36 L/day and 2.4 L an hour, with 3.5 kW of cooling at the coil, unchanged.
+- **Tanks, no reuse:** the 80 L waste tank lasts 3.6 days, or 2.7 if spare coil water goes into it.
+- **Safety:** with the mini-split lost, rooms peak near 41 °C in Atlanta and 49 °C in Phoenix in July, and fall to about -10 °C in Minneapolis in January.
+- **Files:** `reports/gate-1/2-moisture-heat-water.md`, `reports/gate-1/1a-crop-plan.md`, `sim/moisture/`, `garden/`, `tests/test_moisture.py`. `params/th01.yaml` was not touched; proposed values are at the end of the report.
+- **Checked:** by a separate reviewer, 10 findings, acted on or stated; the corrections were tested, not reviewed again. Building part cross-checked in EnergyPlus.
 - **Unproven:** plant water use, moisture storage, every machine efficiency, all controls. No physical test.
 
 ## Gate 1, job 4: legal path (2026-12-24)

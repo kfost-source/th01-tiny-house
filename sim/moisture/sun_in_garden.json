@@ -1,0 +1,24 @@
+{
+ "garden window": {
+  "Denver year": 0.885,
+  "Denver summer": 0.884,
+  "Denver winter": 0.882,
+  "Seattle year": 0.883,
+  "Seattle summer": 0.89,
+  "Seattle winter": 0.876,
+  "Atlanta year": 0.883,
+  "Atlanta summer": 0.874,
+  "Atlanta winter": 0.885
+ },
+ "sky": {
+  "Denver year": 0.304,
+  "Denver summer": 0.331,
+  "Denver winter": 0.299,
+  "Seattle year": 0.292,
+  "Seattle summer": 0.275,
+  "Seattle winter": 0.343,
+  "Atlanta year": 0.337,
+  "Atlanta summer": 0.399,
+  "Atlanta winter": 0.294
+ }
+}

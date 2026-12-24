@@ -17,7 +17,7 @@ All are open. None may be closed without evidence and, where marked, a licensed 
 | HZ-11 | Scalding | Occupants | Mixing valve that limits temperature | Yes, plumber |
 | HZ-12 | Food poisoning from sprouts, or eating potato and tomato leaves | Occupants | Hygiene plan, plant labels | No |
 | HZ-13 | Mold and mushroom spores | Occupants | Humidity control, sealed chamber under suction | No |
-| HZ-14 | Overheating with nobody able to act. With cooling lost in July, rooms reach about 41 to 50 °C by model | Occupants, pets | Alarm, windows and vents that open by themselves, shades that fail safe | No |
+| HZ-14 | Overheating with nobody able to act. With cooling lost in July, rooms peak at about 41 to 49 °C by model | Occupants, pets | Alarm, windows and vents that open by themselves, shades that fail safe | No |
 | HZ-15 | Towing away while water tanks are full | Road users | Departure check with axle scales | Yes, trailer engineer |
 | HZ-16 | Fold-out panels (16 to 19 m²) fail in wind while parked | Occupants, bystanders | Wind limit, automatic stow, two fixings each | Yes, structural |
 | HZ-17 | Ultraviolet lamp exposure | Occupants, technicians | Lamp off when any cover opens | No |
@@ -29,3 +29,4 @@ All are open. None may be closed without evidence and, where marked, a licensed 
 | HZ-24 | Stack of ground panels blocks the aisle, or shifts on the road | Occupants, road users | Straps with two fixings, outside storage when parked | Yes, structural |
 | HZ-25 | Hitch overloaded by water or cargo at the front | Road users | Departure check blocks above 1,100 lb as well as below 10% | Yes, trailer engineer |
 | HZ-22 | Garden damper stuck open in frost, freezing pipes and plants | Occupants | Outdoor temperature lock, freeze alarm | No |
+| HZ-26 | Heating lost in deep cold: with the mini-split down in a Minneapolis January, rooms average about 8 °C and fall to about -10 °C by model | Occupants, water system, plants | Backup heater that does not need the mini-split or the battery, freeze alarm, drain-down plan | Yes, heating |

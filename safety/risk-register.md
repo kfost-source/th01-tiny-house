@@ -5,7 +5,7 @@ Likelihood and harm run from 1 to 5 and are ASSUMED. Ranked by their product.
 | Rank | Risk | L | H | Score | First action | Owner role |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Mass grows past the 10,000 lb cap, or past what the truck may carry on its hitch | 4 | 5 | 20 | Hold every line to its budget; open the truck manuals | Chief engineer, chassis |
-| 2 | Garden humidity causes mold or wet surfaces | 4 | 4 | 16 | Model done: passes only if the interior soaks up enough moisture. Measure that; extract steam; drip gutters and dry winter air in the garden | Climate |
+| 2 | Garden humidity causes mold or wet surfaces | 4 | 4 | 16 | Model rerun on floor plan B: passes only with steam extraction and if the interior soaks up enough moisture. Measure that; drip gutters and dry winter air in the garden | Climate |
 | 3 | Overheating in summer, from glass, lights and plants together | 4 | 4 | 16 | Summer budget done. If the cooling fails in July, rooms reach about 41 to 50 °C by model: alarm and windows that open by themselves | Building physics, controls |
 | 4 | Someone builds from an unproven release and is hurt | 3 | 5 | 15 | Concept label and safety notice on every page that matters | Release manager |
 | 5 | Leaks caused by road vibration | 3 | 4 | 12 | Joint and pipe tests at road shock | Water, structures |
