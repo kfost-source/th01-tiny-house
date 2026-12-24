@@ -1,0 +1,39 @@
+# Inputs of the concept water study. Values shared with other studies stay in params/th01.yaml.
+flows_l_min:            # what each outlet should give, ASSUMED
+  kitchen: 4.0
+  basin: 2.0
+  shower_fresh: 5.0
+  top_up: 5.0           # the dosing machine asks for 5 L/min, SOURCED, interfaces/ICD-01
+outlet_bar: {kitchen: 0.6, basin: 0.5, shower_fresh: 0.6, top_up: 0.3}      # pressure at the outlet that gives that flow, ASSUMED
+heights_m: {tank_bottom: 0.15, manifold: 0.4, kitchen: 1.1, basin: 1.0, shower_fresh: 2.05, top_up: 0.8, heater: 0.3}   # above the floor, ASSUMED, new layout pending
+lengths_m: {trunk: 3.0, kitchen: 4.0, basin: 3.0, shower_fresh: 5.0, top_up: 3.0, heater: 2.0}      # along the pipe, ASSUMED from floor plan B; the study also runs them doubled
+pipe_id_mm: {trunk: 12.3, branch: 8.9}       # half-inch and three-eighths PEX, ASSUMED nominal
+fittings_k: 8           # loss of bends and valves on each run, in velocity heads, ASSUMED
+loss_bar_at_8_l_min: {filter: 0.15, lamp: 0.13, main_valve_meter: 0.10, mixer: 0.25}     # ASSUMED; lamp CALCULATED from 0.917 bar at 10.5 L/min for one of two LED units side by side (AquiSense sheet)
+pump_curve: [[11.3, 0.0], [7.9, 0.69], [6.4, 1.38], [5.7, 2.07], [4.5, 2.76], [2.6, 3.45], [0.1, 4.14]]     # L/min and bar, SOURCED: Pentair sheet of the 12 V Aqua King II 4138-111, https://180sails.com/wp-content/uploads/2024/05/94679QG.pdf
+pump_a: [[0.0, 1.9], [0.69, 3.1], [1.38, 4.0], [2.07, 4.7], [2.76, 5.5]]      # bar and A at 12 V, same sheet
+pressure_tank: {volume_l: 5.0, precharge_bar: 1.2, cut_in_bar: 1.4, cut_out_bar: 2.7}     # cut-out under the 2.8 bar the frost valve allows (Truma FrostControl manual, SOURCED)
+heater: {volume_l: 15.0, w: 1440, hold_c: 60, usable: 0.80, standby_w: 35, coast_h: 12}    # volume, power and 63 °C top setting SOURCED (Bosch ES4 brochure); usable share and standing loss ASSUMED
+cold_c: {tank_in_warm_room: 18, just_filled: 8}
+use_c: {shower: 40, sinks: 38}
+sinks_hot_share: 0.6    # part of the sink water that is used warm, ASSUMED
+shower:
+  fresh_l: 12           # brief
+  fill_l: 8             # first 8 L start the loop, last 4 L rinse with fresh water
+  loop_l_min: 8
+  minutes: 8
+  drop_k: [2, 3, 5]     # cooling of the water on its way down, ASSUMED range
+  loop_bar: 1.3         # head 0.7, lift 0.2, filter, lamp and pipes 0.4, ASSUMED
+  pump_efficiency: 0.25
+leak: {rate_l_min: 0.5, valve_s: 8, sense_s: 10, burst_l_min: 11.3}
+freeze: {room_c: 18, air_c: [-5, -18], h_w_m2k: 8}
+tanks:                  # fresh, grey, waste, L
+  - [200, 120, 80]
+  - [260, 150, 105]
+  - [300, 175, 120]
+  - [400, 230, 155]
+  - [500, 285, 190]
+tank_kg_per_l: {shell: 0.070, straps: 0.027, frost_cover: 0.06}     # shell and straps from sim/weight/savings.yaml, cover (12 kg on 200 L) from layout/uncounted.csv; ASSUMED
+house: {provisional_kg: 5160, cap_kg: 5670, margin: 0.10}           # likely weight of the gooseneck, DEC-020, provisional
+reuse: {saves_l_day: 5, kg: 25}      # small greywater plant for toilet and cleaning, reports/gate-1/weight-savings.md
+old_nutrient_l_week: 20              # nutrient water thrown away and replaced with drinking water, ASSUMED, in no tank sum before

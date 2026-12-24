@@ -10,7 +10,17 @@ S = pd.read_csv(W.HERE / "spare_weight_summary.csv").set_index(["garden", "case"
 
 
 def test_weights_by_hand():
-    k = [D.kilos(c) for c in list(D.CASES.values())[:7]]; assert k == pytest.approx([0, 0, -20, 6, 20, 20 + 1.275 * 34, 20 + 2.3 * 34 + 5 * 17 + 6 + 5])
+    s = .95 * 34 + 5; k = [D.kilos(c) for c in list(D.CASES.values())[:7]]; assert k == pytest.approx([0, 0, -10, 0, 14, s + 14, s + 14 + 5 * 17 + 6])
+
+
+def test_smaller_root_trays_keep_the_crops():
+    """Step 2 may not cost roots, fruiting crops or legumes. SYS-013 itself, 15 crops of all groups, is a rule inside the crop program."""
+    c = pd.read_csv(W.HERE / "spare_weight_crops.csv"); g = c[c.group.isin(["roots", "fruiting", "legumes"])].groupby(["case", "group"]).g_mean.sum()
+    for k in ("roots", "fruiting", "legumes"): assert g["2 and 0.5 m2 of roots to leaves", k] > .90 * g["1 better lamps", k], k
+
+
+def test_mushrooms_rest_after_a_move():
+    a = S.loc[(USE, "3 and second mushrooms")]; assert a.grams - a.grams_four_moves == pytest.approx(220 * 4 * 28 / 365, abs=.11)
 
 
 def test_stored_results_belong_to_these_inputs():
@@ -19,7 +29,7 @@ def test_stored_results_belong_to_these_inputs():
 
 def test_shelves_fit_the_floor_plan():
     f = W.fit_check(); assert f == json.load(open(W.HERE / "spare_weight_fit.json")); assert not f["misses"] and f["garden_floor_share"] < .20
-    assert sum(f["new_shelves_m2"].values()) >= W.FIT and f["new_shelves_m2"]["shelves at the desk place"] == pytest.approx(D.DESK) and f["panels_in_the_aisle"] == W.FIT_PANELS
+    assert sum(f["new_shelves_m2"].values()) >= W.FIT and f["new_shelves_m2"]["shelves at the desk place"] == pytest.approx(1.275) and f["panels_in_the_aisle"] == W.FIT_PANELS
     assert "desk" in W.H.K.C["plans"][W.H.K.CHOSEN]["boxes"]           # the plan is put back
 
 
@@ -41,9 +51,9 @@ def test_the_lamp_setting_is_put_through():
 
 
 def test_today_is_the_crop_study():
-    """With nothing added the month averages stay within 1% of the crop report's five-city mean of 535 g/day."""
-    assert S.loc[(USE, "today"), "grams_month_average"] == pytest.approx((603 + 619 + 516 + 473 + 463) / 5, rel=.01)
+    """With nothing added and the older hot water figure, the month averages stay within 1% of the crop report's five-city mean of 535 g/day."""
+    assert S.loc[(USE, "as in the crop study, 0.9 kWh for hot water"), "grams_month_average"] == pytest.approx((603 + 619 + 516 + 473 + 463) / 5, rel=.01)
 
 
 def test_every_step_adds_food():
-    g = [S.loc[(USE, n), "grams"] for n in list(D.CASES)[:7]]; assert all(b > a + 5 for a, b in zip(g, g[1:]))
+    g = [S.loc[(USE, n), "grams"] for n in list(D.CASES)[:7]]; assert all(b > a + 1 for a, b in zip(g, g[1:]))          # step 2 is there for weight and adds little

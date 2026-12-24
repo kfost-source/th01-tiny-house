@@ -1,0 +1,524 @@
+case,group,crop,months_pct,m2_mean,g_mean
+today,leaves,lettuce,100.0,1.132,141.3
+today,leaves,chard,100.0,0.288,25.0
+today,leaves,spinach,81.0,0.081,5.3
+today,herbs,basil,100.0,0.1,7.2
+today,herbs,parsley,17.0,0.017,0.5
+today,leaves,green_onion,96.0,0.096,5.7
+today,roots,radish,75.0,0.075,5.2
+today,fruiting,tomato,100.0,0.412,32.0
+today,fruiting,pepper,94.0,0.094,4.8
+today,fruiting,cucumber,100.0,1.067,95.5
+today,legumes,climbing_bean,100.0,0.1,2.5
+today,fruiting,strawberry,33.0,0.033,0.7
+today,microgreens,pea_shoot,100.0,0.399,78.7
+today,microgreens,radish_microgreen,100.0,0.1,19.8
+today,roots,potato,42.0,0.18,8.2
+today,roots,sweet_potato,52.0,0.061,2.9
+today,leaves,kale,75.0,0.075,4.4
+today,roots,beet,35.0,0.035,2.3
+1 better lamps,leaves,lettuce,100.0,1.155,144.7
+1 better lamps,leaves,chard,100.0,0.307,27.1
+1 better lamps,leaves,spinach,69.0,0.069,4.5
+1 better lamps,herbs,basil,100.0,0.1,7.4
+1 better lamps,herbs,parsley,15.0,0.015,0.5
+1 better lamps,leaves,green_onion,96.0,0.096,5.8
+1 better lamps,roots,radish,69.0,0.069,4.8
+1 better lamps,fruiting,tomato,100.0,0.419,33.2
+1 better lamps,fruiting,pepper,96.0,0.096,5.1
+1 better lamps,fruiting,cucumber,100.0,1.081,98.5
+1 better lamps,legumes,climbing_bean,100.0,0.1,2.7
+1 better lamps,fruiting,strawberry,31.0,0.031,0.6
+1 better lamps,microgreens,pea_shoot,100.0,0.4,78.9
+1 better lamps,microgreens,radish_microgreen,100.0,0.1,20.0
+1 better lamps,roots,potato,54.0,0.262,12.0
+1 better lamps,roots,sweet_potato,56.0,0.069,3.4
+1 better lamps,leaves,kale,69.0,0.069,4.2
+1 better lamps,roots,beet,44.0,0.044,3.0
+2 and 0.5 m2 of roots to leaves,leaves,lettuce,100.0,1.155,143.7
+2 and 0.5 m2 of roots to leaves,leaves,chard,100.0,0.491,42.1
+2 and 0.5 m2 of roots to leaves,leaves,spinach,58.0,0.058,3.2
+2 and 0.5 m2 of roots to leaves,herbs,basil,100.0,0.1,6.7
+2 and 0.5 m2 of roots to leaves,herbs,parsley,15.0,0.015,0.5
+2 and 0.5 m2 of roots to leaves,leaves,green_onion,100.0,0.1,5.6
+2 and 0.5 m2 of roots to leaves,roots,radish,69.0,0.069,4.8
+2 and 0.5 m2 of roots to leaves,fruiting,tomato,100.0,0.401,32.3
+2 and 0.5 m2 of roots to leaves,fruiting,pepper,96.0,0.096,5.1
+2 and 0.5 m2 of roots to leaves,fruiting,cucumber,100.0,1.059,95.9
+2 and 0.5 m2 of roots to leaves,legumes,climbing_bean,100.0,0.1,2.7
+2 and 0.5 m2 of roots to leaves,fruiting,strawberry,31.0,0.031,0.6
+2 and 0.5 m2 of roots to leaves,microgreens,pea_shoot,100.0,0.388,76.5
+2 and 0.5 m2 of roots to leaves,microgreens,radish_microgreen,100.0,0.1,20.0
+2 and 0.5 m2 of roots to leaves,leaves,kale,77.0,0.077,4.4
+2 and 0.5 m2 of roots to leaves,roots,potato,54.0,0.23,10.4
+2 and 0.5 m2 of roots to leaves,roots,sweet_potato,56.0,0.06,3.0
+2 and 0.5 m2 of roots to leaves,roots,beet,44.0,0.044,3.0
+3 and second mushrooms,leaves,lettuce,100.0,1.147,142.6
+3 and second mushrooms,leaves,chard,100.0,0.483,41.2
+3 and second mushrooms,leaves,spinach,60.0,0.06,3.3
+3 and second mushrooms,herbs,basil,100.0,0.1,6.7
+3 and second mushrooms,herbs,parsley,17.0,0.017,0.5
+3 and second mushrooms,leaves,green_onion,100.0,0.1,5.5
+3 and second mushrooms,roots,radish,69.0,0.069,4.8
+3 and second mushrooms,fruiting,tomato,100.0,0.397,31.8
+3 and second mushrooms,fruiting,pepper,94.0,0.094,4.9
+3 and second mushrooms,fruiting,cucumber,100.0,1.051,94.7
+3 and second mushrooms,legumes,climbing_bean,100.0,0.1,2.6
+3 and second mushrooms,fruiting,strawberry,33.0,0.033,0.7
+3 and second mushrooms,microgreens,pea_shoot,100.0,0.386,76.2
+3 and second mushrooms,microgreens,radish_microgreen,100.0,0.1,19.8
+3 and second mushrooms,leaves,kale,75.0,0.075,4.2
+3 and second mushrooms,roots,potato,54.0,0.221,9.9
+3 and second mushrooms,roots,sweet_potato,56.0,0.059,2.9
+3 and second mushrooms,roots,beet,42.0,0.042,2.8
+4 and a sixth roof panel,leaves,lettuce,100.0,1.171,147.1
+4 and a sixth roof panel,leaves,chard,100.0,0.579,49.9
+4 and a sixth roof panel,leaves,spinach,58.0,0.058,3.4
+4 and a sixth roof panel,herbs,basil,100.0,0.1,6.9
+4 and a sixth roof panel,herbs,parsley,10.0,0.01,0.3
+4 and a sixth roof panel,leaves,green_onion,100.0,0.1,5.8
+4 and a sixth roof panel,roots,radish,60.0,0.06,4.2
+4 and a sixth roof panel,fruiting,tomato,100.0,0.395,31.9
+4 and a sixth roof panel,fruiting,pepper,98.0,0.098,5.4
+4 and a sixth roof panel,fruiting,cucumber,100.0,1.138,105.2
+4 and a sixth roof panel,legumes,climbing_bean,100.0,0.1,2.8
+4 and a sixth roof panel,fruiting,strawberry,27.0,0.027,0.5
+4 and a sixth roof panel,microgreens,pea_shoot,100.0,0.383,75.5
+4 and a sixth roof panel,microgreens,radish_microgreen,100.0,0.1,20.0
+4 and a sixth roof panel,leaves,kale,71.0,0.071,4.2
+4 and a sixth roof panel,roots,beet,48.0,0.048,3.3
+4 and a sixth roof panel,roots,potato,63.0,0.313,14.1
+4 and a sixth roof panel,roots,sweet_potato,65.0,0.078,3.9
+5 and 0.95 m2 of shelves,leaves,lettuce,100.0,1.348,165.3
+5 and 0.95 m2 of shelves,leaves,chard,100.0,1.084,91.6
+5 and 0.95 m2 of shelves,leaves,spinach,79.0,0.079,4.5
+5 and 0.95 m2 of shelves,herbs,basil,100.0,0.115,7.8
+5 and 0.95 m2 of shelves,herbs,parsley,19.0,0.019,0.6
+5 and 0.95 m2 of shelves,leaves,green_onion,100.0,0.1,5.5
+5 and 0.95 m2 of shelves,roots,radish,81.0,0.081,5.7
+5 and 0.95 m2 of shelves,fruiting,tomato,100.0,0.283,22.0
+5 and 0.95 m2 of shelves,fruiting,pepper,94.0,0.094,4.7
+5 and 0.95 m2 of shelves,fruiting,cucumber,100.0,1.223,107.4
+5 and 0.95 m2 of shelves,legumes,climbing_bean,100.0,0.1,2.4
+5 and 0.95 m2 of shelves,fruiting,strawberry,31.0,0.031,0.6
+5 and 0.95 m2 of shelves,microgreens,pea_shoot,100.0,0.396,78.1
+5 and 0.95 m2 of shelves,microgreens,radish_microgreen,100.0,0.1,20.0
+5 and 0.95 m2 of shelves,roots,potato,44.0,0.169,7.5
+5 and 0.95 m2 of shelves,roots,sweet_potato,48.0,0.075,3.7
+5 and 0.95 m2 of shelves,leaves,kale,67.0,0.078,4.3
+5 and 0.95 m2 of shelves,roots,beet,37.0,0.037,2.3
+6 and five ground panels,leaves,lettuce,100.0,1.355,173.7
+6 and five ground panels,leaves,kale,68.0,0.179,11.8
+6 and five ground panels,leaves,chard,100.0,1.308,115.8
+6 and five ground panels,leaves,spinach,45.0,0.045,2.9
+6 and five ground panels,herbs,basil,100.0,0.123,9.1
+6 and five ground panels,leaves,green_onion,100.0,0.1,6.3
+6 and five ground panels,roots,radish,39.0,0.04,3.0
+6 and five ground panels,fruiting,tomato,100.0,0.265,23.5
+6 and five ground panels,fruiting,pepper,100.0,0.1,6.1
+6 and five ground panels,fruiting,cucumber,100.0,1.326,133.3
+6 and five ground panels,legumes,climbing_bean,100.0,0.1,3.2
+6 and five ground panels,roots,sweet_potato,89.0,0.117,6.2
+6 and five ground panels,microgreens,pea_shoot,100.0,0.377,74.6
+6 and five ground panels,microgreens,radish_microgreen,100.0,0.1,19.8
+6 and five ground panels,roots,beet,55.0,0.055,3.9
+6 and five ground panels,roots,potato,88.0,0.529,24.4
+6 and five ground panels,fruiting,strawberry,11.0,0.011,0.2
+6 and five ground panels,herbs,parsley,5.0,0.005,0.2
+step 3 and 0.95 m2 of shelves,leaves,lettuce,100.0,1.313,161.0
+step 3 and 0.95 m2 of shelves,leaves,chard,100.0,0.966,80.3
+step 3 and 0.95 m2 of shelves,leaves,spinach,88.0,0.088,5.0
+step 3 and 0.95 m2 of shelves,herbs,basil,100.0,0.136,9.2
+step 3 and 0.95 m2 of shelves,herbs,parsley,33.0,0.033,1.0
+step 3 and 0.95 m2 of shelves,leaves,green_onion,100.0,0.1,5.4
+step 3 and 0.95 m2 of shelves,roots,radish,92.0,0.092,6.4
+step 3 and 0.95 m2 of shelves,fruiting,tomato,100.0,0.247,19.1
+step 3 and 0.95 m2 of shelves,fruiting,pepper,83.0,0.083,3.9
+step 3 and 0.95 m2 of shelves,fruiting,cucumber,100.0,1.084,92.7
+step 3 and 0.95 m2 of shelves,legumes,climbing_bean,100.0,0.1,2.2
+step 3 and 0.95 m2 of shelves,fruiting,strawberry,33.0,0.033,0.7
+step 3 and 0.95 m2 of shelves,microgreens,pea_shoot,100.0,0.395,78.0
+step 3 and 0.95 m2 of shelves,microgreens,radish_microgreen,100.0,0.1,19.8
+step 3 and 0.95 m2 of shelves,roots,potato,42.0,0.099,3.9
+step 3 and 0.95 m2 of shelves,roots,sweet_potato,42.0,0.07,3.3
+step 3 and 0.95 m2 of shelves,leaves,kale,56.0,0.056,2.9
+step 3 and 0.95 m2 of shelves,roots,beet,31.0,0.031,1.9
+"step 3, four roof panels",leaves,lettuce,100.0,1.11,136.8
+"step 3, four roof panels",leaves,kale,75.0,0.075,4.0
+"step 3, four roof panels",leaves,chard,100.0,0.416,34.9
+"step 3, four roof panels",herbs,basil,100.0,0.1,6.5
+"step 3, four roof panels",leaves,green_onion,100.0,0.1,5.5
+"step 3, four roof panels",roots,radish,78.0,0.078,5.5
+"step 3, four roof panels",fruiting,tomato,100.0,0.363,28.7
+"step 3, four roof panels",fruiting,pepper,86.0,0.086,4.3
+"step 3, four roof panels",fruiting,cucumber,100.0,0.965,85.0
+"step 3, four roof panels",legumes,climbing_bean,100.0,0.1,2.5
+"step 3, four roof panels",roots,potato,43.0,0.135,5.6
+"step 3, four roof panels",roots,sweet_potato,45.0,0.047,2.3
+"step 3, four roof panels",microgreens,pea_shoot,100.0,0.392,77.3
+"step 3, four roof panels",microgreens,radish_microgreen,100.0,0.1,20.0
+"step 3, four roof panels",roots,beet,41.0,0.041,2.6
+"step 3, four roof panels",leaves,spinach,71.0,0.071,3.8
+"step 3, four roof panels",herbs,parsley,25.0,0.025,0.8
+"step 3, four roof panels",fruiting,strawberry,35.0,0.035,0.7
+step 4 and five ground panels,leaves,lettuce,100.0,1.172,151.6
+step 4 and five ground panels,leaves,chard,100.0,0.753,68.1
+step 4 and five ground panels,leaves,spinach,12.0,0.012,0.8
+step 4 and five ground panels,herbs,basil,100.0,0.1,7.6
+step 4 and five ground panels,leaves,green_onion,100.0,0.1,6.5
+step 4 and five ground panels,roots,radish,18.0,0.018,1.3
+step 4 and five ground panels,fruiting,tomato,100.0,0.312,29.4
+step 4 and five ground panels,fruiting,pepper,100.0,0.1,6.6
+step 4 and five ground panels,fruiting,cucumber,100.0,1.148,119.3
+step 4 and five ground panels,legumes,climbing_bean,100.0,0.1,3.7
+step 4 and five ground panels,roots,potato,91.0,0.6,28.1
+step 4 and five ground panels,roots,sweet_potato,95.0,0.143,8.1
+step 4 and five ground panels,microgreens,pea_shoot,100.0,0.372,73.5
+step 4 and five ground panels,microgreens,radish_microgreen,100.0,0.1,19.8
+step 4 and five ground panels,leaves,kale,93.0,0.093,6.1
+step 4 and five ground panels,roots,beet,82.0,0.082,5.7
+step 4 and five ground panels,fruiting,strawberry,5.0,0.005,0.1
+step 4 and five ground panels,herbs,parsley,4.0,0.004,0.1
+"step 2, 1 m2 to leaves",leaves,lettuce,100.0,1.155,143.3
+"step 2, 1 m2 to leaves",leaves,chard,100.0,0.967,83.2
+"step 2, 1 m2 to leaves",leaves,spinach,100.0,0.1,6.6
+"step 2, 1 m2 to leaves",herbs,basil,100.0,0.11,8.0
+"step 2, 1 m2 to leaves",herbs,parsley,29.0,0.029,0.9
+"step 2, 1 m2 to leaves",leaves,green_onion,100.0,0.1,5.8
+"step 2, 1 m2 to leaves",roots,radish,69.0,0.069,4.7
+"step 2, 1 m2 to leaves",fruiting,tomato,100.0,0.174,12.5
+"step 2, 1 m2 to leaves",fruiting,pepper,52.0,0.052,2.2
+"step 2, 1 m2 to leaves",fruiting,cucumber,100.0,0.985,88.3
+"step 2, 1 m2 to leaves",legumes,climbing_bean,100.0,0.1,2.6
+"step 2, 1 m2 to leaves",fruiting,strawberry,17.0,0.017,0.3
+"step 2, 1 m2 to leaves",microgreens,pea_shoot,100.0,0.4,78.9
+"step 2, 1 m2 to leaves",microgreens,radish_microgreen,100.0,0.1,20.0
+"step 2, 1 m2 to leaves",leaves,kale,88.0,0.11,6.7
+"step 2, 1 m2 to leaves",roots,beet,81.0,0.081,5.2
+"step 2, 1 m2 to leaves",roots,potato,33.0,0.103,4.8
+"step 2, 1 m2 to leaves",roots,sweet_potato,31.0,0.031,1.8
+"step 3, 1 m2 to leaves",leaves,lettuce,100.0,1.147,141.8
+"step 3, 1 m2 to leaves",leaves,chard,100.0,0.953,82.0
+"step 3, 1 m2 to leaves",leaves,spinach,100.0,0.1,6.6
+"step 3, 1 m2 to leaves",herbs,basil,100.0,0.108,7.8
+"step 3, 1 m2 to leaves",herbs,parsley,29.0,0.029,0.9
+"step 3, 1 m2 to leaves",leaves,green_onion,100.0,0.1,5.8
+"step 3, 1 m2 to leaves",roots,radish,71.0,0.071,4.8
+"step 3, 1 m2 to leaves",fruiting,tomato,100.0,0.172,12.2
+"step 3, 1 m2 to leaves",fruiting,pepper,54.0,0.054,2.3
+"step 3, 1 m2 to leaves",fruiting,cucumber,100.0,0.969,86.8
+"step 3, 1 m2 to leaves",legumes,climbing_bean,100.0,0.1,2.6
+"step 3, 1 m2 to leaves",fruiting,strawberry,19.0,0.019,0.4
+"step 3, 1 m2 to leaves",microgreens,pea_shoot,100.0,0.398,78.5
+"step 3, 1 m2 to leaves",microgreens,radish_microgreen,100.0,0.1,19.8
+"step 3, 1 m2 to leaves",leaves,kale,88.0,0.11,6.7
+"step 3, 1 m2 to leaves",roots,beet,79.0,0.079,5.1
+"step 3, 1 m2 to leaves",roots,potato,31.0,0.098,4.6
+"step 3, 1 m2 to leaves",roots,sweet_potato,29.0,0.029,1.7
+"step 3, roots kept",leaves,lettuce,100.0,1.147,143.6
+"step 3, roots kept",leaves,chard,100.0,0.306,26.8
+"step 3, roots kept",leaves,spinach,71.0,0.071,4.6
+"step 3, roots kept",herbs,basil,100.0,0.1,7.3
+"step 3, roots kept",herbs,parsley,17.0,0.017,0.5
+"step 3, roots kept",leaves,green_onion,96.0,0.096,5.7
+"step 3, roots kept",roots,radish,69.0,0.069,4.8
+"step 3, roots kept",fruiting,tomato,100.0,0.415,32.8
+"step 3, roots kept",fruiting,pepper,94.0,0.094,4.9
+"step 3, roots kept",fruiting,cucumber,100.0,1.071,97.2
+"step 3, roots kept",legumes,climbing_bean,100.0,0.1,2.6
+"step 3, roots kept",fruiting,strawberry,33.0,0.033,0.7
+"step 3, roots kept",microgreens,pea_shoot,100.0,0.398,78.5
+"step 3, roots kept",microgreens,radish_microgreen,100.0,0.1,19.8
+"step 3, roots kept",roots,potato,54.0,0.25,11.4
+"step 3, roots kept",roots,sweet_potato,56.0,0.068,3.3
+"step 3, roots kept",leaves,kale,69.0,0.069,4.2
+"step 3, roots kept",roots,beet,40.0,0.04,2.7
+"step 3 without mushrooms, sixth panel and shelves",leaves,lettuce,100.0,1.33,163.1
+"step 3 without mushrooms, sixth panel and shelves",leaves,chard,100.0,1.078,91.1
+"step 3 without mushrooms, sixth panel and shelves",leaves,spinach,81.0,0.081,4.8
+"step 3 without mushrooms, sixth panel and shelves",herbs,basil,100.0,0.119,8.2
+"step 3 without mushrooms, sixth panel and shelves",herbs,parsley,15.0,0.015,0.5
+"step 3 without mushrooms, sixth panel and shelves",leaves,green_onion,100.0,0.1,5.5
+"step 3 without mushrooms, sixth panel and shelves",roots,radish,79.0,0.079,5.5
+"step 3 without mushrooms, sixth panel and shelves",fruiting,tomato,100.0,0.281,22.0
+"step 3 without mushrooms, sixth panel and shelves",fruiting,pepper,92.0,0.092,4.6
+"step 3 without mushrooms, sixth panel and shelves",fruiting,cucumber,100.0,1.219,107.6
+"step 3 without mushrooms, sixth panel and shelves",legumes,climbing_bean,100.0,0.1,2.5
+"step 3 without mushrooms, sixth panel and shelves",fruiting,strawberry,34.0,0.034,0.7
+"step 3 without mushrooms, sixth panel and shelves",microgreens,pea_shoot,100.0,0.391,77.0
+"step 3 without mushrooms, sixth panel and shelves",microgreens,radish_microgreen,100.0,0.1,19.8
+"step 3 without mushrooms, sixth panel and shelves",roots,potato,43.0,0.171,7.7
+"step 3 without mushrooms, sixth panel and shelves",roots,sweet_potato,53.0,0.078,3.8
+"step 3 without mushrooms, sixth panel and shelves",leaves,kale,70.0,0.078,4.4
+"step 3 without mushrooms, sixth panel and shelves",roots,beet,32.0,0.032,2.0
+alone: second mushrooms,leaves,lettuce,100.0,1.147,143.6
+alone: second mushrooms,leaves,chard,100.0,0.306,26.8
+alone: second mushrooms,leaves,spinach,71.0,0.071,4.6
+alone: second mushrooms,herbs,basil,100.0,0.1,7.3
+alone: second mushrooms,herbs,parsley,17.0,0.017,0.5
+alone: second mushrooms,leaves,green_onion,96.0,0.096,5.7
+alone: second mushrooms,roots,radish,69.0,0.069,4.8
+alone: second mushrooms,fruiting,tomato,100.0,0.415,32.8
+alone: second mushrooms,fruiting,pepper,94.0,0.094,4.9
+alone: second mushrooms,fruiting,cucumber,100.0,1.071,97.2
+alone: second mushrooms,legumes,climbing_bean,100.0,0.1,2.6
+alone: second mushrooms,fruiting,strawberry,33.0,0.033,0.7
+alone: second mushrooms,microgreens,pea_shoot,100.0,0.398,78.5
+alone: second mushrooms,microgreens,radish_microgreen,100.0,0.1,19.8
+alone: second mushrooms,roots,potato,54.0,0.25,11.4
+alone: second mushrooms,roots,sweet_potato,56.0,0.068,3.3
+alone: second mushrooms,leaves,kale,69.0,0.069,4.2
+alone: second mushrooms,roots,beet,40.0,0.04,2.7
+alone: roof panel,leaves,lettuce,100.0,1.155,146.5
+alone: roof panel,leaves,chard,100.0,0.328,29.3
+alone: roof panel,leaves,spinach,60.0,0.06,4.1
+alone: roof panel,herbs,basil,100.0,0.1,7.5
+alone: roof panel,herbs,parsley,11.0,0.011,0.3
+alone: roof panel,leaves,green_onion,100.0,0.1,6.2
+alone: roof panel,roots,radish,58.0,0.058,4.2
+alone: roof panel,fruiting,tomato,100.0,0.425,33.1
+alone: roof panel,fruiting,pepper,98.0,0.098,5.4
+alone: roof panel,fruiting,cucumber,100.0,1.14,106.9
+alone: roof panel,legumes,climbing_bean,100.0,0.1,2.8
+alone: roof panel,fruiting,strawberry,26.0,0.026,0.5
+alone: roof panel,microgreens,pea_shoot,100.0,0.394,77.6
+alone: roof panel,microgreens,radish_microgreen,100.0,0.1,19.8
+alone: roof panel,leaves,kale,70.0,0.07,4.4
+alone: roof panel,roots,beet,49.0,0.049,3.3
+alone: roof panel,roots,potato,62.0,0.385,17.8
+alone: roof panel,roots,sweet_potato,64.0,0.097,5.0
+alone: 0.95 m2 of shelves,leaves,lettuce,100.0,1.323,162.2
+alone: 0.95 m2 of shelves,leaves,chard,100.0,0.866,74.7
+alone: 0.95 m2 of shelves,leaves,spinach,94.0,0.094,6.1
+alone: 0.95 m2 of shelves,herbs,basil,100.0,0.1,7.1
+alone: 0.95 m2 of shelves,herbs,parsley,31.0,0.031,0.9
+alone: 0.95 m2 of shelves,leaves,green_onion,94.0,0.094,5.2
+alone: 0.95 m2 of shelves,roots,radish,92.0,0.092,6.5
+alone: 0.95 m2 of shelves,fruiting,tomato,100.0,0.27,20.3
+alone: 0.95 m2 of shelves,fruiting,pepper,83.0,0.083,4.0
+alone: 0.95 m2 of shelves,fruiting,cucumber,100.0,1.121,96.9
+alone: 0.95 m2 of shelves,legumes,climbing_bean,100.0,0.1,2.2
+alone: 0.95 m2 of shelves,fruiting,strawberry,35.0,0.035,0.7
+alone: 0.95 m2 of shelves,microgreens,pea_shoot,100.0,0.4,78.9
+alone: 0.95 m2 of shelves,microgreens,radish_microgreen,100.0,0.1,20.0
+alone: 0.95 m2 of shelves,roots,potato,42.0,0.112,4.5
+alone: 0.95 m2 of shelves,roots,sweet_potato,42.0,0.097,3.9
+alone: 0.95 m2 of shelves,leaves,kale,60.0,0.06,3.2
+alone: 0.95 m2 of shelves,roots,beet,27.0,0.027,1.7
+"as in the crop study, 0.9 kWh for hot water",leaves,lettuce,100.0,1.168,146.2
+"as in the crop study, 0.9 kWh for hot water",leaves,chard,100.0,0.313,27.6
+"as in the crop study, 0.9 kWh for hot water",leaves,spinach,73.0,0.073,4.8
+"as in the crop study, 0.9 kWh for hot water",herbs,basil,100.0,0.1,7.4
+"as in the crop study, 0.9 kWh for hot water",herbs,parsley,13.0,0.013,0.4
+"as in the crop study, 0.9 kWh for hot water",leaves,green_onion,98.0,0.098,5.9
+"as in the crop study, 0.9 kWh for hot water",roots,radish,71.0,0.071,5.0
+"as in the crop study, 0.9 kWh for hot water",fruiting,tomato,100.0,0.438,34.7
+"as in the crop study, 0.9 kWh for hot water",fruiting,pepper,96.0,0.096,5.0
+"as in the crop study, 0.9 kWh for hot water",fruiting,cucumber,100.0,1.118,100.8
+"as in the crop study, 0.9 kWh for hot water",legumes,climbing_bean,100.0,0.1,2.6
+"as in the crop study, 0.9 kWh for hot water",fruiting,strawberry,31.0,0.031,0.6
+"as in the crop study, 0.9 kWh for hot water",microgreens,pea_shoot,100.0,0.4,78.9
+"as in the crop study, 0.9 kWh for hot water",microgreens,radish_microgreen,100.0,0.1,20.0
+"as in the crop study, 0.9 kWh for hot water",roots,potato,54.0,0.242,11.1
+"as in the crop study, 0.9 kWh for hot water",roots,sweet_potato,58.0,0.067,3.2
+"as in the crop study, 0.9 kWh for hot water",leaves,kale,67.0,0.067,4.0
+"as in the crop study, 0.9 kWh for hot water",roots,beet,38.0,0.038,2.6
+"step 3, planned lamps",leaves,lettuce,100.0,1.122,138.1
+"step 3, planned lamps",leaves,chard,100.0,0.445,37.6
+"step 3, planned lamps",leaves,spinach,69.0,0.069,3.8
+"step 3, planned lamps",herbs,basil,100.0,0.1,6.6
+"step 3, planned lamps",herbs,parsley,19.0,0.019,0.6
+"step 3, planned lamps",leaves,green_onion,100.0,0.1,5.4
+"step 3, planned lamps",roots,radish,77.0,0.077,5.4
+"step 3, planned lamps",fruiting,tomato,100.0,0.378,30.0
+"step 3, planned lamps",fruiting,pepper,94.0,0.094,4.8
+"step 3, planned lamps",fruiting,cucumber,100.0,1.038,92.0
+"step 3, planned lamps",legumes,climbing_bean,100.0,0.1,2.5
+"step 3, planned lamps",fruiting,strawberry,33.0,0.033,0.7
+"step 3, planned lamps",microgreens,pea_shoot,100.0,0.388,76.6
+"step 3, planned lamps",microgreens,radish_microgreen,100.0,0.1,19.8
+"step 3, planned lamps",leaves,kale,75.0,0.075,4.1
+"step 3, planned lamps",roots,potato,42.0,0.164,7.2
+"step 3, planned lamps",roots,sweet_potato,50.0,0.052,2.5
+"step 3, planned lamps",roots,beet,40.0,0.04,2.6
+"step 3, loop shower",leaves,lettuce,100.0,1.142,141.1
+"step 3, loop shower",leaves,kale,84.0,0.084,4.6
+"step 3, loop shower",leaves,chard,100.0,0.464,39.5
+"step 3, loop shower",herbs,basil,100.0,0.1,6.6
+"step 3, loop shower",leaves,green_onion,100.0,0.1,5.5
+"step 3, loop shower",roots,radish,71.0,0.071,4.9
+"step 3, loop shower",fruiting,tomato,100.0,0.387,31.1
+"step 3, loop shower",fruiting,pepper,94.0,0.094,4.8
+"step 3, loop shower",fruiting,cucumber,100.0,1.037,93.0
+"step 3, loop shower",legumes,climbing_bean,100.0,0.1,2.6
+"step 3, loop shower",roots,potato,43.0,0.188,8.5
+"step 3, loop shower",roots,sweet_potato,55.0,0.058,2.8
+"step 3, loop shower",microgreens,pea_shoot,100.0,0.391,77.2
+"step 3, loop shower",microgreens,radish_microgreen,100.0,0.1,20.0
+"step 3, loop shower",roots,beet,45.0,0.045,2.9
+"step 3, loop shower",leaves,spinach,63.0,0.063,3.5
+"step 3, loop shower",herbs,parsley,16.0,0.016,0.5
+"step 3, loop shower",fruiting,strawberry,29.0,0.029,0.6
+"step 3, third mushrooms",leaves,lettuce,100.0,1.137,141.0
+"step 3, third mushrooms",leaves,chard,100.0,0.477,40.7
+"step 3, third mushrooms",leaves,spinach,62.0,0.062,3.4
+"step 3, third mushrooms",herbs,basil,100.0,0.1,6.7
+"step 3, third mushrooms",herbs,parsley,17.0,0.017,0.5
+"step 3, third mushrooms",leaves,green_onion,100.0,0.1,5.5
+"step 3, third mushrooms",roots,radish,71.0,0.071,4.9
+"step 3, third mushrooms",fruiting,tomato,100.0,0.387,31.1
+"step 3, third mushrooms",fruiting,pepper,94.0,0.094,4.8
+"step 3, third mushrooms",fruiting,cucumber,100.0,1.04,93.4
+"step 3, third mushrooms",legumes,climbing_bean,100.0,0.1,2.6
+"step 3, third mushrooms",fruiting,strawberry,37.0,0.037,0.7
+"step 3, third mushrooms",microgreens,pea_shoot,100.0,0.384,75.8
+"step 3, third mushrooms",microgreens,radish_microgreen,100.0,0.1,19.8
+"step 3, third mushrooms",leaves,kale,75.0,0.075,4.2
+"step 3, third mushrooms",roots,potato,52.0,0.209,9.4
+"step 3, third mushrooms",roots,sweet_potato,54.0,0.057,2.9
+"step 3, third mushrooms",roots,beet,38.0,0.038,2.6
+"step 3, 45% kept for the house",leaves,lettuce,100.0,1.147,142.6
+"step 3, 45% kept for the house",leaves,chard,100.0,0.483,41.2
+"step 3, 45% kept for the house",leaves,spinach,60.0,0.06,3.3
+"step 3, 45% kept for the house",herbs,basil,100.0,0.1,6.7
+"step 3, 45% kept for the house",herbs,parsley,17.0,0.017,0.5
+"step 3, 45% kept for the house",leaves,green_onion,100.0,0.1,5.5
+"step 3, 45% kept for the house",roots,radish,69.0,0.069,4.8
+"step 3, 45% kept for the house",fruiting,tomato,100.0,0.397,31.8
+"step 3, 45% kept for the house",fruiting,pepper,94.0,0.094,4.9
+"step 3, 45% kept for the house",fruiting,cucumber,100.0,1.051,94.7
+"step 3, 45% kept for the house",legumes,climbing_bean,100.0,0.1,2.6
+"step 3, 45% kept for the house",fruiting,strawberry,33.0,0.033,0.7
+"step 3, 45% kept for the house",microgreens,pea_shoot,100.0,0.386,76.2
+"step 3, 45% kept for the house",microgreens,radish_microgreen,100.0,0.1,19.8
+"step 3, 45% kept for the house",leaves,kale,75.0,0.075,4.2
+"step 3, 45% kept for the house",roots,potato,54.0,0.221,9.9
+"step 3, 45% kept for the house",roots,sweet_potato,56.0,0.059,2.9
+"step 3, 45% kept for the house",roots,beet,42.0,0.042,2.8
+"step 3, 75% kept for the house",leaves,lettuce,100.0,1.147,142.6
+"step 3, 75% kept for the house",leaves,chard,100.0,0.483,41.2
+"step 3, 75% kept for the house",leaves,spinach,60.0,0.06,3.3
+"step 3, 75% kept for the house",herbs,basil,100.0,0.1,6.7
+"step 3, 75% kept for the house",herbs,parsley,17.0,0.017,0.5
+"step 3, 75% kept for the house",leaves,green_onion,100.0,0.1,5.5
+"step 3, 75% kept for the house",roots,radish,69.0,0.069,4.8
+"step 3, 75% kept for the house",fruiting,tomato,100.0,0.397,31.8
+"step 3, 75% kept for the house",fruiting,pepper,94.0,0.094,4.9
+"step 3, 75% kept for the house",fruiting,cucumber,100.0,1.051,94.7
+"step 3, 75% kept for the house",legumes,climbing_bean,100.0,0.1,2.6
+"step 3, 75% kept for the house",fruiting,strawberry,33.0,0.033,0.7
+"step 3, 75% kept for the house",microgreens,pea_shoot,100.0,0.386,76.2
+"step 3, 75% kept for the house",microgreens,radish_microgreen,100.0,0.1,19.8
+"step 3, 75% kept for the house",leaves,kale,75.0,0.075,4.2
+"step 3, 75% kept for the house",roots,potato,54.0,0.221,9.9
+"step 3, 75% kept for the house",roots,sweet_potato,56.0,0.059,2.9
+"step 3, 75% kept for the house",roots,beet,42.0,0.042,2.8
+"step 5, no extra care",leaves,lettuce,100.0,1.35,170.9
+"step 5, no extra care",leaves,chard,100.0,1.112,97.9
+"step 5, no extra care",leaves,spinach,65.0,0.065,4.4
+"step 5, no extra care",herbs,basil,100.0,0.112,8.2
+"step 5, no extra care",herbs,parsley,10.0,0.01,0.3
+"step 5, no extra care",leaves,green_onion,100.0,0.1,6.1
+"step 5, no extra care",roots,radish,46.0,0.046,3.2
+"step 5, no extra care",fruiting,tomato,100.0,0.1,8.2
+"step 5, no extra care",fruiting,pepper,83.0,0.083,4.4
+"step 5, no extra care",fruiting,cucumber,100.0,0.642,61.0
+"step 5, no extra care",legumes,climbing_bean,100.0,0.1,3.0
+"step 5, no extra care",fruiting,strawberry,10.0,0.01,0.2
+"step 5, no extra care",microgreens,pea_shoot,88.0,0.292,57.7
+"step 5, no extra care",microgreens,radish_microgreen,83.0,0.083,16.5
+"step 5, no extra care",leaves,kale,92.0,0.114,7.2
+"step 5, no extra care",roots,beet,87.0,0.087,5.7
+"step 5, no extra care",roots,potato,62.0,0.373,17.3
+"step 5, no extra care",roots,sweet_potato,56.0,0.056,3.1
+"step 5, no extra care",roots,baby_carrot,19.0,0.019,1.2
+limit: 1 m2 more shelves,leaves,lettuce,100.0,1.322,162.2
+limit: 1 m2 more shelves,leaves,chard,100.0,0.979,81.6
+limit: 1 m2 more shelves,leaves,spinach,90.0,0.09,5.2
+limit: 1 m2 more shelves,herbs,basil,100.0,0.143,9.9
+limit: 1 m2 more shelves,herbs,parsley,35.0,0.035,1.0
+limit: 1 m2 more shelves,leaves,green_onion,100.0,0.1,5.4
+limit: 1 m2 more shelves,roots,radish,92.0,0.092,6.4
+limit: 1 m2 more shelves,fruiting,tomato,100.0,0.241,18.7
+limit: 1 m2 more shelves,fruiting,pepper,83.0,0.083,3.9
+limit: 1 m2 more shelves,fruiting,cucumber,100.0,1.084,92.3
+limit: 1 m2 more shelves,legumes,climbing_bean,100.0,0.1,2.2
+limit: 1 m2 more shelves,fruiting,strawberry,33.0,0.033,0.7
+limit: 1 m2 more shelves,microgreens,pea_shoot,100.0,0.396,78.1
+limit: 1 m2 more shelves,microgreens,radish_microgreen,100.0,0.1,19.8
+limit: 1 m2 more shelves,roots,potato,42.0,0.095,3.7
+limit: 1 m2 more shelves,roots,sweet_potato,42.0,0.072,3.3
+limit: 1 m2 more shelves,leaves,kale,54.0,0.054,2.8
+limit: 1 m2 more shelves,roots,beet,29.0,0.029,1.8
+limit: 10 more minutes,leaves,lettuce,100.0,1.147,140.6
+limit: 10 more minutes,leaves,chard,100.0,0.602,50.5
+limit: 10 more minutes,leaves,spinach,100.0,0.1,6.0
+limit: 10 more minutes,herbs,basil,100.0,0.1,6.6
+limit: 10 more minutes,herbs,parsley,17.0,0.017,0.5
+limit: 10 more minutes,leaves,green_onion,96.0,0.096,5.2
+limit: 10 more minutes,roots,radish,100.0,0.101,7.3
+limit: 10 more minutes,fruiting,tomato,100.0,0.473,35.7
+limit: 10 more minutes,fruiting,pepper,87.0,0.088,3.9
+limit: 10 more minutes,fruiting,cucumber,100.0,1.064,94.0
+limit: 10 more minutes,legumes,climbing_bean,100.0,0.1,2.1
+limit: 10 more minutes,fruiting,strawberry,33.0,0.033,0.7
+limit: 10 more minutes,microgreens,pea_shoot,100.0,0.398,78.5
+limit: 10 more minutes,microgreens,radish_microgreen,100.0,0.1,19.8
+limit: 10 more minutes,roots,potato,54.0,0.06,2.1
+limit: 10 more minutes,roots,sweet_potato,56.0,0.368,14.7
+limit: 10 more minutes,leaves,kale,44.0,0.044,2.4
+limit: 10 more minutes,roots,beet,13.0,0.013,0.8
+limit: no 20% cap,leaves,lettuce,100.0,1.728,210.3
+limit: no 20% cap,leaves,chard,100.0,0.1,7.7
+limit: no 20% cap,leaves,spinach,58.0,0.058,3.1
+limit: no 20% cap,herbs,basil,100.0,0.1,6.6
+limit: no 20% cap,herbs,parsley,21.0,0.021,0.6
+limit: no 20% cap,leaves,green_onion,69.0,0.069,3.7
+limit: no 20% cap,roots,radish,56.0,0.056,3.7
+limit: no 20% cap,fruiting,tomato,100.0,0.1,7.5
+limit: no 20% cap,fruiting,pepper,98.0,0.098,5.1
+limit: no 20% cap,fruiting,cucumber,100.0,1.261,115.8
+limit: no 20% cap,legumes,climbing_bean,100.0,0.1,2.7
+limit: no 20% cap,fruiting,strawberry,58.0,0.058,1.2
+limit: no 20% cap,microgreens,pea_shoot,100.0,0.321,63.2
+limit: no 20% cap,microgreens,radish_microgreen,100.0,0.1,19.8
+limit: no 20% cap,leaves,kale,46.0,0.046,2.5
+limit: no 20% cap,roots,potato,79.0,0.278,11.9
+limit: no 20% cap,roots,sweet_potato,83.0,0.085,3.6
+limit: no 20% cap,roots,beet,33.0,0.033,2.3
+limit: 1 m2 more sun wall,leaves,lettuce,100.0,1.142,142.0
+limit: 1 m2 more sun wall,leaves,chard,100.0,0.482,41.2
+limit: 1 m2 more sun wall,leaves,spinach,60.0,0.06,3.3
+limit: 1 m2 more sun wall,herbs,basil,100.0,0.1,6.7
+limit: 1 m2 more sun wall,herbs,parsley,17.0,0.017,0.5
+limit: 1 m2 more sun wall,leaves,green_onion,100.0,0.1,5.5
+limit: 1 m2 more sun wall,roots,radish,69.0,0.069,4.8
+limit: 1 m2 more sun wall,fruiting,tomato,100.0,0.412,32.6
+limit: 1 m2 more sun wall,fruiting,pepper,94.0,0.094,4.9
+limit: 1 m2 more sun wall,fruiting,cucumber,100.0,1.051,94.7
+limit: 1 m2 more sun wall,legumes,climbing_bean,100.0,0.1,2.6
+limit: 1 m2 more sun wall,fruiting,strawberry,33.0,0.035,0.7
+limit: 1 m2 more sun wall,microgreens,pea_shoot,100.0,0.386,76.2
+limit: 1 m2 more sun wall,microgreens,radish_microgreen,100.0,0.1,19.8
+limit: 1 m2 more sun wall,leaves,kale,75.0,0.075,4.2
+limit: 1 m2 more sun wall,roots,potato,54.0,0.221,9.9
+limit: 1 m2 more sun wall,roots,sweet_potato,56.0,0.059,2.9
+limit: 1 m2 more sun wall,roots,beet,42.0,0.042,2.8
+limit: one more battery pack,leaves,lettuce,100.0,1.147,142.6
+limit: one more battery pack,leaves,chard,100.0,0.483,41.2
+limit: one more battery pack,leaves,spinach,60.0,0.06,3.3
+limit: one more battery pack,herbs,basil,100.0,0.1,6.7
+limit: one more battery pack,herbs,parsley,17.0,0.017,0.5
+limit: one more battery pack,leaves,green_onion,100.0,0.1,5.5
+limit: one more battery pack,roots,radish,69.0,0.069,4.8
+limit: one more battery pack,fruiting,tomato,100.0,0.397,31.8
+limit: one more battery pack,fruiting,pepper,94.0,0.094,4.9
+limit: one more battery pack,fruiting,cucumber,100.0,1.051,94.7
+limit: one more battery pack,legumes,climbing_bean,100.0,0.1,2.6
+limit: one more battery pack,fruiting,strawberry,33.0,0.033,0.7
+limit: one more battery pack,microgreens,pea_shoot,100.0,0.386,76.2
+limit: one more battery pack,microgreens,radish_microgreen,100.0,0.1,19.8
+limit: one more battery pack,leaves,kale,75.0,0.075,4.2
+limit: one more battery pack,roots,potato,54.0,0.221,9.9
+limit: one more battery pack,roots,sweet_potato,56.0,0.059,2.9
+limit: one more battery pack,roots,beet,42.0,0.042,2.8

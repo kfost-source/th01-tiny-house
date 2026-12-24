@@ -80,6 +80,7 @@ def solve(cl, case="exp", o=BASE, min_g=0.0, goal="nutrition", grid=False, extra
     for g_ in o["groups"]: add([(ib[i], 1) for i, c in enumerate(crops) if C.group[c] == g_], 1, np.inf, "food groups")
     mu = N.loc["oyster_mushroom", nu].astype(float).values / 100 * MUSH[case]; w = lambda i, f: [(il[i], f), (ix[i], f * EXTRA)]
     for k, u in enumerate(nu): add([(is_[k], 1)] + [t for i, c in enumerate(crops) for t in w(i, -y[i] * F[c][u] / NEED[u])], -np.inf, mu[k] / NEED[u], "nutrient")
+    for c, q in o.get("least", {}).items(): add([(il[crops.index(c)], 1), (ix[crops.index(c)], 1)], q, np.inf, "least of a crop")          # mol/day that a crop must get, used by spare_weight.py
     if min_g: add([t for i in range(n) for t in w(i, y[i])], min_g - MUSH[case], np.inf, "harvest")
     cost = np.zeros(nv); cost[is_] = -1 / m if goal == "nutrition" else -1e-4; f = 1e-6 if goal == "nutrition" else 1e-3
     cost[il] = -y * f; cost[ix] = -y * EXTRA * f; cost[ih] = 1e-6; cost[ip] = 1e-7

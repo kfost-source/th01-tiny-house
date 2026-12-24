@@ -8,28 +8,29 @@ import json, sys
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np, pandas as pd
 import spare_weight as W
-from spare_weight import C, H, LAMPS, KEEP, SITES, PANEL_KW, HERE, FIT, FIT_PANELS
+from spare_weight import C, H, LAMPS, KEEP, SITES, PANEL_KW, HERE, FIT_PANELS
 
 PACK, USABLE, RESERVE = 5.12, 0.95 * 0.90, 0.25                              # kWh, share that can be used (as in th01.yaml), share kept for the house before lamps
 ROOF = H.val("power", "solar_roof"); EFF = H.val("power", "solar_efficiency"); LF = H.val("energy_common", "loss_fraction")
+ROOM = 0.95                                                                  # m2 of new shelves that find a place in the gooseneck floor plan, over the dosing machine (DEC-022)
 P0, B = "lamps as planned", "better lamps"
-DESK = 1.275                                                                 # m2 of shelves that fit where the desk stands (fit_check)
-P0, B = "lamps as planned", "better lamps"
 
 
-def case(lamp=B, add=0, panels=8, packs=6, care=4, roof=0, mush=0, swap=0, reserve=RESERVE, **relax): return dict(lamp=lamp, add=add, panels=panels, packs=packs, care=care if add else 0, roof=roof, mush=mush, swap=swap, reserve=reserve, relax=relax)
+def case(lamp=B, add=0, panels=8, packs=6, care=4, roof=0, mush=0, swap=0, reserve=RESERVE, hot=W.HOT, guard=True, **relax): return dict(lamp=lamp, add=add, panels=panels, packs=packs, care=care if add else 0, roof=roof, mush=mush, swap=swap, reserve=reserve, hot=hot, guard=guard, relax=relax)
 
 
-# the ranked steps, each on top of the one before
-STEP3 = dict(swap=1, mush=1); STEP5 = dict(**STEP3, roof=1, add=DESK); STEP6 = dict(**STEP3, roof=1, add=FIT, panels=FIT_PANELS)
+# the ranked steps, each on top of the one before: 1 to 3 now, 4 when weight allows. The shelves of 5 and 6 have no room: power equipment took their place over the dosing machine
+STEP3 = dict(swap=.5, mush=1); STEP4 = dict(**STEP3, roof=1); STEP5 = dict(**STEP4, add=ROOM); STEP6 = dict(**STEP5, panels=FIT_PANELS); LEAF = dict(swap=1, guard=False)
 CASES = {
-    "today": case(P0), "1 better lamps": case(), "2 and 1 m2 of roots to leaves": case(swap=1), "3 and second mushrooms": case(**STEP3), "4 and a sixth roof panel": case(**STEP3, roof=1), "5 and 1.3 m2 of shelves": case(**STEP5), "6 and 1 m2 more, five ground panels": case(**STEP6),
-    "alone: roots to leaves": case(swap=1), "alone: second mushrooms": case(mush=1), "alone: roof panel": case(roof=1), "alone: 1.3 m2 of shelves": case(add=DESK), "alone: roof panel and shelves": case(roof=1, add=DESK),
-    "step 5, roots kept": case(add=DESK, roof=1, mush=1), "step 5, planned lamps": case(P0, **STEP5), "step 5, no extra care": case(**STEP5, care=-4 / DESK), "step 5, two more roof panels": case(**STEP5 | dict(roof=2)), "step 6, no extra care": case(**STEP6, care=-4 / FIT),
-    "step 3, third mushrooms": case(swap=1, mush=2), "step 3, 45% kept for the house": case(**STEP3, reserve=.45), "step 3, 75% kept for the house": case(**STEP3, reserve=.75),
-    "limit: one more roof panel": case(**STEP3, roof=1), "limit: 1 m2 more shelves": case(**STEP3, add=1), "limit: 10 more minutes": case(**STEP3, add=1e-9, care=1e10), "limit: no 20% cap": case(**STEP3, cap=9.0),
-    "limit: 1 m2 more sun wall": case(**STEP3, area=C.BASE["area"] | dict(shelves=3.0, root_trays=.5, sun_wall=3.0)), "limit: one more battery pack": case(**STEP3, packs=7)}
-MAIN = ("today", "2 and 1 m2 of roots to leaves", "3 and second mushrooms", "5 and 1.3 m2 of shelves", "6 and 1 m2 more, five ground panels")
+    "today": case(P0), "1 better lamps": case(), "2 and 0.5 m2 of roots to leaves": case(swap=.5), "3 and second mushrooms": case(**STEP3), "4 and a sixth roof panel": case(**STEP4), "5 and 0.95 m2 of shelves": case(**STEP5), "6 and five ground panels": case(**STEP6),
+    "step 3 and 0.95 m2 of shelves": case(**STEP3, add=ROOM), "step 3, four roof panels": case(**STEP3, roof=-1), "step 4 and five ground panels": case(**STEP4, panels=FIT_PANELS), "step 2, 1 m2 to leaves": case(**LEAF), "step 3, 1 m2 to leaves": case(**LEAF, mush=1), "step 3, roots kept": case(mush=1), "step 3 without mushrooms, sixth panel and shelves": case(swap=.5, add=ROOM, roof=1),
+    "alone: second mushrooms": case(mush=1), "alone: roof panel": case(roof=1), "alone: 0.95 m2 of shelves": case(add=ROOM), "as in the crop study, 0.9 kWh for hot water": case(P0, hot=0),
+    "step 3, planned lamps": case(P0, **STEP3), "step 3, loop shower": case(**STEP3, hot=1.3), "step 3, third mushrooms": case(swap=.5, mush=2), "step 3, 45% kept for the house": case(**STEP3, reserve=.45), "step 3, 75% kept for the house": case(**STEP3, reserve=.75),
+    "step 5, no extra care": case(**STEP5, care=-4 / ROOM),
+    "limit: 1 m2 more shelves": case(**STEP3, add=1), "limit: 10 more minutes": case(**STEP3, add=1e-9, care=1e10), "limit: no 20% cap": case(**STEP3, cap=9.0),
+    "limit: 1 m2 more sun wall": case(**STEP3, area=C.BASE["area"] | dict(shelves=2.5, root_trays=1.0, sun_wall=3.0)), "limit: one more battery pack": case(**STEP3, packs=7)}
+MAIN = tuple(list(CASES)[:1] + list(CASES)[2:7])
+MOVE = 28 / 365                                                              # share of a year without mushrooms after each move, because the straw travels dry (ASSUMED four weeks)
 
 
 def kilos(c, k=1): return W.weight(c["add"], c["panels"], c["packs"] - 6, k, c["roof"], c["mush"], c["swap"])
@@ -46,21 +47,21 @@ def dispatch(r, winter, panels, packs, roof=0, more_w=0.0, start=0.5, reserve=RE
 
 
 def one(a):
-    name, c, s, keep = a; lamp, add, n, packs, care, roof, mush, swap, reserve, relax = c.values(); W.lamps(LAMPS[lamp]); cl = W.climate((s, lamp, keep, add > 2.5))[1]; R = {}
+    name, c, s, keep = a; lamp, add, n, packs, care, roof, mush, swap, reserve, hot, guard, relax = c.values(); W.lamps(LAMPS[lamp]); cl = W.climate((s, lamp, keep, add > 2.5))[1]; R = {}
     for m in range(1, 13):
-        r = W.run(cl[m], lamp, add, n, 30 + care * add + 4 * mush, roof=roof, mush=mush, swap=swap, relax=relax); z = dict(sun_wall=0., root_trays=0., shelves=0., microgreens=0.)
+        r = W.run(cl[m], lamp, add, n, 30 + care * add + 4 * mush, roof=roof, mush=mush, swap=swap, hot=hot, guard=guard, relax=relax); z = dict(sun_wall=0., root_trays=0., shelves=0., microgreens=0.)
         if r:
             for q, x in r["mix"].items(): z[C.C.zone[q]] += x["mol"]
         R[m] = r; H.PLAN[f"m{m}"] = (z["sun_wall"], z["root_trays"], z["shelves"] + z["microgreens"]) if r else H.PLAN["winter"]
     A = H.A | dict(hp_evap_w=W.MACHINE(add)[0]); d = H.forcing(s, {m: f"m{m}" for m in R}, A); rest = [m for m in R if R[m] is None]
     q = H.simulate(s, opt=KEEP[keep], a=A, d=d); w = H.simulate(s, opt=KEEP[keep], a=A, d=d, winter_base=True); num = [k for k in q if k != "plan"]
     q[num] = q[num].where(~q.month.isin(rest), w[num]); q["mol"] = d.mol.values
-    q["lost"], q["out"], q["spill"], soc = dispatch(q, q.month.isin(rest).values, n, packs, roof, 200 / 24 * mush, reserve=reserve); g = q.groupby("month"); days = g.size() / 24; mm = H.monthly(q, s); rows = []
+    q["lost"], q["out"], q["spill"], soc = dispatch(q, q.month.isin(rest).values, n, packs, roof, (200 * mush + 1000 * hot) / 24, reserve=reserve); g = q.groupby("month"); days = g.size() / 24; mm = H.monthly(q, s); rows = []
     dl = q.groupby("day")[["lost", "lamp"]].sum(); dark = (dl.lost * 1000 > .5 * dl.lamp) & (dl.lamp > 0); run_ = dark.groupby((~dark).cumsum()).sum().max()        # days on which the lamps lose more than half
     for m in R:
         r = R[m]; k = lambda c_: float(g[c_].sum()[m] / days[m]); share = k("lost") * H.MOLKWH / k("mol"); caps = 110 * (1 + mush); base = r["grams"] if r else W.FLOOR + 110 * mush
         rows.append(dict(case=name, kg=kilos(c), garden=keep, site=s, month=m, season=C.SEAS.get(m, "spring_fall"), runs=r is not None, grams_month_average=base, mushrooms_g=caps, grams=caps + (base - caps) * (1 - share), lamp_kwh=k("lamp") / 1000, lamp_lost_kwh=k("lost"), outside_kwh=k("out"), dark_days_a_year=dark.mean() * 365, longest_dark_run=int(run_), sun_wasted_kwh=k("spill"),
-            climate_gap_kwh=(k("dry_w") + k("cool_w") + k("heat_w") + k("fan_w")) / 1000 - r["climate_kwh"] if r else np.nan, **{x: mm[x][m] for x in ("plant_vapor_l", "caught_l", "plant_fill_l", "fresh_l", "days_on_200l", "room_rh_ok_pct", "over26_pct", "total_kwh")}, care_min=r["care_min"] if r else np.nan, full=r["full"] if r else "winter mode"))
+            climate_gap_kwh=(k("dry_w") + k("cool_w") + k("heat_w") + k("fan_w")) / 1000 - r["climate_kwh"] if r else np.nan, **{x: mm[x][m] for x in ("plant_vapor_l", "caught_l", "plant_fill_l", "fresh_l", "days_on_200l", "room_rh_ok_pct", "over26_pct")}, total_kwh=mm["total_kwh"][m] + (hot + .2 * mush) * (1 + LF), care_min=r["care_min"] if r else np.nan, full=r["full"] if r else "winter mode", mix=json.dumps({q: (x["m2"], x["g"]) for q, x in r["mix"].items()}) if r else ""))
     return rows
 
 
@@ -73,6 +74,13 @@ def budgets():
     return out
 
 
+def crops(T):
+    """Which crops the program grows in each garden: share of the full-garden months, area and harvest in the months it is grown."""
+    q = T[(T.garden == "damper in use") & T.runs & T["case"].isin(CASES)]; rows = [dict(case=a, crop=c, group=C.C.group[c], m2=x[0], g=x[1]) for a, m in zip(q["case"], q.mix) for c, x in json.loads(m).items()]; n = q.groupby("case").size()
+    R = pd.DataFrame(rows).groupby(["case", "group", "crop"], sort=False).agg(months=("g", "size"), m2=("m2", "sum"), g=("g", "sum")).reset_index(); k = R["case"].map(n)
+    R["months_pct"] = (100 * R.months / k).round(0); R["m2_mean"] = (R.m2 / k).round(3); R["g_mean"] = (R.g / k).round(1); R[["case", "group", "crop", "months_pct", "m2_mean", "g_mean"]].to_csv(HERE / "spare_weight_crops.csv", index=False)
+
+
 def show(T, col="grams"): return T.pivot_table(index="case", columns=["site", "season"], values=col, sort=False).round(0).astype(int).to_string()
 
 
@@ -80,11 +88,11 @@ def main():
     pd.set_option("display.width", 260, "display.max_columns", 40, "display.max_rows", 400)
     bud = budgets(); jobs = [(n, c, s, k) for n, c in CASES.items() for s in SITES for k in (KEEP if n in MAIN else ["damper in use"])] + [(n, c, s, "damper in use") for n, c in bud.items() for s in SITES]
     with ProcessPoolExecutor(8) as ex: T = pd.DataFrame([r for x in ex.map(one, jobs) for r in x])
-    T.round(2).to_csv(HERE / "spare_weight_days.csv", index=False)
+    T.drop(columns="mix").round(2).to_csv(HERE / "spare_weight_days.csv", index=False); crops(T)
     v = ["kg", "grams_month_average", "grams", "lamp_kwh", "lamp_lost_kwh", "outside_kwh", "sun_wasted_kwh", "plant_vapor_l", "caught_l", "fresh_l", "room_rh_ok_pct", "over26_pct", "total_kwh", "care_min"]
     A = T.groupby(["garden", "case"], sort=False)[v].mean().round(1); A["months_800"] = T.assign(x=T.grams >= 800).groupby(["garden", "case"], sort=False).x.sum()
     A["outside_full_months"] = T[T.runs].groupby(["garden", "case"], sort=False).outside_kwh.mean().round(2); A["outside_winter_months"] = T[~T.runs].groupby(["garden", "case"], sort=False).outside_kwh.mean().round(2)
-    A["shelf_m2"] = [round((CASES | bud)[c]["add"], 2) for _, c in A.index]; A["panels"] = [(CASES | bud)[c]["panels"] for _, c in A.index]; A["packs"] = [(CASES | bud)[c]["packs"] for _, c in A.index]
+    A["grams_four_moves_six_weeks"] = (A.grams - 4 * 1.5 * MOVE * T.groupby(["garden", "case"], sort=False).mushrooms_g.mean()).round(1); A["grams_four_moves"] = (A.grams - 4 * MOVE * T.groupby(["garden", "case"], sort=False).mushrooms_g.mean()).round(1); A["shelf_m2"] = [round((CASES | bud)[c]["add"], 2) for _, c in A.index]; A["panels"] = [(CASES | bud)[c]["panels"] for _, c in A.index]; A["packs"] = [(CASES | bud)[c]["packs"] for _, c in A.index]
     A.to_csv(HERE / "spare_weight_summary.csv"); print(A.to_string())
     q = T.climate_gap_kwh.dropna(); print("house model less crop program, climate kWh/day: mean %.2f, from %.2f to %.2f, within 0.4 for %d of %d" % (q.mean(), q.min(), q.max(), (q.abs() <= .4).sum(), len(q)))
     u = T[T["case"].isin(CASES)]; print(show(u[u.garden == "damper in use"])); print(show(u[(u.garden == "damper shut") & u["case"].isin(list(MAIN))]))

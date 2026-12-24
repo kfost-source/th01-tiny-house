@@ -28,15 +28,16 @@ KG = dict(
     third_solar_input=(4, 6, 9), # the inverter has two solar inputs of 17 A and 480 V (EG4 6000XP sheet); a second row of ground panels needs its own charger
     battery_pack=(50, 54, 62),   # 45.2 SOURCED, box share 7.5, cable
     roof_panel=(12, 14, 17),     # only on a longer roof; th01.yaml: 70 kg for five with mounts
-    second_mushrooms=(18, 26, 40),   # rack, bags, fan 6; about 16 of wet straw (1 kg of dry straw a week makes 3 kg wet, about 7 weeks aboard, drying and eaten down); a month of dry straw 4
+    second_mushrooms=(6, 10, 18),    # rack, bags, fan 6; a month of dry straw 4. The straw travels dry (coordinator, 2026-12-24); wet, each batch would weigh 16 more: 1 kg of dry straw a week makes 3 kg wet, about 7 weeks aboard
     leaves_for_roots=(-30, -20, -10),    # 1 m2 of root tray turned into thin leaf trays: 35 kg of wet clay on 1.5 m2 today, thin mats instead
-    ceiling_duct=(3, 5, 8),      # garden air to and from the shelves over the dosing machine, only above 1.3 m2 more
+    ceiling_duct=(3, 5, 8),      # garden air to and from the new shelves, which stand over the dosing machine and not in the garden (DEC-022)
     bigger_drier=(12, 20, 35))   # 4.5 instead of 3.5 kW at the coil, only above 2.5 m2 more
+HOT = 0.8                        # kWh a day more for hot water than th01.yaml has: 1.7 instead of 0.9 (DEC-023, water-system.md)
 FIT, FIT_PANELS = 2.3, 13        # most shelves (fit_check) and ground panels (aisle, 45 mm each) that find a place in floor plan B
 
 
 def weight(shelf, panels, packs=0, k=1, roof=0, mush=0, swap=0):
-    return roof * KG["roof_panel"][k] + mush * KG["second_mushrooms"][k] + swap * KG["leaves_for_roots"][k] + shelf * KG["shelf_m2"][k] + (panels - N0) * KG["panel"][k] + (KG["third_solar_input"][k] if panels > N0 else 0) + packs * KG["battery_pack"][k] + (KG["ceiling_duct"][k] if shelf > 1.3 else 0) + (KG["bigger_drier"][k] if shelf > 2.5 else 0)
+    return roof * KG["roof_panel"][k] + mush * KG["second_mushrooms"][k] + swap * KG["leaves_for_roots"][k] + shelf * KG["shelf_m2"][k] + (panels - N0) * KG["panel"][k] + (KG["third_solar_input"][k] if panels > N0 else 0) + packs * KG["battery_pack"][k] + (KG["ceiling_duct"][k] if shelf > 0 else 0) + (KG["bigger_drier"][k] if shelf > 2.5 else 0)
 
 
 MUSH1 = dict(C.MUSH)
@@ -62,11 +63,17 @@ def climate(a):
     return a, out
 
 
-def run(cl, lamp, shelf, panels, care, goal="grams", case="exp", min_g=0.0, roof=0, mush=0, swap=0, relax={}):
+def run(cl, lamp, shelf, panels, care, goal="grams", case="exp", min_g=0.0, roof=0, mush=0, swap=0, hot=HOT, guard=True, relax={}):
     """One city and month. care: minutes a day. No crop above 20% of the area, as the brief asks, so the cap grows with the garden."""
     lamps(LAMPS[lamp]); C.MUSH.update({k: v * (1 + mush) for k, v in MUSH1.items()})        # mush: a second batch of 1 kg of dry straw a week, 4 min and 0.2 kWh a day (ASSUMED)
-    o = C.BASE | dict(area=C.BASE["area"] | {"shelves": 2.0 + shelf + swap, "root_trays": 1.5 - swap}, labor=care, mushroom_labor=4.0 * (1 + mush), energy_extra=-0.2 * mush, cap=0.2 * (6 + shelf), drying=MACHINE(shelf)[1]) | relax
-    return C.solve(cl | dict(pv=cl["pv"] + (panels - N0) * cl["panel"] + roof * cl["roof_panel"]), case, o, goal=goal, min_g=min_g)
+    o = C.BASE | dict(area=C.BASE["area"] | {"shelves": 2.0 + shelf + swap, "root_trays": 1.5 - swap}, labor=care, mushroom_labor=4.0 * (1 + mush), energy_extra=-0.2 * mush - hot, cap=0.2 * (6 + shelf), drying=MACHINE(shelf)[1]) | relax
+    if swap and guard:                                                          # smaller root trays must not cost roots, fruiting crops or legumes: each keeps the light it gets with the full trays, as far as they hold it
+        a = run(cl, lamp, shelf, panels, care, roof=roof, mush=mush, hot=hot, case=case, relax={k: v for k, v in relax.items() if k != "area"})
+        if a:
+            x = {c: q for c, q in a["mix"].items() if C.C.group[c] in ("roots", "fruiting", "legumes")}; tray = sum(q["m2"] for c, q in x.items() if C.C.zone[c] == "root_trays")
+            o["least"] = {c: .97 * q["mol"] * (min(1.0, o["area"]["root_trays"] / tray) if C.C.zone[c] == "root_trays" else 1.0) for c, q in x.items()}
+    cl = cl | dict(pv=cl["pv"] + (panels - N0) * cl["panel"] + roof * cl["roof_panel"]); r = C.solve(cl, case, o, goal=goal, min_g=min_g)
+    return r if r or "least" not in o else C.solve(cl, case, {k: v for k, v in o.items() if k != "least"}, goal=goal, min_g=min_g)          # better fewer roots than no full garden at all
 
 
 def job(a):
@@ -81,7 +88,7 @@ def job(a):
 
 def low_weight():
     """Month averages for small steps: shelves, ground panels, roof panels on a longer roof, a second batch of mushrooms, leaves in part of the root trays."""
-    return [(a, n, r, u, w) for a in (0, .5, 1, 1.275, 1.5, 2, 2.3) for n in range(8, 14) for r in (0, 1, 2) for u in (0, 1) for w in (0, 1)]
+    return [(a, n, r, u, w) for a in (0, .5, 1, 1.275, 1.5, 2, 2.3) for n in range(8, 14) for r in (0, 1, 2) for u in (0, 1) for w in (0, .5)]
 
 
 def low_job(a):

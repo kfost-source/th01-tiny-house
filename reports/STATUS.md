@@ -14,14 +14,16 @@
 
 ## More food for more weight (2026-12-24)
 
-- **Result (DEC-021):** no spare weight yet, so the garden starts with what adds none: better lamps, and 1 m² of root trays turned into leaf trays. 489 to 519 g/day, 20 kg lighter.
-- **Waiting for weight savings, in this order:** second mushrooms (625 g/day, 79 kg to save first, the 57 kg of the gooseneck included), sixth roof panel (645, 93 kg), 1.3 m² of shelves (689, 136 kg), then 1 m² more shelves and five ground panels (829, 267 kg).
-- **Correction:** the food figures in the sections below are month averages, about 8% too high. Lamps go off in dark spells.
-- **Found on the way:** 16 kg of wet mushroom straw is in no weight line. The house needs outside power in dark spells even in months with the full garden, about 0.7 kWh/day.
-- **Limits:** electricity first, then shelf area and care time. Calories stay near 3 to 5% of two adults' needs.
-- **Files:** `reports/gate-1/spare-weight-food.md`, `decisions/DEC-021.md`, `garden/spare_weight.py`, `garden/spare_weight_days.py`, `tests/test_spare_weight.py`. Proposed shared numbers are in the report, not applied.
-- **Checked:** by a separate reviewer, 12 findings, acted on or stated. The ranked steps came after and were tested, not reviewed again.
-- **Unproven:** every yield, care time and added weight; space for shelves and mushrooms in the gooseneck, whose floor plan does not exist yet.
+- **Plan (DEC-021):** better lamps, half a square metre of root trays turned into leaf trays, a second batch of mushrooms and a sixth roof panel. 475 to **620 g/day** for a net 14 kg, or 552 with four moves a year (518 if mushrooms need six weeks to restart). Fallback with four roof panels: 571, or 503.
+- **Misses SYS-014 (800 g/day) in every city and month.** Electricity stops it first, then care time. 800 would take about 200 kg if never moved, more than 280 kg with four moves, and room that is not there. **SYS-013 holds only while parked** and outside winter mode: mushrooms are the 15th crop.
+- **Weight:** likely about 5,182 kg with this plan, 79 kg over the 10% rule. DEC-028 counts five roof panels and a full square metre of root trays gone; the two must be brought together.
+- **Variety kept:** a full square metre of leaf trays would save 10 kg more, but cost most potatoes and tomatoes.
+- **No room:** 0.95 m² of new shelves (+36 g/day, 37 kg). Power equipment took the place over the dosing machine.
+- **Correction:** the food figures in the sections below are month averages with 0.9 kWh/day of hot water. Hour by hour and with 1.7 kWh they are about 11% lower.
+- **Power:** still about 0.8 kWh/day of outside power in months with the full garden.
+- **Files:** `reports/gate-1/spare-weight-food.md`, `decisions/DEC-021.md`, `garden/spare_weight.py`, `garden/spare_weight_days.py`, `garden/spare_weight_crops.csv`, `tests/test_spare_weight.py`. Proposed shared numbers are in the report, not applied.
+- **Checked:** by a separate reviewer twice, 12 and 8 findings, corrected or stated. The last corrections were not reviewed again.
+- **Unproven:** every yield, care time and added weight; four weeks of rest after a move; 15 L of garden water on the road; the house model on the gooseneck body.
 
 ## Where the design stands
 
@@ -50,6 +52,16 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 2. Chassis: size the axle tube, the flexible hanger and the neck again for the gooseneck, in simulation.
 3. Confirm the backup heater's listing. Choose foam and fire barrier for the battery box: 34 mm is there for both. The shell study must let the floor carry the frame's sideways shear.
 4. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
+
+## Water system, concept (2026-12-24)
+
+- **Result (DEC-023):** pump and pressure tank, 15 L heater held at 60 °C, holding tanks, and an open drop through air wherever drinking water meets other water. A test fails if a pipe on the drawing joins the two. Parts fit the present 156 kg. Pipe routes and tank places wait for the new layout.
+- **Shower:** 12 L each. The loop that reuses one person's own water is a later module, locked off until germ tests pass.
+- **Tanks:** keep 200 L, about 3 days. 300 L gives 4.7 days for 25 kg more on the road and 125 kg parked: leave room for it.
+- **Proposed shared numbers, not entered:** `hot_water` 0.9 to 2.2 kWh/day; 20 L a week of old nutrient water.
+- **Not met or not shown:** draining the whole house in one action, automatic flushing of every tap, any leak shut within 60 seconds (SYS-009), full emptying before frost, clean water in the loop.
+- **Files:** `reports/gate-1/water-system.md`, `water/`, `sim/water/`, `tests/test_water.py`.
+- **Checked:** by a separate reviewer, 13 findings, acted on or stated; the corrections were not reviewed again. No physical test.
 
 ## Backup heater and extraction (2026-12-24)
 
