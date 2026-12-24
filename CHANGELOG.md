@@ -3,6 +3,8 @@
 ## Unreleased, Concept stage
 
 - Concept electrical design (DEC-024): two halves that run apart, one-line diagram, protection study and wire schedule in `electronics/power/`. 147 kg against 116 budgeted. Solar arc and earth-fault protection is an open hazard, and 72 hours without sun works only in a strict saver mode. `params/th01.yaml` is not changed yet.
+- Two small 115 V climate units instead of one (DEC-029), about +15 kg. Gravity toilet with its own open cup and pump, waste tank 100 L (DEC-023). Shared numbers unchanged; values proposed.
+- CAD route (DEC-026): `cad/route/` builds a FreeCAD master, STEP AP242 and a Blender twin from `params/th01.yaml`, then checks that they match, looks for clashes and adds up the mass. Proven on test parts with 20 planted faults. The Onshape part is written but has never run.
 - Shell joints and dew-point map (DEC-027): `sim/shell-joints/`, `reports/gate-1/shell-joints.md`. Foam to foam with glass-fibre angles; wheel covers, skylight curb and inverter bay need more foam than planned. Shared numbers unchanged.
 - Concept water system (DEC-023): `water/`, `sim/water/`, `reports/gate-1/water-system.md`. Shared numbers unchanged; hot water needs about 2.2 kWh/day against 0.9 budgeted.
 - Trailer type chosen for the new limit (DEC-020): gooseneck with a bed area over the truck, 8.6 m. Likely 5,160 kg, 57 kg short of the 10% rule. Study of five trailers in `sim/gooseneck/`. `params/th01.yaml` is not changed yet. Nobody outside is contacted during design.

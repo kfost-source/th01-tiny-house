@@ -12,6 +12,18 @@
 - **Next:** cut weight, interior layout, sway study, 3D frame model of the neck, then CAD. `params/th01.yaml` and the sections below still describe the 10,000 lb bumper-pull.
 - **Files:** `reports/gate-1/gooseneck.md`, `decisions/DEC-020.md`, `sim/gooseneck/`, `tests/test_gooseneck.py`.
 
+## CAD route (2026-12-24)
+
+- **Result:** one command builds a FreeCAD master, a STEP file and a Blender model from the shared numbers, then checks match, clashes and mass (DEC-026). Test parts only; the house is not drawn.
+- **Proven:** the test parts match in FreeCAD, STEP and Blender. 20 planted faults were all caught, among them a hole 1 mm off, a mirrored part, an old file, a lost part and a flap that hits something only while it opens.
+- **Size trial:** 800 simple parts built and checked in 68 s.
+- **Not run:** Onshape. It needs an API key pair from the owner's Onshape account.
+- **Ready for the gooseneck:** part names for neck, coupler, raised floor and steps; road limits and weight cap switch on for the house.
+- **Before the house can be drawn:** the final layout, and densities of aluminium, steel and every other drawn material in `params/th01.yaml`. The house refuses materials typed elsewhere. The chassis and layout models must be rewritten in the new form.
+- **Unproven:** real, detailed parts at house size, hitch and axle loads from CAD, true surface finishes.
+- **Files:** `cad/route/README.md`, `cad/parity/test-rig/`, `decisions/DEC-026.md`, `tests/test_cad_route.py`.
+- **Checked:** by a separate reviewer, 12 findings, most fixed, the rest listed in DEC-026. The fixes were tested, not reviewed again.
+
 ## Where the design stands
 
 See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8.
@@ -53,12 +65,22 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 - **Files:** `reports/gate-1/electrical.md`, `decisions/DEC-024.md`, `electronics/power/`, `tests/test_power.py`.
 - **Checked:** by a separate reviewer twice, 12 and 8 findings, acted on or stated. The last corrections and the locker study were tested, not reviewed again.
 
+## Climate units (2026-12-24)
+
+- **Result (DEC-029):** two small 115 V units, one for the rooms and one for the garden, and the dehumidifier stays. About +15 kg. Fallback: one unit with a plate exchanger, about -20 kg, warmer garden, no spare.
+- **One unit lost:** with garden doors open and a fan, a Phoenix July peaks at 34 °C in the rooms, against 49 with no cooling.
+- **Deep cold:** the units stop at -25 °C, so the backup heater is needed in Minneapolis even when both work.
+- **Proposed shared number, not entered:** climate line 132 to 147 kg.
+- **Unproven:** exact models, control by the room's sensor, refrigerant in a small closed garden, a wall unit in damp air.
+- **Files:** `reports/gate-1/climate-units.md`, `sim/moisture/units.py`, `sim/moisture/unit_lost.py`.
+
 ## Water system, concept (2026-12-24)
 
 - **Result (DEC-023):** pump and pressure tank, 15 L heater held at 60 °C, holding tanks, and an open drop through air wherever drinking water meets other water. A test fails if a pipe on the drawing joins the two. Parts fit the present 156 kg. Pipe routes and tank places wait for the new layout.
 - **Shower:** 12 L each. The loop that reuses one person's own water is a later module, locked off until germ tests pass.
-- **Tanks:** keep 200 L, about 3 days. 300 L gives 4.7 days for 25 kg more on the road and 125 kg parked: leave room for it.
-- **Proposed shared numbers, not entered:** `hot_water` 0.9 to 2.2 kWh/day; 20 L a week of old nutrient water.
+- **Tanks:** 200 / 120 / 100 L, 2.9 days. 300 L gives 4.4 days for 28 kg more on the road and 128 kg parked: leave room for it.
+- **Toilet:** plain gravity toilet right above the waste tank, fed from an open cup by a small pump. Saves about 19 kg, uses about 8 L/day (assumed).
+- **Proposed shared numbers, not entered:** `hot_water` 0.9 to 2.2 kWh/day; 20 L a week of old nutrient water; `toilet` 3 to 8 L/day; waste tank 80 to 100 L.
 - **Not met or not shown:** draining the whole house in one action, automatic flushing of every tap, any leak shut within 60 seconds (SYS-009), full emptying before frost, clean water in the loop.
 - **Files:** `reports/gate-1/water-system.md`, `water/`, `sim/water/`, `tests/test_water.py`.
 - **Checked:** by a separate reviewer, 13 findings, acted on or stated; the corrections were not reviewed again. No physical test.
