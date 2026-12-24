@@ -1,0 +1,1685 @@
+pair,check,part,measured,limit,verdict
+FreeCAD to STEP,made from the same parameters,whole model,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-GRW-DOS-0004-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-GRW-DOS-0004-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-GRW-DOS-0004-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-GRW-DOS-0004-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-GRW-DOS-0004-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-GRW-DOS-0004-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-GRW-DOS-0004-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-GRW-DOS-0004-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-GRW-DOS-0004-A,1.27106e-13,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-GRW-DOS-0004-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-GRW-DOS-0004-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-GRW-DOS-0004-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-GRW-SUN-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-GRW-SUN-0001-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-GRW-SUN-0001-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-GRW-SUN-0001-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-GRW-SUN-0001-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-GRW-SUN-0001-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-GRW-SUN-0001-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-GRW-SUN-0001-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-GRW-SUN-0001-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-GRW-SUN-0001-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-GRW-SUN-0001-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-GRW-SUN-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-GRW-SHV-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-GRW-SHV-0001-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-GRW-SHV-0001-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-GRW-SHV-0001-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-GRW-SHV-0001-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-GRW-SHV-0001-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-GRW-SHV-0001-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-GRW-SHV-0001-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-GRW-SHV-0001-A,4.54747e-13,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-GRW-SHV-0001-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-GRW-SHV-0001-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-GRW-SHV-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-GRW-MSH-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-GRW-MSH-0001-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-GRW-MSH-0001-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-GRW-MSH-0001-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-GRW-MSH-0001-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-GRW-MSH-0001-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-GRW-MSH-0001-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-GRW-MSH-0001-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-GRW-MSH-0001-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-GRW-MSH-0001-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-GRW-MSH-0001-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-GRW-MSH-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-GRW-DOS-0002-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-GRW-DOS-0002-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-GRW-DOS-0002-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-GRW-DOS-0002-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-GRW-DOS-0002-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-GRW-DOS-0002-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-GRW-DOS-0002-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-GRW-DOS-0002-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-GRW-DOS-0002-A,2.84217e-14,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-GRW-DOS-0002-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-GRW-DOS-0002-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-GRW-DOS-0002-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-WAT-FRS-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-WAT-FRS-0001-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-WAT-FRS-0001-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-WAT-FRS-0001-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-WAT-FRS-0001-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-WAT-FRS-0001-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-WAT-FRS-0001-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-WAT-FRS-0001-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-WAT-FRS-0001-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-WAT-FRS-0001-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-WAT-FRS-0001-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-WAT-FRS-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-WAT-FRS-0002-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-WAT-FRS-0002-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-WAT-FRS-0002-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-WAT-FRS-0002-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-WAT-FRS-0002-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-WAT-FRS-0002-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-WAT-FRS-0002-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-WAT-FRS-0002-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-WAT-FRS-0002-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-WAT-FRS-0002-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-WAT-FRS-0002-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-WAT-FRS-0002-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-WAT-GRY-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-WAT-GRY-0001-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-WAT-GRY-0001-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-WAT-GRY-0001-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-WAT-GRY-0001-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-WAT-GRY-0001-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-WAT-GRY-0001-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-WAT-GRY-0001-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-WAT-GRY-0001-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-WAT-GRY-0001-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-WAT-GRY-0001-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-WAT-GRY-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-WAT-WST-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-WAT-WST-0001-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-WAT-WST-0001-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-WAT-WST-0001-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-WAT-WST-0001-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-WAT-WST-0001-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-WAT-WST-0001-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-WAT-WST-0001-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-WAT-WST-0001-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-WAT-WST-0001-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-WAT-WST-0001-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-WAT-WST-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-WAT-GRY-0002-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-WAT-GRY-0002-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-WAT-GRY-0002-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-WAT-GRY-0002-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-WAT-GRY-0002-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-WAT-GRY-0002-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-WAT-GRY-0002-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-WAT-GRY-0002-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-WAT-GRY-0002-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-WAT-GRY-0002-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-WAT-GRY-0002-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-WAT-GRY-0002-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-WAT-HOT-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-WAT-HOT-0001-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-WAT-HOT-0001-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-WAT-HOT-0001-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-WAT-HOT-0001-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-WAT-HOT-0001-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-WAT-HOT-0001-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-WAT-HOT-0001-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-WAT-HOT-0001-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-WAT-HOT-0001-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-WAT-HOT-0001-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-WAT-HOT-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-BTH-SHW-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-BTH-SHW-0001-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-BTH-SHW-0001-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-BTH-SHW-0001-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-BTH-SHW-0001-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-BTH-SHW-0001-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-BTH-SHW-0001-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-BTH-SHW-0001-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-BTH-SHW-0001-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-BTH-SHW-0001-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-BTH-SHW-0001-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-BTH-SHW-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-BTH-TOI-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-BTH-TOI-0001-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-BTH-TOI-0001-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-BTH-TOI-0001-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-BTH-TOI-0001-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-BTH-TOI-0001-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-BTH-TOI-0001-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-BTH-TOI-0001-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-BTH-TOI-0001-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-BTH-TOI-0001-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-BTH-TOI-0001-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-BTH-TOI-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-BTH-FIX-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-BTH-FIX-0001-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-BTH-FIX-0001-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-BTH-FIX-0001-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-BTH-FIX-0001-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-BTH-FIX-0001-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-BTH-FIX-0001-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-BTH-FIX-0001-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-BTH-FIX-0001-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-BTH-FIX-0001-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-BTH-FIX-0001-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-BTH-FIX-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-CLI-HPM-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-CLI-HPM-0001-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-CLI-HPM-0001-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-CLI-HPM-0001-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-CLI-HPM-0001-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-CLI-HPM-0001-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-CLI-HPM-0001-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-CLI-HPM-0001-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-CLI-HPM-0001-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-CLI-HPM-0001-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-CLI-HPM-0001-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-CLI-HPM-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-CLI-HPM-0003-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-CLI-HPM-0003-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-CLI-HPM-0003-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-CLI-HPM-0003-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-CLI-HPM-0003-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-CLI-HPM-0003-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-CLI-HPM-0003-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-CLI-HPM-0003-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-CLI-HPM-0003-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-CLI-HPM-0003-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-CLI-HPM-0003-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-CLI-HPM-0003-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-CLI-HPM-0002-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-CLI-HPM-0002-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-CLI-HPM-0002-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-CLI-HPM-0002-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-CLI-HPM-0002-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-CLI-HPM-0002-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-CLI-HPM-0002-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-CLI-HPM-0002-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-CLI-HPM-0002-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-CLI-HPM-0002-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-CLI-HPM-0002-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-CLI-HPM-0002-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-CLI-DEH-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-CLI-DEH-0001-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-CLI-DEH-0001-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-CLI-DEH-0001-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-CLI-DEH-0001-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-CLI-DEH-0001-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-CLI-DEH-0001-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-CLI-DEH-0001-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-CLI-DEH-0001-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-CLI-DEH-0001-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-CLI-DEH-0001-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-CLI-DEH-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-CLI-HTR-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-CLI-HTR-0001-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-CLI-HTR-0001-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-CLI-HTR-0001-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-CLI-HTR-0001-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-CLI-HTR-0001-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-CLI-HTR-0001-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-CLI-HTR-0001-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-CLI-HTR-0001-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-CLI-HTR-0001-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-CLI-HTR-0001-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-CLI-HTR-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-CLI-HTR-0002-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-CLI-HTR-0002-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-CLI-HTR-0002-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-CLI-HTR-0002-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-CLI-HTR-0002-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-CLI-HTR-0002-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-CLI-HTR-0002-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-CLI-HTR-0002-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-CLI-HTR-0002-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-CLI-HTR-0002-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-CLI-HTR-0002-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-CLI-HTR-0002-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-INT-KIT-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-INT-KIT-0001-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-INT-KIT-0001-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-INT-KIT-0001-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-INT-KIT-0001-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-INT-KIT-0001-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-INT-KIT-0001-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-INT-KIT-0001-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-INT-KIT-0001-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-INT-KIT-0001-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-INT-KIT-0001-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-INT-KIT-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-INT-KIT-0004-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-INT-KIT-0004-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-INT-KIT-0004-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-INT-KIT-0004-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-INT-KIT-0004-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-INT-KIT-0004-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-INT-KIT-0004-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-INT-KIT-0004-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-INT-KIT-0004-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-INT-KIT-0004-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-INT-KIT-0004-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-INT-KIT-0004-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-INT-LNG-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-INT-LNG-0001-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-INT-LNG-0001-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-INT-LNG-0001-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-INT-LNG-0001-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-INT-LNG-0001-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-INT-LNG-0001-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-INT-LNG-0001-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-INT-LNG-0001-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-INT-LNG-0001-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-INT-LNG-0001-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-INT-LNG-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-INT-LNG-0002-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-INT-LNG-0002-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-INT-LNG-0002-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-INT-LNG-0002-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-INT-LNG-0002-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-INT-LNG-0002-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-INT-LNG-0002-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-INT-LNG-0002-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-INT-LNG-0002-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-INT-LNG-0002-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-INT-LNG-0002-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-INT-LNG-0002-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-INT-LNG-0003-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-INT-LNG-0003-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-INT-LNG-0003-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-INT-LNG-0003-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-INT-LNG-0003-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-INT-LNG-0003-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-INT-LNG-0003-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-INT-LNG-0003-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-INT-LNG-0003-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-INT-LNG-0003-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-INT-LNG-0003-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-INT-LNG-0003-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-INT-LNG-0004-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-INT-LNG-0004-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-INT-LNG-0004-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-INT-LNG-0004-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-INT-LNG-0004-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-INT-LNG-0004-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-INT-LNG-0004-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-INT-LNG-0004-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-INT-LNG-0004-A,3.55271e-15,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-INT-LNG-0004-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-INT-LNG-0004-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-INT-LNG-0004-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-BAT-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-BAT-0001-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-BAT-0001-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-BAT-0001-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-BAT-0001-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-BAT-0001-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-BAT-0001-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-BAT-0001-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-BAT-0001-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-BAT-0001-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-BAT-0001-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-BAT-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-BAT-0002-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-BAT-0002-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-BAT-0002-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-BAT-0002-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-BAT-0002-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-BAT-0002-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-BAT-0002-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-BAT-0002-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-BAT-0002-A,1.42109e-14,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-BAT-0002-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-BAT-0002-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-BAT-0002-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-BAT-0002-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-BAT-0002-A#2,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-BAT-0002-A#2,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-BAT-0002-A#2,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-BAT-0002-A#2,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-BAT-0002-A#2,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-BAT-0002-A#2,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-BAT-0002-A#2,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-BAT-0002-A#2,1.42109e-14,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-BAT-0002-A#2,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-BAT-0002-A#2,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-BAT-0002-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-BAT-0002-A#3,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-BAT-0002-A#3,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-BAT-0002-A#3,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-BAT-0002-A#3,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-BAT-0002-A#3,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-BAT-0002-A#3,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-BAT-0002-A#3,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-BAT-0002-A#3,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-BAT-0002-A#3,1.42109e-14,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-BAT-0002-A#3,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-BAT-0002-A#3,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-BAT-0002-A#3,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-BAT-0002-A#4,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-BAT-0002-A#4,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-BAT-0002-A#4,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-BAT-0002-A#4,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-BAT-0002-A#4,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-BAT-0002-A#4,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-BAT-0002-A#4,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-BAT-0002-A#4,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-BAT-0002-A#4,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-BAT-0002-A#4,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-BAT-0002-A#4,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-BAT-0002-A#4,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-BAT-0002-A#5,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-BAT-0002-A#5,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-BAT-0002-A#5,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-BAT-0002-A#5,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-BAT-0002-A#5,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-BAT-0002-A#5,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-BAT-0002-A#5,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-BAT-0002-A#5,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-BAT-0002-A#5,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-BAT-0002-A#5,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-BAT-0002-A#5,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-BAT-0002-A#5,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-BAT-0002-A#6,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-BAT-0002-A#6,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-BAT-0002-A#6,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-BAT-0002-A#6,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-BAT-0002-A#6,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-BAT-0002-A#6,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-BAT-0002-A#6,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-BAT-0002-A#6,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-BAT-0002-A#6,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-BAT-0002-A#6,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-BAT-0002-A#6,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-BAT-0002-A#6,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-INT-BED-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-INT-BED-0001-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-INT-BED-0001-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-INT-BED-0001-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-INT-BED-0001-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-INT-BED-0001-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-INT-BED-0001-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-INT-BED-0001-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-INT-BED-0001-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-INT-BED-0001-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-INT-BED-0001-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-INT-BED-0001-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-INT-BED-0002-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-INT-BED-0002-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-INT-BED-0002-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-INT-BED-0002-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-INT-BED-0002-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-INT-BED-0002-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-INT-BED-0002-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-INT-BED-0002-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-INT-BED-0002-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-INT-BED-0002-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-INT-BED-0002-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-INT-BED-0002-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-SOL-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-SOL-0101-A,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-SOL-0101-A,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-SOL-0101-A,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-SOL-0101-A,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-SOL-0101-A,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-SOL-0101-A,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-SOL-0101-A,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-SOL-0101-A,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-SOL-0101-A,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-SOL-0101-A,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-SOL-0101-A,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-SOL-0101-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-SOL-0101-A#2,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-SOL-0101-A#2,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-SOL-0101-A#2,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-SOL-0101-A#2,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-SOL-0101-A#2,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-SOL-0101-A#2,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-SOL-0101-A#2,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-SOL-0101-A#2,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-SOL-0101-A#2,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-SOL-0101-A#2,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-SOL-0101-A#2,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-SOL-0101-A#3,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-SOL-0101-A#3,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-SOL-0101-A#3,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-SOL-0101-A#3,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-SOL-0101-A#3,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-SOL-0101-A#3,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-SOL-0101-A#3,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-SOL-0101-A#3,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-SOL-0101-A#3,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-SOL-0101-A#3,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-SOL-0101-A#3,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-SOL-0101-A#3,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-SOL-0101-A#4,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-SOL-0101-A#4,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-SOL-0101-A#4,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-SOL-0101-A#4,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-SOL-0101-A#4,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-SOL-0101-A#4,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-SOL-0101-A#4,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-SOL-0101-A#4,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-SOL-0101-A#4,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-SOL-0101-A#4,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-SOL-0101-A#4,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-SOL-0101-A#4,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-SOL-0101-A#5,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-SOL-0101-A#5,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-SOL-0101-A#5,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-SOL-0101-A#5,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-SOL-0101-A#5,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-SOL-0101-A#5,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-SOL-0101-A#5,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-SOL-0101-A#5,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-SOL-0101-A#5,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-SOL-0101-A#5,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-SOL-0101-A#5,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-SOL-0101-A#5,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-SOL-0101-A#6,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-SOL-0101-A#6,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-SOL-0101-A#6,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-SOL-0101-A#6,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-SOL-0101-A#6,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-SOL-0101-A#6,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-SOL-0101-A#6,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-SOL-0101-A#6,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-SOL-0101-A#6,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-SOL-0101-A#6,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-SOL-0101-A#6,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-SOL-0101-A#6,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-SOL-0101-A#7,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-SOL-0101-A#7,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-SOL-0101-A#7,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-SOL-0101-A#7,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-SOL-0101-A#7,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-SOL-0101-A#7,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-SOL-0101-A#7,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-SOL-0101-A#7,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-SOL-0101-A#7,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-SOL-0101-A#7,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-SOL-0101-A#7,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-SOL-0101-A#7,0,0,PASS
+FreeCAD to STEP,"one closed solid, FreeCAD",TH01-PWR-SOL-0101-A#8,0,0,PASS
+FreeCAD to STEP,"one closed solid, STEP read by build123d",TH01-PWR-SOL-0101-A#8,0,0,PASS
+FreeCAD to STEP,"source to FreeCAD volume, share",TH01-PWR-SOL-0101-A#8,0,1e-06,PASS
+FreeCAD to STEP,"source to FreeCAD center, mm",TH01-PWR-SOL-0101-A#8,0,0.001,PASS
+FreeCAD to STEP,"source to FreeCAD box, mm",TH01-PWR-SOL-0101-A#8,0,0.01,PASS
+FreeCAD to STEP,in its assembly,TH01-PWR-SOL-0101-A#8,0,0,PASS
+FreeCAD to STEP,"volume, share",TH01-PWR-SOL-0101-A#8,0,0.001,PASS
+FreeCAD to STEP,"box, mm",TH01-PWR-SOL-0101-A#8,0,0.1,PASS
+FreeCAD to STEP,"part center, mm (own check)",TH01-PWR-SOL-0101-A#8,0,0.05,PASS
+FreeCAD to STEP,"mass, share",TH01-PWR-SOL-0101-A#8,0,0.001,PASS
+FreeCAD to STEP,"corners and circle centers, mm (own check)",TH01-PWR-SOL-0101-A#8,0,0.05,PASS
+FreeCAD to STEP,"part properties, FreeCAD",TH01-PWR-SOL-0101-A#8,0,0,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-GRW-DOS-0004-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-GRW-DOS-0004-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-GRW-DOS-0004-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-GRW-DOS-0004-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-GRW-DOS-0004-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-GRW-DOS-0004-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-GRW-SUN-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-GRW-SUN-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-GRW-SUN-0001-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-GRW-SUN-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-GRW-SUN-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-GRW-SUN-0001-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-GRW-SHV-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-GRW-SHV-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-GRW-SHV-0001-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-GRW-SHV-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-GRW-SHV-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-GRW-SHV-0001-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-GRW-MSH-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-GRW-MSH-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-GRW-MSH-0001-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-GRW-MSH-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-GRW-MSH-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-GRW-MSH-0001-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-GRW-DOS-0002-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-GRW-DOS-0002-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-GRW-DOS-0002-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-GRW-DOS-0002-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-GRW-DOS-0002-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-GRW-DOS-0002-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-WAT-FRS-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-WAT-FRS-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-WAT-FRS-0001-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-WAT-FRS-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-WAT-FRS-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-WAT-FRS-0001-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-WAT-FRS-0002-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-WAT-FRS-0002-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-WAT-FRS-0002-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-WAT-FRS-0002-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-WAT-FRS-0002-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-WAT-FRS-0002-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-WAT-GRY-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-WAT-GRY-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-WAT-GRY-0001-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-WAT-GRY-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-WAT-GRY-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-WAT-GRY-0001-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-WAT-WST-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-WAT-WST-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-WAT-WST-0001-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-WAT-WST-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-WAT-WST-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-WAT-WST-0001-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-WAT-GRY-0002-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-WAT-GRY-0002-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-WAT-GRY-0002-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-WAT-GRY-0002-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-WAT-GRY-0002-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-WAT-GRY-0002-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-WAT-HOT-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-WAT-HOT-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-WAT-HOT-0001-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-WAT-HOT-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-WAT-HOT-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-WAT-HOT-0001-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-BTH-SHW-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-BTH-SHW-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-BTH-SHW-0001-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-BTH-SHW-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-BTH-SHW-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-BTH-SHW-0001-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-BTH-TOI-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-BTH-TOI-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-BTH-TOI-0001-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-BTH-TOI-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-BTH-TOI-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-BTH-TOI-0001-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-BTH-FIX-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-BTH-FIX-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-BTH-FIX-0001-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-BTH-FIX-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-BTH-FIX-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-BTH-FIX-0001-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HPM-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-CLI-HPM-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-CLI-HPM-0001-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HPM-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-CLI-HPM-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-CLI-HPM-0001-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HPM-0003-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-CLI-HPM-0003-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-CLI-HPM-0003-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HPM-0003-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-CLI-HPM-0003-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-CLI-HPM-0003-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HPM-0002-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-CLI-HPM-0002-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-CLI-HPM-0002-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HPM-0002-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-CLI-HPM-0002-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-CLI-HPM-0002-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-CLI-DEH-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-CLI-DEH-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-CLI-DEH-0001-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-CLI-DEH-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-CLI-DEH-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-CLI-DEH-0001-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HTR-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-CLI-HTR-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-CLI-HTR-0001-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HTR-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-CLI-HTR-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-CLI-HTR-0001-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HTR-0002-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-CLI-HTR-0002-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-CLI-HTR-0002-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HTR-0002-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-CLI-HTR-0002-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-CLI-HTR-0002-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-INT-KIT-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-INT-KIT-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-INT-KIT-0001-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-INT-KIT-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-INT-KIT-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-INT-KIT-0001-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-INT-KIT-0004-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-INT-KIT-0004-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-INT-KIT-0004-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-INT-KIT-0004-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-INT-KIT-0004-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-INT-KIT-0004-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-INT-LNG-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-INT-LNG-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-INT-LNG-0001-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-INT-LNG-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-INT-LNG-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-INT-LNG-0001-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-INT-LNG-0002-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-INT-LNG-0002-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-INT-LNG-0002-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-INT-LNG-0002-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-INT-LNG-0002-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-INT-LNG-0002-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-INT-LNG-0003-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-INT-LNG-0003-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-INT-LNG-0003-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-INT-LNG-0003-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-INT-LNG-0003-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-INT-LNG-0003-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-INT-LNG-0004-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-INT-LNG-0004-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-INT-LNG-0004-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-INT-LNG-0004-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-INT-LNG-0004-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-INT-LNG-0004-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-BAT-0001-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-BAT-0001-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-BAT-0002-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-BAT-0002-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#2|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#2|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-BAT-0002-A#2|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#2|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#2|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-BAT-0002-A#2|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#3|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#3|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-BAT-0002-A#3|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#3|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#3|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-BAT-0002-A#3|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#4|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#4|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-BAT-0002-A#4|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#4|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#4|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-BAT-0002-A#4|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#5|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#5|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-BAT-0002-A#5|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#5|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#5|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-BAT-0002-A#5|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#6|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#6|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-BAT-0002-A#6|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#6|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#6|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-BAT-0002-A#6|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-INT-BED-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-INT-BED-0001-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-INT-BED-0001-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-INT-BED-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-INT-BED-0001-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-INT-BED-0001-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-INT-BED-0002-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-INT-BED-0002-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-INT-BED-0002-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-INT-BED-0002-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-INT-BED-0002-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-INT-BED-0002-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-SOL-0101-A|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-SOL-0101-A|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#2|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#2|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-SOL-0101-A#2|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#2|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#2|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-SOL-0101-A#2|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#3|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#3|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-SOL-0101-A#3|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#3|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#3|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-SOL-0101-A#3|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#4|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#4|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-SOL-0101-A#4|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#4|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#4|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-SOL-0101-A#4|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#5|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#5|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-SOL-0101-A#5|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#5|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#5|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-SOL-0101-A#5|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#6|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#6|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-SOL-0101-A#6|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#6|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#6|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-SOL-0101-A#6|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#7|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#7|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-SOL-0101-A#7|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#7|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#7|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-SOL-0101-A#7|far top corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#8|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#8|origin corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-SOL-0101-A#8|origin corner,0,0.05,PASS
+FreeCAD to STEP,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#8|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#8|far top corner,0,0.001,PASS
+FreeCAD to STEP,"interface point, mm",TH01-PWR-SOL-0101-A#8|far top corner,0,0.05,PASS
+FreeCAD to STEP,"overall box, mm",whole model,0,0.1,PASS
+FreeCAD to STEP,"center of gravity, mm",whole model,0,1,PASS
+FreeCAD to Blender,made from the same parameters,whole model,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-GRW-DOS-0004-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-GRW-DOS-0004-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-GRW-DOS-0004-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-GRW-DOS-0004-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-GRW-DOS-0004-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-GRW-DOS-0004-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-GRW-DOS-0004-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-GRW-DOS-0004-A,5.63687e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-GRW-DOS-0004-A,4.00543e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-GRW-DOS-0004-A,2.06499e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-GRW-DOS-0004-A,0,1.635e-07,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-GRW-DOS-0004-A,4.12998e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-GRW-DOS-0004-A,4.56894e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-GRW-DOS-0004-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-GRW-DOS-0004-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-GRW-SUN-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-GRW-SUN-0001-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-GRW-SUN-0001-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-GRW-SUN-0001-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-GRW-SUN-0001-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-GRW-SUN-0001-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-GRW-SUN-0001-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-GRW-SUN-0001-A,5.40293e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-GRW-SUN-0001-A,5.72205e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-GRW-SUN-0001-A,5.16062e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-GRW-SUN-0001-A,0,9.1e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-GRW-SUN-0001-A,7.82792e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-GRW-SUN-0001-A,7.82792e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-GRW-SUN-0001-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-GRW-SUN-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-GRW-SHV-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-GRW-SHV-0001-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-GRW-SHV-0001-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-GRW-SHV-0001-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-GRW-SHV-0001-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-GRW-SHV-0001-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-GRW-SHV-0001-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-GRW-SHV-0001-A,2.10369e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-GRW-SHV-0001-A,3.85284e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-GRW-SHV-0001-A,4.43097e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-GRW-SHV-0001-A,0,5.1e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-GRW-SHV-0001-A,5.83101e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-GRW-SHV-0001-A,5.83101e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-GRW-SHV-0001-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-GRW-SHV-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-GRW-MSH-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-GRW-MSH-0001-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-GRW-MSH-0001-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-GRW-MSH-0001-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-GRW-MSH-0001-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-GRW-MSH-0001-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-GRW-MSH-0001-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-GRW-MSH-0001-A,4.60904e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-GRW-MSH-0001-A,9.53674e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-GRW-MSH-0001-A,5.02005e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-GRW-MSH-0001-A,0,1.65e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-GRW-MSH-0001-A,9.8145e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-GRW-MSH-0001-A,9.8145e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-GRW-MSH-0001-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-GRW-MSH-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-GRW-DOS-0002-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-GRW-DOS-0002-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-GRW-DOS-0002-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-GRW-DOS-0002-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-GRW-DOS-0002-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-GRW-DOS-0002-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-GRW-DOS-0002-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-GRW-DOS-0002-A,2.85888e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-GRW-DOS-0002-A,0.000212574,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-GRW-DOS-0002-A,0.000206724,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-GRW-DOS-0002-A,0,1.185e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-GRW-DOS-0002-A,0.000213001,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-GRW-DOS-0002-A,0.000213001,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-GRW-DOS-0002-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-GRW-DOS-0002-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-WAT-FRS-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-WAT-FRS-0001-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-WAT-FRS-0001-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-WAT-FRS-0001-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-WAT-FRS-0001-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-WAT-FRS-0001-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-WAT-FRS-0001-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-WAT-FRS-0001-A,2.98023e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-WAT-FRS-0001-A,0.000105286,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-WAT-FRS-0001-A,9.48738e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-WAT-FRS-0001-A,0,1.8e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-WAT-FRS-0001-A,0.00010642,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-WAT-FRS-0001-A,0.00010642,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-WAT-FRS-0001-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-WAT-FRS-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-WAT-FRS-0002-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-WAT-FRS-0002-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-WAT-FRS-0002-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-WAT-FRS-0002-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-WAT-FRS-0002-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-WAT-FRS-0002-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-WAT-FRS-0002-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-WAT-FRS-0002-A,6.68901e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-WAT-FRS-0002-A,0.00014267,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-WAT-FRS-0002-A,0.000141964,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-WAT-FRS-0002-A,0,4.9e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-WAT-FRS-0002-A,0.000144589,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-WAT-FRS-0002-A,0.000144589,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-WAT-FRS-0002-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-WAT-FRS-0002-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-WAT-GRY-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-WAT-GRY-0001-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-WAT-GRY-0001-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-WAT-GRY-0001-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-WAT-GRY-0001-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-WAT-GRY-0001-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-WAT-GRY-0001-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-WAT-GRY-0001-A,2.34343e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-WAT-GRY-0001-A,2.38419e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-WAT-GRY-0001-A,1.22878e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-WAT-GRY-0001-A,0,9.4e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-WAT-GRY-0001-A,3.42403e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-WAT-GRY-0001-A,3.42403e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-WAT-GRY-0001-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-WAT-GRY-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-WAT-WST-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-WAT-WST-0001-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-WAT-WST-0001-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-WAT-WST-0001-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-WAT-WST-0001-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-WAT-WST-0001-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-WAT-WST-0001-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-WAT-WST-0001-A,6.69245e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-WAT-WST-0001-A,7.15256e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-WAT-WST-0001-A,7.63405e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-WAT-WST-0001-A,0,8e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-WAT-WST-0001-A,0.000101181,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-WAT-WST-0001-A,0.000101181,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-WAT-WST-0001-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-WAT-WST-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-WAT-GRY-0002-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-WAT-GRY-0002-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-WAT-GRY-0002-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-WAT-GRY-0002-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-WAT-GRY-0002-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-WAT-GRY-0002-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-WAT-GRY-0002-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-WAT-GRY-0002-A,4.06214e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-WAT-GRY-0002-A,9.93013e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-WAT-GRY-0002-A,0.000103988,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-WAT-GRY-0002-A,0,5e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-WAT-GRY-0002-A,0.000110944,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-WAT-GRY-0002-A,0.000110944,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-WAT-GRY-0002-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-WAT-GRY-0002-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-WAT-HOT-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-WAT-HOT-0001-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-WAT-HOT-0001-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-WAT-HOT-0001-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-WAT-HOT-0001-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-WAT-HOT-0001-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-WAT-HOT-0001-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-WAT-HOT-0001-A,2.98023e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-WAT-HOT-0001-A,7.24792e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-WAT-HOT-0001-A,7.44952e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-WAT-HOT-0001-A,0,8.8e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-WAT-HOT-0001-A,7.83672e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-WAT-HOT-0001-A,7.83672e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-WAT-HOT-0001-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-WAT-HOT-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-BTH-SHW-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-BTH-SHW-0001-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-BTH-SHW-0001-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-BTH-SHW-0001-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-BTH-SHW-0001-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-BTH-SHW-0001-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-BTH-SHW-0001-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-BTH-SHW-0001-A,3.98867e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-BTH-SHW-0001-A,4.76837e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-BTH-SHW-0001-A,4.39467e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-BTH-SHW-0001-A,0,5.4e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-BTH-SHW-0001-A,6.39318e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-BTH-SHW-0001-A,6.39318e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-BTH-SHW-0001-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-BTH-SHW-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-BTH-TOI-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-BTH-TOI-0001-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-BTH-TOI-0001-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-BTH-TOI-0001-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-BTH-TOI-0001-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-BTH-TOI-0001-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-BTH-TOI-0001-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-BTH-TOI-0001-A,2.81466e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-BTH-TOI-0001-A,0.0002141,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-BTH-TOI-0001-A,0.000211274,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-BTH-TOI-0001-A,0,1.3e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-BTH-TOI-0001-A,0.000219669,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-BTH-TOI-0001-A,0.000219669,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-BTH-TOI-0001-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-BTH-TOI-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-BTH-FIX-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-BTH-FIX-0001-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-BTH-FIX-0001-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-BTH-FIX-0001-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-BTH-FIX-0001-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-BTH-FIX-0001-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-BTH-FIX-0001-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-BTH-FIX-0001-A,6.54567e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-BTH-FIX-0001-A,0.000206113,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-BTH-FIX-0001-A,0.000207401,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-BTH-FIX-0001-A,0,1.2e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-BTH-FIX-0001-A,0.000211968,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-BTH-FIX-0001-A,0.000211968,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-BTH-FIX-0001-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-BTH-FIX-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-CLI-HPM-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-CLI-HPM-0001-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-CLI-HPM-0001-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-CLI-HPM-0001-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-CLI-HPM-0001-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-CLI-HPM-0001-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-CLI-HPM-0001-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-CLI-HPM-0001-A,5.46376e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-CLI-HPM-0001-A,0.000179291,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-HPM-0001-A,0.000175874,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-CLI-HPM-0001-A,0,2.6e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-HPM-0001-A,0.000182823,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-HPM-0001-A,0.000182823,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-CLI-HPM-0001-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-CLI-HPM-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-CLI-HPM-0003-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-CLI-HPM-0003-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-CLI-HPM-0003-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-CLI-HPM-0003-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-CLI-HPM-0003-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-CLI-HPM-0003-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-CLI-HPM-0003-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-CLI-HPM-0003-A,5.46376e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-CLI-HPM-0003-A,0.0002141,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-HPM-0003-A,0.000210262,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-CLI-HPM-0003-A,0,2.58e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-HPM-0003-A,0.000217066,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-HPM-0003-A,0.000217066,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-CLI-HPM-0003-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-CLI-HPM-0003-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-CLI-HPM-0002-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-CLI-HPM-0002-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-CLI-HPM-0002-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-CLI-HPM-0002-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-CLI-HPM-0002-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-CLI-HPM-0002-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-CLI-HPM-0002-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-CLI-HPM-0002-A,2.52774e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-CLI-HPM-0002-A,0.000106812,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-HPM-0002-A,0.000103998,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-CLI-HPM-0002-A,0,4.2e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-HPM-0002-A,0.000127143,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-HPM-0002-A,0.000127143,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-CLI-HPM-0002-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-CLI-HPM-0002-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-CLI-DEH-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-CLI-DEH-0001-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-CLI-DEH-0001-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-CLI-DEH-0001-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-CLI-DEH-0001-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-CLI-DEH-0001-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-CLI-DEH-0001-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-CLI-DEH-0001-A,1.06853e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-CLI-DEH-0001-A,0.000168562,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-DEH-0001-A,0.000164656,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-CLI-DEH-0001-A,0,2.5e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-DEH-0001-A,0.000170744,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-DEH-0001-A,0.000170744,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-CLI-DEH-0001-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-CLI-DEH-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-CLI-HTR-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-CLI-HTR-0001-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-CLI-HTR-0001-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-CLI-HTR-0001-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-CLI-HTR-0001-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-CLI-HTR-0001-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-CLI-HTR-0001-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-CLI-HTR-0001-A,1.92951e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-CLI-HTR-0001-A,2.38419e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-HTR-0001-A,1.56479e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-CLI-HTR-0001-A,0,9.9e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-HTR-0001-A,2.90658e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-HTR-0001-A,2.90658e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-CLI-HTR-0001-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-CLI-HTR-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-CLI-HTR-0002-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-CLI-HTR-0002-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-CLI-HTR-0002-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-CLI-HTR-0002-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-CLI-HTR-0002-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-CLI-HTR-0002-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-CLI-HTR-0002-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-CLI-HTR-0002-A,2.71881e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-CLI-HTR-0002-A,1.19209e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-CLI-HTR-0002-A,7.17636e-06,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-CLI-HTR-0002-A,0,6.7e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-CLI-HTR-0002-A,1.27415e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-CLI-HTR-0002-A,1.27415e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-CLI-HTR-0002-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-CLI-HTR-0002-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-INT-KIT-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-INT-KIT-0001-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-INT-KIT-0001-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-INT-KIT-0001-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-INT-KIT-0001-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-INT-KIT-0001-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-INT-KIT-0001-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-INT-KIT-0001-A,3.66965e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-INT-KIT-0001-A,4.76837e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-INT-KIT-0001-A,3.87795e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-INT-KIT-0001-A,0,6.9e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-INT-KIT-0001-A,6.00588e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-INT-KIT-0001-A,6.00588e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-INT-KIT-0001-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-INT-KIT-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-INT-KIT-0004-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-INT-KIT-0004-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-INT-KIT-0004-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-INT-KIT-0004-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-INT-KIT-0004-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-INT-KIT-0004-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-INT-KIT-0004-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-INT-KIT-0004-A,7.48658e-09,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-INT-KIT-0004-A,7.86781e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-INT-KIT-0004-A,7.81275e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-INT-KIT-0004-A,0,4.8e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-INT-KIT-0004-A,9.6067e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-INT-KIT-0004-A,9.6067e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-INT-KIT-0004-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-INT-KIT-0004-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-INT-LNG-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-INT-LNG-0001-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-INT-LNG-0001-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-INT-LNG-0001-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-INT-LNG-0001-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-INT-LNG-0001-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-INT-LNG-0001-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-INT-LNG-0001-A,3.78442e-09,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-INT-LNG-0001-A,9.05991e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-INT-LNG-0001-A,8.04574e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-INT-LNG-0001-A,0,1.6e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-INT-LNG-0001-A,9.54735e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-INT-LNG-0001-A,9.54735e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-INT-LNG-0001-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-INT-LNG-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-INT-LNG-0002-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-INT-LNG-0002-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-INT-LNG-0002-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-INT-LNG-0002-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-INT-LNG-0002-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-INT-LNG-0002-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-INT-LNG-0002-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-INT-LNG-0002-A,3.78442e-09,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-INT-LNG-0002-A,4.29153e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-INT-LNG-0002-A,3.52674e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-INT-LNG-0002-A,0,1.6e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-INT-LNG-0002-A,5.24282e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-INT-LNG-0002-A,5.24282e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-INT-LNG-0002-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-INT-LNG-0002-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-INT-LNG-0003-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-INT-LNG-0003-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-INT-LNG-0003-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-INT-LNG-0003-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-INT-LNG-0003-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-INT-LNG-0003-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-INT-LNG-0003-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-INT-LNG-0003-A,2.88429e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-INT-LNG-0003-A,0.00023365,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-INT-LNG-0003-A,0.000222103,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-INT-LNG-0003-A,0,5.8924e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-INT-LNG-0003-A,0.000234679,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-INT-LNG-0003-A,0.000234679,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-INT-LNG-0003-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-INT-LNG-0003-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-INT-LNG-0004-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-INT-LNG-0004-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-INT-LNG-0004-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-INT-LNG-0004-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-INT-LNG-0004-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-INT-LNG-0004-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-INT-LNG-0004-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-INT-LNG-0004-A,6.77326e-10,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-INT-LNG-0004-A,7.62939e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-INT-LNG-0004-A,7.69189e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-INT-LNG-0004-A,0,2.65e-09,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-INT-LNG-0004-A,7.79049e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-INT-LNG-0004-A,7.79049e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-INT-LNG-0004-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-INT-LNG-0004-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-BAT-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-BAT-0001-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-BAT-0001-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-BAT-0001-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-BAT-0001-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-BAT-0001-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-BAT-0001-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-BAT-0001-A,2.11609e-07,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-BAT-0001-A,0.000154018,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-BAT-0001-A,0.00016551,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-BAT-0001-A,0,4.6e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-BAT-0001-A,0.000163028,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-BAT-0001-A,0.000163028,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-BAT-0001-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-BAT-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-BAT-0002-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-BAT-0002-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-BAT-0002-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-BAT-0002-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-BAT-0002-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-BAT-0002-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-BAT-0002-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-BAT-0002-A,8.93041e-09,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-BAT-0002-A,0.000104666,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-BAT-0002-A,0.000103849,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-BAT-0002-A,0,4.62e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-BAT-0002-A,0.000104701,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-BAT-0002-A,0.000104701,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-BAT-0002-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-BAT-0002-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-BAT-0002-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-BAT-0002-A#2,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-BAT-0002-A#2,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-BAT-0002-A#2,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-BAT-0002-A#2,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-BAT-0002-A#2,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-BAT-0002-A#2,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-BAT-0002-A#2,8.93041e-09,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-BAT-0002-A#2,0.000104666,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-BAT-0002-A#2,0.000105001,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-BAT-0002-A#2,0,4.62e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-BAT-0002-A#2,0.000105921,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-BAT-0002-A#2,0.000105921,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-BAT-0002-A#2,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-BAT-0002-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-BAT-0002-A#3,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-BAT-0002-A#3,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-BAT-0002-A#3,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-BAT-0002-A#3,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-BAT-0002-A#3,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-BAT-0002-A#3,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-BAT-0002-A#3,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-BAT-0002-A#3,8.93041e-09,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-BAT-0002-A#3,0.000104666,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-BAT-0002-A#3,0.000104966,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-BAT-0002-A#3,0,4.62e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-BAT-0002-A#3,0.000105885,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-BAT-0002-A#3,0.000105885,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-BAT-0002-A#3,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-BAT-0002-A#3,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-BAT-0002-A#4,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-BAT-0002-A#4,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-BAT-0002-A#4,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-BAT-0002-A#4,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-BAT-0002-A#4,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-BAT-0002-A#4,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-BAT-0002-A#4,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-BAT-0002-A#4,8.93041e-09,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-BAT-0002-A#4,0.000104666,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-BAT-0002-A#4,0.000103936,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-BAT-0002-A#4,0,4.62e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-BAT-0002-A#4,0.000104808,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-BAT-0002-A#4,0.000104808,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-BAT-0002-A#4,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-BAT-0002-A#4,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-BAT-0002-A#5,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-BAT-0002-A#5,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-BAT-0002-A#5,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-BAT-0002-A#5,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-BAT-0002-A#5,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-BAT-0002-A#5,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-BAT-0002-A#5,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-BAT-0002-A#5,8.93041e-09,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-BAT-0002-A#5,0.000104666,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-BAT-0002-A#5,0.000105087,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-BAT-0002-A#5,0,4.62e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-BAT-0002-A#5,0.000106027,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-BAT-0002-A#5,0.000106027,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-BAT-0002-A#5,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-BAT-0002-A#5,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-BAT-0002-A#6,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-BAT-0002-A#6,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-BAT-0002-A#6,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-BAT-0002-A#6,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-BAT-0002-A#6,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-BAT-0002-A#6,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-BAT-0002-A#6,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-BAT-0002-A#6,8.93041e-09,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-BAT-0002-A#6,0.000104666,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-BAT-0002-A#6,0.000105052,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-BAT-0002-A#6,0,4.62e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-BAT-0002-A#6,0.00010599,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-BAT-0002-A#6,0.00010599,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-BAT-0002-A#6,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-BAT-0002-A#6,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-INT-BED-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-INT-BED-0001-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-INT-BED-0001-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-INT-BED-0001-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-INT-BED-0001-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-INT-BED-0001-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-INT-BED-0001-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-INT-BED-0001-A,8.20437e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-INT-BED-0001-A,0.000236511,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-INT-BED-0001-A,0.000190869,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-INT-BED-0001-A,0,1.45198e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-INT-BED-0001-A,0.00023728,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-INT-BED-0001-A,0.00023728,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-INT-BED-0001-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-INT-BED-0001-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-INT-BED-0002-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-INT-BED-0002-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-INT-BED-0002-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-INT-BED-0002-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-INT-BED-0002-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-INT-BED-0002-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-INT-BED-0002-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-INT-BED-0002-A,8.47947e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-INT-BED-0002-A,9.53674e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-INT-BED-0002-A,4.82591e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-INT-BED-0002-A,0,1.5112e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-INT-BED-0002-A,9.73139e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-INT-BED-0002-A,9.73139e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-INT-BED-0002-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-INT-BED-0002-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-SOL-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-SOL-0101-A,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-SOL-0101-A,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-SOL-0101-A,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-SOL-0101-A,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-SOL-0101-A,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-SOL-0101-A,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-SOL-0101-A,4.11833e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-SOL-0101-A,0.000144958,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-SOL-0101-A,0.000147607,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-SOL-0101-A,0,1.48e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-SOL-0101-A,0.000168595,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-SOL-0101-A,0.000168595,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-SOL-0101-A,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-SOL-0101-A,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-SOL-0101-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-SOL-0101-A#2,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-SOL-0101-A#2,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-SOL-0101-A#2,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-SOL-0101-A#2,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-SOL-0101-A#2,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-SOL-0101-A#2,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-SOL-0101-A#2,4.11833e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-SOL-0101-A#2,6.86646e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-SOL-0101-A#2,7.50083e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-SOL-0101-A#2,0,1.48e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-SOL-0101-A#2,0.000110119,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-SOL-0101-A#2,0.000110119,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-SOL-0101-A#2,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-SOL-0101-A#2,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-SOL-0101-A#3,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-SOL-0101-A#3,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-SOL-0101-A#3,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-SOL-0101-A#3,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-SOL-0101-A#3,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-SOL-0101-A#3,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-SOL-0101-A#3,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-SOL-0101-A#3,4.11833e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-SOL-0101-A#3,6.67572e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-SOL-0101-A#3,3.32575e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-SOL-0101-A#3,0,1.48e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-SOL-0101-A#3,8.66035e-05,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-SOL-0101-A#3,8.66035e-05,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-SOL-0101-A#3,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-SOL-0101-A#3,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-SOL-0101-A#4,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-SOL-0101-A#4,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-SOL-0101-A#4,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-SOL-0101-A#4,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-SOL-0101-A#4,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-SOL-0101-A#4,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-SOL-0101-A#4,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-SOL-0101-A#4,4.11833e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-SOL-0101-A#4,8.57115e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-SOL-0101-A#4,9.07051e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-SOL-0101-A#4,0,1.48e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-SOL-0101-A#4,0.000121482,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-SOL-0101-A#4,0.000121482,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-SOL-0101-A#4,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-SOL-0101-A#4,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-SOL-0101-A#5,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-SOL-0101-A#5,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-SOL-0101-A#5,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-SOL-0101-A#5,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-SOL-0101-A#5,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-SOL-0101-A#5,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-SOL-0101-A#5,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-SOL-0101-A#5,4.11833e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-SOL-0101-A#5,0.000162005,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-SOL-0101-A#5,0.000164287,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-SOL-0101-A#5,0,1.48e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-SOL-0101-A#5,0.000183459,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-SOL-0101-A#5,0.000183459,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-SOL-0101-A#5,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-SOL-0101-A#5,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-SOL-0101-A#6,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-SOL-0101-A#6,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-SOL-0101-A#6,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-SOL-0101-A#6,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-SOL-0101-A#6,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-SOL-0101-A#6,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-SOL-0101-A#6,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-SOL-0101-A#6,4.11833e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-SOL-0101-A#6,0.000238299,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-SOL-0101-A#6,0.000239572,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-SOL-0101-A#6,0,1.48e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-SOL-0101-A#6,0.000253373,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-SOL-0101-A#6,0.000253373,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-SOL-0101-A#6,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-SOL-0101-A#6,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-SOL-0101-A#7,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-SOL-0101-A#7,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-SOL-0101-A#7,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-SOL-0101-A#7,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-SOL-0101-A#7,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-SOL-0101-A#7,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-SOL-0101-A#7,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-SOL-0101-A#7,4.11833e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-SOL-0101-A#7,0.000164032,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-SOL-0101-A#7,0.000166275,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-SOL-0101-A#7,0,1.48e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-SOL-0101-A#7,0.000185251,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-SOL-0101-A#7,0.000185251,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-SOL-0101-A#7,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-SOL-0101-A#7,0,0,PASS
+FreeCAD to Blender,"one closed solid, FreeCAD",TH01-PWR-SOL-0101-A#8,0,0,PASS
+FreeCAD to Blender,"one closed solid, Blender 5.3.1",TH01-PWR-SOL-0101-A#8,0,0,PASS
+FreeCAD to Blender,"source to FreeCAD volume, share",TH01-PWR-SOL-0101-A#8,0,1e-06,PASS
+FreeCAD to Blender,"source to FreeCAD center, mm",TH01-PWR-SOL-0101-A#8,0,0.001,PASS
+FreeCAD to Blender,"source to FreeCAD box, mm",TH01-PWR-SOL-0101-A#8,0,0.01,PASS
+FreeCAD to Blender,in its assembly,TH01-PWR-SOL-0101-A#8,0,0,PASS
+FreeCAD to Blender,closed pieces of the mesh,TH01-PWR-SOL-0101-A#8,0,0,PASS
+FreeCAD to Blender,"volume, share",TH01-PWR-SOL-0101-A#8,4.11833e-08,0.005,PASS
+FreeCAD to Blender,"box, mm",TH01-PWR-SOL-0101-A#8,8.7738e-05,0.5,PASS
+FreeCAD to Blender,"part center, mm (own check)",TH01-PWR-SOL-0101-A#8,9.26029e-05,0.5,PASS
+FreeCAD to Blender,"mass stored as a property, kg",TH01-PWR-SOL-0101-A#8,0,1.48e-08,PASS
+FreeCAD to Blender,"corners on the mesh, mm (own check)",TH01-PWR-SOL-0101-A#8,0.00012292,0.5,PASS
+FreeCAD to Blender,"surface points both ways, mm (own check)",TH01-PWR-SOL-0101-A#8,0.00012292,0.5,PASS
+FreeCAD to Blender,"part properties, FreeCAD",TH01-PWR-SOL-0101-A#8,0,0,PASS
+FreeCAD to Blender,"part properties, Blender 5.3.1",TH01-PWR-SOL-0101-A#8,0,0,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-GRW-DOS-0004-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-GRW-DOS-0004-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-GRW-DOS-0004-A|origin corner,0,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-GRW-DOS-0004-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-GRW-DOS-0004-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-GRW-DOS-0004-A|far top corner,4.12998e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-GRW-SUN-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-GRW-SUN-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-GRW-SUN-0001-A|origin corner,5.20706e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-GRW-SUN-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-GRW-SUN-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-GRW-SUN-0001-A|far top corner,0.000104158,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-GRW-SHV-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-GRW-SHV-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-GRW-SHV-0001-A|origin corner,3.85284e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-GRW-SHV-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-GRW-SHV-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-GRW-SHV-0001-A|far top corner,0.000204626,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-GRW-MSH-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-GRW-MSH-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-GRW-MSH-0001-A|origin corner,9.15527e-06,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-GRW-MSH-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-GRW-MSH-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-GRW-MSH-0001-A|far top corner,9.662e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-GRW-DOS-0002-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-GRW-DOS-0002-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-GRW-DOS-0002-A|origin corner,0.000200653,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-GRW-DOS-0002-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-GRW-DOS-0002-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-GRW-DOS-0002-A|far top corner,0.00039162,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-WAT-FRS-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-WAT-FRS-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-WAT-FRS-0001-A|origin corner,0.000105286,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-WAT-FRS-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-WAT-FRS-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-WAT-FRS-0001-A|far top corner,0.000144267,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-WAT-FRS-0002-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-WAT-FRS-0002-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-WAT-FRS-0002-A|origin corner,0.00014267,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-WAT-FRS-0002-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-WAT-FRS-0002-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-WAT-FRS-0002-A|far top corner,0.000201265,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-WAT-GRY-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-WAT-GRY-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-WAT-GRY-0001-A|origin corner,2.38419e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-WAT-GRY-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-WAT-GRY-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-WAT-GRY-0001-A|far top corner,9.8483e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-WAT-WST-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-WAT-WST-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-WAT-WST-0001-A|origin corner,5.3312e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-WAT-WST-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-WAT-WST-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-WAT-WST-0001-A|far top corner,0.000203719,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-WAT-GRY-0002-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-WAT-GRY-0002-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-WAT-GRY-0002-A|origin corner,9.83025e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-WAT-GRY-0002-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-WAT-GRY-0002-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-WAT-GRY-0002-A|far top corner,0.00011167,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-WAT-HOT-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-WAT-HOT-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-WAT-HOT-0001-A|origin corner,7.62999e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-WAT-HOT-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-WAT-HOT-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-WAT-HOT-0001-A|far top corner,2.28882e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-BTH-SHW-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-BTH-SHW-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-BTH-SHW-0001-A|origin corner,3.43984e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-BTH-SHW-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-BTH-SHW-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-BTH-SHW-0001-A|far top corner,9.83904e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-BTH-TOI-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-BTH-TOI-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-BTH-TOI-0001-A|origin corner,0.00020358,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-BTH-TOI-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-BTH-TOI-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-BTH-TOI-0001-A|far top corner,0.000395976,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-BTH-FIX-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-BTH-FIX-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-BTH-FIX-0001-A|origin corner,0.00020358,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-BTH-FIX-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-BTH-FIX-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-BTH-FIX-0001-A|far top corner,0.000385713,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HPM-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-CLI-HPM-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-CLI-HPM-0001-A|origin corner,0.000180869,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HPM-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-CLI-HPM-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-CLI-HPM-0001-A|far top corner,9.60516e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HPM-0003-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-CLI-HPM-0003-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-CLI-HPM-0003-A|origin corner,0.00020358,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HPM-0003-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-CLI-HPM-0003-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-CLI-HPM-0003-A|far top corner,0.000404322,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HPM-0002-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-CLI-HPM-0002-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-CLI-HPM-0002-A|origin corner,0.00010944,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HPM-0002-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-CLI-HPM-0002-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-CLI-HPM-0002-A|far top corner,0.000225739,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-CLI-DEH-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-CLI-DEH-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-CLI-DEH-0001-A|origin corner,0.000161982,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-CLI-DEH-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-CLI-DEH-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-CLI-DEH-0001-A|far top corner,0.000237365,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HTR-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-CLI-HTR-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-CLI-HTR-0001-A|origin corner,3.8147e-06,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HTR-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-CLI-HTR-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-CLI-HTR-0001-A|far top corner,5.02166e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HTR-0002-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-CLI-HTR-0002-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-CLI-HTR-0002-A|origin corner,1.25164e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-CLI-HTR-0002-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-CLI-HTR-0002-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-CLI-HTR-0002-A|far top corner,4.49847e-06,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-INT-KIT-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-INT-KIT-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-INT-KIT-0001-A|origin corner,4.78361e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-INT-KIT-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-INT-KIT-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-INT-KIT-0001-A|far top corner,9.65098e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-INT-KIT-0004-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-INT-KIT-0004-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-INT-KIT-0004-A|origin corner,6.68661e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-INT-KIT-0004-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-INT-KIT-0004-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-INT-KIT-0004-A|far top corner,0.000104974,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-INT-LNG-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-INT-LNG-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-INT-LNG-0001-A|origin corner,6.68661e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-INT-LNG-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-INT-LNG-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-INT-LNG-0001-A|far top corner,0.000229224,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-INT-LNG-0002-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-INT-LNG-0002-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-INT-LNG-0002-A|origin corner,1.94512e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-INT-LNG-0002-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-INT-LNG-0002-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-INT-LNG-0002-A|far top corner,0.00011977,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-INT-LNG-0003-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-INT-LNG-0003-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-INT-LNG-0003-A|origin corner,0.000209843,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-INT-LNG-0003-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-INT-LNG-0003-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-INT-LNG-0003-A|far top corner,0.000181712,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-INT-LNG-0004-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-INT-LNG-0004-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-INT-LNG-0004-A|origin corner,7.63893e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-INT-LNG-0004-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-INT-LNG-0004-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-INT-LNG-0004-A|far top corner,0.000208976,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-BAT-0001-A|origin corner,0.000144958,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-BAT-0001-A|far top corner,0.000220207,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-BAT-0002-A|origin corner,0.000103011,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-BAT-0002-A|far top corner,2.25684e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#2|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#2|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-BAT-0002-A#2|origin corner,0.000104272,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#2|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#2|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-BAT-0002-A#2|far top corner,4.74927e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#3|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#3|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-BAT-0002-A#3|origin corner,0.000104059,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#3|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#3|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-BAT-0002-A#3|far top corner,4.83938e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#4|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#4|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-BAT-0002-A#4|origin corner,0.00010307,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#4|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#4|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-BAT-0002-A#4|far top corner,2.4412e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#5|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#5|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-BAT-0002-A#5|origin corner,0.00010433,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#5|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#5|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-BAT-0002-A#5|far top corner,4.8396e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#6|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#6|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-BAT-0002-A#6|origin corner,0.000104118,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-BAT-0002-A#6|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-BAT-0002-A#6|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-BAT-0002-A#6|far top corner,4.92806e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-INT-BED-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-INT-BED-0001-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-INT-BED-0001-A|origin corner,0.000146208,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-INT-BED-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-INT-BED-0001-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-INT-BED-0001-A|far top corner,0.000262745,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-INT-BED-0002-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-INT-BED-0002-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-INT-BED-0002-A|origin corner,9.72584e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-INT-BED-0002-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-INT-BED-0002-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-INT-BED-0002-A|far top corner,0.00011479,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-SOL-0101-A|origin corner,0.000159592,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-SOL-0101-A|far top corner,0.000223837,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#2|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#2|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-SOL-0101-A#2|origin corner,9.57671e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#2|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#2|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-SOL-0101-A#2|far top corner,0.000213182,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#3|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#3|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-SOL-0101-A#3|origin corner,6.71918e-05,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#3|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#3|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-SOL-0101-A#3|far top corner,0.000228979,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#4|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#4|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-SOL-0101-A#4|origin corner,0.000107236,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#4|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#4|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-SOL-0101-A#4|far top corner,0.000266567,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#5|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#5|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-SOL-0101-A#5|origin corner,0.000173569,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#5|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#5|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-SOL-0101-A#5|far top corner,0.000318317,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#6|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#6|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-SOL-0101-A#6|origin corner,0.000245752,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#6|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#6|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-SOL-0101-A#6|far top corner,0.000378465,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#7|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#7|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-SOL-0101-A#7|origin corner,0.000177096,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#7|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#7|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-SOL-0101-A#7|far top corner,0.000230405,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#8|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#8|origin corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-SOL-0101-A#8|origin corner,0.000110247,0.5,PASS
+FreeCAD to Blender,"interface point is on the solid, FreeCAD, mm",TH01-PWR-SOL-0101-A#8|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface marker, FreeCAD, mm",TH01-PWR-SOL-0101-A#8|far top corner,0,0.001,PASS
+FreeCAD to Blender,"interface point, mm",TH01-PWR-SOL-0101-A#8|far top corner,0.000213353,0.5,PASS
+FreeCAD to Blender,"overall box, mm",whole model,0.000236511,0.5,PASS
+FreeCAD to Blender,"center of gravity, mm",whole model,2.20496e-05,2,PASS
+FreeCAD,places tried for clashes,"6 close pairs, 1 views",0,0,PASS

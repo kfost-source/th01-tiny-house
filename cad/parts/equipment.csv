@@ -1,0 +1,32 @@
+number,description,copies,kg each,mass label,material,typed cg,fidelity,supplier,budget line
+TH01-BTH-FIX-0001-A,"Basin with tap, cabinet and mirror, outline of the basin",1,11.0000,ASSUMED,bought,none,L1,none,bathroom
+TH01-BTH-SHW-0001-A,"Shower, outline with 40 mm walls",1,53.0000,ASSUMED,bought,none,L1,none,bathroom
+TH01-BTH-TOI-0001-A,"Toilet, gravity, over the waste tank",1,12.0000,CALCULATED,bought,none,L1,none,bathroom
+TH01-CLI-DEH-0001-A,"Indoor climate units, reserved space 2",1,24.0000,ASSUMED,bought,none,L1,none,climate
+TH01-CLI-HPM-0001-A,Outdoor unit for the rooms,1,25.0000,SOURCED,bought,none,L1,none,climate
+TH01-CLI-HPM-0002-A,"Indoor climate units, reserved space 1",1,41.0000,ASSUMED,bought,none,L1,none,climate
+TH01-CLI-HPM-0003-A,Outdoor unit for the garden,1,24.8000,SOURCED,bought,none,L1,none,climate
+TH01-CLI-HTR-0001-A,Backup heater in its steel housing,1,8.9000,ASSUMED,bought,none,L1,none,small_items
+TH01-CLI-HTR-0002-A,Heater fuel tank with tray and 5 L,1,5.7000,ASSUMED,bought,none,L1,none,small_items
+TH01-GRW-DOS-0002-A,"Garden tanks, one space for three",1,10.8500,ASSUMED,bought,none,L1,none,garden_doser
+TH01-GRW-DOS-0004-A,"Dosing machine, outline without road mounts",1,162.5000,SOURCED,bought,none,L1,none,garden_doser
+TH01-GRW-MSH-0001-A,Mushroom rack in the cleaning cupboard,1,15.5000,ASSUMED,bought,none,L1,none,garden_doser
+TH01-GRW-SHV-0001-A,"Grow rack: stacked shelves, five tiers",1,50.0000,ASSUMED,bought,none,L1,none,garden_doser
+TH01-GRW-SUN-0001-A,Grow rack: root trays with vines above,1,90.0000,ASSUMED,bought,none,L1,none,garden_doser
+TH01-INT-BED-0001-A,Bed boards,1,13.5198,CALCULATED,honeycomb_board,none,L2,none,interior
+TH01-INT-BED-0002-A,Mattress,1,14.1120,ASSUMED,cushion_foam,none,L2,none,interior
+TH01-INT-KIT-0001-A,"Kitchen: cabinet, worktop, sink, hob, hood",1,68.0000,ASSUMED,bought,none,L1,none,interior
+TH01-INT-KIT-0004-A,Fridge and pantry cupboard,1,47.0000,ASSUMED,bought,none,L1,none,interior
+TH01-INT-LNG-0001-A,Bench on the sun side with cushion,1,15.0000,ASSUMED,bought,none,L1,none,interior
+TH01-INT-LNG-0002-A,Bench on the far side with cushion,1,15.0000,ASSUMED,bought,none,L1,none,interior
+TH01-INT-LNG-0003-A,"Table top, without its leg",1,4.8924,CALCULATED,honeycomb_board,none,L2,none,interior
+TH01-INT-LNG-0004-A,"Desk top, without brackets",1,1.6500,CALCULATED,honeycomb_board,none,L2,none,interior
+TH01-PWR-BAT-0001-A,"Battery box, closed, wall as one block of tray, foam and barrier",1,45.0000,ASSUMED,bought,none,L1,none,battery
+TH01-PWR-BAT-0002-A,"Battery pack 5.12 kWh, EG4 LifePower4 V2",6,45.2000,SOURCED,bought,none,L1,EG4,battery
+TH01-PWR-SOL-0101-A,Ground solar panel 430 W with backing,8,13.8000,ASSUMED,bought,none,L1,none,solar
+TH01-WAT-FRS-0001-A,Drinking water tank 200 L with baffle,1,17.0000,ASSUMED,bought,none,L1,none,water_system
+TH01-WAT-FRS-0002-A,"Water treatment and pumps, reserved space",1,48.0000,ASSUMED,bought,none,L1,none,water_system
+TH01-WAT-GRY-0001-A,Greywater tank 120 L,1,8.4000,ASSUMED,bought,none,L1,none,water_system
+TH01-WAT-GRY-0002-A,Tank for caught water 25 L,1,4.0000,ASSUMED,bought,none,L1,none,water_system
+TH01-WAT-HOT-0001-A,"Water heater 15 L, reserved space",1,7.8000,SOURCED,bought,none,L1,none,water_system
+TH01-WAT-WST-0001-A,Waste tank 100 L,1,7.0000,ASSUMED,bought,none,L1,none,water_system

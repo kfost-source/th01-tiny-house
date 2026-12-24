@@ -1,0 +1,86 @@
+number,description,copies,kg each,mass label,material,typed cg,fidelity,supplier,budget line
+TH01-SHL-DOR-0101-A,Skirt over the floor's edge (door sill),1,0.5140,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-DOR-0102-A,Threshold profile (door sill),1,0.6989,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-DOR-0103-A,Threshold foam (door sill),1,0.0584,CALCULATED,foam_pvc,none,L2,none,windows_doors
+TH01-SHL-DOR-0104-A,Door leaf outside skin (door sill),1,0.7030,ASSUMED,skin,none,L2,none,windows_doors
+TH01-SHL-DOR-0105-A,Door leaf foam (door sill),1,0.7814,CALCULATED,foam_pvc,none,L2,none,windows_doors
+TH01-SHL-DOR-0106-A,Door leaf inside skin (door sill),1,0.7030,ASSUMED,skin,none,L2,none,windows_doors
+TH01-SHL-DOR-0107-A,Strip under the door leaf (door sill),1,0.1674,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-FLR-0101-A,"Outside angle, wall to floor (wall to floor)",1,0.9508,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-FLR-0102-A,"Inside angle 40 x 40 x 2, wall to floor (wall to floor)",1,0.2839,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-FLR-0103-A,Elastic glue strip 50 x 5 on a rail (frame hold),1,0.3000,ASSUMED,glue,none,L2,none,shell
+TH01-SHL-FLR-9001-A,"Floor outside skin, cut-off piece (wall to floor)",1,1.3384,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-FLR-9002-A,"Floor foam, cut-off piece (wall to floor)",1,2.2277,CALCULATED,core,none,L2,none,shell
+TH01-SHL-FLR-9003-A,"Floor firm top foam, cut-off piece (wall to floor)",1,0.5635,CALCULATED,foam_pvc,none,L2,none,shell
+TH01-SHL-FLR-9004-A,"Floor top skin, cut-off piece (wall to floor)",1,3.3459,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-FLR-9026-A,"Floor outside skin, cut-off piece (wheel cover)",1,1.0260,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-FLR-9027-A,"Floor foam, cut-off piece (wheel cover)",1,1.7078,CALCULATED,core,none,L2,none,shell
+TH01-SHL-FLR-9028-A,"Floor firm top foam, cut-off piece (wheel cover)",1,0.4320,CALCULATED,foam_pvc,none,L2,none,shell
+TH01-SHL-FLR-9029-A,"Floor top skin, cut-off piece (wheel cover)",1,2.5650,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-FLR-9033-A,"Floor outside skin, cut-off piece (door sill)",1,1.2540,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-FLR-9034-A,"Floor foam, cut-off piece (door sill)",1,2.0873,CALCULATED,core,none,L2,none,shell
+TH01-SHL-FLR-9035-A,"Floor firm top foam, cut-off piece (door sill)",1,0.5280,CALCULATED,foam_pvc,none,L2,none,shell
+TH01-SHL-FLR-9036-A,"Floor top skin, cut-off piece (door sill)",1,3.1350,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-NFL-9041-A,"Deck outside skin, cut-off piece (step over the truck)",1,1.0260,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-NFL-9042-A,"Deck foam, cut-off piece (step over the truck)",1,1.7078,CALCULATED,core,none,L2,none,shell
+TH01-SHL-NFL-9043-A,"Deck firm top foam, cut-off piece (step over the truck)",1,0.4320,CALCULATED,foam_pvc,none,L2,none,shell
+TH01-SHL-NFL-9044-A,"Deck top skin, cut-off piece (step over the truck)",1,3.3413,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-NWL-0101-A,"Outside angle 60 x 60 x 2, under the step (step over the truck)",1,0.4295,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-NWL-0102-A,"Inside angle 40 x 40 x 2, over the step's edge (step over the truck)",1,0.2839,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-NWL-0103-A,Doubler 400 x 400 x 2 on the side wall at the step's corner,4,0.6080,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-NWL-9045-A,"Lower front wall outside skin, cut-off piece (step over the truck)",1,1.0260,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-NWL-9046-A,"Lower front wall foam, runs up under the deck's top skin, cut-off piece (step over the truck)",1,2.6169,CALCULATED,core,none,L2,none,shell
+TH01-SHL-NWL-9047-A,"Lower front wall inside skin, cut-off piece (step over the truck)",1,0.8956,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-ROF-0101-A,"Outside angle, wall to roof (wall to roof)",1,0.6648,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-ROF-0102-A,"Inside angle 40 x 40 x 2, wall to roof (wall to roof)",1,0.2839,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-ROF-9008-A,"Roof outside skin, cut-off piece (wall to roof)",1,1.3384,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-ROF-9009-A,"Roof foam, cut-off piece (wall to roof)",1,3.3811,CALCULATED,foam_pvc,none,L2,none,shell
+TH01-SHL-ROF-9010-A,"Roof inside skin, cut-off piece (wall to roof)",1,0.8922,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-ROF-9023-A,"Roof outside skin, cut-off piece (skylight edge)",1,0.9074,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-ROF-9024-A,"Roof foam, cut-off piece (skylight edge)",1,2.2925,CALCULATED,foam_pvc,none,L2,none,shell
+TH01-SHL-ROF-9025-A,"Roof inside skin, cut-off piece (skylight edge)",1,0.6050,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-SKY-0101-A,Glass-fibre frame 70 mm deep (skylight edge),1,3.0652,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-SKY-0102-A,Foam in the frame (skylight edge),1,0.0612,CALCULATED,core,none,L2,none,windows_doors
+TH01-SHL-SKY-0103-A,Glazing gasket (skylight edge),1,0.3982,ASSUMED,rubber,none,L2,none,windows_doors
+TH01-SHL-SKY-0104-A,Vacuum pane 3 + 3 mm (skylight edge),1,6.6800,CALCULATED,glass,none,L2,none,windows_doors
+TH01-SHL-SKY-0105-A,Laminated pane 4.4 mm (skylight edge),1,4.8950,CALCULATED,glass,none,L2,none,windows_doors
+TH01-SHL-SKY-0106-A,"Skylight curb, firm foam (skylight edge)",1,0.4387,CALCULATED,foam_pvc,none,L2,none,windows_doors
+TH01-SHL-SKY-0107-A,Curb outside skin (skylight edge),1,0.5970,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-SKY-0108-A,Curb inside lining (skylight edge),1,0.5678,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-WHL-0101-A,"Wheel cover, 40 mm firm foam (wheel cover)",1,0.8202,CALCULATED,foam_pvc,none,L2,none,shell
+TH01-SHL-WHL-0102-A,Wheel cover outside skin (wheel cover),1,0.9740,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WHL-0103-A,Wheel cover inside skin (wheel cover),1,0.7114,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WHL-0104-A,Strip closing the wall's foot (wheel cover),1,0.4943,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-WIN-0101-A,Glass-fibre frame 70 mm deep (window edge),1,3.0652,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-WIN-0102-A,Foam in the frame (window edge),1,0.0612,CALCULATED,core,none,L2,none,windows_doors
+TH01-SHL-WIN-0103-A,Glazing gasket (window edge),1,0.3982,ASSUMED,rubber,none,L2,none,windows_doors
+TH01-SHL-WIN-0104-A,Vacuum pane 3 + 3 mm (window edge),1,6.3050,CALCULATED,glass,none,L2,none,windows_doors
+TH01-SHL-WIN-0105-A,Laminated pane 4.4 mm (window edge),1,4.6200,CALCULATED,glass,none,L2,none,windows_doors
+TH01-SHL-WIN-0106-A,Strip closing the wall's edge (window edge),1,0.7480,CALCULATED,glass_fibre_profile,none,L2,none,windows_doors
+TH01-SHL-WLL-0101-A,"Outside angle, wall corner (wall corner)",1,0.7057,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-WLL-0102-A,"Inside angle 40 x 40 x 2, wall corner (wall corner)",1,0.2839,CALCULATED,glass_fibre_profile,none,L2,none,shell
+TH01-SHL-WLL-0111-A,Bay partition foam (power bay partition),1,0.6613,CALCULATED,core,none,L2,none,shell
+TH01-SHL-WLL-0112-A,Bay partition skin (power bay partition),1,0.6080,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-0113-A,Bay lining foam (power bay partition),1,0.3300,CALCULATED,core,none,L2,none,shell
+TH01-SHL-WLL-9005-A,"Wall outside skin, cut-off piece (wall to floor)",1,1.0260,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9006-A,"Wall foam, cut-off piece (wall to floor)",1,2.0048,CALCULATED,core,none,L2,none,shell
+TH01-SHL-WLL-9007-A,"Wall inside skin, cut-off piece (wall to floor)",1,0.6840,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9011-A,"Wall outside skin, cut-off piece (wall to roof)",1,1.0260,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9012-A,"Wall foam, cut-off piece (wall to roof)",1,2.0048,CALCULATED,core,none,L2,none,shell
+TH01-SHL-WLL-9013-A,"Wall inside skin, cut-off piece (wall to roof)",1,0.6840,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9014-A,"Long wall outside skin, cut-off piece (wall corner)",1,1.3384,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9015-A,"Long wall foam, cut-off piece (wall corner)",1,2.6097,CALCULATED,core,none,L2,none,shell
+TH01-SHL-WLL-9016-A,"Long wall inside skin, cut-off piece (wall corner)",1,0.6840,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9017-A,"End wall outside skin, closes the long wall's end, cut-off piece (wall corner)",1,1.3356,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9018-A,"End wall foam, cut-off piece (wall corner)",1,2.0083,CALCULATED,core,none,L2,none,shell
+TH01-SHL-WLL-9019-A,"End wall inside skin, cut-off piece (wall corner)",1,0.6852,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9020-A,"Wall outside skin, cut-off piece (window edge)",1,0.9052,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9021-A,"Wall foam, cut-off piece (window edge)",1,1.7686,CALCULATED,core,none,L2,none,shell
+TH01-SHL-WLL-9022-A,"Wall inside skin, cut-off piece (window edge)",1,0.6034,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9030-A,"Wall outside skin, cut-off piece (wheel cover)",1,1.1218,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9031-A,"Wall foam, cut-off piece (wheel cover)",1,2.1829,CALCULATED,core,none,L2,none,shell
+TH01-SHL-WLL-9032-A,"Wall inside skin, cut-off piece (wheel cover)",1,0.6840,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9037-A,"Wall outside skin, cut-off piece (power bay partition)",1,1.9416,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9038-A,"Wall foam, cut-off piece (power bay partition)",1,3.7939,CALCULATED,core,none,L2,none,shell
+TH01-SHL-WLL-9039-A,"Wall inside skin, bay side, cut-off piece (power bay partition)",1,0.6095,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9040-A,"Wall inside skin, room side, cut-off piece (power bay partition)",1,0.6104,ASSUMED,skin,none,L2,none,shell
