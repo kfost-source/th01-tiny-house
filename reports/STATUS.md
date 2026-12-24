@@ -6,7 +6,8 @@
 
 See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 4.
 
-- Floor plan B, front bath (DEC-013): everything fits, see `reports/gate-1/layout.md`.
+- Floor plan B, front bath (DEC-013, DEC-014): everything fits, see `reports/gate-1/layout.md`.
+- **Likely real weight 4,432 kg, margin 2.3%**, once 21 uncounted items are added (ASSUMED, `layout/uncounted.csv`). That is 350 kg short of the 10% rule.
 - Ready to tow 4,110 kg, margin 9.4%. The rule is 10%, so 28 kg must be found.
 - Food at most about 660 g/day in the best months with the garden vented, 630 to 650 with its water kept, against 800. More shelves do not close the gap while the water is kept; more solar power would be needed. Over a year 408 to 543 g/day if the plants' water is kept, 447 to 626 if not.
 - Daylight passes in the model with a wide margin. Humidity passes only if the interior stores moisture as assumed. Sway passes at the 88 km/h design speed; at 105 km/h it is not secure.
@@ -24,18 +25,18 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 4
 
 ## Next
 
-1. Chassis: draw the frame around the boxes under the floor and check springs and axle travel. Then rerun heat, moisture and crops with this plan.
-2. Find 28 kg or more. Ground anchors and a waste tank of about 80 L will add some.
+1. Chassis: draw the frame around the boxes under the floor and check springs. Its limits are at the end of `reports/gate-1/layout.md`. Then rerun heat, moisture and crops with this plan.
+2. Find about 350 kg, or drop features. Draw the chassis for the full 4,536 kg.
 3. Grow trial: plant water use and yields move the results most.
 
 ## Floor plan (2026-12-24)
 
 - **Result:** three plans compared. Plan B fits the 6 m² garden, the dosing machine, 555 L of tanks and two people. Bath at the truck end, garden on the sun side, bed at the rear.
-- **Towing:** passes at 88 km/h in every loading the departure check allows. At 105 km/h it passes as planned, fails with the waste tank full or the load at the rear. Tongue load must stay between 10% and 1,100 lb.
-- **Moved:** the roof is mirrored, the battery and two tanks hang under the floor, the inverter bay is opened from outside.
-- **Files:** `layout/`, `cad/envelopes/layout.step`, `sim/towing/layout_sway.py`, `sim/daylight/layout_daylight.py`, `decisions/DEC-013.md`.
-- **Checked:** by a separate reviewer, 12 findings, acted on or stated; not reviewed again after the corrections.
-- **Unproven:** both ways out, fire around battery and power bay, frame space for the boxes under the floor, summer heat, crop plan with slightly less sun, storage for the ground panels when parked.
+- **Towing:** passes at 88 km/h in every loading the departure check allows. At 105 km/h it passes as planned, but not with 10% of the cargo at the rear or the waste tank full. Tongue load must stay between 10% and 1,100 lb.
+- **Moved:** the roof is mirrored, the battery and two tanks hang under the floor, the battery beside the walkway. The inverter bay is in the middle and opened from outside (DEC-014).
+- **Files:** `layout/`, `cad/envelopes/layout.step`, `sim/towing/layout_sway.py`, `sim/daylight/layout_daylight.py`, `decisions/DEC-013.md`, `decisions/DEC-014.md`.
+- **Checked:** by a separate reviewer twice, 12 findings each time, acted on or stated.
+- **Unproven:** both ways out, fire around battery and power bay, the weight of the frame, rail and axle places, summer heat, crop plan with slightly less sun, storage for the ground panels when parked.
 
 ## Gate 0 (2026-12-24)
 

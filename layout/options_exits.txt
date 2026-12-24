@@ -1,0 +1,59 @@
+0 as merged: battery under the walkway, bay by the bed
+    battery under the walkway 0.83 m2, widest way out beside it 0 mm, bay to bed window 1.44 m, balance 42 mm to the curb, space checks: battery box is in the way of an axle tube; battery box takes only 4 of 6 packs; the way from bed to door crosses the battery
+    planned                                                  axle 5.71 m  4110 kg  yaw inertia 15507  tongue 1069 lb 11.8%  worst swing left 105 / 88 km/h 3.14% / 0.66%
+    10% of cargo at the rear                                 axle 5.71 m  4110 kg  yaw inertia 15683  tongue 1042 lb 11.5%  worst swing left 105 / 88 km/h 4.29% / 0.88%
+    waste tank full                                          axle 5.71 m  4190 kg  yaw inertia 15804  tongue 1033 lb 11.2%  worst swing left 105 / 88 km/h 5.42% / 0.99%
+1 bay moved to mid-house, battery as merged
+    battery under the walkway 0.83 m2, widest way out beside it 0 mm, bay to bed window 2.98 m, balance 42 mm to the curb, space checks: battery box is in the way of an axle tube; battery box takes only 4 of 6 packs; the way from bed to door crosses the battery
+    planned                                                  axle 5.71 m  4110 kg  yaw inertia 15521  tongue 1069 lb 11.8%  worst swing left 105 / 88 km/h 3.15% / 0.66%
+    10% of cargo at the rear                                 axle 5.71 m  4110 kg  yaw inertia 15681  tongue 1046 lb 11.5%  worst swing left 105 / 88 km/h 4.14% / 0.86%
+    waste tank full                                          axle 5.71 m  4190 kg  yaw inertia 15818  tongue 1033 lb 11.2%  worst swing left 105 / 88 km/h 5.43% / 0.99%
+2 bay mid-house, battery two high under the garden
+    battery under the walkway 0.31 m2, widest way out beside it 660 mm, bay to bed window 2.98 m, balance 7 mm to the curb, space checks: pass
+    planned                                                  axle 5.68 m  4110 kg  yaw inertia 15719  tongue 1069 lb 11.8%  worst swing left 105 / 88 km/h 3.83% / 0.81%
+    10% of cargo at the rear                                 axle 5.68 m  4110 kg  yaw inertia 15882  tongue 1046 lb 11.5%  worst swing left 105 / 88 km/h 5.04% / 1.04%
+    waste tank full                                          axle 5.68 m  4190 kg  yaw inertia 16024  tongue 1032 lb 11.2%  worst swing left 105 / 88 km/h 6.47% / 1.21%
+    with likely uncounted weight, axles unmoved              axle 5.68 m  4432 kg  yaw inertia 16075  tongue 1134 lb 11.6%  worst swing left 105 / 88 km/h 2.64% / 0.57%
+    likely weight, axles for 1,090 lb                        axle 5.65 m  4432 kg  yaw inertia 16066  tongue 1090 lb 11.2%  worst swing left 105 / 88 km/h 4.02% / 0.85%
+    likely weight, axles for 1,090 lb, 10% cargo rear        axle 5.65 m  4432 kg  yaw inertia 16227  tongue 1067 lb 10.9%  worst swing left 105 / 88 km/h 5.81% / 1.09%
+    likely weight, axles for 1,090 lb, 10% cargo front       axle 5.65 m  4432 kg  yaw inertia 16184  tongue 1129 lb 11.6%  worst swing left 105 / 88 km/h 3.19% / 0.69%
+    likely weight, axles for 1,090 lb, waste tank full       axle 5.65 m  4512 kg  yaw inertia 16368  tongue 1052 lb 10.6%  worst swing left 105 / 88 km/h 6.72% / 1.28%
+    full 4,536 kg, axles for 1,090 lb                        axle 5.63 m  4536 kg  yaw inertia 16176  tongue 1090 lb 10.9%  worst swing left 105 / 88 km/h 4.93% / 0.92%
+    full 4,536 kg, axles for 1,090 lb, 10% cargo rear        axle 5.63 m  4536 kg  yaw inertia 16338  tongue 1066 lb 10.7%  worst swing left 105 / 88 km/h 6.18% / 1.17%
+    full 4,536 kg, axles for 1,090 lb, 10% cargo front       axle 5.63 m  4536 kg  yaw inertia 16295  tongue 1129 lb 11.3%  worst swing left 105 / 88 km/h 3.45% / 0.74%
+    full 4,536 kg, axles for 1,090 lb, waste tank full       axle 5.63 m  4616 kg  yaw inertia 16478  tongue 1051 lb 10.3%  worst swing left 105 / 88 km/h 7.16% / 1.38%
+3 bay mid-house, battery one high under the garden, over the axles
+    battery under the walkway 0.27 m2, widest way out beside it 720 mm, bay to bed window 2.98 m, balance 3 mm to the curb, space checks: battery box overlaps treated greywater; battery box overlaps waste tank; battery box does not fit between the frame rails; battery box is in the way of an axle tube; battery box is in the way of an axle tube; battery box takes only 0 of 6 packs
+    planned                                                  axle 5.79 m  4110 kg  yaw inertia 15645  tongue 1069 lb 11.8%  worst swing left 105 / 88 km/h 2.82% / 0.58%
+    10% of cargo at the rear                                 axle 5.79 m  4110 kg  yaw inertia 15797  tongue 1046 lb 11.5%  worst swing left 105 / 88 km/h 4.23% / 0.74%
+    waste tank full                                          axle 5.79 m  4190 kg  yaw inertia 15923  tongue 1036 lb 11.2%  worst swing left 105 / 88 km/h 4.74% / 0.83%
+4 bay mid-house, battery one high under the garden, ahead of the axles
+    battery under the walkway 0.25 m2, widest way out beside it 720 mm, bay to bed window 2.98 m, balance 3 mm to the curb, space checks: battery box does not fit between the frame rails; battery box is in the way of an axle tube; battery box takes only 0 of 6 packs
+    planned                                                  axle 5.63 m  4110 kg  yaw inertia 16305  tongue 1069 lb 11.8%  worst swing left 105 / 88 km/h 6.09% / 1.27%
+    10% of cargo at the rear                                 axle 5.63 m  4110 kg  yaw inertia 16474  tongue 1046 lb 11.5%  worst swing left 105 / 88 km/h 8.02% / 1.62%
+    waste tank full                                          axle 5.63 m  4190 kg  yaw inertia 16624  tongue 1030 lb 11.1%  worst swing left 105 / 88 km/h 9.73% / 1.90%
+5 bay mid-house, battery under the bathroom
+    battery under the walkway 0.68 m2, widest way out beside it 720 mm, bay to bed window 2.98 m, balance 42 mm to the curb, space checks: battery box takes only 3 of 6 packs
+    planned                                                  axle 5.52 m  4110 kg  yaw inertia 17385  tongue 1069 lb 11.8%  worst swing left 105 / 88 km/h 14.62% / 2.83%
+    10% of cargo at the rear                                 axle 5.52 m  4110 kg  yaw inertia 17564  tongue 1045 lb 11.5%  worst swing left 105 / 88 km/h 19.72% / 3.55%
+    waste tank full                                          axle 5.52 m  4190 kg  yaw inertia 17731  tongue 1026 lb 11.1%  worst swing left 105 / 88 km/h 25.30% / 4.25%
+6 bay mid-house, battery on the tongue
+    battery under the walkway 0.0 m2, widest way out beside it 720 mm, bay to bed window 2.98 m, balance 42 mm to the curb, space checks: battery box leaves the room; garden tanks sits on a wheel box; battery box takes only 4 of 6 packs
+    planned                                                  axle 5.43 m  4110 kg  yaw inertia 19196  tongue 1069 lb 11.8%  worst swing left 105 / 88 km/h 66.31% / 8.19%
+    10% of cargo at the rear                                 axle 5.43 m  4110 kg  yaw inertia 19385  tongue 1045 lb 11.5%  worst swing left 105 / 88 km/h 100.58% / 10.29%
+    waste tank full                                          axle 5.43 m  4190 kg  yaw inertia 19569  tongue 1022 lb 11.1%  worst swing left 105 / 88 km/h 138.52% / 12.62%
+7 bay mid-house, battery indoors under the trays, drinking water under the floor
+    battery under the walkway 0.0 m2, widest way out beside it 720 mm, bay to bed window 2.98 m, balance 15 mm to the curb, space checks: garden tanks holds only 68 L
+    planned                                                  axle 5.73 m  4110 kg  yaw inertia 15545  tongue 1069 lb 11.8%  worst swing left 105 / 88 km/h 3.06% / 0.64%
+    10% of cargo at the rear                                 axle 5.73 m  4110 kg  yaw inertia 15703  tongue 1046 lb 11.5%  worst swing left 105 / 88 km/h 4.03% / 0.83%
+    waste tank full                                          axle 5.73 m  4190 kg  yaw inertia 15838  tongue 1034 lb 11.2%  worst swing left 105 / 88 km/h 5.25% / 0.95%
+8 bay mid-house, battery one high over the axles, both waste water tanks beside it
+    battery under the walkway 0.61 m2, widest way out beside it 640 mm, bay to bed window 2.98 m, balance 10 mm to the curb, space checks: battery box is in the way of an axle tube; battery box is in the way of an axle tube; battery box takes only 0 of 6 packs
+    planned                                                  axle 5.78 m  4110 kg  yaw inertia 15691  tongue 1069 lb 11.8%  worst swing left 105 / 88 km/h 2.91% / 0.59%
+    10% of cargo at the rear                                 axle 5.78 m  4110 kg  yaw inertia 15842  tongue 1046 lb 11.5%  worst swing left 105 / 88 km/h 4.35% / 0.76%
+    waste tank full                                          axle 5.78 m  4190 kg  yaw inertia 16000  tongue 1033 lb 11.2%  worst swing left 105 / 88 km/h 5.04% / 0.89%
+Uncounted weight, kg: all low 124, likely 322, all high 600; if the items vary on their own, about plus or minus 83; average expected 349
+    all low: ready to tow 4234 kg, margin 6.7%, gap to 10% 152 kg
+    likely: ready to tow 4432 kg, margin 2.3%, gap to 10% 350 kg
+    average expected: ready to tow 4459 kg, margin 1.7%, gap to 10% 376 kg
+    all high: ready to tow 4710 kg, margin -3.8%, gap to 10% 628 kg

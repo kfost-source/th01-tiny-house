@@ -42,5 +42,5 @@ for n, c, a, t, g, key in info:
             R.T["aero_x"] = 1.8 + 6.7 * x[6]; r = L.rig(t, a, dict(mass=x[5], iz=R.K["iz"] * x[5] / R.K["mass"] * (x[4] / R.K["wheelbase"]) ** 2, wheelbase=x[4], overhang=x[3]), tyre=x[0], truck_tyre=x[1], iz=x[2])
             zz.append([L.sway(r, u)[0] >= R.NEED for u in (R.V, R.SLOW)])
         R.T["aero_x"] = aero; s_ = "  inputs varied, share that pass at 105 / 88: %.0f%% / %.0f%%" % tuple(100 * np.mean(zz, 0))
-    say(f"{n:20} {c:32} axle {a:.2f} m  {t['m']:.0f} kg  yaw inertia {t['iz']:.0f}  tongue {t['tongue'] * 2.20462:.0f} lb {t['frac']:.1%}  swing left 105 / 88 km/h:" + ",".join(f" {d} {q[0]:.1%} / {q[1]:.1%}" for d, q in z.items()) + s_)
+    say(f"{n:20} {c:32} axle {a:.2f} m  {t['m']:.0f} kg  yaw inertia {t['iz']:.0f}  tongue {t['tongue'] * 2.20462:.0f} lb {t['frac']:.1%}  swing left 105 / 88 km/h:" + ",".join(f" {d} {q[0]:.2%} / {q[1]:.2%}" for d, q in z.items()) + s_)
 (R.OUT / "layout_sway.txt").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")

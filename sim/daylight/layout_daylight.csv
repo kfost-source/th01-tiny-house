@@ -1,46 +1,46 @@
 site,turned_deg,layout,plants,shades,hours_75pct_lit,floor_lit_half_the_time,winter_hours_75pct_lit,median_lux,darkest_spot_median_lux,hours_over_3000lux_any
-Denver,0,B front bath,True,open,0.947,0.981,0.908,3295.885,28.803,0.765
-Denver,0,B front bath,True,managed shades,0.947,0.981,0.908,2504.826,24.368,0.761
-Denver,0,B front bath,True,"open, no skylight",0.907,0.981,0.857,2453.582,20.503,0.696
-Denver,0,B front bath,True,"managed shades, no skylight",0.907,0.981,0.857,1893.4,17.395,0.633
-Denver,0,B front bath,True,"open, front and far windows only",0.792,0.962,0.696,756.987,11.129,0.322
-Denver,90,B front bath,True,open,0.943,0.981,0.891,2483.339,26.762,0.727
-Denver,90,B front bath,True,managed shades,0.943,0.981,0.891,1865.086,22.1,0.658
-Denver,90,B front bath,True,"open, no skylight",0.911,0.981,0.852,1705.617,17.591,0.54
-Denver,90,B front bath,True,"managed shades, no skylight",0.911,0.981,0.852,1440.423,15.527,0.445
-Denver,90,B front bath,True,"open, front and far windows only",0.756,0.962,0.664,750.597,9.746,0.086
-Denver,180,B front bath,True,open,0.942,0.981,0.895,2349.358,29.049,0.708
-Denver,180,B front bath,True,managed shades,0.942,0.981,0.895,1967.558,24.626,0.629
-Denver,180,B front bath,True,"open, no skylight",0.902,0.981,0.857,1721.133,18.582,0.561
-Denver,180,B front bath,True,"managed shades, no skylight",0.902,0.981,0.857,1552.924,16.373,0.5
-Denver,180,B front bath,True,"open, front and far windows only",0.821,0.981,0.788,1059.789,12.215,0.432
-Minneapolis,0,B front bath,True,open,0.932,0.981,0.932,2814.474,24.738,0.682
-Minneapolis,0,B front bath,True,managed shades,0.932,0.981,0.932,2228.73,21.989,0.676
-Minneapolis,0,B front bath,True,"open, no skylight",0.873,0.981,0.853,2107.337,17.753,0.638
-Minneapolis,0,B front bath,True,"managed shades, no skylight",0.873,0.981,0.853,1654.989,15.816,0.59
-Minneapolis,0,B front bath,True,"open, front and far windows only",0.7,0.918,0.531,702.768,9.387,0.272
-Seattle,0,B front bath,True,open,0.925,0.981,0.897,2539.316,23.463,0.666
-Seattle,0,B front bath,True,managed shades,0.925,0.981,0.897,2203.072,21.39,0.664
-Seattle,0,B front bath,True,"open, no skylight",0.867,0.981,0.786,1878.9,16.876,0.615
-Seattle,0,B front bath,True,"managed shades, no skylight",0.867,0.981,0.786,1655.635,15.492,0.586
-Seattle,0,B front bath,True,"open, front and far windows only",0.676,0.899,0.396,662.332,8.797,0.255
-Seattle,90,B front bath,True,open,0.922,0.981,0.875,1947.53,19.615,0.573
-Seattle,90,B front bath,True,managed shades,0.922,0.981,0.875,1658.38,18.598,0.538
-Seattle,90,B front bath,True,"open, no skylight",0.867,0.981,0.758,1397.414,13.758,0.429
-Seattle,90,B front bath,True,"managed shades, no skylight",0.867,0.981,0.758,1244.633,13.134,0.375
-Seattle,90,B front bath,True,"open, front and far windows only",0.648,0.893,0.369,636.764,7.366,0.056
-Seattle,180,B front bath,True,open,0.922,0.981,0.879,1923.47,22.3,0.568
-Seattle,180,B front bath,True,managed shades,0.922,0.981,0.879,1674.431,20.674,0.498
-Seattle,180,B front bath,True,"open, no skylight",0.858,0.981,0.758,1410.527,14.319,0.415
-Seattle,180,B front bath,True,"managed shades, no skylight",0.858,0.981,0.758,1289.289,13.653,0.39
-Seattle,180,B front bath,True,"open, front and far windows only",0.74,0.981,0.599,861.623,9.598,0.313
-Phoenix,0,B front bath,True,open,0.95,0.981,0.951,3343.901,30.832,0.81
-Phoenix,0,B front bath,True,managed shades,0.95,0.981,0.951,2099.438,23.236,0.792
-Phoenix,0,B front bath,True,"open, no skylight",0.927,0.981,0.927,2344.292,21.069,0.709
-Phoenix,0,B front bath,True,"managed shades, no skylight",0.926,0.981,0.927,1496.94,16.227,0.599
-Phoenix,0,B front bath,True,"open, front and far windows only",0.825,0.962,0.771,739.122,11.951,0.358
-Atlanta,0,B front bath,True,open,0.942,0.981,0.95,3170.734,28.519,0.73
-Atlanta,0,B front bath,True,managed shades,0.942,0.981,0.95,2273.926,23.425,0.718
-Atlanta,0,B front bath,True,"open, no skylight",0.896,0.981,0.894,2283.273,19.879,0.671
-Atlanta,0,B front bath,True,"managed shades, no skylight",0.896,0.981,0.894,1630.303,16.414,0.588
-Atlanta,0,B front bath,True,"open, front and far windows only",0.762,0.962,0.672,783.607,10.897,0.316
+Denver,0,B front bath,True,open,0.947,0.981,0.908,3295.902,32.407,0.764
+Denver,0,B front bath,True,managed shades,0.947,0.981,0.908,2565.54,23.735,0.76
+Denver,0,B front bath,True,"open, no skylight",0.908,0.981,0.857,2459.199,24.221,0.697
+Denver,0,B front bath,True,"managed shades, no skylight",0.908,0.981,0.857,1831.415,18.807,0.629
+Denver,0,B front bath,True,"open, front and far windows only",0.795,0.962,0.695,770.81,10.298,0.321
+Denver,90,B front bath,True,open,0.942,0.981,0.889,2464.546,28.649,0.728
+Denver,90,B front bath,True,managed shades,0.942,0.981,0.889,1882.481,21.288,0.655
+Denver,90,B front bath,True,"open, no skylight",0.912,0.981,0.851,1709.183,19.381,0.534
+Denver,90,B front bath,True,"managed shades, no skylight",0.912,0.981,0.851,1472.962,15.744,0.438
+Denver,90,B front bath,True,"open, front and far windows only",0.756,0.969,0.667,761.749,8.535,0.081
+Denver,180,B front bath,True,open,0.942,0.981,0.897,2400.64,27.689,0.71
+Denver,180,B front bath,True,managed shades,0.942,0.981,0.897,1951.184,21.258,0.633
+Denver,180,B front bath,True,"open, no skylight",0.903,0.981,0.859,1751.445,19.644,0.565
+Denver,180,B front bath,True,"managed shades, no skylight",0.903,0.981,0.859,1542.058,16.229,0.502
+Denver,180,B front bath,True,"open, front and far windows only",0.823,0.981,0.79,1057.456,10.339,0.436
+Minneapolis,0,B front bath,True,open,0.932,0.981,0.931,2847.096,29.645,0.682
+Minneapolis,0,B front bath,True,managed shades,0.932,0.981,0.931,2217.398,22.545,0.676
+Minneapolis,0,B front bath,True,"open, no skylight",0.873,0.981,0.858,2111.488,20.948,0.636
+Minneapolis,0,B front bath,True,"managed shades, no skylight",0.873,0.981,0.858,1634.427,17.343,0.585
+Minneapolis,0,B front bath,True,"open, front and far windows only",0.702,0.925,0.534,713.454,8.73,0.273
+Seattle,0,B front bath,True,open,0.926,0.981,0.897,2543.4,27.67,0.664
+Seattle,0,B front bath,True,managed shades,0.926,0.981,0.897,2215.637,22.459,0.663
+Seattle,0,B front bath,True,"open, no skylight",0.867,0.981,0.789,1907.701,19.612,0.612
+Seattle,0,B front bath,True,"managed shades, no skylight",0.867,0.981,0.789,1610.098,16.954,0.583
+Seattle,0,B front bath,True,"open, front and far windows only",0.678,0.906,0.396,669.261,8.189,0.253
+Seattle,90,B front bath,True,open,0.922,0.981,0.878,1938.132,23.462,0.573
+Seattle,90,B front bath,True,managed shades,0.922,0.981,0.878,1664.399,19.635,0.538
+Seattle,90,B front bath,True,"open, no skylight",0.868,0.981,0.76,1409.156,15.193,0.425
+Seattle,90,B front bath,True,"managed shades, no skylight",0.868,0.981,0.76,1271.39,13.66,0.367
+Seattle,90,B front bath,True,"open, front and far windows only",0.652,0.893,0.38,641.478,6.484,0.053
+Seattle,180,B front bath,True,open,0.922,0.981,0.879,1899.965,23.248,0.571
+Seattle,180,B front bath,True,managed shades,0.922,0.981,0.879,1678.056,18.906,0.501
+Seattle,180,B front bath,True,"open, no skylight",0.859,0.981,0.759,1405.704,15.539,0.414
+Seattle,180,B front bath,True,"managed shades, no skylight",0.859,0.981,0.759,1300.445,13.94,0.39
+Seattle,180,B front bath,True,"open, front and far windows only",0.745,0.981,0.61,853.103,8.218,0.31
+Phoenix,0,B front bath,True,open,0.949,0.981,0.95,3245.142,31.086,0.811
+Phoenix,0,B front bath,True,managed shades,0.949,0.981,0.95,2066.454,19.531,0.791
+Phoenix,0,B front bath,True,"open, no skylight",0.926,0.981,0.927,2184.127,23.954,0.713
+Phoenix,0,B front bath,True,"managed shades, no skylight",0.925,0.981,0.927,1474.82,16.424,0.594
+Phoenix,0,B front bath,True,"open, front and far windows only",0.825,0.962,0.766,765.212,11.111,0.352
+Atlanta,0,B front bath,True,open,0.941,0.981,0.948,3163.004,32.344,0.729
+Atlanta,0,B front bath,True,managed shades,0.941,0.981,0.948,2278.542,22.599,0.718
+Atlanta,0,B front bath,True,"open, no skylight",0.895,0.981,0.894,2230.543,23.038,0.672
+Atlanta,0,B front bath,True,"managed shades, no skylight",0.895,0.981,0.894,1581.654,17.305,0.587
+Atlanta,0,B front bath,True,"open, front and far windows only",0.763,0.962,0.667,795.781,10.105,0.318
