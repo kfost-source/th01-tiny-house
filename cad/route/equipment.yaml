@@ -16,14 +16,14 @@ parts:
   - {block: drinking water, name: Drinking water tank 200 L with baffle, kg: 17, label: ASSUMED, why: water/parts.yaml, look: WATER}
   - {block: water treatment, name: "Water treatment and pumps, reserved space", look: WATER}
   - {block: treated greywater, name: Greywater tank 120 L, kg: 8.4, label: ASSUMED, why: "120 L at 0.07 kg/L, water/parts.yaml", look: WATER}
-  - {block: waste tank, name: Waste tank 100 L, kg: 7.0, label: ASSUMED, why: "100 L at 0.07 kg/L, water/parts.yaml", look: WATER}
+  - {block: waste tank, name: "Waste tank 100 L, to be updated", kg: 7.0, label: ASSUMED, why: "100 L at 0.07 kg/L, water/parts.yaml", look: WATER}
   - {block: catch tank, name: Tank for caught water 25 L, look: WATER}
   - {block: water heater, name: "Water heater 15 L, reserved space", kg: 7.8, label: SOURCED, why: "Bosch ES4 sheet, DEC-023; its own size was not written down. The plan has its weight inside the kitchen's 40 kg of water parts", look: WATER, list: []}
   - {block: shower, name: "Shower, outline", look: WATER}
   - {block: toilet, name: "Toilet, gravity, over the waste tank", look: WATER}
   - {block: basin, name: "Basin with tap, cabinet and mirror, outline of the basin", kg: 11, label: ASSUMED, why: "savings.yaml; the plan's 14 hold the 3 kg shower fan too", look: WATER}
-  - {block: outdoor units, name: Outdoor unit for the rooms, size: [300, 800, 500], size_from: "reports/gate-1/climate-units.md, 'about 0.8 x 0.3 x 0.5 m', ASSUMED", kg: 25.0, label: SOURCED, why: "Gree Livo sheet, an example, DEC-029", look: CLIMATE, share: 0.5}
-  - {block: outdoor units, n: TH01-CLI-HPM-0003-A, name: Outdoor unit for the garden, size: [300, 800, 500], size_from: "reports/gate-1/climate-units.md, 'about 0.8 x 0.3 x 0.5 m', ASSUMED", kg: 24.8, label: SOURCED, why: "ACiQ Infinity sheet, an example, DEC-029", look: CLIMATE, share: 0.5}
+  - {block: outdoor units, name: Outdoor unit for the rooms, size: [330, 732, 556], size_from: "Gree Livo sheet named in reports/gate-1/climate-units.md, 28-13/16 x 21-7/8 x 12-63/64 in, SOURCED", kg: 25.0, label: SOURCED, why: "Gree Livo sheet, an example, DEC-029", look: CLIMATE, share: 0.5}
+  - {block: outdoor units, n: TH01-CLI-HPM-0003-A, name: Outdoor unit for the garden, size: [270, 720, 495], size_from: "ACiQ Infinity sheet named in reports/gate-1/climate-units.md, SOURCED", kg: 24.8, label: SOURCED, why: "ACiQ Infinity sheet, an example, DEC-029", look: CLIMATE, share: 0.5}
   - {block: climate units, name: "Indoor climate units, reserved space 1", look: CLIMATE}
   - {block: climate units 2, name: "Indoor climate units, reserved space 2", look: CLIMATE}
   - {block: backup heater, name: Backup heater in its steel housing, kg: 8.9, label: ASSUMED, why: "heater 5.9 + housing 3, layout/uncounted.csv; the list has one row of 26 kg for the whole set", look: CLIMATE, list: []}
@@ -48,6 +48,14 @@ built:
   inverters: {n: TH01-PWR-INV-0002-A, from: electronics/power/system.yaml}                  # maker's sheet, SOURCED, DEC-024
   ground_panels: {n: TH01-PWR-SOL-0101-A, count: 8, kg: 13.8, why: "panel 7.3 SOURCED + backing 6.5 ASSUMED, savings.yaml"}      # size of the stack: panel_stack in layout/layouts.yaml
 
+to_be_updated:            # decided or changing after this drawing: [part, new figure]. Redraw when the interior plan has it
+  - [Waste tank, "120 L, 600 x 1,180 x 185 mm clear inside; drawn as 100 L"]
+  - [Window shades, "screens outside instead of shades inside; not drawn"]
+  - [Second small fan for the bed space, "new; not drawn, no size yet"]
+  - [Alarm battery, "20 Ah; not drawn, no size yet"]
+  - [Power bay, "new place; the two inverters are drawn loose and keep their size"]
+  - [Space for the outdoor units, "330 mm deep in the plan. The rooms' unit alone is 330 mm deep and its maker asks for at least 76 mm behind it, about 406 mm in all"]
+
 no_agreed_size:           # [part, what is known, what is missing]
   - [Power bay, "1,065 x 610 x 1,080 mm above the dosing machine, 110 kg with its fire box (DEC-022)", "a fire engineer's yes. Stays an empty reserved space, not drawn"]
   - [Low power box and breaker panel, "330 x 280 x 1,070 and 90 x 280 x 600 mm in the plan", "power equipment, left out with the power bay"]
@@ -63,7 +71,7 @@ no_agreed_size:           # [part, what is known, what is missing]
   - [Dehumidifier, "25 kg", "size and model; it must be switchable to either inverter"]
   - [Fresh-air exchanger with ducts, "14 kg, ducts and fans 18 kg", size]
   - [Three garden tanks one by one, "155 L and one space for all three", "size of each"]
-  - [Wall thickness of every tank, "weights at 0.07 kg per liter", "thickness and fittings"]
+  - [Wall thickness and insulation of every tank, "weights at 0.07 kg per liter mean only about 3 mm of wall for the greywater tank; with 5 mm it weighs about 14 kg instead of 8.4, and with 30 mm of insulation inside the same outline it holds about 112 L, not 120 (CALCULATED)", "wall, insulation inside or outside the outline, fittings"]
   - [Water heater body, "15 L, 7.8 kg", "its size; the 400 x 400 x 500 mm space is from an earlier 12 L guess"]
   - ["Pumps, pressure tank, filters, ultraviolet lamps, valves", "weights in water/parts.yaml", "sizes; one 280 x 525 x 490 mm space holds them"]
   - [Flush cup and flush pump, "1.0 and 2.0 kg", "size; the pump is not chosen"]

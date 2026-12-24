@@ -109,38 +109,75 @@ def test_onshape_without_keys_says_what_is_missing(monkeypatch, tmp_path):
 
 
 # releasing: cad/ holds read-only FreeCAD and Blender files, as Git LFS leaves them in a fresh checkout
+LOCK_FC, LOCK_BL = "cad/freecad/m.FCStd", "cad/blender/m.blend"
+
+
+class Release:
+    """A made-up project folder and a stand-in for git that keeps locks the way Git LFS does."""
+    def __init__(self, tmp):
+        import os, stat
+        import build
+        self.build, self.tmp, self.src, self.dst = build, tmp, tmp / "s/out", tmp / "cad"; self.ours, self.local, self.theirs, self.refuse, self.newer, self.took = [], [], [], [], "", True; self.log = []
+        for base, text in ((self.src, "new"), (self.dst, "old")):
+            for f in (*build.paths("m", base).values(), base / "parity/m/summary.txt", base / "parts/m.csv"): f.parent.mkdir(parents=True); f.write_text(text)
+        self.files = [*build.paths("m", self.dst).values(), self.dst / "parity/m/summary.txt", self.dst / "parts/m.csv"]; self.FC, _, self.BL = self.files[:3]; [os.chmod(f, stat.S_IREAD) for f in (self.FC, self.BL)]
+
+    def git(self, *a):
+        import json, os, stat
+        self.log.append(a)
+        if a[0] == "diff": return self.newer
+        if a[:2] == ("lfs", "locks"): p = lambda x: [dict(path=q) for q in x]; return json.dumps(p(self.local) if "--local" in a else dict(ours=p(self.ours), theirs=p(self.theirs)))
+        if a[:2] == ("lfs", "lock"):
+            if a[2] in self.refuse: raise RuntimeError("lock refused")
+            assert (self.tmp / a[2]).exists(); self.ours.append(a[2]); self.local.append(a[2])
+            if self.took: os.chmod(self.tmp / a[2], stat.S_IWRITE | stat.S_IREAD)
+        return ""
+
+    def run(self): return self.build.release("m", self.src, self.git, self.dst)
+    def state(self): return {f.read_text() if f.exists() else None for f in self.files}
+    def fails(self, words):
+        with pytest.raises(SystemExit) as e: self.run()
+        assert words in str(e.value) and str(e.value).startswith("NOT RELEASED"); return str(e.value)
+
+
 @pytest.fixture
-def release(tmp_path):
-    import json, os, stat
-    import build
-    src, dst = tmp_path / "out", tmp_path / "cad"; log = []; held = dict(ours=[], theirs=[])
-    for base, text in ((src, "new"), (dst, "old")):
-        for f in build.paths("m", base).values(): f.parent.mkdir(parents=True); f.write_text(text)
-        (base / "parity/m").mkdir(parents=True); (base / "parity/m/summary.txt").write_text(text)
-    P2 = build.paths("m", dst); [os.chmod(P2[k], stat.S_IREAD) for k in ("FC", "BL")]
-    def lfs(*a):
-        log.append(a)
-        if a[0] == "locks": return json.dumps({k: [dict(path=x) for x in v] for k, v in held.items()})
-        os.chmod(tmp_path / a[1], stat.S_IWRITE | stat.S_IREAD); return ""       # git lfs lock makes the file writable
-    return lambda call=lfs: build.release("m", src, call, dst), P2, held, log, lfs
+def rel(tmp_path): return Release(tmp_path)
 
 
-def test_release_locks_then_replaces(release):
-    run, files, _, log, _ = release; run(); assert [f.read_text() for f in files.values()] == ["new"] * 3 and log[1:] == [("lock", "cad/freecad/m.FCStd"), ("lock", "cad/blender/m.blend")]
+def test_release_locks_then_replaces_everything(rel): rel.run(); assert rel.state() == {"new"} and rel.ours == [LOCK_FC, LOCK_BL] and not list(rel.src.parent.glob("release-*"))
+def test_release_stops_when_someone_else_holds_a_lock(rel): rel.theirs.append(LOCK_BL); rel.fails("someone else"); assert rel.state() == {"old"} and not rel.ours
+def test_release_stops_when_another_clone_of_the_account_holds_a_lock(rel): rel.ours.append(LOCK_BL); rel.fails("another checkout"); assert rel.state() == {"old"}
+def test_release_never_clears_the_read_only_mark_itself(rel): rel.took = False; rel.fails("still read-only"); assert rel.state() == {"old"}
+def test_release_stops_when_main_has_newer_inputs(rel): rel.newer = "params/th01.yaml\n"; rel.fails("Merge main"); assert rel.state() == {"old"} and not rel.ours
+def test_second_lock_refused_names_the_first(rel): rel.refuse.append(LOCK_BL); assert f"still held: {LOCK_FC}" in rel.fails("lock refused"); assert rel.state() == {"old"}
 
 
-def test_release_stops_when_someone_else_holds_the_lock(release):
-    run, files, held, log, _ = release; held["theirs"].append("cad/blender/m.blend")
-    with pytest.raises(SystemExit, match="someone else"): run()
-    assert [f.read_text() for f in files.values()] == ["old"] * 3 and len(log) == 1
-
-
-def test_release_never_clears_the_read_only_mark_itself(release):
-    run, files, _, _, lfs = release
-    with pytest.raises(SystemExit, match="still read-only"): run(lambda *a: lfs(*a) if a[0] == "locks" else "")      # a lock that did not take
-    assert [f.read_text() for f in files.values()] == ["old"] * 3
-
-
-def test_release_locks_a_new_file_after_writing_it(release):
+def test_new_file_whose_lock_is_refused_is_taken_away_again(rel):
     import os, stat
-    run, files, _, log, _ = release; os.chmod(files["FC"], stat.S_IWRITE); files["FC"].unlink(); run(); assert files["FC"].read_text() == "new" and ("lock", "cad/freecad/m.FCStd") == log[-1]
+    os.chmod(rel.FC, stat.S_IWRITE); rel.FC.unlink(); rel.refuse.append(LOCK_FC); rel.fails("lock refused"); assert not rel.FC.exists() and rel.state() == {"old", None}
+
+
+@pytest.mark.parametrize("broken", range(5))
+def test_a_swap_that_fails_halfway_puts_everything_back(rel, monkeypatch, broken):
+    """Any one of the files is open in another program."""
+    import os
+    real = os.replace
+    def swap(a, b):
+        if Path(b) == rel.files[broken] and str(a).endswith(".new"): raise PermissionError("open in another program")
+        real(a, b)
+    monkeypatch.setattr(os, "replace", swap); rel.fails("open in another program"); assert rel.state() == {"old"}
+
+
+def test_only_one_build_of_a_model_at_a_time(tmp_path):
+    import subprocess
+    import build
+    h = build.alone(tmp_path / "m"); code = f"import sys; sys.path.insert(0, {str(Path(build.__file__).parent)!r}); import build; from pathlib import Path; build.alone(Path({str(tmp_path / 'm')!r}))"
+    run = lambda: subprocess.run([sys.executable, "-c", code], capture_output=True, text=True); r = run(); assert r.returncode and "another build" in r.stderr
+    h.close(); assert run().returncode == 0
+
+
+@pytest.mark.parametrize("args, word", [(["--accept-list"], "together with --release"), (["--release", "--detail", "light"], "normal mesh"), (["--release", "--set", "dent=1", "--out", "x"], "for trials")])
+def test_release_options_that_make_no_sense_are_refused(monkeypatch, args, word):
+    import build
+    monkeypatch.setattr(sys, "argv", ["build.py", "test_rig", *args])
+    with pytest.raises(SystemExit, match=word): build.main()

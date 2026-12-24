@@ -49,34 +49,68 @@ def make(name, out, W, detail="normal", **options):
     p = spec.load(); job = spec.write_job(importlib.import_module(f"models.{name}").model(p, **options), p, W); P = paths(job["model"], out); freecad(W, P, detail); return p, job, P
 
 
-def lfs(*a):
-    r = subprocess.run(["git", "lfs", *a], cwd=ROOT, env={**os.environ, "GIT_TERMINAL_PROMPT": "0", "GCM_INTERACTIVE": "never"}, stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=90)
-    if r.returncode: raise SystemExit(f"REFUSED: git lfs {a[0]} {' '.join(a[1:])} failed with code {r.returncode}, nothing released\n{(r.stderr + r.stdout).strip()}")
+def git(*a):
+    try: r = subprocess.run(["git", *a], cwd=ROOT, env={**os.environ, "GIT_TERMINAL_PROMPT": "0", "GCM_INTERACTIVE": "never"}, stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=90)
+    except subprocess.TimeoutExpired: raise RuntimeError(f"git {' '.join(a)} did not answer within 90 s") from None
+    if r.returncode: raise RuntimeError(f"git {' '.join(a)} failed with code {r.returncode}. {(r.stderr + r.stdout).strip()}")
     return r.stdout
 
 
-def release(job_name, src, call=lfs, dst=None):
-    """Copy the checked files into cad/. FreeCAD and Blender files cannot be merged, so Git LFS keeps them read-only until this checkout holds their lock."""
-    import shutil
-    dst = dst or ROOT / "cad"; new, old = paths(job_name, src), paths(job_name, dst); rel = {k: old[k].relative_to(dst.parent).as_posix() for k in ("FC", "BL")}
-    held = json.loads(call("locks", "--verify", "--json")); who = {o: {x["path"] for x in held.get(o) or []} for o in ("ours", "theirs")}
-    if taken := [r for r in rel.values() if r in who["theirs"]]: raise SystemExit(f"REFUSED: locked by someone else, nothing released: {', '.join(taken)}")
-    fresh = [k for k in rel if not old[k].exists()]
-    for k, r in rel.items():
-        if k not in fresh and r not in who["ours"]: call("lock", r)          # before anything is written
-    if stuck := [rel[k] for k in rel if k not in fresh and not os.access(old[k], os.W_OK)]: raise SystemExit(f"REFUSED: still read-only, nothing released: {', '.join(stuck)}. The lock belongs to another checkout of the same account; release there, or unlock there first")
-    for k in new: old[k].parent.mkdir(parents=True, exist_ok=True); shutil.copyfile(new[k], old[k])
-    for k in fresh:
-        if rel[k] not in who["ours"]: call("lock", rel[k])                   # Git LFS can only lock a file that is there
-    shutil.copytree(src / f"parity/{job_name}", dst / f"parity/{job_name}", dirs_exist_ok=True); return list(rel.values())
+INPUTS = ("cad", "params", "interior", "layout", "electronics/power")      # what a released model may be built from
+
+
+def release(job_name, src, call=git, dst=None):
+    """Replace the files in cad/ by the checked ones: all of them or none. FreeCAD and Blender files cannot be merged, so Git LFS keeps them read-only until this clone holds their lock."""
+    import shutil, tempfile
+    dst = dst or ROOT / "cad"; new, old = paths(job_name, src), paths(job_name, dst); rel = {k: old[k].relative_to(dst.parent).as_posix() for k in ("FC", "BL")}; taken, done = [], []
+    todo = [(new[k], old[k]) for k in new] + [(f, dst / f.relative_to(src)) for f in sorted((src / f"parity/{job_name}").iterdir())]
+    if (src / f"parts/{job_name}.csv").exists(): todo.append((src / f"parts/{job_name}.csv", dst / f"parts/{job_name}.csv"))
+    def lock(r): call("lfs", "lock", r); taken.append(r)
+    tmp = Path(tempfile.mkdtemp(prefix="release-", dir=src.parent))            # same disk, so a swap is one step
+    try:
+        call("fetch", "-q", "origin", "main")
+        if late := call("diff", "--name-only", "HEAD...origin/main", "--", *INPUTS).split(): raise RuntimeError(f"main has newer {', '.join(late[:4])}{' and more' if len(late) > 4 else ''}. Merge main and build again")
+        held = json.loads(call("lfs", "locks", "--verify", "--json")); who = {o: {x["path"] for x in held.get(o) or []} for o in ("ours", "theirs")}; here = {x["path"] for x in json.loads(call("lfs", "locks", "--local", "--json") or "[]") or []}
+        if x := [r for r in rel.values() if r in who["theirs"]]: raise RuntimeError(f"locked by someone else: {', '.join(x)}")
+        if x := [r for k, r in rel.items() if r in who["ours"] and (r not in here or not old[k].exists())]: raise RuntimeError(f"locked by another checkout of the same account: {', '.join(x)}. Release there, or unlock there first")
+        fresh = [k for k in rel if not old[k].exists()]
+        for k, r in rel.items():
+            if k not in fresh and r not in who["ours"]: lock(r)
+        if x := [rel[k] for k in rel if k not in fresh and not os.access(old[k], os.W_OK)]: raise RuntimeError(f"still read-only: {', '.join(x)}. The lock belongs to another checkout")      # never cleared here
+        for i, (a, b) in enumerate(todo): shutil.copyfile(a, tmp / f"{i}.new"); b.parent.mkdir(parents=True, exist_ok=True)
+        for i, (a, b) in enumerate(todo):
+            had = b.exists()
+            if had: os.replace(b, tmp / f"{i}.old")
+            done.append((i, b, had)); os.replace(tmp / f"{i}.new", b)
+        for k in fresh: lock(rel[k])                                           # Git LFS can only lock a file that is there
+    except (RuntimeError, OSError) as e:
+        stuck = []
+        for i, b, had in reversed(done):
+            try: os.replace(tmp / f"{i}.old", b) if had else b.unlink(missing_ok=True)
+            except OSError: stuck.append(f"{b} (its old version is {tmp / f'{i}.old'})" if had else str(b))
+        if not stuck: shutil.rmtree(tmp, ignore_errors=True)
+        raise SystemExit(f"NOT RELEASED: {e}\n" + (f"NOT PUT BACK, do this by hand: {'; '.join(stuck)}" if stuck else "The files in cad/ are as they were.") + (f"\nLocks taken on the way and still held: {', '.join(taken)}" if taken else "")) from None
+    shutil.rmtree(tmp, ignore_errors=True); return list(rel.values())
+
+
+def alone(W):
+    """Only one build per model at a time, because they share a work folder. The system drops this mark when the program ends, also after a crash."""
+    W.mkdir(parents=True, exist_ok=True); h = open(W / "busy", "a+b"); h.seek(0)
+    try:
+        if os.name == "nt": import msvcrt; msvcrt.locking(h.fileno(), msvcrt.LK_NBLCK, 1)
+        else: import fcntl; fcntl.flock(h, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError: h.close(); raise SystemExit(f"REFUSED: another build of {W.name} is running") from None
+    return h
 
 
 def main():
-    a = argparse.ArgumentParser(); a.add_argument("model"); a.add_argument("--detail", default="normal", choices=("light", "normal", "full")); a.add_argument("--onshape", action="store_true"); a.add_argument("--release", action="store_true", help="after a pass, lock and replace the files in cad/"); a.add_argument("--out", type=Path); a.add_argument("--set", nargs="*", default=[]); a.add_argument("--accept-list", action="store_true", help="make the present parts the released list"); a = a.parse_args()
+    a = argparse.ArgumentParser(); a.add_argument("model"); a.add_argument("--detail", default="normal", choices=("light", "normal", "full")); a.add_argument("--onshape", action="store_true"); a.add_argument("--release", action="store_true", help="after a pass, lock and replace the files in cad/"); a.add_argument("--out", type=Path); a.add_argument("--set", nargs="*", default=[]); a.add_argument("--accept-list", action="store_true", help="with --release: make the present parts the released list"); a = a.parse_args()
     if a.set and (a.release or a.accept_list or not a.out): raise SystemExit("REFUSED: --set is for trials; give --out a scratch folder, without --release or --accept-list")
     if a.out and (a.release or (ROOT / "cad").resolve() in (a.out.resolve(), *a.out.resolve().parents)): raise SystemExit("REFUSED: files in cad/ are only replaced by --release, without --out")
+    if a.accept_list and not a.release: raise SystemExit("REFUSED: --accept-list changes a released file; use it together with --release")
+    if a.release and a.detail != "normal": raise SystemExit("REFUSED: released models use the normal mesh detail")
     from concurrent.futures import ThreadPoolExecutor
-    t0 = time.time(); W = ROOT / "_scratch/cad" / a.model; a.out = (a.out or W / "out").resolve(); R = a.out / "parity" / a.model.replace("_", "-"); R.mkdir(parents=True, exist_ok=True)
+    t0 = time.time(); W = ROOT / "_scratch/cad" / a.model; busy = alone(W); a.out = (a.out or W / "out").resolve(); R = a.out / "parity" / a.model.replace("_", "-"); R.mkdir(parents=True, exist_ok=True)
     for f in ("parity.csv", "mass.json", "overlay.png"): (R / f).unlink(missing_ok=True)
     (R / "summary.txt").write_text("RESULT: NOT FINISHED. The last build stopped before the checks.\n", encoding="utf-8", newline="\n")      # so an old PASS never stands beside new files
     p, job, P = make(a.model, a.out, W, a.detail, **{k: float(v) for k, v in (s.split("=") for s in a.set)}); t1 = time.time()
@@ -85,7 +119,7 @@ def main():
     if a.onshape:
         import onshape; legs["Onshape"] = (onshape.run(job, P["STEP"], a.out / "onshape"), "cad")
     rows = [(f"FreeCAD to {n}", r) for n, (leg, kind) in legs.items() for r in check.compare(job, fc, leg, kind)] + [("FreeCAD", r) for r in check.clash_rows(job, fc) + check.road_rows(job, fc, p)]; m = check.rollup(job, fc, p)
-    L = ROOT / "cad/parts" / f"{job['model']}.csv"; spec.save_list(job, L) if a.accept_list else None; rows += [("parts list", ("differs from the released list", d, 1, 0, False)) for d in spec.list_differences(job, L)]; check.write_csv(R / "parity.csv", rows); (R / "mass.json").write_text(json.dumps(m, indent=1) + "\n", encoding="utf-8", newline="\n")
+    L = ROOT / "cad/parts" / f"{job['model']}.csv"; N = a.out / "parts" / L.name; N.unlink(missing_ok=True); spec.save_list(job, N) if a.accept_list else None; rows += [("parts list", ("differs from the released list", d, 1, 0, False)) for d in spec.list_differences(job, N if a.accept_list else L)]; check.write_csv(R / "parity.csv", rows); (R / "mass.json").write_text(json.dumps(m, indent=1) + "\n", encoding="utf-8", newline="\n")
     import overlay; overlay.draw(W, R / "overlay.png", {n: leg for n, (leg, kind) in legs.items() if kind == "cad"}); bad = [x for x in rows if not x[1][4]]
     lines = [f"model {job['model']}, parameters revision {job['revision']}, job {job['id']}, {len(job['parts'])} part numbers, {len(spec.names(job))} placed parts, mesh detail {a.detail}" + (f", TRIAL with {' '.join(a.set)}" if a.set else ""), f"{fc['tool']}; STEP {legs['STEP'][0]['schema']}; {legs['Blender'][0]['tool']}"]
     for n in legs:

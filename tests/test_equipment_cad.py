@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """The equipment and joint parts say what the project files say. The CAD files themselves are checked by cad/route/build.py."""
-import random, sys
+import sys
 from pathlib import Path
 import pytest
 ROOT = Path(__file__).resolve().parent.parent; sys.path[:0] = [str(ROOT / "cad/route"), str(ROOT / "sim/shell-joints")]
@@ -22,7 +22,7 @@ def test_sizes_come_from_the_interior_plan():
     size = {q.number: q.shape.bounding_box().size for q in EQ.parts}; B = equipment.blocks()
     for q in equipment.E["parts"]:
         c = B[q["block"]]; s = size[q.get("n", c["n"])]; got = [s.X, s.Y, s.Z]; assert got == pytest.approx(q.get("size", c["size"]), abs=.01)
-        if "size" in q: assert "size_from" in q and all(g <= r + 1 for g, r in zip(got, c["size"])), f"{q['block']} does not fit its place"
+        if "size" in q: assert "size_from" in q and all(g <= r + 1 for g, r in zip(got, c["size"])), f"{q['block']} does not fit its place"      # 1 mm: the plan rounds the machine's size
     assert sum(q["size"][2] for q in equipment.E["parts"] if q["block"] == "outdoor units") <= B["outdoor units"]["size"][2]      # one above the other
 
 
@@ -44,19 +44,20 @@ def test_tanks_hold_what_they_must():
 
 
 @pytest.mark.parametrize("name", [n for n in joints.sections(P) if n != "frame hold"])
-def test_joint_sections_match_the_heat_study_point_by_point(name):
+def test_joint_sections_match_the_heat_study_cell_by_cell(name):
     g = NAME.get(name, name); f, a, *_ = study.JOINTS[g][study.CHOSEN.get(g, "50 mm foam, skin cut, bay lined")]; boxes = f(*a)[0]; rows = joints.sections(P)[name]
     inside = lambda q, x, y, e=0: q[0] + e < x < q[1] - e and q[2] + e < y < q[3] - e
     def there(x, y): return next((SAME[mat[0]] for *_, mat, add, cut in rows if any(inside(b, x, y) for b in add) and not any(inside(b, x, y) for b in cut)), None)
     def studied(x, y): return next((b[4] for b in reversed(boxes) if inside(b, x, y)), None)
-    allb = [b for b in boxes if b[4] not in SKIP] + [b for *_, add, _ in rows for b in add]; r = random.Random(1); wrong, tried = [], 0
-    for b in allb:                                       # 60 points in every rectangle of either description, so a 0.8 mm skin gets as many as a foam block
-        for _ in range(60):
-            x, y = r.uniform(b[0], b[1]), r.uniform(b[2], b[3]); s, t = studied(x, y), there(x, y); s = None if s in SKIP else "xps" if s == "core_frame" else s      # the foam in the frames is not chosen; the study gives it nearly the conductivity of the wall foam
+    every = [*boxes, *(b for *_, add, cut in rows for b in (*add, *cut))]; cuts = lambda i: sorted({round(b[j], 6) for b in every for j in (i, i + 1)}); mid = lambda c: [(p + q) / 2 for p, q in zip(c, c[1:])]
+    wrong, tried = [], 0                                 # the middle of every cell between all edges of both descriptions: nothing thinner than an edge can hide
+    for x in mid(cuts(0)):
+        for y in mid(cuts(2)):
+            s, t = studied(x, y), there(x, y); s = None if s in SKIP else "xps" if s == "core_frame" else s      # the foam in the frames is not chosen; the study gives it nearly the conductivity of the wall foam
             if known(name, x, y): continue
             tried += 1
             if s != t: wrong.append((round(x, 2), round(y, 2), s, t))
-    assert tried > 300 and not wrong, wrong[:8]
+    assert tried > 30 and not wrong, wrong[:8]
 
 
 def known(name, x, y):
