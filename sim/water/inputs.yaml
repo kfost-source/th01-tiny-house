@@ -27,13 +27,15 @@ shower:
   pump_efficiency: 0.25
 leak: {rate_l_min: 0.5, valve_s: 8, sense_s: 10, burst_l_min: 11.3}
 freeze: {room_c: 18, air_c: [-5, -18], h_w_m2k: 8}
-tanks:                  # fresh, grey, waste, L
+tanks:                  # fresh, grey, waste, L. The first row is what the shared file holds
   - [200, 120, 80]
-  - [260, 150, 105]
-  - [300, 175, 120]
-  - [400, 230, 155]
-  - [500, 285, 190]
+  - [200, 120, 100]
+  - [260, 150, 120]
+  - [300, 175, 140]
+  - [400, 230, 180]
+  - [500, 285, 225]
 tank_kg_per_l: {shell: 0.070, straps: 0.027, frost_cover: 0.06}     # shell and straps from sim/weight/savings.yaml, cover (12 kg on 200 L) from layout/uncounted.csv; ASSUMED
 house: {provisional_kg: 5160, cap_kg: 5670, margin: 0.10}           # likely weight of the gooseneck, DEC-020, provisional
 reuse: {saves_l_day: 5, kg: 25}      # small greywater plant for toilet and cleaning, reports/gate-1/weight-savings.md
+toilet_l_day: 8                      # gravity toilet for two: 10 short flushes of 0.4 L and 2 long ones of 2 L with water let in first, ASSUMED; the maker gives 1 to 2 s at 11.4 to 18.9 L/min
 old_nutrient_l_week: 20              # nutrient water thrown away and replaced with drinking water, ASSUMED, in no tank sum before
