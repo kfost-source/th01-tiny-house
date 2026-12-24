@@ -108,6 +108,18 @@ Bold is a fail.
 
 **Heavier shell.** The wall core study expects 986 kg (904 to 1,110) instead of the 930 kg budget. The conclusions hold (SIMULATED, `sim/towing/shell_mass.py`). At 986 kg the planned load leaves 11.4% at 105 and 2.2% at 88, or 3.8% and 0.8% with the longer tongue. The axle place moves by under 1 cm. The tongue load rises to 1,066 lb, 34 lb under the Cybertruck limit, and at 1,110 kg to 1,098 lb, with no room left.
 
+**Full-size dosing machine.** The owner chose the current machine, 162.5 kg empty (SOURCED). The results above do not include it: they use the 260 kg garden budget. With the machine, a 155 kg garden, a 316 kg battery and the 986 kg shell, and the longer tongue (SIMULATED, `sim/towing/dosing_machine.py`):
+
+| Machine stands | Left at 105, planned load | Left at 105, 10% of cargo at the rear | Left at 88, both |
+| --- | --- | --- | --- |
+| At the front, 2.4 m behind the old ball place | **6.3%** | **9.1%** | 1.4 to 1.9% |
+| **Over the axles, 5.3 m** | 3.0% | 4.3% | 0.6 to 0.9% |
+| At the rear, 7.4 m | 4.5% | **6.3%** | 0.9 to 1.2% |
+
+- Put it over the axles. Travel with it empty: left full it adds 59 kg, and near the front that lifts the tongue load to 1,154 lb.
+- Ready-to-tow mass becomes 4,180 kg, a margin of 7.9% to the cap. That is under the 10% rule for this stage (CALCULATED).
+- Tongue load is 1,087 lb, 13 lb under the Cybertruck limit. Its fixings and road shock are not covered here: ICD-01 found no fixed mounts.
+
 ## 6. Checks, including the ones that failed
 
 - **Published case:** critical speed 34.1 m/s in [Vizi and others, IEEE IV 2026](https://doi.org/10.1109/IV66570.2026.11623936), a car with a 985 kg trailer. Flat model 34.75, Chrono 34.20. Within 2%.
