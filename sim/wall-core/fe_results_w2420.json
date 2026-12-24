@@ -1,0 +1,347 @@
+{
+ "strip_roof": {
+  "coarse": {
+   "defl_mm": 6.089021,
+   "skin_MPa": 12.16901,
+   "skin_push_MPa": 8.574559,
+   "shear_MPa": 0.01853739516372254,
+   "core_crush_MPa": 0.002089018,
+   "elements": 200,
+   "nodes": 1305,
+   "seconds": 0.3
+  },
+  "fine": {
+   "defl_mm": 6.088961,
+   "skin_MPa": 12.17003,
+   "skin_push_MPa": 8.575609,
+   "shear_MPa": 0.018628943625985658,
+   "core_crush_MPa": 0.002005439,
+   "elements": 546,
+   "nodes": 3376,
+   "seconds": 0.5
+  },
+  "change_pct": {
+   "defl_mm": -0.0,
+   "skin_MPa": 0.0,
+   "shear_MPa": 0.5,
+   "core_crush_MPa": -4.0
+  },
+  "hand": {
+   "defl_mm": 6.381691161473867,
+   "skin_MPa": 13.082913223140494,
+   "shear_MPa": 0.01820231404958678
+  },
+  "fe_over_hand": {
+   "defl_mm": 0.954,
+   "skin_MPa": 0.93,
+   "shear_MPa": 1.023
+  },
+  "design": {},
+  "strength_factor": null
+ },
+ "roof": {
+  "coarse": {
+   "defl_mm": 14.19281,
+   "skin_MPa": 27.17632,
+   "skin_push_MPa": 18.91141,
+   "shear_MPa": 0.06093418364540219,
+   "core_crush_MPa": 0.06808559,
+   "elements": 1960,
+   "nodes": 9826,
+   "seconds": 2.2
+  },
+  "fine": {
+   "defl_mm": 14.13055,
+   "skin_MPa": 26.32956,
+   "skin_push_MPa": 18.55396,
+   "shear_MPa": 0.059874701939641416,
+   "core_crush_MPa": 0.07482726,
+   "elements": 6138,
+   "nodes": 29174,
+   "seconds": 10.6
+  },
+  "change_pct": {
+   "defl_mm": -0.4,
+   "skin_MPa": -3.1,
+   "shear_MPa": -1.7,
+   "core_crush_MPa": 9.9
+  },
+  "hand": null,
+  "fe_over_hand": {},
+  "design": {
+   "tau": 460000.0,
+   "G": 12000000.0,
+   "Ec": 45000000.0,
+   "sc": 500000.0,
+   "wrinkle": 106706799.13470177
+  },
+  "strength_factor": 1.112687969924812
+ },
+ "roof_framed": {
+  "coarse": {
+   "defl_mm": 10.05994,
+   "skin_MPa": 20.46848,
+   "skin_push_MPa": 17.51929,
+   "shear_MPa": 0.029092399385243217,
+   "core_crush_MPa": 0.00488334,
+   "elements": 1960,
+   "nodes": 9826,
+   "seconds": 2.1
+  },
+  "fine": {
+   "defl_mm": 10.04353,
+   "skin_MPa": 20.16385,
+   "skin_push_MPa": 17.21557,
+   "shear_MPa": 0.029764559695994158,
+   "core_crush_MPa": 0.005563994,
+   "elements": 6138,
+   "nodes": 29174,
+   "seconds": 10.5
+  },
+  "change_pct": {
+   "defl_mm": -0.2,
+   "skin_MPa": -1.5,
+   "shear_MPa": 2.3,
+   "core_crush_MPa": 13.9
+  },
+  "hand": null,
+  "fe_over_hand": {},
+  "design": {
+   "tau": 460000.0,
+   "G": 12000000.0,
+   "Ec": 45000000.0,
+   "sc": 500000.0,
+   "wrinkle": 106706799.13470177
+  },
+  "strength_factor": 1.112687969924812
+ },
+ "strip_wall": {
+  "coarse": {
+   "defl_mm": 8.567144,
+   "skin_MPa": 13.30201,
+   "skin_push_MPa": 9.012502,
+   "shear_MPa": 0.01610196724318587,
+   "core_crush_MPa": 0.001700775,
+   "elements": 230,
+   "nodes": 1494,
+   "seconds": 0.2
+  },
+  "fine": {
+   "defl_mm": 8.567143,
+   "skin_MPa": 13.30286,
+   "skin_push_MPa": 9.013105,
+   "shear_MPa": 0.016276700280632328,
+   "core_crush_MPa": 0.001699102,
+   "elements": 630,
+   "nodes": 3886,
+   "seconds": 0.4
+  },
+  "change_pct": {
+   "defl_mm": -0.0,
+   "skin_MPa": 0.0,
+   "shear_MPa": 1.1,
+   "core_crush_MPa": -0.1
+  },
+  "hand": {
+   "defl_mm": 8.657618317224578,
+   "skin_MPa": 13.504643339269302,
+   "shear_MPa": 0.016005503216911767
+  },
+  "fe_over_hand": {
+   "defl_mm": 0.99,
+   "skin_MPa": 0.985,
+   "shear_MPa": 1.017
+  },
+  "design": {},
+  "strength_factor": null
+ },
+ "window": {
+  "coarse": {
+   "defl_mm": 23.41081,
+   "skin_MPa": 34.09471,
+   "skin_push_MPa": 23.04173,
+   "shear_MPa": 0.06322418677642047,
+   "core_crush_MPa": 0.06791302,
+   "elements": 2025,
+   "nodes": 10176,
+   "seconds": 2.3
+  },
+  "fine": {
+   "defl_mm": 23.41669,
+   "skin_MPa": 31.44506,
+   "skin_push_MPa": 21.2728,
+   "shear_MPa": 0.06412790369956357,
+   "core_crush_MPa": 0.07133299,
+   "elements": 6258,
+   "nodes": 29794,
+   "seconds": 11.4
+  },
+  "change_pct": {
+   "defl_mm": 0.0,
+   "skin_MPa": -7.8,
+   "shear_MPa": 1.4,
+   "core_crush_MPa": 5.0
+  },
+  "hand": null,
+  "fe_over_hand": {},
+  "design": {
+   "tau": 200000.0,
+   "G": 6400000.0,
+   "Ec": 9600000.0,
+   "sc": 240000.0
+  },
+  "strength_factor": null
+ },
+ "window_framed": {
+  "coarse": {
+   "defl_mm": 14.04972,
+   "skin_MPa": 22.47501,
+   "skin_push_MPa": 19.33909,
+   "shear_MPa": 0.02969070424489288,
+   "core_crush_MPa": 0.003455332,
+   "elements": 2025,
+   "nodes": 10176,
+   "seconds": 2.7
+  },
+  "fine": {
+   "defl_mm": 14.06228,
+   "skin_MPa": 21.87012,
+   "skin_push_MPa": 18.94504,
+   "shear_MPa": 0.032222787899062987,
+   "core_crush_MPa": 0.004200358,
+   "elements": 6258,
+   "nodes": 29794,
+   "seconds": 12.9
+  },
+  "change_pct": {
+   "defl_mm": 0.1,
+   "skin_MPa": -2.7,
+   "shear_MPa": 8.5,
+   "core_crush_MPa": 21.6
+  },
+  "hand": null,
+  "fe_over_hand": {},
+  "design": {
+   "tau": 200000.0,
+   "G": 6400000.0,
+   "Ec": 9600000.0,
+   "sc": 240000.0
+  },
+  "strength_factor": null
+ },
+ "knee_roof_PVC": {
+  "coarse": {
+   "defl_mm": 0.4040894,
+   "skin_MPa": 6.973279,
+   "skin_push_MPa": 6.973279,
+   "shear_MPa": 0.09313246605237879,
+   "core_crush_MPa": 0.4069128,
+   "elements": 1792,
+   "nodes": 8687,
+   "seconds": 2.2
+  },
+  "fine": {
+   "defl_mm": 0.4046218,
+   "skin_MPa": 6.733134,
+   "skin_push_MPa": 6.733134,
+   "shear_MPa": 0.09678498502119554,
+   "core_crush_MPa": 0.4088593,
+   "elements": 4032,
+   "nodes": 18975,
+   "seconds": 7.0
+  },
+  "change_pct": {
+   "defl_mm": 0.1,
+   "skin_MPa": -3.4,
+   "shear_MPa": 3.9,
+   "core_crush_MPa": 0.5
+  },
+  "hand": null,
+  "fe_over_hand": {},
+  "design": {
+   "tau": 460000.0,
+   "G": 12000000.0,
+   "Ec": 45000000.0,
+   "sc": 500000.0
+  },
+  "strength_factor": null
+ },
+ "knee_roof_XPS": {
+  "coarse": {
+   "defl_mm": 1.316914,
+   "skin_MPa": 15.58102,
+   "skin_push_MPa": 15.58102,
+   "shear_MPa": 0.10854114421496468,
+   "core_crush_MPa": 0.4029546,
+   "elements": 1792,
+   "nodes": 8687,
+   "seconds": 2.2
+  },
+  "fine": {
+   "defl_mm": 1.316699,
+   "skin_MPa": 14.83416,
+   "skin_push_MPa": 14.83416,
+   "shear_MPa": 0.11071599882424453,
+   "core_crush_MPa": 0.4036225,
+   "elements": 4032,
+   "nodes": 18975,
+   "seconds": 8.4
+  },
+  "change_pct": {
+   "defl_mm": -0.0,
+   "skin_MPa": -4.8,
+   "shear_MPa": 2.0,
+   "core_crush_MPa": 0.2
+  },
+  "hand": null,
+  "fe_over_hand": {},
+  "design": {
+   "tau": 200000.0,
+   "G": 6400000.0,
+   "Ec": 9600000.0,
+   "sc": 240000.0
+  },
+  "strength_factor": null
+ },
+ "foot": {
+  "coarse": {
+   "defl_mm": 0.6812182,
+   "skin_MPa": 12.86879,
+   "skin_push_MPa": 12.86879,
+   "shear_MPa": 0.03147691307025898,
+   "core_crush_MPa": 0.1525334,
+   "elements": 1792,
+   "nodes": 8687,
+   "seconds": 2.8
+  },
+  "fine": {
+   "defl_mm": 0.6811943,
+   "skin_MPa": 12.92017,
+   "skin_push_MPa": 12.92017,
+   "shear_MPa": 0.031520826037185576,
+   "core_crush_MPa": 0.1546887,
+   "elements": 6336,
+   "nodes": 28775,
+   "seconds": 20.7
+  },
+  "change_pct": {
+   "defl_mm": -0.0,
+   "skin_MPa": 0.4,
+   "shear_MPa": 0.1,
+   "core_crush_MPa": 1.4
+  },
+  "hand": {
+   "core_crush_MPa": 0.09538495437735418
+  },
+  "fe_over_hand": {
+   "core_crush_MPa": 1.622
+  },
+  "design": {
+   "tau": 200000.0,
+   "G": 6400000.0,
+   "Ec": 9600000.0,
+   "sc": 240000.0
+  },
+  "strength_factor": null
+ }
+}

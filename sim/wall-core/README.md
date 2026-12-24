@@ -8,15 +8,19 @@ Which wall core meets both the heat target (U 0.30 W/m²K with joints, DEC-003, 
 
 ## 2. Answer
 
-**XPS foam in the walls and floor, PVC foam in the roof, thin glass-epoxy skins.** It meets the heat target and every panel check run here, on foam sheet values. **It does not meet 930 kg.** Expected shell mass is **986 kg, range 904 to 1,110 kg** (CALCULATED from SOURCED foam data and ASSUMED skins, frames and glue).
+Figures are for a body **2,420 mm wide**, the owner's choice (DEC-004, reported to this job on 2026-12-24; the entry itself belongs to the legal path job). `params/th01.yaml` still says 2,550 mm, so 2,550 figures are kept where marked.
+
+**XPS foam in the walls and floor, PVC foam in the roof, thin glass-epoxy skins.** It meets the heat target and every panel check run here, on foam sheet values. **It does not meet 930 kg.** Expected shell mass is **956 kg, range 874 to 1,078 kg** (986 kg, 904 to 1,110, at 2,550 mm) (CALCULATED from SOURCED foam data and ASSUMED skins, frames and glue).
 
 | | Current dosing machine | Small dosing machine (DEC-002 B) |
 | --- | --- | --- |
-| Ready-to-tow margin, expected | 8.1%, **fails the 10% rule** | 10.9%, passes |
-| Low to high shell mass | 9.9 to 5.3% | 12.7 to 8.1% |
+| Ready-to-tow margin, expected | 8.7%, **fails the 10% rule** | 11.5%, passes |
+| Low to high shell mass | 10.5 to 6.0% | 13.3 to 8.8% |
 | Heaviest shell that keeps 10% | 898 kg | 1,026 kg |
 
-No option studied reaches 930 kg at its expected mass. The next lightest are 972 and 978 kg, and both have weak roofs (section 5).
+These margins change only the shell. Every other mass is still the Gate 0 figure for the wider body.
+
+No option studied reaches 930 kg at its expected mass. Two are slightly lighter, 942 and 949 kg, but both have weak roofs (section 5).
 
 **The build**
 
@@ -26,7 +30,7 @@ No option studied reaches 930 kg at its expected mass. The next lightest are 972
 | Walls | XPS 33 kg/m³, 135 mm in two bonded boards | 1.2 + 0.8 mm | 0.29 |
 | Floor | XPS 33 kg/m³, 135 mm in two bonded boards | 1.2 + 4.2 mm | 0.29 |
 
-Inside floor area is 14.6 m², against 14.8 in the parameter file.
+Inside floor area is 13.8 m² (14.6 at 2,550 mm), against 14.8 in the parameter file.
 
 ## 3. Inputs
 
@@ -47,7 +51,7 @@ Inside floor area is 14.6 m², against 14.8 in the parameter file.
 | Safety factor on skins, wrinkling, core shear | 2.0 | Brief, VT-02 |
 | Not skin or core: glue, frames, finish, hard points, trim | 146 / 229 / 353 kg low, expected, high | ASSUMED |
 
-The PIR direction cut matters. Without it PIR with glass skins drops from 1,162 to 986 kg at 120 mm, level with the choice.
+The PIR direction cut matters. Without it PIR with glass skins drops from 1,100 to 957 kg at 120 mm, level with the choice.
 
 ## 4. Method
 
@@ -55,33 +59,33 @@ The PIR direction cut matters. Without it PIR with glass skins drops from 1,162 
 
 ```text
 python sim/wall-core/wall_core.py                  under 1 second, log in run.log
-python sim/wall-core/wall_core.py --width 2420     what-if for a narrower body
-python sim/wall-core/panel_fe.py                   under 1 minute, log in fe_run.log
+python sim/wall-core/wall_core.py --width 2420     the chosen width; without it, the 2,550 mm in the parameter file
+python sim/wall-core/panel_fe.py --width 2420      under 1 minute; fe_run.log is the 2,550 mm run
 ```
 
 ## 5. Results
 
 A quick rule: insulation mass follows conductivity times density. PIR 1.1, XPS 1.1, PVC 1.3, PET 2.2 to 2.6.
 
-| Option (40 lb/ft² roof) | Shell kg, expected | Core mm | Verdict |
-| --- | --- | --- | --- |
-| **XPS walls and floor, PVC roof** | **986** | 120 / 135 / 135 | Chosen |
-| XPS everywhere | 972 | 135 | Roof foam crushes under a knee or ladder foot; 75 °C limit under solar panels |
-| PIR 40, aluminium skins | 978 | 105 | Tied on mass, 0.6 m² more floor. Roof foam crushes under the same foot (reviewer's run); 60% more heat bow; metal joints leak heat |
-| PVC everywhere | 1,020 | 110 | Good fallback, 0.5 m² more floor. Long window wall sags too much at 110 mm (reviewer's run) |
-| PIR 40, glass skins | 1,162 | 105 | Too flexible, needs thick skins |
-| PET 70 / PET 80, glass skins | 1,268 / 1,347 | 125 | Too heavy |
-| Timber frame, plywood, mineral wool | about 1,350 before trim | 89 | Too heavy, U about 0.44 |
+| Option (40 lb/ft² roof) | Shell kg at 2,420 mm | At 2,550 mm | Core mm | Verdict |
+| --- | --- | --- | --- | --- |
+| **XPS walls and floor, PVC roof** | **956** | 986 | 120 / 135 / 135 | Chosen |
+| XPS everywhere | 942 | 972 | 135 | Roof foam crushes under a knee or ladder foot; 75 °C limit under solar panels |
+| PIR 40, aluminium skins | 949 | 978 | 105 | Tied on mass, 0.5 m² more floor. Roof foam crushes under the same foot (reviewer's run); 60% more heat bow; metal joints leak heat |
+| PVC everywhere | 988 | 1,020 | 110 | Good fallback, 0.4 m² more floor. Long window wall sags too much at 110 mm (reviewer's run) |
+| PIR 40, glass skins | 1,100 | 1,162 | 105 | Too flexible, needs thick skins |
+| PET 70 / PET 80, glass skins | 1,228 / 1,305 | 1,268 / 1,347 | 125 | Too heavy |
+| Timber frame, plywood, mineral wool | about 1,300 before trim | about 1,350 before trim | 89 | Too heavy, U about 0.44 |
 
 The mass gaps between the first four are smaller than the uncertainty in frames and glue. XPS over PET is solid; XPS over PIR with aluminium is a judgment.
 
-**CalculiX results (SIMULATED), fine mesh**
+**CalculiX results (SIMULATED), fine mesh, body 2,420 mm wide.** Only the roof cases depend on the width; at 2,550 mm they gave 16.4 and 12.0 mm against 13.5.
 
 | Case | Result | Limit | |
 | --- | --- | --- | --- |
 | Roof strip, wall strip against hand formula | sag 0.95 and 0.99 of hand | within 25% | pass |
-| Roof with a 1.0 x 2.0 m skylight, no frame | 16.4 mm | 13.5 mm | **fail** |
-| The same with a glass-fiber frame and cross ribs | 12.0 mm | 13.5 mm | pass |
+| Roof with a 1.0 x 2.0 m skylight, no frame | 14.1 mm | 12.8 mm | **fail** |
+| The same with a glass-fiber frame and cross ribs | 10.0 mm | 12.8 mm | pass |
 | Long wall with a 3.0 x 1.5 m window, no frame | 23.4 mm | 15.0 mm | **fail** |
 | The same with full-height framing | 14.1 mm | 15.0 mm | pass, barely |
 | Small foot on the floor | 0.155 MPa | 0.24 MPa | pass, factor 1.55 |
@@ -90,18 +94,17 @@ The mass gaps between the first four are smaller than the uncertainty in frames 
 
 So framing round the skylight and the big window is required, not optional.
 
-**What moves the mass** (expected shell; the first two are for the 110 mm roof version, 979 kg)
+**What moves the mass** (expected shell; the first two are for the 110 mm roof version, 949 kg)
 
 | Change | Effect |
 | --- | --- |
-| Skins must be at least 1.5 mm | +117 kg |
-| Foam insulates 10% worse than its sheet | +36 kg |
-| Body width 2,420 mm instead of 2,550 (DEC-004, waiting) | -30 kg, 956 kg; inside floor 13.8 m² |
-| **Gypsum board over the foam, if a rule demands it** | **+280 to 370 kg; margin falls to 1.1% or 3.9%** |
+| Skins must be at least 1.5 mm | +113 kg |
+| Foam insulates 10% worse than its sheet | +35 kg |
+| **Gypsum board over the foam, if a rule demands it** | **+270 to 360 kg; margin falls to 2.0% or 4.8%** |
 
 ## 6. The largest open risk: fire lining
 
-The shell mass above holds **no fire lining**. Gypsum board would add 280 to 370 kg, so it is carried as a risk, not in the baseline.
+The shell mass above holds **no fire lining**. Gypsum board would add 270 to 360 kg, so it is carried as a risk, not in the baseline.
 
 | Path | What it asks of foam | Effect here |
 | --- | --- | --- |
@@ -127,7 +130,7 @@ Meeting a rule does not show that people have time to get out. Still open: revie
 - First CalculiX run disagreed with the hand formula by up to 58%. Cause: a script error that gave roof and wall the floor's thicknesses. Fixed; now within 7%.
 - The hand formula for a small foot read 1.3 to 1.6 low against CalculiX. The sizing now carries a factor of 1.65.
 - Sag, skin stress and shear change under 9% between meshes; sag under 0.5%. Stress within 100 mm of the sharp hole corner is left out.
-- An independent reviewer reproduced the core thicknesses, foam data, areas, mass sum and margins, and made 10 findings. The largest: no fire lining, no safety factor on the floor foot load, and no check of the big window or of a person on the roof. These raised the shell from 945 to 986 kg. Not re-reviewed after the fixes.
+- An independent reviewer reproduced the core thicknesses, foam data, areas, mass sum and margins, and made 10 findings. The largest: no fire lining, no safety factor on the floor foot load, and no check of the big window or of a person on the roof. These raised the shell from 945 to 986 kg at 2,550 mm. Not re-reviewed after the fixes.
 
 ## 8. What this does not cover
 
@@ -135,7 +138,7 @@ Glue strength, road fatigue, creep under long snow, heat bow with wind (4.7 mm o
 
 ## 9. Proposed parameter changes (not made; `params/th01.yaml` is in use by other jobs)
 
-`shell.wall_core` 75 to 135 mm (roof 120); `shell.wall_skin` 1.5 mm to separate outside and inside values; `materials.core.density` 45 to 33 and `conductivity` stays 0.034; `mass_budget.shell` 930 to 986 kg.
+`shell.wall_core` 75 to 135 mm (roof 120); `shell.wall_skin` 1.5 mm to separate outside and inside values; `materials.core.density` 45 to 33 and `conductivity` stays 0.034; `mass_budget.shell` 930 to 956 kg, which goes with the 2,420 mm width. The width itself is changed by whoever carries DEC-004 into the file.
 
 ## 10. Next
 

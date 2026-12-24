@@ -158,4 +158,4 @@ if __name__ == "__main__":
                       hand=c["hand"], fe_over_hand={k: round(b[k] / h, 3) for k, h in (c["hand"] or {}).items()},
                       design={k: float(x) for k, x in c.get("props", {}).items()}, strength_factor=c.get("strength_factor"))
         print(n, json.dumps(res[n], indent=None, default=float))
-    (HERE / "fe_results.json").write_text(json.dumps(res, indent=1, default=float), encoding="utf-8")
+    (HERE / f"fe_results{wc.TAG}.json").write_text(json.dumps(res, indent=1, default=float), encoding="utf-8")
