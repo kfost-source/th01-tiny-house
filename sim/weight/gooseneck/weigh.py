@@ -29,11 +29,11 @@ def kg(it): return sum(i[0] for i in it)
 def hitch(it, ax): p = props(it, ax); return p["tongue"] / p["m"]
 
 
-def odds(rows, chassis, shift=0, n=200_000):
+def odds(rows, chassis, shift=0, n=200_000, reserve=True):
     """Share of draws inside the 10% rule, the 7% of the next gate and the limit: every part varies on its own (triangles), and one shared error moves the whole empty house. chassis None: the house without it."""
     r = np.random.default_rng(1); W = yaml.safe_load((ROOT / "sim/weight/savings.yaml").read_text(encoding="utf-8")); mid = kg(items(rows)) + shift - (0 if chassis else D["targets"]["chassis"]); tot = np.full(n, mid); drop = [s for f in D["firm"].values() for s in f["instead_of"]]
     draw = lambda a, m, b: np.zeros(n) if a == b else triang.ppf(r.random(n), (m - a) / (b - a), a, b - a) - m
-    q = [x for f in D["firm"].values() for x in f["ranges"].values()] + [[line("trailer_extras") * x for x in (.6, 1, 1.5)], *W["unstudied"].values()] + ([chassis, D["frame_reserve"]] if chassis else [])
+    q = [x for f in D["firm"].values() for x in f["ranges"].values()] + [[line("trailer_extras") * x for x in (.6, 1, 1.5)], *W["unstudied"].values()] + ([chassis] + [D["frame_reserve"]] * reserve if chassis else [])
     q += [c["new"] for c in W["changes"] if c["kind"] == "count" and not c["name"].startswith(tuple(drop))] + [[float(u[k]) for k in ("low_kg", "likely_kg", "high_kg")] for u in csv.DictReader((ROOT / "layout/uncounted.csv").open(encoding="utf-8")) if not u["item"].startswith(("Vacuum", *drop))] + [p["kg"] for p in rows]
     if chassis: tot += chassis[1] - max(D["targets"]["chassis"], line("chassis"))
     for x in q: tot += draw(*x)

@@ -1,7 +1,7 @@
 {
  "goal": 5103.0,
  "list_kg": 5259.7,
- "list_sha256": "aa68ead8afa82d81b3ac2fc794b46a853967ae1d66d42aafa9586cc1c60764b8",
+ "list_sha256": "dd9f3e605f194ab98ca480576d51d01ea5c7a47e665b35246d9f8fc601803571",
  "changes": {
   "chassis, up to 1330 kg": {
    "kg": 80.0,

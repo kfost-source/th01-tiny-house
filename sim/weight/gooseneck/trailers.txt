@@ -1,0 +1,8 @@
+gooseneck as drawn, 8.4 m: chassis [1250, 1370, 1540], likely 5368 kg, margin 5.3%; 10 to 90% 5301 to 5634, middle 5465; 10% rule 0.2%, 7% 6.6%, limit 94.1%
+gooseneck as drawn, 8.4 m, and 20 kg more: chassis [1270, 1390, 1560], likely 5388 kg, margin 5.0%; 10 to 90% 5321 to 5654, middle 5485; 10% rule 0.1%, 7% 4.7%, limit 92.0%
+bumper-pull, 8.0 m body: chassis [990, 1085, 1230], likely 4966 kg, margin 12.4%; 10 to 90% 4901 to 5204, middle 5051; 10% rule 67.0%, 7% 96.9%, limit 100.0%
+bumper-pull, 8.0 m body, and 20 kg more: chassis [1010, 1105, 1250], likely 4986 kg, margin 12.1%; 10 to 90% 4921 to 5224, middle 5071; 10% rule 60.7%, 7% 95.5%, limit 100.0%
+gooseneck 1.0 m shorter, no table end: chassis [1225, 1345, 1510], likely 5161 kg, margin 9.0%; 10 to 90% 5096 to 5422, middle 5257; 10% rule 11.0%, 7% 55.1%, limit 100.0%
+gooseneck 1.0 m shorter, no table end, and 20 kg more: chassis [1245, 1365, 1530], likely 5181 kg, margin 8.6%; 10 to 90% 5116 to 5442, middle 5277; 10% rule 8.2%, 7% 48.8%, limit 99.9%
+the same, and its sun window is lost too: chassis [1225, 1345, 1510], likely 5119 kg, margin 9.7%; 10 to 90% 5055 to 5380, middle 5215; 10% rule 18.6%, 7% 67.5%, limit 100.0%
+the same, and its sun window is lost too, and 20 kg more: chassis [1245, 1365, 1530], likely 5139 kg, margin 9.4%; 10 to 90% 5075 to 5400, middle 5235; 10% rule 14.6%, 7% 61.8%, limit 100.0%

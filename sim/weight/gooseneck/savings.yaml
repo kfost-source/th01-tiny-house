@@ -79,3 +79,9 @@ chassis:                                               # ranges for the odds, kg
   reworked frame, before its second review: [1235, 1330, 1510]
 frame_reserve: [0, 0, 40]                              # more steel for the neck's cross-members and the overlap if the shell may not be counted on, ASSUMED
 shared: .015                                           # one error that moves the whole empty house the same way, standard deviation, ASSUMED: about 125 kg either way in 9 of 10 cases
+reviewed:                                              # chassis weights after the review of the trailer comparison, 2026-12-24, low, likely, high kg
+  "gooseneck as drawn, 8.4 m": [1250, 1370, 1540]
+  "bumper-pull, 8.0 m body": [990, 1085, 1230]
+  "gooseneck 1.0 m shorter, no table end": [1225, 1345, 1510]
+  "the same, and its sun window is lost too": [1225, 1345, 1510]
+stronger_axle: 20                                      # kg, stronger axle tube and joints, being designed; shown on top of the ranges
