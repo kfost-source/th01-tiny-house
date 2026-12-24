@@ -4,14 +4,14 @@ import csv, sys
 from pathlib import Path
 import pytest
 HERE = Path(__file__).resolve().parent.parent / "sim/weight/finalists"; sys.path.insert(0, str(HERE))
-import finalists as F  # noqa: E402
+import finalist_weights as F  # noqa: E402
 
 
 @pytest.mark.parametrize("t", F.T)
 def test_sum_by_hand_and_written_sheet(t):
     i = F.T.index(t); R, listed = F.rows(t); old = sum(float(r["kg"]) for r in csv.DictReader((F.ROOT / F.D["trailers"][t]["list"]).open(encoding="utf-8")) if r["budget_line"] == "chassis")
     want = listed - old + F.D["trailers"][t]["chassis"][1] + sum(c[1 + i] for c in F.D["corrections"].values()); assert sum(r["kg"] for r in R) == pytest.approx(want)
-    W = list(csv.DictReader((HERE / f"control {t}.csv").open(encoding="utf-8"))); assert sum(float(r["likely_kg"]) for r in W) == pytest.approx(want, abs=1), "run finalists.py again"
+    W = list(csv.DictReader((HERE / f"control {t}.csv").open(encoding="utf-8"))); assert sum(float(r["likely_kg"]) for r in W) == pytest.approx(want, abs=1), "run finalist_weights.py again"
     assert all(r["owner"] and r["how_known"] and r["what_settles_it"] and 0 <= float(r["low_kg"]) <= float(r["likely_kg"]) <= float(r["high_kg"]) for r in W)
 
 

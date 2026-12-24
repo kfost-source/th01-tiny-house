@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """The two trailers still compared: likely weight, odds, mass control sheets and savings plan, each from its own parts list. CALCULATED from mostly ASSUMED weights.
-Run:  python sim/weight/finalists/finalists.py       writes table.txt, control short.csv, control tongue.csv and plan.txt here"""
+Run:  python sim/weight/finalists/finalist_weights.py       writes table.txt, control short.csv, control tongue.csv and plan.txt here"""
 import csv, math
 from pathlib import Path
 import numpy as np, yaml

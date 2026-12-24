@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-# The two trailers still compared: corrections to their parts lists, every item with owner and range, and the savings plan. Read by finalists.py. 2026-12-24, DEC-028.
+# The two trailers still compared: corrections to their parts lists, every item with owner and range, and the savings plan. Read by finalist_weights.py. 2026-12-24, DEC-028.
 # Pairs are always [shorter gooseneck, bumper-pull with the 0.5 m longer tongue], kg. All ASSUMED unless a text says otherwise.
 trailers:
   short:  {name: "gooseneck 1.0 m shorter",           list: "interior/short/masses six panels.csv",                    chassis: [1355, 1453, 1675]}
@@ -8,18 +8,16 @@ trailers:
 common_error: .03                # one error on the whole house: every weight moves the same way, standard deviation, ASSUMED. A reviewer found .015 too small: the sums grew 2 to 4% within a day
 
 corrections:                     # [budget line, short, tongue, why]
-  electrical 193 instead of 158 kg:          [power_wiring, 35, 35, "electrical thread's message of 2026-12-24, every safety measure in; its report has 191"]
+  electrical 196 instead of 158 kg:          [power_wiring, 38, 38, "electrical thread's figure by message of 2026-12-24, every safety measure in"]
   window and skylight glass, real area:      [windows_doors, 19.9, 21.2, "28 instead of 24.5 kg/m2, and the list shares 265 kg over the windows whatever their area: 6.68 and 7.41 m2 here"]
   no inside shades:                          [windows_doors, -14, -14, "outside screens do that work"]
   less glue:                                 [shell, -20.5, -22.8, "0.25 instead of 0.35 kg/m2, SOURCED range"]
   edge angles, doublers:                     [shell, 10, 2, "angles 6 and doublers 4 at the step and skylight"]
   corner patches, back-up bolts, rear bars:  [trailer_extras, 26, 26, "35 in all by the shell thread, 9 in the list"]
-  two empty diesel cans:                     [trailer_extras, 3, 3, "1.5 kg each"]
-  second deck window counted twice:          [trailer_extras, -11, 0, "both deck windows are in the window list"]
+  two empty diesel cans:                     [trailer_extras, 5.2, 5.2, "2.6 kg each, SOURCED shipping weight, Eagle UI25SY, bom/parts.csv C-07"]
+  refrigerator 30 instead of 27 kg:          [interior, 3, 3, "SOURCED net weight, Dometic CRX 110E, bom/parts.csv K-01"]
   firmer interior weights:                   [interior, 7, 7, "makers' figures, DEC-028"]
   finishes by floor area:                    [interior, -10.1, 16, "81 kg were counted for 13.8 m2; the gooseneck's deck has its own lining"]
-  bath walls missing in the list:            [interior, 0, 30, "bed to bath 18, bath to aisle 12; both are in the sketch"]
-  bed base with storage:                     [interior, 0, 12, "40 as in plan C instead of 28"]
   covers for the front units:                [climate, 0, 3, "road spray"]
   foam in the wheel covers:                  [small_items, 4, 4, "42 mm"]
   second mushroom rack:                      [garden_doser, 10, 10, "DEC-021"]
@@ -49,10 +47,11 @@ items:
   "deck lining, wiring, heating":    [trailer_extras, interior, 20, 0, -8, 10, ASSUMED, "draw them in CAD"]
   stiffer shell at the step:         [trailer_extras, shell, 25, 0, -10, 12, "ASSUMED before the shell model", "the shell run for the shorter house"]
   frame under the power bay:         [trailer_extras, interior, 12, 12, -5, 6, ASSUMED, "strength of the cupboards' end panels at 3 g"]
-  "ladders, handrail, vent, diesel box and cans": [trailer_extras, interior, rest, rest, -8, 10, ASSUMED, "draw them in CAD"]
+  two empty diesel cans:             [trailer_extras, climate, 5.2, 5.2, -.4, .1, "SOURCED shipping weight, Eagle UI25SY", "nothing"]
+  "ladders, handrail, vent, duct, box for the cans": [trailer_extras, interior, rest, rest, -8, 10, ASSUMED, "draw them in CAD"]
   kitchen board:                     [interior, interior, 33, 33, -10, 14, "ASSUMED, between two SOURCED boards", "choose a board with a fire class; cut list"]
   "worktop, sink, hob, hood, slides": [interior, interior, 35, 35, -6, 9, "ASSUMED, hob SOURCED", "choose sink, worktop and hood"]
-  fridge:                            [interior, interior, 27, 27, -4, 4, SOURCED, "choose the fridge"]
+  fridge:                            [interior, interior, 30, 30, -1, 1, "SOURCED net weight, Dometic CRX 110E", "nothing, unless another model is chosen"]
   bed:                               [interior, interior, 28, 40, -4, 6, "ASSUMED, mattresses SOURCED", "choose the mattress; draw the base"]
   floor covering:                    [interior, interior, 23, 28, -2, 3, "SOURCED 2.9 kg/m2, area ASSUMED", "choose the floor"]
   interior parts nobody has listed:  [interior, interior, 20, 20, -20, 25, ASSUMED, "complete parts list from CAD"]
@@ -92,7 +91,7 @@ savings:
   "electrical, routes and leads":               {group: 1, state: plausible, owner: electrical, short: [-26, -21, -8],  tongue: [-26, -21, -8],  costs: "ground leads 8 instead of 15 m, shore cord shorter", why: "wiring by real route 8, bay nearer the battery 5.4, rack on the wall 3, leads 3, cord 2. No safety part touched"}
   chemicals emptied for the road:               {group: 1, state: plausible, owner: garden,     truck: 15, short: [-20, -15, -10], tongue: [-20, -15, -10], costs: "a chemical-safety review first: acid and nitrate salts in separate closed trays, never with fuel, never in the cab, away from the anchor straps", why: "the layout asks for it"}
   ground-panel anchors ride in the truck:       {group: 1, state: plausible, owner: electrical, truck: 8, short: [-10, -8, -5], tongue: [-10, -8, -5], costs: "none; the panels stay on the house", why: "about half of the 15 kg line"}
-  empty diesel cans and their box in the truck: {group: 1, state: plausible, owner: climate,    truck: 6, short: [-8, -6, -3], tongue: [-8, -6, -3], costs: "empty cans hold vapour: upright, vented, not in the cab, not with the salts", why: "layout; the bumper-pull has no parked place for them yet"}
+  empty diesel cans and their box in the truck: {group: 1, state: plausible, owner: climate,    truck: 8, short: [-10, -8, -5], tongue: [-10, -8, -5], costs: "empty cans hold vapour: upright, vented, not in the cab, not with the salts", why: "layout; the bumper-pull has no parked place for them yet"}
   40 of 270 kg of belongings ride in the truck: {group: 2, state: plausible, owner: Kurt,       truck: 40, short: [-40, -40, -40], tongue: [-40, -40, -40], costs: "loading and unloading at every move; no loss while parked", why: "tools, books, dry food"}
   aluminium wheels:                             {group: 2, state: idea,      owner: trailer,    short: [-24, -16, 0], tongue: [-24, -16, 0], costs: "money, price not looked up; the load rating must match", why: "about 4 kg a wheel, the reviewer's estimate"}
   1 m2 less window glass:                       {group: 2, state: plausible, owner: Kurt,       short: [-35, -30, -24], tongue: [-35, -30, -24], costs: "light and view in kitchen and at the table; not garden window, skylight or any way out", why: "DEC-016 study"}

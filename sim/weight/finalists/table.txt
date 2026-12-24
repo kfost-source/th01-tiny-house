@@ -1,5 +1,5 @@
                                      likely margin  middle margin    10%   90%  10%r   7%r   cap
-gooseneck 1.0 m shorter                5408   4.6%    5527   2.5%   5275  5784    1%   10%   76%   from a list of 5159
+gooseneck 1.0 m shorter                5412   4.6%    5531   2.4%   5279  5788    1%    9%   76%   from a list of 5152
 
    1 chassis                                                      trailer       1355   1453  1675
    2 skins and foam                                               shell          641    721   831
@@ -11,9 +11,9 @@ gooseneck 1.0 m shorter                5408   4.6%    5527   2.5%   5275  5784  
    8 frames round openings                                        shell           42     63    92
    9 hard points, plates, sealant, trim                           shell           24     42    71
   10 interior parts nobody has listed                             interior         0     20    45
-  known as SOURCED 656 kg, CALCULATED 2677 kg, ASSUMED 1393 kg, a rule 315 kg, part 172 kg
+  known as SOURCED 656 kg, CALCULATED 2677 kg, ASSUMED 1397 kg, a rule 315 kg, part 172 kg
 
-bumper-pull, tongue 0.5 m longer       5307   6.4%    5421   4.4%   5183  5662    4%   21%   91%   from a list of 5088
+bumper-pull, tongue 0.5 m longer       5311   6.3%    5425   4.3%   5187  5666    4%   21%   90%   from a list of 5134
 
    1 chassis                                                      trailer       1155   1226  1410
    2 skins and foam                                               shell          719    799   909
@@ -25,5 +25,5 @@ bumper-pull, tongue 0.5 m longer       5307   6.4%    5421   4.4%   5183  5662  
    8 frames round openings                                        shell           49     70    99
    9 hard points, plates, sealant, trim                           shell           29     47    76
   10 interior parts nobody has listed                             interior         0     20    45
-  known as SOURCED 662 kg, CALCULATED 2553 kg, ASSUMED 1411 kg, a rule 315 kg, part 172 kg
+  known as SOURCED 662 kg, CALCULATED 2553 kg, ASSUMED 1415 kg, a rule 315 kg, part 172 kg
 
