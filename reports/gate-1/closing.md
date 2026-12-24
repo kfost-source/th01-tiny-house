@@ -49,7 +49,7 @@ The nineteen that are not met. Heat, storm, glue and frame figures marked * are 
 | SYS-011 Escape | No safe second way out of the raised bed, more than 1.9 m above the road | Two ways, without power or tools |
 | SAF-28 Room to turn | 117 mm to the cab on level ground, gone at about 7 degrees of tilt | 75 mm at 6 degrees |
 | SYS-014 Harvest | 595 to 745 g/day from March to October, short in every city. The winter 300 is met | 800 and 300 g/day |
-| SYS-003 Three days without sun | Ordinary Energy saver never reaches 72 hours on six packs. A stricter step does with a new battery: diesel heater, no hot water, no drying or cooling. Draft of the electrical study. In hot weather that step is not survivable: 44 to 48 °C in a Phoenix July * | 72 hours in every month with an aged battery |
+| SYS-003 Three days without sun | Ordinary Energy saver never reaches 72 hours on six packs. A stricter step without hot water, drying or cooling does so in only about 66% of cases in a Minneapolis January, worst about 57 hours. In hot weather it is not survivable: 44 to 48 °C in a Phoenix July, and cooling lasts at most 9 hours. Provisional * | 72 hours in every month with an aged battery |
 | SAF-38 Hitch load before every trip | All cargo at the front of the lower floor puts 1,213 to 1,247 kg on the hitch *. No loading plan | 1,191 kg at most |
 | SAF-40 Two ways out of every sleeping area | The raised bed has only its stairs | Two separate ways, with a way down to the ground |
 | SAF-39 No chemicals at the power bay | The dosing machine sits below the bay in floor plan B | Written acceptance by its maker or a fire engineer, or another place |
@@ -74,7 +74,7 @@ The nineteen that are not met. Heat, storm, glue and frame figures marked * are 
 7. **Close the gaps of the first failure analysis** (`reports/gate-3/failure-analysis.md`), those that can hurt somebody first, and finish its two lists (SYS-006, SYS-007). Decide with the owner whether the 72 sunless hours may be met by a stricter step than Energy saver, which is weaker than the brief, and check that people can live safely in it.
 8. **Settle the open water points** (DEC-023): emptying before frost, leaks while a tap runs, and flushing. The loop shower stays locked off until germ tests pass.
 9. **Read the published NFPA 1192 and NFPA 70** before the exits, gas, fuel and electrical details are frozen.
-10. **All 58 hazards are still open.** 48 of them could badly hurt or kill. None of those may be open at Gate 3.
+10. **All 59 hazards are still open.** 49 of them could badly hurt or kill. None of those may be open at Gate 3.
 
 ## What would turn this into a no-go
 
@@ -93,7 +93,7 @@ The nineteen that are not met. Heat, storm, glue and frame figures marked * are 
 
 ## Review
 
-A separate reviewer, not the author, read the set as it then stood (51 requirements, 34 hazards) on 2026-12-24 and made 15 findings, 8 of them serious. HZ-46 to HZ-58, SAF-37 to SAF-41 and the provisional figures came later and were not part of any review of this set. All were acted on:
+A separate reviewer, not the author, read the set as it then stood (51 requirements, 34 hazards) on 2026-12-24 and made 15 findings, 8 of them serious. HZ-46 to HZ-59, SAF-37 to SAF-41 and the provisional figures came later and were not part of any review of this set. All were acted on:
 
 - **The verdict was too kind.** It called the weight test passed at 23%. It is not met.
 - **Missing hazards:** rollover, tyre or wheel failure, and the house coming off the hitch. Added as HZ-35 to HZ-37 with SAF-30 to SAF-32.
