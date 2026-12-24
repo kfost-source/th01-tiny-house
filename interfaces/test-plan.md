@@ -1,6 +1,6 @@
 # Test plan for the connections, Gate 3
 
-**DRAFT**, 2026-12-24. Nothing in this plan has been run. It says how each connection (ICD-02 to ICD-07) and each of the seven safety points will be proven **by simulation or check**. Tests on real parts belong to a later gate and are only named. Trailer, body and positions are left out until the trailer is chosen; a test that needs them is marked **waits for the body**.
+**DRAFT**, 2026-12-24. Run so far, all in part: IT-07 with assumed loops, IT-12 for the scheme, IT-16 as a table, IT-24 for dead pipes. See [first tests](first-tests.md) and [dead pipes](dead-pipes.md). It says how each connection (ICD-02 to ICD-07) and each safety point will be proven **by simulation or check**. Tests on real parts belong to a later gate and are only named. Trailer, body and positions are left out until the trailer is chosen; a test that needs them is marked **waits for the body**.
 
 **Pass limits** come from the requirement named beside them. Where no requirement gives one, our own value is marked PROPOSED and needs its owner's yes.
 
@@ -8,7 +8,9 @@
 
 **Rules for every test:** a hand sum first, then the model; the model must catch at least one fault planted on purpose; result, version and input files are saved next to it; a pass on assumed inputs is written "passes with assumed inputs". A simulation pass never means "safe".
 
-## The seven safety points
+## Seven of the nine safety points
+
+The other two, M-27 and M-28, are proven by IT-12 and IT-22 below.
 
 | Test | Proves | Check | Input needed | Tool | Pass | When |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -28,7 +30,7 @@
 | **IT-09** | M-05, M-12: waste tank | Power lost at every step of a batch, with the waste tank from empty to 95%; one month of normal use with cleaning; then the level switch stuck, and the controllers off | Level switch, P-501 cut-off, rinse volumes | Dosing simulator, joined to the tank sums of `sim/water/` | Not one litre over the rim; alarm at 80% comes a day before the stop (PROPOSED) | answer |
 | **IT-10** | M-10: changing hardness | 30 days of coil water topped up with tap water of 0.5 to 2.5 meq/L; pH and salt in the loops | Mixing rule, five typical tap waters | Dosing simulator for the alarm; PHREEQC for pH, because the simulator's loop pH is a fixed 6.1 | No stop by the "water changed" alarm; pH within the crop plan's range | answer |
 | **IT-11** | M-17, M-25, SAF-13: age of coil water, and Away | Hour by hour, catch against use, for each study city and month | Hourly catch from the house model, drain rule, longest time away | `sim/moisture/house.py` output with a small Python tank model | Water used or drained within 24 h; loops above 30% (PROPOSED) for the stated time away | answer |
-| **IT-12** | SAF-11: nothing gets back into drinking water | Fault table for each open drop: overflow blocked, valve stuck open, level switch stuck, alone and in pairs; then the flooded drops as pipes in the scheme; suction in the pipes | Pipe bores, overflow sizes | **New script** that feeds the flooded drops to `water/check_system.py`; WNTR for suction. The checker alone proves nothing here: it treats every open drop as intact | No single fault gives a wet path to a tap; pairs are listed; every drop 25 mm or more and twice the bore. Dye and laboratory tests stay open | now for the scheme, once written; answer for sizes |
+| **IT-12** | M-27, SAF-11: nothing gets back into drinking water | Fault table for each open drop: overflow blocked, valve stuck open, level switch stuck, alone and in pairs; then the flooded drops as pipes in the scheme; suction in the pipes | Pipe bores, overflow sizes | `interfaces/first_tests.py`; WNTR for suction. The checker alone proves nothing here: it treats every open drop as intact | No single fault gives a wet path to a tap; pairs are listed; every drop 25 mm or more and twice the bore. Dye and laboratory tests stay open | now for the scheme, once written; answer for sizes |
 | **IT-24** | SAF-12: cold water stays cold | Tank and pipe temperature through the hottest week in each study city; list of dead pipes; 3 days without use | Place and insulation of tank and pipes, body | Python heat balance with the house model | 25 °C or less, or the alarm after 24 h; no dead pipe longer than 1 m; flush after 3 days | dead pipes: now. Rest: body |
 
 ## ICD-03: climate, water and garden
@@ -44,7 +46,7 @@
 
 | Test | Proves | Check | Input needed | Tool | Pass | When |
 | --- | --- | --- | --- | --- | --- | --- |
-| **IT-16** | M-06, M-07, M-19, SYS-006, SYS-007: which loads survive | For every single supply lost, every charge step and every mode: tap water, main valve, nutrient pumps, fans, escape lights, alarms | Load list with half, step and mode for each load; today it has no modes and one shared pump row | Python table from `electronics/power/system.yaml` | Water shut off by itself on a leak; tap water back within 60 s by hand after any single loss (PROPOSED); drinking pump on until the last step; nutrient pumps back within 60 minutes after any single loss (PROPOSED); in Travel the chosen garden pump and no other. SYS-006: 10 lux on both ways out for 90 minutes, alarms sound, 7.5 L/s of fresh air | In part now, **expected to fail on M-06 and M-07**; whole after the answer |
+| **IT-16** | M-06, M-07, M-19, M-26, SYS-006, SYS-007: which loads survive | For every single supply lost, every charge step and every mode: tap water, main valve, nutrient pumps, fans, escape lights, alarms | Load list with half, step and mode for each load; today it has no modes and one shared pump row | Python table from `electronics/power/system.yaml` | Water shut off by itself on a leak; tap water back within 60 s by hand after any single loss (PROPOSED); drinking pump on until the last step; nutrient pumps back within 60 minutes after any single loss (PROPOSED); in Travel the chosen garden pump and no other. SYS-006: 10 lux on both ways out for 90 minutes, alarms sound, 7.5 L/s of fresh air | In part now, **expected to fail on M-06 and M-07**; whole after the answer |
 | **IT-17** | M-21, SYS-009: leaks | 0.5 L/min at the end of every zone: taps shut, tap running, server off, power lost. Leak before the main valve and at the tank; 0.5 L into each pan | Number of zones, control rules | Control system's simulated house with `sim/water/` | Flow stopped 60 s later, every time; pans sound and shut within 60 s. **Two likely failures:** a hidden leak behind a running tap can take 5 minutes (control thread's notes), and with power lost the 1.6 L in the pressure tank, behind the main valve, can feed a leak for about 190 s | after the control design is merged |
 
 ## ICD-05: electrical and climate
@@ -65,7 +67,7 @@
 
 | Test | Proves | Check | Input needed | Tool | Pass | When |
 | --- | --- | --- | --- | --- | --- | --- |
-| **IT-22** | Every signal of ICD-07 | Each signal lost, stuck, late and wrong, one at a time, in every mode | Control design, final signal list | Control system's simulated house; Renode once there is firmware | The action in ICD-07 follows within its time, at most 60 s for safety; no single wrong signal silences an alarm | after the control design is merged |
+| **IT-22** | M-28; every signal of ICD-07 | Each signal lost, stuck, late and wrong, one at a time, in every mode | Control design, final signal list | Control system's simulated house; Renode once there is firmware | The action in ICD-07 follows within its time, at most 60 s for safety; no single wrong signal silences an alarm | after the control design is merged |
 | **IT-23** | SYS-006, SYS-007, SYS-008: controllers and server off | 30 days without server, then without any controller | The same, list of hand controls | Control system's simulated house, then review line by line | Every safety action still happens; every automatic function has a hand way, safety ones in 60 s or less | after the control design is merged |
 
 ## Order of work

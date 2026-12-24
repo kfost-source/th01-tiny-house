@@ -11,7 +11,7 @@ Sources: `electronics/power/system.yaml`, `reports/gate-1/electrical.md`, ICD-01
 | Fuse, cable | Own fuse near the source | 15 A, 10 AWG, 9.8 A | Agreed |
 | Half, off at | Must not lose power in a batch | B, off at 35% | **M-05, M-07** |
 | Place | Holds sulfuric acid and nitrate salts in use | Inverters and controllers in a closed bay right above it (PROVISIONAL) | **M-22** |
-| Noise | 55 dBA target, no night setting found | none | **M-24** |
+| Noise | 55 dBA target, no night setting found | none | M-24: feeding from 8 to 20 h (PROVISIONAL) |
 | Data cable | USB, screen computer on its own supply | Isolate every data link to 48 V equipment | Open |
 
 **Loses power in a batch:** all valves close, it waits for a person, then drains 16 to 23 L for a 20 L delivery, 26 to 33 L for a 29 L one (SIMULATED). So "off at 35%" must mean "finish the batch, then off".

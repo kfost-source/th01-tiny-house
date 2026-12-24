@@ -86,9 +86,9 @@ def table():
 
 if __name__ == "__main__":
     for k, v in figures().items(): print(f"{k}: {v}")
-    R = table(); count = {s: sum(r[3] == s for r in R) for s in ("open", "decided", "closed")}
+    R = table(); count = {s: sum(r[3] == s for r in R) for s in ("open", "answered", "decided", "closed")}
     print(); [print(f"{r[0]} {r[3]:8}{r[4]:34}{r[1]}  [{r[2]}]" + (f"  {r[5]}" if r[5] else "")) for r in R]; print(count)
     if "--write" in sys.argv:
         head = "| No. | Mismatch | Owner | Status | In the design files | Decision | Proof |\n| --- | --- | --- | --- | --- | --- | --- |\n"
-        text = f"# Status of the mismatches\n\nMade by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit. {count['open']} open, {count['decided']} decided, {count['closed']} closed. *Decided* means the design files do not show it yet.\n\n" + head
+        text = f"# Status of the mismatches\n\nMade by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit. {count['open']} open, {count['answered']} answered, {count['decided']} decided, {count['closed']} closed. *Answered*: the owner has an answer on paper, still to be pushed and verified. *Decided*: chosen, but the design files do not show it yet.\n\n" + head
         (ROOT / "interfaces/status.md").write_text(text + "".join("| " + " | ".join(r) + " |\n" for r in R), encoding="utf-8")

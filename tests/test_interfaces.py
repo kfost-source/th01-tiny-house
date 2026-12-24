@@ -33,9 +33,9 @@ def test_a_corrected_heater_and_pump_close_their_mismatches(monkeypatch):
 def test_the_register_and_the_list_and_the_test_plan_agree():
     reg = C.load("interfaces/mismatches.yaml"); listed = set(re.findall(r"^\| \*\*(M-\d\d)\*\*", LIST, re.M)); plan = (ROOT / "interfaces/test-plan.md").read_text(encoding="utf-8")
     tests = {t: row for row in plan.splitlines() for t in re.findall(r"^\| \*\*(IT-\d\d)\*\*", row)}
-    assert set(reg) == listed and sum(m["safety"] for m in reg.values()) == 7
+    assert set(reg) == listed and sum(m["safety"] for m in reg.values()) == 9
     for n, m in reg.items():
-        assert m["status"] in ("open", "decided", "closed") and (m["status"] == "open") == (m["decision"] is None), n
+        assert m["status"] in ("open", "answered", "decided", "closed") and (m["status"] == "open") == (m["decision"] is None), n
         assert m["proof"] and all(n in tests[t] for t in m["proof"]), n
 
 
@@ -58,3 +58,20 @@ def test_split_and_renamed_rows(monkeypatch):
     s = C.status(C.figures()); assert s["M-06"] is False and s["M-07"] is False
     monkeypatch.setattr(C, "ROWS", {**C.ROWS, "drink": "no such row", "heater": "no such row"}); s = C.status(C.figures())
     assert s["M-06"] is None and s["M-09"] is None and any(r[4] == "cannot tell" for r in C.table())
+
+
+def test_first_tests_by_hand():
+    import first_tests as F
+    s = F.survive(); assert s["half A lost"]["tap water"] is False and s["half B lost"]["fresh air"] is True and s["all house power lost"]["alarms"] is True
+    assert (("overflow of T-501",), "T-501", ["drying coils"], "valve XV-104") in F.backflow()
+    assert any(set(f) == {"overflow of T-501", "level switch T-501"} and "nothing" in left for f, _, _, left in F.backflow()) and s["half B lost"]["hot water"] is False
+    fixed = {**F.VESSELS, "T-501": {**F.VESSELS["T-501"], "in": {k: v or ["coil drain valve"] for k, v in F.VESSELS["T-501"]["in"].items()}}}      # coils drained away when the tank is full
+    assert not any(len(f) == 1 and v == "T-501" for f, v, *_ in F.backflow(fixed))
+    same = [{**l, "half": "B", "shed": 0} if "tap water" in l["does"] else l for l in F.LOADS]; r = F.survive(same); assert r["half A lost"]["tap water"] and r["charge below 12%"]["tap water"]   # one half, never shed
+
+
+def test_load_list_is_complete_or_says_so():
+    import first_tests as F
+    assert len({l["id"] for l in F.LOADS}) == len(F.LOADS)
+    for l in F.LOADS: assert l["src"] and (l.get("gap") or None not in (l["run"], l["start"], l["h"], l["half"])), l["id"]
+    for d in {tuple(x) for v in F.VESSELS.values() for x in v["drops"]}: assert any(l[0] == d[0] and l[1] == d[1] and l[2]["gap"] for l in F.load("water/system.yaml")["links"] if len(l) > 2), d

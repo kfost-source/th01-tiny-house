@@ -65,7 +65,7 @@ Sources: `water/system.yaml`, `reports/gate-1/water-system.md` (DEC-023), `sim/w
 
 | Mode | Water | Dosing and garden |
 | --- | --- | --- |
-| Travel | Main valve shut, all pumps off | Machine empty (ICD-01). Controls run a garden pump on the road, **M-19** |
+| Travel | Main valve shut, all pumps off | Machine empty (ICD-01). One loop pump runs on the road with at most 25 L (M-19, PROVISIONAL) |
 | Away | Garden feed runs from 25 L | About 23 L/day drawn with the rinses, 12 to 18 L/day caught: the 25 L last about 2.4 to 5 days, **M-25** |
 | Energy saver | All on, heater once a day | Dosing and nutrient pumps off at 35% charge, **M-07** |
 | Emergency | Main valve shut, all pumps stop | Loops stop too; nothing drains by itself |

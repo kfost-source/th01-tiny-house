@@ -15,6 +15,8 @@ These sheets say what passes between two systems of the house, who owns it, and 
 | [ICD-07](ICD-07-controls.md) | Control system and all others. **Provisional:** its design is not in the repository yet |
 | [Mismatches](mismatches.md) | Where two designs disagree, worst first |
 | [Status](status.md) | Running list: owner, status and decision for each mismatch |
+| [Load list](loads.yaml) | First full list of electrical loads, with gaps for the owners to fill (M-13) |
+| [First tests](first-tests.md), [dead pipes](dead-pipes.md) | What the first tests of the plan gave |
 | [Test plan](test-plan.md) | How each connection and each safety point will be proven. **Draft** |
 
 ## How to read them
@@ -27,4 +29,4 @@ These sheets say what passes between two systems of the house, who owns it, and 
 
 ## Checks
 
-`python interfaces/check.py` prints the running list from `mismatches.yaml` and says for each mismatch that can be worked out whether it is still in the design files; `--write` renews `status.md`. `sim/interfaces/dosing_cases.cpp` runs the dosing machine's own simulator, unchanged, with this garden; its results are in `dosing_cases.csv`.
+`python interfaces/check.py` prints the running list from `mismatches.yaml` and says for each mismatch that can be worked out whether it is still in the design files; `--write` renews `status.md`. `sim/interfaces/dosing_cases.cpp` runs the dosing machine's own simulator, unchanged, with this garden; its results are in `dosing_cases.csv`. `tests/test_dosing_unit.py` repeats the runs of the level unit.

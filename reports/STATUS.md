@@ -233,10 +233,13 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Interface sheets (Gate 3, first part, 2026-12-24)
 
-- **Result:** six sheets say what passes between water, garden, dosing machine, climate, electrical and controls, with owner and behaviour on failure. **25 mismatches found,** seven touching people's safety or health, `interfaces/mismatches.md`.
+- **Result:** six sheets say what passes between water, garden, dosing machine, climate, electrical and controls, with owner and behaviour on failure. **25 mismatches found at first,** seven touching people's safety or health, `interfaces/mismatches.md`.
 - **Worst:** inverters right above the machine that holds acid and nitrate salts; no lock between backup heater and extraction fans; refrigerant above the limit of SAF-25; without level sensors the dosing machine sends about 121 L/day instead of 20; loss of either battery half stops the tap water.
 - **Files:** `interfaces/`, `sim/interfaces/`, `tests/test_interfaces.py`. `params/th01.yaml` and the other designs were not touched.
-- **Checked:** by a separate reviewer, 13 findings, acted on; the corrections were tested, not reviewed again.
 - **Unproven:** the dosing results come from that project's own simulator with assumed loops of 43 L; controls are quoted from working notes; nothing is built or measured.
-- **Running list and test plan:** `interfaces/status.md` (made by `interfaces/check.py --write`) and `interfaces/test-plan.md`, a **draft** of 25 tests, none run yet. Reviewed once, 14 findings acted on. M-22 is decided: inverters and dosing machine are not stacked in the drawn version; the new place is open.
+- **Running list:** `interfaces/status.md`, now 28 mismatches, 9 of them about safety or health: 15 open, 7 answered on paper, 6 decided, none closed.
+- **Test plan:** `interfaces/test-plan.md`, a draft of 25 tests. Begun: single losses and drinking-water barriers as tables of logic (`first-tests.md`), dead pipes (`dead-pipes.md`), the dosing machine with a level unit (SIMULATED, `tests/test_dosing_unit.py`).
+- **Load list:** `interfaces/loads.yaml`, 53 loads, 43 with gaps for their owners.
+- **Level unit:** the unchanged dosing machine can be told when to feed through its level signal, but only if the unit changes its offset while the machine is idle and each loop is entered as 44 L or less.
+- **Checked** in three rounds by separate reviewers, 13, 14 and 10 findings, acted on; corrections tested, not reviewed again.
 - **Next:** each owner settles the mismatches; check ICD-07 against the control report when it is merged; add trailer, body and positions after the trailer choice.

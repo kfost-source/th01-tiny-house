@@ -1,30 +1,33 @@
 # Running list of the mismatches in mismatches.md. python interfaces/check.py prints it, with --write it also renews status.md.
-# status: open = nobody has answered; decided = an answer exists but the design files do not show it yet; closed = the design files show it.
-# safety: one of the seven points about people's safety or health. proof: tests in test-plan.md.
+# status: open = nobody has answered; answered = the owner has an answer on paper, still to be pushed and verified; decided = an answer exists but the design files do not show it yet; closed = the design files show it.
+# safety: one of the nine points about people's safety or health. proof: tests in test-plan.md.
 # Before closing: correct ROWS, TEXT and FEED_CUT in check.py if the answer changed them, and run sim/interfaces again with the corrected design for M-04, M-05 and M-12.
 # decision: what was chosen, by whom and when. Fill it only from an answer that was really given.
-M-01: {safety: true, owner: [climate, electrical], title: no lock between backup heater and extraction fans, proof: [IT-02], status: open, decision: null}
+M-01: {safety: true, owner: [climate, electrical], title: no lock between backup heater and extraction fans, proof: [IT-02], status: answered, decision: "Electrical, 2026-12-24: The backup heater cannot start until the feed to hood and shower fan is proven off, and that stays off until the heater has cooled. Relay not chosen."}
 M-02: {safety: true, owner: [climate], title: refrigerant in the closed garden above the limit, proof: [IT-03], status: open, decision: null}
 M-03: {safety: false, owner: [climate], title: flow of the fresh-air fans at 15 W not stated, proof: [IT-13], status: open, decision: null}
-M-04: {safety: true, owner: [garden], title: no level sensors for the dosing machine, proof: [IT-07], status: open, decision: null}
-M-05: {safety: false, owner: [water, electrical], title: a lost batch does not fit in the waste tank, proof: [IT-09], status: open, decision: null}
-M-06: {safety: false, owner: [electrical], title: water pump and main valve on different halves, proof: [IT-16], status: open, decision: null}
-M-07: {safety: false, owner: [electrical], title: drinking and nutrient pumps go off at 35% charge, proof: [IT-16, IT-19], status: open, decision: null}
-M-08: {safety: false, owner: [electrical], title: 24 V supply B smaller than its loads together, proof: [IT-18, IT-20], status: open, decision: null}
+M-04: {safety: true, owner: [garden], title: no level sensors for the dosing machine, proof: [IT-07], status: decided, decision: "Project coordinator, 2026-12-24: a small unit between our level sensors and the unchanged machine gives the feeding permit through the level signal. Food thread designs it, controls sends the permit. The sensors themselves are not chosen."}
+M-05: {safety: false, owner: [water, electrical], title: a lost batch does not fit in the waste tank, proof: [IT-09], status: decided, decision: "Controls and project coordinator, 2026-12-24: no feeding permit at 95% waste, and a batch starts only with 33 L free. The permit goes through the level signal (M-04 unit). Cutting feed pump P-501 is the emergency stop only; water and electrical add a direct level switch."}
+M-06: {safety: false, owner: [electrical], title: water pump and main valve on different halves, proof: [IT-16], status: answered, decision: "Electrical, 2026-12-24: Main valve and drinking pump both on half A; one link moves both to B."}
+M-07: {safety: false, owner: [electrical], title: drinking and nutrient pumps go off at 35% charge, proof: [IT-16, IT-19], status: answered, decision: "Electrical, 2026-12-24: The drinking pump is never switched off. Garden pumps run down to 12%, at quarter time below 35%. TO CHECK by the food thread: whether plants on a thin film stand quarter time."}
+M-08: {safety: false, owner: [electrical], title: 24 V supply B smaller than its loads together, proof: [IT-18, IT-20], status: answered, decision: "Electrical, 2026-12-24: A second 24 V supply for the dosing machine. The flush pump shares it and is locked out during a batch. TO CHECK: a batch takes about 28 minutes in the simulator, and the toilet could not be flushed for that long."}
 M-09: {safety: false, owner: [water], title: water heater 1440 or 750 W, proof: [IT-18], status: open, decision: null}
 M-10: {safety: false, owner: [water, garden], title: changing water hardness stops the dosing machine, proof: [IT-10], status: open, decision: null}
-M-11: {safety: false, owner: [garden, controls], title: feed tank smaller than a large delivery, proof: [IT-08], status: open, decision: null}
+M-11: {safety: false, owner: [garden, controls], title: feed tank smaller than a large delivery, proof: [IT-08], status: decided, decision: "Controls and project coordinator, 2026-12-24: one draw stays at 25 L or 5 minutes at most; one delivery at most 20 L, with a pause between, because the unit of M-04 never shows more free room. First filling uses 'allow long draws', 30 minutes."}
 M-12: {safety: false, owner: [water], title: dosing water in the waste sum too small, proof: [IT-09], status: open, decision: null}
 M-13: {safety: false, owner: [water, climate, garden, electrical], title: loads missing from the electrical list, proof: [IT-18, IT-19], status: open, decision: null}
-M-14: {safety: false, owner: [electrical], title: one inverter over its limit with the climate unit at its most, proof: [IT-18], status: open, decision: null}
-M-15: {safety: false, owner: [electrical], title: no drying after one inverter is lost, proof: [IT-14], status: open, decision: null}
+M-14: {safety: false, owner: [electrical], title: one inverter over its limit with the climate unit at its most, proof: [IT-18], status: answered, decision: "Electrical, 2026-12-24: A current relay on the room unit holds the water heater off. Relay not chosen."}
+M-15: {safety: false, owner: [electrical], title: no drying after one inverter is lost, proof: [IT-14], status: answered, decision: "Electrical, 2026-12-24: Room unit and dehumidifier may share one inverter, 2,080 W. TO CHECK: that is under the 2,200 W at 40 °C but over the 1,940 W an inverter gives in the hottest power bay."}
 M-16: {safety: true, owner: [water], title: chlorine aboard with acid, proof: [IT-04], status: open, decision: null}
 M-17: {safety: false, owner: [water], title: coil water older than 24 hours, proof: [IT-11], status: open, decision: null}
 M-18: {safety: false, owner: [garden, climate], title: nobody holds the nutrient water at 18 to 22 °C, proof: [IT-15], status: open, decision: null}
-M-19: {safety: false, owner: [garden], title: garden pump on the road or not, proof: [IT-16], status: open, decision: null}
+M-19: {safety: false, owner: [garden], title: garden pump on the road or not, proof: [IT-16], status: decided, decision: "Controls, 2026-12-24: the loop pump runs on the road, 24 V from half B, with at most 25 L in the garden tank. Water still has to write it into its Travel mode."}
 M-20: {safety: true, owner: [water], title: hot water below 60 °C in the saving modes, proof: [IT-05], status: open, decision: null}
 M-21: {safety: false, owner: [water], title: four or five water zones, proof: [IT-17], status: open, decision: null}
 M-22: {safety: true, owner: [layout, electrical], title: inverters above the machine with acid and nitrate salts, proof: [IT-01], status: decided, decision: "The inverters and the dosing machine are not stacked in the version that gets drawn (project coordinator, 2026-12-24). The new place is not chosen."}
-M-23: {safety: true, owner: [water, electrical], title: nothing stops an empty water heater from getting power, proof: [IT-06], status: open, decision: null}
-M-24: {safety: false, owner: [garden, controls], title: dosing machine may run at night, proof: [IT-21], status: open, decision: null}
+M-23: {safety: true, owner: [water, electrical], title: nothing stops an empty water heater from getting power, proof: [IT-06], status: answered, decision: "Electrical, 2026-12-24: A water probe at the top of the tank must hold a relay, or the heater gets no power. Relay and probe not chosen. TO CHECK: one stuck relay or probe (IT-06)."}
+M-24: {safety: false, owner: [garden, controls], title: dosing machine may run at night, proof: [IT-21], status: decided, decision: "Controls and project coordinator, 2026-12-24: feeding from 8 to 20 h only, by the permit through the level signal."}
 M-25: {safety: false, owner: [water, garden], title: feed tank runs empty in Away, proof: [IT-11], status: open, decision: null}
+M-26: {safety: false, owner: [electrical, controls], title: what the voltage relay switches off, proof: [IT-16], status: open, decision: null}
+M-27: {safety: true, owner: [water], title: one blocked overflow can flood the garden feed tank's open drop, proof: [IT-12], status: open, decision: null}
+M-28: {safety: true, owner: [controls, climate], title: smoke stops the air fans and carbon monoxide drives them to full, proof: [IT-22], status: open, decision: null}
