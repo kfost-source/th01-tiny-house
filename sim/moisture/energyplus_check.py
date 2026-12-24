@@ -24,8 +24,9 @@ def epw(site, d, f):
     f.write_text("\n".join(head + rows) + "\n"); return q
 
 
-def idf(site, r, W, f, csv):
-    g = geometry(W); L, w, h = g["L"], g["W"], g["H"]; a = g["sky"]
+def idf(site, r, f, csv):
+    g = geometry(); u_floor = A["u_floor"] + (g["ua_wheel_covers"] + g["ua_power_bay"] + g["ua_door"]) / g["floor"]      # their loss is spread over the floor
+    L, w, h = g["L"], g["W"], g["H"]
     res = lambda u: 1 / u - 0.17
     s = f"""Version,25.2;
 Timestep,12;
@@ -35,11 +36,11 @@ SimulationControl,No,No,No,No,Yes,No,1;
 RunPeriod,Y,1,1,{YEAR},12,31,{YEAR},Sunday,No,No,No,Yes,Yes;
 ZoneAirHeatBalanceAlgorithm,ThirdOrderBackwardDifference;
 Site:GroundTemperature:BuildingSurface,18,18,18,18,18,18,18,18,18,18,18,18;
-Zone,House,0,0,0,0,1,1,{h},{g['vol']:.2f};
+Zone,House,0,0,0,0,1,1,{h},{g['vol'] + g['garden_m3']:.2f};
 ZoneCapacitanceMultiplier:ResearchSpecial,cap,House,20,6,1,1;
 Material:NoMass,Rroof,Smooth,{res(A['u_roof']):.4f},0.9,0.3,0.3;
 Material:NoMass,Rwall,Smooth,{res(A['u_wall']):.4f},0.9,0.3,0.3;
-Material:NoMass,Rfloor,Smooth,{res(A['u_floor']):.4f},0.9,0.3,0.3;
+Material:NoMass,Rfloor,Smooth,{res(u_floor):.4f},0.9,0.3,0.3;
 Material,Lining,Smooth,0.004,0.3,1900,1000,0.9,0.4,0.4;
 Material,Store,Smooth,0.012,0.6,1000,4180,0.9,0.5,0.5;
 Construction,Croof,Rroof,Lining; Construction,Cwall,Rwall,Lining; Construction,Cfloor,Rfloor,Lining; Construction,Cstore,Store;
@@ -54,10 +55,14 @@ Construction,Cwin,Glz; Construction,CwinSh,Blind,Glz;
     for n, q in P.items():
         k, c = ("Roof", "Croof") if n == "R" else ("Floor", "Cfloor") if n == "F" else ("Wall", "Cwall")
         s += f"BuildingSurface:Detailed,{n},{k},{c},House,,Outdoors,,{'NoSun' if n == 'F' else 'SunExposed'},WindExposed,autocalculate,4,{pt(q)};\n"
-    win = {"S": [(.8, 0, 2.3), (.8, 0, .8), (3.8, 0, .8), (3.8, 0, 2.3)], "E": [(L, .6, 2.23), (L, .6, 1.0), (L, 1.746, 1.0), (L, 1.746, 2.23)], "N": [(1.44, w, 2.05), (1.44, w, 1.05), (.35, w, 1.05), (.35, w, 2.05)],
-           "R": [(.1, 2.3, h), (.1, 2.3 - a / 5.1, h), (5.2, 2.3 - a / 5.1, h), (5.2, 2.3, h)]}
-    for n, q in win.items(): s += f"FenestrationSurface:Detailed,win{n},Window,Cwin,{n},,autocalculate,,1,4,{pt(q)};\n"
-    for n in "SR":
+    # glass of floor plan B, moved out by the wall thickness; window by window
+    t = H.K.WALL / 1000; win = {}
+    for i, (face, u0, u1, z0, z1) in enumerate(H.PLAN_B["glass"]):
+        u0, u1, z0, z1 = (c / 1000 + t for c in (u0, u1, z0, z1))
+        win[f"{face}{i}"] = {"south": ("S", [(u0, 0, z1), (u0, 0, z0), (u1, 0, z0), (u1, 0, z1)]), "rear": ("E", [(L, u0, z1), (L, u0, z0), (L, u1, z0), (L, u1, z1)]), "far": ("N", [(u1, w, z1), (u1, w, z0), (u0, w, z0), (u0, w, z1)])}[face]
+    x0, x1, y0, y1 = (c + t for c in H.SKY); win["sky"] = ("R", [(x0, y1, h), (x0, y0, h), (x1, y0, h), (x1, y1, h)])
+    for n, (wall, q) in win.items(): s += f"FenestrationSurface:Detailed,win{n},Window,Cwin,{wall},,autocalculate,,1,4,{pt(q)};\n"
+    for n in (k for k, x in win.items() if x[0] in "SR"):
         s += f"WindowShadingControl,sh{n},House,1,ExteriorShade,CwinSh,OnIfHighOutdoorAirTempAndHighSolarOnWindow,,{A['shade_t']},No,No,,,,{A['shade_sun']},,Sequential,win{n};\n"
     s += "ScheduleTypeLimits,Any;\n"
     for i, n in enumerate(("Tset", "RHset", "Gain", "Lat"), 1): s += f"Schedule:File,{n},Any,{csv},{i},1,8760,Comma,No,60,No;\n"
@@ -80,24 +85,23 @@ OutputControl:Files,Yes; Output:Diagnostics,DisplayExtraWarnings;
 def main():
     rows = []
     for site in ("Denver", "Minneapolis", "Atlanta"):
-        for W in (2550, 2420):
-            w = ROOT / "_scratch/eplus" / f"{site}_{W}"; w.mkdir(parents=True, exist_ok=True)
-            d = forcing(site, W); q = epw(site, d, w / "w.epw"); r = simulate(site, W, "full", C, a=X, d=d); r = r[r.year == YEAR]
-            lat = (r.vapor + r.people_vapor) / 3600 * HFG
-            np.savetxt(w / "s.csv", np.c_[r.t_room, r.rh_room * 100, r.inside_gain_w + 3000, lat], delimiter=",", fmt="%.4f", header="T,RH,G,L", comments="")
-            idf(site, r, W, w / "in.idf", (w / "s.csv").as_posix())
-            p = subprocess.run([EP, "-w", str(w / "w.epw"), "-d", str(w), str(w / "in.idf")], capture_output=True, text=True)
-            err = (w / "eplusout.err").read_text() if (w / "eplusout.err").exists() else p.stdout + p.stderr
-            if "Completed Successfully" not in err: print(err[-3500:]); sys.exit(1)
-            e = pd.read_csv(w / "eplusout.csv"); col = lambda k: e[[c for c in e if k in c][0]].values
-            ep = pd.DataFrame(dict(heat=(col("Sensible Heating") - col("Sensible Cooling")) / 3.6e6, dry=(col("Latent Cooling") - col("Latent Heating")) / HFG, sun=col("Transmitted Solar") / 3.6e6, t=col("Mean Air Temp"), rh=col("Relative Humidity")))
-            ep["month"] = r.month.values; me = pd.DataFrame(dict(heat=r.machine_heat_w.values / 1000, dry=(r.cond_garden + r.cond_room).values, sun=r.sun_w.values / 1000, month=r.month.values))
-            days = r.groupby("month").size().values / 24
-            a, b = ep.groupby("month")[["heat", "dry", "sun"]].sum().div(days, axis=0), me.groupby("month").sum().div(days, axis=0)
-            for m in a.index: rows.append(dict(site=site, width=W, month=m, heat_net_eplus_kwh=a.heat[m], heat_net_ours_kwh=b.heat[m], dry_eplus_l=a.dry[m], dry_ours_l=b.dry[m], sun_eplus_kwh=a.sun[m], sun_ours_kwh=b.sun[m]))
-            print(site, W, "severe errors:", err.count("** Severe"), " largest temperature gap", round(float(np.abs(ep.t - r.t_room.values).max()), 2))
-    T = pd.DataFrame(rows).round(2); T.to_csv(HERE / "energyplus_check.csv", index=False); print(T[T.width == 2420].to_string(index=False))
-    y = T.groupby(["site", "width"]).mean().drop(columns="month"); y["dry_gap_pct"] = 100 * (y.dry_ours_l / y.dry_eplus_l - 1); y["sun_gap_pct"] = 100 * (y.sun_ours_kwh / y.sun_eplus_kwh - 1); y["heat_gap_kwh_day"] = y.heat_net_ours_kwh - y.heat_net_eplus_kwh; print(y.round(2).to_string())
+        w = ROOT / "_scratch/eplus" / f"{site}_plan_b"; w.mkdir(parents=True, exist_ok=True)
+        d = forcing(site); q = epw(site, d, w / "w.epw"); r = simulate(site, "full", C, a=X, d=d); r = r[r.year == YEAR]
+        lat = (r.vapor + r.people_vapor) / 3600 * HFG
+        np.savetxt(w / "s.csv", np.c_[r.t_room, r.rh_room * 100, r.inside_gain_w + 3000, lat], delimiter=",", fmt="%.4f", header="T,RH,G,L", comments="")
+        idf(site, r, w / "in.idf", (w / "s.csv").as_posix())
+        p = subprocess.run([EP, "-w", str(w / "w.epw"), "-d", str(w), str(w / "in.idf")], capture_output=True, text=True)
+        err = (w / "eplusout.err").read_text() if (w / "eplusout.err").exists() else p.stdout + p.stderr
+        if "Completed Successfully" not in err: print(err[-3500:]); sys.exit(1)
+        e = pd.read_csv(w / "eplusout.csv"); col = lambda k: e[[c for c in e if k in c][0]].values
+        ep = pd.DataFrame(dict(heat=(col("Sensible Heating") - col("Sensible Cooling")) / 3.6e6, dry=(col("Latent Cooling") - col("Latent Heating")) / HFG, sun=col("Transmitted Solar") / 3.6e6, t=col("Mean Air Temp"), rh=col("Relative Humidity")))
+        ep["month"] = r.month.values; me = pd.DataFrame(dict(heat=r.machine_heat_w.values / 1000, dry=(r.cond_garden + r.cond_room).values, sun=r.sun_w.values / 1000, month=r.month.values))
+        days = r.groupby("month").size().values / 24
+        a, b = ep.groupby("month")[["heat", "dry", "sun"]].sum().div(days, axis=0), me.groupby("month").sum().div(days, axis=0)
+        for m in a.index: rows.append(dict(site=site, month=m, heat_net_eplus_kwh=a.heat[m], heat_net_ours_kwh=b.heat[m], dry_eplus_l=a.dry[m], dry_ours_l=b.dry[m], sun_eplus_kwh=a.sun[m], sun_ours_kwh=b.sun[m]))
+        print(site, "severe errors:", err.count("** Severe"), " largest temperature gap", round(float(np.abs(ep.t - r.t_room.values).max()), 2))
+    T = pd.DataFrame(rows).round(2); T.to_csv(HERE / "energyplus_check.csv", index=False); print(T.to_string(index=False))
+    y = T.groupby("site").mean().drop(columns="month"); y["dry_gap_pct"] = 100 * (y.dry_ours_l / y.dry_eplus_l - 1); y["sun_gap_pct"] = 100 * (y.sun_ours_kwh / y.sun_eplus_kwh - 1); y["heat_gap_kwh_day"] = y.heat_net_ours_kwh - y.heat_net_eplus_kwh; print(y.round(2).to_string())
 
 
 if __name__ == "__main__": main()

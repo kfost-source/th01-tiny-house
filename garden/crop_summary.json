@@ -1,46 +1,39 @@
 {
  "denver_april": {
   "nutrition": {
-   "score": 0.37598719522421525,
-   "grams": 555.9193482664556,
+   "score": 0.3756332944223592,
+   "grams": 550.7513120623456,
    "crops": 15,
-   "area": 5.566666666666667,
-   "mol": 134.75718795463297,
-   "lamp_kwh": 12.584823775128559,
-   "dry_kwh": 0.0,
-   "machine_l": 0.0,
-   "water_lost_l": 22.908721952287607,
-   "heat_cool_kwh": 3.748556041385202,
-   "left_kwh": 16.333379816513762,
-   "vapor": 26.908721952287607,
-   "care_min": 30.000000000000007,
-   "full": "energy + care time + area shelves + area root_trays + area microgreens",
+   "area": 5.450000000000001,
+   "mol": 132.9067418937522,
+   "lamp_kwh": 12.720595446842172,
+   "climate_kwh": 3.6016063880202225,
+   "machine_l": 6.3209580223449,
+   "left_kwh": 16.322201834862383,
+   "vapor": 26.59414612193788,
+   "care_min": 30.0,
+   "full": "energy + care time + area shelves + area microgreens",
    "cover": {
-    "kcal": 0.044,
-    "protein_g": 0.14,
-    "fiber_g": 0.183,
-    "vit_a_ug": 0.676,
-    "vit_c_mg": 1.195,
-    "vit_k_ug": 4.341,
-    "folate_ug": 0.487,
+    "kcal": 0.043,
+    "protein_g": 0.139,
+    "fiber_g": 0.179,
+    "vit_a_ug": 0.678,
+    "vit_c_mg": 1.167,
+    "vit_k_ug": 4.379,
+    "folate_ug": 0.488,
     "vit_e_mg": 0.131,
-    "vit_b6_mg": 0.412,
-    "potassium_mg": 0.31,
-    "magnesium_mg": 0.297,
-    "calcium_mg": 0.143,
-    "iron_mg": 0.304,
-    "zinc_mg": 0.138
+    "vit_b6_mg": 0.406,
+    "potassium_mg": 0.305,
+    "magnesium_mg": 0.299,
+    "calcium_mg": 0.141,
+    "iron_mg": 0.308,
+    "zinc_mg": 0.139
    },
    "mix": {
     "lettuce": {
      "m2": 0.1,
      "mol": 1.7,
      "g": 13
-    },
-    "kale": {
-     "m2": 0.1,
-     "mol": 2.0,
-     "g": 7
     },
     "chard": {
      "m2": 0.1,
@@ -53,9 +46,9 @@
      "g": 91
     },
     "basil": {
-     "m2": 0.4,
-     "mol": 7.2,
-     "g": 34
+     "m2": 0.5,
+     "mol": 9.0,
+     "g": 42
     },
     "parsley": {
      "m2": 0.1,
@@ -63,9 +56,9 @@
      "g": 5
     },
     "tomato": {
-     "m2": 0.17,
-     "mol": 4.5,
-     "g": 15
+     "m2": 0.1,
+     "mol": 3.0,
+     "g": 10
     },
     "pepper": {
      "m2": 1.2,
@@ -79,13 +72,18 @@
     },
     "climbing_bean": {
      "m2": 0.1,
+     "mol": 2.1,
+     "g": 3
+    },
+    "strawberry": {
+     "m2": 0.1,
      "mol": 2.0,
      "g": 3
     },
     "potato": {
-     "m2": 0.3,
-     "mol": 7.5,
-     "g": 12
+     "m2": 0.15,
+     "mol": 5.3,
+     "g": 7
     },
     "sweet_potato": {
      "m2": 1.2,
@@ -105,35 +103,33 @@
    }
   },
   "grams": {
-   "score": 0.2975535037762242,
-   "grams": 658.7138742892056,
+   "score": 0.29690193490877576,
+   "grams": 657.6620415688033,
    "crops": 15,
-   "area": 5.498664172722516,
-   "mol": 134.74990647709438,
-   "lamp_kwh": 12.585796954723337,
-   "dry_kwh": 0.0,
-   "machine_l": 0.0,
-   "water_lost_l": 22.907484101106046,
-   "heat_cool_kwh": 3.7475828617904234,
-   "left_kwh": 16.333379816513762,
-   "vapor": 26.907484101106046,
-   "care_min": 30.0,
+   "area": 5.4542361803084765,
+   "mol": 133.08385676156792,
+   "lamp_kwh": 12.715681937605984,
+   "climate_kwh": 3.6065198972564,
+   "machine_l": 6.331059489545655,
+   "left_kwh": 16.322201834862383,
+   "vapor": 26.624255649466548,
+   "care_min": 29.999999999999996,
    "full": "energy + care time + area shelves + area microgreens",
    "cover": {
-    "kcal": 0.044,
-    "protein_g": 0.124,
+    "kcal": 0.043,
+    "protein_g": 0.123,
     "fiber_g": 0.169,
     "vit_a_ug": 0.528,
-    "vit_c_mg": 0.71,
+    "vit_c_mg": 0.708,
     "vit_k_ug": 3.071,
-    "folate_ug": 0.254,
-    "vit_e_mg": 0.062,
-    "vit_b6_mg": 0.305,
-    "potassium_mg": 0.288,
+    "folate_ug": 0.253,
+    "vit_e_mg": 0.063,
+    "vit_b6_mg": 0.302,
+    "potassium_mg": 0.286,
     "magnesium_mg": 0.201,
     "calcium_mg": 0.099,
     "iron_mg": 0.264,
-    "zinc_mg": 0.118
+    "zinc_mg": 0.117
    },
    "mix": {
     "lettuce": {
@@ -167,9 +163,9 @@
      "g": 7
     },
     "tomato": {
-     "m2": 0.3,
-     "mol": 9.0,
-     "g": 29
+     "m2": 0.32,
+     "mol": 9.7,
+     "g": 31
     },
     "pepper": {
      "m2": 0.1,
@@ -187,9 +183,9 @@
      "g": 4
     },
     "potato": {
-     "m2": 1.2,
-     "mol": 41.9,
-     "g": 57
+     "m2": 1.13,
+     "mol": 39.6,
+     "g": 54
     },
     "sweet_potato": {
      "m2": 0.1,
@@ -211,15 +207,15 @@
  },
  "spread": {
   "nutrition": {
-   "p10": 500,
-   "p50": 565,
-   "p90": 629,
+   "p10": 495,
+   "p50": 558,
+   "p90": 622,
    "chance_800": 0.0
   },
   "grams": {
-   "p10": 591,
-   "p50": 670,
-   "p90": 753,
+   "p10": 590,
+   "p50": 669,
+   "p90": 752,
    "chance_800": 0.02
   }
  },

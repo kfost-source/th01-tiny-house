@@ -20,6 +20,22 @@ def test_crop_plan_light_and_water():
     assert sum(H.PLAN["full"]) == pytest.approx(110.5); assert 110.5 * H.A["vapor_l_mol"] == pytest.approx(18.8, abs=0.1)
 
 
+def test_heat_loss_of_plan_b_by_hand():
+    """14.21 m2 of roof, 40.70 of wall, 16.21 of floor, 8.99 of glass at 0.9, a door at 1.2, two wheel covers and the power bay."""
+    g = H.geometry(); hand = 14.215 * .27 + 40.70 * .29 + 16.214 * .29 + 8.991 * .9 + 1.558 * 1.2 + (1.418 * 1.318 - .929 * .29) + (3.661 * .951 - .8505 * .29)
+    assert g["ua"] == pytest.approx(hand, abs=0.05)
+
+
+def test_garden_glass_comes_from_the_floor_plan():
+    assert H.glass("south", True) == pytest.approx(1.85 * 1.5); assert H.glass("south") == pytest.approx(4.49, abs=0.01)
+
+
+def test_frost_heaters():
+    assert H.frost_w([10.0] * 48).max() == 0
+    hand = sum(max(0, ((a * b + 2 * (a + b) * c) / (.17 + .02 / .034)) * (h + 20) - a * b * .29 * (21 - h) - own) for a, b, c, h, own in ((1.66, .53, .38, 5, 30), (.9, 1.3, .15, 3, 0), (.6, 1.2, .19, 3, 0)))
+    assert H.frost_w([-20.0] * 48)[-1] == pytest.approx(hand, rel=1e-3)
+
+
 def test_cold_plate_does_nothing_when_outdoor_air_is_warm():
     assert H.cold_plate(22.0, H.wrh(22.0, 0.7, 101325.0), 25.0, 101325.0, .045, .13, .65, .6) == (0.0, 0.0)
 
@@ -30,3 +46,16 @@ def test_water_books_close(opt):
     r = H.simulate("Atlanta", opt=opt); inn = r.vapor.sum() + r.people_vapor.sum()
     out = r.cond_garden.sum() + r.cond_room.sum() + r.lost_vent.sum() + r.lost_garden.sum() + r.store.iloc[-1] - r.store.iloc[0]
     assert abs(inn - out) < 1e-3 * inn
+
+
+@pytest.mark.skipif(not (H.ROOT / "_scratch/weather/Minneapolis.csv").exists(), reason="weather not fetched; run reports/gate-0/budget_check.py")
+def test_a_lost_mini_split_gives_no_heat():
+    r = H.simulate("Minneapolis", plan="winter", opt=next(k for k in H.OPT if k[0] == "A"), a=H.A | dict(hp_evap_w=1.0, hp_heat_w=0.0))
+    assert r.heat_w.sum() == 0 and r[r.month == 1].t_room.min() < 0
+
+
+def test_crop_plan_uses_the_house_model():
+    sys.path.insert(0, str(H.ROOT / "garden")); import crop_optimizer as C, numpy as np
+    for closed in (True, False):
+        for cl in C.climate(closed).values():
+            fit = np.max([k * np.array(cl["light"]) + z for k, z in C.climate_lines(cl)], axis=0); assert abs(fit - cl["kwh"]).max() < 0.7

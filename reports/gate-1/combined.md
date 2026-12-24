@@ -1,7 +1,7 @@
 # Gate 1 studies combined
 
 **Question:** do the five Gate 1 studies still hold when they share one set of numbers?
-**Answer:** mostly. The house stays under 10,000 lb but misses the 10% mass margin by 28 kg, and the garden misses 800 g/day. Keeping the plants' water costs food, because electricity runs out first. CALCULATED and SIMULATED from mostly ASSUMED inputs. Shared numbers: `params/th01.yaml`, revision 3.
+**Answer:** mostly. The house stays under 10,000 lb but misses the 10% mass margin by 28 kg, and the garden misses 800 g/day. Keeping the plants' water costs a little food, because electricity runs out first. CALCULATED and SIMULATED from mostly ASSUMED inputs. Shared numbers: `params/th01.yaml`, revision 3.
 
 ## The design as it stands
 
@@ -33,19 +33,19 @@ The studies quoted 8.5% and 8.7% because each changed only its own lines. This s
 
 ## Food against water
 
-The crop plan let garden air blow outdoors. The heat and water study closes the garden to keep the water. Both were run through the same crop optimizer with the same sun (`garden/closed_or_vented.py`).
+Rerun on floor plan B on 2026-12-24, with the climate electricity of the heat and water model (`garden/closed_or_vented.py`). It replaces the first table, which charged too much for drying in warm months.
 
-| City | Largest harvest, garden vented | Garden closed, water kept | Cost of closing if open windows cool more |
+| City | Largest harvest, damper in use | Damper shut, water kept | Cost of keeping the water |
 | --- | --- | --- | --- |
-| Denver | 602 | 543 | 42 instead of 59 |
-| Phoenix | 626 | 505 | 84 instead of 120 |
-| Seattle | 479 | 408 | 48 instead of 71 |
-| Atlanta | 476 | 411 | 52 instead of 65 |
-| Minneapolis | 447 | 414 | 22 instead of 33 |
+| Denver | 603 | 583 | 20 |
+| Phoenix | 619 | 592 | 27 |
+| Seattle | 463 | 454 | 9 |
+| Atlanta | 516 | 495 | 21 |
+| Minneapolis | 473 | 459 | 14 |
 
-Grams a day, averaged over twelve months, expected yields. A month that cannot run at least at winter level counts as 298 g, partly on outside power. The last column pumps out surplus heat only above a month average of 21 °C instead of 14 °C. That is closer to the heat and water study, so the third column leans to the low side. The damper lets the house choose day by day.
+Grams a day, averaged over twelve months, expected yields. A month that cannot run at least at winter level counts as 298 g, partly on outside power. The damper lets the house choose day by day.
 
-**More shelves do not reach 800 g/day while the water is kept.** With two more square meters the best month gives 703 to 773 g/day closed, against 849 vented. With four more, 708 to 818. Electricity is what runs out.
+**More shelves do not reach 800 g/day while the water is kept.** With two more square meters the best month gives 771 g/day closed, against 835 with the damper in use. With four more, 815 and 934. Electricity is what runs out.
 
 ## Do the studies agree with each other?
 
@@ -62,9 +62,9 @@ Grams a day, averaged over twelve months, expected yields. A month that cannot r
 
 1. **Mass:** 28 kg over the margin rule, before ground anchors and house tie-downs, a larger waste tank, a 25 L tank for caught water, mounts for the dosing machine and any fire lining. Nine of the 13 empty-mass lines still rest on first guesses.
 2. **Food:** SYS-014 fails in every city. Two more square meters of shelves would reach it only in the best months, and only if the garden is vented and its water lost. That adds about 50 kg and 5 kWh/day. Keeping the water as well needs more solar power.
-3. **Humidity rests on an assumption.** If walls and furniture hold a third of the assumed moisture, 91 to 98% of hours pass with the best controls, against 95% asked.
+3. **Humidity rests on an assumption.** If walls and furniture hold a third of the assumed moisture, 89 to 97% of hours pass with the best controls, against 95% asked.
 4. **Sway at 105 km/h is not secure.** With the assumed inputs varied, only 71% of combinations met the limit (run on earlier masses).
-5. **Winter power:** Minneapolis and Seattle need outside power for part of the winter.
+5. **Winter power:** Minneapolis and Seattle need outside power for part of the winter, up to 9 kWh/day. If the mini-split fails in deep cold, the house freezes: a backup heater is needed.
 6. **Tie-downs:** by hand sum the empty parked house could tip in a side wind near 30 m/s.
 7. **Summer failure of cooling:** rooms could reach about 41 °C in Atlanta and 50 °C in Phoenix.
 8. **Space:** nobody has shown yet that the garden, dosing machine, tanks and people fit in 13.8 m². The machine and the tanks both want the place over the axles.

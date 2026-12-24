@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Gate 1 job 1a: which crop mix gives the best nutrition, and what stops it from growing larger? (SYS-013, SYS-014)
 
-Run:  python garden/crop_optimizer.py      (after sim/daylight and sim/roof)
+Run:  python garden/crop_optimizer.py      (after sim/daylight/layout_daylight.py, sim/roof and sim/moisture)
 Mixed-integer linear program (SciPy, HiGHS). Harvest is proportional to the light a crop receives. CALCULATED from ASSUMED yields.
 """
 import json, sys
@@ -17,7 +17,7 @@ C = pd.read_csv(HERE / "crops.csv").set_index("crop"); N = pd.read_csv(HERE / "n
 NEED = dict(kcal=4400, protein_g=102, fiber_g=63, vit_a_ug=1600, vit_c_mg=165, vit_k_ug=210, folate_ug=800, vit_e_mg=30, vit_b6_mg=2.6,
             potassium_mg=6000, magnesium_mg=730, calcium_mg=2000, iron_mg=26, zinc_mg=19)
 MOLKWH = val("garden", "led_efficacy") * val("garden", "led_on_canopy") * 3.6
-WARM = 14.0                                     # above this month average the shades are used and surplus heat needs the cooler, ASSUMED
+LIGHT = [33.0, 71.75, 110.5, 141.5]              # mol/day of the four plans of sim/moisture/house.py that the climate figures come from
 CAP_M2 = 1.2                                    # no crop above 20% of 6 m2, held in square meters
 BASE = dict(area={z: Z[z]["area"]["value"] for z in ("sun_wall", "shelves", "root_trays", "microgreens")}, min_crops=15, cap=CAP_M2,
             min_patch=0.10, vapor_l_mol=0.17, people_vapor=val("moisture", "people") + val("moisture", "shower_cooking"), drying=val("moisture", "removal_capacity"),
@@ -30,26 +30,28 @@ food = lambda c: sum(float(w) * N.loc[f, list(NEED)].astype(float) for f, w in (
 F = {c: food(c) for c in C.index}
 SEAS = {12: "winter", 1: "winter", 2: "winter", 6: "summer", 7: "summer", 8: "summer"}
 EXTRA = 0.5                                     # light above the planned level is worth half as much, ASSUMED
-LF = 1 + val("energy_common", "loss_fraction"); COOL, HEAT = 3.5, 2.5      # units of heat moved per unit of electricity, ASSUMED
+LF = 1 + val("energy_common", "loss_fraction")
 
 
 def climate(closed=False):
-    """Each city and month: sun on the crops, solar power, and the terms of a simple heat and moisture balance."""
-    D = pd.read_csv(ROOT / "sim/daylight/crop_light.csv"); D = D[(D.layout == "A block of vines") & (D.shades == "managed shades")]
-    G = pd.read_csv(ROOT / "reports/gate-0/climate_monthly.csv"); R = pd.read_csv(ROOT / "sim/roof/roof_monthly.csv"); R = R[R.layout_r.str.startswith("R1")]
-    fo = json.load(open(ROOT / "sim/roof/roof_results.json"))["foldouts"]["F1 loose panels on ground frames, sun side"]["kw"]
-    ua = json.load(open(ROOT / "reports/gate-0/budget_results.json"))["energy"]["ua_w_k"]; out = {}
-    for r in D.merge(G, on=["site", "month"]).merge(R[["site", "month", "roof_kwh"]], on=["site", "month"]).itertuples():
-        w = pd.read_csv(ROOT / "_scratch/weather" / f"{r.site}.csv", index_col=0).dropna() if r.month == 1 or "w" not in dir() else w
-        m = pd.to_datetime(w.index, utc=True).month == r.month; q = w[m]; pw = 611.2 * np.exp(17.62 * q.temp_air / (243.12 + q.temp_air)) * q.relative_humidity / 100
-        wo = float((622 * pw / (q.pressure - pw)).mean())             # outdoor moisture, g/kg
-        T = r.t_avg_c; gain = val("sun", "shgc_south") * val("sun", "south_glass") * r.sun_south_wall
-        machine = 1.0 if closed else min(1.0, r.water_left_for_machine_l / 23)           # share of indoor vapor the machine must take; the rest leaves with outdoor air
-        damp = max(0.0, r.water_left_for_machine_l - 23)              # L/day that humid outdoor air brings in on top
-        air = 1000 / max(3.0, 13.2 - wo) * 1.006 * (24 - T) / 3600    # kWh of heat lost per liter carried out by air (negative: brought in)
-        out[r.site, r.month] = dict(sun_wall=r.vines_mol, root_trays=r.trays_mol, shelves=0.0, microgreens=0.0, T=T, hot=T > WARM, share=machine, damp=damp, pv=(r.roof_kwh + val("power", "solar_efficiency") * fo * r.sun_tilt50) / LF,
-            dry=machine / 2.8, base=2.0 + gain * (0.25 if T > WARM else 1.0) - ua * (21 - T) * .024, vent=(1 - machine) * (0.68 + air))
+    """Each city and month: sun on the crops, solar power, and how much electricity and drying the house model needs at each amount of crop light.
+
+    closed: damper shut, all plant water kept (option F of DEC-007). Otherwise the damper blows garden air out when the house has heat to spare (option G)."""
+    D = pd.read_csv(ROOT / "sim/daylight/layout_crop_light.csv"); D = D[(D.layout == "B front bath") & (D.shades == "managed shades")].set_index(["site", "month"])
+    M = pd.read_csv(ROOT / "sim/moisture/monthly.csv"); M = M[M.option.str.startswith("F" if closed else "G")].set_index(["site", "month", "plan"]).sort_index(); out = {}
+    M["climate"] = M.dry_kwh + M.cool_kwh + M.heat_kwh + M.fan_kwh
+    for (s, m), r in D.iterrows():
+        q = M.loc[s, m]; k = q.loc[["rest", "half", "full", "largest harvest"]]
+        out[s, m] = dict(sun_wall=r.vines_mol, root_trays=r.trays_mol, shelves=0.0, microgreens=0.0, pv=float(k.solar_kwh.iloc[0]) / LF - float(k.frost_kwh.iloc[0]), light=LIGHT, kwh=k.climate.tolist(), caught=k.caught_l.tolist(), winter=float(q.climate["winter"]))
     return out
+
+
+def climate_lines(cl, winter=False):
+    """Climate electricity against crop light as [slope, start]; the program takes the highest line. Winter: the house model's winter level and first slope."""
+    x, y = np.array(cl["light"]), np.array(cl["kwh"]); k = np.diff(y) / np.diff(x)
+    if winter: return [(k[0], cl["winter"] - k[0] * 19)]
+    pieces = [(q, y[j] - q * x[j]) for j, q in enumerate(k)]; one = [tuple(np.polyfit(x, y, 1))]         # pieces fit where the curve bends up, one line where it does not
+    return min((pieces, one), key=lambda L: abs(np.max([q * x + z for q, z in L], axis=0) - y).max())
 
 
 def solve(cl, case="exp", o=BASE, min_g=0.0, goal="nutrition", grid=False, extra=True, winter=False):
@@ -61,7 +63,7 @@ def solve(cl, case="exp", o=BASE, min_g=0.0, goal="nutrition", grid=False, extra
         r = np.zeros(nv)
         for k, v in coef: r[k] += v
         A.append(r); lo.append(l); hi.append(h); tag.append(t)
-    V = o["vapor_l_mol"]; fixed_l = cl["share"] * o["people_vapor"] + cl["damp"]; fixed_kwh = fixed_l / 2.8     # water and power of the dryer before any plant
+    V = o["vapor_l_mol"]; w1, w0 = np.polyfit(cl["light"], cl["caught"], 1); lines = climate_lines(cl, winter)     # water caught, L/day, straight line
     light = lambda f: [(il[i], f) for i in range(n)] + [(ix[i], f) for i in range(n)]
     for z, lim in o["area"].items(): add([(ia[i], 1) for i, c in enumerate(crops) if C.zone[c] == z], 0, lim, f"area {z}")
     for i, c in enumerate(crops):
@@ -70,12 +72,9 @@ def solve(cl, case="exp", o=BASE, min_g=0.0, goal="nutrition", grid=False, extra
         add([(ia[i], 1), (ib[i], -o["cap"])], -np.inf, 0, "20% cap"); add([(ia[i], 1), (ib[i], -o["min_patch"])], 0, np.inf, "smallest patch")
     e = P["energy_winter" if winter else "energy_full"]; keep = sum(x["value"] for k, x in e.items() if k not in ("garden_lights", "dehumidify", "heat_cool"))
     lamps = [(ip[i], 1 / MOLKWH) for i in range(n)]
-    if not grid: add(lamps + light(V * cl["dry"]) + [(ih, 1)], 0, cl["pv"] - keep - fixed_kwh + o["energy_extra"], "energy")
-    # heat balance: surplus = sources - losses; cooling takes a surplus in warm months, heating fills a shortage
-    h = LF * .95; surplus = [(k, v * h) for k, v in lamps] + light(V * cl["dry"] * h - V * cl["vent"]); s0 = cl["base"] + h * (keep + fixed_kwh)
-    if cl["hot"]: add([(ih, COOL)] + [(k, -v) for k, v in surplus], s0, np.inf, "cooling")
-    add([(ih, HEAT)] + surplus, -s0, np.inf, "heating")
-    add(light(V), 0, o["drying"] - o["people_vapor"], "drying"); add(light(V * cl["share"]), 0, o["drying"] - fixed_l, "drying")
+    if not grid: add(lamps + [(ih, 1)], 0, cl["pv"] - keep + o["energy_extra"], "energy")
+    for k, z in lines: add([(ih, 1)] + light(-k), z, np.inf, "climate")
+    add(light(V), 0, o["drying"] - o["people_vapor"], "drying"); add(light(w1), 0, o["drying"] - w0, "drying")
     add([(ia[i], C.labor_min_m2_day[c]) for i, c in enumerate(crops)], 0, o["labor"] - o["mushroom_labor"], "care time")
     add([(ib[i], 1) for i in range(n)], o["min_crops"] - 1, np.inf, "15 crops")             # mushrooms are one more
     for g_ in o["groups"]: add([(ib[i], 1) for i, c in enumerate(crops) if C.group[c] == g_], 1, np.inf, "food groups")
@@ -87,17 +86,16 @@ def solve(cl, case="exp", o=BASE, min_g=0.0, goal="nutrition", grid=False, extra
     ub = np.full(nv, np.inf); ub[ib] = 1; ub[is_] = 1; integ = np.zeros(nv); integ[ib] = 1
     A = np.array(A); r = milp(cost, constraints=LinearConstraint(A, lo, hi), bounds=Bounds(0, ub), integrality=integ, options=dict(mip_rel_gap=1e-4, time_limit=20))
     if r.x is None: return None
-    # lamps and heating or cooling are only lower bounds inside the program; set them to exactly what is needed before reporting
-    r.x[ip] = np.maximum(0, r.x[il] + r.x[ix] - r.x[ia] * np.array([cl[C.zone[c]] for c in crops])); r.x[ih] = 0
-    net = s0 + sum(v * r.x[k] for k, v in surplus); r.x[ih] = max(0.0, net / COOL if cl["hot"] else 0.0, -net / HEAT)
+    # lamps and climate are only lower bounds inside the program; set them to exactly what is needed before reporting
+    r.x[ip] = np.maximum(0, r.x[il] + r.x[ix] - r.x[ia] * np.array([cl[C.zone[c]] for c in crops])); mol = float((r.x[il] + r.x[ix]).sum()); r.x[ih] = max(0.0, max(k * mol + z for k, z in lines))
     a, l, p = r.x[ia], r.x[il] + r.x[ix], r.x[ip]; g = y * (r.x[il] + EXTRA * r.x[ix]); cov = (mu + sum(g[i] * F[c].values for i, c in enumerate(crops))) / np.array(list(NEED.values()))
     use = A @ r.x; full = [t for t in ("energy", "drying", "care time", *[f"area {z}" for z in o["area"]]) if any(t2 == t and h_ > 0 and h_ - u_ < 1e-3 * h_ for h_, u_, t2 in zip(hi, use, tag))]
-    return dict(score=float(np.minimum(cov, 1).mean()), grams=float(g.sum() + MUSH[case]), crops=int((a > 1e-6).sum()) + 1, area=float(a.sum()), mol=float(l.sum()), lamp_kwh=float(p.sum() / MOLKWH), dry_kwh=float(l.sum() * V * cl["dry"] + fixed_kwh), machine_l=float(l.sum() * V * cl["share"] + fixed_l), water_lost_l=float(l.sum() * V * (1 - cl["share"])),
-                heat_cool_kwh=float(r.x[ih]), left_kwh=float(cl["pv"] - keep), vapor=float(l.sum() * V + o["people_vapor"]), care_min=float((a * C.labor_min_m2_day.values).sum() + o["mushroom_labor"]), full=" + ".join(full),
+    return dict(score=float(np.minimum(cov, 1).mean()), grams=float(g.sum() + MUSH[case]), crops=int((a > 1e-6).sum()) + 1, area=float(a.sum()), mol=float(l.sum()), lamp_kwh=float(p.sum() / MOLKWH), climate_kwh=float(r.x[ih]), machine_l=float(w0 + w1 * mol),
+                left_kwh=float(cl["pv"] - keep), vapor=float(l.sum() * V + o["people_vapor"]), care_min=float((a * C.labor_min_m2_day.values).sum() + o["mushroom_labor"]), full=" + ".join(full),
                 cover=dict(zip(nu, cov.round(3).tolist())), mix={c: dict(m2=round(a[i], 2), mol=round(l[i], 1), g=round(g[i])) for i, c in enumerate(crops) if a[i] > 1e-6})
 
 
-KEYS = ("score", "grams", "crops", "area", "mol", "lamp_kwh", "dry_kwh", "heat_cool_kwh", "left_kwh", "vapor", "machine_l", "water_lost_l", "care_min", "full")
+KEYS = ("score", "grams", "crops", "area", "mol", "lamp_kwh", "climate_kwh", "left_kwh", "vapor", "machine_l", "care_min", "full")
 
 
 def main():
@@ -109,18 +107,18 @@ def main():
         r = solve(cl, "exp", goal="nutrition", min_g=800); rows.append(dict(site=s, month=m, season=SEAS.get(m, "spring_fall"), goal="nutrition with 800 g", yields="exp", light="plan and extra", **({k: r[k] for k in KEYS} if r else {})))
         for case in ("low", "exp", "high"):
             r = solve(cl, case, WINTER, goal="grams", grid=True, winter=True, extra=False)
-            wm.append(dict(site=s, month=m, yields=case, grams=r["grams"], crops=r["crops"], garden_and_climate_kwh=r["lamp_kwh"] + r["dry_kwh"] + r["heat_cool_kwh"], left_kwh=r["left_kwh"], outside_power_kwh=max(0, r["lamp_kwh"] + r["dry_kwh"] + r["heat_cool_kwh"] - r["left_kwh"])))
+            wm.append(dict(site=s, month=m, yields=case, grams=r["grams"], crops=r["crops"], garden_and_climate_kwh=r["lamp_kwh"] + r["climate_kwh"], left_kwh=r["left_kwh"], outside_power_kwh=max(0, r["lamp_kwh"] + r["climate_kwh"] - r["left_kwh"])))
     T = pd.DataFrame(rows).round(3); T.to_csv(HERE / "crop_results.csv", index=False); W = pd.DataFrame(wm).round(2); W.to_csv(HERE / "winter_mode.csv", index=False)
     e = T[(T.yields == "exp") & (T.light == "plan and extra")]
     b = e[e.goal == "grams"]; print("months with 15 crops on the sun:", b.groupby("site").grams.count().to_dict(), " and at least 4.5 of 6 m2 planted:", b.groupby("site").area.apply(lambda a: int((a >= 4.5).sum())).to_dict())
-    print(b[["site", "month", "grams", "area", "lamp_kwh", "dry_kwh", "heat_cool_kwh", "left_kwh", "machine_l", "water_lost_l", "care_min", "full"]].round(1).to_string(index=False))
+    print(b[["site", "month", "grams", "area", "lamp_kwh", "climate_kwh", "left_kwh", "machine_l", "care_min", "full"]].round(1).to_string(index=False))
     print("months that reach 800 g:", e[e.goal == "grams"].groupby("site").grams.apply(lambda g: int((g >= 800).sum())).to_dict(), " with best nutrition above 800 g:", e[e.goal == "nutrition with 800 g"].groupby("site").grams.count().to_dict())
     print(T.pivot_table(index=["goal", "light", "yields"], columns=["site", "season"], values="grams").round(0).to_string())
-    print(e[e.goal != "nutrition with 800 g"].pivot_table(index=["goal", "site", "month"], values=["grams", "score", "mol", "lamp_kwh", "dry_kwh", "heat_cool_kwh", "left_kwh", "care_min", "vapor"]).round(2).to_string())
+    print(e[e.goal != "nutrition with 800 g"].pivot_table(index=["goal", "site", "month"], values=["grams", "score", "mol", "lamp_kwh", "climate_kwh", "left_kwh", "care_min", "vapor"]).round(2).to_string())
     print(e[e.goal == "grams"].groupby("site").full.apply(lambda f: f.value_counts().to_dict()).to_string())
     x = W[W.month.isin([12, 1, 2])]; print(x.pivot_table(index=["site", "month"], columns="yields", values=["grams", "outside_power_kwh"]).round(1).to_string())
 
-    # closed garden (DEC-007, damper shut): the machines catch all vapor and nothing is vented
+    # closed garden (DEC-007, damper shut): no garden air is blown out
     cr = []
     for (s, m), cl in climate(closed=True).items():
         r = solve(cl, "exp", goal="grams"); a = keepres[s, m, "grams", "exp", True]
@@ -135,7 +133,7 @@ def main():
         cl = CL[city, m]; b, bg = keepres[city, m, "nutrition", "exp", True], keepres[city, m, "grams", "exp", True]
         if not b: continue
         for k, d in var.items():
-            z, zg = solve(cl, o=BASE | d), solve(cl, o=BASE | d, goal="grams"); more.append(dict(site=city, month=m, change=k, score_change=z["score"] - b["score"], best_grams_change=zg["grams"] - bg["grams"], electricity_change=sum(zg[q] - bg[q] for q in ("lamp_kwh", "dry_kwh", "heat_cool_kwh"))))
+            z, zg = solve(cl, o=BASE | d), solve(cl, o=BASE | d, goal="grams"); more.append(dict(site=city, month=m, change=k, score_change=z["score"] - b["score"], best_grams_change=zg["grams"] - bg["grams"], electricity_change=sum(zg[q] - bg[q] for q in ("lamp_kwh", "climate_kwh"))))
     M = pd.DataFrame(more).round(3); M.to_csv(HERE / "what_limits_it.csv", index=False); print(M.to_string(index=False))
 
     # spread: keep the Denver April mixes, draw every yield between low and high; half of the doubt is shared by all crops

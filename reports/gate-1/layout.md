@@ -119,7 +119,7 @@ Side to side, the boxes put the balance point 7 mm toward the curb on the road.
 
 ## What the plan costs
 
-- **A little sun for the crops.** Garden glass, furniture and deep window openings leave the vines 6.5 instead of 7.9 mol/m²/day and the trays 3.7 instead of 4.4, year average with shades in use. Lamps need about 0.4 kWh/day more. The crop plan has not been rerun with this.
+- **A little sun for the crops.** Garden glass, furniture and deep window openings leave the vines 6.5 instead of 7.9 mol/m²/day and the trays 3.7 instead of 4.4, year average with shades in use. Lamps need about 0.4 kWh/day more. The crop plan has been rerun with this; the best month still gives about 660 g/day.
 - **The bed is made up every evening.** The brief's 60 seconds with one hand is not shown.
 - **Pumped waste.** The waste tank sits behind the axles to keep the hitch load down, about 4 m from the toilet. It needs a vacuum toilet or a pump.
 - **Reach.** The trays are 0.8 m deep and the vines hang above them. A small person may need the trays to slide.
