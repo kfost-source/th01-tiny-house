@@ -6,7 +6,7 @@ D = Path(__file__).resolve().parents[1] / "sim/moisture"; T = pd.read_csv(D / "t
 
 
 def test_hard_case_is_never_milder():
-    k = ["site", "case", "stretch"]; a, b = (T[(T.inputs == x) & T.site.isin(["Phoenix", "Atlanta"]) & (T.stretch == "worst")].set_index(k).room_high.sort_index() for x in ("expected", "hard")); assert (b >= a).all()
+    k = ["site", "case", "stretch"]; a, b = (T[(T.inputs == x) & T.site.isin(["Phoenix", "Atlanta"]) & (T.stretch == "worst")].set_index(k).room_high.sort_index() for x in ("automatic", "hard")); assert (b >= a).all()
 
 
 def test_little_time_at_noon():

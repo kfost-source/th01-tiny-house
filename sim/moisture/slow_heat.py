@@ -23,7 +23,7 @@ def forcing(site, o):
     v = H.forcing(site, "full").vapor_kg.values * .4; d = H.forcing(site, "full", A | dict(shade_pass=1.0)); d["vapor_kg"] = v; k = val("sun", "shgc_south") * A["glass_angle_dirt"]
     s, sky = d.south * k * glass("south") * o["south"], d.flat * k * SKY_M2 * o["sky"]; d["sun_garden"] = s * glass("south", True) / glass("south") * A["stay_window"] + sky * A["stay_sky"]
     d["sun_room"] = s + sky - d.sun_garden + o["side"] * k * (d.east * glass("rear") + d.north * glass("far")) + .04 * (o.get("skin_roof", o["skin"]) * o["u_roof"] * ROOF * d.flat + o["skin"] * o["u_wall"] * (13.0 * d.south + 6.0 * d.east + 18.0 * d.north))
-    d = D.strict(d); d["src"] += 2.5 / 24; return d
+    d["lamp"] = 0.0; d["vapor_kg"] = d.vapor_kg * np.where(d.flat > 20, .5, .25); d["src"] = D.SRC[0] + np.where(d.hour == 18, D.SRC[1], 0.0) + 2.5 / 24; return d
 
 
 def passed(x, c, t0):
