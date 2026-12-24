@@ -64,7 +64,7 @@ def scene(d, out, only):
         me = bpy.data.meshes.new("p"); me.from_pydata(vs, [], fs); o = bpy.data.objects.new("p", me); o.data.materials.append(M[m]); S.collection.objects.link(o)
     for k, q in B.items():
         x = d["boxes"][k]; kd = x["kind"]
-        if q[5] <= 0 or x.get("outside") or "inside" in x or x.get("later") or k in ("garden tanks", "drinking water", "water treatment", "catch tank"): continue
+        if q[5] <= 0 or x.get("outside") or "inside" in x or x.get("later") or k in ("garden tanks", "drinking water", "water treatment", "catch tank", "garden tanks 2"): continue
         if k == "root trays, vines above":
             box("bench", (q[0], q[1], q[2], q[3], 0, 500), "wood"); [box("line", (q[0] + (q[1] - q[0]) * i / 3 - 2, q[0] + (q[1] - q[0]) * i / 3 + 2, q[3], q[3] + 3, 20, 480), "dark", 0) for i in (1, 2)]; box("tray", (q[0] + 10, q[1] - 10, 60, q[3] - 30, 505, 700), "dark")
             for i in range(9):
@@ -87,8 +87,16 @@ def scene(d, out, only):
             box("cab", (q[0], q[1], q[2] + 20, q[3], 80, 865), "wood"); box("kick", (q[0], q[1], q[2] + 70, q[3], 0, 80), "dark", 0); box("top", (q[0], q[1], q[2], q[3], 865, 900), "top"); w = (q[1] - q[0]) / 3
             for i in range(1, 3): box("gap", (q[0] + i * w - 2, q[0] + i * w + 2, q[2] + 18, q[2] + 21, 90, 860), "dark", 0)
             for i in range(3): box("pull", (q[0] + i * w + 120, q[0] + (i + 1) * w - 120, q[2] + 8, q[2] + 20, 800, 815), "dark", 2e-3)
-            box("sink", (q[0] + 90, q[0] + 530, q[2] + 90, q[3] - 120, 898, 903), "metal"); box("hob", (q[1] - 480, q[1] - 160, q[2] + 60, q[3] - 60, 900, 906), "dark"); box("tap", (q[0] + 300, q[0] + 322, q[3] - 90, q[3] - 68, 900, 1150), "dark"); box("tap2", (q[0] + 300, q[0] + 322, q[3] - 250, q[3] - 68, 1135, 1155), "dark")
+            box("sink", (q[0] + 90, q[0] + 530, q[2] + 90, q[3] - 120, 898, 903), "metal"); "hob cupboard" in B or box("hob", (q[1] - 480, q[1] - 160, q[2] + 60, q[3] - 60, 900, 906), "dark"); box("tap", (q[0] + 300, q[0] + 322, q[3] - 90, q[3] - 68, 900, 1150), "dark"); box("tap2", (q[0] + 300, q[0] + 322, q[3] - 250, q[3] - 68, 1135, 1155), "dark")
             box("board", (q[0] + 640, q[0] + 960, q[2] + 90, q[2] + 330, 900, 918), "wood"); [box("jar", (q[0] + 640 + i * 95, q[0] + 705 + i * 95, q[3] - 90, q[3] - 25, 900, 1010 + 20 * (i % 2)), "linen", .012) for i in range(4)]
+        elif k == "hob cupboard":
+            box("cab", (q[0], q[1], q[2] + 20, q[3], 80, 865), "wood"); box("kick", (q[0], q[1], q[2] + 70, q[3], 0, 80), "dark", 0); box("top", (q[0], q[1], q[2], q[3], 865, 900), "top"); box("pull", (q[0] + 120, q[1] - 120, q[2] + 8, q[2] + 20, 800, 815), "dark", 2e-3); box("hob", (q[0] + 220, q[0] + 520, q[2] + 60, q[3] - 60, 900, 906), "dark")
+        elif k in ("low shelves", "third mushroom box"):
+            if k[0] == "t": box("mush", q, "wood"); continue
+            for z in (q[4], (q[4] + q[5]) // 2):
+                box("sh", (*q[:4], z, z + 20), "wood"); box("lp", (q[0] + 40, q[1] - 40, q[2] + 150, q[3] - 150, z + 330, z + 338), "grow", 0)
+                for a in range(7):
+                    for y in (110, 330): plant((q[0] + 90 + a * (q[1] - q[0] - 180) / 6) / 1000, (q[2] + y) / 1000, (z + 40) / 1000, .085, .13, "leaf2" if a % 2 else "leaf", 24)
         elif k == "stairs":
             n = x["steps"]; w = (q[1] - q[0]) / (n - 1)
             for i in range(1, n): e = q[1] - (i - 1) * w; box("step", (e - w, e, q[2], q[3], 0, Z / n * i - 28), "wood"); box("tread", (e - w - 5, e + 18, q[2], q[3], Z / n * i - 28, Z / n * i), "floor"); box("glow", (e + 1, e + 3, q[2] + 60, q[3] - 60, Z / n * i - 45, Z / n * i - 38), "lamp", 0)
@@ -101,6 +109,7 @@ def scene(d, out, only):
             [box("sh", (*q[:4], z, z + 15), "wood") for z in (q[4] + 20, q[4] + 440, q[5] - 15)]; [box("cassette", (q[0] + 10, q[1] - 10, q[2] + 15 + i * 310, q[2] + 305 + i * 310, z, z + 350), "linen" if (i + z) % 2 else "cloth", .02) for i in range(int((q[3] - q[2]) // 310)) for z in (q[4] + 36, q[4] + 456)]
         elif k == "table":
             box("table", (*q[:4], q[5] - 28, q[5]), "wood", .012); cx, cy = (q[0] + q[1]) / 2, (q[2] + q[3]) / 2; box("leg", (cx - 40, cx + 40, cy - 40, cy + 40, 0 if q[4] < Z else Z, q[5] - 28), "dark"); [box("cup", (cx + a, cx + a + 75, cy + b, cy + b + 75, q[5], q[5] + 85), "linen", .015) for a, b in ((-250, -180), (180, 90))]; box("bowl", (cx - 70, cx + 90, cy - 80, cy + 80, q[5], q[5] + 60), "metal", .03); plant(cx / 1000 + .01, cy / 1000, q[5] / 1000 + .05, .1, .08, "leaf2", 26)
+        elif k == "dosing machine" and q[2] < 100: box("dose", q, "dark"); box("dosefront", (q[0] + 10, q[1] - 10, q[3], q[3] + 4, 185, q[5] - 10), "wood"); box("screen", (q[0] + 380, q[0] + 600, q[3] + 4, q[3] + 8, 1010, 1130), "lamp", 0)
         elif k == "dosing machine": box("dose", (*q[:4], q[4], q[5]), "dark"); box("dosefront", (q[0] + 10, q[1] - 10, q[2] - 14, q[2], 20, q[5] - 10), "wood"); box("screen", (q[0] + 380, q[0] + 600, q[2] - 18, q[2] - 13, 1010, 1130), "lamp", 0); [box("sh", (q[0], q[1], q[2] + 250, q[3], z, z + 22), "wood") for z in (1420, 1760)]; [box("jar", (q[0] + 60 + i * 115, q[0] + 145 + i * 115, q[3] - 200, q[3] - 110, 1442, 1590 + 25 * (i % 3)), "linen", .01) for i in range(8)]; [box("book", (q[0] + 60 + i * 42, q[0] + 96 + i * 42, q[3] - 260, q[3] - 60, 1782, 1960 + 20 * (i % 3)), ("cloth", "linen", "wood")[i % 3], .002) for i in range(16)]
         elif kd == "rail": [box("bal", (q[0], q[1], y, y + 24, q[4], q[5]), "wood") for y in range(int(q[2]), int(q[3]) - 20, 95)] if k == "deck guard" else box("rod", q, "dark")
         elif kd == "bath": box(k, q, "bath", .02)

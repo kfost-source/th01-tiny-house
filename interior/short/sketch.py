@@ -9,23 +9,23 @@ HERE = Path(__file__).resolve().parent; W, T, L, F0 = 2146, 137, 4676, -2450
 C = dict(living="#cbb9a0", garden="#85b470", bath="#b9c6cf", power="#de7861", dose="#b79ad6", stairs="#ad8d6e", table="#e4dacd", wall="#444")
 bath = [("shower", "bath", 0, 820, 0, 846), ("toilet", "bath", 0, 600, 997, 1457), ("low\ncabinet,\nbasin", "bath", 835, 1135, 0, 865), ("", "wall", 1140, 1170, 0, 900), ("", "wall", 0, 1170, 1608, 1638), ("stairs", "stairs", 0, 960, 1638, 2146)]
 garden = [("mush-\nrooms", "garden", 1190, 1590, 0, 600), ("garden", "garden", 1600, 3580, 0, 800), ("dosing machine,\nplant shelves above", "dose", 3616, 4613, 5, 615)]
-bay = ("power bay, shelves\nand 3rd mushroom\nbox below", "power", 1975, 3040, 1536, 2146); kitchen = ("kitchen", "living", 3045, 4645, 1586, 2146); hatch = (2100, 2990)
+bay = ("power bay, shelves\nand 3rd mushroom\nbox below", "power", 2580, 3645, 1536, 2146); kitchen = ("sink, fridge", "living", 3650, 4646, 1586, 2146); hob = ("hob", "living", 1980, 2575, 1586, 2146); hatch = (2640, 3440)
 bed = [("bed", "living", -2420, -390, 60, 1590), ("clothes", "living", -360, -40, 0, 950)]
 # windows: side, from, to, height of the glass box, is it a way out
 out = [("sun", -2050, -1150, 800, 1), ("far", -1800, -900, 800, 1), ("sun", 500, 1140, 1145, 1), ("sun", 1665, 3515, 1500, 0)]
 V = {
-    "1 - table at the rear window": dict(door=(1040, 1800), hatch=hatch, fixed=bed + bath + garden + [bay, kitchen],
-        fold=[("seat", "living", 4226, 4676, 620, 1240), ("table\n626 x 620", "table", 3590, 4216, 620, 1240), ("loose\nstool", "living", 3180, 3580, 805, 1205)], glass=out + [("rear", 590, 1490, 1000, 1), ("far", 3600, 4376, 740, 0)],
-        note="Power bay in the middle, kitchen at the rear, dosing machine with its acid on the other side. Two sit face to face, 620 mm wide each.\nWith the table up, 346 mm stays free beside the kitchen: sideways only, but never shut."),
-    "2 - table over the truck by day": dict(door=(1040, 1800), hatch=hatch, fixed=bath + garden + [bay, kitchen, ("clothes", "living", -360, -40, 0, 950), ("seat, half the bed", "living", -2420, -1670, 60, 1590), ("seat, half the bed", "living", -1130, -390, 60, 1590)],
-        fold=[("table\n500 x 1,300", "table", -1650, -1150, 180, 1480)], glass=out + [("rear", 590, 1490, 1000, 1), ("far", 3600, 4376, 740, 0)],
+    "1 - table at the rear window": dict(door=(1040, 1800), hatch=hatch, fixed=bed + bath + garden + [bay, hob, kitchen],
+        fold=[("seat", "living", 4226, 4676, 620, 1240), ("table\n626 x 620", "table", 3590, 4216, 620, 1240), ("loose\nstool", "living", 3180, 3580, 805, 1205)], glass=out + [("rear", 300, 1450, 1030, 1), ("far", 3740, 4376, 860, 0)],
+        note="Hob near the door, power bay 0.8 m from the door, sink and fridge at the rear, dosing machine with its acid across the aisle. Two sit face to face, 620 mm wide each.\nWith the table up, 346 mm stays free beside the kitchen: sideways only, but never shut."),
+    "2 - table over the truck by day": dict(door=(1040, 1800), hatch=hatch, fixed=bath + garden + [bay, hob, kitchen, ("clothes", "living", -360, -40, 0, 950), ("seat, half the bed", "living", -2420, -1670, 60, 1590), ("seat, half the bed", "living", -1130, -390, 60, 1590)],
+        fold=[("table\n500 x 1,300", "table", -1650, -1150, 180, 1480)], glass=out + [("rear", 300, 1450, 1030, 1), ("far", 3740, 4376, 860, 0)],
         note="The bed becomes two seats and a table each morning. Two sit 650 mm wide each or more, under a 1.38 m ceiling, with a window on both sides. Food goes up five steps and the bed is made up every night."),
 }
-k = 2050; mv = lambda q: (q[0], q[1], q[2] + k, q[3] + k, q[4], q[5])
+k = 2135; mv = lambda q: (q[0], q[1], q[2] + k, q[3] + k, q[4], q[5])
 V["bumper-pull"] = dict(F0=0, L=7726, title="Bumper-pull, 8.0 m body", door=(1040 + k, 1800 + k), hatch=(hatch[0] + k, hatch[1] + k),
-    fixed=[("bed, storage below", "living", 40, 2070, 0, 1530), ("", "wall", 2100, 2130, 0, 1522), ("", "wall", 2130, 3220, 1522, 1552), ("shower", "bath", 2140, 2910, 0, 760), ("toilet", "bath", 2140, 2740, 911, 1371), ("linen,\nbasin", "bath", 2920, 3185, 770, 1500), ("", "wall", 3190, 3220, 0, 900)] + [mv(q) for q in garden + [bay, kitchen]] + [("bench", "living", 6700, 7726, 0, 550), ("bench", "living", 6720, 7726, 1596, 2146), ("table", "table", 6800, 7680, 700, 1446)], fold=[],
-    glass=[("sun", 400, 1300, 800, 1), ("far", 400, 1300, 800, 1), ("sun", 2230, 2870, 1145, 1), ("sun", 1665 + k, 3515 + k, 1500, 0), ("sun", 6650, 7426, 1000, 1), ("rear", 480, 1630, 1000, 0), ("far", 3600 + k, 4376 + k, 740, 0)],
-    note="Everything on one level, fixed table for two at the rear. The bath's own way out is over the shower. Way past the bath 594 mm wide.")
+    fixed=[("bed, storage below", "living", 40, 2070, 0, 1530), ("", "wall", 2100, 2130, 0, 1522), ("", "wall", 2130, 3305, 1522, 1552), ("shower", "bath", 2140, 2910, 0, 760), ("toilet", "bath", 2140, 2740, 911, 1371), ("linen,\nbasin", "bath", 2920, 3270, 0, 760), ("", "wall", 3275, 3305, 0, 900)] + [mv(q) for q in garden + [bay, hob, kitchen]] + [("bench", "living", 6785, 7726, 0, 550), ("bench", "living", 6800, 7726, 1596, 2146), ("table", "table", 6860, 7680, 700, 1446)], fold=[],
+    glass=[("sun", 400, 1300, 800, 1), ("far", 400, 1300, 800, 1), ("sun", 2230, 2870, 1145, 1), ("sun", 1665 + k, 3515 + k, 1500, 0), ("sun", 6790, 7426, 1200, 1), ("rear", 480, 1630, 1000, 0), ("far", 3740 + k, 4376 + k, 860, 0)],
+    note="Everything on one level, fixed table for two at the rear. The bath's own way out is over the shower. Way past the bath 594 mm wide, 6 under our own rule.")
 
 
 def check(v):
@@ -35,7 +35,7 @@ def check(v):
         g = sorted([(z[1], z[2]) for z in v["glass"] if z[0] == s] + ([v["door"], v["hatch"]] if s == "far" else [])); gaps = [n[0] - p[1] for p, n in zip(g, g[1:])]
         if min(gaps) < 300: bad.append(f"wall strip {min(gaps)} on {s} side")
         if v.get("F0", F0) and min(abs(e) for p in g for e in p) < 500: bad.append(f"opening too near the step, {s}")
-        if v.get("L", L) - g[-1][1] < 116: bad.append(f"opening too near the rear corner, {s}")
+        if v.get("L", L) - g[-1][1] < 300: bad.append(f"opening too near the rear corner, {s}")
     clear = {f"{z[0]} {z[1]}": round((z[2] - z[1] - 120) * (z[3] - 120) / 1e6, 3) for z in v["glass"] if z[4]}; bad += [f"way out {k} only {a} m2" for k, a in clear.items() if a < .53]
     bad += [f"way out {z[0]} {z[1]} narrower than 508" for z in v["glass"] if z[4] and z[2] - z[1] - 120 < 508]
     return dict(misses=bad, clear_m2=clear)
@@ -60,12 +60,12 @@ def draw(name, v):
         q = dict(sun=(u, -T, w - u, T), far=(u, W, w - u, T), rear=(L, u, T, w - u))[s]; a.add_patch(Rc(q[:2], q[2], q[3], fc="#bfe8ff", ec="#c0392b" if way else "#1f7ab8", lw=2.4 if way else 1))
         if way: x, y = q[0] + q[2] / 2, q[1] + q[3] / 2; p = dict(sun=(x, -T - 80), far=(x, W + T + 50), rear=(L + T + 50, y))[s]; a.text(*p, "way out", color="#c0392b", fontsize=9, ha="left" if s == "rear" else "center", va="center")
     for (u, w), t in ((v["door"], "front door"), (v["hatch"], "power hatch, outside only")): d = t[0] == "f"; a.add_patch(Rc((u, W), w - u, T, fc="white" if d else "#de7861", ec="#c0392b" if d else "#333", lw=2.4 if d else 1)); a.text((u + w) / 2, W + T + 50, t, ha="center", va="center", fontsize=9, color="#c0392b" if d else "#333")
-    x = L - 526; a.add_patch(Rc((x, 1840), 500, 430, fc="none", ec="#8a4b00", ls=":", lw=1.8)); a.text(L + T + 60, 2080, "diesel box,\nunder the floor", fontsize=8.5, va="center", color="#8a4b00")
-    a.set_title(v.get("title", f"Gooseneck 1.0 m shorter, variant {name}"), loc="left", fontweight="bold"); a.text(F0 - T, -430, v["note"] + "\nTruck at the left, sun side at the bottom. Dashed: folds away. Sketch only: strength and daylight not worked out.", fontsize=9, va="top")
-    a.set_xlim(F0 - 250, L + 650); a.set_ylim(-900, W + 300); a.set_aspect("equal"); a.axis("off"); f.savefig(HERE / (f"{name}.png" if "title" in v else f"variant {name}.png"), dpi=120, facecolor="white", bbox_inches="tight"); plt.close(f)
+    x = v["door"][0] + 2580; a.add_patch(Rc((x, -T - 350), 500, 350, fc="none", ec="#8a4b00", ls=":", lw=1.8)); a.text(x + 250, -T - 175, "diesel cans,\nonly when parked", fontsize=8, ha="center", va="center", color="#8a4b00")
+    a.set_title(v.get("title", f"Gooseneck 1.0 m shorter, variant {name}"), loc="left", fontweight="bold"); a.text(F0 - T, -560, v["note"] + "\nTruck at the left, sun side at the bottom. Dashed: folds away. Sketch only: strength and daylight not worked out.", fontsize=9, va="top")
+    a.set_xlim(F0 - 250, L + 650); a.set_ylim(-1000, W + 300); a.set_aspect("equal"); a.axis("off"); f.savefig(HERE / (f"{name}.png" if "title" in v else f"variant {name}.png"), dpi=120, facecolor="white", bbox_inches="tight"); plt.close(f)
 
 
 if __name__ == "__main__":
-    k_ = 2050
+    k_ = k
     for k, v in V.items(): print(k, check(v)); draw(k, v)
     print("roof, gooseneck", roof(F0, L, (1675, 3545))); print("roof, bumper-pull", roof(0, 7726, (1675 + k_, 3545 + k_)))

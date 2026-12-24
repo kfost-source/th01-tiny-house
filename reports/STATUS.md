@@ -41,11 +41,11 @@
 
 ## Shorter gooseneck and bumper-pull, inside (2026-12-24)
 
-- **Shorter by 1.0 m works,** with a table for two (620 mm each) that is put up for meals. Likely 5,082 kg (11,204 lb), 21 kg inside the 10% rule with four roof panels; six add 28 kg. Heavier screens would use up the rest.
-- **Power equipment and dosing machine no longer stacked** in it and in the bumper-pull sketch. Plan A as merged still has the stack: **do not draw it that way.**
+- **Shorter by 1.0 m works,** with a table for two (620 mm each) that is put up for meals. Likely 5,131 kg (11,312 lb) with four roof panels, 28 kg over the 10% rule; 5,159 kg with six. Screens at 36 kg and chemicals are counted.
+- **Power bay** stands 780 mm from the front door with the hob between, no longer over the dosing machine. Plan A as merged still has the stack: **do not draw it that way.**
 - **New must for every plan:** a bath window as second way out, so a battery fire cannot trap someone.
-- **Faults found in plan A's last additions, not fixed:** low power box, winter fuel can, breaker panel, posts under the power bay, chemical box, bed air duct, screens.
-- **Unproven:** sway, strength, daylight, every way out. The present drawing was changed after its review.
+- **Seven faults of plan A's last additions** have an answer in the shorter plan, not in plan A.
+- **Unproven:** sway, strength of the hung bay, daylight, every way out. Two reviews, 15 and 7 findings; the present drawing was changed after them and only tested.
 - **Files:** `reports/gate-2/interior-short.md`, `interior/short/` (`masses.csv` for the weight study), `tests/test_interior_short.py`.
 
 ## CAD route (2026-12-24)
