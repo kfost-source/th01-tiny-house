@@ -18,7 +18,7 @@ USE = {"new": .8, "aged": .64}                             # share of nominal do
 def load_w(cool, second=0.0):      # load_w(0, q) is the room unit moved to half B
     """W from the battery: strict mode, both fans, room unit on half A, and the garden unit on half B if it runs too."""
     e = Z.ess_half(); k = {a: v * 1000 / 24 / .93 for a, v in Z.SAVER_W["strict"].items()}; m = 1000 / 24 / .93
-    return dict(A=HEAT_W + e["A"] + k["server_and_radio"] + k["valves_fans"] + k["lights_devices"] / 2 + Z.INV["zero_w"] / 2 + cool * m, B=HEAT_W + e["B"] + k["pumps"] + k["lights_devices"] / 2 + k["cooking"] + Z.INV["zero_w"] / 2 + second * m)
+    return dict(A=HEAT_W + e["A"] + Z.EXCHANGER_W + k["controllers_asleep"] / 2 + k["server_and_radio"] + k["valves_fans"] + k["lights_devices"] / 2 + Z.INV["zero_w"] + cool * m, B=HEAT_W + e["B"] + k["controllers_asleep"] / 2 + k["pumps"] + k["lights_devices"] / 2 + k["cooking"] + Z.INV["zero_w"] + second * m)
 
 
 def summer(city):
@@ -93,7 +93,7 @@ def people_only():
 
 
 # W at the battery, ASSUMED unless noted: loads at 24 V over the converter's 0.89. No inverter, server, refrigerator, water valve or pump
-PEOPLE = dict(diesel_heater=Z.DIESEL_W, fresh_air_fans=15 / .89, bed_fan=5 / .89, gas_sensor=2 / .89, small_controllers=22 / .89, alarm_charger_and_sensors=3.5 / .89, escape_lights_radio=6 / .89, monitors=8 / .89, contactor_coils=16.0, standby=15.0)
+PEOPLE = dict(diesel_heater=Z.DIESEL_W, fresh_air_fans=15 / .89, bed_fan=5 / .89, gas_sensor=2 / .89, small_controllers=17 / .89, alarm_charger_and_sensors=3.5 / .89, escape_lights_radio=6 / .89, monitors=8 / .89, contactor_coils=16.0, standby=15.0)
 
 
 if __name__ == "__main__":

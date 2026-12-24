@@ -3,7 +3,7 @@
 ## Unreleased, Concept stage
 
 - Solar safety compared (DEC-024 addition): two inverters stay, all-in-one is lighter but not safer. Arc-detecting controllers preferred under four conditions; the hazard stays open. Heat-wave version of the strict saver mode: `electronics/power/hot.py`, `reports/gate-1/solar-safety.md`.
-- Electrical: an earth-fault device that cuts solar plus and minus, and solar contactors, chosen on paper; measures for harmful failures, wired locks for the diesel heater, water heater and hob, a second 24 V supply. Heat-wave and January battery hours corrected: they are much shorter than first published. About 193 kg.
+- Electrical: an earth-fault device that cuts solar plus and minus, and solar contactors, chosen on paper; measures for harmful failures, wired locks for the diesel heater, water heater and hob, a second 24 V supply. Heat-wave and January battery hours corrected: they are much shorter than first published. About 196 kg.
 - Loose CAD parts: equipment, furniture, panels and the DEC-027 joints (`cad/route/models/equipment.py`, `joints.py`, `reports/gate-2/equipment-cad.md`). The CAD build no longer writes into `cad/`; `--release` does, with Git LFS locks, so it runs in a fresh checkout.
 - Safety review: the backup burner may never restart by itself after a carbon monoxide alarm. Tighter rules for shock, water heater, winter fuel, hitch loading, escape windows and alarms; SAF-42 to SAF-44, HZ-62 to HZ-67; 16 failures added to `safety/fmea.csv`, now 106.
 - First failure analysis of water, power, climate and controls: `safety/fmea.csv`, `reports/gate-3/failure-analysis.md`. SYS-006 and SYS-007 are not met. New hazards HZ-53 to HZ-58, new requirement SAF-41.

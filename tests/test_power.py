@@ -2,7 +2,7 @@
 """Known-answer tests for electronics/power/size.py, by hand sums and by breaking the design on purpose."""
 import copy, sys
 from pathlib import Path
-import pytest
+import json, pytest
 ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT / "electronics/power"))
 import size as S  # noqa: E402
 
@@ -57,7 +57,7 @@ def test_fault_current_by_hand_and_why_the_tie_stays_open():
 
 def test_every_essential_supply_exists_on_both_halves():
     """Only the water valve and pump, the bed-space fan and the refrigerator, which all have a link or second lead to the other half, sit on one half."""
-    assert sorted(l["n"] for l in S.C["loads"] if l["shed"] == 0 and l["half"] != "AB") == sorted(["Drinking-water pump", "Essential: bed-space supply fan", "Refrigerator", "Essential: fresh-air exchanger", "Essential: water, salt and refrigerant sensors"])
+    assert sorted(l["n"] for l in S.C["loads"] if l["shed"] == 0 and l["half"] != "AB") == sorted(["Drinking-water pump", "Essential: bed-space supply fan", "Refrigerator", "Essential: water, salt and refrigerant sensors"])
 
 
 def test_solar_is_shared_between_the_halves():
@@ -106,6 +106,13 @@ def test_people_only_step_in_deep_cold():
     import hot as W
     if not (S.ROOT / "_scratch/weather").exists(): pytest.skip("weather files missing")
     x = W.people_only(); assert x["tanks_drained"]["aged"] == pytest.approx(67, abs=2) and x["tanks_drained_heater_fed_by_both_halves"]["aged"] == pytest.approx(78, abs=2) and x["no_diesel_1000W"]["aged"]["until_switch_h"] < 9
+
+
+def test_winter_strict_mode_by_hand():
+    """Minneapolis, diesel heater, warm ducts: 128 W essentials, 53 W small loads, 47 W for the heater, 11 W duct fan, 5 W frost, 3 W idle: about 247 W, 17.8 kWh in 72 h; aged halves hold 19.3."""
+    if not (S.ROOT / "_scratch/weather").exists(): pytest.skip("weather files missing")
+    x = json.loads((S.ROOT / "electronics/power/results.json").read_text(encoding="utf-8"))["saver"]["strict"]["Minneapolis"]
+    assert x["backup heater, warm ducts"]["january_kwh"] == pytest.approx(17.8, abs=.6) and x["backup heater, warm ducts"]["jan_moved_aged"] == 100 and x["backup heater"]["jan_moved"] < 90
 
 
 def test_solar_panels_per_half_match_the_system_file():

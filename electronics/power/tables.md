@@ -63,7 +63,7 @@
 - days_full: 0.8
 - days_winter: 2.1
 - saver_hours_at_8: 72.3
-- essential_w: 160.4
+- essential_w: 128.2
 - essential_a_w: 52.3
 - essential_b_w: 75.9
 - hours_a_12_to_5pct: 18.5
@@ -116,37 +116,47 @@
 
 ## 72 hours without sun, from full. Energy saver mode
 
-Base load 10.1 kWh/day before the climate machines and frost.
+Base load 10.4 kWh/day before the climate machines and frost.
 
 | City | Heat from | Average January kWh in 72 h | Worst | Halves left alone | 120 V loads moved to the fuller half | Moved, to 10% | Moved, battery aged to 80% | Moved, eight packs | January: halves alone | January: moved | January: moved, aged |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Denver | mini-split | 43 | 64 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
-| Denver | backup heater | 36 | 49 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
-| Minneapolis | mini-split | 56 | 85 | 0% | 0% | 0% | 0% | 1% | 0% | 0% | 0% |
-| Minneapolis | backup heater | 39 | 59 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
-| Seattle | mini-split | 35 | 53 | 0% | 0% | 0% | 0% | 3% | 0% | 0% | 0% |
-| Seattle | backup heater | 34 | 48 | 0% | 0% | 0% | 0% | 2% | 0% | 0% | 0% |
-| Phoenix | mini-split | 35 | 73 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
-| Phoenix | backup heater | 35 | 73 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
-| Atlanta | mini-split | 36 | 60 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
-| Atlanta | backup heater | 35 | 60 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Denver | mini-split | 44 | 64 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Denver | backup heater | 36 | 50 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Denver | backup heater, warm ducts | 35 | 51 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Minneapolis | mini-split | 56 | 86 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Minneapolis | backup heater | 40 | 60 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Minneapolis | backup heater, warm ducts | 35 | 60 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Seattle | mini-split | 36 | 53 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Seattle | backup heater | 34 | 49 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Seattle | backup heater, warm ducts | 35 | 50 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Phoenix | mini-split | 36 | 74 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Phoenix | backup heater | 35 | 74 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Phoenix | backup heater, warm ducts | 36 | 75 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Atlanta | mini-split | 37 | 61 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Atlanta | backup heater | 35 | 61 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Atlanta | backup heater, warm ducts | 36 | 62 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 
 ## 72 hours without sun, from full. Strict saver: no hot shower, no drying or cooling machine, little internet
 
-Base load 5.7 kWh/day before the climate machines and frost.
+Base load 5.8 kWh/day before the climate machines and frost.
 
 | City | Heat from | Average January kWh in 72 h | Worst | Halves left alone | 120 V loads moved to the fuller half | Moved, to 10% | Moved, battery aged to 80% | Moved, eight packs | January: halves alone | January: moved | January: moved, aged |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Denver | mini-split | 33 | 56 | 63% | 76% | 85% | 55% | 93% | 2% | 12% | 0% |
-| Denver | backup heater | 22 | 29 | 96% | 98% | 99% | 73% | 100% | 67% | 83% | 8% |
-| Minneapolis | mini-split | 47 | 78 | 58% | 64% | 71% | 52% | 80% | 0% | 0% | 0% |
-| Minneapolis | backup heater | 25 | 35 | 83% | 85% | 92% | 61% | 98% | 19% | 23% | 0% |
-| Seattle | mini-split | 24 | 44 | 77% | 93% | 99% | 63% | 100% | 17% | 69% | 8% |
-| Seattle | backup heater | 20 | 24 | 100% | 100% | 100% | 73% | 100% | 96% | 97% | 12% |
-| Phoenix | mini-split | 18 | 22 | 100% | 100% | 100% | 91% | 100% | 99% | 100% | 80% |
-| Phoenix | backup heater | 18 | 20 | 100% | 100% | 100% | 93% | 100% | 100% | 100% | 100% |
-| Atlanta | mini-split | 22 | 34 | 89% | 97% | 99% | 80% | 100% | 44% | 76% | 24% |
-| Atlanta | backup heater | 19 | 22 | 100% | 100% | 100% | 94% | 100% | 100% | 100% | 66% |
+| Denver | mini-split | 33 | 56 | 62% | 75% | 85% | 53% | 93% | 1% | 9% | 0% |
+| Denver | backup heater | 18 | 25 | 99% | 100% | 100% | 97% | 100% | 88% | 97% | 69% |
+| Denver | backup heater, warm ducts | 17 | 18 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
+| Minneapolis | mini-split | 47 | 79 | 57% | 64% | 71% | 51% | 80% | 0% | 0% | 0% |
+| Minneapolis | backup heater | 22 | 32 | 89% | 95% | 98% | 85% | 100% | 43% | 68% | 28% |
+| Minneapolis | backup heater, warm ducts | 18 | 18 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
+| Seattle | mini-split | 24 | 45 | 76% | 92% | 99% | 60% | 100% | 17% | 61% | 6% |
+| Seattle | backup heater | 16 | 21 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 97% |
+| Seattle | backup heater, warm ducts | 17 | 18 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
+| Phoenix | mini-split | 19 | 22 | 100% | 100% | 100% | 73% | 100% | 99% | 100% | 73% |
+| Phoenix | backup heater | 15 | 16 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
+| Phoenix | backup heater, warm ducts | 15 | 17 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
+| Atlanta | mini-split | 23 | 35 | 89% | 97% | 99% | 71% | 100% | 42% | 75% | 18% |
+| Atlanta | backup heater | 16 | 18 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
+| Atlanta | backup heater, warm ducts | 16 | 18 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
 
 ## Three years of weather
 
