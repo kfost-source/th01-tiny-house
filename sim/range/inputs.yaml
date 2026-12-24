@@ -1,0 +1,61 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inputs of the towing range study (VT-06). Report: reports/gate-2/towing-range.md
+# Ranges are [low, expected, high]. Every entry has a unit, a label and a source or reason.
+# Body width, body heights and top speed are read from params/th01.yaml, not typed here.
+house:
+  underside:        {value: 0.70, unit: m, label: ASSUMED, basis: "underside of the floor above the road, sim/legal-sizes/sizes.py"}
+  roof_panels:      {value: 0.14, unit: m, label: ASSUMED, basis: "height of the solar panels over the roof, reports/gate-1/legal-three-trailers.md"}
+  outdoor_units:    {value: 0.13, unit: m2, label: CALCULATED, basis: "the part of the two outdoor units that hangs below the floor: 0.84 m wide, 0.153 m high, interior/concepts.yaml. The rest hides in front of the wall"}
+trailers:           # 10%, likely and 90% weight
+  gooseneck, 1.0 m shorter:            {mass: [5217, 5334, 5718], unit: kg, label: CALCULATED, basis: "sim/weight/gooseneck/trailers.txt on branch gate1/weight-gooseneck, chassis in review"}
+  bumper-pull, 8.0 m body, longer tongue: {mass: [5169, 5285, 5659], unit: kg, label: CALCULATED, basis: "same file"}
+drag_factor:        # truck and house together, on the front area of the house. This is the number that matters most
+  first_guess: {value: [0.60, 0.75, 0.95], unit: "-", label: ASSUMED, basis: "judgement before the sum was compared with any test: a sharp box, partly behind a truck. Kept only to show how far off it was"}
+  used:        {value: [0.45, 0.60, 0.80], unit: "-", label: ASSUMED, basis: "changed after the tests. Low: as good as the tall campers in tests. Expected: a third worse, for sharp corners, a flat front and things on the outside. High: near the first guess. To be confirmed by an airflow simulation, then a coast-down"}
+rolling:       {value: [0.008, 0.0095, 0.012], unit: "-", label: ASSUMED, basis: "new light-truck tyres measured 8.3 to 10.4 N/kN on a drum, Smithers for the California Energy Commission, appendix; trailer tyres and real roads not measured"}
+load:          {value: 210, unit: kg, label: ASSUMED, basis: "two people 150, hitch 60, sim/gooseneck/inputs.yaml"}
+reserve:       {value: 0.15, unit: "-", label: ASSUMED, basis: "left in battery or tank on arrival"}
+climb_return:  {value: [0.50, 0.70, 0.80], unit: "-", label: ASSUMED, basis: "share of surplus downhill energy at the wheels that an electric truck puts back in its battery"}
+drivetrain:    {value: 0.92, unit: "-", label: ASSUMED, basis: "engine shaft to wheels; climate load is taken at the shaft"}
+trucks:             # examples only
+  electric:
+    mass:       {value: 4000, unit: kg, label: ASSUMED, basis: "sim/gooseneck/inputs.yaml"}
+    store:      {value: 170, unit: kWh, label: SOURCED, basis: "battery of the electric pickup in cleantechnica.com 2026-02-09, taken as usable (ASSUMED)"}
+    efficiency: {value: [0.82, 0.86, 0.90], unit: "-", label: ASSUMED, basis: "battery to wheels; AAA 2023 test gives about 0.87 on the highway cycle, see check() in range.py"}
+    climate:    {value: 1.5, unit: kW, label: ASSUMED, basis: "from the battery"}
+    climate_cold: {value: 5.0, unit: kW, label: ASSUMED, basis: "cab and battery heating"}
+  diesel:
+    mass:       {value: 3700, unit: kg, label: ASSUMED, basis: "sim/gooseneck/inputs.yaml"}
+    store:      {value: 182, unit: L, label: SOURCED, basis: "48 US gal, Ford 2025 Super Duty with 8 ft box, read in search results; 129 L (34 gal) with the shorter box"}
+    fuel:       {value: 35.9, unit: MJ/L, label: ASSUMED, basis: "handbook value, from memory"}
+    efficiency: {value: [0.31, 0.36, 0.40], unit: "-", label: ASSUMED, basis: "fuel to wheels under load, judgement"}
+    climate:    {value: 1.0, unit: kW, label: ASSUMED, basis: "at the engine shaft"}
+    climate_cold: {value: 0.0, unit: kW, label: ASSUMED, basis: "waste heat"}
+  petrol:
+    mass:       {value: 3500, unit: kg, label: ASSUMED, basis: "judgement, 200 kg lighter engine"}
+    store:      {value: 182, unit: L, label: SOURCED, basis: "as the diesel; 129 L (34 gal) with the shorter box"}
+    fuel:       {value: 31.8, unit: MJ/L, label: ASSUMED, basis: "with 10% ethanol, handbook value, from memory"}
+    efficiency: {value: [0.23, 0.27, 0.31], unit: "-", label: ASSUMED, basis: "fuel to wheels under load, judgement"}
+    climate:    {value: 1.0, unit: kW, label: ASSUMED, basis: "at the engine shaft"}
+    climate_cold: {value: 0.0, unit: kW, label: ASSUMED, basis: "waste heat"}
+cases:
+  temperature:  {value: 20, unit: C, label: ASSUMED, basis: "calm case, sea level"}
+  headwind:     {value: 20, unit: km/h, label: ASSUMED, basis: "task"}
+  cold:         {value: -10, unit: C, label: ASSUMED, basis: "a winter day"}
+  cold_rolling: {value: 1.18, unit: "-", label: ASSUMED, basis: "tyres roll harder in the cold, 0.6% per degree"}
+  cold_store:   {value: 0.90, unit: "-", label: ASSUMED, basis: "battery left at -10 C"}
+  climb:        {value: 10, unit: km, label: ASSUMED, basis: "at 6%"}
+  grade:        {value: 0.06, unit: "-", label: ASSUMED, basis: "task"}
+  hills:        {value: 1000, unit: "m up and down per 100 km", label: ASSUMED, basis: "a hilly trip, all of it at 6%, back at the same height"}
+ordinary_day:       # [low, expected, high], drawn at random with the vehicle's own unknowns
+  headwind:     {value: [0, 5, 20], unit: km/h, label: ASSUMED, basis: "part of the wind that is against the truck"}
+  temperature:  {value: [0, 15, 30], unit: C, label: ASSUMED, basis: "air density only"}
+  hills:        {value: [100, 300, 800], unit: "m up and down per 100 km", label: ASSUMED, basis: "at 6%"}
+published:          # tests others made. front: height and width of the trailer from the road, minus 0.6 m of open space below (ASSUMED)
+  tall camper A:   {use: fit, truck: electric, truck_kg: 4000, trailer_kg: 3629, front: 7.12, speed_mph: 65, temperature: 25, density: 1.18, got: 0.90, unit: mi/kWh, known: "speed, weight (author's estimate), size of the model", guessed: "truck weight, temperature", url: "https://www.theautopian.com/the-2026-chevrolet-silverado-ev-tows-like-a-diesel-truck-but-america-isnt-ready-for-it-yet/"}
+  camper B, 24 ft: {use: fit, truck: electric, truck_kg: 4000, trailer_kg: 2576, front: 6.2, speed_mph: 65, temperature: 4, density: 1.27, got: 0.90, unit: mi/kWh, known: "speed, weight, temperature", guessed: "truck weight, front area", url: "https://cleantechnica.com/2026/02/09/real-world-rv-towing-with-the-silverado-ev/"}
+  camper C, 33 ft: {use: fit, truck: electric, truck_kg: 4050, trailer_kg: 3400, front: 6.6, speed_mph: 60, temperature: 20, density: 1.20, got: 1.05, unit: mi/kWh, known: "speed", guessed: "both weights, front area, temperature", url: "https://www.torquenews.com/17998/his-gmc-sierra-ev-towed-33-foot-camper-375-miles-and-arrived-48-trailer-friendly-charger"}
+  box trailer:     {use: check, truck: petrol, truck_kg: 2550, trailer_kg: 2950, front: 5.68, speed_mph: 75, temperature: 25, density: 0.99, got: 10.2, unit: mpg, known: "speed, weight, size", guessed: "truck weight, air density at 1,480 m", url: "https://tfltruck.com/2025/08/weight-vs-aerodynamics-which-towing-scenario-burns-more-fuel-video/"}
+  camper D, 24 ft: {use: check, truck: diesel, truck_kg: 2600, trailer_kg: 2900, front: 6.2, speed_mph: 55, temperature: 0, density: 1.29, got: 11.0, unit: mpg, known: "weight; 55 mph on the climbs; 10 to 12 mpg", guessed: "truck weight, front area, temperature; hills of 3 to 4% left out", url: "https://pickuptrucktalk.com/2026/02/which-full-size-truck-engine-tows-camper-the-best-diesel-hybrid-v8-turbocharged-v6/"}
+  fifth wheel E, diesel: {use: check, truck: diesel, truck_kg: 3850, trailer_kg: 6196, front: 7.9, speed_mph: 62, temperature: 20, density: 1.15, got: 12.6, unit: mpg, known: "weight; mountains; figure from the truck's screen", guessed: "speed, front area, truck weight", url: "https://pickuptrucktalk.com/2026/12/6-7l-power-stroke-real-world-mpg-what-f-250-and-f-350-owners-get-empty-on-35s-and-towing-a-fifth-wheel/"}
+  fifth wheel E, petrol: {use: check, truck: petrol, truck_kg: 3650, trailer_kg: 6196, front: 7.9, speed_mph: 62, temperature: 20, density: 1.15, got: 9.2, unit: mpg, known: "as above", guessed: "as above", url: "https://pickuptrucktalk.com/2026/12/6-7l-power-stroke-real-world-mpg-what-f-250-and-f-350-owners-get-empty-on-35s-and-towing-a-fifth-wheel/"}
