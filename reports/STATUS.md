@@ -284,8 +284,8 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 ## Owner's handbook, first draft (Gate 3, 2026-12-24)
 
 - **Result:** nine emergency cards and five routines in `handbook/`, one short page each. Every step names its rule in a hidden comment; `NO RULE` marks common advice that no document of this project holds.
-- **Found:** 23 places where a step has no design or two texts disagree, M-33 to M-55 in `interfaces/mismatches.md`. The list now has 55: 34 about safety, 40 open. Worst: no rule for going back in after an alarm, three different times for leaving in deep frost, a blackout that does not say why, no other water after a bad fill.
-- **Unproven:** all of it. A separate reviewer had 20 findings, acted on, corrections not reviewed again. No professional has read it and nobody has tried a card. `tests/test_handbook.py` checks form and sources, not whether a step is right.
+- **Found:** 23 places where a step has no design or two texts disagree, M-33 to M-55 in `interfaces/mismatches.md`. The list now has 55: 34 about safety, 31 open after nine provisional answers put into the cards on the same day (going back in, sealed water, storm, deep frost, blackout lamps, refrigerant leak). The worst had been: no rule for going back in after an alarm, three different times for leaving in deep frost, a blackout that does not say why, no other water after a bad fill. All four now have a provisional answer on paper, none is drawn.
+- **Unproven:** all of it. A separate reviewer had 20 findings on the first version, another 16 on the changed cards; acted on, corrections not reviewed again. No professional has read it and nobody has tried a card. `tests/test_handbook.py` checks form and sources, not whether a step is right.
 - **Next:** owners answer M-33 to M-55; test IT-26 walks through every card; then quick start, list of protections with dates, end-of-life plan.
 
 ## Parts and prices, first list (Gate 3, 2026-12-24)
@@ -296,4 +296,5 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Cost:** about $26,600 for the 33 lines priced in dollars, $3,900 of it for parts that do not fit the need. Trailer, body, windows, wiring, furniture, tax and shipping are not in it.
 - **Unproven:** prices are of one day or older copies; nothing was weighed; several quantities are ASSUMED. Spare parts, replacement times and most substitutes are missing.
 - **Checked** by a separate reviewer, 16 findings, acted on; corrections tested, not reviewed again.
+- **Replacements:** `bom/replacements.md`. Fitting published figures exist for smoke relay, mixing valve, 750 W heater and expansion vessel, each with a condition. **Nothing fitting was found** for the main valve at the tank on this 24 V bus, for a frost valve that surely drains at 3.8 bar, or for 48 V garden lamps at 3.0 µmol/J; there the design has to change.
 - **Next:** owners answer the misfits; look up tanks to order, a 750 W heater, 48 V lamps, breakers and sensors.

@@ -13,6 +13,8 @@
 
 **Too cold to keep the window open and no fan runs: leave.** Card 4.† <!-- M-40 -->
 
+**Going back in:** only if nobody was ill and there was no smoke: when a fan runs again, the reading is normal and the alarm is silent.* Otherwise card 2 or 1: wait for the fire service or a qualified technician. <!-- M-41 -->
+
 **The alarm may come too late:** today it is drawn to sound at 2,500 parts per million, and the rule asks for 2,000.† <!-- M-33, SAF-14 -->
 
 ---

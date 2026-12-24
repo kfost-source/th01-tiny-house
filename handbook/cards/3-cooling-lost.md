@@ -19,6 +19,8 @@ In strong sun that can take only 15 minutes.* <!-- SAF-21, climate -->
 
 **Do not wait inside until night.** In hot places the rooms can pass 40 °C (104 °F).* No room in this house is cooled another way.† <!-- climate, M-31 -->
 
+**Going back in:** when the cause is fixed, the rooms are cool again and the alarms are silent.* <!-- M-41 -->
+
 Forecast above 30 °C (86 °F): never leave a pet, or anyone who cannot walk out alone, in the house. <!-- SAF-21 -->
 
 ---

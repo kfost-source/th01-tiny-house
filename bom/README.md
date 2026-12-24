@@ -38,6 +38,8 @@ A plus means heavier than the design counts. Weights are for all pieces of that 
 | Eyewash (S-05) | Under 1 L, not 15 minutes of rinsing (M-55) |
 | Frost valve (W-04) | Opens at about 4 °C, the design says 3 °C |
 
+What could replace them: [replacements.md](replacements.md).
+
 ## Cost so far
 
 **About $26,600 for the 33 lines with a price in US dollars** (CALCULATED from `parts.csv`, E-04 left out because it replaces E-03). About $3,900 of it is for parts that do not do what the design needs, so it will change. This is not the price of the house. Ten more lines have no price or one in another currency; the 14 solar panels alone are 9,366 Australian dollars. Nothing here covers trailer, body, windows, furniture, wiring, pipes, dosing machine, tools, tax or shipping. Several quantities are ASSUMED and say so. The largest lines are the six batteries ($8,826), the diesel heater ($3,524), the two inverters ($1,885) and the garden lamps ($1,640).
