@@ -2,6 +2,16 @@
 
 **2026-12-24. Stage: Concept. Gate 1 studies are combined, the floor plan is chosen and the chassis is sized and drawn.** Recommendation: get the weight down before detailing anything.
 
+## New direction: gooseneck, 12,500 lb (2026-12-24)
+
+- **Chosen at concept level (DEC-020):** a gooseneck with the bed area over the truck, 8.6 m overall. Likely 5,160 kg (11,376 lb), 9.0% under the new limit, **57 kg short of the 10% rule**, about 170 kg with the drafts for food and power.
+- **Truck:** any truck rated for it; needs 3,100 lb payload, 22,000 lb combined and an 8 ft bed. An electric pickup is no longer a condition.
+- **Way back:** a bumper-pull with an 8.0 m body, 428 kg lighter, less steady.
+- **Hitch load:** 19% planned, never under 17%, 18% before 105 km/h is allowed (provisional, sway study).
+- **Unproven:** brakes that cannot lock, the neck corner, twist and side bending, braking in a turn, legs, way out of the raised part, every weight.
+- **Next:** cut weight, interior layout, sway study, 3D frame model of the neck, then CAD. `params/th01.yaml` and the sections below still describe the 10,000 lb bumper-pull.
+- **Files:** `reports/gate-1/gooseneck.md`, `decisions/DEC-020.md`, `sim/gooseneck/`, `tests/test_gooseneck.py`.
+
 ## Where the design stands
 
 See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8.
@@ -21,12 +31,12 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 ## Open conditions
 
 1. Owner confirms the license table before the first tagged release.
-2. Read NFPA 1192. Ask a fire engineer, a trailer engineer and a housing lawyer; contacting them needs the owner's yes.
+2. Read NFPA 1192. The owner decided on 2026-12-24: design and test in simulation first, contact nobody unless it is absolutely necessary. A licensed review is still needed before anything is built or towed.
 
 ## Next
 
 1. **Owner: may the truck carry the ground panels (133 kg)?** Until then they ride in the house. About 153 kg would still be missing, and the chassis has nothing left to give: see the options in `reports/gate-1/weight-savings.md`.
-2. Chassis: a trailer engineer's review (contact needs the owner's yes), above all the axle tube and the flexible hanger. The questions are in `reports/gate-1/chassis.md`.
+2. Chassis: size the axle tube, the flexible hanger and the neck again for the gooseneck, in simulation.
 3. Confirm the backup heater's listing. Choose foam and fire barrier for the battery box: 34 mm is there for both. The shell study must let the floor carry the frame's sideways shear.
 4. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
 

@@ -73,7 +73,7 @@ def add(d, k, v): d[k] = d.get(k, 0) + v
 def build(case, step=100, water=None, shift=0.0, share=0.5, tube=1.0):
     """Frame with one load case. Masses from the floor plan, each split between the two rails by its place across the house."""
     c = C["cases"][case]; f = Frame(step); S = F["sections"]; r, l = F["rail"], F["leg"]; P = {k: props(v) for k, v in S.items()}; top = F["top"]; full = "jacks" in c
-    bx = K.boxes(K.CHOSEN); wat = {k: x["liters"] for k, x in bx.items() if x.get("liters")} if full else water; bl, run = blocks(wat, K.v("limits", "loaded_mass") + (sum(wat.values()) - K.v("load_budget", "travel_water") if full else 0)); ax = axle_place(blocks()[0], run, TONGUE) + shift; gap = K.C["under_floor"]["gap"]
+    bx = K.boxes(K.CHOSEN); wat = {k: x["liters"] for k, x in bx.items() if x.get("liters")} if full else water; bl, run = blocks(wat, K.v("chassis", "design_mass") + (sum(wat.values()) - K.v("load_budget", "travel_water") if full else 0)); ax = axle_place(blocks()[0], run, TONGUE) + shift; gap = K.C["under_floor"]["gap"]
     yr = r["inside"] + P["C10"]["c"]; zr = top - S["C10"]["d"] / 2; zc = top - S["C5"]["d"] / 2; zl = l["top"] - S["C8"]["d"] / 2; x0, x1 = r["x"]; at = lambda x: (x - x0) / (x1 - x0)
     brk = [ax + a - C["wheel"]["arm"] for a in (-gap / 2, gap / 2)]; cr = {k: dict(q) for k, q in F["cross"].items()}; stops = [at(x) for x in [q["x"] for q in cr.values()] + brk + [l["x"][1]] + list(c.get("jacks", []))]
     rail = {s: f.member("rail", (x0, s * yr, zr), (x1, s * yr, zr), P["C10"], stops) for s in (-1, 1)}

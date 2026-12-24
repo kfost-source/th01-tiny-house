@@ -14,7 +14,7 @@ base = K.items(K.CHOSEN); cg = K.C["cargo"][K.CHOSEN]; m0 = sum(i[0] for i in ba
 def shift(it, share, x): return [*it[:n], *[(m * (1 - share), a, z, l) for m, a, z, l in it[n:len(base)]], *it[len(base):], (270 * share, x, 1.3, .6)]
 
 
-for m in (m0, K.v("limits", "loaded_mass")):
+for m in (m0, K.v("chassis", "design_mass")):
     it = base + ([(m - m0, 5.05, 1.2, 6.1)] if m > m0 else [])                        # filled up to the cap over the floor, as in chassis/frame_loads.py
     for lb in (1090, round(K.v("layout", "tongue_load") * 2.20462)):
         a = axle_for(it, lb / 2.20462 / m)
