@@ -1,10 +1,10 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """The gooseneck interiors: what may be missed is written down here, everything else must pass."""
+import importlib.util
 import sys
 from pathlib import Path
 import pytest
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "interior"))
-import check as K  # noqa: E402
+spec = importlib.util.spec_from_file_location("interior_check", Path(__file__).resolve().parent.parent / "interior/check.py"); K = importlib.util.module_from_spec(spec); sys.modules[spec.name] = K; spec.loader.exec_module(K)      # own name: cad/route has a check.py too
 
 R = {n: K.check(n) for n in K.C["concepts"]}
 
