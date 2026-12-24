@@ -53,6 +53,16 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 - **Files:** `reports/gate-1/electrical.md`, `decisions/DEC-024.md`, `electronics/power/`, `tests/test_power.py`.
 - **Checked:** by a separate reviewer twice, 12 and 8 findings, acted on or stated. The last corrections and the locker study were tested, not reviewed again.
 
+## Water system, concept (2026-12-24)
+
+- **Result (DEC-023):** pump and pressure tank, 15 L heater held at 60 °C, holding tanks, and an open drop through air wherever drinking water meets other water. A test fails if a pipe on the drawing joins the two. Parts fit the present 156 kg. Pipe routes and tank places wait for the new layout.
+- **Shower:** 12 L each. The loop that reuses one person's own water is a later module, locked off until germ tests pass.
+- **Tanks:** keep 200 L, about 3 days. 300 L gives 4.7 days for 25 kg more on the road and 125 kg parked: leave room for it.
+- **Proposed shared numbers, not entered:** `hot_water` 0.9 to 2.2 kWh/day; 20 L a week of old nutrient water.
+- **Not met or not shown:** draining the whole house in one action, automatic flushing of every tap, any leak shut within 60 seconds (SYS-009), full emptying before frost, clean water in the loop.
+- **Files:** `reports/gate-1/water-system.md`, `water/`, `sim/water/`, `tests/test_water.py`.
+- **Checked:** by a separate reviewer, 13 findings, acted on or stated; the corrections were not reviewed again. No physical test.
+
 ## Backup heater and extraction (2026-12-24)
 
 - **Result:** a 3.5 kW diesel air heater in a steel housing under the floor, with its own battery and 5 L of fuel; hood 95 L/s and shower fan 25 L/s straight outdoors. 29 kg in all.
@@ -144,3 +154,23 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 - **Full-size dosing machine (owner's choice):** place it over the axles. In the combined numbers it passes the sway test at 105 km/h with 2.5% of the swing left.
 - **Unproven:** every place, tyre and truck value is assumed. With them varied, 105 km/h does not hold reliably.
 - **Next:** the owner accepted 8.6 m overall length, and `overall_length` and `body_front_x` are set; choose a coupler and lights that fit in the 100 mm left; tyre data; repeat with the real layout.
+
+## Gooseneck sway (2026-12-24, supports DEC-020)
+
+- **Result:** with 19% of the weight planned on the hitch, the 8.6 m gooseneck passes the sway test at 88 km/h, also at 12,500 lb. 17% is a sound lowest share at 88 km/h if at most 100 kg travels over the truck and spare weight stays on the lower floor. 105 km/h is not supported.
+- **Files:** `reports/gate-1/gooseneck-sway.md`, `sim/towing/gooseneck.yaml`, `gooseneck.py`, `gooseneck_gate.py`, `tests/test_gooseneck_sway.py`.
+- **Checked:** two hand models, the old bumper-pull numbers, and a separate reviewer with a model of their own; 7 findings, acted on and tested, not reviewed again.
+- **Unproven:** tyre stiffness, trailer springs, truck and places are assumed. Locked wheels in a turn swing the house out or fold the pair, so brakes need their own study.
+- **Next:** repeat with the real layout and CAD masses. `params/th01.yaml` was not touched.
+
+## Shell joints (2026-12-24, DEC-027)
+
+- **Result:** panels meet foam to foam with glued glass-fibre angles, no metal through the foam. Every chosen joint stays above the room's dew point at -10 °C outdoors in the model. Tightest: floor corner and inverter bay 0.7 °C, skylight corner 0.9 °C.
+- **Still wet:** garden air (70%) on windows, skylight, door, wheel covers and three-way corners; anything tight behind furniture at outer corners.
+- **Floor holds the frame:** glue alone 1.28 at the weak corner, glue and eight bolts per side 1.67, against 1.5. Drawn bumper-pull frame at 4,536 kg only; the gooseneck needs its own check.
+- **For the new floor plan:** wheel covers 42 mm instead of 20, inverter bay wall 50 mm plus 25 mm lining, air gaps behind furniture, garden windows further apart than 120 mm (that strip fails), no opening within 0.5 m of the step corner.
+- **For the neck model:** the side walls may take 58 to 71% of the neck's bending, so they belong in it.
+- **Weight:** angles and glue about 73 kg on the gooseneck, 16 kg over the first allowance. Shared numbers unchanged.
+- **Unproven:** no joint built or tested, the glazed wall in 3D, ageing of glue and foam, most conductivities of window parts.
+- **Checked:** by a separate reviewer, 10 findings, acted on or stated. The corrections were tested, not reviewed again.
+- **Files:** `reports/gate-1/shell-joints.md`, `decisions/DEC-027.md`, `sim/shell-joints/`, `tests/test_shell_joints.py`.
