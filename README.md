@@ -3,7 +3,7 @@
 > **Safety status: Concept. Ideas only. Do not build, live in or tow anything from these files.**
 > Nothing has been built or physically tested, and no licensed engineer, electrician or plumber has reviewed it. See [SAFETY.md](SAFETY.md).
 
-TH-01 is an open design for one towable, highly automated tiny house for two people. It grows food inside, makes and stores its own electricity, reuses some of its water, and must stay under 10,000 lb (4,536 kg) with everything aboard.
+TH-01 is an open design for one towable, highly automated tiny house for two people. It grows food inside, makes and stores its own electricity, reuses some of its water, and must stay under 12,500 lb (5,670 kg) with everything aboard.
 
 **Current stage:** Gate 1, requirements. There are requirements, budgets, a list of problems and first studies. There is a floor plan and a first chassis, but no detailed design yet.
 
@@ -32,6 +32,7 @@ The full list is in [restated brief and gaps](reports/gate-0/restated-brief-and-
 | [safety/](safety/) | Risk register and hazard list |
 | [garden/](garden/) | Crop and nutrient tables, crop optimizer |
 | [sim/](sim/) | Daylight and roof studies, heat, moisture and water model |
+| [water/](water/) | Water system: parts, connections, diagram and the check that keeps drinking water apart |
 | [tests/](tests/) | Tool checks, parameter tests, grow trial plan |
 | [tools/](tools/) | Version lock, privacy check, rebuild script |
 

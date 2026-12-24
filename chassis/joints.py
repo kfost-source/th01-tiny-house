@@ -80,7 +80,7 @@ def shells(names=False):
 
 def tyres():
     """Load on the worst tyre at the cap, and what a wrong hitch height does."""
-    cap = K.v("limits", "loaded_mass"); on = cap - TONGUE; b, r = blocks(); a = axle_place(b, r, TONGUE); g = K.C["under_floor"]["gap"]; per = W["rate"] * g / a / (on * G)          # share moved to one axle per mm of hitch height
+    cap = K.v("chassis", "design_mass"); on = cap - TONGUE; b, r = blocks(); a = axle_place(b, r, TONGUE); g = K.C["under_floor"]["gap"]; per = W["rate"] * g / a / (on * G)          # share moved to one axle per mm of hitch height
     f = lambda s, u: on * s / 2 * (1 + u) * LB; t = W["ratings_lb"]; out = dict(share_per_25_mm_hitch=round(25 * per, 3), hitch_mm_for_60=round(.1 / per)); 
     out["lb"] = {f"{s:.0%} on one axle, sides {u:.0%} apart from equal": round(f(s, u)) for s in (.5, .5 + 25 * per, .6) for u in (0, .05, .1)}; out["use"] = {k: round(f(.6, .1) / v, 2) for k, v in t.items()}; return out
 
