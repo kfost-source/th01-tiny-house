@@ -1,7 +1,7 @@
 gooseneck as drawn, 8.4 m: without chassis 3998 kg (+0). Chassis may weigh 1106 kg for 10%, 1276 for 7%, 1672 for the limit; with 1330 kg of chassis 5328 kg = 11745 lb, margin 6.0%
-      without chassis, 10 to 90%: 3962 to 4164 kg, middle 4063. A chassis that weighs exactly 1040 kg gives even odds of the 10% rule, 939 nine in ten; for the 7%: 1210 and 1109
+      without chassis, 10 to 90%: 3965 to 4166 kg, middle 4065. A chassis that weighs exactly 1038 kg gives even odds of the 10% rule, 937 nine in ten; for the 7%: 1208 and 1107
 bumper-pull, 8.0 m body: without chassis 3933 kg (-65). Chassis may weigh 1170 kg for 10%, 1341 for 7%, 1737 for the limit
-      without chassis, 10 to 90%: 3898 to 4098 kg, middle 3998. A chassis that weighs exactly 1105 kg gives even odds of the 10% rule, 1005 nine in ten; for the 7%: 1275 and 1175
+      without chassis, 10 to 90%: 3901 to 4101 kg, middle 4000. A chassis that weighs exactly 1103 kg gives even odds of the 10% rule, 1002 nine in ten; for the 7%: 1273 and 1173
       one shell for two                                -9.9
       stairs                                          -26.0
       deck guard                                       -8.0
@@ -16,7 +16,7 @@ bumper-pull, 8.0 m body: without chassis 3933 kg (-65). Chassis may weigh 1170 k
       bed base                                         +5.0
       front covers for outdoor units                   +3.0
 gooseneck 1.0 m shorter, no table end: without chassis 3857 kg (-140). Chassis may weigh 1246 kg for 10%, 1416 for 7%, 1813 for the limit; with 1305 kg of chassis 5162 kg = 11380 lb, margin 9.0%
-      without chassis, 10 to 90%: 3824 to 4022 kg, middle 3923. A chassis that weighs exactly 1180 kg gives even odds of the 10% rule, 1081 nine in ten; for the 7%: 1350 and 1251
+      without chassis, 10 to 90%: 3826 to 4024 kg, middle 3925. A chassis that weighs exactly 1178 kg gives even odds of the 10% rule, 1079 nine in ten; for the 7%: 1348 and 1249
       shell                                          -116.6
       finishes                                        -10.1
       wiring and ducts                                -10.7
@@ -28,7 +28,7 @@ gooseneck 1.0 m shorter, no table end: without chassis 3857 kg (-140). Chassis m
       wiring that does not get shorter                 +4.0
       fold-down table and two stools, layout sketch   +12.0
 the same, and its sun window is lost too: without chassis 3816 kg (-181). Chassis may weigh 1287 kg for 10%, 1457 for 7%, 1854 for the limit; with 1305 kg of chassis 5121 kg = 11291 lb, margin 9.7%
-      without chassis, 10 to 90%: 3784 to 3980 kg, middle 3882. A chassis that weighs exactly 1221 kg gives even odds of the 10% rule, 1123 nine in ten; for the 7%: 1391 and 1293
+      without chassis, 10 to 90%: 3786 to 3983 kg, middle 3884. A chassis that weighs exactly 1219 kg gives even odds of the 10% rule, 1120 nine in ten; for the 7%: 1389 and 1290
       shell                                          -116.6
       finishes                                        -10.1
       wiring and ducts                                -10.7

@@ -29,14 +29,22 @@ def kg(it): return sum(i[0] for i in it)
 def hitch(it, ax): p = props(it, ax); return p["tongue"] / p["m"]
 
 
+def ranges(rows, chassis, reserve=True):
+    """Every part that varies on its own: name -> (low, likely, high). A triangle each."""
+    W = yaml.safe_load((ROOT / "sim/weight/savings.yaml").read_text(encoding="utf-8")); drop = [s for f in D["firm"].values() for s in f["instead_of"]]; names = {id(p): k for q in (ADD, D["food"], D["save"]) for k, p in q.items()}
+    q = {f"{k}: {n}": x for k, f in D["firm"].items() for n, x in f["ranges"].items()} | {"trailer extras": [line("trailer_extras") * x for x in (.6, 1, 1.5)]} | W["unstudied"]
+    if chassis: q |= {"chassis": chassis} | ({"frame reserve": D["frame_reserve"]} if reserve else {})
+    q |= {c["name"]: c["new"] for c in W["changes"] if c["kind"] == "count" and not c["name"].startswith(tuple(drop))}
+    q |= {u["item"]: [float(u[k]) for k in ("low_kg", "likely_kg", "high_kg")] for u in csv.DictReader((ROOT / "layout/uncounted.csv").open(encoding="utf-8")) if not u["item"].startswith(("Vacuum", *drop))}
+    return q | {names[id(p)]: p["kg"] for p in rows}
+
+
 def odds(rows, chassis, shift=0, n=200_000, reserve=True):
     """Share of draws inside the 10% rule, the 7% of the next gate and the limit: every part varies on its own (triangles), and one shared error moves the whole empty house. chassis None: the house without it."""
-    r = np.random.default_rng(1); W = yaml.safe_load((ROOT / "sim/weight/savings.yaml").read_text(encoding="utf-8")); mid = kg(items(rows)) + shift - (0 if chassis else D["targets"]["chassis"]); tot = np.full(n, mid); drop = [s for f in D["firm"].values() for s in f["instead_of"]]
+    r = np.random.default_rng(1); mid = kg(items(rows)) + shift - (0 if chassis else D["targets"]["chassis"]); tot = np.full(n, mid)
     draw = lambda a, m, b: np.zeros(n) if a == b else triang.ppf(r.random(n), (m - a) / (b - a), a, b - a) - m
-    q = [x for f in D["firm"].values() for x in f["ranges"].values()] + [[line("trailer_extras") * x for x in (.6, 1, 1.5)], *W["unstudied"].values()] + ([chassis] + [D["frame_reserve"]] * reserve if chassis else [])
-    q += [c["new"] for c in W["changes"] if c["kind"] == "count" and not c["name"].startswith(tuple(drop))] + [[float(u[k]) for k in ("low_kg", "likely_kg", "high_kg")] for u in csv.DictReader((ROOT / "layout/uncounted.csv").open(encoding="utf-8")) if not u["item"].startswith(("Vacuum", *drop))] + [p["kg"] for p in rows]
     if chassis: tot += chassis[1] - max(D["targets"]["chassis"], line("chassis"))
-    for x in q: tot += draw(*x)
+    for x in ranges(rows, chassis, reserve).values(): tot += draw(*x)
     tot += r.standard_normal(n) * D["shared"] * mid; return dict(likely=mid, p10=float(np.quantile(tot, .1)), p50=float(np.quantile(tot, .5)), p90=float(np.quantile(tot, .9)), rule=float((tot <= GOAL).mean()), next=float((tot <= CAP * .93).mean()), limit=float((tot <= CAP).mean()))
 
 

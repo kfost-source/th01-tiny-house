@@ -1,0 +1,87 @@
+64 items, likely 5368 kg, mean 5469, 10 to 90% about 331 kg wide; goal 5103, limit 5670
+share of the spread: chassis 45%, one error common to all weights (1.5%, ASSUMED) 39%, the other 63 items 16%
+   item                                              owner                  low  likely  high  share  narrows  leans
+ 1 chassis                                           trailer               1250    1370  1540  45.1%  85.7 kg  +19.8
+ 2 trailer extras                                    interior and shell      86     143   214   4.1%   6.9 kg   +4.8
+     chemical box                                    interior and shell       1       2     3   one guess with the row above
+     winter fuel can                                 interior and shell       1       1     2   one guess with the row above
+     rear guard and tape                             interior and shell      21      35    52   one guess with the row above
+     lining, wiring, heating of deck                 interior and shell      12      20    30   one guess with the row above
+     stiffer shell at the step                       interior and shell      15      25    38   one guess with the row above
+     second way out, beyond its ladder               interior and shell       7      11    16   one guess with the row above
+     second ladder at the deck                       interior and shell       2       4     6   one guess with the row above
+     ladder at the bench window                      interior and shell       2       4     6   one guess with the row above
+     handrail, blinds, curtain                       interior and shell       4       6     9   one guess with the row above
+     screens closed by hand                          interior and shell       6      10    15   one guess with the row above
+     air duct and grilles at the bed                 interior and shell       2       3     4   one guess with the row above
+     hand vent in the front door                     interior and shell       1       1     2   one guess with the row above
+     frame under the power bay                       interior and shell       7      12    18   one guess with the row above
+     patches at rear window and hatch                interior and shell       5       9    14   one guess with the row above
+ 3 trays, shelves, lamps, racks                      garden                 115     146   191   1.4%   2.4 kg   +5.0
+ 4 other furniture, stairs, inner walls, power bay   interior               149     179   219   1.2%   2.0 kg   +3.3
+ 5 glue and resin                                    shell                   35      58    90   0.8%   1.3 kg   +3.0
+ 6 frames round openings                             shell                   50      71   100   0.6%   1.0 kg   +2.7
+ 7 hard points, plates, sealant, trim                shell                   29      47    76   0.6%   0.9 kg   +3.7
+ 8 extra neck steel if the shell may not help        trailer                  0       0    40   0.5%   0.9 kg  +13.3
+ 9 cables, fuses, boxes, rack                        electrical              88     108   134   0.5%   0.9 kg   +2.0
+10 interior parts nobody has listed                  interior                 0      20    45   0.5%   0.8 kg   +1.7
+11 window glass                                      shell                  171     196   215   0.5%   0.8 kg   -1.6
+12 skins and foam                                    shell                  782     803   824   0.4%   0.7 kg   +0.0
+13 fire barrier                                      electrical              10      25    50   0.4%   0.7 kg   +3.3
+14 coatings, ceiling felt, trim, lamps               interior                30      45    65   0.3%   0.5 kg   +1.7
+15 wet root media                                    garden                  20      35    55   0.3%   0.5 kg   +1.7
+16 tanks, pumps, pipes, filters, heater              water                  124     143   159   0.3%   0.5 kg   -1.0
+17 bathroom: shower, basin, toilet, fan              interior                60      74    95   0.3%   0.5 kg   +2.3
+18 ground panels with backing                        electrical             100     110   130   0.2%   0.4 kg   +3.3
+19 window frames, hinges, locks                      shell                   34      48    64   0.2%   0.4 kg   +0.7
+20 battery box                                       electrical              30      45    60   0.2%   0.4 kg   +0.0
+21 ducts, fans, air exchanger, mounts                climate                 43      56    72   0.2%   0.3 kg   +1.0
+22 garden panes and rails                            garden                  18      30    45   0.2%   0.3 kg   +1.0
+23 dosing machine base and road mounts               garden                  10      20    35   0.2%   0.3 kg   +1.7
+24 controls and network                              controls                25      35    50   0.2%   0.3 kg   +1.7
+25 house tie-downs                                   trailer                 10      20    35   0.2%   0.3 kg   +1.7
+26 edge angles and corner glue                       shell                   64      73    89   0.2%   0.3 kg   +3.3
+27 kitchen board                                     interior                23      33    47   0.1%   0.2 kg   +1.3
+28 ground panel anchors and straps                   electrical               8      15    30   0.1%   0.2 kg   +2.7
+29 wet media in shelves and at the vines             garden                   3      10    25   0.1%   0.2 kg   +2.7
+30 night shutters                                    climate                 20      32    40   0.1%   0.2 kg   -1.3
+31 roof panels and mounts                            electrical              74      84    94   0.1%   0.2 kg   +0.0
+32 outside finish                                    shell                   13      22    31   0.1%   0.1 kg   +0.0
+33 diesel heater with 5 L of fuel                    climate                 19      26    36   0.1%   0.1 kg   +1.0
+34 living plants                                     garden                   8      15    25   0.1%   0.1 kg   +1.0
+35 alarms and extinguishers                          controls                20      25    35   0.1%   0.1 kg   +1.7
+36 worktop, sink, hob, hood, slides                  interior                29      35    44   0.1%   0.1 kg   +1.0
+37 battery box heating and stone guard               electrical               5      12    20   0.1%   0.1 kg   +0.3
+38 heated covers for two tanks                       water                    5      12    20   0.1%   0.1 kg   +0.3
+39 side walls of the dosing machine bay              garden                   5      12    20   0.1%   0.1 kg   +0.3
+40 skylight glass                                    shell                   48      56    62   0.0%   0.1 kg   -0.7
+41 wheel covers, frames and 42 mm of foam            shell                   12      16    25   0.0%   0.1 kg   +1.7
+42 second mushrooms                                  garden                   6      10    18   0.0%   0.1 kg   +1.3
+43 outside storage for the ground panels             electrical               3       8    15   0.0%   0.1 kg   +0.7
+44 water left in channels and pipes                  garden                   3       8    15   0.0%   0.1 kg   +0.7
+45 front door                                        interior                22      28    34   0.0%   0.1 kg   +0.0
+46 outside doors for battery and inverter bay        electrical               4       8    15   0.0%   0.1 kg   +1.0
+47 bed                                               interior                24      28    34   0.0%   0.0 kg   +0.7
+48 fridge                                            interior                23      27    31   0.0%   0.0 kg   +0.0
+49 drip barrier and pipe insulation                  water                    2       6    10   0.0%   0.0 kg   +0.0
+50 two climate units                                 climate                 67      70    74   0.0%   0.0 kg   +0.3
+51 privacy blinds beyond the counted ones            interior                 0       0     6   0.0%   0.0 kg   +2.0
+52 dosing machine parts chosen in December           garden                   2       5     8   0.0%   0.0 kg   +0.0
+53 dehumidifier                                      climate                 24      25    29   0.0%   0.0 kg   +1.0
+54 floor covering                                    interior                21      23    26   0.0%   0.0 kg   +0.3
+55 inverters, controllers, chargers, converters      electrical              48      50    53   0.0%   0.0 kg   +0.3
+56 doublers at the step and skylight curb            shell                    3       4     7   0.0%   0.0 kg   +0.7
+57 ladder at the bed window                          interior                 2       4     6   0.0%   0.0 kg   +0.0
+58 baffle in the drinking tank                       water                    1       3     5   0.0%   0.0 kg   +0.0
+59 tank and pump for caught water                    water                    2       4     6   0.0%   0.0 kg   +0.0
+60 kitchen duct, wall caps, flaps                    interior                 2       3     5   0.0%   0.0 kg   +0.2
+61 battery packs                                     electrical             271     271   271   0.0%   0.0 kg   +0.0
+62 water on the road                                 water                   45      45    45   0.0%   0.0 kg   +0.0
+63 dosing machine                                    garden                 162     162   162   0.0%   0.0 kg   +0.0
+64 belongings                                        Kurt                   270     270   270   0.0%   0.0 kg   +0.0
+the first 10 together: range 331 to 221 kg wide; without the chassis among them 314. Lean of the 10: +59 kg
+everything known, the common error gone too: 0; only the common error left: 206 kg wide
+known as SOURCED: 656 kg
+known as CALCULATED: 2620 kg
+known as ASSUMED: 1412 kg
+known as a rule: 315 kg

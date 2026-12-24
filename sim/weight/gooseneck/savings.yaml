@@ -47,13 +47,18 @@ firm:                                                  # firmer weights, 2026-12
   windows and door:
     shift: 32.5                                        # 7 m2 of windows 24.5 to 28, 2 m2 of skylight 24 to 28 kg/m2
     instead_of: [Windows and door]
-    ranges: {window glass: [-24.5, 0, 19.6], skylight glass: [-8, 0, 6], window frames: [-14, 0, 16], door: [-6, 0, 6]}                             # the blind has its range in the saving
+    ranges: {window glass: [-24.5, 0, 19.6], skylight glass: [-8, 0, 6], window frames: [-14, 0, 16], door: [-6, 0, 6], night shutters: [-12, 0, 8]}
     label: "glass CALCULATED from SOURCED build-ups: a FINEO 8 with one more 3 mm pane is 11.3 mm thick, 28 kg/m2; laminated on both sides (Safety 6) 13.1 mm, 31. 24.5 needs a 3 + 3 mm vacuum pane with one 3 mm pane, not found in a catalogue. Door SOURCED: Lippert lists 42 lb for a 24 x 68 in unit and 68 lb shipping weight for 24 x 72. Frames ASSUMED: no maker's weight found"
   interior parts:
     shift: 7                                           # floor covering 8 m2 at 2.9 instead of 2.0 kg/m2
     instead_of: [Interior]
     ranges: {kitchen board: [-10, 0, 14], other board furniture: [-30, 0, 40], floor covering: [-2, 0, 3], other finishes and lamps: [-15, 0, 20], fridge: [-4, 0, 4], "sink, hob, hood, slides": [-6, 0, 9], bed: [-4, 0, 6], parts not listed: [-20, 0, 25]}
     label: "2 mm vinyl sheet SOURCED: Altro Marine 20 2.8, Tarkett Primo Premium 2.9, Gerflor Streamo 3.1 to 3.3 kg/m2. Board counted at 5.1 kg/m2 lies between SOURCED foam-core board (Voehringer Airply XPS 15 mm, 10.6 kg for 3.05 m2 = 3.5) and poplar ply with laminate (Reimo, 7.2). Two-ring hob SOURCED 13 to 14 lb, foam mattress 152 x 190 x 15 cm 38 to 44 lb, 130 L fridges 23 to 31 kg. The rest ASSUMED: not designed"
+  ground panels:
+    shift: 0
+    instead_of: []
+    ranges: {eight panels with backing: [-10, 0, 20]}
+    label: "panels SOURCED 7.3 kg each, backing ASSUMED; range of the DEC-016 study, 100 to 130 kg, which the odds had left out until 2026-12-24"
   climate machines:
     shift: 0
     instead_of: [Climate machines]

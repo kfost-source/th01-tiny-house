@@ -40,12 +40,12 @@ then also: 1 m2 less glass, far side and rear                   5222 kg =  11511
 then also: 30 kg fewer belongings                               5192 kg =  11445 lb,   -88 kg to the 10% rule, margin 8.4%
 
 odds: every part on its own plus one shared error
-   nothing taken out, old range, trailer study: 10 to 90% 5258 to 5612, middle 5430 kg; 10% rule 1%, 7% 12%, limit 96%
-   nothing taken out, reworked frame, before its second review: 10 to 90% 5366 to 5652, middle 5507 kg; 10% rule 0%, 7% 2%, limit 93%
-   chosen, old range, trailer study: 10 to 90% 5185 to 5539, middle 5357 kg; 10% rule 3%, 7% 27%, limit 99%
-   chosen, reworked frame, before its second review: 10 to 90% 5293 to 5579, middle 5434 kg; 10% rule 0%, 7% 7%, limit 98%
-   chosen and all candidates, old range, trailer study: 10 to 90% 5053 to 5403, middle 5223 kg; 10% rule 19%, 7% 64%, limit 100%
-   chosen and all candidates, reworked frame, before its second review: 10 to 90% 5161 to 5442, middle 5300 kg; 10% rule 3%, 7% 40%, limit 100%
+   nothing taken out, old range, trailer study: 10 to 90% 5261 to 5615, middle 5433 kg; 10% rule 1%, 7% 12%, limit 95%
+   nothing taken out, reworked frame, before its second review: 10 to 90% 5368 to 5655, middle 5510 kg; 10% rule 0%, 7% 2%, limit 92%
+   chosen, old range, trailer study: 10 to 90% 5186 to 5540, middle 5359 kg; 10% rule 3%, 7% 27%, limit 99%
+   chosen, reworked frame, before its second review: 10 to 90% 5294 to 5580, middle 5436 kg; 10% rule 0%, 7% 7%, limit 98%
+   chosen and all candidates, old range, trailer study: 10 to 90% 5055 to 5405, middle 5225 kg; 10% rule 18%, 7% 63%, limit 100%
+   chosen and all candidates, reworked frame, before its second review: 10 to 90% 5163 to 5444, middle 5302 kg; 10% rule 3%, 7% 40%, limit 100%
 
 chosen: hitch 19.2% at 5.83 m, axles for 19% 5.81 m, for 21 to 17% 5.98 to 5.66 m
 axles at 5.81 m, sway from the flat model
