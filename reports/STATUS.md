@@ -20,6 +20,14 @@ First work session. The project folder, parameter file, requirements, budgets ch
 - The shared tool loader stops CalculiX and OpenCourant from starting. The way round it is in the tool check.
 - Every yield, mass and energy figure is still an assumption. Several web figures come from search summaries, not from opened datasheets.
 
+## Gate 1, job 3: wall core and shell mass (2026-12-24)
+
+- **Chosen (DEC-005):** XPS foam walls and floor, PVC foam roof, thin glass-epoxy skins. It meets the heat target on foam sheet values.
+- **Shell 986 kg expected, 904 to 1,110 kg,** against a 930 kg budget. Margin 8.1% with the current dosing machine (fails the 10% rule), 10.9% with the small one.
+- **Unproven:** skin thickness, glue, fatigue, cold bridges. A rule that demands gypsum board over foam would add 280 to 370 kg.
+- **Files:** `sim/wall-core/`. Parameter changes are proposed there, not made.
+- **Next:** legal answer on fire lining, skin dent tests, cold-bridge model.
+
 ## Conditions for Gate 1
 
 1. Owner answers DEC-002 (dosing machine).
