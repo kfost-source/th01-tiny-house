@@ -1,0 +1,49 @@
+{
+ "deck_wall_depth_mm": 1638.2,
+ "underside_of_deck_above_road_mm": 1760.8,
+ "skin_buckles_on_XPS_at_MPa": 51.706432560765194,
+ "doublers_kg": 2.432000000000001,
+ "walls alone": {
+  "share_of_neck_moment": 0.5772616167062418,
+  "corner_pull_at_3g_MPa": 50.23642313277354,
+  "pull_safety": 2.985881371441473,
+  "corner_press_at_1g_rebound_MPa": 16.74547437759118,
+  "press_safety": 3.0877854753376726,
+  "pull_safety_with_2mm_doublers": 8.95764411432442
+ },
+ "walls with roof and floor": {
+  "share_of_neck_moment": 0.7102789593954513,
+  "corner_pull_at_3g_MPa": 12.996035969887906,
+  "pull_safety": 11.541980981551083,
+  "corner_press_at_1g_rebound_MPa": 4.332011989962635,
+  "press_safety": 11.935893224804111,
+  "pull_safety_with_2mm_doublers": 34.62594294465325
+ },
+ "weight": {
+  "kg_per_m": {
+   "floor": 1.4110719999999999,
+   "roof": 1.1096199999999998,
+   "corner": 1.15777,
+   "step": 0.8320000000000001
+  },
+  "metres": {
+   "present_body": {
+    "floor": 18.240000000000002,
+    "roof": 18.240000000000002,
+    "corner": 10.8,
+    "step": 0
+   },
+   "gooseneck": {
+    "floor": 24.46,
+    "roof": 22.04,
+    "corner": 10.8024,
+    "step": 2.42
+   }
+  },
+  "kg": {
+   "present_body": 58.48133808,
+   "gooseneck": 73.490980568
+  },
+  "wall_study_allowed_for_the_same_edges_kg": 56.736
+ }
+}
