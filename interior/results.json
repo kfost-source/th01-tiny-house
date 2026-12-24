@@ -1,0 +1,513 @@
+{
+ "A Rear window": {
+  "length": 5676,
+  "wheel_zone": [
+   2333,
+   4453
+  ],
+  "cut_around_wheels": [
+   "kitchen",
+   "side wall 1"
+  ],
+  "ways_mm": {
+   "door to eat": 720,
+   "door to cook": 780,
+   "door to bath": 700,
+   "door to stairs": 720
+  },
+  "deck_way_mm": 560,
+  "aisle_mm": {
+   "narrowest": 700,
+   "metres_where_two_can_pass": 1.8,
+   "metres": 3.6
+  },
+  "free_in_front_mm": {
+   "cleaning, mushrooms": 1546,
+   "root trays, vines above": 786,
+   "stacked shelves": 986,
+   "kitchen": 786,
+   "dosing machine": 976
+  },
+  "stairs": {
+   "riser": 213,
+   "riser_range": [
+    203,
+    223
+   ],
+   "tread": 240,
+   "width": 508,
+   "headroom_on_each_step": [
+    2227,
+    2015,
+    1802,
+    1590
+   ]
+  },
+  "bed": {
+   "size": [
+    2030,
+    1530
+   ],
+   "headroom_over_mattress": 1177
+  },
+  "toilet": {
+   "centre_to_side": 381,
+   "front": 540
+  },
+  "escape": {
+   "deck": {
+    "width": 780,
+    "height": 680,
+    "sill": 387,
+    "drop_m": 2.29
+   },
+   "room": {
+    "width": 656,
+    "height": 1175,
+    "sill": 940,
+    "drop_m": 1.78
+   },
+   "deck second": {
+    "width": 780,
+    "height": 680,
+    "sill": 387,
+    "drop_m": 2.29
+   }
+  },
+  "machine_can_leave": true,
+  "glass_m2": {
+   "sun": 4.5,
+   "other": 2.48,
+   "sky": 2.0
+  },
+  "growing_m2": {
+   "sun_wall": 2.09,
+   "root_trays": 1.5,
+   "shelves": 2.0,
+   "microgreens": 0.5
+  },
+  "power_bay": {
+   "inside": [
+    957,
+    520,
+    980
+   ],
+   "opening": [
+    880,
+    900
+   ],
+   "opening_above_road_m": [
+    2.29,
+    3.19
+   ],
+   "over_the_machine": 145,
+   "strip_to_window": 650
+  },
+  "roof": {
+   "panels_drawn": 6,
+   "to_roof_edge_mm": 27,
+   "misses": []
+  },
+  "floor_m2": 17.4,
+  "garden_floor_share": 0.136,
+  "storage_m3": 1.93,
+  "seen_from": {
+   "bench at the window": {
+    "area_m2": 6.1,
+    "longest_m": 7.8,
+    "windows": 4,
+    "garden": true
+   },
+   "bench facing the garden": {
+    "area_m2": 3.1,
+    "longest_m": 3.2,
+    "windows": 3,
+    "garden": true
+   },
+   "pillow": {
+    "area_m2": 4.7,
+    "longest_m": 5.5,
+    "windows": 2,
+    "garden": false
+   }
+  },
+  "seats": 4,
+  "walk_m": {
+   "bed to bath": 2.1,
+   "kitchen to table": 2.3
+  },
+  "steps_climbed": {
+   "bed to bath": 5,
+   "kitchen to table": 0
+  },
+  "weight": {
+   "kg": 5244,
+   "over_the_truck_kg": 112,
+   "lb": 11561,
+   "margin": 0.075,
+   "room_to_10pct_kg": -141,
+   "interior_kg": 383,
+   "hitch_lb_as_planned": 2197,
+   "axle_for_19pct": 3393,
+   "axle_for_17_to_21pct": [
+    3238,
+    3557
+   ],
+   "share_at_planned_axle": 0.19,
+   "parked_full_kg": 5789,
+   "side_mm_to_curb": -14,
+   "height_m": 1.59,
+   "kg_heavy_chassis": 5530
+  },
+  "score": 3.48,
+  "misses": [
+   "stair headroom 1590 mm, 1880 asked",
+   "141 kg over the 10% margin"
+  ]
+ },
+ "B Front room": {
+  "length": 5676,
+  "wheel_zone": [
+   2333,
+   4453
+  ],
+  "cut_around_wheels": [
+   "kitchen",
+   "side wall 1",
+   "bath wall 1",
+   "bath wall 2"
+  ],
+  "ways_mm": {
+   "door to eat": 840,
+   "door to cook": 780,
+   "door to bath": 620,
+   "door to stairs": 820
+  },
+  "deck_way_mm": 560,
+  "aisle_mm": {
+   "narrowest": 720,
+   "metres_where_two_can_pass": 1.8,
+   "metres": 3.5
+  },
+  "free_in_front_mm": {
+   "root trays, vines above": 726,
+   "stacked shelves": 986,
+   "kitchen": 786,
+   "dosing machine": 726,
+   "cleaning, mushrooms": 666
+  },
+  "stairs": {
+   "riser": 213,
+   "riser_range": [
+    203,
+    223
+   ],
+   "tread": 240,
+   "width": 550,
+   "headroom_on_each_step": [
+    2227,
+    2015,
+    1802,
+    1590
+   ]
+  },
+  "bed": {
+   "size": [
+    2030,
+    1530
+   ],
+   "headroom_over_mattress": 1177
+  },
+  "toilet": {
+   "centre_to_side": 410,
+   "front": 606
+  },
+  "escape": {
+   "deck": {
+    "width": 780,
+    "height": 680,
+    "sill": 387,
+    "drop_m": 2.29
+   },
+   "room": {
+    "width": 580,
+    "height": 650,
+    "sill": 1060,
+    "drop_m": 1.9
+   }
+  },
+  "machine_can_leave": true,
+  "glass_m2": {
+   "sun": 4.25,
+   "other": 2.5,
+   "sky": 2.0
+  },
+  "growing_m2": {
+   "sun_wall": 2.09,
+   "root_trays": 1.5,
+   "shelves": 2.0,
+   "microgreens": 0.5
+  },
+  "power_bay": {
+   "inside": [
+    957,
+    520,
+    980
+   ],
+   "opening": [
+    880,
+    900
+   ],
+   "opening_above_road_m": [
+    2.29,
+    3.19
+   ],
+   "over_the_machine": 145,
+   "strip_to_window": 180
+  },
+  "roof": {
+   "panels_drawn": 6,
+   "to_roof_edge_mm": 27,
+   "misses": [
+    "sun 2 on skylight"
+   ]
+  },
+  "floor_m2": 17.4,
+  "garden_floor_share": 0.136,
+  "storage_m3": 1.48,
+  "seen_from": {
+   "front bench": {
+    "area_m2": 7.1,
+    "longest_m": 5.4,
+    "windows": 5,
+    "garden": true
+   },
+   "sun bench": {
+    "area_m2": 7.5,
+    "longest_m": 4.9,
+    "windows": 5,
+    "garden": true
+   },
+   "pillow": {
+    "area_m2": 6.1,
+    "longest_m": 8.0,
+    "windows": 4,
+    "garden": false
+   }
+  },
+  "seats": 4,
+  "walk_m": {
+   "bed to bath": 5.0,
+   "kitchen to table": 1.3
+  },
+  "steps_climbed": {
+   "bed to bath": 5,
+   "kitchen to table": 0
+  },
+  "weight": {
+   "kg": 5223,
+   "over_the_truck_kg": 112,
+   "lb": 11514,
+   "margin": 0.079,
+   "room_to_10pct_kg": -120,
+   "interior_kg": 363,
+   "hitch_lb_as_planned": 2188,
+   "axle_for_19pct": 3308,
+   "axle_for_17_to_21pct": [
+    3155,
+    3470
+   ],
+   "share_at_planned_axle": 0.2,
+   "parked_full_kg": 5768,
+   "side_mm_to_curb": -13,
+   "height_m": 1.59,
+   "kg_heavy_chassis": 5509
+  },
+  "score": 3.02,
+  "misses": [
+   "stair headroom 1590 mm, 1880 asked",
+   "escape window at the room too small or high",
+   "sun glass 4.25 m2",
+   "power bay door too near an opening",
+   "120 kg over the 10% margin"
+  ]
+ },
+ "C Sky room": {
+  "length": 6016,
+  "wheel_zone": [
+   2333,
+   4453
+  ],
+  "cut_around_wheels": [
+   "kitchen",
+   "side wall 1"
+  ],
+  "ways_mm": {
+   "door to cook": 780,
+   "door to sleep": 720,
+   "door to bath": 700,
+   "door to stairs": 720
+  },
+  "deck_way_mm": 940,
+  "aisle_mm": {
+   "narrowest": 700,
+   "metres_where_two_can_pass": 1.9,
+   "metres": 3.7
+  },
+  "free_in_front_mm": {
+   "cleaning, mushrooms": 1546,
+   "root trays, vines above": 786,
+   "stacked shelves": 986,
+   "kitchen": 786,
+   "dosing machine": 986
+  },
+  "stairs": {
+   "riser": 213,
+   "riser_range": [
+    203,
+    223
+   ],
+   "tread": 240,
+   "width": 508,
+   "headroom_on_each_step": [
+    2227,
+    2015,
+    1802,
+    1590
+   ]
+  },
+  "bed": {
+   "size": [
+    1336,
+    2146
+   ],
+   "headroom_over_mattress": 1840
+  },
+  "toilet": {
+   "centre_to_side": 381,
+   "front": 540
+  },
+  "escape": {
+   "deck": {
+    "width": 780,
+    "height": 680,
+    "sill": 387,
+    "drop_m": 2.29
+   },
+   "room": {
+    "width": 1030,
+    "height": 780,
+    "sill": 1010,
+    "drop_m": 1.85
+   }
+  },
+  "machine_can_leave": true,
+  "glass_m2": {
+   "sun": 4.5,
+   "other": 2.45,
+   "sky": 2.0
+  },
+  "growing_m2": {
+   "sun_wall": 2.09,
+   "root_trays": 1.5,
+   "shelves": 2.0,
+   "microgreens": 0.5
+  },
+  "power_bay": {
+   "inside": [
+    957,
+    520,
+    980
+   ],
+   "opening": [
+    880,
+    900
+   ],
+   "opening_above_road_m": [
+    2.29,
+    3.19
+   ],
+   "over_the_machine": 145,
+   "strip_to_window": 650
+  },
+  "roof": {
+   "panels_drawn": 6,
+   "to_roof_edge_mm": 27,
+   "misses": []
+  },
+  "floor_m2": 18.2,
+  "garden_floor_share": 0.13,
+  "storage_m3": 2.75,
+  "seen_from": {
+   "nose seat": {
+    "area_m2": 4.9,
+    "longest_m": 3.4,
+    "windows": 3,
+    "garden": false
+   },
+   "side seat": {
+    "area_m2": 5.0,
+    "longest_m": 2.4,
+    "windows": 3,
+    "garden": false
+   },
+   "pillow": {
+    "area_m2": 6.0,
+    "longest_m": 5.3,
+    "windows": 3,
+    "garden": true
+   }
+  },
+  "seats": 5,
+  "walk_m": {
+   "bed to bath": 3.7,
+   "kitchen to table": 3.2
+  },
+  "steps_climbed": {
+   "bed to bath": 0,
+   "kitchen to table": 5
+  },
+  "weight": {
+   "kg": 5311,
+   "over_the_truck_kg": 131,
+   "lb": 11709,
+   "margin": 0.063,
+   "room_to_10pct_kg": -208,
+   "interior_kg": 402,
+   "hitch_lb_as_planned": 2225,
+   "axle_for_19pct": 3462,
+   "axle_for_17_to_21pct": [
+    3305,
+    3628
+   ],
+   "share_at_planned_axle": 0.181,
+   "parked_full_kg": 5856,
+   "side_mm_to_curb": -13,
+   "height_m": 1.6,
+   "kg_heavy_chassis": 5597
+  },
+  "score": 2.77,
+  "misses": [
+   "stair headroom 1590 mm, 1880 asked",
+   "opening 100 mm from the end corner, south",
+   "208 kg over the 10% margin"
+  ]
+ },
+ "bigger tanks later": {
+  "drinking water": {
+   "liters": 300,
+   "holds": 318,
+   "misses": []
+  },
+  "treated greywater": {
+   "liters": 175,
+   "holds": 188,
+   "misses": []
+  },
+  "waste tank": {
+   "liters": 120,
+   "holds": 131,
+   "misses": []
+  }
+ }
+}

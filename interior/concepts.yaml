@@ -1,0 +1,281 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Three interiors for the gooseneck house, checked by interior/check.py. All places are ASSUMED design proposals unless noted.
+# Millimetres inside the finished walls. x from the truck-end wall of the lower room to the rear, y from the sun side (street side) to the
+# far side (curb side), z from the lower floor. The deck over the truck has negative x and its floor at `deck.floor`. Under the floor z is negative.
+# box: [x0, x1, y0, y1, z0, z1]   kg: {budget line: mass}   mode: day or night; without it, always there   soft: may stand in the way
+# front: [side that must stay free, mm]   tiers: growing shelves, lowest for microgreens   store: share of the box that is usable storage
+# To change the length: set `length` of a concept. Everything beyond its `stretch` moves with the rear wall.
+
+envelope:                                 # provisional, gooseneck study, 2026-12-24
+  width: 2146
+  height: 2440
+  floor: 837                              # above the road
+  length: [5676, 6076]                    # shortest and longest lower room
+  deck: {front: -2450, floor: 1063, floor_low_high: [1013, 1113], headroom: 1377}
+  pin: -2437                              # hitch pin, 2,300 ahead of the outside of the truck-end wall
+  axle: {planned: 3390, range: [3233, 3553], gap: 900}
+  wheel_cover: {reach: 900, inward: 252, top: 172}      # 42 mm thick, shell joints study
+  strips: {between_openings: 300, to_step_corner: 500, to_end_corner: 300}      # wall left standing, shell joints study; the last ASSUMED
+  hitch_share: {planned: 0.19, range: [0.17, 0.21]}
+  deck_limit_kg: 145                      # over the truck beyond shell, windows and frame, roof panels by overlap. The sway thread's run passes with 145, SIMULATED, not reviewed; 100 stays the aim
+  window_frame: 60                        # lost on each side of an escape window, ASSUMED
+  cap: 5670
+  margin: 0.10
+  chassis_kg: {at: 5676, kg: 1250, per_m: 25, frame_deck_share: 0.30, frame: 835}      # frame and running gear, from the trailer thread's neck model, shorter neck already in it
+  shell_kg: {lower_6700: 930, deck_per_m2: 12.4}                    # deck windows are in openings_kg
+# roof: lengthwise panels of 2,054 x 1,093. Far row of three, sun row of two ahead of the skylight and one behind, fan and dish at the rear
+roof: {panel: [2054, 1093], gap: 10, edge: 11, skylight_margin: 30, fan: [4680, 5180], centres: {far 1: [-1533, 1709], far 2: [531, 1709], far 3: [2595, 1709], sun 1: [-1463, 437], sun 2: [601, 437], sun 3: [4640, 437]}}
+under_floor: {rails_inside: 1500, rail_gap: 25, tube: 90, tube_ahead: 150, clear: 10, lowest: -532}
+pack: {size: [470, 442, 155], count: 6, wall: 38, plug: 60}
+
+common:
+  under: &under
+    battery box:       {box: [785, 2465, 350, 897, -532, -140], kind: power, kg: {battery: 316}}
+    treated greywater: {box: [2900, 3800, 423, 1723, -290, -140], kind: water, liters: 120, kg: {water_system: 12}}
+  outside: &outside                       # on the lower front wall under the deck, at most 350 deep, opened from outside. Between the neck's two risers and under its beams, 787. Two small outdoor units stacked, one for the rooms and one for the garden. On rubber mounts on the lower wall, not on the deck: the pillow is 2 m away
+    low power box:     {box: [-487, -157, 363, 643, -290, 780], kind: power, outside: true, kg: {power_wiring: 10, interior: 4}}      # opened from the sun side. Top 600, 1.0 to 1.6 m above the road: red switch, start button, solar and tie switches, shore inlet, main breaker. Below: truck charger, 48 to 24 V converters. No inverter
+    outdoor units:     {box: [-487, -157, 653, 1493, -290, 780], kind: climate, outside: true, kg: {climate: 50}}
+
+concepts:
+  A Rear window:
+    love: "Dinner at the big rear window, the bath one step from the stairs, a quiet bed over the truck."
+    idea: Daily life at the rear. Sleep over the truck. Bath beside the stairs.
+    length: 5676
+    stretch: 4590
+    boxes: &a
+      <<: [*under, *outside]
+      waste tank:        {box: [120, 740, 473, 1673, -330, -140], kind: water, liters: 100, kg: {water_system: 9}}       # straight under the toilet, so a plain gravity toilet does
+      backup heater:     {box: [4150, 4800, 373, 673, -390, -150], kind: climate}
+      heater fuel:       {box: [4900, 5200, 1400, 1650, -340, -150], kind: climate}
+      winter fuel can:   {box: [5210, 5510, 1400, 1650, -340, -150], kind: climate, kg: {trailer_extras: 1}}      # 10 L of diesel in a vented box under the floor, opened from the door side; rides empty
+      shower:            {box: [0, 820, 0, 846, 0, 2050], kind: bath, kg: {bathroom: 53}}
+      linen cabinet:     {box: [835, 1135, 0, 500, 0, 2000], kind: bath, store: 0.75, kg: {interior: 9}}
+      basin:             {box: [835, 1135, 505, 865, 750, 900], kind: bath, kg: {bathroom: 14}}
+      toilet:            {box: [0, 600, 997, 1457, 0, 800], kind: bath, kg: {bathroom: 12.3}}
+      bath wall:         {box: [1140, 1170, 0, 900, 0, 2100], kind: wall, kg: {interior: 10}}
+      stair wall:        {box: [0, 1170, 1608, 1638, 0, 2100], kind: wall, kg: {interior: 12}}
+      shelf over the bath: {box: [0, 1140, 0, 1608, 2100, 2440], kind: living, store: 0.6, kg: {interior: 6}}       # the bath ceiling is a shelf for bags, reached from the deck; air and light pass over it
+      stairs:            {box: [0, 960, 1638, 2146, 0, 1063], kind: stairs, steps: 5, store: 0.25, kg: {interior: 26}}      # storage steps. Water parts stand under the top half, opened from the bath
+      water heater:      {box: [20, 420, 1700, 2100, 100, 600], kind: water, inside: stairs}
+      catch tank:        {box: [430, 700, 1650, 2140, 60, 360], kind: water, liters: 25, inside: stairs, kg: {water_system: 4}}
+      cleaning, mushrooms: {box: [1190, 1590, 0, 600, 0, 2100], kind: garden, store: 0.35, kg: {garden_doser: 15.5, interior: 8}, front: [far, 600]}
+      garden tanks:      {box: [1610, 2140, 20, 780, 0, 490], kind: water, liters: 155, kg: {water_system: 25}}
+      drinking water:    {box: [2170, 3280, 60, 760, 175, 500], kind: water, liters: 200, kg: {water_system: 19}}
+      water treatment:   {box: [3290, 3570, 255, 780, 0, 490], kind: water, kg: {water_system: 48}}
+      root trays, vines above: {box: [1600, 3580, 0, 800, 500, 2440], kind: garden, kg: {garden_doser: 90}, front: [far, 600]}
+      stacked shelves:   {box: [3585, 4585, 0, 540, 175, 2215], tiers: 5, kind: garden, kg: {garden_doser: 50}, front: [far, 600]}
+      kitchen:           {box: [1980, 3580, 1586, 2146, 0, 900], kind: living, store: 0.35, kg: {interior: 95, water_system: 40}, front: [sun, 700]}     # sink, drawers, induction, fridge under the counter
+      wall cupboards:    {box: [3050, 3580, 1826, 2146, 1550, 2300], kind: living, store: 0.8, kg: {interior: 9}}      # hood in its underside, 650 over the hob; pans, no dry food
+      shelf over the window: {box: [1980, 3040, 1926, 2146, 1860, 2140], kind: living, store: 0.6, kg: {interior: 3}}
+      side wall 1:       {box: [3590, 3620, 1526, 2146, 0, 2100], kind: wall}
+      dosing machine:    {box: [3625, 4622, 1526, 2136, 175, 1255], kind: dosing, kg: {garden_doser: 162.5}, front: [sun, 700]}
+      power bay:         {box: [3625, 4622, 1586, 2146, 1400, 2420], kind: power, kg: {power_wiring: 85, interior: 25}, open: [3680, 4560, 1450, 2350]}      # closed metal box with mineral board, opened only from outside. Inverters, solar controllers, fuses, DEC-024. Room side flush with the kitchen
+      side wall 2:       {box: [4625, 4655, 1526, 2146, 0, 2100], kind: wall}
+      sun bench:         {box: [4605, 5676, 0, 550, 0, 450], kind: living, store: 0.8, seat: true, kg: {interior: 15}}
+      far bench:         {box: [4670, 5676, 1596, 2146, 0, 450], kind: living, store: 0.8, seat: true, kg: {interior: 15}}
+      table:             {box: [4750, 5630, 700, 1446, 710, 750], kind: living, soft: true, kg: {interior: 14}}       # two leaves of 150 fold up for work: 880 x 1,046
+      breaker panel:     {box: [1172, 1262, 610, 890, 1350, 1950], kind: power}      # 120 V breakers and the inverters' hand panel, at eye level opposite the front door. Weight is in wiring
+      climate units:     {box: [1175, 1590, 0, 2146, 2110, 2440], kind: climate, kg: {climate: 41}}
+      climate units 2:   {box: [1600, 1970, 810, 2146, 2110, 2440], kind: climate, kg: {climate: 33}}
+      bed:               {box: [-2420, -390, 60, 1590, 1063, 1263], kind: living, seat: true, kg: {interior: 28}}
+      clothes shelf:     {box: [-360, -40, 0, 950, 1063, 1963], kind: living, store: 0.7, kg: {interior: 3}}     # open shelf for clothes cassettes that ride by the axles
+      deck guard:        {box: [-30, 0, 0, 1638, 1063, 1993], kind: rail, kg: {interior: 8}}
+    vines: [1605, 3575, 180, 1300, 2360]
+    trays: [1602, 3578, 0, 760]
+    skylight: [1675, 3545, 40, 1110]
+    door: [1190, 1950]
+    bath_door: [1140, 1170, 900, 1608]
+    escape: {deck: [far, -1800, -900], room: [south, 4600, 5376], deck second: [south, -2050, -1150]}
+    glass:
+      - [south, 1665, 3515, 800, 2300]
+      - [south, 4600, 5376, 880, 2175]
+      - [south, -2050, -1150, 1390, 2190]
+      - [rear, 480, 1630, 900, 1930]
+      - [far, 2250, 3030, 1100, 1840]
+      - [far, -1800, -900, 1390, 2190]
+    sit: {bench at the window: [5170, 300, 1180], bench facing the garden: [5170, 1900, 1180], pillow: [-2200, 500, 1950]}
+    seats: 4
+    life: {eat: [5100, 1070], cook: [2840, 1200], sleep: [-300, 1870], bath: [860, 1240]}
+    cargo: {stairs: 45, sun bench: 50, far bench: 40, kitchen: 90, aisle: 45}      # clothes and bedding ride in cassettes on the aisle floor by the axles, nothing on the deck
+    lamps: [[2000, 3020, 2110, 1850], [-2360, -440, 40, 1340], [4640, 5640, 30, 2000]]
+    views:
+      window: {eye: [1500, 1230, 1600], to: [5600, 1000, 1000], lens: 18, exposure: 0.8}
+      garden: {eye: [5450, 1130, 1330], to: [1500, 820, 1230], lens: 17, exposure: 0.8}
+      bed: {eye: [-200, 1990, 2150], to: [-2150, 650, 1330], lens: 17, exposure: 3.2}
+      outside: {eye: [8600, -6300, 1500], to: [1650, 900, 900], lens: 30, exposure: -0.4}
+
+  B Front room:
+    love: "One tall room at the door, open to the deck above, where the stairs are also seats."
+    idea: Daily life at the front, under the open edge of the deck. Sleep over the truck. Bath at the rear with its own way out.
+    length: 5676
+    stretch: 4460
+    boxes:
+      <<: [*under, *outside]
+      waste tank:        {box: [4990, 5590, 473, 1673, -330, -140], kind: water, liters: 100, kg: {water_system: 9}}
+      backup heater:     {box: [4150, 4800, 373, 673, -390, -150], kind: climate}
+      heater fuel:       {box: [4150, 4450, 1400, 1650, -340, -150], kind: climate}
+      stairs:            {box: [0, 960, 1596, 2146, 0, 1063], kind: stairs, steps: 5, store: 0.5, seat: true, kg: {interior: 26}}
+      front bench:       {box: [0, 550, 0, 1500, 0, 450], kind: living, store: 0.8, seat: true, kg: {interior: 18}}
+      sun bench:         {box: [555, 1430, 0, 550, 0, 450], kind: living, store: 0.8, seat: true, kg: {interior: 12}}
+      table:             {box: [650, 1400, 620, 1320, 710, 750], kind: living, soft: true, kg: {interior: 11}}
+      garden tanks:      {box: [1460, 1990, 20, 780, 0, 490], kind: water, liters: 155, kg: {water_system: 25}}
+      water treatment:   {box: [2000, 2215, 20, 780, 0, 490], kind: water, kg: {water_system: 48}}
+      drinking water:    {box: [2230, 3340, 60, 760, 175, 500], kind: water, liters: 200, kg: {water_system: 19}}
+      root trays, vines above: {box: [1450, 3430, 0, 800, 500, 2440], kind: garden, kg: {garden_doser: 90}, front: [far, 600]}
+      stacked shelves:   {box: [3435, 4435, 0, 540, 175, 2215], tiers: 5, kind: garden, kg: {garden_doser: 50}, front: [far, 600]}
+      kitchen:           {box: [1780, 3380, 1586, 2146, 0, 900], kind: living, store: 0.35, kg: {interior: 95, water_system: 40}, front: [sun, 700]}
+      water heater:      {box: [1800, 2200, 1720, 2120, 100, 600], kind: water, inside: kitchen}
+      wall cupboards:    {box: [1780, 3380, 1846, 2146, 1900, 2300], kind: living, store: 0.8, kg: {interior: 12}}
+      side wall 1:       {box: [3390, 3420, 1526, 2146, 0, 2100], kind: wall}
+      dosing machine:    {box: [3425, 4422, 1526, 2136, 175, 1255], kind: dosing, kg: {garden_doser: 162.5}, front: [sun, 700]}
+      power bay:         {box: [3425, 4422, 1586, 2146, 1400, 2420], kind: power, kg: {power_wiring: 85, interior: 25}, open: [3480, 4360, 1450, 2350]}
+      bath wall 1:       {box: [4440, 4470, 0, 900, 0, 2440], kind: wall, kg: {interior: 10}}
+      bath wall 2:       {box: [4440, 4470, 1526, 2146, 0, 2440], kind: wall, kg: {interior: 10}}
+      cleaning, mushrooms: {box: [4480, 4880, 1546, 2146, 0, 2100], kind: garden, store: 0.35, kg: {garden_doser: 15.5, interior: 8}, front: [sun, 600]}
+      shower:            {box: [4796, 5676, 0, 880, 0, 2050], kind: bath, kg: {bathroom: 53}}
+      toilet:            {box: [5076, 5676, 1060, 1520, 0, 800], kind: bath, kg: {bathroom: 12.3}}
+      catch tank:        {box: [5316, 5676, 1700, 2146, 60, 400], kind: water, liters: 25, kg: {water_system: 4}}
+      basin:             {box: [5316, 5676, 1700, 2146, 750, 900], kind: bath, kg: {bathroom: 14}}
+      climate units:     {box: [4480, 5676, 890, 1540, 2110, 2440], kind: climate, kg: {climate: 74}}
+      bed:               {box: [-2420, -390, 60, 1590, 1063, 1263], kind: living, seat: true, kg: {interior: 28}}
+      clothes shelf:     {box: [-360, -40, 0, 600, 1063, 1963], kind: living, store: 0.7, kg: {interior: 3}}     # open shelf for clothes cassettes that ride by the axles
+      deck guard:        {box: [-30, 0, 0, 1596, 1063, 1993], kind: rail, kg: {interior: 8}}
+    vines: [1455, 3425, 180, 1300, 2360]
+    trays: [1452, 3428, 0, 760]
+    skylight: [1475, 3405, 59, 1095]
+    door: [990, 1750]
+    bath_door: [4440, 4470, 900, 1526]
+    escape: {deck: [far, -1800, -900], room: [rear, 1000, 1700]}
+    glass:
+      - [south, 500, 1215, 800, 2300]
+      - [south, 1515, 3365, 800, 2300]
+      - [south, -2000, -1200, 1500, 2000]
+      - [rear, 1000, 1700, 1000, 1770]
+      - [far, 2050, 3300, 1200, 1715]
+      - [far, -1800, -900, 1390, 2190]
+      - [front, 550, 1550, 1450, 2050]
+    sit: {front bench: [300, 900, 1180], sun bench: [1000, 300, 1180], pillow: [-2200, 500, 1950]}
+    seats: 4
+    life: {eat: [1300, 1300], cook: [2600, 1200], sleep: [-300, 1870], bath: [4760, 1300]}
+    cargo: {stairs: 45, front bench: 60, sun bench: 40, kitchen: 90, aisle: 35}
+
+  C Sky room:
+    love: "A window seat above the truck by day, and a real bed you never climb to."
+    idea: Daily life on the deck over the truck. Sleep at the rear on the lower floor.
+    length: 6016
+    stretch: 4600
+    boxes:
+      <<: *a
+      sun bench:         {box: [-2420, -1820, 60, 2086, 1063, 1263], kind: living, store: 0.5, seat: true, kg: {interior: 22}}      # floor seating across the nose
+      far bench:         {box: [-1750, -400, 60, 660, 1063, 1263], kind: living, store: 0.5, seat: true, kg: {interior: 14}}
+      table:             {box: [-1700, -800, 720, 1420, 1363, 1403], kind: living, soft: true, kg: {interior: 11}}
+      bed:               {box: [4680, 6016, 0, 2146, 0, 600], kind: living, store: 0.6, seat: true, kg: {interior: 40}}
+      clothes shelf:     {box: [-360, -40, 0, 950, 1063, 1963], kind: living, store: 0.7, kg: {interior: 3}}     # open shelf for clothes cassettes that ride by the axles
+      bedroom curtain:   {box: [4655, 4675, 0, 2146, 2300, 2330], kind: rail, kg: {interior: 4}}
+    vines: [1605, 3575, 180, 1300, 2360]
+    trays: [1602, 3578, 0, 760]
+    skylight: [1675, 3545, 40, 1110]
+    door: [1190, 1950]
+    bath_door: [1140, 1170, 900, 1608]
+    escape: {deck: [far, -1800, -900], room: [rear, 500, 1650]}
+    glass:
+      - [south, 1665, 3515, 800, 2300]
+      - [south, 4716, 5716, 900, 2000]
+      - [south, -2350, -1110, 1500, 2000]
+      - [rear, 500, 1650, 950, 1850]
+      - [far, 2250, 3030, 1100, 1840]
+      - [far, -1800, -900, 1390, 2190]
+      - [front, 650, 1450, 1650, 1800]
+    sit: {nose seat: [-2100, 1070, 2130], side seat: [-1100, 360, 2130], pillow: [5340, 400, 750]}
+    seats: 5
+    life: {eat: [-300, 1870], cook: [2840, 1200], sleep: [4600, 1200], bath: [860, 1240]}
+    cargo: {stairs: 45, bed: 90, kitchen: 90, aisle: 45}      # clothes and bedding ride in cassettes on the aisle floor by the axles, nothing on the deck
+
+# 0 to 5 by judgement, after the numbers of check.py and daylight.py. Weights in percent
+score_weights: {ways out and safety: 25, daily life for two: 25, food and access to plants: 15, light and space: 15, weight and load on the truck: 20}
+scores:
+  A Rear window: {ways out and safety: 3, daily life for two: 4, food and access to plants: 3.5, light and space: 4, weight and load on the truck: 3}
+  B Front room:  {ways out and safety: 2.5, daily life for two: 3, food and access to plants: 3.5, light and space: 3.5, weight and load on the truck: 3}
+  C Sky room:    {ways out and safety: 3.5, daily life for two: 2.5, food and access to plants: 3, light and space: 3.5, weight and load on the truck: 1.5}
+
+# What has no box: [kg, x, z above the road m]. x "axle", "shell", "roof", "aisle", or the name of a box to stand at.
+spread:
+  roof panel far 1: {line: solar, kg: 14, x: [-1533, 1709]}
+  roof panel far 2: {line: solar, kg: 14, x: [531, 1709]}
+  roof panel far 3: {line: solar, kg: 14, x: [2595, 1709]}
+  roof panel sun 1: {line: solar, kg: 14, x: [-1463, 437]}
+  roof panel sun 2: {line: solar, kg: 14, x: [601, 437]}
+  roof panel sun 3: {line: solar, kg: 14, x: [4640, 437]}
+  ground panels:   {line: solar, kg: 110, x: aisle}          # stacked on edge in the aisle for the road
+  wiring:          {line: power_wiring, kg: 63, x: roof}      # sockets, breaker panel and the heavy cable to the bay
+  ducts:           {line: climate, kg: 27, x: roof}
+  floor, wall and ceiling finishes, trim, lamps: {line: interior, kg: 81, x: roof}
+  entry steps:     {line: interior, kg: 12, x: door}
+  controls:        {line: automation, kg: 35, x: roof}
+  alarms:          {line: safety, kg: 25, x: roof}
+  # new with this trailer, from sim/gooseneck/inputs.yaml, all ASSUMED
+  rear guard and tape:             {line: trailer_extras, kg: 35, x: rear}
+  lining, wiring, heating of deck: {line: trailer_extras, kg: 20, x: deck}
+  stiffer shell at the step:       {line: trailer_extras, kg: 25, x: step}
+  second way out, beyond its ladder: {line: trailer_extras, kg: 11, x: deck}
+  second ladder at the deck:       {line: trailer_extras, kg: 4, x: deck}
+  ladder at the bench window:      {line: trailer_extras, kg: 4, x: rear}
+  handrail, blinds, curtain:       {line: trailer_extras, kg: 6, x: step}
+  frame under the power bay:       {line: trailer_extras, kg: 12, x: power bay}      # four posts to the floor beams, tied to curb wall and roof. Not designed
+  patches at rear window and hatch: {line: trailer_extras, kg: 9, x: power bay}      # 2 mm glass fibre on both faces within 250 mm of the corners, shell thread, provisional
+small_items:       {Wet root media: root trays, Living plants: root trays, Water left: stacked shelves, Garden front: root trays, Fire barrier: battery box, Battery box: battery box, Heated covers: treated greywater, Dosing machine: dosing machine, Side walls of the dosing: dosing machine, Ground panel: aisle, House tie: aisle, Outside storage: aisle, Baffle: drinking water, Tank and pump: catch tank, Vacuum: toilet, Ladder: deck, Wet media: stacked shelves, Wheel covers: axle, Outside doors: battery box, Drip barrier: garden tanks, Backup diesel: backup heater, Kitchen duct: kitchen}
+over_budget: {power_wiring: 42, solar: 14, climate: 19, bathroom: -12.7, water_system: 1}     # more than params/th01.yaml has now: 158 kg in the electrical study; a sixth roof panel; a second small climate unit, 10 outside and 9 inside; a gravity toilet of 10.3 kg (SOURCED by the weight thread) with a 2 kg flush pump and cup for one of 25; a 100 L waste tank for 80
+dropped: [Vacuum]                          # the pump of the small_items list goes with the gravity toilet
+bigger_tanks:                             # could plan A take the larger tanks of DEC-023 later? solid parts of each, 10 mm walls, not fitted now
+  drinking water:    {liters: 300, parts: [[2170, 3280, 15, 785, 190, 500], [2170, 3280, 255, 785, 35, 190]], instead_of: [drinking water]}      # steps over the wheel cover, 30 mm left for the pan
+  treated greywater: {liters: 175, parts: [[2900, 4050, 423, 1723, -290, -140]], instead_of: [treated greywater]}
+  waste tank:        {liters: 120, parts: [[120, 740, 473, 1673, -345, -140]], instead_of: [waste tank]}
+openings_kg: {windows: 265, skylight: 48, door: 28}
+travel_water: {drinking water: 30, garden tanks: 25}
+
+# Assembly of each block of the chosen plan, codes from cad/route/structure.yaml. check.py writes cad_blocks.csv from this
+cad_names:
+  battery box: PWR-BAT
+  treated greywater: WAT-GRY
+  outdoor units: CLI-HPM
+  waste tank: WAT-WST
+  backup heater: CLI-HTR
+  heater fuel: CLI-HTR
+  winter fuel can: CLI-HTR
+  shower: BTH-SHW
+  linen cabinet: INT-STR
+  basin: BTH-FIX
+  toilet: BTH-TOI
+  bath wall: INT-LIN
+  shelf over the bath: INT-STR
+  stair wall: INT-LIN
+  stairs: INT-STP
+  water heater: WAT-HOT
+  catch tank: WAT-GRY
+  cleaning, mushrooms: GRW-MSH
+  garden tanks: GRW-DOS
+  drinking water: WAT-FRS
+  water treatment: WAT-FRS
+  root trays, vines above: GRW-SUN
+  stacked shelves: GRW-SHV
+  kitchen: INT-KIT
+  wall cupboards: INT-KIT
+  shelf over the window: INT-KIT
+  side wall 1: GRW-DOS
+  dosing machine: GRW-DOS
+  power bay: PWR-INV
+  low power box: PWR-DST
+  breaker panel: PWR-DST
+  side wall 2: GRW-DOS
+  sun bench: INT-LNG
+  far bench: INT-LNG
+  table: INT-LNG
+  climate units: CLI-HPM
+  climate units 2: CLI-DEH
+  bed: INT-BED
+  clothes shelf: INT-STR
+  deck guard: INT-STP
+  window: SHL-WIN
+  skylight: SHL-SKY
+  door: SHL-DOR
+  roof panel: PWR-SOL
