@@ -2,11 +2,13 @@
 
 ## Unreleased, Concept stage
 
+- `params/th01.yaml` revision 10: the gooseneck's weights and places, concept level (DEC-020). The old bumper-pull's numbers are frozen in `reports/gate-1/params-bumper-pull.yaml`, and the studies made with them read that file.
+- Gate 1 verdict: go, with conditions; the part on weight is provisional (`reports/gate-1/closing.md`). All 18 top-level requirements have pass limits, 41 safety and legal ones added, hazard list from 28 to 47, compliance matrix from 27 to 35 rows, risk register re-ranked, `tests/test_requirements.py`.
+- Trailer type chosen for the new limit (DEC-020): gooseneck with a bed area over the truck, 8.6 m. Likely 5,160 kg, 57 kg short of the 10% rule. Study of five trailers in `sim/gooseneck/`. Nobody outside is contacted during design.
+- Concept water system (DEC-023): `water/`, `sim/water/`, `reports/gate-1/water-system.md`. Hot water needs about 2.2 kWh/day against 0.9 budgeted; revision 10 has it.
 - Two small 115 V climate units instead of one (DEC-029), about +15 kg. Gravity toilet with its own open cup and pump, waste tank 100 L (DEC-023). Shared numbers unchanged; values proposed.
 - CAD route (DEC-026): `cad/route/` builds a FreeCAD master, STEP AP242 and a Blender twin from `params/th01.yaml`, then checks that they match, looks for clashes and adds up the mass. Proven on test parts with 20 planted faults. The Onshape part is written but has never run.
-- Shell joints and dew-point map (DEC-027): `sim/shell-joints/`, `reports/gate-1/shell-joints.md`. Foam to foam with glass-fibre angles; wheel covers, skylight curb and inverter bay need more foam than planned. Shared numbers unchanged.
-- Concept water system (DEC-023): `water/`, `sim/water/`, `reports/gate-1/water-system.md`. Shared numbers unchanged; hot water needs about 2.2 kWh/day against 0.9 budgeted.
-- Trailer type chosen for the new limit (DEC-020): gooseneck with a bed area over the truck, 8.6 m. Likely 5,160 kg, 57 kg short of the 10% rule. Study of five trailers in `sim/gooseneck/`. `params/th01.yaml` is not changed yet. Nobody outside is contacted during design.
+- Shell joints and dew-point map (DEC-027): `sim/shell-joints/`, `reports/gate-1/shell-joints.md`. Foam to foam with glass-fibre angles; wheel covers, skylight curb and inverter bay need more foam than planned. Revision 10 has the values, and a density for every material to be drawn.
 - Weight limit raised from 10,000 to 12,500 lb by the owner (DEC-019), `params/th01.yaml` revision 9. The drawn frame stays checked to 4,536 kg only, now its own number (`chassis.design_mass`), and the mass roll-up reports both.
 - Axle mount, frame joints and battery tray designed (DEC-018), `params/th01.yaml` revision 8: axles hang from the side of the rail on flexible steel plates, stronger axle tube, load range F tyres, heater exhaust drawn. Chassis 716 to 775 kg, likely weight 4,368 kg, margin 3.7%, axles at 5.64 m. Battery box walls 38 mm.
 - Backup heater and extraction chosen (DEC-017), `params/th01.yaml` revision 7: diesel air heater under the floor, 29 kg with ducts, likely weight 4,309 kg, margin 5.0%, hitch 1,041 lb. Electricity lines updated to the floor plan B rerun, frost heating added. Heat need corrected from 1.3 kW to 2.8 to 3.2 kW after a second review.

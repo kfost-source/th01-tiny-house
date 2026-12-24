@@ -55,6 +55,11 @@ def load(path=None):
     return yaml.load((Path(path or os.environ["TH01_PARAMS"]) if path or os.environ.get("TH01_PARAMS") else Path(__file__).with_name("th01.yaml")).read_text(encoding="utf-8"), Loader=Strict)
 
 
+def load_bumper_pull():
+    """The frozen numbers of the old bumper-pull (revision 9), for studies not yet redone for the gooseneck. TH01_PARAMS still wins."""
+    return load(None if os.environ.get("TH01_PARAMS") else Path(__file__).resolve().parent.parent / "reports/gate-1/params-bumper-pull.yaml")
+
+
 if __name__ == "__main__":
     errors, count = check(load(sys.argv[1] if len(sys.argv) > 1 else None))
     for e in errors: print("REJECTED", e)

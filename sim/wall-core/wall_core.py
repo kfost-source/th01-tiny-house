@@ -9,7 +9,7 @@ import csv, itertools, json, sys
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent.parent / "params"))
-from check_params import load  # noqa: E402
+from check_params import load_bumper_pull as load  # noqa: E402
 
 P = load()
 SH = P["shell"]

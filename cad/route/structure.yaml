@@ -12,6 +12,7 @@ CHA:
     BRK: {name: "Brakes, lines, wiring", line: chassis}
     JCK: {name: "Landing legs, leveling jacks, steps", line: chassis}
     LGT: {name: "Road lights, plates, reflectors", line: chassis}
+    GRD: {name: "Rear guard and reflective tape", line: rear_guard_tape}
 SHL:
   name: Shell
   assemblies:
@@ -74,7 +75,7 @@ INT:
     BED: {name: "Bed", line: interior}
     LNG: {name: "Lounge, table, desk", line: interior}
     STR: {name: "Storage", line: interior}
-    STP: {name: "Steps, ladders, rails between levels", line: interior}
+    STP: {name: "Steps, ladders, rails between levels", line: raised_part}
     LIN: {name: "Linings, trim, floor covering", line: interior}
 SAF:
   name: Safety
