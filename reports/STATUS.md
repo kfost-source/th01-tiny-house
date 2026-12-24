@@ -230,3 +230,12 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** no joint built or tested, the glazed wall in 3D, ageing of glue and foam, most conductivities of window parts.
 - **Checked:** by a separate reviewer, 10 findings, acted on or stated. The corrections were tested, not reviewed again.
 - **Files:** `reports/gate-1/shell-joints.md`, `decisions/DEC-027.md`, `sim/shell-joints/`, `tests/test_shell_joints.py`.
+
+## Interface sheets (Gate 3, first part, 2026-12-24)
+
+- **Result:** six sheets say what passes between water, garden, dosing machine, climate, electrical and controls, with owner and behaviour on failure. **25 mismatches found,** seven touching people's safety or health, `interfaces/mismatches.md`.
+- **Worst:** inverters right above the machine that holds acid and nitrate salts; no lock between backup heater and extraction fans; refrigerant above the limit of SAF-25; without level sensors the dosing machine sends about 121 L/day instead of 20; loss of either battery half stops the tap water.
+- **Files:** `interfaces/`, `sim/interfaces/`, `tests/test_interfaces.py`. `params/th01.yaml` and the other designs were not touched.
+- **Checked:** by a separate reviewer, 13 findings, acted on; the corrections were tested, not reviewed again.
+- **Unproven:** the dosing results come from that project's own simulator with assumed loops of 43 L; controls are quoted from working notes; nothing is built or measured.
+- **Next:** each owner settles the mismatches; check ICD-07 against the control report when it is merged; add trailer, body and positions after the trailer choice.

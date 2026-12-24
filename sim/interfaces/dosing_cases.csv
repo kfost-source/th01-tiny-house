@@ -1,0 +1,31 @@
+case,result,value,unit
+crop kits connected,drawn from the feed tank,16.5,L/day
+crop kits connected,deliveries a day,0.8,1/day
+crop kits connected,sent to the garden,14.5,L/day
+crop kits connected,to the drain,2.1,L/day
+crop kits connected,one delivery,19.4,L
+crop kits connected,fullest 43 L loop at the end (above 43 = overflows),23.2,L
+no crop kits,drawn from the feed tank,133.7,L/day
+no crop kits,deliveries a day,5.2,1/day
+no crop kits,sent to the garden,120.9,L/day
+no crop kits,to the drain,14.4,L/day
+no crop kits,one delivery,23.0,L
+no crop kits,fullest 43 L loop at the end (above 43 = overflows),158.9,L
+20 L delivery,to the drain when power is lost at the first dose,22.1,L
+29 L delivery,to the drain when power is lost at the first dose,31.9,L
+20 L delivery,to the drain when power is lost at the mixing,22.7,L
+29 L delivery,to the drain when power is lost at the mixing,32.7,L
+20 L delivery,to the drain when power is lost at the last check,23.1,L
+29 L delivery,to the drain when power is lost at the last check,33.1,L
+20 L delivery,to the drain when power is lost at the delivery,16.3,L
+29 L delivery,to the drain when power is lost at the delivery,26.2,L
+feed water changes from 0.1 to 0.2 meq/L,stops with the water-changed alarm (1 = yes),0.0,-
+feed water changes from 0.1 to 0.2 meq/L,deliveries in the next 4 hours,1.0,-
+feed water changes from 0.1 to 0.4 meq/L,stops with the water-changed alarm (1 = yes),1.0,-
+feed water changes from 0.1 to 0.4 meq/L,deliveries in the next 4 hours,0.0,-
+feed water changes from 0.1 to 0.4 meq/L,to the drain after a person presses OK (29 L delivery),31.9,L
+feed water changes from 0.1 to 1.5 meq/L,stops with the water-changed alarm (1 = yes),1.0,-
+feed water changes from 0.1 to 1.5 meq/L,deliveries in the next 4 hours,0.0,-
+feed water changes from 0.1 to 1.5 meq/L,to the drain after a person presses OK (29 L delivery),31.9,L
+20 L delivery,to the drain when the feed pump is off as well,0.9,L
+no crop kits,first 43 L loop overflows after,12.5,h
