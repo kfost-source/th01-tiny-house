@@ -56,37 +56,51 @@ def build(case, step=100, share=.19, shell=True, walls=False, joint="clamped"):
         for s in (-1, 1):
             xa, xb = np.linspace(-150, nk["x"][1] - 40, 6), np.linspace(rl["x"][0] + 60, rl["x"][1] - 60, 9); a = f.member("wall, raised part", (xa[0], s * q["y"], 2600), (xa[-1], s * q["y"], 2600), mk(H1, q["raised"]), [fr(x, xa[0], xa[-1]) for x in xa]); b = f.member("wall, lower", (xb[0], s * q["y"], 2000), (xb[-1], s * q["y"], 2000), mk(H2, q["lower"]), [fr(x, xb[0], xb[-1]) for x in xb]); L((a[-1], b[0]))
             for w_, ids, xx in ((a, N[s], xa), (b, R[s], xb)): [L((near(ids, x), near(w_, x))) for x in xx]
-    if shell:                                                      # the box of walls, floor and roof: stiff in twist, no help in bending
-        h = Q["shell"]; tw = lambda b, d, g: dict(A=1, Iy=1e3, Iz=1e3, J=4 * (b * d) ** 2 * g / (2 * (b + d)) / (E / 2.66), zy=1e-6, yz=1e-6, Aw=1e9, Wt=1, mat="steel", k=1, kg=0); ar = sec("arm"); last = None
-        for nm, ids, y, xx, q in (("shell, raised part", N, nk["y"], np.linspace(0, nk["x"][1] - 50, 5), tw(1000 * S.W, 1650, h["gt"] * h["raised"])), ("shell", R, rl["y"], np.linspace(rl["x"][0] + 50, rl["x"][1] - 30, 11), tw(1000 * S.W, 1000 * S.H, h["gt"]))):
-            for x in xx:
-                z = f.n[ids[1][0]][2]; hi = 200 if joint == "hinged" else 0; i = f.member("arm", (x, -y, z + hi), (x, y, z + hi), ar, [.5])
-                for s, e in ((-1, 0), (1, -1)):
-                    if not hi: L((near(ids[s], x), i[e])); continue
-                    a = f.node(x, s * y, z, new=True); b = f.node(x, s * y, z + hi, new=True); f.bars.append(("arm", a, b, dict(A=1e5, Iy=1, Iz=1, J=1, zy=1, yz=1, Aw=1, Wt=1, mat="steel", k=1, kg=0))); L((near(ids[s], x), a)); L((i[e], b))
-                if hi: f.k.update({(n, a): 1.0 if a < 2 else 1e4 for n in i for a in (0, 1, 3, 4, 5)})
-                m = min(i, key=lambda n: abs(f.n[n][1]))
-                if last is not None:
-                    a = f.node(*f.n[last], new=True); b = f.node(f.n[m][0], 0, f.n[last][2], new=True); f.bars.append((nm, a, b, q)); L((last, a)); L((m, b))
-                last = m
-    pin = f.node(0, 0, Q["ball_z"], new=True); L((mid, pin)); f.pin = pin; up, br, sd = c["up"], c.get("brake", 0), c.get("side", 0); tot = 0; it = items() + ([(Q["legs"]["people"], Q["legs"]["people_x"], 2200, 1500), (Q["legs"]["tanks"], Q["legs"]["tanks_x"], 600, 1500)] if c.get("legs") else [])
+    if shell: box(f, ((("shell, raised part", N, nk["y"], np.linspace(0, nk["x"][1] - 50, 5), Q["shell"]["raised"])), ("shell", R, rl["y"], np.linspace(rl["x"][0] + 50, rl["x"][1] - 30, 11), 1)), joint)
+    pin = f.node(0, 0, Q["ball_z"], new=True); L((mid, pin)); return finish(f, c, pin, N, R, nk["x"][1], wx, ax)
+
+
+near = lambda f, ids, x, a=0: min(ids, key=lambda i: abs(f.n[i][a] - x))
+
+
+def box(f, pieces, joint):
+    """The box of walls, floor and roof: stiff in twist, no help in bending."""
+    L = f.links.append; h = Q["shell"]; tw = lambda b, d, g: dict(A=1, Iy=1e3, Iz=1e3, J=4 * (b * d) ** 2 * g / (2 * (b + d)) / (E / 2.66), zy=1e-6, yz=1e-6, Aw=1e9, Wt=1, mat="steel", k=1, kg=0); ar = sec("arm"); last = None
+    for nm, ids, y, xx, g in pieces:
+        q = tw(1000 * S.W, 1650 if "raised" in nm else 1000 * S.H, h["gt"] * g)
+        for x in xx:
+            z = f.n[ids[1][0]][2]; hi = 200 if joint == "hinged" else 0; i = f.member("arm", (x, -y, z + hi), (x, y, z + hi), ar, [.5])
+            for s, e in ((-1, 0), (1, -1)):
+                if not hi: L((near(f, ids[s], x), i[e])); continue
+                a = f.node(x, s * y, z, new=True); b = f.node(x, s * y, z + hi, new=True); f.bars.append(("arm", a, b, dict(A=1e5, Iy=1, Iz=1, J=1, zy=1, yz=1, Aw=1, Wt=1, mat="steel", k=1, kg=0))); L((near(f, ids[s], x), a)); L((i[e], b))
+            if hi: f.k.update({(n, a): 1.0 if a < 2 else 1e4 for n in i for a in (0, 1, 3, 4, 5)})
+            m = min(i, key=lambda n: abs(f.n[n][1]))
+            if last is not None:
+                a = f.node(*f.n[last], new=True); b = f.node(f.n[m][0], 0, f.n[last][2], new=True); f.bars.append((nm, a, b, q)); L((last, a)); L((m, b))
+            last = m
+
+
+def finish(f, c, pin, N, R, step_x, wx, ax):
+    """Loads, axles or legs. N: beams ahead of step_x, R: rails behind it."""
+    L = f.links.append; rl = Q["rail"]; rz = rl["z"]
+    f.pin = pin; up, br, sd = c["up"], c.get("brake", 0), c.get("side", 0); tot = 0; it = items() + ([(Q["legs"]["people"], Q["legs"]["people_x"], 2200, 1500), (Q["legs"]["tanks"], Q["legs"]["tanks_x"], 600, 1500)] if c.get("legs") else [])
     pt = {s: (N[s], R[s]) for s in (-1, 1)}
     for m, x, z, ln in it:
         tot += m; n = max(1, round(ln / 100))
         for q in x - ln / 2 + (np.arange(n) + .5) * ln / n:
-            w = m / n * G; lo = 0 if (q < nk["x"][1] and z > 1700) else 1; zb = (nk["z"], rl["z"])[lo]; y = (nk["y"], rl["y"])[lo]
-            for s in (-1, 1): i = near(pt[s][lo], q); h = Q["uneven"] / 2 if s > 0 else 1 - Q["uneven"] / 2; e = q - f.n[i][0]; add(f.f, (i, 2), -w * up * h - s * w * sd * (z - zb) / 2 / y); add(f.f, (i, 0), -w * br / 2); add(f.f, (i, 1), w * sd / 2); add(f.f, (i, 4), w * up * h * e - w * br / 2 * (z - zb))
+            w = m / n * G; lo = 0 if (q < step_x and (z > 1700 or "tongue" in Q)) else 1
+            for s in (-1, 1): i = near(f, pt[s][lo], q); zb, y = f.n[i][2], max(abs(f.n[i][1]), 100); h = Q["uneven"] / 2 if s > 0 else 1 - Q["uneven"] / 2; e = q - f.n[i][0]; add(f.f, (i, 2), -w * up * h - s * w * sd * (z - zb) / 2 / y); add(f.f, (i, 0), -w * br / 2); add(f.f, (i, 1), w * sd / 2); add(f.f, (i, 4), w * up * h * e - w * br / 2 * (z - zb))
     big = 1e8; w = Q["wheel"]; f.sup = []; run = 1000
     if c.get("legs"):
         for s in (-1, 1):
-            for x in (Q["legs"]["x"], Q["legs"]["rear"]): i = near(R[s], x); f.k[i, 2] = big; f.k[i, 1] = f.k[i, 0] = 1e3; g = -c.get("sink", 0) if (s > 0 and x == Q["legs"]["x"]) else 0; add(f.f, (i, 2), big * g); f.sup.append((i, g, big))
+            for x in (Q["legs"]["x"], Q["legs"]["rear"]): i = near(f, R[s], x); f.k[i, 2] = big; f.k[i, 1] = f.k[i, 0] = 1e3; g = -c.get("sink", 0) if (s > 0 and x == Q["legs"]["x"]) else 0; add(f.f, (i, 2), big * g); f.sup.append((i, g, big))
     else:
         for a in (0, 1, 2): f.k[pin, a] = big
         for x in wx:
             q = Q["axle"]; b, t = q["plate"]; k = MT["steel"]["E"] / E; u = q["side"]; v = u - 2 * q["wall"]; I = (u ** 4 - v ** 4) / 12 * k; A = (u * u - v * v) * k; r = x - q["arm"]
             tb = f.member("axle tube", (r, -q["y"], q["tube_z"]), (r, q["y"], q["tube_z"]), dict(A=A, Iy=I, Iz=I, J=(u - q["wall"]) ** 3 * q["wall"] * k, zy=u / 2, yz=u / 2, Aw=A / 2, Wt=2 * (u - q["wall"]) ** 2 * q["wall"], mat="steel", k=k, kg=0))
             for s, e in ((-1, 0), (1, -1)):
-                m = f.member("hanger", (r, s * q["y"], q["top"]), (r, s * q["y"], q["foot"]), dict(A=k * b * t, Iy=k * b * t ** 3 / 12, Iz=k * t * b ** 3 / 12, J=k * b * t ** 3 / 3, zy=t / 2, yz=b / 2, Aw=k * b * t, Wt=b * t * t / 3, mat="steel", k=k, kg=0)); L((near(R[s], r), m[0])); L((m[-1], tb[e])); h = f.node(x, s * w["y"], 0, new=True); L((tb[e], h)); g = c.get("lift", 0) if (x, s) == (wx[0], -1) else 0; f.k[h, 2] = w["rate"]; f.k[h, 1] = w["side"]; add(f.f, (h, 2), w["rate"] * g); f.sup.append((h, g, w["rate"])); add(f.f, (h, 0), -Q["axle"]["kg"] * G * br / 4 if c.get("push") else tot * G * br / 4)
+                m = f.member("hanger", (r, s * q["y"], q["top"]), (r, s * q["y"], q["foot"]), dict(A=k * b * t, Iy=k * b * t ** 3 / 12, Iz=k * t * b ** 3 / 12, J=k * b * t ** 3 / 3, zy=t / 2, yz=b / 2, Aw=k * b * t, Wt=b * t * t / 3, mat="steel", k=k, kg=0)); L((near(f, R[s], r), m[0])); L((m[-1], tb[e])); h = f.node(x, s * w["y"], 0, new=True); L((tb[e], h)); g = c.get("lift", 0) if (x, s) == (wx[0], -1) else 0; f.k[h, 2] = w["rate"]; f.k[h, 1] = w["side"]; add(f.f, (h, 2), w["rate"] * g); f.sup.append((h, g, w["rate"])); add(f.f, (h, 0), -Q["axle"]["kg"] * G * br / 4 if c.get("push") else tot * G * br / 4)
     f.tot, f.ax = tot, ax; return f
 
 
