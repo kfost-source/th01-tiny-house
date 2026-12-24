@@ -45,7 +45,7 @@
 - **Power bay** stands 780 mm from the front door with the hob between, no longer over the dosing machine. Plan A as merged still has the stack: **do not draw it that way.**
 - **New must for every plan:** a bath window as second way out, so a battery fire cannot trap someone.
 - **Seven faults of plan A's last additions** have an answer in the shorter plan, not in plan A.
-- **Unproven:** sway, strength of the hung bay, daylight, every way out. Two reviews, 15 and 7 findings; the present drawing was changed after them and only tested.
+- **Unproven:** sway, strength of the hung bay, daylight, every way out. Three reviews, 15, 7 and 8 findings; the last eight are in the report, not yet in the drawing. Worst: no good route in a bay fire for the person on the stool until the table can be dropped at once.
 - **Files:** `reports/gate-2/interior-short.md`, `interior/short/` (`masses.csv` for the weight study), `tests/test_interior_short.py`.
 
 ## CAD route (2026-12-24)
