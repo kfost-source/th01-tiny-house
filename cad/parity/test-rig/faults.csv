@@ -1,0 +1,24 @@
+case,verdict of the check,caught by,as it should be
+"untouched, STEP",PASS,,yes
+"untouched, Blender",PASS,,yes
+"untouched, clashes",PASS,,yes
+Blender: renamed,FAIL,"part count, Blender 5.3.1: missing or renamed: TH01-SHL-WIN-9001-A 1, limit 0",yes
+Blender: missing,FAIL,"part count, Blender 5.3.1: missing or renamed: TH01-SHL-WIN-9001-A 1, limit 0",yes
+Blender: duplicated,FAIL,"part count, Blender 5.3.1: extra, duplicated or renamed: TH01-SHL-WIN-9001-A.001 1, limit 0",yes
+Blender: scaled 0.3%,FAIL,"box, mm: TH01-SHL-WIN-9001-A 1.32, limit 0.5",yes
+Blender: open mesh,FAIL,"one closed solid, Blender 5.3.1: TH01-SHL-WIN-9001-A 1, limit 0",yes
+Blender: moved 1 mm,FAIL,"surface points both ways, mm (own check): TH01-CHA-FRM-9001-A 1, limit 0.5",yes
+Blender: extra piece,FAIL,"closed pieces of the mesh: TH01-SHL-WIN-9001-A 1, limit 0",yes
+"Blender: hole moved, marker right",FAIL,"surface points both ways, mm (own check): TH01-CHA-FRM-9001-A 1, limit 0.5",yes
+Blender: wrong assembly,FAIL,"in its assembly: TH01-SHL-WIN-9001-A 1, limit 0",yes
+Blender: mirrored,FAIL,"one closed solid, Blender 5.3.1: TH01-SHL-WIN-9001-A 1, limit 0",yes
+Blender: wrong mass,FAIL,"mass stored as a property, kg: TH01-SHL-WIN-9001-A 0.02424, limit 2.21176e-09",yes
+Blender: wrong units,FAIL,"overall box, mm: whole model 3.9, limit 0.5",yes
+"step: old file, bracket hole 1 mm off",FAIL,"made from the same parameters: whole model 1, limit 0",yes
+"step: same, with the old-file mark forged",FAIL,"interface point, mm: TH01-CHA-FRM-9001-A|leg hole 1, limit 0.05",yes
+"bl: old file, bracket hole 1 mm off",FAIL,"made from the same parameters: whole model 1, limit 0",yes
+"bl: same, with the old-file mark forged",FAIL,"surface points both ways, mm (own check): TH01-CHA-FRM-9001-A 1, limit 0.5",yes
+clash: brackets sunk 0.5 mm into the wall,FAIL,"clash, mm3: TH01-SHL-WLL-9003-A / TH01-CHA-FRM-9001-A in travel 2267, limit 1",yes
+clash: box in the way of the flap only while it opens,FAIL,"clash, mm3: TH01-SHL-WIN-9001-A / TH01-PWR-INV-9001-A in flap opening 6/9 2.644e+04, limit 1",yes
+part left out of the script,FAIL,"parts list: TH01-PWR-INV-9001-A: not in the model any more 1, limit 0",yes
+planned screw misses the foam (edited result),FAIL,"planned overlaps that are there: TH01-SHL-WLL-9002-A / TH01-SHL-WLL-9004-A 1, limit 2",yes

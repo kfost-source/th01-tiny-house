@@ -1,0 +1,9 @@
+number,description,copies,kg each,mass label,material,typed cg,fidelity,supplier,budget line
+TH01-CHA-FRM-9001-A,Test angle bracket,2,0.1430,ASSUMED,aluminium,none,L2,none,chassis
+TH01-CHA-FRM-9002-A,"Test bolt M12, nut and thread left out",4,0.1568,ASSUMED,steel,none,L2,none,chassis
+TH01-PWR-INV-9001-A,"Test envelope of a bought box, heavy end down",1,5.0000,ASSUMED,bought,0 0 20,L1,none,power_wiring
+TH01-SHL-WIN-9001-A,"Test flap over the opening, hinged at the bottom",1,1.2118,ASSUMED,aluminium,none,L2,none,windows_doors
+TH01-SHL-WLL-9001-A,"Test wall piece, outside skin",1,1.1616,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9002-A,"Test wall piece, foam core",1,2.2697,CALCULATED,core,none,L2,none,shell
+TH01-SHL-WLL-9003-A,"Test wall piece, inside skin",1,0.7744,ASSUMED,skin,none,L2,none,shell
+TH01-SHL-WLL-9004-A,"Test screw, sits 40 mm deep in the foam",2,0.0089,ASSUMED,steel,none,L2,none,shell
