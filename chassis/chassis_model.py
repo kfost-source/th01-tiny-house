@@ -31,7 +31,7 @@ def frame():
         g = across(q["x"], -i, i, c5) + across(q["x"], -i, i, c5, -1) if q["n"] == 2 else across(q["x"] - c5["b"] / 2, -i, i, c5); p[f"TH01-CHA-FRM-004{k + 1}-A cross-member"] = g
     xb = F["battery_beam"]; g = c5["b"] / 2 + 1; p["TH01-CHA-FRM-0051-A battery beam"] = Pos(xb["x"][0] + g, xb["y"] - c5["b"] / 2 + 5, top) * chan(xb["x"][1] - xb["x"][0] - 2 * g, c5, 1)
     q = K.boxes(K.CHOSEN)["battery box"]["box"]; ya, yb, zb = q[2] - YC, q[3] - YC, q[4] + FL; wb = xb["y"] - c5["b"] / 2 + 5
-    for n, x in enumerate((X0 + q[0] + 280, X0 + q[1] - 280)): p[f"TH01-CHA-FRM-006{n + 1}-A battery sling"] = blk(x - 30, x + 30, -i, wb, zb - 5, zb) + blk(x - 30, x + 30, -i, -i + 5, zb, 660) + blk(x - 30, x + 30, wb - 5, wb, zb, 660)
+    for n, x in enumerate((X0 + q[0] + 280, X0 + q[1] - 280)): p[f"TH01-CHA-FRM-006{n + 1}-A battery sling"] = blk(x - 60, x + 60, -i, wb, zb - 12, zb) + blk(x - 60, x + 60, -i, -i + 12, zb, 660) + blk(x - 60, x + 60, wb - 12, wb, zb, 660)
     return p
 
 
@@ -71,7 +71,7 @@ if __name__ == "__main__":
     ax = K.v("layout", "axle_x"); lo, hi = K.C["under_floor"]["adjust"]; fr, ho = frame(), house(); bad = {"frame in itself": clashes(fr), "frame and house": clashes(fr, ho)}
     for n, a, up in (("axles as planned", ax, 0), ("planned, wheels 100 mm up", ax, 100), ("axles forward, wheels up", ax - lo, 100), ("axles back, wheels up", ax + hi, 100)):
         g = gear(a, up); bad[f"{n}: running gear and house"] = clashes(g, ho); bad[f"{n}: running gear and frame"] = clashes(g, fr)
-    kg = {k: v.volume * 1e-9 * RHO["steel" if "sling" in k else "aluminium"] for k, v in fr.items()}; m = sum(kg.values()); cx = sum(v.center().X * kg[k] for k, v in fr.items()) / m; low = min(v.bounding_box().min.Z for v in fr.values())
+    kg = {k: v.volume * 1e-9 * RHO["aluminium"] for k, v in fr.items()}; m = sum(kg.values()); cx = sum(v.center().X * kg[k] for k, v in fr.items()) / m; low = min(v.bounding_box().min.Z for v in fr.values())
     g = gear(ax); al = {**fr, **g}
     for k, v in al.items(): v.label = k
     OUT = ROOT / "cad/chassis/chassis.step"; OUT.parent.mkdir(parents=True, exist_ok=True); export_step(Compound(label="TH-01 chassis, concept", children=list(al.values())), str(OUT)); back = import_step(str(OUT)); v0 = sum(x.volume for x in al.values()); n0 = sum(len(x.solids()) for x in al.values())

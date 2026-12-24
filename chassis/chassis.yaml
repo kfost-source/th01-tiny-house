@@ -30,24 +30,25 @@ rails:                           # d depth, b flange, tf, tw in mm; kind channel
   aluminium 10 in channel, 6.1 lb/ft: {mat: aluminium, kind: channel, d: 254, b: 89, tf: 10.4, tw: 6.35}
 parts:                           # kg/m or kg each. [count, length m, {option: [low, likely, high]}]; "rail" and "leg" weights come from the sections above
   options:
-    aluminium, bolted:   {rail: "aluminium 10 in channel, 6.1 lb/ft", leg: "aluminium 8 in channel, 5.8 lb/ft", cross: 4.6, joints: 0.12}   # 5 in channel; share of the metal for brackets, bolts, isolation
+    aluminium, bolted:   {rail: "aluminium 10 in channel, 6.1 lb/ft", leg: "aluminium 8 in channel, 5.8 lb/ft", cross: 3.93, joints: 0.10}  # 5 in channel; share of the metal for bolts, small brackets, isolation
     steel, lightest beam, bolted: {rail: "steel 8 in beam, 10 lb/ft", leg: "steel 8 in beam, 10 lb/ft", cross: 6.5, joints: 0.10}
     steel, usual welded trailer:  {rail: "steel 8 in beam, 13 lb/ft", leg: "steel 8 in beam, 13 lb/ft", cross: 8.0, joints: 0.07}
   rail_m: [2, 6.70]
   leg_m: [2, 2.75]               # A-shaped tongue from the coupler to the rails behind the bathroom floor's front half
-  cross_m: [6, 1.50]             # front, end of the tongue legs, two between the boxes, two at the rear
+  cross_m: [7, 1.50]             # front (a pair), end of the tongue legs, two between the boxes, two at the rear
   outrigger_m: [8, 0.34]
   battery_beam_m: [1, 1.95]      # carries the walkway side of the battery box between two cross-members
   fixed:                         # kg in all: low, likely, high
     battery slings and tank cradles: [12, 18, 28]
-    axle slide plates, both sides: [10, 14, 22]
+    plates on the rail webs, tongue packers and gussets: [12, 16, 24]
+    axle slide plates and saddles, both sides: [14, 20, 30]
     coupler and nose plates: [12, 18, 24]
     chains and breakaway: [5, 6, 8]
     tongue jack: [7, 11, 18]     # 14 lb is a listed low
     four parked jacks and mounts: [22, 27, 45]   # 23 lb a pair for a listed 5,000 lb scissor jack; high end is a motor-driven set
     rear light bar, tie-down lugs, cooling-unit shelf: [9, 14, 20]
   running:                       # kg in all
-    two 5,200 lb torsion axles with brakes: [172, 208, 218]     # 230 lb listed ship weight each (Northern Tool 129296); low end is the half-axle or lighter-pack case, ASSUMED
+    two 6,000 lb torsion axles with brakes: [208, 235, 260]     # a 5,200 lb one is listed at 230 lb ship weight (Northern Tool 129296); 30 lb more for this size ASSUMED
     four wheels with tyres: [78, 82, 100]        # 45 lb each, seller's figure for ST225/75R15 on aluminium
     spare wheel and carrier: [0, 0, 28]          # about 24 kg, carried in the truck, DEC-015
     nuts, hub sensors, brake wiring: [3, 5, 8]
@@ -62,14 +63,14 @@ frame:                           # the chosen frame, option "aluminium, bolted".
     behind the axles: {x: 6150, sec: C5, n: 1}
     behind the waste tank: {x: 7260, sec: C5, n: 1}
     rear: {x: 8450, sec: C5, n: 1}
-  battery_beam: {sec: C5, y: -158, x: [3130, 5060]}
+  battery_beam: {sec: C5, y: -150, x: [3130, 5060]}
   outrigger: {sec: C5, x: [1845, 4640, 6790, 8450], reach: 1190}       # clear of the wheel opening for every axle place
   sections:                      # aluminium 6061-T6 channels, mm. Weight per foot of C10 confirmed at 6.136 lb by a seller's list; other sizes ASSUMED
     C10: {d: 254, b: 89, tf: 10.4, tw: 6.35, kind: channel}
     C8:  {d: 203, b: 89, tf: 11.9, tw: 6.4, kind: channel}
     C5:  {d: 127, b: 57, tf: 8.1, tw: 4.8, kind: channel}
-  slide: {x: [4850, 6230], t: 10}  # plate under each rail with the hole rows that let the axles move
-  cleat: {t: 8, half: 60, bracket: 140}      # plates on the rail web at every cross-member and axle bracket
+  slide: {x: [4850, 6300], t: 16}  # plate under each rail with the hole rows that let the axles move
+  cleat: {t: 10, half: 60, bracket: 140}      # plates on the rail web at every cross-member and axle bracket
   tube: {I: 1200000, half: 38, z: 360}       # axle tube, steel, 76 mm square, mm4
 ball_z: 500
 wheel:

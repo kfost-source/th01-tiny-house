@@ -137,6 +137,6 @@ if __name__ == "__main__":
                 if v[0] > worst.get(k, (0,))[0]: worst[k] = v
             if sh == 0: say(f"{c}: {f.tot:.0f} kg on the frame, balance error {sum(R) + b + Pz:.1f} N, ball {b/G:.0f} kg, wheels or jacks {', '.join(f'{x/G:.0f}' for x in R)} kg, largest sag {-min(f.u[2::6]) - 0:.1f} mm")
         for k, v in sorted(worst.items(), key=lambda t: -t[1][0]):
-            if k == "axle tube": continue
+            if k == "axle tube": continue                              # a bought part; its bracket moment is in rail_shell.txt
             sf = MAT["fy"] / v[0]; bad += sf < C["loads"]["safety_yield"]; say(f"   {k:38} {v[0]:5.0f} N/mm2 at x {v[3]:.0f} y {v[4]:.0f}, safety on yield {sf:.2f}{'' if sf >= 1.5 else '  UNDER 1.5'}")
     say(f"bars under the asked safety of 1.5: {bad}"); step == 100 and (HERE / "frame3d.txt").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n"); sys.exit(bool(bad))

@@ -123,8 +123,8 @@ bath:
 
 # Masses with no box of their own: [kg, x, z, spread over mm].  x "axle" and "body" as in sim/towing.
 spread:
-  chassis frame:    {line: chassis, kg: 381, ball_x: 4.15, z: 0.55, len: 7.8}     # bolted aluminium, DEC-015, chassis/mass.json; centre from the 3D model plus coupler and jacks
-  running gear:     {line: chassis, kg: 295, ball_x: axle, z: 0.40, len: 0.9}
+  chassis frame:    {line: chassis, kg: 394, ball_x: 4.15, z: 0.55, len: 7.8}     # bolted aluminium, DEC-015, chassis/mass.json; centre from the 3D model plus coupler and jacks
+  running gear:     {line: chassis, kg: 322, ball_x: axle, z: 0.40, len: 0.9}
   shell:            {line: shell, kg: 956, ball_x: 5.15, z: 2.05, len: box}
   glass and door:   {line: windows_doors, kg: 280, ball_x: 4.90, z: 2.40, len: box}
   roof panels:      {line: solar, kg: 70, ball_x: 5.15, z: 3.45, len: 6.2}

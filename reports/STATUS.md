@@ -1,14 +1,14 @@
 # Status
 
-**2026-12-24. Stage: Concept. Gate 1 studies are combined and the floor plan is chosen.** Recommendation: draw the chassis around it.
+**2026-12-24. Stage: Concept. Gate 1 studies are combined, the floor plan is chosen and the chassis is sized and drawn.** Recommendation: get the weight down before detailing anything.
 
 ## Where the design stands
 
-See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 4.
+See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 5.
 
 - Floor plan B, front bath (DEC-013, DEC-014): everything fits, see `reports/gate-1/layout.md`.
-- **Likely real weight 4,432 kg, margin 2.3%**, once 21 uncounted items are added (ASSUMED, `layout/uncounted.csv`). That is 350 kg short of the 10% rule.
-- Ready to tow 4,110 kg, margin 9.4%. The rule is 10%, so 28 kg must be found.
+- **Likely real weight 4,518 kg, margin 0.4%**, once 21 uncounted items are added (ASSUMED, `layout/uncounted.csv`). That is about 436 kg short of the 10% rule. The savings of the separate weight study are not in here.
+- Ready to tow 4,196 kg on the budget, margin 7.5%, 114 kg short of the rule. The sized chassis added 86 kg (DEC-015).
 - Food at most about 660 g/day in the best months with the garden vented, 630 to 650 with its water kept, against 800. More shelves do not close the gap while the water is kept; more solar power would be needed. Over a year 408 to 543 g/day if the plants' water is kept, 447 to 626 if not.
 - Daylight passes in the model with a wide margin. Humidity passes only if the interior stores moisture as assumed. Sway passes at the 88 km/h design speed; at 105 km/h it is not secure.
 - Winter power falls short in Minneapolis and Seattle. A cooling failure in summer is dangerous.
@@ -25,9 +25,19 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 4
 
 ## Next
 
-1. Chassis: draw the frame around the boxes under the floor and check springs. Its limits are at the end of `reports/gate-1/layout.md`. Then rerun heat, moisture and crops with this plan.
-2. Find about 350 kg, or drop features. Draw the chassis for the full 4,536 kg.
+1. Find about 440 kg, or drop features.
+2. Chassis: design the axle mount and the joints, then a trailer engineer's review (contact needs the owner's yes). Rerun heat, moisture and crops with this floor plan.
 3. Grow trial: plant water use and yields move the results most.
+
+## Chassis (2026-12-24)
+
+- **Result:** bolted aluminium frame, 394 kg with tongue, coupler and jacks; axles, brakes and wheels 322 kg; 716 kg in all, range 613 to 895. Steel would be 170 to 280 kg heavier. The spare wheel rides in the truck.
+- **Fits:** no clash with battery, tanks, floor or wheel covers over the whole axle range. Lowest part 305 mm above the road.
+- **Strength:** passes the brief's 3 g, braking, side and raised-wheel loads in the models, away from the joints.
+- **Not shown:** joint edges, the axle mount, fatigue on roads rougher than 0.20 g rms, vibration modes. The rail depends on a stiff axle tube.
+- **Towing:** the axles must be set after weighing. At 4,518 kg the drawn place gives 1,159 lb on the hitch, over the 1,100 lb limit. At that weight 105 km/h fails the sway test; 88 km/h passes.
+- **Files:** `reports/gate-1/chassis.md`, `decisions/DEC-015.md`, `chassis/`, `cad/chassis/chassis.step`, `sim/towing/chassis_sway.py`, `tests/test_chassis.py`.
+- **Checked:** by a separate reviewer, 12 findings, acted on or stated. The corrected version was not reviewed again.
 
 ## Floor plan (2026-12-24)
 

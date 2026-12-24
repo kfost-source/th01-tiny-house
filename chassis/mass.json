@@ -3,75 +3,75 @@
   "parts": {
    "rails": 120.6,
    "tongue": 48.5,
-   "cross": 41.4,
-   "outriggers": 12.5,
-   "battery_beam": 9.0,
-   "joints": 27.8
+   "cross": 41.3,
+   "outriggers": 10.7,
+   "battery_beam": 7.7,
+   "joints": 22.9
   },
   "frame": [
-   316,
-   381,
-   477
+   324,
+   394,
+   499
   ],
   "running": [
-   253,
-   295,
-   354
+   289,
+   322,
+   396
   ],
   "total": [
-   569,
-   676,
-   831
+   613,
+   716,
+   895
   ]
  },
  "steel, lightest beam, bolted": {
   "parts": {
    "rails": 195.2,
    "tongue": 80.1,
-   "cross": 58.5,
+   "cross": 68.2,
    "outriggers": 17.7,
    "battery_beam": 12.7,
-   "joints": 36.4
+   "joints": 37.4
   },
   "frame": [
-   445,
-   529,
-   646
+   471,
+   562,
+   690
   ],
   "running": [
-   253,
-   295,
-   354
+   289,
+   322,
+   396
   ],
   "total": [
-   698,
-   824,
-   1000
+   760,
+   884,
+   1086
   ]
  },
  "steel, usual welded trailer": {
   "parts": {
    "rails": 255.4,
    "tongue": 104.8,
-   "cross": 72.0,
+   "cross": 84.0,
    "outriggers": 21.8,
    "battery_beam": 15.6,
-   "joints": 32.9
+   "joints": 33.7
   },
   "frame": [
-   539,
-   636,
-   768
+   567,
+   671,
+   815
   ],
   "running": [
-   253,
-   295,
-   354
+   289,
+   322,
+   396
   ],
   "total": [
-   792,
-   931,
-   1122
+   856,
+   993,
+   1211
   ]
  }
 }

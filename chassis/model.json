@@ -2,15 +2,15 @@
  "kg": {
   "rail": 120.2,
   "tongue leg": 50.2,
-  "slide plate": 6.6,
+  "slide plate": 11.2,
   "outrigger": 11.2,
   "cross-member": 41.3,
   "battery beam": 7.4,
-  "battery sling": 6.0
+  "battery sling": 9.8
  },
- "metal": 242.5,
- "centre_x": 4344,
- "lowest": 312,
+ "metal": 251.0,
+ "centre_x": 4363,
+ "lowest": 305,
  "clashes": {
   "frame in itself": [],
   "frame and house": [],
