@@ -4,7 +4,7 @@
 
 **Result: SYS-006 is not met.** Of 90 failures in [safety/fmea.csv](../../safety/fmea.csv), 44 can alone hurt somebody or stop heat, cooling, fresh air, water, light or an alarm; 8 of these only stop the tap water. Eleven more could not be judged. The worst pattern: **house power goes off at night, the air stops, and nobody is woken.**
 
-Scores are ASSUMED judgement: severity x likelihood x how hard it is to notice, each 1 to 5. They sort the work; they are not odds. The power (DEC-024), control (DEC-025), layout (DEC-022) and three-days studies are unmerged drafts, so all that rests on them is provisional.
+Scores are ASSUMED judgement: severity x likelihood x how hard it is to notice, each 1 to 5. They sort the work; they are not odds. The control (DEC-025), layout (DEC-022) and three-days studies were unmerged drafts, and the power design (DEC-024) was read before it was merged, so all that rests on them is provisional.
 
 ## The ten worst gaps
 
@@ -58,9 +58,9 @@ Also at 36: mixing valve that fails hot (W15), mushroom-chamber fan (C21), hand 
 
 No line is timed against the 60 seconds.
 
-## Proposed changes
+## Proposed changes, entered in the requirements and hazard list the same day
 
-**New hazards:** NEW-01 whole house power off while people sleep or a pet is alone, harm 5. NEW-02 false alarm, broken wire or knob stops heat and cooling, 5. NEW-03 a protection is dead and nobody knows, 5. NEW-04 no water at the taps, 2. NEW-05 a stuck warmer overheats battery or tank, 5. NEW-06 sewage or sewer gas indoors, 3.
+**New hazards:** HZ-53 whole house power off while people sleep or a pet is alone, harm 5. HZ-54 false alarm, broken wire or knob stops heat and cooling, 5. HZ-55 a protection is dead and nobody knows, 5. HZ-56 no water at the taps, 2. HZ-57 a stuck warmer overheats battery or tank, 5. HZ-58 sewage or sewer gas indoors, 3.
 
 - **SYS-006:** add heat, cooling, waking sleepers and an empty house. Say what "no second safety device" means: read strictly, a CO alarm behind a cracked heater already breaks it.
 - **SAF-14:** alarm at 2,000 ppm with its own battery and no software. **SAF-12:** hot-tank thermometer.

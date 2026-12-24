@@ -60,10 +60,10 @@ RELATIONS:
 UID: SAF-02
 STATUS: Draft
 OWNER_ROLE: Electrical power
-HAZARDS: HZ-01, HZ-51, HZ-52
+HAZARDS: HZ-01, HZ-51, HZ-52, HZ-57
 TITLE: Battery protects itself
 STATEMENT: The battery shall refuse to charge when frozen and disconnect on a fault, without the home server.
-PASS_LIMIT: No charging with any cell below 0 °C. Over-voltage, under-voltage, over-current, over-temperature and short circuit each open the disconnect within the pack maker's own limit, ten out of ten times, with the server off. Without software: no source charges a half whose cells are below 3 °C, measured by a sensor that is not the battery's own, and when packs switch off in full sun the bus voltage stays below the lowest rating of anything on it.
+PASS_LIMIT: No charging with any cell below 0 °C. Over-voltage, under-voltage, over-current, over-temperature and short circuit each open the disconnect within the pack maker's own limit, ten out of ten times, with the server off. Without software: no source charges a half whose cells are below 3 °C, measured by a sensor that is not the battery's own, and when packs switch off in full sun the bus voltage stays below the lowest rating of anything on it. Two separate cut-outs in line, a heat fuse the second, guard frost charging and every warmer of battery, tanks and pipes.
 PROOF: VT-16, supplier data, then fault injection.
 BASIS: ASSUMED.
 STANDING: Not studied.
@@ -215,7 +215,7 @@ OWNER_ROLE: Water
 HAZARDS: HZ-07
 TITLE: No Legionella
 STATEMENT: Hot water, cold water, tanks and the shower loop shall not grow Legionella.
-PASS_LIMIT: Stored hot water at 60 °C or more. Drinking water in tank and cold pipes at 25 °C or less; after 24 hours above that an alarm that needs no server asks to empty and refill it before use. No dead pipe longer than 1 m. Automatic flush after 3 days without use. Loop water is not kept from one shower to the next. Laboratory finds less than 1 colony per mL after a 14-day idle trial.
+PASS_LIMIT: Stored hot water at 60 °C or more. Drinking water in tank and cold pipes at 25 °C or less; after 24 hours above that an alarm that needs no server asks to empty and refill it before use. No dead pipe longer than 1 m. Automatic flush after 3 days without use. Loop water is not kept from one shower to the next. Laboratory finds less than 1 colony per mL after a 14-day idle trial. The hot tank has a thermometer with a warning, and after any time below 55 °C it is heated to 60 °C before water is drawn, saving modes included.
 PROOF: Drawing review, then laboratory tests by a water specialist.
 BASIS: ASSUMED.
 STANDING: Not met: with hand taps nothing flushes by itself (DEC-023). The rest is concept: heater held at 60 °C, short branches, warning when the tank passes 25 °C.
@@ -242,10 +242,10 @@ RELATIONS:
 UID: SAF-14
 STATUS: Draft
 OWNER_ROLE: Climate
-HAZARDS: HZ-08
+HAZARDS: HZ-08, HZ-53
 TITLE: Air to breathe at night
 STATEMENT: People asleep shall have enough fresh air, also with one fan stopped.
-PASS_LIMIT: Two people asleep, doors and windows shut, eight hours: carbon dioxide at the pillow 1,500 ppm or less; with one fan stopped 2,500 ppm or less and an alarm at 2,000. The two fans have separate supplies. No power mode, the strictest included, switches both fans off, and a stopped fan sounds an alarm. Of the 15 L/s of fresh air 10 are ducted to the bed. The bed space has a curtain, or a door with a fixed gap of 100 cm² or more, never a tight door. A carbon dioxide alarm at every bed runs on its own battery, and it and the stopped-fan alarm wake people: 75 dBA or more at the pillow. One person opens a fresh-air vent by hand, without power, in 60 seconds or less.
+PASS_LIMIT: Two people asleep, doors and windows shut, eight hours: carbon dioxide at the pillow 1,500 ppm or less; with one fan stopped 2,500 ppm or less and an alarm at 2,000. The two fans have separate supplies. No power mode, the strictest included, switches both fans off, and a stopped fan sounds an alarm. Of the 15 L/s of fresh air 10 are ducted to the bed. The bed space has a curtain, or a door with a fixed gap of 100 cm² or more, never a tight door. A carbon dioxide alarm at every bed runs on its own battery, and it and the stopped-fan alarm wake people: 75 dBA or more at the pillow. One person opens a fresh-air vent by hand, without power, in 60 seconds or less. The carbon dioxide alarm, at 2,000 ppm, and a sounder for 'house power is off' work without software and without house power.
 PROOF: VT-16, then measurement.
 BASIS: ASSUMED. Two sleepers give about 0.007 L/s, so 15 L/s adds about 470 ppm to outdoor air and 7.5 L/s about 930 (CALCULATED).
 STANDING: Partly met, by hand sum with the fans running. With no fan at all two people head for about 6,900 ppm (CALCULATED, provisional, under review), and pass 2,500 ppm after about 1.4 hours and 5,000 after 3.8 to 5.6 (SIMULATED, provisional). So the fans must stay on when power is short. That, the alarms, the duct to the bed and the hand vent are not designed. The bed space rule comes from the climate study and is still in review.
@@ -347,10 +347,10 @@ RELATIONS:
 UID: SAF-21
 STATUS: Draft
 OWNER_ROLE: Building physics
-HAZARDS: HZ-14
+HAZARDS: HZ-14, HZ-53, HZ-54
 TITLE: Heat with nobody there
 STATEMENT: When the main cooling fails on a hot day the house shall keep one place cool enough to survive, open and shade itself, and warn people.
-PASS_LIMIT: Mini-split and server lost on the hottest July day of each study city: the sleeping area stays at 35 °C or less for 24 hours by a means that does not need the mini-split, and no other room gets more than 3 °C above the outdoor air. First alarm, siren and message: whenever cooling is lost in the hot season, or any room passes 28 °C, whatever the temperature outside. Second alarm, separate and louder, with its own sensor and battery: any room at 30 °C, everybody leaves now. All glass has screens on the outside that one person closes by hand, without power, in 5 minutes or less. The emergency card says: children, older or ill people, pregnant women and pets leave at the first alarm; everyone leaves when cooling is not back in 30 minutes or at the second alarm, whichever is first.
+PASS_LIMIT: Mini-split and server lost on the hottest July day of each study city: the sleeping area stays at 35 °C or less for 24 hours by a means that does not need the mini-split, and no other room gets more than 3 °C above the outdoor air. First alarm, siren and message: whenever cooling is lost in the hot season, or any room passes 28 °C, whatever the temperature outside. Second alarm, separate and louder, with its own sensor and battery: any room at 30 °C, everybody leaves now. All glass has screens on the outside that one person closes by hand, without power, in 5 minutes or less. The emergency card says: children, older or ill people, pregnant women and pets leave at the first alarm; everyone leaves when cooling is not back in 30 minutes or at the second alarm, whichever is first. All of this also holds after any one other failure, a false alarm, a broken wire or a wrongly set mode knob included.
 PROOF: VT-23 with the failure added, then a test.
 BASIS: ASSUMED. The 30 minutes is the project's own choice, not a medical rule. In the hard case (cooling lost at noon, shades open, house at 28 °C) rooms pass 30 °C after about 15 minutes in both Phoenix and Atlanta, and 32 °C after about 35 minutes in Phoenix and 45 in Atlanta (SIMULATED, climate study, in review).
 STANDING: Not met: 41 to 49 °C by model with all cooling lost. Two climate units are now chosen (DEC-029), so one failure leaves one running, but in the hard case in Phoenix the rooms still reach 32 °C with it. No outside screens and no second alarm are designed.
@@ -363,10 +363,10 @@ RELATIONS:
 UID: SAF-22
 STATUS: Draft
 OWNER_ROLE: Climate
-HAZARDS: HZ-22, HZ-26, HZ-44
+HAZARDS: HZ-22, HZ-26, HZ-44, HZ-54
 TITLE: Cold with the power lost
 STATEMENT: In deep cold with all power lost, people shall stay warm and pipes whole long enough to act.
-PASS_LIMIT: Minneapolis, coldest hour on record of 2023 to 2025 (-34 °C): backup heater holds 18 °C or more in the room and above 0 °C at every water part for 18 hours. Diesel aboard in winter lasts 72 hours in the worst three days of the study cities with the fresh-air heat exchanger iced up, with 10% to spare. Alarm at 4 °C. One person drains all water in 10 minutes or less, and nothing cracks at -15 °C after that. Drained water leaves 2 m or more from the steps and ways out. The garden damper shuts by itself below 2 °C outdoors and when power is lost.
+PASS_LIMIT: Minneapolis, coldest hour on record of 2023 to 2025 (-34 °C): backup heater holds 18 °C or more in the room and above 0 °C at every water part for 18 hours. Diesel aboard in winter lasts 72 hours in the worst three days of the study cities with the fresh-air heat exchanger iced up, with 10% to spare. Alarm at 4 °C. One person drains all water in 10 minutes or less, and nothing cracks at -15 °C after that. Drained water leaves 2 m or more from the steps and ways out. The garden damper shuts by itself below 2 °C outdoors and when power is lost. Heat also comes back after any one failure, a false alarm or a broken wire included, shown below -25 °C, where the climate units stop.
 PROOF: VT-13, then a cold test.
 BASIS: Heater figures from DEC-017, the -15 °C from the owner's brief. Times ASSUMED. Diesel in 72 hours in Minneapolis: up to 10.3 L, about 13.8 L when the heat exchanger ices up (climate study, SIMULATED, in review).
 STANDING: Not met: a bare pipe freezes in about 9 minutes at -18 °C with no heat, only the drinking pipes drain by themselves in the concept, and tanks and battery under the floor have no protection (DEC-023). The planned 15 L of diesel, a 5 L tank and a 10 L can, is about 0.2 L short of 13.8 L plus 10%, so it may not be enough.
@@ -381,7 +381,7 @@ OWNER_ROLE: Climate
 HAZARDS: HZ-27, HZ-28
 TITLE: Backup heater and hood do no harm
 STATEMENT: The burner and the stove hood shall not put fumes in the house or start a fire.
-PASS_LIMIT: Smoke and gas tests in wind and snow: carbon monoxide at the pillow 9 ppm or less over 8 hours. The alarm stops the heater within 60 seconds. Nothing that burns gets hotter than 90 °C, no surface that can be touched hotter than 60 °C. No exhaust fan, hood or shower, can run together with the heater, and the hood runs only with a window open. With every allowed set of fans running the house is pulled down by 5 Pa or less against outdoors.
+PASS_LIMIT: Smoke and gas tests in wind and snow: carbon monoxide at the pillow 9 ppm or less over 8 hours. The alarm stops the heater within 60 seconds. Nothing that burns gets hotter than 90 °C, no surface that can be touched hotter than 60 °C. No exhaust fan, hood or shower, can run together with the heater, and the hood runs only with a window open. With every allowed set of fans running the house is pulled down by 5 Pa or less against outdoors. A second way to stop the burner lies outside its own electronics, a fuel valve closed by the carbon monoxide alarm and a fuel tap in reach. Each exhaust fan is locked out by hardware while the heater runs.
 PROOF: Drawing review by a heating professional, then tests.
 BASIS: ASSUMED.
 STANDING: Not designed beyond the concept. The heater's listing is not confirmed.
@@ -645,6 +645,21 @@ STANDING: Not met: the raised bed has only its stairs, and its window is more th
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-011
+
+[REQUIREMENT]
+UID: SAF-41
+STATUS: Draft
+OWNER_ROLE: Safety
+HAZARDS: HZ-55, HZ-58
+TITLE: Protections are tested
+STATEMENT: Every protection that can fail without being noticed shall have a test, an interval and an end date.
+PASS_LIMIT: A list names every alarm, sensor, cut-out, contactor, relief valve, water trap and earth-fault device that protects people. Each has a test one person can do in 5 minutes or less without tools, an interval of 12 months or less, and a replacement date on the part. The house reminds people, and the paper card in the emergency folder does the same without the server. In a trial with one dead protection of each kind, every one is found at its next test.
+PROOF: Failure analysis, inspection, then the trial.
+BASIS: ASSUMED, from the first failure analysis (reports/gate-3/failure-analysis.md).
+STANDING: Not designed. The failure analysis found alarms, leak sensor, contactors, earth-fault device and relief valve that can be dead for months.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
 
 [REQUIREMENT]
 UID: LEG-01

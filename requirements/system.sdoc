@@ -50,7 +50,7 @@ STATEMENT: Ready-to-tow mass shall not exceed 5,670 kg (12,500 lb) with everythi
 PASS_LIMIT: Certified scale, axles plus hitch, with the travel water, the full cargo list and all loose parts aboard: 12,500 lb or less after adding the scale's own error. On paper before that: 10% margin until preliminary design closes, 7% until critical design closes, 3% until weighed.
 PROOF: VT-01 mass roll-up from CAD, then a certified scale.
 BASIS: SOURCED, owner's decision of 2026-12-24 (DEC-019), was 10,000 lb. Margins from the owner's brief.
-STANDING: Not met with its 10% margin. 5,175 kg likely on the gooseneck, a margin of 8.7%, 72 kg short (revision 11). It is being reworked, provisionally to 5,289 kg, a margin of 6.7%; with the heavy end of the chassis 358 kg short before that (CALCULATED from ASSUMED parts, DEC-020). The food and electrical drafts would add about 113 kg.
+STANDING: Not met with its 10% margin on the present gooseneck: 5,368 kg likely, 5.3% (CALCULATED from ASSUMED parts, weight study DEC-028, sim/weight/gooseneck/trailers.txt). A gooseneck 1.0 m shorter: 5,161 kg, 9.0%. A bumper-pull with an 8.0 m body: 4,966 kg, 12.4%. The owner has been asked which one. The shared numbers still add up to 5,175 kg and change with that choice.
 COMMENT: Only the old bumper-pull frame was checked in detail, at 4,536 kg, so nothing may be towed at the new weight before the gooseneck's frame is checked (SAF-06).
 
 [REQUIREMENT]
@@ -103,12 +103,13 @@ COMMENT: The inside of the closed garden runs wetter than this test and its fram
 UID: SYS-006
 STATUS: Draft
 OWNER_ROLE: Safety
+HAZARDS: HZ-56
 TITLE: Single failure
 STATEMENT: Any single failure shall leave the house safe, with lights, exit, alarms, water shutoff and ventilation working.
-PASS_LIMIT: For every row of the failure analysis, one fault at a time, and after 60 seconds: at least 10 lux on the floor of both ways out for 90 minutes, both exits open by hand, smoke and carbon monoxide alarms sound, the water shuts off, and at least 7.5 L/s of fresh air flows or can be let in by hand. No fault may need a second safety device to work.
+PASS_LIMIT: For every row of the failure analysis, one fault at a time, and after 60 seconds: at least 10 lux on the floor of both ways out for 90 minutes, both exits open by hand, smoke and carbon monoxide alarms sound, the water shuts off, and at least 7.5 L/s of fresh air flows or can be let in by hand. If the fresh air must be let in by hand, an alarm wakes sleepers first. Heat of 16 °C or more in winter and an open, shaded house in summer also stay without anyone's help, for 24 hours, since the house may be empty or hold a pet. The fault itself and the device that answers it count as one line of defence: the house stays safe when that device works, and its hidden failure is found by SAF-41.
 PROOF: Failure analysis, VT-16, then fault injection on the real house.
-BASIS: SOURCED, owner's brief. Times, light and air flow ASSUMED.
-STANDING: Not studied. The failure analysis is Gate 3 work.
+BASIS: SOURCED, owner's brief. Times, light, air flow, 16 °C and the 24 hours ASSUMED.
+STANDING: Not met. In the first failure analysis 44 of 90 failures in water, power, climate and controls can alone hurt somebody or stop heat, cooling, fresh air, water, light or an alarm; 8 of them only stop the tap water, and 11 more could not be judged (scores ASSUMED, drafts of the power and control designs). Trailer and shell are not covered.
 
 [REQUIREMENT]
 UID: SYS-007
@@ -119,7 +120,7 @@ STATEMENT: Every automated function shall have a manual control that works with 
 PASS_LIMIT: With the home server and all controllers without power, a person works every line of the list of automated functions by hand, without tools. 100% of the lines pass. Safety functions take 60 seconds or less from anywhere in the house.
 PROOF: VT-16, then inspection and demonstration.
 BASIS: SOURCED, owner's brief. The 60 seconds ASSUMED.
-STANDING: Not studied. The list of automated functions is still to be written.
+STANDING: Not met. A first list exists (reports/gate-3/failure-analysis.md). Missing are a fuel tap for the backup heater, switches for the water heater and warmers, a toilet flush without its pump, hand control of the small safety fans, drinking water with the ultraviolet lamp out, and a sign that a hand switch is not on automatic.
 
 [REQUIREMENT]
 UID: SYS-008
@@ -138,9 +139,9 @@ STATUS: Draft
 OWNER_ROLE: Water
 TITLE: Leaks
 STATEMENT: Any leak above 0.5 L/min shall be detected and isolated within 60 seconds.
-PASS_LIMIT: A leak of 0.5 L/min is opened at the farthest point of each pressurised pipe zone, ten times each: with all taps shut, with a tap running, with the server off and with power lost. Every time the flow has stopped 60 seconds later. Every tap has a switch, so that a leak is told from a tap in use. Every tank, heater, drain joint and nutrient loop stands over a pan with a sensor that shuts the valves and sounds within 60 seconds of 0.5 L reaching it.
+PASS_LIMIT: A leak of 0.5 L/min is opened at the farthest point of each pressurised pipe zone, ten times each: with all taps shut, with a tap running, with the server off and with power lost. Every time the flow has stopped 60 seconds later. Every tap has a switch, so that a leak is told from a tap in use. Every tank, heater, drain joint and nutrient loop stands over a pan with a sensor that shuts the valves and sounds within 60 seconds of 0.5 L reaching it. Before it is stopped a leak behind an open tap lets out 5 L or less.
 PROOF: Test on the pipe mock-up, then in the house.
-BASIS: SOURCED, owner's brief. Number of runs ASSUMED.
+BASIS: SOURCED, owner's brief. Number of runs and the 5 L ASSUMED.
 STANDING: Not met. With all taps shut 0.5 L/min is stopped in about 38 seconds by sum of timers (CALCULATED, DEC-023). While a tap runs the time is not known, and a leak at the drinking tank or before the main valve cannot be shut off by itself.
 
 [REQUIREMENT]
