@@ -11,7 +11,7 @@ for d in ("layout", "sim/towing"): sys.path.insert(0, str(ROOT / d))
 import check_layout as K  # noqa: E402
 from loads import P, axle_for, props  # noqa: E402
 
-S = yaml.safe_load((HERE / "savings.yaml").read_text(encoding="utf-8")); CAP = K.v("limits", "loaded_mass"); GOAL = 0.9 * CAP; LB = 2.20462
+S = yaml.safe_load((HERE / "savings.yaml").read_text(encoding="utf-8")); CAP = K.v("chassis", "design_mass"); GOAL = 0.9 * CAP; LB = 2.20462
 U = [dict(r, **{k: float(r[k]) for k in ("low_kg", "likely_kg", "high_kg")}) for r in csv.DictReader((ROOT / "layout/uncounted.csv").open(encoding="utf-8"))]
 BOX = K.boxes(K.CHOSEN); lines = {**P["mass_budget"], **P["load_budget"]}; val = lambda k: lines[k]["value"]
 NOW = sum(x["value"] for x in lines.values()); DELTA = {c["name"]: c["new"][1] - c["now"] for c in S["changes"]}; BEFORE = NOW - sum(DELTA.values())

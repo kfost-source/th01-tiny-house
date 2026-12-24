@@ -13,7 +13,7 @@ def test_released_file_passes():
 
 
 @pytest.mark.parametrize("change", [
-    lambda p: p["limits"]["loaded_mass"].update(value=4600),
+    lambda p: p["limits"]["loaded_mass"].update(value=5700),
     lambda p: p["power"]["battery_nominal"].update(value=20),
     lambda p: p["shell"]["wall_core"].pop("owner"),
     lambda p: p["shell"]["wall_core"].pop("label"),
@@ -42,6 +42,12 @@ def test_live_masses_add_up_and_stay_under_the_cap():
     # garden 318, interior 326, automation 35, safety 25, small items 301, then travel water 55 and cargo 270
     p = load(); s = lambda k: sum(v["value"] for v in p[k].values())
     assert s("mass_budget") == 4043 and s("mass_budget") + s("load_budget") == 4368 <= p["limits"]["loaded_mass"]["value"]
+
+
+def test_weight_limit_is_12500_lb_and_the_drawn_frame_is_only_good_for_less():
+    p = load(); cap, frame = p["limits"]["loaded_mass"]["value"], p["chassis"]["design_mass"]["value"]
+    assert round(cap * 2.20462, -1) == 12500 and p["limits"]["target_mass"]["value"] == round(cap * (1 - p["limits"]["mass_margin_pdr"]["value"]))
+    assert frame == 4536 < cap       # change this line only together with a chassis that has been checked for the new weight
 
 
 def test_solar_parts_add_up():
