@@ -9,7 +9,7 @@ import house as H  # noqa: E402
 L = H.L
 
 ON = {"PWR": {"room_unit": True, "comfort_a": True, "comfort_b": True, "inverter_a": True, "inverter_b": True, "server": True, "fridge": True, "charge": True, "hot_water": True, "starlink": True}, "WTR": {"main_valve": True, "pump": True, **{f"zone_{z}": True for z in L.ZONES}},
-      "CLM": {"hp": "heat", "backup": True, "fan1": 1.0, "fan2": 1.0, "dehum": True, "damper": True, "hood_ok": True, "shades": False}, "GDN": {"lamps_a": 1.0, "lamps_b": 1.0, "flood": True, "doser": True},
+      "CLM": {"hp": "heat", "backup": True, "fan1": 1.0, "fan2": 1.0, "dehum": True, "damper": True, "hood_ok": True, "screens": False, "tell_out": False}, "GDN": {"lamps_a": 1.0, "lamps_b": 1.0, "flood": True, "doser": True},
       "TRV": {"ready": True, "cab_warning": False, "cab_note": False}, "PNL": {"tell_out": False, "buzzer": False, "lights_on": False, "water_ok": True, "trip_ok": True, "burner_ok": True, "bay_fan": False}}
 OFF = {n: {k: ("off" if k == "hp" else False if isinstance(v, bool) else 0) for k, v in d.items()} for n, d in ON.items()}
 SAY = {"PWR": [{"shed_a": 0, "shed_b": 0, "strict": False}, {"shed_a": 4, "shed_b": 4, "strict": True}], "WTR": [{"leak": "", "waste_full": False, "water_on": True}, {"leak": "x", "water_on": False}], "CLM": [{}, {}], "GDN": [{}, {}], "TRV": [{"missing": []}, {}], "PNL": [{"mode": "HOME"}, {"mode": "TRAVEL"}]}
@@ -32,7 +32,7 @@ def controller_faults():
 
 
 def hardware_faults():
-    for k in ("feed_A", "feed_B", "half_a", "half_b", "inverter_a", "inverter_b", "fan1", "fan2", "heatpump", "backup", "relay_wet", "relay_co", "relay_air", "relay_gas", "garden_pump", "heat_alarm", "co2_alarm", "frost", "alarm_1", "thermostat_wall"): yield k, "dead", {k: "dead"}
+    for k in ("feed_A", "feed_B", "half_a", "half_b", "inverter_a", "inverter_b", "fan1", "fan2", "heatpump", "backup", "relay_wet", "relay_co", "relay_air", "relay_gas", "garden_pump", "heat_alarm", "co2_alarm", "screens", "frost", "alarm_1", "thermostat_wall"): yield k, "dead", {k: "dead"}
     yield "valve", "stuck open", {"valve": "stuck open"}
     yield "relay_pump", "stuck on", {"relay_pump": "stuck on"}
     for k in ("relay_loop", "relay_hood", "thermostat_charge"): yield k, "bridged", {k: "bridged"}

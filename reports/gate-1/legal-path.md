@@ -2,6 +2,8 @@
 
 Status: Concept. 2026-12-24. Serves gap C-19, SYS-001 and SYS-011. This is engineering research, not legal advice. **Nothing here says that TH-01 is legal, certified or safe.** Only the authorities named in the [compliance matrix](../../requirements/compliance-matrix.csv) can decide that.
 
+> **2026-12-24, later: the weight limit is now 12,500 lb and a gooseneck is being studied.** What that changes is in [Above 10,000 lb](#above-10000-lb-and-as-a-gooseneck). It replaces the "Weight rating" row further down. The three trailers still open are compared in [legal-three-trailers.md](legal-three-trailers.md).
+
 ## The answer
 
 1. **Design basis: build and inspect the house to NFPA 1192, the recreational vehicle (RV) standard.** It is the only one of the five paths that fits a small house that moves often, and several places that allow wheeled homes ask for it.
@@ -86,10 +88,37 @@ These examples were chosen because their sources could be read, and to show how 
 | --- | --- | --- |
 | Whose rule is the width? | The federal 102 inch rule covers commercial vehicles. FHWA says [RVs are not covered](https://ops.fhwa.dot.gov/FREIGHT/publications/size_regs_final_rpt/), so each state decides | The basis given for 2,590 mm in the brief is wrong for this house. `th01.yaml` now uses 2,438 mm |
 | 96 inch roads | [New York](https://www.nysenate.gov/legislation/laws/VAT/385) starts from 96 inches and allows 102 on listed highways and, outside New York City, on roads with lanes of 10 ft or more. A [trade source](https://askthervengineer.com/your-know-it-all-guide-to-rv-width-and-why-it-matters/) lists AL, AZ, IL, MD, MO, NY, TN, WV and DC with 96 inch limits on some roads | A body and fenders within 2,438 mm avoid the question |
-| Weight rating | Trailers rated at 10,000 lb or less follow [FMVSS 110](https://www.law.cornell.edu/cfr/text/49/571.110): tire placard, cargo label, and water counted as cargo. Reflective tape is required on wide trailers rated [over 10,000 lb](https://www.law.cornell.edu/cfr/text/49/571.108), except those made only for living or office use | Rate the trailer at exactly 10,000 lb. Fit the tape anyway |
+| Weight rating | Trailers rated at 10,000 lb or less follow [FMVSS 110](https://www.law.cornell.edu/cfr/text/49/571.110): tire placard, cargo label, and water counted as cargo. Reflective tape is required on wide trailers rated [over 10,000 lb](https://www.law.cornell.edu/cfr/text/49/571.108), except those made only for living or office use | Replaced, see [Above 10,000 lb](#above-10000-lb-and-as-a-gooseneck) |
 | Who certifies the trailer? | NHTSA letters differ. In [1986](https://nhtsa.gov/node/57996) it said a person assembling a trailer for their own use is not governed by the federal standards. In [1970](https://www.nhtsa.gov/node/64176) and [1972](https://www.nhtsa.gov/node/65806) it said trailers built by do-it-yourselfers must meet the lighting standard | The 1972 letter answered a publisher of do-it-yourself plans: the rules bind the finished trailer, not the plans. Meet the standards anyway, and put every step needed for that in our build guide. Anyone who builds to sell must certify and [label](https://www.law.cornell.edu/cfr/text/49/567.4) each trailer |
 | Brakes | In an RVIA [table from 2017](https://www.rvia.org/system/files/media/file/Trailer%20Brake%20Requirements.pdf) almost every state with a clear entry requires brakes well below our weight, many on all wheels. The table came through damaged and breakaway rules could not be read | Keep brakes on every wheel and a breakaway system, as in the brief |
 | Title and plate | A one-off trailer usually needs receipts, an inspection and a state-issued number, for example in [Connecticut](https://portal.ct.gov/dmv/vehicle-services/get-vehicle-inspection/homemade-trailers) and [Texas](https://prod-origin.txdmv.gov/sites/default/files/body-files/Assembled_Trailers_Information_Sheet.pdf) | Keep every receipt and photo from the first weld. A bought, certified chassis with its own papers is simpler |
+
+## Above 10,000 lb, and as a gooseneck
+
+Added 2026-12-24 for DEC-019. The federal rules in this section were opened and read in the government's own text of 2026-12-01 (eCFR). State licence rules come from a trade table of 2017 and search summaries, and are weaker.
+
+| Topic | Bumper hitch, 12,500 lb | Gooseneck, 12,500 lb |
+| --- | --- | --- |
+| Commercial licence | [Federal rule](https://www.ecfr.gov/current/title-49/section-383.5): only for use in commerce, from 26,001 lb combined with a trailer over 10,000 lb. Private trips are outside it, but [states may extend it](https://www.fmcsa.dot.gov/registration/commercial-drivers-license/may-state-require-persons-operating-recreational-vehicles) | Same |
+| Truck rating that stays under 26,001 lb combined | 13,500 lb or less. Many heavy pickups with double rear wheels are rated near 14,000 lb (ASSUMED) and would pass the line | Same, and more likely, because a gooseneck needs a heavier truck |
+| California | Non-commercial Class A licence above 10,000 lb | **The same today:** a gooseneck has no kingpin, so it is not a "fifth-wheel travel trailer". From 2027 this licence is only for trailers used exclusively for recreation. From 2029 an extra written test may be enough for a gooseneck used only for recreation. See [the three trailers](legal-three-trailers.md#licence-and-combined-weight) |
+| Other states | [Pennsylvania](https://www.pa.gov/agencies/psp/resources/safety-resources/license-classes-non-commercial.html) and [Texas](https://codes.findlaw.com/tx/transportation-code/transp-sect-521-081/): Class A from 26,001 lb combined. North Carolina: Class A or an endorsement, by the table | Same |
+| Rear guard | [Needed](https://www.ecfr.gov/current/title-49/section-571.224) from 10,000 lb, unless the inside is "temporary living quarters" | Same |
+| Reflective tape | [Needed](https://www.ecfr.gov/current/title-49/section-571.108) above 10,000 lb, unless only for living or office use | Same |
+| Tyres and label | [571.120](https://www.ecfr.gov/current/title-49/section-571.120) replaces 571.110: axle ratings plus the lowest hitch load must reach the rated weight | Same. The heavier hitch load makes this easier |
+| Brakes | Every wheel, breakaway held 15 minutes, stop from 20 mph in 40 ft. [Commercial rules](https://www.ecfr.gov/current/title-49/section-393.52), used as our design limit | Same |
+| RV standard | Travel trailer. Some states stop at 320 ft² | The RV papers accept a gooseneck coupler to SAE J2638. [Idaho](https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title39/T39CH42.pdf) allows 400 ft² for a "fifth-wheel trailer", hitched above or ahead of the truck's rear axle. The federal vehicle definition names bumper, frame and fifth wheel hitches, **not goosenecks** |
+| Manufactured home size test | 175 ft²: outside | The raised deck probably counts. Up to 5.4 m of deck at full width stays under 40 ft and 320 ft² (CALCULATED) |
+
+**What follows**
+
+1. **The two ways out of the guard and tape rules pull against the honest label.** Both speak of living quarters, and the guard rule of *temporary* ones. A house called a permanent home might lose that exemption. So design the guard and the tape in, whatever the label says.
+2. **Our first report missed the guard.** The rule starts *at* 10,000 lb, not above it, so rating the trailer at exactly 10,000 lb would not have avoided it.
+3. **The trailer type does not change the licence rule today.** The truck's rating does. California may treat goosenecks more kindly from 2029.
+4. **Money changes the answer.** A sponsor or a paid trip can make the drive commercial. Then the federal rules for commercial vehicles start at 10,001 lb combined ([49 CFR 390.5](https://www.ecfr.gov/current/title-49/section-390.5)).
+5. The RV papers also gave escape sizes: way 330 mm, opening for an oval of 610 x 432 mm, sill 914 mm or less, 89 N or less. Plan B meets them on paper. They are committee papers, not the published edition.
+
+**Not found:** any text on how HUD counts a deck above the truck, or a final HUD rule after its [proposal of 2026-06-12](https://www.federalregister.gov/documents/2026/06/12/2026-11851/revising-the-definition-of-manufactured-home-to-lower-housing-costs). The home state's own rules are unread. No authority has been asked.
 
 ## What it changes in the design
 
@@ -97,7 +126,7 @@ These examples were chosen because their sources could be read, and to show how 
 2. **Old and new editions.** The federal RV exemption names the **2015** editions of both standards ([24 CFR 3282.16](https://www.ecfr.gov/current/title-24/subtitle-B/chapter-XX/part-3282/subpart-A/section-3282.16)). The industry now uses NFPA 1192 of **2026** and A119.5 of **2025** ([RVIA](https://www.rvia.org/standards-regulations/association-and-ansi-adopted-standards)). Check the design against both NFPA editions.
 3. **Battery voltage.** The low-voltage RV standard reaches [60 V DC](https://ia601909.us.archive.org/9/items/ansi-rvia-lv-standard-for-low-voltage-systems-in-conversion-and-recreational-vechicles/ANSI%20RVIA%20LV%20-%20Standard%20for%20Low%20Voltage%20Systems%20in%20Conversion%20and%20Recreational%20Vechicles.pdf) (2020 edition). A 48 V battery fits if its charging voltage stays under 60 V. Solar strings above that fall under other electrical rules. Whether NFPA 1192 of 2026 has lithium battery rules is unknown to us.
 4. **Ceilings.** The tiny-house appendix asks for 2,032 mm (6 ft 8 in) in living spaces and 1,930 mm (6 ft 4 in) in kitchen and bathroom ([2021 text, Seattle version](https://seattle.gov/documents/Departments/SDCI/Codes/SeattleResidentialCode/2021SRCAppendixQ.pdf)). Lamps and ducts may not hang lower. Use these as layout limits.
-5. **Exits.** A secondary source says NFPA 1192 wants at least two separate ways out of the sleeping and living spaces, which matches SYS-011. Sizes are UNREAD.
+5. **Exits.** NFPA 1192 committee papers want at least two separate ways out of the sleeping and living spaces, which matches SYS-011. Sizes are now in SYS-011 and row CM-28; the published edition is UNREAD.
 6. **Greywater reuse must ship switched off.** Oregon treats greywater as [sewage](https://www.oregon.gov/deq/Residential/Documents/onsite-RVsitingWWfs.pdf) that may not go on the ground, and allows toilet flushing only at its [strictest level](https://www.epa.gov/waterreuse/oregon-onsite-collected-waters-onsite-non-potable-water-reuse), with bacteria tests three times a week. California needs [disinfection](https://19january2025snapshot.epa.gov/waterreuse/summary-californias-water-reuse-guideline-or-regulation-onsite-non-potable-water-reuse) and local approval. Both rules were written for buildings; how they apply to a vehicle is open. Reuse saves only 5 L/day (ASSUMED budget), so it is a weak reason to take on this burden. Size the waste tanks as if reuse were never allowed (gaps C-06, C-07).
 
 7. **Foam walls and fire.** The recommended basis does **not** ask for gypsum board over the foam, as far as we could read. The clause text comes from NFPA committee papers of the 2021 cycle, not the 2026 edition, which is still UNREAD.

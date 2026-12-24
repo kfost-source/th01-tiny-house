@@ -213,11 +213,37 @@ def test_heat_alarm_sounds_at_once_and_works_with_every_controller_down():
 
 def test_everyone_leaves_after_half_an_hour_without_cooling():
     says = lambda h: any("EVERYONE LEAVE" in a for a in h.bus.d["alarms"][0]); h = H.House(t_out=30, t_room=24, soc=1.0, sun_w=lambda now: 2000.).run(60); h.faults = {"heatpump": "dead"}; h.run(5)
-    assert h.act["text"] and h.out["CLM"]["shades"] and not says(h); h.run(1700); assert h.t_room < 30 and not says(h); h.run(120); assert says(h)
+    assert h.act["text"] and not h.act["leave"] and not says(h); h.run(1700); assert h.t_room < 30 and not says(h); h.run(120); assert says(h)
+
+
+def test_heat_alarm_on_a_cool_morning_of_the_hot_season_and_at_28_in_any_season():
+    h = H.House(t_out=lambda now: 38 if now < 3600 else 12, t_room=24, soc=1.0, sun_w=lambda now: 2000.).run(3600, 30); h.run(3600, 30); assert not h.act["text"]; h.faults = {"heatpump": "dead"}; h.run(5); assert h.act["text"], "12 C outdoors, but hot yesterday"
+    h = H.House(t_out=5, t_room=28.6); h.faults = {n: "unplugged" for n in L.CONTROLLERS}; h.run(1); assert h.act["text"] and not h.act["leave"]; h.t_room = 30.2; h.run(1); assert h.act["leave"]
+    h = H.House(t_out=5, t_room=28.6).run(5); assert any("OVER 28" in a for a in h.bus.d["clm_alarm"][0])
+    h = H.House(t_out=40, t_room=26, soc=1.0, sun_w=lambda now: 2000.).run(120); h.faults = {"heatpump": "dead", "PNL": {"out": R.ON["PNL"]}}; h.run(5); assert h.act["text"], "a lying panel cannot keep it quiet"
+
+
+def test_working_cooling_never_reaches_the_first_alarm():
+    for knob in ("HOME", "SAVER", "AWAY"):
+        h = H.House(t_out=40, t_room=26, knob=knob, soc=1.0, sun_w=lambda now: 3000.); top = 0
+        for _ in range(240): h.run(60, 30); top = max(top, h.t_room)
+        assert top < 27.8 and not h.act["text"], (knob, top)
+
+
+def test_a_stopped_fan_wakes_people_at_once_and_the_bed_alarm_reads_the_bed():
+    h = H.House(t_out=20, hour=23).run(30); assert not h.act["air_alarm"]; h.faults = {"fan1": "dead"}; h.run(90); assert h.act["air_alarm"] and h.bed < 1500
+    h = H.House(t_out=20, hour=23).run(30); h.faults = {"fan1": "dead", "fan2": "dead", "relay_air": "dead"}; h.run(3600, 5); assert h.act["air_alarm"] and h.co2 < 2000 < h.bed
+    h = H.House(knob="TRAVEL", people=0).run(300, 5); assert not h.act["air_alarm"]
+
+
+def test_outside_screens_go_down_before_the_heat_and_come_in_for_wind_and_the_road():
+    h = H.House(t_out=26, t_room=22).run(5); assert h.screens; h.wind = 15; h.run(5); assert not h.screens; h.wind = 2; h.run(5); h.knob = "TRAVEL"; h.run(5); assert not h.screens
+    h = H.House(t_out=5).run(5); assert not h.screens
+    h = H.House(t_out=26); h.faults = {"screens": "dead"}; h.run(200); assert any("lower the outside screens" in a for a in h.bus.d["clm_alarm"][0])
 
 
 def test_carbon_dioxide_alarm_needs_no_controller():
-    h = H.House(t_out=20, people=2); h.co2 = 2400; h.faults = {**{n: "unplugged" for n in L.CONTROLLERS}, "fan1": "dead", "fan2": "dead"}; h.run(1800, 5); assert h.act["air_alarm"] and h.co2 < 3000
+    h = H.House(t_out=20, people=2); h.bed = 2400; h.faults = {**{n: "unplugged" for n in L.CONTROLLERS}, "fan1": "dead", "fan2": "dead"}; h.run(1800, 5); assert h.act["air_alarm"] and h.bed < 5000
 
 
 def test_low_battery_in_the_heat_is_told_before_the_cooling_stops():
@@ -275,7 +301,7 @@ def test_every_rule_can_fire():
     h = H.House(); h.leak = {"tank": 5.0}; h.faults = {"WTR": "unplugged", "hidden_leak": True}; go(h, 300)
     h = H.House(); h.faults = {"garden_pump": "dead", "GDN": {"say": {"gdn_alarm": []}}}; go(h, 4000, 10)
     h = H.House(t_out=40, t_room=31, knob="AWAY", server=False); h.faults = {"heatpump": "dead", "heat_alarm": "dead", "PNL": {"out": {"buzzer": False}}}; go(h, 900, 5)
-    h = H.House(people=2); h.co2 = 2800; h.faults = {"co2_alarm": "dead", "PNL": {"out": {"buzzer": False}}}; go(h, 5)
+    h = H.House(people=2); h.bed = 2900; h.faults = {"co2_alarm": "dead"}; go(h, 5)
     assert seen == set(H.House.RULES), set(H.House.RULES) - seen
 
 

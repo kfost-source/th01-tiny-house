@@ -124,3 +124,9 @@ heater_full,sensor,level contact in the water heater,PWR relay,yes/no,,1,heater 
 btn_long,button,long draws allowed for 30 min,WTR PNL,pressed,,1,only the moment of pressing counts
 cup_full,copy,level switches of flush cup and garden feed tank,WTR,yes/no,,1,not in the logic: each shuts its top-up valve directly
 loop_lock,copy,key switch of the reusing shower,WTR,locked/open,,,locked until germ tests pass; not in the logic
+screens,actuator,CLM,outside screens,down/in,,,stay as they are; a person can move them by hand
+screens_down,sensor,contact on the outside screens,CLM,yes/no,,1,counts as not down: the panel asks a person
+wind,sensor,wind on the roof,CLM,m/s,0..60,1,counts as strong: screens come in
+screens_in_yes,sensor,first contact: outside screens in and locked,TRV PNL loop,yes/no,,1,READY stays dark
+screens_in_no,sensor,second contact: outside screens in and locked,TRV PNL,yes/no,,1,READY stays dark
+tell_out,contact,CLM and PNL one each,separate heat alarm,open/closed,,,open: people who are out get a message

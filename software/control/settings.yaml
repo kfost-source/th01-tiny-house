@@ -39,7 +39,7 @@ power:                   # state of charge at which each stage of shedding start
   floor_hours: 72        # Energy saver has to last this long, SYS-003
   strict_need_kwh: {a: 2.2, b: 2.6}   # what each half needs a day in the strict saver without frost warmers, 10% on top of the 4.4 of DEC-024
   strict_margin: 1.15    # strict saver starts as soon as a half could only just finish the 72 h in it
-  strict_cool_above: 28  # degC, one room unit stays on above this even in the strict saver: heat harms people. Climate study
+  strict_cool_above: 27  # degC, one under the first heat alarm; one room unit stays on above this even in the strict saver: heat harms people. Climate study
   hot_day_c: 33          # a day this warm outdoors counts as hot
   hot_load_w: 550        # half A over a hot day, only until the house has measured one: 19 h from full with an aged battery in Phoenix, electrical design
   hot_warn_h: 24         # warn when the charge, at the load and sun of the last day, lasts less than this
@@ -54,7 +54,7 @@ climate:
   rh_garden: {-30: 0.38, -20: 0.46, -10: 0.55, 6.7: 0.70}     # garden humidity limit by outdoor temperature, so that the skylight corner stays dry. Climate study, not yet reviewed
   rh_garden_min: 0.38    # as low as the curve goes; the coil cannot reach much below 53%, and gutters catch the rest below about -15 degC
   rh_garden_max: 0.70
-  leave_at_c: 30         # rooms this warm: leave with your pets. The separate heat alarm has the same limit and needs no software
+  leave_at_c: 30         # any room this warm: second, separate loud alarm, everyone leaves now. The separate heat alarm has the same limit and needs no software
   co2_boost: 1000        # ppm
   co2_alarm: 2000
   fresh_min_l_s: 5       # below this airflow the other fan starts
@@ -65,7 +65,13 @@ climate:
   backup_min_off_s: 600
   heat_fail_s: 3600      # heat asked for this long and the room still 3 K short
   heat_fail_k: 3
-  hot_out_c: 28          # outdoors above this, now or in the last day: losing the cooling is an alarm at once
+  hot_season_c: 25       # the hot season lasts until 7 days have passed without this outdoors. Our own definition; not knowing counts as hot
+  hot_season_days: 7
+  hot_unknown_c: 10      # with no memory of the last days, above this counts as the hot season
+  heat_warn_c: 28        # any room this warm, whatever the season: first alarm. Also in the separate heat alarm, without software
+  heat_clear_s: 300      # cooling must be back this long before the 30 minutes start anew
+  screens_out_c: 22      # outside screens go down from here in the hot season, before the heat: they help only when already down
+  screens_wind_m_s: 10   # and come in above this wind, or when the wind is not known. ASSUMED
   cooling_late_s: 200    # cooling asked for this long and the unit does not run, although it reports no fault: such units wait about 3 minutes between starts
   leave_after_s: 1800    # everyone leaves if the cooling is not back by then. Our own choice, not a medical rule; never longer
   co2_alarm_own: 2500    # ppm, separate alarm with its own battery
@@ -91,15 +97,12 @@ travel:
   hitch_kit_kg: 60
   confirm_s: 7200        # what a person confirmed by hand counts for this long while parked
   weigh_disagree: 0.015  # share of the cap, load cells against the last scale ticket plus the tanks
-  pin_max_kg: 1191       # provisional, gooseneck study
-  pin_share_min: 0.17    # provisional, from the gooseneck study (19% planned); used only until params has the chosen trailer
-  pin_share_max: 0.21
   top_km_h: 88           # sway study: 19% on the hitch planned, never under 17%; 105 km/h is not supported at all
   move_km_h: 2
 modes:                   # heat, cool: degC. air: share of 15 L/s. lamps: share of the full crop plan. taps, garden_water, doser, hood, backup: allowed or not
   HOME:      {heat: 20, cool: 25, air: 1.0, lamps: 1.0,  taps: 1, garden_water: 1, garden_pump: 1, doser: 1, hood: 1, backup: 1}
-  AWAY:      {heat: 12, cool: 28, air: 1.0, lamps: 1.0,  taps: 0, garden_water: 1, garden_pump: 1, doser: 0, hood: 0, backup: 1}
-  SAVER:     {heat: 17, cool: 28, air: 1.0, lamps: 0.0,  taps: 1, garden_water: 1, garden_pump: 1, doser: 0, hood: 1, backup: 1}
+  AWAY:      {heat: 12, cool: 27, air: 1.0, lamps: 1.0,  taps: 0, garden_water: 1, garden_pump: 1, doser: 0, hood: 0, backup: 1}
+  SAVER:     {heat: 17, cool: 27, air: 1.0, lamps: 0.0,  taps: 1, garden_water: 1, garden_pump: 1, doser: 0, hood: 1, backup: 1}
   WINTER:    {heat: 19, cool: 26, air: 1.0, lamps: 0.25, taps: 1, garden_water: 1, garden_pump: 1, doser: 1, hood: 1, backup: 1}
   ARRIVAL:   {heat: 18, cool: 26, air: 1.0, lamps: 0.0,  taps: 1, garden_water: 1, garden_pump: 1, doser: 0, hood: 0, backup: 1}
   MAINT:     {heat: 18, cool: 26, air: 1.0, lamps: 0.5,  taps: 1, garden_water: 1, garden_pump: 1, doser: 0, hood: 1, backup: 1}

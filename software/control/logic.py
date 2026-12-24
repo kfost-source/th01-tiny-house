@@ -246,17 +246,24 @@ class Climate(Controller):
         dry = shed_b < 2 and not strict and mode not in ("TRAVEL", "EMERGENCY") and ((rh is not None and rh > .53) or (rg is not None and rg > garden_limit(to)))
         damper = mode not in ("TRAVEL", "EMERGENCY") and to is not None and to > c["damper_min_out"] and rg is not None and rg > .80
         hood = bool(m["hood"] and s["win_desk"] and not run and s["burner_on"] is False)
-        # heat: losing the cooling is told at once, long before the rooms are hot
-        if to is not None and to > c["hot_out_c"]: self.nvm["hot_t"] = now
-        hot_day = to is None or now - self.nvm.get("hot_t", -1e9) < 86400; risk = False
-        if hot_day and s["ac_ok"] is not True or self.hold("late", now, t is not None and t > min(m["cool"], 28) + .5 and s["ac_on"] is not True and hot_day and not (strict and t < heat + 9), c["cooling_late_s"]):
-            risk = True; alarms.append("COOLING LOST: shut the shades by hand NOW, open the garden doors, start the doorway fan. Children, older, ill or pregnant people and pets leave at once")
-        if not risk: self.nvm.pop("risk_t", None)
+        # heat, first alarm: cooling lost in the hot season, or any room over 28 C whatever the season. Not knowing counts as hot
+        if to is not None and (to > c["hot_season_c"] or ("hot_t" not in self.nvm and to > c["hot_unknown_c"])): self.nvm["hot_t"] = now
+        hot = to is None or now - self.nvm.get("hot_t", -1e9) < c["hot_season_days"] * 86400; risk = False
+        saving = shed_a >= 3 and t is not None and t < 26 and to is not None and to < 24                 # the battery plan has switched the unit off and nobody needs it now
+        rooms = [v for v in (s["t_room1"], s["t_room2"], s["t_room3"]) if v is not None and -30 <= v <= 60]
+        if mode != "TRAVEL":
+            warm = not rooms or max(rooms) > c["heat_warn_c"] - (.5 if self.held.get("warm") else 0); self.held["warm"] = warm
+            risk = bool(warm or (hot and s["ac_ok"] is not True and not saving) or self.hold("late", now, want == "cool" and s["ac_on"] is not True, c["cooling_late_s"]))
+        if risk: alarms.append("COOLING LOST OR ROOMS OVER 28 C: children, older, ill or pregnant people and pets leave now. Open the garden doors, start the doorway fan. Everyone leaves if the cooling is not back in 30 minutes")
+        if self.hold("cool_again", now, not risk, c["heat_clear_s"]): self.nvm.pop("risk_t", None)
         late = risk and now - self.nvm.setdefault("risk_t", now) >= c["leave_after_s"]
-        if late or t is None or t > c["leave_at_c"]: risk = True; alarms.append("EVERYONE LEAVE NOW: the rooms are over 30 C, or the cooling has been off for half an hour, or no thermometer works")
+        if mode != "TRAVEL" and (late or not rooms or max(rooms) > c["leave_at_c"]): alarms.append("EVERYONE LEAVE NOW: a room is over 30 C, or the cooling has been off for half an hour, or no thermometer works")
+        # outside screens: down before the heat, in for wind and for the road
+        shade = mode != "TRAVEL" and hot and (to is None or to > c["screens_out_c"] or (t is not None and t > cool - 1)); calm = s["wind"] is not None and s["wind"] < c["screens_wind_m_s"]
+        if shade and calm and self.hold("screens", now, s["screens_down"] is not True, 120): alarms.append("HOT DAY: lower the outside screens now, by hand if they do not move")
         if t is not None and t < 5: alarms.append("house close to freezing")
         return {"hp": want, "backup": bool(run), "fan1": min(air, 1.0), "fan2": 1.0 if fan2 else 0.0, "dehum": dry, "damper": damper, "hood_ok": hood,
-                "shades": risk or t is not None and t > cool - 1}, {"t_room": t, "t_out": to, "heat_risk": risk, "lamps_rest": risk, "hp_hard": want != "off" and (to is None or to > CFG["power"]["heat_pump_hard_c"]), "clm_alarm": alarms}
+                "screens": shade and calm, "tell_out": risk}, {"t_room": t, "t_out": to, "heat_risk": risk, "lamps_rest": risk, "hp_hard": want != "off" and (to is None or to > CFG["power"]["heat_pump_hard_c"]), "clm_alarm": alarms}
 
 
 class Garden(Controller):
@@ -280,7 +287,7 @@ class Garden(Controller):
 
 TANKS = {"fresh": PARAMS["water"]["tank_fresh"]["value"], "grey": PARAMS["water"]["tank_grey"]["value"], "waste": PARAMS["water"]["tank_waste"]["value"], "garden": PARAMS["water"]["garden_water"]["value"]}
 LATCHES = ("door", "bed_window", "lounge_window", "desk_window", "kitchen_window", "garden_vent", "panel_rack_a", "panel_rack_b", "drawers", "fridge", "doser_bay", "battery_hatch")
-STATES = {"jacks_up": "jacks up", "panels_in": "solar panels stowed", "shore_off": "shore cable off", "heater_cold": "backup heater off and cooled", "doser_empty": "dosing machine emptied and locked",
+STATES = {"jacks_up": "jacks up", "panels_in": "solar panels stowed", "screens_in": "outside screens in and locked", "shore_off": "shore cable off", "heater_cold": "backup heater off and cooled", "doser_empty": "dosing machine emptied and locked",
           "water_shut": "main valve shut and pump off", "breakaway_ok": "breakaway battery charged", "tyres_ok": "tyre pressures right"}
 BY_HAND = ("hitch locked, chains and breakaway cable on", "lights and brakes tried", "nobody and no animal inside", "cargo where the plan says, at most 100 kg on the deck over the truck", "chocks and tie-downs off, walked once round")
 CELLS = ("load_left_front", "load_left_rear", "load_right_front", "load_right_rear")
@@ -288,8 +295,8 @@ CELLS = ("load_left_front", "load_left_rear", "load_right_front", "load_right_re
 
 def departure(s, levels, confirmed=(), params=PARAMS):
     """List of (item, True / False / None for unknown, words). READY needs every item True. Unknown is never ready."""
-    t = CFG["travel"]; lim = params["limits"]; get = lambda k, d: lim.get(k, {}).get("value", d)
-    cap = lim["loaded_mass"]["value"]; lo, hi, pin_max = get("pin_share_min", t["pin_share_min"]), get("pin_share_max", t["pin_share_max"]), get("pin_load", t["pin_max_kg"])
+    t = CFG["travel"]; lim = params["limits"]
+    cap = lim["loaded_mass"]["value"]; lo, hi, pin_max = lim["tongue_fraction_min"]["value"], lim["tongue_fraction_max"]["value"], params["layout"]["tongue_load"]["max"]
     r = []; add = lambda name, ok, words="": r.append((name, ok, words)); say = lambda x, d=0: "unknown" if x is None else f"{x:.{d}f}"
     c = [s[k] for k in CELLS]; pin = s["load_pin"]; known = pin is not None and all(v is not None and v >= 0 for v in c)
     total = sum(c) + pin + t["unsprung_kg"] if known else None                    # the cells sit above axles and wheels
