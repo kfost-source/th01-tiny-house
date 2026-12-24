@@ -26,6 +26,15 @@
 - **Next:** sway, trailer and shell with `interior/masses.csv`; CAD from `interior/cad_blocks.csv`; mock-up of stairs, bath and work table.
 - **Files:** `reports/gate-2/interior.md`, `interior/`, `tests/test_interior.py`.
 
+## Shorter gooseneck and bumper-pull, inside (2026-12-24)
+
+- **Shorter by 1.0 m works,** with a table for two (620 mm each) that is put up for meals. Likely 5,080 kg (11,200 lb), 23 kg inside the 10% rule with four roof panels; six add 28 kg. Heavier screens would use up the rest.
+- **Power equipment and dosing machine no longer stacked** in it and in the bumper-pull sketch. Plan A as merged still has the stack: **do not draw it that way.**
+- **New must for every plan:** a bath window as second way out, so a battery fire cannot trap someone.
+- **Faults found in plan A's last additions, not fixed:** low power box, winter fuel can, breaker panel, posts under the power bay, chemical box, bed air duct, screens.
+- **Unproven:** sway, strength, daylight, every way out. The present drawing was changed after its review.
+- **Files:** `reports/gate-2/interior-short.md`, `interior/short/` (`masses.csv` for the weight study), `tests/test_interior_short.py`.
+
 ## CAD route (2026-12-24)
 
 - **Result:** one command builds a FreeCAD master, a STEP file and a Blender model from the shared numbers, then checks match, clashes and mass (DEC-026). Test parts only; the house is not drawn.
