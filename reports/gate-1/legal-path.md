@@ -2,7 +2,7 @@
 
 Status: Concept. 2026-12-24. Serves gap C-19, SYS-001 and SYS-011. This is engineering research, not legal advice. **Nothing here says that TH-01 is legal, certified or safe.** Only the authorities named in the [compliance matrix](../../requirements/compliance-matrix.csv) can decide that.
 
-> **2026-12-24, later: the weight limit is now 12,500 lb and a gooseneck is being studied.** What that changes is in [Above 10,000 lb](#above-10000-lb-and-as-a-gooseneck). It replaces the "Weight rating" row further down.
+> **2026-12-24, later: the weight limit is now 12,500 lb and a gooseneck is being studied.** What that changes is in [Above 10,000 lb](#above-10000-lb-and-as-a-gooseneck). It replaces the "Weight rating" row further down. The three trailers still open are compared in [legal-three-trailers.md](legal-three-trailers.md).
 
 ## The answer
 
@@ -101,7 +101,7 @@ Added 2026-12-24 for DEC-019. The federal rules in this section were opened and 
 | --- | --- | --- |
 | Commercial licence | [Federal rule](https://www.ecfr.gov/current/title-49/section-383.5): only for use in commerce, from 26,001 lb combined with a trailer over 10,000 lb. Private trips are outside it, but [states may extend it](https://www.fmcsa.dot.gov/registration/commercial-drivers-license/may-state-require-persons-operating-recreational-vehicles) | Same |
 | Truck rating that stays under 26,001 lb combined | 13,500 lb or less. Many heavy pickups with double rear wheels are rated near 14,000 lb (ASSUMED) and would pass the line | Same, and more likely, because a gooseneck needs a heavier truck |
-| California | Non-commercial Class A licence above 10,000 lb ([RVIA table](https://www.rvia.org/system/files/media/file/Special%20Drivers%20License.pdf)) | A fifth-wheel travel trailer of 10,001 to 15,000 lb needs only an endorsement. Whether a gooseneck house counts as one is open |
+| California | Non-commercial Class A licence above 10,000 lb | **The same today:** a gooseneck has no kingpin, so it is not a "fifth-wheel travel trailer". From 2027 this licence is only for trailers used exclusively for recreation. From 2029 an extra written test may be enough for a gooseneck used only for recreation. See [the three trailers](legal-three-trailers.md#licence-and-combined-weight) |
 | Other states | [Pennsylvania](https://www.pa.gov/agencies/psp/resources/safety-resources/license-classes-non-commercial.html) and [Texas](https://codes.findlaw.com/tx/transportation-code/transp-sect-521-081/): Class A from 26,001 lb combined. North Carolina: Class A or an endorsement, by the table | Same |
 | Rear guard | [Needed](https://www.ecfr.gov/current/title-49/section-571.224) from 10,000 lb, unless the inside is "temporary living quarters" | Same |
 | Reflective tape | [Needed](https://www.ecfr.gov/current/title-49/section-571.108) above 10,000 lb, unless only for living or office use | Same |
@@ -114,7 +114,7 @@ Added 2026-12-24 for DEC-019. The federal rules in this section were opened and 
 
 1. **The two ways out of the guard and tape rules pull against the honest label.** Both speak of living quarters, and the guard rule of *temporary* ones. A house called a permanent home might lose that exemption. So design the guard and the tape in, whatever the label says.
 2. **Our first report missed the guard.** The rule starts *at* 10,000 lb, not above it, so rating the trailer at exactly 10,000 lb would not have avoided it.
-3. **The trailer type does not change the licence rule much, except in California.** The truck's rating does.
+3. **The trailer type does not change the licence rule today.** The truck's rating does. California may treat goosenecks more kindly from 2029.
 4. **Money changes the answer.** A sponsor or a paid trip can make the drive commercial. Then the federal rules for commercial vehicles start at 10,001 lb combined ([49 CFR 390.5](https://www.ecfr.gov/current/title-49/section-390.5)).
 5. The RV papers also gave escape sizes: way 330 mm, opening for an oval of 610 x 432 mm, sill 914 mm or less, 89 N or less. Plan B meets them on paper. They are committee papers, not the published edition.
 
