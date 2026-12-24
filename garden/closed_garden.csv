@@ -1,0 +1,61 @@
+site,month,grams_vented,score,grams,crops,area,mol,lamp_kwh,dry_kwh,heat_cool_kwh,left_kwh,vapor,machine_l,water_lost_l,care_min,full
+Denver,1,346.57,0.22,442.52,15.0,3.79,52.94,2.48,4.64,0.0,7.12,13.0,13.0,0.0,26.77,energy + area sun_wall + area microgreens
+Denver,2,626.4,0.28,614.26,15.0,4.73,91.29,5.82,6.97,0.0,12.79,19.52,19.52,0.0,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Denver,3,638.49,0.28,611.03,15.0,4.73,89.74,6.97,6.88,0.0,13.85,19.26,19.26,0.0,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Denver,4,658.71,0.28,628.59,15.0,4.73,98.31,8.94,7.4,0.0,16.33,20.71,20.71,0.0,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Denver,5,660.51,0.28,620.74,15.0,4.73,94.21,9.13,7.15,0.0,16.28,20.02,20.02,0.0,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Denver,6,651.93,0.25,511.91,15.0,4.33,60.79,5.9,5.12,5.95,16.97,14.33,14.33,0.0,28.39,energy + area shelves + area microgreens
+Denver,7,641.41,0.26,513.06,15.0,4.35,61.09,5.99,5.14,6.94,18.07,14.38,14.38,0.0,28.51,energy + area shelves + area microgreens
+Denver,8,620.2,0.25,487.6,15.0,3.96,54.75,5.45,4.75,6.45,16.65,13.31,13.31,0.0,26.18,energy + area shelves + area microgreens
+Denver,9,660.51,0.26,514.64,15.0,4.38,61.5,5.79,5.16,5.62,16.58,14.45,14.45,0.0,28.68,energy + area shelves + area microgreens
+Denver,10,660.51,0.28,609.71,15.0,4.73,89.14,7.41,6.84,0.0,14.25,19.15,19.15,0.0,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Denver,11,591.99,0.26,531.77,15.0,4.5,65.8,3.75,5.42,0.0,9.17,15.19,15.19,0.0,29.4,energy + area sun_wall + area shelves + area microgreens
+Denver,12,466.12,0.22,425.19,15.0,3.62,51.22,2.21,4.54,0.0,6.75,12.71,12.71,0.0,26.07,energy + area sun_wall + area microgreens
+Minneapolis,1,,,,,,,,,,,,,,,
+Minneapolis,2,313.92,0.21,411.69,15.0,3.55,48.91,2.11,4.4,1.16,7.67,12.31,12.31,0.0,25.82,energy + area sun_wall + area microgreens
+Minneapolis,3,564.51,0.26,560.35,15.0,4.6,72.66,5.15,5.84,0.0,10.99,16.35,16.35,0.0,29.7,energy + area sun_wall + area shelves + area microgreens
+Minneapolis,4,612.23,0.26,545.35,15.0,4.5,68.71,5.7,5.6,0.0,11.3,15.68,15.68,0.0,29.4,energy + area sun_wall + area shelves + area microgreens
+Minneapolis,5,646.26,0.25,497.56,15.0,4.12,57.15,5.38,4.9,4.64,14.91,13.72,13.72,0.0,27.1,energy + area shelves + area microgreens
+Minneapolis,6,441.59,0.24,420.2,15.0,2.97,39.5,4.15,3.83,5.36,13.33,10.71,10.71,0.0,20.34,energy + area shelves + area microgreens
+Minneapolis,7,430.58,0.24,430.58,15.0,3.13,41.86,4.34,4.5,6.25,15.08,11.12,12.6,0.0,21.28,energy + area shelves + area microgreens
+Minneapolis,8,408.49,0.23,398.9,15.0,2.76,35.88,3.78,3.61,5.56,12.95,10.1,10.1,0.0,19.42,energy + area microgreens
+Minneapolis,9,454.26,0.22,374.02,15.0,2.54,32.91,3.41,3.43,4.74,11.58,9.59,9.59,0.0,18.57,energy + area microgreens
+Minneapolis,10,601.42,0.23,439.77,15.0,3.59,48.98,3.41,4.4,0.0,7.81,12.33,12.33,0.0,25.17,energy + area microgreens
+Minneapolis,11,210.24,,,,,,,,,,,,,,
+Minneapolis,12,,,,,,,,,,,,,,,
+Seattle,1,,,,,,,,,,,,,,,
+Seattle,2,,,,,,,,,,,,,,,
+Seattle,3,420.58,0.2,320.26,15.0,2.09,26.88,2.43,3.06,0.0,5.49,8.57,8.57,0.0,16.97,energy + area microgreens
+Seattle,4,615.85,0.26,540.38,15.0,4.5,67.58,5.36,5.53,0.0,10.89,15.49,15.49,0.0,29.4,energy + area sun_wall + area shelves + area microgreens
+Seattle,5,659.03,0.28,606.91,15.0,4.73,87.87,7.89,6.76,0.0,14.65,18.94,18.94,0.0,30.0,energy + care time + area sun_wall + area shelves + area microgreens
+Seattle,6,650.34,0.26,529.44,15.0,4.5,65.09,5.77,5.38,4.69,15.84,15.07,15.07,0.0,29.4,energy + area sun_wall + area shelves + area microgreens
+Seattle,7,625.84,0.27,568.77,15.0,4.5,74.35,7.12,5.94,6.24,19.3,16.64,16.64,0.0,29.4,energy + area sun_wall + area shelves + area microgreens
+Seattle,8,518.51,0.24,442.56,15.0,3.31,44.58,4.48,4.14,4.91,13.53,11.58,11.58,0.0,22.37,energy + area shelves + area microgreens
+Seattle,9,577.56,0.23,384.89,15.0,2.64,34.6,3.36,3.53,3.47,10.36,9.88,9.88,0.0,19.17,energy + area microgreens
+Seattle,10,491.56,0.19,309.91,15.0,2.29,29.83,1.92,3.24,0.0,5.16,9.07,9.07,0.0,18.93,energy + area microgreens
+Seattle,11,,,,,,,,,,,,,,,
+Seattle,12,,,,,,,,,,,,,,,
+Phoenix,1,656.02,0.27,590.04,15.0,4.7,80.75,5.43,6.33,0.0,11.76,17.73,17.73,0.0,29.9,energy + area sun_wall + area shelves + area microgreens
+Phoenix,2,660.51,0.28,614.85,15.0,4.7,91.39,7.91,6.98,0.0,14.89,19.54,19.54,0.0,29.9,energy + area sun_wall + area shelves + area microgreens
+Phoenix,3,660.51,0.26,528.9,15.0,4.5,64.97,5.85,5.37,5.11,16.34,15.05,15.05,0.0,29.4,energy + area sun_wall + area shelves + area microgreens
+Phoenix,4,660.51,0.27,576.68,15.0,4.5,76.42,7.58,6.07,7.29,20.93,16.99,16.99,0.0,29.4,energy + area sun_wall + area shelves + area microgreens
+Phoenix,5,660.51,0.26,544.21,15.0,4.5,68.45,6.81,5.58,8.27,20.67,15.64,15.64,0.0,29.4,energy + area sun_wall + area shelves + area microgreens
+Phoenix,6,648.58,0.26,515.7,15.0,4.4,61.77,6.04,5.18,9.57,20.78,14.5,14.5,0.0,28.79,energy + area shelves + area microgreens
+Phoenix,7,555.47,0.24,458.06,15.0,3.51,48.02,4.89,4.34,10.06,19.29,12.16,12.16,0.0,23.59,energy + area shelves + area microgreens
+Phoenix,8,481.86,0.24,429.97,15.0,3.09,41.64,4.38,3.96,9.6,17.93,11.08,11.08,0.0,21.04,energy + area shelves + area microgreens
+Phoenix,9,575.43,0.24,454.42,15.0,3.46,47.2,4.83,4.29,8.96,18.09,12.02,12.02,0.0,23.26,energy + area shelves + area microgreens
+Phoenix,10,646.28,0.25,486.93,15.0,3.99,54.68,5.27,4.75,7.81,17.83,13.3,13.3,0.0,26.31,energy + area shelves + area microgreens
+Phoenix,11,654.65,0.24,450.28,15.0,3.49,47.35,4.16,4.3,5.04,13.51,12.05,12.05,0.0,23.94,energy + area microgreens
+Phoenix,12,646.71,0.23,411.91,15.0,2.93,38.76,3.59,3.78,3.87,11.25,10.59,10.59,0.0,20.58,energy + area microgreens
+Atlanta,1,552.11,0.24,478.8,15.0,4.12,56.99,2.99,4.89,0.0,7.88,13.69,13.69,0.0,28.09,energy + area sun_wall + area microgreens
+Atlanta,2,604.22,0.24,476.39,15.0,3.91,53.43,3.96,4.67,0.0,8.63,13.08,13.08,0.0,26.45,energy + area microgreens
+Atlanta,3,638.26,0.26,558.05,15.0,4.5,71.71,6.27,5.78,0.0,12.05,16.19,16.19,0.0,29.4,energy + area sun_wall + area shelves + area microgreens
+Atlanta,4,562.57,0.24,459.1,15.0,3.56,48.34,4.77,4.36,4.53,13.67,12.22,12.22,0.0,23.88,energy + area shelves + area microgreens
+Atlanta,5,354.98,0.22,354.98,15.0,2.38,30.63,3.22,3.82,4.98,12.02,9.21,10.69,0.0,17.92,energy + area microgreens
+Atlanta,6,292.73,0.19,292.73,15.0,1.85,23.19,2.39,5.19,6.36,13.94,7.94,14.54,0.0,15.8,energy + area microgreens
+Atlanta,7,,,,,,,,,,,,,,,
+Atlanta,8,241.95,0.17,241.95,15.0,1.62,18.54,1.9,4.96,6.69,13.54,7.15,13.89,0.0,14.29,energy
+Atlanta,9,338.54,0.21,333.5,15.0,2.2,28.06,2.94,3.13,5.74,11.81,8.77,8.77,0.0,17.19,energy + area microgreens
+Atlanta,10,593.37,0.24,435.84,15.0,3.25,43.54,4.23,4.07,4.72,13.03,11.4,11.4,0.0,22.2,energy + area microgreens
+Atlanta,11,615.45,0.25,510.88,15.0,4.42,61.35,4.25,5.15,0.0,9.4,14.43,14.43,0.0,29.15,energy + area sun_wall + area microgreens
+Atlanta,12,553.73,0.22,427.84,15.0,3.69,50.81,2.5,4.51,0.0,7.01,12.64,12.64,0.0,26.38,energy + area sun_wall + area microgreens

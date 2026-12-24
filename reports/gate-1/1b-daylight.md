@@ -41,6 +41,6 @@ Radiance daylight coefficients (`sim/daylight/daylight.py`), one run per window 
 
 The simulated skylight has 1.8 m² of clear glass, against 2.0 m² drawn on the roof, so the plants may get slightly more light than shown.
 
-No kitchen, table, bed, people, curtains or window frames, and no trees or buildings outside. These all darken the room, so the pass share is optimistic, though the margin is large. Walls are 100 mm thick here; the wall study now proposes 135 mm. Glare is not judged, and shades will be needed for comfort. The Radiance version is from 2016.
+No kitchen, table, bed, people, curtains or window frames, and no trees or buildings outside. These all darken the room, so the pass share is optimistic, though the margin is large. Walls are 100 mm thick here. With the chosen 137 mm the pass share stays at 94 to 96% (`*_wall137` files), but the model leaves out the depth of the window openings. Glare is not judged, and shades will be needed for comfort. The Radiance version is from 2016.
 
 **Next:** building physics engineer repeats this with the chosen layout, furniture and glare.

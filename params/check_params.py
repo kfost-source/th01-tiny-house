@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Reject params/th01.yaml when a value has no owner, no evidence label, no unit, or breaks its own limits."""
-import sys
+import os, sys
 from pathlib import Path
 import yaml
 
@@ -52,7 +52,7 @@ def check(tree):
 
 
 def load(path=None):
-    return yaml.load((Path(path) if path else Path(__file__).with_name("th01.yaml")).read_text(encoding="utf-8"), Loader=Strict)
+    return yaml.load((Path(path or os.environ["TH01_PARAMS"]) if path or os.environ.get("TH01_PARAMS") else Path(__file__).with_name("th01.yaml")).read_text(encoding="utf-8"), Loader=Strict)
 
 
 if __name__ == "__main__":

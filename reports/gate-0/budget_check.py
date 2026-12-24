@@ -15,7 +15,8 @@ HERE = Path(__file__).resolve().parent; ROOT = HERE.parent.parent
 sys.path.insert(0, str(ROOT / "params"))
 from check_params import check, load  # noqa: E402
 
-P = load(); errs, _ = check(P); assert not errs, errs
+P = load(HERE / "params-gate0.yaml")   # the first baseline, frozen, so this record does not move
+errs, _ = check(P); assert not errs, errs
 v = lambda *k: __import__("functools").reduce(lambda d, x: d[x], k, P)["value"]
 S = lambda k: sum(x["value"] for x in P[k].values())
 R = {}
@@ -39,8 +40,7 @@ A = dict(
 )
 
 # ---- mass --------------------------------------------------------------------------------------
-first = 260 - v("mass_budget", "garden_doser")     # judge the brief's first budget, before DEC-002
-dry = S("mass_budget") + first; ready = dry + S("load_budget")
+dry = S("mass_budget"); ready = dry + S("load_budget")
 cap = v("limits", "loaded_mass")
 packs = int(np.ceil(v("power", "battery_nominal") / A["pack_kwh"] - 1e-9))
 batt = packs * A["pack_kg"] + A["battery_box_kg"]
@@ -64,7 +64,7 @@ R["mass"] = dict(dry=dry, ready=ready, ready_lb=ready * 2.20462, margin=cap - re
     garden_without_doser=garden, garden_with_doser=garden + A["ngt_dry"],
     u_wall_75mm_no_frames=u_wall, core_needed_mm=t_need, core_needed_with_joints_mm=t_need_joint,
     shell_skins_core_45=skin_kg + core(75, 45), shell_skins_core_needed_80=skin_kg + core(t_need, 80))
-over = (batt - v("mass_budget", "battery")) + (garden + A["ngt_dry"] - 260)     # 260 kg is the owner's first budget line; the file now holds 318 (DEC-002)
+over = (batt - v("mass_budget", "battery")) + (garden + A["ngt_dry"] - v("mass_budget", "garden_doser"))
 shell_extra = skin_kg + core(t_need, 80) - v("mass_budget", "shell")   # PET foam walls that reach the U-value, before frames
 R["mass"].update(ready_pet_walls=ready + over + shell_extra, margin_pet_walls_pct=100 * (cap - ready - over - shell_extra) / cap)
 R["mass"].update(ready_recalc=ready + over, margin_recalc=cap - ready - over, margin_recalc_pct=100 * (cap - ready - over) / cap)

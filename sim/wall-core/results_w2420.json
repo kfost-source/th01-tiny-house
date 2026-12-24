@@ -1,0 +1,2010 @@
+{
+ "area_m2": {
+  "roof": 14.213999999999999,
+  "wall": 40.54800000000001,
+  "floor": 16.214
+ },
+ "wind_Pa": 1612.40625,
+ "extras_kg": {
+  "glue and resin taken up by foam": [
+   28.3904,
+   49.6832,
+   85.1712
+  ],
+  "edge and opening frames": [
+   81.024,
+   117.93599999999999,
+   171.504
+  ],
+  "outside finish": [
+   10.952400000000003,
+   19.166700000000002,
+   27.381000000000004
+  ],
+  "hard points, plates, sealant, trim": [
+   25,
+   40,
+   65
+  ]
+ },
+ "options": {
+  "A. XPS walls and floor, PVC roof, glass skins": {
+   "zones": {
+    "roof": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 9.08,
+     "core_mm": 110.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 7.620650632589939,
+     "defl_use": 0.5938169324096056,
+     "skin_use": 0.21342597263513516,
+     "wrinkle_use": 0.3000173949071174,
+     "shear_use": 0.09640924794359577
+    },
+    "wall": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 8.605,
+     "core_mm": 135.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 8.657618317224578,
+     "defl_use": 0.5771745544816386,
+     "skin_use": 0.18006191119025736,
+     "wrinkle_use": 0.522358347712297,
+     "shear_use": 0.16005503216911765
+    },
+    "floor": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 15.065,
+     "core_mm": 135.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.2,
+     "defl_mm": 0.5458370712119268,
+     "defl_use": 0.10916741424238537,
+     "skin_use": 0.06535947712418301,
+     "wrinkle_use": 0.18960738699398627,
+     "shear_use": 0.196078431372549,
+     "foot_use": 0.9836573420164649
+    }
+   },
+   "panels_kg": 722.2425700000001,
+   "shell_kg": [
+    867.6093700000001,
+    949.0284700000001,
+    1071.29877
+   ],
+   "floor_inside_m2": 13.790196
+  },
+  "B. XPS everywhere, glass skins": {
+   "zones": {
+    "roof": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 8.605,
+     "core_mm": 135.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 5.679602513253529,
+     "defl_use": 0.44740851307905255,
+     "skin_use": 0.17044324294577204,
+     "wrinkle_use": 0.494454658263654,
+     "shear_use": 0.1790213492647059
+    },
+    "wall": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 8.605,
+     "core_mm": 135.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 8.657618317224578,
+     "defl_use": 0.5771745544816386,
+     "skin_use": 0.18006191119025736,
+     "wrinkle_use": 0.522358347712297,
+     "shear_use": 0.16005503216911765
+    },
+    "floor": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 15.065,
+     "core_mm": 135.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.2,
+     "defl_mm": 0.5458370712119268,
+     "defl_use": 0.10916741424238537,
+     "skin_use": 0.06535947712418301,
+     "wrinkle_use": 0.18960738699398627,
+     "shear_use": 0.196078431372549,
+     "foot_use": 0.9836573420164649
+    }
+   },
+   "panels_kg": 715.4909200000001,
+   "shell_kg": [
+    860.8577200000001,
+    942.27682,
+    1064.5471200000002
+   ],
+   "floor_inside_m2": 13.790196
+  },
+  "C. PVC everywhere, glass skins": {
+   "zones": {
+    "roof": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 9.08,
+     "core_mm": 110.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 7.620650632589939,
+     "defl_use": 0.5938169324096056,
+     "skin_use": 0.21342597263513516,
+     "wrinkle_use": 0.3000173949071174,
+     "shear_use": 0.09640924794359577
+    },
+    "wall": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 9.08,
+     "core_mm": 110.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 11.574286412530965,
+     "defl_use": 0.771619094168731,
+     "skin_use": 0.2206163956925676,
+     "wrinkle_use": 0.31012512438041306,
+     "shear_use": 0.08526237514688603
+    },
+    "floor": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 16.3,
+     "core_mm": 110.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.6,
+     "defl_mm": 0.4847327003548791,
+     "defl_use": 0.09694654007097582,
+     "skin_use": 0.07971656333038087,
+     "wrinkle_use": 0.11205925579739816,
+     "shear_use": 0.10397812608310547,
+     "foot_use": 0.9880147890704676
+    }
+   },
+   "panels_kg": 761.5271600000001,
+   "shell_kg": [
+    906.8939600000001,
+    988.3130600000001,
+    1110.58336
+   ],
+   "floor_inside_m2": 14.221295999999999
+  },
+  "D. PVC, XPS floor, glass skins": {
+   "zones": {
+    "roof": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 9.08,
+     "core_mm": 110.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 7.620650632589939,
+     "defl_use": 0.5938169324096056,
+     "skin_use": 0.21342597263513516,
+     "wrinkle_use": 0.3000173949071174,
+     "shear_use": 0.09640924794359577
+    },
+    "wall": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 9.08,
+     "core_mm": 110.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 11.574286412530965,
+     "defl_use": 0.771619094168731,
+     "skin_use": 0.2206163956925676,
+     "wrinkle_use": 0.31012512438041306,
+     "shear_use": 0.08526237514688603
+    },
+    "floor": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 15.065,
+     "core_mm": 135.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.2,
+     "defl_mm": 0.5458370712119268,
+     "defl_use": 0.10916741424238537,
+     "skin_use": 0.06535947712418301,
+     "wrinkle_use": 0.18960738699398627,
+     "shear_use": 0.196078431372549,
+     "foot_use": 0.9836573420164649
+    }
+   },
+   "panels_kg": 741.50287,
+   "shell_kg": [
+    886.86967,
+    968.28877,
+    1090.55907
+   ],
+   "floor_inside_m2": 14.221295999999999
+  },
+  "CHOSEN: A with a 120 mm roof for the skylight": {
+   "zones": {
+    "roof": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 9.56,
+     "core_mm": 120.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 6.381691161473867,
+     "defl_use": 0.49943669959360704,
+     "skin_use": 0.19409600206611563,
+     "wrinkle_use": 0.2728448472450632,
+     "shear_use": 0.08805867768595041
+    },
+    "wall": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 8.605,
+     "core_mm": 135.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 8.657618317224578,
+     "defl_use": 0.5771745544816386,
+     "skin_use": 0.18006191119025736,
+     "wrinkle_use": 0.522358347712297,
+     "shear_use": 0.16005503216911765
+    },
+    "floor": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 15.065,
+     "core_mm": 135.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.2,
+     "defl_mm": 0.5458370712119268,
+     "defl_use": 0.10916741424238537,
+     "skin_use": 0.06535947712418301,
+     "wrinkle_use": 0.18960738699398627,
+     "shear_use": 0.196078431372549,
+     "foot_use": 0.9836573420164649
+    }
+   },
+   "panels_kg": 729.06529,
+   "shell_kg": [
+    874.43209,
+    955.85119,
+    1078.12149
+   ],
+   "floor_inside_m2": 13.790196
+  },
+  "PIR 32 (Trymer 200L), glass-epoxy skins": {
+   "zones": {
+    "roof": {
+     "core": "PIR 32 (Trymer 200L)",
+     "kg_m2": 17.040000000000003,
+     "core_mm": 105.0,
+     "outer_mm": 3.0,
+     "inner_mm": 4.2,
+     "defl_mm": 12.8363497442048,
+     "defl_use": 0.9980747101325546,
+     "skin_use": 0.058423448227440146,
+     "wrinkle_use": 0.4102655510388526,
+     "shear_use": 0.48921382814809306
+    },
+    "wall": {
+     "core": "PIR 32 (Trymer 200L)",
+     "kg_m2": 18.94,
+     "core_mm": 105.0,
+     "outer_mm": 4.0,
+     "inner_mm": 4.2,
+     "defl_mm": 14.920089223163767,
+     "defl_use": 0.9946726148775844,
+     "skin_use": 0.04489169554880844,
+     "wrinkle_use": 0.3152418552855978,
+     "shear_use": 0.42973775929093017
+    },
+    "floor": {
+     "core": "PIR 32 (Trymer 200L)",
+     "kg_m2": 14.0,
+     "core_mm": 105.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.4,
+     "defl_mm": 3.23690795356437,
+     "defl_use": 0.647381590712874,
+     "skin_use": 0.0834879406307978,
+     "wrinkle_use": 0.5862753227890748,
+     "shear_use": 0.5394671790565895,
+     "foot_use": 0.9895974068178264
+    }
+   },
+   "panels_kg": 1237.1816800000001,
+   "shell_kg": [
+    1382.5484800000002,
+    1463.9675800000002,
+    1586.2378800000001
+   ],
+   "floor_inside_m2": 14.200488960000001
+  },
+  "PIR 32 (Trymer 200L), aluminium skins": {
+   "zones": {
+    "roof": {
+     "core": "PIR 32 (Trymer 200L)",
+     "kg_m2": 10.379999999999999,
+     "core_mm": 105.0,
+     "outer_mm": 1.0,
+     "inner_mm": 1.6,
+     "defl_mm": 12.857046631212665,
+     "defl_use": 0.9996839713253907,
+     "skin_use": 0.24417633754169163,
+     "wrinkle_use": 0.7996028910741672,
+     "shear_use": 0.4997988874589173
+    },
+    "wall": {
+     "core": "PIR 32 (Trymer 200L)",
+     "kg_m2": 11.459999999999999,
+     "core_mm": 105.0,
+     "outer_mm": 1.2,
+     "inner_mm": 1.8,
+     "defl_mm": 14.941808895244215,
+     "defl_use": 0.9961205930162809,
+     "skin_use": 0.20903474111715756,
+     "wrinkle_use": 0.6845249012045662,
+     "shear_use": 0.44022900975249285
+    },
+    "floor": {
+     "core": "PIR 32 (Trymer 200L)",
+     "kg_m2": 13.62,
+     "core_mm": 105.0,
+     "outer_mm": 1.0,
+     "inner_mm": 2.8,
+     "defl_mm": 3.112744388688313,
+     "defl_use": 0.6225488777376625,
+     "skin_use": 0.13776681690619952,
+     "wrinkle_use": 0.4511442271652291,
+     "shear_use": 0.5440089981506112,
+     "foot_use": 0.9885252086208699
+    }
+   },
+   "panels_kg": 833.0560800000001,
+   "shell_kg": [
+    978.4228800000001,
+    1059.8419800000001,
+    1182.11228
+   ],
+   "floor_inside_m2": 14.290735999999999
+  },
+  "PIR 40 (Trymer 250L), glass-epoxy skins": {
+   "zones": {
+    "roof": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 10.66,
+     "core_mm": 105.0,
+     "outer_mm": 1.6,
+     "inner_mm": 1.8,
+     "defl_mm": 12.77014874417146,
+     "defl_use": 0.9929273321601998,
+     "skin_use": 0.11149460773488754,
+     "wrinkle_use": 0.650589490391634,
+     "shear_use": 0.3843209277515393
+    },
+    "wall": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 12.180000000000001,
+     "core_mm": 105.0,
+     "outer_mm": 2.0,
+     "inner_mm": 2.2,
+     "defl_mm": 14.98381966514515,
+     "defl_use": 0.9989213110096765,
+     "skin_use": 0.09146001838235295,
+     "wrinkle_use": 0.5336843454534668,
+     "shear_use": 0.3378848339109551
+    },
+    "floor": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 14.079999999999998,
+     "core_mm": 105.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.0,
+     "defl_mm": 2.552728750400985,
+     "defl_use": 0.510545750080197,
+     "skin_use": 0.08364312267657995,
+     "wrinkle_use": 0.4880714651807637,
+     "shear_use": 0.4171588110615438,
+     "foot_use": 0.9922785391303947
+    }
+   },
+   "panels_kg": 873.6890000000001,
+   "shell_kg": [
+    1019.0558000000001,
+    1100.4749000000002,
+    1222.7452
+   ],
+   "floor_inside_m2": 14.26989056
+  },
+  "PIR 40 (Trymer 250L), aluminium skins": {
+   "zones": {
+    "roof": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 9.059999999999999,
+     "core_mm": 105.0,
+     "outer_mm": 1.0,
+     "inner_mm": 0.8,
+     "defl_mm": 10.827933237330436,
+     "defl_use": 0.8419127355159735,
+     "skin_use": 0.30637328471059744,
+     "wrinkle_use": 0.8336754003639487,
+     "shear_use": 0.3872242019932884
+    },
+    "wall": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 9.059999999999999,
+     "core_mm": 105.0,
+     "outer_mm": 1.0,
+     "inner_mm": 0.8,
+     "defl_mm": 13.247242824330955,
+     "defl_use": 0.8831495216220636,
+     "skin_use": 0.3153286108920294,
+     "wrinkle_use": 0.8580438277441209,
+     "shear_use": 0.34171355724139085
+    },
+    "floor": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 13.919999999999998,
+     "core_mm": 105.0,
+     "outer_mm": 1.0,
+     "inner_mm": 2.6,
+     "defl_mm": 2.407938452475626,
+     "defl_use": 0.48158769049512523,
+     "skin_use": 0.13789581205311544,
+     "wrinkle_use": 0.37522966935738294,
+     "shear_use": 0.4202835961631284,
+     "foot_use": 0.9601758889615101
+    }
+   },
+   "panels_kg": 721.8426,
+   "shell_kg": [
+    867.2094,
+    948.6284999999999,
+    1070.8988
+   ],
+   "floor_inside_m2": 14.31159296
+  },
+  "PIR 56 (Trymer 350L), glass-epoxy skins": {
+   "zones": {
+    "roof": {
+     "core": "PIR 56 (Trymer 350L)",
+     "kg_m2": 11.2105,
+     "core_mm": 105.0,
+     "outer_mm": 1.2,
+     "inner_mm": 1.6,
+     "defl_mm": 12.706120226171997,
+     "defl_use": 0.9879488728773043,
+     "skin_use": 0.14907862964050755,
+     "wrinkle_use": 0.7614662281981156,
+     "shear_use": 0.32943292578558886
+    },
+    "wall": {
+     "core": "PIR 56 (Trymer 350L)",
+     "kg_m2": 12.7305,
+     "core_mm": 105.0,
+     "outer_mm": 1.4,
+     "inner_mm": 2.2,
+     "defl_mm": 14.968139284151768,
+     "defl_use": 0.9978759522767845,
+     "skin_use": 0.13102418363764048,
+     "wrinkle_use": 0.6692474377976291,
+     "shear_use": 0.28962569881439065
+    },
+    "floor": {
+     "core": "PIR 56 (Trymer 350L)",
+     "kg_m2": 14.630500000000001,
+     "core_mm": 105.0,
+     "outer_mm": 1.2,
+     "inner_mm": 3.4,
+     "defl_mm": 2.284107187150204,
+     "defl_use": 0.4568214374300408,
+     "skin_use": 0.08387698042870458,
+     "wrinkle_use": 0.4284281930529516,
+     "shear_use": 0.35757253067429334,
+     "foot_use": 0.9590221134815891
+    }
+   },
+   "panels_kg": 912.761288,
+   "shell_kg": [
+    1058.128088,
+    1139.547188,
+    1261.8174880000001
+   ],
+   "floor_inside_m2": 14.28031184
+  },
+  "PIR 56 (Trymer 350L), aluminium skins": {
+   "zones": {
+    "roof": {
+     "core": "PIR 56 (Trymer 350L)",
+     "kg_m2": 10.750499999999999,
+     "core_mm": 105.0,
+     "outer_mm": 1.0,
+     "inner_mm": 0.8,
+     "defl_mm": 9.704926816496396,
+     "defl_use": 0.754594741671426,
+     "skin_use": 0.30637328471059744,
+     "wrinkle_use": 0.7297583315481562,
+     "shear_use": 0.33098832203575684
+    },
+    "wall": {
+     "core": "PIR 56 (Trymer 350L)",
+     "kg_m2": 10.750499999999999,
+     "core_mm": 105.0,
+     "outer_mm": 1.0,
+     "inner_mm": 0.8,
+     "defl_mm": 11.961162432566221,
+     "defl_use": 0.797410828837748,
+     "skin_use": 0.3153286108920294,
+     "wrinkle_use": 0.7510892511118659,
+     "shear_use": 0.2920871070196121
+    },
+    "floor": {
+     "core": "PIR 56 (Trymer 350L)",
+     "kg_m2": 14.5305,
+     "core_mm": 105.0,
+     "outer_mm": 1.0,
+     "inner_mm": 2.2,
+     "defl_mm": 2.1237313903790525,
+     "defl_use": 0.4247462780758105,
+     "skin_use": 0.13815452839843084,
+     "wrinkle_use": 0.32907379060513076,
+     "shear_use": 0.3599205679301283,
+     "foot_use": 0.9343298163480361
+    }
+   },
+   "panels_kg": 824.316408,
+   "shell_kg": [
+    969.683208,
+    1051.102308,
+    1173.3726080000001
+   ],
+   "floor_inside_m2": 14.31159296
+  },
+  "XPS 33 (Ravatherm LB), glass-epoxy skins": {
+   "zones": {
+    "roof": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 8.605,
+     "core_mm": 135.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 5.679602513253529,
+     "defl_use": 0.44740851307905255,
+     "skin_use": 0.17044324294577204,
+     "wrinkle_use": 0.494454658263654,
+     "shear_use": 0.1790213492647059
+    },
+    "wall": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 8.605,
+     "core_mm": 135.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 8.657618317224578,
+     "defl_use": 0.5771745544816386,
+     "skin_use": 0.18006191119025736,
+     "wrinkle_use": 0.522358347712297,
+     "shear_use": 0.16005503216911765
+    },
+    "floor": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 15.065,
+     "core_mm": 135.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.2,
+     "defl_mm": 0.5458370712119268,
+     "defl_use": 0.10916741424238537,
+     "skin_use": 0.06535947712418301,
+     "wrinkle_use": 0.18960738699398627,
+     "shear_use": 0.196078431372549,
+     "foot_use": 0.9836573420164649
+    }
+   },
+   "panels_kg": 715.4909200000001,
+   "shell_kg": [
+    860.8577200000001,
+    942.27682,
+    1064.5471200000002
+   ],
+   "floor_inside_m2": 13.790196
+  },
+  "XPS 33 (Ravatherm LB), aluminium skins": {
+   "zones": {
+    "roof": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 9.665,
+     "core_mm": 135.0,
+     "outer_mm": 1.0,
+     "inner_mm": 0.8,
+     "defl_mm": 2.6107755964921924,
+     "defl_use": 0.20566284786371755,
+     "skin_use": 0.2325936287439795,
+     "wrinkle_use": 0.3146570108979934,
+     "shear_use": 0.17915307947019868
+    },
+    "wall": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 9.665,
+     "core_mm": 135.0,
+     "outer_mm": 1.0,
+     "inner_mm": 0.8,
+     "defl_mm": 3.619976927902525,
+     "defl_use": 0.24133179519350165,
+     "skin_use": 0.2457196460152017,
+     "wrinkle_use": 0.3324141325434208,
+     "shear_use": 0.16017280629139075
+    },
+    "floor": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 15.065,
+     "core_mm": 135.0,
+     "outer_mm": 1.0,
+     "inner_mm": 2.8,
+     "defl_mm": 0.4414948113544444,
+     "defl_use": 0.08829896227088888,
+     "skin_use": 0.10757686433362107,
+     "wrinkle_use": 0.14553199395781963,
+     "shear_use": 0.1972242512783053,
+     "foot_use": 0.9163638727917373
+    }
+   },
+   "panels_kg": 773.53864,
+   "shell_kg": [
+    918.90544,
+    1000.32454,
+    1122.59484
+   ],
+   "floor_inside_m2": 13.793624959999999
+  },
+  "PVC 48 (Divinycell H45), glass-epoxy skins": {
+   "zones": {
+    "roof": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 9.08,
+     "core_mm": 110.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 7.620650632589939,
+     "defl_use": 0.5938169324096056,
+     "skin_use": 0.21342597263513516,
+     "wrinkle_use": 0.3000173949071174,
+     "shear_use": 0.09640924794359577
+    },
+    "wall": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 9.08,
+     "core_mm": 110.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 11.574286412530965,
+     "defl_use": 0.771619094168731,
+     "skin_use": 0.2206163956925676,
+     "wrinkle_use": 0.31012512438041306,
+     "shear_use": 0.08526237514688603
+    },
+    "floor": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 16.3,
+     "core_mm": 110.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.6,
+     "defl_mm": 0.4847327003548791,
+     "defl_use": 0.09694654007097582,
+     "skin_use": 0.07971656333038087,
+     "wrinkle_use": 0.11205925579739816,
+     "shear_use": 0.10397812608310547,
+     "foot_use": 0.9880147890704676
+    }
+   },
+   "panels_kg": 761.5271600000001,
+   "shell_kg": [
+    906.8939600000001,
+    988.3130600000001,
+    1110.58336
+   ],
+   "floor_inside_m2": 14.221295999999999
+  },
+  "PVC 48 (Divinycell H45), aluminium skins": {
+   "zones": {
+    "roof": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 10.14,
+     "core_mm": 110.0,
+     "outer_mm": 1.0,
+     "inner_mm": 0.8,
+     "defl_mm": 2.8078921932703755,
+     "defl_use": 0.21879679428080848,
+     "skin_use": 0.291297847723174,
+     "wrinkle_use": 0.19095426228689594,
+     "shear_use": 0.09649618144038892
+    },
+    "wall": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 10.14,
+     "core_mm": 110.0,
+     "outer_mm": 1.0,
+     "inner_mm": 0.8,
+     "defl_mm": 4.0111312053136565,
+     "defl_use": 0.2674087470209104,
+     "skin_use": 0.30111181148301097,
+     "wrinkle_use": 0.19738760267892969,
+     "shear_use": 0.08533925736072454
+    },
+    "floor": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 16.080000000000002,
+     "core_mm": 110.0,
+     "outer_mm": 1.0,
+     "inner_mm": 3.0,
+     "defl_mm": 0.33044005102040813,
+     "defl_use": 0.06608801020408163,
+     "skin_use": 0.1314935064935065,
+     "wrinkle_use": 0.08619784088431197,
+     "shear_use": 0.10481366459627328,
+     "foot_use": 0.9512738170474365
+    }
+   },
+   "panels_kg": 816.0078000000001,
+   "shell_kg": [
+    961.3746000000001,
+    1042.7937000000002,
+    1165.064
+   ],
+   "floor_inside_m2": 14.22476496
+  },
+  "PET 70 (Gurit PET 65), glass-epoxy skins": {
+   "zones": {
+    "roof": {
+     "core": "PET 70 (Gurit PET 65)",
+     "kg_m2": 12.55,
+     "core_mm": 125.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 6.077621769496373,
+     "defl_use": 0.4766762172154018,
+     "skin_use": 0.1855842529017857,
+     "wrinkle_use": 0.2884806500812409,
+     "shear_use": 0.10108074776785714
+    },
+    "wall": {
+     "core": "PET 70 (Gurit PET 65)",
+     "kg_m2": 12.55,
+     "core_mm": 125.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 9.339237213134771,
+     "defl_use": 0.6226158142089846,
+     "skin_use": 0.1943525390625,
+     "wrinkle_use": 0.3021104750916627,
+     "shear_use": 0.08997802734375002
+    },
+    "floor": {
+     "core": "PET 70 (Gurit PET 65)",
+     "kg_m2": 19.39,
+     "core_mm": 125.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.4,
+     "defl_mm": 0.46138081870079495,
+     "defl_use": 0.09227616374015898,
+     "skin_use": 0.07042253521126761,
+     "wrinkle_use": 0.10946800938367805,
+     "shear_use": 0.11003521126760563,
+     "foot_use": 0.9760073877002402
+    }
+   },
+   "panels_kg": 1001.6525600000001,
+   "shell_kg": [
+    1147.0193600000002,
+    1228.43846,
+    1350.70876
+   ],
+   "floor_inside_m2": 13.962036
+  },
+  "PET 70 (Gurit PET 65), aluminium skins": {
+   "zones": {
+    "roof": {
+     "core": "PET 70 (Gurit PET 65)",
+     "kg_m2": 13.61,
+     "core_mm": 125.0,
+     "outer_mm": 1.0,
+     "inner_mm": 0.8,
+     "defl_mm": 2.4386698565079854,
+     "defl_use": 0.191268224039842,
+     "skin_use": 0.25327044406410204,
+     "wrinkle_use": 0.18359167807556853,
+     "shear_use": 0.10116103430301826
+    },
+    "wall": {
+     "core": "PET 70 (Gurit PET 65)",
+     "kg_m2": 13.61,
+     "core_mm": 125.0,
+     "outer_mm": 1.0,
+     "inner_mm": 0.8,
+     "defl_mm": 3.4695443126349526,
+     "defl_use": 0.2313029541756635,
+     "skin_use": 0.26523669494412955,
+     "wrinkle_use": 0.19226582119343452,
+     "shear_use": 0.09004949519708103
+    },
+    "floor": {
+     "core": "PET 70 (Gurit PET 65)",
+     "kg_m2": 19.009999999999998,
+     "core_mm": 125.0,
+     "outer_mm": 1.0,
+     "inner_mm": 2.8,
+     "defl_mm": 0.3409979856335672,
+     "defl_use": 0.06819959712671345,
+     "skin_use": 0.11605415860735006,
+     "wrinkle_use": 0.08412579606398506,
+     "shear_use": 0.11081560283687943,
+     "foot_use": 0.9749499138688631
+    }
+   },
+   "panels_kg": 1053.53896,
+   "shell_kg": [
+    1198.90576,
+    1280.3248600000002,
+    1402.59516
+   ],
+   "floor_inside_m2": 13.96548096
+  },
+  "PET 80 (Gurit PET 80), glass-epoxy skins": {
+   "zones": {
+    "roof": {
+     "core": "PET 80 (Gurit PET 80)",
+     "kg_m2": 13.8,
+     "core_mm": 125.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 5.819082079206194,
+     "defl_use": 0.45639859444754466,
+     "skin_use": 0.1855842529017857,
+     "wrinkle_use": 0.23302060051814866,
+     "shear_use": 0.08365303263546797
+    },
+    "wall": {
+     "core": "PET 80 (Gurit PET 80)",
+     "kg_m2": 13.8,
+     "core_mm": 125.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 9.037971496582037,
+     "defl_use": 0.6025314331054691,
+     "skin_use": 0.1943525390625,
+     "wrinkle_use": 0.24403010846258566,
+     "shear_use": 0.07446457435344829
+    },
+    "floor": {
+     "core": "PET 80 (Gurit PET 80)",
+     "kg_m2": 19.88,
+     "core_mm": 125.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.0,
+     "defl_mm": 0.3979153666434096,
+     "defl_use": 0.07958307332868192,
+     "skin_use": 0.07053291536050159,
+     "wrinkle_use": 0.088561513364487,
+     "shear_use": 0.09120635606961411,
+     "foot_use": 0.952769189467293
+    }
+   },
+   "panels_kg": 1078.0499200000002,
+   "shell_kg": [
+    1223.4167200000002,
+    1304.8358200000002,
+    1427.1061200000001
+   ],
+   "floor_inside_m2": 13.962036
+  },
+  "PET 80 (Gurit PET 80), aluminium skins": {
+   "zones": {
+    "roof": {
+     "core": "PET 80 (Gurit PET 80)",
+     "kg_m2": 14.86,
+     "core_mm": 125.0,
+     "outer_mm": 1.0,
+     "inner_mm": 0.8,
+     "defl_mm": 2.179719296691365,
+     "defl_use": 0.17095837621108748,
+     "skin_use": 0.25327044406410204,
+     "wrinkle_use": 0.14829640415485706,
+     "shear_use": 0.08371947666456683
+    },
+    "wall": {
+     "core": "PET 80 (Gurit PET 80)",
+     "kg_m2": 14.86,
+     "core_mm": 125.0,
+     "outer_mm": 1.0,
+     "inner_mm": 0.8,
+     "defl_mm": 3.167799826643939,
+     "defl_use": 0.21118665510959594,
+     "skin_use": 0.26523669494412955,
+     "wrinkle_use": 0.15530295394506408,
+     "shear_use": 0.07452372016310153
+    },
+    "floor": {
+     "core": "PET 80 (Gurit PET 80)",
+     "kg_m2": 19.72,
+     "core_mm": 125.0,
+     "outer_mm": 1.0,
+     "inner_mm": 2.6,
+     "defl_mm": 0.27300286455004263,
+     "defl_use": 0.05460057291000852,
+     "skin_use": 0.11614568396902782,
+     "wrinkle_use": 0.06800630588523748,
+     "shear_use": 0.09178179049276623,
+     "foot_use": 0.9219447638902114
+    }
+   },
+   "panels_kg": 1133.5034,
+   "shell_kg": [
+    1278.8702,
+    1360.2893000000001,
+    1482.5596
+   ],
+   "floor_inside_m2": 13.96548096
+  },
+  "PIR 40, glass skins, 20 psf roof": {
+   "zones": {
+    "roof": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 8.0,
+     "core_mm": 105.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 8.068224051478078,
+     "defl_use": 0.6273349154496993,
+     "skin_use": 0.1235971265625,
+     "wrinkle_use": 0.7212096909239669,
+     "shear_use": 0.2130191016092566
+    },
+    "wall": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 12.180000000000001,
+     "core_mm": 105.0,
+     "outer_mm": 2.0,
+     "inner_mm": 2.2,
+     "defl_mm": 14.98381966514515,
+     "defl_use": 0.9989213110096765,
+     "skin_use": 0.09146001838235295,
+     "wrinkle_use": 0.5336843454534668,
+     "shear_use": 0.3378848339109551
+    },
+    "floor": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 14.079999999999998,
+     "core_mm": 105.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.0,
+     "defl_mm": 2.552728750400985,
+     "defl_use": 0.510545750080197,
+     "skin_use": 0.08364312267657995,
+     "wrinkle_use": 0.4880714651807637,
+     "shear_use": 0.4171588110615438,
+     "foot_use": 0.9922785391303947
+    }
+   },
+   "panels_kg": 835.8797600000001,
+   "shell_kg": [
+    981.2465600000002,
+    1062.6656600000001,
+    1184.9359600000003
+   ],
+   "floor_inside_m2": 14.26989056
+  },
+  "PIR 40, glass-epoxy skins, no cut for foam direction": {
+   "zones": {
+    "roof": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 8.760000000000002,
+     "core_mm": 105.0,
+     "outer_mm": 1.2,
+     "inner_mm": 1.2000000000000002,
+     "defl_mm": 12.249789288980683,
+     "defl_use": 0.9524674177177205,
+     "skin_use": 0.1493593803554614,
+     "wrinkle_use": 0.784741528518804,
+     "shear_use": 0.2818751542701991
+    },
+    "wall": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 9.9,
+     "core_mm": 105.0,
+     "outer_mm": 1.2,
+     "inner_mm": 1.8,
+     "defl_mm": 14.844005070574003,
+     "defl_use": 0.9896003380382667,
+     "skin_use": 0.15329214348591555,
+     "wrinkle_use": 0.8054044593836088,
+     "shear_use": 0.24804553962122255
+    },
+    "floor": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 14.079999999999998,
+     "core_mm": 105.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.0,
+     "defl_mm": 1.9360702758208002,
+     "defl_use": 0.38721405516416,
+     "skin_use": 0.08364312267657995,
+     "wrinkle_use": 0.4394650793481622,
+     "shear_use": 0.3045259320749269,
+     "foot_use": 0.9922785391303947
+    }
+   },
+   "panels_kg": 754.23296,
+   "shell_kg": [
+    899.5997600000001,
+    981.01886,
+    1103.28916
+   ],
+   "floor_inside_m2": 14.290735999999999
+  },
+  "PIR 40, aluminium skins, no cut for foam direction": {
+   "zones": {
+    "roof": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 9.059999999999999,
+     "core_mm": 105.0,
+     "outer_mm": 1.0,
+     "inner_mm": 0.8,
+     "defl_mm": 8.458650853654524,
+     "defl_use": 0.6576920750141746,
+     "skin_use": 0.30637328471059744,
+     "wrinkle_use": 0.7506507798727041,
+     "shear_use": 0.28267366745510053
+    },
+    "wall": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 9.059999999999999,
+     "core_mm": 105.0,
+     "outer_mm": 1.0,
+     "inner_mm": 0.8,
+     "defl_mm": 10.533912286170567,
+     "defl_use": 0.7022608190780378,
+     "skin_use": 0.3153286108920294,
+     "wrinkle_use": 0.7725923880924165,
+     "shear_use": 0.24945089678621532
+    },
+    "floor": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 13.919999999999998,
+     "core_mm": 105.0,
+     "outer_mm": 1.0,
+     "inner_mm": 2.6,
+     "defl_mm": 1.7820070482043258,
+     "defl_use": 0.35640140964086514,
+     "skin_use": 0.13789581205311544,
+     "wrinkle_use": 0.3378610473711139,
+     "shear_use": 0.3068070251990837,
+     "foot_use": 0.9601758889615101
+    }
+   },
+   "panels_kg": 721.8426,
+   "shell_kg": [
+    867.2094,
+    948.6284999999999,
+    1070.8988
+   ],
+   "floor_inside_m2": 14.31159296
+  },
+  "PIR 40, glass skins, 120 mm, no cut for foam direction": {
+   "zones": {
+    "roof": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 8.98,
+     "core_mm": 120.0,
+     "outer_mm": 1.2,
+     "inner_mm": 1.0,
+     "defl_mm": 10.37286817670167,
+     "defl_use": 0.8117896833940439,
+     "skin_use": 0.1551485796862097,
+     "wrinkle_use": 0.8151582664625441,
+     "shear_use": 0.24559188426478956
+    },
+    "wall": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 8.98,
+     "core_mm": 120.0,
+     "outer_mm": 1.2,
+     "inner_mm": 1.0,
+     "defl_mm": 14.160525271233928,
+     "defl_use": 0.9440350180822618,
+     "skin_use": 0.16177321170520234,
+     "wrinkle_use": 0.8499644088292749,
+     "shear_use": 0.21814079248274318
+    },
+    "floor": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 14.68,
+     "core_mm": 120.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.0,
+     "defl_mm": 1.674762344235576,
+     "defl_use": 0.33495246884711516,
+     "skin_use": 0.0734094616639478,
+     "wrinkle_use": 0.385696921189741,
+     "shear_use": 0.26726745751437303,
+     "foot_use": 0.928191581418624
+    }
+   },
+   "panels_kg": 729.7842800000001,
+   "shell_kg": [
+    875.1510800000001,
+    956.57018,
+    1078.84048
+   ],
+   "floor_inside_m2": 14.04480336
+  },
+  "PIR 40, glass skins, wall 130 mm": {
+   "zones": {
+    "roof": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 9.379999999999999,
+     "core_mm": 130.0,
+     "outer_mm": 1.2,
+     "inner_mm": 1.0,
+     "defl_mm": 11.000899019902564,
+     "defl_use": 0.8646994862805509,
+     "skin_use": 0.1420707091533181,
+     "wrinkle_use": 0.8290061030342842,
+     "shear_use": 0.3094142055990576
+    },
+    "wall": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 9.379999999999999,
+     "core_mm": 130.0,
+     "outer_mm": 1.2,
+     "inner_mm": 1.0,
+     "defl_mm": 14.730554736948731,
+     "defl_use": 0.9820369824632487,
+     "skin_use": 0.14943353117848976,
+     "wrinkle_use": 0.8719693882237421,
+     "shear_use": 0.27602948674190153
+    },
+    "floor": {
+     "core": "PIR 40 (Trymer 250L)",
+     "kg_m2": 14.7,
+     "core_mm": 130.0,
+     "outer_mm": 1.2,
+     "inner_mm": 3.8,
+     "defl_mm": 2.0442040414268567,
+     "defl_use": 0.40884080828537134,
+     "skin_use": 0.06792452830188679,
+     "wrinkle_use": 0.39635086530905783,
+     "shear_use": 0.3387644382658272,
+     "foot_use": 0.9630995147433505
+    }
+   },
+   "panels_kg": 752.01336,
+   "shell_kg": [
+    897.38016,
+    978.79926,
+    1101.06956
+   ],
+   "floor_inside_m2": 13.872579359999998
+  }
+ },
+ "sensitivity": {
+  "A. U target 0.27 (foam 10% worse than its sheet)": {
+   "zones": {
+    "roof": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 9.56,
+     "core_mm": 120.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 6.381691161473867,
+     "defl_use": 0.49943669959360704,
+     "skin_use": 0.19409600206611563,
+     "wrinkle_use": 0.2728448472450632,
+     "shear_use": 0.08805867768595041
+    },
+    "wall": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 9.1,
+     "core_mm": 150.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 7.174027123674377,
+     "defl_use": 0.4782684749116251,
+     "skin_use": 0.16217496637003315,
+     "wrinkle_use": 0.4704684456216716,
+     "shear_use": 0.14415552566225168
+    },
+    "floor": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 15.56,
+     "core_mm": 150.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.2,
+     "defl_mm": 0.47851830122625744,
+     "defl_use": 0.09570366024525148,
+     "skin_use": 0.05893909626719058,
+     "wrinkle_use": 0.17098190693563792,
+     "shear_use": 0.17681728880157171,
+     "foot_use": 0.9331792913757824
+    }
+   },
+   "panels_kg": 757.1624800000001,
+   "shell_kg": [
+    902.5292800000001,
+    983.94838,
+    1106.21868
+   ],
+   "floor_inside_m2": 13.533936
+  },
+  "A. joints not counted": {
+   "zones": {
+    "roof": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 8.120000000000001,
+     "core_mm": 90.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 11.449695724110962,
+     "defl_use": 0.8845258499313189,
+     "skin_use": 0.2648602215659341,
+     "wrinkle_use": 0.37231960434627975,
+     "shear_use": 0.11861625895843288
+    },
+    "wall": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 7.779999999999999,
+     "core_mm": 110.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 12.530787677639507,
+     "defl_use": 0.835385845175967,
+     "skin_use": 0.2206163956925676,
+     "wrinkle_use": 0.6400066242240757,
+     "shear_use": 0.19610346283783786
+    },
+    "floor": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 14.999999999999998,
+     "core_mm": 110.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.6,
+     "defl_mm": 0.7016620161386958,
+     "defl_use": 0.14033240322773918,
+     "skin_use": 0.07971656333038087,
+     "wrinkle_use": 0.23125719388017635,
+     "shear_use": 0.23914968999114258,
+     "foot_use": 0.9507176740552763
+    }
+   },
+   "panels_kg": 674.09112,
+   "shell_kg": [
+    819.4579200000001,
+    900.87702,
+    1023.14732
+   ],
+   "floor_inside_m2": 14.221295999999999
+  },
+  "A. skin 15 GPa": {
+   "zones": {
+    "roof": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 9.08,
+     "core_mm": 110.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 8.954697625433711,
+     "defl_use": 0.6977686461376917,
+     "skin_use": 0.21342597263513516,
+     "wrinkle_use": 0.31881605560189175,
+     "shear_use": 0.09640924794359577
+    },
+    "wall": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 8.605,
+     "core_mm": 135.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 10.054008368389832,
+     "defl_use": 0.6702672245593221,
+     "skin_use": 0.18006191119025736,
+     "wrinkle_use": 0.5550885743805424,
+     "shear_use": 0.16005503216911765
+    },
+    "floor": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 15.825,
+     "core_mm": 135.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.6,
+     "defl_mm": 0.5728736962947537,
+     "defl_use": 0.11457473925895074,
+     "skin_use": 0.06526468455402465,
+     "wrinkle_use": 0.20119569134313137,
+     "shear_use": 0.19579405366207392,
+     "foot_use": 0.9400947967978464
+    }
+   },
+   "panels_kg": 734.5652100000001,
+   "shell_kg": [
+    879.9320100000001,
+    961.3511100000001,
+    1083.6214100000002
+   ],
+   "floor_inside_m2": 13.790196
+  },
+  "A. skins at least 1.5 mm": {
+   "zones": {
+    "roof": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 10.98,
+     "core_mm": 110.0,
+     "outer_mm": 1.5,
+     "inner_mm": 1.5,
+     "defl_mm": 5.1726605438476545,
+     "defl_use": 0.4030644579621549,
+     "skin_use": 0.11331674959641255,
+     "wrinkle_use": 0.15929174689238876,
+     "shear_use": 0.095976919477481
+    },
+    "wall": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 10.505,
+     "core_mm": 135.0,
+     "outer_mm": 1.5,
+     "inner_mm": 1.5,
+     "defl_mm": 6.09918682391827,
+     "defl_use": 0.4066124549278846,
+     "skin_use": 0.09568125000000001,
+     "wrinkle_use": 0.27757063849132074,
+     "shear_use": 0.15946875000000002
+    },
+    "floor": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 15.635,
+     "core_mm": 135.0,
+     "outer_mm": 1.5,
+     "inner_mm": 4.2,
+     "defl_mm": 0.5194533017745314,
+     "defl_use": 0.10389066035490627,
+     "skin_use": 0.05223068552774755,
+     "wrinkle_use": 0.15152085419845868,
+     "shear_use": 0.19586507072905332,
+     "foot_use": 0.9836573420164649
+    }
+   },
+   "panels_kg": 835.5323500000001,
+   "shell_kg": [
+    980.8991500000001,
+    1062.31825,
+    1184.58855
+   ],
+   "floor_inside_m2": 13.773056000000002
+  },
+  "B. U target 0.27 (foam 10% worse than its sheet)": {
+   "zones": {
+    "roof": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 9.1,
+     "core_mm": 150.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 4.629197139914749,
+     "defl_use": 0.36707290096240297,
+     "skin_use": 0.15150293816225166,
+     "wrinkle_use": 0.43950896627089714,
+     "shear_use": 0.1601793178807947
+    },
+    "wall": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 9.1,
+     "core_mm": 150.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 7.174027123674377,
+     "defl_use": 0.4782684749116251,
+     "skin_use": 0.16217496637003315,
+     "wrinkle_use": 0.4704684456216716,
+     "shear_use": 0.14415552566225168
+    },
+    "floor": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 15.56,
+     "core_mm": 150.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.2,
+     "defl_mm": 0.47851830122625744,
+     "defl_use": 0.09570366024525148,
+     "skin_use": 0.05893909626719058,
+     "wrinkle_use": 0.17098190693563792,
+     "shear_use": 0.17681728880157171,
+     "foot_use": 0.9331792913757824
+    }
+   },
+   "panels_kg": 750.62404,
+   "shell_kg": [
+    895.99084,
+    977.40994,
+    1099.6802400000001
+   ],
+   "floor_inside_m2": 13.533936
+  },
+  "B. joints not counted": {
+   "zones": {
+    "roof": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 7.779999999999999,
+     "core_mm": 110.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 8.45226434241463,
+     "defl_use": 0.6586180007076334,
+     "skin_use": 0.21342597263513516,
+     "wrinkle_use": 0.6191472571163693,
+     "shear_use": 0.2217412702702703
+    },
+    "wall": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 7.779999999999999,
+     "core_mm": 110.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 12.530787677639507,
+     "defl_use": 0.835385845175967,
+     "skin_use": 0.2206163956925676,
+     "wrinkle_use": 0.6400066242240757,
+     "shear_use": 0.19610346283783786
+    },
+    "floor": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 14.999999999999998,
+     "core_mm": 110.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.6,
+     "defl_mm": 0.7016620161386958,
+     "defl_use": 0.14033240322773918,
+     "skin_use": 0.07971656333038087,
+     "wrinkle_use": 0.23125719388017635,
+     "shear_use": 0.23914968999114258,
+     "foot_use": 0.9507176740552763
+    }
+   },
+   "panels_kg": 669.25836,
+   "shell_kg": [
+    814.62516,
+    896.04426,
+    1018.31456
+   ],
+   "floor_inside_m2": 14.221295999999999
+  },
+  "B. skin 15 GPa": {
+   "zones": {
+    "roof": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 8.605,
+     "core_mm": 135.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 6.53041952938181,
+     "defl_use": 0.5144312977193548,
+     "skin_use": 0.17044324294577204,
+     "wrinkle_use": 0.5254364796761314,
+     "shear_use": 0.1790213492647059
+    },
+    "wall": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 8.605,
+     "core_mm": 135.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 10.054008368389832,
+     "defl_use": 0.6702672245593221,
+     "skin_use": 0.18006191119025736,
+     "wrinkle_use": 0.5550885743805424,
+     "shear_use": 0.16005503216911765
+    },
+    "floor": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 15.825,
+     "core_mm": 135.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.6,
+     "defl_mm": 0.5728736962947537,
+     "defl_use": 0.11457473925895074,
+     "skin_use": 0.06526468455402465,
+     "wrinkle_use": 0.20119569134313137,
+     "shear_use": 0.19579405366207392,
+     "foot_use": 0.9400947967978464
+    }
+   },
+   "panels_kg": 727.81356,
+   "shell_kg": [
+    873.1803600000001,
+    954.59946,
+    1076.86976
+   ],
+   "floor_inside_m2": 13.790196
+  },
+  "B. skins at least 1.5 mm": {
+   "zones": {
+    "roof": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 10.505,
+     "core_mm": 135.0,
+     "outer_mm": 1.5,
+     "inner_mm": 1.5,
+     "defl_mm": 4.1177982976066545,
+     "defl_use": 0.32437798405654167,
+     "skin_use": 0.09057008465201465,
+     "wrinkle_use": 0.26274318348759734,
+     "shear_use": 0.1783655934065934
+    },
+    "wall": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 10.505,
+     "core_mm": 135.0,
+     "outer_mm": 1.5,
+     "inner_mm": 1.5,
+     "defl_mm": 6.09918682391827,
+     "defl_use": 0.4066124549278846,
+     "skin_use": 0.09568125000000001,
+     "wrinkle_use": 0.27757063849132074,
+     "shear_use": 0.15946875000000002
+    },
+    "floor": {
+     "core": "XPS 33 (Ravatherm LB)",
+     "kg_m2": 15.635,
+     "core_mm": 135.0,
+     "outer_mm": 1.5,
+     "inner_mm": 4.2,
+     "defl_mm": 0.5194533017745314,
+     "defl_use": 0.10389066035490627,
+     "skin_use": 0.05223068552774755,
+     "wrinkle_use": 0.15152085419845868,
+     "shear_use": 0.19586507072905332,
+     "foot_use": 0.9836573420164649
+    }
+   },
+   "panels_kg": 828.7807000000001,
+   "shell_kg": [
+    974.1475000000002,
+    1055.5666,
+    1177.8369000000002
+   ],
+   "floor_inside_m2": 13.773056000000002
+  },
+  "C. U target 0.27 (foam 10% worse than its sheet)": {
+   "zones": {
+    "roof": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 9.56,
+     "core_mm": 120.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 6.381691161473867,
+     "defl_use": 0.49943669959360704,
+     "skin_use": 0.19409600206611563,
+     "wrinkle_use": 0.2728448472450632,
+     "shear_use": 0.08805867768595041
+    },
+    "wall": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 9.56,
+     "core_mm": 120.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 9.823864755473519,
+     "defl_use": 0.6549243170315678,
+     "skin_use": 0.2023836357179752,
+     "wrinkle_use": 0.2844949488117839,
+     "shear_use": 0.07821589786201942
+    },
+    "floor": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 16.78,
+     "core_mm": 120.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.6,
+     "defl_mm": 0.4280790669169094,
+     "defl_use": 0.08561581338338188,
+     "skin_use": 0.07323026851098455,
+     "wrinkle_use": 0.10294133425163753,
+     "shear_use": 0.0955177415360668,
+     "foot_use": 0.9459521419202264
+    }
+   },
+   "panels_kg": 795.5956400000001,
+   "shell_kg": [
+    940.9624400000001,
+    1022.3815400000001,
+    1144.65184
+   ],
+   "floor_inside_m2": 14.048256000000002
+  },
+  "C. joints not counted": {
+   "zones": {
+    "roof": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 8.120000000000001,
+     "core_mm": 90.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 11.449695724110962,
+     "defl_use": 0.8845258499313189,
+     "skin_use": 0.2648602215659341,
+     "wrinkle_use": 0.37231960434627975,
+     "shear_use": 0.11861625895843288
+    },
+    "wall": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 8.88,
+     "core_mm": 90.0,
+     "outer_mm": 1.2,
+     "inner_mm": 1.2000000000000002,
+     "defl_mm": 13.74585335274483,
+     "defl_use": 0.9163902235163218,
+     "skin_use": 0.17900891755756582,
+     "wrinkle_use": 0.25163661408059834,
+     "shear_use": 0.10377328554061785
+    },
+    "floor": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 16.1,
+     "core_mm": 90.0,
+     "outer_mm": 1.2,
+     "inner_mm": 5.0,
+     "defl_mm": 0.640785637563296,
+     "defl_use": 0.12815712751265917,
+     "skin_use": 0.0966702470461869,
+     "wrinkle_use": 0.1358914068692401,
+     "shear_use": 0.12609162658198292,
+     "foot_use": 0.9638740192577034
+    }
+   },
+   "panels_kg": 736.5293200000001,
+   "shell_kg": [
+    881.8961200000001,
+    963.3152200000001,
+    1085.58552
+   ],
+   "floor_inside_m2": 14.56277504
+  },
+  "C. skin 15 GPa": {
+   "zones": {
+    "roof": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 9.08,
+     "core_mm": 110.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 8.954697625433711,
+     "defl_use": 0.6977686461376917,
+     "skin_use": 0.21342597263513516,
+     "wrinkle_use": 0.31881605560189175,
+     "shear_use": 0.09640924794359577
+    },
+    "wall": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 9.08,
+     "core_mm": 110.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 13.670514834440919,
+     "defl_use": 0.9113676556293945,
+     "skin_use": 0.2206163956925676,
+     "wrinkle_use": 0.32955712094166906,
+     "shear_use": 0.08526237514688603
+    },
+    "floor": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 17.06,
+     "core_mm": 110.0,
+     "outer_mm": 1.2,
+     "inner_mm": 5.0,
+     "defl_mm": 0.5255282173236988,
+     "defl_use": 0.10510564346473976,
+     "skin_use": 0.07957559681697612,
+     "wrinkle_use": 0.11887015242857213,
+     "shear_use": 0.10379425671779495,
+     "foot_use": 0.9550713324144953
+    }
+   },
+   "panels_kg": 773.8498000000001,
+   "shell_kg": [
+    919.2166000000001,
+    1000.6357,
+    1122.906
+   ],
+   "floor_inside_m2": 14.221295999999999
+  },
+  "C. skins at least 1.5 mm": {
+   "zones": {
+    "roof": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 10.98,
+     "core_mm": 110.0,
+     "outer_mm": 1.5,
+     "inner_mm": 1.5,
+     "defl_mm": 5.1726605438476545,
+     "defl_use": 0.4030644579621549,
+     "skin_use": 0.11331674959641255,
+     "wrinkle_use": 0.15929174689238876,
+     "shear_use": 0.095976919477481
+    },
+    "wall": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 10.98,
+     "core_mm": 110.0,
+     "outer_mm": 1.5,
+     "inner_mm": 1.5,
+     "defl_mm": 7.73126732436682,
+     "defl_use": 0.5154178216244547,
+     "skin_use": 0.11713444506726459,
+     "wrinkle_use": 0.164658362002874,
+     "shear_use": 0.0848800326574381
+    },
+    "floor": {
+     "core": "PVC 48 (Divinycell H45)",
+     "kg_m2": 16.87,
+     "core_mm": 110.0,
+     "outer_mm": 1.5,
+     "inner_mm": 4.6,
+     "defl_mm": 0.44598331996683444,
+     "defl_use": 0.08919666399336688,
+     "skin_use": 0.06368863334807608,
+     "wrinkle_use": 0.0895284562903229,
+     "shear_use": 0.10384016306751533,
+     "foot_use": 0.9880147890704676
+    }
+   },
+   "panels_kg": 874.81694,
+   "shell_kg": [
+    1020.1837400000001,
+    1101.60284,
+    1223.8731400000001
+   ],
+   "floor_inside_m2": 14.203956
+  },
+  "PE U target 0.27 (foam 10% worse than its sheet)": {
+   "zones": {
+    "roof": {
+     "core": "PET 80 (Gurit PET 80)",
+     "kg_m2": 15.000000000000002,
+     "core_mm": 140.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 4.6078569488456305,
+     "defl_use": 0.36377818017202346,
+     "skin_use": 0.16368047234042551,
+     "wrinkle_use": 0.2055180941350934,
+     "shear_use": 0.0742651870873074
+    },
+    "wall": {
+     "core": "PET 80 (Gurit PET 80)",
+     "kg_m2": 15.000000000000002,
+     "core_mm": 140.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 7.303892032870238,
+     "defl_use": 0.4869261355246825,
+     "skin_use": 0.17367673703457448,
+     "wrinkle_use": 0.21806945862614038,
+     "shear_use": 0.06654281112435805
+    },
+    "floor": {
+     "core": "PET 80 (Gurit PET 80)",
+     "kg_m2": 20.700000000000003,
+     "core_mm": 140.0,
+     "outer_mm": 1.2,
+     "inner_mm": 3.8,
+     "defl_mm": 0.34080886426592794,
+     "defl_use": 0.06816177285318559,
+     "skin_use": 0.06315789473684211,
+     "wrinkle_use": 0.07930139723023535,
+     "shear_use": 0.08166969147005444,
+     "foot_use": 0.9722843274274938
+    }
+   },
+   "panels_kg": 1157.0598000000002,
+   "shell_kg": [
+    1302.4266000000002,
+    1383.8457000000003,
+    1506.1160000000002
+   ],
+   "floor_inside_m2": 13.704576000000001
+  },
+  "PE joints not counted": {
+   "zones": {
+    "roof": {
+     "core": "PET 80 (Gurit PET 80)",
+     "kg_m2": 12.200000000000001,
+     "core_mm": 105.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 8.314562550628446,
+     "defl_use": 0.6464886648436805,
+     "skin_use": 0.22446178576061318,
+     "wrinkle_use": 0.2818354428971643,
+     "shear_use": 0.10030317379635653
+    },
+    "wall": {
+     "core": "PET 80 (Gurit PET 80)",
+     "kg_m2": 12.200000000000001,
+     "core_mm": 105.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 12.565952840162035,
+     "defl_use": 0.8377301893441357,
+     "skin_use": 0.23102282945165098,
+     "wrinkle_use": 0.2900735251536396,
+     "shear_use": 0.08851449404277816
+    },
+    "floor": {
+     "core": "PET 80 (Gurit PET 80)",
+     "kg_m2": 18.66,
+     "core_mm": 105.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.2,
+     "defl_mm": 0.5091615521294838,
+     "defl_use": 0.10183231042589676,
+     "skin_use": 0.08356545961002787,
+     "wrinkle_use": 0.10492524703164847,
+     "shear_use": 0.10805878397848431,
+     "foot_use": 0.9661935031819698
+    }
+   },
+   "panels_kg": 970.6496400000001,
+   "shell_kg": [
+    1116.01644,
+    1197.4355400000002,
+    1319.70584
+   ],
+   "floor_inside_m2": 14.308116
+  },
+  "PE skin 15 GPa": {
+   "zones": {
+    "roof": {
+     "core": "PET 80 (Gurit PET 80)",
+     "kg_m2": 13.8,
+     "core_mm": 125.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 6.827774680873325,
+     "defl_use": 0.5355117396763392,
+     "skin_use": 0.1855842529017857,
+     "wrinkle_use": 0.2476213379366886,
+     "shear_use": 0.08365303263546797
+    },
+    "wall": {
+     "core": "PET 80 (Gurit PET 80)",
+     "kg_m2": 13.8,
+     "core_mm": 125.0,
+     "outer_mm": 1.2,
+     "inner_mm": 0.8,
+     "defl_mm": 10.664806365966802,
+     "defl_use": 0.7109870910644535,
+     "skin_use": 0.1943525390625,
+     "wrinkle_use": 0.2593206858963287,
+     "shear_use": 0.07446457435344829
+    },
+    "floor": {
+     "core": "PET 80 (Gurit PET 80)",
+     "kg_m2": 20.259999999999998,
+     "core_mm": 125.0,
+     "outer_mm": 1.2,
+     "inner_mm": 4.2,
+     "defl_mm": 0.4329451736002732,
+     "defl_use": 0.08658903472005464,
+     "skin_use": 0.07047768206734534,
+     "wrinkle_use": 0.09403695440382215,
+     "shear_use": 0.09113493370777415,
+     "foot_use": 0.9700505784111338
+    }
+   },
+   "panels_kg": 1084.21124,
+   "shell_kg": [
+    1229.57804,
+    1310.9971400000002,
+    1433.26744
+   ],
+   "floor_inside_m2": 13.962036
+  },
+  "PE skins at least 1.5 mm": {
+   "zones": {
+    "roof": {
+     "core": "PET 80 (Gurit PET 80)",
+     "kg_m2": 15.7,
+     "core_mm": 125.0,
+     "outer_mm": 1.5,
+     "inner_mm": 1.5,
+     "defl_mm": 3.9718502304461083,
+     "defl_use": 0.31151766513302814,
+     "skin_use": 0.09858704976284585,
+     "wrinkle_use": 0.12378643758750664,
+     "shear_use": 0.08332238823769933
+    },
+    "wall": {
+     "core": "PET 80 (Gurit PET 80)",
+     "kg_m2": 15.7,
+     "core_mm": 125.0,
+     "outer_mm": 1.5,
+     "inner_mm": 1.5,
+     "defl_mm": 6.061466405305616,
+     "defl_use": 0.4040977603537077,
+     "skin_use": 0.10324498517786562,
+     "wrinkle_use": 0.12963496670897834,
+     "shear_use": 0.07417024797260462
+    },
+    "floor": {
+     "core": "PET 80 (Gurit PET 80)",
+     "kg_m2": 20.45,
+     "core_mm": 125.0,
+     "outer_mm": 1.5,
+     "inner_mm": 4.0,
+     "defl_mm": 0.3676433530815216,
+     "defl_use": 0.0735286706163043,
+     "skin_use": 0.0563600782778865,
+     "wrinkle_use": 0.07076602179449575,
+     "shear_use": 0.09109926445779067,
+     "foot_use": 0.952769189467293
+    }
+   },
+   "panels_kg": 1191.3397,
+   "shell_kg": [
+    1336.7065,
+    1418.1256,
+    1540.3959
+   ],
+   "floor_inside_m2": 13.944815999999998
+  }
+ },
+ "fire_lining_kg": [
+  273.81000000000006,
+  306.66720000000004,
+  355.95300000000003
+ ],
+ "margin_with_lining_pct": [
+  2.0,
+  4.8
+ ],
+ "margin_low_expected_high_pct": [
+  [
+   10.5,
+   13.3
+  ],
+  [
+   8.7,
+   11.5
+  ],
+  [
+   6.0,
+   8.8
+  ]
+ ],
+ "largest_shell_for_10pct_margin_kg": [
+  898,
+  1026
+ ],
+ "heat_bow_mm": {
+  "glass-epoxy": {
+   "roof": 4.270291666666667,
+   "wall": 4.725
+  },
+  "aluminium": {
+   "roof": 7.015479166666666,
+   "wall": 7.762499999999999
+  }
+ },
+ "U_plain_and_with_joints": {
+  "roof": [
+   0.22443090734209684,
+   0.2693170888105162
+  ],
+  "wall": [
+   0.24151157834919731,
+   0.2898138940190368
+  ],
+  "floor": [
+   0.24151157834919731,
+   0.2898138940190368
+  ]
+ },
+ "timber": {
+  "kg_m2": 18.338737499999997,
+  "U_plain": 0.43528073654131477,
+  "wall_kg": 1301.6102327999997
+ }
+}

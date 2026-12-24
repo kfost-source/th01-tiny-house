@@ -1,0 +1,12 @@
+930 0 A  axle 5.321 m 4030 tongue 1048 lb 11.80% left 10.5% 2.1%
+930 0 U1 axle 5.321 m 4030 tongue 1015 lb 11.42% left 15.4% 2.9%
+930 0.3 A  axle 5.646 m 4040 tongue 1051 lb 11.80% left 3.5% 0.7%
+930 0.3 U1 axle 5.646 m 4040 tongue 1019 lb 11.44% left 5.1% 1.0%
+986 0 A  axle 5.323 m 4086 tongue 1063 lb 11.80% left 11.4% 2.2%
+986 0 U1 axle 5.323 m 4086 tongue 1029 lb 11.43% left 16.7% 3.1%
+986 0.3 A  axle 5.648 m 4096 tongue 1066 lb 11.80% left 3.8% 0.8%
+986 0.3 U1 axle 5.648 m 4096 tongue 1034 lb 11.45% left 5.4% 1.1%
+1110 0 A  axle 5.329 m 4210 tongue 1095 lb 11.80% left 13.5% 2.6%
+1110 0 U1 axle 5.329 m 4210 tongue 1062 lb 11.44% left 19.8% 3.5%
+1110 0.3 A  axle 5.654 m 4220 tongue 1098 lb 11.80% left 4.3% 0.9%
+1110 0.3 U1 axle 5.654 m 4220 tongue 1066 lb 11.46% left 6.1% 1.2%

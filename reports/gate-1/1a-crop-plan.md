@@ -7,8 +7,8 @@
 
 | City | Winter | Spring and fall | Summer | Months with at least 4.5 of the 6 m² planted |
 | --- | --- | --- | --- | --- |
-| Denver | 480 (333 to 665) | 645 (442 to 894) | 638 (437 to 885) | 10 |
-| Phoenix | 654 (448 to 907) | 643 (440 to 891) | 562 (387 to 781) | 11 |
+| Denver | 480 (333 to 665) | 645 (442 to 895) | 638 (437 to 885) | 10 |
+| Phoenix | 654 (448 to 907) | 643 (440 to 892) | 562 (387 to 781) | 11 |
 | Atlanta | 570 (392 to 792) | 517 (358 to 718) | 267 (192 to 368), without July | 7 |
 | Minneapolis | 314 (224 to 431), February only | 515 (355 to 716) | 427 (297 to 592) | 4 |
 | Seattle | not possible | 553 (381 to 768), without November | 598 (411 to 830) | 5 |
@@ -19,7 +19,7 @@ Best nutrition gives about 100 g/day less on average. With light held at the pla
 
 **Winter mode:** 298 g/day (213 to 413) from six crops, just under the 300 asked. It needs outside power in two cities. Minneapolis: about 7 kWh/day in December and 6 in January. Seattle: 5 in December, 4 in January, 2 in November and 2 in February.
 
-**Water is a second limit.** The Denver April mix gives off about 23 L/day, and in dry air all of it leaves with the ventilation. The shared budget assumes 14 L/day is recovered. Without that, the house uses about 75 L/day and a 200 L fill lasts about 2.7 days. "On the sun" here means electricity only. Job 2 must solve this.
+**Water is a second limit.** The Denver April mix gives off about 23 L/day, and in dry air all of it leaves with the ventilation. The shared budget assumes 14 L/day is recovered. Without that, the house uses about 75 L/day and a 200 L fill lasts about 2.7 days. "On the sun" here means electricity only. Job 2 solves this by closing the garden, at a cost of about 20 to 120 g/day of harvest over the year. **The harvests on this page are for a vented garden. With the water kept, two more square meters of shelves do not reach 800 g/day in any month**: see [combined](combined.md).
 
 ## Best mix, Denver in April
 
@@ -37,7 +37,7 @@ Best nutrition gives about 100 g/day less on average. With light held at the pla
 
 ## What would reach 800 g/day
 
-| More shelves | Harvest within 28 L/day of drying and the solar power there is | Care time | Harvest if drying and power also grow | What that needs |
+| More shelves | Harvest with the solar power there is | Care time | Harvest if power also grows | What that needs |
 | --- | --- | --- | --- | --- |
 | none | 659 g/day | 30 min | 661 | 28 L/day, 17 kWh/day |
 | 1 m² | 747 | 34 | 764 | 31 L/day, 20 kWh/day |
@@ -50,7 +50,7 @@ Denver in April, with about 16 kWh/day left for the garden and climate. Each squ
 
 ## Method
 
-`garden/crop_optimizer.py`, a mixed-integer program, month by month. Harvest follows light: edible dry matter per mole from NASA chamber trials quoted in the brief, cut for losses, divided by each food's dry share (`garden/crops.csv`, `garden/nutrients_usda.csv`). Light above the planned level counts half. Limits: zone areas, 28 L/day of drying, 30 minutes a day, no crop above 1.2 m², five crop groups plus mushrooms, and the electricity left after the household on 5.6 kW of solar. Heating, cooling and drying respond to the lamps and the plants' water. The dryer also takes its share of the people's vapor and the damp that humid outdoor air brings in. Above a month average of 14 °C, surplus heat must be pumped out (ASSUMED); below it, opening windows is taken as enough. Sun on the crops is from the daylight study, shades in use, 2 m² skylight, body 2,420 mm wide (DEC-004).
+`garden/crop_optimizer.py`, a mixed-integer program, month by month. Harvest follows light: edible dry matter per mole from NASA chamber trials quoted in the brief, cut for losses, divided by each food's dry share (`garden/crops.csv`, `garden/nutrients_usda.csv`). Light above the planned level counts half. Limits: zone areas, 36 L/day of drying (DEC-007), 30 minutes a day, no crop above 1.2 m², five crop groups plus mushrooms, and the electricity left after the household on 5.6 kW of solar. Heating, cooling and drying respond to the lamps and the plants' water. The dryer also takes its share of the people's vapor and the damp that humid outdoor air brings in. Above a month average of 14 °C, surplus heat must be pumped out (ASSUMED); below it, opening windows is taken as enough. Sun on the crops is from the daylight study, shades in use, 2 m² skylight, body 2,420 mm wide (DEC-004).
 
 ## Checks
 
