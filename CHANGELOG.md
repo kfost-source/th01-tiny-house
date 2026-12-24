@@ -5,5 +5,6 @@
 - Gate 0: requirements, parameter file, budgets recalculated, 21 conflicts and gaps, risk register, hazard list, dosing machine interface sheet, first decisions, tool checks and Gate 1 plan.
 - Gate 1: daylight, roof and crop studies. Owner chose the current dosing machine (DEC-002). Garden budget line raised from 260 to 318 kg.
 - Gate 1: heat, moisture and water model for five cities, with an EnergyPlus cross-check. Working choice of a closed garden with two catalog machines (DEC-007).
+- Gate 1 combined: `params/th01.yaml` revision 3 holds all five studies; the first baseline is frozen in `reports/gate-0/params-gate0.yaml`. Margin 9.4%.
 - Gate 1, legal path: body width 2,420 mm and overall road width 2,438 mm (DEC-004), compliance matrix added.
 - Gate 1: wall core study (`sim/wall-core/`) and DEC-005.

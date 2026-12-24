@@ -132,6 +132,7 @@ Bold is a fail.
 - Without the longer tongue, the planned load still fails at 105 (7.5%) and passes at 88 (1.6%).
 - The narrower wheel track costs some side grip in reserve: the least loaded wheel keeps 38% of its load in the lane change, against 41% at 2,550 mm.
 - This rerun and the 2,550 mm one above were not independently reviewed.
+- **Combined numbers (`params/th01.yaml` revision 3, solar 200 kg):** 4,110 kg ready to tow, margin 9.4%, tongue load 1,069 lb. The machine over the axles leaves 2.5% at 105 and 0.6% at 88. This is what `results/dosing_machine.txt` now shows; the tables above were made with 240 kg of solar.
 
 ## 6. Checks, including the ones that failed
 

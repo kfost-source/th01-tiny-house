@@ -3,10 +3,10 @@
 # Every entry needs: value, unit, owner, label. Optional: min, max, basis.
 # Labels: MEASURED SIMULATED CALCULATED SOURCED ASSUMED.
 # Check with:  python params/check_params.py
-# Values are the owner's baseline at Gate 0. Where the Gate 0 recalculation disagrees, the baseline
-# stays here and the disagreement is in reports/gate-0/budget-recalculation.md until a decision changes it.
+# Revision 3 combines the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
+# To rerun a study on it, set the environment variable TH01_PARAMS to that file.
 
-meta: {project: TH-01, revision: 2, units: mm_kg_s, stage: Concept, date: 2026-12-24}
+meta: {project: TH-01, revision: 3, units: mm_kg_s, stage: Concept, date: 2026-12-24}
 
 limits:
   loaded_mass:      {value: 4536, unit: kg, max: 4536, owner: chief, label: SOURCED, basis: owner decision (10000 lb)}
@@ -23,10 +23,12 @@ shell:
   body_width:       {value: 2420, unit: mm, max: 2420, owner: structures, label: SOURCED, basis: "owner decision DEC-004, 2026-12-24; largest finished width over cladding, under the 8 ft federal size test"}
   wall_height:      {value: 2700, unit: mm, owner: structures, label: ASSUMED}
   body_front_x:     {value: 1800, unit: mm, owner: chassis, label: ASSUMED, basis: "distance from hitch ball to body; longer tongue against sway, DEC-012"}
-  wall_core:        {value: 75, unit: mm, owner: building_physics, label: ASSUMED, basis: brief example; see gap C-03}
-  wall_skin:        {value: 1.5, unit: mm, owner: structures, label: ASSUMED}
+  wall_core:        {value: 135, unit: mm, owner: building_physics, label: CALCULATED, basis: "walls and floor, two bonded boards; DEC-005"}
+  roof_core:        {value: 120, unit: mm, owner: building_physics, label: CALCULATED, basis: DEC-005}
+  wall_skin_outside: {value: 1.2, unit: mm, owner: structures, label: CALCULATED, basis: DEC-005}
+  wall_skin_inside: {value: 0.8, unit: mm, owner: structures, label: CALCULATED, basis: DEC-005}
   opaque_area:      {value: 75, unit: m2, owner: building_physics, label: ASSUMED}
-  floor_area:       {value: 14.8, unit: m2, owner: industrial_design, label: ASSUMED}
+  floor_area:       {value: 13.8, unit: m2, owner: industrial_design, label: CALCULATED, basis: "inside, 2,420 mm body and 135 mm walls; DEC-005"}
   u_opaque:         {value: 0.30, unit: W/m2K, max: 0.30, owner: building_physics, label: ASSUMED, basis: target}
   joint_allowance:  {value: 0.20, unit: "-", owner: building_physics, label: ASSUMED}
 
@@ -34,8 +36,8 @@ materials:
   skin:
     density:        {value: 1900, unit: kg/m3, owner: materials, label: ASSUMED}
   core:
-    density:        {value: 45, unit: kg/m3, owner: materials, label: ASSUMED, basis: brief example; does not belong to the same foam as the conductivity below}
-    conductivity:   {value: 0.034, unit: W/mK, owner: materials, label: SOURCED, basis: "reseller listing for ArmaPET Struct GR80 (80 kg/m3); maker datasheet to be opened"}
+    density:        {value: 33, unit: kg/m3, owner: materials, label: SOURCED, basis: "XPS, Ravatherm XPS LB sheet; DEC-005"}
+    conductivity:   {value: 0.034, unit: W/mK, owner: materials, label: SOURCED, basis: "XPS, sim/wall-core/README.md"}
 
 sun:
   south_glass:      {value: 4.5, unit: m2, owner: building_physics, label: ASSUMED}
@@ -54,14 +56,14 @@ moisture:
   plant_vapor:      {value: 19.0, unit: L/day, owner: crop, label: ASSUMED}
   people:           {value: 2.5, unit: L/day, owner: climate, label: ASSUMED}
   shower_cooking:   {value: 1.5, unit: L/day, owner: climate, label: ASSUMED}
-  removal_capacity: {value: 28, unit: L/day, min: 28, owner: climate, label: ASSUMED}
+  removal_capacity: {value: 36, unit: L/day, min: 28, owner: climate, label: CALCULATED, basis: "worst day with thirsty plants, DEC-007"}
 
 power:
   battery_nominal:  {value: 30.0, unit: kWh, min: 30, owner: electrical, label: ASSUMED}
   battery_usable:   {value: 25.6, unit: kWh, owner: electrical, label: CALCULATED, basis: 30 x 0.95 x 0.90}
-  solar_total:      {value: 7.0, unit: kW, owner: electrical, label: ASSUMED}
-  solar_roof:       {value: 3.4, unit: kW, owner: electrical, label: ASSUMED, basis: "see gap C-02: does not fit"}
-  solar_fold:       {value: 3.6, unit: kW, owner: electrical, label: ASSUMED}
+  solar_total:      {value: 5.59, unit: kW, owner: electrical, label: CALCULATED, basis: "five roof and eight ground panels of 430 W, DEC-006"}
+  solar_roof:       {value: 2.15, unit: kW, owner: electrical, label: CALCULATED, basis: "beside the 2 m2 skylight, DEC-006"}
+  solar_fold:       {value: 3.44, unit: kW, owner: electrical, label: CALCULATED, basis: "eight loose ground panels, DEC-006"}
   solar_efficiency: {value: 0.78, unit: "-", owner: electrical, label: ASSUMED}
 
 garden:
@@ -95,11 +97,11 @@ garden:
       yield_high:   {value: 160, unit: g/day, owner: crop, label: ASSUMED}
 
 mass_budget:
-  chassis:          {value: 620, unit: kg, owner: chassis, label: ASSUMED}
-  shell:            {value: 930, unit: kg, owner: structures, label: ASSUMED}
+  chassis:          {value: 630, unit: kg, owner: chassis, label: ASSUMED, basis: "620 kg plus 10 kg for the longer tongue, DEC-012"}
+  shell:            {value: 956, unit: kg, owner: structures, label: CALCULATED, basis: "expected value at 2,420 mm width, DEC-005"}
   windows_doors:    {value: 280, unit: kg, owner: building_physics, label: ASSUMED}
-  battery:          {value: 290, unit: kg, owner: electrical, label: ASSUMED}
-  solar:            {value: 240, unit: kg, owner: electrical, label: ASSUMED}
+  battery:          {value: 316, unit: kg, owner: electrical, label: CALCULATED, basis: "six 45.2 kg packs and a 45 kg box, Gate 0"}
+  solar:            {value: 200, unit: kg, owner: electrical, label: CALCULATED, basis: "13 light panels with mounts, DEC-006; ground anchors not included"}
   power_wiring:     {value: 140, unit: kg, owner: electrical, label: ASSUMED}
   climate:          {value: 150, unit: kg, owner: climate, label: ASSUMED}
   water_system:     {value: 190, unit: kg, owner: water, label: ASSUMED}
@@ -113,17 +115,17 @@ load_budget:
   cargo:            {value: 270, unit: kg, owner: chief, label: ASSUMED}
 
 energy_full:
-  garden_lights:    {value: 8.3, unit: kWh/day, owner: crop, label: ASSUMED}
-  dehumidify:       {value: 4.1, unit: kWh/day, owner: climate, label: ASSUMED}
+  garden_lights:    {value: 9.8, unit: kWh/day, owner: crop, label: SIMULATED, basis: "DEC-007 with the damper shut, average of five cities"}
+  dehumidify:       {value: 6.0, unit: kWh/day, owner: climate, label: SIMULATED, basis: "DEC-007 with the damper shut, average of five cities"}
   automation:       {value: 1.7, unit: kWh/day, owner: software, label: ASSUMED}
-  heat_cool:        {value: 1.5, unit: kWh/day, owner: climate, label: ASSUMED}
+  heat_cool:        {value: 2.3, unit: kWh/day, owner: climate, label: SIMULATED, basis: "DEC-007 with the damper shut, average of five cities"}
   cooking:          {value: 1.2, unit: kWh/day, owner: industrial_design, label: ASSUMED}
   room_devices:     {value: 1.0, unit: kWh/day, owner: electrical, label: ASSUMED}
   fans:             {value: 1.0, unit: kWh/day, owner: climate, label: ASSUMED}
   hot_water:        {value: 0.9, unit: kWh/day, owner: water, label: ASSUMED}
   pumps:            {value: 0.8, unit: kWh/day, owner: water, label: ASSUMED}
   fridge:           {value: 0.7, unit: kWh/day, owner: industrial_design, label: ASSUMED}
-energy_winter:
+energy_winter:                    # still the first estimate; the moisture report gives winter power by city
   garden_lights:    {value: 2.1, unit: kWh/day, owner: crop, label: ASSUMED}
   dehumidify:       {value: 0.5, unit: kWh/day, owner: climate, label: ASSUMED}
   automation:       {value: 1.2, unit: kWh/day, owner: software, label: ASSUMED}
@@ -141,10 +143,10 @@ water:
   shower:           {value: 24, unit: L/day, owner: water, label: ASSUMED}
   sinks:            {value: 20, unit: L/day, owner: water, label: ASSUMED}
   drinking:         {value: 8, unit: L/day, owner: water, label: ASSUMED}
-  plants_net:       {value: 6, unit: L/day, owner: crop, label: ASSUMED}
+  plants_net:       {value: 2.5, unit: L/day, owner: crop, label: SIMULATED, basis: "DEC-007 with the damper shut, average of five cities"}
   toilet:           {value: 3, unit: L/day, owner: water, label: ASSUMED}
   cleaning:         {value: 2, unit: L/day, owner: water, label: ASSUMED}
-  vapor_recovered:  {value: 14, unit: L/day, owner: climate, label: ASSUMED}
+  vapor_recovered:  {value: 18.1, unit: L/day, owner: climate, label: SIMULATED, basis: "DEC-007 with the damper shut, average of five cities"}
   tank_fresh:       {value: 200, unit: L, owner: water, label: ASSUMED}
   tank_grey:        {value: 120, unit: L, owner: water, label: ASSUMED, basis: "see gaps C-06 and C-07"}
   garden_water:     {value: 130, unit: L, owner: crop, label: ASSUMED}

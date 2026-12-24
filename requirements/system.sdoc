@@ -7,7 +7,7 @@ STATUS: Draft
 TITLE: Loaded mass
 STATEMENT: Ready-to-tow mass shall not exceed 4,536 kg.
 COMMENT: Proven by: CAD roll-up, then certified scale.
-COMMENT: Gate 0: C-01. Margin 9.3% recalculated.
+COMMENT: Gate 0: C-01. Margin 9.4% with the Gate 1 studies combined.
 
 [REQUIREMENT]
 UID: SYS-002

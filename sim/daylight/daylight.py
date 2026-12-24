@@ -13,8 +13,9 @@ import numpy as np, pandas as pd, pvlib
 
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parent.parent; W = ROOT / "_scratch" / "daylight"
 WIDTH = float(sys.argv[sys.argv.index("--width") + 1]) if "--width" in sys.argv else 2420.0     # outside width, mm, owner choice DEC-004
-SUF = "" if WIDTH == 2420 else f"_{WIDTH:.0f}"
-D = round(WIDTH / 1000 - 0.20, 3); H, BATH = 2.45, 5.3     # inside size; a closed bathroom fills x > BATH
+WALL = float(sys.argv[sys.argv.index("--wall") + 1]) if "--wall" in sys.argv else 100.0       # wall thickness, mm; 137 is the chosen shell, run as a check
+SUF = ("" if WIDTH == 2420 else f"_{WIDTH:.0f}") + ("" if WALL == 100 else f"_wall{WALL:.0f}")
+D = round((WIDTH - 2 * WALL) / 1000, 3); H, BATH = 2.45, 5.3     # inside size; a closed bathroom fills x > BATH
 TVIS, DIRT = 0.65, 0.92                       # glass visible transmission, dirt
 REFL = dict(ceiling=0.85, wall=0.75, floor=0.40, cabinet=0.60, soil=0.10, closed=0.10)
 LEAF_REFL, LEAF_THROUGH, GAP = 0.10, 0.04, 0.12   # canopy: reflected, passed by leaves, passed through gaps
@@ -133,6 +134,9 @@ sky source dome
 """
 
 
+(W / "sky.rad").write_text(SKY)          # once, before the parallel runs start
+
+
 def readmtx(b):
     head, body = b.split(b"\n\n", 1); h = dict(l.split("=", 1) for l in head.decode("latin1").splitlines() if "=" in l)
     c = int(h["NCOLS"]); r = int(h.get("NROWS", len(body) // (12 * c)))     # rfluxmtx leaves NROWS out
@@ -144,7 +148,7 @@ def coeff(case, group, plants, z=0.75, opt=OPT, tag=""):
     m, s = scene(case, group, plants); P, *_ = sensors(case, z)
     key = m + s + repr(P.tolist()) + repr(opt); kf = W / f"dc_{n}.key"
     if f.exists() and kf.exists() and kf.read_text() == key: return np.load(f)
-    (W / f"{n}.mat").write_text(m); (W / f"{n}.rad").write_text(s); (W / "sky.rad").write_text(SKY)
+    (W / f"{n}.mat").write_text(m); (W / f"{n}.rad").write_text(s)
     pts = "\n".join(" ".join(f"{v:.4f}" for v in p) for p in P) + "\n"
     r = subprocess.run(["rfluxmtx", "-I+", "-faf", *opt, "-", "sky.rad", f"{n}.mat", f"{n}.rad"], cwd=W, input=pts.encode(), capture_output=True)
     if r.returncode: raise RuntimeError(r.stderr.decode()[-800:])

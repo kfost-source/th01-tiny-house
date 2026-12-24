@@ -9,11 +9,11 @@ TH-01 is an open design for one towable, highly automated tiny house for two peo
 
 ## What we know so far
 
-- The first mass budget adds up to 4,030 kg ready to tow. Our own recalculation gives 4,114 kg, a margin of 9.3% (CALCULATED from ASSUMED inputs). The wall study makes it lower, about 8%.
+- The first mass budget adds up to 4,030 kg ready to tow. Our own recalculation gives 4,114 kg, a margin of 9.3% (CALCULATED from ASSUMED inputs). With all Gate 1 studies combined it is 4,110 kg, a margin of 9.4%.
 - The planned 7 kW of solar does not fit. Five roof panels and eight loose ground panels give about 5.6 kW beside the 2 m² skylight.
 - Daylight lights the room easily, even without the skylight. The plants get far less sun than first assumed, so lamps do most of the work.
-- 6 m² of garden gives at most about 660 g of food a day on assumed yields, short of the 800 g target. About 8 m² could reach it in good months, at a cost in mass, drying and power.
-- The owner keeps the full-size dosing machine, so the mass margin is under the 10% goal for now.
+- 6 m² of garden gives at most about 660 g of food a day on assumed yields, short of the 800 g target. About 8 m² could reach it in good months, but only by venting the garden and losing its water, or with more solar power.
+- The owner keeps the full-size dosing machine, so the mass margin is 28 kg under the 10% goal for now. See [the combined numbers](reports/gate-1/combined.md).
 - Closing the garden and catching its moisture returns nearly all the plants' water. One 200 L fill then lasts about 3.3 days instead of 2.8, because showers and sinks use the rest (CALCULATED).
 - Humidity can stay at 40 to 60% in all five cities studied, but only if walls and furniture soak up as much moisture as assumed.
 - Electricity limits the garden, not humidity. In humid summers part of the crops must rest, and Minneapolis and Seattle need outside power in winter.

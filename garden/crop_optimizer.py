@@ -33,7 +33,7 @@ EXTRA = 0.5                                     # light above the planned level 
 LF = 1 + val("energy_common", "loss_fraction"); COOL, HEAT = 3.5, 2.5      # units of heat moved per unit of electricity, ASSUMED
 
 
-def climate():
+def climate(closed=False):
     """Each city and month: sun on the crops, solar power, and the terms of a simple heat and moisture balance."""
     D = pd.read_csv(ROOT / "sim/daylight/crop_light.csv"); D = D[(D.layout == "A block of vines") & (D.shades == "managed shades")]
     G = pd.read_csv(ROOT / "reports/gate-0/climate_monthly.csv"); R = pd.read_csv(ROOT / "sim/roof/roof_monthly.csv"); R = R[R.layout_r.str.startswith("R1")]
@@ -44,7 +44,7 @@ def climate():
         m = pd.to_datetime(w.index, utc=True).month == r.month; q = w[m]; pw = 611.2 * np.exp(17.62 * q.temp_air / (243.12 + q.temp_air)) * q.relative_humidity / 100
         wo = float((622 * pw / (q.pressure - pw)).mean())             # outdoor moisture, g/kg
         T = r.t_avg_c; gain = val("sun", "shgc_south") * val("sun", "south_glass") * r.sun_south_wall
-        machine = min(1.0, r.water_left_for_machine_l / 23)           # share of indoor vapor the machine must take; the rest leaves with outdoor air
+        machine = 1.0 if closed else min(1.0, r.water_left_for_machine_l / 23)           # share of indoor vapor the machine must take; the rest leaves with outdoor air
         damp = max(0.0, r.water_left_for_machine_l - 23)              # L/day that humid outdoor air brings in on top
         air = 1000 / max(3.0, 13.2 - wo) * 1.006 * (24 - T) / 3600    # kWh of heat lost per liter carried out by air (negative: brought in)
         out[r.site, r.month] = dict(sun_wall=r.vines_mol, root_trays=r.trays_mol, shelves=0.0, microgreens=0.0, T=T, hot=T > WARM, share=machine, damp=damp, pv=(r.roof_kwh + val("power", "solar_efficiency") * fo * r.sun_tilt50) / LF,
@@ -119,6 +119,13 @@ def main():
     print(e[e.goal != "nutrition with 800 g"].pivot_table(index=["goal", "site", "month"], values=["grams", "score", "mol", "lamp_kwh", "dry_kwh", "heat_cool_kwh", "left_kwh", "care_min", "vapor"]).round(2).to_string())
     print(e[e.goal == "grams"].groupby("site").full.apply(lambda f: f.value_counts().to_dict()).to_string())
     x = W[W.month.isin([12, 1, 2])]; print(x.pivot_table(index=["site", "month"], columns="yields", values=["grams", "outside_power_kwh"]).round(1).to_string())
+
+    # closed garden (DEC-007, damper shut): the machines catch all vapor and nothing is vented
+    cr = []
+    for (s, m), cl in climate(closed=True).items():
+        r = solve(cl, "exp", goal="grams"); a = keepres[s, m, "grams", "exp", True]
+        cr.append(dict(site=s, month=m, grams_vented=a and a["grams"], **({k: r[k] for k in KEYS} if r else {})))
+    K = pd.DataFrame(cr).round(2); K.to_csv(HERE / "closed_garden.csv", index=False); print(K.to_string(index=False))
 
     # what limits it: relax one limit at a time
     more = []; ar = lambda z: dict(area=BASE["area"] | {z: BASE["area"][z] + 1})

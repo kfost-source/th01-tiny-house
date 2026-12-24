@@ -10,6 +10,7 @@ from scipy.stats import qmc
 from loads import G, I, P, axle_for, cargo, cases, dry, props, water, FULL, TRAVEL
 import linear as L
 
+if P["mass_budget"]["chassis"]["value"] != 620: sys.exit("This baseline study adds the longer tongue itself. Set TH01_PARAMS to reports/gate-0/params-gate0.yaml, or run dosing_machine.py")
 HERE = Path(__file__).resolve().parent; OUT = HERE / "results"; LB = 2.20462; N = max(1, min(12, (os.cpu_count() or 4) - 2))
 V, SLOW = I["pass_limits"]["speed"], 24.44                   # 105 and 88 km/h (65 and 55 mph)
 LEFT = I["pass_limits"]["left_after_cycles"]; NC = I["pass_limits"]["cycles_to_die_out"]

@@ -8,13 +8,13 @@ Which wall core meets both the heat target (U 0.30 W/m²K with joints, DEC-003, 
 
 ## 2. Answer
 
-Figures are for a body **2,420 mm wide**, the owner's choice (DEC-004, reported to this job on 2026-12-24; the entry itself belongs to the legal path job). `params/th01.yaml` still says 2,550 mm, so 2,550 figures are kept where marked.
+Figures are for a body **2,420 mm wide**, the owner's choice (DEC-004, reported to this job on 2026-12-24; the entry itself belongs to the legal path job). The shared file says 2,420 mm since revision 3; 2,550 figures are kept where marked.
 
 **XPS foam in the walls and floor, PVC foam in the roof, thin glass-epoxy skins.** It meets the heat target and every panel check run here, on foam sheet values. **It does not meet 930 kg.** Expected shell mass is **956 kg, range 874 to 1,078 kg** (986 kg, 904 to 1,110, at 2,550 mm) (CALCULATED from SOURCED foam data and ASSUMED skins, frames and glue).
 
 | | Current dosing machine | Small dosing machine (DEC-002 B) |
 | --- | --- | --- |
-| Ready-to-tow margin, expected | 8.7%, **fails the 10% rule** | 11.5%, passes |
+| Ready-to-tow margin with only the shell changed (all studies combined: 9.4%, see `reports/gate-1/combined.md`) | 8.7%, **fails the 10% rule** | 11.5%, passes |
 | Low to high shell mass | 10.5 to 6.0% | 13.3 to 8.8% |
 | Heaviest shell that keeps 10% | 898 kg | 1,026 kg |
 
@@ -30,7 +30,7 @@ No option studied reaches 930 kg at its expected mass. Two are slightly lighter,
 | Walls | XPS 33 kg/m³, 135 mm in two bonded boards | 1.2 + 0.8 mm | 0.29 |
 | Floor | XPS 33 kg/m³, 135 mm in two bonded boards | 1.2 + 4.2 mm | 0.29 |
 
-Inside floor area is 13.8 m² (14.6 at 2,550 mm), against 14.8 in the parameter file.
+Inside floor area is 13.8 m² (14.6 at 2,550 mm), which is now in the shared file.
 
 ## 3. Inputs
 
@@ -59,7 +59,7 @@ The PIR direction cut matters. Without it PIR with glass skins drops from 1,100 
 
 ```text
 python sim/wall-core/wall_core.py                  under 1 second, log in run.log
-python sim/wall-core/wall_core.py --width 2420     the chosen width; without it, the 2,550 mm in the parameter file
+python sim/wall-core/wall_core.py --width 2420     the chosen width; without it, the width in the shared or frozen file
 python sim/wall-core/panel_fe.py --width 2420      under 1 minute; fe_run.log is the 2,550 mm run
 ```
 
@@ -136,7 +136,9 @@ Meeting a rule does not show that people have time to get out. Still open: revie
 
 Glue strength, road fatigue, creep under long snow, heat bow with wind (4.7 mm on walls, so the window wall would go over its limit if both are added), racking, tie-down, corner stress at openings, board end joints (boards are 2.4 to 2.6 m long, the wall is 2.7 m), point loads such as the dosing machine, cold bridges (20% is an allowance, not a result), smoke, and moisture. Foam data are at 10 to 24 °C.
 
-## 9. Proposed parameter changes (not made; `params/th01.yaml` is in use by other jobs)
+## 9. Parameter changes, made in revision 3 of `params/th01.yaml`
+
+To repeat the tables above, set `TH01_PARAMS` to `reports/gate-0/params-gate0.yaml`.
 
 `shell.wall_core` 75 to 135 mm (roof 120); `shell.wall_skin` 1.5 mm to separate outside and inside values; `materials.core.density` 45 to 33 and `conductivity` stays 0.034; `mass_budget.shell` 930 to 956 kg, which goes with the 2,420 mm width. The width itself is changed by whoever carries DEC-004 into the file.
 

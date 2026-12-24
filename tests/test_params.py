@@ -30,9 +30,25 @@ def test_name_typed_twice_is_rejected():
         yaml.load("a: {b: 1, b: 2}", Loader=Strict)
 
 
-def test_budget_totals_match_the_brief():
-    # 58 kg more than the brief: the owner chose the current dosing machine (DEC-002)
-    p = load(); s = lambda k: sum(v["value"] for v in p[k].values())
-    assert s("mass_budget") == 3660 + 58 and s("load_budget") == 370
+def test_first_budget_matches_the_brief():
+    p = load(Path(__file__).resolve().parent.parent / "reports/gate-0/params-gate0.yaml"); s = lambda k: sum(v["value"] for v in p[k].values())
+    assert s("mass_budget") == 3660 and s("load_budget") == 370
     assert round(s("energy_full") * 1.09, 1) == 23.1 and round(s("energy_winter") * 1.09, 1) in (10.3, 10.4)
     assert sum(p["water"][k]["value"] for k in ("shower", "sinks", "drinking", "plants_net", "toilet", "cleaning")) == 63
+
+
+def test_live_masses_add_up_and_stay_under_the_cap():
+    # chassis 630, shell 956, windows 280, battery 316, solar 200, wiring 140, climate 150, water 190, bathroom 110,
+    # garden 318, interior 380, automation 45, safety 25, then travel water 100 and cargo 270
+    p = load(); s = lambda k: sum(v["value"] for v in p[k].values())
+    assert s("mass_budget") == 3740 and s("mass_budget") + s("load_budget") == 4110 <= p["limits"]["loaded_mass"]["value"]
+
+
+def test_solar_parts_add_up():
+    p = load()["power"]; assert abs(p["solar_roof"]["value"] + p["solar_fold"]["value"] - p["solar_total"]["value"]) < 1e-9
+
+
+def test_live_energy_and_water_match_the_moisture_study():
+    p = load(); w = p["water"]
+    assert round(sum(v["value"] for v in p["energy_full"].values()) * 1.09, 1) == 27.7
+    assert sum(w[k]["value"] for k in ("shower", "sinks", "drinking", "plants_net", "toilet", "cleaning")) + 1 == 60.5     # 1 L rinse

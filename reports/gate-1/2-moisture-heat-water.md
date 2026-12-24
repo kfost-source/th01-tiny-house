@@ -3,7 +3,7 @@
 **Question (SYS-004, gaps C-06 to C-11 and C-21):** can the house stay between 40 and 60% humidity all year, summer included, and stop losing the plants' water, and what does that cost in electricity?
 **Answer:** probably yes, with a closed garden box that has its own drying machine. Humidity stays in the band for 95 to 99% of hours in all five cities, **but only if walls and furniture soak up moisture as assumed**. If they soak up a third of that, the best controls tried here give 91 to 98%, and 95% is asked. The plants' water comes back, yet **one 200 L fill lasts about 3.3 days instead of 2.8**, because showers and sinks now use most of it. **Electricity, not humidity, limits the garden**: full growing all year needs 25 to 30 kWh/day, and the sun gives 17 to 26. CALCULATED from ASSUMED crops and equipment, about ±25% on climate electricity.
 
-All results are for the owner's choices, unless a line says otherwise: a finished body width of 2,420 mm (DEC-004, branch `compliance/legal-path`), and a 2 m² skylight with five roof panels (DEC-006). They assume the 6 m² garden still fits at that width, which the layout must show.
+All results are for the owner's choices, unless a line says otherwise: a finished body width of 2,420 mm (DEC-004), and a 2 m² skylight with five roof panels (DEC-006). They assume the 6 m² garden still fits at that width, which the layout must show.
 
 ## What to build
 
@@ -127,7 +127,7 @@ At the 2,550 mm first drawn, with the same skylight, climate electricity is 8.4 
 | Dehumidifier | 2.6 L/kWh at 26.7 °C and 60%, 1.96 at 18.3 °C; 33 L/day; 25 kg | SOURCED, [Santa Fe Compact70](https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Santa-Fe-4044110-Submittal-Sheet.pdf). F and G use an equal formula within 10% |
 | Mini-split | 2.8 kW at the coil, 45% of the ideal efficiency, less capacity above 35 °C | ASSUMED |
 | Fresh air | 15 L/s, recovers 75% of heat and 50% of moisture | ASSUMED |
-| Heat loss of roof, walls, floor | 0.27, 0.29, 0.29 W/m²K | CALCULATED by the wall study, branch `gate1/wall-core` |
+| Heat loss of roof, walls, floor | 0.27, 0.29, 0.29 W/m²K | CALCULATED by the wall study, `sim/wall-core/` |
 | Garden box | swaps 15 L/s with the room, 40 W/K through its glass | ASSUMED |
 
 All others are in `sim/moisture/house.py` and `results.json`.
@@ -161,4 +161,4 @@ Damp spots in cupboards and under the bed, noise, ducts, frost in the fresh-air 
 1. Crop scientist: weigh plant water in the grow trial. It moves the result more than any machine choice.
 2. Climate engineer: measure how much moisture the interior panels soak up, choose real machines, and test the air-to-air core.
 3. Water engineer: find the rules for coil water on edible plants and in toilets.
-4. Owner of the shared file: raise `moisture.removal_capacity` from 28 to 36 L/day. Not changed here, because the crop optimizer reads it and its results would move.
+4. Done in revision 3 of the shared file: `moisture.removal_capacity` is 36 L/day.

@@ -7,7 +7,8 @@ from loads import *
 EMPTY, FULL_M = 162.5, 221.9                                       # SOURCED: machine version 3.11.0, interfaces/ICD-01
 A = "A travel water, cargo in place"; U = "U1 10% of the cargo moved to the rear wall"
 st = dict(steer=I["disturbances"]["steer"]); ka = R.T["aero_x"]; js = []; info = []
-P["mass_budget"]["garden_doser"]["value"] = 155; P["mass_budget"]["battery"]["value"] = 316; fr = I["layout"]["chassis"][0]
+P["mass_budget"]["garden_doser"]["value"] = 155; P["mass_budget"]["battery"]["value"] = 316; P["mass_budget"]["chassis"]["value"] = 620     # the longer tongue is added below
+fr = I["layout"]["chassis"][0]
 for W, shell in ((2.55, 986), (2.42, 956)):
     P["mass_budget"]["shell"]["value"] = shell; cs = cases()
     for d in (0, .3):
