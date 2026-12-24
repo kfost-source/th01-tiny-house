@@ -126,7 +126,7 @@ STATEMENT: Frame, coupler, axles, tyres, wheels, brakes and truck shall each be 
 PASS_LIMIT: At the weight on the label: 1.5 or more on yield and 2.0 or more on glued joints at 3 g up and down, 0.8 g braking, 0.5 g sideways and one wheel raised; life of 80,000 km with a factor of 3; tyre and axle ratings above their worst load with 60% on one axle. The label never shows more than the weakest part allows.
 PROOF: VT-02, VT-03, VT-04, supplier ratings, then a proof test.
 BASIS: SOURCED, owner's brief (VT-02, VT-03).
-STANDING: Not met yet. The gooseneck's rails and neck pass at concept level, 0.81 and 0.89 of their life, with two 7,000 lb axles and load range G tyres. Neck corner, twist, hanger, bolts, axle tube and brakes are not checked. The only frame checked in detail is the old one, at 4,536 kg.
+STANDING: Not met yet. The gooseneck's rails and neck pass at concept level, 0.81 and 0.89 of their life, with two 7,000 lb axles and load range G tyres. The open hitch beam failed in twist when the truck brakes, safety 0.3 to 0.5; a closed box beam replaces it (provisional, under review). Twist of the rails at the axle hangers is open. Neck corner, bolts, axle tube and brakes are not checked. The only frame checked in detail is the old one, at 4,536 kg.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001
@@ -165,13 +165,13 @@ RELATIONS:
 UID: SAF-09
 STATUS: Draft
 OWNER_ROLE: Electrical power
-HAZARDS: HZ-04, HZ-20, HZ-38
+HAZARDS: HZ-04, HZ-20, HZ-38, HZ-47
 TITLE: No electric shock
 STATEMENT: Touching any part of the house shall be safe with one electrical fault present.
-PASS_LIMIT: Every metal part bonded with 0.1 ohm or less to the common ground. Ground-fault protection trips at 6 mA or less on every outlet. Within 30 seconds of the emergency switch solar wires carry 30 V or less inside the house and 80 V or less at the panels. Arc-fault protection on every indoor branch and on the solar strings. The heater of the loop shower stands outside the wet area, is earthed and has its own ground-fault breaker. Surge protection on solar, shore and antenna lines. Shore power cannot be joined wrongly.
+PASS_LIMIT: Every metal part bonded with 0.1 ohm or less to the common ground. Ground-fault protection trips at 6 mA or less on every outlet. Within 30 seconds of the emergency switch solar wires carry 30 V or less inside the house and 80 V or less at the panels. Arc-fault protection on every indoor branch and on the solar strings; for the strings a listing to UL 1699B is shown, or a licensed electrician accepts the design in writing, before anything is built. The heater of the loop shower stands outside the wet area, is earthed and has its own ground-fault breaker. Surge protection on solar, shore and antenna lines. Shore power cannot be joined wrongly.
 PROOF: Design review and inspection by a licensed electrician, then measurement.
 BASIS: ASSUMED from common practice and memory of NFPA 70, which is UNREAD. Arc-fault protection SOURCED, owner's brief.
-STANDING: Not designed.
+STANDING: Not designed. No listing to UL 1699B, and no listed ground-fault device, has been found for the chosen solar controllers (electrical draft, DEC-024).
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -245,10 +245,10 @@ OWNER_ROLE: Climate
 HAZARDS: HZ-08
 TITLE: Air to breathe at night
 STATEMENT: People asleep shall have enough fresh air, also with one fan stopped.
-PASS_LIMIT: Two people asleep, doors and windows shut, eight hours: carbon dioxide at the pillow 1,500 ppm or less; with one fan stopped 2,500 ppm or less and an alarm at 2,000. The two fans have separate supplies.
+PASS_LIMIT: Two people asleep, doors and windows shut, eight hours: carbon dioxide at the pillow 1,500 ppm or less; with one fan stopped 2,500 ppm or less and an alarm at 2,000. The two fans have separate supplies. No power mode, the strictest included, switches both fans off, and a stopped fan sounds an alarm.
 PROOF: VT-16, then measurement.
 BASIS: ASSUMED. Two sleepers give about 0.007 L/s, so 15 L/s adds about 470 ppm to outdoor air and 7.5 L/s about 930 (CALCULATED).
-STANDING: Met by hand sum only.
+STANDING: Partly met, by hand sum with the fans running. With no fan at all two people head for about 6,900 ppm (CALCULATED, provisional, under review), so the fans must stay on when power is short, which is not designed yet.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -289,11 +289,11 @@ STATUS: Draft
 OWNER_ROLE: Structures
 HAZARDS: HZ-16, HZ-31
 TITLE: Wind when parked
-STATEMENT: The parked house and its ground panels shall withstand a storm.
-PASS_LIMIT: Empty house with tie-downs, gust of 45 m/s from the side: 1.5 or more against tipping and sliding. Ground panels standing open with nobody home: 2.0 or more on every fixing at 45 m/s.
+STATEMENT: The parked house and its ground panels shall withstand a storm. Ground anchors shall be fitted whenever the wind may pass 20 m/s.
+PASS_LIMIT: Empty house with tie-downs, gust of 45 m/s from the side: 1.5 or more against tipping and sliding. Anchors are fitted before the house is left alone or slept in, and always before a forecast gust of 20 m/s (45 mph) or more; the Arrival checklist asks for them and the house warns when the forecast passes that. Without anchors at 20 m/s: 1.5 or more, lift on the roof included. Ground panels standing open with nobody home: 2.0 or more on every fixing at 45 m/s.
 PROOF: VT-07, design by a structural engineer, pull test of the anchors.
-BASIS: Wind and panel factor SOURCED, owner's brief. 1.5 ASSUMED.
-STANDING: Not met without tie-downs: the empty house could tip at about 30 m/s (CALCULATED).
+BASIS: Wind and panel factor SOURCED, owner's brief. 1.5 ASSUMED. The 20 m/s is ASSUMED: tipping starts near 29 m/s, and wind force grows with the square, so 20 m/s leaves about 2.1 before lift on the roof is counted.
+STANDING: Not met: no anchors are designed. By hand sum a 45 m/s side wind pushes with about 90 kNm against 38 from the weight, and tipping starts near 29 m/s, sooner with lift on the roof (CALCULATED, provisional, under review).
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -350,11 +350,11 @@ OWNER_ROLE: Building physics
 HAZARDS: HZ-14
 TITLE: Heat with nobody there
 STATEMENT: When the main cooling fails on a hot day the house shall keep one place cool enough to survive, open and shade itself, and warn people.
-PASS_LIMIT: Mini-split and server lost on the hottest July day of each study city: the sleeping area stays at 35 °C or less for 24 hours by a means that does not need the mini-split, and no other room gets more than 3 °C above the outdoor air. A siren and a message start at 32 °C. The emergency card says to leave at 35 °C.
+PASS_LIMIT: Mini-split and server lost on the hottest July day of each study city: the sleeping area stays at 35 °C or less for 24 hours by a means that does not need the mini-split, and no other room gets more than 3 °C above the outdoor air. A siren and a message start at once when cooling is lost in hot weather, and again at 28 °C. The emergency card says to leave before the rooms reach 30 °C.
 PROOF: VT-23 with the failure added, then a test.
-BASIS: ASSUMED.
+BASIS: ASSUMED. The 30 °C is provisional, under review (climate study): when cooling stops at 6 am or noon in Phoenix, rooms can pass 30 °C after 2 to 3 hours and 32 °C after 4; in Atlanta's worst case 32 °C after 4 to 5.
 STANDING: Not met: 41 to 49 °C by model, and no second way of cooling exists.
-COMMENT: In Phoenix the outdoor air alone passes 40 °C, so vents and shades are not enough. Until a second way of cooling is shown, nobody who cannot leave alone, pets included, may be left in the house when the forecast is above 32 °C.
+COMMENT: In Phoenix the outdoor air alone passes 40 °C, so vents and shades are not enough. Until a second way of cooling is shown, nobody who cannot leave alone, pets included, may be left in the house when the forecast is above 30 °C.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -366,9 +366,9 @@ OWNER_ROLE: Climate
 HAZARDS: HZ-22, HZ-26, HZ-44
 TITLE: Cold with the power lost
 STATEMENT: In deep cold with all power lost, people shall stay warm and pipes whole long enough to act.
-PASS_LIMIT: Minneapolis, coldest hour on record of 2023 to 2025 (-34 °C): backup heater holds 18 °C or more in the room and above 0 °C at every water part for 18 hours. Alarm at 4 °C. One person drains all water in 10 minutes or less, and nothing cracks at -15 °C after that. Drained water leaves 2 m or more from the steps and ways out. The garden damper shuts by itself below 2 °C outdoors and when power is lost.
+PASS_LIMIT: Minneapolis, coldest hour on record of 2023 to 2025 (-34 °C): backup heater holds 18 °C or more in the room and above 0 °C at every water part for 18 hours. At least 10 L of diesel is aboard in winter, enough for 72 hours. Alarm at 4 °C. One person drains all water in 10 minutes or less, and nothing cracks at -15 °C after that. Drained water leaves 2 m or more from the steps and ways out. The garden damper shuts by itself below 2 °C outdoors and when power is lost.
 PROOF: VT-13, then a cold test.
-BASIS: Heater figures from DEC-017, the -15 °C from the owner's brief. Times ASSUMED.
+BASIS: Heater figures from DEC-017, the -15 °C from the owner's brief. Times ASSUMED. Up to 9.2 L of diesel in 72 hours: electrical draft, provisional, under review.
 STANDING: Not met: a bare pipe freezes in about 9 minutes at -18 °C with no heat, only the drinking pipes drain by themselves in the concept, and tanks and battery under the floor have no protection (DEC-023).
 RELATIONS:
 - TYPE: Parent
@@ -582,6 +582,21 @@ PASS_LIMIT: A guard on every open side, 350 mm or more above the mattress and ho
 PROOF: CAD check, load test, then demonstration by five adults of different size.
 BASIS: ASSUMED.
 STANDING: Not designed. 33 kg of stairs and guard rail is in the budget; the raised floor is 1.06 m above the main one.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-37
+STATUS: Draft
+OWNER_ROLE: Chassis and towing
+HAZARDS: HZ-46
+TITLE: House stays on its frame
+STATEMENT: The body shall stay on the frame when the glue between them has failed.
+PASS_LIMIT: With all glue between floor and frame gone, on both rails: frame and bolts alone hold the loaded body at 3 g up and down, 0.8 g forward and 0.5 g sideways with 1.5 or more on yield. The bolts can be seen and checked at every yearly inspection.
+PROOF: VT-02 with the glue left out, then a pull test of the inserts.
+BASIS: Loads and the 1.5 SOURCED, owner's brief. Losing all the glue at once is ASSUMED as the worst case.
+STANDING: Not met: without the glue the present frame does not hold the body at 0.5 g sideways (CALCULATED by the shell study, provisional, under review). The frame is being changed to hold it alone, with bolts as a back-up.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
