@@ -10,7 +10,6 @@ from scipy.stats import qmc
 from loads import G, I, P, axle_for, cargo, cases, dry, props, water, FULL, TRAVEL
 import linear as L
 
-if P["mass_budget"]["chassis"]["value"] != 620: sys.exit("This baseline study adds the longer tongue itself. Set TH01_PARAMS to reports/gate-0/params-gate0.yaml, or run dosing_machine.py")
 HERE = Path(__file__).resolve().parent; OUT = HERE / "results"; LB = 2.20462; N = max(1, min(12, (os.cpu_count() or 4) - 2))
 V, SLOW = I["pass_limits"]["speed"], 24.44                   # 105 and 88 km/h (65 and 55 mph)
 LEFT = I["pass_limits"]["left_after_cycles"]; NC = I["pass_limits"]["cycles_to_die_out"]
@@ -64,6 +63,7 @@ def plot(R, o, A):
 
 
 def main():
+    if P["mass_budget"]["chassis"]["value"] != 620: sys.exit("This baseline study adds the longer tongue itself. Set TH01_PARAMS to reports/gate-0/params-gate0.yaml, or run dosing_machine.py")
     OUT.mkdir(exist_ok=True); R = {"needed_damping": NEED}; log = []; say = lambda *a: (print(*a), log.append(" ".join(map(str, a))))
     cs = cases(); A = "A travel water, cargo in place"; ax = axle_for(cs[A], I["design_tongue"]); pr = {k: props(v, ax) for k, v in cs.items()}
     st, gu, pa = (I["disturbances"][k] for k in ("steer", "gust", "pass")); rigs = {k: L.rig(v, ax) for k, v in pr.items()}

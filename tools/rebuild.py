@@ -1,17 +1,19 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """One command that rebuilds and checks everything that exists so far. Add --quick to skip the weather budgets."""
 import subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 STEPS = [("parameters", ["params/check_params.py"]), ("tests", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_params.py"]),
          ("mass roll-up", ["tools/mass_rollup.py"])]
 if "--quick" not in sys.argv:
-    STEPS += [("budgets", ["reports/gate-0/budget_check.py"]),
+    STEPS += [("layout", ["layout/check_layout.py"]), ("space model", ["layout/model.py"]), ("layout tests", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_layout.py"]), ("budgets", ["reports/gate-0/budget_check.py"]),
               ("requirements", ["-m", "strictdoc.cli.main", "export", "requirements", "--output-dir", "_scratch/requirements"])]
+run = lambda a: subprocess.run([sys.executable, *a], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
 bad = 0
-for name, args in STEPS:
-    r = subprocess.run([sys.executable, *args], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
-    ok = r.returncode == 0; bad += not ok
-    print(f"{name:14} {'pass' if ok else 'FAIL'}   {(r.stdout.strip().splitlines() or [''])[-1][:110]}")
-    if not ok: print(r.stdout[-1500:], r.stderr[-1500:])
+with ThreadPoolExecutor(4) as ex:                                       # no step needs another step's output
+    for (name, _), r in zip(STEPS, ex.map(lambda x: run(x[1]), STEPS)):
+        ok = r.returncode == 0; bad += not ok
+        print(f"{name:14} {'pass' if ok else 'FAIL'}   {(r.stdout.strip().splitlines() or [''])[-1][:110]}")
+        if not ok: print(r.stdout[-1500:], r.stderr[-1500:])
 sys.exit(bool(bad))
