@@ -1,7 +1,7 @@
 # The gooseneck 1.0 m shorter: how two people would live in it
 
 **Question:** if the gooseneck loses 1.0 m (7.4 m of body, lower room 4,676 mm), can two people still eat, work and get out?
-**Answer:** yes, by putting up a table and a stool for each meal. **Recommended: variant 1, the table at the rear window.** Likely weight **5,131 kg (11,312 lb), 9.5% under the limit, at least 28 kg over the 10% rule** with four roof panels; 5,159 kg (9.0%) with six. Plan A at 8.6 m counts 5,260 kg, without the heavier screens and chemicals counted here.
+**Answer:** yes, by putting up a table and a stool for each meal. **Recommended: variant 1, the table at the rear window.** Likely weight **5,124 kg (11,297 lb), 9.6% under the limit, at least 21 kg over the 10% rule** with four roof panels; 5,152 kg (9.1%) with six. The newer chassis weight adds 118 kg to both. Plan A at 8.6 m counts 5,260 kg, without the heavier screens and chemicals counted here.
 
 Places ASSUMED. Fits, weights and balance CALCULATED by `interior/short/plan.py` with plan A's own checks and part weights; variant 2 and the bumper-pull are sketches (`interior/short/sketch.py`). Not done: strength, sway, daylight, noise. A separate reviewer looked three times, with 15, 7 and 8 findings. The last eight are written in below, **not yet drawn**; the reviewer sees no reason to stop it as a concept.
 
@@ -24,10 +24,10 @@ Places ASSUMED. Fits, weights and balance CALCULATED by `interior/short/plan.py`
 
 | Problem | Answer now | Still open |
 | --- | --- | --- |
-| Power bay 175 mm behind the front door | The hob cupboard goes between them. Bay x 2,580 to 3,645, **780 mm from the door**, its hatch 840 mm | Lining, vent and smoke sensor: the electrical work |
+| Power bay 175 mm behind the front door | The hob cupboard goes between them. Bay x 2,580 to 3,645, **860 mm from the door**, its hatch 920 mm | Lining, vent and smoke sensor: the electrical work |
 | Bay stacked on the dosing machine | Bay on the door side, machine across the aisle at the rear, 0.9 m apart | Machine 5 mm from the table: closed, locked, vented front, spill tray, acid filled only with the table down |
-| Legs under the bay blocked the machine's way out | The bay hangs on the end panels of the two kitchen cupboards and on the wall. **The machine rolls out as it stands**, as tight as in plan A: it passes with 10 mm to spare each side and fails with 15 | Strength: 110 kg, 3.2 kN at 3 g. A ramp from 175 mm up |
-| Battery under the entrance | Box moved 190 mm to the rear, x 1,600 to 2,210. It still lies under the last 200 mm of the door | **Rule: fully clear of the door.** Door 40 mm forward, box at x 1,760 to 2,370. That needs the axles held within about 60 mm of plan, asked of the trailer work |
+| Legs under the bay blocked the machine's way out | The bay hangs on the end panels of the two kitchen cupboards and on the wall. **The machine rolls out** once the end of the stair wall is off, as tight as in plan A: it passes with 10 mm to spare each side and fails with 15 | Strength: 110 kg, 3.2 kN at 3 g. A ramp from 175 mm up |
+| Battery under the entrance | **Fully clear of the door now, by 80 mm.** Door 80 mm forward (x 960 to 1,720, stair treads 230 instead of 240 mm), box x 1,800 to 2,410, 88 mm clear of the foremost axle place | Barrier, vent, sensor. To roll the dosing machine out, the last 70 mm of the stair wall must come off |
 | Low power box under the bed, switch hard to reach | Beside the rail ahead of the wheels, sun side, 1,000 x 350 x 300 mm, opened from the side, no longer under the bed | Only 0.4 to 0.7 m above the road: red switch and start button go on the wall above it at 1.1 m. Snow and splash. It lies under the bath's way out and near the air intake: lined metal box, charger and converters out if possible, intake at least 1 m to the side. Both boxes may meet the neck's lapped beams and the landing legs, which are not placed; plan them 300 mm deep |
 | Bed air duct can carry smoke | Intake high on the sun side at x 250, not at the front or under the deck where truck exhaust collects. Smoke sensor that stops the fan without software, damper that closes by spring | Not drawn or weighed |
 | Breaker panel with 338 mm in front | On the end of the hob's upper cupboard, facing the entrance, about 800 mm free | Beside the hob: needs a heat test |
@@ -58,7 +58,7 @@ Places ASSUMED. Fits, weights and balance CALCULATED by `interior/short/plan.py`
 - **Garden openings that nobody can shut, 1,000 cm² each:** 1,110 x 90 mm under the drinking tank at the floor, 1,000 x 100 mm at the top of the garden glass.
 - **Deck over the truck:** sealed, with no wire or duct through its floor. All of them come up behind the stairs, inside the house.
 - **Insulated panel at the bed:** only the open edge at x 0, 1,638 mm wide, can take it. Push-open from inside. Not weighed.
-- **Third mushroom box** 1,001 x 600 x 430 mm under the bay with two plant shelves above it, 10 kg. It needs its own extraction and a drain under the floor.
+- **Third mushroom box** 400 x 550 x 800 mm under the bay, plant shelves on three levels beside it, 10 kg on the road. It needs its own extraction and a drain under the floor.
 - **Waste tank 120 L** straight under the toilet, 3 kg more. Next cross-member 3,265 mm behind the pin on both goosenecks, 3,985 mm behind the ball on the bumper-pull (trailer thread).
 
 ## Roof and floor
@@ -66,21 +66,22 @@ Places ASSUMED. Fits, weights and balance CALCULATED by `interior/short/plan.py`
 - **Shorter gooseneck:** six panels fit with the 2 m² skylight, one crosswise at the rear. The dish fits beside it (344 mm); the fan must go into a wall. Four leave room for both on the roof but give about 8% less sun power than the five in the electrical design (reviewer's count), and either number needs the strings redone.
 - **Bumper-pull:** six fit with the full 2 m² skylight, one crosswise at the front, with room for fan and dish. The earlier sketch said the skylight had to shrink; that was wrong.
 - Wall strips are at least 300 mm between openings and at the rear corner, 500 at the step, so this rule allows the full 1.0 m.
-- Axles at 3,085 mm for 19% on the hitch, 116 kg over the truck. Heavy chassis: 5,417 kg, 4.5% under the limit. The garden tanks step round the wheel cover (156 L).
+- Axles at 3,113 mm, 19% on the hitch, 105 kg over the truck. Heavy chassis: 5,410 kg, 4.6% under the limit. The garden tanks step round the wheel cover (156 L).
 
 ## Parts list of the bumper-pull, 8.0 m body
 
 `interior/short/bumper.py` puts the same parts where this plan has them and counts the same things: six panels, screens 36 kg, chemicals 15 kg, third mushroom box, bath window, 120 L tank, diesel box. CALCULATED from ASSUMED weights and places. Not reviewed. No check of ways, heights or daylight as for the gooseneck.
 
-| | Kilograms | Under the limit | Axles at 13% on the ball | On the ball |
+| Six panels | Kilograms | Under the limit | Axles behind the inside of the front wall | On the hitch |
 | --- | --- | --- | --- | --- |
-| Bumper-pull | 5,074 (11,186 lb) | 10.5% | 5,159 mm | 660 kg |
-| Tongue 0.5 m longer | 5,088 (11,217 lb) | 10.3% | 5,216 mm | 661 kg |
-| Shorter gooseneck, six panels, same count | 5,159, or 5,277 with the newer chassis weight of 1,343 kg | 9.0% or 6.9% | | |
+| Bumper-pull | 5,120 (11,287 lb) | 9.7% | 5,134 mm at 13% | 666 kg |
+| Tongue 0.5 m longer | 5,134 (11,318 lb) | 9.5% | 5,192 mm at 13% | 667 kg |
+| Shorter gooseneck | 5,152 with the chassis of our list, 1,225 kg; **5,270 with the newer likely 1,343 kg** | 9.1%; **7.1%** | 3,113 mm, 18.9% | 976 kg |
 
-- Axles from the inside of the front wall. Chassis 1,087 and 1,101 kg from the four-trailer comparison; the split into 100 kg of tongue and the rest is ASSUMED.
-- 57 mm toward the sun side, centre of mass 1.53 m above the road.
-- **Battery** at x 3,940 to 4,550, clear of the front door, the bed and the bath. With the short tongue it needs 13.5% or more on the ball to clear the front axle tube by the 150 mm we assume; with the longer one it just fits at 13%.
+- **Corrected after the weight study compared the lists:** bumper-pull with its two inner walls (30 kg) and a bed base with storage (12 kg); gooseneck without the second way out counted twice (11 kg). Both have a ladder at the bath window (4 kg).
+- **Compare only with the same chassis source.** Chassis 1,087, 1,101 and 1,343 kg come from the four-trailer comparison; the split into 100 kg of tongue and the rest is ASSUMED.
+- 58 mm toward the sun side, centre of mass 1.53 m above the road.
+- **Battery** at x 3,960 to 4,570, 25 mm behind the front door and clear of the bed and the bath. The front axle tube leaves it 9 mm with the short tongue and 67 mm with the longer one, so this plan wants the longer tongue.
 - The low power box, chemical box and outdoor units stay at the front, and the greywater tank goes under the bed. The backup heater stands at the rear.
 
 ## Not known

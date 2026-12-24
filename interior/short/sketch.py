@@ -7,17 +7,17 @@ from matplotlib.patches import Rectangle as Rc
 
 HERE = Path(__file__).resolve().parent; W, T, L, F0 = 2146, 137, 4676, -2450
 C = dict(living="#cbb9a0", garden="#85b470", bath="#b9c6cf", power="#de7861", dose="#b79ad6", stairs="#ad8d6e", table="#e4dacd", wall="#444")
-bath = [("shower", "bath", 0, 820, 0, 846), ("toilet", "bath", 0, 600, 997, 1457), ("low\ncabinet,\nbasin", "bath", 835, 1135, 0, 865), ("", "wall", 1140, 1170, 0, 900), ("", "wall", 0, 1170, 1608, 1638), ("stairs", "stairs", 0, 960, 1638, 2146)]
+bath = [("shower", "bath", 0, 820, 0, 846), ("toilet", "bath", 0, 600, 997, 1457), ("low\ncabinet,\nbasin", "bath", 835, 1135, 0, 865), ("", "wall", 1140, 1170, 0, 900), ("", "wall", 0, 1170, 1608, 1638), ("stairs", "stairs", 0, 920, 1638, 2146)]
 garden = [("mush-\nrooms", "garden", 1190, 1590, 0, 600), ("garden", "garden", 1600, 3580, 0, 800), ("dosing machine,\nplant shelves above", "dose", 3616, 4613, 5, 615)]
 bay = ("power bay, shelves\nand 3rd mushroom\nbox below", "power", 2580, 3645, 1536, 2146); kitchen = ("sink, fridge", "living", 3650, 4646, 1586, 2146); hob = ("hob", "living", 1980, 2575, 1586, 2146); hatch = (2640, 3440)
 bed = [("bed", "living", -2420, -390, 60, 1590), ("clothes", "living", -360, -40, 0, 950)]
 # windows: side, from, to, height of the glass box, is it a way out
 out = [("sun", -2050, -1150, 800, 1), ("far", -1800, -900, 800, 1), ("sun", 500, 1140, 1145, 1), ("sun", 1665, 3515, 1500, 0)]
 V = {
-    "1 - table at the rear window": dict(door=(1040, 1800), hatch=hatch, fixed=bed + bath + garden + [bay, hob, kitchen],
+    "1 - table at the rear window": dict(door=(960, 1720), hatch=hatch, fixed=bed + bath + garden + [bay, hob, kitchen],
         fold=[("seat", "living", 4226, 4676, 620, 1240), ("table\n626 x 620", "table", 3590, 4216, 620, 1240), ("loose\nstool", "living", 3180, 3580, 805, 1205)], glass=out + [("rear", 300, 1450, 1030, 1), ("far", 3740, 4376, 860, 0)],
-        note="Hob near the door, power bay 0.8 m from the door, sink and fridge at the rear, dosing machine with its acid across the aisle. Two sit face to face, 620 mm wide each.\nWith the table up, 346 mm stays free beside the kitchen: sideways only, but never shut."),
-    "2 - table over the truck by day": dict(door=(1040, 1800), hatch=hatch, fixed=bath + garden + [bay, hob, kitchen, ("clothes", "living", -360, -40, 0, 950), ("seat, half the bed", "living", -2420, -1670, 60, 1590), ("seat, half the bed", "living", -1130, -390, 60, 1590)],
+        note="Hob near the door, power bay 0.86 m from the door, sink and fridge at the rear, dosing machine with its acid across the aisle. Two sit face to face, 620 mm wide each.\nWith the table up, 346 mm stays free beside the kitchen: sideways only, but never shut."),
+    "2 - table over the truck by day": dict(door=(960, 1720), hatch=hatch, fixed=bath + garden + [bay, hob, kitchen, ("clothes", "living", -360, -40, 0, 950), ("seat, half the bed", "living", -2420, -1670, 60, 1590), ("seat, half the bed", "living", -1130, -390, 60, 1590)],
         fold=[("table\n500 x 1,300", "table", -1650, -1150, 180, 1480)], glass=out + [("rear", 300, 1450, 1030, 1), ("far", 3740, 4376, 860, 0)],
         note="The bed becomes two seats and a table each morning. Two sit 650 mm wide each or more, under a 1.38 m ceiling, with a window on both sides. Food goes up five steps and the bed is made up every night."),
 }
