@@ -98,8 +98,8 @@ def flush():        # litres an air-charged tank gives between its two pressures
     f = I["flush_tank"]; v = f["volume_l"] * (1 - (f["low_bar"] + 1.013) / (f["high_bar"] + 1.013)); return dict(store_l=v, seconds_at_11_4_l_min=v / 11.4 * 60)
 
 
-def waste():        # what the 120 L waste tank still takes: days to 95%, room for a dosing batch cut short, weight if nobody empties it
-    use = tanks()["use"]["waste"]; full = 120 * I["waste_full"]; return dict(litres_at_95=full, per_day=use, days_to_95=full / use, days_at_12_l_flush=full / (use + 4), level_that_still_takes_33_l=full - 33, days_to_that_level=(full - 33) / use, spill_after_power_cut_l=dict(pump_cut_by_switch=0.9, without=33), forgotten_full_kg=full, road_kg_with_it_full=I["house"]["provisional_kg"] + full)
+def waste():        # what the waste tank still takes: days to 95%, room for a dosing batch cut short, weight if nobody empties it
+    use = tanks()["use"]["waste"]; full = I["waste_tank_holds_l"] * I["waste_full"]; return dict(litres_at_95=full, per_day=use, days_to_95=full / use, days_at_12_l_flush=full / (use + 4), level_that_still_takes_33_l=full - 33, days_to_that_level=(full - 33) / use, spill_after_power_cut_l=dict(pump_cut_by_switch=0.9, without=33), forgotten_full_kg=full, road_kg_with_it_full=I["house"]["provisional_kg"] + full)
 
 
 def short_leak():   # both fail-shut valves close: what is left between valve and leak, against the pressure tank left open to the leak

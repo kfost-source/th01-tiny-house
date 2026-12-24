@@ -1,9 +1,11 @@
 # Concept water system
 
 **Question (brief 4.5, SYS-006, SYS-009):** how does water get in, get warm, get used, get out and stay safe, and what would bigger tanks buy?
-**Answer:** a small 12 or 24 V pressure system, a 15 L electric heater held at 60 °C, plain holding tanks, and **an open drop through air wherever drinking water meets anything else**. The parts count fits inside the present 156 kg. A shower that reuses its own water for one person is planned as a module, but **it stays locked off until germ tests pass**; the short shower works from day one on the same water. **Keep 200 L of drinking water, a little under 3 days, with a 100 L waste tank.** The next size, 300 L, gives 4.4 days for 28 kg on the road and 128 kg parked. The toilet is a plain gravity one, fed from an open cup. **Hot water needs about 2.2 kWh/day, not the 0.9 budgeted.** SIMULATED and CALCULATED from many ASSUMED inputs. Nothing is built, bought or measured, and a plumber and a water specialist must review it. Decision: [DEC-023](../../decisions/DEC-023.md).
+**Answer:** a small 12 or 24 V pressure system, a 15 L electric heater held at 60 °C, plain holding tanks, and **an open drop through air wherever drinking water meets anything else**. The parts count is 158 kg, against 156 in the shared line and 7 in small rows beside it. A shower that reuses its own water for one person is planned as a module, but **it stays locked off until germ tests pass**; the short shower works from day one on the same water. **Keep 200 L of drinking water, 2.8 days, with a waste tank in a 120 L outline.** The next size, 300 L, gives 4.2 days for 28 kg on the road and 128 kg parked. The toilet is a plain gravity one, fed from an open cup. **Hot water needs about 2.2 kWh/day, not the 0.9 budgeted.** SIMULATED and CALCULATED from many ASSUMED inputs. Nothing is built, bought or measured, and a plumber and a water specialist must review it. Decision: [DEC-023](../../decisions/DEC-023.md).
 
 **Three things the brief asks are not met or not shown yet:** draining the whole house in one action, flushing every tap by itself, and finding any leak within 60 seconds.
+
+**Added after the reviews, [below](#added-after-the-reviews):** a hot valve that opens only after 60 °C, protection of the heater against running empty or bursting, a second shut-off valve, a pressure tank for the flush, a larger waste tank, and open rims where garden water could come close to drinking water.
 
 Places and pipe routes are open until the new floor plan. Lengths come from floor plan B and were also run doubled.
 
@@ -33,7 +35,7 @@ SIMULATED in EPANET through WNTR 1.5.0 with the pump maker's own [flow table](ht
 
 Fill port, 25 mm open drop, 200 L tank, main valve, pump, meter, 5 µm filter, ultraviolet light, taps. Shore water only ever fills the tank.
 
-**Ultraviolet:** two small LED units side by side ([AquiSense Micro 12C](https://www.venditalia.com/restricted-assets/digital-profiles/01_ATTACHMENTS/VEN26/Datasheet-PAQ-Micro-v-16-69e139711ad6b.pdf.pdf), 0.16 kg and up to 14 W each). Each reaches a dose of 40 mJ/cm² up to 3.75 L/min, so the pair does up to 7.5 L/min if the flow splits evenly. They light only while water flows. A flow limiter holds 7 L/min, and a lamp fault must shut the main valve, so buy the version that reports its own light. A single lamp ([VIQUA S2Q](https://www.servapure.com/Viqua-S2Q-P12VDC-12-Volt-UV-System-2-GPM_p_8921.html), 2.2 kg) does 40 only up to 6 L/min and would burn 0.4 kWh/day if left on. **The LED units are certified for materials and strength only, not for killing germs.** So: fill from drinking-water sources only, clean the tank before use and twice a year, test the water. **Chlorine and the dosing machine's acid also meet in the waste tank.** So clean with chlorine only after that tank has been emptied and rinsed and the acid is locked away (HZ-09).
+**Ultraviolet:** two small LED units side by side ([AquiSense Micro 12C](https://www.venditalia.com/restricted-assets/digital-profiles/01_ATTACHMENTS/VEN26/Datasheet-PAQ-Micro-v-16-69e139711ad6b.pdf.pdf), 0.16 kg and up to 14 W each). Each reaches a dose of 40 mJ/cm² up to 3.75 L/min, so the pair does up to 7.5 L/min if the flow splits evenly. They light only while water flows. A flow limiter holds 7 L/min, and a lamp fault must shut the main valve, so buy the version that reports its own light. A single lamp ([VIQUA S2Q](https://www.servapure.com/Viqua-S2Q-P12VDC-12-Volt-UV-System-2-GPM_p_8921.html), 2.2 kg) does 40 only up to 6 L/min and would burn 0.4 kWh/day if left on. **The LED units are certified for materials and strength only, not for killing germs.** So: fill from drinking-water sources only, clean the tank before use and twice a year, test the water. **Chlorine and the dosing machine's acid also meet in the waste tank.** So **no chlorine is kept aboard** (HZ-09). The tank is to be cleaned with peroxide that is listed for drinking water, kept apart from the acid. Its dose and effect are **unproven**. If a germ test fails, a service brings chlorine for one day and the acid leaves the house meanwhile.
 
 ## The shower
 
@@ -47,7 +49,7 @@ Both use the same water. The loop is there because the brief asks for a long rec
 
 How the loop runs: the fixed fresh head gives 8 L. A pump lifts it from the pan through a hair screen, fine filter, ultraviolet light and a small heater to the hand shower. The last 4 L are fresh again, to rinse. Then the pump stops, the dump valve opens and the loop drains from its lowest point.
 
-- **Reheating:** the water cools 2 to 5 °C on its way down (ASSUMED), so the loop needs 1.1 to 2.8 kW, about **1.7 kW**. Do not run it together with the 1.44 kW tank heater.
+- **Reheating:** the water cools 2 to 5 °C on its way down (ASSUMED), so the loop needs 1.1 to 2.8 kW, about **1.7 kW**. Do not run it together with the tank heater.
 - **Burns:** 1.7 kW warms 8 L/min by 3 °C but 2 L/min by 12 °C, for example behind a clogged screen. So the heater needs a flow switch and its own cut-out at 45 °C that a person must reset, both without software.
 - **Next person:** water stays behind in filter, light, heater and hose. How much is not known. Until the loop drains fully and tests are clean, the promise "nobody showers in someone else's water" is **not shown**.
 - **Cleaning:** drain, dry, and a weekly cleaner without chlorine, rinsed out with fresh water. An earlier idea, running the loop at 65 °C, is dropped: the light unit allows 45 °C, and hot water could reach the hand shower.
@@ -58,7 +60,7 @@ How the loop runs: the fixed fresh head gives 8 L. A pump lifts it from the pan 
 
 | | Result |
 | --- | --- |
-| **15 L electric tank at 60 °C** ([Bosch ES4](https://www.afsupply.com/pub/media/catalog/product/matridtech/bosch/brochure/WH27.pdf), 1,440 W, 7.8 kg, up to 63 °C) | **Chosen as the type.** A second shower straight after runs a little short: 1.9 in a row, 1.6 with cold water just filled in. Reheats in 30 to 38 minutes. A model that reaches 70 °C would be better, because 63 leaves no room for thermostat error |
+| **15 L electric tank at 60 °C** ([Bosch ES4](https://www.afsupply.com/pub/media/catalog/product/matridtech/bosch/brochure/WH27.pdf), sold with 1,440 W, 7.8 kg, up to 63 °C) | **Chosen as the type.** A second shower straight after runs a little short: 1.9 in a row, 1.6 with cold water just filled in. Used with 750 W, which one battery half can carry, it reheats in 59 to 73 minutes; the maker's consent to that element is open. A model that reaches 70 °C would be better, because 63 leaves no room for thermostat error |
 | Heater without a tank | 5 L/min by 22 °C needs 7.7 kW. More than the inverter can give |
 | Heat-pump heater | About a third of the electricity, but no small one is known to us and it is far heavier |
 | Heat from the diesel backup heater | Only in deep cold, and it burns fuel |
@@ -93,9 +95,13 @@ A capped port stays on the grey tank. Untreated greywater may be kept for reuse 
 Changed after the first version: a gravity toilet straight above the waste tank instead of a vacuum toilet. It saves about 21 kg by the weight study, **19 kg after the flush pump below**. The [Dometic 300/310/320 manual](https://cdn.shopify.com/s/files/1/1216/0450/files/Dometic_300_310_320_RV_Toilet_Owners_Manual.pdf) was read:
 
 - **Supply:** 30 to 100 psi (2.1 to 6.9 bar), 11.4 to 18.9 L/min recommended, 9.5 at least. **Our pipes give 5.7 L/min at 2 bar, so it cannot hang on them.**
-- **So:** the 3 L flush cup stays, filled through an open drop, with its own small flush pump (about 2 kg, ASSUMED, not chosen). That keeps the rule that no pipe joins drinking water and toilet. The toilet's vacuum breaker is a second barrier.
-- **Water per flush:** the manual gives **no litres**. It says 1 to 2 seconds for liquids, and for solids until the bowl is clean. At the recommended flow that is 0.2 to 0.6 L for the short one. With 10 short ones of 0.4 L and 2 long ones of 2 L, two people use **8 L/day (ASSUMED)** against 3 in the shared numbers.
-- **Effect:** with the old 80 L waste tank that one would fill first, in 2.7 days. With 100 L it lasts 3.3 days, and drinking water is the limit again: 2.9 days, 2.7 with the vent open.
+- **So:** the 3 L flush cup stays, filled through an open drop, with its own flush pump: class [Shurflo Aqua King II Premium 4.0](https://www.pentair.com/en-us/products/residential/water-supply-disposal/marine/shurflo-aqua-king-ii-premium-fresh-water-pumps.html), 24 V, 5 A at most, 3.6 kg (its 12 V twin). No flow table at 2.1 bar was found, and a smaller pump of the family loses 43% there. So an 8 L pressure tank does the work: 2.6 L between 3.6 and 2.1 bar, 14 seconds at 11.4 L/min. That keeps the rule that no pipe joins drinking water and toilet. The toilet's vacuum breaker is **not** an open drop and is not counted as one; the drop is at the cup, with an overflow into a pan. Without power, flush with a jug of 1 to 2 L.
+- **Water per flush:** the manual gives **no litres**. It says 1 to 2 seconds for liquids, and for solids until the bowl is clean. At the recommended flow that is 0.2 to 0.6 L for the short one. With 10 short ones of 0.4 L and 2 long ones of 2 L, two people use **8 L/day (ASSUMED, 6 to 14 possible)** against 3 in the shared numbers.
+- **Effect:** the old 80 L waste tank would be full after 2.4 days. The new one lasts 3.0, so drinking water is the limit again: 2.8 days, 2.6 with the vent open.
+- **The tank as it can be built:** 5 mm wall, 14 kg, 30 mm of insulation inside the outline, 112 L. The floor falls 2% to the valve, which costs 8 L more. 104 L are left, 99 at the 95% stop.
+- **Emptying:** 3 in full-way valve at the low end, inside the heated box. The pipe passes under the frame rail and ends about 300 mm above the road (the trailer work confirms). A rinse nozzle at the far end has its own vacuum breaker. **Whether a tank only 185 mm deep empties without clogging must be tried** with a clear tank and test solids. Waste first, then grey. Old nutrient water goes in just before.
+- **Before towing it is emptied.** Forgotten full it holds 99 kg, about 5,259 kg for the house. The sway study counted 80 kg there.
+- **Frost:** at -30 °C the tank loses about 100 W and reaches 0 °C in 3 to 4 hours without its heater.
 - **Place:** it may only drop straight into a tank below it. The tank's vent must be clear.
 - **Smell:** a little water on the flap keeps the gas out. If the flap leaks or dries, in frost or storage, gas comes in, so the lid, the seal and the gas alarm matter.
 - **Overfull:** the 95% stop blocks the flush pump. Nothing stops urine, so the alarm must come well before, at 80%.
@@ -104,17 +110,18 @@ Changed after the first version: a gravity toilet straight above the waste tank 
 
 | Drinking / grey / waste, L | Days, garden closed / vented | Road, tanks empty as planned | Road, drinking tank full | Parked: extra | Parked, every tank full | Filling at 10 L/min |
 | --- | --- | --- | --- | --- | --- | --- |
-| 200 / 120 / 80 (before) | 2.7 / 2.7 | 5,160 kg, 9.0% | 5,330 kg | 0 | 5,660 kg | 20 min |
-| **200 / 120 / 100** | 2.9 / 2.7 | +3 kg, 8.9% | 5,333 kg | +3 kg | 5,683 kg | 20 min |
-| 260 / 150 / 120 | 3.8 / 3.5 | +17 kg, 8.7% | 5,407 kg | +77 kg | 5,807 kg | 26 min |
-| **300 / 175 / 140** | 4.4 / 4.1 | +28 kg, 8.5% | 5,458 kg | +128 kg | 5,903 kg | 30 min |
-| 400 / 230 / 180 | 5.9 / 5.4 | +52 kg, 8.1% | 5,582 kg | +252 kg | 6,122 kg | 40 min |
-| 500 / 285 / 225 | 7.3 / 6.8 | +78 kg, 7.6% | 5,708 kg | +378 kg | 6,348 kg | 50 min |
+| 200 / 120 / 80 (before) | 2.4 / 2.4 | 5,160 kg, 9.0% | 5,330 kg | 0 | 5,660 kg | 20 min |
+| 200 / 120 / 100 | 2.8 / 2.6 | +3 kg, 8.9% | 5,333 kg | +3 kg | 5,683 kg | 20 min |
+| **200 / 120 / 120** | 2.8 / 2.6 | +6 kg, 8.9% | 5,336 kg | +6 kg | 5,706 kg | 20 min |
+| 260 / 150 / 120 | 3.6 / 3.4 | +17 kg, 8.7% | 5,407 kg | +77 kg | 5,807 kg | 26 min |
+| **300 / 175 / 140** | 4.2 / 3.9 | +28 kg, 8.5% | 5,458 kg | +128 kg | 5,903 kg | 30 min |
+| 400 / 230 / 180 | 5.4 / 5.2 | +52 kg, 8.1% | 5,582 kg | +252 kg | 6,122 kg | 40 min |
+| 500 / 285 / 225 | 6.8 / 6.5 | +78 kg, 7.6% | 5,708 kg | +378 kg | 6,348 kg | 50 min |
 
-CALCULATED on the likely gooseneck weight of 5,160 kg (DEC-020), which includes 30 L of drinking and 25 L of garden water. The cap is 5,670 kg, 10% margin is 5,103 kg. **The house already misses the 10% margin by 57 kg**, so any added water makes that worse. A full 200 L drinking tank on the road stays under the cap with 6% left; a full 500 L tank goes over it. Every extra day needs 130 L of tanks, because used water needs room too, and about 16 kg on the road. The 19 kg saved by the toilet are not taken off here. "Parked: extra" compares full drinking tanks. "Every tank full" cannot come from one fill, but it can happen after a refill without emptying, so jacks and frame must carry it.
+CALCULATED on the likely gooseneck weight of 5,160 kg (DEC-020), which includes 30 L of drinking and 25 L of garden water. The cap is 5,670 kg, 10% margin is 5,103 kg. **The house already misses the 10% margin by 57 kg**, so any added water makes that worse. A full 200 L drinking tank on the road stays under the cap with 6% left; a full 500 L tank goes over it. Every extra day needs 136 L of tanks, because used water needs room too, and about 17 kg on the road. The waste sizes are outlines; the usable part is smaller, as above. The 19 kg saved by the toilet are not taken off here. "Parked: extra" compares full drinking tanks. "Every tank full" cannot come from one fill, but it can happen after a refill without emptying, so jacks and frame must carry it.
 
-- **Recommendation:** build 200 / 120 / 100 and ask the floor plan to leave room for 300 / 175 / 140. The 28 kg should be spent only after the house is back inside its 10% margin.
-- **Old nutrient water** was in no sum before. At 20 L a week (ASSUMED), thrown out and replaced, it costs 0.1 days. With the toilet's 5 L/day more, 200 L gives 2.9 days here and 3.3 in the moisture report.
+- **Recommendation:** build 200 / 120 / 120 and ask the floor plan to leave room for 300 / 175 / 140. The 28 kg should be spent only after the house is back inside its 10% margin.
+- **Old nutrient water** was in no sum before. At 20 L a week (ASSUMED), thrown out and replaced, it costs 0.1 days. With the toilet's 5 L/day and the dosing machine's 4.2 L/day of rinsing (1.0 before), 200 L gives 2.8 days here and 3.3 in the moisture report.
 - **Two kinds of refill:** the table assumes the garden's water comes back. In dry air with the vent open it is the right-hand figure.
 
 ## Frost
@@ -141,18 +148,20 @@ CALCULATED for bare parts that start at 18 °C in air that is suddenly this cold
 | 0.5 L/min, all taps shut | Meter shows flow while no tap switch is open | 38 s | about 2 L, plus what drains from the pipes |
 | Burst pipe, all taps shut | The same, 5 s | 13 s | about 4 L, plus the same |
 | Wet floor sensor | Relay without software | 8 s after it gets wet | depends on the place |
-| Any size, while a tap runs | Floor sensor, or a limit on time and litres per use | not known | not known |
+| Any size, while a tap runs | Floor sensor that shuts both valves by relay | 8 s after it gets wet | depends on the place |
+| 0.5 L/min behind the pressure tank, power lost | Both valves shut by themselves | 13 s; 193 s with one valve | about 0.1 L, plus what drains from the pipes |
 | The drinking tank, its fittings, or the joint before the main valve | Pan with sensor under the tank; hand valve right at the tank | **cannot be shut off by itself** | **up to 200 L** |
 
 The times are a sum of timers, three 10-second readings and an 8-second valve, not a test. **SYS-009 is not shown.** It depends on switches at every tap, added after the review, because a meter alone cannot tell a small leak from a dripping tap.
 
+- **Without power** the pressure tank would feed a small leak for 193 seconds. The second valve sits behind that tank. The piece between both valves has its own frost drain.
 - **Two ways to stop:** the main valve shuts and the pump stops, each on its own.
 - **Hot side:** the heater's zone valve cuts off all hot water.
 - **Main valve:** closes without power. A motor valve that uses stored charge could not be confirmed, so take a spring type or test it.
 - **Meter:** must read from 0.3 to 8 L/min. An ultrasonic one covers [0.06 to 20](https://www.burkert.com/en/type/8081); its drinking-water approval is not known.
 - **Drains and nutrient loops:** no pressure, so only sensors in drip pans find a leak. 0.5 L/min lowers the garden tanks by about 1 mm in a minute.
 - **By hand:** the main valve and each zone have a lever that works with the computer off (SYS-007). Only a person resets a leak.
-- **Pans drain outdoors,** away from the battery and power bay (HZ-23). The pan under a 200 L tank needs a drain that keeps up with a cracked tank.
+- **Pans drain outdoors,** away from the battery and power bay (HZ-23). The pan under the 200 L tank gets a 50 mm drain. It takes 1.3 L/s with 60 mm of water in the pan; a torn 25 mm fitting lets out 0.9 (CALCULATED). A wider crack is not covered.
 
 ## Keeping nutrients and dirt out of drinking water
 
@@ -165,7 +174,7 @@ The times are a sum of timers, three 10-second readings and an 8-second valve, n
 
 | One fault | What happens | What still protects |
 | --- | --- | --- |
-| Overflow of the feed tank blocked | Level rises toward the inlet | Level switch shuts the top-up valve. Main valve on the salt sensor |
+| Overflow of the feed tank blocked, coils still adding water | Level rises to the open rim and spills, 25 mm below the inlet | Spill pan with its own drain outdoors; a sensor there shuts the top-up valve |
 | Top-up valve stuck open | Feed tank overflows | Overflow larger than the inlet, then the pan sensor |
 | Power lost with a tap open | Suction in the pipes as they drain | Open drops at every outlet; air inlets |
 | Pan drain blocked, loop pump on | Pan fills | Fresh head fixed 1.9 m above the pan; level switch stops the water |
@@ -182,19 +191,39 @@ No single fault in this list puts other water into drinking water, **as long as 
 | Travel | Main valve shut, pumps off, pipes and heater empty, 30 L in the tank |
 | Arrival | Pressure test for 2 minutes before the zones open, then fill and heat. Filling takes 20 minutes, the whole time allowed by SYS-002, so it must run alongside |
 | Home | All on |
-| Away | Main valve shut. After 3 days, or if frost threatens, drain. The garden feed keeps running from its 25 L tank |
-| Energy saver | Heater once a day, loop shower off, short shower stays |
+| Away | Main valve shut, for 2 days at most without a top-up; after that one metered top-up of 10 L a day. After 3 days, or if frost threatens, drain. The garden feed keeps running from its 25 L tank |
+| Energy saver | One heating a day, showers within 2 hours after it, loop shower off |
+| Strict | Hot water off, valves opened only to draw water |
 | Winter | As Home, frost covers on |
 | Maintenance | One zone shut by hand, the rest works |
 | Emergency | Main valve shut, all pumps stop, heaters off. The tank can still be tapped by hand at its drain for drinking |
 
 **If a tank reaches 95%:** grey shuts shower and basin; waste shuts kitchen, toilet and the dosing machine's cleaning. A button still gives 1 L of drinking water.
 
+## Added after the reviews
+
+**Hot water and germs.** One rule for heater, shower lamp and controls. A valve at the heater's outlet, shut without power, stops every hot tap. It opens after two tank probes, one low and one at the outlet, have shown 60 °C for 10 minutes, or 60 minutes if the tank was cold for more than a day. It shuts 2 hours after the last time. The probes must agree within 5 °C and must fall by 1 °C or more in an hour with the heater off, so that a stuck probe cannot open it. That 2 hours are too short for germs to grow back is from memory; a water specialist must confirm it.
+
+**The heater must not burn dry or burst.**
+
+| Fault | Protection |
+| --- | --- |
+| Tank empty after a frost drain | Pressure switch and level probe, each with its own relay in series. A person resets them after a hot tap has run steady |
+| Thermostat stuck | Cut-out on the element, reset by hand |
+| Zone valve or second valve shut while it heats | Its own 3 L vessel: 3.3 bar, limit 3.5. End switch on the zone valve cuts the power |
+| All of these fail | The heater's own temperature and pressure valve, which stays, and the 4 bar valve. Each has a drain one can see |
+
+**Dosing machine and waste tank.** After a power cut the machine drains 16 to 33 L (SIMULATED in its own project). A level switch at 95% of the waste tank cuts the garden's feed pump by wire, then only 0.9 L drains. A batch starts only if it fits: 29 L only while the tank holds less than 66 L, after about 2.0 days. When it is fuller, batches get smaller.
+
+**Garden feed.** One batch a day empties the feed tank; water older than 24 hours drains by timer. The dosing machine wants a steady mix, so tap water is held near 45%. That can cost up to 4 L/day. With the damper open it cannot be held.
+
+**Power.** `water/loads-water-climate.csv` lists watts, start, battery half and hours for each part. Most are ASSUMED. Pump, lamps and valves of the drinking side are on one half, so only that half can stop the taps.
+
 ## Proposed changes for others
 
 | For | Proposal |
 | --- | --- |
-| Shared numbers | `hot_water` 0.9 to 2.2 kWh/day, 1.7 until the loop shower is used. Loop heater 1.7 kW peak, never with the tank heater. New: old nutrient water 20 L a week. `toilet` 3 to 8 L/day. Waste tank 80 to 100 L. Water line and its loose rows together 149 to 151 kg (139 to 141 counted, 11 for forgotten parts) |
+| Shared numbers | `hot_water` 0.9 to 2.2 kWh/day, 1.7 until the loop shower is used. Loop heater 1.7 kW peak, never with the tank heater. New: old nutrient water 20 L a week. `toilet` 3 to 8 L/day. Waste tank 80 to 120 L in outline, 104 usable. Water parts counted 158 kg, plus 11 for forgotten parts: 169 |
 | Requirements | SYS-009 can be met only for pipes under pressure with taps shut. That needs tap switches. Say so, and ask for drip pans with sensors elsewhere |
 | Floor plan | Room for 300 L of drinking water. Heater within 5 m of pipe to each outlet, better 3 m. Fall of 1 in 50 to one low point. The feed tank rim and the fill inlet must be visible. Hand levers within reach |
 | Chassis | Frame and jacks for every tank full |
@@ -203,7 +232,7 @@ No single fault in this list puts other water into drinking water, **as long as 
 
 ## Checked and not checked
 
-- A separate reviewer found 13 faults, none of them a path for other water into drinking water. The worst: a hot cleaning run that could scald, frost drains without air inlets and above the heater, a leak rule that could not tell a leak from a tap, and no room for heated water to expand. All were fixed in the design or are stated here. The changes, and the gravity toilet that came later, were not reviewed again.
+- A separate reviewer found 13 faults, none of them a path for other water into drinking water. The worst: a hot cleaning run that could scald, frost drains without air inlets and above the heater, a leak rule that could not tell a leak from a tap, and no room for heated water to expand. All were fixed in the design or are stated here. A second reviewer checked the toilet and the waste tank: the tank was too small, the vacuum breaker was drawn as an open drop, and the flush pump could not do the job. All three are changed.
 - **Unproven, most important first:** cleanness of the shower loop, whether everything empties before frost, 12 L being enough, the heat drop in the shower, tank heat loss, pump and meter approvals, all pipe lengths, all weights but the heater, pump and LED units.
 - NFPA 1192, the plumbing codes themselves and NSF 350 are UNREAD. The linked summaries were read, not the standards.
 

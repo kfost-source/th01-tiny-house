@@ -79,7 +79,7 @@ SOURCED from makers' documents, mostly copies on dealers' sites. The Infinity sh
 
 - Each unit draws about 750 to 950 W at its rating and up to about 1,100 W. Each needs its own circuit; the sheets ask for 17 A wiring.
 - One unit on each inverter, as proposed. The dehumidifier (about 580 W) needs a socket that can be switched to either inverter, so that a lost inverter does not take the drying with it. Unit and dehumidifier together are about 1.7 kW on one inverter, before the household. Doorway fan and garden leak sensor run from the battery side.
-- **Battery box:** the model keeps it at 5 °C, above the 3 °C asked. In a Minneapolis January that and the two tanks take up to 1.4 kWh/day. With all power lost it will get colder, so charging must be blocked by its temperature.
+- **Battery box:** the model keeps it at 5 °C, above the 3 °C asked. In a Minneapolis January that and the two tanks take 1.4 kWh/day **on average**, and 5.2 kWh/day in the coldest three days. With all power lost it will get colder, so charging must be blocked by its temperature.
 
 ## Checked and not checked
 
@@ -88,6 +88,7 @@ SOURCED from makers' documents, mostly copies on dealers' sites. The Infinity sh
 - The two units share one capacity in the normal runs. 12% weaker units change no result by more than 0.2 points.
 - The arrangement table does not switch units off in deep cold; the lost-unit tables do. A lost inverter that also takes the dehumidifier along was run only by the reviewer: about 1 °C colder in Minneapolis with full crops.
 - **Refrigerant in the garden:** both gases can burn a little. If the garden unit's 0.49 kg leaked into the closed garden of 4.2 m³, that is 0.12 kg/m³, about 39% of the amount that can burn (near 0.30 kg/m³, from memory). A common safety limit is 25% (from memory). The charge itself is far below the 1.8 kg at which room size starts to matter (reviewer's reading of a maker's article) for this gas, but such rules are not written for a sealed box this small. So: a leak sensor in the garden that cuts lamps and starts a non-sparking fan, and the unit with the smaller charge goes in the garden (the Essentials' 0.60 kg would give about 47%). In the rooms the same leak gives about 5%.
+- **Since then (2026-12-24):** the garden unit's indoor part moves out of the garden, see DEC-029 and `dark-days-and-damp.md`. The Livo's charge is not published in what we read, so the Infinity is the example for both places.
 - **Unproven:** a wall unit in a damp garden, road vibration, noise, space for a 0.7 m wide indoor unit in the garden, control by the room's sensor, the exact model.
 - A separate reviewer found 9 points. The worst: the first version ignored that the units stop in deep cold, rested the crops without saying so, and gave the garden unit too much cooling. The lost-unit runs were redone with all of that, and the changes were not reviewed again.
 - Files: `sim/moisture/units.py`, `units.csv`, `unit_lost.py`, `unit_lost.csv`.

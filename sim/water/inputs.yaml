@@ -41,5 +41,6 @@ reuse: {saves_l_day: 5, kg: 25}      # small greywater plant for toilet and clea
 toilet_l_day: 8                      # gravity toilet for two: 10 short flushes of 0.4 L and 2 long ones of 2 L with water let in first, ASSUMED; the maker gives 1 to 2 s at 11.4 to 18.9 L/min
 dosing_rinse_l_day: 4.2              # rinses and cleaning of the dosing machine, SIMULATED and CALCULATED in interfaces/mismatches.md M-12; the moisture study holds 1.0
 waste_full: 0.95
+waste_tank_holds_l: 104             # the "120 L" tank as it can be built: 5 mm wall and 30 mm of insulation inside the outline leave 112 L (CAD thread), less 8 L for a floor that falls 2%
 flush_tank: {volume_l: 8.0, low_bar: 2.1, high_bar: 3.6}     # flush pressure tank: the pump switch allows 3.8
 old_nutrient_l_week: 20              # nutrient water thrown away and replaced with drinking water, ASSUMED, in no tank sum before

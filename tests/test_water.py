@@ -50,4 +50,4 @@ def test_heat_by_hand():
 
 def test_parts_stay_inside_the_present_weight():
     import yaml
-    p = yaml.safe_load((ROOT / "water/parts.yaml").read_text(encoding="utf-8")); total = sum(v for g in p.values() for v in g.values()); assert total <= 156 + 3 + 4 + 3 + 2     # line, baffle, tank for caught water in layout/uncounted.csv, 20 L more waste tank, heater safety parts
+    p = yaml.safe_load((ROOT / "water/parts.yaml").read_text(encoding="utf-8")); total = sum(v for g in p.values() for v in g.values()); assert total <= 156 + 3 + 4 + 3 + 2 + 6     # line, baffle, tank for caught water in layout/uncounted.csv, 20 L more waste tank, heater safety parts, 5 mm waste tank wall

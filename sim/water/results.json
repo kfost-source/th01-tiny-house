@@ -399,18 +399,18 @@
   "seconds_at_11_4_l_min": 13.691
  },
  "waste": {
-  "litres_at_95": 114.0,
+  "litres_at_95": 98.8,
   "per_day": 33.057,
-  "days_to_95": 3.449,
-  "days_at_12_l_flush": 3.076,
-  "level_that_still_takes_33_l": 81.0,
-  "days_to_that_level": 2.45,
+  "days_to_95": 2.989,
+  "days_at_12_l_flush": 2.666,
+  "level_that_still_takes_33_l": 65.8,
+  "days_to_that_level": 1.99,
   "spill_after_power_cut_l": {
    "pump_cut_by_switch": 0.9,
    "without": 33
   },
-  "forgotten_full_kg": 114.0,
-  "road_kg_with_it_full": 5274.0
+  "forgotten_full_kg": 98.8,
+  "road_kg_with_it_full": 5258.8
  },
  "short_leak": {
   "pressure_tank_feeds_leak_s": 192.661,

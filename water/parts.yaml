@@ -25,7 +25,7 @@ shower loop:
   loop heater: 2.5
   dump valve, sensors, pipes: 2.0
 grey and waste:
-  tanks 120 and 120 L: 16.8     # waste tank 120 L since the review of the toilet
+  tanks 120 and 120 L: 22.4     # waste tank 14 kg with a 5 mm wall (CAD thread), grey tank still 8.4 at about 3 mm: the same question
   dump valve 3 in, drop pipe, rinse port, two level sensors, level switch: 3.0
   drains, dry traps, vents, caps: 11
 garden feed:

@@ -5,6 +5,15 @@
 
 **This puts a fuel in an otherwise all-electric house.** The brief allows no burner inside by default. This one is outside, but it is still a new fire and carbon monoxide risk, listed below. A heating professional must review it, and the RV standard (NFPA 1192) is UNREAD.
 
+**Changed 2026-12-24** (three-day runs in [dark-days-and-damp.md](dark-days-and-damp.md), waiting for review; the text below keeps the first study):
+
+- **Fuel:** plan 14 L for the worst three days, carry 25: tank and **two** 10 L cans. Place and tray for the second can are open.
+- **Two stops:** at the heater's control, and a guarded switch outdoors beside the entrance door that cuts the fuel pump by wire. The fan runs on for 240 seconds.
+- **Three gas alarms:** a listed carbon monoxide alarm at the bed and one in the living room, each with its own battery, and a low-level meter at the bed. Any of them stops the heater. Only a person can start it again, at the heater, with the meter below 9 ppm.
+- **After a plain flame failure** it may start again after 10 minutes, 1 hour and 6 hours, then it stays off. A message goes out at the first failure. The maker's [workshop manual](https://www.butlertechnik.com/downloads/cms/7383/webasto-air-top-evo-40-air-heater-workshop-repair-manual.pdf) says that every start tries twice, and that 9 failed starts or 3 counted flame losses lock the heater for good. It says nothing we found about unburnt fuel.
+- **Exhaust:** the side away from the entrance door, at the end away from the bed, for any trailer chosen.
+- **When to leave:** one table there replaces "after a day" below.
+
 ## How much heat is needed
 
 Coldest place studied, Minneapolis, weather of 2023 to 2025. The coldest hour was -34 °C, the coldest day averaged -25 °C.
