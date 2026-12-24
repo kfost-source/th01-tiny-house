@@ -1,0 +1,30 @@
+# Running list of the mismatches in mismatches.md. python interfaces/check.py prints it, with --write it also renews status.md.
+# status: open = nobody has answered; decided = an answer exists but the design files do not show it yet; closed = the design files show it.
+# safety: one of the seven points about people's safety or health. proof: tests in test-plan.md.
+# Before closing: correct ROWS, TEXT and FEED_CUT in check.py if the answer changed them, and run sim/interfaces again with the corrected design for M-04, M-05 and M-12.
+# decision: what was chosen, by whom and when. Fill it only from an answer that was really given.
+M-01: {safety: true, owner: [climate, electrical], title: no lock between backup heater and extraction fans, proof: [IT-02], status: open, decision: null}
+M-02: {safety: true, owner: [climate], title: refrigerant in the closed garden above the limit, proof: [IT-03], status: open, decision: null}
+M-03: {safety: false, owner: [climate], title: flow of the fresh-air fans at 15 W not stated, proof: [IT-13], status: open, decision: null}
+M-04: {safety: true, owner: [garden], title: no level sensors for the dosing machine, proof: [IT-07], status: open, decision: null}
+M-05: {safety: false, owner: [water, electrical], title: a lost batch does not fit in the waste tank, proof: [IT-09], status: open, decision: null}
+M-06: {safety: false, owner: [electrical], title: water pump and main valve on different halves, proof: [IT-16], status: open, decision: null}
+M-07: {safety: false, owner: [electrical], title: drinking and nutrient pumps go off at 35% charge, proof: [IT-16, IT-19], status: open, decision: null}
+M-08: {safety: false, owner: [electrical], title: 24 V supply B smaller than its loads together, proof: [IT-18, IT-20], status: open, decision: null}
+M-09: {safety: false, owner: [water], title: water heater 1440 or 750 W, proof: [IT-18], status: open, decision: null}
+M-10: {safety: false, owner: [water, garden], title: changing water hardness stops the dosing machine, proof: [IT-10], status: open, decision: null}
+M-11: {safety: false, owner: [garden, controls], title: feed tank smaller than a large delivery, proof: [IT-08], status: open, decision: null}
+M-12: {safety: false, owner: [water], title: dosing water in the waste sum too small, proof: [IT-09], status: open, decision: null}
+M-13: {safety: false, owner: [water, climate, garden, electrical], title: loads missing from the electrical list, proof: [IT-18, IT-19], status: open, decision: null}
+M-14: {safety: false, owner: [electrical], title: one inverter over its limit with the climate unit at its most, proof: [IT-18], status: open, decision: null}
+M-15: {safety: false, owner: [electrical], title: no drying after one inverter is lost, proof: [IT-14], status: open, decision: null}
+M-16: {safety: true, owner: [water], title: chlorine aboard with acid, proof: [IT-04], status: open, decision: null}
+M-17: {safety: false, owner: [water], title: coil water older than 24 hours, proof: [IT-11], status: open, decision: null}
+M-18: {safety: false, owner: [garden, climate], title: nobody holds the nutrient water at 18 to 22 °C, proof: [IT-15], status: open, decision: null}
+M-19: {safety: false, owner: [garden], title: garden pump on the road or not, proof: [IT-16], status: open, decision: null}
+M-20: {safety: true, owner: [water], title: hot water below 60 °C in the saving modes, proof: [IT-05], status: open, decision: null}
+M-21: {safety: false, owner: [water], title: four or five water zones, proof: [IT-17], status: open, decision: null}
+M-22: {safety: true, owner: [layout, electrical], title: inverters above the machine with acid and nitrate salts, proof: [IT-01], status: decided, decision: "The inverters and the dosing machine are not stacked in the version that gets drawn (project coordinator, 2026-12-24). The new place is not chosen."}
+M-23: {safety: true, owner: [water, electrical], title: nothing stops an empty water heater from getting power, proof: [IT-06], status: open, decision: null}
+M-24: {safety: false, owner: [garden, controls], title: dosing machine may run at night, proof: [IT-21], status: open, decision: null}
+M-25: {safety: false, owner: [water, garden], title: feed tank runs empty in Away, proof: [IT-11], status: open, decision: null}

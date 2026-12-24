@@ -238,4 +238,5 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Files:** `interfaces/`, `sim/interfaces/`, `tests/test_interfaces.py`. `params/th01.yaml` and the other designs were not touched.
 - **Checked:** by a separate reviewer, 13 findings, acted on; the corrections were tested, not reviewed again.
 - **Unproven:** the dosing results come from that project's own simulator with assumed loops of 43 L; controls are quoted from working notes; nothing is built or measured.
+- **Running list and test plan:** `interfaces/status.md` (made by `interfaces/check.py --write`) and `interfaces/test-plan.md`, a **draft** of 25 tests, none run yet. Reviewed once, 14 findings acted on. M-22 is decided: inverters and dosing machine are not stacked in the drawn version; the new place is open.
 - **Next:** each owner settles the mismatches; check ICD-07 against the control report when it is merged; add trailer, body and positions after the trailer choice.

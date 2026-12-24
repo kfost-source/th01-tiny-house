@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Interface sheets ICD-02 to ICD-07 between water, garden, dosing machine, climate, electrical and controls, and 25 places where two designs disagree (`interfaces/mismatches.md`, `interfaces/check.py`, `sim/interfaces/`). No design and no shared number changed.
+- Interface sheets ICD-02 to ICD-07 between water, garden, dosing machine, climate, electrical and controls, and 25 places where two designs disagree (`interfaces/mismatches.md`, `interfaces/check.py`, `sim/interfaces/`), a running list of them (`interfaces/status.md`) and a draft test plan (`interfaces/test-plan.md`). No design and no shared number changed.
 - Interior for the gooseneck house (DEC-022): `interior/`, `reports/gate-2/interior.md`. Three plans compared, rear-window plan chosen, likely 5,260 kg. Power equipment moves above the dosing machine, six roof panels. Shared numbers unchanged; values proposed.
 - Concept electrical design (DEC-024): two halves that run apart, one-line diagram, protection study and wire schedule in `electronics/power/`. 147 kg against 116 budgeted. Solar arc and earth-fault protection is an open hazard, and 72 hours without sun works only in a strict saver mode. `params/th01.yaml` is not changed yet.
 - Legal check of the three trailers still open: `reports/gate-1/legal-three-trailers.md`, `sim/legal-sizes/`, compliance matrix rows CM-36 to CM-41. California row of the legal path corrected.

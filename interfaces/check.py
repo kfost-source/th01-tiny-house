@@ -1,10 +1,13 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Hold the two sides of a connection against each other.   python interfaces/check.py
+"""Hold the two sides of a connection against each other, and print the running list of mismatches.   python interfaces/check.py [--write]
 
-Reads each design's own files and prints one line for each mismatch in interfaces/mismatches.md that can be worked out: OPEN or CLOSED.
-It never fails when a design is corrected; the line then turns to CLOSED. Values that exist only as text in a report are typed below, with their source.
+The list, with owner, status and decision, is interfaces/mismatches.yaml. For the mismatches that can be worked out, the designs' own files are read as well:
+"still there", "gone", or "cannot tell" when a row of the load list was renamed or split: then correct ROWS below.
+It never fails when a design is corrected. A mismatch marked closed that the numbers still show is reported as CHECK BY HAND: the numbers do not see
+every kind of fix, such as a second converter or a relay that makes one load wait.
+Values that exist only as text in a report are typed below, with their source. --write renews interfaces/status.md.
 """
-import csv, json
+import collections, csv, json, sys
 from pathlib import Path
 import yaml
 ROOT = Path(__file__).resolve().parent.parent
@@ -13,6 +16,8 @@ E, W = load("electronics/power/system.yaml"), json.loads((ROOT / "sim/water/resu
 P = load("params/th01.yaml")
 D = {(r["case"], r["result"]): float(r["value"]) for r in csv.DictReader(open(ROOT / "sim/interfaces/dosing_cases.csv", encoding="utf-8"))}
 L = {l["n"]: l for l in E["loads"]}
+ROWS = dict(valve="Essential: water shutoff valve", drink="Garden and water pumps", nutrient="Garden and water pumps", heater="Water heater")   # which row of the electrical load list carries what
+FEED_CUT = False              # True once a level switch in the waste tank cuts the garden feed pump, the fix proposed for M-05
 TEXT = dict(
     heater_w=1440,            # reports/gate-1/water-system.md, hot water table, SOURCED
     unit_max_w=1100,          # reports/gate-1/climate-units.md, "up to about 1,100 W", SOURCED
@@ -26,13 +31,19 @@ TEXT = dict(
 
 
 def figures():
+    """The numbers behind the list. A figure whose row is missing from the load list becomes None."""
+    try: return _figures()
+    except KeyError as e: print("load list changed, row not found:", e, file=sys.stderr); return collections.defaultdict(lambda: None)
+
+
+def _figures():
     pump = W["network"]["kitchen, pipes x2"]["pump_w"]; inv = E["inverter"]; dc = E["dcdc"]["w"]; f = {}
     room, sock, kit, gard, dry = (L[n]["run"] for n in ("Room mini-split", "Room sockets", "Kitchen sockets and hood", "Garden mini-split", "Dehumidifier"))
     f["half A with the water design's heater, W"] = room + sock + TEXT["heater_w"]
-    f["one inverter, with the climate unit at its most, W"] = TEXT["unit_max_w"] + L["Water heater"]["run"] + sock + kit
-    f["reheat with the electrical design's heater, min"] = [round(W["hot"][k]["reheat_min"] * TEXT["heater_w"] / L["Water heater"]["run"]) for k in ("tank_in_warm_room", "just_filled")]
+    f["one inverter, with the climate unit at its most, W"] = TEXT["unit_max_w"] + L[ROWS["heater"]]["run"] + sock + kit
+    f["reheat with the electrical design's heater, min"] = [round(W["hot"][k]["reheat_min"] * TEXT["heater_w"] / L[ROWS["heater"]]["run"]) for k in ("tank_in_warm_room", "just_filled")]
     f["drinking pump, its lamps and flush pump together, W"] = round(pump + TEXT["uv_pair_w"] + TEXT["flush_pump_w"])
-    f["peaks listed on 24 V supply B, W"] = sum(L[n]["peak"] for n in ("Dosing machine", "Garden and water pumps", "Refrigerator"))
+    f["peaks listed on 24 V supply B, W"] = sum(l["peak"] for l in L.values() if l["bus"] == "24 V" and l["half"] == "B")
     f["left on 24 V supply B beside the dosing machine's own request, W"] = dc - TEXT["dosing_supply_w"]
     f["dosing water to the waste tank, L/day"] = round(D["crop kits connected", "to the drain"] / D["crop kits connected", "sent to the garden"] * TEXT["garden_l_day"] + TEXT["clean_l"] / TEXT["clean_days"], 1)
     for size in ("20 L", "29 L"):
@@ -45,20 +56,39 @@ def figures():
 
 
 def status(f):
-    inv = E["inverter"]; valve = L["Essential: water shutoff valve"]["half"]; pumps = L["Garden and water pumps"] if "Garden and water pumps" in L else None
-    s = {}
-    s["M-04", "no level sensors: garden overfilled"] = f["sent to the garden without level sensors, L/day"] > TEXT["garden_l_day"] * 1.2
-    s["M-05", "a lost batch does not fit above the 95% stop"] = f["one lost batch for a 20 L delivery, to the drain, L"][1] > f["room left in the waste tank at its 95% stop, L"]
-    s["M-06", "drinking pump and main valve on different halves"] = bool(pumps) and pumps["half"] != valve
-    s["M-07", "drinking pump and nutrient pumps shed early"] = bool(pumps) and pumps["shed"] in (1, 2, 3)
-    s["M-08", "24 V supply B smaller than its listed peaks"] = f["peaks listed on 24 V supply B, W"] > E["dcdc"]["w"]
-    s["M-09", "water heater power differs"] = L["Water heater"]["run"] != TEXT["heater_w"]
-    s["M-14", "one inverter over its limit with the climate unit at its most"] = f["one inverter, with the climate unit at its most, W"] > inv["w40"]
-    s["M-12", "dosing water in the waste sum too small"] = f["dosing water to the waste tank, L/day"] > TEXT["rinse_l_day"]
-    return s
+    """True = still there, False = gone, None = cannot tell."""
+    row = lambda role: L[ROWS[role]]; kits = lambda: next((v for (c, r), v in D.items() if c == "TH-01 sensors" and r == "sent to the garden"), f["sent to the garden without level sensors, L/day"])
+    lost = lambda: D["20 L delivery", "to the drain when the feed pump is off as well"] if FEED_CUT else f["one lost batch for a 20 L delivery, to the drain, L"][1]
+    tests = {"M-04": lambda: kits() > TEXT["garden_l_day"] * 1.2,                        # add a case "TH-01 sensors" to dosing_cases.cpp once they are designed
+             "M-05": lambda: lost() > f["room left in the waste tank at its 95% stop, L"],
+             "M-06": lambda: row("drink")["half"] not in (row("valve")["half"], "AB"),
+             "M-07": lambda: any(row(x)["shed"] in (1, 2, 3) for x in ("drink", "nutrient")),
+             "M-08": lambda: f["peaks listed on 24 V supply B, W"] > E["dcdc"]["w"],
+             "M-09": lambda: row("heater")["run"] != TEXT["heater_w"],
+             "M-12": lambda: f["dosing water to the waste tank, L/day"] > TEXT["rinse_l_day"],
+             "M-14": lambda: f["one inverter, with the climate unit at its most, W"] > E["inverter"]["w40"]}
+    out = {}
+    for n, t in tests.items():
+        try: out[n] = t()
+        except (KeyError, TypeError): out[n] = None
+    return out
+
+
+def table():
+    """One row for each mismatch: number, title, owner, status, what the files show, decision, proof."""
+    found = status(figures()); rows = []
+    for n, m in load("interfaces/mismatches.yaml").items():
+        files = {True: "still there", False: "gone", None: "cannot tell"}[found[n]] if n in found else "not calculable"
+        if m["status"] == "closed" and found.get(n): files = "CHECK BY HAND: numbers still show it"
+        rows.append((n, m["title"] + (" (safety)" if m["safety"] else ""), ", ".join(m["owner"]), m["status"], files, m["decision"] or "", ", ".join(m["proof"])))
+    return sorted(rows, key=lambda r: ("(safety)" not in r[1], r[0]))
 
 
 if __name__ == "__main__":
-    f = figures()
-    for k, v in f.items(): print(f"{k}: {v}")
-    for (n, t), o in status(f).items(): print(f"{n} {'OPEN  ' if o else 'CLOSED'} {t}")
+    for k, v in figures().items(): print(f"{k}: {v}")
+    R = table(); count = {s: sum(r[3] == s for r in R) for s in ("open", "decided", "closed")}
+    print(); [print(f"{r[0]} {r[3]:8}{r[4]:34}{r[1]}  [{r[2]}]" + (f"  {r[5]}" if r[5] else "")) for r in R]; print(count)
+    if "--write" in sys.argv:
+        head = "| No. | Mismatch | Owner | Status | In the design files | Decision | Proof |\n| --- | --- | --- | --- | --- | --- | --- |\n"
+        text = f"# Status of the mismatches\n\nMade by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit. {count['open']} open, {count['decided']} decided, {count['closed']} closed. *Decided* means the design files do not show it yet.\n\n" + head
+        (ROOT / "interfaces/status.md").write_text(text + "".join("| " + " | ".join(r) + " |\n" for r in R), encoding="utf-8")

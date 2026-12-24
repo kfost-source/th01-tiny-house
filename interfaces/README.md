@@ -14,6 +14,8 @@ These sheets say what passes between two systems of the house, who owns it, and 
 | [ICD-06](ICD-06-electrical-garden-dosing.md) | Electrical, garden and dosing machine |
 | [ICD-07](ICD-07-controls.md) | Control system and all others. **Provisional:** its design is not in the repository yet |
 | [Mismatches](mismatches.md) | Where two designs disagree, worst first |
+| [Status](status.md) | Running list: owner, status and decision for each mismatch |
+| [Test plan](test-plan.md) | How each connection and each safety point will be proven. **Draft** |
 
 ## How to read them
 
@@ -25,4 +27,4 @@ These sheets say what passes between two systems of the house, who owns it, and 
 
 ## Checks
 
-`python interfaces/check.py` reads both designs' own files and prints OPEN or CLOSED for each mismatch that can be worked out. `sim/interfaces/dosing_cases.cpp` runs the dosing machine's own simulator, unchanged, with this garden; its results are in `dosing_cases.csv`.
+`python interfaces/check.py` prints the running list from `mismatches.yaml` and says for each mismatch that can be worked out whether it is still in the design files; `--write` renews `status.md`. `sim/interfaces/dosing_cases.cpp` runs the dosing machine's own simulator, unchanged, with this garden; its results are in `dosing_cases.csv`.
