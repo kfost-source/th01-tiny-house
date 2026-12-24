@@ -60,6 +60,7 @@ def draw(name, v):
         q = dict(sun=(u, -T, w - u, T), far=(u, W, w - u, T), rear=(L, u, T, w - u))[s]; a.add_patch(Rc(q[:2], q[2], q[3], fc="#bfe8ff", ec="#c0392b" if way else "#1f7ab8", lw=2.4 if way else 1))
         if way: x, y = q[0] + q[2] / 2, q[1] + q[3] / 2; p = dict(sun=(x, -T - 80), far=(x, W + T + 50), rear=(L + T + 50, y))[s]; a.text(*p, "way out", color="#c0392b", fontsize=9, ha="left" if s == "rear" else "center", va="center")
     for (u, w), t in ((v["door"], "front door"), (v["hatch"], "power hatch, outside only")): d = t[0] == "f"; a.add_patch(Rc((u, W), w - u, T, fc="white" if d else "#de7861", ec="#c0392b" if d else "#333", lw=2.4 if d else 1)); a.text((u + w) / 2, W + T + 50, t, ha="center", va="center", fontsize=9, color="#c0392b" if d else "#333")
+    x = L - 526; a.add_patch(Rc((x, 1840), 500, 430, fc="none", ec="#8a4b00", ls=":", lw=1.8)); a.text(L + T + 60, 2080, "diesel box,\nunder the floor", fontsize=8.5, va="center", color="#8a4b00")
     a.set_title(v.get("title", f"Gooseneck 1.0 m shorter, variant {name}"), loc="left", fontweight="bold"); a.text(F0 - T, -430, v["note"] + "\nTruck at the left, sun side at the bottom. Dashed: folds away. Sketch only: strength and daylight not worked out.", fontsize=9, va="top")
     a.set_xlim(F0 - 250, L + 650); a.set_ylim(-900, W + 300); a.set_aspect("equal"); a.axis("off"); f.savefig(HERE / (f"{name}.png" if "title" in v else f"variant {name}.png"), dpi=120, facecolor="white", bbox_inches="tight"); plt.close(f)
 

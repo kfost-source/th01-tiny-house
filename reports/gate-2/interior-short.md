@@ -1,7 +1,7 @@
 # The gooseneck 1.0 m shorter: how two people would live in it
 
 **Question:** if the gooseneck loses 1.0 m (7.4 m of body, lower room 4,676 mm), can two people still eat, work and get out?
-**Answer:** yes, by putting up a table and a stool for each meal. **Recommended: variant 1, the table at the rear window.** Likely weight **5,080 kg (11,200 lb), 10.4% under the limit, 23 kg inside the 10% rule**, before the additions listed below. Plan A at 8.6 m misses that rule by 157 kg.
+**Answer:** yes, by putting up a table and a stool for each meal. **Recommended: variant 1, the table at the rear window.** Likely weight **5,082 kg (11,204 lb), 10.4% under the limit, 21 kg inside the 10% rule**, before the additions listed below. Plan A at 8.6 m misses that rule by 157 kg.
 
 Places ASSUMED. Fits, weights and balance CALCULATED by `interior/short/plan.py` with plan A's own checks and part weights; variant 2 and the bumper-pull are sketches (`interior/short/sketch.py`). Not done: strength, sway, daylight, noise. A separate reviewer checked the first drawing; this one was changed because of that review.
 
@@ -40,10 +40,12 @@ Places ASSUMED. Fits, weights and balance CALCULATED by `interior/short/plan.py`
 ## Wall, roof, floor
 
 - **Wall strips:** at least 300 mm between openings, 500 at the step, 300 at the rear corner. Moving the bay removes the 116 mm strip, so the full 1.0 m can go as far as this rule is concerned.
-- **Roof, shorter gooseneck:** six panels fit with the 2 m² skylight, five lengthwise and one crosswise at the rear. The dish fits beside the crosswise one (344 mm), the fan does not and must go into a wall. The weights above have **four panels** with fan and dish on the roof. Six add 28 kg and end 5 kg over the 10% rule.
+- **Roof, shorter gooseneck:** six panels fit with the 2 m² skylight, five lengthwise and one crosswise at the rear. The dish fits beside the crosswise one (344 mm), the fan does not and must go into a wall. The weights above have **four panels** with fan and dish on the roof. Six add 28 kg and end 7 kg over the 10% rule.
 - **Roof, bumper-pull:** six fit with the full 2 m² skylight, one crosswise at the front, with 683 x 1,093 mm left for the fan and 654 x 1,093 mm for the dish. The earlier sketch said the skylight had to shrink; that was wrong.
-- **Axles** at 3,034 mm for 19% on the hitch. The battery box had to be turned (x 1,410 to 2,020) and the garden tanks step round the wheel cover (156 L).
+- **Axles** at 3,036 mm for 19% on the hitch. The battery box had to be turned (x 1,410 to 2,020) and the garden tanks step round the wheel cover (156 L).
 - Heater and 5 L tank at x 3,850 to 4,500. The heater must stop when the rear window opens.
+- **Two 10 L diesel cans** (about 20 kg full) stand in a vented box of about 500 x 430 x 300 mm outside, under the floor at the rear corner on the door side, outboard of the frame rail and behind the wheels. Opened from the side, 0.4 m above the road at its lowest, empty and strapped on the road. It is about 2 m from the battery, 1.2 m from the power hatch and the heater. The cans must lie down or be low ones. Weak points: it is about 0.7 m from the rear way out, and drifted snow can bury it. The same corner is meant for the 8.6 m gooseneck and the bumper-pull, where the wheels are not placed in this sketch. Box weight 3 kg ASSUMED, counted.
+- **Waste tank 120 L** straight under the toilet (3 kg more, counted). The trailer thread moves one cross-member for it. The dump pipe goes under the rail and ends about 300 mm above the road, so the tank's outlet must sit that low.
 
 ## Faults the reviewer found in plan A's last additions
 
@@ -59,7 +61,7 @@ None of these is fixed. They must be before CAD, and they carry over to the shor
 | Bed air duct | Can carry smoke to the sleepers | Smoke sensor that stops the fan, damper that closes by spring |
 | Outside screens | 10 kg is too light; 27 to 45 kg is likelier (judgement) | Weigh a real product |
 
-**The screens alone would use up the 23 kg.** So "inside the 10% rule" is not safe yet. With the heavy chassis it is 5,366 kg, 5.4% under the limit.
+**The screens alone would use up the 21 kg.** So "inside the 10% rule" is not safe yet. With the heavy chassis it is 5,368 kg, 5.4% under the limit.
 
 ## Not known
 

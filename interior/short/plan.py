@@ -25,7 +25,7 @@ put("linen cabinet", [835, 1135, 0, 500, 0, 900])
 # table and two seats that fold away
 put("sun bench", [4226, 4676, 620, 1240, 0, 450], soft=True, store=0, kg={"interior": 6}); put("far bench", [3180, 3580, 805, 1205, 0, 450], soft=True, store=0, kg={"interior": 4}); put("table", [3590, 4216, 620, 1240, 710, 750], kg={"interior": 11})
 # under the floor
-put("battery box", [1410, 2020, 370, 1776, -532, -140]); put("waste tank", [120, 740, 473, 1673, -345, -140], liters=120, kg={"water_system": 12}); put("backup heater", [3850, 4500, 373, 673, -390, -150]); put("heater fuel", [3850, 4150, 1400, 1650, -340, -150]); put("winter fuel can", [4160, 4460, 1400, 1650, -340, -150])
+put("battery box", [1410, 2020, 370, 1776, -532, -140]); put("waste tank", [120, 740, 473, 1673, -345, -140], liters=120, kg={"water_system": 12}); put("backup heater", [3850, 4500, 373, 673, -390, -150]); put("heater fuel", [3850, 4150, 1400, 1650, -340, -150]); del b["winter fuel can"]
 # the wheels move under the garden tank, so it steps round their cover: two parts, 156 L together
 put("garden tanks", [1610, 1970, 5, 795, 0, 490], liters=116); put("garden tanks 2", [1970, 2162, 255, 800, 0, 490], kind="water", liters=40)
 c["glass"] = [["south", 1665, 3515, 800, 2300], ["south", 500, 1140, 940, 2085], ["south", -2050, -1150, 1390, 2190], ["rear", 500, 1650, 900, 1930], ["far", 3600, 4376, 1100, 1840], ["far", -1800, -900, 1390, 2190]]
@@ -35,7 +35,8 @@ c["life"].update(eat=[3700, 1200], cook=[3700, 1200]); c["sit"] = {"seat at the 
 C["roof"].update(fan=[3620, 4120], centres={"far 1": [-1549, 1709], "far 2": [515, 1709], "sun 1": [-1549, 437], "sun 2": [515, 437]}); C["bigger_tanks"] = {}
 for k in [k for k in C["spread"] if k.startswith("roof panel")]: del C["spread"][k]
 for k, x in C["roof"]["centres"].items(): C["spread"]["roof panel " + k] = dict(line="solar", kg=14, x=x)
-C["over_budget"] = C["over_budget"] | {"solar": -14, "water_system": 4, "garden_doser": 10}      # the 10 is the third mushroom box
+C["spread"]["box for two diesel cans"] = dict(line="trailer_extras", kg=3, x="rear")      # outside the rail behind the wheels, door side, x 4,150 to 4,670; empty on the road
+C["over_budget"] = C["over_budget"] | {"trailer_extras": C["over_budget"].get("trailer_extras", 0) + 2, "solar": -14, "water_system": 4, "garden_doser": 10}      # the 10 is the third mushroom box
 C["small_items"] = {k: ("kitchen" if v in ("sun bench", "far bench") else v) for k, v in C["small_items"].items()}
 C["concepts"][A] = c
 
