@@ -17,8 +17,10 @@ leak:
   mismatch_l_min: 0.4    # main meter against the sum of the zone meters
   mismatch_share: 0.08   # or this share of the flow, whichever is more
   mismatch_s: 25
-  long_draw_s: 1200      # one unbroken draw, all taps together
-  draw_s: {kitchen: 600, toilet: 180, bath: 900, garden: 600}   # and per zone, so that a leak behind an open tap ends sooner
+  long_draw_s: 600       # one unbroken draw, all taps together
+  draw_s: {kitchen: 300, toilet: 120, bath: 300, garden: 300}   # and per zone, so that a leak behind an open tap ends sooner. Water design, judgment
+  draw_l: 25             # or this many litres in one draw, whichever comes first
+  long_ok_s: 1800        # a person may allow long draws for this long, to fill or clean
   arrival_test_s: 120    # after the road: main valve open, zones shut, meter must stand still. DEC-023
   tank_drop: 0.03        # the drinking tank may be this share lower than the meter says; more means that the tank itself leaks. Alarm only
   tank_meter_share: 0.08 # and this share of the metered litres on top
@@ -27,7 +29,7 @@ leak:
   waste_warn: 0.80       # nothing can stop a gravity toilet being used, so warn early
   tank_full: 0.95        # agreed with the water design, DEC-023
   valve_close_s: 8       # slow end of 3 to 8 s found for small motor valves; a spring or solenoid valve must be no slower
-power:                   # state of charge at which each stage of shedding starts; released 5 points higher. Agreed with the electrical design, DEC-024 (in work)
+power:                   # state of charge at which each stage of shedding starts; released 5 points higher. Agreed with the electrical design, DEC-024
   shed: [0.45, 0.35, 0.25, 0.12]      # for each battery half by itself: they run apart
   volts_fine: 51.4       # above this, lightly loaded, a half is not nearly empty, whatever one level sensor says
   normal_floor: 0.20     # the battery maker asks not to go lower in normal use: call for outside power
@@ -39,7 +41,9 @@ power:                   # state of charge at which each stage of shedding start
   strict_margin: 1.15    # strict saver starts as soon as a half could only just finish the 72 h in it
   strict_cool_above: 28  # degC, one room unit stays on above this even in the strict saver: heat harms people. Climate study
   hot_day_c: 33          # a day this warm outdoors counts as hot
-  hot_need_kwh: 10       # what half A needs for one hot day with the room unit at 28 degC. ASSUMED until the electrical design has its figure
+  hot_load_w: 550        # half A over a hot day, only until the house has measured one: 19 h from full with an aged battery in Phoenix, electrical design
+  hot_warn_h: 24         # warn when the charge, at the load and sun of the last day, lasts less than this
+  hot_warn_now_h: 4      # or less than this at the load of the last hour
   strict_net_hours: [18, 20]          # internet in the strict saver
   heat_pump_hard_c: 30   # outdoors above this the water heater waits while the room unit runs
   warn_hours: 36         # call for outside power this long before the normal floor is reached
@@ -48,7 +52,7 @@ power:                   # state of charge at which each stage of shedding start
   relay_closes_v: 53.0
 climate:
   rh_garden: {-30: 0.38, -20: 0.46, -10: 0.55, 6.7: 0.70}     # garden humidity limit by outdoor temperature, so that the skylight corner stays dry. Climate study, not yet reviewed
-  rh_garden_min: 0.53    # the coil cannot dry much further; gutters catch the rest below about -15 degC
+  rh_garden_min: 0.38    # as low as the curve goes; the coil cannot reach much below 53%, and gutters catch the rest below about -15 degC
   rh_garden_max: 0.70
   leave_at_c: 30         # rooms this warm: leave with your pets. The separate heat alarm has the same limit and needs no software
   co2_boost: 1000        # ppm
@@ -62,13 +66,16 @@ climate:
   heat_fail_s: 3600      # heat asked for this long and the room still 3 K short
   heat_fail_k: 3
   hot_out_c: 28          # outdoors above this, now or in the last day: losing the cooling is an alarm at once
-  cooling_late_s: 300    # cooling asked for this long and the unit does not run
+  cooling_late_s: 200    # cooling asked for this long and the unit does not run, although it reports no fault: such units wait about 3 minutes between starts
+  leave_after_s: 1800    # everyone leaves if the cooling is not back by then. Our own choice, not a medical rule; never longer
+  co2_alarm_own: 2500    # ppm, separate alarm with its own battery
   sensor_disagree_k: 3
   hard_thermostat: 8     # degC, plain wall thermostat that starts the backup heater with no software; stops 2 K warmer
   burner_limit: 28       # degC, plain room thermostat in the stop loop of the backup heater
   pump_limit: 31         # degC, the mini-split own thermostat: a controller can only choose a setpoint, never "heat without end"
   frost_thermostat: 5    # degC, plain thermostats on tanks and pipes
   drain_warn: 2
+  pipe_warn: 5           # degC on the coldest pipe: a bare 9 mm pipe goes from 3 to 0 degC in 6 minutes; frost valves open near 3
 garden:
   dry_alarm_s: 1800      # no flow for this long: alarm, in the cab too. Food study: thin films may wilt in 1 to 4 hours
   lamp_off_t: 32

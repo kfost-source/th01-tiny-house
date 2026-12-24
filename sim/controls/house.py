@@ -53,7 +53,7 @@ class House:
         self.faults = dict(faults); self.nvm = {n: {} for n in L.CONTROLLERS}; self.ctl = {n: k(self.nvm[n]) for n, k in L.CONTROLLERS.items()}
         self.bus = L.Bus(); self.out = {n: {} for n in L.CONTROLLERS}; self.kick = dict.fromkeys(L.CONTROLLERS, self.now); self.trips = {n: [] for n in L.CONTROLLERS}; self.off = set(); self.was = dict.fromkeys(L.CONTROLLERS, True)
         self.valve = 0.0; self.leak_relay = self.co_latch = False; self.lv_open = {"a": False, "b": False}; self.server, self.ask = server, ask
-        self.air_lost, self.lv_held = L.Held(), {"a": L.Held(), "b": L.Held()}; self.smoke_t0 = None; self.burner = self.wall = False; self.hot = 0.0; self.shore = self.shore_water = False; self.vessel = VESSEL; self.seen = [(self.now, dict.fromkeys(L.ZONES, 0.0), 0.0)]; self.fill = 0.0; self.t_lost = {}; self.hand_t0 = None; self.alarmed = False; self.text_t = None; self.lost_t = self.now; self.hp = "off"; self.ac_ok = True; self.garden_wet = self.now; self.frozen = {}; self.act = {}; self.hand = {}
+        self.air_lost, self.lv_held = L.Held(), {"a": L.Held(), "b": L.Held()}; self.smoke_t0 = None; self.burner = self.wall = False; self.hot = 0.0; self.shore = self.shore_water = False; self.vessel = VESSEL; self.seen = [(self.now, dict.fromkeys(L.ZONES, 0.0), 0.0)]; self.fill = 0.0; self.t_lost = {}; self.hand_t0 = None; self.alarmed = False; self.drawn = dict.fromkeys(L.ZONES, 0.0); self.text_t = None; self.lost_t = self.now; self.hp = "off"; self.ac_ok = True; self.garden_wet = self.now; self.frozen = {}; self.act = {}; self.hand = {}
         self.flow = dict.fromkeys(L.ZONES, 0.0); self.main = self.lk = self.co_s = self.frost_w = 0.0; self.air1 = self.air2 = 7.5; self.load = {"a": 150.0, "b": 150.0}; self.charge = {"a": 0.0, "b": 0.0}; self.strict = False; self.harm = {}; self.starts = 0; self.burn_s = self.hp_s = 0.0
 
     soc = property(lambda self: min(self.charge_of.values()))
@@ -70,7 +70,7 @@ class House:
         w = self.spill > .2; where = {"tank": "tanks"}.get(next(iter(self.leak), None), next(iter(self.leak), None)); total = self.mass(); cell = (total * (1 - self.pin_share) - C["travel"]["unsprung_kg"]) / 4
         s = {**{f"{k}_{x}": v for x in "ab" for k, v in (("soc_bms", self.charge_of[x]), ("soc_shunt", self.charge_of[x]), ("cap_kwh", E_KWH * self.health / 2), ("load_w", self.load[x]), ("charge_w", self.charge[x]), ("frost_amps", self.frost_w / 96))},
              "batt_t_own": self.t_batt, "batt_t_ours": self.t_batt, "btn_strict": self.strict,
-             "flow_main": main, "flow_fill": self.fill, "ac_ok": self.ac_ok, "ac_on": self.hp != "off", "garden_flow": self.act.get("flood", False), "volts_a": volts(self.charge_of["a"]), "volts_b": volts(self.charge_of["b"]), "shore_ok": self.shore, "uv_ok": True, "salt_us_cm": 400.0, "tank_t": self.t_tank, "t_room1": self.t_room, "t_room2": self.t_room + .2, "t_room3": self.t_room - .2, "rh_room": self.rh, "rh_garden": .72, "t_garden": self.t_room + 1, "co2_a": self.co2, "co2_b": self.co2 + 20,
+             "flow_main": main, "flow_fill": self.fill, "ac_ok": self.ac_ok, "ac_on": self.hp != "off", "pipe_t": self.t_room - 4, "heater_full": True, "btn_long": self.btn.get("long", False), "garden_flow": self.act.get("flood", False), "volts_a": volts(self.charge_of["a"]), "volts_b": volts(self.charge_of["b"]), "shore_ok": self.shore, "uv_ok": True, "salt_us_cm": 400.0, "tank_t": self.t_tank, "t_room1": self.t_room, "t_room2": self.t_room + .2, "t_room3": self.t_room - .2, "rh_room": self.rh, "rh_garden": .72, "t_garden": self.t_room + 1, "co2_a": self.co2, "co2_b": self.co2 + 20,
              "airflow1": self.air1, "airflow2": self.air2, "t_out": self.t_out(self.now), "lvl_fuel": self.fuel, "burner_on": self.burner, "bay_shut": True, "knob": self.knob, "road_contact": self.knob == "TRAVEL", "km_h": self.km_h,
              "ticket_kg": self.ticket, "ticket_age_days": 20, "truck_payload_kg": self.payload, "truck_people_kg": 300, "smoke": self.smoke, "co": self.co, "gas": self.gas, "load_pin": total * self.pin_share, **{k: cell for k in L.CELLS},
              "btn_water": self.btn.get("water", False), "btn_alarm": self.btn.get("alarm", False), "btn_help": self.btn.get("help", False), "btn_confirm": self.confirm}
@@ -200,7 +200,8 @@ class House:
         text = not dead("heat_alarm") and (self.t_room >= C["climate"]["leave_at_c"] or not (A or B) or pnl("tell_out", True))      # separate alarm with its own thermometer, battery and phone link
         if text and self.text_t is None: self.text_t = now
         if self.t_out(now) < 30 or self.t_room < 28.7 or hp == "cool": self.lost_t = now
-        self.act = {"text": text, "fan": fan1 or fan2, "hood": hood, "hp": hp, "siren": siren, "lamps": lamps, "water": fed and self.valve > 0, "ready": lamp, "buzzer": self.leak_relay or bool(self.off) or pnl("buzzer", True), "lights": A or B, "dehum": dehum, "damper": damper,
+        air_alarm = not dead("co2_alarm") and self.co2 > C["climate"]["co2_alarm_own"]                                           # separate alarm, own battery: "open the hand vent"
+        self.act = {"air_alarm": air_alarm, "text": text, "fan": fan1 or fan2, "hood": hood, "hp": hp, "siren": siren, "lamps": lamps, "water": fed and self.valve > 0, "ready": lamp, "buzzer": self.leak_relay or bool(self.off) or pnl("buzzer", True), "lights": A or B, "dehum": dehum, "damper": damper,
                     "charging": sum(self.charge.values()) > 0, "flood": flood, "bay_fan": bay_fan, "doser": o("GDN", "doser", False)}
         self.watch(dt)
 
@@ -210,7 +211,7 @@ class House:
                 and self.pin_share * m + 360 <= self.payload and len(self.confirm) == len(L.BY_HAND))
 
     RULES = ("leak runs longer than 60 s", "over 5 L leaked", "a tank overflows", "carbon dioxide over 3,000 ppm", "room under 5 C", "room over 35 C", "hood and burner together", "burner runs over 5 s into a CO alarm", "burner runs on the road",
-             "tanks frozen", "no light", "no siren", "battery gas and no bay fan", "READY lamp lies", "charging below freezing", "garden pump feeds a leak", "a battery half is flat and cut off", "no water although nothing is wrong", "the drinking tank loses 20 L and nobody is told", "roots dry for over an hour and nobody is told", "cooling lost in the heat, nobody told in 10 minutes", "rooms over 30 C and nobody who is out is told")
+             "tanks frozen", "no light", "no siren", "battery gas and no bay fan", "READY lamp lies", "charging below freezing", "garden pump feeds a leak", "a battery half is flat and cut off", "no water although nothing is wrong", "the drinking tank loses 20 L and nobody is told", "roots dry for over an hour and nobody is told", "cooling lost in the heat, nobody told in 10 minutes", "rooms over 30 C and nobody who is out is told", "carbon dioxide over 2,750 ppm and nobody in the house is told")
 
     def watch(self, dt):
         """Rules that must never break, checked each step against the truth, not against the sensors."""
@@ -233,12 +234,13 @@ class House:
         if act["charging"] and self.t_batt < 0: bad(14)
         if act["flood"] and self.spill > .3 and next(iter(self.leak), None) in ("garden", "doser"): bad(15)
         if not all(self.on.values()): bad(16)
-        self.alarmed = self.alarmed or self.smoke or self.co or self.gas; fine = not self.alarmed and not self.leak and not self.faults and not self.smoke and not self.co and not self.gas and all(self.on.values()) and max(self.level["waste"], self.level["grey"]) < .9 and self.level["fresh"] > .05 and self.leak_t0 is None
+        self.drawn = {z: self.drawn[z] + dt if self.tap[z] else 0 for z in L.ZONES}; self.alarmed = self.alarmed or max(self.drawn.values()) > 280 or self.smoke or self.co or self.gas; fine = not self.alarmed and not self.leak and not self.faults and not self.smoke and not self.co and not self.gas and all(self.on.values()) and max(self.level["waste"], self.level["grey"]) < .9 and self.level["fresh"] > .05 and self.leak_t0 is None
         if fine and self.knob in ("HOME", "SAVER", "WINTER") and self.now - self.start > 120 and not act["water"]: bad(17)
         if "tank" in self.leak and self.lost > 20 and not any("TANK MAY BE LEAKING" in a for a in self.bus.d.get("wtr_alarm", ([], 0))[0]): bad(18)
         if self.now - self.garden_wet > 3600 and self.garden_need() and not any("PLANTS WITHOUT WATER" in a for a in self.bus.d.get("gdn_alarm", ([], 0))[0]) and not any("GDN is not answering" in a for a in self.bus.d.get("alarms", ([], 0))[0]) and not act["buzzer"]: bad(19)
+        if self.people and self.co2 > 2750 and not act["air_alarm"] and not act["buzzer"]: bad(22)
         if now_lost(self) > 600 and not act["text"] and not act["buzzer"]: bad(20)
-        if self.knob == "AWAY" and self.t_room > 30.5 and not act["text"] and not (self.server and any("LEAVE NOW" in a for a in self.bus.d.get("alarms", ([], 0))[0])): bad(21)
+        if self.knob == "AWAY" and self.t_room > 30.5 and not act["text"] and not (self.server and any("LEAVE NOW" in a or "COOLING LOST" in a for a in self.bus.d.get("alarms", ([], 0))[0])): bad(21)
 
     def run(self, seconds, dt=1.0, each=None):
         for _ in range(int(round(seconds / dt))):

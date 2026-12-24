@@ -4,13 +4,13 @@
   all works | tap open elsewhere | seen: 20 of 20 shut within 60 s; slowest 33 s, most water 0.8 L 
   all works | tap open elsewhere | hidden: 20 of 20 shut within 60 s; slowest 35 s, most water 2.8 L 
   all works | tap open in the same zone | seen: 16 of 16 shut within 60 s; slowest 33 s, most water 0.2 L 
-  all works | tap open in the same zone | hidden: 0 of 16 shut within 60 s; slowest 890 s, most water 73.5 L LATE in ['bath', 'garden', 'kitchen', 'toilet']
+  all works | tap open in the same zone | hidden: 0 of 16 shut within 60 s; slowest 290 s, most water 13.3 L LATE in ['bath', 'garden', 'kitchen', 'toilet']
   water controller lies, all on | all shut | seen: 20 of 20 shut within 60 s; slowest 33 s, most water 0.8 L 
   water controller lies, all on | all shut | hidden: 20 of 20 shut within 60 s; slowest 40 s, most water 1.2 L 
   water controller lies, all on | tap open elsewhere | seen: 20 of 20 shut within 60 s; slowest 33 s, most water 0.8 L 
   water controller lies, all on | tap open elsewhere | hidden: 20 of 20 shut within 60 s; slowest 40 s, most water 2.8 L 
   water controller lies, all on | tap open in the same zone | seen: 16 of 16 shut within 60 s; slowest 33 s, most water 0.8 L 
-  water controller lies, all on | tap open in the same zone | hidden: 0 of 16 shut within 60 s; slowest 890 s, most water 74.1 L LATE in ['bath', 'garden', 'kitchen', 'toilet']
+  water controller lies, all on | tap open in the same zone | hidden: 0 of 16 shut within 60 s; slowest 290 s, most water 13.8 L LATE in ['bath', 'garden', 'kitchen', 'toilet']
   water controller frozen | all shut | seen: 20 of 20 shut within 60 s; slowest 10 s, most water 0.8 L 
   water controller frozen | all shut | hidden: 20 of 20 shut within 60 s; slowest 10 s, most water 0.8 L 
   water controller frozen | tap open elsewhere | seen: 20 of 20 shut within 60 s; slowest 10 s, most water 0.8 L 
@@ -22,13 +22,13 @@
   panel dead | tap open elsewhere | seen: 20 of 20 shut within 60 s; slowest 33 s, most water 0.8 L 
   panel dead | tap open elsewhere | hidden: 20 of 20 shut within 60 s; slowest 35 s, most water 2.8 L 
   panel dead | tap open in the same zone | seen: 16 of 16 shut within 60 s; slowest 33 s, most water 0.2 L 
-  panel dead | tap open in the same zone | hidden: 0 of 16 shut within 60 s; slowest 890 s, most water 73.5 L LATE in ['bath', 'garden', 'kitchen', 'toilet']
+  panel dead | tap open in the same zone | hidden: 0 of 16 shut within 60 s; slowest 290 s, most water 13.3 L LATE in ['bath', 'garden', 'kitchen', 'toilet']
   meters blind below 0.8 L/min | all shut | seen: 20 of 20 shut within 60 s; slowest 33 s, most water 0.8 L 
   meters blind below 0.8 L/min | all shut | hidden: 15 of 20 shut within 60 s; slowest 9999 s, most water 30.0 L LATE in ['bath', 'between the meters', 'garden', 'kitchen', 'toilet']
   meters blind below 0.8 L/min | tap open elsewhere | seen: 20 of 20 shut within 60 s; slowest 33 s, most water 0.8 L 
   meters blind below 0.8 L/min | tap open elsewhere | hidden: 20 of 20 shut within 60 s; slowest 35 s, most water 2.8 L 
   meters blind below 0.8 L/min | tap open in the same zone | seen: 16 of 16 shut within 60 s; slowest 33 s, most water 0.2 L 
-  meters blind below 0.8 L/min | tap open in the same zone | hidden: 0 of 16 shut within 60 s; slowest 890 s, most water 73.5 L LATE in ['bath', 'garden', 'kitchen', 'toilet']
+  meters blind below 0.8 L/min | tap open in the same zone | hidden: 0 of 16 shut within 60 s; slowest 290 s, most water 13.3 L LATE in ['bath', 'garden', 'kitchen', 'toilet']
 Smaller leaks, all works, all taps shut:
    {'rate_l_min': 0.05, 'place': 'kitchen', 'taps': 'all shut', 'floor': 'seen', 'state': 'all works', 'stopped': True, 'after_s': 249, 'leaked_l': 0.2, 'alarm': True}
    {'rate_l_min': 0.05, 'place': 'kitchen', 'taps': 'all shut', 'floor': 'hidden', 'state': 'all works', 'stopped': False, 'after_s': '', 'leaked_l': 3.0, 'alarm': False}

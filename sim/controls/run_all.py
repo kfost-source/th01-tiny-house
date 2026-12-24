@@ -32,7 +32,7 @@ def controller_faults():
 
 
 def hardware_faults():
-    for k in ("feed_A", "feed_B", "half_a", "half_b", "inverter_a", "inverter_b", "fan1", "fan2", "heatpump", "backup", "relay_wet", "relay_co", "relay_air", "relay_gas", "garden_pump", "heat_alarm", "frost", "alarm_1", "thermostat_wall"): yield k, "dead", {k: "dead"}
+    for k in ("feed_A", "feed_B", "half_a", "half_b", "inverter_a", "inverter_b", "fan1", "fan2", "heatpump", "backup", "relay_wet", "relay_co", "relay_air", "relay_gas", "garden_pump", "heat_alarm", "co2_alarm", "frost", "alarm_1", "thermostat_wall"): yield k, "dead", {k: "dead"}
     yield "valve", "stuck open", {"valve": "stuck open"}
     yield "relay_pump", "stuck on", {"relay_pump": "stuck on"}
     for k in ("relay_loop", "relay_hood", "thermostat_charge"): yield k, "bridged", {k: "bridged"}
@@ -133,7 +133,7 @@ def matrix(second):
     trips = ["leaving: all in order"] + [f"leaving: {k}" for k in UNTRUE]
     jobs = [("none", "-", {}, d, second) for d in [*DEMANDS, *trips]] + [(*f, d, second) for g in (controller_faults, hardware_faults) for f in g() for d in [*DEMANDS, *trips]]
     if second: jobs += [(*f, d, second) for f in sensor_faults() if not f[0].endswith(("_yes", "_no")) for d in DEMANDS] + [(*f, d, second) for f in sensor_faults(travel_signal) for d in trips]
-    with ProcessPoolExecutor(8) as ex: return list(ex.map(one, jobs, chunksize=25))
+    with ProcessPoolExecutor(7) as ex: return list(ex.map(one, jobs, chunksize=25))
 
 
 # ---------------------------------------------------------------- stories of section 6.4
@@ -144,7 +144,7 @@ def swing(mean, amp): return lambda now: mean - amp * math.cos((now / 3600 % 24 
 
 
 def showers(h):
-    t = h.now % 86400; h.tap["bath"] = 25500 < t < 26000; h.tap["kitchen"] = 68400 < t < 68700
+    t = h.now % 86400; h.tap["bath"] = 25500 < t < 25700 or 26700 < t < 26900; h.tap["kitchen"] = 68400 < t < 68600 or 69000 < t < 69200
     if t < 60 or max(h.level["waste"], h.level["grey"]) > .85: h.level.update(waste=.3, grey=.3, fresh=.8)
 
 
@@ -215,7 +215,7 @@ def main():
     print("without any fault:", [(r["demand"], r["ready"]) for r in base if r["demand"] == "leaving: all in order"]); print(f"a fault keeps the lamp dark although all is in order: {sum(not r['ready'] for r in ok_trip)} of {len(ok_trip)}")
     assert next(r["ready"] for r in base if r["demand"] == "leaving: all in order"), "the lamp must light when all is in order, or the lamp tests prove nothing"
     if not second: save("matrix_without_second_opinion.csv", bad or rows[:1]); return
-    with ProcessPoolExecutor(8) as ex: st = list(ex.map(story, [(s, 30) for s in STORIES])); fine = list(ex.map(story, [(s, 10) for s in STORIES[2:]]))
+    with ProcessPoolExecutor(7) as ex: st = list(ex.map(story, [(s, 30) for s in STORIES])); fine = list(ex.map(story, [(s, 10) for s in STORIES[2:]]))
     for r in st: print(r)
     drift = max(abs(a[k] - b[k]) for a, b in zip(st[2:], fine) for k in ("room_low_c", "room_high_c", "battery_low_pct", "fuel_left_pct"))
     for a, b in zip(st[2:], fine): print("  ", a["story"], [(a[k], b[k]) for k in ("room_low_c", "room_high_c", "battery_low_pct", "burner_starts")])

@@ -1,0 +1,93 @@
+# Control system, concept
+
+**Question (brief 4.9, 4.11, 6.4, 7.10, SYS-006 to SYS-009, VT-16, VT-18):** what runs the house, and what happens when the internet, the computer, a controller or a sensor fails?
+
+**Answer:** three layers. Plain relays, thermostats and alarms that need no software always win. Below them six small controllers, one job each, run the house on a wired bus. The home server only shows things and may ask for four harmless modes. The logic runs today against a simulated house. @@HEAD@@
+
+**Not met or not shown:**
+
+- **SYS-009, any leak shut in 60 seconds:** not met for a hidden leak in the same zone as a running tap, which runs until the limit of 25 litres or 5 minutes for one draw, nor for the drinking tank itself, which nothing can shut off.
+- **SYS-003, 72 hours without sun:** @@72@@
+- **Wrong truck figures typed in by hand** can still light the READY lamp.
+- Nothing is built, chosen or bought. All of this is SIMULATED in a simple model from ASSUMED inputs. A fire engineer, an electrician and a trailer engineer have not seen it.
+
+Description, modes, hand controls and departure list: [software/control/README.md](../../software/control/README.md). Signals: [signals.csv](../../software/control/signals.csv). Decision: [DEC-025](../../decisions/DEC-025.md).
+
+## How it was tested
+
+The control logic (`software/control/logic.py`) is run step by step against a simulated house (`sim/controls/house.py`) with rooms, air, two battery halves, tanks, meters that lag 2 seconds, a pressure tank and the hard-wired parts, which can be broken too. 23 rules are checked against the true state of the house, never against its sensors. A test breaks the house once for each rule, to show that the rule can fire.
+
+@@MATRIX@@
+
+Faults: each controller unplugged, frozen, lying with everything on or off, restarting, or with its clock at zero; every hard-wired part dead or stuck; every sensor with a broken wire, stuck, at zero, too low, a little high or far too high. One fault at a time, each against every situation, from a leak in the night to five cold days.
+
+## Leaks (SYS-009, VT-16)
+
+1,280 leaks from 0.05 to 5 L/min, in six places. Time until the main valve is fully shut, for 0.5 L/min and more:
+
+@@LEAKS@@
+
+- **Slow leaks:** 0.1 L/min is shut in about 5 minutes after half a litre. Hidden and under 0.1 L/min: not found.
+- **Meters matter.** If they are blind below 0.8 L/min, a hidden leak of 0.5 L/min is not found at all. Buy meters that show 0.1.
+- **To close the gap behind a running tap:** lay the pipes in trays that lead to a floor strip. A leak that reaches a strip is shut in 33 seconds at worst, whatever the taps do.
+- **Drinking tank:** pan with a strip, and its level is compared with the meters. The alarm says to drain it. A hidden leak of 0.5 L/min is announced after 12 minutes and 6 L.
+- **Garden loop:** leaks there pass no house meter. Only its floor strip finds them.
+
+## Days that test the house
+
+@@STORIES@@
+
+## What fails, and what is left (SYS-006)
+
+| Failure | Lights, alarms | Fresh air | Water shut-off | Heat |
+| --- | --- | --- | --- | --- |
+| No internet or no server, 30 days (SYS-008) | yes | yes | yes | yes |
+| Any one controller dead | yes | yes | yes, water off if it is WTR | yes |
+| All six dead | yes | fan 1, fan 2 if it fails | water off | thermostats: room unit, then diesel heater at 8 °C |
+| Any one controller lying | yes | yes | yes, by panel, floor relay or both | @@LIEHEAT@@ |
+| One battery half or one 24 V supply | yes | the other fan | shut, or still controlled | half A lost: diesel heater |
+| Both halves flat or red switch | only what has its own battery | **windows** | shut | diesel heater, its own battery |
+| One fan, one relay, one road or smoke contact | yes | the other fan | yes | yes |
+
+VT-18, failing on purpose: done in simulation only. The real test needs the real parts.
+
+## Heat with people or pets inside
+
+- Losing the cooling is told at once in hot weather: shades shut by hand, children, older, ill or pregnant people and pets leave. Everyone leaves after 30 minutes (our own choice) or at 30 °C. The climate study finds 30 °C after about 20 minutes in the hard case. A battery that will not carry another hot day is told ahead from its real charge, load and sun.
+- The message to people who are out goes through a separate bought alarm with its own thermometer, battery and phone link. It works with every controller, the server and both battery halves dead (SIMULATED). **Without phone coverage there is no message: then do not leave a pet alone in the heat.**
+- **Its battery:** 12.8 V, 12 Ah is 154 Wh, about 130 usable (ASSUMED 85%). A 12 W siren for 4 hours takes 48. That leaves 82 for 96 hours of watching, so the unit may draw **at most 0.85 W on average** (CALCULATED). Many phone modules draw more when coverage is poor. Make it a purchase requirement, or take 20 Ah.
+- A separate carbon dioxide alarm with its own battery sounds at 2,500 ppm: open the hand vent.
+- The heat alarm needs a phone plan, which costs money every month. Not chosen, the owner decides later.
+
+## What the reviews found
+
+A separate reviewer looked twice. **First: 12 findings,** among them one contact that could stop both fans, a dead controller that stopped charging, and a burner that started again after a CO alarm. **Second: 8 more.** The worst was made by the first repair: a rule for small leaks that shut off the water after a few hand washes. Others: one false battery reading froze a plugged-in house, a hot reading from one probe stopped all charging, and a clock at zero kept READY lit for days. All 20 were acted on or are stated here, and the simulated house can now show each of them. **The last changes (two battery halves, strict saver, heat alarm, garden pump on the road, humidity limit) were tested, not reviewed.**
+
+Without the panel's second look: @@NOSECOND@@
+
+## What this cannot show
+
+- The model is simple: one room temperature, one leak at a time, one fault at a time.
+- The panel's second look uses the same sensors and the same leak rules as the water controller. It guards against a lying controller, not against a lying sensor or a mistake in the rule itself.
+- Filling empty pipes, frost drains, real valve and radio behavior, the garden unit standing in for a lost room unit, and how damp the house gets in the strict saver.
+- **Stopping both fans on smoke** for 30 minutes is a choice a fire engineer must confirm.
+- READY allows for small sensor errors: 70 L in the tanks instead of 55, or 55 kg over the cap with a drifting cell and a wrong ticket, was still accepted in a test by the reviewer.
+- The Python logic is a model of the real firmware, which must pass the same tests.
+
+## Proposed for other documents
+
+| Where | Proposal |
+| --- | --- |
+| SYS-003 | Name the strict saver, the diesel heater and enough fuel for it |
+| SYS-009 | "Any leak above 0.5 L/min with the taps of that zone shut, or that reaches a floor strip". Add: a leak in the tank raises an alarm |
+| HZ-14 | Control: heat alarm without software, at once when cooling is lost, everyone out after 30 minutes or at 30 °C |
+| HZ-15, HZ-25 | Hitch 17 to 21%, at most 1,191 kg, instead of 1,100 lb and 10% |
+| `params/th01.yaml`, limits | `pin_share_min` 0.17, `pin_share_max` 0.21, `pin_load` 1191. The logic takes them from there once they exist |
+| Water (DEC-023) | Order: tank, pump, pressure tank, **main valve, main meter**, filter, zones. Sixth floor strip at the toilet. Meter on the shore fill, and its valve on the floor relay |
+| Electrical (DEC-024) | Voltage of each half also to the climate controller; a fault contact and a current relay on the room unit |
+| Dosing machine (ICD-01) | Pause input, read-only data line, restart without a person after a pause; its fill valve drives the garden tap contact |
+| Chassis | Load cells at four axle mounts and at the hitch |
+
+## Files
+
+`software/control/`, `sim/controls/` (`run_all.py`, `leaks.py`, results as CSV and logs), `tests/test_controls.py`.

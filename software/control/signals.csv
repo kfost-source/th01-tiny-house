@@ -25,9 +25,9 @@ flow_toilet,sensor,zone meter,WTR PNL,L/min,0..20,1,water off
 flow_bath,sensor,zone meter,WTR PNL,L/min,0..20,1,water off
 flow_garden,sensor,zone meter,WTR PNL,L/min,0..20,1,water off
 tap_kitchen,sensor,contact on the tap,WTR PNL,open/shut,,1,counts as shut; open for 30 s with no flow is not believed
-tap_toilet,sensor,contact on the toilet valve,WTR PNL,open/shut,,1,as tap_kitchen
+tap_toilet,sensor,contact on the top-up valve of the flush cup,WTR PNL,open/shut,,1,as tap_kitchen
 tap_bath,sensor,contacts on shower and basin,WTR PNL,open/shut,,1,as tap_kitchen
-tap_garden,sensor,contact on the garden fill,WTR PNL,open/shut,,1,as tap_kitchen
+tap_garden,sensor,contact on the top-up valve of the garden feed tank,WTR PNL,open/shut,,1,as tap_kitchen
 wet_kitchen,sensor,floor strip and relay,WTR relay,wet/dry,,1,counts as wet
 wet_toilet,sensor,floor strip and relay,WTR relay,wet/dry,,1,counts as wet
 wet_bath,sensor,floor strip and relay,WTR relay,wet/dry,,1,counts as wet
@@ -54,7 +54,7 @@ win_lounge,sensor,contact,CLM relay,open/shut,,1,backup heater stays off
 win_rear,sensor,contact,CLM relay,open/shut,,1,backup heater stays off
 t_garden,sensor,garden,GDN,degC,-30..60,10,lamps off
 bay_shut,sensor,contact on the dosing bay,GDN,shut/open,,1,dosing off
-load_pin,sensor,load cell at the hitch, in the coupler or its post,TRV PNL,kg,0..2500,1,not ready
+load_pin,sensor,"load cell at the hitch, in the coupler or its post",TRV PNL,kg,0..2500,1,not ready
 km_h,sensor,wheel speed,TRV PNL,km/h,0..130,1,no warning on the move: walk round at every stop
 knob,button,mode knob,PNL and a road contact,position,,1,last mode stays
 road_contact,button,a second contact of the knob at Travel,CLM PNL,yes/no,,1,the house does not shut down for the road
@@ -119,3 +119,8 @@ heat_risk,bus,CLM,PNL server,yes/no,,1,counts as yes: people who are out get a m
 lamps_rest,bus,CLM,GDN,yes/no,,1,counts as no
 no_power_for_cooling,bus,PWR,PNL server,yes/no,,1,counts as yes: people who are out get a message
 refrigerant,sensor,leak sensor in the garden (DEC-029),PNL relay,yes/no,,1,not in the logic yet: garden unit off and garden fan on by relay
+pipe_t,sensor,probe on the coldest pipe,WTR,degC,-30..80,60,freeze alarm; frost valves need no software
+heater_full,sensor,level contact in the water heater,PWR relay,yes/no,,1,heater stays off
+btn_long,button,long draws allowed for 30 min,WTR PNL,pressed,,1,only the moment of pressing counts
+cup_full,copy,level switches of flush cup and garden feed tank,WTR,yes/no,,1,not in the logic: each shuts its top-up valve directly
+loop_lock,copy,key switch of the reusing shower,WTR,locked/open,,,locked until germ tests pass; not in the logic

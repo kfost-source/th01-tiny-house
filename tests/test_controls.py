@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]; sys.path[:0] = [str(ROOT / "sim/cont
 import house as H, run_all as R  # noqa: E402
 L = H.L
 def pwr(**k):
-    d = {**dict(soc_bms=.9, soc_shunt=.9, frost_amps=0, cap_kwh=15, load_w=150, charge_w=0, volts=53.0), **k}; return {"batt_t_own": 10, "batt_t_ours": 10, "btn_strict": False, "shore_ok": False, **{f"{n}_{h}": v for n, v in d.items() for h in "ab"}}
+    d = {**dict(soc_bms=.9, soc_shunt=.9, frost_amps=0, cap_kwh=15, load_w=150, charge_w=0, volts=53.0), **k}; return {"batt_t_own": 10, "batt_t_ours": 10, "btn_strict": False, "shore_ok": False, "heater_full": True, **{f"{n}_{h}": v for n, v in d.items() for h in "ab"}}
 
 
 def test_leak_with_the_server_off():
@@ -27,19 +27,19 @@ def test_alarm_reset_does_not_bring_the_water_back():
 
 
 def test_tap_contact_that_lies_is_not_believed_and_does_not_stop_a_shower():
-    h = H.House().run(60); h.faults = {"tap_kitchen": True, "hidden_leak": True}; h.run(60); h.tap["bath"] = True; h.run(300); assert h.act["water"]
+    h = H.House().run(60); h.faults = {"tap_kitchen": True, "hidden_leak": True}; h.run(60); h.tap["bath"] = True; h.run(240); assert h.act["water"]
     h.tap["bath"] = False; h.run(5); h.leak = {"kitchen": .6}; h.run(60); assert not h.act["water"]
 
 
 def test_meter_tolerance_and_an_empty_tank_are_no_leak():
-    h = H.House().run(60); h.faults = {"flow_main": ("times", 1.06)}; h.tap.update(kitchen=True, bath=True); h.run(300); assert h.act["water"]
+    h = H.House().run(60); h.faults = {"flow_main": ("times", 1.06)}; h.tap.update(kitchen=True, bath=True); h.run(240); assert h.act["water"]
     h = H.House().run(60); h.level["fresh"] = .02; h.tap["bath"] = True; h.run(300); h.level["fresh"] = .8; h.run(120); assert h.act["water"]
 
 
 def test_known_gap_leak_while_the_same_tap_is_open():
-    """Not caught by flow: only the floor strip or the 20 minute rule finds it. Written down as a gap in SYS-009."""
-    h = H.House().run(60); h.tap["bath"] = True; h.faults["hidden_leak"] = True; h.leak = {"bath": .6}; h.run(300); assert h.lk > 0
-    h.run(1200); assert h.lk == 0
+    """Not caught by flow: only the floor strip or the limit on one draw finds it. Written down as a gap in SYS-009."""
+    h = H.House().run(60); h.tap["bath"] = True; h.faults["hidden_leak"] = True; h.leak = {"bath": .6}; h.run(200); assert h.lk > 0
+    h.run(150); assert h.lk == 0
 
 
 def test_leaks_with_taps_shut_or_open_elsewhere_stop_in_a_minute():
@@ -54,7 +54,7 @@ def test_leaks_with_taps_shut_or_open_elsewhere_stop_in_a_minute():
 
 def test_leaking_tank_raises_an_alarm_and_normal_use_does_not():
     said = lambda h: any("TANK MAY BE LEAKING" in a for a in h.bus.d["wtr_alarm"][0])
-    h = H.House().run(60); h.faults = {"hidden_leak": True, "flow_main": ("times", .95)}; h.tap["bath"] = True; h.run(600); h.tap["bath"] = False; h.run(60); assert not said(h)
+    h = H.House().run(60); h.faults = {"hidden_leak": True, "flow_main": ("times", .95)}; h.btn["long"] = True; h.tap["bath"] = True; h.run(600); assert h.act["water"]; h.tap["bath"] = False; h.run(60); assert not said(h)
     h.leak = {"tank": .5}; h.run(3000); assert said(h)
 
 
@@ -97,6 +97,14 @@ def test_garden_pump_runs_on_the_road_and_the_cab_hears_when_it_stops():
 
 def test_hand_water_ends_by_itself():
     h = H.House().run(30); h.faults = {"hidden_leak": True}; h.hand = {"main_valve": True, "pump": True}; h.leak = {"tanks": .6}; h.run(850); assert h.act["water"]; h.run(100); assert not h.act["water"]
+
+
+def test_one_draw_ends_after_25_litres_or_5_minutes_unless_allowed():
+    h = H.House().run(30); h.tap["kitchen"] = True; h.run(250); assert h.act["water"]; h.run(90); assert not h.act["water"]
+    s = H.House().sense(); w = L.Water(); b = L.Bus(); b.put(0, {"mode": "HOME"}); go = lambda t, f: w.step(t, {**s, "flow_kitchen": f, "flow_main": f, "tap_kitchen": f > 0}, b)[1]["leak"]
+    for t in range(0, 230): b.put(t, {"mode": "HOME"}); assert not go(t, 6.0)
+    for t in range(230, 260): b.put(t, {"mode": "HOME"}); last = go(t, 6.0)
+    assert "too long" in last
 
 
 def test_every_controller_off_and_hand_control_still_works():
@@ -181,12 +189,14 @@ def test_strict_saver_starts_by_itself_or_by_hand_and_says_so():
 
 
 def test_garden_humidity_limit_follows_the_cold():
-    f = L.garden_limit; assert [round(f(x), 2) for x in (-30, -20, -10, 0, 10, 35, None)] == [.53, .53, .55, .64, .70, .70, .53]
+    f = L.garden_limit; assert [round(f(x), 2) for x in (-30, -20, -10, 0, 10, 35, None)] == [.38, .46, .55, .64, .70, .70, .38]
 
 
 def test_hot_day_without_enough_power_is_announced_the_night_before():
     b = L.Bus(); b.put(0, {"mode": "SAVER", "t_out": 40}); p = L.Power(); says = lambda now, **k: any("LEAVE WITH YOUR PETS" in a.upper() for a in p.step(now, pwr(**k), b)[1]["pwr_alarm"])
-    assert says(0, soc_bms=.5, soc_shunt=.5) and says(10 * 3600, soc_bms=.5, soc_shunt=.5) and not says(10 * 3600 + 1, soc_bms=1.0, soc_shunt=1.0); assert not says(40 * 3600, soc_bms=.5, soc_shunt=.5)
+    assert says(0, soc_bms=.5, soc_shunt=.5) and says(10 * 3600, soc_bms=.5, soc_shunt=.5); assert not says(40 * 3600, soc_bms=.5, soc_shunt=.5), "no hot weather for a day"
+    p = L.Power(); [p.step(i * 300, pwr(charge_w=600), b) for i in range(576)]; b.put(172800, {"t_out": 40}); assert not says(172800, charge_w=600), "enough sun"
+    b.put(172800, {"t_out": 40}); assert says(172801, soc_bms=.3, soc_shunt=.3, load_w=9000) or says(173400, soc_bms=.3, soc_shunt=.3, load_w=9000)
 
 
 def test_fresh_air_is_full_in_every_mode_but_travel():
@@ -194,11 +204,20 @@ def test_fresh_air_is_full_in_every_mode_but_travel():
 
 
 def test_heat_alarm_sounds_at_once_and_works_with_every_controller_down():
-    h = H.House(t_out=40, t_room=26, knob="AWAY", people=0).run(120); assert not h.act["text"]; h.faults = {"heatpump": "dead"}; h.run(30); assert h.act["text"] and h.t_room < 27
+    h = H.House(t_out=40, t_room=26, knob="AWAY", people=0, soc=1.0, sun_w=lambda now: 2000.).run(120); assert not h.act["text"]; h.faults = {"heatpump": "dead"}; h.run(30); assert h.act["text"] and h.t_room < 27
     for f in ({n: "unplugged" for n in L.CONTROLLERS}, {"half_a": "dead", "half_b": "dead"}):
         h = H.House(t_out=40, t_room=26, knob="AWAY", people=0, server=False).run(120); h.faults = f; h.run(60); assert h.act["text"], f
     h = H.House(t_out=40, t_room=30.2); h.faults = {"PNL": {"out": R.ON["PNL"]}}; h.run(5); assert h.act["text"]
     h = H.House(t_out=5, t_room=20); h.faults = {"heatpump": "dead"}; h.run(600); assert not h.act["text"], "no heat message in cold weather"
+
+
+def test_everyone_leaves_after_half_an_hour_without_cooling():
+    says = lambda h: any("EVERYONE LEAVE" in a for a in h.bus.d["alarms"][0]); h = H.House(t_out=30, t_room=24, soc=1.0, sun_w=lambda now: 2000.).run(60); h.faults = {"heatpump": "dead"}; h.run(5)
+    assert h.act["text"] and h.out["CLM"]["shades"] and not says(h); h.run(1700); assert h.t_room < 30 and not says(h); h.run(120); assert says(h)
+
+
+def test_carbon_dioxide_alarm_needs_no_controller():
+    h = H.House(t_out=20, people=2); h.co2 = 2400; h.faults = {**{n: "unplugged" for n in L.CONTROLLERS}, "fan1": "dead", "fan2": "dead"}; h.run(1800, 5); assert h.act["air_alarm"] and h.co2 < 3000
 
 
 def test_low_battery_in_the_heat_is_told_before_the_cooling_stops():
@@ -256,6 +275,7 @@ def test_every_rule_can_fire():
     h = H.House(); h.leak = {"tank": 5.0}; h.faults = {"WTR": "unplugged", "hidden_leak": True}; go(h, 300)
     h = H.House(); h.faults = {"garden_pump": "dead", "GDN": {"say": {"gdn_alarm": []}}}; go(h, 4000, 10)
     h = H.House(t_out=40, t_room=31, knob="AWAY", server=False); h.faults = {"heatpump": "dead", "heat_alarm": "dead", "PNL": {"out": {"buzzer": False}}}; go(h, 900, 5)
+    h = H.House(people=2); h.co2 = 2800; h.faults = {"co2_alarm": "dead", "PNL": {"out": {"buzzer": False}}}; go(h, 5)
     assert seen == set(H.House.RULES), set(H.House.RULES) - seen
 
 

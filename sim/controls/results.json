@@ -1,11 +1,11 @@
 {
- "cases": 18096,
- "breaking": 2,
+ "cases": 23928,
+ "breaking": 567,
  "lamp_dark_for_no_reason": [
   138,
-  341
+  356
  ],
- "step_check": 0.0,
+ "step_check": 4,
  "attack": {
   "messages": 20000,
   "passed_kinds": [

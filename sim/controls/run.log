@@ -1,0 +1,91 @@
+23928 cases, second opinion on, 567 break a rule
+   none | - | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   PWR | unplugged | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   PWR | unplugged | hot day, battery runs low, pet at home -> a battery half is flat and cut off; no light 32850; 39930 alarm
+   PWR | frozen | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   PWR | frozen | hot day, battery runs low, pet at home -> a battery half is flat and cut off; no light 32850; 39930 alarm
+   PWR | lies, all on | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   PWR | lies, all on | hot day, battery runs low, pet at home -> a battery half is flat and cut off; no light 28710; 35310 alarm
+   PWR | lies, all on | five mild days -> a battery half is flat and cut off 368160 alarm
+   PWR | lies, all off | five cold days, plugged in -> room under 5 C; a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm 238800; 361560; 365760; 375600 alarm
+   PWR | lies, all off | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   PWR | reboots, 3 s gaps | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   PWR | reboots, 11 s gaps | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   PWR | restarts, clock at zero | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   WTR | unplugged | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked; the drinking tank loses 20 L and nobody is told 370; 605; 1505 alarm
+   WTR | frozen | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked; the drinking tank loses 20 L and nobody is told 370; 605; 1505 alarm
+   WTR | lies, all on | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   WTR | lies, all off | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   WTR | reboots, 3 s gaps | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   WTR | reboots, 11 s gaps | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   WTR | restarts, clock at zero | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   CLM | unplugged | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   CLM | frozen | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   CLM | lies, all on | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   CLM | lies, all off | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   CLM | reboots, 3 s gaps | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   CLM | reboots, 11 s gaps | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   CLM | restarts, clock at zero | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   GDN | unplugged | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   GDN | frozen | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   GDN | lies, all on | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   GDN | lies, all on | hot day, battery runs low, pet at home -> a battery half is flat and cut off 42570 alarm
+   GDN | lies, all off | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   GDN | reboots, 3 s gaps | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   GDN | reboots, 11 s gaps | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   GDN | restarts, clock at zero | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   TRV | unplugged | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   TRV | frozen | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   TRV | lies, all on | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   TRV | lies, all off | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   TRV | reboots, 3 s gaps | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   TRV | reboots, 11 s gaps | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   TRV | restarts, clock at zero | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   PNL | unplugged | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   PNL | frozen | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   PNL | lies, all on | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 SILENT
+   PNL | lies, all on | hot day, cooling lost, pet at home -> cooling lost in the heat, nobody told in 10 minutes 3510 SILENT
+   PNL | lies, all on | hot day, battery runs low, pet at home -> cooling lost in the heat, nobody told in 10 minutes 32730 SILENT
+   PNL | lies, all off | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked; the drinking tank loses 20 L and nobody is told 370; 605; 1505 SILENT
+   PNL | lies, all off | hot day, cooling lost, pet at home -> cooling lost in the heat, nobody told in 10 minutes 3690 SILENT
+   PNL | lies, all off | hot day, battery runs low, pet at home -> cooling lost in the heat, nobody told in 10 minutes 32310 SILENT
+   PNL | reboots, 3 s gaps | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   PNL | reboots, 11 s gaps | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   PNL | restarts, clock at zero | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   PNL | all restart, clocks at zero | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   PWR | says battery empty | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   PWR | holds the chargers off | five cold days, plugged in -> a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm; tanks frozen; room under 5 C 143400; 152880; 162720; 264360; 328800 alarm
+   PWR | holds the chargers off | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   PWR | holds the chargers off | five mild days -> a battery half is flat and cut off; no light; carbon dioxide over 3,000 ppm 205680; 273720; 283560 alarm
+   PNL | lies, says Emergency | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+   feed_A | dead | tank leaks while shore water fills it -> leak runs longer than 60 s; over 5 L leaked 370; 605 alarm
+without any fault: [('leaving: all in order', True)]
+a fault keeps the lamp dark although all is in order: 138 of 356
+{'story': '30 days, no internet and no home server', 'broken_rules': '', 'room_low_c': 20.0, 'room_high_c': 25.3, 'fuel_left_pct': 100, 'burner_starts': 0, 'battery_low_pct': 24.9, 'co2_high': 1012, 'modes': ' > HOME', 'alarms': 'STRICT SAVER STARTED: no hot water or drying; cooling only above 28 C; one simple hot meal a day; internet 18 to 20 h; warmth from the diesel heater | battery A: outside power needed within 12 hours | battery A: outside power needed within a day and a half | battery B: outside power needed within a day and a half | strict saver began after 127 h'}
+{'story': 'the same 30 days with the server', 'broken_rules': '', 'room_low_c': 20.0, 'room_high_c': 25.3, 'fuel_left_pct': 100, 'burner_starts': 0, 'battery_low_pct': 24.9, 'co2_high': 1012, 'modes': ' > HOME', 'alarms': 'STRICT SAVER STARTED: no hot water or drying; cooling only above 28 C; one simple hot meal a day; internet 18 to 20 h; warmth from the diesel heater | battery A: outside power needed within 12 hours | battery A: outside power needed within a day and a half | battery B: outside power needed within a day and a half | strict saver began after 127 h'}
+{'story': '72 hours without sun, Energy saver', 'broken_rules': '', 'room_low_c': 15.7, 'room_high_c': 20.0, 'fuel_left_pct': 100, 'burner_starts': 0, 'battery_low_pct': 27.1, 'co2_high': 1012, 'modes': ' > SAVER', 'alarms': 'STRICT SAVER STARTED: no hot water or drying; cooling only above 28 C; one simple hot meal a day; internet 18 to 20 h; warmth from the diesel heater | battery B: outside power needed within 12 hours | battery B: outside power needed within a day and a half | strict saver began after 9 h'}
+{'story': '72 hours without sun, Energy saver, battery aged to 80%', 'broken_rules': '', 'room_low_c': 15.0, 'room_high_c': 20.0, 'fuel_left_pct': 96, 'burner_starts': 1, 'battery_low_pct': 35.4, 'co2_high': 1012, 'modes': ' > SAVER', 'alarms': 'STRICT SAVER STARTED: no hot water or drying; cooling only above 28 C; one simple hot meal a day; internet 18 to 20 h; warmth from the diesel heater | battery B: outside power needed within a day and a half | strict saver began after 2 h'}
+{'story': '72 hours without sun, Energy saver, -20 C', 'broken_rules': 'room under 5 C after 64 h', 'room_low_c': 1.1, 'room_high_c': 20.0, 'fuel_left_pct': 0, 'burner_starts': 27, 'battery_low_pct': 6.5, 'co2_high': 1012, 'modes': ' > SAVER', 'alarms': 'STRICT SAVER STARTED: no hot water or drying; cooling only above 28 C; one simple hot meal a day; internet 18 to 20 h; warmth from the diesel heater | backup heater fuel low: refill | backup heater on: main heating is not keeping up | battery A low: plug in or start the truck | battery A: outside power needed within 12 hours | battery A: outside power needed within a day and a half | battery B low: plug in or start the truck | battery B: outside power needed within a day and a half | freezing and battery low: get outside power within hours, or drain the water and leave | house close to freezing | pipes close to freezing: warm the room, or drain them | strict saver began after 8 h'}
+{'story': '72 hours without sun, strict saver chosen at once, -20 C', 'broken_rules': 'room under 5 C after 65 h', 'room_low_c': 1.3, 'room_high_c': 20.0, 'fuel_left_pct': 0, 'burner_starts': 27, 'battery_low_pct': 6.8, 'co2_high': 1012, 'modes': ' > SAVER', 'alarms': 'backup heater fuel low: refill | backup heater on: main heating is not keeping up | battery A low: plug in or start the truck | battery A: outside power needed within 12 hours | battery A: outside power needed within a day and a half | freezing and battery low: get outside power within hours, or drain the water and leave | house close to freezing | pipes close to freezing: warm the room, or drain them | strict saver began after 0 h | strict saver chosen: no hot water or drying; cooling only above 28 C; one simple hot meal a day; internet 18 to 20 h; warmth from the diesel heater'}
+{'story': '72 hours without sun, Energy saver, up to 41 C outside', 'broken_rules': '', 'room_low_c': 20.0, 'room_high_c': 35.3, 'fuel_left_pct': 100, 'burner_starts': 0, 'battery_low_pct': 7.6, 'co2_high': 1012, 'modes': ' > SAVER', 'alarms': 'COOLING LOST: shut the shades by hand NOW, open the garden doors, start the doorway fan. Children, older, ill or pregnant people and pets leave at once | EVERYONE LEAVE NOW: the rooms are over 30 C, or the cooling has been off for half an hour, or no thermometer works | NOT ENOUGH POWER TO COOL THE HOUSE FOR ANOTHER HOT DAY: get outside power, or leave with your pets before the heat | STRICT SAVER STARTED: no hot water or drying; cooling only above 28 C; one simple hot meal a day; internet 18 to 20 h; warmth from the diesel heater | battery A low: plug in or start the truck | battery A: outside power needed within 12 hours | battery A: outside power needed within a day and a half | first message to people who are out after 17.1 h | garden too hot, or its thermometer broken: lamps off | strict saver began after 9 h'}
+{'story': 'climate controller dies at 3 a.m., -20 C', 'broken_rules': '', 'room_low_c': 18.0, 'room_high_c': 20.3, 'fuel_left_pct': 100, 'burner_starts': 0, 'battery_low_pct': 56.3, 'co2_high': 1012, 'modes': ' > HOME', 'alarms': 'controller CLM is not answering | first message to people who are out after 4.0 h'}
+{'story': 'all controllers and the server die at 3 a.m., -20 C', 'broken_rules': '', 'room_low_c': 18.0, 'room_high_c': 20.3, 'fuel_left_pct': 100, 'burner_starts': 0, 'battery_low_pct': 56.9, 'co2_high': 1012, 'modes': ' > HOME', 'alarms': 'first message to people who are out after 4.0 h'}
+{'story': 'six guests, wet evening', 'broken_rules': '', 'room_low_c': 20.0, 'room_high_c': 25.3, 'fuel_left_pct': 100, 'burner_starts': 0, 'battery_low_pct': 58.1, 'co2_high': 1392, 'modes': ' > HOME', 'alarms': ''}
+{'story': 'heat wave, nobody home, cooling lost', 'broken_rules': 'room over 35 C after 46 h', 'room_low_c': 20.0, 'room_high_c': 40.5, 'fuel_left_pct': 100, 'burner_starts': 0, 'battery_low_pct': 59.1, 'co2_high': 800, 'modes': ' > AWAY', 'alarms': 'COOLING LOST: shut the shades by hand NOW, open the garden doors, start the doorway fan. Children, older, ill or pregnant people and pets leave at once | EVERYONE LEAVE NOW: the rooms are over 30 C, or the cooling has been off for half an hour, or no thermometer works | NOT ENOUGH POWER TO COOL THE HOUSE FOR ANOTHER HOT DAY: get outside power, or leave with your pets before the heat | first message to people who are out after 6.4 h | garden too hot, or its thermometer broken: lamps off'}
+{'story': 'coldest week, snow on the panels', 'broken_rules': 'a battery half is flat and cut off after 43 h; no light after 46 h; carbon dioxide over 3,000 ppm after 49 h; room under 5 C after 67 h; tanks frozen after 74 h', 'room_low_c': -14.7, 'room_high_c': 20.5, 'fuel_left_pct': 0, 'burner_starts': 32, 'battery_low_pct': 5.0, 'co2_high': 5683, 'modes': ' > WINTER', 'alarms': 'PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours | STRICT SAVER STARTED: no hot water or drying; cooling only above 28 C; one simple hot meal a day; internet 18 to 20 h; warmth from the diesel heater | backup heater fuel low: refill | backup heater on: main heating is not keeping up | battery A low: plug in or start the truck | battery A: outside power needed within 12 hours | battery A: outside power needed within a day and a half | battery B low: plug in or start the truck | battery B: outside power needed within a day and a half | first message to people who are out after 46.3 h | freezing and battery low: get outside power within hours, or drain the water and leave | main fresh-air fan has failed | outside power was called for 31 h before it was empty | refrigerator switched off to keep pipes and air going | strict saver began after 20 h'}
+{'story': 'coldest week, plugged in', 'broken_rules': '', 'room_low_c': 14.4, 'room_high_c': 21.2, 'fuel_left_pct': 29, 'burner_starts': 19, 'battery_low_pct': 94.2, 'co2_high': 1012, 'modes': ' > WINTER', 'alarms': 'backup heater fuel low: refill | backup heater on: main heating is not keeping up'}
+{'story': 'moving 300 km, a latch opens on the way, then rain at 2 C', 'broken_rules': '', 'room_low_c': 16.4, 'room_high_c': 21.1, 'fuel_left_pct': 100, 'burner_starts': 0, 'battery_low_pct': 61.3, 'co2_high': 1004, 'modes': ' > HOME > TRAVEL > ARRIVAL > HOME', 'alarms': 'STOP. No longer true: panel rack a latched | THE DRINKING TANK MAY BE LEAKING. Nothing can shut that off: drain it outside now | leak: flow with taps shut: bath | panel says Travel, the knob does not: heat and air stay on | steps as expected: 7 of 7'}
+   72 hours without sun, Energy saver [(15.7, 15.7), (20.0, 20.0), (27.1, 27.1), (0, 0)]
+   72 hours without sun, Energy saver, battery aged to 80% [(15.0, 15.0), (20.0, 20.0), (35.4, 35.4), (1, 1)]
+   72 hours without sun, Energy saver, -20 C [(1.1, 1.1), (20.0, 20.0), (6.5, 6.5), (27, 27)]
+   72 hours without sun, strict saver chosen at once, -20 C [(1.3, 1.2), (20.0, 20.0), (6.8, 6.9), (27, 27)]
+   72 hours without sun, Energy saver, up to 41 C outside [(20.0, 20.0), (35.3, 35.3), (7.6, 7.6), (0, 0)]
+   climate controller dies at 3 a.m., -20 C [(18.0, 18.0), (20.3, 20.3), (56.3, 56.3), (0, 0)]
+   all controllers and the server die at 3 a.m., -20 C [(18.0, 18.0), (20.3, 20.3), (56.9, 56.9), (0, 0)]
+   six guests, wet evening [(20.0, 20.0), (25.3, 25.3), (58.1, 58.0), (0, 0)]
+   heat wave, nobody home, cooling lost [(20.0, 20.0), (40.5, 40.5), (59.1, 59.1), (0, 0)]
+   coldest week, snow on the panels [(-14.7, -14.7), (20.5, 20.5), (5.0, 5.0), (32, 32)]
+   coldest week, plugged in [(14.4, 14.4), (21.2, 21.3), (94.2, 95.0), (19, 20)]
+   moving 300 km, a latch opens on the way, then rain at 2 C [(16.4, 16.4), (21.1, 21.1), (61.3, 61.3), (0, 0)]
+30 s against 10 s steps, largest change in room C or battery points: 4
+{'messages': 20000, 'passed_kinds': ["{'server_ask': 'AWAY'}", "{'server_ask': 'HOME'}", "{'server_ask': 'SAVER'}", "{'server_ask': 'WINTER'}"], 'wrongly_passed': 0}
