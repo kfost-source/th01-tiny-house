@@ -142,3 +142,4 @@ unit_needed,bus,CLM,PWR,yes/no,,1,counts as no
 feed_permit,contact,GDN,unit between the loop level sensors and the dosing machine (food design),yes/no,,1,"no feeding: the unit says ""loops full"" and raises an alarm"
 unit_on_b,sensor,changeover of the room unit,PWR,yes/no,,1,counts as on half B
 hob_ok,relay,PWR,hob contactor,yes/no,,,hob off
+resting,bus,WTR,PNL,list of zones,,10,no zone rests

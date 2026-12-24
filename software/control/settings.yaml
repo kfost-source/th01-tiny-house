@@ -4,6 +4,7 @@
 lockout_trips: 3         # this many watchdog trips in lockout_s and the relay stays off until a person resets it
 lockout_s: 600
 watchdog_s: 2            # a controller that misses this loses its outputs; they fall to the hard-wired default
+seen_s: 43200           # "seen" keeps the chirp of an alarm off this long. Danger cannot be silenced
 stale_s: 10              # a bus value older than this is treated as missing
 leak:
   flow_l_min: 0.5        # SOURCED, SYS-009
@@ -53,8 +54,8 @@ power:                   # state of charge at which each stage of shedding start
   hot_tank_idle_s: 86400
   heat_pump_hard_c: 30   # outdoors above this the water heater waits while the room unit runs
   warn_hours: 36         # call for outside power this long before the normal floor is reached
-  relay_opens_s: 60
-  relay_opens_v: 49.6    # hard-wired low-voltage relay for everything that can be shed
+  relay_opens_s: 180
+  relay_opens_v: 49.6    # hard-wired relay of each half: drops lamps, garden unit, dehumidifier, water heater, hob, kitchen sockets and hood. ASSUMED, electrical design
   relay_closes_v: 53.0
 climate:
   smoke_stop_s: 1800     # the backup heater may start again this long after smoke has cleared. The fans stay off until a person resets them at the house, after it has cleared: waits for a fire engineer

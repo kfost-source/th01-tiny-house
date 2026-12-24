@@ -104,7 +104,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## New weight limit and Gate 1 close-out (job 6, 2026-12-24)
 
-- **Result:** go, with conditions; the 10% weight test is not met. 63 requirements (18 top-level, 45 safety and legal), each with a pass limit, proof and owner. 59 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 19 are not met.
+- **Result:** go, with conditions; the 10% weight test is not met. 63 requirements (18 top-level, 45 safety and legal), each with a pass limit, proof and owner. 61 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 19 are not met.
 - **Law above 10,000 lb:** no federal commercial licence for private trips, but some states want a special one (California above 10,000 lb). A rear guard and reflective tape come in, unless the house counts as living quarters. A bumper hitch stops at about 10,000 lb with the present 1,100 lb limit. A gooseneck needs a heavier truck.
 - **Files:** `reports/gate-1/closing.md`, `decisions/DEC-019.md`, `requirements/`, `safety/`, `reports/gate-1/legal-path.md`, `tests/test_requirements.py`.
 - **Checked:** by a separate reviewer, 15 findings, acted on. A second check of the corrections and the gooseneck values made 8 more, also acted on.
@@ -249,3 +249,14 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** no joint built or tested, the glazed wall in 3D, ageing of glue and foam, most conductivities of window parts.
 - **Checked:** by a separate reviewer, 10 findings, acted on or stated. The corrections were tested, not reviewed again.
 - **Files:** `reports/gate-1/shell-joints.md`, `decisions/DEC-027.md`, `sim/shell-joints/`, `tests/test_shell_joints.py`.
+
+## Control system (2026-12-24, DEC-025)
+
+- **Result:** three layers: hard-wired safety, six small controllers, a home server that may only ask for four modes. The logic runs against a simulated house. @@STATUS@@
+- **Not met:** SYS-009 for a hidden leak behind a running tap (stopped at 25 litres or 5 minutes) and for the drinking tank itself; SYS-003 in deep cold on 5 L of diesel. Wrong truck figures can light READY.
+- **Open for a fire engineer:** when fans and room unit may start again after smoke; smoke and carbon monoxide together (now: smoke wins, fans off).
+- **New hazards:** HZ-60 no heat below -25 °C after a carbon monoxide alarm or a failed diesel heater; HZ-61 one controller hiding an alarm.
+- **Files:** `reports/gate-1/controls.md`, `decisions/DEC-025.md`, `software/control/`, `sim/controls/`, `tests/test_controls.py`.
+- **Checked:** by a separate reviewer, 12, 8 and 8 findings, acted on except the one for the fire engineer. @@FOURTH@@
+- **Unproven:** everything is SIMULATED in a simple model; no part is chosen, bought or built. The control parts need about 21 W, more than the 12 W planned (ASSUMED).
+- **Next:** the last step under the strict saver (186 W), one night of electric heat at the bed, pipe trays to floor strips, then a bench test with real boards.

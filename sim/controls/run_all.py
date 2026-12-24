@@ -85,6 +85,7 @@ DEMANDS = {
     "washing up, waste tank nearly full": (900, 2, ev(tap={"kitchen": True}, level={"waste": .92}), {}),
     "shower, grey tank nearly full": (900, 2, ev(tap={"bath": True}, level={"grey": .95}), {}),
     "smoke": (400, 1, ev(smoke=True), {}),
+    "smoke and carbon monoxide together": (900, 2, ev(smoke=True, co=True), dict(t_out=0, t_room=9.0)),
     "battery gas": (400, 1, ev(gas=True), {}),
     "carbon monoxide, burner on": (600, 1, ev(co=True), dict(t_out=-20, t_room=7.0)),
     "hood on, room cold": (900, 2, ev(win={"desk": True}, btn={"hood": True}), dict(t_out=-20, t_room=9.0)),

@@ -33,7 +33,7 @@ Who does what, which signals exist, and what each part does in every mode and ev
 | --- | --- | --- | --- |
 | Smoke, heat and CO alarms, linked, own batteries | People | Siren | yes |
 | CO alarm relay, **latching, with a reset of its own** | Stop loop of the backup heater | Heater stops through its own cool-down; its power is never cut. The general alarm reset does not start it again | yes |
-| Smoke alarm relays, **one with its own timer for each fan and the room unit** | Both fresh-air fans, room unit | Off for 30 minutes, **once for each alarm** until a person resets it, so a smoke alarm that comes and goes cannot keep the air off. One stuck relay stops one fan only. **A fire engineer must agree** | yes |
+| Smoke alarm relays, **one with its own timer for each fan and the room unit** | Both fresh-air fans, room unit | Fans off until a person resets them at the house, after the smoke has cleared. Room unit off for at least 10 minutes and until it has cleared, then back by itself. One stuck relay stops one machine only. **Open condition: a fire engineer must decide** | yes |
 | Floor strips in six places: kitchen, toilet, bath, garden, dosing tray, pan under the drinking tank and pump; latching relay | Main valve, supply pump, and the other pumps in that zone | Shut and off until a person presses the water reset | yes |
 | **Heat alarm**: a separate bought unit with its own thermometer, battery and phone link | People at home and people who are out | Siren and message at 28 °C, a second, louder sound at 30 °C, and a message when the house loses power, and when the panel or the climate controller opens its contact or dies | yes; no unit chosen, **no message without phone coverage** |
 | **Carbon dioxide alarm**, separate, own battery | People | At the bed, loud enough to wake people. Sounds at 2,500 ppm there, and when fan 1 gives no air for 60 s: open the hand vent | yes |
@@ -75,7 +75,7 @@ The knob by the door sets the mode. On AUTO the server may ask for one of four. 
 | Energy saver | 17 / 27 °C | 15 L/s | off | on | off | allowed | allowed |
 | Winter | 19 / 26 °C | 15 L/s | a quarter | on | allowed | allowed | allowed |
 | Maintenance | 18 / 26 °C | 15 L/s | half | on | off | allowed | allowed |
-| Emergency | 12 °C, no cooling | 15 L/s; none for 30 min after smoke | off | off | off | off | off |
+| Emergency | 17 / 27 °C | 15 L/s, both fans at full for carbon monoxide; none after smoke until a person resets | off | off | off | off | off |
 
 - **Maintenance:** the part being worked on is locked out by hand with its own isolating switch or valve and a padlock. Software lockout does not count.
 - **Emergency** starts by itself on smoke, CO, battery gas or the red button. It ends only when the alarm is quiet and a person presses reset. Heat stays at 12 °C, because a false alarm in an empty house in winter must not freeze it.
@@ -93,17 +93,23 @@ What stays to the end takes 113 W: 46 on half A, 67 on half B with the refrigera
 **Hot weather.** Rooms can pass 30 °C about 15 minutes after the cooling stops (climate study, hard case at noon, provisional). So there are two alarms, and cooling works from 27 °C at the latest, so that a healthy house sets off neither.
 
 1. **First alarm:** cooling lost in the hot season, or any room over 28 °C in any season. Children, older, ill or pregnant people and pets leave. Open the garden doors, start the doorway fan; the lamps go off. People who are out get the message in the same moment, because a pet alone cannot leave.
-2. **Second, louder alarm at 30 °C:** everyone leaves now. Everyone also leaves if the cooling is not back in 30 minutes. That is our own choice, not a medical rule. It can be made shorter, not longer.
+2. **Second, louder alarm at 30 °C:** everyone leaves now. Everyone also leaves if the cooling is not back in 30 minutes and rooms are over 26 °C or it is warmer outdoors than in. That is our own choice, not a medical rule. It can be made shorter, not longer.
 
 "Hot season" means over 25 °C outdoors at any time in the last 7 days, our own definition. Not knowing counts as hot. A unit that the battery plan has switched off counts as lost, unless rooms are under 26 °C and it is under 24 °C outdoors.
 
-**Outside screens** go down before the heat, from 22 °C outdoors in the hot season, because they help only when already down. They come in above 10 m/s of wind and for the road, and move by hand without power. If they do not go down, the panel asks a person. Both limits are ASSUMED and adjustable.
+**Outside screens** go down before the heat, from 22 °C outdoors in the hot season, because they help only when already down. The garden window's screen stays up for the plants and comes down with the first alarm. All come in above 10 m/s of wind and for the road, and move by hand without power. If they do not go down, the panel asks a person. The limits are adjustable.
 
-A battery half that will not carry another hot day is told ahead, from its real charge, load and sun.
+A battery that will not carry the coming hot hours is told ahead. The rule counts the load that is coming (1.2 kW from 9 to 22 h, electrical design, not final), not the small load of a cool morning, less the sun of the last day and hour. In the simulated hottest day the warning came at least 2 hours before the cooling stopped.
 
-**A false smoke or CO alarm** must not cook or freeze the house. Smoke stops both fans for 30 minutes and the room unit for 10, once for each alarm; then heating and cooling go on, although the alarm stays until a person resets it. The backup heater stays off until then. A broken alarm wire is told, here and by message, but starts no Emergency.
+**Smoke and carbon monoxide act differently.** Smoke stops both fans and the room unit. Carbon monoxide stops the backup heater and runs both fans at full, by relay too. A false alarm must not cook or freeze the house, so once smoke has cleared the room unit goes on by itself, and the backup heater may start 30 minutes later. The fans wait for a person, and the alarm at the bed sounds until then. After carbon monoxide the heater waits for a person, always. A broken alarm wire is told, here and by message, but starts no Emergency.
 
-**Hot water.** After a day below 50 °C the green lamp at the shower stays dark until the tank has been at 60 °C for half an hour, against Legionella (times ASSUMED).
+**No heat.** If the backup heater is asked for and does not light in 10 minutes, the room unit heats instead, also in the strict saver, and the panel says so. Below 9 °C in the rooms, or when the heater has failed and it is under -24 °C outdoors, the alarm says "no heat, someone must come". The separate alarm does the same at 8 °C without software.
+
+**Hot water.** After a day below 50 °C the green lamp at the shower stays dark until the tank has had enough heat to kill Legionella: about 10 minutes at 60 °C or an hour at 55 °C (kill rates from memory, the water design must check them).
+
+**Three levels of alarm.** Danger is loud and cannot be silenced while its cause lasts; panel, climate, water and power controller each have their own contact to the sounder, so no single one can keep it quiet. Everything else chirps until a person presses "seen", then a lamp stays on. Information, such as a mode somebody chose, is only a lamp.
+
+**Dosing machine.** Two signals. `feed_permit` goes to a small unit between the level sensors and the machine: from 8 to 20 h, and with 33 L free in the waste tank. Without it the machine is told that the loops are full. `doser` is the emergency stop and cuts only the feed pump. If the loops are low and nothing is delivered for 6 hours of permit, the panel says so, because the machine itself can stay silent.
 
 **Garden humidity** follows the cold outside, so that the skylight corner stays dry: 70% down to about 7 °C outdoors, 55% at -10 °C, 46% at -20, 38% at -30. The coil cannot reach much below 53%, so gutters catch the rest below about -15 °C. Numbers from the climate study, not reviewed.
 
@@ -125,7 +131,7 @@ The meters, the tap contacts and the floor strips together find a leak. The wate
 | Flow in a zone whose taps are shut, 0.5 L/min or more | 20 s, panel 30 s |
 | Half a litre in all has passed with every tap shut: slow or pulsing leaks from 0.1 L/min | 5 min at 0.1 L/min |
 | Main meter shows more than the zones together, by 0.4 L/min or 8% | 25 s |
-| One draw lasts too long: 25 litres or 5 minutes, toilet 2; all together 10. A button allows long draws for half an hour, to fill or clean | that long |
+| One draw lasts too long: 25 litres or 5 minutes, toilet 2. A lamp warns at 80%, then that zone alone rests until its tap has been shut. A button allows long draws for half an hour, to fill or clean | that long |
 
 Plus up to 8 s for the valve. **Not found in a minute:** a hidden leak in the same zone as a running tap. **Cannot be shut off:** a leak in the drinking tank itself; its level is compared with the meter, and the panel says to drain it. Draining the tank by hand raises the same alarm, unless the knob is at Travel or Maintenance.
 

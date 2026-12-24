@@ -103,7 +103,7 @@ COMMENT: The inside of the closed garden runs wetter than this test and its fram
 UID: SYS-006
 STATUS: Draft
 OWNER_ROLE: Safety
-HAZARDS: HZ-56
+HAZARDS: HZ-56, HZ-61
 TITLE: Single failure
 STATEMENT: Any single failure shall leave the house safe, with lights, exit, alarms, water shutoff and ventilation working.
 PASS_LIMIT: For every row of the failure analysis, one fault at a time, and after 60 seconds: at least 10 lux on the floor of both ways out for 90 minutes, both exits open by hand, smoke and carbon monoxide alarms sound, the water shuts off, and at least 7.5 L/s of fresh air flows or can be let in by hand. If the fresh air must be let in by hand, an alarm wakes sleepers first. Heat of 16 °C or more in winter and an open, shaded house in summer also stay without anyone's help, for 24 hours, since the house may be empty or hold a pet. The fault itself and the device that answers it count as one line of defence: the house stays safe when that device works, and its hidden failure is found by SAF-41.

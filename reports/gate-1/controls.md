@@ -53,25 +53,59 @@ VT-18, failing on purpose: done in simulation only. The real test needs the real
 
 ## Heat with people or pets inside
 
-- **First alarm** when cooling is lost in the hot season or any room passes 28 °C; children, older, ill or pregnant people and pets leave. **Second, louder alarm at 30 °C;** everyone leaves, also after 30 minutes without cooling (our own choice).
+- **First alarm** when cooling is lost in the hot season or any room passes 28 °C; children, older, ill or pregnant people and pets leave. **Second, louder alarm at 30 °C;** everyone leaves, also after 30 minutes without cooling when rooms are over 26 °C or it is warmer outdoors than in (our own choice).
 - The message to people who are out goes through a separate bought alarm with its own thermometer, battery and phone link. It works with every controller, the server and both battery halves dead (SIMULATED). The first full test showed that a lying panel could keep it quiet, so panel and climate controller now each have a contact to it.
 - **Without phone coverage there is no message: then do not leave a pet alone in the heat.**
 - **Its battery:** 12.8 V, 12 Ah is 154 Wh, about 130 usable (ASSUMED 85%). A 12 W siren for 4 hours takes 48. That leaves 82 for 96 hours of watching, so the unit may draw **at most 0.85 W on average** (CALCULATED). Many phone modules draw more when coverage is poor, so 20 Ah is asked for.
-- **A false smoke alarm** used to keep the cooling off until somebody came home. Now the room unit returns after 10 minutes. A fire engineer must agree.
+- **A false smoke alarm** used to keep the cooling off until somebody came home. Now the room unit returns once the smoke has cleared, after 10 minutes at the earliest. The fans wait for a person. A fire engineer must decide both.
 - **At the bed** a separate carbon dioxide alarm with its own battery wakes people, also when fan 1 stops.
 - The heat alarm needs a phone plan, which costs money every month. Not chosen, the owner decides later.
 
 ## What the reviews found
 
-A separate reviewer looked twice. **First: 12 findings,** among them one contact that could stop both fans, a dead controller that stopped charging, and a burner that started again after a CO alarm. **Second: 8 more.** The worst was made by the first repair: a rule for small leaks that shut off the water after a few hand washes. Others: one false battery reading froze a plugged-in house, a hot reading from one probe stopped all charging, and a clock at zero kept READY lit for days. All 20 were acted on or are stated here, and the simulated house can now show each of them. **The last changes (two battery halves, strict saver, heat alarm, garden pump on the road, humidity limit) were tested, not reviewed.**
+A separate reviewer looked three times.
+
+- **First, 12 findings,** among them one contact that could stop both fans, a dead controller that stopped charging, and a burner that started again after a CO alarm.
+- **Second, 8 more.** The worst was made by the first repair: a rule for small leaks that shut off the water after a few hand washes.
+- **Third, 8 more.** In the strict saver the rooms fell to 1 °C at -10 °C outdoors when the diesel heater did not light, without a word. A shower thermometer could order everyone out. The buzzer sounded most of the time for small things. A long shower ended as a "leak" that stayed off.
+
+All were acted on, except when the fans may start again after smoke, which waits for a fire engineer. @@FOURTH@@
 
 Without the panel's second look: @@NOSECOND@@
+
+## Power it needs
+
+First list for the load table, all ASSUMED from typical small boards; no part is chosen.
+
+| What | Half | W, start W | Hours a day |
+| --- | --- | --- | --- |
+| Six controllers with watchdog relays, 2 W each | A and B through diodes, either is enough | 12, 18 | 24 |
+| Held relay coils | the same | 4, 4 | 24 |
+| About 70 sensors and contacts, without the water meters | the same | 4, 4 | 24 |
+| Gateway to the server | A | 1, 1 | 24 |
+| Panel screen, lit; 0.5 W dark | the same as the controllers | 5, 8 | 1 |
+| Loud sounder and chirp | the same, and its own battery | 3, 5 | 0 |
+| Zone valves: open without power, 5 W each while shut | A | 0 to 20, 40 | under 1 |
+| Outside screen motors, 2 x 40 W | B | 80, 160 | 0.05 on hot days |
+| Server and Starlink | A | 45, 90 | 24, strict saver 2 |
+| Separate heat alarm with phone link | own battery | at most 0.85 on average, 12 with siren | 24 |
+| Carbon dioxide alarm at the bed | own battery | 0.3, 3 with siren | 24 |
+| Charger of the alarm battery, 12.8 V and 20 Ah asked for | A, or B when A is gone | 1.5 on average, 15 when empty | 24 |
+
+That is about **21 W all day** without the server, against 12 W in the electrical design. Electrical should check whether the last reserve still lasts.
+
+## Follow-ups
+
+- **A last step under the strict saver** (electrical design: 186 W for heater, fans and lights, drained tanks, from 66% charge). It needs its own mode, a drain check and an early question to the people on board.
+- **One night of electric heat** at the bed when the diesel heater does not light in deep cold.
+- **Leaks:** pipe trays to a floor strip, and a nightly test that holds pressure with everything shut.
+- The refrigerant sensor in the garden, once it has an owner.
 
 ## What this cannot show
 
 - The model is simple: one room temperature, one leak at a time, one fault at a time.
 - The panel's second look uses the same sensors and the same leak rules as the water controller. It guards against a lying controller, not against a lying sensor or a mistake in the rule itself.
-- Filling empty pipes, frost drains, real valve and radio behavior, the garden unit standing in for a lost room unit, and how damp the house gets in the strict saver.
+- The people on board, who may ignore an alarm. Filling empty pipes, frost drains, a single hot or cold room, real valve and radio behavior, the garden unit standing in for a lost room unit, and how damp the house gets in the strict saver.
 - **Stopping both fans on smoke** for 30 minutes is a choice a fire engineer must confirm.
 - READY allows for small sensor errors: 70 L in the tanks instead of 55, or 55 kg over the cap with a drifting cell and a wrong ticket, was still accepted in a test by the reviewer.
 - The Python logic is a model of the real firmware, which must pass the same tests.
@@ -83,7 +117,8 @@ Without the panel's second look: @@NOSECOND@@
 | SYS-003 | Name the strict saver, the diesel heater and enough fuel for it |
 | SYS-009 | "Any leak above 0.5 L/min with the taps of that zone shut, or that reaches a floor strip". Add: a leak in the tank raises an alarm |
 | HZ-14 | Control: heat alarm without software, at once when cooling is lost or at 28 °C, everyone out at 30 °C or after 30 minutes |
-| New hazard | A false smoke or CO alarm keeps heating and cooling off. Control: timed return, message |
+| HZ-60 (new) | A carbon monoxide alarm, or a failed diesel heater, leaves the house without heat below -25 °C, where the room unit stops. Control: message at once, drain the water, leave. Carbon monoxide is never overridden. **Open** |
+| HZ-61 (new) | One lying panel hides warnings. Control: danger sounds from four controllers and from the separate alarms. Small warnings can still be hidden |
 | Shared numbers | Nothing: the logic now takes the hitch limits (17 to 21%, 1,191 kg) from them |
 | Water (DEC-023) | Order: tank, pump, pressure tank, **main valve, main meter**, filter, zones. Sixth floor strip at the toilet. Meter on the shore fill, and its valve on the floor relay |
 | Electrical (DEC-024) | Voltage of each half also to the climate controller; a fault contact and a current relay on the room unit |

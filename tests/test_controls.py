@@ -124,11 +124,50 @@ def test_brief_smoke_does_not_stop_the_burner_for_good():
     h = H.House(t_out=-27, knob="AWAY", people=0, sun_w=lambda now: 1500.).run(60); h.smoke = True; h.run(60); h.smoke = False; h.run(24 * 3600, 60); assert h.starts and h.t_room > 7
 
 
+def test_after_30_minutes_the_hottest_room_counts_and_a_failed_thermometer_as_hot():
+    for f, out in (({}, False), ({"t_room2": 27.5}, True), ({"t_room2": None}, True), ({"t_room1": None}, True)):
+        h = H.House(t_out=30, t_room=22, soc=1.0, sun_w=lambda now: 2000.).run(60); h.t_out = lambda now: 15; h.faults = {"heatpump": "dead", **f}; h.run(3000, 10)
+        assert any("EVERYONE LEAVE" in a for a in h.bus.d["alarms"][0]) == out, (f, h.bus.d["alarms"][0])
+
+
 def test_dead_heat_alarm_is_told_and_no_shower_or_single_sensor_empties_the_house():
     h = H.House(t_out=40, t_room=26, knob="AWAY", people=0, soc=1.0); h.faults = {"heat_alarm": "dead"}; h.run(30); assert any("HEAT ALARM DOES NOT" in a for a in h.bus.d["alarms"][0])
     for k in ("t_room1", "t_room2", "t_room3"):
         h = H.House(t_out=0, t_room=20).run(60); h.faults = {k: 33.0}; h.run(3600, 10); assert not any("EVERYONE" in a for a in h.bus.d["alarms"][0]), k
     h = H.House(t_out=0, t_room=20).run(60); h.faults = {"t_room3": 33.0}; h.run(3600, 10); assert not h.act["danger"] and not h.act["text"]
+
+
+def test_long_garden_refill_rests_and_goes_on_without_shutting_the_house_off():
+    h = H.House().run(30); h.tap["garden"] = True; got = 0
+    for _ in range(1800):
+        h.step(1); got += h.flow["garden"] / 60
+        if got >= 34: h.tap["garden"] = False
+    assert got >= 34 and h.act["water"] and h.bus.d["leak"][0] == ""; h.tap["kitchen"] = True; h.run(10); assert h.flow["kitchen"] > 0
+
+
+def test_smoke_with_carbon_monoxide_stops_the_fans_and_says_leave():
+    h = H.House(t_out=0, t_room=9).run(60); h.smoke = h.co = True; h.run(10); assert h.air1 + h.air2 == 0 and not h.burner and any("EVERYONE LEAVE" in a for a in h.bus.d["alarms"][0])
+
+
+def test_alarm_in_an_empty_house_does_not_burn_its_fuel():
+    h = H.House(t_out=-27, t_room=12, knob="AWAY", people=0, sun_w=lambda now: 1500.).run(60); h.smoke = True; h.run(60); h.smoke = False; warm = []
+    for _ in range(24): h.run(3600, 60); warm.append(h.t_room)
+    assert max(warm) < 14.5, max(warm)
+
+
+def test_broken_wires_are_no_danger_and_seen_lasts():
+    for k in ("ac_ok", "wet_tanks"):
+        h = H.House(t_out=34, t_room=24.8, soc=1.0, sun_w=lambda now: 2000.).run(60); h.faults = {k: None}; h.run(2400, 10); assert h.act["buzzer"] and not h.act["danger"], k
+    h = H.House(t_out=lambda now: 38 if now < 3600 else 14, t_room=23.8, soc=1.0, sun_w=lambda now: 2000.).run(7200, 30); h.faults = {"heatpump": "dead"}; h.run(2400, 10); assert h.act["text"] and not h.act["danger"]
+    h = H.House().run(60); h.faults = {"uv_ok": False}; h.run(5); h.btn["seen"] = True; h.run(2); h.btn = {}; h.faults = {}; h.run(60); h.faults = {"uv_ok": False}; h.run(60); assert not h.act["buzzer"]
+
+
+def test_shower_lamp_goes_dark_when_the_tank_only_touches_50():
+    p = L.Power(); b = L.Bus(); f = lambda t, x: p.step(t, {**pwr(), "hot_tank_t": x}, b)[0]["hot_clean"]
+    for i in range(60): on = f(i * 60, 61.0)
+    assert on
+    for i in range(60, 60 + 3 * 1440, 1): on = f(i * 60, 50.0 if i % 1380 == 0 else 40.0)
+    assert not on
 
 
 def test_three_alarm_levels():
@@ -262,7 +301,10 @@ def test_working_cooling_never_reaches_the_first_alarm():
 
 
 def test_a_stopped_fan_wakes_people_at_once_and_the_bed_alarm_reads_the_bed():
-    h = H.House(t_out=20, hour=23).run(30); assert not h.act["air_alarm"]; h.faults = {"fan1": "dead"}; h.run(90); assert h.act["air_alarm"] and h.bed < 1500
+    h = H.House(t_out=20, hour=23).run(30); assert not h.act["air_alarm"]; h.faults = {"fan1": "dead"}; h.run(120); assert not h.act["air_alarm"] and h.act["buzzer"] and h.air2 > 5, "the other fan runs: a chirp, no siren"
+    for f in ({"fan1": "dead", "fan2": "dead"}, {"fan1": "dead", "relay_air": "dead", "CLM": {"out": {"fan2": 0.0}}}):
+        h = H.House(t_out=20, hour=23).run(30); h.faults = f; h.run(90); assert h.act["air_alarm"] and h.bed < 1500, f
+    h = H.House(t_out=-32, hour=23).run(4 * 3600, 5); assert not h.act["air_alarm"], "fan 1 defrosts every hour, fan 2 carries on"
     h = H.House(t_out=20, hour=23).run(30); h.faults = {"fan1": "dead", "fan2": "dead", "relay_air": "dead"}; h.run(3600, 5); assert h.act["air_alarm"] and h.co2 < 2000 < h.bed
     h = H.House(knob="TRAVEL", people=0).run(300, 5); assert not h.act["air_alarm"]
 
