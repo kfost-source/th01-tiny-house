@@ -1,0 +1,25 @@
+site,month,change,score_change,best_grams_change,electricity_change
+Denver,4,1 kWh/day more electricity,0.001,1.797,0.56
+Denver,4,1 m2 more shelves,0.031,34.964,-0.0
+Denver,4,1 m2 more sun wall,0.0,0.0,0.0
+Denver,4,10 min/day more care,0.003,38.329,0.0
+Denver,4,1 m2 more shelves and 4 min more care,0.04,88.111,0.0
+Denver,4,10% more drying,0.0,0.0,0.0
+Denver,4,12 crops instead of 15,0.002,7.474,0.0
+Denver,4,no 20% cap,0.007,9.144,0.0
+Seattle,4,1 kWh/day more electricity,0.006,13.352,1.0
+Seattle,4,1 m2 more shelves,0.028,30.56,-0.0
+Seattle,4,1 m2 more sun wall,0.0,0.694,-0.0
+Seattle,4,10 min/day more care,0.0,0.0,0.0
+Seattle,4,1 m2 more shelves and 4 min more care,0.029,43.941,0.0
+Seattle,4,10% more drying,0.0,0.0,0.0
+Seattle,4,12 crops instead of 15,0.002,6.118,0.0
+Seattle,4,no 20% cap,0.006,16.656,0.0
+Atlanta,6,1 kWh/day more electricity,0.021,37.785,1.0
+Atlanta,6,1 m2 more shelves,0.0,0.0,0.0
+Atlanta,6,1 m2 more sun wall,0.0,0.0,0.0
+Atlanta,6,10 min/day more care,0.0,0.0,0.0
+Atlanta,6,1 m2 more shelves and 4 min more care,0.0,0.0,0.0
+Atlanta,6,10% more drying,0.0,0.0,0.0
+Atlanta,6,12 crops instead of 15,0.012,16.332,0.0
+Atlanta,6,no 20% cap,0.0,0.0,0.0

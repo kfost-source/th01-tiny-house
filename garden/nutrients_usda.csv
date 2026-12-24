@@ -1,0 +1,27 @@
+food,fdc_id,usda_name,kcal,protein_g,fiber_g,vit_a_ug,vit_c_mg,vit_k_ug,folate_ug,vit_e_mg,vit_b6_mg,potassium_mg,magnesium_mg,calcium_mg,iron_mg,zinc_mg,water_g
+lettuce,169249,"Lettuce, green leaf, raw",15,1.36,1.3,370,9.2,126.3,38,0.22,0.09,194,13,36,0.86,0.18,94.98
+kale,168421,"Kale, raw",35,2.92,4.1,241,93.4,389.6,62,0.66,0.147,348,33,254,1.6,0.39,89.63
+chard,169991,"Chard, swiss, raw",19,1.8,1.6,306,30,830,14,1.89,0.099,379,81,51,1.8,0.36,92.66
+spinach,168462,"Spinach, raw",23,2.86,2.2,469,28.1,482.9,194,2.03,0.195,558,79,99,2.71,0.53,91.4
+basil,172232,"Basil, fresh",23,3.15,1.6,264,18,414.8,68,0.8,0.155,295,64,177,3.17,0.81,92.06
+parsley,170416,"Parsley, fresh",36,2.97,3.3,421,133,1640,152,0.75,0.09,554,50,138,6.2,1.07,87.71
+radish,169276,"Radishes, raw",16,0.68,1.6,0,14.8,1.3,25,0,0.071,233,10,25,0.34,0.28,95.27
+baby_carrot,168568,"Carrots, baby, raw",35,0.64,2.9,690,2.6,9.4,27,,0.105,237,10,32,0.89,0.17,90.35
+beet_root,169145,"Beets, raw",43,1.61,2.8,2,4.9,0.2,109,0.04,0.067,325,23,16,0.8,0.35,87.58
+beet_greens,170375,"Beet greens, raw",22,2.2,3.7,316,30,400,15,1.5,0.106,762,70,117,2.57,0.38,91.02
+green_onion,170005,"Onions, spring or scallions (includes tops and bulb), raw",32,1.83,2.6,50,18.8,207,64,0.55,0.061,276,20,72,1.48,0.39,89.83
+pea,170419,"Peas, green, raw",81,5.42,5.7,38,40,24.8,65,0.13,0.169,244,33,25,1.47,1.24,78.86
+edible_pod_pea,170010,"Peas, edible-podded, raw",42,2.8,2.6,54,60,25,42,0.39,0.16,200,24,43,2.08,0.27,88.89
+tomato,170457,"Tomatoes, red, ripe, raw, year round average",18,0.88,1.2,42,13.7,7.9,15,0.54,0.08,237,11,10,0.27,0.17,94.52
+pepper,170108,"Peppers, sweet, red, raw",26,0.99,2.1,157,127.7,4.9,46,1.58,0.291,211,12,7,0.43,0.25,92.21
+cucumber,168409,"Cucumber, with peel, raw",15,0.65,0.5,5,2.8,16.4,7,0.03,0.04,147,13,16,0.28,0.2,95.23
+green_bean,169961,"Beans, snap, green, raw",31,1.83,2.7,35,12.2,43,33,0.41,0.141,211,25,37,1.03,0.24,90.32
+strawberry,167762,"Strawberries, raw",32,0.67,2,1,58.8,2.2,24,0.29,0.047,153,13,16,0.41,0.14,90.95
+potato,170026,"Potatoes, flesh and skin, raw",77,2.05,2.1,0,19.7,2,15,0.01,0.298,425,23,12,0.81,0.3,79.25
+sweet_potato,168482,"Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",86,1.57,3,709,2.4,1.8,11,0.26,0.209,337,25,30,0.61,0.3,77.28
+sweet_potato_leaf,169303,"Sweet potato leaves, raw",42,2.49,5.3,189,11,302.2,1,,0.19,508,70,78,0.97,,86.81
+oyster_mushroom,168580,"Mushrooms, oyster, raw",33,3.31,2.3,2,0,0,38,0,0.11,420,18,3,1.33,0.77,89.18
+radish_sprout,170095,"Radish seeds, sprouted, raw",43,3.81,,20,28.9,,95,,0.285,86,44,51,0.86,0.56,90.07
+pea_shoot,170422,"Peas, mature seeds, sprouted, raw",124,8.8,,,10.4,,144,,0.265,381,56,36,2.26,1.05,62.27
+lentil_sprout,168427,"Lentils, sprouted, raw",106,8.96,,2,16.5,,100,,0.19,322,37,25,3.21,1.51,67.34
+mung_sprout,169957,"Mung beans, mature seeds, sprouted, raw",30,3.04,1.8,1,13.2,33,61,0.1,0.088,149,21,13,0.91,0.41,90.4

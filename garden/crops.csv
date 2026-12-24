@@ -1,0 +1,21 @@
+crop,zone,group,foods,dry_low,dry_exp,dry_high,yield_low,yield_exp,yield_high,light_min,light_plan,light_max,labor_min_m2_day,basis
+lettuce,shelves,leaves,lettuce:1,0.27,0.42,0.6,5.38,8.37,11.95,10,14,17,4,"NASA chamber 0.42 g edible dry matter per mol for lettuce; low allows 35% loss, high is a good vertical farm"
+kale,shelves,leaves,kale:1,0.27,0.42,0.6,2.6,4.05,5.79,12,14,20,3,"NASA chamber 0.42 g edible dry matter per mol for lettuce; low allows 35% loss, high is a good vertical farm"
+chard,shelves,leaves,chard:1,0.27,0.42,0.6,3.68,5.72,8.17,12,14,18,3,"NASA chamber 0.42 g edible dry matter per mol for lettuce; low allows 35% loss, high is a good vertical farm"
+spinach,shelves,leaves,spinach:1,0.27,0.42,0.6,3.14,4.88,6.98,10,14,17,4,"NASA chamber 0.42 g edible dry matter per mol for lettuce; low allows 35% loss, high is a good vertical farm"
+basil,shelves,herbs,basil:1,0.27,0.42,0.6,3.4,5.29,7.56,12,14,18,4,"NASA chamber 0.42 g edible dry matter per mol for lettuce; low allows 35% loss, high is a good vertical farm"
+parsley,shelves,herbs,parsley:1,0.27,0.42,0.6,2.2,3.42,4.88,10,14,17,3,"NASA chamber 0.42 g edible dry matter per mol for lettuce; low allows 35% loss, high is a good vertical farm"
+green_onion,shelves,leaves,green_onion:1,0.27,0.42,0.6,2.65,4.13,5.9,12,14,18,3,"NASA chamber 0.42 g edible dry matter per mol for lettuce; low allows 35% loss, high is a good vertical farm"
+radish,shelves,roots,radish:1,0.15,0.25,0.4,3.17,5.29,8.46,12,14,18,5,below lettuce because part of the plant is not eaten
+baby_carrot,shelves,roots,baby_carrot:1,0.2,0.33,0.45,2.07,3.42,4.66,14,14,20,3,below lettuce because part of the plant is not eaten
+beet,shelves,roots,beet_root:0.5;beet_greens:0.5,0.27,0.42,0.55,2.52,3.93,5.14,14,14,20,3,below lettuce because part of the plant is not eaten
+bush_pea,shelves,legumes,edible_pod_pea:1,0.1,0.16,0.22,0.9,1.44,1.98,14,14,20,4,NASA chamber soybean 0.16 g per mol
+tomato,sun_wall,fruiting,tomato:1,0.14,0.21,0.27,2.55,3.83,4.93,15,20,30,6,NASA chamber tomato 0.25 g per mol with 15% loss
+pepper,sun_wall,fruiting,pepper:1,0.14,0.21,0.27,1.8,2.7,3.47,15,20,30,5,NASA chamber tomato 0.25 g per mol with 15% loss
+cucumber,sun_wall,fruiting,cucumber:1,0.14,0.21,0.3,2.94,4.4,6.29,15,20,28,6,NASA chamber tomato 0.25 g per mol with 15% loss
+climbing_bean,sun_wall,legumes,green_bean:1,0.1,0.16,0.22,1.03,1.65,2.27,15,20,25,5,NASA chamber soybean 0.16 g per mol
+strawberry,sun_wall,fruiting,strawberry:1,0.08,0.15,0.22,0.88,1.66,2.43,12,20,20,6,tomato light use less a longer young phase
+potato,root_trays,roots,potato:1,0.22,0.33,0.44,1.06,1.59,2.12,18,25,35,2,NASA chamber potato 0.44 g per mol with 25% loss; the low value is the 50% loss in the brief
+sweet_potato,root_trays,roots,sweet_potato:0.45;sweet_potato_leaf:0.55,0.2,0.33,0.44,1.14,1.89,2.52,18,25,35,3,NASA chamber potato 0.44 g per mol with 25% loss; the low value is the 50% loss in the brief
+pea_shoot,microgreens,microgreens,edible_pod_pea:1,,,,14,18,22,6,10,12,12,brief 70 to 110 g/day on 0.5 m2 at 10 mol; mostly seed reserves; nutrients of pods used as stand-in
+radish_microgreen,microgreens,microgreens,radish_sprout:1,,,,14,18,22,6,10,12,12,as pea shoot

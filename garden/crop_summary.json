@@ -1,0 +1,239 @@
+{
+ "denver_april": {
+  "nutrition": {
+   "score": 0.37598719522421525,
+   "grams": 555.9193482664556,
+   "crops": 15,
+   "area": 5.566666666666667,
+   "mol": 134.75718795463297,
+   "lamp_kwh": 12.584823775128559,
+   "dry_kwh": 0.0,
+   "machine_l": 0.0,
+   "water_lost_l": 22.908721952287607,
+   "heat_cool_kwh": 3.748556041385202,
+   "left_kwh": 16.333379816513762,
+   "vapor": 26.908721952287607,
+   "care_min": 30.000000000000007,
+   "full": "energy + care time + area shelves + area root_trays + area microgreens",
+   "cover": {
+    "kcal": 0.044,
+    "protein_g": 0.14,
+    "fiber_g": 0.183,
+    "vit_a_ug": 0.676,
+    "vit_c_mg": 1.195,
+    "vit_k_ug": 4.341,
+    "folate_ug": 0.487,
+    "vit_e_mg": 0.131,
+    "vit_b6_mg": 0.412,
+    "potassium_mg": 0.31,
+    "magnesium_mg": 0.297,
+    "calcium_mg": 0.143,
+    "iron_mg": 0.304,
+    "zinc_mg": 0.138
+   },
+   "mix": {
+    "lettuce": {
+     "m2": 0.1,
+     "mol": 1.7,
+     "g": 13
+    },
+    "kale": {
+     "m2": 0.1,
+     "mol": 2.0,
+     "g": 7
+    },
+    "chard": {
+     "m2": 0.1,
+     "mol": 1.8,
+     "g": 9
+    },
+    "spinach": {
+     "m2": 1.2,
+     "mol": 20.4,
+     "g": 91
+    },
+    "basil": {
+     "m2": 0.4,
+     "mol": 7.2,
+     "g": 34
+    },
+    "parsley": {
+     "m2": 0.1,
+     "mol": 1.7,
+     "g": 5
+    },
+    "tomato": {
+     "m2": 0.17,
+     "mol": 4.5,
+     "g": 15
+    },
+    "pepper": {
+     "m2": 1.2,
+     "mol": 36.0,
+     "g": 81
+    },
+    "cucumber": {
+     "m2": 0.1,
+     "mol": 2.0,
+     "g": 9
+    },
+    "climbing_bean": {
+     "m2": 0.1,
+     "mol": 2.0,
+     "g": 3
+    },
+    "potato": {
+     "m2": 0.3,
+     "mol": 7.5,
+     "g": 12
+    },
+    "sweet_potato": {
+     "m2": 1.2,
+     "mol": 42.0,
+     "g": 68
+    },
+    "pea_shoot": {
+     "m2": 0.1,
+     "mol": 1.2,
+     "g": 20
+    },
+    "radish_microgreen": {
+     "m2": 0.4,
+     "mol": 4.8,
+     "g": 79
+    }
+   }
+  },
+  "grams": {
+   "score": 0.2975535037762242,
+   "grams": 658.7138742892056,
+   "crops": 15,
+   "area": 5.498664172722516,
+   "mol": 134.74990647709438,
+   "lamp_kwh": 12.585796954723337,
+   "dry_kwh": 0.0,
+   "machine_l": 0.0,
+   "water_lost_l": 22.907484101106046,
+   "heat_cool_kwh": 3.7475828617904234,
+   "left_kwh": 16.333379816513762,
+   "vapor": 26.907484101106046,
+   "care_min": 30.0,
+   "full": "energy + care time + area shelves + area microgreens",
+   "cover": {
+    "kcal": 0.044,
+    "protein_g": 0.124,
+    "fiber_g": 0.169,
+    "vit_a_ug": 0.528,
+    "vit_c_mg": 0.71,
+    "vit_k_ug": 3.071,
+    "folate_ug": 0.254,
+    "vit_e_mg": 0.062,
+    "vit_b6_mg": 0.305,
+    "potassium_mg": 0.288,
+    "magnesium_mg": 0.201,
+    "calcium_mg": 0.099,
+    "iron_mg": 0.264,
+    "zinc_mg": 0.118
+   },
+   "mix": {
+    "lettuce": {
+     "m2": 1.2,
+     "mol": 20.4,
+     "g": 156
+    },
+    "kale": {
+     "m2": 0.1,
+     "mol": 2.0,
+     "g": 7
+    },
+    "chard": {
+     "m2": 0.4,
+     "mol": 7.2,
+     "g": 37
+    },
+    "basil": {
+     "m2": 0.1,
+     "mol": 1.8,
+     "g": 8
+    },
+    "green_onion": {
+     "m2": 0.1,
+     "mol": 1.8,
+     "g": 7
+    },
+    "beet": {
+     "m2": 0.1,
+     "mol": 2.0,
+     "g": 7
+    },
+    "tomato": {
+     "m2": 0.3,
+     "mol": 9.0,
+     "g": 29
+    },
+    "pepper": {
+     "m2": 0.1,
+     "mol": 3.0,
+     "g": 7
+    },
+    "cucumber": {
+     "m2": 1.2,
+     "mol": 33.6,
+     "g": 127
+    },
+    "climbing_bean": {
+     "m2": 0.1,
+     "mol": 2.5,
+     "g": 4
+    },
+    "potato": {
+     "m2": 1.2,
+     "mol": 41.9,
+     "g": 57
+    },
+    "sweet_potato": {
+     "m2": 0.1,
+     "mol": 3.5,
+     "g": 6
+    },
+    "pea_shoot": {
+     "m2": 0.4,
+     "mol": 4.8,
+     "g": 79
+    },
+    "radish_microgreen": {
+     "m2": 0.1,
+     "mol": 1.2,
+     "g": 20
+    }
+   }
+  }
+ },
+ "spread": {
+  "nutrition": {
+   "p10": 500,
+   "p50": 565,
+   "p90": 629,
+   "chance_800": 0.0
+  },
+  "grams": {
+   "p10": 591,
+   "p50": 670,
+   "p90": 753,
+   "chance_800": 0.02
+  }
+ },
+ "hand_check": {
+  "lettuce_2m2_14mol_g": [
+   151,
+   234,
+   335
+  ],
+  "brief": [
+   330,
+   575
+  ],
+  "lamp_kwh": 3.09,
+  "tomato_kg_m2_year_at_20mol": 28.0
+ }
+}

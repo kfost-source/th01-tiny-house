@@ -13,6 +13,6 @@ Likelihood and harm run from 1 to 5 and are ASSUMED. Ranked by their product.
 | 7 | Waste storage and drinking water run out within 3 to 4 days | 4 | 3 | 12 | Size all tanks together, legal discharge study | Water |
 | 8 | Battery fire in a small sleeping space | 2 | 5 | 10 | Listed modules, outside-vented bay, fire barrier | Electrical, safety |
 | 9 | Trailer sway from water or cargo in the wrong place | 2 | 5 | 10 | Sway model before layout freeze | Chassis |
-| 10 | Food falls short of the crop model | 4 | 2 | 8 | Grow trial | Crop scientist |
+| 10 | Food falls short of the 800 g/day target | 5 | 2 | 10 | Grow trial; decide on more shelf area | Crop scientist |
 
-Watched below the top ten: greywater reuse not allowed in some states; large glass breaking on the road; acid spill from the dosing bay.
+Watched below the top ten: the parked house tipping in strong wind (about 30 m/s by hand sum when empty, so ground tie-downs are needed); loose panels blowing away; greywater reuse not allowed in some states; large glass breaking on the road; acid spill from the dosing bay.

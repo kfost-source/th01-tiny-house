@@ -1,0 +1,271 @@
+site,turned_deg,layout,plants,shades,hours_75pct_lit,floor_lit_half_the_time,winter_hours_75pct_lit,median_lux,darkest_spot_median_lux,hours_over_3000lux_any
+Denver,0,A block of vines,True,open,0.957,1.0,0.921,4279.773,702.062,0.804
+Denver,0,A block of vines,True,managed shades,0.957,1.0,0.921,3169.763,494.796,0.803
+Denver,0,A block of vines,True,"open, no skylight",0.927,1.0,0.882,3056.96,341.737,0.75
+Denver,0,A block of vines,True,"managed shades, no skylight",0.927,0.967,0.882,2441.254,210.73,0.715
+Denver,0,A block of vines,True,"open, front and far windows only",0.399,0.616,0.167,430.786,48.694,0.35
+Denver,0,A block of vines,False,open,0.978,1.0,0.966,6289.713,2491.222,0.832
+Denver,0,A block of vines,False,managed shades,0.978,1.0,0.966,4413.756,1468.168,0.832
+Denver,0,A block of vines,False,"open, no skylight",0.955,1.0,0.925,4343.411,1534.638,0.798
+Denver,0,A block of vines,False,"managed shades, no skylight",0.955,1.0,0.925,3211.699,967.533,0.785
+Denver,0,A block of vines,False,"open, front and far windows only",0.607,0.914,0.423,603.557,247.926,0.359
+Denver,0,B low hedge,True,open,0.955,1.0,0.919,4592.495,720.365,0.795
+Denver,0,B low hedge,True,managed shades,0.955,1.0,0.919,3050.183,505.232,0.79
+Denver,0,B low hedge,True,"open, no skylight",0.92,1.0,0.874,3095.332,302.508,0.735
+Denver,0,B low hedge,True,"managed shades, no skylight",0.92,0.965,0.874,2234.693,188.555,0.699
+Denver,0,B low hedge,True,"open, front and far windows only",0.328,0.592,0.123,559.966,45.941,0.361
+Denver,0,B low hedge,False,open,0.983,1.0,0.979,6403.296,2912.32,0.828
+Denver,0,B low hedge,False,managed shades,0.983,1.0,0.979,4407.961,1593.418,0.828
+Denver,0,B low hedge,False,"open, no skylight",0.963,1.0,0.941,4392.047,1839.43,0.788
+Denver,0,B low hedge,False,"managed shades, no skylight",0.963,1.0,0.941,3252.636,1109.885,0.775
+Denver,0,B low hedge,False,"open, front and far windows only",0.588,0.908,0.406,703.968,246.4,0.367
+Denver,0,"C block of vines, roof strip",True,open,0.95,1.0,0.912,3967.074,816.414,0.777
+Denver,0,"C block of vines, roof strip",True,managed shades,0.95,1.0,0.912,2718.078,469.125,0.746
+Denver,0,"C block of vines, roof strip",True,"open, no skylight",0.941,1.0,0.898,3274.856,597.869,0.754
+Denver,0,"C block of vines, roof strip",True,"managed shades, no skylight",0.941,1.0,0.898,2418.327,371.081,0.719
+Denver,0,"C block of vines, roof strip",True,"open, front and far windows only",0.554,0.825,0.315,494.909,90.708,0.25
+Denver,0,"C block of vines, roof strip",False,open,0.964,1.0,0.941,5526.884,2056.205,0.819
+Denver,0,"C block of vines, roof strip",False,managed shades,0.964,1.0,0.941,3620.771,1227.328,0.809
+Denver,0,"C block of vines, roof strip",False,"open, no skylight",0.957,1.0,0.929,4650.072,1684.865,0.8
+Denver,0,"C block of vines, roof strip",False,"managed shades, no skylight",0.957,1.0,0.929,3203.303,1046.905,0.789
+Denver,0,"C block of vines, roof strip",False,"open, front and far windows only",0.667,0.958,0.501,575.368,257.907,0.299
+Denver,90,A block of vines,True,open,0.952,1.0,0.901,3975.069,489.874,0.818
+Denver,90,A block of vines,True,managed shades,0.952,1.0,0.901,3009.303,328.464,0.816
+Denver,90,A block of vines,True,"open, no skylight",0.923,0.98,0.858,2507.239,274.84,0.745
+Denver,90,A block of vines,True,"managed shades, no skylight",0.923,0.967,0.858,2054.833,192.591,0.704
+Denver,90,A block of vines,True,"open, front and far windows only",0.315,0.57,0.11,402.013,40.556,0.316
+Denver,90,A block of vines,False,open,0.972,1.0,0.938,5280.875,1633.58,0.85
+Denver,90,A block of vines,False,managed shades,0.972,1.0,0.938,3958.101,1059.884,0.85
+Denver,90,A block of vines,False,"open, no skylight",0.951,1.0,0.9,3489.001,1065.987,0.82
+Denver,90,A block of vines,False,"managed shades, no skylight",0.951,1.0,0.9,2743.576,755.565,0.779
+Denver,90,A block of vines,False,"open, front and far windows only",0.546,0.815,0.378,556.953,225.532,0.327
+Denver,90,B low hedge,True,open,0.95,1.0,0.896,3812.116,437.152,0.804
+Denver,90,B low hedge,True,managed shades,0.95,0.993,0.896,2842.071,298.793,0.799
+Denver,90,B low hedge,True,"open, no skylight",0.918,0.965,0.854,2280.761,235.484,0.738
+Denver,90,B low hedge,True,"managed shades, no skylight",0.918,0.965,0.854,1811.949,171.157,0.696
+Denver,90,B low hedge,True,"open, front and far windows only",0.257,0.577,0.088,533.353,39.735,0.329
+Denver,90,B low hedge,False,open,0.98,1.0,0.96,5207.992,1792.545,0.844
+Denver,90,B low hedge,False,managed shades,0.98,1.0,0.96,3875.51,1167.925,0.844
+Denver,90,B low hedge,False,"open, no skylight",0.959,1.0,0.914,3189.685,1205.541,0.813
+Denver,90,B low hedge,False,"managed shades, no skylight",0.959,1.0,0.914,2484.298,825.507,0.771
+Denver,90,B low hedge,False,"open, front and far windows only",0.531,0.761,0.354,663.628,229.278,0.333
+Denver,90,"C block of vines, roof strip",True,open,0.946,1.0,0.891,3287.34,590.487,0.801
+Denver,90,"C block of vines, roof strip",True,managed shades,0.946,1.0,0.891,2491.254,390.421,0.756
+Denver,90,"C block of vines, roof strip",True,"open, no skylight",0.938,1.0,0.88,2599.118,444.794,0.727
+Denver,90,"C block of vines, roof strip",True,"managed shades, no skylight",0.938,1.0,0.88,2048.551,307.179,0.673
+Denver,90,"C block of vines, roof strip",True,"open, front and far windows only",0.488,0.72,0.309,451.209,81.924,0.243
+Denver,90,"C block of vines, roof strip",False,open,0.96,1.0,0.915,4235.425,1453.602,0.838
+Denver,90,"C block of vines, roof strip",False,managed shades,0.96,1.0,0.915,3137.76,947.73,0.811
+Denver,90,"C block of vines, roof strip",False,"open, no skylight",0.952,1.0,0.901,3450.888,1131.985,0.818
+Denver,90,"C block of vines, roof strip",False,"managed shades, no skylight",0.952,1.0,0.901,2674.712,832.144,0.769
+Denver,90,"C block of vines, roof strip",False,"open, front and far windows only",0.601,0.916,0.446,528.583,238.985,0.28
+Denver,180,A block of vines,True,open,0.952,1.0,0.913,3634.997,471.112,0.786
+Denver,180,A block of vines,True,managed shades,0.952,1.0,0.913,2877.81,312.067,0.783
+Denver,180,A block of vines,True,"open, no skylight",0.92,0.967,0.868,2328.303,250.62,0.715
+Denver,180,A block of vines,True,"managed shades, no skylight",0.918,0.967,0.868,1903.479,177.514,0.697
+Denver,180,A block of vines,True,"open, front and far windows only",0.633,0.874,0.591,592.792,53.829,0.618
+Denver,180,A block of vines,False,open,0.971,1.0,0.946,4406.962,1856.705,0.819
+Denver,180,A block of vines,False,managed shades,0.971,1.0,0.946,3477.267,1273.659,0.817
+Denver,180,A block of vines,False,"open, no skylight",0.946,1.0,0.899,3057.322,1111.599,0.779
+Denver,180,A block of vines,False,"managed shades, no skylight",0.946,1.0,0.899,2381.16,810.51,0.758
+Denver,180,A block of vines,False,"open, front and far windows only",0.722,1.0,0.693,850.006,334.304,0.627
+Denver,180,B low hedge,True,open,0.948,1.0,0.904,3276.578,424.833,0.782
+Denver,180,B low hedge,True,managed shades,0.947,0.993,0.904,2628.287,284.687,0.78
+Denver,180,B low hedge,True,"open, no skylight",0.911,0.965,0.855,2192.603,209.852,0.717
+Denver,180,B low hedge,True,"managed shades, no skylight",0.909,0.965,0.855,1725.133,149.688,0.698
+Denver,180,B low hedge,True,"open, front and far windows only",0.596,0.859,0.566,811.579,54.376,0.623
+Denver,180,B low hedge,False,open,0.975,1.0,0.954,4381.028,2023.117,0.818
+Denver,180,B low hedge,False,managed shades,0.975,1.0,0.954,3267.422,1396.344,0.815
+Denver,180,B low hedge,False,"open, no skylight",0.953,1.0,0.911,2939.15,1248.191,0.776
+Denver,180,B low hedge,False,"managed shades, no skylight",0.953,1.0,0.911,2285.915,900.306,0.755
+Denver,180,B low hedge,False,"open, front and far windows only",0.721,1.0,0.69,1019.45,355.688,0.632
+Denver,180,"C block of vines, roof strip",True,open,0.944,1.0,0.899,3100.048,625.387,0.755
+Denver,180,"C block of vines, roof strip",True,managed shades,0.944,1.0,0.899,2400.222,414.642,0.743
+Denver,180,"C block of vines, roof strip",True,"open, no skylight",0.933,1.0,0.884,2505.067,451.421,0.699
+Denver,180,"C block of vines, roof strip",True,"managed shades, no skylight",0.933,1.0,0.884,1959.986,323.75,0.664
+Denver,180,"C block of vines, roof strip",True,"open, front and far windows only",0.706,0.986,0.675,657.425,114.864,0.575
+Denver,180,"C block of vines, roof strip",False,open,0.957,1.0,0.922,3942.315,1552.566,0.799
+Denver,180,"C block of vines, roof strip",False,managed shades,0.957,1.0,0.922,2892.69,1040.451,0.791
+Denver,180,"C block of vines, roof strip",False,"open, no skylight",0.949,1.0,0.905,3262.673,1187.259,0.779
+Denver,180,"C block of vines, roof strip",False,"managed shades, no skylight",0.949,1.0,0.905,2420.113,897.321,0.749
+Denver,180,"C block of vines, roof strip",False,"open, front and far windows only",0.746,1.0,0.711,828.677,374.655,0.6
+Minneapolis,0,A block of vines,True,open,0.944,1.0,0.947,3723.609,623.068,0.752
+Minneapolis,0,A block of vines,True,managed shades,0.944,1.0,0.947,2927.409,442.645,0.752
+Minneapolis,0,A block of vines,True,"open, no skylight",0.902,1.0,0.9,2742.976,320.443,0.695
+Minneapolis,0,A block of vines,True,"managed shades, no skylight",0.902,0.967,0.9,2292.863,196.124,0.681
+Minneapolis,0,A block of vines,True,"open, front and far windows only",0.327,0.563,0.087,379.421,41.999,0.308
+Minneapolis,0,A block of vines,False,open,0.963,1.0,0.968,5537.635,2045.2,0.79
+Minneapolis,0,A block of vines,False,managed shades,0.963,1.0,0.968,3933.597,1321.07,0.789
+Minneapolis,0,A block of vines,False,"open, no skylight",0.939,1.0,0.945,4062.684,1310.008,0.753
+Minneapolis,0,A block of vines,False,"managed shades, no skylight",0.939,1.0,0.945,3047.93,885.477,0.75
+Minneapolis,0,A block of vines,False,"open, front and far windows only",0.49,0.728,0.214,536.408,215.439,0.316
+Minneapolis,0,B low hedge,True,open,0.94,1.0,0.944,3892.209,618.131,0.729
+Minneapolis,0,B low hedge,True,managed shades,0.94,1.0,0.944,2823.434,442.905,0.729
+Minneapolis,0,B low hedge,True,"open, no skylight",0.892,0.986,0.894,2794.328,282.66,0.668
+Minneapolis,0,B low hedge,True,"managed shades, no skylight",0.892,0.965,0.894,2072.205,174.265,0.654
+Minneapolis,0,B low hedge,True,"open, front and far windows only",0.277,0.563,0.073,496.498,40.406,0.318
+Minneapolis,0,B low hedge,False,open,0.968,1.0,0.973,5599.468,2231.167,0.783
+Minneapolis,0,B low hedge,False,managed shades,0.968,1.0,0.973,3956.275,1417.692,0.782
+Minneapolis,0,B low hedge,False,"open, no skylight",0.948,1.0,0.955,4063.841,1513.612,0.743
+Minneapolis,0,B low hedge,False,"managed shades, no skylight",0.948,1.0,0.955,3078.54,985.215,0.739
+Minneapolis,0,B low hedge,False,"open, front and far windows only",0.478,0.704,0.204,626.431,217.669,0.324
+Minneapolis,0,"C block of vines, roof strip",True,open,0.936,1.0,0.938,3471.484,714.894,0.721
+Minneapolis,0,"C block of vines, roof strip",True,managed shades,0.936,1.0,0.938,2538.615,450.065,0.709
+Minneapolis,0,"C block of vines, roof strip",True,"open, no skylight",0.922,1.0,0.922,3001.914,544.154,0.699
+Minneapolis,0,"C block of vines, roof strip",True,"managed shades, no skylight",0.922,1.0,0.922,2252.288,345.904,0.683
+Minneapolis,0,"C block of vines, roof strip",True,"open, front and far windows only",0.444,0.664,0.147,434.33,80.889,0.231
+Minneapolis,0,"C block of vines, roof strip",False,open,0.95,1.0,0.954,4786.543,1698.78,0.771
+Minneapolis,0,"C block of vines, roof strip",False,managed shades,0.95,1.0,0.954,3335.601,1108.675,0.769
+Minneapolis,0,"C block of vines, roof strip",False,"open, no skylight",0.942,1.0,0.948,4280.777,1377.317,0.756
+Minneapolis,0,"C block of vines, roof strip",False,"managed shades, no skylight",0.942,1.0,0.948,2954.93,933.624,0.753
+Minneapolis,0,"C block of vines, roof strip",False,"open, front and far windows only",0.539,0.86,0.274,507.129,225.838,0.271
+Seattle,0,A block of vines,True,open,0.936,1.0,0.912,3402.694,575.245,0.728
+Seattle,0,A block of vines,True,managed shades,0.936,1.0,0.912,2853.852,463.352,0.728
+Seattle,0,A block of vines,True,"open, no skylight",0.893,0.987,0.824,2487.6,297.497,0.67
+Seattle,0,A block of vines,True,"managed shades, no skylight",0.893,0.967,0.824,2188.626,216.959,0.66
+Seattle,0,A block of vines,True,"open, front and far windows only",0.285,0.55,0.017,356.628,40.112,0.274
+Seattle,0,A block of vines,False,open,0.955,1.0,0.947,4962.558,1884.337,0.768
+Seattle,0,A block of vines,False,managed shades,0.955,1.0,0.947,4047.984,1455.0,0.768
+Seattle,0,A block of vines,False,"open, no skylight",0.929,1.0,0.899,3641.537,1273.475,0.726
+Seattle,0,A block of vines,False,"managed shades, no skylight",0.929,1.0,0.899,2982.507,987.031,0.722
+Seattle,0,A block of vines,False,"open, front and far windows only",0.451,0.649,0.1,500.965,205.711,0.281
+Seattle,0,B low hedge,True,open,0.933,1.0,0.91,3500.57,548.707,0.704
+Seattle,0,B low hedge,True,managed shades,0.933,1.0,0.91,2813.053,446.222,0.704
+Seattle,0,B low hedge,True,"open, no skylight",0.883,0.972,0.812,2546.749,267.104,0.641
+Seattle,0,B low hedge,True,"managed shades, no skylight",0.883,0.965,0.812,2122.691,194.872,0.632
+Seattle,0,B low hedge,True,"open, front and far windows only",0.242,0.563,0.015,465.966,38.295,0.285
+Seattle,0,B low hedge,False,open,0.959,1.0,0.955,5049.683,2073.838,0.761
+Seattle,0,B low hedge,False,managed shades,0.959,1.0,0.955,4106.555,1537.663,0.761
+Seattle,0,B low hedge,False,"open, no skylight",0.939,1.0,0.918,3664.997,1445.427,0.715
+Seattle,0,B low hedge,False,"managed shades, no skylight",0.939,1.0,0.918,3022.344,1093.959,0.711
+Seattle,0,B low hedge,False,"open, front and far windows only",0.433,0.655,0.094,587.511,207.641,0.29
+Seattle,0,"C block of vines, roof strip",True,open,0.928,1.0,0.895,3193.43,673.716,0.694
+Seattle,0,"C block of vines, roof strip",True,managed shades,0.928,1.0,0.895,2542.875,472.227,0.682
+Seattle,0,"C block of vines, roof strip",True,"open, no skylight",0.913,1.0,0.862,2732.461,515.045,0.675
+Seattle,0,"C block of vines, roof strip",True,"managed shades, no skylight",0.913,1.0,0.862,2230.876,374.537,0.665
+Seattle,0,"C block of vines, roof strip",True,"open, front and far windows only",0.403,0.629,0.047,406.739,76.784,0.201
+Seattle,0,"C block of vines, roof strip",False,open,0.942,1.0,0.924,4512.089,1612.168,0.752
+Seattle,0,"C block of vines, roof strip",False,managed shades,0.942,1.0,0.924,3385.186,1207.419,0.748
+Seattle,0,"C block of vines, roof strip",False,"open, no skylight",0.932,1.0,0.903,4016.021,1325.735,0.731
+Seattle,0,"C block of vines, roof strip",False,"managed shades, no skylight",0.932,1.0,0.903,3064.178,1022.986,0.727
+Seattle,0,"C block of vines, roof strip",False,"open, front and far windows only",0.507,0.776,0.136,476.099,214.602,0.235
+Seattle,90,A block of vines,True,open,0.933,1.0,0.89,3182.207,401.302,0.713
+Seattle,90,A block of vines,True,managed shades,0.933,1.0,0.89,2604.551,313.876,0.713
+Seattle,90,A block of vines,True,"open, no skylight",0.889,0.967,0.782,2109.11,229.111,0.62
+Seattle,90,A block of vines,True,"managed shades, no skylight",0.889,0.967,0.782,1830.709,175.23,0.596
+Seattle,90,A block of vines,True,"open, front and far windows only",0.168,0.53,0.004,320.853,32.049,0.238
+Seattle,90,A block of vines,False,open,0.955,1.0,0.934,4074.888,1278.505,0.768
+Seattle,90,A block of vines,False,managed shades,0.955,1.0,0.934,3444.239,978.649,0.768
+Seattle,90,A block of vines,False,"open, no skylight",0.927,1.0,0.87,2893.935,839.693,0.718
+Seattle,90,A block of vines,False,"managed shades, no skylight",0.927,1.0,0.87,2466.601,659.131,0.692
+Seattle,90,A block of vines,False,"open, front and far windows only",0.373,0.596,0.057,450.516,175.032,0.24
+Seattle,90,B low hedge,True,open,0.93,1.0,0.883,3037.181,366.786,0.697
+Seattle,90,B low hedge,True,managed shades,0.93,0.993,0.883,2516.04,286.561,0.696
+Seattle,90,B low hedge,True,"open, no skylight",0.877,0.965,0.761,1885.72,199.546,0.608
+Seattle,90,B low hedge,True,"managed shades, no skylight",0.877,0.965,0.761,1637.444,157.876,0.583
+Seattle,90,B low hedge,True,"open, front and far windows only",0.13,0.542,0.003,434.815,32.172,0.244
+Seattle,90,B low hedge,False,open,0.961,1.0,0.949,4125.343,1387.268,0.76
+Seattle,90,B low hedge,False,managed shades,0.961,1.0,0.949,3357.034,1087.809,0.76
+Seattle,90,B low hedge,False,"open, no skylight",0.94,1.0,0.898,2702.467,941.372,0.704
+Seattle,90,B low hedge,False,"managed shades, no skylight",0.94,1.0,0.898,2324.727,744.324,0.68
+Seattle,90,B low hedge,False,"open, front and far windows only",0.36,0.613,0.05,538.159,184.396,0.247
+Seattle,90,"C block of vines, roof strip",True,open,0.924,1.0,0.869,2685.51,480.216,0.675
+Seattle,90,"C block of vines, roof strip",True,managed shades,0.924,1.0,0.869,2249.919,362.237,0.645
+Seattle,90,"C block of vines, roof strip",True,"open, no skylight",0.909,1.0,0.829,2184.057,371.105,0.615
+Seattle,90,"C block of vines, roof strip",True,"managed shades, no skylight",0.909,0.993,0.829,1915.412,287.52,0.584
+Seattle,90,"C block of vines, roof strip",True,"open, front and far windows only",0.319,0.566,0.028,365.021,66.201,0.194
+Seattle,90,"C block of vines, roof strip",False,open,0.941,1.0,0.901,3425.821,1130.073,0.743
+Seattle,90,"C block of vines, roof strip",False,managed shades,0.941,1.0,0.901,2828.411,861.26,0.727
+Seattle,90,"C block of vines, roof strip",False,"open, no skylight",0.93,1.0,0.877,2894.66,894.566,0.718
+Seattle,90,"C block of vines, roof strip",False,"managed shades, no skylight",0.93,1.0,0.877,2461.911,736.799,0.688
+Seattle,90,"C block of vines, roof strip",False,"open, front and far windows only",0.435,0.657,0.085,422.925,188.086,0.216
+Seattle,180,A block of vines,True,open,0.934,1.0,0.898,2912.549,371.528,0.7
+Seattle,180,A block of vines,True,managed shades,0.934,0.993,0.898,2599.266,287.965,0.698
+Seattle,180,A block of vines,True,"open, no skylight",0.88,0.967,0.777,1884.09,205.649,0.607
+Seattle,180,A block of vines,True,"managed shades, no skylight",0.88,0.967,0.777,1662.752,166.723,0.589
+Seattle,180,A block of vines,True,"open, front and far windows only",0.472,0.695,0.208,465.926,43.263,0.505
+Seattle,180,A block of vines,False,open,0.958,1.0,0.932,3501.144,1376.441,0.744
+Seattle,180,A block of vines,False,managed shades,0.958,1.0,0.932,3004.836,1095.745,0.742
+Seattle,180,A block of vines,False,"open, no skylight",0.927,1.0,0.867,2449.789,848.953,0.688
+Seattle,180,A block of vines,False,"managed shades, no skylight",0.927,1.0,0.867,2180.161,702.913,0.664
+Seattle,180,A block of vines,False,"open, front and far windows only",0.598,0.96,0.403,683.683,266.542,0.515
+Seattle,180,B low hedge,True,open,0.93,1.0,0.89,2556.603,341.503,0.697
+Seattle,180,B low hedge,True,managed shades,0.93,0.972,0.89,2226.515,266.941,0.695
+Seattle,180,B low hedge,True,"open, no skylight",0.865,0.965,0.745,1759.111,178.075,0.614
+Seattle,180,B low hedge,True,"managed shades, no skylight",0.864,0.965,0.745,1539.097,139.715,0.596
+Seattle,180,B low hedge,True,"open, front and far windows only",0.445,0.606,0.197,637.368,44.573,0.515
+Seattle,180,B low hedge,False,open,0.964,1.0,0.941,3401.61,1490.204,0.74
+Seattle,180,B low hedge,False,managed shades,0.964,1.0,0.941,2933.448,1196.294,0.738
+Seattle,180,B low hedge,False,"open, no skylight",0.937,1.0,0.888,2394.816,964.411,0.681
+Seattle,180,B low hedge,False,"managed shades, no skylight",0.937,1.0,0.888,2068.254,788.306,0.66
+Seattle,180,B low hedge,False,"open, front and far windows only",0.595,0.958,0.403,805.955,265.162,0.524
+Seattle,180,"C block of vines, roof strip",True,open,0.924,1.0,0.873,2472.801,468.539,0.658
+Seattle,180,"C block of vines, roof strip",True,managed shades,0.924,1.0,0.873,2106.51,385.861,0.649
+Seattle,180,"C block of vines, roof strip",True,"open, no skylight",0.908,1.0,0.844,2070.406,360.501,0.592
+Seattle,180,"C block of vines, roof strip",True,"managed shades, no skylight",0.908,0.993,0.844,1743.32,294.328,0.57
+Seattle,180,"C block of vines, roof strip",True,"open, front and far windows only",0.566,0.895,0.353,518.774,92.699,0.476
+Seattle,180,"C block of vines, roof strip",False,open,0.943,1.0,0.903,3076.405,1190.23,0.722
+Seattle,180,"C block of vines, roof strip",False,managed shades,0.943,1.0,0.903,2537.97,922.474,0.717
+Seattle,180,"C block of vines, roof strip",False,"open, no skylight",0.932,1.0,0.875,2651.146,904.448,0.694
+Seattle,180,"C block of vines, roof strip",False,"managed shades, no skylight",0.932,1.0,0.875,2209.448,753.672,0.66
+Seattle,180,"C block of vines, roof strip",False,"open, front and far windows only",0.636,0.986,0.452,637.62,276.874,0.494
+Phoenix,0,A block of vines,True,open,0.956,1.0,0.959,4243.215,684.269,0.848
+Phoenix,0,A block of vines,True,managed shades,0.955,1.0,0.959,2580.291,408.711,0.826
+Phoenix,0,A block of vines,True,"open, no skylight",0.939,1.0,0.942,2892.621,312.822,0.76
+Phoenix,0,A block of vines,True,"managed shades, no skylight",0.938,0.967,0.942,1979.267,173.178,0.694
+Phoenix,0,A block of vines,True,"open, front and far windows only",0.437,0.675,0.304,437.426,51.135,0.358
+Phoenix,0,A block of vines,False,open,0.971,1.0,0.975,5973.377,2754.563,0.872
+Phoenix,0,A block of vines,False,managed shades,0.971,1.0,0.975,3450.517,1207.513,0.869
+Phoenix,0,A block of vines,False,"open, no skylight",0.954,1.0,0.959,3974.273,1601.759,0.829
+Phoenix,0,A block of vines,False,"managed shades, no skylight",0.954,1.0,0.959,2550.573,882.91,0.78
+Phoenix,0,A block of vines,False,"open, front and far windows only",0.659,0.947,0.512,600.234,250.657,0.365
+Phoenix,0,B low hedge,True,open,0.953,1.0,0.957,4416.487,720.206,0.84
+Phoenix,0,B low hedge,True,managed shades,0.952,1.0,0.957,2597.255,378.431,0.802
+Phoenix,0,B low hedge,True,"open, no skylight",0.935,0.972,0.938,2906.904,285.744,0.751
+Phoenix,0,B low hedge,True,"managed shades, no skylight",0.934,0.965,0.938,1930.019,153.558,0.673
+Phoenix,0,B low hedge,True,"open, front and far windows only",0.371,0.599,0.245,563.499,46.885,0.364
+Phoenix,0,B low hedge,False,open,0.974,1.0,0.98,6020.974,2886.836,0.869
+Phoenix,0,B low hedge,False,managed shades,0.974,1.0,0.98,3524.957,1328.725,0.864
+Phoenix,0,B low hedge,False,"open, no skylight",0.959,1.0,0.964,3950.883,1957.11,0.818
+Phoenix,0,B low hedge,False,"managed shades, no skylight",0.959,1.0,0.964,2620.339,981.975,0.757
+Phoenix,0,B low hedge,False,"open, front and far windows only",0.626,0.93,0.499,702.093,249.288,0.372
+Phoenix,0,"C block of vines, roof strip",True,open,0.953,1.0,0.956,3951.47,905.193,0.82
+Phoenix,0,"C block of vines, roof strip",True,managed shades,0.952,1.0,0.956,2277.777,402.249,0.737
+Phoenix,0,"C block of vines, roof strip",True,"open, no skylight",0.947,1.0,0.949,3119.945,604.372,0.773
+Phoenix,0,"C block of vines, roof strip",True,"managed shades, no skylight",0.945,1.0,0.949,1987.386,306.817,0.695
+Phoenix,0,"C block of vines, roof strip",True,"open, front and far windows only",0.607,0.888,0.432,504.144,92.857,0.25
+Phoenix,0,"C block of vines, roof strip",False,open,0.961,1.0,0.966,5189.326,2188.415,0.859
+Phoenix,0,"C block of vines, roof strip",False,managed shades,0.961,1.0,0.966,2986.002,1047.795,0.816
+Phoenix,0,"C block of vines, roof strip",False,"open, no skylight",0.956,1.0,0.961,4248.807,1742.644,0.832
+Phoenix,0,"C block of vines, roof strip",False,"managed shades, no skylight",0.956,1.0,0.961,2617.926,920.818,0.782
+Phoenix,0,"C block of vines, roof strip",False,"open, front and far windows only",0.719,0.979,0.586,588.575,261.424,0.302
+Atlanta,0,A block of vines,True,open,0.952,1.0,0.961,4179.695,668.407,0.791
+Atlanta,0,A block of vines,True,managed shades,0.952,1.0,0.961,2901.535,454.783,0.787
+Atlanta,0,A block of vines,True,"open, no skylight",0.916,1.0,0.927,2966.367,326.38,0.741
+Atlanta,0,A block of vines,True,"managed shades, no skylight",0.916,0.967,0.927,2180.16,182.081,0.718
+Atlanta,0,A block of vines,True,"open, front and far windows only",0.413,0.616,0.214,433.923,48.138,0.377
+Atlanta,0,A block of vines,False,open,0.97,1.0,0.976,6007.485,2320.772,0.826
+Atlanta,0,A block of vines,False,managed shades,0.97,1.0,0.976,3928.55,1279.846,0.826
+Atlanta,0,A block of vines,False,"open, no skylight",0.945,1.0,0.953,4190.432,1399.469,0.792
+Atlanta,0,A block of vines,False,"managed shades, no skylight",0.945,1.0,0.953,2835.516,832.976,0.784
+Atlanta,0,A block of vines,False,"open, front and far windows only",0.586,0.921,0.407,599.884,245.436,0.387
+Atlanta,0,B low hedge,True,open,0.949,1.0,0.959,4459.564,656.721,0.778
+Atlanta,0,B low hedge,True,managed shades,0.949,1.0,0.959,2785.224,427.027,0.774
+Atlanta,0,B low hedge,True,"open, no skylight",0.909,0.972,0.924,2944.05,282.869,0.729
+Atlanta,0,B low hedge,True,"managed shades, no skylight",0.909,0.965,0.924,2030.153,163.563,0.704
+Atlanta,0,B low hedge,True,"open, front and far windows only",0.346,0.592,0.169,561.498,45.69,0.391
+Atlanta,0,B low hedge,False,open,0.974,1.0,0.979,6056.618,2567.654,0.819
+Atlanta,0,B low hedge,False,managed shades,0.974,1.0,0.979,3934.924,1381.23,0.818
+Atlanta,0,B low hedge,False,"open, no skylight",0.955,1.0,0.961,4197.614,1615.848,0.782
+Atlanta,0,B low hedge,False,"managed shades, no skylight",0.955,1.0,0.961,2889.277,939.229,0.772
+Atlanta,0,B low hedge,False,"open, front and far windows only",0.571,0.88,0.394,703.923,244.426,0.396
+Atlanta,0,"C block of vines, roof strip",True,open,0.944,1.0,0.953,3771.102,811.966,0.769
+Atlanta,0,"C block of vines, roof strip",True,managed shades,0.944,1.0,0.953,2470.379,438.826,0.747
+Atlanta,0,"C block of vines, roof strip",True,"open, no skylight",0.932,1.0,0.94,3121.323,573.108,0.743
+Atlanta,0,"C block of vines, roof strip",True,"managed shades, no skylight",0.932,1.0,0.94,2219.388,327.378,0.712
+Atlanta,0,"C block of vines, roof strip",True,"open, front and far windows only",0.534,0.818,0.31,495.836,90.973,0.282
+Atlanta,0,"C block of vines, roof strip",False,open,0.958,1.0,0.964,5223.343,1875.995,0.808
+Atlanta,0,"C block of vines, roof strip",False,managed shades,0.958,1.0,0.964,3149.444,1062.651,0.804
+Atlanta,0,"C block of vines, roof strip",False,"open, no skylight",0.948,1.0,0.955,4415.367,1476.951,0.795
+Atlanta,0,"C block of vines, roof strip",False,"managed shades, no skylight",0.948,1.0,0.955,2867.299,887.279,0.788
+Atlanta,0,"C block of vines, roof strip",False,"open, front and far windows only",0.632,0.958,0.469,580.391,257.761,0.326

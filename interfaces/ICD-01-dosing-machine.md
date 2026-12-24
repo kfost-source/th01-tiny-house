@@ -47,8 +47,10 @@ Read 2026-12-24 from the public repository `kfost-source/nutrient-dosing-machine
 | Silent at night | 55 dBA target | Daytime only |
 | Crop kits | Built on 30 and 55 gallon drums | Not usable here |
 
+**Owner's choice (DEC-002): this machine is used as it is.** The rows marked "does not fit" are open work, not reasons to change it. For the layout: reserve 1,000 x 610 x 1,080 mm plus access, over the axles, and empty it before towing.
+
 ## Requests for that project (not sent)
 
-1. A small house version, see DEC-002: at most 35 kg dry, 600 x 450 x 700 mm, fixed mounts, 3 g shock, 1 to 5 L batches.
+1. Fixed mounting points and a 3 g road shock case for the 162.5 kg machine, travelling empty.
 2. A read-only data feed for the house network, with a signal timeout.
 3. A hardware limit on dose per day.

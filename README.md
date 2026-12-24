@@ -5,12 +5,15 @@
 
 TH-01 is an open design for one towable, highly automated tiny house for two people. It grows food inside, makes and stores its own electricity, reuses some of its water, and must stay under 10,000 lb (4,536 kg) with everything aboard.
 
-**Current stage:** Gate 0, kickoff. There are requirements, budgets and a list of problems. There is no house design yet.
+**Current stage:** Gate 1, requirements. There are requirements, budgets, a list of problems and first studies. There is no house design yet.
 
 ## What we know so far
 
-- The baseline mass budget adds up to 4,030 kg ready to tow. Our own recalculation gives 4,114 kg, a margin of 9.3%, or 6.1% if the walls use PET foam (CALCULATED from ASSUMED inputs).
-- The planned roof solar does not fit beside the skylight.
+- The first mass budget adds up to 4,030 kg ready to tow. Our own recalculation gives 4,114 kg, a margin of 9.3% (CALCULATED from ASSUMED inputs). The wall study makes it lower, about 8%.
+- The planned 7 kW of solar does not fit. Five roof panels and eight loose ground panels give about 5.6 kW beside the 2 m² skylight.
+- Daylight lights the room easily, even without the skylight. The plants get far less sun than first assumed, so lamps do most of the work.
+- 6 m² of garden gives at most about 660 g of food a day on assumed yields, short of the 800 g target. About 8 m² could reach it in good months, at a cost in mass, drying and power.
+- The owner keeps the full-size dosing machine, so the mass margin is under the 10% goal for now.
 - Hot, humid summers may be as hard as dark winters.
 - One fill of water lasts about 3 days.
 
@@ -26,6 +29,8 @@ The full list is in [restated brief and gaps](reports/gate-0/restated-brief-and-
 | [decisions/](decisions/) | One file per decision |
 | [interfaces/](interfaces/) | How subsystems meet |
 | [safety/](safety/) | Risk register and hazard list |
+| [garden/](garden/) | Crop and nutrient tables, crop optimizer |
+| [sim/](sim/) | Daylight and roof studies |
 | [tests/](tests/) | Tool checks, parameter tests, grow trial plan |
 | [tools/](tools/) | Version lock, privacy check, rebuild script |
 

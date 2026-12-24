@@ -6,7 +6,7 @@
 # Values are the owner's baseline at Gate 0. Where the Gate 0 recalculation disagrees, the baseline
 # stays here and the disagreement is in reports/gate-0/budget-recalculation.md until a decision changes it.
 
-meta: {project: TH-01, revision: 1, units: mm_kg_s, stage: Concept, date: 2026-12-24}
+meta: {project: TH-01, revision: 2, units: mm_kg_s, stage: Concept, date: 2026-12-24}
 
 limits:
   loaded_mass:      {value: 4536, unit: kg, max: 4536, owner: chief, label: SOURCED, basis: owner decision (10000 lb)}
@@ -104,7 +104,7 @@ mass_budget:
   climate:          {value: 150, unit: kg, owner: climate, label: ASSUMED}
   water_system:     {value: 190, unit: kg, owner: water, label: ASSUMED}
   bathroom:         {value: 110, unit: kg, owner: water, label: ASSUMED}
-  garden_doser:     {value: 260, unit: kg, owner: crop, label: ASSUMED}
+  garden_doser:     {value: 318, unit: kg, owner: crop, label: CALCULATED, basis: "dosing machine 162.5 kg empty (SOURCED, version 3.11.0) plus 155 kg of garden (ASSUMED); owner choice DEC-002"}
   interior:         {value: 380, unit: kg, owner: industrial_design, label: ASSUMED}
   automation:       {value: 45, unit: kg, owner: software, label: ASSUMED}
   safety:           {value: 25, unit: kg, owner: safety, label: ASSUMED}
