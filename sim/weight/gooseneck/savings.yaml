@@ -17,7 +17,9 @@ missing:                                               # shell joints study, DEC
   two empty 10 L diesel cans and their box: {kg: [3, 5, 8], x: 7.80, z: .59, len: .3, skip: two diesel cans, why: "1.5 kg a can, box 3 kg, less the 1 kg the list has for one can. Filled on arrival in hard frost: 17 kg more, parked only"}
   outside screens as real products:        {kg: [17, 26, 35], x: 5.03, z: 2.3, len: 4.0, skip: weighed screens, why: "27 to 45 kg by the layout's reviewer, a judgement; middle 36, less the 10 kg in the list"}
   corner patches and back-up bolts:        {kg: [8, 18, 35], x: 4.40, z: 1.5, len: 6.0, skip: back-up bolts, why: "shell thread, deck-shell.md: patches 14, 108 bolts of 0.12 kg 13, less the 9 kg in the list. Provisional; patches everywhere would weigh 66"}
-  anchor strap points and rail brackets:   {kg: [5, 10, 20], x: 5.00, z: .60, len: 6.0, skip: strap points, why: "an equal allowance for every trailer, three to eight points a side, ASSUMED"}
+  way-out window in the bath:              {kg: [18, 24, 32], x: 3.20, z: 2.0, len: .7, skip: bath window, why: "640 x 1,145 mm in place of wall; the layout report calls it a must for any plan"}
+  chemicals in their box:                  {kg: [10, 15, 20], x: 2.10, z: .90, len: .4, skip: chemicals, why: "layout's reviewer, a judgement. If the box is emptied for the road, as the layout asks, this goes"}
+  second deck window counted twice:        {kg: [-11, -11, -11], x: 1.00, z: 2.5, len: 1.0, skip: counted twice, why: "both deck windows are in the window list already, the block of extras has 11 kg for one of them again"}
   third mushroom box:                      {kg: [6, 10, 18], x: 4.94, z: .80, len: 1.1, skip: third mushroom, why: "layout list of the shorter house; travels with dry straw"}
   carbon dioxide alarm:                    {kg: [.2, .3, .5], x: 2.50, z: 2.0, len: 1.0, skip: dioxide, why: "safety, 2026-12-24; the 25 kg for alarms and extinguishers does not name it"}
 food:                                                  # food study, DEC-021 and its final figures; none of it is in interior/masses.csv
@@ -48,7 +50,7 @@ firm:                                                  # firmer weights, 2026-12
   shell:
     shift: -23                                         # glue 0.25 instead of 0.35 kg/m2 on 142 m2 of skin and 57 m2 between boards, times 1.17 for the gooseneck's larger shell
     instead_of: [shell]
-    ranges: {glue: [-23, 0, 32], frames round openings: [-21, 0, 29], outside finish: [-9, 0, 9], "plates, sealant, trim": [-18, 0, 29], skins: [-21, 0, 21], edge angles: [-8, 0, 12]}
+    ranges: {glue: [-23, 0, 32], frames round openings: [-21, 0, 29], outside finish: [-9, 0, 9], "plates, sealant, trim": [-18, 0, 29], skins: [-80, 0, 110], edge angles: [-8, 0, 12]}
     label: "glue SOURCED: Sika asks for 150 to 250 g/m2 (SikaForce-7712 L80) and up to 350 (7748 L10F), search summary, older sheets. Foams SOURCED in sim/wall-core. Skins stay at 1,900 kg/m3 ASSUMED; one FR-4 sheet says 1,800. Frames, finish and plates ASSUMED: nothing is designed"
   windows and door:
     shift: 32.5                                        # 7 m2 of windows 24.5 to 28, 2 m2 of skylight 24 to 28 kg/m2
@@ -88,13 +90,13 @@ firm:                                                  # firmer weights, 2026-12
 chassis:                                               # ranges for the odds, kg. The likely one may differ from the target above; the odds then shift with it
   old range, trailer study: [1062, 1250, 1537]
   reworked frame, before its second review: [1235, 1330, 1510]
-frame_reserve: [0, 0, 40]                              # more steel for the neck's cross-members and the overlap if the shell may not be counted on, ASSUMED
-shared: .015                                           # one error that moves the whole empty house the same way, standard deviation, ASSUMED: about 125 kg either way in 9 of 10 cases
-reviewed:                                              # chassis weights of the trailer comparison's full run, 2026-12-24: 5%, likely, 95% point, kg. No unproven savings
-  "present gooseneck, 8.4 m": [1267, 1367, 1562]
-  "gooseneck 1.0 m shorter": [1243, 1343, 1534]
-  "bumper-pull, 8.0 m body": [1020, 1087, 1235]
-  "bumper-pull, tongue 0.5 m longer": [1033, 1101, 1255]     # +13, +14, +20, the trailer thread's sum, not reviewed
+frame_reserve: [0, 0, 0]                               # was 0 to 40 for the neck; the frame now passes without the shell, lowest safety 1.88 against 1.5, trailer thread
+shared: .03                                            # one error that moves the whole empty house the same way, standard deviation, ASSUMED. Was .015; a separate reviewer found that too small: the sums have grown by 2 to 4% within a day
+reviewed:                                              # chassis, 5%, likely, 95% point, kg: the trailer thread's working model of 2026-12-24 15:00, with strap points, rear legs, brackets and makers' wheels. NOT reviewed, not committed there
+  "present gooseneck, 8.4 m": [1347, 1443, 1668]
+  "gooseneck 1.0 m shorter": [1318, 1413, 1633]
+  "bumper-pull, 8.0 m body": [1136, 1207, 1389]
+  "bumper-pull, tongue 0.5 m longer": [1149, 1221, 1409]     # +13, +14, +20, the trailer thread's sum, not reviewed
 shorter_ideas:                                         # for the 1.0 m shorter gooseneck, 2026-12-24. NOT counted: fire and strength are not shown
   foam-core board for cupboards: {kg: [-20, -10, 0], fire: "no class on Voehringer's XPS board sheet (search summary), so not with an XPS core in a sleeping space. A PET core is offered: its board weighs 12.1 kg for 3.05 m2, 4.0 kg/m2; one core maker claims ASTM E84 class A for the core alone. The whole board needs a class", strength: "18 mm XPS board 9.4 N/mm2, one screw 187 N, SOURCED, search summary. A 500 mm shelf with 20 kg on it at 3 g sees 2.3 N/mm2, CALCULATED: enough. Screws are the weak part: hinges, latches and road loads need solid strips. Not for stairs, stair wall or anything people hold"}
   lighter night covers:          {kg: [-16, -12, 0], fire: "no maker's sheet found that gives weight, insulation and a flame test for one cover. A single insulated fabric with NFPA 701 and FMVSS 302 weighs 340 g/m2, Ennis Energyshield 200, SOURCED, search summary", strength: "none needed inside; an inside cover makes the glass colder and wetter, so damp must be checked. Must open from inside, in the dark"}

@@ -1,7 +1,4 @@
-present gooseneck, 8.4 m: chassis [1267, 1367, 1562], likely 5456 kg, margin 3.8%; middle 5578, 1.6%; 10 to 90% 5413 to 5752; 10% rule 0.0%, 7% 0.7%, limit 75.2%
-gooseneck 1.0 m shorter: chassis [1243, 1343, 1534], likely 5263 kg, margin 7.2%; middle 5384, 5.1%; 10 to 90% 5222 to 5554; 10% rule 1.1%, 7% 19.4%, limit 98.6%
-bumper-pull, 8.0 m body: chassis [1020, 1087, 1235], likely 5111 kg, margin 9.9%; middle 5215, 8.0%; 10 to 90% 5069 to 5365; 10% rule 16.4%, 7% 69.1%, limit 100.0%
-bumper-pull, tongue 0.5 m longer: chassis [1033, 1101, 1255], likely 5125 kg, margin 9.6%; middle 5231, 7.7%; 10 to 90% 5084 to 5383; 10% rule 13.3%, 7% 64.1%, limit 100.0%
-with the bath's way-out window too, +24 kg: present gooseneck, 8.4 m: likely 5481 kg, margin 3.3%; middle 5602, 1.2%; 10 to 90% 5437 to 5776; 10% rule 0.0%, 7% 0.4%, limit 69.3%
-with the bath's way-out window too, +24 kg: bumper-pull, 8.0 m body: likely 5135 kg, margin 9.4%; middle 5239, 7.6%; 10 to 90% 5093 to 5389; 10% rule 11.6%, 7% 61.6%, limit 100.0%
-with the bath's way-out window too, +24 kg: bumper-pull, tongue 0.5 m longer: likely 5149 kg, margin 9.2%; middle 5255, 7.3%; 10 to 90% 5108 to 5407; 10% rule 9.3%, 7% 56.2%, limit 100.0%
+present gooseneck, 8.4 m: chassis [1347, 1443, 1668], likely 5550 kg, margin 2.1%; middle 5683, -0.2%; 10 to 90% 5428 to 5942; 10% rule 0.2%, 7% 1.8%, limit 47.5%
+gooseneck 1.0 m shorter: chassis [1318, 1413, 1633], likely 5334 kg, margin 5.9%; middle 5465, 3.6%; 10 to 90% 5217 to 5718; 10% rule 2.9%, 7% 16.1%, limit 85.2%
+bumper-pull, 8.0 m body: chassis [1136, 1207, 1389], likely 5271 kg, margin 7.0%; middle 5397, 4.8%; 10 to 90% 5154 to 5642; 10% rule 6.0%, 7% 25.8%, limit 92.3%
+bumper-pull, tongue 0.5 m longer: chassis [1149, 1221, 1409], likely 5285 kg, margin 6.8%; middle 5413, 4.5%; 10 to 90% 5169 to 5659; 10% rule 5.1%, 7% 23.2%, limit 91.0%

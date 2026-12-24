@@ -1,40 +1,44 @@
-present gooseneck, 8.4 m: without chassis 4090 kg (+0), 10 to 90% 4060 to 4265, middle 4162. Chassis may weigh 1014 kg for 10%, 1184 for 7%, 1580 for the limit
-gooseneck 1.0 m shorter: without chassis 3920 kg (-169), 10 to 90% 3894 to 4094, middle 3993. Chassis may weigh 1183 kg for 10%, 1353 for 7%, 1750 for the limit
+present gooseneck, 8.4 m: without chassis 4108 kg (+0), 10 to 90% 4012 to 4368, middle 4190. Chassis may weigh 996 kg for 10%, 1166 for 7%, 1562 for the limit
+gooseneck 1.0 m shorter: without chassis 3921 kg (-186), 10 to 90% 3832 to 4175, middle 4003. Chassis may weigh 1182 kg for 10%, 1352 for 7%, 1749 for the limit
       shell                                          -116.6
       finishes                                        -10.1
       wiring and ducts                                 -6.7
-      less window glass                               -11.2
+      less window glass                               -12.4
       folding seats instead of two benches            -20.0
       smaller table                                    -3.0
+      bay panels                                       +8.0
+      bath window, in its glass already               -24.0
       fewer back-up bolts                              -1.5
-bumper-pull, 8.0 m body: without chassis 4024 kg (-66), 10 to 90% 3996 to 4199, middle 4097. Chassis may weigh 1079 kg for 10%, 1249 for 7%, 1646 for the limit
+bumper-pull, 8.0 m body: without chassis 4064 kg (-43), 10 to 90% 3970 to 4323, middle 4146. Chassis may weigh 1039 kg for 10%, 1209 for 7%, 1606 for the limit
       one shell for two                                -9.9
       stairs                                          -26.0
       deck guard                                       -8.0
       stiffer shell at the step                       -25.0
-      second way out, beyond its ladder               -11.0
       second ladder at the deck                        -4.0
       handrail, most of the curtain                    -4.0
       wardrobe for the open shelf                     +11.0
       angles at the edges                              -6.0
       doublers at the step                             -2.0
-      wall between bed and bath                       +12.0
-      bed base                                         +5.0
+      wall between bed and bath                       +18.0
+      bed base                                        +12.0
+      bay panels                                       +8.0
+      less window glass                                -9.9
       front covers for outdoor units                   +3.0
       fewer back-up bolts                              -0.6
-bumper-pull, tongue 0.5 m longer: without chassis 4024 kg (-66), 10 to 90% 3996 to 4199, middle 4097. Chassis may weigh 1079 kg for 10%, 1249 for 7%, 1646 for the limit
+bumper-pull, tongue 0.5 m longer: without chassis 4064 kg (-43), 10 to 90% 3970 to 4323, middle 4146. Chassis may weigh 1039 kg for 10%, 1209 for 7%, 1606 for the limit
       one shell for two                                -9.9
       stairs                                          -26.0
       deck guard                                       -8.0
       stiffer shell at the step                       -25.0
-      second way out, beyond its ladder               -11.0
       second ladder at the deck                        -4.0
       handrail, most of the curtain                    -4.0
       wardrobe for the open shelf                     +11.0
       angles at the edges                              -6.0
       doublers at the step                             -2.0
-      wall between bed and bath                       +12.0
-      bed base                                         +5.0
+      wall between bed and bath                       +18.0
+      bed base                                        +12.0
+      bay panels                                       +8.0
+      less window glass                                -9.9
       front covers for outdoor units                   +3.0
       fewer back-up bolts                              -0.6
 storage in plan A, m3: linen cabinet 0.22, shelf over the bath 0.37, stairs 0.13, cleaning, mushrooms 0.18, kitchen 0.28, wall cupboards 0.10, shelf over the window 0.04, sun bench 0.21, far bench 0.20, clothes shelf 0.19; together 1.93

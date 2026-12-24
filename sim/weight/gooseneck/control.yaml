@@ -4,7 +4,7 @@
 # owner: the work area. holds for: all = same item on every trailer, scaled = changes with length or floor plan, gooseneck = only there.
 # Places where the likely weight is not the interior list's own are corrections of DEC-028.
 items:
-  skins and foam: [shell, 803, "CALCULATED: areas, foam SOURCED, skins 1,900 kg/m3 ASSUMED", "maker's sheet for the skin; weigh one square metre of finished panel", scaled, ["shell: skins"]]
+  skins and foam: [shell, 803, "CALCULATED: areas, foam SOURCED, skins 1,900 kg/m3 and thickness ASSUMED", "maker's sheet for the skin; weigh one square metre of finished panel", scaled, ["shell: skins"]]
   glue and resin: [shell, 58, "CALCULATED from 0.25 kg/m2, inside the range Sika asks for", "weigh the same test panel before and after gluing", scaled, ["shell: glue"]]
   frames round openings: [shell, 71, "ASSUMED, 1.7 kg/m", "draw one window opening and its frame in CAD", scaled, ["shell: frames round openings"]]
   edge angles and corner glue: [shell, 73, "ASSUMED laminate, 1.2 kg/m", "shell joints study: final laminate; weigh a 1 m corner sample", scaled, ["shell: edge angles", "angles and glue at the panel edges"]]
@@ -47,7 +47,9 @@ items:
   second empty diesel can and box: [climate, 5, ASSUMED, "weigh a can, draw the box", all, ["two empty 10 L diesel cans and their box"]]
   outside screens beyond the first 10 kg: [climate, 26, "ASSUMED, a reviewer's judgement of 27 to 45 kg in all", "choose a real product, 1 m2 of it on a scale", all, ["outside screens as real products"]]
   corner patches and back-up bolts beyond the first 9 kg: [shell, 18, "CALCULATED, provisional", "shell study's final laminate and bolt count", scaled, ["corner patches and back-up bolts"]]
-  anchor strap points and rail brackets: [trailer, 10, "ASSUMED, an allowance", "decide three to eight points a side, then draw them", all, ["anchor strap points and rail brackets"]]
+  way-out window in the bath: [shell, 24, "CALCULATED from its area", "maker's sheet for the window", all, ["way-out window in the bath"]]
+  chemicals in their box: [garden, 15, "ASSUMED, a reviewer's judgement", "list the bottles; decide if they travel", all, ["chemicals in their box"]]
+  second deck window counted twice: [interior and shell, -11, CALCULATED, "take it out of the interior's list", gooseneck, ["second deck window counted twice"]]
   third mushroom box: [garden, 10, ASSUMED, "build one and weigh it", all, ["third mushroom box"]]
   "tanks, pumps, pipes, filters, heater": [water, 146, "part SOURCED, tanks and pipes ASSUMED", "maker's sheets for tanks; pipe routes from CAD; try how much water stays after draining", all, ["water parts, newer count", "waste tank 120 instead of 100 L"]]
   heated covers for two tanks: [water, 12, ASSUMED, "draw them in CAD", all, ["Heated covers for the two tanks under the floor"]]
@@ -68,10 +70,9 @@ items:
   second mushrooms: [garden, 10, ASSUMED, "build one rack and weigh it", all, ["second mushrooms, rack, fan, dry straw"]]
   controls and network: [controls, 35, ASSUMED, "parts list with maker's sheets", all, ["Automation, parts count"]]
   alarms and extinguishers: [controls, 25.3, ASSUMED, "choose them; maker's sheets", all, ["alarms and extinguishers", "carbon dioxide alarm"]]
-  chassis: [trailer, 1367, "CALCULATED from sections and an ASSUMED parts list, SIMULATED strength", "axle maker's sheet first (290 of the 1,367 kg), then the frame in CAD with every weld and bolt", "own weight for each trailer", ["chassis"]]
-  extra neck steel if the shell may not help: [trailer, 0, ASSUMED, "frame check without the shell", gooseneck, ["frame reserve"]]
+  chassis: [trailer, 1443, "CALCULATED from sections and an ASSUMED parts list, SIMULATED strength", "axle maker's sheet first (275 of the 1,443 kg), then the frame in CAD with every weld and bolt", "own weight for each trailer", ["chassis"]]
   house tie-downs: [trailer, 20, ASSUMED, "wind check of the parked house, then maker's sheets", all, ["House tie-downs"]]
   belongings: [Kurt, 270, "a rule: 270 kg for two", "weigh what you would really take", all, []]
 blocks:                                                # kept together in the odds: one guess for all of them, 60 to 150%. The interior list names the parts
   trailer extras: [interior and shell, "ASSUMED, one shared guess of 60 to 150%", "draw them in CAD, the rear guard (35 kg) first", gooseneck mostly]
-settled: ["firmer weight, shell", "firmer weight, windows and door", "firmer weight, interior parts", "chassis, up to 1330 kg", "power_wiring, up to 178 kg", "wet straw of two mushroom batches", "mushroom straw dry on the road"]     # corrections already inside the likely weights above
+settled: ["frame reserve", "firmer weight, shell", "firmer weight, windows and door", "firmer weight, interior parts", "chassis, up to 1330 kg", "power_wiring, up to 178 kg", "wet straw of two mushroom batches", "mushroom straw dry on the road"]     # corrections already inside the likely weights above

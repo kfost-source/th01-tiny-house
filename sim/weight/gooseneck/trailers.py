@@ -3,7 +3,7 @@
 Run:  python sim/weight/gooseneck/trailers.py [interior folder]       writes trailers.txt here"""
 from scipy.optimize import fsolve
 from scipy.stats import triang
-from alternatives import BASE_ROWS, BATH, CAP, CASES, D, HERE, odds, rest
+from alternatives import BASE_ROWS, CAP, CASES, D, HERE, odds, rest
 
 
 def ends(lo, m, hi):
@@ -17,7 +17,7 @@ def case(n, extra=0):
 
 
 def main():
-    out = [f"{n}: chassis {D['reviewed'][n]}, {case(n)}" for n in CASES] + [f"with the bath's way-out window too, {BATH:+.0f} kg: {n}: {case(n, BATH)}" for n in CASES if "shorter" not in n]
+    out = [f"{n}: chassis {D['reviewed'][n]}, {case(n)}" for n in CASES]
     print("\n".join(out)); (HERE / "trailers.txt").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
 
 
