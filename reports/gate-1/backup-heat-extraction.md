@@ -1,7 +1,7 @@
 # Backup heater, and extraction at the shower and stove
 
 **Question:** what keeps people, pipes and plants alive when the mini-split or all power fails in deep cold (HZ-26), and how does steam leave the house (SYS-004)?
-**Answer:** a small diesel air heater in its own steel housing **under the floor, outside the living space**, with its own 12 V battery and 5 L of fuel. It gives 1.5 to 3.5 kW. The worst case needs about 2.8 kW. Shower and stove each get a fan that blows straight outdoors. Together they add **29 kg**: likely weight **4,309 kg, margin 5.0%, 227 kg short of the 10% rule**. The hitch gets 19 lb lighter, 1,041 lb, because the heater sits behind the axles. SIMULATED and CALCULATED from ASSUMED inputs; nothing built, bought or measured. Decision: [DEC-017](../../decisions/DEC-017.md).
+**Answer:** a small diesel air heater in its own steel housing **under the floor, outside the living space**, with its own 12 V battery and 5 L of fuel. It gives 1.5 to 3.5 kW; the worst case needs 2.8 to 3.2 kW. **On board it has fuel for 18 to 24 hours of the worst cold**, so a 10 L can is filled on arrival when frost is forecast. Shower and stove each get a fan that blows straight outdoors. Together they add **29 kg**: likely weight **4,309 kg, margin 5.0%, 227 kg short of the 10% rule**. The hitch gets 19 lb lighter, 1,041 lb, because the heater sits behind the axles. SIMULATED and CALCULATED from ASSUMED inputs; nothing built, bought or measured. Decision: [DEC-017](../../decisions/DEC-017.md).
 
 **This puts a fuel in an otherwise all-electric house.** The brief allows no burner inside by default. This one is outside, but it is still a new fire and carbon monoxide risk, listed below. A heating professional must review it, and the RV standard (NFPA 1192) is UNREAD.
 
@@ -20,19 +20,39 @@ Coldest place studied, Minneapolis, weather of 2023 to 2025. The coldest hour wa
 
 The lower figure of each pair lets the room sag about half a degree. **Hand sum:** 18 °C inside, -25 °C outside, no recovery: 2.4 kW; at -34 °C: 2.9 kW. The model gives 2.7 to 2.9 kW. **The 1.3 kW in the earlier report was too low.** It was for 10 °C inside at -20 °C outside with heat recovery still working. A 2 kW heater would let the room fall to about 14 °C with all power lost. The garden runs 3 to 4 °C below the room.
 
+**Thin reserve:** the maker's figure is at +20 °C and sea level, ±10%, so 3.15 kW at worst before losses in the ducts. That still holds 18 °C in the model. A leakier house (0.5 air changes an hour, not 0.2) needs up to 3.3 kW. The model sees one room; the bath is 5 m from the heater and may be much colder.
+
 ## Options for the backup heater
 
-| | Heat | Weight added | Power it needs | In deep cold with no sun and no plug | Fire and carbon monoxide |
+**Musts:** hold 18 °C in the coldest hour with the house battery dead (2.7 to 2.9 kW), and run alone through the night.
+
+| | Heat | Weight on the road | How long in the worst cold, no plug | Fire and carbon monoxide | Meets the musts |
 | --- | --- | --- | --- | --- | --- |
-| 1. Electric heater on the house battery | any | about 3 kg | 26 to 48 kWh on a bad day | **Empty in about a day**, and useless if the battery is what failed | No fumes. Least risk |
-| 2. Propane heater, sealed burner ([Propex HS2000 or HS2800](https://www.vancafe.com/content/instructions/Van-Cafe-Heatsource_A3_brochure.pdf)) | 1.9 or 2.8 kW | about 35 kg with a 20 lb cylinder and locker | under 2 A at 12 V | about 2.5 worst days per cylinder | Leaked gas sinks and can pool near the battery box. Its [manual](https://propexheatsource.co.uk/wp-content/uploads/2013/06/HS2000_issue_2.pdf) forbids mounting outside, so it burns inside the house |
-| 3. Propane wall furnace without electricity ([Empire DV-210](https://www.totalhomesupply.com/empire-comfort-systems-dv-210-sgx-10-000-btu-direct-vent-wall-furnace/p/empire-dv210sgx)) | 2.9 kW burned, about 1.9 delivered | 19 kg plus cylinder and locker, about 45 kg | **none** | as 2, but too weak for the worst case | As 2, inside, with a flame that always burns |
-| **4. Diesel air heater under the floor** ([Webasto Air Top Evo 40](https://online.flippingbook.com/view/953739502/2)) | 1.5 to 3.5 kW | **26 kg with 5 L of fuel** | 15 to 40 W, from its own battery | about 1 worst day on 5 L, then refill from a can | Fuel does not form explosive gas in the cold. Exhaust up to about 500 °C, soot, carbon monoxide outdoors |
-| 5. Small wood stove | 1 to 4 kW | 15 to 25 kg with chimney | none | as long as wood lasts | Burns inside, cannot run alone at night, large clearances in a small room. The kitchen fan can pull smoke back in |
+| 1. Electric heater on the house battery | any | about 3 kg | Half a day, and none if the battery failed | No fumes. Least risk | **No** |
+| 2. Small propane heater, sealed burner ([Propex HS2800](https://www.vancafe.com/content/instructions/Van-Cafe-Heatsource_A3_brochure.pdf)) | 2.8 kW | about 35 kg with a full 20 lb cylinder and locker | 2.5 days | Leaked gas sinks and can pool near the battery box. The [manual](https://propexheatsource.co.uk/wp-content/uploads/2013/06/HS2000_issue_2.pdf) of its smaller sister forbids mounting outside, so it burns indoors | Just |
+| 3. Listed RV propane furnace, vented through the wall | 3 kW and more | about 40 kg with cylinder and locker | 2 days, uses more 12 V power | As 2. The usual, well-known way in RVs. Not researched: no sheet was read | Yes |
+| 4. Propane wall furnace without electricity ([Empire DV-210](https://www.totalhomesupply.com/empire-comfort-systems-dv-210-sgx-10-000-btu-direct-vent-wall-furnace/p/empire-dv210sgx)) | about 1.9 kW delivered | about 45 kg, of which the heater 19 | 2.5 days, no 12 V at all | As 2, with a flame that always burns | **No**, too weak |
+| **5. Diesel air heater under the floor** ([Webasto Air Top Evo 40](https://online.flippingbook.com/view/953739502/2)) | 1.5 to 3.5 kW | **26 kg with 5 L** | **18 to 24 hours**, 3 days with a 10 L can filled on arrival | No heavy gas. Exhaust up to about 500 °C, soot, fumes outdoors. Burner outside the living space | Yes, but see "How long it runs" |
+| 6. Small wood stove | 1 to 4 kW | 15 to 25 kg with chimney | as long as wood lasts | Burns indoors, large clearances, the hood can pull smoke back in | **No**, needs tending |
 
-SOURCED: outputs, 19 kg (42 lb), 5.9 kg for the Webasto, electricity use and the mounting rules. Weights "about" are ASSUMED.
+SOURCED: outputs, 19 kg (42 lb), 5.9 kg for the Webasto and the mounting rules. Weights "about" are ASSUMED.
 
-**Why option 4.** It is the only one strong enough that keeps the burner out of the living space and needs neither the house battery nor a gas system. The maker allows mounting outside. One kit, part 5014149, is stated by the maker to meet UL 307A, CSA B140.10 and RVIA rules, with full altitude compensation. **That listing has not been checked in the listing agency's own directory.** Smaller 2 kW heaters save about 3 kg, but are too weak for the worst case, and no such listing was found for them.
+| Score, 1 to 5, ASSUMED | Fire and fumes 40% | Weight and hitch 30% | Days of heat 20% | Effort 10% | Sum |
+| --- | --- | --- | --- | --- | --- |
+| 2. Small propane heater | 2 | 3 | 4 | 3 | 2.8 |
+| 3. RV propane furnace | 3 | 2 | 4 | 4 | 3.0 |
+| **5. Diesel under the floor** | 3 | 4 | 3 | 2 | **3.2** |
+
+**It is a close call.** Diesel wins because its burner and fuel stay outside the living space, there is no gas that can pool at the battery box, and it can sit behind the axles. For equal days its weight advantage nearly disappears once parked: 26 kg plus about 9 kg for the can. The RV furnace is the runner-up, and a professional may prefer it.
+
+One Webasto kit, part 5014149, is stated by the maker to meet UL 307A, CSA B140.10 and RVIA rules, TEI listing 23D01, and to work up to 5,500 m. Its other versions stop at 2,200 m and do not carry that statement, so the part number matters. **The listing has not been checked in the agency's directory.**
+
+## How long it runs
+
+- **Fuel:** the worst day takes 5.9 L, or 6.7 L with no sun at all. So 5 L lasts 18 to 24 hours in the worst cold and about 1.4 average January days. The worst three days take 15 to 19 L.
+- **So a 10 L can is filled on arrival when frost is forecast**, like the drinking water. It stands outdoors in a shaded locker, never indoors. Full it weighs about 9 kg, which is not in the road weight. With the 5 L on board that gives three days in all but the very worst cold.
+- **Its own battery** holds 640 Wh: 16 hours at 40 W, up to 30 hours at 20 W. If the house battery is dead, only the truck can recharge it, so **without the truck the heat ends after about a day.**
+- **After a day without refill or truck, people must leave** and the water must be drained. The emergency card must say so.
 
 **If only the mini-split fails**, a plug-in electric heater on shore power is simpler and cleaner. Nothing more is needed for that than a free socket.
 
@@ -41,7 +61,7 @@ SOURCED: outputs, 19 kg (42 lb), 5.9 kg for the Webasto, electricity use and the
 - **Heater:** steel housing 650 x 300 x 240 mm under the floor behind the waste tank, between the frame rails, 447 mm above the road. Warm air comes up through the front of the sun bench; room air returns through a second grille. Clear of axles, tanks and frame in the 3D check. The exhaust is **not drawn yet**.
 - **Exhaust:** under the frame rail to the sun side, pointing down, past any skirt around the house. Never under the floor, the door, the fresh-air inlet or a window that is open.
 - **Fuel:** 5 L in a tank with a tray, 0.7 m from the housing. Filled from outside, heater off.
-- **Own battery:** 12 V, 50 Ah, 640 Wh, indoors, because lithium must not be charged in frost. It runs the heater for one to one and a half days. The house battery or the truck recharges it.
+- **Own battery:** 12 V, 50 Ah, 640 Wh, indoors, because lithium must not be charged in frost. The house battery or the truck recharges it.
 
 | Weight, likely | kg |
 | --- | --- |
@@ -57,9 +77,10 @@ SOURCED: outputs, 19 kg (42 lb), 5.9 kg for the Webasto, electricity use and the
 
 | What can go wrong | What prevents it | Still open |
 | --- | --- | --- |
-| Exhaust gets indoors: snow, skirt, wind, open window, cracked pipe | Sealed burner, air and exhaust both outdoors, exhaust past the skirt. Carbon monoxide alarm at the bed on its own battery; the alarm stops the heater. Heater stays off while the lounge window above the exhaust is open | Test with smoke and a gas meter in wind and snow |
+| Exhaust gets indoors: snow, skirt, wind, open window, cracked pipe | Sealed burner, air and exhaust both outdoors, exhaust past the skirt. Carbon monoxide alarm at the bed on its own battery; the alarm stops the heater. Heater stays off while the lounge window above the exhaust **or the rear escape window, about 1 m from it,** is open | Test with smoke and a gas meter in wind and snow |
 | Heat exchanger cracks and fumes enter the warm air. The bed is right above | Alarm at the outlet side too; yearly check | Needs a professional |
-| The hood sucks exhaust in through leaks | Hood runs only with a window open away from the exhaust | Pressure test |
+| **Very hot supply air:** about 80 °C above room air at full power, so near 100 °C, out of a bench right below the bed | Metal duct rated 150 °C, guarded outlet that bedding cannot cover, foam kept clear, cut-out when the air gets too hot, return grille far enough away that hot air is not drawn back in | Place of both grilles; temperature test |
+| The hood sucks exhaust in through leaks | Hood is blocked while the backup heater runs | Pressure test |
 | Hot exhaust sets fire to foam, softens the aluminium rail or the waste tank | Two-layer pipe, heat shield, at least 50 mm of air gap (ASSUMED), steel housing | Draw it with the chassis; temperature test |
 | Diesel leaks on the hot parts | Separate tank, tray, metal shut-off that closes when the heater stops | Fuel line drawing |
 | Power cut while hot | The [maker](https://cdn.shopify.com/s/files/1/0689/1569/1795/files/install_manual_at_evo_40_evo_55_9030692A_en.pdf) wants 240 s of run-on: own battery, no master switch in normal use | |
@@ -75,8 +96,8 @@ At least 70% of the steam must leave (DEC-007). Both fans were already in the we
 
 | Stove | Steam caught | Verdict |
 | --- | --- | --- |
-| **Hood blown outdoors, 95 L/s (200 cfm), over rear rings** | Above 80% on rear rings, 40 to 80% in front, in [tests by Berkeley Lab](https://phius.org/sites/default/files/2022-08/Singer-KitchenVentilation.pdf) | **Chosen** |
-| The same at 50 L/s (100 cfm) | About 60% on rear rings, 30% in front | Misses 70% |
+| **Hood blown outdoors, 95 L/s (200 cfm), over rear rings** | About 80% for good hoods, rear rings, in [Berkeley Lab slides](https://phius.org/sites/default/files/2022-08/Singer-KitchenVentilation.pdf). Measured on burner fumes, not on steam | **Chosen** |
+| The same at 50 L/s (100 cfm) | About 60% on rear rings, 30% in front, from a search summary, not opened | Likely misses 70% |
 | Hood that filters and returns the air | None | Out |
 
 | Shower | Steam caught | Verdict |
@@ -86,7 +107,9 @@ At least 70% of the steam must leave (DEC-007). Both fans were already in the we
 | Dry it with the room machines | All water kept, but this is the case in which Atlanta and Minneapolis fail | Out |
 
 - **Cost in heat:** about 2.6 kWh/day of warm air in a Minneapolis January, or 1.4 kWh/day more electricity. Over the year 0.2 kWh/day or less. **That is on top of the winter shortage already reported**, which becomes about 10 kWh/day in Minneapolis in January.
-- **Replacement air:** 95 L/s needs about 0.055 m² of opening. A window opened 50 mm along 1.1 m does it. It must not be the one beside the hood or the one above the exhaust.
+- **Replacement air:** 95 L/s needs about 0.055 m² of opening. Only the 480 mm desk window on the sun side suits: opened 115 mm it does it, and it is 3.5 m from the exhaust. The kitchen window is too close to the hood and the big sun window belongs to the closed garden.
+- **In deep cold the hood throws out about 5 kW while it runs**, more than the backup heater gives. So it stays off then: cook with lids, or not at all.
+- **The 70% is unproven** at both places until steam is measured.
 - **Added weight:** ducts, wall caps and flaps, 3 kg.
 
 ## Weight, hitch and sway
@@ -109,4 +132,4 @@ In winter mode Minneapolis is 9 kWh/day short of sun in January, and 7.7 of that
 
 ## Files and checks
 
-`sim/moisture/backup_heat.py` and its two result files, `layout/layouts.yaml`, `layout/uncounted.csv`, `sim/weight/`. The heat need agrees with the hand sum and with an independent run by the reviewer of the moisture study (2.0 to 2.7 kW at 18 °C). See `reports/STATUS.md` for the review of this report.
+`sim/moisture/backup_heat.py` and its two result files, `layout/layouts.yaml`, `layout/uncounted.csv`, `sim/weight/`. The heat need agrees with the hand sum and with an independent run by the reviewer of the moisture study (2.0 to 2.7 kW at 18 °C). A separate reviewer confirmed the heat need, weights, hitch and sway, and made 9 findings: run time, unequal comparison, hot supply air, the escape window, the hood's air, firm wording of sources, and mismatched figures. All were acted on or stated here; the corrections were not reviewed again.
