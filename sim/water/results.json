@@ -232,6 +232,7 @@
   },
   "heating_grows_l": 0.253,
   "pressure_after_heating_bar": 3.045,
+  "pressure_after_heating_own_3_l_vessel_bar": 3.313,
   "loop_rise_k": {
    "8": 3.046,
    "4": 6.092,

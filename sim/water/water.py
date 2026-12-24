@@ -55,6 +55,7 @@ def hot():
     q = S["loop_l_min"] / 6e4; o["loop_pump_w"] = q * S["loop_bar"] * 1e5 / S["pump_efficiency"]
     ua = H["standby_w"] / (H["hold_c"] - 21); c = H["volume_l"] * 4186; o["tank_after_hours_c"] = {h: 21 + (H["hold_c"] - 21) * math.exp(-ua * h * 3600 / c) for h in (6, 12)}     # heater off, no water drawn
     a = I["pressure_tank"]; gas = a["volume_l"] * (a["precharge_bar"] + 1.013) / (a["cut_out_bar"] + 1.013); grow = H["volume_l"] * (999.8 - 983.2) / 983.2; o["heating_grows_l"] = grow; o["pressure_after_heating_bar"] = (a["cut_out_bar"] + 1.013) * gas / (gas - grow) - 1.013
+    gas = 3.0 * (a["precharge_bar"] + 1.013) / (a["cut_out_bar"] + 1.013); o["pressure_after_heating_own_3_l_vessel_bar"] = (a["cut_out_bar"] + 1.013) * gas / (gas - grow) - 1.013      # M-32: zone valve or second valve shut while it heats
     o["loop_rise_k"] = {q: 1700 / (q / 60 * 4186) for q in (8, 4, 2)}
     o["budget_kwh"] = P["energy_full"]["hot_water"]["value"]
     return o
