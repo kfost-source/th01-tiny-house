@@ -24,9 +24,9 @@ First work session. The project folder, parameter file, requirements, budgets ch
 
 - **Chosen (DEC-005):** XPS foam walls and floor, PVC foam roof, thin glass-epoxy skins. It meets the heat target on foam sheet values.
 - **Shell 986 kg expected, 904 to 1,110 kg,** against a 930 kg budget. Margin 8.1% with the current dosing machine (fails the 10% rule), 10.9% with the small one.
-- **Unproven:** skin thickness, glue, fatigue, cold bridges. A rule that demands gypsum board over foam would add 280 to 370 kg.
+- **Unproven:** skin thickness, glue, fatigue, cold bridges. No fire lining is in the mass. The recommended legal path does not appear to need gypsum board; another path would, at 280 to 370 kg. Neither chosen foam has a US flame rating on its sheet.
 - **Files:** `sim/wall-core/`. Parameter changes are proposed there, not made.
-- **Next:** legal answer on fire lining, skin dent tests, cold-bridge model.
+- **Next:** fire engineer's review, foam flame ratings, skin dent tests, cold-bridge model.
 
 ## Conditions for Gate 1
 

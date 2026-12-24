@@ -101,7 +101,26 @@ So framing round the skylight and the big window is required, not optional.
 
 ## 6. The largest open risk: fire lining
 
-The federal manufactured-home rule (24 CFR 3280.208, read through a fetched summary of the Cornell copy) does not allow foam in wall or ceiling cavities or exposed to the room, unless it sits behind 5/16 in gypsum board or an equivalent, passes set fire tests, or was accepted before. That applies to every foam here. Whether the rule applies to TH-01 is the legal path question (C-19). On that path the house needs a tested light lining, or it does not meet the mass rule.
+The shell mass above holds **no fire lining**. Gypsum board would add 280 to 370 kg, so it is carried as a risk, not in the baseline.
+
+| Path | What it asks of foam | Effect here |
+| --- | --- | --- |
+| NFPA 1192, recommended by the legal path study | Foam may not be the exposed inside surface; that surface needs a flame spread index of 200 or less. Clause 6.3.1, from 2021-cycle committee papers; the 2015 and 2026 editions are UNREAD | No gypsum board seems to be needed. The inside skin with its final coating must be tested |
+| Federal manufactured-home rule, 24 CFR 3280.208 | Foam in wall and ceiling cavities behind 5/16 in gypsum board or an equivalent, or full-scale fire tests; foam flame spread 75 and smoke 450 or less | Binds only if the house counts as a manufactured home. Read only through a page reader |
+| Residential code R316.4 | A thermal barrier | Matters if the house is ever approved as a dwelling |
+
+The first and third rows come from the legal path study (branch `compliance/legal-path`, `reports/gate-1/legal-path.md`), and the author of this report did not read those texts. The owner has not yet settled the legal path.
+
+**Foam ratings against 75 and 450.** Neither chosen foam has a US rating on the sheet used here.
+
+| Foam | Flame spread / smoke, ASTM E84 or UL 723 |
+| --- | --- |
+| XPS Ravatherm LB (chosen) | **Not on the sheet**, only Euroclass E. A comparable US product, DuPont Panel Core XPS, lists 25 / 450 or less |
+| PVC Divinycell H45 (chosen) | **Not on the sheet** |
+| PIR Trymer 200L, 250L, 350L | 25 / 450, 130, 450, up to 4 in thick; the 105 mm core is just over that |
+| PET Gurit | Not on the sheet, only Class E |
+
+Meeting a rule does not show that people have time to get out. Still open: review by a fire engineer; a light barrier tested to NFPA 275, at least at the kitchen, battery bay, bed and exit routes, whose mass is not in this estimate; and ratings from the two foam makers.
 
 ## 7. Checks, including the ones that failed
 
@@ -120,7 +139,7 @@ Glue strength, road fatigue, creep under long snow, heat bow with wind (4.7 mm o
 
 ## 10. Next
 
-1. Compliance: does the chosen legal path require a fire lining, and what counts as equivalent?
+1. Fire: get US flame ratings for both foams, test the finished inside skin, find a light NFPA 275 barrier, and have a fire engineer review it.
 2. Structures: order of tests is skin dent and hail coupons, then a bonded XPS panel with a board joint (bending, peel, heat).
 3. Building physics: cold-bridge model of corners and window frames (VT-09).
 
