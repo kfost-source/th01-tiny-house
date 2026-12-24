@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Loose CAD parts: equipment, furniture, panels and the DEC-027 joints (`cad/route/models/equipment.py`, `joints.py`, `reports/gate-2/equipment-cad.md`). The CAD build no longer writes into `cad/`; `--release` does, with Git LFS locks, so it runs in a fresh checkout.
 - Safety review: the backup burner may never restart by itself after a carbon monoxide alarm. Tighter rules for shock, water heater, winter fuel, hitch loading, escape windows and alarms; SAF-42 to SAF-44, HZ-62 to HZ-67; 16 failures added to `safety/fmea.csv`, now 106.
 - First failure analysis of water, power, climate and controls: `safety/fmea.csv`, `reports/gate-3/failure-analysis.md`. SYS-006 and SYS-007 are not met. New hazards HZ-53 to HZ-58, new requirement SAF-41.
 - Top towing speed 55 mph (88 km/h), decided by the owner (DEC-030), was 105 km/h. `params/th01.yaml` revision 11 has it, and 15 kg for the second climate unit (DEC-029), a toilet of 8 L/day and a 120 L waste tank (DEC-023). The shared numbers add up to 5,175 kg; the newest likely weight is 5,368 kg (DEC-028). New: hitch load measured before every trip, no chemicals at the power bay, two ways out of every sleeping area, harder rules for lost cooling and stale air, `safety/labels-and-manual.md`.
