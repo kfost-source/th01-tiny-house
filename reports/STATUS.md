@@ -67,8 +67,8 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Legal check of the three trailers (2026-12-24)
 
-- **Result:** no law read rules out any of the three everywhere. The goosenecks need a second way out of the sleeping deck. The bumper-pull is over Louisiana's 30 ft limit and needs extra side lamps.
-- **Unproven:** one author, no separate review. The published NFPA 1192, California's licence rule from 2027 and most states are unread.
+- **Result:** no law read rules out any of the three everywhere. The goosenecks need a second way out of the sleeping deck. The bumper-pull needs extra side lamps and is over Ford's 60 ft² front limitation as drawn. In California, from 2027 the special licence for all three is only for trailers used exclusively for recreation.
+- **Unproven:** the main points were reviewed separately and corrected, the rest was not. The published NFPA 1192 and most states are unread.
 - **Next:** design the way down from the deck if a gooseneck stays; ask the truck's maker about the front area before choosing a truck.
 - **Files:** `reports/gate-1/legal-three-trailers.md`, `sim/legal-sizes/`, `requirements/compliance-matrix.csv`.
 

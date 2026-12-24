@@ -1,17 +1,17 @@
 # Legal check of the three trailers
 
-2026-12-24. Public sources only. Nobody was contacted. **One author, not independently reviewed.** Nothing here calls the house road legal, certified or safe. It adds to [legal-path.md](legal-path.md).
+2026-12-24. Public sources only. Nobody was contacted. A separate reviewer checked the ways out, Louisiana, the licence rules, the front area and the side lamps; see Checks. **The rest has one author and no review.** Nothing here calls the house road legal, certified or safe. It adds to [legal-path.md](legal-path.md).
 
 ## The answer
 
-**No law we could read rules out any of the three trailers everywhere.** They differ on four points:
+**No law we could read rules out any of the three trailers everywhere.** What matters for the choice:
 
-1. **Way out of the sleeping deck (1 and 2).** Without a usable window or roof hatch in the deck, both goosenecks fail the RV standard's draft text and our own requirement SYS-011. This is the strongest legal point.
-2. **Louisiana's 30 ft rule (3).** The bumper-pull is 32.5 ft long. A trip permit is possible on paper, at the state's discretion.
+1. **Way out of the sleeping deck (1 and 2).** Without a second way out of the deck, both goosenecks fail our own requirements SYS-011 and SAF-28. The RV standard's draft asks for two different paths from each sleeping area. It does not say whether both may use the deck stairs, so an inspector would have to decide. We design for a separate opening in the deck.
+2. **California licence (all three).** All need the same special licence above 10,000 lb. From **2027-01-01** it is only for trailers used exclusively for recreation, so a house lived in all year may not qualify. From 2029 a gooseneck up to 15,000 lb may need only an extra written test, on the same condition.
 3. **Extra side lamps (3).** Trailers of 30 ft or more need lamps and reflectors half way along each side.
-4. **California licence (1 and 2).** From 2029 a gooseneck may need only an extra written test there, if it is used only for recreation. Today all three need the same special licence.
+4. **Louisiana's 30 ft rule: probably met by all three.** The state measures a trailer without its tongue, which makes the bumper-pull 26.2 ft. Confirm with the state before a trip there.
 
-The front area limit of the truck's maker looked decisive at first. It is a matter of pulling power, not law, and hardly separates the three.
+**Not law, but a truck maker's limitation:** Ford gives 60 ft² of front for bumper towing and 75 for goosenecks. The bumper-pull as drawn is over it however it is counted. The goosenecks are over only if the front is counted down to the road. It is about pulling power, and a lower roof could solve it for the bumper-pull.
 
 ## The three trailers
 
@@ -30,10 +30,10 @@ CALCULATED by `sim/legal-sizes/sizes.py` from `params/th01.yaml`. The truck is A
 
 | Topic | 1 and 2, goosenecks | 3, bumper-pull |
 | --- | --- | --- |
-| Trailer length | Under every trailer limit we read | Over 30 ft in Louisiana. Inside the 40 ft of Oregon and Massachusetts |
+| Trailer length | Under every trailer limit we read | 26.2 ft by Louisiana's way of measuring, limit 30. 32.5 ft overall, inside the 40 ft of Oregon and Massachusetts |
 | Length with the truck | 41 to 44 ft, no problem found | About 55 ft. Inside the 60 to 65 ft we read. Maryland allows more than 55 ft for a private travel trailer only on listed roads and the shortest way to them, so measure the real pair |
 | Width and height | Inside 96 in and 13 ft 6 in | Same |
-| Licence | Same today. California may ease it from 2029 | California: non-commercial Class A |
+| Licence | California: non-commercial Class A, from 2027 for recreation only. Eased from 2029 | California: the same, without the easing |
 | Combined rating | Stays at 26,000 lb or less only with a truck rated 13,500 lb or less. The heavy hitch load pushes toward a bigger truck | Same limit, easier to keep |
 | Brakes, tyres, label, rear guard, tape | Same | Same |
 | Lamps | Basic set for a wide trailer | The same, plus an amber lamp and reflector half way along each side |
@@ -45,9 +45,9 @@ CALCULATED by `sim/legal-sizes/sizes.py` from `params/th01.yaml`. The truck is A
 
 ## Length
 
-- **Louisiana.** [R.S. 32:382 A(1)](https://legis.la.gov/legis/Law.aspx?d=88319): a trailing unit on a single vehicle "shall not exceed thirty feet". The state rule [LAC 73:I.503(E)](https://regulations.justia.com/states/louisiana/title-73/part-i/chapter-5/section-i-503) agrees. The exceptions we found for recreational vehicles cover only the total length (382 B(3), 70 ft) and the width ([385.1](https://legis.la.gov/legis/Law.aspx?d=88324)).
-- **Its permit.** [R.S. 32:387](https://legis.la.gov/legis/LawPrint.aspx?d=88327) allows special permits at the secretary's discretion: A(1) and B(1), $10 a trip under H(1)(a), or $10 for 72 hours for a "mobile home" under H(1)(b). B(1) speaks of loads that cannot readily be divided.
-- **Open there:** whether the tongue counts. The body alone is 26.2 ft. Trade tables disagree (30 or 40 ft).
+- **Louisiana, the limit.** [R.S. 32:382 A(1)](https://legis.la.gov/legis/Law.aspx?d=88319): a trailing unit on a single vehicle "shall not exceed thirty feet". The exceptions we found for recreational vehicles cover only the total length (382 B(3), 70 ft) and the width ([385.1](https://legis.la.gov/legis/Law.aspx?d=88324)).
+- **How it measures.** [R.S. 32:1(38)](https://legis.la.gov/legis/Law.aspx?d=88016): a trailer's length runs "from the front of the cargo-carrying unit to its rear", with load-holding devices. So the tongue seems to be outside, and trailer 3 is 26.2 ft. Boxes on the front or rear may count. The state's [2026 rule book](https://dotd.la.gov/media/chxdsfee/rules-and-reg-book-2026-7.pdf), page 9, gives 30 ft only for twin trailers.
+- **Open there:** "trailing unit" is not defined, and nobody has applied this to a house trailer for us. If a permit were needed, [R.S. 32:387](https://legis.la.gov/legis/LawPrint.aspx?d=88327) A(1) and B(1) allow one at the secretary's discretion. An undated and probably older copy of the [state rule](https://regulations.justia.com/states/louisiana/title-73/part-i/chapter-5/section-i-503) keeps units over 30 ft to designated truck routes.
 - **Other states read:** New Jersey 39:3-84 (65 ft for RV pairs, 62 ft for others), Mississippi 63-5-19 (trailer 53 ft), Maryland 24-104.1, Oregon ORS 818.080 (vehicle 40 ft, pair 60 ft), Massachusetts c. 90 s. 19 (house trailer 40 ft, pair 65 ft), North Carolina 20-116 (pair 60 ft). Some copies were old: New Jersey 2015, Mississippi 2014. They were chosen because they could be read, not because the house goes there.
 
 ## Front area and the truck's maker
@@ -56,12 +56,16 @@ Not law, but we promise to stay inside written ratings.
 
 | Source | What it says |
 | --- | --- |
-| [Ford 2025 towing guide](https://content.fordpro.com/content/dam/fordpro/us/en-us/pdf/towing-guides/2025-Ford-RV-and-Trailer-Towing-Guide.pdf), page 26, F-250 to F-450 | "Maximum trailer frontal area to consider": 60 ft² for bumper towing, 75 for goosenecks. No change by engine or tow package. Going over "may significantly reduce the performance" of the truck |
+| [Ford 2025 towing guide](https://content.fordpro.com/content/dam/fordpro/us/en-us/pdf/towing-guides/2025-Ford-RV-and-Trailer-Towing-Guide.pdf), page 26, "Frontal Area Limitation", F-250 to F-450 | The largest trailer front that "must be considered" is 75 ft² for goosenecks and 60 for all others. No change by engine or tow package. "Exceeding this limitation may significantly reduce the performance of your towing vehicle." |
 | [SAE J2807](https://www.slateforums.com/forum/attachments/j2807-feb2016-pdf.39797/), February 2016, section 4.1 and Table 1 | 60 and 75 ft² are the *smallest* fronts of the test trailers behind the tow ratings. They matter "only for propulsion system testing". The outline is counted "to the ground plane" |
 | GM, 2020 GMC and 2024 Chevrolet guides | No limit in the parts we could read |
 | Ram, 2020 manual page 242 and 2027 chart | No limit there. Receiver on a 3500: 23,000 lb, 2,300 lb on the hitch |
 
-Our front is about 70 ft² for the body and 74 with 0.14 m of roof panels (ASSUMED). Counted down to the road over the full width it is 89 to 92. So the bumper-pull is over Ford's figure, and by the wide way of counting all three are. A front of 74 instead of 60 ft² adds about 280 to 470 N at 88 km/h, like 470 to 790 kg more trailer on a 6% climb (CALCULATED, drag factor 0.6 to 1.0 ASSUMED). A truck rated well above 12,500 lb has that to spare, but its maker should confirm it in writing before a truck is chosen.
+Our front, CALCULATED: about 70 ft² for the body and 74 with 0.14 m of roof panels (ASSUMED). Counted from the road up over the full width, as the test standard does, it is 89 to 92. That is an upper bound, because the space under the floor is partly open.
+
+The extra drag against a 60 ft² test trailer at 88 km/h is about **280 to 1,070 N, like 470 to 1,820 kg more trailer on a 6% climb** (CALCULATED, drag factor 0.6 to 1.0 ASSUMED). The low end leaves out the space under the floor, the high end is the like-for-like count. A truck rated well above 12,500 lb may have that to spare. Check its maker's figures before choosing it.
+
+**A way to meet it:** trailer 3 has no deck, so its roof could drop to 3.00 m. That gives 60 ft² by the floor-to-roof count, before roof panels, and leaves about 2.04 m of headroom. The goosenecks cannot trade height this way.
 
 The bumper hitch load, 1,625 to 1,875 lb at 12,500 lb, is under the 2,500 lb of the F-350 receiver in Ford's guide.
 
@@ -70,10 +74,10 @@ The bumper hitch load, 1,625 to 1,875 lb at 12,500 lb, is under the 2,500 lb of 
 - **Federal:** the commercial licence starts at 26,001 lb combined with a trailer over 10,000 lb, and only in commerce. Private trips are outside it unless a state extends it. See [legal-path.md](legal-path.md#above-10000-lb-and-as-a-gooseneck).
 - **California today:** a police bulletin of 2020-07-10 puts bumper-pulls and goosenecks over 10,000 lb under a non-commercial Class A licence. A gooseneck is **not** a "fifth-wheel travel trailer", because that needs a kingpin. Visitors may use their home licence up to 26,000 lb combined.
 - **California later:** [SB 287](https://legiscan.com/CA/text/SB287/id/2436320) lets a Class C driver with an extra written test tow a trailer of 10,001 to 15,000 lb on a bed-mounted gooseneck or a kingpin, unpaid and used **exclusively for recreation**. A bumper-pull is not included. [SB 128 of 2025](https://legiscan.com/CA/text/SB128/id/3259904) moved the start from 2027 to 2029.
-- **Open there:** section 12804.12, the Class A rule, ends on 2027-01-01 in the copy we read. We could not read what replaces it.
+- **California from 2027-01-01:** a new section 12804.12 ([SB 287, section 4](https://legiscan.com/CA/text/SB287/id/2436320)) allows the restricted Class A for any trailer over 10,000 lb, whatever the hitch, if it is unpaid and "used exclusively for recreational purposes". Carrying property or people's living space is allowed. We found no later change to it, and we have not seen the state's own code page.
 - **Others, by a trade table of 2017:** North Carolina has its own rule above 10,000 lb, and Nevada wants an endorsement. Most others start near 26,000 lb.
 
-A house called a permanent home may not count as "exclusively for recreation".
+**What follows:** a house used as a permanent home may not count as used exclusively for recreation. That touches all three trailers from 2027. An ordinary Class A may then be the only way, which is our inference. Ask the licence office before driving there.
 
 ## Brakes, lights, tyres and guard
 
@@ -97,9 +101,10 @@ A house called a permanent home may not count as "exclusively for recreation".
 
 ## Ways out of the deck
 
-From the [committee papers](https://docinfofiles.nfpa.org/files/AboutTheCodes/1192/1192_A2025_REC_AAA_FD_Agenda_08_23.pdf), section 6.4.1:
+From the [committee papers](https://docinfofiles.nfpa.org/files/AboutTheCodes/1192/1192_A2025_REC_AAA_FD_Agenda_08_23.pdf), section 6.4, a 2021 reorganization draft in the agenda of August 2023:
 
-- Two different paths to the outside from every sleeping area. One is a door.
+- Two different paths to the outside from every sleeping area. One is a door. **The text does not say that an opening must be in the sleeping area itself.** For fire safety we take the strict reading.
+- With more than one sleeping area, one that has its own door to the outside needs no second way out (6.4.1.2.1).
 - The second is a window, door or roof hatch, away from the first and on another outside wall or the roof.
 - Way 330 mm wide. Opening passes an oval of 610 x 432 mm. Sill at most 914 mm above the floor or a firm surface. 89 N or less.
 
@@ -130,7 +135,7 @@ One-off trailers need receipts, photos, usually an inspection and a state number
 ## Not read, or read only in part
 
 - NFPA 1192 as published, including chapter 7 on tanks and toilets. RVIA's own rules.
-- California 12804.12 from 2027. Louisiana's own answer on tongues and house trailers.
+- California's own code pages, and what its licence office will accept from 2027. How Louisiana treats house trailers.
 - Owner's manuals of GM and Ram in full. SAE J2807's present edition.
 - 44 CFR 60.3 at its source. HUD on decks over a truck.
 - Washington, D.C. size limits, and most states' laws.
@@ -141,4 +146,5 @@ Most pages were read through a tool that returns summaries and short quotes, som
 ## Checks
 
 - `python3 sim/legal-sizes/sizes.py` gives the sizes above, saved in `sim/legal-sizes/results.txt`.
-- The first version of the front area finding, sent inside the project, was too strong and was corrected after reading SAE J2807.
+- **Separate review, 2026-12-24:** seven findings, all acted on. It corrected Louisiana (the tongue is not counted), found California's 2027 rule, softened the claim about the RV draft, and widened the drag figure. The author opened the Louisiana definition, the rule book and SB 287 again before changing them. The reviewer could not confirm the oval, the 89 N, the coupler or the chain passages. It did not check other states, titles, heater, tank, anchors or loft rules. The corrections were not reviewed again.
+- Two letters of the federal agency count the tongue in the 30 ft for side lamps: [1994](https://www.nhtsa.gov/node/60181) and [1993](https://www.nhtsa.gov/node/87296), as read by the reviewer.

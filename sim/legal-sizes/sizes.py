@@ -35,12 +35,15 @@ for label, top in (("body only", TOP), ("with 0.14 m of panels", TOP + 0.14)):
     print(f"front, {label}: {f:.2f} m2 = {f/FT2:.0f} ft2")
     g = W * top
     print(f"front, {label}, counted down to the road over the full width (upper bound): {g:.2f} m2 = {g/FT2:.0f} ft2")
-# Extra drag of a 74 ft2 front against the 60 ft2 test trailer, at 88 km/h. Drag factor 0.6 to 1.0 ASSUMED, no truck shielding.
-extra = W * (TOP + 0.14 - UNDER) - 60 * FT2
-for cd in (0.6, 1.0):
-    drag = 0.5 * 1.2 * (88 / 3.6) ** 2 * cd * extra
-    print(f"extra drag, factor {cd}: {drag:.0f} N, as much pull as {drag/(0.06*9.81):.0f} kg more trailer on a 6% climb")
+# Extra drag against the 60 ft2 test trailer, at 88 km/h. Drag factor 0.6 to 1.0 ASSUMED, no truck shielding.
+# The standard counts the outline down to the road, so the like-for-like sum uses the height from the road; it is an upper bound.
+for label, f in (("floor to roof", W * (TOP + 0.14 - UNDER)), ("road to roof", W * (TOP + 0.14))):
+    for cd in (0.6, 1.0):
+        drag = 0.5 * 1.2 * (88 / 3.6) ** 2 * cd * (f - 60 * FT2)
+        print(f"extra drag, {label}, factor {cd}: {drag:.0f} N, as much pull as {drag/(0.06*9.81):.0f} kg more trailer on a 6% climb")
 print(f"front height left for 60 ft2: {60*FT2/W:.2f} m, so the roof at {UNDER+60*FT2/W:.2f} m")
 for pct in (0.13, 0.15):
     print(f"bumper hitch load at 12,500 lb and {pct:.0%}: {12500*pct:.0f} lb")
 print(f"truck rating that keeps the pair at 26,000 lb: {26000-12500} lb")
+head = UNDER + 60 * FT2 / W - v("layout", "floor_above_road") - (TOP - v("shell", "raised_floor") - v("shell", "raised_headroom"))
+print(f"headroom left in a bumper-pull with a 60 ft2 front, no roof panels: {head:.2f} m")

@@ -6,9 +6,12 @@ front, body only: 6.53 m2 = 70 ft2
 front, body only, counted down to the road over the full width (upper bound): 8.23 m2 = 89 ft2
 front, with 0.14 m of panels: 6.87 m2 = 74 ft2
 front, with 0.14 m of panels, counted down to the road over the full width (upper bound): 8.56 m2 = 92 ft2
-extra drag, factor 0.6: 279 N, as much pull as 474 kg more trailer on a 6% climb
-extra drag, factor 1.0: 465 N, as much pull as 790 kg more trailer on a 6% climb
+extra drag, floor to roof, factor 0.6: 279 N, as much pull as 474 kg more trailer on a 6% climb
+extra drag, floor to roof, factor 1.0: 465 N, as much pull as 790 kg more trailer on a 6% climb
+extra drag, road to roof, factor 0.6: 643 N, as much pull as 1093 kg more trailer on a 6% climb
+extra drag, road to roof, factor 1.0: 1072 N, as much pull as 1821 kg more trailer on a 6% climb
 front height left for 60 ft2: 2.30 m, so the roof at 3.00 m
 bumper hitch load at 12,500 lb and 13%: 1625 lb
 bumper hitch load at 12,500 lb and 15%: 1875 lb
 truck rating that keeps the pair at 26,000 lb: 13500 lb
+headroom left in a bumper-pull with a 60 ft2 front, no roof panels: 2.04 m
