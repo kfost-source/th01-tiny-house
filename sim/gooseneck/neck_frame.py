@@ -103,6 +103,19 @@ def weight():
     fr = S.FR; nb = S.C["neck_beams"][DES["neck"][0]]; allow = 2 * (OPT["neck"] + OPT["nose"] + fr["neck_lap"]) * DES["neck"][1] + fr["neck_cross"] + fr["neck_corners"]; return out, sum(out.values()), allow
 
 
+def stiffness():
+    """How far the pin moves for 10 kN, mm, steel alone with the lower rails held behind the overlap: up, sideways. And the turn of the corner for 10 kNm on each side, mrad."""
+    Q["cases"]["none"] = {"up": 0}; res = []
+    for a, F in ((2, 1e4), (1, 1e4)):
+        f = build("none", shell=False); f.k = {}; f.f = {}
+        for i, q in enumerate(f.n):
+            if abs(abs(q[1]) - Q["rail"]["y"]) < 1 and abs(q[2] - Q["rail"]["z"]) < 1 and q[0] >= Q["lap"]["x"][1]: f.k.update({(i, b): 1e9 if b < 3 else 1e13 for b in range(6)})
+            else: f.k.update({(i, b): 1e-3 for b in range(6)})
+        f.f[f.pin, a] = F; f.solve(); res.append(abs(f.u[6 * f.pin + a]))
+        if a == 2: c = max((i for n, i, j, q in f.bars if n == "riser corner"), key=lambda i: f.n[i][2]); res.append(1000 * abs(f.u[6 * c + 4]))
+    del Q["cases"]["none"]; return res
+
+
 def spread(n=200000):
     """Chassis weight range: every part between its low and high on its own, drawn 200,000 times, next to all low and all high."""
     w, *_ = weight(); own = {"neck beams and risers": w["neck beams and risers"], "laps, gussets at the feet": w["laps on the rails"] + w["gussets at the riser feet"], "pin beam": w["pin beam"], "light cross-members, foot brace, diagonals": w["light cross-members"] + w["diagonals"], "lower rails": 2 * OPT["body"] * DES["rail"][1]}
@@ -120,7 +133,9 @@ def main():
     say("\nlife at 0.20 g rms, stress at 1 g against the limit: " + "; ".join(f"{n} {st[n][0]:.0f} of {lim * k:.0f} N/mm2 = {st[n][0] / lim / k:.2f}" for n, k in (("neck", 1), ("neck corner", a), ("riser corner", a), ("riser", 1), ("pin beam", 1), ("lap corner", a), ("lap", a))) + f"; rail {st['rail'][0]:.0f} of {fatigue_1g('aluminium, bolt holes in the flange', .20):.0f}")
     f, st, P, *_ = run("shock 3 g", step=step, share=.21); M = max(abs(st["neck corner"][4][1]), abs(st["riser corner"][4][2])); s = Q["sections"]["neck"]; tau = M * 1e6 / ((s["d"] - s["tf"]) ** 2 * s["tw"]); say(f"corner web, 3 g: {M:.1f} kNm gives {tau:.0f} N/mm2 of shear against {.577 * 345 / 1.5:.0f}: {'needs a doubler or diagonal stiffener' if tau > .577 * 345 / 1.5 else 'enough'}")
     v = [x for x in f.el if x[0] == "riser"]; foot = max((abs((x[2] @ x[3] @ f.u[x[1]])[o + 5]), abs((x[2] @ x[3] @ f.u[x[1]])[o])) for x in v for o in (0, 6) if abs((x[5], x[6])[o // 6][2] - Q["riser"]["z"][0]) < 1); lp = Q["lap"]["bolts"]; arm = (lp[2] + lp[3] - lp[0] - lp[1]) / 2; F = foot[0] / arm + foot[1] / 2; cap = q["bolts_each_end"] * q["bolt_kN"] * 1000 * q["friction"]; say(f"bolts of the lap, 3 g: {foot[0] / 1e6:.1f} kNm and {foot[1] / 1e3:.1f} kN at the riser's foot, {F / 1e3:.0f} kN on {q['bolts_each_end']} M16, grip {cap / 1e3:.0f} kN, safety on slip {cap / F:.2f}")
-    A, _, _, _, _ = run("shock 3 g", step=step, share=.21, shell=False); B, sb, _, _, _ = run("shock 3 g", step=step, share=.21, shell=False, walls=True); m = lambda f, n, i: max(abs((k @ T @ f.u[ix])[j]) for nn, ix, k, T, q_, a, b in f.el if nn == n for j in (i, i + 6)) / 1e6; say(f"if the side walls are glued on as deep beams, 3 g, each side: neck corner {m(A, 'neck corner', 4):.1f} falls to {m(B, 'neck corner', 4):.1f} kNm; the raised wall then carries {m(B, 'wall, raised part', 4):.1f} kNm and {m(B, 'wall, raised part', 2) * 1000:.1f} kN of shear, the lower wall {m(B, 'wall, lower', 4):.1f} kNm. NOT counted anywhere")
+    A, sa, _, _, _ = run("shock 3 g", step=step, share=.21, shell=False); B, sb, _, _, _ = run("shock 3 g", step=step, share=.21, shell=False, walls=True); m = lambda f, n, i: max(abs((k @ T @ f.u[ix])[j]) for nn, ix, k, T, q_, a, b in f.el if nn == n for j in (i, i + 6)) / 1e6; say(f"if the side walls are glued on as deep beams, 3 g, each side: neck corner {m(A, 'neck corner', 4):.1f} falls to {m(B, 'neck corner', 4):.1f} kNm; the raised wall then carries {m(B, 'wall, raised part', 4):.1f} kNm and {m(B, 'wall, raised part', 2) * 1000:.1f} kN of shear, the lower wall {m(B, 'wall, lower', 4):.1f} kNm. NOT counted anywhere")
+    for l, g in (("steel alone", A), ("shared with the side walls", B)): say(f"  {l}, 3 g: " + ", ".join(f"{n} {v[0]:.0f} N/mm2 (safety {v[1] / v[0]:.2f})" for n, v in (sorted((sb if g is B else sa).items(), key=lambda q: q[1][1] / q[1][0])) if not n.startswith("wall"))[:900])
+    z = stiffness(); say(f"steel neck stiffness, rails held behind the overlap: 10 kN at the pin moves it {z[0]:.1f} mm up and turns the corner {z[1]:.2f} mrad; 10 kN sideways {z[2]:.0f} mm without the shell")
     (l0, l1, l2), pc, T = spread(); say(f"chassis weight: likely sum {l1:.0f} kg, all low {l0:.0f}, all high {l2:.0f}; parts varied on their own, 5 to 95%: {pc[0]:.0f} to {pc[2]:.0f}, middle {pc[1]:.0f} kg")
     w, t, al = weight(); say("\nsteel neck, kg: " + ", ".join(f"{k} {v:.0f}" for k, v in w.items()) + f"; together {t:.0f}, allowed in study.py {al:.0f}, difference {t - al:+.0f}"); [say(f"smallest safety on yield, {t}: " + "; ".join(f"{n} {v[0]:.2f} ({v[1]})" for (u, n), v in sorted(W.items(), key=lambda q: q[1][0]) if u == t and v[0] < 2.2)) for t in ("with the shell against twist", "frame alone")]
     if step == 100: (S.HERE / "neck.txt").write_text("\n".join(out).strip() + "\n", encoding="utf-8", newline="\n"); (S.HERE / "neck.json").write_text(json.dumps(dict(safety=js, weight=w, total=t, allowed=al), indent=1) + "\n", encoding="utf-8", newline="\n")

@@ -8,8 +8,8 @@ options:                          # neck: ball or pin to the front wall of the l
   A bumper-pull, made stronger:           {kind: ball, neck: 1.80, nose: 0, body: 6.70, share: 0.13, most: 0.15}
   E bumper-pull, longer body:             {kind: ball, neck: 1.80, nose: 0, body: 8.00, share: 0.13, most: 0.15}
   B gooseneck, open neck:                 {kind: pin, neck: 2.00, nose: 0, body: 6.70, share: 0.19, most: 0.21, front: 0.20}
-  C gooseneck, bed over truck, 8.6 m:     {kind: pin, neck: 2.30, nose: 0.35, body: 5.95, share: 0.19, most: 0.21, loft: true, plan: C sun garden}
-  D gooseneck, bed over truck, long:      {kind: pin, neck: 2.30, nose: 0.35, body: 6.70, share: 0.19, most: 0.21, loft: true, plan: C sun garden}
+  C gooseneck, bed over truck, 8.6 m:     {kind: pin, neck: 2.30, nose: 0.15, body: 5.95, share: 0.19, most: 0.21, loft: true, plan: C sun garden}
+  D gooseneck, bed over truck, long:      {kind: pin, neck: 2.30, nose: 0.15, body: 6.70, share: 0.19, most: 0.21, loft: true, plan: C sun garden}
 shares: {ball: [0.10, 0.115, 0.13, 0.15], pin: [0.15, 0.17, 0.19, 0.21, 0.25]}   # maker's guide: 10 to 15% on a bumper hitch, 15 to 25% on a gooseneck
 extras:                           # kg, not in the present house. In every option: more than 10,000 lb asks for a rear guard and reflective tape
   rear_guard_and_tape: 35

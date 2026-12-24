@@ -2,7 +2,7 @@ likely weight, axles and sides even: first wheel locks at 0.54 g on dry 0.8, 0.3
 likely weight, 40% on one axle: first wheel locks at 0.45 g on dry 0.8, 0.29 g on wet 0.5, 0.16 g on snow 0.25
 likely weight, 40% on one axle, one side 10% light: first wheel locks at 0.41 g on dry 0.8, 0.27 g on wet 0.5, 0.14 g on snow 0.25
 likely weight, the same in a 0.3 g bend: first wheel locks at 0.27 g on dry 0.8, 0.17 g on wet 0.5, 0.09 g on snow 0.25
-  brake torque a wheel for 0.6 g: 2972 Nm
+  brake torque a wheel for 0.6 g: 2954 Nm
 limit weight, axles and sides even: first wheel locks at 0.54 g on dry 0.8, 0.36 g on wet 0.5, 0.19 g on snow 0.25
 limit weight, 40% on one axle: first wheel locks at 0.45 g on dry 0.8, 0.30 g on wet 0.5, 0.16 g on snow 0.25
 limit weight, 40% on one axle, one side 10% light: first wheel locks at 0.41 g on dry 0.8, 0.27 g on wet 0.5, 0.14 g on snow 0.25

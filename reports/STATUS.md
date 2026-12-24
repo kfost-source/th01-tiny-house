@@ -4,12 +4,13 @@
 
 ## New direction: gooseneck, 12,500 lb (2026-12-24)
 
-- **Chosen at concept level (DEC-020):** a gooseneck with the bed area over the truck, 8.6 m overall. Likely 5,160 kg (11,376 lb), 9.0% under the new limit, **57 kg short of the 10% rule**, about 170 kg with the drafts for food and power.
+- **Chosen at concept level (DEC-020):** a gooseneck with the bed area over the truck, 8.4 m overall, confirmed by the owner. Likely 5,147 kg (11,347 lb), 9.2% under the new limit, **44 kg short of the 10% rule**, about 160 kg with the drafts for food and power.
 - **Truck:** any truck rated for it; needs 3,100 lb payload, 22,000 lb combined and an 8 ft bed. An electric pickup is no longer a condition.
-- **Way back:** a bumper-pull with an 8.0 m body, 428 kg lighter, less steady.
-- **Hitch load:** 19% planned, never under 17%, 18% before 105 km/h is allowed (provisional, sway study).
-- **Unproven:** brakes that cannot lock, the neck corner, twist and side bending, braking in a turn, legs, way out of the raised part, every weight.
-- **Next:** cut weight, interior layout, sway study, 3D frame model of the neck, then CAD. `params/th01.yaml` and the sections below still describe the 10,000 lb bumper-pull.
+- **Way back:** a bumper-pull with an 8.0 m body, 410 kg lighter, about as steady when loaded as planned, less forgiving when loaded wrong.
+- **Towing:** up to 88 km/h only, 19% of the weight on the hitch, never under 17%, at most 100 kg of load over the truck.
+- **Neck and frame (concept):** in the 3D model the steel neck alone carries bumps, braking and parking. In hard cornering the shell must carry the twist: 5.5 kNm, and 7.4 kNm parked on three legs. See `reports/gate-1/neck-frame.md`.
+- **Unproven:** house brakes that cannot lock, the shell's help against twist, weld details, legs in wind, way out of the raised part, every weight.
+- **Next:** cut weight, interior layout, shell joints for the twist, then CAD. `params/th01.yaml` and the sections below still describe the 10,000 lb bumper-pull.
 - **Files:** `reports/gate-1/gooseneck.md`, `decisions/DEC-020.md`, `sim/gooseneck/`, `tests/test_gooseneck.py`.
 
 ## Where the design stands

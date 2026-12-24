@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
 # Neck, risers and lower frame of the chosen gooseneck. mm. Everything ASSUMED unless a line says otherwise.
 # x behind the pin, y from the centre line, z above the road. The house's masses come from study.py at the 5,670 kg limit.
-neck: {sec: neck, y: 790, x: [-200, 2190], z: 1728}         # beam centre; underside 1,624
+neck: {sec: neck, y: 790, x: [-120, 2190], z: 1728}         # beam centre; underside 1,624
 riser: {sec: neck, x: 2190, z: [547, 1728]}                 # stands just outside the lower front wall, whose face is at 2,300, strong way fore and aft
 corner: {reach: 300, factor: 1.6}                           # cover plates on neck and riser this far from the corner, section raised by this factor
 lap: {sec: lap, x: [2190, 3000], bolts: [2350, 2450, 2900, 3000]}      # steel channel welded to the riser's foot, bolted to the rail web
@@ -36,7 +36,7 @@ cases:                                                      # g. Same set as bri
   parked, four people over the pin: {up: 1, legs: true}
   "parked, people, one front leg 20 mm low": {up: 1, legs: true, sink: 20}
 mass:                                                       # kg: low, likely, high for each part of the chassis. Weights of rolled parts from their sections; the rest ASSUMED
-  neck beams and risers: [185, L, 230]                      # high: the next heavier beam
+  neck beams and risers: [172, L, 225]                      # high: the next heavier beam
   laps, gussets at the feet: [30, L, 60]
   pin beam: [30, L, 55]
   light cross-members, foot brace, diagonals: [40, L, 72]
