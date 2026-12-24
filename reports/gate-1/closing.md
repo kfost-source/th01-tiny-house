@@ -49,12 +49,12 @@ The twenty that are not met. Heat, storm, glue and frame figures marked * are pr
 | SYS-011 Escape | No safe second way out of the raised bed, more than 1.9 m above the road | Two ways, without power or tools |
 | SAF-28 Room to turn | 117 mm to the cab on level ground, gone at about 7 degrees of tilt | 75 mm at 6 degrees |
 | SYS-014 Harvest | 595 to 745 g/day from March to October, short in every city. The winter 300 is met | 800 and 300 g/day |
-| SYS-003 Three days without sun | Ordinary Energy saver never reaches 72 hours on six packs. A stricter step without hot water, drying or cooling does so in only about 66% of cases in a Minneapolis January, worst about 56 hours. In hot weather it is not survivable: 44 to 48 °C in a Phoenix July, and cooling lasts 11 hours on an aged battery. Provisional * | 72 hours in every month with an aged battery |
+| SYS-003 Three days without sun | Ordinary Energy saver never reaches 72 hours on six packs. A stricter step without hot water, drying or cooling does not always do so in a Minneapolis January; the hours are being rerun. In hot weather it is not survivable: 44 to 48 °C in a Phoenix July * | 72 hours in every month with an aged battery |
 | SAF-38 Hitch load before every trip | All cargo at the front of the lower floor puts 1,213 to 1,247 kg on the hitch. No loading plan | 1,168 kg shown at most, 18.7 to 20.2% shown |
 | SAF-40 Two ways out of every sleeping area | The raised bed has only its stairs | Two separate ways, with a way down to the ground |
 | SAF-39 No chemicals at the power bay | The dosing machine sits below the bay in floor plan B | Written acceptance by its maker or a fire engineer, or another place |
 | SYS-009 Leaks | Stopped in about 38 seconds with all taps shut. Not known while a tap runs. A leak at the drinking tank cannot be shut off by itself | 60 seconds, always |
-| SAF-09 No electric shock | No listed arc detector; preferred solar controller is stated for 40 °C; the earth-fault fix is not complete | Listing or written acceptance, 55 °C |
+| SAF-09 No electric shock | No listed arc detector; preferred solar controller is stated for 40 °C; the earth-fault device is found on paper only | Listing or written acceptance, 55 °C |
 | SAF-12 *Legionella* | Hand taps cannot flush by themselves | Automatic flush after 3 days |
 | SAF-06 Rated for the load | Rails and neck pass at concept level. The open hitch beam failed in twist, 0.3 to 0.5 *; a closed box replaces it. Twist at the hangers is open. Neck corner, bolts, axle tube and brakes are not checked | 12,500 lb with full life |
 | SAF-17 Wind when parked | Could tip from 29 m/s when empty *. No anchors designed | 45 m/s with anchors, fitted before any gust of 20 m/s |

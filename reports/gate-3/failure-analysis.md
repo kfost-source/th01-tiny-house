@@ -14,13 +14,13 @@ These come before any score, because a rare disaster scores low. "Fix" means a d
 | --- | --- | --- |
 | Battery cell burns; the fire takes the front door | P01 | None: barrier, vent and detector not specified |
 | Solar arc | P13 | None listed. Build stop until a listing or an electrician's written yes |
-| Solar earth fault leaves the frame live at 116 to 122 V | P14 | Incomplete: four contactors are drafted, but the device shows no contact to open them |
+| Solar earth fault leaves the frame live at 116 to 122 V | P14 | On paper: a device that cuts plus and minus itself and stays off until reset; one question on whether it fits is open |
 | Damaged ground lead in wet grass | P16 | None |
 | Frozen battery cells are charged | P17 | None adopted: second thermostat only named |
 | Water, fire or hot joints in the power bay and wiring | P11, P23, P24 | None, a 30-minute lining is planned |
 | 120 V shock: dead breaker, lost earth, miswired post | P25 | None |
 | Carbon monoxide from the heater | C08, C09 | None: second stop and second alarm only required |
-| Carbon monoxide from the idling truck under the bed | C22 | None |
+| Carbon monoxide from the idling truck under the bed | C22 | Provisional rule only: engine off with anyone inside, no air intake there, sealed floor |
 | Refrigerant leak in the closed garden | C18 | In work: two openings that cannot be shut, 19 to 25% of what can burn (not reviewed) |
 | Fans or hand vent bring smoke to the bed | C24 | None |
 | Cooking fire | C25 | None |
