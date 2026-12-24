@@ -38,10 +38,10 @@ nodes:
   T-301:  {kind: grey, at: [54, 22], name: "T-301 grey tank\nroof vent, heated"}
   X-301:  {kind: grey, at: [36, 22], name: "Cap and valve\nto sewer"}
   SPOOL:  {kind: grey, at: [74, 22], name: "Capped port for\nlater reuse"}
-  T-402:  {kind: flush, at: [140, 60], name: "T-402 flush cup\n3 L"}
-  WC:     {kind: waste, at: [140, 46], name: "Toilet"}
+  T-402:  {kind: flush, at: [140, 62], name: "T-402 flush cup\n3 L"}
+  P-402:  {kind: flush, at: [140, 49], name: "P-402\nflush pump"}
+  WC:     {kind: waste, at: [140, 35], name: "Gravity toilet\nvacuum breaker"}
   KITW:   {kind: waste, at: [140, 76], name: "Kitchen drain\ndry trap"}
-  P-401:  {kind: waste, at: [140, 33], name: "P-401\nvacuum pump"}
   T-401:  {kind: waste, at: [140, 20], name: "T-401 waste tank\nroof vent, heated"}
   X-401:  {kind: waste, at: [120, 20], name: "Cap and valve\nto sewer"}
   COIL:   {kind: caught, at: [156, 94], name: "Drying coils"}
@@ -80,7 +80,7 @@ links:
   - [DV-102, OUT-2, {gap: true, tag: AG-12}]
   - [DV-101, OUT-1, {gap: true, tag: AG-8}]
   - [SH-1, PAN, {gap: true, tag: AG-2}]
-  - [XV-103, T-402, {gap: true, tag: AG-3, via: [[104, 60]]}]
+  - [XV-103, T-402, {gap: true, tag: AG-3, via: [[104, 62]]}]
   - [XV-103, T-501, {gap: true, tag: AG-4, via: [[104, 71], [148, 71], [148, 80]]}]
   - [KIT, KITW, {gap: true, tag: AG-5}]
   - [BAS, BASW, {gap: true, tag: AG-6}]
@@ -95,10 +95,10 @@ links:
   - [BASW, T-301, {via: [[122, 28], [54, 28]]}]
   - [T-301, X-301]
   - [T-301, SPOOL]
-  - [T-402, WC, {gap: true, tag: AG-9}]
-  - [WC, P-401]
+  - [T-402, P-402]
+  - [P-402, WC, {gap: true, tag: AG-9}]
+  - [WC, T-401]
   - [KITW, T-401, {via: [[151, 76], [151, 20]]}]
-  - [P-401, T-401]
   - [T-401, X-401]
   - [COIL, T-501]
   - [T-501, P-501]

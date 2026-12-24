@@ -12,6 +12,18 @@
 - **Next:** cut weight, interior layout, sway study, 3D frame model of the neck, then CAD. `params/th01.yaml` and the sections below still describe the 10,000 lb bumper-pull.
 - **Files:** `reports/gate-1/gooseneck.md`, `decisions/DEC-020.md`, `sim/gooseneck/`, `tests/test_gooseneck.py`.
 
+## CAD route (2026-12-24)
+
+- **Result:** one command builds a FreeCAD master, a STEP file and a Blender model from the shared numbers, then checks match, clashes and mass (DEC-026). Test parts only; the house is not drawn.
+- **Proven:** the test parts match in FreeCAD, STEP and Blender. 20 planted faults were all caught, among them a hole 1 mm off, a mirrored part, an old file, a lost part and a flap that hits something only while it opens.
+- **Size trial:** 800 simple parts built and checked in 68 s.
+- **Not run:** Onshape. It needs an API key pair from the owner's Onshape account.
+- **Ready for the gooseneck:** part names for neck, coupler, raised floor and steps; road limits and weight cap switch on for the house.
+- **Before the house can be drawn:** the final layout, and densities of aluminium, steel and every other drawn material in `params/th01.yaml`. The house refuses materials typed elsewhere. The chassis and layout models must be rewritten in the new form.
+- **Unproven:** real, detailed parts at house size, hitch and axle loads from CAD, true surface finishes.
+- **Files:** `cad/route/README.md`, `cad/parity/test-rig/`, `decisions/DEC-026.md`, `tests/test_cad_route.py`.
+- **Checked:** by a separate reviewer, 12 findings, most fixed, the rest listed in DEC-026. The fixes were tested, not reviewed again.
+
 ## Where the design stands
 
 See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8.
@@ -40,12 +52,22 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 3. Confirm the backup heater's listing. Choose foam and fire barrier for the battery box: 34 mm is there for both. The shell study must let the floor carry the frame's sideways shear.
 4. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
 
+## Climate units (2026-12-24)
+
+- **Result (DEC-029):** two small 115 V units, one for the rooms and one for the garden, and the dehumidifier stays. About +15 kg. Fallback: one unit with a plate exchanger, about -20 kg, warmer garden, no spare.
+- **One unit lost:** with garden doors open and a fan, a Phoenix July peaks at 34 °C in the rooms, against 49 with no cooling.
+- **Deep cold:** the units stop at -25 °C, so the backup heater is needed in Minneapolis even when both work.
+- **Proposed shared number, not entered:** climate line 132 to 147 kg.
+- **Unproven:** exact models, control by the room's sensor, refrigerant in a small closed garden, a wall unit in damp air.
+- **Files:** `reports/gate-1/climate-units.md`, `sim/moisture/units.py`, `sim/moisture/unit_lost.py`.
+
 ## Water system, concept (2026-12-24)
 
 - **Result (DEC-023):** pump and pressure tank, 15 L heater held at 60 °C, holding tanks, and an open drop through air wherever drinking water meets other water. A test fails if a pipe on the drawing joins the two. Parts fit the present 156 kg. Pipe routes and tank places wait for the new layout.
 - **Shower:** 12 L each. The loop that reuses one person's own water is a later module, locked off until germ tests pass.
-- **Tanks:** keep 200 L, about 3 days. 300 L gives 4.7 days for 25 kg more on the road and 125 kg parked: leave room for it.
-- **Proposed shared numbers, not entered:** `hot_water` 0.9 to 2.2 kWh/day; 20 L a week of old nutrient water.
+- **Tanks:** 200 / 120 / 100 L, 2.9 days. 300 L gives 4.4 days for 28 kg more on the road and 128 kg parked: leave room for it.
+- **Toilet:** plain gravity toilet right above the waste tank, fed from an open cup by a small pump. Saves about 19 kg, uses about 8 L/day (assumed).
+- **Proposed shared numbers, not entered:** `hot_water` 0.9 to 2.2 kWh/day; 20 L a week of old nutrient water; `toilet` 3 to 8 L/day; waste tank 80 to 100 L.
 - **Not met or not shown:** draining the whole house in one action, automatic flushing of every tap, any leak shut within 60 seconds (SYS-009), full emptying before frost, clean water in the loop.
 - **Files:** `reports/gate-1/water-system.md`, `water/`, `sim/water/`, `tests/test_water.py`.
 - **Checked:** by a separate reviewer, 13 findings, acted on or stated; the corrections were not reviewed again. No physical test.
@@ -149,3 +171,15 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 - **Checked:** two hand models, the old bumper-pull numbers, and a separate reviewer with a model of their own; 7 findings, acted on and tested, not reviewed again.
 - **Unproven:** tyre stiffness, trailer springs, truck and places are assumed. Locked wheels in a turn swing the house out or fold the pair, so brakes need their own study.
 - **Next:** repeat with the real layout and CAD masses. `params/th01.yaml` was not touched.
+
+## Shell joints (2026-12-24, DEC-027)
+
+- **Result:** panels meet foam to foam with glued glass-fibre angles, no metal through the foam. Every chosen joint stays above the room's dew point at -10 °C outdoors in the model. Tightest: floor corner and inverter bay 0.7 °C, skylight corner 0.9 °C.
+- **Still wet:** garden air (70%) on windows, skylight, door, wheel covers and three-way corners; anything tight behind furniture at outer corners.
+- **Floor holds the frame:** glue alone 1.28 at the weak corner, glue and eight bolts per side 1.67, against 1.5. Drawn bumper-pull frame at 4,536 kg only; the gooseneck needs its own check.
+- **For the new floor plan:** wheel covers 42 mm instead of 20, inverter bay wall 50 mm plus 25 mm lining, air gaps behind furniture, garden windows further apart than 120 mm (that strip fails), no opening within 0.5 m of the step corner.
+- **For the neck model:** the side walls may take 58 to 71% of the neck's bending, so they belong in it.
+- **Weight:** angles and glue about 73 kg on the gooseneck, 16 kg over the first allowance. Shared numbers unchanged.
+- **Unproven:** no joint built or tested, the glazed wall in 3D, ageing of glue and foam, most conductivities of window parts.
+- **Checked:** by a separate reviewer, 10 findings, acted on or stated. The corrections were tested, not reviewed again.
+- **Files:** `reports/gate-1/shell-joints.md`, `decisions/DEC-027.md`, `sim/shell-joints/`, `tests/test_shell_joints.py`.
