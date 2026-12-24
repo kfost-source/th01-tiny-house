@@ -1,4 +1,4 @@
-# Weight of the water system part by part, kg, tanks 200/120/80/25 L and three garden tanks. ASSUMED unless a sheet is named.
+# Weight of the water system part by part, kg, tanks 200/120/100/25 L and three garden tanks. ASSUMED unless a sheet is named.
 # Compared with the 156 kg line and the water rows of layout/uncounted.csv. Garden, toilet and dosing machine are in other lines.
 drinking water:
   tank 200 L with baffle and level sensor: 17
@@ -22,7 +22,7 @@ shower loop:
   loop heater: 2.5
   dump valve, sensors, pipes: 2.0
 grey and waste:
-  tanks 120 and 80 L: 14
+  tanks 120 and 100 L: 15.4
   drains, dry traps, vents, caps: 11
 garden feed:
   tank 25 L, pump, filter, lamp: 7.5
@@ -30,6 +30,7 @@ garden feed:
 shared:
   straps and mounts: 15
   flush cup and capped port: 1.0
+  flush pump: 2.0
   leak sensors, drip pans, pan under the drinking tank: 4.0
 water left in the parts on the road:     # heater, filters and pressure tank drained for travel
   film and low points: 5

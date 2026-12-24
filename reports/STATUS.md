@@ -52,12 +52,22 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 3. Confirm the backup heater's listing. Choose foam and fire barrier for the battery box: 34 mm is there for both. The shell study must let the floor carry the frame's sideways shear.
 4. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
 
+## Climate units (2026-12-24)
+
+- **Result (DEC-029):** two small 115 V units, one for the rooms and one for the garden, and the dehumidifier stays. About +15 kg. Fallback: one unit with a plate exchanger, about -20 kg, warmer garden, no spare.
+- **One unit lost:** with garden doors open and a fan, a Phoenix July peaks at 34 °C in the rooms, against 49 with no cooling.
+- **Deep cold:** the units stop at -25 °C, so the backup heater is needed in Minneapolis even when both work.
+- **Proposed shared number, not entered:** climate line 132 to 147 kg.
+- **Unproven:** exact models, control by the room's sensor, refrigerant in a small closed garden, a wall unit in damp air.
+- **Files:** `reports/gate-1/climate-units.md`, `sim/moisture/units.py`, `sim/moisture/unit_lost.py`.
+
 ## Water system, concept (2026-12-24)
 
 - **Result (DEC-023):** pump and pressure tank, 15 L heater held at 60 °C, holding tanks, and an open drop through air wherever drinking water meets other water. A test fails if a pipe on the drawing joins the two. Parts fit the present 156 kg. Pipe routes and tank places wait for the new layout.
 - **Shower:** 12 L each. The loop that reuses one person's own water is a later module, locked off until germ tests pass.
-- **Tanks:** keep 200 L, about 3 days. 300 L gives 4.7 days for 25 kg more on the road and 125 kg parked: leave room for it.
-- **Proposed shared numbers, not entered:** `hot_water` 0.9 to 2.2 kWh/day; 20 L a week of old nutrient water.
+- **Tanks:** 200 / 120 / 100 L, 2.9 days. 300 L gives 4.4 days for 28 kg more on the road and 128 kg parked: leave room for it.
+- **Toilet:** plain gravity toilet right above the waste tank, fed from an open cup by a small pump. Saves about 19 kg, uses about 8 L/day (assumed).
+- **Proposed shared numbers, not entered:** `hot_water` 0.9 to 2.2 kWh/day; 20 L a week of old nutrient water; `toilet` 3 to 8 L/day; waste tank 80 to 100 L.
 - **Not met or not shown:** draining the whole house in one action, automatic flushing of every tap, any leak shut within 60 seconds (SYS-009), full emptying before frost, clean water in the loop.
 - **Files:** `reports/gate-1/water-system.md`, `water/`, `sim/water/`, `tests/test_water.py`.
 - **Checked:** by a separate reviewer, 13 findings, acted on or stated; the corrections were not reviewed again. No physical test.

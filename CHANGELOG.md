@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Two small 115 V climate units instead of one (DEC-029), about +15 kg. Gravity toilet with its own open cup and pump, waste tank 100 L (DEC-023). Shared numbers unchanged; values proposed.
 - CAD route (DEC-026): `cad/route/` builds a FreeCAD master, STEP AP242 and a Blender twin from `params/th01.yaml`, then checks that they match, looks for clashes and adds up the mass. Proven on test parts with 20 planted faults. The Onshape part is written but has never run.
 - Shell joints and dew-point map (DEC-027): `sim/shell-joints/`, `reports/gate-1/shell-joints.md`. Foam to foam with glass-fibre angles; wheel covers, skylight curb and inverter bay need more foam than planned. Shared numbers unchanged.
 - Concept water system (DEC-023): `water/`, `sim/water/`, `reports/gate-1/water-system.md`. Shared numbers unchanged; hot water needs about 2.2 kWh/day against 0.9 budgeted.
