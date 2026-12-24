@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- First parts and price list (`bom/`): 44 example parts with links, published weights and sizes against the design, and thirteen that do not do what the design needs. About $26,600 for the 33 lines priced in dollars, far from the whole house. Research only; nothing chosen or bought.
 - Owner's handbook, first draft (`handbook/`): nine emergency cards and five routines, each step with its source. Writing it found 23 contradictions or steps nobody has designed, M-33 to M-55, 21 about safety (`interfaces/mismatches.md`). Nothing is built or tested.
 - Test procedures for loss of cooling, stale air at night, smoke, carbon monoxide and drinking water (`interfaces/test-procedures.md`), with hand sums and a fault table (`sim/interfaces/safety_first.py`). Four new safety mismatches, M-29 to M-32. Part 2: refrigerant leak, empty water heater, hot water in every mode (`interfaces/test-procedures-2.md`, `sim/interfaces/gas_and_heater.py`).
 - Interface sheets ICD-02 to ICD-07 between water, garden, dosing machine, climate, electrical and controls, and 25 places where two designs disagree (`interfaces/mismatches.md`, `interfaces/check.py`, `sim/interfaces/`), a running list of them, now 28 (`interfaces/status.md`), a first load list, a draft test plan and its first results. No design and no shared number changed.
