@@ -31,7 +31,8 @@ def test_name_typed_twice_is_rejected():
 
 
 def test_budget_totals_match_the_brief():
+    # 58 kg more than the brief: the owner chose the current dosing machine (DEC-002)
     p = load(); s = lambda k: sum(v["value"] for v in p[k].values())
-    assert s("mass_budget") == 3660 and s("load_budget") == 370
+    assert s("mass_budget") == 3660 + 58 and s("load_budget") == 370
     assert round(s("energy_full") * 1.09, 1) == 23.1 and round(s("energy_winter") * 1.09, 1) in (10.3, 10.4)
     assert sum(p["water"][k]["value"] for k in ("shower", "sinks", "drinking", "plants_net", "toilet", "cleaning")) == 63
