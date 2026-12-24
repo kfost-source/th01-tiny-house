@@ -1,11 +1,11 @@
 rank,item,owner,low_kg,likely_kg,high_kg,how_known,what_settles_it,share_of_spread,narrows_range_kg
-1,chassis,trailer,1155,1226,1410,CALCULATED from sections and an ASSUMED parts list,"axle maker's sheet, then the frame in CAD with every weld and bolt",0.1703,42.7
-2,skins and foam,shell,718.8,798.8,908.8,CALCULATED: areas; foam SOURCED; skin density and thickness ASSUMED,maker's sheet for the skin; weigh 1 m2 of finished panel,0.0434,10.5
+1,chassis,trailer,1155,1226,1410,CALCULATED from sections and an ASSUMED parts list,"axle maker's sheet, then the frame in CAD with every weld and bolt",0.17,42.7
+2,skins and foam,shell,718.8,798.8,908.8,CALCULATED: areas; foam SOURCED; skin density and thickness ASSUMED,maker's sheet for the skin; weigh 1 m2 of finished panel,0.0433,10.5
 3,"other furniture, inner walls, coatings, lamps, power bay box",interior,193.0,227.0,272.0,"ASSUMED, part by part","cut lists from CAD, then a maker's board weight",0.0075,1.8
-4,"trays, shelves, lamps, second mushrooms",garden,124.5,155.5,201.5,ASSUMED,makers' sheets for lamps and shelves; draw the trays,0.0072,1.7
+4,"trays, shelves, lamps, second mushrooms",garden,124.5,155.5,201.5,ASSUMED,makers' sheets for lamps and shelves; draw the trays,0.0071,1.7
 5,"plants, wet root media, water in channels",garden,43,68,102,ASSUMED,"plant one tray, let it drain and weigh it",0.0042,1.0
 6,glue and resin,shell,34,57,89,CALCULATED from 0.25 kg/m2,weigh the same test panel before and after gluing,0.0036,0.9
-7,"cables, fuses, boxes, rack, safety parts",electrical,118.0,143.0,173.0,"CALCULATED cable schedule, rest ASSUMED",cable routes from CAD; makers' sheets for fuses and boxes,0.0036,0.9
+7,"cables, fuses, boxes, rack, safety parts",electrical,121.0,146.0,176.0,"CALCULATED cable schedule, rest ASSUMED",cable routes from CAD; makers' sheets for fuses and boxes,0.0036,0.9
 8,frames round openings,shell,49,70,99,"ASSUMED, 1.7 kg/m",draw one window opening and its frame in CAD,0.003,0.7
 9,"hard points, plates, sealant, trim",shell,29,47,76,ASSUMED,list every fixing point in CAD,0.0027,0.6
 10,interior parts nobody has listed,interior,0,20,45,ASSUMED,complete parts list from CAD,0.0024,0.6
@@ -30,7 +30,7 @@ rank,item,owner,low_kg,likely_kg,high_kg,how_known,what_settles_it,share_of_spre
 29,ground panel anchors and straps,electrical,8,15,30,ASSUMED,"wind check, then makers' sheets",0.0006,0.1
 30,night shutters,climate,22,34,42,"ASSUMED, 3.5 kg/m2",choose a cover with a fire class; weigh a sample,0.0005,0.1
 31,roof panels and mounts,electrical,74.0,84.0,94.0,"panels SOURCED, mounts ASSUMED",choose the mount,0.0005,0.1
-32,"ladders, handrail, vent, diesel box and cans",interior,16.0,24.0,34.0,ASSUMED,draw them in CAD,0.0004,0.1
+32,"ladders, handrail, vent, duct, box for the cans",interior,13.0,21.0,31.0,ASSUMED,draw them in CAD,0.0004,0.1
 33,outside finish,shell,13,22,31,"ASSUMED, 0.35 kg/m2",maker's sheet for gel coat or paint,0.0004,0.1
 34,screens on all windows,climate,27,36,45,"ASSUMED, a reviewer's 27 to 45",choose a real product,0.0004,0.1
 35,diesel heater with 5 L of fuel,climate,19,26,36,part SOURCED,makers' sheets,0.0003,0.1
@@ -43,9 +43,10 @@ rank,item,owner,low_kg,likely_kg,high_kg,how_known,what_settles_it,share_of_spre
 42,frame under the power bay,interior,7,12,18,ASSUMED,strength of the cupboards' end panels at 3 g,0.0001,0.0
 43,bed,interior,36,40,46,"ASSUMED, mattresses SOURCED",choose the mattress; draw the base,0.0001,0.0
 44,chemicals and their box,garden,12,17,22,"ASSUMED, a reviewer's judgement",list the bottles; decide if they travel,0.0001,0.0
-45,fridge,interior,23,27,31,SOURCED,choose the fridge,0.0001,0.0
-46,floor covering,interior,26,28,31,"SOURCED 2.9 kg/m2, area ASSUMED",choose the floor,0.0,0.0
-47,"inverters, controllers, converters",electrical,48,50,53,SOURCED,nothing,0.0,0.0
-48,battery packs,electrical,271,271,271,SOURCED,nothing,0.0,0.0
-49,water on the road,water,45.0,45.0,45.0,"a rule: 20 L to drink, 25 L for the garden",the departure check holds it,0.0,0.0
-50,belongings,Kurt,270.0,270.0,270.0,a rule: 270 kg for two,weigh what you would really take,0.0,0.0
+45,floor covering,interior,26,28,31,"SOURCED 2.9 kg/m2, area ASSUMED",choose the floor,0.0,0.0
+46,"inverters, controllers, converters",electrical,48,50,53,SOURCED,nothing,0.0,0.0
+47,fridge,interior,29,30,31,"SOURCED net weight, Dometic CRX 110E","nothing, unless another model is chosen",0.0,0.0
+48,two empty diesel cans,climate,4.8,5.2,5.3,"SOURCED shipping weight, Eagle UI25SY",nothing,0.0,0.0
+49,battery packs,electrical,271,271,271,SOURCED,nothing,0.0,0.0
+50,water on the road,water,45.0,45.0,45.0,"a rule: 20 L to drink, 25 L for the garden",the departure check holds it,0.0,0.0
+51,belongings,Kurt,270.0,270.0,270.0,a rule: 270 kg for two,weigh what you would really take,0.0,0.0

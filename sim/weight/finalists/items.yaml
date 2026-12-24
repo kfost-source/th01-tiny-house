@@ -47,7 +47,7 @@ items:
   "deck lining, wiring, heating":    [trailer_extras, interior, 20, 0, -8, 10, ASSUMED, "draw them in CAD"]
   stiffer shell at the step:         [trailer_extras, shell, 25, 0, -10, 12, "ASSUMED before the shell model", "the shell run for the shorter house"]
   frame under the power bay:         [trailer_extras, interior, 12, 12, -5, 6, ASSUMED, "strength of the cupboards' end panels at 3 g"]
-  two empty diesel cans:             [trailer_extras, climate, 5.2, 5.2, -.4, .1, "SOURCED shipping weight, Eagle UI25SY", "nothing"]
+  two empty diesel cans:             [trailer_extras, climate, 5.2, 5.2, -0.4, 0.1, "SOURCED shipping weight, Eagle UI25SY", "nothing"]
   "ladders, handrail, vent, duct, box for the cans": [trailer_extras, interior, rest, rest, -8, 10, ASSUMED, "draw them in CAD"]
   kitchen board:                     [interior, interior, 33, 33, -10, 14, "ASSUMED, between two SOURCED boards", "choose a board with a fire class; cut list"]
   "worktop, sink, hob, hood, slides": [interior, interior, 35, 35, -6, 9, "ASSUMED, hob SOURCED", "choose sink, worktop and hood"]
