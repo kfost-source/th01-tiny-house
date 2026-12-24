@@ -161,3 +161,14 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 - **Unproven:** no joint built or tested, the glazed wall in 3D, ageing of glue and foam, most conductivities of window parts.
 - **Checked:** by a separate reviewer, 10 findings, acted on or stated. The corrections were tested, not reviewed again.
 - **Files:** `reports/gate-1/shell-joints.md`, `decisions/DEC-027.md`, `sim/shell-joints/`, `tests/test_shell_joints.py`.
+
+## Shell with deck and step (2026-12-24, DEC-031)
+
+- **Result:** the glued body carries side load and twist with its real openings in the model, but glue must not be the only hold. All glue gone with eight bolts at one place: the body moves about 85 mm at 0.5 g sideways and fails. With extra bolts in lengthwise slots: 12 mm, lowest 2.1.
+- **Holds for any body:** about 4 M8 per metre on each rail, a bar up the rear wall, 2 mm patches at big openings, edge angles as in DEC-027. About 27 kg for patches and bolts.
+- **Parked:** by hand it can start to tip in gusts of 22 to 36 m/s, so it needs ground anchors. The worst strap may pull 9 to 28 kN. Anchors, legs and soil are not designed.
+- **For the frame:** do not count on the shell; open rails need web brackets or a closed section. The gooseneck's neck corner falls from 30.7 to about 13 kNm a side at 3 g with the shell glued.
+- **For the layout:** rear window 1,150 x 1,030 mm and power bay hatch 880 x 900 mm can stay.
+- **Unproven:** insert and glue strength, skin strengths, rebound, knocking in the slots, fatigue. The gooseneck may not be the trailer that is built.
+- **Checked:** by a separate reviewer; four errors corrected and rerun, not reviewed again.
+- **Files:** `reports/gate-2/deck-shell.md`, `decisions/DEC-031.md`, `sim/deck-shell/`, `tests/test_deck_shell.py`.
