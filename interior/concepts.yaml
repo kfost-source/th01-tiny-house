@@ -222,7 +222,7 @@ spread:
   second ladder at the deck:       {line: trailer_extras, kg: 4, x: deck}
   ladder at the bench window:      {line: trailer_extras, kg: 4, x: rear}
   handrail, blinds, curtain:       {line: trailer_extras, kg: 6, x: step}
-  shades worked by hand:           {line: trailer_extras, kg: 10, x: "root trays, vines above"}      # outside every window and the skylight, about 1 kg/m2; safety
+  screens closed by hand:          {line: trailer_extras, kg: 10, x: "root trays, vines above"}      # outside every window and the skylight, about 1 kg/m2; safety
   air duct and grilles at the bed: {line: trailer_extras, kg: 3, x: deck}      # safety
   hand vent in the front door:     {line: trailer_extras, kg: 1, x: door}
   frame under the power bay:       {line: trailer_extras, kg: 12, x: power bay}      # four posts to the floor beams, tied to curb wall and roof. Not designed
