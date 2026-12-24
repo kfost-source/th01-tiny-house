@@ -14,8 +14,9 @@ TH-01 is an open design for one towable, highly automated tiny house for two peo
 - Daylight lights the room easily, even without the skylight. The plants get far less sun than first assumed, so lamps do most of the work.
 - 6 m² of garden gives at most about 660 g of food a day on assumed yields, short of the 800 g target. About 8 m² could reach it in good months, at a cost in mass, drying and power.
 - The owner keeps the full-size dosing machine, so the mass margin is under the 10% goal for now.
-- Hot, humid summers may be as hard as dark winters.
-- One fill of water lasts about 3 days.
+- Closing the garden and catching its moisture returns nearly all the plants' water. One 200 L fill then lasts about 3.3 days instead of 2.8, because showers and sinks use the rest (CALCULATED).
+- Humidity can stay at 40 to 60% in all five cities studied, but only if walls and furniture soak up as much moisture as assumed.
+- Electricity limits the garden, not humidity. In humid summers part of the crops must rest, and Minneapolis and Seattle need outside power in winter.
 
 The full list is in [restated brief and gaps](reports/gate-0/restated-brief-and-gaps.md).
 
@@ -30,13 +31,13 @@ The full list is in [restated brief and gaps](reports/gate-0/restated-brief-and-
 | [interfaces/](interfaces/) | How subsystems meet |
 | [safety/](safety/) | Risk register and hazard list |
 | [garden/](garden/) | Crop and nutrient tables, crop optimizer |
-| [sim/](sim/) | Daylight and roof studies |
+| [sim/](sim/) | Daylight and roof studies, heat, moisture and water model |
 | [tests/](tests/) | Tool checks, parameter tests, grow trial plan |
 | [tools/](tools/) | Version lock, privacy check, rebuild script |
 
 ## Rebuild everything
 
-Needs Python 3.12 with `pyyaml`, `pytest`, `numpy`, `pandas`, `pvlib`, `requests` and `strictdoc`.
+Needs Python 3.12 with `pyyaml`, `pytest`, `numpy`, `pandas`, `numba`, `pvlib`, `requests` and `strictdoc`.
 
 ```sh
 python tools/rebuild.py
