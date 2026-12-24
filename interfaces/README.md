@@ -1,6 +1,6 @@
 # Interface documents, Gate 3
 
-Revision A, 2026-12-24. Concept level: nothing here has been built or measured.
+Revision B, 2026-12-24. Concept level: nothing here has been built or measured.
 
 These sheets say what passes between two systems of the house, who owns it, and what each side does when the other fails. They cover everything that does **not** depend on the trailer choice. Left open: trailer, house body, positions in the room, pipe and cable lengths, mountings.
 
@@ -23,9 +23,11 @@ These sheets say what passes between two systems of the house, who owns it, and 
 
 - **Tags:** SOURCED, CALCULATED, SIMULATED and ASSUMED, as in the brief. No value is MEASURED. A tag belongs to the value in the source file named beside it.
 - **M-01, M-02 ...** point to the list of mismatches. A value with such a mark is **not agreed**.
-- **PROVISIONAL** marks what comes from work not merged when this was written: branch `gate1/solar-safety` (solar safety, strict and hot-weather modes), `gate1/dark-days` (days without cooling), and the control system.
+- **PROVISIONAL** marks what comes from work not merged when this was written: branches `gate1/solar-safety` (solar safety, strict and hot-weather modes), `gate1/dark-days` (days without cooling), and the control system.
 - **Owner** is the side that sets the value. The other side may not change it, only ask.
 - Shared numbers stay in `params/th01.yaml`. These sheets quote them and never replace them.
+
+**Failure of single parts** is studied in [the failure analysis](../reports/gate-3/failure-analysis.md), with its rows in [safety/fmea.csv](../safety/fmea.csv); `status.md` names the rows for each mismatch.
 
 ## Checks
 

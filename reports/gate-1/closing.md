@@ -2,16 +2,24 @@
 
 2026-12-24. Covers job 6 of the [work plan](../gate-1-plan.md) and the whole gate.
 
-## Verdict: go, with conditions. No verdict on weight yet
+## Verdict: go, with conditions. The present gooseneck fails the weight test
 
-**Weight is provisional.** The figures here are those of revision 10 of the shared numbers, 5,160 kg. The house is being reworked and is heading for 5,223 kg or more, so the shortfall will be larger. This page gives its verdict on weight when the reworked figure is reviewed.
+**Newest likely weights** (DEC-028, `sim/weight/gooseneck/trailers.txt`, reviewed once, later runs not reviewed again; CALCULATED from ASSUMED parts, nothing has been weighed):
 
-Concept work (Gate 2) may go on, on paper. **The gate is not fully closed until condition 2 is met**, because it asks for a 10% weight margin and no checked trailer shows one. Nothing may be bought, built or towed on this verdict.
+| Trailer | Ready to tow | Margin to 12,500 lb | 10% rule |
+| --- | --- | --- | --- |
+| Present gooseneck | 5,368 kg | 5.3% | Not met, 265 kg over |
+| Gooseneck 1.0 m shorter | 5,161 kg | 9.0% | Not met, 58 kg over |
+| Bumper-pull, 8.0 m body | 4,966 kg | 12.4% | Met on paper, 137 kg to spare |
+
+The owner has been asked which one. The shared numbers (`params/th01.yaml`, revision 11) still add up to 5,175 kg and change with that choice.
+
+Concept work (Gate 2) may go on, on paper. **The gate is not fully closed until condition 2 is met**, because it asks for a 10% weight margin and no trailer checked in detail shows one. Nothing may be bought, built or towed on this verdict.
 
 | What the gate asks | Result | |
 | --- | --- | --- |
-| Every requirement can be tested | Yes, on paper. All 59 have a pass limit with a number, a proof, an owner and a source label. Two are judged against lists still to be written, see condition 7 | **Pass** |
-| 10% weight margin | **No.** On the gooseneck (DEC-020) the likely house is 5,160 kg against 5,670, a margin of 9.0%, 57 kg short. With the food and electrical drafts it is about 170 kg short, and with the heavy end of the chassis 343 kg short before those drafts. The other trailers of the study, two longer or stronger bumper-pulls and an open-neck gooseneck, keep the 10% on paper, but their frames are unchecked too | **Not met** |
+| Every requirement can be tested | Yes, on paper. All 63 have a pass limit with a number, a proof, an owner and a source label. Two are judged against lists that exist only as a first draft, see condition 7 | **Pass** |
+| 10% weight margin | **No** for the present gooseneck: 5.3%. Only the bumper-pull keeps it on paper, see the table above. No frame has been checked in detail at its weight | **Not met** |
 | Power and water budgets | Full growing needs 26 to 30 kWh/day, and by the water study another 1.3 for hot water, and the sun gives less for most of the year. Only Denver and Phoenix have full-growing months; Seattle, Minneapolis and Atlanta never do. With the garden cut back it closes except in winter: short by up to 9.2 kWh/day in Minneapolis and 5.9 in Seattle, where the brief allows outside power. A 200 L water fill lasts 3.2 days | **Closes only with a smaller harvest** |
 | Legal path chosen | Yes: build and inspect to NFPA 1192, the RV standard. Where people may live in it is decided place by place. The published standard is still unread | **Pass**, with condition 9 |
 
@@ -19,28 +27,32 @@ Weights are CALCULATED from ASSUMED parts, power is SIMULATED. The gooseneck fig
 
 "Can be tested" is not "met". Few requirements are met so far, and none by a measurement.
 
-## Where the 59 requirements stand
+## Where the 63 requirements stand
 
 | Standing | How many | Which |
 | --- | --- | --- |
 | Met on paper | 2 | LEG-02, 04 |
-| Partly met | 8 | SYS-004, 005, 013, 015, SAF-11, 14, 15, 29 |
-| **Not met** | 15 | SYS-001, 003, 009, 011, 014, SAF-03, 06, 12, 17, 21, 22, 28, 37, LEG-01, 03 |
-| Not designed yet, or only as a concept | 15 | SAF-05, 07, 09, 13, 18, 20, 23, 24, 26, 31 to 36 |
-| Not studied or not started | 19 | SYS-002, 006 to 008, 010, 012, 016 to 018, SAF-01, 02, 04, 08, 10, 16, 19, 25, 27, 30 |
+| Partly met | 9 | SYS-004, 005, 013, 015, SAF-03, 11, 14, 15, 29 |
+| **Not met** | 19 | SYS-001, 003, 006, 007, 009, 011, 014, SAF-06, 12, 17, 21, 22, 28, 37 to 40, LEG-01, 03 |
+| Not designed yet, or only as a concept | 16 | SAF-05, 07, 09, 13, 18, 20, 23, 24, 26, 31 to 36, 41 |
+| Not studied or not started | 17 | SYS-002, 008, 010, 012, 016 to 018, SAF-01, 02, 04, 08, 10, 16, 19, 25, 27, 30 |
 
 Humidity, daylight and escape were met on floor plan B of the old trailer. **The gooseneck has another shape and about 20% more shell, so these must be shown again, and so must every figure here on heat, cold and power.** By the reviewer's hand sum the 3.5 kW backup heater has no reserve left in the bigger body.
 
-The fifteen that are not met. Heat, storm, glue and frame figures marked * are provisional, their reviews are still running:
+The nineteen that are not met. Heat, storm, glue and frame figures marked * are provisional, their reviews are still running:
 
 | Requirement | Now | Asked |
 | --- | --- | --- |
-| SYS-001 Weight | 9.0% margin | 10% until preliminary design closes |
+| SYS-001 Weight | 5.3% on the present gooseneck | 10% until preliminary design closes |
+| SYS-006 One failure | 44 of 90 failures looked at can alone hurt somebody or stop something people need | None may |
+| SYS-007 By hand | First list made. Seven hand controls or signs are missing | Every automated function |
 | SYS-011 Escape | No safe second way out of the raised bed, more than 1.9 m above the road | Two ways, without power or tools |
 | SAF-28 Room to turn | 117 mm to the cab on level ground, gone at about 7 degrees of tilt | 75 mm at 6 degrees |
-| SYS-014 Harvest | About 660 g/day at most in the best months, 298 in winter mode | 800 and 300 g/day |
-| SYS-003 Three days without sun | Ordinary Energy saver never reaches 72 hours on six packs. A stricter step does with a new battery: diesel heater, no hot water, no drying or cooling. Draft of the electrical study. In hot weather that step is not survivable: 44 to 48 °C in a Phoenix July * | 72 hours in every month with an aged battery |
-| SAF-03 Stable on the road | Holds at 88 km/h by model. At 105 km/h it only just passes with 19% on the hitch and fails with 18% | 105 km/h in every allowed loading. No hitch share between 17 and 21% leaves room for that |
+| SYS-014 Harvest | 595 to 745 g/day from March to October, short in every city. The winter 300 is met | 800 and 300 g/day |
+| SYS-003 Three days without sun | Ordinary Energy saver never reaches 72 hours on six packs. A stricter step without hot water, drying or cooling does so in only about 66% of cases in a Minneapolis January, worst about 57 hours. In hot weather it is not survivable: 44 to 48 °C in a Phoenix July, and cooling lasts at most 9 hours. Provisional * | 72 hours in every month with an aged battery |
+| SAF-38 Hitch load before every trip | All cargo at the front of the lower floor puts 1,213 to 1,247 kg on the hitch *. No loading plan | 1,191 kg at most |
+| SAF-40 Two ways out of every sleeping area | The raised bed has only its stairs | Two separate ways, with a way down to the ground |
+| SAF-39 No chemicals at the power bay | The dosing machine sits below the bay in floor plan B | Written acceptance by its maker or a fire engineer, or another place |
 | SYS-009 Leaks | Stopped in about 38 seconds with all taps shut. Not known while a tap runs. A leak at the drinking tank cannot be shut off by itself | 60 seconds, always |
 | SAF-12 *Legionella* | Hand taps cannot flush by themselves | Automatic flush after 3 days |
 | SAF-06 Rated for the load | Rails and neck pass at concept level. The open hitch beam failed in twist, 0.3 to 0.5 *; a closed box replaces it. Twist at the hangers is open. Neck corner, bolts, axle tube and brakes are not checked | 12,500 lb with full life |
@@ -53,16 +65,16 @@ The fifteen that are not met. Heat, storm, glue and frame figures marked * are p
 
 ## Conditions
 
-1. **Settle the trailer first.** The gooseneck with a bed over the truck was chosen partly because it looked steadier. The finished sway study does not support that, and it misses the weight rule, the second way out and the cab clearance. The bumper-pulls score higher and keep the 10% on paper, but have not had the same sway test. Run it, score again, then decide with the owner, together with 88 or 105 km/h as the towing speed.
-2. **Bring the weight back to 10% margin** (weight search, DEC-028). At least 57 kg must come out, about 170 kg with the wet mushroom straw (16), more power equipment (18) and new garden parts (79) from the food and electrical drafts. A second way of cooling must be counted too. If it cannot be cut, DEC-020 says to go back to the longer bumper-pull.
-3. **Check the gooseneck in detail:** neck corner, twist, axles, brakes that cannot lock, legs, side wind, and softer tyres in the sway model. The limit stays 88 km/h, at least 17% on the hitch and at most 100 kg of loose things over the truck. Locked house wheels in a gentle turn swing the house out, so this comes first.
+1. **Settle the trailer first.** The gooseneck with a bed over the truck was chosen partly because it looked steadier. The finished sway study does not support that, and it misses the weight rule, the second way out and the cab clearance. The bumper-pulls score higher and keep the 10% on paper, but have not had the same sway test. Run it, score again, then decide with the owner. The towing speed is decided: 88 km/h (55 mph) at most (DEC-030).
+2. **Bring the weight back to 10% margin** (DEC-028): choose the trailer that keeps it, or take out 58 kg from the shorter gooseneck or 265 kg from the present one.
+3. **Check the gooseneck in detail:** neck corner, twist, axles, brakes that cannot lock, legs, side wind, and softer tyres in the sway model. The limit stays 88 km/h, at least 18% on the hitch and at most 100 kg of loose things over the truck. Locked house wheels in a gentle turn swing the house out, so this comes first.
 4. **Find a safe second way out of the raised bed.** If there is none, nobody sleeps there and the trailer choice is open again.
-5. **Settle the harvest against weight and power** (DEC-021). If 800 g/day does not fit, the owner decides on the target.
-6. **Find a second way to keep one place cool** when the main cooling fails. Until then nobody who cannot leave alone, pets included, may stay behind when the forecast is above 30 °C, and people leave before the rooms reach 30 °C. A power-saving mode for hot weather must keep cooling on.
-7. **Write the missing lists:** automated functions (SYS-007) and the failure table (SYS-006). Decide with the owner whether the 72 sunless hours may be met by a stricter step than Energy saver, which is weaker than the brief, and check that people can live safely in it.
+5. **Settle the harvest against weight and power** (DEC-021). 800 g/day is missed in every city. The owner decides on the target after the trailer is chosen; until then it stays.
+6. **Find a second way to keep one place cool** when the main cooling fails. Until then nobody who cannot leave alone, pets included, may stay behind when the forecast is above 30 °C, and everyone leaves after 30 minutes without cooling or at 30 °C in the rooms, whichever is first. At a hard noon that takes about 15 minutes *. A power-saving mode for hot weather must keep cooling on.
+7. **Close the gaps of the first failure analysis** (`reports/gate-3/failure-analysis.md`), those that can hurt somebody first, and finish its two lists (SYS-006, SYS-007). Decide with the owner whether the 72 sunless hours may be met by a stricter step than Energy saver, which is weaker than the brief, and check that people can live safely in it.
 8. **Settle the open water points** (DEC-023): emptying before frost, leaks while a tap runs, and flushing. The loop shower stays locked off until germ tests pass.
 9. **Read the published NFPA 1192 and NFPA 70** before the exits, gas, fuel and electrical details are frozen.
-10. **All 47 hazards are still open.** 39 of them could badly hurt or kill. None of those may be open at Gate 3.
+10. **All 59 hazards are still open.** 49 of them could badly hurt or kill. None of those may be open at Gate 3.
 
 ## What would turn this into a no-go
 
@@ -81,7 +93,7 @@ The fifteen that are not met. Heat, storm, glue and frame figures marked * are p
 
 ## Review
 
-A separate reviewer, not the author, read the set as it then stood (51 requirements, 34 hazards) on 2026-12-24 and made 15 findings, 8 of them serious. HZ-46, HZ-47, SAF-37 and the provisional figures came later and were not part of any review of this set. All were acted on:
+A separate reviewer, not the author, read the set as it then stood (51 requirements, 34 hazards) on 2026-12-24 and made 15 findings, 8 of them serious. HZ-46 to HZ-59, SAF-37 to SAF-41 and the provisional figures came later and were not part of any review of this set. All were acted on:
 
 - **The verdict was too kind.** It called the weight test passed at 23%. It is not met.
 - **Missing hazards:** rollover, tyre or wheel failure, and the house coming off the hitch. Added as HZ-35 to HZ-37 with SAF-30 to SAF-32.

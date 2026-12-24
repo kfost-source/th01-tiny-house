@@ -24,7 +24,7 @@ TEXT = dict(
     uv_pair_w=28,             # reports/gate-1/water-system.md, two lamps of up to 14 W, SOURCED
     flush_pump_w=157,         # 11.4 L/min at 2.07 bar and 25% efficiency, CALCULATED here; the pump is not chosen, ASSUMED
     dosing_supply_w=338,      # dosing machine requirement ELE-04, v3_requirements.csv, SOURCED
-    waste_tank_l=100, feed_tank_l=25,        # reports/gate-1/water-system.md, DEC-023
+    feed_tank_l=25,           # reports/gate-1/water-system.md, DEC-023
     rinse_l_day=1.0,          # sim/moisture/house.py, dosing rinse in the waste sum, ASSUMED
     clean_l=40, clean_days=30,               # dosing machine's cleaning, 10 L soak and four rinses, watered down on the way out; hand sum from its code, CALCULATED
     garden_l_day=20)          # interfaces/ICD-01-dosing-machine.md
@@ -48,7 +48,7 @@ def _figures():
     f["dosing water to the waste tank, L/day"] = round(D["crop kits connected", "to the drain"] / D["crop kits connected", "sent to the garden"] * TEXT["garden_l_day"] + TEXT["clean_l"] / TEXT["clean_days"], 1)
     for size in ("20 L", "29 L"):
         lost = [v for (c, r), v in D.items() if c == size + " delivery" and "power is lost" in r]; f[f"one lost batch for a {size} delivery, to the drain, L"] = [round(min(lost)), round(max(lost))]
-    f["room left in the waste tank at its 95% stop, L"] = round(.05 * TEXT["waste_tank_l"], 1)
+    f["room left in the waste tank at its 95% stop, L"] = round(.05 * P["water"]["tank_waste"]["value"], 1)
     f["sent to the garden without level sensors, L/day"] = round(D["no crop kits", "sent to the garden"])
     f["hours for the coils to fill the feed tank"] = round(TEXT["feed_tank_l"] / P["water"]["vapor_recovered"]["value"] * 24)
     f["fan power behind the daily budget, W"] = round(P["energy_full"]["fans"]["value"] / 24 * 1000)
@@ -80,7 +80,7 @@ def table():
     for n, m in load("interfaces/mismatches.yaml").items():
         files = {True: "still there", False: "gone", None: "cannot tell"}[found[n]] if n in found else "not calculable"
         if m["status"] == "closed" and found.get(n): files = "CHECK BY HAND: numbers still show it"
-        rows.append((n, m["title"] + (" (safety)" if m["safety"] else ""), ", ".join(m["owner"]), m["status"], files, m["decision"] or "", ", ".join(m["proof"])))
+        rows.append((n, m["title"] + (" (safety)" if m["safety"] else ""), ", ".join(m["owner"]), m["status"], files, m["decision"] or "", ", ".join(m["proof"]), ", ".join(m.get("fmea", [])) or "no row"))
     return sorted(rows, key=lambda r: ("(safety)" not in r[1], r[0]))
 
 
@@ -89,6 +89,6 @@ if __name__ == "__main__":
     R = table(); count = {s: sum(r[3] == s for r in R) for s in ("open", "answered", "decided", "closed")}
     print(); [print(f"{r[0]} {r[3]:8}{r[4]:34}{r[1]}  [{r[2]}]" + (f"  {r[5]}" if r[5] else "")) for r in R]; print(count)
     if "--write" in sys.argv:
-        head = "| No. | Mismatch | Owner | Status | In the design files | Decision | Proof |\n| --- | --- | --- | --- | --- | --- | --- |\n"
-        text = f"# Status of the mismatches\n\nMade by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit. {count['open']} open, {count['answered']} answered, {count['decided']} decided, {count['closed']} closed. *Answered*: the owner has an answer on paper, still to be pushed and verified. *Decided*: chosen, but the design files do not show it yet.\n\n" + head
+        head = "| No. | Mismatch | Owner | Status | In the design files | Decision | Proof | Failure analysis |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n"
+        text = f"# Status of the mismatches\n\nMade by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit. {count['open']} open, {count['answered']} answered, {count['decided']} decided, {count['closed']} closed. Rows FM-... are in [safety/fmea.csv](../safety/fmea.csv), explained in [the failure analysis](../reports/gate-3/failure-analysis.md). *Answered*: the owner has an answer on paper, still to be pushed and verified. *Decided*: chosen, but the design files do not show it yet.\n\n" + head
         (ROOT / "interfaces/status.md").write_text(text + "".join("| " + " | ".join(r) + " |\n" for r in R), encoding="utf-8")

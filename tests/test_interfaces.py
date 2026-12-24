@@ -5,6 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT / "interfaces"))
 import check as C  # noqa: E402
 SHEETS = sorted((ROOT / "interfaces").glob("ICD-0[2-9]*.md"))
+FMEA = {l.split(",")[0] for l in (ROOT / "safety/fmea.csv").read_text(encoding="utf-8").splitlines()}
 LIST = (ROOT / "interfaces/mismatches.md").read_text(encoding="utf-8")
 
 
@@ -36,6 +37,7 @@ def test_the_register_and_the_list_and_the_test_plan_agree():
     assert set(reg) == listed and sum(m["safety"] for m in reg.values()) == 9
     for n, m in reg.items():
         assert m["status"] in ("open", "answered", "decided", "closed") and (m["status"] == "open") == (m["decision"] is None), n
+        assert all(f in FMEA for f in m.get("fmea", [])), n
         assert m["proof"] and all(n in tests[t] for t in m["proof"]), n
 
 
