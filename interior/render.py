@@ -55,7 +55,8 @@ def scene(d, out, only):
     for f in ("south", "far"): wall(f, 0 - T, L + T, -140, Z - 180, [[dr[0], dr[1], 0, Z - 180]] if f == "far" else [], "wall")
     box("door", (dr[0], dr[1], W + 50, W + 100, 0, 2000), "wood"); box("doorhandle", (dr[1] - 110, dr[1] - 60, W + 20, W + 50, 950, 1090), "dark")
     wall("front", -T, W + T, Z - 180, H, g("front"), "wall"); wall("rear", -T, W + T, -140, H, g("rear"), "wall"); box("frontlow", (-T, 0, 0, W, -140, Z), "wood", 0); s = d["skylight"]; wall("roof", F0 - T, L + T, -T, W + T, [s], "ceil")
-    box("floor", (0, L, 0, W, -140, 0), "floor", 0); box("deck", (F0, 0, 0, W, Z - 180, Z), "wood", 0)
+    box("floor", (0, L, 0, W, -140, 0), "floor", 0)
+    if F0: box("deck", (F0, 0, 0, W, Z - 180, Z), "wood", 0)
     import random; random.seed(4)
     def plant(x, y, z, r, h, m="leaf", n=34):
         vs, fs = [], []
@@ -93,10 +94,10 @@ def scene(d, out, only):
             box("cab", (q[0], q[1], q[2] + 20, q[3], 80, 865), "wood"); box("kick", (q[0], q[1], q[2] + 70, q[3], 0, 80), "dark", 0); box("top", (q[0], q[1], q[2], q[3], 865, 900), "top"); box("pull", (q[0] + 120, q[1] - 120, q[2] + 8, q[2] + 20, 800, 815), "dark", 2e-3); box("hob", (q[0] + 220, q[0] + 520, q[2] + 60, q[3] - 60, 900, 906), "dark")
         elif k in ("low shelves", "third mushroom box"):
             if k[0] == "t": box("mush", q, "wood"); continue
-            for z in (q[4], (q[4] + q[5]) // 2):
-                box("sh", (*q[:4], z, z + 20), "wood"); box("lp", (q[0] + 40, q[1] - 40, q[2] + 150, q[3] - 150, z + 330, z + 338), "grow", 0)
-                for a in range(7):
-                    for y in (110, 330): plant((q[0] + 90 + a * (q[1] - q[0] - 180) / 6) / 1000, (q[2] + y) / 1000, (z + 40) / 1000, .085, .13, "leaf2" if a % 2 else "leaf", 24)
+            for z in range(int(q[4]), int(q[5]) - 100, (q[5] - q[4]) // x["tiers"]):
+                box("sh", (*q[:4], z, z + 20), "wood"); box("lp", (q[0] + 40, q[1] - 40, q[2] + 150, q[3] - 150, z + 350, z + 358), "grow", 0)
+                for a in range(4):
+                    for y in (110, 330): plant((q[0] + 90 + a * (q[1] - q[0] - 180) / 3) / 1000, (q[2] + y) / 1000, (z + 40) / 1000, .085, .13, "leaf2" if a % 2 else "leaf", 24)
         elif k == "stairs":
             n = x["steps"]; w = (q[1] - q[0]) / (n - 1)
             for i in range(1, n): e = q[1] - (i - 1) * w; box("step", (e - w, e, q[2], q[3], 0, Z / n * i - 28), "wood"); box("tread", (e - w - 5, e + 18, q[2], q[3], Z / n * i - 28, Z / n * i), "floor"); box("glow", (e + 1, e + 3, q[2] + 60, q[3] - 60, Z / n * i - 45, Z / n * i - 38), "lamp", 0)
@@ -127,8 +128,12 @@ def scene(d, out, only):
     r = -d["floor"]; box("ground", (-60000, 60000, -60000, 60000, r - 50, r), "ground", 0)
     for y in (180, W - 400):
         for a in (-450, 450): bpy.ops.mesh.primitive_cylinder_add(radius=.385, depth=.235, location=((d["axle"] + a) / 1000, (y + 110) / 1000, (r + 385) / 1000), rotation=(math.pi / 2, 0, 0)); bpy.context.object.data.materials.append(M["tyre"])
-    for y in (250, W - 340): box("rail", (-100, L, y, y + 90, -445, -140), "metal"); box("jack", (-60, 20, y, y + 90, r, -140), "metal"); box("nk", (F0 + 100, 0, y, y + 90, Z - 460, Z - 185), "metal")
-    box("pin", (-2500, -2380, W / 2 - 60, W / 2 + 60, 500, Z - 200), "metal"); [box("pv", (x - 1027, x + 1027, y - 546, y + 546, H + 150, H + 185), "solar") for x, y in d["pv"]]; [box("st", (dr[0], dr[1], W + T + 20 + i * 260, W + T + 280 + i * 260, r, r + 600 - i * 200), "wood") for i in range(3)]
+    for y in (250, W - 340): box("rail", (-100, L, y, y + 90, -445, -140), "metal"); box("jack", (-60, 20, y, y + 90, r, -140), "metal"); F0 and box("nk", (F0 + 100, 0, y, y + 90, Z - 460, Z - 185), "metal")
+    if F0: box("pin", (-2500, -2380, W / 2 - 60, W / 2 + 60, 500, Z - 200), "metal")
+    else:                                                                # tongue: two legs to the ball
+        for y in (295, W - 295): p0, p1 = Vector((d["ball"], W / 2, -360)) / 1000, Vector((100, y, -300)) / 1000; bpy.ops.mesh.primitive_cube_add(size=1, location=(p0 + p1) / 2); o = bpy.context.object; o.scale = ((p1 - p0).length, .09, .2); o.rotation_euler = (p1 - p0).to_track_quat("X", "Z").to_euler(); o.data.materials.append(M["metal"])
+        box("coupler", (d["ball"] - 90, d["ball"] + 200, W / 2 - 60, W / 2 + 60, -420, -260), "dark"); box("tjack", (d["ball"] + 350, d["ball"] + 420, W / 2 - 35, W / 2 + 35, r, 50), "dark")
+    [box("pv", (x - 1027, x + 1027, y - 546, y + 546, H + 150, H + 185), "solar") for x, y in d["pv"]]; [box("st", (dr[0], dr[1], W + T + 20 + i * 260, W + T + 280 + i * 260, r, r + 600 - i * 200), "wood") for i in range(3)]
     for i in range(60): a = random.uniform(0, 6.28); D_ = random.uniform(14, 45); bpy.ops.mesh.primitive_ico_sphere_add(radius=random.uniform(1.2, 3), subdivisions=2, location=(D_ * math.cos(a) + 2, D_ * math.sin(a), random.uniform(.3, 1.6))); bpy.context.object.data.materials.append(M["leaf"])
     w = bpy.data.worlds.new("w"); S.world = w; w.use_nodes = True; bg = w.node_tree.nodes["Background"]; bg.inputs[0].default_value = (.62, .76, 1, 1); bg.inputs[1].default_value = 1.6
     sn = bpy.data.lights.new("sun", "SUN"); sn.energy = 5; sn.angle = .01; sn.color = (1, .91, .78); so = bpy.data.objects.new("sun", sn); so.rotation_euler = Vector((-.45, 1, -.85)).to_track_quat("-Z", "Y").to_euler(); S.collection.objects.link(so)

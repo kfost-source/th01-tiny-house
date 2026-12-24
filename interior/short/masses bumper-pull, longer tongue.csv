@@ -3,7 +3,7 @@ power_wiring,low power box,10,600,38,542,1000
 interior,low power box,4,600,38,542,1000
 trailer_extras,chemical box,17,370,2108,542,540
 climate,outdoor units,50,-322,1073,1082,330
-battery,battery box,316,4245,1073,501,610
+battery,battery box,316,4265,1073,501,610
 water_system,treated greywater,12,1550,1073,622,900
 water_system,waste tank,12,2480,1073,594,620
 bathroom,shower,53,2525,380,1862,770
@@ -32,18 +32,18 @@ interior,far bench,15,7263,1871,1062,926
 interior,table,14,7270,1073,1567,820
 climate,climate units,41,3518,1073,3112,415
 climate,climate units 2,33,3920,1478,3112,370
-interior,bed,28,1055,765,1137,2030
+interior,bed,40,1055,765,1137,2030
 interior,clothes shelf,3,1055,765,1037,2030
 interior,hob cupboard,35,4412,1866,1287,595
 interior,bay panel 1,4,4730,1866,1504,30
 interior,bay panel 2,4,5765,1866,1504,30
-garden_doser,low shelves,20,5248,1846,1810,1001
-garden_doser,third mushroom box,10,5248,1846,1227,1001
+garden_doser,low shelves,20,5450,1846,1592,595
+garden_doser,third mushroom box,10,4947,1865,1412,400
 solar,ground panels,110,4725,1163,1437,2050
 power_wiring,wiring,63,3563,1073,2737,7726
 climate,ducts,27,3563,1073,2737,7726
 interior,"floor, wall and ceiling finishes, trim, lamps",81,3563,1073,2737,7726
-interior,entry steps,12,3555,1846,1037,700
+interior,entry steps,12,3475,1846,1037,700
 automation,controls,35,3563,1073,2737,7726
 safety,alarms,25,3563,1073,2737,7726
 trailer_extras,rear guard and tape,35,7826,1073,507,200
@@ -51,16 +51,17 @@ trailer_extras,ladder at the bench window,4,7108,0,507,200
 trailer_extras,"handrail, blinds, curtain",6,3563,1073,2037,7726
 trailer_extras,screens closed by hand,36,4725,400,2307,1980
 trailer_extras,air duct and grilles at the bed,3,1055,1500,3037,2000
-trailer_extras,hand vent in the front door,1,3555,1846,1037,700
+trailer_extras,hand vent in the front door,1,3475,1846,1037,700
 trailer_extras,frame under the power bay,12,5248,1841,2717,1065
 trailer_extras,patches at rear window and hatch,9,5248,1841,2717,1065
+trailer_extras,escape ladder at the bath window,4,2550,0,507,200
 trailer_extras,box for two diesel cans,3,6250,310,1552,997
 small_items,Wet root media left in the trays,35.0,4725,400,2307,1980
 small_items,Living plants,15.0,4725,400,2307,1980
 small_items,Water left in channels and pipes,8.0,6248,270,2707,1000
 small_items,Garden front and end panes with sliders,30.0,4725,400,2307,1980
-small_items,Fire barrier over the battery and around the power bay,25.0,4245,1073,501,610
-small_items,Battery box heating and stone guard,12.0,4245,1073,501,610
+small_items,Fire barrier over the battery and around the power bay,25.0,4240,1073,501,610
+small_items,Battery box heating and stone guard,12.0,4240,1073,501,610
 small_items,Heated covers for the two tanks under the floor,12.0,1550,1073,622,900
 small_items,Dosing machine base and road mounts,20.0,6250,310,1552,997
 small_items,Side walls of the dosing machine bay,12.0,6250,310,1552,997
@@ -73,12 +74,12 @@ small_items,Tank and pump for caught water,4.0,1700,800,1047,270
 small_items,Ladder at the bed window,4.0,850,1946,1237,500
 small_items,Wet media in the shelves and at the vines,10.0,6248,270,2707,1000
 small_items,Wheel covers and their frames,12.0,axle,1073,637,1800
-small_items,Outside doors for battery and inverter bay,8.0,4245,1073,501,610
+small_items,Outside doors for battery and inverter bay,8.0,4240,1073,501,610
 small_items,Drip barrier and pipe insulation under the floor,6.0,3925,400,1082,360
 small_items,"Backup diesel heater with housing, exhaust, own battery and 5 L of fuel",26.0,6425,523,567,650
 small_items,"Kitchen duct, wall caps and flaps for hood and shower fan",3.0,6283,1866,1287,996
 windows_doors,skylight,48,4745,575,3277,1870
-windows_doors,door,28,3555,2146,1837,760
+windows_doors,door,28,3475,2146,1837,760
 water,drinking water on the road,30,4860,410,1174,1110
 water,garden tanks on the road,25,3925,400,1082,360
 cargo,belongings in stairs,45,1055,765,1037,2030
@@ -98,6 +99,8 @@ solar,roof panel far 2,14,4068,1709,3427,2054
 solar,roof panel far 3,14,6132,1709,3427,2054
 solar,roof panel sun 1,14,2004,437,3427,2054
 solar,roof panel sun 2,14,6737,437,3427,2054
+interior,bed wall,18,2115,761,2057,30
+interior,bath side wall,12,2717,1537,1887,1175
 chassis,tongue,114,-1250,1073,640,2300
 chassis,lower frame,572,3863,1073,547,7726
 chassis,axles and wheels,415,axle,1073,397,900
