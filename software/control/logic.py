@@ -244,7 +244,6 @@ class Climate(Controller):
         # moisture
         rh = s["rh_room"]; rg = s["rh_garden"]; to = s["t_out"]
         dry = shed_b < 2 and not strict and mode not in ("TRAVEL", "EMERGENCY") and ((rh is not None and rh > .53) or (rg is not None and rg > garden_limit(to)))
-        damper = mode not in ("TRAVEL", "EMERGENCY") and to is not None and to > c["damper_min_out"] and rg is not None and rg > .80
         hood = bool(m["hood"] and s["win_desk"] and not run and s["burner_on"] is False)
         # heat, first alarm: cooling lost in the hot season, or any room over 28 C whatever the season. Not knowing counts as hot
         if to is not None and (to > c["hot_season_c"] or ("hot_t" not in self.nvm and to > c["hot_unknown_c"])): self.nvm["hot_t"] = now
@@ -258,6 +257,9 @@ class Climate(Controller):
         if self.hold("cool_again", now, not risk, c["heat_clear_s"]): self.nvm.pop("risk_t", None)
         late = risk and now - self.nvm.setdefault("risk_t", now) >= c["leave_after_s"]
         if mode != "TRAVEL" and (late or not rooms or max(rooms) > c["leave_at_c"]): alarms.append("EVERYONE LEAVE NOW: a room is over 30 C, or the cooling has been off for half an hour, or no thermometer works")
+        # garden vent: for damp, for stale air, and for heat when it is cooler outdoors. Saving water comes after both
+        need = worst > c["co2_alarm"] or (risk and t is not None and to is not None and to < t - 1); short = s["lvl_fresh"] is None or s["lvl_fresh"] < c["water_short"]
+        damper = mode not in ("TRAVEL", "EMERGENCY") and to is not None and to > c["damper_min_out"] and (need or (rg is not None and rg > .80 and not short))
         # outside screens: down before the heat, in for wind and for the road
         shade = mode != "TRAVEL" and hot and (to is None or to > c["screens_out_c"] or (t is not None and t > cool - 1)); calm = s["wind"] is not None and s["wind"] < c["screens_wind_m_s"]
         if shade and calm and self.hold("screens", now, s["screens_down"] is not True, 120): alarms.append("HOT DAY: lower the outside screens now, by hand if they do not move")

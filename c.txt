@@ -1,19 +1,8 @@
-................................F..............                          [100%]
-================================== FAILURES ===================================
-_ test_heat_alarm_on_a_cool_morning_of_the_hot_season_and_at_28_in_any_season _
-
-    def test_heat_alarm_on_a_cool_morning_of_the_hot_season_and_at_28_in_any_season():
->       h = H.House(t_out=lambda now: 38 if now < 3600 else 12, t_room=24, soc=1.0).run(3600, 30); h.run(3600, 30); assert not h.act["text"]; h.faults = {"heatpump": "dead"}; h.run(5); assert h.act["text"], "12 C outdoors, but hot yesterday"
-                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^
-E       assert not True
-
-tests\test_controls.py:220: AssertionError
+................................................                         [100%]
 ============================= slowest 5 durations =============================
-1.16s call     tests/test_controls.py::test_washing_hands_and_a_refilling_pressure_tank_are_no_leak
-1.05s call     tests/test_controls.py::test_working_cooling_never_reaches_the_first_alarm
-1.01s call     tests/test_controls.py::test_leaking_tank_raises_an_alarm_and_normal_use_does_not
-1.01s call     tests/test_controls.py::test_everyone_leaves_after_half_an_hour_without_cooling
-0.88s call     tests/test_controls.py::test_hand_confirmation_runs_out
-=========================== short test summary info ===========================
-FAILED tests/test_controls.py::test_heat_alarm_on_a_cool_morning_of_the_hot_season_and_at_28_in_any_season
-1 failed, 46 passed, 13 deselected in 11.40s
+1.20s call     tests/test_controls.py::test_leaking_tank_raises_an_alarm_and_normal_use_does_not
+1.04s call     tests/test_controls.py::test_hand_confirmation_runs_out
+0.75s call     tests/test_controls.py::test_co_stop_latches_and_the_wall_thermostat_cannot_beat_it
+0.72s call     tests/test_controls.py::test_garden_pump_runs_on_the_road_and_the_cab_hears_when_it_stops
+0.69s call     tests/test_controls.py::test_everyone_leaves_after_half_an_hour_without_cooling
+48 passed, 13 deselected in 11.33s

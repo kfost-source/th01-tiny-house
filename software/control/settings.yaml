@@ -58,6 +58,7 @@ climate:
   co2_boost: 1000        # ppm
   co2_alarm: 2000
   fresh_min_l_s: 5       # below this airflow the other fan starts
+  water_short: 0.35      # drinking tank under this: garden vent shut to save water, unless the air or the heat needs it. ASSUMED
   damper_min_out: 3      # degC outside; colder than this the garden vent stays shut
   backup_start: 12       # degC in the room, or 2.5 K under the mode's setting if that is lower
   backup_band: 3         # K warmer before it stops

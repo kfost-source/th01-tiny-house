@@ -236,6 +236,12 @@ def test_a_stopped_fan_wakes_people_at_once_and_the_bed_alarm_reads_the_bed():
     h = H.House(knob="TRAVEL", people=0).run(300, 5); assert not h.act["air_alarm"]
 
 
+def test_garden_vent_stays_shut_when_water_is_short_unless_air_or_heat_needs_it():
+    def vent(**k):
+        h = H.House(t_out=k.pop("t_out", 15), t_room=k.pop("t_room", 22)); h.level["fresh"] = k.pop("fresh", .8); h.co2 = k.pop("co2", 800); h.faults = {"rh_garden": .85}; h.run(2); return h.out["CLM"]["damper"]
+    assert vent() and not vent(fresh=.2) and vent(fresh=.2, co2=2500) and vent(fresh=.2, t_room=29) and not vent(fresh=.2, t_room=29, t_out=40) and not vent(t_out=1)
+
+
 def test_outside_screens_go_down_before_the_heat_and_come_in_for_wind_and_the_road():
     h = H.House(t_out=26, t_room=22).run(5); assert h.screens; h.wind = 15; h.run(5); assert not h.screens; h.wind = 2; h.run(5); h.knob = "TRAVEL"; h.run(5); assert not h.screens
     h = H.House(t_out=5).run(5); assert not h.screens
