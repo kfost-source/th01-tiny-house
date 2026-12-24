@@ -34,6 +34,10 @@ Recommended: count on way 3 now, and treat better lamps as a gain once a real pr
 - [RTU5028](https://bliiot.com/products/gsm-3g-4g-lte-power-status-monitoring-alarm-rtu5028): 9 to 36 V DC and only 30 mA, but no thermometer, 8 h on its own battery, and no 4G bands are listed.
 - [Sensaphone Sentinel](https://sensaphone.com/products/sensaphone-sentinel-monitoring-system-with-cellular-modem): 12 to 24 V DC and real phone calls, but 8 h on its own battery, 7 W, 4.7 kg and $1,735.
 
+## Provisional answers
+
+Project coordinator, 2026-12-24, sent to the owners to check: the spring valve with up to 25 s is accepted at the tank, with a quick solenoid behind the pump. The Truma frost valve stays, with a pump of 2.8 bar or less. The garden lamps are 120 V bars at 2.9 µmol/J; electrical checks a fixed lock that dims or stops them while cooking.
+
 ## Review
 
 One separate reviewer opened every link and had 11 findings, five of which changed a verdict; all acted on, corrections not reviewed again.

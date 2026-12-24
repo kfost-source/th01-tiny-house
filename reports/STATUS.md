@@ -298,3 +298,11 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Checked** by a separate reviewer, 16 findings, acted on; corrections tested, not reviewed again.
 - **Replacements:** `bom/replacements.md`. Fitting published figures exist for smoke relay, mixing valve, 750 W heater and expansion vessel, each with a condition. **Nothing fitting was found** for the main valve at the tank on this 24 V bus, for a frost valve that surely drains at 3.8 bar, or for 48 V garden lamps at 3.0 µmol/J; there the design has to change.
 - **Next:** owners answer the misfits; look up tanks to order, a 750 W heater, 48 V lamps, breakers and sensors.
+
+## Which test proves which safety rule (Gate 3, 2026-12-24)
+
+- **Result:** `interfaces/safety-coverage.md`, made from `safety-coverage.yaml` by `coverage.py`. Of 49 safety rules, 31 have no test of their limits: 9 have none at all, and 22 are only read, in the walk through the handbook (IT-26), which proves no number. 22 of those 31 guard against harm that can kill several people. 21 have neither such a test nor any part. The plan checks the main limits of 10 rules and a piece of 8 more. No rule has both a full test and all its parts.
+- **First to close:** list of protections (SAF-41), electric shock (SAF-09), battery (SAF-01, 02), heat without cooling (SAF-21, known to fail), fire and ways out (SAF-10, 40, SYS-011), wind (SAF-17). None needs the trailer except the last two in part.
+- **Corrected:** IT-06, IT-13 and IT-25 had softer limits than the rules; nothing was run against the new ones.
+- **Hazards no rule really covers:** HZ-24, 30, 56 and 58, in part.
+- **Unproven:** the judgments are by hand. One separate review, 18 findings, acted on, corrections not reviewed again. No rule is proven by any of this.

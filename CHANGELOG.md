@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Which test proves which safety rule (`interfaces/safety-coverage.md`), with the rules that have no test or no part, most dangerous first. Three tests of the plan brought up to the rules.
 - First parts and price list (`bom/`): 44 example parts with links, published weights and sizes against the design, and thirteen that do not do what the design needs. About $26,600 for the 33 lines priced in dollars, far from the whole house. Possible replacements in `bom/replacements.md`; none found for the main valve at the tank, the frost valve and 48 V garden lamps. Research only; nothing chosen or bought.
 - Owner's handbook, first draft (`handbook/`): nine emergency cards and five routines, each step with its source. Writing it found 23 contradictions or steps nobody has designed, M-33 to M-55, 21 about safety (`interfaces/mismatches.md`); nine have a provisional answer, now on the cards. Nothing is built or tested.
 - Test procedures for loss of cooling, stale air at night, smoke, carbon monoxide and drinking water (`interfaces/test-procedures.md`), with hand sums and a fault table (`sim/interfaces/safety_first.py`). Four new safety mismatches, M-29 to M-32. Part 2: refrigerant leak, empty water heater, hot water in every mode (`interfaces/test-procedures-2.md`, `sim/interfaces/gas_and_heater.py`).
