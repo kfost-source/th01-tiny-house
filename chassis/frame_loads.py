@@ -45,6 +45,22 @@ def plate_ends(b):
     return e
 
 
+def columns(b, half=170, near=40):
+    """x of the hanger's bolt columns, for a hanger centred at b. Inside the hanger the paired angles of a cross-member set two of them; the rest go as far out as they fit.
+    Second result: False if an angle's bolts would cut the hanger's edge, so this axle place cannot be used."""
+    f = C["frame"]; tw = f["sections"]["C5"]["tw"]; g, leg = f["clip"]["gauge"], f["clip"]["leg"]; got = []; ok = True; shut = []
+    for k in f["clip"]["short"]:
+        w = f["cross"][k]["x"] - f["sections"]["C5"]["b"] / 2
+        for lo, hi, x in ((w - leg, w, w - g), (w + tw, w + tw + leg, w + tw + g)):
+            d = abs(x - b)
+            if d <= half + 5: got.append(x)
+            elif d < f["hanger"]["half"] + 20: ok = False
+        shut.append((w - leg - 18, w + tw + leg + 18))
+    for x in sorted((b + q for q in range(-half, half + 1, 5)), key=lambda x: -abs(x - b)):
+        if len(got) < 5 and all(abs(x - y) >= near for y in got) and not any(p < x < q for p, q in shut): got.append(x)
+    return sorted(got), ok
+
+
 def lines(bl, supports):
     """Shear N and bending N mm along X at 1 g for the whole house. supports: [(x, kg up)]. Sagging is positive."""
     w = np.zeros_like(X); dx = X[1] - X[0]

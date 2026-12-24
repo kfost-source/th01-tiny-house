@@ -50,8 +50,9 @@ def test_vertical_member_bends_like_the_textbook():
 
 def test_joints_hold_and_a_weak_bolt_group_is_caught(monkeypatch):
     import joints as N
-    R, _ = N.rows(); assert min(r["safety"] for r in R) >= 1.5 and not any(r["slips"] for r in R) and N.tray()["safety"] >= 1.5
-    monkeypatch.setitem(N.J, "hanger_x", [-20, 20]); R, _ = N.rows(); assert R[0]["safety"] < 1.5
+    R, push, legs, info = N.rows(); assert min(r["safety"] for r in R) >= 1.5 and not any(r["slips"] for r in R) and N.tray()["safety"] >= 1.5
+    assert max(s for _, s in legs.values()) <= 160 and all(v["safety"] >= 1.5 for v in N.axle_tube().values() if isinstance(v, dict)) and N.axle_tube()["smaller 76 x 5 mm tube, 60%"] < 1
+    monkeypatch.setattr(N, "columns", lambda b: ([-20, 20], True)); R, *_ = N.rows(); assert R[0]["safety"] < 1.5
     assert N.group([(0, 0), (100, 0)], 0, 1000, 0) == pytest.approx(500) and N.group([(-50, 0), (50, 0)], 0, 0, 1e5) == pytest.approx(1000)
 
 
@@ -60,4 +61,4 @@ def test_stored_rail_results_pass():
     for n, r in zip(q[::2], q[1::2]):
         if n.startswith("first") or "no plates" in n or "no full" in n: continue        # shown for comparison
         r = json.loads(r); assert steel / r["HANG"][2] >= 1.5, n
-        for k in ("TOP", "WEB", "WEBC", "BOT"): assert 240 / r[k][2] >= 1.5, (n, k)
+        for k in ("TOP", "WEB", "WEBC", "BOT"): assert 240 / r[k][2 if "no sideways hold, 13 mm" in n else 0] >= 1.5, (n, k)        # joint edges included, but for one corner that needs the floor

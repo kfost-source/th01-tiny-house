@@ -70,7 +70,7 @@ def ends(f):
 def add(d, k, v): d[k] = d.get(k, 0) + v
 
 
-def build(case, step=100, water=None, shift=0.0, share=None):
+def build(case, step=100, water=None, shift=0.0, share=0.5, tube=1.0):
     """Frame with one load case. Masses from the floor plan, each split between the two rails by its place across the house."""
     c = C["cases"][case]; f = Frame(step); S = F["sections"]; r, l = F["rail"], F["leg"]; P = {k: props(v) for k, v in S.items()}; top = F["top"]; full = "jacks" in c
     bx = K.boxes(K.CHOSEN); wat = {k: x["liters"] for k, x in bx.items() if x.get("liters")} if full else water; bl, run = blocks(wat, K.v("limits", "loaded_mass") + (sum(wat.values()) - K.v("load_budget", "travel_water") if full else 0)); ax = axle_place(blocks()[0], run, TONGUE) + shift; gap = K.C["under_floor"]["gap"]
@@ -124,9 +124,9 @@ def build(case, step=100, water=None, shift=0.0, share=None):
             for s in (-1, 1):                                          # flexible steel hanger from the rail web down to the axle tube
                 m = f.member("hanger", (x, s * yh, hg["patch"][0]), (x, s * yh, hg["clamp"][1]), dict(A=k * b * hg["t"], Iy=k * b * hg["t"] ** 3 / 12, Iz=k * hg["t"] * b ** 3 / 12, J=k * b * hg["t"] ** 3 / 3, zy=hg["t"] / 2, yz=hg["half"], Aw=k * b * hg["t"])); f.links.append((near(rail[s], x), m[0])); ids[s] = m[-1]
             for s in (-1, 1):                                          # wheel: spring at the tyre, stiff arm to the foot of its hanger; the tube joins both sides
-                h = f.node(x + w["arm"], s * w["y"], 0, new=True); f.links.append((ids[s], h)); lift = c.get("lift", 0) if (n, s) == (0, -1) else 0; ks = w["rate"]; f.k[h, 2] = ks; add(f.f, (h, 2), ks * lift); f.k[h, 1] = 40.0; hub[s] = h; f.wheels.append((h, lift, ks))
+                h = f.node(x + w["arm"], s * w["y"], 0, new=True); f.links.append((ids[s], h)); lift = c.get("lift", 0) if (n, s) == (0, -1) else 0; ks = w["rate"]; lift += (1 - 2 * n) * (share - .5) * tot * G * up / 2 / ks; f.k[h, 2] = ks; add(f.f, (h, 2), ks * lift); f.k[h, 1] = 40.0; hub[s] = h; f.wheels.append((h, lift, ks))
             for s in (-1, 1): add(f.f, (hub[s], 0), tot * G * br / 4 * (1 + run / tot))
-            f.member("axle tube", (x, -yh, 360), (x, yh, 360), dict(A=2400, Iy=3.04 * F['tube']['I'], Iz=3.04 * F['tube']['I'], J=4 * F['tube']['I'], zy=38, yz=38, Aw=1200)); a = len(f.n); ids2 = [i for i in range(a) if abs(f.n[i][2] - 360) < 1 and abs(f.n[i][0] - x) < 1]
+            f.member("axle tube", (x, -yh, 360), (x, yh, 360), dict(A=2400, Iy=tube * 3.04 * F['tube']['I'], Iz=tube * 3.04 * F['tube']['I'], J=4 * F['tube']['I'], zy=38, yz=38, Aw=1200)); a = len(f.n); ids2 = [i for i in range(a) if abs(f.n[i][2] - 360) < 1 and abs(f.n[i][0] - x) < 1]
             f.links += [(ids[-1], min(ids2, key=lambda i: f.n[i][1])), (ids[1], max(ids2, key=lambda i: f.n[i][1]))]
     f.tot, f.ax, f.ball = tot, ax, ball; return f
 
@@ -137,14 +137,14 @@ def report(case, **kw):
 
 if __name__ == "__main__":
     step = float(sys.argv[1]) if len(sys.argv) > 1 else 100; out = []; say = lambda t: (print(t), out.append(t)); bad = 0
-    b0, r0 = blocks(); AX = axle_place(b0, r0, TONGUE); say("axle centres tried, mm behind the ball: " + ", ".join(f"{a:.0f}" for a in places(AX)))
+    b0, r0 = blocks(); AX = axle_place(b0, r0, TONGUE); say("3 g also with 40 and 60% on the front axle and with an axle tube half as stiff"); say("axle centres tried, mm behind the ball: " + ", ".join(f"{a:.0f}" for a in places(AX)))
     for c in C["cases"]:
         worst = {}
-        for sh in ([0] if "parked" in c else (a - AX for a in places(AX))):
-            f, st, R, b, Pz = report(c, step=step, shift=sh)
+        for sh, sr, tb in ([(0, .5, 1)] if "parked" in c else [(a - AX, .5, 1) for a in places(AX)] + ([(a - AX, q, u) for a in places(AX) for q in (.4, .5, .6) for u in (1, .5) if (q, u) != (.5, 1)] if "shock" in c else [])):
+            f, st, R, b, Pz = report(c, step=step, shift=sh, share=sr, tube=tb)
             for k, v in st.items():
                 if v[0] > worst.get(k, (0,))[0]: worst[k] = v
-            if sh == 0: say(f"{c}: {f.tot:.0f} kg on the frame, balance error {sum(R) + b + Pz:.1f} N, ball {b/G:.0f} kg, wheels or jacks {', '.join(f'{x/G:.0f}' for x in R)} kg, largest sag {-min(f.u[2::6]) - 0:.1f} mm")
+            if (sh, sr, tb) == (0, .5, 1): say(f"{c}: {f.tot:.0f} kg on the frame, balance error {sum(R) + b + Pz:.1f} N, ball {b/G:.0f} kg, wheels or jacks {', '.join(f'{x/G:.0f}' for x in R)} kg, largest sag {-min(f.u[2::6]) - 0:.1f} mm")
         for k, v in sorted(worst.items(), key=lambda t: -t[1][0]):
             if k == "axle tube": say(f"   axle tube, bought part: {v[1] * 1.0:.1f} kNm bending"); continue
             if k == "hanger": v = (v[0] * 210000 / E, *v[1:])          # stress was worked out for aluminium

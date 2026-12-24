@@ -5,7 +5,7 @@ Run with the toolset loaded:  python chassis/chassis_model.py     writes cad/cha
 """
 import itertools, json, math, sys
 from build123d import Axis, Box, Compound, Cylinder, Plane, Pos, Rot, export_step, import_step, section as cut_section
-from frame_loads import C, HERE, K, ROOT, plate_ends
+from frame_loads import C, HERE, K, ROOT, columns, plate_ends
 F, W = C["frame"], C["wheel"]; H = F["hanger"]; S = F["sections"]; top = F["top"]; X0 = K.X0 * 1000; YC = K.W / 2; FL = K.FLOOR * 1000; RHO = {k: v["rho"] for k, v in C["materials"].items()}
 blk = lambda a, b, c, d, e, f: Pos((a + b) / 2, (c + d) / 2, (e + f) / 2) * Box(b - a, d - c, f - e)
 
@@ -27,14 +27,18 @@ def frame():
         dy, dx = l["y"][1] - l["y"][0], l["x"][1] - l["x"][0]; p[f"TH01-CHA-FRM-001{n}-A tongue leg"] = Pos(l["x"][0], s * l["y"][0], l["top"]) * Rot(0, 0, s * math.degrees(math.atan2(dy, dx))) * chan(math.hypot(dx, dy), S["C8"], -s)
         for k, x in enumerate(F["outrigger"]["x"]): p[f"TH01-CHA-FRM-003{4 * (n - 1) + k + 1}-A outrigger"] = across(x - c5["b"] / 2, *sorted((s * (i + b + .5), s * F["outrigger"]["reach"])), c5)
     for k, q in enumerate(F["cross"].values()):
-        f = -1 if list(F["cross"])[k] == "legs end" else 1; e = i - 16; g = across(q["x"], -e, e, c5) + across(q["x"], -e, e, c5, -1) if q["n"] == 2 else across(q["x"] - f * c5["b"] / 2, -e, e, c5, f); p[f"TH01-CHA-FRM-004{k + 1}-A cross-member"] = g; pair = q["n"] == 2; short = list(F["cross"])[k] in F["clip"]["short"]
+        f = -1 if list(F["cross"])[k] == "legs end" else 1; e = i - 20; g = across(q["x"], -e, e, c5) + across(q["x"], -e, e, c5, -1) if q["n"] == 2 else across(q["x"] - f * c5["b"] / 2, -e, e, c5, f); p[f"TH01-CHA-FRM-004{k + 1}-A cross-member"] = g; pair = q["n"] == 2; short = list(F["cross"])[k] in F["clip"]["short"]
         for m, s in enumerate((-1, 1)):                                # clip angle: one leg on the rail web, one on the back of the cross-member's web; under the front pair it is a plain gusset
-            L, tk = F["clip"]["leg"], F["clip"]["t"]; xa = q["x"] - f * c5["b"] / 2; w = i - (H["t"] if short else 0); z0, z1 = (top - c5["d"] + 5, top - 12) if short else (bot + 12, top - c5["d"] if pair else top - 12)
+            L, tk = F["clip"]["leg"], F["clip"]["t"]; xa = q["x"] - f * c5["b"] / 2; w = i - (H["t"] if short else 0); tk = F["clip"]["t_short"] if short else tk; z0, z1 = (H["patch"][0] + 6, H["patch"][1] - 2) if short else (bot + 12, top - c5["d"] if pair else top - 12)
             g = blk(q["x"] - tk / 2, q["x"] + tk / 2, *sorted((s * w, s * (w - L))), z0, z1) if pair else blk(*sorted((xa - f * tk, xa)), *sorted((s * w, s * (w - L))), z0, z1) + blk(*sorted((xa - f * tk, min(xa - f * (tk - L), x1))), *sorted((s * w, s * (w - tk))), z0, z1)
+            if short:                                                  # its twin inside the channel, on the other face of the web
+                xw = xa + f * c5["tw"]; g += blk(*sorted((xw, xw + f * tk)), *sorted((s * w, s * (w - L))), z0 + 6, z1 - 2) + blk(*sorted((xw + f * tk, xw + f * L)), *sorted((s * w, s * (w - tk))), z0, z1)
             p[f"TH01-CHA-FRM-005{2 * k + m + 2 if 2 * k + m + 2 < 10 else chr(56 + 2 * k + m - 0)}-A clip angle"] = g
     xb = F["battery_beam"]; g = c5["b"] / 2 + 1; p["TH01-CHA-FRM-0051-A battery beam"] = Pos(xb["x"][0] + g, xb["y"] - c5["b"] / 2 + 5, top) * chan(xb["x"][1] - xb["x"][0] - 2 * g, c5, 1)
     q = K.boxes(K.CHOSEN)["battery box"]["box"]; xa, xb_, ya, yb, zb = X0 + q[0], X0 + q[1], q[2] - YC, q[3] - YC, q[4] + FL; tk = F["tray"]["t"]        # the tray is the outer skin of the battery box
     p["TH01-CHA-FRM-0061-A battery tray"] = blk(xa, xb_, ya, yb, zb, zb + tk) + blk(xa, xb_, ya, ya + tk, zb, F["tray"]["up"]) + blk(xa, xb_, yb - tk, yb, zb, F["tray"]["up"])
+    h, u = F["tray"]["rib"]; n = F["tray"]["ribs"]
+    for m in range(n): x = xa + (m + .5) * (xb_ - xa) / n; p["TH01-CHA-FRM-0061-A battery tray"] += blk(x, x + h, ya + tk, yb - tk, zb + tk, zb + tk + u) + blk(x, x + u, ya + tk, yb - tk, zb + tk + u, zb + tk + h)
     return p
 
 
@@ -44,7 +48,9 @@ def gear(axle, up=0):
     for n, a in enumerate((axle - g / 2, axle + g / 2)):
         x = a - W["arm"]; p[f"TH01-CHA-AXL-000{n + 1}-A axle tube"] = blk(x - t["half"], x + t["half"], -i - b, i + b, t["z"] - t["half"], t["z"] + t["half"])
         for m, s in enumerate((-1, 1)):
-            hx = blk(x - H["half"], x + H["half"], *sorted((s * i, s * (i - H["t"]))), H["clamp"][0], H["patch"][1]) - blk(x - H["notch"], x + H["notch"], *sorted((s * (i + 1), s * (i - H["t"] - 1))), 0, t["z"] + t["half"] + 4); p[f"TH01-CHA-AXL-001{2 * n + m + 1}-A hanger"] = hx
+            hx = blk(x - H["half"], x + H["half"], *sorted((s * i, s * (i - H["t"]))), H["clamp"][0], H["patch"][1]) - blk(x - H["notch"], x + H["notch"], *sorted((s * (i + 1), s * (i - H["t"] - 1))), 0, t["z"] + t["half"] + 4); ang = lambda c: any(abs(c - (F["cross"][k]["x"] - S["C5"]["b"] / 2)) < 60 for k in F["clip"]["short"])
+            p[f"TH01-CHA-AXL-005{2 * n + m + 1}-A top bolts"] = Compound([Pos(c, s * ((i - H["t"] - 11 - (F["clip"]["t_short"] if ang(c) else 0)) + (i + S["C10"]["tw"] + F["web_plate"]["t"] + 20)) / 2, z) * Rot(90, 0, 0) * Cylinder(15, 37 + S["C10"]["tw"] + F["web_plate"]["t"] + (F["clip"]["t_short"] if ang(c) else 0)) for c in columns(x)[0] for z in C["joints"]["hanger_z"]])      # room for heads, washers and nuts
+            p[f"TH01-CHA-AXL-001{2 * n + m + 1}-A hanger"] = hx
             p[f"TH01-CHA-AXL-004{2 * n + m + 1}-A web plate"] = blk(*plate_ends(x), *sorted((s * (i + S["C10"]["tw"]), s * (i + S["C10"]["tw"] + F["web_plate"]["t"]))), bot + S["C10"]["tf"], top - S["C10"]["tf"])
             p[f"TH01-CHA-AXL-002{2 * n + m + 1}-A tyre"] = Pos(a, s * W["y"], W["z"] + up) * Rot(90, 0, 0) * Cylinder(r[0] / 2, r[1]); p[f"TH01-CHA-AXL-003{2 * n + m + 1}-A arm"] = blk(x - 40, a + 40, *sorted((s * (i + b + 5), s * (W["y"] - r[1] / 2 - 5))), t["z"] - 40, t["z"] + 40 + up)
     return p
@@ -80,7 +86,7 @@ def clashes(a, b=None):
 if __name__ == "__main__":
     ax = K.v("layout", "axle_x"); lo, hi = K.C["under_floor"]["adjust"]; fr, ho = frame(), house(); pipe, air = exhaust(); ex = {"TH01-CLI-EXH-0001-A shielded exhaust": pipe}; bad = {"frame in itself": clashes(fr), "frame and house": [c for c in clashes(fr, ho) if "tray" not in c[0] or c[1] != "battery box"], "exhaust and frame": clashes(ex, fr), "exhaust and house": clashes(ex, ho), "50 mm of air round the exhaust": clashes({"air": air}, {**fr, "floor": ho["floor"]})}
     for n, a, up in (("axles as planned", ax, 0), ("planned, wheels 100 mm up", ax, 100), ("axles forward, wheels up", ax - lo, 100), ("axles back, wheels up", ax + hi, 100)):
-        g = gear(a, up); bad[f"{n}: running gear and house"] = clashes(g, ho); bad[f"{n}: running gear and frame"] = clashes(g, fr); bad[f"{n}: running gear and exhaust"] = clashes(g, ex)
+        g = gear(a, up); bad[f"{n}: running gear and house"] = clashes(g, ho); bad[f"{n}: running gear and frame"] = [c for c in clashes(g, fr) if not ("top bolts" in c[0] and ("rail" in c[1] or "clip angle" in c[1]))]; bad[f"{n}: running gear and exhaust"] = clashes(g, ex)
     kg = {k: v.volume * 1e-9 * RHO["aluminium"] for k, v in fr.items()}; m = sum(kg.values()); cx = sum(v.center().X * kg[k] for k, v in fr.items()) / m; low = min(v.bounding_box().min.Z for v in fr.values())
     g = gear(ax); al = {**fr, **g, **ex}; hk = {n: round(sum(v.volume for k, v in g.items() if n in k) * 1e-9 * RHO[mt], 1) for n, mt in (("hanger", "steel"), ("web plate", "aluminium"))}
     for k, v in al.items(): v.label = k

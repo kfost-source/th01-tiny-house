@@ -3,17 +3,17 @@
   "rail": 120.2,
   "tongue leg": 50.0,
   "outrigger": 11.2,
-  "cross-member": 40.5,
-  "clip angle": 6.8,
+  "cross-member": 40.0,
+  "clip angle": 8.0,
   "battery beam": 7.4,
-  "battery tray": 28.3
+  "battery tray": 24.2
  },
  "with_axles_kg": {
-  "hanger": 21.6,
+  "hanger": 24.5,
   "web plate": 16.3
  },
- "metal": 264.1,
- "centre_x": 4324,
+ "metal": 261.1,
+ "centre_x": 4334,
  "lowest": 305,
  "clashes": {
   "frame in itself": [],

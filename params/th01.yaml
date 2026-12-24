@@ -3,7 +3,7 @@
 # Every entry needs: value, unit, owner, label. Optional: min, max, basis.
 # Labels: MEASURED SIMULATED CALCULATED SOURCED ASSUMED.
 # Check with:  python params/check_params.py
-# Revision 8 puts in the redesigned axle mount and stronger tyres (DEC-018). Revision 7 adds the backup heater and the kitchen duct (DEC-017) and the electricity of the rerun on floor plan B (DEC-007). Revision 6 applies the weight study (DEC-016). Revision 5 put in the sized chassis (DEC-015). Revision 4 added the floor plan (DEC-013). Revision 3 combined the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
+# Revision 8 puts in the redesigned axle mount, stronger axle tube and tyres (DEC-018). Revision 7 adds the backup heater and the kitchen duct (DEC-017) and the electricity of the rerun on floor plan B (DEC-007). Revision 6 applies the weight study (DEC-016). Revision 5 put in the sized chassis (DEC-015). Revision 4 added the floor plan (DEC-013). Revision 3 combined the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
 # To rerun a study on it, set the environment variable TH01_PARAMS to that file.
 
 meta: {project: TH-01, revision: 8, units: mm_kg_s, stage: Concept, date: 2026-12-24}
@@ -108,7 +108,7 @@ garden:
       yield_high:   {value: 160, unit: g/day, owner: crop, label: ASSUMED}
 
 mass_budget:
-  chassis:          {value: 735, unit: kg, owner: chassis, label: CALCULATED, basis: "bolted aluminium frame with coupler, jacks and axle hangers 397 kg, 6,000 lb axles, brakes and load range F wheels 338 kg, spare wheel in the truck; range 628 to 900; DEC-015, DEC-018"}
+  chassis:          {value: 772, unit: kg, owner: chassis, label: CALCULATED, basis: "bolted aluminium frame with coupler, jacks and axle hangers 417 kg, 6,000 lb axles with a stronger tube, brakes and load range F wheels 355 kg, spare wheel in the truck; range 657 to 952; DEC-015, DEC-018"}
   shell:            {value: 930, unit: kg, owner: structures, label: CALCULATED, basis: "956 kg expected at 2,420 mm width, DEC-005, less 26 kg for the floor with 20 mm of firm foam under a 3.0 mm skin, DEC-016"}
   windows_doors:    {value: 341, unit: kg, owner: building_physics, label: ASSUMED, basis: "counted part by part, sim/weight/savings.yaml, DEC-016; first guess was 280"}
   battery:          {value: 316, unit: kg, owner: electrical, label: CALCULATED, basis: "six 45.2 kg packs and a 45 kg box, Gate 0"}

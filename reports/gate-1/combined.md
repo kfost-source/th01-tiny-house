@@ -1,6 +1,6 @@
 # Gate 1 studies combined
 
-> 2026-12-24, later: the mass, space and revision figures on this page are those of the first combination. The present ones are in `reports/STATUS.md`: 4,328 kg, 4.6% margin, 246 kg short, revision 7. The floor plan now fits (DEC-013).
+> 2026-12-24, later: the mass, space and revision figures on this page are those of the first combination. The present ones are in `reports/STATUS.md`: 4,365 kg, 3.8% margin, 283 kg short, revision 7. The floor plan now fits (DEC-013).
 
 **Question:** do the five Gate 1 studies still hold when they share one set of numbers?
 **Answer:** mostly. The house stays under 10,000 lb but misses the 10% mass margin by 28 kg, and the garden misses 800 g/day. Keeping the plants' water costs a little food, because electricity runs out first. CALCULATED and SIMULATED from mostly ASSUMED inputs. Shared numbers: `params/th01.yaml`, revision 3.

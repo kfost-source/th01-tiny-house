@@ -32,7 +32,7 @@ rails:                           # d depth, b flange, tf, tw in mm; kind channel
 parts:                           # kg/m or kg each. [count, length m, {option: [low, likely, high]}]; "rail" and "leg" weights come from the sections above
   options:
     aluminium, bolted:   {rail: "aluminium 10 in channel, 6.1 lb/ft", leg: "aluminium 8 in channel, 5.8 lb/ft", cross: 3.93, joints: 0.10}  # 5 in channel; share of the metal for bolts, small brackets, isolation
-    steel, lightest beam, bolted: {rail: "steel 8 in beam, 10 lb/ft", leg: "steel 8 in beam, 10 lb/ft", cross: 6.5, joints: 0.10, own: &steel {"web plates, clip angles, tongue packers and gussets": [4, 7, 12], axle hangers and shims: [6, 9, 14]}}   # ASSUMED: the web and flange of a steel rail need far less stiffening
+    steel, lightest beam, bolted: {rail: "steel 8 in beam, 10 lb/ft", leg: "steel 8 in beam, 10 lb/ft", cross: 6.5, joints: 0.10, own: &steel {"web plates, clip angles, tongue packers and gussets": [4, 7, 12], "axle hangers, bolts and shims": [6, 9, 14]}}   # ASSUMED: the web and flange of a steel rail need far less stiffening
     steel, usual welded trailer:  {rail: "steel 8 in beam, 13 lb/ft", leg: "steel 8 in beam, 13 lb/ft", cross: 8.0, joints: 0.07, own: *steel}
   rail_m: [2, 6.70]
   leg_m: [2, 2.75]               # A-shaped tongue from the coupler to the rails behind the bathroom floor's front half
@@ -41,15 +41,15 @@ parts:                           # kg/m or kg each. [count, length m, {option: [
   battery_beam_m: [1, 1.95]      # carries the walkway side of the battery box between two cross-members
   fixed:                         # kg in all: low, likely, high
     tank cradles and battery tray packers: [5, 9, 15]          # the tray itself is the outside of the battery box and in the 45 kg of that box
-    web plates, clip angles, tongue packers and gussets: [20, 26, 34]    # 15.4 kg of plates and 6.8 kg of angles drawn
-    axle hangers and shims: [18, 22, 28]          # 21.6 kg drawn, steel
+    web plates, clip angles, tongue packers and gussets: [23, 30, 38]    # plates and angles as drawn in chassis_model.py, plus packers, gussets, bolts
+    "axle hangers, bolts and shims": [32, 38, 46]          # 24.5 kg of plate drawn; 40 and 24 M16 bolts, about 13 kg
     coupler and nose plates: [12, 18, 24]
     chains and breakaway: [5, 6, 8]
     tongue jack: [7, 11, 18]     # 14 lb is a listed low
     four parked jacks and mounts: [22, 27, 45]   # 23 lb a pair for a listed 5,000 lb scissor jack; high end is a motor-driven set
     rear light bar, tie-down lugs, cooling-unit shelf: [9, 14, 20]
   running:                       # kg in all
-    two 6,000 lb torsion axles with brakes: [208, 235, 260]     # a 5,200 lb one is listed at 230 lb ship weight (Northern Tool 129296); 30 lb more for this size ASSUMED
+    two 6,000 lb torsion axles with brakes: [220, 252, 290]     # 17 kg of it for a 3.5 in tube with 1/4 in wall, DEC-018; a 5,200 lb one is listed at 230 lb ship weight (Northern Tool 129296); 30 lb more for this size ASSUMED
     four wheels with tyres: [88, 98, 110]        # 45 lb each is a seller's figure for load range E on aluminium; 4 kg more for load range F ASSUMED, DEC-018
     spare wheel and carrier: [0, 0, 28]          # about 24 kg, carried in the truck, DEC-015
     nuts, hub sensors, brake wiring: [3, 5, 8]
@@ -70,20 +70,20 @@ frame:                           # the chosen frame, option "aluminium, bolted".
     C10: {d: 254, b: 89, tf: 10.4, tw: 6.35, kind: channel}
     C8:  {d: 203, b: 89, tf: 11.9, tw: 6.4, kind: channel}
     C5:  {d: 127, b: 57, tf: 8.1, tw: 4.8, kind: channel}
-  hanger: {t: 6, half: 200, patch: [563, 643], clamp: [345, 412], notch: 42, fy: 700}   # steel plate on the inner face of the rail web, one per wheel: bolted between "patch" heights, flexes, holds the axle tube between "clamp" heights. S700MC. DEC-018
+  hanger: {t: 6, half: 200, patch: [578, 684], clamp: [345, 412], notch: 42, fy: 700}   # steel plate on the inner face of the rail web, one per wheel: bolted between "patch" heights, flexes, holds the axle tube between "clamp" heights. S700MC. DEC-018
   web_plate: {t: 12.7, half: 240, past: 90}  # "past": how far it runs on if it would end beside a cross-member; aluminium plate on the outer face of the web behind every hanger, drilled after the house is weighed
-  clip: {leg: 76, t: 9.5, short: [ahead of the axles, behind the axles]}    # angle that joins every cross-member end to the rail web, full height of the rail; the "short" ones stop above the hangers and are bolted through them
-  tray: {t: 5, up: 660}            # bent 5052-H32 sheet between the sun-side rail and the battery beam, the outside of the battery box; sides end at height "up"
+  clip: {leg: 76, t: 9.5, t_short: 12.7, gauge: 45, short: [ahead of the axles, behind the axles]}    # angle that joins every cross-member end to the rail web, full height of the rail; the "short" ones come in pairs, stop above the hangers and share their bolts
+  tray: {t: 4, up: 660, ribs: 6, rib: [30, 3]}            # bent 5052-H32 sheet with 30 x 30 x 3 mm 6061 angles across it, inside the foam, between the sun-side rail and the battery beam, the outside of the battery box; sides end at height "up"
   exhaust: {x: 7600, z: 366, out: -1215, shield: 30, air: 50}    # backup heater, DEC-017: centre line, end at the body side, radius of the steel shield, free air around it
-  tube: {I: 1200000, half: 38, z: 360}       # axle tube, steel, 76 mm square, mm4
+  tube: {I: 2395000, half: 44.45, wall: 6.35, z: 360}       # axle tube, steel, 89 mm (3.5 in) square, mm4
 joints:                          # concept bolt patterns, mm. All ASSUMED
   friction: 0.25                 # between coated steel and isolated aluminium; must be tested
-  hanger_x: [-170, -85, 0, 85, 170]
-  hanger_z: [583, 623]
+  hanger_z: [600, 662]           # M16 rows; the five columns are worked out for every axle place, joints.py
+  clip_z: [480, 662]             # M12 rows of a full-height angle on the rail web
   ear_x: [-170, -120, -70, 70, 120, 170]     # one row, to the bracket the axle maker welds on
   cross: [64, 36, 45]            # bolt spacing up, along, and distance from the rail web to the middle of the pattern
   leg_x: [0, 55, 110]            # tongue leg on the rail web
-  leg_z: [0, 80]
+  leg_z: [0, 70]
   nose_x: [0, 60, 120]
   nose_z: [0, 100]
   tray_fy: 160                   # 5052-H32
