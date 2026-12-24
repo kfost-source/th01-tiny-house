@@ -3,7 +3,7 @@
 import json
 import numpy as np, pandas as pd
 import house as H
-from house import A, OPT, PLAN, SITES, simulate, monthly, forcing, geometry, val, HERE, HFG
+from house import WIDTH, A, OPT, PLAN, SITES, simulate, monthly, forcing, geometry, val, HERE, HFG
 pd.set_option("display.width", 250, "display.max_columns", 50)
 C, F, G = (next(k for k in OPT if k.startswith(x)) for x in "CFG")          # F is the working choice, G is F with its exhaust damper open
 R = {}
@@ -19,15 +19,15 @@ def year(r, s):
 
 # 1. five ways to dry, five cities, both widths
 rows = []; keep = {}
-for w in (2550, 2420):
+for w in (WIDTH, 2550):
     for s in SITES:
         d = forcing(s, w, "full")
         for o in OPT:
             r = simulate(s, w, "full", o, d=d); rows.append(dict(width=w, site=s, option=o) | year(r, s))
-            if w == 2550: keep[s, o] = r
+            if w == WIDTH: keep[s, o] = r
 T = pd.DataFrame(rows).round(2); T.to_csv(HERE / "options.csv", index=False)
-print(T[T.width == 2550].groupby("option")[["caught_l", "vented_garden_l", "climate_kwh", "total_kwh", "days_on_200l", "rh_ok_pct", "rh_over60_pct", "rh_under40_pct"]].mean().round(2).to_string())
-print(T[T.width == 2550].pivot(index="site", columns="option", values="rh_ok_pct").rename(columns=lambda c: c[0]).to_string())
+print(T[T.width == WIDTH].groupby("option")[["caught_l", "vented_garden_l", "climate_kwh", "total_kwh", "days_on_200l", "rh_ok_pct", "rh_over60_pct", "rh_under40_pct"]].mean().round(2).to_string())
+print(T[T.width == WIDTH].pivot(index="site", columns="option", values="rh_ok_pct").rename(columns=lambda c: c[0]).to_string())
 print("body width, option F:\n", T[T.option == F].pivot(index="site", columns="width", values=["climate_kwh", "lamps_kwh", "total_kwh", "rh_ok_pct"]).to_string())
 
 # 2. months: working choice at each growing level, damper shut and open
@@ -35,7 +35,7 @@ rows = []
 for s in SITES:
     for plan in PLAN:
         for o in (F, G):
-            r = simulate(s, 2550, plan, o, winter_base=plan == "winter"); m = monthly(r, s).round(2); m.insert(0, "site", s); m.insert(1, "plan", plan); m.insert(2, "option", o); rows.append(m.reset_index())
+            r = simulate(s, WIDTH, plan, o, winter_base=plan == "winter"); m = monthly(r, s).round(2); m.insert(0, "site", s); m.insert(1, "plan", plan); m.insert(2, "option", o); rows.append(m.reset_index())
 M = pd.concat(rows); M.to_csv(HERE / "monthly.csv", index=False)
 best = {}
 for s in SITES:
@@ -82,7 +82,7 @@ Q = pd.DataFrame(rows).round(2); Q.to_csv(HERE / "machine_size.csv", index=False
 # 4c. the year as it would be run: each month at the level the sun can power; wall surfaces that store less; extraction at the shower and stove
 rows = []
 for s in SITES:
-    plan = {k: v.split(",")[0] for k, v in best[s].items()}; d = forcing(s, 2550, plan); x = d.copy(); x["src"] = val("moisture", "people") / 24 + (d.src - val("moisture", "people") / 24) * 0.3
+    plan = {k: v.split(",")[0] for k, v in best[s].items()}; d = forcing(s, WIDTH, plan); x = d.copy(); x["src"] = val("moisture", "people") / 24 + (d.src - val("moisture", "people") / 24) * 0.3
     for buf in (6., 2.):
         for lab, f, rh in (("no extraction", d, .53), ("70% of steam extracted", x, .53), ("70% extracted, dry to 50%", x, .50)):
             y = year(simulate(s, opt=F, a=A | dict(moisture_buffer=buf, room_rh_set=rh), d=f), s); rows.append(dict(site=s, room_store=buf, extraction=lab) | {k: y[k] for k in ("rh_ok_pct", "rh_over60_pct", "rh_under40_pct", "over26_pct", "total_kwh", "solar_kwh")})
@@ -113,9 +113,9 @@ print(json.dumps(R["condensation"], indent=1))
 
 # 7. tanks, no greywater reuse
 grey = 32.0                                          # shower 24 and basin 8, as in Gate 0
-use = {n: float(T[(T.width == 2550) & (T.option == o)].fresh_l.mean()) for n, o in (("vented", G), ("sealed", F))}
+use = {n: float(T[(T.width == WIDTH) & (T.option == o)].fresh_l.mean()) for n, o in (("vented", G), ("sealed", F))}
 black = val("water", "sinks") - 8 + val("water", "toilet") + val("water", "drinking") - val("moisture", "people") - val("moisture", "shower_cooking") + H.RINSE + val("water", "cleaning")   # what is drunk or cooked ends here, less what goes into the air
 waste = val("water", "parked_total") - val("water", "tank_fresh") - val("water", "tank_grey") - val("water", "garden_water")
 R["tanks"] = dict(fresh_l_day=use, shower_and_basin_l_day=grey, kitchen_toilet_rinse_l_day=black, days_grey=val("water", "tank_grey") / grey, days_waste=waste / black, waste_tank_l=waste, days_fresh={k: val("water", "tank_fresh") / v for k, v in use.items()})
-print(json.dumps(R["tanks"], indent=1)); R["inputs"] = A; R["geometry"] = {w: geometry(w) for w in (2550, 2420)}
+print(json.dumps(R["tanks"], indent=1)); R["inputs"] = A; R["geometry"] = {w: geometry(w) for w in (WIDTH, 2550)}
 json.dump(R, open(HERE / "results.json", "w"), indent=1)

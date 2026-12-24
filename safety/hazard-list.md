@@ -17,7 +17,7 @@ All are open. None may be closed without evidence and, where marked, a licensed 
 | HZ-11 | Scalding | Occupants | Mixing valve that limits temperature | Yes, plumber |
 | HZ-12 | Food poisoning from sprouts, or eating potato and tomato leaves | Occupants | Hygiene plan, plant labels | No |
 | HZ-13 | Mold and mushroom spores | Occupants | Humidity control, sealed chamber under suction | No |
-| HZ-14 | Overheating with nobody able to act. With cooling lost in July, rooms reach about 40 to 49 °C by model | Occupants, pets | Alarm, windows and vents that open by themselves, shades that fail safe | No |
+| HZ-14 | Overheating with nobody able to act. With cooling lost in July, rooms reach about 40 to 48 °C by model | Occupants, pets | Alarm, windows and vents that open by themselves, shades that fail safe | No |
 | HZ-15 | Towing away while water tanks are full | Road users | Departure check with axle scales | Yes, trailer engineer |
 | HZ-16 | Fold-out panels (16 to 19 m²) fail in wind while parked | Occupants, bystanders | Wind limit, automatic stow, two fixings each | Yes, structural |
 | HZ-17 | Ultraviolet lamp exposure | Occupants, technicians | Lamp off when any cover opens | No |

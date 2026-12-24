@@ -49,8 +49,8 @@ Job 2 is done, see the end of this page. Its follow-ups: weigh plant water in th
 - **Tanks, no reuse:** the 60 L waste tank fills first, in 2.7 days. It needs about 75 to 80 L.
 - **Drying size:** 36 L/day and 2.4 L an hour, with 3.5 kW of cooling at the coil. `moisture.removal_capacity` still says 28, because the crop optimizer reads it.
 - **More growing area later:** about 2.5 kWh/day per extra square meter of shelves; its water is nearly all caught.
-- **Body width:** 2,550 or 2,420 mm makes no difference here, so DEC-004 is not affected.
-- **Safety:** if the cooling fails in July, rooms could reach about 40 °C in Atlanta and 49 °C in Phoenix.
+- **Body width:** results are for 2,420 mm, the width the owner chose (DEC-004, branch `compliance/legal-path`). 2,550 mm gives nearly the same. The shared file on this branch still says 2,550; that change comes with the legal path branch.
+- **Safety:** if the cooling fails in July, rooms could reach about 40 °C in Atlanta and 48 °C in Phoenix.
 - **Files:** `reports/gate-1/2-moisture-heat-water.md`, `sim/moisture/`, `tests/test_moisture.py`. Branch `gate1/moisture-heat-water`, cut from `gate1/roof-crop-daylight`.
 - **Checked:** by a separate reviewer, 12 findings, all acted on or stated; not reviewed again after the corrections. Building part cross-checked in EnergyPlus.
 - **Unproven:** plant water use, moisture storage, every machine efficiency, all controls. No physical test.

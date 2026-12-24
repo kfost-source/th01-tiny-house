@@ -14,6 +14,7 @@ HERE = Path(__file__).resolve().parent; ROOT = HERE.parent.parent; sys.path.inse
 from check_params import load  # noqa: E402
 P = load(); val = lambda *k: reduce(lambda d, x: d[x], k, P)["value"]
 SITES = {"Denver": (39.74, -104.99), "Minneapolis": (44.98, -93.27), "Seattle": (47.61, -122.33), "Phoenix": (33.45, -112.07), "Atlanta": (33.75, -84.39)}
+WIDTH = 2420                                         # finished body width chosen by the owner (DEC-004), mm
 HFG, CP = 2.45e6, 1006.0
 
 # ---- inputs that are not in the shared file ------------------------------------------------------------------------
@@ -190,7 +191,7 @@ COLS = ["t_room", "rh_room", "t_garden", "rh_garden", "dry_w", "cool_w", "heat_w
         "vapor", "loss_w", "not_removed", "evap_w", "people_vapor", "store", "sun_w", "to_room", "wants_heat", "window", "t_max", "machine_heat_w", "inside_gain_w"]
 
 
-def geometry(width=2550, a=A):
+def geometry(width=WIDTH, a=A):
     L, W, H, t = val("shell", "body_length") / 1000, width / 1000, val("shell", "wall_height") / 1000, a["wall_t"]
     sky = a["skylight"][width]; gl = a["glass_south"] + a["glass_front"] + a["glass_far"]
     wall = 2 * (L + W) * H - gl; roof = L * W - sky; floor = L * W
@@ -217,7 +218,7 @@ def crop_sun(site, width):
     D = D[(D.site == site) & (D.layout == "C block of vines, roof strip") & (D.shades == "managed shades")].set_index("month"); return D.vines_mol, D.trays_mol
 
 
-def forcing(site, width=2550, plan="full", a=A):
+def forcing(site, width=WIDTH, plan="full", a=A):
     """Hourly sun, lamps, plant vapor and household moisture. plan: one name, or a dict month -> name."""
     d = weather(site, a); g = geometry(width, a); sh = np.where((d.temp_air > a["shade_t"]) & (d.south > a["shade_sun"]), a["shade_pass"], 1.0)
     k = val("sun", "shgc_south") * a["glass_angle_dirt"]; s, sky = d.south * sh * k * a["glass_south"], d.flat * sh * k * g["sky"]
@@ -236,7 +237,7 @@ def forcing(site, width=2550, plan="full", a=A):
     d["src"] = val("moisture", "people") / 24 + sc * pulse; return d
 
 
-def simulate(site, width=2550, plan="full", opt="F sealed, plain dehumidifier when cool, mini-split when warm", a=A, dt=300.0, d=None, winter_base=False):
+def simulate(site, width=WIDTH, plan="full", opt="F sealed, plain dehumidifier when cool, mini-split when warm", a=A, dt=300.0, d=None, winter_base=False):
     d = forcing(site, width, plan, a) if d is None else d; g = geometry(width, a); o = OPT[opt]
     e = P["energy_full"]; base = sum(x["value"] for k, x in e.items() if k not in ("garden_lights", "dehumidify", "heat_cool")) * 1000 / 24
     if winter_base: base = sum(x["value"] for k, x in P["energy_winter"].items() if k not in ("garden_lights", "dehumidify", "heat_cool")) * 1000 / 24

@@ -15,7 +15,7 @@
    "12": "rest, sealed"
   },
   "Minneapolis": {
-   "1": "winter, short 4.4 shut / 4.4 open",
+   "1": "winter, short 4.1 shut / 4.1 open",
    "2": "rest, sealed",
    "3": "rest, sealed",
    "4": "rest, sealed",
@@ -26,11 +26,11 @@
    "9": "rest, sealed",
    "10": "rest, sealed",
    "11": "winter, sealed",
-   "12": "winter, short 6.2 shut / 6.2 open"
+   "12": "winter, short 5.9 shut / 5.9 open"
   },
   "Seattle": {
-   "1": "winter, short 2.9 shut / 2.9 open",
-   "2": "winter, short 0.4 shut / 0.4 open",
+   "1": "winter, short 2.7 shut / 2.7 open",
+   "2": "winter, short 0.3 shut / 0.3 open",
    "3": "rest, sealed",
    "4": "rest, sealed",
    "5": "full, vented",
@@ -38,9 +38,9 @@
    "7": "full, sealed",
    "8": "rest, sealed",
    "9": "rest, sealed",
-   "10": "rest, vented",
-   "11": "winter, short 2.0 shut / 2.0 open",
-   "12": "winter, short 5.0 shut / 5.0 open"
+   "10": "rest, sealed",
+   "11": "winter, short 1.9 shut / 1.9 open",
+   "12": "winter, short 4.9 shut / 4.8 open"
   },
   "Phoenix": {
    "1": "full, vented",
@@ -73,163 +73,163 @@
  },
  "size": {
   "Denver": {
-   "worst_day_l": 22.062892614685104,
-   "day_99pct_l": 19.6788000587953,
-   "summer_mean_l": 16.45738632365348,
-   "worst_hour_l": 2.33113427027222,
-   "hours_at_full_power_pct": 0.05322384428223844,
-   "peak_evap_w": 2800.0000000000005,
-   "p99_evap_w": 2387.7496772266036,
-   "free_worst_day_l_at_0.17": 22.114983217881704,
-   "free_999_hour_l_at_0.17": 1.830175805656683,
-   "free_worst_day_l_at_0.2": 25.45696943362132,
-   "free_999_hour_l_at_0.2": 2.1970105533689095
+   "worst_day_l": 21.986752096287045,
+   "day_99pct_l": 19.618791029151808,
+   "summer_mean_l": 16.48465319498801,
+   "worst_hour_l": 2.327533037390346,
+   "hours_at_full_power_pct": 0.02281021897810219,
+   "peak_evap_w": 2800.0,
+   "p99_evap_w": 2322.578307780693,
+   "free_worst_day_l_at_0.17": 22.055582010058657,
+   "free_999_hour_l_at_0.17": 1.854824696915386,
+   "free_worst_day_l_at_0.2": 25.39919440918353,
+   "free_999_hour_l_at_0.2": 2.236044876566908
   },
   "Minneapolis": {
-   "worst_day_l": 31.812439764998402,
-   "day_99pct_l": 29.361474660360635,
-   "summer_mean_l": 23.866327278534907,
-   "worst_hour_l": 2.145980119859191,
-   "hours_at_full_power_pct": 0.361161800486618,
+   "worst_day_l": 31.674051983739513,
+   "day_99pct_l": 29.19632433993213,
+   "summer_mean_l": 23.79462245291681,
+   "worst_hour_l": 2.1531349081262645,
+   "hours_at_full_power_pct": 0.23190389294403896,
    "peak_evap_w": 2800.0,
-   "p99_evap_w": 2668.1010090328773,
-   "free_worst_day_l_at_0.17": 31.952626150500056,
-   "free_999_hour_l_at_0.17": 1.9701623754858002,
-   "free_worst_day_l_at_0.2": 35.27706614001981,
-   "free_999_hour_l_at_0.2": 2.3110124402677514
+   "p99_evap_w": 2616.10279298096,
+   "free_worst_day_l_at_0.17": 31.75906651781286,
+   "free_999_hour_l_at_0.17": 1.9510262514472894,
+   "free_worst_day_l_at_0.2": 35.08438212128483,
+   "free_999_hour_l_at_0.2": 2.3126651771289017
   },
   "Seattle": {
-   "worst_day_l": 25.487634407455275,
-   "day_99pct_l": 24.59789703286984,
-   "summer_mean_l": 21.638152637233592,
-   "worst_hour_l": 2.123285353103983,
-   "hours_at_full_power_pct": 0.04562043795620438,
+   "worst_day_l": 25.388683183519976,
+   "day_99pct_l": 24.51937511394263,
+   "summer_mean_l": 21.634550552816545,
+   "worst_hour_l": 2.129962856573454,
+   "hours_at_full_power_pct": 0.041818734793187345,
    "peak_evap_w": 2800.0,
-   "p99_evap_w": 2448.5053261859975,
-   "free_worst_day_l_at_0.17": 25.5177369511245,
-   "free_999_hour_l_at_0.17": 1.8427400247483432,
-   "free_worst_day_l_at_0.2": 28.835469123877385,
-   "free_999_hour_l_at_0.2": 2.1961839061435664
+   "p99_evap_w": 2415.104769160432,
+   "free_worst_day_l_at_0.17": 25.416623643681124,
+   "free_999_hour_l_at_0.17": 1.8614382890720795,
+   "free_worst_day_l_at_0.2": 28.734576374739508,
+   "free_999_hour_l_at_0.2": 2.211521171652461
   },
   "Phoenix": {
-   "worst_day_l": 27.132776115287122,
-   "day_99pct_l": 25.479766198788912,
-   "summer_mean_l": 20.291461141294594,
-   "worst_hour_l": 2.1058930541280074,
-   "hours_at_full_power_pct": 1.3838199513381995,
-   "peak_evap_w": 2800.0,
-   "p99_evap_w": 2799.89930091231,
-   "free_worst_day_l_at_0.17": 27.191703423080742,
-   "free_999_hour_l_at_0.17": 1.7977005467593168,
-   "free_worst_day_l_at_0.2": 30.513381334982267,
-   "free_999_hour_l_at_0.2": 2.0477187667380274
+   "worst_day_l": 27.010549914438364,
+   "day_99pct_l": 25.436434717024824,
+   "summer_mean_l": 20.381113208629337,
+   "worst_hour_l": 2.105860753162902,
+   "hours_at_full_power_pct": 0.836374695863747,
+   "peak_evap_w": 2800.0000000000005,
+   "p99_evap_w": 2776.999710711526,
+   "free_worst_day_l_at_0.17": 27.062044285076396,
+   "free_999_hour_l_at_0.17": 1.7836467700390624,
+   "free_worst_day_l_at_0.2": 30.384535463863635,
+   "free_999_hour_l_at_0.2": 2.0500682751447963
   },
   "Atlanta": {
-   "worst_day_l": 30.980987272463718,
-   "day_99pct_l": 29.694489864159046,
-   "summer_mean_l": 26.78064878776829,
-   "worst_hour_l": 1.9911906531380725,
-   "hours_at_full_power_pct": 1.7449817518248176,
+   "worst_day_l": 30.79353489217292,
+   "day_99pct_l": 29.534717066616874,
+   "summer_mean_l": 26.688948081332317,
+   "worst_hour_l": 1.9912430003359407,
+   "hours_at_full_power_pct": 0.954227493917275,
    "peak_evap_w": 2800.0,
-   "p99_evap_w": 2800.0,
-   "free_worst_day_l_at_0.17": 31.055722276596676,
-   "free_999_hour_l_at_0.17": 2.065873128494196,
-   "free_worst_day_l_at_0.2": 34.364889638749794,
-   "free_999_hour_l_at_0.2": 2.3130218158626255
+   "p99_evap_w": 2784.4600000000005,
+   "free_worst_day_l_at_0.17": 30.871492256186425,
+   "free_999_hour_l_at_0.17": 1.9986102391208131,
+   "free_worst_day_l_at_0.2": 34.18141655351179,
+   "free_999_hour_l_at_0.2": 2.2578292936873434
   }
  },
  "per_extra_10_mol": {
   "Denver": {
    "vapor_l": 1.7,
-   "kwh": 1.7419354838709684
+   "kwh": 1.7451612903225808
   },
   "Minneapolis": {
    "vapor_l": 1.7,
-   "kwh": 1.7870967741935493
+   "kwh": 1.793548387096775
   },
   "Atlanta": {
    "vapor_l": 1.7,
-   "kwh": 1.767741935483871
+   "kwh": 1.7806451612903214
   }
  },
  "failures": {
   "Atlanta month 7, all working": {
    "room_mean_c": 24.5,
-   "room_peak_c": 26.9,
+   "room_peak_c": 26.6,
    "garden_peak_c": 23.9,
    "room_over60_pct": 2.0
   },
   "Atlanta month 7, mini-split lost, lamps on": {
-   "room_mean_c": 33.5,
-   "room_peak_c": 40.3,
-   "garden_peak_c": 39.5,
+   "room_mean_c": 33.4,
+   "room_peak_c": 40.0,
+   "garden_peak_c": 38.9,
    "room_over60_pct": 0.0
   },
   "Atlanta month 7, mini-split lost, lamps off": {
-   "room_mean_c": 33.1,
-   "room_peak_c": 39.9,
-   "garden_peak_c": 38.6,
+   "room_mean_c": 32.9,
+   "room_peak_c": 39.4,
+   "garden_peak_c": 37.7,
    "room_over60_pct": 0.0
   },
   "Phoenix month 7, all working": {
-   "room_mean_c": 26.2,
-   "room_peak_c": 30.5,
+   "room_mean_c": 26.0,
+   "room_peak_c": 29.8,
    "garden_peak_c": 24.3,
    "room_over60_pct": 0.0
   },
   "Phoenix month 7, mini-split lost, lamps on": {
-   "room_mean_c": 40.4,
-   "room_peak_c": 48.9,
-   "garden_peak_c": 48.1,
+   "room_mean_c": 40.1,
+   "room_peak_c": 48.4,
+   "garden_peak_c": 47.4,
    "room_over60_pct": 0.0
   },
   "Phoenix month 7, mini-split lost, lamps off": {
-   "room_mean_c": 39.8,
-   "room_peak_c": 48.3,
-   "garden_peak_c": 46.8,
+   "room_mean_c": 39.4,
+   "room_peak_c": 47.5,
+   "garden_peak_c": 45.6,
    "room_over60_pct": 0.0
   },
   "Minneapolis month 1, all working": {
    "room_mean_c": 21.2,
-   "room_peak_c": 24.3,
+   "room_peak_c": 24.2,
    "garden_peak_c": 21.8,
    "room_over60_pct": 0.0
   },
   "Minneapolis month 1, mini-split lost, lamps on": {
    "room_mean_c": 20.5,
-   "room_peak_c": 24.3,
-   "garden_peak_c": 25.6,
+   "room_peak_c": 24.2,
+   "garden_peak_c": 25.7,
    "room_over60_pct": 0.0
   },
   "Minneapolis month 1, mini-split lost, lamps off": {
    "room_mean_c": 20.5,
    "room_peak_c": 24.2,
-   "garden_peak_c": 28.4,
+   "garden_peak_c": 27.6,
    "room_over60_pct": 0.0
   }
  },
  "checks": {
   "Denver": {
-   "water_in_kg": 25157.949350944924,
-   "water_out_kg": 25157.868889853213,
-   "gap_pct": 0.0003198237288270248,
-   "total_kwh_5min": 25.215638400408757,
-   "total_kwh_1min": 25.207315711411454,
+   "water_in_kg": 25156.392088514953,
+   "water_out_kg": 25156.324844601495,
+   "gap_pct": 0.00026730348780624504,
+   "total_kwh_5min": 25.15443942483726,
+   "total_kwh_1min": 25.146687136358683,
    "rh_ok_5min": 99.92396593673966,
-   "rh_ok_1min": 99.93537104622871,
-   "climate_kwh_5min": 6.306306627988777,
-   "climate_kwh_1min": 6.298671133495838
+   "rh_ok_1min": 99.93156934306569,
+   "climate_kwh_5min": 6.238275607546473,
+   "climate_kwh_1min": 6.231163416281723
   },
   "Atlanta": {
-   "water_in_kg": 25125.854354871004,
-   "water_out_kg": 25124.860604472393,
-   "gap_pct": 0.003955090977500596,
-   "total_kwh_5min": 29.40662473782109,
-   "total_kwh_1min": 29.4044503336725,
-   "rh_ok_5min": 98.41849148418491,
-   "rh_ok_1min": 98.64279197080292,
-   "climate_kwh_5min": 9.533606914940012,
-   "climate_kwh_1min": 9.531612048748652
+   "water_in_kg": 25123.436122623127,
+   "water_out_kg": 25122.471915229868,
+   "gap_pct": 0.0038378802507522155,
+   "total_kwh_5min": 29.350590464162185,
+   "total_kwh_1min": 29.34853868568296,
+   "rh_ok_5min": 98.08774330900243,
+   "rh_ok_1min": 98.24741484184915,
+   "climate_kwh_5min": 9.45781824414701,
+   "climate_kwh_1min": 9.455935878569742
   }
  },
  "condensation": {
@@ -254,8 +254,8 @@
  },
  "tanks": {
   "fresh_l_day": {
-   "vented": 66.30199999999999,
-   "sealed": 60.438
+   "vented": 66.148,
+   "sealed": 60.39200000000001
   },
   "shower_and_basin_l_day": 32.0,
   "kitchen_toilet_rinse_l_day": 22.0,
@@ -263,8 +263,8 @@
   "days_waste": 2.727272727272727,
   "waste_tank_l": 60,
   "days_fresh": {
-   "vented": 3.016500256402522,
-   "sealed": 3.3091763460074786
+   "vented": 3.023523009010099,
+   "sealed": 3.311696913498476
   }
  },
  "inputs": {
@@ -323,18 +323,6 @@
   "room_rh_set": 0.53
  },
  "geometry": {
-  "2550": {
-   "ua": 29.2051,
-   "vol": 35.91797999999999,
-   "wall": 42.95,
-   "roof": 15.685,
-   "floor": 17.085,
-   "glass": 8.4,
-   "sky": 1.4,
-   "L": 6.7,
-   "W": 2.55,
-   "H": 2.7
-  },
   "2420": {
    "ua": 28.072760000000002,
    "vol": 33.870025,
@@ -345,6 +333,18 @@
    "sky": 0.7,
    "L": 6.7,
    "W": 2.42,
+   "H": 2.7
+  },
+  "2550": {
+   "ua": 29.2051,
+   "vol": 35.91797999999999,
+   "wall": 42.95,
+   "roof": 15.685,
+   "floor": 17.085,
+   "glass": 8.4,
+   "sky": 1.4,
+   "L": 6.7,
+   "W": 2.55,
    "H": 2.7
   }
  }

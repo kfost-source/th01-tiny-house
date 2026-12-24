@@ -96,7 +96,7 @@ def main():
             a, b = ep.groupby("month")[["heat", "dry", "sun"]].sum().div(days, axis=0), me.groupby("month").sum().div(days, axis=0)
             for m in a.index: rows.append(dict(site=site, width=W, month=m, heat_net_eplus_kwh=a.heat[m], heat_net_ours_kwh=b.heat[m], dry_eplus_l=a.dry[m], dry_ours_l=b.dry[m], sun_eplus_kwh=a.sun[m], sun_ours_kwh=b.sun[m]))
             print(site, W, "severe errors:", err.count("** Severe"), " largest temperature gap", round(float(np.abs(ep.t - r.t_room.values).max()), 2))
-    T = pd.DataFrame(rows).round(2); T.to_csv(HERE / "energyplus_check.csv", index=False); print(T[T.width == 2550].to_string(index=False))
+    T = pd.DataFrame(rows).round(2); T.to_csv(HERE / "energyplus_check.csv", index=False); print(T[T.width == 2420].to_string(index=False))
     y = T.groupby(["site", "width"]).mean().drop(columns="month"); y["dry_gap_pct"] = 100 * (y.dry_ours_l / y.dry_eplus_l - 1); y["sun_gap_pct"] = 100 * (y.sun_ours_kwh / y.sun_eplus_kwh - 1); y["heat_gap_kwh_day"] = y.heat_net_ours_kwh - y.heat_net_eplus_kwh; print(y.round(2).to_string())
 
 
