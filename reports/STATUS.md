@@ -38,7 +38,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 7
 - **Runs 18 to 24 hours** on the 5 L in the worst cold, so a 10 L can is filled on arrival. Without the truck its battery lasts about a day.
 - **Close call:** a listed RV propane furnace is the runner-up. The owner can still refuse fuel on board.
 - **Unproven:** exhaust route, the maker's listing, all weights but the heater's, steam caught by the fans, pipes in cold corners. Tanks and battery under the floor still freeze if all power is lost.
-- **For the chassis:** the stored chassis results were made at 4,280 kg. A rerun with the heater changed the lowest safety on yield from 1.66 to 1.63 against 1.5 asked; that rerun is not stored. The exhaust passes under a frame rail and is not drawn.
+- **For the chassis:** the stored chassis results were made at 4,280 kg. A rerun with the heater changed the lowest safety on yield from 1.66 to 1.63 against 1.5 asked; that rerun is not stored. The exhaust passes under a frame rail and is not drawn; its rules are in DEC-017.
 - **Files:** `reports/gate-1/backup-heat-extraction.md`, `decisions/DEC-017.md`, `sim/moisture/backup_heat.py`.
 - **Checked:** by a separate reviewer, 9 findings, acted on or stated. The corrections were not reviewed again.
 

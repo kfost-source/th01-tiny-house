@@ -60,6 +60,7 @@ One Webasto kit, part 5014149, is stated by the maker to meet UL 307A, CSA B140.
 
 - **Heater:** steel housing 650 x 300 x 240 mm under the floor behind the waste tank, between the frame rails, 447 mm above the road. Warm air comes up through the front of the sun bench; room air returns through a second grille. Clear of axles, tanks and frame in the 3D check. The exhaust is **not drawn yet**.
 - **Exhaust:** under the frame rail to the sun side, pointing down, past any skirt around the house. Never under the floor, the door, the fresh-air inlet or a window that is open.
+- **Rules for the exhaust, agreed with the chassis work:** steel shield and at least 50 mm of air to the frame rail and the floor; no contact with, or clamp on, the aluminium, which loses strength for good from roughly 150 °C (ASSUMED, from memory); passes between the outriggers at 6,790 and 8,450 mm behind the ball; outlet behind the wheels, away from the fuel tank; nothing lower than 300 mm above the road (the rail's underside is at 446 mm); no hot spot on the rail without a heat check. The housing itself has 50 mm to the rail and 49 mm to the cross-member at 7,260 mm.
 - **Fuel:** 5 L in a tank with a tray, 0.7 m from the housing. Filled from outside, heater off.
 - **Own battery:** 12 V, 50 Ah, 640 Wh, indoors, because lithium must not be charged in frost. The house battery or the truck recharges it.
 
@@ -81,7 +82,7 @@ One Webasto kit, part 5014149, is stated by the maker to meet UL 307A, CSA B140.
 | Heat exchanger cracks and fumes enter the warm air. The bed is right above | Alarm at the outlet side too; yearly check | Needs a professional |
 | **Very hot supply air:** about 80 °C above room air at full power, so near 100 °C, out of a bench right below the bed | Metal duct rated 150 °C, guarded outlet that bedding cannot cover, foam kept clear, cut-out when the air gets too hot, return grille far enough away that hot air is not drawn back in | Place of both grilles; temperature test |
 | The hood sucks exhaust in through leaks | Hood is blocked while the backup heater runs | Pressure test |
-| Hot exhaust sets fire to foam, softens the aluminium rail or the waste tank | Two-layer pipe, heat shield, at least 50 mm of air gap (ASSUMED), steel housing | Draw it with the chassis; temperature test |
+| Hot exhaust sets fire to foam, softens the aluminium rail or the waste tank | Two-layer pipe, heat shield, at least 50 mm of air gap, steel housing, rules above | Draw it with the chassis; temperature test |
 | Diesel leaks on the hot parts | Separate tank, tray, metal shut-off that closes when the heater stops | Fuel line drawing |
 | Power cut while hot | The [maker](https://cdn.shopify.com/s/files/1/0689/1569/1795/files/install_manual_at_evo_40_evo_55_9030692A_en.pdf) wants 240 s of run-on: own battery, no master switch in normal use | |
 | Runs on the road, at a fuel station or in a garage | Blocked in Travel mode. Never in a closed building | |
