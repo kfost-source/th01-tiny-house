@@ -4,6 +4,7 @@
 # kind: design   a different part or method
 #       count    a first guess replaced by a parts count; no weight is removed from a real object, the guess was high or low
 #       operate  the house is used differently on the road
+#       add      a new part, needed after this study was made
 # Every likely value is ASSUMED unless the evidence says SOURCED or SIMULATED.
 
 changes:
@@ -24,6 +25,8 @@ changes:
      why: "30 L is nearly four days of drinking and cooking for two; the 200 L tank is filled on arrival"}
   - {name: Travel with 25 L of garden water, kind: operate, line: travel_water, now: 0, new: [20, 25, 30],
      why: "thin trays hold no reserve; plants give off about 19 L on a full growing day"}
+  - {name: Backup diesel heater with 5 L of fuel, kind: add, item: "Backup diesel heater with housing, exhaust, own battery and 5 L of fuel", now: 0, new: [19, 26, 36], why: "DEC-017"}
+  - {name: Kitchen duct and wall caps, kind: add, item: "Kitchen duct, wall caps and flaps for hood and shower fan", now: 0, new: [1.5, 3, 5], why: "DEC-017"}
 
 # Budget parts nobody has studied. No change is proposed; the ranges only widen the odds. [low, likely, high], ASSUMED
 unstudied: {garden hardware: [125, 155, 200], battery box: [30, 45, 60], roof panels and mounts: [60, 70, 80], alarms and extinguishers: [20, 25, 35]}

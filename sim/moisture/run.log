@@ -155,9 +155,9 @@ Atlanta month 7, mini-split lost, lamps off             33.1         40.4       
 Phoenix month 7, all working                            26.3         31.0        25.1           24.8              0.0
 Phoenix month 7, mini-split lost, lamps on              40.2         49.4        30.9           48.4              0.0
 Phoenix month 7, mini-split lost, lamps off             39.8         49.0        30.7           47.5              0.0
-Minneapolis month 1, all working                        21.1         24.4        20.0           21.7              0.0
-Minneapolis month 1, mini-split lost, lamps on           8.4         23.1       -10.0           23.0             26.0
-Minneapolis month 1, mini-split lost, lamps off          4.6         20.2       -12.3           20.2             15.0
+Minneapolis month 1, all working                        20.6         25.1        19.9           27.3              0.0
+Minneapolis month 1, mini-split lost, lamps on           9.3         24.1        -4.8           31.3             12.0
+Minneapolis month 1, mini-split lost, lamps off          7.2         23.7        -7.0           28.6             13.0
 {
  "Denver": {
   "water_in_kg": 24996.03079477969,

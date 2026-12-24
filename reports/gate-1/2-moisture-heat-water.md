@@ -31,7 +31,7 @@ Results are for floor plan B (DEC-013) and the shared numbers at revision 6: 2,4
 5. **Extraction at the shower and stove, at least 70% of the steam. Required.**
 6. A closed tank for the caught water, about 25 L, feeding the dosing machine. That machine needs 5 L/min and the coils give about 2 L an hour. In Atlanta in July 25 L is less than one day's catch.
 7. Foam in the wheel covers (20 mm) and around the power bay (30 mm), and room for 30 mm around the boxes under the floor.
-8. **A backup heater that does not depend on the mini-split**, see "If a machine stops".
+8. **A backup heater that does not depend on the mini-split**, chosen in [its own report](backup-heat-extraction.md).
 
 Decision: [DEC-007](../../decisions/DEC-007.md).
 
@@ -77,7 +77,7 @@ Share of hours at 40 to 60%, by city.
 | Room stores only 2 times | **75%** | **90%** | **81%** | **92%** | **86%** |
 | Only 2 times, steam extracted, drying to 50% | **89%** | **92%** | **89%** | **93%** | 97% |
 
-The misses that remain are winter air that is too dry, except in Atlanta and Minneapolis with little storage, where damp hours stay too. The honeycomb board of the weight study may soak up less than solid board, so this must be measured.
+The rule counts the whole year. **Single months are worse:** with extraction Denver has 83% in January, Minneapolis 85% in January, Phoenix 83% in June. The misses that remain are mostly air that is too dry, in winter and in Phoenix in June. Atlanta and Minneapolis with little storage keep damp hours too. The table runs the damper shut and full household loads all year; the right mix moves it by at most 0.25 points. The honeycomb board of the weight study may soak up less than solid board, so this must be measured.
 
 ## The hardest month, Atlanta in July, full growing
 
@@ -126,7 +126,7 @@ So the 0.9 glass stays dry only in the open, and only down to about -27 °C. Fra
 ## If a machine stops
 
 - **Mini-split lost in July:** the room averages 33 °C in Atlanta and peaks near 41 °C (Phoenix 40 and 49 °C) with windows kept shut by the humidity rule. Switching the lamps off barely helps. This is a danger to people and pets (HZ-14). The control must raise an alarm, open windows and vents, and drop the humidity rule.
-- **Mini-split lost in January in Minneapolis:** the room averages 8 °C and falls to about -10 °C at worst; with the lamps off 5 °C and -12 °C. Pipes, tanks and plants freeze, and people are in danger (HZ-26). An earlier version of the model left this heater running by mistake. By hand sum, about 1.3 kW holds 10 °C inside at -20 °C outside. That is about 30 kWh a day, more than the battery holds, so the backup needs shore power or a fuel. None is in the plan or the weight yet.
+- **Mini-split lost in January in Minneapolis**, winter mode, damper shut: the room averages 9 °C and falls to about -5 °C (7 and -7 °C with the lamps off). With all power lost it averages -2 °C and falls to -18 °C. Pipes, tanks and plants freeze, and people are in danger (HZ-26). Holding 18 to 20 °C then takes up to about 3 kW. An earlier version said 1.3 kW, which is too low: it was for 10 °C inside at -20 °C outside. The heater is chosen in [its own report](backup-heat-extraction.md).
 - **Dehumidifier lost:** the mini-split still dries, but the garden gets cold unless it is heated.
 - **Both lost:** garden air is soaked within minutes. Lamps off, damper open.
 - **The damper must not simply fail open.** At -20 °C full flow could bring the garden near 2 °C. It needs a freeze lock.
@@ -167,7 +167,7 @@ All others are in `sim/moisture/house.py` and `results.json`.
 | Reviewer's own sum, Atlanta in July, full growing | 27.1 L/day against 27.3 here; drying and cooling 13.2 kWh/day against 13.3 |
 | Reviewer's own sum, Minneapolis in January, winter mode | heating 6.8 kWh/day against 7.3, before the door and thinner foam were added (now 7.7) |
 | Reviewer's own sum of the heat loss | 33.7 W/K, the same, before the door was added |
-| EnergyPlus, three cities, one year | Yearly: water within 6%, sun through the glass within 10%, heating and cooling within 1.2 kWh/day. Single months differ by up to 15%, **27%** and 2.1 kWh/day. The 27% (Atlanta in June) is over our 25% limit. Denver's heating in February also differs by more than 25%. This model lets in more sun, so it leans to the hot side in summer |
+| EnergyPlus, three cities, one year | Yearly: water within 6%, sun through the glass within 10%, heating and cooling within 1.2 kWh/day. Single months differ by up to 15%, **27%** and 2.1 kWh/day. The 27% (Atlanta in June) is over our 25% limit. Heating also differs by more than 25% in Denver in February and November and in Atlanta in December and January, 0.7 to 2.1 kWh/day. In cold months this model asks for 1 to 2 kWh/day more heat than EnergyPlus |
 | Water in against water out over three years | Closes within 0.004% |
 | 1-minute steps instead of 5 | Electricity changes under 0.1% |
 | Plants giving off 0.10 or 0.20 L/mol | Climate electricity in Atlanta 6.2 or 10.9 instead of 9.6 kWh/day |

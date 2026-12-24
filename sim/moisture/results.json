@@ -196,25 +196,25 @@
    "room_over60_pct": 0.0
   },
   "Minneapolis month 1, all working": {
-   "room_mean_c": 21.1,
-   "room_peak_c": 24.4,
-   "room_low_c": 20.0,
-   "garden_peak_c": 21.7,
+   "room_mean_c": 20.6,
+   "room_peak_c": 25.1,
+   "room_low_c": 19.9,
+   "garden_peak_c": 27.3,
    "room_over60_pct": 0.0
   },
   "Minneapolis month 1, mini-split lost, lamps on": {
-   "room_mean_c": 8.4,
-   "room_peak_c": 23.1,
-   "room_low_c": -10.0,
-   "garden_peak_c": 23.0,
-   "room_over60_pct": 26.0
+   "room_mean_c": 9.3,
+   "room_peak_c": 24.1,
+   "room_low_c": -4.8,
+   "garden_peak_c": 31.3,
+   "room_over60_pct": 12.0
   },
   "Minneapolis month 1, mini-split lost, lamps off": {
-   "room_mean_c": 4.6,
-   "room_peak_c": 20.2,
-   "room_low_c": -12.3,
-   "garden_peak_c": 20.2,
-   "room_over60_pct": 15.0
+   "room_mean_c": 7.2,
+   "room_peak_c": 23.7,
+   "room_low_c": -7.0,
+   "garden_peak_c": 28.6,
+   "room_over60_pct": 13.0
   }
  },
  "checks": {
@@ -321,6 +321,9 @@
   "hp_eta_out": 0.45,
   "hp_eta_in": 0.4,
   "hp_heat_w": 2800.0,
+  "garden_heat_w": 1500.0,
+  "heat_cold_loss": 0.025,
+  "heat_set": 20.5,
   "coil_c": 8.0,
   "recup": 0.5,
   "cold_air_kg_s": 0.13,

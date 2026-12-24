@@ -14,7 +14,7 @@ TH-01 is an open design for one towable, highly automated tiny house for two peo
 - Daylight lights the room easily, even without the skylight. The plants get far less sun than first assumed, so lamps do most of the work.
 - 6 m² of garden gives at most about 660 g of food a day on assumed yields, short of the 800 g target. About 8 m² could reach it in the best months, but only by venting the garden and losing its water, or with more solar power.
 - The owner keeps the full-size dosing machine. The house is 198 kg over its 10% goal, but 256 kg under the hard limit. See [the weight report](reports/gate-1/weight-savings.md).
-- Closing the garden and catching its moisture returns nearly all the plants' water. One 200 L fill then lasts about 3.3 days instead of 2.8, because showers and sinks use the rest (CALCULATED).
+- Closing the garden and catching its moisture returns about three quarters or more of the plants' water. One 200 L fill then lasts about 3.3 days instead of 2.8, because showers and sinks use the rest (CALCULATED).
 - Humidity can stay at 40 to 60% in all five cities studied, but only if walls and furniture soak up as much moisture as assumed.
 - Electricity limits the garden, not humidity. In humid summers part of the crops must rest, and Minneapolis and Seattle need outside power in winter.
 

@@ -4,14 +4,14 @@
 
 ## Where the design stands
 
-See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 6.
+See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 7.
 
 - Floor plan B, front bath (DEC-013, DEC-014): everything fits, see `reports/gate-1/layout.md`.
-- **Likely weight 4,280 kg (9,436 lb), margin 5.6%, 198 kg short of the 10% rule.** The 21 small items that were in no budget line are now a line of their own (272 kg), so this is the full count. Before the weight study it was 4,518 kg (DEC-016). Odds of keeping 10%: 0 to 11%. Odds of staying under the cap: 73 to 94%. Nothing has been weighed.
-- Axles 5.62 m behind the ball for a planned 1,060 lb on the hitch. The mount reaches from 5.53 to 5.83 m. Set it after weighing.
+- **Likely weight 4,309 kg (9,500 lb), margin 5.0%, 227 kg short of the 10% rule.** The 23 small items that were in no budget line are a line of their own (301 kg), so this is the full count. The backup heater and kitchen duct added 29 kg (DEC-017). Before the weight study it was 4,518 kg (DEC-016). Odds of keeping 10%: 0 to 9%. Odds of staying under the cap: 68 to 89%. Nothing has been weighed.
+- Axles 5.62 m behind the ball for a planned 1,041 lb on the hitch. The mount reaches from 5.53 to 5.83 m. Set it after weighing.
 - Food at most about 660 g/day in the best months with the garden vented, 650 with its water kept, against 800. More shelves do not close the gap while the water is kept; more solar power would be needed. Over a year 454 to 592 g/day if the plants' water is kept, 463 to 619 if not.
 - Daylight passes in the model with a wide margin. Humidity passes only with steam extraction and if the interior stores moisture as assumed. Sway passes at the 88 km/h design speed; at 105 km/h it is not secure.
-- Winter power falls short in Minneapolis and Seattle, by up to 9 kWh/day. A cooling failure in summer is dangerous, and a heating failure in deep cold freezes the house. A backup heater is needed and not yet weighed.
+- Winter power falls short in Minneapolis and Seattle, by up to about 10 kWh/day with the heat that extraction takes. A cooling failure in summer is dangerous, and a heating failure in deep cold freezes the house. A diesel backup heater under the floor is chosen (DEC-017), not bought or tested.
 - Nothing has been built or measured.
 
 ## Standing instruction from the owner
@@ -25,10 +25,22 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 6
 
 ## Next
 
-1. **Owner: may the truck carry the ground panels (133 kg)?** Until then they ride in the house. The last 50 to 65 kg would still be missing, and the chassis has nothing left to give: see the options in `reports/gate-1/weight-savings.md`.
+1. **Owner: may the truck carry the ground panels (133 kg)?** Until then they ride in the house. About 94 kg would still be missing, and the chassis has nothing left to give: see the options in `reports/gate-1/weight-savings.md`.
 2. Chassis: design the axle mount, web plates and joints, then a trailer engineer's review (contact needs the owner's yes).
-3. Choose a backup heater, and make room for 30 mm of foam around the boxes under the floor.
+3. Draw the backup heater's exhaust with the chassis, confirm its listing, and make room for 30 mm of foam around the boxes under the floor.
 4. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
+
+## Backup heater and extraction (2026-12-24)
+
+- **Result:** a 3.5 kW diesel air heater in a steel housing under the floor, with its own battery and 5 L of fuel; hood 95 L/s and shower fan 25 L/s straight outdoors. 29 kg in all.
+- **Need:** 2.7 to 2.9 kW at 18 °C, 2.8 to 3.2 kW at 20 °C, Minneapolis, all power lost. The earlier 1.3 kW was too low.
+- **Hitch and sway:** 1,041 lb. Passes at 88 km/h; at 105 km/h slightly worse than before and not secure with the waste tank full.
+- **Runs 18 to 24 hours** on the 5 L in the worst cold, so a 10 L can is filled on arrival. Without the truck its battery lasts about a day.
+- **Close call:** a listed RV propane furnace is the runner-up. The owner can still refuse fuel on board.
+- **Unproven:** exhaust route, the maker's listing, all weights but the heater's, steam caught by the fans, pipes in cold corners. Tanks and battery under the floor still freeze if all power is lost.
+- **For the chassis:** the stored chassis results were made at 4,280 kg. A rerun with the heater changed the lowest safety on yield from 1.66 to 1.63 against 1.5 asked; that rerun is not stored. The exhaust passes under a frame rail and is not drawn; its rules are in DEC-017.
+- **Files:** `reports/gate-1/backup-heat-extraction.md`, `decisions/DEC-017.md`, `sim/moisture/backup_heat.py`.
+- **Checked:** by a separate reviewer, 9 findings, acted on or stated. The corrections were not reviewed again.
 
 ## Weight savings (2026-12-24)
 
@@ -74,7 +86,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 6
 - **Roof:** 2.15 kW and the brief's 2 m² skylight. The owner chose to keep the skylight and upgrade the panels later (DEC-006), so mounts, cables and solar controllers must allow for better panels. 5.6 kW in total with eight ground panels, 200 kg. The strip skylight chosen first does not work at this width.
 - **Crops:** SYS-014 is not met on 6 m². At most about 660 g/day expected, against 800. About 8 m² could reach it in good, dry months, if the garden is vented. Humid summers and cloudy winters fall far below.
 - **Water:** in dry air the plants' water is lost with the ventilation, so a 200 L fill lasts about 2.7 days. Job 2 below brings it back.
-- **Dosing machine:** the owner keeps the current one. The mass margin was 9.4% at that point; it is 5.6% now, under the 10% owed at the preliminary design gate. A missed margin no longer stops the rebuild at Concept stage; passing the 10,000 lb cap still does.
+- **Dosing machine:** the owner keeps the current one. The mass margin was 9.4% at that point; it is 5.0% now, under the 10% owed at the preliminary design gate. A missed margin no longer stops the rebuild at Concept stage; passing the 10,000 lb cap still does.
 - **Safety:** the parked house needs ground tie-downs. By hand sum it could tip at about 30 m/s when empty.
 - **Files:** `reports/gate-1/`, `garden/`, `sim/daylight/`, `sim/roof/`. Checked by a separate reviewer, 11 findings, then again after the corrections, 12 findings. All acted on or stated in the reports.
 - **Unproven:** every yield, care time and layout dimension.
@@ -89,7 +101,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 6
 - **Food:** keeping the plants' water costs 9 to 27 g/day over the year, not 33 to 120. The old crop program overcharged drying in warm months.
 - **Drying size:** 36 L/day and 2.4 L an hour, with 3.5 kW of cooling at the coil, unchanged.
 - **Tanks, no reuse:** the 80 L waste tank lasts 3.6 days, or 2.7 if spare coil water goes into it.
-- **Safety:** with the mini-split lost, rooms peak near 41 °C in Atlanta and 49 °C in Phoenix in July, and fall to about -10 °C in Minneapolis in January.
+- **Safety:** with the mini-split lost, rooms peak near 41 °C in Atlanta and 49 °C in Phoenix in July, and fall to about -5 °C in Minneapolis in January.
 - **Files:** `reports/gate-1/2-moisture-heat-water.md`, `reports/gate-1/1a-crop-plan.md`, `sim/moisture/`, `garden/`, `tests/test_moisture.py`. `params/th01.yaml` was not touched; proposed values are at the end of the report.
 - **Checked:** by a separate reviewer, 10 findings, acted on or stated; the corrections were tested, not reviewed again. Building part cross-checked in EnergyPlus.
 - **Unproven:** plant water use, moisture storage, every machine efficiency, all controls. No physical test.

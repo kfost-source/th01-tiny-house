@@ -1,5 +1,7 @@
 # Gate 1 studies combined
 
+> 2026-12-24, later: the mass, space and revision figures on this page are those of the first combination. The present ones are in `reports/STATUS.md`: 4,309 kg, 5.0% margin, 227 kg short, revision 7. The floor plan now fits (DEC-013).
+
 **Question:** do the five Gate 1 studies still hold when they share one set of numbers?
 **Answer:** mostly. The house stays under 10,000 lb but misses the 10% mass margin by 28 kg, and the garden misses 800 g/day. Keeping the plants' water costs a little food, because electricity runs out first. CALCULATED and SIMULATED from mostly ASSUMED inputs. Shared numbers: `params/th01.yaml`, revision 3.
 
@@ -66,7 +68,7 @@ Grams a day, averaged over twelve months, expected yields. A month that cannot r
 4. **Sway at 105 km/h is not secure.** With the assumed inputs varied, only 71% of combinations met the limit (run on earlier masses).
 5. **Winter power:** Minneapolis and Seattle need outside power for part of the winter, up to 9 kWh/day. If the mini-split fails in deep cold, the house freezes: a backup heater is needed.
 6. **Tie-downs:** by hand sum the empty parked house could tip in a side wind near 30 m/s.
-7. **Summer failure of cooling:** rooms could reach about 41 °C in Atlanta and 50 °C in Phoenix.
+7. **Summer failure of cooling:** rooms could reach about 41 °C in Atlanta and 49 °C in Phoenix.
 8. **Space:** nobody has shown yet that the garden, dosing machine, tanks and people fit in 13.8 m². The machine and the tanks both want the place over the axles.
 9. **Legal and fire:** NFPA 1192 is unread, and no fire engineer has judged the foam walls.
 
