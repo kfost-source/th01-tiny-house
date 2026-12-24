@@ -15,8 +15,8 @@
 ## More food for more weight (2026-12-24)
 
 - **Plan (DEC-021):** better lamps, half a square metre of root trays turned into leaf trays, a second batch of mushrooms and a sixth roof panel. 475 to **620 g/day** for a net 14 kg, or 552 with four moves a year (518 if mushrooms need six weeks to restart). Fallback with four roof panels: 571, or 503.
-- **Misses the 800 g/day of SYS-014 in every city:** 595 to 745 from March to October. The 300 of winter is met. Electricity stops it first, then care time. 800 would take about 200 kg if never moved, more than 280 kg with four moves, and room that is not there. **SYS-013 holds only while parked** and outside winter mode: mushrooms are the 15th crop.
-- **Weight:** likely about 5,182 kg with this plan, 79 kg over the 10% rule. DEC-028 counts five roof panels and a full square metre of root trays gone; the two must be brought together.
+- **Misses the 800 g/day of SYS-014 in every city:** 595 to 745 from March to October. The 300 of winter is met. Electricity stops it first, then care time. **The owner has to settle the target:** three options in `reports/gate-1/harvest-target.md`. 800 takes a third batch of mushrooms, 106 kg if never moved or about 210 kg with four moves, and room that is not there. **SYS-013 holds only while parked** and outside winter mode: mushrooms are the 15th crop.
+- **Weight:** the house is over the 10% rule; DEC-028 owns the total and must hold six roof panels and only half a square metre of root trays gone.
 - **Variety kept:** a full square metre of leaf trays would save 10 kg more, but cost most potatoes and tomatoes.
 - **No room:** 0.95 m² of new shelves (+36 g/day, 37 kg). Power equipment took the place over the dosing machine.
 - **Correction:** the food figures in the sections below are month averages with 0.9 kWh/day of hot water. Hour by hour and with 1.7 kWh they are about 11% lower.
@@ -68,6 +68,19 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 2. Chassis: size the axle tube, the flexible hanger and the neck again for the gooseneck, in simulation.
 3. Confirm the backup heater's listing. Choose foam and fire barrier for the battery box: 34 mm is there for both. The shell study must let the floor carry the frame's sideways shear.
 4. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
+
+## Electrical (2026-12-24)
+
+- **Chosen at concept level (DEC-024):** two equal halves that run apart, each with three battery packs, a 3 kVA inverter/charger, two solar controllers and a 24 V supply. 30.7 kWh and 5.59 kW stay. One failure takes at most one half.
+- **Open hazard:** no listed solar arc detector or ground-fault device found for this design. If none exists, change to the all-in-one inverter. Nothing may be built before that.
+- **Not met:** 72 hours without sun (SYS-003) works only in a strict saver mode with the backup heater, never in the ordinary one. The requirement needs a decision. How damp or hot the house gets in that mode is not checked.
+- **Weight:** 147 kg against 116 budgeted. That leaves the gooseneck house 88 kg short of the 10% rule instead of 57.
+- **For more food:** four more ground panels, about 69 kg, bring 16 to 27 points more crop light. Two more battery packs, 105 kg, bring 0 to 2.
+- **Unproven:** every load, pack resistance, fuse curves, wire lengths on the gooseneck, codes unread. `params/th01.yaml` is not changed; proposed values are in the report.
+- **Locker under the bed (DEC-022) is too small:** 611 mm wide, about 1,200 needed, and it needs a fire barrier. The outdoor climate units or the locker must move.
+- **Next:** settle the locker with the layout, find the solar protection, then redo lengths on the gooseneck layout.
+- **Files:** `reports/gate-1/electrical.md`, `decisions/DEC-024.md`, `electronics/power/`, `tests/test_power.py`.
+- **Checked:** by a separate reviewer twice, 12 and 8 findings, acted on or stated. The last corrections and the locker study were tested, not reviewed again.
 
 ## New weight limit and Gate 1 close-out (job 6, 2026-12-24)
 

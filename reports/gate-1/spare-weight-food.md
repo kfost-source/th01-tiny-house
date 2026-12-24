@@ -3,7 +3,7 @@
 **Question (SYS-013, SYS-014):** the limit rose to 5,670 kg. What is the best way to turn weight into food?
 **Answer: about 620 g/day instead of 475, for a net 14 kg.** The plan is better lamps, half a square metre of root trays turned into leaf trays, a second batch of mushrooms and a sixth roof panel. With four moves a year it is 552 g/day, because the mushrooms start again after each move; 518 if they need six weeks instead of four.
 
-**The house does not have the 14 kg yet.** With this plan it is likely about 5,182 kg, 8.6% under the limit and **79 kg over the 10% rule**.
+**The house does not have the 14 kg yet.** It is over the 10% weight rule. The weight study, DEC-028, keeps the total.
 
 **This misses the 800 g/day of SYS-014, in every city and every month.** Electricity stops it first, then care time. **SYS-013 (15 crops, all groups) holds only while parked,** in the 52 of 60 city-months that run the full garden, and with nothing to spare: mushrooms are the 15th crop. It is missed for about four weeks after each move and in the 8 winter-mode months.
 
@@ -25,7 +25,7 @@ Each step is added to the one before.
 | 5. 0.95 m² of new shelves | 37 | 51 (29 to 84) | 656 | 589 | **No room** |
 | 6. Five more ground panels | 91 | 142 (103 to 198) | 742 | 674 | Option, not planned |
 
-- **The weight sum:** the weight study (DEC-028) has 5,158 kg, with five roof panels and a full square metre of root trays gone. This plan keeps half of those trays, +10 kg, and adds the sixth panel, +14 kg: 5,182 kg. That study let the sixth panel wait until the chassis is weighed; the later choice of solar controllers needs an even number. The two decisions must be brought together. For the second mushrooms it counts a few kilograms more than the 10 here; 5,182 uses its figures.
+- **The weight sum:** DEC-028 owns the total. It must hold six roof panels and only half a square metre of root trays gone (-10 kg, not -20).
 - **Six roof panels** because the new solar controllers need an even number (coordinator, electrical study). **Fallback: four panels, 571 g/day, or 503 with four moves,** and 28 kg lighter than the plan.
 - **Moves:** the straw travels dry, which keeps 16 kg per batch off the road. Four weeks without mushrooms after each move is ASSUMED and may be short, because a batch stays about seven weeks. Each move costs 17 g/day on the yearly average at four weeks and 25 at six.
 - **Step 5 has no room today.** The interior plan had 0.95 m² over the dosing machine, but power equipment now stands there. The shelves would also put food above acid, so any such place needs a chemical-safety review first.
@@ -46,7 +46,7 @@ One limit loosened at a time, starting from step 3's 596 g/day:
 | One more battery pack, 54 kg | +2 |
 | 1 m² more sun wall | 0 |
 
-**800 g/day as a yearly average** takes about 200 kg if the house never moves, between two runs: 2.3 m² of new shelves and five more ground panels give 790 g/day for 184 kg, 3 m² and eight panels 866 for 279 kg. With four moves even the second gives only 798. Both need 41 to 44 minutes of care a day and floor space the house does not have. A third batch of mushrooms gives 702 g/day at step 3 for 10 kg more. It is left out by judgement: 330 g of mushrooms a day for two people.
+**800 g/day as a yearly average with two batches of mushrooms** takes about 200 kg if the house never moves, between two runs: 2.3 m² of new shelves and five more ground panels give 790 g/day for 184 kg, 3 m² and eight panels 866 for 279 kg. With four moves even the second gives only 798. Both need 41 to 44 minutes of care a day and floor space the house does not have. A third batch of mushrooms gives 702 g/day at step 3 for 10 kg more. It is left out by judgement: 330 g of mushrooms a day for two people. With it the target takes less weight; `reports/gate-1/harvest-target.md` sets out three options for the owner.
 
 **Care time is the hidden price:** 28 minutes a day today, 33 in the plan and up to 34 in the busiest months, against about 30 in the brief.
 
