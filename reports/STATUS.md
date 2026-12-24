@@ -12,6 +12,18 @@
 - **Next:** cut weight, interior layout, sway study, 3D frame model of the neck, then CAD. `params/th01.yaml` revision 10 holds the gooseneck's weights and outer places, at concept level. The places inside still wait for DEC-022. The studies below describe the 10,000 lb bumper-pull; its numbers are frozen in `reports/gate-1/params-bumper-pull.yaml`, which `load_bumper_pull()` reads.
 - **Files:** `reports/gate-1/gooseneck.md`, `decisions/DEC-020.md`, `sim/gooseneck/`, `tests/test_gooseneck.py`.
 
+## CAD route (2026-12-24)
+
+- **Result:** one command builds a FreeCAD master, a STEP file and a Blender model from the shared numbers, then checks match, clashes and mass (DEC-026). Test parts only; the house is not drawn.
+- **Proven:** the test parts match in FreeCAD, STEP and Blender. 20 planted faults were all caught, among them a hole 1 mm off, a mirrored part, an old file, a lost part and a flap that hits something only while it opens.
+- **Size trial:** 800 simple parts built and checked in 68 s.
+- **Not run:** Onshape. It needs an API key pair from the owner's Onshape account.
+- **Ready for the gooseneck:** part names for neck, coupler, raised floor and steps; road limits and weight cap switch on for the house.
+- **Before the house can be drawn:** the final layout, and a look in `finishes.yaml` for each material. The densities are in `params/th01.yaml` now; the house refuses materials typed elsewhere. The chassis and layout models must be rewritten in the new form.
+- **Unproven:** real, detailed parts at house size, hitch and axle loads from CAD, true surface finishes.
+- **Files:** `cad/route/README.md`, `cad/parity/test-rig/`, `decisions/DEC-026.md`, `tests/test_cad_route.py`.
+- **Checked:** by a separate reviewer, 12 findings, most fixed, the rest listed in DEC-026. The fixes were tested, not reviewed again.
+
 ## Where the design stands
 
 The points marked *old trailer* must be shown again for the gooseneck.
