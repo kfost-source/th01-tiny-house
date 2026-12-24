@@ -1,0 +1,366 @@
+{
+ "network": {
+  "kitchen, pipes x1": {
+   "pump_w": 55.311,
+   "pump_l_min": 5.785,
+   "pump_bar": 1.981,
+   "taps": {
+    "kitchen": {
+     "l_min": 5.785,
+     "bar": 1.255,
+     "wanted": 4.0
+    }
+   }
+  },
+  "shower_fresh, pipes x1": {
+   "pump_w": 52.742,
+   "pump_l_min": 5.998,
+   "pump_bar": 1.77,
+   "taps": {
+    "shower_fresh": {
+     "l_min": 5.998,
+     "bar": 0.863,
+     "wanted": 5.0
+    }
+   }
+  },
+  "top_up, pipes x1": {
+   "pump_w": 45.547,
+   "pump_l_min": 6.72,
+   "pump_bar": 1.223,
+   "taps": {
+    "top_up": {
+     "l_min": 6.72,
+     "bar": 0.542,
+     "wanted": 5.0
+    }
+   }
+  },
+  "basin + kitchen, pipes x1": {
+   "pump_w": 46.175,
+   "pump_l_min": 6.634,
+   "pump_bar": 1.263,
+   "taps": {
+    "basin": {
+     "l_min": 2.502,
+     "bar": 0.783,
+     "wanted": 2.0
+    },
+    "kitchen": {
+     "l_min": 4.132,
+     "bar": 0.64,
+     "wanted": 4.0
+    }
+   }
+  },
+  "shower_fresh + kitchen, pipes x1": {
+   "pump_w": 42.904,
+   "pump_l_min": 7.084,
+   "pump_bar": 1.054,
+   "taps": {
+    "shower_fresh": {
+     "l_min": 3.641,
+     "bar": 0.318,
+     "wanted": 5.0
+    },
+    "kitchen": {
+     "l_min": 3.443,
+     "bar": 0.445,
+     "wanted": 4.0
+    }
+   }
+  },
+  "shower_fresh + kitchen + top_up, pipes x1": {
+   "pump_w": 38.345,
+   "pump_l_min": 7.711,
+   "pump_bar": 0.763,
+   "taps": {
+    "shower_fresh": {
+     "l_min": 1.872,
+     "bar": 0.084,
+     "wanted": 5.0
+    },
+    "kitchen": {
+     "l_min": 2.131,
+     "bar": 0.17,
+     "wanted": 4.0
+    },
+    "top_up": {
+     "l_min": 3.708,
+     "bar": 0.165,
+     "wanted": 5.0
+    }
+   }
+  },
+  "kitchen, pipes x2": {
+   "pump_w": 56.566,
+   "pump_l_min": 5.67,
+   "pump_bar": 2.082,
+   "taps": {
+    "kitchen": {
+     "l_min": 5.67,
+     "bar": 1.205,
+     "wanted": 4.0
+    }
+   }
+  },
+  "shower_fresh, pipes x2": {
+   "pump_w": 54.542,
+   "pump_l_min": 5.849,
+   "pump_bar": 1.917,
+   "taps": {
+    "shower_fresh": {
+     "l_min": 5.849,
+     "bar": 0.821,
+     "wanted": 5.0
+    }
+   }
+  },
+  "top_up, pipes x2": {
+   "pump_w": 47.135,
+   "pump_l_min": 6.502,
+   "pump_bar": 1.325,
+   "taps": {
+    "top_up": {
+     "l_min": 6.502,
+     "bar": 0.507,
+     "wanted": 5.0
+    }
+   }
+  },
+  "basin + kitchen, pipes x2": {
+   "pump_w": 47.01,
+   "pump_l_min": 6.519,
+   "pump_bar": 1.317,
+   "taps": {
+    "basin": {
+     "l_min": 2.511,
+     "bar": 0.788,
+     "wanted": 2.0
+    },
+    "kitchen": {
+     "l_min": 4.008,
+     "bar": 0.602,
+     "wanted": 4.0
+    }
+   }
+  },
+  "shower_fresh + kitchen, pipes x2": {
+   "pump_w": 44.004,
+   "pump_l_min": 6.933,
+   "pump_bar": 1.125,
+   "taps": {
+    "shower_fresh": {
+     "l_min": 3.522,
+     "bar": 0.298,
+     "wanted": 5.0
+    },
+    "kitchen": {
+     "l_min": 3.411,
+     "bar": 0.436,
+     "wanted": 4.0
+    }
+   }
+  },
+  "shower_fresh + kitchen + top_up, pipes x2": {
+   "pump_w": 39.238,
+   "pump_l_min": 7.588,
+   "pump_bar": 0.82,
+   "taps": {
+    "shower_fresh": {
+     "l_min": 1.887,
+     "bar": 0.085,
+     "wanted": 5.0
+    },
+    "kitchen": {
+     "l_min": 2.143,
+     "bar": 0.172,
+     "wanted": 4.0
+    },
+    "top_up": {
+     "l_min": 3.558,
+     "bar": 0.152,
+     "wanted": 5.0
+    }
+   }
+  }
+ },
+ "hand_trunk_bar_at_8": 0.045,
+ "hot": {
+  "tank_in_warm_room": {
+   "hot_l_per_shower": 6.286,
+   "two_showers_in_a_row_l": 12.571,
+   "usable_l": 12.0,
+   "showers_in_a_row": 1.909,
+   "reheat_min": 30.523,
+   "shower_kwh": 0.614,
+   "sinks_kwh": 0.279,
+   "loop_kwh": {
+    "2": 0.298,
+    "3": 0.447,
+    "5": 0.744
+   },
+   "standing_kwh": 0.84,
+   "day_kwh": 2.18
+  },
+  "just_filled": {
+   "hot_l_per_shower": 7.385,
+   "two_showers_in_a_row_l": 14.769,
+   "usable_l": 12.0,
+   "showers_in_a_row": 1.625,
+   "reheat_min": 37.79,
+   "shower_kwh": 0.893,
+   "sinks_kwh": 0.419,
+   "loop_kwh": {
+    "2": 0.298,
+    "3": 0.447,
+    "5": 0.744
+   },
+   "standing_kwh": 0.84,
+   "day_kwh": 2.598
+  },
+  "loop_heater_w": {
+   "2": 1116.267,
+   "3": 1674.4,
+   "5": 2790.667
+  },
+  "ordinary_shower_kwh_day": 1.791,
+  "loop_pump_w": 69.333,
+  "two_heatings_a_day_kwh": {
+   "tank_in_warm_room": 1.76,
+   "just_filled": 2.178
+  },
+  "budget_kwh": 0.9
+ },
+ "leak": {
+  "store_l": 0.642,
+  "seconds_from_full_to_pump_start": 77.064,
+  "drop_in_sense_time_bar": [
+   0.243,
+   0.105
+  ],
+  "isolated_after_s": 38,
+  "spilled_l": 0.959,
+  "burst_spill_l": 3.091
+ },
+ "frost": {
+  "-5": {
+   "small_pipe_h": 0.346,
+   "trunk_h": 0.528,
+   "full_200_l_tank_h": 20.814
+  },
+  "-18": {
+   "small_pipe_h": 0.157,
+   "trunk_h": 0.24,
+   "full_200_l_tank_h": 9.454
+  },
+  "water_in_drinking_pipes_l": 2.22,
+  "hot_dead_leg_l": {
+   "kitchen": 0.249,
+   "basin": 0.187,
+   "shower_fresh": 0.311
+  },
+  "drain_200_l_min": {
+   "19 mm valve": 5.343,
+   "25 mm valve": 3.086
+  }
+ },
+ "tanks": {
+  "use": {
+   "sealed": 60.368,
+   "vented": 65.902,
+   "sum_of_shared_numbers": 59.5,
+   "grey": 32.0,
+   "waste": 22.0
+  },
+  "rows": [
+   {
+    "fresh": 200,
+    "grey": 120,
+    "waste": 80,
+    "days_shut": 3.313,
+    "days_open": 3.035,
+    "days_with_nutrient_dump": 3.218,
+    "road_empty_extra_kg": 0.0,
+    "road_kg": 5007.0,
+    "margin_pct": 11.693,
+    "road_with_drinking_tank_full_kg": 5177.0,
+    "parked_extra_kg": 0.0,
+    "parked_all_tanks_full_kg": 5507.0,
+    "refill_min_at_10_l_min": 20.0
+   },
+   {
+    "fresh": 260,
+    "grey": 150,
+    "waste": 105,
+    "days_shut": 4.307,
+    "days_open": 3.945,
+    "days_with_nutrient_dump": 4.224,
+    "road_empty_extra_kg": 14.455,
+    "road_kg": 5021.455,
+    "margin_pct": 11.438,
+    "road_with_drinking_tank_full_kg": 5251.455,
+    "parked_extra_kg": 74.455,
+    "parked_all_tanks_full_kg": 5636.455,
+    "refill_min_at_10_l_min": 26.0
+   },
+   {
+    "fresh": 300,
+    "grey": 175,
+    "waste": 120,
+    "days_shut": 4.97,
+    "days_open": 4.552,
+    "days_with_nutrient_dump": 4.828,
+    "road_empty_extra_kg": 24.615,
+    "road_kg": 5031.615,
+    "margin_pct": 11.259,
+    "road_with_drinking_tank_full_kg": 5301.615,
+    "parked_extra_kg": 124.615,
+    "parked_all_tanks_full_kg": 5726.615,
+    "refill_min_at_10_l_min": 30.0
+   },
+   {
+    "fresh": 400,
+    "grey": 230,
+    "waste": 155,
+    "days_shut": 6.626,
+    "days_open": 6.07,
+    "days_with_nutrient_dump": 6.236,
+    "road_empty_extra_kg": 48.445,
+    "road_kg": 5055.445,
+    "margin_pct": 10.839,
+    "road_with_drinking_tank_full_kg": 5425.445,
+    "parked_extra_kg": 248.445,
+    "parked_all_tanks_full_kg": 5940.445,
+    "refill_min_at_10_l_min": 40.0
+   },
+   {
+    "fresh": 500,
+    "grey": 285,
+    "waste": 190,
+    "days_shut": 8.283,
+    "days_open": 7.587,
+    "days_with_nutrient_dump": 7.644,
+    "road_empty_extra_kg": 72.275,
+    "road_kg": 5079.275,
+    "margin_pct": 10.418,
+    "road_with_drinking_tank_full_kg": 5549.275,
+    "parked_extra_kg": 372.275,
+    "parked_all_tanks_full_kg": 6154.275,
+    "refill_min_at_10_l_min": 50.0
+   }
+  ],
+  "per_extra_day": {
+   "tank_l": 114.368,
+   "road_kg": 14.334
+  },
+  "reuse_plant": {
+   "days_gained": 0.299,
+   "kg": 25,
+   "kg_per_day_gained": 83.561
+  }
+ },
+ "garden": {
+  "level_drop_mm_in_60_s": 1.346
+ }
+}
