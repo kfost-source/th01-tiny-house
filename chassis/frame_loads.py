@@ -12,7 +12,7 @@ HERE = Path(__file__).resolve().parent; ROOT = HERE.parent
 for d in ("params", "sim/towing", "layout"): sys.path.insert(0, str(ROOT / d))
 import check_layout as K  # noqa: E402
 C = yaml.safe_load((HERE / "chassis.yaml").read_text(encoding="utf-8")); G = 9.81
-CAP = K.v("limits", "loaded_mass"); TONGUE = K.v("layout", "tongue_load"); BODY = (K.v("shell", "body_front_x"), K.v("shell", "body_front_x") + K.v("shell", "body_length"))
+CAP = K.v("chassis", "design_mass"); TONGUE = K.v("layout", "tongue_load"); BODY = (K.v("shell", "body_front_x"), K.v("shell", "body_front_x") + K.v("shell", "body_length"))
 X = np.arange(0, 8501, 10.0)                                     # mm behind the ball
 
 
