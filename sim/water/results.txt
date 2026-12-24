@@ -13,8 +13,9 @@ shower_fresh + kitchen, pipes x2                   pump   6.9 L/min at 1.12 bar 
 shower_fresh + kitchen + top_up, pipes x2          pump   7.6 L/min at 0.82 bar | shower_fresh 1.9 of 5.0, kitchen 2.1 of 4.0, top_up 3.6 of 5.0
 
 TANKS
-200/120/80 L: 3.2 days damper shut, 2.9 open; road empty +0 kg, 5160 kg, margin 9.0%; road with drinking tank full 5330; parked +0 kg, every tank full 5660 kg; fill 20 min
-260/150/105 L: 4.1 days damper shut, 3.8 open; road empty +14 kg, 5174 kg, margin 8.7%; road with drinking tank full 5404; parked +74 kg, every tank full 5789 kg; fill 26 min
-300/175/120 L: 4.7 days damper shut, 4.4 open; road empty +25 kg, 5185 kg, margin 8.6%; road with drinking tank full 5455; parked +125 kg, every tank full 5880 kg; fill 30 min
-400/230/155 L: 6.2 days damper shut, 5.8 open; road empty +48 kg, 5208 kg, margin 8.1%; road with drinking tank full 5578; parked +248 kg, every tank full 6093 kg; fill 40 min
-500/285/190 L: 7.6 days damper shut, 7.3 open; road empty +72 kg, 5232 kg, margin 7.7%; road with drinking tank full 5702; parked +372 kg, every tank full 6307 kg; fill 50 min
+200/120/80 L: 2.7 days damper shut, 2.7 open; road empty +0 kg, 5160 kg, margin 9.0%; road with drinking tank full 5330; parked +0 kg, every tank full 5660 kg; fill 20 min
+200/120/100 L: 2.9 days damper shut, 2.7 open; road empty +3 kg, 5163 kg, margin 8.9%; road with drinking tank full 5333; parked +3 kg, every tank full 5683 kg; fill 20 min
+260/150/120 L: 3.8 days damper shut, 3.5 open; road empty +17 kg, 5177 kg, margin 8.7%; road with drinking tank full 5407; parked +77 kg, every tank full 5807 kg; fill 26 min
+300/175/140 L: 4.4 days damper shut, 4.1 open; road empty +28 kg, 5188 kg, margin 8.5%; road with drinking tank full 5458; parked +128 kg, every tank full 5903 kg; fill 30 min
+400/230/180 L: 5.9 days damper shut, 5.4 open; road empty +52 kg, 5212 kg, margin 8.1%; road with drinking tank full 5582; parked +252 kg, every tank full 6122 kg; fill 40 min
+500/285/225 L: 7.3 days damper shut, 6.8 open; road empty +78 kg, 5238 kg, margin 7.6%; road with drinking tank full 5708; parked +378 kg, every tank full 6348 kg; fill 50 min

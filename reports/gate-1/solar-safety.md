@@ -52,9 +52,36 @@ CALCULATED with `electronics/power/compare.py` from makers' manuals (SOURCED) an
 ### Four conditions before these controllers are chosen
 
 1. **Heat.** The maker states -40 to 40 °C. The bay reaches 53 °C in Phoenix, 13 over. The manual says output drops by itself in extreme heat, but gives no figure above 40. Needed: the maker's written rating at 55 °C, or other controllers.
-2. **Earth faults.** The built-in protection turns charging on again by itself when the fault clears. Sharing it between two controllers runs over a data link that also shares the charging stage, so a full half could stop the other from charging. **So the link is not used, the earth jumper is taken out of both controllers and their own earth-fault function is off.** The separate device of DEC-024 is required: it must stay off after a trip and stop both halves and the truck charger. It is not chosen yet.
-3. **Stopping.** The red switch, thermostat and voltage relays of DEC-024 must also stop these controllers. Each half gets a solar contactor in its stop loop, rated for 150 V DC or more. The controller's own input is only a second way: set to "Logic Input 2", where a broken wire means stop. "Logic Input 1" would mean charge. The contactor is not chosen yet.
+2. **Earth faults.** The built-in protection turns charging on again by itself when the fault clears. Sharing it between two controllers runs over a data link that also shares the charging stage, so a full half could stop the other from charging. **So the link is not used, the earth jumper is taken out of both controllers and their own earth-fault function is off.** A separate device is required, and it is chosen below.
+3. **Stopping.** The red switch, thermostat and voltage relays of DEC-024 must also stop these controllers. Each half gets a solar contactor, chosen below. The controller's own input is only a second way: set to "Logic Input 2", where a broken wire means stop. "Logic Input 1" would mean charge.
 4. **Arc listing,** as above.
+
+### Devices chosen from published data
+
+Nobody was asked. Prices and stock are not checked.
+
+| | **Earth-fault device: MidNite MNDC-GFP100**, one | **Solar contactor: Gigavac GV200, 48 V coil**, two per half: plus and minus |
+| --- | --- | --- |
+| Why | The maker's sheet draws our case: two solar arrays, two Classic controllers, both plus wires cut at 1 A of earth fault | Sealed, light, one contact, works in cold and heat |
+| Rating (SOURCED) | 100 A, 150 V DC | 350 A with 2/0 cable, 12 to 800 V DC, -55 to 85 °C |
+| Our need | 43 A short-circuit, 67 A with the usual 1.56 factor; 122 V | the same; -34 to 53 °C |
+| After a trip or loss of power | A breaker: stays off until reset by hand | Opens by itself, closes again when the loop is whole |
+| Power | None | 2 W each, 8 W in all, 0.97 A for 75 ms at closing |
+| Listing | "NRTL listed breaker assy" in the maker's sheet; the standard is not named | "UL508 Recognized", but not all versions; the maker's test report says which |
+| Weight | about 1.0 kg, ASSUMED | 0.38 kg each |
+
+**The earth-fault device fits only the design with two controllers.** The four controllers of DEC-024 have a roof row over its 150 V and more wires than it has poles. If the fallback is taken, all rows must be two panels long and another device must be found.
+
+- Rejected: MidNite MNDC-GFP63 cuts one plus wire only. OutBack's two-pole PNL-GFDI-80D would fit too, but its own sheet could not be opened, so it is the second choice.
+- **Order in each solar plus wire:** row fuses, hand switch, contactor, earth-fault device, controller. The hand switch must be separate: the maker says the earth-fault device may not be the solar switch, because turning it off also opens the earth link.
+- **Minus is switched too.** The earth-fault device cuts only plus. With a solar plus wire on the frame, the panels would then hold the frame about 116 V, at worst 122, from battery minus. A relay that senses the lost earth link opens the contactors in plus and minus of both halves.
+- **The contactors' coils** hang on that half's stop loop and on its cold thermostat and high-voltage relay, so any of them cuts the solar. Current direction matters: in the plus wire the panels go to the terminal the maker marks A1, in the minus wire the controller does. It opens at up to 43 A; the maker's life curve starts at 50 A.
+- **No extra diode across the coil:** the maker forbids it, it slows the opening.
+- **The earth-fault device does not stop truck charging.** DEC-024 asked for that. It is dropped: the battery itself keeps feeding the fault, so stopping one more charger does not clear it. The device limits the fault by opening the earth link.
+- **After a red switch, smoke or 5% stop the solar stays off until a person presses "solar on".** The reason: a controller that lost both solar and battery for 15 seconds forgets an arc trip and could start again onto a damaged wire. The thermostat and the high-voltage relay do reset by themselves.
+- **One device serves both halves,** so one earth fault stops all solar. That is accepted: the fault must be found by a person anyway.
+- **After a trip** battery minus is no longer earthed. The alarm must sense it. A contact weld in the contactor is not noticed unless its extra contact is wired to the controls: do that.
+- The panel wires up to the contactor stay live in daylight.
 
 **After an arc trip** the controller must be fully off for 15 seconds, solar and battery breaker both. The battery breaker is in the bay, so it is a service job. That is accepted: the damaged wire must be found first, and the other half keeps working.
 
@@ -101,10 +128,16 @@ Inside 957 wide x 520 deep x 980 mm high (DEC-022, provisional).
 | Power equipment in DEC-024 | 147 |
 | Controllers and row fuses | +4.6 |
 | Longer and thicker battery cables | +6.8 |
-| **New sum** | **158**, 42 over the 116 budgeted |
+| Earth-fault device about 1.0, four solar contactors 1.5, their box, relays and wires 1.0, ASSUMED | +3.5 |
+| Start supply for a flat battery, ASSUMED | +0.5 |
+| Battery for the heat, carbon dioxide and no-air alarms, ASSUMED | +2.6 |
+| Second bay fan, ASSUMED | +0.5 |
+| Second 24 V supply for the dosing machine, wired locks (electrical.md) | +3.0 |
+| Vent fan for the battery box, ASSUMED | +0.5 |
+| **New sum** | **169**, 53 over the 116 budgeted |
 | Sixth roof panel, counted with the solar panels | about +8 |
 
-The gooseneck house is then about 99 kg short of the 10% rule by the figures of DEC-020, before the sixth panel. The all-in-one would come to about 139 kg, 20 less.
+The gooseneck house is then about 110 kg short of the 10% rule by the figures of DEC-020, before the sixth panel. The all-in-one, with the alarm battery, would come to about 148 kg, 21 less.
 
 ## What would change the choice
 
@@ -122,5 +155,7 @@ The gooseneck house is then about 99 kg short of the 10% rule by the figures of 
 **Not covered:** price, noise, product stock, fuse curves, any test. **Next:** draw the bay with real parts, place the low switch box, then redo the diagram and wire schedule of DEC-024 with the new controllers.
 
 ## Sources
+
+Devices, read in the maker's sheet: [earth-fault device](http://midnitesolar.com/pdfs/MNDC-GFP100-Dual_manual_.pdf); [contactor, 2016 edition](https://dc-components.com/wp-content/uploads/GIGAVAC-GV200-DC-Contactor.pdf).
 
 Read in the maker's manual: [all-in-one, 6000XP, version 1.7.3](https://eg4electronics.com/wp-content/uploads/2024/04/EG4-6000XP-Manual.pdf); [larger model, FlexBOSS21](https://eg4electronics.com/wp-content/uploads/2024/08/FlexBOSS-21-Manual.pdf); [Classic controller](https://www.midnitesolar.com/pdfs/classic_manual_Rev_1933.pdf); [inverter/charger](https://www.victronenergy.com/media/pg/MultiPlus-II_120V/en/installation.html); [booster](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2689/GVB-8-PCB_Datasheet.pdf). Search summaries only: the Classic's missing UL 1699B listing ([reseller](https://www.solaris-shop.com/midnite-solar-classic-150-mppt-charge-controller/)), the 80 V rule ([Sandia, 2011](http://solarabcs.org/about/publications/meeting_presentations_minutes/2011/02/pdfs/Arc-PV_Codes-Detection-mitigation.pdf)).

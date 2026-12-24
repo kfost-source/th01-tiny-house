@@ -12,7 +12,8 @@ import yaml
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parent.parent
 P = yaml.safe_load(open(os.environ.get("TH01_PARAMS", ROOT / "params/th01.yaml"), encoding="utf-8"))
 C = yaml.safe_load(open(HERE / "system.yaml", encoding="utf-8"))
-HOT = C["hot_water_kwh"] - P["energy_full"]["hot_water"]["value"]       # kWh/day the house model does not know yet; its small warming effect is left out
+HOUSE_HOT = yaml.safe_load(open(ROOT / "reports/gate-1/params-bumper-pull.yaml", encoding="utf-8"))["energy_full"]["hot_water"]["value"]      # the climate model reads this frozen file, not th01.yaml
+HOT = C["hot_water_kwh"] - HOUSE_HOT       # kWh/day the house model does not know yet; its small warming effect is left out
 for _e in ("energy_full", "energy_winter"): P[_e]["hot_water"]["value"] = C["hot_water_kwh"]
 B, PV, INV = C["battery"], C["panel"], C["inverter"]
 #      mm2, ohm/km at 75 C, A at 75 C, A at 90 C. Copper; the usual US table for three wires in a raceway at 30 C, typed from memory: ASSUMED until read
@@ -70,7 +71,7 @@ def circuits(packs):
     lo = B["v_low"]; ess = [l for l in C["loads"] if l["n"].startswith("Essential")]
     dc = dc_half()
     inv = INV["w25"] / INV["eff"] / lo; A = dict(pack=B["amps_max"], half=inv + dc, inv=inv, roof3=26, m35=35, pv1=PV["isc"] * 1.25, pv2=2 * PV["isc"] * 1.25, lamp=max(C["lamp_share"].values()) * 760 / lo, dcdc=C["dcdc"]["w"] / C["dcdc"]["eff"] / lo,
-        ess=sum(l["peak"] for l in ess) / 24.2 / 2, dose=237 / 24.2, fridge=120 / 24.2, frost=95 / lo, truck=C["truck"]["w"] / C["truck"]["eff"] / C["truck"]["v"], shore=24, out=INV["w25"] / 120, split=15.4, hob=15, small=750 / 120, sock=12)
+        ess=sum(l["peak"] for l in ess if l["bus"] == "24 V") / 24.2 / 2, dose=237 / 24.2, fridge=120 / 24.2, frost=95 / lo, truck=C["truck"]["w"] / C["truck"]["eff"] / C["truck"]["v"], shore=24, out=INV["w25"] / 120, split=15.4, hob=15, small=750 / 120, sock=12)
     rows = []
     for c in C["circuits"]:
         a, (mm2, r, a75, a90) = A[c["a"]], AWG[c["awg"]]; big = c["dev"].lower().startswith("class t"); amp = a90 if big else a75
@@ -111,22 +112,26 @@ def energy(packs, ground, shelves=0.0, cities=None):
     return out
 
 
+FROST_3DAY = 5.0      # kWh/day in the coldest three Minneapolis days, both halves; climate thread after its second review, SIMULATED. The model here gives less, so its frost is scaled up in every city
 SAVER_W = {"saver": dict(cooking=1.2, hot_water=C["hot_water_kwh"], pumps=0.3, server_and_radio=1.08, lights_devices=0.5),     # kWh/day at the load, ASSUMED: garden lamps off, short showers
     "strict": dict(cooking=0.5, hot_water=0.0, pumps=0.3, server_and_radio=0.2, lights_devices=0.3)}             # also: no hot shower, one simple hot meal, internet an hour or two a day, dehumidifier and cooling off, windows and fans instead; how damp or hot it gets is not checked
 def saver(level="saver"):
     """72 hours without sun in Energy saver mode, every start hour of three years. Garden lamps off, plants nearly dry. Heat from the mini-split, or from the backup heater (30 W for its fan and pump, ASSUMED)."""
     import numpy as np
     H, _ = house(); ess = autonomy(6)["essential_w"]; base = ess + 1000 / 24 * (sum(SAVER_W[level].values())) / .93 + INV["zero_w"]; out = dict(base_w=base, base_kwh_day=base * .024); half = B["packs"] / 2 * B["pack_kwh"] * .98; k = {a: 1000 / 24 / .93 * v for a, v in SAVER_W[level].items()}; e2 = ess_half()
-    for s in H.SITES:
+    def run(s):
         d = H.forcing(s, "winter"); d["lamp"] = 0.; d["vapor_kg"] = d.vapor_kg * .15
-        r = H.simulate(s, "winter", "G as F plus an exhaust damper", d=d, base_w=base); clim = (r.dry_w + r.cool_w) * (level == "saver") + r.heat_w + r.fan_w + r.frost_w; on = level == "saver"; both = (r.fan_w + r.frost_w) / 2
+        return H.simulate(s, "winter", "G as F plus an exhaust damper", d=d, base_w=base)
+    runs = {s: run(s) for s in H.SITES}; z = np.concatenate([[0], np.cumsum(runs["Minneapolis"].frost_w.values)]); up = FROST_3DAY * 3000 / (z[72:] - z[:-72]).max(); out["frost_scale"] = up
+    for s in H.SITES:
+        r = runs[s].copy(); r["frost_w"] = r.frost_w * up; clim = (r.dry_w + r.cool_w) * (level == "saver") + r.heat_w + r.fan_w + r.frost_w; on = level == "saver"; both = (r.fan_w + r.frost_w) / 2
         c = lambda x: (lambda z: z[72:] - z[:-72])(np.concatenate([[0], np.cumsum(np.broadcast_to(np.asarray(x, float), len(r)))])) / 1000; o = {}
         for lab in ("mini-split", "backup heater"):
             heat = r.heat_w if lab == "mini-split" else 0 * r.heat_w; own = 0 * r.heat_w if lab == "mini-split" else 30 * (r.heat_w > 0)
             dc = {"A": c(e2["A"] + k["server_and_radio"] + k["lights_devices"] / 2 + both + own), "B": c(e2["B"] + k["pumps"] + k["lights_devices"] / 2 + both)}                                # fixed to a half
             ac = {"A": c(k["hot_water"] + INV["zero_w"] / 2 + heat + on * r.cool_w / 2), "B": c(k["cooking"] + INV["zero_w"] / 2 + on * (r.dry_w + r.cool_w / 2))}                                  # can be moved with the own/other switch
-            x = dc["A"] + dc["B"] + ac["A"] + ac["B"]; jan = r.month.values[:len(x)] == 1; apart = lambda u: 100 * ((dc["A"] + ac["A"] <= half * u) & (dc["B"] + ac["B"] <= half * u)).mean(); moved = lambda u, n=1: 100 * ((dc["A"] <= half * u * n) & (dc["B"] <= half * u * n) & (x <= 2 * half * u * n)).mean()
-            o[lab] = dict(january_kwh=x[jan].mean(), worst_kwh=x.max(), pass_apart=apart(.8), pass_moved=moved(.8), pass_moved_to_10=moved(.9), pass_moved_aged=moved(.64), pass_moved_8_packs=moved(.8, 8 / B["packs"]))
+            x = dc["A"] + dc["B"] + ac["A"] + ac["B"]; jan = r.month.values[:len(x)] == 1; okay = lambda u, mv=True: ((dc["A"] <= half * u) & (dc["B"] <= half * u) & (x <= 2 * half * u)) if mv else ((dc["A"] + ac["A"] <= half * u) & (dc["B"] + ac["B"] <= half * u)); apart = lambda u: 100 * ((dc["A"] + ac["A"] <= half * u) & (dc["B"] + ac["B"] <= half * u)).mean(); moved = lambda u, n=1: 100 * ((dc["A"] <= half * u * n) & (dc["B"] <= half * u * n) & (x <= 2 * half * u * n)).mean()
+            o[lab] = dict(january_kwh=x[jan].mean(), worst_kwh=x.max(), pass_apart=apart(.8), pass_moved=moved(.8), pass_moved_to_10=moved(.9), pass_moved_aged=moved(.64), pass_moved_8_packs=moved(.8, 8 / B["packs"]), **{"jan_" + n: 100 * ok[jan].mean() for n, ok in (("apart", okay(.8, False)), ("moved", okay(.8)), ("moved_aged", okay(.64)))}, worst_h_new=72 * 2 * half * .8 / x.max(), worst_h_aged=72 * 2 * half * .64 / x.max())
         out[s] = o
     return out
 
@@ -189,9 +194,9 @@ if __name__ == "__main__":
     if not a.quick:
         R["saver"] = {}
         for lv, name in (("saver", "Energy saver mode"), ("strict", "Strict saver: no hot shower, no drying or cooling machine, little internet")):
-            S72 = R["saver"][lv] = saver(lv); T.append(f"\n## 72 hours without sun, from full. {name}\n\nBase load {S72['base_kwh_day']:.1f} kWh/day before the climate machines and frost.\n"); head("City", "Heat from", "Average January kWh in 72 h", "Worst", "Halves left alone", "120 V loads moved to the fuller half", "Moved, to 10%", "Moved, battery aged to 80%", "Moved, eight packs")
+            S72 = R["saver"][lv] = saver(lv); T.append(f"\n## 72 hours without sun, from full. {name}\n\nBase load {S72['base_kwh_day']:.1f} kWh/day before the climate machines and frost.\n"); head("City", "Heat from", "Average January kWh in 72 h", "Worst", "Halves left alone", "120 V loads moved to the fuller half", "Moved, to 10%", "Moved, battery aged to 80%", "Moved, eight packs", "January: halves alone", "January: moved", "January: moved, aged")
             for s, o in S72.items():
-                if isinstance(o, dict): [row(s, lab, f"{x['january_kwh']:.0f}", f"{x['worst_kwh']:.0f}", *(f"{v:.0f}%" for k, v in x.items() if k.startswith("pass"))) for lab, x in o.items()]
+                if isinstance(o, dict): [row(s, lab, f"{x['january_kwh']:.0f}", f"{x['worst_kwh']:.0f}", *(f"{v:.0f}%" for k, v in x.items() if k.startswith(("pass", "jan_")))) for lab, x in o.items()]
         cases = [(a.packs, a.ground, a.shelves)] + ([(5, 8, 0), (8, 8, 0), (6, 12, 0), (8, 12, 0), (6, 16, 0), (6, 12, 2), (8, 16, 2)] if a.sweep else []); R["energy"] = {}
         T.append("\n## Three years of weather\n"); head("Battery / ground panels / extra shelves", "Added kg, shelves not counted", "City", "Months full, half, rest, winter", "Solar / load kWh/day", "Crop light delivered, % of full growing", "Lamp hours cut", "Outside power kWh/year (days)", "Solar thrown away kWh/day")
         for p, g, sh in cases:

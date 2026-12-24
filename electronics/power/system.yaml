@@ -51,14 +51,16 @@ loads:
   - {n: Garden lamps,               run: 760, peak: 760, half: AB, bus: 48 V,  shed: 1, note: "16 h, 6 to 22 h; two banks; peak above the 680 W average of 10.9 kWh/day, the most in the moisture model"}
   - {n: Garden mini-split,          run: 900, peak: 1500, half: B, bus: 120 V, shed: 2, note: "A; 9,000 BTU/h class at 115 V, soft start"}
   - {n: Dehumidifier,               run: 580, peak: 3600, half: B, bus: 120 V, shed: 2, note: "run S; start A, six times running current"}
-  - {n: Room mini-split,            run: 1000, peak: 1700, half: A, bus: 120 V, shed: 3, note: "A; heating in deep cold draws most"}
+  - {n: Room mini-split,            run: 1100, peak: 1700, half: A, bus: 120 V, shed: 3, note: "A; heating in deep cold draws most"}
   - {n: Water heater,               run: 750, peak: 750, half: A, bus: 120 V, shed: 3, note: "A; a 750 W element, not the usual 1,440 W: heats 12 L in under an hour"}
   - {n: Hob,                        run: 1800, peak: 1800, half: B, bus: 120 V, shed: 3, note: "A; one 15 A plug-in unit. The garden machines pause while it runs"}
   - {n: Room sockets,               run: 300, peak: 600, half: A, bus: 120 V, shed: 3, note: A}
   - {n: Kitchen sockets and hood,   run: 100, peak: 1000, half: B, bus: 120 V, shed: 3, note: A}
   - {n: Frost heaters,              run: 190, peak: 190, half: AB, bus: 48 V,  shed: 0, note: "coldest night, moisture model; tank and battery heaters"}
   - {n: Dosing machine,             run: 36,  peak: 237, half: B, bus: 24 V,  shed: 2, note: "S, ICD-01"}
-  - {n: Garden and water pumps,     run: 60,  peak: 200, half: B, bus: 24 V,  shed: 2, note: "A; nutrient film stops without them"}
+  - {n: Garden pumps,               run: 55,  peak: 120, half: B, bus: 24 V,  shed: 4, note: "A; nutrient film stops without them. Below 35% they run a quarter of the time"}
+  - {n: "Essential: bed-space supply fan", run: 5, peak: 10, half: A, bus: 24 V, shed: 0, note: "A; asked for by the climate thread, not chosen"}
+  - {n: Drinking-water pump,        run: 5,   peak: 80,  half: A, bus: 24 V,  shed: 0, note: "A; about 35 minutes a day. Same feed and same plug-in link as the main valve, so one half carries both"}
   - {n: Refrigerator,               run: 29,  peak: 120, half: B, bus: 24 V,  shed: 0, note: "A; DC compressor, 45 W while it runs, 0.7 kWh/day"}
   - {n: Server and Starlink,        run: 45,  peak: 90,  half: A, bus: 24 V,  shed: 4, note: "A; Starlink Mini 25 to 40 W"}
   - {n: Room lights,                run: 30,  peak: 60,  half: AB, bus: 24 V, shed: 4, note: "A; low emergency level stays on"}
@@ -67,16 +69,17 @@ loads:
   - {n: "Essential: water shutoff valve",    run: 10, peak: 20, half: A, bus: 24 V, shed: 0, note: "control system thread; closes when power is lost"}
   - {n: "Essential: escape lights and radio link", run: 6, peak: 15, half: AB, bus: 24 V, shed: 0, note: A}
   - {n: "Essential: battery and gas monitors",     run: 8, peak: 10, half: AB, bus: 24 V, shed: 0, note: "A; alarms also have their own batteries"}
-  - {n: "Essential: battery contactor coils",      run: 8, peak: 20, half: AB, bus: 48 V, shed: 0, note: "A; held closed by power, so they open when it is lost"}
+  - {n: "Essential: battery and solar contactor coils", run: 12, peak: 114, half: AB, bus: 48 V, shed: 0, note: "battery A, 8 W; solar S, 2 x 2 W and 0.97 A for 75 ms at closing; held closed by power, so they open when it is lost"}
   - {n: "Essential: standby of packs, converters and controllers", run: 15, peak: 15, half: AB, bus: 48 V, shed: 0, note: "packs under 25 mA each, converters under 80 mA each, S; the two inverters are switched off at 12%"}
 
 # what may run together, W on each inverter. Pauses are by a current-sensing relay in the panel, not by software
 together:
-  A usual worst:     {half: A, with: [Room mini-split, Water heater, Room sockets]}
+  A room unit hard, heater held off: {half: A, with: [Room mini-split, Room sockets]}
+  A if that relay fails: {half: A, with: [Room mini-split, Water heater, Room sockets]}
   B no cooking:      {half: B, with: [Garden mini-split, Dehumidifier, Kitchen sockets and hood]}
   B cooking:         {half: B, with: [Hob, Kitchen sockets and hood]}
   B if the pause fails: {half: B, with: [Hob, Kitchen sockets and hood, Garden mini-split, Dehumidifier]}
-  One inverter lost, garden machines and hob off: {half: A, with: [Room mini-split, Water heater, Room sockets, Kitchen sockets and hood]}
+  One inverter lost, cooling and drying: {half: A, with: [Room mini-split, Dehumidifier, Room sockets, Kitchen sockets and hood]}
 
 # a = design current: worked out by size.py where null. awg -1 to -3 mean 1/0 to 3/0. fuse in A
 circuits:

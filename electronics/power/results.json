@@ -8,12 +8,12 @@
   "days_full": 0.8214071825653968,
   "days_winter": 2.145228467088269,
   "saver_hours_at_8": 72.25344,
-  "essential_w": 112.88764044943821,
-  "essential_a_w": 45.76966292134831,
-  "essential_b_w": 67.1179775280899,
-  "hours_a_12_to_5pct": 21.14238860930404,
-  "hours_b_12_to_5pct": 14.417597723277808,
-  "hours_b_with_95w_frost": 5.968986381120698
+  "essential_w": 128.12359550561797,
+  "essential_a_w": 59.00561797752809,
+  "essential_b_w": 69.1179775280899,
+  "hours_a_12_to_5pct": 16.39979434447301,
+  "hours_b_12_to_5pct": 14.000409656181416,
+  "hours_b_with_95w_frost": 5.8962461917639395
  },
  "strings": {
   "roof 3": {
@@ -82,10 +82,16 @@
   }
  },
  "peaks": {
-  "A usual worst": {
-   "run_w": 2050,
+  "A room unit hard, heater held off": {
+   "run_w": 1400,
+   "start_w": 2000,
+   "share_of_hot_rating": 0.6363636363636364,
+   "ok": true
+  },
+  "A if that relay fails": {
+   "run_w": 2150,
    "start_w": 2750,
-   "share_of_hot_rating": 0.9318181818181818,
+   "share_of_hot_rating": 0.9772727272727273,
    "ok": true
   },
   "B no cooking": {
@@ -106,10 +112,10 @@
    "share_of_hot_rating": 1.5363636363636364,
    "ok": false
   },
-  "One inverter lost, garden machines and hob off": {
-   "run_w": 2150,
-   "start_w": 3050,
-   "share_of_hot_rating": 0.9772727272727273,
+  "One inverter lost, cooling and drying": {
+   "run_w": 2080,
+   "start_w": 5100,
+   "share_of_hot_rating": 0.9454545454545454,
    "ok": true
   }
  },
@@ -362,14 +368,14 @@
    "fuse": 5,
    "dev": "fuse for each branch",
    "src": "converter",
-   "amps": 2.8925619834710745,
-   "need": 3.615702479338843,
+   "amps": 2.37603305785124,
+   "need": 2.97004132231405,
    "wire": "12 AWG",
    "mm2": 3.31,
    "ampacity": 20,
-   "drop_v": 0.2929586776859504,
-   "drop_pct": 1.2105730482890513,
-   "heat_w": 0.847401133802336,
+   "drop_v": 0.24064462809917356,
+   "drop_pct": 0.9943992896660064,
+   "heat_w": 0.5717795915579538,
    "ok": true
   },
   {
@@ -717,210 +723,312 @@
  },
  "saver": {
   "saver": {
-   "base_w": 338.0453465426282,
-   "base_kwh_day": 8.113088317023076,
+   "base_w": 353.2813015988079,
+   "base_kwh_day": 8.47875123837139,
+   "frost_scale": 1.235045954513094,
    "Denver": {
     "mini-split": {
-     "january_kwh": 38.37373296493373,
-     "worst_kwh": 58.86793132345146,
+     "january_kwh": 39.61221997731901,
+     "worst_kwh": 61.02829246621229,
      "pass_apart": 0.0,
      "pass_moved": 0.0,
-     "pass_moved_to_10": 4.162695841116151,
+     "pass_moved_to_10": 0.27827545458010905,
      "pass_moved_aged": 0.0,
-     "pass_moved_8_packs": 57.439103419357295
+     "pass_moved_8_packs": 45.86589410284756,
+     "jan_apart": 0.0,
+     "jan_moved": 0.0,
+     "jan_moved_aged": 0.0,
+     "worst_h_new": 28.414404039897686,
+     "worst_h_aged": 22.731523231918146
     },
     "backup heater": {
-     "january_kwh": 28.50794441543962,
-     "worst_kwh": 41.77934183229739,
+     "january_kwh": 30.041299371151297,
+     "worst_kwh": 43.14695948233572,
      "pass_apart": 0.0,
      "pass_moved": 0.0,
-     "pass_moved_to_10": 12.53383143369039,
+     "pass_moved_to_10": 0.6366027522586056,
      "pass_moved_aged": 0.0,
-     "pass_moved_8_packs": 79.09122098120687
+     "pass_moved_8_packs": 72.99203293561544,
+     "jan_apart": 0.0,
+     "jan_moved": 0.0,
+     "jan_moved_aged": 0.0,
+     "worst_h_new": 40.19014504857359,
+     "worst_h_aged": 32.15211603885887
     }
    },
    "Minneapolis": {
     "mini-split": {
-     "january_kwh": 50.85571408705802,
-     "worst_kwh": 79.34011633114586,
+     "january_kwh": 52.57895659921256,
+     "worst_kwh": 82.73879639255092,
      "pass_apart": 0.0,
      "pass_moved": 0.0,
-     "pass_moved_to_10": 2.817062478557542,
+     "pass_moved_to_10": 0.06861586551290359,
      "pass_moved_aged": 0.0,
-     "pass_moved_8_packs": 42.259749170891624
+     "pass_moved_8_packs": 35.31811077650288,
+     "jan_apart": 0.0,
+     "jan_moved": 0.0,
+     "jan_moved_aged": 0.0,
+     "worst_h_new": 20.958518078661847,
+     "worst_h_aged": 16.766814462929474
     },
     "backup heater": {
-     "january_kwh": 30.925066037851803,
-     "worst_kwh": 50.89862280348572,
+     "january_kwh": 33.0390019762356,
+     "worst_kwh": 52.318738472763684,
      "pass_apart": 0.0,
      "pass_moved": 0.0,
-     "pass_moved_to_10": 11.0319063774635,
+     "pass_moved_to_10": 0.1791636488392483,
      "pass_moved_aged": 0.0,
-     "pass_moved_8_packs": 69.45069187664392
+     "pass_moved_8_packs": 60.561125300194405,
+     "jan_apart": 0.0,
+     "jan_moved": 0.0,
+     "jan_moved_aged": 0.0,
+     "worst_h_new": 33.14457899061799,
+     "worst_h_aged": 26.515663192494387
     }
    },
    "Seattle": {
     "mini-split": {
-     "january_kwh": 30.725205261291645,
-     "worst_kwh": 48.302890613299795,
+     "january_kwh": 31.5915243218565,
+     "worst_kwh": 49.773059588349426,
      "pass_apart": 0.0,
      "pass_moved": 0.0,
-     "pass_moved_to_10": 12.10688827049899,
+     "pass_moved_to_10": 0.19441161895322684,
      "pass_moved_aged": 0.0,
-     "pass_moved_8_packs": 88.7622460259978
+     "pass_moved_8_packs": 83.67323600045744,
+     "jan_apart": 0.0,
+     "jan_moved": 0.0,
+     "jan_moved_aged": 0.0,
+     "worst_h_new": 34.83978229069734,
+     "worst_h_aged": 27.871825832557874
     },
     "backup heater": {
-     "january_kwh": 27.320826216302276,
-     "worst_kwh": 41.24548735556658,
+     "january_kwh": 28.40352626668738,
+     "worst_kwh": 42.5328113539035,
      "pass_apart": 0.0,
      "pass_moved": 0.0,
-     "pass_moved_to_10": 30.381580452102313,
+     "pass_moved_to_10": 0.18678763389623756,
      "pass_moved_aged": 0.0,
-     "pass_moved_8_packs": 91.28578507986124
+     "pass_moved_8_packs": 87.81305988640263,
+     "jan_apart": 0.0,
+     "jan_moved": 0.0,
+     "jan_moved_aged": 0.0,
+     "worst_h_new": 40.77046648929903,
+     "worst_h_aged": 32.61637319143922
     }
    },
    "Phoenix": {
     "mini-split": {
-     "january_kwh": 28.43937131875538,
-     "worst_kwh": 65.57683655439266,
+     "january_kwh": 29.562436513295598,
+     "worst_kwh": 67.01259368028003,
      "pass_apart": 0.0,
      "pass_moved": 0.0,
-     "pass_moved_to_10": 5.321541569778524,
+     "pass_moved_to_10": 0.2325315442381733,
      "pass_moved_aged": 0.0,
-     "pass_moved_8_packs": 43.55201463805131
+     "pass_moved_8_packs": 40.28132504860291,
+     "jan_apart": 0.0,
+     "jan_moved": 0.0,
+     "jan_moved_aged": 0.0,
+     "worst_h_new": 25.876965280188713,
+     "worst_h_aged": 20.70157222415097
     },
     "backup heater": {
-     "january_kwh": 28.22262428284314,
-     "worst_kwh": 65.57683655439266,
+     "january_kwh": 29.380141744876994,
+     "worst_kwh": 67.01259368028003,
      "pass_apart": 0.0,
      "pass_moved": 0.0,
-     "pass_moved_to_10": 5.504517211146267,
+     "pass_moved_to_10": 0.22871955170967864,
      "pass_moved_aged": 0.0,
-     "pass_moved_8_packs": 43.59013456333626
+     "pass_moved_8_packs": 40.48336065261312,
+     "jan_apart": 0.0,
+     "jan_moved": 0.0,
+     "jan_moved_aged": 0.0,
+     "worst_h_new": 25.876965280188713,
+     "worst_h_aged": 20.70157222415097
     }
    },
    "Atlanta": {
     "mini-split": {
-     "january_kwh": 31.094147759073174,
-     "worst_kwh": 52.82207763980702,
+     "january_kwh": 32.06306608273915,
+     "worst_kwh": 54.2066049018628,
      "pass_apart": 0.0,
      "pass_moved": 0.0,
-     "pass_moved_to_10": 1.2503335493462433,
+     "pass_moved_to_10": 0.04574391034193573,
      "pass_moved_aged": 0.0,
-     "pass_moved_8_packs": 50.58514085312393
+     "pass_moved_8_packs": 44.31441314375024,
+     "jan_apart": 0.0,
+     "jan_moved": 0.0,
+     "jan_moved_aged": 0.0,
+     "worst_h_new": 31.990244789162375,
+     "worst_h_aged": 25.5921958313299
     },
     "backup heater": {
-     "january_kwh": 28.31199548819147,
-     "worst_kwh": 52.82207763980702,
+     "january_kwh": 29.431005649168355,
+     "worst_kwh": 54.2066049018628,
      "pass_apart": 0.0,
      "pass_moved": 0.0,
-     "pass_moved_to_10": 2.9924141348682953,
+     "pass_moved_to_10": 0.10292379826935538,
      "pass_moved_aged": 0.0,
-     "pass_moved_8_packs": 53.360271413868034
+     "pass_moved_8_packs": 49.73506651926962,
+     "jan_apart": 0.0,
+     "jan_moved": 0.0,
+     "jan_moved_aged": 0.0,
+     "worst_h_new": 31.990244789162375,
+     "worst_h_aged": 25.5921958313299
     }
    }
   },
   "strict": {
-   "base_w": 182.1313680480045,
-   "base_kwh_day": 4.371152833152109,
+   "base_w": 197.36732310418427,
+   "base_kwh_day": 4.736815754500422,
+   "frost_scale": 1.235045954513094,
    "Denver": {
     "mini-split": {
-     "january_kwh": 29.604202447399107,
-     "worst_kwh": 52.39403599062539,
-     "pass_apart": 74.20043456714825,
-     "pass_moved": 85.46106049632142,
-     "pass_moved_to_10": 90.8245339839134,
-     "pass_moved_aged": 69.48499980940038,
-     "pass_moved_8_packs": 95.70007242785805
+     "january_kwh": 30.806730349244173,
+     "worst_kwh": 54.547961628427494,
+     "pass_apart": 71.4557999466321,
+     "pass_moved": 83.26154080738002,
+     "pass_moved_to_10": 89.19681317424619,
+     "pass_moved_aged": 64.88011283497885,
+     "pass_moved_8_packs": 94.76994625090535,
+     "jan_apart": 6.182795698924731,
+     "jan_moved": 26.209677419354836,
+     "jan_moved_aged": 4.077060931899642,
+     "worst_h_new": 31.7900524278489,
+     "worst_h_aged": 25.432041942279117
     },
     "backup heater": {
-     "january_kwh": 16.543923834300795,
-     "worst_kwh": 21.918013210550185,
-     "pass_apart": 100.0,
-     "pass_moved": 100.0,
+     "january_kwh": 18.07080067290118,
+     "worst_kwh": 24.661382764188573,
+     "pass_apart": 99.70266458277742,
+     "pass_moved": 99.86658026150269,
      "pass_moved_to_10": 100.0,
-     "pass_moved_aged": 99.2185415316586,
-     "pass_moved_8_packs": 100.0
+     "pass_moved_aged": 97.85384820645751,
+     "pass_moved_8_packs": 100.0,
+     "jan_apart": 96.50537634408603,
+     "jan_moved": 98.43189964157706,
+     "jan_moved_aged": 79.07706093189965,
+     "worst_h_new": 70.31570681097841,
+     "worst_h_aged": 56.252565448782725
     }
    },
    "Minneapolis": {
     "mini-split": {
-     "january_kwh": 43.41409371726159,
-     "worst_kwh": 73.50285337236267,
-     "pass_apart": 63.252392025311636,
-     "pass_moved": 71.27663629779286,
-     "pass_moved_to_10": 76.59436587504288,
-     "pass_moved_aged": 60.46201349445355,
-     "pass_moved_8_packs": 82.88415354705904
+     "january_kwh": 45.12575770169856,
+     "worst_kwh": 76.89860209413408,
+     "pass_apart": 61.50268745473259,
+     "pass_moved": 69.8852590248923,
+     "pass_moved_to_10": 74.9475851027332,
+     "pass_moved_aged": 58.53314527503526,
+     "pass_moved_8_packs": 81.87397552700797,
+     "jan_apart": 0.0,
+     "jan_moved": 3.4498207885304657,
+     "jan_moved_aged": 0.0,
+     "worst_h_new": 22.550248155060782,
+     "worst_h_aged": 18.040198524048623
     },
     "backup heater": {
-     "january_kwh": 19.422807825348958,
-     "worst_kwh": 27.23875555920089,
-     "pass_apart": 96.99996188007472,
-     "pass_moved": 98.57812678687151,
-     "pass_moved_to_10": 99.95044409712956,
-     "pass_moved_aged": 91.32390500514619,
-     "pass_moved_8_packs": 100.0
+     "january_kwh": 21.534986313256137,
+     "worst_kwh": 31.160447263500423,
+     "pass_apart": 94.92623794457363,
+     "pass_moved": 95.74581633819997,
+     "pass_moved_to_10": 98.47520298860213,
+     "pass_moved_aged": 86.85624976175048,
+     "pass_moved_8_packs": 100.0,
+     "jan_apart": 66.21863799283155,
+     "jan_moved": 71.4605734767025,
+     "jan_moved_aged": 35.215053763440864,
+     "worst_h_new": 55.65011777065234,
+     "worst_h_aged": 44.52009421652187
     }
    },
    "Seattle": {
     "mini-split": {
-     "january_kwh": 20.87337830596727,
-     "worst_kwh": 41.25716795901361,
-     "pass_apart": 89.48652460641178,
-     "pass_moved": 98.63149468227043,
-     "pass_moved_to_10": 99.51206495635269,
-     "pass_moved_aged": 83.5626882171311,
-     "pass_moved_8_packs": 99.68360462013494
+     "january_kwh": 21.72229639517786,
+     "worst_kwh": 42.7257149691704,
+     "pass_apart": 85.92231159226927,
+     "pass_moved": 97.62512865474784,
+     "pass_moved_to_10": 99.4320131132543,
+     "pass_moved_aged": 78.60709793008806,
+     "pass_moved_8_packs": 99.65692067243548,
+     "jan_apart": 36.33512544802867,
+     "jan_moved": 85.7078853046595,
+     "jan_moved_aged": 18.77240143369176,
+     "worst_h_new": 40.58639068418778,
+     "worst_h_aged": 32.46911254735023
     },
     "backup heater": {
-     "january_kwh": 14.952718702671033,
-     "worst_kwh": 18.390176088519745,
+     "january_kwh": 16.0600864366879,
+     "worst_kwh": 20.281773686275006,
      "pass_apart": 100.0,
      "pass_moved": 100.0,
      "pass_moved_to_10": 100.0,
-     "pass_moved_aged": 100.0,
-     "pass_moved_8_packs": 100.0
+     "pass_moved_aged": 99.79415240346128,
+     "pass_moved_8_packs": 100.0,
+     "jan_apart": 100.0,
+     "jan_moved": 100.0,
+     "jan_moved_aged": 97.58064516129032,
+     "worst_h_new": 85.49955180564315,
+     "worst_h_aged": 68.39964144451451
     }
    },
    "Phoenix": {
     "mini-split": {
-     "january_kwh": 14.858985421333296,
-     "worst_kwh": 18.38995037587156,
+     "january_kwh": 15.841413135798607,
+     "worst_kwh": 19.2737161682093,
      "pass_apart": 100.0,
      "pass_moved": 100.0,
      "pass_moved_to_10": 100.0,
-     "pass_moved_aged": 100.0,
-     "pass_moved_8_packs": 100.0
+     "pass_moved_aged": 99.98094003735753,
+     "pass_moved_8_packs": 100.0,
+     "jan_apart": 100.0,
+     "jan_moved": 100.0,
+     "jan_moved_aged": 99.77598566308244,
+     "worst_h_new": 89.97136540073433,
+     "worst_h_aged": 71.97709232058746
     },
     "backup heater": {
-     "january_kwh": 13.955188799575355,
-     "worst_kwh": 15.534210714340094,
+     "january_kwh": 15.033131897610145,
+     "worst_kwh": 16.650131133198624,
      "pass_apart": 100.0,
      "pass_moved": 100.0,
      "pass_moved_to_10": 100.0,
      "pass_moved_aged": 100.0,
-     "pass_moved_8_packs": 100.0
+     "pass_moved_8_packs": 100.0,
+     "jan_apart": 100.0,
+     "jan_moved": 100.0,
+     "jan_moved_aged": 100.0,
+     "worst_h_new": 104.14828244460011,
+     "worst_h_aged": 83.31862595568009
     }
    },
    "Atlanta": {
     "mini-split": {
-     "january_kwh": 19.175349621715696,
-     "worst_kwh": 31.448077978265417,
-     "pass_apart": 96.24899935196127,
-     "pass_moved": 98.83353028628063,
-     "pass_moved_to_10": 99.5692448442801,
-     "pass_moved_aged": 93.43956085846071,
-     "pass_moved_8_packs": 100.0
+     "january_kwh": 20.115300692507343,
+     "worst_kwh": 32.493863653971815,
+     "pass_apart": 94.75088628826288,
+     "pass_moved": 98.52094689894408,
+     "pass_moved_to_10": 99.4320131132543,
+     "pass_moved_aged": 90.4585827011779,
+     "pass_moved_8_packs": 99.90088819425914,
+     "jan_apart": 64.78494623655914,
+     "jan_moved": 82.70609318996416,
+     "jan_moved_aged": 50.31362007168458,
+     "worst_h_new": 53.36646261787457,
+     "worst_h_aged": 42.69317009429965
     },
     "backup heater": {
-     "january_kwh": 14.656536342754713,
-     "worst_kwh": 16.489269581383795,
+     "january_kwh": 15.780794541551606,
+     "worst_kwh": 17.965759644908832,
      "pass_apart": 100.0,
      "pass_moved": 100.0,
      "pass_moved_to_10": 100.0,
      "pass_moved_aged": 100.0,
-     "pass_moved_8_packs": 100.0
+     "pass_moved_8_packs": 100.0,
+     "jan_apart": 100.0,
+     "jan_moved": 100.0,
+     "jan_moved_aged": 100.0,
+     "worst_h_new": 96.52152729825745,
+     "worst_h_aged": 77.21722183860597
     }
    }
   }

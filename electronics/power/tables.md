@@ -14,11 +14,12 @@
 
 | Case | Running W | Worst start W | Share of the 2,200 W hot rating | Result |
 | --- | --- | --- | --- | --- |
-| A usual worst | 2050 | 2750 | 93% | pass |
+| A room unit hard, heater held off | 1400 | 2000 | 64% | pass |
+| A if that relay fails | 2150 | 2750 | 98% | pass |
 | B no cooking | 1580 | 4600 | 72% | pass |
 | B cooking | 1900 | 2800 | 86% | pass |
 | B if the pause fails | 3380 | 6400 | 154% | over |
-| One inverter lost, garden machines and hob off | 2150 | 3050 | 98% | pass |
+| One inverter lost, cooling and drying | 2080 | 5100 | 95% | pass |
 
 ## Wires
 
@@ -34,7 +35,7 @@
 | W08 | Ground leads (2 off), with plugs | 84 | 26.9 | 8 AWG | 50 | 40 | 15 | 2.4 | two-pole DC breaker at the house inlet, opened by the red switch too | pass |
 | W09 | Garden lamps, one bank per half (2 off) | 51.2 | 10.2 | 12 AWG | 20 | 15 | 6 | 1.5 | fuse, then low-voltage relay | pass |
 | W10 | 48 to 24 V converter (2 off) | 51.2 | 9.5 | 12 AWG | 20 | 15 | 0.8 | 0.2 | fuse, ahead of the low-voltage relay | pass |
-| W11 | Essential 24 V feed A and feed B | 24.2 | 2.9 | 12 AWG | 20 | 5 | 8 | 1.2 | fuse for each branch | pass |
+| W11 | Essential 24 V feed A and feed B | 24.2 | 2.4 | 12 AWG | 20 | 5 | 8 | 1.0 | fuse for each branch | pass |
 | W12 | Dosing machine, 24 V | 24.2 | 9.8 | 10 AWG | 30 | 15 | 3 | 1.0 | fuse | pass |
 | W13 | Refrigerator, 24 V | 24.2 | 5.0 | 12 AWG | 20 | 10 | 4 | 1.0 | fuse | pass |
 | W14 | Frost heaters, 48 V, one per half (2 off) | 51.2 | 2.1 | 14 AWG | 15 | 10 | 5 | 0.4 | fuse and thermostat | pass |
@@ -62,12 +63,12 @@
 - days_full: 0.8
 - days_winter: 2.1
 - saver_hours_at_8: 72.3
-- essential_w: 112.9
-- essential_a_w: 45.8
-- essential_b_w: 67.1
-- hours_a_12_to_5pct: 21.1
-- hours_b_12_to_5pct: 14.4
-- hours_b_with_95w_frost: 6.0
+- essential_w: 128.1
+- essential_a_w: 59.0
+- essential_b_w: 69.1
+- hours_a_12_to_5pct: 16.4
+- hours_b_12_to_5pct: 14.0
+- hours_b_with_95w_frost: 5.9
 - power electronics and wiring: 147.0 kg against 116 kg budgeted; this size adds 0 kg of battery and panels
 
 ## Settings and shared limits
@@ -115,37 +116,37 @@
 
 ## 72 hours without sun, from full. Energy saver mode
 
-Base load 8.1 kWh/day before the climate machines and frost.
+Base load 8.5 kWh/day before the climate machines and frost.
 
-| City | Heat from | Average January kWh in 72 h | Worst | Halves left alone | 120 V loads moved to the fuller half | Moved, to 10% | Moved, battery aged to 80% | Moved, eight packs |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Denver | mini-split | 38 | 59 | 0% | 0% | 4% | 0% | 57% |
-| Denver | backup heater | 29 | 42 | 0% | 0% | 13% | 0% | 79% |
-| Minneapolis | mini-split | 51 | 79 | 0% | 0% | 3% | 0% | 42% |
-| Minneapolis | backup heater | 31 | 51 | 0% | 0% | 11% | 0% | 69% |
-| Seattle | mini-split | 31 | 48 | 0% | 0% | 12% | 0% | 89% |
-| Seattle | backup heater | 27 | 41 | 0% | 0% | 30% | 0% | 91% |
-| Phoenix | mini-split | 28 | 66 | 0% | 0% | 5% | 0% | 44% |
-| Phoenix | backup heater | 28 | 66 | 0% | 0% | 6% | 0% | 44% |
-| Atlanta | mini-split | 31 | 53 | 0% | 0% | 1% | 0% | 51% |
-| Atlanta | backup heater | 28 | 53 | 0% | 0% | 3% | 0% | 53% |
+| City | Heat from | Average January kWh in 72 h | Worst | Halves left alone | 120 V loads moved to the fuller half | Moved, to 10% | Moved, battery aged to 80% | Moved, eight packs | January: halves alone | January: moved | January: moved, aged |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Denver | mini-split | 40 | 61 | 0% | 0% | 0% | 0% | 46% | 0% | 0% | 0% |
+| Denver | backup heater | 30 | 43 | 0% | 0% | 1% | 0% | 73% | 0% | 0% | 0% |
+| Minneapolis | mini-split | 53 | 83 | 0% | 0% | 0% | 0% | 35% | 0% | 0% | 0% |
+| Minneapolis | backup heater | 33 | 52 | 0% | 0% | 0% | 0% | 61% | 0% | 0% | 0% |
+| Seattle | mini-split | 32 | 50 | 0% | 0% | 0% | 0% | 84% | 0% | 0% | 0% |
+| Seattle | backup heater | 28 | 43 | 0% | 0% | 0% | 0% | 88% | 0% | 0% | 0% |
+| Phoenix | mini-split | 30 | 67 | 0% | 0% | 0% | 0% | 40% | 0% | 0% | 0% |
+| Phoenix | backup heater | 29 | 67 | 0% | 0% | 0% | 0% | 40% | 0% | 0% | 0% |
+| Atlanta | mini-split | 32 | 54 | 0% | 0% | 0% | 0% | 44% | 0% | 0% | 0% |
+| Atlanta | backup heater | 29 | 54 | 0% | 0% | 0% | 0% | 50% | 0% | 0% | 0% |
 
 ## 72 hours without sun, from full. Strict saver: no hot shower, no drying or cooling machine, little internet
 
-Base load 4.4 kWh/day before the climate machines and frost.
+Base load 4.7 kWh/day before the climate machines and frost.
 
-| City | Heat from | Average January kWh in 72 h | Worst | Halves left alone | 120 V loads moved to the fuller half | Moved, to 10% | Moved, battery aged to 80% | Moved, eight packs |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Denver | mini-split | 30 | 52 | 74% | 85% | 91% | 69% | 96% |
-| Denver | backup heater | 17 | 22 | 100% | 100% | 100% | 99% | 100% |
-| Minneapolis | mini-split | 43 | 74 | 63% | 71% | 77% | 60% | 83% |
-| Minneapolis | backup heater | 19 | 27 | 97% | 99% | 100% | 91% | 100% |
-| Seattle | mini-split | 21 | 41 | 89% | 99% | 100% | 84% | 100% |
-| Seattle | backup heater | 15 | 18 | 100% | 100% | 100% | 100% | 100% |
-| Phoenix | mini-split | 15 | 18 | 100% | 100% | 100% | 100% | 100% |
-| Phoenix | backup heater | 14 | 16 | 100% | 100% | 100% | 100% | 100% |
-| Atlanta | mini-split | 19 | 31 | 96% | 99% | 100% | 93% | 100% |
-| Atlanta | backup heater | 15 | 16 | 100% | 100% | 100% | 100% | 100% |
+| City | Heat from | Average January kWh in 72 h | Worst | Halves left alone | 120 V loads moved to the fuller half | Moved, to 10% | Moved, battery aged to 80% | Moved, eight packs | January: halves alone | January: moved | January: moved, aged |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Denver | mini-split | 31 | 55 | 71% | 83% | 89% | 65% | 95% | 6% | 26% | 4% |
+| Denver | backup heater | 18 | 25 | 100% | 100% | 100% | 98% | 100% | 97% | 98% | 79% |
+| Minneapolis | mini-split | 45 | 77 | 62% | 70% | 75% | 59% | 82% | 0% | 3% | 0% |
+| Minneapolis | backup heater | 22 | 31 | 95% | 96% | 98% | 87% | 100% | 66% | 71% | 35% |
+| Seattle | mini-split | 22 | 43 | 86% | 98% | 99% | 79% | 100% | 36% | 86% | 19% |
+| Seattle | backup heater | 16 | 20 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 98% |
+| Phoenix | mini-split | 16 | 19 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
+| Phoenix | backup heater | 15 | 17 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
+| Atlanta | mini-split | 20 | 32 | 95% | 99% | 99% | 90% | 100% | 65% | 83% | 50% |
+| Atlanta | backup heater | 16 | 18 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
 
 ## Three years of weather
 

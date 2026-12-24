@@ -11,7 +11,7 @@ import numpy as np, pandas as pd, pvlib
 from numba import njit
 
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parent.parent; sys.path[:0] = [str(ROOT / "params"), str(ROOT / "layout")]
-from check_params import load  # noqa: E402
+from check_params import load_bumper_pull as load  # noqa: E402
 import check_layout as K  # noqa: E402
 P = load(); val = lambda *k: reduce(lambda d, x: d[x], k, P)["value"]
 SITES = {"Denver": (39.74, -104.99), "Minneapolis": (44.98, -93.27), "Seattle": (47.61, -122.33), "Phoenix": (33.45, -112.07), "Atlanta": (33.75, -84.39)}

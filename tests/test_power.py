@@ -56,8 +56,8 @@ def test_fault_current_by_hand_and_why_the_tie_stays_open():
 
 
 def test_every_essential_supply_exists_on_both_halves():
-    """Only the water valve, which closes when its power is lost, and the refrigerator, which has a second lead, sit on one half."""
-    assert [l["n"] for l in S.C["loads"] if l["shed"] == 0 and l["half"] != "AB"] == ["Refrigerator", "Essential: water shutoff valve"]
+    """Only the water valve and pump, the bed-space fan and the refrigerator, which all have a link or second lead to the other half, sit on one half."""
+    assert sorted(l["n"] for l in S.C["loads"] if l["shed"] == 0 and l["half"] != "AB") == sorted(["Drinking-water pump", "Essential: bed-space supply fan", "Refrigerator", "Essential: water shutoff valve"])
 
 
 def test_solar_is_shared_between_the_halves():
@@ -84,6 +84,26 @@ def test_all_in_one_comparison():
 
 
 def test_heat_wave_without_sun():
-    """Hand sum: 24.1 kWh usable, half A with the room unit at 9.5 kWh/day draws about 484 W, so about 25 h."""
+    """Hand sum, aged: 9.63 kWh in half A. About 97 W of other loads and 14.2 kWh/day of cooling, 1.66 times its average at midday, is 1.15 kW at the worst: more than 8.4 h, and less than the flat 12.9 h."""
     import hot as W
-    a, b = W.load_w(9.5); d = W.dark(9.5, .8); assert a > b and d["alone_h"] == pytest.approx(24.4, abs=.5) and d["alone_h"] < d["moved_h"] < 72
+    n = "Phoenix, most cooling"; q = W.STRETCH[n][2]["no shades"]; s = W.SHAPE[n]["no shades"]; d = W.dark(q, s, .64); flat = W.dark(q, [1.0] * 24, .64)
+    assert sum(s) / 24 == pytest.approx(1, abs=.001) and 8.4 < d["on_a_h"] < 10 and flat["on_a_h"] == pytest.approx(9632 / W.load_w(q)["A"], abs=.1) and d["on_a_h"] < .75 * flat["on_a_h"]
+    assert W.alarm()["ok"] and d["warning_a_h"] < 2.5
+
+
+def test_people_only_step_in_deep_cold():
+    """105 W of loads and 81 W for the battery box: 19.3 kWh of an aged battery / 186 W is about 104 h. With warm tanks 313 W, so not 72."""
+    import hot as W
+    if not (S.ROOT / "_scratch/weather").exists(): pytest.skip("weather files missing")
+    x = W.people_only(); assert x["tanks_drained"]["aged_to_20pct_h"] == pytest.approx(104, abs=3) and x["tanks_kept_warm"]["aged_to_20pct_h"] < 72
+
+
+def test_solar_panels_per_half_match_the_system_file():
+    import hot as W
+    assert sum(W.ROOF.values()) == 5 and sum(W.ROOF.values()) + sum(W.GROUND.values()) == round(S.P["power"]["solar_total"]["value"] * 1000 / S.PV["w"])
+
+
+def test_hot_water_correction_uses_the_file_the_house_model_reads():
+    """The climate model reads the frozen bumper-pull file; th01.yaml moved to 2.2 kWh/day in revision 10 and must not change this."""
+    sys.path.insert(0, str(S.ROOT / "params")); from check_params import load_bumper_pull
+    assert S.HOT == pytest.approx(S.C["hot_water_kwh"] - load_bumper_pull()["energy_full"]["hot_water"]["value"])

@@ -12,7 +12,7 @@ def wire(pts, c, lw=1.8, ls="-"): ax.plot(*zip(*pts), color=COL[c], lw=lw, ls=ls
 def tag(x, y, t, c="#222", ha="left", fs=8.3): ax.text(x, y, t, fontsize=fs, color=c, ha=ha, va="center", zorder=5, bbox=dict(fc="white", ec="none", pad=.8))
 def fuse(x, y, c): ax.add_patch(plt.Rectangle((x - .8, y - 1.6), 1.6, 3.2, fc="white", ec=COL[c], lw=1.4, zorder=3)); ax.plot([x, x], [y - 1.6, y + 1.6], color=COL[c], lw=1.2, zorder=4)
 ax.text(2, 147, "TH-01 one-line diagram, concept (DEC-024)", fontsize=17, weight="bold", va="center")
-ax.text(2, 143.4, "Not for construction. An electrician must review it. Each line stands for all wires of a circuit. Numbers W.. are the wire schedule.", fontsize=10.5, va="center")
+ax.text(2, 143.4, "Not for construction. An electrician must review it. Each line stands for all wires of a circuit. Numbers W.. are the wire schedule. Four solar controllers are drawn; two that detect arcs are preferred under conditions, see solar-safety.md.", fontsize=10.5, va="center")
 for i, (k, t) in enumerate([("dc48", "48 V battery"), ("dc24", "24 V"), ("ac", "120 V"), ("pv", "solar, up to 183 V"), ("pe", "earth / frame")]):
     ax.plot([108 + 23 * i, 112 + 23 * i], [147, 147], color=COL[k], lw=3); ax.text(113 + 23 * i, 147, t, fontsize=9.5, va="center")
 # battery box
@@ -30,12 +30,12 @@ wire([(101, 96), (119, 96)], "dc48", 2.4); fuse(104, 96, "dc48"); fuse(116, 96, 
 box(110, 118, 32, 11, "RED SWITCH, OUTSIDE WALL\none separate loop per half. Opens both\ncontactors, shore and ground solar; stops all\nchargers and inverters. Start button beside it", "#b3261e", "#fff", 7.6); [ax.plot(p, (111.5, 111.5), color="#b3261e", lw=1, ls=":", zorder=1) for p in ((62, 160),)]; [ax.plot((110, 110), (111.5, 112.5), color="#b3261e", lw=1, ls=":")]
 # solar controllers feed from below: columns
 def col(x, k, top, ctl, cid, pid, src):
-    wire([(x, 96), (x, 85)], "dc48"); fuse(x, 91.5, "dc48"); tag(x, 88, w(cid), ha="center", fs=7.8); box(x, 82, 15, 6, ctl, COL["dc48"], fs=8.5); wire([(x, 79), (x, 62)], "pv"); box(x, 71, 9, 3, "2-pole off", COL["pv"], fs=7.8); tag(x, 75.3, w(pid), ha="center", fs=7.8); box(x, 58, 16.5, 8.5, src, COL["pv"], "#fff8ec", 8.3)
+    wire([(x, 96), (x, 85)], "dc48"); fuse(x, 91.5, "dc48"); tag(x, 88, w(cid), ha="center", fs=7.8); box(x, 82, 15, 6, ctl, COL["dc48"], fs=8.5); wire([(x, 79), (x, 62)], "pv"); box(x, 70.2, 13, 5, "2-pole off, then\nstop-loop contactor", COL["pv"], fs=7); tag(x, 75.3, w(pid), ha="center", fs=7.8); box(x, 58, 16.5, 8.5, src, COL["pv"], "#fff8ec", 8.3)
 col(15, 0, 0, "controller\n150 V / 35 A", "W06", "W07", "ROOF 2\n2 panels in a row\n860 W, 116 V cold"); col(33, 0, 0, "controller\n150 V / 35 A", "W06", "W08", "GROUND A\n2 x 2 panels\n1,720 W, 116 V cold")
 col(207, 0, 0, "controller\n250 V / 60 A", "W05", "W07", "ROOF 3\n3 panels in a row\n1,290 W, 174 V cold"); col(189, 0, 0, "controller\n150 V / 35 A", "W06", "W08", "GROUND B\n2 x 2 panels\n1,720 W, 116 V cold")
 tag(17, 52, "roof: a shutdown unit at each panel", ha="center", fs=7.8); tag(205, 52, "roof: a shutdown unit at each panel", ha="center", fs=7.8)
 # 24 V and lamps
-for h, x, xl, ess, oth in (("A", 52, 70, "essentials A: fan 1,\ncontrollers, water valve,\nescape lights, gas and\nbattery monitors", "server and Starlink,\nroom lights"), ("B", 170, 152, "essentials B: fan 2,\ncontrollers, escape\nlights, gas and\nbattery monitors", "refrigerator W13, dosing W12,\npumps, room lights")):
+for h, x, xl, ess, oth in (("A", 52, 70, "essentials A: fan 1,\ncontrollers, water valve,\nescape lights, gas and\nbattery monitors", "drinking-water pump, server,\nStarlink, room lights"), ("B", 170, 152, "essentials B: fan 2,\ncontrollers, escape\nlights, gas and\nbattery monitors", "refrigerator W13, dosing W12,\ngarden pumps, room lights")):
     wire([(x, 96), (x, 85)], "dc48"); fuse(x, 91.5, "dc48"); tag(x, 88, w("W10"), ha="center", fs=7.8); box(x, 82, 15, 6, "48 to 24 V\n16 A", COL["dc24"], fs=8.8); wire([(x, 79), (x, 62.5)], "dc24", 2.4)
     tag(x, 75, "W11  5 A each", ha="center", fs=7.8); box(x, 65.5, 17, 9.5, ess, COL["dc24"], "#eef8f0", 7.6); e = x + (9.6 if h == "A" else -9.6); wire([(x, 73), (e, 73), (e, 54.5)], "dc24"); fuse(e, 58, "dc24"); box(x + (4 if h == "A" else -4), 51.5, 24, 6, oth, COL["dc24"], fs=7.6)
     wire([(xl, 96), (xl, 72)], "dc48"); fuse(xl, 91.5, "dc48"); tag(xl, 88, w("W09"), ha="center", fs=7.8); box(xl, 82, 15, 6, "voltage relay:\noff 49.6, on 53.0 V", COL["dc48"], fs=8); box(xl, 70.5, 15, 7, f"garden lamps,\nbank {h}", COL["dc48"], fs=8.5); xf = xl + (8.6 if h == "A" else -8.6); wire([(xf, 96), (xf, 64)], "dc48"); fuse(xf, 91.5, "dc48"); box(xf - (4 if h == "A" else -4), 63, 15, 4.4, "W14, 10 A\nfrost heaters", COL["dc48"], fs=7.4)
@@ -52,11 +52,11 @@ wire([(110.5, 54), (110.5, 16)], "ac", 1.8); box(110.5, 13, 38, 7, "ONE 30 A, 12
 # truck
 wire([(42.6, 96), (42.6, 22)], "dc48"); fuse(42.6, 91.5, "dc48"); tag(43, 45, "15 A", ha="center", fs=7.8); box(43, 36, 17, 6, "isolated 12 to 48 V\ncharger, 360 W", COL["dc48"], fs=8.5); box(43, 21, 26, 7, "truck 12 V lead, W15, 60 A\nfuses at both ends; off with\nthe truck's ignition", COL["dc48"], fs=8.3)
 box(15, 34, 26, 11, "BACKUP HEATER\nits own 12 V battery, 640 Wh,\nno link to the house battery\nexcept its own charger", "#222", fs=8.3)
-box(15, 21, 26, 9, "ALARMS\nsmoke, heat, carbon monoxide:\nown batteries, wired together", "#222", fs=8.3)
-box(73, 14.5, 32, 8, "GAS DETECTOR\nwired straight to the bay fan and an alarm,\nno software between", "#222", fs=8)
+box(15, 19, 27, 16, "ALARMS\nsmoke, carbon monoxide: own batteries\nheat, carbon dioxide, no fresh air:\n20 Ah alarm battery, charged by A and B\nbed alarm: own battery and sensor, also\nsounded by fan 1's airflow relay", "#222", fs=7.2)
+box(73, 14.5, 32, 8, "GAS DETECTOR\nwired straight to both bay fans and an alarm,\nno software between", "#222", fs=8)
 # earth
 wire([(8, 6), (212, 6)], "pe", 4); ax.text(8, 8.4, "Earth bar, bolted to the frame at ONE place. All metal parts join here. The frame never carries working current.", fontsize=10, color=COL["pe"], va="center")
-wire([(184, 6), (184, 24)], "pe"); box(184, 28, 44, 10, "GROUND-FAULT DEVICE FOR THE SOLAR SIDE\nthe only link between battery minus and earth.\nA trip sounds the alarm and stops all solar", COL["pe"], fs=8.5); wire([(110.5, 9.5), (110.5, 6)], "pe")
+wire([(184, 6), (184, 24)], "pe"); box(184, 28, 47, 10, "GROUND-FAULT DEVICE FOR THE SOLAR SIDE\nMNDC-GFP100: the only link between battery minus and\nearth. A trip cuts the plus of both solar halves; hand reset", COL["pe"], fs=8.5); wire([(110.5, 9.5), (110.5, 6)], "pe")
 tag(186, 39.5, "Both buses share one minus bar, a shunt for each half.\nEach 24 V minus is earthed on the same bar", ha="center")
 for e in ("svg", "png"): fig.savefig(HERE / f"one-line.{e}", bbox_inches="tight", dpi=110, metadata={"Date": None} if e == "svg" else None)
 print("one-line.svg and one-line.png written")

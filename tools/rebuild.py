@@ -4,11 +4,11 @@ import subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
-STEPS = [("parameters", ["params/check_params.py"]), ("tests", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_params.py"]),
+STEPS = [("parameters", ["params/check_params.py"]), ("tests", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_params.py", "tests/test_requirements.py"]),
          ("mass roll-up", ["tools/mass_rollup.py"]), ("power", ["electronics/power/size.py", "--quick"]), ("power tests", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_power.py"])]
 if "--quick" not in sys.argv:
     STEPS += [("layout", ["layout/check_layout.py"]), ("space model", ["layout/model.py"]), ("layout tests", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_layout.py"]), ("frame loads", ["chassis/frame_loads.py"]), ("frame mass", ["chassis/frame_mass.py"]), ("frame 3D", ["chassis/frame3d.py"]), ("chassis model", ["chassis/chassis_model.py"]), ("frame joints", ["chassis/joints.py"]),
-              ("chassis tests", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_chassis.py"]), ("budgets", ["reports/gate-0/budget_check.py"]),
+              ("chassis tests", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_chassis.py"]), ("budgets", ["reports/gate-0/budget_check.py"]), ("CAD route rules", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/test_cad_route.py"]), ("CAD route test parts", ["cad/route/build.py", "test_rig"]),
               ("requirements", ["-m", "strictdoc.cli.main", "export", "requirements", "--output-dir", "_scratch/requirements"])]
 run = lambda a: subprocess.run([sys.executable, *a], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
 bad = 0

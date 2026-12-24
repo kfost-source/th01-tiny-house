@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1242pt" height="846pt" viewBox="0 0 1242 846" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1254.908203pt" height="846pt" viewBox="0 0 1254.908203 846" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -21,8 +21,8 @@
  <g id="figure_1">
   <g id="patch_1">
    <path d="M 0 846 
-L 1242 846 
-L 1242 0 
+L 1254.908203 846 
+L 1254.908203 0 
 L 0 0 
 z
 " style="fill: #ffffff"/>
@@ -344,7 +344,7 @@ L 623.79 805.536
     <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="18.36" y="28.24868" transform="rotate(-0 18.36 28.24868)">TH-01 one-line diagram, concept (DEC-024)</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="18.36" y="46.518349" transform="rotate(-0 18.36 46.518349)">Not for construction. An electrician must review it. Each line stands for all wires of a circuit. Numbers W.. are the wire schedule.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="18.36" y="46.518349" transform="rotate(-0 18.36 46.518349)">Not for construction. An electrician must review it. Each line stands for all wires of a circuit. Numbers W.. are the wire schedule. Four solar controllers are drawn; two that detect arcs are preferred under conditions, see solar-safety.md.</text>
    </g>
    <g id="text_3">
     <text style="font-size: 9.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="637.74" y="26.300145" transform="rotate(-0 637.74 26.300145)">48 V battery</text>
@@ -554,10 +554,10 @@ z
 " clip-path="url(#p7a0fbbc84a)" style="fill: #ffffff; stroke: #b3261e; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_25">
-    <path d="M 65.79 453.492 
-L 116.01 453.492 
-L 116.01 436.86 
-L 65.79 436.86 
+    <path d="M 54.63 463.4712 
+L 127.17 463.4712 
+L 127.17 435.7512 
+L 54.63 435.7512 
 z
 " clip-path="url(#p7a0fbbc84a)" style="fill: #ffffff; stroke: #a86400; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
@@ -586,10 +586,10 @@ z
 " clip-path="url(#p7a0fbbc84a)" style="fill: #ffffff; stroke: #b3261e; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_29">
-    <path d="M 166.23 453.492 
-L 216.45 453.492 
-L 216.45 436.86 
-L 166.23 436.86 
+    <path d="M 155.07 463.4712 
+L 227.61 463.4712 
+L 227.61 435.7512 
+L 155.07 435.7512 
 z
 " clip-path="url(#p7a0fbbc84a)" style="fill: #ffffff; stroke: #a86400; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
@@ -618,10 +618,10 @@ z
 " clip-path="url(#p7a0fbbc84a)" style="fill: #ffffff; stroke: #b3261e; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_33">
-    <path d="M 1137.15 453.492 
-L 1187.37 453.492 
-L 1187.37 436.86 
-L 1137.15 436.86 
+    <path d="M 1125.99 463.4712 
+L 1198.53 463.4712 
+L 1198.53 435.7512 
+L 1125.99 435.7512 
 z
 " clip-path="url(#p7a0fbbc84a)" style="fill: #ffffff; stroke: #a86400; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
@@ -650,10 +650,10 @@ z
 " clip-path="url(#p7a0fbbc84a)" style="fill: #ffffff; stroke: #b3261e; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_37">
-    <path d="M 1036.71 453.492 
-L 1086.93 453.492 
-L 1086.93 436.86 
-L 1036.71 436.86 
+    <path d="M 1025.55 463.4712 
+L 1098.09 463.4712 
+L 1098.09 435.7512 
+L 1025.55 435.7512 
 z
 " clip-path="url(#p7a0fbbc84a)" style="fill: #ffffff; stroke: #a86400; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
@@ -992,10 +992,10 @@ z
 " clip-path="url(#p7a0fbbc84a)" style="fill: #ffffff; stroke: #222222; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_79">
-    <path d="M 18.36 747.324 
-L 163.44 747.324 
-L 163.44 697.428 
-L 18.36 697.428 
+    <path d="M 15.57 777.816 
+L 166.23 777.816 
+L 166.23 689.112 
+L 15.57 689.112 
 z
 " clip-path="url(#p7a0fbbc84a)" style="fill: #ffffff; stroke: #222222; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
@@ -1011,10 +1011,10 @@ z
     <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #4d4d4d" x="51.84" y="794.828447" transform="rotate(-0 51.84 794.828447)">Earth bar, bolted to the frame at ONE place. All metal parts join here. The frame never carries working current.</text>
    </g>
    <g id="patch_81">
-    <path d="M 911.16 711.288 
-L 1156.68 711.288 
-L 1156.68 655.848 
-L 911.16 655.848 
+    <path d="M 902.79 711.288 
+L 1165.05 711.288 
+L 1165.05 655.848 
+L 902.79 655.848 
 z
 " clip-path="url(#p7a0fbbc84a)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
@@ -1117,7 +1117,8 @@ L 90.9 322.6536
     <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(64.730625 391.50117)">150 V / 35 A</text>
    </g>
    <g id="text_26">
-    <text style="font-size: 7.8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="90.9" y="447.202477" transform="rotate(-0 90.9 447.202477)">2-pole off</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(64.069219 447.228876)">2-pole off, then</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(56.810547 455.63079)">stop-loop contactor</text>
    </g>
    <g id="text_27">
     <text style="font-size: 8.3px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(75.136484 509.441785)">ROOF 2</text>
@@ -1134,7 +1135,8 @@ L 191.34 322.6536
     <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(165.170625 391.50117)">150 V / 35 A</text>
    </g>
    <g id="text_29">
-    <text style="font-size: 7.8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="191.34" y="447.202477" transform="rotate(-0 191.34 447.202477)">2-pole off</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(164.509219 447.228876)">2-pole off, then</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(157.250547 455.63079)">stop-loop contactor</text>
    </g>
    <g id="text_30">
     <text style="font-size: 8.3px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(168.478688 509.441785)">GROUND A</text>
@@ -1151,7 +1153,8 @@ L 1162.26 322.6536
     <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(1136.090625 391.50117)">250 V / 60 A</text>
    </g>
    <g id="text_32">
-    <text style="font-size: 7.8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="1162.26" y="447.202477" transform="rotate(-0 1162.26 447.202477)">2-pole off</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(1135.429219 447.228876)">2-pole off, then</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(1128.170547 455.63079)">stop-loop contactor</text>
    </g>
    <g id="text_33">
     <text style="font-size: 8.3px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(1146.496484 509.441785)">ROOF 3</text>
@@ -1168,7 +1171,8 @@ L 1061.82 322.6536
     <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(1035.650625 391.50117)">150 V / 35 A</text>
    </g>
    <g id="text_35">
-    <text style="font-size: 7.8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="1061.82" y="447.202477" transform="rotate(-0 1061.82 447.202477)">2-pole off</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(1034.989219 447.228876)">2-pole off, then</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(1027.730547 455.63079)">stop-loop contactor</text>
    </g>
    <g id="text_36">
     <text style="font-size: 8.3px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(1038.950258 509.441785)">GROUND B</text>
@@ -1196,8 +1200,8 @@ L 350.928 508.3776
 " clip-path="url(#p7a0fbbc84a)" style="fill: none; stroke: #1b6e3c; stroke-width: 1.2; stroke-linecap: square"/>
    </g>
    <g id="text_39">
-    <text style="font-size: 7.6px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(282.365188 550.697477)">server and Starlink,</text>
-    <text style="font-size: 7.6px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(298.240875 559.819555)">room lights</text>
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(264.172688 550.697477)">drinking-water pump, server,</text>
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(281.312469 559.819555)">Starlink, room lights</text>
    </g>
    <g id="line2d_77">
     <path d="M 397.8 340.3944 
@@ -1243,7 +1247,7 @@ L 902.232 508.3776
    </g>
    <g id="text_45">
     <text style="font-size: 7.6px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(875.872 550.697477)">refrigerator W13, dosing W12,</text>
-    <text style="font-size: 7.6px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(896.711437 559.819555)">pumps, room lights</text>
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(882.108156 559.819555)">garden pumps, room lights</text>
    </g>
    <g id="line2d_81">
     <path d="M 855.36 340.3944 
@@ -1365,19 +1369,22 @@ L 244.908 322.6536
     <text style="font-size: 8.3px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(43.494031 667.403459)">except its own charger</text>
    </g>
    <g id="text_66">
-    <text style="font-size: 8.3px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(73.715758 714.569785)">ALARMS</text>
-    <text style="font-size: 8.3px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(25.245703 724.532055)">smoke, heat, carbon monoxide:</text>
-    <text style="font-size: 8.3px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(29.28093 734.494324)">own batteries, wired together</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(75.993188 713.729391)">ALARMS</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(18.532688 722.371359)">smoke, carbon monoxide: own batteries</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(29.972813 731.013328)">heat, carbon dioxide, no fresh air:</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(17.01 739.655297)">20 Ah alarm battery, charged by A and B</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(18.000563 748.297266)">bed alarm: own battery and sensor, also</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(33.372563 756.939234)">sounded by fan 1's airflow relay</text>
    </g>
    <g id="text_67">
     <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(383.15125 750.887938)">GAS DETECTOR</text>
-    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(328.329375 760.490125)">wired straight to the bay fan and an alarm,</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(323.72 760.490125)">wired straight to both bay fans and an alarm,</text>
     <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(372.54 770.092312)">no software between</text>
    </g>
    <g id="text_68">
     <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(936.755703 675.573684)">GROUND-FAULT DEVICE FOR THE SOLAR SIDE</text>
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(933.499141 685.776008)">the only link between battery minus and earth.</text>
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(943.923594 695.978332)">A trip sounds the alarm and stops all solar</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(913.55668 685.776008)">MNDC-GFP100: the only link between battery minus and</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(910.705195 695.978332)">earth. A trip cuts the plus of both solar halves; hand reset</text>
    </g>
    <g id="text_69">
     <g id="patch_82">

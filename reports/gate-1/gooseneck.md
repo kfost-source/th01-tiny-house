@@ -36,7 +36,7 @@ House with everything it carries now, plus a rear guard and reflective tape. Fra
 | **C** | 8 | 7 | 4 | 4 | **6.2** |
 | D | 7 | 8 | 2 | 4 | 5.6 |
 
-**On these scores the bumper-pulls win, because of weight and effort.** C is chosen all the same: the owner pointed the project at a gooseneck, it is the steadier way to tow, the bed gets its own place and the length stays. **Switch to E if** about 150 kg cannot be cut, if the raised part cannot get a second way out, if standing floor matters more than a separate bed area, or if no suitable truck is wanted. Switching costs little until the CAD is drawn.
+**On these scores the bumper-pulls win, because of weight and effort.** C is chosen all the same: the owner pointed the project at a gooseneck, the bed gets its own place and the length stays. **It is not shown to be steadier:** the finished sway study found no gain from the shape itself, and the bumper-pulls were not run through that tougher test. Until they are, the choice is open. **Switch to E if** about 150 kg cannot be cut, if the raised part cannot get a second way out, if standing floor matters more than a separate bed area, or if no suitable truck is wanted. Switching costs little until the CAD is drawn.
 
 ## The chosen trailer
 
@@ -47,7 +47,7 @@ House with everything it carries now, plus a rear guard and reflective tape. Fra
 | Raised part inside | 2,650 x 2,146 mm, **1,377 high: sit up, not stand**, floor 1,900 mm above the road, 1,063 above the main floor | CALCULATED |
 | Free under the raised part | 150 mm to the bed sides, with a 60 in tailgate and 50 mm of sag | CALCULATED |
 | Left for neck beams and deck floor together | 276 mm. The beams take 207, so only 69 mm lies over them where the main floor has 135 mm of foam. The steel is a cold bridge | CALCULATED |
-| Load on the hitch | 19% planned. At least 17% to tow at up to 88 km/h; 18% before 105 km/h is ever allowed. At most 21%, 1,191 kg (2,625 lb) | CALCULATED; lower limits SIMULATED by the sway study, provisional |
+| Load on the hitch | 19% planned. At least 17%, at up to 88 km/h; 105 km/h is not supported ([sway study](gooseneck-sway.md)). At most 21%, 1,191 kg (2,625 lb) | CALCULATED; lower limit SIMULATED |
 | Axles | two 7,000 lb with brakes, 900 mm apart, centre 5.83 m behind the pin, 5.67 to 5.99 m | CALCULATED |
 | Tyres | 16 in, load range G. Worst wheel 3,424 lb at the limit weight; load range E carries 3,420 and is not enough | CALCULATED, G rating ASSUMED |
 | Lower rails | 12 in aluminium channel, 8.3 lb/ft: 22.6 kNm at 1 g, safety 2.8 at 3 g, 0.81 of the 80,000 km life at bolt holes | CALCULATED |
@@ -99,7 +99,7 @@ None of the last three is in the 5,160 kg. With the food items the hitch load st
 
 ## Values proposed for `params/th01.yaml`
 
-That file is being changed by the requirements work, so nothing was edited here.
+In the file since revision 10, 2026-12-24. The old values are frozen in `reports/gate-1/params-bumper-pull.yaml`.
 
 | Name | Now | Proposed |
 | --- | --- | --- |
@@ -121,7 +121,9 @@ That file is being changed by the requirements work, so nothing was edited here.
 - The house tips sideways at about 0.62 g in this rigid sum, with no help from the hitch. Springs and tyres make the real figure lower.
 - Reviewed by someone other than the author. Findings that changed this report: parts missing from the weight (then 5,007 kg and 11.7%), too low a hitch share allowed, the weld at the neck corner, no scores, the climate unit in the turn, tilt limits, and more ratings for the truck. The corrected version was checked by the author only.
 
-## Second opinion on sway (SIMULATED, provisional, its review is still running)
+## Second opinion on sway (SIMULATED, first version)
+
+> Replaced by the finished [sway study](gooseneck-sway.md), which is less kind: 105 km/h is not supported, and 18% fails there.
 
 The separate sway study adds wind gusts, a passing truck and a short-bed truck. Swing left, worst case, limit 5%:
 

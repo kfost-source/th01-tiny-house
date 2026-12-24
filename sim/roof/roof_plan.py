@@ -11,7 +11,7 @@ import numpy as np, pandas as pd, pvlib
 
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parent.parent
 sys.path.insert(0, str(ROOT / "params"))
-from check_params import load  # noqa: E402
+from check_params import load_bumper_pull as load  # noqa: E402
 P = load(); RL = P["shell"]["body_length"]["value"]
 RW = float(sys.argv[sys.argv.index("--width") + 1]) if "--width" in sys.argv else 2420.0     # outside width, mm, owner choice DEC-004
 SUF = "" if RW == 2420 else f"_{RW:.0f}"
