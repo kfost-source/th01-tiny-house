@@ -64,12 +64,12 @@ frame:                           # the chosen frame, option "aluminium, bolted".
     behind the waste tank: {x: 7260, sec: C5, n: 1}
     rear: {x: 8450, sec: C5, n: 1}
   battery_beam: {sec: C5, y: -150, x: [3130, 5060]}
-  outrigger: {sec: C5, x: [1845, 4640, 6790, 8450], reach: 1190}       # clear of the wheel opening for every axle place
+  outrigger: {sec: C5, x: [1845, 4590, 6790, 8450], reach: 1190}       # clear of the wheel opening for every axle place
   sections:                      # aluminium 6061-T6 channels, mm. Weight per foot of C10 confirmed at 6.136 lb by a seller's list; other sizes ASSUMED
     C10: {d: 254, b: 89, tf: 10.4, tw: 6.35, kind: channel}
     C8:  {d: 203, b: 89, tf: 11.9, tw: 6.4, kind: channel}
     C5:  {d: 127, b: 57, tf: 8.1, tw: 4.8, kind: channel}
-  slide: {x: [4850, 6300], t: 16}  # plate under each rail with the hole rows that let the axles move
+  slide: {x: [4800, 6250], t: 16}  # plate under each rail with the hole rows that let the axles move
   cleat: {t: 10, half: 60, bracket: 140}      # plates on the rail web at every cross-member and axle bracket
   tube: {I: 1200000, half: 38, z: 360}       # axle tube, steel, 76 mm square, mm4
 ball_z: 500

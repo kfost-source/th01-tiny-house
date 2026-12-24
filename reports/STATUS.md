@@ -4,11 +4,11 @@
 
 ## Where the design stands
 
-See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 5.
+See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 6.
 
 - Floor plan B, front bath (DEC-013, DEC-014): everything fits, see `reports/gate-1/layout.md`.
-- **Likely real weight 4,518 kg, margin 0.4%**, once 21 uncounted items are added (ASSUMED, `layout/uncounted.csv`). That is about 436 kg short of the 10% rule. The savings of the separate weight study are not in here.
-- Ready to tow 4,196 kg on the budget, margin 7.5%, 114 kg short of the rule. The sized chassis added 86 kg (DEC-015).
+- **Likely weight 4,280 kg (9,436 lb), margin 5.6%, 198 kg short of the 10% rule.** The 21 small items that were in no budget line are now a line of their own (272 kg), so this is the full count. Before the weight study it was 4,518 kg (DEC-016). Odds of keeping 10%: 0 to 11%. Odds of staying under the cap: 73 to 94%. Nothing has been weighed.
+- Axles 5.62 m behind the ball for a planned 1,060 lb on the hitch. The mount reaches from 5.53 to 5.83 m. Set it after weighing.
 - Food at most about 660 g/day in the best months with the garden vented, 630 to 650 with its water kept, against 800. More shelves do not close the gap while the water is kept; more solar power would be needed. Over a year 408 to 543 g/day if the plants' water is kept, 447 to 626 if not.
 - Daylight passes in the model with a wide margin. Humidity passes only if the interior stores moisture as assumed. Sway passes at the 88 km/h design speed; at 105 km/h it is not secure.
 - Winter power falls short in Minneapolis and Seattle. A cooling failure in summer is dangerous.
@@ -25,9 +25,19 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 5
 
 ## Next
 
-1. Find about 440 kg, or drop features.
-2. Chassis: design the axle mount and the joints, then a trailer engineer's review (contact needs the owner's yes). Rerun heat, moisture and crops with this floor plan.
-3. Grow trial: plant water use and yields move the results most.
+1. **Owner: may the truck carry the ground panels (133 kg)?** Until then they ride in the house. The last 50 to 65 kg would still be missing, and the chassis has nothing left to give: see the options in `reports/gate-1/weight-savings.md`.
+2. Chassis: corrections from its second review, the axle mount and the joints, then a trailer engineer's review (contact needs the owner's yes). Rerun heat, moisture and crops with this floor plan.
+3. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
+
+## Weight savings (2026-12-24)
+
+- **Result:** 238 kg found and put into the shared numbers, revision 6. The owner's settled choices were not touched.
+- **Found on the way:** windows and door are about 61 kg over the first budget. All tanks full is 269 kg over the cap, and full garden tanks overload the hitch while the weight looks fine. So the departure check must read tank levels and hitch load. The dosing machine needs spreader plates on the floor.
+- **Moved:** battery box and axle mount 50 mm forward, one frame outrigger 50 mm forward.
+- **Towing:** at 88 km/h it passes in every loading tried, up to 3.0% of the swing left at the cap against 5% allowed. At 105 km/h it passes as planned (3.6%) but fails with the waste tank full or at the full 4,536 kg. 10% of the cargo at the front wall lands right at the hitch limit.
+- **Files:** `reports/gate-1/weight-savings.md`, `decisions/DEC-016.md`, `sim/weight/`, `tests/test_weight.py`.
+- **Checked:** by a separate reviewer twice, 12 and 10 findings, acted on or stated. The last corrections were tested, not reviewed again.
+- **Unproven:** nearly every weight, thin root trays, light panel backing in wind, the glue line in the new floor.
 
 ## Chassis (2026-12-24)
 
@@ -35,7 +45,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 5
 - **Fits:** no clash with battery, tanks, floor or wheel covers over the whole axle range. Lowest part 305 mm above the road.
 - **Strength:** passes the brief's 3 g, braking, side and raised-wheel loads in the models, away from the joints.
 - **Not shown:** joint edges, the axle mount, fatigue on roads rougher than 0.20 g rms, vibration modes. The rail depends on a stiff axle tube.
-- **Towing:** the axles must be set after weighing. At 4,518 kg the drawn place gives 1,159 lb on the hitch, over the 1,100 lb limit. At that weight 105 km/h fails the sway test; 88 km/h passes.
+- **Towing:** the axles must be set after weighing. At the cap the drawn place gives 1,112 lb on the hitch, over the 1,100 lb limit.
 - **Files:** `reports/gate-1/chassis.md`, `decisions/DEC-015.md`, `chassis/`, `cad/chassis/chassis.step`, `sim/towing/chassis_sway.py`, `tests/test_chassis.py`.
 - **Checked:** by a separate reviewer, 12 findings, acted on or stated. The corrected version was not reviewed again.
 
@@ -61,7 +71,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 5
 - **Roof:** 2.15 kW and the brief's 2 m² skylight. The owner chose to keep the skylight and upgrade the panels later (DEC-006), so mounts, cables and solar controllers must allow for better panels. 5.6 kW in total with eight ground panels, 200 kg. The strip skylight chosen first does not work at this width.
 - **Crops:** SYS-014 is not met on 6 m². At most about 660 g/day expected, against 800. About 8 m² could reach it in good, dry months, if the garden is vented. Humid summers and cloudy winters fall far below.
 - **Water:** in dry air the plants' water is lost with the ventilation, so a 200 L fill lasts about 2.7 days. Job 2 below brings it back.
-- **Dosing machine:** the owner keeps the current one. The mass margin is 9.4%, under the 10% owed at the preliminary design gate (`reports/gate-1/combined.md`). A missed margin no longer stops the rebuild at Concept stage; passing the 10,000 lb cap still does.
+- **Dosing machine:** the owner keeps the current one. The mass margin was 9.4% at that point; it is 5.6% now, under the 10% owed at the preliminary design gate. A missed margin no longer stops the rebuild at Concept stage; passing the 10,000 lb cap still does.
 - **Safety:** the parked house needs ground tie-downs. By hand sum it could tip at about 30 m/s when empty.
 - **Files:** `reports/gate-1/`, `garden/`, `sim/daylight/`, `sim/roof/`. Checked by a separate reviewer, 11 findings, then again after the corrections, 12 findings. All acted on or stated in the reports.
 - **Unproven:** every yield, care time and layout dimension.

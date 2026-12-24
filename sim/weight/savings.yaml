@@ -1,0 +1,117 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Weight changes for plan B, applied to params/th01.yaml, layout/layouts.yaml and layout/uncounted.csv with revision 6. Read by weigh.py.
+# new: [low, likely, high] kg after the change; likely must be the figure in those files. now: what they carried before, at revision 5.
+# kind: design   a different part or method
+#       count    a first guess replaced by a parts count; no weight is removed from a real object, the guess was high or low
+#       operate  the house is used differently on the road
+# Every likely value is ASSUMED unless the evidence says SOURCED or SIMULATED.
+
+changes:
+  - {name: Root trays on a nutrient film with a thin clay layer, kind: design, item: Wet root media left in the trays, now: 85, new: [20, 35, 55],
+     why: "potatoes on 3 cm of fired clay, 0.75 m2 x 30 mm x 1.0 kg/L wet = 23 kg; sweet potatoes on film alone; roots and screens 12 kg", evidence: "NASA CR-177646 p. 13 to 17, SOURCED method"}
+  - {name: Floor with a firmer top foam and a thinner skin, kind: design, line: shell, now: 0, new: [-39, -26, 0],
+     why: "20 mm PVC foam under a 3.0 mm skin instead of XPS under 4.2 mm", evidence: "floor_fe.py, SIMULATED"}
+  - {name: Lighter backing on the ground panels, kind: design, line: solar, now: 130, new: [100, 110, 130],
+     why: "panels 58 kg SOURCED; backing 9 kg each now, 6.5 kg with a thin aluminium frame and light sheet"}
+  - {name: "Interior, parts count with honeycomb board", kind: count, line: interior, now: 380, new: [255, 326, 430], why: see parts.interior}
+  - {name: "Water system, parts count, no greywater treatment", kind: count, line: water_system, now: 190, new: [125, 156, 200], why: see parts.water_system}
+  - {name: "Power electronics and wiring, parts count", kind: count, line: power_wiring, now: 140, new: [95, 116, 150], why: see parts.power_wiring}
+  - {name: "Climate machines, parts count", kind: count, line: climate, now: 150, new: [115, 132, 170], why: see parts.climate}
+  - {name: "Bathroom, parts count", kind: count, line: bathroom, now: 110, new: [78, 92, 112], why: see parts.bathroom}
+  - {name: "Automation, parts count", kind: count, line: automation, now: 45, new: [25, 35, 50], why: see parts.automation}
+  - {name: "Windows and door, parts count", kind: count, line: windows_doors, now: 280, new: [270, 341, 400], why: see parts.windows_doors}
+  - {name: Travel with 30 L of drinking water instead of 100 L, kind: operate, line: travel_water, now: 100, new: [30, 30, 30],
+     why: "30 L is nearly four days of drinking and cooking for two; the 200 L tank is filled on arrival"}
+  - {name: Travel with 25 L of garden water, kind: operate, line: travel_water, now: 0, new: [20, 25, 30],
+     why: "thin trays hold no reserve; plants give off about 19 L on a full growing day"}
+
+# Budget parts nobody has studied. No change is proposed; the ranges only widen the odds. [low, likely, high], ASSUMED
+unstudied: {garden hardware: [125, 155, 200], battery box: [30, 45, 60], roof panels and mounts: [60, 70, 80], alarms and extinguishers: [20, 25, 35]}
+
+# Parts counts, likely kg. Each must add up to the likely value above.
+parts:
+  interior:
+    wall and ceiling coating, 50 m2 at 0.3 kg/m2: 15
+    sound-absorbing ceiling, 5 m2: 8
+    floor covering, 8 m2 open floor at 2 kg/m2: 16
+    trim, curtains, lamps: 22
+    bathroom partitions and sliding door, 4.5 m2: 22
+    kitchen cabinet, 6.5 m2 of board: 33
+    worktop, sink, tap, two-ring hob, hood: 22
+    slides, hinges, road latches: 13
+    fridge 27 kg SOURCED and pantry board 20 kg: 47
+    two benches with cushions: 30
+    table with lowering leg: 11
+    bed boards and mattress, 1.4 x 2.1 x 0.12 m: 24
+    desk: 5
+    cleaning cupboard: 8
+    lining of the power bay: 10
+    clothes cupboard: 8
+    entry steps: 12
+    parts not listed: 20
+  water_system:
+    four tanks, 555 L at 0.07 kg/L: 39
+    tank straps and mounts: 15
+    pumps and pressure tank: 14
+    pipes, valves, leak shutoff: 20
+    drinking filter and ultraviolet lamp: 7
+    shower loop filter and lamp: 10
+    fittings so that greywater treatment can be added later: 3
+    water heater, about 12 L: 10
+    three nutrient loops, pipes and drains: 10
+    filter and lamp for water caught from the air: 4
+    water that stays in heater, pressure tank and filters: 12
+    parts not listed: 12
+  power_wiring:
+    main inverter with solar and shore charging: 24
+    second small inverter, so one failure does not stop the house: 8
+    truck charger: 5
+    breakers, busbars, solar shutdown: 14
+    house panel and transfer switch: 5
+    battery cables: 6
+    converter from 48 V to 12 and 24 V: 4
+    solar cables, roof and ground: 8
+    house wiring: 18
+    sockets, boxes, bonding: 10
+    shore cord: 6
+    rack: 8
+  climate:
+    outdoor unit for two coils, 33 to 58 kg in search listings: 40
+    room unit: 10
+    garden coil: 10
+    dehumidifier: 25
+    fresh-air exchanger: 14
+    ducts, fans, filters: 18
+    damper, lines, drain pump: 9
+    mounts: 6
+  bathroom:
+    shower walls and pan, 8.3 m2 at 4 kg/m2: 33
+    shower frame, door, tap, drain: 20
+    basin, tap, cabinet, mirror: 11
+    toilet, as budgeted: 25
+    extract fan: 3
+  automation:
+    server, network, Starlink: 12
+    controllers and relays: 9
+    sensors, screens, small wiring: 14
+  windows_doors:
+    vacuum glass with one laminated pane, 7 m2 at 24.5 kg/m2: 171
+    hinges, stays, locks: 4
+    skylight glass, 2 m2 at 24 kg/m2, laminated: 48
+    window frames, 29 m at 1.5 kg/m: 44
+    door: 28
+    night shutters, 9 m2 at 3.5 kg/m2: 32
+    shades: 14
+
+chassis_range: [613, 716, 895]         # DEC-015, frame, coupler, jacks, axles and wheels
+shell_range: [874, 956, 1078]          # sim/wall-core/README.md
+
+# If the changes above are not enough. kg on the likely weight, ASSUMED.
+more:
+  "the truck carries the ground panels, anchors, straps and rack": -133      # 110 + 15 + 8, taken out with their ranges
+  "six ground panels instead of eight": -33                                  # 27.5 + 3.75 + 2
+  "a dry separating toilet instead of a pumped one": -23                     # 25 + 8 now, 10 then
+  "1 m2 less glass on the far side and rear": -26                            # glass 24.5, frame 4, shutter and shade 5, wall back 8
+  "six panels, dry toilet, 1 m2 less glass and walls 100 mm lower": -99
+  "truck carries the panels, dry toilet, 1 m2 less glass": -182
+  "walls 100 mm lower": -17                                                  # 1.8 m2 of wall and finish

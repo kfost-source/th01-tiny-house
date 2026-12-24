@@ -13,9 +13,10 @@ G = 9.81
 def dry():
     out = []
     for key, parts in I["layout"].items():
+        if key not in P["mass_budget"]: continue                  # the frozen first budget has no small_items line
         assert abs(sum(p[0] for p in parts) - 1) < 1e-9, key
         out += [(P["mass_budget"][key]["value"] * s, x, z, ln) for s, x, z, ln in parts]
-    assert set(I["layout"]) == set(P["mass_budget"]), "a budget line has no place"
+    assert set(P["mass_budget"]) <= set(I["layout"]), "a budget line has no place"
     return out
 
 

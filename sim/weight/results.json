@@ -1,0 +1,425 @@
+{
+ "now": 4280,
+ "goal": 4082.4,
+ "changes": {
+  "Root trays on a nutrient film with a thin clay layer": -50,
+  "Floor with a firmer top foam and a thinner skin": -26,
+  "Lighter backing on the ground panels": -20,
+  "Interior, parts count with honeycomb board": -54,
+  "Water system, parts count, no greywater treatment": -34,
+  "Power electronics and wiring, parts count": -24,
+  "Climate machines, parts count": -18,
+  "Bathroom, parts count": -18,
+  "Automation, parts count": -10,
+  "Windows and door, parts count": 61,
+  "Travel with 30 L of drinking water instead of 100 L": -70,
+  "Travel with 25 L of garden water": 25
+ },
+ "cases": {
+  "before this study": {
+   "kg": 4518,
+   "margin": 0.003968253968253954,
+   "short": 435.5999999999999,
+   "independent": {
+    "mean": 4589.6522384128675,
+    "p10": 4485.665573667504,
+    "p90": 4696.132983936041,
+    "meets_10pct": 0.0,
+    "under_cap": 0.26296
+   },
+   "together": {
+    "mean": 4588.386836780897,
+    "p10": 4369.3251699693765,
+    "p90": 4815.295287214843,
+    "meets_10pct": 0.0,
+    "under_cap": 0.39586
+   }
+  },
+  "design": {
+   "kg": 4422,
+   "margin": 0.025132275132275117,
+   "short": 339.5999999999999,
+   "independent": {
+    "mean": 4504.997873454246,
+    "p10": 4406.379251080973,
+    "p90": 4608.238634916426,
+    "meets_10pct": 0.0,
+    "under_cap": 0.65738
+   },
+   "together": {
+    "mean": 4503.568771826254,
+    "p10": 4293.429567216087,
+    "p90": 4726.493991789987,
+    "meets_10pct": 0.00048,
+    "under_cap": 0.58946
+   }
+  },
+  "design + parts counts": {
+   "kg": 4325,
+   "margin": 0.046516754850088216,
+   "short": 242.5999999999999,
+   "independent": {
+    "mean": 4434.8959101720675,
+    "p10": 4316.770931791279,
+    "p90": 4555.287127581991,
+    "meets_10pct": 0.0,
+    "under_cap": 0.85982
+   },
+   "together": {
+    "mean": 4432.623128206199,
+    "p10": 4120.306989948608,
+    "p90": 4758.093070480587,
+    "meets_10pct": 0.07162,
+    "under_cap": 0.66782
+   }
+  },
+  "all, with less water": {
+   "kg": 4280,
+   "margin": 0.0564373897707231,
+   "short": 197.5999999999999,
+   "independent": {
+    "mean": 4390.34643044433,
+    "p10": 4272.335224538918,
+    "p90": 4511.048386953164,
+    "meets_10pct": 0.00012,
+    "under_cap": 0.93842
+   },
+   "together": {
+    "mean": 4387.933672547299,
+    "p10": 4074.9249848993995,
+    "p90": 4715.824966604682,
+    "meets_10pct": 0.1068,
+    "under_cap": 0.72676
+   }
+  }
+ },
+ "overfilled": {
+  "garden tanks full": {
+   "kg": 4410.0,
+   "tongue_lb": 1123.4038173920105
+  },
+  "drinking tank full": {
+   "kg": 4450.0,
+   "tongue_lb": 1070.8656044738611
+  },
+  "drinking and garden tanks full": {
+   "kg": 4580.0,
+   "tongue_lb": 1139.608951235427
+  },
+  "all tanks full": {
+   "kg": 4805.0,
+   "tongue_lb": 1133.4305232994848
+  }
+ },
+ "garden_water_limit": 110,
+ "more": {
+  "the truck carries the ground panels, anchors, straps and rack": {
+   "kg": 4147,
+   "change": -133,
+   "independent": {
+    "mean": 4250.26892433308,
+    "p10": 4132.517102473471,
+    "p90": 4370.800609373138,
+    "meets_10pct": 0.03072,
+    "under_cap": 0.99916
+   },
+   "together": {
+    "mean": 4248.113525473442,
+    "p10": 3944.4657521006907,
+    "p90": 4562.852777578293,
+    "meets_10pct": 0.2557,
+    "under_cap": 0.88018
+   }
+  },
+  "six ground panels instead of eight": {
+   "kg": 4247,
+   "change": -33,
+   "independent": {
+    "mean": 4357.34643044433,
+    "p10": 4239.335224538918,
+    "p90": 4478.048386953164,
+    "meets_10pct": 0.00066,
+    "under_cap": 0.97086
+   },
+   "together": {
+    "mean": 4354.933672547299,
+    "p10": 4041.9249848993995,
+    "p90": 4682.824966604682,
+    "meets_10pct": 0.13732,
+    "under_cap": 0.7651
+   }
+  },
+  "a dry separating toilet instead of a pumped one": {
+   "kg": 4257,
+   "change": -23,
+   "independent": {
+    "mean": 4367.34643044433,
+    "p10": 4249.335224538918,
+    "p90": 4488.048386953164,
+    "meets_10pct": 0.00036,
+    "under_cap": 0.9627
+   },
+   "together": {
+    "mean": 4364.933672547299,
+    "p10": 4051.9249848993995,
+    "p90": 4692.824966604682,
+    "meets_10pct": 0.1275,
+    "under_cap": 0.75442
+   }
+  },
+  "1 m2 less glass on the far side and rear": {
+   "kg": 4254,
+   "change": -26,
+   "independent": {
+    "mean": 4364.34643044433,
+    "p10": 4246.335224538918,
+    "p90": 4485.048386953164,
+    "meets_10pct": 0.0005,
+    "under_cap": 0.96542
+   },
+   "together": {
+    "mean": 4361.933672547299,
+    "p10": 4048.9249848993995,
+    "p90": 4689.824966604682,
+    "meets_10pct": 0.13046,
+    "under_cap": 0.75762
+   }
+  },
+  "six panels, dry toilet, 1 m2 less glass and walls 100 mm lower": {
+   "kg": 4181,
+   "change": -99,
+   "independent": {
+    "mean": 4291.34643044433,
+    "p10": 4173.335224538918,
+    "p90": 4412.048386953164,
+    "meets_10pct": 0.00842,
+    "under_cap": 0.99558
+   },
+   "together": {
+    "mean": 4288.933672547299,
+    "p10": 3975.9249848993995,
+    "p90": 4616.824966604682,
+    "meets_10pct": 0.21014,
+    "under_cap": 0.83464
+   }
+  },
+  "truck carries the panels, dry toilet, 1 m2 less glass": {
+   "kg": 4098,
+   "change": -182,
+   "independent": {
+    "mean": 4201.26892433308,
+    "p10": 4083.517102473469,
+    "p90": 4321.800609373138,
+    "meets_10pct": 0.0977,
+    "under_cap": 0.99994
+   },
+   "together": {
+    "mean": 4199.113525473442,
+    "p10": 3895.4657521006916,
+    "p90": 4513.852777578293,
+    "meets_10pct": 0.32666,
+    "under_cap": 0.91456
+   }
+  },
+  "walls 100 mm lower": {
+   "kg": 4263,
+   "change": -17,
+   "independent": {
+    "mean": 4373.34643044433,
+    "p10": 4255.335224538918,
+    "p90": 4494.048386953164,
+    "meets_10pct": 0.00024,
+    "under_cap": 0.9568
+   },
+   "together": {
+    "mean": 4370.933672547299,
+    "p10": 4057.9249848993995,
+    "p90": 4698.824966604682,
+    "meets_10pct": 0.12192,
+    "under_cap": 0.74796
+   }
+  }
+ },
+ "sway": {
+  "as in the shared numbers|planned": {
+   "axle": 5.624224275602261,
+   "kg": 4280.0,
+   "tongue_lb": 1060.4222200000006,
+   "frac": 0.11238317757009353,
+   "height": 1.5200334467354961,
+   "left105": 0.03570166332555991,
+   "left88": 0.007749727428110979
+  },
+  "as in the shared numbers|10% of cargo at the rear wall": {
+   "axle": 5.624224275602261,
+   "kg": 4280.0,
+   "tongue_lb": 1036.837568136913,
+   "frac": 0.10988368437929807,
+   "height": 1.5193269046794213,
+   "left105": 0.0472951227179714,
+   "left88": 0.010011773730245165
+  },
+  "as in the shared numbers|10% of cargo at the front wall": {
+   "axle": 5.624224275602261,
+   "kg": 4280.0,
+   "tongue_lb": 1099.2810178982393,
+   "frac": 0.11650141943827896,
+   "height": 1.5193269046794213,
+   "left105": 0.02809747017335466,
+   "left88": 0.006222347030316608
+  },
+  "as in the shared numbers|cargo at the rear, tongue 10%": {
+   "axle": 5.624224275602261,
+   "kg": 4280.0,
+   "tongue_lb": 943.5773599999997,
+   "frac": 0.09999999999999998,
+   "height": 1.5165330428242823,
+   "left105": 0.1430658307562651,
+   "left88": 0.02582742014833671
+  },
+  "as in the shared numbers|waste tank full": {
+   "axle": 5.624224275602261,
+   "kg": 4360.0,
+   "tongue_lb": 1021.1365260848017,
+   "frac": 0.10623401096279983,
+   "height": 1.5031887963366797,
+   "left105": 0.05742642894469131,
+   "left88": 0.01185460452429545
+  },
+  "the same, planned at 1,090 lb|planned": {
+   "axle": 5.646009837770927,
+   "kg": 4280.0,
+   "tongue_lb": 1089.9999999999995,
+   "frac": 0.11551782039365588,
+   "height": 1.5200334467354961,
+   "left105": 0.026882737102306896,
+   "left88": 0.005894184871225739
+  },
+  "the same, planned at 1,090 lb|10% of cargo at the rear wall": {
+   "axle": 5.646009837770927,
+   "kg": 4280.0,
+   "tongue_lb": 1066.506351325741,
+   "frac": 0.11302797168911949,
+   "height": 1.5193269046794213,
+   "left105": 0.03570923337809225,
+   "left88": 0.007661929467413372
+  },
+  "the same, planned at 1,090 lb|10% of cargo at the front wall": {
+   "axle": 5.646009837770927,
+   "kg": 4280.0,
+   "tongue_lb": 1128.7088582449717,
+   "frac": 0.11962017170960648,
+   "height": 1.5193269046794213,
+   "left105": 0.021117696785025834,
+   "left88": 0.004712685529115169
+  },
+  "the same, planned at 1,090 lb|cargo at the rear, tongue 10%": {
+   "axle": 5.646009837770927,
+   "kg": 4280.0,
+   "tongue_lb": 943.5773599999986,
+   "frac": 0.09999999999999987,
+   "height": 1.5156299692443713,
+   "left105": 0.15308605797183594,
+   "left88": 0.03276768225678782
+  },
+  "the same, planned at 1,090 lb|waste tank full": {
+   "axle": 5.646009837770927,
+   "kg": 4360.0,
+   "tongue_lb": 1051.546428583271,
+   "frac": 0.10939770732746379,
+   "height": 1.5031887963366797,
+   "left105": 0.04314317033486124,
+   "left88": 0.009055228383194835
+  },
+  "at the cap, spread over the floor|planned": {
+   "axle": 5.584845380731063,
+   "kg": 4536.0,
+   "tongue_lb": 1060.422219999998,
+   "frac": 0.10604056437389753,
+   "height": 1.501971594362417,
+   "left105": 0.06696156811473163,
+   "left88": 0.012953079881589879
+  },
+  "at the cap, spread over the floor|10% of cargo at the rear wall": {
+   "axle": 5.584845380731063,
+   "kg": 4536.0,
+   "tongue_lb": 1036.6712721227932,
+   "frac": 0.10366550671307839,
+   "height": 1.5013049276957504,
+   "left105": 0.08348589971043167,
+   "left88": 0.016509489700787486
+  },
+  "at the cap, spread over the floor|10% of cargo at the front wall": {
+   "axle": 5.584845380731063,
+   "kg": 4536.0,
+   "tongue_lb": 1099.5550123265411,
+   "frac": 0.1099537824351271,
+   "height": 1.5013049276957504,
+   "left105": 0.04902368219661093,
+   "left88": 0.010505159199653185
+  },
+  "at the cap, spread over the floor|cargo at the rear, tongue 10%": {
+   "axle": 5.584845380731063,
+   "kg": 4536.0,
+   "tongue_lb": 1000.0156320000009,
+   "frac": 0.10000000000000009,
+   "height": 1.500276038510294,
+   "left105": 0.12622214205939827,
+   "left88": 0.02950378656308565
+  },
+  "at the cap, spread over the floor|waste tank full": {
+   "axle": 5.584845380731063,
+   "kg": 4616.0,
+   "tongue_lb": 1019.6159348117086,
+   "frac": 0.10019292859146067,
+   "height": 1.4863741663838654,
+   "left105": 0.10043913356229596,
+   "left88": 0.019578472705709116
+  },
+  "ground panels in the truck|planned": {
+   "axle": 5.65069611431491,
+   "kg": 4147.0,
+   "tongue_lb": 1060.4222199999995,
+   "frac": 0.11598746081504696,
+   "height": 1.524437702442229,
+   "left105": 0.03288892893276361,
+   "left88": 0.007119467798986255
+  },
+  "ground panels in the truck|10% of cargo at the rear wall": {
+   "axle": 5.65069611431491,
+   "kg": 4147.0,
+   "tongue_lb": 1036.948055249931,
+   "frac": 0.1134198903579563,
+   "height": 1.5237085006095787,
+   "left105": 0.04354320361207855,
+   "left88": 0.009201622770596949
+  },
+  "ground panels in the truck|10% of cargo at the front wall": {
+   "axle": 5.65069611431491,
+   "kg": 4147.0,
+   "tongue_lb": 1099.0989759321315,
+   "frac": 0.12021786888130881,
+   "height": 1.5237085006095787,
+   "left105": 0.025915189192488364,
+   "left88": 0.005719002401844996
+  },
+  "ground panels in the truck|cargo at the rear, tongue 10%": {
+   "axle": 5.65069611431491,
+   "kg": 4147.0,
+   "tongue_lb": 914.2559140000008,
+   "frac": 0.10000000000000009,
+   "height": 1.5198971899536393,
+   "left105": 0.18898274748834035,
+   "left88": 0.03797443399849856
+  },
+  "ground panels in the truck|waste tank full": {
+   "axle": 5.65069611431491,
+   "kg": 4227.0,
+   "tongue_lb": 1022.1468073037103,
+   "frac": 0.10968501163833455,
+   "height": 1.5069796905672874,
+   "left105": 0.05244304501305189,
+   "left88": 0.010822744178810935
+  }
+ }
+}

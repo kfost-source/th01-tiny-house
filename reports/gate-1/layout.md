@@ -1,5 +1,7 @@
 # Floor plan
 
+> 2026-12-24, after this report: the weight study (DEC-016) changed the masses to 4,280 kg, the axle place to 5.62 m and the planned tongue load to 1,060 lb, and moved the battery box and axle mount 50 mm forward. Weights, axle places and sway figures below are the ones before that. See `weight-savings.md`.
+
 **Question:** do the garden, the full-size dosing machine, the tanks and two people fit in 13.8 m², with two ways out and a house that tows well?
 **Answer:** it fits, on paper. Plan B passes every space check, keeps the 6 m² garden and has walkways about 0.72 m wide. In simulation it settles at 88 km/h in every loading the departure check would let through. At 105 km/h it passes only as planned; 10% of the cargo at the rear wall already puts it a hair over the limit. **The weight is the bad news: with items nobody had counted, the likely margin is about 2%, not 9.4%.** The battery now sits beside the way out instead of all across it, and a fire engineer must still judge both ways out. CALCULATED and SIMULATED from ASSUMED places and masses.
 

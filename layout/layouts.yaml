@@ -9,8 +9,8 @@
 
 common: &under                          # beneath the floor, same in every plan
   battery box:       {box: [1950, 3050, 373, 1773, -400, -140], kind: power, kg: {battery: 316}}
-  treated greywater: {box: [3270, 4170, 423, 1723, -290, -140], kind: water, liters: 120, kg: {water_system: 25}}
-  waste tank:        {box: [4640, 5240, 473, 1673, -330, -140], kind: water, liters: 80, kg: {water_system: 15}}
+  treated greywater: {box: [3270, 4170, 423, 1723, -290, -140], kind: water, liters: 120, kg: {water_system: 12}}
+  waste tank:        {box: [4640, 5240, 473, 1673, -330, -140], kind: water, liters: 80, kg: {water_system: 8}}
 
 plans:
   A two-sided garden:
@@ -19,19 +19,19 @@ plans:
     skylight: [2012, 3942, 1051, 2087]
     boxes:
       <<: *under
-      sun bench:        {box: [0, 1400, 0, 600, 0, 450], kind: living, kg: {interior: 45}}
-      power bay:        {box: [0, 1400, 1546, 2146, 0, 450], kind: power, kg: {power_wiring: 90, interior: 25}}
-      table:            {box: [350, 1250, 620, 1526, 700, 740], kind: living, mode: day, soft: true, kg: {interior: 15}}
-      bed:              {box: [0, 1400, 0, 2146, 450, 600], kind: living, mode: night, kg: {interior: 35}}
+      sun bench:        {box: [0, 1400, 0, 600, 0, 450], kind: living, kg: {interior: 43}}
+      power bay:        {box: [0, 1400, 1546, 2146, 0, 450], kind: power, kg: {power_wiring: 74, interior: 10}}
+      table:            {box: [350, 1250, 620, 1526, 700, 740], kind: living, mode: day, soft: true, kg: {interior: 11}}
+      bed:              {box: [0, 1400, 0, 2146, 450, 600], kind: living, mode: night, kg: {interior: 24}}
       vine cabinet:     {box: [1420, 2750, 0, 450, 0, 2360], kind: garden, kg: {garden_doser: 40}, front: [far, 600]}
       dosing machine:   {box: [2780, 3777, 10, 620, 100, 1180], kind: dosing, kg: {garden_doser: 162.5}, front: [far, 700]}
-      kitchen:          {box: [3800, 5440, 0, 600, 0, 900], kind: living, kg: {interior: 140, water_system: 45}, front: [far, 700]}
+      kitchen:          {box: [3800, 5440, 0, 600, 0, 900], kind: living, kg: {interior: 115, water_system: 40}, front: [far, 700]}
       stacked shelves:  {box: [1420, 2420, 1606, 2146, 100, 2140], tiers: 5, kind: garden, kg: {garden_doser: 50}, front: [sun, 600]}
-      garden tanks:     {box: [2460, 3300, 1366, 2126, 0, 490], kind: water, liters: 155, kg: {water_system: 55}}
-      drinking water:   {box: [3340, 4300, 1386, 2026, 100, 500], kind: water, liters: 200, kg: {water_system: 20}}
+      garden tanks:     {box: [2460, 3300, 1366, 2126, 0, 490], kind: water, liters: 155, kg: {water_system: 25}}
+      drinking water:   {box: [3340, 4300, 1386, 2026, 100, 500], kind: water, liters: 200, kg: {water_system: 19}}
       root trays:       {box: [2440, 4320, 1346, 2146, 500, 1500], kind: garden, kg: {garden_doser: 50}, front: [sun, 600]}
-      mushrooms:        {box: [4340, 4580, 1546, 2146, 0, 2300], kind: garden, kg: {garden_doser: 15.5, interior: 10}, front: [sun, 600]}
-      climate units:    {box: [4600, 5440, 0, 2146, 2110, 2440], kind: climate, kg: {climate: 75}}
+      mushrooms:        {box: [4340, 4580, 1546, 2146, 0, 2300], kind: garden, kg: {garden_doser: 15.5, interior: 8}, front: [sun, 600]}
+      climate units:    {box: [4600, 5440, 0, 2146, 2110, 2440], kind: climate, kg: {climate: 65}}
     vines: [1420, 2750, 300, 850, 2350]
     trays: [2440, 4320, 1346, 2146]
     door: [4600, 5360]
@@ -49,27 +49,27 @@ plans:
     skylight: [2012, 3942, 59, 1095]
     boxes:
       <<: *under
-      battery box:      {box: [1320, 2980, 350, 880, -520, -140], kind: power, kg: {battery: 316}}     # packs two high, beside the walkway, DEC-014
-      cleaning, mushrooms: {box: [980, 1460, 0, 550, 0, 2100], kind: garden, kg: {garden_doser: 15.5, interior: 10}, front: [far, 600]}
-      desk:             {box: [1480, 1980, 0, 550, 700, 740], kind: living, kg: {interior: 10}, front: [far, 600]}
-      garden tanks:     {box: [2060, 2610, 20, 780, 0, 490], kind: water, liters: 155, kg: {water_system: 55}}
-      water treatment:  {box: [2630, 2940, 240, 780, 0, 490], kind: water, kg: {water_system: 30}}
-      water heater:     {box: [1780, 2180, 1726, 2126, 100, 600], kind: water, inside: kitchen}      # its mass is in the kitchen's 45 kg
-      drinking water:   {box: [2960, 3920, 80, 720, 100, 500], kind: water, liters: 200, kg: {water_system: 20}}
+      battery box:      {box: [1270, 2930, 350, 880, -520, -140], kind: power, kg: {battery: 316}}     # packs two high, beside the walkway, DEC-014
+      cleaning, mushrooms: {box: [980, 1460, 0, 550, 0, 2100], kind: garden, kg: {garden_doser: 15.5, interior: 8}, front: [far, 600]}
+      desk:             {box: [1480, 1980, 0, 550, 700, 740], kind: living, kg: {interior: 5}, front: [far, 600]}
+      garden tanks:     {box: [2060, 2610, 20, 780, 0, 490], kind: water, liters: 155, kg: {water_system: 25}}
+      water treatment:  {box: [2630, 2940, 240, 780, 0, 490], kind: water, kg: {water_system: 48}}
+      water heater:     {box: [1780, 2180, 1726, 2126, 100, 600], kind: water, inside: kitchen}      # its mass is in the kitchen's 40 kg
+      drinking water:   {box: [2960, 3920, 80, 720, 100, 500], kind: water, liters: 200, kg: {water_system: 19}}
       root trays, vines above: {box: [1990, 3970, 0, 800, 500, 2440], kind: garden, kg: {garden_doser: 90}, front: [far, 600]}
       stacked shelves:  {box: [3975, 4975, 0, 540, 100, 2140], tiers: 5, kind: garden, kg: {garden_doser: 50}, front: [far, 600]}
-      kitchen:          {box: [1760, 2980, 1546, 2146, 0, 900], kind: living, kg: {interior: 85, water_system: 45}, front: [sun, 700]}
-      fridge, pantry:   {box: [4535, 4985, 1546, 2146, 0, 2300], kind: living, kg: {interior: 45}, front: [sun, 600]}
+      kitchen:          {box: [1760, 2980, 1546, 2146, 0, 900], kind: living, kg: {interior: 68, water_system: 40}, front: [sun, 700]}
+      fridge, pantry:   {box: [4535, 4985, 1546, 2146, 0, 2300], kind: living, kg: {interior: 47}, front: [sun, 600]}
       side wall 1:      {box: [3465, 3495, 1526, 2146, 0, 2100], kind: wall}
       dosing machine:   {box: [3500, 4497, 1526, 2136, 110, 1190], kind: dosing, kg: {garden_doser: 162.5}, front: [sun, 700]}
       side wall 2:      {box: [4500, 4530, 1526, 2146, 0, 2100], kind: wall}
-      power bay:        {box: [3000, 3450, 1546, 2146, 110, 2000], kind: power, kg: {power_wiring: 90, interior: 10}}      # opened from outside only
-      sun bench:        {box: [5026, 6426, 0, 600, 0, 450], kind: living, kg: {interior: 35}}
-      far bench:        {box: [5026, 6426, 1546, 2146, 0, 450], kind: living, kg: {interior: 25}}
-      table:            {box: [5176, 6076, 620, 1526, 700, 740], kind: living, mode: day, soft: true, kg: {interior: 15}}
-      bed:              {box: [5026, 6426, 0, 2146, 450, 600], kind: living, mode: night, kg: {interior: 35}}
-      climate units:    {box: [980, 1460, 0, 2146, 2110, 2440], kind: climate, kg: {climate: 45}}
-      climate units 2:  {box: [1465, 1755, 560, 2146, 2110, 2440], kind: climate, kg: {climate: 30}}
+      power bay:        {box: [3000, 3450, 1546, 2146, 110, 2000], kind: power, kg: {power_wiring: 74, interior: 10}}      # opened from outside only
+      sun bench:        {box: [5026, 6426, 0, 600, 0, 450], kind: living, kg: {interior: 15}}
+      far bench:        {box: [5026, 6426, 1546, 2146, 0, 450], kind: living, kg: {interior: 23}}
+      table:            {box: [5176, 6076, 620, 1526, 700, 740], kind: living, mode: day, soft: true, kg: {interior: 11}}
+      bed:              {box: [5026, 6426, 0, 2146, 450, 600], kind: living, mode: night, kg: {interior: 24}}
+      climate units:    {box: [980, 1460, 0, 2146, 2110, 2440], kind: climate, kg: {climate: 41}}
+      climate units 2:  {box: [1465, 1755, 560, 2146, 2110, 2440], kind: climate, kg: {climate: 24}}
     vines: [1995, 3965, 180, 1300, 2360]
     trays: [1992, 3968, 0, 760]
     door: [980, 1740]
@@ -86,21 +86,21 @@ plans:
     skylight: [2012, 3942, 59, 1095]    # the roof plan R1 mirrored: same five panels, same skylight
     boxes:
       <<: *under
-      sun bench:        {box: [0, 1400, 0, 600, 0, 450], kind: living, kg: {interior: 45}}
-      power bay:        {box: [0, 1400, 1546, 2146, 0, 450], kind: power, kg: {power_wiring: 90, interior: 25}}
-      table:            {box: [350, 1250, 620, 1526, 700, 740], kind: living, mode: day, soft: true, kg: {interior: 15}}
-      bed:              {box: [0, 1400, 0, 2146, 450, 600], kind: living, mode: night, kg: {interior: 35}}
-      desk:             {box: [1420, 1980, 0, 550, 700, 740], kind: living, kg: {interior: 10}, front: [far, 600]}
-      garden tanks:     {box: [2080, 2920, 20, 780, 0, 490], kind: water, liters: 155, kg: {water_system: 55}}
-      drinking water:   {box: [2960, 3920, 80, 720, 100, 500], kind: water, liters: 200, kg: {water_system: 20}}
+      sun bench:        {box: [0, 1400, 0, 600, 0, 450], kind: living, kg: {interior: 38}}
+      power bay:        {box: [0, 1400, 1546, 2146, 0, 450], kind: power, kg: {power_wiring: 74, interior: 10}}
+      table:            {box: [350, 1250, 620, 1526, 700, 740], kind: living, mode: day, soft: true, kg: {interior: 11}}
+      bed:              {box: [0, 1400, 0, 2146, 450, 600], kind: living, mode: night, kg: {interior: 24}}
+      desk:             {box: [1420, 1980, 0, 550, 700, 740], kind: living, kg: {interior: 5}, front: [far, 600]}
+      garden tanks:     {box: [2080, 2920, 20, 780, 0, 490], kind: water, liters: 155, kg: {water_system: 25}}
+      drinking water:   {box: [2960, 3920, 80, 720, 100, 500], kind: water, liters: 200, kg: {water_system: 19}}
       root trays, vines above: {box: [1990, 3970, 0, 800, 500, 2440], kind: garden, kg: {garden_doser: 90}, front: [far, 600]}
       stacked shelves:  {box: [3975, 4975, 0, 540, 100, 2140], tiers: 5, kind: garden, kg: {garden_doser: 50}, front: [far, 600]}
-      cleaning, mushrooms: {box: [4980, 5440, 0, 550, 0, 2100], kind: garden, kg: {garden_doser: 15.5, interior: 10}, front: [far, 600]}
-      kitchen:          {box: [1420, 3080, 1546, 2146, 0, 900], kind: living, kg: {interior: 85, water_system: 45}, front: [sun, 700]}
+      cleaning, mushrooms: {box: [4980, 5440, 0, 550, 0, 2100], kind: garden, kg: {garden_doser: 15.5, interior: 8}, front: [far, 600]}
+      kitchen:          {box: [1420, 3080, 1546, 2146, 0, 900], kind: living, kg: {interior: 68, water_system: 40}, front: [sun, 700]}
       dosing machine:   {box: [3103, 4100, 1526, 2136, 100, 1180], kind: dosing, kg: {garden_doser: 162.5}, front: [sun, 700]}
-      fridge, pantry:   {box: [4120, 4650, 1546, 2146, 0, 2300], kind: living, kg: {interior: 45}, front: [sun, 600]}
-      climate units:    {box: [4980, 5440, 0, 2146, 2110, 2440], kind: climate, kg: {climate: 45}}
-      climate units 2:  {box: [4660, 4975, 560, 2146, 2110, 2440], kind: climate, kg: {climate: 30}}
+      fridge, pantry:   {box: [4120, 4650, 1546, 2146, 0, 2300], kind: living, kg: {interior: 47}, front: [sun, 600]}
+      climate units:    {box: [4980, 5440, 0, 2146, 2110, 2440], kind: climate, kg: {climate: 41}}
+      climate units 2:  {box: [4660, 4975, 560, 2146, 2110, 2440], kind: climate, kg: {climate: 24}}
     vines: [1995, 3965, 180, 1300, 2360]
     trays: [1992, 3968, 0, 760]
     door: [4670, 5430]                  # 95 mm behind the wheel space
@@ -115,27 +115,31 @@ plans:
 bath:
   length: 936                           # clear, between the partition and the end wall
   partition: 30
+  partition_kg: 22                      # with the sliding door, interior line
   door: [890, 1540]                     # y range of the sliding door. The shower keeps 0.8 m clear inside 40 mm pod walls
-  shower:        {box: [0, 936, 0, 880, 0, 2050], kind: bath, kg: {bathroom: 60}}
+  shower:        {box: [0, 936, 0, 880, 0, 2050], kind: bath, kg: {bathroom: 53}}
   toilet:        {box: [250, 700, 1546, 2146, 0, 800], kind: bath, kg: {bathroom: 25}}
-  catch tank:    {box: [710, 936, 1560, 2146, 100, 500], kind: water, liters: 25}        # under the basin, water caught from the air
-  basin:         {box: [710, 936, 1560, 2146, 800, 950], kind: bath, kg: {bathroom: 25}}
+  catch tank:    {box: [710, 936, 1560, 2146, 100, 500], kind: water, liters: 25, kg: {water_system: 4}}        # under the basin, water caught from the air
+  basin:         {box: [710, 936, 1560, 2146, 800, 950], kind: bath, kg: {bathroom: 14}}
 
 # Masses with no box of their own: [kg, x, z, spread over mm].  x "axle" and "body" as in sim/towing.
 spread:
   chassis frame:    {line: chassis, kg: 394, ball_x: 4.15, z: 0.55, len: 7.8}     # bolted aluminium, DEC-015, chassis/mass.json; centre from the 3D model plus coupler and jacks
   running gear:     {line: chassis, kg: 322, ball_x: axle, z: 0.40, len: 0.9}
-  shell:            {line: shell, kg: 956, ball_x: 5.15, z: 2.05, len: box}
-  glass and door:   {line: windows_doors, kg: 280, ball_x: 4.90, z: 2.40, len: box}
+  shell:            {line: shell, kg: 930, ball_x: 5.15, z: 2.08, len: box}                # the script takes the openings out of this centre
   roof panels:      {line: solar, kg: 70, ball_x: 5.15, z: 3.45, len: 6.2}
-  ground panels:    {line: solar, kg: 130, ball_x: 4.95, z: 1.45, len: 2.05}     # stacked on edge in the aisle for the road
-  wiring:           {line: power_wiring, kg: 50, ball_x: 4.90, z: 1.80, len: 6.0}
-  outdoor unit:     {line: climate, kg: 35, ball_x: 1.55, z: 1.10, len: 0.8}      # on the tongue
-  ducts:            {line: climate, kg: 40, ball_x: 6.00, z: 2.80, len: 3.5}
-  finishes:         {line: interior, kg: 110, ball_x: 5.15, z: 1.60, len: 6.4}
-  water treatment:  {line: water_system, kg: 30, ball_x: 5.50, z: 0.65, len: 1.5}     # not used where a plan has a box for it
-  controls:         {line: automation, kg: 45, ball_x: 4.30, z: 1.80, len: 4.0}
+  ground panels:    {line: solar, kg: 110, ball_x: 4.95, z: 1.45, len: 2.05}     # stacked on edge in the aisle for the road
+  wiring:           {line: power_wiring, kg: 42, ball_x: 4.90, z: 1.80, len: 6.0}
+  outdoor unit:     {line: climate, kg: 40, ball_x: 1.55, z: 1.10, len: 0.8}      # on the tongue
+  ducts:            {line: climate, kg: 27, ball_x: 6.00, z: 2.80, len: 3.5}
+  entry steps:      {line: interior, kg: 12, ball_x: door, z: 1.00, len: 0.8}            # stowed inside the door for the road
+  finishes:         {line: interior, kg: 81, ball_x: 5.15, z: 1.60, len: 6.4}
+  water treatment:  {line: water_system, kg: 48, ball_x: 5.50, z: 0.65, len: 1.5}     # not used where a plan has a box for it
+  controls:         {line: automation, kg: 35, ball_x: 4.30, z: 1.80, len: 4.0}
   alarms:           {line: safety, kg: 25, ball_x: 5.15, z: 1.80, len: 6.0}
+# The small_items line is spread as listed in uncounted.csv.
+travel_water: {drinking water: 30, garden tanks: 25}     # L on the road, DEC-016
+openings_kg: {windows: 265, skylight: 48, door: 28}      # windows_doors line, placed by the openings of each plan; windows with locks, shutters and shades, by area
 cargo:                                  # kg by box, 270 in all
   A two-sided garden: {sun bench: 80, kitchen: 110, mushrooms: 20, table: 60}
   B front bath: {sun bench: 50, far bench: 40, kitchen: 100, "fridge, pantry": 60, "cleaning, mushrooms": 20}
@@ -149,7 +153,7 @@ wheel:                                  # tyre space, ASSUMED ST225/75R15 on two
 under_floor:                            # space the frame and running gear need; ASSUMED until the chassis is drawn
   rails_inside: 1500                    # clear width between the frame rails
   rail_gap: 25                          # from a rail to any box, for flanges and brackets
-  adjust: [60, 240]                     # how far the axles can be moved forward and back, mm, DEC-012
+  adjust: [90, 210]                     # how far the axles can be moved forward and back from layout.axle_x, mm: 5.53 to 5.83 m behind the ball, DEC-016
   gap: 900                              # between the two axles
   tube: 80                              # axle tube, square or round
   tube_ahead: 150                       # a torsion axle carries its tube up to this far ahead of the wheel centre; a leaf-sprung one carries it at 0

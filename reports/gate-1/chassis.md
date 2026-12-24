@@ -1,5 +1,7 @@
 # Chassis
 
+> 2026-12-24, after this report: the weight study (DEC-016) changed the masses to 4,280 kg, the axle place to 5.62 m and the planned tongue load to 1,060 lb, and moved the battery box and axle mount 50 mm forward. Weights, axle places and sway figures below are the ones before that. See `weight-savings.md`.
+
 **Question:** what does the frame weigh when it is sized for the full 4,536 kg, and does it fit around the floor plan? (SYS-001, VT-02, part of VT-03)
 **Answer:** the likely chassis weight is **716 kg, 86 kg over its old budget**. A bolted aluminium frame is about 394 kg with tongue, coupler and jacks, close to the old 382. A usual welded steel one would be about 671 kg. The guess that was wrong is the axles, brakes and wheels: 322 kg, not 248, even with the spare wheel in the truck. The frame fits around the battery and tanks for every axle place. In the models it carries the brief's road loads **away from the joints. The joints, above all at the axle brackets, are not shown to be strong enough or to last.** CALCULATED and SIMULATED from ASSUMED sections and places. Concept only; no licensed trailer engineer has seen it.
 

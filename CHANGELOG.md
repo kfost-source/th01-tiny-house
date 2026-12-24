@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Weight study applied (DEC-016), `params/th01.yaml` revision 6: likely weight 4,518 to 4,280 kg, margin 5.6%. The 21 small items are now a budget line. Planned tongue load 1,060 lb, axles at 5.62 m. Windows and door are weighed where they are drawn. Battery box, axle mount and one outrigger 50 mm forward.
 - Chassis sized and drawn (DEC-015): `chassis/`, `cad/chassis/chassis.step`, `reports/gate-1/chassis.md`. Chassis line 630 to 716 kg, `params/th01.yaml` revision 5. Likely margin 0.4%. Joints and axle mount are not shown.
 - Battery moved beside the walkway and inverter bay to mid-house (DEC-014). 21 uncounted weight items estimated: likely margin 2.3%. Axle range, battery pack fit and wheel covers are now checked.
 - Floor plan B, front bath (DEC-013): `layout/`, 3D space model, sway and daylight rerun with real places, `params/th01.yaml` revision 4. `sim/towing/dosing_machine.py` runs on the live numbers again.
