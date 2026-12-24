@@ -59,10 +59,10 @@ STATUS: Draft
 OWNER_ROLE: Industrial design
 TITLE: Set-up time
 STATEMENT: One person shall go from parked to Home mode in 20 minutes or less.
-PASS_LIMIT: One adult, alone, three runs on three days, each 20 minutes or less. The clock starts with the truck stopped and ends when every line of the Arrival checklist is ticked: levelled, on its jacks, eight ground panels out and held down, water and power on, leak check passed. Dry daylight, firm ground, slope 3% or less.
+PASS_LIMIT: One adult, alone, three runs on three days, each 20 minutes or less. The clock starts with the truck stopped and ends when people may go in: parked, supported and level, power on, fresh air running, alarms tested, and anchors set if SAF-17 asks for them. A second list is finished before anyone sleeps there: tanks filled, leak check, hot water safe, ground panels out and held down, ladders, and every check left. No safety check is dropped to meet the 20 minutes; if it does not fit, this requirement is missed and we say so. Dry daylight, firm ground, slope 3% or less.
 PROOF: VT-20 walkthrough, then a timed trial.
 BASIS: SOURCED, owner's brief for the time. Site, runs and end point ASSUMED.
-STANDING: Not studied. Eight ground panels with anchors (DEC-006) are the hard part.
+STANDING: Not studied. Anchors and alarm tests are the hard part; no time for them is known. The ground panels moved to the second list.
 
 [REQUIREMENT]
 UID: SYS-003
