@@ -8,7 +8,7 @@ import json, os, re, subprocess, tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import numpy as np
-from frame_loads import C, G, HERE, K, LB, axle_place, blocks, lines, X
+from frame_loads import C, G, HERE, K, TONGUE, axle_place, blocks, lines, places, X
 F = C["frame"]; S = F["sections"]; W = C["wheel"]; E = C["materials"]["aluminium"]["E"]; ES = C["materials"]["steel"]["E"]; GAP = K.C["under_floor"]["gap"]
 
 
@@ -19,9 +19,9 @@ def grid(points, h):
     return np.array(g)
 
 
-def run(h=20, floor=True, tube_I=1.2e6, plate=F["slide"]["t"], shift=0.0, front=0.5, g=3.0, keep=None, cross_n=1, cleat=F["cleat"]["t"]):
+def run(h=20, floor=True, tube_I=1.2e6, plate=F["slide"]["t"], place=None, front=0.5, g=3.0, keep=None, cross_n=1, cleat=F["cleat"]["t"]):
     r = F["rail"]; c10, c5, c8 = S["C10"], S["C5"], S["C8"]; top = F["top"]; zt, zb = top - c10["tf"] / 2, top - c10["d"] + c10["tf"] / 2; y0 = r["inside"] + c10["tw"] / 2; y1 = r["inside"] + c10["b"]
-    zc = top - c5["d"] + c5["tf"] / 2; bl, rm = blocks(); T = 1090 / LB; ax = axle_place(bl, rm, T); mt = sum(b[0] for b in bl); sm = sum(b[0] * (b[1] + b[2]) / 2 for b in bl); ax += shift; T = mt - sm / (ax + (0.5 - front) * GAP)      # front: share of the front axle
+    zc = top - c5["d"] + c5["tf"] / 2; bl, rm = blocks(); T = TONGUE; ax = axle_place(bl, rm, T); mt = sum(b[0] for b in bl); sm = sum(b[0] * (b[1] + b[2]) / 2 for b in bl); ax = ax if place is None else places(ax)[place]; T = mt - sm / (ax + (0.5 - front) * GAP)      # front: share of the front axle
     brk = [ax + a - W["arm"] for a in (-GAP / 2, GAP / 2)]; hl = 75; l = F["leg"]; fr = F["cross"]["front"]["x"]; cx = [q["x"] for q in F["cross"].values()]
     pl = F["slide"]["x"] if plate else []
     cl = [[x - 60, x + 60] for x in cx] + [[b - 140, b + 140] for b in brk] if cleat else []; cl = [[max(a, r["x"][0]), min(b, r["x"][1])] for a, b in cl]      # angle or plate bolted to the web at every cross-member and axle bracket
@@ -96,6 +96,6 @@ def run(h=20, floor=True, tube_I=1.2e6, plate=F["slide"]["t"], shift=0.0, front=
 
 
 if __name__ == "__main__":
-    cases = (("floor holds the top flange, 40 mm mesh", dict(h=40)), ("the same, 20 mm mesh", dict(h=20)), ("the same, 13 mm mesh", dict(h=13)), ("floor gives no sideways hold", dict(floor=False)), ("front axle carries 60%", dict(front=.6)), ("front axle carries 40%", dict(front=.4)), ("axle tube half as stiff, front axle 60%", dict(front=.6, tube_I=6e5)), ("no slide plate", dict(plate=0)), ("no plates on the web", dict(cleat=0)), ("stiffer axle tube, 2.8e6 mm4", dict(tube_I=2.8e6)), ("axles 50 mm forward", dict(shift=-50)), ("axles 50 mm back", dict(shift=50)))
+    cases = (("floor holds the top flange, 40 mm mesh", dict(h=40)), ("the same, 20 mm mesh", dict(h=20)), ("the same, 13 mm mesh", dict(h=13)), ("floor gives no sideways hold", dict(floor=False)), ("front axle carries 60%", dict(front=.6)), ("front axle carries 40%", dict(front=.4)), ("axle tube half as stiff, front axle 60%", dict(front=.6, tube_I=6e5)), ("no slide plate", dict(plate=0)), ("no plates on the web", dict(cleat=0)), ("stiffer axle tube, 2.8e6 mm4", dict(tube_I=2.8e6)), ("no plates on the web, front axle 60%", dict(cleat=0, front=.6)), ("front axle 60%, 13 mm mesh", dict(front=.6, h=13)), ("mount at its front end", dict(place=1)), ("mount at its rear end", dict(place=2)), ("mount at its front end, front axle 60%", dict(place=1, front=.6)), ("mount at its rear end, front axle 60%", dict(place=2, front=.6)), ("mount at its rear end, front axle 40%", dict(place=2, front=.4)))
     with ThreadPoolExecutor(4) as ex: out = [n + "\n   " + json.dumps(r) for (n, _), r in zip(cases, ex.map(lambda c: run(**c[1]), cases))]
     print("\n".join(out)); (HERE / "rail_shell.txt").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")

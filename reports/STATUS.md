@@ -26,7 +26,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 6
 ## Next
 
 1. **Owner: may the truck carry the ground panels (133 kg)?** Until then they ride in the house. The last 50 to 65 kg would still be missing, and the chassis has nothing left to give: see the options in `reports/gate-1/weight-savings.md`.
-2. Chassis: corrections from its second review, the axle mount and the joints, then a trailer engineer's review (contact needs the owner's yes). Rerun heat, moisture and crops with this floor plan.
+2. Chassis: design the axle mount, web plates and joints, then a trailer engineer's review (contact needs the owner's yes). Rerun heat, moisture and crops with this floor plan.
 3. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
 
 ## Weight savings (2026-12-24)
@@ -41,13 +41,14 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 6
 
 ## Chassis (2026-12-24)
 
-- **Result:** bolted aluminium frame, 394 kg with tongue, coupler and jacks; axles, brakes and wheels 322 kg; 716 kg in all, range 613 to 895. Steel would be 170 to 280 kg heavier. The spare wheel rides in the truck.
+- **Result:** bolted aluminium frame, 394 kg with tongue, coupler and jacks; axles, brakes and wheels 322 kg; 716 kg in all, range 613 to 895. Steel would be 140 to 250 kg heavier. The spare wheel rides in the truck.
 - **Fits:** no clash with battery, tanks, floor or wheel covers over the whole axle range. Lowest part 305 mm above the road.
-- **Strength:** passes the brief's 3 g, braking, side and raised-wheel loads in the models, away from the joints.
+- **Strength:** passes the brief's 3 g in both models, away from the joints, for the whole reach of the axle mount. Braking, side and raised-wheel loads pass in the simple model only. **Fails** if the axle tube is half as stiff as assumed or the web plates are not firmly fixed.
+- **Tyres:** load range E is a must; the heaviest one may carry about 2,680 of 2,830 lb.
 - **Not shown:** joint edges, the axle mount, fatigue on roads rougher than 0.20 g rms, vibration modes. The rail depends on a stiff axle tube.
 - **Towing:** the axles must be set after weighing. At the cap the drawn place gives 1,112 lb on the hitch, over the 1,100 lb limit.
 - **Files:** `reports/gate-1/chassis.md`, `decisions/DEC-015.md`, `chassis/`, `cad/chassis/chassis.step`, `sim/towing/chassis_sway.py`, `tests/test_chassis.py`.
-- **Checked:** by a separate reviewer, 12 findings, acted on or stated. The corrected version was not reviewed again.
+- **Checked:** by a separate reviewer twice, 12 and 10 findings, acted on or stated. Rerun on revision 6 of the shared numbers.
 
 ## Floor plan (2026-12-24)
 
