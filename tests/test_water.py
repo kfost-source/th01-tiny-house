@@ -15,7 +15,7 @@ def test_no_pipe_joins_two_kinds_of_water():
     assert C.mixed(C.load()) == []
 
 
-@pytest.mark.parametrize("i", [i for i, l in enumerate(C.load()["links"]) if len(l) > 2 and l[2].get("gap") and C.load()["nodes"][l[0]]["kind"] != C.load()["nodes"][l[1]]["kind"]])
+@pytest.mark.parametrize("i", [i for i, l in enumerate(C.load()["links"]) if len(l) > 2 and l[2].get("gap")  and C.load()["nodes"][l[0]]["kind"] != C.load()["nodes"][l[1]]["kind"]])
 def test_closing_any_gap_with_a_pipe_is_caught(i):
     d = C.load(); d["links"][i][2]["gap"] = False; assert C.mixed(d)
 
@@ -29,6 +29,10 @@ def test_network_agrees_with_a_hand_sum():
 def test_one_tap_at_a_time_gets_its_flow_and_the_leak_rule_holds():
     n = R["network"]; assert all(v["l_min"] >= v["wanted"] for k, r in n.items() if " + " not in k for v in r["taps"].values())
     assert R["leak"]["isolated_after_s"] <= 60
+
+
+def test_heating_the_tank_stays_under_the_relief_and_frost_valves():
+    assert R["hot"]["pressure_after_heating_bar"] < 4.0 < 4.5
 
 
 def test_heat_by_hand():

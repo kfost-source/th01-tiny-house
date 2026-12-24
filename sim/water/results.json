@@ -226,22 +226,29 @@
   },
   "ordinary_shower_kwh_day": 1.791,
   "loop_pump_w": 69.333,
-  "two_heatings_a_day_kwh": {
-   "tank_in_warm_room": 1.76,
-   "just_filled": 2.178
+  "tank_after_hours_c": {
+   "6": 49.641,
+   "12": 42.034
+  },
+  "heating_grows_l": 0.253,
+  "pressure_after_heating_bar": 3.045,
+  "loop_rise_k": {
+   "8": 3.046,
+   "4": 6.092,
+   "2": 12.183
   },
   "budget_kwh": 0.9
  },
  "leak": {
-  "store_l": 0.642,
-  "seconds_from_full_to_pump_start": 77.064,
+  "store_l": 1.606,
+  "seconds_from_full_to_pump_start": 192.661,
   "drop_in_sense_time_bar": [
-   0.243,
-   0.105
+   0.101,
+   0.043
   ],
   "isolated_after_s": 38,
-  "spilled_l": 0.959,
-  "burst_spill_l": 3.091
+  "spilled_l": 1.922,
+  "burst_spill_l": 4.054
  },
  "frost": {
   "-5": {
@@ -267,20 +274,19 @@
  },
  "tanks": {
   "use": {
-   "sealed": 60.368,
-   "vented": 65.902,
+   "sealed": 63.225,
+   "vented": 68.759,
    "sum_of_shared_numbers": 59.5,
    "grey": 32.0,
-   "waste": 22.0
+   "waste": 24.857
   },
   "rows": [
    {
     "fresh": 200,
     "grey": 120,
     "waste": 80,
-    "days_shut": 3.313,
-    "days_open": 3.035,
-    "days_with_nutrient_dump": 3.218,
+    "days_shut": 3.163,
+    "days_open": 2.909,
     "road_empty_extra_kg": 0.0,
     "road_kg": 5007.0,
     "margin_pct": 11.693,
@@ -293,9 +299,8 @@
     "fresh": 260,
     "grey": 150,
     "waste": 105,
-    "days_shut": 4.307,
-    "days_open": 3.945,
-    "days_with_nutrient_dump": 4.224,
+    "days_shut": 4.112,
+    "days_open": 3.781,
     "road_empty_extra_kg": 14.455,
     "road_kg": 5021.455,
     "margin_pct": 11.438,
@@ -308,9 +313,8 @@
     "fresh": 300,
     "grey": 175,
     "waste": 120,
-    "days_shut": 4.97,
-    "days_open": 4.552,
-    "days_with_nutrient_dump": 4.828,
+    "days_shut": 4.745,
+    "days_open": 4.363,
     "road_empty_extra_kg": 24.615,
     "road_kg": 5031.615,
     "margin_pct": 11.259,
@@ -323,9 +327,8 @@
     "fresh": 400,
     "grey": 230,
     "waste": 155,
-    "days_shut": 6.626,
-    "days_open": 6.07,
-    "days_with_nutrient_dump": 6.236,
+    "days_shut": 6.236,
+    "days_open": 5.817,
     "road_empty_extra_kg": 48.445,
     "road_kg": 5055.445,
     "margin_pct": 10.839,
@@ -338,9 +341,8 @@
     "fresh": 500,
     "grey": 285,
     "waste": 190,
-    "days_shut": 8.283,
-    "days_open": 7.587,
-    "days_with_nutrient_dump": 7.644,
+    "days_shut": 7.644,
+    "days_open": 7.272,
     "road_empty_extra_kg": 72.275,
     "road_kg": 5079.275,
     "margin_pct": 10.418,
@@ -351,13 +353,13 @@
    }
   ],
   "per_extra_day": {
-   "tank_l": 114.368,
-   "road_kg": 14.334
+   "tank_l": 120.082,
+   "road_kg": 15.059
   },
   "reuse_plant": {
-   "days_gained": 0.299,
+   "days_gained": 0.272,
    "kg": 25,
-   "kg_per_day_gained": 83.561
+   "kg_per_day_gained": 92.032
   }
  },
  "garden": {

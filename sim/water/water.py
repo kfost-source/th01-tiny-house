@@ -53,7 +53,9 @@ def hot():
     o["loop_heater_w"] = {k: S["loop_l_min"] / 60 * 4186 * k for k in S["drop_k"]}
     o["ordinary_shower_kwh_day"] = 2 * 35 * (40 - 18) * CP
     q = S["loop_l_min"] / 6e4; o["loop_pump_w"] = q * S["loop_bar"] * 1e5 / S["pump_efficiency"]
-    o["two_heatings_a_day_kwh"] = {k: o[k]["day_kwh"] - .5 * o[k]["standing_kwh"] for k in I["cold_c"]}     # heater off between two daily uses, half the standing loss, ASSUMED
+    ua = H["standby_w"] / (H["hold_c"] - 21); c = H["volume_l"] * 4186; o["tank_after_hours_c"] = {h: 21 + (H["hold_c"] - 21) * math.exp(-ua * h * 3600 / c) for h in (6, 12)}     # heater off, no water drawn
+    a = I["pressure_tank"]; gas = a["volume_l"] * (a["precharge_bar"] + 1.013) / (a["cut_out_bar"] + 1.013); grow = H["volume_l"] * (999.8 - 983.2) / 983.2; o["heating_grows_l"] = grow; o["pressure_after_heating_bar"] = (a["cut_out_bar"] + 1.013) * gas / (gas - grow) - 1.013
+    o["loop_rise_k"] = {q: 1700 / (q / 60 * 4186) for q in (8, 4, 2)}
     o["budget_kwh"] = P["energy_full"]["hot_water"]["value"]
     return o
 
@@ -81,10 +83,10 @@ def frost():
 
 def tanks():
     sealed = W["shower"] + W["sinks"] + W["drinking"] + W["plants_net"] + W["toilet"] + W["cleaning"]; m = json.loads((ROOT / "sim/moisture/results.json").read_text(encoding="utf-8"))["tanks"]
-    fresh = m["fresh_l_day"]; grey = m["shower_and_basin_l_day"]; waste = m["kitchen_toilet_rinse_l_day"]; k = I["tank_kg_per_l"]; extra = I["old_nutrient_l_week"] / 7; rows = []; a = I["tanks"][0]; h = I["house"]
+    extra = I["old_nutrient_l_week"] / 7; fresh = {k: v + extra for k, v in m["fresh_l_day"].items()}; grey = m["shower_and_basin_l_day"]; waste = m["kitchen_toilet_rinse_l_day"] + extra; k = I["tank_kg_per_l"]; rows = []; a = I["tanks"][0]; h = I["house"]
     for f, g, w in I["tanks"]:
         kg = (f + g + w - sum(a)) * (k["shell"] + k["straps"]) + (g + w - a[1] - a[2]) * k["frost_cover"]; days = [min(f / fresh["sealed"], g / grey, w / waste), min(f / fresh["vented"], g / grey, w / waste)]
-        rows.append(dict(fresh=f, grey=g, waste=w, days_shut=days[0], days_open=days[1], days_with_nutrient_dump=min(days[0], w / (waste + extra)), road_empty_extra_kg=kg, road_kg=h["provisional_kg"] + kg, margin_pct=100 * (1 - (h["provisional_kg"] + kg) / h["cap_kg"]),
+        rows.append(dict(fresh=f, grey=g, waste=w, days_shut=days[0], days_open=days[1], road_empty_extra_kg=kg, road_kg=h["provisional_kg"] + kg, margin_pct=100 * (1 - (h["provisional_kg"] + kg) / h["cap_kg"]),
              road_with_drinking_tank_full_kg=h["provisional_kg"] + kg + f - 30, parked_extra_kg=kg + f - a[0], parked_all_tanks_full_kg=h["provisional_kg"] + kg - 55 + f + g + w + W["garden_water"] + W["tank_catch"], refill_min_at_10_l_min=f / 10))
     s, r = fresh["sealed"], I["reuse"]
     return dict(use=dict(sealed=s, vented=fresh["vented"], sum_of_shared_numbers=sealed, grey=grey, waste=waste), rows=rows, per_extra_day=dict(tank_l=s + grey + waste, road_kg=(s + grey + waste) * (k["shell"] + k["straps"]) + (grey + waste) * k["frost_cover"]),

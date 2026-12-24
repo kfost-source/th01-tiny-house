@@ -2,15 +2,15 @@
 # Compared with the 156 kg line and the water rows of layout/uncounted.csv. Garden, toilet and dosing machine are in other lines.
 drinking water:
   tank 200 L with baffle and level sensor: 17
-  main valve, four zone valves, hand valves: 3.5
+  main valve, five zone valves, hand valves: 3.9
   pump 24 V with strainer: 2.2     # pump 1.9 SOURCED
-  pressure tank 2 L: 1.2
-  flow and pressure sensors: 0.8
+  pressure tank 5 L: 1.9
+  flow, pressure and salt sensors, tap switches: 1.2
   fine filter with housing: 2.0
   two LED ultraviolet units: 0.6      # 0.16 kg each, SOURCED, plus mounts and driver
   pipes, fittings, manifold: 5.5
   three mixing valves: 1.8
-  frost and drain valves: 1.5
+  frost and drain valves, air inlets: 2.2
   fill port, screen, overflow: 1.5
 hot water:
   heater 15 L: 7.8            # SOURCED, Bosch ES4, 17.3 lb
@@ -30,6 +30,6 @@ garden feed:
 shared:
   straps and mounts: 15
   flush cup and capped port: 1.0
-  leak sensors and drip pans: 2.5
+  leak sensors, drip pans, pan under the drinking tank: 4.0
 water left in the parts on the road:     # heater, filters and pressure tank drained for travel
   film and low points: 5

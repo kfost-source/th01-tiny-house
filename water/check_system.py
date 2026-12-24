@@ -5,7 +5,7 @@ from pathlib import Path
 import networkx as nx
 import yaml
 HERE = Path(__file__).parent
-ALLOWED = {"drink": {"drink"}, "loop": {"loop"}, "grey": {"grey"}, "waste": {"waste"}, "caught": {"caught"}, "feed": {"feed"}, "air": {"air"}}
+ALLOWED = {"drink": {"drink"}, "loop": {"loop"}, "flush": {"flush"}, "grey": {"grey"}, "waste": {"waste"}, "caught": {"caught"}, "feed": {"feed"}, "air": {"air"}}
 
 
 def load(): return yaml.safe_load((HERE / "system.yaml").read_text(encoding="utf-8"))
@@ -22,8 +22,8 @@ def mixed(d):
 def draw(d):
     import matplotlib; matplotlib.use("Agg"); matplotlib.rcParams["svg.hashsalt"] = "th01"
     import matplotlib.pyplot as plt
-    col = dict(drink="#1f6fb4", loop="#1b8a7a", grey="#6b6b6b", waste="#7a4a1e", caught="#7b52ab", feed="#3f8f2f", air="#999999")
-    names = dict(drink="Drinking water", loop="Shower loop, one person", grey="Grey water", waste="Waste", caught="Caught water, garden feed", feed="Nutrient water")
+    col = dict(drink="#1f6fb4", loop="#1b8a7a", flush="#0f97b8", grey="#6b6b6b", waste="#7a4a1e", caught="#7b52ab", feed="#3f8f2f", air="#999999")
+    names = dict(drink="Drinking water", loop="Shower loop", flush="Toilet flush", grey="Grey water", waste="Waste", caught="Caught water, feed", feed="Nutrient water")
     f, ax = plt.subplots(figsize=(19, 10.5)); N = d["nodes"]
     for a, b, *o in d["links"]:
         o = o[0] if o else {}; p = [N[a]["at"], *o.get("via", []), N[b]["at"]]; k = N[a]["kind"]; c = "#c8382e" if o.get("hot") else col[k]
@@ -34,10 +34,10 @@ def draw(d):
     for n, v in N.items():
         ax.text(*v["at"], v["name"], fontsize=8.6, ha="center", va="center", zorder=3, bbox=dict(boxstyle="round,pad=.45", fc="white", ec=col[v["kind"]], lw=1.8))
     y = 9
-    for i, (k, t) in enumerate(names.items()): ax.plot([3 + i * 30, 8 + i * 30], [y, y], color=col[k], lw=3); ax.text(9.5 + i * 30, y, t, va="center", fontsize=9)
+    for i, (k, t) in enumerate(names.items()): ax.plot([3 + i * 26, 8 + i * 26], [y, y], color=col[k], lw=3); ax.text(9.5 + i * 26, y, t, va="center", fontsize=9)
     ax.plot([3, 8], [5, 5], color="#c8382e", lw=3); ax.text(9.5, 5, "Hot drinking water", va="center", fontsize=9)
     ax.plot([33, 38], [5, 5], color="#444", lw=2.2, ls=(0, (1.2, 1.6))); ax.text(39.5, 5, "AG: drop through open air, at least 25 mm. No pipe crosses it", va="center", fontsize=9)
-    ax.set_title("TH-01 water system, concept. DEC-023. Places and pipe routes are open", fontsize=13, loc="left"); ax.set_xlim(-6, 184); ax.set_ylim(2, 101); ax.axis("off")
+    ax.set_title("TH-01 water system, concept. DEC-023. Places and pipe routes are open", fontsize=13, loc="left"); ax.set_xlim(-6, 184); ax.set_ylim(2, 105); ax.axis("off")
     f.savefig(HERE / "diagram.svg", bbox_inches="tight", metadata={"Date": None}); f.savefig(HERE / "diagram.png", dpi=130, bbox_inches="tight", metadata={"Software": None})
 
 
