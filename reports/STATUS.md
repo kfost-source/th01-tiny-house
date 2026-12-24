@@ -121,3 +121,11 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 - **Full-size dosing machine (owner's choice):** place it over the axles. In the combined numbers it passes the sway test at 105 km/h with 2.5% of the swing left.
 - **Unproven:** every place, tyre and truck value is assumed. With them varied, 105 km/h does not hold reliably.
 - **Next:** the owner accepted 8.6 m overall length, and `overall_length` and `body_front_x` are set; choose a coupler and lights that fit in the 100 mm left; tyre data; repeat with the real layout.
+
+## Gooseneck sway (2026-12-24, supports DEC-020)
+
+- **Result:** with 19% of the weight planned on the hitch, the 8.6 m gooseneck passes the sway test at 88 km/h, also at 12,500 lb. 17% is a sound lowest share at 88 km/h if at most 100 kg travels over the truck and spare weight stays on the lower floor. 105 km/h is not supported.
+- **Files:** `reports/gate-1/gooseneck-sway.md`, `sim/towing/gooseneck.yaml`, `gooseneck.py`, `gooseneck_gate.py`, `tests/test_gooseneck_sway.py`.
+- **Checked:** two hand models, the old bumper-pull numbers, and a separate reviewer with a model of their own; 7 findings, acted on and tested, not reviewed again.
+- **Unproven:** tyre stiffness, trailer springs, truck and places are assumed. Locked wheels in a turn swing the house out or fold the pair, so brakes need their own study.
+- **Next:** repeat with the real layout and CAD masses. `params/th01.yaml` was not touched.
