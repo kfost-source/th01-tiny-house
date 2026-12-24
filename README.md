@@ -5,15 +5,15 @@
 
 TH-01 is an open design for one towable, highly automated tiny house for two people. It grows food inside, makes and stores its own electricity, reuses some of its water, and must stay under 12,500 lb (5,670 kg) with everything aboard.
 
-**Current stage:** Gate 1, requirements. There are requirements, budgets, a list of problems and first studies. There is a floor plan and a first chassis, but no detailed design yet.
+**Current stage:** Gate 1, requirements: [go with conditions](reports/gate-1/closing.md), with the weight margin still to be won back. There are requirements with pass limits, budgets, hazards and first studies. There is a floor plan and a first chassis, but no detailed design yet.
 
 ## What we know so far
 
-- The first mass budget adds up to 4,030 kg ready to tow. Our own recalculation gives 4,114 kg, a margin of 9.3% (CALCULATED from ASSUMED inputs). With the floor plan, a sized chassis, small items and the weight savings it is now 4,280 kg, a margin of 5.6% against a goal of 10%.
+- The first mass budget adds up to 4,030 kg ready to tow. Our own recalculation gives 4,114 kg, a margin of 9.3% (CALCULATED from ASSUMED inputs). With the floor plan, a sized chassis, small items and the weight savings it is now 4,368 kg. That was the first, bumper-pull trailer under a 10,000 lb limit. The limit is now 12,500 lb and the trailer a gooseneck: likely 5,160 kg, a margin of 9.0%, 57 kg short of the 10% goal.
 - The planned 7 kW of solar does not fit. Five roof panels and eight loose ground panels give about 5.6 kW beside the 2 m² skylight.
 - Daylight lights the room easily, even without the skylight. The plants get far less sun than first assumed, so lamps do most of the work.
 - 6 m² of garden gives at most about 660 g of food a day on assumed yields, short of the 800 g target. About 8 m² could reach it in the best months, but only by venting the garden and losing its water, or with more solar power.
-- The owner keeps the full-size dosing machine. The house is 198 kg over its 10% goal, but 256 kg under the hard limit. See [the weight report](reports/gate-1/weight-savings.md).
+- The owner keeps the full-size dosing machine. See [the weight report](reports/gate-1/weight-savings.md), written for the earlier 10,000 lb limit.
 - Closing the garden and catching its moisture returns about three quarters or more of the plants' water. One 200 L fill then lasts about 3.3 days instead of 2.8, because showers and sinks use the rest (CALCULATED).
 - Humidity can stay at 40 to 60% in all five cities studied, but only if walls and furniture soak up as much moisture as assumed.
 - Electricity limits the garden, not humidity. In humid summers part of the crops must rest, and Minneapolis and Seattle need outside power in winter.
@@ -25,7 +25,7 @@ The full list is in [restated brief and gaps](reports/gate-0/restated-brief-and-
 | Folder | Contents |
 | --- | --- |
 | [params/](params/) | Every shared number, with owner and evidence label, and its checker |
-| [requirements/](requirements/) | Top-level requirements, StrictDoc format |
+| [requirements/](requirements/) | Top-level, safety and legal requirements with pass limits, StrictDoc format, and the compliance matrix |
 | [reports/](reports/) | [Status](reports/STATUS.md), gate reports, work plan |
 | [decisions/](decisions/) | One file per decision |
 | [interfaces/](interfaces/) | How subsystems meet |
@@ -33,7 +33,7 @@ The full list is in [restated brief and gaps](reports/gate-0/restated-brief-and-
 | [garden/](garden/) | Crop and nutrient tables, crop optimizer |
 | [sim/](sim/) | Daylight and roof studies, heat, moisture and water model |
 | [water/](water/) | Water system: parts, connections, diagram and the check that keeps drinking water apart |
-| [tests/](tests/) | Tool checks, parameter tests, grow trial plan |
+| [tests/](tests/) | Tool checks, parameter and requirement tests, grow trial plan |
 | [tools/](tools/) | Version lock, privacy check, rebuild script |
 
 ## Rebuild everything
