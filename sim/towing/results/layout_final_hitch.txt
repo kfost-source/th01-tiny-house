@@ -1,0 +1,15 @@
+belongings in the list 270 kg; hitch limit 1191 kg
+own weight axles 5.70 m: planned 18.4% = 978 kg, room 213 kg; belongings that may move to the front 419 kg of 270; or extra weight at the front 404 kg, or over the truck 257 kg
+own weight axles 5.75 m: planned 19.0% = 1012 kg, room 179 kg; belongings that may move to the front 355 kg of 270; or extra weight at the front 337 kg, or over the truck 215 kg
+own weight axles 5.80 m: planned 19.6% = 1046 kg, room 145 kg; belongings that may move to the front 291 kg of 270; or extra weight at the front 271 kg, or over the truck 174 kg
+own weight axles 5.85 m: planned 20.3% = 1079 kg, room 112 kg; belongings that may move to the front 226 kg of 270; or extra weight at the front 208 kg, or over the truck 135 kg
+own weight axles 5.90 m: planned 20.9% = 1111 kg, room 80 kg; belongings that may move to the front 162 kg of 270; or extra weight at the front 147 kg, or over the truck 95 kg
+own weight axles 5.96 m: planned 21.6% = 1150 kg, room 41 kg; belongings that may move to the front 85 kg of 270; or extra weight at the front 76 kg, or over the truck 49 kg
+own weight axles 6.03 m: planned 22.4% = 1193 kg, room -2 kg; belongings that may move to the front -5 kg of 270; or extra weight at the front -4 kg, or over the truck -3 kg
+12,500 lb  axles 5.70 m: planned 17.7% = 1004 kg, room 187 kg; belongings that may move to the front 368 kg of 270; or extra weight at the front 355 kg, or over the truck 226 kg (already at the weight limit, so only instead of something else)
+12,500 lb  axles 5.75 m: planned 18.4% = 1041 kg, room 150 kg; belongings that may move to the front 298 kg of 270; or extra weight at the front 283 kg, or over the truck 181 kg (already at the weight limit, so only instead of something else)
+12,500 lb  axles 5.80 m: planned 19.0% = 1077 kg, room 114 kg; belongings that may move to the front 228 kg of 270; or extra weight at the front 213 kg, or over the truck 137 kg (already at the weight limit, so only instead of something else)
+12,500 lb  axles 5.85 m: planned 19.6% = 1113 kg, room 78 kg; belongings that may move to the front 157 kg of 270; or extra weight at the front 145 kg, or over the truck 94 kg (already at the weight limit, so only instead of something else)
+12,500 lb  axles 5.90 m: planned 20.3% = 1148 kg, room 43 kg; belongings that may move to the front 87 kg of 270; or extra weight at the front 79 kg, or over the truck 51 kg (already at the weight limit, so only instead of something else)
+12,500 lb  axles 5.96 m: planned 21.0% = 1190 kg, room 1 kg; belongings that may move to the front 3 kg of 270; or extra weight at the front 3 kg, or over the truck 2 kg (already at the weight limit, so only instead of something else)
+12,500 lb  axles 6.03 m: planned 21.8% = 1237 kg, room -46 kg; belongings that may move to the front -95 kg of 270; or extra weight at the front -83 kg, or over the truck -55 kg (already at the weight limit, so only instead of something else)

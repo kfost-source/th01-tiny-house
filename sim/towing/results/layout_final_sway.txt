@@ -1,0 +1,17 @@
+swing left after three cycles, limit 5%: long bed / short bed / short bed with soft springs
+own weight|axles as drawn                                          5324 kg, axles 5.85 m, 20.3% = 1079 kg, height 1.59 m; 105: 0.9% / 1.0% / 1.4%; 88: 0.2% / 0.2% / 0.4%
+own weight|axles as drawn, all cargo at the rear wall              5324 kg, axles 5.85 m, 18.3% = 975 kg, height 1.59 m; 105: 3.3% / 4.0% / 5.6%; 88: 0.6% / 0.7% / 1.3%
+own weight|axles as drawn, all cargo at the front of the lower floor 5324 kg, axles 5.85 m, 22.8% = 1213 kg, height 1.59 m; 105: 0.4% / 0.3% / 0.5%; 88: 0.1% / 0.1% / 0.2%
+own weight|axles for 20%, all cargo at the rear wall               5324 kg, axles 5.83 m, 18.0% = 960 kg, height 1.59 m; 105: 3.8% / 4.6% / 6.4%; 88: 0.7% / 0.8% / 1.6%
+own weight|planned 19%, slid to 17%                                5324 kg, axles 5.75 m, 17.0% = 905 kg, height 1.59 m; 105: 6.2% / 9.0% / 12.4%; 88: 1.6% / 1.8% / 3.2%
+own weight|planned 20%, slid to 18%                                5324 kg, axles 5.83 m, 18.0% = 958 kg, height 1.59 m; 105: 3.9% / 4.9% / 6.7%; 88: 0.8% / 0.9% / 1.6%
+own weight|planned 20%, slid to 18%, stiffer springs               5324 kg, axles 5.83 m, 18.0% = 958 kg, height 1.59 m; 105: 3.3% / 4.2% / 5.1%; 88: 0.6% / 0.7% / 1.0%
+own weight|planned 20%, slid to 19%                                5324 kg, axles 5.83 m, 19.0% = 1012 kg, height 1.59 m; 105: 1.9% / 2.4% / 3.4%; 88: 0.4% / 0.5% / 0.9%
+12,500 lb|axles as drawn                                           5670 kg, axles 5.85 m, 19.6% = 1113 kg, height 1.56 m; 105: 0.9% / 1.0% / 1.5%; 88: 0.2% / 0.2% / 0.4%
+12,500 lb|axles as drawn, all cargo at the rear wall               5670 kg, axles 5.85 m, 17.8% = 1009 kg, height 1.56 m; 105: 3.3% / 4.0% / 5.5%; 88: 0.6% / 0.7% / 1.3%
+12,500 lb|axles as drawn, all cargo at the front of the lower floor 5670 kg, axles 5.85 m, 22.0% = 1247 kg, height 1.56 m; 105: 0.4% / 0.3% / 0.5%; 88: 0.1% / 0.1% / 0.2%
+12,500 lb|axles for 20%, all cargo at the rear wall                5670 kg, axles 5.88 m, 18.2% = 1030 kg, height 1.56 m; 105: 2.7% / 3.2% / 4.5%; 88: 0.5% / 0.5% / 1.1%
+12,500 lb|planned 19%, slid to 17%                                 5670 kg, axles 5.80 m, 17.0% = 964 kg, height 1.56 m; 105: 5.0% / 6.6% / 9.2%; 88: 1.2% / 1.4% / 2.5%
+12,500 lb|planned 20%, slid to 18%                                 5670 kg, axles 5.88 m, 18.0% = 1021 kg, height 1.56 m; 105: 3.0% / 3.6% / 5.1%; 88: 0.6% / 0.6% / 1.2%
+12,500 lb|planned 20%, slid to 18%, stiffer springs                5670 kg, axles 5.88 m, 18.0% = 1021 kg, height 1.56 m; 105: 2.6% / 3.2% / 3.9%; 88: 0.4% / 0.5% / 0.7%
+12,500 lb|planned 20%, slid to 19%                                 5670 kg, axles 5.88 m, 19.0% = 1077 kg, height 1.56 m; 105: 1.4% / 1.7% / 2.4%; 88: 0.3% / 0.3% / 0.7%

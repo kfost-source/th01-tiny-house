@@ -1,0 +1,7 @@
+64 varied input sets at 88 km/h in the 3D model, lane change, draft weight; passes = at most 5% left after three cycles
+17% on the hitch, springs 2.0 Hz: 91% pass, unread 0, middle 1.1%, worst 10.3%; flat minus 3D damping [-0.05303956141817212, 0.04633764134670819, 0.09361882098409496]
+17% on the hitch, springs 1.5 Hz: 78% pass, unread 0, middle 2.2%, worst 15.0%; flat minus 3D damping [0.05542041411110188, 0.06625073289894164, 0.18943734001217505]
+18% on the hitch, springs 2.0 Hz: 94% pass, unread 2, middle 0.7%, worst 6.1%; flat minus 3D damping [0.005262264169722419, 0.04111936687842226, 0.09811467639655197]
+18% on the hitch, springs 1.5 Hz: 92% pass, unread 1, middle 1.5%, worst 9.0%; flat minus 3D damping [0.05500636651261462, 0.05947272726168013, 0.19829903933695722]
+19% on the hitch, springs 2.0 Hz: 97% pass, unread 2, middle 0.4%, worst 3.6%; flat minus 3D damping [-0.048792359249229034, 0.039314111726483594, 0.10105484560421796]
+19% on the hitch, springs 1.5 Hz: 95% pass, unread 1, middle 1.2%, worst 5.3%; flat minus 3D damping [0.05442298295002515, 0.059507275524233336, 0.20777244732887962]

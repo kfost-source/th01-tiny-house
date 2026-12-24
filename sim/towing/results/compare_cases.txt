@@ -1,0 +1,46 @@
+88 km/h, 5,670 kg. Swing left (limit 5%): long bed / short bed / short bed with soft springs; varied: 512 input sets that pass, with the body-roll loss of normal / soft springs
+gooseneck now|5.85|planned                 19.6% = 1113 kg: 0.2% / 0.2% / 0.4%; swerves 0.33 g keeps 41%, 0.48 g keeps 14%, 0.54 g keeps 3%, 0.68 g keeps 0%; tightening turn: a wheel lifts at 0.64 g
+    room to 1191 kg: 78 kg; of 270 kg belongings 158 may move to the front wall, or 145 kg may be added there; centre of mass 1 cm further forward puts 10 kg on the hitch
+gooseneck now|5.85|rear                    17.8% = 1009 kg: 0.7% / 0.8% / 1.5%; varied 97% / 91%
+gooseneck now|5.85|front                   22.0% = 1247 kg OVER 1191: 0.1% / 0.1% / 0.2%
+gooseneck now|5.85|low                     17.6% = 999 kg: 0.8% / 0.9% / 1.6%; varied 96% / 91%
+gooseneck 1 m shorter|5.35|planned         18.7% = 1060 kg: 0.1% / 0.1% / 0.1%; swerves 0.33 g keeps 45%, 0.49 g keeps 20%, 0.56 g keeps 10%, 0.68 g keeps 0%; tightening turn: a wheel lifts at 0.69 g
+    room to 1191 kg: 131 kg; of 270 kg belongings 299 may move to the front wall, or 265 kg may be added there; centre of mass 1 cm further forward puts 11 kg on the hitch
+gooseneck 1 m shorter|5.35|rear            17.1% = 969 kg: 0.3% / 0.2% / 0.6%; varied 100% / 99%
+gooseneck 1 m shorter|5.35|front           20.8% = 1178 kg: 0.0% / 0.0% / 0.1%
+gooseneck 1 m shorter|5.35|low             16.7% = 946 kg: 0.3% / 0.3% / 0.7%; varied 100% / 98%
+gooseneck 1 m shorter, high|5.35|planned   18.7% = 1060 kg: 0.2% / 0.1% / 0.4%; swerves 0.34 g keeps 40%, 0.50 g keeps 13%, 0.56 g keeps 2%, 0.70 g keeps 0%; tightening turn: a wheel lifts at 0.64 g
+    room to 1191 kg: 131 kg; of 270 kg belongings 299 may move to the front wall, or 265 kg may be added there; centre of mass 1 cm further forward puts 11 kg on the hitch
+gooseneck 1 m shorter, high|5.35|rear      17.1% = 969 kg: 0.6% / 0.6% / 1.1%; varied 100% / 94%
+gooseneck 1 m shorter, high|5.35|front     20.8% = 1178 kg: 0.1% / 0.1% / 0.2%
+gooseneck 1 m shorter, high|5.35|low       16.7% = 946 kg: 0.7% / 0.7% / 1.4%; varied 99% / 92%
+bumper-pull 8.0 m|6.58|planned             12.9% = 732 kg: 0.3% / 0.3% / 0.3%; swerves 0.31 g keeps 52%, 0.47 g keeps 28%, 0.54 g keeps 18%, 0.66 g keeps 2%; tightening turn: a wheel lifts at 0.73 g
+    room to 907 kg: 175 kg; of 270 kg belongings 284 may move to the front wall, or 262 kg may be added there; centre of mass 1 cm further forward puts 9 kg on the hitch
+bumper-pull 8.0 m|6.58|rear                10.6% = 603 kg: 2.4% / 4.0% / 4.1%; varied 74% / 76%
+bumper-pull 8.0 m|6.58|front               15.8% = 898 kg: 0.1% / 0.1% / 0.1%
+bumper-pull 8.0 m|6.58|low                 10.9% = 619 kg: 1.7% / 2.8% / 2.8%; varied 82% / 84%
+bumper-pull 8.0 m|6.66|planned             14.0% = 792 kg: 0.1% / 0.1% / 0.1%; swerves 0.29 g keeps 55%, 0.44 g keeps 32%, 0.51 g keeps 23%, 0.62 g keeps 6%; tightening turn: a wheel lifts at 0.72 g
+    room to 907 kg: 115 kg; of 270 kg belongings 190 may move to the front wall, or 172 kg may be added there; centre of mass 1 cm further forward puts 9 kg on the hitch
+bumper-pull 8.0 m|6.66|rear                11.7% = 664 kg: 1.1% / 1.6% / 1.6%; varied 90% / 91%
+bumper-pull 8.0 m|6.66|front               16.9% = 956 kg OVER 907: 0.0% / 0.0% / 0.0%
+bumper-pull 8.0 m|6.66|low                 12.0% = 678 kg: 0.8% / 1.1% / 1.1%; varied 93% / 95%
+bumper-pull 8.0 m|6.75|planned             15.1% = 857 kg: 0.0% / 0.0% / 0.0%; swerves 0.26 g keeps 58%, 0.41 g keeps 37%, 0.47 g keeps 27%, 0.58 g keeps 11%; tightening turn: a wheel lifts at 0.71 g
+    room to 907 kg: 50 kg; of 270 kg belongings 84 may move to the front wall, or 74 kg may be added there; centre of mass 1 cm further forward puts 8 kg on the hitch
+bumper-pull 8.0 m|6.75|rear                12.9% = 730 kg: 0.5% / 0.5% / 0.5%; varied 97% / 99%
+bumper-pull 8.0 m|6.75|front               18.0% = 1018 kg OVER 907: 0.0% / 0.0% / 0.0%
+bumper-pull 8.0 m|6.75|low                 13.1% = 743 kg: 0.3% / 0.4% / 0.4%; varied 99% / 100%
+bumper-pull 8.0 m, high|6.58|planned       12.9% = 732 kg: 0.7% / 0.8% / 0.8%; swerves 0.33 g keeps 46%, 0.50 g keeps 20%, 0.57 g keeps 9%, 0.72 g keeps 0%; tightening turn: a wheel lifts at 0.68 g
+    room to 907 kg: 175 kg; of 270 kg belongings 284 may move to the front wall, or 262 kg may be added there; centre of mass 1 cm further forward puts 9 kg on the hitch
+bumper-pull 8.0 m, high|6.58|rear          10.6% = 603 kg: 4.6% / 9.8% / 9.6%; varied 54% / 57%
+bumper-pull 8.0 m, high|6.58|front         15.8% = 898 kg: 0.3% / 0.3% / 0.2%
+bumper-pull 8.0 m, high|6.58|low           10.9% = 619 kg: 3.4% / 6.4% / 6.3%; varied 64% / 67%
+bumper-pull 8.0 m, high|6.66|planned       14.0% = 792 kg: 0.3% / 0.3% / 0.3%; swerves 0.30 g keeps 49%, 0.46 g keeps 24%, 0.53 g keeps 14%, 0.66 g keeps 0%; tightening turn: a wheel lifts at 0.67 g; spring bars giving back 50%: 0.2% / 0.2% / 0.1%; spring bars giving back 100%: 0.1% / 0.1% / 0.1%
+    room to 907 kg: 115 kg; of 270 kg belongings 190 may move to the front wall, or 172 kg may be added there; centre of mass 1 cm further forward puts 9 kg on the hitch
+bumper-pull 8.0 m, high|6.66|rear          11.7% = 664 kg: 2.2% / 3.7% / 3.6%; varied 74% / 79%; spring bars giving back 50%: 1.7% / 2.5% / 2.2%; spring bars giving back 100%: 1.1% / UNREAD / UNREAD
+bumper-pull 8.0 m, high|6.66|front         16.9% = 956 kg OVER 907: 0.1% / 0.1% / 0.1%; spring bars giving back 50%: 0.1% / 0.1% / 0.0%; spring bars giving back 100%: 0.1% / 0.0% / 0.0%
+bumper-pull 8.0 m, high|6.66|low           12.0% = 678 kg: 1.7% / 2.6% / 2.5%; varied 82% / 85%; spring bars giving back 50%: 1.2% / 1.7% / 1.5%; spring bars giving back 100%: 0.8% / 0.8% / 0.6%
+bumper-pull 8.0 m, high|6.75|planned       15.1% = 857 kg: 0.1% / 0.1% / 0.1%; swerves 0.28 g keeps 53%, 0.43 g keeps 29%, 0.50 g keeps 19%, 0.61 g keeps 2%; tightening turn: a wheel lifts at 0.66 g
+    room to 907 kg: 50 kg; of 270 kg belongings 84 may move to the front wall, or 74 kg may be added there; centre of mass 1 cm further forward puts 8 kg on the hitch
+bumper-pull 8.0 m, high|6.75|rear          12.9% = 730 kg: 1.0% / 1.4% / 1.3%; varied 90% / 93%
+bumper-pull 8.0 m, high|6.75|front         18.0% = 1018 kg OVER 907: 0.1% / 0.0% / 0.0%
+bumper-pull 8.0 m, high|6.75|low           13.1% = 743 kg: 0.7% / 1.0% / 0.9%; varied 93% / 96%

@@ -162,12 +162,15 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 - **Unproven:** tyre stiffness, trailer springs, truck and places are assumed. Locked wheels in a turn swing the house out or fold the pair, so brakes need their own study.
 - **Next:** repeat with the real layout and CAD masses. `params/th01.yaml` was not touched.
 
-## Sway: C against E, and 105 km/h (2026-12-24, supports DEC-020, not reviewed yet)
+## Sway, tipping and ride at 88 km/h (2026-12-24, supports DEC-020)
 
-- **Result:** as planned, the gooseneck is about as steady as the 8.0 m bumper-pull, not clearly steadier; loaded wrong, it is more forgiving. The draft layout passes at 88 km/h. 105 km/h looks reachable for about 5 kg: power locker and climate units on the lower floor, 20% planned and never under 18% on the hitch, stiffer trailer springs. Until that is confirmed, 88 km/h stays the limit.
-- **Files:** `reports/gate-2/sway-105.md`, `sim/towing/reach_105.py`, `bumper_or_gooseneck.py`, `tests/test_reach_105.py`.
-- **Unproven:** everything rests on assumed tyres, springs and trucks and an unfinished layout. At 12,500 lb the hitch may carry only 18 to 21%; wrong loading can break the 1,191 kg limit.
-- **Next:** review, then rerun with the final layout and CAD masses.
+- **Owner's decision:** 88 km/h (55 mph) is the limit. 105 km/h is dropped.
+- **Result:** the gooseneck with the draft layout and the 1,330 kg chassis passes with 20% planned on the hitch and never under 18% (was 17%). Axles 5.85 m behind the pin. The hitch may never pass 1,191 kg: at most 140 kg extra at the front of the lower floor, or 90 kg over the truck. A house wheel lifts at about 0.63 g in a tightening turn. 0.20 g rms is a fair guess for the frame's life with 2.0 Hz springs.
+- **Three trailers at 5,670 kg:** all pass on sway at their chosen axle places (gooseneck 5.85 m, 1 m shorter 5.35 m, bumper-pull 6.66 m with 14% on the hitch). The bumper-pull has the least in hand and fails at 13%. The present gooseneck and the bumper-pull need a loading rule for the front wall.
+- **Files:** `reports/gate-2/sway-88.md`, `sim/towing/layout_final.py`, `ride.py`, `compare_cases.py`, `tests/test_sway_88.py`.
+- **Checked:** a first review found too little weight over the truck; corrected and rerun. Second review pending.
+- **Unproven:** trailer tyre side stiffness (no data found for this size), springs, trucks, places.
+- **Next:** last rerun when the layout is merged; three-trailer comparison again if the trailer study's weights change.
 
 ## Shell joints (2026-12-24, DEC-027)
 
