@@ -12,6 +12,17 @@
 - **Next:** cut weight, interior layout, sway study, 3D frame model of the neck, then CAD. `params/th01.yaml` and the sections below still describe the 10,000 lb bumper-pull.
 - **Files:** `reports/gate-1/gooseneck.md`, `decisions/DEC-020.md`, `sim/gooseneck/`, `tests/test_gooseneck.py`.
 
+## More food for more weight (2026-12-24)
+
+- **Result (DEC-021):** no spare weight yet, so the garden starts with what adds none: better lamps, and 1 m² of root trays turned into leaf trays. 489 to 519 g/day, 20 kg lighter.
+- **Waiting for weight savings, in this order:** second mushrooms (625 g/day, 79 kg to save first, the 57 kg of the gooseneck included), sixth roof panel (645, 93 kg), 1.3 m² of shelves (689, 136 kg), then 1 m² more shelves and five ground panels (829, 267 kg).
+- **Correction:** the food figures in the sections below are month averages, about 8% too high. Lamps go off in dark spells.
+- **Found on the way:** 16 kg of wet mushroom straw is in no weight line. The house needs outside power in dark spells even in months with the full garden, about 0.7 kWh/day.
+- **Limits:** electricity first, then shelf area and care time. Calories stay near 3 to 5% of two adults' needs.
+- **Files:** `reports/gate-1/spare-weight-food.md`, `decisions/DEC-021.md`, `garden/spare_weight.py`, `garden/spare_weight_days.py`, `tests/test_spare_weight.py`. Proposed shared numbers are in the report, not applied.
+- **Checked:** by a separate reviewer, 12 findings, acted on or stated. The ranked steps came after and were tested, not reviewed again.
+- **Unproven:** every yield, care time and added weight; space for shelves and mushrooms in the gooseneck, whose floor plan does not exist yet.
+
 ## Where the design stands
 
 See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8.
