@@ -19,9 +19,23 @@ All food figures are for a house that never moves / one that moves four times a 
 | **8.0 m (26 ft) normal trailer, by weight** (ESTIMATE) | Fits, about 135 kg spare | About 125 kg spare | About 85 kg spare | Never moved: about 30 kg spare. Four moves: about 40 kg short |
 | **The same, by room** (ESTIMATE) | Fits | The third box needs a place | Panels likely | Likely: shelves take 0.3 to 0.6 m² of about 2.8 m² more floor than the older 6.7 m plan |
 
+**In the shorter gooseneck, now also a candidate** (food for option 1 CALCULATED, the rest ESTIMATE): it is about 58 kg over the 10% rule before any extra, and six roof panels leave no place for the fan and the satellite dish. So it gets five or four.
+
+| Shorter gooseneck | Five roof panels | Four roof panels |
+| --- | --- | --- |
+| Weight against the plan | -14 kg | -28 kg |
+| Option 1, over the year | 596 / 529 g/day | 571 / 503 |
+| Weakest city, March to October | 560 / 492 | 512 / **444, just under the 450** |
+| Option 1b, about 10 kg more (not run; the same gain as with six panels) | about 700 / 600 | about 675 / 575 |
+| Options 2 and 3 | No weight for them | No weight for them |
+
+The solar controllers chosen in DEC-024 need an even number, so five needs another controller layout. With four panels and four moves a year the limit would have to be 400, not 450.
+
+**In the normal trailer, six roof panels fit only if the skylight shrinks** from 2 to about 1.9 m². The food figures here use 2 m²; the small loss of light is not calculated.
+
 **Does 800 become realistic in the longer normal trailer?** On the likely weights yes, if the house rarely moves. With four moves a year not quite: it is about 40 kg short.
 
-- **The 135 kg is the trailer comparison's spare weight beyond the 10% margin,** on likely weights, taken here as already holding the garden plan. The heavy end of the chassis range is about 220 kg more and would use up all of it.
+- **The 135 kg is the trailer comparison's spare weight beyond the 10% margin,** on likely weights, taken here as already holding the garden plan. The heavy end of the reviewed chassis range is 145 kg more and would use up all of it.
 - The room line is a floor sum, not a layout: five tiers half a metre long hold about 1.3 m². No floor plan for this trailer is drawn, and nothing new was simulated for it.
 
 **What is lost**

@@ -1,0 +1,316 @@
+concept,budget_line,item,kg,room_x_mm,y_mm,above_road_mm,length_mm
+A Rear window,power_wiring,low power box,10,-322,503,1082,330
+A Rear window,interior,low power box,4,-322,503,1082,330
+A Rear window,trailer_extras,chemical box,2,-322,1643,1327,330
+A Rear window,climate,outdoor units,50,-322,1073,1082,330
+A Rear window,battery,battery box,316,1625,624,501,1680
+A Rear window,water_system,treated greywater,12,3350,1073,622,900
+A Rear window,water_system,waste tank,9,430,1073,602,620
+A Rear window,trailer_extras,winter fuel can,1,5360,1525,592,300
+A Rear window,bathroom,shower,53,410,423,1862,820
+A Rear window,interior,linen cabinet,9,985,250,1837,300
+A Rear window,bathroom,basin,14,985,685,1662,300
+A Rear window,bathroom,toilet,12.3,300,1227,1237,600
+A Rear window,interior,bath wall,10,1155,450,1887,30
+A Rear window,interior,stair wall,12,585,1623,1887,1170
+A Rear window,interior,shelf over the bath,6,570,804,3107,1140
+A Rear window,interior,stairs,26,480,1892,1368,960
+A Rear window,water_system,catch tank,4,565,1895,1047,270
+A Rear window,garden_doser,"cleaning, mushrooms",15.5,1390,300,1887,400
+A Rear window,interior,"cleaning, mushrooms",8,1390,300,1887,400
+A Rear window,water_system,garden tanks,25,1875,400,1082,530
+A Rear window,water_system,drinking water,19,2725,410,1174,1110
+A Rear window,water_system,water treatment,48,3430,518,1082,280
+A Rear window,garden_doser,"root trays, vines above",90,2590,400,2307,1980
+A Rear window,garden_doser,stacked shelves,50,4085,270,2032,1000
+A Rear window,interior,kitchen,95,2780,1866,1287,1600
+A Rear window,water_system,kitchen,40,2780,1866,1287,1600
+A Rear window,interior,wall cupboards,9,3315,1986,2762,530
+A Rear window,interior,shelf over the window,3,2510,2036,2837,1060
+A Rear window,garden_doser,dosing machine,162.5,4124,1831,1552,997
+A Rear window,power_wiring,power bay,85,4122,1841,2717,1065
+A Rear window,interior,power bay,25,4122,1841,2717,1065
+A Rear window,interior,sun bench,15,5140,275,1062,1071
+A Rear window,interior,far bench,15,5173,1871,1062,1006
+A Rear window,interior,table,14,5190,1073,1567,880
+A Rear window,climate,climate units,41,1382,1073,3112,415
+A Rear window,climate,climate units 2,33,1785,1478,3112,370
+A Rear window,interior,bed,28,-1405,825,2000,2030
+A Rear window,interior,clothes shelf,3,-200,475,2350,320
+A Rear window,interior,deck guard,8,-15,819,2365,30
+A Rear window,solar,roof panel far 1,14,-1533,1709,3427,2054
+A Rear window,solar,roof panel far 2,14,531,1709,3427,2054
+A Rear window,solar,roof panel far 3,14,2595,1709,3427,2054
+A Rear window,solar,roof panel sun 1,14,-1463,437,3427,2054
+A Rear window,solar,roof panel sun 2,14,601,437,3427,2054
+A Rear window,solar,roof panel sun 3,14,4640,437,3427,2054
+A Rear window,solar,ground panels,110,2590,1163,1437,2050
+A Rear window,power_wiring,wiring,63,2538,1073,2737,5676
+A Rear window,climate,ducts,27,2538,1073,2737,5676
+A Rear window,interior,"floor, wall and ceiling finishes, trim, lamps",81,2538,1073,2737,5676
+A Rear window,interior,entry steps,12,1570,1846,1037,700
+A Rear window,automation,controls,35,2538,1073,2737,5676
+A Rear window,safety,alarms,25,2538,1073,2737,5676
+A Rear window,trailer_extras,rear guard and tape,35,5776,1073,507,200
+A Rear window,trailer_extras,"lining, wiring, heating of deck",20,-1300,1946,2000,500
+A Rear window,trailer_extras,stiffer shell at the step,25,100,1073,2037,600
+A Rear window,trailer_extras,"second way out, beyond its ladder",11,-1300,1946,2000,500
+A Rear window,trailer_extras,second ladder at the deck,4,-1300,1946,2000,500
+A Rear window,trailer_extras,ladder at the bench window,4,5776,1073,507,200
+A Rear window,trailer_extras,"handrail, blinds, curtain",6,100,1073,2037,600
+A Rear window,trailer_extras,screens closed by hand,10,2590,400,2307,1980
+A Rear window,trailer_extras,air duct and grilles at the bed,3,-1300,1946,2000,500
+A Rear window,trailer_extras,hand vent in the front door,1,1570,1846,1037,700
+A Rear window,trailer_extras,frame under the power bay,12,4122,1841,2717,1065
+A Rear window,trailer_extras,patches at rear window and hatch,9,4122,1841,2717,1065
+A Rear window,small_items,Wet root media left in the trays,35.0,2590,400,2307,1980
+A Rear window,small_items,Living plants,15.0,2590,400,2307,1980
+A Rear window,small_items,Water left in channels and pipes,8.0,4085,270,2032,1000
+A Rear window,small_items,Garden front and end panes with sliders,30.0,2590,400,2307,1980
+A Rear window,small_items,Fire barrier over the battery and around the power bay,25.0,1625,624,501,1680
+A Rear window,small_items,Battery box heating and stone guard,12.0,1625,624,501,1680
+A Rear window,small_items,Heated covers for the two tanks under the floor,12.0,3350,1073,622,900
+A Rear window,small_items,Dosing machine base and road mounts,20.0,4124,1831,1552,997
+A Rear window,small_items,Side walls of the dosing machine bay,12.0,4124,1831,1552,997
+A Rear window,small_items,Dosing machine parts chosen in December,5.0,4124,1831,1552,997
+A Rear window,small_items,Ground panel anchors and road straps,15.0,2590,1163,1437,2050
+A Rear window,small_items,House tie-downs,20.0,2590,1163,1437,2050
+A Rear window,small_items,Outside storage for the ground panels,8.0,2590,1163,1437,2050
+A Rear window,small_items,Baffle in the drinking tank,3.0,2725,410,1174,1110
+A Rear window,small_items,Tank and pump for caught water,4.0,565,1895,1047,270
+A Rear window,small_items,Ladder at the bed window,4.0,-1300,1946,2000,500
+A Rear window,small_items,Wet media in the shelves and at the vines,10.0,4085,270,2032,1000
+A Rear window,small_items,Wheel covers and their frames,12.0,3390,1073,637,1800
+A Rear window,small_items,Outside doors for battery and inverter bay,8.0,1625,624,501,1680
+A Rear window,small_items,Drip barrier and pipe insulation under the floor,6.0,1875,400,1082,530
+A Rear window,small_items,"Backup diesel heater with housing, exhaust, own battery and 5 L of fuel",26.0,4475,523,567,650
+A Rear window,small_items,"Kitchen duct, wall caps and flaps for hood and shower fan",3.0,2780,1866,1287,1600
+A Rear window,windows_doors,window south 1665,105.3,2590,0,2387,1850
+A Rear window,windows_doors,window south 4600,38.1,4988,0,2364,776
+A Rear window,windows_doors,window south -2050,27.3,-1600,0,2627,900
+A Rear window,windows_doors,window rear 480,45.0,5676,1055,2252,1150
+A Rear window,windows_doors,window far 2250,21.9,2640,2146,2307,780
+A Rear window,windows_doors,window far -1800,27.3,-1350,2146,2627,900
+A Rear window,windows_doors,skylight,48,2610,575,3277,1870
+A Rear window,windows_doors,door,28,1570,2146,1837,760
+A Rear window,water,drinking water on the road,30,2725,410,1174,1110
+A Rear window,water,garden tanks on the road,25,1875,400,1082,530
+A Rear window,cargo,belongings in stairs,45,480,1892,1368,960
+A Rear window,cargo,belongings in sun bench,50,5140,275,1062,1071
+A Rear window,cargo,belongings in far bench,40,5173,1871,1062,1006
+A Rear window,cargo,belongings in kitchen,90,2780,1866,1287,1600
+A Rear window,cargo,belongings in aisle,45,2590,1163,1437,2050
+A Rear window,shell,lower shell,842.6,2838,1073,2077,5676
+A Rear window,shell,deck shell,248.9,-1225,1073,2550,2450
+A Rear window,chassis,neck,250.5,-1150,1073,1737,2300
+A Rear window,chassis,lower frame,584.5,2838,1073,547,5676
+A Rear window,chassis,axles and wheels,415.0,axle,1073,397,900
+B Front room,power_wiring,low power box,10,-322,503,1082,330
+B Front room,interior,low power box,4,-322,503,1082,330
+B Front room,trailer_extras,chemical box,2,-322,1643,1327,330
+B Front room,climate,outdoor units,50,-322,1073,1082,330
+B Front room,battery,battery box,316,1625,624,501,1680
+B Front room,water_system,treated greywater,12,3350,1073,622,900
+B Front room,water_system,waste tank,9,5290,1073,602,600
+B Front room,interior,stairs,26,480,1871,1368,960
+B Front room,interior,front bench,18,275,750,1062,550
+B Front room,interior,sun bench,12,992,275,1062,875
+B Front room,interior,table,11,1025,970,1567,750
+B Front room,water_system,garden tanks,25,1725,400,1082,530
+B Front room,water_system,water treatment,48,2108,400,1082,215
+B Front room,water_system,drinking water,19,2785,410,1174,1110
+B Front room,garden_doser,"root trays, vines above",90,2440,400,2307,1980
+B Front room,garden_doser,stacked shelves,50,3935,270,2032,1000
+B Front room,interior,kitchen,95,2580,1866,1287,1600
+B Front room,water_system,kitchen,40,2580,1866,1287,1600
+B Front room,interior,wall cupboards,12,2580,1996,2937,1600
+B Front room,garden_doser,dosing machine,162.5,3924,1831,1552,997
+B Front room,power_wiring,power bay,85,3922,1841,2717,1065
+B Front room,interior,power bay,25,3922,1841,2717,1065
+B Front room,interior,bath wall 1,10,4455,450,2057,30
+B Front room,interior,bath wall 2,10,4455,1836,1504,30
+B Front room,garden_doser,"cleaning, mushrooms",15.5,4680,1846,1887,400
+B Front room,interior,"cleaning, mushrooms",8,4680,1846,1887,400
+B Front room,bathroom,shower,53,5236,440,1862,880
+B Front room,bathroom,toilet,12.3,5376,1290,1237,600
+B Front room,water_system,catch tank,4,5496,1923,1067,360
+B Front room,bathroom,basin,14,5496,1923,1662,360
+B Front room,climate,climate units,74,5078,1215,3112,1196
+B Front room,interior,bed,28,-1405,825,2000,2030
+B Front room,interior,clothes shelf,3,-200,300,2350,320
+B Front room,interior,deck guard,8,-15,798,2365,30
+B Front room,solar,roof panel far 1,14,-1533,1709,3427,2054
+B Front room,solar,roof panel far 2,14,531,1709,3427,2054
+B Front room,solar,roof panel far 3,14,2595,1709,3427,2054
+B Front room,solar,roof panel sun 1,14,-1463,437,3427,2054
+B Front room,solar,roof panel sun 2,14,601,437,3427,2054
+B Front room,solar,roof panel sun 3,14,4640,437,3427,2054
+B Front room,solar,ground panels,110,2440,1163,1437,2050
+B Front room,power_wiring,wiring,63,2538,1073,2737,5676
+B Front room,climate,ducts,27,2538,1073,2737,5676
+B Front room,interior,"floor, wall and ceiling finishes, trim, lamps",81,2538,1073,2737,5676
+B Front room,interior,entry steps,12,1370,1846,1037,700
+B Front room,automation,controls,35,2538,1073,2737,5676
+B Front room,safety,alarms,25,2538,1073,2737,5676
+B Front room,trailer_extras,rear guard and tape,35,5776,1073,507,200
+B Front room,trailer_extras,"lining, wiring, heating of deck",20,-1300,1946,2000,500
+B Front room,trailer_extras,stiffer shell at the step,25,100,1073,2037,600
+B Front room,trailer_extras,"second way out, beyond its ladder",11,-1300,1946,2000,500
+B Front room,trailer_extras,second ladder at the deck,4,-1300,1946,2000,500
+B Front room,trailer_extras,ladder at the bench window,4,5776,1073,507,200
+B Front room,trailer_extras,"handrail, blinds, curtain",6,100,1073,2037,600
+B Front room,trailer_extras,screens closed by hand,10,2440,400,2307,1980
+B Front room,trailer_extras,air duct and grilles at the bed,3,-1300,1946,2000,500
+B Front room,trailer_extras,hand vent in the front door,1,1370,1846,1037,700
+B Front room,trailer_extras,frame under the power bay,12,3922,1841,2717,1065
+B Front room,trailer_extras,patches at rear window and hatch,9,3922,1841,2717,1065
+B Front room,small_items,Wet root media left in the trays,35.0,2440,400,2307,1980
+B Front room,small_items,Living plants,15.0,2440,400,2307,1980
+B Front room,small_items,Water left in channels and pipes,8.0,3935,270,2032,1000
+B Front room,small_items,Garden front and end panes with sliders,30.0,2440,400,2307,1980
+B Front room,small_items,Fire barrier over the battery and around the power bay,25.0,1625,624,501,1680
+B Front room,small_items,Battery box heating and stone guard,12.0,1625,624,501,1680
+B Front room,small_items,Heated covers for the two tanks under the floor,12.0,3350,1073,622,900
+B Front room,small_items,Dosing machine base and road mounts,20.0,3924,1831,1552,997
+B Front room,small_items,Side walls of the dosing machine bay,12.0,3924,1831,1552,997
+B Front room,small_items,Dosing machine parts chosen in December,5.0,3924,1831,1552,997
+B Front room,small_items,Ground panel anchors and road straps,15.0,2440,1163,1437,2050
+B Front room,small_items,House tie-downs,20.0,2440,1163,1437,2050
+B Front room,small_items,Outside storage for the ground panels,8.0,2440,1163,1437,2050
+B Front room,small_items,Baffle in the drinking tank,3.0,2785,410,1174,1110
+B Front room,small_items,Tank and pump for caught water,4.0,5496,1923,1067,360
+B Front room,small_items,Ladder at the bed window,4.0,-1300,1946,2000,500
+B Front room,small_items,Wet media in the shelves and at the vines,10.0,3935,270,2032,1000
+B Front room,small_items,Wheel covers and their frames,12.0,3390,1073,637,1800
+B Front room,small_items,Outside doors for battery and inverter bay,8.0,1625,624,501,1680
+B Front room,small_items,Drip barrier and pipe insulation under the floor,6.0,1725,400,1082,530
+B Front room,small_items,"Backup diesel heater with housing, exhaust, own battery and 5 L of fuel",26.0,4475,523,567,650
+B Front room,small_items,"Kitchen duct, wall caps and flaps for hood and shower fan",3.0,2580,1866,1287,1600
+B Front room,windows_doors,window south 500,42.1,858,0,2387,715
+B Front room,windows_doors,window south 1515,108.9,2440,0,2387,1850
+B Front room,windows_doors,window south -2000,15.7,-1600,0,2587,800
+B Front room,windows_doors,window rear 1000,21.2,5676,1350,2222,700
+B Front room,windows_doors,window far 2050,25.3,2675,2146,2294,1250
+B Front room,windows_doors,window far -1800,28.3,-1350,2146,2627,900
+B Front room,windows_doors,window front 550,23.6,-2450,1050,2587,1000
+B Front room,windows_doors,skylight,48,2440,577,3277,1930
+B Front room,windows_doors,door,28,1370,2146,1837,760
+B Front room,water,drinking water on the road,30,2785,410,1174,1110
+B Front room,water,garden tanks on the road,25,1725,400,1082,530
+B Front room,cargo,belongings in stairs,45,480,1871,1368,960
+B Front room,cargo,belongings in front bench,60,275,750,1062,550
+B Front room,cargo,belongings in sun bench,40,992,275,1062,875
+B Front room,cargo,belongings in kitchen,90,2580,1866,1287,1600
+B Front room,cargo,belongings in aisle,35,2440,1163,1437,2050
+B Front room,shell,lower shell,842.6,2838,1073,2077,5676
+B Front room,shell,deck shell,248.9,-1225,1073,2550,2450
+B Front room,chassis,neck,250.5,-1150,1073,1737,2300
+B Front room,chassis,lower frame,584.5,2838,1073,547,5676
+B Front room,chassis,axles and wheels,415.0,axle,1073,397,900
+C Sky room,power_wiring,low power box,10,-322,503,1082,330
+C Sky room,interior,low power box,4,-322,503,1082,330
+C Sky room,trailer_extras,chemical box,2,-322,1643,1327,330
+C Sky room,climate,outdoor units,50,-322,1073,1082,330
+C Sky room,battery,battery box,316,1625,624,501,1680
+C Sky room,water_system,treated greywater,12,3350,1073,622,900
+C Sky room,water_system,waste tank,9,430,1073,602,620
+C Sky room,trailer_extras,winter fuel can,1,5360,1525,592,300
+C Sky room,bathroom,shower,53,410,423,1862,820
+C Sky room,interior,linen cabinet,9,985,250,1837,300
+C Sky room,bathroom,basin,14,985,685,1662,300
+C Sky room,bathroom,toilet,12.3,300,1227,1237,600
+C Sky room,interior,bath wall,10,1155,450,1887,30
+C Sky room,interior,stair wall,12,585,1623,1887,1170
+C Sky room,interior,shelf over the bath,6,570,804,3107,1140
+C Sky room,interior,stairs,26,480,1892,1368,960
+C Sky room,water_system,catch tank,4,565,1895,1047,270
+C Sky room,garden_doser,"cleaning, mushrooms",15.5,1390,300,1887,400
+C Sky room,interior,"cleaning, mushrooms",8,1390,300,1887,400
+C Sky room,water_system,garden tanks,25,1875,400,1082,530
+C Sky room,water_system,drinking water,19,2725,410,1174,1110
+C Sky room,water_system,water treatment,48,3430,518,1082,280
+C Sky room,garden_doser,"root trays, vines above",90,2590,400,2307,1980
+C Sky room,garden_doser,stacked shelves,50,4085,270,2032,1000
+C Sky room,interior,kitchen,95,2780,1866,1287,1600
+C Sky room,water_system,kitchen,40,2780,1866,1287,1600
+C Sky room,interior,wall cupboards,9,3315,1986,2762,530
+C Sky room,interior,shelf over the window,3,2510,2036,2837,1060
+C Sky room,garden_doser,dosing machine,162.5,4124,1831,1552,997
+C Sky room,power_wiring,power bay,85,4122,1841,2717,1065
+C Sky room,interior,power bay,25,4122,1841,2717,1065
+C Sky room,interior,sun bench,22,-2120,1073,2000,600
+C Sky room,interior,far bench,14,-1075,360,2000,1350
+C Sky room,interior,table,11,-1250,1070,2220,900
+C Sky room,climate,climate units,41,1382,1073,3112,415
+C Sky room,climate,climate units 2,33,1785,1478,3112,370
+C Sky room,interior,bed,40,5348,1073,1137,1336
+C Sky room,interior,clothes shelf,3,-200,475,2350,320
+C Sky room,interior,deck guard,8,-15,819,2365,30
+C Sky room,interior,bedroom curtain,4,4665,1073,3152,20
+C Sky room,solar,roof panel far 1,14,-1533,1709,3427,2054
+C Sky room,solar,roof panel far 2,14,531,1709,3427,2054
+C Sky room,solar,roof panel far 3,14,2595,1709,3427,2054
+C Sky room,solar,roof panel sun 1,14,-1463,437,3427,2054
+C Sky room,solar,roof panel sun 2,14,601,437,3427,2054
+C Sky room,solar,roof panel sun 3,14,4640,437,3427,2054
+C Sky room,solar,ground panels,110,2590,1163,1437,2050
+C Sky room,power_wiring,wiring,63,2708,1073,2737,6016
+C Sky room,climate,ducts,27,2708,1073,2737,6016
+C Sky room,interior,"floor, wall and ceiling finishes, trim, lamps",81,2708,1073,2737,6016
+C Sky room,interior,entry steps,12,1570,1846,1037,700
+C Sky room,automation,controls,35,2708,1073,2737,6016
+C Sky room,safety,alarms,25,2708,1073,2737,6016
+C Sky room,trailer_extras,rear guard and tape,35,6116,1073,507,200
+C Sky room,trailer_extras,"lining, wiring, heating of deck",20,-1300,1946,2000,500
+C Sky room,trailer_extras,stiffer shell at the step,25,100,1073,2037,600
+C Sky room,trailer_extras,"second way out, beyond its ladder",11,-1300,1946,2000,500
+C Sky room,trailer_extras,second ladder at the deck,4,-1300,1946,2000,500
+C Sky room,trailer_extras,ladder at the bench window,4,6116,1073,507,200
+C Sky room,trailer_extras,"handrail, blinds, curtain",6,100,1073,2037,600
+C Sky room,trailer_extras,screens closed by hand,10,2590,400,2307,1980
+C Sky room,trailer_extras,air duct and grilles at the bed,3,-1300,1946,2000,500
+C Sky room,trailer_extras,hand vent in the front door,1,1570,1846,1037,700
+C Sky room,trailer_extras,frame under the power bay,12,4122,1841,2717,1065
+C Sky room,trailer_extras,patches at rear window and hatch,9,4122,1841,2717,1065
+C Sky room,small_items,Wet root media left in the trays,35.0,2590,400,2307,1980
+C Sky room,small_items,Living plants,15.0,2590,400,2307,1980
+C Sky room,small_items,Water left in channels and pipes,8.0,4085,270,2032,1000
+C Sky room,small_items,Garden front and end panes with sliders,30.0,2590,400,2307,1980
+C Sky room,small_items,Fire barrier over the battery and around the power bay,25.0,1625,624,501,1680
+C Sky room,small_items,Battery box heating and stone guard,12.0,1625,624,501,1680
+C Sky room,small_items,Heated covers for the two tanks under the floor,12.0,3350,1073,622,900
+C Sky room,small_items,Dosing machine base and road mounts,20.0,4124,1831,1552,997
+C Sky room,small_items,Side walls of the dosing machine bay,12.0,4124,1831,1552,997
+C Sky room,small_items,Dosing machine parts chosen in December,5.0,4124,1831,1552,997
+C Sky room,small_items,Ground panel anchors and road straps,15.0,2590,1163,1437,2050
+C Sky room,small_items,House tie-downs,20.0,2590,1163,1437,2050
+C Sky room,small_items,Outside storage for the ground panels,8.0,2590,1163,1437,2050
+C Sky room,small_items,Baffle in the drinking tank,3.0,2725,410,1174,1110
+C Sky room,small_items,Tank and pump for caught water,4.0,565,1895,1047,270
+C Sky room,small_items,Ladder at the bed window,4.0,-1300,1946,2000,500
+C Sky room,small_items,Wet media in the shelves and at the vines,10.0,4085,270,2032,1000
+C Sky room,small_items,Wheel covers and their frames,12.0,3390,1073,637,1800
+C Sky room,small_items,Outside doors for battery and inverter bay,8.0,1625,624,501,1680
+C Sky room,small_items,Drip barrier and pipe insulation under the floor,6.0,1875,400,1082,530
+C Sky room,small_items,"Backup diesel heater with housing, exhaust, own battery and 5 L of fuel",26.0,4475,523,567,650
+C Sky room,small_items,"Kitchen duct, wall caps and flaps for hood and shower fan",3.0,2780,1866,1287,1600
+C Sky room,windows_doors,window south 1665,105.9,2590,0,2387,1850
+C Sky room,windows_doors,window south 4716,42.0,5216,0,2287,1000
+C Sky room,windows_doors,window south -2350,23.6,-1730,0,2587,1240
+C Sky room,windows_doors,window rear 500,39.5,6016,1075,2237,1150
+C Sky room,windows_doors,window far 2250,22.0,2640,2146,2307,780
+C Sky room,windows_doors,window far -1800,27.5,-1350,2146,2627,900
+C Sky room,windows_doors,window front 650,4.6,-2450,1050,2562,800
+C Sky room,windows_doors,skylight,48,2610,575,3277,1870
+C Sky room,windows_doors,door,28,1570,2146,1837,760
+C Sky room,water,drinking water on the road,30,2725,410,1174,1110
+C Sky room,water,garden tanks on the road,25,1875,400,1082,530
+C Sky room,cargo,belongings in stairs,45,480,1892,1368,960
+C Sky room,cargo,belongings in bed,90,5348,1073,1137,1336
+C Sky room,cargo,belongings in kitchen,90,2780,1866,1287,1600
+C Sky room,cargo,belongings in aisle,45,2590,1163,1437,2050
+C Sky room,shell,lower shell,882.2,3008,1073,2077,6016
+C Sky room,shell,deck shell,248.9,-1225,1073,2550,2450
+C Sky room,chassis,neck,253.0,-1150,1073,1737,2300
+C Sky room,chassis,lower frame,590.4,3008,1073,547,6016
+C Sky room,chassis,axles and wheels,415.0,axle,1073,397,900
