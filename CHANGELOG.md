@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Test procedures for loss of cooling, stale air at night, smoke, carbon monoxide and drinking water (`interfaces/test-procedures.md`), with hand sums and a fault table (`sim/interfaces/safety_first.py`). Three new safety mismatches, M-29 to M-31.
+- Test procedures for loss of cooling, stale air at night, smoke, carbon monoxide and drinking water (`interfaces/test-procedures.md`), with hand sums and a fault table (`sim/interfaces/safety_first.py`). Four new safety mismatches, M-29 to M-32. Part 2: refrigerant leak, empty water heater, hot water in every mode (`interfaces/test-procedures-2.md`, `sim/interfaces/gas_and_heater.py`).
 - Interface sheets ICD-02 to ICD-07 between water, garden, dosing machine, climate, electrical and controls, and 25 places where two designs disagree (`interfaces/mismatches.md`, `interfaces/check.py`, `sim/interfaces/`), a running list of them, now 28 (`interfaces/status.md`), a first load list, a draft test plan and its first results. No design and no shared number changed.
 - First failure analysis of water, power, climate and controls: `safety/fmea.csv`, `reports/gate-3/failure-analysis.md`. SYS-006 and SYS-007 are not met. New hazards HZ-53 to HZ-58, new requirement SAF-41.
 - Top towing speed 55 mph (88 km/h), decided by the owner (DEC-030), was 105 km/h. `params/th01.yaml` revision 11 has it, and 15 kg for the second climate unit (DEC-029), a toilet of 8 L/day and a 120 L waste tank (DEC-023). The shared numbers add up to 5,175 kg; the newest likely weight is 5,368 kg (DEC-028). New: hitch load measured before every trip, no chemicals at the power bay, two ways out of every sleeping area, harder rules for lost cooling and stale air, `safety/labels-and-manual.md`.

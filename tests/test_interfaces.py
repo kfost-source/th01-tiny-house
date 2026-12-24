@@ -34,7 +34,7 @@ def test_a_corrected_heater_and_pump_close_their_mismatches(monkeypatch):
 def test_the_register_and_the_list_and_the_test_plan_agree():
     reg = C.load("interfaces/mismatches.yaml"); listed = set(re.findall(r"^\| \*\*(M-\d\d)\*\*", LIST, re.M)); plan = (ROOT / "interfaces/test-plan.md").read_text(encoding="utf-8")
     tests = {t: row for row in plan.splitlines() for t in re.findall(r"^\| \*\*(IT-\d\d)\*\*", row)}
-    assert set(reg) == listed and sum(m["safety"] for m in reg.values()) == 12
+    assert set(reg) == listed and sum(m["safety"] for m in reg.values()) == 13
     for n, m in reg.items():
         assert m["status"] in ("open", "answered", "decided", "closed") and (m["status"] == "open") == (m["decision"] is None), n
         assert all(f in FMEA for f in m.get("fmea", [])), n

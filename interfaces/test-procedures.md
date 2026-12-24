@@ -1,6 +1,8 @@
 # Test procedures, part 1: the tests that protect people
 
-**DRAFT,** 2026-12-24. Written steps for the first five tests of the [test plan](test-plan.md), all by simulation or calculation. Nothing here is tested on real parts, and **a pass never means "safe"**. Some steps ran today and are marked **RAN**; no test is finished.
+**DRAFT,** 2026-12-24. Written steps for the first five tests of the [test plan](test-plan.md), all by simulation or calculation. Nothing here is tested on real parts, and **a pass never means "safe"**. Some steps ran today and are marked **RAN**; no test is finished. [Part 2](test-procedures-2.md) has refrigerant, empty heater and hot water.
+
+**Limits:** the safety review on branch `gate3/safety-review` makes several of them stricter and is not merged. Rows marked **in review** come from there; test against them already.
 
 | | Test | Can start now | Must wait | First answer |
 | --- | --- | --- | --- | --- |
@@ -8,7 +10,7 @@
 | **B** | Stale air at night | Mass balance of two zones, RAN | CONTAM: body, ducts, fan curves | Carbon dioxide holds with one fan. **10 L/s to the bed is not met:** no design has the bed fan. With no fan, the hand vent alone is not enough (M-30) |
 | **C** | Smoke | Table of logic, RAN | Fire model: rooms and materials | **As drawn, 6 of 13 single faults go wrong** |
 | **D** | Carbon monoxide | Mass balance and logic, RAN | CONTAM: pressure and draw-back | **An ordinary alarm misses slow leaks** (M-29) |
-| **E** | Drinking water | Barrier tables, RAN | Hot water over a week; laboratory | Diagram passes; the drops' edges are not drawn. **No automatic flush: fails today** |
+| **E** | Drinking water | Barrier tables, RAN | Real drops and pipe lengths; laboratory | Diagram passes; the drops' edges are not drawn. **No automatic flush: fails today** |
 
 ## Rules for every run
 
@@ -49,10 +51,12 @@
 | Pass limit | From |
 | --- | --- |
 | Sleeping place 35 °C or less for 24 h, without the climate units | SAF-21 |
-| Other rooms at most 3 °C above outdoors, hour by hour | SAF-21 |
-| First alarm when cooling is lost in the hot season, or any room passes 28 °C | SAF-21 |
+| Other rooms at most 3 °C above outdoors, hour by hour | SAF-21; dropped in review |
+| First alarm when cooling is lost in the hot season (in review: with 25 °C or more forecast), or any room passes 28 °C | SAF-21 |
+| If the second means of cooling fails, the house says so before the next hot day | SAF-21, in review |
 | The same, as siren **and** message | SAF-21 |
 | **Children, older or ill people, pregnant women and pets leave at the first alarm** | SAF-21 |
+| Sleeping place also at a wet-bulb temperature of 26 °C or less | SAF-21, in review |
 | Second alarm at 30 °C, separate, louder, own sensor and battery. Everybody leaves then, or when cooling is not back in 30 minutes, whichever is first | SAF-21 |
 | Outside screens on all glass, closed by one person by hand, without power, in 5 minutes. Later, on real parts | SAF-21 |
 | All of it after any one other fault, a false alarm, a broken wire or a wrong mode knob included | SAF-21 |
@@ -84,9 +88,12 @@
 | Pass limit | From |
 | --- | --- |
 | 1,500 ppm or less at the pillow over 8 h; 2,500 with one fan stopped | SAF-14 |
+| With any one fan stopped **1,800 ppm or less, and 7.5 L/s or more to the bed** without anyone's help | SAF-14, in review |
+| Fans stop only on smoke or battery gas, and an alarm then wakes people | SAF-14, in review |
 | Alarm at 2,000 ppm without software and house power, 75 dBA at the pillow; a stopped fan and "house power is off" also wake people | SAF-14 |
 | 10 L/s or more to the bed place at all times, by its own supply fan | SAF-14 |
 | Vent open by hand in 60 s; 7.5 L/s with power lost | SAF-14, SYS-006 |
+| Air at the pillow 16 °C or more. Vent and intakes 3 m or more from heater exhaust and battery vent, clear of 0.5 m of snow; intakes can be shut by hand against smoke outdoors | SAF-14, in review |
 
 **Results of today,** ppm at the pillow, asleep / awake at rest. CALCULATED, inputs ASSUMED:
 
@@ -101,7 +108,7 @@
 | Hand vent, and a bed window open equally little | 1,600 / 2,200 | |
 | **One bed window wide open,** 0.78 x 0.68 m | **700 / 900** | |
 
-**Reading it.** Behind a door there is little time once every fan has stopped, so the curtain is better. In still air at 2 K **the hand vent alone swaps only 1.7 L/s,** and 5 with a bed window open equally little: both below the 7.5 of SYS-006. **One bed window wide open swaps about 23 L/s, right at the bed.** Without wind and without a difference in temperature nothing moves. In the row "one fan stopped, two thirds to the bed" the bed gets 5 L/s: the 10 L/s limit fails although the carbon dioxide passes.
+**Reading it.** Behind a door there is little time once every fan has stopped, so the curtain is better. In still air at 2 K **the hand vent alone swaps only 1.7 L/s,** and 5 with a bed window open equally little: both below the 7.5 of SYS-006. **One bed window wide open swaps about 23 L/s, right at the bed.** Without wind and without a difference in temperature nothing moves. In the row "one fan stopped, two thirds to the bed" the bed gets 5 L/s: the 10 L/s limit fails, and so does the 7.5 L/s in review. Behind a door 1,730 / 2,360 ppm also fails the 1,800 in review for people awake; behind the curtain it passes.
 
 **For the emergency card, PROPOSED:** no smoke, but bad air: open **a bed window wide**. Never the lounge window above the heater's exhaust or the rear escape window while the backup heater runs: fumes could come in. If the carbon monoxide or smoke alarm sounds: leave.
 
@@ -115,7 +122,7 @@
 
 **The rule tested, PROVISIONAL until a fire engineer decides:** smoke wins. Both fresh-air fans go off and stay off until a person resets them; smoke and carbon monoxide alarms both sound; everybody leaves. Carbon monoxide **without** smoke gives full fans.
 
-**For the fire engineer:** does the bed's own supply fan stop as well? We assume yes: every fan that moves air, the bed fan and the room unit included. Not in the decision yet.
+**Also decided by the project coordinator, provisional:** the bed's own supply fan stops too, because it could carry smoke to the bed. Room cooling may come back by itself after 30 quiet minutes, only if both smoke alarms are silent **and neither has failed**; the fresh-air fans still wait for a person. All of it is for a fire engineer to confirm.
 
 **Set up now:** `safety_first.py`, function `house()`: smoke yes or no, carbon monoxide yes or no, and 14 states (nothing broken, or one of 13 parts). Two designs:
 
@@ -129,7 +136,7 @@
 **Run**
 
 1. The table: same command as in B. Later, the same cases on the control system's simulated house, once that is merged; the table is then the expected answer.
-2. There, too: smoke, silence, a power cut, power back. No fan may start before a person resets it.
+2. There, too: smoke, silence, a power cut, power back. No fresh-air or bed fan may start before a person resets it. Cooling comes back after 30 quiet minutes, and **not** when one alarm is dead, silent by fault or has a flat battery, nor after a power cut that wiped the 30 minutes.
 3. Each fire with fans off as ruled, then with fans left on, to see what the rule is worth.
 4. Each fire with the nearest alarm dead, and with the nearest exit blocked. People in the bathroom and asleep in the raised place are included.
 
@@ -157,7 +164,7 @@
 
 "Right" means right for these 13 faults, on paper, and only if the proposal is built as described.
 
-**A false smoke alarm** (or that output stuck on) stops the fresh air without a fire, in both designs. In July the room unit's stop matters even more: the [failure analysis](../reports/gate-3/failure-analysis.md) ranks a false alarm in an empty house as its seventh worst point and proposes that cooling returns after 30 quiet minutes. **Open:** the present decision covers the two air fans only; when the room unit may return is not decided. A carbon dioxide alarm at the bed would guard against forgotten fans; it is not designed yet.
+**A false smoke alarm** (or that output stuck on) stops the fresh air without a fire, in both designs. In July the room unit's stop matters even more: the [failure analysis](../reports/gate-3/failure-analysis.md) ranks a false alarm in an empty house as its seventh worst point and the rule that cooling returns after 30 quiet minutes answers a false alarm that stops by itself. **Left over:** a stuck or dead alarm keeps the cooling off for good, which still fails SAF-21. At the least it must send a message at once. A carbon dioxide alarm at the bed would guard against forgotten fans; it is not designed yet.
 
 **Save also:** the table; for fires, temperature, carbon monoxide and sight at 1.5 m along both ways out and at the pillow, every second, and pictures at 30, 60, 120 and 180 s.
 
@@ -183,6 +190,7 @@
 | Pass limit | From |
 | --- | --- |
 | 9 ppm or less at the pillow over 8 h | SAF-23 |
+| A low-level sensor stops the heater within 60 s of 35 ppm, and the listed alarm stops it too. The burner then stays locked until a person resets it at the heater | SAF-23, in review |
 | Heater off within 60 s of the alarm. A second way outside its electronics: a fuel valve **closed by the carbon monoxide alarm**, and a fuel tap in reach | SAF-23 |
 | Hood, shower and mushroom fan never together with the heater, locked by hardware; hood only with a window open | SAF-23, M-01 |
 | House pulled down by 5 Pa or less with every allowed set of fans | SAF-23 |
@@ -207,7 +215,7 @@ With carbon monoxide and **no** smoke, one part broken:
 | Signal to the fans lost | fans stay on low | right |
 | Smoke output stuck on, or house power lost | alarm sounds, heater stops, **fans are off: leave** | the same |
 
-**Reading it.** An ordinary listed alarm (UL 2034) may wait 60 to 240 minutes at 70 ppm and must stay silent at 30 ppm for 30 days (SOURCED, M-29). **A leak that ends anywhere between 9 and 70 ppm can go on all night without a sound.** The house needs a low-level meter beside the ordinary alarm. And full fans take hours to clear the house, so the fans never replace leaving.
+**Reading it.** An ordinary listed alarm (UL 2034) may wait 60 to 240 minutes at 70 ppm and must stay silent at 30 ppm for 30 days (SOURCED, M-29). **A leak that ends anywhere between 9 and 70 ppm can go on all night without a sound.** The house needs a low-level meter beside the ordinary alarm. The 35 ppm sensor now in review closes most of this gap; **between 9 and 35 ppm nothing sounds or stops yet.** And full fans take hours to clear the house, so the fans never replace leaving.
 
 **Save also:** leak, flows and level each minute; pressure for each set of fans; the lock's table.
 
@@ -226,7 +234,7 @@ With carbon monoxide and **no** smoke, one part broken:
 3. `python -m pytest tests/test_water.py tests/test_interfaces.py`.
 4. Measure on the drawing, once there is one: height and bore of every open drop; whether each vessel is open at the top; the length of every dead stub, for [dead pipes](dead-pipes.md).
 5. `python sim/water/water.py` for pressures (needs WNTR), then draw hard at one tap with the main shut: does any other point fall below outdoor pressure?
-6. Hot tank minute by minute for a week in each of the eight modes. **No script yet;** `water.py` only gives the cooling: 60 °C falls to 50 in 6 h and 42 in 12 h (CALCULATED there).
+6. Hot tank through a week: part 2, H.
 
 **Planted fault,** RAN: join each open drop with a pipe, one at a time. 14 of 16 are caught. The two others join water of the same kind, so the diagram check **cannot** see them: the fill hose to the tank, which protects the *supplier's* water, and the loop shower to its own pan. Check the first by eye.
 
@@ -237,7 +245,7 @@ With carbon monoxide and **no** smoke, one part broken:
 | No open path to drinking water with any one fault. With two faults: listed, with an owner (PROPOSED) | test plan, SYS-006 |
 | No dead pipe longer than 1 m | SAF-12 |
 | **Automatic** flush after 3 days without use. **Fails today:** hand taps cannot flush themselves | SAF-12 |
-| Stored hot water 60 °C or more, with a thermometer that warns; after any time below 55 °C none is drawn before it was back at 60, saving modes included | SAF-12 |
+| Hot water: the full test is [part 2, H](test-procedures-2.md). Stored at 60 °C or more, with a thermometer that warns; after any time below 55 °C none is drawn before it was back at 60, saving modes included | SAF-12 |
 | Cold water 25 °C or less; after 24 h above that, an alarm that needs no server | SAF-12 |
 | Loop shower water is not kept from one shower to the next. Later: less than 1 colony of Legionella per mL after 14 idle days | SAF-12 |
 
@@ -263,4 +271,4 @@ The loads that do have watts and hours add up to 26.8 kWh a day if each ran at f
 
 ## Next procedures
 
-Refrigerant leak (IT-03, M-02), empty water heater (IT-06, M-23), hot water in every mode (IT-05, M-20), loss of heating (IT-25 in part, SAF-22), then the power-loss tests.
+[Part 2](test-procedures-2.md): refrigerant leak, empty water heater, hot water in every mode.
