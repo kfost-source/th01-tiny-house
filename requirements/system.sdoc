@@ -73,7 +73,8 @@ STATEMENT: The house shall run 72 hours without sun in Energy saver mode.
 PASS_LIMIT: Six packs, 30 kWh when new, now aged to 80%. Full at the start, never below 20% charge. No sun, shore or truck power. Weather: the average day of every month in all five study cities, January in Minneapolis included. For 72 hours fridge, fresh air, water, alarms, lights and a room between 16 and 30 °C never stop. That allows 6.4 kWh/day.
 PROOF: VT-11 simulation, then a test.
 BASIS: SOURCED, owner's brief for the 72 hours. Battery age, lowest charge, weather and room limits ASSUMED. 30 x 0.8 x 0.8 / 3 = 6.4 kWh/day CALCULATED. The shared number for a new battery still allows 10% charge; the electrical study (DEC-024) settles which.
-STANDING: Not met. Energy saver uses about 7.0 kWh/day in mild weather and 9.1 in a Minneapolis January (CALCULATED by the electrical study from ASSUMED loads, not reviewed). A new battery gives 8.0 a day, an aged one 6.4. So it holds with a new battery in mild weather, needs a stricter step near 6 kWh/day when aged, and fails in deep cold without outside power.
+STANDING: Not met. Energy saver uses about 7.0 kWh/day in mild weather and 9.1 in a Minneapolis January (CALCULATED by the electrical study from ASSUMED loads, not reviewed). A new battery gives 8.0 a day, an aged one 6.4. A later run of that study finds that ordinary Energy saver never reaches 72 hours on six packs. A stricter step does, in 97 to 100% of cases from a full new battery: diesel heater, no hot water, no drying or cooling, one simple hot meal, little internet.
+COMMENT: Open for the owner: whether the 72 hours may be met by that stricter step. That is weaker than the brief, which asks for them in Energy saver mode, so the requirement is not changed here. It would also have to be shown that people can live safely in it: temperature, humidity and fresh air are not checked.
 
 [REQUIREMENT]
 UID: SYS-004
@@ -95,7 +96,7 @@ STATEMENT: No interior surface shall fall below the dew point at -10 °C outside
 PASS_LIMIT: At those conditions every surface that faces the rooms, frames, corners and fasteners included, is above 11.6 °C, which is a temperature factor of 0.70 or more.
 PROOF: VT-09 thermal-bridge model of every joint and window edge, then an infrared survey.
 BASIS: SOURCED, owner's brief for the conditions. 11.6 °C and 0.70 CALCULATED (Magnus formula).
-STANDING: Not studied for the rooms.
+STANDING: Partly met in the model for room air (DEC-027): every chosen joint stays dry, with only 0.7 to 0.9 °C to spare at the floor corner, the power bay and the skylight corner. Behind tight furniture corners get wet, so a 20 mm air gap is needed.
 COMMENT: The inside of the closed garden runs wetter than this test and its frames will get wet in frost. SAF-20 covers it: that water must drain and dry.
 
 [REQUIREMENT]

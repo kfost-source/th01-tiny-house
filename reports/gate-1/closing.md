@@ -22,10 +22,10 @@ Weights are CALCULATED from ASSUMED parts, power is SIMULATED. The gooseneck fig
 | Standing | How many | Which |
 | --- | --- | --- |
 | Met on paper | 3 | SAF-14, LEG-02, 04 |
-| Partly met | 6 | SYS-004, 013, 015, SAF-11, 15, 29 |
+| Partly met | 7 | SYS-004, 005, 013, 015, SAF-11, 15, 29 |
 | **Not met** | 14 | SYS-001, 003, 009, 011, 014, SAF-03, 06, 12, 17, 21, 22, 28, LEG-01, 03 |
 | Not designed yet, or only as a concept | 15 | SAF-05, 07, 09, 13, 18, 20, 23, 24, 26, 31 to 36 |
-| Not studied or not started | 20 | SYS-002, 005 to 008, 010, 012, 016 to 018, SAF-01, 02, 04, 08, 10, 16, 19, 25, 27, 30 |
+| Not studied or not started | 19 | SYS-002, 006 to 008, 010, 012, 016 to 018, SAF-01, 02, 04, 08, 10, 16, 19, 25, 27, 30 |
 
 Humidity, daylight and escape were met on floor plan B of the old trailer. **The gooseneck has another shape and about 20% more shell, so these must be shown again, and so must every figure here on heat, cold and power.** By the reviewer's hand sum the 3.5 kW backup heater has no reserve left in the bigger body.
 
@@ -37,7 +37,7 @@ The fourteen that are not met:
 | SYS-011 Escape | No safe second way out of the raised bed, more than 1.9 m above the road | Two ways, without power or tools |
 | SAF-28 Room to turn | 117 mm to the cab on level ground, gone at about 7 degrees of tilt | 75 mm at 6 degrees |
 | SYS-014 Harvest | About 660 g/day at most in the best months, 298 in winter mode | 800 and 300 g/day |
-| SYS-003 Three days without sun | Energy saver uses about 7.0 kWh/day in mild weather and 9.1 in a Minneapolis January. An aged battery gives 6.4, a new one 8.0. The loads are not reviewed yet | 72 hours in every month with an aged battery |
+| SYS-003 Three days without sun | Ordinary Energy saver never reaches 72 hours on six packs. A stricter step does with a new battery: diesel heater, no hot water, no drying or cooling. Draft of the electrical study | 72 hours in every month with an aged battery |
 | SAF-03 Stable on the road | Holds at 88 km/h by model. At 105 km/h it only just passes with 19% on the hitch and fails with 18% | 105 km/h in every allowed loading. No hitch share between 17 and 21% leaves room for that |
 | SYS-009 Leaks | Stopped in about 38 seconds with all taps shut. Not known while a tap runs. A leak at the drinking tank cannot be shut off by itself | 60 seconds, always |
 | SAF-12 *Legionella* | Hand taps cannot flush by themselves | Automatic flush after 3 days |
@@ -56,7 +56,7 @@ The fourteen that are not met:
 4. **Find a safe second way out of the raised bed.** If there is none, nobody sleeps there and the trailer choice is open again.
 5. **Settle the harvest against weight and power** (DEC-021). If 800 g/day does not fit, the owner decides on the target.
 6. **Find a second way to keep one place cool** when the main cooling fails. Until then nobody who cannot leave alone, pets included, may stay behind when the forecast is above 32 °C.
-7. **Write the missing lists:** automated functions (SYS-007) and the failure table (SYS-006). Bring energy saver down to about 6 kWh/day for an aged battery, and size outside power for deep cold.
+7. **Write the missing lists:** automated functions (SYS-007) and the failure table (SYS-006). Decide with the owner whether the 72 sunless hours may be met by a stricter step than Energy saver, which is weaker than the brief, and check that people can live safely in it.
 8. **Settle the open water points** (DEC-023): emptying before frost, leaks while a tap runs, and flushing. The loop shower stays locked off until germ tests pass.
 9. **Read the published NFPA 1192 and NFPA 70** before the exits, gas, fuel and electrical details are frozen.
 10. **All 45 hazards are still open.** 37 of them could badly hurt or kill. None of those may be open at Gate 3.
