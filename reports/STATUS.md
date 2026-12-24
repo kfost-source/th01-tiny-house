@@ -34,6 +34,6 @@ Crop optimizer, daylight study and roof plan together, see `reports/gate-1-plan.
 
 - **Result:** the baseline layout fails the sway test at 105 km/h and passes at 88 km/h. A tongue 0.3 m longer passes at 105 for the planned load with little margin, and comfortably at 88. Design towing speed is 88 km/h for now. All cargo at the rear wall makes the swing grow at 105.
 - **Files:** `reports/gate-1/tongue-load-and-sway.md`, `sim/towing/`, `decisions/DEC-012.md`, `tests/test_towing.py`.
-- **Full-size dosing machine (owner's choice):** place it over the axles. With the 986 kg shell the mass margin is 7.9%, under the 10% rule.
+- **Full-size dosing machine (owner's choice):** place it over the axles. At 2,420 mm body width with the 956 kg shell the mass margin is 8.5%, under the 10% rule.
 - **Unproven:** every place, tyre and truck value is assumed. With them varied, 105 km/h does not hold reliably.
 - **Next:** settle the 8.5 m overall length, which the longer tongue passes slightly; then set `body_front_x` to 1,800 mm after the running studies are merged; tyre data; repeat with the real layout.

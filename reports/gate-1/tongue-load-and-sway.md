@@ -120,6 +120,19 @@ Bold is a fail.
 - Ready-to-tow mass becomes 4,180 kg, a margin of 7.9% to the cap. That is under the 10% rule for this stage (CALCULATED).
 - Tongue load is 1,087 lb, 13 lb under the Cybertruck limit. Its fixings and road shock are not covered here: ICD-01 found no fixed mounts.
 
+**Current best estimate: body 2,420 mm wide.** The owner accepted that width (DEC-004), and the wall core study gives a 956 kg shell for it. Same machine, garden and battery, longer tongue, wheels moved inward with the body (SIMULATED):
+
+| Machine stands | Left at 105, planned load | Left at 105, 10% of cargo at the rear | Left at 88, both |
+| --- | --- | --- | --- |
+| At the front | **5.2%** | **7.6%** | 1.2 to 1.6% |
+| **Over the axles** | 2.5% | 3.6% | 0.5 to 0.8% |
+| At the rear | 3.8% | **5.3%** | 0.8 to 1.0% |
+
+- Ready to tow 4,150 kg (9,149 lb), margin 8.5%: still about 68 kg short of the 10% rule (CALCULATED). Tongue load 1,079 lb.
+- Without the longer tongue, the planned load still fails at 105 (7.5%) and passes at 88 (1.6%).
+- The narrower wheel track costs some side grip in reserve: the least loaded wheel keeps 38% of its load in the lane change, against 41% at 2,550 mm.
+- This rerun and the 2,550 mm one above were not independently reviewed.
+
 ## 6. Checks, including the ones that failed
 
 - **Published case:** critical speed 34.1 m/s in [Vizi and others, IEEE IV 2026](https://doi.org/10.1109/IV66570.2026.11623936), a car with a 985 kg trailer. Flat model 34.75, Chrono 34.20. Within 2%.
