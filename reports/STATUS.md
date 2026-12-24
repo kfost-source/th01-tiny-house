@@ -264,3 +264,17 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** no joint built or tested, the glazed wall in 3D, ageing of glue and foam, most conductivities of window parts.
 - **Checked:** by a separate reviewer, 10 findings, acted on or stated. The corrections were tested, not reviewed again.
 - **Files:** `reports/gate-1/shell-joints.md`, `decisions/DEC-027.md`, `sim/shell-joints/`, `tests/test_shell_joints.py`.
+
+## Interface sheets (Gate 3, first part, 2026-12-24)
+
+- **Result:** six sheets say what passes between water, garden, dosing machine, climate, electrical and controls, with owner and behaviour on failure. **25 mismatches found at first,** seven touching people's safety or health, `interfaces/mismatches.md`.
+- **Worst:** inverters right above the machine that holds acid and nitrate salts; no lock between backup heater and extraction fans; refrigerant above the limit of SAF-25; without level sensors the dosing machine sends about 121 L/day instead of 20; loss of either battery half stops the tap water.
+- **Files:** `interfaces/`, `sim/interfaces/`, `tests/test_interfaces.py`. `params/th01.yaml` and the other designs were not touched.
+- **Unproven:** the dosing results come from that project's own simulator with assumed loops of 43 L; controls are quoted from working notes; nothing is built or measured.
+- **Running list:** `interfaces/status.md`, now 28 mismatches, 9 of them about safety or health: 15 open, 7 answered on paper, 6 decided, none closed.
+- **Test plan:** `interfaces/test-plan.md`, a draft of 25 tests. Begun: single losses and drinking-water barriers as tables of logic (`first-tests.md`), dead pipes (`dead-pipes.md`), the dosing machine with a level unit (SIMULATED, `tests/test_dosing_unit.py`).
+- **Load list:** `interfaces/loads.yaml`, 53 loads, 43 with gaps for their owners.
+- **Level unit:** the unchanged dosing machine can be told when to feed through its level signal, but only if the unit changes its offset while the machine is idle and each loop is entered as 44 L or less.
+- **Checked** in three rounds by separate reviewers, 13, 14 and 10 findings, acted on; corrections tested, not reviewed again.
+- **Next:** each owner settles the mismatches; check ICD-07 against the control report when it is merged; add trailer, body and positions after the trailer choice.
+- **Tests skipped, not passed:** the six in `tests/test_dosing_unit.py` need `NDM` set to `v3/controls` of the dosing machine's repository, and nine in `test_moisture.py` and `test_spare_weight.py` need weather files (`reports/gate-0/budget_check.py`). A full run without them says nothing about those.
