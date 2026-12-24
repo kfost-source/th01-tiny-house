@@ -106,3 +106,41 @@ def test_onshape_answer_is_read():
 def test_onshape_without_keys_says_what_is_missing(monkeypatch, tmp_path):
     monkeypatch.delenv("ONSHAPE_ACCESS_KEY", raising=False)
     with pytest.raises(SystemExit, match="ONSHAPE_ACCESS_KEY"): onshape.Client(tmp_path / "calls.json")
+
+
+# releasing: cad/ holds read-only FreeCAD and Blender files, as Git LFS leaves them in a fresh checkout
+@pytest.fixture
+def release(tmp_path):
+    import json, os, stat
+    import build
+    src, dst = tmp_path / "out", tmp_path / "cad"; log = []; held = dict(ours=[], theirs=[])
+    for base, text in ((src, "new"), (dst, "old")):
+        for f in build.paths("m", base).values(): f.parent.mkdir(parents=True); f.write_text(text)
+        (base / "parity/m").mkdir(parents=True); (base / "parity/m/summary.txt").write_text(text)
+    P2 = build.paths("m", dst); [os.chmod(P2[k], stat.S_IREAD) for k in ("FC", "BL")]
+    def lfs(*a):
+        log.append(a)
+        if a[0] == "locks": return json.dumps({k: [dict(path=x) for x in v] for k, v in held.items()})
+        os.chmod(tmp_path / a[1], stat.S_IWRITE | stat.S_IREAD); return ""       # git lfs lock makes the file writable
+    return lambda call=lfs: build.release("m", src, call, dst), P2, held, log, lfs
+
+
+def test_release_locks_then_replaces(release):
+    run, files, _, log, _ = release; run(); assert [f.read_text() for f in files.values()] == ["new"] * 3 and log[1:] == [("lock", "cad/freecad/m.FCStd"), ("lock", "cad/blender/m.blend")]
+
+
+def test_release_stops_when_someone_else_holds_the_lock(release):
+    run, files, held, log, _ = release; held["theirs"].append("cad/blender/m.blend")
+    with pytest.raises(SystemExit, match="someone else"): run()
+    assert [f.read_text() for f in files.values()] == ["old"] * 3 and len(log) == 1
+
+
+def test_release_never_clears_the_read_only_mark_itself(release):
+    run, files, _, _, lfs = release
+    with pytest.raises(SystemExit, match="still read-only"): run(lambda *a: lfs(*a) if a[0] == "locks" else "")      # a lock that did not take
+    assert [f.read_text() for f in files.values()] == ["old"] * 3
+
+
+def test_release_locks_a_new_file_after_writing_it(release):
+    import os, stat
+    run, files, _, log, _ = release; os.chmod(files["FC"], stat.S_IWRITE); files["FC"].unlink(); run(); assert files["FC"].read_text() == "new" and ("lock", "cad/freecad/m.FCStd") == log[-1]
