@@ -7,7 +7,7 @@ Status: Concept. 2026-12-24. Serves gap C-19, SYS-001 and SYS-011. This is engin
 1. **Design basis: build and inspect the house to NFPA 1192, the recreational vehicle (RV) standard.** It is the only one of the five paths that fits a small house that moves often, and several places that allow wheeled homes ask for it.
 2. **The legal category is a separate choice, made place by place.** Building to the RV standard does not make the house a legal home. The federal RV exemption covers only vehicles designed for recreation and not as a primary residence, and our brief describes a home. Never declare it an RV in one place and a permanent home in another without checking that both can be true.
 3. **Make the body narrower than 8 ft.** At today's 2,550 mm (8.37 ft) the house meets the federal size test for a *manufactured home*, if it is designed as a dwelling. Below 2,438 mm (8.00 ft) it does not, and it also meets the 96 inch width limit that some states keep on smaller roads. We recommend **2,420 mm as the largest finished width**. This is the owner's choice: see [DEC-004](../../decisions/DEC-004.md).
-4. **Build to the stricter of the RV standard and the tiny-house appendix of the residential code** wherever both can be met. That keeps the later door to a local dwelling permit as wide as possible. It does not open it.
+4. **Build to the stricter of the RV standard and the tiny-house appendix of the residential code** wherever both can be met within the weight cap. That keeps the later door to a local dwelling permit as wide as possible. It does not open it.
 
 Confidence: high on the federal size test and the RV exemption, medium on state rules, low on any one city until its office answers.
 
@@ -99,6 +99,16 @@ These examples were chosen because their sources could be read, and to show how 
 4. **Ceilings.** The tiny-house appendix asks for 2,032 mm (6 ft 8 in) in living spaces and 1,930 mm (6 ft 4 in) in kitchen and bathroom ([2021 text, Seattle version](https://seattle.gov/documents/Departments/SDCI/Codes/SeattleResidentialCode/2021SRCAppendixQ.pdf)). Lamps and ducts may not hang lower. Use these as layout limits.
 5. **Exits.** A secondary source says NFPA 1192 wants at least two separate ways out of the sleeping and living spaces, which matches SYS-011. Sizes are UNREAD.
 6. **Greywater reuse must ship switched off.** Oregon treats greywater as [sewage](https://www.oregon.gov/deq/Residential/Documents/onsite-RVsitingWWfs.pdf) that may not go on the ground, and allows toilet flushing only at its [strictest level](https://www.epa.gov/waterreuse/oregon-onsite-collected-waters-onsite-non-potable-water-reuse), with bacteria tests three times a week. California needs [disinfection](https://19january2025snapshot.epa.gov/waterreuse/summary-californias-water-reuse-guideline-or-regulation-onsite-non-potable-water-reuse) and local approval. Both rules were written for buildings; how they apply to a vehicle is open. Reuse saves only 5 L/day (ASSUMED budget), so it is a weak reason to take on this burden. Size the waste tanks as if reuse were never allowed (gaps C-06, C-07).
+
+7. **Foam walls and fire.** The recommended basis does **not** ask for gypsum board over the foam, as far as we could read. The clause text comes from NFPA committee papers of the 2021 cycle, not the 2026 edition, which is still UNREAD.
+
+| Rule set | What it asks of foam in walls and ceilings | Applies to TH-01? |
+| --- | --- | --- |
+| [NFPA 1192](https://docinfofiles.nfpa.org/files/AboutTheCodes/1192/1192_A2025_REC_AAA_FD_Agenda_08_23.pdf), clause 6.3.1 in those papers | Foam may not be the **exposed** inside surface. That surface needs a flame spread index of 200 or less (ASTM E84 or UL 723) | Yes, our design basis. The skin with its coating must be tested |
+| [24 CFR 3280.208](https://www.law.cornell.edu/cfr/text/24/3280.208) | 5/16 in gypsum board or an equivalent, or full-scale fire tests. Foam flame spread 75 or less, smoke 450 or less. Floors are not named | Only to a HUD manufactured home. Not if DEC-004 option A is chosen and holds, or the RV exemption applies |
+| Residential code R316.4 ([2018, North Carolina](https://ncosfm.gov/residential/0316-spray-foam-tg-thermal-barrier/open)) | An approved thermal barrier: gypsum board, wood panel, or a system tested to NFPA 275 | Only on path C, such as Colorado or Washington |
+
+**A rule that does not ask for a barrier does not make the wall safe.** Two people would sleep inside plastic foam behind a thin skin. Before the wall is frozen, a fire engineer should judge it (HZ-01, HZ-05), at least for the kitchen, the battery bay, the bed and both exit routes. Without a barrier, path C stays closed unless a tested lightweight barrier is added. This is the one place where we do not follow answer 4 above by default, because gypsum board everywhere would cost 280 to 370 kg (ASSUMED, wall core study).
 
 ## Inputs and method
 

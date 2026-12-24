@@ -34,5 +34,6 @@ Crop optimizer, daylight study and roof plan together, see `reports/gate-1-plan.
 
 - **Result:** build and inspect the house to NFPA 1192, the RV standard. Its legal category, and whether people may live in it, is decided place by place. See `reports/gate-1/legal-path.md`.
 - **Waiting for the owner:** body width of 2,420 instead of 2,550 mm, which stays under the federal manufactured-home size test (a housing lawyer should confirm). See `decisions/DEC-004.md`.
-- **Unproven:** 7 of 24 rows in `requirements/compliance-matrix.csv` are UNREAD, NFPA 1192 among them. The rest were read as summaries, not word for word. No authority has been asked.
+- **Unproven:** 7 of 27 rows in `requirements/compliance-matrix.csv` are UNREAD, NFPA 1192 among them. The rest were read as summaries, not word for word. No authority has been asked.
+- **Foam walls:** the design basis appears to need no gypsum board, only a tested inside surface. That is not a safety finding: a fire engineer must judge the wall.
 - **Next:** read NFPA 1192 (2015 and 2026), then pick an inspector and a first place to park.
