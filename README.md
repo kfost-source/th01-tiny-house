@@ -32,6 +32,7 @@ The full list is in [restated brief and gaps](reports/gate-0/restated-brief-and-
 | [safety/](safety/) | Risk register and hazard list |
 | [garden/](garden/) | Crop and nutrient tables, crop optimizer |
 | [sim/](sim/) | Daylight and roof studies, heat, moisture and water model |
+| [water/](water/) | Water system: parts, connections, diagram and the check that keeps drinking water apart |
 | [tests/](tests/) | Tool checks, parameter tests, grow trial plan |
 | [tools/](tools/) | Version lock, privacy check, rebuild script |
 
