@@ -11,8 +11,8 @@ from scipy.optimize import LinearConstraint, Bounds, milp
 
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parent; sys.path.insert(0, str(ROOT / "params"))
 from check_params import load, load_bumper_pull  # noqa: E402
-if load()["garden"] != load_bumper_pull()["garden"]: print("WARNING: the garden in th01.yaml differs from the one the climate figures were made with (old bumper-pull). Rerun sim/moisture first.")
-P = load(); Z = P["garden"]["zones"]; val = lambda *k: __import__("functools").reduce(lambda d, x: d[x], k, P)["value"]
+# The house model behind the climate figures (sim/moisture) reads the frozen bumper-pull numbers, so this study reads the same file and never mixes in newer ones.
+P = load_bumper_pull(); Z = P["garden"]["zones"]; val = lambda *k: __import__("functools").reduce(lambda d, x: d[x], k, P)["value"]
 C = pd.read_csv(HERE / "crops.csv").set_index("crop"); N = pd.read_csv(HERE / "nutrients_usda.csv").set_index("food").fillna(0)
 # Two adults, one woman and one man aged 19 to 50, per day. US dietary reference intakes; from memory, to be checked against the tables.
 NEED = dict(kcal=4400, protein_g=102, fiber_g=63, vit_a_ug=1600, vit_c_mg=165, vit_k_ug=210, folate_ug=800, vit_e_mg=30, vit_b6_mg=2.6,
@@ -152,4 +152,10 @@ def main():
     print("hand check", hand); json.dump(dict(denver_april=ex, spread=sp, hand_check=hand), open(HERE / "crop_summary.json", "w"), indent=1)
 
 
-if __name__ == "__main__": main()
+def same_numbers():
+    """Stop when TH01_PARAMS names numbers that the stored climate figures were not made with."""
+    old = load(ROOT / "reports/gate-1/params-bumper-pull.yaml"); bad = [k for k in ("garden", "moisture", "energy_full", "energy_winter", "water") if P.get(k) != old.get(k)]
+    if bad and "--climate-redone" not in sys.argv: sys.exit(f"Stopped: TH01_PARAMS has other values for {', '.join(bad)} than the climate figures in sim/moisture were made with. Rerun sim/moisture with the same TH01_PARAMS first, then add --climate-redone.")
+
+
+if __name__ == "__main__": same_numbers(); main()
