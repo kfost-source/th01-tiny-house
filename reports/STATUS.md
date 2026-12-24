@@ -56,14 +56,34 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 3. Confirm the backup heater's listing. Choose foam and fire barrier for the battery box: 34 mm is there for both. The shell study must let the floor carry the frame's sideways shear.
 4. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
 
+## Electrical (2026-12-24)
+
+- **Chosen at concept level (DEC-024):** two equal halves that run apart, each with three battery packs, a 3 kVA inverter/charger, two solar controllers and a 24 V supply. 30.7 kWh and 5.59 kW stay. One failure takes at most one half.
+- **Open hazard:** no listed solar arc detector or ground-fault device found for this design. If none exists, change to the all-in-one inverter. Nothing may be built before that.
+- **Not met:** 72 hours without sun (SYS-003) works only in a strict saver mode with the backup heater, never in the ordinary one. The requirement needs a decision. How damp or hot the house gets in that mode is not checked.
+- **Weight:** 147 kg against 116 budgeted. That leaves the gooseneck house 88 kg short of the 10% rule instead of 57.
+- **For more food:** four more ground panels, about 69 kg, bring 16 to 27 points more crop light. Two more battery packs, 105 kg, bring 0 to 2.
+- **Unproven:** every load, pack resistance, fuse curves, wire lengths on the gooseneck, codes unread. `params/th01.yaml` is not changed; proposed values are in the report.
+- **Locker under the bed (DEC-022) is too small:** 611 mm wide, about 1,200 needed, and it needs a fire barrier. The outdoor climate units or the locker must move.
+- **Next:** settle the locker with the layout, find the solar protection, then redo lengths on the gooseneck layout.
+- **Files:** `reports/gate-1/electrical.md`, `decisions/DEC-024.md`, `electronics/power/`, `tests/test_power.py`.
+- **Checked:** by a separate reviewer twice, 12 and 8 findings, acted on or stated. The last corrections and the locker study were tested, not reviewed again.
+
 ## New weight limit and Gate 1 close-out (job 6, 2026-12-24)
 
-- **Result:** go, with conditions; the 10% weight test is not met, and the part on weight is provisional until the reworked figure is in. 62 requirements (18 top-level, 44 safety and legal), each with a pass limit, proof and owner. 49 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 17 are not met.
+- **Result:** go, with conditions; the 10% weight test is not met, and the part on weight is provisional until the reworked figure is in. 62 requirements (18 top-level, 44 safety and legal), each with a pass limit, proof and owner. 52 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 17 are not met.
 - **Law above 10,000 lb:** no federal commercial licence for private trips, but some states want a special one (California above 10,000 lb). A rear guard and reflective tape come in, unless the house counts as living quarters. A bumper hitch stops at about 10,000 lb with the present 1,100 lb limit. A gooseneck needs a heavier truck.
 - **Files:** `reports/gate-1/closing.md`, `decisions/DEC-019.md`, `requirements/`, `safety/`, `reports/gate-1/legal-path.md`, `tests/test_requirements.py`.
 - **Checked:** by a separate reviewer, 15 findings, acted on. A second check of the corrections and the gooseneck values made 8 more, also acted on.
 - **Unproven:** many pass limits are the team's first choice. State licence rules come from summaries. The published NFPA 1192 is unread.
 - **Old results** about the trailer, layout and climate below were made for the 10,000 lb limit and stay as the record of their time.
+
+## Legal check of the three trailers (2026-12-24)
+
+- **Result:** no law read rules out any of the three everywhere. The goosenecks need a second way out of the sleeping deck. The bumper-pull needs extra side lamps and is over Ford's 60 ft² front limitation as drawn. In California, from 2027 the special licence for all three is only for trailers used exclusively for recreation.
+- **Unproven:** the main points were reviewed separately and corrected, the rest was not. The published NFPA 1192 and most states are unread.
+- **Next:** design the way down from the deck if a gooseneck stays; ask the truck's maker about the front area before choosing a truck.
+- **Files:** `reports/gate-1/legal-three-trailers.md`, `sim/legal-sizes/`, `requirements/compliance-matrix.csv`.
 
 ## Climate units (2026-12-24)
 

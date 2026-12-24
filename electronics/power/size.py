@@ -1,0 +1,203 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Size the electrical system and check it.   python electronics/power/size.py [--packs 6] [--ground 8] [--shelves 0] [--quick]
+
+--packs   battery packs of 5.12 kWh          --ground  430 W ground panels (four per controller)
+--shelves extra lamp-lit shelves in m2, 2.5 kWh/day each for lamps and drying (moisture report)
+--sweep   compare a list of battery and solar sizes over three years of weather
+Needs _scratch/weather (made by reports/gate-0/budget_check.py) unless --quick. Writes results.json and tables.md when run on the standard size.
+"""
+import argparse, json, math, os, sys
+from pathlib import Path
+import yaml
+HERE = Path(__file__).resolve().parent; ROOT = HERE.parent.parent
+P = yaml.safe_load(open(os.environ.get("TH01_PARAMS", ROOT / "params/th01.yaml"), encoding="utf-8"))
+C = yaml.safe_load(open(HERE / "system.yaml", encoding="utf-8"))
+HOT = C["hot_water_kwh"] - P["energy_full"]["hot_water"]["value"]       # kWh/day the house model does not know yet; its small warming effect is left out
+for _e in ("energy_full", "energy_winter"): P[_e]["hot_water"]["value"] = C["hot_water_kwh"]
+B, PV, INV = C["battery"], C["panel"], C["inverter"]
+#      mm2, ohm/km at 75 C, A at 75 C, A at 90 C. Copper; the usual US table for three wires in a raceway at 30 C, typed from memory: ASSUMED until read
+AWG = {14: (2.08, 10.1, 20, 25), 12: (3.31, 6.33, 25, 30), 10: (5.26, 3.98, 35, 40), 8: (8.37, 2.55, 50, 55), 6: (13.3, 1.61, 65, 75), 4: (21.2, 1.01, 85, 95),
+       2: (33.6, 0.636, 115, 130), -1: (53.5, 0.400, 150, 170), -2: (67.4, 0.317, 175, 195), -3: (85.0, 0.251, 200, 225)}
+SHELF_KWH = 2.5                                                    # kWh/day for one more m2 of shelves, lamps and drying, moisture report
+SMALL = {14: 15, 12: 20, 10: 30}                                   # largest fuse on small wires
+name = lambda a: f"{a} AWG" if a > 0 else f"{-a}/0 AWG"
+
+
+def strings():
+    """Open voltage on the coldest morning, working voltage when hot, and short-circuit current, against each controller."""
+    out = {}
+    for n, s in C["strings"].items():
+        m = C["mppt"][s["mppt"]]; cold = PV["voc"] * (1 + PV["tc_voc"] * (C["cold_c"] - 25)); hot = PV["vmp"] * (1 + PV["tc_pmax"] * (C["hot_cell_c"] - 25))
+        r = dict(controller=s["mppt"], half=s["half"], watts=s["s"] * s["p"] * PV["w"], v_cold=s["s"] * cold, v_cold_max=s["s"] * cold * (1 + PV["tol"]), v_hot=s["s"] * hot * (1 - PV["tol"]), v_work=s["s"] * PV["vmp"], isc=s["p"] * PV["isc"], v_limit=m["v_max"], isc_limit=m["isc_max"], w_limit=m["w48"])
+        r["ok"] = r["v_cold_max"] < m["v_max"] and r["v_hot"] > B["v_full"] + 5 and r["isc"] * 1.25 <= m["isc_max"] and r["watts"] <= m["w48"]
+        r["fuse_needed"] = (s["p"] - 1) * PV["isc"] * 1.25 > PV["fuse"]         # what the other strings can push back into one panel
+        r["better_panel_isc"] = m["isc_max"] / 1.25 / s["p"]; out[n] = r
+    return out
+
+
+def peaks():
+    L = {l["n"]: l for l in C["loads"]}; out = {}
+    for n, t in C["together"].items():
+        run = sum(L[x]["run"] for x in t["with"]); start = max(run - L[x]["run"] + L[x]["peak"] for x in t["with"])
+        out[n] = dict(run_w=run, start_w=start, share_of_hot_rating=run / INV["w40"], ok=run <= INV["w40"] and start <= INV["w_peak"])
+    return out
+
+
+def faults(packs):
+    """Battery short-circuit current, before anything limits it. Full battery, bolted fault, no arc. The halves run apart, so only one half feeds a fault."""
+    out = {}; lead = 2 * 0.8 * AWG[2][1] * .8 + 0.5; main = 2 * 2.5 * AWG[-1][1] * .8 + 0.5     # mohm: cable cold (0.8 of the hot value) plus 0.5 for joints and fuse, ASSUMED
+    branch = 2 * .8 * AWG[12][1] * .8 + 1; lamp = 2 * 6 * AWG[12][1] * .8 + 1                    # 48 to 24 V converter terminals; far end of a lamp cable
+    for r in B["r_pack_mohm"]:
+        one = r + lead; v = B["v_full"]; h = packs / 2; f = lambda extra: v / (one / h + extra)
+        out[f"{r} mohm"] = dict(at_one_pack_from_others_ka=v / (one / (h - 1) + .5), half_bus_ka=f(main), if_tied_ka=v / ((one / h + main) / 2), per_pack_bus_a=f(main) * 1000 / h, per_pack_converter_a=f(main + branch) * 1000 / h, per_pack_lamp_end_a=f(main + lamp) * 1000 / h)
+    return out
+
+
+def limits(packs):
+    """Shore sharing, charging current and the case with one battery half lost. All settings live in the machines themselves, not in the server."""
+    sol = {h: sum(s["set_a"] for s in C["strings"].values() if s["half"] == h) for h in "AB"}; ch = INV["charge_set_a"]; tr = C["truck"]["w"] / B["v_nom"]; h = packs / 2
+    dc = dc_half(); inv = INV["w25"] / INV["eff"] / B["v_low"]; lost = inv + 2 * dc
+    return dict(shore={n: dict(sum_a=x["A"] + x["B"], ok=x["A"] + x["B"] <= .8 * x["post"]) for n, x in C["shore_limits"].items()},
+        charge_per_pack={"A, with truck": (sol["A"] + ch + tr) / h, "B": (sol["B"] + ch) / h, "one half lost, one ground group and one charger off": (sol["A"] + sol["B"] - 34 + ch) / h,
+            "one pack lost in A, its ground group off": (sol["A"] - 34 + ch + tr) / (h - 1), "one pack lost in B, its ground group off": (sol["B"] - 34 + ch) / (h - 1), "one pack lost in A, nothing switched off": (sol["A"] + ch + tr) / (h - 1)}, charge_ok=max((sol["A"] + ch + tr) / h, (sol["B"] + ch) / h, (sol["A"] - 34 + ch + tr) / (h - 1), (sol["B"] - 34 + ch) / (h - 1)) <= B["charge_good"],
+        one_half_lost=dict(main_a=lost, need_a=1.25 * lost, fuse=150, ok=1.25 * lost <= 150, both_inverters_a=lost + inv))
+
+
+def dc_half(): return C["dcdc"]["w"] / C["dcdc"]["eff"] / B["v_low"] + max(C["lamp_share"].values()) * 760 / B["v_low"] + 95 / B["v_low"]      # converter full, the larger lamp bank, half the frost heating
+
+
+def circuits(packs):
+    lo = B["v_low"]; ess = [l for l in C["loads"] if l["n"].startswith("Essential")]
+    dc = dc_half()
+    inv = INV["w25"] / INV["eff"] / lo; A = dict(pack=B["amps_max"], half=inv + dc, inv=inv, roof3=26, m35=35, pv1=PV["isc"] * 1.25, pv2=2 * PV["isc"] * 1.25, lamp=max(C["lamp_share"].values()) * 760 / lo, dcdc=C["dcdc"]["w"] / C["dcdc"]["eff"] / lo,
+        ess=sum(l["peak"] for l in ess) / 24.2 / 2, dose=237 / 24.2, fridge=120 / 24.2, frost=95 / lo, truck=C["truck"]["w"] / C["truck"]["eff"] / C["truck"]["v"], shore=24, out=INV["w25"] / 120, split=15.4, hob=15, small=750 / 120, sock=12)
+    rows = []
+    for c in C["circuits"]:
+        a, (mm2, r, a75, a90) = A[c["a"]], AWG[c["awg"]]; big = c["dev"].lower().startswith("class t"); amp = a90 if big else a75
+        cap = min(amp, SMALL.get(c["awg"], 1e9)) if c["src"] != "panels" else amp
+        need = a * (1.0 if c["a"] in ("pack", "m35", "roof3", "shore", "split") else 1.25)       # 25% for loads that last hours; not where the limit is a setting or a maker's worst figure
+        drop = 2 * c["m"] * r / 1000 * a; rows.append(c | dict(amps=a, need=need, wire=name(c["awg"]), mm2=mm2, ampacity=cap, drop_v=drop, drop_pct=100 * drop / c["v"], heat_w=drop * a, ok=need <= c["fuse"] + .05 and c["fuse"] <= cap and ("maker" not in c or c["maker"][0] <= c["fuse"] <= c["maker"][1])))
+    return rows
+
+
+def energy(packs, ground, shelves=0.0, cities=None):
+    """Three years, hour by hour. Each month grows the largest garden its average day can power; lamps go to half below 45% charge and off below 35%.
+    Outside power (shore or truck) is taken only to stay at 20% charge."""
+    os.environ.setdefault("NUMBA_CACHE_DIR", str(ROOT / "_scratch/numba")); import numpy as np
+    H, Y = house(); out = {}; roof = P["power"]["solar_roof"]["value"]; eff = P["power"]["solar_efficiency"]["value"]
+    cap = packs * B["pack_kwh"]; more = lambda k, f: shelves * (.5 if k == "winter" else 1) * SHELF_KWH / 15 * ((f.hour >= H.A["lamp_on"]) & (f.hour < H.A["lamp_off"])).values * 15 / (H.A["lamp_off"] - H.A["lamp_on"])
+    for s in cities or H.SITES:
+        r = {k: Y[s, k] for k in ("winter", "rest", "half", "full")}; f = r["full"]; tot = {k: r[k].total_w.values / 1000 + more(k, f) + HOT * (1 + P["energy_common"]["loss_fraction"]["value"]) / 24 for k in r}; lk = {k: r[k].lamp.values * 1.09 / 1000 + more(k, f) for k in r}; pv = eff * (roof * f.flat.values + ground * PV["w"] / 1000 * f.tilt50.values) / 1000
+        mon = f.month.values; level = {}
+        for m in range(1, 13):
+            sel = mon == m; ok = [k for k in ("full", "half", "rest", "winter") if tot[k][sel].mean() <= pv[sel].mean()]; level[m] = ok[0] if ok else "winter"
+        n = len(f); load = {h: np.empty(n) for h in "AB"}; lamp = {h: np.empty(n) for h in "AB"}; g = 1 + P["energy_common"]["loss_fraction"]["value"]
+        for m, k in level.items():
+            q = mon == m; x = r[k]; e = {a: b["value"] / 24 for a, b in P["energy_winter" if k == "winter" else "energy_full"].items()}
+            a = x.lamp.values * C["lamp_share"]["A"] / 1000 + more(k, f) / g * C["lamp_share"]["A"] + x.heat_w.values / 1000 + x.cool_w.values / 2000 + x.frost_w.values / 2000 + e["hot_water"] + e["automation"] + e["room_devices"] + e["fans"] / 2
+            tot_k = tot[k]; b = tot_k / g - a; load["A"][q] = a[q] * g; load["B"][q] = b[q] * g                    # B: refrigerator, dehumidifier, coil fan, half the cooling, hob, pumps, the other fan, the other lamps
+            for h in "AB": lamp[h][q] = lk[k][q] * C["lamp_share"][h]
+        pw = {h: sum(z["s"] * z["p"] for z in C["strings"].values() if z["half"] == h and z["where"] == "roof") / 5 for h in "AB"}; half = cap / 2; o = dict(outside=0., spill=0., cut=0.); days = set(); lam = lamp["A"].sum() + lamp["B"].sum()
+        roof_kw = eff * roof * f.flat.values / 1000; gr = eff * ground * PV["w"] / 1000 * f.tilt50.values / 1000
+        for h in "AB":
+            soc = .8 * half; sun = (roof_kw * pw[h] + gr / 2).tolist(); L, G = load[h].tolist(), lamp[h].tolist()
+            for i in range(n):
+                x = soc / half; off = 0. if x > .45 else .5 if x > .35 else 1.; soc += sun[i] * .98 - (L[i] - G[i] * off) / .98; o["cut"] += G[i] * off     # 2% each way inside the battery and its cables; the rest of the losses are in the 78% and the 9%
+                if soc > half: o["spill"] += soc - half; soc = half
+                if soc < B["soc_floor"] * half: o["outside"] += B["soc_floor"] * half - soc; soc = B["soc_floor"] * half; days.add(i // 24)
+        yr = n / 8766; tl = load["A"].sum() + load["B"].sum()
+        out[s] = dict(level={k: sum(v == k for v in level.values()) for k in ("full", "half", "rest", "winter")}, solar_kwh_day=pv.sum() / n * 24, load_kwh_day=tl / n * 24, load_share_b=load["B"].sum() / tl, outside_kwh_year=o["outside"] / yr, outside_days_year=len(days) / yr, lamp_cut_pct=100 * o["cut"] / lam, spill_kwh_day=o["spill"] / n * 24,
+            light_pct=100 * (sum(sum(H.PLAN[v]) + 14 * shelves * (.5 if v == "winter" else 1) for v in level.values()) / 12 - o["cut"] / g * H.MOLKWH / n * 24) / sum(H.PLAN["full"]))
+    return out
+
+
+SAVER_W = {"saver": dict(cooking=1.2, hot_water=C["hot_water_kwh"], pumps=0.3, server_and_radio=1.08, lights_devices=0.5),     # kWh/day at the load, ASSUMED: garden lamps off, short showers
+    "strict": dict(cooking=0.5, hot_water=0.0, pumps=0.3, server_and_radio=0.2, lights_devices=0.3)}             # also: no hot shower, one simple hot meal, internet an hour or two a day, dehumidifier and cooling off, windows and fans instead; how damp or hot it gets is not checked
+def saver(level="saver"):
+    """72 hours without sun in Energy saver mode, every start hour of three years. Garden lamps off, plants nearly dry. Heat from the mini-split, or from the backup heater (30 W for its fan and pump, ASSUMED)."""
+    import numpy as np
+    H, _ = house(); ess = autonomy(6)["essential_w"]; base = ess + 1000 / 24 * (sum(SAVER_W[level].values())) / .93 + INV["zero_w"]; out = dict(base_w=base, base_kwh_day=base * .024); half = B["packs"] / 2 * B["pack_kwh"] * .98; k = {a: 1000 / 24 / .93 * v for a, v in SAVER_W[level].items()}; e2 = ess_half()
+    for s in H.SITES:
+        d = H.forcing(s, "winter"); d["lamp"] = 0.; d["vapor_kg"] = d.vapor_kg * .15
+        r = H.simulate(s, "winter", "G as F plus an exhaust damper", d=d, base_w=base); clim = (r.dry_w + r.cool_w) * (level == "saver") + r.heat_w + r.fan_w + r.frost_w; on = level == "saver"; both = (r.fan_w + r.frost_w) / 2
+        c = lambda x: (lambda z: z[72:] - z[:-72])(np.concatenate([[0], np.cumsum(np.broadcast_to(np.asarray(x, float), len(r)))])) / 1000; o = {}
+        for lab in ("mini-split", "backup heater"):
+            heat = r.heat_w if lab == "mini-split" else 0 * r.heat_w; own = 0 * r.heat_w if lab == "mini-split" else 30 * (r.heat_w > 0)
+            dc = {"A": c(e2["A"] + k["server_and_radio"] + k["lights_devices"] / 2 + both + own), "B": c(e2["B"] + k["pumps"] + k["lights_devices"] / 2 + both)}                                # fixed to a half
+            ac = {"A": c(k["hot_water"] + INV["zero_w"] / 2 + heat + on * r.cool_w / 2), "B": c(k["cooking"] + INV["zero_w"] / 2 + on * (r.dry_w + r.cool_w / 2))}                                  # can be moved with the own/other switch
+            x = dc["A"] + dc["B"] + ac["A"] + ac["B"]; jan = r.month.values[:len(x)] == 1; apart = lambda u: 100 * ((dc["A"] + ac["A"] <= half * u) & (dc["B"] + ac["B"] <= half * u)).mean(); moved = lambda u, n=1: 100 * ((dc["A"] <= half * u * n) & (dc["B"] <= half * u * n) & (x <= 2 * half * u * n)).mean()
+            o[lab] = dict(january_kwh=x[jan].mean(), worst_kwh=x.max(), pass_apart=apart(.8), pass_moved=moved(.8), pass_moved_to_10=moved(.9), pass_moved_aged=moved(.64), pass_moved_8_packs=moved(.8, 8 / B["packs"]))
+        out[s] = o
+    return out
+
+
+_h = {}
+def house():
+    if not _h:
+        sys.path.insert(0, str(ROOT / "sim/moisture")); w = ROOT / "_scratch/weather"
+        if not w.exists(): raise SystemExit("Missing _scratch/weather: run reports/gate-0/budget_check.py first")
+        import house as H
+        G = "G as F plus an exhaust damper"; _h["x"] = (H, {(s, k): H.simulate(s, plan=k, opt=G, winter_base=k == "winter") for s in H.SITES for k in ("winter", "rest", "half", "full")})
+    return _h["x"]
+
+
+def autonomy(packs):
+    e = lambda k: sum(v["value"] for v in P[k].values()) * (1 + P["energy_common"]["loss_fraction"]["value"]); kwh = packs * B["pack_kwh"] * (1 - B["soc_floor"]) * .98
+    on = [l for l in C["loads"] if l["shed"] == 0 and l["n"] != "Frost heaters"]; ess = sum(l["run"] / (C["dcdc"]["eff"] if l["bus"] == "24 V" else 1) for l in on); left = (.12 - B["soc_last"]) * .9 * packs / 2 * B["pack_kwh"] * 1000; e2 = ess_half()
+    return dict(nominal_kwh=packs * B["pack_kwh"], usable_kwh=kwh, days_full=kwh / e("energy_full"), days_winter=kwh / e("energy_winter"), saver_hours_at_8=kwh / 8 * 24, essential_w=ess, essential_a_w=e2["A"], essential_b_w=e2["B"], hours_a_12_to_5pct=left / e2["A"], hours_b_12_to_5pct=left / e2["B"], hours_b_with_95w_frost=left / (e2["B"] + 95))
+
+
+def ess_half():
+    return {h: sum(l["run"] / (C["dcdc"]["eff"] if l["bus"] == "24 V" else 1) * (.5 if l["half"] == "AB" else l["half"] == h) for l in C["loads"] if l["shed"] == 0 and l["n"] != "Frost heaters") for h in "AB"}
+
+
+def cable_kg(rows, ids): return sum(1.4 * 2 * r["m"] * r["mm2"] * 8.96e-3 * (int(r["n"].split("(")[1].split()[0]) if " off)" in r["n"] else 1) for r in rows if r["id"] in ids)      # copper both ways, 40% more for insulation and lugs, ASSUMED
+def weight(rows):
+    m = {k: dict(v) for k, v in C["mass_kg"].items()}
+    for v in m.values(): v["new"] = {"cables": lambda: cable_kg(rows, ("W01", "W02", "W03", "W04", "W05", "W06", "W15")), "solar": lambda: cable_kg(rows, ("W07", "W08")) + 1}[v["new"]]() if isinstance(v["new"], str) else v["new"]
+    return dict(lines=m, now=sum(v["now"] for v in m.values()), new=sum(v["new"] for v in m.values()))
+
+
+def locker():
+    """Does the equipment fit the place offered, and how warm does it get? Outdoor air drawn through, air 1.07 kg/m3 at 48 C."""
+    L = C["locker"]; g, t = L["gap"], 2 * L["wall"]; iw, ih, idp = L["inverter"]; w1, w2 = iw + 2 * g + t, 2 * iw + 3 * g + t; h1, h2 = ih + 2 * g + t, ih + 2 * g + L["small"][1] + g + t      # h2: a row of small units under the inverters
+    fits = lambda w, h: w <= L["offered"][0] and h <= L["offered"][1]
+    flow = {k: L["heat_w"] / (1.07 * 1006 * k) * 1000 for k in (5, 10)}; power = {k: 2200 - (L["outdoor_c"] + k - 40) * 500 / 25 for k in (0, 5, 10, 15)}                                          # S: 2,200 W at 40 C, 1,700 at 65 C
+    return dict(one_inverter_mm=(w1, h1), two_inverters_mm=(w2, h1), two_above_each_other_mm=(w1, 2 * ih + 3 * g + t), all_equipment_mm=(w2 + L["fuse_column"], h2, max(idp + 2 * 40 + t, 260)),
+        one_fits=fits(w1, h1), two_fit=fits(w2, h1), two_stacked_fit=fits(w1, 2 * ih + 3 * g + t), flow_l_s=flow, inverter_w_at_rise=power)
+
+
+def added_mass(packs, ground): return (packs - 6) * (B["pack_kg"] + B["box_kg_per_pack"]) + (ground - 8) * PV["set_kg"] + math.ceil((ground - 8) / 4) * (1.25 + 4)
+
+
+if __name__ == "__main__":
+    a = argparse.ArgumentParser(); a.add_argument("--packs", type=int, default=B["packs"]); a.add_argument("--ground", type=int, default=8); a.add_argument("--shelves", type=float, default=0.0); a.add_argument("--quick", action="store_true"); a.add_argument("--sweep", action="store_true"); a = a.parse_args()
+    R = dict(packs=a.packs, ground=a.ground, added_kg=added_mass(a.packs, a.ground), battery=autonomy(a.packs), strings=strings(), peaks=peaks(), faults=faults(a.packs), circuits=circuits(a.packs), limits=limits(a.packs), locker=locker(), mass=weight(circuits(a.packs)))
+    T = []; row = lambda *x: T.append("| " + " | ".join(str(i) for i in x) + " |"); head = lambda *x: (row(*x), row(*["---"] * len(x)))
+    T.append("## Solar strings\n"); head("String", "Controller", "W", "Coldest open voltage, with 5% tolerance", "Limit V", "Hot working V", "Short-circuit A", "Limit A", "Result")
+    for n, r in R["strings"].items(): row(n, r["controller"], r["watts"], f"{r['v_cold']:.0f} / {r['v_cold_max']:.0f}", r["v_limit"], f"{r['v_hot']:.0f}", f"{r['isc']:.1f}", r["isc_limit"], "pass" if r["ok"] else "FAIL")
+    T.append("\n## Loads together\n"); head("Case", "Running W", "Worst start W", "Share of the 2,200 W hot rating", "Result")
+    for n, r in R["peaks"].items(): row(n, r["run_w"], r["start_w"], f"{100 * r['share_of_hot_rating']:.0f}%", "pass" if r["ok"] else "over")
+    T.append("\n## Wires\n"); head("No.", "Circuit", "V", "Design A", "Wire", "Wire carries A", "Fuse or breaker A", "Length one way m", "Drop %", "Protection", "Result")
+    for r in R["circuits"]: row(r["id"], r["n"], r["v"], f"{r['amps']:.1f}", r["wire"], r["ampacity"], r["fuse"], r["m"], f"{r['drop_pct']:.1f}", r["dev"], "pass" if r["ok"] else "FAIL")
+    T.append("\n## Battery short circuit, kA\n"); head("One pack's resistance", "At one pack, from its half", "At one half's bus", "If the halves were joined", "A from each pack: bus short", "converter short", "far end of a lamp cable")
+    for n, r in R["faults"].items(): row(n, *(f"{v:.1f}" if k.endswith("ka") else f"{v:.0f}" for k, v in r.items()))
+    T.append("\n## Battery\n"); [T.append(f"- {k}: {v:.1f}") for k, v in R["battery"].items()]; T.append(f"- power electronics and wiring: {R['mass']['new']:.1f} kg against {R['mass']['now']} kg budgeted; this size adds {R['added_kg']:.0f} kg of battery and panels")
+    T.append("\n## Settings and shared limits\n"); l = R["limits"]; [T.append(f"- {n}: {x['sum_a']} A, {'pass' if x['ok'] else 'FAIL'}") for n, x in l["shore"].items()]; [T.append(f"- charge per pack, {n}: {x:.0f} A") for n, x in l["charge_per_pack"].items()]; T.append(f"- one battery half lost, one inverter off: {l['one_half_lost']['main_a']:.0f} A, with 25% {l['one_half_lost']['need_a']:.0f} A on a 150 A fuse; both inverters would be {l['one_half_lost']['both_inverters_a']:.0f} A")
+    T.append("\n## Locker\n"); [T.append(f"- {k}: {v}") for k, v in R["locker"].items()]
+    T.append("\n## Weight, kg\n"); head("Line", "Budget", "This design"); [row(k, v["now"], f"{v['new']:.1f}") for k, v in R["mass"]["lines"].items()]
+    if not a.quick:
+        R["saver"] = {}
+        for lv, name in (("saver", "Energy saver mode"), ("strict", "Strict saver: no hot shower, no drying or cooling machine, little internet")):
+            S72 = R["saver"][lv] = saver(lv); T.append(f"\n## 72 hours without sun, from full. {name}\n\nBase load {S72['base_kwh_day']:.1f} kWh/day before the climate machines and frost.\n"); head("City", "Heat from", "Average January kWh in 72 h", "Worst", "Halves left alone", "120 V loads moved to the fuller half", "Moved, to 10%", "Moved, battery aged to 80%", "Moved, eight packs")
+            for s, o in S72.items():
+                if isinstance(o, dict): [row(s, lab, f"{x['january_kwh']:.0f}", f"{x['worst_kwh']:.0f}", *(f"{v:.0f}%" for k, v in x.items() if k.startswith("pass"))) for lab, x in o.items()]
+        cases = [(a.packs, a.ground, a.shelves)] + ([(5, 8, 0), (8, 8, 0), (6, 12, 0), (8, 12, 0), (6, 16, 0), (6, 12, 2), (8, 16, 2)] if a.sweep else []); R["energy"] = {}
+        T.append("\n## Three years of weather\n"); head("Battery / ground panels / extra shelves", "Added kg, shelves not counted", "City", "Months full, half, rest, winter", "Solar / load kWh/day", "Crop light delivered, % of full growing", "Lamp hours cut", "Outside power kWh/year (days)", "Solar thrown away kWh/day")
+        for p, g, sh in cases:
+            E = R["energy"][f"{p}/{g}/{sh:g}"] = energy(p, g, sh)
+            for s, e in E.items(): row(f"{p * B['pack_kwh']:.1f} kWh / {g} / {sh:g} m2", f"{added_mass(p, g):.0f}", s, ", ".join(str(x) for x in e["level"].values()), f"{e['solar_kwh_day']:.1f} / {e['load_kwh_day']:.1f}", f"{e['light_pct']:.0f}%", f"{e['lamp_cut_pct']:.1f}%", f"{e['outside_kwh_year']:.0f} ({e['outside_days_year']:.0f})", f"{e['spill_kwh_day']:.1f}")
+    text = "\n".join(T); print(text)
+    if (a.packs, a.ground) == (6, 8) and a.sweep: (HERE / "tables.md").write_text("<!-- written by size.py --sweep, do not edit -->\n# Result tables\n\n" + text + "\n", encoding="utf-8"); json.dump(R, open(HERE / "results.json", "w"), indent=1, default=float)
+    bad = [n for n, r in R["strings"].items() if not r["ok"]] + [r["id"] for r in R["circuits"] if not r["ok"]] + [n for n, x in R["limits"]["shore"].items() if not x["ok"]] + ([] if R["limits"]["charge_ok"] else ["charging current"]) + ([] if R["limits"]["one_half_lost"]["ok"] else ["one half lost"])
+    if bad: print("\nFAILED:", ", ".join(bad)); sys.exit(1)

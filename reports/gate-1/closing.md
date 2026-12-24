@@ -64,7 +64,7 @@ The seventeen that are not met. Heat, storm, glue and frame figures marked * are
 7. **Write the missing lists:** automated functions (SYS-007) and the failure table (SYS-006). Decide with the owner whether the 72 sunless hours may be met by a stricter step than Energy saver, which is weaker than the brief, and check that people can live safely in it.
 8. **Settle the open water points** (DEC-023): emptying before frost, leaks while a tap runs, and flushing. The loop shower stays locked off until germ tests pass.
 9. **Read the published NFPA 1192 and NFPA 70** before the exits, gas, fuel and electrical details are frozen.
-10. **All 49 hazards are still open.** 41 of them could badly hurt or kill. None of those may be open at Gate 3.
+10. **All 52 hazards are still open.** 44 of them could badly hurt or kill. None of those may be open at Gate 3.
 
 ## What would turn this into a no-go
 
@@ -83,7 +83,7 @@ The seventeen that are not met. Heat, storm, glue and frame figures marked * are
 
 ## Review
 
-A separate reviewer, not the author, read the set as it then stood (51 requirements, 34 hazards) on 2026-12-24 and made 15 findings, 8 of them serious. HZ-46 to HZ-49, SAF-37 to SAF-40 and the provisional figures came later and were not part of any review of this set. All were acted on:
+A separate reviewer, not the author, read the set as it then stood (51 requirements, 34 hazards) on 2026-12-24 and made 15 findings, 8 of them serious. HZ-46 to HZ-52, SAF-37 to SAF-40 and the provisional figures came later and were not part of any review of this set. All were acted on:
 
 - **The verdict was too kind.** It called the weight test passed at 23%. It is not met.
 - **Missing hazards:** rollover, tyre or wheel failure, and the house coming off the hitch. Added as HZ-35 to HZ-37 with SAF-30 to SAF-32.
