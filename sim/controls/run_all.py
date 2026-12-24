@@ -104,6 +104,7 @@ DEMANDS = {
     "hottest day in Phoenix, false smoke alarm, pet at home": (12 * 3600, 60, "brief smoke", dict(t_out=phoenix, t_room=25.0, hour=9.0, knob="AWAY", people=0, soc=1.0, sun_w=daily)),
     "hottest day in Phoenix, smoke alarm stuck on, pet at home": (12 * 3600, 60, ev(smoke=True), dict(t_out=phoenix, t_room=25.0, hour=9.0, knob="AWAY", people=0, soc=1.0, sun_w=daily)),
     "coldest day in Minneapolis": (24 * 3600, 60, None, dict(t_out=minneapolis, hour=20.0, soc=.9)),
+    "-10 C, smoke alarm stuck on, nobody home": (12 * 3600, 60, ev(smoke=True), dict(t_out=-10, knob="AWAY", people=0, soc=1.0)),
     "coldest day in Minneapolis, false smoke alarm, plugged in, pet at home": (48 * 3600, 60, "brief smoke", dict(t_out=minneapolis, hour=20.0, knob="AWAY", people=0, shore=1500.0)),
     "strict saver for two days, -10 C": (48 * 3600, 60, ev(strict=True), dict(t_out=-10, knob="SAVER", soc=1.0)),
     "five mild days": (5 * 86400, 120, None, dict(t_out=mild, sun_w=daily)),

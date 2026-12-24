@@ -49,7 +49,7 @@ class Controller:
     def clock(self, now):
         """After a power cut the clock may start at zero again. Then every saved time is worthless and is thrown away."""
         if now < self.nvm.get("clock", now):
-            for k in ("by_hand", "by_hand_t", "backup", "backup_t", "arrived", "saver_t0", "t", "wet_t", "hot_t", "risk_t", "hot_logs", "burner_bad", "smoke_t"): self.nvm.pop(k, None)
+            for k in ("by_hand", "by_hand_t", "backup", "backup_t", "arrived", "saver_t0", "t", "wet_t", "hot_t", "risk_t", "burner_bad", "smoke_t"): self.nvm.pop(k, None)
             self.held = {}
         self.nvm["clock"] = now
     def pressed(self, now_down, key):
@@ -157,10 +157,10 @@ class Power(Controller):
         cool = (bus.get(now, "t_room") or 0) > c["strict_cool_above"]
         # germs in the hot water: after a day below 50 C the lamp at the shower stays dark until the tank has had enough heat. Not knowing counts as not clean
         th = s["hot_tank_t"]
-        logs = self.nvm.get("hot_logs", 0.0)
+        logs = self.held.get("hot_logs", 0.0) if dt < 600 else 0.0      # forgotten at every start and after any gap: nobody knows how cold the tank was
         if th is None or not c["hot_tank_cool_c"] <= th < 90: logs = max(0.0, logs - 2 * dt / c["hot_tank_idle_s"])      # they grow back; a day of it uses up the reserve of two
         else: logs = min(c["hot_tank_logs"] + 2.0, logs + dt / 60 / (2 * 50 ** ((60 - min(th, 70)) / 10)))
-        self.nvm["hot_logs"] = logs; clean = th is not None and logs >= c["hot_tank_logs"]
+        self.held["hot_logs"] = logs; clean = th is not None and logs >= c["hot_tank_logs"]
         hob = not (s["unit_on_b"] is not False and s["ac_on"] is not False)                     # room unit moved to half B: with the hob its inverter would be overloaded
         need_unit = bus.get(now, "unit_needed") is True
         return ({"danger": loud(alarms), "comfort_a": stage["a"] < 3, "room_unit": stage["a"] < (4 if cool or need_unit else 3), "comfort_b": stage["b"] < 3, "inverter_a": stage["a"] < 4, "inverter_b": stage["b"] < 4, "server": stage["a"] < 4, "fridge": fridge, "charge": charge, "hot_water": hot, "hot_clean": clean, "hob_ok": hob, "starlink": net},

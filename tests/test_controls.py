@@ -130,6 +130,13 @@ def test_after_30_minutes_the_hottest_room_counts_and_a_failed_thermometer_as_ho
         assert any("EVERYONE LEAVE" in a for a in h.bus.d["alarms"][0]) == out, (f, h.bus.d["alarms"][0])
 
 
+def test_stuck_or_dead_smoke_alarm_is_told_with_nobody_home():
+    for out in (40, -10):
+        kw = dict(t_out=out, t_room=22, knob="AWAY", people=0, soc=1.0, sun_w=lambda now: 2000.)
+        h = H.House(**kw).run(60); h.smoke = True; h.run(60); assert h.act["text"], "stuck on"; h.run(4 * 3600, 60); assert h.act["text"] and h.hp == "off" and h.air1 + h.air2 == 0
+        h = H.House(**kw).run(60); h.faults = {"smoke": None}; h.run(60); assert h.act["text"], "dead: wire open or no power"; h.run(6 * 3600, 60); assert h.act["text"] and h.act["fan"] and 11 < h.t_room < 29, (out, h.t_room)
+
+
 def test_dead_heat_alarm_is_told_and_no_shower_or_single_sensor_empties_the_house():
     h = H.House(t_out=40, t_room=26, knob="AWAY", people=0, soc=1.0); h.faults = {"heat_alarm": "dead"}; h.run(30); assert any("HEAT ALARM DOES NOT" in a for a in h.bus.d["alarms"][0])
     for k in ("t_room1", "t_room2", "t_room3"):
@@ -160,6 +167,16 @@ def test_broken_wires_are_no_danger_and_seen_lasts():
         h = H.House(t_out=34, t_room=24.8, soc=1.0, sun_w=lambda now: 2000.).run(60); h.faults = {k: None}; h.run(2400, 10); assert h.act["buzzer"] and not h.act["danger"], k
     h = H.House(t_out=lambda now: 38 if now < 3600 else 14, t_room=23.8, soc=1.0, sun_w=lambda now: 2000.).run(7200, 30); h.faults = {"heatpump": "dead"}; h.run(2400, 10); assert h.act["text"] and not h.act["danger"]
     h = H.House().run(60); h.faults = {"uv_ok": False}; h.run(5); h.btn["seen"] = True; h.run(2); h.btn = {}; h.faults = {}; h.run(60); h.faults = {"uv_ok": False}; h.run(60); assert not h.act["buzzer"]
+
+
+def test_shower_lamp_is_dark_after_a_shutdown_until_the_tank_is_hot_again():
+    p = L.Power(); b = L.Bus(); f = lambda q, t, x: q.step(t, {**pwr(), "hot_tank_t": x}, b)[0]["hot_clean"]
+    for i in range(60): on = f(p, i * 60, 61.0)
+    assert on; later = 60 * 60 + 10 * 86400
+    q = L.Power(); q.nvm = dict(p.nvm); assert not f(q, later, 30.0) and not f(q, later + 60, 30.0), "restart"
+    assert not f(p, later, 30.0) and not f(p, later + 60, 30.0), "gap without a restart"
+    for i in range(60): on = f(p, later + 120 + i * 60, 61.0)
+    assert on
 
 
 def test_shower_lamp_goes_dark_when_the_tank_only_touches_50():
