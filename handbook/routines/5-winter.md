@@ -14,8 +14,9 @@
 **On every frost day**
 
 - [ ] Fuel for three days aboard? In the worst cold 5 L lasts less than a day.* <!-- SAF-22, heater -->
+- [ ] Heater runs and only 8 L (2 gal) is left, tank and cans together: leave, card 4.* <!-- climate, M-36 -->
 - [ ] Refill with the heater off and cold. <!-- SAF-42 -->
-- [ ] While the heater runs, open no window but the bed windows.† <!-- heater, M-54 -->
+- [ ] While the heater runs, open only the bed windows. The rear one and the one over the sun bench above all stay shut.† <!-- heater, M-54 -->
 - [ ] Air alarm: open a bed window. Shut it again when the alarm is quiet **and a fan runs.**† <!-- SAF-14, M-40 -->
 - [ ] -4 °F (-20 °C) or less forecast: vehicle or shelter ready, card 4 at hand. Nobody who cannot leave alone, and no pet, stays.* <!-- SAF-43, SYS-006 -->
 

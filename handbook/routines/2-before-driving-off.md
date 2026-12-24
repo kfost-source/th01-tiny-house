@@ -8,6 +8,7 @@
 
 - [ ] Empty the waste tank: 5 L (1.3 gal) or less. <!-- SAF-05 -->
 - [ ] Store by the loading plan at the door. Never everything at the front wall.*† <!-- SAF-38, M-47 -->
+- [ ] 12 L (3 gal) of sealed drinking water rides in the truck.† <!-- M-42 -->
 - [ ] No full diesel can travels in the house.† <!-- SAF-42, M-38 -->
 
 **Inside**
@@ -40,4 +41,4 @@
 - [ ] Stop after 50 miles (80 km): wheel nuts again. <!-- SAF-31 -->
 
 ---
-\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-38, M-45 and M-47 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-38, M-42, M-45 and M-47 in the [list](../../interfaces/mismatches.md).

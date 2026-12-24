@@ -91,6 +91,7 @@ Shared numbers of revision 11 against the reports: waste tank 120 L in the share
 - The flush pump's 157 W is a hand sum with 25% efficiency; no pump is chosen.
 - Checked by a separate reviewer, 13 findings, all acted on. The corrections were tested, not reviewed again.
 - M-26 to M-28 were added later from the first tests and the control thread's answers, M-29 to M-32 from the hand sums of the test procedures ([part 1](test-procedures.md), [part 2](test-procedures-2.md)), M-33 to M-55 from the first draft of the owner's handbook.
+- **The rows keep the disagreement as it was found.** M-34, M-36, M-37, M-40, M-41, M-42, M-45, M-50 and M-54 have had an answer since, see [status.md](status.md); where a row quotes a card, the card has changed.
 - The connection to the brief's 18 to 22 °C can be checked only against the brief, which is not public.
 - Controls are quoted from working notes. Their report may already answer some of these.
 - Only connections were compared. Errors that both sides share are not found this way.

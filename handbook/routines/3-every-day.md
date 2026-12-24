@@ -8,7 +8,7 @@
 
 - [ ] Look at the panel: any lamp lit? Read it before you press "seen". <!-- controls -->
 - [ ] Battery: will it last the night? Below 25% the house switches off cooling, hot water and hob. <!-- controls -->
-- [ ] Forecast: 72 °F (22 °C) or more and sunny: outside screens down now. Gusts of 45 mph: card 8.* <!-- controls, SAF-17 -->
+- [ ] Forecast: 72 °F (22 °C) or more and sunny: outside screens down now. Gusts of 34 mph (15 m/s), or any storm watch: card 8.* <!-- controls, SAF-17 -->
 - [ ] Waste tank below 80%? Drinking tank above one third? <!-- controls -->
 
 **Garden**
