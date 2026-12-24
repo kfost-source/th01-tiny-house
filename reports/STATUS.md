@@ -4,11 +4,11 @@
 
 ## Where the design stands
 
-See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 7.
+See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8.
 
 - Floor plan B, front bath (DEC-013, DEC-014): everything fits, see `reports/gate-1/layout.md`.
-- **Likely weight 4,309 kg (9,500 lb), margin 5.0%, 227 kg short of the 10% rule.** The 23 small items that were in no budget line are a line of their own (301 kg), so this is the full count. The backup heater and kitchen duct added 29 kg (DEC-017). Before the weight study it was 4,518 kg (DEC-016). Odds of keeping 10%: 0 to 9%. Odds of staying under the cap: 68 to 89%. Nothing has been weighed.
-- Axles 5.62 m behind the ball for a planned 1,041 lb on the hitch. The mount reaches from 5.53 to 5.83 m. Set it after weighing.
+- **Likely weight 4,368 kg (9,630 lb), margin 3.7%, 286 kg short of the 10% rule.** The 23 small items that were in no budget line are a line of their own (301 kg), so this is the full count. The backup heater and kitchen duct added 29 kg (DEC-017), the new axle mount, stronger axle tube and tyres 59 kg (DEC-018). Before the weight study it was 4,518 kg (DEC-016). Odds of keeping 10%: 0 to 5%. Odds of staying under the cap: 61 to 74%. Nothing has been weighed.
+- Axles 5.64 m behind the ball for a planned 1,041 lb on the hitch. The mount reaches from 5.53 to 5.83 m. Set it after weighing.
 - Food at most about 660 g/day in the best months with the garden vented, 650 with its water kept, against 800. More shelves do not close the gap while the water is kept; more solar power would be needed. Over a year 454 to 592 g/day if the plants' water is kept, 463 to 619 if not.
 - Daylight passes in the model with a wide margin. Humidity passes only with steam extraction and if the interior stores moisture as assumed. Sway passes at the 88 km/h design speed; at 105 km/h it is not secure.
 - Winter power falls short in Minneapolis and Seattle, by up to about 10 kWh/day with the heat that extraction takes. A cooling failure in summer is dangerous, and a heating failure in deep cold freezes the house. A diesel backup heater under the floor is chosen (DEC-017), not bought or tested.
@@ -25,9 +25,9 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 7
 
 ## Next
 
-1. **Owner: may the truck carry the ground panels (133 kg)?** Until then they ride in the house. About 94 kg would still be missing, and the chassis has nothing left to give: see the options in `reports/gate-1/weight-savings.md`.
-2. Chassis: design the axle mount, web plates and joints, then a trailer engineer's review (contact needs the owner's yes).
-3. Draw the backup heater's exhaust with the chassis, confirm its listing, and make room for 30 mm of foam around the boxes under the floor.
+1. **Owner: may the truck carry the ground panels (133 kg)?** Until then they ride in the house. About 153 kg would still be missing, and the chassis has nothing left to give: see the options in `reports/gate-1/weight-savings.md`.
+2. Chassis: a trailer engineer's review (contact needs the owner's yes), above all the axle tube and the flexible hanger. The questions are in `reports/gate-1/chassis.md`.
+3. Confirm the backup heater's listing. Choose foam and fire barrier for the battery box: 34 mm is there for both. The shell study must let the floor carry the frame's sideways shear.
 4. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
 
 ## Backup heater and extraction (2026-12-24)
@@ -37,8 +37,8 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 7
 - **Hitch and sway:** 1,041 lb. Passes at 88 km/h; at 105 km/h slightly worse than before and not secure with the waste tank full.
 - **Runs 18 to 24 hours** on the 5 L in the worst cold, so a 10 L can is filled on arrival. Without the truck its battery lasts about a day.
 - **Close call:** a listed RV propane furnace is the runner-up. The owner can still refuse fuel on board.
-- **Unproven:** exhaust route, the maker's listing, all weights but the heater's, steam caught by the fans, pipes in cold corners. Tanks and battery under the floor still freeze if all power is lost.
-- **For the chassis:** the stored chassis results were made at 4,280 kg. A rerun with the heater changed the lowest safety on yield from 1.66 to 1.63 against 1.5 asked; that rerun is not stored. The exhaust passes under a frame rail and is not drawn; its rules are in DEC-017.
+- **Unproven:** the maker's listing, all weights but the heater's, steam caught by the fans, pipes in cold corners. Tanks and battery under the floor still freeze if all power is lost.
+- **For the chassis:** done with DEC-018. The chassis checks include the heater, and the exhaust is drawn without clashes.
 - **Files:** `reports/gate-1/backup-heat-extraction.md`, `decisions/DEC-017.md`, `sim/moisture/backup_heat.py`.
 - **Checked:** by a separate reviewer, 9 findings, acted on or stated. The corrections were not reviewed again.
 
@@ -54,15 +54,15 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 7
 
 ## Chassis (2026-12-24)
 
-- **Result:** bolted aluminium frame, 394 kg with tongue, coupler and jacks; axles, brakes and wheels 322 kg; 716 kg in all, range 613 to 895. Steel would be 140 to 250 kg heavier. The spare wheel rides in the truck.
-- **Fits:** no clash with battery, tanks, floor or wheel covers over the whole axle range. Lowest part about 301 mm above the road when loaded, against 300 asked.
-- **Strength:** passes the brief's 3 g in both models, away from the joints, at the planned axle place and both ends of the mount. Braking, side and raised-wheel loads pass in the simple model only. **Fails** if the axle tube is half as stiff as assumed, or the web plates or the slide plate do not act as one with the rail.
-- **Life:** 80,000 km is just met at 0.20 g rms road shake (0.97 at a bolt hole). It fails at 0.30 g, and at 0.20 g with the mount at its rear end.
-- **Tyres:** load range E is a must. With 60% on one axle each carries 2,680 to 2,750 of 2,830 lb, and a 10% side difference passes the limit.
-- **Not shown:** joint edges, the axle mount, bolt holes in the web, vibration modes. The rail depends on a stiff axle tube.
-- **Towing:** passes at 88 km/h, not secure at 105. The axles must be set after weighing. At the cap the drawn place gives 1,112 lb on the hitch, over the 1,100 lb limit.
-- **Files:** `reports/gate-1/chassis.md`, `decisions/DEC-015.md`, `chassis/`, `cad/chassis/chassis.step`, `sim/towing/chassis_sway.py`, `tests/test_chassis.py`.
-- **Checked:** by a separate reviewer three times, 12, 10 and 10 findings, acted on or stated. The last corrections were tested, not reviewed again. Rerun on revision 6 of the shared numbers.
+- **Result:** bolted aluminium frame, 420 kg with tongue, coupler, jacks and axle hangers; axles, brakes and wheels 355 kg; 775 kg in all, range 660 to 955. At the heavy end the house is 12 kg over the cap. The axles hang from the side of the rails on flexible steel plates, the battery in a bent tray (DEC-018).
+- **Fits:** no clash with battery, tanks, floor, wheel covers or the heater's exhaust over the whole axle range. Lowest part 305 mm above the road as drawn, about 300 loaded, against 300 asked.
+- **Strength:** the calculated frame parts and bolt groups pass 1.5 at the brief's loads, also with sliding plates, uneven axles and the mount at either end. Braking, side and raised-wheel loads ran in the simple model only.
+- **Below 1.5:** one corner of the rail's top flange, 1.05, if the floor gives no sideways hold. The floor must hold it. Also the web plate, 1.35 with an axle tube half as stiff as assumed and 1.33 with loose cross-member joints. A usual 76 x 5 mm axle tube would yield, so an 89 mm one with a 6.35 mm wall is asked for (1.59); the maker must confirm it.
+- **Life:** the rail's plain metal lasts 80,000 km at 0.20 g rms road shake (0.75 of the limit or less). Hanger bolts, holes near the axles and the axle tube are at the limit or up to a third over it. At 0.30 g they fail.
+- **Tyres:** load range F, 3,195 lb. The worst case puts 2,957 lb on one. Hitch within 25 mm of level.
+- **Towing:** passes at 88 km/h, not secure at 105. Set the axles after weighing, then drill the web.
+- **Files:** `reports/gate-1/chassis.md`, `decisions/DEC-018.md`, `decisions/DEC-015.md`, `chassis/`, `cad/chassis/chassis.step`, `sim/towing/chassis_sway.py`, `tests/test_chassis.py`.
+- **Checked:** by a separate reviewer twice, 12 and 10 findings, corrected or stated. The last corrections were tested, not reviewed again.
 
 ## Floor plan (2026-12-24)
 

@@ -16,7 +16,7 @@ def shift(it, share, x): return [*it[:n], *[(m * (1 - share), a, z, l) for m, a,
 
 for m in (m0, K.v("limits", "loaded_mass")):
     it = base + ([(m - m0, 5.05, 1.2, 6.1)] if m > m0 else [])                        # filled up to the cap over the floor, as in chassis/frame_loads.py
-    for lb in (1090, 1060):
+    for lb in (1090, round(K.v("layout", "tongue_load") * 2.20462)):
         a = axle_for(it, lb / 2.20462 / m)
         for c, q in (("planned", it), ("10% cargo rear", shift(it, .1, 8.1)), ("10% cargo front", shift(it, .1, 2.2)), ("waste tank full", it + [(80, K.X0 + 4.94, .55, .6)])):
             t = props(q, a); k = f"{m:.0f}|{lb}|{c}"; info.append((m, lb, c, a, t, k)); js += [{**R.job(f"{k}|{s}", L.rig(t, a), t, u, steer=D), "track2": trk} for s, u in (("105", R.V), ("88", R.SLOW))]

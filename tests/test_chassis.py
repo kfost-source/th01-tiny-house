@@ -38,4 +38,29 @@ def test_clash_is_caught(monkeypatch):
 def test_checks_use_the_shared_tongue_load_and_reach_both_ends_of_the_mount():
     b, run = L.blocks(); p = L.places(L.axle_place(b, run, L.TONGUE)); a, (lo, hi) = L.K.v("layout", "axle_x"), L.K.C["under_floor"]["adjust"]
     assert L.TONGUE == L.K.v("layout", "tongue_load") and p[1:] == [a - lo, a + hi] and p[1] <= p[0] <= p[2]
-    s = L.C["frame"]["slide"]["x"]; g = L.K.C["under_floor"]["gap"] / 2; arm = L.C["wheel"]["arm"]; assert s[0] <= p[1] - g - arm - 75 and p[2] + g - arm + 75 <= s[1]        # both brackets stay on the slide plate
+    h, w, r = (L.C["frame"][k] for k in ("hanger", "web_plate", "rail")); g = L.K.C["under_floor"]["gap"] / 2; arm = L.C["wheel"]["arm"]
+    assert w["half"] >= h["half"] and r["x"][0] <= p[1] - g - arm - w["half"] and p[2] + g - arm + w["half"] <= r["x"][1]        # hangers and web plates stay on the rail
+
+
+def test_vertical_member_bends_like_the_textbook():
+    f = T.Frame(50); p = dict(T.props(T.F["sections"]["C10"])); ids = f.member("post", (0, 0, 1000), (0, 0, 0), p)
+    for a in range(6): f.k[ids[0], a] = 1e14
+    f.f[ids[-1], 1] = 1000.0; f.solve(); assert f.u[6 * ids[-1] + 1] == pytest.approx(1000 * 1000 ** 3 / 3 / T.E / p["Iy"], rel=1e-3)
+
+
+def test_joints_hold_and_a_weak_bolt_group_is_caught(monkeypatch):
+    import joints as N
+    R, push, legs, info = N.rows(); assert min(r["safety"] for r in R) >= 1.5 and not any(r["slips"] for r in R) and N.tray()["safety"] >= 1.5
+    assert max(s for _, s in legs.values()) <= 160 and all(v["safety"] >= 1.5 for v in N.axle_tube().values() if isinstance(v, dict)) and N.axle_tube()["smaller 76 x 5 mm tube, 60%"] < 1
+    monkeypatch.setattr(N, "columns", lambda b: ([-20, 20], True)); R, *_ = N.rows(); assert R[0]["safety"] < 1.5
+    assert N.group([(0, 0), (100, 0)], 0, 1000, 0) == pytest.approx(500) and N.group([(-50, 0), (50, 0)], 0, 0, 1e5) == pytest.approx(1000)
+
+
+def test_stored_rail_results_pass():
+    q = (ROOT / "chassis/rail_shell.txt").read_text(encoding="utf-8").splitlines(); steel = L.C["frame"]["hanger"]["fy"]
+    for n, r in zip(q[::2], q[1::2]):
+        if n.startswith("first") or "no plates" in n or "no full" in n: continue        # shown for comparison
+        r = json.loads(r); assert steel / r["HANG"][2] >= 1.5, n
+        weak = "half as stiff, 13 mm" in n and "rear end" in n or "give way" in n        # these fail on the web plate and are reported so
+        assert not weak or 240 / r["WEBC"][0] < 1.5
+        for k in ("TOP", "WEB", "BOT") + (() if weak else ("WEBC",)): assert 240 / r[k][2 if "no sideways hold, 13 mm" in n else 0] >= 1.5, (n, k)        # joint edges included, but for one corner that needs the floor

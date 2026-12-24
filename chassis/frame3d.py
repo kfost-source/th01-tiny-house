@@ -36,7 +36,7 @@ class Frame:
     def solve(s):
         N = len(s.n) * 6; Kg = np.zeros((N, N)); P = np.zeros(N); X = np.array(s.n); s.el = []
         for name, i, j, q in s.bars:
-            d = X[j] - X[i]; L = np.linalg.norm(d); ex = d / L; ey = np.cross([0, 0, 1], ex); ey /= np.linalg.norm(ey); T = np.kron(np.eye(4), np.array([ex, ey, np.cross(ex, ey)])); k = np.zeros((12, 12)); Gm = E / 2 / (1 + NU)
+            d = X[j] - X[i]; L = np.linalg.norm(d); ex = d / L; ey = np.cross([0, 0, 1], ex) if abs(ex[2]) < .99 else np.array([1., 0, 0]); ey /= np.linalg.norm(ey); T = np.kron(np.eye(4), np.array([ex, ey, np.cross(ex, ey)])); k = np.zeros((12, 12)); Gm = E / 2 / (1 + NU)
             for a, v in ((0, E * q["A"] / L), (3, Gm * q["J"] / L)): k[a, a] = k[a + 6, a + 6] = v; k[a, a + 6] = k[a + 6, a] = -v
             for w, r, I, g in ((1, 5, q["Iz"], 1), (2, 4, q["Iy"], -1)):
                 e = E * I / L ** 3; ix = [w, r, w + 6, r + 6]; k[np.ix_(ix, ix)] += e * np.array([[12, 6 * L * g, -12, 6 * L * g], [6 * L * g, 4 * L * L, -6 * L * g, 2 * L * L], [-12, -6 * L * g, 12, -6 * L * g], [6 * L * g, 2 * L * L, -6 * L * g, 4 * L * L]])
@@ -59,18 +59,24 @@ class Frame:
         return out
 
 
+def ends(f):
+    """Forces at both ends of every member, own axes: [along N, sideways N, upright N, twist, upright bending, sideways bending Nmm]."""
+    out = {}
+    for name, ix, k, T, q, a, b in f.el:
+        v = k @ T @ f.u[ix]; out.setdefault((name, a[1] > 0, round(float(a[0])) if name == "hanger" else 0) if name in ("rail", "tongue leg", "hanger") else name, []).append((a, b, v))
+    return {k: ((v[0][0], v[0][2][:6]), (v[-1][1], v[-1][2][6:])) for k, v in out.items() if k[0] != "rail"}
+
+
 def add(d, k, v): d[k] = d.get(k, 0) + v
 
 
-def build(case, step=100, water=None, shift=0.0, share=None):
+def build(case, step=100, water=None, shift=0.0, share=0.5, tube=1.0):
     """Frame with one load case. Masses from the floor plan, each split between the two rails by its place across the house."""
     c = C["cases"][case]; f = Frame(step); S = F["sections"]; r, l = F["rail"], F["leg"]; P = {k: props(v) for k, v in S.items()}; top = F["top"]; full = "jacks" in c
     bx = K.boxes(K.CHOSEN); wat = {k: x["liters"] for k, x in bx.items() if x.get("liters")} if full else water; bl, run = blocks(wat, K.v("limits", "loaded_mass") + (sum(wat.values()) - K.v("load_budget", "travel_water") if full else 0)); ax = axle_place(blocks()[0], run, TONGUE) + shift; gap = K.C["under_floor"]["gap"]
     yr = r["inside"] + P["C10"]["c"]; zr = top - S["C10"]["d"] / 2; zc = top - S["C5"]["d"] / 2; zl = l["top"] - S["C8"]["d"] / 2; x0, x1 = r["x"]; at = lambda x: (x - x0) / (x1 - x0)
     brk = [ax + a - C["wheel"]["arm"] for a in (-gap / 2, gap / 2)]; cr = {k: dict(q) for k, q in F["cross"].items()}; stops = [at(x) for x in [q["x"] for q in cr.values()] + brk + [l["x"][1]] + list(c.get("jacks", []))]
     rail = {s: f.member("rail", (x0, s * yr, zr), (x1, s * yr, zr), P["C10"], stops) for s in (-1, 1)}
-    sl = F["slide"]; extra = sl["t"] * S["C10"]["b"] ** 3 / 12 + sl["t"] * S["C10"]["b"] * 20 ** 2      # the slide plate stiffens the rail sideways
-    f.bars = [(n, i, j, dict(q, Iz=q["Iz"] + extra) if n == "rail" and sl["x"][0] <= f.n[i][0] <= sl["x"][1] else q) for n, i, j, q in f.bars]
     near = lambda ids, x: min(ids, key=lambda i: abs(f.n[i][0] - x)); xb = F["battery_beam"]; ends = {}
     yl = lambda x: l["y"][0] + (l["y"][1] - l["y"][0]) * (x - l["x"][0]) / (l["x"][1] - l["x"][0]); fr = cr["front"]["x"]
     for k, q in cr.items():
@@ -114,11 +120,13 @@ def build(case, step=100, water=None, shift=0.0, share=None):
         f.k[ball, 2] = 0; f.k.pop((ball, 2))
     else:
         for n, x in enumerate(brk):
-            ids = {s: near(rail[s], x) for s in (-1, 1)}; hub = {}
-            for s in (-1, 1):                                          # wheel: spring at the tyre, stiff arm to the rail through its bracket; the tube joins both sides
-                h = f.node(x + w["arm"], s * w["y"], 0, new=True); f.links.append((ids[s], h)); lift = c.get("lift", 0) if (n, s) == (0, -1) else 0; ks = w["rate"]; f.k[h, 2] = ks; add(f.f, (h, 2), ks * lift); f.k[h, 1] = 40.0; hub[s] = h; f.wheels.append((h, lift, ks))
+            ids = {}; hub = {}; hg = F["hanger"]; yh = r["inside"] - hg["t"] / 2; b = 2 * hg["half"]; k = 210000 / E
+            for s in (-1, 1):                                          # flexible steel hanger from the rail web down to the axle tube
+                m = f.member("hanger", (x, s * yh, hg["patch"][0]), (x, s * yh, hg["clamp"][1]), dict(A=k * b * hg["t"], Iy=k * b * hg["t"] ** 3 / 12, Iz=k * hg["t"] * b ** 3 / 12, J=k * b * hg["t"] ** 3 / 3, zy=hg["t"] / 2, yz=hg["half"], Aw=k * b * hg["t"])); f.links.append((near(rail[s], x), m[0])); ids[s] = m[-1]
+            for s in (-1, 1):                                          # wheel: spring at the tyre, stiff arm to the foot of its hanger; the tube joins both sides
+                h = f.node(x + w["arm"], s * w["y"], 0, new=True); f.links.append((ids[s], h)); lift = c.get("lift", 0) if (n, s) == (0, -1) else 0; ks = w["rate"]; lift += (1 - 2 * n) * (share - .5) * tot * G * up / 2 / ks; f.k[h, 2] = ks; add(f.f, (h, 2), ks * lift); f.k[h, 1] = 40.0; hub[s] = h; f.wheels.append((h, lift, ks))
             for s in (-1, 1): add(f.f, (hub[s], 0), tot * G * br / 4 * (1 + run / tot))
-            f.member("axle tube", (x, -yr, 360), (x, yr, 360), dict(A=2400, Iy=3.04 * F['tube']['I'], Iz=3.04 * F['tube']['I'], J=4 * F['tube']['I'], zy=38, yz=38, Aw=1200)); a = len(f.n); ids2 = [i for i in range(a) if abs(f.n[i][2] - 360) < 1 and abs(f.n[i][0] - x) < 1]
+            f.member("axle tube", (x, -yh, 360), (x, yh, 360), dict(A=2400, Iy=tube * 3.04 * F['tube']['I'], Iz=tube * 3.04 * F['tube']['I'], J=4 * F['tube']['I'], zy=38, yz=38, Aw=1200)); a = len(f.n); ids2 = [i for i in range(a) if abs(f.n[i][2] - 360) < 1 and abs(f.n[i][0] - x) < 1]
             f.links += [(ids[-1], min(ids2, key=lambda i: f.n[i][1])), (ids[1], max(ids2, key=lambda i: f.n[i][1]))]
     f.tot, f.ax, f.ball = tot, ax, ball; return f
 
@@ -129,15 +137,16 @@ def report(case, **kw):
 
 if __name__ == "__main__":
     step = float(sys.argv[1]) if len(sys.argv) > 1 else 100; out = []; say = lambda t: (print(t), out.append(t)); bad = 0
-    b0, r0 = blocks(); AX = axle_place(b0, r0, TONGUE); say("axle centres tried, mm behind the ball: " + ", ".join(f"{a:.0f}" for a in places(AX)))
+    b0, r0 = blocks(); AX = axle_place(b0, r0, TONGUE); say("3 g also with 40 and 60% on the front axle and with an axle tube half as stiff"); say("axle centres tried, mm behind the ball: " + ", ".join(f"{a:.0f}" for a in places(AX)))
     for c in C["cases"]:
         worst = {}
-        for sh in ([0] if "parked" in c else (a - AX for a in places(AX))):
-            f, st, R, b, Pz = report(c, step=step, shift=sh)
+        for sh, sr, tb in ([(0, .5, 1)] if "parked" in c else [(a - AX, .5, 1) for a in places(AX)] + ([(a - AX, q, u) for a in places(AX) for q in (.4, .5, .6) for u in (1, .5) if (q, u) != (.5, 1)] if "shock" in c else [])):
+            f, st, R, b, Pz = report(c, step=step, shift=sh, share=sr, tube=tb)
             for k, v in st.items():
                 if v[0] > worst.get(k, (0,))[0]: worst[k] = v
-            if sh == 0: say(f"{c}: {f.tot:.0f} kg on the frame, balance error {sum(R) + b + Pz:.1f} N, ball {b/G:.0f} kg, wheels or jacks {', '.join(f'{x/G:.0f}' for x in R)} kg, largest sag {-min(f.u[2::6]) - 0:.1f} mm")
+            if (sh, sr, tb) == (0, .5, 1): say(f"{c}: {f.tot:.0f} kg on the frame, balance error {sum(R) + b + Pz:.1f} N, ball {b/G:.0f} kg, wheels or jacks {', '.join(f'{x/G:.0f}' for x in R)} kg, largest sag {-min(f.u[2::6]) - 0:.1f} mm")
         for k, v in sorted(worst.items(), key=lambda t: -t[1][0]):
-            if k == "axle tube": continue                              # a bought part; its bracket moment is in rail_shell.txt
-            sf = MAT["fy"] / v[0]; bad += sf < C["loads"]["safety_yield"]; say(f"   {k:38} {v[0]:5.0f} N/mm2 at x {v[3]:.0f} y {v[4]:.0f}, safety on yield {sf:.2f}{'' if sf >= 1.5 else '  UNDER 1.5'}")
+            if k == "axle tube": say(f"   axle tube, bought part: {v[1] * 1.0:.1f} kNm bending"); continue
+            if k == "hanger": v = (v[0] * 210000 / E, *v[1:])          # stress was worked out for aluminium
+            fy = F["hanger"]["fy"] if k == "hanger" else MAT["fy"]; sf = fy / v[0]; bad += sf < C["loads"]["safety_yield"]; say(f"   {k:38} {v[0]:5.0f} N/mm2 at x {v[3]:.0f} y {v[4]:.0f}, safety on yield {sf:.2f}{'' if sf >= 1.5 else '  UNDER 1.5'}")
     say(f"bars under the asked safety of 1.5: {bad}"); step == 100 and (HERE / "frame3d.txt").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n"); sys.exit(bool(bad))

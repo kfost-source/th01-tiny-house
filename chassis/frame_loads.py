@@ -36,6 +36,29 @@ def places(ax):
     a, (lo, hi) = K.v("layout", "axle_x"), K.C["under_floor"]["adjust"]; return [ax, a - lo, a + hi]
 
 
+def plate_ends(b):
+    """Ends of the web plate behind the hanger centred at b. A plate may not stop beside a cross-member: it then runs on past the clip angle."""
+    w = C["frame"]["web_plate"]; e = [b - w["half"], b + w["half"]]
+    for q in C["frame"]["cross"].values():
+        for i, s in enumerate((-1, 1)):
+            if abs(e[i] - q["x"]) < w["past"]: e[i] = q["x"] + s * w["past"]
+    return e
+
+
+def columns(b, half=170, near=40):
+    """x of the hanger's bolt columns, for a hanger centred at b, and the hanger's two ends. The paired angles of a cross-member beside it set two columns; the rest go as far out as they fit.
+    If an angle's bolts would cut the hanger's edge, the plate is left wider on that side. It is cut to size after the house is weighed."""
+    f = C["frame"]; tw = f["sections"]["C5"]["tw"]; g, leg = f["clip"]["gauge"], f["clip"]["leg"]; got = []; end = [b - f["hanger"]["half"], b + f["hanger"]["half"]]; shut = []
+    for k in f["clip"]["short"]:
+        w = f["cross"][k]["x"] - f["sections"]["C5"]["b"] / 2
+        for x in (w - g, w + tw + g):
+            if abs(x - b) < f["hanger"]["half"] + 20: got.append(x); end = [min(end[0], x - 25), max(end[1], x + 25)]
+        shut.append((w - leg - 18, w + tw + leg + 18))
+    for x in sorted((b + q for q in range(-half, half + 1, 5)), key=lambda x: -abs(x - b)):
+        if len(got) < 5 and all(abs(x - y) >= near for y in got) and not any(p < x < q for p, q in shut): got.append(x)
+    return sorted(got), end
+
+
 def lines(bl, supports):
     """Shear N and bending N mm along X at 1 g for the whole house. supports: [(x, kg up)]. Sagging is positive."""
     w = np.zeros_like(X); dx = X[1] - X[0]
