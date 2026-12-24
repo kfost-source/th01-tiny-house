@@ -65,6 +65,13 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** many pass limits are the team's first choice. State licence rules come from summaries. The published NFPA 1192 is unread.
 - **Old results** about the trailer, layout and climate below were made for the 10,000 lb limit and stay as the record of their time.
 
+## Legal check of the three trailers (2026-12-24)
+
+- **Result:** no law read rules out any of the three everywhere. The goosenecks need a second way out of the sleeping deck. The bumper-pull is over Louisiana's 30 ft limit and needs extra side lamps.
+- **Unproven:** one author, no separate review. The published NFPA 1192, California's licence rule from 2027 and most states are unread.
+- **Next:** design the way down from the deck if a gooseneck stays; ask the truck's maker about the front area before choosing a truck.
+- **Files:** `reports/gate-1/legal-three-trailers.md`, `sim/legal-sizes/`, `requirements/compliance-matrix.csv`.
+
 ## Climate units (2026-12-24)
 
 - **Result (DEC-029):** two small 115 V units, one for the rooms and one for the garden, and the dehumidifier stays. About +15 kg. Fallback: one unit with a plate exchanger, about -20 kg, warmer garden, no spare.
