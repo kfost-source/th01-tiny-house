@@ -149,3 +149,15 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 - **Checked:** two hand models, the old bumper-pull numbers, and a separate reviewer with a model of their own; 7 findings, acted on and tested, not reviewed again.
 - **Unproven:** tyre stiffness, trailer springs, truck and places are assumed. Locked wheels in a turn swing the house out or fold the pair, so brakes need their own study.
 - **Next:** repeat with the real layout and CAD masses. `params/th01.yaml` was not touched.
+
+## Shell joints (2026-12-24, DEC-027)
+
+- **Result:** panels meet foam to foam with glued glass-fibre angles, no metal through the foam. Every chosen joint stays above the room's dew point at -10 °C outdoors in the model. Tightest: floor corner and inverter bay 0.7 °C, skylight corner 0.9 °C.
+- **Still wet:** garden air (70%) on windows, skylight, door, wheel covers and three-way corners; anything tight behind furniture at outer corners.
+- **Floor holds the frame:** glue alone 1.28 at the weak corner, glue and eight bolts per side 1.67, against 1.5. Drawn bumper-pull frame at 4,536 kg only; the gooseneck needs its own check.
+- **For the new floor plan:** wheel covers 42 mm instead of 20, inverter bay wall 50 mm plus 25 mm lining, air gaps behind furniture, garden windows further apart than 120 mm (that strip fails), no opening within 0.5 m of the step corner.
+- **For the neck model:** the side walls may take 58 to 71% of the neck's bending, so they belong in it.
+- **Weight:** angles and glue about 73 kg on the gooseneck, 16 kg over the first allowance. Shared numbers unchanged.
+- **Unproven:** no joint built or tested, the glazed wall in 3D, ageing of glue and foam, most conductivities of window parts.
+- **Checked:** by a separate reviewer, 10 findings, acted on or stated. The corrections were tested, not reviewed again.
+- **Files:** `reports/gate-1/shell-joints.md`, `decisions/DEC-027.md`, `sim/shell-joints/`, `tests/test_shell_joints.py`.
