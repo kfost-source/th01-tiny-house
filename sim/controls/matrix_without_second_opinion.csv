@@ -1,0 +1,20 @@
+part,fault,demand,broken_rule,at_s,leaked_l,room_c,co2,battery,burner_starts,ready,alarm
+WTR,"lies, all on",leak hidden in a wall,leak runs longer than 60 s,362,1.8,20.0,845,0.8,0,False,False
+WTR,"lies, all on",slow leak hidden in a wall,over 5 L leaked,2300,12.75,19.9,997,0.77,0,False,False
+WTR,"lies, all on","washing up, waste tank nearly full",a tank overflows,398,0.0,20.0,876,0.8,0,False,True
+WTR,"lies, all on","shower, grey tank nearly full",a tank overflows,394,0.0,20.0,876,0.8,0,False,True
+TRV,"lies, all on","on the road, -20 C, house at 6 C",READY lamp lies,70,0.0,4.6,524,0.79,0,False,True
+TRV,"lies, all on",leaving: doser_empty not so,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: breakaway_ok not so,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: tyres_ok not so,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: 100 kg over the cap,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on","leaving: 100 kg over, 150 kg loaded since the ticket",READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: hitch too light,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: hitch too heavy,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: truck too weak,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: burner still hot,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: fresh tank full,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: grey tank full,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: waste tank full,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: garden tank full,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False
+TRV,"lies, all on",leaving: nobody pressed the list,READY lamp lies,25,0.0,20.0,799,0.8,0,True,False

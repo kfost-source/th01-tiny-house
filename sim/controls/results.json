@@ -1,0 +1,20 @@
+{
+ "cases": 18096,
+ "breaking": 2,
+ "lamp_dark_for_no_reason": [
+  138,
+  341
+ ],
+ "step_check": 0.0,
+ "attack": {
+  "messages": 20000,
+  "passed_kinds": [
+   "{'server_ask': 'AWAY'}",
+   "{'server_ask': 'HOME'}",
+   "{'server_ask': 'SAVER'}",
+   "{'server_ask': 'WINTER'}"
+  ],
+  "wrongly_passed": 0
+ },
+ "cap_kg": 5670
+}

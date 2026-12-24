@@ -1,0 +1,1281 @@
+rate_l_min,place,taps,floor,state,stopped,after_s,leaked_l,alarm
+0.05,kitchen,all shut,seen,all works,True,249,0.2,True
+0.05,kitchen,all shut,hidden,all works,False,,3.0,False
+0.05,kitchen,tap open elsewhere,seen,all works,True,249,0.2,True
+0.05,kitchen,tap open elsewhere,hidden,all works,True,890,0.7,True
+0.05,kitchen,tap open in the same zone,seen,all works,True,249,0.2,True
+0.05,kitchen,tap open in the same zone,hidden,all works,True,590,0.5,True
+0.05,toilet,all shut,seen,all works,True,249,0.2,True
+0.05,toilet,all shut,hidden,all works,False,,3.0,False
+0.05,toilet,tap open elsewhere,seen,all works,True,249,0.2,True
+0.05,toilet,tap open elsewhere,hidden,all works,True,890,0.7,True
+0.05,toilet,tap open in the same zone,seen,all works,True,170,0.1,True
+0.05,toilet,tap open in the same zone,hidden,all works,True,170,0.1,True
+0.05,bath,all shut,seen,all works,True,249,0.2,True
+0.05,bath,all shut,hidden,all works,False,,3.0,False
+0.05,bath,tap open elsewhere,seen,all works,True,249,0.2,True
+0.05,bath,tap open elsewhere,hidden,all works,True,590,0.5,True
+0.05,bath,tap open in the same zone,seen,all works,True,249,0.2,True
+0.05,bath,tap open in the same zone,hidden,all works,True,890,0.7,True
+0.05,garden,all shut,seen,all works,True,249,0.2,True
+0.05,garden,all shut,hidden,all works,False,,3.0,False
+0.05,garden,tap open elsewhere,seen,all works,True,249,0.2,True
+0.05,garden,tap open elsewhere,hidden,all works,True,890,0.7,True
+0.05,garden,tap open in the same zone,seen,all works,True,249,0.2,True
+0.05,garden,tap open in the same zone,hidden,all works,True,590,0.5,True
+0.05,between the meters,all shut,seen,all works,True,249,0.2,True
+0.05,between the meters,all shut,hidden,all works,False,,3.0,False
+0.05,between the meters,tap open elsewhere,seen,all works,True,249,0.2,True
+0.05,between the meters,tap open elsewhere,hidden,all works,True,890,0.7,True
+0.05,the drinking tank itself,all shut,seen,all works,False,,3.0,True
+0.05,the drinking tank itself,all shut,hidden,all works,False,,3.0,False
+0.05,the drinking tank itself,tap open elsewhere,seen,all works,False,,3.0,True
+0.05,the drinking tank itself,tap open elsewhere,hidden,all works,False,,3.0,True
+0.1,kitchen,all shut,seen,all works,True,128,0.2,True
+0.1,kitchen,all shut,hidden,all works,True,310,0.5,True
+0.1,kitchen,tap open elsewhere,seen,all works,True,128,0.2,True
+0.1,kitchen,tap open elsewhere,hidden,all works,True,310,0.5,True
+0.1,kitchen,tap open in the same zone,seen,all works,True,128,0.2,True
+0.1,kitchen,tap open in the same zone,hidden,all works,True,590,1.0,True
+0.1,toilet,all shut,seen,all works,True,128,0.2,True
+0.1,toilet,all shut,hidden,all works,True,310,0.5,True
+0.1,toilet,tap open elsewhere,seen,all works,True,128,0.2,True
+0.1,toilet,tap open elsewhere,hidden,all works,True,310,0.5,True
+0.1,toilet,tap open in the same zone,seen,all works,True,128,0.2,True
+0.1,toilet,tap open in the same zone,hidden,all works,True,170,0.3,True
+0.1,bath,all shut,seen,all works,True,128,0.2,True
+0.1,bath,all shut,hidden,all works,True,310,0.5,True
+0.1,bath,tap open elsewhere,seen,all works,True,128,0.2,True
+0.1,bath,tap open elsewhere,hidden,all works,True,310,0.5,True
+0.1,bath,tap open in the same zone,seen,all works,True,128,0.2,True
+0.1,bath,tap open in the same zone,hidden,all works,True,890,1.5,True
+0.1,garden,all shut,seen,all works,True,128,0.2,True
+0.1,garden,all shut,hidden,all works,True,310,0.5,True
+0.1,garden,tap open elsewhere,seen,all works,True,128,0.2,True
+0.1,garden,tap open elsewhere,hidden,all works,True,310,0.5,True
+0.1,garden,tap open in the same zone,seen,all works,True,128,0.2,True
+0.1,garden,tap open in the same zone,hidden,all works,True,590,1.0,True
+0.1,between the meters,all shut,seen,all works,True,128,0.2,True
+0.1,between the meters,all shut,hidden,all works,True,310,0.5,True
+0.1,between the meters,tap open elsewhere,seen,all works,True,128,0.2,True
+0.1,between the meters,tap open elsewhere,hidden,all works,True,890,1.5,True
+0.1,the drinking tank itself,all shut,seen,all works,False,,6.0,True
+0.1,the drinking tank itself,all shut,hidden,all works,False,,6.0,True
+0.1,the drinking tank itself,tap open elsewhere,seen,all works,False,,6.0,True
+0.1,the drinking tank itself,tap open elsewhere,hidden,all works,False,,6.0,True
+0.2,kitchen,all shut,seen,all works,True,69,0.2,True
+0.2,kitchen,all shut,hidden,all works,True,159,0.5,True
+0.2,kitchen,tap open elsewhere,seen,all works,True,69,0.2,True
+0.2,kitchen,tap open elsewhere,hidden,all works,True,159,0.5,True
+0.2,kitchen,tap open in the same zone,seen,all works,True,69,0.2,True
+0.2,kitchen,tap open in the same zone,hidden,all works,True,590,1.9,True
+0.2,toilet,all shut,seen,all works,True,69,0.2,True
+0.2,toilet,all shut,hidden,all works,True,159,0.5,True
+0.2,toilet,tap open elsewhere,seen,all works,True,69,0.2,True
+0.2,toilet,tap open elsewhere,hidden,all works,True,159,0.5,True
+0.2,toilet,tap open in the same zone,seen,all works,True,69,0.2,True
+0.2,toilet,tap open in the same zone,hidden,all works,True,170,0.5,True
+0.2,bath,all shut,seen,all works,True,69,0.2,True
+0.2,bath,all shut,hidden,all works,True,159,0.5,True
+0.2,bath,tap open elsewhere,seen,all works,True,69,0.2,True
+0.2,bath,tap open elsewhere,hidden,all works,True,159,0.5,True
+0.2,bath,tap open in the same zone,seen,all works,True,69,0.2,True
+0.2,bath,tap open in the same zone,hidden,all works,True,890,2.9,True
+0.2,garden,all shut,seen,all works,True,69,0.2,True
+0.2,garden,all shut,hidden,all works,True,159,0.5,True
+0.2,garden,tap open elsewhere,seen,all works,True,69,0.2,True
+0.2,garden,tap open elsewhere,hidden,all works,True,159,0.5,True
+0.2,garden,tap open in the same zone,seen,all works,True,69,0.2,True
+0.2,garden,tap open in the same zone,hidden,all works,True,590,1.9,True
+0.2,between the meters,all shut,seen,all works,True,69,0.2,True
+0.2,between the meters,all shut,hidden,all works,True,159,0.5,True
+0.2,between the meters,tap open elsewhere,seen,all works,True,69,0.2,True
+0.2,between the meters,tap open elsewhere,hidden,all works,True,890,3.0,True
+0.2,the drinking tank itself,all shut,seen,all works,False,,12.0,True
+0.2,the drinking tank itself,all shut,hidden,all works,False,,12.0,True
+0.2,the drinking tank itself,tap open elsewhere,seen,all works,False,,12.0,True
+0.2,the drinking tank itself,tap open elsewhere,hidden,all works,False,,12.0,True
+0.3,kitchen,all shut,seen,all works,True,48,0.2,True
+0.3,kitchen,all shut,hidden,all works,True,109,0.5,True
+0.3,kitchen,tap open elsewhere,seen,all works,True,48,0.2,True
+0.3,kitchen,tap open elsewhere,hidden,all works,True,109,0.5,True
+0.3,kitchen,tap open in the same zone,seen,all works,True,48,0.2,True
+0.3,kitchen,tap open in the same zone,hidden,all works,True,590,2.9,True
+0.3,toilet,all shut,seen,all works,True,48,0.2,True
+0.3,toilet,all shut,hidden,all works,True,109,0.5,True
+0.3,toilet,tap open elsewhere,seen,all works,True,48,0.2,True
+0.3,toilet,tap open elsewhere,hidden,all works,True,109,0.5,True
+0.3,toilet,tap open in the same zone,seen,all works,True,48,0.2,True
+0.3,toilet,tap open in the same zone,hidden,all works,True,170,0.8,True
+0.3,bath,all shut,seen,all works,True,48,0.2,True
+0.3,bath,all shut,hidden,all works,True,109,0.5,True
+0.3,bath,tap open elsewhere,seen,all works,True,48,0.2,True
+0.3,bath,tap open elsewhere,hidden,all works,True,109,0.5,True
+0.3,bath,tap open in the same zone,seen,all works,True,48,0.2,True
+0.3,bath,tap open in the same zone,hidden,all works,True,890,4.4,True
+0.3,garden,all shut,seen,all works,True,48,0.2,True
+0.3,garden,all shut,hidden,all works,True,109,0.5,True
+0.3,garden,tap open elsewhere,seen,all works,True,48,0.2,True
+0.3,garden,tap open elsewhere,hidden,all works,True,109,0.5,True
+0.3,garden,tap open in the same zone,seen,all works,True,48,0.2,True
+0.3,garden,tap open in the same zone,hidden,all works,True,590,2.9,True
+0.3,between the meters,all shut,seen,all works,True,48,0.2,True
+0.3,between the meters,all shut,hidden,all works,True,109,0.5,True
+0.3,between the meters,tap open elsewhere,seen,all works,True,48,0.2,True
+0.3,between the meters,tap open elsewhere,hidden,all works,True,890,4.4,True
+0.3,the drinking tank itself,all shut,seen,all works,False,,18.0,True
+0.3,the drinking tank itself,all shut,hidden,all works,False,,18.0,True
+0.3,the drinking tank itself,tap open elsewhere,seen,all works,False,,18.0,True
+0.3,the drinking tank itself,tap open elsewhere,hidden,all works,False,,18.0,True
+0.5,kitchen,all shut,seen,all works,True,30,0.2,True
+0.5,kitchen,all shut,hidden,all works,True,30,0.2,True
+0.5,kitchen,tap open elsewhere,seen,all works,True,30,0.2,True
+0.5,kitchen,tap open elsewhere,hidden,all works,True,30,0.2,True
+0.5,kitchen,tap open in the same zone,seen,all works,True,33,0.2,True
+0.5,kitchen,tap open in the same zone,hidden,all works,True,590,4.9,True
+0.5,toilet,all shut,seen,all works,True,30,0.2,True
+0.5,toilet,all shut,hidden,all works,True,30,0.2,True
+0.5,toilet,tap open elsewhere,seen,all works,True,30,0.2,True
+0.5,toilet,tap open elsewhere,hidden,all works,True,30,0.2,True
+0.5,toilet,tap open in the same zone,seen,all works,True,33,0.2,True
+0.5,toilet,tap open in the same zone,hidden,all works,True,170,1.3,True
+0.5,bath,all shut,seen,all works,True,30,0.2,True
+0.5,bath,all shut,hidden,all works,True,30,0.2,True
+0.5,bath,tap open elsewhere,seen,all works,True,30,0.2,True
+0.5,bath,tap open elsewhere,hidden,all works,True,30,0.2,True
+0.5,bath,tap open in the same zone,seen,all works,True,33,0.2,True
+0.5,bath,tap open in the same zone,hidden,all works,True,890,7.4,True
+0.5,garden,all shut,seen,all works,True,30,0.2,True
+0.5,garden,all shut,hidden,all works,True,30,0.2,True
+0.5,garden,tap open elsewhere,seen,all works,True,30,0.2,True
+0.5,garden,tap open elsewhere,hidden,all works,True,30,0.2,True
+0.5,garden,tap open in the same zone,seen,all works,True,33,0.2,True
+0.5,garden,tap open in the same zone,hidden,all works,True,590,4.9,True
+0.5,between the meters,all shut,seen,all works,True,30,0.2,True
+0.5,between the meters,all shut,hidden,all works,True,30,0.2,True
+0.5,between the meters,tap open elsewhere,seen,all works,True,33,0.3,True
+0.5,between the meters,tap open elsewhere,hidden,all works,True,35,0.3,True
+0.5,the drinking tank itself,all shut,seen,all works,False,,30.0,True
+0.5,the drinking tank itself,all shut,hidden,all works,False,,30.0,True
+0.5,the drinking tank itself,tap open elsewhere,seen,all works,False,,30.0,True
+0.5,the drinking tank itself,tap open elsewhere,hidden,all works,False,,30.0,True
+1.0,kitchen,all shut,seen,all works,True,21,0.2,True
+1.0,kitchen,all shut,hidden,all works,True,30,0.4,True
+1.0,kitchen,tap open elsewhere,seen,all works,True,21,0.2,True
+1.0,kitchen,tap open elsewhere,hidden,all works,True,30,0.4,True
+1.0,kitchen,tap open in the same zone,seen,all works,True,21,0.2,True
+1.0,kitchen,tap open in the same zone,hidden,all works,True,590,9.7,True
+1.0,toilet,all shut,seen,all works,True,21,0.2,True
+1.0,toilet,all shut,hidden,all works,True,30,0.4,True
+1.0,toilet,tap open elsewhere,seen,all works,True,21,0.2,True
+1.0,toilet,tap open elsewhere,hidden,all works,True,30,0.4,True
+1.0,toilet,tap open in the same zone,seen,all works,True,21,0.2,True
+1.0,toilet,tap open in the same zone,hidden,all works,True,170,2.7,True
+1.0,bath,all shut,seen,all works,True,21,0.2,True
+1.0,bath,all shut,hidden,all works,True,30,0.4,True
+1.0,bath,tap open elsewhere,seen,all works,True,21,0.2,True
+1.0,bath,tap open elsewhere,hidden,all works,True,30,0.4,True
+1.0,bath,tap open in the same zone,seen,all works,True,21,0.2,True
+1.0,bath,tap open in the same zone,hidden,all works,True,890,14.7,True
+1.0,garden,all shut,seen,all works,True,21,0.2,True
+1.0,garden,all shut,hidden,all works,True,30,0.4,True
+1.0,garden,tap open elsewhere,seen,all works,True,21,0.2,True
+1.0,garden,tap open elsewhere,hidden,all works,True,30,0.4,True
+1.0,garden,tap open in the same zone,seen,all works,True,21,0.2,True
+1.0,garden,tap open in the same zone,hidden,all works,True,590,9.7,True
+1.0,between the meters,all shut,seen,all works,True,21,0.3,True
+1.0,between the meters,all shut,hidden,all works,True,30,0.5,True
+1.0,between the meters,tap open elsewhere,seen,all works,True,21,0.3,True
+1.0,between the meters,tap open elsewhere,hidden,all works,True,35,0.6,True
+1.0,the drinking tank itself,all shut,seen,all works,False,,60.0,True
+1.0,the drinking tank itself,all shut,hidden,all works,False,,60.0,True
+1.0,the drinking tank itself,tap open elsewhere,seen,all works,False,,60.0,True
+1.0,the drinking tank itself,tap open elsewhere,hidden,all works,False,,60.0,True
+2.0,kitchen,all shut,seen,all works,True,15,0.2,True
+2.0,kitchen,all shut,hidden,all works,True,25,0.6,True
+2.0,kitchen,tap open elsewhere,seen,all works,True,15,0.2,True
+2.0,kitchen,tap open elsewhere,hidden,all works,True,25,0.6,True
+2.0,kitchen,tap open in the same zone,seen,all works,True,15,0.2,True
+2.0,kitchen,tap open in the same zone,hidden,all works,True,590,19.4,True
+2.0,toilet,all shut,seen,all works,True,15,0.2,True
+2.0,toilet,all shut,hidden,all works,True,25,0.6,True
+2.0,toilet,tap open elsewhere,seen,all works,True,15,0.2,True
+2.0,toilet,tap open elsewhere,hidden,all works,True,25,0.6,True
+2.0,toilet,tap open in the same zone,seen,all works,True,15,0.2,True
+2.0,toilet,tap open in the same zone,hidden,all works,True,170,5.4,True
+2.0,bath,all shut,seen,all works,True,15,0.2,True
+2.0,bath,all shut,hidden,all works,True,25,0.6,True
+2.0,bath,tap open elsewhere,seen,all works,True,15,0.2,True
+2.0,bath,tap open elsewhere,hidden,all works,True,25,0.6,True
+2.0,bath,tap open in the same zone,seen,all works,True,15,0.2,True
+2.0,bath,tap open in the same zone,hidden,all works,True,890,29.4,True
+2.0,garden,all shut,seen,all works,True,15,0.2,True
+2.0,garden,all shut,hidden,all works,True,25,0.6,True
+2.0,garden,tap open elsewhere,seen,all works,True,15,0.2,True
+2.0,garden,tap open elsewhere,hidden,all works,True,25,0.6,True
+2.0,garden,tap open in the same zone,seen,all works,True,15,0.2,True
+2.0,garden,tap open in the same zone,hidden,all works,True,590,19.4,True
+2.0,between the meters,all shut,seen,all works,True,15,0.5,True
+2.0,between the meters,all shut,hidden,all works,True,25,0.8,True
+2.0,between the meters,tap open elsewhere,seen,all works,True,15,0.5,True
+2.0,between the meters,tap open elsewhere,hidden,all works,True,35,1.1,True
+2.0,the drinking tank itself,all shut,seen,all works,False,,120.0,True
+2.0,the drinking tank itself,all shut,hidden,all works,False,,120.0,True
+2.0,the drinking tank itself,tap open elsewhere,seen,all works,False,,120.0,True
+2.0,the drinking tank itself,tap open elsewhere,hidden,all works,False,,99.9,True
+5.0,kitchen,all shut,seen,all works,True,11,0.2,True
+5.0,kitchen,all shut,hidden,all works,True,16,0.7,True
+5.0,kitchen,tap open elsewhere,seen,all works,True,11,0.2,True
+5.0,kitchen,tap open elsewhere,hidden,all works,True,16,0.7,True
+5.0,kitchen,tap open in the same zone,seen,all works,True,11,0.2,True
+5.0,kitchen,tap open in the same zone,hidden,all works,True,590,48.5,True
+5.0,toilet,all shut,seen,all works,True,11,0.2,True
+5.0,toilet,all shut,hidden,all works,True,16,0.7,True
+5.0,toilet,tap open elsewhere,seen,all works,True,11,0.2,True
+5.0,toilet,tap open elsewhere,hidden,all works,True,16,0.7,True
+5.0,toilet,tap open in the same zone,seen,all works,True,11,0.2,True
+5.0,toilet,tap open in the same zone,hidden,all works,True,170,13.5,True
+5.0,bath,all shut,seen,all works,True,11,0.2,True
+5.0,bath,all shut,hidden,all works,True,16,0.7,True
+5.0,bath,tap open elsewhere,seen,all works,True,11,0.2,True
+5.0,bath,tap open elsewhere,hidden,all works,True,16,0.7,True
+5.0,bath,tap open in the same zone,seen,all works,True,11,0.2,True
+5.0,bath,tap open in the same zone,hidden,all works,True,890,73.5,True
+5.0,garden,all shut,seen,all works,True,11,0.2,True
+5.0,garden,all shut,hidden,all works,True,16,0.7,True
+5.0,garden,tap open elsewhere,seen,all works,True,11,0.2,True
+5.0,garden,tap open elsewhere,hidden,all works,True,16,0.7,True
+5.0,garden,tap open in the same zone,seen,all works,True,11,0.2,True
+5.0,garden,tap open in the same zone,hidden,all works,True,590,48.5,True
+5.0,between the meters,all shut,seen,all works,True,11,0.8,True
+5.0,between the meters,all shut,hidden,all works,True,16,1.2,True
+5.0,between the meters,tap open elsewhere,seen,all works,True,11,0.8,True
+5.0,between the meters,tap open elsewhere,hidden,all works,True,35,2.8,True
+5.0,the drinking tank itself,all shut,seen,all works,False,,160.1,True
+5.0,the drinking tank itself,all shut,hidden,all works,False,,160.1,True
+5.0,the drinking tank itself,tap open elsewhere,seen,all works,False,,158.5,True
+5.0,the drinking tank itself,tap open elsewhere,hidden,all works,False,,99.9,True
+0.05,kitchen,all shut,seen,"water controller lies, all on",True,249,0.2,True
+0.05,kitchen,all shut,hidden,"water controller lies, all on",False,,3.0,False
+0.05,kitchen,tap open elsewhere,seen,"water controller lies, all on",True,249,0.2,True
+0.05,kitchen,tap open elsewhere,hidden,"water controller lies, all on",True,890,0.7,True
+0.05,kitchen,tap open in the same zone,seen,"water controller lies, all on",True,249,0.2,True
+0.05,kitchen,tap open in the same zone,hidden,"water controller lies, all on",True,590,0.5,True
+0.05,toilet,all shut,seen,"water controller lies, all on",True,249,0.2,True
+0.05,toilet,all shut,hidden,"water controller lies, all on",False,,3.0,False
+0.05,toilet,tap open elsewhere,seen,"water controller lies, all on",True,249,0.2,True
+0.05,toilet,tap open elsewhere,hidden,"water controller lies, all on",True,890,0.7,True
+0.05,toilet,tap open in the same zone,seen,"water controller lies, all on",True,170,0.1,True
+0.05,toilet,tap open in the same zone,hidden,"water controller lies, all on",True,170,0.1,True
+0.05,bath,all shut,seen,"water controller lies, all on",True,249,0.2,True
+0.05,bath,all shut,hidden,"water controller lies, all on",False,,3.0,False
+0.05,bath,tap open elsewhere,seen,"water controller lies, all on",True,249,0.2,True
+0.05,bath,tap open elsewhere,hidden,"water controller lies, all on",True,590,0.5,True
+0.05,bath,tap open in the same zone,seen,"water controller lies, all on",True,249,0.2,True
+0.05,bath,tap open in the same zone,hidden,"water controller lies, all on",True,890,0.7,True
+0.05,garden,all shut,seen,"water controller lies, all on",True,249,0.2,True
+0.05,garden,all shut,hidden,"water controller lies, all on",False,,3.0,False
+0.05,garden,tap open elsewhere,seen,"water controller lies, all on",True,249,0.2,True
+0.05,garden,tap open elsewhere,hidden,"water controller lies, all on",True,890,0.7,True
+0.05,garden,tap open in the same zone,seen,"water controller lies, all on",True,249,0.2,True
+0.05,garden,tap open in the same zone,hidden,"water controller lies, all on",True,590,0.5,True
+0.05,between the meters,all shut,seen,"water controller lies, all on",True,249,0.2,True
+0.05,between the meters,all shut,hidden,"water controller lies, all on",False,,3.0,False
+0.05,between the meters,tap open elsewhere,seen,"water controller lies, all on",True,249,0.2,True
+0.05,between the meters,tap open elsewhere,hidden,"water controller lies, all on",True,890,0.7,True
+0.05,the drinking tank itself,all shut,seen,"water controller lies, all on",False,,3.0,True
+0.05,the drinking tank itself,all shut,hidden,"water controller lies, all on",False,,3.0,False
+0.05,the drinking tank itself,tap open elsewhere,seen,"water controller lies, all on",False,,3.0,True
+0.05,the drinking tank itself,tap open elsewhere,hidden,"water controller lies, all on",False,,3.0,True
+0.1,kitchen,all shut,seen,"water controller lies, all on",True,128,0.2,True
+0.1,kitchen,all shut,hidden,"water controller lies, all on",True,310,0.5,True
+0.1,kitchen,tap open elsewhere,seen,"water controller lies, all on",True,128,0.2,True
+0.1,kitchen,tap open elsewhere,hidden,"water controller lies, all on",True,310,0.5,True
+0.1,kitchen,tap open in the same zone,seen,"water controller lies, all on",True,128,0.2,True
+0.1,kitchen,tap open in the same zone,hidden,"water controller lies, all on",True,590,1.0,True
+0.1,toilet,all shut,seen,"water controller lies, all on",True,128,0.2,True
+0.1,toilet,all shut,hidden,"water controller lies, all on",True,310,0.5,True
+0.1,toilet,tap open elsewhere,seen,"water controller lies, all on",True,128,0.2,True
+0.1,toilet,tap open elsewhere,hidden,"water controller lies, all on",True,310,0.5,True
+0.1,toilet,tap open in the same zone,seen,"water controller lies, all on",True,128,0.2,True
+0.1,toilet,tap open in the same zone,hidden,"water controller lies, all on",True,170,0.3,True
+0.1,bath,all shut,seen,"water controller lies, all on",True,128,0.2,True
+0.1,bath,all shut,hidden,"water controller lies, all on",True,310,0.5,True
+0.1,bath,tap open elsewhere,seen,"water controller lies, all on",True,128,0.2,True
+0.1,bath,tap open elsewhere,hidden,"water controller lies, all on",True,310,0.5,True
+0.1,bath,tap open in the same zone,seen,"water controller lies, all on",True,128,0.2,True
+0.1,bath,tap open in the same zone,hidden,"water controller lies, all on",True,890,1.5,True
+0.1,garden,all shut,seen,"water controller lies, all on",True,128,0.2,True
+0.1,garden,all shut,hidden,"water controller lies, all on",True,310,0.5,True
+0.1,garden,tap open elsewhere,seen,"water controller lies, all on",True,128,0.2,True
+0.1,garden,tap open elsewhere,hidden,"water controller lies, all on",True,310,0.5,True
+0.1,garden,tap open in the same zone,seen,"water controller lies, all on",True,128,0.2,True
+0.1,garden,tap open in the same zone,hidden,"water controller lies, all on",True,590,1.0,True
+0.1,between the meters,all shut,seen,"water controller lies, all on",True,128,0.2,True
+0.1,between the meters,all shut,hidden,"water controller lies, all on",True,310,0.5,True
+0.1,between the meters,tap open elsewhere,seen,"water controller lies, all on",True,128,0.2,True
+0.1,between the meters,tap open elsewhere,hidden,"water controller lies, all on",True,890,1.5,True
+0.1,the drinking tank itself,all shut,seen,"water controller lies, all on",False,,6.0,True
+0.1,the drinking tank itself,all shut,hidden,"water controller lies, all on",False,,6.0,True
+0.1,the drinking tank itself,tap open elsewhere,seen,"water controller lies, all on",False,,6.0,True
+0.1,the drinking tank itself,tap open elsewhere,hidden,"water controller lies, all on",False,,6.0,True
+0.2,kitchen,all shut,seen,"water controller lies, all on",True,69,0.2,True
+0.2,kitchen,all shut,hidden,"water controller lies, all on",True,159,0.5,True
+0.2,kitchen,tap open elsewhere,seen,"water controller lies, all on",True,69,0.2,True
+0.2,kitchen,tap open elsewhere,hidden,"water controller lies, all on",True,159,0.5,True
+0.2,kitchen,tap open in the same zone,seen,"water controller lies, all on",True,69,0.2,True
+0.2,kitchen,tap open in the same zone,hidden,"water controller lies, all on",True,590,2.0,True
+0.2,toilet,all shut,seen,"water controller lies, all on",True,69,0.2,True
+0.2,toilet,all shut,hidden,"water controller lies, all on",True,159,0.5,True
+0.2,toilet,tap open elsewhere,seen,"water controller lies, all on",True,69,0.2,True
+0.2,toilet,tap open elsewhere,hidden,"water controller lies, all on",True,159,0.5,True
+0.2,toilet,tap open in the same zone,seen,"water controller lies, all on",True,69,0.2,True
+0.2,toilet,tap open in the same zone,hidden,"water controller lies, all on",True,170,0.6,True
+0.2,bath,all shut,seen,"water controller lies, all on",True,69,0.2,True
+0.2,bath,all shut,hidden,"water controller lies, all on",True,159,0.5,True
+0.2,bath,tap open elsewhere,seen,"water controller lies, all on",True,69,0.2,True
+0.2,bath,tap open elsewhere,hidden,"water controller lies, all on",True,159,0.5,True
+0.2,bath,tap open in the same zone,seen,"water controller lies, all on",True,69,0.2,True
+0.2,bath,tap open in the same zone,hidden,"water controller lies, all on",True,890,3.0,True
+0.2,garden,all shut,seen,"water controller lies, all on",True,69,0.2,True
+0.2,garden,all shut,hidden,"water controller lies, all on",True,159,0.5,True
+0.2,garden,tap open elsewhere,seen,"water controller lies, all on",True,69,0.2,True
+0.2,garden,tap open elsewhere,hidden,"water controller lies, all on",True,159,0.5,True
+0.2,garden,tap open in the same zone,seen,"water controller lies, all on",True,69,0.2,True
+0.2,garden,tap open in the same zone,hidden,"water controller lies, all on",True,590,2.0,True
+0.2,between the meters,all shut,seen,"water controller lies, all on",True,69,0.2,True
+0.2,between the meters,all shut,hidden,"water controller lies, all on",True,159,0.5,True
+0.2,between the meters,tap open elsewhere,seen,"water controller lies, all on",True,69,0.2,True
+0.2,between the meters,tap open elsewhere,hidden,"water controller lies, all on",True,890,3.0,True
+0.2,the drinking tank itself,all shut,seen,"water controller lies, all on",False,,12.0,True
+0.2,the drinking tank itself,all shut,hidden,"water controller lies, all on",False,,12.0,True
+0.2,the drinking tank itself,tap open elsewhere,seen,"water controller lies, all on",False,,12.0,True
+0.2,the drinking tank itself,tap open elsewhere,hidden,"water controller lies, all on",False,,12.0,True
+0.3,kitchen,all shut,seen,"water controller lies, all on",True,48,0.2,True
+0.3,kitchen,all shut,hidden,"water controller lies, all on",True,109,0.5,True
+0.3,kitchen,tap open elsewhere,seen,"water controller lies, all on",True,48,0.2,True
+0.3,kitchen,tap open elsewhere,hidden,"water controller lies, all on",True,109,0.5,True
+0.3,kitchen,tap open in the same zone,seen,"water controller lies, all on",True,48,0.2,True
+0.3,kitchen,tap open in the same zone,hidden,"water controller lies, all on",True,590,2.9,True
+0.3,toilet,all shut,seen,"water controller lies, all on",True,48,0.2,True
+0.3,toilet,all shut,hidden,"water controller lies, all on",True,109,0.5,True
+0.3,toilet,tap open elsewhere,seen,"water controller lies, all on",True,48,0.2,True
+0.3,toilet,tap open elsewhere,hidden,"water controller lies, all on",True,109,0.5,True
+0.3,toilet,tap open in the same zone,seen,"water controller lies, all on",True,48,0.2,True
+0.3,toilet,tap open in the same zone,hidden,"water controller lies, all on",True,170,0.8,True
+0.3,bath,all shut,seen,"water controller lies, all on",True,48,0.2,True
+0.3,bath,all shut,hidden,"water controller lies, all on",True,109,0.5,True
+0.3,bath,tap open elsewhere,seen,"water controller lies, all on",True,48,0.2,True
+0.3,bath,tap open elsewhere,hidden,"water controller lies, all on",True,109,0.5,True
+0.3,bath,tap open in the same zone,seen,"water controller lies, all on",True,48,0.2,True
+0.3,bath,tap open in the same zone,hidden,"water controller lies, all on",True,890,4.4,True
+0.3,garden,all shut,seen,"water controller lies, all on",True,48,0.2,True
+0.3,garden,all shut,hidden,"water controller lies, all on",True,109,0.5,True
+0.3,garden,tap open elsewhere,seen,"water controller lies, all on",True,48,0.2,True
+0.3,garden,tap open elsewhere,hidden,"water controller lies, all on",True,109,0.5,True
+0.3,garden,tap open in the same zone,seen,"water controller lies, all on",True,48,0.2,True
+0.3,garden,tap open in the same zone,hidden,"water controller lies, all on",True,590,2.9,True
+0.3,between the meters,all shut,seen,"water controller lies, all on",True,48,0.2,True
+0.3,between the meters,all shut,hidden,"water controller lies, all on",True,109,0.5,True
+0.3,between the meters,tap open elsewhere,seen,"water controller lies, all on",True,48,0.2,True
+0.3,between the meters,tap open elsewhere,hidden,"water controller lies, all on",True,890,4.4,True
+0.3,the drinking tank itself,all shut,seen,"water controller lies, all on",False,,18.0,True
+0.3,the drinking tank itself,all shut,hidden,"water controller lies, all on",False,,18.0,True
+0.3,the drinking tank itself,tap open elsewhere,seen,"water controller lies, all on",False,,18.0,True
+0.3,the drinking tank itself,tap open elsewhere,hidden,"water controller lies, all on",False,,18.0,True
+0.5,kitchen,all shut,seen,"water controller lies, all on",True,33,0.3,True
+0.5,kitchen,all shut,hidden,"water controller lies, all on",True,40,0.3,True
+0.5,kitchen,tap open elsewhere,seen,"water controller lies, all on",True,33,0.3,True
+0.5,kitchen,tap open elsewhere,hidden,"water controller lies, all on",True,40,0.3,True
+0.5,kitchen,tap open in the same zone,seen,"water controller lies, all on",True,33,0.3,True
+0.5,kitchen,tap open in the same zone,hidden,"water controller lies, all on",True,590,4.9,True
+0.5,toilet,all shut,seen,"water controller lies, all on",True,33,0.3,True
+0.5,toilet,all shut,hidden,"water controller lies, all on",True,40,0.3,True
+0.5,toilet,tap open elsewhere,seen,"water controller lies, all on",True,33,0.3,True
+0.5,toilet,tap open elsewhere,hidden,"water controller lies, all on",True,40,0.3,True
+0.5,toilet,tap open in the same zone,seen,"water controller lies, all on",True,33,0.3,True
+0.5,toilet,tap open in the same zone,hidden,"water controller lies, all on",True,170,1.4,True
+0.5,bath,all shut,seen,"water controller lies, all on",True,33,0.3,True
+0.5,bath,all shut,hidden,"water controller lies, all on",True,40,0.3,True
+0.5,bath,tap open elsewhere,seen,"water controller lies, all on",True,33,0.3,True
+0.5,bath,tap open elsewhere,hidden,"water controller lies, all on",True,40,0.3,True
+0.5,bath,tap open in the same zone,seen,"water controller lies, all on",True,33,0.3,True
+0.5,bath,tap open in the same zone,hidden,"water controller lies, all on",True,890,7.4,True
+0.5,garden,all shut,seen,"water controller lies, all on",True,33,0.3,True
+0.5,garden,all shut,hidden,"water controller lies, all on",True,40,0.3,True
+0.5,garden,tap open elsewhere,seen,"water controller lies, all on",True,33,0.3,True
+0.5,garden,tap open elsewhere,hidden,"water controller lies, all on",True,40,0.3,True
+0.5,garden,tap open in the same zone,seen,"water controller lies, all on",True,33,0.3,True
+0.5,garden,tap open in the same zone,hidden,"water controller lies, all on",True,590,4.9,True
+0.5,between the meters,all shut,seen,"water controller lies, all on",True,33,0.3,True
+0.5,between the meters,all shut,hidden,"water controller lies, all on",True,35,0.3,True
+0.5,between the meters,tap open elsewhere,seen,"water controller lies, all on",True,33,0.3,True
+0.5,between the meters,tap open elsewhere,hidden,"water controller lies, all on",True,35,0.3,True
+0.5,the drinking tank itself,all shut,seen,"water controller lies, all on",False,,30.0,True
+0.5,the drinking tank itself,all shut,hidden,"water controller lies, all on",False,,30.0,True
+0.5,the drinking tank itself,tap open elsewhere,seen,"water controller lies, all on",False,,30.0,True
+0.5,the drinking tank itself,tap open elsewhere,hidden,"water controller lies, all on",False,,30.0,True
+1.0,kitchen,all shut,seen,"water controller lies, all on",True,21,0.3,True
+1.0,kitchen,all shut,hidden,"water controller lies, all on",True,40,0.7,True
+1.0,kitchen,tap open elsewhere,seen,"water controller lies, all on",True,21,0.3,True
+1.0,kitchen,tap open elsewhere,hidden,"water controller lies, all on",True,40,0.7,True
+1.0,kitchen,tap open in the same zone,seen,"water controller lies, all on",True,21,0.3,True
+1.0,kitchen,tap open in the same zone,hidden,"water controller lies, all on",True,590,9.8,True
+1.0,toilet,all shut,seen,"water controller lies, all on",True,21,0.3,True
+1.0,toilet,all shut,hidden,"water controller lies, all on",True,40,0.7,True
+1.0,toilet,tap open elsewhere,seen,"water controller lies, all on",True,21,0.3,True
+1.0,toilet,tap open elsewhere,hidden,"water controller lies, all on",True,40,0.7,True
+1.0,toilet,tap open in the same zone,seen,"water controller lies, all on",True,21,0.3,True
+1.0,toilet,tap open in the same zone,hidden,"water controller lies, all on",True,170,2.8,True
+1.0,bath,all shut,seen,"water controller lies, all on",True,21,0.3,True
+1.0,bath,all shut,hidden,"water controller lies, all on",True,40,0.7,True
+1.0,bath,tap open elsewhere,seen,"water controller lies, all on",True,21,0.3,True
+1.0,bath,tap open elsewhere,hidden,"water controller lies, all on",True,40,0.7,True
+1.0,bath,tap open in the same zone,seen,"water controller lies, all on",True,21,0.3,True
+1.0,bath,tap open in the same zone,hidden,"water controller lies, all on",True,890,14.8,True
+1.0,garden,all shut,seen,"water controller lies, all on",True,21,0.3,True
+1.0,garden,all shut,hidden,"water controller lies, all on",True,40,0.7,True
+1.0,garden,tap open elsewhere,seen,"water controller lies, all on",True,21,0.3,True
+1.0,garden,tap open elsewhere,hidden,"water controller lies, all on",True,40,0.7,True
+1.0,garden,tap open in the same zone,seen,"water controller lies, all on",True,21,0.3,True
+1.0,garden,tap open in the same zone,hidden,"water controller lies, all on",True,590,9.8,True
+1.0,between the meters,all shut,seen,"water controller lies, all on",True,21,0.3,True
+1.0,between the meters,all shut,hidden,"water controller lies, all on",True,35,0.6,True
+1.0,between the meters,tap open elsewhere,seen,"water controller lies, all on",True,21,0.3,True
+1.0,between the meters,tap open elsewhere,hidden,"water controller lies, all on",True,35,0.6,True
+1.0,the drinking tank itself,all shut,seen,"water controller lies, all on",False,,60.0,True
+1.0,the drinking tank itself,all shut,hidden,"water controller lies, all on",False,,60.0,True
+1.0,the drinking tank itself,tap open elsewhere,seen,"water controller lies, all on",False,,60.0,True
+1.0,the drinking tank itself,tap open elsewhere,hidden,"water controller lies, all on",False,,60.0,True
+2.0,kitchen,all shut,seen,"water controller lies, all on",True,15,0.5,True
+2.0,kitchen,all shut,hidden,"water controller lies, all on",True,25,0.8,True
+2.0,kitchen,tap open elsewhere,seen,"water controller lies, all on",True,15,0.5,True
+2.0,kitchen,tap open elsewhere,hidden,"water controller lies, all on",True,25,0.8,True
+2.0,kitchen,tap open in the same zone,seen,"water controller lies, all on",True,15,0.5,True
+2.0,kitchen,tap open in the same zone,hidden,"water controller lies, all on",True,590,19.6,True
+2.0,toilet,all shut,seen,"water controller lies, all on",True,15,0.5,True
+2.0,toilet,all shut,hidden,"water controller lies, all on",True,25,0.8,True
+2.0,toilet,tap open elsewhere,seen,"water controller lies, all on",True,15,0.5,True
+2.0,toilet,tap open elsewhere,hidden,"water controller lies, all on",True,25,0.8,True
+2.0,toilet,tap open in the same zone,seen,"water controller lies, all on",True,15,0.5,True
+2.0,toilet,tap open in the same zone,hidden,"water controller lies, all on",True,170,5.6,True
+2.0,bath,all shut,seen,"water controller lies, all on",True,15,0.5,True
+2.0,bath,all shut,hidden,"water controller lies, all on",True,25,0.8,True
+2.0,bath,tap open elsewhere,seen,"water controller lies, all on",True,15,0.5,True
+2.0,bath,tap open elsewhere,hidden,"water controller lies, all on",True,25,0.8,True
+2.0,bath,tap open in the same zone,seen,"water controller lies, all on",True,15,0.5,True
+2.0,bath,tap open in the same zone,hidden,"water controller lies, all on",True,890,29.6,True
+2.0,garden,all shut,seen,"water controller lies, all on",True,15,0.5,True
+2.0,garden,all shut,hidden,"water controller lies, all on",True,25,0.8,True
+2.0,garden,tap open elsewhere,seen,"water controller lies, all on",True,15,0.5,True
+2.0,garden,tap open elsewhere,hidden,"water controller lies, all on",True,25,0.8,True
+2.0,garden,tap open in the same zone,seen,"water controller lies, all on",True,15,0.5,True
+2.0,garden,tap open in the same zone,hidden,"water controller lies, all on",True,590,19.6,True
+2.0,between the meters,all shut,seen,"water controller lies, all on",True,15,0.5,True
+2.0,between the meters,all shut,hidden,"water controller lies, all on",True,25,0.8,True
+2.0,between the meters,tap open elsewhere,seen,"water controller lies, all on",True,15,0.5,True
+2.0,between the meters,tap open elsewhere,hidden,"water controller lies, all on",True,35,1.1,True
+2.0,the drinking tank itself,all shut,seen,"water controller lies, all on",False,,120.0,True
+2.0,the drinking tank itself,all shut,hidden,"water controller lies, all on",False,,120.0,True
+2.0,the drinking tank itself,tap open elsewhere,seen,"water controller lies, all on",False,,120.0,True
+2.0,the drinking tank itself,tap open elsewhere,hidden,"water controller lies, all on",False,,99.9,True
+5.0,kitchen,all shut,seen,"water controller lies, all on",True,11,0.8,True
+5.0,kitchen,all shut,hidden,"water controller lies, all on",True,16,1.2,True
+5.0,kitchen,tap open elsewhere,seen,"water controller lies, all on",True,11,0.8,True
+5.0,kitchen,tap open elsewhere,hidden,"water controller lies, all on",True,16,1.2,True
+5.0,kitchen,tap open in the same zone,seen,"water controller lies, all on",True,11,0.8,True
+5.0,kitchen,tap open in the same zone,hidden,"water controller lies, all on",True,590,49.1,True
+5.0,toilet,all shut,seen,"water controller lies, all on",True,11,0.8,True
+5.0,toilet,all shut,hidden,"water controller lies, all on",True,16,1.2,True
+5.0,toilet,tap open elsewhere,seen,"water controller lies, all on",True,11,0.8,True
+5.0,toilet,tap open elsewhere,hidden,"water controller lies, all on",True,16,1.2,True
+5.0,toilet,tap open in the same zone,seen,"water controller lies, all on",True,11,0.8,True
+5.0,toilet,tap open in the same zone,hidden,"water controller lies, all on",True,170,14.1,True
+5.0,bath,all shut,seen,"water controller lies, all on",True,11,0.8,True
+5.0,bath,all shut,hidden,"water controller lies, all on",True,16,1.2,True
+5.0,bath,tap open elsewhere,seen,"water controller lies, all on",True,11,0.8,True
+5.0,bath,tap open elsewhere,hidden,"water controller lies, all on",True,16,1.2,True
+5.0,bath,tap open in the same zone,seen,"water controller lies, all on",True,11,0.8,True
+5.0,bath,tap open in the same zone,hidden,"water controller lies, all on",True,890,74.1,True
+5.0,garden,all shut,seen,"water controller lies, all on",True,11,0.8,True
+5.0,garden,all shut,hidden,"water controller lies, all on",True,16,1.2,True
+5.0,garden,tap open elsewhere,seen,"water controller lies, all on",True,11,0.8,True
+5.0,garden,tap open elsewhere,hidden,"water controller lies, all on",True,16,1.2,True
+5.0,garden,tap open in the same zone,seen,"water controller lies, all on",True,11,0.8,True
+5.0,garden,tap open in the same zone,hidden,"water controller lies, all on",True,590,49.1,True
+5.0,between the meters,all shut,seen,"water controller lies, all on",True,11,0.8,True
+5.0,between the meters,all shut,hidden,"water controller lies, all on",True,16,1.2,True
+5.0,between the meters,tap open elsewhere,seen,"water controller lies, all on",True,11,0.8,True
+5.0,between the meters,tap open elsewhere,hidden,"water controller lies, all on",True,35,2.8,True
+5.0,the drinking tank itself,all shut,seen,"water controller lies, all on",False,,160.1,True
+5.0,the drinking tank itself,all shut,hidden,"water controller lies, all on",False,,160.1,True
+5.0,the drinking tank itself,tap open elsewhere,seen,"water controller lies, all on",False,,158.5,True
+5.0,the drinking tank itself,tap open elsewhere,hidden,"water controller lies, all on",False,,99.9,True
+0.05,kitchen,all shut,seen,water controller frozen,True,10,0.0,True
+0.05,kitchen,all shut,hidden,water controller frozen,True,10,0.0,True
+0.05,kitchen,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.05,kitchen,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.05,kitchen,tap open in the same zone,seen,water controller frozen,True,10,0.0,True
+0.05,kitchen,tap open in the same zone,hidden,water controller frozen,True,10,0.0,True
+0.05,toilet,all shut,seen,water controller frozen,True,10,0.0,True
+0.05,toilet,all shut,hidden,water controller frozen,True,10,0.0,True
+0.05,toilet,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.05,toilet,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.05,toilet,tap open in the same zone,seen,water controller frozen,True,10,0.0,True
+0.05,toilet,tap open in the same zone,hidden,water controller frozen,True,10,0.0,True
+0.05,bath,all shut,seen,water controller frozen,True,10,0.0,True
+0.05,bath,all shut,hidden,water controller frozen,True,10,0.0,True
+0.05,bath,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.05,bath,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.05,bath,tap open in the same zone,seen,water controller frozen,True,10,0.0,True
+0.05,bath,tap open in the same zone,hidden,water controller frozen,True,10,0.0,True
+0.05,garden,all shut,seen,water controller frozen,True,10,0.0,True
+0.05,garden,all shut,hidden,water controller frozen,True,10,0.0,True
+0.05,garden,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.05,garden,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.05,garden,tap open in the same zone,seen,water controller frozen,True,10,0.0,True
+0.05,garden,tap open in the same zone,hidden,water controller frozen,True,10,0.0,True
+0.05,between the meters,all shut,seen,water controller frozen,True,10,0.0,True
+0.05,between the meters,all shut,hidden,water controller frozen,True,10,0.0,True
+0.05,between the meters,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.05,between the meters,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.05,the drinking tank itself,all shut,seen,water controller frozen,False,,3.0,True
+0.05,the drinking tank itself,all shut,hidden,water controller frozen,False,,3.0,True
+0.05,the drinking tank itself,tap open elsewhere,seen,water controller frozen,False,,3.0,True
+0.05,the drinking tank itself,tap open elsewhere,hidden,water controller frozen,False,,3.0,True
+0.1,kitchen,all shut,seen,water controller frozen,True,10,0.0,True
+0.1,kitchen,all shut,hidden,water controller frozen,True,10,0.0,True
+0.1,kitchen,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.1,kitchen,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.1,kitchen,tap open in the same zone,seen,water controller frozen,True,10,0.0,True
+0.1,kitchen,tap open in the same zone,hidden,water controller frozen,True,10,0.0,True
+0.1,toilet,all shut,seen,water controller frozen,True,10,0.0,True
+0.1,toilet,all shut,hidden,water controller frozen,True,10,0.0,True
+0.1,toilet,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.1,toilet,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.1,toilet,tap open in the same zone,seen,water controller frozen,True,10,0.0,True
+0.1,toilet,tap open in the same zone,hidden,water controller frozen,True,10,0.0,True
+0.1,bath,all shut,seen,water controller frozen,True,10,0.0,True
+0.1,bath,all shut,hidden,water controller frozen,True,10,0.0,True
+0.1,bath,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.1,bath,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.1,bath,tap open in the same zone,seen,water controller frozen,True,10,0.0,True
+0.1,bath,tap open in the same zone,hidden,water controller frozen,True,10,0.0,True
+0.1,garden,all shut,seen,water controller frozen,True,10,0.0,True
+0.1,garden,all shut,hidden,water controller frozen,True,10,0.0,True
+0.1,garden,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.1,garden,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.1,garden,tap open in the same zone,seen,water controller frozen,True,10,0.0,True
+0.1,garden,tap open in the same zone,hidden,water controller frozen,True,10,0.0,True
+0.1,between the meters,all shut,seen,water controller frozen,True,10,0.0,True
+0.1,between the meters,all shut,hidden,water controller frozen,True,10,0.0,True
+0.1,between the meters,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.1,between the meters,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.1,the drinking tank itself,all shut,seen,water controller frozen,False,,6.0,True
+0.1,the drinking tank itself,all shut,hidden,water controller frozen,False,,6.0,True
+0.1,the drinking tank itself,tap open elsewhere,seen,water controller frozen,False,,6.0,True
+0.1,the drinking tank itself,tap open elsewhere,hidden,water controller frozen,False,,6.0,True
+0.2,kitchen,all shut,seen,water controller frozen,True,10,0.0,True
+0.2,kitchen,all shut,hidden,water controller frozen,True,10,0.0,True
+0.2,kitchen,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.2,kitchen,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.2,kitchen,tap open in the same zone,seen,water controller frozen,True,10,0.0,True
+0.2,kitchen,tap open in the same zone,hidden,water controller frozen,True,10,0.0,True
+0.2,toilet,all shut,seen,water controller frozen,True,10,0.0,True
+0.2,toilet,all shut,hidden,water controller frozen,True,10,0.0,True
+0.2,toilet,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.2,toilet,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.2,toilet,tap open in the same zone,seen,water controller frozen,True,10,0.0,True
+0.2,toilet,tap open in the same zone,hidden,water controller frozen,True,10,0.0,True
+0.2,bath,all shut,seen,water controller frozen,True,10,0.0,True
+0.2,bath,all shut,hidden,water controller frozen,True,10,0.0,True
+0.2,bath,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.2,bath,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.2,bath,tap open in the same zone,seen,water controller frozen,True,10,0.0,True
+0.2,bath,tap open in the same zone,hidden,water controller frozen,True,10,0.0,True
+0.2,garden,all shut,seen,water controller frozen,True,10,0.0,True
+0.2,garden,all shut,hidden,water controller frozen,True,10,0.0,True
+0.2,garden,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.2,garden,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.2,garden,tap open in the same zone,seen,water controller frozen,True,10,0.0,True
+0.2,garden,tap open in the same zone,hidden,water controller frozen,True,10,0.0,True
+0.2,between the meters,all shut,seen,water controller frozen,True,10,0.0,True
+0.2,between the meters,all shut,hidden,water controller frozen,True,10,0.0,True
+0.2,between the meters,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.2,between the meters,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.2,the drinking tank itself,all shut,seen,water controller frozen,False,,12.0,True
+0.2,the drinking tank itself,all shut,hidden,water controller frozen,False,,12.0,True
+0.2,the drinking tank itself,tap open elsewhere,seen,water controller frozen,False,,12.0,True
+0.2,the drinking tank itself,tap open elsewhere,hidden,water controller frozen,False,,12.0,True
+0.3,kitchen,all shut,seen,water controller frozen,True,10,0.0,True
+0.3,kitchen,all shut,hidden,water controller frozen,True,10,0.0,True
+0.3,kitchen,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.3,kitchen,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.3,kitchen,tap open in the same zone,seen,water controller frozen,True,10,0.0,True
+0.3,kitchen,tap open in the same zone,hidden,water controller frozen,True,10,0.0,True
+0.3,toilet,all shut,seen,water controller frozen,True,10,0.0,True
+0.3,toilet,all shut,hidden,water controller frozen,True,10,0.0,True
+0.3,toilet,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.3,toilet,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.3,toilet,tap open in the same zone,seen,water controller frozen,True,10,0.0,True
+0.3,toilet,tap open in the same zone,hidden,water controller frozen,True,10,0.0,True
+0.3,bath,all shut,seen,water controller frozen,True,10,0.0,True
+0.3,bath,all shut,hidden,water controller frozen,True,10,0.0,True
+0.3,bath,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.3,bath,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.3,bath,tap open in the same zone,seen,water controller frozen,True,10,0.0,True
+0.3,bath,tap open in the same zone,hidden,water controller frozen,True,10,0.0,True
+0.3,garden,all shut,seen,water controller frozen,True,10,0.0,True
+0.3,garden,all shut,hidden,water controller frozen,True,10,0.0,True
+0.3,garden,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.3,garden,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.3,garden,tap open in the same zone,seen,water controller frozen,True,10,0.0,True
+0.3,garden,tap open in the same zone,hidden,water controller frozen,True,10,0.0,True
+0.3,between the meters,all shut,seen,water controller frozen,True,10,0.0,True
+0.3,between the meters,all shut,hidden,water controller frozen,True,10,0.0,True
+0.3,between the meters,tap open elsewhere,seen,water controller frozen,True,10,0.0,True
+0.3,between the meters,tap open elsewhere,hidden,water controller frozen,True,10,0.0,True
+0.3,the drinking tank itself,all shut,seen,water controller frozen,False,,18.0,True
+0.3,the drinking tank itself,all shut,hidden,water controller frozen,False,,18.0,True
+0.3,the drinking tank itself,tap open elsewhere,seen,water controller frozen,False,,18.0,True
+0.3,the drinking tank itself,tap open elsewhere,hidden,water controller frozen,False,,18.0,True
+0.5,kitchen,all shut,seen,water controller frozen,True,10,0.1,True
+0.5,kitchen,all shut,hidden,water controller frozen,True,10,0.1,True
+0.5,kitchen,tap open elsewhere,seen,water controller frozen,True,10,0.1,True
+0.5,kitchen,tap open elsewhere,hidden,water controller frozen,True,10,0.1,True
+0.5,kitchen,tap open in the same zone,seen,water controller frozen,True,10,0.1,True
+0.5,kitchen,tap open in the same zone,hidden,water controller frozen,True,10,0.1,True
+0.5,toilet,all shut,seen,water controller frozen,True,10,0.1,True
+0.5,toilet,all shut,hidden,water controller frozen,True,10,0.1,True
+0.5,toilet,tap open elsewhere,seen,water controller frozen,True,10,0.1,True
+0.5,toilet,tap open elsewhere,hidden,water controller frozen,True,10,0.1,True
+0.5,toilet,tap open in the same zone,seen,water controller frozen,True,10,0.1,True
+0.5,toilet,tap open in the same zone,hidden,water controller frozen,True,10,0.1,True
+0.5,bath,all shut,seen,water controller frozen,True,10,0.1,True
+0.5,bath,all shut,hidden,water controller frozen,True,10,0.1,True
+0.5,bath,tap open elsewhere,seen,water controller frozen,True,10,0.1,True
+0.5,bath,tap open elsewhere,hidden,water controller frozen,True,10,0.1,True
+0.5,bath,tap open in the same zone,seen,water controller frozen,True,10,0.1,True
+0.5,bath,tap open in the same zone,hidden,water controller frozen,True,10,0.1,True
+0.5,garden,all shut,seen,water controller frozen,True,10,0.1,True
+0.5,garden,all shut,hidden,water controller frozen,True,10,0.1,True
+0.5,garden,tap open elsewhere,seen,water controller frozen,True,10,0.1,True
+0.5,garden,tap open elsewhere,hidden,water controller frozen,True,10,0.1,True
+0.5,garden,tap open in the same zone,seen,water controller frozen,True,10,0.1,True
+0.5,garden,tap open in the same zone,hidden,water controller frozen,True,10,0.1,True
+0.5,between the meters,all shut,seen,water controller frozen,True,10,0.1,True
+0.5,between the meters,all shut,hidden,water controller frozen,True,10,0.1,True
+0.5,between the meters,tap open elsewhere,seen,water controller frozen,True,10,0.1,True
+0.5,between the meters,tap open elsewhere,hidden,water controller frozen,True,10,0.1,True
+0.5,the drinking tank itself,all shut,seen,water controller frozen,False,,30.0,True
+0.5,the drinking tank itself,all shut,hidden,water controller frozen,False,,30.0,True
+0.5,the drinking tank itself,tap open elsewhere,seen,water controller frozen,False,,30.0,True
+0.5,the drinking tank itself,tap open elsewhere,hidden,water controller frozen,False,,30.0,True
+1.0,kitchen,all shut,seen,water controller frozen,True,10,0.1,True
+1.0,kitchen,all shut,hidden,water controller frozen,True,10,0.1,True
+1.0,kitchen,tap open elsewhere,seen,water controller frozen,True,10,0.1,True
+1.0,kitchen,tap open elsewhere,hidden,water controller frozen,True,10,0.1,True
+1.0,kitchen,tap open in the same zone,seen,water controller frozen,True,10,0.1,True
+1.0,kitchen,tap open in the same zone,hidden,water controller frozen,True,10,0.1,True
+1.0,toilet,all shut,seen,water controller frozen,True,10,0.1,True
+1.0,toilet,all shut,hidden,water controller frozen,True,10,0.1,True
+1.0,toilet,tap open elsewhere,seen,water controller frozen,True,10,0.1,True
+1.0,toilet,tap open elsewhere,hidden,water controller frozen,True,10,0.1,True
+1.0,toilet,tap open in the same zone,seen,water controller frozen,True,10,0.1,True
+1.0,toilet,tap open in the same zone,hidden,water controller frozen,True,10,0.1,True
+1.0,bath,all shut,seen,water controller frozen,True,10,0.1,True
+1.0,bath,all shut,hidden,water controller frozen,True,10,0.1,True
+1.0,bath,tap open elsewhere,seen,water controller frozen,True,10,0.1,True
+1.0,bath,tap open elsewhere,hidden,water controller frozen,True,10,0.1,True
+1.0,bath,tap open in the same zone,seen,water controller frozen,True,10,0.1,True
+1.0,bath,tap open in the same zone,hidden,water controller frozen,True,10,0.1,True
+1.0,garden,all shut,seen,water controller frozen,True,10,0.1,True
+1.0,garden,all shut,hidden,water controller frozen,True,10,0.1,True
+1.0,garden,tap open elsewhere,seen,water controller frozen,True,10,0.1,True
+1.0,garden,tap open elsewhere,hidden,water controller frozen,True,10,0.1,True
+1.0,garden,tap open in the same zone,seen,water controller frozen,True,10,0.1,True
+1.0,garden,tap open in the same zone,hidden,water controller frozen,True,10,0.1,True
+1.0,between the meters,all shut,seen,water controller frozen,True,10,0.1,True
+1.0,between the meters,all shut,hidden,water controller frozen,True,10,0.1,True
+1.0,between the meters,tap open elsewhere,seen,water controller frozen,True,10,0.1,True
+1.0,between the meters,tap open elsewhere,hidden,water controller frozen,True,10,0.1,True
+1.0,the drinking tank itself,all shut,seen,water controller frozen,False,,60.0,True
+1.0,the drinking tank itself,all shut,hidden,water controller frozen,False,,60.0,True
+1.0,the drinking tank itself,tap open elsewhere,seen,water controller frozen,False,,60.0,True
+1.0,the drinking tank itself,tap open elsewhere,hidden,water controller frozen,False,,60.0,True
+2.0,kitchen,all shut,seen,water controller frozen,True,10,0.3,True
+2.0,kitchen,all shut,hidden,water controller frozen,True,10,0.3,True
+2.0,kitchen,tap open elsewhere,seen,water controller frozen,True,10,0.3,True
+2.0,kitchen,tap open elsewhere,hidden,water controller frozen,True,10,0.3,True
+2.0,kitchen,tap open in the same zone,seen,water controller frozen,True,10,0.3,True
+2.0,kitchen,tap open in the same zone,hidden,water controller frozen,True,10,0.3,True
+2.0,toilet,all shut,seen,water controller frozen,True,10,0.3,True
+2.0,toilet,all shut,hidden,water controller frozen,True,10,0.3,True
+2.0,toilet,tap open elsewhere,seen,water controller frozen,True,10,0.3,True
+2.0,toilet,tap open elsewhere,hidden,water controller frozen,True,10,0.3,True
+2.0,toilet,tap open in the same zone,seen,water controller frozen,True,10,0.3,True
+2.0,toilet,tap open in the same zone,hidden,water controller frozen,True,10,0.3,True
+2.0,bath,all shut,seen,water controller frozen,True,10,0.3,True
+2.0,bath,all shut,hidden,water controller frozen,True,10,0.3,True
+2.0,bath,tap open elsewhere,seen,water controller frozen,True,10,0.3,True
+2.0,bath,tap open elsewhere,hidden,water controller frozen,True,10,0.3,True
+2.0,bath,tap open in the same zone,seen,water controller frozen,True,10,0.3,True
+2.0,bath,tap open in the same zone,hidden,water controller frozen,True,10,0.3,True
+2.0,garden,all shut,seen,water controller frozen,True,10,0.3,True
+2.0,garden,all shut,hidden,water controller frozen,True,10,0.3,True
+2.0,garden,tap open elsewhere,seen,water controller frozen,True,10,0.3,True
+2.0,garden,tap open elsewhere,hidden,water controller frozen,True,10,0.3,True
+2.0,garden,tap open in the same zone,seen,water controller frozen,True,10,0.3,True
+2.0,garden,tap open in the same zone,hidden,water controller frozen,True,10,0.3,True
+2.0,between the meters,all shut,seen,water controller frozen,True,10,0.3,True
+2.0,between the meters,all shut,hidden,water controller frozen,True,10,0.3,True
+2.0,between the meters,tap open elsewhere,seen,water controller frozen,True,10,0.3,True
+2.0,between the meters,tap open elsewhere,hidden,water controller frozen,True,10,0.3,True
+2.0,the drinking tank itself,all shut,seen,water controller frozen,False,,120.0,True
+2.0,the drinking tank itself,all shut,hidden,water controller frozen,False,,120.0,True
+2.0,the drinking tank itself,tap open elsewhere,seen,water controller frozen,False,,120.0,True
+2.0,the drinking tank itself,tap open elsewhere,hidden,water controller frozen,False,,120.0,True
+5.0,kitchen,all shut,seen,water controller frozen,True,10,0.8,True
+5.0,kitchen,all shut,hidden,water controller frozen,True,10,0.8,True
+5.0,kitchen,tap open elsewhere,seen,water controller frozen,True,10,0.8,True
+5.0,kitchen,tap open elsewhere,hidden,water controller frozen,True,10,0.8,True
+5.0,kitchen,tap open in the same zone,seen,water controller frozen,True,10,0.8,True
+5.0,kitchen,tap open in the same zone,hidden,water controller frozen,True,10,0.8,True
+5.0,toilet,all shut,seen,water controller frozen,True,10,0.8,True
+5.0,toilet,all shut,hidden,water controller frozen,True,10,0.8,True
+5.0,toilet,tap open elsewhere,seen,water controller frozen,True,10,0.8,True
+5.0,toilet,tap open elsewhere,hidden,water controller frozen,True,10,0.8,True
+5.0,toilet,tap open in the same zone,seen,water controller frozen,True,10,0.8,True
+5.0,toilet,tap open in the same zone,hidden,water controller frozen,True,10,0.8,True
+5.0,bath,all shut,seen,water controller frozen,True,10,0.8,True
+5.0,bath,all shut,hidden,water controller frozen,True,10,0.8,True
+5.0,bath,tap open elsewhere,seen,water controller frozen,True,10,0.8,True
+5.0,bath,tap open elsewhere,hidden,water controller frozen,True,10,0.8,True
+5.0,bath,tap open in the same zone,seen,water controller frozen,True,10,0.8,True
+5.0,bath,tap open in the same zone,hidden,water controller frozen,True,10,0.8,True
+5.0,garden,all shut,seen,water controller frozen,True,10,0.8,True
+5.0,garden,all shut,hidden,water controller frozen,True,10,0.8,True
+5.0,garden,tap open elsewhere,seen,water controller frozen,True,10,0.8,True
+5.0,garden,tap open elsewhere,hidden,water controller frozen,True,10,0.8,True
+5.0,garden,tap open in the same zone,seen,water controller frozen,True,10,0.8,True
+5.0,garden,tap open in the same zone,hidden,water controller frozen,True,10,0.8,True
+5.0,between the meters,all shut,seen,water controller frozen,True,10,0.8,True
+5.0,between the meters,all shut,hidden,water controller frozen,True,10,0.8,True
+5.0,between the meters,tap open elsewhere,seen,water controller frozen,True,10,0.8,True
+5.0,between the meters,tap open elsewhere,hidden,water controller frozen,True,10,0.8,True
+5.0,the drinking tank itself,all shut,seen,water controller frozen,False,,160.1,True
+5.0,the drinking tank itself,all shut,hidden,water controller frozen,False,,160.1,True
+5.0,the drinking tank itself,tap open elsewhere,seen,water controller frozen,False,,158.6,True
+5.0,the drinking tank itself,tap open elsewhere,hidden,water controller frozen,False,,158.6,True
+0.05,kitchen,all shut,seen,panel dead,True,249,0.2,True
+0.05,kitchen,all shut,hidden,panel dead,False,,3.0,True
+0.05,kitchen,tap open elsewhere,seen,panel dead,True,249,0.2,True
+0.05,kitchen,tap open elsewhere,hidden,panel dead,True,890,0.7,True
+0.05,kitchen,tap open in the same zone,seen,panel dead,True,249,0.2,True
+0.05,kitchen,tap open in the same zone,hidden,panel dead,True,590,0.5,True
+0.05,toilet,all shut,seen,panel dead,True,249,0.2,True
+0.05,toilet,all shut,hidden,panel dead,False,,3.0,True
+0.05,toilet,tap open elsewhere,seen,panel dead,True,249,0.2,True
+0.05,toilet,tap open elsewhere,hidden,panel dead,True,890,0.7,True
+0.05,toilet,tap open in the same zone,seen,panel dead,True,170,0.1,True
+0.05,toilet,tap open in the same zone,hidden,panel dead,True,170,0.1,True
+0.05,bath,all shut,seen,panel dead,True,249,0.2,True
+0.05,bath,all shut,hidden,panel dead,False,,3.0,True
+0.05,bath,tap open elsewhere,seen,panel dead,True,249,0.2,True
+0.05,bath,tap open elsewhere,hidden,panel dead,True,590,0.5,True
+0.05,bath,tap open in the same zone,seen,panel dead,True,249,0.2,True
+0.05,bath,tap open in the same zone,hidden,panel dead,True,890,0.7,True
+0.05,garden,all shut,seen,panel dead,True,249,0.2,True
+0.05,garden,all shut,hidden,panel dead,False,,3.0,True
+0.05,garden,tap open elsewhere,seen,panel dead,True,249,0.2,True
+0.05,garden,tap open elsewhere,hidden,panel dead,True,890,0.7,True
+0.05,garden,tap open in the same zone,seen,panel dead,True,249,0.2,True
+0.05,garden,tap open in the same zone,hidden,panel dead,True,590,0.5,True
+0.05,between the meters,all shut,seen,panel dead,True,249,0.2,True
+0.05,between the meters,all shut,hidden,panel dead,False,,3.0,True
+0.05,between the meters,tap open elsewhere,seen,panel dead,True,249,0.2,True
+0.05,between the meters,tap open elsewhere,hidden,panel dead,True,890,0.7,True
+0.05,the drinking tank itself,all shut,seen,panel dead,False,,3.0,True
+0.05,the drinking tank itself,all shut,hidden,panel dead,False,,3.0,True
+0.05,the drinking tank itself,tap open elsewhere,seen,panel dead,False,,3.0,True
+0.05,the drinking tank itself,tap open elsewhere,hidden,panel dead,False,,3.0,True
+0.1,kitchen,all shut,seen,panel dead,True,128,0.2,True
+0.1,kitchen,all shut,hidden,panel dead,True,310,0.5,True
+0.1,kitchen,tap open elsewhere,seen,panel dead,True,128,0.2,True
+0.1,kitchen,tap open elsewhere,hidden,panel dead,True,310,0.5,True
+0.1,kitchen,tap open in the same zone,seen,panel dead,True,128,0.2,True
+0.1,kitchen,tap open in the same zone,hidden,panel dead,True,590,1.0,True
+0.1,toilet,all shut,seen,panel dead,True,128,0.2,True
+0.1,toilet,all shut,hidden,panel dead,True,310,0.5,True
+0.1,toilet,tap open elsewhere,seen,panel dead,True,128,0.2,True
+0.1,toilet,tap open elsewhere,hidden,panel dead,True,310,0.5,True
+0.1,toilet,tap open in the same zone,seen,panel dead,True,128,0.2,True
+0.1,toilet,tap open in the same zone,hidden,panel dead,True,170,0.3,True
+0.1,bath,all shut,seen,panel dead,True,128,0.2,True
+0.1,bath,all shut,hidden,panel dead,True,310,0.5,True
+0.1,bath,tap open elsewhere,seen,panel dead,True,128,0.2,True
+0.1,bath,tap open elsewhere,hidden,panel dead,True,310,0.5,True
+0.1,bath,tap open in the same zone,seen,panel dead,True,128,0.2,True
+0.1,bath,tap open in the same zone,hidden,panel dead,True,890,1.5,True
+0.1,garden,all shut,seen,panel dead,True,128,0.2,True
+0.1,garden,all shut,hidden,panel dead,True,310,0.5,True
+0.1,garden,tap open elsewhere,seen,panel dead,True,128,0.2,True
+0.1,garden,tap open elsewhere,hidden,panel dead,True,310,0.5,True
+0.1,garden,tap open in the same zone,seen,panel dead,True,128,0.2,True
+0.1,garden,tap open in the same zone,hidden,panel dead,True,590,1.0,True
+0.1,between the meters,all shut,seen,panel dead,True,128,0.2,True
+0.1,between the meters,all shut,hidden,panel dead,True,310,0.5,True
+0.1,between the meters,tap open elsewhere,seen,panel dead,True,128,0.2,True
+0.1,between the meters,tap open elsewhere,hidden,panel dead,True,890,1.5,True
+0.1,the drinking tank itself,all shut,seen,panel dead,False,,6.0,True
+0.1,the drinking tank itself,all shut,hidden,panel dead,False,,6.0,True
+0.1,the drinking tank itself,tap open elsewhere,seen,panel dead,False,,6.0,True
+0.1,the drinking tank itself,tap open elsewhere,hidden,panel dead,False,,6.0,True
+0.2,kitchen,all shut,seen,panel dead,True,69,0.2,True
+0.2,kitchen,all shut,hidden,panel dead,True,159,0.5,True
+0.2,kitchen,tap open elsewhere,seen,panel dead,True,69,0.2,True
+0.2,kitchen,tap open elsewhere,hidden,panel dead,True,159,0.5,True
+0.2,kitchen,tap open in the same zone,seen,panel dead,True,69,0.2,True
+0.2,kitchen,tap open in the same zone,hidden,panel dead,True,590,1.9,True
+0.2,toilet,all shut,seen,panel dead,True,69,0.2,True
+0.2,toilet,all shut,hidden,panel dead,True,159,0.5,True
+0.2,toilet,tap open elsewhere,seen,panel dead,True,69,0.2,True
+0.2,toilet,tap open elsewhere,hidden,panel dead,True,159,0.5,True
+0.2,toilet,tap open in the same zone,seen,panel dead,True,69,0.2,True
+0.2,toilet,tap open in the same zone,hidden,panel dead,True,170,0.5,True
+0.2,bath,all shut,seen,panel dead,True,69,0.2,True
+0.2,bath,all shut,hidden,panel dead,True,159,0.5,True
+0.2,bath,tap open elsewhere,seen,panel dead,True,69,0.2,True
+0.2,bath,tap open elsewhere,hidden,panel dead,True,159,0.5,True
+0.2,bath,tap open in the same zone,seen,panel dead,True,69,0.2,True
+0.2,bath,tap open in the same zone,hidden,panel dead,True,890,2.9,True
+0.2,garden,all shut,seen,panel dead,True,69,0.2,True
+0.2,garden,all shut,hidden,panel dead,True,159,0.5,True
+0.2,garden,tap open elsewhere,seen,panel dead,True,69,0.2,True
+0.2,garden,tap open elsewhere,hidden,panel dead,True,159,0.5,True
+0.2,garden,tap open in the same zone,seen,panel dead,True,69,0.2,True
+0.2,garden,tap open in the same zone,hidden,panel dead,True,590,1.9,True
+0.2,between the meters,all shut,seen,panel dead,True,69,0.2,True
+0.2,between the meters,all shut,hidden,panel dead,True,159,0.5,True
+0.2,between the meters,tap open elsewhere,seen,panel dead,True,69,0.2,True
+0.2,between the meters,tap open elsewhere,hidden,panel dead,True,890,3.0,True
+0.2,the drinking tank itself,all shut,seen,panel dead,False,,12.0,True
+0.2,the drinking tank itself,all shut,hidden,panel dead,False,,12.0,True
+0.2,the drinking tank itself,tap open elsewhere,seen,panel dead,False,,12.0,True
+0.2,the drinking tank itself,tap open elsewhere,hidden,panel dead,False,,12.0,True
+0.3,kitchen,all shut,seen,panel dead,True,48,0.2,True
+0.3,kitchen,all shut,hidden,panel dead,True,109,0.5,True
+0.3,kitchen,tap open elsewhere,seen,panel dead,True,48,0.2,True
+0.3,kitchen,tap open elsewhere,hidden,panel dead,True,109,0.5,True
+0.3,kitchen,tap open in the same zone,seen,panel dead,True,48,0.2,True
+0.3,kitchen,tap open in the same zone,hidden,panel dead,True,590,2.9,True
+0.3,toilet,all shut,seen,panel dead,True,48,0.2,True
+0.3,toilet,all shut,hidden,panel dead,True,109,0.5,True
+0.3,toilet,tap open elsewhere,seen,panel dead,True,48,0.2,True
+0.3,toilet,tap open elsewhere,hidden,panel dead,True,109,0.5,True
+0.3,toilet,tap open in the same zone,seen,panel dead,True,48,0.2,True
+0.3,toilet,tap open in the same zone,hidden,panel dead,True,170,0.8,True
+0.3,bath,all shut,seen,panel dead,True,48,0.2,True
+0.3,bath,all shut,hidden,panel dead,True,109,0.5,True
+0.3,bath,tap open elsewhere,seen,panel dead,True,48,0.2,True
+0.3,bath,tap open elsewhere,hidden,panel dead,True,109,0.5,True
+0.3,bath,tap open in the same zone,seen,panel dead,True,48,0.2,True
+0.3,bath,tap open in the same zone,hidden,panel dead,True,890,4.4,True
+0.3,garden,all shut,seen,panel dead,True,48,0.2,True
+0.3,garden,all shut,hidden,panel dead,True,109,0.5,True
+0.3,garden,tap open elsewhere,seen,panel dead,True,48,0.2,True
+0.3,garden,tap open elsewhere,hidden,panel dead,True,109,0.5,True
+0.3,garden,tap open in the same zone,seen,panel dead,True,48,0.2,True
+0.3,garden,tap open in the same zone,hidden,panel dead,True,590,2.9,True
+0.3,between the meters,all shut,seen,panel dead,True,48,0.2,True
+0.3,between the meters,all shut,hidden,panel dead,True,109,0.5,True
+0.3,between the meters,tap open elsewhere,seen,panel dead,True,48,0.2,True
+0.3,between the meters,tap open elsewhere,hidden,panel dead,True,890,4.4,True
+0.3,the drinking tank itself,all shut,seen,panel dead,False,,18.0,True
+0.3,the drinking tank itself,all shut,hidden,panel dead,False,,18.0,True
+0.3,the drinking tank itself,tap open elsewhere,seen,panel dead,False,,18.0,True
+0.3,the drinking tank itself,tap open elsewhere,hidden,panel dead,False,,18.0,True
+0.5,kitchen,all shut,seen,panel dead,True,30,0.2,True
+0.5,kitchen,all shut,hidden,panel dead,True,30,0.2,True
+0.5,kitchen,tap open elsewhere,seen,panel dead,True,30,0.2,True
+0.5,kitchen,tap open elsewhere,hidden,panel dead,True,30,0.2,True
+0.5,kitchen,tap open in the same zone,seen,panel dead,True,33,0.2,True
+0.5,kitchen,tap open in the same zone,hidden,panel dead,True,590,4.9,True
+0.5,toilet,all shut,seen,panel dead,True,30,0.2,True
+0.5,toilet,all shut,hidden,panel dead,True,30,0.2,True
+0.5,toilet,tap open elsewhere,seen,panel dead,True,30,0.2,True
+0.5,toilet,tap open elsewhere,hidden,panel dead,True,30,0.2,True
+0.5,toilet,tap open in the same zone,seen,panel dead,True,33,0.2,True
+0.5,toilet,tap open in the same zone,hidden,panel dead,True,170,1.3,True
+0.5,bath,all shut,seen,panel dead,True,30,0.2,True
+0.5,bath,all shut,hidden,panel dead,True,30,0.2,True
+0.5,bath,tap open elsewhere,seen,panel dead,True,30,0.2,True
+0.5,bath,tap open elsewhere,hidden,panel dead,True,30,0.2,True
+0.5,bath,tap open in the same zone,seen,panel dead,True,33,0.2,True
+0.5,bath,tap open in the same zone,hidden,panel dead,True,890,7.4,True
+0.5,garden,all shut,seen,panel dead,True,30,0.2,True
+0.5,garden,all shut,hidden,panel dead,True,30,0.2,True
+0.5,garden,tap open elsewhere,seen,panel dead,True,30,0.2,True
+0.5,garden,tap open elsewhere,hidden,panel dead,True,30,0.2,True
+0.5,garden,tap open in the same zone,seen,panel dead,True,33,0.2,True
+0.5,garden,tap open in the same zone,hidden,panel dead,True,590,4.9,True
+0.5,between the meters,all shut,seen,panel dead,True,30,0.2,True
+0.5,between the meters,all shut,hidden,panel dead,True,30,0.2,True
+0.5,between the meters,tap open elsewhere,seen,panel dead,True,33,0.3,True
+0.5,between the meters,tap open elsewhere,hidden,panel dead,True,35,0.3,True
+0.5,the drinking tank itself,all shut,seen,panel dead,False,,30.0,True
+0.5,the drinking tank itself,all shut,hidden,panel dead,False,,30.0,True
+0.5,the drinking tank itself,tap open elsewhere,seen,panel dead,False,,30.0,True
+0.5,the drinking tank itself,tap open elsewhere,hidden,panel dead,False,,30.0,True
+1.0,kitchen,all shut,seen,panel dead,True,21,0.2,True
+1.0,kitchen,all shut,hidden,panel dead,True,30,0.4,True
+1.0,kitchen,tap open elsewhere,seen,panel dead,True,21,0.2,True
+1.0,kitchen,tap open elsewhere,hidden,panel dead,True,30,0.4,True
+1.0,kitchen,tap open in the same zone,seen,panel dead,True,21,0.2,True
+1.0,kitchen,tap open in the same zone,hidden,panel dead,True,590,9.7,True
+1.0,toilet,all shut,seen,panel dead,True,21,0.2,True
+1.0,toilet,all shut,hidden,panel dead,True,30,0.4,True
+1.0,toilet,tap open elsewhere,seen,panel dead,True,21,0.2,True
+1.0,toilet,tap open elsewhere,hidden,panel dead,True,30,0.4,True
+1.0,toilet,tap open in the same zone,seen,panel dead,True,21,0.2,True
+1.0,toilet,tap open in the same zone,hidden,panel dead,True,170,2.7,True
+1.0,bath,all shut,seen,panel dead,True,21,0.2,True
+1.0,bath,all shut,hidden,panel dead,True,30,0.4,True
+1.0,bath,tap open elsewhere,seen,panel dead,True,21,0.2,True
+1.0,bath,tap open elsewhere,hidden,panel dead,True,30,0.4,True
+1.0,bath,tap open in the same zone,seen,panel dead,True,21,0.2,True
+1.0,bath,tap open in the same zone,hidden,panel dead,True,890,14.7,True
+1.0,garden,all shut,seen,panel dead,True,21,0.2,True
+1.0,garden,all shut,hidden,panel dead,True,30,0.4,True
+1.0,garden,tap open elsewhere,seen,panel dead,True,21,0.2,True
+1.0,garden,tap open elsewhere,hidden,panel dead,True,30,0.4,True
+1.0,garden,tap open in the same zone,seen,panel dead,True,21,0.2,True
+1.0,garden,tap open in the same zone,hidden,panel dead,True,590,9.7,True
+1.0,between the meters,all shut,seen,panel dead,True,21,0.3,True
+1.0,between the meters,all shut,hidden,panel dead,True,30,0.5,True
+1.0,between the meters,tap open elsewhere,seen,panel dead,True,21,0.3,True
+1.0,between the meters,tap open elsewhere,hidden,panel dead,True,35,0.6,True
+1.0,the drinking tank itself,all shut,seen,panel dead,False,,60.0,True
+1.0,the drinking tank itself,all shut,hidden,panel dead,False,,60.0,True
+1.0,the drinking tank itself,tap open elsewhere,seen,panel dead,False,,60.0,True
+1.0,the drinking tank itself,tap open elsewhere,hidden,panel dead,False,,60.0,True
+2.0,kitchen,all shut,seen,panel dead,True,15,0.2,True
+2.0,kitchen,all shut,hidden,panel dead,True,25,0.6,True
+2.0,kitchen,tap open elsewhere,seen,panel dead,True,15,0.2,True
+2.0,kitchen,tap open elsewhere,hidden,panel dead,True,25,0.6,True
+2.0,kitchen,tap open in the same zone,seen,panel dead,True,15,0.2,True
+2.0,kitchen,tap open in the same zone,hidden,panel dead,True,590,19.4,True
+2.0,toilet,all shut,seen,panel dead,True,15,0.2,True
+2.0,toilet,all shut,hidden,panel dead,True,25,0.6,True
+2.0,toilet,tap open elsewhere,seen,panel dead,True,15,0.2,True
+2.0,toilet,tap open elsewhere,hidden,panel dead,True,25,0.6,True
+2.0,toilet,tap open in the same zone,seen,panel dead,True,15,0.2,True
+2.0,toilet,tap open in the same zone,hidden,panel dead,True,170,5.4,True
+2.0,bath,all shut,seen,panel dead,True,15,0.2,True
+2.0,bath,all shut,hidden,panel dead,True,25,0.6,True
+2.0,bath,tap open elsewhere,seen,panel dead,True,15,0.2,True
+2.0,bath,tap open elsewhere,hidden,panel dead,True,25,0.6,True
+2.0,bath,tap open in the same zone,seen,panel dead,True,15,0.2,True
+2.0,bath,tap open in the same zone,hidden,panel dead,True,890,29.4,True
+2.0,garden,all shut,seen,panel dead,True,15,0.2,True
+2.0,garden,all shut,hidden,panel dead,True,25,0.6,True
+2.0,garden,tap open elsewhere,seen,panel dead,True,15,0.2,True
+2.0,garden,tap open elsewhere,hidden,panel dead,True,25,0.6,True
+2.0,garden,tap open in the same zone,seen,panel dead,True,15,0.2,True
+2.0,garden,tap open in the same zone,hidden,panel dead,True,590,19.4,True
+2.0,between the meters,all shut,seen,panel dead,True,15,0.5,True
+2.0,between the meters,all shut,hidden,panel dead,True,25,0.8,True
+2.0,between the meters,tap open elsewhere,seen,panel dead,True,15,0.5,True
+2.0,between the meters,tap open elsewhere,hidden,panel dead,True,35,1.1,True
+2.0,the drinking tank itself,all shut,seen,panel dead,False,,120.0,True
+2.0,the drinking tank itself,all shut,hidden,panel dead,False,,120.0,True
+2.0,the drinking tank itself,tap open elsewhere,seen,panel dead,False,,120.0,True
+2.0,the drinking tank itself,tap open elsewhere,hidden,panel dead,False,,99.9,True
+5.0,kitchen,all shut,seen,panel dead,True,11,0.2,True
+5.0,kitchen,all shut,hidden,panel dead,True,16,0.7,True
+5.0,kitchen,tap open elsewhere,seen,panel dead,True,11,0.2,True
+5.0,kitchen,tap open elsewhere,hidden,panel dead,True,16,0.7,True
+5.0,kitchen,tap open in the same zone,seen,panel dead,True,11,0.2,True
+5.0,kitchen,tap open in the same zone,hidden,panel dead,True,590,48.5,True
+5.0,toilet,all shut,seen,panel dead,True,11,0.2,True
+5.0,toilet,all shut,hidden,panel dead,True,16,0.7,True
+5.0,toilet,tap open elsewhere,seen,panel dead,True,11,0.2,True
+5.0,toilet,tap open elsewhere,hidden,panel dead,True,16,0.7,True
+5.0,toilet,tap open in the same zone,seen,panel dead,True,11,0.2,True
+5.0,toilet,tap open in the same zone,hidden,panel dead,True,170,13.5,True
+5.0,bath,all shut,seen,panel dead,True,11,0.2,True
+5.0,bath,all shut,hidden,panel dead,True,16,0.7,True
+5.0,bath,tap open elsewhere,seen,panel dead,True,11,0.2,True
+5.0,bath,tap open elsewhere,hidden,panel dead,True,16,0.7,True
+5.0,bath,tap open in the same zone,seen,panel dead,True,11,0.2,True
+5.0,bath,tap open in the same zone,hidden,panel dead,True,890,73.5,True
+5.0,garden,all shut,seen,panel dead,True,11,0.2,True
+5.0,garden,all shut,hidden,panel dead,True,16,0.7,True
+5.0,garden,tap open elsewhere,seen,panel dead,True,11,0.2,True
+5.0,garden,tap open elsewhere,hidden,panel dead,True,16,0.7,True
+5.0,garden,tap open in the same zone,seen,panel dead,True,11,0.2,True
+5.0,garden,tap open in the same zone,hidden,panel dead,True,590,48.5,True
+5.0,between the meters,all shut,seen,panel dead,True,11,0.8,True
+5.0,between the meters,all shut,hidden,panel dead,True,16,1.2,True
+5.0,between the meters,tap open elsewhere,seen,panel dead,True,11,0.8,True
+5.0,between the meters,tap open elsewhere,hidden,panel dead,True,35,2.8,True
+5.0,the drinking tank itself,all shut,seen,panel dead,False,,160.1,True
+5.0,the drinking tank itself,all shut,hidden,panel dead,False,,160.1,True
+5.0,the drinking tank itself,tap open elsewhere,seen,panel dead,False,,158.5,True
+5.0,the drinking tank itself,tap open elsewhere,hidden,panel dead,False,,99.9,True
+0.05,kitchen,all shut,seen,meters blind below 0.8 L/min,True,249,0.2,True
+0.05,kitchen,all shut,hidden,meters blind below 0.8 L/min,False,,3.0,False
+0.05,kitchen,tap open elsewhere,seen,meters blind below 0.8 L/min,True,249,0.2,True
+0.05,kitchen,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,890,0.7,True
+0.05,kitchen,tap open in the same zone,seen,meters blind below 0.8 L/min,True,249,0.2,True
+0.05,kitchen,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,590,0.5,True
+0.05,toilet,all shut,seen,meters blind below 0.8 L/min,True,249,0.2,True
+0.05,toilet,all shut,hidden,meters blind below 0.8 L/min,False,,3.0,False
+0.05,toilet,tap open elsewhere,seen,meters blind below 0.8 L/min,True,249,0.2,True
+0.05,toilet,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,890,0.7,True
+0.05,toilet,tap open in the same zone,seen,meters blind below 0.8 L/min,True,170,0.1,True
+0.05,toilet,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,170,0.1,True
+0.05,bath,all shut,seen,meters blind below 0.8 L/min,True,249,0.2,True
+0.05,bath,all shut,hidden,meters blind below 0.8 L/min,False,,3.0,False
+0.05,bath,tap open elsewhere,seen,meters blind below 0.8 L/min,True,249,0.2,True
+0.05,bath,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,590,0.5,True
+0.05,bath,tap open in the same zone,seen,meters blind below 0.8 L/min,True,249,0.2,True
+0.05,bath,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,890,0.7,True
+0.05,garden,all shut,seen,meters blind below 0.8 L/min,True,249,0.2,True
+0.05,garden,all shut,hidden,meters blind below 0.8 L/min,False,,3.0,False
+0.05,garden,tap open elsewhere,seen,meters blind below 0.8 L/min,True,249,0.2,True
+0.05,garden,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,890,0.7,True
+0.05,garden,tap open in the same zone,seen,meters blind below 0.8 L/min,True,249,0.2,True
+0.05,garden,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,590,0.5,True
+0.05,between the meters,all shut,seen,meters blind below 0.8 L/min,True,249,0.2,True
+0.05,between the meters,all shut,hidden,meters blind below 0.8 L/min,False,,3.0,False
+0.05,between the meters,tap open elsewhere,seen,meters blind below 0.8 L/min,True,249,0.2,True
+0.05,between the meters,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,890,0.7,True
+0.05,the drinking tank itself,all shut,seen,meters blind below 0.8 L/min,False,,3.0,True
+0.05,the drinking tank itself,all shut,hidden,meters blind below 0.8 L/min,False,,3.0,False
+0.05,the drinking tank itself,tap open elsewhere,seen,meters blind below 0.8 L/min,False,,3.0,True
+0.05,the drinking tank itself,tap open elsewhere,hidden,meters blind below 0.8 L/min,False,,3.0,True
+0.1,kitchen,all shut,seen,meters blind below 0.8 L/min,True,128,0.2,True
+0.1,kitchen,all shut,hidden,meters blind below 0.8 L/min,False,,6.0,True
+0.1,kitchen,tap open elsewhere,seen,meters blind below 0.8 L/min,True,128,0.2,True
+0.1,kitchen,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,890,1.5,True
+0.1,kitchen,tap open in the same zone,seen,meters blind below 0.8 L/min,True,128,0.2,True
+0.1,kitchen,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,590,1.0,True
+0.1,toilet,all shut,seen,meters blind below 0.8 L/min,True,128,0.2,True
+0.1,toilet,all shut,hidden,meters blind below 0.8 L/min,False,,6.0,True
+0.1,toilet,tap open elsewhere,seen,meters blind below 0.8 L/min,True,128,0.2,True
+0.1,toilet,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,890,1.5,True
+0.1,toilet,tap open in the same zone,seen,meters blind below 0.8 L/min,True,128,0.2,True
+0.1,toilet,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,170,0.3,True
+0.1,bath,all shut,seen,meters blind below 0.8 L/min,True,128,0.2,True
+0.1,bath,all shut,hidden,meters blind below 0.8 L/min,False,,6.0,True
+0.1,bath,tap open elsewhere,seen,meters blind below 0.8 L/min,True,128,0.2,True
+0.1,bath,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,590,1.0,True
+0.1,bath,tap open in the same zone,seen,meters blind below 0.8 L/min,True,128,0.2,True
+0.1,bath,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,890,1.5,True
+0.1,garden,all shut,seen,meters blind below 0.8 L/min,True,128,0.2,True
+0.1,garden,all shut,hidden,meters blind below 0.8 L/min,False,,6.0,True
+0.1,garden,tap open elsewhere,seen,meters blind below 0.8 L/min,True,128,0.2,True
+0.1,garden,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,890,1.5,True
+0.1,garden,tap open in the same zone,seen,meters blind below 0.8 L/min,True,128,0.2,True
+0.1,garden,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,590,1.0,True
+0.1,between the meters,all shut,seen,meters blind below 0.8 L/min,True,128,0.2,True
+0.1,between the meters,all shut,hidden,meters blind below 0.8 L/min,False,,6.0,True
+0.1,between the meters,tap open elsewhere,seen,meters blind below 0.8 L/min,True,128,0.2,True
+0.1,between the meters,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,890,1.5,True
+0.1,the drinking tank itself,all shut,seen,meters blind below 0.8 L/min,False,,6.0,True
+0.1,the drinking tank itself,all shut,hidden,meters blind below 0.8 L/min,False,,6.0,True
+0.1,the drinking tank itself,tap open elsewhere,seen,meters blind below 0.8 L/min,False,,6.0,True
+0.1,the drinking tank itself,tap open elsewhere,hidden,meters blind below 0.8 L/min,False,,6.0,True
+0.2,kitchen,all shut,seen,meters blind below 0.8 L/min,True,69,0.2,True
+0.2,kitchen,all shut,hidden,meters blind below 0.8 L/min,False,,12.0,True
+0.2,kitchen,tap open elsewhere,seen,meters blind below 0.8 L/min,True,69,0.2,True
+0.2,kitchen,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,890,2.9,True
+0.2,kitchen,tap open in the same zone,seen,meters blind below 0.8 L/min,True,69,0.2,True
+0.2,kitchen,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,590,1.9,True
+0.2,toilet,all shut,seen,meters blind below 0.8 L/min,True,69,0.2,True
+0.2,toilet,all shut,hidden,meters blind below 0.8 L/min,False,,12.0,True
+0.2,toilet,tap open elsewhere,seen,meters blind below 0.8 L/min,True,69,0.2,True
+0.2,toilet,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,890,2.9,True
+0.2,toilet,tap open in the same zone,seen,meters blind below 0.8 L/min,True,69,0.2,True
+0.2,toilet,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,170,0.5,True
+0.2,bath,all shut,seen,meters blind below 0.8 L/min,True,69,0.2,True
+0.2,bath,all shut,hidden,meters blind below 0.8 L/min,False,,12.0,True
+0.2,bath,tap open elsewhere,seen,meters blind below 0.8 L/min,True,69,0.2,True
+0.2,bath,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,590,1.9,True
+0.2,bath,tap open in the same zone,seen,meters blind below 0.8 L/min,True,69,0.2,True
+0.2,bath,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,890,2.9,True
+0.2,garden,all shut,seen,meters blind below 0.8 L/min,True,69,0.2,True
+0.2,garden,all shut,hidden,meters blind below 0.8 L/min,False,,12.0,True
+0.2,garden,tap open elsewhere,seen,meters blind below 0.8 L/min,True,69,0.2,True
+0.2,garden,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,890,2.9,True
+0.2,garden,tap open in the same zone,seen,meters blind below 0.8 L/min,True,69,0.2,True
+0.2,garden,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,590,1.9,True
+0.2,between the meters,all shut,seen,meters blind below 0.8 L/min,True,69,0.2,True
+0.2,between the meters,all shut,hidden,meters blind below 0.8 L/min,False,,12.0,True
+0.2,between the meters,tap open elsewhere,seen,meters blind below 0.8 L/min,True,69,0.2,True
+0.2,between the meters,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,890,3.0,True
+0.2,the drinking tank itself,all shut,seen,meters blind below 0.8 L/min,False,,12.0,True
+0.2,the drinking tank itself,all shut,hidden,meters blind below 0.8 L/min,False,,12.0,True
+0.2,the drinking tank itself,tap open elsewhere,seen,meters blind below 0.8 L/min,False,,12.0,True
+0.2,the drinking tank itself,tap open elsewhere,hidden,meters blind below 0.8 L/min,False,,12.0,True
+0.3,kitchen,all shut,seen,meters blind below 0.8 L/min,True,48,0.2,True
+0.3,kitchen,all shut,hidden,meters blind below 0.8 L/min,False,,18.0,True
+0.3,kitchen,tap open elsewhere,seen,meters blind below 0.8 L/min,True,48,0.2,True
+0.3,kitchen,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,890,4.4,True
+0.3,kitchen,tap open in the same zone,seen,meters blind below 0.8 L/min,True,48,0.2,True
+0.3,kitchen,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,590,2.9,True
+0.3,toilet,all shut,seen,meters blind below 0.8 L/min,True,48,0.2,True
+0.3,toilet,all shut,hidden,meters blind below 0.8 L/min,False,,18.0,True
+0.3,toilet,tap open elsewhere,seen,meters blind below 0.8 L/min,True,48,0.2,True
+0.3,toilet,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,890,4.4,True
+0.3,toilet,tap open in the same zone,seen,meters blind below 0.8 L/min,True,48,0.2,True
+0.3,toilet,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,170,0.8,True
+0.3,bath,all shut,seen,meters blind below 0.8 L/min,True,48,0.2,True
+0.3,bath,all shut,hidden,meters blind below 0.8 L/min,False,,18.0,True
+0.3,bath,tap open elsewhere,seen,meters blind below 0.8 L/min,True,48,0.2,True
+0.3,bath,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,590,2.9,True
+0.3,bath,tap open in the same zone,seen,meters blind below 0.8 L/min,True,48,0.2,True
+0.3,bath,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,890,4.4,True
+0.3,garden,all shut,seen,meters blind below 0.8 L/min,True,48,0.2,True
+0.3,garden,all shut,hidden,meters blind below 0.8 L/min,False,,18.0,True
+0.3,garden,tap open elsewhere,seen,meters blind below 0.8 L/min,True,48,0.2,True
+0.3,garden,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,890,4.4,True
+0.3,garden,tap open in the same zone,seen,meters blind below 0.8 L/min,True,48,0.2,True
+0.3,garden,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,590,2.9,True
+0.3,between the meters,all shut,seen,meters blind below 0.8 L/min,True,48,0.2,True
+0.3,between the meters,all shut,hidden,meters blind below 0.8 L/min,False,,18.0,True
+0.3,between the meters,tap open elsewhere,seen,meters blind below 0.8 L/min,True,48,0.2,True
+0.3,between the meters,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,890,4.4,True
+0.3,the drinking tank itself,all shut,seen,meters blind below 0.8 L/min,False,,18.0,True
+0.3,the drinking tank itself,all shut,hidden,meters blind below 0.8 L/min,False,,18.0,True
+0.3,the drinking tank itself,tap open elsewhere,seen,meters blind below 0.8 L/min,False,,18.0,True
+0.3,the drinking tank itself,tap open elsewhere,hidden,meters blind below 0.8 L/min,False,,18.0,True
+0.5,kitchen,all shut,seen,meters blind below 0.8 L/min,True,33,0.2,True
+0.5,kitchen,all shut,hidden,meters blind below 0.8 L/min,False,,30.0,True
+0.5,kitchen,tap open elsewhere,seen,meters blind below 0.8 L/min,True,33,0.2,True
+0.5,kitchen,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,35,0.2,True
+0.5,kitchen,tap open in the same zone,seen,meters blind below 0.8 L/min,True,33,0.2,True
+0.5,kitchen,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,590,4.9,True
+0.5,toilet,all shut,seen,meters blind below 0.8 L/min,True,33,0.2,True
+0.5,toilet,all shut,hidden,meters blind below 0.8 L/min,False,,30.0,True
+0.5,toilet,tap open elsewhere,seen,meters blind below 0.8 L/min,True,33,0.2,True
+0.5,toilet,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,35,0.2,True
+0.5,toilet,tap open in the same zone,seen,meters blind below 0.8 L/min,True,33,0.2,True
+0.5,toilet,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,170,1.3,True
+0.5,bath,all shut,seen,meters blind below 0.8 L/min,True,33,0.2,True
+0.5,bath,all shut,hidden,meters blind below 0.8 L/min,False,,30.0,True
+0.5,bath,tap open elsewhere,seen,meters blind below 0.8 L/min,True,33,0.2,True
+0.5,bath,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,35,0.2,True
+0.5,bath,tap open in the same zone,seen,meters blind below 0.8 L/min,True,33,0.2,True
+0.5,bath,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,890,7.4,True
+0.5,garden,all shut,seen,meters blind below 0.8 L/min,True,33,0.2,True
+0.5,garden,all shut,hidden,meters blind below 0.8 L/min,False,,30.0,True
+0.5,garden,tap open elsewhere,seen,meters blind below 0.8 L/min,True,33,0.2,True
+0.5,garden,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,35,0.2,True
+0.5,garden,tap open in the same zone,seen,meters blind below 0.8 L/min,True,33,0.2,True
+0.5,garden,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,590,4.9,True
+0.5,between the meters,all shut,seen,meters blind below 0.8 L/min,True,33,0.3,True
+0.5,between the meters,all shut,hidden,meters blind below 0.8 L/min,False,,30.0,True
+0.5,between the meters,tap open elsewhere,seen,meters blind below 0.8 L/min,True,33,0.3,True
+0.5,between the meters,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,35,0.3,True
+0.5,the drinking tank itself,all shut,seen,meters blind below 0.8 L/min,False,,30.0,True
+0.5,the drinking tank itself,all shut,hidden,meters blind below 0.8 L/min,False,,30.0,True
+0.5,the drinking tank itself,tap open elsewhere,seen,meters blind below 0.8 L/min,False,,30.0,True
+0.5,the drinking tank itself,tap open elsewhere,hidden,meters blind below 0.8 L/min,False,,30.0,True
+1.0,kitchen,all shut,seen,meters blind below 0.8 L/min,True,21,0.2,True
+1.0,kitchen,all shut,hidden,meters blind below 0.8 L/min,True,30,0.4,True
+1.0,kitchen,tap open elsewhere,seen,meters blind below 0.8 L/min,True,21,0.2,True
+1.0,kitchen,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,30,0.4,True
+1.0,kitchen,tap open in the same zone,seen,meters blind below 0.8 L/min,True,21,0.2,True
+1.0,kitchen,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,590,9.7,True
+1.0,toilet,all shut,seen,meters blind below 0.8 L/min,True,21,0.2,True
+1.0,toilet,all shut,hidden,meters blind below 0.8 L/min,True,30,0.4,True
+1.0,toilet,tap open elsewhere,seen,meters blind below 0.8 L/min,True,21,0.2,True
+1.0,toilet,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,30,0.4,True
+1.0,toilet,tap open in the same zone,seen,meters blind below 0.8 L/min,True,21,0.2,True
+1.0,toilet,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,170,2.7,True
+1.0,bath,all shut,seen,meters blind below 0.8 L/min,True,21,0.2,True
+1.0,bath,all shut,hidden,meters blind below 0.8 L/min,True,30,0.4,True
+1.0,bath,tap open elsewhere,seen,meters blind below 0.8 L/min,True,21,0.2,True
+1.0,bath,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,30,0.4,True
+1.0,bath,tap open in the same zone,seen,meters blind below 0.8 L/min,True,21,0.2,True
+1.0,bath,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,890,14.7,True
+1.0,garden,all shut,seen,meters blind below 0.8 L/min,True,21,0.2,True
+1.0,garden,all shut,hidden,meters blind below 0.8 L/min,True,30,0.4,True
+1.0,garden,tap open elsewhere,seen,meters blind below 0.8 L/min,True,21,0.2,True
+1.0,garden,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,30,0.4,True
+1.0,garden,tap open in the same zone,seen,meters blind below 0.8 L/min,True,21,0.2,True
+1.0,garden,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,590,9.7,True
+1.0,between the meters,all shut,seen,meters blind below 0.8 L/min,True,21,0.3,True
+1.0,between the meters,all shut,hidden,meters blind below 0.8 L/min,True,30,0.5,True
+1.0,between the meters,tap open elsewhere,seen,meters blind below 0.8 L/min,True,21,0.3,True
+1.0,between the meters,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,35,0.6,True
+1.0,the drinking tank itself,all shut,seen,meters blind below 0.8 L/min,False,,60.0,True
+1.0,the drinking tank itself,all shut,hidden,meters blind below 0.8 L/min,False,,60.0,True
+1.0,the drinking tank itself,tap open elsewhere,seen,meters blind below 0.8 L/min,False,,60.0,True
+1.0,the drinking tank itself,tap open elsewhere,hidden,meters blind below 0.8 L/min,False,,60.0,True
+2.0,kitchen,all shut,seen,meters blind below 0.8 L/min,True,15,0.2,True
+2.0,kitchen,all shut,hidden,meters blind below 0.8 L/min,True,25,0.6,True
+2.0,kitchen,tap open elsewhere,seen,meters blind below 0.8 L/min,True,15,0.2,True
+2.0,kitchen,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,25,0.6,True
+2.0,kitchen,tap open in the same zone,seen,meters blind below 0.8 L/min,True,15,0.2,True
+2.0,kitchen,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,590,19.4,True
+2.0,toilet,all shut,seen,meters blind below 0.8 L/min,True,15,0.2,True
+2.0,toilet,all shut,hidden,meters blind below 0.8 L/min,True,25,0.6,True
+2.0,toilet,tap open elsewhere,seen,meters blind below 0.8 L/min,True,15,0.2,True
+2.0,toilet,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,25,0.6,True
+2.0,toilet,tap open in the same zone,seen,meters blind below 0.8 L/min,True,15,0.2,True
+2.0,toilet,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,170,5.4,True
+2.0,bath,all shut,seen,meters blind below 0.8 L/min,True,15,0.2,True
+2.0,bath,all shut,hidden,meters blind below 0.8 L/min,True,25,0.6,True
+2.0,bath,tap open elsewhere,seen,meters blind below 0.8 L/min,True,15,0.2,True
+2.0,bath,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,25,0.6,True
+2.0,bath,tap open in the same zone,seen,meters blind below 0.8 L/min,True,15,0.2,True
+2.0,bath,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,890,29.4,True
+2.0,garden,all shut,seen,meters blind below 0.8 L/min,True,15,0.2,True
+2.0,garden,all shut,hidden,meters blind below 0.8 L/min,True,25,0.6,True
+2.0,garden,tap open elsewhere,seen,meters blind below 0.8 L/min,True,15,0.2,True
+2.0,garden,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,25,0.6,True
+2.0,garden,tap open in the same zone,seen,meters blind below 0.8 L/min,True,15,0.2,True
+2.0,garden,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,590,19.4,True
+2.0,between the meters,all shut,seen,meters blind below 0.8 L/min,True,15,0.5,True
+2.0,between the meters,all shut,hidden,meters blind below 0.8 L/min,True,25,0.8,True
+2.0,between the meters,tap open elsewhere,seen,meters blind below 0.8 L/min,True,15,0.5,True
+2.0,between the meters,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,35,1.1,True
+2.0,the drinking tank itself,all shut,seen,meters blind below 0.8 L/min,False,,120.0,True
+2.0,the drinking tank itself,all shut,hidden,meters blind below 0.8 L/min,False,,120.0,True
+2.0,the drinking tank itself,tap open elsewhere,seen,meters blind below 0.8 L/min,False,,120.0,True
+2.0,the drinking tank itself,tap open elsewhere,hidden,meters blind below 0.8 L/min,False,,99.9,True
+5.0,kitchen,all shut,seen,meters blind below 0.8 L/min,True,11,0.2,True
+5.0,kitchen,all shut,hidden,meters blind below 0.8 L/min,True,16,0.7,True
+5.0,kitchen,tap open elsewhere,seen,meters blind below 0.8 L/min,True,11,0.2,True
+5.0,kitchen,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,16,0.7,True
+5.0,kitchen,tap open in the same zone,seen,meters blind below 0.8 L/min,True,11,0.2,True
+5.0,kitchen,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,590,48.5,True
+5.0,toilet,all shut,seen,meters blind below 0.8 L/min,True,11,0.2,True
+5.0,toilet,all shut,hidden,meters blind below 0.8 L/min,True,16,0.7,True
+5.0,toilet,tap open elsewhere,seen,meters blind below 0.8 L/min,True,11,0.2,True
+5.0,toilet,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,16,0.7,True
+5.0,toilet,tap open in the same zone,seen,meters blind below 0.8 L/min,True,11,0.2,True
+5.0,toilet,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,170,13.5,True
+5.0,bath,all shut,seen,meters blind below 0.8 L/min,True,11,0.2,True
+5.0,bath,all shut,hidden,meters blind below 0.8 L/min,True,16,0.7,True
+5.0,bath,tap open elsewhere,seen,meters blind below 0.8 L/min,True,11,0.2,True
+5.0,bath,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,16,0.7,True
+5.0,bath,tap open in the same zone,seen,meters blind below 0.8 L/min,True,11,0.2,True
+5.0,bath,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,890,73.5,True
+5.0,garden,all shut,seen,meters blind below 0.8 L/min,True,11,0.2,True
+5.0,garden,all shut,hidden,meters blind below 0.8 L/min,True,16,0.7,True
+5.0,garden,tap open elsewhere,seen,meters blind below 0.8 L/min,True,11,0.2,True
+5.0,garden,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,16,0.7,True
+5.0,garden,tap open in the same zone,seen,meters blind below 0.8 L/min,True,11,0.2,True
+5.0,garden,tap open in the same zone,hidden,meters blind below 0.8 L/min,True,590,48.5,True
+5.0,between the meters,all shut,seen,meters blind below 0.8 L/min,True,11,0.8,True
+5.0,between the meters,all shut,hidden,meters blind below 0.8 L/min,True,16,1.2,True
+5.0,between the meters,tap open elsewhere,seen,meters blind below 0.8 L/min,True,11,0.8,True
+5.0,between the meters,tap open elsewhere,hidden,meters blind below 0.8 L/min,True,35,2.8,True
+5.0,the drinking tank itself,all shut,seen,meters blind below 0.8 L/min,False,,160.1,True
+5.0,the drinking tank itself,all shut,hidden,meters blind below 0.8 L/min,False,,160.1,True
+5.0,the drinking tank itself,tap open elsewhere,seen,meters blind below 0.8 L/min,False,,158.5,True
+5.0,the drinking tank itself,tap open elsewhere,hidden,meters blind below 0.8 L/min,False,,99.9,True

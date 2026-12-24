@@ -1,0 +1,270 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Control logic against the simulated house. Needs only PyYAML, so it runs in the quick check."""
+import copy, csv, sys
+from pathlib import Path
+import pytest
+ROOT = Path(__file__).resolve().parents[1]; sys.path[:0] = [str(ROOT / "sim/controls"), str(ROOT / "software/control")]
+import house as H, run_all as R  # noqa: E402
+L = H.L
+def pwr(**k):
+    d = {**dict(soc_bms=.9, soc_shunt=.9, frost_amps=0, cap_kwh=15, load_w=150, charge_w=0, volts=53.0), **k}; return {"batt_t_own": 10, "batt_t_ours": 10, "btn_strict": False, "shore_ok": False, **{f"{n}_{h}": v for n, v in d.items() for h in "ab"}}
+
+
+def test_leak_with_the_server_off():
+    """The brief's own example: Away, server off, 0.6 L/min in a zone with no tap open. Shut in 60 s, alarm, stays shut until a person resets."""
+    h = H.House(knob="AWAY", people=0, server=False).run(60); h.leak = {"garden": .6}; h.faults["hidden_leak"] = True; h.run(60)
+    assert not h.act["water"] and h.act["buzzer"]; h.leak = {}; h.run(3600, 10); assert not h.act["water"]
+    h.btn["water"] = True; h.run(12); assert h.act["water"]
+
+
+def test_jammed_reset_button_resets_nothing():
+    h = H.House().run(60); h.faults = {"btn_water": True, "hidden_leak": True}; h.leak = {"kitchen": .6}; h.run(120); assert not h.act["water"]
+
+
+def test_alarm_reset_does_not_bring_the_water_back():
+    h = H.House().run(60); h.faults["hidden_leak"] = True; h.leak = {"kitchen": .6}; h.run(60); h.smoke = True; h.run(5); h.smoke = False; h.btn["alarm"] = True; h.run(20)
+    assert h.bus.d["mode"][0] == "HOME" and not h.act["water"]
+
+
+def test_tap_contact_that_lies_is_not_believed_and_does_not_stop_a_shower():
+    h = H.House().run(60); h.faults = {"tap_kitchen": True, "hidden_leak": True}; h.run(60); h.tap["bath"] = True; h.run(300); assert h.act["water"]
+    h.tap["bath"] = False; h.run(5); h.leak = {"kitchen": .6}; h.run(60); assert not h.act["water"]
+
+
+def test_meter_tolerance_and_an_empty_tank_are_no_leak():
+    h = H.House().run(60); h.faults = {"flow_main": ("times", 1.06)}; h.tap.update(kitchen=True, bath=True); h.run(300); assert h.act["water"]
+    h = H.House().run(60); h.level["fresh"] = .02; h.tap["bath"] = True; h.run(300); h.level["fresh"] = .8; h.run(120); assert h.act["water"]
+
+
+def test_known_gap_leak_while_the_same_tap_is_open():
+    """Not caught by flow: only the floor strip or the 20 minute rule finds it. Written down as a gap in SYS-009."""
+    h = H.House().run(60); h.tap["bath"] = True; h.faults["hidden_leak"] = True; h.leak = {"bath": .6}; h.run(300); assert h.lk > 0
+    h.run(1200); assert h.lk == 0
+
+
+def test_leaks_with_taps_shut_or_open_elsewhere_stop_in_a_minute():
+    """SYS-009, a part of the sweep in sim/controls/leaks.py."""
+    import leaks as K
+    for state in list(K.STATES)[:4]:                       # blind meters are the last one: a known gap, shown in the sweep
+        for place in K.PLACES:
+            for taps in K.TAPS[:2]:
+                r = K.one((.5, place, taps, False, state)); assert r["alarm"], r
+                assert place == "the drinking tank itself" or (r["stopped"] and r["after_s"] <= 60), r
+
+
+def test_leaking_tank_raises_an_alarm_and_normal_use_does_not():
+    said = lambda h: any("TANK MAY BE LEAKING" in a for a in h.bus.d["wtr_alarm"][0])
+    h = H.House().run(60); h.faults = {"hidden_leak": True, "flow_main": ("times", .95)}; h.tap["bath"] = True; h.run(600); h.tap["bath"] = False; h.run(60); assert not said(h)
+    h.leak = {"tank": .5}; h.run(3000); assert said(h)
+
+
+def test_bad_light_or_salt_stops_the_drinking_water():
+    for k, bad in (("uv_ok", False), ("uv_ok", None), ("salt_us_cm", 5000.0), ("salt_us_cm", None)): h = H.House().run(30); assert h.act["water"]; h.faults = {k: bad}; h.run(12); assert not h.act["water"], k
+
+
+def test_arrival_tests_the_pipes_before_the_zones_open():
+    h = H.House(knob="ARRIVAL").run(60); assert h.act["water"] and not h.out["WTR"]["zone_bath"]; h.run(80); assert h.out["WTR"]["zone_bath"]
+
+
+def test_zone_valves_stand_open_and_the_main_valve_shut_without_power():
+    h = H.House().run(30); h.faults = {"WTR": "unplugged"}; h.run(15); assert h.valve == 0 and not h.act["water"]
+    h.hand = {"main_valve": True, "pump": True}; h.tap["kitchen"] = True; h.run(15); assert h.flow["kitchen"] > 0
+
+
+def test_washing_hands_and_a_refilling_pressure_tank_are_no_leak():
+    h = H.House().run(60)
+    for i in range(40): h.tap["kitchen"] = True; h.run(15); h.tap["kitchen"] = False; h.run(45)
+    assert h.act["water"] and not h.harm
+
+
+def test_clock_that_starts_at_zero_forgets_what_people_confirmed():
+    h = R.trip().run(20); assert h.act["ready"]; h.confirm = (); h.faults = {n: ("clock", 0) for n in L.CONTROLLERS}; h.run(20); assert not h.act["ready"]
+    r = R.one(("PNL", "", {n: ("clock", 0) for n in L.CONTROLLERS}, "five cold days, plugged in", True)); assert not r["broken_rule"], r
+
+
+def test_one_false_battery_level_does_not_freeze_a_plugged_in_house():
+    for k in ("soc_shunt_a", "soc_bms_a"): r = R.one((k, "", {k: 0.0}, "five cold days, plugged in", True)); assert not r["broken_rule"] and r["room_c"] > 15, r
+
+
+def test_smoke_alarm_that_comes_and_goes_stops_the_air_once():
+    r = R.one(("none", "-", {}, "smoke alarm that comes and goes, two asleep", True)); assert r["co2"] < 1500 and not r["broken_rule"], r
+
+
+def test_garden_pump_runs_on_the_road_and_the_cab_hears_when_it_stops():
+    h = R.trip().run(1800, 5); assert h.garden_wet > h.start + 60 and not h.out["TRV"]["cab_note"] and not h.act["lamps"] and not h.act["water"]
+    h.faults = {"garden_pump": "dead"}; h.run(4000, 5); assert h.out["TRV"]["cab_note"] and not h.out["TRV"]["cab_warning"] and "roots dry for over an hour and nobody is told" not in h.harm
+
+
+def test_hand_water_ends_by_itself():
+    h = H.House().run(30); h.faults = {"hidden_leak": True}; h.hand = {"main_valve": True, "pump": True}; h.leak = {"tanks": .6}; h.run(850); assert h.act["water"]; h.run(100); assert not h.act["water"]
+
+
+def test_every_controller_off_and_hand_control_still_works():
+    h = H.House(t_out=-10); h.faults = {n: "unplugged" for n in L.CONTROLLERS}; h.run(60); assert not h.act["water"] and h.act["fan"] and h.act["lights"]
+    h.hand = {"main_valve": True, "pump": True, "zone_kitchen": True, "lamps_a": .5, "hp": "heat", "hood_ok": True, "fan1": 1.0, "dehum": True, "damper": False}; h.run(60)
+    assert h.act["water"] and h.act["lamps"] and h.act["hp"] == "heat" and h.act["dehum"]
+    h.leak = {"kitchen": .6}; h.run(60); assert not h.act["water"], "the floor relay must beat the hand switch"
+
+
+def test_hand_water_works_when_the_panel_is_wrong():
+    h = H.House(); h.faults = {"PNL": {"out": R.OFF["PNL"]}}; h.run(30); assert not h.act["water"]
+    h.hand = {"main_valve": True, "pump": True, "zone_kitchen": True}; h.run(30); assert h.act["water"]
+
+
+def test_co_stop_latches_and_the_wall_thermostat_cannot_beat_it():
+    h = H.House(t_out=-20, t_room=7); h.faults = {"heatpump": "dead"}; h.run(60); assert h.burner
+    h.co = True; h.run(10); assert not h.burner; h.co = False; h.run(600); assert not h.burner
+    h.btn["alarm"] = True; h.run(5); assert not h.burner; h.btn["burner"] = True; h.run(700); assert h.burner
+
+
+def test_away_heats_with_the_heat_pump_and_the_burner_does_not_cycle():
+    h = H.House(knob="AWAY", t_out=-20, people=0, sun_w=lambda now: 2000.).run(2 * 86400, 30); assert h.starts == 0 and h.hp_s > 0 and h.fuel == 1
+    h = H.House(knob="HOME", t_out=-20); h.faults = {"heatpump": "dead"}; h.run(86400, 30); assert 1 <= h.starts <= 24 and h.t_room > 12
+
+
+def test_watchdog_locks_out_a_controller_that_keeps_rebooting():
+    h = H.House(); h.faults = {"WTR": ("reboots", 15, 3)}; h.run(120); assert "WTR" in h.off and h.act["buzzer"] and not h.act["water"]
+
+
+def test_no_controller_has_a_mode_with_water_before_it_is_told_one():
+    s = H.House().sense(); out = L.Water().step(0, s, L.Bus())[0]; assert not any(v for k, v in out.items() if k != "fill")
+
+
+def test_departure_ready_and_every_single_thing_that_blocks_it():
+    h = R.trip().run(30); assert h.act["ready"] and h.truth_ready()
+    for k in R.UNTRUE: assert not R.one(("none", "-", {}, f"leaving: {k}", True))["ready"], k
+    for k in L.BY_HAND: h = R.trip(); h.confirm = tuple(x for x in L.BY_HAND if x != k); h.run(5); assert not h.act["ready"]
+
+
+def test_departure_never_ready_on_an_unknown():
+    for k in R.trip().sense():
+        if R.travel_signal(k) and k not in ("km_h", "knob", "lvl_fuel"): h = R.trip(); h.faults = {k: None}; h.run(5); assert not h.act["ready"], k
+
+
+def test_hand_confirmation_runs_out():
+    h = R.trip().run(5); assert h.act["ready"]; h.confirm = (); h.run(3600, 5); assert h.act["ready"] is False or h.nvm["TRV"]["by_hand"]; h.run(3700, 5); assert not h.act["ready"]
+
+
+def test_limits_come_from_the_shared_file():
+    s = R.trip().sense(); small = copy.deepcopy(L.PARAMS); small["limits"]["loaded_mass"]["value"] *= .8
+    ok = lambda **k: {n: o for n, o, _ in L.departure(s, s["levels_raw"], **k)}["weight"]; assert ok() and not ok(params=small)
+
+
+def test_shedding_order_unknown_battery_and_charging():
+    p = L.Power(); b = L.Bus(); s = lambda x, c=None: pwr(soc_bms=x, soc_shunt=x if c is None else c); stages = lambda r: (r[1]["shed_a"], r[1]["shed_b"])
+    assert [stages(p.step(i, s(x), b))[0] for i, x in enumerate((.6, .45, .46, .51, .3, .2, .1))] == [0, 1, 1, 0, 2, 3, 4]
+    assert stages(L.Power().step(0, s(.9, .3), b)) == (2, 2); assert stages(L.Power().step(0, pwr(soc_bms=None, soc_shunt=None), b)) == (2, 2)
+    assert L.Power().step(0, {**s(.9), "batt_t_ours": None}, b)[0]["charge"]; assert L.Power().step(0, {**s(.9), "batt_t_ours": 1}, b)[0]["charge"]      # one false probe must not empty the battery
+    assert not L.Power().step(0, {**s(.9), "batt_t_ours": 1, "batt_t_own": 1}, b)[0]["charge"]
+
+
+def test_each_battery_half_sheds_by_itself():
+    out, say = L.Power().step(0, {**pwr(), "soc_bms_a": .2, "soc_shunt_a": .2}, L.Bus()); assert say["shed_a"] == 3 and say["shed_b"] == 0 and not out["comfort_a"] and out["comfort_b"]
+    h = H.House(soc={"a": .055, "b": .8}, t_out=5).run(3 * 3600, 10); assert h.on == {"a": False, "b": True} and h.act["lights"] and h.act["fan"] and not h.act["water"]
+
+
+def test_flat_half_starts_again_only_by_a_person_with_outside_power():
+    h = H.House(soc=.04).run(10); assert not any(h.on.values()) and not h.act["lights"]; h.btn["start"] = True; h.run(5); assert not any(h.on.values())
+    h.sun_w = lambda now: 1500.; h.run(30); assert all(h.on.values()) and h.act["lights"]
+
+
+def test_refrigerator_goes_first_when_freezing_on_a_low_battery():
+    f = lambda amps: L.Power().step(0, pwr(soc_bms=.11, soc_shunt=.11, frost_amps=amps), L.Bus())[0]["fridge"]; assert f(0) and not f(2)
+
+
+def test_strict_saver_starts_by_itself_or_by_hand_and_says_so():
+    b = L.Bus(); b.put(0, {"mode": "SAVER"}); go = lambda **k: L.Power().step(0, pwr(**k), b); one = go(soc_bms=1.0, soc_shunt=1.0); assert not one[1]["strict"] and one[0]["hot_water"]
+    for r in (go(soc_bms=.6, soc_shunt=.6), go(soc_bms=1.0, soc_shunt=1.0, cap_kwh=8), L.Power().step(0, {**pwr(), "btn_strict": True}, b)):
+        assert r[1]["strict"] and not r[0]["hot_water"] and not r[0]["starlink"] and any("strict saver" in a.lower() for a in r[1]["pwr_alarm"])
+    h = H.House(knob="SAVER", t_out=-20, t_room=14, soc=1.0); h.strict = True; h.run(300); assert h.burner and h.act["hp"] == "off" and not h.act["dehum"]
+    h = H.House(knob="SAVER", t_out=38, t_room=30); h.strict = True; h.run(60); assert h.act["hp"] == "cool", "heat harms people: cooling comes back above 28 C"
+
+
+def test_garden_humidity_limit_follows_the_cold():
+    f = L.garden_limit; assert [round(f(x), 2) for x in (-30, -20, -10, 0, 10, 35, None)] == [.53, .53, .55, .64, .70, .70, .53]
+
+
+def test_hot_day_without_enough_power_is_announced_the_night_before():
+    b = L.Bus(); b.put(0, {"mode": "SAVER", "t_out": 40}); p = L.Power(); says = lambda now, **k: any("LEAVE WITH YOUR PETS" in a.upper() for a in p.step(now, pwr(**k), b)[1]["pwr_alarm"])
+    assert says(0, soc_bms=.5, soc_shunt=.5) and says(10 * 3600, soc_bms=.5, soc_shunt=.5) and not says(10 * 3600 + 1, soc_bms=1.0, soc_shunt=1.0); assert not says(40 * 3600, soc_bms=.5, soc_shunt=.5)
+
+
+def test_fresh_air_is_full_in_every_mode_but_travel():
+    for k, m in L.CFG["modes"].items(): assert m["air"] == (0 if k == "TRAVEL" else 1), k
+
+
+def test_heat_alarm_sounds_at_once_and_works_with_every_controller_down():
+    h = H.House(t_out=40, t_room=26, knob="AWAY", people=0).run(120); assert not h.act["text"]; h.faults = {"heatpump": "dead"}; h.run(30); assert h.act["text"] and h.t_room < 27
+    for f in ({n: "unplugged" for n in L.CONTROLLERS}, {"half_a": "dead", "half_b": "dead"}):
+        h = H.House(t_out=40, t_room=26, knob="AWAY", people=0, server=False).run(120); h.faults = f; h.run(60); assert h.act["text"], f
+    h = H.House(t_out=40, t_room=30.2); h.faults = {"PNL": {"out": R.ON["PNL"]}}; h.run(5); assert h.act["text"]
+    h = H.House(t_out=5, t_room=20); h.faults = {"heatpump": "dead"}; h.run(600); assert not h.act["text"], "no heat message in cold weather"
+
+
+def test_low_battery_in_the_heat_is_told_before_the_cooling_stops():
+    h = H.House(t_out=40, t_room=26, knob="AWAY", people=0, soc=.35); h.run(120); assert h.text_t and h.hp != "off" or h.act["text"] and h.ac_ok
+
+
+def test_early_call_for_outside_power():
+    p = L.Power(); says = lambda now: any("outside power" in a for a in p.step(now, pwr(soc_bms=.4, soc_shunt=.4), L.Bus())[1]["pwr_alarm"])
+    assert not says(0) and not says(5000) and says(10900)
+
+
+def test_water_heater_waits_while_the_room_unit_works_in_the_heat():
+    b = L.Bus(); b.put(0, {"mode": "HOME", "hp_hard": True}); assert not L.Power().step(0, pwr(), b)[0]["hot_water"]
+    h = H.House(t_out=40, t_room=30).run(30); assert h.act["hp"] == "cool" and h.out["PWR"]["hot_water"] is False
+
+
+def test_gateway_lets_nothing_else_through():
+    a = R.attack(5000); assert a["wrongly_passed"] == 0 and len(a["passed_kinds"]) == 4
+
+
+def test_server_cannot_beat_the_knob():
+    h = H.House(knob="HOME", ask="AWAY").run(10); assert h.bus.d["mode"][0] == "HOME"
+    h.knob = "AUTO"; h.run(10); assert h.bus.d["mode"][0] == "AWAY"; h.knob = "TRAVEL"; h.run(10); assert h.bus.d["mode"][0] == "TRAVEL"
+
+
+@pytest.mark.parametrize("dt", (1, 30, 120))
+def test_controllers_hear_the_mode_at_every_time_step(dt):
+    """The first runs used 30 s steps, in which the mode always looked stale: they tested the wrong mode."""
+    h = H.House(knob="SAVER").run(dt * 5, dt); assert all(h.nvm[n]["mode"] == "SAVER" for n in ("PWR", "WTR", "CLM", "GDN", "TRV"))
+
+
+@pytest.mark.parametrize("name", list(L.CONTROLLERS))
+def test_frozen_or_lying_controller(name):
+    for who, how, f in R.controller_faults():
+        if who != name: continue
+        for d in ("leak onto the floor", "leak hidden in a wall", "battery gas", "carbon monoxide, burner on", "leaving: 100 kg over the cap", "leaving: doser_empty not so", "night, two asleep"):
+            r = R.one((who, how, f, d, True)); assert not r["broken_rule"], (how, d, r)
+
+
+def test_every_rule_can_fire():
+    """A rule that cannot fail proves nothing: break the house on purpose, once for each."""
+    seen = set(); go = lambda h, n=200, dt=1: seen.update(h.run(n, dt).harm)
+    h = H.House(); h.faults = {"hidden_leak": True, "PNL": "unplugged", "WTR": {"out": R.ON["WTR"]}}; h.run(20); h.leak = {"bath": 3.0}; go(h)
+    h = H.House(); h.faults = {"lvl_waste": .5, "high_waste": False}; h.level["waste"] = .99; h.tap["kitchen"] = True; go(h, 400)
+    h = H.House(t_out=-30, t_room=5.2); h.faults = {k: "dead" for k in ("feed_A", "feed_B", "heatpump", "backup")}; go(h, 6 * 3600, 30)
+    h = H.House(t_room=36, t_out=20); go(h, 2)
+    h = H.House(t_room=5, t_out=-20); h.faults = {"relay_hood": "bridged", "relay_co": "dead", "PNL": "unplugged", "CLM": {"out": R.ON["CLM"]}}; h.co = True; h.win["desk"] = True; h.btn["hood"] = True; go(h, 20)
+    h = H.House(knob="TRAVEL", t_room=5, t_out=-20); h.faults = {"relay_road_burner": False, "PNL": "unplugged"}; go(h, 20)
+    h = H.House(t_out=-30, t_batt=1, soc=.1, sun_w=lambda now: 500.); h.t_tank = .5; h.faults = {"frost": "dead", "thermostat_charge": "bridged", "PWR": {"out": R.ON["PWR"]}}; go(h, 3 * 86400, 60)
+    h = H.House(); h.smoke = h.gas = True; h.faults = {k: "dead" for k in ("alarm_1", "alarm_2", "relay_gas")}; h.faults["PNL"] = "unplugged"; go(h, 10)
+    h = R.trip(); h.cargo = 2000; h.faults = {"TRV": {"out": R.ON["TRV"]}, "PNL": {"out": R.ON["PNL"]}}; go(h, 10)
+    h = H.House(); h.faults = {"relay_wet": "dead", "GDN": {"out": R.ON["GDN"]}, "WTR": {"out": R.ON["WTR"]}}; h.leak = {"garden": .6}; go(h, 60)
+    h = H.House(soc=.001); go(h, 7200, 10)
+    h = H.House(); h.nvm["WTR"]["leak"] = "stuck"; go(h, 150)
+    h = H.House(); h.leak = {"tank": 5.0}; h.faults = {"WTR": "unplugged", "hidden_leak": True}; go(h, 300)
+    h = H.House(); h.faults = {"garden_pump": "dead", "GDN": {"say": {"gdn_alarm": []}}}; go(h, 4000, 10)
+    h = H.House(t_out=40, t_room=31, knob="AWAY", server=False); h.faults = {"heatpump": "dead", "heat_alarm": "dead", "PNL": {"out": {"buzzer": False}}}; go(h, 900, 5)
+    assert seen == set(H.House.RULES), set(H.House.RULES) - seen
+
+
+def test_every_signal_is_in_the_list():
+    listed = {r["name"] for r in csv.DictReader(open(ROOT / "software/control/signals.csv", encoding="utf-8"))}; s = H.House().run(5)
+    pairs = {f"{k}{e}" for k in (*L.LATCHES, *L.STATES) for e in ("_yes", "_no")}
+    used = set(s.sense()) - {"levels_raw"} - pairs; said = {k for k in s.bus.d if not k.endswith("_alarm")}
+    assert used <= listed, used - listed; assert said <= listed, said - listed
+
+
+def test_all_eight_modes_are_defined_for_every_function():
+    m = L.CFG["modes"]; assert set(m) - {"START"} == {"HOME", "AWAY", "SAVER", "WINTER", "ARRIVAL", "MAINT", "EMERGENCY", "TRAVEL"}; assert len({tuple(v) for v in m.values()}) == 1

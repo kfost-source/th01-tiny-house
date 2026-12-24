@@ -1,0 +1,121 @@
+name,kind,from,to,unit,range,rate_s,if_missing_or_false
+soc_bms_a,sensor,battery management,PWR,0-1,0..1,1,the lower of the two readings counts; none believable: lamps off and alarm
+soc_bms_b,sensor,battery management,PWR,0-1,0..1,1,the lower of the two readings counts; none believable: lamps off and alarm
+soc_shunt_a,sensor,separate shunt,PWR,0-1,0..1,1,as soc_bms_a
+soc_shunt_b,sensor,separate shunt,PWR,0-1,0..1,1,as soc_bms_b
+batt_t_own,sensor,battery management,PWR,degC,-30..80,10,the other probe is used; alarm
+batt_t_ours,sensor,separate probes on the packs,PWR,degC,-30..80,10,the other probe is used; alarm; a plain thermostat stops charging without software
+batt_i,monitor,one shunt per battery half,PWR,A,-300..300,1,shown only
+charge_allowed,monitor,battery management,PWR,yes/no,,1,shown only; the battery acts by itself
+discharge_allowed,monitor,battery management,PWR,yes/no,,1,shown only; the battery acts by itself
+bms_fault,monitor,battery management,PWR,code,,1,alarm
+pv_w,monitor,solar controllers,PWR,W,0..8000,10,shown only
+shore_a,monitor,transfer switch,PWR,A,0..50,1,shown only
+truck_ok,monitor,truck charger,PWR,yes/no,,1,shown only
+inverter_a_ok,monitor,inverter A,PWR,yes/no,,1,alarm
+inverter_b_ok,monitor,inverter B,PWR,yes/no,,1,alarm
+tie_closed,monitor,essentials tie switch,PWR,yes/no,,1,alarm while closed
+contactor_a_closed,monitor,battery half A,PWR,yes/no,,1,shown only; no software may close it
+contactor_b_closed,monitor,battery half B,PWR,yes/no,,1,shown only; no software may close it
+frost_amps_a,sensor,current to the frost warmers,PWR,A,0..10,10,counts as freezing: refrigerator off at the last stage
+frost_amps_b,sensor,current to the frost warmers,PWR,A,0..10,10,counts as freezing: refrigerator off at the last stage
+flow_main,sensor,meter after pump and pressure tank; must show 0.1 L/min,WTR PNL,L/min,0..20,1,water off
+flow_kitchen,sensor,zone meter,WTR PNL,L/min,0..20,1,water off
+flow_toilet,sensor,zone meter,WTR PNL,L/min,0..20,1,water off
+flow_bath,sensor,zone meter,WTR PNL,L/min,0..20,1,water off
+flow_garden,sensor,zone meter,WTR PNL,L/min,0..20,1,water off
+tap_kitchen,sensor,contact on the tap,WTR PNL,open/shut,,1,counts as shut; open for 30 s with no flow is not believed
+tap_toilet,sensor,contact on the toilet valve,WTR PNL,open/shut,,1,as tap_kitchen
+tap_bath,sensor,contacts on shower and basin,WTR PNL,open/shut,,1,as tap_kitchen
+tap_garden,sensor,contact on the garden fill,WTR PNL,open/shut,,1,as tap_kitchen
+wet_kitchen,sensor,floor strip and relay,WTR relay,wet/dry,,1,counts as wet
+wet_toilet,sensor,floor strip and relay,WTR relay,wet/dry,,1,counts as wet
+wet_bath,sensor,floor strip and relay,WTR relay,wet/dry,,1,counts as wet
+wet_garden,sensor,floor strip and relay,WTR GDN relay,wet/dry,,1,counts as wet; garden pumps stop
+wet_tanks,sensor,pan with a strip under the drinking tank and pump; relay,WTR relay,wet/dry,,1,counts as wet
+wet_doser,sensor,strip in the dosing tray and relay,WTR GDN relay,wet/dry,,1,counts as wet; garden pumps and dosing stop
+lvl_fresh,sensor,level probe,WTR PNL,0-1,0..1,10,departure check says unknown
+lvl_grey,sensor,level probe,WTR PNL,0-1,0..1,10,counts as full: shower and basin off
+lvl_waste,sensor,level probe,WTR PNL,0-1,0..1,10,counts as full: kitchen and toilet water off and dosing off
+lvl_garden,sensor,level probe,WTR GDN PNL,0-1,0..1,10,counts as empty: garden pumps off
+tank_t,sensor,probe under the floor,WTR,degC,-40..60,60,freeze alarm; plain thermostats keep heating
+t_room1,sensor,living,CLM,degC,-30..60,10,middle of the believable ones
+t_room2,sensor,bed,CLM,degC,-30..60,10,middle of the believable ones
+t_room3,sensor,bath,CLM,degC,-30..60,10,middle of the believable ones
+rh_room,sensor,living,CLM,0-1,0..1,60,dehumidifier follows the garden only
+rh_garden,sensor,garden,CLM,0-1,0..1,60,garden vent shut; dehumidifier follows the room only
+co2_a,sensor,bed,CLM,ppm,300..20000,10,the higher believable reading counts; none: full air
+co2_b,sensor,living,CLM,ppm,300..20000,10,as co2_a
+airflow1,sensor,behind fan 1,CLM relay,L/s,0..40,1,fan 2 starts
+airflow2,sensor,behind fan 2,CLM,L/s,0..40,1,alarm
+t_out,sensor and bus,outside in the shade,CLM,degC,-40..60,60,garden vent stays shut; lowest humidity limit in the garden
+win_desk,sensor,contact,CLM relay,open/shut,,1,hood stays off
+win_lounge,sensor,contact,CLM relay,open/shut,,1,backup heater stays off
+win_rear,sensor,contact,CLM relay,open/shut,,1,backup heater stays off
+t_garden,sensor,garden,GDN,degC,-30..60,10,lamps off
+bay_shut,sensor,contact on the dosing bay,GDN,shut/open,,1,dosing off
+load_pin,sensor,load cell at the hitch, in the coupler or its post,TRV PNL,kg,0..2500,1,not ready
+km_h,sensor,wheel speed,TRV PNL,km/h,0..130,1,no warning on the move: walk round at every stop
+knob,button,mode knob,PNL and a road contact,position,,1,last mode stays
+road_contact,button,a second contact of the knob at Travel,CLM PNL,yes/no,,1,the house does not shut down for the road
+btn_help,button,emergency button,PNL,pressed,,1,none
+smoke,copy,alarm relay,PNL relay,yes/no,,1,counts as an alarm; the siren never needs it
+co,copy,alarm relay,PNL relay,yes/no,,1,counts as an alarm; the burner stop never needs it
+gas,copy,battery bay detector,PNL,yes/no,,1,counts as an alarm; the bay fan never needs it
+mode,bus,PNL,all,word,,1,last mode stays
+shed_a,bus,PWR,CLM GDN,stage,0..4,1,counts as stage 1: that lamp bank half
+shed_b,bus,PWR,CLM GDN,stage,0..4,1,counts as stage 1: that lamp bank half
+leak,bus,WTR,PNL GDN,words,,1,dosing off; panel says WTR is silent
+waste_full,bus,WTR,GDN,yes/no,,1,dosing off
+t_room,bus,CLM,server,degC,,10,screen says unknown
+missing,bus,TRV,PNL server,list,,1,panel says TRV is silent
+emergency,bus,PNL,server,list,,1,siren and relays never need it
+alarms,bus,PNL,server,list,,1,buzzer never needs the server
+server_ask,bus,home server,PNL,word,"HOME, AWAY, SAVER, WINTER",on change,last mode stays; obeyed only with the knob on AUTO
+load_w_a,sensor,shunt,PWR,W,0..12000,10,last average is used
+load_w_b,sensor,shunt,PWR,W,0..12000,10,last average is used
+charge_w_a,sensor,shunt,PWR,W,0..8000,10,counts as no charging
+charge_w_b,sensor,shunt,PWR,W,0..8000,10,counts as no charging
+cap_kwh_a,entry,capacity the shunt measured on the last deep swing,PWR,kWh,0..60,,80% of the nominal size is assumed
+cap_kwh_b,entry,capacity the shunt measured on the last deep swing,PWR,kWh,0..60,,80% of the nominal size is assumed
+lvl_fuel,sensor,fuel level of the backup heater,CLM,0-1,0..1,60,alarm: refill
+burner_on,sensor,run signal of the backup heater,CLM,yes/no,,1,hood stays off
+high_waste,sensor,float at the top of the waste tank,WTR,yes/no,,1,counts as full
+high_grey,sensor,float at the top of the grey tank,WTR,yes/no,,1,counts as full
+low_fresh,sensor,float at road level,TRV PNL,yes/no,,10,not ready
+low_grey,sensor,float at road level,TRV PNL,yes/no,,10,not ready
+low_waste,sensor,float at road level,TRV PNL,yes/no,,10,not ready
+low_garden,sensor,float at road level,TRV PNL,yes/no,,10,not ready
+load_left_front,sensor,load cell at that axle mount,TRV PNL,kg,0..2000,1,not ready
+load_left_rear,sensor,load cell at that axle mount,TRV PNL,kg,0..2000,1,not ready
+load_right_front,sensor,load cell at that axle mount,TRV PNL,kg,0..2000,1,not ready
+load_right_rear,sensor,load cell at that axle mount,TRV PNL,kg,0..2000,1,not ready
+ticket_kg,entry,last public scale ticket less tank water,TRV PNL,kg,,,not ready
+ticket_age_days,entry,age of that ticket,TRV PNL,days,,,not ready; also after 90 days
+truck_payload_kg,entry,payload on the door sticker of the truck,TRV PNL,kg,,,not ready
+truck_people_kg,entry,people and things in the truck,TRV PNL,kg,,,not ready
+{latch}_yes and {latch}_no,sensor,two-way contact on each of 12 latches; the READY loop has a contact of its own,TRV PNL,yes/no,,1,both the same: contact broken and not ready
+{state}_yes and {state}_no,sensor,"two-way contacts: jacks up, panels stowed, shore off, heater cold, dosing machine empty, water shut, breakaway battery, tyres; the loop has its own for the first three",TRV PNL,yes/no,,1,both the same: contact broken and not ready
+btn_water,button,water reset,WTR PNL relay,pressed,,1,only the moment of pressing counts
+btn_alarm,button,alarm reset,PNL and watchdog relays,pressed,,1,only the moment of pressing counts
+btn_confirm,button,list by the door,TRV PNL,items,,1,not ready; also two hours after pressing
+water_on,bus,WTR,PNL,yes/no,,1,tap contacts are not judged
+strict,bus,PWR,CLM GDN server,yes/no,,1,counts as no
+hours_left,bus,PWR,PNL server,hours,,10,screen says unknown
+levels,bus,WTR,server,0-1 each,0..1,10,screen says unknown
+uv_ok,sensor,light sensor of the ultraviolet unit,WTR,yes/no,,1,water off
+salt_us_cm,sensor,conductivity behind the filter,WTR,uS/cm,0..5000,10,water off until a person resets
+btn_strict,button,switch for the strict saver,PWR,on/off,,1,starts by itself when the battery needs it
+hp_hard,bus,CLM,PWR,yes/no,,1,counts as no; the inverter protects itself
+flow_fill,sensor,meter on the shore fill,WTR,L/min,0..20,1,counts as no filling; a leak in the tank is then found later
+volts_a,sensor,battery half A,PWR CLM,V,40..60,1,one odd level sensor is then believed
+volts_b,sensor,battery half B,PWR,V,40..60,1,as volts_a
+shore_ok,sensor,transfer switch,PWR CLM,yes/no,,1,counts as no outside power; the interlock is mechanical
+garden_flow,sensor,flow switch in the garden loop,GDN,yes/no,,1,counts as no flow: alarm after 30 min
+plants_dry,bus,GDN,TRV,yes/no,,1,counts as yes: small lamp in the cab
+ac_ok,sensor,room unit has power and reports no fault,CLM,yes/no,,1,counts as lost: alarm at once in hot weather
+ac_on,sensor,running current of the room unit,CLM,yes/no,,1,counts as not running
+heat_risk,bus,CLM,PNL server,yes/no,,1,counts as yes: people who are out get a message
+lamps_rest,bus,CLM,GDN,yes/no,,1,counts as no
+no_power_for_cooling,bus,PWR,PNL server,yes/no,,1,counts as yes: people who are out get a message
+refrigerant,sensor,leak sensor in the garden (DEC-029),PNL relay,yes/no,,1,not in the logic yet: garden unit off and garden fan on by relay
