@@ -84,18 +84,28 @@ def test_all_in_one_comparison():
 
 
 def test_heat_wave_without_sun():
-    """Hand sum, aged: 9.63 kWh in half A. About 97 W of other loads and 14.2 kWh/day of cooling, 1.66 times its average at midday, is 1.15 kW at the worst: more than 8.4 h, and less than the flat 12.9 h."""
+    """Hand sum, aged: 9.63 kWh in half A, never more than about 1.12 kW drawn (cooling peak and other loads), so more than 8 h; no more than the flat 3-day average would give."""
     import hot as W
-    n = "Phoenix, most cooling"; q = W.STRETCH[n][2]["no shades"]; s = W.SHAPE[n]["no shades"]; d = W.dark(q, s, .64); flat = W.dark(q, [1.0] * 24, .64)
-    assert sum(s) / 24 == pytest.approx(1, abs=.001) and 8.4 < d["on_a_h"] < 10 and flat["on_a_h"] == pytest.approx(9632 / W.load_w(q)["A"], abs=.1) and d["on_a_h"] < .75 * flat["on_a_h"]
-    assert W.alarm()["ok"] and d["warning_a_h"] < 2.5
+    d = W.no_sun("Phoenix", "no_shades", .64); q = W.summer("Phoenix"); peak = q.no_shades.max() / .93 + W.load_w(0)["A"]
+    assert W.cap(.64) / peak < d["on_a_h"] < W.cap(.64) / W.load_w(14.0)["A"] and 8 < d["on_a_h"] < 10 and d["on_a_h"] < d["moved_h"] and W.alarm()["ok"] and d["warning_h"] < 3
+    assert len(q) == 3 * 92 * 24 and (q.no_shades.sum() > q.screens.sum())
+
+
+def test_hours_by_a_simple_loop():
+    import hot as W, numpy as np
+    w = np.array([[100., 300., 200.] * 60]); h = W.hours(1000, w); assert h[0, 0] == pytest.approx(5.0) and h[0, 1] == pytest.approx(4.5)      # from 300: 300 + 200 + 100 + 300, then half of 200
+
+
+def test_a_dark_august_in_phoenix_fails_and_the_ground_panels_matter():
+    import hot as W
+    a = W.sunny("Phoenix", "screens", .64, "B"); b = W.sunny("Phoenix", "screens", .64, "B", ground=False); assert a["worst_h"] < 72 and a["hold_pct"] > 95 and b["hold_pct"] < 40
 
 
 def test_people_only_step_in_deep_cold():
-    """105 W of loads and 81 W for the battery box: 19.3 kWh of an aged battery / 186 W is about 104 h. With warm tanks 313 W, so not 72."""
+    """Half B: about half of 93 W, 30 W for the diesel heater and half of 100 W for the battery box, 126 W. 9.63 kWh / 126 W is about 76 h."""
     import hot as W
     if not (S.ROOT / "_scratch/weather").exists(): pytest.skip("weather files missing")
-    x = W.people_only(); assert x["tanks_drained"]["aged_to_20pct_h"] == pytest.approx(104, abs=3) and x["tanks_kept_warm"]["aged_to_20pct_h"] < 72
+    x = W.people_only(); assert x["tanks_drained"]["aged"] == pytest.approx(76, abs=2) and x["tanks_kept_warm"]["aged"] < 72 and x["no_diesel_1000W"]["aged"]["until_switch_h"] < 9
 
 
 def test_solar_panels_per_half_match_the_system_file():

@@ -125,13 +125,14 @@ def saver(level="saver"):
     runs = {s: run(s) for s in H.SITES}; z = np.concatenate([[0], np.cumsum(runs["Minneapolis"].frost_w.values)]); up = FROST_3DAY * 3000 / (z[72:] - z[:-72]).max(); out["frost_scale"] = up
     for s in H.SITES:
         r = runs[s].copy(); r["frost_w"] = r.frost_w * up; clim = (r.dry_w + r.cool_w) * (level == "saver") + r.heat_w + r.fan_w + r.frost_w; on = level == "saver"; both = (r.fan_w + r.frost_w) / 2
-        c = lambda x: (lambda z: z[72:] - z[:-72])(np.concatenate([[0], np.cumsum(np.broadcast_to(np.asarray(x, float), len(r)))])) / 1000; o = {}
+        lasts = lambda y, kwh: (lambda z: (lambda i, j: float((j - i + (z[i] + kwh * 1000 - z[j]) / np.maximum(z[np.minimum(j + 1, len(z) - 1)] - z[j], 1)).min()))(np.arange(len(y) - 240), np.searchsorted(z, z[:len(y) - 240] + kwh * 1000) - 1))(np.concatenate([[0], np.cumsum(y)])); c = lambda x: (lambda z: z[72:] - z[:-72])(np.concatenate([[0], np.cumsum(np.broadcast_to(np.asarray(x, float), len(r)))])) / 1000; o = {}
         for lab in ("mini-split", "backup heater"):
             heat = r.heat_w if lab == "mini-split" else 0 * r.heat_w; own = 0 * r.heat_w if lab == "mini-split" else 30 * (r.heat_w > 0)
             dc = {"A": c(e2["A"] + k["server_and_radio"] + k["lights_devices"] / 2 + both + own), "B": c(e2["B"] + k["pumps"] + k["lights_devices"] / 2 + both)}                                # fixed to a half
             ac = {"A": c(k["hot_water"] + INV["zero_w"] / 2 + heat + on * r.cool_w / 2), "B": c(k["cooking"] + INV["zero_w"] / 2 + on * (r.dry_w + r.cool_w / 2))}                                  # can be moved with the own/other switch
             x = dc["A"] + dc["B"] + ac["A"] + ac["B"]; jan = r.month.values[:len(x)] == 1; okay = lambda u, mv=True: ((dc["A"] <= half * u) & (dc["B"] <= half * u) & (x <= 2 * half * u)) if mv else ((dc["A"] + ac["A"] <= half * u) & (dc["B"] + ac["B"] <= half * u)); apart = lambda u: 100 * ((dc["A"] + ac["A"] <= half * u) & (dc["B"] + ac["B"] <= half * u)).mean(); moved = lambda u, n=1: 100 * ((dc["A"] <= half * u * n) & (dc["B"] <= half * u * n) & (x <= 2 * half * u * n)).mean()
-            o[lab] = dict(january_kwh=x[jan].mean(), worst_kwh=x.max(), pass_apart=apart(.8), pass_moved=moved(.8), pass_moved_to_10=moved(.9), pass_moved_aged=moved(.64), pass_moved_8_packs=moved(.8, 8 / B["packs"]), **{"jan_" + n: 100 * ok[jan].mean() for n, ok in (("apart", okay(.8, False)), ("moved", okay(.8)), ("moved_aged", okay(.64)))}, worst_h_new=72 * 2 * half * .8 / x.max(), worst_h_aged=72 * 2 * half * .64 / x.max())
+            w = 0. * r.fan_w.values + ess + k["server_and_radio"] + k["lights_devices"] + k["pumps"] + k["hot_water"] + k["cooking"] + INV["zero_w"] + 2 * both.values + own.values + heat.values + on * (r.cool_w + r.dry_w).values      # both halves, W
+            o[lab] = dict(january_kwh=x[jan].mean(), worst_kwh=x.max(), pass_apart=apart(.8), pass_moved=moved(.8), pass_moved_to_10=moved(.9), pass_moved_aged=moved(.64), pass_moved_8_packs=moved(.8, 8 / B["packs"]), **{"jan_" + n: 100 * ok[jan].mean() for n, ok in (("apart", okay(.8, False)), ("moved", okay(.8)), ("moved_aged", okay(.64)))}, **{"worst_h_" + n: lasts(w, 2 * half * u) for n, u in (("new", .8), ("aged", .64))})
         out[s] = o
     return out
 

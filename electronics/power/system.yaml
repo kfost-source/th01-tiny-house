@@ -64,12 +64,13 @@ loads:
   - {n: Refrigerator,               run: 29,  peak: 120, half: B, bus: 24 V,  shed: 0, note: "A; DC compressor, 45 W while it runs, 0.7 kWh/day"}
   - {n: Server and Starlink,        run: 45,  peak: 90,  half: A, bus: 24 V,  shed: 4, note: "A; Starlink Mini 25 to 40 W"}
   - {n: Room lights,                run: 30,  peak: 60,  half: AB, bus: 24 V, shed: 4, note: "A; low emergency level stays on"}
-  - {n: "Essential: small controllers",      run: 12, peak: 20, half: AB, bus: 24 V, shed: 0, note: A}
+  - {n: "Essential: small controllers",      run: 22, peak: 32, half: AB, bus: 24 V, shed: 0, note: "A, controls thread: six controllers 12, relay coils 4, about 70 sensors 4, gateway 1, screen 0.7. Fed by either half"}
+  - {n: "Essential: alarm battery charger, bay and gas sensors", run: 3.5, peak: 17, half: AB, bus: 24 V, shed: 0, note: "A; charger 1.5 on average, three sensors 2"}
   - {n: "Essential: fresh-air fans, low",    run: 15, peak: 40, half: AB, bus: 24 V, shed: 0, note: "A; one fan on each half"}
   - {n: "Essential: water shutoff valve",    run: 10, peak: 20, half: A, bus: 24 V, shed: 0, note: "control system thread; closes when power is lost"}
   - {n: "Essential: escape lights and radio link", run: 6, peak: 15, half: AB, bus: 24 V, shed: 0, note: A}
   - {n: "Essential: battery and gas monitors",     run: 8, peak: 10, half: AB, bus: 24 V, shed: 0, note: "A; alarms also have their own batteries"}
-  - {n: "Essential: battery and solar contactor coils", run: 12, peak: 114, half: AB, bus: 48 V, shed: 0, note: "battery A, 8 W; solar S, 2 x 2 W and 0.97 A for 75 ms at closing; held closed by power, so they open when it is lost"}
+  - {n: "Essential: battery and solar contactor coils", run: 16, peak: 114, half: AB, bus: 48 V, shed: 0, note: "battery A, 8 W; solar S, 4 x 2 W and 0.97 A for 75 ms at closing; held closed by power, so they open when it is lost"}
   - {n: "Essential: standby of packs, converters and controllers", run: 15, peak: 15, half: AB, bus: 48 V, shed: 0, note: "packs under 25 mA each, converters under 80 mA each, S; the two inverters are switched off at 12%"}
 
 # what may run together, W on each inverter. Pauses are by a current-sensing relay in the panel, not by software
