@@ -1,0 +1,116 @@
+needed damping ratio 0.157; axle centre 5.321 m behind the ball
+published critical speed 34.1 m/s: linear 34.75, Chrono 34.20, Chrono half step 34.31
+hand 0.291, linear with an endless truck 0.291, with the real truck 0.139
+A travel water, cargo in place                4030 kg Iz 14908 tongue  476 kg  1048 lb 11.8% | damping linear 0.139 Chrono 0.135, 88: 0.216 | meets rule to 101, grows above 144 km/h | left after 3 cycles 105/88: steer 10.5%/2.1%, gust 8.7%/2.0%, passing 7.8%/1.9% | steer 105: peak 6.3 deg, truck 0.38 g, wheel 0.35, tyre 0.73
+B empty: no water, no cargo                   3660 kg Iz 14180 tongue  439 kg   969 lb 12.0% | damping linear 0.130 Chrono 0.125, 88: 0.208 | meets rule to 99, grows above 142 km/h | left after 3 cycles 105/88: steer 13.2%/2.6%, gust 10.6%/2.4%, passing 9.5%/2.4% | steer 105: peak 6.5 deg, truck 0.39 g, wheel 0.33, tyre 0.74
+C all tanks full, cargo in place              4440 kg Iz 15478 tongue  465 kg  1024 lb 10.5% | damping linear 0.120 Chrono 0.115, 88: 0.200 | meets rule to 97, grows above 138 km/h | left after 3 cycles 105/88: steer 16.7%/3.0%, gust 12.9%/2.8%, passing 14.6%/3.7% | steer 105: peak 6.8 deg, truck 0.40 g, wheel 0.35, tyre 0.75
+E fresh tank used up, other tanks full        4240 kg Iz 15373 tongue  445 kg   981 lb 10.5% | damping linear 0.109 Chrono 0.103, 88: 0.188 | meets rule to 94, grows above 134 km/h | left after 3 cycles 105/88: steer 23.0%/3.9%, gust 16.6%/3.6%, passing 18.3%/3.5% | steer 105: peak 7.2 deg, truck 0.41 g, wheel 0.33, tyre 0.77
+U1 10% of the cargo moved to the rear wall    4030 kg Iz 15111 tongue  460 kg  1015 lb 11.4% | damping linear 0.124 Chrono 0.119, 88: 0.202 | meets rule to 97, grows above 139 km/h | left after 3 cycles 105/88: steer 15.4%/2.9%, gust 12.0%/2.7%, passing 10.7%/2.6% | steer 105: peak 6.7 deg, truck 0.39 g, wheel 0.34, tyre 0.75
+U2 all cargo at the rear wall                 4030 kg Iz 16795 tongue  323 kg   713 lb 8.0% | damping linear 0.001 Chrono -0.012, 88: 0.084 | meets rule to 76, grows above 105 km/h | left after 3 cycles 105/88: steer 171.2%/51.6%, gust 348.2%/31.4%, passing 148.1%/31.7% | steer 105: peak 24.6 deg, truck 0.72 g, wheel 0.00, tyre 1.00
+U3 all cargo at the front wall                4030 kg Iz 16304 tongue  623 kg  1373 lb 15.5% | damping linear 0.194 Chrono 0.201, 88: 0.267 | meets rule to 115, grows above 167 km/h | left after 3 cycles 105/88: steer 2.5%/0.6%, gust 2.3%/0.6%, passing 2.2%/0.6% | steer 105: peak 4.8 deg, truck 0.33 g, wheel 0.41, tyre 0.64
+U4 all cargo at the rear, tanks full          4440 kg Iz 17264 tongue  312 kg   689 lb 7.0% | damping linear -0.013 Chrono -0.029, 88: 0.070 | meets rule to 74, grows above 102 km/h | left after 3 cycles 105/88: steer 149.9%/82.4%, gust 406.6%/42.4%, passing 203.1%/40.3% | steer 105: peak 24.2 deg, truck 0.75 g, wheel 0.00, tyre 1.00
+case A in Chrono without roll: damping 0.138, with roll 0.135, linear 0.139. Timestep halved: peak angle changes 0.06%
+water 0.4 m wide, 0.06 m deep, sloshes at 0.93 Hz, 76% moves: left after 3 cycles, travel water 10.5%, half-full tanks 16.0%
+water 0.4 m wide, 0.1 m deep, sloshes at 1.13 Hz, 68% moves: left after 3 cycles, travel water 10.5%, half-full tanks 15.3%
+water 0.4 m wide, 0.15 m deep, sloshes at 1.27 Hz, 57% moves: left after 3 cycles, travel water 10.5%, half-full tanks 15.0%
+water 0.4 m wide, 0.25 m deep, sloshes at 1.37 Hz, 40% moves: left after 3 cycles, travel water 10.6%, half-full tanks 14.7%
+water 0.6 m wide, 0.06 m deep, sloshes at 0.63 Hz, 78% moves: left after 3 cycles, travel water 10.7%, half-full tanks 20.3%
+water 0.6 m wide, 0.1 m deep, sloshes at 0.79 Hz, 74% moves: left after 3 cycles, travel water 10.5%, half-full tanks 17.0%
+water 0.6 m wide, 0.15 m deep, sloshes at 0.92 Hz, 68% moves: left after 3 cycles, travel water 10.5%, half-full tanks 15.8%
+water 0.6 m wide, 0.25 m deep, sloshes at 1.06 Hz, 54% moves: left after 3 cycles, travel water 10.5%, half-full tanks 15.1%
+water 0.8 m wide, 0.06 m deep, sloshes at 0.48 Hz, 80% moves: left after 3 cycles, travel water 9.7%, half-full tanks 40.8%
+water 0.8 m wide, 0.1 m deep, sloshes at 0.60 Hz, 77% moves: left after 3 cycles, travel water 10.7%, half-full tanks 21.5%
+water 0.8 m wide, 0.15 m deep, sloshes at 0.72 Hz, 73% moves: left after 3 cycles, travel water 10.6%, half-full tanks 17.8%
+water 0.8 m wide, 0.25 m deep, sloshes at 0.86 Hz, 62% moves: left after 3 cycles, travel water 10.5%, half-full tanks 16.1%
+water 1.2 m wide, 0.06 m deep, sloshes at 0.32 Hz, 80% moves: left after 3 cycles, travel water 15.3%, half-full tanks 23.7%
+water 1.2 m wide, 0.1 m deep, sloshes at 0.41 Hz, 79% moves: left after 3 cycles, travel water 11.8%, half-full tanks 47.7%
+water 1.2 m wide, 0.15 m deep, sloshes at 0.49 Hz, 77% moves: left after 3 cycles, travel water 11.1%, half-full tanks 35.3%
+water 1.2 m wide, 0.25 m deep, sloshes at 0.61 Hz, 71% moves: left after 3 cycles, travel water 10.7%, half-full tanks 20.5%
+water 1.6 m wide, 0.06 m deep, sloshes at 0.24 Hz, 81% moves: left after 3 cycles, travel water 14.1%, half-full tanks 17.0%
+water 1.6 m wide, 0.1 m deep, sloshes at 0.31 Hz, 80% moves: left after 3 cycles, travel water 13.2%, half-full tanks 20.0%
+water 1.6 m wide, 0.15 m deep, sloshes at 0.37 Hz, 79% moves: left after 3 cycles, travel water 19.7%, half-full tanks 36.2%
+water 1.6 m wide, 0.25 m deep, sloshes at 0.47 Hz, 75% moves: left after 3 cycles, travel water 8.9%, half-full tanks 41.3%
+body 2.42 m wide, A travel water, cargo in place               left 105/88 9.0%/1.9%, lowest wheel load 0.32
+body 2.42 m wide, B empty: no water, no cargo                  left 105/88 11.5%/2.3%, lowest wheel load 0.30
+body 2.42 m wide, C all tanks full, cargo in place             left 105/88 14.3%/2.7%, lowest wheel load 0.32
+body 2.42 m wide, E fresh tank used up, other tanks full       left 105/88 19.8%/3.5%, lowest wheel load 0.29
+body 2.42 m wide, U1 10% of the cargo moved to the rear wall   left 105/88 13.3%/2.6%, lowest wheel load 0.30
+body 2.42 m wide, U2 all cargo at the rear wall                left 105/88 105.2%/47.2%, lowest wheel load 0.00
+body 2.42 m wide, U3 all cargo at the front wall               left 105/88 2.1%/0.5%, lowest wheel load 0.37
+body 2.42 m wide, U4 all cargo at the rear, tanks full         left 105/88 nan%/74.6%, lowest wheel load 0.00
+spread A travel water, cargo in place               105 km/h 5/50/95%: 0.050 0.145 0.241 meets 42% grows 0% | 88 km/h 5/50/95%: 0.132 0.223 0.312 meets 89% grows 0%
+spread B empty: no water, no cargo                  105 km/h 5/50/95%: 0.047 0.139 0.232 meets 38% grows 0% | 88 km/h 5/50/95%: 0.127 0.216 0.303 meets 86% grows 0%
+spread C all tanks full, cargo in place             105 km/h 5/50/95%: 0.034 0.129 0.225 meets 33% grows 1% | 88 km/h 5/50/95%: 0.116 0.208 0.298 meets 81% grows 0%
+spread E fresh tank used up, other tanks full       105 km/h 5/50/95%: 0.025 0.119 0.213 meets 27% grows 1% | 88 km/h 5/50/95%: 0.107 0.197 0.287 meets 77% grows 0%
+spread U1 10% of the cargo moved to the rear wall   105 km/h 5/50/95%: 0.038 0.132 0.227 meets 34% grows 0% | 88 km/h 5/50/95%: 0.120 0.210 0.299 meets 83% grows 0%
+spread U2 all cargo at the rear wall                105 km/h 5/50/95%: -0.067 0.022 0.107 meets 0% grows 35% | 88 km/h 5/50/95%: 0.018 0.104 0.188 meets 16% grows 2%
+spread U3 all cargo at the front wall               105 km/h 5/50/95%: 0.090 0.192 0.290 meets 72% grows 0% | 88 km/h 5/50/95%: 0.169 0.267 0.362 meets 98% grows 0%
+spread U4 all cargo at the rear, tanks full         105 km/h 5/50/95%: -0.081 0.009 0.094 meets 0% grows 43% | 88 km/h 5/50/95%: 0.006 0.092 0.176 meets 11% grows 4%
+spread longer tongue, A                             105 km/h 5/50/95%: 0.093 0.188 0.285 meets 71% grows 0% | 88 km/h 5/50/95%: 0.176 0.269 0.360 meets 99% grows 0%
+spread longer tongue, B                             105 km/h 5/50/95%: 0.088 0.180 0.274 meets 67% grows 0% | 88 km/h 5/50/95%: 0.170 0.260 0.349 meets 98% grows 0%
+spread longer tongue, C                             105 km/h 5/50/95%: 0.078 0.173 0.270 meets 62% grows 0% | 88 km/h 5/50/95%: 0.162 0.254 0.346 meets 96% grows 0%
+spread longer tongue, E                             105 km/h 5/50/95%: 0.068 0.163 0.257 meets 54% grows 0% | 88 km/h 5/50/95%: 0.152 0.243 0.333 meets 94% grows 0%
+spread longer tongue, U1                            105 km/h 5/50/95%: 0.081 0.175 0.270 meets 63% grows 0% | 88 km/h 5/50/95%: 0.164 0.255 0.345 meets 96% grows 0%
+spread longer tongue, U2                            105 km/h 5/50/95%: -0.025 0.064 0.149 meets 4% grows 12% | 88 km/h 5/50/95%: 0.062 0.147 0.231 meets 43% grows 0%
+spread longer tongue, U3                            105 km/h 5/50/95%: 0.136 0.238 0.334 meets 91% grows 0% | 88 km/h 5/50/95%: 0.216 0.315 0.410 meets 100% grows 0%
+spread longer tongue, U4                            105 km/h 5/50/95%: -0.038 0.052 0.136 meets 2% grows 18% | 88 km/h 5/50/95%: 0.050 0.136 0.220 meets 36% grows 0%
+what matters most in A: {'trailer tyre': 0.71, 'truck tyre': -0.09, 'trailer yaw inertia': -0.57, 'hitch overhang': -0.05, 'wheelbase': 0.05, 'truck mass': 0.11, 'wind centre': 0.33}
+tongue 0.3 m longer, axle 5.65 m, A travel water, cargo in place               1051 lb 11.8% left after lane change 105/88 3.5%/0.7%
+tongue 0.3 m longer, axle 5.65 m, B empty: no water, no cargo                  972 lb 12.0% left after lane change 105/88 4.6%/1.0%
+tongue 0.3 m longer, axle 5.65 m, C all tanks full, cargo in place             1032 lb 10.5% left after lane change 105/88 5.3%/1.1%
+tongue 0.3 m longer, axle 5.65 m, E fresh tank used up, other tanks full       990 lb 10.6% left after lane change 105/88 7.1%/1.4%
+tongue 0.3 m longer, axle 5.65 m, U1 10% of the cargo moved to the rear wall   1019 lb 11.4% left after lane change 105/88 5.1%/1.0%
+tongue 0.3 m longer, axle 5.65 m, U2 all cargo at the rear wall                735 lb 8.2% left after lane change 105/88 189.7%/15.0%
+tongue 0.3 m longer, axle 5.65 m, U3 all cargo at the front wall               1357 lb 15.2% left after lane change 105/88 0.8%/0.2%
+tongue 0.3 m longer, axle 5.65 m, U4 all cargo at the rear, tanks full         716 lb 7.3% left after lane change 105/88 193.3%/20.2%
+tongue gate 11%, baseline       reached with 57 kg at the rear wall: left 105/88 24.1%/4.1%, meets the rule to 94 km/h
+tongue gate 10%, baseline       reached with 129 kg at the rear wall: left 105/88 85.8%/9.0%, meets the rule to 87 km/h
+tongue gate 11%, longer tongue  reached with 61 kg at the rear wall: left 105/88 7.9%/1.5%, meets the rule to 104 km/h
+tongue gate 10%, longer tongue  reached with 137 kg at the rear wall: left 105/88 22.1%/3.6%, meets the rule to 95 km/h
+truck slows alone at 0/0.1/0.2/0.3 g, baseline, 105 km/h, A travel water, cargo in place               0.139 0.108 0.074 0.037
+truck slows alone at 0/0.1/0.2/0.3 g, baseline, 88 km/h, A travel water, cargo in place               0.216 0.193 0.168 0.139
+truck slows alone at 0/0.1/0.2/0.3 g, baseline, 105 km/h, B empty: no water, no cargo                  0.130 0.102 0.072 0.039
+truck slows alone at 0/0.1/0.2/0.3 g, baseline, 88 km/h, B empty: no water, no cargo                  0.208 0.187 0.164 0.139
+truck slows alone at 0/0.1/0.2/0.3 g, baseline, 105 km/h, C all tanks full, cargo in place             0.120 0.085 0.047 0.005
+truck slows alone at 0/0.1/0.2/0.3 g, baseline, 88 km/h, C all tanks full, cargo in place             0.200 0.173 0.144 0.110
+truck slows alone at 0/0.1/0.2/0.3 g, baseline, 105 km/h, E fresh tank used up, other tanks full       0.109 0.076 0.039 -0.000
+truck slows alone at 0/0.1/0.2/0.3 g, baseline, 88 km/h, E fresh tank used up, other tanks full       0.188 0.163 0.135 0.104
+truck slows alone at 0/0.1/0.2/0.3 g, baseline, 105 km/h, U1 10% of the cargo moved to the rear wall   0.124 0.093 0.059 0.022
+truck slows alone at 0/0.1/0.2/0.3 g, baseline, 88 km/h, U1 10% of the cargo moved to the rear wall   0.202 0.179 0.153 0.124
+truck slows alone at 0/0.1/0.2/0.3 g, baseline, 105 km/h, U2 all cargo at the rear wall                0.001 -0.031 -0.066 -0.104
+truck slows alone at 0/0.1/0.2/0.3 g, baseline, 88 km/h, U2 all cargo at the rear wall                0.084 0.059 0.030 -0.001
+truck slows alone at 0/0.1/0.2/0.3 g, baseline, 105 km/h, U3 all cargo at the front wall               0.194 0.167 0.136 0.103
+truck slows alone at 0/0.1/0.2/0.3 g, baseline, 88 km/h, U3 all cargo at the front wall               0.267 0.248 0.226 0.200
+truck slows alone at 0/0.1/0.2/0.3 g, baseline, 105 km/h, U4 all cargo at the rear, tanks full         -0.013 -0.050 -0.090 -0.133
+truck slows alone at 0/0.1/0.2/0.3 g, baseline, 88 km/h, U4 all cargo at the rear, tanks full         0.070 0.041 0.009 -0.027
+truck slows alone at 0/0.1/0.2/0.3 g, longer tongue, 105 km/h, A travel water, cargo in place               0.187 0.154 0.119 0.080
+truck slows alone at 0/0.1/0.2/0.3 g, longer tongue, 88 km/h, A travel water, cargo in place               0.266 0.242 0.215 0.185
+truck slows alone at 0/0.1/0.2/0.3 g, longer tongue, 105 km/h, B empty: no water, no cargo                  0.176 0.147 0.115 0.081
+truck slows alone at 0/0.1/0.2/0.3 g, longer tongue, 88 km/h, B empty: no water, no cargo                  0.255 0.234 0.210 0.184
+truck slows alone at 0/0.1/0.2/0.3 g, longer tongue, 105 km/h, C all tanks full, cargo in place             0.170 0.133 0.092 0.049
+truck slows alone at 0/0.1/0.2/0.3 g, longer tongue, 88 km/h, C all tanks full, cargo in place             0.250 0.223 0.192 0.158
+truck slows alone at 0/0.1/0.2/0.3 g, longer tongue, 105 km/h, E fresh tank used up, other tanks full       0.157 0.122 0.084 0.043
+truck slows alone at 0/0.1/0.2/0.3 g, longer tongue, 88 km/h, E fresh tank used up, other tanks full       0.237 0.212 0.182 0.150
+truck slows alone at 0/0.1/0.2/0.3 g, longer tongue, 105 km/h, U1 10% of the cargo moved to the rear wall   0.171 0.139 0.103 0.065
+truck slows alone at 0/0.1/0.2/0.3 g, longer tongue, 88 km/h, U1 10% of the cargo moved to the rear wall   0.251 0.227 0.200 0.170
+truck slows alone at 0/0.1/0.2/0.3 g, longer tongue, 105 km/h, U2 all cargo at the rear wall                0.046 0.013 -0.023 -0.062
+truck slows alone at 0/0.1/0.2/0.3 g, longer tongue, 88 km/h, U2 all cargo at the rear wall                0.130 0.105 0.076 0.045
+truck slows alone at 0/0.1/0.2/0.3 g, longer tongue, 105 km/h, U3 all cargo at the front wall               0.247 0.218 0.185 0.148
+truck slows alone at 0/0.1/0.2/0.3 g, longer tongue, 88 km/h, U3 all cargo at the front wall               0.321 0.301 0.277 0.249
+truck slows alone at 0/0.1/0.2/0.3 g, longer tongue, 105 km/h, U4 all cargo at the rear, tanks full         0.032 -0.005 -0.046 -0.090
+truck slows alone at 0/0.1/0.2/0.3 g, longer tongue, 88 km/h, U4 all cargo at the rear, tanks full         0.118 0.088 0.056 0.020
+design 10.0% axle 5.21 m | A 888 lb 10.0% 0.080 ok to 88 | B 825 lb 10.2% 0.077 ok to 88 | C 844 lb 8.6% 0.056 ok to 84 | E 809 lb 8.7% 0.048 ok to 83 | U1 854 lb 9.6% 0.066 ok to 86 | U2 545 lb 6.1% -0.054 ok to 68 | U3 1220 lb 13.7% 0.138 ok to 100 | U4 501 lb 5.1% -0.075 ok to 66
+design 11.0% axle 5.27 m | A 977 lb 11.0% 0.112 ok to 95 | B 905 lb 11.2% 0.106 ok to 93 | C 944 lb 9.6% 0.092 ok to 91 | E 905 lb 9.7% 0.081 ok to 89 | U1 943 lb 10.6% 0.097 ok to 92 | U2 638 lb 7.2% -0.024 ok to 72 | U3 1305 lb 14.7% 0.168 ok to 108 | U4 605 lb 6.2% -0.041 ok to 70
+design 11.8% axle 5.32 m | A 1048 lb 11.8% 0.139 ok to 101 | B 969 lb 12.0% 0.130 ok to 99 | C 1024 lb 10.5% 0.120 ok to 97 | E 981 lb 10.5% 0.109 ok to 94 | U1 1015 lb 11.4% 0.124 ok to 97 | U2 713 lb 8.0% 0.001 ok to 76 | U3 1373 lb 15.5% 0.194 ok to 115 | U4 689 lb 7.0% -0.013 ok to 74
+design 12.0% axle 5.33 m | A 1066 lb 12.0% 0.145 ok to 102 | B 985 lb 12.2% 0.136 ok to 100 | C 1044 lb 10.7% 0.128 ok to 98 | E 1000 lb 10.7% 0.116 ok to 96 | U1 1033 lb 11.6% 0.130 ok to 99 | U2 731 lb 8.2% 0.008 ok to 77 | U3 1390 lb 15.6% 0.200 ok to 117 | U4 709 lb 7.2% -0.006 ok to 75
+design 13.0% axle 5.40 m | A 1155 lb 13.0% 0.179 ok to 111 | B 1064 lb 13.2% 0.167 ok to 108 | C 1144 lb 11.7% 0.166 ok to 107 | E 1095 lb 11.7% 0.151 ok to 104 | U1 1122 lb 12.6% 0.164 ok to 107 | U2 824 lb 9.3% 0.040 ok to 82 | U3 1475 lb 16.6% 0.233 ok to 127 | U4 814 lb 8.3% 0.029 ok to 80
+design 14.0% axle 5.47 m | A 1244 lb 14.0% 0.216 ok to 120 | B 1144 lb 14.2% 0.200 ok to 116 | C 1244 lb 12.7% 0.205 ok to 117 | E 1191 lb 12.7% 0.189 ok to 113 | U1 1211 lb 13.6% 0.199 ok to 116 | U2 917 lb 10.3% 0.072 ok to 88 | U3 1560 lb 17.6% 0.268 ok to 137 | U4 918 lb 9.4% 0.065 ok to 87
+lever as designed                          meets the rule up to km/h: A 101 B 99 C 97 E 94 U1 97 U2 76 U3 115 U4 74
+lever tongue 0.3 m longer                  meets the rule up to km/h: A 112 B 110 C 108 E 105 U1 108 U2 83 U3 130 U4 81
+lever tyres 25% stiffer                    meets the rule up to km/h: A 115 B 113 C 110 E 107 U1 111 U2 85 U3 134 U4 82
+lever both                                 meets the rule up to km/h: A 129 B 126 C 124 E 120 U1 124 U2 93 U3 153 U4 91
+lever 13% tongue                           meets the rule up to km/h: A 111 B 108 C 107 E 104 U1 107 U2 82 U3 127 U4 80
+tanks centred 2.20 m: tongue empty 10.4% travel 11.8% full 15.8%
+tanks centred 5.33 m: tongue empty 11.9% travel 11.8% full 10.5%
+tanks centred 7.40 m: tongue empty 12.8% travel 11.8% full 7.0%
+room: {'per_cm': 0.0019, 'rear_kg_11': 57.1794, 'rear_kg_10': 128.6536, 'all_cargo_10': 6.2295, 'heaviest_lb_at_1100': 9322.0339}
