@@ -1,0 +1,26 @@
+{
+ "kg": {
+  "rail": 120.2,
+  "tongue leg": 50.2,
+  "slide plate": 6.6,
+  "outrigger": 11.2,
+  "cross-member": 41.3,
+  "battery beam": 7.4,
+  "battery sling": 6.0
+ },
+ "metal": 242.5,
+ "centre_x": 4344,
+ "lowest": 312,
+ "clashes": {
+  "frame in itself": [],
+  "frame and house": [],
+  "axles as planned: running gear and house": [],
+  "axles as planned: running gear and frame": [],
+  "planned, wheels 100 mm up: running gear and house": [],
+  "planned, wheels 100 mm up: running gear and frame": [],
+  "axles forward, wheels up: running gear and house": [],
+  "axles forward, wheels up: running gear and frame": [],
+  "axles back, wheels up: running gear and house": [],
+  "axles back, wheels up: running gear and frame": []
+ }
+}

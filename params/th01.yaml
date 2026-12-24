@@ -3,10 +3,10 @@
 # Every entry needs: value, unit, owner, label. Optional: min, max, basis.
 # Labels: MEASURED SIMULATED CALCULATED SOURCED ASSUMED.
 # Check with:  python params/check_params.py
-# Revision 4 adds the floor plan (DEC-013). Revision 3 combined the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
+# Revision 5 puts in the sized chassis (DEC-015). Revision 4 added the floor plan (DEC-013). Revision 3 combined the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
 # To rerun a study on it, set the environment variable TH01_PARAMS to that file.
 
-meta: {project: TH-01, revision: 4, units: mm_kg_s, stage: Concept, date: 2026-12-24}
+meta: {project: TH-01, revision: 5, units: mm_kg_s, stage: Concept, date: 2026-12-24}
 
 limits:
   loaded_mass:      {value: 4536, unit: kg, max: 4536, owner: chief, label: SOURCED, basis: owner decision (10000 lb)}
@@ -33,7 +33,7 @@ shell:
   joint_allowance:  {value: 0.20, unit: "-", owner: building_physics, label: ASSUMED}
 
 layout:                           # chosen floor plan, DEC-013. Every box is in layout/layouts.yaml; these are the places other parts must meet
-  axle_x:           {value: 5680, unit: mm, owner: chassis, label: CALCULATED, basis: "axle centre behind the ball at 11.8% tongue load, layout/check_layout.py; mount adjustable 100 mm forward and 200 mm back"}
+  axle_x:           {value: 5640, unit: mm, owner: chassis, label: CALCULATED, basis: "axle centre behind the ball at 11.8% tongue load with the sized chassis, layout/check_layout.py; mount adjustable 60 mm forward and 240 mm back, the same places as before"}
   floor_above_road: {value: 837, unit: mm, owner: chassis, label: ASSUMED, basis: "finished floor; underside of the floor at 700 mm"}
   bath_length:      {value: 936, unit: mm, owner: water, label: ASSUMED, basis: "clear, at the front"}
   bed_length_x:     {value: 1400, unit: mm, owner: industrial_design, label: ASSUMED, basis: "bed across the rear, over the lounge"}
@@ -107,7 +107,7 @@ garden:
       yield_high:   {value: 160, unit: g/day, owner: crop, label: ASSUMED}
 
 mass_budget:
-  chassis:          {value: 630, unit: kg, owner: chassis, label: ASSUMED, basis: "620 kg plus 10 kg for the longer tongue, DEC-012"}
+  chassis:          {value: 676, unit: kg, owner: chassis, label: CALCULATED, basis: "bolted aluminium frame with coupler and jacks 381 kg, axles, brakes and wheels 295 kg, spare wheel in the truck; range 569 to 831; DEC-015"}
   shell:            {value: 956, unit: kg, owner: structures, label: CALCULATED, basis: "expected value at 2,420 mm width, DEC-005"}
   windows_doors:    {value: 280, unit: kg, owner: building_physics, label: ASSUMED}
   battery:          {value: 316, unit: kg, owner: electrical, label: CALCULATED, basis: "six 45.2 kg packs and a 45 kg box, Gate 0"}
