@@ -1,0 +1,60 @@
+5,160 kg, 100 kg over the truck      16% load slid back long bed                        axles 5.68 m,  341 kg slid, pin 826 kg: worst of three, left at 105 / 88 13.6% / 3.1%, inputs varied pass 32% / 84%
+5,160 kg, 100 kg over the truck      16% load slid back short bed                       axles 5.68 m,  341 kg slid, pin 826 kg: worst of three, left at 105 / 88 28.7% / 4.2%
+5,160 kg, 100 kg over the truck      16% load slid back short bed, soft trailer springs axles 5.68 m,  341 kg slid, pin 826 kg: worst of three, left at 105 / 88 41.2% / 6.7%
+5,160 kg, 100 kg over the truck      17% load slid back long bed                        axles 5.68 m,  228 kg slid, pin 877 kg: worst of three, left at 105 / 88 8.1% / 2.1%, inputs varied pass 47% / 93%
+5,160 kg, 100 kg over the truck      17% load slid back short bed                       axles 5.68 m,  228 kg slid, pin 877 kg: worst of three, left at 105 / 88 13.2% / 2.5%
+5,160 kg, 100 kg over the truck      17% load slid back short bed, soft trailer springs axles 5.68 m,  228 kg slid, pin 877 kg: worst of three, left at 105 / 88 18.3% / 4.3%
+5,160 kg, 100 kg over the truck      18% load slid back long bed                        axles 5.68 m,  114 kg slid, pin 929 kg: worst of three, left at 105 / 88 5.2% / 1.0%, inputs varied pass 62% / 96%
+5,160 kg, 100 kg over the truck      18% load slid back short bed                       axles 5.68 m,  114 kg slid, pin 929 kg: worst of three, left at 105 / 88 6.6% / 1.2%
+5,160 kg, 100 kg over the truck      18% load slid back short bed, soft trailer springs axles 5.68 m,  114 kg slid, pin 929 kg: worst of three, left at 105 / 88 9.3% / 2.2%
+5,160 kg, 100 kg over the truck      19% axles set      long bed                        axles 5.68 m,    0 kg slid, pin 980 kg: worst of three, left at 105 / 88 2.6% / 0.6%, inputs varied pass 77% / 99%
+5,160 kg, 100 kg over the truck      19% axles set      short bed                       axles 5.68 m,    0 kg slid, pin 980 kg: worst of three, left at 105 / 88 3.3% / 0.7%
+5,160 kg, 100 kg over the truck      19% axles set      short bed, soft trailer springs axles 5.68 m,    0 kg slid, pin 980 kg: worst of three, left at 105 / 88 4.8% / 1.3%
+5,160 kg, 100 kg over the truck      21% axles set      long bed                        axles 5.84 m,    0 kg slid, pin 1084 kg: worst of three, left at 105 / 88 0.9% / 0.2%, inputs varied pass 93% / 100%
+5,160 kg, 100 kg over the truck      21% axles set      short bed                       axles 5.84 m,    0 kg slid, pin 1084 kg: worst of three, left at 105 / 88 1.0% / 0.2%
+5,160 kg, 100 kg over the truck      21% axles set      short bed, soft trailer springs axles 5.84 m,    0 kg slid, pin 1084 kg: worst of three, left at 105 / 88 1.5% / 0.4%
+5,160 kg, 150 kg over the truck      16% load slid back long bed                        axles 5.62 m,  338 kg slid, pin 826 kg: worst of three, left at 105 / 88 18.2% / 4.0%, inputs varied pass 26% / 76%
+5,160 kg, 150 kg over the truck      16% load slid back short bed                       axles 5.62 m,  338 kg slid, pin 826 kg: worst of three, left at 105 / 88 45.7% / 5.4%
+5,160 kg, 150 kg over the truck      16% load slid back short bed, soft trailer springs axles 5.62 m,  338 kg slid, pin 826 kg: worst of three, left at 105 / 88 68.3% / 8.5%
+5,160 kg, 150 kg over the truck      17% load slid back long bed                        axles 5.62 m,  225 kg slid, pin 877 kg: worst of three, left at 105 / 88 10.4% / 2.6%, inputs varied pass 38% / 88%
+5,160 kg, 150 kg over the truck      17% load slid back short bed                       axles 5.62 m,  225 kg slid, pin 877 kg: worst of three, left at 105 / 88 19.0% / 3.4%
+5,160 kg, 150 kg over the truck      17% load slid back short bed, soft trailer springs axles 5.62 m,  225 kg slid, pin 877 kg: worst of three, left at 105 / 88 26.3% / 5.5%
+5,160 kg, 150 kg over the truck      18% load slid back long bed                        axles 5.62 m,  113 kg slid, pin 929 kg: worst of three, left at 105 / 88 6.6% / 1.4%, inputs varied pass 54% / 94%
+5,160 kg, 150 kg over the truck      18% load slid back short bed                       axles 5.62 m,  113 kg slid, pin 929 kg: worst of three, left at 105 / 88 9.3% / 1.7%
+5,160 kg, 150 kg over the truck      18% load slid back short bed, soft trailer springs axles 5.62 m,  113 kg slid, pin 929 kg: worst of three, left at 105 / 88 12.7% / 2.9%
+5,160 kg, 150 kg over the truck      19% axles set      long bed                        axles 5.62 m,    0 kg slid, pin 980 kg: worst of three, left at 105 / 88 3.5% / 0.8%, inputs varied pass 69% / 98%
+5,160 kg, 150 kg over the truck      19% axles set      short bed                       axles 5.62 m,    0 kg slid, pin 980 kg: worst of three, left at 105 / 88 4.7% / 0.9%
+5,160 kg, 150 kg over the truck      19% axles set      short bed, soft trailer springs axles 5.62 m,    0 kg slid, pin 980 kg: worst of three, left at 105 / 88 6.5% / 1.7%
+5,160 kg, 150 kg over the truck      21% axles set      long bed                        axles 5.78 m,    0 kg slid, pin 1084 kg: worst of three, left at 105 / 88 1.2% / 0.3%, inputs varied pass 90% / 100%
+5,160 kg, 150 kg over the truck      21% axles set      short bed                       axles 5.78 m,    0 kg slid, pin 1084 kg: worst of three, left at 105 / 88 1.4% / 0.3%
+5,160 kg, 150 kg over the truck      21% axles set      short bed, soft trailer springs axles 5.78 m,    0 kg slid, pin 1084 kg: worst of three, left at 105 / 88 2.0% / 0.6%
+cap, 100 kg over, rest on the floor  16% load slid back long bed                        axles 5.76 m,  381 kg slid, pin 907 kg: worst of three, left at 105 / 88 9.6% / 2.3%, inputs varied pass 40% / 89%
+cap, 100 kg over, rest on the floor  16% load slid back short bed                       axles 5.76 m,  381 kg slid, pin 907 kg: worst of three, left at 105 / 88 17.4% / 2.9%
+cap, 100 kg over, rest on the floor  16% load slid back short bed, soft trailer springs axles 5.76 m,  381 kg slid, pin 907 kg: worst of three, left at 105 / 88 24.1% / 4.8%
+cap, 100 kg over, rest on the floor  17% load slid back long bed                        axles 5.76 m,  254 kg slid, pin 964 kg: worst of three, left at 105 / 88 5.8% / 1.4%, inputs varied pass 57% / 95%
+cap, 100 kg over, rest on the floor  17% load slid back short bed                       axles 5.76 m,  254 kg slid, pin 964 kg: worst of three, left at 105 / 88 8.3% / 1.7%
+cap, 100 kg over, rest on the floor  17% load slid back short bed, soft trailer springs axles 5.76 m,  254 kg slid, pin 964 kg: worst of three, left at 105 / 88 11.4% / 2.9%
+cap, 100 kg over, rest on the floor  18% load slid back long bed                        axles 5.76 m,  127 kg slid, pin 1021 kg: worst of three, left at 105 / 88 3.5% / 0.7%, inputs varied pass 72% / 98%
+cap, 100 kg over, rest on the floor  18% load slid back short bed                       axles 5.76 m,  127 kg slid, pin 1021 kg: worst of three, left at 105 / 88 4.3% / 0.8%
+cap, 100 kg over, rest on the floor  18% load slid back short bed, soft trailer springs axles 5.76 m,  127 kg slid, pin 1021 kg: worst of three, left at 105 / 88 6.0% / 1.4%
+cap, 100 kg over, rest on the floor  19% axles set      long bed                        axles 5.76 m,    0 kg slid, pin 1077 kg: worst of three, left at 105 / 88 1.7% / 0.4%, inputs varied pass 86% / 100%
+cap, 100 kg over, rest on the floor  19% axles set      short bed                       axles 5.76 m,    0 kg slid, pin 1077 kg: worst of three, left at 105 / 88 2.0% / 0.4%
+cap, 100 kg over, rest on the floor  19% axles set      short bed, soft trailer springs axles 5.76 m,    0 kg slid, pin 1077 kg: worst of three, left at 105 / 88 2.9% / 0.8%
+cap, 100 kg over, rest on the floor  21% axles set      long bed                        axles 5.92 m,    0 kg slid, pin 1191 kg: worst of three, left at 105 / 88 0.5% / 0.1%, inputs varied pass 97% / 100%
+cap, 100 kg over, rest on the floor  21% axles set      short bed                       axles 5.92 m,    0 kg slid, pin 1191 kg: worst of three, left at 105 / 88 0.5% / 0.1%
+cap, 100 kg over, rest on the floor  21% axles set      short bed, soft trailer springs axles 5.92 m,    0 kg slid, pin 1191 kg: worst of three, left at 105 / 88 0.8% / 0.2%
+cap, added load over deck and floor  16% load slid back long bed                        axles 5.59 m,  369 kg slid, pin 907 kg: worst of three, left at 105 / 88 24.2% / 4.9%, inputs varied pass 22% / 67%
+cap, added load over deck and floor  16% load slid back short bed                       axles 5.59 m,  369 kg slid, pin 907 kg: worst of three, left at 105 / 88 77.1% / 6.9%
+cap, added load over deck and floor  16% load slid back short bed, soft trailer springs axles 5.59 m,  369 kg slid, pin 907 kg: worst of three, left at 105 / 88 GROWS / 10.4%
+cap, added load over deck and floor  17% load slid back long bed                        axles 5.59 m,  246 kg slid, pin 964 kg: worst of three, left at 105 / 88 13.1% / 3.2%, inputs varied pass 32% / 81%
+cap, added load over deck and floor  17% load slid back short bed                       axles 5.59 m,  246 kg slid, pin 964 kg: worst of three, left at 105 / 88 26.2% / 4.2%
+cap, added load over deck and floor  17% load slid back short bed, soft trailer springs axles 5.59 m,  246 kg slid, pin 964 kg: worst of three, left at 105 / 88 36.1% / 6.6%
+cap, added load over deck and floor  18% load slid back long bed                        axles 5.59 m,  123 kg slid, pin 1021 kg: worst of three, left at 105 / 88 7.7% / 1.6%, inputs varied pass 46% / 91%
+cap, added load over deck and floor  18% load slid back short bed                       axles 5.59 m,  123 kg slid, pin 1021 kg: worst of three, left at 105 / 88 11.8% / 2.5%
+cap, added load over deck and floor  18% load slid back short bed, soft trailer springs axles 5.59 m,  123 kg slid, pin 1021 kg: worst of three, left at 105 / 88 15.9% / 4.1%
+cap, added load over deck and floor  19% axles set      long bed                        axles 5.59 m,    0 kg slid, pin 1077 kg: worst of three, left at 105 / 88 4.1% / 1.0%, inputs varied pass 63% / 96%
+cap, added load over deck and floor  19% axles set      short bed                       axles 5.59 m,    0 kg slid, pin 1077 kg: worst of three, left at 105 / 88 5.9% / 1.1%
+cap, added load over deck and floor  19% axles set      short bed, soft trailer springs axles 5.59 m,    0 kg slid, pin 1077 kg: worst of three, left at 105 / 88 7.9% / 2.0%
+cap, added load over deck and floor  21% axles set      long bed                        axles 5.75 m,    0 kg slid, pin 1191 kg: worst of three, left at 105 / 88 1.4% / 0.3%, inputs varied pass 87% / 100%
+cap, added load over deck and floor  21% axles set      short bed                       axles 5.75 m,    0 kg slid, pin 1191 kg: worst of three, left at 105 / 88 1.6% / 0.3%
+cap, added load over deck and floor  21% axles set      short bed, soft trailer springs axles 5.75 m,    0 kg slid, pin 1191 kg: worst of three, left at 105 / 88 2.3% / 0.7%

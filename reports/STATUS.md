@@ -7,7 +7,7 @@
 - **Chosen at concept level (DEC-020):** a gooseneck with the bed area over the truck, 8.6 m overall. Likely 5,160 kg (11,376 lb), 9.0% under the new limit, **57 kg short of the 10% rule**, about 170 kg with the drafts for food and power.
 - **Truck:** any truck rated for it; needs 3,100 lb payload, 22,000 lb combined and an 8 ft bed. An electric pickup is no longer a condition.
 - **Way back:** a bumper-pull with an 8.0 m body, 428 kg lighter, less steady.
-- **Hitch load:** 19% planned, never under 17%, 18% before 105 km/h is allowed (provisional, sway study).
+- **Hitch load:** 19% planned, never under 17%, 88 km/h at most, at most 100 kg of loose things over the truck. 105 km/h is not supported (`reports/gate-1/gooseneck-sway.md`).
 - **Unproven:** brakes that cannot lock, the neck corner, twist and side bending, braking in a turn, legs, way out of the raised part, every weight.
 - **Next:** cut weight, interior layout, sway study, 3D frame model of the neck, then CAD. `params/th01.yaml` revision 10 holds the gooseneck's weights and outer places, at concept level. The places inside still wait for DEC-022. The studies below describe the 10,000 lb bumper-pull; its numbers are frozen in `reports/gate-1/params-bumper-pull.yaml`, which `load_bumper_pull()` reads.
 - **Files:** `reports/gate-1/gooseneck.md`, `decisions/DEC-020.md`, `sim/gooseneck/`, `tests/test_gooseneck.py`.
@@ -22,6 +22,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Limit 12,500 lb (5,670 kg) with everything aboard (DEC-019). Likely 5,160 kg on the gooseneck: 9.0% margin, 57 kg short of the 10% rule.** The food and electrical drafts would make that about 170 kg. No frame has been checked in detail for this weight (`chassis.design_mass` is still the old frame's 4,536 kg). Nothing has been weighed.
 - **No safe second way out of the raised bed is known yet** (SYS-011).
 - Axles about 5.83 m behind the pin for 19% on the hitch, 980 kg. Set them after weighing.
+- Hot water needs 2.2 kWh/day, 1.3 more than the moisture and crop results below assume. `garden/crop_optimizer.py` reads the live file, so its next run will show less harvest.
 - Food at most about 660 g/day in the best months with the garden vented, 650 with its water kept, against 800. More shelves do not close the gap while the water is kept; more solar power would be needed. Over a year 454 to 592 g/day if the plants' water is kept, 463 to 619 if not.
 - *Old trailer:* daylight passes in the model with a wide margin. Humidity passes only with steam extraction and if the interior stores moisture as assumed.
 - Winter power falls short in Minneapolis and Seattle, by up to about 10 kWh/day with the heat that extraction takes. A cooling failure in summer is dangerous, and a heating failure in deep cold freezes the house. A diesel backup heater under the floor is chosen (DEC-017), not bought or tested.
@@ -38,19 +39,29 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Next
 
-1. Take weight out (DEC-028), check the gooseneck in detail, find the second way out, then food and power within what is left. The eight conditions are in `reports/gate-1/closing.md`.
+1. Take weight out (DEC-028), check the gooseneck in detail, find the second way out, then food and power within what is left. The nine conditions are in `reports/gate-1/closing.md`.
 2. Chassis: size the axle tube, the flexible hanger and the neck again for the gooseneck, in simulation.
 3. Confirm the backup heater's listing. Choose foam and fire barrier for the battery box: 34 mm is there for both. The shell study must let the floor carry the frame's sideways shear.
 4. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
 
 ## New weight limit and Gate 1 close-out (job 6, 2026-12-24)
 
-- **Result:** go, with conditions; the 10% weight test is not met. 54 requirements (18 top-level, 36 safety and legal), each with a pass limit, proof and owner. 37 hazards, all open, each tied to a requirement. 3 requirements are met on paper, 7 partly, 11 are not met.
+- **Result:** go, with conditions; the 10% weight test is not met. 57 requirements (18 top-level, 39 safety and legal), each with a pass limit, proof and owner. 44 hazards, all open, each tied to a requirement. 3 requirements are met on paper, 7 partly, 14 are not met.
 - **Law above 10,000 lb:** no federal commercial licence for private trips, but some states want a special one (California above 10,000 lb). A rear guard and reflective tape come in, unless the house counts as living quarters. A bumper hitch stops at about 10,000 lb with the present 1,100 lb limit. A gooseneck needs a heavier truck.
 - **Files:** `reports/gate-1/closing.md`, `decisions/DEC-019.md`, `requirements/`, `safety/`, `reports/gate-1/legal-path.md`, `tests/test_requirements.py`.
 - **Checked:** by a separate reviewer, 15 findings, acted on. The corrections were tested, not reviewed again.
 - **Unproven:** many pass limits are the team's first choice. State licence rules come from summaries. The published NFPA 1192 is unread.
-- **Old results** below this section were made for the 10,000 lb limit and stay as the record of their time.
+- **Old results** about the trailer, layout and climate below were made for the 10,000 lb limit and stay as the record of their time.
+
+## Water system, concept (2026-12-24)
+
+- **Result (DEC-023):** pump and pressure tank, 15 L heater held at 60 °C, holding tanks, and an open drop through air wherever drinking water meets other water. A test fails if a pipe on the drawing joins the two. Parts fit the present 156 kg. Pipe routes and tank places wait for the new layout.
+- **Shower:** 12 L each. The loop that reuses one person's own water is a later module, locked off until germ tests pass.
+- **Tanks:** keep 200 L, about 3 days. 300 L gives 4.7 days for 25 kg more on the road and 125 kg parked: leave room for it.
+- **Shared numbers, entered in revision 10:** `hot_water` 0.9 to 2.2 kWh/day; 20 L a week of old nutrient water.
+- **Not met or not shown:** draining the whole house in one action, automatic flushing of every tap, any leak shut within 60 seconds (SYS-009), full emptying before frost, clean water in the loop.
+- **Files:** `reports/gate-1/water-system.md`, `water/`, `sim/water/`, `tests/test_water.py`.
+- **Checked:** by a separate reviewer, 13 findings, acted on or stated; the corrections were not reviewed again. No physical test.
 
 ## Backup heater and extraction (2026-12-24)
 
@@ -143,3 +154,11 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Full-size dosing machine (owner's choice):** place it over the axles. In the combined numbers it passes the sway test at 105 km/h with 2.5% of the swing left.
 - **Unproven:** every place, tyre and truck value is assumed. With them varied, 105 km/h does not hold reliably.
 - **Next:** the owner accepted 8.6 m overall length, and `overall_length` and `body_front_x` are set; choose a coupler and lights that fit in the 100 mm left; tyre data; repeat with the real layout.
+
+## Gooseneck sway (2026-12-24, supports DEC-020)
+
+- **Result:** with 19% of the weight planned on the hitch, the 8.6 m gooseneck passes the sway test at 88 km/h, also at 12,500 lb. 17% is a sound lowest share at 88 km/h if at most 100 kg travels over the truck and spare weight stays on the lower floor. 105 km/h is not supported.
+- **Files:** `reports/gate-1/gooseneck-sway.md`, `sim/towing/gooseneck.yaml`, `gooseneck.py`, `gooseneck_gate.py`, `tests/test_gooseneck_sway.py`.
+- **Checked:** two hand models, the old bumper-pull numbers, and a separate reviewer with a model of their own; 7 findings, acted on and tested, not reviewed again.
+- **Unproven:** tyre stiffness, trailer springs, truck and places are assumed. Locked wheels in a turn swing the house out or fold the pair, so brakes need their own study.
+- **Next:** repeat with the real layout and CAD masses. `params/th01.yaml` was not touched.

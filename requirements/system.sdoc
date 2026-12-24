@@ -137,10 +137,10 @@ STATUS: Draft
 OWNER_ROLE: Water
 TITLE: Leaks
 STATEMENT: Any leak above 0.5 L/min shall be detected and isolated within 60 seconds.
-PASS_LIMIT: A leak of 0.5 L/min is opened at the farthest point of each pressurised pipe zone, ten times each, also with the server off and with power lost. Every time the flow has stopped 60 seconds later.
+PASS_LIMIT: A leak of 0.5 L/min is opened at the farthest point of each pressurised pipe zone, ten times each: with all taps shut, with a tap running, with the server off and with power lost. Every time the flow has stopped 60 seconds later. Every tap has a switch, so that a leak is told from a tap in use. Every tank, heater, drain joint and nutrient loop stands over a pan with a sensor that shuts the valves and sounds within 60 seconds of 0.5 L reaching it.
 PROOF: Test on the pipe mock-up, then in the house.
 BASIS: SOURCED, owner's brief. Number of runs ASSUMED.
-STANDING: Not studied.
+STANDING: Not met. With all taps shut 0.5 L/min is stopped in about 38 seconds by sum of timers (CALCULATED, DEC-023). While a tap runs the time is not known, and a leak at the drinking tank or before the main valve cannot be shut off by itself.
 
 [REQUIREMENT]
 UID: SYS-010

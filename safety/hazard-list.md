@@ -1,11 +1,11 @@
 # Hazard list
 
-Reviewed at the end of Gate 1, 2026-12-24. **All 37 are open.** None may be closed without evidence and, where marked, a licensed or certified person. Harm runs from 1 to 5 and is ASSUMED: 5 can kill several people, 4 can kill or maim one, 3 needs a doctor. Every hazard has at least one requirement with a pass limit in `requirements/safety-and-legal.sdoc`; `tests/test_requirements.py` checks that. No hazard with harm 4 or 5 may be open when preliminary design closes (Gate 3).
+Reviewed at the end of Gate 1, 2026-12-24. **All 44 are open.** None may be closed without evidence and, where marked, a licensed or certified person. Harm runs from 1 to 5 and is ASSUMED: 5 can kill several people, 4 can kill or maim one, 3 needs a doctor. Every hazard has at least one requirement with a pass limit in `requirements/safety-and-legal.sdoc`; `tests/test_requirements.py` checks that. No hazard with harm 4 or 5 may be open when preliminary design closes (Gate 3).
 
 | ID | Hazard | Who is hurt | Harm | First control | Requirement | Needs a professional |
 | --- | --- | --- | --- | --- | --- | --- |
 | HZ-01 | Lithium battery fire or gas | Occupants | 5 | Listed cells, sealed bay vented outside, fire barrier, automatic disconnect | SAF-01, SAF-02 | Yes, electrical and fire |
-| HZ-02 | Trailer sway, brake or hitch failure. House wheels that lock in a turn swing it out in about 2 seconds (simulated, provisional) | Road users | 5 | Sway model, brakes on every wheel that cannot lock, breakaway system, 88 km/h limit on a placard and in the cab | SAF-03, SAF-04, SAF-06 | Yes, trailer engineer |
+| HZ-02 | Trailer sway, brake or hitch failure. House wheels that lock in a gentle turn swing it out by 17 degrees on a dry road and 30 to 37 on a wet one (simulated) | Road users | 5 | Sway model, brakes on every wheel that cannot lock, breakaway system, 88 km/h limit on a placard and in the cab | SAF-03, SAF-04, SAF-06 | Yes, trailer engineer |
 | HZ-03 | Panel, glass or cargo comes loose on the road | Road users | 5 | Two independent latches, position sensors | SAF-08 | Yes, structural |
 | HZ-04 | Electric shock from battery, solar or shore power | Occupants, builders | 4 | Protection devices, bonding, rapid shutdown | SAF-09 | Yes, electrician |
 | HZ-05 | Smoke or fire with one blocked exit | Occupants | 5 | Two exits that open without power | SAF-10 | Yes, fire |
@@ -26,7 +26,7 @@ Reviewed at the end of Gate 1, 2026-12-24. **All 37 are open.** None may be clos
 | HZ-20 | Lightning and power surges | Occupants | 4 | Bonding, surge protection | SAF-09 | Yes, electrician |
 | HZ-21 | Microbes or metals in water caught by the drying coils | Occupants | 3 | Coated coils, filter, ultraviolet light, never left standing, lab tests, never to a drinking tap | SAF-13 | Yes, water specialist |
 | HZ-22 | Garden damper stuck open in frost, freezing pipes and plants | Occupants | 2 | Outdoor temperature lock, freeze alarm | SAF-22 | No |
-| HZ-23 | Battery under the floor beside and partly under the way from bed to door, power bay in the middle of the house, one way out of the bathroom (DEC-014) | Occupants | 5 | Fire barrier, vents away from both exits, heating, drip barrier, cooktop at the far end of the kitchen, window ladder for the 1.84 m drop | SAF-01, SAF-10 | Yes, fire and electrical |
+| HZ-23 | Battery under the floor beside and partly under the way from bed to door, power bay in the middle of the house, one way out of the bathroom (DEC-014) | Occupants | 5 | Fire barrier, vents away from both exits, heating, drip barrier, cooktop at the far end of the kitchen, window ladder for the 1.84 m drop | SAF-01, SAF-10, SAF-35 | Yes, fire and electrical |
 | HZ-24 | Stack of ground panels blocks the aisle, or shifts on the road | Occupants, road users | 4 | Straps with two fixings, outside storage when parked | SAF-08 | Yes, structural |
 | HZ-25 | Hitch overloaded by water or cargo at the front, or too light to tow steadily | Road users | 5 | Departure check blocks above the hitch rating as well as below the lowest stable share | SAF-05 | Yes, trailer engineer |
 | HZ-26 | Heating lost in deep cold: with the mini-split down in a Minneapolis January, rooms average about 9 °C and fall to about -5 °C by model; with all power lost -2 and -18 °C | Occupants, water system, plants | 4 | Diesel backup heater with its own battery (DEC-017), freeze alarm, drain-down plan for tanks and pipes | SAF-22 | Yes, heating |
@@ -41,5 +41,12 @@ Reviewed at the end of Gate 1, 2026-12-24. **All 37 are open.** None may be clos
 | HZ-35 | House rolls over in a hard turn, a swerve or a side wind. The gooseneck tips at about 0.62 g in a rigid sum, less on real springs | Road users | 5 | Low balance point, wind and speed limit for towing, tipping sum for every frame | SAF-30 | Yes, trailer engineer |
 | HZ-36 | Tyre bursts, bearing seizes or a wheel comes off on the road | Road users | 5 | Pressure and hub temperature sensors, stability control, torque check | SAF-31 | Yes, trailer engineer |
 | HZ-37 | Coupler opens or breaks and the house comes loose | Road users | 5 | Two rated chains, breakaway brakes, locked coupler | SAF-32, SAF-04 | Yes, trailer engineer |
+| HZ-38 | Mains-voltage heater in the shower loop beside a wet person | Occupants | 5 | Heater outside the wet area, earthed, own ground-fault breaker | SAF-09 | Yes, electrician |
+| HZ-39 | Germs in shower water that is used again | Occupants | 4 | Loop locked off until tests pass, full drain after each person | SAF-33 | Yes, water specialist |
+| HZ-40 | Scalding from the shower loop when little water flows past its heater | Occupants | 3 | Flow switch and a 45 °C cut-out, both without software | SAF-18 | Yes, plumber |
+| HZ-41 | Water heater switched on empty after a frost drain: burnt element, fire | Occupants | 4 | Heater blocked until full | SAF-34 | Yes, plumber |
+| HZ-42 | Heated water with no room to expand: burst pipe or heater | Occupants | 4 | Pressure tank, relief valve at 4 bar | SAF-34 | Yes, plumber |
+| HZ-43 | 200 L from a cracked tank reaches floor, battery or power bay | Occupants | 4 | Pan with a drain that keeps up, sensor | SAF-35 | Yes, plumber and electrical |
+| HZ-44 | Ice from drained water near the steps or a way out | Occupants, bystanders | 3 | Drain outlet away from steps and exits | SAF-22 | No |
 
-HZ-29 to HZ-37 are new. HZ-31, HZ-34 and HZ-35 were known from earlier studies but were missing from this list. The independent review found HZ-35 to HZ-37 missing.
+HZ-29 to HZ-44 are new. HZ-38 to HZ-44 come from the water study (DEC-023). HZ-31, HZ-34 and HZ-35 were known from earlier studies but were missing from this list. The independent review found HZ-35 to HZ-37 missing.

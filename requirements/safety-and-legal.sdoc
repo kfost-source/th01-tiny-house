@@ -81,7 +81,7 @@ STATEMENT: The house shall stop swinging by itself after a lane change, a gust o
 PASS_LIMIT: At 105 km/h, in every loading the departure check lets through, with 10% of the cargo in the wrong place, after each of the three disturbances and with stability control switched off: 5% or less of the first swing is left after three cycles.
 PROOF: VT-05, then a road test by a specialist.
 BASIS: SOURCED, owner's brief for speed and loading. The 5% is the project's reading of 'dies out'.
-STANDING: Partly met in simulation, provisional while the sway study is in review. At 105 km/h 1.5 to 1.7% is left with 19% on the hitch. With 18% it passes, except with the reserve weight on the raised part, 6.2%. With 17% it fails, up to 6.6%. At 88 km/h all pass. Until the review and a checked frame: 88 km/h limit on a placard at the coupler and a speed warning in the cab.
+STANDING: Not met: 105 km/h is not supported. With 19% on the hitch 4.8% is left in the worst truck tried, with 18% up to 9.3%. At 88 km/h 19% leaves 1.3% and 17% leaves 4.3%, if no more than 100 kg rides over the truck and spare weight stays on the lower floor (SIMULATED, reports/gate-1/gooseneck-sway.md). So: 88 km/h limit on a placard at the coupler and a speed warning in the cab.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001
@@ -96,7 +96,7 @@ STATEMENT: The trailer shall brake on every wheel and stop by itself if it break
 PASS_LIMIT: Brakes on every wheel. Truck and house at full weight stop from 32 km/h (20 mph) within 12.2 m (40 ft). In a full stop from 88 km/h in a 0.18 g turn no house wheel locks and the house stays in its lane. When the breakaway cable is pulled all brakes act at once and hold for 15 minutes or more, from their own battery.
 PROOF: Calculation, then a brake test.
 BASIS: SOURCED, 49 CFR 393.42, 393.43 and 393.52. Those rules bind commercial vehicles; used here as the design limit. The turn case ASSUMED.
-STANDING: Not studied. By the sway study (provisional) locked house wheels in a gentle turn swing the house out in about 2 seconds.
+STANDING: Not studied. In the sway model wheels that keep rolling are fine, but locked house wheels in a gentle turn swing the house out by 17 degrees on a dry road and 30 to 37 on a wet one.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001
@@ -108,9 +108,9 @@ OWNER_ROLE: Chassis and towing
 HAZARDS: HZ-15, HZ-25, HZ-29
 TITLE: Departure check
 STATEMENT: The departure check shall refuse to release the house when weight, hitch load, tanks or latches are wrong.
-PASS_LIMIT: It blocks when the total is over the lower of 12,500 lb and the rated weight of the frame in use, when an axle, tyre or hitch load is over its rating, when the hitch carries less than 17% or more than 21% of the weight, planned at 19%; between 17 and 18% it releases at 88 km/h at most, when any tank is above its travel level, when a latch or panel is open, or when a sensor is lost. All of twenty planted errors are caught. Weight error 2% or less and hitch load error 5% or less, and each error is counted against the house: at 12,500 lb it blocks from 12,250 lb shown.
+PASS_LIMIT: It blocks when the total is over the lower of 12,500 lb and the rated weight of the frame in use, when an axle, tyre or hitch load is over its rating, when the hitch carries less than 17% or more than 21% of the weight, planned at 19%, when more than 100 kg of loose things ride over the truck, when any tank is above its travel level, when a latch or panel is open, or when a sensor is lost. All of twenty planted errors are caught. Weight error 2% or less and hitch load error 5% or less, and each error is counted against the house: at 12,500 lb it blocks from 12,250 lb shown.
 PROOF: VT-01, VT-20, VT-16, then a check against a certified scale.
-BASIS: Hitch shares SIMULATED, provisional, DEC-020; the brief's 11 to 12% was for a bumper hitch. Errors and number of tests ASSUMED.
+BASIS: Hitch shares and the 100 kg SIMULATED, reports/gate-1/gooseneck-sway.md; the brief's 11 to 12% was for a bumper hitch. Errors and number of tests ASSUMED.
 STANDING: Not designed.
 RELATIONS:
 - TYPE: Parent
@@ -165,10 +165,10 @@ RELATIONS:
 UID: SAF-09
 STATUS: Draft
 OWNER_ROLE: Electrical power
-HAZARDS: HZ-04, HZ-20
+HAZARDS: HZ-04, HZ-20, HZ-38
 TITLE: No electric shock
 STATEMENT: Touching any part of the house shall be safe with one electrical fault present.
-PASS_LIMIT: Every metal part bonded with 0.1 ohm or less to the common ground. Ground-fault protection trips at 6 mA or less on every outlet. Within 30 seconds of the emergency switch solar wires carry 30 V or less inside the house and 80 V or less at the panels. Arc-fault protection on every indoor branch and on the solar strings. Surge protection on solar, shore and antenna lines. Shore power cannot be joined wrongly.
+PASS_LIMIT: Every metal part bonded with 0.1 ohm or less to the common ground. Ground-fault protection trips at 6 mA or less on every outlet. Within 30 seconds of the emergency switch solar wires carry 30 V or less inside the house and 80 V or less at the panels. Arc-fault protection on every indoor branch and on the solar strings. The heater of the loop shower stands outside the wet area, is earthed and has its own ground-fault breaker. Surge protection on solar, shore and antenna lines. Shore power cannot be joined wrongly.
 PROOF: Design review and inspection by a licensed electrician, then measurement.
 BASIS: ASSUMED from common practice and memory of NFPA 70, which is UNREAD. Arc-fault protection SOURCED, owner's brief.
 STANDING: Not designed.
@@ -203,7 +203,7 @@ STATEMENT: Nutrients, greywater, sewage and caught water shall not be able to re
 PASS_LIMIT: An air gap of 25 mm or more, and twice the pipe bore, at every place where drinking water meets another system. Dye at ten times working strength in each other system, with pressure lost: none at any tap after 24 hours. An accredited laboratory finds no coliform bacteria in 100 mL.
 PROOF: VT-17, drawing review by a licensed plumber, then dye and laboratory tests.
 BASIS: ASSUMED.
-STANDING: Not designed.
+STANDING: Partly met: every place is drawn as an open drop of 25 mm and a test checks the drawing (DEC-023). Blocked overflows and stuck valves were judged at a desk only.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -218,7 +218,7 @@ STATEMENT: Hot water, cold water, tanks and the shower loop shall not grow Legio
 PASS_LIMIT: Stored hot water at 60 °C or more. Drinking water in tank and cold pipes at 25 °C or less; after 24 hours above that it is flushed or disinfected before use, by an alarm that needs no server. No dead pipe longer than 1 m. Automatic flush after 3 days without use. Loop water is not kept from one shower to the next. Laboratory finds less than 1 colony per mL after a 14-day idle trial.
 PROOF: Drawing review, then laboratory tests by a water specialist.
 BASIS: ASSUMED.
-STANDING: Not designed.
+STANDING: Not met: with hand taps nothing flushes by itself (DEC-023). The rest is concept: heater held at 60 °C, short branches, warning when the tank passes 25 °C.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -302,13 +302,13 @@ RELATIONS:
 UID: SAF-18
 STATUS: Draft
 OWNER_ROLE: Water
-HAZARDS: HZ-11
+HAZARDS: HZ-11, HZ-40
 TITLE: No scalding
 STATEMENT: No tap or shower shall give water hot enough to scald.
-PASS_LIMIT: 49 °C or less at shower and basin at every setting, and within 5 seconds of losing the cold water, with the server off.
+PASS_LIMIT: 49 °C or less at shower and basin at every setting, and within 5 seconds of losing the cold water, with the server off. The loop shower heater stops without software when the flow falls below 4 L/min, and at 45 °C by a cut-out that a person must reset.
 PROOF: Test with a fast thermometer.
 BASIS: ASSUMED.
-STANDING: Not designed.
+STANDING: Not designed beyond the concept: valve types chosen (ASSE 1016 and 1070), but many need more pressure than the 1.0 to 1.8 bar here.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -363,13 +363,13 @@ RELATIONS:
 UID: SAF-22
 STATUS: Draft
 OWNER_ROLE: Climate
-HAZARDS: HZ-22, HZ-26
+HAZARDS: HZ-22, HZ-26, HZ-44
 TITLE: Cold with the power lost
 STATEMENT: In deep cold with all power lost, people shall stay warm and pipes whole long enough to act.
-PASS_LIMIT: Minneapolis, coldest hour on record of 2023 to 2025 (-34 °C): backup heater holds 18 °C or more in the room and above 0 °C at every water part for 18 hours. Alarm at 4 °C. One person drains all water in 10 minutes or less, and nothing cracks at -15 °C after that. The garden damper shuts by itself below 2 °C outdoors and when power is lost.
+PASS_LIMIT: Minneapolis, coldest hour on record of 2023 to 2025 (-34 °C): backup heater holds 18 °C or more in the room and above 0 °C at every water part for 18 hours. Alarm at 4 °C. One person drains all water in 10 minutes or less, and nothing cracks at -15 °C after that. Drained water leaves 2 m or more from the steps and ways out. The garden damper shuts by itself below 2 °C outdoors and when power is lost.
 PROOF: VT-13, then a cold test.
 BASIS: Heater figures from DEC-017, the -15 °C from the owner's brief. Times ASSUMED.
-STANDING: Not met: tanks and battery under the floor still freeze if all power is lost.
+STANDING: Not met: a bare pipe freezes in about 9 minutes at -18 °C with no heat, only the drinking pipes drain by themselves in the concept, and tanks and battery under the floor have no protection (DEC-023).
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -523,6 +523,53 @@ STANDING: Not designed.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001
+
+[REQUIREMENT]
+UID: SAF-33
+STATUS: Draft
+OWNER_ROLE: Water
+HAZARDS: HZ-39
+TITLE: Loop shower is clean
+STATEMENT: Nobody shall shower in someone else's water or in water that carries germs.
+PASS_LIMIT: Locked off by hardware until this passes. After each shower 0.1 L or less stays in the loop. In 20 showers in a row by different people, first water at the hand shower: E. coli and Pseudomonas aeruginosa not found in 100 mL, Legionella below 1 colony per mL.
+PROOF: Test rig, then laboratory tests by a water specialist.
+BASIS: ASSUMED.
+STANDING: Not designed beyond the concept. How much water stays behind is not known, and soap weakens the ultraviolet light (DEC-023).
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-34
+STATUS: Draft
+OWNER_ROLE: Water
+HAZARDS: HZ-41, HZ-42
+TITLE: Water heater cannot burst or burn dry
+STATEMENT: The water heater shall not heat an empty tank or build up pressure.
+PASS_LIMIT: With the tank empty or half full the heater gets no power, ten out of ten times, with the server off. Heating from 8 to 65 °C with every tap shut raises the pressure to 3.5 bar or less. A relief valve opens at 4 bar into a drain that can be seen.
+PROOF: Bench test.
+BASIS: Pressures CALCULATED in DEC-023. Number of tests ASSUMED.
+STANDING: Not designed beyond the concept: 5 L pressure tank, 3.0 bar by sum.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-35
+STATUS: Draft
+OWNER_ROLE: Water
+HAZARDS: HZ-43, HZ-23
+TITLE: Cracked tank
+STATEMENT: A cracked drinking tank shall not flood the house or reach the battery and the power bay.
+PASS_LIMIT: 200 L let out through a 25 mm hole: the pan and its drain carry it outdoors, no water stands on the floor, and none reaches the battery box or the power bay. An alarm sounds within 60 seconds.
+PROOF: Calculation, then a test in the mock-up.
+BASIS: ASSUMED. Volume from DEC-023.
+STANDING: Not designed.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+- TYPE: Parent
+  VALUE: SYS-009
 
 [REQUIREMENT]
 UID: LEG-01
