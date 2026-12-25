@@ -8,7 +8,7 @@
 
 **Not met or not shown:**
 
-- **SYS-009, any leak shut in 60 seconds:** not met for a hidden leak in the same zone as a running tap, which runs until the limit of 25 litres or 5 minutes for one draw, nor for the drinking tank itself, which nothing can shut off.
+- **SYS-009, any leak shut in 60 seconds:** not met for a hidden leak in the same zone as a running tap, which runs until the limit of 25 litres or 5 minutes for one draw, 283 seconds and 13.3 L at worst, nor for the drinking tank itself, which nothing can shut off.
 - **SYS-003, 72 hours without sun:** met in Energy saver at 8 °C outdoors on average, also with a battery aged to 80%: rooms stay at 15 °C or more, the battery ends at 27% (aged 35%, because the strict saver starts earlier). **Not met at -20 °C:** the 5 L of diesel is gone, and rooms fall under 5 °C after 64 hours. In a heat spell up to 41 °C outdoors rooms reach 34.7 °C, so people must leave.
 - **SAF-21, heat with nobody there:** not met when a smoke alarm sticks on. The room unit stays off, only a message goes out.
 - **Hot water lamp:** a tank thermometer stuck at 61 °C lights "clean" however cold the tank is. The lamp must not be relied on until there is a second probe, or a check that the reading falls when the heater is off.

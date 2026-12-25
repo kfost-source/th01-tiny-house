@@ -63,7 +63,7 @@ OWNER_ROLE: Electrical power
 HAZARDS: HZ-01, HZ-51, HZ-52, HZ-57
 TITLE: Battery protects itself
 STATEMENT: The battery shall refuse to charge when frozen and disconnect on a fault, without the home server.
-PASS_LIMIT: No charging with any cell below 0 °C. Over-voltage, under-voltage, over-current, over-temperature and short circuit each open the disconnect within the pack maker's own limit, ten out of ten times, with the server off. Without software: no source charges a half whose cells are below 3 °C, measured by a sensor that is not the battery's own, and when packs switch off in full sun the bus voltage stays below the lowest rating of anything on it. Two separate cut-outs in line, a heat fuse the second, guard frost charging and every warmer of battery, tanks and pipes.
+PASS_LIMIT: No charging with any cell below 0 °C. Over-voltage, under-voltage, over-current, over-temperature and short circuit each open the disconnect within the pack maker's own limit, ten out of ten times, with the server off. Without software: no source charges a half whose cells are below 3 °C, measured by a sensor that is not the battery's own, and when packs switch off in full sun the bus voltage stays below the lowest rating of anything on it. Two separate cut-outs in line, a heat fuse the second, guard frost charging and every warmer of battery, tanks and pipes. The 3 °C sensor sits on the coldest cell and is compared with a second one. At 50 °C outdoors in full sun no cell passes 45 °C and neither half switches off.
 PROOF: VT-16, supplier data, then fault injection.
 BASIS: ASSUMED.
 STANDING: Not studied.
@@ -78,7 +78,7 @@ OWNER_ROLE: Chassis and towing
 HAZARDS: HZ-02
 TITLE: Stable on the road
 STATEMENT: The house shall stop swinging by itself after a lane change, a gust or a passing truck.
-PASS_LIMIT: At 88 km/h (55 mph), the highest towing speed, in every loading the departure check lets through, with 10% of the cargo in the wrong place, after each of the three disturbances and with stability control switched off: 5% or less of the first swing is left after three cycles. The limit stands on a label at the coupler, on the rear and in the cab, and in the manual, and a warning sounds in the cab above it.
+PASS_LIMIT: At 88 km/h (55 mph), the highest towing speed, in every loading the departure check lets through, with 10% of the cargo in the wrong place, after each of the three disturbances and with stability control switched off: 5% or less of the first swing is left after three cycles. The limit stands on a label at the coupler, on the rear and in the cab, and in the manual, and a warning sounds in the cab above it, at true road speed. As a reserve for a driver who goes faster, at 105 km/h the swing still dies out: 30% or less is left after three cycles.
 PROOF: VT-05, then a road test by a specialist.
 BASIS: Speed SOURCED, owner's decision of 2026-12-24 (DEC-030), was 105 km/h. Loading SOURCED, owner's brief. The 5% is the project's reading of 'dies out'.
 STANDING: Partly met, in the model: at 88 km/h 19% leaves 1.3% and 17% leaves 4.3%; later runs, still in review, ask for 18% or more. This holds if no more than 100 kg rides over the truck and spare weight stays on the lower floor (SIMULATED, reports/gate-1/gooseneck-sway.md). No label, warning or road test yet, and the trailer may still change. Faster is not supported: at 105 km/h many cases fail.
@@ -105,10 +105,10 @@ RELATIONS:
 UID: SAF-05
 STATUS: Draft
 OWNER_ROLE: Chassis and towing
-HAZARDS: HZ-15, HZ-25, HZ-29
+HAZARDS: HZ-15, HZ-25, HZ-29, HZ-64
 TITLE: Departure check
 STATEMENT: The departure check shall refuse to release the house when weight, hitch load, tanks or latches are wrong.
-PASS_LIMIT: It blocks when the total is over the lower of 12,500 lb and the rated weight of the frame in use, when an axle, tyre or hitch load is over its rating, when the hitch carries less than 18% or more than 21% of the weight, planned at 19%, when more than 100 kg rides over the truck beyond shell and frame, bed, bedding and lining included, by a weighed list, when the waste tank is not empty (5 L or less), when any other tank is above its travel level, when a latch or panel is open, or when a sensor is lost. All of twenty planted errors are caught. Weight error 2% or less and hitch load error 2% or less, each counted against the house: it blocks from 12,250 lb shown, and lets through a shown hitch share of about 18.7 to 20.2%.
+PASS_LIMIT: It blocks when the total is over the lower of 12,500 lb and the rated weight of the frame in use, when an axle, tyre or hitch load is over its rating, when the hitch carries less than 18% or more than 21% of the weight, planned at the middle of what is let through, about 19.5%, when more than 100 kg rides over the truck beyond shell and frame, bed, bedding and lining included, by a weighed list, when the waste tank holds more than 5 L, when any other tank is above its travel level, when a latch, panel, vent or screen is open, when an anchor, chock, jack, ladder, hose or shore lead is still attached, or when a sensor is lost. A trip to empty a full waste tank is let through only when its weight is counted and every limit still holds. All of twenty planted errors are caught. Weight error 2% or less and hitch load error 2% or less, each counted against the house: it blocks from 12,250 lb shown, and lets through a shown hitch share of about 18.7 to 20.2%.
 PROOF: VT-01, VT-20, VT-16, then a check against a certified scale.
 BASIS: Hitch shares and the 100 kg SIMULATED, reports/gate-1/gooseneck-sway.md; the brief's 11 to 12% was for a bumper hitch. Errors and number of tests ASSUMED.
 STANDING: Not designed.
@@ -168,10 +168,10 @@ OWNER_ROLE: Electrical power
 HAZARDS: HZ-04, HZ-20, HZ-38, HZ-47, HZ-50, HZ-59
 TITLE: No electric shock
 STATEMENT: Touching any part of the house shall be safe with one electrical fault present.
-PASS_LIMIT: Every metal part bonded with 0.1 ohm or less to the common ground. Ground-fault protection trips at 6 mA or less on every outlet. Within 30 seconds of the emergency switch solar wires carry 30 V or less inside the house and 80 V or less at the panels. Arc-fault protection on every indoor branch and on the solar strings; for the strings a listing to UL 1699B is shown, or a licensed electrician accepts the design in writing, before anything is built. The solar controllers are rated in writing for 55 °C. A separate earth-fault device stays off after a trip until a person resets it. The red stop switch and the earth-fault device open both the plus and the minus wire in each half of the solar wiring. After one earth fault, no metal a person can touch stays above 30 V against either battery pole. The heater of the loop shower stands outside the wet area, is earthed and has its own ground-fault breaker. Plugs of the ground panels cannot be touched live, opening the cover of their inlet cuts both poles, and a wet, damaged lead trips the earth-fault device in a test. Surge protection on solar, shore and antenna lines. Shore power cannot be joined wrongly.
+PASS_LIMIT: Every metal part bonded with 0.1 ohm or less to the common ground. Ground-fault protection trips at 6 mA or less on every outlet. Within 30 seconds of the emergency switch solar wires carry 30 V or less inside the house and 80 V or less at the panels. Arc-fault protection on every indoor branch and on the solar strings; for the strings a listing to UL 1699B is shown, or a licensed electrician accepts the design in writing and names the measures that replace it, before anything is built. The solar controllers are rated in writing for 55 °C. A separate earth-fault device stays off after a trip until a person resets it. The red stop switch and the earth-fault device open both the plus and the minus wire in each half of the solar wiring. After any one earth fault, the voltage between two metal parts a person can touch at once, and between such a part and the ground, is 30 V DC or less, or the source is cut off within the time a licensed electrician sets in writing. Live battery and solar poles cannot be touched with covers shut. The heater of the loop shower stands outside the wet area, is earthed and has its own ground-fault breaker. Plugs of the ground panels cannot be touched live, opening the cover of their inlet cuts both poles, and the earth-fault device trips at a leakage current and in a time that protect a person, 30 mA DC or less as working value, tested with a resistor from solar plus to earth and with a wet, damaged lead. A fault from minus to earth is found by an insulation test before each start, which blocks solar. If no such device exists, no ground panels are used. Surge protection on solar, shore and antenna lines. Shore power cannot be joined wrongly.
 PROOF: Design review and inspection by a licensed electrician, then measurement.
-BASIS: ASSUMED from common practice and memory of NFPA 70, which is UNREAD. Arc-fault protection SOURCED, owner's brief.
-STANDING: Not designed. No listing to UL 1699B, and no listed ground-fault device, has been found for the solar controllers. MidNite Classic 150 is preferred, not final: the 55 °C rating, the earth-fault device, the contactors and the arc listing are all open (DEC-024).
+BASIS: ASSUMED from common practice and memory of NFPA 70, which is UNREAD. Arc-fault protection SOURCED, owner's brief. The 30 V and 30 mA are working values from memory, for the electrician to set.
+STANDING: Not met on published data: the preferred solar controller is stated for 40 °C by its maker, 50 °C by a dealer, not 55 °C. No listing to UL 1699B, and no listed ground-fault device, has been found for the solar controllers. MidNite Classic 150 is preferred, not final: the 55 °C rating, the earth-fault device, the contactors and the arc listing are all open (DEC-024).
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -215,10 +215,10 @@ OWNER_ROLE: Water
 HAZARDS: HZ-07
 TITLE: No Legionella
 STATEMENT: Hot water, cold water, tanks and the shower loop shall not grow Legionella.
-PASS_LIMIT: Stored hot water at 60 °C or more. Drinking water in tank and cold pipes at 25 °C or less; after 24 hours above that an alarm that needs no server asks to empty and refill it before use. No dead pipe longer than 1 m. Automatic flush after 3 days without use. Loop water is not kept from one shower to the next. Laboratory finds less than 1 colony per mL after a 14-day idle trial. The hot tank has a thermometer with a warning, and after any time below 55 °C it is heated to 60 °C before water is drawn, saving modes included.
+PASS_LIMIT: Hot tank set to 60 °C or more. Drinking water in tank and cold pipes at 25 °C or less; after 24 hours above that an alarm that needs no server asks to refill it. It is never emptied during a heat warning or before a refill is at hand; until then no showering or spraying from it, and it is drunk only after the ultraviolet lamp, or from bottles. No dead pipe longer than 1 m. Automatic flush after 3 days without use. Loop water is not kept from one shower to the next. Laboratory finds less than 1 colony per mL after a 14-day idle trial. The hot tank has a thermometer with a warning, and when its coldest point stays below 55 °C for more than 2 hours, all of it is held at 60 °C or more for 60 minutes, or at 70 °C for 5, before any hot water is used at any tap, the kitchen included: a valve that needs no server keeps the hot side shut until then, saving modes included. A normal second shower does not set this off. Water at the taps stays within SAF-18 all the while. After dirt, salt or a frost drain, tank and pipes are disinfected by a written method without chlorine, and until then no button, the one-litre button included, gives that water.
 PROOF: Drawing review, then laboratory tests by a water specialist.
-BASIS: ASSUMED.
-STANDING: Not met: with hand taps nothing flushes by itself (DEC-023). The rest is concept: heater held at 60 °C, short branches, warning when the tank passes 25 °C.
+BASIS: ASSUMED. The 2 hours and the holding times are for a water specialist to confirm.
+STANDING: Not met: with hand taps nothing flushes by itself (DEC-023), and drinking water does not stay at 25 °C or less in a Phoenix summer (SIMULATED, climate study). The rest is concept: heater held at 60 °C, short branches, warning when the tank passes 25 °C.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -242,12 +242,12 @@ RELATIONS:
 UID: SAF-14
 STATUS: Draft
 OWNER_ROLE: Climate
-HAZARDS: HZ-08, HZ-53
+HAZARDS: HZ-08, HZ-53, HZ-62, HZ-66
 TITLE: Air to breathe at night
 STATEMENT: People asleep shall have enough fresh air, also with one fan stopped.
-PASS_LIMIT: Two people asleep, doors and windows shut, eight hours: carbon dioxide at the pillow 1,500 ppm or less; with one fan stopped 2,500 ppm or less and an alarm at 2,000. The two fans have separate supplies. No power mode, the strictest included, switches both fans off, and a stopped fan sounds an alarm. The bed space gets 10 L/s of fresh air or more at all times, also below -30 °C while the heat exchanger defrosts, by a small supply fan of its own. The bed space has a curtain, or a door with a fixed gap of 100 cm² or more, never a tight door. A carbon dioxide alarm at every bed runs on its own battery, and it and the stopped-fan alarm wake people: 75 dBA or more at the pillow. One person opens a fresh-air vent by hand, without power, in 60 seconds or less. The carbon dioxide alarm, at 2,000 ppm, and a sounder for 'house power is off' work without software and without house power.
+PASS_LIMIT: Two people asleep, doors and windows shut, eight hours: carbon dioxide at the pillow 1,500 ppm or less; with any one fan stopped 7.5 L/s or more reach the bed without anyone's help, and 1,800 ppm or less. Alarm at 2,000. The two fans have separate supplies. No power mode, the strictest included, switches both fans off, and a stopped fan sounds an alarm. Fans stop only on smoke or battery gas, and an alarm then wakes people. The bed space gets 10 L/s of fresh air or more in normal running, also below -30 °C while the heat exchanger defrosts, by a small supply fan of its own, at 16 °C or more at the pillow. The bed space has a curtain, or a door with a fixed gap of 100 cm² or more, never a tight door. A closed bed space means the curtain only: gap and carbon dioxide alarm stay in force. A carbon dioxide alarm at every bed runs on its own battery, and it and the stopped-fan alarm wake people: 75 dBA or more at the pillow. One person opens a fresh-air vent by hand, without power, in 60 seconds or less. That vent and all air intakes are 3 m or more from the heater exhaust and the battery vent, clear of 0.5 m of snow, screened, and the vent shows whether it is open; the emergency card says when to shut it. Smoke inside the house: everybody leaves at once and SAF-45 says who may go back; nobody airs or waits. Only for smoke outdoors, such as a wildfire some way off: people get ready at once and leave while the way is clear. The intakes may be shut by hand meanwhile, 60 minutes at most. If the carbon dioxide alarm sounds and leaving is not yet safe, a bed window is opened wide on the side away from the smoke and stays open until the meter reads below 1,500 ppm, again and again if needed; the hand vent alone is too weak for that. People leave as soon as the way is clear. Nobody stays shut in above 5,000 ppm; the alarm shows the number. The carbon dioxide alarm, at 2,000 ppm, and a sounder for 'house power is off' work without software and without house power. A small unit with its own battery shows why the power is off: battery fault, smoke, red switch or empty battery.
 PROOF: VT-16, then measurement.
-BASIS: ASSUMED. Two sleepers give about 0.007 L/s, so 15 L/s adds about 470 ppm to outdoor air and 7.5 L/s about 930 (CALCULATED).
+BASIS: ASSUMED, the 3 m, 0.5 m and 16 °C included. Two sleepers give about 0.007 L/s, so 15 L/s adds about 470 ppm to outdoor air and 7.5 L/s about 930 (CALCULATED).
 STANDING: Partly met, by hand sum with the fans running. With no fan at all two people head for about 6,900 ppm (CALCULATED, provisional, under review), and pass 2,500 ppm after about 1.4 hours and 5,000 after 3.8 to 5.6 (SIMULATED, provisional). So the fans must stay on when power is short. That, the alarms, the supply fan to the bed and the hand vent are not designed. Below -30 °C the heat exchanger may stop for 47 of every 51 minutes to defrost, so it brings almost no fresh air then (SIMULATED, in review). The bed space rule comes from the climate study and is still in review.
 RELATIONS:
 - TYPE: Parent
@@ -260,10 +260,10 @@ OWNER_ROLE: Garden and dosing
 HAZARDS: HZ-09
 TITLE: Acid stays put
 STATEMENT: Nobody shall touch acid by accident, and acid shall never meet chlorine.
-PASS_LIMIT: Tray holds 110% or more of the largest bottle. Bay locked, vented outdoors, dry after the 3 g road test. No chlorine product aboard, by label at the bay and at the sink. A hardware limit stops each dose and each day's total.
+PASS_LIMIT: Tray holds 110% or more of the largest bottle. Bay locked, vented outdoors, dry after the 3 g road test. No chlorine product aboard, by label at the bay and at the sink. Eyes and skin can be rinsed for 15 minutes within 10 seconds' walk of the bay, also in an emergency, after a leak and without power: at 1.5 L/min or more, lukewarm, to both eyes, and no draw limit stops it. A bottle is only for the way there. Until this is shown, no acid is aboard. A hardware limit stops each dose and each day's total.
 PROOF: VT-17, inspection, road shake test, review by a chemical safety specialist.
 BASIS: SOURCED, owner's brief, section 4.8.
-STANDING: Partly met: the machine has a tray, but no hardware limit per day and no road shock case (ICD-01).
+STANDING: Partly met: the tap stops after 5 minutes or 25 L and gives nothing in an emergency, and nothing else is drawn. The 1.5 L/min is from memory. The machine has a tray, but no hardware limit per day and no road shock case (ICD-01).
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -289,11 +289,11 @@ STATUS: Draft
 OWNER_ROLE: Structures
 HAZARDS: HZ-16, HZ-31
 TITLE: Wind when parked
-STATEMENT: The parked house and its ground panels shall withstand a storm. Ground anchors shall be fitted whenever the wind may pass 20 m/s.
-PASS_LIMIT: Empty house with tie-downs, gust of 45 m/s from the side: 1.5 or more against tipping and sliding. Anchors are fitted before the house is left alone or slept in, and always before a forecast gust of 20 m/s (45 mph) or more; the Arrival checklist asks for them and the house warns when the forecast passes that. One person releases every strap by hand, without tools, in 2 minutes or less, also while it is tight, and no strap can let go by itself. Without anchors at 20 m/s: 1.5 or more, lift on the roof included. Ground panels standing open with nobody home: 2.0 or more on every fixing at 45 m/s.
+STATEMENT: The parked house and its ground panels shall withstand a storm. Ground anchors shall be fitted before the wind may pass 15 m/s.
+PASS_LIMIT: Empty house with tie-downs, gust of 45 m/s from any direction: 1.5 or more against tipping and sliding. The everyday anchors are on every night, whenever the house is left alone, on wet or icy ground, and before a forecast gust of 15 m/s (34 mph) or more. Without anchors the house stands only on dry, level, firm ground and only while the forecast gust stays below 15 m/s; otherwise the anchors are set in time, or people leave. With the everyday anchors set people leave at a forecast gust of 22 m/s (49 mph) or a severe thunderstorm, tornado or hurricane watch or warning. The everyday anchors alone give 1.5 or more against tipping and sliding at 22 m/s, house at its lightest, lift on the roof included; the Arrival checklist asks for them and the house warns when the forecast passes that. One person releases every strap by hand, without tools, in 2 minutes or less, also while it is tight, without the strap whipping, and it takes two actions, so that a child or one accidental pull opens none. No strap opens in 10,000 load cycles. Every anchor is pull-tested on the spot to its design load; where it fails, or the ground takes none, the house is not parked there overnight: it moves the same day while the wind is within the towing limit. If it cannot be moved, everybody leaves it and stays out of the reach of its fall. Without anchors at 15 m/s on dry, firm ground: 1.5 or more, lift on the roof included. Ground panels standing open with nobody home: 2.0 or more on every fixing at 45 m/s.
 PROOF: VT-07, design by a structural engineer, pull test of the anchors.
-BASIS: Wind and panel factor SOURCED, owner's brief. 1.5 ASSUMED. The 20 m/s is ASSUMED: tipping starts near 29 m/s, and wind force grows with the square, so 20 m/s leaves about 2.1 before lift on the roof is counted.
-STANDING: Not met: no anchors are designed. By hand sum a 45 m/s side wind pushes with about 90 kNm against 38 from the weight, and tipping starts near 29 m/s, sooner with lift on the roof (CALCULATED, provisional, under review).
+BASIS: Wind and panel factor SOURCED, owner's brief. 1.5 ASSUMED. The 15 m/s is ASSUMED: at its lightest, with lift on the roof, the house tips from about 22 m/s, and wind force grows with the square, so 15 m/s leaves about 2.1. On wet ground it slides from about 17 m/s, which leaves only 1.3, so anchors are always on there.
+STANDING: Not met: no anchors are designed. By hand sum a 45 m/s side wind pushes with about 90 kNm against 38 from the weight, and at its lightest it tips from about 22 m/s and slides from about 17 on wet ground (CALCULATED, shell study, DEC-031, not merged).
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -350,9 +350,9 @@ OWNER_ROLE: Building physics
 HAZARDS: HZ-14, HZ-53, HZ-54, HZ-60, HZ-61
 TITLE: Heat with nobody there
 STATEMENT: When the main cooling fails on a hot day the house shall keep one place cool enough to survive, open and shade itself, and warn people.
-PASS_LIMIT: Cooling and server lost on the hottest July day of each study city, Phoenix taken at 50 °C: the sleeping area stays at 35 °C or less for 24 hours by a means that does not need the mini-split, and no other room gets more than 3 °C above the outdoor air. First alarm, siren and message: whenever cooling is lost in the hot season, or any room passes 28 °C, whatever the temperature outside. Second alarm, separate and louder, with its own sensor and battery: any room at 30 °C, everybody leaves now. All glass has screens on the outside that one person closes by hand, without power, in 5 minutes or less. The emergency card says: children, older or ill people, pregnant women and pets leave at the first alarm; everyone leaves when cooling is not back in 30 minutes or at the second alarm, whichever is first. All of this also holds after any one other failure, a false alarm, a broken wire or a wrongly set mode knob included.
+PASS_LIMIT: Cooling and server lost on the hottest July day of each study city, Phoenix taken at 50 °C: the sleeping area stays at 35 °C or less, and at a wet-bulb temperature of 26 °C or less, for 24 hours by a means that does not need the mini-split. First alarm, siren and message: whenever cooling is lost with 25 °C or more forecast, or any room passes 28 °C, whatever the temperature outside. Second alarm, separate and louder, with its own sensor and battery: any room at 30 °C, everybody leaves now. All glass has screens on the outside that one person closes by hand, without power, in 5 minutes or less. The emergency card says: children, older or ill people, pregnant women and pets leave at the first alarm; everyone leaves when cooling is not back in 30 minutes or at the second alarm, whichever is first. Rooms are the living and sleeping zones, not the closed garden. Any one failure in the failure analysis, a false alarm, a broken wire or a wrongly set mode knob included, leaves cooling or this second means working. If the second means is what failed, the house says so before the next hot day.
 PROOF: VT-23 with the failure added, then a test.
-BASIS: ASSUMED. Hottest hour in three years of weather-model data: 47.5 °C in Phoenix. The 50 °C leaves 2.5 °C for a worse day and is about the city's record, from memory. The 30 minutes is the project's own choice, not a medical rule. In the hard case (cooling lost at noon, shades open, house at 28 °C) rooms pass 30 °C after about 15 minutes in both Phoenix and Atlanta, and 32 °C after about 35 minutes in Phoenix and 45 in Atlanta (SIMULATED, climate study, in review).
+BASIS: ASSUMED. Hottest hour in three years of weather-model data: 47.5 °C in Phoenix. The 50 °C leaves 2.5 °C for a worse day and is the city's record, 122 °F on 26 June 1990 (SOURCED, National Weather Service, read in a search summary), so nothing is left above the record. The wet-bulb limit is for a medical source to confirm; without one, 35 °C in damp air can kill. The 30 minutes is the project's own choice, not a medical rule. In the hard case (cooling lost at noon, shades open, house at 28 °C) rooms pass 30 °C after about 15 minutes in both Phoenix and Atlanta, and 32 °C after about 35 minutes in Phoenix and 45 in Atlanta (SIMULATED, climate study, in review).
 STANDING: Not met: 41 to 49 °C by model with all cooling lost. Two climate units are now chosen (DEC-029), so one failure leaves one running, but in the hard case in Phoenix the rooms still reach 32 °C with it. No outside screens and no second alarm are designed.
 COMMENT: In Phoenix the outdoor air alone passes 40 °C, so vents and shades are not enough. Until one place is shown to stay cool enough, nobody who cannot leave alone, pets included, may be left in the house when the forecast is above 30 °C.
 RELATIONS:
@@ -366,10 +366,10 @@ OWNER_ROLE: Climate
 HAZARDS: HZ-22, HZ-26, HZ-44, HZ-54, HZ-60
 TITLE: Cold with the power lost
 STATEMENT: In deep cold with all power lost, people shall stay warm and pipes whole long enough to act.
-PASS_LIMIT: Minneapolis at -37 °C: backup heater holds 18 °C or more in the room and above 0 °C at every water part for 18 hours. At least 25 L of diesel, the 5 L tank and two 10 L cans, is aboard from the day hard frost is forecast. It lasts the worst three days of the study cities with no heat recovery, with half as much again to spare. Alarm at 4 °C. One person drains all water in 10 minutes or less, and nothing cracks at -15 °C after that, toilet valve, flush pump and cup included. Drained water leaves 2 m or more from the steps and ways out. The garden damper shuts by itself below 2 °C outdoors and when power is lost. Heat also comes back after any one failure, a false alarm or a broken wire included, shown below -25 °C, where the climate units stop.
+PASS_LIMIT: Minneapolis at -37 °C: backup heater holds 18 °C or more in the room and above 0 °C at every water part, fresh-air heat loss counted, for 24 hours with nobody touching it and 72 hours with refilling, on its own battery and usable fuel, without the truck. At least 25 L of diesel, the 5 L tank and two 10 L cans, is aboard from the day hard frost is forecast. It is 1.5 times or more what those 72 hours use, and its supplier rates it for -40 °C. Alarm at 4 °C. One person drains all water in 10 minutes or less, and after that nothing cracks in 24 hours, at -37 °C outside and under the floor and -20 °C indoors, toilet valve, flush pump and cup included. Drained water leaves 2 m or more from the steps and ways out. The garden damper shuts by itself below 2 °C outdoors and when power is lost. Heat also comes back after any one failure, a broken wire included, but never a burner after a carbon monoxide alarm (SAF-23), and nothing after a smoke, battery gas or refrigerant alarm until, in that same space, two of three sensors of the same kind have read clear for 30 minutes and none is rising. Any one alarm stops them. One faulty sensor gives a fault signal; two faulty, or one faulty with another in alarm, count as an alarm. Where fewer than three are fitted, a person resets. This return is allowed only when a single smoke sensor alarmed. After two or more, or any battery gas or refrigerant alarm, a person resets after the release in SAF-45. At -20 °C or warmer people may stay on the climate units while the battery is above 50%; colder, with the burner out, SYS-006 says when they leave. Without the burner, drinking pipes, heater and pump drain by themselves through valves that open without power before any part reaches 0 °C, shown at -37 °C. Waste, grey and garden water is never let out on the ground: those tanks survive freezing solid, or stay above 0 °C for 24 hours without burner and house power. The reserve water of SAF-43 stays.
 PROOF: VT-13, then a cold test.
-BASIS: Heater figures from DEC-017, the -15 °C from the owner's brief. Times ASSUMED. Coldest hour in three years of weather-model data: -33.7 °C. The -37 °C leaves 3.3 °C for a worse day and is about the city's record of the last 60 years, from memory. Diesel in the worst 72 hours with no heat recovery: 12.9 to 14.0 L (climate study, SIMULATED, in review).
-STANDING: Not met: a bare pipe freezes in about 9 minutes at -18 °C with no heat, only the drinking pipes drain by themselves in the concept, and tanks and battery under the floor have no protection (DEC-023). The heater was sized for -34 °C and a smaller house, and must be sized again. Two cans have no place or weight in the budget yet, about 20 kg.
+BASIS: Heater figures from DEC-017, the owner's brief asks for -15 °C after draining; the colder limits are tighter than the brief, because parts under the floor see the outdoor air. Times ASSUMED. Coldest hour in three years of weather-model data: -33.7 °C. The -37 °C leaves 3.3 °C for a worse day and is about the city's record of the last 60 years, from memory. Diesel in the worst 72 hours with no heat recovery and rooms at 18 °C: 14 L (climate study, SIMULATED, in review): with a shell 15% leakier. The climate study now plans 22 L. At a steady -37 °C 25 L is not enough.
+STANDING: Not met: the heater's own 640 Wh battery lasts 16 to 30 hours, so its 60 W charger is required, and no design feeds it when all house power is lost, and its 5 L tank about 15 hours at -37 °C (CALCULATED). A bare pipe freezes in about 9 minutes at -18 °C with no heat, only the drinking pipes drain by themselves in the concept, and tanks and battery under the floor have no protection (DEC-023). The heater was sized for -34 °C and a smaller house, and must be sized again. A 1 kW electric heater joins the design as a small back-up; it runs from the house battery, so it does not count as a second, independent heat source. Its weight and load are not listed yet. Against the 22 L planned, 25 L is 1.1 times, not the 1.5 asked. Two cans have no place or weight in the budget yet, about 20 kg.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -378,12 +378,12 @@ RELATIONS:
 UID: SAF-23
 STATUS: Draft
 OWNER_ROLE: Climate
-HAZARDS: HZ-27, HZ-28
+HAZARDS: HZ-27, HZ-28, HZ-62, HZ-66
 TITLE: Backup heater and hood do no harm
 STATEMENT: The burner and the stove hood shall not put fumes in the house or start a fire.
-PASS_LIMIT: Smoke and gas tests in wind and snow: carbon monoxide at the pillow 9 ppm or less over 8 hours. The alarm stops the heater within 60 seconds. Nothing that burns gets hotter than 90 °C, no surface that can be touched hotter than 60 °C. No exhaust fan, hood or shower, can run together with the heater, and the hood runs only with a window open. With every allowed set of fans running the house is pulled down by 5 Pa or less against outdoors. A second way to stop the burner lies outside its own electronics, a fuel valve closed by the carbon monoxide alarm and a fuel tap in reach. Each exhaust fan is locked out by hardware while the heater runs.
+PASS_LIMIT: Smoke and gas tests in wind and snow: carbon monoxide at the pillow 9 ppm or less over 8 hours. A low-level sensor shows and logs the level, and at 10 ppm that lasts an hour stops the heater and wakes people, 75 dBA or more at the pillow, and everybody goes out. At 35 ppm it does both within 60 seconds, and the listed alarm stops it too. After any carbon monoxide alarm the burner stays locked out until a person resets it at the heater with the low-level meter below 9 ppm, after the release in SAF-45 and once the cause is repaired. The level can be read from outdoors at the entrance, without house power, and the house is aired from outside: no timer, server or general reset starts it again. Snow of 0.5 m does not block its exhaust. Provisional: the truck engine never runs while the truck is hitched, or within 10 m of any opening, with anyone inside. To leave, everybody gets out first, or the truck is unhitched and stands 10 m or more away with its exhaust pointing away. After an engine has run closer, the house is aired for 10 minutes and the meter reads below 9 ppm before anyone goes in. No generator or other engine runs within 10 m of the house, and openings on that side are shut. No fresh-air intake is on the front wall or under the raised floor, that floor is sealed, and a carbon monoxide alarm hangs at the bed. Bed windows are shut before driving off, and the truck charges the heater's battery only with everybody out. Nothing that burns gets hotter than 90 °C, no surface that can be touched hotter than 60 °C. Hood and shower fan cannot run together with the heater, and the hood runs only with a window open. With every allowed set of fans running the house is pulled down by 5 Pa or less against outdoors. A second way to stop the burner lies outside its own electronics, a fuel valve closed by any of two carbon monoxide alarms in different places or the low-level meter, and a guarded stop outdoors at the entrance. Hood and shower fan are locked out by hardware while the heater runs. The balanced fresh-air fans and the small fans of mushrooms, battery and power bay may run, and count in the 5 Pa test with the heater on.
 PROOF: Drawing review by a heating professional, then tests.
-BASIS: ASSUMED.
+BASIS: ASSUMED. Listed alarms may take an hour or more at 70 ppm, so the 35 ppm needs a sensor of its own. For engines the US product safety agency asks for 20 ft, 6 m, or more (SOURCED, read in a search summary); the 10 m is judgement. The 10 ppm warning is there because the 9 ppm limit was watched by nothing.
 STANDING: Not designed beyond the concept. The heater's listing is not confirmed.
 RELATIONS:
 - TYPE: Parent
@@ -411,10 +411,10 @@ OWNER_ROLE: Climate
 HAZARDS: HZ-18
 TITLE: Refrigerant leak
 STATEMENT: A leak of all refrigerant shall not burn or suffocate anyone.
-PASS_LIMIT: The whole charge let out into the smallest space it can reach, the closed garden included: 25% or less of its lower explosive limit, at or under the refrigerant concentration limit of ASHRAE 34, and oxygen at 19.5% or more, with every fan off.
+PASS_LIMIT: The whole charge let out into the smallest space it can reach, the closed garden included: 25% or less of its lower explosive limit, at or under the refrigerant concentration limit of ASHRAE 34, and oxygen at 19.5% or more, with every fan off. A leak sounds the 'gas, get out' alarm of SAF-44. The garden doors stay shut, and the fan between garden and rooms stays off, unless the leak sensor is healthy and quiet, also when cooling is lost.
 PROOF: Calculation, then review by a refrigeration technician.
 BASIS: ASSUMED.
-STANDING: Not studied.
+STANDING: Not met: in the closed garden a full leak is about 39% on average, and more near the floor. With two fixed openings slow leaks reach 25 to 29%, a one-minute leak 64%. In the latest sum, with changes, a one-minute leak still gives 46% on the room floor (CALCULATED by the climate study, provisional). No fix is found yet.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -546,10 +546,10 @@ OWNER_ROLE: Water
 HAZARDS: HZ-41, HZ-42
 TITLE: Water heater cannot burst or burn dry
 STATEMENT: The water heater shall not heat an empty tank or build up pressure.
-PASS_LIMIT: With the tank empty or half full the heater gets no power, ten out of ten times, with the server off. Heating from 8 to 65 °C with every tap shut raises the pressure to 3.5 bar or less. A relief valve opens at 4 bar into a drain that can be seen.
+PASS_LIMIT: With the tank empty or half full the heater gets no power, ten out of ten times, with the server off. Heating from 8 to 65 °C with every tap shut raises the pressure to 3.5 bar or less. A relief valve opens at 4 bar into a drain that can be seen. With the thermostat bridged, a separate cut-out that is reset by hand stops the heater at 90 °C or less. With both bridged, a valve for temperature and pressure opens to the same drain at 99 °C or less and holds the water at 105 °C or less at full heater power, with the pump off as well. Each ten out of ten times. The 4 bar valve does not replace that valve. The heater is off, by wire, whenever a shut valve parts it from its pressure tank.
 PROOF: Bench test.
-BASIS: Pressures CALCULATED in DEC-023. Number of tests ASSUMED.
-STANDING: Not designed beyond the concept: 5 L pressure tank, 3.0 bar by sum.
+BASIS: Pressures CALCULATED in DEC-023. Number of tests and the 105 °C ASSUMED, for a plumber to set.
+STANDING: Not designed beyond the concept: 5 L pressure tank, 3.0 bar by sum. No second cut-out and no temperature valve are drawn.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006
@@ -593,7 +593,7 @@ OWNER_ROLE: Chassis and towing
 HAZARDS: HZ-46
 TITLE: House stays on its frame
 STATEMENT: The body shall stay on the frame when the glue between them has failed.
-PASS_LIMIT: With all glue between floor and frame gone, on both rails: frame and bolts alone hold the loaded body at 3 g up and down, 0.8 g forward and 0.5 g sideways with 1.5 or more on yield. The bolts can be seen and checked at every yearly inspection.
+PASS_LIMIT: With all glue between floor and frame gone, on both rails: frame and bolts alone hold the loaded body at 3 g up and down, 0.8 g forward and 0.5 g sideways with 1.5 or more on yield. In that state it also carries 80,000 km of road loads, with the factor of SAF-06. A mark shows when the body has moved on the frame, and the bolts can be seen and checked at every yearly inspection.
 PROOF: VT-02 with the glue left out, then a pull test of the inserts.
 BASIS: Loads and the 1.5 SOURCED, owner's brief. Losing all the glue at once is ASSUMED as the worst case.
 STANDING: Not met: without the glue the present frame does not hold the body at 0.5 g sideways (CALCULATED by the shell study, provisional, under review). The frame is being changed to hold it alone, with bolts as a back-up.
@@ -608,10 +608,10 @@ OWNER_ROLE: Chassis and towing
 HAZARDS: HZ-25, HZ-48
 TITLE: Hitch load measured before every trip
 STATEMENT: Cargo shall follow a loading plan, and the hitch load shall be measured before every trip.
-PASS_LIMIT: The measured hitch load is 1,191 kg or less and 18 to 21% of the measured weight, counted against the house with the scale's error of 2% or less. The reading takes one person 5 minutes or less, also without the home server, and is written down before the house leaves. The loading plan at the entrance door gives the most cargo for each place, so that a full load by the plan, with 10% of it in the worst wrong place, keeps those limits. For the present gooseneck only, with the axles 5.85 m behind the pin: at most 140 kg (300 lb) more than planned at the front of the lower floor, or 90 kg (200 lb) more over the truck, never both. Another trailer needs its own figures.
+PASS_LIMIT: The hitch load shown is 1,167 kg or less, which is 1,191 kg less the scale's error, and 18 to 21% of the measured weight, counted against the house with the scale's error of 2% or less. The reading takes one person 5 minutes or less, also without the home server, and is written down before the house leaves. The loading plan at the entrance door gives the most cargo for each place, so that a full load by the plan, with 10% of it in the worst wrong place, keeps those limits. The most cargo for each place is worked out from the final axle place, so that the share shown stays between 18.7 and 20.2%, the hitch load shown within 1,167 kg, and all weight over the truck within the 100 kg of SAF-05. Whatever the trailer, the plan never allows all belongings at the front wall. The figures for each place are being recalculated, and follow the trailer that is chosen.
 PROOF: VT-01, loading sums for every allowed case, then a certified scale.
-BASIS: 1,191 kg from the gooseneck study (DEC-020), concept level. The 18%, 140 and 90 kg SIMULATED for up to 12,500 lb, provisional, in review; they replace an earlier 17%. Error and time ASSUMED.
-STANDING: Not met: with the axles at 5.85 m all cargo at the front of the lower floor puts 1,213 kg on the hitch, 1,247 at full weight (SIMULATED, provisional). There is no loading plan and no way of measuring yet.
+BASIS: 1,191 kg from the gooseneck study (DEC-020), concept level. The 18% SIMULATED for up to 12,500 lb, review closed; it replaces an earlier 17%. Loading figures of the first sway study are withdrawn: the chassis weight sits further forward than assumed. Error and time ASSUMED.
+STANDING: Not met: every trailer studied goes over its hitch limit when all belongings stand at the front wall (SIMULATED). Hitch loads and axle place are being recalculated. There is no loading plan and no way of measuring yet.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-001
@@ -623,7 +623,7 @@ OWNER_ROLE: Electrical power
 HAZARDS: HZ-49
 TITLE: No chemicals at the power bay
 STATEMENT: No chemical shall be stored in, under or beside the power bay.
-PASS_LIMIT: The storage plan and the drawing show no acid, plant food, cleaning product or fuel in, under or within 0.5 m of the power bay, and a label on its door says so. The dosing machine stays below the bay only if its maker or a fire engineer accepts that in writing.
+PASS_LIMIT: The storage plan and the drawing show no acid, plant food, cleaning product or fuel in, under or within 0.5 m of the power bay, the battery box or the heater exhaust, and a label on each says so. The dosing machine stays below the bay only if its maker or a fire engineer accepts that in writing.
 PROOF: Drawing review, then inspection.
 BASIS: ASSUMED, from the solar review (DEC-024). 0.5 m ASSUMED.
 STANDING: Not met: in floor plan B the dosing machine sits below the power bay. Open question for its maker or a fire engineer; nobody has been asked.
@@ -635,10 +635,10 @@ RELATIONS:
 UID: SAF-40
 STATUS: Draft
 OWNER_ROLE: Safety
-HAZARDS: HZ-05, HZ-33
+HAZARDS: HZ-05, HZ-33, HZ-66
 TITLE: Two ways out of every sleeping area
 STATEMENT: Every sleeping area, the raised bed included, shall have two separate ways to the outside, each with a way down to the ground.
-PASS_LIMIT: Each bed meets SYS-011 by both ways, also with anchors, panels and truck in place. One fire anywhere, kitchen and power bay included, leaves one way clear: the two share no door, stairs or passage. Where the ground is more than 1.0 m below an opening, a ladder or steps that hold 1.5 kN are fixed or tied there, ready without tools. Each way passes three trials at full height, in the dark, by both adults one after the other. A bed that fails this is not slept in.
+PASS_LIMIT: Each bed meets SYS-011 by both ways, also with anchors, panels and truck in place, with every outside screen shut, and in frost and 0.5 m of snow. A screen on an escape window opens from inside with the window, within the same 10 seconds and 89 N. One fire anywhere, kitchen and power bay included, leaves one way clear: the two share no door, stairs or passage. Where the ground is more than 1.0 m below an opening, a ladder or steps that hold 1.5 kN are fixed or tied there, ready without tools. Each way passes three trials at full height, in the dark, by both adults one after the other, and once by one adult helping a child or an injured person. A bed that fails this is not slept in.
 PROOF: VT-14 escape simulation, then trials with a rescue line.
 BASIS: Two ways SOURCED, owner's brief and NFPA 1192 committee papers, not the published edition. Height, ladder load and trials ASSUMED.
 STANDING: Not met: the raised bed has only its stairs, and its window is more than 1.9 m above the road. No hatch or ladder is designed.
@@ -653,10 +653,70 @@ OWNER_ROLE: Safety
 HAZARDS: HZ-55, HZ-58
 TITLE: Protections are tested
 STATEMENT: Every protection that can fail without being noticed shall have a test, an interval and an end date.
-PASS_LIMIT: A list names every alarm, sensor, cut-out, contactor, relief valve, water trap and earth-fault device that protects people. Each has a test one person can do in 5 minutes or less without tools, an interval of 12 months or less, and a replacement date on the part. The house reminds people, and the paper card in the emergency folder does the same without the server. In a trial with one dead protection of each kind, every one is found at its next test.
+PASS_LIMIT: A list names every alarm, sensor, cut-out, contactor, relief valve, water trap and earth-fault device that protects people. Alarms and ground-fault breakers are tested monthly and after every move, all others every 12 months or sooner, by one person in 5 minutes or less without tools. A part that cannot be tested so, such as a heat fuse or relief valve, is replaced or bench-tested on a date written on it. The house reminds people, and the paper card in the emergency folder does the same without the server. In a trial with one dead protection of each kind, every one is found at its next test.
 PROOF: Failure analysis, inspection, then the trial.
 BASIS: ASSUMED, from the first failure analysis (reports/gate-3/failure-analysis.md).
 STANDING: Not designed. The failure analysis found alarms, leak sensor, contactors, earth-fault device and relief valve that can be dead for months.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-42
+STATUS: Draft
+OWNER_ROLE: Climate
+HAZARDS: HZ-63
+TITLE: Diesel is stored safely
+STATEMENT: Diesel aboard shall not feed a fire, foul the air or be mistaken for another fuel.
+PASS_LIMIT: Listed diesel cans only, marked DIESEL ONLY, outside the living space, 1 m or more from exits, heater exhaust, batteries and power bay, fixed, shaded and over a tray that holds 110% of the largest. Refuelling only with the heater off and cold. Full cans never ride in the house, and all fuel in cans is gone before the hot season.
+PROOF: Drawing review by a fire engineer, then inspection.
+BASIS: ASSUMED, from the review of these rules. The 1 m and 110% need a fire engineer.
+STANDING: Not designed: two cans have no place in the merged layout.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-43
+STATUS: Draft
+OWNER_ROLE: Safety
+HAZARDS: HZ-65
+TITLE: Somewhere to go
+STATEMENT: People told to leave the house shall have a safe place within reach.
+PASS_LIMIT: When 30 °C or more, -20 °C or less, or a warning of smoke, fire, flood or storm is forecast, nobody stays without a fuelled vehicle at the house, with a seat for everyone and room for pets and started within the last 24 hours, or a shelter within 10 minutes on foot. At -20 °C or less only the vehicle counts, or a heated shelter within 2 minutes. For a tornado or severe thunderstorm only a sturdy building counts, reached before the storm; the vehicle is only the way there. Getting everyone out and away has been tried at such a temperature, with the engine rule of SAF-23 kept. With it goes a way to call for help. A reserve of 12 L of sealed drinking water, 3 L a person a day for two people and two days, is always there (provisional): in the heated cab while towing, in the house above 0 °C while parked, never left in a truck that can freeze. It goes along when people leave. The Arrival checklist asks for all three.
+PROOF: Checklist review, then a trial.
+BASIS: ASSUMED, from the review of these rules. The 3 L a day is for drinking and simple food only, no washing. The water weighs 12 kg, about 13 with bottles: on the truck while towing, not on the house (CALCULATED).
+STANDING: Not designed. No checklist asks for it yet, and the place in the house is not drawn.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-44
+STATUS: Draft
+OWNER_ROLE: Software and controls
+HAZARDS: HZ-67
+TITLE: Alarms are told apart
+STATEMENT: People shall know from each alarm what is wrong and what to do.
+PASS_LIMIT: A list names every alarm with its sound, meaning and first action. Danger to life has at most four sounds: fire; carbon monoxide or other gas, get out; carbon dioxide or no fresh air, open the vent; too hot or too cold, leave now. The first heat alarm (28 °C) and the frost alarm (4 °C) have a separate warning sound, not one of the four. Carbon monoxide never shares a sound with carbon dioxide. Listed smoke and carbon monoxide alarms keep their standard patterns. In a trial 10 of 10 calls are understood, half of them from sleep. No accepted way of living sounds one of the four for more than 60 seconds.
+PROOF: Review of the list, then a trial.
+BASIS: ASSUMED, from the review of these rules.
+STANDING: Not designed. At least eight kinds of alarm are asked for by now.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-006
+
+[REQUIREMENT]
+UID: SAF-45
+STATUS: Draft
+OWNER_ROLE: Safety
+HAZARDS: HZ-68
+TITLE: Going back in
+STATEMENT: Nobody shall go back into the house after an alarm before it is known to be safe.
+PASS_LIMIT: Provisional. After smoke, fire, carbon monoxide, battery gas or refrigerant, people go back only when the fire service or a qualified technician says so, also when the noise has stopped. After heat, cold or stale air the people decide themselves, once the cause is fixed, the readings are normal and the alarms are silent. The emergency card says this for each alarm, with the meter and the value to look for. No reset button by itself means that people may go in. In the trial 10 of 10 people choose rightly for each alarm.
+PROOF: Review of cards and alarm list by a fire engineer, then a trial with people who have never seen the house.
+BASIS: ASSUMED. A burned battery can catch fire again, and an alarm falls silent when its sensor airs out.
+STANDING: Not designed. Meters, values and waiting times are not chosen.
 RELATIONS:
 - TYPE: Parent
   VALUE: SYS-006

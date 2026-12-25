@@ -7,7 +7,7 @@ from test_requirements import LABELS, hazards, reqs  # noqa: E402
 
 REPORT = (ROOT / "reports/gate-3/failure-analysis.md").read_text(encoding="utf-8")
 SYSTEMS = dict(W="water", P="power", C="climate", K="controls")
-STOPS = {"harm", "air", "heat", "cooling", "water", "shutoff", "alarm", "lights"}
+STOPS = {"harm", "air", "heat", "cooling", "water", "shutoff", "alarm", "lights", "exit"}
 MUST = "id system part function failure_mode cause effect noticed_by still_works hazard_id requirement_id label one_failure basis".split()
 split = lambda s: [x for x in s.split("; ") if x]
 
@@ -45,7 +45,7 @@ def faults(rs, q, hz, new):
 
 def test_table_is_well_formed():
     rs = rows(); assert not faults(rs, reqs(), hazards(), new_hazards())
-    assert 50 <= len(rs) <= 90 and {r["system"] for r in rs} == set(SYSTEMS.values())
+    assert len(rs) >= 50 and {r["system"] for r in rs} == set(SYSTEMS.values())
 
 
 def test_planted_errors_are_caught():
@@ -56,18 +56,23 @@ def test_planted_errors_are_caught():
 
 def test_report_names_every_single_failure():
     rs = rows(); part = section("One failure is enough"); known = {r["id"] for r in rs}; assert cited(REPORT) <= known
-    names = {"Hurt somebody": "harm", "Stop powered fresh air": "air", "Stop heat": "heat", "Stop cooling": "cooling", "Stop water": "water", "Leave a leak": "shutoff", "Silence an alarm": "alarm", "Leave one way out dark": "lights", "Not known yet": "unknown"}
+    names = {"Hurt somebody": "harm", "Stop powered fresh air": "air", "Stop heat": "heat", "Stop cooling": "cooling", "Stop water": "water", "Leave a leak": "shutoff", "Silence an alarm": "alarm", "Leave one way out dark": "lights", "Block one way out": "exit", "Not known yet": "unknown"}
     table = {names[n]: cited(l) for l in part.splitlines() for n in names if l.startswith("| " + n)}; assert set(table) == set(names.values())
     for what, ids in table.items(): assert ids == {r["id"] for r in rs if what in split(r["one_failure"])}, what
     n = sum(r["one_failure"] not in ("no", "unknown") for r in rs); m = sum(r["one_failure"] == "unknown" for r in rs)
-    words = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen".split()
+    words = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split()
     assert f"Of {len(rs)} failures" in REPORT and f"{n} can alone" in REPORT and f"{words[m].capitalize()} more could not be judged" in REPORT
     assert f"{sum(r['one_failure'] == 'water' for r in rs)} of these only stop the tap water" in REPORT
 
 
 def test_ranking_follows_the_scores():
-    by = {r["id"]: r for r in rows()}; part = section("The ten worst gaps"); table = [l for l in part.splitlines() if re.match(r"\| \d+ \|", l)]; assert len(table) == 10
+    by = {r["id"]: r for r in rows()}; part = section("The ten worst gaps by score"); table = [l for l in part.splitlines() if re.match(r"\| \d+ \|", l)]; assert len(table) == 10
     shown = [int(l.split("|")[2]) for l in table]; assert shown == sorted(shown, reverse=True)
     for l, s in zip(table, shown): assert s == max(score(by[i]) for i in cited(l.split("|")[-2])), l[:60]
     assert {i for i, r in by.items() if score(r) >= shown[-1]} <= cited(part)
     assert all(by[i]["gap"] for l in table for i in cited(l.split("|")[-2]))
+
+
+def test_every_direct_danger_is_listed_before_the_scores():
+    part = section("Can badly hurt or kill somebody directly, on its own")
+    assert cited(part) == {r["id"] for r in rows() if "harm" in split(r["one_failure"])}
