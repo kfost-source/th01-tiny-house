@@ -10,6 +10,8 @@
 4. **Frost: with foam the night needs no warmth, if the battery may discharge at -20 °C.** That holds by data sheet for the RoyPow and Expion360 packs, not for EPT's Svenner (-10 °C). Coldest cells in Minneapolis, -34 °C outside: -10 with a heater that runs by day in any sun, -16 if it needs strong sun, -17 with no heater at all. **Without foam they fall below -20 (to -24 with no heater), past the limit.**
 5. **Charging needs cells above 0 °C.** The heater then runs only while the sun shines, or the loop brings warmth from the rooms.
 
+**Warning from the cell thread:** in its model, more insulation lets a failed 280 Ah cell take the whole module. Foam as recommended here must be checked there first. The bay has since changed; [the later sums](battery-vehicle-48v.md#heat-and-frost-in-the-bay) use the fire board as the only insulation.
+
 ## Ways compared
 
 One RoyPow MBmax14.3H (800 x 465 x 247 mm, 112 kg) in the lead thread's tray (gate2/floor-pack 471623c). Weather files of 2023 to 2025, hour by hour. Foam in mm: below, at the sides, above.

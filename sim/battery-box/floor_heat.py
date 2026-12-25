@@ -24,6 +24,22 @@ def out_w_k(below, sides, above):
     return a * b / (SKIN + (below / FOAM or GAP_R)) + (inner * outer) ** .5 / (SKIN + sides / FOAM) + a * b / (SKIN + BOARD_R + (above / FOAM or GAP_R)) + BRIDGES
 
 
+HALVES = {                                       # one half in the pack thread's bays of 05:04: length, width, height of the batteries together (m), kg
+    "EPT Svenner 48 V": ((.810, .425, .250), 102), "Expion360 Edge, four": ((1.116, .450, .210), 122), "Epoch 150 Ah, two": ((1.008, .390, .250), 122), "RoyPow S51105L-Z, three": ((1.002, .460, .232), 129), "RoyPow MBmax": ((.800, .465, .247), 112)}
+SHIELD_R = .025 / .025                           # 25 mm of microporous fire board on all sides and below, W/mK .025 ASSUMED
+
+
+def shielded_w_k(size):
+    """The same with the fire shield as the only insulation; above it fire board, still air, and the fire floor counted as nothing."""
+    a, b, c = size; o = .05; side = (2 * (a + b) * c * 2 * (a + b + 2 * o) * c) ** .5
+    return (side + a * b) / (SKIN + SHIELD_R) + a * b / (SKIN + BOARD_R + GAP_R) + BRIDGES
+
+
+def loop_w_k(plates_m2, inside_w_k, board_between=False, touch=18.0):
+    """Hand sum, one half: tubes on plates of this size, pads (18 W/m2K, as in the box study), the battery's own inside, half of the radiator and the flow. Fire board between tubes and battery if they sit outside it."""
+    return 1 / (1 / (plates_m2 * touch * .85) + 1 / inside_w_k + 1 / 12.5 + 1 / 52.5 + (SHIELD_R / plates_m2 if board_between else 0))
+
+
 def run(air, sun, ua, up_w_k, loop, own=OWN_W, add_k=0.0, heater=True, t0=15.0, loop_w_k=None, kj_k=KJ_K, night_w=NIGHT_W, room_hot=ROOM_HOT, sun_from=100.0, air_w_k=0.0):
     """Heater: 15 W at night and 150 W in sunshine while the cells are below 5 C, so that charging can start above 2 C.
     air_w_k: a fan blows outside air along the pack while that air is cooler; its power is not counted."""
@@ -58,6 +74,13 @@ if __name__ == "__main__":
     for case, k in (("air 3 K warmer", dict(add_k=3.0)), ("air 8 K warmer, heavy use", hard)): rows.append(dict(city="Phoenix", air="", case=case, way="25-50-20, fan with cooler outside air, 6 W/K", w_k=out_w_k(*foam), **say(run(air, sun, out_w_k(*foam), up, False, air_w_k=6.0, **k), sun)))
     air, sun, _ = C.weather("Minneapolis", folder)
     for lp in (False, True): rows.append(dict(city="Minneapolis", air="", case="heater only in strong sun, 300 W/m2", way="25-50-20" + ", loop" * lp, w_k=out_w_k(*foam), **say(run(air, sun, out_w_k(*foam), up, lp, night_w=0.0, sun_from=300.0), sun)))
+    for name, (size, kg) in HALVES.items():
+        ua = shielded_w_k(size); k = dict(kj_k=1.0 * kg)
+        for lw in (0, 1.5, 2.0, 3.0):
+            air, sun, _ = C.weather("Phoenix", folder)
+            for case, c in (("air 3 K warmer", dict(add_k=3.0)), ("air 8 K warmer, heavy use", hard)): rows.append(dict(city="Phoenix", air="", case=case, way=f"fire shield, {name}, loop {lw}", w_k=ua, **say(run(air, sun, ua, .1, lw > 0, loop_w_k=lw or None, **c, **k), sun)))
+            air, sun, _ = C.weather("Minneapolis", folder)
+            for case, c in (("heater only in sunshine", dict(night_w=0.0)), ("no heater", dict(heater=False)), ("heater 15 W at night", {}), ("heater 40 W at night", dict(night_w=40.0))): rows.append(dict(city="Minneapolis", air="", case=case, way=f"fire shield, {name}, loop {lw}", w_k=ua, **say(run(air, sun, ua, .1, lw > 0, loop_w_k=lw or None, **c, **k), sun)))
     r = pd.DataFrame(rows).round(1); r.to_csv(HERE / "floor_heat.csv", index=False, lineterminator="\n"); print(r.to_string())
     for name, (*foam, up, loop) in WAYS.items():                                       # hand sum: standing still at -34 C, no loop
         u = out_w_k(*foam); print(f"{name}: out {u:.2f} W/K, at -34 C steady rest at {(u * -34 + up * ROOM_COLD + OWN_W + NIGHT_W) / (u + up):.0f} C with 15 W; {u * 39 - up * 13 - OWN_W:.0f} W hold 5 C; cools by half in {KJ_K / 3.6 * .693 / (u + up):.0f} h; at 51 C and 25 W rest at {(u * 51 + up * ROOM_HOT + HARD_W) / (u + up):.0f} C, with the loop {(u * 51 + (up + LOOP['w_k']) * ROOM_HOT + HARD_W) / (u + up + LOOP['w_k']):.0f} C")

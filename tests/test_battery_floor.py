@@ -30,3 +30,16 @@ def test_steady_state_is_the_hand_sum():
 def test_no_night_heat_when_told_so():
     air = np.full(240, -30.0); sun = np.where(np.arange(240) % 24 < 6, 400.0, 0.0); r = F.run(air, sun, F.out_w_k(*TRAY), .1, False, night_w=0.0)
     assert r.w[sun == 0].max() == 0 and r.w[sun > 0].max() > 100
+
+
+def test_fit_in_the_half_bay():
+    assert P.fits("Expion360 Edge 60")[0] == 4 and P.fits("Epoch 48 V 150 Ah") == (2, 1, 0) and P.fits("RoyPow S51105L-Z")[0] == 3
+    assert P.fits("US Battery 48V105")[0] == 0 and P.fits("RoyPow MBmax14.3H")[0] == 0      # 12 mm too high; 2 mm too wide
+
+
+def test_fire_shield_as_only_insulation():
+    for size, _ in F.HALVES.values(): assert 1.8 < F.shielded_w_k(size) < 2.8
+
+
+def test_tubes_belong_inside_the_fire_board():
+    assert F.loop_w_k(1.0, 5) > 2.5 > F.loop_w_k(.26, 5) > 1.5 and F.loop_w_k(1.0, 5, True) < 1

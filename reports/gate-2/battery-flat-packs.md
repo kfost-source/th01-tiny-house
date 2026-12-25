@@ -12,6 +12,8 @@
 - **Flattest, and first to draw: Expion360 Edge,** 105 mm, small round cells, made for RVs, listed to UL 1973 and sold in the US. Eight of them: 24.6 kWh, 243 kg.
 - **No maker's drawing was found online for the first,** only the size table. The exact places of valves, plugs and bolt holes must come from the maker, which needs the owner's yes.
 
+**Later bay sizes** (pack thread, 05:04: 463 x 1,126 x 250 mm for the batteries of one half) replace the bays above: the MBmax is 2 mm too wide, four Edge a half fit, S51150A-A only one a half. [Batteries made for electric vehicles](battery-vehicle-48v.md) are checked against them.
+
 ## The table
 
 EPT sells two versions; the column says which one a figure belongs to.
@@ -37,9 +39,9 @@ EPT sells two versions; the column says which one a figure belongs to.
 
 Sources: MBmax [certificate](https://approvalfinder.dnv.com/api/approval/document?id=TAE0000523), [leaflet](https://cdn.globalso.com/roypow-marine-ess/ROYPOW-High-Volt-Marine-Battery-System-Leaflet-Ver.-April-18-2025.pdf), [page](https://www.roypow.com/high-volt-lithium-marine-battery-system-mbmax14-3h-product/); Svenner [certificate](https://approvalfinder.dnv.com/api/approval/document?id=TAE000054J), [Svenner II](https://www.nauticexpo.com/prod/eptechnologies/product-199828-621724.html), [48 V version](https://eptechnologies.dk/lv-solid-state/) (14.3 kWh, 102 kg, "Victron compatible"; names only CE and UN38.3); S51150 [brochure](https://www.roypow.com/uploads/ROYPOW-LiFePO4-Batteries-for-Golf-Carts-Brochure-Ver.-September-02-2026.pdf); Edge [data sheet](https://nomadicsupply.com/wp-content/uploads/2025/03/expion360-48v-60ah-vhc-edge-battery-expion360-48v-60ah-vhc-edge-battery-ex-ex2-48060-bch-specificati.pdf), [manual](https://nomadicsupply.com/wp-content/uploads/2026/05/ex2-manual-48v-10-2-24.pdf), [shop](https://expion360.com/products/51-2v-60ah-ex2-edge-smarttalk-vhc).
 
-## Small round cells: a good sign, not a proof
+## Small round cells: not settled
 
-The US aviation authority heated single cells beside others. [Its report](https://www.fire.tc.faa.gov/pdf/TC-16-17.pdf) says of small round iron phosphate cells: "did not propagate because of the low temperature rise during thermal runaway." **Those were not 26650 cells and not this battery,** and packing, plastic case and a whole battery on the charger can change it. A [second report](https://www.fire.tc.faa.gov/pdf/TC-16-37.pdf) calls this chemistry "least likely to propagate". So the Edge's cells are promising, but it still needs its own test.
+The US aviation authority heated single cells beside others. [Its report](https://www.fire.tc.faa.gov/pdf/TC-16-17.pdf) says of small round iron phosphate cells: "did not propagate because of the low temperature rise during thermal runaway." **Those were not 26650 cells and not this battery,** and packing, plastic case and a whole battery on the charger can change it. A [second report](https://www.fire.tc.faa.gov/pdf/TC-16-37.pdf) calls this chemistry "least likely to propagate". **Against it stands a [Sandia test](https://www.energy.gov/sites/default/files/2016/06/f32/es203_steele_2016_p_web.pdf) of ten 26650 cells: all ten failed when a copper bar joined them,** one with thin nickel strips. Expion360 names thick copper plates for a [sister battery](https://expion360.com/blogs/blog/battery-breakdown-e360-extreme-density-battery) and no fuse for each cell. So nothing here shows that a fire stays in one cell. More: [vehicle batteries](battery-vehicle-48v.md).
 
 ## What is open for each
 
