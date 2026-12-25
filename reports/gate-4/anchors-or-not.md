@@ -144,7 +144,7 @@ CALCULATED by `sim/night-wind/night.py` unless marked. Inputs mostly ASSUMED. Th
 2. On asphalt, for the 6 step: no rain, dew, frost or snow until morning. Else 3 counts. On a lawn: all ribs sunk, plates flat, no heavy rain.
 3. **Not hitched, truck 10 m or more away and clear of all ways out.** Wheels chocked, front legs down and locked, ground level to 1 degree.
 4. Chocks on every wheel, both legs locked to their pads, rear jacks up, clear of the ground, so that they cannot dig in when the house slides (trailer to confirm). The 10 m to the truck is a first, rough figure of the bed fire study.
-5. A wind meter on the house that wakes people: at 8 m/s (was 12). With six anchors at 15.
+5. A wind meter on the house that wakes people: at 8 m/s (was 12). With six anchors at 12 (was 15).
 6. **A solid building that is open all night, and the way there tried in the dark.** When the meter sounds, everybody goes there. Nobody hitches up or tows in that wind.
 
 **The alarm will often sound for nothing.** On nights right at the limit perhaps one in five. Whoever learns to ignore it has no protection. That is the weakest point of this proposal.
