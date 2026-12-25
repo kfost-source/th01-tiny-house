@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Quicker ways to anchor the house compared (`reports/gate-4/faster-anchors.md`): ten tested anchors alone in about 2 hours 15 instead of 4 hours 45 with a battery driver, hung straps and a test line; about one hour where anchors stay in the ground. Nothing chosen, nothing tried.
 - A change for each of the 17 service jobs that did not fit in 10 minutes (`reports/gate-4/service-access.md`): 11 of 20 fit on paper, five more hang on a place not shown yet, 4 cannot. Draining the whole house before frost takes about 38 minutes, not 11.
 - Set-up in 20 minutes looked at step by step for one and two people (`reports/gate-4/fast-setup.md`). Not met: 42 minutes alone until people may go in, 76 until Home mode, with the weight plan the owner chose (belongings in the truck, house water filled on arrival, garden tanks low with wet roots). With the ten anchors asked for every night and their pull test: almost 7 hours alone, almost 4 for two. The older times had left out the airing after the truck engine.
 - Inspection plan (`manufacturing/inspection.md`): tool, limit, signer and what happens on failure for all 59 stops of the build plan. New steps for shore power, first sun and letting the refrigerant in; the gooseneck's front legs 52 kN each; roof anchor is only a leash; panels cleaned from a platform. Bills now about $431,000 to $441,000

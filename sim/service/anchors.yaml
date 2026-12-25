@@ -1,0 +1,28 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Quicker ways for one person to anchor the house. Read by anchors.py. Every minute ASSUMED; nobody has set one of these anchors for the project.
+need_kn: 14.0          # pull test of the shell study, 3,150 lb. The same number is the working load of a US manufactured-home anchor, 24 CFR 3285.402
+spread: [0.6, 1.0, 1.6]
+soils: [firm (class 2), looser (class 3 and 4a), loose sand (class 4b)]
+sources:
+  hud: "https://www.law.cornell.edu/cfr/text/24/3285.402"
+  florida: "https://www.flhsmv.gov/pdf/dealerservices/anchlist.pdf"
+  screw: "https://americanearthanchors.com/content/Testing%20Reports%20&%20Letters/Penetrator%20Test%20Reports%202018.pdf"
+  screw_icc: "https://www.in.gov/dhs/files/Storage-Express-ESR-4496-ICC-TESTING-REPORT-ON-ANCHORS.PDF"
+  stake: "https://cloud.ararental.org/Portals/0/XF/Education/Marketing/Safe%20Tenting%20Standard%20Microsite%20Assets/TentStakeStudyGuidanceDocument.pdf"
+  duckbill: "https://www.louispage.com/Portals/10240/docs/Duckbill-Brochure-v6.pdf"
+  helical: "https://www.vbinc.ca/blog-post/shipping-container-anchoring-ontario/"
+# minutes for one adult: kit once; then for each anchor: walk and place, drive, strap, test. truck_kg for ten anchors. holds: maximum pull in the test source, lb, by soil; null = no figure
+ways:
+  - {id: A0, name: "Today: plate anchors turned with the present drive machine", kit: 6, place: 5, drive: 12, strap: 3, test: 8, truck_kg: 79, holds: [4725, 4725, 6000], source: "florida, hud: 48 inch for class 4a, 60 inch for 4b, 1.5 times the working load. The 60 inch one works at 4,000 lb", ground: "Soil without big stones. Not rock, not asphalt", verdict: "today"}
+  - {id: A1, name: "Plate anchors, battery driver with a bar that takes the twist", kit: 6, place: 5, drive: 3, strap: 3, test: 8, truck_kg: 87, holds: [4725, 4725, 6000], source: "florida, hud, same anchors. Driver not chosen", ground: "as today", verdict: "try"}
+  - {id: A2, name: "A1, straps already hung on the house, test line laid out for each pair", kit: 6, place: 5, drive: 3, strap: 1, test: 4, truck_kg: 87, holds: [4725, 4725, 6000], source: "as A1", ground: "as today", verdict: "try first"}
+  - {id: A3, name: "Long aluminium screws, battery impact wrench, straps hung, test line", kit: 4, place: 2, drive: 2, strap: 1, test: 4, truck_kg: 72, holds: [3300, 2000, 1100], source: "screw, 46 inch, maker's averages of three pulls. Allowed load in an independent report only 1,963 to 2,417 lb (screw_icc)", ground: "Hard and stony ground, where plates do not go in. Too weak in looser soil", verdict: "second kind"}
+  - {id: A4, name: "Anchors left in the ground, or eyes in a concrete slab, straps hung, test line", kit: 4, place: 1, drive: 0, strap: 1, test: 4, truck_kg: 10, holds: [4725, 4725, 6000], source: "florida: plate and slab anchors have the same rating", ground: "Only places the owner may change and comes back to", verdict: "best where possible"}
+  - {id: A5, name: "Fold-out anchors driven by a breaker hammer, model 138", kit: 6, place: 3, drive: 3, strap: 3, test: 6, truck_kg: 45, holds: [5000, null, null], source: "duckbill, normal soil. The pull that locks it is also its test", ground: "Soil; no figure for loose sand", verdict: "no: found no way to take it out again"}
+  - {id: A6, name: "Drill arm on the truck's hitch", kit: 16, place: 7, drive: 1, strap: 3, test: 8, truck_kg: 150, holds: [4725, 4725, 6000], source: "florida, same anchors", ground: "Where a truck can drive all round the house", verdict: "no: engine at the house"}
+dropped:
+  - ["Tent stakes, 40 x 1 inch", "134 to 1,992 lb at 60 degrees and 688 to 2,514 lb at 45 degrees on seven sites, against 3,150 lb. Two to five stakes for one anchor", "stake"]
+  - ["Plates under the truck's wheels", "One wheel of a 3.4 t truck presses with 8.3 kN. With 1.5 to spare it holds 5.6 kN straight up, and about 2 kN sideways at friction 0.4. All four together hold less than two anchors. The truck must also stand 10 m clear (SAF-40)", "hand sum"]
+  - ["Water-filled weights", "On wet ground the house slides from 17 m/s; 1.5 to spare at 22 m/s needs 2.5 times the hold, so 1.5 times the house's own weight on top. That is about 6 t of water for a 4 t empty house, 10 hours from a hose of 10 L a minute", "hand sum"]
+  - ["Fewer, stronger anchors", "The 60 inch anchor is allowed 4,000 lb instead of 3,150, a quarter more. But the number also comes from one strap lost and from each strap's place on the rail. That is the shell study's sum; six are under review there. Not counted here", "florida"]
+  - ["Testing fewer anchors, or judging by the driver's torque", "SAF-17 asks for a pull test of every anchor on the spot", "SAF-17"]

@@ -34,6 +34,12 @@
 - **Files:** `reports/gate-4/service-access.md`, `sim/service/access.yaml`, `access.py`, `access.md`, `tests/test_service_access.py`. Separate reviewer twice, 10 and 8 findings, acted on; the last corrections were tested, not reviewed again.
 - **Next:** list of places to layout, water and climate; a mock-up.
 
+## Quicker ground anchors (2026-12-25)
+
+- **Compared, nothing chosen:** ten anchors with their pull test take one person about 286 minutes; about 136 with a battery driver, straps hung on the house and a test line; about 64 where anchors stay in the ground. All minutes ASSUMED. Quick aluminium screws are too weak in looser soil by their maker's own tests.
+- **Files:** `reports/gate-4/faster-anchors.md`, `sim/service/anchors.yaml`, `anchors.py`, `anchors.md`, `tests/test_faster_anchors.py`.
+- **Next:** force and number from the shell study; one trial in real ground (costs money, needs the owner's yes).
+
 ## Set-up in 20 minutes, SYS-002 (2026-12-25)
 
 - **Not met, and not reachable with the changes found.** Shorter gooseneck, calm dry day, one person: people may go in after about 42 minutes, Home mode after 76; two people 41 and 64. The owner's weight plan is in: table and benches come out of the truck, the garden travels with its tanks at 25 L and wet roots, and belongings, a full tank and the garden refill come later the same day. All ASSUMED; replaces the 35 and 23 minutes given before. Four changes (20 kg, $1,600, 5 minutes) are not adopted: too heavy.
