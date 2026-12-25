@@ -1,5 +1,6 @@
 {
  "sizes": {
+  "slot_cm2": 1145,
   "span": 2000,
   "leaf": [
    680,
@@ -223,47 +224,47 @@
    }
   },
   "ETFE film 0.1 mm in frames": {
-   "kg": 44.8,
-   "usd": 1690.0,
+   "kg": 45.6,
+   "usd": 1710.0,
    "heat_mj": 10,
-   "leaf_kg": 2.474,
+   "leaf_kg": 2.715,
    "checks": {
     "mass": {
-     "on_lower_beam": 12.8,
+     "on_lower_beam": 13.6,
      "on_upper_beam": 16.9,
-     "all": 38.9
+     "all": 39.7
     },
     "stress": {
-     "lower beam, 3 g, middle foot missing": 19.8,
+     "lower beam, 3 g, middle foot missing": 20.9,
      "lower beam, someone steps on it": 52.4,
      "upper beam, 3 g": 26.0,
-     "post, 0.5 g sideways": 7.8,
-     "one post alone, 0.8 g along the house": 24.9
+     "post, 0.5 g sideways": 7.9,
+     "one post alone, 0.8 g along the house": 25.4
     },
     "sag_mm": {
-     "lower": 2.1,
+     "lower": 2.2,
      "upper": 2.7
     },
     "reserve": {
-     "lower beam, 3 g, middle foot missing": 5.6,
+     "lower beam, 3 g, middle foot missing": 5.3,
      "lower beam, someone steps on it": 2.1,
      "upper beam, 3 g": 4.2,
-     "post, 0.5 g sideways": 14.1,
-     "one post alone, 0.8 g along the house": 4.4
+     "post, 0.5 g sideways": 13.8,
+     "one post alone, 0.8 g along the house": 4.3
     },
     "insert": {
-     "floor, pulled up, ceiling not helping": 859.4,
-     "floor, along the house": 190.5,
-     "ceiling, along the house": 267.8,
-     "ceiling, sideways": 83.7
+     "floor, pulled up, ceiling not helping": 875.4,
+     "floor, along the house": 197.1,
+     "ceiling, along the house": 269.8,
+     "ceiling, sideways": 84.3
     },
     "one_pin": {
-     "up": 109.2,
-     "along": 29.1,
-     "across": 18.2
+     "up": 119.9,
+     "along": 32.0,
+     "across": 20.0
     },
-    "one_pin_alone": 563.4,
-    "one_pin_alone_up": 371.3,
+    "one_pin_alone": 618.2,
+    "one_pin_alone_up": 407.5,
     "film_n_mm": {
      "used": 0.47,
      "parked": 0.77

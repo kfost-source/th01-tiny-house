@@ -10,6 +10,7 @@ place:
   high: {x: [3613, 4613], y: 540, z: [1300, 2440]}      # front of the high shelves
   ends: {rear: [540, 803], entry: [600, 803]}           # y of the two gaps at the sides, closed from the lower beam to the ceiling
 leaves: {n: 3, overlap: 20, tracks: 2, play: 15}
+slot: [612, 674]             # z, open for good in every leaf: no film, flap or blind here. The trays' rims end at 603
 tube: {a: 38.1, t: 3.175, kg_m: 1.191, usd_m: 21.9, yield: 110, source: "posts: the same tube as the beams, since all directions at once are counted; until the third version 1/16 in"}
 beam: {a: 38.1, t: 3.175, kg_m: 1.191, usd_m: 21.9, yield: 110, source: "both beams: 1-1/2 x 1/8 in, https://speedymetals.com/p-4678-1-12-sq-wall-sq-tube-6063-t52-aluminum.aspx, S"}
 step: 1000                   # N, someone steps or sits on the lower beam, A; a middle foot that unbolts halves its span
