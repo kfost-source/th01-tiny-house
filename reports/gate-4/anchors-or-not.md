@@ -35,9 +35,9 @@ CALCULATED by the shell study with a severe wind factor, passed on by the coordi
 
 The 25 counts only as 22, because the house is not worked out for more.
 
-- **Where both studies agree:** dry asphalt 16 against our 16.8; the lost front strap, 20.2 kN against our 19.9 for the empty house.
-- **Where they differ:** wet grass 13 against our 10.3 with smooth pads. Our lower friction explains only part of it (with theirs we get about 11); the rest is open. Ribbed pads are not in shell's sums; ours give 16.7. **Until shell has summed the pads, "none" on a wet lawn between 6 and 8 rests on us alone.**
-- **A pull test of 9 kN (2,000 lb) along the strap would do for sleeping up to a real 22 m/s,** instead of 14. **The reserve is thin:** the worst strap gets 3.3 kN with two asleep and 7.1 with one strap gone, 3.9 and 8.4 when empty. With 1.5 on the wind and one gone it is 20.2, which 9 does not cover. The anchors stay listed for 14 and 21. For the test stand: scale 7.3 kN instead of 11.3.
+- **Where both studies agree:** dry asphalt 16 against our 16.8; the lost front strap, 20.2 kN against our 19.9 for the empty house. **Shell's newer sum says 16; until that is explained the higher one counts.**
+- **Where they differ:** wet grass 13 against our 10.3 with smooth pads. Our lower friction explains only part of it (with theirs we get about 11); the rest is open. **Ribbed pads, summed by shell since (two asleep, 1 degree, 1.5 kept): dry lawn 17, wet lawn 15 to 16, smooth pads on a wet lawn 11.** Beyond that the grip of the wheels decides. Ours, 16.7, was too high for a wet lawn. **So 15 is the upper value, and a forecast of 8 on a wet lawn has nothing to spare.** That ribs hold with 0.58 is still ASSUMED; until a pull on a real lawn shows it, 8 is no promise.
+- **The test pull stays at 14 kN.** Shell's 9 kN is enough while all six hold (3.9 kN, 7.6 with 1.5, house empty). **With one gone it is not:** the next strap gets up to 8.4 kN, with 1.5 on the wind 16 to 18. Tested to 9 it has a reserve of 1.04 at a real 22 m/s, tested to 14 it has 1.35 by these sums and 0.7 to 1.0 by the table above: [sums](way-out-after-slide.md#one-strap-gone-the-next-one-and-the-slide).
 - **Two front straps alone** would take about an hour instead of two and a half and hold surprisingly much, because the front slides first. **But when one lets go nothing is left.** Not proposed; for the engineer.
 - **Shell proposes to lift the ban on wet ground** up to a real 20 m/s and 2 degrees. That is the 13 in the table. Soaked, soft and slick ground stay out.
 
@@ -52,7 +52,7 @@ It would gain 2 to 3 m/s, because the front then carries half of the weight inst
 
 ## When the house moves: pipes, cable, steps
 
-Shell: with one anchor gone, and anchors that give 75 mm, the house moves up to **90 mm** at 22 m/s. **With 1.5 on the wind and one strap gone it slides more than 40 cm.** No hose, step or cord loop is planned for that; it is the reason to be out before. The table is for 150 mm in every direction (judgement, nothing tried):
+Shell: with one anchor gone, and anchors that give 75 mm, the house moves up to **90 mm** at 22 m/s. **With 1.5 on the wind and one strap gone it slides more than 40 cm, 31 cm in shell's newer sum.** No hose, step or cord loop is planned for that; it is the reason to be out before. The table is for 150 mm in every direction (judgement, nothing tried):
 
 | Part | What happens | Needed |
 | --- | --- | --- |
@@ -62,6 +62,8 @@ Shell: with one anchor gone, and anchors that give 75 mm, the house moves up to 
 | Bed window ladders | hang on the house, foot plate drags | the plate must not be pinned; try it |
 | **Neck prop** | leans about 5 degrees and can fall | **not to be counted as a support after a gust** |
 | Front legs, rear jacks | slide with the house | look at them before anyone goes back in, nobody under the house |
+
+What 58 and 310 mm do to each part: [way-out-after-slide.md](way-out-after-slide.md#one-strap-gone-the-next-one-and-the-slide).
 
 **After any gust over 15 m/s:** once the wind has dropped, look at straps, legs, prop, hoses, cord and steps before anyone goes back in. **When the alarm sounds people go out first and look at nothing.**
 
@@ -82,7 +84,7 @@ CALCULATED by `sim/night-wind/night.py` unless marked. Inputs mostly ASSUMED. Th
 1. A forecast that names the gusts, read that evening. No thunderstorm in it. If it names only the mean wind, take 1.86 times that. No forecast: no night.
 2. On asphalt, for the 8 step: no rain, dew, frost or snow until morning. Else 5 counts. On a lawn: all ribs sunk, plates flat, no heavy rain.
 3. **Not hitched, truck 10 m or more away and clear of all ways out.** Wheels chocked, front legs down and locked, ground level to 1 degree.
-4. Chocks on every wheel, both legs locked to their pads, rear jacks only touching. The 10 m to the truck is a first, rough figure of the bed fire study.
+4. Chocks on every wheel, both legs locked to their pads, rear jacks up, clear of the ground, so that they cannot dig in when the house slides (trailer to confirm). The 10 m to the truck is a first, rough figure of the bed fire study.
 5. A wind meter on the house that wakes people: at 12 m/s, or 8 on asphalt that is wet. With six anchors at 15.
 6. **A solid building that is open all night, and the way there tried in the dark.** When the meter sounds, everybody goes there. Nobody hitches up or tows in that wind.
 
