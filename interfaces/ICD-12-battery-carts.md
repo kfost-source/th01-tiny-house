@@ -1,6 +1,6 @@
 # ICD-12: the battery on carts, and the house
 
-2026-12-25. **STUDY. Carts are not chosen; Kurt has not decided.** Nothing is drawn, built, measured or approved, and no distance is proven. The cart itself, its weight, cold and handling: `reports/gate-2/battery-cart.md` on branch `gate2/battery-box` (commit f8b6d0c). Fire: [open-unit.md](../reports/gate-3/open-unit.md). What carts change in dangers, rules and weight: [battery-place-hazards.md](../safety/battery-place-hazards.md).
+2026-12-25. **STUDY. Carts are not chosen. Kurt decided on 2026-12-25 for about 27 kWh of lithium wall units; where they stand is open.** Nothing is drawn, built, measured or approved, and no distance is proven. The cart itself, its weight, cold and handling: `reports/gate-2/battery-cart.md` on branch `gate2/battery-box` (commit f8b6d0c). Fire: [open-unit.md](../reports/gate-3/open-unit.md). What carts change in dangers, rules and weight: [battery-place-hazards.md](../safety/battery-place-hazards.md).
 
 **Result:** the house can be connected to two carts, one for each battery half, and it goes on running on one half while the other moves. **Four things have no answer yet:** an earthing design that the battery's maker accepts, a damaged cable on wet ground, who notices that a cart stands too near, and a voltage peak when a plug is pulled in full sun.
 

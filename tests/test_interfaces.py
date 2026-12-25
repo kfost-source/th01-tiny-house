@@ -128,3 +128,10 @@ def test_every_open_point_is_sorted_once_into_the_closing_lists():
     text = (ROOT / "interfaces/disagreements-to-close.md").read_text(encoding="utf-8"); found = set(re.findall(r"\b[MN]-\d\d\b", text))
     register = yaml.safe_load((ROOT / "interfaces/mismatches.yaml").read_text(encoding="utf-8"))
     assert found == {k for k, m in register.items() if m["status"] == "open"} | {f"N-{i:02d}" for i in range(1, 50)}
+
+
+def test_nights_off_the_grid_show_their_sums():
+    import importlib.util as U
+    spec = U.spec_from_file_location("cold_night", ROOT / "sim/interfaces/cold_night.py"); N = U.module_from_spec(spec); spec.loader.exec_module(N)
+    text = (ROOT / "interfaces/disagreements-to-close.md").read_text(encoding="utf-8"); a, b, c = (f"{N.full_night(-15, s):.1f}" for s in (1, .8, .4)); d, e, f = (f"{N.full_night(-15, s, N.UNLOCKED):.1f}" for s in (1, .8, .4))
+    assert f"{a} hours new, {b} aged, {c} aged with one of the two units dead" in text and f"lock {d}, {e} and {f} hours" in text and round(N.load(-15) / 100) == 14

@@ -9,6 +9,10 @@ UNLOCKED = 1000                          # W more when lamps, dehumidifier and w
 ROOM = 20
 
 
+WALL = 27                                # kWh in two wall units together, Kurt's decision of 2026-12-25, taken as usable, ASSUMED
+def full_night(out, share=1, more=0): return WALL * 1000 * share / (load(out) + more)      # h from full to empty; share: aged, one unit dead
+
+
 def load(out, factor=1): return LOSS * (ROOM - out) / COP[out] * factor + OTHER
 def hours(out, high, low, halves=2, factor=1, more=0): return HALF * halves * (high - low) / 100 * 1000 / (load(out, factor) + more)
 

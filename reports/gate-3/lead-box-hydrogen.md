@@ -1,5 +1,7 @@
 # Hydrogen from a box of sealed lead batteries
 
+**NOT CHOSEN. Kurt decided on 2026-12-25 for lithium wall units only. This page stays as a record; no rule in it, above all not "a dead sensor does not stop the fans", may be used for lithium.**
+
 2026-12-25. **DRAFT, a study: hand sums only, no simulation, no test, not a verdict that anything is safe.** It judges the version for a house that lives at a hookup without carts: eight sealed lead batteries of 12 V and 110 Ah, two strings, one for each half of the house, both in one box under the floor behind the wheels, as the battery thread describes it in `reports/gate-2/battery-hookup-box.md` (its branch). Sums: `sim/fire/lead_box.py`.
 
 **Answer: worth keeping as the fallback, but not with 20 A a string. The slots cope with normal charging, not with stuck chargers, and not with snow on both sides.** Advice: chargers that cannot give more than about 5 A a string, a cut-off that stops charging, then vents and a hydrogen sensor. None of these does it alone.
