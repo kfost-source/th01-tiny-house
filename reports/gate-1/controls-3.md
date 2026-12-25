@@ -19,6 +19,7 @@ Handover for the work in the cloud, 2026-12-24. Version 2 is described in [contr
 | 5 | Battery heat | Hottest cell, never the average: 42 °C alarm, 45 leave today, 53 everybody out. A battery that does not tell its hottest cell counts as unknown, not as fine. The wired charging stop on the case stays at 42; 45 counts at the hottest cell by the maker's own contact | battery, electrical |
 | 6 | Air at the bed | No air for 2 minutes wakes the sleepers, 10 at the very latest, by the bed fan's own airflow contact and battery | climate |
 | 6b | Raised bed behind its smoke door | With the door shut the bed gets no fresh air: 2,500 ppm of carbon dioxide in half an hour. So a carbon dioxide alarm at the bed, and "door shut without an alarm while somebody sleeps" is a fault that wakes them | climate |
+| 6c | Smoke in the garden | The garden is now closed up to the ceiling, so it needs a smoke alarm of its own, linked to the others | project lead |
 | 7 | Wind while parked | One set for every ground: sleep only up to a forecast gust of 8 m/s; alarm at a measured 12, "leave now"; everybody out before 15; without straps 8. Not told counts as without straps. Shell is counting again | shell, anchors |
 | 8 | Frame live against the soil | The board opens shore power by itself. The panel says: stay inside, do not pull the plug, call the site's operator | electrical |
 | 9 | Hob and garden climate unit | The unit blows over the hob. The hob gets power only while that unit is off, and the unit starts again only once the hob has cooled | climate |
