@@ -18,9 +18,10 @@ def loop_w_k(packs=6):
 
 
 def floor_loop_w_k(packs=6, fans=False, gap=None):
-    """Loop with tubes under the floor too. Upper and lower packs apart; counts for the hotter, upper ones. Heat shared equally."""
+    """Loop with tubes under the floor too. Upper and lower packs apart; counts for the middle of the hotter, upper ones. Heat shared equally."""
     c = I["cold_floor"]; f = 1 if packs == 6 else 2 / 3; h1, h2 = (c["face_w_m2k"], c["wall_w_m2k"]) if fans else (I["still_air_w_m2k"],) * 2
-    side = f / 2 / (1 / (h1 * c["end_m2"][0]) + 1 / (h2 * c["end_m2"][1])); down = f * c["floor_m2"] * (gap or c["gap_w_m2k"]); link = 1 / (1 / down + 1 / (f * c["pack_up_w_k"]))
+    side = f / 2 / (1 / (h1 * c["end_m2"][0]) + 1 / (h2 * c["end_m2"][1])); h = gap or c["gap_w_m2k"]; m = (h / 138 / .001) ** .5 * c["tube_pitch_m"] / 2; touch = f * c["floor_m2"] * h; up_k = f * c["pack_up_w_k"]
+    down = 1 / (1 / (touch * np.tanh(m) / m) + 1 / (2 * up_k)); link = 1 / (1 / touch + 1 / up_k)      # floor sheet as a fin between tubes, then half a pack; between the middles of the packs a gap and two halves
     up, _ = np.linalg.solve([[side + link, -link], [-link, side + down + link]], [.5, .5]); return 1 / (up + 1 / I["loop"]["coil_room_w_k"] + 1 / I["loop"]["flow_w_k"])
 
 

@@ -33,30 +33,35 @@ def cable(length, copper=67.4e-6, skin=.015, h=7.0, n=4):
     ka = 390 * copper; return n / (2 / np.sqrt(h * np.pi * skin * ka) + length / ka)
 
 
+def rib_leak(high, thick, foam=30):
+    return RIBS * SPAN * (slab(high, thick, foam=foam) - slab(foam=foam))
+
+
 def leak_table():
-    plain = slab(); rows = []
+    rows = []
     for name, high, thick, length, rim in (("as drawn", 30, 3, .03, .1), ("low ribs, long cable path", 25, 4, .25, .1)):
-        s, r = rib_stress(high, thick); d = {"ribs": RIBS * SPAN * (slab(high, thick) - plain), "cables": cable(length), "rim, kept 30 mm apart (ASSUMED)": rim, "bolts (ASSUMED)": .05, "vent, flap shut (ASSUMED)": .1}
+        s, r = rib_stress(high, thick); d = {"ribs": rib_leak(high, thick), "cables": cable(length), "rim, kept 30 mm apart (ASSUMED)": rim, "bolts (ASSUMED)": .05, "vent, flap shut (ASSUMED)": .1}
         rows += [dict(design=name, path=p, w_k=v) for p, v in d.items()] + [dict(design=name, path="SUM", w_k=sum(d.values())), dict(design=name, path=f"stress at 3 g, N/mm2: sheet {s:.0f}, rib {r:.0f}")]
     return pd.DataFrame(rows).round(3)
 
 
-def box(sides, ends, bottom, leak):
-    """W/K and foam kg with a thickness in mm for the two short sides at the rails, front and rear, and bottom. Mean areas, inner case 0.544 x 1.330 x 0.316 m."""
+def box(sides, ends, bottom, ribs, rest):
+    """W/K and kg of foam and 4 mm tray over the 30 mm box, with a thickness in mm for the two short sides at the rails, front and rear, and bottom. Mean areas, inner case 0.544 x 1.330 x 0.316 m."""
     x, y, z = .544, 1.330, .316; g, e, b = ((t + 8) / 1000 for t in (sides, ends, bottom)); X, Y, Z = x + 2 * e, y + 2 * g, z + b; ar = ((x * z + X * Z, sides), (y * z + Y * Z, ends), ((x * y + X * Y) / 2, bottom))
-    return sum(a / (.17 + t / 1000 / FOAM) for a, t in ar) + leak, sum(a * t / 1000 * 40 for a, t in ar)
+    tray = lambda g, e, b: (2 * (x + 2 * e + y + 2 * g) * (z + b) + (x + 2 * e) * (y + 2 * g)) * .004 * 2680
+    return sum(a / (.17 + t / 1000 / FOAM) for a, t in ar) + ribs + rest, sum(a * t / 1000 * 40 for a, t in ar) + tray(g, e, b) - tray(.038, .038, .038)
 
 
-def margins(old, new):
+def margins():
     T, S, ix = C.weather("Phoenix", FOLDER); a = ix.get_loc(pd.Timestamp("2023-07-05 07:00", tz="UTC")); sl = slice(a, a + 408); cold = pd.Series(C.weather("Minneapolis", FOLDER)[0]).rolling(72).mean().min(); rows = []
-    first, still, stirred, poor = C.loop_w_k(), C.floor_loop_w_k(), C.floor_loop_w_k(fans=True), C.floor_loop_w_k(gap=9); d30, l30, l45, l60 = box(30, 30, 30, old), box(30, 30, 30, new), box(45, 45, 30, new), box(60, 60, 60, new)
-    for name, (ua, kg), l, fan in (("first loop, 30 mm, as drawn", d30, first, 4), ("only low ribs", l30, first, 4), ("only 60 mm foam", box(60, 60, 60, old), first, 4), ("only a radiator twice as big", d30, 1 / (1 / first - 1 / 25 + 1 / 50), 4), ("only cold floor, no fans", d30, still, 0), ("only cold floor, with fans", d30, stirred, 4),
+    first, still, stirred, poor = C.loop_w_k(), C.floor_loop_w_k(), C.floor_loop_w_k(fans=True), C.floor_loop_w_k(gap=9); far, near = .25 + cable(.03), .25 + cable(.25); d30, l30, l45, l60 = box(30, 30, 30, rib_leak(30, 3), far), box(30, 30, 30, rib_leak(25, 4), near), box(45, 45, 30, rib_leak(25, 4), near), box(60, 60, 60, rib_leak(25, 4, 60), near)
+    for name, (ua, kg), l, fan in (("first loop, 30 mm, as drawn", d30, first, 4), ("only low ribs", l30, first, 4), ("only 60 mm foam", box(60, 60, 60, rib_leak(30, 3, 60), far), first, 4), ("only a radiator twice as big", d30, 1 / (1 / first - 1 / 25 + 1 / 50), 4), ("only cold floor, no fans", d30, still, 0), ("only cold floor, with fans", d30, stirred, 4),
                                    ("cold floor, low ribs, 30 mm", l30, still, 0), ("cold floor, low ribs, 45 mm sides, 30 bottom", l45, still, 0), ("cold floor, low ribs, 60 mm", l60, still, 0), ("cold floor, low ribs, 60 mm, 3 mm of air under the packs", l60, poor, 0)):
         for room in (28, 30):
             k = dict(way="loop", ua=ua, loop_ua=l, fans_w=fan, room=room, stop=(99, 98)); w = C.run(T[sl], S[sl], **k).iloc[240:]; h = C.run(T[sl] + C.I["hot_day_k"], S[sl], add_k=5, mohm=40, **k).iloc[240:]
-            rows.append(dict(design=name, box_w_k=ua, foam_kg=kg, loop_w_k=l, room_c=room, week_c=w.t.max(), hard_c=h.t.max(), kwh_72h_minneapolis_10=(ua * (10 - cold) - 14 - .27 * 10) * .072))
+            rows.append(dict(design=name, box_w_k=ua, foam_and_tray_kg=kg, loop_w_k=l, room_c=room, week_c=w.t.max(), hard_c=h.t.max(), kwh_72h_minneapolis_10=(ua * (10 - cold) - 14 - .27 * 10) * .072))
     return pd.DataFrame(rows).round(2)
 
 
 if __name__ == "__main__":
-    t = leak_table(); s = t[t.path == "SUM"].w_k.values; m = margins(*s); t.to_csv(C.HERE / "leaks.csv", index=False, lineterminator="\n"); m.to_csv(C.HERE / "margins.csv", index=False, lineterminator="\n"); print(t.to_string(), "\n", m.to_string())
+    t = leak_table(); m = margins(); t.to_csv(C.HERE / "leaks.csv", index=False, lineterminator="\n"); m.to_csv(C.HERE / "margins.csv", index=False, lineterminator="\n"); print(t.to_string(), "\n", m.to_string())

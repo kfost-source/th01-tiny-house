@@ -22,7 +22,7 @@ errors_k: {core_over_case: 2, probe_place: 1, switch: 1}      # ASSUMED; core: 1
 winter: {room_c: 20, hold_c: 10, warmer_w: 90, loop_below_c: 11}
 loop:                             # liquid loop to the rooms
   coil_room_w_k: 25               # radiator of about 240 x 120 mm with slow fans in the rooms, ASSUMED: no maker's figure read
-  flow_w_k: 105                   # 1.6 L/min of 40% glycol, 3.6 kJ/kgK, CALCULATED
+  flow_w_k: 105                   # 1.6 L/min of 50% propylene glycol mix, about 3.6 kJ/kgK (ASSUMED), CALCULATED
   plate_box_w_k: 13               # both end walls of the inner case, 2 x 0.43 m2 at 15 W/m2K, inside air stirred by a small fan, ASSUMED
   packs_air_w_k: 8.2              # only the front and rear faces of the packs are open: 2 x 1.33 x 0.31 = 0.82 m2 at 10 W/m2K, ASSUMED
   inside_fans_w: 4                # two fans of 2 W in the box; their heat stays in it. ASSUMED
@@ -39,6 +39,7 @@ cold_floor:                       # second loop design: the tubes also run under
   pack_up_w_k: 4.7                # three packs side by side, from bottom to top: 0.64 m2 x 1 W/mK / 0.155 m, and the steel cases
   face_w_m2k: 10                  # pack faces and end walls with fans; still air is still_air_w_m2k
   wall_w_m2k: 15
+  tube_pitch_m: 0.117             # two tubes between each pair of ribs, under a 1 mm sheet
   floor_m2: 0.64                  # 3 x 0.483 x 0.442
   end_m2: [0.82, 0.87]            # pack faces, end walls
   power_w: 11                     # as the loop, without the inside fans
@@ -47,4 +48,4 @@ four_packs:                       # two wide, two high, box 442 mm narrower: out
   {ua_out_w_k: 2.55, ua_floor_w_k: 0.18, heat_kj_k: 167, own_w: 5.3, plate_box_w_k: 9.0, packs_air_w_k: 5.5}
 loop_weight_kg:                   # ASSUMED, no part chosen except as an example. First design, 13.4; the review found the old 9.2 too low
   {watertight inner case 1 mm aluminium 1.9 m2: 5.2, tubes on two end walls with clamps: 0.8, two small pumps: 0.6, two inside fans: 0.3, radiator with fans: 1.0, metal tubes to the rooms with foam: 0.8, liquid 1 litre: 1.1, tank and expansion vessel: 0.5, two spring-shut valves and relief: 1.2, thermostat and leak alarm and wires: 0.6, fire-stop: 0.2, drain and relief pipe: 0.3, box 30 mm longer: 0.8}
-cold_floor_change_kg: {two inside fans: -0.3, tubes under the floor with clamps and liquid: 0.7, box 30 mm longer: -0.8}      # still air needs no wide gap for fans; 10 mm stay free
+cold_floor_change_kg: {two inside fans: -0.3, tubes under the floor with clamps and liquid: 1.2, box 30 mm longer: -0.8}      # still air needs no wide gap for fans; 10 mm stay free

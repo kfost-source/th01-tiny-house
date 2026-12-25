@@ -3,7 +3,7 @@
 <!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
 <rect width="1240" height="900" fill="#fff"/>
 <text x="30" y="38" font-size="24" font-weight="bold">Battery box: where heat gets past the foam</text>
-<text x="30" y="62" fill="#444">Cut across a rib, bottom corner of the box. Concept from ASSUMED inputs, not for building.</text>
+<text x="30" y="62" fill="#444">Cut across a rib, bottom corner of the box. Concept from ASSUMED inputs, not for building. The side foam grows to 45 mm.</text>
 <text x="80" y="102" font-size="20" font-weight="bold">As drawn</text>
 <text x="80" y="124" fill="#444">30 mm rib, touches the fire board</text>
 <rect x="80" y="160" width="528" height="400" fill="#8b98a5" />
@@ -42,7 +42,7 @@
 <rect x="30" y="690" width="22" height="16" fill="#8b98a5" stroke="#555"/>
 <text x="62" y="704" >tray 4 mm and rib, aluminium</text>
 <rect x="430" y="690" width="22" height="16" fill="#f6e3a1" stroke="#555"/>
-<text x="462" y="704" >foam 30 mm; 60 mm is the wish</text>
+<text x="462" y="704" >foam 30 mm; about 21 left under a tube</text>
 <rect x="830" y="690" width="22" height="16" fill="#c9b7a0" stroke="#555"/>
 <text x="862" y="704" >fire board 4 mm</text>
 <rect x="30" y="720" width="22" height="16" fill="#3b5b7a" stroke="#555"/>
@@ -51,7 +51,7 @@
 <text x="462" y="734" >battery pack</text>
 <rect x="830" y="720" width="22" height="16" fill="#c2571a" stroke="#555"/>
 <text x="862" y="734" >2/0 copper cable</text>
-<text x="30" y="785" font-weight="bold">All leaks past the foam, W/K</text>
+<text x="30" y="785" font-weight="bold">Leaks past the foam, W/K</text>
 <text x="330" y="785" font-weight="bold">ribs</text>
 <text x="420" y="785" font-weight="bold">cables</text>
 <text x="520" y="785" font-weight="bold">rim</text>
