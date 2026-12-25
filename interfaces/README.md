@@ -19,11 +19,12 @@ These sheets say what passes between two systems of the house, who owns it, and 
 | [ICD-11](ICD-11-towing-tanks.md) | Towing and water tanks: weight and moving water |
 | [ICD-12](ICD-12-battery-carts.md) | Battery on two carts and the house. **Record only: carts are out, the batteries stay on board** |
 | [Climate sequences](climate-sequences.md) | Which unit, fan, damper and screen does what in seven situations, and what happens when one fails. **Draft** |
-| [Disagreements, part 2](disagreements-2.md) | 46 more points where two designs disagree, N-01 to N-46, none settled |
+| [Disagreements, part 2](disagreements-2.md) | 54 more points where two designs disagree, N-01 to N-54; where they stand: [status](disagreements-status.md), [ready to close](disagreements-to-close.md) |
 | [Mismatches](mismatches.md) | Where two designs disagree, worst first |
 | [Status](status.md) | Running list: owner, status and decision for each mismatch |
 | [Load list](loads.yaml) | First full list of electrical loads, with gaps for the owners to fill (M-13) |
 | [First tests](first-tests.md), [dead pipes](dead-pipes.md) | What the first tests of the plan gave |
+| [ICD-14](ICD-14-floor-battery.md) | Battery pack under the floor, one set of sizes for five threads. **Draft,** nothing shown to work |
 | [ICD-13](ICD-13-cold-night-alarm.md) | The alarm that wakes people on a cold night: what wakes them, test, lamps, who does what. **Draft** |
 | [Test plan](test-plan.md) | How each connection and each safety point will be proven. **Draft** |
 | [Test plan, part 2](test-plan-2.md) | The same for ICD-08 to ICD-11 and the climate sequences. **Draft** |
