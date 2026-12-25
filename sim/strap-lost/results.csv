@@ -1,0 +1,11 @@
+part,number,value
+"gone: front, sun side","reserve on the wind force at 22 m/s, tested to 9 / 14 kN; real gust with 1.5 left",1.04 / 1.37; 18.3 / 21.0
+"gone: front, door side","reserve on the wind force at 22 m/s, tested to 9 / 14 kN; real gust with 1.5 left",1.13 / 1.50; 19.1 / 22.0
+"gone: middle, either side","reserve on the wind force at 22 m/s, tested to 9 / 14 kN; real gust with 1.5 left",1.31 / 1.50; 20.5 / 22.0
+"gone: rear, sun side","reserve on the wind force at 22 m/s, tested to 9 / 14 kN; real gust with 1.5 left",1.31 / 1.50; 20.6 / 22.0
+"gone: rear, door side","reserve on the wind force at 22 m/s, tested to 9 / 14 kN; real gust with 1.5 left",1.16 / 1.35; 19.3 / 20.9
+worst strap gone,"reserve at 15 m/s, tested to 9 / 14 kN",2.24 / 2.90
+worst strap gone,"reserve at 18 m/s, tested to 9 / 14 kN",1.55 / 2.01
+worst strap gone,"reserve at 22 m/s, tested to 9 / 14 kN",1.04 / 1.35
+rear slides 58 mm,"slack on the far side, mm / turn, degrees / sideways at the tyres, mm / rear wall beyond the anchor, mm",44 / 0.8 / 50 / -239
+rear slides 310 mm,"slack on the far side, mm / turn, degrees / sideways at the tyres, mm / rear wall beyond the anchor, mm",210 / 4.0 / 268 / 13

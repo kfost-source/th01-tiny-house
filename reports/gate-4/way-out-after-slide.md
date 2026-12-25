@@ -8,6 +8,7 @@
 
 - **The straps can warn, but only of an anchor that creeps or has let go in calm weather.** A switch on each strap notices about 5 mm of slack, 10 seconds later. **It does not show a weak anchor:** one that still holds 0.5 kN reads "good" and may let go in the gust that asks for 7 or 8. **So it raises no wind limit.** It only stops people from sleeping on with a strap already lost. Six switches, about $120 (ASSUMED).
 - **The case of 7 to 11 m/s is therefore not solved.** If one strap goes at a real 15 m/s, shell's sums leave 1.5 to 2.2 on paper to get out; unreviewed, one strap only, stiff anchors, no jerk. At 18 on wet ground at 2 degrees nothing is left.
+- **A test pull of 9 kN is not enough once a strap is lost; keep 14.** At a real 22 m/s the next strap then has next to nothing in hand with 9 (1.04), and 1.35 with 14. [Sums](#one-strap-gone-the-next-one-and-the-slide).
 - **After a slide:** steps travel with the house, hose and cord have 60 cm of free length, so that a slide of 40 cm in any direction pulls at nothing. People leave **by the rear door.**
 - **The worst open point is electric:** somebody who steps off with a hand on metal and a foot on wet grass. Electrical has to answer it before any of this is used.
 
@@ -45,6 +46,41 @@ Reserve with one strap lost, by shell's first sums (1.5 is asked):
 | Wet, 2 degrees | 1.5 | **1.0** | **18.4** |
 
 That gusts grow by a fifth while people leave is ASSUMED. **A forecast of 15 with an error of 7 is a real 22, over every figure in the last column.** Which strap shell takes away, and a second weak anchor in the same soil, are asked of shell.
+
+## One strap gone: the next one, and the slide
+
+Shell's sums of 05:01 UTC, **their review still running:** empty house on four legs, wet ground (friction 0.2), real gust of 22 m/s. **The house slides, it does not tip first;** with 1.5 on the wind the legs on the wind's side carry almost nothing, so tipping is close then. Last two columns ours (`sim/strap-lost/lost.py`).
+
+| Strap gone | Next strap gets, plain / with 1.5 | House slides, plain / with 1.5 | Reserve at 22 m/s if tested to 9 / 14 kN | 1.5 is kept up to a real gust of, 9 / 14 kN |
+| --- | --- | --- | --- | --- |
+| Front, sun side | 8.4 / 16 kN | 43 / 84 mm | **1.04** / 1.37 | **18.3** / 21.0 m/s |
+| Front, door side | 7.2 / 14 | 31 / 59 | 1.13 / 1.50 | 19.1 / 22.0 |
+| Middle, either side | 5.8 / 11 | 20 / 38 | 1.31 / 1.50 or more | 20.5 / 22.0 |
+| Rear, sun side | 3.9 / 12 | 13 / 121 | 1.31 / 1.50 or more | 20.6 / 22.0 |
+| Rear, door side | 4.8 / 18 | 58 / **310** | 1.16 / **1.35** | 19.3 / **20.9** |
+
+| Way | Gains | Costs | Verdict |
+| --- | --- | --- | --- |
+| **Test to 14 kN, as SAF-17 has it** | 1.35 instead of 1.04 at 22 m/s | nothing new: stand, bracket and anchors are drawn for it | **yes** |
+| Test to 18 kN | the full 1.5 at 22 | over the 14 kN that strap and anchor are rated for in use; stand and frame angle would have to be drawn again | no |
+| Two more straps at x 4,560, one on each side | nearer to the rear than the middle ones; not summed | two brackets on the frame, two anchors, about 45 minutes | ask shell, only if 1.35 is refused |
+| **Leave when a strap alarm sounds** | nobody sleeps on with five | above | **yes, with the 14, not instead of it** |
+
+**With one strap gone nobody stays, whatever the wind** over the 5 m/s limit. The 14 kN is only for the minutes until everybody is out, and for a strap that goes in the gust itself. **1.5 is then not kept above a real 20.9 m/s:** an engineer must accept that or lower the forecast limit on dry ground from 15 to 13. Shell's earlier table gives less for one strap lost on wet ground, 16 m/s; why is asked. **Until then the lower figure counts.**
+
+**What a slide at the rear does.** The house turns about its front straps (ASSUMED).
+
+| | 58 mm | 310 mm |
+| --- | --- | --- |
+| **Straps on the side it slides to** | 44 mm slack: the strap alarm sounds, but a hook can fall out. **Hooks with a latch** | 210 mm slack, hang loose. The next gust from the other side catches the house with a jerk: not in any sum |
+| **Rear wall** | 24 cm short of the anchors | stands over them. A tall anchor head would meet rail or jack |
+| **Wheels** | 5 cm sideways | up to 27 cm, more than a tyre's width: **a loose chock is left behind and the house can roll.** Chocks clamped between the two tyres travel along |
+| **Front legs** | hardly move here; 84 mm if a front strap goes | the same. Pads are locked to the legs, so they go too; ribs tear up the lawn and hold less afterwards |
+| **Rear jacks** | feet scrape | feet dig in and can bend the jack. **Rear jacks up, or on a loose skid plate,** when people sleep |
+| **Steps** | travel along | travel along if nothing stands in their way: 50 cm clear on both sides |
+| **Hose and cord** | follow | follow: about 32 cm of the 60 cm are used |
+
+**After any slide that can be seen the house is empty until legs, jacks, chocks, straps and frame angles have been looked at and all anchors pulled again.**
 
 ## Hose and cord
 
@@ -87,7 +123,7 @@ On the way, at a stop without anchors, people sleep aboard only within the limit
 
 ## For others to answer
 
-- **Shell:** which strap is lost in its sums; does the house slide or tip first then?
+- **Shell:** answered on strap and sliding. New: why 16 m/s on wet ground with one lost in the older table; the pull when a slack strap catches the house with a jerk; two more straps at x 4,560.
 - **Electrical and controls:** what counts when the voltage is high **and** the house must be left; insulated rail and steps; strap switches; power off by the strap alarm; a voice for this alarm.
 - **Layout and windows:** steps that hang, how the doors open, latch in wind.
 - **Trailer:** what happens to the front legs in a slide of 40 cm.
@@ -95,6 +131,7 @@ On the way, at a stop without anchors, people sleep aboard only within the limit
 ## Checks
 
 - **A separate reviewer had 7 findings,** worked in. The worst: the switch was sold as closing the gap although a soft anchor reads "good"; hose and cord parted only for a slide straight away from the post; the hand on a metal rail was forgotten; the door by the wind cannot be chosen in the dark. That took the "yes" out of the answer. **The corrections were not reviewed again.**
+- The lost-strap part of 05:01 UTC has not been reviewed yet.
 
 ## Not shown
 

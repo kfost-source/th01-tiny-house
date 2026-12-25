@@ -1,0 +1,42 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""One of six ground straps gone: what test pull is enough, up to what wind, and what the slide does to the parts (SAF-17).
+python sim/strap-lost/lost.py [--write]     (seconds, plain Python; --write renews results.csv)
+CALCULATED by hand formulas on top of the shell study's pulls and slides, which WAIT FOR THEIR REVIEW. Forces in kN, lengths in m, wind in m/s."""
+import csv, math, sys
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+GUST, SAFE, FORECAST = 22.0, 1.5, 7.0                     # real gust of shell's sums, factor on the wind force, taken off for a wrong forecast
+# shell study, passed on 2026-12-25 05:01: empty house, four legs, wet ground 0.2, the named strap gone: next hardest pull and largest slide in mm, at the plain gust and with 1.5 on the wind force
+SHELL = {"front, sun side": (8.4, 16.0, 43, 84), "front, door side": (7.2, 14.0, 31, 59), "middle, either side": (5.8, 11.0, 20, 38), "rear, sun side": (3.9, 12.0, 13, 121), "rear, door side": (4.8, 18.0, 58, 310)}
+STRAP = dict(anchor_y=1.507, bar_y=0.774, bar_z=0.615)    # strap-bracket.md
+REAR, TURNS, TYRES, WALL = 7.10, 2.70, (4.83, 6.51), 1.21 # rear strap; the house turns about its front straps, 1.97 and 3.265, middle taken; reach of the tyres; wall from the middle
+PAD, TYRE, FREE = 0.25, 0.24, 0.60                        # half a front pad, width of a tyre, free length in hose and cord
+
+
+def line(case):
+    """Pull = a * (wind force as a share of the one at 22) - b, through shell's two points. The pull starts late and grows faster, so between the points the line lies too high: careful."""
+    one, more = SHELL[case][:2]; a = (more - one) / (SAFE - 1); return a, a - one
+
+
+def left(case, test, gust=GUST): a, b = line(case); return min((test + b) / a, SAFE) / (gust / GUST) ** 2      # wind force may grow this many times before the next strap passes its test pull; nothing is read beyond shell's last point
+def gust(case, test, keep=SAFE): a, b = line(case); return min(GUST, GUST * math.sqrt((test + b) / a / keep))      # real gust at which `keep` is left
+def worst(test, g=GUST): return min(left(c, test, g) for c in SHELL)
+def limit(test, keep=SAFE): return min(gust(c, test, keep) for c in SHELL)
+
+
+def slide(s):
+    """A slide s at the rear, m: slack in the straps on the side it goes to, turn in degrees, sideways at the tyres' far end, rear wall beyond the anchor."""
+    dy = STRAP["anchor_y"] - STRAP["bar_y"]; old = math.hypot(dy, STRAP["bar_z"]); arm = REAR - TURNS
+    return round((old - math.hypot(dy - s, STRAP["bar_z"])) * 1000), round(math.degrees(math.atan(s / arm)), 1), round(s * (TYRES[1] - TURNS) / arm * 1000), round((WALL + s - STRAP["anchor_y"]) * 1000)
+
+
+def rows():
+    r = [(f"gone: {c}", "reserve on the wind force at 22 m/s, tested to 9 / 14 kN; real gust with 1.5 left", f"{left(c, 9):.2f} / {left(c, 14):.2f}; {gust(c, 9):.1f} / {gust(c, 14):.1f}") for c in SHELL]
+    r += [("worst strap gone", f"reserve at {g:.0f} m/s, tested to 9 / 14 kN", f"{worst(9, g):.2f} / {worst(14, g):.2f}") for g in (15.0, 18.0, 22.0)]
+    return r + [(f"rear slides {s} mm", "slack on the far side, mm / turn, degrees / sideways at the tyres, mm / rear wall beyond the anchor, mm", " / ".join(map(str, slide(s / 1000)))) for s in (58, 310)]
+
+
+if __name__ == "__main__":
+    for x in rows(): print(*x, sep=" | ")
+    if "--write" in sys.argv:
+        with open(HERE / "results.csv", "w", newline="", encoding="utf-8") as f: w = csv.writer(f, lineterminator="\n"); w.writerow(("part", "number", "value")); w.writerows(rows())
