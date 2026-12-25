@@ -215,6 +215,17 @@ c["skylight"] = [1714, 3538, 89, 995]; put("extinguisher", [1172, 1262, 1612, 17
 put("top plate at the glass door", [2490, 2740, 860, 1520, 562, 582], soft=True, mode="road", kg={"interior": 3}); C["over_budget"]["interior"] += 3
 put("hood", [3621, 4231, 1656, 2136, 1610, 1710]); put("fire board behind the hob", [3366, 4410, 2136, 2146, 900, 2440]); H_["kitchen frost drains"] = ["floor", 4516, 4564, 2036, 2084]
 put("kitchen frost pipe under the floor, out", [4515, 4565, 2036, 2271, -280, -200], kind="water", outside="rear", kg={"water_system": .3}); put("kitchen frost pipe under the floor, forward", [4150, 4515, 2221, 2271, -280, -200], kind="water", outside="rear", kg={"water_system": .4}); C["over_budget"]["water_system"] += .7
+# ways out and reach, 2026-12-25 (reports/gate-2/plan-5-ways-out.md). No wall and no big block moves
+# rear door: four treads in one folding piece that hangs on the guard bar with the plate; sums in rear_steps.py. Bar and lamps to frame version 1, 535 to 635 over the road
+put("rear guard bar", [4935, 5007, -60, 2206, -310, -210]); put("tail lamp, sun side", [5010, 5193, -60, 90, -310, -210]); put("tail lamp, door side", [5010, 5193, 2056, 2206, -310, -210])
+put("rear steps", [2490, 3740, 860, 1520, 0, 200]); put("table and stools, folded", [2490, 3240, 860, 1520, 200, 650]); put("top plate at the glass door", [2490, 2737, 860, 1520, 652, 677])      # 200 with tail piece and handrail
+for n_, y_ in (("sun", 910), ("door", 1470)): put(f"plate holder, {n_} side", [2750, 2963, y_ - 25, y_ + 25, 762, 887], soft=True, mode="road", kg={"interior": 1.5}); put(f"plate holder, {n_} side, front leg", [2857, 2865, y_ - 25, y_ + 25, 652, 762], soft=True, mode="road", kg={"interior": .5}); put(f"plate holder, {n_} side, rear leg", [2937, 2945, y_ - 25, y_ + 25, 652, 762], soft=True, mode="road", kg={"interior": .5})      # goes over the bar from above, pin below it; no hole in bar or rail.
+C["over_budget"]["interior"] += 5
+put("inside main switch", [1210, 1290, 800, 890, 1450, 1700]); put("extinguisher", [2092, 2184, 1600, 1700, 700, 1150], kg={"interior": 2}); C["over_budget"]["interior"] += 1
+put("grip at the top stairs", [-100, -30, 1565, 1595, 1250, 1750], soft=True, kg={"raised_part": .5}); C["over_budget"]["raised_part"] = C["over_budget"].get("raised_part", 0) + .5
+for n_, x_, z_ in (("front side lamp", (-2540, -2445), (1215, 1240)), ("front side reflector", (-120, -25), (190, 250)), ("rear side lamp and reflector", (4690, 4785), (190, 250))):
+    for s_, y_ in (("sun side", (-146, -140)), ("door side", (2286, 2292))): put(f"{n_}, {s_}", [*x_, *y_, *z_], kind="wall", outside="rear", kg={"rear_guard_tape": .1})
+# front clearance lamps: x -2600 to -2590, y -110 to -15 and 2161 to 2256, z 2370 to 2395. Not a block: the plan check allows nothing ahead of the front wall
 C["concepts"][A] = c
 
 

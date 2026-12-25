@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Ways out of floor plan 5: `reports/gate-2/plan-5-ways-out.md`, `interior/short/rear_steps.py`. Rear steps in one piece that hang on the guard bar, inside main switch by the bath wall, extinguisher on the bay's end panel, grip at the top stairs, side lamps. Hand sums only.
 - Frame version 1.1 (`chassis/frame-v1.yaml`, `reports/gate-2/frame-v1-1.md`): holders for the steps at both doors, stronger cross-member behind the neck, brackets for the floor bolts, 83 kg more.
 - Build plan, parts list, order sheets and first-money page brought to the frozen floor plan 5 and to the new frame file: battery frame lowered in between two standing rails, plug 140 mm at most, rear jacks 28 kN, both climate units on the rear wall with gas fans under them, three conditions for every battery lift, five night trials before the first night, exit lights twelve, electric wall heaters and the diesel heater's protection parts out. Still 84 steps and about $457,000.
 - Build plan follows the final working battery: two MG RS230 side by side between the axle tubes in one welded steel frame (new step F4) that goes in with the frame before the floors, fire floor without a hole, gas pipes tested at 0.3 kPa, drains clear of the battery, plates glued in by the panel maker, smoke door of the bed (new step I5). 84 steps, bills about $457,000.
