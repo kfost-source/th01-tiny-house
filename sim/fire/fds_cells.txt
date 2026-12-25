@@ -1,0 +1,12 @@
+Fire's characteristic width D* over the cell size. CALCULATED. Written by sim/fire/fds_cells.py.
+  fire | kW | D*, m | cells at 10 / 5 / 2.5 cm
+  bed fire, cases 1 and 2, 0 s after the alarm | 2 | 0.07 | 0.7 / 1.4 / 2.9
+  bed fire, cases 1 and 2, 28 s after the alarm | 8 | 0.14 | 1.4 / 2.7 / 5.5
+  bed fire, cases 1 and 2, 42 s after the alarm | 12 | 0.17 | 1.7 / 3.3 / 6.6
+  bed fire, cases 1 and 2, 58 s after the alarm | 19 | 0.20 | 2.0 / 4.0 / 7.9
+  bed fire, hard start, 0 s after the alarm | 3 | 0.10 | 1.0 / 2.0 / 3.9
+  bed fire, hard start, 28 s after the alarm | 24 | 0.21 | 2.1 / 4.3 / 8.6
+  bed fire, hard start, 42 s after the alarm | 41 | 0.27 | 2.7 / 5.3 / 10.7
+  bed fire, hard start, 58 s after the alarm | 66 | 0.32 | 3.2 / 6.5 / 12.9
+  pan or oil fire on the hob | 300 | 0.59 | 5.9 / 11.9 / 23.7
+  small model, 9.0 m3 | cells at 10 / 5 / 2.5 cm | 9,013 / 72,103 / 576,824
