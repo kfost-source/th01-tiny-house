@@ -2,12 +2,13 @@
 
 Made by `python bom/whole_house.py` from `candidates.yaml`. Read on public pages on 2026-12-25, some of them stored copies. Nobody was contacted, nothing is chosen or ordered. Weights and prices are the page's (SOURCED) unless marked; where a weight is missing, it was not found.
 
-**148 products for 48 lines. For 29 of them at least one meets what was read, always with a point open.** No page was found that shows any of them for the vibration of a trailer.
+**153 products for 49 lines. For 29 of them at least one meets what was read, always with a point open.** No page was found that shows any of them for the vibration of a trailer.
 
 **The owner of a line** picks one, or says no with the reason, and moves it into `whole-house.yaml`.
 
 ## Electrical design
 
+- **No exit light found with its own battery that charges from 12 or 24 V DC.** Those with a battery want 120 or 230 V, those for 24 V hang on one shared battery. Not found is not proof that none exists; a small battery box beside each 24 V lamp is the other way, not drawn.
 - **Hand-reset cut-outs are rated for AC, our circuits are DC.** That is the gap for almost every simple thermostat found.
 
 | Line | Needed for | Product | What was read | Weight, kg | Price | Stock | Fits? | Doubt |
@@ -31,6 +32,8 @@ Made by `python bom/whole_house.py` from `candidates.yaml`. Read on public pages
 | S-21 | exit lights | [RAB EREMOTEOUT-W, double remote lamp](https://www.rablighting.com/product/EREMOTEOUT-W) | 3.6 to 15 V, 2.4 W, 180 lm, IP65, 0 to 40 °C | 0.54 | not found | not read | misses something | maker's product page read, not the sheet; 12 V only, not 24; page does not say DC; not below 0 °C; no battery inside, needs a relay that lights it when power fails |
 | S-21 | exit lights | [Lithonia ELMRW series remote lamp](https://lithonia.acuitybrands.com/products/detail/1022747/lithonia-lighting/elmrw-emergency-remote-light-head/quantumr-led-adjustable-emergency-wet-location-remote-light-head) | 5 to 20 V DC, 1.05 to 5.8 W, 110 to 640 lm, wet places |  | not found | not read | misses something | maker's page read, not the sheet; exact order number, weight and temperature not found; not for 24 V; no battery inside, needs a relay that lights it when power fails |
 | S-21 | exit lights | [Fulham FHEM12RH13V1](https://www.fulham.com/PDFs/SpecSheets/FHEM12RH.pdf) | 3.6 V, 1.17 W, 137 lm, -5 to 45 °C |  | not found | not read | does not do it | 3.6 V only, 12 or 24 asked |
+| S-21 | exit lights | [Teknoware TWT8041W](https://teknoware.com/app/uploads/Teknoware_Products_EN_2023.pdf) | 24 V AC or DC, exit light, -30 to 50 °C | 0.69 | not found | not read | misses something | no battery inside, made for one central battery; light not read; seller in the US not looked for |
+| S-21 | exit lights | [American Permalight Power 150/22, glowing strip, 83-60227](https://www.arcat.com/datasheets/american_permalight/83-60227_Data_Sheet_4_.pdf) | 48 x 2 in, 150 then 22 mcd/m² after 10 and 60 minutes, UL 1994, -40 to 80 °C, no power |  | not found | not read | does not do it | marks the way, does not light the floor to 10 lux; must be lit before. Good beside the lamps, never in place of them |
 | E-10 | make the roof panels dead | [Tigo TS4-A-F, the same part, with transmitter RSS 490-00000-51](https://shop.solarcellzusa.com/products/tigo-energy-ts4-a-f-rapid-shutdown-receiver) | 80 V, 15 A, 700 W | 0.49 | $32.00; transmitter $52.71 | in stock at SolarCellz (undated copy) | misses something | Tigo names other makers' charge controllers as tested with it, NOT the MidNite Classic. Whether its signal upsets the arc detection is not known. Transmitter wants a steady 12 V |
 | E-10 | make the roof panels dead | [Tigo TS4-X-F, 509-340612-2501, newer and larger](https://sunwatts.com/rapid-shutdown-fire-safety-module-tigo-ts4-x-f/) | 80 V, 20 A, 800 W | 0.52 | $80 | out of stock | misses something | the same doubt about our controller |
 | E-06 | charge from the truck | [Victron Orion-Tr Smart 12/48-8, the same part](https://powerwerx.com/victron-energy-ori124838120-orion-tr-smart-1248-8a-380w-isolated-dc-charger) | isolated, 8 A, -20 to 55 °C | 1.8 | $219.30 | in stock at Powerwerx | meets what was read, a point open | not below -20 °C. The Orion XS ends at 35 V and is no substitute |
@@ -64,6 +67,7 @@ Made by `python bom/whole_house.py` from `candidates.yaml`. Read on public pages
 
 ## Controls
 
+- **Two kinds of siren, neither does all:** one plays our high-low sound on 12 or 24 V, one has the low tone that wakes best but plays nothing else. Whether both together at the bed are the answer is for controls and a circuit designer.
 - **No carbon dioxide alarm found that runs a night on its own battery, sounds at 2,000 ppm and is loud enough.** Five were read or listed.
 
 | Line | Needed for | Product | What was read | Weight, kg | Price | Stock | Fits? | Doubt |
@@ -88,6 +92,9 @@ Made by `python bom/whole_house.py` from `candidates.yaml`. Read on public pages
 | S-22 | small relays: watchdogs, voltage and 5% charge, heater against hood, room unit's smoke stop | [48 V voltage: Carlo Gavazzi DUB01CD48500V](https://docs.rs-online.com/ae47/0900766b813e1804.pdf) | ranges 5 to 50 and 20 to 200 V DC, over or under by switch, hysteresis 0 to 30%, delay 0.1 to 30 s, supply 24 to 48 V AC or DC ±15%, change-over 5 A at 24 V DC, -20 to 60 °C | 0.15 | £127.13 without tax | out of stock in a page copy of 2026-10-26 | meets what was read, a point open | 3 W all the time; one limit each; no test input stated. Feed it from 24 V: 48 V plus 15% is 55.2 V (CALCULATED) |
 | S-27 | READY loop of latches and jacks, lamp for hand switches | [lamp: ABB CL2-502Y, 1SFA619403R5023, yellow](https://assets.kele.com/product-assets/abb/skus/1sfa619403r5023/related/datasheet_428_1sfa619403r5023.pdf) | 24 V AC or DC, LED, front IP69K | 0.1 | not found | not read | meets what was read, a point open | lamp only, not the loop contacts; current not found; smallest order 10 stated in the sheet |
 | S-27 | READY loop of latches and jacks, lamp for hand switches | [lamp: Schneider XB4BW25B5, orange](https://uk.rs-online.com/web/p/pilot-lights/0283419) | 24 V AC or DC, 18 mA |  | £49.42 without tax | out of stock in an undated page copy | misses something | shop page, no maker's sheet read; the shop calls it a pilot light, but the number may be a lit push button: check; weight not found; lamp only, not the loop contacts |
+| S-29 | sirens, one in the rooms and one at the bed, each on its own battery | [Hosiden Besson Banshee 90001R5](https://uk.rs-online.com/web/p/electronic-sounders/7553996) | 9 to 30 V DC, 3 to 14 mA, 32 sounds from 420 Hz, high-low 800 and 1,000 Hz 87 dB at 12 V and 96 at 24 V in 1 m, second sound by wire, -40 to 70 °C, IP66 |  | £37.20 without tax | 71 in stock | misses something | sound table read on the sheet of its sister 90001R0; not low enough to wake heavy sleepers best; the pause of 5 s needs a timer; weight not found; not shown safe in burnable gas |
+| S-29 | sirens, one in the rooms and one at the bed, each on its own battery | [System Sensor HWL-LF, 520 Hz](https://s3.amazonaws.com/sdepot.com/lit/BRK001/LSERIES-LOW-FREQ_DS.pdf) | 16 to 33 V DC, 78 to 111 mA, 76 or 80 dBA by the UL test, 142 x 119 x 38 mm, 0 to 49 °C, 520 Hz |  | not found | not read | misses something | the low tone made for bedrooms, but only that tone: no high-low sound; not on 12 V; ten times the current, which the chain batteries were not sized for; indoors only; weight not found |
+| S-29 | sirens, one in the rooms and one at the bed, each on its own battery | [Potter LFH-24W, 520 Hz](https://www.pottersignal.com/product/datasheet/8830068_LFH.pdf) | 16 to 33 V DC, 72 to 157 mA, 78 to 83 dBA at 10 ft, 0 to 49 °C, 156 x 140 x 41 mm |  | not found | not read | misses something | as the System Sensor: one tone, 24 V only, high current; weight not found |
 
 ## Trailer
 

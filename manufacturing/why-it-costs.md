@@ -13,7 +13,7 @@
 | 3. You pull cables and hang pipes; licensed people plan, connect, test and sign | **$394,000 to 400,000** | 100 hours or more; only where the state and the professionals agree |
 | **Real tests, needed before anyone uses the house** | **+ $36,000 to 113,000** | In none of the sums above |
 
-- **Changes 1 and 2 touch no safety rule,** if the test pieces are glued before in a garage held at 18 to 25 °C with the same glue and method, and floor and hoist are checked before the first panel. Ask for a month-by-month extension and the right to come back in for a repair. Without such a site only the cheaper rent is left: about $419,000.
+- **Changes 1 and 2 touch no safety rule,** if the test pieces are glued before in a garage held at 18 to 25 °C with the same glue and method, and floor and hoist are checked before the first panel. Ask for a month-by-month extension and the right to come back in for a repair. **Today nobody may sleep in the house yet, and the trials need a few nights in it. Until the sleeping rules allow that, count only the cheaper rent: about $419,000 to 429,000,** and $403,000 to 413,000 with changes 2 and 3.
 - **Change 3 changes a rule of the plan:** who does the work, not who checks it. You never touch battery, cable lugs, earth wires or the roof panels' wires.
 - With a hall of your own instead of change 1, and 2 and 3 too: about $375,000.
 

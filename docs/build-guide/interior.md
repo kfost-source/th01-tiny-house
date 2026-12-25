@@ -42,10 +42,11 @@ Linings, kitchen, bath and furniture. Leave the gaps that the shell needs to sta
 * [Common hand tools]{Qty: 1, Cat: tool}
 * [Router with track, or a CNC cutting service, and a vacuum on the cutter]{Qty: 1, Cat: tool}
 
-1. Fix each cupboard to inserts at two or more places.
-2. Leave 20 mm of vented gap at outer corners and over the wheel covers.
-3. Fit two latches to every door and drawer.
-4. Set the hob with its fire lining.
+1. **First pull-test one piece of the board, 300 x 300 mm.** Every corner gets glue and eight rivets, each end of a wall rail five. Every door gets three hinges (light board study; calculated, not tested).
+2. Fix each cupboard at two or more places. **Its bolts go right through the rail with a washer, never into a glued-in nut of the board.** The plate inside the house wall is not designed yet.
+3. Leave 20 mm of vented gap at outer corners and over the wheel covers.
+4. Fit two latches to every door and drawer.
+5. Set the hob with its fire lining.
 
 >i The stairs hold storage, and the table folds away.
 

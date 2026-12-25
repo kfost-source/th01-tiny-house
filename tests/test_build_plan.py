@@ -142,3 +142,14 @@ def test_order_sheets_say_do_not_send():
     for f in F:
         t = f.read_text(encoding="utf-8")
         for h in ("**Not before:**", "## Sizes and loads", "## Still open", "## Papers to ask for", "## When it arrives"): assert h in t, (f.name, h)
+
+def test_first_money_adds_up():
+    import re
+    t = (plan.HERE / "first-money.md").read_text(encoding="utf-8"); cost = {}
+    for row in re.findall(r"^\| (\d+) \|(.*)$", t, re.M):
+        a = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", row[1].split("|")[1])][:2]
+        cost[int(row[0])] = (a[0], a[1] if len(a) > 1 and int(row[0]) != 6 else a[0])
+    assert sorted(cost) == list(range(1, 15))
+    low, high = (sum(c[i] for n, c in cost.items() if n != 14) for i in (0, 1))
+    first = [sum(cost[n][i] for n in range(1, 6)) for i in (0, 1)]
+    for a, b in ((low, high), first): assert f"${a:,} to ${b:,}" in t

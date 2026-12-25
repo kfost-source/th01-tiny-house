@@ -2,7 +2,7 @@
 
 Made by `python bom/whole_house.py` from `parts.csv` and `whole-house.yaml`. The same table for a spreadsheet: `whole-house.csv`.
 
-**158 lines: 10 chosen, 78 candidates, 45 without a product, 25 ruled out.** Nothing is bought, nobody was asked for a quote, and every choice is provisional. 26 products have no price and 33 no weight.
+**159 lines: 10 chosen, 78 candidates, 46 without a product, 25 ruled out.** Nothing is bought, nobody was asked for a quote, and every choice is provisional. 26 products have no price and 33 no weight.
 
 Read on 2026-12-25 from the merged reports and all open branches. It holds what is bought as a product, and gaps where a bought part has no product. It does not hold the frame, body, tanks' shapes and other things made for this house: their material is in `manufacturing/cost.yaml`. Links and prices were not all read again.
 
@@ -47,7 +47,8 @@ Products found since then, for the owner to judge: [candidates.md](candidates.md
 | S-10 | carbon dioxide alarm at the bed, own battery, 2,000 ppm, 75 dBA | 1 | Forensics wall monitor, $895, has no battery. Kidde KEKCO2MB, a lead, out of stock |  | Controls |
 | S-17 | eye rinse for 15 minutes, no power, 22.5 L | 1 | **No acid aboard before it is in place and tried** (build step D5). Place chosen on paper over the garden tray, not drawn in floor plan version 3. Read: 27 kg full, 1.6 empty; empty on the road | 4 | Water study |
 | S-20 | alarms with their own battery: power off, heat 28 and 30 °C, frost 4 °C, drinking tank 25 °C | 5 | P-07, P-08, P-09, P-10, P-56 | 3 | Safety list |
-| S-21 | exit lights | 4 | P-28. Not on 120 V: 12 or 24 V from the alarm battery, or a lamp with its own battery that charges from there | 3 | Electrical design |
+| S-21 | exit lights | 7 | P-28. Seven: two at the bed windows, two at the front door, two at the rear door, one on the bed stairs; the bed first. A battery in each lamp, one shared battery would darken every way. Not on 120 V: 12 or 24 V from the alarm battery, or a lamp with its own battery that charges from there | 4 | Electrical design |
+| S-29 | sirens, one in the rooms and one at the bed, each on its own battery | 2 | 75 dBA at the pillow with the bed door shut, each alone. Must play a high-low sound of 3 s with 5 s of silence. The second sounder at the bed is not counted here | 3 | Controls |
 | S-22 | small relays: watchdogs, voltage and 5% charge, heater against hood, room unit's smoke stop | 1 | P-20, P-30, P-51, P-63, P-65 | 4 | Controls |
 | F-14 | bed door that shuts at every smoke alarm | 1 | Door, seals, holder with its own battery | 5 | Fire and way out |
 | B-11 | triple glass for the two bed windows, bath window and rear glass door, in our own frames | 4 | With frames 31, 31, 25 and 44 kg, CALCULATED; a glass-fibre shop makes the frames (order sheet 07e). No glass maker named for the panes. All windows and doors about $10,600, rough. Reserve for the rear door: Cascadia Universal |  | Sun screens, windows and doors |
@@ -299,7 +300,8 @@ The settled rows add up to +12 kg (CALCULATED). **This is not a change to the ho
 | S-18 | ladders at the two bed windows | [Duo-Safety 750-A, 8 ft](https://cdn.shopify.com/s/files/1/0565/0720/3649/files/750A.pdf) | 2 | 6.4 SOURCED | 8 | not found | candidate | Owner's quick guides | Recommended to draw. A dealer's page data shows $340.18, not confirmed (gate2/escape-times). With hooks and handles 9.2 kg each in the truck list. The two and a short one for the bath weigh 30.4 kg and ride in the truck; the rear window needs none (gate4/handbook-gooseneck, gate4/loading-plan) |
 | S-19 | hand water mist | UltraFire 2 L water mist | 1 | 3.9 SOURCED |  | [£55.21](https://www.safelincs.co.uk/2-litre-water-mist-fire-extinguisher-ultrafire/) | ruled out | Fire and way out | DEC-038 keeps water spray only as a test (gate3/bed-fire) |
 | S-20 | alarms with their own battery: power off, heat 28 and 30 °C, frost 4 °C, drinking tank 25 °C | none | 5 |  |  |  | no product found | Safety list | P-07, P-08, P-09, P-10, P-56 (safety/protections.md) |
-| S-21 | exit lights | none | 4 |  |  |  | no product found | Electrical design | P-28. Not on 120 V: 12 or 24 V from the alarm battery, or a lamp with its own battery that charges from there (safety/protections.md) |
+| S-21 | exit lights | none | 7 |  |  |  | no product found | Electrical design | P-28. Seven: two at the bed windows, two at the front door, two at the rear door, one on the bed stairs; the bed first. A battery in each lamp, one shared battery would darken every way. Not on 120 V: 12 or 24 V from the alarm battery, or a lamp with its own battery that charges from there (safety/protections.md; ICD-14 section 4) |
+| S-29 | sirens, one in the rooms and one at the bed, each on its own battery | none | 2 |  |  |  | no product found | Controls | 75 dBA at the pillow with the bed door shut, each alone. Must play a high-low sound of 3 s with 5 s of silence. The second sounder at the bed is not counted here (ICD-13 section 3, ICD-14 section 4) |
 | S-22 | small relays: watchdogs, voltage and 5% charge, heater against hood, room unit's smoke stop | none | 1 |  |  |  | no product found | Controls | P-20, P-30, P-51, P-63, P-65 (safety/protections.md) |
 
 ### Furniture and finishes

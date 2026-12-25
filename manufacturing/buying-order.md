@@ -2,7 +2,7 @@
 
 > **DO NOT BUILD FROM THIS.** On paper only, 2026-12-25. Nothing is bought, chosen for good or called safe. Prices are likely values from `cost.yaml`, mostly ASSUMED.
 
-**Answer: today, buy nothing big.** First single samples and their tests. Then the engineers sign the drawings (step P6). Then the ten things the frame and the body are built around, delivered and measured before any metal is cut. The rest comes later, when its place exists and can be measured.
+**Answer: today, buy nothing big.** Which test to pay for first: [first-money.md](first-money.md). First single samples and their tests. Then the engineers sign the drawings (step P6). Then the ten things the frame and the body are built around, delivered and measured before any metal is cut. The rest comes later, when its place exists and can be measured.
 
 | Wave | What | When | Money |
 | --- | --- | --- | --- |
