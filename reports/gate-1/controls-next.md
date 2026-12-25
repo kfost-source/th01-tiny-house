@@ -49,7 +49,7 @@ A rule is done when the logic or the wiring has it, the simulated house can brea
 
 | # | Rule | Test |
 | --- | --- | --- |
-| 4.1 | Forecast low under -20 °C: nobody sleeps in the house, except on shore power with two heaters tried that evening. Warn the evening before. No forecast in winter: use the falling outdoor temperature and say so | Forecast -19 and -21 °C; no internet |
+| 4.1 | Forecast low under -20 °C: nobody sleeps in the house, also not on shore power. Warn the evening before. No forecast in winter: use the falling outdoor temperature and say so | Forecast -19 and -21 °C; no internet |
 | 4.2 | Shore power fails in such a night: wake people at once | Failure at 03:00 |
 | 4.3 | Diesel and power both out: leave within 2 hours. Diesel out, power on, colder than -20 °C: the same | -30 and -21 °C |
 | 4.4 | Diesel out at -20 °C or warmer: people may stay on the climate units while the battery is above 50% | Battery falls through 50% at night |
