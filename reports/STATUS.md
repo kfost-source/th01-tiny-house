@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Cold nights, hood air, refrigerant (2026-12-25)
+
+- **Diesel heater left out, provisionally.** Once the electricity is gone there is no heat. In frost only on a cleared road with a warm building within walking distance. SAF-22 stays not met until the owner accepts a weaker promise.
+- **Sleeping on battery stays forbidden under a forecast low of +10 °C.** With 27 kWh, once built and tested, one night down to 0 °C can be reached; the rule counts kWh above empty, not percent.
+- **Nobody sits and nothing stands under a refrigerant trough.** SAF-25 stays not met.
+- **Hood: 75 L/s, with an air flap of its own.** Until then nobody cooks with the house shut.
+- **Checked** by two separate reviewers, 6 and 8 findings, all acted on. Not checked again: the kWh table, 75 L/s, the machine list.
+- **Files:** `reports/gate-2/without-diesel-heater.md`, `nights-on-27-kwh.md`, `hood-air.md`, `machines.md`. **Next:** test that the garden unit's heat reaches the bed; place of the flap; how often the sun fills the battery in winter.
+
 ## What holds the roof panels (2026-12-25)
 
 - **On paper only, SAF-08 stays not shown.** Fixed as the maker asks, a roof panel holds 0.95 times the wind of our rule; 2.0 is asked. The old wind factor of 1.4 was a guess and too low: 1.7 measured on a house model, up to 2.5 by the US code.
