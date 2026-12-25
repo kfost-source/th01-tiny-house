@@ -35,7 +35,7 @@ def one(a):
     full, winter = S.months((a, c, site, "damper in use")), S.months((a, c, site, "damper in use"), range(1, 13)); out = []
     for f, w, p in zip(full, winter, S.months((a, part, site, "damper in use"))):
         r = f if f["runs"] and f["grams"] >= w["grams"] else max(w, p, key=lambda z: z["grams"])
-        out.append(dict(place=place, mushroom_batches=batches, outside_power=shore, lamp_umol_j=lamp, skylight_m2=sky, leaf_m2=leaf, light=(r["lamp_kwh"] - r["lamp_lost_kwh"]) * S.H.MOLKWH, site=site, month=r["month"], grams=r["grams"], mushrooms=r["mushrooms_g"], leafy=leaf_share(r) * (r["grams"] - r["mushrooms_g"]), runs=r is f, mode="full" if r is f else "winter" if r is w else "part", outside=r["outside_kwh"], lamps=r["lamp_kwh"] - r["lamp_lost_kwh"], kinds=len(json.loads(r["mix"])) + (batches > 0) if r["mix"] else 3 + (batches > 0)))
+        out.append(dict(place=place, mushroom_batches=batches, outside_power=shore, lamp_umol_j=lamp, skylight_m2=sky, leaf_m2=leaf, light=(r["lamp_kwh"] - r["lamp_lost_kwh"]) * S.H.MOLKWH, site=site, month=r["month"], grams=r["grams"], mushrooms=r["mushrooms_g"], leafy=leaf_share(r) * (r["grams"] - r["mushrooms_g"]), runs=r is f, mode="full" if r is f else "winter" if r is w else "part", limits=r["full"], mix=r["mix"], outside=r["outside_kwh"], lamps=r["lamp_kwh"] - r["lamp_lost_kwh"], kinds=len(json.loads(r["mix"])) + (batches > 0) if r["mix"] else 3 + (batches > 0)))
     return out
 
 

@@ -74,6 +74,7 @@ def solve(cl, case="exp", o=BASE, min_g=0.0, goal="nutrition", grid=False, extra
     e = P["energy_winter" if winter else "energy_full"]; keep = sum(x["value"] for k, x in e.items() if k not in ("garden_lights", "dehumidify", "heat_cool", "frost"))
     lamps = [(ip[i], 1 / MOLKWH) for i in range(n)]
     if not grid: add(lamps + [(ih, 1)], 0, cl["pv"] - keep + o["energy_extra"], "energy")
+    if "lamp_mol" in cl: add([(ip[i], 1) for i in range(n)], 0, cl["lamp_mol"], "lamp light")          # most lamp light the house can dry after, mol/day, used by plan5_food.py
     for k, z in lines: add([(ih, 1)] + light(-k), z, np.inf, "climate")
     add(light(V), 0, o["drying"] - o["people_vapor"], "drying"); add(light(w1), 0, o["drying"] - w0, "drying")
     add([(ia[i], C.labor_min_m2_day[c]) for i, c in enumerate(crops)], 0, o["labor"] - o["mushroom_labor"], "care time")
@@ -91,7 +92,7 @@ def solve(cl, case="exp", o=BASE, min_g=0.0, goal="nutrition", grid=False, extra
     # lamps and climate are only lower bounds inside the program; set them to exactly what is needed before reporting
     r.x[ip] = np.maximum(0, r.x[il] + r.x[ix] - r.x[ia] * np.array([cl[C.zone[c]] for c in crops])); mol = float((r.x[il] + r.x[ix]).sum()); r.x[ih] = max(0.0, max(k * mol + z for k, z in lines))
     a, l, p = r.x[ia], r.x[il] + r.x[ix], r.x[ip]; g = y * (r.x[il] + EXTRA * r.x[ix]); cov = (mu + sum(g[i] * F[c].values for i, c in enumerate(crops))) / np.array(list(NEED.values()))
-    use = A @ r.x; full = [t for t in ("energy", "drying", "care time", *[f"area {z}" for z in o["area"]]) if any(t2 == t and h_ > 0 and h_ - u_ < 1e-3 * h_ for h_, u_, t2 in zip(hi, use, tag))]
+    use = A @ r.x; full = [t for t in ("energy", "drying", "care time", "lamp light", *[f"area {z}" for z in o["area"]]) if any(t2 == t and h_ > 0 and h_ - u_ < 1e-3 * h_ for h_, u_, t2 in zip(hi, use, tag))]
     return dict(score=float(np.minimum(cov, 1).mean()), grams=float(g.sum() + MUSH[case]), crops=int((a > 1e-6).sum()) + 1, area=float(a.sum()), mol=float(l.sum()), lamp_kwh=float(p.sum() / MOLKWH), climate_kwh=float(r.x[ih]), machine_l=float(w0 + w1 * mol),
                 left_kwh=float(cl["pv"] - keep), vapor=float(l.sum() * V + o["people_vapor"]), care_min=float((a * C.labor_min_m2_day.values).sum() + o["mushroom_labor"]), full=" + ".join(full),
                 cover=dict(zip(nu, cov.round(3).tolist())), mix={c: dict(m2=round(a[i], 2), mol=round(l[i], 1), g=round(g[i])) for i, c in enumerate(crops) if a[i] > 1e-6})
