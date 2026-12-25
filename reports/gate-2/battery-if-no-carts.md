@@ -25,7 +25,7 @@
 - **Not a store for the sun.** With 5 A a string the batteries take only about 2.7 kWh on a good day, and a refill takes 16 to 20 hours from half full, 24 from a fifth (electrical, hand sums, not reviewed).
 - **A charger that sticks:** one at 35 A makes up to 350 L of hydrogen an hour, enough for 9 m³ of burnable air; several make more. The battery can heat itself, swell and give off poisonous hydrogen sulfide (rotten eggs). **So a second cut-off, apart from all chargers, must disconnect hookup, sun and truck on high voltage, heat or hydrogen, and sound an alarm.** At a hydrogen alarm or a smell of rotten eggs everybody goes out at once, touches no switch or plug, and nobody opens the box.
 - **Frost:** an empty lead battery freezes at about -6 °C, half full at -25 ([maker](https://lifelinebatteries.com/wp-content/uploads/2015/12/manual.pdf)), a full one far lower. Charging a frozen one can burst it. The box needs insulation and a lock on all charging while it may be frozen, and loads must stop before it is empty.
-- **Place:** a vented box open only to the outdoors, never at the bed or in the rooms, away from air inlets and sparks. Behind the wheels on paper, but the space there is still too short for a block of eight. A fire engineer must look at it.
+- **Place:** a vented box open only to the outdoors, never at the bed or in the rooms, away from air inlets and sparks. Behind the wheels on paper, only if the grey water tank moves. A fire engineer must look at it.
 
 ## What the six roof panels still do
 

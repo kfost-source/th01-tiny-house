@@ -32,7 +32,9 @@ The earlier pages say 370 kg "or more". This is the more: drive wheels, plugs in
 
 **Both ahead of the wheels, across the middle line, at about x 1,110 to 1,610 and 1,620 to 2,120.** The plan is free there once the old battery box is gone; cross-members are not checked. **But climate reports that the diesel heater now stands there:** x 1,950 to 2,600 in layout's newest plan, exhaust to the sun side at x 2,100. The second cart as drawn hits it.
 
-**The fire thread's judgement: the heater goes back behind the wheels,** about 1.7 m from the carts (ICD-12 section 7, branch `gate3/battery-carts`). Better, not proven: 3 m stays the aim, a lock stays needed, and its exhaust near the rear way out must be judged again. The proposal below, 0.17 m with the fuel tank beside the cart, is **refused.**
+**The heater has no place beside the carts.** The fire thread wants it back behind the wheels (ICD-12 section 7, branch `gate3/battery-carts`). Layout finds that it hits the grey water tank there and that its exhaust would end near the rear glass door (`gate2/interior-short`, af72790). Beside the carts with 0.17 m is **refused.** The strip outside the rail is the carts' way out.
+
+**So the carts keep these places only if the house has no diesel heater.** On the plan both then fit, and the low power box can stay (it ends at x 1,100, the first cart begins at 1,110). It saves about 26 kg. Nobody may sleep while it runs or on battery heat in frost anyway. **But then nothing heats when both heat pumps fail or it is too cold for them,** DEC-017 and SAF-22 ask for the heater, and SYS-006 for heat for 24 hours. Climate must judge. If the heater must stay, **the carts have no place.**
 
 **Older proposal:** both carts move forward to about x 760 to 1,260 and 1,280 to 1,780. That leaves only about 0.17 m to the heater, not the 1.0 m climate asks (ASSUMED value). So instead of distance:
 

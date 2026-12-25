@@ -59,4 +59,5 @@ def test_lead_box():
     import hookup as K
     assert sum(K.BOX[4].values()) == 155 and sum(K.BOX[8].values()) == 300
     assert K.percent_hydrogen(20) < 1 < K.percent_hydrogen(20, 2) < K.percent_hydrogen(35, 2) < 4
+    assert K.grid(171, 330) == (3, 3) and K.grid(330, 171) == (1, 7)      # eight fit in three rows of three only
     assert K.cools_to(24) < -6      # an empty one would freeze within a day
