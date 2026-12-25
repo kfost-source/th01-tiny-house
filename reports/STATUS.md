@@ -162,6 +162,16 @@
 - **Checked:** by a separate reviewer who followed the quick start, 21 findings, acted on or flagged; corrections tested, not reviewed again.
 - **Next:** handbook thread corrects the older pages; electrical: safe way to switch off wet ground panels; trailer: unhitching steps, hitch figures; structures: anchor pull test.
 - **Files:** `handbook/guides/`, `reports/gate-4/owner-guides.md`, `sim/owner-guides/`, `tests/test_handbook.py`.
+## Daily electricity without the garden (2026-12-25)
+
+- **Six roof panels do not carry the house in any of the five cities,** not even as a yearly average. The yearly balance counted about 3 kWh a day too little; the load list gives 10.2 before heating and cooling. Electrical is redoing its table.
+- **Real products save about 2 kWh a day,** 7 kg lighter, about $3,000: low-power water valves 0.56, 75 L refrigerator 0.37, fresh-air exchanger 0.36, dish off at night 0.23, pressure cooker 0.22, inverter B off 0.20, contactor coils 0.10. Still short by 0.5 (Phoenix) to 4.4 (Minneapolis).
+- **The hot water valves have no low-power product yet;** about half of the valves' 0.56 hangs on that.
+- **Battery half A carries too much** while B has some to spare in Denver and Phoenix.
+- **The fresh-air exchanger of the study is no longer made.** Proposed: RenewAire EV Premium S with a preheater to -10 °C (`reports/gate-2/air-exchanger.md`). Both fans run on in frost. Not solved: too loud at the pillow by 12 to 15 dBA without a silencer; no frost test; place in the layout.
+- **Checked:** two separate reviews (13 and 11 findings), answers changed; corrections not reviewed again. Nothing measured.
+- **Files:** `reports/gate-2/daily-power.md`, `electronics/daily-power/`, `sim/air-exchanger/`, `tests/test_daily_power.py`, `tests/test_air_exchanger.py`.
+
 ## Solar panels hinged to the house or on its walls (2026-12-25)
 
 - **Closed (DEC-039): six fixed on the roof, none that move, none on the walls.**
