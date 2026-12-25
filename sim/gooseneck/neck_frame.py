@@ -83,6 +83,9 @@ def box(f, pieces, joint):
 def finish(f, c, pin, N, R, step_x, wx, ax):
     """Loads, axles or legs. N: beams ahead of step_x, R: rails behind it."""
     L = f.links.append; rl = Q["rail"]; rz = rl["z"]
+    if "axle_brace" in Q:
+        X = f.n; a, b = (Q["cross"][k] for k in ("ahead of the axles", "behind the axles")); at = {(x, s): next(i for n, *ij, q in f.bars if n == "cross-members" for i in ij if abs(X[i][0] - x) < 1 and abs(X[i][1] - s * rl["y"]) < 1) for x in (a, b) for s in (-1, 1)}; z = Q["axle_brace"]["z"]
+        for s in (-1, 1): m = f.member("axle brace", (a, .93 * s * rl["y"], z), (b, -.93 * s * rl["y"], z), sec(Q["axle_brace"]["sec"])); L((at[a, s], m[0])); L((at[b, -s], m[-1]))
     f.pin = pin; up, br, sd = c["up"], c.get("brake", 0), c.get("side", 0); tot = 0; it = items() + ([(Q["legs"]["people"], Q["legs"]["people_x"], 2200, 1500), (Q["legs"]["tanks"], Q["legs"]["tanks_x"], 600, 1500)] if c.get("legs") else [])
     pt = {s: (N[s], R[s]) for s in (-1, 1)}
     for m, x, z, ln in it:

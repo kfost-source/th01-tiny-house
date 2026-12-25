@@ -61,7 +61,7 @@ def design(n, o):
     """Frame sized at the cap, then the likely weight."""
     h = house(o); run = sum(C["running"].values()); pin = o["kind"] == "pin"; frame = 550; cap = C["cap"]
     for _ in range(6):
-        parts = lambda f: [(f * (.3 if pin else .16), (o["neck"] - o["nose"]) / 2 if pin else 1.0, 1.75 if pin else .5, o["neck"]), (f * (.7 if pin else .84), o["neck"] + o["body"] / 2, .55, o["body"])]
+        parts = lambda f: [(f * (.5 if pin else .16), 1.5 if pin else 1.0, 1.75 if pin else .5, o["neck"]), (f * (.5 if pin else .84), o["neck"] + o["body"] / 2, .55, o["body"])]
         it = h + parts(frame); m = sum(i[0] for i in it) + run; full = it + [(cap - m, o["neck"] + o["body"] / 2, 1.2, .9 * o["body"])]; hi, nk = 0, 0
         for s, sh in ((a, b) for a in CH["loads"]["axle_share"] for b in (o["share"], o["most"])):
             ax = axle_for(full + [(run, "axle", .4, .9)], sh)
