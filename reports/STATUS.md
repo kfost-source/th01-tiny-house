@@ -101,7 +101,7 @@
 - **Beds (DEC-050, provisional):** **redone 2026-12-25 for the lower sills of plan 3** (2.23 and 1.70 m above the road): a ladder made to measure, 2.31 m, rails of glass-fibre tube because the frame may be live, two pull-out feet for ground up to 15 cm higher or lower, leaning from two pivots 0.10 m under the sill, foot on a plate, a post on the wall. **Bath:** 1.4 m of ladder hanging upright. One ladder cannot do both. 53.6 kg in the truck, 20.5 in the house. Open: holds at the hole's edge only simulated by shell, the bath with nothing to spare, a maker who states the load in writing, the wet test for 24,000 ohm (no window reaches it on paper: with a live frame none is shown as a way out), nobody has climbed it.
 - **SAF-40 and SYS-011 are not met:** 53 s with a window each, 70 with one jammed (63 with both on the ladder), 83 to 98 with a person who needs help; 60 allowed. Whether such a person may sleep in the raised bed is for the owner to decide.
 - **Not shown:** a seller who may sell it to us, the ladder at our angle, soft or sloping ground, wall inserts, that anyone gets down. Four separate reviews, 40 findings, acted on; last corrections not reviewed again.
-- **Files:** `reports/gate-2/escape-ladder-design.md`, `sim/ladders/`, `tests/test_ladders.py`. **Next:** shell runs the bath frame and the beds' lower row; wall plates, arms and caps drawn; one mock-up.
+- **Files:** `reports/gate-2/escape-ladder-design.md`, `sim/ladders/`, `tests/test_ladders.py`. **Next:** wall plates outside, arms and caps drawn; one mock-up.
 
 ## Escape window latches, and moving solar panels (2026-12-25)
 
