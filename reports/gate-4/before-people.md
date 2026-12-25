@@ -97,4 +97,4 @@
 2. **Braking on wet roads** (sway, trailer).
 3. **Rolling over and a burst tyre** (sway).
 
-**Checked** by a separate reviewer: 14 findings, acted on; six states became worse, none better. The corrected page was not reviewed again.
+**Checked** by a separate reviewer: 14 findings, acted on; four states became worse, none better. The corrected page was not reviewed again.
