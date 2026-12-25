@@ -4,26 +4,36 @@ house: {kg: 5530, axle_ref: 5670, hitch_ref: 0.193, pack_x_ref: 6600, pack_kg: 4
 places:                           # outer ends of both trays, pack thread 2026-12-25 04:54; "ahead" is given up and stays as a record
   split, between and behind the axles: {x: [5135, 6691], axles: 5670, spans: [[5135, 5644], [6182, 6691]]}
   ahead of the wheels: {x: [3500, 4350], axles: 5450}
-pack: {guard_bottom: 311, kg_one: 160, side_gap: 326, tube_gap: 600, bolts: 6, f_min: 30, skin_m2: 4.6}     # half pack about 848 x 509 x 300 mm
-hang:                             # second state, after the separate reading: guard and shields hang on the frame, the tray on its own arms
-  axle_tube: [102, 102, 6.35, 345]      # steel, neck.yaml of the trailer thread; carries the guard's ends, clamped
-  span: 1500                      # rail to rail
+pack: {guard_bottom: 309, kg_one: 160, side_gap: 296, tube_gap: 600, bolts: 6, f_min: 30, skin_m2: 4.6}     # half pack about 848 x 509 x 300 mm
+hang:                             # third state: two steel cross beams beside each battery half carry battery and guard together; open below, at the sides and at both ends
+  axle_tube: [102, 102, 6.35, 345]      # steel, neck.yaml of the trailer thread; no longer carries the guard
+  span: 1442                      # rail web to rail web (trailer)
   jack_kN: 44                     # whole house lifted under its middle; one side at the guard's edge 31: separate reader's sums
   edge_kN: 31
   slide: 0.5
-  guard_span: 770                 # from axle tube to axle tube, and from the rear tube to the moved cross-member
-  guard: {t: 2.5, deep: 25, pitch: 160, foot: 50, share: 3, yield: 700}      # how many runners share one jack, ASSUMED
-  arm_side_kN: 11.8               # across the road, one arm missing: pack thread
-  arm_folds_kN: 15
+  beam: {high: 80, wide: 60, t: 4, z: [336, 416], yield: 700, E: 210000}      # the pack thread's tube (80 x 60 x 3), a little thicker and low instead of high; the gas pipe's jacket starts at 440
+  guard_span: 565                 # between the middles of the two tubes: 465 frame, 20 air each side, 60 tube
+  guard: {t: 2, deep: 25, pitch: 100, foot: 40, share: 3, yield: 700, size: [625, 870], slot: [20, 50, 50]}      # slots 20 x 50 mm between the runners, one every 50 mm. How many runners share one jack: ASSUMED
+  rim: {deep: 50, t: 6}           # flat steel on edge along both free side edges
+  hung_kg: 160                    # one half with its beams and guard
+  bay: {A: 627, B: 636, battery: {either battery in the common frame: 465}, air: 20}      # pack.yaml of the pack thread
   hinge_travel: 50                # mm the aluminium rail bends before it cracks, separate reader's judgement
-kg:                               # both halves; m2, kg/m2
-  guard: [1.32, 31.4]             # two of 770 x 858 mm
-  clamps on the axle tubes, hangers at the cross-member: [1, 7]
-  board 20 mm in foil on the guard: [1.32, 5.4]
-  outer face of both rails and a skirt down to the guard, 25 mm, 0.5 mm skin: [1.56, 10.5]
-  inner face of both rails, 10 mm in foil: [1.22, 4.9]
-  warning in the cab: [1, 2]
-  pack_list: {total: 425.3, guard: 19.8, tyre shield on the trays: 30.7}      # EPT 48 V split, gate2/floor-pack cf9a31d
+kg:                               # both halves; m2, kg/m2 (or number, kg)
+  new:
+    eight steel angles 100 x 50 x 6, 300 high, tube to rail web: [2.4, 6.9]      # m, kg/m
+    two angles under the battery, straps, stops, packers, bolts: [2, 12]      # the pack thread's open frame without its end plates
+    stiff rims on the guard's side edges: [2.5, 2.36]      # m, kg/m
+    outer face of both rails, 25 mm, 0.5 mm skin, no skirt: [1.22, 10.5]
+    inner face of both rails, 10 mm in foil: [1.22, 4.9]
+    warning in the cab: [1, 2]
+  pack_list:                      # lines of gate2/floor-pack db2d5bc that these parts replace; our second state is in there
+    RoyPow: {total: 527, cross tubes: 43.5, angles: 13.6, open frames: 40, guard: 41.4, clamps: 7, board on the guard: 7.1, rail shield outside: 16.4, rail shield inside: 6, warning: 2, rear hangers: 3}
+    EPT: {total: 507, cross tubes: 43.5, angles: 13.6, open frames: 40, guard: 41.4, clamps: 7, board on the guard: 7.1, rail shield outside: 16.4, rail shield inside: 6, warning: 2, rear hangers: 3}
+parked:                           # a wheel burning beside the standing house
+  kW: {"one tyre, half of the test with two": 450, two tyres: 900}      # 900: abstract of a test of 1995, SOURCED; half of it ASSUMED
+  across: 0.75                    # m, tyre seen as a round fire
+  start_z: 0.36                   # m, flame counted from the hub's height
+  floor_z: 0.837
 road:
   speed_kmh: 88.5                 # owner's limit, 55 mph
   flat_drop: 130                  # loaded radius 345 to rim edge about 215

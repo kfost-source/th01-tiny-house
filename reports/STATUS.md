@@ -4,10 +4,11 @@
 
 ## Floor battery on the road, draft (2026-12-25)
 
-- **Result, on paper:** a guard on the frame stands stones, kerbs and a misplaced jack. Not shown: a side hit above about 19 km/h, any rear crash speed, an hour of tyre fire. A bare aluminium rail beside a burning tyre is lost in minutes, battery or not.
-- **Weight:** the pack list grows by about 29 kg to about 455.
-- **Unproven:** everything by test. The guard was simulated in a cloud container and must be run again on the project's computer. The second state was read only by its author.
-- **Files:** `reports/gate-3/floor-pack-road.md`, `sim/floor-pack-road/`, `tests/test_floor_pack_road.py`. Still to be copied to the owner's computer. **Next:** rerun there; trailer judges rail shield and clamps on the axle tubes.
+- **Result, by hand sums:** battery and stone guard hang together on two low steel tubes for each half, open so that gas can leave. It stands stones, kerbs and a misplaced jack. **Not held:** a side hit above about 19 km/h, any rear crash speed, a tyre fire of an hour: cells about 5 minutes, shielded rail 21 to 35.
+- **Parked:** a burning wheel gets in through the windows and takes the front door. Bare ground 1.5 m round the house, an hour's wait after a drive, sensors awake.
+- **Weight:** 470 kg with EPT, 490 with RoyPow, 37 less than the pack list. 400 is not reached.
+- **Unproven:** everything by test. The older guard was simulated in a cloud container and must be run again on the project's computer; the guard drawn now was never simulated. The third state was read only by its author.
+- **Files:** `reports/gate-3/floor-pack-road.md`, `sim/floor-pack-road/`, `tests/test_floor_pack_road.py`. Still to be copied to the owner's computer. **Next:** the five guard runs, side push on the low tubes.
 
 ## Escape ladders at the bed windows and the bath window (2026-12-25)
 

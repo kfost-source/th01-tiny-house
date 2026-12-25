@@ -2,10 +2,10 @@ PLACE AND HITCH SHARE (asked 18.8 to 20.5%)
   split, between and behind the axles, x 5135 to 6691: axles 5400: 16.3%, axles 5450: 17.0%, axles 5500: 17.8%, axles 5670: 20.2%
   ahead of the wheels, x 3500 to 4350: axles 5400: 19.1%, axles 5450: 19.9%, axles 5500: 20.6%, axles 5670: 23.0%
 GROUND
-  split, between and behind the axles: slope change cleared up to 29 deg, worst at x 6691; the part between the wheels only meets what fits between them
+  split, between and behind the axles: slope change cleared up to 28 deg, worst at x 6691; the part between the wheels only meets what fits between them
   ahead of the wheels: slope change cleared up to 17 deg, worst at x 3500; the part between the wheels only meets what fits between them
   behind the last wheel the body's own rear edge clears 19 deg
-  guard 311 mm; one tyre flat and wheel up on its stop: 106 mm, against a curb of 150 mm
+  guard 309 mm; one tyre flat and wheel up on its stop: 104 mm, against a curb of 150 mm
   whole house 54.2 kN; one wheel 11.0, one side's two wheels 22.0 kN: the misplaced jack
 THINGS HIT AT 88.5 km/h
   stone of 0.3 kg thrown up, full road speed: 91 J, goes through 0.4 mm of mild steel
@@ -17,12 +17,12 @@ THINGS HIT AT 88.5 km/h
   Chinese underside test 150 J, 30 mm ball: through 0.7 mm; dent in 3 mm steel 7 mm, in 5 mm aluminium 8 mm
   anchor test rope 10 mm, 6 m, at 11 kN: 134 J stored
 CRASH, car or truck into the standing house; half the work in the striker (ASSUMED)
-  car at 15 km/h: 6 kJ into the house; over 326 mm that needs 20 kN on average
-  car at 30 km/h: 25 kJ into the house; over 326 mm that needs 78 kN on average
-  car at 50 km/h: 71 kJ into the house; over 326 mm that needs 217 kN on average
-  pickup at 15 km/h: 9 kJ into the house; over 326 mm that needs 29 kN on average
-  pickup at 30 km/h: 37 kJ into the house; over 326 mm that needs 114 kN on average
-  pickup at 50 km/h: 103 kJ into the house; over 326 mm that needs 317 kN on average
+  car at 15 km/h: 6 kJ into the house; over 296 mm that needs 22 kN on average
+  car at 30 km/h: 25 kJ into the house; over 296 mm that needs 86 kN on average
+  car at 50 km/h: 71 kJ into the house; over 296 mm that needs 239 kN on average
+  pickup at 15 km/h: 9 kJ into the house; over 296 mm that needs 31 kN on average
+  pickup at 30 km/h: 37 kJ into the house; over 296 mm that needs 126 kN on average
+  pickup at 50 km/h: 103 kJ into the house; over 296 mm that needs 349 kN on average
   rail sideways between cross tubes 600 mm apart: gives way plastically at about 210 kN; EU push test asks 100
 MOUNTS, one half of 160 kg:
   along the road 20 g: 31.4 kN, on 5 of 6 bolts 6.3 kN each
@@ -35,18 +35,30 @@ WATER
 HEAT AND FROST
   hot road 70 C, air 50 C: 317 W/m2 bare, 19 with shield and 25 mm foam; 3.6 and 0.22 K an hour in the whole pack
   -20 C outside, 8 C inside, 4.6 m2: 125 W with 25 mm, 76 W with 45 mm
-WHAT CARRIES THE GUARD
-  axle tube with a jack of 44 kN right under its middle: 226 of 345 N/mm2; sliding with half on each tube: 170
-  guard 2 mm, runners 25 deep, 3 share, loose ends: bends for good at 56 kN over 550 mm, 40 over 770
-  guard 2.5 mm, runners 25 deep, 3 share, loose ends: bends for good at 69 kN over 550 mm, 49 over 770
-  guard 2 mm, runners 40 deep, 3 share, loose ends: bends for good at 108 kN over 550 mm, 77 over 770
-SIDE CRASH, SECOND STATE: rail takes 210 kN over 50 mm = 10.5 kJ: car at 19 km/h, pickup 16
-  arms that fold at 15 kN each, 1.27 times what they carry; two then push the 160 kg half with 19 g
+BEAMS, THIRD STATE
+  one beam 80 x 60 x 4: 12.0 kg; a jack of 44 kN right under its middle bends it with 15.9 kNm, it holds 20.0 (whole section), at the edge 673 of 700 N/mm2: springs 14 mm and the battery goes with it
+  20 g along the road, one beam alone sideways, no help from the guard sheet: 205 of 700 N/mm2
+  pushed end to end by the rail in a side crash it buckles at about 594 kN, toward or away from the battery
+  thinner beam, 3 mm: 9.1 kg, holds 15.5 kNm, 260 N/mm2 at 20 g: needs ends that help; saves 11 kg
+  bay 627 mm long: either battery in the common frame 465 + 2 x 20 air + 2 x 60 beam = 625, 2 mm left
+  tube ends hang on steel angles 100 x 50 x 6, 125 mm below the middle of their bolts, one of four missing: along 196, across 314 N/mm2
+GUARD, bends for good at, loose ends
+  2 mm, runners 25 deep, 3 share: 47 kN over 565, 34 kN over 770, 28 kN over 960 mm
+  free side edge, 31 kN asked: one runner and the rim 34 kN, without rim 16
+OPEN AREA of one half: beside the guard 0.32 m2, slots 0.10, together 52% of the underside; over each beam 0.35 m2 toward front and rear
+SIDE CRASH, the rail alone: 210 kN over 50 mm = 10.5 kJ: car at 19 km/h, pickup 16
 WEIGHT, both halves, kg
-  guard: 41.4
-  clamps on the axle tubes, hangers at the cross-member: 7.0
-  board 20 mm in foil on the guard: 7.1
-  outer face of both rails and a skirt down to the guard, 25 mm, 0.5 mm skin: 16.4
+  four cross beams: 47.8
+  guard with slots, two of 625 x 870 mm: 28.3
+  eight steel angles 100 x 50 x 6, 300 high, tube to rail web: 16.6
+  two angles under the battery, straps, stops, packers, bolts: 24.0
+  stiff rims on the guard's side edges: 5.9
+  outer face of both rails, 25 mm, 0.5 mm skin, no skirt: 12.8
   inner face of both rails, 10 mm in foil: 6.0
   warning in the cab: 2.0
-  together 79.9; out of the pack list 50.5; pack list 425.3 becomes 455
+  together 143.4
+  RoyPow: 180.0 out of the pack list, 527 becomes 490
+  EPT: 180.0 out of the pack list, 507 becomes 470
+A WHEEL BURNING BESIDE THE STANDING HOUSE (Heskestad's flame height)
+  one tyre, half of the test with two, 450 kW: flame 1.9 m, its tip 1.5 m over the floor
+  two tyres, 900 kW: flame 2.8 m, its tip 2.3 m over the floor

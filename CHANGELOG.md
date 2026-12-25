@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Floor battery on the road, draft (`reports/gate-3/floor-pack-road.md`, `sim/floor-pack-road/`): guard, tyre fire shields, side crash, water, warning in the cab. About 29 kg more than the pack list. No shared number changed.
+- Floor battery on the road, draft (`reports/gate-3/floor-pack-road.md`, `sim/floor-pack-road/`): guard and battery on common steel tubes, tyre fire on the road and beside the parked house, side crash, water, warning in the cab. 470 to 490 kg for the whole battery. No shared number changed.
 - Handbook: on battery nobody sleeps in the house when the forecast low is under 10 °C; the battery limits of -10 and 0 °C are withdrawn. Card 10 says when not to set off.
 - **Correction, safety:** ground anchors are tested with a stand and never by pulling against the house; only six places can exist on the shorter house, so nobody sleeps in it on wet, soft or steep ground; the electricity is switched off and measured around it. New minutes in `reports/gate-4/faster-anchors.md`, `fast-setup.md` and step R10. Front legs planned at 52 kN; the leash's roof anchor is pulled to 22 kN and never replaces the rail.
 - Garden joined to the dosing machine (DEC-032): level unit in `garden/level_unit/` tested in the machine's own simulator, daily dose limit in hardware, mushrooms optional because no safe spore level is known for a home. Harvest page redone with the screens outside: 629 g/day, 521 with four moves (6.4 weeks without mushrooms after each, not 4), 409 without mushrooms. `params/th01.yaml` is not changed; values proposed.

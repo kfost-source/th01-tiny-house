@@ -31,5 +31,21 @@ def test_guard_table():
 
 
 def test_weight_table():
-    rows = "\n".join(H.rows()); assert "together 79.9; out of the pack list 50.5" in rows and "becomes 455" in rows and "car at 19 km/h, pickup 16" in rows
-    assert "| **50.5** | **79.9** |" in TEXT
+    rows = "\n".join(H.rows()); assert "together 143.4" in rows and "507 becomes 470" in rows and "527 becomes 490" in rows and "car at 19 km/h, pickup 16" in rows
+    assert "| **143.4** |" in TEXT and "| **470 / 490** |" in TEXT
+
+
+def test_new_guard_is_one_piece():
+    """The guard drawn now, never simulated: every part of the mesh hangs together and weighs what the hand sum says."""
+    import guard as g
+    t = g.deck("steel 700, 2 mm", "jack at the free side edge", 14.0, 565.0, 25.0, False, True)[0].splitlines()
+    i, j = t.index("*NODE, NSET=ALL"), t.index("*ELEMENT, TYPE=C3D8I, ELSET=E"); k = next(q for q in range(j + 1, len(t)) if t[q][0] == "*")
+    at = {int(a): (float(x), float(y), float(z)) for a, x, y, z in (q.split(",") for q in t[i + 1:j])}; up = {n: n for n in at}; vol = 0
+    def root(n):
+        while up[n] != n: n = up[n]
+        return n
+    for q in t[j + 1:k]:
+        e = [int(v) for v in q.split(",")][1:]; a, b = at[e[0]], at[e[6]]; vol += (b[0] - a[0]) * (b[1] - a[1]) * (b[2] - a[2]); r = root(e[0])
+        for n in e: up[root(n)] = r
+    assert len({root(n) for n in at}) == 1
+    assert vol * 7.85e-6 == pytest.approx(.5 * .565 * 28.3 / 1.0875 + .565 * .05 * .006 * 7850, rel=.03)

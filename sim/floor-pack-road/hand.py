@@ -73,17 +73,31 @@ def rows():
     lit = w["free_l"] * w["day_K"] / 293; add(f"  breathing {w['free_l']} l of free air at {w['day_K']} K a day: {lit:.1f} l in and out, at most {lit * 15 * 365 / 1000:.0f} g of water a year")
     add("HEAT AND FROST"); b, i = soak(0.03, 0.025); add(f"  hot road 70 C, air 50 C: {b:.0f} W/m2 bare, {i:.0f} with shield and 25 mm foam; {b * 1.0 * 3600 / (2 * m * 1000):.1f} and {i * 3600 / (2 * m * 1000):.2f} K an hour in the whole pack")
     add(f"  -20 C outside, 8 C inside, {p['skin_m2']} m2: {p['skin_m2'] * 28 / (0.025 / 0.03 + 0.2):.0f} W with 25 mm, {p['skin_m2'] * 28 / (0.045 / 0.03 + 0.2):.0f} W with 45 mm")
-    q = L["hang"]; add("WHAT CARRIES THE GUARD"); d, bb, t, fy = q["axle_tube"]; Z = (bb * d ** 3 - (bb - 2 * t) * (d - 2 * t) ** 3) / 6 / d
-    st = lambda kN: kN * 1000 * q["span"] / 4 / Z
-    add(f"  axle tube with a jack of {q['jack_kN']} kN right under its middle: {st(q['jack_kN']):.0f} of {fy} N/mm2; sliding with half on each tube: {st(q['jack_kN'] / 2) + st(q['jack_kN'] / 2 * q['slide']):.0f}")
-    g = q["guard"]; mp = lambda t, deep: g["yield"] * (g["foot"] * t * deep + 2 * (deep - t) * t * deep / 2) / 1e6; hold = lambda t, deep, span: 4 * g["share"] * mp(t, deep) / span * 1000
-    for t, deep in ((2, 25), (2.5, 25), (2, 40)): add(f"  guard {t} mm, runners {deep} deep, {g['share']} share, loose ends: bends for good at {hold(t, deep, 550):.0f} kN over 550 mm, {hold(t, deep, q['guard_span']):.0f} over {q['guard_span']}")
+    q = L["hang"]; add("BEAMS, THIRD STATE"); B = q["beam"]; H, W2, t = B["high"], B["wide"], B["t"]
+    area = 2 * t * (H + W2 - 2 * t); Zp = (W2 * H * H - (W2 - 2 * t) * (H - 2 * t) ** 2) / 4; I = (W2 * H ** 3 - (W2 - 2 * t) * (H - 2 * t) ** 3) / 12; Iw = (H * W2 ** 3 - (H - 2 * t) * (W2 - 2 * t) ** 3) / 12
+    S, P = q["span"], q["jack_kN"] * 1000; kg_beam = area * S * 7.85e-6
+    add(f"  one beam {H} x {W2} x {t}: {kg_beam:.1f} kg; a jack of {q['jack_kN']} kN right under its middle bends it with {P * S / 4e6:.1f} kNm, it holds {Zp * B['yield'] / 1e6:.1f} (whole section), at the edge {P * S / 4 / (I / (H / 2)):.0f} of {B['yield']} N/mm2: springs {P * S ** 3 / 48 / B['E'] / I:.0f} mm and the battery goes with it")
+    F20 = q["hung_kg"] * 20 * G / 2; add(f"  20 g along the road, one beam alone sideways, no help from the guard sheet: {F20 * (S / 4 - 810 / 8) / (Iw / (W2 / 2)):.0f} of {B['yield']} N/mm2")
+    add(f"  pushed end to end by the rail in a side crash it buckles at about {math.pi ** 2 * B['E'] * Iw / S ** 2 / 1000:.0f} kN, toward or away from the battery")
+    t4 = 3; zp4 = (W2 * H * H - (W2 - 2 * t4) * (H - 2 * t4) ** 2) / 4; iw4 = (H * W2 ** 3 - (H - 2 * t4) * (W2 - 2 * t4) ** 3) / 12; k4 = 2 * t4 * (H + W2 - 2 * t4) * S * 7.85e-6
+    add(f"  thinner beam, {t4} mm: {k4:.1f} kg, holds {zp4 * B['yield'] / 1e6:.1f} kNm, {F20 * (S / 4 - 810 / 8) / (iw4 / (W2 / 2)):.0f} N/mm2 at 20 g: needs ends that help; saves {4 * (kg_beam - k4):.0f} kg")
+    y = q["bay"]
+    for n, d in y["battery"].items(): add(f"  bay {y['A']} mm long: {n} {d} + 2 x {y['air']} air + 2 x {W2} beam = {d + 2 * y['air'] + 2 * W2}, {y['A'] - d - 2 * y['air'] - 2 * W2} mm left")
+    a4 = q["hung_kg"] * G / 4 * 0.125 * 2; add(f"  tube ends hang on steel angles 100 x 50 x 6, 125 mm below the middle of their bolts, one of four missing: along {a4 * 20 / (100 ** 2 * 6 / 6 / 1000):.0f}, across {a4 * 8 / (50 ** 2 * 6 / 6 / 1000):.0f} N/mm2")
+    g = q["guard"]; mp = lambda t, deep: g["yield"] * (g["foot"] * t * deep + 2 * (deep - t) * t * deep / 2) / 1e6; add("GUARD, bends for good at, loose ends")
+    for t2, deep in ((2, 25),): add(f"  {t2} mm, runners {deep} deep, {g['share']} share: " + ", ".join(f"{4 * g['share'] * mp(t2, deep) / x * 1000:.0f} kN over {x}" for x in (q["guard_span"], 770, 960)) + " mm")
+    r2 = q["rim"]; rim = g["yield"] * r2["t"] * r2["deep"] ** 2 / 4 / 1e6; add(f"  free side edge, {q['edge_kN']} kN asked: one runner and the rim {4 * (mp(g['t'], g['deep']) + rim) / q['guard_span'] * 1000:.0f} kN, without rim {4 * mp(g['t'], g['deep']) / q['guard_span'] * 1000:.0f}")
+    m2 = g["size"][0] * g["size"][1] / 1e6; sl = g["slot"][0] * g["slot"][1] / g["slot"][2] / g["pitch"]; gkg = m2 * g["t"] * 7.85 * (1 + (g["foot"] + 2 * (g["deep"] - g["t"])) / g["pitch"] - sl)
+    bay, beside = S * q["guard_span"] / 1e6, (S - g["size"][1]) * q["guard_span"] / 1e6; low = sl * g["size"][1] * q["guard_span"] / 1e6
+    add(f"OPEN AREA of one half: beside the guard {beside:.2f} m2, slots {low:.2f}, together {100 * (beside + low) / bay:.0f}% of the underside; over each beam {S * (700 - 41 - B['z'][1]) / 1e6:.2f} m2 toward front and rear")
     Z = 2 * 11.9 * 102 ** 2 / 4 + 281 * 7.4 ** 2 / 4; F = 8 * Z * 240 / 600; J = F * q["hinge_travel"] / 1000
-    v = lambda m: 3.6 * math.sqrt(2 * 2 * J * (m + h["kg"]) / (m * h["kg"])); add(f"SIDE CRASH, SECOND STATE: rail takes {F / 1000:.0f} kN over {q['hinge_travel']} mm = {J / 1000:.1f} kJ: car at {v(2000):.0f} km/h, pickup {v(3500):.0f}")
-    add(f"  arms that fold at {q['arm_folds_kN']} kN each, {q['arm_folds_kN'] / q['arm_side_kN']:.2f} times what they carry; two then push the {p['kg_one']} kg half with {2 * q['arm_folds_kN'] * 1000 / p['kg_one'] / G:.0f} g")
-    w1 = {k: a[0] * a[1] for k, a in L["kg"].items() if k != "pack_list"}; o = L["kg"]["pack_list"]; add("WEIGHT, both halves, kg")
-    for k, a in w1.items(): add(f"  {k}: {a:.1f}")
-    new = sum(w1.values()); old = o["guard"] + o["tyre shield on the trays"]; add(f"  together {new:.1f}; out of the pack list {old:.1f}; pack list {o['total']:.1f} becomes {o['total'] - old + new:.0f}")
+    v = lambda m: 3.6 * math.sqrt(2 * 2 * J * (m + h["kg"]) / (m * h["kg"])); add(f"SIDE CRASH, the rail alone: {F / 1000:.0f} kN over {q['hinge_travel']} mm = {J / 1000:.1f} kJ: car at {v(2000):.0f} km/h, pickup {v(3500):.0f}")
+    new = {"four cross beams": 4 * kg_beam, "guard with slots, two of %d x %d mm" % tuple(g["size"]): 2 * gkg, **{k: a[0] * a[1] for k, a in L["kg"]["new"].items()}}; add("WEIGHT, both halves, kg")
+    for k, a in new.items(): add(f"  {k}: {a:.1f}")
+    n = sum(new.values()); add(f"  together {n:.1f}")
+    for k, o in L["kg"]["pack_list"].items(): old = sum(o.values()) - o["total"]; add(f"  {k}: {old:.1f} out of the pack list, {o['total']} becomes {o['total'] - old + n:.0f}")
+    p2 = L["parked"]; add("A WHEEL BURNING BESIDE THE STANDING HOUSE (Heskestad's flame height)")
+    for k, Q in p2["kW"].items(): f = 0.235 * Q ** 0.4 - 1.02 * p2["across"]; add(f"  {k}, {Q} kW: flame {f:.1f} m, its tip {p2['start_z'] + f - p2['floor_z']:.1f} m over the floor")
     return out
 
 
