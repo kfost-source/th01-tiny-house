@@ -10,7 +10,7 @@ evening:    # the evening before, by daylight; two people share it. The day's ow
   - {id: latches, min: [10, 15, 30], text: "House packed by the loading plan, latches shut"}
   - {id: tanks, min: [8, 13, 20], src: "sim/service J05", text: "Waste tanks empty; after the last shower the water heater's breaker off, so that it cools"}
 leave:
-  - {id: look, min: [5, 10, 20], needs: [], text: "Gust over 27 mph (12 m/s): stay. Over 18: slower, [page 2](2-before-driving-off.md)"}
+  - {id: look, min: [5, 10, 20], needs: [], text: "Wind: [card 10](../cards/10-sway-or-burst-tyre.md). Too much: stay"}
   - {id: garden, min: [15, 20, 30], needs: [look], src: "garden study: 15 to 20 minutes", text: "Lamps off; garden tanks down to 12, 8, 5 L"}
   - {id: bring, min: [5, 10, 18], needs: [look], text: "Bedding, seats to the truck"}
   - {id: outside, min: [6, 12, 20], needs: [bring], text: "Shore lead, screens in"}
@@ -19,8 +19,8 @@ leave:
   - {id: waste, min: [8, 13, 20], needs: [water], src: "sim/service J05", text: "Both waste tanks empty"}
   - {id: inside, min: [6, 10, 20], needs: [water, bring], text: "Heaters, hob off; latches, windows; 12 L water to cab. **All out for good**"}
   - {id: ladders, min: [8, 15, 25], needs: [inside, outside, waste], people: 2, text: "Window ladders onto the rack, tied"}
-  - {id: straps, min: [5, 10, 20], needs: [ladders], text: "House straps off. Somebody stays here now"}
-  - {id: anchors, min: [30, 60, 100], needs: [straps], both: true, prepared: [5, 10, 20], text: "Ten anchors out (staying: caps on, 10 minutes)"}
+  - {id: straps, min: [5, 10, 20], needs: [ladders], text: "Measure volts, then house straps off. Somebody stays here now"}
+  - {id: anchors, min: [18, 36, 60], needs: [straps], both: true, prepared: [3, 6, 12], text: "Six anchors out (staying: caps on, 6 minutes)"}
   - {id: prop, min: [3, 6, 12], needs: [anchors], text: "Steps in, neck prop out, rear jacks up"}
   - {id: bed, min: [10, 20, 35], needs: [prop], both: true, text: "Rest of packing part 1, strapped"}
   - {id: hitch, min: [20, 35, 60], needs: [bed], together: true, text: "[Hitching](7-hitching.md), every test"}
@@ -33,10 +33,8 @@ road:       # ASSUMED: average speed with a limit of 55 mph; stop every 2 hours,
   stop_every: 120
   stop: 20
   nuts: 10
-arrive:     # minutes from stopping until ready for the night: [quick, likely, slow]. Middles from reports/gate-4/faster-anchors.md on gate4/anchor-rule, its working choice: battery driver, straps on the house, each anchor tested through its strap; dry and calm. Two people: 2 minutes an anchor more than its table, because anchors are tested one at a time. Quick and slow: 0.78 and 1.29 of the middle, as in fast-setup.md
-  extra: [6, 10, 20]        # not in those pages: ladders down from the rack, 5 L into each garden tank. ASSUMED
-  ten, new ground:       {two: [141, 181, 233], alone: [202, 259, 334]}
-  six, new ground:       {two: [112, 144, 186], alone: [157, 201, 259]}
-  ten, waiting in the ground: {two: [112, 144, 186], alone: [144, 185, 239]}
-  six, waiting in the ground: {two: [95, 122, 157], alone: [122, 156, 201]}
+arrive:     # minutes from stopping until ready for the night: [quick, likely, slow]. Middles from reports/gate-4/faster-anchors.md on gate4/anchor-rule, its working choice: battery driver, dry and calm, and 18 minutes alone or 9 for two on top, because each anchor is pulled with a stand and not against the house (strap-bracket.md on gate4/strap-bracket). Only six places exist on the house. Two people: 2 minutes an anchor more than its table, because anchors are tested one at a time. Quick and slow: 0.78 and 1.29 of the middle, as in fast-setup.md
+  extra: [9, 15, 30]        # not in those pages: 5 minutes to measure volts before the first strap, ladders down from the rack, 5 L into each garden tank. ASSUMED
+  six, new ground:       {two: [119, 153, 197], alone: [171, 219, 283]}
+  six, waiting in the ground: {two: [102, 131, 169], alone: [136, 174, 224]}
 bed_time: "22:00"

@@ -1,28 +1,26 @@
 # Moving day: does it fit into one day? (2026-12-25)
 
-**Result: on paper, two people can move about 100 miles in one day, also to new ground: ready to sleep at about 17:00, or 21:00 if every step is slow, on a dry, calm, light day at normal road speed. 200 miles work only on a good day. One person alone cannot do it: the window ladders and the pull tests need two.** Every minute is ASSUMED; nobody has done any step.
+**Result: on paper, two people can move about 100 miles in one day, also to new ground: ready to sleep at about 16:30, or 20:15 if every step is slow, on a dry, calm, light day at normal road speed. 200 miles work only on a good day. One person alone cannot do it: the window ladders and the pull tests need two.** Every minute is ASSUMED; nobody has done any step.
 
 | Start 07:00, ready to sleep at (all steps slow) | Two people | One, with a helper for those steps |
 | --- | --- | --- |
-| 100 miles, ten, new ground | 16:57 (20:58) | 19:37 (01:00 next day) |
-| 100 miles, six, new ground | 16:20 (20:11) | 18:39 (23:45) |
-| 100 miles, ten, waiting in the ground | 16:20 (20:11) | 18:23 (23:25) |
-| 200 miles, ten, new ground | 19:31 (23:31) | 22:11 (03:34 next day) |
-| 200 miles, six, new ground | 18:54 (22:44) | 21:13 (02:19 next day) |
-| 200 miles, ten, waiting in the ground | 18:54 (22:44) | 20:57 (01:59 next day) |
+| 100 miles, new ground | 16:22 (20:12) | 18:38 (23:39) |
+| 100 miles, anchors waiting in the ground | 16:00 (19:44) | 17:53 (22:40) |
+| 200 miles, new ground | 18:56 (22:45) | 21:12 (02:13 next day) |
+| 200 miles, anchors waiting in the ground | 18:34 (22:17) | 20:27 (01:14 next day) |
 
 [Every step and every sum](../../sim/moving/results.md). Owners' page: [Moving day on a clock](../../handbook/routines/10-moving-day-sheet.md). Rebuild: `python sim/moving/day.py`.
 
 - **The slow day is what counts for safety.** So the page names the latest moment to stop driving, taken from the slow arrival. After it, nobody sleeps in the house. It holds only dry, calm and by daylight: with wind and rain after dark the first arrival study gave 344 minutes for two and 603 alone as the middle, with the older drive machine. So the older rule, 5 hours before sunset, comes first.
 - **What makes the day long:** leaving takes two people about 4 hours, of it one hour for anchors, ladders and prop, which must stay until everybody is up. Arriving takes 2 to 3 hours, mostly anchors.
 - **What was moved to the evening before:** boxes, dosing machine, harvest, waste tanks, water heater off. Ground panels too: in the morning they are wet with dew and may not be touched.
-- **Six anchors on firm, dry ground up to 4 degrees, ten on wet, soft or steeper ground, on ice nobody sleeps there** (shell study through the coordinator, 2026-12-25, provisional). A storm of 45 m/s is not shown to be held. The truck carries ten. Plan the arrival by the time for ten, because the ground may turn out wet.
+- **Six anchors, only on firm, dry ground up to 4 degrees; on wet, soft, steeper or icy ground nobody sleeps there,** because the ten asked for there have no places on this house (strap bracket study and coordinator, 2026-12-25, provisional). A storm of 45 m/s is not shown to be held. The truck carries six. So have a second place in mind: the ground may turn out wet.
 - **Heat:** above 30 °C forecast, drive in the morning, 5 hours at most, garden glass covered. Two people who start at 05:00 are on the road at about 08:30; stopped by noon, that is about 130 miles.
 - **Rain, dark, wind, an anchor that fails:** not in the times. In wind or on wet ground the anchors come before anyone goes in.
 
 ## Where the minutes come from
 
-Arrival, and 10 minutes for ladders off the rack and water for the garden. It counts on a battery driver that is not chosen, straps that hang on the house and anchors tested through them; with today's drive machine ten anchors take two people about an hour more and one person almost two and a half: `reports/gate-4/fast-setup.md` and `faster-anchors.md` (branch `gate4/anchor-rule`), garden: `garden/moving-day.md` (branch `gate3/garden-moving-day`). Leaving: our own guesses, except four steps named in the table. Road: 45 mph on average, a stop of 20 minutes every 2 hours, 10 minutes for wheel nuts (ASSUMED).
+Arrival, and 15 minutes for measuring volts, ladders off the rack and water for the garden. It counts on a battery driver that is not chosen, straps that hang on the house, and a pull test with a stand that is not designed; with today's drive machine it takes clearly longer: `reports/gate-4/fast-setup.md` and `faster-anchors.md` (branch `gate4/anchor-rule`), garden: `garden/moving-day.md` (branch `gate3/garden-moving-day`). Leaving: our own guesses, except four steps named in the table. Road: 45 mph on average, a stop of 20 minutes every 2 hours, 10 minutes for wheel nuts (ASSUMED).
 
 ## Open
 

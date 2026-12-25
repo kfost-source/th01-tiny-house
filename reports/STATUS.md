@@ -126,12 +126,12 @@
 
 ## Loading plan for moving day (2026-12-25)
 
-- **Result:** the truck load is about 441 kg (973 lb), spare wheel and **ten** anchors included: 335 kg in the 8 ft bed under a limit of 43 cm, six closed boxes among it; in the crew cab, bench in, 42 kg of soft bags and 12 L of water in soft pouches, **nothing hard behind people**; both window ladders on a rack over the cab. CALCULATED from mostly ASSUMED sizes, tried by nobody.
+- **Result:** the truck load is about 433 kg (955 lb), spare wheel and **six** anchors with 23 kg of strap gear included, hoist, scale and stand for the pull test not weighed yet: 327 kg in the 8 ft bed under a limit of 43 cm, six closed boxes among it; in the crew cab, bench in, 42 kg of soft bags and 12 L of water in soft pouches, **nothing hard behind people**; both window ladders on a rack over the cab. CALCULATED from mostly ASSUMED sizes, tried by nobody.
 - **Spare wheel compared:** upright in the bed the house hits it at about 52 degrees of turn; left at home two people can be stranded; without the rack 50 to 65 kg of things stay home. No weight is added to the house.
-- **Least door sticker now 4,300 lb** (was 4,200): leaves 74 kg at the highest hitch load.
-- **Rear axle: yes on paper for bare trucks, not shown for a real one:** 319 to 662 lb left with a full tank, diesel Ram the tightest. Buying rule raised from 3,900 to 4,000 lb.
+- **Least door sticker now 4,300 lb** (was 4,200): leaves 82 kg at the highest hitch load.
+- **Rear axle: yes on paper for bare trucks, not shown for a real one:** 333 to 676 lb left with a full tank, diesel Ram the tightest. Buying rule raised from 3,900 to 4,000 lb.
 - **Moving day** (`reports/gate-4/moving-day.md`, `sim/moving/`): two people can do about 100 miles in a dry day; one alone cannot. What would change that: `reports/gate-4/one-person.md`; the pull test of the anchors and the climb out of the windows keep two people. All minutes ASSUMED.
-- **Handbook read as a whole** on 2026-12-25: 24 pages; ground panels now stay packed on dry ground too; new card 10 for a swaying house and a burst tyre; a word list in its README. SAF-40 and SYS-011 stay not met.
+- **Handbook read as a whole** on 2026-12-25: 27 pages now; ground panels now stay packed on dry ground too; new card 10 for a swaying house and a burst tyre; a word list in its README. Then every emergency card was read by a stranger to the house, twice: 21 points, acted on, not checked again. New: card 0 "Which card?", card 11 "Somebody is hurt" (common advice, sources not read yet), the water page. Nobody sleeps there at forecast gusts over 18 m/s (provisional). Open: no alarm wakes people when the heat stops; no way to disinfect the pipes after draining, so bottled water only at every new place; which switch cuts all power. SAF-40 and SYS-011 stay not met.
 - **Tying down is not solved:** no known tie points in the bed hold SAF-08's 3 g.
 - **Example truck:** Ford F-350 2025, gas, single wheels, crew cab, all-terrain tyres (pull request 50). `reports/gate-1/gooseneck.md` still names payload figures that leave the people out; its owner has to correct that.
 - **The chains cannot be reached by hand** from the side of the bed as drawn. Nobody can hitch until trailer solves it.
@@ -460,7 +460,6 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 ## First failure analysis (Gate 3 work, 2026-12-24)
 
 - **Result:** SYS-006 is not met. 117 failures in water, power, climate and controls: at least 73 can alone hurt somebody or stop something people need, 8 could not be judged. Worst patterns: house power goes off at night, the air stops and nobody is woken; and below about -25 °C one diesel heater is the only heat. **Nobody sleeps there when the forecast low is under -15 °C, or higher when a climate unit or shore power is missing: see the handbook's card 4 (2026-12-25, provisional; replaces -20).**
-- **Result:** SYS-006 is not met. 116 failures in water, power, climate and controls: at least 72 can alone hurt somebody or stop something people need, 8 could not be judged. Worst patterns: house power goes off at night, the air stops and nobody is woken; and below about -25 °C one diesel heater is the only heat. **Nobody sleeps there when the forecast low is under -15 °C, higher when a climate unit is missing, and in no frost at all on battery: see the handbook's card 4 (2026-12-25, provisional; replaces -20).**
 - **Files:** `reports/gate-3/failure-analysis.md`, `safety/fmea.csv`, `tests/test_fmea.py`.
 - **Reviewed three times** by someone else (14, 16 and 12 findings), as were the newer safety rules (27 findings, 8 critical); the last corrections and the leaving times in deep cold were not reviewed again. The burner must never restart by itself after a carbon monoxide alarm.
 - **Next:** each thread takes the dangers without a fix, listed at the top of the report.
@@ -719,7 +718,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Emergency cards stricter in frost (2026-12-25)
 
-- **Changed:** heater out in frost means gone within 2 hours, not 8; on battery nobody sleeps there when frost is forecast (the limits -10 and 0 °C are withdrawn: the battery switches the climate units off at 35% and 25%, not 20%); on shore power not below a forecast low of -15 °C with both climate units, -5 with the room unit alone, not in frost with the garden unit alone; wake people when the post fails, at 40% battery, when a unit stops and at 16 °C at the bed, alarms not designed (climate, 2026-12-25, CALCULATED, last figures being checked; replaces -20); stale-air alarm at 2,000 ppm; hot water 60 minutes at 60 °C every time. From climate after its review; the new times are not reviewed again, nothing is tested.
+- **Changed:** heater out in frost means gone within 2 hours, not 8; on battery nobody sleeps there under a forecast low of 10 °C (the limits -10 and 0 °C are withdrawn: lamps, dehumidifier and water heater can empty the battery at night); on shore power only with both battery halves at 90% at bedtime, and not below a forecast low of -15 °C with both climate units, -5 with the room unit alone, not in frost with the garden unit alone; wake people when the post fails, at 80% battery, when a unit stops and at 16 °C at the bed, alarms not designed (climate, 2026-12-25, CALCULATED, last figures being checked; replaces -20); stale-air alarm at 2,000 ppm; hot water 60 minutes at 60 °C every time. From climate after its review; the new times are not reviewed again, nothing is tested.
 - **SAF-25 is not met:** 46% of the burnable limit on the room floor after a leak in one minute.
 - M-02, M-20, M-33 and M-36 updated in `interfaces/mismatches.yaml`.
 

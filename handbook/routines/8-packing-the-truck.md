@@ -6,13 +6,13 @@
 
 **All weights are provisional.*** Only two people ride. **A rack over the cab (open) carries the window ladders.**
 
-## The truck, about 970 lb (441 kg)
+## The truck, about 955 lb (433 kg)
 
 ![Truck bed from above](../../sim/loading/truck.svg)
 
 **The day before**
 
-- [ ] Weigh your things: 265 lb (120 kg) in all. Hard ones, 172 lb (78 kg), into the closed boxes: A 33 lb (15 kg), B 62 (28), D and E 29 (13) each, F 20 (9). <!-- guides -->
+- [ ] Weigh your things: 265 lb (120 kg) in all. Hard ones, 172 lb (78 kg), into the closed boxes: A 33 lb (15 kg), B 62 (28), D and E 29 (13) each, F 20 (9). **A books, plates; B pots, tins; D, F tools; E food, cups.*** <!-- guides -->
 - [ ] Soft ones, clothes and bedding, into six bags of 15 lb (7 kg) at most. <!-- SAF-08, guides -->
 
 **Part 1: everybody up and out for good, BEFORE the truck backs under the house**
@@ -31,7 +31,7 @@
 
 **Part 2: hitched, standing beside the front of the bed, curb side**
 
-- [ ] The ten house anchors one by one, jack and wrenches, pads, ramps, chocks, in this order. **Nothing on top.** <!-- SAF-17, SAF-27, guides -->
+- [ ] The six house anchors one by one, strap gear, meter and stake, jack and wrenches, pads, ramps, chocks, in this order. **Nothing on top.** <!-- SAF-17, SAF-27, guides -->
 - [ ] Two straps on each. Shake them. <!-- SAF-08 -->
 
 **Flat tyre on the house?** Stop well off the road, get out, call for help. Spare and jack are at the front of the bed. <!-- guides -->
@@ -42,7 +42,7 @@
 
 | Place | Most |
 | --- | --- |
-| Aisle by the wheels, two crates locked to the floor: books, tools, tins | 110 lb (50 kg) |
+| Aisle by the wheels, two crates locked to the floor: sport things, laptops. In frost: tins, jars | 110 lb (50 kg) |
 | Kitchen drawers: bottom, top | 99 lb (45 kg), 22 lb (10 kg) |
 | Lowest two stair steps | 44 lb (20 kg) |
 | Hob cupboard, linen cabinet, at the bottom | 22 lb (10 kg) each |
@@ -50,9 +50,9 @@
 | **Over the truck, on bed or shelf** | **nothing** |
 
 - [ ] Every latch shut. Nothing loose. <!-- SAF-05, SAF-08 -->
-- [ ] Never more than 295 lb (134 kg) in the last metre at the rear wall.* <!-- SAF-38, guides -->
+- [ ] Never more than 295 lb (134 kg) in the last metre at the rear wall, however little rides elsewhere.* <!-- SAF-38, guides -->
 
-**On arrival** the drinking water goes indoors. Never leave it in a freezing truck. <!-- SAF-43 -->
+**On arrival** the drinking water goes indoors, then boxes B and E: pots, food. Never leave it in a freezing truck. <!-- SAF-43 -->
 
 ---
 \* provisional, may still change. Sums and sizes: [loading plan](../../reports/gate-4/loading-plan.md).

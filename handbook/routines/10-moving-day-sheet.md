@@ -16,14 +16,14 @@
 - [ ] Ground panels, if any are out, in **while dry.** <!-- SAF-09, guides -->
 - [ ] Pick, tie vines, harvest mushrooms, throw the bags away closed. Dosing machine empty, acid locked away. <!-- food, dosing -->
 - [ ] Belongings boxed; table, boxes A, B, F into the [truck](8-packing-the-truck.md). <!-- guides -->
-- [ ] Waste tanks empty. Last shower over: water heater's breaker off. <!-- SAF-34, guides -->
+- [ ] Waste tanks empty. Last shower over: water heater's breaker off. **Its water still scalds next morning.** <!-- SAF-34, guides -->
 - [ ] **Ladders, prop, anchors stay until all are out.** <!-- SAF-16, SAF-17, SAF-40 -->
 
 **The day**
 
 | Two people | Who | Alone | Step |
 | --- | --- | --- | --- |
-| 07:00-07:10 | A | 07:00-07:10 | Gust over 27 mph (12 m/s): stay. Over 18: slower, [page 2](2-before-driving-off.md) |
+| 07:00-07:10 | A | 07:00-07:10 | Wind: [card 10](../cards/10-sway-or-burst-tyre.md). Too much: stay |
 | 07:10-07:30 | B | 07:10-07:30 | Lamps off; garden tanks down to 12, 8, 5 L |
 | 07:10-07:20 | A | 07:30-07:40 | Bedding, seats to the truck |
 | 07:20-07:32 | A | 07:40-07:52 | Shore lead, screens in |
@@ -32,15 +32,15 @@
 | 08:14-08:27 | B | 08:36-08:49 | Both waste tanks empty |
 | 08:14-08:24 | A | 08:49-08:59 | Heaters, hob off; latches, windows; 12 L water to cab. **All out for good** |
 | 08:27-08:42 | both | 08:59-09:14 **helper** | Window ladders onto the rack, tied |
-| 08:42-08:52 | A | 09:14-09:24 | House straps off. Somebody stays here now |
-| 08:52-09:22 | both | 09:24-10:24 | Ten anchors out (staying: caps on, 10 minutes) |
-| 09:22-09:28 | A | 10:24-10:30 | Steps in, neck prop out, rear jacks up |
-| 09:28-09:38 | both | 10:30-10:50 | Rest of packing part 1, strapped |
-| 09:38-10:13 | both | 10:50-11:25 | [Hitching](7-hitching.md), every test |
-| 10:13-10:23 | A | 11:25-11:35 | Tyres, wheel nuts |
-| 10:13-10:28 | B | 11:35-11:50 | Packing part 2 |
-| 10:28-10:33 | A | 11:50-11:55 | Walk round, nobody inside. Go |
-| 10:33-11:03 | B | 11:55-12:25 | Scale: 12,250 lb at most, hitch 18.8% to 2,700 lb. Else do not drive |
+| 08:42-08:52 | A | 09:14-09:24 | Measure volts, then house straps off. Somebody stays here now |
+| 08:52-09:10 | both | 09:24-10:00 | Six anchors out (staying: caps on, 6 minutes) |
+| 09:10-09:16 | A | 10:00-10:06 | Steps in, neck prop out, rear jacks up |
+| 09:16-09:26 | both | 10:06-10:26 | Rest of packing part 1, strapped |
+| 09:26-10:01 | both | 10:26-11:01 | [Hitching](7-hitching.md), every test |
+| 10:01-10:11 | A | 11:01-11:11 | Tyres, wheel nuts |
+| 10:01-10:16 | B | 11:11-11:26 | Packing part 2 |
+| 10:16-10:21 | A | 11:26-11:31 | Walk round, nobody inside. Go |
+| 10:21-10:51 | B | 11:31-12:01 | Scale: 12,250 lb at most, hitch 18.8% to 2,700 lb. Else do not drive |
 
 - [ ] **More than 86 °F (30 °C) forecast: start two hours earlier, stop by noon,** never over 5 hours. Garden glass covered.* <!-- food, climate -->
 - [ ] Wheel nuts after 50 miles. Every 2 hours: stop, chocks, [garden](9-garden-on-the-road.md) pumps 10 minutes. <!-- SAF-31, food -->
@@ -51,13 +51,14 @@
 | --- | --- | --- |
 | People may go in | 41 | 42 |
 | Water in, leak test, Home | 64 | 76 |
-| **Ready to sleep: ten new anchors** | 191 | 269 |
-| Six new: only firm, dry ground, no rain or wind forecast | 154 | 211 |
-| Ten waiting in the ground | 154 | 195 |
+| **Ready to sleep: six new anchors** | 168 | 234 |
+| Six waiting in the ground | 146 | 189 |
 
-**Wet ground: anchors first,** nobody goes in before. <!-- SAF-17 -->
+Only on firm, dry ground, no rain or wind forecast.* <!-- SAF-17, anchors -->
 
-**Arrive 5 hours before sunset, never after** 17:45; one with helper 16:00.* **Rain, ice, dark or 34 mph: do not unhitch, sleep elsewhere.** <!-- guides -->
+**Wet ground: anchors first,** nobody goes in before, nobody sleeps here. <!-- SAF-17 -->
+
+**Arrive 5 hours before sunset, never after** 18:00; one with helper 16:45.* **Rain, ice, dark or 34 mph: do not unhitch, sleep elsewhere.** <!-- guides -->
 
 **Too late, or no anchors, ladders or prop?** Sleep elsewhere. Where the empty house may stand is open.† <!-- SAF-17, M-45 -->
 
