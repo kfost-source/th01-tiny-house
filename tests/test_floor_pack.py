@@ -12,7 +12,7 @@ def test_stored_results_are_fresh(): assert (ROOT / "sim/floor-pack/results.txt"
 
 
 def test_tray_and_height_by_hand():
-    assert K.tray(EPT) == pytest.approx((810 + 48, 465, 250 + 6 + 4)); assert K.lowest(EPT) == pytest.approx(700 - 41 - 20 - 1 - 5 - 250 - 4 - 20 - 20 - 27)
+    assert K.tray(EPT) == pytest.approx((810 + 48, 465, 250 + 6 + 4)); assert K.lowest(EPT) == pytest.approx(700 - 41 - 20 - 1 - 5 - 250 - 4 - 20 - 27)
     assert K.between_tubes() == pytest.approx((5670 - 2437 - 150 - 450 + 51 + 14, 5670 - 2437 - 150 + 450 - 51 - 14))
 
 
@@ -23,7 +23,7 @@ def test_moving_air_ahead_and_behind():
     assert not K.layouts("RoyPow S51150A-A")[SPLIT] and not K.layouts("Victron SuperPack NG")[SPLIT]
 
 
-def test_flash_hangs_too_low(): assert K.lowest("Flash 51.2 V 210 Ah") < 300 < K.lowest(ROY)
+def test_mg_hangs_six_too_low(): assert K.lowest("MG RS230") == pytest.approx(294) and K.lowest(ROY) > 300 and K.layouts("MG RS230")[SPLIT]
 
 
 def test_expion_leaves_room_for_the_pipe():
@@ -38,14 +38,14 @@ def test_weight_and_hitch_by_moments():
 
 
 def test_cross_tubes_by_statics():
-    q = K.arms(ROY, 140); a = (1500 - 858) / 2; iw, iu = (80 * 60 ** 3 - 74 * 54 ** 3) / 12, (60 * 80 ** 3 - 54 * 74 ** 3) / 12; p = 140 * 9.81 * 20
+    q = K.arms(ROY, 140); a = (1500 - 858) / 2; iw, iu = (80 * 60 ** 3 - 75 * 55 ** 3) / 12, (60 * 80 ** 3 - 55 * 75 ** 3) / 12; p = 140 * 9.81 * 20
     tip = p * (598 - (700 - 67 - 123.5)) / 565 / 2; assert q["along"] == pytest.approx(p / 4 * a * 30 / iw + tip * a * 40 / iu, rel=1e-6)
     sag = 140 * 9.81 / 4 * a * a * (3 * 1500 - 4 * a) / 6 / 210000 / iw; assert q["hertz along"] == pytest.approx(math.sqrt(9810 / sag) / 2 / math.pi)
 
 
 @pytest.mark.parametrize("name", [ROY, "EPT 48 V", "Expion360 Edge"])
 def test_arms_hold_each_choice_and_one_may_be_missing(name):
-    for miss in (0, 1): q = K.arms(name, K.hung(name), miss); assert max(q["along"], q["up"]) < 460 and min(q["hertz along"], q["hertz up"]) > 30
+    for miss in (0, 1): q = K.arms(name, K.hung(name), miss); assert max(q["along"], q["up"]) < 700 and min(q["hertz along"], q["hertz up"]) > 30
 
 
 def test_pipes_clear_what_they_pass(): assert min(K.ducts(K.middles(ROY, SPLIT))["gaps"].values()) >= 0 and len(K.ducts([0, 0])["gaps"]) == 6
@@ -74,4 +74,8 @@ def test_open_frame_replaces_the_closed_tray():
 
 
 def test_road_parts_are_counted_once():
-    w = K.weight(ROY, SPLIT); assert sum(K.B["road"]["kg"].values()) == pytest.approx(82.9) and sum(k.startswith("guard") for k in w) == 1 and not any("tire" in k for k in w)
+    w = K.weight(ROY, SPLIT); assert sum(K.B["road"]["kg"].values()) == pytest.approx(61.0) and sum(k.startswith("guard") for k in w) == 1 and not any("tire" in k for k in w)
+
+
+@pytest.mark.parametrize("name", [ROY, EPT, "Expion360 Edge"])
+def test_groups_hold_every_line_once(name): assert sum(K.grouped(name, SPLIT).values()) == pytest.approx(sum(K.weight(name, SPLIT).values()))

@@ -2,13 +2,13 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
-## Battery in the floor: one open frame for either of two finished batteries (2026-12-25)
+## Battery in the floor: one open frame, three finished batteries that fit, none chosen (2026-12-25)
 
-- **Result, on paper:** no finished battery meets both musts, running alone at 48 V and an outlet for a gas pipe. RoyPow MBmax14.3H is first for fire, EPT 48 V first for wiring. None is chosen. **Nobody sleeps aboard with this battery** until a fire engineer says otherwise.
-- **Drawn:** one half between the axle tubes, one behind the wheels, in open steel frames without a gas-tight tray; fire floor, fire board on the rails, guard, pipes at the sun-side rear corner. Hitch 18.6 to 18.7%, 18.8 asked, lowest point 312 to 315 mm.
-- **Weight:** at least 527 kg (RoyPow) or 507 (EPT), 400 is the target and not reachable with these two; the house with everything aboard is then 113 or 93 kg over 5,670, with the owner's weight plan about 5,640 or 5,620.
-- **Unproven:** spread, leaks under the open frame, ways out at the rear, an hour of tire fire (rails hold 21 to 35 minutes), frost and heat without insulation, place of the fuse box, valves and plugs.
-- **Checked:** 18 tests; two separate reviews (12 and 10 findings) and the fire study (7), acted on. The cross tubes that came out of the second have not been reviewed.
+- **Result, on paper:** the MG RS230 is the only finished battery found that by its manual works at 48 V and has a gas outlet; 23.6 kWh, 6 mm too low, wants a dry place, not yet read by the other studies. RoyPow, EPT and Expion360 each miss a must. None is chosen. **Nobody sleeps aboard with this battery** until a fire engineer says otherwise.
+- **Drawn:** one half between the axle tubes, one behind the wheels, in open steel frames on cross tubes from rail to rail; fire floor, fire board on the rails, slotted guard, pipes at the sun-side rear corner. Hitch 18.9% to 19.1%, 18.8 asked.
+- **Weight:** at least 456 kg (MG), 490 (RoyPow), 470 (EPT), 513 (Expion360); target 400 not reached. House with everything aboard 42 to 99 kg over 5,670; with the owner's weight plan about 5,572 to 5,629.
+- **Unproven:** spread, leaks under the open frame, ways out at the rear, an hour of tire fire (rails hold 21 to 35 minutes), Phoenix in summer, live leads up to the power bay, valves and plugs.
+- **Checked:** 21 tests; two separate reviews (12 and 10 findings) and the fire study (7), acted on. The cross tubes that came out of the second have not been reviewed.
 - **Files:** `reports/gate-3/floor-pack.md`, `floor-pack-sheet.svg`, `sim/floor-pack/`, `tests/test_floor_pack.py`, branch `gate2/floor-pack`, still to be copied to the project's computer. **Next:** cooling, road and gas count the open frame again; questions to makers wait for the owner's yes.
 
 ## Escape ladders at the bed windows and the bath window (2026-12-25)

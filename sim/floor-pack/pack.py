@@ -84,7 +84,7 @@ def pipe_to_openings(at=None):
     return {k: min(math.hypot(near(x, p[0], q[0]), near(y, p[1], q[1])) for x, y in pts) - r for k, (p, q) in B["openings"].items()}
 
 
-def cable_kg(): c = B["cable"]; return 2 * sum(w + c["box_to_inverter"] for w in c["to_box"]) / 1000 * c["kg_m"]
+def cable_kg(): c = B["cable"]; return 2 * sum(c["way"]) / 1000 * c["kg_m"]
 
 
 def rail_loads(name, missing=0):
@@ -115,9 +115,9 @@ def closed(name, layout):
     p = B["packs"][name]; long, short, h = tray(name); plate = 2 * long * short * 1e-6; side = 2 * 2 * (long + short) * h * 1e-6; split = layout == "one between, one behind"; f = B["fire_floor"]; along = (short if split else long) if p["n"] == 1 or split else long
     mid = middles(name, layout); q = B["lid"]
     return {"batteries": packs(name) * p["kg"], "trays: stainless steel, 1.2 mm": (plate + side) * B["tray_steel"]["t"] * B["tray_steel"]["rho"] / 1000, "steel lids, 1 mm": plate * 7.85 * 1.1, "ribs on the lids": 2 * round(long / q["rib_pitch"]) * short / 1000 * q["rib_kg_m"],
-            "contactors, pre-charge, main fuse, own box": 12., "second mouths with membranes, flanges, seals": 4., "cross tubes from rail to rail": arms(name, 1)["kg both halves"], "angles on the rail webs": B["rail_angles"], "ribs under the tray floors": B["tray_ribs"]["kg"],
+            "contactors, pre-charge and measuring in the power bay": 1. * B["power"]["contactors"], "fuses, clamps and service plugs at the batteries": 1. * B["power"]["clamps"], "heater pads": 1. * B["power"]["pads"], "second mouths with membranes, flanges, seals": 4., "cross tubes from rail to rail": arms(name, 1)["kg both halves"], "angles on the rail webs": B["rail_angles"], "ribs under the tray floors": B["tray_ribs"]["kg"],
             "fire floor over both bays": f["wide"] * sum(f["bays"]) * 1e-6 * f["kg_m2"] + f["edges"]["kg"], "gas pipes to above the roof": ducts([m + along / 2 + B["air"] for m in mid])["kg"],
-            "gas filters": B["filter_kg"], "jackets on the gas pipes": ducts([0, 0])["jacket_kg"], "cables by the fuse box to the inverters": cable_kg(), "cooling loop (cooling thread)": 13.} | B["road"]["kg"]
+            "gas filters": B["filter_kg"], "jackets on the gas pipes": ducts([0, 0])["jacket_kg"], "cables straight up into the power bay": cable_kg()} | B["road"]["kg"]
 
 
 def weight(name, layout):
@@ -129,9 +129,18 @@ def weight(name, layout):
     return w
 
 
+GROUPS = {"batteries": ["batteries"], "hanging: cross tubes, rail angles, frames": ["cross tubes", "angles", "open steel", "trays", "steel lids", "ribs"], "guard with its hangers": ["guard", "hangers"], "fire floor under the house": ["fire floor"], "fire shields on the rails": ["fire shields"],
+          "gas pipes with second mouths": ["gas", "second"], "jackets on the pipes": ["jackets"], "cables, fuses, contactors": ["cables", "contactors", "fuses"], "heater pads": ["heater"], "warning in the cab": ["warning"]}
+
+
+def grouped(name, layout):
+    """The same weight in ten lines, kg."""
+    w = weight(name, layout); return {g: sum(v for k, v in w.items() if k.startswith(tuple(q))) for g, q in GROUPS.items()}
+
+
 def hung(name):
     """What hangs on the arms of one half, kg."""
-    w = weight(name, "one between, one behind"); return sum(w[k] for k in w if not k.startswith(("jackets", "contactors", "cross tubes", "angles", "rear hangers", "fire", "guard", "clamps", "warning", "gas", "cables"))) / 2
+    w = weight(name, "one between, one behind"); return sum(w[k] for k in w if not k.startswith(("jackets", "contactors", "cross tubes", "angles", "hangers", "fire", "guard", "fuses", "warning", "gas", "cables"))) / 2
 
 
 def balance(kg, xs, z=520):
@@ -159,8 +168,8 @@ def report():
     out += [f"  pipes {d['mm'][0]:.0f} and {d['mm'][1]:.0f} mm, end {d['end']} above the road; gaps " + ", ".join(f"{k} {v:.0f}" for k, v in d["gaps"].items())]
     out.append("  gas pipes to the nearest door or window, mm: " + ", ".join(f"{k} {v:.0f}" for k, v in pipe_to_openings().items())); out.append(f"  jacket outside at gas of 300 and 500 degrees C: {jacket_outside(300):.0f} and {jacket_outside(500):.0f} degrees C")
     out.append("  crash room behind the rear half, mm: " + ", ".join(f"{k} {v:.0f}" for k, v in crash(n).items()))
-    e = weight("EPT 48 V", l); out += ["  the same with EPT 48 V: " + f"{sum(e.values()):.0f} kg; with a closed tray it would be {sum(closed('EPT 48 V', l).values()):.0f}"]
-    for k in (n, "EPT 48 V", "Expion360 Edge"):
+    out += ["  the same with others, kg: " + ", ".join(f"{k} {sum(weight(k, l).values()):.0f}" for k in ("EPT 48 V", "MG RS230", "Expion360 Edge")) + "; Expion360 in a closed tray"]
+    for k in (n, "EPT 48 V", "MG RS230", "Expion360 Edge"):
         kg = hung(k)
         for miss in (0, 1): q = arms(k, kg, miss); out.append(f"  cross tubes, {k}, a half of {kg:.0f} kg, {'one end missing' if miss else 'all ends'}: along the road {q['along']:.0f}, up and down {q['up']:.0f} of {B['arms']['yield']} N/mm2; {q['hertz along']:.0f} and {q['hertz up']:.0f} Hz of {B['loads']['hertz']}")
     for k in ("EPT 48 V", "RoyPow MBmax14.3H", "Expion360 Edge"): a, b = rail_loads(k), rail_loads(k, 1); out.append(f"  one tube end on the rail, {k}, all ends / one missing, kN: " + ", ".join(f"{q} {a[q]:.1f} / {b[q]:.1f}" for q in a))
