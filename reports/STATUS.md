@@ -160,6 +160,24 @@
 - **Nose simulation: input ready, not run.** Tried on a coarse grid only. Our hand estimate says the front panels may need the upper wind factor.
 - **Checked:** one separate reviewer, 12 findings, acted on; corrections not reviewed again.
 - **Files:** `reports/gate-2/outside-parts-in-wind.md`, `sim/outside-parts/`, `sim/nose-wind/`. **Next:** run `ahead` on the project's computer; shell redraws the skylight edge.
+## Finished flat batteries for the floor, draft (2026-12-25, branch gate2/battery-on-board)
+
+**2026-12-25, newer: heat and frost in the open frame** (`reports/gate-2/battery-floor-loop.md`, `sim/battery-box/floor_loop.py`). Simulated, nothing measured. No cooling loop outside Phoenix if the air under the house is at most about 3 K warmer than the weather report; Phoenix from June to September fails (49 °C). EPT is too cold to give power on about 30 days a year in Minneapolis. Heater pads only with outside power, 400 W a half, up to 6.6 kWh a night. Unproven: the air temperature under a parked house, the inside of the batteries. Next: measure that air; run MG RS230 with its own water path if Phoenix is wanted.
+
+- [battery-flat-packs.md](gate-2/battery-flat-packs.md): real sizes, weights, listings and prices. First to draw: eight Expion360 Edge (558 x 450 x 105 mm, 24.6 kWh, 243 kg, UL 1973). Best fire paper: two RoyPow MBmax14.3H (800 x 465 x 247 mm, 28.7 kWh, 224 kg, ship approval, no UL listing found).
+- [battery-floor-heat.md](gate-2/battery-floor-heat.md): foam plus a small liquid loop holds 45 C in the hard case only with rooms at 28 C or cooler; frost needs foam, no warmth at night. SIMULATED from ASSUMED inputs, run for the MBmax only.
+- Unproven: spread and gas of every one of them, a sealed tray against the Edge's manual, loop conductance. One separate review, corrections not reviewed again; listings and prices were added after it.
+- [battery-vehicle-48v.md](gate-2/battery-vehicle-48v.md): batteries made for electric vehicles against the bay of 463 x 1,126 x 250 mm. None passes every must-have; Epoch 150 Ah is the plainest if the bay grows 20 to 30 mm. Expion360 stays ahead on size and listing, but copper plates between its cells may spread a fire.
+- Next: maker's drawings once the owner allows contact. Still to be copied to Kurt's computer.
+
+## Batteries on board, outside, draft, ON HOLD (2026-12-25)
+
+- **Overtaken at 04:39 UTC:** the owner wants the battery in the floor, built like an electric car's. The rest of this section is a record.
+- **Owner's decisions, 2026-12-25:** about 27 kWh of lithium in Powerwall-style units, no lead; "The batteries must stay on board the tiny house somewhere at all times." **Closed: lead at a hookup, carts, truck's bed, stand at a home site.** Their pages stay as a record.
+- **Result, on paper:** the Powerwall itself is out by its maker's papers. No outside place is shown to let everybody out. Rear wall: about 500 to 530 kg complete, hitch 18.0 to 18.3% (18.8 asked), needs another floor plan. One niche on each side behind the wheels is fire's first choice, but weighs about 560 to 633 kg with everything asked for: house at or over 5,670. One niche with half the energy: about 290 to 330 kg. CALCULATED from ASSUMED parts. No product found meets the whole list; closest on paper MG RS230 Marine (`battery-vehicle-packs.md`).
+- **Files:** `reports/gate-2/battery-on-board-units.md`, `battery-wall-units.md`, `battery-vehicle-packs.md`, `sim/battery-box/on_board.py`, `low_notch.py`, `wall_units.py`, `tests/test_battery_wall_units.py`.
+- **Unproven:** gas, time and poison of a failing unit; towing; crash guard, frame and floor plan. **Next:** the fire thread's ranking, then one page for the owner. Still to be copied to the owner's computer.
+
 ## Battery place: four ways on one page, draft for Kurt's decision (2026-12-25)
 
 - **Result, on paper:** none of carts, swing arms, under the neck, or one smaller unit is shown to let everybody out of a battery fire. Carts 5 m or more away come closest, for study. Sun side ahead of the wheels fails as sketched, under the neck is out, the open cage behind the wheels is advised against. CALCULATED and ASSUMED, nothing built or burnt.
@@ -167,7 +185,7 @@
 - **Files:** `reports/gate-2/battery-choice.md`, `battery-house-changed.md`, `sim/battery-box/arms.py`, `neck_gas.py`, `tests/test_battery_neck.py`. On branch `gate2/battery-box`, still to be copied to Kurt's computer.
 - **Less gas:** no pack found whose test shows one failed cell only. Lead and titanate too heavy, sodium not shown better in a fire. Small packs may help; makers would have to be asked.
 - **The cart on paper** (`reports/gate-2/battery-cart.md`, `sim/battery-box/cart.py`): two of 160 kg, 410 kg in all, both ahead of the wheels on the middle line. The diesel heater stands there too in the newest plan; the fire thread wants it back behind the wheels. **Only with a new earthing design,** says electrical: a plain cable could give a shock on the lawn. With 410 kg the axles go to 5.44 m. Hitch 23.6%, 5 to 59 mm of play under the frame, a jacket from October to May in the north. Weakest point: it depends on a person at every stop.
-- **Hookup version** (`battery-if-no-carts.md`, `battery-hookup-box.md`): eight sealed lead batteries, 310 kg, axles as drawn, 10 to 16 hours at -20 °C, only about 5 A of charging a string because of hydrogen. **In layout's plan it fits behind the wheels only if the grey water tank moves; the carts fit only without a diesel heater.** Both wait for climate, layout, plumbing and fire.
+- **Hookup version** (`battery-if-no-carts.md`, `battery-hookup-box.md`): eight sealed lead batteries, 310 kg, axles as drawn, 10 to 16 hours at -20 °C, only about 5 A of charging a string because of hydrogen. **In layout's plan it fits behind the wheels only if the grey water tank moves. Both ways, carts and lead, are only advised without the diesel heater.** They wait for climate and layout; the ends of the vents are not solved.
 - **No house battery** (`battery-none-yet.md`): not possible with today's power system, small lead battery needed anyway. **Decision page for Kurt: `battery-decision.md`, not ready yet.**
 - **Next:** trailer, layout, climate and electrical answer; then Kurt's word on rolling units out at every stop, then the cart design.
 
