@@ -10,7 +10,7 @@ A design on paper: both bed windows, bath window, the other ways out.* <!-- wind
 
 - **Out:** lift the red flap, push the bar; it swings open. Nothing? Draw the three small red pulls one after the other, then push. Still stuck: the other window. <!-- windows, SAF-40 -->
 - **Shut:** push drawn pulls back in, pull the handle hard **until the light says fully shut,** flap down. It can look shut and not be: only the light counts. <!-- windows, SAF-28 -->
-- **Never** hang a curtain or anything else over flap, pulls or bar. No child sleeps in that bed for now. <!-- windows, SAF-40 -->
+- **Never** hang a curtain or anything else over flap, pulls or bar. No child sleeps or plays in that bed, guests included. No tape, board or lock on its windows.* <!-- windows, SAF-40 -->
 - The garden window is made for places up to 2,600 m (8,500 ft).* <!-- windows -->
 
 ## Every day, by the thermometer

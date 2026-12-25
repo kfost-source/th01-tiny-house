@@ -2,6 +2,8 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 
+**Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven. Only then do the lines on cold and wind count.*** <!-- SAF-01, electrical -->
+
 **Before the first hard frost**
 
 - [ ] A battery that is flat **and** frozen: **never charge it below 37 °F (3 °C) in its cells.** Warm it first, then shore power, or the truck as on card 5.† <!-- SAF-02, M-37, guides -->
@@ -25,6 +27,12 @@
 
 - [ ] Dig free: air intakes, front door, the ground below all windows. <!-- SAF-14, SAF-40 -->
 - [ ] Snow on the roof: do not climb up. When it gets deep, stay elsewhere.† <!-- SAF-26, SAF-29, M-51 -->
+
+**Nobody at home for a while**
+
+- [ ] Look at the forecast for the whole time. **It may go under 5 °F (-15 °C): [drain the water](11-water.md) before you leave, also when plugged in.** One false smoke alarm stops the heat until somebody comes.* <!-- climate, SAF-22 -->
+- [ ] **Under -13 °F (-25 °C) the house does not stay warm,** even plugged in and without a fault. Expect to lose the plants.* <!-- climate -->
+- [ ] A message on the phone protects nothing unless somebody can be there within three hours.* <!-- climate, controls -->
 
 **Leaving the house for the winter**
 
