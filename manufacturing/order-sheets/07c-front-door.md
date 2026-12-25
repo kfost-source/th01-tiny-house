@@ -40,7 +40,6 @@ A house on a trailer for two people, towed at up to 89 km/h (55 mph). It stands 
 
 | | Who settles it |
 | --- | --- |
-| **Hand vent in the leaf,** about 300 x 200 mm with an insulated flap: the plan counts one, this leaf has none. Whether, where and how strong the leaf is then | climate study, windows and doors study |
 | Depth of the frame and its place in the wall | windows and doors study |
 | Bending of the leaf, dents, heat loss | windows and doors study |
 | Lock against strangers from outside | owner |
