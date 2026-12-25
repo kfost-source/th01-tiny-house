@@ -1,0 +1,91 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Daylight in the lower room of floor plan version 3 (gate2/interior-short d357b2d): surfaces and changes. Read by light.py. mm; shares of light sent back; S sourced, A assumed.
+room: {length: 4676, width: 2146, height: 2440, wall: 137, roof: 122}
+glazing: .65                 # as layout's sim/daylight
+pane: .88                    # garden film, as layout
+dirt: .92
+leaf: {sends_back: .10, passes: .04, gaps: .12}
+windows:                     # face, u, v
+  garden window: [y0, 1665, 3515, 800, 2300]
+  bath window:   [y0, 500, 1160, 860, 2030]
+  rear door:     [xL, 700, 1460, 0, 1930]
+  skylight:      [zH, 1714, 3562, 89, 1030]
+surfaces:                    # layout's simulation, Quiet oak today
+  ceiling: [.85, .85]        # A
+  wall:    [.75, .78]        # A; the coat's sheet prints none
+  reveal:  [.75, .78]        # A
+  floor:   [.40, .45]        # A; Forbo prints 48% for the related Silver Shadow
+  front:   [.60, .73]        # A, color of surfaces.yaml
+  door:    [.75, .78]        # front door
+  steel:   [.60, .62]        # A, brushed, taken as matte here
+  oak:     [.60, .36]        # A, stairs
+  hob wall: [.60, .62]       # A, bare steel behind the hob
+  low:     [.60, .06]        # A, low shelves under the power bay, dark and without doors
+  dark:    [.60, .06]        # A, garden posts and beams, shelf edges. Layout does not draw them
+  shelf:   [.60, .20]        # A, high shelves full of leaves behind film
+  soil:    [.10, .10]        # A, trays with leaves seen from above
+  box:     [.60, .85]        # climate boxes, bay hatch
+  tile:    [.60, .80]        # bath fittings. The shower is left out: only curtains
+boxes:                       # mm, from the plan file; surface
+  linen: [[875, 1175, 0, 500, 0, 450], front]
+  toilet: [[0, 600, 997, 1457, 0, 800], tile]
+  bath wall: [[1180, 1210, 0, 900, 0, 2100], wall]
+  bath door: [[1180, 1210, 900, 1608, 0, 2100], wall]
+  stair wall: [[0, 1170, 1608, 1638, 0, 2100], wall]
+  shelf over the bath: [[0, 1140, 0, 1608, 2100, 2440], wall]
+  stairs: [[0, 1000, 1638, 2146, 0, 1149], oak]
+  cleaning cupboard: [[1215, 1595, 0, 600, 0, 2100], front]
+  garden low: [[1610, 3580, 5, 795, 0, 500], front]
+  trays: [[1600, 3580, 5, 795, 500, 950], soil]
+  high shelves: [[3636, 4636, 0, 600, 1300, 2440], shelf]
+  dosing machine: [[3639, 4636, 5, 615, 0, 1255], front]
+  power bay: [[2184, 3366, 1536, 2146, 1340, 2420], front]
+  breaker panel: [[2089, 2179, 1840, 2120, 1400, 2000], front]
+  low shelves: [[2184, 3366, 1546, 2146, 0, 1335], low]
+  climate units: [[1175, 1590, 0, 2146, 2110, 2440], box]
+  climate units 2: [[1600, 1970, 810, 2146, 2110, 2440], box]
+  room trough: [[1180, 3180, 1380, 1530, 2035, 2105], box]
+  garden trough: [[1600, 3600, 850, 1000, 2035, 2105], box]
+  refrigerator and hob: [[3366, 4666, 1586, 2146, 0, 895], front]
+  worktop: [[3366, 4666, 1540, 2146, 895, 900], steel]
+  fire board: [[3366, 4346, 2136, 2146, 900, 2100], hob wall]
+  hood: [[3771, 4081, 1656, 2136, 1560, 1660], steel]
+  shelf over the rear door: [[4426, 4676, 620, 1450, 2110, 2400], front]
+  garden post front: [[1562, 1600, 806, 844, 0, 1950], dark]
+  garden post rear: [[3600, 3638, 806, 844, 0, 1950], dark]
+  garden lower beam: [[1600, 3600, 806, 844, 545, 583], dark]
+  garden upper beam: [[1600, 3600, 806, 844, 1912, 1950], dark]
+  garden middle bar: [[1600, 3600, 815, 835, 990, 1010], dark]
+  leaf frame 1: [[2240, 2280, 815, 835, 680, 1912], dark]
+  leaf frame 2: [[2920, 2960, 815, 835, 680, 1912], dark]
+  leaf rail top: [[1600, 3600, 815, 835, 1880, 1912], dark]
+  leaf rail low: [[1600, 3600, 815, 835, 674, 706], dark]
+  leaf end front: [[1600, 1625, 815, 835, 706, 1880], dark]
+  leaf end rear: [[3575, 3600, 815, 835, 706, 1880], dark]
+  shelf frame rear: [[4611, 4636, 604, 642, 1300, 2440], dark]
+  shelf frame low: [[3661, 4611, 604, 642, 1300, 1325], dark]
+  shelf frame: [[3636, 3661, 604, 642, 1300, 2440], dark]
+vines: [1605, 3575, 180, 1300, 2360]      # one curtain of leaves behind the garden window
+changes:                     # set: a surface gets another share; drop: box goes; add/box: new size; window: another hole; pass: a box that lets this share of light through, scattered
+  1.74 m2 skylight to 2.00:          {window: {skylight: [zH, 1575, 3562, 89, 1096]}}      # the hole only; panels and roof beams not checked
+  ceiling .85 to .90:                {set: {ceiling: .90, box: .90}}
+  walls .78 to .85:                  {set: {wall: .85, door: .85}}
+  skylight and window reveals .90:   {set: {reveal: .90}}
+  fronts .73 to .82:                 {set: {front: .82}}
+  floor .45 to .55:                  {set: {floor: .55}}
+  garden posts and frames pale:      {set: {dark: .80}}
+  white back and shelf under leaves: {set: {soil: .25, shelf: .35}}
+  shelf over the rear door out:      {drop: [shelf over the rear door]}
+  cleaning cupboard 1,300 high:      {size: {cleaning cupboard: [1215, 1595, 0, 600, 0, 1300]}}
+  bath door frosted:                 {pass: {bath door: .70}}
+  bath wall frosted above 1,100:     {size: {bath wall: [1180, 1210, 0, 900, 0, 1100]}, new: {bath wall top: [[1180, 1210, 0, 900, 1100, 2100], wall]}, pass: {bath wall top: .70}}
+  bath wall and door frosted:        {size: {bath wall: [1180, 1210, 0, 900, 0, 1100]}, new: {bath wall top: [[1180, 1210, 0, 900, 1100, 2100], wall]}, pass: {bath wall top: .70, bath door: .70}}
+  pane 500 x 1,000 in the front door: {window: {front door pane: [yD, 1240, 1740, 950, 1950]}}
+  power bay 300 mm shorter:          {size: {power bay: [2484, 3366, 1536, 2146, 1340, 2420]}}
+  climate boxes and troughs out: {drop: [climate units, climate units 2, room trough, garden trough]}      # two bare units come instead; layout is placing them, none is drawn here
+  steel wall behind the hob white:   {set: {hob wall: .80}}
+base: ["climate boxes and troughs out"]      # every change is tried on plan 3 with this
+sets:
+  the three best paints:   [garden posts and frames pale, fronts .73 to .82, steel wall behind the hob white]
+  all paints and covers:   [garden posts and frames pale, fronts .73 to .82, steel wall behind the hob white, white back and shelf under leaves, ceiling .85 to .90, walls .78 to .85, skylight and window reveals .90, floor .45 to .55]
+  all paints, skylight 2.00: [garden posts and frames pale, fronts .73 to .82, steel wall behind the hob white, white back and shelf under leaves, ceiling .85 to .90, walls .78 to .85, skylight and window reveals .90, floor .45 to .55, 1.74 m2 skylight to 2.00]
