@@ -210,3 +210,4 @@ def test_outlet_hoses():
     gap = H.FACE - H.WALL[1]; c = H.crop()
     assert gap == 42 and H.straight_bend() > gap and c["to tray"] == 19 and H.crop(H.WALL[0])["to tray"] < 0 and c["stub"] == 98
     assert H.corner(c["axis"])[1] > 5 and H.past_next_elbow() > 3 and round(H.reject()["to sheet"]) == 10 and H.reject()["to next outlet, middle to middle"] > 40
+    h = H.hooks(); assert h["angle MPa"] < 160 / 2 and h["seal holds down N"] > h["thrown up at 3 g N"]

@@ -36,7 +36,14 @@ def past_next_elbow(step=105):                  # middle of a turned tube to the
     return step * sin(radians(TURN)) - BODY - TUBE / 2
 
 
+def hooks(kn=.30, arm=19, angle=(60, 4), lower_kg=4, strip=.2, length=600):
+    """Lower piece of side wall 1 on two fixed heads, with one head gone: MPa in the hook's angle at its fold; N of the squeezed bottom seal against the piece thrown up by 3 g; N sideways at 0.5 g and 1.5.
+    lower_kg and strip (N for each mm of a soft hollow seal) ASSUMED."""
+    return {"angle MPa": 2 * kn * 1000 * arm / (angle[0] * angle[1] ** 2 / 6), "seal holds down N": strip * length, "thrown up at 3 g N": lower_kg * 3 * 9.81, "sideways N": lower_kg * .5 * 9.81 * 1.5}
+
+
 if __name__ == "__main__":
+    print("hooks", {k: round(v) for k, v in hooks().items()})
     print("bend straight out of the outlet needs", straight_bend(), "of", FACE - WALL[1])
     c = crop(); print("crop outlet", c); print("round the tray's corner: bend starts at y %.1f, clear by %.1f" % corner(c["axis"]))
     print("past the next elbow, free: %.1f" % past_next_elbow())

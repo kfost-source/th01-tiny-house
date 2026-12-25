@@ -33,7 +33,7 @@ Plate 2 does not run on to plate 3: nothing pulls between them, and that saves a
 | Garden tray's front feet | 2,114 and 2,254; **2,850 and 2,990** | 780 |
 | Glass front | 1,532 and 1,630; 2,600; **3,120 and 3,218** | 825 |
 | Dosing machine's feet | 3,231 and 3,291; 4,137 and 4,197 | 670 and 710 |
-| Side wall 1 | 3,188 | 355 and 450 |
+| Side wall 1, heads for its hooks | 3,184 | 355 and 450 |
 | Long garden tanks' front rings | 1,700 and 1,900 | 775 |
 | Narrow garden tank's rings | 2,020 and 2,062 | 235 and 775 |
 
