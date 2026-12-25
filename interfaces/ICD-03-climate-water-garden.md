@@ -68,7 +68,7 @@ Sources: `reports/gate-1/climate-units.md` (DEC-029), `2-moisture-heat-water.md`
 
 So in such cold the door stays open, or the curtain is drawn with the bed fan running. A bed door that is kept shut against fire disagrees with both warmth and air: **M-59**.
 
-**On battery alone at -20 °C** the first half is used up after about 6 hours from full, sooner from less (climate's study, in review). People would have to leave in the middle of the night, so they leave before it.
+**On battery alone at -20 °C** the first half is used up after about 6 hours from full, sooner from less (climate's study, in review). People would have to leave in the middle of the night, so they leave before it. **Newer, provisional:** on battery nobody sleeps there under -10 °C, on shore power under -15 °C (handbook card 4).
 
 ## 5. Heat between water and air
 

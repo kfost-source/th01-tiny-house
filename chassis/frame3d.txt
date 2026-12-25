@@ -12,7 +12,7 @@ shock 3 g: 4181 kg on the frame, balance error 0.0 N, ball 1478 kg, wheels or ja
    cross-member, legs end                    21 N/mm2 at x 3130 y -150, safety on yield 11.36
    cross-member, behind the waste tank        2 N/mm2 at x 7260 y 750, safety on yield 138.62
    cross-member, rear                         1 N/mm2 at x 8450 y -750, safety on yield 457.86
-braking 0.8 g: 4181 kg on the frame, balance error 0.0 N, ball 1420 kg, wheels or jacks 726, 774, 594, 668 kg, largest sag 52.0 mm
+braking 0.8 g: 4181 kg on the frame, balance error -0.0 N, ball 1420 kg, wheels or jacks 726, 774, 594, 668 kg, largest sag 52.0 mm
    cross-member, front                       95 N/mm2 at x 1845 y -452, safety on yield 2.53
    tongue leg                                84 N/mm2 at x 1845 y -452, safety on yield 2.85
    rail                                      82 N/mm2 at x 3130 y -776, safety on yield 2.91

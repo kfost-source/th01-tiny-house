@@ -1,6 +1,6 @@
 # Where the disagreements between designs stand
 
-2026-12-25, checked against the newest commit of every branch at 03:05 UTC. It covers the 46 points N-01 to N-46 of `disagreements-2.md` (branch `gate3/more-interfaces`) and the older M-points of [status.md](status.md).
+2026-12-25, checked against the newest commit of every branch at 03:05 UTC, and again after the first batch of branches was merged (main 58d275c). It covers the 46 points N-01 to N-46 of [disagreements-2.md](disagreements-2.md) and the older M-points of [status.md](status.md).
 
 **Result: 2 of the 46 are closed on paper, 18 are decided but at least one design still says the old thing, 26 are open.** Controls lead 20 of the 44 that are left. **First to fix:** on battery gas the program keeps a fan on and lets the diesel heater burn (N-42). Nothing here is built, programmed or tested. "Closed" means only that the texts now agree; several of those texts are not merged yet.
 
@@ -15,7 +15,7 @@
 | N-18 | "Open the garden doors, start the fan" | Only when no gas alarm sounds. The controls' text and screen still say it without that | Controls |
 | N-25 | Bed alarm for stale air | 2,000 ppm. Setting is still 2,500 | Controls |
 | N-26 | Slow carbon monoxide | 10 ppm for an hour, or 30 at once. Planned, not programmed | Controls |
-| N-27 | How long without heat | 2 hours; no sleeping under -20 °C, on shore power either. Planned, not programmed. **Climate's and electrical's reports still allow it on shore power** | Controls, climate, electrical |
+| N-27 | How long without heat | 2 hours. No sleeping under -15 °C on shore power, -10 on battery, higher with a climate unit lost (card 4, HZ-65, provisional). Not planned or programmed. **SYS-006 still says -20; climate's and electrical's reports even allow that on shore power** | Controls, requirements, climate, electrical |
 | N-31 | Heater does not light | One new try after 10 minutes, then locked. Program still tries again after 6 hours | Controls |
 | N-41 | Waste tank stop | 90%. Setting is still 95% | Controls |
 | N-46 | Pets on hot days | Nobody who cannot leave alone stays above a 30 °C forecast. The Away mode still says "for pets" | Controls |
@@ -56,7 +56,7 @@
 | N-07 | Frame and shell lean on each other | Waits for the new neck joint | Trailer |
 | N-15 | Moving water in the tanks | Both dirty tanks now have two lengthwise walls, cells under 0.5 m. The drinking tank is still about 0.7 m wide. Sway runs with the walls are not reviewed; drivers have no instruction for a swaying house | Sway, plumbing |
 
-**Announced by the project lead at 03:13 UTC, no commit seen yet, so no row changed:** new limits for people in the cold in SYS-006 (-15, -10, -5 and 0 °C, by power and working units; N-27 follows them), and from controls a quiet button, a relay for the hob and three smoke sensors in the rooms (N-19, N-20). A row changes only when its commit is there.
+**Announced by the project lead at 03:13 UTC, no commit seen yet, so no row changed:** the new cold limits in SYS-006 itself (they are in the handbook and HZ-65), and from controls a quiet button, a relay for the hob and three smoke sensors in the rooms (N-19, N-20). A row changes only when its commit is there.
 
 ## The older list
 
@@ -69,4 +69,4 @@
   - Safety: M-27 (water), M-30 (climate, layout), M-39 (electrical, layout), M-43 and M-57 (electrical; both fall away if no loose panel is ever connected), M-51 (layout), M-56 (trailer), **M-61, new: nobody owns what holds the garden's glass front** (the interior thread takes it, with a frame of its own; not on a branch yet).
   - Others: M-03 (climate), M-09, M-12, M-21 (water), M-13 (water, climate, electrical; the garden's part is answered), M-46 (controls, layout), M-49 (controls, water), M-60 (garden, climate, electrical).
 
-**What this rests on:** the branches as they stood, read by search and in parts, not every page of each. Several threads were working at that moment. The heater's place comes from the project lead's notes. The hitch figures are also in the owner's handbook on an unmerged branch (`batch/finished-1`); no merged file has them. A separate reviewer checked the page: 12 findings, worked in, the corrections not checked again. The reviewer could not verify N-03 to N-06, N-21 and N-34, and saw only one side of eleven others.
+**What this rests on:** the branches as they stood, read by search and in parts, not every page of each. Several threads were working at that moment. The heater's place comes from the project lead's notes. The hitch figures are in the owner's handbook (`handbook/routines/2-before-driving-off.md`). A separate reviewer checked the page: 12 findings, worked in, the corrections not checked again. The reviewer could not verify N-03 to N-06, N-21 and N-34, and saw only one side of eleven others.

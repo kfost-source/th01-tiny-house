@@ -12,14 +12,14 @@ def own_name(name):
 
 
 C = own_name("check")
-SHEETS = sorted((ROOT / "interfaces").glob("ICD-0[2-9]*.md"))
+SHEETS = [s for s in sorted((ROOT / "interfaces").glob("ICD-*.md")) if s.name[:6] != "ICD-01"]
 FMEA = {l.split(",")[0] for l in (ROOT / "safety/fmea.csv").read_text(encoding="utf-8").splitlines()}
 LIST = (ROOT / "interfaces/mismatches.md").read_text(encoding="utf-8")
 
 
 def test_every_mark_in_a_sheet_is_in_the_list():
     listed = set(re.findall(r"^\| \*\*(M-\d\d)\*\*", LIST, re.M)); used = {m for s in SHEETS for m in re.findall(r"M-\d\d", s.read_text(encoding="utf-8"))}
-    assert len(SHEETS) == 6 and used <= listed and set(C.status(C.figures())) <= listed
+    assert len(SHEETS) == 10 and used <= listed and set(C.status(C.figures())) <= listed
 
 
 def test_links_in_the_index_exist():
@@ -50,8 +50,8 @@ def test_the_register_and_the_list_and_the_test_plan_agree():
 
 
 def test_every_sheet_has_a_test():
-    plan = (ROOT / "interfaces/test-plan.md").read_text(encoding="utf-8")
-    for s in SHEETS: assert f"## {s.name[:6]}" in plan, s.name
+    plan = (ROOT / "interfaces/test-plan.md").read_text(encoding="utf-8"); more = (ROOT / "interfaces/test-plan-2.md").read_text(encoding="utf-8")
+    for s in SHEETS: assert f"## {s.name[:6]}" in plan or f"| {s.name[:6]}: " in more, s.name
 
 
 def test_closed_but_still_there_is_reported(monkeypatch):
