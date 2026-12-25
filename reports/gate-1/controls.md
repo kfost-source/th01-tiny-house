@@ -16,6 +16,7 @@
 - **Two known breaks (SIMULATED), open:**
   - The climate controller lies "all on" for two days of strict saver at -10 °C: a battery half is flat after about 25 hours, no light after 43. To fix by controls with electrical: a cut-off that does not need that controller, proposed in [controls-next.md](controls-next.md), rule 7.8.
   - The diesel heater is dead in the Minneapolis cold after a false smoke alarm, plugged in, nobody home: rooms under 5 °C after about 10 hours. The message goes out. To fix by climate (a second source of heat below -25 °C) and water (a system that survives or drains).
+- **SAF-02, battery charging, found by the simulated daily life in the house, confirmed in the code, first to fix:** the power controller holds charging back only above 50 °C, a fixed number, where 45 °C is the limit. When its two thermometers disagree it believes the more favourable one, hot and cold. The plain thermostat and the battery's own protection work without it, but the fault test above has no rule for battery temperature, so its 56 cases do not include this.
 - **Wrong truck figures typed in by hand** can still light the READY lamp.
 - Nothing is built, chosen or bought. All of this is SIMULATED in a simple model from ASSUMED inputs. A fire engineer, an electrician and a trailer engineer have not seen it.
 
