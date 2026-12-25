@@ -27,6 +27,21 @@
 | **7** | **Six programs carry the hardware tag** against our own table: `sim/air-and-gas/air_gas.py`, `sim/road-and-leaks/road_leaks.py`, `sim/interfaces/dosing_cases.cpp`, `tests/test_air_gas.py`, `test_bom.py`, `test_road_leaks.py`. The reviewer counted 12 more on open branches | A reader gets two answers | Correct them after the yes, or make them "either" where they draw parts |
 | **8** | **The note on the Nutrient Dosing Machine is incomplete.** Its software is MIT and one symbol file is CC BY-SA 4.0; our note names only CERN-OHL-P 2.0 and CC BY 4.0 | No harm: none of its files is copied here | Complete the note after the yes |
 
+## Onshape: three ways
+
+Prices from Onshape's [page](https://www.onshape.com/en/pricing), terms from its [terms of use](https://www.onshape.com/en/legal/terms-of-use) of 2020-07-15; both stored copies of 2026-12-24, read through a page reader.
+
+| | A. Without it, for the first release | B. Free plan, knowingly | C. Paid plan |
+| --- | --- | --- | --- |
+| Cost | none | none | **$1,500 a year** (Standard, one person, billed yearly, no monthly plan) |
+| Our license | holds everywhere | that copy may be used without sharing changes, for good | a public document can carry a LICENSE tab with our terms, which then count |
+| Risk | the brief's third model is missing | the plan is for non-commercial work; once others have contributed, we may not give their work away like that | after cancelling, Onshape may delete the content; what falls back to free may become public under its terms: unclear |
+| What strangers get | FreeCAD, STEP and Blender files; FreeCAD is free to install | also a model to turn in the browser | the same as B |
+
+**What is lost without Onshape:** a model that anyone can turn in the browser, moving doors and folding parts there, and one independent check: whether our solids survive in a CAD program with another geometry core. Reading our STEP file a second time does not replace it (DEC-026). SYS-012 asks for three equal models, so its Onshape part would stay **not shown**.
+
+**We recommend A.** Nothing is burned: B or C can follow any day, while B cannot be taken back. If that one check is wanted sooner, a plain test part that says nothing about the house can go to the free plan.
+
 ## Which license for which kind
 
 | Kind | Where | License | Remark |
