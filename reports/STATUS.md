@@ -2,6 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Bracket between frame and ground anchor, SAF-17 (2026-12-25)
+
+- **On paper only:** two aluminium ears with a steel bar on the bolts that join a cross-member to the rail; turnbuckle, short chain, a spring that shows the tension. Six places: about 20 kg on the house, 23 in the truck, $1,900. Weakest part at 21 kN is the frame's own angle, 1.1 to yield.
+- **Only the two middle places work on today's frame.** Rear: cross-member 100 mm further forward. Front: a steel ear on the neck's foot, not drawn. **There are no ten places on this house,** so on wet or soft ground nobody sleeps in it until that is solved.
+- **Not met:** letting go takes one person 3 to 4 minutes, 2 allowed. **Not shown safe:** pulling anchors against the house; use a stand.
+- **Files:** `reports/gate-4/strap-bracket.md`, `sim/strap-bracket/`, `tests/test_strap_bracket.py`. Two separate reviews, 20 findings, worked in; last corrections not reviewed again.
+- **Next:** trailer thread (rear joint, front ears, thicker angles), shell thread (its anchor sum with these places), stand for the pull test.
+
 ## Escape ladders at the bed windows and the bath window (2026-12-25)
 
 - **Beds (DEC-050, provisional):** a bought 8 ft fire ladder that leans out from two pivots under the sill, foot on a plate, a post on the wall beside the window. **Bath:** 1.5 m of ladder hanging upright on the wall. 30.4 kg in the truck, 6.9 in the house.
@@ -11,7 +19,7 @@
 
 ## Escape window latches, and moving solar panels (2026-12-25)
 
-- **Windows, proposal for `gate2/shades-shutters`:** hinge at the front edge, three car-type latches, one bar, no bolt outside. One latch alone holds 4.9 times the pull on the road, 3.7 in the upper case. With one open the loose corner moves 3 to 11 mm. The rear glass door needs glass strips on its leaf (1.1 kg an upright). Release in frost or under load not shown. Seals must be softer.
+- **Windows, proposal for `gate2/shades-shutters`:** hinge at the front edge, three car-type latches, one bar, no bolt outside. One latch alone holds 4.9 times the pull on the road, 3.7 in the upper case. With one open the loose corner moves 3 to 11 mm. The rear glass door needs carbon strips on its leaf (about 0.7 kg). Release in frost or under load not shown. Seals must be softer.
 - **Moving panels, proposal for `gate2/loose-panels`:** keep six fixed, draw none now. Four moving ones cost 155 to 177 kg, not 137. If one is drawn: trays with four rails. In from 10 m/s gusts, all in by 14, and in when nobody is home.
 - **SAF-08, SAF-17 stay not shown.** One separate reviewer, 12 findings, acted on; corrections not reviewed again.
 - **Files:** `reports/gate-2/latches-and-hinges.md`, `sim/holds/`, `tests/test_holds.py`.
