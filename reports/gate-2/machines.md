@@ -16,7 +16,7 @@ What each machine does, who switches it, and what it does when something goes wr
 | --- | --- | --- | --- | --- | --- | --- |
 | Rooms' climate unit | A, 120 V; change-over to B, by itself or from the bed, once a night | up to 1,100, start 1,700 | thermostat, wired stop | compressor off, **its own fan on** | off, alarm wakes sleepers | both halves joined; change-over after its own breaker tripped |
 | Garden climate unit, over the sink | B, 120 V | up to 1,100, start 1,500 | thermostat at the bed while it is cold, otherwise garden controller; wired stop | compressor off, **its own fan on** | off, alarm | running while the hob has power; the same for the rooms' unit |
-| Dehumidifier, **no place in floor plan 5 yet:** in the rooms, best with a duct from the garden, never inside the closed garden alone | B, 120 V | 580 | humidity, never at night on battery | off | off; must start by itself again, still to be tested | start together with a compressor |
+| Dehumidifier, **not in the entrance cupboard:** in the closed garden, with a garden fan of 80 L/s ([dryer-place.md](dryer-place.md)) | B, 120 V | 470 | humidity, never at night on battery | off | off; must start by itself again, still to be tested | start together with a compressor |
 | Air exchanger F1, 15 L/s into the rooms | A, 120 V | 16, perhaps 20 | always on, also when power is short | on | off, F2 starts | only one of its two fans running |
 | Its preheater | A, 120 V, **locked off on battery** | up to 1,000 | duct sensor under -7 °C | off | off | heat without moving air |
 | Spare fresh-air fan F2, 10 L/s | B, 24 V | 15 | wired relay: no air from F1 for 60 s; also at 1,400 ppm of CO2 | on | off; hand vent, alarm | start after a stop for smoke or gas |

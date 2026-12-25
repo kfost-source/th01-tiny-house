@@ -69,9 +69,12 @@ if __name__ == "__main__":
                 for fans in (0.0, FANS): add(what="cold", case=case, units=units, back=back, mixing_fans=fans > 0, **limit(units, back, fans, case=case))
     m = KG / 60
     for minutes in (1.0, 4.0):
-        for n, z1, z2, L in (("rooms' unit, over the shelf top", .148, 1.85, 1.0), ("garden's unit, over the worktop", 1.098, .90, .8)):
+        for n, z1, z2, L in (("rooms' unit, down to the water cabinet's top", .998, 1.0, .73), ("garden's unit, over the worktop", 1.098, .90, .8)):
             for A in (FLOOR - GARDEN_FLOOR, 6.0):                      # whole floor beside the garden; without the furniture
                 for used in (1.0, .5): p = edge(z1, z2, L, A, minutes, used); add(what="leak, fans off", case=n, minutes=minutes, floor_m2=round(A, 1), edge_used=used, on_board_pct=round(p[0]), first_on_floor_pct=round(p[1]), end_on_floor_pct=round(p[2]))
+    for minutes in (1.0, 4.0):                                       # rooms' unit, frozen floor plan 5: what lies under it. Middle of a round plume 1.4 times its average, as on the worktop
+        for n, z in (("face of a person at the machine's screen, 1.60 m", 1.60), ("their hands, 1.10 m", 1.10), ("top of the water cabinet, pump and lamp, 1.00 m", 1.0), ("floor", 0.0)): v = 100 * min(GAS / LFL, plume(1.998 - z, KG, minutes)); add(what="leak, fans off, stream under the rooms' unit", case=n, minutes=minutes, average_pct=round(v), middle_pct=round(min(100 * GAS / LFL, 1.4 * v)))
+    for q in (.110, .073, .055): add(what="leak in one minute, gas fans catch all of it", l_s=round(1000 * q), stream_pct=round(100 * m / q / LFL), with_the_room_filled_pct=round(100 * m / q / LFL + 100 * KG / (ROOM + 3.15) / LFL))
     add(what="leak, all mixed", rooms_pct=round(100 * KG / ROOM / LFL, 1), rooms_and_garden_pct=round(100 * KG / (ROOM + 3.15) / LFL, 1))
     for back in (0.0, .35, .5): add(what="leak in one minute, unit's fan on", back=back, stream_pct=round(100 * m / FLOW["high"] / LFL / (1 - back)))
     layer = KG / ((FLOOR - GARDEN_FLOOR) * .3); add(what="garden", all_gas_in_a_0_3_m_layer_outside_pct=round(100 * layer / LFL), garden_if_that_layer_flows_in_0_3_m_deep_pct=round(100 * KG / (FLOOR * .3) / LFL), garden_mixed_from_it_pct=round(100 * KG / (FLOOR * .3) * GARDEN_FLOOR * .3 / 3.15 / LFL, 1))
