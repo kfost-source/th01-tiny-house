@@ -116,6 +116,7 @@
 - Lamps for the garden shelves compared (`garden/lamps.py`, `reports/gate-3/garden-lamps.md`): coated 480 mm strips on the shelves and 1.2 m bars over the root trays give about 2.8 µmol/J from the battery against 3.2 in the food plan (CALCULATED from SOURCED pages).
 - Dosing machine base (`garden/dosing_base.py`, `reports/gate-3/garden-dosing-base.md`): forces on its fixings; no lighter base is shown, about 8 kg less at the side walls (CALCULATED).
 - The smallest garden that still gives food off the grid (`garden/smallest_garden.py`, `garden/smallest-garden.md`): 1.1 kWh of lamp power a day for about 93 g on a lit day (CALCULATED from ASSUMED yields).
+- One mushroom box worked out (`garden/mushroom_box.py`, `garden/mushroom-box.md`): 51 to 86 g/day parked, half with four moves (CALCULATED).
 - What to do when the garden pumps stop (`garden/pump-backup.md`): mat, spare pump, small battery (CALCULATED from ASSUMED hours).
 - Nutrient strengths of the leaf and root loops aligned with the food study (1.6 and 1.8 mS/cm).
 - A light garden rack on paper (`garden/rack.py`, `reports/gate-3/garden-rack.md`): about 136 kg in place of 155 in the weight list (CALCULATED), with gutters at both shelf ends.

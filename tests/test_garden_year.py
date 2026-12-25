@@ -107,3 +107,9 @@ def test_smallest_garden():
     for n, *x in m.STEPS:
         r = m.step(*x); row = [q for q in text.split("\n") if q.startswith("| ") and n == q.split("|")[1].strip()][0]; assert f"{r['lamp_kwh']:.2f}" in row and f"**{r['kwh']:.1f}**" in row and f"{r['exp']:.0f}" in row
     for n in m.MIXES: q = m.mix(n); assert f"| {q['crops']} | {q['exp']:.0f} ({q['low']:.0f} to {q['high']:.0f}) |" in text
+
+
+def test_mushroom_box():
+    sys.path.insert(0, str(ROOT / "garden")); import mushroom_box as m, smallest_garden as g; text = (ROOT / "garden/mushroom-box.md").read_text(encoding="utf-8"); f = m.food()
+    assert f"{f['low']:.0f} to {f['high']:.0f} g a day" in text and f"{f['low_moves']:.0f} to {f['high_moves']:.0f} g a day on average" in text and g.BOX["exp"] == round(f["mid"])
+    a = m.air(); assert f"{a['whole_door']:.0f} L/s" in text and f"fan for {a['fan']:.1f} L/s" in text and f"Fan {m.fan_w(a['fan']):.0f} W" in text

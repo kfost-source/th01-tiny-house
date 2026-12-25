@@ -26,7 +26,7 @@ def step(high, m1, low, m2, pumps):
 # Many crops instead of two: m2 of each crop. Vines take what the sun gives through the garden window first
 TRAY_EFF = lamps.battery(next(x for x in lamps.LAMPS if x[0].startswith("Philips"))) * lamps.LANDS * 3.6       # mol for each kWh of the bars over trays and vines
 SUN = 7.5                                                                      # mol/m2 a day on the sun wall in spring and autumn, Denver, Minneapolis, Seattle (garden/year/lamp_light.csv, SIMULATED for an older floor plan); 3.5 to 4.7 in summer, 6.7 to 12.6 in winter
-BOX = dict(low=80, exp=110, high=160, fan_kwh=.12, winter_heat_kwh=.35)         # one mushroom box: food study; fan of 5 W ASSUMED; heat for its fresh air in winter (loop_loads.py)
+BOX = dict(low=51, exp=69, high=86, fan_kwh=.13, straw_kwh=.05)                # one mushroom box with the spore-free strain (garden/mushroom_box.py)
 SHELF3, LOW2 = HIGH / 4, LOW / 2
 MIXES = {"1.4 kWh": ({"lettuce": SHELF3, "chard": SHELF3, "basil": SHELF3, "green_onion": SHELF3, "pea_shoot": LOW2, "radish_microgreen": LOW2}, .06),
          "2.8 kWh": ({"lettuce": SHELF3, "chard": SHELF3, "basil": SHELF3, "green_onion": SHELF3, "pea_shoot": LOW2, "radish_microgreen": LOW2, "radish": LOW / 3, "baby_carrot": LOW / 3, "beet": LOW / 3, "cucumber": .175, "tomato": .175}, .15)}

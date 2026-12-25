@@ -46,8 +46,8 @@ def wall_bends(force): """N/mm2 in the tube's top wall if a tongue presses only 
 
 
 def lift(rise=1 / 6, friction=.15, screw=.012):
-    """N at the heavier bar end, Nm at an M12 screw there, N that push the wedge at the back."""
-    w = KG * G; n = w * (1 - (CG[0] - ENDS[0]) / (ENDS[1] - ENDS[0])) / 2; return n, .2 * n * screw, n * (2 * friction + rise)
+    """N at the heavier bar end, Nm at an M12 screw there, N that push both back ends up their ramps."""
+    w = KG * G; n = w * (1 - (CG[0] - ENDS[0]) / (ENDS[1] - ENDS[0])) / 2; return n, .2 * n * screw, w / 2 * (friction + rise) / (1 - friction * rise)
 
 
 HOLD = [("Platform under the wheels, over the wheel cover, as in the first version", (2 * 1.0 + 3 * .6 + 3 * .13) * t), ("Two end bars of 0.60 m, steel 40 x 12 mm", 2 * .6 * .04 * .012 * 7850), ("Eight tongues 20 x 33 mm with a screw drive for each bar", 8 * .11 + .6), ("Two legs of 0.36 m with braces, tube 1 1/2 in", 2 * (.36 + .5) * t), ("Rail on the floor between the legs, 1.0 m", 1.0 * t), ("Angle on the wall, 50 x 50 x 4 mm, 1.0 m", 1.04), ("Eight floor and wall inserts with plates", 8 * .09), ("Leak tray of 1.6 mm HDPE, rim 30 mm", (1.0 * .61 + 2 * 1.61 * .03) * rack.LINER)]
@@ -60,4 +60,4 @@ if __name__ == "__main__":
     print(f"from the floor to the machine's ballast plate {gap():.0f} mm; to the top of the wheel cover {COVER['top']} mm; room for a claw over its rails {MODEL['tray_front'] - MODEL['rails_top']} mm")
     for k, v in forces().items(): print(f"{v:6.0f} N  {k}")
     old = OLD["Side wall 1"] + OLD["Side wall 2"]; print(f"side wall {WALL:.1f} kg; one instead of two at 6 kg saves {old - WALL:.1f} kg")
-    print("held at the tube ends:"); [print(f"{v:6.0f} N  {k}") for k, v in held().items()]; f = held(); print(f"tube wall, pressed in its middle: {wall_bends(f['3 g, each of four tongues']):.0f}, one tongue out {wall_bends(f['3 g, each tongue when one is out']):.0f} N/mm2; all parts {hold_kg():.1f} kg"); print("lifting: N at a bar end, Nm at its screw, N at the wedge:", [round(v, 1) for v in lift()])
+    print("held at the tube ends:"); [print(f"{v:6.0f} N  {k}") for k, v in held().items()]; f = held(); print(f"tube wall, pressed in its middle: {wall_bends(f['3 g, each of four tongues']):.0f}, one tongue out {wall_bends(f['3 g, each tongue when one is out']):.0f} N/mm2; all parts {hold_kg():.1f} kg"); print("lifting: N at a bar end, Nm at its screw, N for both ramps:", [round(v, 1) for v in lift()])
