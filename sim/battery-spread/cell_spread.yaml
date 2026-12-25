@@ -5,6 +5,7 @@ cells:            # t: thickness along the row, w: width, h: height, m; kg; ah. 
   100 Ah:     {t: 0.036, w: 0.130, h: 0.200, kg: 2.0, ah: 100}      # the thin 105 Ah shape; the square 100 Ah shape has less touching area
   100 Ah S2:  {t: 0.036, w: 0.130, h: 0.212, kg: 2.245, ah: 100}
   280 Ah:     {t: 0.072, w: 0.174, h: 0.207, kg: 5.42, ah: 280}
+  230 Ah:     {t: 0.054, w: 0.174, h: 0.207, kg: 4.1, ah: 230}      # MG RS230's cell: usual 230 Ah shape, from memory, ASSUMED
 cp: 1100          # J/kgK, S1
 kx: 0.98          # W/mK through the thickness, S2
 kz: 20.0          # W/mK up and down; S2 gives 24.9 for the stack, less for gaps. ASSUMED

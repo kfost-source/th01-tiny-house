@@ -56,3 +56,13 @@ def test_wrapped_tray_loses_the_margin():
 def test_open_frame_without_a_plate_under_the_cells():
     a, c = S.I["open_frame"]["still air"], S.I["steel_case"]; assert S.count(S.row("280 Ah", heat="high", air=a, start=25, plate=c, plate_m=c["m"])) > 1
     f = M.flame(); assert f[25] > f[50] > f[100] and f"about {f[25]:.0f} minutes at 25 kW/m²" in TEXT and M.open_frame(16, 60, burnt=.5)["board"][0] > 1000
+
+
+def test_two_mg_side_by_side():
+    assert M.facing(1, 1, 1) == pytest.approx(.1998, abs=.001)      # known value for two squares
+    hot = [1000] * 1800 + [max(45, 1000 - i) for i in range(1000)]; bare, sheet, board = (M.beside(hot, p) for p in (None, "sheet", "board"))
+    assert bare[0] > sheet[0] > 129 > board[0] and bare[2] < sheet[2] and f"**{bare[0]:.0f}, {bare[2]:.0f} min** | **{sheet[0]:.0f}, {sheet[2]:.0f} min** | {board[0]:.0f} |" in TEXT
+    assert M.beside(hot, mm=300)[2] == pytest.approx(4.6, abs=.4)
+    out = (ROOT / "sim/battery-spread/bought.txt").read_text(encoding="utf-8")
+    for x in ("cells one a minute, its side at most 363: 100 / 63 / 45 / 93", "50 kW/m2 for 5 min: 173 (3) / 101 / 45"): assert x in out
+    hf, l = M.poison("mg"); assert 32 * hf["low"] == pytest.approx(380, rel=.02) and 32 * hf["usual"] == pytest.approx(850, rel=.02) and 32 * l["high"] == pytest.approx(11000, rel=.02)

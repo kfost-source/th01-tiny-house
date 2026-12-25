@@ -156,6 +156,7 @@
 - **A tray wrapped in fire board or foam loses the margin:** in the hard case one failed cell takes the row from 45 °C at the start (fire board) or 40 °C (thick foam).
 - **The day a maker's test report arrives:** `reports/gate-3/battery-test-report-check.md`, 14 points with pass, not enough, stop. Gas path, barrier and way out stay sized for a whole module even if all pass.
 - **MG RS230 (first candidate):** its test IEC 62619 7.3.3 passes on "no fire outside", not on cells lost, and a fluid may have helped. Plan for a whole module stays.
+- **Both MG side by side, 100 mm apart (way B of gate2/floor-pack 266a389):** count one fire of 23.6 kWh. A board between them stops heat straight across, not flame over the lids. The other can join within 1 to 3 minutes of strong flame, before the slowest are down. Survival is not shown, with one battery or two. MG's fluid is an add-on with its own tank, about 35 to 45 kg for both (ASSUMED), in no weight list.
 - **Unproven:** everything by test. No test report of any module was read. Three separate reviews, 28 findings, acted on; the last corrections not reviewed again.
 - **Files:** `reports/gate-3/battery-spread.md`, `sim/battery-spread/`, `tests/test_battery_spread.py`, on branch `gate3/battery-spread`, still to be copied to the owner's computer. **Next:** the maker's test report, once contact is allowed.
 

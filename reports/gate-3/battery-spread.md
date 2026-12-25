@@ -11,7 +11,7 @@
 - **Even one contained cell can kill or explode** if its gas reaches the room or a closed bay: 14 g of fluoride spread in 40 m³ of room air would be about 430 ppm (CALCULATED), over the 170 ppm that endanger life within ten minutes. One cell's gas already overfills one floor bay ([open unit](open-unit.md)). **So the frame round the battery must stay open:** stone guard, tyre shield and frost jacket together would build a closed box again. Whether a plate with open strips is enough is not shown. An Australian guide says "not under the floor of a living room" ([list](../gate-2/battery-house-changed.md)).
 - **Leave at the first alarm, smell, hiss or smoke.** No minute of warning may be counted on. How long the floor stays cool is **not** time to get out.
 - **Small round cells are not safer by themselves.** Joined by copper bars, one failed cell took all ten in a published test.
-- **Don't count on the second module staying whole.**
+- **Don't count on the second module staying whole.** Two MG batteries 100 mm apart are one fire of 23.6 kWh, with or without a plate between them ([sums](#both-mg-rs230-side-by-side-does-one-take-the-other)).
 
 ## 1. Finished modules
 
@@ -202,6 +202,56 @@ Read: `floor-pack.md` and its sheet, branch `gate2/floor-pack` at 32eeccb. Batte
 - **Gas jet:** the 1,000 °C row covers its heat, not its force. The boards are brittle, so the lower steel must be stainless and unbroken. Whether 0.5 mm stands the jet is not shown.
 - **Weight over the whole bay,** without edge frame: ahead of the axles 1.48 m², 28 kg; between them 21; behind 17.
 
+### Both MG RS230 side by side: does one take the other?
+
+The pack lead's way B (`floor-battery-ways.md`, gate2/floor-pack 266a389): both between the axle tubes, long sides facing, 100 mm apart, 23.6 kWh in one place. **Answer: count both as lost. A board between them stops the heat straight across, not the fire that goes round it. It buys no time for people that may be counted.**
+
+Nearest slice of the other battery's cells, °C, and minutes until it is at 129, the lowest heat at which valves opened in the tests we read (129 to 140). SIMULATED (`bought.py`, `beside()`), all 16 cells of the first battery gone, start at 45 °C, frame not counted. The inside of the case, its steel and the air in the gap are ASSUMED; no maker's drawing was read. The first battery's side is one average, 363 to 505 °C in the first four rows; steel beside a burning cell is hotter, which is why the rows at 800 and 1,000 °C are there.
+
+| What the other battery sees | Nothing between | 1 mm steel sheet | 20 mm board in steel, 21 mm |
+| --- | --- | --- | --- |
+| Cells burn out one a minute, all gas leaves by the pipe | 100 | 63 | 45 |
+| Moving air, a fifth of the gas burns in the case | 120 | 72 | 45 |
+| The same in still air | **144, 125 min** | 83 | 46 |
+| Moving air, half of the gas burns in the case | **155, 69 min** | 91 | 46 |
+| First battery's side at 800 °C for 30 min | **285, 6 min** | **177, 16 min** | 47 |
+| At 1,000 °C | **512, 2 min** | **327, 6 min** | 48 |
+| Flame in the gap, 50 kW/m², 5 min | **173, 3 min** | 101 if on the first side only | 45 if on the first side only |
+| 100 kW/m², 16 min | **450, 2 min** | **253, 5 min**, first side only | 46 if on the first side only |
+| **Flame on both sides of the plate,** round its ends or from below | as at left | **about as with nothing** | **about as with nothing** |
+
+- **With nothing between, it hangs on the gas pipe.** While all gas leaves by the pipe, the neighbor stays about 30 degrees under its valves' heat, about 10 if the air in the gap cools nothing. With flame in the gap it goes within minutes, by heat alone after minutes to 2 hours, depending on how hot the first side gets.
+- **A bare steel sheet is not enough.**
+- **The board's 45 to 48 °C are the heat straight through it, not a promise.** Three ways lead round it:
+  1. **Over the top.** Both hang under one fire floor, 6 to 20 mm over their lids, and its underside can pass 1,000 °C. A face at that heat reaches 129 in 2 to 3 minutes.
+  2. **Along the shared frame.** 200 W along the steel for hours (ASSUMED, not drawn) bring the near cells to 91 to 98 °C in 4 hours, still rising; in still air past 129 after about 10.
+  3. **Below and round the ends,** where the bay has to stay open for gas.
+- **Is the board worth having?** As protection of the second battery against slow heat, yes: about 0.75 x 0.35 m, 3.5 kg without its holders (CALCULATED). It has to stand free, with air on both sides, running along the road so that the ends of the bay stay open. **It also splits the bay and shuts the way across: the bed fire study must count the openings again before it is drawn.** It changes nothing in the rule: one fire, 23.6 kWh.
+- **Wider apart does not solve it:** at 300 mm a side at 1,000 °C still takes the neighbor in about 5 minutes.
+
+**Can the people survive the loss of 23.6 kWh in one fire? Not shown. Neither is the loss of one battery.** What decides first is where the first cells' gas goes.
+
+| | One MG battery | Both |
+| --- | --- | --- |
+| Hydrogen fluoride, by scaling | 190 to 420 g (610 at the review's middle value) | 380 to 850 g (1,220) |
+| Gas | 2,800 to 5,500 L | 5,500 to 11,000 L |
+| At the house's openings, pipe free, one cell a minute (bed fire's rule for RoyPow, scaled by cell size) | 26 to 57 ppm (83) | 52 to 115 (166) if both go at once; otherwise 26 to 57 (83) for twice as long |
+| Mark for lasting harm ([EPA](https://epa.gov/aegl/hydrogen-fluoride-results-aegl-program)) | 95 for 10 minutes, **34 for 30, 24 for an hour;** 170 for 10 minutes endangers life | the same |
+| Low run of the pipe blocked, gas under the floor | **No way out can be shown, from the first cell on** | the same |
+
+- **People who leave at the first alarm: no order can be shown.** The bed fire study's sum, made for a wheel fire with sensors at the wheels, puts two sleepers on the ground after about 66 to 87 s in the middle, 93 to 131 s for the slowest guesses, 158 with a person who needs help, and 40 m away after 150 to 215 s. The other battery is at its valves' heat after about 1 to 3 minutes of strong flame. **So it can join before the slowest are down, and before anyone is 40 m away.** If all cells of one battery go within half a minute, that one alone is over the mark that endangers life.
+- **People who cannot leave, or stay to help: both batteries count in full.** Twice as long at the same strength passes the marks for 30 and 60 minutes even with a free pipe. For them neither one battery nor two is survivable by anything we can show.
+- **Against two places, way B is not shown better or worse.** Both halves already counted as one fire there. B loses the distance, sends both batteries' gas through one bay whose openings are not counted, and gains 0.8 m to the glass door. Everything is lost at once, power for lamps and alarms too: these need a battery of their own.
+- **Nobody sleeps aboard** with either way until a fire engineer has judged it.
+
+**The fluid on page 30 is not in the battery. We would have to add it.** The module has only the connection (MG's manual 1.2):
+
+- Page 23: "The PPS system is an optional system." Page 30: the fluid "is normally contained in a pressurised tank, a PPS tank". Page 31: "There is a standard PPS tank part available" and "at least one PPS tank per battery string". Page 49: 12 litres at 2 to 3 bar.
+- **Page 2 says what it is for: "to prevent cell-to-cell and module-to-module propagation".** So the maker names a fluid, not a distance, against the case asked here. For the RS230 page 23 calls spread between cells excluded by its chemistry. No distance between batteries is given; page 35 asks only for "sufficient free space".
+- **Weight:** two tanks, one a battery, about 24 kg of fluid if it weighs like water, with tanks and hoses about 35 to 45 kg (ASSUMED). It is not in way B's 431 kg, and the house is 17 kg over with everything aboard. One tank for both leaves the second one unprotected once the first has used it (page 31).
+- Open: what the fluid is, whether it freezes, how it starts "automatically", what it does in shaking and towing. Over 12 litres run into our gas pipe (page 31), so a filled pipe could block the gas.
+- **Count it as nothing** until the maker shows a test with it. The test by IEC 62619 is not said to have run without it: ask.
+
 ## 5. Gas and poison
 
 | | One 280 Ah cell | All 16, 16 minutes at one a minute |
@@ -249,4 +299,4 @@ The upper gas figure comes from Pytes' 5,620 L for 16 cells of 230 Ah. No measur
 
 ## Not shown
 
-Every number in sections 3 and 4 by test. The inside of any module. Flame, jets, pressure, water, crash. **Reviewed** by one separate reviewer, 10 findings, all acted on. The worst: the time the floor's foam lasts was offered as time to get out, and the second module's margin rested on free air under the tray. A second separate reviewer read the parts added later (barrier, EPTechnologies, tyre shield, round cells) and the page on test reports: 10 findings, all acted on. The worst: a good report would have let us shrink the gas path to one cell. The bed fire thread then read the page for fire, and its six points are in; it judged by hand. A third separate reviewer read the wrapped tray, the open frame and the barrier: 8 findings, all acted on. The worst: the model counted a metal plate that nobody had drawn, and the house floor was offered 30 minutes without counting the rails. These last corrections were not reviewed again.
+Every number in sections 3 and 4 by test. The inside of any module. Flame, jets, pressure, water, crash. **Reviewed** by one separate reviewer, 10 findings, all acted on. The worst: the time the floor's foam lasts was offered as time to get out, and the second module's margin rested on free air under the tray. A second separate reviewer read the parts added later (barrier, EPTechnologies, tyre shield, round cells) and the page on test reports: 10 findings, all acted on. The worst: a good report would have let us shrink the gas path to one cell. The bed fire thread then read the page for fire, and its six points are in; it judged by hand. A third separate reviewer read the wrapped tray, the open frame and the barrier: 8 findings, all acted on. The worst: the model counted a metal plate that nobody had drawn, and the house floor was offered 30 minutes without counting the rails. These last corrections were not reviewed again. The part on two MG batteries side by side had its own separate reviewer: 8 findings, all acted on. The worst: it said the first battery decides for the people, and the board looked good only because flame was let onto one side of it. The corrections were not reviewed again.

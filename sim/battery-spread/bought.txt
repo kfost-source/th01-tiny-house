@@ -88,6 +88,21 @@ The open frame as drawn, RoyPow size: lid, frame and tubes, underside of the fir
   EPT, all 16 fast, all stays, a fifth burns, still air: 1101, 485, 1098
   flame on the other battery, near face of its cells at 140: 25 kW/m2 10.9 min, 50 kW/m2 2.7 min, 100 kW/m2 0.7 min
 
+Both MG side by side, 100 mm apart: nearest slice of the other battery's cells, C (minutes until it is at 129). Nothing between / 1 mm steel sheet / 20 mm board in steel / the same board, 200 W along the shared frame
+  cells one a minute, its side at most 363: 100 / 63 / 45 / 93
+  one every five minutes, its side at most 369: 98 / 62 / 45 / 92
+  one a minute, still air, a fifth of the gas burns in it, its side at most 431: 144 (125) / 83 / 46 / 98
+  one a minute, a fifth of the gas burns in it, its side at most 419: 120 / 72 / 45 / 93
+  one a minute, half of the gas burns in it, its side at most 505: 155 (69) / 91 / 46 / 94
+  its side at 800 for 30 min, then cooling by one K a second: 285 (6) / 177 (16) / 47 / 91
+  its side at 1000 for 30 min, then cooling by one K a second: 512 (2) / 327 (6) / 48 / 91
+  gas burning in the gap, with a plate on its first side only, 25 kW/m2 for 5 min: 112 / 70 / 45 / 93
+  gas burning in the gap, with a plate on its first side only, 25 kW/m2 for 16 min: 207 (6) / 134 (15) / 46 / 93
+  gas burning in the gap, with a plate on its first side only, 50 kW/m2 for 5 min: 173 (3) / 101 / 45 / 93
+  gas burning in the gap, with a plate on its first side only, 50 kW/m2 for 16 min: 319 (3) / 195 (8) / 46 / 93
+  gas burning in the gap, with a plate on its first side only, 100 kW/m2 for 5 min: 251 (2) / 135 (5) / 45 / 93
+  gas burning in the gap, with a plate on its first side only, 100 kW/m2 for 16 min: 450 (2) / 253 (5) / 46 / 93
+
 Barrier under the floor: 41 mm, 19.1 kg/m2, cold side after 30 and 60 min, with open air above (without)
   800 C at once: 48 (52), 76 (156)
   1,000 C at once: 52 (60), 91 (207)
