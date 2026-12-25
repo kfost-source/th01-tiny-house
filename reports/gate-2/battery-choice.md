@@ -2,6 +2,8 @@
 
 2026-12-25. **DRAFT. Paper only: nothing drawn, built, burnt or approved.** Two Discover units, 32 kWh, unless said. Today's lists have 362 kg for the battery, 1,125 kg on the hitch. Details: [places on the house](battery-house-changed.md), [six ways](battery-ways.md), fire thread's `reports/gate-3/open-unit.md` (branch `gate3/fire-barrier`).
 
+**The cart in detail: [battery-cart.md](battery-cart.md).** It counts more than this page: 410 kg, 23.6% on the hitch, about $11,700 to 13,200, both carts ahead of the wheels, 10 m where there is room.
+
 ## Answer
 
 **None of the four can be shown on paper to let everybody out of a battery fire. Carts come closest,** because a unit standing out in the open has no wall, window or floor above it. **They work only if somebody rolls them out at every stop.**

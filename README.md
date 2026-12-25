@@ -5,11 +5,11 @@
 
 TH-01 is an open design for one towable, highly automated tiny house for two people. It grows food inside, makes and stores its own electricity, reuses some of its water, and must stay under 12,500 lb (5,670 kg) with everything aboard.
 
-**Current stage:** Gate 1, requirements: [go with conditions](reports/gate-1/closing.md), with the weight margin still to be won back. There are requirements with pass limits, budgets, hazards and many studies. **The trailer is not chosen,** so there is no final floor plan, frame or drawing of the house. None of the [25 virtual tests](reports/gate-4/virtual-tests.md) has passed in full, and no [real test](reports/gate-4/physical-tests.md) has started.
+**Current stage:** Gate 1, requirements: [go with conditions](reports/gate-1/closing.md), with the weight margin still to be won back. There are requirements with pass limits, budgets, hazards and many studies. **The trailer is chosen,** a shorter gooseneck with the bed over the truck, but its neck joint is being redesigned, so there is no final floor plan, frame or drawing of the house. None of the [25 virtual tests](reports/gate-4/virtual-tests.md) has passed in full, and no [real test](reports/gate-4/physical-tests.md) has started.
 
 ## What we know so far
 
-- **Weight:** two trailers are left, a shorter gooseneck and a normal trailer with an 8.0 m body. Both are expected to stay under 12,500 lb, but neither has the 7% reserve we ask for at the middle estimate (CALCULATED from ASSUMED parts).
+- **Weight:** the owner chose the shorter gooseneck and a mild loading plan on 2026-12-25. It is expected to stay under 12,500 lb, but without the 7% reserve we ask for at the middle estimate (CALCULATED from ASSUMED parts, new weights still in review).
 - **Known to fail on paper:** time to get out of a fire, heat with the cooling dead, three days without sun, frost protection of the battery. Braking in a wet bend is not shown either way. See the [risk register](safety/risk-register.md).
 - The planned 7 kW of solar does not fit. Five roof panels and eight loose ground panels give about 5.6 kW beside the 2 m² skylight.
 - Daylight lights the room easily, even without the skylight. The plants get far less sun than first assumed, so lamps do most of the work.

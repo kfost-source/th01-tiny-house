@@ -38,3 +38,11 @@ def test_less_gas_shrinks_the_distance_only_slowly():
     v = {n: x[1] for n, x in L.rows().items()}; big, small = v["Discover Helios, 16 kWh"], v["EG4 LifePower4 V2, 5 kWh"]
     assert L.reach(big) == pytest.approx(2.4, abs=.05) and L.reach(big, .25) == pytest.approx(3.9, abs=.05)      # the fire thread's own figures
     assert small / big < .2 and L.reach(small) / L.reach(big) > .55
+
+
+def test_cart_sums():
+    import cart as C
+    assert sum(C.PARTS.values()) == 410 and C.PLACES[0][1] < C.PLACES[1][0]
+    assert C.push(160, "short grass") > 100 > C.push(60, "short grass")      # one person's guide to keep a load moving
+    n, tip = C.wind(); assert tip < 1 and n > .4 * C.LOADED * 9.81           # does not tip, may slide
+    assert C.cable(8, 125)[2] < .025
