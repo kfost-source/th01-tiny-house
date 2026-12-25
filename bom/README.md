@@ -1,5 +1,7 @@
 # Parts and prices, first list
 
+**For the whole house, with what is missing: [whole-house.md](whole-house.md)** (2026-12-25). It joins the 44 lines below with the products named in later reports. To change a state, price or weight, edit `whole-house.yaml` and run `python bom/whole_house.py`.
+
 Example parts for everything already chosen by type: `parts.csv`, 44 lines. **Research only.** Nobody was contacted, nothing was bought, and no part is chosen by being on this list. Prices were read on public pages on 2026-12-24 unless the line gives another date; "stored copy" means that an older copy of the page was read.
 
 ## Where the published figures differ from the design

@@ -256,6 +256,19 @@
 - **Checked:** by a separate reviewer, 19 findings. The worst were about the order and the stop rules of the real tests: house without anchors, sleeping before the escape trial, gas tests with people near. All were acted on; the corrections were not reviewed again. Web prices were not checked by the reviewer. Three tests added later (acid bay on the road, latches, storm straps) and the list of next steps had their own review, 12 findings, acted on and not reviewed again.
 - **Next:** the missing virtual tests go to their threads; a yes for the first real tests; rank the risks again at the next gate.
 - **Files:** `reports/gate-4/`, `safety/reviews/`, `safety/risk-register.md`, `tests/physical/`, `data/weather/`, `requirements.txt`, `.github/workflows/clean-rebuild.yml`.
+## One parts list for the whole house (2026-12-25)
+
+- **154 lines from main and all open branches: 10 chosen, 84 candidates, 42 without a product, 18 ruled out.** All provisional; nothing bought, nobody asked for a quote. The list chooses nothing.
+- **Products to judge:** 66 found for 34 empty or sold-out lines, each with its doubt (`bom/candidates.md`). For 18 lines one meets what was read, always with a point open.
+- **Still nothing that does the job:** clamp against voltage peaks, carbon dioxide alarm with own battery, small cooling pump. The 30 mA sensor only with one for each panel row.
+- **Trailer:** no hub, tyre or rim found is rated for the load after a burst neighbour tyre. Dexter's axles can be cut to our width, but its anti-lock unit goes to trailer builders only; Lippert's is on open sale without an axle in our width.
+- **Tigo** (roof shutdown) names other makers' charge controllers as tested with it, not the MidNite Classic we prefer.
+- **Garden climate unit:** 35.6 kg net by the maker's sheet, read again; 45.6 is the packed weight.
+- **Weights** are compared with the weight list of 2026-12-24, 19:07 (dab620b). The weight study has most of it already.
+- **Files:** `bom/whole-house.md`, `candidates.md`, `whole-house.csv`, `whole-house.yaml`, `candidates.yaml`, `whole_house.py`, `tests/test_whole_house_parts.py`.
+- **Checked:** the list by a separate reviewer, 15 findings, acted on, not reviewed again. Of the 66 products, 14 pages were read a second time, by another reader than the one who found them; the others once.
+- **Next:** owners say yes or no; the list is made again after the open branches are merged. Still to be copied to the owner's computer.
+
 ## Refrigerant sleeves and spill trough (2026-12-25)
 
 - **On paper only. SAF-25 stays not met.** Each refrigerant pipe gets a glued tube with a two-half rubber seal, open outdoors. Leak test 10 kPa, at most 100 cm³ an hour, borrowed from the law for gas tanks in cars.
