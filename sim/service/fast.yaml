@@ -40,7 +40,7 @@ anchors:            # minutes for one adult = kit + number x (set + test)
   if_confirmed: 6
   kit: [3, 6, 12]    # drive machine, hoist and scale out and away, ASSUMED
   set: [12, 20, 32]  # one anchor, ASSUMED: twice the time of two people, for whom the shell study assumes 10
-  test: [4, 8, 14]   # one anchor, ASSUMED: two opposite ones are pulled against each other with 14 kN (3,150 lb) for a minute
+  test: [4, 8, 14]   # one anchor, ASSUMED: pulled along its strap line with 14 kN (3,150 lb) for a minute, by a frame that stands clear of it
 alone: "Ready by themselves, no hands: hot water about 60 to 90 minutes after the heater starts (SAF-12). A cold house takes longer to warm; not studied here."
 recommended: [F2, F4, F6, F7]      # F1 is heavy for what it saves, F3 only fills the wait for airing, F5 needs an alarm nobody has found
 changes:    # kg and usd: [low, likely, high]. steps: new minutes, or {gooseneck, bumper}
