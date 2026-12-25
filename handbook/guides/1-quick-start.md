@@ -2,7 +2,7 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
-**Something you fail to do or find? Stop. Sleep elsewhere.**
+**Something fails or is missing? Stop. Sleep elsewhere.**
 
 ## Read this first: what still stops you
 
@@ -12,7 +12,7 @@ These are still to come: **stop, nobody can tow or sleep by this page.**
 | --- | --- |
 | Coupler, chains, breakaway switch, legs, jacks | **Stay parked** |
 | Anchor places on the frame, chosen anchors | **Nobody sleeps here** |
-| Ladders at the windows; a proven path for battery gas | **Nobody sleeps here** |
+| Steps at both doors (joints still to be designed), ladders at the windows; battery gas judged by a fire engineer | **Nobody sleeps here** |
 | A way to clean the pipes after draining | Bottled water only, no shower |
 | Wake-up alarm for lost heat | **Nobody sleeps here in frost** |
 
@@ -27,11 +27,11 @@ These are still to come: **stop, nobody can tow or sleep by this page.**
 
 ## The day
 
-7. Truck, provisional: single rear wheels, rating 13,500 lb at most, payload on the door sticker 4,500 lb or more, rear axle rating less its weighed empty load 4,100 lb or more: **weigh it first.*** Do all of [Before driving off](../routines/2-before-driving-off.md), with [Hitching](../routines/7-hitching.md). How long: [clock](../routines/10-moving-day-sheet.md).* <!-- guides -->
-8. Drive 55 mph (88 km/h) at most, **on a wet road 35 mph (56 km/h), and 30 mph (48 km/h) in every bend.*** Nobody rides in the house. **Something in the road: brake and hold your lane. Wind, corners, swaying, burst tyre: card 10.***† <!-- SAF-03, SAF-30, guides, M-45 -->
+7. Truck, provisional: single rear wheels, rating 13,500 lb at most, door sticker's payload at least 4,500 lb, rear axle rating less its weighed empty load at least 4,100 lb. **Weigh it.*** Do all of [Before driving off](../routines/2-before-driving-off.md), with [Hitching](../routines/7-hitching.md). How long: [clock](../routines/10-moving-day-sheet.md).* <!-- guides -->
+8. At most 55 mph (88 km/h), **wet road 35 (56), its bends 30 (48).*** Nobody rides in the house. **Something in the road: brake, hold your lane. Wind, corners, swaying, burst tyre: card 10.***† <!-- SAF-03, SAF-30, guides, M-45 -->
 9. **Arrive at least 5½ hours before sunset,** one with a helper 6½. <!-- guides -->
-10. Do [Unhitching](../routines/6-unhitching.md) and [Arriving](../routines/1-arriving.md), two people: ladders and anchor tests need both. [Anchors](../routines/16-anchors.md) **before** anyone goes in.*† <!-- guides, SAF-17, M-45 -->
-11. Too late, dark, rain or wind? Stay hitched, sleep elsewhere. Hitch again only by day, dry, in low wind.*† <!-- SAF-17, M-45 -->
+10. Do [Unhitching](../routines/6-unhitching.md) and [Arriving](../routines/1-arriving.md), two people. [Anchors](../routines/16-anchors.md) **before** anyone goes in.*† <!-- guides, SAF-17, M-45 -->
+11. Too late, dark, rain or wind? Stay hitched, sleep elsewhere.*† <!-- SAF-17, M-45 -->
 
 ## The first evening
 
@@ -41,16 +41,17 @@ These are still to come: **stop, nobody can tow or sleep by this page.**
 
 ## The next morning
 
-15. Do the morning and garden parts of [Every day](../routines/3-every-day.md). <!-- guides -->
-16. Ground panels stay packed, on dry ground too.*† <!-- SAF-09, guides, M-43 -->
+15. Morning and garden parts of [Every day](../routines/3-every-day.md). <!-- guides -->
+16. Ground panels stay packed.*† <!-- SAF-09, guides, M-43 -->
 
 ## May we sleep here tonight? Sleep elsewhere when
 
-**Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven. Only then do the lines on cold and wind count.*** <!-- SAF-01, electrical -->
+**Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven and a fire engineer has judged it. Limits for sleeping count only then; every "leave" counts today.*** <!-- SAF-01, electrical -->
 
 | Forecast or fact | Do |
 | --- | --- |
 | Gusts forecast over 18 mph (8 m/s)* | Sleep elsewhere. Card 8 |
+| A door without its steps hung, locked and stepped on; somebody needs help on steps* | Sleep elsewhere |
 | Fewer than six straps on, or a bed window without its ladder; thunderstorm; soaked, soft or steep ground, ice, packed snow, slick mud* | Sleep elsewhere |
 | A real gust of 27 mph (12 m/s), or a storm watch* | Everybody leaves now. Card 8 |
 | The bed fan is dead, a wheel's heat sensor is silent, or no wind meter whose alarm wakes you* | Sleep elsewhere |

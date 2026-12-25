@@ -26,7 +26,7 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 | **Living in it** | [Every day](routines/3-every-day.md), [weekly, monthly, yearly](routines/4-weekly.md), [plant food and probes](routines/14-plant-food.md), [the can for rejected plant food](routines/17-rejected-food-can.md), [glass and shades](guides/3-glass-and-shades.md), [winter](routines/5-winter.md), [without a hookup](guides/5-without-a-hookup.md) |
 | **Choosing a place** | [Where to park](guides/2-where-to-park.md) |
 | **Moving out, in this order** | [Moving day on a clock](routines/10-moving-day-sheet.md), [before driving off](routines/2-before-driving-off.md), [the garden on the road](routines/9-garden-on-the-road.md), [packing the truck](routines/8-packing-the-truck.md), [hitching](routines/7-hitching.md) |
-| **Coming to a new place, in this order** | [Unhitching](routines/6-unhitching.md), [arriving](routines/1-arriving.md), [ground anchors](routines/16-anchors.md), [window ladders](routines/13-window-ladders.md), [shore power](routines/12-shore-power.md), [tap water after a move](routines/15-water-after-a-move.md) |
+| **Coming to a new place, in this order** | [Unhitching](routines/6-unhitching.md), [arriving](routines/1-arriving.md), [ground anchors](routines/16-anchors.md), [window ladders](routines/13-window-ladders.md), [shore power](routines/12-shore-power.md), [starting the battery](routines/18-starting-the-battery.md), [tap water after a move](routines/15-water-after-a-move.md) |
 | **Water: draining, a leak, no hot water** | [Water](routines/11-water.md) |
 | **Taking the house apart** | [End of life](guides/4-end-of-life.md) |
 
@@ -36,7 +36,7 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 
 | Word | Means |
 | --- | --- |
-| Red switch | Cuts the house's power. Planned outside, on the front wall under the raised bed, at the corner on the driver's side; a sign on that side points to it. The two start buttons sit under a locked flap below it. From the front door it is a walk round the neck |
+| Red switch | Cuts the house's power. Planned outside, on the front wall under the raised bed, at the corner on the driver's side; a sign on that side points to it. START and BOX, two buttons for each battery half, sit under a locked flap below it: [starting the battery](routines/18-starting-the-battery.md). From the front door it is a walk round the neck |
 | Climate unit | One of the two machines that heat and cool the house by electricity |
 | 30, 20, 15 A | How much current the post's outlet gives; it stands on the outlet or its breaker |
 | Shore power, shore lead | Electricity from a post at the site, and its cable |
@@ -50,7 +50,10 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 | Anchors, straps, pull test | Rods screwed into the ground, the chains that hold the house to them, and the pull that shows they hold |
 | Trailer brake lever | In the truck's cab: brakes only the house |
 | Anti-lock lamp | In the cab. Comes on when the house brakes have a fault |
-| READY lamp | In the cab. Lit when the house's own sensors find it ready to drive |
+| READY lamp | In the cab. Dark: stay parked. It must stay dark in gusts over 22 mph (10 m/s) measured or forecast, with a strap or step still on, a dead fire-alarm board, a battery cell at 108 °F (42 °C) or any alarm. Lit proves nothing yet: the program still has to learn all this. The lamp in a START button is another one and only means "now press BOX" |
+| Both doors' steps | Insulated steps that hang on the house at the front door and at the rear glass door. Their joints are still to be designed |
+| Fire-alarm board | The part that listens for a fire under or beside the house (planned) |
+| Fire floor, two guards | The fire barrier between battery and rooms. One guard is the steel plate under the battery, between the wheels, with one painted spot for a jack. The other, behind the rear wheels, shields the gas pipes: no jack there |
 | Chocks | Wedges in front of and behind the wheels |
 | Caps on | Covers on anchors that stay in the ground, so that nobody trips |
 | Waste tank, grey tank | The two tanks for dirty water |

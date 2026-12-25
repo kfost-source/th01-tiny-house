@@ -2,7 +2,7 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
-**Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven. Only then do the lines on cold and wind count.*** <!-- SAF-01, electrical -->
+**Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven and a fire engineer has judged it. Limits for sleeping count only then; every "leave" counts today.*** <!-- SAF-01, electrical -->
 
 **Alarm: too cold, or the house says "no heat, someone must come".***
 
@@ -14,7 +14,7 @@
 2. **Shore power or a climate unit fails on a night under 50 °F (10 °C): everybody up at once, dress, into the vehicle, leave.** **The engine runs only with everybody out of the house,** or unhitched and 33 ft (10 m) away.* <!-- climate, SAF-23 -->
 3. **Under 50 °F (10 °C), and no climate unit heats: the same, also by day.** The house has no other heat.* <!-- climate, SAF-22, M-36 -->
 4. **By day, one unit still heats:** go before dark if the night falls below your line.* <!-- climate, M-36 -->
-5. **Snowstorm forecast: leave before it comes.** Road closed already: call for help. Walk only all together, to a building you can see.* <!-- climate, SAF-43, NO RULE -->
+5. **Snowstorm forecast: leave before it comes.** Road closed: call for help. Walk only all together, to a building you can see.* <!-- climate, SAF-43, NO RULE -->
 6. Heating with the hob or any flame is forbidden. <!-- NO RULE, SAF-23 -->
 
 **Forecast low under your line: nobody sleeps here.*** No pet or helpless person alone. <!-- climate, SYS-006, M-36 -->
@@ -29,14 +29,14 @@
 
 **No loose electric heater, on any post, at any hour.*** <!-- climate, SAF-10 -->
 
-**Too cold to sleep here and you stay awake? Be gone by 22:00.*** <!-- climate -->
+**Too cold to sleep here, still awake? Gone by 22:00.*** <!-- climate -->
 
 ## Before you leave, if nobody is in danger
 
 1. **Water heater's breaker off first.** Empty, it burns.† <!-- SAF-34, M-23 -->
 2. Everybody 2 m (7 ft) away, then [drain the water](../routines/11-water.md), about 8 minutes: one lever, eight knobs, the taps.† <!-- water, SAF-22, M-52 -->
 3. By hand: garden, both waste tanks.† <!-- water, M-52 -->
-4. Keep off the drained water: ice. <!-- water, SAF-22 -->
+4. Avoid drained water: ice. <!-- water, SAF-22 -->
 
 **Going back in:** when the cause is fixed, the rooms are warm and the alarms are silent.* After a carbon monoxide alarm: card 2. The water heater's breaker stays off until its tank is full.† <!-- M-41, M-23 -->
 

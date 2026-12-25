@@ -11,6 +11,13 @@
 - **Open:** water a real climate unit catches per kWh (if 1.3 L, 299 g inside the limit or 730 kWh a year more), yields, noise, SAF-25.
 - **Read by a separate reader:** findings worked in and run again, pages read a second time and mended; the sum inside the limit waits for an independent check.
 - **Files:** `reports/gate-2/plan-5-food.md` with the number changes, `reports/gate-1/food-choices.md`, `garden/plan5_food.py`, `garden/new_drying_climate.py`. Still to be copied into the shared numbers. **Next:** weigh the water at a real unit.
+## Owner's handbook after the evening design (2026-12-25)
+
+- **Done:** towing range, READY lamp, both doors' steps, START and BOX (new page 18), jack spot, garden drying, bed windows in wind. The rule that a fire engineer judges the battery's gas before anybody sleeps aboard stands on every page that speaks of sleeping there. 39 pages.
+- **Checked:** by one separate reader, 13 findings and 2 doubts, all worked in; the corrections still need a second reading. Nothing on the pages has been tried.
+- **Open, for the designs' owners:** seven points at the end of `reports/gate-4/owner-guides.md`; the first: two different lamps are called READY.
+- **Home server:** its list of open points now holds the steps at both doors, so its sleep page keeps saying no. It still has to ask about them.
+- **Next:** wiring and layout settle their points, then a second reading. Still to be copied to the owner's computer.
 
 ## Wording of all pages (2026-12-25)
 
