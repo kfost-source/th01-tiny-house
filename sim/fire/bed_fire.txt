@@ -19,7 +19,7 @@ Fire that starts in the bed. HAND SUM, CALCULATED from ASSUMED and SOURCED input
   4a windows that swing open by themselves at the bed alarm | gooseneck | 39/119/199 | 25/38/55, road 46 | -2/85/162 | 89% | 95% | 32%
   5 both leave by the bed door, which shut itself | gooseneck | 35/51/70 | 22/35/52, road 46 | 4/13/37 | 91% | 97% | 29%
   5a both leave by the bed door, which stayed open | gooseneck | 138/216/273 | 20/32/49, road 43 | 105/182/241 | 97% | 98% | 31%
-  7 water spray over the bed, hits 70% of fires | gooseneck | 57/267/281 | 32/46/63, road 54 | 17/216/240 | 93% | 97% | 38%
+  7 water spray over the bed, hits 70% of fires | gooseneck | 56/266/281 | 32/46/63, road 54 | 9/216/240 | 94% | 95% | 38%
   7a water spray that hits every fire | gooseneck | 258/272/282 | 32/47/64, road 54 | 203/225/243 | 98% | 98% | 42%
   8 wool, push windows (2 + 4) | gooseneck | 45/148/249 | 28/42/58, road 50 | 1/109/207 | 90% | 96% | 35%
   8a as 8, by the door instead | gooseneck | 41/59/84 | 23/36/53, road 47 | 6/22/49 | 95% | 98% | 32%
@@ -28,8 +28,8 @@ Fire that starts in the bed. HAND SUM, CALCULATED from ASSUMED and SOURCED input
   8f as 8e, but lit hard | gooseneck | 25/68/113 | 24/34/52, road 42 | -10/37/84 | 76% | 86% | 21%
   8b as 8, but lit hard | gooseneck | 24/66/113 | 26/37/56, road 45 | -13/32/81 | 71% | 82% | 19%
   8c as 8d, but lit hard | gooseneck | 51/96/135 | 26/37/56, road 45 | 23/63/103 | 95% | 95% | 28%
-  9 as 8 with the spray | gooseneck | 78/263/279 | 29/43/59, road 51 | 38/215/241 | 96% | 97% | 41%
-  9a as 9, but lit hard | gooseneck | 32/275/285 | 26/39/58, road 47 | -4/228/251 | 88% | 92% | 29%
+  9 as 8 with the spray | gooseneck | 68/262/279 | 29/43/59, road 51 | 25/214/240 | 97% | 97% | 41%
+  9a as 9, but lit hard | gooseneck | 31/275/285 | 26/39/58, road 47 | -10/228/251 | 82% | 86% | 28%
 
 3 DOOR OR WINDOW? Share safe, legal mattress and ordinary bedding (1, 5) and with wool (8, 8a)
   as counted: the door shuts again 3 s after the last person | ordinary: windows 80%, door 91% | wool, push windows: windows 90%, door 95%
@@ -41,6 +41,11 @@ Fire that starts in the bed. HAND SUM, CALCULATED from ASSUMED and SOURCED input
   door never shuts in a bed fire | ordinary: windows 96%, door 97% | wool, push windows: windows 96%, door 98%
   fire starts within 0.15 m of a sleeper in 35% of the mixes: case 1 safe 84%, elsewhere 78%
   size of the fire in case 1, kW: 0 s after the alarm 1/2/4, 30 s after the alarm 4/8/13, 45 s after the alarm 7/13/20
+
+3a HOW THE SMOKE LIES: share safe, windows. door shuts / stays open
+  ordinary bedding, windows as now (1, 1a) | smooth layer: 80% / 96% | layer hangs 0.2 m lower: 53% / 74% | stirred, thinner and cooler: 89% / 95% | stirred, but as hot as the layer: 82% / 89%
+  wool, push windows (8, 8d) | smooth layer: 90% / 96% | layer hangs 0.2 m lower: 76% / 86% | stirred, thinner and cooler: 95% / 96% | stirred, but as hot as the layer: 93% / 95%
+  hard start, push windows (8b, 8c) | smooth layer: 71% / 95% | layer hangs 0.2 m lower: 25% / 56% | stirred, thinner and cooler: 69% / 82% | stirred, but as hot as the layer: 50% / 59%
 
 4 WHAT THE RESULT HANGS ON, measure 8: share safe when one input is held
   fire grows in the slowest third | gooseneck 92%
@@ -69,8 +74,8 @@ Fire that starts in the bed. HAND SUM, CALCULATED from ASSUMED and SOURCED input
   gooseneck: bed space 5.26 m2, bed 3.11 m2. House pump alone 1.08 mm/min over the space. As in the Danish test 7.3 L/min; at 2 mm/min 10.5 L/min, 105 L in 10 min
   own pump 20.8 L/min at 4.1 bar: up to 204 W, 34 Wh in 10 min
   gooseneck: size of the fire when the water comes, 10/50/90%: 1/3/6 kW
-  spray that hits 50%, case 9: share safe gooseneck 94%
-  spray that hits 70%, case 9: share safe gooseneck 96%
+  spray that hits 50%, case 9: share safe gooseneck 96%
+  spray that hits 70%, case 9: share safe gooseneck 97%
   spray that hits 90%, case 9: share safe gooseneck 97%
 
 8 GAS EXTINGUISHER

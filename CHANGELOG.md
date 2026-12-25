@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Bed door in a fire (DEC-046) and kitchen fire with two at the table (DEC-047): `reports/gate-3/bed-door.md`, `kitchen-fire.md`, `sim/fire/bed_door.py`, `kitchen_fire.py`. SAF-10 not met.
 - Fire that starts in the bed of the shorter gooseneck (`reports/gate-3/bed-fire.md`, DEC-038): time left against time needed for eight measures. SAF-10 stays not met; the self-closing bed door harms in this one fire.
 - Battery place: behind the wheels only with a fire barrier under the floor and 300 mm to the rear edge (`reports/gate-3/battery-place.md`). Kinds of bed door compared (`fire-options.md`). New hazard HZ-71, a live ground panel on wet grass.
 - List of 67 protections that can fail unnoticed, each with test, interval and end date (`safety/protections.md`, SAF-41). For 43 no part is chosen; examples and prices for the ten most dangerous (`safety/missing-parts.md`).

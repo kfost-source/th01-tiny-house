@@ -21,7 +21,8 @@ def test_right_way_round():
     assert np.median(s(push=True)["need"]) < np.median(base["need"]) and s(door="open")["safe"].mean() > base["safe"].mean() + .1 and s(spray=True, hit=1.)["safe"].mean() > s(spray=True, hit=.5)["safe"].mean() > base["safe"].mean()
 
 
-def test_water_that_misses_changes_nothing(): assert np.array_equal(s(spray=True, hit=0.)["safe"], s()["safe"])
+def test_water_that_misses_puts_nothing_out():
+    a, b = (s(bedding="hard start", spray=True, hit=x)["safe"].mean() for x in (0., 1.)); assert a < b - .1 and a < s(bedding="hard start", spray=True)["safe"].mean() < b
 
 
 def test_smoulder_gives_back_the_tests():      # in the test's own room, with no air, the dose limit must fall when it did there

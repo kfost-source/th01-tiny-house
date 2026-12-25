@@ -4,7 +4,8 @@
 
 - **With what is adopted today** both sleepers get out in time in 80% of our random mixes; with the cheap steps below in 90%. In about a third of the mixes the fire starts right against a sleeper. **If any touch of the flames counts as lost, only about 3 in 10 remain.**
 - **Keep fast fires away from the bed.** No battery, charger, outlet, electric blanket, heater, candle or cigarette. A burning laptop burns skin half a metre away in 10 s, before anyone is awake.
-- **New and important: the bed door that shuts itself harms in a bed fire.** It keeps the smoke in with the sleepers: 80% against 96% if it stayed open. In every other fire it is worth about 76 s. This needs a fire model before the door is fixed.
+- **New and important: the bed door that shuts itself harms in a bed fire.** It keeps the smoke in with the sleepers: 80% against 96% if it stayed open. In every other fire it is worth about 76 s. **The door was compared since, `bed-door.md` (DEC-046): it still shuts at every alarm,** because other fires are far more common.
+- **All these shares hang on one smooth smoke layer.** If it hangs only 0.2 m lower, 80% falls to 53 and 90% to 76.
 - **Unsolved:** the person on whom the fire starts, anybody who cannot move alone, and a fire that starts hard. A water spray over the bed may help them. It must be tested first.
 
 This serves SAF-10, SAF-40 and SYS-011 for the shorter gooseneck, the trailer the owner chose on 2026-12-25. It is a hand sum: no fire program and no test was run. **Nothing here says that the bed is safe. A fire engineer must judge.** Times are CALCULATED by `sim/fire/bed_fire.py` from SOURCED and ASSUMED inputs in `sim/fire/bed_fire.yaml`, which lists every source by number (B1 to B20). Choice: DEC-038.
@@ -25,12 +26,12 @@ Seconds after the alarm: middle, and in brackets the range that holds 8 of 10 mi
 | 4 | 1 with windows that open with one push | 116 (37 to 199) | 41 (28 to 58) | 85% | 94% | 30% |
 | 4a | 1 with windows that swing open by themselves | 119 (39 to 199) | 38 (25 to 55) | 89% | 95% | 32% |
 | 5 | 1, but both leave by the bed door | 51 (35 to 70) | 35 (22 to 52) | 91% | 97% | 29% |
-| 7 | 1 with a water spray that reaches 7 fires in 10 | 267 (57 to 281) | 46 (32 to 63) | 93% | 97% | 38% |
+| 7 | 1 with a water spray that reaches 7 fires in 10 | 266 (56 to 281) | 46 (32 to 63) | 94% | 95% | 38% |
 | 8 | **2 and 4 together** | 148 (45 to 249) | 42 (28 to 58) | **90%** | 96% | 35% |
 | 8d | 8, door stays open | 194 (101 to 265) | 42 (28 to 58) | **96%** | 96% | 38% |
 | 8b | 8, but the fire starts hard | 66 (24 to 113) | 37 (26 to 56) | 71% | 82% | 19% |
-| 9 | 8 with the spray | 263 (78 to 279) | 43 (29 to 59) | 96% | 97% | 41% |
-| 9a | 9, but the fire starts hard | 275 (32 to 285) | 39 (26 to 58) | 88% | 92% | 29% |
+| 9 | 8 with the spray | 262 (68 to 279) | 43 (29 to 59) | 97% | 97% | 41% |
+| 9a | 9, but the fire starts hard | 275 (31 to 285) | 39 (26 to 58) | 82% | 86% | 28% |
 
 - **SAF-10 is not met.** It asks 180 s in every fire. The middle of case 8 is under that, and its slow tail far under. In 1 mix of 10 case 8 has only 1 s to spare or less.
 - **What moves it most:** soot (much of it: 82% in case 8), a sleeper who needs more than 35 s to move (85%), a fire that grows twice as fast (82%), waking twice as slowly (74%).
@@ -49,7 +50,7 @@ Seconds after the alarm: middle, and in brackets the range that holds 8 of 10 mi
 | The door never shuts in a bed fire | 96% | 97% |
 
 - The door is the shorter way: 35 against 45 s. But it slides, must be found shut in the dark, and nobody has shown that one hand opens it with 22 N.
-- **The ladders are not settled.** The wall ends 0.7 m under the sill, so a stiff ladder on two hooks is proposed on `gate4/handbook-gooseneck` (`reports/gate-4/escape-ladders.md`, not reviewed). We count 8 s for the climb down with a ladder already hanging. One that is thrown out first costs about 25 s.
+- **The ladders are not settled.** The wall ends 0.7 m under the sill, so a stiff ladder on two hooks is proposed on `gate4/handbook-gooseneck` (`reports/gate-4/escape-ladders.md`, reviewed: 6.4 kg, about 8 kg a window with hooks and handles; both windows need one). We count 8 s for the climb down with a ladder already hanging. One that is thrown out first costs about 25 s.
 - **If the window side burns, the door is the other way.** So it must open from the bed side in every state.
 
 ## The measures
@@ -62,8 +63,8 @@ Weight and price are extra to the six measures already adopted. "Not found": no 
 | **B. Two alarms over the bed, one of each kind,** and the carbon monoxide alarm at the pillow | 14 to 15 against one late alarm | 0.4 kg | not found | own batteries | More false alarms from cooking are possible. Which sensor the adopted alarm has is not checked |
 | **C. Wool and cotton bedding on a mattress that passes both US tests** | 7 | about 2 kg | about $1,780 as an example (B16, B17) | 0 | A wool mattress weighs 33 kg; compare with the bed line of the weight list. Wool smoulders too |
 | **D. Windows that open with one push** | 5; by themselves at the alarm 9 | 1 kg | not found | 0 | Must stay shut on the road and in storms. Self-opening ones could draw smoke in when the fire is elsewhere. Not designed |
-| **E. A bed door that stays open when the bed burns** | 16 | not known | not found | not known | A wrong guess leaves it open in a kitchen fire and costs about 76 s. Only after a fire model |
-| **F. Water spray over the whole bed** | 13 alone, 6 on top of C and D, 17 in a hard start | 7 kg | not found | 105 L always kept for 10 min at 2 mm/min; 204 W while it runs, about 2 W waiting | **Untested.** Wet bed, floor and wiring after a false alarm; frost; fires under the duvet or bed stay dry |
+| **E. A bed door that stays open when the bed burns** | 16 | not known | not found | not known | A wrong guess leaves it open in a kitchen fire and costs about 76 s. Compared in `bed-door.md`: not chosen |
+| **F. Water spray over the whole bed** | 14 alone, 7 on top of C and D, 11 in a hard start; sight lost to the water itself is not counted | 7 kg | not found | 105 L always kept for 10 min at 2 mm/min; 204 W while it runs, about 2 W waiting | **Untested.** Wet bed, floor and wiring after a false alarm; frost; fires under the duvet or bed stay dry |
 | G. Hand bottle, water mist, 2 L | Not counted | 3.9 kg | about $74 (B19) | 2 L | 15 s of water. Only for a very small fire, and only with the way out behind you |
 | H. Automatic gas extinguisher | **Advise against** | about 11 kg | $1,850 to 2,050 (B20) | 0 | See below |
 
@@ -104,8 +105,8 @@ A to D weigh about 3.4 kg; with F 10.4 kg. **Order: A and B now, C when the bed 
 
 ## Conflicts with the other designs
 
-- **A 1 kW shore heater inside the bed space** (planned for nights under -20 °C) starts fires where we want none, but keeps sleepers warm. Our advice: outside the bed door, warmth brought in as air. If that is too cold, nobody sleeps there on such nights. Climate and safety must settle this.
-- **SAF-14 and the self-closing bed door:** right for fires elsewhere, wrong for a bed fire. The door work must know this.
+- **A 1 kW shore heater inside the bed space** (planned for nights under -20 °C) starts fires where we want none, but keeps sleepers warm. Our advice: outside the bed door, warmth brought in as air. If that is too cold, nobody sleeps there on such nights. The coordinator has followed this; climate works it out.
+- **SAF-14 and the self-closing bed door:** SAF-14 forbids a tight bed door and must be changed before one is built. See `bed-door.md`.
 - **SAF-40** asks for two ways that share nothing. For a bed fire all ways share the bed space.
 - **The sliding door** lies on the bed side. A fire there presses it to its guides, which makes it harder to move.
 - **The drinking tank** cannot both feed daily life and keep 105 L for a spray.
@@ -129,4 +130,4 @@ A to D weigh about 3.4 kg; with F 10.4 kg. **Order: A and B now, C when the bed 
 - **Places** come from the draft of `gate2/interior-short`, commit b20e3fc.
 - **Sources** were read through a page reader that summarises; the tables of B5 and B14 came out partly garbled. Check them against the originals before anyone buys or builds.
 - **Checks:** the smoke layer agrees with the first study's program (66 and 66 s). In NIST's manufactured home, 84.7 m², flaming bedroom fires passed their limits 93 s after the alarm on average; our bare foam case has 54 s in a far smaller space.
-- **Reviewed** by one separate reviewer, 10 findings, all acted on. The worst overturned the advice to leave by the bed door. The corrections, and cases 4a and 8d, were not reviewed again.
+- **Reviewed** by one separate reviewer, 10 findings, all acted on. The worst overturned the advice to leave by the bed door. A second review checked those corrections and cases 4a, 8d, 8e and 8f: they held, except that a spray that misses now stirs the smoke too. The layer height above was added because of it.

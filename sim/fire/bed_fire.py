@@ -27,7 +27,7 @@ def draw(n=None, seed=7):
 def smoke(h, Q, d, alarm, shut, win_open, on, opened=1e9, closed=1e9):
     """Layer height, C, ppm, darkness of the layer and of the space if stirred, for every time step. shut: when the bed door closes; opened to closed: a person opens it again, passes, and it shuts; win_open: when a window opens."""
     n = d["n"]; a = FREE * h["length"] * h["width"]; H = h["ceiling"]; tot = a * (H - h["floor"]); N = Q.shape[0]; V = np.full(n, 1e-6); m = V * E.RHO; s = np.zeros(n); co = np.zeros(n); out = {k: np.zeros((N, n), np.float32) for k in "zTckmo"}
-    w_door = h["door"]["y"][1] - h["door"]["y"][0]; w_win = h["sun"][1] - h["sun"][0]
+    w_door = (h["door"]["y"][1] - h["door"]["y"][0]) * d.get("drape", 1.); w_win = h["sun"][1] - h["sun"][0]
     for i in range(N):
         t = i * DT; z = np.clip(H - V / a, h["floor"], H); T = E.PER * V / m; hot = np.maximum(T - E.TA, 0) / E.TA; me = PL * np.cbrt(Q[i]) * np.maximum(z - h["mattress"], 0) ** (5 / 3); dV = Q[i] * (1 - d["loss"]) / (E.PER * E.CP)
         gap = lambda top, sill, w: 2 / 3 * CD * w * np.sqrt(2 * E.G * hot) * np.clip(top - np.maximum(z, sill + .45 * (top - sill)), 0, None) ** 1.5
@@ -58,12 +58,13 @@ def choose(plan, h, fx, person):
     return np.where(fx < h["length"] / 2, "door", own)
 
 
-def simulate(house, bedding="legal, ordinary", plan="windows", door="shuts", detect="both", push=False, spray=False, d=None, hit=None, detail=False, reclose=True, slow=1., grow=1., door_head=0., jam=0., auto=False):
-    """Everything counted from ignition; results from the alarm. door: open (stays open), shuts (at the alarm, as adopted), absent."""
+def simulate(house, bedding="legal, ordinary", plan="windows", door="shuts", detect="both", push=False, spray=False, d=None, hit=None, detail=False, reclose=True, slow=1., grow=1., door_head=0., jam=0., auto=False, alarm_at=None, shut_at=None, mix=False, drop=0.):
+    """Everything counted from ignition; results from the alarm. door: open (stays open), shuts (at the alarm, as adopted), absent. alarm_at, shut_at: times worked out elsewhere (bed_door.py); d["drape"]: share of the doorway that a curtain leaves open. mix: smoke is stirred through the whole bed space from the start, no clean air below; "hot": the same, but as hot as the layer was. drop: m that the smoke hangs lower than the sum says."""
     d = d or draw(); n = d["n"]; h = B["houses"][house]; f = B["fire"][bedding]; lr = np.log(f["growth"]); al = grow * np.exp(lr[0] + d["grow"] * (lr[1] - lr[0])); cap = f["cap"][0] + d["cap"] * (f["cap"][1] - f["cap"][0]); t = np.arange(0, END, DT)[:, None]
     fx = h["bed"][0] + d["fx"] * (h["bed"][1] - h["bed"][0]); fy = h["bed"][2] + d["fy"] * (h["bed"][3] - h["bed"][2]); Q = np.minimum(al * t * t, cap)
     far = np.full(n, 1e9); q0 = smoke(h, Q[:400], d, far, far if door != "none" else far, far, far)      # until the alarm nothing else happens
     ring = np.argmax((q0["k"] >= E.val(E.X, "alarm_extinction")) & (h["ceiling"] - q0["z"] > .05), 0) * DT; alarm = ring + d["alarm_lag"] + (0 if detect == "both" else P["late"][detect])
+    if alarm_at is not None: alarm = alarm_at
     on = np.full(n, 1e9)
     if spray:
         on = alarm + d["confirm"]; reach = B["spray"]["reaches"]["v"] if hit is None else hit; good = d["hit"] < reach; Q = np.where((t > on) & good, np.minimum(al * on * on, cap) * np.exp(-(t - on) / d["dies"]), Q)
@@ -71,7 +72,7 @@ def simulate(house, bedding="legal, ordinary", plan="windows", door="shuts", det
     r_flame = np.sqrt(Q / B["flame_kw_m2"] / math.pi); flux = lambda r: B["radiant_share"] * Q / (4 * math.pi * np.maximum(r, .2) ** 2)
     for i in (0, 1):      # asleep: the nearest part of the body. Pain wakes too
         r = seg(fx, fy, sleep["head_x"], sleep["y"][i], sleep["feet_x"], sleep["y"][i]); hurt = np.where((flux(r) >= B["pain"]).any(0), np.argmax(flux(r) >= B["pain"], 0) * DT + 3, 1e9); go.append(np.minimum(alarm + slow * d["wake"][i], hurt + 5)); mv.append(r)
-    shut = alarm + P["door_shuts"] if door == "shuts" else np.full(n, 1e9 if door != "none" else 1e9); open_t = d["push_window" if push else "open_window"]; win = np.full(n, 1e9); arrive = []
+    shut = alarm + P["door_shuts"] if door == "shuts" else np.full(n, 1e9); shut = shut if shut_at is None else shut_at; open_t = d["push_window" if push else "open_window"]; win = np.full(n, 1e9); arrive = []
     sprung = alarm + 5 if auto else np.full(n, 1e9); wait = lambda a: np.minimum(a + open_t, np.maximum(a, sprung))      # auto: both windows swing open by themselves 5 s after the alarm
     for i in (0, 1):
         D = {k: length(p) / d["crawl"] for k, p in ways[i].items()}; arrive.append(go[i] + np.select([pick[i] == k for k in D], list(D.values()))); win = np.where(pick[i] != "door", np.minimum(win, wait(arrive[i])), win)
@@ -81,7 +82,8 @@ def simulate(house, bedding="legal, ordinary", plan="windows", door="shuts", det
         via = pick[i] == "door"; need_push = np.where(via & (arrive[i] > shut), d["door_push"] + jam, 0); o = np.where(via, arrive[i] + need_push + d["door_step"][i], wait(arrive[i]) + d["climb"][i]); pushed = np.where(via & (need_push > 0), np.minimum(pushed, arrive[i] + need_push), pushed); done.append(o)
     first, second = np.where(order, done[1], done[0]), np.where(order, done[0], done[1]); late = np.where(both, np.maximum(second, first + d["door_step"].mean(0)), second); done = [np.where(order, late, done[0]), np.where(order, done[1], late)]
     win = np.minimum(win, sprung)
-    q = smoke(h, Q, d, alarm, shut, win, on, opened=pushed, closed=np.where(pushed < 1e8, np.maximum(*[np.where(pick[i] == "door", done[i], 0) for i in (0, 1)]) + 3, 1e9) if reclose is True else 0. if reclose == "blocked" else 1e9); stirred = (t >= on) & (good if spray else False); lie = []; dose_ok, smoke_ok, smoke_act, touch = [], [], [], []; end = []
+    q = smoke(h, Q, d, alarm, shut, win, on, opened=pushed, closed=np.where(pushed < 1e8, np.maximum(*[np.where(pick[i] == "door", done[i], 0) for i in (0, 1)]) + 3, 1e9) if reclose is True else 0. if reclose == "blocked" else 1e9); stirred = np.broadcast_to((t >= on) | bool(mix), q["k"].shape); part = np.where(stirred, q["m"] / np.maximum(q["k"], 1e-9), 1) if mix is True else 1.; q = q | dict(z=q["z"] - drop, T=20 + (q["T"] - 20) * part, c=q["c"] * part); lie = []; dose_ok, smoke_ok, smoke_act, touch = [], [], [], []; end = []
+    # spray stirs the smoke whether it hits or not; that thins it, but there is no clean air below it, and we leave it as hot as the layer was
     for i in (0, 1):
         X = np.full((t.size, n), np.nan); Y = X.copy(); hd = X.copy(); bad_r = X
         for k, p in ways[i].items():      # where this person is at each moment
@@ -172,6 +174,8 @@ def report():
     for h in HOUSES:
         r = simulate(h, d=d, detail=True); S = B["sleepers"]; near = np.minimum(*[seg(r["fx"], r["fy"], S["head_x"], y, S["feet_x"], y) for y in S["y"]]); u = near < B["contact"]; W(f"  fire starts within {B['contact']} m of a sleeper in {u.mean():.0%} of the mixes: case 1 safe {r['safe'][u].mean():.0%}, elsewhere {r['safe'][~u].mean():.0%}")
         kw = lambda s_: pc(np.array([np.interp(a + s_, np.arange(0, END, DT), r["Q"][:, i]) for i, a in enumerate(r["alarm"])])); W("  size of the fire in case 1, kW: " + ", ".join(f"{x} s after the alarm {kw(x)}" for x in (0, 30, 45)))
+    W("\n3a HOW THE SMOKE LIES: share safe, windows. door shuts / stays open")
+    for n, a in (("ordinary bedding, windows as now (1, 1a)", {}), ("wool, push windows (8, 8d)", dict(bedding="legal, wool", push=True)), ("hard start, push windows (8b, 8c)", dict(bedding="hard start", push=True))): W(f"  {n} | " + " | ".join(f"{w}: {simulate(HOUSES[0], d=d, **m, **a)['safe'].mean():.0%} / {simulate(HOUSES[0], d=d, door='open', **m, **a)['safe'].mean():.0%}" for w, m in (("smooth layer", {}), ("layer hangs 0.2 m lower", dict(drop=.2)), ("stirred, thinner and cooler", dict(mix=True)), ("stirred, but as hot as the layer", dict(mix="hot")))))
     W("\n4 WHAT THE RESULT HANGS ON, measure 8: share safe when one input is held")
     for n, f in (("fire grows in the slowest third", lambda d: d["grow"] < 1 / 3), ("fastest third", lambda d: d["grow"] > 2 / 3), ("people move within 15 s", lambda d: d["wake"].max(0) < 15), ("one needs more than 35 s", lambda d: d["wake"].max(0) > 35), ("little soot, under 0.02", lambda d: d["soot"] < .02), ("much soot, over 0.05", lambda d: d["soot"] > .05)):
         W(f"  {n} | " + " | ".join(f"{h} {simulate(h, d=d, **M['8 wool, push windows (2 + 4)'])['safe'][f(d)].mean():.0%}" for h in HOUSES))

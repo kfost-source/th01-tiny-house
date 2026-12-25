@@ -1,0 +1,65 @@
+Oil burns on the hob, two people at the table. HAND SUM, CALCULATED from ASSUMED and SOURCED inputs. Not a fire model, not a proof of safety. Written by sim/fire/kitchen_fire.py.
+2000 random mixes, the same for every case. Shares are shares of our guesses, NOT chances of survival. 10/50/90 in seconds after the alarm. Bed door shut, unless named.
+
+  case | left | needed | both out in time | fires up to 111 kW | bigger ones | burnt on the way
+  1 as drawn: rear window, one after the other, ladder hung out first | 17/36/65 | 39/45/51 | 34% | 67% | 3% | 5%
+  2 ladder hangs ready | 17/36/65 | 34/40/46 | 42% | 79% | 8% | 3%
+  2a the same, both on the ladder at once | 17/36/65 | 28/34/40 | 54% | 92% | 18% | 2%
+  3 a second window at the table, both ladders ready | 17/36/65 | 22/28/35 | 66% | 98% | 36% | 1%
+  4 front door, past the hob | 6/37/78 | 15/20/24 | 59% | 100% | 20% | 41%
+  4a front door, they start when they see the fire | 0/37/78 | 3/12/20 | 66% | 100% | 34% | 34%
+  4c front door, upright | 6/22/47 | 15/20/24 | 54% | 94% | 15% | 41%
+  4d upright, door 5 s slower | 6/22/47 | 20/23/29 | 45% | 83% | 8% | 41%
+  4b front door, 15 s wasted first | 18/28/78 | 30/35/39 | 44% | 89% | 2% | 53%
+  5 hob at the rear, front door | 5/39/79 | 15/20/24 | 65% | 100% | 31% | 35%
+  5a hob at the rear, start when they see it | 1/40/79 | 3/12/20 | 73% | 100% | 47% | 27%
+  6 blanket first, then the front door if it fails | 2/57/188 | 5/17/32 | 62% | 99% | 26% | 38%
+  6a blanket first, then the rear window | 5/62/189 | 25/38/53 | 57% | 85% | 30% | 28%
+  7 best automatic extinguisher, rear window, ladder ready | 17/36/79 | 34/40/46 | 43% | 80% | 8% | 3%
+  7a average extinguisher, the same | 17/36/70 | 34/40/46 | 43% | 79% | 8% | 3%
+  7b best extinguisher, front door | 6/37/178 | 15/20/24 | 59% | 100% | 20% | 41%
+  8 as 2, bed door stays open and takes smoke | 20/47/88 | 34/40/46 | 61% | 96% | 26% | 3%
+  8a as 4, bed door stays open | 6/44/103 | 15/20/24 | 59% | 100% | 20% | 41%
+  9 as 2, they start when they see the fire | 17/36/65 | 22/33/42 | 57% | 93% | 23% | 1%
+
+  GLASS DOOR IN THE REAR WALL, down to the floor
+  case | left | needed | both out in time | fires up to 111 kW | bigger ones
+  awake, bent low, steps in place | 18/40/79 | 14/18/22 | 89% | 100% | 79%
+  the same, upright | 10/22/47 | 14/18/22 | 63% | 96% | 32%
+  steps missing, 0.84 m down | 18/40/79 | 22/27/32 | 73% | 98% | 49%
+  handle takes 10 s longer | 18/40/79 | 24/27/32 | 72% | 98% | 46%
+  half asleep | 18/40/79 | 23/35/51 | 58% | 87% | 31%
+  twice as slow in everything, as an older person | 18/40/79 | 24/31/39 | 65% | 95% | 37%
+  twice as slow, steps missing | 18/40/79 | 39/48/59 | 38% | 69% | 9%
+  half asleep, twice as slow, steps missing, upright | 10/22/47 | 58/83/116 | 1% | 3% | 0%
+  oil on the floor before the hob | 18/40/79 | 14/18/22 | 89% | 100% | 78%
+
+  BEFORE ANYBODY RUNS: of 100 burning pans, not everybody out in time, by the glass door with steps
+  measure | awake | half asleep | twice as slow
+  nothing more | 11 | 42 | 35
+  nothing above or beside the hob can burn: the fire stays at 111 kW, a third of a litre of oil | 7 | 38 | 31
+  the same, stays at 200 kW | 10 | 41 | 35
+  only a light-scatter alarm near the kitchen, 41 s later | 62 | 80 | 78
+  best extinguisher as tested | 11 | 41 | 35
+  average extinguisher as tested | 11 | 41 | 35
+  an extinguisher that always works 30 s after the first flame | 4 | 6 | 5
+  bed door stays open | 6 | 29 | 24
+  cut-off that stops 50% of the fires before they start, ASSUMED | 5 | 21 | 17
+  cut-off that stops 80% of the fires before they start, ASSUMED | 2 | 8 | 7
+  cut-off that stops 95% of the fires before they start, ASSUMED | 1 | 2 | 2
+
+  WHAT IF: both out in time
+  change | 2 rear window, ladder ready | 4 front door | 4a front door, start when seen | 5 hob at the rear, front door
+  as counted | 42% | 59% | 66% | 65%
+  fire at the cupboard front | 42% | 0% | 0% | 0%
+  middle of the fire 0.1 m into the aisle | 42% | 0% | 0% | 0%
+  0.2 m into the aisle, as oil on the floor | 42% | 0% | 0% | 0%
+  people as points without a body | 42% | 84% | 94% | 86%
+  body 0.35 m, or flames that lean out | 42% | 31% | 39% | 38%
+  three times the heat on the skin | 42% | 53% | 60% | 60%
+  front door 10 s slower | 42% | 57% | 66% | 61%
+  people take three times as long to walk, step and climb | 3% | 46% | 56% | 53%
+  half as much smoke | 45% | 59% | 66% | 65%
+  twice as much smoke | 42% | 59% | 66% | 65%
+
+  alarm after the first flame: 10/14/22 s; the best extinguisher acts after 60/114/167

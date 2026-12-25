@@ -364,9 +364,19 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 ## A fire that starts in the bed (Gate 3, 2026-12-25, DEC-038)
 
 - **Result:** SAF-10 is not met. For the shorter gooseneck, two people get out by their own windows in 80% of random mixes as adopted, 90% with 3.4 kg of simple steps. If any touch of the flames counts as lost, about 3 in 10. These are shares of guesses, not chances.
-- **Important for the bed door:** shutting itself harms in a bed fire (80 against 96%), though it gains about 76 s in the others. First case for FDS.
+- **Bed door:** shutting itself harms in a bed fire (80 against 96%), but it still wins over all fires: see DEC-046 below. First case for FDS. If smoke hangs 0.2 m lower, 80% falls to 53.
 - **Chosen, provisional:** no battery, charger, outlet or heater at the bed; two alarms of different kinds and a carbon monoxide alarm over it; wool and cotton bedding; push-open windows. No gas extinguisher. Water spray only as a test project.
 - **Unproven:** all of it. No fire program, no trial. One separate review, 10 findings, acted on; corrections not reviewed again.
 - **Unsolved:** the person on whom the fire starts, helpless people, a hard start.
 - **Files:** `reports/gate-3/bed-fire.md`, `decisions/DEC-038.md`, `sim/fire/bed_fire.py`, `.yaml`, `.txt`, `tests/test_bed_fire.py`. `params/th01.yaml` was not touched.
 - **Next:** six FDS cases on the owner's computer, listed in the report; door force and escape trials.
+
+## Bed door and kitchen fire (Gate 3, 2026-12-25, DEC-046 and DEC-047)
+
+- **Bed door (`reports/gate-3/bed-door.md`):** it shuts at every smoke alarm. Out in time in a bed fire / elsewhere: 90 / 89%, against 95 / 85% for a door that decides by itself. Close call if more than 15 to 19% of fires start in the bed and burn fast. Conditions: two kinds of smoke sensor in the rooms too, holder with its own battery, door sounder, carbon dioxide alarm.
+- **SAF-14 forbids a tight bed door** and must be changed first (requirements thread).
+- **Kitchen fire with two at the table (`reports/gate-3/kitchen-fire.md`):** 34% out in time by the rear window as drawn, 89% by layout's glass door with fixed steps, 73% if the steps are missing, 58% half asleep. Past the hob to the front door: withdrawn as advice after review.
+- **Before anybody runs:** a fast smoke sensor near the kitchen matters most (62 of 100 not out in time without it, 11 with it), then a hob that cuts itself off, then nothing burnable round the hob. An automatic extinguisher comes too late for the people.
+- **Unproven:** all of it. Hand sums, no fire program, no trial. One separate review; corrections, glass door and the ranking were not reviewed again. SAF-10 stays not met.
+- **Next:** FDS bed door shut against open, then an oil fire on the hob; cut-off tried on our induction hob by a laboratory; escape trials in the dark.
+- **Files:** also `decisions/DEC-046.md`, `DEC-047.md`, `sim/fire/bed_door.*`, `sim/fire/kitchen_fire.*`, `tests/test_bed_door.py`, `tests/test_kitchen_fire.py`.
