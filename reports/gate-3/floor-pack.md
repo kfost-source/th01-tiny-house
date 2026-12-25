@@ -10,21 +10,23 @@
 
 | Two halves | **MG RS230, two** | RoyPow MBmax14.3H, two | EPT 48 V, two |
 | --- | --- | --- | --- |
-| Strongest at | **Both musts** | Gas outlet, spread | Alone at 48 V, size |
+| **Its maker's words on the place** | **Our open frame breaks them today:** "moisture free, non-condensing and protected against fluid". First candidate only if the maker accepts a splash cover | Not found | No manual read |
+| Strongest at | **Both musts, wiring** | Gas outlet, tight case, spread | Size |
 | Made for | Vehicles, ships, off-grid | Ships and boats | Boats |
 | **Outlet for a gas pipe** (must) | **Yes,** for an 80 mm pipe, at the rear end ([manual](https://s3.us-east-1.amazonaws.com/medusajs.cloud-data-prod-use1-20241127093450366600000001/ebc77ce6215f8f313ff%2Foffgridcentrum-6091628818836-mg-rs230-battery-51-2v-230ah-11-8-kwh-slp-handleiding-01KZ2SFKEY2J5ACW8B4D57CE2W.pdf) page 22) | **Yes,** valves on the back | **Missing** |
 | **Runs alone at 48 V** (must) | **Yes, with the maker's control box** Master LV, sold separately (page 11) | **Not shown.** [Approval](https://approvalfinder.dnv.com/api/approval/document?id=TAE0000523) with a box of unknown size; brochure starts at two in a row | **Likely** by its [page](https://eptechnologies.dk/lv-solid-state/); no manual read |
 | Fire does not spread to the next cell | "No thermal runaway propagation between cells", IEC 62619 test 7.3.3 (page 23). **No numbers, report not seen** | Approval says so, **no numbers** | **Missing.** The ship version passed |
 | Listing an RV inspector expects (UL 1973 or 2054) | **Missing.** Lloyd's and inland ship approval, words differ on whether finished | **Missing.** The inspector would have to agree beforehand; no published case found (`floor-battery-rules.md`) | **Missing.** The same |
 | Energy | **23.6 kWh** | 28.7 | 28.6 |
-| Bare / with everything, control boxes included | 190 / **502 kg** | 224 / **551 kg** (its boxes ASSUMED 20) | 204 / **511 kg** |
-| House against 5,670 kg, everything aboard | +88 | +137 | +97 |
-| House with the owner's weight plan (weight study's basis, being renewed) | about 5,618 | 5,667 | 5,627 |
+| Bare, kg. With everything: only once road, fire and this study agree | 190 | 224 | 204 |
 | Lowest point, 300 mm asked | **284,** if the spread study agrees | 315 | 312 |
 | Case, use in frost | Steel, IP65 ([data](https://downloads.mgenergysystems.eu/api/v1/resources/232f487f-84dd-46da-ac12-a6ba2c848fde?inline=true)); the manual wants a **moisture-free place**; -20 °C | IP67, -20 °C | Stainless steel, IP65, -10 °C |
 | Public price | None; control box $849 for 400 A ([shop](https://bluemarine.com/products/mg-master-lv-24-48v)) | None found | None found |
 
-- **MG's height is not solved.** With 40 mm of air over the guard, as the road study wants, it ends at 274 mm. With 10 instead of 20 mm of air above the fire floor it ends at 284, level with the axle tubes; the fire study allows that and refuses a thinner fire floor, the spread study has to confirm. The 6 mm over the battery cannot go: the spread study wants more air there, not less. The energy cannot grow: a third battery does not fit.
+**If no maker answers, none of the three can go under this house.** MG's words forbid the place, RoyPow needs a box nobody has published, EPT has no way out for the gas. **My pick to keep working on would then be RoyPow:** IP67, a gas outlet and a ship approval on spreading. What it lacks is a paper; what the others lack is part of the battery or the place.
+
+- **MG for the wiring** (electrical study): on paper the best of the four. One control box a half; charging held to 69 A, load about 54; wired signals for charging, discharging and emergency stop; charging from 0 °C, no heater inside; the two boxes use 0.42 kWh a day; short circuit 3.1 to 6.6 kA. Against it: live leads up to the bay, a contactor in plus only, so we add one in minus, and the box's own manual could not be read, so how it latches and fails is unknown. **Aged and cold a half gives about 8.5 kWh, just what climate asks at +7 °C.**
+- **MG's height is not solved.** With 40 mm of air over the guard, as the road study wants, it ends at 274 mm. With 10 instead of 20 mm of air above the fire floor it ends at 284, level with the axle tubes; the fire study allows that; the spread study has to confirm. With 30 instead of 40 mm over the guard it would be 294; the road study is asked. A thinner fire floor is out: 41 mm hold 39 minutes at 800 °C by the fire study's sum, 21 mm only 12. The 6 mm over the battery cannot go: the spread study wants more air there, not less. The energy cannot grow: a third battery does not fit.
 - **Reserve, Expion360 Edge, eight:** the only one with UL 1973, made for RVs, wiring data clearest, 24.6 kWh, 518 kg with its closed tray, $6,400 to $22,000. No gas outlet, no spread test. Eight in one layer do not fit; two layers of two a half do, 1,126 x 450 x 210 mm, but its closed tray leaves 4 mm of air instead of 20. **An open frame is not the vented compartment its manual asks for:** it lets air in, but also spray and stones, and the warranty leaves out road debris. It would need the closed box that the fire study turned down. Its switches close again by themselves after a short circuit, tries again every 60 seconds, so our contactor has to latch at the first trip. Between 0 and 10 °C it takes only 12 A of charging a battery, 48 a half, while up to 95 can come (electrical study).
 - **What would settle it:** one report from MG and answers from RoyPow and EPT, [below](#what-only-a-maker-or-a-laboratory-can-answer).
 - **"Solid state" on EPT's page** means less than it sounds: the approval of its ship version calls the cells **"semi-solid-state LFP"**, iron phosphate with much of the liquid replaced, not all.
@@ -58,7 +60,7 @@ Manual version 1.2 of 2024-11-08, printed page numbers. SOURCED; read as text, d
 
 - **Our frame does not meet the words of page 28.** A splash cover, sheets on four sides that end below the battery with an open underside, would stop most spray and leave the gas its way out, for about 5 kg (ESTIMATED, not in the list). It stops neither mist nor dew, so "non-condensing" stays unmet outdoors. Only the maker can say whether the IP65 case is enough. It is on the question list, not sent.
 - **The outlet end faces a rail,** so its pipe has about 390 mm of room, not 20. The drawing still shows RoyPow's pipe.
-- **Two control boxes, one a half,** belong in the power bay, 9.8 kg, in place of our own contactors.
+- **Two control boxes, one a half,** belong in the power bay, 9.8 kg, with a second contactor of ours in the minus lead.
 
 ## If the pipe does not take the gas
 
@@ -91,7 +93,7 @@ Both lie across the house. x from the inside of the front wall, mm. CALCULATED; 
 
 - **Half A,** with its cross tubes: x 2,743 to 3,368, battery 2,823 to 3,288. Plumbing keeps x 3,370 to 3,650 for drains. **Half B:** 3,652 to 4,277, battery 3,732 to 4,197, so it stays ahead of the crash zone's start at 4,213; its rear tube does not. Its front tube is also the frame's cross-member, 80 x 60 x 4 steel with a frame joint at each end; the trailer study has to check it. **The crash check must show that guard bar and rails stop the blow within 616 mm.**
 - **Under the axle tubes** 284 mm are free, less than under the battery's guard.
-- **Hitch:** 18.2% to 18.4% with the axles at 5.63 m, **under the 18.8 asked.** Our sum has all belongings aboard and not the tank that moves ahead. **Trailer and weight have to settle the axle place.**
+- **Hitch:** 18.0% to 18.2% with the axles at 5.63 m, **under the 18.8 asked.** Our sum has all belongings aboard and not the tank that moves ahead. **Trailer and weight have to settle the axle place.**
 - **The frame gives way (trailer study, simulated, not reviewed):** no crossed flats any more, cross-members at x 2,533, and at 3,703 half B's front tube. The rear dirty tank moves to x 1,860 to 2,460, its drains run indoors.
 
 ## All batteries read
@@ -124,7 +126,7 @@ From the house floor down, mm: open air 20, fire floor 41, straps 6, battery 247
 - **What keeps things off the battery now:**
   - Water: its own case. RoyPow's IP67 means short dipping. **EPT's IP65 means spray only, so it does not meet the road study's wish for 1 m of water.** Plugs need their own cover.
   - Stones and jacks: a slotted steel plate with no fire board on it, on five steel posts under each cross tube, 40 mm below the frame. A 45 kN jack under a middle post asks 15.9 kNm of the tube, which is why its wall is 4 mm (road study, gate3/floor-pack-road f2b2e4c).
-  - Gas on its way out: 0.32 m² beside the plate (0.29 to 0.38 by the spread study, because the cross tubes cross it), 0.10 in the slots, **and both ends of each bay open.** With 0.35 m² at each end the fire study counts about 0.04 bar for one cell, 0.27 with the ends shut. **The high tubes drawn here close the ends above 558 mm and leave 0.27 m², 0.24 with MG; that is not counted yet, so gas is open for the high tubes.** About 30 litres under the fire floor have no way out upward. For all 16 cells it is not shown. So no cable, box or jacket in those ends, and the frame's end plates need large holes, not drawn yet. **The drain outlets stand in one of them;** the fire study is asked.
+  - Gas on its way out: 0.32 m² beside the plate (0.29 to 0.38 by the spread study, because the cross tubes cross it), 0.10 in the slots, **and both ends of each bay open.** With 0.35 m² at each end the fire study counts about 0.04 bar for one cell, 0.27 with the ends shut. The high tubes drawn here leave 0.27 m², 0.24 with MG: about 0.05 to 0.06 bar, **enough for one cell** (fire study, by hand). About 30 litres of gas can stay under the fire floor, so no cable joint, plug or switch there. For all 16 cells it is not shown. So no cable, box or jacket in those ends, and the frame's end plates need large holes, not drawn yet. The drain outlets stand in one of them, in the shadow of the cross tube: allowed if nothing hangs lower than the tube, no joint sits over a battery and the part in the bay is metal.
   - Tire fire: board on the frame, not on the battery: 25 mm outside both rails with a skirt, 10 inside. **The underside is bare to flames.** **Open ahead of and behind each battery and 292 mm wide from below on each side. The gas needs that opening; a tire's flames can use it too. The road study does not reach the 60 minutes asked:** the rail holds 21 to 35 with fire gas inside.
   - Drips from above: the fire floor covers both bays, but its joints and a slope for water are not drawn. Low trays under the house's pumps failed the plumbing review.
 - **Tubes high or low? Open on the numbers.** The road study's low version, tubes 336 to 416 mm above the road with the guard bolted under them, takes 143 kg for tubes, angles, frames, guard and rail shields; the high one drawn here takes 180, **37 kg more.** High ones meet the rail at half its height, so a side hit runs from rail to rail. Low ones touch only its lowest 21 mm; the rail would have to be held by the house floor as well, about half of the push, and that joint is not checked. MG does not fit over low tubes.
@@ -136,38 +138,44 @@ From the house floor down, mm: open air 20, fire floor 41, straps 6, battery 247
   4. Hot gas can collect under it, not calculated. Holes for pipe and cables at its edge have to be closed, not drawn.
 - **The 6 mm over the battery are too little in the worst case:** with moving air one failed 280 Ah cell stays alone up to 40 °C and takes others at 45. 18 mm of moving air over the lid would just hold 45; EPT then ends at 300 mm, RoyPow at 303, MG at 272. **We plan with all 16 cells anyway.**
 - **Air or board round the battery?** Settled for spread: **free air at the battery, board only on the frame.** Board wrapped round it turns one failed cell into a whole battery in the spread study's model. **The price is weather** (cooling study, SIMULATED, under review): the battery follows the outdoor temperature within about 6 hours. So no lowest forecast under the maker's limit, -10 °C for EPT and -20 for RoyPow and MG, on the day before and during the stay; charging only above 3 °C at the cells; highest forecast 35 °C, charging stops at 42 °C in the cells. **Phoenix from June to September is out,** 49 °C, MG 50. No cooling loop, as long as the air under the parked house is at most about 3 K warmer than the weather report; at 8 K Atlanta fails too. **So room for a loop stays free until that is measured.** MG has its own path for cooling water. Heater pads of 400 W a half, only with outside power. A winter cover only with nobody inside.
-- **Mounts:** two steel tubes 80 x 60 x 4 of strength 700 a half, bolted from rail to rail, one ahead of the battery and one behind it; the frame's end plates join them. With one end loose at 20 g along the road 270 of 700 N/mm², lowest frequency 41 Hz, 30 asked. One end gives the rail up to 14 kN along and 11 across. **A push from the side now goes through the tubes from rail to rail, past the battery, so nothing has to fold.** For that each tube end has to touch the rail web over a thin plastic plate, **no gap** (road study: 100 kN pass, one tube buckles at about 400). The short arms drawn before are given up: the reviewer showed that the frame could not hold them.
+- **Mounts:** two steel tubes 80 x 60 x 4 of strength 700 a half, bolted from rail to rail, one ahead of the battery and one behind it; the frame's end plates join them. With one end loose at 20 g along the road 321 of 700 N/mm², lowest frequency 38 Hz, 30 asked, guard and posts counted (the anchor study gets 25 along the road without help from the frame). One end gives the rail up to 16 kN along and 13 across. **A push from the side now goes through the tubes from rail to rail, past the battery, so nothing has to fold.** For that each tube end has to touch the rail web over a thin plastic plate, **no gap.** **The side push is not shown:** the rail's 7.4 mm web bends at about 51 kN a tube, 24 near a weld, where 100 are asked (anchor study). The short arms drawn before are given up: the reviewer showed that the frame could not hold them.
+- **Read by the anchor study** (`open-frame-hanging-review.md`, by hand). Braking, potholes and one lost bolt are no problem on paper. **Not solved:**
+  1. No second hold: battery, frame and guard hang on the same four tube ends. A steel hook or strap at each end has to rest on something other than the web bolts.
+  2. Rail angles in steel, not aluminium, which goes first in a tire fire.
+  3. Pad plates on both webs at every tube end, then a simulation of rail and tube.
+  4. A jack under the middle bends the tube by about 14 mm and presses the battery into the fire floor, 6 mm above it. After any jack mark nobody sleeps there before the fire floor has been looked at.
+  5. Joints between frame and tubes, not drawn. Slots in the guard at most 12 mm wide, so that no bolt gets through.
 - **Along the road** steel stops hold the battery, 22 kN at 20 g, not the straps. Whether a maker allows stops at the case and carrying it at both ends is a question to them. Frame, bolts and angles are not checked, and the rails stay aluminium.
-- **Gas pipes:** one of 80 mm for each half, never joined, 1.0 mm wall in the low run and 0.6 in the riser, under the cross tubes and the guard bar, up at the sun-side rear corner, 719 mm from the glass door's opening, 3.7 m from front door and bath window, 6 m from the bed windows, to 1.5 m above the panels. The top folds for the road; a switch shows at the bed whether it is up. Jacket: about 77 °C outside at 300 °C gas, 109 at 500. Where they cross behind the bar, 0.45 to 0.55 m above the road and 220 mm beside the rear steps, they need a cover.
+- **Gas pipes:** one for each half, 80 mm inside and 82 outside because MG's manual asks for the inner size, never joined, 1.0 mm wall in the low run and 0.6 in the riser, under the cross tubes and the guard bar, up at the sun-side rear corner, 718 mm from the glass door's opening, 3.7 m from front door and bath window, 6 m from the bed windows, to 1.5 m above the panels. The top folds for the road; a switch shows at the bed whether it is up. Jacket: about 77 °C outside at 300 °C gas, 109 at 500. Where they cross behind the bar, 0.45 to 0.55 m above the road and 220 mm beside the rear steps, they need a cover. Gaps now 12 mm under the cross tubes, 14 under the guard bar and 4 behind it. **On MG:** flange kit MG3000473, a steel bellows of 100 mm, a clamp on the battery's frame within 150 mm, the air nozzle right behind the flange, a drip collar over both (gas study). **A slope for water is not drawn:** 20 mm a metre need 79 mm for the long pipe, which fits only if the axle tubes end at z 386, not 436; the trailer study is asked.
 - **A pipe that blocks at night:** a second mouth on the same riser at about 3.6 m behind a membrane at 4 kPa, and a blow test that repeats itself through the night. The low mouth is for emergencies only: about 2 to 6 times the poison mark at the sun-side bed window for one large cell (fire study). A blocked low run is found by the blow test only.
 - **Fuse at the battery itself,** 150 A for each half, with a clamp and a service plug that can be reached from outside. **Plus and minus go up into the power bay on the door side, past the edge of the fire floor and never through it or beside the gas pipe;** each in its own insulating pipe, and where they enter the house in a gas-tight steel sleeve with a seal that swells in heat, because a plastic pipe alone would be a chimney; contactors, pre-charge and measuring sit there (electrical study). The box on the rear wall is gone. Frost and charge-heat switches stop only the chargers.
-- **Limits from the rules study** (`changes-against-rules.md`): main fuse within 457 mm of where the battery joins the house's wiring, in its own tight case that a hand can reach (RV low-voltage standard 2020; the 2025 edition is unread). **Reach under the floor is not shown:** the guard or a hatch has to allow it. Both tail lamps need a free place at one height, as far back as pipes and climate unit; the riser hides a lamp on the sun side from the side view. The guard bar's lower edge is at the legal most of 560 mm, so the bare pipes under it have 15 mm and no room for a jacket. Joint and lever of the folding pipe stay within the jacket's width.
+- **Limits from the rules study** (`changes-against-rules.md`): main fuse within 457 mm of where the battery joins the house's wiring, in its own tight case that a hand can reach (RV low-voltage standard 2020; the 2025 edition is unread). **Reach under the floor is not shown:** the guard or a hatch has to allow it. Both tail lamps need a free place at one height, as far back as pipes and climate unit; the riser hides a lamp on the sun side from the side view. The guard bar's lower edge is at the legal most of 560 mm, so the bare pipes under it have 14 mm and no room for a jacket. Joint and lever of the folding pipe stay within the jacket's width.
 - **Water contacts** at the lowest point of each guard, wired to both sirens; a broken wire counts as wet.
 
 ## What it weighs
 
-CALCULATED; everything but the batteries ASSUMED or from sister studies. Each part by itself: `sim/floor-pack/results.txt`. **More than half of the weight is not battery:** about 109 kg only hang it, because a bare battery without a tray needs its own tubes, stops and frame.
+CALCULATED; everything but the batteries ASSUMED or from sister studies. Each part by itself: `sim/floor-pack/results.txt`. **More than half of the weight is not battery:** about 140 kg only hang it, because a bare battery without a tray needs its own tubes, stops and frame.
 
 | kg, both halves | MG RS230 | RoyPow | EPT | Expion360, closed tray |
 | --- | --- | --- | --- | --- |
 | Batteries | 190 | 224 | 204 | 243 |
-| Hanging: cross tubes, rail angles, frames | 109 | 109 | 109 | 113 |
+| Hanging: cross tubes, rail angles, frames | 140 | 140 | 140 | 144 |
 | Guard with its hangers | 50 | 50 | 50 | 50 |
 | Fire floor under the house | 49 | 49 | 49 | 49 |
 | Fire shields on the rails | 19 | 19 | 19 | 19 |
-| Gas pipes with second mouths | 39 | 39 | 39 | 39 |
+| Gas pipes with second mouths | 43 | 43 | 43 | 42 |
 | Jackets on the pipes | 6 | 6 | 6 | 6 |
-| Cables, fuses, contactors | 35 | 50 | 30 | 30 |
+| Cables, fuses, contactors | 38 | 50 | 30 | 30 |
 | Heater pads | 2 | 2 | 2 | 2 |
 | Warning in the cab | 2 | 2 | 2 | 2 |
-| **Together, at least** | **502** | **551** | **511** | **554** |
+| **Together, at least** | **539** | **586** | **546** | **589** |
 
-**Waiting for the road study's yes; no total is final before that.**
+**Draft: not to be quoted before road, fire and this study agree.**
 
 - **Not in it:** MG's flooding system and a splash cover, covers for plugs and low pipes, sensors, the pump for the blow test. RoyPow's two boxes are a guess of 10 kg each, their size is not published.
 - **The open frame saves nothing** against the closed tray, once cross tubes, stops and end plates are counted.
-- **Against the plan:** version 3 with all 270 kg of belongings aboard is 5,659 kg, about 403 of them for the battery in several lines (375 battery, 12 heating and stone guard, and by assumption half of 33 for fire barrier and doors). With this battery it is 5,758 to 5,807 kg against 5,670, **over.** With the owner's plan of carrying 209 kg elsewhere the weight study gets 5,571 kg for a battery of 455 kg, so about 5,618 to 5,667 here. That figure is being renewed; no margin is promised.
-- **Target 400 kg (coordinator): not reached.** Two batteries, fire floor, pipes and wiring alone make about 322 kg with MG; what hangs and guards them has to be under 100 to get there. What could still go, ESTIMATED by hand:
+- **Against the plan:** version 3 with all 270 kg of belongings aboard is 5,659 kg, about 403 of them for the battery in several lines (375 battery, 12 heating and stone guard, and by assumption half of 33 for fire barrier and doors). With this battery it is 5,795 to 5,842 kg against 5,670, **over.** With the owner's plan of carrying 209 kg elsewhere the weight study gets 5,571 kg for a battery of 455 kg, so about 5,655 to 5,702 here. That figure is being renewed; no margin is promised.
+- **Target 400 kg (coordinator): not reached, and each reading adds parts.** Two batteries, fire floor, pipes and wiring alone make about 328 kg with MG; what hangs and guards them has to be under 100 to get there. What could still go, ESTIMATED by hand:
 
 | Saving | kg | Needs |
 | --- | --- | --- |
@@ -198,7 +206,7 @@ Best value first. **All of it needs the owner's yes. Costs ASSUMED unless a sour
 
 | | Question | Who | Likely cost |
 | --- | --- | --- | --- |
-| 0 | Test report 7.3.3: how many cells set off, what counted as passed, gas amounts and seconds. Where does the relief open if the pipe is blocked, what is the air nozzle for; use under a towed house in an open frame: is IP65 enough, or IP65 with a splash cover that is open below, although the manual wants a moisture-free place? Way of mounting, price | MG | $0 |
+| 0 | Test report 7.3.3: how many cells set off, what counted as passed, gas amounts and seconds. Where does the relief open if the pipe is blocked, what is the air nozzle for; use under a towed house in an open frame: is IP65 enough, or IP65 with a splash cover that is open below, although the manual wants a moisture-free place? Way of mounting, the manual of Master LV, price | MG | $0 |
 | 1 | One battery alone at 48 V: with which box, how large, can each cell be read? Drawing with valves and plugs. May it be carried at both ends, with stops at the case? | RoyPow | $0 |
 | 2 | A manual. Is there a version with a gas outlet, and does the ship version's fire test cover the 48 V one? Built-in switch, pre-charge, fuse size and what it can break, cell data and signals? | EPT | $0 |
 | 3 | Fire test in numbers: cells set off, litres, seconds, poison, pressure at the valve | Both | $0 if they share it |
@@ -215,4 +223,4 @@ Best value first. **All of it needs the owner's yes. Costs ASSUMED unless a sour
 - `python sim/floor-pack/pack.py` writes `results.txt`; `sheet.py` and `sketch.py` draw; `tests/test_floor_pack.py`: 21 passed.
 - Hitch: pipes, box, cables and rail shields at their own places, the rest at the middle of the two bays; the moved tank is not in the sum.
 - Sister studies, most not reviewed: `floor-pack-fire-review.md`, `battery-spread.md`, `floor-battery-duct.md`, `floor-battery-rules.md`, `battery-floor-heat.md`, `ICD-14-floor-battery.md`.
-- Two separate reviews, 12 and 10 findings, and the fire study's reading are worked in. The second found the short arms and the unheld guard. **The cross tubes that replace them have not been reviewed.**
+- Two separate reviews, 12 and 10 findings, and the fire study's reading are worked in. The second found the short arms and the unheld guard. The cross tubes that replace them were read by the anchor study, whose findings are listed above and not all solved.

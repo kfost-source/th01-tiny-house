@@ -115,7 +115,7 @@ def closed(name, layout):
     p = B["packs"][name]; long, short, h = tray(name); plate = 2 * long * short * 1e-6; side = 2 * 2 * (long + short) * h * 1e-6; split = layout == "one between, one behind"; f = B["fire_floor"]; along = (short if split else long) if p["n"] == 1 or split else long
     mid = middles(name, layout); q = B["lid"]
     return {"batteries": packs(name) * p["kg"], "trays: stainless steel, 1.2 mm": (plate + side) * B["tray_steel"]["t"] * B["tray_steel"]["rho"] / 1000, "steel lids, 1 mm": plate * 7.85 * 1.1, "ribs on the lids": 2 * round(long / q["rib_pitch"]) * short / 1000 * q["rib_kg_m"],
-            "contactors, control boxes and measuring in the power bay": 1. * B["power"]["boxes"].get(name, B["power"]["contactors"]), "fuses, clamps and service plugs at the batteries": 1. * B["power"]["clamps"], "heater pads": 1. * B["power"]["pads"], "second mouths with membranes, flanges, seals": 4., "cross tubes from rail to rail": arms(name, 1)["kg both halves"], "angles on the rail webs": B["rail_angles"], "ribs under the tray floors": B["tray_ribs"]["kg"],
+            "contactors, control boxes and measuring in the power bay": 1. * B["power"]["boxes"].get(name, B["power"]["contactors"]), "fuses, clamps and service plugs at the batteries": 1. * B["power"]["clamps"], "heater pads": 1. * B["power"]["pads"], "second mouths with membranes, flanges, seals": 4., "cross tubes from rail to rail": arms(name, 1)["kg both halves"], "angles on the rail webs": B["rail_angles"], "pad plates, second holds, steel angles, post heads": 1. * B["hanging_review"], "ribs under the tray floors": B["tray_ribs"]["kg"],
             "fire floor over both bays and between them": f["wide"] * sum(f["bays"]) * 1e-6 * f["kg_m2"] + f["edges"]["kg"] + f["hold_down"], "gas pipes to above the roof": ducts([m + along / 2 + B["air"] for m in mid])["kg"],
             "gas filters": B["filter_kg"], "jackets on the gas pipes": ducts([0, 0])["jacket_kg"], "cables straight up into the power bay": cable_kg()} | B["road"]["kg"]
 
@@ -129,7 +129,7 @@ def weight(name, layout):
     return w
 
 
-GROUPS = {"batteries": ["batteries"], "hanging: cross tubes, rail angles, frames": ["cross tubes", "angles", "open steel", "trays", "steel lids", "ribs"], "guard with its hangers": ["guard", "posts"], "fire floor under the house": ["fire floor"], "fire shields on the rails": ["fire shields"],
+GROUPS = {"batteries": ["batteries"], "hanging: cross tubes, rail angles, frames": ["cross tubes", "angles", "pad plates", "open steel", "trays", "steel lids", "ribs"], "guard with its hangers": ["guard", "posts"], "fire floor under the house": ["fire floor"], "fire shields on the rails": ["fire shields"],
           "gas pipes with second mouths": ["gas", "second"], "jackets on the pipes": ["jackets"], "cables, fuses, contactors": ["cables", "contactors", "fuses"], "heater pads": ["heater"], "warning in the cab": ["warning"]}
 
 
@@ -139,8 +139,8 @@ def grouped(name, layout):
 
 
 def hung(name):
-    """What hangs on the arms of one half, kg."""
-    w = weight(name, "one between, one behind"); return sum(w[k] for k in w if not k.startswith(("jackets", "contactors", "cross tubes", "angles", "posts", "fire", "guard", "fuses", "warning", "gas", "cables"))) / 2
+    """What hangs on the cross tubes of one half, guard and posts too, kg."""
+    w = weight(name, "one between, one behind"); return sum(w[k] for k in w if not k.startswith(("jackets", "contactors", "cross tubes", "angles", "pad plates", "fire", "fuses", "warning", "gas", "cables"))) / 2
 
 
 def balance(kg, xs, z=520):

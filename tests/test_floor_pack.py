@@ -63,7 +63,7 @@ def test_crash_room(): q = K.crash(EPT); assert q["rear tube to bar"] == 4890 - 
 
 
 def test_jacket_by_its_two_heat_flows():
-    t = K.jacket_outside(500); inside = 2 * math.pi * .06 * (500 - t) / math.log(65 / 40); assert inside == pytest.approx(10 * 2 * math.pi * .065 * (t - 35))
+    t = K.jacket_outside(500); inside = 2 * math.pi * .06 * (500 - t) / math.log(66 / 41); assert inside == pytest.approx(10 * 2 * math.pi * .066 * (t - 35))
 
 
 def test_rail_loads(): q = K.rail_loads(ROY); assert q["along"] == pytest.approx(K.hung(ROY) * 9.81 * 20 / 4000) and K.rail_loads(ROY, 1)["up"] == pytest.approx(2 * q["up"])

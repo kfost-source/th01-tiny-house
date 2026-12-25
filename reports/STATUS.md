@@ -4,11 +4,11 @@
 
 ## Battery in the floor: one open frame, three finished batteries that fit, none chosen (2026-12-25)
 
-- **Result, on paper:** the MG RS230 is the only finished battery found that by its manual works at 48 V and has a gas outlet; 23.6 kWh, 16 mm too low, wants a dry place, not yet read by the other studies. RoyPow, EPT and Expion360 each miss a must. MG is the first candidate to draw with, none is chosen. **Nobody sleeps aboard with this battery** until a fire engineer says otherwise.
+- **Result, on paper:** the MG RS230 is the only finished battery found that by its manual works at 48 V and has a gas outlet; 23.6 kWh, 16 mm too low, **its maker wants a moisture-free place, which our open frame breaks today.** If no maker answers, none of the three can be used. RoyPow, EPT and Expion360 each miss a must. MG is the first candidate to draw with, none is chosen. **Nobody sleeps aboard with this battery** until a fire engineer says otherwise.
 - **Drawn:** one half between the axle tubes, one behind the wheels, in open steel frames on cross tubes from rail to rail; fire floor, fire board on the rails, slotted guard, pipes at the sun-side rear corner. Hitch 18.2% to 18.4% with the axles at 5.63 m, 18.8 asked: trailer and weight have to settle it.
-- **Weight, control boxes included, waiting for the road study's yes:** at least 502 kg (MG), 551 (RoyPow), 511 (EPT); target 400 not reached, low cross tubes would save about 37. House with everything aboard 88 to 137 kg over 5,670; with the owner's weight plan about 5,618 to 5,667.
+- **Weight:** draft list in the page, not to be quoted before road, fire and this study agree. The target of 400 kg is not reached; low cross tubes would save about 37.
 - **Unproven:** spread, how long the fire floor holds (the aluminium rails lead round it), leaks under the open frame, ways out at the rear, an hour of tire fire (rails hold 21 to 35 minutes), Phoenix in summer, live leads up to the power bay, valves and plugs.
-- **Checked:** 21 tests; two separate reviews (12 and 10 findings) and the fire study (7), acted on. The cross tubes that came out of the second have not been reviewed.
+- **Checked:** 21 tests; two separate reviews (12 and 10 findings) and the fire study (7), acted on. The anchor study read the cross tubes: no second hold, side push on the rail's web not shown, steel angles needed.
 - **Files:** `reports/gate-3/floor-pack.md`, `floor-pack-sheet.svg`, `sim/floor-pack/`, `tests/test_floor_pack.py`, branch `gate2/floor-pack`, still to be copied to the project's computer. **Next:** cooling, road and gas count the open frame again; questions to makers wait for the owner's yes.
 
 ## Escape ladders at the bed windows and the bath window (2026-12-25)
