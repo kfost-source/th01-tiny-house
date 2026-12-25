@@ -23,6 +23,41 @@
 - **Nose simulation: input ready, not run.** Tried on a coarse grid only. Our hand estimate says the front panels may need the upper wind factor.
 - **Checked:** one separate reviewer, 12 findings, acted on; corrections not reviewed again.
 - **Files:** `reports/gate-2/outside-parts-in-wind.md`, `sim/outside-parts/`, `sim/nose-wind/`. **Next:** run `ahead` on the project's computer; shell redraws the skylight edge.
+## Battery place: four ways on one page, draft for Kurt's decision (2026-12-25)
+
+- **Result, on paper:** none of carts, swing arms, under the neck, or one smaller unit is shown to let everybody out of a battery fire. Carts 5 m or more away come closest, for study. Sun side ahead of the wheels fails as sketched, under the neck is out, the open cage behind the wheels is advised against. CALCULATED and ASSUMED, nothing built or burnt.
+- **Unproven:** any distance, handling, room to carry the carts, the lock against forgetting them, towing, salt, winter jacket. SAF-01 and SAF-10 not met.
+- **Files:** `reports/gate-2/battery-choice.md`, `battery-house-changed.md`, `sim/battery-box/arms.py`, `neck_gas.py`, `tests/test_battery_neck.py`. On branch `gate2/battery-box`, still to be copied to Kurt's computer.
+- **Less gas:** no pack found whose test shows one failed cell only. Lead and titanate too heavy, sodium not shown better in a fire. Small packs may help; makers would have to be asked.
+- **The cart on paper** (`reports/gate-2/battery-cart.md`, `sim/battery-box/cart.py`): two of 160 kg, 410 kg in all, both ahead of the wheels on the middle line, so the backup heater can stay. Hitch 23.6%, 5 to 59 mm of play under the frame, a jacket from October to May in the north. Weakest point: it depends on a person at every stop.
+- **Next:** trailer, layout, climate and electrical answer; then Kurt's word on rolling units out at every stop, then the cart design.
+
+## Six ways to carry the batteries, draft for Kurt's decision (2026-12-25)
+
+- **Result, on paper:** in today's layout no place on the house leaves a clear way out in a battery fire. Next to study: two Discover units that ride on the trailer and stand on carts 5 m or more away when parked. Not chosen; Kurt decides whether rolling them out at every stop is acceptable.
+- **Costs:** at least 370 kg (362 today), hitch 22% (21% allowed), set-up 52 to 57 minutes, about $10,700 or more. Mostly ASSUMED.
+- **Unproven:** room to carry them, one person's handling, towing, wind, poison distance, the 3 m. SAF-01 and SAF-02 not met.
+- **Less battery** hardly costs food (0.4 to 1.9 points with four packs) but breaks the 72 hours in January, and does not solve the place. SIMULATED.
+- **Files:** `reports/gate-2/battery-ways.md`, `sim/battery-box/ways.py`, `ways-energy.csv`, `tests/test_battery_ways.py`. Two separate reviews; last corrections not reviewed.
+
+## Which battery packs, draft (2026-12-25)
+
+- **Result, on paper:** no open paper of a 48 V pack shows a fire staying in one cell. Working choice to study: two closed Discover DLM-16000-48V, one per half, outside the body in open air. The house version passed a whole-unit fire test: 4 of 16 cells, no flame or explosion outside, 684 L of burnable gas.
+- **Heavier, not lighter:** 397 to 419 kg fixed to the house with the shield the fire thread asks for, against 362 (354 was wrong); money about equal. Mostly ASSUMED.
+- **Unproven:** that the vehicle version is the one tested, shaking, driving position, distance to the wall, where the gas leaves. Phoenix air is hotter than the maker allows; cells reach 49 to 53 °C (SIMULATED). In frost it needs a jacket and at least half a charge. SAF-01 and SAF-02 not met.
+- **Files:** `reports/gate-2/battery-packs.md`, `sim/battery-box/packs.py`, `tests/test_battery_packs.py`.
+- **Checked:** one separate reviewer, 12 findings, worked in; corrections not reviewed.
+- **Next:** layout looks for a place 0.91 m from every opening; the fire thread judges the test paper; three questions to the maker once contact is allowed.
+
+## Places for the battery box, draft, on hold (2026-12-25)
+
+- **Result, on paper:** seven places compared. First: a gas-tight locker on the sun side at the rear, opened only from outdoors, whose outer wall blows out. About 370 kg with packs if four savings hold, 394 if not, against 362 in the weight lists.
+- **It does not fit today's plan:** dosing machine, water treatment box, root trays, garden glass, backup heater and diesel cans are in the way. It stands beside table and seat, and nobody has judged that.
+- **Needs a loop:** half size 38.4 °C in the hard case, 39.8 with rooms at 30 °C.
+- **Unproven:** blast pressure, vent, glass, frame at 8 g sideways, all weights. SAF-01 not met.
+- **Files:** `reports/gate-2/battery-places.md`, `sim/battery-box/`, `tests/test_battery_places.py`. `box.py` there holds first sums for a complete box under the floor, paused and not reviewed; parts of it fall short.
+- **Checked:** by a separate reviewer, 10 findings, worked in; the corrections not reviewed.
+- **Next:** layout redraws; the fire thread judges; then the locker in detail.
 
 ## What holds the roof panels (2026-12-25)
 
