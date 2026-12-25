@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: CERN-OHL-S-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 // VT-17: chemical faults of the Nutrient Dosing Machine on TH-01's three small loops: overdose, a pump that sticks, a swapped bottle or pack, an empty bottle.
 // Runs that machine's own program and simulator, unchanged. Simulation only: the machine was never built. Not copied here; build against a clone of
 // github.com/kfost-source/nutrient-dosing-machine, version 3.11.0 (commit ff98588), or use   NDM=/path/to/clone/v3/controls python sim/interfaces/dosing_faults.py
