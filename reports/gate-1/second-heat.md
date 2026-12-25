@@ -2,34 +2,39 @@
 
 **Question:** below about -25 °C the climate units stop and one diesel heater is the only heat. What happens when it fails, and may people sleep there?
 
-**Answer:** set a limit instead of carrying a second burner. **Sleeping there ends at a forecast low -15 °C with both climate units on shore power, -10 on battery, -5 with one unit on shore power, 0 with one on battery, never in frost with none.** No exception for shore power. The older limit of -20 °C had no reserve once the diesel heater may not run while people sleep; where it still stands below it is history.
+**Answer:** set a limit instead of carrying a second burner. **Sleeping there ends at a forecast low of -15 °C with both climate units on shore power, -5 with the room unit alone on shore power, +2 on battery with both, +5 on battery with the room unit alone, never in frost with only the garden unit or none.** No exception for shore power. The older limit of -20 °C had no reserve once the diesel heater may not run while people sleep; where it still stands below it is history.
 
-## Climate units as the only heat at night (2026-12-25, not reviewed yet)
+## Climate units as the only heat at night (2026-12-25, after a separate review)
 
-16 °C at the pillow for 10 hours, curtain with the bed fan on, garden doors open, shell 15% leakier (CALCULATED, `sim/moisture/night_limit.py`):
+16 °C at the pillow for 12 hours at a steady temperature, curtain with the bed fan on, 15 L/s of fresh air, shell 15% leakier, aged battery at 90% in the evening (CALCULATED, `sim/moisture/night_limit.py`):
 
-| | Holds down to, normal frost on the coil | Thick frost | **Forecast low allowed, 5 K kept for a wrong forecast** |
+| | Holds down to, normal frost on the coil | Thick frost | **Forecast low allowed** |
 | --- | --- | --- | --- |
 | Both units, shore power | -20 °C | -20 °C | **-15 °C** |
-| Both units, aged battery | -17 °C | -14 °C | **-10 °C** |
-| One unit, shore power | -13 °C | -9 °C | **-5 °C** |
-| One unit, aged battery | -6 °C | -4 °C | **0 °C** |
+| Room unit alone, shore power | -11 °C | -8 °C | **-5 °C** |
+| Both units, battery, load shedding as drawn | -4 °C | -2 °C | **+2 °C** |
+| Room unit alone, battery, as drawn | -1 °C | 0 °C | **+5 °C** |
 
-**One aged battery half through a 10 hour night at a steady temperature, kWh** (`night_battery.csv`; both halves hold 11.0 each when full, 7.7 between 90 and 20%):
+**Plainly: nobody sleeps there on battery heat when frost is forecast.** That rules out about 150 nights a year in Minneapolis and Denver, 49 in Atlanta, 22 in Seattle, 4 in Phoenix. The battery rows count a pack that gives 10% less because it is cold (ASSUMED); with 20% less one more degree or two is lost. **The two rows on shore power count on no electric heater.** Both units take about 18 A of the 24.
 
-| | Units draw together | Other night loads, half A / B | The fuller loaded half uses | Left in the morning | Reaches 20% after |
+- **The reserve:** 5 K for a wrong forecast with normal frost, or thick frost with a right forecast. Not both together; then the alarm must wake people in time.
+- **Why the battery limits rose from -10 and 0 °C the same day:** the electrical design switches the garden unit off at 35% and the room unit at 25%, not at 20%, and a night is nearer 12 than 10 hours. With a forecast 5 K wrong the heat would have stopped while people slept.
+- **Night mode, a wish to controls and electrical:** everything else off first, lamps and dehumidifier locked off, both units allowed down to 20%. It would hold about 4 K colder with both units, before the 10% for cold. Not built, so not counted.
+- **Alarms at the bed:** a unit stops, a half is at 40%, the bed is at 16 °C, shore power is lost. Without any heat at -10 °C the bed is under 16 °C after about half an hour, at 12 after 4 hours, at 10 after about 7 (reviewer, bed's heat store ASSUMED). There is time to leave if somebody is woken.
+- **Shore power lost at night: wake people. The battery limits count at once.** If the post fails at the start of the night at -15 °C, both units run about 6 hours on an aged, cold battery (5 at -20 °C); the room unit alone 8 to 9 hours at -5. That is time to pack, not a night.
+- **The garden unit alone does not count:** its heat must pass the doorway, the garden would need to be about 6.5 K warmer than the rooms, and its own thermostat may stop it earlier. With both units running the table does count its heat; that is not shown until it follows a sensor in the rooms.
+
+**One night on aged halves, kWh** (`night_battery.csv`; a full half holds 11.0):
+
+| Both units, normal / thick frost | Units draw together | Half A uses | Half B uses | Left in the morning, A / B, thick frost | Garden unit off at 35% after |
 | --- | --- | --- | --- | --- | --- |
-| Both units, -10 °C, normal / thick frost | 7.3 / 8.9 | 1.1 / 2.4 | 5.4 / 6.2 | 41 / 34% | 14 / 12 h |
-| Both units, -15 °C (forecast 5 K wrong) | 9.8 / 11.9 | 1.1 / 2.8 | 6.9 / 7.9 | 28 / **18%** | 11 / **9.7 h** |
-| Both units, -20 °C | 12.8 / 15.5 | 1.1 / 3.3 | 8.6 / 10.1 | **12 / -2%** | **9.0 / 7.6 h** |
-| One unit, 0 °C | 3.4 / 4.1 | 1.4 on its half | 4.8 / 5.5 | 47 / 40% | 16 / 14 h |
-| One unit, -5 °C (forecast 5 K wrong) | 5.2 / 6.3 | 1.9 on its half | 7.1 / 8.2 | 26 / **16%** | 11 / **9.4 h** |
+| 0 °C | 4.6 / 5.5 | 3.6 / 4.1 | 4.0 / 4.4 | 53 / 50% | 18 / 16 h |
+| -5 °C (forecast 5 K wrong) | 7.0 / 8.5 | 4.8 / 5.6 | 5.8 / 6.5 | 40 / 31% | 12.7 / **11.2 h** |
+| -10 °C | 9.8 / 11.9 | 6.2 / 7.3 | 7.7 / 8.8 | 24 / 10% | **9.4 / 8.3 h** |
 
-**So -10 and 0 °C hold.** Only thick frost and a forecast 5 K wrong together miss by a quarter to half an hour. The 6 hours named elsewhere are another case: one unit alone at -20 °C on one aged half.
-
-- Two electric heaters of 2.25 kW on shore power hold 16 °C at the pillow down to -21 °C by themselves; with them on board and tried that evening a failed unit does not lower the -15 °C.
+- **Electric heaters on shore power, as the reserve for a failed unit:** two fixed ones, 1,000 and 1,250 W, in the rooms, 0.9 m from bedding, one near the bed's opening, never in the bed space. Each on its own circuit ahead of the inverters, dead without shore power. **Both together leave no room for a climate unit** (about 30 A against 24); a lock allows one unit and one heater, 19 to 21 A, which hold 16.6 °C at the pillow at -15 °C and 16.1 at -20 (14 with thick frost and the 1,000 W one), or two heaters and no unit. About 4 kg. Wires and breakers are not drawn.
 - Nights a year with a low under 0 / -5 / -10 / -15 °C: Minneapolis 153 / 91 / 53 / 30, Denver 154 / 68 / 19 / 4, Atlanta 49 / 10 / 1 / 0, Seattle 22 / 2 / 1 / 0, Phoenix 4 / 0 / 0 / 0.
-- ASSUMED: frost on the coil takes 15% of the heat, thick frost 30%; an aged battery keeps 80%; colder than -15 °C our own straight line through the maker's figures.
+- Not modelled: heating pauses while a unit defrosts, and both may defrost at once. ASSUMED: frost on the coil takes 15% of the heat, thick frost 30%; an aged battery keeps 80%; colder than -15 °C our own straight line through the maker's figures.
 
 **The exception for shore power is withdrawn (2026-12-25).** No heater may stand in the bed space, because nothing there may start a fire. All a 30 A connection carries is 2.25 kW. On the old house that holds the rooms at 18 °C down to -30 °C, but the gooseneck house with its raised bed loses about a fifth to a quarter more. **At -25 °C it needs 2.2 to 2.4 kW, so there is no margin left,** and one dead heater or a lost connection leaves only the diesel heater. The table is our own sum; a reviewer's holds 18 °C in the rooms at -25 °C, just:
 
@@ -65,7 +70,7 @@ With 3 kW the rooms stay at 18 °C even at -34 °C. **With 2.25 kW** (all that a
 | **Both out:** no diesel heater, no house power | **Leave now, out within 2 hours.** At -30 °C the rooms are at 10 °C after 3 hours |
 | **Diesel heater out, house power on, under -20 °C outside** | 1 kW heater on in the open rooms, **out within 2 hours too.** The heater only gives spare time: at -30 °C the rooms are at 10 °C after 7 hours instead of 3 |
 | **Shore power lost, diesel heater runs** | An alarm with its own battery wakes people at once, and again when a room passes 15 °C. One stays awake, all pack, and leave at first light or within 6 hours |
-| Diesel heater out, house power on, -20 °C or warmer | Run one unit on one battery half. When that half reaches 20%, or a unit fails, leave or plug in; the other half with the other unit covers the packing. **That is after about 6 hours, so in the middle of the night** |
+| Diesel heater out, house power on, -20 °C or warmer | Run one unit on one battery half. For people who are awake. When that half reaches 30%, or a unit fails, leave or plug in; the other half with the other unit covers the packing. **That is after about 6 hours, so in the middle of the night** |
 
 The 1 kW heater is not the second source, because it empties the battery. It is not used in the shut bed space: with the fans as designed the air there goes stale or too cold.
 
@@ -93,7 +98,7 @@ The 1 kW heater is not the second source, because it empties the battery. It is 
 
 **Option 2 is taken since 2026-12-25.** Option 1 tied with it, but its heaters turned out too weak for the gooseneck house. Electric heaters on shore power may still help down to -20 °C. Leave room for option 3 if someone wants to live off-grid in such cold.
 
-## Why -20 °C
+## Why the older limit was -20 °C (history)
 
 - **One** climate unit gives about 1.65 kW at -20 °C and holds the rooms near 17 °C, on about 1.0 kW of electricity. **The battery is two halves that run apart, one unit on each** (DEC-024). One aged full half runs its unit for 8 hours, 12 when new; with frost heaters and other loads about 6 when aged (CALCULATED). **So a night at -20 °C takes one whole half and part of the other, and both units must work.** At -25 °C one unit leaves 9 °C after three days, and the maker's range ends there.
 - The maker publishes 1.82 kW and a COP of 2.07 at -15 °C ([sheet](https://hvacdirect.com/media/pdf/Infinity-DIYC-STDSZ-Sub-09W-HP115B-09Z-HP115B-072325.pdf)). **Colder values are our own straight line** (ASSUMED).

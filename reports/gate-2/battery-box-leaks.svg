@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 900" font-family="Arial, Helvetica, sans-serif" font-size="16">
+<defs><marker id="h" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6z" fill="#c92a2a"/></marker></defs>
+<!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
+<rect width="1240" height="900" fill="#fff"/>
+<text x="30" y="38" font-size="24" font-weight="bold">Battery box: where heat gets past the foam</text>
+<text x="30" y="62" fill="#444">Cut across a rib, bottom corner of the box. Concept from ASSUMED inputs, not for building. The side foam grows to 45 mm.</text>
+<text x="80" y="102" font-size="20" font-weight="bold">As drawn</text>
+<text x="80" y="124" fill="#444">30 mm rib, touches the fire board</text>
+<rect x="80" y="160" width="528" height="400" fill="#8b98a5" />
+<rect x="96" y="160" width="512" height="384" fill="#f6e3a1" />
+<rect x="216" y="160" width="392" height="264" fill="#c9b7a0" />
+<rect x="232" y="160" width="376" height="248" fill="#3b5b7a" />
+<rect x="236" y="160" width="372" height="244" fill="#fff" />
+<rect x="244" y="160" width="364" height="244" fill="#dfe3e8" stroke="#7b8794"/>
+<text x="346" y="270" fill="#333">battery pack</text>
+<rect x="372" y="532" width="120" height="12" fill="#8b98a5" stroke="#444"/>
+<rect x="426" y="424" width="12" height="108" fill="#8b98a5" stroke="#444"/>
+<path d="M34 310 H250" fill="none" stroke="#222" stroke-width="26" stroke-linejoin="round"/><path d="M34 310 H250" fill="none" stroke="#c2571a" stroke-width="14" stroke-linejoin="round"/>
+<text x="690" y="102" font-size="20" font-weight="bold">Proposed</text>
+<text x="690" y="124" fill="#444">25 mm rib, 5 mm of foam over it</text>
+<rect x="690" y="160" width="528" height="400" fill="#8b98a5" />
+<rect x="706" y="160" width="512" height="384" fill="#f6e3a1" />
+<rect x="826" y="160" width="392" height="264" fill="#c9b7a0" />
+<rect x="842" y="160" width="376" height="248" fill="#3b5b7a" />
+<rect x="846" y="160" width="372" height="244" fill="#fff" />
+<rect x="854" y="160" width="364" height="238" fill="#dfe3e8" stroke="#7b8794"/>
+<text x="956" y="270" fill="#333">battery pack</text>
+<rect x="982" y="528" width="120" height="16" fill="#8b98a5" stroke="#444"/>
+<rect x="1034" y="444" width="16" height="84" fill="#8b98a5" stroke="#444"/>
+<path d="M886 424 V460 H958 V424 Z" fill="#c9b7a0"/>
+<rect x="898" y="408" width="48" height="44" fill="#f6e3a1" />
+<circle cx="922" cy="428" r="20" fill="#fff" stroke="#1c7ed6" stroke-width="5"/>
+<path d="M644 390 H766 V210 H860" fill="none" stroke="#222" stroke-width="26" stroke-linejoin="round"/><path d="M644 390 H766 V210 H860" fill="none" stroke="#c2571a" stroke-width="14" stroke-linejoin="round"/>
+<path d="M432 594 V416" stroke="#c92a2a" stroke-width="4" marker-end="url(#h)"/>
+<text x="282" y="616" fill="#c92a2a" font-weight="bold">heat runs up the metal: 0.94 W/K, six ribs</text>
+<text x="80" y="644" >Cable straight through: 0.18 W/K, four cables</text>
+<line x1="1132" y1="588" x2="1044" y2="434" stroke="#2b8a3e" stroke-width="1.5"/><circle cx="1044" cy="434" r="3.5" fill="#2b8a3e"/>
+<text x="962" y="608" fill="#2b8a3e" font-weight="bold">foam strip over the rib: 0.19 W/K</text>
+<line x1="872" y1="588" x2="922" y2="428" stroke="#1c7ed6" stroke-width="1.5"/><circle cx="922" cy="428" r="3.5" fill="#1c7ed6"/>
+<text x="680" y="608" fill="#1864ab">loop tube under the case floor</text>
+<text x="680" y="644" >Cable runs 250 mm inside the foam and enters high: 0.13 W/K</text>
+<rect x="30" y="690" width="22" height="16" fill="#8b98a5" stroke="#555"/>
+<text x="62" y="704" >tray 4 mm and rib, aluminium</text>
+<rect x="430" y="690" width="22" height="16" fill="#f6e3a1" stroke="#555"/>
+<text x="462" y="704" >foam 30 mm; about 21 left under a tube</text>
+<rect x="830" y="690" width="22" height="16" fill="#c9b7a0" stroke="#555"/>
+<text x="862" y="704" >fire board 4 mm</text>
+<rect x="30" y="720" width="22" height="16" fill="#3b5b7a" stroke="#555"/>
+<text x="62" y="734" >watertight inner case 1 mm, clear of the tray</text>
+<rect x="430" y="720" width="22" height="16" fill="#dfe3e8" stroke="#555"/>
+<text x="462" y="734" >battery pack</text>
+<rect x="830" y="720" width="22" height="16" fill="#c2571a" stroke="#555"/>
+<text x="862" y="734" >2/0 copper cable</text>
+<text x="30" y="785" font-weight="bold">Leaks past the foam, W/K</text>
+<text x="330" y="785" font-weight="bold">ribs</text>
+<text x="420" y="785" font-weight="bold">cables</text>
+<text x="520" y="785" font-weight="bold">rim</text>
+<text x="600" y="785" font-weight="bold">bolts</text>
+<text x="690" y="785" font-weight="bold">vent</text>
+<text x="780" y="785" font-weight="bold">sum</text>
+<text x="30" y="813" >As drawn</text>
+<text x="330" y="813" >0.94</text>
+<text x="420" y="813" >0.18</text>
+<text x="520" y="813" >0.10</text>
+<text x="600" y="813" >0.05</text>
+<text x="690" y="813" >0.10</text>
+<text x="780" y="813" >1.37</text>
+<text x="30" y="841" >Proposed</text>
+<text x="330" y="841" >0.19</text>
+<text x="420" y="841" >0.13</text>
+<text x="520" y="841" >0.10</text>
+<text x="600" y="841" >0.05</text>
+<text x="690" y="841" >0.10</text>
+<text x="780" y="841" >0.57</text>
+<text x="30" y="876" fill="#444" font-size="14">Ribs and cables CALCULATED (sim/battery-cooling/leaks.py); rim, bolts and vent ASSUMED. The vent needs a flap that is shut at rest, the rim a 30 mm plastic break.</text>
+</svg>
