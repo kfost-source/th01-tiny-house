@@ -169,6 +169,10 @@ Does one failed cell set off the next? Heat only. SIMULATED, sim/battery-spread/
   foam 25, 50 and 20 mm, 40: 7 MORE RUN AWAY
   foam 25, 50 and 20 mm, 45: 7 MORE RUN AWAY
     usual heat, 45: stays, neighbour 130 mean, 139 at its face
+  no insulation, moving air, 46, high heat: stays, neighbour 153 mean, 169 at its face, MAY VENT, 5% of its heat used
+  no insulation, moving air, 50, high heat: stays, neighbour 160 mean, 175 at its face, MAY VENT, 8% of its heat used
+  no insulation, moving air, 53, high heat: stays, neighbour 168 mean, 182 at its face, MAY VENT, 13% of its heat used
+  no insulation, moving air, 55, high heat: 7 MORE RUN AWAY
   fire board, 45, high heat, aluminium 3 mm under all cells: 7 MORE RUN AWAY
   fire board, 45, high heat, aluminium 6 mm under all cells: 7 MORE RUN AWAY
   fire board, 45, high heat, aluminium 12 mm under all cells: stays, neighbour 149 mean, 163 at its face, MAY VENT, 4% of its heat used

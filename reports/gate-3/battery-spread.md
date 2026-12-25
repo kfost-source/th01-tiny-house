@@ -4,11 +4,11 @@
 
 ## Answer
 
-- **For one failed cell, modules that keep it to themselves can be had, on paper.** Ship approval (DNV) has a test for this. RoyPow's 14.3 kWh module and EPTechnologies' 14.3 kWh ship version are approved with it. **We have read certificates, not test reports:** no gas, no temperatures, and no word on how the test was done.
+- **For one failed cell, one module comes first, on paper: RoyPow's 14.3 kWh.** Its ship approval (DNV) says "no cell-to-cell propagation" and it has valves for a gas pipe. EPTechnologies' ship version passed such a test too, but the 48 V version we would use is not in that certificate, and no gas outlet was found, which the project now demands. **We have read certificates, not test reports:** no gas, no temperatures, and no word on how the test was done.
 - **Our own model does not back that up with any margin** for cells this big. One failed 280 Ah cell stays alone only if everything else is right. Ten degrees less heat resistance, a warmer start, or worn sheets with some hot gas, and all go.
 - **Several cells at once are not covered by any paper.** A crash, water or a missing sheet can take the whole module: up to 16 cells, 230 to 750 g of hydrogen fluoride. **We can't rule that out.** So the gas path and the way out must be planned for a whole module, whatever a maker's report says ([how to read such a report](battery-test-report-check.md)).
 - **Insulation round the tray takes away what little margin there is.** With 25 mm of fire board at the sides and below, one failed cell takes the row in the hard case.
-- **Even one contained cell can kill or explode** if its gas reaches the room or a closed bay: 14 g of fluoride spread in 40 m³ of room air would be about 430 ppm (CALCULATED), over the 170 ppm that endanger life within ten minutes. One cell's gas already overfills one floor bay ([open unit](open-unit.md)). An Australian guide says "not under the floor of a living room" ([list](../gate-2/battery-house-changed.md)).
+- **Even one contained cell can kill or explode** if its gas reaches the room or a closed bay: 14 g of fluoride spread in 40 m³ of room air would be about 430 ppm (CALCULATED), over the 170 ppm that endanger life within ten minutes. One cell's gas already overfills one floor bay ([open unit](open-unit.md)). **So the frame round the battery must stay open:** stone guard, tyre shield and frost jacket together would build a closed box again. The guard is a grating, not a plate. An Australian guide says "not under the floor of a living room" ([list](../gate-2/battery-house-changed.md)).
 - **Leave at the first alarm, smell, hiss or smoke.** No minute of warning may be counted on. How long the floor stays cool is **not** time to get out.
 - **Small round cells are not safer by themselves.** Joined by copper bars, one failed cell took all ten in a published test.
 - **Don't count on the second module staying whole.**
@@ -83,6 +83,8 @@ High heat, row of eight, warm start at 45 °C, the end cell fails (one neighbour
 
 ## 4. The module in our floor tray
 
+**The first two tables and the EPTechnologies figures are for the OLD build, a closed tray.** Since 05:12 UTC the plan is an open frame with the gas pipe straight on the battery's own valves. That probably cools better, but flame from a tyre reaches the case directly. The open frame is not drawn yet and was not run.
+
 `bought.py`, each part one lump of heat. The inside is **assumed**: two rows of eight, 3 mm of insulation. Around it 10 mm of air to the tray, 40 mm to the floor, 25 mm of plain fire board, 40 mm to the second module. Hottest value, °C, SIMULATED, high heat:
 
 | RoyPow size | One cell | All 16, one a minute | All 16 at once |
@@ -128,6 +130,7 @@ Heat loss of the module in its tray by the cooling thread, liquid loop counted a
 
 - With the usual heat all three stay at 45 °C (faces 135 to 139).
 - **A thick metal plate helps on paper:** with the fire board and 45 °C, 12 mm of aluminium under all cells keeps it to one (149 / 163), 6 mm does not. That is 12 mm in direct touch with every cell. A plate outside the maker's case, between case and tray, touches worse and was not modelled, so don't count on it.
+- **Which gives way, the frost jacket or the Phoenix heat? The jacket.** Without insulation and with moving air, one cell stays alone in the hard case from 46 °C (153 / 169) and still from 53 (168 / 182, barely); at 55 all go. The cooling thread expects 46 to 53 °C in Phoenix. So any jacket must be off or wide open outside frost, and heat has to be held down by shade, moving air and the liquid loop. Above 45 °C there is next to no margin.
 - **A start temperature is not a safe limit.** Below these figures the neighbour may still open its valve, and two cells at once still take all.
 
 ### The barrier under the floor
@@ -142,7 +145,9 @@ Heat loss of the module in its tray by the cooling thread, liquid loop counted a
 | 1,000 °C at once | 52 / 60 | 91 / 207 |
 
 - **The table is for flame touching the underside,** so it covers burning gas in a gap below the barrier. The first figure needs open air above it. **Pressed against the floor, the second figure counts:** 52 to 60 °C after 30 minutes, but 156 to 207 after 60. So the open air belongs between barrier and floor; a gap below, over the tray, is welcome but does not replace it.
-- **No blanket in the air gap.** Spacers only, open at both long sides.
+- **No blanket in the air gap.** Spacers only.
+- **The gap is open at the long sides, where the tyres stand.** Flame or gas entering there meets the bare floor. So: steel mesh and a strip that swells shut in heat at the edges, and closed towards the front door. Once the strip has shut, the second figure counts. **The floor is not shown to stand a tyre fire of 60 minutes.** The strip is not chosen or tested.
+- **From rail to rail,** not only over the battery.
 - **No screw through it.** At 800 °C a stainless M5 screw makes its spot on the cold skin about 103 degrees hotter, plain steel 182; at 1,000 °C 131 and 230. **The upper skin must be plain steel:** with a stainless one the spots are nearly twice as hot. Hold the boards by the edges, outside the space over the battery. Where a screw can't be avoided, no floor spacer may touch it.
 - **Joints:** 2 mm open in one board only, 3 degrees more (up to 5 by the reviewer's finer sum). The same slit through both: 32 at 800 °C, 64 at 1,000, which breaks the limit, and hot gas flowing through it is not counted. So stagger them and make them gas-tight.
 - **Gas jet:** the 1,000 °C row covers its heat, not its force. The boards are brittle, so the lower steel must be stainless and unbroken. Whether 0.5 mm stands the jet is not shown.
@@ -195,4 +200,4 @@ The upper gas figure comes from Pytes' 5,620 L for 16 cells of 230 Ah. No measur
 
 ## Not shown
 
-Every number in sections 3 and 4 by test. The inside of any module. Flame, jets, pressure, water, crash. **Reviewed** by one separate reviewer, 10 findings, all acted on. The worst: the time the floor's foam lasts was offered as time to get out, and the second module's margin rested on free air under the tray. A second separate reviewer read the parts added later (barrier, EPTechnologies, tyre shield, round cells) and the page on test reports: 10 findings, all acted on. The worst: a good report would have let us shrink the gas path to one cell. The wrapped tray and these corrections were not reviewed again.
+Every number in sections 3 and 4 by test. The inside of any module. Flame, jets, pressure, water, crash. **Reviewed** by one separate reviewer, 10 findings, all acted on. The worst: the time the floor's foam lasts was offered as time to get out, and the second module's margin rested on free air under the tray. A second separate reviewer read the parts added later (barrier, EPTechnologies, tyre shield, round cells) and the page on test reports: 10 findings, all acted on. The worst: a good report would have let us shrink the gas path to one cell. The bed fire thread then read the page for fire, and its six points are in; it judged by hand. The wrapped tray's figures and the last corrections were not checked by a separate reviewer.

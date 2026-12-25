@@ -31,6 +31,7 @@ wrapped:          # heat loss of the module in its tray, W/m2K of battery surfac
   foam 20 mm at the sides, tray as first drawn: 2.4
   fire board 25 mm at the sides and below: 1.5
   foam 25, 50 and 20 mm: 1.3
+bare_start: [46, 50, 53, 55]      # no insulation, losses as in 'air'
 wrapped_start: [25, 30, 35, 40, 45]
 wrapped_plates_mm: [3, 6, 12, 20]      # aluminium under the row, the whole of it touching every cell through the soft layer
 base: {pad_m: 0.002, pad_k: 1.0}    # soft heat-conducting layer under each cell, ASSUMED
