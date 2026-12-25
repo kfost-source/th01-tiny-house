@@ -225,14 +225,16 @@
 <text x="327" y="1063" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RED.MA1</text>
 <text x="327" y="1105" font-size="9.3" text-anchor="middle" fill="#444">open while on: Red</text>
 <text x="327" y="1116" font-size="9.3" text-anchor="middle" fill="#444">switch outside, 6</text>
-<text x="327" y="1127" font-size="9.3" text-anchor="middle" fill="#444">poles</text>
+<text x="327" y="1127" font-size="9.3" text-anchor="middle" fill="#444">poles and 8 small</text>
+<text x="327" y="1138" font-size="9.3" text-anchor="middle" fill="#444">contacts</text>
 <path d="M386 1080H740" stroke="#8a5a00" stroke-width="2"/>
 <path d="M268 1172H319.0M335.0 1172H386M319.0 1160V1184M335.0 1160V1184" stroke="#8a5a00" stroke-width="2" fill="none"/>
 <path d="M313.0 1185L341.0 1159" stroke="#8a5a00" stroke-width="2"/>
 <text x="327" y="1155" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">MAIN.MA1</text>
 <text x="327" y="1197" font-size="9.3" text-anchor="middle" fill="#444">open while on: Main</text>
 <text x="327" y="1208" font-size="9.3" text-anchor="middle" fill="#444">switch on the bath</text>
-<text x="327" y="1219" font-size="9.3" text-anchor="middle" fill="#444">wall, 6 poles</text>
+<text x="327" y="1219" font-size="9.3" text-anchor="middle" fill="#444">wall, 6 poles and 8</text>
+<text x="327" y="1230" font-size="9.3" text-anchor="middle" fill="#444">small contacts</text>
 <path d="M386 1172H740" stroke="#8a5a00" stroke-width="2"/>
 <path d="M268 1080V1172M740 1080V1172" stroke="#8a5a00" stroke-width="2" fill="none"/>
 <path d="M268 1264H319.0M335.0 1264H386M319.0 1252V1276M335.0 1252V1276" stroke="#8a5a00" stroke-width="2" fill="none"/>
@@ -281,14 +283,16 @@
 <text x="327" y="1431" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RED.MB1</text>
 <text x="327" y="1473" font-size="9.3" text-anchor="middle" fill="#444">open while on: Red</text>
 <text x="327" y="1484" font-size="9.3" text-anchor="middle" fill="#444">switch outside, 6</text>
-<text x="327" y="1495" font-size="9.3" text-anchor="middle" fill="#444">poles</text>
+<text x="327" y="1495" font-size="9.3" text-anchor="middle" fill="#444">poles and 8 small</text>
+<text x="327" y="1506" font-size="9.3" text-anchor="middle" fill="#444">contacts</text>
 <path d="M386 1448H740" stroke="#8a5a00" stroke-width="2"/>
 <path d="M268 1540H319.0M335.0 1540H386M319.0 1528V1552M335.0 1528V1552" stroke="#8a5a00" stroke-width="2" fill="none"/>
 <path d="M313.0 1553L341.0 1527" stroke="#8a5a00" stroke-width="2"/>
 <text x="327" y="1523" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">MAIN.MB1</text>
 <text x="327" y="1565" font-size="9.3" text-anchor="middle" fill="#444">open while on: Main</text>
 <text x="327" y="1576" font-size="9.3" text-anchor="middle" fill="#444">switch on the bath</text>
-<text x="327" y="1587" font-size="9.3" text-anchor="middle" fill="#444">wall, 6 poles</text>
+<text x="327" y="1587" font-size="9.3" text-anchor="middle" fill="#444">wall, 6 poles and 8</text>
+<text x="327" y="1598" font-size="9.3" text-anchor="middle" fill="#444">small contacts</text>
 <path d="M386 1540H740" stroke="#8a5a00" stroke-width="2"/>
 <path d="M268 1448V1540M740 1448V1540" stroke="#8a5a00" stroke-width="2" fill="none"/>
 <path d="M268 1632H319.0M335.0 1632H386M319.0 1620V1644M335.0 1620V1644" stroke="#8a5a00" stroke-width="2" fill="none"/>

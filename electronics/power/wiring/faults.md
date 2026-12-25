@@ -1,7 +1,7 @@
 <!-- written by wiring.py, do not edit -->
 # One fault at a time
 
-SIMULATED by `electronics/power/wiring.py` on the plan as written: 236 lines, 144 relays and contactors, 911 contacts, both halves and both boards. Timers count as finished. **It checks the plan, not a real house.**
+SIMULATED by `electronics/power/wiring.py` on the plan as written: 244 lines, 152 relays and contactors, 963 contacts, both halves and both boards. Timers count as finished. **It checks the plan, not a real house.**
 
 | What happens | All parts well | One wire broken | One contact stuck closed, and what then still runs | One relay stuck in, and what then still runs | One whole sensor or switch says "well" for ever |
 | --- | --- | --- | --- | --- | --- |
@@ -53,11 +53,11 @@ Every order of switching stands in `lock-walk.md`; this table tells single stori
 
 | Part | Number | kg | W held, day on a post | W held, off the grid, room unit only | W held, night on battery, both units |
 | --- | --- | --- | --- | --- | --- |
-| Small relay with linked contacts, 3 make + 1 break or 2 + 2, Elesta SIR 4 sensitive, full coil power (coil S; weight with holder A) | 95 | 5.7 | 29.9 | 25.9 | 27.4 |
+| Small relay with linked contacts, 3 make + 1 break or 2 + 2, Elesta SIR 4 sensitive, full coil power (coil S; weight with holder A) | 97 | 5.8 | 30.6 | 26.6 | 28.1 |
 | Sealed contactor Gigavac GV200, 48 V, about 2 W held (S), with own contact | 12 | 4.6 | 12.0 | 12.0 | 4.0 |
-| The same with six contacts, Elesta SIR 6 sensitive | 44 | 2.9 | 18.0 | 17.5 | 17.5 |
+| The same with six contacts, Elesta SIR 6 sensitive | 50 | 3.2 | 21.0 | 20.5 | 20.5 |
 | Contactor inside the maker's box: counted with the battery | 2 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Contactor Eaton DILM25-01(RDC24), 24 V, 0.9 W held (S) | 19 | 10.1 | 15.3 | 0.9 | 6.3 |
-| Real off-delay timer, 0.5, 1.5 or 10 s, lets go late without power (A, none chosen) | 6 | 0.5 | 3.6 | 3.6 | 3.6 |
+| Real off-delay timer, 0.3, 0.5, 1.5 or 10 s, lets go late without power (A, none chosen) | 10 | 0.8 | 6.0 | 6.0 | 6.0 |
 | Half of a mechanically locked pair of the same make (weight and 0.9 W: A) | 4 | 2.2 | 1.8 | 1.8 | 1.8 |
-| **Together** | 182 | 25.9 | 81 | 62 | 61 |
+| **Together** | 194 | 26.7 | 87 | 68 | 67 |

@@ -6,6 +6,8 @@
 # Revision 10 changes to the gooseneck with a bed area over the truck, at concept level (DEC-020), the hot water of the water study (DEC-023), the shell joints (DEC-027) and a density for every material that will be drawn (DEC-026). The old bumper-pull's numbers are frozen in reports/gate-1/params-bumper-pull.yaml, and the studies made with it read that file. Revision 9 raises the weight limit from 10,000 to 12,500 lb and keeps what the drawn frame was checked for as its own number (DEC-019). Revision 8 puts in the redesigned axle mount, stronger axle tube and tyres (DEC-018). Revision 7 adds the backup heater and the kitchen duct (DEC-017) and the electricity of the rerun on floor plan B (DEC-007). Revision 6 applies the weight study (DEC-016). Revision 5 put in the sized chassis (DEC-015). Revision 4 added the floor plan (DEC-013). Revision 3 combined the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
 # To rerun a study on it, set the environment variable TH01_PARAMS to that file.
 
+# Revision 18, 2026-12-25: garden rack of floor plan 5 summed part by part, 98 kg; catch tray under the eye rinse; full marks of the garden's tanks with the pump at rest; lamps over trays and vines on 28 V (reports/gate-3/garden-open-points.md). Weights and hitch run again. Still waiting, because a second reading found faults: the new door steps (DEC-062) and the battery's start lock.
+
 # Revision 17, 2026-12-25: no separate dryer, climate units and fresh-air exchanger dry (DEC-061, reports/gate-3/garden-dryer.md): climate machines 20 kg lighter, start of drying, garden fan, exchanger's higher step, preheater. Gas fans with trays, 27 W on standby (gas-leak-fix.md). Guard version 3 under the battery, 530 kg in all, its runs still to come (battery-guard.md). Garden beds of floor plan 5 (beds_plan5), food and outside power (plan-5-food.md). Relays 49 W (wiring-plans.md). Weights and hitch from the weight study run again with them. Energy, moisture and towing studies still run on the older numbers.
 
 # Revision 15, 2026-12-25: floor plan 5 as frozen (gate2/interior-short fffbbb7e; PLAN now means that version for the numbers that name it), frame version 1 (gate1/neck-frame ca3e7963, its last repairs still being checked), battery as frozen (gate2/floor-pack afbea51a), drinking tank 165 L (gate2/quick-drain), weights and hitch from the weight study run again with them. Still on the older numbers: energy, moisture, food, sway.
@@ -18,7 +20,7 @@
 # reports/gate-1/params-gooseneck-8600.yaml. PROVISIONAL, may still move: battery place, number and size, skylight, rear end and overall length, axles, hitch load, height of the neck, frame, windows and doors, every weight.
 
 # Revision 11, 2026-12-24: top towing speed 88 km/h (55 mph), decided by the owner (DEC-030); climate line for two units (DEC-029); lowest hitch share 18%; toilet 8 L/day and waste tank 120 L (DEC-023).
-meta: {project: TH-01, revision: 17, units: mm_kg_s, stage: Concept, date: 2026-12-24}
+meta: {project: TH-01, revision: 18, units: mm_kg_s, stage: Concept, date: 2026-12-24}
 
 limits:
   loaded_mass:      {value: 5670, unit: kg, max: 5670, owner: chief, label: SOURCED, basis: "owner decision of 2026-12-24, 12500 lb with everything aboard, DEC-019; was 10000 lb. The pound figure rules"}
@@ -62,7 +64,7 @@ shell:
 
 layout:                           # PLAN = cad/route/plans/gooseneck-7400.yaml; numbers taken from the frozen fifth version say "floor plan 5"
   axle_x:           {value: 5610, unit: mm, owner: chassis, label: CALCULATED, basis: "PROVISIONAL; planned middle of the two axles behind the pin (project lead, 2026-12-25), axles -> planned in chassis/frame-v1.yaml, 20 ahead of the drawn 5,630, which is all the battery ring allows. Sway run there: gate2/sway-105 c0c007ff. Drilled only after weighing the bare house"}
-  tongue_load:      {value: 1212, unit: kg, min: 1021, max: 1250, shown_min: 1070, shown_max: 1225, owner: chassis, label: CALCULATED, basis: "PROVISIONAL, almost no room to spare: with the house level the scale must show 1,070 to 1,225 kg (2,360 to 2,700 lb), sway study's last check (gate2/sway-105 c0c007ff). 1,212 is 21.4% of 5,670 kg, the heaviest house allowed to drive; at the middle weight of 5,729 it would be 1,225, sim/weight/chosen/balance.py with floor plan 5, frame version 1.1 and the axles at 5,610. True load at most 1,250 kg by a frame that is still unproven. Sway sets no upper share; min is 18% of 5,670"}
+  tongue_load:      {value: 1213, unit: kg, min: 1021, max: 1250, shown_min: 1070, shown_max: 1225, owner: chassis, label: CALCULATED, basis: "PROVISIONAL, almost no room to spare: with the house level the scale must show 1,070 to 1,225 kg (2,360 to 2,700 lb), sway study's last check (gate2/sway-105 c0c007ff). 1,213 is 21.4% of 5,670 kg, the heaviest house allowed to drive; at the middle weight of 5,726 it would be 1,225, sim/weight/chosen/balance.py with floor plan 5, frame version 1.1 and the axles at 5,610. True load at most 1,250 kg by a frame that is still unproven. Sway sets no upper share; min is 18% of 5,670"}
   floor_above_road: {value: 845, unit: mm, owner: chassis, label: CALCULATED, basis: "finished floor: top of the rails 699.5 and a drawn floor of 145; was 837 with 137 (trailer thread, 2026-12-25). Ride height ASSUMED"}
   bath_length:      {value: 1180, unit: mm, owner: water, label: CALCULATED, basis: "clear, at the front, to the bath wall at x 1,180; floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
   bed_length_x:     {value: 2030, unit: mm, owner: industrial_design, label: CALCULATED, basis: "the bed on the raised part, lengthwise; PLAN"}
@@ -205,6 +207,7 @@ garden:
     shoots:         {value: 0.50, unit: m2, owner: crop, label: CALCULATED, basis: "always cooked"}
     vines:          {value: 1.55, unit: m2, owner: crop, label: CALCULATED, basis: "sun wall"}
     roots:          {value: 0.77, unit: m2, owner: crop, label: CALCULATED, basis: "root trays"}
+  lamps_vines:      {value: 400, unit: W, owner: crop, label: CALCULATED, basis: "twenty strips at 28 V over root trays and vines, 20 W each; was six 120 V bars of 420 W together. 28 V because the lower ones hang below the eye rinse; damp test still to come"}
   food:                             # reports/gate-2/plan-5-food.md: floor plan 5 with the shared drying, mean of five cities over a year. "hookup" = at most 12 kWh a day extra, "saver" = at most 4, "own" = none
     hookup:         {value: 343, unit: g/day, owner: crop, label: CALCULATED, basis: "yields ASSUMED; lamps full, the drying's extra power comes on top of the 12 kWh; was 412 for the older plan. 309 in Minneapolis to 369 in Phoenix; its humidity goal is missed in Minneapolis"}
     hookup_inside:  {value: 316, unit: g/day, owner: crop, label: CALCULATED, basis: "as hookup, the drying's power inside the 12 kWh; an independent check is still to come; 299 if the climate units catch only 1.3 L a kWh"}
@@ -227,7 +230,7 @@ mass_budget:
   climate:          {value: 174, unit: kg, owner: climate, label: ASSUMED, basis: "two units 72, ducts, fans and exchanger with the garden's duct and flap 90, gas sensors, gas fans with trays, garden fan, ceiling fans and alarm boxes 12; no separate dryer (DEC-061); sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
   water_system:     {value: 189, unit: kg, owner: water, label: ASSUMED, basis: "tanks, pumps, pipes, filters, heater 181, rear dirty tank moved and spare pump 8; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
   bathroom:         {value: 60, unit: kg, owner: water, label: ASSUMED, basis: "shower, basin, toilet, fan; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
-  garden_doser:     {value: 371, unit: kg, owner: crop, label: CALCULATED, basis: "dosing machine 162.5 empty, its base, side walls and can 47, trays and lamps 101, garden front closed up to the ceiling 48, chemicals run low 12; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
+  garden_doser:     {value: 369, unit: kg, owner: crop, label: CALCULATED, basis: "dosing machine 162.5 empty, its base, side walls and can 47, trays and lamps 98, garden front closed up to the ceiling 48, chemicals run low 12, catch tray under the eye rinse 1; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
   interior:         {value: 408, unit: kg, owner: industrial_design, label: ASSUMED, basis: "furniture 167, table and stools 14, bed 36, kitchen 88, floor covering 23, rear steps with plate and holders 30, fire board and drawers 18, unlisted 20, frame under the power bay 12; the front steps with plate and arms, 41, ride in the truck; sim/weight/chosen/items.yaml with floor plan 5, PROVISIONAL"}
   automation:       {value: 42, unit: kg, owner: software, label: ASSUMED, basis: "controls and network 35, level unit 7; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
   safety:           {value: 65, unit: kg, owner: safety, label: ASSUMED, basis: "linked alarms, bedding, hob cut-off and bed door 39, alarms and extinguishers 25, eye rinse 2; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
@@ -276,5 +279,8 @@ water:
   tank_waste:       {value: 120, unit: L, owner: water, label: ASSUMED, basis: "sized for 12 L/day of flush water, checked by a separate reviewer, DEC-023; was 80. Empty on the road (SAF-05)"}
   tank_catch:       {value: 25, unit: L, owner: water, label: ASSUMED, basis: "water caught from the air, DEC-007"}
   garden_water:     {value: 130, unit: L, owner: crop, label: ASSUMED}
+  garden_full_sun:  {value: 40, unit: L, owner: crop, label: CALCULATED, basis: "full mark of the sun wall's tank with its pump at rest, was 41, reports/gate-3/garden-open-points.md"}
+  garden_full_leaf: {value: 38.9, unit: L, owner: crop, label: CALCULATED, basis: "the same, leaves, was 38.5; holds only while a wired contact fills the tank with its pump at rest"}
+  garden_full_root: {value: 30.5, unit: L, owner: crop, label: CALCULATED, basis: "the same, root tray, was 31.5"}
   nutrient_dump:    {value: 20, unit: L/week, owner: water, label: ASSUMED, basis: "old nutrient water thrown out and replaced, DEC-023"}
   parked_total:     {value: 510, unit: kg, owner: water, label: ASSUMED, basis: "first estimate, used by the towing baseline; no longer fits: the tanks now add up to 595 L when all are full"}
