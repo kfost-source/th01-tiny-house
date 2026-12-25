@@ -49,7 +49,7 @@ These things do not exist yet, so the answer is **stop: nobody can tow or sleep 
 | --- | --- |
 | Gusts of 50 mph (22 m/s), or a storm watch* | Leave early for a solid building. Card 8 |
 | An anchor does not hold | Sleep elsewhere |
-| Forecast low, on battery: under 50 °F (10 °C). On shore power: under 5 °F (-15 °C); room unit only, 23 °F (-5 °C); garden unit only or none, any frost* | Sleep elsewhere |
+| Low, on battery: under 50 °F (10 °C). On shore power: 5 °F (-15 °C); room unit only, 23 °F (-5 °C); garden unit only or none: any frost* | Sleep elsewhere |
 | 86 °F (30 °C) or more | Nobody stays who cannot leave alone, no pet either. Card 3 |
 
 ---
