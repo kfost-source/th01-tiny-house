@@ -1,4 +1,4 @@
-place,outside_power,site,as_before,dead_after_dark_lamps,dark_days_a_year_lamps,dead_after_dark_all_light,dark_days_a_year_all_light,months_with_10_g_or_more,g_aug_to_jan,g_feb_to_jul
+place,outside_power,site,as_before,dead_after_dark_lamps,dark_days_a_year_lamps,dead_after_dark_all_light,dark_days_a_year_all_light,months_with_10_g_or_more_before_deaths,g_aug_to_jan_before_deaths,g_feb_to_jul_before_deaths
 6 panels,none,Denver,81.4,67.4,177.0,67.4,177.0,8,52.5,110.8
 6 panels,none,Minneapolis,34.5,9.7,280.5,9.7,280.5,7,8.0,61.4
 6 panels,none,Seattle,48.8,32.5,249.2,32.5,249.2,5,12.5,85.6
