@@ -7,8 +7,8 @@
 **Answer:**
 
 - **The 1.7 was about right.** Today's design needs **1.7 to 2.1 kWh a day,** depending on how much heat the tank loses, which its maker does not say.
-- **A foam jacket round the heater brings it to about 1.6** (1.5 to 1.9): 2.2 kg, about $60 to $100 (ASSUMED). **This is what I recommend.**
-- **1.3 if you also halve the warm water at the sinks,** 1.2 with slightly shorter showers. Those are habits, so the power balance should not count on them.
+- **A jacket of 75 mm mineral wool round the heater brings it to about 1.6** (1.5 to 1.9): 4.7 kg, about $40 to $80 (ASSUMED). **This is what I recommend. Not foam:** it would burn under the stairs, the way down from the bed.
+- **1.4 if you also halve the warm water at the sinks,** 1.2 with slightly shorter showers. Those are habits, so the power balance should not count on them.
 - **0.9 every day is not reached** by anything that fits.
 - **About 1.1 in saver mode** for low-power days: heat once a day with spare sun. Then there is warm water only from about 13:00 to 17:30. **For germs it is acceptable on paper only under six conditions** ([below](#saver-mode-and-the-germ-rule)).
 - **Drain heat recovery and a heat pump do not pay here:** the showers are too short and the products too large.
@@ -33,7 +33,8 @@
 
 | Way | Saves, kWh a day (alone, against 2.1) | Weight | Price | Space | Frost | Verdict |
 | --- | --- | --- | --- | --- | --- | --- |
-| **50 mm of rigid polyurethane or PIR foam round the heater** | **0.2 to 0.5** | 2.2 kg | $60 to $100, ASSUMED | Box grows to about 630 x 500 x 280 mm | Slows cooling, drain stays free | **Yes** |
+| **75 mm of mineral wool round the heater** | **0.2 to 0.4** | 4.7 kg | $40 to $80, ASSUMED | Box grows to about 680 x 550 x 330 mm | Slows cooling, drain stays free | **Yes, if it stays dry** |
+| 50 mm of PIR foam | 0.2 to 0.5 | 2.2 kg | $60 to $100, ASSUMED | 630 x 500 x 280 mm | The same | **No,** ruled out by the fire study: burns, poisonous smoke, beside the way out |
 | **Half the warm sink water,** hands washed cold, dishes in a bowl | **0.25** | 0 | 0 | 0 | None | **Yes,** a habit, not a part |
 | Showers of 10 L at 39 °C instead of 12 at 40 | 0.12 | 0 | 0 | 0 | None | The owner's choice: half a minute less |
 | **Heating once a day, 11 to 15 h, from spare sun,** with jacket and 6 L at the sinks | 1.0 | 0 | two probes and a timer | 0 | None | **Yes, as saver mode.** Hot valve shut 19 hours a day |
@@ -52,12 +53,12 @@
 | --- | --- | --- |
 | Today, tank loses much | 2.1 | 2.6 |
 | **Jacket** | **1.6** | **2.1** |
-| Jacket and half the warm sink water | 1.3 | 1.7 |
+| Jacket and half the warm sink water | 1.4 | 1.8 |
 | And showers of 10 L at 39 °C | 1.2 | 1.6 |
 | And drain heat | 1.1 | 1.4 |
 | **Saver mode:** jacket, 6 L at the sinks, heated once a day, daily flush | **1.1** | 1.3, and the second shower turns cool |
 
-**How sure is the jacket?** If the heater loses its heat through the foam, the jacketed tank loses about 0.4 to 0.5 kWh a day. If it loses it through ports, element and feet, which no jacket covers, or if soft foam is used, it still loses 0.8 and the whole is 1.9. Only a test tells.
+**How sure is the jacket?** If the heater loses its heat through its walls, the jacketed tank loses about 0.4 to 0.5 kWh a day. If it loses it through ports, element and feet, which no jacket covers, it still loses 0.8 and the whole is 1.9. Only a test tells.
 
 ## Saver mode and the germ rule
 
@@ -90,19 +91,19 @@
 
 ## What the jacket must leave free
 
-- Frost valve, relief valves, both cut-outs, probes and the cover of the element stay **outside the foam** and within reach. The heater's ports lie where the foam would be: **cut-outs round them at top and bottom,** or the valves above move up 60 mm. A tenth of the surface left bare costs about 0.07 kWh a day, inside the range given. The foam must stand more than the 95 °C of the heater's own cut-out; soft polyethylene foam does not.
-- **The water stays dangerous longer.** In a 10 °C space it needs about 14 hours instead of 7 to fall to 49 °C. The frost valve feels the air, not the water, so scalding water may run out under the house later than now. The guard at that outlet ([plumbing](plumbing.md)) becomes more important.
-- **Fire:** this foam burns, and it stands under the stairs, the way down from the bed. It needs a covering that resists fire. Open, a question for the fire work.
-- **A weeping heater would hide under the foam.** Closed-cell foam, a gap at the bottom and a wet sensor under the heater.
+- Frost valve, relief valves, both cut-outs, probes and the cover of the element stay **outside the wool** and within reach. The heater's ports lie where the wool would be: **cut-outs round them at top and bottom,** or the valves above move up 60 mm. A tenth of the surface left bare costs about 0.07 kWh a day, inside the range given. If the heater maker's manual forbids a jacket, there is none; not checked yet.
+- **The water stays dangerous longer.** In a 10 °C space it needs about 13 hours instead of 7 to fall to 49 °C. The frost valve feels the air, not the water, so scalding water may run out under the house later than now. The guard at that outlet ([plumbing](plumbing.md)) becomes more important.
+- **Fire** (judgement of the fire study, no test): stone or glass wool that its maker declares as not burning, a thin foil face, no plastic film, nothing else stored in that space. **A smoke sensor there, linked to the house alarm, and its relay also cuts the heater's circuit.** The heater's 95 °C cut-out works without software, but whether it needs a hand reset has to be read in the manual; ours at 80 °C does.
+- **Wet wool insulates no more and hides a leak:** clear of the floor, a drip tray with a wet sensor below, open to view. Wet wool goes out.
 
 ## A lighter heater, worth a look
 
-The Stiebel SHC 4 weighs 9.0 kg against 15.5 plus 2.2 for heater and jacket, costs [$259](https://www.webstaurantstore.com/stiebel-eltron-234046-shc-4-point-of-use-3-96-gallon-mini-tank-electric-water-heater-1-3-kw/798234046.html) against about $1,200, and loses about 0.49 kWh a day at 65 °C, as little as ours in its jacket. **Three things speak against it today:** it goes only to 60 °C, and the germ rule needs a little more; [its manual](https://pdf.lowes.com/useandcareguides/040232115493_use.pdf) drains it only by tilting, so the frost drain does not work; and it draws 1,300 W instead of 750. Two of the European heaters above go higher, to 82 °C (Stiebel SH 15, 11.1 kg) and about 80 (Clage). **Open: a 120 V version that can be drained from below.** It would save 6 to 8 kg and several hundred dollars.
+The Stiebel SHC 4 weighs 9.0 kg against 15.5 plus 4.7 for heater and jacket, costs [$259](https://www.webstaurantstore.com/stiebel-eltron-234046-shc-4-point-of-use-3-96-gallon-mini-tank-electric-water-heater-1-3-kw/798234046.html) against about $1,200, and loses about 0.49 kWh a day at 65 °C, as little as ours in its jacket. **Three things speak against it today:** it goes only to 60 °C, and the germ rule needs a little more; [its manual](https://pdf.lowes.com/useandcareguides/040232115493_use.pdf) drains it only by tilting, so the frost drain does not work; and it draws 1,300 W instead of 750. Two of the European heaters above go higher, to 82 °C (Stiebel SH 15, 11.1 kg) and about 80 (Clage). **Open: a 120 V version that can be drained from below.** It would save 9 to 11 kg and several hundred dollars.
 
 ## Not shown
 
-The heater's real loss: **a first test costs nothing extra once a heater is there:** heat it, switch it off, read it after 12 hours. 65 °C falls to about 46 °C if the tank loses as much as assumed, to about 54 with the jacket (CALCULATED). Also not shown: room for the larger box under the stairs (for layout), the glue and cover of the jacket near the heater's 95 °C cut-out, a covering against fire, five cold sink visits a day.
+The heater's real loss: **a first test costs nothing extra once a heater is there:** heat it, switch it off, read it after 12 hours. 65 °C falls to about 45 °C if the tank loses as much as assumed, to about 53 with the jacket (CALCULATED). Also not shown: room for the larger box under the stairs (for layout), whether the heater's maker allows a jacket, five cold sink visits a day.
 
-**Reviews.** Two by separate reviewers. The first, 8 points: promises built on habits, sink water left out of saver mode, wrong hours. The second, with the plumbing, 11 points: saver mode had no flush behind the mixer, no germ guard in the design and no warm-weather case; the jacket covered ports and said nothing of fire. All acted on; the last corrections were not reviewed again.
+**Reviews.** Two by separate reviewers. The first, 8 points: promises built on habits, sink water left out of saver mode, wrong hours. The second, with the plumbing, 11 points: saver mode had no flush behind the mixer, no germ guard in the design and no warm-weather case; the jacket covered ports and said nothing of fire. All acted on; the fire study then ruled out the foam. The last corrections were not reviewed again.
 
 **Files:** `water/hotwater/heat_use.py`, `heat_use.json`, `tests/test_hot_water.py`.
