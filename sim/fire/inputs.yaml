@@ -1,0 +1,130 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inputs of sim/fire/escape.py. Metres, seconds, kilograms, kilowatts unless named. Every row: v = base value, r = range of the sensitivity run, label, src.
+# Heights are above the lower floor; the lower floor is 0.837 above the road in both houses (interior/concepts.yaml, envelope.floor).
+# Geometry: branch gate2/interior-short, commit f6f9926 (files interior/short/plan.py, sketch.py, bumper.py, finalists.py) and, for the raised deck and the room height,
+# interior/concepts.yaml, first made on gate2/interior-gooseneck, commit 1ae0749. All drafts, all places ASSUMED there. The older bumper-pull plans of gate1/layout (b5a8aac)
+# and gate1/layout-exits (ae22247) are for another, shorter trailer and give no dimension here.
+road_to_floor: 0.837
+window_frame: 0.06          # lost on each side of a window
+
+houses:
+  gooseneck:
+    name: Shorter gooseneck, 7.4 m, bed over the truck
+    zones: [[4.676, 2.146, 0.0, 2.440], [2.450, 2.146, 1.063, 2.440]]        # length, width, floor, ceiling: lower room, raised bed space
+    bed_zone: 1                                                              # part that a door at the bed would close off
+    mattress_top: 1.263                                                      # box "bed" 1063 to 1263
+    ways:       # sill and top of the clear opening, width, path from the pillow, down: floor or sill to road
+      far bed window:  {sill: 1.45, top: 2.13, width: 0.78, crawl: 1.2, kind: window}
+      sun bed window:  {sill: 1.45, top: 2.13, width: 0.78, crawl: 0.5, kind: window}
+      front door:      {sill: 0.0, top: 2.0, width: 0.70, crawl: 3.2, stairs: 1.6, head: 1.60, kind: door}      # head: bent low on the deck, 0.54 above it; path of stairs along the slope
+      bath window:     {sill: 1.0, top: 2.025, width: 0.52, crawl: 0.5, kind: window}
+      rear window:     {sill: 0.96, top: 1.87, width: 0.77, crawl: 5.5, stairs: 1.6, head: 1.60, kind: window}
+  bumper:
+    name: Bumper-pull, 8.0 m, bed downstairs
+    zones: [[5.596, 2.146, 0.0, 2.440], [2.130, 2.146, 0.0, 2.440]]          # behind and ahead of the bed wall at x 2100 to 2130
+    bed_zone: 1
+    mattress_top: 0.600
+    ways:
+      far bed window:  {sill: 0.96, top: 1.64, width: 0.78, crawl: 1.2, kind: window}
+      sun bed window:  {sill: 0.96, top: 1.64, width: 0.78, crawl: 0.5, kind: window}
+      front door:      {sill: 0.0, top: 2.0, width: 0.70, crawl: 3.5, head: 0.50, kind: door}
+      bath window:     {sill: 1.0, top: 2.025, width: 0.52, crawl: 0.5, kind: window}
+      bench window:    {sill: 0.76, top: 1.84, width: 0.516, crawl: 6.5, kind: window}
+# Not listed there: front door 2.0 high and 0.70 clear, ASSUMED. Crawling distances CALCULATED from the plans by hand.
+
+# Ways out that each fire takes. A way counts as lost if the fire lies within 1.0 m of it or of the path to it, or under the path (ASSUMED rule, no heat sum behind it).
+fires:
+  kitchen:     {height: 0.90, growth: medium, words: "cooking oil, then the cupboards"}
+  battery box: {height: 0.05, growth: medium, words: "gas and flame come up through the floor"}
+  power bay:   {height: 1.34, growth: medium, words: "the bay's lining fails into the room"}
+  bed:         {height: mattress_top, growth: fast, words: "foam mattress and bedding"}
+  entrance:    {height: 0.05, growth: medium, words: "shoes, coats, a charging tool"}
+  diesel:      {height: 0.05, growth: medium, words: "backup heater, its tank or the cans"}
+lost:      # house: fire: {place: [ways lost], why}
+  gooseneck:
+    kitchen:     {bed: [front door, rear window], bath: [front door], why: "hob 0.26 to 0.40 m from the door's edge; the lane to the rear passes it"}
+    battery box: {bed: [front door, rear window], bath: [front door], why: "box 0.08 m from the door, partly under the lane"}
+    power bay:   {bed: [front door, rear window], bath: [front door], why: "bay 0.86 m from the door; its outside hatch 0.92 m"}
+    bed:         {bed: [far bed window, sun bed window], bath: [], why: "both windows within 1 m of the mattress; by our 1 m rule the way past the bed (0.6 m wide) is lost too, so what is left counts only while the fire is small"}
+    entrance:    {bed: [front door, rear window], bath: [front door], why: "fire at the foot of the stairs"}
+    diesel:      {bed: [rear window], bath: [], why: "heater under the floor 0.18 m from the rear wall, fuel cans 1.2 m round the corner"}
+  bumper:
+    kitchen:     {bed: [front door, bench window], bath: [front door], why: "hob cupboard 0.18 m from the door's edge"}
+    battery box: {bed: [front door, bench window], bath: [front door], why: "box 0.025 m behind the door"}
+    power bay:   {bed: [front door, bench window], bath: [front door], why: "bay 0.78 m from the door"}
+    bed:         {bed: [far bed window, sun bed window], bath: [], why: "both windows within 1 m of the mattress; by our 1 m rule the way past the bed (0.6 m wide) is lost too, so what is left counts only while the fire is small"}
+    entrance:    {bed: [front door, bench window], bath: [front door], why: "fire at the door"}
+    diesel:      {bed: [bench window], bath: [], why: "heater 0.04 m beside the bench window, cans about 0.5 m from it"}
+can_use:     {bed: [far bed window, sun bed window, front door, rear window, bench window], bath: [bath window, front door]}
+
+growth:      # kW/s2, 1055 kW after 600, 300, 150, 75 s. SOURCED S1
+  slow: 0.00293
+  medium: 0.01172
+  fast: 0.0469
+  ultrafast: 0.1876
+
+model:
+  plume:         {v: 0.076, label: SOURCED, src: S2}                             # kg/s = v Q^(1/3) z^(5/3)
+  heat_loss:     {v: 0.75, r: [0.6, 0.9], label: SOURCED range, src: S3}         # share of the heat that walls and radiation take
+  free_volume:   {v: 0.80, r: [0.65, 1.0], label: ASSUMED}                       # rest is furniture
+  heat_of_combustion: {v: 24000, label: SOURCED, src: S4}                        # kJ/kg, foam mattress with bedding
+  soot_yield:    {v: 0.038, r: [0.01, 0.10], label: SOURCED value and ASSUMED range, src: S4 S5}
+  co_yield:      {v: 0.018, choked: 0.20, label: SOURCED, src: S4 S6}            # kg/kg with enough air, and starved
+  o2_heat:       {v: 13100, label: SOURCED, src: S18}         # kJ per kg of oxygen
+  o2_limit:      {v: 0.12, full: 0.15, label: ASSUMED}                           # volume share: fire dead, fire unhindered. CO yield climbs over 0.17 to 0.12
+  extinction:    {v: 7580, label: SOURCED, src: S7}                              # m2/kg, 37,000 ft2/lb
+  sight_constant: {v: 3, label: SOURCED, src: S7}                                # reflecting things
+  opening_flow:  {v: 0.68, label: ASSUMED}
+  house_leak:    {v: 0.02, label: ASSUMED}                                       # m2, cracks of the whole house, only for the door sum
+
+limits: {temperature_c: 60, co_ppm: 1400, sight_m: 3, heat_from_above_c: 185}    # first three SAF-10. The fourth is ours: 2.5 kW/m2 on the skin, ASSUMED, counted apart
+
+escape:
+  alarm_extinction: {v: 0.0523, label: SOURCED, src: S8}                         # 1/m, 5.1 % per m, mean sensitivity of the tested alarms
+  alarm_lag:     {v: 20, r: [10, 80], label: ASSUMED}                            # s, smoke has to enter the alarm; linked alarm at the bed. Range set against S9
+  wake:          {v: 15, r: [5, 60], label: ASSUMED}                             # S10: median 1 to 2 s to wake, 9 to 12 to leave the room, in adults who knew the test
+  rouse_partner: {v: 5, label: ASSUMED}
+  crawl_speed:   {v: 0.5, r: [0.46, 0.87], label: SOURCED, src: S11}
+  stair_speed:   {v: 0.4, label: ASSUMED}                                        # bent low; S11 has 0.58 to 0.96 upright
+  open_way:      {v: 10, label: requirement SYS-011}
+  put_ladder_out: {v: 5, label: ASSUMED}
+  climb_through: {v: 10, r: [5, 30], label: ASSUMED}                             # no measured time found; S12 has a 30 s goal for leaving a room by a window, a judgement
+  ladder_speed:  {v: 0.3, r: [0.15, 0.5], label: ASSUMED}
+  door_step:     {v: 3, label: ASSUMED}
+  helped:        {climb: 3, ladder: 2, label: ASSUMED}                           # times longer for the person who is helped
+  bath_react:    {v: 5, label: ASSUMED}                                          # awake, alone
+rule: {times: 3, least: 180}                                                     # SAF-10
+
+benchmark:      # NIST tests in a full-size manufactured home, SOURCED S9: average seconds to alarm (ion) and from alarm to the limit
+  area: 84.7
+  height: 2.4                 # ASSUMED, the source hints at it
+  head: 1.5
+  bedroom: [61, 93]
+  living room: [73, 142]
+  limits: {temperature_c: 88, extinction: 0.576}      # optical density 0.25 per m
+
+battery:        # one pack of the house: 5.12 kWh, 16 cells, six packs (electronics/power/system.yaml)
+  pack_kwh: 5.12
+  test_gas_l: {CH4: 43.8, C2H4: 17.5, C2H6: 16.1, C3H6: 36.4, C3H8: 12.2, HF: 46.2, NO: 72.1, CO: 23.4, CO2: 95.5, H2: 224, CH3OH: 6.2}      # S13: module of the same type and size, 8 of 16 cells failed
+  median_l_per_kwh: {air: 126, inert: 368}      # S14
+  co_share: 0.12                                # S14
+
+sources:
+  S1: "NIST SP 899 (FASTLite), 1996: 1055 kW in 600, 300, 150, 75 s. https://www.govinfo.gov/content/pkg/GOVPUB-C13-ab3d874f1391e5e4d06e4c6a004070a0/pdf/GOVPUB-C13-ab3d874f1391e5e4d06e4c6a004070a0.pdf"
+  S2: "Teaching text on smoke filling, eq. 4.21 (Zukoski plume) and 8.49 to 8.52. https://community.ptc.com/sejnu66972/attachments/sejnu66972/PTCMathcad/76134/1/Conservation%20equations%20and%20smoke%20filling.pdf"
+  S3: "ASET-B, NBSIR 85-3144, p. 16: 0.6 to 0.9. https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir85-3144.pdf"
+  S4: "NIST test044, foam mattress without fire barrier: 7,148 kW after 7.9 min, 24.0 MJ/kg, CO 0.018, soot 0.038. https://www.nist.gov/el/fcd/design-fires-residential-and-office-items/test044 With barrier 4,563 kW after 12.7 min: https://www.nist.gov/node/1878926"
+  S5: "Discussion quoting the SFPE handbook, foam soot yields from under 0.01 to 0.227. https://groups.google.com/g/fds-smv/c/uXPqXeik1YM"
+  S6: "CO from flexible foam 0.013 to 0.015 with air, 0.10 to 0.25 starved. https://link.springer.com/10.1186/s40038-016-0012-3"
+  S7: "Smoke constants in a maker's manual. https://help.autodesk.com/cloudhelp/2023/ENU/SimCFD-UsersGuide/files/GUID-6979E39B-3DAE-40B4-9B72-9F7891FD596E.htm"
+  S8: "NIST TN 1455, summary. https://www.nist.gov/document/execsummaryfromnisttn1455-1feb2008pdf"
+  S9: "NIST home smoke alarm tests, tables 23 and 27. https://corpora.tika.apache.org/base/docs/govdocs1/293/293295.pdf Single tests: https://www.nist.gov/node/435926"
+  S10: "150 adults, four alarm sounds. https://link.springer.com/10.1186/s40621-020-00279-6"
+  S11: "Postures in low visibility. https://pmc.ncbi.nlm.nih.gov/articles/PMC10935319/"
+  S12: "HUD, egress of mobile homes. https://www.huduser.gov/portal/sites/default/files/pdf/Evaluation-of-the-Egress-Provisions-of-the-HUD-Mobile-Home-Construction.pdf"
+  S13: "UL 9540A module test, 48 V 100 Ah LFP. https://cdn.shopify.com/s/files/1/0510/6148/9855/files/SK48V100_-230300277SHA-001_tr.pdf"
+  S14: "Review of battery gas. https://eprints.whiterose.ac.uk/id/eprint/227052/8/1-s2.0-S2352152X24008739-main.pdf"
+  S15: "NIST TN 2133, pan of 338 g oil: 111 kW. https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2133.pdf"
+  S16: "NIST TN 1465, bedclothes on one better mattress design, queen: 508 to 525 kW, king 794 to 800 kW after about 406 s. https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote1465.pdf"
+  S17: "16 CFR 1633.3: 200 kW at most, 15 MJ in 10 min. https://www.law.cornell.edu/cfr/text/16/1633.3"
+  S18: "CFAST guide, NIST SP 1026: 13.1 MJ per kg of oxygen. https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication1026r2009.pdf"
