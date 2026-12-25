@@ -4,6 +4,8 @@
 
 **Answer:** set a limit instead of carrying a second burner. **Nobody sleeps in the house when the forecast low is under -20 °C, also not on shore power.** That costs roughly 12 nights a year in Minneapolis, 1 in Denver, none in Seattle, Phoenix or Atlanta. Down to -20 °C the climate units are the second source.
 
+**Nobody sleeps while the diesel heater runs, until its gas test has passed** (DEC-017, 2026-12-25). So the two climate units carry every night, and when both fail in frost people get up and leave.
+
 **The exception for shore power is withdrawn (2026-12-25).** No heater may stand in the bed space, because nothing there may start a fire. All a 30 A connection carries is 2.25 kW. On the old house that holds the rooms at 18 °C down to -30 °C, but the gooseneck house with its raised bed loses about a fifth to a quarter more. **At -25 °C it needs 2.2 to 2.4 kW, so there is no margin left,** and one dead heater or a lost connection leaves only the diesel heater. The table is our own sum; a reviewer's holds 18 °C in the rooms at -25 °C, just:
 
 | Outside, 2.25 kW in the rooms, shell 15% leakier | Rooms | Bed, door open | Bed, curtain and bed fan | Bed, curtain, fan off | Bed, door shut, bed fan on | Bed, door shut, fan off |

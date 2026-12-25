@@ -12,6 +12,7 @@
 - **Two stops:** at the heater's control, and a guarded switch outdoors beside the entrance door that cuts the fuel pump by wire. The fan runs on for 240 seconds.
 - **Three gas alarms:** a listed carbon monoxide alarm at the bed and one in the living room, each with its own battery, and a low-level meter at the bed. Any of them stops the heater. Only a person can start it again, at the heater, with the meter below 9 ppm.
 - **After a plain flame failure** it starts once more after 10 minutes, then it stays off, with a message. The maker's [workshop manual](https://www.butlertechnik.com/downloads/cms/7383/webasto-air-top-evo-40-air-heater-workshop-repair-manual.pdf) says that every start tries twice, and that 9 failed starts or 3 counted flame losses lock the heater for good. It says nothing we found about unburnt fuel.
+- **Nobody sleeps while it runs, until its gas test has passed** (DEC-017).
 - **Exhaust:** the side away from the entrance door, away from the bed, at least 3 m from every way out. Open for the shorter gooseneck, see DEC-017.
 - **When to leave:** the table in second-heat.md replaces "after a day" below.
 
