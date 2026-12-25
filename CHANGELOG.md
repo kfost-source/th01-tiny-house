@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Solar panels hinged to the house (`reports/gate-2/panels-hinged.md`): five ways compared; four swing-over panels are the design to draw, nothing adopted. No shared number changed.
 - The eight loose panels (`reports/gate-2/loose-panels.md`): what one and two failures do to a person, what notices a cut lead, lighter panels, how dry is dry. Proposed: not connected at all with today's wiring. No shared number changed.
 - Ground panels carried on the parked house (`reports/gate-2/panels-on-the-house.md`, DEC-039): awnings, wings and sliding trays compared; none is worth its weight. Six panels fixed on the roof, all eight loose ones stay aboard for dry sites. Hours the trays must stay in, from typical-year wind. A check for when grass is dry again. No shared number changed.
 - Ground panels on wet grass (`reports/gate-2/ground-panel-safety.md`, DEC-037 proposed): six ways compared, none good enough yet. Direction: 24 V panels on their own leads with isolated converters at the house. No shared number changed.

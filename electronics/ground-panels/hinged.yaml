@@ -1,0 +1,29 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Panels hinged to the house. S = read in a plan or source named in reports/gate-2/panels-hinged.md, A = ASSUMED. Panel, body, wind and weather come from on_house.yaml and tray.yaml.
+places:      # S  roof plan of gate2/interior-short, six panels. x is the middle; side: which roof edge the leaf folds over
+  sun1: {x: -1.549, side: sun}
+  sun2: {x: 0.515, side: sun}
+  far1: {x: -1.549, side: far}
+  far2: {x: 0.515, side: far}
+  far3: {x: 2.579, side: far}
+  rear: {x: 4.256, side: rear}
+stack_mm: {panel: 2.5, board: [10, 20], hinge_and_gap: [10, 25]}    # A but the first; a leaf folded against a wall
+width_mm: {body: 2420, limit: 2438}                                  # S  DEC-004
+leaf_kg: {hinge: 2.0, arms: 3.3, drive: 5.0, latches: 1.2, cable_in_metal_hose: 1.0, brackets: 2.5, small: 5.0, shutdown: 0.49}   # A but the last S; small: second catch, crank, share of sensor and back-up supply, guards, seals, the same 20 kg in all for four as the two trays get
+unsure: [0.8, 1.6]           # A  low and high on the gear
+second_leaf_gear: 1.8        # A  gear of a double leaf against a single one, on each of its two panels
+arm: {n: 3, down: 0.25, share: 0.625}   # A  arms that press on the wall top, this far under the hinge, when the leaf is out; middle one of three, as in tray.yaml
+upright: 2.0                 # A  push factor on a leaf that stands upright at the roof edge while it turns
+label_share: 0.75            # A  electricity against the label, all losses
+slope: [0, 20, 30]           # degrees the sun-side leaves may hang down
+frame_kg: {bare: [20, 35, 60]}          # A  rigid earthed ground frame for four
+swing:       # A  leaf carried across level on two pairs of equal arms, one pair at each end; the leaf stays face up
+  low_deg: 25                # the arms never lie flatter than this, or they would lose their hold
+  foot: 0.30                 # m between the two feet of a pair, across the house
+versions:    # leaves single, double: these places carry a second leaf that unfolds from the first
+  R6: {name: "six fixed, no leaves", leaves: [], double: []}
+  L4: {name: "four leaves, clear of the bed windows", leaves: [sun2, far2, far3, rear], double: []}
+  W4: {name: "four swing-over panels, level all the way", leaves: [sun2, far2, far3, rear], double: [], swing: true}
+  W6: {name: "six swing-over panels", leaves: [sun1, sun2, far1, far2, far3, rear], double: [], swing: true}
+  L6: {name: "six leaves", leaves: [sun1, sun2, far1, far2, far3, rear], double: []}
+  L8: {name: "six places, two of them double", leaves: [sun1, sun2, far1, far2, far3, rear], double: [far2, far3]}

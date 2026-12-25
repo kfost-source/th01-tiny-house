@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Solar panels hinged to the house (2026-12-25)
+
+- **Result: six fixed panels stay the plan.** Best design to draw: W4, four panels that swing over the roof edge on arms, level, face up; ten work when out, six when in. +56 to 64% power a year over six fixed (+46% Minneapolis), about 137 kg (121 to 185), so 3 kg less than the 140 kg loose set (19 less to 45 more). Fallback: the sliding trays T4r. Six or eight extra: not advised.
+- **Does not make the house self-powered.**
+- **Out:** panels folded on a side wall (too wide), end walls (no room), ground frame (a broken panel is in reach).
+- **Unproven:** room for arms and feet, road and storm loads, catch, folding with nobody home, two-pole earth-fault cut-off. W4 was drawn up after the review (12 findings) and is itself not reviewed. Nothing tested.
+- **Next:** layout draws one roof-edge section; the roof mounts thread sizes arms and locks; electrical runs W4's hours.
+- **Files:** `reports/gate-2/panels-hinged.md`, `electronics/ground-panels/hinged.py`, `tests/test_hinged.py`.
+
 ## The eight loose panels: cut lead, lighter panels, dry ground (2026-12-25)
 
 - **Not solved. Proposed stricter rule: no loose panels connected anywhere outdoors with today's wiring, wet or dry.** A hand on a damaged lead and one on the house closes the circuit without any soil (244 mA). Dry grass still lets about 61 mA through a barefoot person. Not adopted yet.
