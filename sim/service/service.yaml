@@ -1,0 +1,80 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# VT-19 and VT-20 on paper. Every minute is ASSUMED unless a line says otherwise: nobody has done any of it. [low, likely, high]. Read by service.py.
+# jobs: hands-on minutes for one person who has done it before, tools fetched and put away. a year = how often (ASSUMED, or from the handbook's routines).
+# gap: fail = the present plans do not allow it; undrawn = the place or part is not drawn, so nobody can say; empty = fits on paper.
+limit_job: 10
+limit_setup: 20
+common_tools: "screwdrivers, spanners, pliers, torch, bucket, gauge, torque wrench, a two-step stool"
+jobs:
+  - {id: J01, name: "Look at jacks, straps and level, tighten", a_year: 52, access: "Walk round the house", minutes: [3, 5, 9]}
+  - {id: J02, name: "Wipe wet corners: garden glass, behind the bed, wheel covers", a_year: 52, access: "Bed base lifts, cupboard backs open", minutes: [4, 7, 12], gap: undrawn, why: "Furniture is not drawn, so nobody knows whether a hand reaches the corners behind it", fix: "Removable backs, 20 mm gaps, no fixed box over a wheel cover"}
+  - {id: J03, name: "Change 20 L of old plant water", a_year: 52, access: "Garden tanks at the floor, drain to a tank", minutes: [5, 8, 14], gap: undrawn, why: "No drain point is drawn on the garden tanks", fix: "One valve to the waste side, with an open drop"}
+  - {id: J04, name: "Rinse the three garden filters", a_year: 52, access: "Front of the garden, below the lowest shelf", minutes: [5, 9, 15], gap: undrawn, why: "Filters have no place yet", fix: "All three side by side at the front, with a shut-off each side and a tray"}
+  - {id: J05, name: "Empty waste and grey tank", a_year: 45, access: "Outside, kneeling, hose at the tank valve", minutes: [8, 13, 20], why: "Two tanks, one hose, and the rinse take longer than 10 minutes", fix: "One hose connection for both tanks and a built-in rinse, about 9 minutes"}
+  - {id: J06, name: "Clear hair and dirt from shower and sink drains", a_year: 26, access: "From above, no tools", minutes: [2, 4, 8]}
+  - {id: J07, name: "Refill diesel, heater off and cold", a_year: 25, access: "Outside at the tank, 10 L can at waist height", minutes: [3, 6, 10], gap: undrawn, differs: "Gooseneck: the box hangs 1.0 m above the road. Bumper-pull: the fuel box has no place yet", why: "The box is not drawn on either trailer", fix: "Filler at waist height, at least 1 m from every way out"}
+  - {id: J08, name: "Press the test button of every alarm and ground-fault breaker", a_year: 17, access: "From the floor with a stick; breakers at eye level", minutes: [3, 6, 11], gap: undrawn, why: "Alarm places and the number of breakers are not final", fix: "Linked alarms with one test button within reach, plus one at each sleeper's place"}
+  - {id: J09, name: "Trial run of the backup heater", a_year: 12, access: "Switch inside, look at the exhaust outside", minutes: [3, 5, 8]}
+  - {id: J10, name: "Grease filter of the hood and air filter of the room unit", a_year: 12, access: "Two-step stool, 500 mm free in front", minutes: [5, 8, 13]}
+  - {id: J11, name: "Air filter of the garden unit", a_year: 12, access: "Over the plants, on a stool", minutes: [6, 12, 20], gap: fail, why: "Full-grown vines stand 620 mm behind the glass; a short person reaches that far back only to about 1,400 mm (interior.md)", fix: "Pull-out filter at the front or the end of the unit"}
+  - {id: J12, name: "Fill plant food, pH down and pH up", a_year: 12, access: "Locked bay door, spill tray, water for the eyes near by", minutes: [7, 11, 18], gap: fail, differs: "Shorter gooseneck: the table must be put away first, the machine is 5 mm from it. Bumper-pull: the way in front is not drawn", why: "Goggles, table and tray take the time. The rinse water for the eyes is on paper only", fix: "Bottles that change whole, no pouring; table with a quick release"}
+  - {id: J13, name: "Dosing machine: calibrate, safety test, clean", a_year: 12, access: "Front of the machine, empty waste tank", minutes: [180, 240, 300], gap: fail, why: "The machine's own routine takes about half a day. The design is used unchanged", fix: "None in this house. Say so to the owner: the 10 minutes cannot hold for this job"}
+  - {id: J14, name: "Tyre pressure and wheel nuts", a_year: 10, access: "Kneeling at four wheels, torque wrench", minutes: [6, 10, 16], why: "Just at the limit; four wheels take the time", fix: "Pressure and hub sensors leave only the nuts to do, about 7 minutes"}
+  - {id: J15, name: "Filters of the fresh-air exchanger", a_year: 6, access: "Hatch of the exchanger, no tools", minutes: [3, 6, 12], gap: undrawn, why: "The exchanger has no drawn place in either house", fix: "Hatch toward the aisle, below 2.0 m"}
+  - {id: J16, name: "Mushroom boxes: change the filter", a_year: 6, access: "Mask on, boxes empty or shut", minutes: [6, 10, 16], gap: undrawn, differs: "Shorter gooseneck: the third box is under the power bay, reached on the knees. Bumper-pull: not drawn", why: "The third box's suction is not designed", fix: "One filter for all boxes, outside, changed from outdoors"}
+  - {id: J17, name: "Drain all water before frost", a_year: 5, access: "One lever inside, one drain outside", minutes: [6, 11, 20], gap: undrawn, why: "The single lever is planned, not drawn; the tank alone takes 3 to 5 minutes (M-52)", fix: "One lever, every pipe sloped, larger tank drain"}
+  - {id: J18, name: "Pump strainer and water filter", a_year: 4, access: "Shut-off valves both sides, bowl over a tray", minutes: [5, 8, 14], gap: undrawn, why: "The pump has no drawn place", fix: "Pump and filters behind one hatch, 600 mm of free space in front"}
+  - {id: J19, name: "Clear the water drains of both climate units", a_year: 4, access: "Trough under each unit, 500 mm free in front", minutes: [5, 9, 16], gap: undrawn, why: "The 3 m trough under each unit has no way to be cleaned yet", fix: "Trough that lifts out in two pieces"}
+  - {id: J20, name: "Clean the roof panels", a_year: 4, access: "From the ground with a long brush, never from the roof", minutes: [12, 25, 45], gap: fail, why: "The roof is about 4 m up and nobody may climb it without a harness", fix: "A brush on a 4 m pole, from the ground, still about 20 minutes. Rain does most of it"}
+rare:       # not among the twenty, but they stop the house: [job, what happens on the present plans]
+  - ["Blown fuse or tripped main switch in the power bay", "Fail. Two people, all power off, a platform that does not travel with the house, and an electrician. Hours to days. The other half of the house keeps running"]
+  - ["Inverter, 19 kg", "Fail. The same, plus a lifting aid"]
+  - ["Water pump", "Spare on the shelf and two quick couplings: about 15 minutes, once it has a drawn place"]
+  - ["Water heater", "Gooseneck: under lift-up stair treads, so nobody can use the stairs meanwhile. Bumper-pull: no drawn place. About an hour, plus cooling down"]
+  - ["Battery pack, 46 kg", "Fail. From under the house, professional only"]
+  - ["Dosing machine out of the house", "The stair-wall end comes off in the gooseneck, 10 mm to spare on each side. Bumper-pull: way out never checked"]
+setup:      # stage: enter = before anyone goes in for longer than the check; evening = before sleeping; later = next day or when wanted. rule: what asks for it
+  - {id: S00, stage: enter, name: "Forecast and wind. Without anchors only by day, on dry level ground, under 15 m/s, with somebody near. Otherwise anchors first", gooseneck: [1, 2, 4], bumper: [1, 2, 4], rule: "SAF-17, M-45"}
+  - {id: S01, stage: enter, name: "Truck off, look at ground and slope, chocks in", gooseneck: [1, 2, 4], bumper: [1, 2, 4], rule: "SYS-002, SAF-27"}
+  - {id: S02, stage: enter, name: "Level from side to side", gooseneck: [2, 4, 8], bumper: [2, 4, 8], rule: "SYS-002"}
+  - {id: S03, stage: enter, name: "Front legs or tongue jack down, unhitch, level lengthwise", gooseneck: [4, 6, 11], bumper: [3, 5, 9], rule: "SAF-16"}
+  - {id: S04, stage: enter, name: "Rear legs, or four corner jacks", gooseneck: [2, 3, 6], bumper: [4, 6, 11], rule: "SAF-16"}
+  - {id: S05, stage: enter, name: "Steps and handrail", gooseneck: [0.5, 1, 2], bumper: [0.5, 1, 2], rule: "SAF-36"}
+  - {id: S06, stage: enter, name: "Open every way out, fix the ladders", gooseneck: [3, 5, 9], bumper: [2, 4, 8], rule: "SAF-40"}
+  - {id: S07, stage: enter, name: "Exhaust, air intakes and vent clear", gooseneck: [0.5, 1, 2], bumper: [0.5, 1, 2], rule: "SAF-14, SAF-23"}
+  - {id: S08, stage: enter, name: "Knob to Arrival, test buttons of alarms and breakers", gooseneck: [3, 6, 11], bumper: [3, 6, 11], rule: "SAF-41"}
+  - {id: S09, stage: evening, name: "Hose on, tank filling (runs 17 to 20 minutes by itself), hose off", gooseneck: [2, 4, 7], bumper: [2, 4, 7], rule: "SAF-11"}
+  - {id: S10, stage: evening, name: "Two-minute leak test, look under the sinks, air out of the taps", gooseneck: [3, 5, 9], bumper: [3, 5, 9], rule: "SYS-009"}
+  - {id: S11, stage: evening, name: "Everyday anchors, six, each pull-tested", gooseneck: [60, 120, 180], bumper: [60, 120, 180], rule: "SAF-17: every night"}
+  - {id: S12, stage: evening, name: "Shore power: test the post, plug in, if there is one", gooseneck: [1, 3, 5], bumper: [1, 3, 5], rule: "SAF-09"}
+  - {id: S13, stage: evening, name: "Unlatch, put up table, curtain gap, 12 L of sealed water in", gooseneck: [4, 7, 12], bumper: [3, 5, 9], rule: "M-42"}
+  - {id: S14, stage: evening, name: "Phone check, plan for heat or cold, read the cards aloud", gooseneck: [3, 5, 8], bumper: [3, 5, 8], rule: "SAF-43"}
+  - {id: S15, stage: later, name: "Eight ground panels: unstrap, carry, set, hold down, plug, switch on", gooseneck: [14, 24, 40], bumper: [14, 24, 40], rule: "SAF-09; the hold-down is not designed"}
+  - {id: S16, stage: later, name: "Garden water, dosing machine out of parking", gooseneck: [3, 6, 12], bumper: [3, 6, 12], rule: "ICD-01"}
+  - {id: S17, stage: later, name: "Outside screens, if hot and sunny", gooseneck: [2, 5, 9], bumper: [2, 5, 9], rule: "SAF-21"}
+setup_fixes:   # [step, new minutes, what it takes]. weight is what we would have to carry, all ASSUMED
+  - {step: S02, to: [1, 2, 4], what: "Two levelling ramps and a level at the front corner, driven onto before the truck stops", kg: 6}
+  - {step: S04, to: [1, 2, 4], what: "Corner jacks turned by a cordless driver", kg: 3}
+  - {step: S06, to: [1, 2, 4], what: "Ladders that stay fixed in a box under each window, screens that open with the window", kg: 2}
+  - {step: S08, to: [1, 2, 4], what: "Linked alarms with one test button; ground-fault breakers once a month, not at every stop", kg: 0}
+  - {step: S11, to: [18, 35, 70], what: "Anchors screwed in with a strong cordless driver. One person, about 6 minutes each. Must be tried in real ground", kg: 6}
+  - {step: S15, to: [9, 15, 26], what: "Panels in four hinged pairs with one lead a pair and weights or pins that are designed", kg: 4}
+pack:       # stage: before = the day before; go = on the day
+  - {id: K01, stage: before, name: "Empty the waste and grey tanks", gooseneck: [8, 13, 20], bumper: [8, 13, 20], rule: "SAF-05"}
+  - {id: K02, stage: before, name: "Store loose things by the loading plan", gooseneck: [10, 20, 40], bumper: [10, 20, 40], rule: "SAF-38"}
+  - {id: K03, stage: before, name: "Dosing machine emptied, parked, bottles locked, tray dry", gooseneck: [8, 15, 30], bumper: [8, 15, 30], rule: "SAF-15"}
+  - {id: K04, stage: before, name: "Ground panels: switch off, unplug, stow, strap", gooseneck: [10, 18, 30], bumper: [10, 18, 30], rule: "SAF-09"}
+  - {id: K05, stage: before, name: "Garden glass sealed, water down to 25 L", gooseneck: [6, 12, 20], bumper: [6, 12, 20], rule: "garden study"}
+  - {id: K06, stage: go, name: "Heater off, knob to Travel, water heater and pipes drained, 30 L left", gooseneck: [5, 9, 15], bumper: [5, 9, 15], rule: "handbook 2"}
+  - {id: K07, stage: go, name: "Every latch, window, vent and skylight shut, table and seats strapped", gooseneck: [5, 9, 16], bumper: [4, 7, 13], rule: "SAF-05"}
+  - {id: K08, stage: go, name: "Shore lead, hoses, ladders, steps and screens in", gooseneck: [6, 10, 18], bumper: [6, 10, 18], rule: "SAF-05"}
+  - {id: K09, stage: go, name: "Couple, second latch, pull test, chains, breakaway cable, lead", gooseneck: [6, 10, 20], bumper: [7, 13, 25], rule: "SAF-28, SAF-32"}
+  - {id: K10, stage: go, name: "Straps open, six anchors out, stowed", gooseneck: [20, 40, 70], bumper: [20, 40, 70], rule: "SAF-05, SAF-17"}
+  - {id: K11, stage: go, name: "Legs or jacks up, chocks out", gooseneck: [2, 4, 7], bumper: [4, 6, 10], rule: "SAF-05"}
+  - {id: K12, stage: go, name: "Tyre pressure and wheel nuts", gooseneck: [6, 10, 16], bumper: [6, 10, 16], rule: "SAF-31"}
+  - {id: K13, stage: go, name: "Lights and brakes tried alone", gooseneck: [3, 6, 12], bumper: [3, 6, 12], rule: "SAF-23; one person needs a phone camera or a wall behind the house"}
+  - {id: K14, stage: go, name: "Weight and hitch load shown and written down", gooseneck: [2, 4, 5], bumper: [2, 4, 5], rule: "SAF-38"}
+  - {id: K15, stage: go, name: "Last walk round, nobody inside", gooseneck: [2, 3, 5], bumper: [2, 3, 5], rule: "SAF-28"}
+pack_fixes:
+  - {step: K10, to: [8, 15, 30], what: "The same cordless driver", kg: 0}
+  - {step: K07, to: [2, 4, 8], what: "One bar that locks all drawers of a cupboard, and a lamp for each window and hatch still open", kg: 3}

@@ -8,7 +8,7 @@
 
 1. **The owner confirms the license table** in `LICENSES/README.md`. The table itself asks for this before the first tagged release, and it is hard to change once others contribute.
 2. **The trailer choice.** Without it there is no house to show: no floor plan, frame or CAD that belong together. *Way round:* release now as "studies and two candidate houses", and say so in the title. I advise waiting, because old and new figures side by side invite mistakes.
-3. **Merge the finished branches.** Nine branches hold work that `main` lacks, among them sway, controls, frame and weight. Without them the release would be kinder to the design than our own newest results are.
+3. **Merge the finished branches.** Several branches hold work that `main` lacks, among them sway, controls, frame and weight. Without them the release would be kinder to the design than our own newest results are.
 
 ## What a release must contain, and what we have
 
@@ -18,7 +18,7 @@
 | STEP files | Loose parts, joints, old frame, old layout | A house. Mark or leave out the old bumper-pull files |
 | PDF drawings | **None** | General arrangement, sections, one-line and pipe diagram as PDF |
 | Parts list | `bom/`, 33 of 44 lines with a price, about 26,600 dollars | The open lines; license and source of each |
-| Build guide | None, a build plan is being written | For Concept: one page that says why nobody should build yet, and what is known |
+| Build guide | Draft in `docs/build-guide/`, build plan in `manufacturing/`, both marked not for building | A house to describe; for Concept the draft may go along with that warning on top |
 | Test results | [Virtual tests](virtual-tests.md), [physical tests](physical-tests.md) | Repeat on the release version |
 | Change log | `CHANGELOG.md`, all under "Unreleased" | Cut to a readable 0.1 section |
 | Known problems | Spread over status, hazards, risk register | **One page**, worst first, copied into the release text |

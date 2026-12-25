@@ -2,20 +2,20 @@
 
 2026-12-25. Brief 6.5. **Nothing here has been started, bought or booked, and nobody was contacted.** Costs are for testing only, not for the house, its parts or travel. They are rough: most are ASSUMED, and the SOURCED ones are list prices from the web, not offers. A separate reviewer found the first order of these tests too dangerous; it was changed, and not reviewed again.
 
-**Result: 31 tests in six stages.** The ten bench tests can start before the trailer is chosen, as soon as the owner agrees to spend money; PT-06 has to be repeated on the chosen plan. **The first purchase to make is the grow trial (PT-01):** it takes 9 weeks for its first stage and 18 for both, longer than any other bench test, and every food number rests on it. The plan advises stage 1 first, about 1,570 dollars.
+**Result: 34 tests in six stages.** Twelve of the 13 bench tests can start before the trailer is chosen, as soon as the owner agrees to spend money. PT-34 waits for the anchor design, and PT-06 has to be repeated on the chosen plan. **The first purchase to make is the grow trial (PT-01):** it takes 9 weeks for its first stage and 18 for both, longer than any other bench test, and every food number rests on it. The plan advises stage 1 first, about 1,570 dollars.
 
 **The table is short. Where a rule in `requirements/` says more, the rule counts in full.**
 
 <!-- table -->
 | Stage | Tests | Days of work | Longest single test | Cost, US dollars |
 | --- | --- | --- | --- | --- |
-| A. Bench and mock-up, before anything big is ordered | 10 | 70 | 18 weeks | 9,720 to 22,830 |
+| A. Bench and mock-up, before anything big is ordered | 13 | 80 | 18 weeks | 11,220 to 30,530 |
 | B. Bare trailer, before the house goes on it | 3 | 9 | 2 weeks | 8,100 to 25,000 |
 | C. Closed shell, before the interior goes in | 5 | 8 | 1 week | 1,750 to 6,300 |
 | D. Finished house, standing still, nobody sleeps in it | 9 | 72 | 5 weeks | 3,350 to 10,800 |
 | E. On the scale, the track and the road | 3 | 7 | 2 weeks | 7,050 to 22,400 |
 | F. Living in it, watched | 1 | 40 | 52 weeks | 300 to 1,500 |
-| **All** | **31** | **206** | | **30,270 to 88,830** |
+| **All** | **34** | **216** | | **31,770 to 96,530** |
 
 ### A. Bench and mock-up, before anything big is ordered
 
@@ -31,6 +31,9 @@
 | **PT-08** Water board: leaks, mixer, heater with its thermostat bridged, draining, frost | SYS-009, SAF-18, SAF-34, SAF-22 | Leak: flow stopped after 60 s, ten of ten in each zone. Tap: 49 °C or less at every setting and within 5 s of losing cold water. Heater: no power when empty; 3.5 bar or less when heating shut in; relief at 4 bar; hand-reset cut-out at 90 °C with the thermostat bridged; last valve open at 99 °C and water never over 105 °C with both bridged; each ten of ten. One person drains it all in 10 minutes | The house's real valves, pump, heater and pipe on a board, fast thermometer. Heater behind a blast shield, watched from a distance, with a remote power cut | Licensed plumber | 6 days, 3 weeks | 400 to 1,200. ASSUMED, the house's own parts not counted |
 | **PT-09** Dosing machine with plain water and dye: overdose, empty and swapped bottle, stuck pump | VT-17, SAF-15 | The cut-off stops every delivery and every day's total without software. Eye rinse beside it runs 15 minutes at 1.5 L/min, lukewarm, without power. No acid aboard until both pass | The machine, measuring cylinders, dye. No acid until this has passed | Owner | 3 days, 1 week | 50 to 200. ASSUMED |
 | **PT-10** Shower loop rig | SAF-33 | 20 showers in a row: no E. coli, no Pseudomonas, Legionella under 1 per mL | Loop pod, laboratory bottles | Water specialist and laboratory | 5 days, 4 weeks | 500 to 1,500. ASSUMED. Only if the loop is built; it stays locked off until then |
+| **PT-32** Dosing bay with its bottles on the road: full bottles of dyed water, shaken, dropped and tilted. Again in PT-31 | SAF-15 | Lock shut, no bottle moved, white paper under every bottle dry: after shocks measured at 3 g or more up and down, one hour of road shake, and 10 minutes each tilted 53° forward (0.8 g) and 30° to each side (0.5 g) | The real bay, tray, lock and bottles (4.5 L and two of 1 L), shock logger, small utility trailer or a hired shaker. A dummy weight instead of the dosing machine. **Water only, never acid.** Nobody beside the bay while it is tilted or shaken | Workshop | 3 days, 2 weeks | 400 to 2,500. ASSUMED |
+| **PT-33** Latches and catches worn out on purpose: three of each kind, opened and shut by a small motor, then pulled | SAF-08 | PROPOSED counts, no rule gives one (note 7): 40,000 for doors used daily, 2,000 for travel latches. After that no crack, still shuts by itself, and with the second fixing open it holds 1.5 times the pull of its item at 3 g | Motor rig with counter, load cell, dust and salt water between rounds. Cage round the moving part | Workshop | 4 days, 3 weeks | 300 to 1,200. ASSUMED |
+| **PT-34** Storm strap release: loaded and slackened again and again, then freed by hand. After the anchor design, before PT-25 | SAF-17 | None of three opens or slips in 10,000 cycles between slack and the everyday design load. Then one person frees each, still tight, by two actions, without tools and without the strap whipping; all of a side fit in the 2 minutes | Hydraulic cylinder, load cell, counter, cage. The strap end is weighted or sleeved for the release; the person stands beside its line, face shield on | Structural engineer or strap test laboratory | 3 days, 2 weeks | 800 to 4,000. ASSUMED |
 
 ### B. Bare trailer, before the house goes on it
 
@@ -70,7 +73,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | **PT-23** Weighing the finished house: each axle, each side, hitch, empty and full | SYS-001, SAF-05, SAF-38, LEG-01 | 12,500 lb or less after adding the scale's error; hitch share as planned | Certified truck scale, wheel scales | Owner with a rated truck | 1 day, 1 week | 50 to 400. SOURCED public scale price plus ASSUMED wheel scales (note 5) |
 | **PT-24** Finished house on the closed track, brought by a carrier, rising steps from 20 mph | SAF-03, SAF-04, SAF-30, SAF-31 | As PT-13, with the real load. Tyre and hub warning finds every planted fault within 60 s | As PT-13 | Vehicle test specialist | 3 days, 2 weeks | 6,000 to 18,000. as PT-13 |
-| **PT-31** First road trip, 500 km, in steps of 50, 150 and 300 km. Only after PT-23 and PT-24 have passed | SAF-08, SAF-31, VT-03 | Nothing loose, wheel nuts checked at 80 km, no leak when PT-14 is repeated, ride at or under the figure used for the frame's life | Loggers for shake and strain, following car, look round at every stop | Vehicle test specialist and owner | 3 days, 1 week | 1,000 to 4,000. ASSUMED |
+| **PT-31** First road trip, 500 km, in steps of 50, 150 and 300 km. Only after PT-23 and PT-24 have passed | SAF-08, SAF-31, VT-03 | Nothing loose, paper under the dyed-water bottles dry (SAF-15), wheel nuts checked at 80 km, no leak when PT-14 is repeated, ride at or under the figure used for the frame's life | Loggers for shake and strain, following car, look round at every stop | Vehicle test specialist and owner | 3 days, 1 week | 1,000 to 4,000. ASSUMED |
 
 ### F. Living in it, watched
 
@@ -84,10 +87,10 @@
 1. **Start together:** PT-01, PT-05, PT-06, PT-02. PT-05 costs little and can overturn the humidity result; PT-06 can overturn the floor plan; PT-02 and PT-03 can overturn the wall.
 2. **Order no battery** before its maker's fire report is read. **Order no trailer** before PT-02, PT-03 and PT-06 have passed and the trailer and structural [reviews](../../safety/reviews/README.md) are answered.
 3. **Put no house on the frame** before PT-11, PT-12 and PT-13, in that order. A bad swing or a locking wheel is far cheaper to cure on a bare trailer. An unproven trailer goes to the track on a carrier.
-4. **Leave no shell outdoors overnight, and let nobody work in it,** before PT-25. A bare shell is lighter than the house and tips sooner. **From then on, in every stage:** anchors on every night and whenever it is left alone; without anchors nobody is inside once 15 m/s is forecast; everybody is out and well away from it at a forecast of 22 m/s, anchors or not.
+4. **Leave no shell outdoors overnight, and let nobody work in it,** before PT-34 and PT-25. A bare shell is lighter than the house and tips sooner. **From then on, in every stage:** anchors on every night and whenever it is left alone; without anchors nobody is inside once 15 m/s is forecast; everybody is out and well away from it at a forecast of 22 m/s, anchors or not.
 5. **Close no wall** before PT-14 and PT-15. **Nobody goes into the raised part** before PT-28.
 6. **Nobody sleeps inside** before all of this is done on the finished house: PT-17 to PT-22, PT-25, PT-26, PT-28 to PT-30; the fire model VT-14 and the battery's fire report; and the signed reviews for fire, electrical, gas, water and structure. **A bed that fails SAF-40 is not slept in.**
-7. **No public road** before PT-23 and PT-24 have passed, the plate is legal and the trailer review is signed. PT-23 is done on wheel scales where the house stands; a public scale comes later, as a check on the way. Before that the house travels on a carrier.
+7. **No public road** before PT-23 and PT-24 have passed, PT-33 has passed, the plate is legal and the trailer review is signed. **No acid travels or comes aboard** before PT-32, PT-09 and the dyed-water check in PT-31 have passed. PT-23 is done on wheel scales where the house stands; a public scale comes later, as a check on the way. Before that the house travels on a carrier.
 8. **PT-27 last.**
 
 **The stay ends at once, and everybody goes out, when:**
@@ -114,7 +117,7 @@ Stages can overlap, so the days of work do not add up to a calendar. The four se
 | Clear day at 15 °C with no cooling; eight headings | SYS-016, SYS-017 | Needs only the right day; do it during PT-27 |
 | Ultraviolet lamp: light outside the cover | SAF-24 | A meter for 254 nm has to be hired; do it with PT-08 |
 
-Checked by drawing, model, label or inspection, with no physical test here: SAF-07, SAF-10, SAF-39, SAF-42, LEG-02, LEG-03, SYS-012, SYS-018. **Still without a test:** road shake with full dosing bottles (SAF-15; with water in PT-31), the latch cycles (SAF-08) and the 10,000 strap cycles (SAF-17).
+Checked by drawing, model, label or inspection, with no physical test here: SAF-07, SAF-10, SAF-39, SAF-42, LEG-02, LEG-03, SYS-012, SYS-018.
 
 ## Safety while testing
 
@@ -134,5 +137,7 @@ All read on 2026-12-24 from stored copies of the pages, not confirmed with anyon
 4. [Wisconsin State Laboratory of Hygiene 2026](https://www.slh.wisc.edu/wp-content/uploads/2026/06/WSLH_2026-Public-Environmental-and-Water-Prices-FINAL_260701.pdf): coliforms 35 dollars, Legionella 130, lead 38, copper 38 for each sample. Sprout batches: [University of Arizona](https://www.foodtesting.arizona.edu/pricing), Salmonella 50, E. coli 30, plus 18% fee.
 5. [CAT Scale](https://catscale.com/contact-us/faq/): 15.25 dollars for the first weighing, 5.25 for the next.
 6. [24 CFR 3285.402](https://www.law.cornell.edu/cfr/text/24/3285.402), written for manufactured homes: at least three tests, 3,150 lb working and 4,725 lb ultimate load, certified by an engineer. Our straps may need more (`reports/gate-2/deck-shell.md` on branch `gate2/deck-shell`).
+
+7. Counts for PT-33, ASSUMED: a daily door 10 times a day for 10 years is 36,500, rounded up. A travel latch twice for each of 24 moves a year for 10 years is 480, taken four times over. Whoever owns SAF-08 has to say yes to them.
 
 The table is made from [tests.csv](../../tests/physical/tests.csv) by `python tests/physical/table.py`.

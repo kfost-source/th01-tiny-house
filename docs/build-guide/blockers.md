@@ -1,0 +1,23 @@
+# What stops a build today
+
+>!! **DO NOT BUILD FROM THIS.** This house exists only on paper. No drawing is released, no licensed person has read it, and nothing here has been built or tested.
+
+Every line needs a written answer first.
+
+| What | Where it is written | Who closes it | Closed before step |
+| --- | --- | --- | --- |
+| The trailer is not chosen, so no frame, layout or wire length is final | reports/STATUS.md | owner | P6 |
+| No drawings and no house CAD exist. Every size here comes from studies | DEC-026 | CAD | P6 |
+| The weight margin is under the 10% the project asks for, on both trailers | SYS-001, DEC-028 | weight | P6 |
+| No licensed person has read the frame, neck, brakes, hitch or axle mount. The bumper-pull's rail plates fall short | chassis.md, neck-frame.md | trailer engineer | P6 |
+| Too little time to get out of most fires, and no way out if the bed burns | reports/gate-3/fire-and-escape.md | fire engineer | P6 |
+| One stuck part lets the battery charge while frozen | reports/gate-3/charge-faults.md | electrical | P6 |
+| No solar earth-fault device that surely fits, no arc listing shown | DEC-024 | electrician | P6 |
+| A fast refrigerant leak passes the limit | SAF-25, DEC-029 | climate | P6 |
+| Glue, insert and slip strengths are ASSUMED | DEC-027, DEC-031 | test pieces in step P4 | P6 |
+| Ground anchors, straps and legs are not designed | DEC-031, SAF-17 | structures | R4 |
+| Stock tanks do not fit, and tanks made to size are not drawn | bom/README.md | water | P5 |
+| The dosing machine has no road mounts and has never been built | ICD-01 | dosing | D2 |
+| The controllers' program is not written | ICD-07 | controls | K1 |
+| The published RV standard and the electrical code are UNREAD | legal-path.md | compliance | P6 |
+| The cleaning method for the drinking water is not chosen | SAF-15, IT-04 | water | W7 |

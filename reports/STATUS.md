@@ -4,15 +4,25 @@
 
 ## Real tests, expert reviews and clean rebuild (2026-12-25)
 
-- **Virtual tests:** none of the 25 has passed in full: 6 miss their limit, 12 are run in part, 1 has no file yet, 6 are not started. Each has a next step and an owner role. Most must be repeated once the trailer is chosen.
-- **Real tests:** 31 planned in six stages, about 30,000 to 89,000 dollars, mostly ASSUMED. Ten can start before the trailer is chosen. Stage 1 of the grow trial should be bought first. Nothing is started, bought or booked.
+- **Virtual tests:** none of the 25 has passed in full: 8 miss their limit, 13 are run in part, 4 are not started. Each of the 21 has one next step and an owner. Most must be repeated once the trailer is chosen.
+- **Real tests:** 34 planned in six stages, about 32,000 to 97,000 dollars, mostly ASSUMED. Twelve can start before the trailer is chosen. Stage 1 of the grow trial should be bought first. Nothing is started, bought or booked.
 - **Reviews:** six question sheets (fire, trailer, structure, electrical, gas and refrigerant, water), about 7,500 to 24,000 dollars, ASSUMED. None is ready to send; nobody was contacted.
 - **Ten largest risks** ranked again. New at the top: protections that fail together or die unseen, and heat or cold with the machines dead.
 - **Clean rebuild (VT-25):** the README's package list was too short. Now `requirements.txt` and stored weather; 22 of 22 steps and 240 other tests pass on GitHub's clean Linux machine. Not tried on a clean Windows computer or by an outsider, so SYS-018 is not met.
 - **Concept 0.1:** not ready. First the owner's yes to the license table, the trailer choice, and merging the finished branches.
-- **Checked:** by a separate reviewer, 19 findings. The worst were about the order and the stop rules of the real tests: house without anchors, sleeping before the escape trial, gas tests with people near. All were acted on; the corrections were not reviewed again. Web prices were not checked by the reviewer.
+- **Checked:** by a separate reviewer, 19 findings. The worst were about the order and the stop rules of the real tests: house without anchors, sleeping before the escape trial, gas tests with people near. All were acted on; the corrections were not reviewed again. Web prices were not checked by the reviewer. Three tests added later (acid bay on the road, latches, storm straps) and the list of next steps are not reviewed.
 - **Next:** the missing virtual tests go to their threads; a yes for the first real tests; rank the risks again at the next gate.
 - **Files:** `reports/gate-4/`, `safety/reviews/`, `safety/risk-register.md`, `tests/physical/`, `data/weather/`, `requirements.txt`, `.github/workflows/clean-rebuild.yml`.
+## First build plan, service jobs and set-up time (2026-12-25)
+
+- **On paper only. Do not build from it.** 69 steps with jigs, tools, hours, licensed work and a check after each. The house is built on stands, weighed, and only then gets its axles. The trailer is not chosen: steps that differ are marked.
+- **Size of the job:** about 2,900 to 3,000 hours, 550 to 630 of them by professionals; 18 to 19 months for two people at full time (14 to 28). **All bills about $426,000 to $435,000, range $324,000 to $568,000,** without the builders' own time or a truck. Nearly every figure is ASSUMED, no quote exists.
+- **Provisional (DEC-034):** body panels bought cut to size.
+- **Not met:** service jobs within 10 minutes (six of the 20 commonest fail, 11 cannot be shown); set-up by one person in 20 minutes (SYS-002): about 35 minutes on a calm dry day until people may enter, hours if the anchors must come first; about 3.6 hours for the whole list. Both trailers alike.
+- **Files:** `manufacturing/README.md`, `docs/build-guide/`, `reports/gate-4/service-and-setup.md`, `sim/service/`, `decisions/DEC-034.md`, `tests/test_build_plan.py`.
+- **Unproven:** every hour, most prices, whether a maker sells such panels one house at a time. 15 points stop a build today (`docs/build-guide/blockers.md`).
+- **Checked:** by a separate reviewer, 12 findings, acted on; the corrections were tested, not reviewed again. New needs without a design or weight: roof anchor, rear hold-down bars, prop under the neck.
+- **Next:** owner picks the trailer; access list into CAD; requirements role decides SYS-002 and VT-19; quotes only with the owner's yes.
 
 ## New direction: gooseneck, 12,500 lb (2026-12-24)
 

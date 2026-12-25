@@ -6,10 +6,9 @@
 
 | State | Count | Tests |
 | --- | --- | --- |
-| Run, and misses its limit | 6 | VT-01, 08, 11, 14, 16, 21 |
-| Run in part | 12 | VT-02, 03, 05, 07, 09, 12, 13, 15, 17, 18, 22, 25 |
-| Reported by its thread, no file seen | 1 | VT-06 |
-| Not started | 6 | VT-04, 10, 19, 20, 23, 24 |
+| Run, and misses its limit | 8 | VT-01, 08, 11, 14, 16, 19, 20, 21 |
+| Run in part | 13 | VT-02, 03, 05, 06, 07, 09, 12, 13, 15, 17, 18, 22, 25 |
+| Not started | 4 | VT-04, 10, 23, 24 |
 
 **Two causes stand behind most gaps.** The trailer is not chosen, so there is no final body, frame, floor plan or CAD. And many results were made for an older body. **Every run that counts must be repeated on the chosen house.**
 
@@ -17,12 +16,12 @@ Gate 4 asks that all of them pass or have an accepted plan. The plan is the colu
 
 | Test | State | What the files show | Evidence | Next | Who |
 | --- | --- | --- | --- | --- | --- |
-| **VT-01** Weight and balance | **Misses** | Both finalists stay under 12,500 lb in the likely case, but neither has the 7% margin at the middle estimate: 4.2% (bumper-pull) and 2.3% (shorter gooseneck). Chance of staying under the limit 90 and 74%. The brief's 11 to 12% on the hitch no longer applies: the gooseneck needs 18 to 21% (SAF-05). Not from CAD | `gate1/weight-gooseneck`: `sim/weight/finalists/table.txt`. Newer figures with the heavier frames and the fire measures are in review, about one point lower | Commit them; repeat from CAD | Weight, then CAD |
+| **VT-01** Weight and balance | **Misses** | Both finalists stay under 12,500 lb in the likely case, but neither has the 7% margin at the middle estimate: 3.5% (bumper-pull) and 1.5% (shorter gooseneck) as they stand, with the newest frames. Chance of staying under the limit 89 and 69%. The brief's 11 to 12% on the hitch no longer applies: the gooseneck needs 18 to 21% (SAF-05). Not from CAD | `gate1/weight-gooseneck`: `sim/weight/finalists/table.txt`. (6f267ba) and `plan.txt` for what could be saved | Commit them; repeat from CAD | Weight, then CAD |
 | **VT-02** Strength | Part | Long gooseneck: steel neck alone 1.71 at 3 g, but 0.72 at 0.5 g sideways. Glued body carries its loads; with all glue gone and eight bolts a side only, 0.68, with back-up bolts it holds. Glue on the rail 1.6 in twist, 2.0 asked | `gate1/neck-frame`: `sim/gooseneck/neck.txt`; `gate2/deck-shell` † | Both finalists' frames are uncommitted. Repeat for the chosen one, with the new hitch beam | Trailer, shell |
 | **VT-03** 80,000 km | Part | Neck and rails use 79 to 90% of the allowed stress at a ride of 0.20 g rms; the towing model gives 0.17 to 0.23, so the top of that range fails. **All of that counts on the shell's help against twist;** without it the overlap goes to about 1.7 times its limit. Axle hangers of the old frame are at the limit or up to a third over | `reports/gate-1/chassis.md`, `gate1/neck-frame`, `gate2/sway-105` | Repeat with the model's own ride; glued joints too | Trailer |
 | **VT-04** Vibration | **Not started** | – | – | Body and frame modes, loaded and empty | Trailer, after the choice |
 | **VT-05** Sway | Part | At 88 km/h committed runs meet the 5% limit for the goosenecks; the bumper-pull fails with 13% on the hitch (9.8% left, like for like) and passes with 14% (3.7%), but only 74 to 79% of its varied sets pass. Newer axle places are reported to pass, no file yet. The brief's 105 km/h was dropped by the owner (DEC-030); 105 fails the 5% limit. Braking in a wet bend is not shown | `gate2/sway-105`: `reports/gate-2/sway-88.md` † | Commit the newest runs; wet braking with anti-lock | Sway |
-| **VT-06** Drag and range | Said to be run | Its thread reports a run. No file was found on GitHub, so it is not counted | none | Push it, state range at 88 km/h | Requirements |
+| **VT-06** Drag and range | Part | Drag area about 4.3 m² (3.2 to 5.8). On an ordinary day at 88 km/h about 130 km with a 170 kWh electric pickup, 520 with a diesel, 400 with a petrol one. By sums: the drag factor of 0.60 is ASSUMED, no airflow run, 105 km/h dropped by the owner. Corrections not reviewed again | `gate2/towing-range`: `reports/gate-2/towing-range.md` | See below | Requirements |
 | **VT-07** Panels in wind | Part | Only the whole house tipping: from 22 to 36 m/s without anchors, where 45 is asked. No fixing of any panel is worked out | `gate2/deck-shell`: `reports/gate-2/deck-shell.md` | Fixings of roof and ground panels, screens; 45 m/s parked, 105 km/h + 20 m/s wind (SAF-08) | Shell |
 | **VT-08** A year of climate | **Misses** | Old floor plan B: 96 to 99.9% of hours in the band in five cities, if walls and furniture soak up moisture as assumed. With a third of that only Seattle passes | `reports/gate-1/2-moisture-heat-water.md`, `sim/moisture/` † | Repeat on the chosen house; measure the soaking up (PT-05) | Climate |
 | **VT-09** Cold spots | Part | All chosen joints pass for open room air, three corners with only 0.7 to 0.9 °C to spare. Behind tight furniture and in still air some fail. Deck floor over the neck beams not run | `sim/shell-joints/` † | The missing spots, then the chosen house | Shell |
@@ -35,20 +34,43 @@ Gate 4 asks that all of them pass or have an accepted plan. The plan is the colu
 | **VT-16** Dead or lying controllers | **Misses** | The committed run breaks a rule in 567 of 23,928 cases, 547 of them leaks stopped too late. A newer run is being made | `gate1/controls`: `sim/controls/matrix.csv` † | Commit the newer run; its report still has empty places | Controls |
 | **VT-17** Wrong dosing | Part | Late deliveries and power cuts only. Overdose, empty or swapped bottle and stuck pump not run. A timer in the machine stops its main pumps after 160 to 217 s; its two fine pumps have no such limit, and nothing limits a whole day | `sim/interfaces/`, `interfaces/ICD-01-dosing-machine.md` | The four faults, with the added cut-off (110 L or 22 min) | Garden |
 | **VT-18** Attack, no internet | Part | 30 days without internet pass in the model; 20,000 random messages, none wrongly accepted. Attack from the guest network not run | `gate1/controls` † | The attack | Network |
-| **VT-19** Service access | **Not started** | – | – | The 20 most frequent tasks, needs the drawn house | Build plan |
-| **VT-20** Set-up by one person | **Not started** | First guesses already go past 20 minutes when anchors are needed | – | Step list with times, on paper | Build plan |
+| **VT-19** Service access | **Misses** | On paper, times ASSUMED: of 20 jobs 3 fit in 10 minutes, 6 fail, 11 cannot be shown because the part is not drawn. Calibrating the dosing machine takes about 4 hours whatever we draw | `reports/gate-4/service-and-setup.md` | See below | Build plan, layout |
+| **VT-20** Set-up by one person | **Misses** | On paper, times ASSUMED: about 35 minutes before people may enter, 20 allowed; 22 to 23 with six cheap fixes. The whole Arrival list takes about 3.6 hours, with anchors about two of them | `reports/gate-4/service-and-setup.md` | See below | Build plan |
 | **VT-21** Food for a year | **Misses** | Run over 52 weeks: 566 to 773 g/day in spring and summer against 800, in no city enough. Winter's 300 holds only with mushrooms. The 15 crops of SYS-013 fail by one week in Minneapolis and Seattle. Electricity stops it first, then care time | `reports/gate-3/vt-21-food-year.md` | The owner settles the target; repeat with measured yields | Garden |
 | **VT-22** Daylight | Part | 50% asked, 91% found for the lower floor of the long gooseneck and 94 to 96% for the first house. Glare not judged | `sim/daylight/`, `interior/daylight.csv` † | Glare at table and work place; the chosen house | Layout |
 | **VT-23** Eight headings | **Not started** | The house model only faces south | – | Turn the model; SYS-016, SYS-017 | Digital twin |
 | **VT-24** Glass on the road | **Not started** | – | – | Shock, twist, stones, side wind | Shell |
 | **VT-25** Rebuild from GitHub | Part | From the old README it failed. With the full package list all 22 rebuild steps and 240 further tests pass on GitHub's own clean Linux machine. No Windows, no outsider, no release yet | [clean rebuild](clean-rebuild.md) † | Repeat on the release; then a person outside the team, for SYS-018 | This work, then an outsider |
 
-## Order that saves the most work
+## One next step for each test that misses or is partly done
 
-1. **Now, needs no trailer:** VT-06 (push), VT-10, VT-17, VT-18, VT-20 on paper, VT-16 (commit).
-2. **After the trailer choice, first the ones that can still change it:** VT-01, 02, 05, 14, 11.
-3. **After the frame is fixed:** VT-03, 04, 07, 24, then 08, 09, 12, 13, 15, 22, 23.
-4. **After the house is drawn:** VT-19, VT-20 again, VT-21 with the final shelves, VT-25 on the release itself.
+The step that brings it closest to passing. "Alone enough?" says whether that step could be the last one. The four tests not started (VT-04, 10, 23, 24) are not in this list.
+
+| Test | The one next step | Alone enough? | Waits for | Owner, branch |
+| --- | --- | --- | --- | --- |
+| VT-01 | Enter the savings that cost nothing (`plan.txt`, group 1) in the parts lists and run both finalists again | No, 7% also needs things the owner has to give up | – | Weight, `gate1/weight-gooseneck` |
+| VT-02 | Run the chosen frame alone at 0.5 g sideways with its cross-members closed against twist, until every place reaches 1.5 | No, rail glue 1.6 of 2.0 follows | Trailer choice | Trailer, `gate1/neck-frame` |
+| VT-03 | Repeat the life sum at 0.23 g, the top of the modelled ride, axle hangers and holes included | Yes, if sizes are raised where it fails | Trailer choice | Trailer, `gate1/neck-frame` |
+| VT-05 | Commit the runs at the new axle places, 5.50 and 7.50 m, with at least 90% of varied sets passing | For sway yes; wet braking stays open under SAF-04 | – | Sway, `gate2/sway-105` |
+| VT-06 | One airflow run of truck and house, to replace the assumed drag factor | Yes, its limit is only an honest figure | The owner's computer | Requirements, `gate2/towing-range` |
+| VT-07 | Sum for every roof-panel fixing at 45 m/s parked and at 105 km/h plus 20 m/s wind, factor 2.0 | No, ground panels and screens follow | – | Shell, `gate2/deck-shell` |
+| VT-08 | Run the year with a third of the moisture storage and find the drying power that still holds 95% in all five cities | Yes on paper; PT-05 then says which storage is true | – | Climate |
+| VT-09 | Set a least air gap behind furniture and rerun the spots that fail: tight furniture, skylight corner | No, the deck floor over the neck beams if the gooseneck is chosen | – | Shell |
+| VT-11 | Rerun 72 hours in strict mode with the backup heater, battery aged to 80%, corrected hours, room temperature shown | Only if the owner of SYS-003 accepts strict mode as Energy saver | – | Electrical, `gate1/dark-days` |
+| VT-12 | Follow all tanks hour by hour for 14 days with two people, until one is empty or full | For days yes; quality follows | – | Digital twin |
+| VT-13 | Draw the single drain lever and add up the draining time of each branch against 10 minutes | Nearly; time to freeze at each spot is known only for a bare pipe | Pipe routes | Water |
+| VT-14 | Fire model of the kitchen fire with all six measures, both plans | No: the sum says 95 to 140 of 180 seconds, and the bed fire stays open | The owner's computer | CAD work |
+| VT-15 | Light at the pillow with every night lamp and indicator on, 1 lux allowed | No, desk and canopy follow | – | Layout |
+| VT-16 | Make the main valve shut sooner in the leak cases, 547 of the 567 failures, and commit the full rerun | No, 20 other cases remain in that run | – | Controls, `gate1/controls` |
+| VT-17 | Put the cut-off (110 L or 22 minutes) in the dosing model and run overdose and stuck pump | No, empty and swapped bottle follow | – | Garden |
+| VT-18 | Attack from the guest network against the real firewall rules | Yes on paper | – | Network |
+| VT-19 | Give the 11 undrawn parts a place in the chosen plan and time them again | No, the dosing machine's calibration needs an exception in the rule | Trailer choice | Layout, with build plan |
+| VT-20 | Put the six fixes, about 21 kg, in the parts and weight lists | No, 2 to 3 minutes are still missing | Weight | Build plan |
+| VT-21 | Settle the food target: 800 g, or what the power and weight allow | Yes, if the target moves; otherwise more power, light and care time | The owner, after the trailer | Garden prepares, the owner decides |
+| VT-22 | Glare at the table and the work place, both finalists, plants fully grown | Yes, if the daylight share holds there too | – | Layout |
+| VT-25 | The same clean rebuild on GitHub's Windows machine | No, SYS-018 needs an outsider and a release | – | This work, `gate4/test-campaign` |
+
+**First, because they wait for nothing:** VT-05, 16, 17, 18, 07, 08, 09, 11, 12, 15 and 22. **Only the owner can move** VT-21 and the last part of VT-01.
 
 ## What a pass here will never mean
 
