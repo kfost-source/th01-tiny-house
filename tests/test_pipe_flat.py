@@ -32,4 +32,5 @@ def test_saved_text_is_the_script_s_own():
 
 
 def test_settled_place_by_hand():
-    a, u, f = P.settled(); assert u == 17 and abs(f - 27 / .255) < 1e-6 and abs(a - (527 - 27 * 147 / 255 - 41 - 441)) < 1e-9
+    a, u, t, f = P.settled(); assert (a, t) == (500 - 41 - 441, 547 - 431 - 41 - 25) and abs(u - (558 - 41 - 500 + 69 * 108 / 231)) < 1e-9
+    assert all(x < 0 for x in f[:3]) and f[3] > 0      # one low point only, at the drain cap

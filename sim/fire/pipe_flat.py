@@ -18,7 +18,8 @@ FALL, REACH = .02, 150.           # slope; mm from the battery's end to beyond t
 PIECE = .6                        # m, length of the flat piece. ASSUMED
 SPOIL = .2                        # loss of each change of shape, in dynamic pressures. ASSUMED
 
-SETTLED = {"outlet": (3397., 527.), "axle tube ends": 3544., "cross tube": (3652., 500.)}      # x and middle z, mm. DEC-055, branch gate2/floor-pack 9c322a56
+PATH = ((3397., 527.), (3544., 500.), (3775., 431.), (4450., 427.), (4890., 505.))      # x, middle z, mm: outlet, axle tube's far edge, front of the dirty tank, low point with the drain cap, rear guard bar. DEC-055, branch gate2/floor-pack 9c322a56
+TUBE_X, TANK, JACKET = 3652., 547., 25.      # mm: rear cross tube, tank's underside (branch gate2/quick-drain), mineral wool round the pipe under the tank
 
 
 def flat():
@@ -37,10 +38,10 @@ def play(outlet, top):
     lo, hi = window(HIGH, top); return min(hi, outlet - (INNER - HIGH) / 2 - FALL * REACH) - lo
 
 
-def settled(outlet_z=527.):
-    """Round pipe, DEC-055: mm of air over the axle tube's far edge, under the rear cross tube, and the fall in mm a metre."""
-    (x0, _), (x1, z1) = SETTLED["outlet"], SETTLED["cross tube"]; fall = (outlet_z - z1) / (x1 - x0); half = INNER / 2 + WALL
-    return outlet_z - fall * (SETTLED["axle tube ends"] - x0) - half - TOPS[0] - BUILD, UNDER - z1 - half, fall * 1000
+def settled(outlet_z=PATH[0][1]):
+    """mm of air over the axle tube's far edge, under the rear cross tube, under the tank with the jacket on; then the slope of each stretch, mm a metre, minus is falling."""
+    way = ((PATH[0][0], outlet_z), *PATH[1:]); half = INNER / 2 + WALL; slope = [(b[1] - a[1]) / (b[0] - a[0]) * 1000 for a, b in zip(way, way[1:])]
+    return way[1][1] - half - TOPS[0] - BUILD, UNDER - way[1][1] - slope[1] / 1000 * (TUBE_X - way[1][0]) - half, TANK - way[2][1] - half - JACKET, slope
 
 
 def friction(cells, length, bends=5):
@@ -61,7 +62,7 @@ def report():
     s, w, _ = flat()
     o = ["Flat piece of gas pipe over the axle tube. HAND SUM, CALCULATED from ASSUMED sizes; nothing drawn, built or tested. Says nothing about people. Written by sim/fire/pipe_flat.py."]
     o.append(f"Same area as {INNER:.0f} mm round: {HIGH:.0f} mm high and {w:.0f} wide inside, {HIGH + 2 * WALL:.0f} x {w + 2 * WALL:.0f} outside")
-    for z in (527., 517.): a, u, f = settled(z); o.append(f"SETTLED PLACE, round pipe, outlet at {z:.0f}: {a:.0f} mm of air over the axle tube after {BUILD:.0f} of tolerance, {u:.0f} under the rear cross tube, fall {f:.0f} mm a metre")
+    for z in (527., 517.): a, u, t, f = settled(z); o.append(f"SETTLED PLACE, round pipe, outlet at {z:.0f}: {a:.0f} mm of air over the axle tube after {BUILD:.0f} of tolerance, {u:.0f} under the rear cross tube, {t:.0f} between jacket and dirty tank | slopes, mm a metre: " + ", ".join(f"{x:.0f}" for x in f))
     o.append("RESERVE, earlier place with the cross tube right behind the battery:")
     o.append(f"Middle of MG's outlet: {OUTLET[0]:.0f} to {OUTLET[1]:.0f} mm above the road")
     for top in TOPS:
