@@ -59,6 +59,13 @@ def door(cp=WALL["rear door"]):
     return q(ROAD) * cp * DOOR["wide"] * DOOR["high"] / 2 + 0.5 * G * DOOR["kg"] / 2 + LEAF["seal_n_m"] * (DOOR["high"] + DOOR["wide"])
 
 
+def strips(outer=(20.0, 8.0), inner=(27.0, 5.0), depth=70.0, sheet=3.2, gpa=40.0):
+    """Straight-fibre glass strips (wide, thick, mm) under the sheet on both faces of one upright of the rear door's leaf, sizes from gate2/windows-door: stiffness with them, N m2, and weight, kg."""
+    ei, area = FRAME_EI, 0
+    for w, t in (outer, inner): ei += w * t * (depth / 2 - sheet - t / 2) ** 2 * gpa * 1e-3; area += w * t
+    return round(ei), round(area * 1e-6 * 1900 * DOOR["high"], 2)
+
+
 def release(load, n=3): return round(RELEASE["share"] * load + n * RELEASE["spring_n"])       # N at the bar, bar and cables one to one
 
 
@@ -92,6 +99,7 @@ def limit(tips, factor=1.5): return round(tips / math.sqrt(factor), 1)          
 def rows():
     r = [(f"{n} window, road, factor {c}", k, x) for n in WIN for c, cp in CP.items() for k, x in window(n, ROAD, cp).items()]
     r += [(f"{n} window, three latches, factor {c}", k, x) for n in WIN for c, cp in CP.items() for k, x in three(window(n, ROAD, cp)["latch_side_n"], WIN[n]["high"]).items()] + [("rear door, three latches", k, x) for k, x in dict(latch_side_n=round(door()), **three(door(), DOOR["high"])).items()] + [("rear door", "EI for 20 mm at a loose corner, N m2", round(FRAME_EI * three(door(), DOOR["high"])["loose_corner_mm"] / 20))]
+    ei, kg = strips(); r += [("rear door, strips", k, x) for k, x in dict(ei=ei, kg=kg, **three(door(), DOOR["high"], ei)).items() if k in ("ei", "kg", "loose_corner_mm", "middle_open_bow_mm")]
     r += [("bar, three latches", f"{n}, N", release(f)) for n, f in (("calm", window("bed", 0, 0, 0)["latch_side_n"]), ("22 m/s", window("bed", 22, 1.7, 0)["latch_side_n"]), ("road, 1.7", window("bed", ROAD, 1.7)["latch_side_n"]))]
     r += [(f"{n} window, parked, 22 m/s, factor 1.7", k, x) for n in WIN for k, x in window(n, 22, 1.7, 0).items() if k in ("latch_side_n", "each_of_two_n")]
     r += [(f"{n} window's frame, factor {c}", k, x) for n in WIN for c, cp in CP.items() for k, x in leaf(n, window(n, ROAD, cp)["latch_side_n"]).items()] + [(f"{n} window, last millimetre by hand, N", "seals and spring", round(LEAF["seal_n_m"] * (WIN[n]["wide"] + WIN[n]["high"]) + LEAF["spring_n"] * LEAF["spring_arm"] / WIN[n]["wide"])) for n in WIN]

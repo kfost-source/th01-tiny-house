@@ -6,7 +6,7 @@
 
 ## Before anyone sleeps in it
 
-**Even when every line is met:** nobody sleeps while the diesel heater runs, and nobody sleeps when the forecast low is under -15 °C (5 °F) on shore power or -10 °C (14 °F) on battery. With only one climate unit working the lines are -5 °C (23 °F) and 0 °C (32 °F). These lines are provisional and not reviewed. Everybody leaves at a forecast gust of 22 m/s (49 mph), or when the bed or rooms reach 30 °C.
+**Even when every line is met:** nobody sleeps while the diesel heater runs, and on battery nobody sleeps when frost is forecast. On shore power the line is a forecast low of -15 °C (5 °F), or -5 °C (23 °F) with only the room's climate unit working; with only the garden's, nobody sleeps in frost. If the post fails on a frost night, everybody gets up and leaves for a warm place. These lines are provisional and not reviewed. Everybody leaves at a forecast gust of 22 m/s (49 mph), or when the bed or rooms reach 30 °C.
 
 | What must be true | Rule | Today | Owner |
 | --- | --- | --- | --- |

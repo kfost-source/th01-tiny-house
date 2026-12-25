@@ -7,7 +7,7 @@
 | Page | Before | Now | Why |
 | --- | --- | --- | --- |
 | Card 1 | Window over the sun bench, battery under the front door | Front door, two bed windows, rear window, bath window. Smoke at the rear may be the battery | Plan of the shorter gooseneck (branch `gate2/interior-short`). The battery is **meant** to go behind the wheels, not drawn |
-| Card 4, Winter | Sleep under -20 °C on shore power with two heaters | No sleeping under -15 °C (both climate units, shore power), -10 (battery), -5 and 0 with one unit | The diesel heater never runs while people sleep; CALCULATED by climate, 2026-12-25, **not reviewed** |
+| Card 4, Winter | Sleep under -20 °C on shore power with two heaters | No sleeping on battery when frost is forecast. On shore power not under -15 °C (both climate units), -5 (room unit alone), not in frost with the garden unit alone | The diesel heater never runs while people sleep; CALCULATED by climate, 2026-12-25. The battery limits -10 and 0 °C were withdrawn the same day: the battery switches the units off at 35% and 25%, not 20%. Through the coordinator; new figures confirm it: about 6 hours of heat at -15 °C after the post fails, to pack and leave only; wake people at 40% battery, when a unit stops and at 16 °C at the bed; **last figures still being checked**. Open: no alarm is designed that wakes people when the post fails (N-43 in `interfaces/disagreements-2.md`) |
 | Card 5, Winter | Every window but the bed's stays shut while the heater runs | Rear and bath window stay shut, except to escape | Exhaust drawn 2.6 m from the bath window, 3 m asked |
 | Card 8, Before driving off | Switch off and unplug the ground panels | Only while dry. Wet or dewy: do not touch, keep away | Proposed DEC-037: up to 116 V with a broken earth wire (CALCULATED there). **What to do with wet panels before a storm is unsolved** |
 | Arriving | One list | Three parts: before entering, before sleeping, next day | SYS-002 |
@@ -50,6 +50,26 @@ SOURCED, read on 2026-12-25 as text by a reading tool, not page by page: [Big Te
 **Our design does not have yet:** a coupler to SAE J2638 with a locked second latch (SAF-28); two chains and their truck anchors (SAF-32); the breakaway switch and its battery; the plug and the anti-lock lamp in the cab (SAF-04); front legs (26 kN worst case each, so 52 kN by SAF-16) and pads; ramps, and how to come off them when hitching; chain anchors that a hand reaches from the side of the truck bed; a way for one person to see the ball from the seat; settled hitch limits; the anchor pull-test force.
 
 **For the trailer thread:** the lift test loads the legs with part of the truck as well. The neck meets the tailgate at about 6 degrees, so the tailgate goes down before the truck moves in or out.
+
+## Swaying house and burst tyre: what makers say
+
+Read on 2026-12-25 through a reading tool, most as stored copies. The model's results come from the sway study through the coordinator, **not reviewed**.
+
+| Source | Swaying trailer | Lever for the trailer brakes |
+| --- | --- | --- |
+| [Ford towing sheet, 2022](https://www.ford.com/cmslibs/content/dam/brand_ford/en_us/brand/cpo/pdf/2022_Ford_Super_Duty_Pickup_Towing_Info_Oct20.pdf) | "Do not apply the tow vehicle brakes" | **Yes,** by hand |
+| [Ford Super Duty manual, 2015](https://www.manualowl.com/am/Ford/2015-F450%20Super%20Duty%20Crew%20Cab/Manual/8229?page=204) | The page on what to do was not readable | **Warns:** "Misuse, such as application during trailer sway, could cause instability" |
+| [Mopar, for Ram](https://www.mopar.com/en-us/blog/trailering-basics-part-2.html) | Ease off, hold the wheel straight, "Do not slam on the brakes" | **Yes** |
+| [Airstream](https://support.airstream.com/hc/en-us/articles/360030840992) | Foot off, steer as little as possible, truck brakes only if a collision threatens | **Yes,** "gently and progressively"; practise first |
+| [Toyota manual, 2011](https://www.manualsdir.com/manuals/746438/toyota-2011-tundra.html?page=274) | Grip firmly, steer straight, ease off gradually, no vehicle brakes, never speed up | Says nothing |
+| [Chevrolet 3500 manual, 2014](https://www.manualowl.com/am/Chevrolet/2014-Silverado%203500%20HD%20Crew%20Cab/Manual/8112?page=361) | Slow down to a safe speed, then check trailer and truck | Not seen on that page |
+| [U-Haul](https://www.uhaul.com/Tips/Towing/Trailer-User-Instructions-122) | Foot off, wheel straight, no steering, no braking, never speed up | Its trailers mostly have none (ASSUMED) |
+
+So the first report that Airstream speaks against the lever was wrong: it speaks against the **truck's** brakes. **Burst tyre:** only [Michelin's page for cars](https://www.michelinman.com/auto/auto-tips-and-advice/car-emergencies/tire-blowout) was readable: no hard braking, firm grip, straight on. It wants the foot kept on the pedal briefly before easing off; that is for a car's own tyre, so the card says "slowly off". No maker's page about a trailer tyre was read.
+
+## The whole handbook, read once more (2026-12-25)
+
+All 24 pages, by the author and then by a separate reviewer: 17 findings, acted on, not reviewed again. The worst: a ladder promised at every window; "stay hitched" for an anchor that fails after unhitching; setting out in gusts of up to 31 mph; ramps with no way off them.
 
 ## Checked
 

@@ -1,6 +1,6 @@
 # One hour at the screen: 25 look-ups in the unread standards
 
-2026-12-25. For Kurt, or someone they trust. **Not started: it waits for a yes to the reader accounts and to buying one paper** ([why these papers](standards-to-read.md)). Nothing here says the house meets a rule.
+2026-12-25. For the owner, or someone they trust. **Not started: it waits for a yes to the reader accounts and to buying one paper** ([why these papers](standards-to-read.md)). Nothing here says the house meets a rule.
 
 > **First, read each site's terms. If they bar passing notes on to others or to an AI program, stop: do not start the hour, and tell us.** One publisher, of the building and fire codes, bars AI programs and robots from its pages. We stopped there, and those texts stay unread by us.
 
@@ -58,6 +58,8 @@
 | 23 | Does chapter 15 ask at least 914 mm (3 ft) from doors and windows? | 15.6 or near | The same as our figure; guidance | Read what it asks instead | Larger: use it. Note any word on vehicles or movable units |
 
 ## UL papers (5 minutes)
+
+> **Leave these out for now.** UL's standards body asks for written permission before any part of its papers is reproduced or put into an AI tool ([policy, July 2026](https://ulse.org/wp-content/uploads/2026/07/ULSE-External-Copyright-Policy-Jul-2026.pdf)). Do not send us notes from them unless its terms allow it.
 
 | | Question | Probably at | Yes | No | Other figure or wording |
 | --- | --- | --- | --- | --- | --- |

@@ -1,0 +1,73 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Front of the garden: two posts, two beams, sliding panes. Read by front.py. mm, kg. Labels: S sourced (link), C calculated, A assumed.
+# Places from cad/route/plans/gooseneck-7400.yaml (gate2/interior-short, 374a64e) and garden/rack.py (gate3/garden-moving-day, 0fe62ca).
+place:
+  x: [1562, 3638]            # outer faces of the two posts: beside the garden, clear of tanks and skylight
+  y: [806, 844]              # the rack's rail and feet reach y 800; the two tracks stand 3 mm over on each side
+  beams_z: [545, 1917]       # undersides of the lower and the upper beam; the upper one ends at 1,955 under the spill trough
+  ceiling: 2440
+  skylight: [1654, 3597, 92, 1058]
+  high: {x: [3613, 4613], y: 540, z: [1300, 2440]}      # front of the high shelves
+  ends: {rear: [540, 803], entry: [600, 803]}           # y of the two gaps at the sides, closed from the lower beam to the ceiling
+leaves: {n: 3, overlap: 20, tracks: 2, play: 15}
+tube: {a: 38.1, t: 3.175, kg_m: 1.191, usd_m: 21.9, yield: 110, source: "posts: the same tube as the beams, since all directions at once are counted; until the third version 1/16 in"}
+beam: {a: 38.1, t: 3.175, kg_m: 1.191, usd_m: 21.9, yield: 110, source: "both beams: 1-1/2 x 1/8 in, https://speedymetals.com/p-4678-1-12-sq-wall-sq-tube-6063-t52-aluminum.aspx, S"}
+step: 1000                   # N, someone steps or sits on the lower beam, A; a middle foot that unbolts halves its span
+stile: {deep: 12.7, wide: 25.4, t: 1.6, kg_m: .30, usd_m: 11, yield: 110, source: "A, usual small tube"}
+panes:                       # kg/m2, heat MJ/kg, modulus N/mm2, thickness, usd/m2, stiles per leaf, rails
+  tempered glass 4 mm:        {kg: 10.0, mj_kg: 0, e: 70000, t: 4, usd: 130, stiles: 0, note: "no fuel, no scratches; heavy, crumbles when hit, C and A"}
+  tempered glass 3 mm:        {kg: 7.5, mj_kg: 0, e: 70000, t: 3, usd: 120, stiles: 2, note: "on the same tracks, C and A"}
+  polycarbonate 3 mm:         {kg: 3.6, mj_kg: 31, e: 2340, t: 3, usd: 131, stiles: 2, note: "the maker's 3.2 mm kind as below"}
+  polycarbonate 2 mm:         {kg: 2.4, mj_kg: 31, e: 2340, t: 2, usd: 110, stiles: 2, note: "low flame kind; its page names an aircraft cabin fire rule from 2 mm (0.080 in) up; price of this thickness A. The 3.2 mm kind: UL 94 V-0 and 389 USD a 4 x 8 ft sheet, S: https://www.curbellplastics.com/product/w01-02989/ ; density and modulus S: https://plaskolite.com/docs/default-source/pds/pds329_tuf_gp_metric.pdf ; heat A"}
+  ETFE film 0.1 mm in frames: {kg: .175, mj_kg: 13, e: 0, t: .1, usd: 45, stiles: 0, film: true, note: "ASTM E84 Class A, 94% light, S: https://ceresgs.com/etfe-glazing/ ; E84 Class A and NFPA 701, S: https://www.birdair.com/membrane/etfe-film/ ; 175 g/m2 S: https://seele.com/fileadmin/user_upload/images/03_Unternehmen/se_cover/Data-Sheet-ETFE-100-300-D-E-F-2016-04-08.pdf ; heat and price A"}
+film_frame: {wide: 25.4, deep: 19.05, t: 1.588, kg_m: .354, usd_m: 10, clamp_kg_m: .12, clamp_usd_m: 4, bar_z: 1000}       # 1 x 3/4 x 1/16 in, weight C; clamp with an elastic cord, A; the bar stands at hip height
+film_pull:                   # N/mm. Aluminium and film shrink differently: 1,000 N/mm2 (S, https://www.buitink-technology.com/pdf/Nowoflon_ET_6235 Z.pdf) and 9.4e-5 against 2.3e-5 a kelvin (S, https://knowde.com/stores/agc-chemicals/products/fluon-etfe-film-advanced-fluoropolymer-film-40n)
+  fitted_at: 35              # degrees C, A
+  when_fitted: .1            # A
+  modulus: 1000
+  expansion_gap: 7.1e-5
+  poisson: .42               # A
+  used: 5                    # coldest room in use, A
+  parked: -20                # coldest empty house, A
+chosen: ETFE film 0.1 mm in frames
+other:                       # [number, kg each, usd each, how known]
+  double track, lower, 1.9 m: [1, .76, 40, "A, 0.4 kg/m"]
+  double track, upper, 37 mm deep: [1, 1.5, 55, "A; a leaf stands 22 mm in it with 15 mm free above, because the two beams come up to 10 mm closer on the road"]
+  frame at the high shelves, 4.3 m of post tube: [1, 2.7, 70, "C, two rails and two uprights"]
+  tracks for the high shelves, 1.0 m: [2, .5, 30, A]
+  corner plates on both faces, bolts 100 mm apart, sleeves: [8, .16, 9, A]
+  end plates at the ceiling, 5 mm, two bolts: [2, .25, 15, "C, 100 x 180 mm"]
+  foot angles at the floor, 2 x 2 x 1/4 in, 45 wide: [4, .08, 6, "C, one on each side of a post, two M6 through the post"]
+  middle foot that unbolts, with plate: [1, .55, 20, C]
+  hanger for the trough's free end: [1, .35, 15, A]
+  house inserts, potted, with plate: [16, .09, 9, "A, as in the rack"]
+  locking pins, two on each sliding leaf, with blocks: [10, .10, 12, A]
+  flush handles: [5, .05, 6, A]
+  turn catches of the covers: [12, .03, 4, A]
+  trough brackets: [3, .12, 10, A]
+  brush seals and drip lip: [1, .8, 60, A]
+skirt: {kg_m2: 2.7, z: [130, 545], usd_m2: 60, note: "1 mm coated aluminium, three lift-off covers before the tanks; the lowest 130 mm stay open for good"}
+free_floor: [2170, 3280, 76]     # x of the drinking tank, the only one that stands clear of the floor (175 mm), less the middle foot and one foot of the rack
+hangs_on_upper_beam: {spill trough: 4.3, blind with tube: 6.5, light strip: 2.2}      # kg, counted elsewhere (climate; interior/scheme)
+spare: .10
+load: {up_down: 3.0, forward: .8, sideways: .5}      # g, SAF-08
+factor: 1.5
+pin_from_corner: 100         # mm
+push: 200                    # N, a hand or hip against the middle of a leaf, A
+budget: 30                   # sim/weight/finalists/items.yaml, "garden panes and rails"
+combined:                    # all directions at the same moment, combined.py
+  posts:
+    posts with 1/16 in walls, as in the third version: {t: 1.588, kg_m: .626}
+    posts with 1/8 in walls: {t: 3.175, kg_m: 1.191}
+  corner_stiffness: [1, 1.0e+6, 1.0e+7, 1.0e+8, 1.0e+10]      # Nmm per rad, from loose to rigid, A
+  offset: {spill trough: [0, 100, 100], blind with tube: [0, 100, 0], light strip: [0, 0, 250]}      # mm from the upper beam's middle to the part's middle, A from the drawing
+  house_leans: 5             # mm the ceiling shifts against the floor, both ways at once, A
+  hole: 6.5                  # mm, bolt holes near the outer faces
+  bolt: 6
+  bolts_apart: 100
+  angle_stiffness: [1000, 2.0e+4]      # N/mm of a foot angle at its bolt, soft to a clamped leg, A
+  floor_bolt: 49             # mm from the post's middle, one on each side along the house
+  foot_angle: {wide: 45, t: 6.35, yield: 240}      # 6061-T6, 2 x 2 x 1/4 in, on washers so that it does not pry; yield from general tables, A
+  heat_moves: 2              # mm the posts are pushed apart or together, aluminium against the house at 40 K, C
+  foot_moves: 1              # mm the middle foot is too high or low after shimming, A
+  bearing_yield: 176         # N/mm2, 1.6 x yield, A
