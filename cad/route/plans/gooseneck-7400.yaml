@@ -11,7 +11,7 @@ body: {length: 4676, width: 2146, height: 2440, floor_above_road: 845, deck: {fr
 wheels: {x: [2293, 4093], inward: 252, top: 172}
 axle: {x: 3193}
 openings:
-  - {name: garden window, kind: window, side: sun, u: [1665, 3515], v: [800, 2300], opens: fixed}
+  - {name: garden window, kind: window, side: sun, u: [1665, 3100], v: [800, 2300], opens: fixed}
   - {name: bath window, kind: window, side: sun, u: [500, 1160], v: [860, 2020], opens: out}
   - {name: bed window sun side, kind: window, side: sun, u: [-2050, -1100], v: [1390, 2190], opens: out}
   - {name: rear glass door, kind: door, side: rear, u: [700, 1460], v: [0, 1930], opens: out}
@@ -24,20 +24,20 @@ openings:
   - {name: toilet drain, kind: hole, side: floor, u: [250, 360], v: [1170, 1280]}
   - {name: shower drain, kind: hole, side: floor, u: [400, 460], v: [440, 500]}
   - {name: kitchen drain, kind: hole, side: floor, u: [2410, 2470], v: [630, 690]}
-  - {name: pipes to the rear unit, kind: hole, side: rear, u: [1520, 1600], v: [250, 330]}
+  - {name: pipes to the rear unit, kind: hole, side: rear, u: [1980, 2060], v: [2060, 2140]}
   - {name: exchanger outlet, kind: hole, side: sun, u: [860, 1010], v: [2200, 2350]}
-  - {name: hood air flap, kind: hole, side: far, u: [360, 860], v: [2075, 2295]}
-  - {name: garden drain, kind: hole, side: floor, u: [2416, 2464], v: [456, 504]}
+  - {name: hood air flap, kind: hole, side: far, u: [508, 860], v: [2075, 2400]}
+  - {name: garden drain, kind: hole, side: floor, u: [4168, 4216], v: [522, 570]}
   - {name: drain into the rear tank, kind: hole, side: floor, u: [3770, 3830], v: [370, 430]}
   - {name: sink drain, kind: hole, side: floor, u: [4310, 4370], v: [1605, 1665]}
-  - {name: dosing machine drain, kind: hole, side: floor, u: [4220, 4280], v: [560, 620]}
+  - {name: dosing machine drain, kind: hole, side: floor, u: [4322, 4382], v: [560, 620]}
   - {name: battery lead A plus, kind: hole, side: floor, u: [2258, 2282], v: [1678, 1702]}
   - {name: battery lead A minus, kind: hole, side: floor, u: [2323, 2347], v: [1678, 1702]}
   - {name: battery lead B plus, kind: hole, side: floor, u: [2393, 2417], v: [1678, 1702]}
   - {name: battery lead B minus, kind: hole, side: floor, u: [2458, 2482], v: [1678, 1702]}
   - {name: battery lead signals A, kind: hole, side: floor, u: [2288, 2312], v: [1743, 1767]}
   - {name: battery lead signals B, kind: hole, side: floor, u: [2425, 2449], v: [1743, 1767]}
-  - {name: pipes to the upper unit, kind: hole, side: rear, u: [1520, 1600], v: [795, 875]}
+  - {name: pipes to the upper unit, kind: hole, side: rear, u: [560, 640], v: [2060, 2140]}
 blocks:
   - {name: low power box, kind: space, number: TH01-PWR-DST-2001-A, boxes: [[100, 1100, -137, 213, -453, -153]], kg: {power_wiring: 10, interior: 4}, label: ASSUMED}
   - {name: chemical box, kind: space, number: TH01-GRW-DOS-2001-A, boxes: [[100, 640, 1933, 2283, -453, -153]], kg: {garden_doser: 17}, label: ASSUMED}
@@ -55,12 +55,12 @@ blocks:
   - {name: catch tank, kind: space, number: TH01-WAT-GRY-2002-A, boxes: [[10, 490, 1650, 2140, 440, 610]], kg: {water_system: 4}, label: ASSUMED, inside: [stairs]}
   - {name: entrance cupboard, kind: space, number: TH01-INT-STR-2003-A, boxes: [[1215, 1560, 0, 849, 0, 1990]], kg: {interior: 14}, label: ASSUMED}
   - {name: garden tanks, kind: space, number: TH01-WAT-FRS-2001-A, boxes: [[1610, 1970, 5, 755, 0, 490]], kg: {water_system: 18.6}, label: ASSUMED}
-  - {name: drinking water, kind: space, number: TH01-WAT-FRS-2002-A, boxes: [[2155, 3130, 45, 775, 175, 515]], kg: {water_system: 19}, label: ASSUMED}
+  - {name: drinking water, kind: space, number: TH01-WAT-FRS-2002-A, boxes: [[2170, 3115, 45, 775, 175, 515]], kg: {water_system: 19}, label: ASSUMED}
   - {name: water treatment, kind: space, number: TH01-WAT-FRS-2003-A, boxes: [[2216, 2616, 1590, 2045, 240, 765]], kg: {water_system: 48}, label: ASSUMED}
   - {name: 'root trays, vines above', kind: space, number: TH01-GRW-SUN-2001-A, boxes: [[1600, 3130, 40, 800, 515, 2440]], kg: {garden_doser: 90}, label: ASSUMED}
   - {name: stacked shelves, kind: space, number: TH01-GRW-SHV-2001-A, boxes: [[3206, 4203, 0, 600, 1600, 1950]], kg: {garden_doser: 9}, label: ASSUMED}
   - {name: kitchen, kind: space, number: TH01-INT-KIT-2001-A, boxes: [[4246, 4666, 1586, 2146, 0, 900]], kg: {interior: 22, water_system: 32}, label: ASSUMED}
-  - {name: side wall 1, kind: space, number: TH01-GRW-DOS-2002-A, boxes: [[3173, 3203, 252, 620, 0, 1250], [3173, 3203, 0, 252, 175, 1250]], kg: {garden_doser: 8}, label: ASSUMED}
+  - {name: side wall 1, kind: space, number: TH01-GRW-DOS-2002-A, boxes: [[3171, 3201, 252, 620, 0, 1250], [3171, 3201, 0, 252, 175, 1250]], kg: {garden_doser: 8}, label: ASSUMED}
   - {name: dosing machine, kind: space, number: TH01-GRW-DOS-2003-A, boxes: [[3206, 4203, 50, 660, 175, 1255]], kg: {garden_doser: 162.5}, label: ASSUMED}
   - {name: power bay, kind: space, number: TH01-PWR-INV-2001-A, boxes: [[2184, 3366, 1536, 2146, 1340, 2420]], kg: {power_wiring: 85, interior: 25}, label: ASSUMED}
   - {name: table, kind: space, number: TH01-INT-LNG-2001-A, boxes: [[1680, 2180, 880, 1280, 0, 40]], kg: {interior: 0.1}, label: ASSUMED, home: [0, 0, 710]}
@@ -70,7 +70,7 @@ blocks:
   - {name: bed, kind: space, number: TH01-INT-BED-2001-A, boxes: [[-2420, -390, 60, 1590, 1149, 1349]], kg: {interior: 28}, label: ASSUMED}
   - {name: clothes shelf, kind: space, number: TH01-INT-STR-2004-A, boxes: [[-360, -40, 0, 950, 1149, 2049]], kg: {interior: 15}, label: ASSUMED}
   - {name: bed wall, kind: space, number: TH01-INT-LIN-2003-A, boxes: [[-30, 0, 0, 1638, 1149, 2440]], kg: {interior: 16}, label: ASSUMED}
-  - {name: 'outdoor unit, rear', kind: space, number: TH01-CLI-HPM-2003-A, boxes: [[4823, 5193, 1500, 2220, 0, 495]], kg: {climate: 25}, label: ASSUMED}
+  - {name: 'outdoor unit, rear', kind: space, number: TH01-CLI-HPM-2003-A, boxes: [[4823, 5193, 1560, 2280, 0, 495]], kg: {climate: 25}, label: ASSUMED}
   - {name: bed door, kind: space, number: TH01-INT-LIN-2004-A, boxes: [[0, 500, 2091, 2146, 1149, 2290]], kg: {interior: 6}, label: ASSUMED}
   - {name: worktop beside the sink, kind: space, number: TH01-INT-KIT-2002-A, boxes: [[4081, 4246, 1586, 2146, 832, 900]], kg: {interior: 3}, label: ASSUMED}
   - {name: hob block, kind: space, number: TH01-INT-KIT-2003-A, boxes: [[4093, 4246, 1586, 2146, 0, 832], [3884, 4093, 1586, 1894, 0, 832], [3884, 4093, 1894, 2146, 175, 832]], kg: {interior: 17}, label: ASSUMED}
@@ -83,15 +83,15 @@ blocks:
   - {name: food drawers, kind: space, number: TH01-INT-STR-2005-A, boxes: [[2216, 2616, 1546, 2046, 985, 1335]], kg: {interior: 6}, label: ASSUMED}
   - {name: extinguisher, kind: space, number: TH01-INT-STR-2006-A, boxes: [[1990, 2080, 2040, 2140, 700, 1150]], kg: {interior: 1}, label: ASSUMED}
   - {name: garden glass front, kind: space, number: TH01-GRW-SUN-2002-A, boxes: [[1562, 3188, 806, 844, 0, 1950]], kg: {garden_doser: 30}, label: ASSUMED}
-  - {name: rear guard bar, kind: space, number: TH01-CHA-GRD-2001-A, boxes: [[4848, 4920, -60, 2206, -325, -225]], kg: {rear_guard_tape: 30}, label: ASSUMED}
-  - {name: rear steps, kind: space, number: TH01-INT-STR-2007-A, boxes: [[2490, 3240, 860, 1520, 0, 110]], kg: {interior: 12}, label: ASSUMED, home: [2460, -110, -338]}
+  - {name: rear guard bar, kind: space, number: TH01-CHA-GRD-2001-A, boxes: [[4935, 5007, -60, 2206, -285, -185]], kg: {rear_guard_tape: 30}, label: ASSUMED}
+  - {name: rear steps, kind: space, number: TH01-INT-STR-2007-A, boxes: [[2490, 3240, 860, 1520, 0, 110]], kg: {interior: 12}, label: ASSUMED, home: [2545, -110, -338]}
   - {name: garden tanks 2, kind: space, number: TH01-WAT-FRS-2004-A, boxes: [[1970, 2150, 255, 760, 0, 490]], kg: {water_system: 6.4}, label: ASSUMED}
   - {name: air exchanger, kind: space, number: TH01-CLI-HPM-2004-A, boxes: [[565, 1136, 250, 853, 2150, 2391]], kg: {climate: 14.5}, label: ASSUMED, inside: [shelf over the bath]}
   - {name: pots pull-out, kind: space, number: TH01-INT-STR-2008-A, boxes: [[2216, 2616, 1590, 2045, 770, 975]], kg: {interior: 6}, label: ASSUMED}
   - {name: 'worktop, one piece', kind: space, number: TH01-INT-KIT-2007-A, boxes: [[3366, 4081, 1516, 2146, 832, 900]], kg: {interior: 13}, label: ASSUMED}
   - {name: fire wall beside the fridge, kind: space, number: TH01-INT-KIT-2008-A, boxes: [[3864, 3884, 1586, 1894, 0, 832], [3864, 3884, 1894, 2146, 175, 832]], kg: {interior: 4}, label: ASSUMED}
   - {name: fire blanket, kind: space, number: TH01-INT-KIT-2009-A, boxes: [[3250, 3330, 1506, 1536, 1000, 1250]], kg: {interior: 1}, label: ASSUMED}
-  - {name: 'side wall 1, removable end', kind: space, number: TH01-GRW-DOS-2004-A, boxes: [[3173, 3203, 620, 800, 0, 1250]], kg: {garden_doser: 1}, label: ASSUMED}
+  - {name: 'side wall 1, removable end', kind: space, number: TH01-GRW-DOS-2004-A, boxes: [[3171, 3201, 620, 800, 0, 1250]], kg: {garden_doser: 1}, label: ASSUMED}
   - {name: eye and skin rinse, kind: space, number: TH01-INT-STR-2009-A, boxes: [[2790, 3110, 250, 550, 1700, 2100]], kg: {interior: 5}, label: ASSUMED, inside: ['root trays, vines above']}
   - {name: 'stool 1, NOT before a gas test', kind: space, number: TH01-INT-LNG-2002-A, boxes: [[1250, 1610, 900, 1260, 0, 450]], kg: {interior: 0.1}, label: ASSUMED}
   - {name: 'stool 2, NOT before a gas test', kind: space, number: TH01-INT-LNG-2003-A, boxes: [[1520, 1880, 1330, 1690, 0, 450]], kg: {interior: 0.1}, label: ASSUMED}
@@ -103,8 +103,8 @@ blocks:
   - {name: inside main switch, kind: space, number: TH01-INT-STR-2010-A, boxes: [[3060, 3240, 1530, 1536, 1400, 1650]], kg: {interior: 2}, label: ASSUMED}
   - {name: grab bar at the bath window, kind: space, number: TH01-INT-STR-2011-A, boxes: [[1110, 1140, 150, 180, 960, 1460]], kg: {interior: 1}, label: ASSUMED}
   - {name: coat hooks, kind: space, number: TH01-INT-STR-2012-A, boxes: [[620, 1160, 1450, 1608, 1000, 1850]], kg: {interior: 1}, label: ASSUMED}
-  - {name: 'tail lamp, sun side', kind: space, number: TH01-CHA-GRD-2002-A, boxes: [[4920, 5193, -60, 90, -325, -225]], kg: {rear_guard_tape: 2}, label: ASSUMED}
-  - {name: 'tail lamp, door side', kind: space, number: TH01-CHA-GRD-2003-A, boxes: [[4920, 5193, 2056, 2206, -325, -225]], kg: {rear_guard_tape: 2}, label: ASSUMED}
+  - {name: 'tail lamp, sun side', kind: space, number: TH01-CHA-GRD-2002-A, boxes: [[5010, 5193, -60, 90, -285, -185]], kg: {rear_guard_tape: 2}, label: ASSUMED}
+  - {name: 'tail lamp, door side', kind: space, number: TH01-CHA-GRD-2003-A, boxes: [[5010, 5193, 2056, 2206, -285, -185]], kg: {rear_guard_tape: 2}, label: ASSUMED}
   - {name: floor battery 1, kind: space, number: TH01-PWR-BAT-2001-A, boxes: [[2744, 3397, 634, 1024, -491, -202]], kg: {battery: 95}, label: ASSUMED}
   - {name: floor battery 2, kind: space, number: TH01-PWR-BAT-2002-A, boxes: [[2744, 3397, 1122, 1512, -491, -202]], kg: {battery: 95}, label: ASSUMED}
   - {name: 'floor battery, front cross tube', kind: space, number: TH01-PWR-BAT-2003-A, boxes: [[2584, 2664, 352, 1794, -287, -207]], kg: {battery: 30}, label: ASSUMED}
@@ -113,27 +113,24 @@ blocks:
   - {name: 'floor battery, side beam, door', kind: space, number: TH01-PWR-BAT-2006-A, boxes: [[2664, 3652, 1533, 1573, -287, -207]], kg: {battery: 29}, label: ASSUMED}
   - {name: 'floor battery, fire floor', kind: space, number: TH01-PWR-BAT-2007-A, boxes: [[2584, 3732, 352, 1794, -197, -155]], kg: {battery: 34}, label: ASSUMED}
   - {name: 'floor battery, guard', kind: space, number: TH01-PWR-BAT-2008-A, boxes: [[2700, 3405, 610, 1536, -562, -524]], kg: {battery: 37}, label: ASSUMED}
-  - {name: 'floor battery gas pipe, sun', kind: space, number: TH01-PWR-BAT-2009-A, boxes: [[3732, 4840, 788, 870, -386, -304]], kg: {battery: 16}, label: ASSUMED}
-  - {name: 'floor battery gas pipe, door', kind: space, number: TH01-PWR-BAT-2010-A, boxes: [[3732, 4840, 1276, 1358, -386, -304]], kg: {battery: 16}, label: ASSUMED}
-  - {name: battery gas pipes, kind: space, number: TH01-PWR-BAT-2011-A, boxes: [[4840, 4920, 110, 320, -140, 2640]], kg: {battery: 12}, label: ASSUMED}
-  - {name: 'battery gas pipes, upper part on the road', kind: space, number: TH01-PWR-BAT-2012-A, boxes: [[4840, 4920, 330, 1830, 2200, 2410]], kg: {battery: 8}, label: ASSUMED}
+  - {name: battery gas pipes, kind: space, number: TH01-PWR-BAT-2009-A, boxes: [[4843, 4925, 110, 320, -456, 2640]], kg: {battery: 12}, label: ASSUMED}
+  - {name: 'battery gas pipes, upper part on the road', kind: space, number: TH01-PWR-BAT-2010-A, boxes: [[4843, 4925, 330, 1830, 2200, 2410]], kg: {battery: 8}, label: ASSUMED}
   - {name: 'mixing fans, place kept', kind: space, number: TH01-CLI-HPM-2010-A, boxes: [[2100, 2900, 1135, 1335, 2340, 2440]], kg: {climate: 2}, label: ASSUMED}
   - {name: control cabinet, kind: space, number: TH01-AUT-CTL-2001-A, boxes: [[1215, 1560, 0, 600, 1995, 2440]], kg: {automation: 35}, label: ASSUMED}
-  - {name: 'garden top, front', kind: space, number: TH01-GRW-SUN-2003-A, boxes: [[1562, 3170, 815, 835, 1950, 2440]], kg: {garden_doser: 1.4}, label: ASSUMED}
+  - {name: 'garden top, front', kind: space, number: TH01-GRW-SUN-2003-A, boxes: [[1562, 3170, 815, 835, 1950, 2440]], kg: {garden_doser: 6.4}, label: ASSUMED}
   - {name: 'garden top, entrance end', kind: space, number: TH01-GRW-SUN-2004-A, boxes: [[1562, 1574, 0, 804, 1990, 2440]], kg: {garden_doser: 0.4}, label: ASSUMED}
   - {name: 'garden rear end, above the side wall', kind: space, number: TH01-GRW-SUN-2005-A, boxes: [[3155, 3170, 0, 804, 1250, 2440]], kg: {garden_doser: 1.2}, label: ASSUMED}
-  - {name: can for rejected batches, kind: space, number: TH01-GRW-DOS-2005-A, boxes: [[3690, 4170, 260, 600, 10, 130]], kg: {garden_doser: 2}, label: ASSUMED}
+  - {name: can for rejected batches, kind: space, number: TH01-GRW-DOS-2005-A, boxes: [[3690, 4165, 310, 640, 10, 130]], kg: {garden_doser: 2}, label: ASSUMED}
   - {name: bed door post, kind: space, number: TH01-INT-LIN-2007-A, boxes: [[-30, 0, 2106, 2146, 1149, 2440]], kg: {interior: 1}, label: ASSUMED}
   - {name: bed door strip with fan slot, kind: space, number: TH01-INT-LIN-2008-A, boxes: [[-30, 0, 1638, 2106, 2290, 2440]], kg: {interior: 1}, label: ASSUMED}
   - {name: 'cushions, lamps, shelf, tray at the bed', kind: space, number: TH01-INT-LNG-2004-A, boxes: [[-2420, -2280, 100, 1550, 1349, 1649]], kg: {interior: 4}, label: ASSUMED}
-  - {name: 'stair rail, room for it', kind: space, number: TH01-INT-STR-2013-A, boxes: [[230, 1000, 1640, 1680, 1155, 1900]], kg: {interior: 2}, label: ASSUMED}
+  - {name: 'stair rail, room for it', kind: space, number: TH01-INT-STR-2013-A, boxes: [[500, 1000, 1640, 1680, 1155, 1900]], kg: {interior: 2}, label: ASSUMED}
   - {name: padded edge over the stairs, kind: space, number: TH01-INT-LIN-2009-A, boxes: [[0, 20, 1658, 2086, 2292, 2328]], kg: {interior: 1}, label: ASSUMED}
-  - {name: front steps, kind: space, number: TH01-INT-STR-2014-A, boxes: [[2490, 3240, 860, 1520, 110, 220]], kg: {interior: 12}, label: ASSUMED, home: [-1372, 1430, -448]}
-  - {name: strap ring 1, kind: space, number: TH01-INT-STR-2015-A, boxes: [[2425, 2485, 850, 910, 0, 15]], kg: {interior: 0.5}, label: ASSUMED}
-  - {name: strap ring 2, kind: space, number: TH01-INT-STR-2016-A, boxes: [[2425, 2485, 1470, 1530, 0, 15]], kg: {interior: 0.5}, label: ASSUMED}
-  - {name: strap ring 3, kind: space, number: TH01-INT-STR-2017-A, boxes: [[4480, 4540, 850, 910, 0, 15]], kg: {interior: 0.5}, label: ASSUMED}
-  - {name: strap ring 4, kind: space, number: TH01-INT-STR-2018-A, boxes: [[4480, 4540, 1470, 1530, 0, 15]], kg: {interior: 0.5}, label: ASSUMED}
-  - {name: 'outdoor unit, rear, upper', kind: space, number: TH01-CLI-HPM-2011-A, boxes: [[4823, 5193, 1500, 2220, 545, 1040]], kg: {climate: 25}, label: ASSUMED}
+  - {name: strap ring 1, kind: space, number: TH01-INT-STR-2014-A, boxes: [[2425, 2485, 850, 910, 0, 15]], kg: {interior: 0.5}, label: ASSUMED}
+  - {name: strap ring 2, kind: space, number: TH01-INT-STR-2015-A, boxes: [[2425, 2485, 1470, 1530, 0, 15]], kg: {interior: 0.5}, label: ASSUMED}
+  - {name: strap ring 3, kind: space, number: TH01-INT-STR-2016-A, boxes: [[4480, 4540, 850, 910, 0, 15]], kg: {interior: 0.5}, label: ASSUMED}
+  - {name: strap ring 4, kind: space, number: TH01-INT-STR-2017-A, boxes: [[4480, 4540, 1470, 1530, 0, 15]], kg: {interior: 0.5}, label: ASSUMED}
+  - {name: 'outdoor unit, rear, upper', kind: space, number: TH01-CLI-HPM-2011-A, boxes: [[4823, 5193, 1560, 2280, 545, 1040]], kg: {climate: 25}, label: ASSUMED}
   - {name: 'garden top, in the skylight''s shaft', kind: space, number: TH01-GRW-SUN-2006-A, boxes: [[1724, 3170, 815, 835, 2440, 2550]], kg: {garden_doser: 0.3}, label: ASSUMED}
   - {name: machine mount bars, kind: space, number: TH01-GRW-DOS-2006-A, boxes: [[3246, 4182, 260, 660, 140, 170]], kg: {garden_doser: 0.5}, label: ASSUMED}
   - {name: 'garden rear end, in the skylight''s shaft', kind: space, number: TH01-GRW-SUN-2007-A, boxes: [[3155, 3170, 99, 804, 2440, 2550]], kg: {garden_doser: 0.1}, label: ASSUMED}
@@ -142,6 +139,21 @@ blocks:
   - {name: 'battery lead duct, flat', kind: space, number: TH01-PWR-DST-2004-A, boxes: [[2250, 2490, 1670, 2140, 175, 235]], kg: {power_wiring: 0.5}, label: ASSUMED}
   - {name: 'battery lead duct, up', kind: space, number: TH01-PWR-DST-2005-A, boxes: [[2250, 2490, 2055, 2140, 235, 1335]], kg: {power_wiring: 1}, label: ASSUMED}
   - {name: 24 V switch of the machine, kind: space, number: TH01-GRW-DOS-2007-A, boxes: [[3150, 3186, 844, 864, 1100, 1200]], kg: {garden_doser: 0.2}, label: ASSUMED}
+  - {name: 'floor battery gas pipe, sun 1', kind: space, number: TH01-PWR-BAT-2011-A, boxes: [[3405, 3700, 788, 870, -390, -290]], kg: {battery: 5}, label: ASSUMED}
+  - {name: 'floor battery gas pipe, sun 2', kind: space, number: TH01-PWR-BAT-2012-A, boxes: [[3700, 4732, 788, 870, -456, -374]], kg: {battery: 7}, label: ASSUMED}
+  - {name: 'floor battery gas pipe, sun 3', kind: space, number: TH01-PWR-BAT-2013-A, boxes: [[4650, 4732, 110, 788, -456, -374]], kg: {battery: 2}, label: ASSUMED}
+  - {name: 'floor battery gas pipe, sun 4', kind: space, number: TH01-PWR-BAT-2014-A, boxes: [[4732, 4843, 110, 192, -456, -374]], kg: {battery: 2}, label: ASSUMED}
+  - {name: 'floor battery gas pipe, door 1', kind: space, number: TH01-PWR-BAT-2015-A, boxes: [[3405, 3700, 1276, 1358, -390, -290]], kg: {battery: 5}, label: ASSUMED}
+  - {name: 'floor battery gas pipe, door 2', kind: space, number: TH01-PWR-BAT-2016-A, boxes: [[3700, 4832, 1276, 1358, -456, -374]], kg: {battery: 7}, label: ASSUMED}
+  - {name: 'floor battery gas pipe, door 3', kind: space, number: TH01-PWR-BAT-2017-A, boxes: [[4750, 4832, 238, 1276, -456, -374]], kg: {battery: 2}, label: ASSUMED}
+  - {name: 'floor battery gas pipe, door 4', kind: space, number: TH01-PWR-BAT-2018-A, boxes: [[4832, 4843, 238, 320, -456, -374]], kg: {battery: 2}, label: ASSUMED}
+  - {name: number plate and lamp, kind: space, number: TH01-CHA-GRD-2004-A, boxes: [[5008, 5020, 920, 1226, -345, -190]], kg: {rear_guard_tape: 0.5}, label: ASSUMED}
+  - {name: rear marker lamps, kind: space, number: TH01-CHA-GRD-2005-A, boxes: [[4816, 4841, -120, 2266, 2415, 2440]], kg: {rear_guard_tape: 0.5}, label: ASSUMED}
+  - {name: 'drip tray, lower unit', kind: space, number: TH01-CLI-HPM-2012-A, boxes: [[4823, 5193, 1560, 2280, -30, -5]], kg: {climate: 1}, label: ASSUMED}
+  - {name: 'drip tray, upper unit', kind: space, number: TH01-CLI-HPM-2013-A, boxes: [[4823, 5193, 1560, 2280, 505, 535]], kg: {climate: 1}, label: ASSUMED}
+  - {name: 'table and stools, folded', kind: space, number: TH01-INT-LNG-2005-A, boxes: [[2490, 3240, 860, 1520, 110, 560]], kg: {interior: 14}, label: ASSUMED}
+  - {name: 'eye rinse, hose and head', kind: space, number: TH01-INT-STR-2018-A, boxes: [[3100, 3145, 846, 906, 1000, 1200]], kg: {interior: 0.5}, label: ASSUMED}
+  - {name: alarm display, kind: space, number: TH01-AUT-CTL-2002-A, boxes: [[1010, 1160, 1638, 1668, 1400, 1600]], kg: {automation: 0.5}, label: ASSUMED}
   - {name: roof panel far 1, kind: space, number: TH01-PWR-SOL-2001-A, boxes: [[-2516, -462, 1143, 2235, 2600, 2635]], kg: {solar: 14}, label: ASSUMED}
   - {name: roof panel far 2, kind: space, number: TH01-PWR-SOL-2002-A, boxes: [[-452, 1602, 1143, 2235, 2600, 2635]], kg: {solar: 14}, label: ASSUMED}
   - {name: roof panel sun 1, kind: space, number: TH01-PWR-SOL-2003-A, boxes: [[-2516, -462, -64, 1028, 2600, 2635]], kg: {solar: 14}, label: ASSUMED}
@@ -155,7 +167,6 @@ undrawn:
   - {line: interior, item: 'floor, wall and ceiling finishes, trim, lamps', kg: 81, at: [2038, 1073, 1900]}
   - {line: interior, item: entry steps, kg: 12, at: [1493, 1846, 200]}
   - {line: safety, item: alarms, kg: 25, at: [2038, 1073, 1900]}
-  - {line: rear_guard_tape, item: rear guard and tape, kg: 1.0, at: [4776, 1073, -330]}
   - {line: raised_part, item: 'lining, wiring, heating of deck', kg: 20, at: [-1300, 1946, 1249]}
   - {line: shell, item: stiffer shell at the step, kg: 25, at: [100, 1073, 1200]}
   - {line: raised_part, item: second ladder at the deck, kg: 4, at: [-1300, 1946, 1249]}
@@ -179,6 +190,7 @@ undrawn:
   - {line: interior, item: bars at the bed windows, kg: 11, at: [-1300, 1946, 1249]}
   - {line: interior, item: ladder parts that stay in the house, kg: 9, at: [1125, 685, 950]}
   - {line: interior, item: 'smoke door, more than a plain leaf', kg: 16, at: [250, 2118, 1720]}
+  - {line: shell, item: patches at the hood opening, kg: 11, at: [500, 1892, 574]}
   - {line: small_items, item: Wet root media left in the trays, kg: 35.0, at: [2365, 420, 1478]}
   - {line: small_items, item: Living plants, kg: 15.0, at: [2365, 420, 1478]}
   - {line: small_items, item: Water left in channels and pipes, kg: 8.0, at: [3704, 300, 1775]}
@@ -204,4 +216,4 @@ undrawn:
   - {line: chassis, item: neck, kg: 354.6, at: [-1150, 1073, 900]}
   - {line: chassis, item: lower frame, kg: 827.4, at: [2338, 1073, -290]}
   - {line: chassis, item: axles and wheels, kg: 415.0, at: [3193, 1073, -440]}
-list_kg: {power_wiring: 187.0, interior: 484.3, garden_doser: 377.1, water_system: 170.0, bathroom: 60.3, raised_part: 64.0, climate: 169.5, rear_guard_tape: 35.0, battery: 515.0, automation: 42.0, solar: 194.0, safety: 34.0, shell: 920.9, windows_doors: 321.0, small_items: 157.0, travel_water: 27.0, cargo: 150.0, chassis: 1597.0}
+list_kg: {power_wiring: 187.0, interior: 486.8, garden_doser: 382.1, water_system: 170.0, bathroom: 60.3, raised_part: 64.0, climate: 171.5, rear_guard_tape: 35.0, battery: 515.0, automation: 42.5, solar: 194.0, safety: 34.0, shell: 931.9, windows_doors: 321.0, small_items: 157.0, travel_water: 27.0, cargo: 150.0, chassis: 1597.0}

@@ -176,6 +176,24 @@ put("24 V switch of the machine", [3150, 3186, 844, 864, 1100, 1200], kind="dosi
 E["floor"] = 845
 for k_, x_ in b.items():
     if x_["box"][5] < 0 and k_ != "battery box": x_["box"] = [*x_["box"][:4], x_["box"][4] - 8, x_["box"][5] - 8]
+# findings of the separate reader (compliance thread, reports/gate-3/plan-5-against-rules.md, 7aada45). Heights below the floor are over the road less 845
+for n_ in ("floor battery gas pipe, sun", "floor battery gas pipe, door", "front steps"): b.pop(n_)      # the front steps ride in the truck: from inside a locked house nobody gets them on arrival
+GP = dict(kind="power", outside="rear")      # falling to 430 over the road under the tank, then to the sun side and up between wall and guard bar (sim/floor-pack/dec-055.yaml)
+for n_, q_, m_ in (("sun 1", [3405, 3700, 788, 870, -390, -290], 5), ("sun 2", [3700, 4732, 788, 870, -456, -374], 7), ("sun 3", [4650, 4732, 110, 788, -456, -374], 2), ("sun 4", [4732, 4843, 110, 192, -456, -374], 2),
+                   ("door 1", [3405, 3700, 1276, 1358, -390, -290], 5), ("door 2", [3700, 4832, 1276, 1358, -456, -374], 7), ("door 3", [4750, 4832, 238, 1276, -456, -374], 2), ("door 4", [4832, 4843, 238, 320, -456, -374], 2)): put(f"floor battery gas pipe, {n_}", q_, kg={"battery": m_}, **GP)
+put("battery gas pipes", [4843, 4925, 110, 320, -456, 2640]); put("battery gas pipes, upper part on the road", [4843, 4925, 330, 1830, 2200, 2410])
+put("rear guard bar", [4935, 5007, -60, 2206, -285, -185]); put("tail lamp, sun side", [5010, 5193, -60, 90, -285, -185]); put("tail lamp, door side", [5010, 5193, 2056, 2206, -285, -185]); put("number plate and lamp", [5008, 5020, 920, 1226, -345, -190], outside="rear"); put("rear marker lamps", [4816, 4841, -120, 2266, 2415, 2440], outside="rear")
+put("outdoor unit, rear", [4823, 5193, 1560, 2280, 0, 495]); put("outdoor unit, rear, upper", [4823, 5193, 1560, 2280, 545, 1040]); put("drip tray, lower unit", [4823, 5193, 1560, 2280, -30, -5], kind="climate", outside="rear", kg={"climate": 1}); put("drip tray, upper unit", [4823, 5193, 1560, 2280, 505, 535], kind="climate", outside="rear", kg={"climate": 1}); C["over_budget"]["climate"] += 2
+c["holes"].pop("pipes to the upper unit"); c["holes"]["pipes to the rear unit"] = ["rear", 1980, 2060, 2060, 2140]; c["holes"]["pipes to the upper unit"] = ["rear", 560, 640, 2060, 2140]      # out behind the indoor units, down on the outside
+put("stair rail, room for it", [500, 1000, 1640, 1680, 1155, 1900]); c["holes"]["hood air flap"] = ["far", 508, 860, 2075, 2400]      # clear of the open bed door, 1,144 cm2
+C["spread"]["patches at the hood opening"] = dict(line="shell", kg=11, x="stairs")
+put("table and stools, folded", [2490, 3240, 860, 1520, 110, 560], soft=True, mode="road", kg={"interior": 14})      # strapped to the rear steps' packet in the aisle: both stools side by side (720 x 360), legs of 690 and the top beside them. Not at the machine: its front feet need y 650 to 730
+put("eye rinse, hose and head", [3100, 3145, 846, 906, 1000, 1200], soft=True, kg={"interior": .5}); put("alarm display", [1010, 1160, 1638, 1668, 1400, 1600], soft=True, kg={"automation": .5}); C["over_budget"]["automation"] += .5
+b["garden top, front"]["kg"] = {"garden_doser": 6.4}; C["over_budget"]["garden_doser"] += 5      # 9 kg net for the garden's top (interior thread)
+# places from the garden thread (garden/floor_points.py, gate3/garden-safe-food d75e38f5); garden window ends at the garden's rear end, so that end and side wall 1 meet solid wall
+c["glass"][0] = ["south", 1665, 3100, 800, 2300]
+put("can for rejected batches", [3690, 4165, 310, 640, 10, 130]); put("drinking water", [2170, 3115, 45, 775, 175, 515], liters=167); put("side wall 1", [3171, 3201, 0, 620, 0, 1250]); put("side wall 1, removable end", [3171, 3201, 620, 800, 0, 1250])
+H_["garden drain"] = ["floor", 4168, 4216, 522, 570]; H_["dosing machine drain"] = ["floor", 4322, 4382, 560, 620]      # tray and funnel, outside the stretch without floor bolts; plumbing has to follow
 C["concepts"][A] = c
 
 

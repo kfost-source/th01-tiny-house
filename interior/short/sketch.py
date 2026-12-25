@@ -12,7 +12,7 @@ garden = [("cup-\nboard", "living", 1215, 1560, 0, 849), ("garden", "garden", 16
 bay = ("power bay, plant\nshelves and pots\nbelow", "power", 2580, 3765, 1536, 2146); kitchen = ("sink, fridge", "living", 3770, 4646, 1646, 2146); kit = ("worktop, fridge  |  hob  |  sink", "living", 3366, 4666, 1586, 2146); bay2 = (bay[0], "power", 2184, 3366, 1536, 2146); hatch2 = (2246, 3046); hob = ("hob", "living", 1980, 2575, 1586, 2146); hatch = (2640, 3440)
 bed = [("bed", "living", -2420, -390, 60, 1590), ("clothes", "living", -360, -40, 0, 950)]
 # windows: side, from, to, height of the glass box, is it a way out
-out = [("sun", -2050, -1100, 800, 1), ("far", -1800, -850, 800, 1), ("sun", 500, 1160, 1170, 1), ("sun", 1665, 3515, 1500, 0)]
+out = [("sun", -2050, -1100, 800, 1), ("far", -1800, -850, 800, 1), ("sun", 500, 1160, 1170, 1), ("sun", 1665, 3100, 1500, 0)]
 V = {
     "1 - table by the entrance": dict(door=(1040, 1946), hatch=hatch2, fixed=bed + bath + garden + [bay2, kit],
         fold=[("stool", "living", 1250, 1610, 900, 1260), ("table\n500 x 400", "table", 1680, 2180, 880, 1280), ("stool", "living", 1520, 1880, 1330, 1690)], glass=out + [("rear", 700, 1460, 1930, 1)],

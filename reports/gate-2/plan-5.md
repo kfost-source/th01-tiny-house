@@ -8,26 +8,32 @@
 
 | | Value | Evidence |
 | --- | --- | --- |
-| Weight on the road | about 5,505 kg of 5,670, with 120 kg of belongings in the truck | CALCULATED; the weight study's list (`sim/weight/chosen/`, about 5,519 likely, 5,609 in the middle) counts for the sum, this one for the balance |
-| Hitch share | 19.3%, at least 18.8 asked | CALCULATED, axles 5.63 m behind the pin |
+| Weight on the road | about 5,526 kg of 5,670, with 120 kg of belongings in the truck | CALCULATED; the weight study's list (`sim/weight/chosen/`, about 5,519 likely, 5,609 in the middle) counts for the sum, this one for the balance |
+| Hitch share | 19.5%, at least 18.8 asked | CALCULATED, axles 5.63 m behind the pin; the whole play of the axles is left for the weighing |
 | Load over the truck | 141 kg of 145 | CALCULATED |
 | Growing area | trays 1.10 m², vine wall 1.61, high shelf 0.56, low shelves 1.20 | CALCULATED; the garden study's own count differs, it leaves out what cannot be reached |
 | Storage | 0.98 m³ by share of box, not measured in real litres | CALCULATED, shares ASSUMED |
-| Glass | 4.30 m² sun side, 2.23 other walls, 1.72 roof | CALCULATED |
-| Way through the house | 700 mm at the narrowest | CALCULATED |
+| Glass | 3.68 m² sun side, 2.23 other walls, 1.72 roof | CALCULATED |
+| Way through the house | 700 mm at the narrowest, table and stools put away | CALCULATED |
 
 ## Places that are new
 
 - **Dosing machine 450 mm forward and 45 toward the walkway,** x 3,206 to 4,203, y 50 to 660, unchanged itself. Its screen, stop button and main switch are on its rear end; there 473 mm are now free, and nothing may stand in them. The garden loses 450 mm of trays and vines, about 20 g of food a day of 400 (garden study). The high shelf goes up to z 1,600 to 1,950, so the machine can be filled from the top. Side wall 1 and the last trays lift out for its front service door.
-- **Water treatment** under the power bay, above a closed duct with the battery leads. Drinking tank 165 mm shorter, 170 L instead of 200 in this plan.
-- **Finished floor 845 mm above the road,** 8 more than before. What hangs under it keeps its height over the road; the rear guard bar's lower edge is 520.
+- **Water treatment** under the power bay, above a closed duct with the battery leads. Drinking tank 165 mm shorter, 167 L instead of 200 in this plan.
+- **Finished floor 845 mm above the road,** 8 more than before. What hangs under it keeps its height over the road; the rear guard bar's lower edge is 560, at x 4,935 to 5,007, agreed with the trailer study. The gas pipes rise between bar and wall, and fall to 430 under the dirty tank.
+- **Garden window** 1.44 x 1.50 m, 2.15 m² instead of 2.78, x 1,665 to 3,100, so the garden's rear end meets solid wall. It cannot usefully start farther forward: the garden's front end needs its solid wall at 1,600. Light by hand: 8% less glass in the whole house. The lost part lay mostly behind the machine and the shelf, so the room should lose less than that. ESTIMATE, the daylight run comes later.
 - **Battery** after DEC-055, between the axle tubes. Rear dirty tank behind the rear axle.
-- **Climate units:** bare indoor units on the rear wall, one over the plant shelf, one over the sink. Both outdoor units on the rear wall, door side, one above the other. The front place is free.
-- **Garden** closed to the ceiling with clear film in light frames that lift out, about 3 kg (ASSUMED). Rear end at x 3,155 to 3,170, y 0 to 804, 1.3 m ahead of the room unit. A strip goes up into the skylight's shaft.
+- **Climate units:** bare indoor units on the rear wall, one over the plant shelf, one over the sink. Both outdoor units on the rear wall, door side, one above the other, 100 mm beside the glass door's hole, with a drip tray each. Their pipes go out behind the indoor units and down outside; the sun-side pair has to cross over the glass door, not drawn.
+- **Garden** closed to the ceiling with clear film in light frames that lift out, about 9 kg net (garden thread). Rear end at x 3,155 to 3,170, y 0 to 804, 1.3 m ahead of the room unit. A strip goes up into the skylight's shaft.
 - **Entrance cupboard** 849 deep and 1,990 high, control cabinet above it. No mushrooms in the first build.
-- **Bed:** smoke door hinged at the door-side wall, opens over the stairs. 453 mm stay beside the top steps only: provisional until somebody has climbed a full-size cardboard model.
-- **Kitchen:** one worktop without a joint, fire wall beside the refrigerator, no window behind the hob. Hood air comes in at x 360 to 860, z 2,075 to 2,295.
-- **Can for the dosing machine's rejected batches:** a drawer under the machine. Under a bench by the glass door it would have left 486 of 760 mm of the way out.
+- **Bed:** smoke door hinged at the door-side wall, opens over the stairs. 453 mm stay beside the open door; the rail starts behind it, at x 500: provisional until somebody has climbed a full-size cardboard model.
+- **Kitchen:** one worktop without a joint, fire wall beside the refrigerator, no window behind the hob. Hood air comes in at x 508 to 860, z 2,075 to 2,400, 1,144 cm², clear of the open bed door. Its patches, 11 kg, are in the weight now; the shell study has to run again with this place.
+- **Can for the dosing machine's rejected batches:** a drawer under the machine, x 3,690 to 4,165, that slides out to the walkway. Under a bench by the glass door it would have left 486 of 760 mm of the way out.
+
+- **Front steps ride in the truck,** so somebody can step in on arrival.
+- **Table and stools on the road:** strapped to the rear steps' packet in the aisle, x 2,490 to 3,240, 14 kg, in the balance. At home the stools must stack and stand under the table when nobody sits; that needs stools that stack (ASSUMED).
+- **Eye rinse** in front of the garden's glass, alarm display at eye height by the front door, number plate over the guard bar, five red lamps under the roof's edge.
+- **No diesel on board:** the heater, its fuel and the box with the two cans are gone (DEC-058). Nothing stands in for them.
 
 ## Daylight, SIMULATED for plan 4
 
@@ -58,21 +64,22 @@ Share of daytime hours when three quarters of the lower room has 300 lux or more
 
 ## Open
 
+- **With two people at the table, 456 mm stay before the front door and 348 before the bath door; our rule is 600.** No place for two stools was found that keeps both free while people sit. The seats are closed until the gas test anyway.
+- The extinguisher hangs in the working space before the breaker panel.
+- One knock at the rear can take both outdoor units at once, the only heating.
 - **The garden front's rear post now ends under the skylight's hole,** so no ceiling holds its head. Drawn is a rail that runs on to the ceiling behind the hole; nobody has calculated it.
 - **Water treatment above battery leads,** with only a closed duct between them, and the duct shares 100 mm behind the food drawers with the bay's air pipe. Electrical, fire and plumbing have not read it.
-- Floor holes: the garden tray's new place is not known yet. The hole into the rear tank, x 3,800, y 400, now lies under the can for rejected batches.
-- The rear guard bar may move about 120 mm back so that the gas pipes fit ahead of it (trailer study). Drawn at its old place.
+- Floor holes: tray at x 4,192, y 546 and funnel at x 4,352, y 590 are the garden thread's; plumbing has not confirmed the pipes. The hole into the rear tank, x 3,800, y 400, now lies under the can for rejected batches.
 - The machine's front mount needs garden's longer floor plate, not drawn. Its 24 V switch hangs on the garden front's rear post. The 60 L cleaning tub is meant to fold into the entrance cupboard, not drawn.
-- Outdoor units one above the other: the 50 mm between them is ASSUMED, the maker's distances for air have not been read. The lower one starts 40 mm beside the glass door's hole; gas from a leak outdoors could reach that door.
+- Outdoor units one above the other: the 50 mm between them is ASSUMED, the maker's distances for air have not been read. Gas from a leak outdoors could reach that door.
 - How the doors open after the front has slid down, where the eight loose panels go in a storm, and headroom at the bed: not worked out.
-- The garden's top will be three clear panels that swing out, with aluminium ends: about 13 kg more than the film drawn here, and about 13% less light in the darkest places (told by the interior thread, not in the numbers above).
 - A frame part crosses the front dirty tank (trailer study).
 - Upper gas pipes are drawn in their road position only. Steps are drawn as packets.
 - Daylight for plan 5. The full test suite, which GitHub runs with the pull request. Nothing is in Onshape.
 
 ## Checks
 
-- Plan check: nothing missing. FreeCAD to STEP 3798 of 3798, to Blender 4557 of 4557, PASS. Clash check PASS, 571 close pairs, 0 unplanned.
-- The drawing tool ends with FAIL on weight, 6,084 kg: for each budget line it takes the largest of drawn, planned and old budget.
-- Plan 3 and plan 4 were read by the interior thread. **Plan 5 has not been read by a separate reviewer yet.**
+- Plan check: nothing missing. FreeCAD to STEP 3978 of 3978, to Blender 4773 of 4773, PASS. Clash check PASS, 572 close pairs, 0 unplanned.
+- The drawing tool ends with FAIL on weight, 6,094 kg: for each budget line it takes the largest of drawn, planned and old budget.
+- Plan 3 and plan 4 were read by the interior thread. Plan 5 was read by the compliance thread (`reports/gate-3/plan-5-against-rules.md`, commit 7aada45), before the dosing machine moved. Its findings are worked in here or listed as open. **Nobody has read this last state.**
 - Run it: `PANELS=6 python interior/short/plan.py`, then `interior/short/cad_plan.py`, `interior/short/finalists.py short daylight`, `pytest tests/test_interior_short.py`.
