@@ -4,66 +4,71 @@
   399
  ],
  "panel_kg": {
-  "film": 1.14,
-  "glass": 2.44,
+  "film": 1.12,
+  "glass": 2.49,
   "polycarbonate": 1.36
  },
  "rows": {
-  "three panels": 3.43,
+  "three panels": 7.46,
   "rail": 0.82,
   "two channels": 1.0,
-  "strip in the skylight's well": 0.54,
+  "strip in the skylight's well": 0.5,
   "two sheets at the rear end": 3.43,
   "small parts": 2.22,
   "sheet at the entrance end": 1.36,
-  "not listed": 1.28
+  "not listed": 1.68
  },
- "total_kg": 14.1,
- "film_g": 169,
- "film_mj": 2.2,
- "strip_g": 57,
- "swing_needs_mm": 19.8,
- "moves_mm": 168.8,
- "polycarbonate_mj": 72,
- "film_share_for_limit": 0.018,
- "jump_n": 50,
- "rail_reserve": 6.9,
+ "total_kg": 18.5,
+ "film_g": {
+  "leaves": 213,
+  "strip": 23,
+  "panels": 107,
+  "all": 343
+ },
+ "film_mj": 7.9,
+ "etfe_was_g": 532,
+ "fluoride_limit_g": 1.9,
+ "swing_needs_mm": 13.6,
+ "gasket_mj": 7.6,
+ "moves_mm": 186.9,
+ "jump_n": 110,
+ "rail_reserve": 6.2,
  "rail_sag_mm": 1.9,
  "frame": {
   "all bolts": {
    "reserve": {
-    "post": 2.83,
-    "beam": 3.2,
-    "tube wall at a bolt": 4.01,
-    "foot angle": 1.81
+    "post": 2.42,
+    "beam": 2.45,
+    "tube wall at a bolt": 3.3,
+    "foot angle": 1.77
    },
-   "bolt_kn": 2.54,
-   "ceiling_kn": 0.46,
-   "gap_mm": 9.2,
-   "hz": 7.2
+   "bolt_kn": 2.6,
+   "ceiling_kn": 0.53,
+   "gap_mm": 11.7,
+   "hz": 6.7
   },
   "one bolt gone": {
    "reserve": {
-    "post": 2.77,
-    "beam": 3.06,
-    "tube wall at a bolt": 3.81,
-    "foot angle": 1.69
+    "post": 2.36,
+    "beam": 2.45,
+    "tube wall at a bolt": 3.15,
+    "foot angle": 1.59
    },
-   "bolt_kn": 2.73,
-   "ceiling_kn": 0.47,
-   "gap_mm": 9.6,
-   "hz": 7.2
+   "bolt_kn": 2.9,
+   "ceiling_kn": 0.54,
+   "gap_mm": 12.2,
+   "hz": 6.7
   },
   "one head loose": {
    "reserve": {
-    "post": 2.18,
-    "beam": 2.22,
-    "tube wall at a bolt": 1.84,
-    "foot angle": 1.76
+    "post": 1.93,
+    "beam": 1.91,
+    "tube wall at a bolt": 1.59,
+    "foot angle": 1.7
    },
-   "bolt_kn": 2.62,
-   "ceiling_kn": 0.52,
-   "gap_mm": 9.2,
+   "bolt_kn": 2.72,
+   "ceiling_kn": 0.57,
+   "gap_mm": 11.7,
    "hz": 1.0
   }
  }

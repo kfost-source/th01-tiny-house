@@ -91,5 +91,5 @@ def test_top_closes_and_holds():
     top = F.C["place"]["beams_z"][1] + F.C["tube"]["a"] + p["foot"] + V.panel()[1]
     assert abs(z[0] - top - p["above"]) < .1 and p["step"] < 12 < p["above"] and r["swing_needs_mm"] < p["inside"]      # comes out by lifting 12 mm, and stays under the rail
     assert all(min(f["reserve"].values()) >= F.C["factor"] and f["bolt_kn"] <= 3 and f["gap_mm"] < F.C["leaves"]["play"] for f in r["frame"].values())
-    assert r["jump_n"] < 650 and f"{r['total_kg']} kg" in REPORT and f"{r['film_g']} g" in REPORT and f"{r['panel_mm'][0]} x {r['panel_mm'][1]} mm" in REPORT
+    assert r["jump_n"] < 650 and f"{r['total_kg']} kg" in REPORT and all(f"{v} g" in REPORT for v in r["film_g"].values()) and "ETFE" not in F.C["chosen"] and f"{r['panel_mm'][0]} x {r['panel_mm'][1]} mm" in REPORT
     assert X.Front.__module__ == "combined" and "blind with tube" in F.C["hangs_on_upper_beam"]      # the plain front is left as it was
