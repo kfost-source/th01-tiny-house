@@ -116,6 +116,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **New 2026-12-25:** two stops for every charger in frost and the battery box held at 7 °C; locks for garden lamps on 120 V; two fixed heaters, 2,250 W together; what feeds each protection (`reports/gate-3/guard-supply.md`).
 - **Failure analysis, five points:** acted on in the report: water pump, smoke sensors, bay fans, hot-water tank, alarm battery.
 - **Bay above the dosing machine:** fits only if 957 x 520 x 980 mm is free after lining. No chemicals stored below it.
+- **Rule for now: no ground panels on wet ground.** A broken earth wire can put 116 V on a panel frame, and nothing cuts it fast enough. Three fixes are being compared.
 - **Not met:** 72 hours without sun (SYS-003). **Winter hours are preliminary and earlier ones are withdrawn.** January in Minneapolis, strict mode, diesel heater, room air round the tanks (proposed), from a full battery: 100% of stretches with a new battery, 18% aged; 74 and 0% if cold takes a tenth of the capacity. Climate's corrected loads are still to be put in. The requirement needs a decision.
 
 - **Weight:** see the 207 kg above; the first 147 kg left out the safety parts.
