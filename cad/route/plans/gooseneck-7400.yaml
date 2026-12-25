@@ -16,7 +16,7 @@ openings:
   - {name: bed window sun side, kind: window, side: sun, u: [-2050, -1100], v: [1390, 2190], opens: out}
   - {name: rear glass door, kind: door, side: rear, u: [700, 1460], v: [0, 1930], opens: out}
   - {name: bed window door side, kind: window, side: far, u: [-1800, -850], v: [1390, 2190], opens: out}
-  - {name: skylight, kind: skylight, side: roof, u: [1714, 3538], v: [89, 1030], opens: fixed}
+  - {name: skylight, kind: skylight, side: roof, u: [1714, 3538], v: [89, 995], opens: fixed}
   - {name: front door, kind: door, side: far, u: [1040, 1946], v: [0, 2050], opens: out}
   - {name: bay hatch, kind: hatch, side: far, u: [2246, 3046], v: [1450, 2350], opens: out}
   - {name: bed air intake, kind: hole, side: far, u: [120, 340], v: [2350, 2400]}
@@ -83,7 +83,7 @@ blocks:
   - {name: bay panel 2, kind: space, number: TH01-INT-LIN-2006-A, boxes: [[3336, 3366, 1586, 1894, 0, 1335], [3336, 3366, 1894, 2146, 175, 1335]], kg: {interior: 4}, label: ASSUMED}
   - {name: low shelves, kind: space, number: TH01-GRW-SHV-2002-A, boxes: [[2619, 3334, 1546, 2146, 175, 1335]], kg: {garden_doser: 20}, label: ASSUMED}
   - {name: food drawers, kind: space, number: TH01-INT-STR-2005-A, boxes: [[2216, 2616, 1590, 2045, 985, 1335]], kg: {interior: 6}, label: ASSUMED}
-  - {name: extinguisher, kind: space, number: TH01-INT-STR-2006-A, boxes: [[1990, 2080, 2040, 2140, 700, 1150]], kg: {interior: 1}, label: ASSUMED}
+  - {name: extinguisher, kind: space, number: TH01-INT-STR-2006-A, boxes: [[1172, 1262, 1612, 1712, 700, 1150]], kg: {interior: 1}, label: ASSUMED}
   - {name: garden glass front, kind: space, number: TH01-GRW-SUN-2002-A, boxes: [[1562, 3188, 806, 844, 0, 1950]], kg: {garden_doser: 30}, label: ASSUMED}
   - {name: rear guard bar, kind: space, number: TH01-CHA-GRD-2001-A, boxes: [[4935, 5007, -60, 2206, -285, -185]], kg: {rear_guard_tape: 30}, label: ASSUMED}
   - {name: rear steps, kind: space, number: TH01-INT-STR-2007-A, boxes: [[2490, 3240, 860, 1520, 0, 110]], kg: {interior: 12}, label: ASSUMED, home: [2545, -110, -338]}

@@ -41,7 +41,7 @@ interior,bay panel 1,4,2199,1866,1512,30
 interior,bay panel 2,4,3351,1866,1512,30
 garden_doser,low shelves,20,2976,1846,1600,715
 interior,food drawers,6,2416,1818,2005,400
-interior,extinguisher,1,2035,2090,1770,90
+interior,extinguisher,1,1217,1662,1770,90
 interior,rear steps,12,2865,1190,900,750
 climate,air exchanger,14.5,850,552,3116,571
 interior,pots pull-out,6,2416,1818,1452,400
@@ -173,7 +173,7 @@ windows_doors,window south 500,27.2,830,0,2285,660
 windows_doors,window south -2050,27.0,-1575,0,2635,950
 windows_doors,window rear 700,52.2,4676,1080,1810,760
 windows_doors,window far -1800,27.0,-1325,2146,2635,950
-windows_doors,skylight,58,2626,560,3285,1824
+windows_doors,skylight,58,2626,542,3285,1824
 windows_doors,door,32,1493,2146,1845,760
 water,drinking water on the road,14.7,2642,400,1190,945
 water,garden tanks on the road,12.3,1790,380,1090,360

@@ -209,6 +209,8 @@ put("strap ring 1", [2425, 2485, 1090, 1150, 0, 15]); put("fire blanket", [3250,
 # overlaps with the detailed drawing (reports/gate-2/house-draft-v4.md): the garden front's feet and posts begin at y 762, so cupboard, drinking tank and side wall 1 end at 760
 put("cleaning, mushrooms", [1215, 1560, 0, 760, 0, 1990]); put("drinking water", [2170, 3115, 45, 755, 175, 515], liters=165); H_["feed tank drain"] = ["floor", 410, 470, 1637, 1697]; H_["relief valves drain"] = ["floor", 570, 630, 1637, 1697]; put("side wall 1, removable end", [3173, 3203, 620, 760, 0, 1250])
 put("catch tank", [10, 470, 1650, 2140, 440, 610]); put("food drawers", [2216, 2616, 1590, 2045, 985, 1335])      # third step's front stands at x 473; drawers flush with the pull-out below
+# skylight 35 mm narrower on the door side, so that the wires of roof panel far 3 end low on the roof (roof-panel-mounts.md, section 7); extinguisher out of the breaker panel's working space, on the end of the stair wall beside the front door
+c["skylight"] = [1714, 3538, 89, 995]; put("extinguisher", [1172, 1262, 1612, 1712, 700, 1150], soft=True)      # soft: it lifts off its hook when the dosing machine goes out by the front door. Counted as fixed, all daily ways still pass
 C["concepts"][A] = c
 
 

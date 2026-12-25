@@ -15,7 +15,7 @@
 | Load over the truck | 141 kg of 145 | CALCULATED |
 | Growing area | trays 1.10 m², vine wall 1.61, high shelf 0.56, low shelves 1.20 | CALCULATED; the garden study's own count differs, it leaves out what cannot be reached |
 | Storage | 1.0 m³ by share of box, not measured in real litres | CALCULATED, shares ASSUMED |
-| Glass | 3.68 m² sun side, 2.23 other walls, 1.72 roof | CALCULATED |
+| Glass | 3.68 m² sun side, 2.23 other walls, 1.65 roof | CALCULATED |
 | Way through the house | 700 mm at the narrowest, table and stools put away | CALCULATED |
 
 ## Places that are new
@@ -55,7 +55,7 @@ Share of daytime hours when three quarters of the lower room has 300 lux or more
 | Plan 4, 1.74 m², warm white surfaces | 87% | 90% |
 | Plan 4, 2.00 m², warm white surfaces | 88% | 91% |
 
-- **Decided: the small skylight, 1.72 m² in plan 5.** 2.00 m² would add one point. The roof panels' safety wires need another path: only 10 mm are free beside its curb at the front and on the door side, 34 at the rear.
+- **Decided: the small skylight, 1.65 m² in plan 5.** 2.00 m² would add one point. Its opening is 1,824 x 906 mm, x 1,714 to 3,538, y 89 to 995: 35 mm narrower on the door side than before, so that the wires of the roof panel beside it end low on the roof. From the curb (outer side at y 1,096) to the roof's edge there are now 1,188 mm, 1,183 needed: 5 to spare (CALCULATED from 1,153 in the roof mounts study). The curb is 101 wide there. At the front only 10 mm are free beside the curb, 34 at the rear.
 - **Two mistakes of the light model, repaired.** It drew the garden's glass front as a solid wall, so 66% and 73% told earlier for plan 3 are void. And the check with three times the rays compared a file of another house in every run of the finalists, so it proved nothing there. Now it differs by 0.4% on average, 3.0% at the worst point.
 - One sensor reads zero light in plan 4, so its figures may be slightly low.
 
@@ -79,7 +79,7 @@ Share of daytime hours when three quarters of the lower room has 300 lux or more
 - Water of a frost drain can freeze 1.0 m from the glass door if its hose is not laid out on arrival; 2 m are asked (SAF-22, not met).
 - The can's drain hose is plumbing's to solve; the space between can and platform stays open. To take side wall 1 out: last trays first, then the hose elbows, then the wall through the trays' space. It is made in two pieces, cut at about z 515, with a notch at the sun wall 47 mm wide, z 345 to 450, for three pipes: not drawn.
 - **With two people at the table, 456 mm stay before the front door and 348 before the bath door; our rule is 600.** No place for two stools was found that keeps both free while people sit. The seats are closed until the gas test anyway.
-- The extinguisher hangs in the working space before the breaker panel.
+- The extinguisher hangs on the end of the stair wall, beside the front door, x 1,172 to 1,262, y 1,612 to 1,712. 434 mm stay beside it to the stairs, 432 asked. It has to come off its hook when the dosing machine goes out by the front door.
 - One knock at the rear can take both outdoor units at once, the only heating.
 - **The garden front's rear post now ends under the skylight's hole,** so no ceiling holds its head. Drawn is a rail that runs on to the ceiling behind the hole; nobody has calculated it.
 - The battery leads' duct shares the space behind the food drawers with the bay's air pipe. Electrical and fire have not read it.
