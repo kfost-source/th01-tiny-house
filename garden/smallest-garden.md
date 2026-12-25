@@ -16,6 +16,48 @@
 
 **For the simulation of the days:** one lit shelf draws 54 W, no more is built in. Any time between 6:00 and 22:00 will do. **The leaves need 12 hours and more, so on a short winter day about 3 of them come from the battery.** Count a state for the shelves (growing, alive, resting, days until the next food), not grams for each lit day.
 
+## More than salad: which crop pays
+
+Lamps only; with the climate machine's extra work every figure falls by a tenth to a third, and cucumber drops just behind lettuce.
+
+| Crop | g for each lamp kWh | g for each m² a day |
+| --- | --- | --- |
+| Pea shoots, radish shoots (mostly from seed) | 150 | 180 |
+| Cucumber, with the window's sun | 63 | 88 |
+| Lettuce | 59 | 85 |
+| Tomato, with the sun | 55 | 77 |
+| Radish | 44 | 74 |
+| Chard | 41 | 58 |
+| Pepper, with the sun | 38 | 54 |
+| Basil | 37 | 54 |
+| Spinach | 35 | 50 |
+| Green onion, kale | 29 | 42 |
+| Small carrots, beet | 28 | 48 |
+| Parsley | 24 | 35 |
+| Strawberry, climbing bean, with the sun | 24 | 33 |
+| Sweet potato | 17 | 47 |
+| Potato | 14 | 40 |
+| Bush pea | 12 | 20 |
+
+**No crop makes this a meal.** Lettuce, carrots and potatoes all give about 10 kcal for each kWh of lamp light, because light becomes about the same amount of dry matter in all of them; potatoes only carry less water. Calories come from the store cupboard. **So the lamps should buy taste, vitamins and variety.**
+
+- **A mushroom box gives most for the least power:** about 110 g a day (80 to 160) and 3.6 g of protein for a fan of about 0.12 kWh, in winter 0.35 more to warm its fresh air. **But it is not ready for a house off the grid.** Its fan must run every day, dark ones too. The backup heater, which such a house needs just then, forbids that fan (SAF-23, M-01 open); without air the spores are no longer held in. The vessel for heating its straw has no design either.
+- **Vines are the best way to more than leaves,** because the garden window gives them a good third of their light for nothing. Cucumber then equals lettuce. They need two months before the first fruit and cannot rest through a dark month.
+- **Potatoes and sweet potatoes last:** four times less food for each kWh than lettuce, no more calories.
+
+| Garden with many crops | Lit | Extra, kWh/day | Crops | Food on a lit day, g |
+| --- | --- | --- | --- | --- |
+| **1.4 kWh** | high shelf: lettuce, chard, basil, green onion; low shelf: pea and radish shoots | 1.4 | 6 | 88 (68 to 113) |
+| with one mushroom box | | 1.5, winter 1.9 | 7 | 198 |
+| **2.8 kWh** | the same, a low shelf of radish, small carrots and beet, 0.35 m² of cucumber and tomato | 2.9 | 11 | 136 (99 to 180) |
+| with one mushroom box | | 3.0, winter 3.4 | 12 | 246 |
+
+**Recommendation: the garden with many crops, without the mushroom box** until heater and fan are settled. **Variety costs almost no food won from light:** about 28 g against 33 at 1.4 kWh, and 75 against 67 at 2.8. The simple 2.8 kWh garden shows 187 g only because it has a second shelf of shoots, that is, stored seed.
+
+**The 2.8 kWh garden may need 3.3.** The lamp bars hang over the middle of the trays; if only half of their light reaches the narrow row of vines instead of 85%, it takes 0.35 kWh more, in summer a further 0.2. Radish and carrots have no loss taken off yet; they may give 15% less.
+
+The sun on the vines, 7.5 mol/m² a day, is the spring and autumn mean of an older floor plan in Denver, Minneapolis and Seattle; Phoenix has about 4, Atlanta 5 to 6. In summer behind the shades it is 3.5 to 4.7, and the smaller window of today gives less. Vines take water from a second loop, so its pump runs too (counted).
+
 ## Dark days (all ASSUMED)
 
 - **One:** lamps off, pumps in pulses. Costs about that day's growth.
@@ -26,8 +68,8 @@
 
 ## What rests
 
-- **Vines, potatoes and sweet potatoes.** They need 15 to 18 mol/m² at least, and the window gives 3 to 13. Their beds stay empty from the start; resting plants cannot be woken every sunny week.
-- **The mushroom boxes need no lamp** and are not counted here. They need a fan, straw and care.
+- **Potatoes and sweet potatoes always, vines except in the 2.8 kWh garden with many crops.** They need 15 to 18 mol/m² at least, and the window gives 3 to 13. Empty beds stay empty; resting plants cannot be woken every sunny week.
+- The mushroom boxes need no lamp and are not in the first table.
 
 ## What to know before using it
 

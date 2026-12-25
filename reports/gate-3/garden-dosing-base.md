@@ -2,7 +2,7 @@
 
 2026-12-25. Hand sums, no CAD, nothing built. `python garden/dosing_base.py` gives the forces. The machine stays as it is.
 
-**How to hold it on the road without changing it: at the open ends of its four base tubes.** The best place found, **but not a finished way:** lifting it off its wheels, room for the legs and the tube's wall are open. A separate reviewer checked it; the corrections were not reviewed again.
+**How to hold it on the road without changing it: at the open ends of its four base tubes.** The best place found, **but not a finished way:** room for the legs and the tube's wall are open. A separate reviewer checked it; the corrections were not reviewed again.
 
 **Result: no lighter base is shown. Keep the 20 kg of the weight list for base and road mounts.** A separate reviewer found that the first version, 12.6 kg, does not reach the steel it should carry and runs into the wheel cover. **What can be saved is at the side walls: about 8 kg (19 lb).** Side wall 1 as one folded aluminium sheet weighs 3.6 kg instead of 6. Side wall 2 can go if the machine moves 30 mm to the rear, as the check of floor plan 2 asks: it would stand right against the house's rear wall. A washable lining there does its work; its weight is not counted.
 
@@ -27,9 +27,18 @@
 
 1. **A platform carries the parked machine,** 175 mm above the floor and bridging the wheel cover, for up to 222 kg when full.
 2. A steel bar of 40 x 12 mm stands at each end of the machine, 343 mm above the floor. Its back rests on the outside wall, its front on a braced leg.
-3. For the road the eight plugs come out. **The machine is jacked up by about 5 mm,** because its soft wheels are pressed in by some 4. Then each bar goes 20 mm inward and its four tongues enter the tubes; 24 mm are free there.
-4. The tongues are tapered and set one by one, with a plastic sleeve and a wedge, so that nothing knocks. **A pin locks each bar;** a screw alone can shake loose.
-5. After the road: bars back, jack down, roll out.
+3. **The eight plugs come out before the machine is pushed to its place,** because four of them sit half a metre deep beside the wall; they stay in a bag. For the road each bar goes 20 mm inward, low enough that its four tongues slip into the tubes; 24 mm are free there. The tubes are 36 mm high inside, so the tongues are 32 to 33 mm high, sleeve included, not 35.
+4. **Then the bars themselves go up by about 8 mm:** 3 to 4 are play, 4 are the soft wheels springing back, 1 is clear air. No jack is needed, see below. The tongues have plastic sleeves and a slight taper. **A pin locks each bar in height and along the machine;** a screw alone can shake loose.
+5. After the road: lower, bars back, roll out.
+
+**One person is strong enough to lift it. The way to do it at the back is not finished.** The empty machine weighs 1,640 N, so each of the four bar ends lifts about 410 N, up to 440 at the heavier end.
+
+- **Front ends:** an M12 screw in each leg. Under five turns are 8 mm, with about 1 Nm of torque, a small spanner.
+- **Back ends,** where nobody can reach behind the machine: a flat wedge, rising 1 in 6, under the bar's end on the wall's angle. A rod along the bar pushes it from the front: 48 mm of travel, about 200 N with friction 0.15, again by a screw.
+- Go round twice, front and back in turn, so that it never tilts more than 3 mm. **The screws and wedges only lift. On the road the pins carry the 1,965 N.**
+- **Open: the two pins at the back.** Proposed: a long rod from the front for each, with a mark that shows when it is home. Nobody may drive on a pin that cannot be seen.
+
+**Do the plugs come out without a mark? Not shown.** The model has ribbed plastic plugs that push in, 17 mm deep; it says nothing about glue, and the machine is not built yet. Pushed in dry, they should come out with a plastic lever; whether they still hold after that is unknown. Eight new ones cost little, and nothing on the frame changes. **So one wish to the machine's project: fit them dry.** The tongues' plastic sleeves protect the steel inside.
 
 **Room:** for bar and movement 35 mm are needed; there are about 45 at the screen end, and 30 more once the machine stands further to the rear. **At the outlet end the wheels swing 55 mm past the tubes, just where the bar's leg would stand.** The wheels must be turned inward and locked, or the leg stands in front of the machine. To be drawn.
 

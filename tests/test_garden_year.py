@@ -106,3 +106,4 @@ def test_smallest_garden():
     sys.path.insert(0, str(ROOT / "garden")); import smallest_garden as m; text = (ROOT / "garden/smallest-garden.md").read_text(encoding="utf-8")
     for n, *x in m.STEPS:
         r = m.step(*x); row = [q for q in text.split("\n") if q.startswith("| ") and n == q.split("|")[1].strip()][0]; assert f"{r['lamp_kwh']:.2f}" in row and f"**{r['kwh']:.1f}**" in row and f"{r['exp']:.0f}" in row
+    for n in m.MIXES: q = m.mix(n); assert f"| {q['crops']} | {q['exp']:.0f} ({q['low']:.0f} to {q['high']:.0f}) |" in text
