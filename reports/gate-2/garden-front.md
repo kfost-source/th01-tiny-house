@@ -1,14 +1,15 @@
 # The garden's front: what holds the panes
 
-**2026-12-25. Shorter gooseneck, first floor plan. Proposal, part of DEC-043.** Third version, after two separate reviews with 13 findings each. Hand sums only. Nothing was drawn in CAD, built or tested.
+**2026-12-25. Shorter gooseneck, first floor plan. Proposal, part of DEC-043.** Fourth version: posts twice as thick, all road loads counted at once. Two separate reviews before it had 13 findings each. Hand sums only. Nothing was drawn in CAD, built or tested.
 
 ## Result
 
 - **The front gets a frame of its own:** two posts from floor to ceiling, two beams between them, three sliding leaves. The garden rack carries none of it.
 - **Panes of stretched clear film (ETFE, 0.1 mm) in thin aluminium frames.** It weighs least and is hardly any fuel: 10 MJ against 321 for clear plastic sheet. This matters because the front stands beside the way to the front door.
-- **About 42 kg against 30 in the weight list** (CALCULATED from partly ASSUMED parts). The second version said 32: it had left out the film's clamps, a frame at the high shelves, stronger joints and locks. Blind, light strip and spill trough hang on it and have their own lines (of the blind's 9.3 kg, 6.5 hang here; the rest is at the other shelves).
+- **About 45 kg against 30 in the weight list** (CALCULATED from partly ASSUMED parts). The thicker posts add 3 kg to the third version. The second said 32: it had left out the film's clamps, a frame at the high shelves, stronger joints and locks. Blind, light strip and spill trough hang on it and have their own lines (of the blind's 9.3 kg, 6.5 hang here; the rest is at the other shelves).
 - **Possible savings, not booked, about 4.5 kg:** the garden rack's own end frames carry the two leaves of the high shelves (3.0), and cloth instead of aluminium before the tanks (1.5, ASSUMED).
-- **On paper it holds the road:** posts and beams at least 2.5 times against yield where 1.5 is needed, single loads. Floor and ceiling have to hold 0.80 kN at each post, which nobody has shown.
+- **On paper the frame holds all road loads at the same moment** with at least 2.6 times to yield where 1.5 is needed, and 2.2 when one end of a post has lost its hold.
+- **Its hold in the house is the weak point.** A bolt in the floor has to take 1.9 to 4.2 kN, factor included. A potted insert is not enough: the floor needs a plate underneath. The shell study has to accept that.
 - **Not ready to build:** the floor plan has to make room (five points below), the climate study has to judge both air openings, and nobody has seen this film beside plants.
 
 ![Garden front](../../interior/front/front.svg)
@@ -17,11 +18,11 @@
 
 | Pane | Whole front | One leaf | Heat | About $ | Remark |
 | --- | --- | --- | --- | --- | --- |
-| Tempered glass 4 mm | 74.2 kg | 9.0 kg | 0 MJ | 1,760 | stays clear for ever; bursts into crumbs over food when hit |
-| Tempered glass 3 mm | 69.8 kg | 8.0 kg | 0 MJ | 1,960 | with a frame on four sides |
-| Polycarbonate 3 mm | 51.3 kg | 4.4 kg | 482 MJ | 2,020 | |
-| Polycarbonate 2 mm | 45.6 kg | 3.4 kg | 321 MJ | 1,910 | does not break; scratches. **Way back,** if the bed fire study accepts the fuel |
-| **ETFE film 0.1 mm in frames** | **41.8 kg** | **2.5 kg** | **10 MJ** | **1,670** | a bar across the view at 1,000 mm |
+| Tempered glass 4 mm | 77.5 kg | 9.0 kg | 0 MJ | 1,800 | stays clear for ever; bursts into crumbs over food when hit |
+| Tempered glass 3 mm | 73.2 kg | 8.0 kg | 0 MJ | 2,000 | with a frame on four sides |
+| Polycarbonate 3 mm | 54.6 kg | 4.4 kg | 482 MJ | 2,060 | |
+| Polycarbonate 2 mm | 48.9 kg | 3.4 kg | 321 MJ | 1,940 | does not break; scratches. **Way back,** if the bed fire study accepts the fuel |
+| **ETFE film 0.1 mm in frames** | **45.1 kg** | **2.5 kg** | **10 MJ** | **1,710** | a bar across the view at 1,000 mm |
 
 Heat per kilogram, most prices and small parts are ASSUMED. Beams, posts and small parts are alike in all five.
 
@@ -43,9 +44,9 @@ Heat per kilogram, most prices and small parts are ASSUMED. Beams, posts and sma
 
 | Part | Detail |
 | --- | --- |
-| Posts | square aluminium tube 1 1/2 x 1/16 in, at x 1,562 to 1,600 and 3,600 to 3,638, y 806 to 844. **Moved apart after the review,** so that both stand under solid roof and beside the tanks, not in front of them |
-| Beams | the same tube with 1/8 in walls. Corner plates on both faces, bolts 100 mm apart with sleeves, no welds |
-| Ends of the posts | plates of 100 x 180 mm, set off to the side: the front one toward the entrance, the rear one toward the rear. **At the ceiling a sleeve lets the post slide 10 mm up and down,** so that it does not prop the roof |
+| Posts | square aluminium tube 1 1/2 x 1/8 in, at x 1,562 to 1,600 and 3,600 to 3,638, y 806 to 844. **Moved apart after the review,** so that both stand under solid roof and beside the tanks, not in front of them |
+| Beams | the same tube. Corner plates on both faces, bolts 100 mm apart with sleeves, no welds |
+| Ends of the posts | plates of 100 x 180 mm, 8 mm thick at the floor and 5 at the ceiling, set off to the side: the front one toward the entrance, the rear one toward the rear. **At the ceiling a sleeve lets the post slide 10 mm up and down,** so that it does not prop the roof |
 | Lower beam | underside at 545 mm, above the rack's rail. A middle foot unbolts so that the drinking water tank comes out. **Nobody steps on the beam while the foot is out:** then it is at its limit |
 | Leaves | three, 680 x 1,324 mm, tube 1 x 3/4 in, on two tracks, riveted corners, felt strips where they pass. One slid open: just under 640 mm free, enough for daily care but not for a liner of 640 x 780. With one lifted out it is about 1,320, and the liner comes out. Handles lie flush, because the leaves pass 4 mm apart |
 | Film's edge | clamped with an elastic cord, fitted at 35 °C, and can be tightened again |
@@ -65,23 +66,36 @@ Heat per kilogram, most prices and small parts are ASSUMED. Beams, posts and sma
 
 ## On the road
 
-Loads of SAF-08: 3 g up and down, 0.8 g along the house, 0.5 g sideways. The upper beam also carries trough, blind and strip, 13 kg.
+Loads of SAF-08: 3 g up and down, 0.8 g along the house, 0.5 g sideways. First each one alone, by hand. The upper beam also carries trough, blind and strip, 13 kg.
 
 | Part | Load | Times to yield (1.5 needed) |
 | --- | --- | --- |
 | Someone of 1,000 N steps on the lower beam, foot in | 52 N/mm² | 2.1 |
-| One post alone, 0.8 g along the house | 44 N/mm² | 2.5 |
+| One post alone, 0.8 g along the house | 25 N/mm² | 4.4 |
 | Upper beam, 3 g | 26 N/mm² | 4.2 |
 | Lower beam, 3 g, middle foot missing | 20 N/mm² | 5.5 |
-| Post, 0.5 g sideways | 14 N/mm² | 8.0 |
+| Post, 0.5 g sideways | 8 N/mm² | 14.1 |
 
-**All directions at once** bring the post to about 1.5 by the reviewer's sum for the lighter second version, so there is nothing left over. The upper beam swings at about 11 Hz, which a road can excite; only a shaking test settles that.
+**All directions at once** (`combined.py`, a small space frame, CALCULATED). It tries every mix of up or down, front or back, left or right; loose to rigid corners; hinged or held post ends; middle foot in or out; the trough and blind hanging 100 mm off the beam; bolt holes taken off; and the ceiling shifted 5 mm against the floor both ways (ASSUMED).
 
-| What the house must hold, factor 1.5 included, one bolt of two open | Force |
+| Times to yield (1.5 needed) | Posts | Beams | Tube wall at a corner bolt |
+| --- | --- | --- | --- |
+| Third version, thin posts | 1.77 | 2.63 | 1.56 |
+| **Now, 1/8 in posts** | **2.92** | **2.63** | **3.04** |
+| Now, one end of a post without sideways hold | 2.26 | 2.21 | 1.82 |
+
+- The earlier 1.5 was a reviewer's sum that added every peak; the thin posts reach 1.77 here. Their bolts were the weaker point at 1.56.
+- **If a post loses its hold at the ceiling, the frame does not break but swings 77 mm.** Leaves could then jump out. So each ceiling plate keeps two bolts and is on the check list before a move.
+- **The slowest swing is about 6.5 Hz,** room to garden, not 11 as thought before. A rough road can excite it, and then the loads grow. Only a shaking test settles that.
+
+| What the house must hold, factor 1.5 included | Force |
 | --- | --- |
-| Floor under a post, pulled up, without prying at the plate | 799 N |
-| Floor, sideways | 174 N |
-| Ceiling, sideways | 252 N |
+| One floor bolt, pulled up, plate free to tilt | 1.9 kN |
+| **One floor bolt, pulled up, plate held rigid** | **4.2 kN** |
+| Floor under a post, sideways | 0.37 kN |
+| Ceiling at a post, sideways | 0.53 kN |
+
+The post stands beside both bolts of its plate, so the plate pries at the nearer one. That was left out before; by the simple sum it looked like 860 N, with 191 N and 268 N sideways at floor and ceiling. **The floor needs a bolt through to a plate below or into a frame rib, not a potted insert.**
 
 **The film pulls harder when it is cold.** It shrinks more than aluminium: 0.1 N/mm when fitted at 35 °C, 0.47 at 5 °C, 0.77 at -20 °C (CALCULATED). At 0.2 mm thickness it would be twice as much, so the thinner film is the better one here.
 
@@ -102,8 +116,8 @@ A harder fall bends the leaf, and it can leave its track; behind it are the tray
 
 ## Not shown
 
-- Pull of the inserts in floor and ceiling, bolts, corner plates, two directions at once, shaking over years.
+- Pull of the inserts in floor and ceiling, corner plates and bolts themselves, shaking over years.
 - How long the film stays taut; the elastic edge; how it cleans (soft wet cloth, leaves lifted out); drops from its inside, whose way back to the garden is not drawn.
 - Tracks and latches as real products; a shop's price.
-- **Checked** by two separate reviewers. The first (13 findings) changed the posts, beams, pane, trough's place and air openings; the second (13 findings) the locks, film thickness, leaf frames, joints and weight. Both confirmed the driving loads. This third version was tested, not reviewed again.
-- **Files:** `interior/front/` (`front.yaml` inputs, `front.py`, `draw.py`, `parts.csv`, `results.txt`), `tests/test_garden_front.py`.
+- **Checked** by two separate reviewers. The first (13 findings) changed the posts, beams, pane, trough's place and air openings; the second (13 findings) the locks, film thickness, leaf frames, joints and weight. Both confirmed the driving loads. The fourth version is with a third reviewer.
+- **Files:** `interior/front/` (`front.yaml` inputs, `front.py`, `combined.py`, `draw.py`, `parts.csv`, `results.txt`), `tests/test_garden_front.py`.

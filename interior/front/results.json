@@ -27,22 +27,22 @@
  },
  "panes": {
   "tempered glass 4 mm": {
-   "kg": 74.2,
-   "usd": 1760.0,
+   "kg": 77.5,
+   "usd": 1800.0,
    "heat_mj": 0,
    "leaf_kg": 9.002,
    "checks": {
     "mass": {
      "on_lower_beam": 32.4,
      "on_upper_beam": 16.9,
-     "all": 58.4
+     "all": 61.1
     },
     "stress": {
      "lower beam, 3 g, middle foot missing": 50.0,
      "lower beam, someone steps on it": 52.4,
      "upper beam, 3 g": 26.0,
-     "post, 0.5 g sideways": 23.4,
-     "one post alone, 0.8 g along the house": 74.8
+     "post, 0.5 g sideways": 13.3,
+     "one post alone, 0.8 g along the house": 42.5
     },
     "sag_mm": {
      "lower": 5.3,
@@ -52,14 +52,14 @@
      "lower beam, 3 g, middle foot missing": 2.2,
      "lower beam, someone steps on it": 2.1,
      "upper beam, 3 g": 4.2,
-     "post, 0.5 g sideways": 4.7,
-     "one post alone, 0.8 g along the house": 1.47
+     "post, 0.5 g sideways": 8.3,
+     "one post alone, 0.8 g along the house": 2.6
     },
     "insert": {
-     "floor, pulled up, ceiling not helping": 1288.8,
-     "floor, along the house": 350.8,
-     "ceiling, along the house": 336.6,
-     "ceiling, sideways": 105.2
+     "floor, pulled up, ceiling not helping": 1349.6,
+     "floor, along the house": 367.0,
+     "ceiling, along the house": 352.8,
+     "ceiling, sideways": 110.2
     },
     "one_pin": {
      "up": 397.4,
@@ -74,22 +74,22 @@
    }
   },
   "tempered glass 3 mm": {
-   "kg": 69.8,
-   "usd": 1960.0,
+   "kg": 73.2,
+   "usd": 2000.0,
    "heat_mj": 0,
    "leaf_kg": 7.954,
    "checks": {
     "mass": {
      "on_lower_beam": 29.3,
      "on_upper_beam": 16.9,
-     "all": 55.3
+     "all": 58.1
     },
     "stress": {
      "lower beam, 3 g, middle foot missing": 45.1,
      "lower beam, someone steps on it": 52.4,
      "upper beam, 3 g": 26.0,
-     "post, 0.5 g sideways": 22.2,
-     "one post alone, 0.8 g along the house": 71.0
+     "post, 0.5 g sideways": 12.6,
+     "one post alone, 0.8 g along the house": 40.3
     },
     "sag_mm": {
      "lower": 4.8,
@@ -99,14 +99,14 @@
      "lower beam, 3 g, middle foot missing": 2.4,
      "lower beam, someone steps on it": 2.1,
      "upper beam, 3 g": 4.2,
-     "post, 0.5 g sideways": 5.0,
-     "one post alone, 0.8 g along the house": 1.55
+     "post, 0.5 g sideways": 8.7,
+     "one post alone, 0.8 g along the house": 2.7
     },
     "insert": {
-     "floor, pulled up, ceiling not helping": 1220.5,
-     "floor, along the house": 322.3,
-     "ceiling, along the house": 328.6,
-     "ceiling, sideways": 102.7
+     "floor, pulled up, ceiling not helping": 1281.3,
+     "floor, along the house": 338.5,
+     "ceiling, along the house": 344.8,
+     "ceiling, sideways": 107.8
     },
     "one_pin": {
      "up": 351.1,
@@ -121,22 +121,22 @@
    }
   },
   "polycarbonate 3 mm": {
-   "kg": 51.3,
-   "usd": 2020.0,
+   "kg": 54.6,
+   "usd": 2060.0,
    "heat_mj": 482,
    "leaf_kg": 4.443,
    "checks": {
     "mass": {
      "on_lower_beam": 18.8,
      "on_upper_beam": 16.9,
-     "all": 42.8
+     "all": 45.6
     },
     "stress": {
      "lower beam, 3 g, middle foot missing": 28.9,
      "lower beam, someone steps on it": 52.4,
      "upper beam, 3 g": 26.0,
-     "post, 0.5 g sideways": 16.6,
-     "one post alone, 0.8 g along the house": 53.1
+     "post, 0.5 g sideways": 9.4,
+     "one post alone, 0.8 g along the house": 30.1
     },
     "sag_mm": {
      "lower": 3.1,
@@ -146,14 +146,14 @@
      "lower beam, 3 g, middle foot missing": 3.8,
      "lower beam, someone steps on it": 2.1,
      "upper beam, 3 g": 4.2,
-     "post, 0.5 g sideways": 6.6,
-     "one post alone, 0.8 g along the house": 2.1
+     "post, 0.5 g sideways": 11.7,
+     "one post alone, 0.8 g along the house": 3.7
     },
     "insert": {
-     "floor, pulled up, ceiling not helping": 945.1,
-     "floor, along the house": 227.5,
-     "ceiling, along the house": 276.5,
-     "ceiling, sideways": 86.4
+     "floor, pulled up, ceiling not helping": 1005.9,
+     "floor, along the house": 243.8,
+     "ceiling, along the house": 292.7,
+     "ceiling, sideways": 91.5
     },
     "one_pin": {
      "up": 196.1,
@@ -168,22 +168,22 @@
    }
   },
   "polycarbonate 2 mm": {
-   "kg": 45.6,
-   "usd": 1910.0,
+   "kg": 48.9,
+   "usd": 1940.0,
    "heat_mj": 321,
    "leaf_kg": 3.363,
    "checks": {
     "mass": {
      "on_lower_beam": 15.5,
      "on_upper_beam": 16.9,
-     "all": 39.0
+     "all": 41.7
     },
     "stress": {
      "lower beam, 3 g, middle foot missing": 23.9,
      "lower beam, someone steps on it": 52.4,
      "upper beam, 3 g": 26.0,
-     "post, 0.5 g sideways": 14.9,
-     "one post alone, 0.8 g along the house": 47.5
+     "post, 0.5 g sideways": 8.4,
+     "one post alone, 0.8 g along the house": 27.0
     },
     "sag_mm": {
      "lower": 2.5,
@@ -193,14 +193,14 @@
      "lower beam, 3 g, middle foot missing": 4.6,
      "lower beam, someone steps on it": 2.1,
      "upper beam, 3 g": 4.2,
-     "post, 0.5 g sideways": 7.4,
-     "one post alone, 0.8 g along the house": 2.3
+     "post, 0.5 g sideways": 13.0,
+     "one post alone, 0.8 g along the house": 4.1
     },
     "insert": {
-     "floor, pulled up, ceiling not helping": 860.3,
-     "floor, along the house": 198.4,
-     "ceiling, along the house": 260.5,
-     "ceiling, sideways": 81.4
+     "floor, pulled up, ceiling not helping": 921.2,
+     "floor, along the house": 214.6,
+     "ceiling, along the house": 276.7,
+     "ceiling, sideways": 86.5
     },
     "one_pin": {
      "up": 148.5,
@@ -215,22 +215,22 @@
    }
   },
   "ETFE film 0.1 mm in frames": {
-   "kg": 41.8,
-   "usd": 1670.0,
+   "kg": 45.1,
+   "usd": 1710.0,
    "heat_mj": 10,
    "leaf_kg": 2.479,
    "checks": {
     "mass": {
      "on_lower_beam": 12.9,
      "on_upper_beam": 16.9,
-     "all": 36.2
+     "all": 39.0
     },
     "stress": {
      "lower beam, 3 g, middle foot missing": 19.8,
      "lower beam, someone steps on it": 52.4,
      "upper beam, 3 g": 26.0,
-     "post, 0.5 g sideways": 13.7,
-     "one post alone, 0.8 g along the house": 43.9
+     "post, 0.5 g sideways": 7.8,
+     "one post alone, 0.8 g along the house": 24.9
     },
     "sag_mm": {
      "lower": 2.1,
@@ -240,14 +240,14 @@
      "lower beam, 3 g, middle foot missing": 5.5,
      "lower beam, someone steps on it": 2.1,
      "upper beam, 3 g": 4.2,
-     "post, 0.5 g sideways": 8.0,
-     "one post alone, 0.8 g along the house": 2.5
+     "post, 0.5 g sideways": 14.1,
+     "one post alone, 0.8 g along the house": 4.4
     },
     "insert": {
-     "floor, pulled up, ceiling not helping": 798.9,
-     "floor, along the house": 174.4,
-     "ceiling, along the house": 251.6,
-     "ceiling, sideways": 78.6
+     "floor, pulled up, ceiling not helping": 859.7,
+     "floor, along the house": 190.7,
+     "ceiling, along the house": 267.9,
+     "ceiling, sideways": 83.7
     },
     "one_pin": {
      "up": 109.4,

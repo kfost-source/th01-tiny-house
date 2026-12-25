@@ -10,7 +10,7 @@ place:
   high: {x: [3613, 4613], y: 540, z: [1300, 2440]}      # front of the high shelves
   ends: {rear: [540, 803], entry: [600, 803]}           # y of the two gaps at the sides, closed from the lower beam to the ceiling
 leaves: {n: 3, overlap: 20, tracks: 2, play: 10}
-tube: {a: 38.1, t: 1.588, kg_m: .626, usd_m: 16, yield: 110, source: "posts: 6063-T52, 1-1/2 x 1/16 in; weight C from the section, price A"}
+tube: {a: 38.1, t: 3.175, kg_m: 1.191, usd_m: 21.9, yield: 110, source: "posts: the same tube as the beams, since all directions at once are counted; until the third version 1/16 in"}
 beam: {a: 38.1, t: 3.175, kg_m: 1.191, usd_m: 21.9, yield: 110, source: "both beams: 1-1/2 x 1/8 in, https://speedymetals.com/p-4678-1-12-sq-wall-sq-tube-6063-t52-aluminum.aspx, S"}
 step: 1000                   # N, someone steps or sits on the lower beam, A; a middle foot that unbolts halves its span
 stile: {deep: 12.7, wide: 25.4, t: 1.6, kg_m: .30, usd_m: 11, yield: 110, source: "A, usual small tube"}
@@ -36,7 +36,8 @@ other:                       # [number, kg each, usd each, how known]
   frame at the high shelves, 4.3 m of post tube: [1, 2.7, 70, "C, two rails and two uprights"]
   tracks for the high shelves, 1.0 m: [2, .5, 30, A]
   corner plates on both faces, bolts 100 mm apart, sleeves: [8, .16, 9, A]
-  end plates at floor and ceiling, 5 mm, two bolts: [4, .25, 15, "C, 100 x 180 mm"]
+  end plates at the ceiling, 5 mm, two bolts: [2, .25, 15, "C, 100 x 180 mm"]
+  end plates at the floor, 8 mm, two bolts: [2, .39, 18, "C, 100 x 180 mm; 8 mm because the post stands beside its bolts"]
   middle foot that unbolts, with plate: [1, .55, 20, C]
   hanger for the trough's free end: [1, .35, 15, A]
   house inserts, potted, with plate: [16, .09, 9, "A, as in the rack"]
@@ -53,3 +54,16 @@ load: {up_down: 3.0, forward: .8, sideways: .5}      # g, SAF-08
 factor: 1.5
 push: 200                    # N, a hand or hip against the middle of a leaf, A
 budget: 30                   # sim/weight/finalists/items.yaml, "garden panes and rails"
+combined:                    # all directions at the same moment, combined.py
+  posts:
+    posts with 1/16 in walls, as in the third version: {t: 1.588, kg_m: .626}
+    posts with 1/8 in walls: {t: 3.175, kg_m: 1.191}
+  corner_stiffness: [1, 1.0e+6, 1.0e+7, 1.0e+8, 1.0e+10]      # Nmm per rad, from loose to rigid, A
+  offset: {spill trough: [0, 100, 100], blind with tube: [0, 100, 0], light strip: [0, 0, 250]}      # mm from the upper beam's middle to the part's middle, A from the drawing
+  house_leans: 5             # mm the ceiling shifts against the floor, both ways at once, A
+  hole: 6.5                  # mm, bolt holes near the outer faces
+  bolt: 6
+  bolts_apart: 100
+  floor_bolts: [51, 131]     # mm from the post's middle, both on the same side, A
+  plate_half: 50             # mm from the bolts' line to the plate's edge
+  bearing_yield: 176         # N/mm2, 1.6 x yield, A

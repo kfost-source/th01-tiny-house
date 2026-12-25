@@ -1,0 +1,33 @@
+posts with 1/16 in walls, as in the third version
+   times to yield: {'post': 1.77, 'beam': 2.63, 'tube wall at a bolt': 1.56}, slowest swing 5.5 Hz
+   post: 62.2   (corner 1e+10, ends hinged, foot in, x 0.8 y -0.5 z 3.0 g, house leans (-5, -5))
+   beam: 41.9   (corner 1e+00, ends held, foot out, x 0.8 y 0.5 z 3.0 g, house leans (5, -5))
+   bolt_n: 1072.9   (corner 1e+10, ends hinged, foot out, x 0.8 y -0.5 z 3.0 g, house leans (-5, -5))
+   sideways_floor_n: 218.1   (corner 1e+10, ends held, foot out, x 0.8 y 0.5 z 3.0 g, house leans (5, 5))
+   sideways_ceiling_n: 317.4   (corner 1e+10, ends held, foot in, x 0.8 y -0.5 z 3.0 g, house leans (-5, 5))
+   up_n: 716.9   (corner 1e+10, ends held, foot out, x 0.8 y 0.5 z -3.0 g, house leans (5, 5))
+   turn_nm: 87.4   (corner 1e+10, ends held, foot in, x 0.8 y 0.5 z 3.0 g, house leans (-5, -5))
+   floor_bolt_n: 2325.9   (corner 1e+10, ends held, foot out, x -0.8 y 0.5 z 3.0 g, house leans (-5, 5))
+   moves_mm: 11.2   (corner 1e+00, ends hinged, foot in, x 0.8 y 0.5 z -3.0 g, house leans (5, 5))
+posts with 1/8 in walls
+   times to yield: {'post': 2.92, 'beam': 2.63, 'tube wall at a bolt': 3.04}, slowest swing 6.5 Hz
+   post: 37.7   (corner 1e+10, ends hinged, foot in, x 0.8 y -0.5 z 3.0 g, house leans (-5, -5))
+   beam: 41.9   (corner 1e+00, ends held, foot out, x 0.8 y 0.5 z 3.0 g, house leans (5, -5))
+   bolt_n: 1101.1   (corner 1e+10, ends hinged, foot out, x 0.8 y -0.5 z 3.0 g, house leans (-5, 5))
+   sideways_floor_n: 247.8   (corner 1e+10, ends held, foot out, x 0.8 y 0.5 z 3.0 g, house leans (5, 5))
+   sideways_ceiling_n: 351.5   (corner 1e+10, ends held, foot in, x 0.8 y -0.5 z 3.0 g, house leans (-5, 5))
+   up_n: 770.7   (corner 1e+10, ends held, foot out, x 0.8 y 0.5 z -3.0 g, house leans (5, 5))
+   turn_nm: 111.2   (corner 1e+10, ends held, foot in, x 0.8 y 0.5 z 3.0 g, house leans (-5, -5))
+   floor_bolt_n: 2788.9   (corner 1e+10, ends held, foot out, x -0.8 y 0.5 z 3.0 g, house leans (-5, 5))
+   moves_mm: 9.7   (corner 1e+00, ends held, foot out, x 0.8 y 0.5 z -3.0 g, house leans (5, 5))
+as chosen, one end of a post without hold
+   times to yield: {'post': 2.26, 'beam': 2.21, 'tube wall at a bolt': 1.82}, slowest swing 1.8 Hz
+   post: 48.8   (corner 1e+10, ends held, foot in, end 3 lost, x 0.8 y 0.5 z 3.0 g, house leans (-5, -5))
+   beam: 49.8   (corner 1e+10, ends hinged, foot out, end 3 lost, x 0.8 y 0.5 z -3.0 g, house leans (-5, -5))
+   bolt_n: 1839.5   (corner 1e+10, ends hinged, foot out, end 3 lost, x 0.8 y 0.5 z -3.0 g, house leans (-5, -5))
+   sideways_floor_n: 272.4   (corner 1e+10, ends held, foot out, end 2 lost, x 0.8 y 0.5 z 3.0 g, house leans (5, 5))
+   sideways_ceiling_n: 357.0   (corner 1e+10, ends held, foot in, end 2 lost, x 0.8 y -0.5 z 3.0 g, house leans (-5, 5))
+   up_n: 799.6   (corner 1e+10, ends hinged, foot out, end 1 lost, x 0.8 y 0.5 z -3.0 g, house leans (5, 5))
+   turn_nm: 150.4   (corner 1e+10, ends held, foot in, end 3 lost, x 0.8 y 0.5 z 3.0 g, house leans (-5, -5))
+   floor_bolt_n: 3193.7   (corner 1e+10, ends held, foot out, end 3 lost, x -0.8 y 0.5 z 3.0 g, house leans (-5, 5))
+   moves_mm: 77.3   (corner 1e+08, ends hinged, foot in, end 3 lost, x 0.8 y -0.5 z 3.0 g, house leans (5, -5))
