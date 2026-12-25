@@ -67,6 +67,10 @@ part,number,value
 "rear door, three latches",middle_open_bow_mm,49.4
 "rear door, three latches",factor_one_open,3.2
 rear door,"EI for 20 mm at a loose corner, N m2",11860
+"rear door, strips",ei,13582
+"rear door, strips",kg,1.08
+"rear door, strips",loose_corner_mm,17.4
+"rear door, strips",middle_open_bow_mm,14.5
 "bar, three latches","calm, N",48
 "bar, three latches","22 m/s, N",58
 "bar, three latches","road, 1.7, N",99

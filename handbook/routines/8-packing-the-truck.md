@@ -6,7 +6,7 @@
 
 **All weights are provisional.*** Only two people ride. **A rack over the cab (open) carries the window ladders.**
 
-## The truck, about 945 lb (429 kg)
+## The truck, about 970 lb (441 kg)
 
 ![Truck bed from above](../../sim/loading/truck.svg)
 
@@ -17,10 +17,10 @@
 
 **Part 1: everybody up and out for good, BEFORE the truck backs under the house**
 
-- [ ] Spare wheel at the front, driver's side, bolted down. Table on it, box A on top. **Two people: the wheel weighs 97 lb (44 kg).** <!-- guides -->
+- [ ] Spare wheel stays bolted at the front, driver's side. Table on it, box A on top. **Lifting the wheel, 97 lb (44 kg), takes two.** <!-- guides -->
 - [ ] Seats in box C, box D on it. 8 L water can in box B, not in frost. **Lids locked.** <!-- SAF-43, guides -->
 - [ ] Neck prop and shore cord, places 7 and 8, when they are off the house; box E on them. Panel anchors, place 11. <!-- SAF-16, guides -->
-- [ ] **The two window ladders** onto the rack over the cab, two people, with the step. Two ties each. Nothing behind the cab's back wall. <!-- SAF-40, SAF-28, SAF-08, guides -->
+- [ ] **The window ladders,** two long, one short, onto the cab rack, two people, step. Two ties each. Nothing behind the cab's back wall. <!-- SAF-40, SAF-28, SAF-08, guides -->
 - [ ] Diesel cans **empty,** upright, vent open, never with the garden's salts. <!-- SAF-42, guides -->
 - [ ] Rain covers low over the load, the curb side's front part after part 2. No stiff bed cover. <!-- guides -->
 - [ ] **Nothing higher than 16 inches (41 cm) above the bed floor. Red areas empty.** <!-- SAF-28, guides -->
