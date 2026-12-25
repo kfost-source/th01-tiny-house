@@ -60,6 +60,11 @@ def load_bumper_pull():
     return load(None if os.environ.get("TH01_PARAMS") else Path(__file__).resolve().parent.parent / "reports/gate-1/params-bumper-pull.yaml")
 
 
+def load_long_gooseneck():
+    """The frozen numbers of the 8.6 m gooseneck (revision 11), dropped with DEC-036, for studies made for it. TH01_PARAMS still wins."""
+    return load(None if os.environ.get("TH01_PARAMS") else Path(__file__).resolve().parent.parent / "reports/gate-1/params-gooseneck-8600.yaml")
+
+
 if __name__ == "__main__":
     errors, count = check(load(sys.argv[1] if len(sys.argv) > 1 else None))
     for e in errors: print("REJECTED", e)

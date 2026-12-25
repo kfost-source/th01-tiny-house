@@ -9,7 +9,7 @@ import numpy as np, yaml
 from scipy import ndimage as nd
 from scipy.signal import fftconvolve
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parent; sys.path[:0] = [str(ROOT / "params"), str(ROOT / "layout")]
-from check_params import load  # noqa: E402
+from check_params import load_long_gooseneck as load  # noqa: E402
 P = load(); C = yaml.safe_load((HERE / "concepts.yaml").read_text(encoding="utf-8")); E = C["envelope"]; D = E["deck"]; W, H, F0 = E["width"], E["height"], D["front"]; G = 10; LB = 2.20462
 v = lambda *k: __import__("functools").reduce(lambda a, b: a[b], k, P)["value"]
 WALL = 137; CHOSEN = "A Rear window"
