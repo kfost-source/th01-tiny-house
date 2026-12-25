@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
 # Bath: shower, folding basin, mirror, toilet, linen cabinet, mm. Read by models/bath.py. Sizes without a source word are ASSUMED, chosen here for a believable drawing. No water, load or slip check.
 plan: gooseneck-7400
-blocks:              # last read from f9ed123d (version 5)
+blocks:              # last read from fffbbb7e (version 5, frozen)
   shower: [0, 860, 0, 846, 0, 2050]
   linen cabinet: [875, 1175, 0, 500, 0, 450]
   basin: [1075, 1175, 505, 865, 750, 1150]

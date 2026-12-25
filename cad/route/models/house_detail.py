@@ -51,7 +51,7 @@ def model(p):
     more = openings.model(p).parts + ladder_parts.model(p).parts + garden.model(p).parts + dosing_hold.model(p).parts ; states = ("travel", "home"); machine = dosing_machine.model(p).parts; up = Location((0, 0, dosing_hold.D["raised"]))
     for q in machine: q.states = {**q.states, "home": list(q.at)}; q.at = [up * a for a in q.at]      # on the road the holder's ramps lift it off its wheels
     more += machine + garden_pipes.model(p).parts
-    if not os.environ.get("TH01_PLAIN"): more = [q for q in more if q.number not in LESS] + [q for g in LIBRARY for q in g.model(p).parts]
+    if not os.environ.get("TH01_PLAIN"): more = [q for q in more if q.number not in LESS] + [q for g in LIBRARY for q in g.model(p).parts if q.number not in LESS]
     lead = [q.shape.moved(q.at[0]) for q in more if q.number[5:12] in ("GRW-DOS", "WAT-FRS") and q.number[13:15] == "35"]
     for q in keep:                                   # side wall 1 is a plain block: what goes through it takes its room
         if q.description.startswith("side wall 1"): q.shape = max(house.minus(q.shape, lead).solids(), key=lambda v: v.volume)      # without the cores of the hollow pipes

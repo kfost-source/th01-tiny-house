@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Whole house drawn on floor plan 5, second draft (2026-12-25)
+
+- **Result:** 575 part numbers, 1,092 placed parts in FreeCAD, STEP and Blender from one source, on the frozen plan 5 and frame version 1; the three match in all 36,072 checks. Ten pictures, interior first.
+- **Failed:** one conflict, the high shelf's return pipe runs through the dosing machine's road holder near the sun wall. The first draft had 41 kinds.
+- **Battery:** drops out with 3 mm to spare, only with nothing fitted on its gas outlet; its ring passes the glued angles by 1 mm, which is too little to build.
+- **Not proven:** strength, tightness, reach, order of building. No separate reader yet. Drawn mass is not the house's weight. Not on Onshape, by decision, until v1.0.0.
+- **Files:** `reports/gate-2/house-draft-v5.md` (checks, blocks, missing parts, open points), `cad/route/`, branch gate2/house-draft; the three models are only on the computer, in `cad/`.
+- **Next:** move that pipe, plumbing under the floor from `water/plumbing/plumbing.yaml`, real parts for the 86 plain blocks, a separate reader.
+
 ## Dosing machine and garden plumbing in the house model, DEC-059 (2026-12-25)
 
 - **Drawn:** the unchanged dosing machine (light version for the house, full version from its own files, 2,102 objects) and the garden's tanks, pumps, lines, overflows, drain and can, on frozen floor plan 5. FreeCAD, STEP and Blender match; no overlap with machine, rack, floor rings or straps.
@@ -9,6 +18,13 @@
 - **Not solved:** drains in all corners of the root trays; a torn seal can empty 23 L from the leaf tank. Eleven points are listed in the report.
 - **Files:** `reports/gate-3/garden-pipes.md`, `reports/gate-3/dosing-machine-in-house.md`, `cad/route/garden_pipes.*`, `cad/route/dosing_machine*`, `tests/test_machine_in_house.py`. One separate review, 9 findings; corrections not reviewed again. Nothing built or tested with water.
 - **Paused, next for CAD:** side wall 1 in two pieces with hooks (not drawn), the rack's rear end frame and first tray; garden decides on the root trays. List at the end of `garden-pipes.md`.
+
+## Realistic parts library, paused (2026-12-25)
+
+- **Result:** kitchen, bed, bath, table with stools and stairs exist as real parts on frozen floor plan 5, built in FreeCAD and Blender from one source; the two match and nothing collides. Pictures are design drafts, no evidence.
+- **Not proven:** strength, fire, water, road shocks. Only the kitchen had a separate review (10 findings, worked in, corrections not reviewed again). No released parts list.
+- **Files:** `reports/gate-2/parts-library.md` (state, open points, traps), `cad/route/models/`, `cad/route/dress.py`, `tests/test_parts_library.py`, branch gate2/parts-library.
+- **Next:** garden fittings on the new rack of DEC-059 (today's fit only the old, longer garden), then the outside.
 
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 

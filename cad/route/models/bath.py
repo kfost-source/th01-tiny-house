@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Shower, folding basin, mirror, toilet and linen cabinet in the plan's axes. Sizes: cad/route/bath.yaml. Our own shapes on the plan's outlines, no maker's drawing."""
 from math import cos, pi, radians, sin
-from build123d import Ellipse, Location, Plane, Polyline, Pos, RectangleRounded, Spline, extrude, loft, make_face
+from build123d import Ellipse, Location, Plane, Polyline, Pos, RectangleRounded, extrude, loft, make_face
 from spec import Model
 from models.shapes import Group, at_z, box, front, group, pebble, pipe, places, rod, rounded, soft, upright
 D = group("bath")
@@ -17,7 +17,8 @@ def model(p):
     g.add("SHW-4002", "Drain cover, brushed steel", gr, [(ox + dx, oy + dy, t["high"] - 33.9)], "FIN-QO-STEEL", "stainless", points={"middle": (0, 0, 0)})
     zb = t["high"] + 2; wx, wz = D["window"]; s = box(X, sh, zt - zb) - box(2000, sh + 2, 3000, (wx - 10 - ox, -1, wz - 10 - zb)); g.add("SHW-4003", "Wall sheet, sun side", s, [(ox, y0 + an - sh - .2, zb)], "FIN-QO-CERAMIC", kg=s.volume * 1.5e-6, label="ASSUMED"); s = box(sh, Y, zt - zb); g.add("SHW-4004", "Wall sheet, step side", s, [(x0 + an - sh - .2, oy, zb)], "FIN-QO-CERAMIC", kg=s.volume * 1.5e-6, label="ASSUMED")
     c = D["curtain"]; R = c["rail"] / 2; zr = zt - 25; rail = pipe([(0, 0, 0), (x1 - 12 - ox, 0, 0), (x1 - 12 - ox, -(y1 - 12 - oy), 0)], c["rail"], 0, 60); g.add("SHW-4005", "Curtain rail round the corner", rail, [(ox, y1 - 12, zr)], "FIN-QO-DARK", kg=.6, label="ASSUMED", points={"start": (0, 0, 0)})
-    n = c["waves"] * 8; pts = [(c["pitch"] * i / 8, c["wave"] * sin(2 * pi * i / 8)) for i in range(n + 1)]; line = Spline(*pts); cloth = extrude(make_face(line + Polyline(pts[-1], (pts[-1][0], pts[-1][1] + c["t"])) + Spline(*[(a, b + c["t"]) for a, b in pts][::-1]) + Polyline((pts[0][0], pts[0][1] + c["t"]), pts[0])), zr - R - 2 - c["from_floor"])
+    n = c["waves"] * 16; pts = [(c["pitch"] * i / 16, c["wave"] * sin(2 * pi * i / 16)) for i in range(n + 1)]      # narrow flat strips: every program gets exactly the same cloth
+    cloth = extrude(make_face(Polyline(*pts, *[(a, b + c["t"]) for a, b in pts][::-1], close=True)), zr - R - 2 - c["from_floor"])
     long = pts[-1][0]; g.add("SHW-4006", "Shower curtain, drawn aside", cloth, [Location((ox + 20, y1 - 12, c["from_floor"])), Location((x1 - 12, oy + 20, c["from_floor"])) * Location((0, 0, 0), (0, 0, 90))], "FIN-QO-CURTAIN", kg=.6, label="ASSUMED")
     m = D["mixer"]; bl, bd = m["body"]; mix = soft(rod(bd / 2, bl, axis="x"), 3) + rod(10, 40, (55, 0, 0), "y") + rod(10, 40, (bl - 55, 0, 0), "y") + rod(8, 24, (bl / 2, 0, -bd / 2 - 20)); face = y0 + an
     g.add("SHW-4011", "Shower mixer", mix, [Location((m["x"] + bl, face + 40.2, m["z"])) * Location((0, 0, 0), (0, 0, 180))], "FIN-QO-STEEL", kg=1.6, label="ASSUMED")

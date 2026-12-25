@@ -77,7 +77,7 @@ def model(p=None):
     m = F["cross_members"]
     for i, x in enumerate(m["x"]): h = inner - (q["t"] if q["inner_x"][0] < x < q["inner_x"][1] else 0); add(f"FRM-{1011 + i}", f"Cross-member {i + 1} between the rails, joints not drawn", hollow([x - m["b"] / 2, x + m["b"] / 2], [-h, h], m["z"], T, 1), **alu)
     a = F["axles"]; t = a["tubes"]; w = t["box_x"]; s = hollow([0, w], t["y"], t["z"], C["axle_wall"], 1); add("AXL-1001", "Axle tube, arms and hubs not drawn", s, [Location((x - w / 2, 0, 0)) for x in t["x_middle"]], point=(0, t["y"][0], t["z"][0]), **steel)
-    h = a["hangers"]; thick = max(float(str(h["plate"]).split()[-1]), C["hanger_t"])
+    h = a["hangers"]; thick = float(str(h["plate"]).split()[-1])
     for i, (x, mid) in enumerate(zip(h["x"], t["x_middle"])): pair(f"AXL-{1011 + i}", f"Axle hanger {i + 1}, bolts and clamps not drawn", box(x, [inner - thick, inner], h["z"]) - box([mid - 56, mid + 56], [inner - 20, inner + 9], [h["z"][0] - 1, 400]), steel, True)
     w = D["wheel"]; tyre = Rot(90, 0, 0) * (Cylinder(w["od"] / 2, w["wide"]) - Cylinder(w["rim"] / 2, w["wide"] + 2)); rim = Rot(90, 0, 0) * Cylinder(w["rim"] / 2, 60); at = [Location((x, s * a["wheel_middle_y"], a["hub_z"])) for x in a["hubs"] for s in (-1, 1)]
     add("AXL-1002", "Tyre ST235/80R16, outline", tyre, at, point=(0, w["wide"] / 2, 0), mass=25.4, finish="FIN-RUBBER-BLACK"); add("AXL-1003", "Steel wheel, outline", rim, at, point=(0, 30, 0), mass=w["kg"] - 25.4, finish="FIN-STEEL-ZINC")

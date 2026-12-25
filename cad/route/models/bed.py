@@ -8,7 +8,7 @@ D = group("bed")
 
 def model(p):
     B, _ = places(D); g = Group("INT"); add = lambda n, *a, **k: g.add(n, *a, **k); x0, x1, y0, y1, z0, z1 = B["bed"]; L, W = x1 - x0, y1 - y0; b, m = D["base"], D["mattress"]; kg = lambda s, t: s.volume * 1e-6 / t * D["board"]["kg_m2"]; t = b["t"]; sw, st = b["slat"]; h = b["high"]
-    side = box(L, t, h); add("BED-4001", "Side board of the bed base", side, [(x0, y, z0) for y in (y0, y1 - t)], "FIN-QO-PALE", kg=kg(side, t)); s = box(t, W - 2 * t, h); add("BED-4002", "End board of the bed base", s, [(x, y0 + t, z0) for x in (x0, x1 - t)], "FIN-QO-PALE", kg=kg(s, t))
+    low = 2; side = box(L, t, h - low); add("BED-4001", "Side board of the bed base", side, [(x0, y, z0 + low) for y in (y0, y1 - t)], "FIN-QO-PALE", kg=kg(side, t)); s = box(t, W - 2 * t, h - low); add("BED-4002", "End board of the bed base", s, [(x, y0 + t, z0 + low) for x in (x0, x1 - t)], "FIN-QO-PALE", kg=kg(s, t))
     s = box(L - 2 * t, 25, h - st - .2); add("BED-4003", "Bearer under the slats", s, [(x0 + t, y, z0) for y in (y0 + t, (y0 + y1) / 2 - 12.5, y1 - t - 25)], "FIN-QO-OAK", "wood")
     n = b["slats"]; pitch = (L - 2 * t - sw - 10) / (n - 1); add("BED-4004", "Slat, birch", soft(box(sw, W - 2 * t - 2, st), 2, at_z(st)), [(x0 + t + 5 + i * pitch, y0 + t + 1, z0 + h - st) for i in range(n)], "FIN-QO-OAKTYPED", kg=sw * (W - 32) * st * 1e-9 * p["materials"]["plywood"]["density"]["value"])
     mh = z1 - z0 - h; mt = soft(rounded(L - 8, W - 8, mh, m["corner"]), m["edge"], lambda e: at_z(0)(e) or at_z(mh)(e)); add("BED-4005", "Mattress", mt, [(x0 + 4, y0 + 4, z0 + h + .1)], "FIN-QO-LINEN", "cushion_foam")

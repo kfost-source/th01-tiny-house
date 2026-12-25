@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- The whole house drawn again on frozen floor plan 5 and frame version 1 in FreeCAD, STEP and Blender, with ten pictures (`reports/gate-2/house-draft-v5.md`): 1,092 parts, the three programs agree, one conflict left (a garden pipe through the dosing machine's road holder).
 - The house can be drawn from one plan file (`cad/route/plans/`, `cad/route/models/house.py`, `reports/gate-2/house-scripts.md`), proven on two made-up bodies, then used once for a trial of the chosen shorter gooseneck. A plan that is not final cannot be released. 24 more loose parts with published sizes (`cad/route/devices.yaml`).
 - Real tests PT-40 to PT-42 added (burn test of the bed space, no price found; frozen dirty tank; tank tray), PT-06, PT-08 and PT-30 stricter. Label 5: nobody sleeps here when gusts over 18 m/s (40 mph) are forecast.
 - Three virtual tests run again on the newer design: a cracked drinking tank and a dry water heater are caught on paper now (SAF-34, SAF-35 from *fails* to *not shown*). The rule's 20 m/s gust can lift a wheel (SAF-30 now *fails*); in the worst case so can three of the handbook's four wind steps (`reports/gate-4/which-tests-can-run.md`). Before-people page: 29 fail, 21 not shown, 6 partly.
