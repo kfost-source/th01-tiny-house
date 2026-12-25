@@ -10,6 +10,12 @@
 - Places for the battery box compared (`reports/gate-2/battery-places.md`, `sim/battery-box/`): a gas-tight locker on the sun side, opened from outdoors, is first; it does not fit today's plan yet. No shared number changed.
 - Battery box cooling compared (`reports/gate-2/battery-cooling.md`, `sim/battery-cooling/`): a small liquid loop to the rooms with a cold floor under the packs, about 13.5 kg, on open conditions. Corrected: with the packs' real losses it does not hold 40 °C as drawn. Lower tray ribs cut the heat leaks (drawing). Hot switch sheets read. Nothing in the shared numbers changed.
 - **Correction, safety:** nobody sleeps in the house when the forecast low is under -20 °C, also not on shore power. The exception named in an earlier entry below was wrong and is withdrawn after climate's review.
+- Draft papers for registration, insurance and inspection: labels, build record, photos, drawings, serial number (`reports/gate-3/inspection-papers.md`). Truck rules raised to a 4,300 lb sticker and 4,000 lb at the rear axle after the final loading plan.
+- One hour of look-ups in the unread standards, 25 questions with what we do for each answer (`reports/gate-3/look-ups.md`).
+- Which unread standards to read or buy, ranked, with prices and free readers (`reports/gate-3/standards-to-read.md`).
+- What published rules ask of a 30 kWh battery on a towable home, and our two places against them (`reports/gate-3/battery-rules.md`).
+- Compliance matrix: 14 new lines and a result for each of the 57 rules; the ten gaps before registration, insurance or inspection (`reports/gate-3/compliance-status.md`).
+- Truck ratings and driver licences for the 12,500 lb house: `reports/gate-1/truck-and-licence.md`, compliance matrix rows CM-42 and CM-43.
 - Handbook: stricter cold limits for sleeping (-15, -10, -5, 0 °C) and stricter wind steps for towing, both provisional and not reviewed.
 - Handbook, cards 1, 4 and 5, Winter: **nobody sleeps while the diesel heater runs** until a gas test on the finished house has passed, because its exhaust can reach the bed's air intake (climate study, reviewed there).
 - Loading plan for moving day, with drawings and a one-page packing sheet (`reports/gate-4/loading-plan.md`, `sim/loading/`): it has a place on paper with only soft bags behind people, if the spare wheel moves to the trailer; tie points are missing; the chains cannot be reached by hand. Hooks for the bed ladders compared. Handbook: garden tanks pumped down to 25 L before a move, both window ladders hung before anyone sleeps, a page for the garden on the road. No shared number changed.
@@ -26,6 +32,8 @@
 - What published rules ask of a 30 kWh battery on a towable home, and our two places against them (`reports/gate-3/battery-rules.md`).
 - Compliance matrix: 14 new lines and a result for each of the 57 rules; the ten gaps before registration, insurance or inspection (`reports/gate-3/compliance-status.md`).
 - Truck ratings and driver licences for the 12,500 lb house: `reports/gate-1/truck-and-licence.md`, compliance matrix rows CM-42 and CM-43.
+- **Correction, safety:** nobody sleeps in the house when the forecast low is under -20 °C, also not on shore power. The exception named in an earlier entry below was wrong and is withdrawn after climate's review.
+- Battery box cooling compared (`reports/gate-2/battery-cooling.md`, `sim/battery-cooling/`): a small liquid loop to the rooms with a cold floor under the packs, about 13.5 kg, on open conditions. Corrected: with the packs' real losses it does not hold 40 °C as drawn. Lower tray ribs cut the heat leaks (drawing). Hot switch sheets read. Nothing in the shared numbers changed.
 - `reports/gate-4/before-people.md`: what must be true before anyone sleeps in or tows the house. Tests IT-55 (battery gas) and IT-56 (blocked fresh air), `sim/air-and-gas/`. Real tests brought in line with the newest rule texts.
 - Four more safety tests run by hand sum, IT-51 to IT-54: loose things, burst tyre, cracked tank, stuck water heater. `sim/road-and-leaks/`, `reports/gate-4/which-tests-can-run.md`.
 - Six virtual tests for trailer and roof rules run for the first time (`sim/road-and-parking/`), none passes its whole limit; all virtual tests sorted by what they wait for (`reports/gate-4/which-tests-can-run.md`).

@@ -2,6 +2,8 @@
 
 2026-12-25. For Kurt, or someone they trust. **Not started: it waits for a yes to the reader accounts and to buying one paper** ([why these papers](standards-to-read.md)). Nothing here says the house meets a rule.
 
+> **First, read each site's terms. If they bar passing notes on to others or to an AI program, stop: do not start the hour, and tell us.** One publisher, of the building and fire codes, bars AI programs and robots from its pages. We stopped there, and those texts stay unread by us.
+
 ## How to do it
 
 1. **Before the hour:** open the accounts and read each site's terms. We have not seen them. If they bar passing notes to an AI program, stop and tell us before you start.
