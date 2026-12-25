@@ -23,3 +23,14 @@ def test_check_finds_a_box_around_and_before_the_camera():
     assert r["stands_in"] == ["around", "moved"] and r["meets"][1] == 0
     assert V.check(dict(blocks=[before]))["2 the long view to the front"]["meets"][0] == "before"
     assert V.check(dict(blocks=[]))["2 the long view to the front"] == dict(stands_in=[], meets=None, sees_deg=90)
+
+
+def test_draft_cameras_see_what_the_page_promises():
+    import views, yaml
+    D = views.V; q = lambda b: dict(name=b[0], boxes=[b[1]]); shot = D["shots"]["B kitchen with garden"]
+    wall = q(("wall", [2000, 2100, 0, 2146, 0, 2440])); r = views.view(dict(blocks=[wall]), shot, across=60)
+    assert r["share"]["wall"] > 30 and all(len(s["eye"]) == len(s["target"]) == 3 for s in D["shots"].values())
+    page = (ROOT / "reports/gate-2/first-pictures.md").read_text(encoding="utf-8")
+    for s in D["shots"].values(): assert ", ".join(f"{v:,}" for v in s["eye"]) in page
+    f = yaml.safe_load((ROOT / "interior/scheme/surfaces.yaml").read_text(encoding="utf-8"))["finishes"]
+    for n in ("PALE", "ENAMEL", "WALL", "FLOOR", "OAK", "DARK", "MOSS", "STEEL"): assert f["FIN-QO-" + n]["hex"] in page
