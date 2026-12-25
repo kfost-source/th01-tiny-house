@@ -30,7 +30,7 @@ def test_page(page):
 def test_towing_wind_stands_in_one_place():
     """The steps may change again: only card 10 has them."""
     assert [p.stem for p in PAGES if re.search(r"\|[^|\n]*\b(20|22|26) mph[^|\n]*\|[^|\n]*(mph|set off|tow)", visible(read(p)))] == ["10-sway-or-burst-tyre"]
-    assert not [p.stem for p in PAGES if re.search(r"\b(27|31) mph", visible(read(p))) and p.stem != "10-sway-or-burst-tyre"]
+    assert not [p.stem for p in PAGES if re.search(r"\b(27|31) mph", visible(read(p))) and p.stem not in ("10-sway-or-burst-tyre", "8-storm-warning", "1-quick-start")]      # 27 there is the alarm of the parked house
 
 
 def test_no_page_counts_on_the_diesel_heater():

@@ -50,9 +50,9 @@ These do not exist yet: **stop, nobody can tow or sleep by this page.**
 
 | Forecast or fact | Do |
 | --- | --- |
-| Gusts forecast over 29 mph (13 m/s), on wet or unknown ground 25 mph (11 m/s)* | Sleep elsewhere. Card 8 |
+| Gusts forecast over 18 mph (8 m/s)* | Sleep elsewhere. Card 8 |
 | Not all six straps on, or a bed window without its ladder; thunderstorm; soaked, soft, steep or icy ground* | Sleep elsewhere |
-| A real gust of 34 mph (15 m/s), or a storm watch* | Everybody leaves now. Card 8 |
+| A real gust of 27 mph (12 m/s), or a storm watch* | Everybody leaves now. Card 8 |
 | The bed fan is dead, or a heat sensor at wheels or battery is silent* | Sleep elsewhere |
 | Less than an hour after a drive, or one hub hotter than the rest* | Sleep elsewhere |
 | Low under 50 °F (10 °C) on battery, a 20 or 15 A outlet, or with the garden unit only or none. On a 30 A post: 14 °F (-10 °C); room unit only, 23 °F (-5 °C)* | Sleep elsewhere |
