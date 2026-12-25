@@ -781,6 +781,14 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** all of it. Hand sums, no fire program, no trial. Two separate reviews; the last corrections were not reviewed again. SAF-10 stays not met.
 - **Next:** FDS bed door shut against open, then an oil fire on the hob; cut-off tried on our induction hob by a laboratory; escape trials in the dark.
 - **Files:** also `decisions/DEC-046.md`, `DEC-047.md`, `sim/fire/bed_door.*`, `sim/fire/kitchen_fire.*`, `tests/test_bed_door.py`, `tests/test_kitchen_fire.py`.
+## May we sleep here, may we tow (Gate 5, 2026-12-25)
+
+- **Result:** two pages of the home server answer "No" or "No reason found against it", never yes. Today both say No, because the handbook says that anchors, ladders, legs, coupler and the cold night alarm do not exist yet. Tried with lying, old and missing forecasts and without internet, SIMULATED. DEC-054.
+- **Files:** `reports/gate-5/may-we.md`, `software/server/may_we.py`, `limits.py`, `tests/test_may_we.py`.
+- **For everybody who edits the handbook:** the pages read their limits there. A new line that forbids sleeping or towing keeps them at No until somebody has compared it (`python3 software/server/limits.py --read`).
+- **Unproven:** people have not used the pages; wind, bed temperature and outside power are not on the bus yet; corrections after the review were not reviewed again.
+- **Next:** controls bring the readings; a trial with two people. Still to be copied to Kurt's computer.
+
 ## Home server (Gate 5, 2026-12-25)
 
 - **Ready to install, never installed:** `software/server/` holds screens (energy, water, garden, air, alarms, lists, what to do now), automations, history, nightly backup, installer and update helper. DEC-045: a small computer with Debian, model open.

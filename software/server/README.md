@@ -9,11 +9,13 @@
 
 | File | What it does |
 | --- | --- |
-| `signals.yaml` | The 45 values the screens get, with unit and believable range. Names are those of `software/control/signals.csv` |
+| `signals.yaml` | The 46 values the screens get, with unit and believable range. Names are those of `software/control/signals.csv` |
 | `make.py` | Writes Home Assistant's list of values, checks names, builds the set for the installer |
 | `link.py` | The line on the serial cable, for both ends |
 | `bridge.py` | Checks each report, tells the screens, carries a wish back, holds messages until the internet is there, sends the sign of life |
 | `todo.py` | "What to do now": each alarm with its action and card, danger first |
+| `may_we.py` | "May we sleep here tonight?", "May we tow today?": No, or no reason found against it. Never a yes ([report](../../reports/gate-5/may-we.md)) |
+| `limits.py` | Reads the limits for both out of the handbook. `limits.py --read` after somebody has compared a new rule |
 | `ha/` | Home Assistant: screens, automations, history, web page settings |
 | `backup.py` | Nightly, encrypted, opened again before it counts. Keeps 7 days, 5 weeks, 12 months, and the one from before the last update |
 | `setup_ha.py` | Makes the accounts without clicking, and switches off what would call companies outside |
@@ -38,6 +40,8 @@ You need a small computer with 4 GB of memory and a 64 GB disk or more, Debian 1
 10. Start a backup now: `systemctl start th01-backup`, then `/opt/th01/th01-server state`.
 
 **Messages on phones** are off as delivered; they appear on the screens only. With the Home Assistant app on the phones, open `/srv/th01/home/ha/packages/people.yaml`, take away the marks before the last lines, and put in your phones' names. The installer never touches that file again. The app's makers carry these messages, so only fixed words are sent. In `/etc/th01/bridge.yaml` name one or two addresses in `internet_check`, so that messages wait for the internet, and the watcher's address in `beat_url` if you choose one.
+
+**A weather service** is off as delivered. It would learn where the house stands, and it can only make the answers of the two pages worse; the forecast is typed in by hand anyway. If you want one: add it on the screens as the owner and give its entity the name `weather.house_forecast`.
 
 ## Everyday work: `/opt/th01/th01-server`
 

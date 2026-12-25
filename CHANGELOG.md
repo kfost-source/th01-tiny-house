@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Two pages of the home server, "May we sleep here tonight?" and "May we tow today?" (DEC-054): only "No" or "No reason found against it", limits read from the handbook, forecast typed by hand. `software/server/may_we.py`, `reports/gate-5/may-we.md`.
 - Home server (DEC-045): screens for the two residents, reminders, history, encrypted backups, installer and helper for updates, all without internet. Tried with the real Home Assistant beside the simulated house, killed, hung and lying; the house never noticed. `software/server/`, `sim/server/`, `reports/gate-5/home-server.md`. Never run on a real server.
 - Network, security and update design (DEC-033): firewall rules written from one plan, tried in a simulated network (VT-18), signed updates with a way back, threat model and recovery list. `software/network/`, `software/update/`, `safety/threat-model.md`, `sim/network/`.
 - Nobody sleeps in the house at forecast gusts over 34 mph (15 m/s), before 40 (18): one number on every page until the shell study decides. Tanks drained until nothing runs before a drive; the truck's rear axle is weighed.

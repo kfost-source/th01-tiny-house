@@ -10,7 +10,7 @@
    "bytes": 13000688,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 3.2,
+   "longest at the door, ms": 1.4,
    "alarms at the end": [
     "leak: floor wet: kitchen"
    ],
@@ -24,7 +24,7 @@
    "bytes": 12928519,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 4.3,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
    ],
@@ -38,7 +38,7 @@
    "bytes": 13098118,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 1.4,
+   "longest at the door, ms": 1.1,
    "alarms at the end": [
     "stale air: open a window",
     "NO FRESH AIR for 40 minutes: open a window now",
@@ -54,7 +54,7 @@
    "bytes": 13001776,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.2,
+   "longest at the door, ms": 1.4,
    "alarms at the end": [
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
    ],
@@ -68,7 +68,7 @@
    "bytes": 25920000,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 0.0,
    "alarms at the end": [
     "leak: floor wet: kitchen"
    ],
@@ -112,7 +112,7 @@
    "bytes": 25920000,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.0,
+   "longest at the door, ms": 4.1,
    "alarms at the end": [
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
    ],
@@ -126,7 +126,7 @@
    "bytes": 6103399,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.4,
+   "longest at the door, ms": 4.2,
    "alarms at the end": [
     "leak: floor wet: kitchen"
    ],
@@ -154,7 +154,7 @@
    "bytes": 6098162,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 4.0,
+   "longest at the door, ms": 3.8,
    "alarms at the end": [
     "stale air: open a window",
     "NO FRESH AIR for 40 minutes: open a window now",
@@ -170,7 +170,7 @@
    "bytes": 6094420,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.6,
+   "longest at the door, ms": 0.3,
    "alarms at the end": [
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
    ],
@@ -184,7 +184,7 @@
    "bytes": 276652,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.2,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
     "leak: floor wet: kitchen"
    ],
@@ -198,7 +198,7 @@
    "bytes": 276546,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.0,
+   "longest at the door, ms": 0.4,
    "alarms at the end": [
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
    ],
@@ -212,7 +212,7 @@
    "bytes": 276488,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.0,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
     "stale air: open a window",
     "NO FRESH AIR for 40 minutes: open a window now",
@@ -228,7 +228,7 @@
    "bytes": 276407,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.3,
+   "longest at the door, ms": 0.0,
    "alarms at the end": [
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
    ],
@@ -242,7 +242,7 @@
    "bytes": 1321920,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 1.4,
+   "longest at the door, ms": 0.7,
    "alarms at the end": [
     "leak: floor wet: kitchen"
    ],
@@ -256,7 +256,7 @@
    "bytes": 1321920,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.2,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
    ],
@@ -286,7 +286,7 @@
    "bytes": 1321920,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.8,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
     "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
    ],

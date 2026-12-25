@@ -1,0 +1,63 @@
+# May we sleep here tonight? May we tow today?
+
+**Question:** can two pages of the home server help tired people to decide, without ever talking them into it, and without internet?
+
+**Answer:** yes, in simulation. The pages know two answers, **"No"** and **"No reason found against it"**. There is no yes. **As delivered both say No, whatever people type or tick:** the handbook says that anchors, ladders, legs, coupler and the cold night alarm do not exist yet, and the pages read that there.
+
+Decision: [DEC-054](../../decisions/DEC-054.md). Files: `software/server/may_we.py` (rules), `limits.py` (reads the handbook), `ha/ui-lovelace.yaml` (pages Sleep here? and Tow today?).
+
+## Where an answer comes from
+
+| From | Sleep | Tow |
+| --- | --- | --- |
+| **The house measures** | mode, alarms, wind on the roof, outdoor and bed temperature, outside power, battery, strict saver | mode, alarms, wind, tanks, what is missing for the READY lamp, burner |
+| **A person types** | lowest temperature and strongest gust until morning | strongest gust on the way, weight on the scale, hitch weight |
+| **A person looks and ticks** | storm watch, ground, anchors, legs and prop, ladders and ways out, alarms tested, nothing with a flame; on a cold night 30 A post, climate units, both green lamps seen | storm watch, ice, packed, truck weighed, wheels, hitched, walked round with READY lit; dry road (only the speed) |
+| **The handbook** | every limit | every limit and the speeds |
+
+- **Missing, too old or not believable counts as No.** The page says which, what to do, and which card to take. An order to leave stands first.
+- **Answers grow old by a clock that nobody can set:** 3 to 8 hours, the green lamps 14, weights a day, the place a week (ASSUMED, but for the 14 hours of ICD-13). All are gone when the knob goes to or from Travel, when the house was not heard for 5 minutes, and when the server restarts.
+- **Limits are read, not copied.** New numbers on a card reach the page by themselves. Changed words stop the build. A new or changed line anywhere in the handbook with "nobody sleeps", "do not tow" and the like makes both pages say No until a person has compared it with the rules (`python3 software/server/limits.py --read`).
+- **It lights nothing.** What people type stays in the server. The green lamps and the READY lamp are looked at by a person, who ticks that they are lit.
+
+## The forecast without internet
+
+**Typed in by hand, always.** The page names three sources: a phone's own connection, a weather radio (162.400 to 162.550 MHz in the US, day and night; an ordinary radio does not receive it, [weather.gov](https://www.weather.gov/phi/nwrfaq), SOURCED), or somebody who can look. None of them: the answer stays No. No gust named: one and a half times the strongest wind (ASSUMED).
+
+**A weather service over the internet is prepared and off.** It would learn where the house stands, so the owner decides. Even then it can only make an answer worse, never replace the typing.
+
+**Every forecast is held against the house's own thermometer and wind meter.** 1 °C colder or 5 mph windier than the forecast says is possible, and it is not believed (ASSUMED). A forecast that is wrong only later in the night cannot be found this way.
+
+## How it was tried
+
+The real Home Assistant beside the simulated house, without internet, used by a resident's account, set to °F (`sim/server/rig.py`). SIMULATED.
+
+@@TABLE@@
+
+`tests/test_may_we.py`, 66 tests: each value taken away, each answer grown old or dated in the future, every limit from both sides, clock set back and standing still, spoiled files, and 30,000 random evenings against a second plain reading of the rules. Whenever the page found no reason, every rule held.
+
+## Separate review
+
+16 findings, 9 of them ways to a wrong "no reason found". All corrected except two noted below, most with a test. **The corrections were not reviewed again.** The worst:
+
+1. The weather service's night ended before the night did. It no longer replaces the typing.
+2. Ice on the road only lowered the speed. Now it is a No.
+3. Ticks made on the way, or before a move nobody had heard, counted at the new place.
+4. An order to leave in a storm could be hidden behind "no forecast typed yet".
+5. With the strict saver on, another heater may start over sleepers; that alarm had counted as harmless.
+6. The handbook could change a rule on another page without the pages noticing.
+
+Left as they are: a number outside the box's range is refused by the screen and the older number stays; and the page cannot tell who ticked, only how long ago.
+
+## What this cannot show
+
+- **People can tick what is not so.** Then the page is wrong and does not know it.
+- Rules are compared line by line only when a line forbids sleeping, staying or towing. A rule in other words is not noticed.
+- Heat has no question of its own: the cooling alarms speak, and the box for storms asks for vehicle, water and phone.
+- The wind on the roof, the bed thermometer and the outside power are not on the controllers' bus yet, and the sensor may sit in a lee. Without them the answer is No.
+- Nobody has used the pages. Whether "No reason found against it" is read as a yes must be tried with people.
+
+## Needed from others
+
+- **Controls:** `burner_on`, `wind`, `t_room2`, `shore_ok` on the bus; which outlet the post has, so that nobody must tick it.
+- **Guides:** change a forbidding line as you like; tell this thread, or compare and run `limits.py --read`.

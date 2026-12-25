@@ -191,7 +191,7 @@ def test_blind_or_restarted_is_no():
 def test_the_strongest_wind_of_the_last_hour_counts():
     b, put, _, c = bridge(); b.data(0, report(wind=17)); tell(b, NIGHT); c[0] += 240; b.data(600, report()); b.tick(600, 20); assert page(put)["answer"] == W.NO; 
     for i in range(62): c[0] += 60; b.data(600 + 60 * i, report())
-    b.tick(4300, 20); assert page(put)["answer"] == W.NONE
+    b.tick(4261, 20); assert page(put)["answer"] == W.NONE
 
 
 def test_after_a_start_the_wind_must_be_watched_first(): b = B.Bridge(lambda t, x: put.append((t, x)), None, up=lambda: TIME); put = []; b.limits = SETTLED; b.data(0, report()); tell(b, NIGHT); b.tick(1, 20); assert page(put)["answer"] == W.NO and "1 minutes only" in text(page(put))
