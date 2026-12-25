@@ -5,6 +5,7 @@
 - **With what is adopted today** both sleepers get out in time in 80% of our random mixes; with the cheap steps below in 90%. In about a third of the mixes the fire starts right against a sleeper. **If any touch of the flames counts as lost, only about 3 in 10 remain.**
 - **Keep fast fires away from the bed.** No battery, charger, outlet, electric blanket, heater, candle or cigarette. A burning laptop burns skin half a metre away in 10 s, before anyone is awake.
 - **New and important: the bed door that shuts itself harms in a bed fire.** It keeps the smoke in with the sleepers: 80% against 96% if it stayed open. In every other fire it is worth about 76 s. **The door was compared since, `bed-door.md` (DEC-046): it still shuts at every alarm,** because other fires are far more common.
+- **In doubt since 2026-12-25: the 96% with an open door.** It rests on "with the door open the windows are never lost". A coarse simulation contradicts that: windows lost 54 to 58 s after the alarm, the sun-side pillow after 31 s when sitting up (`fire-simulation-yardstick.md`). No new share follows from it. It touches cases 1a and 8d and the last line of the table on door or window. The run with the shut door is not out yet.
 - **All these shares hang on one smooth smoke layer.** If it hangs only 0.2 m lower, 80% falls to 53 and 90% to 76.
 - **Unsolved:** the person on whom the fire starts, anybody who cannot move alone, and a fire that starts hard. A water spray over the bed may help them. It must be tested first.
 
@@ -18,7 +19,7 @@ Seconds after the alarm: middle, and in brackets the range that holds 8 of 10 mi
 | --- | --- | --- | --- | --- | --- | --- |
 | 0 | Foam mattress without barrier, as in the first study, no bed door | 54 (26 to 81) | 38 (28 to 55) | 86% | 86% | 18% |
 | 1 | **As adopted today:** legal US mattress, ordinary bedding, bed door shuts itself, each by the own window | 114 (36 to 199) | 45 (32 to 62) | **80%** | 93% | 28% |
-| 1a | 1, but the door stays open | 158 (83 to 230) | 45 (32 to 62) | **96%** | 96% | 35% |
+| 1a | 1, but the door stays open. **In doubt, see above** | 158 (83 to 230) | 45 (32 to 62) | **96%** | 96% | 35% |
 | 1b | 1, but the fire starts hard | 61 (23 to 112) | 42 (30 to 60) | 63% | 76% | 16% |
 | 2 | 1 with wool and cotton bedding | 146 (44 to 248) | 46 (32 to 63) | 87% | 95% | 34% |
 | 3 | 1 with the alarm only in the next room | 75 (17 to 160) | 40 (28 to 60) | 65% | 79% | 15% |
@@ -28,7 +29,7 @@ Seconds after the alarm: middle, and in brackets the range that holds 8 of 10 mi
 | 5 | 1, but both leave by the bed door | 51 (35 to 70) | 35 (22 to 52) | 91% | 97% | 29% |
 | 7 | 1 with a water spray that reaches 7 fires in 10 | 266 (56 to 281) | 46 (32 to 63) | 94% | 95% | 38% |
 | 8 | **2 and 4 together** | 148 (45 to 249) | 42 (28 to 58) | **90%** | 96% | 35% |
-| 8d | 8, door stays open | 194 (101 to 265) | 42 (28 to 58) | **96%** | 96% | 38% |
+| 8d | 8, door stays open. **In doubt, see above** | 194 (101 to 265) | 42 (28 to 58) | **96%** | 96% | 38% |
 | 8b | 8, but the fire starts hard | 66 (24 to 113) | 37 (26 to 56) | 71% | 82% | 19% |
 | 9 | 8 with the spray | 262 (68 to 279) | 43 (29 to 59) | 97% | 97% | 41% |
 | 9a | 9, but the fire starts hard | 275 (31 to 285) | 39 (26 to 58) | 82% | 86% | 28% |
@@ -47,7 +48,7 @@ Seconds after the alarm: middle, and in brackets the range that holds 8 of 10 mi
 | Two people fill the doorway, so no smoke leaves past them | 80% | **72%** |
 | The door takes 10 s longer to open | 80% | **75%** |
 | Heads 0.2 m higher in the doorway | 80% | **73%** |
-| The door never shuts in a bed fire | 96% | 97% |
+| The door never shuts in a bed fire. **In doubt, see above** | 96% | 97% |
 
 - The door is the shorter way: 35 against 45 s. But it slides, must be found shut in the dark, and nobody has shown that one hand opens it with 22 N.
 - **The ladders are not settled.** The wall ends 0.7 m under the sill, so a stiff ladder on two hooks is proposed on `gate4/handbook-gooseneck` (`reports/gate-4/escape-ladders.md`, reviewed: 6.4 kg, about 8 kg a window with hooks and handles; both windows need one). We count 8 s for the climb down with a ladder already hanging. One that is thrown out first costs about 25 s.
@@ -59,6 +60,7 @@ Conditions of this study for the window and latch design (`shades-and-shutters.m
 
 - **Not opened in sleep:** a flap that must be lifted before the bar can be pushed, both with one hand; it falls shut by itself and shows in the dark. 50 to 70 N at the bar, never above 89.
 - **Not shaken open:** two latches or more, any one of which may fail, each with a second position about 8 mm further that holds the window if it slips, each reporting "fully shut" to the cab. No separate travel lock: a forgotten one would lock people in. An earlier wish of ours for a catch at 100 mm is dropped, because a window that flies so far at speed breaks it.
+- **If bars stand before the glass** (proposed by the windows thread, against falling through broken glass; laminated toughened glass is not shown to hold a sleeper): somebody in smoke may push on a bar instead of the push bar. We count 3 to 10 s for that (ASSUMED). If it happens to one person in three, case 8 falls from 90 to 88% and a hard start from 71 to 67; if to everybody, to 86 and 59 (CALCULATED, same mixes, flap not counted). So the push bar must be the only thing that stands out, glows and feels different, with no bar over or beside it.
 - **What it costs:** the flap about 2 s and the bar at the rear half of the window about 1 s more reach (both ASSUMED). Case 8 then falls from 90 to 88%, a hard start from 71 to 65%. Ten seconds would cost 9 and 24 points. **Heads stay at the front end:** the other way round is a longer way to the window.
 - **A grab handle inside at the hinge side:** the window swings away while somebody pushes over a 2.3 m drop.
 - **No child sleeps in that bed for now.** No child is in our sums.

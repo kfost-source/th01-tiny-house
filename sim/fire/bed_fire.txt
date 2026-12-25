@@ -1,4 +1,5 @@
 Fire that starts in the bed. HAND SUM, CALCULATED from ASSUMED and SOURCED inputs. Not a fire model, not a proof of safety. Written by sim/fire/bed_fire.py.
+IN DOUBT since 2026-12-25: every share with the bed door open. A coarse simulation loses the windows 54 to 58 s after the alarm, this sum almost never. See reports/gate-3/fire-simulation-yardstick.md.
 2000 random mixes, the same for all measures. Shares are shares of our guesses, NOT chances of survival. 10/50/90 in seconds after the alarm.
 
 1 CHECKS
