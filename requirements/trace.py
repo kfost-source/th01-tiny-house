@@ -19,7 +19,7 @@ DIGITS = dict(SYS=3, DEC=3)  # all others have two
 SHORT = r"\b(?:SYS|SAF|LEG|VT|IT|PT|HZ)-\d+\s*(?:,|;|/|to|and)\s*\d{2,3}\b(?!\s*%)"  # "SAF-37, 38": the 38 would be lost
 STATES = ("misses", "part", "part, already misses", "not started", "passed")
 SYSTEM_HARM = {"SYS-006": 5, "SYS-007": 5, "SYS-008": 4, "SYS-009": 4, "SYS-011": 5}  # as in interfaces/coverage.py
-OVERVIEW = {"closing.md", "combined.md", "failure-analysis.md", "virtual-tests.md", "physical-tests.md", "clean-rebuild.md", "concept-0.1-gaps.md", "which-tests-can-run.md"}  # name many rules, design none
+OVERVIEW = {"closing.md", "combined.md", "failure-analysis.md", "virtual-tests.md", "physical-tests.md", "clean-rebuild.md", "concept-0.1-gaps.md", "which-tests-can-run.md", "before-people.md"}  # name many rules, design none
 MAY_BE_READ = {"LEG-02": {"virtual"}, "LEG-03": {"virtual"}, "SYS-012": {"virtual", "real"}}  # only these may do without a numbered test; anybody who adds one has to change this line in sight of the reviewer
 WALK = "IT-26"  # reading through the handbook; proves no limit
 KINDS = {"test": "no test of any kind", "virtual": "no numbered virtual test", "real": "no real test", "design": "nothing designed, or no file names it", "loose": "test tied to no requirement", "decision": "decision not in this repository version"}

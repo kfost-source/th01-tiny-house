@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- `reports/gate-4/before-people.md`: what must be true before anyone sleeps in or tows the house. Tests IT-55 (battery gas) and IT-56 (blocked fresh air), `sim/air-and-gas/`. Real tests brought in line with the newest rule texts.
 - Four more safety tests run by hand sum, IT-51 to IT-54: loose things, burst tyre, cracked tank, stuck water heater. `sim/road-and-leaks/`, `reports/gate-4/which-tests-can-run.md`.
 - Six virtual tests for trailer and roof rules run for the first time (`sim/road-and-parking/`), none passes its whole limit; all virtual tests sorted by what they wait for (`reports/gate-4/which-tests-can-run.md`).
 - Tests for the rules that had none: IT-41 to IT-44 and PT-35 to PT-39 for rear bar, diesel cans, ultraviolet lamp and waste tank, with first sums (`sim/safety/first_limits.py`). No rule and no shared number changed.

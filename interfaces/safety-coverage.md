@@ -2,7 +2,7 @@
 
 Made by `python interfaces/coverage.py --write` from [safety-coverage.yaml](safety-coverage.yaml); do not edit. 2026-12-24. Judged by hand from the [safety rules](../requirements/safety-and-legal.sdoc), the [hazard list](../safety/hazard-list.md), the [test plan](test-plan.md) and the [parts list](../bom/README.md).
 
-**In short:** of 51 safety rules, **21 have no test of their limits:** 6 have none at all, and 15 are only read, in the walk through the handbook (IT-26), which proves no number. 15 of those 21 guard against harm that can kill several people. 12 have neither such a test nor any part. The plan checks the main limits of 16 rules and a piece of 14 more. **No rule has both a full test and all its parts.**
+**In short:** of 51 safety rules, **20 have no test of their limits:** 6 have none at all, and 14 are only read, in the walk through the handbook (IT-26), which proves no number. 14 of those 20 guard against harm that can kill several people. 12 have neither such a test nor any part. The plan checks the main limits of 16 rules and a piece of 15 more. **No rule has both a full test and all its parts.**
 
 **No rule is proven.** Every test here is a model, a table or a reading. A real test, and often a professional's acceptance, comes later for all of them.
 
@@ -38,7 +38,6 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | **SAF-41** Protections are tested | 5 | words only (IT-26) | **none** | The list exists now, but for more than half of it no part is chosen, so nothing can be tested; no trial with dead protections, no paper copy, no reminder. The monthly round would take more than an hour | Drawing of the supply and rest position of every hard-wired relay | Safety |
 | **SAF-09** No electric shock | 5 | words only (IT-26) | incomplete | No earth-fault device, no 55 °C rating and no arc listing found; bonding, surge protection and wrong shore wiring are in no test | Table of single earth faults with the voltage a person can touch in each | Electrical power |
 | **SAF-02** Battery protects itself | 5 | **none** | incomplete | **Fails on paper in both drafts:** one stuck part lets a frozen battery charge down to -5 °C unnoticed, nothing holds the first voltage peak, and a stuck warmer brings the box to 69 °C. No thermostat, relay, clamp or warmer is chosen | Electrical decides on a second frost loop; bench test of the inverter's stop input | Electrical power |
-| **SAF-01** Battery fire stays in its box | 5 | words only (IT-26) | incomplete | Fire test report of the pack not read; no box, barrier, vent or gas detector chosen; no model of gas or flame | Read the maker's UL 9540A report for the example pack; if there is none, choose another pack | Electrical power |
 | **SAF-40** Two ways out of every sleeping area | 5 | words only (IT-26) | incomplete | **A fire in the bed:** no way is left by the 1 m rule; with slow bedding both might get out in time, not shown. Windows in frost and snow, a ladder at each window; whether the one found hooks to the sill is not known | Fire engineer: is half a metre from a small bed fire enough? | Safety |
 | **SYS-011** Escape | 5 | **none** | incomplete | Second person on the ground after about 70 s, 60 allowed (guessed times). Force and 10 seconds to open; no window or door chosen | Time a real window | Safety |
 | **SAF-17** Wind when parked | 5 | words only (IT-26) | **none** | **Likely to fail without anchors:** in the severe case tipping starts at 22 m/s, which is about 1.2 at 20 m/s where the rule asks 1.5. Strength of anchors, straps and ground is in no test, and no anchor is designed in the merged files | Make the shell thread's tipping sum the written test | Structures |
@@ -61,6 +60,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 
 | Rule | Harm | Test | Part | What is missing | First step | Owner |
 | --- | --- | --- | --- | --- | --- | --- |
+| **SAF-01** Battery fire stays in its box | 5 | a piece (IT-26, IT-55) | incomplete | **By hand sum the gas of one pack fails** behind a skirt, indoors with fans running, and on a way out near the box. Fire test report of the pack not read; no box, barrier, vent or gas detector chosen; no model of gas or flame | Read the maker's UL 9540A report for the example pack; if there is none, choose another pack | Electrical power |
 | **SAF-32** Stays attached if the coupler fails | 5 | **main limits** (IT-26, IT-46) | **none** | **Fails by hand sum unless the chains are short or give way softly:** with 100 mm of slack the jerk is 43 to 206 kN, both chains break at 111. Their fixings are in no test. No chain chosen | Chains with 80 mm of slack or less, or a soft link | Chassis and towing |
 | **SAF-08** Nothing comes loose | 5 | a piece (IT-51) | **none** | **Not shown:** by hand sum four heavy things hold only with good inserts, and 14 tall or wall-hung ones tip when held only at the floor. No fixing, no latch drawn; things under the floor and latches are in no test | Draw two fixings for the dosing machine, kitchen, power bay and plant racks, bolted to the frame | Structures |
 | **SAF-31** Tyre, hub and wheel failure | 5 | a piece (IT-26, IT-52) | **none** | **Fails by hand sum in a curve or in 12 m/s side wind;** stays in its lane on a straight road in calm air. Truck, warning, hub heat and wheel nuts are in no test; no sensor chosen | One burst-tyre run in the 3D towing model; choose a sensor set | Chassis and towing |
@@ -71,7 +71,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | **SAF-07** Rear end seen and safe to hit | 5 | **main limits** (IT-41) | **none** | IT-41 is written, not run: bar, posts and tape are not drawn. By a first sum the bar alone takes 23 of the 35 kg, and the frame must carry 175 kN at each post plus the bending from it | Draw the bar with the rear end of the frame | Chassis and towing |
 | **SAF-21** Heat with nobody there | 5 | **main limits** (IT-25, IT-26) | **none** | **Known to fail: 41 to 49 °C in the model, and no second means of cooling is found.** Screens and second alarm not chosen; closing all screens in 5 minutes needs a trial | Choose the second means, or change the rule | Building physics |
 | **SAF-10** Time to get out of a fire | 5 | a piece (IT-22, IT-26) | incomplete | **Fails by the first sum in both houses:** 30 to 55 s left after the alarm for most fires, 45 to 65 needed, 180 or more asked. No measured escape time, no 75 dBA at the pillow | Ladder at each bed window, linked alarms, slow bedding, hob cut-off: under 9 kg. Then the bed door that shuts itself, in a real fire model (reports/gate-3/fire-options.md) | Safety |
-| **SAF-14** Air to breathe at night | 5 | **main limits** (IT-13, IT-16, IT-22, IT-26) | incomplete | Bed fan, hand vent and the sounder for 'house power is off' not chosen; the monitor found does not state its loudness. Fresh air while the exchanger defrosts is a step of procedure B, not run yet | Choose a carbon dioxide alarm with 75 dBA at the pillow and its own battery | Climate |
+| **SAF-14** Air to breathe at night | 5 | **main limits** (IT-13, IT-16, IT-22, IT-26, IT-56) | incomplete | **Fails by sum when the bed duct is blocked** and the other fan stays low, or behind a door; a blocked fan still runs, so it needs an air flow switch. Bed fan, hand vent and the sounder for 'house power is off' not chosen; the monitor found does not state its loudness. Fresh air while the exchanger defrosts is a step of procedure B, not run yet | Choose a carbon dioxide alarm with 75 dBA at the pillow and its own battery | Climate |
 | **SAF-23** Backup heater and hood do no harm | 5 | **main limits** (IT-02, IT-26) | incomplete | Snow and wind at the exhaust, hot surfaces, 90 °C at anything that burns: in no test. No lock, fuel valve or low-level sensor with a relay found | Draw the lock between heater and fans | Climate |
 | **SAF-34** Water heater cannot burst or burn dry | 5 | a piece (IT-06, IT-26, IT-54) | incomplete | **Fails:** with the house valve shut one dead sensor lets an empty heater burn dry. Stuck thermostat stops at 80 °C, passes. 3.1 bar, but above 3.5 with a warm or uncharged vessel. Temperature valve not chosen | A second level or dry-heat sensor on the heater; vessel away from the heat | Water |
 | **SYS-006** Single failure | 5 | **main limits** (IT-16, IT-23, IT-25, IT-26) | incomplete | 72 of 116 single failures still hurt somebody or stop something needed. Escape lights not chosen; light in lux is in no run. Trailer and shell are not among the 116 | Finish the load list | Safety |
@@ -96,7 +96,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 
 | Rule | Hazards | Tests of the plan | How much | Other work in the repository | Part |
 | --- | --- | --- | --- | --- | --- |
-| SAF-01 | HZ-01, HZ-23 | IT-26 | words only | Electrical report: the packs' UL 9540 listing is with another inverter | incomplete |
+| SAF-01 | HZ-01, HZ-23 | IT-26, IT-55 | a piece | Electrical report: the packs' UL 9540 listing is with another inverter | incomplete |
 | SAF-02 | HZ-01, HZ-51, HZ-52, HZ-57 | none | **none** | Fault table, reports/gate-3/charge-faults.md: every single fault and every pair behind a hidden one | incomplete |
 | SAF-03 | HZ-02 | IT-26 | words only | Sway models of the trailer thread, reports/gate-1/gooseneck-sway.md, and branch gate2/sway-105 | **none** |
 | SAF-04 | HZ-02, HZ-37, HZ-69 | none | **none** | Wheel-lock sum of the trailer thread, sim/gooseneck/brakes.txt on branch gate1/neck-frame; locked wheels swing the house out 17 to 37 degrees | **none** |
@@ -109,7 +109,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | SAF-11 | HZ-06 | IT-12, IT-26 | **main limits** | none found | incomplete |
 | SAF-12 | HZ-07 | IT-05, IT-24, IT-26 | **main limits** | none found | incomplete |
 | SAF-13 | HZ-21 | IT-11 | a piece | none found | incomplete |
-| SAF-14 | HZ-08, HZ-53, HZ-62, HZ-66 | IT-13, IT-16, IT-22, IT-26 | **main limits** | Procedure B in test-procedures.md holds the newer limits | incomplete |
+| SAF-14 | HZ-08, HZ-53, HZ-62, HZ-66 | IT-13, IT-16, IT-22, IT-26, IT-56 | **main limits** | Procedure B in test-procedures.md holds the newer limits | incomplete |
 | SAF-15 | HZ-09 | IT-01, IT-04, IT-26 | a piece | none found | incomplete |
 | SAF-16 | HZ-10 | IT-26, IT-48 | a piece | Does not tip forward with 400 kg over the pin (hand sum); branch gate1/neck-frame: one leg 20 mm low puts 26 kN on the worst leg; reports/gate-4/which-tests-can-run.md | **none** |
 | SAF-17 | HZ-16, HZ-31 | IT-26 | words only | Tipping sums, branch gate2/deck-shell; new anchor rules in review | **none** |
@@ -192,3 +192,5 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | IT-52 | SAF-31 |
 | IT-53 | SAF-35 |
 | IT-54 | SAF-34 |
+| IT-55 | SAF-01 |
+| IT-56 | SAF-14 |
