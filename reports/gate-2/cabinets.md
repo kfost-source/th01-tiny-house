@@ -142,7 +142,7 @@ Most weights are ASSUMED; **plan with 35 kg** and do not add the valve again.
 
 ## Garden rack: does the aluminium board help?
 
-The garden study has drawn a rack of plain aluminium tube and folded pans: 117 kg instead of the 155 in the plan (branch `gate3/garden-moving-day`, `reports/gate-3/garden-rack.md`, under review there). On top of that the board gives **about 7 kg**, not more (CALCULATED, rough).
+The garden study has drawn a rack of plain aluminium tube and folded pans: about 120 kg after its review instead of the 155 in the plan (branch `gate3/garden-moving-day`, `reports/gate-3/garden-rack.md`). On top of that the board gives **about 7 kg**, not more (CALCULATED, rough).
 
 | Use of the 15 mm board | Change | Verdict |
 | --- | --- | --- |
@@ -151,7 +151,7 @@ The garden study has drawn a rack of plain aluminium tube and folded pans: 117 k
 | Bay panel 2 carries one end of the low shelves | one end frame less, 3.4 kg plus 0.4 of plates, 0.2 of inserts more | **yes, about 3.6 kg** |
 | Two side walls of the dosing machine, 12 kg in the plan | 1.6 m² at 5.2 kg/m² are 8.3 kg | **yes, about 3.7 kg;** not part of the 155 |
 
-Bay panel 2 takes the shelves' end at 3 g up or down (about 220 N on each of four inserts, 1,200 N ASSUMED) and at 0.8 g along the house (about 20 N/mm² in its skins). Both use the 40 kg of the loaded low shelves and a factor of 1.5. Not reviewed. The board's edges beside the garden need closed caps.
+Bay panel 2 would take the shelves' end on four inserts. The garden study asks 870 N of each with one open, factor included. An insert is ASSUMED to hold 1,200 N pulled straight out; sideways it is unknown, so **the insert must be tested first.** An earlier sum of 220 N had all four holding and no lever, and is dropped. At 0.8 g along the house the panel's skins see about 20 N/mm² (rough, 40 kg of loaded shelves). The garden study keeps this as an option and does not count it until the layout has settled. The board's edges beside the garden need closed caps.
 
 ## Rear glass door instead of the window
 
