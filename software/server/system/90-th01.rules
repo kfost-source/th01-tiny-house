@@ -1,0 +1,2 @@
+# The gateway's cable always gets the same name. Replace the two numbers by those of the real adapter: udevadm info -a /dev/ttyUSB0
+SUBSYSTEM=="tty", ATTRS{idVendor}=="0000", ATTRS{idProduct}=="0000", SYMLINK+="th01-gateway", GROUP="dialout", MODE="0660"

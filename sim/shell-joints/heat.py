@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Steady heat flow on a box grid, 2D or 3D, made of overlapping boxes (later ones win). Finite volumes, mm and W/mK.
 
 Used by joints.py. Check with:  python sim/shell-joints/heat.py   (ISO 10211 test case 2 and an exact 1D wall)

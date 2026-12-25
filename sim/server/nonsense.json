@@ -1,0 +1,336 @@
+{
+ "verdict": "pass",
+ "house days per line": 0.5,
+ "seen": [
+  {
+   "kind": "bytes",
+   "seed": 0,
+   "bad thing": "kitchen leak",
+   "steps": 8640,
+   "bytes": 13000688,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 3.2,
+   "alarms at the end": [
+    "leak: floor wet: kitchen"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "bytes",
+   "seed": 1,
+   "bad thing": "gas at the battery",
+   "steps": 8640,
+   "bytes": 12928519,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 4.3,
+   "alarms at the end": [
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "bytes",
+   "seed": 2,
+   "bad thing": "smoke",
+   "steps": 8640,
+   "bytes": 13098118,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 1.4,
+   "alarms at the end": [
+    "stale air: open a window",
+    "NO FRESH AIR for 40 minutes: open a window now",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "bytes",
+   "seed": 3,
+   "bad thing": "gas at the battery",
+   "steps": 8640,
+   "bytes": 13001776,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 0.2,
+   "alarms at the end": [
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "one endless line",
+   "seed": 0,
+   "bad thing": "kitchen leak",
+   "steps": 8640,
+   "bytes": 25920000,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 0.1,
+   "alarms at the end": [
+    "leak: floor wet: kitchen"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "one endless line",
+   "seed": 1,
+   "bad thing": "gas at the battery",
+   "steps": 8640,
+   "bytes": 25920000,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 0.1,
+   "alarms at the end": [
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "one endless line",
+   "seed": 2,
+   "bad thing": "smoke",
+   "steps": 8640,
+   "bytes": 25920000,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 0.1,
+   "alarms at the end": [
+    "stale air: open a window",
+    "NO FRESH AIR for 40 minutes: open a window now",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "one endless line",
+   "seed": 3,
+   "bad thing": "gas at the battery",
+   "steps": 8640,
+   "bytes": 25920000,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 0.0,
+   "alarms at the end": [
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "wrong words, right form",
+   "seed": 0,
+   "bad thing": "kitchen leak",
+   "steps": 8640,
+   "bytes": 6103399,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 0.4,
+   "alarms at the end": [
+    "leak: floor wet: kitchen"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "wrong words, right form",
+   "seed": 1,
+   "bad thing": "gas at the battery",
+   "steps": 8640,
+   "bytes": 6066177,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 0.5,
+   "alarms at the end": [
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "wrong words, right form",
+   "seed": 2,
+   "bad thing": "smoke",
+   "steps": 8640,
+   "bytes": 6098162,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 4.0,
+   "alarms at the end": [
+    "stale air: open a window",
+    "NO FRESH AIR for 40 minutes: open a window now",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "wrong words, right form",
+   "seed": 3,
+   "bad thing": "gas at the battery",
+   "steps": 8640,
+   "bytes": 6094420,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 0.6,
+   "alarms at the end": [
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "damaged true words",
+   "seed": 0,
+   "bad thing": "kitchen leak",
+   "steps": 8640,
+   "bytes": 276652,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 0.2,
+   "alarms at the end": [
+    "leak: floor wet: kitchen"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "damaged true words",
+   "seed": 1,
+   "bad thing": "gas at the battery",
+   "steps": 8640,
+   "bytes": 276546,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 0.0,
+   "alarms at the end": [
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "damaged true words",
+   "seed": 2,
+   "bad thing": "smoke",
+   "steps": 8640,
+   "bytes": 276488,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 0.0,
+   "alarms at the end": [
+    "stale air: open a window",
+    "NO FRESH AIR for 40 minutes: open a window now",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "damaged true words",
+   "seed": 3,
+   "bad thing": "gas at the battery",
+   "steps": 8640,
+   "bytes": 276407,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 0.3,
+   "alarms at the end": [
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "status echoed back",
+   "seed": 0,
+   "bad thing": "kitchen leak",
+   "steps": 8640,
+   "bytes": 1321920,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 1.4,
+   "alarms at the end": [
+    "leak: floor wet: kitchen"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "status echoed back",
+   "seed": 1,
+   "bad thing": "gas at the battery",
+   "steps": 8640,
+   "bytes": 1321920,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 0.2,
+   "alarms at the end": [
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "status echoed back",
+   "seed": 2,
+   "bad thing": "smoke",
+   "steps": 8640,
+   "bytes": 1321920,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 0.1,
+   "alarms at the end": [
+    "stale air: open a window",
+    "NO FRESH AIR for 40 minutes: open a window now",
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "status echoed back",
+   "seed": 3,
+   "bad thing": "gas at the battery",
+   "steps": 8640,
+   "bytes": 1321920,
+   "words let through": 0,
+   "steps that differ": 0,
+   "longest at the door, ms": 0.8,
+   "alarms at the end": [
+    "PLANTS WITHOUT WATER: garden pump stopped, lettuce and basil may wilt within hours"
+   ],
+   "pass": true
+  },
+  {
+   "kind": "flood of permitted words, knob HOME",
+   "seed": 1,
+   "steps": 8640,
+   "words let through": 0,
+   "steps that differ": 0,
+   "modes seen": [
+    "HOME"
+   ],
+   "mode changes": 0,
+   "changes allowed at most": 49,
+   "pass": true
+  },
+  {
+   "kind": "flood of permitted words, knob AUTO",
+   "seed": 1,
+   "steps": 8640,
+   "words let through": 8640,
+   "steps that differ": 8460,
+   "modes seen": [
+    "HOME",
+    "SAVER",
+    "WINTER"
+   ],
+   "mode changes": 11,
+   "changes allowed at most": 49,
+   "pass": true
+  },
+  {
+   "kind": "server off",
+   "steps": 8640,
+   "steps that differ": 0,
+   "pass": true
+  },
+  {
+   "kind": "nonsense from the house's side to the screens",
+   "lines": 20000,
+   "unfit values on the way to a screen": 0,
+   "pass": true
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+# Licenses of the files that carry no line of their own (DEC-051). A line inside a file goes first; of these entries the last match counts.
+# The license texts in LICENSES/ belong to their authors and are not covered here.
+# Made in the form of reuse.software, but no claim to meet that standard: LICENSES/ also holds our table.
+version = 1
+
+[[annotations]]
+path = ["**.md", "**.txt", "**.log", "**.sdoc", "**.png", "**.webp", "**.jpg", ".gitignore", ".gitattributes"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 kfost-source and the TH-01 contributors"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+# Numbers, results, models and drawings one builds from
+[[annotations]]
+path = ["**.csv", "**.json", "**.yaml", "**.svg", "**.step", "**.FCStd", "**.blend", "chassis/*.png", "layout/*.png", "interior/plans.png", "interior/section.png",
+        "electronics/**.png", "water/**.png", "climate/**.png", "sim/shell-joints/step.png", "sim/shell-joints/details.png", "sim/gooseneck/gooseneck.png"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 kfost-source and the TH-01 contributors"
+SPDX-License-Identifier = "CERN-OHL-S-2.0"
+
+# Build plan and build guide: either license
+[[annotations]]
+path = ["manufacturing/**.md", "docs/build-guide/**"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 kfost-source and the TH-01 contributors"
+SPDX-License-Identifier = "CC-BY-SA-4.0 OR CERN-OHL-S-2.0"
+
+# Software and the settings that belong to it
+[[annotations]]
+path = [".github/**", ".githooks/**", ".gitleaks.toml", "tools/**.json", "software/**.yaml", "software/**.csv", "requirements.txt", "REUSE.toml"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 kfost-source and the TH-01 contributors"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+# Not ours: food values of the U.S. Department of Agriculture. The column of daily amounts in dry_store.csv is our choice
+[[annotations]]
+path = ["garden/nutrients_usda.csv", "garden/dry_store.csv"]
+precedence = "override"
+SPDX-FileCopyrightText = "NONE, U.S. Department of Agriculture, FoodData Central"
+SPDX-License-Identifier = "CC0-1.0"
+
+# Not ours: NASA POWER, listed as CC BY 4.0, see data/weather/README.md
+[[annotations]]
+path = "data/weather/*.gz"
+precedence = "override"
+SPDX-FileCopyrightText = "NASA Langley Research Center POWER Project"
+SPDX-License-Identifier = "CC-BY-4.0"

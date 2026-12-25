@@ -13,7 +13,7 @@ steps:      # clock: the first moment that waits for it. needs: earlier steps. w
   - {id: S01, clock: enter, needs: [S02], name: "Engine off, chocks in, also on a ramp"}
   - {id: S03, clock: enter, needs: [S01], name: "Two front legs down and seen locked, unhitch, level lengthwise", rule: "SAF-16, SAF-27"}
   - {id: S18, clock: enter, needs: [S03], name: "Drive the truck 10 m clear, engine off, nobody at the house", today: [1, 1.5, 3], rule: "SAF-23, SAF-40"}
-  - {id: S20, clock: enter, needs: [S18], wait: 10, name: "House power and fans on from the switch at the door, 10 minutes of airing", today: [0.3, 0.5, 1], rule: "SAF-23: engine fumes out before anyone goes in"}
+  - {id: S20, clock: enter, needs: [S18], wait: 10, name: "Air the house for 10 minutes. No strap on: fans on from the switch at the door. **Straps on: door open, everything stays off** until one person is inside", today: [0.3, 0.5, 1], rule: "SAF-23: engine fumes out before anyone goes in"}
   - {id: S04, clock: enter, needs: [S18], name: "Two light rear jacks. They only steady the house"}
   - {id: S05, clock: enter, needs: [S04]}
   - {id: S21, clock: enter, needs: [S20, S05], name: "Read the carbon monoxide meter at the door: below 9 ppm", today: [0.2, 0.3, 0.6], rule: "SAF-23"}
@@ -22,7 +22,7 @@ steps:      # clock: the first moment that waits for it. needs: earlier steps. w
   - {id: S08, clock: enter, needs: [S06], name: "Test buttons of alarms and breakers"}
   # The owner's weight plan of 2026-12-25: 120 kg of belongings, table, benches and cords ride in the truck, the house water is filled on arrival. For the road the garden's storage tanks are pumped down to 25 L and the roots stay wet (owner, 02:27 UTC the same day). 25 L feed the plants for about a day (garden study, not shown with tanks that low), so the refill waits until after Home mode
   - {id: S23, clock: home, needs: [ENTER], name: "Table, benches and cords from the truck, set up", today: [3, 6, 11], rule: "weight plan"}
-  - {id: S12, clock: home, needs: [ENTER, S23], name: "Test the post, plug in, measure frame against the stake again"}
+  - {id: S12, clock: home, needs: [ENTER, S23], name: "Test the post, plug in, measure frame against the stake. **Straps on: only in the order of reports/gate-4/faster-anchors.md, nobody outside at the house**"}
   - {id: S09, clock: home, needs: [ENTER], wait: 20, name: "Hose on: 200 L at 10 L a minute, somebody there", today: [1, 2, 3.5]}
   - {id: S10, clock: home, needs: ["S09+3"], name: "Knob to Arrival with somebody at the sinks: two-minute leak test, air out of the taps"}
   - {id: S13, clock: home, needs: [ENTER]}

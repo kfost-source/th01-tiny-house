@@ -24,9 +24,9 @@
    "minutes": 0.2
   },
   "cold": {
-   "litres": 1.21,
+   "litres": 1.44,
    "pushed_out_by_vessel": 0,
-   "top_m": 1.14,
+   "top_m": 2.09,
    "bottom_m": 0.04,
    "drain": "DV-102",
    "air": [
@@ -34,9 +34,10 @@
     "VB-B",
     "VB-BC",
     "VB-K",
+    "VB-KT",
     "VB-T"
    ],
-   "metres": 13.05,
+   "metres": 16.84,
    "minutes": 0.2
   },
   "heater": {
@@ -52,18 +53,19 @@
    "minutes": 4.2
   },
   "hot": {
-   "litres": 0.71,
+   "litres": 0.94,
    "pushed_out_by_vessel": 0,
-   "top_m": 1.14,
+   "top_m": 2.09,
    "bottom_m": 0.04,
    "drain": "DV-105",
    "air": [
     "VB-BH",
     "VB-HB",
     "VB-HK",
+    "VB-HT",
     "VB-HX"
    ],
-   "metres": 11.44,
+   "metres": 15.2,
    "minutes": 0.1
   },
   "kitchen tail": {
@@ -111,9 +113,9 @@
  },
  "tank_minutes": 2.1,
  "steps": {
-  "hands_done_min": 7.5,
+  "hands_done_min": 7.8,
   "last_section_empty_min": 6.0,
-  "hands_only_min": 7.5,
+  "hands_only_min": 7.8,
   "each": {
    "tank": 3.4,
    "suction": 1.4,
@@ -126,15 +128,15 @@
  },
  "tank_minutes_frost_valve": 49,
  "litres_behind_central_mixer": {
-  "KIT": 1.52,
+  "KIT": 1.75,
   "BAS": 1.17,
   "SH-1": 1.11
  },
  "taps_hot": {
   "KIT": {
-   "l_min": 5.2,
+   "l_min": 5.1,
    "wanted": 4.0,
-   "pump_bar": 2.33
+   "pump_bar": 2.39
   },
   "BAS": {
    "l_min": 4.2,
@@ -149,9 +151,9 @@
  },
  "taps_cold": {
   "KIT": {
-   "l_min": 5.9,
+   "l_min": 5.7,
    "wanted": 4.0,
-   "pump_bar": 1.9
+   "pump_bar": 2.02
   },
   "BAS": {
    "l_min": 4.4,
@@ -167,18 +169,18 @@
  "pipe_m": {
   "q": 0.8,
   "h": 17.6,
-  "t": 18.9
+  "t": 26.4
  },
- "pipe_kg": 2.97,
+ "pipe_kg": 3.53,
  "used_tanks_l": {
   "front, toilet": 33,
   "front, grey": 89,
-  "rear, kitchen": 69
+  "rear, kitchen": 65
  },
  "used_tanks_days": {
   "front, toilet": 2.8,
   "front, grey": 2.8,
-  "rear, kitchen": 3.3
+  "rear, kitchen": 3.1
  },
  "used_tanks_held_back_l_one_degree": {
   "front": 1.4,

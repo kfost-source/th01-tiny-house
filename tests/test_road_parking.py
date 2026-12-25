@@ -55,3 +55,9 @@ def test_turning_by_hand():
 def test_results_are_up_to_date_and_limits_are_the_rules():
     assert (HERE / "results.txt").read_text(encoding="utf-8") == rp.report()
     L = rp.LIM; assert L["IT-46"]["factor"] == 1 and L["IT-47"]["side_g"] == 0.5 and L["IT-48"]["jack_factor"] == 2 and (L["IT-49"]["factor"], L["IT-49"]["sag"]) == (2, 180) and (L["IT-50"]["gap_mm"], L["IT-50"]["yaw"], L["IT-50"]["tilt"]) == (75, 90, 6)
+
+
+def test_wind_steps_take_the_worst_direction():
+    square = max(rp.lean(12, 20)["use"][n, "middle"] for n in ("full", "lightest"))
+    assert rp.step(12, 20)[0] >= square and rp.step(12, 20)[1] > rp.step(12, 20)[0]
+    assert rp.step(20, 24.44)[1] > 1 > rp.step(5, 24.44)[1]                  # planted: the rule's gust lifts a wheel, a light one does not

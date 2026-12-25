@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Do the gooseneck interiors in concepts.yaml fit, how do two people live and get out, and where does the weight sit?
 
 Run with the toolset loaded:  python interior/check.py      writes results.json, masses.csv and plans.png here. CALCULATED from ASSUMED places.

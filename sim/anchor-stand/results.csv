@@ -1,0 +1,37 @@
+part,number,value
+test pull,"up / sideways, N",8999 / 10725
+stand along the strap,needs_friction,1.19
+stand along the strap,missing_n,8025
+"two separate pulls prove, N",straight-line / squares,8522 / 11777
+anchor without a plate,"bends for good at, N",2200.0
+tripod,pull_n,12670
+tripod,leg_n,5021
+tripod,leg_factor,2.9
+tripod,chain_n,1568
+tripod,pad_kpa,31
+tripod,soil_factor,1.5
+tripod,pad_mpa,8.9
+tripod,clear_of_wall_mm,50
+tripod,room_left_mm,315
+shaft with its plate,"bending / limit, N m; plate, kPa",2370.0 / 400.0; 88
+tripod,"help from its feet, moist / soaked soil, %",6 / 12
+line front sun to middle door,"gap to a landing leg, mm",216
+line front sun to middle door,"off the strap, degrees",17
+line front sun to middle door,"scale / together on the anchor, N",11805 / 16283
+line front door to middle sun,"gap to a landing leg, mm",341
+line front door to middle sun,"off the strap, degrees",27
+line front door to middle sun,"scale / together on the anchor, N",12670 / 17476
+line middle sun to middle door,"gap to a landing leg, mm",1050
+line middle sun to middle door,"off the strap, degrees",12
+line middle sun to middle door,"scale / together on the anchor, N",11541 / 15919
+line rear sun to rear door,"gap to a landing leg, mm",4750
+line rear sun to rear door,"off the strap, degrees",0
+line rear sun to rear door,"scale / together on the anchor, N",11289 / 15571
+"minutes, one person",6 anchors,138
+"minutes, one person",10 anchors,226
+"minutes, one person",plate and test of one anchor,13.0
+weight and price,tripod_kg,18.2
+weight and price,tools_kg,21.0
+weight and price,usd,1100
+weight and price,six_plates_kg,18
+weight and price,six_plates_usd,120

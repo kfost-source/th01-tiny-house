@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Virtual tests IT-55 and IT-56: gas of a failing battery pack under or beside the house, and blocked fresh air at night.
 
     python sim/air-and-gas/air_gas.py --write     # writes results.txt

@@ -56,4 +56,4 @@ def test_three_latches():
         assert abs(lo["middle_n"] + 2 * lo["corner_n"] - lo["worst_one_open_n"]) <= 2 and f"{lo['factor_one_open']} / {hi['factor_one_open']}" in TEXT
     d = H.three(H.door(), H.DOOR["high"]); assert d["factor_one_open"] >= 2 and d["loose_corner_mm"] > 30 and f"**{d['loose_corner_mm']:.0f}**" in TEXT and f"| **{d['worst_one_open_n'] / 1000:.1f}** |" in TEXT
     assert H.release(H.window("bed", 22, 1.7, 0)["latch_side_n"]) < 89
-    ei, kg = H.strips(); r = H.three(H.door(), H.DOOR["high"], ei); assert r["loose_corner_mm"] < 20 and f"give {ei / 1000:.1f} kN m²" in TEXT and f"opens {r['loose_corner_mm']:.0f} mm and the edge bows 14, for **{kg:.1f} kg an upright.**" in TEXT
+    ei, kg = H.strips(); r = H.three(H.door(), H.DOOR["high"], ei); assert 2 * kg == pytest.approx(0.7, abs=.05) and r["loose_corner_mm"] < 18 and f"give {ei / 1000:.1f} kN m²" in TEXT      # 18 mm is the window study's, with the short edges' load
