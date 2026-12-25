@@ -195,6 +195,15 @@ Half A carries the room unit. Flat out with the few loads that stay: 1.30 kW. Th
 
 ## Open
 
+**Paused on 2026-12-25, 07:45 UTC. Whoever goes on starts here, in this order:**
+
+1. Merge PR 99 first, then this branch (`gate3/wiring-plans`). Until then `tests/test_trace.py` fails: SAF-49, DEC-055 and DEC-056 are missing here. Everything else run passed.
+2. Have a separate reader check what nobody has read again: the start button outside (sheet E1), its order on moving day, the red switch's place, the roof leads' openings.
+3. CAD: a hand at the red switch, also with the truck hitched and turned; two lines of the parts list (contactors with their own contact, relays).
+4. Choose: fresh-air sensor, off-delay timers, wire for 105 °C under the roof panels, a place for the shutdown units, a way to start from flat batteries.
+5. Run the year again with 41 W for the relays instead of 12.
+6. Copy the branch to the owner's computer.
+
 - **Not on the sheets:** the double earth link with its watch relay (`electrical-safety.md`, section 9), exit lights, chargers of the alarm batteries, minus wires.
 - **No start from a flat battery.** Every half starts on its own charge. With both flat, on the post alone, the room unit and fresh air run, but a short failure of the post stops them until somebody presses reset.
 - "Battery cells too hot" reaches us only through the maker's box; a second sensor at the cells would be better.

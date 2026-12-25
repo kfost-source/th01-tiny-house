@@ -9,6 +9,7 @@
 - **Weight:** power equipment 155.6 kg, was 153.8, now without the battery's own parts.
 - **Not drawn:** double earth link, exit lights, minus wires. `one-line.svg` still shows the old packs. The yearly runs are not redone with the new relay power.
 - **Files:** `reports/gate-3/wiring-plans.md`, `electronics/power/wiring.yaml`, `wiring.py`, `three_days.py`, `tests/test_wiring.py`.
+- **Paused 2026-12-25, 07:45 UTC:** the order to go on stands at the top of "Open" in `reports/gate-3/wiring-plans.md`.
 - **Next:** the openings for the roof leads go into the roof thread's pull test; layout moves box 1 and draws the lead holes 32 mm; handbook corrects card 11; requirements decide on SYS-003.
 
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
