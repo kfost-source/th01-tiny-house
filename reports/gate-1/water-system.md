@@ -1,9 +1,9 @@
 # Concept water system
 
 **Question (brief 4.5, SYS-006, SYS-009):** how does water get in, get warm, get used, get out and stay safe, and what would bigger tanks buy?
-**Answer:** a small 12 or 24 V pressure system, a 15 L electric heater held at 60 °C, plain holding tanks, and **an open drop through air wherever drinking water meets anything else**. The parts count is 165 kg, against 156 in the shared line and 7 in small rows beside it. A shower that reuses its own water for one person is planned as a module, but **it stays locked off until germ tests pass**; the short shower works from day one on the same water. **Keep 200 L of drinking water, 2.8 days, with a waste tank in a 120 L outline.** The next size, 300 L, gives 4.2 days for 28 kg on the road and 128 kg parked. The toilet is a plain gravity one, fed from an open cup. **Hot water needs about 2.2 kWh/day, not the 0.9 budgeted.** SIMULATED and CALCULATED from many ASSUMED inputs. Nothing is built, bought or measured, and a plumber and a water specialist must review it. Decision: [DEC-023](../../decisions/DEC-023.md).
+**Answer:** a small 12 or 24 V pressure system, a 15 L electric heater held at 60 °C, plain holding tanks, and **an open drop through air wherever drinking water meets anything else**. The parts count is 165 kg, against 156 in the shared line and 7 in small rows beside it. A shower that reuses its own water for one person is planned as a module, but **it stays locked off until germ tests pass**; the short shower works from day one on the same water. **Keep 200 L of drinking water, 2.8 days, with a waste tank in a 120 L outline.** The next size, 300 L, gives 4.2 days for 28 kg on the road and 128 kg parked. The toilet is a plain gravity one, fed from an open cup. **Hot water needs about 2.2 kWh/day instead of the 0.9 budgeted.** SIMULATED and CALCULATED from many ASSUMED inputs. Everything is still to be built, bought and measured, and a plumber and a water specialist must review it. Decision: [DEC-023](../../decisions/DEC-023.md).
 
-**Three things the brief asks are not met or not shown yet:** draining the whole house in one action, flushing every tap by itself, and finding any leak within 60 seconds.
+**Three things the brief asks are unmet or not shown yet:** draining the whole house in one action, flushing every tap by itself, and finding any leak within 60 seconds.
 
 **Added after the reviews, [below](#added-after-the-reviews):** a hot valve that opens only after 60 °C, protection of the heater against running empty or bursting, a second shut-off valve, a pressure tank for the flush, a larger waste tank, and open rims where garden water could come close to drinking water.
 
@@ -29,7 +29,7 @@ SIMULATED in EPANET through WNTR 1.5.0 with the pump maker's own [flow table](ht
 - **Pressure:** 1.4 to 2.7 bar, because the frost valve allows a pump of 2.8 bar and a system of 4.5 bar at most. A 5 L pressure tank gives 1.6 L before the pump starts, so a glass of water at night is silent.
 - **Room to expand:** heating 15 L makes 0.25 L more water. The 5 L tank takes it with a rise to 3.0 bar. A relief valve opens at 4 bar, with its own visible drain. The heater's own valve, set for a 10 bar tank, is far too high for the frost valve.
 - **Left out of the model:** the hot path through the heater, and a dirty filter.
-- **Not shown:** the pump sheet names no drinking-water listing. Find one that has it, or another pump.
+- **Still to be shown:** the pump sheet names no drinking-water listing. Find one that has it, or another pump.
 
 ## Drinking water
 
@@ -51,7 +51,7 @@ How the loop runs: the fixed fresh head gives 8 L. A pump lifts it from the pan 
 
 - **Reheating:** the water cools 2 to 5 °C on its way down (ASSUMED), so the loop needs 1.1 to 2.8 kW, about **1.7 kW**. Do not run it together with the tank heater.
 - **Burns:** 1.7 kW warms 8 L/min by 3 °C but 2 L/min by 12 °C, for example behind a clogged screen. So the heater needs a flow switch and its own cut-out at 45 °C that a person must reset, both without software.
-- **Next person:** water stays behind in filter, light, heater and hose. How much is not known. Until the loop drains fully and tests are clean, the promise "nobody showers in someone else's water" is **not shown**.
+- **Next person:** water stays behind in filter, light, heater and hose. How much is still unknown. Until the loop drains fully and tests are clean, the promise "nobody showers in someone else's water" is **still to be shown**.
 - **Cleaning:** drain, dry, and a weekly cleaner without chlorine, rinsed out with fresh water. An earlier idea, running the loop at 65 °C, is dropped: the light unit allows 45 °C, and hot water could reach the hand shower.
 - **Pump:** 8 L/min at about 1.3 bar, near 70 W. The drinking pump type gives only 6.5 there. A [commercial loop shower](https://www.xylem.com/en-uk/making-waves/commercial-buildings/sustainable-flow-loop-shower-recirculates-water-with-xylems-flojet-pump/) uses 12 L/min and 15 to 25 L a shower, so **our 12 L is ambitious**.
 - **Open:** soapy water blocks ultraviolet light, so the dose is unknown. The heater is mains-voltage near a wet person: earthed, on a ground-fault breaker, outside the wet area, checked by an electrician.
@@ -78,7 +78,7 @@ The shared number is 0.9. **I propose 2.2.** Switching the heater off between us
 
 **Scalding:** the shower gets a pressure or thermostatic shower valve (type ASSE 1016) with a stop at 43 °C (49 before; see [below](#hot-water-that-cannot-burn-anyone-saf-18)). The 2021 plumbing code [does not accept a mixer further back in the pipe](https://www.iccsafe.org/wp-content/uploads/2021_SigChanges_IPC_412.3.pdf). Sinks get mixers of type ASSE 1070. All mixers have check valves, so hot and cold cannot cross. Many mixers need more pressure than the 1.0 to 1.8 bar here: **the lowest working pressure and flow are a condition for choosing one.**
 
-**Legionella:** the [CDC](https://www.cdc.gov/control-legionella/php/toolkit/potable-water-systems-module.html) asks for storage above 60 °C, hot pipes above 49 °C, cold water below 25 °C, and weekly flushing. So the tank stays at 60 °C or a little more. After 3 days without use the screen asks for 0.5 L of hot water at each outlet. The brief wants that flush to be automatic; hand-operated taps cannot do it, so **this is not met** except by draining the pipes in Away mode. If the drinking tank stays above 25 °C for a day, as with cooling lost in summer, the screen says so and the tank is to be emptied.
+**Legionella:** the [CDC](https://www.cdc.gov/control-legionella/php/toolkit/potable-water-systems-module.html) asks for storage above 60 °C, hot pipes above 49 °C, cold water below 25 °C, and weekly flushing. So the tank stays at 60 °C or a little more. After 3 days without use the screen asks for 0.5 L of hot water at each outlet. The brief wants that flush to be automatic; hand-operated taps cannot do it, so **this is unmet** except by draining the pipes in Away mode. If the drinking tank stays above 25 °C for a day, as with cooling lost in summer, the screen says so and the tank is to be emptied.
 
 ## Used water
 
@@ -151,9 +151,9 @@ CALCULATED for bare parts that start at 18 °C in air that is suddenly this cold
 | 8. Close nothing. Look at every outlet: it must have stopped running | 2 |
 | **Sum** | **27, and the tank needs 3 to 5 of them beside the rest** |
 
-A small drain cock at the low point of each filter, lamp and pump costs about 0.5 kg for ten (ASSUMED) and is added, so that these parts are saved too. Whether the dosing machine empties fully is for its own thread. The plants are lost. **27 minutes is far over the 10 that SAF-22 allows for all water:** steps 2 to 7 take about 15. Not met.
-- **Stored for winter:** one handle for tank, pipe and heater drains is planned, not drawn. The tank alone needs 3 to 5 minutes through a 25 or 19 mm valve. The other tanks are emptied at a sewer first. **The brief's "drain fully in one action" is not met.**
-- **Not shown:** that pump, filters, light units and mixers empty fully. This needs a test with real parts.
+A small drain cock at the low point of each filter, lamp and pump costs about 0.5 kg for ten (ASSUMED) and is added, so that these parts are saved too. Whether the dosing machine empties fully is for its own thread. The plants are lost. **27 minutes is far over the 10 that SAF-22 allows for all water:** steps 2 to 7 take about 15. Unmet.
+- **Stored for winter:** one handle for tank, pipe and heater drains is planned, still to be drawn. The tank alone needs 3 to 5 minutes through a 25 or 19 mm valve. The other tanks are emptied at a sewer first. **The brief's "drain fully in one action" is unmet.**
+- **Still to be shown:** that pump, filters, light units and mixers empty fully. This needs a test with real parts.
 - **On the road in frost:** pipes and heater empty, 30 L in the tank inside. Drained water turns to ice, so it leaves away from the steps.
 
 ## Leaks and shutoff (SYS-009)
@@ -171,13 +171,13 @@ A small drain cock at the low point of each filter, lamp and pump costs about 0.
 | 0.5 L/min behind the pressure tank, power lost | Both valves shut by themselves | 5 s; 193 s if the quick valve sticks | under 0.1 L, plus what drains from the pipes |
 | The drinking tank, its fittings, or the joint before the main valve | Pan with sensor under the tank; hand valve right at the tank | **cannot be shut off by itself** | **up to 200 L** |
 
-The times are a sum of timers, three 10-second readings and the makers' valve times, not a test. **SYS-009 is not shown.** It depends on switches at every tap, added after the review, because a meter alone cannot tell a small leak from a dripping tap.
+The times are a sum of timers, three 10-second readings and the makers' valve times, not a test. **SYS-009 is still to be shown.** It depends on switches at every tap, added after the review, because a meter alone cannot tell a small leak from a dripping tap.
 
 - **Without power** the pressure tank would feed a small leak for 193 seconds. The second valve sits behind that tank. The piece between both valves has its own frost drain.
 - **Two ways to stop:** the main valve shuts and the pump stops, each on its own.
 - **Hot side:** the heater's zone valve cuts off all hot water.
 - **Two valves:** a spring valve at the tank that shuts without power in up to 25 seconds, 60 in hard frost, and a quick solenoid valve behind the pump and pressure tank, 38 to 150 ms. The quick one needs 0.55 bar, so it cannot sit at the tank. It may make the pipes hammer. Sources: the parts list.
-- **Meter:** must read from 0.3 to 8 L/min. An ultrasonic one covers [0.06 to 20](https://www.burkert.com/en/type/8081); its drinking-water approval is not known.
+- **Meter:** must read from 0.3 to 8 L/min. An ultrasonic one covers [0.06 to 20](https://www.burkert.com/en/type/8081); its drinking-water approval is still unknown.
 - **Drains and nutrient loops:** no pressure, so only sensors in drip pans find a leak. 0.5 L/min lowers the garden tanks by about 1 mm in a minute.
 - **By hand:** the main valve and each zone have a lever that works with the computer off (SYS-007). Only a person resets a leak.
 - **Pans drain outdoors,** away from the battery and power bay (HZ-23). The pan under the 200 L tank gets a 50 mm drain. It takes 1.3 L/s with 60 mm of water in the pan; a torn 25 mm fitting lets out 0.9 (CALCULATED). A wider crack is not covered.
@@ -238,7 +238,7 @@ No single fault in this list puts other water into drinking water, **as long as 
 
 **Power.** `water/loads-water-climate.csv` lists watts, start, battery half and hours for each part. Most are ASSUMED. Pump, lamps and valves of the drinking side are on one half, so only that half can stop the taps.
 
-**Drinking water in summer.** SAF-12 wants 25 °C or less in the tank. With the rooms held at 27 °C the tank gets there too, so in a Phoenix summer the rule would ask for 200 L to be thrown out every day, and nobody would obey. **Not met.** Proposal: foam around the tank and a little cold air from the room unit past it. With 20 mm of foam it takes about 6 W to hold 24 °C in a 27 °C room (CALCULATED, 1.5 m²). Where that air comes from is open.
+**Drinking water in summer.** SAF-12 wants 25 °C or less in the tank. With the rooms held at 27 °C the tank gets there too, so in a Phoenix summer the rule would ask for 200 L to be thrown out every day, and nobody would obey. **Unmet.** Proposal: foam around the tank and a little cold air from the room unit past it. With 20 mm of foam it takes about 6 W to hold 24 °C in a 27 °C room (CALCULATED, 1.5 m²). Where that air comes from is open.
 
 **Parts that can be bought** (parts list, provisional): frost valve Truma, so the pump's own switch must be 2.8 bar or less as well as ours; the flows above stay as they are. Mixing valve Caleffi 521342A, steady only above 2 L/min: the basin gets a tap that is either on or off, with a 2.2 L/min limiter, so that no thin stream exists. Heater of the Isotemp 750 W, 115 V type, 2.6 kg heavier than the one first counted.
 
@@ -254,7 +254,7 @@ The safety study [tap-temperature.md](../gate-3/tap-temperature.md) found that t
 | Hand-reset cut-out at 80 °C | 80 °C | Needed anyway, solves only the worst case |
 | **Water over 49 °C never leaves the heater** | **49 °C** | No hot water for about 8 hours each night. SAF-12 must change |
 
-**In the design for now, provisional: the first one,** with the cut-out, a check valve at the heater's cold inlet and tap mixers at 43 °C. SAF-18 stays **not met**. The plumbing work (DEC-041) now owns this.
+**In the design for now, provisional: the first one,** with the cut-out, a check valve at the heater's cold inlet and tap mixers at 43 °C. SAF-18 stays **unmet**. The plumbing work (DEC-041) now owns this.
 
 **Only a question for a water specialist, not in the design: the last one.** It would work like this:
 
@@ -285,7 +285,7 @@ One rinse is 22.5 L and is never cut off. Above 90% the waste tank has about 10 
 
 | Way | Works with a full tank, no power, in frost | What speaks against it |
 | --- | --- | --- |
-| Stop everything else at 81 L, so that a rinse always fits | Yes, if the sensor is right | Tank full after 2.4 days, not 3 |
+| Stop everything else at 81 L, so that a rinse always fits | Yes, if the sensor is right | Tank full after 2.4 days instead of 3 |
 | Overflow to the ground outside | Freezes; needs a heated flap | Waste on the ground. Only as a last resort |
 | **Rinse runs into the garden tray, not into the waste tank** | **Yes** | 22.5 kg of water on the floor until someone opens the drain |
 
@@ -296,7 +296,7 @@ One rinse is 22.5 L and is never cut off. Above 90% the waste tank has about 10 
 
 ## Cleaning agent and the garden's acid (SAF-15)
 
-- **No chlorine aboard, also not for a day.** The tank is cleaned with a peroxide product that is listed for drinking water, at the strength on its label. Not chosen yet, and not tested here.
+- **No chlorine aboard, also not for a day.** The tank is cleaned with a peroxide product that is listed for drinking water, at the strength on its label. Still to be chosen, and not tested here.
 - **Peroxide and strong sulfuric acid must not meet either:** strong solutions of the two react violently. Buy only the weak household strength, 3% or less, and never a concentrate.
 - **Different places:** peroxide in a tray under the kitchen sink, acid in the locked bay of the dosing machine. Different cap colours. The person who cleans the tank does not open the bay that day.
 - **Different drains:** the acid tray has no drain at all; a spill is taken up with a kit. Water from tank cleaning leaves through the drinking tank's own drain, outdoors, never through the waste tank, which gets the dosing machine's rinse water.

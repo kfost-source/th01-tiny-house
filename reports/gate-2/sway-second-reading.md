@@ -8,7 +8,7 @@
 
 - **The pack lead's 18.2 to 18.4%** uses the house's centre from plan version 3. That list has the frame as two lumps: neck 350 kg, and **"lower frame, 817.6 kg, in the middle of the floor".**
 - **The parts list of the trailer study,** which sway uses, has only 411 kg under the lower floor and 528 kg of neck, risers, laps, legs and coupler ahead of it.
-- With the parts at their places the same house has about **20 to 21%** at the same axles, not 18.
+- With the parts at their places the same house has about **20 to 21%** at the same axles instead of 18.
 - **So the danger is on both sides.** Moved back to cure 18.2%, the axles would put more on the hitch than the 1,225 kg the scale may show.
 
 ## The three lists
@@ -54,10 +54,10 @@ All measured from the hitch pin. Room measure is counted from the inside of the 
 4. **30 L in the drinking tank failed (5.9%) and the page does not say so.** The weight lists still carry 30 kg there on the road. The tank must be empty, and the lists should say it.
 5. **Three wind rows have next to nothing left in bends:** 7, 6 and 3% on the lightest wheel at 6, 10 and 12 m/s, gust 1.3 times the forecast. The page itself says 2% crossfall, an ordinary road slope, costs 4 to 6 points. Together the wheel is at or near lifting, which in a steady bend is tipping. Lower the bend speeds in those rows, or put the slope into the runs.
 6. **The pull that lifts a wheel: 0.48 to 0.50 g, not up to 0.52.** The higher figures are for a house whose weight sits exactly in the middle; both lists have it 23 to 24 mm to one side. The table mixes the two. In the bad case it is 0.43. Soft springs alone cost 0.05 more; bad case and soft springs together, about 0.38 g by subtraction, is not on the page.
-7. **Belongings moved to the rear wall take 43 kg off the hitch by plan version 3, not 33,** because they start further forward there. The packing rule keeps its form but loses about 0.2 points.
+7. **Belongings moved to the rear wall take 43 kg off the hitch by plan version 3 instead of 33,** because they start further forward there. The packing rule keeps its form but loses about 0.2 points.
 
 **What held:** the scale margin (18.0% true becomes 18.7% shown with 2% error on both), the 1,225 kg against 1,250, removing parts by the kg m rule, the worst wind direction among those tried, and the off-centre figure of 24 mm. **One wish:** 1 degree of slope moves the hitch reading by about 20 kg, 0.4 points; the margin does not contain it, so level ground is part of the rule, not advice.
 
-## Not checked
+## Still to be checked
 
 The sway runs themselves, tyre data, the wind tables at their source, the frame's strength at 1,225 kg, and the trailer thread's present list.

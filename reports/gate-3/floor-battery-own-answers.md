@@ -9,7 +9,7 @@
 | 3 | How many cells ran away | **We plan for all 32 cells of both batteries as one fire.** Valves open from 129 °C | ASSUMED; cell study |
 | 4 | Gas and poison | One battery: 2,800 to 5,500 L of gas, 190 to 420 g of hydrogen fluoride, scaled from other cells. **Two batteries: double both.** Gas may burn | CALCULATED (cell study) |
 | 5 | Case heat; was fluid running | Case hot enough to light what touches it, so nothing touches it. The fluid may have run in the test; we have none and count none | ASSUMED |
-| 6 | Crushed, salt water, aged | Not tested. After any crash, flood or fire: nobody in the house, 40 m away | ASSUMED; road study |
+| 6 | Crushed, salt water, aged | Still to be tested. After any crash, flood or fire: nobody in the house, 40 m away | ASSUMED; road study |
 | 7 | Outlet and pipe | At the rear end, for a pipe of 80 mm inside, flange kit MG3000473. Opening pressure unknown: the gas study's careful figure counts. One pipe a battery, never joined | SOURCED; pressure ASSUMED |
 | 8 | Under a towed house, in the open | The manual names vehicles and vessels, and asks for a "moisture free" place (page 28). **We assume no yes yet.** Splash cover on four sides, open below; upright; long side along the road; held at its four brackets, with steel stops for 20 g along and 8 g across | ASSUMED |
 | 9 | Drawing, listing, price, delivery | The maker's drawing MG2000151A rev. A is public and was read by the sway study: box 549 long, 653 from ears to socket tips, outlet's middle 173.5 mm over the underside, power sockets at 217. The plugs need about 65 mm more, scaled from the manual's pictures. No UL listing. No price: unknown, not guessed. US delivery unknown | SOURCED; plugs' length ASSUMED |
@@ -20,7 +20,7 @@
 | 14 | Cell data | Voltage, temperature and dampness go to the Master over CAN. Open description unknown: we don't count on it and keep our own heat and gas sensors | SOURCED; rest ASSUMED |
 | 15 | Wired signals | Charge allowed, discharge allowed, emergency stop, on the M12 model | SOURCED (electrical study) |
 | 16 | Temperatures | Charging 0 to 45 °C, use -20 to 55. "Performance" setting stays off | SOURCED, page 51 |
-| 17 | Full manual | Battery: read. Master LV: not read, so how it fails is unknown. We plan as if its contactor can weld shut | SOURCED; rest ASSUMED |
+| 17 | Full manual | Battery: read. Master LV: still to be read, so how it fails is unknown. We plan as if its contactor can weld shut | SOURCED; rest ASSUMED |
 | MG | Lloyd's approval | "In progress" in the manual. Counts as none | SOURCED |
 | MG | Pipe: length, counter-pressure, 1 kPa test air, seal heat | No figures. The nightly blow test starts behind the outlet's relief and must not push on it; seals of the kit are taken as lost in a fire, so the joint needs a metal clamp of its own | ASSUMED |
 

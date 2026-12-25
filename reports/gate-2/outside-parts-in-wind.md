@@ -6,20 +6,20 @@
 
 - **The dish travels inside.** It costs nothing, and the full roof has no place for it anyway.
 - **The skylight gets structural glue and a removable metal frame** in place of the fixed lip in the drawing, and **toughened glass.** It gains 2 kg, perhaps 11.
-- **The two roller screens, garden window and skylight, need a latch** that holds them up on the road and works from indoors. It is not designed. **The five framed screens come off for the drive** until a sample is tested.
+- **The two roller screens, garden window and skylight, need a latch** that holds them up on the road and works from indoors. It is still to be designed. **The five framed screens come off for the drive** until a sample is tested.
 - **The ground panels** ride in the aisle under four straps and a belt. **When parked no place meets our rules yet;** the best one is flat under the raised nose.
 
-Nothing here is built or tested, so **SAF-08 and SAF-17 stay not shown.** CALCULATED by `sim/outside-parts/parts.py` unless marked. The wind is the rule's 49 m/s (105 km/h and 20 m/s head wind), harder than our 55 mph; 45 m/s when parked.
+Nothing here is built or tested, so **SAF-08 and SAF-17 are still to be shown.** CALCULATED by `sim/outside-parts/parts.py` unless marked. The wind is the rule's 49 m/s (105 km/h and 20 m/s head wind), harder than our 55 mph; 45 m/s when parked.
 
 | Part | Weight | First hold | If the first fails | Weight against the lists |
 | --- | --- | --- | --- | --- |
 | Skylight, glass | 50 kg | glue all round, 25 mm wide: 2.2 | metal frame, screwed: 3.8 | 48 in the list; +2, or +11 with thicker inner glass |
-| Skylight, curb on the roof | in the shell | bonded to the roof, **not worked out** | **none;** both holds of the glass end in it | – |
+| Skylight, curb on the roof | in the shell | bonded to the roof, **still to be worked out** | **none;** both holds of the glass end in it | – |
 | Dish | 1.2 kg | padded slot and strap indoors | indoors; under SAF-08's 2 kg | 0 |
-| Roller screens, two | 13 kg | spring and magnets: 1.9 | **latch, not designed** | about +0.2, ASSUMED |
-| Framed screens, five | 7 kg | eight screws each: 3.0 at the worst | seven screws: 2.6. **The fabric in its groove: not shown** | 0 |
+| Roller screens, two | 13 kg | spring and magnets: 1.9 | **latch, still to be designed** | about +0.2, ASSUMED |
+| Framed screens, five | 7 kg | eight screws each: 3.0 at the worst | seven screws: 2.6. **The fabric in its groove: still to be shown** | 0 |
 | Ground panels aboard, eight | 110 kg | four loops over the stack | with any one open the other three hold: 1.85 | within the 15 of the list |
-| The same, parked | 110 kg | four loops to eight ground anchors | the same, **if the anchors hold: not shown** | the 8 kg rack is no longer needed |
+| The same, parked | 110 kg | four loops to eight ground anchors | the same, **if the anchors hold: still to be shown** | the 8 kg rack is no longer needed |
 
 ## 1. Dish: inside on the road, outside when parked
 
@@ -27,11 +27,11 @@ Nothing here is built or tested, so **SAF-08 and SAF-17 stay not shown.** CALCUL
 | --- | --- | --- | --- |
 | Place | **None.** Six panels and the skylight leave strips of 100 to 180 mm; the dish is 299 x 259 | shelf over the rear window; then on its own foot where the sky is clear, 15 m of cable | over the garden, in its damp air |
 | Wind | maker says ["96 kph or more"](https://starlink.com/public-files/specification_sheet_mini.pdf) (SOURCED); the rule asks for 177 | no wind on the road; parked in up to 22 m/s, 79 km/h | none |
-| Signal | best | best, can be set clear of trees | **metal-coated glass blocks it:** makers measured [31 dB and more](https://www.cardinalcorp.com/wp-content/uploads/2023/01/CG08_07-2022.pdf) at phone frequencies (SOURCED). At the dish's own frequencies not read |
+| Signal | best | best, can be set clear of trees | **metal-coated glass blocks it:** makers measured [31 dB and more](https://www.cardinalcorp.com/wp-content/uploads/2023/01/CG08_07-2022.pdf) at phone frequencies (SOURCED). At the dish's own frequencies still to be read |
 | Weight | mount, about 1 kg ASSUMED | **0** | 0 |
 | Price | internet while driving | about 2 minutes at each stop (ASSUMED); none while driving, the phone network stays | no internet |
 
-**Chosen: the middle one.** The foot gets two pegs, **not worked out.** It comes in when a gust of 22 m/s is forecast, which is when people leave the house anyway. Its plug needs a weatherproof socket on the outer wall instead of a cable through the roof: one roof hole less. **For safety messages the house must never count on the dish.**
+**Chosen: the middle one.** The foot gets two pegs, **still to be worked out.** It comes in when a gust of 22 m/s is forecast, which is when people leave the house anyway. Its plug needs a weatherproof socket on the outer wall instead of a cable through the roof: one roof hole less. **For safety messages the house must never count on the dish.**
 
 ## 2. Skylight
 
@@ -48,27 +48,27 @@ Nothing here is built or tested, so **SAF-08 and SAF-17 stay not shown.** CALCUL
 
 - **Glass.** Allowed for a 3 second gust: [93 MPa toughened, 47 heat-strengthened, 23 plain](https://softbank.iust.ac.ir/Railway/Codes/ASTM-standard/ASTM_2004_Standards/ASTM%202004%20PART%20IB/ASTM%202004%20Volume%2004.11%20Building%20Constructions%20(I)%20E%2072%20-%20E%201670/E%201300%20-%2003%20%20_RTEZMDA_.pdf) (SOURCED, older edition). **Plain glass is not enough:** the vacuum pane must be toughened, the laminated one heat-strengthened. If the two sheets slip, the upper case is over what is allowed, so **the maker's word on the vacuum pane is a must.** The laminated pane has 2 mm sheets, and heat-strengthened glass often starts at 3 (from memory): then it is 3 + 3 mm and 9 kg heavier. Bending is counted as small, which is on the safe side.
 - **First hold: structural silicone.** The glue's design strength already holds a margin of 5 or 6 to breaking. The seal between the two panes must be structural too, or the outer pane leaves alone.
-- **Second hold: a flat aluminium frame, 60 x 4 mm,** screwed down into the curb's glass-fibre frame, 45 mm outside the glass edge, with a soft strip over the glass. 4.2 kg with screws. It replaces the fixed outer lip in the drawing. **As drawn that lip does hold the glass, but the pane could neither be put in nor changed.** No screw goes into the roof. One screw in 2 mm of glass fibre: 1,200 N, prying doubles its load, both ASSUMED. **The edge must be drawn anew;** that its 60 mm fit beside the visible glass is not shown.
+- **Second hold: a flat aluminium frame, 60 x 4 mm,** screwed down into the curb's glass-fibre frame, 45 mm outside the glass edge, with a soft strip over the glass. 4.2 kg with screws. It replaces the fixed outer lip in the drawing. **As drawn that lip does hold the glass, but the pane could neither be put in nor changed.** No screw goes into the roof. One screw in 2 mm of glass fibre: 1,200 N, prying doubles its load, both ASSUMED. **The edge must be drawn anew;** that its 60 mm fit beside the visible glass is still to be shown.
 - **Cold.** The frame lies on the outside. The joint's warmth was not run again.
 - **Not covered:** the curb's own bond to the roof, which carries the whole 6.1 to 8.9 kN; the pressure in the sealed gap between the panes when the house climbs a pass; hail, a person on the glass (SAF-29), twist of the house on the road (VT-24).
 
 | Other ways to hold the glass | Why not |
 | --- | --- |
-| Fixed lip and rubber, as drawn | Glass cannot be fitted or changed; the lip's own strength is not known |
+| Fixed lip and rubber, as drawn | Glass cannot be fitted or changed; the lip's own strength is still unknown |
 | Glue alone | One hold; nobody can see it age |
 | Bolts through the glass | Holes weaken it, and vacuum glass cannot be drilled |
 | A net or bars over the glass | Shade and dirt; the metal frame does the same |
 
-## 3. Sun screens (design on branch `gate2/shades-shutters`, not merged)
+## 3. Sun screens (design on branch `gate2/shades-shutters`, still to be merged)
 
-**Framed screens** on beds, bath, kitchen and rear glass door, screwed to the leaf. If the fabric let no air through, the largest, 688 x 1,858 mm, would pull with 3.2 kN at 1.7; eight M4 screws of 1,200 N (ASSUMED) hold 3.0 times that, seven 2.6 (by hand). The real pull should be far smaller, because air gets behind the fabric. **What is not shown is that the fabric stays in its groove at 55 mph.** So they come off for the drive until a sample has shown it.
+**Framed screens** on beds, bath, kitchen and rear glass door, screwed to the leaf. If the fabric let no air through, the largest, 688 x 1,858 mm, would pull with 3.2 kN at 1.7; eight M4 screws of 1,200 N (ASSUMED) hold 3.0 times that, seven 2.6 (by hand). The real pull should be far smaller, because air gets behind the fabric. **What is still to be shown is that the fabric stays in its groove at 55 mph.** So they come off for the drive until a sample has shown it.
 
 **Hand-cranked rollers** on garden window and skylight:
 
-- **Rolled up on the road they sit inside the wall.** Bumps and wind on the bottom bar can pull it down with about 74 N. The magnets hold 100, with the spring 1.9 times. **With a broken spring only 1.35, under the 1.5 asked.** So a latch at both ends of the bar is needed. **It must work from indoors or catch by itself:** the bars hang outside the glass, one of them on the roof. The departure check reads both ends. Not designed.
+- **Rolled up on the road they sit inside the wall.** Bumps and wind on the bottom bar can pull it down with about 74 N. The magnets hold 100, with the spring 1.9 times. **With a broken spring only 1.35, under the 1.5 asked.** So a latch at both ends of the bar is needed. **It must work from indoors or catch by itself:** the bars hang outside the glass, one of them on the roof. The departure check reads both ends. Still to be designed.
 - **The roll:** two end brackets; if one breaks, the front strip still cradles it. Its screws, one every 250 mm, hold 12 times.
 - **On the skylight** the roll lies lengthwise on the roof, out in the wind: 762 N in a gust from the side with 3 g. Held at one end only it would twist off, so it needs **a third bracket in the middle:** that one alone holds 3.2 times.
-- **Down when parked:** 1.7 at 22 m/s by the screen study, so 8 at today's limit of 10 m/s and 2.8 at the 17 it aims for. Up before 22 m/s. The rail is still not found.
+- **Down when parked:** 1.7 at 22 m/s by the screen study, so 8 at today's limit of 10 m/s and 2.8 at the 17 it aims for. Up before 22 m/s. The rail is still to be found.
 
 ## 4. Ground panels stored aboard
 
@@ -111,12 +111,12 @@ Eight panels with backing, 110 kg, on edge in the aisle, 360 mm thick (thickness
 ## Checks
 
 - Sums: `sim/outside-parts/results.csv`, `tests/test_outside_parts.py`.
-- **Review:** a separate reviewer found 12 faults, all acted on. The worst: people would have packed panels while a storm came; two loops would have let the stack tip out; the first metal frame did not fit the drawn edge; the latches could not be reached. They confirmed the wind, glue, screen and strap sums. The corrections were tested, not reviewed again.
+- **Review:** a separate reviewer found 12 faults, all acted on. The worst: people would have packed panels while a storm came; two loops would have let the stack tip out; the first metal frame did not fit the drawn edge; the latches could not be reached. They confirmed the wind, glue, screen and strap sums. The corrections were tested, second review still due.
 
 ## Not covered
 
 - **Height of the nose's underside,** 1.62 m, and the room there beside legs and neck: from the first version of the plan, not checked with the trailer.
-- **Bed windows:** their closed sashes sit 0.5 m behind the nose's edge, where the pull at the side is strongest, about 1.9 kN each at 1.7. Latches: `latches-and-hinges.md`. **Whether their frame and glass stand one open latch is not shown.**
+- **Bed windows:** their closed sashes sit 0.5 m behind the nose's edge, where the pull at the side is strongest, about 1.9 kN each at 1.7. Latches: `latches-and-hinges.md`. **Whether their frame and glass stand one open latch is still to be shown.**
 - Front door, power bay hatch, outdoor units, fan openings, the box for diesel cans, tail lights.
 - Shaking over years, ageing glue, ice.
 
@@ -126,5 +126,5 @@ Eight panels with backing, 110 kg, on edge in the aisle, 360 mm thick (thickness
 2. **Layout:** eyes and floor stop in the aisle, room for the stack under the nose, a slot for the dish.
 3. **Trailer:** eight points on the frame for the floor eyes, 1.8 kN each.
 4. **Screens:** a latch worked from indoors for the two rollers; a middle bracket on the skylight; a road test of one framed screen.
-5. **Weight:** take out the 8 kg rack (the eight anchors must fit in the 15 kg listed, not checked), add 2 (up to 11) for the skylight and 0.2 for latches.
+5. **Weight:** take out the 8 kg rack (the eight anchors must fit in the 15 kg listed, still to be checked), add 2 (up to 11) for the skylight and 0.2 for latches.
 6. **Owner guides, controls:** dish in, framed screens off, latches shut, stack strapped, on the departure list.

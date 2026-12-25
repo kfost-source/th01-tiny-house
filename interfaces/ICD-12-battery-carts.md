@@ -1,6 +1,6 @@
 # ICD-12: the battery on carts, and the house
 
-2026-12-25. **RECORD ONLY. Carts are out: Kurt decided on 2026-12-25 that the batteries stay on board the house at all times.** Nothing is drawn, built, measured or approved, and no distance is proven. The cart itself, its weight, cold and handling: `reports/gate-2/battery-cart.md` on branch `gate2/battery-box` (commit f8b6d0c). Fire: [open-unit.md](../reports/gate-3/open-unit.md). What carts change in dangers, rules and weight: [battery-place-hazards.md](../safety/battery-place-hazards.md).
+2026-12-25. **RECORD ONLY. Carts are out: Kurt decided on 2026-12-25 that the batteries stay on board the house at all times.** Everything is still to be drawn, built, measured or approved, and no distance is proven. The cart itself, its weight, cold and handling: `reports/gate-2/battery-cart.md` on branch `gate2/battery-box` (commit f8b6d0c). Fire: [open-unit.md](../reports/gate-3/open-unit.md). What carts change in dangers, rules and weight: [battery-place-hazards.md](../safety/battery-place-hazards.md).
 
 **Result:** the house can be connected to two carts, one for each battery half, and it goes on running on one half while the other moves. **Four things have no answer yet:** an earthing design that the battery's maker accepts, a damaged cable on wet ground, who notices that a cart stands too near, and a voltage peak when a plug is pulled in full sun.
 
@@ -14,10 +14,10 @@ One set for each half. All CALCULATED or ASSUMED by the battery thread unless sa
 | --- | --- | --- | --- |
 | Power | 48 V nominal, under 60 V; up to 125 A, 80 A usual at the most | Battery, electrical | |
 | Cable | Two wires of 35 mm², 13 m for 10 m of distance. At 125 A 13 m lose 3.3% | Electrical | Type: outdoor, oil, cold, being stepped on. A long cable must not carry current while rolled up |
-| Fuse | On the cart, before the cable; one unit gives up to 7.2 kA | Electrical | Must break that current at 60 V DC. Not chosen |
-| Switch | On the cart, opens plus **and** minus. Held closed by the stop loop, so it opens when the loop loses its feed | Electrical | Not chosen; welded contacts must show |
+| Fuse | On the cart, before the cable; one unit gives up to 7.2 kA | Electrical | Must break that current at 60 V DC. Still to be chosen |
+| Switch | On the cart, opens plus **and** minus. Held closed by the stop loop, so it opens when the loop loses its feed | Electrical | Still to be chosen; welded contacts must show |
 | Main plug | Cannot be touched live on either side; cannot be pulled under load; A does not fit into B | Electrical | The one found carries 110 A and is not rain-proof |
-| Signal wires, in the same plug, breaking first | See section 2: about 10 wires (counted, not designed) | Controls, electrical | |
+| Signal wires, in the same plug, breaking first | See section 2: about 10 wires (counted, still to be designed) | Controls, electrical | |
 | Heat for the unit in frost | From its own warmer; works only above half charge or with a charger | Battery | |
 | Force | Cable has its own strain relief at both ends; pulling it must part the plug, not the wall | Shell, battery | |
 
@@ -103,7 +103,7 @@ The battery page guesses 17 kg and $1,000 to 2,000 more for this, or 25 kg and $
 
 1. **The case joined to the house's frame.** **The unit's manual asks for it: a grounding screw, its wire and a bonding check (pages 43, 44 and 57, read by the battery thread).** Joined, a fault in the house then stands on a metal box on the lawn: up to about 60 V on shore, 120 V from a miswired campsite post, up to 122 V after a solar earth fault (electrical-safety.md, HZ-59). Not joined: a fault inside the unit puts its own voltage, up to about 57 V, on the case, and no device sees it. No insulation watch that works with battery minus earthed was found, which is why minus has to come off the frame.
 2. **A damaged cable in wet grass.** Battery minus is joined to the frame, and legs, jacks and anchors join the frame to the soil. So one cut in the plus wire puts up to 57 V between the damage and the house. **SAF-09 allows 30 V; electrical uses 15 V in the wet until that is settled.** It is half of the ground panels' voltage, but day and night, with a battery behind it, and in every weather. A weak leak trips no fuse. An earthed screen that trips when it is hit is a candidate, but joined to the frame it can bring 60 to 120 V from shore onto the grass; so is an isolating converter; neither is shown.
-3. **Lightning and shore faults** get two more long wires into the house (FM-P20). The surge arrester at each inlet is not chosen.
+3. **Lightning and shore faults** get two more long wires into the house (FM-P20). The surge arrester at each inlet is still to be chosen.
 
 ## 7. The diesel heater beside the carts
 
@@ -141,5 +141,5 @@ All on paper or on a bench, none run. They join the test plan only if carts are 
 
 ## Checks
 
-One separate review by a Claude helper of both pages: 12 findings, all worked in. The worst: a lost fire signal let people stay in bed, and the order of the stop loop did not hold when a plug is yanked. Section 7 had its own review: two findings, worked in. The corrections were not reviewed again.
+One separate review by a Claude helper of both pages: 12 findings, all worked in. The worst: a lost fire signal let people stay in bed, and the order of the stop loop did not hold when a plug is yanked. Section 7 had its own review: two findings, worked in. The corrections still need a second review.
 

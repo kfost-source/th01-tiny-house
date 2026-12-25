@@ -56,7 +56,7 @@ The 21 loads with watts and hours add up to 26.8 kWh/day at full run. That is a 
 | climate | Dehumidifier | real start current |
 | climate | Fresh-air fan 1 | W at 15 and at 7.5 L/s (M-03); Travel |
 | climate | Fresh-air fan 2 | as fan 1 |
-| climate | Bed supply fan, 10 L/s | everything; which half, so that it is not on the same one as a lost air fan |
+| climate | Bed supply fan, 10 L/s of room air (20 with a bed door) | everything; which half, so that it is not on the same one as a lost air fan |
 | climate | Kitchen hood 95 L/s | watts; lock with the backup heater (M-01) |
 | climate | Shower fan 25 L/s | everything; lock with the backup heater (M-01) |
 | climate | Doorway fan 150 L/s | watts, half; must survive a lost inverter |

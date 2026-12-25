@@ -1,10 +1,12 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-# What other threads settled after floor plan 5 was frozen (gate2/interior-short fffbbb7e) and the plan file does not show yet, in the plan's axes, mm. house_detail puts it on top of the plan.
+# What other threads settled after floor plan 5 (plan file of main 0e1fab4b, with the ways out) was written and the plan file does not show yet, in the plan's axes, mm. house_detail puts it on top of the plan.
 # When a new plan file has an item, take it out here. An unknown name stops the drawing.
 deck: {skins: [1.2, 1.2], core: 65, why: "shell thread, sim/deck-shell/house.yaml: 67.4 instead of the lower floor's thickness, top stays; the neck beams end 9 mm under it"}
 blocks:              # new places or names of blocks that the plan has
   24 V switch of the machine: {boxes: [[3150, 3186, 849, 869, 1100, 1200]], why: "coordinator, 2026-12-25: 5 clear of the garden front's rear post"}
-  dryer: {name: "dryer, place open", why: "coordinator, 2026-12-25"}
+  battery gas pipes, upper part on the road: {home: false, why: "stands on the risers at home, interior/short/plan.py; drawn below"}
+gone:                # blocks of the plan that are not drawn
+  dryer: "PROVISIONAL, none in the first build: reports/gate-3/gas-leak-fix.md"
 openings:            # new sizes of holes that the plan has
   battery lead A plus: {u: [2246, 2278], v: [1674, 1706], why: "wiring plans effacc5: 32 mm, middles 2,262, 2,334, 2,410, 2,482; the shell thread agreed 2026-12-25, a sleeve glued through both skins in each"}
   battery lead A minus: {u: [2318, 2350], v: [1674, 1706], why: same}
@@ -13,4 +15,5 @@ openings:            # new sizes of holes that the plan has
   battery lead signals A: {v: [1746, 1770], why: "3 mm toward the door side, so that 40 mm of floor stay beside the larger lead holes; chosen here"}
   battery lead signals B: {v: [1746, 1770], why: same}
 new:                 # blocks that the plan does not have
+  - {name: battery gas pipes upright at home, kind: space, number: TH01-PWR-BAT-2039-A, boxes: [[4843, 4925, 110, 320, 900, 2400]], travel: false, home: [0, 0, 1740], kg: {battery: 0.01}, label: ASSUMED, why: "1.5 m over the panels, interior/short/plan.py; a plain box over both risers. Its 8 kg are booked with the folded place"}
   - {name: outside switch box, kind: space, number: TH01-PWR-DST-2010-A, boxes: [[-199, -139, -100, 160, 355, 655]], kg: {power_wiring: 2}, label: ASSUMED, why: "wiring plans 32a577f: on the lower front wall, red switch at y 30 z 555, start buttons under a locked flap below; weight chosen here; 2 off the wall, on the corner angle. Not drawn: two plates 120 x 120 x 5 behind the outer skin, middles at y 90, z 415 and 595 (1d69341)"}

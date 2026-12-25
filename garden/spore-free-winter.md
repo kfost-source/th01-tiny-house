@@ -3,7 +3,7 @@
 **Overtaken in part, 25 December 2026:** yearly food totals on this page (such as 629, 620, 409 or 324 g a day) come from the food study's older model, with no loss of leaves. Newest figures: [garden care](garden-care.md).
 
 **Question (SYS-014):** in winter mode the garden gives about 188 g/day without mushrooms, and 300 is asked. What can fill the gap of 112 g/day without spores?
-**Answer: keep all 2.5 m² of leaf shelves on in winter, not 1.0 m². That gives about 324 g/day (221 to 453) for about 2.9 kWh/day more outside power and 6 minutes more work.** CALCULATED from ASSUMED yields with the crop program unchanged. Nothing has been grown. **It only just works, and on two conditions:**
+**Answer: keep all 2.5 m² of leaf shelves on in winter instead of 1.0 m². That gives about 324 g/day (221 to 453) for about 2.9 kWh/day more outside power and 6 minutes more work.** CALCULATED from ASSUMED yields with the crop program unchanged. Nothing has been grown. **It only just works, and on two conditions:**
 
 1. **Up to 1.0 m² of one crop.** The brief's winter mode allows 0.5; with that limit the same shelves give 297 g/day, a miss.
 2. **The 2.5 m² of shelves exist only in the plan of DEC-021,** which turns 0.5 m² of root trays into leaf trays. `params/th01.yaml` still has 2.0 m²: 287 g/day, a miss. Beyond that plan nothing is added in weight.
@@ -57,5 +57,5 @@ The 324 has 37 g of basil a day, more than two people want. With 0.4 m² of spin
 - **Outside power.** Winter mode already leans on it in these months. Without it none of the lamp rows work.
 - **SYS-013** still asks for six groups with mushrooms, and for 15 crops only from March to October.
 - **Early March:** the vines restart then, and the harvest stays low for weeks (`calendar.md`). Keep the shelves full until the vines bear.
-- **Moisture:** 21 mol/day more light means about 3.6 L/day more water to catch. The crop program holds it inside the machine's limit; the house model has not been run on it.
+- **Moisture:** 21 mol/day more light means about 3.6 L/day more water to catch. The crop program holds it inside the machine's limit; the house model is still to be run on it.
 - **Checked** by a separate reviewer together with the small trial: 8 findings, 3 serious, corrected here. Hand check: 1.0 x 14 x 8.37 + 1.0 x 14 x 5.72 + 0.5 x 14 x 5.29 + 0.5 x 10 x 18 = 324 g/day.

@@ -2,15 +2,15 @@
 
 **DRAFT,** 2026-12-24. Written steps for the first five tests of the [test plan](test-plan.md), all by simulation or calculation. Nothing here is tested on real parts, and **a pass never means "safe"**. Some steps ran today and are marked **RAN**; no test is finished. [Part 2](test-procedures-2.md) has refrigerant, empty heater and hot water.
 
-**Limits:** the safety review on branch `gate3/safety-review` makes several of them stricter and is not merged. Rows marked **in review** come from there; test against them already.
+**Limits:** the safety review on branch `gate3/safety-review` makes several of them stricter and is still to be merged. Rows marked **in review** come from there; test against them already.
 
 | | Test | Can start now | Must wait | First answer |
 | --- | --- | --- | --- | --- |
 | **A** | Loss of cooling | First look with the old house body, on the workstation | Cool sleeping place: no design has one (M-31) | **Fails** without a cooling machine |
-| **B** | Stale air at night | Mass balance of two zones, RAN | CONTAM: body, ducts, fan curves | Carbon dioxide holds with one fan. **10 L/s to the bed is not met:** no design has the bed fan. With no fan, the hand vent alone is not enough (M-30) |
+| **B** | Stale air at night | Mass balance of two zones, RAN | CONTAM: body, ducts, fan curves | Carbon dioxide holds with one fan. **10 L/s to the bed is unmet:** no design has the bed fan. With no fan, the hand vent alone falls short (M-30) |
 | **C** | Smoke | Table of logic, RAN | Fire model: rooms and materials | **As drawn, 6 of 13 single faults go wrong** |
 | **D** | Carbon monoxide | Mass balance and logic, RAN | CONTAM: pressure and draw-back | **An ordinary alarm misses slow leaks** (M-29) |
-| **E** | Drinking water | Barrier tables, RAN | Real drops and pipe lengths; laboratory | Diagram passes; the drops' edges are not drawn. **No automatic flush: fails today** |
+| **E** | Drinking water | Barrier tables, RAN | Real drops and pipe lengths; laboratory | Diagram passes; the drops' edges are still to be drawn. **No automatic flush: fails today** |
 
 ## Rules for every run
 
@@ -63,7 +63,7 @@
 
 **Save also:** hourly temperatures outdoors, in each zone and at the bed; a table of minutes to 28, 30, 32 and 35 °C; the time left between the second alarm and 35 °C.
 
-**Known already** (SIMULATED by the climate thread, old body, branch not merged): in Phoenix the hard case passes 30 °C about 20 minutes after noon and 32 °C after about 40, starting from 28 °C. Over its worst three days the rooms reach 47 °C, or 57 °C in the hard case. **So leaving is the only protection today; there is no cool place, no outside screen and no second alarm in any design.** Until there is, SAF-21 says that nobody who cannot leave alone, pets included, stays in the house when the forecast is above 30 °C.
+**Known already** (SIMULATED by the climate thread, old body, branch still to be merged): in Phoenix the hard case passes 30 °C about 20 minutes after noon and 32 °C after about 40, starting from 28 °C. Over its worst three days the rooms reach 47 °C, or 57 °C in the hard case. **So leaving is the only protection today; there is no cool place, no outside screen and no second alarm in any design.** Until there is, SAF-21 says that nobody who cannot leave alone, pets included, stays in the house when the forecast is above 30 °C.
 
 ---
 
@@ -166,7 +166,7 @@
 
 "Right" means right for these 13 faults, on paper, and only if the proposal is built as described.
 
-**A false smoke alarm** (or that output stuck on) stops the fresh air without a fire, in both designs. In July the room unit's stop matters even more: the [failure analysis](../reports/gate-3/failure-analysis.md) ranks a false alarm in an empty house as its seventh worst point and the rule that cooling returns after 30 quiet minutes answers a false alarm that stops by itself. **Left over:** a stuck or dead alarm keeps the cooling off for good, which still fails SAF-21. At the least it must send a message at once. A carbon dioxide alarm at the bed would guard against forgotten fans; it is not designed yet.
+**A false smoke alarm** (or that output stuck on) stops the fresh air without a fire, in both designs. In July the room unit's stop matters even more: the [failure analysis](../reports/gate-3/failure-analysis.md) ranks a false alarm in an empty house as its seventh worst point and the rule that cooling returns after 30 quiet minutes answers a false alarm that stops by itself. **Left over:** a stuck or dead alarm keeps the cooling off for good, which still fails SAF-21. At the least it must send a message at once. A carbon dioxide alarm at the bed would guard against forgotten fans; it is still to be designed.
 
 **Save also:** the table; for fires, temperature, carbon monoxide and sight at 1.5 m along both ways out and at the pillow, every second, and pictures at 30, 60, 120 and 180 s.
 
@@ -264,7 +264,7 @@ Needed for the battery, supply and power-loss tests (IT-16, 18, 19, 20). Of 54 l
 | Owner | Watts missing | Half missing | Hours, start or choice missing |
 | --- | --- | --- | --- |
 | **Climate** | Two fresh-air fans at 15 and 7.5 L/s, **bed supply fan**, hood, shower fan, doorway fan, garden fans, refrigerant sensor, garden damper, coil pumps if needed | All of these but the two air fans and the hood | Hours and start of both mini-splits; start of dehumidifier and backup heater; hours of the frost heaters |
-| **Water** | Zone valves, top-up valves, sensors, feed pump P-501, feed lamp UV-501 | Lamps UV-101 and UV-501, zone and top-up valves, sensors, shower loop | Drinking pump start, 24 V type; heater 750 or 1,440 W; flush pump not chosen |
+| **Water** | Zone valves, top-up valves, sensors, feed pump P-501, feed lamp UV-501 | Lamps UV-101 and UV-501, zone and top-up valves, sensors, shower loop | Drinking pump start, 24 V type; heater 750 or 1,440 W; flush pump still to be chosen |
 | **Garden and food** | Loop pumps, level unit and sensors, nutrient cooling, mushroom fan and mist | Level unit and sensors, nutrient cooling, mushroom box | Dosing machine average for 6 m² and its screen computer; which pumps run on the road |
 | **Electrical** | Backup heater's battery charger, power bay fan, gas detector, bay smoke sensor, shore contactor, solar ground-fault and shutdown devices, escape lights, jacks (after the trailer choice) | All of these but the escape lights | Hours of kitchen sockets and room lights; which battery feeds the escape lights |
 | **Controls** | Alarms and their charger; real list of boards, screens and radio | none | Answered to electrical on 2026-12-24; not yet in this list |

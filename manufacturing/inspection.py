@@ -19,7 +19,7 @@ def check():
     return bad
 
 def page():
-    n = len(rows) + len(D["rest"]); o = ["# Inspection plan", "", "> **DO NOT BUILD FROM THIS.** Made by `python manufacturing/inspection.py`. The house exists only on paper. Nothing here has been measured, and a pass would not mean safe, certified or road legal.", "",
+    n = len(rows) + len(D["rest"]); o = ["# Inspection plan", "", "> **DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** Made by `python manufacturing/inspection.py`. The house exists only on paper. Nothing here has been measured, and a pass would not mean safe, certified or road legal.", "",
          f"**{n} checks for {len(must)} points where work must stop** (hold) or an outside inspector should look (witness), in the {len(STEPS)} steps of the [build plan](README.md). The five groups that can hurt people first come first. The {len(STEPS) - len(must)} lighter record points are in [results.md](results.md).", "",
          "## Rules for every point", "", "1. The person who did the work never signs for it. If the house has only two builders, the other one signs, and a professional where the table says so.", "2. Write down the figure, not only \"passed\": date, tool and its number, who measured, a photograph.", "3. Measuring tools have a valid calibration paper or are checked against something known on the same day.", "4. **A failed point stops every step that needs it,** also in the evening before a holiday. Repair, then the whole check again, not only the bad place.", "5. The same failure twice: stop, and ask the designer. Change a limit only in the study it comes from.", "6. Limits marked ASSUMED are our guesses. The professional who signs may make them stricter. A softer one goes back to the study.", ""]
     head = "| Step | What is measured | Tool | How many | Limit | Source of the limit | Who signs | If it fails |"
@@ -30,7 +30,7 @@ def page():
         c, r = STEPS[i]["check"], [x for x in rows if x[0] == i]
         v = D["rest"].get(i) or ["see above", "see above", None, "see above"]
         o.append(f"| {i} | {c['what']} | {c['limit']} | {c['source']} | {v[0]} | {v[1]} | {WHO[v[2]] if v[2] else '; '.join(dict.fromkeys(WHO[x[6]] for x in r))} | {v[3]} |")
-    o += ["", "**Checked:** by a separate reviewer, 12 findings, acted on. The corrected plan was not reviewed again.", "", "## Not known", "", "- No glue, anti-lock set or solar earth-fault device is chosen; the refrigerant sleeve exists only on paper, so their limits are missing or borrowed.", "- The RV electrical and plumbing codes and the ASTM standards are UNREAD; figures come from summaries, a guide of one label scheme and the federal rule for factory-built homes.",
+    o += ["", "**Checked:** by a separate reviewer, 12 findings, acted on. The corrected plan still needs a second review.", "", "## Not known", "", "- No glue, anti-lock set or solar earth-fault device is chosen; the refrigerant sleeve exists only on paper, so their limits are missing or borrowed.", "- The RV electrical and plumbing codes and the ASTM standards are UNREAD; figures come from summaries, a guide of one label scheme and the federal rule for factory-built homes.",
           "- How long each check takes is only roughly inside the hours of the plan.", "- A stop from 55 mph in a bend needs a test ground and a trained driver. It has no cost line."]
     return "\n".join(o) + "\n"
 

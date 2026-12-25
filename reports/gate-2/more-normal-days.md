@@ -9,7 +9,7 @@
 | **Today's plan** | 180/59/126 | 75/101/189 | 114/53/198 | 109/99/158 | 56/130/180 | **107 / 170** |
 | **With the five habits** | 202/51/113 | 101/85/179 | 127/47/191 | 138/125/103 | 82/126/158 | **130 / 149** |
 | And the climate unit on the fuller battery half | 207/49/110 | 104/87/175 | 128/47/191 | 141/122/102 | 82/126/158 | 132 / 147 |
-| And 505 W panels ([not shown to hold](stronger-roof-panels.md)) | 230/50/85 | 154/61/151 | 156/50/160 | 219/130/16 | 158/115/92 | 183 / 101 |
+| And 505 W panels ([still to be shown to hold](stronger-roof-panels.md)) | 230/50/85 | 154/61/151 | 156/50/160 | 219/130/16 | 158/115/92 | 183 / 101 |
 
 **Read with it:**
 
@@ -17,9 +17,9 @@
 - **If the [six germ conditions](hot-water-power.md) are met one day:** 112 / 148 today, 133 / 138 with the habits.
 - **The habits do not meet the wish by themselves.** Winter in the north needs a hookup in every case.
 - **A normal day is not yet a night people may sleep without a hookup.** Nights allowed by the twin's draft rule, same order of cities: today 175/139/149/178/160, habits 185/147/152/212/172.
-- **"Today's plan" counts savings that are not built:** small refrigerator, pressure cooker, low-power water valves, quieter fresh-air unit, heater jacket.
+- **"Today's plan" counts savings that are still to be built:** small refrigerator, pressure cooker, low-power water valves, quieter fresh-air unit, heater jacket.
 - **Damp costs days, and is worth it:** drying to 53% on saving days too costs 5 normal days and 10 hookup days. Without it the rooms are over 60% for 1,250 hours a year in Minneapolis, 2,500 in Seattle and 2,700 in Atlanta if the house saved all year; with it about 50 to 120. SYS-004 asks for 60% or less. The dehumidifier runs 1 to 2 hours at noon (climate). In dry winter weather in the north the spare fan can do it for a little less; not counted.
-- **Garden corner at 15 °C, not 12:** at 12 it drips there and mold starts (climate). It wins almost nothing; it stays because it costs nothing.
+- **Garden corner at 15 °C instead of 12:** at 12 it drips there and mold starts (climate). It wins almost nothing; it stays because it costs nothing.
 
 ## Ranking, one change at a time
 
@@ -27,8 +27,8 @@ Days are means of the five cities, each change alone.
 
 | Change | Normal days won | Hookup days saved | Extra $ | Extra kg | Comfort lost |
 |---|---|---|---|---|---|
-| 1. Panels of 540 W instead of 430, same places | 77 | 69 | not known | +36 with mounts | none; **fails our wind rule** |
-| 2. Panels of 505 W, thin glass on strips | 52 | 51 | not known | +35 with mounts | none; [not shown to hold](stronger-roof-panels.md) |
+| 1. Panels of 540 W instead of 430, same places | 77 | 69 | still unknown | +36 with mounts | none; **fails our wind rule** |
+| 2. Panels of 505 W, thin glass on strips | 52 | 51 | still unknown | +35 with mounts | none; [still to be shown to hold](stronger-roof-panels.md) |
 | 3. Hot water only from about 13:00 to 17:30 | 26 | 23 | two probes, a timer | 0 | large; **not allowed until six germ conditions are met** |
 | **4. Half the warm water at the sinks, showers of 10 L at 39 °C** | **16** | **17** | 0 | 0 | small |
 | 5. Saving mode from 35% instead of 50% | 11 | 15 worse | 0 | 0 | none, but more plugging in |
@@ -37,7 +37,7 @@ Days are means of the five cities, each change alone.
 | 8. Saving mode looks at tomorrow's sun | 7 | 3 worse | 0 | 0 | none |
 | 9. Cooling to 26 °C with a fan | 6 | 1 | 50 (ASSUMED) | 1.5 | 26.4 to 26.9 °C for 650 to 4,900 hours a year |
 | 10. Air dried to 58% instead of 53 | 4 | 1 | 0 | 0 | **breaks SYS-004 (60%)**, out |
-| 11. Climate unit, dish and valves on the fuller battery half | 3 | 5 | not known | not known | none; relays, to be designed |
+| 11. Climate unit, dish and valves on the fuller battery half | 3 | 5 | still unknown | still unknown | none; relays, to be designed |
 | 12. One hot meal a day | 3 | 1 | 0 | 0 | large for little |
 | 13. In saving mode dish off and only soup | 3 | 11 | 0 | 0 | large |
 | 14. Main meal and charging at noon | 3 | 0 | 0 | 0 | small, not worth a rule |
@@ -87,7 +87,7 @@ Now a study of its own: [can a stronger panel be held?](stronger-roof-panels.md)
 - **Too good:** no snow, shade or dirt beyond the 78%; people keep the habits every day. **Not in it:** loads as they change by the hour; the twin spreads most of them evenly.
 
 - Sinks and showers at 1.2 kWh a day need the heater's jacket and 18 °C water; with freshly filled 8 °C water it is 1.6.
-- **Checked:** two separate reviews, 24 findings in all, the second together with the panel study. Worked in; this version was not reviewed again.
+- **Checked:** two separate reviews, 24 findings in all, the second together with the panel study. Worked in; this version still needs a second review.
 
 ## Next
 

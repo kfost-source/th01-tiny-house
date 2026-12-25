@@ -1,14 +1,14 @@
 # How to keep the front of the house from sliding
 
-> **Limits lowered on 2026-12-25 after the shell study's review.** Where this page names a higher wind, [anchors-or-not.md](anchors-or-not.md#shells-reviewed-limits) counts: people are out before a real gust of 15 m/s, not 22; sleeping up to a forecast of 3 or 6 m/s without straps, 8 with six.
+> **Limits lowered on 2026-12-25 after the shell study's review.** Where this page names a higher wind, [anchors-or-not.md](anchors-or-not.md#shells-reviewed-limits) counts: people are out before a real gust of 15 m/s instead of 22; sleeping up to a forecast of 3 or 6 m/s without straps, 8 with six.
 
-> **On paper only. DO NOT BUILD FROM THIS, and nobody sleeps by it.** Nothing was made or tried, and nothing here is called safe. SAF-17 still asks for anchors every night.
+> **On paper only. DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN, and nobody sleeps by it.** Nothing was made or tried, and nothing here is called safe. SAF-17 still asks for anchors every night.
 
 **Question:** without anchors the front slides first, because its two legs take more than half of the wind and a third of the weight ([proposal](anchors-or-not.md)). What holds it in under 20 minutes, one person alone, up to a forecast gust of 11 m/s, better 15?
 
 **Since then the shell study's first sums, waiting for their review, bring the step from 9 down to 8 m/s** ([anchors-or-not.md](anchors-or-not.md)).
 
-**Answer: two pads with ribs on one side and rubber on the other, about 10 minutes. They reach 9 m/s, not 11 and not 15.**
+**Answer: two pads with ribs on one side and rubber on the other, about 10 minutes. They reach 9 m/s instead of 11 and not 15.**
 
 | Ground | Highest forecast gust without anchors |
 | --- | --- |
@@ -17,7 +17,7 @@
 | Asphalt that is wet or may get wet | **5 m/s (11 mph)** |
 | Soft lawn, hard rolled gravel, or smooth pads on wet grass | **none:** set anchors or do not sleep there |
 
-- **Only if the front legs can take the push sideways.** One leg may have to bend with 4.3 kN m. Nobody has shown that ours can. **This can still break the idea.**
+- **Only if the front legs can take the push sideways.** One leg may have to bend with 4.3 kN m. It is still to be shown that ours can. **This can still break the idea.**
 - **15 is not reached:** wheels and tipping run out as well. It stays at six anchors on a firm lawn.
 - **Our own proposal was too kind to wet grass.** It had 7 m/s there with smooth pads; measured friction gives 3. Corrected in [that page](anchors-or-not.md).
 - One pad weighs about 20 kg. Price for two $150 to 300 (ASSUMED).
@@ -54,7 +54,7 @@ CALCULATED by `sim/front-hold/hold.py` unless marked. House on its legs, not hit
 - At a real gust of 18 m/s the front asks for a friction of 0.60 and the wheels for 0.17. At 22 it is 1.07 and 0.25. **No flat surface gives 1.07.**
 - **On a wet lawn the wheels are the next limit,** with 0.17 needed at 18 m/s and 0.17 the lowest measured. Better pads would hardly help further.
 - **In clay we count one pad only,** because the leg on the wind's side goes light in a gust.
-- Without the 1.5 the house begins to slide at about 20 m/s. Whether it then only moves a little is not known: ribs that grip can also trip a leg.
+- Without the 1.5 the house begins to slide at about 20 m/s. Whether it then only moves a little is still unknown: ribs that grip can also trip a leg.
 
 ## The pad
 
@@ -62,7 +62,7 @@ CALCULATED by `sim/front-hold/hold.py` unless marked. House on its legs, not hit
 - **It presses with 33 kPa when standing,** and with 66 if a gust puts the whole front on one leg. If the front weighs as much as SAF-16 allows, 43 and 86. Firm ground is allowed 48 for good; whether a gust may do more is for the engineer.
 - A plate of 25 x 25 cm under the leg's foot spreads the load; the aluminium then bends with 43 N/mm2 (ribs not counted). Around welds it bears much less than elsewhere.
 - **The leg must be locked to the pad,** by a collar and a pin on both sides, or it slides off the pad instead.
-- **The leg is the open question.** If one leg takes the whole push of a gust of 18 m/s, it bends with about 4.3 kN m. Nobody has shown that our legs bear that. If not, a brace between leg and frame is needed, and that costs weight.
+- **The leg is the open question.** If one leg takes the whole push of a gust of 18 m/s, it bends with about 4.3 kN m. It is still to be shown that our legs bear that. If not, a brace between leg and frame is needed, and that costs weight.
 - A lawn keeps marks of the ribs. The ribs point up when the rubber side is down: caps on.
 - Loose gravel is taken like sand. **If the plate does not lie flat, it does not count.** Then the pad stands on edges of metal.
 - **How firm is firm?** A heel pressed in hard leaves hardly a mark. About 25 kPa is meant; a better test is needed.
@@ -76,7 +76,7 @@ CALCULATED by `sim/front-hold/hold.py` unless marked. House on its legs, not hit
 | Chocks on the wheels | 2 |
 | **Together** | **10** |
 
-Part of this is in the unhitching steps already. Pulling the ribs out in the morning and cleaning them is not counted.
+Part of this is in the unhitching steps already. Pulling the ribs out in the morning and cleaning them is left out of the count.
 
 ## Price of the trial with one anchor
 
@@ -94,8 +94,8 @@ Of that $620 are hoist and scale, which the house needs later anyway. The rest i
 
 ## Checks
 
-- **A separate reviewer had 6 findings,** worked in. The worst: in clay only one pad holds; wind at a slant loads the front more; hard gravel does not let the ribs in; the leg belongs in the answer. That took the answer from 10 to 9 m/s, and wet asphalt from 6 to 5. **The corrected version was not reviewed again.**
+- **A separate reviewer had 6 findings,** worked in. The worst: in clay only one pad holds; wind at a slant loads the front more; hard gravel does not let the ribs in; the leg belongs in the answer. That took the answer from 10 to 9 m/s, and wet asphalt from 6 to 5. **The corrected version still needs a second review.**
 
-## Not shown
+## Still to be shown
 
 Friction of our own pads and tyres, sideways, on any ground; the ribs in hard, dry or frozen ground; the legs. A structural engineer has to accept it.

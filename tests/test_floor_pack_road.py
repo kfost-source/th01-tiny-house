@@ -71,3 +71,29 @@ def test_side_push_input():
     fake = "".join(f"\n displacements (vx,vy,vz) for set TIP and time  {t:.7E}\n\n   1  0.0E+00 -{20 * t:.6E}  0.0E+00\n   2  0.0E+00 -{40 * t:.6E}  0.0E+00\n\n total force (fx,fy,fz) for set TUBEA and time  {t:.7E}\n\n   0.0E+00  {1e5 * t:.6E}  0.0E+00\n\n equivalent plastic strain (elem, integ.pnt.,pe)for set ALU and time  {t:.7E}\n\n   1   1  {.05 * t:.6E}\n" for t in (.2, .4, .6, 1.0))
     path, stops = S.read(fake); assert len(path) == 4 and path[-1] == pytest.approx((250, 40, .05)) and stops == {"TUBEA": pytest.approx(100)}
     assert "PASS" in S.verdict("low tubes", "between, half height", path, stops) and "FAIL" in S.verdict("low tubes", "between, half height", path[:1], stops)
+
+
+def test_guard_under_the_mg_batteries():
+    """The chosen guard by hand, and the input for its runs, which were never made here: one piece, whole load, every sleeve or its block has nodes, and a made-up answer is read rightly."""
+    import guard_mg as M
+    import guard_mg_run as R
+    w = M.CHOSEN; assert M.weight(w)[0] < 38.5 and max(max(q) for q in M.stone(w).values()) < 1
+    assert M.grid(w, 352, 463, (), 80) > 45 and M.grid(w, 352, 463, (5, 6), 80) > 45 and M.grid(w, 390, 463 - 4.5 * 76) > 45 and M.sag(w, 352, 463, 45, (), 80)[0] < M.BEARER
+    b = dict(n=2, pitch=100, foot=40, t=2., slot=(20, 50, 50), ends=(1, 4)); Z, I, A = M.section([(10, 0, 40)]); assert Z == pytest.approx(4000) and I == pytest.approx(10 * 40 ** 3 / 12) and A == 400 and M.weight(b)[0] > 0
+    for sheet, g in R.GUARD.items():
+        for case in R.cases(g):
+            text, m = R.deck(g, case); up = {}
+            def root(q):
+                up.setdefault(q, q)
+                while up[q] != q: up[q] = up[up[q]]; q = up[q]
+                return q
+            for e in m["elements"]:
+                for q in e[1:]: up[root(q)] = root(e[0])
+            assert len({root(q) for q in up}) == 1 and min(map(len, m["hold"])) >= 4, (sheet, case)
+            assert sum(a for _, a in m["push"]) * m["pressure"] == pytest.approx(R.cases(g)[case][3] * 1000)
+    g, case = R.GUARD["2.5"], "jack, painted middle"; at = {1: (352., 463., 37.), 2: (352., 360., 37.), 3: (690., 463., 37.)}
+    hold = [[10 + i] for i in range(8)]; at |= {10 + i: (690., 14., 37.) for i in range(8)}; u = [.02] * 4 + [.1, .5, -.1, .1]
+    fake = "".join(f"\n displacements (vx,vy,vz) for set TOPF and time  {t:.7E}\n\n   1  0.0E+00  0.0E+00  {9 * t:.6E}\n   2  0.0E+00  0.0E+00  {8 * t:.6E}\n   3  0.0E+00  0.0E+00  {1 * t:.6E}\n" + "".join(f"   {10 + i}  0.0E+00  0.0E+00  {u[i] * t:.6E}\n" for i in range(8)) + "".join(f"\n total force (fx,fy,fz) for set P{i} and time  {t:.7E}\n\n   {3000 * t:.6E}  {4000 * t:.6E}  0.0E+00\n" for i in range(8)) + f"\n equivalent plastic strain (elem, integ.pnt.,pe)for set E and time  {t:.7E}\n\n   1   1  {.05 * t:.6E}\n" for t in (.5, 1.))
+    H = R.read(fake, at, hold); assert H[1.0]["bearer"] == 8 and H[1.0]["up"] == 9 and H[1.0]["P0"] == pytest.approx(6) and H[1.0]["across P0"] == pytest.approx(5); v = R.verdict("2.5", g, case, H); assert "PASS" in v and "TOO MUCH" in v
+    assert "block 6 would have to pull" in R.verdict("2.5", g, "jack, painted middle, both inner rear sleeves lost", H)
+    H[1.0]["bearer"] = 15.; assert "FAIL" in R.verdict("2.5", g, case, H)

@@ -1,7 +1,7 @@
 # Equipment, furniture and joints as loose CAD parts
 
 **Question:** can everything that does not depend on the trailer be drawn now, ready to place?
-**Answer:** yes, as 38 equipment part numbers (56 pieces) and 86 joint part numbers (89 pieces). FreeCAD, STEP and Blender agree. Most equipment parts are **outlines that reserve space, not designs**. Nothing is placed in the house. Onshape was not run: no API key.
+**Answer:** yes, as 38 equipment part numbers (56 pieces) and 86 joint part numbers (89 pieces). FreeCAD, STEP and Blender agree. Most equipment parts are **outlines that reserve space, not designs**. Nothing is placed in the house. Onshape is still to be run: no API key.
 
 ## What was drawn
 
@@ -30,7 +30,7 @@
 | Outdoor climate units | 49.8 kg | 50 kg | Makers' sheets, SOURCED |
 | Inverters | 38 kg | 38 kg | Maker's sheet, SOURCED |
 
-## No agreed size, so not drawn
+## No agreed size, so still to be drawn
 
 `cad/route/equipment.yaml`, last list: each part, what is known and what is missing. The ones that hold up the house drawing most: indoor climate units and dehumidifier, the three garden tanks one by one, wall thickness of all tanks, pumps and filters, inside of the grow racks, roof panel mounts, the machine's road mounts, frame bolts and inserts. Left out on purpose: power bay, breaker boxes, solar controllers.
 
@@ -41,7 +41,7 @@ Changing after this drawing, listed in `cad/route/equipment.yaml`: waste tank 12
 ## Two conflicts for other work
 
 - **Outdoor climate units do not fit their space properly.** The example for the rooms is 330 mm deep and the plan's space is 330 mm. Its maker asks for at least 76 mm behind it, about 406 mm in all. Stacked, the two leave 19 mm of 1,070 (SOURCED sizes).
-- **The greywater tank may hold too little or weigh too little.** 8.4 kg means a wall of about 3 mm. At 5 mm it is about 14 kg. With the 30 mm of insulation the moisture study asks for inside the same outline, it holds about 112 L, not 120 (CALCULATED).
+- **The greywater tank may hold too little or weigh too little.** 8.4 kg means a wall of about 3 mm. At 5 mm it is about 14 kg. With the 30 mm of insulation the moisture study asks for inside the same outline, it holds about 112 L instead of 120 (CALCULATED).
 
 ## Small differences found between studies
 
@@ -49,8 +49,8 @@ Changing after this drawing, listed in `cad/route/equipment.yaml`: waste tank 12
 - The heat drawing lets a thin skin cross the foam at the wall corner and the wheel cover. The CAD keeps the foam whole.
 - The outside angle under the step lies where the heat drawing has the steel beam. To be settled with the neck.
 - The inverter maker's page now gives 572 x 277 x 147 mm; the project has 578 x 277 x 148, which is drawn.
-- The foam inside window frames is not chosen. The wall foam stands in for it.
+- The foam inside window frames is still to be chosen. The wall foam stands in for it.
 
 ## Limits
 
-Reviewed by a separate reviewer: 10 findings and 4 small ones. The worst: a missing skin on the power bay wall that the random-point test let through, an outdoor unit drawn too small, and a file release that could stop halfway. All fixed or stated here; the fixes were tested, not reviewed again. No part here is a design to build from. The outlines are solid blocks, so openings, doors and clearances inside them are not shown. Glue lines, seals without a wall thickness and the pane spacer are not drawn.
+Reviewed by a separate reviewer: 10 findings and 4 small ones. The worst: a missing skin on the power bay wall that the random-point test let through, an outdoor unit drawn too small, and a file release that could stop halfway. All fixed or stated here; the fixes were tested, second review still due. No part here is a design to build from. The outlines are solid blocks, so openings, doors and clearances inside them are still to be shown. Glue lines, seals without a wall thickness and the pane spacer are still to be drawn.

@@ -1,6 +1,6 @@
 # The 20 commonest service jobs in 10 minutes
 
-> **On paper only. DO NOT BUILD FROM THIS.** Every minute is ASSUMED, nobody has done any of these jobs, and none of the changes is drawn. For the shorter gooseneck.
+> **On paper only. DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** Every minute is ASSUMED, nobody has done any of these jobs, and none of the changes is drawn. For the shorter gooseneck.
 
 **Question:** the brief wants every serviceable part reachable within 10 minutes with common tools, and VT-19 asks it of the 20 commonest jobs. Three fit today. What brings the other 17 there, with almost no weight?
 
@@ -15,7 +15,7 @@
 
 **So 11 of 20 fit on paper, up to 16 if the five places can be found.** All changes together weigh **about 4 kg** (-2 to +12) and cost **about $600** ($235 to $1,550), those for the five open jobs and the frost drain included. [Every job, step, weight and price](../../sim/service/access.md). Rebuild: `python sim/service/access.py`.
 
-**VT-19 stays not met.** A job counts only when CAD shows a hand, a tool and the removed part getting in and out, and somebody has done it on a mock-up.
+**VT-19 stays unmet.** A job counts only when CAD shows a hand, a tool and the removed part getting in and out, and somebody has done it on a mock-up.
 
 ## The four that cannot
 
@@ -57,7 +57,7 @@ The manual of the chosen model could not be opened. A [sister model of the same 
 
 ## Checked, and what this does not cover
 
-- **A separate reviewer looked twice,** 10 and 8 findings, all acted on. The count fell from 18 of 20 to 14 and then to 11: jobs without a shown place no longer count, and the frost drain grew from 11 to about 38 minutes. The last corrections were tested, not reviewed again.
+- **A separate reviewer looked twice,** 10 and 8 findings, all acted on. The count fell from 18 of 20 to 14 and then to 11: jobs without a shown place no longer count, and the frost drain grew from 11 to about 38 minutes. The last corrections were tested, second review still due.
 - **Alarm tests:** within the 10 minutes, but SAF-41 asks for 5, which is met only at the likely time and with seven alarms (ASSUMED).
 - Each job keeps the spread of today's guess, so no change looks better by a narrower range.
 - `tests/test_service_access.py`: minutes are the sum of the steps, every job has an answer, weight stays near zero.

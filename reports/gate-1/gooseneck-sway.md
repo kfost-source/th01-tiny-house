@@ -1,6 +1,6 @@
 # Gooseneck sway, first model (SYS-001, VT-01, VT-05, supports DEC-020)
 
-> **Changed later on 2026-12-24, see `../gate-2/sway-88.md`:** the lowest hitch share is now 18%, not 17%. The share of varied cases passing at 88 km/h given here (93 to 95% at 17%) is too high: it used the body-roll loss of 105 km/h, and the 3D model left out the weight that shifts when the house leans. All 3D figures here are therefore somewhat too kind. The owner has set 88 km/h (55 mph) as the limit.
+> **Changed later on 2026-12-24, see `../gate-2/sway-88.md`:** the lowest hitch share is now 18% instead of 17%. The share of varied cases passing at 88 km/h given here (93 to 95% at 17%) is too high: it used the body-roll loss of 105 km/h, and the 3D model left out the weight that shifts when the house leans. All 3D figures here are therefore somewhat too kind. The owner has set 88 km/h (55 mph) as the limit.
 
 **Question.** At up to 12,500 lb (5,670 kg), how do axle place, load on the truck and length affect the sway of a gooseneck house at 88 and 105 km/h, also when it is loaded wrong?
 
@@ -12,7 +12,7 @@
 - **Length matters little** once the axles are set for the same share.
 - **Design speed stays 88 km/h (55 mph).**
 
-Everything is SIMULATED or CALCULATED from ASSUMED places, tyres and trucks. Nothing was measured, and this is not a safety approval.
+Everything is SIMULATED or CALCULATED from ASSUMED places, tyres and trucks. Everything is still to be measured, and this is not a safety approval.
 
 ![Swing left against load on the truck](../../sim/towing/results/gooseneck.png)
 
@@ -103,9 +103,9 @@ A separate reviewer wrote its own truck and trailer model, which gave the same d
 6. The step table depends on its order. Now stated.
 7. A failed number could have been skipped. Now it counts as a failure.
 
-The corrections were tested, not reviewed again.
+The corrections were tested, second review still due.
 
-## What is not shown
+## What is still to be shown
 
 - **Tyre side stiffness is the guess most likely to overturn this.** With trailer tyres 20% softer, 17% fails at 105 km/h. At 88 it still passes in the flat model, which the reviewer ran before the 100 kg were added.
 - Trailer spring rate, truck tyres and the wind centre are guesses too.

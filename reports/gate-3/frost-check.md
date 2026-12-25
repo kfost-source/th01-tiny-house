@@ -1,13 +1,13 @@
 # Can one fault still charge a frozen cell? Check of the new electrical arrangement
 
-**DRAFT, 2026-12-25. Safety side's check of electrical's `gate1/solar-safety` at 3fabbbd (`electrical-safety.md`, sections 1 and 8, and `guard-supply.md`), an unmerged draft. Logic and hand sums; nothing was built or tested. An electrician must judge.**
+**DRAFT, 2026-12-25. Safety side's check of electrical's `gate1/solar-safety` at 3fabbbd (`electrical-safety.md`, sections 1 and 8, and `guard-supply.md`), an unmerged draft. Logic and hand sums; everything is still to be built and tested. An electrician must judge.**
 
 **Result**
 
 1. **Can any single fault still charge a frozen cell? Through the main chargers no, on paper. Through side ways yes.** One shorted diode in the gas detector's feed lets one half charge the other past every lock. One shared timer or one shared cable would undo both loops. All can be closed on paper.
 2. **Is there one part whose failure takes heat and charging away together? Yes, two:** a false gas alarm, whose fan blows the warm box cold while charging is stopped, and, away from shore, the box warmer if there is only one.
 
-SAF-02 stays **not met** until these are closed and the three bench tests electrical names are done.
+SAF-02 stays **unmet** until these are closed and the three bench tests electrical names are done.
 
 ## What holds
 
@@ -22,13 +22,13 @@ SAF-02 stays **not met** until these are closed and the three bench tests electr
 | --- | --- | --- |
 | **Gas detector's feed** | It comes from both halves ahead of the contactors, one small fuse and one diode each. If one diode shorts, the fuller half charges the other, up to the fuse, past loops, key and red switch. Nobody sees it | Two diodes in line per feed with a yearly test, or two isolated converters |
 | **The four-hour wait** | The table says the other loop still waits; the parts list counts **one timer** per half. If it serves both loops and sticks, both let a pack charge that is warm outside and colder inside. With the switches at 6 °C the core is frozen only if it lags by more than 6 K | Two timers, one per loop. Electrical must say what feeds them |
-| **Wiring of the loops** | Not drawn. If both run in one cable, one chafe that joins both to plus keeps every stop from acting | Two cables by two ways, no shared plug, terminal or relay base |
+| **Wiring of the loops** | Still to be drawn. If both run in one cable, one chafe that joins both to plus keeps every stop from acting | Two cables by two ways, no shared plug, terminal or relay base |
 | **Own/other switch** | Electrical says it breaks before it makes. **If** a pole can still stick and join both outputs, one inverter can charge the other's packs from the 120 V side, where no frost stop sits | Name the switch; its sheet must rule that out |
 | **Key switch, tie closed** | Two contacts on one shaft: a broken cam can leave both closed on the half that is locked off | Linked contacts, and a test each time the tie is used |
 | **T2 on one pack only** | If T1 sticks, a colder pack elsewhere is not seen | Cold-chamber test of the box first; then place T2, or one per pack |
 | **12 V batteries** of alarms and diesel heater | Charged from the house; no frost stop is stated and no type | Name the type. If lithium, each needs its own frost stop |
 
-**The start supply:** where it is kept apart from the bus is not drawn. Its diode alone does not show it.
+**The start supply:** where it is kept apart from the bus is still to be drawn. Its diode alone does not show it.
 
 **Two chargers that no loop stops** stay as rules only: neighbour packs in one half, and a generator plugged into a house socket.
 
@@ -61,6 +61,6 @@ Steel ribs through the foam make these shorter.
 
 Diodes of the detector feed. Two timers and their supply. Two cable ways. Two warmers, said clearly. The own/other and key switches by name. Where T2 sits. The type of the 12 V batteries. Alarm at 7 to 8 °C. And one figure: is the box held at 10 °C, as written here, or at 7 °C?
 
-## Not checked
+## Still to be checked
 
-Hot stop and voltage clamp (in review there), real switching spread, what a contactor does at -30 °C. **Checked** by a separate reviewer, 9 findings, acted on: the detector feed, the gas fan and the times for a cold house came from there. The corrections were not reviewed again.
+Hot stop and voltage clamp (in review there), real switching spread, what a contactor does at -30 °C. **Checked** by a separate reviewer, 9 findings, acted on: the detector feed, the gas fan and the times for a cold house came from there. The corrections still need a second review.

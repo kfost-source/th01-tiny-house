@@ -1,6 +1,6 @@
 # 0. Before you build
 
->!! **DO NOT BUILD FROM THIS.** This house exists only on paper. No drawing is released, no licensed person has read it, and nothing here has been built or tested.
+>!! **DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** This house exists only on paper. Released drawings, a reading by licensed people, building and testing are all still to come.
 
 Nothing is cut here. This page decides whether the rest may start at all.
 
@@ -20,7 +20,7 @@ Nothing is cut here. This page decides whether the rest may start at all.
 
 1. Go through the list *What stops a build today*. Say for each line who answers it, and before which step.
 2. Give the professionals the drawings, the calculations and the list of what is ASSUMED.
-3. Ask them which test pieces they want to see broken in step P4. **This step releases test pieces only, not the house.**
+3. Ask them which test pieces they want to see broken in step P4. **This step releases test pieces only; the house stays locked.**
 
 **Hold point:** A name for each field, and the agreed list of test pieces. **Limit:** Frame, brakes and hitch; body; fire; electricity; water: all five named. (Source: SAFETY.md; brief 1.6)
 
@@ -94,7 +94,7 @@ Nothing is cut here. This page decides whether the rest may start at all.
 2. Pull the blocks and inserts until they break. Write down the force and where they broke.
 3. Bolt coated steel to isolated aluminium and find at what pull it slips.
 4. Put the three corners in a cold box at -10 °C and measure the coldest inside place.
-5. **Furniture board, before its sheets are ordered** (made to order, wait not known): one piece 300 x 300 mm with rivets and a hinge nut, pulled until they break. The board study counts on 400 N a rivet and 637 N at the hinge nut.
+5. **Furniture board, before its sheets are ordered** (made to order, waiting time unknown): one piece 300 x 300 mm with rivets and a hinge nut, pulled until they break. The board study counts on 400 N a rivet and 637 N at the hinge nut.
 6. **Break one whole sample ladder,** warm and wet, feet pulled out, 70% of the load on one rail: it must bear 750 kg. It is thrown away.
 7. **Smoke door:** stairs with the open leaf in cardboard, full size; three metres of seal on a scale, 30 N a metre or less; then a wooden mock-up that falls shut 99 times. About $300 (ASSUMED).
 8. **Pull every kind of plate** of the fixing list out of a piece of real wall, floor and roof, to twice the allowed load.
@@ -102,7 +102,7 @@ Nothing is cut here. This page decides whether the rest may start at all.
 10. **Friction of the coated faces** of neck, rail and hangers: 0.25 is only ASSUMED.
 11. **The battery's fire test** needs its modules and a test frame with fire floor and gas pipe before anything else is ordered. They are the one exception, bought only with the owner's yes to the cost. A unit test alone is $25,000 to 60,000 (number 18 in first-money.md); it is in no total here.
 
-**Hold point:** Glue, inserts, slip and cold corners against the values used in the models. **Limit:** Glue breaks in the foam, not at the skin. Insert 3.0 kN with the engineer's reserve. Friction 0.25 or more. Coldest surface above 11.6 °C at 21 °C and 55% inside. (Source: deck-shell.md, chassis.md, shell-joints.md, SYS-005)
+**Hold point:** Glue, inserts, slip and cold corners against the values used in the models. **Limit:** Glue breaks in the foam, the skin's face holds. Insert 3.0 kN with the engineer's reserve. Friction 0.25 or more. Coldest surface above 11.6 °C at 21 °C and 55% inside. (Source: deck-shell.md, chassis.md, shell-joints.md, SYS-005)
 
 ## P6. Release to build {pagestep}
 
@@ -136,7 +136,7 @@ Nothing is cut here. This page decides whether the rest may start at all.
 
 1. **Order in the order of `manufacturing/buying-order.md`.** Slow ones among them: axles, frame metal, tanks made to size, windows, room climate unit, body panels. **No wall battery before all its conditions in that page are met.** The 42 days are a guess for the first of them; vacuum glass took 8 to 20 weeks in one shop's words.
 2. Weigh and measure every part when it arrives. Write it in the weight list beside the design weight.
-3. Do not cut a hole for a part that you do not have in your hands.
+3. Cut a hole for a part only when you have that part in your hands.
 
 **Hold point:** Running weight list. **Limit:** If the sum is more than 1% over the plan, stop and solve it before the next page. (Source: SYS-001; 1% is ASSUMED)
 

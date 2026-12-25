@@ -1,6 +1,6 @@
 # Can the house change, so that the batteries stay fixed?
 
-2026-12-25. **DRAFT. Hand sums on places from the layout plan, not drawn, built or burnt. The rules were read as summaries, not in the standards.** Follows [six ways](battery-ways.md). Two Discover units, 272 kg, in every case. The fire judgements are those of the fire thread; it reviewed its earlier places, but not the newest spot under the neck.
+2026-12-25. **DRAFT. Hand sums on places from the layout plan, still to be drawn, built or burnt. The rules were read as summaries, not in the standards.** Follows [six ways](battery-ways.md). Two Discover units, 272 kg, in every case. The fire judgements are those of the fire thread; it reviewed its earlier places, but not the newest spot under the neck.
 
 ## Answer
 
@@ -23,7 +23,7 @@ Units at x -400 to -153, y 710 to 1,680, 677 to 1,577 mm above the road.
 
 | Question | Finding |
 | --- | --- |
-| **Ways out** | Bed window door side 1.00 m, bath window 1.09, front door about 1.3, bed window sun side about 1.3. **Count on neither bed window** (fire thread). Far from the fire is only the rear. The plan I used has a window there, sill 0.97 m inside and 1.8 m above the road; the coordinator reports a glass door is coming. Sleepers would reach it down the stairs that start beside the burning wall. With a real door B might pass this point; not shown |
+| **Ways out** | Bed window door side 1.00 m, bath window 1.09, front door about 1.3, bed window sun side about 1.3. **Count on neither bed window** (fire thread). Far from the fire is only the rear. The plan I used has a window there, sill 0.97 m inside and 1.8 m above the road; the coordinator reports a glass door is coming. Sleepers would reach it down the stairs that start beside the burning wall. With a real door B might pass this point; still to be shown |
 | **Does gas run off?** | Partly. The space is open on three sides. Under a **smooth** floor the gas of four cells would leave over the edges as a layer: if it all came in a minute, 1 cm deep if it stays pure and 17 cm if it mixes with air down to the edge of burning; in ten seconds 4 to 55 cm (CALCULATED, even and steady flow, time ASSUMED; near the wall it can be deeper). It then rises past the bed windows |
 | **Pockets** | The neck is not smooth. Two steel beams hang 203 mm down, and the bay between them holds about 390 L. About 28 of the test's 684 L of gas, well mixed, would make that whole bay burnable. **So we do not count it as open air** |
 | **What can light it** | The truck's hot exhaust and brakes just after arrival, a pump or fan motor, the climate unit there now, the battery itself |
@@ -67,9 +67,9 @@ Units on edge at x 100 to 1,000 and 1,100 to 2,000.
 
 ## Carts: their own dangers
 
-- About 160 kg each, on slopes and wet ground. One person hardly manages it; wheels, brake, ramp or winch are not designed.
+- About 160 kg each, on slopes and wet ground. One person hardly manages it; wheels, brake, ramp or winch are still to be designed.
 - A 48 V cable on the ground: trips, water, vehicles, plugs pulled under load.
-- **People inside while a unit still rides under the house.** The house must notice this and refuse; how is not designed.
+- **People inside while a unit still rides under the house.** The house must notice this and refuse; how is still to be designed.
 - Calm nights are worst for gas. 5 m or more where there is room.
 - Theft, children, flooding, and neighbours at a campsite: their distance counts as well.
 - **So the question for Kurt is real:** is rolling two units out at every stop acceptable? If not, the house has no battery place today that we can recommend.
@@ -88,4 +88,4 @@ In a fire laboratory only. The laboratory and a fire engineer set the scope and 
 - `sim/battery-box/neck_gas.py` and `ways.py`; tests in `tests/test_battery_neck.py` and `tests/test_battery_ways.py`.
 - Hitch for B by hand: 402 kg x 3,510 / 5,670 = 249, plus 59 from today's place, less 23 for the climate unit: 1,125 + 285 = 1,410. The script gives 1,410.
 - An outside reviewer found ten faults in the first version, which put A first: the wrong width limit, 5 mm above the units, the bath, the axle range, and a proposal to shorten the 3 m. All are worked in. A second reviewer checked this version and B's sums: six findings, the worst that carts were spared their known failures. Worked in, not reviewed a third time.
-- Not looked at: the layout's newest redraw (kitchen, higher neck), snow, noise, wind loads on the units.
+- Still to be looked at: the layout's newest redraw (kitchen, higher neck), snow, noise, wind loads on the units.

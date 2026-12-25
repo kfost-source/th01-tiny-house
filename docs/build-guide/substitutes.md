@@ -1,8 +1,8 @@
 # Cheaper or easier parts, and what you lose
 
->!! **DO NOT BUILD FROM THIS.** This house exists only on paper. No drawing is released, no licensed person has read it, and nothing here has been built or tested.
+>!! **DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** This house exists only on paper. Released drawings, a reading by licensed people, building and testing are all still to come.
 
-Each change alters weight, warmth or safety. Do the sums again before you use one. Unless a study is named, these are judgments. Nobody has tried them.
+Each change alters weight, warmth or safety. Do the sums again before you use one. Unless a study is named, these are judgments. They are still to be tried.
 
 | Special part | Instead | What you lose |
 | --- | --- | --- |
@@ -13,7 +13,7 @@ Each change alters weight, warmth or safety. Do the sums again before you use on
 | Aluminium frame, bolted | Welded steel trailer frame from a trailer shop | About 220 kg on the old frame (997 against 775 kg). That alone uses up the weight margin |
 | Flexible steel axle hangers | Stock hangers under the rail | The rail then takes the wheel's twist; the first study dropped them for that reason (DEC-018) |
 | Bendable solar panels with no glass | Glass panels | About 14 kg more a panel, 84 kg on the roof. Do this on the ground only |
-| Two inverters | One all-in-one unit | About 20 kg lighter, but one fault takes the whole house, and it does not fit the bay (solar-safety study) |
+| Two inverters | One all-in-one unit | About 20 kg lighter, but one fault takes the whole house, and it is too big for the bay (solar-safety study) |
 | Nutrient Dosing Machine | Mixing by hand with a meter, or a small two-pump doser | Daily work and more mistakes. Saves about 128 kg and $16,000 of parts. The owner of TH-01 chose the machine |
 | Load cells in every trip | A public truck scale before every trip | No warning on the camp site. The limits stay the same |
 | Six controllers | Timers, thermostats and float switches | No history, no warnings on the phone, less food. The hard-wired protections stay as they are |
@@ -21,4 +21,4 @@ Each change alters weight, warmth or safety. Do the sums again before you use on
 | Mushroom boxes | Leave them out | About a third of the harvest, and all of the spore risk. The house then misses its food goals |
 | Garden lamps of the best kind | Cheaper lamp bars | More electricity for the same light, so less food |
 
-**Never replace:** alarms, relief valves, ground-fault protection, the battery's own protection, the breakaway switch, escape windows and brakes. For these there is only the same kind of part with the same rating.
+**Replacing these is forbidden:** alarms, relief valves, ground-fault protection, the battery's own protection, the breakaway switch, escape windows and brakes. For these there is only the same kind of part with the same rating.

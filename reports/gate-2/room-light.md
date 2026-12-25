@@ -22,7 +22,7 @@
 | **1** | **Cupboard fronts, power bay, covers: warm white, matte** | 73 to 82% | **+6%** | 0 | [White Dove prints 83](https://www.benjaminmoore.com/en-us/paint-colors/color/OC-17/white-dove) |
 | **2** | **Garden posts, beams and leaf frames: the same white instead of dark green grey** | 6 to 80% | **+7%, 13 in the middle** | 0 | handles stay dark; see below |
 | 3 | White lids round the plants, black underneath; pale shelf edges | about 10 to 25%, shelves 20 to 35 | +5% | 0.3 (ASSUMED) | roots stay dark; garden work must agree |
-| **4** | **Wall behind the hob: white enamelled steel instead of bare steel** | 62 to 80% | **+3%, nothing in the middle** | about 0 | [cannot burn, 2.9 to 3.2 kg/m²](https://polyvision.com/wp-content/uploads/2024/11/2024-SplashSurface-EMEA-APAC.pdf); only its shiny kind was read, so ask for a matte one; heat behind a pan not shown |
+| **4** | **Wall behind the hob: white enamelled steel instead of bare steel** | 62 to 80% | **+3%, nothing in the middle** | about 0 | [cannot burn, 2.9 to 3.2 kg/m²](https://polyvision.com/wp-content/uploads/2024/11/2024-SplashSurface-EMEA-APAC.pdf); only its shiny kind was read, so ask for a matte one; heat behind a pan still to be shown |
 | 5 | Walls and front door | 78 to 85% | +1% | 0 | |
 | 6 | Sides of skylight and windows | 78 to 90% | +2% | 0 | |
 | 7 | Ceiling and bare climate unit's face | 85 to 90% | +1% | 0 | [Chantilly Lace prints 90](https://www.benjaminmoore.com/en-us/paint-colors/color/oc-65/chantilly-lace), cooler |
@@ -45,11 +45,11 @@
 | Pane of 500 x 1,000 mm in the front door | 0 | brightens only the entrance; weight and strength of the door |
 | Skylight 2.00 instead of 1.74 m² | **+6%, 23 in the middle** | the only real opening left; panels, roof and kilos decide |
 
-The kitchen window was not tried again: the fire study has closed it.
+The kitchen window is still to be tried again: the fire study has closed it.
 
 ## Without glare and without looking clinical
 
-- **Matte everywhere** except the enamel behind the hob. White metal beside a sunny window dazzles less than a dark frame, because the step in brightness is smaller (rule of thumb, not simulated).
+- **Matte everywhere** except the enamel behind the hob. White metal beside a sunny window dazzles less than a dark frame, because the step in brightness is smaller (rule of thumb, still to be simulated).
 - **One warm white, not three cold ones.** White Dove on fronts, garden frame and walls; ceiling the same or one step lighter. Cool white like Chantilly Lace only over our heads, if at all.
 - **What keeps it warm:** oak on table and stairs, the sand floor, moss green cushions, the plants. None of these changes.
 - **Price of the pale garden frame:** a dark frame disappears before the plants, a white one shows as a window. It then matches the real windows, which are white anyway. Handles, lamp bodies and the shelf over the phone stay dark green grey.
@@ -68,7 +68,7 @@ The enamel is a glass coat burnt onto steel. The one maker read calls its stain 
 5. **Chips (ASSUMED):** bare steel rusts at a chip. Dry it and have it covered with a heat-proof repair coat; a cut edge needs the maker's edge or a folded one. So holes are made before the enamel, not after.
 6. **Joints:** one sheet from worktop to ceiling, no joint behind the pan. How the joint to the worktop is sealed is for the fire study.
 
-## Not shown
+## Still to be shown
 
 - Any real paint on our board: all shares of today are ASSUMED; two printed numbers belong to paints we have not tested for fire. **The fire coat decides the paint,** so the number to ask for is "80% or more, matte, on the fire coat".
 - Glare, sun patches, the darker months, people and things in the room.
@@ -78,4 +78,4 @@ The enamel is a glass coat burnt onto steel. The one maker read calls its stain 
 
 Bath and bed stay as they are. Inputs, method and numbers: `interior/light/light.yaml`, `light.py`, `light.csv`. How the climate units look: `climate-units-look.md`.
 
-**Read by a separate reviewer.** Found and corrected: oak stairs and dark shelves drawn as pale fronts, the hob wall painted together with worktop and hood, a shower box before the bath window, a garden frame too thin. The first version said 22, 41 and 56%, the second 19, 33 and 49; this third run is the same model with version 4 added, not read again. The reviewer's repeat with finer settings and other random numbers changed the results by 1 to 2%.
+**Read by a separate reviewer.** Found and corrected: oak stairs and dark shelves drawn as pale fronts, the hob wall painted together with worktop and hood, a shower box before the bath window, a garden frame too thin. The first version said 22, 41 and 56%, the second 19, 33 and 49; this third run is the same model with version 4 added, second reading still due. The reviewer's repeat with finer settings and other random numbers changed the results by 1 to 2%.

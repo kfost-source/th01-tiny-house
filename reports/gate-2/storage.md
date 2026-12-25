@@ -59,7 +59,7 @@ The rule: **heavy and small goes into the truck, light and bulky stays in the ho
 | E | 182 mm | 32 of 41.6 | 12.4 of 13 | food, cups |
 | F | 282 mm | 12 of 25.0 | 5.4 of 9 | tools |
 
-About a sixth of the room stays empty, because plates, cups and tins never pack tight. Whether each thing fits is not tried.
+About a sixth of the room stays empty, because plates, cups and tins never pack tight. Whether each thing fits is still to be tried.
 
 - **What it costs the owners:** before every move all pots, dishes, tins, books and tools go out to the truck, and back in on arrival, 69 kg of hard things by hand and 41 in bags.
 - **In frost** tins and jars may freeze and burst in the open bed: swap them with the sport things in the aisle crates (60 L against 75 L), and leave the water can empty.
@@ -96,7 +96,7 @@ About a sixth of the room stays empty, because plates, cups and tins never pack 
 - **Weight and trailer:** the 25 kg label.
 - **Owner, when the house is nearer:** weigh your own clothes, books, tools and hobby things. Those four lines decide.
 
-## Not shown
+## Still to be shown
 
 - A drawing or cut list of the pull-out; whether each thing fits its box by shape; drying of coats.
 - That people keep to the list. Things grow.

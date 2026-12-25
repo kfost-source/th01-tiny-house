@@ -25,7 +25,7 @@ def test_every_figure_has_its_label_and_every_price_a_page():
     for r in ROWS:
         assert bool(r["mass_kg"]) == bool(r["mass_label"]), r["id"]
         assert not r["price"] or r["price_label"], r["id"]
-        assert not r["price"] or r["currency"] or "currency not shown" in r["note"], r["id"]
+        assert not r["price"] or r["currency"] or "currency still to be shown" in r["note"], r["id"]
         if r["price_label"] == "SOURCED":
             assert r["link"].startswith("https://") and r["read"], r["id"]
 

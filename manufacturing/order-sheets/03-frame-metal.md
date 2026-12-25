@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 # 3. Frame metal: aluminium rails, steel neck
 
-> **DO NOT SEND. NOT AN ORDER, NOT A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. No licensed person has read it. Sending it, or asking any shop, needs the owner's yes first.
+> **KEEP UNSENT. THIS IS NEITHER AN ORDER NOR A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. A licensed person still has to read it. Sending it, or asking any shop, needs the owner's yes first.
 
 **Not before:** a trailer engineer has signed drawings of the new neck. **The list below is the frame file, version 1:** calculated and simulated by us, read by no engineer. One trial corner is made and tested first.
 

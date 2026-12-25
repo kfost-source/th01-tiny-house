@@ -6,7 +6,7 @@
 
 | Step | Why two | What could replace the second person | Extra weight, price | Extra time for one | Verdict |
 | --- | --- | --- | --- | --- | --- |
-| **Ladders onto and off the cab rack,** 11.6 kg each, 2.1 m up | Long, high, wind | A roller at the rack's rear bar: lean one end on it, push from below, so a hand carries about half. For example the [Yakima ladder roller](https://yakima.com/products/ladder-roller), 2.5 lb, 75 lb load, regular $150 (SOURCED). That it fits our rack is not checked. Only below 18 mph of gusts | 1.5 kg, $150 | 5 to 10 min | **Two, until tried** by the smaller owner |
+| **Ladders onto and off the cab rack,** 11.6 kg each, 2.1 m up | Long, high, wind | A roller at the rack's rear bar: lean one end on it, push from below, so a hand carries about half. For example the [Yakima ladder roller](https://yakima.com/products/ladder-roller), 2.5 lb, 75 lb load, regular $150 (SOURCED). That it fits our rack is still to be checked. Only below 18 mph of gusts | 1.5 kg, $150 | 5 to 10 min | **Two, until tried** by the smaller owner |
 | **Hanging the ladder** at the bed window | Two hooks at once, 2.2 m up | Foot on its plate, tilt it up, walk it in. Fire crews raise larger single ladders [with one person](https://www.fireengineering.com/firefighting/throw-back-to-basics-roof-ladders/) (SOURCED). Needs funnel-shaped slots, so that it finds its place | in the ladder design | 5 min a window | **Two, until tried.** Raising a ladder is not yet hooking it into two slots |
 | **Backing under the neck** | Someone to guide | Camera on the tailgate and one at the ball; get out and look, as the page says now | 0.5 to 1 kg, $100 to 400 (ASSUMED) | 5 to 10 min | **One is enough.** Allowed today |
 | **Anchors: screwing in** | None | The battery driver with a bar that rests on the ground | already counted | already counted | **One, if** the driver is shown to turn this anchor |
@@ -26,7 +26,7 @@ Start 07:00, one person, with a helper there for ladders, climb and pull tests (
 | 50 miles | 17:29 (22:24) | 16:33 (21:12) |
 | 100 miles | 19:05 (00:00) | 18:09 (22:48) |
 
-Extra time from the table above, about half an hour, comes on top. A tired person at 22:00 who still has to test anchors is the danger. **So for one person: anchors waiting at the new place, about 50 miles, and only if it ends in daylight.** With the remote pull of option C the extra time is 45 to 75 minutes, not 30. Otherwise pack one day, sleep elsewhere, drive the next. Where the empty house may stand that night is not settled.
+Extra time from the table above, about half an hour, comes on top. A tired person at 22:00 who still has to test anchors is the danger. **So for one person: anchors waiting at the new place, about 50 miles, and only if it ends in daylight.** With the remote pull of option C the extra time is 45 to 75 minutes instead of 30. Otherwise pack one day, sleep elsewhere, drive the next. Where the empty house may stand that night is still to be settled.
 
 ## What stays with two people
 
@@ -48,9 +48,9 @@ The brief wants one person to manage. Three ways:
 
 C would eat 15 to 25 kg of the 79 kg that a 4,300 lb truck has left with two people aboard; one person travelling alone frees about 75, and part of the 39 kg of test gear counted today may drop out.
 
-## Checked, and not known
+## Checked, and still unknown
 
-- A separate reviewer found 11 points, all acted on; the worst: the climb belongs to every arrival, and ladders alone were called possible too early. Not reviewed again.
+- A separate reviewer found 11 points, all acted on; the worst: the climb belongs to every arrival, and ladders alone were called possible too early. Second review still due.
 - No tool here was tried or bought. Prices are of 2026-12-25 pages, or ASSUMED where marked.
 - The pull test's place: 14 kN is the older figure of the shell study.
-- How far a broken strap or anchor flies: not looked up, not calculated. That decides C.
+- How far a broken strap or anchor flies: still to be looked up, still to be calculated. That decides C.

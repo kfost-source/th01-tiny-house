@@ -28,7 +28,7 @@ These days replace the older ones in ground-panels-wet.md: the twin now counts t
 
 ## Weight
 
-- Against the house with the old 140 kg set left at home, which is our advice in [eight-loose-panels.md](eight-loose-panels.md), four boards **add 98 kg** and eight add 191. The 10% reserve asked of the weight is not met even now, so weight must come out elsewhere first.
+- Against the house with the old 140 kg set left at home, which is our advice in [eight-loose-panels.md](eight-loose-panels.md), four boards **add 98 kg** and eight add 191. The 10% reserve asked of the weight is unmet even now, so weight must come out elsewhere first.
 - Against the old set riding along, four boards take off about 42 kg and eight add 51.
 - With the lighter Sunman panels four boards weigh 80 kg and save about 4 days fewer. No US seller or price was found.
 
@@ -57,4 +57,4 @@ So count on 70 to 80 days in a good year and about 10 fewer with bad habits and 
 - `electronics/ground-panels/worth.py` works out each hour what one board brings: 16 A limit, warm cells, lead and converter losses, three years of weather. It is brought to the same 78% overall yield that the twin uses for today's panels.
 - The twin ran it (`sim/twin/boards.py` on branch gate5/digital-twin, 9c7b5ce; days copied to `twin_boards.csv`). That run had no separate review. It used an hourly file with a small error, corrected since: boards dropped out in Phoenix on the hottest hours, 7% too little energy there over the year.
 - The versions the twin did not run come from a small battery balance with nine numbers fitted to 15 older cases of the twin (`worth.md`). Typical miss 11 days, largest 24, taken off in proportion to the days won. Its answer for four boards came within 10 days of the twin's later run in every city.
-- A separate reviewer fitted the balance again in twelve ways: four boards saved 65 to 74 days as a mean, eight 92 to 94, and the advice held each time. The review's 12 findings are worked in; this version was not reviewed again.
+- A separate reviewer fitted the balance again in twelve ways: four boards saved 65 to 74 days as a mean, eight 92 to 94, and the advice held each time. The review's 12 findings are worked in; this version still needs a second review.

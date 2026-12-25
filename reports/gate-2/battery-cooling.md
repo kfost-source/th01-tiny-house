@@ -1,6 +1,6 @@
 # Keeping the house batteries cool
 
-2026-12-25, for the shorter gooseneck, the owner's choice, with six packs. Desk study for [SAF-02](../../requirements/safety-and-legal.sdoc): no cell above 45 °C and no half switched off at 50 °C outdoors. **DRAFT. SIMULATED and CALCULATED from ASSUMED inputs. Nothing was bought, built or measured, and nothing here says the battery is safe.**
+2026-12-25, for the shorter gooseneck, the owner's choice, with six packs. Desk study for [SAF-02](../../requirements/safety-and-legal.sdoc): no cell above 45 °C and no half switched off at 50 °C outdoors. **DRAFT. SIMULATED and CALCULATED from ASSUMED inputs. So far nothing is bought, built or measured, and nothing here says the battery is safe.**
 
 > **Correction, 2026-12-25: the packs give off more heat than this study counts, so its "holds below 40 °C" is withdrawn.** It takes 14 W: standby, coils and resistance. The review of the digital twin points out that at small currents most of a cell's loss is not resistance. With 1% of the energy lost in the packs each way (ASSUMED, no maker's figure) that adds about 26 W in the Phoenix week, 52 W at 2%.
 >
@@ -11,7 +11,7 @@
 > | **26 W** | **41.2** | **42.5** |
 > | 52 W | 45.8 | 47.1 |
 >
-> **So the loop as drawn does not keep the limit;** it would need to be stronger, about in step with the heat. All temperatures below are too low in the same way. The comparison between the ways, the leaks and the hot switch findings still help. The box under the floor is on hold anyway: gas from a failing pack could explode in it. This correction was not reviewed.
+> **So the loop as drawn does not keep the limit;** it would need to be stronger, about in step with the heat. All temperatures below are too low in the same way. The comparison between the ways, the leaks and the hot switch findings still help. The box under the floor is on hold anyway: gas from a failing pack could explode in it. This correction still needs a review.
 
 ## Answer
 
@@ -28,7 +28,7 @@
 | **New loop, low ribs, 45 mm foam on the sides and 30 below (adopted on paper)** | **36.9** | **38.7** |
 | New loop, low ribs, 60 mm foam (does not fit) | 35.8 | 37.4 |
 
-**It weighs about 13.5 kg (10 to 17), not the 9 kg of the first version, which left out most of the watertight inner case.** About $600 ($400 to $1,000). All ASSUMED.
+**It weighs about 13.5 kg (10 to 17) instead of the 9 kg of the first version, which left out most of the watertight inner case.** About $600 ($400 to $1,000). All ASSUMED.
 
 **Four open conditions:**
 
@@ -131,7 +131,7 @@ Ribs CALCULATED with a 1 mm grid of one rib pitch, cables by the fin formula. **
 2. **No fan inside.** The upper packs give their heat down through the lower ones and to still air. The lamp and alarm for a dead fan go too.
 3. **Two metal tubes through the floor** with fire-stop.
 4. **Radiator with a slow fan in the rooms,** low, near the seat above the box. About 1 L of half propylene glycol, half water, to stay liquid at about -33 °C (from memory; the maker's table must confirm). Not ethylene glycol: it is poisonous, and this loop passes the living space.
-5. **Two pumps in line,** one on each battery half; either is enough. An example shows the size: [3 to 50 W, 50,000 h, $107.51](https://koolance.com/pmp-450s-pump-id-13mm-1-2in) (SOURCED), but at 0.86 kg it is too heavy and at 24 V at most too weak for our 24.2 V. A lighter one is not chosen.
+5. **Two pumps in line,** one on each battery half; either is enough. An example shows the size: [3 to 50 W, 50,000 h, $107.51](https://koolance.com/pmp-450s-pump-id-13mm-1-2in) (SOURCED), but at 0.86 kg it is too heavy and at 24 V at most too weak for our 24.2 V. A lighter one is still to be chosen.
 6. **Two valves held open by power, fed from both halves.** They stand in line, so either one shut stops both pumps.
 7. **Expansion vessel on the box side.** With the valves shut the liquid there is trapped and grows about 0.5% for 10 °C. Without a vessel the relief spills it and later sucks air.
 8. **Own thermostat, two settings.** Cooling: on at 34 °C, off at 32, never while the rooms are warmer than the box. Winter: see below. No software.
@@ -150,20 +150,20 @@ In a pack fire the pumps stop, the liquid beside the case boils, and if a tube b
 
 - a valve on each tube **outside the box, below the barrier,** tight from both sides, held open by power and shut by a spring on battery gas, smoke or the red switch,
 - a relief for steam and liquid on the box side that blows **outdoors,** 1 m from every way out,
-- metal tubes, and both holes with their fire-stop **in the fire test of the floor** (SAF-01). They are two new holes in a barrier that is not designed yet.
+- metal tubes, and both holes with their fire-stop **in the fire test of the floor** (SAF-01). They are two new holes in a barrier that is still to be designed.
 
 None of these parts is chosen. A fire engineer must judge it.
 
 ## What happens when something fails
 
-Worked out for the first version with 30 mm foam as drawn; the new one has not been run for each failure.
+Worked out for the first version with 30 mm foam as drawn; the new one is still to be run for each failure.
 
 | Failure | What follows |
 | --- | --- |
 | One pump, or one battery half | The other carries on. A lamp must show it, or nobody notices |
-| Both pumps, a leak, **one valve shut, battery gas or smoke, a false alarm** | The loop carries nothing. Charging stops after 13 to 23 h in the week, 4 to 10 in the hard case. **Then the battery runs down and the room unit with it:** an alarm for people, shore power or leave. The box goes on to 46.5 or 50.3 °C: **SAF-02 is not met** |
-| Room unit dead, rooms at 35 °C | 42.0 °C, blocked all week; hard case 43.8 °C, and with the core's 2 °C a cell can pass 45: **not met.** The digital twin finds a doorway fan from the garden unit would hold 39.4 °C (its message, on paper only) |
-| The red switch | It cuts loop and room unit at once, so the rooms warm up too. Not worked out |
+| Both pumps, a leak, **one valve shut, battery gas or smoke, a false alarm** | The loop carries nothing. Charging stops after 13 to 23 h in the week, 4 to 10 in the hard case. **Then the battery runs down and the room unit with it:** an alarm for people, shore power or leave. The box goes on to 46.5 or 50.3 °C: **SAF-02 is unmet** |
+| Room unit dead, rooms at 35 °C | 42.0 °C, blocked all week; hard case 43.8 °C, and with the core's 2 °C a cell can pass 45: **unmet.** The digital twin finds a doorway fan from the garden unit would hold 39.4 °C (its message, on paper only) |
+| The red switch | It cuts loop and room unit at once, so the rooms warm up too. Still to be worked out |
 | Rooms hotter than the box | Loop stays off in the cooling mode |
 | Battery fire | See above |
 
@@ -180,15 +180,15 @@ One temperature for all packs, 5-minute steps, NASA POWER weather, ten hot days 
 | Uncooled, 3 K warmer | (3.4 x 41.3 + 14 + 0.27 x 28) / 3.67 = 44.1 °C mean | 44.0 °C mean |
 | Upper packs over the tubes, 40 W | two equations by hand, in the test | the same within 0.05 W/K |
 | Plain foam, no rib | 1 / (0.17 + 0.030 / 0.034 + 0.004 / 0.25) = 0.936 W/m²K | grid 0.936 |
-| Digital twin, first loop without fan heat, box peaks in the three cases | 36.4 / 37.8 / 39.4 °C, never blocked, rooms at most 27.3 (its message, not reviewed) | 37.0 / 38.4 / 40.4 with fan heat and rooms at 28 |
+| Digital twin, first loop without fan heat, box peaks in the three cases | 36.4 / 37.8 / 39.4 °C, never blocked, rooms at most 27.3 (its message, review still due) | 37.0 / 38.4 / 40.4 with fan heat and rooms at 28 |
 
 **Four packs were dropped** by the project, since the house does not last 72 hours in January with them.
 
-**Review:** three rounds by separate reviewers, Claude helpers and not people: 12, 12 and 10 findings, all worked in. The third found that the first sum for the cold floor left out half a pack, so **earlier figures of 36.3 / 38.0 °C and 4.5 W/K were wrong;** that the weight of thicker foam left out the bigger tray; and that the switch setting forgot one error. The corrections after the third round were not reviewed.
+**Review:** three rounds by separate reviewers, Claude helpers and not people: 12, 12 and 10 findings, all worked in. The third found that the first sum for the cold floor left out half a pack, so **earlier figures of 36.3 / 38.0 °C and 4.5 W/K were wrong;** that the weight of thicker foam left out the bigger tray; and that the switch setting forgot one error. The corrections after the third round still need a review.
 
 ## What this does not cover
 
-- Every heat-path number is a guess until a box with dummy heat is measured. How flat the packs stand, and whether they have feet, was not found.
+- Every heat-path number is a guess until a box with dummy heat is measured. How flat the packs stand, and whether they have feet, is still to be found.
 - Hot road, tyres and brakes beside the box; travel with the climate off.
 - Cell ageing at 38 °C against 25: no figure was found that could be opened.
 - Noise at the table.

@@ -23,7 +23,7 @@ No bolt goes through floor or wall (cold bridge and leak). Steel, aluminium and 
 | Case | What crosses | State |
 | --- | --- | --- |
 | 0.5 g sideways, all glue gone | Body moves 12 mm, lowest safety 2.1 | SIMULATED. Without the slotted bolts: 85 mm and failure |
-| 0.8 g braking, all glue gone | Only the 16 fixed bolts hold: about **2.1 kN each on average if everything the frame carries hung on them, safety 1.46** on the allowed load. The worst bolt carries more, not worked out | CALCULATED; the model gave 1.77 for the floor foam. SAF-37 asks 1.5 on yield. **N-06** |
+| 0.8 g braking, all glue gone | Only the 16 fixed bolts hold: about **2.1 kN each on average if everything the frame carries hung on them, safety 1.46** on the allowed load. The worst bolt carries more, still to be worked out | CALCULATED; the model gave 1.77 for the floor foam. SAF-37 asks 1.5 on yield. **N-06** |
 | 1 g up, all glue gone | Floor foam 1.37 | SIMULATED. SAF-37 asks 1.5 at **3 g**. **N-06** |
 | Twist | 5.5 kNm at 0.5 g sideways; 7.4 parked with one front leg 20 mm low; 10.5 with 1 g on top | SIMULATED. **N-07** |
 | Bending at the neck corner, 3 g | 30.7 kNm a side in the steel alone, 13 with the shell glued | SIMULATED. Extra life, **not to be counted** for strength (DEC-031) |
@@ -48,15 +48,15 @@ No bolt goes through floor or wall (cold bridge and leak). Steel, aluminium and 
 
 ## 5. Checks a person can do
 
-Movement marks between rail and floor at four places, looked at before every trip. Bolts visible and checked each year (SAF-37). Marks, and what movement means "do not drive", are not drawn: **N-06**.
+Movement marks between rail and floor at four places, looked at before every trip. Bolts visible and checked each year (SAF-37). Marks, and what movement means "do not drive", are still to be drawn: **N-06**.
 
 ## When one side fails
 
 | Fault | Shell does | Chassis does |
 | --- | --- | --- |
 | One glue line fails | Bolts hold; front wall glue may follow (1.30 to 1.36) | Nothing notices. Marks show it. Do not tow |
-| All glue gone | 12 mm of movement, knocking | Holds on bolts. Towing on is not shown |
+| All glue gone | 12 mm of movement, knocking | Holds on bolts. Towing on is still to be shown |
 | A bolt group loose | 1.7 or better | As above |
 | Crack in the neck or a weld | Carries part of it for an unknown time, **and hides it** | Yearly look at the corner and the overlap; the shell must leave them visible |
 | One front leg sinks 20 mm | Twisted by 7.4 kNm | Worst leg 26 kN, one lifts. Tilt alarm at 1° (SAF-16). **N-10** |
-| Battery fire under the floor | Barrier must hold as long as escape takes | Aluminium rails lose strength early. Not studied. **N-09** |
+| Battery fire under the floor | Barrier must hold as long as escape takes | Aluminium rails lose strength early. Still to be studied. **N-09** |

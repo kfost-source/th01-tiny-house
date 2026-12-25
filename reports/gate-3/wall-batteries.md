@@ -1,12 +1,12 @@
 # Two Powerwall-style batteries: what they replace, what they break, and life off the grid
 
-2026-12-25. For Kurt's decision of 2026-12-25: about 27 kWh of lithium in two Powerwall-style units, with or without a hookup. Study on paper: makers' manuals (SOURCED), hand sums (CALCULATED), whole-year run (SIMULATED). Nothing is bought, drawn or built. **Reviewed once, corrected; Tesla's, Discover's and Victron's pages were not checked by the reviewer.** Fire tests and the place on the trailer are the battery cooling thread's work.
+2026-12-25. For Kurt's decision of 2026-12-25: about 27 kWh of lithium in two Powerwall-style units, with or without a hookup. Study on paper: makers' manuals (SOURCED), hand sums (CALCULATED), whole-year run (SIMULATED). So far nothing is bought, drawn or built. **Reviewed once, corrected; Tesla's, Discover's and Victron's pages were not checked by the reviewer.** Fire tests and the place on the trailer are the battery cooling thread's work.
 
 > **Overtaken in part, 2026-12-25:** Kurt now wants the battery low in the floor, built like an electric car's. Still two separate 48 V halves of about 14 kWh, one for each inverter. The off-grid table, the voltages and the changeover stay; the wall units, their weight and their place do not.
 
 **Recommendation: (b), two 48 V wall batteries of about 14 kWh, one for each half, behind our own two inverters.** Real Tesla Powerwalls are out: the maker writes ["Fully off-grid systems are not supported"](https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/SystemDesign/en-us/GUID-3E19662A-E501-47DB-81AE-E9EC19735B8B.html).
 
-**The largest open point of (b): whether any maker allows such a battery on a trailer.** The EG4 manual says nothing about vehicles, trailers or vibration. The warranty text was not read.
+**The largest open point of (b): whether any maker allows such a battery on a trailer.** The EG4 manual says nothing about vehicles, trailers or vibration. The warranty text is still to be read.
 
 ## The two ways
 
@@ -21,7 +21,7 @@
 | Night lock, red switch, cold alarm | Red switch only through the maker's own stop input; the rest can stay | All stay |
 | Cold | Works from -20 to 50 °C, warms itself below 10 °C | Charges from 0 to 50 °C, discharges from -20 to 55 °C; heater 224 W, on at 0, off at 5 °C |
 | Place | "Not in habitable locations"; 1.10 x 0.61 x 0.19 m, upright | Outdoors, IP65; 0.92 x 0.57 x 0.23 m, upright. **Indoors without ventilation only in a space of at least 80 m³, so not in this house; the same holds for a closed outside compartment, which needs ventilation** |
-| Charge and fault by wire | Not found | **None found:** data cable only (RS485, CAN; Victron is on the list). A wired stop input exists |
+| Charge and fault by wire | Still to be found | **None found:** data cable only (RS485, CAN; Victron is on the list). A wired stop input exists |
 
 ## Weight, everything included
 
@@ -43,9 +43,9 @@ Values without (S) are ASSUMED. On this list (b) is about 16 kg lighter than tod
 1. **One battery for each half instead of three packs.** If one fails, that half is gone, not a third of it. So each half must carry air, alarms and one source of heat alone. This was already the rule; now it is needed more often.
 2. **Voltages fit:** charge at 56.2 V, hold at 54.0 V, the battery cuts off at 60 V and at 44.8 V. Our 58.5 V relay and 60.5 V clamp stay.
 3. **Current fits:** 140 A for long, 200 A for 30 minutes. The inverter needs about 50 A at full power.
-4. **Fuses:** the built-in breaker is two single poles **side by side** (125 A each, 250 together), so it opens one line only, not plus and minus. **The wired stop input works by closing a contact: a broken wire does not stop the battery.** So our own contactor and red switch stay necessary. The short-circuit current is not stated, so our large fuse stays right at the terminals.
+4. **Fuses:** the built-in breaker is two single poles **side by side** (125 A each, 250 together), so it opens one line only, not plus and minus. **The wired stop input works by closing a contact: a broken wire does not stop the battery.** So our own contactor and red switch stay necessary. The short-circuit current is unstated, so our large fuse stays right at the terminals.
 5. **It works without an app or data cable,** by voltage. **The cold alarm therefore needs its own charge meter with a relay on each half.** It must never depend on the data cable.
-6. **Frost, a trap found in the review:** the battery's own heater stops at 5 °C, but our frost relays allow charging only from 6 °C. **A battery that froze once would then never charge again.** So the compartment is insulated and kept at about 8 °C by a warmer of its own, or the relays are set lower, open at 1 and closed at 3 °C (both proposals). Our probes sit outside a sealed case and read the air, not the cells; that needs a test. The heater's own supply is not stated.
+6. **Frost, a trap found in the review:** the battery's own heater stops at 5 °C, but our frost relays allow charging only from 6 °C. **A battery that froze once would then never charge again.** So the compartment is insulated and kept at about 8 °C by a warmer of its own, or the relays are set lower, open at 1 and closed at 3 °C (both proposals). Our probes sit outside a sealed case and read the air, not the cells; that needs a test. The heater's own supply is unstated.
 7. **Storage only between 0 and 45 °C.** A house parked empty in deep winter must keep the compartment warm or take the batteries out, at 140 kg each.
 8. **One battery that switches itself off now empties a whole half's bus in full sun.** Until now all three packs had to leave at once. So the voltage peak, up to the panels' 122 V, follows from a single fault, and the clamp against it becomes a must. None is chosen yet.
 9. **Case bonded to the frame** by its earth screw, as the maker asks. On the trailer that is right.
@@ -67,13 +67,13 @@ Kurt, 2026-12-25: the batteries stay on board at all times. Judgement and hand s
 | Heat | Each inverter gives off roughly 60 W at 1 kW and 130 W at 2 kW (ASSUMED 94%). Good outside the rooms in summer; that heat is lost in winter. Our locker already reaches 43.6 °C on paper, so the compartment needs shade and a filtered fan |
 | Water and dust | The inverters are not made for spray. The compartment must keep road water and salt out while air goes through. This is the hard part |
 | Noise | Fans and hum leave the bedroom |
-| **Shock** | **Not solved.** The compartment hangs on the same metal frame. A solar fault still puts its voltage on the frame, so all rules of [electrical safety](electrical-safety.md) stay |
+| **Shock** | **Still to be solved.** The compartment hangs on the same metal frame. A solar fault still puts its voltage on the frame, so all rules of [electrical safety](electrical-safety.md) stay |
 
 The solar controllers should sit there too; then no solar line enters the house either.
 
 ## The rooms' climate unit from either half
 
-Wanted by the climate study, so that one failing half does not end the heating. **Possible, by hand and by itself. Concept, not drawn, not in the night lock's table yet.**
+Wanted by the climate study, so that one failing half does not end the heating. **Possible, by hand and by itself. Concept, still to be drawn, not in the night lock's table yet.**
 
 - Two contactors with two poles each, live and neutral, **locked against each other mechanically.** Two inverters joined out of step could put 240 V across them. The night lock must know the changeover's position.
 - **By hand first:** a switch at the bed, A / off / B, carrying only pilot current, with a pause of about 5 minutes for the compressor (ASSUMED, its manual decides).
@@ -82,7 +82,7 @@ Wanted by the climate study, so that one failing half does not end the heating. 
 
 ## What a pack in the floor must have (electrical side)
 
-Judgement; reviewed once, corrected, the corrections not reviewed. For each half:
+Judgement; reviewed once, corrected, the corrections still to be reviewed. For each half:
 
 1. **Fuse at the cell end (class T), and a second one or a fused service plug in the middle of the row.** A plus line touching the case before the fuse is otherwise a dead short through case, frame and joint. The breaking current must exceed the short-circuit current of the cells.
 2. **Contactors in plus and minus, inside the pack or in a box right at it, closed only while current holds them.** The red switch, the battery's controller and a separate, hotter limit open them. **Frost and charge-heat switches must not:** they stop the chargers only. Otherwise frost kills the heating of that half and leaves the panels on an open bus, up to 122 V.
@@ -111,19 +111,19 @@ From public pages only; nobody was contacted.
 | Our own fuse and contactors beside it | Possible |
 | How it opens its circuit, pre-charge | **Unknown** |
 | Cell voltages and temperatures from outside, wired signals | **Unknown** |
-| Its own fuse enough for our leads | **Not shown:** size and breaking current missing; with 220 A lasting probably too large for 2/0 |
-| Gas outlet, heater, limit for charging in the cold | Not stated |
+| Its own fuse enough for our leads | **Still to be shown:** size and breaking current missing; with 220 A lasting probably too large for 2/0 |
+| Gas outlet, heater, limit for charging in the cold | Unstated |
 
 **Not to be chosen before its manual is on the table.**
 
-**Expion360 EX2 Edge 48 V** (maker's [manual of October 2024](https://nomadicsupply.com/wp-content/uploads/2026/05/ex2-manual-48v-10-2-24.pdf), from a dealer; the maker's own site was not read): 3.07 kWh, about 30 kg, 60 A lasting, UL 1973 by ETL, made for RVs.
+**Expion360 EX2 Edge 48 V** (maker's [manual of October 2024](https://nomadicsupply.com/wp-content/uploads/2026/05/ex2-manual-48v-10-2-24.pdf), from a dealer; the maker's own site is still to be read): 3.07 kWh, about 30 kg, 60 A lasting, UL 1973 by ETL, made for RVs.
 
 | Question | Finding |
 | --- | --- |
 | Four side by side as one half | **Yes, as two strings of two on one busbar,** cables of equal length; "more than two in one string" is forbidden. 240 A lasting, 12.3 kWh, about 122 kg. Three strings: 18.4 kWh, 183 kg |
 | Victron | Named, with the data cable |
 | Data from outside | Voltage, current, temperature, charge, warnings. **No wired signal** for charge or fault |
-| **How its switches behave** | They open on short circuit, overcurrent, heat, cold and full, and **close again by themselves once the fault is gone.** It tries again every 60 s and locks after three times. So our own contactor must latch open **at the first trip.** It trips at 58.4 V, so our relay must sit lower. What happens when a switch fails is not stated |
+| **How its switches behave** | They open on short circuit, overcurrent, heat, cold and full, and **close again by themselves once the fault is gone.** It tries again every 60 s and locks after three times. So our own contactor must latch open **at the first trip.** It trips at 58.4 V, so our relay must sit lower. What happens when a switch fails is unstated |
 | Cold | **Only 12 A each from 0 to 10 °C,** 48 A for four, while up to about 95 A can come: the chargers need a lower limit in the cold. The manual asks for a switch that cuts solar below 0 °C. Stops charging at 0 °C, discharging at -20 °C. Its heater works between 0 and 15 °C and has a button on each battery, so it can stay off at night |
 | Place | "Enclosed compartment with vents", protected from water; upright, flat or upside down, never with the terminals facing down |
 | Warranty | Excludes collision and road debris |
@@ -136,7 +136,7 @@ From public pages only; nobody was contacted.
 | --- | --- |
 | Can each half stand alone? | **Yes, with one box for each half.** The maker wants one box for each string. One box for both would join the halves: no |
 | Lasting current | 230 A; 69 A recommended with air cooling only. The inverter's full load is about 54 A: fits. Charging must be held to 69 A: sun, post and truck together could bring 95 |
-| Contactor | In the box, **in plus only,** with pre-charge and fuses. Opens by itself on a fault. How it latches, fails or comes back: **not read** |
+| Contactor | In the box, **in plus only,** with pre-charge and fuses. Opens by itself on a fault. How it latches, fails or comes back: **still to be read** |
 | **Signals by wire** | **Yes, the only one of the four:** relay contacts without voltage for "charging allowed", "discharging allowed" and one free to choose (0.8 A at 60 V). Emergency stop input by wire (M12 model) |
 | Victron | Not named in these papers. The relay contacts can work without a data link |
 | Cold | Charging from 0 °C, stop at 0, free again above 1 °C. No lower limit on current near 0 °C found. No heater inside; a water circuit can warm it |

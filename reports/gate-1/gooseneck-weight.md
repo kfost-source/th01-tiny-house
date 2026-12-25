@@ -1,6 +1,6 @@
 # Weight of the chosen gooseneck
 
-> 2026-12-25. Status: Concept, **not final.** Decisions: DEC-028, DEC-040, DEC-055 (battery). Files: `sim/weight/chosen/`. Nothing has been weighed.
+> 2026-12-25. Status: Concept, **not final.** Decisions: DEC-028, DEC-040, DEC-055 (battery). Files: `sim/weight/chosen/`. Everything is still to be weighed.
 
 **Question:** does the house with the 7.4 m gooseneck stay under 12,500 lb (5,670 kg) with everything aboard, and may it leave? (SYS-001, SAF-05)
 
@@ -33,7 +33,7 @@ CALCULATED from mostly ASSUMED weights, 200,000 draws. **They move by a few poin
 ## The owner's plan (DEC-040)
 
 - **120 of 270 kg of belongings ride in the truck,** with table, stools, cords and 20 L of drinking water.
-- **The garden travels planted.** Its storage tanks are pumped down to 25 L, the channels stay full, the pumps run. About 49 kg of water. Not shown yet: that the pumps can draw from tanks that low.
+- **The garden travels planted.** Its storage tanks are pumped down to 25 L, the channels stay full, the pumps run. About 49 kg of water. Still to be shown: that the pumps can draw from tanks that low.
 - **All windows, six roof panels, eight ground panels and the battery stay.** The battery is now two units in the floor, 23.6 kWh, 528 kg with everything that hangs, guards and vents it.
 
 ## When the scale says no
@@ -71,7 +71,7 @@ The front steps are no longer on this list: with their plate and arms, 41 kg, th
 
 - **Together about 270 kg.** After that nothing comes out without tools, and the mass engineer decides.
 - **Kitchen last,** because taking weight from behind the axles makes the hitch's share larger. By earlier sums from a start of 19.8% the kitchen first adds about a point more than this order. Today's start is higher, see the next line.
-- **The hitch scale must still show 1,070 to 1,225 kg, house level** (provisional; the frame that carries it is not proven). **About 21.4% are expected: 1,215 kg at 5,670 kg, the heaviest house allowed to drive, and 1,232 at the middle weight.** Read it to one point of share either way, about 60 kg. The axles are planned at 5,610 mm behind the pin, 20 further forward than drawn. The sway study's own sum gives 1,222 at 5,670. An earlier count said 1,150 to 1,175: a separate reader found belongings, furniture and cables placed too far back in it. Rough, from hand positions, `sim/weight/chosen/balance.py`.
+- **The hitch scale must still show 1,070 to 1,225 kg, house level** (provisional; the frame that carries it is still to be proven). **About 21.4% are expected: 1,215 kg at 5,670 kg, the heaviest house allowed to drive, and 1,232 at the middle weight.** Read it to one point of share either way, about 60 kg. The axles are planned at 5,610 mm behind the pin, 20 further forward than drawn. The sway study's own sum gives 1,222 at 5,670. An earlier count said 1,150 to 1,175: a separate reader found belongings, furniture and cables placed too far back in it. Rough, from hand positions, `sim/weight/chosen/balance.py`.
 - **Weigh near home first.** At a public scale nothing can be left behind.
 - **Never:** fire extinguishers, alarms, escape ladders, eye rinse, first aid, entry steps, house anchors and straps, chocks, the 20 L of drinking water, the water around the roots, the battery, any part that holds the house together.
 - **Not simply into the truck:** it has about 14 kg to spare by its rating, and by the loading plan no room.
@@ -102,13 +102,13 @@ The front steps are no longer on this list: with their plate and arms, 41 kg, th
 2. **Battery,** 528 kg, hand sums. It rose with every reading. Its cross tubes are not in the frame's list any more (frame-v1).
 3. **Entry steps, ladder parts, smoke door, capacitors, bars:** about 90 kg that were in no list or too light until 2026-12-25. More of that kind may turn up.
 4. **Skins and foam,** 645 kg, counted by area: weigh one square metre of finished panel. Skins of 1.5 mm everywhere would add about 108.
-5. **Night insulation:** the 32 kg of shutters are gone. Nobody has shown that blind and curtain replace them.
+5. **Night insulation:** the 32 kg of shutters are gone. It is still to be shown that blind and curtain replace them.
 
 `control.csv` gives every item with owner, range, how it is known and what settles it, the least certain first.
 
 ## Reviewed, and not
 
-- **A separate reviewer checked this five times** up to the count of the panels. **A sixth time** with the new battery and frame: middle and odds rebuilt within 3 kg and 1 point, no big mistake. **Another reader read the count with floor plan 5:** weight right within 10 kg, hitch too low by about 60; worked in. **An eighth reading, with frame version 1.1:** own draws give 5,749, no big mistake; its findings worked in, not read again. Not checked: garden rack, ladders.
+- **A separate reviewer checked this five times** up to the count of the panels. **A sixth time** with the new battery and frame: middle and odds rebuilt within 3 kg and 1 point, no big mistake. **Another reader read the count with floor plan 5:** weight right within 10 kg, hitch too low by about 60; worked in. **An eighth reading, with frame version 1.1:** own draws give 5,749, no big mistake; its findings worked in, second reading still due. Still to be checked: garden rack, ladders.
 - **Small doubt:** the third mushroom box, 10 kg, may have been taken out twice.
 - **The odds are probably a little hopeful.** Almost every round of corrections made the house heavier.
 

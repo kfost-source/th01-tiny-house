@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 # Order sheets for the ten things the house is built around
 
-> **DO NOT SEND. NOT AN ORDER, NOT A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. No licensed person has read it. Sending it, or asking any shop, needs the owner's yes first.
+> **KEEP UNSENT. THIS IS NEITHER AN ORDER NOR A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. A licensed person still has to read it. Sending it, or asking any shop, needs the owner's yes first.
 
 **Can a shop quote from them today? None fully.** They show what is known, what is missing and who has to settle it. The three nearest to a useful price question, once the owner allows one: the refrigerator, the air exchanger, and one square metre of wall panel.
 
@@ -22,6 +22,6 @@ The battery has no sheet on purpose. Since 2026-12-25 it is planned low in the f
 
 **Before any sheet goes out:** the owner says yes to that sheet and that shop; its open rows are closed; an engineer has signed the drawing it points to; name, address and place are added only then, never in this public folder.
 
-**Checked** by a separate reader on 2026-12-25: 12 findings, among them loads that were too low or had no factor; all worked in, the corrections not checked again.
+**Checked** by a separate reader on 2026-12-25: 12 findings, among them loads that were too low or had no factor; all worked in, the corrections still need a second check.
 
 **Renewed on 2026-12-25 to the frozen floor plan 5** (`reports/gate-2/plan-5.md`, branch `gate2/interior-short`) and the frame file `chassis/frame-v1.yaml` (branch `gate1/neck-frame`). Both are studies; no person with a licence has read them. Whoever changes one in a study changes the sheet too.

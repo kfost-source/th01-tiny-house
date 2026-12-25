@@ -284,18 +284,18 @@
    "v": 84,
    "a": "pv1",
    "m": 6,
-   "awg": 10,
+   "awg": 8,
    "fuse": 20,
    "dev": "shutdown unit at each panel, two-pole switch; the panels cannot overload the wire",
    "src": "panels",
    "amps": 13.425,
    "need": 16.78125,
-   "wire": "10 AWG",
-   "mm2": 5.26,
-   "ampacity": 35,
-   "drop_v": 0.641178,
-   "drop_pct": 0.7633071428571429,
-   "heat_w": 8.607814650000002,
+   "wire": "8 AWG",
+   "mm2": 8.37,
+   "ampacity": 50,
+   "drop_v": 0.41080500000000003,
+   "drop_pct": 0.4890535714285714,
+   "heat_w": 5.515057125000001,
    "ok": true
   },
   {
@@ -687,7 +687,7 @@
    },
    "Relays and contactors of sheets E1 to E9": {
     "now": 0,
-    "new": 21.405
+    "new": 22.8
    },
    "Four charge meters with shunts, earth-fault switch": {
     "now": 0,
@@ -707,7 +707,7 @@
    },
    "Solar cables, from the schedule": {
     "now": 8,
-    "new": 8.88315136
+    "new": 9.819435519999999
    },
    "House wiring": {
     "now": 18,
@@ -727,7 +727,7 @@
    }
   },
   "now": 116,
-  "new": 155.598776
+  "new": 157.93006015999998
  },
  "saver": {
   "saver": {

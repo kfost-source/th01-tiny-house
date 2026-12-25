@@ -1,14 +1,18 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-# What the drawing of the trailer frame needs beyond chassis/frame-v1.yaml (exact copy of gate1/neck-frame d4b363aa, PR 103, frozen for CAD. Axles drawn at 5630; 5610 is planned, set after weighing). x behind the pin, y from the middle line, z over the road, mm.
+# What the drawing of the trailer frame needs beyond chassis/frame-v1.yaml (version 1.1 with the doors' steps, da599073. Axles drawn at 5630; 5610 is planned, set after weighing). x behind the pin, y from the middle line, z over the road, mm.
 # numbers: written as text in frame-v1 and typed again here. chosen: in no file, only so that something can be drawn.
-# Not drawn: joints, bolts, clip angles, brakes, springs, axle arms and hubs, clamps, crossed braces (they meet the cross-member at x 1100), hitch plates, legs, jacks, lights, chains, strap points.
+# Not drawn: joints, bolts, clip angles, floor bolts and their slots in the brackets, the caps of the front sleeves, brakes, springs, axle arms and hubs, clamps, crossed braces (they meet the cross-member at x 1100), hitch plates, legs, jacks, lights, chains, strap points.
 numbers:
   tube_wall: 4.7625                  # 3/16 in: hitch beam, foot tube, aluminium cross-members
   upper: {x: [1195, 1545, 1795, 2045], z: [1314.7, 1464.7, 1714.7, 1913.3], r: [250, 448.6, 500], width: [133, 146]}
   lower: {x: [1804, 2040, 2240, 3045], z: [429, 665, 865, 1067], r: [200, 436], width: 146, outward: 88}
   foot_end: {x: [2092, 2298], z: [455, 575], y: [716.4, 728.4], cut: 50}
-  web_plate: {t: 12.7, z: [407, 687], inner_x: [2300, 3500], outer_x: [4590, 6240]}
-  guard_arm: {y: [709, 721], z: [535, 635]}
+  web_plate: {t: 12.7, z: [407, 687], inner_x: [2300, 3758], outer_x: [4590, 6240]}
+  guard_arm: {y: [709, 721], z: [535, 635], lap_x: [6965, 7230], lap_z: [411, 683], bolts: {x: [7004, 7196], z: [456, 638], hole: 17.5}}
+  neck_tube: {turn: 25, rib: {size: [200, 65, 12], end_clear: 10}, curve: [1545, 1464.7]}      # ribs behind the tube's two radial walls
+  bracket: {t: 12.7, z: [548, 700], hole: 13.5}      # aluminium angle on the rails' webs, thickness 1/2 in
+  neck_bracket: {t: 10, high: 68, out: 50, hole: 11, pad: 3}
+  sleeve_front: {side: 75, wall: 6, y: [743.4, 960], z: [509.5, 584.5], plate: [160, 270, 15], plate_z: [412, 682], chamfer: 6, bolt: [55, 430, 664, 13.5], bracket_bolt: [60, 575], pin_y: 930, pin: 17, bar: [160, 40, 10]}
   ear: {t: 12, x: 2200, y: [640, 712], hole: [690, 410]}
   sleeve: {side: 127, wall: 12.7}
 chosen:
@@ -16,7 +20,8 @@ chosen:
   channel_web: 4.7
   coupler: {od: 100, wall: 10, z: [1050, 1925]}
   guard_wall: 6
-  guard_arm_from_x: 7155             # clear of the last cross-member
+  deck_under: 1926.6                 # underside of the 67.4 deck: finished floor 1149 + 845 - 67.4
+  neck_bracket_flange: {beam_light: [51, 1910.75, 1917.25], beam: [66.5, 1909.1, 1917.5], upper: [70, 1905.3, 1921.3]}      # half width and heights of the upper flange that a neck bracket passes
   ear: {low: 375, hole: 30}
   axle_wall: 6.35
 wheel: {od: 780, wide: 235, rim: 406, kg: 40}      # tyre ST235/80R16: od from the wheel's height under load, ASSUMED

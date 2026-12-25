@@ -1,6 +1,6 @@
 # Ground solar panels on wet grass (HZ-71, HZ-50)
 
-2026-12-25. Desk study with hand sums. Nothing was bought, built or tested, and no electrical code was read, only quotes from codes. One separate reviewer: 12 findings, acted on; the corrected text was not reviewed again. Builds on section 7 of `reports/gate-3/electrical-safety.md` (branch `gate1/solar-safety`, 3fabbbd).
+2026-12-25. Desk study with hand sums. So far nothing is bought, built or tested, and no electrical code was read, only quotes from codes. One separate reviewer: 12 findings, acted on; the corrected text still needs a second review. Builds on section 7 of `reports/gate-3/electrical-safety.md` (branch `gate1/solar-safety`, 3fabbbd).
 
 **Question:** can the eight ground panels be made safe enough to use on wet or dewy grass?
 
@@ -56,14 +56,14 @@ CALCULATED with `electronics/ground-panels/touch.py`, worst cold morning; every 
 
 **Why not the plain booster (6a)?** It is a real solar controller and lighter, but its minus is joined to the battery and the house frame. One shorted booster puts 57 V on an open plug, a miswired campsite post reaches the grass, and it has no stop input. Our panel's 9.50 A also passes the manual's 8 A short-circuit limit, though the manual accepts panels that work at up to 9 A.
 
-**Power:** in full sun about 2.3 kW reaches the battery instead of 3.3. The 15 m leads lose 6.8% and weigh 25 kg instead of 7. Losing the harvest of this share against losing all eight panels on wet days was not compared.
+**Power:** in full sun about 2.3 kW reaches the battery instead of 3.3. The 15 m leads lose 6.8% and weigh 25 kg instead of 7. Losing the harvest of this share against losing all eight panels on wet days is still to be compared.
 
-## Not proven
+## Still to be proven
 
 1. No isolated solar controller for 20 V input was found. Whether the Victron unit can work straight from a panel is unknown; it may collapse the panel's voltage.
 2. The small panel's sheet gives no temperature figure. The voltage is 29.2 V with one figure of its family and **30.7 V with the harsher one, over 30.** -34 °C comes at night; the coldest sunlit hour is milder.
 3. No US listing or seller was found for the panels, and no price for this one.
-4. The insulation check, the box, the plugs and the boards are not designed. Their weight and the fused 57 V cable are not in the figures.
+4. The insulation check, the box, the plugs and the boards are still to be designed. Their weight and the fused 57 V cable are not in the figures.
 5. A person lying in a puddle, a child or an animal is not covered by the sums.
 6. Whether the new boards, 1,504 x 1,346 mm, fit the stowing place.
 
@@ -72,5 +72,5 @@ CALCULATED with `electronics/ground-panels/touch.py`, worst cold morning; every 
 ## Next
 
 - Electrical: judge 6b, then 5; rerun the crop light with 16 small panels and with wet days counted.
-- Requirements: the two-step limit above for SAF-09 and HZ-71 is a proposal, not settled.
+- Requirements: the two-step limit above for SAF-09 and HZ-71 is a proposal, still to be settled.
 - With the owner's yes only: ask makers about the converter on a panel and the panel's temperature figure.

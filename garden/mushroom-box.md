@@ -4,7 +4,7 @@
 
 **Decided (coordinator, 2026-12-25): an option for stays of more than two months, not part of the first build, and counted in no main food figure.** This page stays for later.
 
-**Result: one box may work and is cheap in power, but it gives less than we counted and is not ready to build.** About **51 to 86 g a day** while parked, not 110, with the spore-free strain. For 0.13 kWh a day, 0.05 for heating the straw, and in frost about 0.5 more for heat. **With four moves a year 26 to 44 g a day on average.** A side dish.
+**Result: one box may work and is cheap in power, but it gives less than we counted and is not ready to build.** About **51 to 86 g a day** while parked instead of 110, with the spore-free strain. For 0.13 kWh a day, 0.05 for heating the straw, and in frost about 0.5 more for heat. **With four moves a year 26 to 44 g a day on average.** A side dish.
 
 - **Why less:** the strain's patent gives 150 to 250 g for each kilogram of wet straw, and that for fermented straw in big blocks. Our calendar throws a bag away nine days after its first flush, so perhaps only that flush counts, the lower figure.
 - **What decides it:** a strain that has no spores and keeps it so; a place that climate accepts; an outlet that does not freeze shut.
@@ -37,7 +37,7 @@
 ## Water
 
 - About 1.0 L a day leave as damp air, so about as much has to be misted in, with boiled or drinking water. **It goes outdoors, not into the rooms.**
-- **In frost that water freezes at the outlet flap.** The box then loses its suction. A pressure switch at 5 Pa stops the hood at once and after a minute gives the alarm "mushroom box: do not open". While somebody picks, the alarm is quiet for ten minutes; the hood stays off. How to keep the flap free is not solved: a warm flap on the inner side of the wall is the first idea.
+- **In frost that water freezes at the outlet flap.** The box then loses its suction. A pressure switch at 5 Pa stops the hood at once and after a minute gives the alarm "mushroom box: do not open". While somebody picks, the alarm is quiet for ten minutes; the hood stays off. How to keep the flap free is still to be solved: a warm flap on the inner side of the wall is the first idea.
 - Wipe the box with hot soapy water between bags, walls of plastic or coated metal.
 
 ## When all fans stop: battery gas, unknown gas, smoke, no power
@@ -56,11 +56,11 @@
 
 ## Straw
 
-1 kg of dry straw a week with 3 L of water, held at 60 to 65 °C for 8 hours: about 0.35 kWh a week. A lidded, insulated 25 L tub with a 100 W heater and a thermostat would do, about 3 kg, $60 (ASSUMED). Not designed; it stands outdoors or under the hood while it steams.
+1 kg of dry straw a week with 3 L of water, held at 60 to 65 °C for 8 hours: about 0.35 kWh a week. A lidded, insulated 25 L tub with a 100 W heater and a thermostat would do, about 3 kg, $60 (ASSUMED). Still to be designed; it stands outdoors or under the hood while it steams.
 
-## Not shown
+## Still to be shown
 
 - Every number above, until the grow trial. SAF-20 asks for smoke, then air samples on three days before anybody lives with it.
 - Whether the filter clogs in damp air, and how often it is changed.
 - Weight: 15.5 kg are in the list for this box, without tub, duct and filter, about 5 kg more (ASSUMED).
-- **Checked** by a separate reviewer: five findings on this page, all acted on; the corrections were not reviewed again.
+- **Checked** by a separate reviewer: five findings on this page, all acted on; the corrections still need a second review.

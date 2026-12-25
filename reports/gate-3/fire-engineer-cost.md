@@ -36,7 +36,7 @@ Middle: 20 hours at $300, $6,000. CALCULATED from ASSUMED hours.
 **Must have**
 
 1. **A licence as Professional Engineer (PE), in fire protection.** Checked by name on the state licensing board's own page, not on the firm's. A US federal rule also accepts [a fire engineering degree with four years of work, or a PE in a related field who is a member of the Society of Fire Protection Engineers](https://www.law.cornell.edu/cfr/text/41/102-80.135). For a stamp the licence must hold in the right state; for advice ask the engineer what the state allows.
-2. **Lithium battery work of their own:** has read UL 9540A reports, or written hazard studies for battery storage. Sprinkler design alone is not enough.
+2. **Lithium battery work of their own:** has read UL 9540A reports, or written hazard studies for battery storage. Sprinkler design alone falls short.
 3. **Gas, not only flame:** has judged how poison and burnable gas spread round people.
 4. **Insurance for professional errors,** and a written offer with scope and price.
 

@@ -30,4 +30,4 @@ def test_pipe_outdoors_fails_for_thinned_gas():
 
 def test_files_are_up_to_date():
     for k, t in {"results.md": S.page(), "sleeve.svg": S.draw_sleeve(), "trough.svg": S.draw_trough()}.items(): assert (S.HERE / k).read_text(encoding="utf-8") == t
-    r = (ROOT / "reports/gate-2/refrigerant-sleeves.md").read_text(encoding="utf-8"); assert "DO NOT BUILD FROM THIS" in r and "SAF-25 stays not met" in r
+    r = (ROOT / "reports/gate-2/refrigerant-sleeves.md").read_text(encoding="utf-8"); assert "BUILDING FROM THIS IS FORBIDDEN" in r and "SAF-25 stays unmet" in r

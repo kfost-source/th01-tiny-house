@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 # 9. Roof solar panels
 
-> **DO NOT SEND. NOT AN ORDER, NOT A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. No licensed person has read it. Sending it, or asking any shop, needs the owner's yes first.
+> **KEEP UNSENT. THIS IS NEITHER AN ORDER NOR A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. A licensed person still has to read it. Sending it, or asking any shop, needs the owner's yes first.
 
 **Not before:** one sample has been glued on strips and pulled until it failed, and the shutdown units work with it.
 
@@ -16,7 +16,7 @@ Six light, flexible solar panels of the same type and one spare. First one sampl
 | Working choice | Sunman eArc 430 W, SMF430J-12X10UW, 2,054 x 1,080 mm, 7.2 kg | Named in the electrical design; **no US seller found** |
 | Number | six on the roof, all fixed | Decided, DEC-039 |
 | Wind | 2.5 kPa of suction, 3.7 in the upper case, **to be held 2.0 times. The maker's own mounting reaches only 0.95** | CALCULATED, with 105 km/h and a 20 m/s head wind |
-| Hold | 15 glass-fibre strips under each panel, silicone glue, thin steel wires over it | DEC-044, not shown |
+| Hold | 15 glass-fibre strips under each panel, silicone glue, thin steel wires over it | DEC-044, still to be shown |
 | Room on the roof | a field of 2,054 x 1,092 mm each; to the edge 71 mm in front, 73 on the sun side; far side 48 and rear 46, where 70 are wanted | Plan 3 |
 | Weight | 14 kg each with its mount | CALCULATED |
 | Shutdown | 30 V or less inside 30 s after the red switch | Requirement SAF-09 |

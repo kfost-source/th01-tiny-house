@@ -1,6 +1,6 @@
 # Plumbing in floor plan 5
 
-2026-12-25. Where it differs, this page counts before [plumbing](plumbing.md), [under the floor](under-the-floor.md), [water off-grid](water-off-grid.md) and [tanks run dry](tanks-run-dry.md). Floor plan: `gate2/interior-short` dfbff87c; garden's floor plates: `gate3/garden-safe-food` d75e38f5. All on paper, CALCULATED, nothing tried, one separate reviewer, 8 points, worked in, not read again; the standing place, pipe and hose at the rear corner and the narrower drinking tank came after the reviewer.
+2026-12-25. Where it differs, this page counts before [plumbing](plumbing.md), [under the floor](under-the-floor.md), [water off-grid](water-off-grid.md) and [tanks run dry](tanks-run-dry.md). Floor plan: `gate2/interior-short` dfbff87c; garden's floor plates: `gate3/garden-safe-food` d75e38f5. All on paper, CALCULATED, nothing tried, one separate reviewer, 8 points, worked in, second reading still due; the standing place, pipe and hose at the rear corner and the narrower drinking tank came after the reviewer.
 
 **Result: it all fits on paper, with the water treatment in the rear corner. The drinking tank shrinks from 200 to 165 L, so everyday use lasts 2.3 days instead of 2.8. Two carried canisters of 15 L make it 2.7.**
 
@@ -25,11 +25,11 @@
 - **Hose of 1.3 m** from there to x 3,450, y -900, laid on arrival and left lying, so it also works when the frost valves open by themselves. The bath window is 2.4 m away there.
 - **The pipe ends in open air, 40 mm over the hose's funnel.** If ice blocks the hose, the drain still runs, only nearer to the door.
 - About 0.9 kg (ASSUMED).
-- **What is left:** the hose forgotten, blocked by ice or kicked away, or the house standing somewhere on the way without it: about 5 L then end 1.0 m from the glass door and freeze there. No sensor sees that. **So SAF-22 stays not met;** the hose belongs on the arrival list, and the freezer test should show whether slow drops freeze in it.
+- **What is left:** the hose forgotten, blocked by ice or kicked away, or the house standing somewhere on the way without it: about 5 L then end 1.0 m from the glass door and freeze there. No sensor sees that. **So SAF-22 stays unmet;** the hose belongs on the arrival list, and the freezer test should show whether slow drops freeze in it.
 
 **Leaks:** tray with a 50 mm rim, drain into the hole at 4,560/110, one sensor that shuts XV-101 and the pump. A closed splash side toward the dosing machine, whose rear end is 187 mm away. No battery leads below; the battery ends at x 3,732.
 
-**Not shown:** real parts in 263 x 215 mm. The largest, an 8 L vessel, is 206 across and 335 high. The refrigerant rule stays: pump sealed and brushless, relays elsewhere.
+**Still to be shown:** real parts in 263 x 215 mm. The largest, an 8 L vessel, is 206 across and 335 high. The refrigerant rule stays: pump sealed and brushless, relays elsewhere.
 
 ## Drinking tank
 
@@ -58,7 +58,7 @@
 | Short showers, less at the taps | 3.0 | 2.8 | |
 | The same with a 6 L flush | 3.4 | 2.9 | |
 
-The garden drinks less because it lost 450 mm; not counted. After a frost drain the tank now takes 1.7 L of peroxide of 3%, not 2: **10 mL for each litre in the tank.**
+The garden drinks less because it lost 450 mm; not counted. After a frost drain the tank now takes 1.7 L of peroxide of 3% instead of 2: **10 mL for each litre in the tank.**
 
 ## Drains and pipes
 
@@ -91,7 +91,7 @@ Sink and cupboard from `cad/route/kitchen.yaml` (`gate2/parts-library`). Middle 
 - **The plinth needs a small box round the pipe,** about 100 mm wide, x 4,290 to 4,390, forward to y 1,601: the pipe stands ahead of the plinth, where feet reach.
 - **Room lost in the cupboard:** a strip about 60 mm wide and up to 205 high along its floor, and the trap under the bowl.
 
-**The kitchen's two frost drains, DV-108 and 109, had lost their way:** their hoses were to run 1.7 m under the house toward the axles, where the rear tank and the battery are now. PROPOSED, a mirror of the sun side: hole at **4,540/2,060**, pipe out to y 2,246 and forward to x 4,150, then a 1.2 m hose to x 3,740, y 3,180: 2.0 m from both doors, 1.0 m without the hose. About 1 L. The trailer has not looked at that strip, and nobody has reviewed it.
+**The kitchen's two frost drains, DV-108 and 109, had lost their way:** their hoses were to run 1.7 m under the house toward the axles, where the rear tank and the battery are now. PROPOSED, a mirror of the sun side: hole at **4,540/2,060**, pipe out to y 2,246 and forward to x 4,150, then a 1.2 m hose to x 3,740, y 3,180: 2.0 m from both doors, 1.0 m without the hose. About 1 L. The trailer still has to look at that strip, and it is still to be reviewed.
 
 ## Dosing machine's water inlet
 

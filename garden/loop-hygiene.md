@@ -54,7 +54,7 @@ Three loops of 25 L, emptied every four weeks, use 19 L a week and hold 54 kg le
    - Pour the 10 L from the waiting tub back into the loop with the plants, not down the drain. **Refill over two days, one delivery of up to 20 L each day,** because the feed tank holds 25 L and the level unit allows 20 at a time. With the 10 L that is about 30 L on the first day; do not start the loop pump before its intake is covered.
    - Check strength and pH, plants back, plugs in last. Peroxide never goes into the dosing machine this way; its own cleaning has its own program.
 6. **Test** the leaf loop, and the sun wall's loop if its fruit is eaten raw, for E. coli every month for the first half year, then every three months and after any illness, repair or standstill. A pump that stood still for a day, or two weeks without a normal refill even with the pump running, counts as a standstill: slimy or wetted leaves go out, the loop is scrubbed, and the count of three clean monthly tests starts again. Limit: none in 100 mL (ASSUMED, stricter than the 126 in 100 mL the review quotes for field crops).
-7. **If E. coli is found, someone was ill, or dirty water got in:** throw away all plants of that loop with their roots, scrub, refill, test again, cook until clean. Changing the water alone is not enough, the germs sit on the roots. **After vomiting or diarrhoea do this whatever the test says:** the test does not show viruses.
+7. **If E. coli is found, someone was ill, or dirty water got in:** throw away all plants of that loop with their roots, scrub, refill, test again, cook until clean. Changing the water alone falls short, the germs sit on the roots. **After vomiting or diarrhoea do this whatever the test says:** the test does not show viruses.
 8. **To try in the grow trial: one LED lamp on the leaf loop,** 20 minutes of every hour, after a 40 µm filter, on its own small pump. It must be shut off by a switch when opened and light only while water flows. A dead lamp gives an alarm, not a stop: the loop pump must go on.
 
 **A clean test proves one bottle of water, not the loop.** Salmonella, Listeria and viruses are not covered by it.
@@ -69,6 +69,6 @@ Three loops of 25 L, emptied every four weeks, use 19 L a week and hold 54 kg le
 | Electrical | A plug or switch for each loop pump and the lamps above it, in reach; later 19 W for the UV lamp |
 | Requirements | SAF-19 has no word on loops: the test in step 6 is a proposal |
 
-## Not known
+## Still unknown
 
-Light through real nutrient water, slime on the LED window, loss of iron over six weeks, whether scrubbing every six weeks is often enough, any of it on the road. **Checked** by a separate reviewer: 10 findings, 5 of them serious, corrected here; the corrections were not reviewed again. The grow trial can test the scrub, and the iron, for the price of a laboratory sample. Root disease and algae were looked at only in passing.
+Light through real nutrient water, slime on the LED window, loss of iron over six weeks, whether scrubbing every six weeks is often enough, any of it on the road. **Checked** by a separate reviewer: 10 findings, 5 of them serious, corrected here; the corrections still need a second review. The grow trial can test the scrub, and the iron, for the price of a laboratory sample. Root disease and algae were looked at only in passing.

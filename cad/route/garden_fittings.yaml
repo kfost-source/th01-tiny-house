@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-# What hangs in and on the garden rack: lids, net pots, lamps, water pipes, strings, growing slabs. mm. Read by models/garden_fittings.py; the rack itself is models/garden_rack.py of the CAD group.
+# What lies and hangs in the garden rack: clay, wet mats, loose trays, bars that hold the plants down, lamps, strings, growing slabs. mm. Read by models/garden_fittings.py; the rack itself is models/garden_rack.py of the CAD group, the pipes are models/garden_pipes.py.
+# garden: garden/rack_parts.csv and reports/gate-3/garden-rack.md of gate3/garden-safe-food 5c729946; its sizes and weights are themselves ASSUMED unless said here.
 # rack: copied from cad/route/garden_rack.yaml, only what a fitting has to fit. When that file changes, change it here too; the clash check finds a miss.
 # Every size without a source word is ASSUMED, chosen here for a believable drawing. Pipes are not sized for flow.
 plan: gooseneck-7400
@@ -9,24 +10,27 @@ blocks:
   low shelves: [2619, 3334, 1546, 2146, 175, 1335]
 rack:
   trays: {short: 40, length: 1530, first: 28, step: 493, n: 3, along: 490, deep: 780, y: 0, z: 543.1, rim: 60}
-  high: {length: 997, along: 942, deep: 600, rim: 35, lamp_up: 255, z: [1655]}
-  low: {length: 715, along: 660, deep: 560, rim: 35, lamp_up: 245, z: [215, 590, 965]}
+  high: {length: 997, along: 942, deep: 600, rim: 35, tie: 1920, z: [1655]}
+  low: {length: 715, along: 660, deep: 560, rim: 35, tie: 1305, z: [215, 590, 965]}
   gutter: {y: 0, from: 28, length: 1474, z: 700, high: 90, deep: 150, floor: 2.9}
   lamp_rails: [1350, 1850]
-  lamps_on_rail: 6
   front: 800         # from the wall to the front of the tray rack
   tube: 25.4
   top_rail: {y: 65.4, z: 2399.6}
-lid: {t: 3, inset: 5}             # white above, dark below; keeps light off the roots
-pots:                              # grid along and across, hole, depth of the pot
-  trays: {grid: [3, 4], d: 56, deep: 48}
-  shelf: {grid: [6, 4], d: 42, deep: 26}
-pot: {wall: 1.6, lip: 3, slots: 8}
-lamp: {size: [560, 30, 30], kg: 0.45}      # outer size and weight as in garden_rack.yaml, 27 W
-supply: {d: 20, wall: 2, y: 32, z: 655, drop: 12}
-drain: {d: 20, wall: 2, y: 300, z: 529, stub: 20}
+sheet: {pan: 1.27, liner: 1.5875}      # of the rack's pans: their sum is where a mat lies
+clay: {deep: 45, gap: 4, kg: 17.5}         # garden: 17.5 kg wet clay and roots in each root tray. Depth chosen here: 15 below the rim
+mat: {t: 8, gap: 4, kg_m2: 4.0}            # wet felt mat. Garden: 10 kg wet mats on about 2.3 m2; the rest ASSUMED
+loose: {size: [400, 275, 30], t: 1.5875, kg: 0.23}      # garden: four on the high shelf in two rows, one end open toward the gutter
+bar: {size: [25.4, 3.0], n: 2, knob: 9}    # garden: two over each pan, each held by two fixings, so that 3 g does not throw the plants out
+grid: {leaf: [3, 4], root: [2, 3], loose: [3, 2], low: [6, 4]}      # plants along and across, for the pictures
+strip: {length: 480, kg: 0.35, w: 20, t: 1.6, driver: [70, 21, 16]}  # garden: 0.48 m strip of 23 W on an open aluminium rail of 20 x 20 with a small driver, 0.35 kg together. Here the rail runs from end frame to end frame and carries itself; the two strips of a shelf stand toward opposite ends
+hanger: {down: 80, w: 25.4, t: 3}          # low shelves: from the underside of the rung above down to the rail
+lampbar: {size: [1200, 40, 30], kg: 1.25, ends: 12, z: [1320, 1820], y: [[300, 380, 460], [565, 635, 705]], arms: [225, 975], cross: [1.5875, 25.4]}
+# lampbar: garden: six finished 1.2 m bars of 70 W, IP66, 1.25 kg, undersides at 1,320 and 1,820, none nearer to the front than y 500. Width, height and the two arms of each rail ASSUMED.
+# The upper three stand nearer to the front than the garden wants, because the plan's eye and skin rinse fills x 2,790 to 3,110, y 250 to 550, z 1,700 to 2,100. Open point for garden and layout.
 string: {d: 1.6, n: 8}
 slab: {size: [680, 116, 55], n: 2, kg: 0.45}
 not_drawn:
-  - ["Pipes, pumps and valves to the shelves and tanks", "no way agreed for them"]
-  - ["Lamp clips, cables, drivers", "no agreed shape, weight counted in garden_rack.yaml"]
+  - ["Outlet gutters of the shelves with strainers", "their joint with liner and outlet is open in the garden's study"]
+  - ["Lamp clips, cables, the two 28 V supplies and their dry box", "no agreed place, weight counted in garden_rack.yaml"]
+  - ["Tie net, clips that hold the pans, corner plates, bolts", "joints are not designed"]

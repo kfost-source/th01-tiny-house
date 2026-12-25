@@ -61,7 +61,7 @@ Server: every night onto its own card, once a month onto the stick, by hand. Try
 
 ## For the makers of the real program
 
-- Same tests as `tests/test_update.py`: plug pulled after every write, damaged and swapped files, wrong hardware, not confirmed, both places damaged.
+- Same tests as `tests/test_update.py`: plug pulled after every write, damaged and swapped files, wrong hardware, an unconfirmed update, both places damaged.
 - Latches (leak, smoke, carbon monoxide) live outside both program places, and an update may neither clear nor misread them.
 - Outputs stay off until the start code has checked the program. Both places bad: outputs stay off, the watchdog relay stays dropped.
 - Radio left out of the program. The chip's debug port shut for good after the trial months, not before.

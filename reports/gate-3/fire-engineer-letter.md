@@ -8,7 +8,7 @@
 
 Hello,
 
-We are designing a one-off tiny house on a trailer for two people and would like to pay for your written opinion before we choose its battery. Nothing has been built or bought.
+We are designing a one-off tiny house on a trailer for two people and would like to pay for your written opinion before we choose its battery. Everything is still to be built and bought.
 
 **The plan.** The house is about 7.4 m (24 ft) long and 2.4 m (8 ft) wide. Two people sleep in a raised bed at the front, with one window on each side; the front door is on a long side. About 25 to 29 kWh of lithium iron phosphate batteries would sit under the floor, in two separate closed trays, one between the axles and one behind them. If a cell fails, a steel pipe for each tray is meant to carry the gas to 1.5 m (5 ft) above the roof. The battery stays with the house at all times, on the road and at night.
 
@@ -18,7 +18,7 @@ We are designing a one-off tiny house on a trailer for two people and would like
 - RoyPow MBmax14.3H, two units, 28.7 kWh, made for ships and boats
 - Expion360 Edge 51.2 V 60 Ah, eight units, 24.6 kWh, made for RVs
 
-**What worries us.** By our own rough calculations we **cannot** show that two sleeping people would get out if a cell fails. Poisonous gas seems to be the bigger problem, more than flame. These calculations were made with the help of AI software, and no engineer has checked them. We do not have the makers' full fire test reports yet.
+**What worries us.** By our own rough calculations we **cannot** show that two sleeping people would get out if a cell fails. Poisonous gas seems to be the bigger problem, more than flame. These calculations were made with the help of AI software, and an engineer still has to check them. We do not have the makers' full fire test reports yet.
 
 **What we ask.** Please read our papers, about 40 pages, and answer the ten attached questions once, in writing. "Do not do this" is a useful answer. We do not ask for a stamp, a certificate, a simulation or a test.
 

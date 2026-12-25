@@ -135,14 +135,14 @@ def model(p):
     # ---- fire blanket in its case
     q = B["fire blanket"]; s = soft(rounded(q[1] - q[0], q[3] - q[2] - 2, q[5] - q[4], 5), 2, at_z(q[5] - q[4])); add(4091, "Fire blanket in its case", s, [(q[0], q[2], q[4])], "FIN-QO-SAFETY", kg=1.0, label="ASSUMED"); add(4092, "Pull tab of the fire blanket", soft(box(12, 2, 45), .6, upright), [(q[0] + x, q[2] - 2.1, q[4] - 20) for x in (18, 50)], "FIN-QO-BLACK", kg=.01, label="ASSUMED"); add(4093, "Glued bracket of the fire blanket", box(q[1] - q[0] - 10, 1.8, 120), [(q[0] + 5, q[3] - 1.9, q[4] + 60)], "FIN-QO-STEEL", "stainless")
 
-    # ---- housing of the power bay: two ends, floor and two doors. What stands inside is not decided and not drawn
+    # ---- housing of the power bay: two ends, floor and two closed panels. What stands inside is not decided and not drawn
     q = B["power bay"]; w, h = q[1] - q[0], q[5] - q[4]; dd = q[3] - ang - q[2] - T - 2; lin = lambda n, *a, **k: g.add(f"LIN-{n}", *a, **k)
     for n, x, fin, name in ((4001, q[0], "FIN-QO-FIREPALE", "toward the entrance"), (4002, q[1] - T, "FIN-QO-ENAMEL", "toward the hob")): s = end(h, dd); lin(n, f"End of the power bay's housing, {name}", s, [(x, q[2] + T + 2, q[4])], fin, kg=kg(s) * 1.6, label="ASSUMED")
     s = box(w - 2 * T, dd, T); lin(4003, "Floor of the power bay's housing", s, [(q[0] + T, q[2] + T + 2, q[4])], "FIN-QO-FIREPALE", kg=kg(s) * 1.6, label="ASSUMED")
-    fx = D["bay"]["fixed"]; dw = (w - fx - 2 * gap) / 2; hd = h - D["bay"]["rail"]; s = Pos(dw, 0, hd) * Rot(0, 180, 0) * front(dw, hd, T, r, grip); at = [(q[0] + i * (dw + gap), q[2], q[4]) for i in (0, 1)]; lin(4004, "Door of the power bay, grip along the lower edge", s, at, "FIN-QO-FIREPALE", kg=kg(s) * 1.6, label="ASSUMED")
-    st["TH01-INT-LIN-4004-A"] = [swing(Location(at[0]), (at[0][0], q[2], 0), (0, 0, -1), 90, 1)[-1], swing(Location(at[1]), (at[1][0] + dw, q[2], 0), (0, 0, 1), 90, 1)[-1]]
-    s = box(w - fx - gap, T, h - hd - gap); lin(4006, "Fixed rail over the doors of the power bay, so that they pass under the ceiling fans", s, [(q[0], q[2], q[4] + hd + gap)], "FIN-QO-FIREPALE", kg=kg(s) * 1.6, label="ASSUMED")
-    s = soft(box(fx, T, h), D["bay"]["corner"], lambda e: upright(e) and abs((e @ 0).X - fx) < 1e-4 and abs((e @ 0).Y) < 1e-4); lin(4005, "Fixed strip of the power bay for main switch and fire blanket, corner rounded", s, [(q[1] - fx, q[2], q[4])], "FIN-QO-FIREPALE", kg=kg(s) * 1.6, label="ASSUMED")
+    fx = D["bay"]["fixed"]; dw = (w - fx - 2 * gap) / 2; hd = h - D["bay"]["rail"]; dm, deep, inset = D["bay"]["screw"]; sc = [(x, z) for z in (inset, hd / 2, hd - inset) for x in (inset, dw - inset)]; at = [(q[0] + i * (dw + gap), q[2], q[4]) for i in (0, 1)]
+    s = front(dw, hd, T, r) - [rod(dm / 2 + .3, deep, (x, -.01, z), "y") for x, z in sc]; lin(4004, "Closed panel of the power bay, comes off only with the power off", s, at, "FIN-QO-FIREPALE", kg=kg(s) * 1.6, label="ASSUMED"); lin(4007, "Head of a screw that stays in the panel", rod(dm / 2, deep - .6, axis="y") - box(1.2, 1.5, dm + 2, (-.6, -.5, -dm / 2 - 1)), [(a[0] + x, a[1] + .3, a[2] + z) for a in at for x, z in sc], "FIN-QO-STEEL", "stainless")
+    s = box(w - fx - gap, T, h - hd - gap); lin(4006, "Fixed rail over the panels of the power bay", s, [(q[0], q[2], q[4] + hd + gap)], "FIN-QO-FIREPALE", kg=kg(s) * 1.6, label="ASSUMED")
+    s = soft(box(fx, T, h), D["bay"]["corner"], lambda e: upright(e) and abs((e @ 0).X - fx) < 1e-4 and abs((e @ 0).Y) < 1e-4); lin(4005, "Fixed strip of the power bay for the fire blanket, corner rounded", s, [(q[1] - fx, q[2], q[4])], "FIN-QO-FIREPALE", kg=kg(s) * 1.6, label="ASSUMED")
 
     pulled = {"4031": 300, "4032": 300, "4033": 0, "4071": 0}      # top drawer of the hob cupboard stands open in state "open"
     for q in g.parts:

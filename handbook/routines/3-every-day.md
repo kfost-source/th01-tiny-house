@@ -1,6 +1,6 @@
 # EVERY DAY
 
-> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
 **Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven. Only then do the lines on cold and wind count.*** <!-- SAF-01, electrical -->
 
@@ -9,10 +9,10 @@
 **Morning**
 
 - [ ] Look at the panel: any lamp lit? Read it before you press "seen". <!-- controls -->
-- [ ] Look at every anchor: painted loop straight? Any sag: tighten by day, never at night, but first post unplugged, inverters and house power off, roof solar off, one minute; never in a thunderstorm. A straight loop does not prove the anchor.* <!-- anchors, SAF-17 -->
+- [ ] Look at every anchor: painted loop straight? Any sag: tighten by day only, but first post unplugged, inverters and house power off, roof solar off, one minute; forbidden in a thunderstorm. A straight loop alone is no proof that the anchor holds.* <!-- anchors, SAF-17 -->
 - [ ] Battery: will it last the night? On battery both halves at 90% at bedtime, refrigerator on half B.* At 35% and 25% it switches the climate units off, also their heat; then hot water and hob. **Then the table at the end of the quick start: [May we sleep here tonight?](../guides/1-quick-start.md)*** <!-- controls, climate -->
 - [ ] Warm season and 72 °F (22 °C) or more forecast: [outside screens](../guides/3-glass-and-shades.md) down now. Gusts over 18 mph (8 m/s), or any storm watch: card 8.* <!-- controls, SAF-17 -->
-- [ ] **The battery's gas pipe open, not folded or blocked, and no sensor silent? Else nobody stays aboard at all.*** <!-- SAF-01 -->
+- [ ] **The battery's gas pipe open, straight and clear, and every sensor reporting? Else nobody stays aboard at all.*** <!-- SAF-01 -->
 - [ ] Dry grass, leaves or wood within 5 ft (1.5 m) of the house? Clear them. The lawn itself is dry: nobody sleeps here.* <!-- SAF-31, SAF-10 -->
 - [ ] Waste tank below 80%? Drinking tank above one third? <!-- controls -->
 
@@ -23,7 +23,7 @@
 - [ ] Dosing machine: light on top, page Overview, no puddle. <!-- dosing -->
 - [ ] Water moving in every loop? Leaves can wilt within 1 to 4 hours without it.* <!-- controls -->
 - [ ] Pick, tie, clear dead leaves. Wash your hands first. <!-- NO RULE -->
-- [ ] **Do not eat sprouts yet:** five clean laboratory tests in a row come first, again for each new lot of seed. **Sprouts and shoots: always cooked, also then. Everything else from a loop: cooked until that loop has three clean monthly water tests in a row;** raw lettuce also needs a clean test of a head.* Never eat potato or tomato **plants.** <!-- SAF-19 -->
+- [ ] **Sprouts are forbidden for now:** five clean laboratory tests in a row come first, again for each new lot of seed. **Sprouts and shoots: always cooked, also then. Everything else from a loop: cooked until that loop has three clean monthly water tests in a row;** raw lettuce also needs a clean test of a head.* Potato and tomato **plants** are poisonous. <!-- SAF-19 -->
 
 - [ ] Any tap or shower unused for 3 days: run 2 L (½ gal) of hot and 1 L of cold water.*† <!-- SAF-12, water, M-49 -->
 
@@ -34,8 +34,8 @@
 - [ ] **Cooking: both climate units off,** then on again. Under 23 °F (-5 °C) outside 15 minutes at most, lid on.* <!-- climate, SAF-25 -->
 - [ ] **Both alarm boxes (planned), at the pillow and by the front door, show green. Else nobody sleeps here.*** <!-- climate, SAF-41 -->
 - [ ] Nobody sits under a climate unit or within 5 ft (1.5 m) in its air stream.* <!-- SAF-25, climate -->
-- [ ] The bed door stays open all night, never shut by hand. **Bed fan dead: nobody sleeps in that bed.*** <!-- SAF-14, windows -->
+- [ ] The bed door stays open all night; shutting it by hand is forbidden. **Bed fan dead: nobody sleeps in that bed.*** <!-- SAF-14, windows -->
 - [ ] Wipe up any wet floor, and find out why. <!-- NO RULE -->
 
 ---
-\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-45, M-48, M-49 and M-53 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-45, M-48, M-49 and M-53 in the [list](../../interfaces/mismatches.md).

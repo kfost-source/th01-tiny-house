@@ -4,7 +4,7 @@
 
 **The starting figure was too low.** The yearly balance counted about 7 kWh a day before heating, cooling, drying and frost. The load list, added up line by line, gives 10.2. Electrical's first check agrees with the load list (about 9.8) and is redoing its table. This report uses the load list.
 
-All watts of today's design are ASSUMED unless said. Savings are CALCULATED from data sheets. Nothing was measured or bought.
+All watts of today's design are ASSUMED unless said. Savings are CALCULATED from data sheets. Everything is still to be measured and bought.
 
 ## What to change
 
@@ -23,11 +23,11 @@ kWh a day taken from the battery. Tables: [`daily.md`](../../electronics/daily-p
 
 The order is by price. By weight the refrigerator, inverter and contactors come first, then dish and valves; the cooker comes last. **The valves save the most.** Refrigerator and exchanger are worth it because both must be bought anyway: the planned ones are sold out or no longer made.
 
-**Another 0.8 is no saving, only a better guess:** the dish draws about 25 W, not 42 (0.45), and cooking for two takes about 0.9 kWh, not 1.2 (0.32).
+**Another 0.8 is no saving, only a better guess:** the dish draws about 25 W instead of 42 (0.45), and cooking for two takes about 0.9 kWh instead of 1.2 (0.32).
 
 ## Does it close?
 
-kWh a day, average over the year. Heating, cooling and roof are electrical's figures, SIMULATED, not reviewed. 4% is lost in and out of the battery.
+kWh a day, average over the year. Heating, cooling and roof are electrical's figures, SIMULATED, review still due. 4% is lost in and out of the battery.
 
 | City | Roof | Load list today | With better guesses | After changes 1 to 7 | Short |
 | --- | --- | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ kWh a day, average over the year. Heating, cooling and roof are electrical's fig
 
 ### Water valves held open: 28 W
 
-Four valves shut by themselves when power fails, so something must hold them open: the main valve at the tank, a quick house valve and two hot valves. Today: a [Belimo LF24](https://content.greenheck.com/public/DAMProd/Original/10002/LF_Actuators.pdf) spring motor (2.5 W holding), a 9 W solenoid and two hot ones of about 8 W, not measured.
+Four valves shut by themselves when power fails, so something must hold them open: the main valve at the tank, a quick house valve and two hot valves. Today: a [Belimo LF24](https://content.greenheck.com/public/DAMProd/Original/10002/LF_Actuators.pdf) spring motor (2.5 W holding), a 9 W solenoid and two hot ones of about 8 W, still to be measured.
 
 | | Holds at | Shuts | Note |
 | --- | --- | --- | --- |
@@ -70,7 +70,7 @@ Four valves shut by themselves when power fails, so something must hold them ope
 - The two hot valves are of different make, with separate modules.
 - The coil is the valve maker's own, or tested hot, cold, at low voltage and shaken. Dropping shut on a bump is safe.
 - **The Bürkert 6281 is only a candidate, for the house valve alone.** The hot valves must open and shut with no pressure across them, which this kind cannot. For them a direct type with a low holding coil must still be found, so about half of this saving is not backed by a product yet.
-- Drinking-water approval for the US was not found for it.
+- Drinking-water approval for the US is still to be found for it.
 
 ### Cooking: 1.2 kWh
 
@@ -108,7 +108,7 @@ The idle loss is real, but less than expected: half of it at most can go. The re
 
 **Conditions for switching B off:**
 
-- It must be on for the hob, cooker, hood, dryer and second climate unit, and whenever a post or the truck charges the house through it. Whether a switched-off unit still charges was not found in the manual.
+- It must be on for the hob, cooker, hood, dryer and second climate unit, and whenever a post or the truck charges the house through it. Whether a switched-off unit still charges is still to be found in the manual.
 - The relay sits in series with the red switch and the smoke stop, so it can only switch off. A hand switch wakes B without any computer, because B is the spare for A.
 - No alarm may hang on 120 V, neither on B nor on A. The smoke relay S-02 needs 120 V; the plan already asks for a 12 or 24 V one instead.
 

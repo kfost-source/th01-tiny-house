@@ -12,10 +12,10 @@ Confirmed by the owner on 2026-12-25 ([DEC-051](../decisions/DEC-051.md)).
 
 **In plain words:** you may build, change and sell the house. Whoever passes on a changed version shares the changes under the same license. Texts and pictures need credit. **Everything comes without any warranty. It is a concept: do not build, live in or tow it.**
 
-**Which one counts for a file?** The line in the file itself. If it has none, the list in [REUSE.toml](../REUSE.toml). The kind of file decides, not the folder. `python tools/license_check.py` compares the programs with this table; `--fix` corrects them.
+**Which one counts for a file?** The line in the file itself. If it has none, the list in [REUSE.toml](../REUSE.toml). The kind of file decides, whatever its folder. `python tools/license_check.py` compares the programs with this table; `--fix` corrects them.
 
 Programs that use Blender's own module must always stay available under the GPL. That is so here: they are free under either license.
 
 Copyright 2026 kfost-source and the TH-01 contributors. Source: <https://github.com/kfost-source/th01-tiny-house>. Much of the work was made with an AI program, so parts may have no copyright at all. We claim no more than the law gives.
 
-**Why the Onshape copy will have other terms** (from version 1.0.0 on): [NOTICE.md](../NOTICE.md). Material of others is in [THIRD-PARTY.md](../THIRD-PARTY.md). These licenses do not cover it. Why it is so: [report](../reports/gate-4/release-licenses.md).
+**Why the Onshape copy will have other terms** (from version 1.0.0 on): [NOTICE.md](../NOTICE.md). Material of others is in [THIRD-PARTY.md](../THIRD-PARTY.md). These licenses leave it out. Why it is so: [report](../reports/gate-4/release-licenses.md).

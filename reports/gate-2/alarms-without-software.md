@@ -1,6 +1,6 @@
 # Alarms and water stops that work without software
 
-**Each line below works by a plain contact, with the home server and all controllers dead.** Climate and water only; smoke, fire and battery belong to others. Not built, no products chosen.
+**Each line below works by a plain contact, with the home server and all controllers dead.** Climate and water only; smoke, fire and battery belong to others. Still to be built, no products chosen.
 
 **Checked by a second thread, 2026-12-25. Biggest mistake: every alarm hung on one box with one battery and one sounder at the pillow.** One dead box silenced all nine, its fault lamp woke nobody, and people in the rooms or behind a shut door heard nothing. SYS-006 allows no single fault to do that. Corrected below, with eight smaller ones. A separate reader then checked the corrected page; their findings are worked in.
 
@@ -24,7 +24,7 @@
 
 | What | Level | What it does by itself | What people do |
 | --- | --- | --- | --- |
-| No fresh air | Airflow contact open for **2 minutes**, at the bed fan **or** at both fresh-air fans | Wakes | Cause not known: out |
+| No fresh air | Airflow contact open for **2 minutes**, at the bed fan **or** at both fresh-air fans | Wakes | Cause still unknown: out |
 | Carbon dioxide | **2,000 ppm** (the controls still say 2,500; the rule says 2,000) | Wakes | No other alarm: open the window and the bed door. **With any other alarm: out** |
 | Carbon monoxide | As the listed alarm is made | **All fans off, climate units off** | Out, at once. **Nobody goes back on a reading of their own.** The fire service or a technician clears the house: the fans are off, and a battery fire may be the source |
 | Refrigerant that burns, warning | 3% | **Wakes.** Both compressors off, gas fans at the units stay on, hob and dosing machine dead | **Out as well.** A slow leak of the whole charge never passes 10%. No switch, no flame. Nobody sleeps there until a technician has repaired it; without the units there is no heat either |
@@ -61,10 +61,10 @@
 - **4 L by hand without power** come from a carried 15 L canister that stays full while somebody lives aboard (plumbing, 2026-12-25). No tap at the tank: it would be one more opening below the water, above the battery. SYS-006 still says "from the tank"; its wording has to follow.
 - **Climate units' water:** a float in the drain pan stops cooling, not the fan.
 
-SYS-009 asks for a stop within 60 seconds of a leak of 0.5 L a minute. The timer does not do that; only a tape under the leak does. **Behind walls it is not met.**
+SYS-009 asks for a stop within 60 seconds of a leak of 0.5 L a minute. The timer does not do that; only a tape under the leak does. **Behind walls it is unmet.**
 
 Weight: inside the 5.0 kg for leak sensors and pans in `water/parts.yaml`; the inlet valve adds about 0.5 kg, the second box about 1 kg (both ASSUMED).
 
 ## Every year
 
-Wet each tape and unplug it once, lift each float, press each alarm, blow into both carbon dioxide sensors, block the bed fan and then the fresh-air fans for 2 minutes. **Take the power and the battery from one box: the other must chirp.** An alarm not tried for a year counts as dead.
+Wet each tape and unplug it once, lift each float, press each alarm, blow into both carbon dioxide sensors, block the bed fan and then the fresh-air fans for 2 minutes. **Take the power and the battery from one box: the other must chirp.** An alarm still to be tried for a year counts as dead.

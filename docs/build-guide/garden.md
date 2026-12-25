@@ -1,6 +1,6 @@
 # 7. Garden module
 
->!! **DO NOT BUILD FROM THIS.** This house exists only on paper. No drawing is released, no licensed person has read it, and nothing here has been built or tested.
+>!! **DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** This house exists only on paper. Released drawings, a reading by licensed people, building and testing are all still to come.
 
 **You can build this without the house.** It is made and run on a wet bench first. In a room of your own you need a drain, fresh air and a safe outlet circuit.
 
@@ -102,7 +102,7 @@
 5. Leave the slot of the garden front open for good, and fit the garden's fan, 30 L/s, high at the entrance end, with its gas-tight flap. Try both.
 6. Repeat the 48-hour leak test. Pumps and lamps run only from the temporary supply of step E8, through its ground-fault breaker.
 
->! **NOT DRAWN YET:** The rear post of the garden front stands under the skylight's hole: what holds it there is not calculated. Film frames are a study's idea.
+>! **STILL TO BE DRAWN:** The rear post of the garden front stands under the skylight's hole: what holds it there is still to be calculated. Film frames are a study's idea.
 
 **Hold point:** Fixings, leaks, openings. **Limit:** Two fixings an item. No drop. Slot clear with grown plants, flap tight. (Source: SAF-08, SAF-25)
 
@@ -117,7 +117,7 @@
 * [Seeds, seedlings and plant labels]{Qty: Some}
 * [Common hand tools]{Qty: 1, Cat: tool}
 
-1. Sow in turns by the calendar, not all at once.
+1. Sow in turns by the calendar.
 2. Hang the *do not eat* labels.
 3. Eat no sprouts before five batches in a row have passed the laboratory.
 

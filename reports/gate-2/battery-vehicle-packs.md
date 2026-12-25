@@ -7,9 +7,9 @@
 ## Answer
 
 - **No pack found meets the whole list.** None names salt spray as allowed, and no published fire test with gas amounts was found for any vehicle or marine pack.
-- **Closest on paper: MG RS230 Marine,** 11.8 kWh, 95 kg, iron phosphate. Its maker names three things we look for: a stop of spreading between cells, a connection to lead the gas away, and Lloyd's type approval of the module. **No test result is published,** two hold 23.6 kWh, not 27, and whether it may stand on end, the only way it fits a notch, was not found. It is a system with tank, controller and steel exhaust, not two bare packs.
+- **Closest on paper: MG RS230 Marine,** 11.8 kWh, 95 kg, iron phosphate. Its maker names three things we look for: a stop of spreading between cells, a connection to lead the gas away, and Lloyd's type approval of the module. **No test result is published,** two hold 23.6 kWh instead of 27, and whether it may stand on end, the only way it fits a notch, is still to be found. It is a system with tank, controller and steel exhaust, not two bare packs.
 - **Two notches are too heavy with every product:** about 560 to 633 kg with everything fire and the review ask for. Discover and Victron put the house over 5,670 kg. MG is 14 kg under only on paper, without its fluid tank (about 14 kg or more), and about 100 over the 5,557 kg at which our departure check stops the trip.
-- **One notch weighs about 290 to 330 kg (give or take 15),** close to the battery in the trailer's limit case (316). Its hitch share and sideways balance are not counted, and it is half the energy: the owner's choice. The side of a fire is then known beforehand and one unit fewer can fail. **But the other side is not clean: with wind from the rear or on a calm night both sides get the gas.**
+- **One notch weighs about 290 to 330 kg (give or take 15),** close to the battery in the trailer's limit case (316). Its hitch share and sideways balance are left out of the count, and it is half the energy: the owner's choice. The side of a fire is then known beforehand and one unit fewer can fail. **But the other side is not clean: with wind from the rear or on a calm night both sides get the gas.**
 
 ## The candidates
 
@@ -25,7 +25,7 @@
 | Fire test with gas amounts | **None found** | None for the pack | None found | None found | **Yes,** house version |
 | Vehicle or marine words | **Lloyd's approval of the module; the safety page ties it to MG's high-voltage controller, so it may not hold at 48 V.** Maker names vehicles, ships, off-grid | Brackets for vehicles | **UL 2271 and ECE R100;** carts, robots, work platforms | Boats | RVs, trailers as places |
 | Splash | IP65 | IP65, no heavy rain | IP67 plugged; manual: keep from rain when stored | IP67 | IP65 |
-| Salt | not found | not found | not found | not found on the page | **ruled out** |
+| Salt | no statement found | no statement found | no statement found | missing from the page | **ruled out** |
 | **May discharge in frost** | **Yes, to -20 °C; no heater listed** | Heater by default runs only from a charger; lowest temperature unclear in the text | Yes, to -20 °C, lower with its heater | to -10 °C | to -25 °C; heater takes battery power above half charge |
 | May charge from | 0 °C | 0 °C, own heater | 0 °C, -35 with heater | 0 °C | 4 °C, own heater |
 
@@ -35,7 +35,7 @@ Sources: MG [data sheet](https://downloads.mgenergysystems.eu/api/v1/resources/2
 
 **About the two with nickel cells:** they are light and Inventus names a stop of spreading. **But if that stop fails, such cells burn much more fiercely than iron phosphate** (general knowledge, not from these papers). Without a published result we do not propose them.
 
-**MG's stop is a separate part.** By the [manual for its older RS models](https://www.master-instruments.com.au/files/battery_information/rs_manual_en_2_8_0_0.pdf) (read by the reviewer; 2020, not the RS230): a tank under 2 to 3 bar floods the pack by itself, at least 12 L, one per string is mandatory. After it has worked once, other packs on it are unprotected. Only ethylene glycol coolant, which is poisonous; mind garden and drinking water. Exhaust pipe at least 80 mm, steel. **Tank and fluid are not in our weights.** What happens without them, and whether the RS230 has the same rules, was not found.
+**MG's stop is a separate part.** By the [manual for its older RS models](https://www.master-instruments.com.au/files/battery_information/rs_manual_en_2_8_0_0.pdf) (read by the reviewer; 2020, not the RS230): a tank under 2 to 3 bar floods the pack by itself, at least 12 L, one per string is mandatory. After it has worked once, other packs on it are unprotected. Only ethylene glycol coolant, which is poisonous; mind garden and drinking water. Exhaust pipe at least 80 mm, steel. **Tank and fluid are not in our weights.** What happens without them, and whether the RS230 has the same rules, is still to be found.
 
 ## Does it fit a notch 0.69 m long and 0.37 deep?
 
@@ -81,4 +81,4 @@ Fire wall 41 mm on three sides, steel plate at the wheel, 50 mm of air behind th
 
 ## Checks
 
-`tests/test_battery_wall_units.py`. The sums follow a separate review of the earlier notch count, eight findings; this page had its own review, seven findings, worked in; the corrections were not reviewed again. Prices are shop or list prices without freight and tax.
+`tests/test_battery_wall_units.py`. The sums follow a separate review of the earlier notch count, eight findings; this page had its own review, seven findings, worked in; the corrections still need a second review. Prices are shop or list prices without freight and tax.

@@ -1,6 +1,6 @@
 # Where the air for the kitchen hood comes in
 
-> **Flow lowered to 75 L/s (2026-12-25).** California asks [160 cfm, 75 L/s, or 65% capture](https://www.energy.ca.gov/filebrowser/download/8693?fid=8693) over an electric hob in homes under 750 sq ft. 47 L/s only for simmering with the lid on. Our 70% of steam caught must still be tested. At 75 L/s the 250 mm opening gives 7 Pa, the 200 mm one 17; heat lost at -10 °C is 2.7 kW, at 47 L/s 1.7. **The window study's flap of 500 x 200 mm is better: opened to 260 cm² of effective area or more it stays under the old limit of 5 Pa, so that limit stays and 12 Pa is withdrawn.** **The figures below are for 95 L/s.** Checked by a separate reviewer, whose findings are in; the lower flow was not checked.
+> **Flow lowered to 75 L/s (2026-12-25).** California asks [160 cfm, 75 L/s, or 65% capture](https://www.energy.ca.gov/filebrowser/download/8693?fid=8693) over an electric hob in homes under 750 sq ft. 47 L/s only for simmering with the lid on. Our 70% of steam caught must still be tested. At 75 L/s the 250 mm opening gives 7 Pa, the 200 mm one 17; heat lost at -10 °C is 2.7 kW, at 47 L/s 1.7. **The window study's flap of 500 x 200 mm is better: opened to 260 cm² of effective area or more it stays under the old limit of 5 Pa, so that limit stays and 12 Pa is withdrawn.** **The figures below are for 95 L/s.** Checked by a separate reviewer, whose findings are in; the lower flow was still to be checked.
 
 **Recommendation: an opening of its own, 250 mm round, with a flap that opens only while the hood runs.** About 1.5 kg (ASSUMED). Without it nobody may cook. CALCULATED, nothing tested, no product chosen.
 
@@ -24,7 +24,7 @@ Sums: speed through the hole times 0.45 for grille and flap. The old limit of 5 
 
 ## Numbers for the drawing
 
-**Place in floor plan 5: far wall over the stairs, x 360 to 860, z 2,075 to 2,295, no duct.** The low front wall would be better, but its duct does not fit under the stairs. 3.0 m from the hood's outlet. What misses: high instead of low, 180 mm to the front door's hole (the plan's rule is 300), 20 mm to the bed's air intake, cold air over the stairs while cooking, and wind along the wall can bring steam back. A reviewer refused x 520 to 1,020; this place came after and is not checked.
+**Place in floor plan 5: far wall over the stairs, x 360 to 860, z 2,075 to 2,295, no duct.** The low front wall would be better, but its duct does not fit under the stairs. 3.0 m from the hood's outlet. What misses: high instead of low, 180 mm to the front door's hole (the plan's rule is 300), 20 mm to the bed's air intake, cold air over the stairs while cooking, and wind along the wall can bring steam back. A reviewer refused x 520 to 1,020; this place came after and is still to be checked.
 
 | Part | Number |
 | --- | --- |
@@ -43,7 +43,7 @@ A truck hitched up stands in front of this opening: no cooking while an engine r
 1. The hood's switch opens the flap. A contact proves it open.
 2. Only then the hood runs. A pressure switch in its duct proves that air moves.
 3. Only then the hob gets power. If the air stops, the hob is off within 10 seconds (ASSUMED).
-4. **The mushroom box must prove that it is 5 Pa below the room, or the hood does not run.** An alarm alone is too weak: 7 to 12 Pa can beat its 5.
+4. **The mushroom box must prove that it is 5 Pa below the room, otherwise the hood stays off.** An alarm alone is too weak: 7 to 12 Pa can beat its 5.
 5. A second contact proves the flap shut again. Stuck open: alarm, and nobody sleeps in frost until it is shut by hand.
 6. Smoke, refrigerant or battery gas: flap shut, hood and hob off. Power lost: the spring shuts the flap.
 

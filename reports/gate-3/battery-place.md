@@ -37,7 +37,7 @@ CALCULATED with layout's `battery_places.py` by the reviewer; the outer rear edg
 
 **How much crash that takes** (`sim/safety/rear_crash.py`, CALCULATED; standing truck and house of 8.7 t, half the work goes into the striker's front, ASSUMED):
 
-- **A guard that just meets the truck trailer rule is used up at 25 km/h (car of 2 t), 20 (pickup, 3.5 t) or 12 km/h (truck, 36 t).** Beyond that nothing is proven.
+- **A guard that just meets the truck trailer rule is used up at 25 km/h (car of 2 t), 20 (pickup, 3.5 t) or 12 km/h (truck, 36 t).** Beyond that everything is still to be proven.
 - **63 mm:** used up at 13 to 27 km/h by a car, 11 to 21 by a pickup. A bump in town reaches the pack.
 - **If** the house's end went on pushing back with 350 kN: 346 mm would last to 62 km/h (car), 50 (pickup), 30 (truck); 1.14 m to 113, 91 and 54. No rule asks for that and no part of ours is designed for it. The rails, hit end-on, might also not crush at all and push straight on. So read these as an order, not as speeds.
 - **Heights fit badly:** the box hangs about 305 to 700 mm above the road, about where car fronts hit.
@@ -57,7 +57,7 @@ No rule found is written for a house battery in a trailer. We borrow:
 1. **A fire barrier under the whole floor above it, aisle and table included:** under 60 °C on top for 30 minutes, no gas inside, tested. Without it this place is not better.
 2. **At least 300 mm from the box to the outer rear edge,** more wished, with nothing hard in it: no hitch, jack, step or climate unit that would be pushed in like a ram.
 3. **A rear guard tied to both rails,** to the figures above, even if the law does not ask. The mass budget of the gooseneck study carried 35 kg for guard and tape; whether today's lists still do must be checked.
-4. **A steel shield between tyres and box,** and wheel or brake heat warning before stops. Weight not known.
+4. **A steel shield between tyres and box,** and wheel or brake heat warning before stops. Weight still unknown.
 5. **A closed box between the rails, fastened to them and not to the floor.** Our wish (ASSUMED, no rule read): it holds 20 g along the road, 62 kN for 316 kg, and also loads sideways, upward and in a roll-over, which are not set yet. Beside the box there is only about 0.5 m and no guard.
 6. **Fuses inside the box at the packs,** cables leaving to the front, and the red switch reachable with the rear crushed.
 7. **No diesel, heater or gas in the same bay.**
@@ -70,6 +70,6 @@ No rule found is written for a house battery in a trailer. We borrow:
 
 Beside the door is acceptable to us only with a tested fire box, a vent on the far side, and a second full way out in the living part that does not pass it. None of the three exists.
 
-## Not known
+## Still unknown
 
-Side crashes and a roll-over were not looked at. Flooding, theft and what helpers would meet were not studied. The stiffness of the house's end is a guess that decides all speeds. Rules were read through a page reader that summarises, partly from stored copies. A crash engineer and a fire engineer must judge. Checked once by a separate reviewer, 6 findings, acted on; the corrections were not reviewed again.
+Side crashes and a roll-over are still to be looked at. Flooding, theft and what helpers would meet are still to be studied. The stiffness of the house's end is a guess that decides all speeds. Rules were read through a page reader that summarises, partly from stored copies. A crash engineer and a fire engineer must judge. Checked once by a separate reviewer, 6 findings, acted on; the corrections still need a second review.

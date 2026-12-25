@@ -1,6 +1,6 @@
 # 8. Dosing bay module
 
->!! **DO NOT BUILD FROM THIS.** This house exists only on paper. No drawing is released, no licensed person has read it, and nothing here has been built or tested.
+>!! **DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** This house exists only on paper. Released drawings, a reading by licensed people, building and testing are all still to come.
 
 **You can build this without the house.** The Nutrient Dosing Machine is its own project and is used unchanged. This page covers the bay around it.
 
@@ -17,8 +17,8 @@
 * [Nutrient Dosing Machine, version 3.11]{Qty: 1}
 * [Common hand tools]{Qty: 1, Cat: tool}
 
-1. Build or buy one from [its own project](https://github.com/kfost-source/nutrient-dosing-machine). Its hours are not counted here, only its price.
-2. It is a design on paper too: nobody has built one yet.
+1. Build or buy one from [its own project](https://github.com/kfost-source/nutrient-dosing-machine). Only its price is counted here, its hours are left out.
+2. It is a design on paper too, the first one is still to be built.
 3. Pass its own bench tests before it comes near this house.
 
 **Hold point:** The machine's own test list. **Limit:** All of its bench tests passed, with water. (Source: ICD-01)
@@ -39,10 +39,10 @@
 1. Build the side walls, the locked door and the vent to outdoors.
 2. The machine stands at x 3,206 to 4,203 mm; screen, stop and main switch are on its rear end and stay in reach. The can for rejected batches gets a drawer under it, x 3,640 to 4,165, that slides out to the walkway.
 3. Set the tray, then roll the machine in over the ramp.
-4. Bolt the road mounts. **The machine has no mounting points yet,** so this step cannot be finished today.
+4. Bolt the road mounts. **The machine still lacks mounting points,** so finishing this step has to wait.
 5. Roll it out again once, to prove that it can leave.
 
->! **NOT DRAWN YET:** The machine's mounting points for the road.
+>! **STILL TO BE DRAWN:** The machine's mounting points for the road.
 
 **Hold point:** Tray, distance and way out. **Limit:** Tray holds 110% of the largest bottle. 0.5 m or more from the power bay. The machine passes with 10 mm each side. (Source: SAF-15, SAF-39)
 
@@ -61,8 +61,8 @@
 * [24 V bench supply with current limit]{Qty: 1, Cat: tool}
 * [Laptop with the project's test programs]{Qty: 1, Cat: tool}
 
-1. Fill the machine through an open drop, never through a joined pipe.
-2. Connect the outlets to the three loops and the drain hose to the can under the machine, **never to a tank**.
+1. Fill the machine through an open drop only; a joined pipe is forbidden.
+2. Connect the outlets to the three loops and the drain hose to the can under the machine, **a tank is forbidden for it**.
 3. Fit the small unit between the level sensors and the unchanged machine.
 
 **Hold point:** Dye test. **Limit:** Dye at ten times strength, pressure lost: none at any tap after 24 h. (Source: SAF-11, ICD-02)
@@ -81,13 +81,13 @@
 1. Its place by floor plan 5: in front of the garden glass, 27 kg when full, empty on the road.
 2. Its place by floor plan 5 is in front of the garden's glass. Hang the rinse that works without power, about 27 kg full, on two fixings, with the raised grate below it. It gets its own clean water and joins no pipe of the house.
 3. Fill it. Water of 16 to 38 °C, changed as its maker asks.
-4. Start it with one hand and let it run for 15 minutes with all power off. The water goes into its own catch of 25 L or more, never into a dirty tank.
+4. Start it with one hand and let it run for 15 minutes with all power off. The water goes into its own catch of 25 L or more, the dirty tanks are forbidden for it.
 5. Walk to it from the machine with eyes shut.
 6. For every drive: acid locked away first, then empty the rinse. At the new place fill and try it first, then open the acid.
 
->! **NOT DRAWN YET:** Its fixing. No product chosen.
+>! **STILL TO BE DRAWN:** Its fixing. No product chosen.
 
->i **Open: how it hangs there and whether the way to it is free;** floor plan 5 gives only the place. Until this step has passed, **no acid container is opened or brought aboard.** The bottle station of under 1 L does not count.
+>i **Open: how it hangs there and whether the way to it is free;** floor plan 5 gives only the place. Until this step has passed, **no acid container is opened or brought aboard.** The bottle station of under 1 L is too small to count.
 
 **Hold point:** The rinse itself, with water, no power. **Limit:** 15 minutes at 1.5 L/min or more, both eyes, hands free after one movement; reached from the machine in 10 s with eyes shut (ASSUMED); nothing in the way. (Source: SAF-15, M-55, PT-09)
 

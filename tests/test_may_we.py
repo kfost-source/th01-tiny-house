@@ -26,7 +26,7 @@ without = lambda d, k: {x: y for x, y in d.items() if x != k}
 def test_limits_follow_the_handbook(tmp_path):
     b = tmp_path / "h"; shutil.copytree(ROOT / "handbook", b); f = b / "cards/10-sway-or-burst-tyre.md"; t = f.read_text(encoding="utf-8"); g = R.read(b); old = f"{g['wind'][0]['upto']:.0f} mph"
     f.write_text(re.sub(rf"Up to {old} \(\d+ m/s\)", "Up to 11 mph (5 m/s)", t, count=1), encoding="utf-8"); assert R.read(b)["wind"][0]["upto"] == 11
-    for a, z in ((f"Up to {old} (", "Up to twenty mph ("), ("**Do not set off**", "Better not"), (f"Up to {old} (", "Up to 60 mph (")): f.write_text(t.replace(a, z, 1), encoding="utf-8"); pytest.raises(ValueError, R.read, b)
+    for a, z in ((f"Up to {old} (", "Up to twenty mph ("), ("**Stay parked**", "Better not"), (f"Up to {old} (", "Up to 60 mph (")): f.write_text(t.replace(a, z, 1), encoding="utf-8"); pytest.raises(ValueError, R.read, b)
     f.write_text(t, encoding="utf-8"); c = b / "cards/4-heating-lost.md"; u = c.read_text(encoding="utf-8"); c.write_text(u.replace("forecast low is under 50 °F (10 °C)", "forecast low is under 41 °F (5 °C)"), encoding="utf-8"); assert R.read(b)["battery_c"] == 5
     for a, z in (("50 °F (10 °C)", "59 °F (10 °C)"), (both := f"({L['both_c']:g} °C)", "(-7,5 °C)"), (f"{L['both_c'] * 1.8 + 32:g} °F {both}", "-149 °F (-101 °C)")): assert a in u; c.write_text(u.replace(a, z), encoding="utf-8"); pytest.raises(ValueError, lambda: limits.fits({**R.read(b), "tanks_l": L["tanks_l"]}))
     c.write_text(u.replace("None is designed yet", "It hangs at the bed"), encoding="utf-8"); pytest.raises(ValueError, R.read, b)      # a rule that is settled now needs a person, not a guess
@@ -135,12 +135,12 @@ def test_ice_is_no_matter_of_speed(): assert tow(a={"t_ice": "OFF", "t_dry": "OF
 CARD8 = """| Forecast gusts: sleep here only up to | Ground wet or unknown | Ground firm and dry |
 | --- | --- | --- |
 | **Six straps set*** | 25 mph (11 m/s) | 29 mph (13 m/s) |
-| **No straps, or not sure** | 7 mph (3 m/s) | 13 mph (6 m/s) |
+| **No straps, or unsure** | 7 mph (3 m/s) | 13 mph (6 m/s) |
 
-| Gust measured at the house | Leave now, awake or not |
+| Gust measured at the house | Leave now, awake or asleep |
 | --- | --- |
 | Six straps set | 34 mph (15 m/s) |
-| No straps, or not sure | 18 mph (8 m/s) |
+| No straps, or unsure | 18 mph (8 m/s) |
 
 **Everybody is out before a real gust of 40 mph (18 m/s).***
 """

@@ -17,7 +17,7 @@ REQ, VT, IT, DEC, HZ = r"\b(?:SYS-\d{3}|(?:SAF|LEG)-\d\d)\b", r"\bVT-\d\d\b", r"
 FAMILY = r"\b(SYS|SAF|LEG|VT|IT|PT|DEC|HZ)-(\d+)\b"
 DIGITS = dict(SYS=3, DEC=3)  # all others have two
 SHORT = r"\b(?:SYS|SAF|LEG|VT|IT|PT|HZ)-\d+\s*(?:,|;|/|to|and)\s*\d{2,3}\b(?!\s*%)"  # "SAF-37, 38": the 38 would be lost
-STATES = ("misses", "part", "part, already misses", "not started", "passed")
+STATES = ("misses", "part", "part, already misses", "still to be started", "passed")
 SYSTEM_HARM = {"SYS-006": 5, "SYS-007": 5, "SYS-008": 4, "SYS-009": 4, "SYS-011": 5}  # as in interfaces/coverage.py
 OVERVIEW = {"closing.md", "combined.md", "failure-analysis.md", "virtual-tests.md", "physical-tests.md", "clean-rebuild.md", "concept-0.1-gaps.md", "which-tests-can-run.md", "before-people.md"}  # name many rules, design none
 MAY_BE_READ = {"LEG-02": {"virtual"}, "LEG-03": {"virtual"}, "SYS-012": {"virtual", "real"}}  # only these may do without a numbered test; anybody who adds one has to change this line in sight of the reviewer
@@ -149,7 +149,7 @@ def page(d):
             design = [f"[{v}](../decisions/{v}.md)" if v in d["dec"] else f"{v} (not here yet)" for v in x["dec"]] + [up(f) for f in x["study"]]
             design += [up(f) + " (by coverage)" for f in x["other"]]
             cell = ("**nothing designed**; " if design and i in gaps["design"] else "") + (", ".join(design) or none) + (f"; steps {', '.join(x['step'])}" if x["step"] else "")
-            tests = ", ".join([f"{v} ({d['vt'].get(v, ('', '?'))[1]})" for v in x["vt"]] + [f"also {v} ({d['vt'][v][1]})" for v in x["also"]] + [f"{t} ({'run in part' if t in d['run'] else 'not run'})" for t in x["it"]]) or none
+            tests = ", ".join([f"{v} ({d['vt'].get(v, ('', '?'))[1]})" for v in x["vt"]] + [f"also {v} ({d['vt'][v][1]})" for v in x["also"]] + [f"{t} ({'run in part' if t in d['run'] else 'still to be run'})" for t in x["it"]]) or none
             tests += f"; plan checks {x['depth']}" if x["it"] and x["depth"] else ""; hazards = ", ".join(x["hz"] + ([f"failures: {', '.join(x['fm'])}"] if x["fm"] else [])) or "–"
             out.append(f"| **{i}** {x['title']} | {x['standing']} | {cell} | {tests} | {', '.join(x['pt']) or none} | {hazards} | {x['owner']} |")
         out.append("")

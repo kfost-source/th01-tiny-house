@@ -21,7 +21,7 @@ Places by the cooling study, 2026-12-25, layout's millimetres: x from the inside
 | B. Under table and seat, duct through the rail | Under the floor | 2.0 to 3.9 bar | Rear window lost | **No** |
 | **C. Under the garden,** x 1,050 to 2,618, y 350 to 897, bottom opens | Under the floor, nobody sits there | 3.1 to 4.9 bar if the packs lie over the opening | Flame spreads under the house; front door 1.25 m away on the other side | **Second for study. Unproven.** With a duct: no |
 | D. Outside on the rear wall | Best: outdoors | As A | Rear window lost | **No:** first thing hit in a crash |
-| E. Under the neck | Bed above | not looked at | Bed windows above it | **No** |
+| E. Under the neck | Bed above | still to be looked at | Bed windows above it | **No** |
 | F. Rolls out, stands 3 m away when parked | Best when out | Best when out | None lost when out | **Not alone:** 340 kg on grass, and under the floor on the road, on arrival and in rain |
 
 Whether A is better than C is a judgement, not a result. **The rule against rooms people live in stands** (makers and codes in the barrier study). A locker that opens only outdoors is our reading of "outside", not theirs.
@@ -92,4 +92,4 @@ CALCULATED: 33 L/s of cold gas from one cell at its worst (scaled from a 280 Ah 
 
 **Until then: no box under a seat, and nobody sleeps in the house with packs in or under it.**
 
-**Checked** by a separate reviewer: 13 findings, acted on. The first version had missed that the packs block the panel, that diesel cans hang in front of it, and had called tests a proof that do not compare. The corrections were not reviewed again.
+**Checked** by a separate reviewer: 13 findings, acted on. The first version had missed that the packs block the panel, that diesel cans hang in front of it, and had called tests a proof that do not compare. The corrections still need a second review.

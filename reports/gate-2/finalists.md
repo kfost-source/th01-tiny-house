@@ -2,7 +2,7 @@
 
 **Question:** which trailer makes the better home for two, if both are planned with the same care?
 **Better to live in: the bumper-pull.** It has a fixed table, a bed without stairs, 0.9 m³ more storage and more standing room. The shorter gooseneck gives the longer view, the garden in sight from the table, and 3 m less behind the truck.
-**What speaks against it is length and care when loading:** about 10.6 m behind the truck against 7.6 m, and heavy belongings must stay away from its front wall. Fire is no clear winner. The battery box can leave the front door in both houses, says the towing work; it is not drawn there yet.
+**What speaks against it is length and care when loading:** about 10.6 m behind the truck against 7.6 m, and heavy belongings must stay away from its front wall. Fire is no clear winner. The battery box can leave the front door in both houses, says the towing work; it is still to be drawn there.
 
 Places and sizes are ASSUMED. Weights, gaps, ways and balance are CALCULATED by `interior/short/plan.py`, `bumper.py`, `finalists.py` and `battery_places.py`. Daylight is SIMULATED. Pictures are illustrations. Nothing here has been built or tried. A separate reviewer found 12 faults in the first version; they are worked in here.
 
@@ -18,14 +18,14 @@ Places and sizes are ASSUMED. Weights, gaps, ways and balance are CALCULATED by 
 
 | | Shorter gooseneck | Bumper-pull | Better |
 | --- | --- | --- | --- |
-| **Weight, likely,** from the weight study, a working figure not reviewed | 5,458 kg (12,033 lb), 3.7% under the limit | 5,352 kg (11,799 lb), 5.6% under | Bumper-pull |
+| **Weight, likely,** from the weight study, a working figure still to be reviewed | 5,458 kg (12,033 lb), 3.7% under the limit | 5,352 kg (11,799 lb), 5.6% under | Bumper-pull |
 | **Weight, middle of its draws,** which that study says to judge by | 5,586 kg, 1.5% under | 5,474 kg, 3.5% under | Bumper-pull |
 | Our rule of 10% spare | under 1% chance | 1% chance | **Neither meets it** |
 | **Total length, coupler to rearmost light** | about 7.6 m with the rear guard; the climate unit at the rear needs 7.8 m | **about 10.6 m** with the rear guard (10.3 m from the ball to the rear wall). The project's old limit of 8.6 m still stands in its numbers | Gooseneck |
 | Floor, with the bed space | 15.3 m², of which 10.0 has standing height | 16.6 m², all with standing height | Bumper-pull |
 | Table | 626 x 620 mm, put up for each meal with a seat and a stool, about 2 minutes (ASSUMED). While it is up, 346 mm stays free beside it | 820 x 746 mm, fixed, two benches | Bumper-pull |
 | View from the table | 7.0 m, with the garden | 3.1 m, garden not in sight | Gooseneck |
-| Bed | 1.38 m ceiling, up five steps. Two windows. One outdoor climate unit about 1.7 m from the pillow | full height, 580 mm way beside it. Two windows. **Both outdoor units on the wall behind the pillows, 0.54 m away: noise not calculated** | Bumper-pull |
+| Bed | 1.38 m ceiling, up five steps. Two windows. One outdoor climate unit about 1.7 m from the pillow | full height, 580 mm way beside it. Two windows. **Both outdoor units on the wall behind the pillows, 0.54 m away: noise still to be calculated** | Bumper-pull |
 | Storage, counted the same way | 1.3 m³ | 2.2 m³ | Bumper-pull |
 | Two people passing | 760 mm or more on 1.4 of 2.6 m of aisle | on 2.5 of 3.6 m. 594 mm past the bath, 6 under our rule | About equal |
 | Daytime hours well lit, two cities, three directions | 86 to 92% | 87 to 92% | Equal |
@@ -66,8 +66,8 @@ Seconds after the alarm, middle case, from `reports/gate-3/fire-options.md` (CAL
 | On the way out | Slide by hand, the same from both sides. Nothing swings over the stairs | Push |
 
 - **Getting the bumper-pull's passage to 600:** the bath cannot give the space, because the toilet has exactly the 381 mm asked on each side. **Letting the leaf 40 mm into the outside wall fits and, with the bath's wall 24 instead of 30 mm thick, gives 600.** The outside wall is then 97 instead of 137 mm thick over about 1.2 m². The shell work must say if strength and warmth allow it.
-- At 554 mm two people leave one after the other, a broad person sideways. **Assume that carrying somebody does not work there.** The gooseneck's stairs are 508 mm wide, so they are no better. Not tried.
-- Not shown yet: that one hand opens either door with 22 N or less.
+- At 554 mm two people leave one after the other, a broad person sideways. **Assume that carrying somebody does not work there.** The gooseneck's stairs are 508 mm wide, so they are no better. Still to be tried.
+- Still to be shown: that one hand opens either door with 22 N or less.
 - Both: no socket or charger at the bed. Phones charge at the entrance, beside the breaker panel, in view of an alarm. Slow-burning bedding. Five linked smoke alarms, one over the bed. A gas detector at the battery box.
 
 ### The battery box beside the front door: how it was before the sway answer
@@ -86,7 +86,7 @@ Seconds after the alarm, middle case, from `reports/gate-3/fire-options.md` (CAL
 
 ### The answer: the battery behind the wheels
 
-The trailer work says its frame carries the same box there on both trailers (SIMULATED, not reviewed). The safety work finds it better for people in both houses, with conditions. **Both trailers pass every sway case with it there** (SIMULATED by the sway work). Our drawings still show the old place. What it does to the house, CALCULATED from the drawn boxes:
+The trailer work says its frame carries the same box there on both trailers (SIMULATED, review still due). The safety work finds it better for people in both houses, with conditions. **Both trailers pass every sway case with it there** (SIMULATED by the sway work). Our drawings still show the old place. What it does to the house, CALCULATED from the drawn boxes:
 
 | | Shorter gooseneck: axles at 5.67 m, box x 3,857 to 4,467 | Bumper-pull: axles at 7.74 m, box x 5,920 to 6,540 |
 | --- | --- | --- |
@@ -98,11 +98,11 @@ The trailer work says its frame carries the same box there on both trailers (SIM
 | **Backup heater and its fuel, which must leave that bay** | **No place found yet.** Ahead of the wheels there is room where the battery is now. But the exhaust must stay 3 m from the bath window, so it needs about 2 m of pipe toward the rear, past the wheels | **No place found yet** that is out of the bay. Behind the box there is room (x 6,660 to 7,310), but it is the same bay. Ahead of the wheels the exhaust pipe is about 2 m, as in the gooseneck |
 | Above it in the house | One diner's seat, the table's end, the way to the rear window | Aisle, dosing machine and sink cupboard. The benches start 0.25 m behind it |
 | A battery fire then takes | The rear window: both diners must leave by the front door, past the kitchen | The rear way out; the front door is free |
-| Water tanks | Waste tank stays ahead of the wheels. The greywater tank over the axles ends 57 mm before the box; whether it clears the moved axle hangers is not checked | Both tanks stay ahead of the wheels |
+| Water tanks | Waste tank stays ahead of the wheels. The greywater tank over the axles ends 57 mm before the box; whether it clears the moved axle hangers is still to be checked | Both tanks stay ahead of the wheels |
 | Vent on the sun side | about 1.6 m in a straight line from the rear window | 3.2 m or more from the bath window |
 
 - **Fire barrier under the whole floor there: no free height in either house.** The box ends where the floor begins, 697 mm above the road, and its underside is at the lowest height allowed. So the barrier must go into the 140 mm of the floor, or the room loses its thickness.
-- **Steel shield behind the tyres:** the box stands 22 mm from the rails' clearance on each side. A thin sheet on the rail fits; not drawn.
+- **Steel shield behind the tyres:** the box stands 22 mm from the rails' clearance on each side. A thin sheet on the rail fits; still to be drawn.
 - **It frees the front door in both. The bumper-pull takes it with fewer new problems:** nobody sits above it and there is 1.2 m of crush space.
 
 ### Where heavy belongings go
@@ -129,7 +129,7 @@ All minutes ASSUMED, except the hour for the ground anchors, which is the shell 
 
 If the panels and the unpacking are done side by side, 20 minutes less.
 
-Packing up is not counted for either. If the bumper-pull needs a hitch with sway bars, its five extra minutes may not be enough.
+Packing up is left out of the count for either. If the bumper-pull needs a hitch with sway bars, its five extra minutes may not be enough.
 
 ## Towing, from the other studies
 
@@ -154,27 +154,27 @@ Packing up is not counted for either. If the bumper-pull needs a hitch with sway
 | Outdoor climate units, 720 x 270 x 495 mm | One under the raised floor, one low at the rear corner on the door side, 370 mm behind the house. **Only 120 mm beside the usable part of the rear window.** The ladder must hang at y 650 to 1,100, which leaves 0.4 m | Both side by side over the tongue, on the wall behind the pillows | Gooseneck: a person climbing down must not step on it. A roof place adds height and blocks panels; a slide-out bracket needs refrigerant pipes that move. Both are worse |
 | Backup heater and exhaust | Rear, exhaust on the sun side, pointing down, **2.6 m from the bath window, 3 m asked.** Round the corner from the rear ladder | Rear, sun side, 3.2 m from the bath window. The rear window does not open | Gooseneck: keep the rear window shut while it runs, yet it is a way out. The garden window does not open in either plan |
 | Diesel cans, only when parked | On a stand over a tray, 1 m or more from every way out, exhaust and vent | The same | **Changed:** the boxes on the wall were 0.86 m (gooseneck) and 0.6 to 0.7 m (bumper-pull) from ways out. A stand must hold in wind and keep strangers off |
-| **1 kW heater inside the bed space** | **Place not found.** The ceiling is 1.38 m high; a person sitting up would have the head 0.2 m or so under a ceiling heater. No wall has 0.9 m free of bedding | **Place found on paper:** ceiling type over the way beside the bed, x 1,000 to 1,290. 305 mm from the wall, more than 0.9 m from curtain and door, 1.7 m above the bedding | Neither maker says anything about bedrooms or trailers. The window beside it may have only a hard blind in its frame |
-| **1 kW heater just outside the bed door** | **Place found:** wall type let into the end of the hob cupboard, 250 to 650 mm above the floor. 1.04 m free to the stairs | **Place found:** the same cupboard. It blows along the passage at the bed door, 2.0 m away | It faces the entrance: nothing may stand there. With the bed door shut only the air supply carries its heat in. Cupboard behind it needs a lining. Heat at the bed not calculated |
-| Second heater for nights under -20 °C | **Place not found.** Over the rear window it is too close to the ceiling or to the blind | The one over the way beside the bed | The gooseneck would need the rear window without a blind |
+| **1 kW heater inside the bed space** | **Place still to be found.** The ceiling is 1.38 m high; a person sitting up would have the head 0.2 m or so under a ceiling heater. No wall has 0.9 m free of bedding | **Place found on paper:** ceiling type over the way beside the bed, x 1,000 to 1,290. 305 mm from the wall, more than 0.9 m from curtain and door, 1.7 m above the bedding | Neither maker says anything about bedrooms or trailers. The window beside it may have only a hard blind in its frame |
+| **1 kW heater just outside the bed door** | **Place found:** wall type let into the end of the hob cupboard, 250 to 650 mm above the floor. 1.04 m free to the stairs | **Place found:** the same cupboard. It blows along the passage at the bed door, 2.0 m away | It faces the entrance: nothing may stand there. With the bed door shut only the air supply carries its heat in. Cupboard behind it needs a lining. Heat at the bed still to be calculated |
+| Second heater for nights under -20 °C | **Place still to be found.** Over the rear window it is too close to the ceiling or to the blind | The one over the way beside the bed | The gooseneck would need the rear window without a blind |
 | Trough under each indoor climate unit, 3 m, 150 mm deep, nothing below | Garden unit: 3 m free along the garden glass, over the aisle. Room unit: 3 m free along the kitchen edge, but 1.2 m of that runs past the power bay. Drawn at 2 m | Garden unit: 3 m free. Room unit: **about 2.6 m free** along the passage, then the power bay is in the way. Drawn at 2 m | A spark in the power bay must not reach leaking gas |
 | Warm air round the water tanks | Room for a 30 mm jacket and 100 mm ducts | The same, simpler: both tanks are ahead of the wheels | Battery box has about 20 mm free at the sides, so 30 mm of foam needs a narrower box |
 | Third mushroom box, 400 x 550 x 800 mm | Under the power bay | Under the power bay, more than 4 m from the bed | Its own filtered outlet on the sun side |
-| Rinse water for acid, 25 kg when parked | Inside, on a roof frame over the dosing machine, with the acid | The same | Hook not calculated. Acid and rinse stay together inside; the outside acid box asked for earlier would split them |
+| Rinse water for acid, 25 kg when parked | Inside, on a roof frame over the dosing machine, with the acid | The same | Hook still to be calculated. Acid and rinse stay together inside; the outside acid box asked for earlier would split them |
 | Garden floor tray | **2.2 x 2.3 m does not fit: the house is 2.15 m wide inside.** 2.2 x 1.5 m fits, from the sun wall to the kitchen front, and holds about 115 L with a 35 mm rim | The same | A 40 mm grate beside the dosing machine fits the aisle, but it is a step on the way out and in the way when the machine rolls. Better: rim only round garden and machine, 1.9 x 0.8 m and the machine's bay, and a grate that folds down for acid work |
 
-**Sizes that do not match what shops sell** (parts list): both water tanks must be custom made, which costs money and time. Not priced.
+**Sizes that do not match what shops sell** (parts list): both water tanks must be custom made, which costs money and time. Still to be priced.
 
 ## For the drawing work
 
 - Window, door and skylight sizes are the **finished hole**. An opening window loses 70 mm per side, the skylight 45 mm. The skylight's glass is then smaller than the 2 m² asked for.
 - Front door 760 x 2,000 mm, opens outward. All ways out open outward or slide, and must work by hand.
-- **Not settled:** hinges, hood and shower openings, vents, cable holes, corner angles of 40 x 40 mm where cupboards now touch the wall, heights of the bumper-pull's front boxes.
+- **Still to be settled:** hinges, hood and shower openings, vents, cable holes, corner angles of 40 x 40 mm where cupboards now touch the wall, heights of the bumper-pull's front boxes.
 
 ## What could be wrong
 
-- **All weights are working figures.** The weight study is not reviewed yet.
+- **All weights are working figures.** The weight study still needs a review.
 - The bumper-pull's plan has had fewer reviews than the gooseneck's.
-- Daylight and fire are counted with an open bed edge in the gooseneck. Its fixed wall takes some of that light; not calculated.
+- Daylight and fire are counted with an open bed edge in the gooseneck. Its fixed wall takes some of that light; still to be calculated.
 - Not in the interior's lists: bed door, fire lining, heat shields, ducts, water jacket, mushroom outlet, rinse water hook.
 - The daylight run is older than the last change of the bed and bath windows, which only made them larger.

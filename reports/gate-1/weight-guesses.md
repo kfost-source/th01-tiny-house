@@ -1,6 +1,6 @@
 # Which guesses decide the weight, and what we know instead
 
-> 2026-12-25. Status: Concept, not final. The find on skins and foam was rebuilt by a separate reviewer from the plan file, with 632 kg before laps against 624 here. The web sources and the odds were not checked. For the next run of `sim/weight/chosen/`; not in its results. Frame, battery and windows are left out: others are working on them.
+> 2026-12-25. Status: Concept, not final. The find on skins and foam was rebuilt by a separate reviewer from the plan file, with 632 kg before laps against 624 here. The web sources and the odds were still to be checked. For the next run of `sim/weight/chosen/`; not in its results. Frame, battery and windows are left out: others are working on them.
 
 **Result: counted panel by panel, skins and foam come to about 640 kg instead of 721.** The older figure was scaled from a longer house and never counted again. This find alone lifts the odds of passing the departure check by about 15 points, less glue and narrower ranges by about 5 more (CALCULATED). They only make up for what other parts gained in the meantime.
 
@@ -18,10 +18,10 @@
 | 6 | Frames round openings | 3% | 42 / 63 / 92 | no change | 37.7 m of edge. 1.7 kg/m stays ASSUMED until one is drawn |
 | 7 | Hard points, plates, sealant, trim | 3% | 24 / 42 / 71 | no change | Nobody has listed the fixing points |
 | 8 | Interior parts nobody has listed | 2% | 0 / 20 / 45 | no change | A reserve by its nature |
-| 9 | Heated covers, stone guard, outside doors, wheel covers | 2% | 64 / 81 / 103 | no change | Not drawn. Perhaps 10 counted twice with the battery's box |
+| 9 | Heated covers, stone guard, outside doors, wheel covers | 2% | 64 / 81 / 103 | no change | Still to be drawn. Perhaps 10 counted twice with the battery's box |
 | 10 | Tanks, pumps, pipes, heater | 2% | 151 / 170 / 188 | no change | Counted by plumbing; no tank maker named |
 | 11 | Shower, basin, toilet, fan | 1% | 46 / 60 / 80 | 52 / 60 / 72 | Shower 35 CALCULATED, toilet 10.9 SOURCED; basin with cabinet 14 ASSUMED |
-| 12 | Rear guard | 1% | 21 / 35 / 53 | no change | A square steel tube of 102 x 4.8 mm, 2.2 m long, would be 31 without brackets (CALCULATED). Not designed |
+| 12 | Rear guard | 1% | 21 / 35 / 53 | no change | A square steel tube of 102 x 4.8 mm, 2.2 m long, would be 31 without brackets (CALCULATED). Still to be designed |
 | 13 | Garden rack | 1% | 115 / 131 / 147 | 90 / 105 / 119 | Garden's own parts list; top shelf and mushroom box dropped |
 | 14 | Ground panels with backing | 1% | 100 / 110 / 130 | no change | Backing not proven in wind |
 | 15 | Air: exchanger, ducts, fans, mounts | 1% | 67 / 80 / 96 | 74 / 87 / 103 | **Heavier.** Climate's parts list, wall heaters taken out |
@@ -36,7 +36,7 @@
 2. One metre of framed window edge with its corner angle (line 6).
 3. One planted tray, wet and drained, and one full channel (line 3).
 4. One finished cupboard (line 2).
-5. The dosing machine on a scale: 162.5 kg is CALCULATED from its files, never weighed.
+5. The dosing machine on a scale: 162.5 kg is CALCULATED from its files, still to be weighed.
 6. The first ground panel with its backing (line 14).
 
 ## What could make the find wrong
@@ -52,7 +52,7 @@ The layout's third version (d357b2d) sums to 5,659 kg with everything aboard, th
 | Group | kg | Why |
 | --- | --- | --- |
 | Glass, doors, screens | +29 | Kitchen window gone there; blind and hinges sit elsewhere |
-| Covers, outside doors, small parts | +29 | More small parts here, not drawn |
+| Covers, outside doors, small parts | +29 | More small parts here, still to be drawn |
 | Climate | +22 | Diesel heater already out there |
 | Battery | +12 | Smaller fire barrier there |
 | Interior | -30 | Fire board 12, rear steps 12 and food drawers 6 are new there |

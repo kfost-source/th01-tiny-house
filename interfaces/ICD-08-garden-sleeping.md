@@ -24,7 +24,7 @@ The bed lies over the truck, 1.06 m above the main floor, and looks along the ga
 | Sleeping place | 40 to 60% for 95% of the time, judged by itself | SYS-004 | Climate |
 | Mushroom box | **Not in the first build** (project lead, 2026-12-25). If it comes back: 5 Pa or more below the room, and a rule for an open hatch | SAF-20 | Garden |
 | Smell | No limit exists | none | Garden |
-| Carbon dioxide | Plants give off carbon dioxide in the dark, while people sleep. Not in the night sums | not studied | Climate, **N-02** |
+| Carbon dioxide | Plants give off carbon dioxide in the dark, while people sleep. Not in the night sums | still to be studied | Climate, **N-02** |
 
 ## 3. Light
 
@@ -46,7 +46,7 @@ The bed lies over the truck, 1.06 m above the main floor, and looks along the ga
 | Left for all the rest | 28.3 dBA: exchanger (23 to 28 dBA with two soft silencers, CALCULATED, so in the careful case it takes all of it), bed fan, climate units, refrigerator, water pump | CALCULATED | Climate |
 | Garden pump | Floods 2 minutes in every 15, **day and night**. No sound value in any design | ASSUMED | Garden, **N-05** |
 | Dosing machine | 55 dBA target. Runs from 8 to 20 h only (M-24) | ASSUMED | Garden |
-| Outdoor climate unit | One hangs under the raised floor, about 1.7 m from the pillow. Its sound through the floor is not worked out | none | Climate, **N-05** |
+| Outdoor climate unit | One hangs under the raised floor, about 1.7 m from the pillow. Its sound through the floor is still to be worked out | none | Climate, **N-05** |
 
 ## 5. Data and power
 

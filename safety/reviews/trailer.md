@@ -18,9 +18,9 @@
 ## What we already know is wrong or thin
 
 - By a hand sum the house brakes may lock a wheel at 0.27 g in a dry bend with uneven load, 0.17 g wet. A locked wheel swings the house out. We count on a trailer anti-lock system that we know only from shop pages.
-- Lane keeping when braking on a wet road is **not shown**. The provisional towing speeds in the wet are our own guess.
+- Lane keeping when braking on a wet road is **still to be shown**. The provisional towing speeds in the wet are our own guess.
 - The frame's 80,000 km rest on a ride of 0.20 g that is itself modelled as 0.17 to 0.23.
-- The open hitch beam first drawn for the gooseneck failed in twist; a closed box replaces it, not yet reviewed.
+- The open hitch beam first drawn for the gooseneck failed in twist; a closed box replaces it, review still due.
 - On paper the house weighs about 12,500 lb or more with everything aboard, before savings. The label weight and every rating have next to no reserve. (Today, before the weight plan.)
 - Chains have no sum at all. No burst-tyre run exists.
 

@@ -60,7 +60,7 @@ One RoyPow MBmax14.3H (800 x 465 x 247 mm, 112 kg) in the lead thread's tray (ga
 
 ## Not counted
 
-Heat from tires and brakes, sun on the road beside the house, wind while driving, the gas pipe as a heat bridge beyond a flat 0.5 W/K, aging, uneven cells. One temperature stands for a whole half. The Expion360 pack is 105 mm flat in two layers and was not run.
+Heat from tires and brakes, sun on the road beside the house, wind while driving, the gas pipe as a heat bridge beyond a flat 0.5 W/K, aging, uneven cells. One temperature stands for a whole half. The Expion360 pack is 105 mm flat in two layers and is still to be run.
 
 ## Checks
 

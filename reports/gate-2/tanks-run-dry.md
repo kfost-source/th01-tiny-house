@@ -4,7 +4,7 @@
 
 **Status: concept, on paper.** The sway study found that a tank a quarter full is the dangerous one on the road, not a full one (simulated, floor plan 2).
 
-**Clean water: yes, on paper,** if the house stands within 1° of level, every hole in the inner walls is open, and the valve stays open until it stops running. **Dirty water: not shown.** Paper, solids and grease are in no sum.
+**Clean water: yes, on paper,** if the house stands within 1° of level, every hole in the inner walls is open, and the valve stays open until it stops running. **Dirty water: still to be shown.** Paper, solids and grease are in no sum.
 
 Litres that stay, in the worst direction of lean (CALCULATED with an edge of 2 mm at each drain, ASSUMED):
 
@@ -38,8 +38,8 @@ Asked by the sway study for the 25 L that travel in the three garden tanks (12, 
 
 Each part of a dirty tank behind an inner wall drains through one 40 mm hole. If food or hair blocks it, **up to 40 L stay in the front tank and 23 to 27 L in the rear.** The outlet stops running, a probe at the lowest point reads zero, and the count of litres starts again. Everything would say "empty".
 
-- **So every part gets its own level strip.** READY needs all of them, the probe, the count, and a tilt of 1° or less while draining. Written into `plumbing.yaml`; not drawn, not tested.
-- **The person's rule:** rinse, level to 1°, valve open at least 3 minutes and until one minute after the last run, then shut. **Looking at the outlet alone is not enough.**
+- **So every part gets its own level strip.** READY needs all of them, the probe, the count, and a tilt of 1° or less while draining. Written into `plumbing.yaml`; still to be drawn, still to be tested.
+- **The person's rule:** rinse, level to 1°, valve open at least 3 minutes and until one minute after the last run, then shut. **Looking at the outlet alone falls short.**
 - **Holes must lie in line with the drain.** At the end of a wall instead, up to 7 L stay at 2°.
 
 ## More inner walls against a forgotten quarter
@@ -58,4 +58,4 @@ How many times a second the water swings (hand formulas; the drinking tank with 
 - **Dirty tanks: four walls each, adopted provisionally** after the sway study: [under the floor](under-the-floor.md). Each wall is one more hole that can block, so every part needs its level strip.
 - "Empty before driving" stays the rule in any case.
 
-Sums: `water/plumbing/run_dry.py`. **Review:** one separate reviewer, 10 points together with [water off-grid](water-off-grid.md). The worst was the blocked hole. All acted on; this version was not reviewed again. The wall at the step, the steeper floors and the garden tanks' wall came after the review.
+Sums: `water/plumbing/run_dry.py`. **Review:** one separate reviewer, 10 points together with [water off-grid](water-off-grid.md). The worst was the blocked hole. All acted on; this version still needs a second review. The wall at the step, the steeper floors and the garden tanks' wall came after the review.

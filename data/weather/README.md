@@ -13,6 +13,6 @@ Five files, 1.9 MB together, zipped with gzip. The rebuild unpacks them into `_s
 
 **To fetch them again:** delete the file here and in `_scratch/weather/`, then run the script. It needs the internet, no account and no key. NASA may correct old values, so a fresh copy can differ a little.
 
-**Not known:** the version number of NASA's hourly data on that day. The script did not write it down.
+**Still unknown:** the version number of NASA's hourly data on that day. The script did not write it down.
 
 **Terms, read on 2026-12-24:** the [registry of open data](https://registry.opendata.aws/nasa-power/) says "There are no restrictions on the use, access, and/or download of data from the NASA POWER Project" and lists CC BY 4.0, so copies are stored here with this [credit](https://power.larc.nasa.gov/docs/referencing/): *The data was obtained from the National Aeronautics and Space Administration (NASA) Langley Research Center (LaRC) Prediction of Worldwide Energy Resource (POWER) Project's Hourly data on 2026/12/24.* The files keep NASA's terms; the project's own licenses do not cover them. It also asks, as a courtesy, for a message when the data is passed on. Nobody has been written to.

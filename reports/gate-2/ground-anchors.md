@@ -37,7 +37,7 @@ Times the wind force at a gust of 22 m/s before the house slides 50 mm, tips or 
 
 - **Not for sleeping.** All of these lie below 26 m/s, and warnings miss some storms. We found no source for how far night gusts exceed the forecast.
 - **By day with somebody awake, or empty,** up to the right-hand column.
-- The coupled case is an upper value: lean of tyres and springs is left out, the truck's rear axle ASSUMED at 1,500 kg. Not reviewed.
+- The coupled case is an upper value: lean of tyres and springs is left out, the truck's rear axle ASSUMED at 1,500 kg. Review still due.
 - Rubber mats under the feet on hard dry ground: 18.5 instead of 16.7 m/s if they grip 0.6 (ASSUMED). 500 kg more weight: 17.6. Wider feet help little, because the house slides first.
 
 ## When to do what
@@ -49,7 +49,7 @@ Times the wind force at a gust of 22 m/s before the house slides 50 mm, tips or 
 | **22 m/s (50 mph) or more, or a severe thunderstorm, tornado or hurricane watch** | **People leave for a solid building before the wind arrives.** The house stays strapped |
 | A long stay in a stormy season | Storm set |
 
-**Storm set:** eight a side and two at each end, about 130 kg, 3 to 4 hours (ASSUMED). At 45 m/s it keeps 1.6 on dry and 1.4 on wet ground with the design wind factors, 1.3 and 1.1 with the severe ones, on the test force of 14 kN; one strap lost 1.2 to 0.7. **So SAF-17's 1.5 at 45 m/s is not shown.** Nobody may be inside.
+**Storm set:** eight a side and two at each end, about 130 kg, 3 to 4 hours (ASSUMED). At 45 m/s it keeps 1.6 on dry and 1.4 on wet ground with the design wind factors, 1.3 and 1.1 with the severe ones, on the test force of 14 kN; one strap lost 1.2 to 0.7. **So SAF-17's 1.5 at 45 m/s is still to be shown.** Nobody may be inside.
 
 ## Straps and anchors
 
@@ -62,15 +62,15 @@ Times the wind force at a gust of 22 m/s before the house slides 50 mm, tips or 
 
 - These places keep clear of the tyres and the front door. Hook the straps at the rail's lower flange, or they rub on the boxes beside the rail.
 - **Anchor:** listed for the soil at hand, 14.0 kN working and at least 21.0 kN breaking (3,150 and 4,725 lb, 24 CFR 3285.402), driven to full depth, below the frost line for a winter stay. Neighbours in the storm set stand close; follow the listing's least distance.
-- **Brackets are not designed.** Each must take 21 kN along the strap. A clamp on the flange pulls about 150 mm off the rail's middle and twists the open channel, so put brackets at cross-members or brace the web. The front one shares its place with the front leg: one plate for both.
-- **Release:** a ratchet with a separate locking pin. Not designed.
+- **Brackets are still to be designed.** Each must take 21 kN along the strap. A clamp on the flange pulls about 150 mm off the rail's middle and twists the open channel, so put brackets at cross-members or brace the web. The front one shares its place with the front leg: one plate for both.
+- **Release:** a ratchet with a separate locking pin. Still to be designed.
 - **Weight:** ten anchors with straps about 57 kg (kits at 3.1 kg for 30 in and 4.0 kg for 48 in, SOURCED; plates ASSUMED), drive machine 12 kg ASSUMED. **All in the truck, never in the house.**
 - **Time** ASSUMED at 10 minutes an anchor for two people. Buried lines must be marked days before: call 811.
 
 ## Testing an anchor at each stop
 
 1. Pull **along the strap,** not level, to **14 kN (3,150 lb)** with a 1.5 t lever hoist and a hanging scale in line. Wait a minute. The head may move 50 mm at most.
-2. Pulling through its own strap against the house works on paper, one place at a time, with the opposite strap tight: it presses the corner down with 10 kN and sideways with 10 kN.
+2. Pulling through its own strap against the house works on paper, one place at a time, with the opposite strap tight: it presses the corner down with 10 kN and sideways with 10 kN. **Withdrawn on 2026-12-25: pulling against the house is forbidden, use the stand.**
 3. The test proves 14 kN and no more: twice the hardest pull at 22 m/s with ten anchors holding (7 kN).
 
 Before the first use, also pull three of the chosen anchors to 21 kN in each soil class.
@@ -87,14 +87,14 @@ Classes and pressures are from 24 CFR 3285.202. The two feet on the sheltered si
 | Loose sand, soft clay (4A, 4B) | 175 to 350 | 48 in or longer, listed | 900 / 640 |
 | Peat, fill, organic clay (5) | under 175 | **None here. Park elsewhere** | needs an engineer |
 
-- **Four legs of 40 kN working load,** under the rails 2,345 and 6,900 mm behind the pin. **Their side strength is not checked:** a foot takes up to 7 kN sideways at 22 m/s and about 12 in the storm.
+- **Four legs of 40 kN working load,** under the rails 2,345 and 6,900 mm behind the pin. **Their side strength is still to be checked:** a foot takes up to 7 kN sideways at 22 m/s and about 12 in the storm.
 - **A prop under the neck is not needed:** four adults at the pin give 10 kNm, the empty house holds more than 80.
 
 ## How sure is this?
 
 - **Wind factors are the largest doubt:** side 2.0 and roof lift 1.3 for severe, 1.5 and 1.3 for design, from memory of the wind codes, UNREAD.
 - **Grip is ASSUMED.** Steel on fine soil may have only 0.2 to 0.3 when dry; melting ice less than 0.05.
-- **Reviewed three times.** The last reviewer rebuilt the sum in separate code and got the same numbers within 0.05, but found the soil too stiff, the anchors counted at more than their test force, and nights without anchors not defensible. All changed here; the changed table was not reviewed again.
+- **Reviewed three times.** The last reviewer rebuilt the sum in separate code and got the same numbers within 0.05, but found the soil too stiff, the anchors counted at more than their test force, and nights without anchors not defensible. All changed here; the changed table still needs a second review.
 - Not covered: shaking by gusts, legs bent sideways, wet or thawing ground, flood, earthquake, flying debris.
 
 Files: `sim/ground-anchors/` (`stretch.py` and `results-needed.txt` for the tables, `coupled.py`, `hold.py` for the best possible sharing, `anchors.py` for loads and pads). Rules read on 2026-12-24: [24 CFR 3285.402](https://www.ecfr.gov/current/title-24/section-3285.402), [24 CFR 3285.202](https://www.ecfr.gov/current/title-24/section-3285.202), [National Weather Service wind warnings](https://www.weather.gov/safety/wind-ww). Kit weights: [30 in](https://www.tractorsupply.com/tsc/product/tie-down-mobile-home-anchors-kit-4-pack-of-3-4-in-x-30-in-earth-anchors-with-straps-and-bolts-6067866), [48 in](https://www.tractorsupply.com/tsc/product/tie-down-mobile-home-anchors-kit-4-pack-of-3-4-in-x-48-in-earth-anchors-with-straps-and-bolts-6067848).

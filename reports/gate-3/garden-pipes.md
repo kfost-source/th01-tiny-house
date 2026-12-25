@@ -4,7 +4,7 @@
 
 **Result: tanks, pumps and lines find room without touching the machine, the rack, the floor rings or the straight straps over the tanks. FreeCAD, STEP and Blender match.** The strip between sun wall and machine takes all returns, so no drain crosses above the machine.
 
-**Not solved: the drains of the two long root trays.** The garden wants an outlet in every corner. The front one has a single outlet here, the rear one none. With the front end high by 3%, about 12 L would stand in them (reviewer's sum).
+**Still to be solved: the drains of the two long root trays.** The garden wants an outlet in every corner. The front one has a single outlet here, the rear one none. With the front end high by 3%, about 12 L would stand in them (reviewer's sum).
 
 ![Machine, tanks and lines](garden-pipes.png)
 ![The three tanks](garden-pipes-tanks.png)
@@ -73,13 +73,13 @@ The build as a whole says FAIL for one reason: no released parts list to compare
 | 10 | The vines' gutter has one drain, at its front end | Second one, or accept | Garden |
 | 11 | The drain hose passes the outlet-end wheel only about 7 mm outside its turning circle | Lock the wheel turned inward | CAD |
 
-**Not drawn:** water inlet and shutoff valve at the house tap (plumbing plans them), drip lines, strainers, floats, probes, pump wells, loose plates against sway, level unit, floor tray, leak sensors, straps, clamps, cables, the can's float switches. The strap paths are assumed straight.
+**Still to be drawn:** water inlet and shutoff valve at the house tap (plumbing plans them), drip lines, strainers, floats, probes, pump wells, loose plates against sway, level unit, floor tray, leak sensors, straps, clamps, cables, the can's float switches. The strap paths are assumed straight.
 
-**Review:** one separate reader, nine findings, worked in as above. The corrections were not read again. A picture then showed one more fault, a drain arm with an open end; it is corrected and tested for.
+**Review:** one separate reader, nine findings, worked in as above. The corrections still need a second reading. A picture then showed one more fault, a drain arm with an open end; it is corrected and tested for.
 
 ## Paused here, 2026-12-25: what the next one picks up
 
-1. **Side wall 1 in two pieces with its hooks: not drawn, not tried.** Sizes are in `reports/gate-3/outlet-hoses.md` of gate3/garden-safe-food 83addccc. Draw it as its own group, try the way in (20 mm nearer the walkway, down, 20 toward the sun wall), then have a separate reader look at the hooks.
+1. **Side wall 1 in two pieces with its hooks: still to be drawn, still to be tried.** Sizes are in `reports/gate-3/outlet-hoses.md` of gate3/garden-safe-food 83addccc. Draw it as its own group, try the way in (20 mm nearer the walkway, down, 20 toward the sun wall), then have a separate reader look at the hooks.
 2. **The garden's top screws do not meet the rack yet.** They are meant for the rack's rear end frame at z 500. That frame starts at z 543, its lowest tie at z 560. Proposal, box arithmetic only: that tie at z 518 to 543, level with the back rail.
 3. **The upper piece has little way out:** 25 mm between the end frame (to x 3,130) and the garden's rear pane (from x 3,155), and the wall's folds are 30 deep. Folds of at most 25 would pass. To be tried in the model.
 4. The rack's first tray 40 mm shorter at its front (row 3 above).

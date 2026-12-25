@@ -12,4 +12,4 @@ All read through a page reader that summarises.
 
 - That a test finds the fault. SAF-41 asks for a trial with one dead protection of each kind; it needs a house.
 - That nothing is missing. A test in the repository only checks that every row of the failure table that names a hidden protection is answered here.
-- A paper copy for the emergency folder and the reminder in the house are not made yet.
+- A paper copy for the emergency folder and the reminder in the house are still to be made.

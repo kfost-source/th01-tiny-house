@@ -15,7 +15,7 @@
 
 **No night shutters.** Inside ones make the glass behind them wet, outside foam ones weigh 34 kg, and shutters on all glass would keep in only about 1.2 kWh of heat in an average January night in Minneapolis.
 
-**Escape windows: worked out on paper, not proven.** One push frees the window and a gas spring swings it open in gusts of up to about 11 m/s on that side. A thick ice crust is not shown to break. Nothing is built or tried.
+**Escape windows: worked out on paper, still to be proven.** One push frees the window and a gas spring swings it open in gusts of up to about 11 m/s on that side. A thick ice crust is still to be shown to break. Everything is still to be built and tried.
 
 ![Drawing of the screens](../../sim/covers/screen.svg)
 
@@ -52,7 +52,7 @@ Parts list with prices and links: `sim/covers/parts.csv`.
 | Glass at -10 °C | dry | **wet** | **wet** | dry | dry |
 | Escape | opens with it | opens with it | raise it first | in the way | **may stick shut** |
 
-- **Lost by this choice:** about 1.2 kWh of heat in an average January night in Minneapolis against foam panels on all glass, about 0.5 kWh of electricity at a heat pump's factor of 2.5 (ASSUMED). The brief's insulated shutters are not met.
+- **Lost by this choice:** about 1.2 kWh of heat in an average January night in Minneapolis against foam panels on all glass, about 0.5 kWh of electricity at a heat pump's factor of 2.5 (ASSUMED). The brief's insulated shutters are unmet.
 - **Do not count the night saving** when sizing heat. In frost with rain, snow or fog the rollers stay up.
 - **A bedroom blind is still needed for darkness;** the weight list has one.
 
@@ -84,7 +84,7 @@ White fabric on a 38 mm tube with a spring, zip edges held in side rails, two fl
 | Crank | 18 turns, 13 N | 13 turns, 12 N, by pole |
 
 - **Garden roll: 5 mm to spare instead of 1.** The head of the window frame gets a 16 mm notch outside, which costs 0.2 °C: 15.5 °C at the coldest spot inside, dew point 11.6 (SIMULATED, `frame_notch.csv`). It just fits at 2.4 mm a turn. No maker's figure for the zip's thickness was found; if thicker, two half screens, 2.5 kg more.
-- **Side rail, our own:** aluminium angle 30 x 15 x 2 with its short leg cut to a 2.3 mm lip, on a flat bar 10 x 4, slippery tape, M4 screws every 150 mm. **0.33 kg per metre.** The zip, 2.0 mm, cannot pass the 1.2 mm slit. At 22 m/s the rail is pulled with 1.4 kN per metre; screws hold at least 2.4 times that if an insert carries 1,200 N (ASSUMED), the aluminium 8 times. The screws must sit 20 mm or more from the edge of the frame. **What they go into is not designed:** the 1,200 N are for a threaded insert glued into the wall's outer skin, and nobody has a value for that skin. Until shell has one, the rails want a solid glass-fibre strip in the hole's side edges, as at the ladders, or screws into the window's frame. The limit of 10 m/s (about 60 N a screw) stays.
+- **Side rail, our own:** aluminium angle 30 x 15 x 2 with its short leg cut to a 2.3 mm lip, on a flat bar 10 x 4, slippery tape, M4 screws every 150 mm. **0.33 kg per metre.** The zip, 2.0 mm, cannot pass the 1.2 mm slit. At 22 m/s the rail is pulled with 1.4 kN per metre; screws hold at least 2.4 times that if an insert carries 1,200 N (ASSUMED), the aluminium 8 times. The screws must sit 20 mm or more from the edge of the frame. **What they go into is still to be designed:** the 1,200 N are for a threaded insert glued into the wall's outer skin, and nobody has a value for that skin. Until shell has one, the rails want a solid glass-fibre strip in the hole's side edges, as at the ladders, or screws into the window's frame. The limit of 10 m/s (about 60 N a screw) stays.
 - **Cords and children:** no cord in the room.
 - **Skylight:** the surround grows by about 70 mm; the roof is about 3.4 m above the road, the limit 4.11.
 - **On the road** both are up, held by magnets; a contact each tells the departure check (SAF-05).
@@ -105,12 +105,12 @@ SYS-011 asks for 10 seconds, 89 N, no key; the bed fire study for one push and a
 | --- | --- | --- |
 | Screen torn or bent | opens the same; it has no moving part | geometry of a simplified outline, without latch bolts and soft seals |
 | Power cut, dark | nothing uses power | drawing |
-| Frozen seam | the bar lifts with up to 620 N: breaks a seam of ice about 0.8 mm wide on bare aluminium ([487 kPa](https://www.nature.com/articles/srep42181), SOURCED), 3.7 on a face that sheds ice (100 kPa, ASSUMED) | **only this far.** A crust over the window is not shown |
-| Seals drag more than 7 N per metre (beds) or 10 (bath) | the spring alone no longer opens it; push by hand | sum; seals not chosen |
+| Frozen seam | the bar lifts with up to 620 N: breaks a seam of ice about 0.8 mm wide on bare aluminium ([487 kPa](https://www.nature.com/articles/srep42181), SOURCED), 3.7 on a face that sheds ice (100 kPa, ASSUMED) | **only this far.** A crust over the window is still to be shown |
+| Seals drag more than 7 N per metre (beds) or 10 (bath) | the spring alone no longer opens it; push by hand | sum; seals still to be chosen |
 | Gas spring dead | the person must push the window all the way, at the beds over a 2.3 m drop | weak: test it |
 | Gust above 18 m/s on that side | too hard. The other bed window lies in the lee. People are out before 15 (provisional), so the gap is closed on paper | sum |
 
-- **Three hollow seals, not one:** at -10 °C the frame then has 14.3 °C at its coldest spot inside; with one 8.7, wet (SIMULATED; corners not run). Dry frame and easy opening pull against each other.
+- **Three hollow seals, not one:** at -10 °C the frame then has 14.3 °C at its coldest spot inside; with one 8.7, wet (SIMULATED; corners still to be run). Dry frame and easy opening pull against each other.
 - **The far side opens outwards by 10 mm,** or the bath window jams.
 - **Nothing outside above the sill,** at beds and bath. The ladder now proposed (`reports/gate-4/escape-ladders.md`, branch `gate4/handbook-gooseneck`) ends about 70 mm above it and would stop the window. Grab handles must stand clear of the swing.
 - **Falling out:** the bar lies between two ribs as deep as itself and mostly inside the wall's depth, and needs about 50 N (ASSUMED). No child alone in that bed. **Safety must decide this before the window counts as a way out.**
@@ -130,11 +130,11 @@ SYS-011 asks for 10 seconds, 89 N, no key; the bed fire study for one push and a
 | Laminated outside and inside | 24 kg | holds together on both sides; cracks as easily |
 | Board covers for the road, all but the roof | about 17 kg | protects best; must be fitted by hand and stowed |
 
-A rough guide, CALCULATED from [steel balls dropped 5 m on panes of 8 mm](https://www.glassonweb.com/article/small-hard-body-impact-annealed-heat-strengthened-and-fully-tempered-laminated-glass) (TU Delft; read by a page reader), at 10 m/s square to the glass. Ours are about 4 mm thick and may break earlier. [Tempered vacuum glass is sold](https://www.glassonweb.com/news/performance-characteristics-landvac-tempered-vacuum-insulated-glass); whether in our build-up is not known. The framed screens may stop small stones in summer; nothing is counted for it. **The brief's wish for protection on the road is met only in part.** What glass the law asks for is not judged here.
+A rough guide, CALCULATED from [steel balls dropped 5 m on panes of 8 mm](https://www.glassonweb.com/article/small-hard-body-impact-annealed-heat-strengthened-and-fully-tempered-laminated-glass) (TU Delft; read by a page reader), at 10 m/s square to the glass. Ours are about 4 mm thick and may break earlier. [Tempered vacuum glass is sold](https://www.glassonweb.com/news/performance-characteristics-landvac-tempered-vacuum-insulated-glass); whether in our build-up is still unknown. The framed screens may stop small stones in summer; nothing is counted for it. **The brief's wish for protection on the road is met only in part.** What glass the law asks for is not judged here.
 
 ## Wind: the open point M-44
 
-Only the two rollers move. The framed screens stay on; what gust they stand is not known.
+Only the two rollers move. The framed screens stay on; what gust they stand is still unknown.
 
 | Gust | Pull on the rail | Weakest screw holds | Rule proposed |
 | --- | --- | --- | --- |
@@ -156,7 +156,7 @@ CALCULATED for a fabric that bulges by 6 mm of play and by its stretch, ASSUMED.
 - **Hand sums:** bed screen 0.878 x 0.728 x 0.583 = 0.37 kg of fabric, 3.2 m of frame at 0.18 = 0.58, corners and screws 0.20, a tenth more: 1.3 kg. 8.06 m² x (0.9 - 1/(1.11 + 0.60)) = 2.5 W/K, as the script.
 - **Against the climate study:** it lets 0.15 of the sun through closed screens. Ours let in 2.0 to 2.5 kWh on a July day instead of 1.8 to 2.2, by the framed screens' worst case. Its runs were not repeated.
 - **Tests:** `tests/test_covers.py`.
-- **Review:** a separate reviewer checked three times: 12 faults, 12 more, then 8, the last ones a crank and a spring that would have caught in an escape window. That led to the framed screens. **This last version was checked by our own sums and tests, not reviewed again.** Confirmed on the way: wind formula, swing sums, push, reel, rail, stones, heat runs.
+- **Review:** a separate reviewer checked three times: 12 faults, 12 more, then 8, the last ones a crank and a spring that would have caught in an escape window. That led to the framed screens. **This last version was checked by our own sums and tests, second review still due.** Confirmed on the way: wind formula, swing sums, push, reel, rail, stones, heat runs.
 
 ## Not covered
 

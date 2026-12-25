@@ -1,6 +1,6 @@
 # The fire engineer's letter, answered by ourselves
 
-2026-12-25. The owner asked for this: nobody can be reached over the holidays, so we answer our own letter and go on. **These are our assumptions, not an engineer's judgment.** No fire test, no gas simulation. The letter was not sent and should still be, later.
+2026-12-25. The owner asked for this: nobody can be reached over the holidays, so we answer our own letter and go on. **These are our assumptions, not an engineer's judgment.** No fire test, no gas simulation. The letter is still to be sent, later.
 
 **Result: go on designing and drawing the floor battery. Nobody sleeps aboard while it is in the house, until question 9 is passed and a fire engineer agrees.** We found no way to argue that rule away; Two published home papers point the same way, and neither is binding here: one is a sample handout of a superseded California code edition, the other a British specification that says of itself that it is not a British Standard.
 
@@ -11,7 +11,7 @@ SOURCED = published, read through a summarizing page reader, not word for word. 
 | 1. Sleep over it? | **No, for now** | Everything as if people will sleep there; the ban stays |
 | 2. Which failure? | A whole module of 16 cells; two batteries count as one fire | Fuse at each battery, open frame, no credit for a maker’s no-spread claim |
 | 3. Gas limits? | **Left out,** see below | The gas counts as not passed anywhere |
-| 4. Pipe above the roof? | Yes, as the least bad way; not shown to be enough | Steel pipe outside the rooms, second mouth, nightly blow test |
+| 4. Pipe above the roof? | Yes, as the least bad way; still to be shown to be enough | Steel pipe outside the rooms, second mouth, nightly blow test |
 | 5. Show the spread how? | **Left out,** see below | Nothing yet |
 | 6. Filter? | Counts as zero | No filter |
 | 7. Floor above? | 30 minutes at 60 °C, only just | 41 mm fire floor, stopped penetrations, held down |
@@ -24,7 +24,7 @@ SOURCED = published, read through a summarizing page reader, not word for word. 
 - **The question neither of us can dodge:** a closed-in bay under the floor is close to what PAS calls a void. We have no reading that makes it not one.
 - **Least bad choice:** build with the battery, and use the house by day on conditions, until question 9 is passed:
   - nobody sleeps aboard, naps included;
-  - nobody aboard alone who would need help getting out, and no guest who has not been shown the ways out;
+  - nobody aboard alone who would need help getting out, and no guest who is still to be shown the ways out;
   - siren, shaker, both ladders, both window lights and the cards fitted and tried first;
   - everybody leaves at the first alarm, and nobody goes back.
   By day the danger is smaller, not gone.
@@ -42,11 +42,11 @@ SOURCED = published, read through a summarizing page reader, not word for word. 
 - SOURCED: ship guidance leads the gas straight to open air, through steel ducts that do not pass the living rooms, and treats 1.5 m round an outlet as an area for burnable gas.
 - ASSUMED: yes, as the least bad way. **Its own dangers:** blocked by ice, wasps or a slipped joint; a leak low by the front door; the 1.5 m round the mouth.
 - So: steel, outside the rooms, one pipe a battery, never joined; second mouth higher up behind a membrane; blow test at dusk and through the night. A failed blow test means nobody stays aboard.
-- **Distances, from the papers above and SAF-01:** no mouth within 1 m of a way out, and at least 1 m from every door, window and other vent. The second mouth sits high on the rear sun-side corner, so the sun-side bed window and the glass door must be measured against it on the drawing, and the lit window of question 8 must never be the one under a mouth. **Not yet measured.**
-- Not solved: a pipe blocked low down. No way out can be shown for it. The gas thread owns the pipe.
+- **Distances, from the papers above and SAF-01:** no mouth within 1 m of a way out, and at least 1 m from every door, window and other vent. The second mouth sits high on the rear sun-side corner, so the sun-side bed window and the glass door must be measured against it on the drawing, and the lit window of question 8 must never be the one under a mouth. **Still to be measured.**
+- Still to be solved: a pipe blocked low down. No way out can be shown for it. The gas thread owns the pipe.
 
 ## 5. Simulation, test, or both?
-- **Left out:** an automatic safety filter stopped our work on the gas amounts, so there is no answer here. The gas thread has its own answer in gas-pipe-decision.md, also not reviewed; the laboratory test of question 9 decides in the end.
+- **Left out:** an automatic safety filter stopped our work on the gas amounts, so there is no answer here. The gas thread has its own answer in gas-pipe-decision.md, also still to be reviewed; the laboratory test of question 9 decides in the end.
 
 ## 6. Gas filter?
 - ASSUMED, and the same in [gas-pipe-decision.md](https://github.com/kfost-source/th01-tiny-house/blob/gate3/floor-battery-vent/reports/gate-3/gas-pipe-decision.md): counts as zero until a laboratory shows otherwise. None is fitted: a clogged filter is a blocked pipe.
@@ -58,18 +58,18 @@ SOURCED = published, read through a summarizing page reader, not word for word. 
 - **So: it just passes SAF-01 on paper, with nothing to spare, and only against a steady flame.** A rating like the ships' is set with a rising furnace curve, which our hand sum is not, so the two cannot be compared. Fitting, screws, edges and joints are not in the sum.
 - Rail to rail, 20 mm open air above it, held down against about 4 kN a bay, both ends of the bay open. `fire-barrier.md` wants no gap, because still air helps little and flame can get into a gap; the gap comes from the blast work, which needs it. **The two pages disagree, and the gap owner is the blast study.** Until they agree, count the sealed figures, 34 and 30 minutes.
 - A closed box is out: 2 to 4 bar on paper, the lid holds 0.16.
-- **Every penetration of this floor** (battery cables, sensor wires, the hold-down parts) must be filled with a stopping tried to the same 30 minutes, and both edges of the air gap closed to flame. Who checks it, and when, is not settled.
+- **Every penetration of this floor** (battery cables, sensor wires, the hold-down parts) must be filled with a stopping tried to the same 30 minutes, and both edges of the air gap closed to flame. Who checks it, and when, is still to be settled.
 
 ## 8. Alarm and way out?
 - SOURCED: in the [studies quoted here](https://core.ac.uk/download/10827561.pdf) 31% of young adults in deep sleep slept through the usual high tone at 75 dBA, none through a 520 Hz tone. The same [review](https://link.springer.com/content/pdf/10.1007/s10694-022-01265-8.pdf) finds strobe lights wanting. On shakers it says only that they **may** help deaf and hard of hearing people, perhaps less for older people, with no agreed way to measure them and only 36 people asked, so our shaker is unproven and counts only if it is fixed where the head really lies. The sleepers expected a signal; real nights are worse.
 - So: 520 Hz siren, at least 75 dBA at the pillow with the bed door shut, plus a shaker under the mattress. No spoken choices. One lit window.
 - Asleep: both by the lit bed window, the door side one unless it is the bad side. Awake: front door at the first alarm, else the glass door. Then forward past the truck, 40 m, upwind, nobody goes back.
-- CALCULATED: both out after about 66 seconds, slow ones 131, with help up to 169. The project's own limits for getting out are still **not met.**
+- CALCULATED: both out after about 66 seconds, slow ones 131, with help up to 169. The project's own limits for getting out are still **unmet.**
 
 ## 9. Which test before anybody sleeps aboard?
 - SOURCED: the 2026 American storage rule, as [a consultant tells it](https://www.energy-storage.news/nfpa-855-2026-edition-updates-and-what-they-mean-for-energy-storage-projects/), asks for a large fire test where one unit must not set off the next, and for a test with the escaping gas lit on purpose.
 - So, by a laboratory, never by us: real battery, frame, pipe, fire floor and a piece of house floor with the windows' places marked. Three runs: gas not lit, gas lit, pipe blocked. Measure poison and burnable gas at every way out, heat above the floor, pressure in the bay.
-- Pass: no fire spreads from one battery to the other **in the test**, although the design still counts both as one fire; gas at the way out within limits the fire engineer sets; the floor's top under **60 °C** for 30 minutes (SAF-01), and the stopping of every penetration tried with it. SAF-10 asks for a way out that stays bearable for three times the measured escape time and at least 3 minutes, so with our slowest 169 seconds that is about 8.5 minutes, not 3. Then five unannounced night trials, both out within 3 minutes, and a fire engineer's yes.
+- Pass: no fire spreads from one battery to the other **in the test**, although the design still counts both as one fire; gas at the way out within limits the fire engineer sets; the floor's top under **60 °C** for 30 minutes (SAF-01), and the stopping of every penetration tried with it. SAF-10 asks for a way out that stays bearable for three times the measured escape time and at least 3 minutes, so with our slowest 169 seconds that is about 8.5 minutes instead of 3. Then five unannounced night trials, both out within 3 minutes, and a fire engineer's yes.
 
 ## 10. Rated electrical parts inside?
 - SOURCED: ship guidance lets no battery gas into rooms and cuts the power when gas is found.
@@ -82,4 +82,4 @@ SOURCED = published, read through a summarizing page reader, not word for word. 
 2. One place or two: both count as one fire, but the California sheet asks 914 mm between units. Neither layout keeps it: the two places were about 440 mm apart. [DEC-055](../../decisions/DEC-055.md) puts both side by side and departs from the 914 mm knowingly. One place needs one frame and one fire floor.
 3. No product we know removes the sleeping ban.
 
-**Not in this page:** gas amounts, limits and spread (questions 3 and 5). **Not solved:** a pipe blocked low down, a whole battery burning after a crash or water.
+**Not in this page:** gas amounts, limits and spread (questions 3 and 5). **Still to be solved:** a pipe blocked low down, a whole battery burning after a crash or water.

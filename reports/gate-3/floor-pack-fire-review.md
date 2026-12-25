@@ -8,7 +8,7 @@
 
 ## The open frame as drawn: 05:30 UTC
 
-Read: pack page and sheet at 32eeccb, road page at e4ab36d. Sums: `sim/fire/under_floor.py`, CALCULATED, a vent rule used outside its range, not reviewed.
+Read: pack page and sheet at 32eeccb, road page at e4ab36d. Sums: `sim/fire/under_floor.py`, CALCULATED, a vent rule used outside its range, review still due.
 
 **1. Grating or plate with fire board? The slotted guard, without board.** One cell's gas (about 210 L) makes the 238 L of air round a half burnable with either; 14 L are enough. What differs is the push if it lights:
 
@@ -27,7 +27,7 @@ Read: pack page and sheet at 32eeccb, road page at e4ab36d. Sums: `sim/fire/unde
 
 **2. Would the board have given sleepers time?** In a grass fire of a minute, no: the battery as a whole warms from 35 to about 51 °C. In a tire or car fire, yes for the battery: without it the whole battery is near 130 °C after about 10 minutes (road study: outer cells after 14). But flames also come up the side strips and the ends, and **people must be gone in the first two minutes with or without it.** What gives them time is a siren, not a board.
 
-**3. A burning wheel beside the parked house, people asleep: can't be shown.** Own page: `wheel-fire-sleepers.md`. Both leave by the bed window away from the fire. The battery leaves them time on paper; how soon the window over the wheels breaks is not known, and that decides. Without heat sensors at every wheel and a siren there is no time.
+**3. A burning wheel beside the parked house, people asleep: can't be shown.** Own page: `wheel-fire-sleepers.md`. Both leave by the bed window away from the fire. The battery leaves them time on paper; how soon the window over the wheels breaks is still unknown, and that decides. Without heat sensors at every wheel and a siren there is no time.
 
 **4. Which fire part buys people the least for its weight?**
 
@@ -61,7 +61,7 @@ What the fire engineer must see first. Times the mark for lasting harm (95 ppm f
 
 | Product, open frame | Where the gas goes | Who can still get out |
 | --- | --- | --- |
-| **RoyPow,** pipe blocked at the top, folded or slipped | Out of the second mouth at 3.6 m, if its membrane opens | Front door at the first alarm, not shown. Bed window on the sun side 2 to 6 times over the mark |
+| **RoyPow,** pipe blocked at the top, folded or slipped | Out of the second mouth at 3.6 m, if its membrane opens | Front door at the first alarm, still to be shown. Bed window on the sun side 2 to 6 times over the mark |
 | **RoyPow,** low run blocked | Out of the weakest joint, **under the floor** | **Nobody.** One cell: bed windows 4 to 15 times over the mark, front door far more |
 | **EPT,** no outlet found | **Under the floor,** every time | **Nobody.** The same figures. So it is out unless the maker offers an outlet |
 | **Expion360,** no outlet, one small cell | **Under the floor** | Bed windows under the mark; front door 1 to 2 times over it |
@@ -76,12 +76,12 @@ Only one thing could help in the "nobody" lines: being outside and away before t
 ## Findings, worst first
 
 1. **The tray is a closed box of our own, and the page does not say what happens if the gas in it lights.** ICD-14 does: 2 to 4 bar, and a duct is no protection against a blast. The page's lid is counted at 16 kPa, a tenth of that or less. It would fail upwards, against the fire floor.
-   **Way out to study first:** the pipe sits straight on the battery's own valves, as ICD-14 asks, and the tray round it is open to the air: a frame with stone guard, no gas-tight box. Leaks then thin out instead of gathering. The price: what leaks past the pipe comes out under the house, so the poison sum must be made again for that. **Second way:** the closed tray with its free space filled with mineral solid (ICD-14). Less gas, less pressure, but nobody has shown how much less.
+   **Way out to study first:** the pipe sits straight on the battery's own valves, as ICD-14 asks, and the tray round it is open to the air: a frame with stone guard, no gas-tight box. Leaks then thin out instead of gathering. The price: what leaks past the pipe comes out under the house, so the poison sum must be made again for that. **Second way:** the closed tray with its free space filled with mineral solid (ICD-14). Less gas, less pressure, but it is still to be shown how much less.
 2. **So RoyPow first, EPT second, Expion360 third, for fire alone.** RoyPow has the outlet and an approval that says cells do not pass it on. EPT needs the closed tray of finding 1, and the test is another version's. That its ship version passed without a duct speaks for the cells, not for our tray. Expion360: no test, and small cells joined by copper bars did pass it on in one US test (spread thread). **Draw EPT if the outside shape serves both, but call it "the shape drawn", not "the working choice".** If EPT's maker shows that the test covers the 48 V version and offers an outlet, they are level.
 3. **Count both halves as one fire.** The spread thread withdrew the 25 to 30 °C to spare for the second module in still air or burning gas. The page still counts gas, heat and ways out by halves.
 4. **The barrier and the gap. CORRECTED 05:20 UTC after the spread study (`battery-spread.md`, gate3/battery-spread 44ac0c5): the 20 mm of open air go above the barrier, between it and the house floor.** Our first advice, barrier tight under the floor and air below, was the weaker one. With 800 °C on the underside the cold skin has 48 °C after 30 minutes and 76 after 60 with air above, against 52 and 156 tight against the floor; and a screw or joint then heats the floor directly. CALCULATED there, no test. What stays from our side:
    - **From rail to rail, 1,450 mm,** hung on the rails or cross-members and not on the battery, no screw over the battery.
-   - **No flame or gas into the upper gap,** or the bare floor has it. The tires stand exactly at the long sides where the gap is open. So its edges get steel mesh and a strip that swells shut in heat, and it is closed towards the front door. Once the strip has shut, the figures without heat loss count: 30 minutes still hold on paper (52 to 60 °C), 60 do not (156 to 207). **Against a tire fire of 60 minutes the floor is not shown.**
+   - **No flame or gas into the upper gap,** or the bare floor has it. The tires stand exactly at the long sides where the gap is open. So its edges get steel mesh and a strip that swells shut in heat, and it is closed towards the front door. Once the strip has shut, the figures without heat loss count: 30 minutes still hold on paper (52 to 60 °C), 60 do not (156 to 207). **Against a tire fire of 60 minutes the floor is still to be shown.**
    - A second gap between barrier and battery is welcome. No blanket in either.
 5. **Tires on both sides of both halves.** The shield has a weight (31 kg) but no minutes. We asked for 60, as a tire fire burns long. In a tray without a floor the shield is also the only thing between flame and case, so it has to be counted again with finding 1.
 6. **The electrics box "open to outdoors" has no place.** It sparks. Not beside the pipe, its drain cap, or above or beside the tray's open edges.
@@ -100,12 +100,12 @@ By the pack thread's reading of its manual, which we have not opened: two units,
 
 ## Which way out, for the card and SAF-01
 
-Battery under the middle of the floor burns or gives off gas. Judgment on the sums above, not tried, not reviewed.
+Battery under the middle of the floor burns or gives off gas. Judgment on the sums above, still to be tried, review still due.
 
 | | Pipe works | Pipe blocked, or gas under the floor |
 | --- | --- | --- |
-| **Awake downstairs** | Front door, door side, at the first alarm. If flame or smoke is there: glass door at the rear, away from the sun-side corner where the pipes stand. **Not shown** | The same doors, at once. **No way can be shown** |
-| **Asleep in the bed** | Door-side bed window, both people, by the ladder: farthest from the pipes. If jammed or smoke there: sun-side bed window. **Not shown** | The same windows. **No way can be shown** |
+| **Awake downstairs** | Front door, door side, at the first alarm. If flame or smoke is there: glass door at the rear, away from the sun-side corner where the pipes stand. **Still to be shown** | The same doors, at once. **No way can be shown** |
+| **Asleep in the bed** | Door-side bed window, both people, by the ladder: farthest from the pipes. If jammed or smoke there: sun-side bed window. **Still to be shown** | The same windows. **No way can be shown** |
 
 - **One card for both columns,** because nobody can see from inside whether the pipe works.
 - **Nobody sleeps aboard with this battery** until a fire engineer says otherwise. A pipe known to be blocked or folded, or a silent sensor: nobody stays aboard at all.
@@ -131,7 +131,7 @@ Battery under the middle of the floor burns or gives off gas. Judgment on the su
 | In the front of the rooms or the bath | Front door, **at the first alarm** | Up to the bed windows. The bath window is not shown as a way out: its ladder has no proven hold, and the frame may be live (ladder thread) | The door is about 1.1 m from the front half. It is a way for the first minute, not after flame |
 | At the rear, by table and garden | Forward to the front door, over both halves | The glass door, 719 mm from the jacketed pipes | They walk over the fire. The fire floor is their way out |
 
-**Is that acceptable? Not shown, and not to be written as solved.** SAF-40 asks for two ways that share nothing; people at the rear do not have them. What would make it bearable enough to go on studying:
+**Is that acceptable? Still to be shown, and not to be written as solved.** SAF-40 asks for two ways that share nothing; people at the rear do not have them. What would make it bearable enough to go on studying:
 
 - **The glass door counts again as the second way.** The pipes now stand 719 mm from its opening, jacketed, 77 to 109 °C outside by the author's hand sum. Heat is then no reason to refuse it; a leaking joint or the emergency mouth above would be. The page's sentence "does not count as a way out" should become "not the first way".
 - The steps of that door lie behind the rear half: nobody waits on them or walks round by the pipe corner.

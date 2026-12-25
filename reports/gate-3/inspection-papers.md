@@ -1,6 +1,6 @@
 # Papers for registration, insurance and inspection: drafts
 
-2026-12-25. **Every text here is a DRAFT. Nothing is built, weighed, signed or certified, and nothing says the house is safe or road legal. No label below may be printed or fixed.** Public sources only, read through a page reader; nobody was contacted.
+2026-12-25. **Every text here is a DRAFT. Everything is still to be built, weighed, signed or certified, and nothing says the house is safe or road legal. No label below may be printed or fixed.** Public sources only, read through a page reader; nobody was contacted.
 
 **[A]** marks what an authority or licensed person must give, sign or decide. We cannot fill it in.
 
@@ -12,7 +12,7 @@
 | --- | --- | --- | --- |
 | 1 | Home state, place to live | Nothing | The owner picks a state; its offices decide **[A]** |
 | 2 | Inspector and category | The drawings list below. **The front door is now planned at 818 x 1,986 mm clear,** 5 more each way than the 32 x 78 in (812.8 x 1,981.2) that NOAH asks for the primary way out | Steel chassis is asked, aluminium "requires engineering": **an engineer's proof of ours [A]**; battery, refrigerant; plans approved before the build **[A]** |
-| 3 | Frame, neck, weight | The label texts below, with blanks | Frame proof by a trailer engineer **[A]**; the scale. Newest odds are about 89% really under 12,500 lb and 70% to pass our own 12,250 lb check (not merged) |
+| 3 | Frame, neck, weight | The label texts below, with blanks | Frame proof by a trailer engineer **[A]**; the scale. Newest odds are about 89% really under 12,500 lb and 70% to pass our own 12,250 lb check (still to be merged) |
 | 4 | Battery place | Nothing | Maker, fire engineer **[A]** |
 | 5 | RV standard unread | [25 look-ups](look-ups.md) are ready | The owner's yes |
 | 6 | Lamps, tape, guard | A lamp plan can be drawn once the rear is fixed. **The rear glass door needs a hole of up to 760 x 1,930 mm,** so the three middle lamps go above it | Trailer and layout draw it; the engineer checks **[A]** |
@@ -57,7 +57,7 @@ V.I.N.: [given number - A]
 TYPE: TRAILER
 ```
 
-- **Do the ratings add up?** Two axles 14,000 lb, plus the lowest hitch load we allow, 18% of 12,500 = 2,250, make 16,250 lb against 12,500 (CALCULATED). 571.120, S10.2 asks this of recreation vehicle trailers; for us it may be only a cross-check. Axles are chosen, **tyres are not.** The frame is not proven for this rating.
+- **Do the ratings add up?** Two axles 14,000 lb, plus the lowest hitch load we allow, 18% of 12,500 = 2,250, make 16,250 lb against 12,500 (CALCULATED). 571.120, S10.2 asks this of recreation vehicle trailers; for us it may be only a cross-check. Axles are chosen, **tyres are not.** The frame is still to be proven for this rating.
 - If a frame shop rates the bare trailer, its label stands and the house may not take it over that rating.
 
 ### Cargo label ([49 CFR 571.120](https://www.law.cornell.edu/cfr/text/49/571.120), S10.4)
@@ -86,7 +86,7 @@ HITCH LOAD: [low] TO [high] KG, READ BEFORE EVERY TRIP
 WASTE, GREY AND DRINKING TANKS EMPTY. GARDEN TANKS AT [25] L. 88 KM/H (55 MPH) AT MOST
 ```
 
-The hitch figures are not settled between our threads (planning figure 1,225 kg at most, frame drawn for 1,250, neither proven), so they stay blank. NOAH's page also asks for a plate near the electric panel or in the sink base: maker, number, date, climate zone, design loads, inspecting agency; a transport sticker with the GVWR; and its seal on the hinge side of the main door, which NOAH gives **[A]**.
+The hitch figures are still to be settled between our threads (planning figure 1,225 kg at most, frame drawn for 1,250, neither proven), so they stay blank. NOAH's page also asks for a plate near the electric panel or in the sink base: maker, number, date, climate zone, design loads, inspecting agency; a transport sticker with the GVWR; and its seal on the hinge side of the main door, which NOAH gives **[A]**.
 
 ## 4. Build record
 
@@ -159,7 +159,7 @@ NOAH's page wants at least floor plan, sections, electrical layout, plumbing lay
 
 ## Weak points
 
-- State rules are examples; the home state is not chosen and may ask for other papers.
+- State rules are examples; the home state is still to be chosen and may ask for other papers.
 - Page readings, some from stored copies. The label rules must be read in the original before use.
-- Several figures come from branches not merged yet: the front door and glass door (PR 67), and the weight odds.
-- **Reviewed separately,** 14 findings, all worked in; the corrections were not reviewed again. The worst: the frame shop's number does not settle who certifies the finished house, and the cargo label's title may be false for a full-time home. Its proposal to print the conformity sentence here was not taken up: nobody may sign it yet.
+- Several figures come from branches still to be merged: the front door and glass door (PR 67), and the weight odds.
+- **Reviewed separately,** 14 findings, all worked in; the corrections still need a second review. The worst: the frame shop's number does not settle who certifies the finished house, and the cargo label's title may be false for a full-time home. Its proposal to print the conformity sentence here was not taken up: nobody may sign it yet.

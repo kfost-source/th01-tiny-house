@@ -2,7 +2,7 @@
 
 **Exit:** every requirement testable, budgets close on paper with at least 10% mass margin, legal path chosen. The first three jobs shape the layout, so they start together.
 
-**2026-12-24: go, with conditions. The 10% weight margin is not met yet.** See [closing.md](gate-1/closing.md).
+**2026-12-24: go, with conditions. The 10% weight margin is unmet so far.** See [closing.md](gate-1/closing.md).
 
 | Order | Work | Role | Answers | Tools | Done when |
 | --- | --- | --- | --- | --- | --- |

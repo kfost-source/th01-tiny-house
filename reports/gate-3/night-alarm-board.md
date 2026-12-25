@@ -12,7 +12,7 @@ A closed loop is quiet; open, cut or without power means alarm. **Every loop end
 | --- | --- | --- | --- |
 | Battery gas | Contact of the gas detector | at once | **Everybody out first** |
 | Water in the battery's frame or control box | Contact | at once | Everybody out first |
-| **A half dropped out by itself,** one for each half | Any one of: our contactor's own contact, the maker's box ("giving power allowed" and its contactor), its fuse's contact, or low voltage behind them. **Voltage alone is not enough:** sun, a charger or the capacitor row can hold it up. The red switch and a locked-off half mute it by a contact of their own; a lamp shows the mute, and **the evening test proves it is off** | after 1 s | Everybody out first |
+| **A half dropped out by itself,** one for each half | Any one of: our contactor's own contact, the maker's box ("giving power allowed" and its contactor), its fuse's contact, or low voltage behind them. **Voltage alone falls short:** sun, a charger or the capacitor row can hold it up. The red switch and a locked-off half mute it by a contact of their own; a lamp shows the mute, and **the evening test proves it is off** | after 1 s | Everybody out first |
 | **Heat under the house,** one loop for each half | Switches in a row that open at 60 °C | at once | Everybody out first |
 | **Battery at 45 °C,** one contact for each half | The maker's "charging allowed" together with our 45 °C switch | at once | **Leave today** |
 | **Battery at 53 °C,** one for each half | Two switches of our own at the battery, 53 °C | at once | **Everybody out first** |
@@ -26,7 +26,7 @@ A closed loop is quiet; open, cut or without power means alarm. **Every loop end
 | **Anchor straps** | One loop through all six | after 5 s | As the anchor study says |
 | **Frame against the soil** | Voltage to a small rod, over 5 V alternating or 12 V direct for 1 s; the rod's wire is tested by the board | at once, and the board asks the inlet to open shore | **Stay inside, touch nothing outside, call the site's operator.** With fire or gas: out over the insulated steps. A low reading is never "safe" |
 | Hand | Night switch, TEST, HOUSE EMPTY key, SOMEBODY INSIDE, silence for the cold sound only | | |
-| Itself | Battery charge, siren current between two marks, watchdog, link to the other board | lamp goes dark | not tested: nobody sleeps |
+| Itself | Battery charge, siren current between two marks, watchdog, link to the other board | lamp goes dark | still to be tested: nobody sleeps |
 
 **Smoke is not on this list as an alarm:** the listed smoke and carbon monoxide alarms sound by themselves, also without this board.
 
@@ -68,4 +68,4 @@ mm from the inside of the front wall, the sun wall and the house floor.
 
 Every hole gets a gland against gas and fire. The leads run forward from the plugs, half A and half B in separate pipes. The rails' webs stand at y 352 and 1,794. **To check: the rail's inner flange;** if it reaches y 1,730 all six move together towards the aisle. The rear foot of the power bay at x 3,351 lies over the battery: its bolt must be blind.
 
-Reviewed by a separate reader (Claude): loops melted together, a dropped half held up by the sun, and no input for 45 and 53 °C were the findings here; worked in, not read again.
+Reviewed by a separate reader (Claude): loops melted together, a dropped half held up by the sun, and no input for 45 and 53 °C were the findings here; worked in, second reading still due.

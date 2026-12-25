@@ -108,6 +108,6 @@ If 100 g a kWh were true, a 3.3 Ah cylinder still gives 1.1 g: right at the fron
 
 **Ask first:** makers of RV packs with small cylinders, for a module test that counts cells. Asking needs the owner's yes; published papers do not.
 
-## Not shown
+## Still to be shown
 
 All of it by test. One study gives the yield; that gas and poison go with energy is ASSUMED. The wind rule is rough at these distances. A pack that catches fire as a whole, by crash or water, is over every mark here: then only distance and time are left.

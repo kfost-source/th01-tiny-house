@@ -2,11 +2,11 @@
 
 **Answer 1, summer:** without cooling the house is **dangerous in a Phoenix July and in an Atlanta July**. Rooms reach 48 to 57 °C in Phoenix and 40 to 49 °C in Atlanta. Opening windows does not fix it. **With bare glass, rooms at 28 °C can pass 32 °C 40 minutes after cooling is lost at noon.** Outside screens on all glass double that in Phoenix and more than triple it in Atlanta. Leaving is the first answer. A fan with a wet pad can hold the bed space for a day.
 
-**Answer 2, winter:** in a Minneapolis January the diesel heater holds 18 °C for three days. **Sleeping there ends at a forecast low of -15 °C with both climate units on shore power, -5 with the room unit alone on shore power, +10 on battery until lamps, dehumidifier and water heater are locked off by wire, then +2 with both and +5 with the room unit alone, never in frost with only the garden unit or none** ([second-heat.md](second-heat.md)). Down to -20 °C, 25 L of diesel is 1.5 times the need with real weather; for three days without any sun it is not shown.
+**Answer 2, winter:** in a Minneapolis January the diesel heater holds 18 °C for three days. **Sleeping there ends at a forecast low of -15 °C with both climate units on shore power, -5 with the room unit alone on shore power, +10 on battery until lamps, dehumidifier and water heater are locked off by wire, then +2 with both and +5 with the room unit alone, never in frost with only the garden unit or none** ([second-heat.md](second-heat.md)). Down to -20 °C, 25 L of diesel is 1.5 times the need with real weather; for three days without any sun it is still to be shown.
 
 **Answer 3, damp:** the garden's humidity limit follows the outdoor temperature in winter. That costs almost nothing with winter crops and takes the skylight corner from wet half the time to 6%. Gutters are still needed.
 
-SIMULATED from ASSUMED inputs with the house model of DEC-007, on **floor plan B of the old bumper-pull body**. It must be repeated on the chosen trailer. Nothing is measured. Nothing here calls any state safe.
+SIMULATED from ASSUMED inputs with the house model of DEC-007, on **floor plan B of the old bumper-pull body**. It must be repeated on the chosen trailer. Everything is still to be measured. Nothing here calls any state safe.
 
 ## Three days in July without cooling
 
@@ -96,7 +96,7 @@ Leaving is not enough for people who sleep, are ill or have no car. SAF-21 asks 
 | Behind a curtain, fan without water, 60 L/s | 49.5 / 25.1 °C | 41.0 / 27.2 °C |
 | Whole house, fan and wet pad, 300 L/s | 33.0 / 24.8 °C, 195 L of water a day | 31.4 / 26.4 °C, 107 L |
 
-A curtain is enough, because the fan pushes air out through its gaps, so none of the hot room air comes in. At 50 °C outside and a wet bulb of 24 °C it is about 34.5 °C behind the curtain **only if all goes well.** The reviewer's sums: 36 °C if 15 L/s of room air leak in, 37 °C with a pad that reaches 65% instead of 75%. **So SAF-21 at 50 °C is not shown.**
+A curtain is enough, because the fan pushes air out through its gaps, so none of the hot room air comes in. At 50 °C outside and a wet bulb of 24 °C it is about 34.5 °C behind the curtain **only if all goes well.** The reviewer's sums: 36 °C if 15 L/s of room air leak in, 37 °C with a pad that reaches 65% instead of 75%. **So SAF-21 at 50 °C is still to be shown.**
 
 - **Chosen, provisional, for 20 hours and not proven at 50 °C: a fan that blows 100 L/s of outdoor air through a wet pad to the bed,** the window at the bed **shut**, and a window open in the living room. So the air can leave only through the curtain, and no hot room air gets in. About 6 kg, 25 W (ASSUMED). The diesel heater's own 0.64 kWh battery is idle in summer and runs it for about 20 hours, **not the 24 that SAF-21 asks for.** Slower at night, or a charge from the house, must cover the rest.
 - **Water:** up to 65 L a day in Phoenix, 36 in Atlanta. Without house power the pump stands still, so somebody carries it from the tank's hand valve, 2 to 3 L an hour. Fresh drinking water, once through, never stored, because of germs.
@@ -157,7 +157,7 @@ Diesel heater holding 18 °C, winter crops without lamps (`three_days.py`):
 | Fresh air | Diesel in 72 hours, middle / worst stretch | Worst, shell loses 15% more |
 | --- | --- | --- |
 | 15 L/s, exchanger works | 5.5 / 8.3 L | 9.4 L |
-| Exchanger half iced | 7.0 / 10.5 L | not run |
+| Exchanger half iced | 7.0 / 10.5 L | still to be run |
 | 15 L/s, no recovery at all | 8.5 / 12.9 L | **14.0 L** |
 | 10 L/s, no recovery (the small fan) | 7.1 / 10.8 L | 11.9 L |
 
@@ -171,7 +171,7 @@ Diesel heater holding 18 °C, winter crops without lamps (`three_days.py`):
 | Low down to -25 °C, for a forecast 5 K wrong, 15 L/s, no sun | 18.3 | 27.5 |
 | Any cold, 15 L/s, no sun at all | 20.7 | 31.1 |
 
-- **25 L are carried: met with real weather, not shown for three days without sun.** Two reviewers' own sums read 7 to 16% higher, which makes the third row 27 to 29. At a steady -37 °C it is about 27 L before the reserve: not met.
+- **25 L are carried: met with real weather, still to be shown for three days without sun.** Two reviewers' own sums read 7 to 16% higher, which makes the third row 27 to 29. At a steady -37 °C it is about 27 L before the reserve: unmet.
 - The exchanger we looked at shuts its fresh-air damper below -25 °C.
 - **Frost heaters** for battery box and tanks: 1.4 kWh/day in the middle stretch, **5.2 in the worst**. If they are cut, tanks and pipes must be drained and the battery not charged.
 - **The heater's own battery** holds 0.64 kWh; three days need 1.4 to 2.9. The house has to charge it with up to 60 W.
@@ -212,9 +212,9 @@ Both indoor units hold a gas that burns and is heavier than air. The example uni
 
 - **Chosen, provisional: the trough. It is the best simple way found, but it does not reach the aim of 25% with any margin.** An earlier version of this report said 15%; that holds only for the first second, before gas lies on the floor. 150 mm deep, evenly spaced holes, about 2 kg each (ASSUMED).
 - **Where:** level under the whole box, whose floor opens into it, at least 1.5 m above the floor. The 3 m run along the wall and are longer than the unit (0.73 m), so the trough sticks out on both sides. Open at the top, holes all along the bottom, nothing under it down to the floor. The gas falls into the room as a curtain; it is not led outdoors. All numbers are for 0.49 kg out within one minute.
-- **The holes are not solved.** The gas may arrive pure or mixed with the air in the box. 55 cm² of holes spread pure gas well, with 9 cm of it standing in the trough, but a one-to-one mix would need 52 cm and runs over the rim. 200 cm² pass the mix at 4 cm, but pure gas is then only 7 mm deep, so a slight tilt sends it to one end. The gas falls as a wide curtain and takes in more air. The published entrainment of a free line plume is [0.11 ± 15%](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/what-is-the-entrainment-coefficient-of-a-pure-turbulent-line-plume/C67202107351BAD3AB502216A2A5531B); we used 0.10, and 0.07 along a wall. Measurements with a falling heavy gas were not found.
+- **The holes are still to be solved.** The gas may arrive pure or mixed with the air in the box. 55 cm² of holes spread pure gas well, with 9 cm of it standing in the trough, but a one-to-one mix would need 52 cm and runs over the rim. 200 cm² pass the mix at 4 cm, but pure gas is then only 7 mm deep, so a slight tilt sends it to one end. The gas falls as a wide curtain and takes in more air. The published entrainment of a free line plume is [0.11 ± 15%](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/what-is-the-entrainment-coefficient-of-a-pure-turbulent-line-plume/C67202107351BAD3AB502216A2A5531B); we used 0.10, and 0.07 along a wall. Measurements with a falling heavy gas are still to be found.
 - **No pipe joint indoors outside the box,** or it is 44% again. Joints and coil sit above the trough; the pipe leaves through a sleeve open to the outside.
-- **Water** from a blocked condensate drain drips through the holes: a drain at one end and a drip sensor. Whether the maker allows a box and ducts is not known.
+- **Water** from a blocked condensate drain drips through the holes: a drain at one end and a drip sensor. Whether the maker allows a box and ducts is still unknown.
 - **Test:** the same volume of carbon dioxide in an empty, aired house, nobody inside, with a meter read from outdoors.
 
 **What runs after a leak** (`leak_fans.py`, reviewed; provisional, not to be switched on before the maker or a refrigeration technician has confirmed it and that no motor can light the gas):
@@ -237,7 +237,7 @@ Both indoor units hold a gas that burns and is heavier than air. The example uni
 **Garden, the unit's fan running and the sensor dead:** 18%, or 23% with the garden 5 K warmer, if the leak takes 4 minutes. **29 to 32% if it takes one.** A sensor that stops the fan within 15 or 30 seconds keeps it at 10 or 19%.
 
 - **In a closed bed space** it would be 21% mixed and 100% in the layer on the floor. That is why no unit hangs there.
-- **A slot in the garden front from 612 to 674 mm, about 1,120 cm², instead of the opening at the floor** (`garden_leak.py`, formula of two openings): 19% of the limit, 23 with a warm garden, 30 if all leaks within a minute, the same as before, **for gas that mixes above the trays.** It does not help gas that gets under them: about 1.1 m³ lies below the slot, and half of the charge there would be 74% of the limit, all of it 147%. So: the smaller gap at the floor stays open too; no joint, valve or refrigerant pipe below the slot; pumps, switches and plugs there that cannot light gas; a second sensor at the floor under the trays. Not met as SAF-25, a test decides.
+- **A slot in the garden front from 612 to 674 mm, about 1,120 cm², instead of the opening at the floor** (`garden_leak.py`, formula of two openings): 19% of the limit, 23 with a warm garden, 30 if all leaks within a minute, the same as before, **for gas that mixes above the trays.** It does not help gas that gets under them: about 1.1 m³ lies below the slot, and half of the charge there would be 74% of the limit, all of it 147%. So: the smaller gap at the floor stays open too; no joint, valve or refrigerant pipe below the slot; pumps, switches and plugs there that cannot light gas; a second sensor at the floor under the trays. Unmet as SAF-25, a test decides.
 - **Gas falling from a trough thins out slowly** (`leak_plume.py`, textbook formula, coefficient from memory; along a wall [newer measurements](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/comparison-of-entrainment-in-turbulent-line-plumes-adjacent-to-and-distant-from-a-vertical-wall/E6AB1C72E8E9C42A76DD9F317B1F6E3C) make it up to a fifth worse). One metre below, as share of the burnable limit:
 
 | The whole charge comes down over | in 4 minutes, free | in 4 minutes, along a wall | in 1 minute, free | in 1 minute, along a wall |
@@ -252,10 +252,10 @@ Both indoor units hold a gas that burns and is heavier than air. The example uni
   - **Folding table and people under the troughs: no,** until a test has passed. If the charge comes down within a minute over 3 m, it is 40% of the burnable limit at 0.8 m below and over 100% at 0.3 m; from one end of the trough 136 to 252%. That is above the 25% for people, and phones, laptops and chargers would lie in it. Nobody sits and nothing stands under a trough.
   - **A table 36 mm above the slot** would not collect gas under it, but it stands under the trough, so it goes.
   - **The wall heater at x 2,080 is out** (2026-12-25).
-  - **The slot stays at 612 to 674 mm.** SAF-25 stays not met.
-- **The room unit holds 0.53 kg, not 0.49** (maker's data found on 2026-12-25). Its figures above rise by about 8%: trough 24 to 28% instead of 22 to 26, own fan 27% at the outlet instead of 25.
+  - **The slot stays at 612 to 674 mm.** SAF-25 stays unmet.
+- **The room unit holds 0.53 kg instead of 0.49** (maker's data found on 2026-12-25). Its figures above rise by about 8%: trough 24 to 28% instead of 22 to 26, own fan 27% at the outlet instead of 25.
 - Never more than 0.55 kg in one unit. **On a leak the doorway fan must not start,** and the alarm means "gas, get out".
-- **SAF-25 is not met until the trough is tested and a refrigeration technician has judged it.**
+- **SAF-25 is unmet until the trough is tested and a refrigeration technician has judged it.**
 
 ## Mushroom box and the backup heater
 
@@ -266,7 +266,7 @@ The box fan must run while its door is open, but no exhaust fan may run with the
 - **When the box is shut,** its own small exhaust must stop as well while the heater runs, or take its air from outdoors in a closed box. The second is better, because mushrooms need the air all day.
 - Compared: more make-up air keeps the fan and the heater running together, but one stopped supply fan then makes the danger, and nobody notices.
 
-## The garden on the road in summer (2026-12-25, not reviewed yet)
+## The garden on the road in summer (2026-12-25, review still due)
 
 Units and lamps off, bare glass, 22 °C at the start, Phoenix day of 40 °C (CALCULATED on the old body, `sim/moisture/garden_on_road.py`):
 
@@ -321,6 +321,6 @@ Half a degree is kept to spare. What it costs in January:
 - **Hand checks:** diesel, 35 W/K at 41 K plus air at about 8 W/K is 1.8 kW, or 127 kWh in 72 hours; people, sun and equipment give back a good part, the model needs 68 kWh, 8.3 L. Air, 0.0104 L/s from two people awake into 15 L/s is 693 ppm above outdoors.
 - **Reviewed:** the first version by a separate reviewer, 11 findings; the redone runs by a second one, 7 findings. That one rebuilt the house in a model of their own and got the same peak of 57.4 °C. All were acted on.
 - **Third reviewer, own models:** 12 findings on everything added since: bed space in deep frost, gas on the floor, one fan too few, fuel at the low end, restart rule, untested starts of the leaving rule, wrong labels. All acted on.
-- **Not yet reviewed:** what was added because of it.
+- **Still to be reviewed:** what was added because of it.
 - **Assumed:** 150 and 300 L/s through open windows, 100 W of equipment, how much plants breathe out in the dark, one factor per cold spot although it was computed for steady weather.
-- **Unproven:** all of it, until a real house is measured. Heat stress of real people was not modelled.
+- **Still to prove:** all of it, until a real house is measured. Heat stress of real people was not modelled.

@@ -1,6 +1,6 @@
 # The whole house on floor plan 5, second draft in FreeCAD, STEP and Blender
 
-**2026-12-25. Design draft for looking at and for finding conflicts. Not released, not reviewed by a second person, nothing here is shown to be strong, tight, safe or legal.**
+**2026-12-25. Design draft for looking at and for finding conflicts. Still to be released, review by a second person still due, nothing here is shown to be strong, tight, safe or legal.**
 
 Stands on: floor plan 5 (gate2/interior-short 5844de14), trailer frame version 1 (gate1/neck-frame d4b363aa), battery in the floor (gate2/floor-pack afbea51a), garden plumbing (gate3/machine-in-house cf52e594), parts library (gate2/parts-library baae4a91).
 
@@ -41,8 +41,8 @@ The drawn mass, 3,526 kg, is **not the weight of the house**. Blocks carry the p
 
 ## Open points
 
-1. Garden's side: the six points at the end of `reports/gate-3/garden-pipes.md`. The first tray is 40 mm shorter now (their point 4); side wall 1 in two pieces with hooks, the rack's lowest tie at z 518 to 543 and folds of 25 at most are not drawn.
-2. The fixed grip at the front door and the grab bar in the bath wall were the same bar. It is sunk into the wall with a closed box (SHL-WIN-2305). Its fixing has not been calculated.
+1. Garden's side: the six points at the end of `reports/gate-3/garden-pipes.md`. The first tray is 40 mm shorter now (their point 4); side wall 1 in two pieces with hooks, the rack's lowest tie at z 518 to 543 and folds of 25 at most are still to be drawn.
+2. The fixed grip at the front door and the grab bar in the bath wall were the same bar. It is sunk into the wall with a closed box (SHL-WIN-2305). Its fixing is still to be calculated.
 3. The bed's boards stand 2 mm off the floor to clear a glued angle.
 4. Seen in the pictures: the fire extinguisher stands in the way at the foot of the stairs, on the way out from the bed. By floor plan 5 it covers y 1,612 to 1,712 at x 1,172 to 1,262; the stairs run from y 1,638 to 2,146, so 434 of their 508 mm stay free beside it (CALCULATED). Its place needs another look.
 5. No separate reader has looked at this draft. The dosing machine's holder needs one too.

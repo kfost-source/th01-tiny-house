@@ -15,17 +15,17 @@
 - **Changed on 2026-12-25:** power off and measured before anybody works outside at the house, waste tanks after it; ten minutes later for two people. Hitching only with gusts under 6 m/s in the forecast.
 - **What makes the day long:** leaving takes two people about 4 hours, of it half an hour for straps, ladders and prop, which must stay until everybody is up. Arriving takes about 4 hours, mostly anchors.
 - **What was moved to the evening before:** boxes, dosing machine, harvest, waste tanks, water heater off. Ground panels too: in the morning they are wet with dew and may not be touched.
-- **Six anchors, only on firm, dry ground up to 1 degree; on wet, soft, steeper or icy ground nobody sleeps there,** because the ten asked for there have no places on this house (strap bracket study and coordinator, 2026-12-25, provisional). A storm of 45 m/s is not shown to be held. Each place keeps its own six; none ride in the truck. So have a second place in mind: the ground may turn out wet.
+- **Six anchors, only on firm, dry ground up to 1 degree; on wet, soft, steeper or icy ground nobody sleeps there,** because the ten asked for there have no places on this house (strap bracket study and coordinator, 2026-12-25, provisional). A storm of 45 m/s is still to be shown to be held. Each place keeps its own six; none ride in the truck. So have a second place in mind: the ground may turn out wet.
 - **Heat:** above 30 °C forecast, drive in the morning, 5 hours at most, garden glass covered. Two people who start at 05:00 are on the road at about 08:50; stopped by noon, that is about 130 miles.
 - **Rain, dark, wind, an anchor that fails:** not in the times. The anchors come before anyone goes in, at every night's stop.
 
 ## Where the minutes come from
 
-Arrival: `reports/gate-4/faster-anchors.md` and `fast-setup.md` (branch `gate4/anchor-stand-in-plan`), with a battery driver that is not chosen, a pull test under a tripod and the power off first: 222 minutes for two. With one who only watches, 281: their 335 less the 54 the driver saves (CALCULATED). 10 more for ladders off the rack and water for the garden (`garden/moving-day.md`, branch `gate3/garden-moving-day`). Leaving: our own guesses, except four steps named in the table. Road: 45 mph on average, a stop of 20 minutes every 2 hours, 10 minutes for wheel nuts (ASSUMED).
+Arrival: `reports/gate-4/faster-anchors.md` and `fast-setup.md` (branch `gate4/anchor-stand-in-plan`), with a battery driver that is still to be chosen, a pull test under a tripod and the power off first: 222 minutes for two. With one who only watches, 281: their 335 less the 54 the driver saves (CALCULATED). 10 more for ladders off the rack and water for the garden (`garden/moving-day.md`, branch `gate3/garden-moving-day`). Leaving: our own guesses, except four steps named in the table. Road: 45 mph on average, a stop of 20 minutes every 2 hours, 10 minutes for wheel nuts (ASSUMED).
 
 ## Open
 
 - How the weight on the hitch is read at a public scale: it needs the truck's own loaded weight from before.
-- Where the empty house may stand overnight on the way. A first sum, coupled to the truck with nobody inside, exists but is not reviewed, and SAF-17 does not allow it.
+- Where the empty house may stand overnight on the way. A first sum, coupled to the truck with nobody inside, exists but still needs a review, and SAF-17 does not allow it.
 - That the garden's pumps work with tanks so low.
-- **A separate reviewer had 14 findings** on this, the rear axle and the ladder hooks; the worst: the latest arrival held only for dry daylight, no wind or scale limit on the sheet. All acted on, not reviewed again.
+- **A separate reviewer had 14 findings** on this, the rear axle and the ladder hooks; the worst: the latest arrival held only for dry daylight, no wind or scale limit on the sheet. All acted on, second review still due.

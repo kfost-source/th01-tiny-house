@@ -1,6 +1,6 @@
 # Testing a ground anchor without pulling on the house
 
-> **On paper only. DO NOT BUILD FROM THIS.** Nothing was made, pulled or tried, and nothing here is called safe.
+> **On paper only. DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** Nothing was made, pulled or tried, and nothing here is called safe.
 
 **Question (SAF-17):** each ground anchor is pulled before people sleep in the house. Pulling against the house pushes its legs and tyres sideways ([bracket report](strap-bracket.md)). What can one person carry that does it alone?
 
@@ -10,7 +10,7 @@
 - **To carry: about 57 kg.** Tripod 18 kg in pieces, tools 21, six side plates 18. **About $1,100,** of which $620 for hoist and scale is already in the bracket report, and $120 for the plates.
 - **Minutes, one person: 13 for each anchor.** Six anchors about 138 in all, ten 226. Before: 108 and 176.
 - **Nothing ready-made fits.** What reaches 14 kN is either 125 kg and $5,000, or small, for bolts in concrete.
-- **The stand works on paper. The anchor is now the weak link:** its shaft would probably bend in this test, and just the same in a storm. So using the same six anchors again at every stop is not shown to work.
+- **The stand works on paper. The anchor is now the weak link:** its shaft would probably bend in this test, and just the same in a storm. So using the same six anchors again at every stop is still to be shown to work.
 - **Not a job for one person alone,** because a tight line ends on the side they cannot see.
 
 ![One line pulls up and sideways](../../sim/anchor-stand/stand.svg)
@@ -22,8 +22,8 @@ CALCULATED by `sim/anchor-stand/stand.py` unless marked. The rule is 14 kN along
 | Tester | Pull | Weight | Price | Why not |
 | --- | --- | --- | --- | --- |
 | [American Earth Anchors AL9000](https://americanearthanchors.com/al9000-electric-hydraulic-120v-anchor-locker-and-pull-tester/), tripod | 40 kN | 125 kg | $5,000, page says sold out | too heavy, needs 120 V |
-| [MacLean load locker](https://www.macleancivilproducts.com/product/manta-ray/manta-ray-installation-equipment/manta-ray-load-locker) | 178 kN | 68 to 72 kg | not shown | too heavy |
-| Same, by hand (LL-2) | 36 kN | 35 kg | not shown | closest; no page says that it pulls at a slant |
+| [MacLean load locker](https://www.macleancivilproducts.com/product/manta-ray/manta-ray-installation-equipment/manta-ray-load-locker) | 178 kN | 68 to 72 kg | still to be shown | too heavy |
+| Same, by hand (LL-2) | 36 kN | 35 kg | still to be shown | closest; no page says that it pulls at a slant |
 | [Hydrajaws 2000, for hire in Britain](https://ashsafety.com/anchorTest.htm) | 20 kN | 8 kg packed | £160 a week | legs 13 cm apart, straight pull only |
 
 None is described as pulling at a slant. We found none for hire in the USA that does; we did not ask anybody.
@@ -40,7 +40,7 @@ None is described as pulling at a slant. We found none for hire in the USA that 
 
 > **Correction, 2026-12-25: the tripod as drawn does not fit beside the wheels.** At the rear anchors one foot would stand 30 cm deep in a tyre, at the middle one on the sun side 6 cm. That foot has to turn outward; the legs then carry 37, 25 and 38%. Rear anchors ahead of the wheels are now proposed, because the batteries take the old place: [battery-and-straps.md](battery-and-straps.md).
 
-> **Electricity, newest order. The electrical thread's reviewer has confirmed the limits; the order itself is judgement, not calculated:** [faster-anchors.md](faster-anchors.md), branch gate4/buying-order. It replaces the shorter order here. New: the limit is **12 V direct, but only 5 V alternating,** and being under it is no proof, only no alarm. If it is still high after switching off: stay inside, call the electrician, **and the site operator, because the post's breaker does not open its earth wire.** Nobody on the grass touches plug, cord or house. If the battery gas alarm has sounded, nobody goes in, whatever the carbon monoxide meter says. **The plug alone brings the post's earth to the frame, even with its breaker off.** So whoever holds the test line: post breaker off first, then the plug out, and that person keeps the plug. Every new post is tested too. The voltage from frame to soil has to show inside and outside, with a test button, because a broken wire to the stake reads zero. The step up from the grass must be insulated; metal joined to the frame protects nobody.
+> **Electricity, newest order. The electrical thread's reviewer has confirmed the limits; the order itself is judgement, still to be calculated:** [faster-anchors.md](faster-anchors.md), branch gate4/buying-order. It replaces the shorter order here. New: the limit is **12 V direct, but only 5 V alternating,** and being under it is no proof, only no alarm. If it is still high after switching off: stay inside, call the electrician, **and the site operator, because the post's breaker does not open its earth wire.** Nobody on the grass touches plug, cord or house. If the battery gas alarm has sounded, nobody goes in, whatever the carbon monoxide meter says. **The plug alone brings the post's earth to the frame, even with its breaker off.** So whoever holds the test line: post breaker off first, then the plug out, and that person keeps the plug. Every new post is tested too. The voltage from frame to soil has to show inside and outside, with a test button, because a broken wire to the stake reads zero. The step up from the grass must be insulated; metal joined to the frame protects nobody.
 
 > **The pull stays at 14 kN along the strap.** 9 kN, asked for a while, is enough only as long as all six hold; with a rear one lost the next gets 14.8 with 1.3 on the wind (shell, reviewed; [more](way-out-after-slide.md#one-strap-gone-the-next-one-and-the-slide)). Shell has withdrawn the 9.
 
@@ -72,7 +72,7 @@ None is described as pulling at a slant. We found none for hire in the USA that 
 - **Every anchor needs a plate beside its shaft,** 46 x 34 cm, 7.5 cm from the shaft on the side of the pull, top level with the grass ([rule](https://www.law.cornell.edu/cfr/text/24/3285.402), [Florida's list](https://www.flhsmv.gov/pdf/dealerservices/anchlist.pdf)). Without one the shaft bends right through at about 2 kN sideways. In the test series a bare one gave only about 5 kN at 40 degrees after moving 10 cm.
 - **With the plate our sum still says it bends:** 2,370 N m against 400 for a 3/4 inch shaft. Yet approved pairs of anchor and plate of this size hold 14 kN with 21 in reserve, by pull tests. They may move 7.5 cm sideways while doing so. **So: buy only a listed pair, for the soil class, and expect bending.**
 - **Nobody tested them for being screwed out and used again.** A bent shaft, a gap that stays or a cracked weld means that anchor is not used again. This hits the plan to carry anchors from place to place.
-- **Front anchors:** the test line runs 17 and 27 degrees off the strap, and a flat plate is weak edge-on. Set it halfway between the two. Not shown to be enough; a plate that works both ways would be better.
+- **Front anchors:** the test line runs 17 and 27 degrees off the strap, and a flat plate is weak edge-on. Set it halfway between the two. Still to be shown to be enough; a plate that works both ways would be better.
 - **No part is chosen yet between block and anchor head.** The usual head has slots for a steel band, no eye. The joint must sit low, use both slots and hold 21 kN. The strap's shackle has the same gap.
 
 ## The parts of the stand
@@ -112,8 +112,8 @@ Switching the power off and measuring it again afterwards comes on top, about 8 
 
 ## Checks
 
-- **Two separate reviews.** The first turned our first design down with 9 findings; the line round a block is that reviewer's idea. The second, 6 findings: the shaft bends even with a plate, plates face wrong on crosswise lines, no joint for the block, stronger upward pull, feet on the soil cone, places to stand. All are written in or listed as open. **The last corrections, the middle-to-middle line among them, were not reviewed again.**
+- **Two separate reviews.** The first turned our first design down with 9 findings; the line round a block is that reviewer's idea. The second, 6 findings: the shaft bends even with a plate, plates face wrong on crosswise lines, no joint for the block, stronger upward pull, feet on the soil cone, places to stand. All are written in or listed as open. **The last corrections, the middle-to-middle line among them, still need a second review.**
 
-## Not shown
+## Still to be shown
 
 The anchor with its plate, bent, unscrewed and used again; the joint at its head; the tripod loaded above its test; hoist and scale in this height; the block's loss; false help from the feet. One real anchor in wet soil would answer most of it. A structural engineer has to accept the way of testing.

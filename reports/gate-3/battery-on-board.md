@@ -29,7 +29,7 @@ Distances straight from the nearer unit, m. Gas and carbon monoxide in light win
 | 5 | Far over all marks | None for the bed |
 
 - **On the outside of a long wall there is no room.** The law allows 2,591 mm of width (102 in), the body has 2,420. A unit is 193 to 247 mm deep and needs a gap. Only a notch into the body works; behind the wheels it is 690 mm long, one unit a side.
-- **On a carrier that slides or swings out when parked,** 2 m from the wall: the bed is then about 7.7 m away and the poison about 45% less, still too much. Must be done at every stop. Weight and locks not looked at.
+- **On a carrier that slides or swings out when parked,** 2 m from the wall: the bed is then about 7.7 m away and the poison about 45% less, still too much. Must be done at every stop. Weight and locks still to be looked at.
 - **On the roof:** gas has the best way off there, but 280 kg at the top of a house that tips at about 0.5 g, in the sun, lying in a position no test covers. Not looked at further.
 - **Two units apart** does not make one unit's gas less. It keeps one fire from becoming two. No paper we read shows that one burning unit leaves the other whole.
 
@@ -55,14 +55,14 @@ Distances straight from the nearer unit, m. Gas and carbon monoxide in light win
 | --- | --- | --- |
 | Light it at once | No burnable gas, carbon monoxide mostly gone, the hot smoke rises | Flame 0.9 to 2.3 m high at our wall; a late spark is an explosion. The poison stays |
 | Water mist | Washes some poison out | Water on live batteries, frost, and cold gas stays low |
-| **Lime around the vents, open above and below** | Lime binds hydrogen fluoride; some 300 g would do for four cells on paper, ten times as much stays light | The gas must touch it without being held in. Nobody has shown that for such a unit |
+| **Lime around the vents, open above and below** | Lime binds hydrogen fluoride; some 300 g would do for four cells on paper, ten times as much stays light | The gas must touch it without being held in. It is still to be shown that for such a unit |
 
 ### A pipe from the unit's own gas outlet: the one way that could change the result
 
 The interfaces thread summed outlets in wind (`gas-in-wind.md`, `gate3/battery-carts`). One fast cell of 220 L, battery at the rear: gas at the bed windows 0.6% from an outlet low at the rear, 0.8 flush with the roof, **0.08 from a pipe 1.5 m above the panels.** With 16 to 36 g a kWh that is about 70 to 160 ppm for half a minute, **for the first time under the mark for danger to life in ten minutes; lasting harm (95 ppm) is not ruled out.** But:
 
 - It must catch nearly all. **A hood of ours does not, or becomes the closed box we could not vouch for.** A pack with a tight case and its own threaded outlet might: Victron names one for its SuperPack NG.
-- **For that pack no fire test of a whole unit was found.** Not known: whether the case holds, whether the pipe stays free, whether the mixture in it burns back into the pack, or six packs do so together.
+- **For that pack no fire test of a whole unit was found.** Still unknown: whether the case holds, whether the pipe stays free, whether the mixture in it burns back into the pack, or six packs do so together.
 - The gain rests on one assumed factor for the height. Calm air is not summed.
 - **So not "take Victron", but the question for every maker:** a unit fire test **with the outlet piped,** litres, seconds, and how much still came out at the case.
 
@@ -70,12 +70,12 @@ The interfaces thread summed outlets in wind (`gas-in-wind.md`, `gate3/battery-c
 
 - **Gas needs 3 to 11 seconds** to the bed windows (2 to 0.5 m/s of wind). Two people need 53 to 99 seconds for the ladders, after waking and dressing for nothing. So an alarm on gas is always too late to be ahead of it.
 - **Leaving at the first cell's signal shortens the poison, not its strength:** in the slow failure, out after 100 seconds means about two thirds of the gas is still to come. One goes down through the first third. Better, not enough: the mark is passed from the start.
-- **An alarm at overheating, about three minutes before the first gas, would change the result:** it might be enough: up to 99 seconds for the ladders leave 81 for waking, dressing and getting clear. Not shown. Cells heated from outside warm up for minutes; a cell that fails from inside may not. **No maker's paper we read gives the time from first warning to first gas.** To be measured in the test below. Until then we count on none.
+- **An alarm at overheating, about three minutes before the first gas, would change the result:** it might be enough: up to 99 seconds for the ladders leave 81 for waking, dressing and getting clear. Still to be shown. Cells heated from outside warm up for minutes; a cell that fails from inside may not. **No maker's paper we read gives the time from first warning to first gas.** To be measured in the test below. Until then we count on none.
 
 ## What must change in the plan for place 1
 
 1. **Two notches behind the wheels, about 400 deep.** 690 mm is the gross length, wheel box to outer face; with the end wall kept some 540 to 610 are left. **A unit of 465 mm just fits, one of 566 or 609 does not.**
-2. **Low or high in the notch? Low, on three conditions.** Low (underside 445 mm under the floor, top 0.55 m above it) takes less of the room, weighs some 60 kg less and is a little farther from the windows. But gas from the bottom of the case would run under the floor. So: **(a)** a tight steel plate between notch and underfloor space, reaching as far below the unit as the road allows, a hanging flap to the ground when parked; **(b)** the notch's ceiling is no flat lid: smooth, shield E, rising outward by at least 1 in 2, no lip, so that light gas runs out; **(c)** shield and steel on the outer wall above it **up to the roof edge,** not 0.9 m: our flames reach 0.9 to 2.3 m. Judgment; how much still goes under the house: not shown. High without a lid, open to the sky, is as good for gas but costs the full height of the room's corner.
+2. **Low or high in the notch? Low, on three conditions.** Low (underside 445 mm under the floor, top 0.55 m above it) takes less of the room, weighs some 60 kg less and is a little farther from the windows. But gas from the bottom of the case would run under the floor. So: **(a)** a tight steel plate between notch and underfloor space, reaching as far below the unit as the road allows, a hanging flap to the ground when parked; **(b)** the notch's ceiling is no flat lid: smooth, shield E, rising outward by at least 1 in 2, no lip, so that light gas runs out; **(c)** shield and steel on the outer wall above it **up to the roof edge,** not 0.9 m: our flames reach 0.9 to 2.3 m. Judgment; how much still goes under the house: still to be shown. High without a lid, open to the sky, is as good for gas but costs the full height of the room's corner.
 3. **Rear glass door:** its edge is about 0.86 to 0.95 m from the unit's edge, so **the 0.91 of published rules is not sure;** the door may have to move some 100 mm toward the middle. For hob and power bay fires. **In a battery fire never.** **Kitchen window** (x 3,790 to 4,376) over the far notch and **garden window** (to x 3,515, 0.6 m from the sun-side notch): the first shut for good or moved, the second ends at x 3,220 or has fire-rated glass and never opens. The hood's outlet and its new air opening ahead of x 3,220 as well.
 4. **The rear roof panel** reaches over both notches. A flame of 0.9 to 2.3 m can reach it and its live cables. It gets narrower or goes; the shield goes up over the roof edge.
 5. **Dosing machine** (to x 4,613, in the sun side's corner) and **kitchen** (to 4,666) must each give way by about half a metre. That is layout's problem to solve, and it may not be solvable.
@@ -95,7 +95,7 @@ The interfaces thread summed outlets in wind (`gas-in-wind.md`, `gate3/battery-c
 
 ## Go, or stay inside?
 
-**Staying in is not shown to be better.** Less gas comes in than is outside, but it enters most at the rear, stays after the burst, and nobody in bed can hear whether the wall holds. **Proposed rule for the guides, for a fire engineer to judge:**
+**Staying in is still to be shown to be better.** Less gas comes in than is outside, but it enters most at the rear, stays after the burst, and nobody in bed can hear whether the wall holds. **Proposed rule for the guides, for a fire engineer to judge:**
 
 - **Battery alarm: get out. Do not look for the fire.**
 - **In bed:** the window on the side the alarm does **not** name. So the alarm must say "sun side" or "door side"; none is chosen yet. If it says nothing: the window without smoke.
@@ -115,6 +115,6 @@ Also: seconds from the first warning of heat to the first gas.
 
 **How far short is place 1?** Poison at the bed windows 2.5 to 6 times too much, scaled to five minutes. Burnable gas passes in the slow failure, fails with a fast cell (1.7 against 1.4%) and on a calm night, where 10 m would be needed and there are 5.3. Front door: twice the mark, so people in the rooms are worse off than those in bed.
 
-## Not shown
+## Still to be shown
 
-Everything by test. The wind rule is made for 100 m and more. It knows no house, no wake behind it, no rising heat. The unit's gas is Discover's, not EG4's. The new plan is not drawn; crash, salt, weight, width with lamps and brackets, garden loss: other threads. **Reviewed** by one separate reviewer, 7 findings on the first version with the rear wall in front, all acted on; the worst: "stay inside may be better" was not supported, and gas was said to pass where only the slow failure does. **The new order and the parts on pipe and early leaving had a second reviewer, 5 findings, all acted on: distances had been taken from the unit's middle, and the way out did not say which side.** The answer on low or high in the notch came after that and was not reviewed.
+Everything by test. The wind rule is made for 100 m and more. It knows no house, no wake behind it, no rising heat. The unit's gas is Discover's, not EG4's. The new plan is still to be drawn; crash, salt, weight, width with lamps and brackets, garden loss: other threads. **Reviewed** by one separate reviewer, 7 findings on the first version with the rear wall in front, all acted on; the worst: "stay inside may be better" was not supported, and gas was said to pass where only the slow failure does. **The new order and the parts on pipe and early leaving had a second reviewer, 5 findings, all acted on: distances had been taken from the unit's middle, and the way out did not say which side.** The answer on low or high in the notch came after that and still needs a review.

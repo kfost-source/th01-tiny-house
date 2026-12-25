@@ -1,17 +1,17 @@
 # The bracket between house and ground anchor
 
-> **On paper only. DO NOT BUILD FROM THIS.** Nothing was made, pulled or tried. The frame it bolts to is not approved yet.
+> **On paper only. DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** Nothing was made, pulled or tried. The frame it bolts to is not approved yet.
 
 **Question (SAF-17):** each ground anchor is pulled with 14 kN along its strap before people sleep in the house. What holds that strap on the aluminium rail, how does one person tighten it, and how do they see that it is tight?
 
 **Answer:**
 
 - **Two aluminium ears on the rail with a steel bar between them, exactly where a cross-member already joins the rail from inside.** They use its four bolts, only longer. No new hole, no weld, nothing under the rail. The pull goes into the cross-member instead of bending the rail sideways.
-- **It is ready on paper for only two of the six places, the two in the middle.** The two rear ones need the rear cross-member 100 mm further forward. The two front ones need a part of their own on the neck's steel, not drawn. **Ten places do not exist on this house.**
+- **It is ready on paper for only two of the six places, the two in the middle.** The two rear ones need the rear cross-member 100 mm further forward. The two front ones need a part of their own on the neck's steel, still to be drawn. **Ten places do not exist on this house.**
 - **Bought turnbuckle, short chain, and a spring across a loop of the chain. Loop straight means tight.**
 - **Weight for six: about 20 kg on the house, 23 in the truck. Price about $1,900,** plus about $660 for hoist, scale and meter.
-- **Not met: letting go.** Six straps take one person 3 to 4 minutes, SAF-17 allows 2.
-- **Pulling the anchors against the house, as the anchor report plans it, is not shown to be safe for the legs.** We advise a stand over the anchor.
+- **Unmet: letting go.** Six straps take one person 3 to 4 minutes, SAF-17 allows 2.
+- **Pulling the anchors against the house, as the anchor report plans it, is unproven as safe for the legs.** We advise a stand over the anchor.
 
 ![Cut across the house, and the bracket from outside](../../sim/strap-bracket/bracket.svg)
 
@@ -50,7 +50,7 @@ So the sums use 21 kN, and 1.0 or more to yield there is 1.5 or more at the test
 | Steel bar | 1.7 | 1.7 | 1.7 |
 
 - **The frame's own angle is the weakest part.** At the 14 kN test it has 1.6 to yield, where 1.5 is asked. A 16 mm one, or a thick washer plate at the two upper bolts, would lift it: trailer thread.
-- **40 degrees, not 45:** the driver gets more room beside the wall, and the line gets long enough for its parts.
+- **40 degrees instead of 45:** the driver gets more room beside the wall, and the line gets long enough for its parts.
 - **An upright auger is pulled as hard sideways as upward.** It needs a plate beside its shaft, 3 kg each, and even so the shaft may bend: [anchor-stand.md](anchor-stand.md). Not in the weight here.
 
 ## Parts for one place
@@ -85,9 +85,9 @@ A polyester ratchet strap is lighter and cheaper, but gives. [Up to 7% at its ra
 
 ## The pull test
 
-> **Electricity, newest order. The electrical thread's reviewer has confirmed the limits; the order itself is judgement, not calculated:** [faster-anchors.md](faster-anchors.md), branch gate4/buying-order. It replaces the shorter order here. New: the limit is **12 V direct, but only 5 V alternating,** and being under it is no proof, only no alarm. If it is still high after switching off: stay inside, call the electrician, **and the site operator, because the post's breaker does not open its earth wire.** Nobody on the grass touches plug, cord or house. If the battery gas alarm has sounded, nobody goes in, whatever the carbon monoxide meter says. **The plug alone brings the post's earth to the frame, even with its breaker off.** So whoever holds the test line: post breaker off first, then the plug out, and that person keeps the plug. Every new post is tested too. The voltage from frame to soil has to show inside and outside, with a test button, because a broken wire to the stake reads zero. The step up from the grass must be insulated; metal joined to the frame protects nobody.
+> **Electricity, newest order. The electrical thread's reviewer has confirmed the limits; the order itself is judgement, still to be calculated:** [faster-anchors.md](faster-anchors.md), branch gate4/buying-order. It replaces the shorter order here. New: the limit is **12 V direct, but only 5 V alternating,** and being under it is no proof, only no alarm. If it is still high after switching off: stay inside, call the electrician, **and the site operator, because the post's breaker does not open its earth wire.** Nobody on the grass touches plug, cord or house. If the battery gas alarm has sounded, nobody goes in, whatever the carbon monoxide meter says. **The plug alone brings the post's earth to the frame, even with its breaker off.** So whoever holds the test line: post breaker off first, then the plug out, and that person keeps the plug. Every new post is tested too. The voltage from frame to soil has to show inside and outside, with a test button, because a broken wire to the stake reads zero. The step up from the grass must be insulated; metal joined to the frame protects nobody.
 
-**Before the first strap, and a check afterwards** (electrical thread, corrected 2026-12-25; not calculated):
+**Before the first strap, and a check afterwards** (electrical thread, corrected 2026-12-25; still to be calculated):
 
 1. Test the post before plugging in on arrival.
 2. For the straps: breaker off at the post, then unplug, roof solar off, ground panels unplugged. Wait one minute. Hook up the straps.
@@ -105,7 +105,7 @@ The straps come off in the same order: power off first. Never in a thunderstorm.
 
 If it has to be done against the house: legs not yet loaded, both straps of a pair tight, front and rear pairs before the middle one, everybody out from under and away from the wall, slowly. Down go about 10 kN: front leg 23 kN of 44, rear jack 16 of 28 (trailer thread, hand sum at 45 degrees).
 
-14 kN needs about [210 N at the lever](https://tractel.com/us/product/bravo-lever-hoist-1.5t/10708) (SOURCED for one hoist). A [scale costs about $200](https://www.vevor.com/crane-scale-c_10459/3000kg-3t-crane-scale-high-precision-weighing-scale-digital-hanging-scale-p_010753043386), a [hoist about $420](https://www.tractorsupply.com/tsc/product/jet-jlp-a-series-1-1-2-ton-lever-hoist-5-ft-lift-shipyard-hooks-287700-1893672). **The hoist is within arm's reach of a line at 14 kN.** It needs a longer handle, a shield or a second person. Not solved.
+14 kN needs about [210 N at the lever](https://tractel.com/us/product/bravo-lever-hoist-1.5t/10708) (SOURCED for one hoist). A [scale costs about $200](https://www.vevor.com/crane-scale-c_10459/3000kg-3t-crane-scale-high-precision-weighing-scale-digital-hanging-scale-p_010753043386), a [hoist about $420](https://www.tractorsupply.com/tsc/product/jet-jlp-a-series-1-1-2-ton-lever-hoist-5-ft-lift-shipyard-hooks-287700-1893672). **The hoist is within arm's reach of a line at 14 kN.** It needs a longer handle, a shield or a second person. Still to be solved.
 
 ## Letting go
 
@@ -117,7 +117,7 @@ Joints of rail and cross-member, axles at 5.67 m, mm behind the hitch pin:
 
 | Joint | Sun side | Door side |
 | --- | --- | --- |
-| Front, 2,345 | **own part,** not drawn: the neck's steel covers the rail | the same |
+| Front, 2,345 | **own part,** still to be drawn: the neck's steel covers the rail | the same |
 | End of the overlap, 3,265 | no: low power box | **yes,** 21 cm from the door |
 | Ahead of the axles, 3,890 | **yes** | no: front door |
 | Behind the axles, 6,380 | no: tyres | no: tyres |
@@ -127,7 +127,7 @@ Joints of rail and cross-member, axles at 5.67 m, mm behind the hitch pin:
 
 - **Asked of the trailer thread:** rear cross-member at 7,100 or less, or a longer rail. Its own angle does not fit there today either. And a steel ear on the neck's foot at each side, for 21 kN.
 - **More than six:** a further cross-member at 4,560 runs into the backup heater. At 6,815 the battery box and the cross-member want the same space, and the place is close to the rear one. So on wet or soft ground, where ten are asked for, **nobody sleeps in this house** until the shell thread shows that six are enough or somebody finds four more places. **Its own sum used other places; it must be run again with these.**
-- **Changed frame of 2026-12-25** (trailer study, simulated, not reviewed): cross-members at 2,675, 3,265, 3,890, 4,970, 6,140 and 7,100. The places at 3,265, 3,890 and 7,100 stay. **The new one at 4,970 cannot carry a strap: the front tyre is in the way.** The strap would cross it 0.32 to 0.52 m above the ground, where the tyre reaches 0.69. Led past it, the anchor would stand 0.93 m further forward, at 52 degrees, nearly on the sun-side middle anchor. The backup heater is gone, so 4,560 is worth asking for again: [a fourth pair](way-out-after-slide.md#a-fourth-pair-of-straps).
+- **Changed frame of 2026-12-25** (trailer study, simulated, review still due): cross-members at 2,675, 3,265, 3,890, 4,970, 6,140 and 7,100. The places at 3,265, 3,890 and 7,100 stay. **The new one at 4,970 cannot carry a strap: the front tyre is in the way.** The strap would cross it 0.32 to 0.52 m above the ground, where the tyre reaches 0.69. Led past it, the anchor would stand 0.93 m further forward, at 52 degrees, nearly on the sun-side middle anchor. The backup heater is gone, so 4,560 is worth asking for again: [a fourth pair](way-out-after-slide.md#a-fourth-pair-of-straps).
 - The steel web plates that the shorter house needs at the overlap and ahead of the axles make those bolts longer still.
 - **Every anchor head is something to trip over and to fall on.** A soft bright cap on each, none in front of a way out.
 
@@ -137,15 +137,15 @@ The ears are aluminium like the rail, so the big faces do not eat each other. Bo
 
 ## Stray voltage (HZ-59)
 
-With one fault in the solar wiring the frame can stand at up to 122 V. **First judgement of the electrical thread, not calculated, not reviewed: let the chain conduct,** so that the voltage between frame and soil is smaller for somebody outside. How much smaller depends on the soil, and further from the anchors less so. The anchors never count as the house's earth. Two side effects: on shore power a small current can run through the soil and eat at anchors and aluminium; and somebody who touches a bared solar wire on wet grass gets more current, so **the 30 mA sensor is a must: without it no anchors and no sleeping.** On tyres and insulating pads the chains bring a path that was not there before.
+With one fault in the solar wiring the frame can stand at up to 122 V. **First judgement of the electrical thread, still to be calculated, review still due: let the chain conduct,** so that the voltage between frame and soil is smaller for somebody outside. How much smaller depends on the soil, and further from the anchors less so. The anchors never count as the house's earth. Two side effects: on shore power a small current can run through the soil and eat at anchors and aluminium; and somebody who touches a bared solar wire on wet grass gets more current, so **the 30 mA sensor is a must: without it no anchors and no sleeping.** On tyres and insulating pads the chains bring a path that was not there before.
 
 **Tape, paint and grease make the bracket a poor conductor.** So a wire joins rail and link plate; the electrical thread sets its size. With glass-fibre bushes at the bar and without that wire, the same bracket would be insulated instead.
 
 ## Checks
 
 - **A separate reviewer turned the first design down: 12 findings.** The worst: places taken from the older, 1 m longer house; a turnbuckle that could not be put on its hole; a rail that bends too far between cross-members. The design here is a new one because of it.
-- **A second reviewer** looked at this design: 8 findings, all worked in. The worst: the rail ends before the rear places; the front ones do not exist as a part; pulling against the house loads the legs; ears too thin. They found the idea, the path of the pull and the other sums right. **The thicker ears, the length of the line and these last texts were not reviewed again.**
+- **A second reviewer** looked at this design: 8 findings, all worked in. The worst: the rail ends before the rear places; the front ones do not exist as a part; pulling against the house loads the legs; ears too thin. They found the idea, the path of the pull and the other sums right. **The thicker ears, the length of the line and these last texts still need a second review.**
 
-## Not shown
+## Still to be shown
 
 Everything by test: one bracket on a real joint pulled to 21 kN; 10,000 load cycles; the anchor's head with a shackle; the stand for the pull test; one person doing six in the dark; the front part and the rear joint. The strap forces themselves, which are the shell thread's and not merged. A structural engineer has to approve it all.

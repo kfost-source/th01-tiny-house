@@ -17,7 +17,7 @@ Results are for floor plan B (DEC-013) and the shared numbers at revision 6: 2,4
 
 - **The inverter bay sends its heat outdoors.** It is sealed from the rooms and vented outside, so the house loses about 1 to 1.5 kWh/day of free heat. That raises humidity in mild, damp weather: it accounts for most of Atlanta's loss.
 - **New heat leaks.** The bay walls (3.2 W/K) and the wheel covers (1.6 W/K) are thin spots in the shell. With 30 and 20 mm of foam they are bearable. Left bare, they would cost about 1 kWh/day in Atlanta and 2 to 2.5 in Denver and Minneapolis, averaged over the year.
-- **Battery and two tanks under the floor need frost heating:** 1.4 kWh/day in Minneapolis in January, up to 190 W on the coldest night, with 20 mm of foam. With 30 mm it is 0.8, with 15 mm 1.9. Drain pipes under the floor are not counted. This was in no power budget.
+- **Battery and two tanks under the floor need frost heating:** 1.4 kWh/day in Minneapolis in January, up to 190 W on the coldest night, with 20 mm of foam. With 30 mm it is 0.8, with 15 mm 1.9. Drain pipes under the floor are left out of the count. This was in no power budget.
 - **Less sun on the crops** behind real furniture and garden glass: 0.4 kWh/day more for lamps.
 - **The thin root trays and the lighter floor barely matter** for heat and humidity. But the trays hold no water in reserve, so a stopped pump or a power cut harms plants soon.
 - **Less water on the road:** 30 L is about half a day of normal use, and 25 L of garden water about a day and a third at full growing. The tanks must be filled on arrival, before showers and before the lamps go to full.
@@ -124,7 +124,7 @@ The interior plan's materials store 3 to 6 times the air's moisture, about 4; th
 | Shower and basin waste | 32 | 120 L | 3.75 |
 | Toilet, kitchen, cleaning, dosing machine rinse, and what people drink | 22 | 80 L | 3.6 |
 
-The 80 L waste tank and the 120 L tank now last a little longer than the fresh water, as asked. The 120 L tank is plain storage: the weight study left greywater treatment out. Each extra day would need about 60 L more fresh water and 54 L more waste storage. Old nutrient solution that must be thrown away is not counted.
+The 80 L waste tank and the 120 L tank now last a little longer than the fresh water, as asked. The 120 L tank is plain storage: the weight study left greywater treatment out. Each extra day would need about 60 L more fresh water and 54 L more waste storage. Old nutrient solution that must be thrown away is left out of the count.
 
 In humid months the coils catch more than the plants drink, up to 8 L/day in Atlanta. It could flush the toilet and clean floors, but the rules are UNREAD. If it had to go into the waste tank, that tank would fill in 2.7 days in Atlanta in July.
 
@@ -156,7 +156,7 @@ The owner keeps the large dosing machine to leave room for more plants (DEC-002)
 
 ## What this does to the harvest
 
-The crop plan was rerun with the new sun on the crops and with the climate electricity of this model. **Keeping the plants' water costs far less food than reported before: 9 to 27 g/day over the year, not 33 to 120.** The old crop program charged up to three times too much for drying in warm months. See [the crop plan](1a-crop-plan.md).
+The crop plan was rerun with the new sun on the crops and with the climate electricity of this model. **Keeping the plants' water costs far less food than reported before: 9 to 27 g/day over the year instead of 33 to 120.** The old crop program charged up to three times too much for drying in warm months. See [the crop plan](1a-crop-plan.md).
 
 ## Main inputs
 
@@ -194,7 +194,7 @@ All others are in `sim/moisture/house.py` and `results.json`.
 
 The EnergyPlus run tests only the shell, glass, outdoor air and moisture balance, on option C with heat recovery and windows switched off. It does not test the crops, machine efficiencies, controls, the inverter bay or the frost heaters.
 
-**Independent review of this rerun:** 10 findings. The largest: the crop program overcharged warm-month electricity, and the winter failure case kept the heater running. Both are fixed. The door, the thinner foam and the lower share of sun in the garden were also corrected. Stated and not changed: rear and far windows are never shaded here (about 0.3 kWh/day too much in July), and the sun share assumes vines even when they rest. The corrections were tested, not reviewed again.
+**Independent review of this rerun:** 10 findings. The largest: the crop program overcharged warm-month electricity, and the winter failure case kept the heater running. Both are fixed. The door, the thinner foam and the lower share of sun in the garden were also corrected. Stated and not changed: rear and far windows are never shaded here (about 0.3 kWh/day too much in July), and the sun share assumes vines even when they rest. The corrections were tested, second review still due.
 
 ## What this does not cover
 

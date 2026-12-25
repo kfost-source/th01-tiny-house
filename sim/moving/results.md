@@ -70,4 +70,4 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 | **Both battery gas pipes folded, caught.** Tyres, wheel nuts | 6 | 10 | 16 | sim/service J14 |
 | Packing part 2 | 10 | 15 | 25 | our guess |
 | **Every box of [Before driving off](2-before-driving-off.md) ticked?** Nobody inside. Go, to the scale | 3 | 5 | 10 | our guess |
-| Scale: every limit on that page met. Else do not drive | 15 | 30 | 60 | our guess |
+| Scale: every limit on that page met. Else stay parked | 15 | 30 | 60 | our guess |

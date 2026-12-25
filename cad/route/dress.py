@@ -27,7 +27,7 @@ def main():
         import looks
         plan, S = (yaml.safe_load(f.read_text(encoding="utf-8")) for f in (a.plan, a.surfaces)); move = [-plan["coupler_x"], -plan["body"]["width"] / 2, plan["body"]["floor_above_road"]]; names = {x["name"] for x in plan["blocks"]}
         F = {k: [v["color"], v["roughness"], v["metallic"], v["see_through"]] for k, v in S["finishes"].items()} | looks.EXTRA; whole = {q["number"]: [k, *F[k]] for q in J["parts"] if not q["props"]["FinishID"].startswith("FIN-QO-") for k in [looks.choose(q, names, F, S)]}
-    todo = dict(whole=whole, shift=[0, 0, 0] if whole or J["model"] == "kitchen_garden" else move, notice=NOTICE, blend=str((a.job / "out/blender" / f"{J['model']}.blend").resolve()), out=str(a.out.resolve()), pictures=str(a.pictures.resolve()), looks={k: v for k, v in FINISHES.items()}, home={q["number"]: q["states"].get("home", q["at"]) for q in J["parts"]}, move=move, back=back, spots=garden_fittings.spots() if whole or J["model"] in ("kitchen_garden", "garden_fittings") else {}, gutter=garden_fittings.D["rack"]["gutter"] | {"x": shapes.places(garden_fittings.D)[0]["root trays, vines above"][0], "strings": garden_fittings.D["string"]["n"]}, shots={k: v for k, v in C["shots"].items() if not a.only or k[0] in a.only.split(",")}, frame=C["frame"], samples=a.samples, size=a.size, model=J["model"], names={q["number"]: q["props"]["Description"] for q in J["parts"]})
+    todo = dict(whole=whole, shift=[0, 0, 0] if whole or J["model"] == "kitchen_garden" else move, notice=NOTICE, blend=str((a.job / "out/blender" / f"{J['model']}.blend").resolve()), out=str(a.out.resolve()), pictures=str(a.pictures.resolve()), looks={k: v for k, v in FINISHES.items()}, home={q["number"]: q["states"].get("home", q["at"]) for q in J["parts"]}, move=move, back=back, spots=garden_fittings.spots() if whole or J["model"] in ("kitchen_garden", "garden_fittings") else {}, gutter=garden_fittings.D["rack"]["gutter"] | {"x": shapes.places(garden_fittings.D)[0]["root trays, vines above"][0], "strings": garden_fittings.D["string"]["n"]}, pan=[(garden_fittings.D["rack"]["trays"][k] - 12) / 1000 for k in ("along", "deep")], shots={k: v for k, v in C["shots"].items() if not a.only or k[0] in a.only.split(",")}, frame=C["frame"], samples=a.samples, size=a.size, model=J["model"], names={q["number"]: q["props"]["Description"] for q in J["parts"]})
     t = a.job / "dress.json"; t.write_text(json.dumps(todo), encoding="utf-8"); p = subprocess.run([os.environ["TOOL_BLENDER"], "-b", "--factory-startup", "-P", __file__], env={**os.environ, "TH01_DRESS": str(t.resolve())}, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=3000); (a.job / "dress.log").write_text(p.stdout + p.stderr, encoding="utf-8")
     if "DRESS DONE" not in p.stdout: raise SystemExit("not finished, see dress.log in the job folder\n" + (p.stdout + p.stderr)[-2500:])
     stamp(a.pictures, todo["shots"]); print("\n".join(l for l in p.stdout.splitlines() if l.startswith("DRESS")))
@@ -37,7 +37,7 @@ def stamp(folder, shots):
     """The words that must stand on every picture."""
     from PIL import Image, ImageDraw, ImageFont
     for k, s in shots.items():
-        f = folder / f"{k.split()[0]}.png"; im = Image.open(f).convert("RGB"); h = max(18, im.height // 42); bar = Image.new("RGB", (im.width, im.height + h * 2), (246, 244, 238)); bar.paste(im, (0, 0)); font = ImageFont.load_default(size=int(h * .85)); ImageDraw.Draw(bar).text((h // 2, im.height + h // 2), f"Design draft. Impression, not evidence. Not built. Lens {s['lens']} mm. {s.get('words', '')}".strip(), fill=(50, 60, 55), font=font); bar.save(f)
+        f = folder / f"{k.split()[0]}.png"; im = Image.open(f).convert("RGB"); h = max(18, im.height // 42); bar = Image.new("RGB", (im.width, im.height + h * 2), (246, 244, 238)); bar.paste(im, (0, 0)); font = ImageFont.load_default(size=int(h * .85)); ImageDraw.Draw(bar).text((h // 2, im.height + h // 2), f"Design draft, still to be built. Impression for looking only. Lens {s['lens']} mm. {s.get('words', '')}".strip(), fill=(50, 60, 55), font=font); bar.save(f)
 
 
 def scrub(f):
@@ -66,6 +66,8 @@ def blender():
         mp.inputs["Scale"].default_value = scale; noise.inputs["Scale"].default_value = size; noise.inputs["Detail"].default_value = detail; bump.inputs["Strength"].default_value = strength; bump.inputs["Distance"].default_value = dist; link(noise.outputs[0], bump.inputs["Height"]); link(bump.outputs[0], n.inputs["Normal"])
         if bevel: b = add("ShaderNodeBevel"); b.inputs["Radius"].default_value = bevel; link(b.outputs[0], bump.inputs["Normal"])
         r = add("ShaderNodeMapRange"); r.inputs["To Min"].default_value = max(0, rough - .08); r.inputs["To Max"].default_value = min(1, rough + .08); link(noise.outputs[0], r.inputs[0]); link(r.outputs[0], n.inputs["Roughness"])
+        if pattern == "cells":                 # rows of half cells with thin light lines between them
+            br = add("ShaderNodeTexBrick"); br.offset = 0; br.inputs["Scale"].default_value = 1; br.inputs["Brick Width"].default_value = .0838; br.inputs["Row Height"].default_value = .0880; br.inputs["Mortar Size"].default_value = .0011; br.inputs["Mortar Smooth"].default_value = 0; br.inputs["Color1"].default_value = (*c, 1); br.inputs["Color2"].default_value = (*[x * 1.5 for x in c], 1); br.inputs["Mortar"].default_value = (.16, .17, .18, 1); link(co, br.inputs["Vector"]); link(br.outputs[0], n.inputs["Base Color"])
         spread = {"oak": (.62, 1.18), "sand": (.86, 1.10), "wool": (.75, 1.2), "linen": (.9, 1.06)}.get(pattern)
         if spread:
             ramp = add("ShaderNodeValToRGB"); e = ramp.color_ramp.elements; e[0].position, e[1].position = .32, .68; e[0].color, e[1].color = [(*[min(1, x * k) for x in c], 1) for k in spread]; link(noise.outputs[0], ramp.inputs[0]); link(ramp.outputs[0], n.inputs["Base Color"])
@@ -89,6 +91,7 @@ def blender():
     for o in ours:
         d = str(o.get("Description", ""))
         if "ilm 0.1" in d: o.data.materials.clear(); o.data.materials.append(film)
+        if (J["looks"].get(o.data.materials[0].name if o.data.materials else "") or {}).get("see_through"): o.data.materials.clear(); o.data.materials.append(pane)
         if w := J["whole"].get(o.name.split("#")[0]):
             k, c, rough, metal, through = w; o.data.materials.clear()
             o.data.materials.append(film if k == "FIN-QO-FILM" else pane if through > .3 else house(k, c, rough, metal))
@@ -132,6 +135,20 @@ def blender():
                 y += math.cos(a) * long / ny; z += math.sin(a) * long / ny; a -= da
             for j in range(ny):
                 for i in range(nx): q = i0 + j * (nx + 1) + i; s.f.append((q, q + 1, q + nx + 2, q + nx + 1)); s.m.append(mat)
+        def broad(s, foot, turn, size, sag=.5, lobes=5, cut=.22, mat=0, rings=6, n=40):
+            """Broad leaf on a stalk, as cucumber, bean or sweet potato has it: heart-shaped foot, `lobes` soft points, sagging rim, raised between the veins. Its texture coordinate runs across the middle rib."""
+            i0 = len(s.v); ph = rnd.random() * 6; ct, st = math.cos(turn), math.sin(turn); tilt = rnd.uniform(.1, .5) + sag * .5
+            for j in range(rings + 1):
+                q = j / rings
+                for i in range(n):
+                    a = 2 * math.pi * i / n; tip = abs((a * lobes / (2 * math.pi)) % 1 - .5) * 2; R = size * (.62 + .38 * math.cos(a / 2) ** 2) * (1 - cut * (1 - tip) ** 1.5 + .015 * math.sin(a * 23)); R *= 1 - .75 * math.exp(-((a - math.pi) / .28) ** 2)
+                    x, y = R * q * math.sin(a), R * q * math.cos(a) + size * .12; z = -sag * size * .55 * q ** 2 * (1 + .25 * math.sin(2 * a + ph)) + size * .05 * math.sin(a * lobes) ** 2 * q * (1 - q) * 4 + size * .025 * math.sin(a * 9 + ph) * q ** 3
+                    y, z = y * math.cos(tilt) + z * math.sin(tilt), z * math.cos(tilt) - y * math.sin(tilt); s.v.append((foot[0] + x * ct - y * st, foot[1] + x * st + y * ct, foot[2] + z)); s.u.append((.5 + (.5 * tip * q + .08 if q else 0), q))
+            for j in range(rings):
+                for i in range(n): a, b = i0 + j * n + i, i0 + j * n + (i + 1) % n; s.f.append((a, b, b + n, a + n)); s.m.append(mat)
+        def fruit(s, top, long, r, mat, belly=.5):
+            """Hanging fruit with round ends, its stalk end at `top`."""
+            k = 9; s.tube([(top[0], top[1], top[2] - long * (1 - math.cos(math.pi * i / k)) / 2) for i in range(k + 1)], [max(.0008, r * math.sin(math.pi * i / k) ** belly) for i in range(k + 1)], mat, 14)
         def tube(s, pts, r, mat=1, n=6):
             i0 = len(s.v)
             for k, q in enumerate(pts):
@@ -142,7 +159,7 @@ def blender():
         def mesh(s, name, mats):
             me = bpy.data.meshes.new(name); me.from_pydata(s.v, [], s.f); uv = me.uv_layers.new(); [setattr(uv.data[l.index], "uv", s.u[l.vertex_index]) for l in me.loops]; [me.materials.append(x) for x in mats]; me.polygons.foreach_set("material_index", s.m); me.shade_smooth(); return me
 
-    G = dict(green=leafmat("lettuce green", (.16, .34, .045), (.50, .62, .25)), red=leafmat("lettuce red", (.17, .045, .035), (.30, .30, .10)), dark=leafmat("kale", (.035, .115, .040), (.25, .40, .16)), basil=leafmat("basil", (.07, .23, .025), (.18, .36, .08)), vine=leafmat("vine", (.055, .17, .028), (.16, .30, .08)), stalk=new("STALK green", (.20, .32, .09), .5), chard=new("STALK chard", (.55, .06, .10), .4), fruit=new("FRUIT cucumber", (.035, .11, .02), .35), tomato=new("FRUIT tomato", (.55, .035, .015), .2), yellow=new("FLOWER", (.85, .55, .03), .6))
+    G = dict(green=leafmat("lettuce green", (.16, .34, .045), (.50, .62, .25)), red=leafmat("lettuce red", (.17, .045, .035), (.30, .30, .10)), dark=leafmat("kale", (.035, .115, .040), (.25, .40, .16)), basil=leafmat("basil", (.07, .23, .025), (.18, .36, .08)), vine=leafmat("vine", (.06, .19, .03), (.20, .36, .10)), leaf=leafmat("potato", (.07, .20, .045), (.20, .36, .12)), stalk=new("STALK green", (.20, .32, .09), .5), chard=new("STALK chard", (.55, .06, .10), .4), fruit=new("FRUIT cucumber", (.035, .11, .02), .35), tomato=new("FRUIT tomato", (.55, .035, .015), .2), yellow=new("FLOWER", (.85, .55, .03), .6))
     def lettuce(m, r=.105, n=26):
         p = Plant()
         for i in range(n): k = i / n; p.leaf((0, 0, .004), i * 2.4 + rnd.random() * .3, .35 + 1.05 * k, r * (1.12 - .45 * k) * rnd.uniform(.9, 1.1), r * .95 * (1 - .3 * k), .5 + .5 * k, .16, .75)
@@ -166,25 +183,55 @@ def blender():
             x, y = rnd.uniform(-.045, .045), rnd.uniform(-.055, .055); h = rnd.uniform(.035, .06); p.tube([(x, y, 0), (x, y, h)], .0006, n=3)
             for o in (0, math.pi): p.leaf((x, y, h), rnd.random() * 6 + o, .3, .012, .009, .3, 0, .7, nx=2, ny=2)
         return p.mesh("micro", [G["green"], G["stalk"]])
-    def vine(h, foot, fruit):
-        """Climbs the string from foot to the top rail: a big leaf at every joint, fruit hanging below some."""
-        p = Plant(); lean = -.0405; n = int(h / .085); line = lambda k: (math.sin(k * 1.9) * .008, lean * k / n, h * k / n); p.tube([line(k) for k in range(n + 1)], .0032)
+    def onion():
+        p = Plant()
+        for i in range(9): a = i * 2.4; l = rnd.uniform(.16, .26); b = rnd.uniform(.06, .3); x, y = math.cos(a) * .006, math.sin(a) * .006; p.tube([(x, y, 0), (x + math.cos(a) * l * b * .35, y + math.sin(a) * l * b * .35, l * .55), (x + math.cos(a) * l * b, y + math.sin(a) * l * b, l)], [.0030, .0026, .0006], 0, 8)
+        return p.mesh("green onion", [G["stalk"]])
+    def bush(m, h=.26, stems=5, size=.032):
+        """Upright stems with leaves of five to seven leaflets, as a young potato plant has them."""
+        p = Plant()
+        for s in range(stems):
+            a = s * 6.28 / stems + rnd.uniform(-.4, .4); lean = rnd.uniform(.12, .42); hh = h * rnd.uniform(.75, 1.05); at_ = lambda q: (math.cos(a) * lean * hh * q ** 1.4, math.sin(a) * lean * hh * q ** 1.4, hh * q); p.tube([at_(q / 5) for q in range(6)], [.0045, .0042, .0038, .0034, .003, .0022])
+            for k in range(2, 8):
+                o = at_(k / 7); t = a + k * 2.4; l = .085 * (1.2 - .08 * k); d = (-math.sin(t), math.cos(t)); end = (o[0] + d[0] * l, o[1] + d[1] * l, o[2] + l * .35); p.tube([o, end], .0013)
+                for i, w in ((0, 0), (1, 1), (1, -1), (2, 1), (2, -1)): c = 1 - .36 * i; p.leaf(tuple(u + (v - u) * c for u, v in zip(o, end)), t + w * 1.25, .25, size * (1.6 - .3 * i), size * (1.0 - .18 * i), .7, .05, .7, nx=4, ny=7)
+        return p.mesh("bush", [G[m], G["stalk"]])
+    def trailing():
+        """Sweet potato: runners along the bed, heart-shaped leaves standing on stalks."""
+        p = Plant()
+        for s in range(5):
+            a = s * 1.257 + rnd.uniform(-.3, .3); l = rnd.uniform(.10, .17); at_ = lambda q: (math.cos(a + q * .7) * l * q, math.sin(a + q * .7) * l * q, .012 + .035 * math.sin(q * 3)); p.tube([at_(q / 6) for q in range(7)], .0026, 2)
+            for k in range(1, 6): o = at_(k / 5); t = a + k * 2.1; z = rnd.uniform(.05, .11); e = (o[0] - math.sin(t) * z * .5, o[1] + math.cos(t) * z * .5, o[2] + z); p.tube([o, ((o[0] + e[0]) / 2, (o[1] + e[1]) / 2, o[2] + z * .7), e], .0014); p.broad(e, t, rnd.uniform(.034, .05), .5, 3, .12, rings=4, n=26)
+        return p.mesh("sweet potato", [G["vine"], G["stalk"], G["chard"]])
+    def vine(h, fruit):
+        """Climbs the string from its foot to the top rail: a broad leaf at every joint, turned to the window or to the walkway, fruit hanging below some."""
+        p = Plant(); lean = -.0405; n = int(h / .068); line = lambda k: (math.sin(k * 1.9) * .008, lean * k / n, h * k / n); p.tube([line(k / 3) for k in range(3 * n + 1)], .0032)
         for k in range(1, n + 1):
-            x, y, z = line(k); a = (k % 3 - 1) * 1.25 + math.pi + rnd.uniform(-.4, .4) + math.pi; s = .07 + .05 * min(1, k / 5) * (1 - .5 * max(0, k / n - .8) * 5); e = (x - math.sin(a) * s, y + math.cos(a) * s, z + s * .5); p.tube([(x, y, z), e], .0016); p.leaf(e, a, .15, s * 1.45, s * 1.65, 1.3, .05, .42, lobes=.35)
-            if k % 4 == 2 and k > 3: fx = x + rnd.uniform(-.03, .03); fr = fruit; L = .13 if fr == "fruit" else .03; r = .014 if fr == "fruit" else .017; c = (fx, y + .035, z - .02); p.tube([(x, y, z), c], .0012); p.tube([(c[0], c[1], c[2] - L * t) for t in (0, .06, .2, .5, .8, .94, 1)], [.001, r * .6, r * .92, r, r * .92, r * .6, .001], 2, 12)
-            if k % 5 == 3: p.leaf((x, y + .01, z + .01), a + 1, .6, .02, .022, .2, 0, .8, mat=3, nx=3, ny=3)
-        return p.mesh("vine", [G["vine"], G["stalk"], G["fruit"] if fruit == "fruit" else G["tomato"], G["yellow"]])
+            x, y, z = line(k); a = (0, 2.0, -2.0, math.pi)[k % 4] + rnd.uniform(-.5, .5); young = max(0, k / n - .75) * 2.4; s = (.065 + .045 * min(1, k / 4)) * (1 - young); e = (x - math.sin(a) * s, y + math.cos(a) * s * .8, z + s * .55); p.tube([(x, y, z), (x - math.sin(a) * s * .45, y + math.cos(a) * s * .36, z + s * .42), e], [.0022, .0019, .0016])
+            p.broad(e, a, (.082 if fruit == "cucumber" else .066) * (1 - young) * rnd.uniform(.85, 1.12), .65, 5, .20 if fruit == "cucumber" else .42)
+            if k % 4 == 2 and k > 3:
+                for j in range(1 if fruit == "cucumber" else 3): c = (x + rnd.uniform(-.03, .03) + .022 * (j - 1) * (fruit != "cucumber"), y + .045, z - .015 - .028 * j); p.tube([(x, y, z), (c[0], c[1], c[2] + .012), c], .0012); p.fruit(c, *((.17, .017, 2, .45) if fruit == "cucumber" else (.031, .0175, 2, .5)))
+            if k % 5 == 3: [p.leaf((x, y + .012, z + .01), a + 1.257 * j, .5, .018, .014, .3, 0, .8, mat=3, nx=3, ny=3) for j in range(5)]
+        return p.mesh("vine", [G["vine"], G["stalk"], G["fruit"] if fruit == "cucumber" else G["tomato"], G["yellow"]])
+    def pebbles(l, w, n=1500):
+        """Round clay pebbles strewn over a bed, one mesh."""
+        import bmesh
+        bm = bmesh.new(); bmesh.ops.create_icosphere(bm, subdivisions=2, radius=1); ball = [v.co.copy() for v in bm.verts]; faces = [[v.index for v in q.verts] for q in bm.faces]; bm.free(); v, f = [], []
+        for _ in range(n): r = rnd.uniform(.0045, .0085); o = Vector((rnd.uniform(.012, l - .012), rnd.uniform(.012, w - .012), rnd.uniform(-.003, .002))); i0 = len(v); k = Vector((rnd.uniform(.85, 1.15), rnd.uniform(.85, 1.15), rnd.uniform(.75, 1))); v += [tuple(o + Vector((c.x * k.x, c.y * k.y, c.z * k.z)) * r) for c in ball]; f += [[i0 + i for i in q] for q in faces]
+        me = bpy.data.meshes.new("clay pebbles"); me.from_pydata(v, [], f); me.materials.append(back("clay pebbles", (.33, .15, .08), .95, "sand")); me.shade_smooth(); return me
     plants = bpy.data.collections.new("TH01 plants, only a picture"); vis.children.link(plants)
     def put(me, q, s=1, turn=None): o = bpy.data.objects.new("plant " + me.name, me); o.location = at(q); o.rotation_euler = (rnd.uniform(-.06, .06), rnd.uniform(-.06, .06), rnd.random() * 6.28 if turn is None else turn); o.scale = (s, s, s * rnd.uniform(.92, 1.08)); plants.objects.link(o)
     if J["spots"]:
-        four = lambda f, *a, **k: [f(*a, **k) for _ in range(4)]; kinds = dict(lg=four(lettuce, "green"), lr=four(lettuce, "red"), kale=four(upright, "dark", "stalk", ruffle=.2), chard=four(upright, "dark", "chard", .24), basil=four(herb, "basil"), parsley=four(herb, "dark", .13, 7, .02), micro=four(micro))
-        rows = {"trays": [["lg", "chard", "lr"], ["kale", "lg", "lg"], ["lr", "lg", "chard"]], "high": [["basil", "parsley"], ["lg", "basil"]], "low": [["micro"], ["micro", "parsley"], ["basil", "lr"]]}
+        four = lambda f, *a, **k: [f(*a, **k) for _ in range(4)]; kinds = dict(lg=four(lettuce, "green"), lr=four(lettuce, "red"), kale=four(upright, "dark", "stalk", ruffle=.2), chard=four(upright, "dark", "chard", .24), basil=four(herb, "basil"), parsley=four(herb, "dark", .13, 7, .02), micro=four(micro), onion=four(onion), potato=four(bush, "leaf"), sweet=four(trailing))
+        # crops of garden/calendar.md: leaves in the first tray, potato and sweet potato in the clay, herbs and leaves on the shelves
+        rows = {"trays": [["lg", "chard", "lr"], ["potato"], ["sweet"]], "high": [["basil", "lg", "onion", "lr"]], "low": [["micro"], ["micro", "parsley"], ["basil", "lr"]]}; small = {"micro": (1, 1), "potato": (.9, 1.15), "sweet": (.95, 1.2), "onion": (.6, .8)}
         for k, pans in J["spots"].items():
-            for i, (_o, pots) in enumerate(pans):
-                kk = rows[k][i % len(rows[k])]
-                for n, q in enumerate(pots): name = kk[(n // (4 if k != "trays" else 1)) % len(kk)]; put(rnd.choice(kinds[name]), (q[0], q[1], q[2] - 8), (rnd.uniform(.85, 1.1) if k == "trays" else rnd.uniform(.62, .78)) if name != "micro" else 1)
+            for i, (o, pots) in enumerate(pans):
+                kk = rows[k][i % len(rows[k])]; step = 4 if k == "trays" else 6 if k == "high" else 4
+                for n, q in enumerate(pots): name = kk[(n // step) % len(kk)]; put(rnd.choice(kinds[name]), q, rnd.uniform(*small.get(name, (.85, 1.1) if k == "trays" else (.62, .78))))
+                if k == "trays" and i: l, w = J["pan"]; b = bpy.data.objects.new("plant bed, clay pebbles", pebbles(l, w)); b.location = at((o[0] + 6, o[1] + 6, pots[0][2])); plants.objects.link(b)
         g = J["gutter"]; n = g["strings"]
-        for i in range(n): put(vine(1.45 + .12 * rnd.random(), None, "fruit" if i % 3 else "tomato"), (g["x"] + g["from"] + (i + .5) * g["length"] / n, 70, g["z"] + 58), 1, 0)
+        for i in range(n): put(vine(1.34 + .10 * rnd.random(), "cucumber" if i % 3 else "tomato"), (g["x"] + g["from"] + (i + .5) * g["length"] / n, 70, g["z"] + 58), 1, 0)
 
     # ---- a few things in use on the worktop: a pan, a board with leaves, two cups
     def lathe(name, prof, m, q, n=48):
@@ -194,7 +241,7 @@ def blender():
         lathe("pan", [(0, .001), (.085, .001), (.098, .012), (.105, .05), (.103, .05), (.096, .013), (.084, .004), (0, .004)], steel, (3926, 1744, 1004.5)); h = Plant(); h.tube([(0, .10, .042), (0, .16, .06), (0, .29, .066)], [.008, .009, .011], 0, 12); o = bpy.data.objects.new("pan handle", h.mesh("pan handle", [back("handle", (.03, .03, .03), .4)])); o.location = at((3926, 1744, 1004.5)); o.rotation_euler = (0, 0, 2.2); vis.objects.link(o)
         for x, y in ((3420, 1990), (3510, 2040)): lathe("cup", [(0, .001), (.032, .001), (.038, .012), (.04, .085), (.0375, .085), (.035, .013), (0, .006)], terra, (x, y, 900.3))
         b = bpy.data.meshes.new("board"); import bmesh; bm = bmesh.new(); bmesh.ops.create_cube(bm, size=1); [setattr(v, "co", Vector((v.co.x * .26, v.co.y * .36, v.co.z * .02))) for v in bm.verts]; bmesh.ops.bevel(bm, geom=bm.edges[:], offset=.004, segments=3, affect="EDGES"); bm.to_mesh(b); b.materials.append(oak); smooth(b); o = bpy.data.objects.new("cutting board", b); o.location = at((3560, 1745, 910.5)); o.rotation_euler = (0, 0, .12); vis.objects.link(o)
-        if J["spots"]: put(kinds["lg"][0], (3560, 1745, 921), .95); [lathe("tomato", [(0, 0), (.014, .002), (.022, .012), (.024, .022), (.02, .034), (.01, .04), (0, .038)], G["tomato"], (3500 + 48 * i, 1640 + 9 * i, 920.6), 24) for i in range(3)]
+        if J["spots"]: put(kinds["lg"][0], (3560, 1745, 929), .95); [lathe("tomato", [(0, 0), (.014, .002), (.022, .012), (.024, .022), (.02, .034), (.01, .04), (0, .038)], G["tomato"], (3500 + 48 * i, 1640 + 9 * i, 920.6), 24) for i in range(3)]
 
     if J["whole"] or J["model"] == "bed":                                  # a duvet over the foot half, turned back at its upper edge
         from mathutils import noise

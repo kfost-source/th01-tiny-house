@@ -1,18 +1,18 @@
 <!-- written by wiring.py, do not edit -->
 # One fault at a time
 
-SIMULATED by `electronics/power/wiring.py` on the plan as written: 179 lines, 108 relays and contactors, 582 contacts, both halves and both boards. Timers count as finished. **It checks the plan, not a real house.**
+SIMULATED by `electronics/power/wiring.py` on the plan as written: 204 lines, 122 relays and contactors, 713 contacts, both halves and both boards. Timers count as finished. **It checks the plan, not a real house.**
 
 | What happens | All parts well | One wire broken | One contact stuck closed, and what then still runs | One relay stuck in, and what then still runs | One whole sensor or switch says "well" for ever |
 | --- | --- | --- | --- | --- | --- |
 | **Main switch off** | as planned | nothing | nothing | nothing | MAIN: BARSA, BARSB, BEDFAN, COOKER, DOORFAN, DRYER, EXCHANGER, GARDENFAN, GARDENUNIT, HOB, HOOD, HOODFLAP, MIXFANS, PREHEATER, ROOMUNIT, SHOREA, SHOREB, SOLARA, SOLARB, SPAREFAN, STRIPSA, STRIPSB, TRUCKCHARGE, WARMA, WARMB, WATERHEATER, supply BUSA, supply BUSB, supply SH |
 | **Red switch off** | as planned | nothing | nothing | nothing | RED: BARSA, BARSB, BEDFAN, COOKER, DOORFAN, DRYER, EXCHANGER, GARDENFAN, GARDENUNIT, HOB, HOOD, HOODFLAP, MIXFANS, PREHEATER, ROOMUNIT, SHOREA, SHOREB, SOLARA, SOLARB, SPAREFAN, STRIPSA, STRIPSB, TRUCKCHARGE, WARMA, WARMB, WATERHEATER, supply BUSA, supply BUSB, supply SH |
 | **Battery gas** | as planned | nothing | nothing | nothing | nothing |
-| **Refrigerant** | as planned | nothing | nothing | nothing | RGR: BARSA, BARSB, BEDFAN, COOKER, DOORFAN, DOSING, DRYER, GARDENFAN, GARDENPUMPS, GARDENUNIT, HOB, HOOD, HOODFLAP, MIXFANS, NO SOUND, PREHEATER, ROOMUNIT, STRIPSA, STRIPSB, WATERHEATER |
+| **Refrigerant** | as planned | nothing | nothing | nothing | RGR: BARSA, BARSB, BEDFAN, COOKER, DOORFAN, DOSING, DRYER, GARDENFAN, GARDENPUMPS, GARDENUNIT, HOB, HOOD, HOODFLAP, MIXFANS, NO SOUND, PREHEATER, ROOMUNIT, STRIPSA, STRIPSB, UVLAMP, WATERHEATER, WATERPUMP |
 | **Gas fan without air** | as planned | nothing | nothing | nothing | nothing |
 | **Smoke** | as planned | nothing | nothing | nothing | nothing |
 | **Carbon monoxide** | as planned | nothing | nothing | nothing | nothing |
-| **On the road** | as planned | nothing | nothing | nothing | PARK: BARSA, BARSB, BEDFAN, COOKER, DOORFAN, DOSING, DRYER, EXCHANGER, GARDENFAN, GARDENUNIT, HOB, HOOD, HOODFLAP, MIXFANS, PREHEATER, ROOMUNIT, SPAREFAN, STRIPSA, STRIPSB, WATERHEATER, WATERPUMP, XV101+XV102, XVIN |
+| **On the road** | as planned | nothing | nothing | nothing | PARK: BARSA, BARSB, BEDFAN, COOKER, DOORFAN, DOSING, DRYER, EXCHANGER, GARDENFAN, GARDENUNIT, HOB, HOOD, HOODFLAP, MIXFANS, PREHEATER, ROOMUNIT, SPAREFAN, STRIPSA, STRIPSB, UVLAMP, WATERHEATER, WATERPUMP, XV101+XV102, XVIN |
 | **Frame live** | as planned | nothing | nothing | nothing | nothing |
 | **Battery case too cold** | as planned | nothing | nothing | nothing | nothing |
 | **Cells frozen, case warm** | as planned | nothing | nothing | nothing | nothing |
@@ -27,11 +27,11 @@ SIMULATED by `electronics/power/wiring.py` on the plan as written: 179 lines, 10
 
 | Part | Number | kg | W held, day on a post | W held, off the grid, room unit only | W held, night on battery, both units |
 | --- | --- | --- | --- | --- | --- |
-| Small relay with linked contacts, 3 make + 1 break or 2 + 2, Elesta SIR 4 sensitive, full coil power (coil S; weight with holder A) | 51 | 3.1 | 17.6 | 14.8 | 16.2 |
+| Small relay with linked contacts, 3 make + 1 break or 2 + 2, Elesta SIR 4 sensitive, full coil power (coil S; weight with holder A) | 58 | 3.5 | 18.7 | 15.8 | 17.3 |
 | Sealed contactor Gigavac GV200, 48 V, about 2 W held (S), with own contact | 12 | 4.6 | 12.0 | 12.0 | 4.0 |
-| The same with six contacts, Elesta SIR 6 sensitive | 27 | 1.8 | 13.5 | 13.5 | 13.5 |
+| The same with six contacts, Elesta SIR 6 sensitive | 42 | 2.7 | 20.0 | 20.0 | 20.0 |
 | Contactor inside the maker's box: counted with the battery | 2 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Contactor Eaton DILM25-01(RDC24), 24 V, 0.9 W held (S) | 19 | 10.1 | 16.2 | 0.9 | 6.3 |
 | Real off-delay timer, 0.5 s or 10 s, lets go late without power (A, none chosen) | 6 | 0.5 | 3.6 | 3.6 | 3.6 |
 | Half of a mechanically locked pair of the same make (weight and 0.9 W: A) | 4 | 2.2 | 1.8 | 1.8 | 1.8 |
-| **Together** | 121 | 22.2 | 65 | 47 | 45 |
+| **Together** | 143 | 23.6 | 72 | 54 | 53 |

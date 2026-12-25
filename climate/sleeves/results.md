@@ -1,6 +1,6 @@
 # Sleeve and trough sums
 
-> **DO NOT BUILD FROM THIS.** Made by `python climate/sleeves/sleeves.py`. CALCULATED from the numbers in `sleeves.yaml`, many of them ASSUMED.
+> **DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** Made by `python climate/sleeves/sleeves.py`. CALCULATED from the numbers in `sleeves.yaml`, many of them ASSUMED.
 
 | What | Value | Limit |
 | --- | --- | --- |

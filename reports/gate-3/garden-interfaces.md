@@ -4,7 +4,7 @@
 
 **The harvest figures on this page (629, 562, 409 g/day) are overtaken since 2026-12-25;** see [food-choices.md](../gate-1/food-choices.md). The unit, the water and the loads are not affected.
 
-**Result:** a small **level unit** lets the unchanged dosing machine feed this garden: at most 20 L at a time, one loop at a time, only by day. In 47 simulated cases, 30 of them faults, no loop ran dry without an alarm (SIMULATED, in the machine's own simulator with our program). Nothing is built, and no sensor has been tested in nutrient water.
+**Result:** a small **level unit** lets the unchanged dosing machine feed this garden: at most 20 L at a time, one loop at a time, only by day. In 47 simulated cases, 30 of them faults, no loop ran dry without an alarm (SIMULATED, in the machine's own simulator with our program). Everything is still to be built, and no sensor has been tested in nutrient water.
 
 **What is still weak:** every stop needs a person within one to four days, because the loops then run dry. The most acid that can go in is one litre, all that is in the bottle; that would kill the plants of one loop. A small leak, under about 0.5 L an hour, is seen only by the floor sensor. Two faults together can spill about 6 L over the edge of a loop, through its overflow pipe into the floor tray. No safe level of mushroom spores for a home was found.
 
@@ -169,7 +169,7 @@ The machine's pump timer ends **one** run of a pump (160 to 217 s, SOURCED). Its
 
 **Proposed: the first two together.**
 
-- **The most acid that can go in is what is in the bottle: 1.0 L, not 4.5.** Normal use is about 0.03 L a day, so 1.0 L lasts about 19 days above the alarm at 0.4 L.
+- **The most acid that can go in is what is in the bottle: 1.0 L instead of 4.5.** Normal use is about 0.03 L a day, so 1.0 L lasts about 19 days above the alarm at 0.4 L.
 - **All of it in one loop would kill that loop's plants** (23 meq/L, CALCULATED). The machine's outlet check is the barrier against that. Nobody should eat from a loop after a dosing alarm until its water has been changed.
 - **The relay is only a backstop.** The level unit allows one delivery a day to each loop, so 67 L on a full day, and 94 L with one measurement of new water (SIMULATED). The relay cuts at 110 L, 22 minutes at 5 L/min. It starts again at midnight. An earlier limit of 14 minutes would have stopped normal feeding.
 - One 2 L pack in each stock tank, not a full tank.
@@ -200,12 +200,12 @@ The machine's pump timer ends **one** run of a pump (160 to 217 s, SOURCED). Its
 | Three batches | 518 g/day | 188, **under the 300** |
 | No mushrooms at all | 188, **under the 300** | |
 
-**If the fan stands still,** the air in a closed box passes 1,000 ppm within 2 to 3 minutes. The mushrooms then grow long stems and small caps. How long they stand it is not known; we assume up to 2 hours a day without a real loss, and that a whole day costs the mushrooms growing at that time.
+**If the fan stands still,** the air in a closed box passes 1,000 ppm within 2 to 3 minutes. The mushrooms then grow long stems and small caps. How long they stand it is still unknown; we assume up to 2 hours a day without a real loss, and that a whole day costs the mushrooms growing at that time.
 
-**Are spores and moisture near the bed fine for people? Not shown. No safe level is known for a home, so mushrooms are an option people can leave out.** The house must work without them.
+**Are spores and moisture near the bed fine for people? Still to be shown. No safe level is known for a home, so mushrooms are an option people can leave out.** The house must work without them.
 
 - Oyster mushroom spores are a known cause of lung inflammation and allergy in mushroom workers. A ripe one can release up to a billion spores a day for each gram (SOURCED: Ficociello and others, 2019, Italian Journal of Mycology 48, 26 to 38). **We found no safe level for a home.** A third batch adds half as much again.
-- **Rules if they are grown:** **a spore-free strain** (sold as SPOPPO and ALLERPO; seen in search results, seller and price not checked), box closed and under suction, filter before the fan, pick before the caps flatten, dust mask when picking and cleaning, never on the bed deck or in the air that goes to the bed.
+- **Rules if they are grown:** **a spore-free strain** (sold as SPOPPO and ALLERPO; seen in search results, seller and price still to be checked), box closed and under suction, filter before the fan, pick before the caps flatten, dust mask when picking and cleaning, never on the bed deck or in the air that goes to the bed.
 - **Anyone with asthma or a mould allergy, or who starts to cough: no mushrooms.** Without them the plan gives **409 g/day over the year instead of 629** (397 in the weakest city from March to October, 188 in the darkest winters), and one crop less than SYS-013 asks.
 - Moisture leaves outdoors with the air. If the fan air leaked into the room, carbon dioxide would rise by about 90 ppm.
 
@@ -215,12 +215,12 @@ The machine's pump timer ends **one** run of a pump (160 to 217 s, SOURCED). Its
 | --- | --- |
 | **M-10** hardness | **Yes, the unchanged machine takes an announced step, but rarely and at a price.** See below |
 | **M-11** delivery | 20 L at most, by the unit; 23 L in the feed tank before a start |
-| **M-18** water temperature | **The garden owns it. No chiller.** Water stays above 19 °C everywhere. It is over 24 °C for 44% of the year in Phoenix, 7% in Denver and never in the other three (SIMULATED air). Root rot spreads more easily from about 24 °C. So the garden's cooling is set to 24 °C instead of 27 when the loop water passes 24: the highest water is then 24.4 °C, for 0.4 kWh/day over the year in Phoenix and 1.0 in summer (`garden/loop_water_cooling.csv`). The brief's 22 °C is not met; air stones run and an alarm comes at 26 °C |
+| **M-18** water temperature | **The garden owns it. No chiller.** Water stays above 19 °C everywhere. It is over 24 °C for 44% of the year in Phoenix, 7% in Denver and never in the other three (SIMULATED air). Root rot spreads more easily from about 24 °C. So the garden's cooling is set to 24 °C instead of 27 when the loop water passes 24: the highest water is then 24.4 °C, for 0.4 kWh/day over the year in Phoenix and 1.0 in summer (`garden/loop_water_cooling.csv`). The brief's 22 °C is unmet; air stones run and an alarm comes at 26 °C |
 | **M-19** on the road | **One pump: the film shelf pump,** on half B, 5 minutes in every 20, with at most 25 L in that loop. The two tray loops travel drained; damp clay carries them for a day (ASSUMED) |
 | **M-24** night | Feeding 8 to 20 h by the permit. A batch begun just before 20 h ends after it. The machine can still stir its stock tanks at night after a refill, and flush 8 L after three days without feeding: refill in the morning |
 | **M-25** away | **Accepted: 2 days without a top-up, then 10 L a day.** On a normal day (22.5 L drunk, about 25 L from the feed tank) that is enough with 15 L or more caught. In a very hot July week (30 L drunk, about 34 L from the tank) up to 12 L a day are missing; the loops cover that for about 5 days, then the lamps go to half |
 | **M-17** old feed water | Accepted: anything older than 24 h drains. One batch a day covers 20 L; on hot days a second batch needs a refill between |
-| **M-16** no chlorine | Accepted. Peroxide away from the acid. Its effect on roots at drinking-water strength is not checked |
+| **M-16** no chlorine | Accepted. Peroxide away from the acid. Its effect on roots at drinking-water strength is still to be checked |
 | **M-13** loads | Table below |
 
 ### Harder or softer feed water (M-10)
@@ -261,7 +261,7 @@ Pumps and air together 0.4 kWh/day, all of the table about 1.3.
 
 ## 5. The lamps from the parts list
 
-The lamps found give 2.9 µmol/J, not the 3.2 of DEC-021, and need 120 V. CALCULATED with the same model, the crop mix chosen again for each lamp (`garden/lamp_choice.py`):
+The lamps found give 2.9 µmol/J instead of the 3.2 of DEC-021, and need 120 V. CALCULATED with the same model, the crop mix chosen again for each lamp (`garden/lamp_choice.py`):
 
 | Lamps | Food over the year | Weakest city, March to October | Lamps, kWh/day | More kWh/day for the same light |
 | --- | --- | --- | --- | --- |
@@ -304,9 +304,9 @@ Proposal, for the garden calendar to use or change. Ranges SOURCED from [Oklahom
 
 The crops behind the plan, per city and month: `garden/spare_weight_mix.csv` (made by `garden/crop_mix.py`).
 
-## What is not proven
+## What is still to be proven
 
-- The dosing machine was never built. Its simulator is the only witness here.
+- The dosing machine is still to be built. Its simulator is the only witness here.
 - Real sensors: a dip tube can clog, a turbine meter can jam on roots, a probe drifts. The bench test needs all three in used nutrient water for a month.
 - The leak check needs dark nights. If the permit stays closed for more than 2 hours by day, for example with a full waste tank, **and** no lamp signal comes, a very thirsty loop can raise a false leak alarm. The same if the lamps stay off by day while the sun shines.
 - Overflow pipes, floor sensor and hand tests are not in the simulator. Real plants drink unevenly over the day and loop pumps move water into the channels; the leak limit has to be set again on the real loops.

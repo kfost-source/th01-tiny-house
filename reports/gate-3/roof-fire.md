@@ -1,14 +1,14 @@
 # Fire on the roof: panels, bed windows, skylight
 
-Shorter gooseneck, 2026-12-25. Asked by the coordinator: the maker gives our kind of panel only roof fire class C, the lowest. **CALCULATED** by hand (`sim/fire/roof_fire.py`) from SOURCED formulas and ASSUMED inputs. Nothing was tested. Places from layout's plan at 374a64e; the new plan is not counted.
+Shorter gooseneck, 2026-12-25. Asked by the coordinator: the maker gives our kind of panel only roof fire class C, the lowest. **CALCULATED** by hand (`sim/fire/roof_fire.py`) from SOURCED formulas and ASSUMED inputs. Everything is still to be tested. Places from layout's plan at 374a64e; the new plan is left out of the count.
 
 **Result: a roof fire is rare, but nobody would notice it, and nothing on the roof stops it today.** Three things delay it, about 7 kg together: a heat cable under the panels that sets off the house alarm, a non-burning collar round the skylight, a drip strip over the ways out. **None of them makes the roof hard to burn. Whether anything light enough does, only a test can say.** Moving the panels a few centimetres from the edge does not help against fire from a window.
 
 ## The three questions
 
-**1. Do the bed windows stay usable when the roof burns?** For a while, if somebody wakes. Both front panels lie right above the bed windows, their edges about 0.35 m over the opening. Burning plastic can drip past the window and onto the ladder; how much ours drips is not known. **The emergency card stays as it is: out by your own window.** If flames or burning drops are seen there, the other window. The door only if it is not hot and there is no smoke behind it. Nobody goes to look at the skylight first. An earlier draft said "by the door"; the reviewer overturned it, because a sleeper cannot tell a roof fire from a kitchen fire.
+**1. Do the bed windows stay usable when the roof burns?** For a while, if somebody wakes. Both front panels lie right above the bed windows, their edges about 0.35 m over the opening. Burning plastic can drip past the window and onto the ladder; how much ours drips is still unknown. **The emergency card stays as it is: out by your own window.** If flames or burning drops are seen there, the other window. The door only if it is not hot and there is no smoke behind it. Nobody goes to look at the skylight first. An earlier draft said "by the door"; the reviewer overturned it, because a sleeper cannot tell a roof fire from a kitchen fire.
 
-**2. And the skylight?** It is the weakest place. Only about 110 mm of roof lies between the nearest panels and its opening, and its curb is foam in glass fibre. How long glass and curb hold is **not known.** It lies over the way to the rear glass door and about 0.6 m beside the way to the front door.
+**2. And the skylight?** It is the weakest place. Only about 110 mm of roof lies between the nearest panels and its opening, and its curb is foam in glass fibre. How long glass and curb hold is **still unknown.** It lies over the way to the rear glass door and about 0.6 m beside the way to the front door.
 
 **3. How fast does fire get from a burning window up to the panels?** At once, as soon as flames come out of the window. All times from the first real flame:
 
@@ -23,9 +23,9 @@ Shorter gooseneck, 2026-12-25. Asked by the coordinator: the maker gives our kin
 
 ## Why the gap matters
 
-Fire under a panel close to the roof feeds itself: the flame lies flat and heats both. In tests over roof membranes it spread by itself below 110 mm of gap under level panels and still at 120 mm under sloping ones, and tests with plastic sheets ran up to 38 times faster than without a panel ([UK report, 2026](https://assets.publishing.service.gov.uk/media/698df118492ea446ea7f433a/Fire_safety_solar_photovoltaic_panels_full_report_February_2026.pdf), [Kristensen](https://link.springer.com/article/10.1007/s10694-022-01228-z)). **Ours is 30 mm, over a glass-fibre skin on plastic foam.** In those tests fire mostly stopped soon after the last panel where the roof itself did not burn. Ours does. **No safe gap is known for this roof.** Raising the panels is not shown to help, and brings more wind and height.
+Fire under a panel close to the roof feeds itself: the flame lies flat and heats both. In tests over roof membranes it spread by itself below 110 mm of gap under level panels and still at 120 mm under sloping ones, and tests with plastic sheets ran up to 38 times faster than without a panel ([UK report, 2026](https://assets.publishing.service.gov.uk/media/698df118492ea446ea7f433a/Fire_safety_solar_photovoltaic_panels_full_report_February_2026.pdf), [Kristensen](https://link.springer.com/article/10.1007/s10694-022-01228-z)). **Ours is 30 mm, over a glass-fibre skin on plastic foam.** In those tests fire mostly stopped soon after the last panel where the roof itself did not burn. Ours does. **No safe gap is known for this roof.** Raising the panels is still to be shown to help, and brings more wind and height.
 
-**How often:** about 29 fires a year for each gigawatt on buildings ([interview with the researcher](https://www.firescienceshow.com/060-how-pv-panels-change-the-fire-behaviour-of-roofs-with-jens-kristensen/), sparse data). For our six that is one in about 13,000 years. Shaking and bending on the road may make it worse, by how much is not known. So a kitchen or bed fire that climbs out is probably the likelier way.
+**How often:** about 29 fires a year for each gigawatt on buildings ([interview with the researcher](https://www.firescienceshow.com/060-how-pv-panels-change-the-fire-behaviour-of-roofs-with-jens-kristensen/), sparse data). For our six that is one in about 13,000 years. Shaking and bending on the road may make it worse, by how much is still unknown. So a kitchen or bed fire that climbs out is probably the likelier way.
 
 ## What helps
 
@@ -33,7 +33,7 @@ Fire under a panel close to the roof feeds itself: the flame lies flat and heats
 | --- | --- | --- | --- |
 | **Heat cable under all six panels,** along their edges above both bed windows and beside the skylight too; wired to the house alarm and to a relay that opens the panels' circuit | about 1 kg for 40 m ([24 g/m](https://my.fike.com/_fike_docs/Fire_Detection/Linear_Heat/Linear_Heat_Cable/Data_Sheets/P123301_Protectowire_Linear_Heat.pdf)) | May wake somebody. It senses only where it lies. The **138 °C** kind with the weatherproof XCR jacket: good up to 93 °C, and the space under a panel reaches 87 on paper. The 105 °C kind only up to 79 | **Yes,** with a time limit in the fire test |
 | **Collar round the skylight,** 0.1 m wide, curb covered too, steel 0.5 mm over 3 mm of mineral felt | 5 kg | Delays flames on the surface. The foam below can still melt and burn | **Yes, as a delay.** A real break needs a core and curb that do not burn |
-| **Drip strip** over both bed windows, both doors, bath window: steel angle, 5.5 m, 50 mm wide | about 1 kg | Leads some burning drops aside; not tried | **Yes,** as part of the rain gutter |
+| **Drip strip** over both bed windows, both doors, bath window: steel angle, 5.5 m, 50 mm wide | about 1 kg | Leads some burning drops aside; still to be tried | **Yes,** as part of the rain gutter |
 | Panels switched off by hand from the bed and at the door | in the electrical plan | No power into the fault. The panels themselves stay live in daylight | Ask electrical; also a spark detector in the panels' circuit |
 | **Fire-retardant resin in the roof's outer ply, or a coat between the panel strips** | about 5 to 11 kg, ASSUMED | Slows the spread under the panels. **No product found with a class for this skin, foam and gap together** | **Test first,** a piece of roof with a real panel |
 | Steel foil 0.1 mm on the roof | 6 to 11 kg | Keeps flame off the resin, not the heat | No: the panel strips cannot be bonded to it |
@@ -50,11 +50,11 @@ Class A, B and C are given to a **panel together with its roof and its gap**, no
 - **Windows:** the bed window's leaf swings outward under the drip strip: they must not touch.
 - **Handbook:** the card is not changed. To add under "outside": go upwind, do not stand under the roof edge, do not go back in, do not climb up; panels stay live in daylight.
 
-## Not shown
+## Still to be shown
 
 - How our panel burns, drips and spreads fire at 30 mm. **The test that decides:** a 1 x 2 m piece of real roof with a real panel, a burning gas flame at its edge, by a fire laboratory. Nobody has been asked.
 - How long skylight and curb hold, and when smoke comes in through the roof.
 - Wind. It can lay the flames onto the roof.
 - The panel maker's own fire data beyond "class C".
 - **Smoke outside.** If the panel's cover is a fluorine plastic, it gives off hydrogen fluoride when it burns, and all ways out lie under panel edges. To check: what our cover is made of.
-- **Reviewed** by a separate reviewer, 8 findings, acted on. The corrections were not reviewed again.
+- **Reviewed** by a separate reviewer, 8 findings, acted on. The corrections still need a second review.

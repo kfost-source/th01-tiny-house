@@ -50,7 +50,7 @@ If a test shows that the garden unit's heat reaches the bed, 8.5 kWh in each hal
 
 | Failure | Heat after that | What people do |
 | --- | --- | --- |
-| **The rooms' unit itself dies** | The garden unit warms the garden and perhaps the rooms, not proven for the bed. Without it the bed drifts to 5 °C at 0 outdoors, 0 at -5 | **Get up and leave** |
+| **The rooms' unit itself dies** | The garden unit warms the garden and perhaps the rooms, still to be proven for the bed. Without it the bed drifts to 5 °C at 0 outdoors, 0 at -5 | **Get up and leave** |
 | **The half that carries the rooms' unit dies** | With 6 kWh in the other half about 6 hours at +5, 5 at +2, 4 at 0; less if it happens later | Switch over by hand, then leave. Not a way to finish the night |
 | The garden unit dies or ices up | 16 °C at the bed down to about -10 | Stay awake until the charge is checked |
 | Battery empty | none | Cannot be allowed: alarm at 40%, 20% untouched |

@@ -1,12 +1,12 @@
 # How loud is the night at the pillow?
 
-**Result: 27 dBA if everything goes well, 36 in the careful case. 30 are allowed (SYS-010). So it is not shown, and the refrigerator is the loudest unknown.** CALCULATED by hand from makers' figures and guesses; nothing measured, not reviewed.
+**Result: 27 dBA if everything goes well, 36 in the careful case. 30 are allowed (SYS-010). So it is still to be shown, and the refrigerator is the loudest unknown.** CALCULATED by hand from makers' figures and guesses; nothing measured, review still due.
 
 | Machine at night | At the machine | Pillow, good case | Pillow, careful |
 | --- | --- | --- | --- |
 | Air exchanger, two soft silencers | [quiet-air.md, PR 84](https://github.com/kfost-source/th01-tiny-house/pull/84) | 23 dBA | 28 |
 | Refrigerator, compressor on 40 or 60% of the hour | **40 to 44, ASSUMED: no figure found for the 80 L one.** Its maker's cool box has [45](https://support.dometic.com/en/cf-coolers/What-is-the-technical-data-of-the-CF-80-7a51) | 23 | **34** |
-| Bed fan, 20 L/s | not chosen | 20 (goal) | 25 |
+| Bed fan, 20 L/s | still to be chosen | 20 (goal) | 25 |
 | Rooms' climate unit | [18, 22, 31, 35, 43](https://hvacdirect.com/media/pdf/Infinity-DIYC-STDSZ-Sub-09W-HP115B-09Z-HP115B-072325.pdf) from silent to top | 15 on low | 26 on middle |
 | Garden unit, behind glass | the same | 7 | 21 |
 | Two outdoor units | 54 at full power, taken as one | 9 | 18 |

@@ -27,7 +27,7 @@ Each step is added to the one before.
 | 5. 0.95 m² of new shelves | 37 | 51 (29 to 84) | 656 | 589 | **No room** |
 | 6. Five more ground panels | 91 | 142 (103 to 198) | 742 | 674 | Option, not planned |
 
-- **The weight sum:** DEC-028 owns the total. It must hold six roof panels and only half a square metre of root trays gone (-10 kg, not -20).
+- **The weight sum:** DEC-028 owns the total. It must hold six roof panels and only half a square metre of root trays gone (-10 kg instead of -20).
 - **Six roof panels** because the new solar controllers need an even number (coordinator, electrical study). **Fallback: four panels, 571 g/day, or 503 with four moves,** and 28 kg lighter than the plan.
 - **Moves:** the straw travels dry, which keeps 16 kg per batch off the road. Four weeks without mushrooms after each move is ASSUMED and may be short, because a batch stays about seven weeks. Each move costs 17 g/day on the yearly average at four weeks and 25 at six.
 - **Step 5 has no room today.** The interior plan had 0.95 m² over the dosing machine, but power equipment now stands there. The shelves would also put food above acid, so any such place needs a chemical-safety review first.
@@ -147,13 +147,13 @@ The higher hot water use is in all three rows; the little heat it may leave indo
 
 - **Fresh water** is about 65 L/day with the garden damper in use and 60 with it shut. With it shut step 3 gives 578 g/day instead of 596.
 - **Garden water on the road, 15 instead of 25 L: enough on paper for one day's drive with the lamps off.** Hand sum: light through the glass on an average Denver day is about 22 mol, times 0.17 L, is about 4 L; a hot bright day with thirsty plants about 9. **With the lamps on it does not work:** the plan's garden drinks about 19 L/day on average in Denver and Phoenix and up to 22.5 in the highest month.
-- **The danger is a stopped pump, not the 10 L.** ASSUMED from general growing practice, not sourced or tested: in warm air microgreens, lettuce and basil wilt in about 1 to 4 hours, cucumber next; tomato, pepper, bean, chard and kale last perhaps half a day; potatoes and roots in clay about a day.
+- **The danger is a stopped pump instead of the 10 L.** ASSUMED from general growing practice, not sourced or tested: in warm air microgreens, lettuce and basil wilt in about 1 to 4 hours, cucumber next; tomato, pepper, bean, chard and kale last perhaps half a day; potatoes and roots in clay about a day.
 - **Conditions for 15 L:** lamps off, pumps run from the battery on the road, a stopped pump alarms in the cab, the 15 L stands where the pumps can reach it (no drawing shows that yet for 155 L of tanks), the garden stays cool, and the tanks are topped up on arrival because the nutrient water gets stronger.
 - **Drying does not limit the harvest.** With the chosen 3.5 kW coil and thirsty plants the worst day is 41 L today and would be 47 L with 2.3 m² of new shelves. The shared numbers say 36 L/day.
 
 ## Space
 
-- **Fit was not checked here for the gooseneck.** The interior study (DEC-022) reports six roof panels with nothing to spare and a box for the second mushrooms by the entrance; its vent is not drawn. Six panels with the shorter bed deck of DEC-028 only fit laid lengthwise, on a drawing.
+- **Fit was not checked here for the gooseneck.** The interior study (DEC-022) reports six roof panels with nothing to spare and a box for the second mushrooms by the entrance; its vent is still to be drawn. Six panels with the shorter bed deck of DEC-028 only fit laid lengthwise, on a drawing.
 - **The sun on the crops is that of the older floor plan B.** The gooseneck garden has the same trays and vines and nearly the same light at the glass in Denver and Seattle, but the house model was not rerun on the new body. The first reviewer's rough sum for its extra heat loss, 5 W/K, costs about 6 g/day and 0.2 kWh/day of outside power.
 - **Mushrooms:** the chamber must stay sealed and vented outdoors. The second batch eats about 52 kg of dry straw a year, carried in a month at a time, and as much spent straw goes out.
 - **Hitch:** weight standing less than about 4.7 m behind the pin raises the 19% share.
@@ -167,7 +167,7 @@ The higher hot water use is in all three rows; the little heat it may leave indo
 
 ## Method
 
-`garden/spare_weight.py` runs the existing house model at seven growing levels up to 243 mol/day of crop light, for five cities, two lamp types and the damper open or shut. The existing crop program then picks the best mix for each month. It covers 0 to 6 m² of shelves and 8 to 20 ground panels, plus 504 small combinations; with half a square metre less of root trays every root, fruiting crop and legume keeps the light it gets with full trays, as far as the smaller trays hold it. `garden/spare_weight_days.py` puts each chosen mix back into the house model and follows sun, battery and lamps for three years, hour by hour. Lamps stop when the battery falls to a quarter, and the lost light is never made up, so a cleverer controller would do a little better.
+`garden/spare_weight.py` runs the existing house model at seven growing levels up to 243 mol/day of crop light, for five cities, two lamp types and the damper open or shut. The existing crop program then picks the best mix for each month. It covers 0 to 6 m² of shelves and 8 to 20 ground panels, plus 504 small combinations; with half a square metre less of root trays every root, fruiting crop and legume keeps the light it gets with full trays, as far as the smaller trays hold it. `garden/spare_weight_days.py` puts each chosen mix back into the house model and follows sun, battery and lamps for three years, hour by hour. Lamps stop when the battery falls to a quarter, and the lost light is lost for good, so a cleverer controller would do a little better.
 
 | Input | Value | Label |
 | --- | --- | --- |
@@ -189,7 +189,7 @@ The higher hot water use is in all three rows; the little heat it may leave indo
 - **Hot water:** 0.8 kWh/day at the same 2 to 5 g per mol and about 10 mol per kWh is 16 to 40 g/day at most; the model says 14, because less is lost in dark spells.
 - With nothing added and the older hot water figure, the month average is 534 g/day, against 535 in the crop study.
 - Tests in `tests/test_spare_weight.py`: weights of every step by hand, battery books, every step adds food, roots and fruiting crops kept in step 2, moves, and stored results belong to these inputs.
-- **Reviewed twice by someone other than the author.** First the earlier plan, 12 findings. Then this one, 8 findings: today and the plan were rerun and match, the guard on the crops works in all 60 city-months, and the hot water is counted once. The largest findings were the weight sum, SYS-013 after a move and the weight that 800 g/day takes. All are corrected or stated here; the corrections were not reviewed again. When the shared numbers moved to revision 10 the hot water would have counted twice in the crop program; the scripts now correct for that, a test guards it, and the results stayed the same.
+- **Reviewed twice by someone other than the author.** First the earlier plan, 12 findings. Then this one, 8 findings: today and the plan were rerun and match, the guard on the crops works in all 60 city-months, and the hot water is counted once. The largest findings were the weight sum, SYS-013 after a move and the weight that 800 g/day takes. All are corrected or stated here; the corrections still need a second review. When the shared numbers moved to revision 10 the hot water would have counted twice in the crop program; the scripts now correct for that, a test guards it, and the results stayed the same.
 
 ## What this does not cover
 

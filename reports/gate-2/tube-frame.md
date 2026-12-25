@@ -1,10 +1,10 @@
 # Cupboards of stock aluminium tube and thin sheet
 
-**2026-12-25. Follows `light-board.md`. Hand sums (CALCULATED). Nothing was built or tested.**
+**2026-12-25. Follows `light-board.md`. Hand sums (CALCULATED). Everything is still to be built and tested.**
 
 ## Result
 
-- **It can hold on paper, but at 124 kg, not 110.** That is 6 kg over the plan's 118.5 for the same ten blocks, and about half of the 11 kg the house has left. The honeycomb board made to order gives 115.
+- **It can hold on paper, but at 124 kg instead of 110.** That is 6 kg over the plan's 118.5 for the same ten blocks, and about half of the 11 kg the house has left. The honeycomb board made to order gives 115.
 - **So it does not become the main way.** Keep the ordered board. This is the way back that needs no maker's answer; its price is 9 kg more than the ordered board, about 50 more hours (ASSUMED) and some 2,000 rivets.
 - **The inner walls cost the most.** Thin sheet on slim tube fails when a person falls against it, so the walls use **stock honeycomb, 0.8 mm skins.**
 - **Middle way: ordered light board only for the inner walls, about 6 m², and tube for the cupboards: 115 kg,** the same as all ordered. Worth asking a maker about if the order for everything is refused.
@@ -73,9 +73,9 @@ At a free edge the honeycomb has only about half that reserve. Its 19 mm thickne
 - **Color:** all of it painted in the warm grey white of `surfaces.yaml`. Trailer sheet is a colder white, so the visible faces need one coat; that kilogram is counted.
 - **Oak** stays on table and stairs, not on these fronts: near pan and bed it is out anyway.
 - **Rivets** sit on hidden sides. The free ends toward the passage show one even row of painted heads.
-- It is plainer and a little more technical than smooth board. From two meters away the color and the narrow lines do the work (a judgment, not shown).
+- It is plainer and a little more technical than smooth board. From two meters away the color and the narrow lines do the work (a judgment, still to be shown).
 
-## Not shown
+## Still to be shown
 
 - Strength in a real shaking test; corners in peel; whether thin sheet tears at a rivet after years.
 - The alloy of the trailer sheet: its page doesn't print it. Sharp edges must be folded or capped.

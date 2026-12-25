@@ -1,8 +1,8 @@
 # THE GARDEN ON THE ROAD
 
-> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 >
-> **NOBODY CAN TOW BY THIS PAGE YET.** Tanks, lids and shelves are not drawn. That the pumps can feed plants from tanks this low is not shown.
+> **NOBODY CAN TOW BY THIS PAGE YET.** Tanks, lids and shelves are still to be drawn. That the pumps can feed plants from tanks this low is still to be shown.
 
 **The roots stay wet, always. Only the storage tanks are pumped low, to about 25 L (7 gal) in all.***
 
@@ -16,8 +16,8 @@
 - [ ] Lamps off. <!-- food -->
 - [ ] **All food and dishes away from the sink.*** <!-- food -->
 - [ ] Pump the three tanks into the kitchen sink through the hose, one after the other; rinse the hose between. The pumps stop by themselves at 12, 8 and 5 L.* <!-- food, controls -->
-- [ ] **Then wash sink, tap, drain rim, counter and hose with soap, rinse, keep wet with 3% peroxide for 10 minutes, rinse with bottled water.** No food near the sink before that. Never vinegar or another cleaner with peroxide.* <!-- food -->
-- [ ] **Never drain the plant beds.** <!-- food -->
+- [ ] **Then wash sink, tap, drain rim, counter and hose with soap, rinse, keep wet with 3% peroxide for 10 minutes, rinse with bottled water.** No food near the sink before that. With peroxide, vinegar and every other cleaner are forbidden.* <!-- food -->
+- [ ] **Keep the water in the plant beds.** <!-- food -->
 - [ ] Three loops to "out of use", lids on, plugs in the overflow pipes. Look for drips. <!-- food, controls -->
 - [ ] Dosing machine and [its can](17-rejected-food-can.md) emptied, the machine's two legs and diagonal on: eight bolts, 15 minutes.* **No acid travels.** <!-- dosing, SAF-15 -->
 - [ ] Garden pumps on. Their lamps in the cab lit? <!-- food, controls -->
@@ -29,7 +29,7 @@
 **On arrival, after [Arriving](1-arriving.md) part 1**
 
 - [ ] Plugs out of the overflow pipes first. <!-- food -->
-- [ ] 5 L (1.3 gal) of clean, unsalted water into each tank. Filtered and through the ultraviolet lamp, or boiled and cooled. **Other water: the three clean monthly tests start again, until then cook everything from the garden. Dirty water got in: all plants of that loop out with their roots, scrub, refill.** Never the sealed drinking water: wait for the house tank, until the next morning at the latest.* <!-- food, SAF-43 -->
+- [ ] 5 L (1.3 gal) of clean, unsalted water into each tank. Filtered and through the ultraviolet lamp, or boiled and cooled. **Other water: the three clean monthly tests start again, until then cook everything from the garden. Dirty water got in: all plants of that loop out with their roots, scrub, refill.** Leave the sealed drinking water alone: wait for the house tank, until the next morning at the latest.* <!-- food, SAF-43 -->
 - [ ] Lamps stay off, pumps stay on. <!-- food -->
 
 **The next morning**
@@ -38,4 +38,4 @@
 - [ ] Once acid may come aboard: waste tank nearly empty, 160 L (42 gal) of water at hand. Tell the dosing machine the water is new: [tub, soda first](17-rejected-food-can.md). Feed all three loops, then lamps on. <!-- food, dosing -->
 
 ---
-\* provisional, may still change. † rests on something nobody has designed yet: see M-55 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something still to be designed: see M-55 in the [list](../../interfaces/mismatches.md).

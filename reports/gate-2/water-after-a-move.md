@@ -9,7 +9,7 @@
 - **Proposed for an ordinary move in mild weather: no disinfecting, if water samples agree.** Empty only the tank and the heater, leave the pipes full and shut. On arrival fill up, rinse, use the water. Limit 48 hours.
 - **After a frost drain, dirt, salt or a longer stop:** 3% peroxide. 2 L into a full tank, 24 hours, rinse, and a laboratory sample before anyone drinks, at least the first times. About 18 minutes of work on the first day and 27 on the second (ASSUMED), after the house has been filled and shut again.
 - **It cannot be finished within the set-up time.** Nothing quicker was found that fits this house ([ways](#ways-compared)). Until then: bottled water or the 20 L in the truck.
-- **Cost:** two hand valves, a small relief valve and one more button, about 0.4 kg (parts ASSUMED) and $132 for the relief valve; per use 2 L of 3% peroxide, two kinds of test strips, a filter. Prices not looked up.
+- **Cost:** two hand valves, a small relief valve and one more button, about 0.4 kg (parts ASSUMED) and $132 for the relief valve; per use 2 L of 3% peroxide, two kinds of test strips, a filter. Prices still to be looked up.
 
 **What other owners do, and why we cannot:** RV owners put household bleach in the tank, [a quarter cup per 15 gallons](https://campendium.com/blog/how-to-sanitize-rv-freshwater-tank/), wait 3 to 24 hours and rinse; here the garden's acid would turn bleach into poison gas, so no chlorine comes aboard (SAF-15).
 
@@ -76,13 +76,13 @@ The limits are ASSUMED. For comparison: the CDC has taps [unused for a week or m
 
 - We start at twice the German dose, so that it is still met at the end.
 - **It works on clean pipes, not on slime.** Against grown slime [one study](https://doaj.org/article/ec2f8a9a81ff45f2901229d1c3c09ebd) needed over 6% at 40 °C, two hundred times our strength. So a dirty tank is first washed by hand.
-- Plain pharmacy peroxide is not the tested product. **No American approval for this use was found**, and the W 557 itself was not read.
+- Plain pharmacy peroxide is not the tested product. **No American approval for this use was found**, and the W 557 itself is still to be read.
 
 ## Ways compared
 
 | Way | Kills germs in tank and pipes? | Time | Verdict |
 | --- | --- | --- | --- |
-| **Pipes stay full, tank empty and shut** | Kills nothing; little new should get in, not tested | minutes | **Proposed for mild weather** |
+| **Pipes stay full, tank empty and shut** | Kills nothing; little new should get in, still to be tested | minutes | **Proposed for mild weather** |
 | **3% peroxide, 300 mg/L** | Yes, if clean | 24 h | **Chosen after a frost drain** |
 | Camper cleaner, 3% peroxide, German shops | Yes, tested in 20 L cans. 500 mg/L or more here takes 3.5 L or more | 1 to 4 h | Quicker; not found in American shops, nor a time for 200 L |
 | Hot water, [70 °C for 3 minutes at every point](https://www.dvgw.de/medien/dvgw/leistungen/publikationen/twin05-0904.pdf) | Yes | 1 to 2 h | **Out:** our heater is set to 65 °C, trips cut at 46 °C, and the pipe is not made for it. It does not reach the tank |
@@ -99,11 +99,11 @@ The limits are ASSUMED. For comparison: the CDC has taps [unused for a week or m
 - **A sewer is needed** for 200 L on day 2. Both dirty tanks together hold only 187.
 - **Twice the water:** about 445 L from the site's tap.
 
-## Not shown
+## Still to be shown
 
 1. That the water is still clean after a mild move: samples from each tap after 1 and 2 days, by a laboratory.
-2. The peroxide method itself: samples before, after, and a week later. SAF-12 stays **not met** until then.
+2. The peroxide method itself: samples before, after, and a week later. SAF-12 stays **unmet** until then.
 3. Whether pump, seals, flow meter, lamp window and PEX stand 300 mg/L for 24 hours a few times a year. The PEX maker's sheet says nothing about it; ask each maker. Brass uses peroxide up faster, so the strip counts, not the sum.
 4. Whether the pipes stay full for two days. If they cool or leak a little, the air inlets let indoor air in, as after a power cut.
 
-Sums: `water/plumbing/disinfect.py`. **Review:** one separate reviewer, 8 points. The worst: hot pipes got no peroxide and no rinse, nobody could have rinsed an eye, the starting state was missing, and tags alone did not stop anyone from drinking. All acted on; the new version was not reviewed again.
+Sums: `water/plumbing/disinfect.py`. **Review:** one separate reviewer, 8 points. The worst: hot pipes got no peroxide and no rinse, nobody could have rinsed an eye, the starting state was missing, and tags alone did not stop anyone from drinking. All acted on; the new version still needs a second review.

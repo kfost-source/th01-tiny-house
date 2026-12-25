@@ -8,7 +8,7 @@
 
 **First choice: a gas-tight locker on the sun side at the rear, inside the body's outline, opened only from outdoors.** Nobody is above it, and its whole outer wall can blow out with no frame rail in front. It hardly changes the load on the hitch. **With packs it comes to about 370 kg if four savings hold, 394 if not;** the weight lists carry 362 (91 for box, barrier and cooling). Five points can still stop it:
 
-1. **Table and rear seat are right beside it.** The inner wall must hold heat, gas and pressure. Not tested, not approved by anyone.
+1. **Table and rear seat are right beside it.** The inner wall must hold heat, gas and pressure. Still to be tested, not approved by anyone.
 2. **It does not fit today's plan.** The dosing machine stands there and must change sides with the power bay. At the front end the locker also cuts about 120 mm into the water treatment box and the root trays. Moving it back breaks the 300 mm to the rear edge. Layout must redraw.
 3. **Diesel is too near.** The backup heater is drawn right under it, and the box for two diesel cans hangs on the very wall that should blow out. Both must go.
 4. **The garden glass begins beside it** and reaches 1.5 m higher. No shield for it is found yet.
@@ -70,16 +70,16 @@ All with packs, all by the same kind of sum (`versions()` in `sim/battery-box/pl
 | Leave out the wall between the halves | -9 | Nobody can prove today that it holds. Keep 46 mm of room for it |
 | Room-side sheet 0.4 instead of 0.73 mm | -6 | The fire-side sheet alone is gas-tight and strong. Barrier G must be judged again with it, and survive shaking |
 | No house floor under the locker | -6 | The barrier under the packs stays: rear tyres are below. Shell must agree to the opening |
-| Simpler upper ring, lighter mounts | -4 | Trailer thread: at 8 g sideways 26.5 kN pull about 0.64 m above one rail, some 17 kNm. **Not checked** |
+| Simpler upper ring, lighter mounts | -4 | Trailer thread: at 8 g sideways 26.5 kN pull about 0.64 m above one rail, some 17 kNm. **Still to be checked** |
 
 - **Without packs the light one is about 99 kg.** The target of 91 is missed by about 8. **We see no honest way there with today's packs** without thinning the fire barrier.
 - **All sides keep the full barrier.** The front end stands at water treatment box and vines, the rear end at the seat, so blanket alone (8 minutes instead of 15) does not do.
-- **Do not change packs for 15 kg yet.** The narrow ones are sealed and made for vehicles, but no fire test certificate was seen, and whether they talk to our inverters was not looked at.
+- **Do not change packs for 15 kg yet.** The narrow ones are sealed and made for vehicles, but no fire test certificate was seen, and whether they talk to our inverters is still to be looked at.
 - **Side boxes** put 110 kg more on the hitch and stand under the bath window.
 
 ## Wall, glass and heat of the locker
 
-**Inner wall.** Welded steel, no hole toward the rooms: cables, tubes and vent leave outdoors first. 1 mm sheet on 40 x 20 mm steel posts every 200 mm carries 10 kPa with 200 N/mm² in the sheet and 46 in the posts (CALCULATED). The push is then 6.8 kN, which the frame must take to the floor. **Which pressure a blast really gives is not known;** 10 kPa is a guess for a large light panel. A specialist must set it. Posts that go through the barrier carry heat and must be broken by board.
+**Inner wall.** Welded steel, no hole toward the rooms: cables, tubes and vent leave outdoors first. 1 mm sheet on 40 x 20 mm steel posts every 200 mm carries 10 kPa with 200 N/mm² in the sheet and 46 in the posts (CALCULATED). The push is then 6.8 kN, which the frame must take to the floor. **Which pressure a blast really gives is still unknown;** 10 kPa is a guess for a large light panel. A specialist must set it. Posts that go through the barrier carry heat and must be broken by board.
 
 **Garden glass: open.** Gas at about 970 °C was measured over a burning cell. The locker ends 820 mm above the floor, the glass goes from 800 to 2,300, and flame rises. A wall that swings open does not shield it (a first idea, withdrawn after the review). So it takes fire glass or a closed panel over the full height beside the locker, an outer house wall above it that does not burn, and a strip outdoors where nobody stands. How wide: fire thread. **Not downward:** flame under the house and on dry grass comes back up.
 
@@ -102,7 +102,7 @@ All with packs, all by the same kind of sum (`versions()` in `sim/battery-box/pl
 ## Checks
 
 - Lever by hand: 341 kg moved 2.33 m forward over 5.67 m is 140 kg, as in the script. `tests/test_battery_places.py`: 4 tests.
-- **Reviewed once by a separate reviewer,** a Claude helper and not a person: 10 findings, all worked in. The worst: a lighter version without the barrier under the packs (338 kg, withdrawn), a frame and sheet weighed thinner than their strength sum, collisions and diesel not named, and the glass shield. **The corrections were not reviewed again.**
+- **Reviewed once by a separate reviewer,** a Claude helper and not a person: 10 findings, all worked in. The worst: a lighter version without the barrier under the packs (338 kg, withdrawn), a frame and sheet weighed thinner than their strength sum, collisions and diesel not named, and the glass shield. **The corrections still need a second review.**
 - Withdrawn earlier: 38 and 41 °C without a loop.
 
 ## Next

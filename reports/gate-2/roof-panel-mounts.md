@@ -6,11 +6,11 @@
 
 - 15 glass-fibre strips across each panel, made as part of the roof, so **no bolt and no hole in the roof**;
 - the panel glued to them with the maker's kind of silicone;
-- thin stainless wires over the panel, tied down beside it, meant to keep it aboard if the glue lets go. **This second hold is an idea so far, not shown.**
+- thin stainless wires over the panel, tied down beside it, meant to keep it aboard if the glue lets go. **This second hold is an idea so far, still to be shown.**
 
-**Count with 2.05 at the measured wind factor and 1.39 at the upper one** (corrected 2026-12-25). They take off the 1.5 that a sister model's manual names between test and design load. The table's 3.1 and 2.1 hold only if the maker's 2,400 Pa is a design load, which nobody has confirmed. **With one inner glue line open the counting figures are 1.03 and 0.70: in the upper wind the panel would then let go,** and only the wires would be left. All six weigh about **85 kg with their mounts, 1 kg over the 84 in the budget,** before the wire fittings are chosen. It is a hand estimate that stretches one maker's test, **not a pass.** Real panels must be pulled until they fail before any goes on the roof.
+**Count with 2.05 at the measured wind factor and 1.39 at the upper one** (corrected 2026-12-25). They take off the 1.5 that a sister model's manual names between test and design load. The table's 3.1 and 2.1 hold only if the maker's 2,400 Pa is a design load, which still has to be confirmed. **With one inner glue line open the counting figures are 1.03 and 0.70: in the upper wind the panel would then let go,** and only the wires would be left. All six weigh about **85 kg with their mounts, 1 kg over the 84 in the budget,** before the wire fittings are chosen. It is a hand estimate that stretches one maker's test, **not a pass.** Real panels must be pulled until they fail before any goes on the roof.
 
-Files: `sim/roof-mounts/mounts.py`, `results.csv`, DEC-044. CALCULATED unless marked. Nothing is built or measured. Web documents were read through a text service, not page by page.
+Files: `sim/roof-mounts/mounts.py`, `results.csv`, DEC-044. CALCULATED unless marked. Everything is still to be built and measured. Web documents were read through a text service, not page by page.
 
 ## 1. The wind: 1.4 was too low
 
@@ -54,13 +54,13 @@ All for SAF-08. The chosen 15 at 55 mph: 3.74; parked in 45 m/s: 3.68. With the 
 
 | Joint | If it is whole | If it is gone, over the whole panel |
 | --- | --- | --- |
-| **Glue, panel to strips.** [Sikasil SG-20](https://industry.sika.com/content/dam/dms/fi01/d/sikasil-sg-20.pdf), design tension 0.17 MPa for passing loads (SOURCED). The maker names "SG-20s": to be confirmed that it is the same | 4.4, or 3.0 at the upper wind | **The wires are meant to hold.** The wire alone, in a steady wind: 1.5 kN of pull, 3.5 on its [breaking load of 5.15 kN](https://www.s3i.co.uk/1x19.php) (SOURCED) and 1.7 on the half of it where such wire starts to deform; 2.7 and 1.35 at the upper wind. **The first and last wire carry 263 mm of panel instead of 153, so they are 3 mm thick:** 2.4 kN, 3.1 and 1.5; 2.4 and 1.2 at the upper wind. **Ends, flapping, sliding and air under the lifted panel are not shown.** It rises about 40 mm: stop at once |
+| **Glue, panel to strips.** [Sikasil SG-20](https://industry.sika.com/content/dam/dms/fi01/d/sikasil-sg-20.pdf), design tension 0.17 MPa for passing loads (SOURCED). The maker names "SG-20s": to be confirmed that it is the same | 4.4, or 3.0 at the upper wind | **The wires are meant to hold.** The wire alone, in a steady wind: 1.5 kN of pull, 3.5 on its [breaking load of 5.15 kN](https://www.s3i.co.uk/1x19.php) (SOURCED) and 1.7 on the half of it where such wire starts to deform; 2.7 and 1.35 at the upper wind. **The first and last wire carry 263 mm of panel instead of 153, so they are 3 mm thick:** 2.4 kN, 3.1 and 1.5; 2.4 and 1.2 at the upper wind. **Ends, flapping, sliding and air under the lifted panel are still to be shown.** It rises about 40 mm: stop at once |
 | **Strips to roof.** Glass-fibre hats, 25 mm high, feet laminated to the outer skin over their whole length | About 78 on average on the foam's 1.1 MPa for [H45](https://www.boatbuildercentral.com/MSDS/Diab-Divinycell-H-June-2020-rev19-SI.pdf), at the upper wind | **Nothing else holds.** 15 separate strips; with one gone 1.5, or 1.05 at the upper wind. They count as part of the roof, like its skin |
-| **Wires to roof.** 12 across, one in each wide space between two strips, so 153 mm apart (170 before 2026-12-25 would have met the strips), and 2 lengthwise that hook the ends, so that the panel cannot slide out forward. They end low down, at a flat strip laminated to the roof along each side, **not on the hat strips**: a wire on a hat's end would peel it off (about 1 to 3 instead of 78) | Not shown. Each end takes about 1.5 kN sideways and 0.2 kN up, the end wires 2.4 and 0.4 | The glue holds |
+| **Wires to roof.** 12 across, one in each wide space between two strips, so 153 mm apart (170 before 2026-12-25 would have met the strips), and 2 lengthwise that hook the ends, so that the panel cannot slide out forward. They end low down, at a flat strip laminated to the roof along each side, **not on the hat strips**: a wire on a hat's end would peel it off (about 1 to 3 instead of 78) | Still to be shown. Each end takes about 1.5 kN sideways and 0.2 kN up, the end wires 2.4 and 0.4 | The glue holds |
 
 **Is that "two separate fixings" of SAF-08?** For the panel **not yet**: the wires must first be shown to hold it, 0.8 g forward and 0.5 g sideways included. For the strips no. The skin of the roof on its foam holds panels, strips and wires together, so its pull test and a tap test each year decide.
 
-**The roof plate itself:** the joint study found 6.9 at 1.61 kPa of lift for a slice **without the skylight** (SIMULATED). Scaled: about 4.4 at 2.52 kPa, 3.0 at 3.70. With the skylight's opening it has not been worked out.
+**The roof plate itself:** the joint study found 6.9 at 1.61 kPa of lift for a slice **without the skylight** (SIMULATED). Scaled: about 4.4 at 2.52 kPa, 3.0 at 3.70. With the skylight's opening it is still to be worked out.
 
 ## 4. Heat
 
@@ -82,9 +82,9 @@ The foam's maker allows 70 °C all the time and up to 85 °C at an outside skin.
 | --- | --- | --- | --- | --- | --- |
 | Maker's way: 5 aluminium tubes, glued | 3.2 kg | 63 kg | 750 | Saw the glue, 2 h, a week of curing | 0.95. No second hold |
 | 10 aluminium tubes, 8 bolts, end bars | 7.3 kg | 87 kg | 1,300 | 3 h, a week | First idea, **dropped in review:** nothing holds if the top glue goes; bars and tubes bend too far; 48 holes in the roof |
-| **15 glass-fibre strips, glue and wires** | **6.9 kg** | **85 kg** | **2,400** | Undo the wires, saw the glue, 3 h, a week. Strips stay | **3.1, or 2.1 at the upper wind.** Second hold not shown |
+| **15 glass-fibre strips, glue and wires** | **6.9 kg** | **85 kg** | **2,400** | Undo the wires, saw the glue, 3 h, a week. Strips stay | **3.1, or 2.1 at the upper wind.** Second hold still to be shown |
 | Glue straight on the roof | 0.6 kg | 47 kg | 250 | Skin may tear | Too hot, no second hold |
-| Panel on a stiff tray, 8 latches | About 11 kg | 108 kg | 2,400 | **15 min** | Tray and latches not designed; 5.7 kN on eight latches |
+| Panel on a stiff tray, 8 latches | About 11 kg | 108 kg | 2,400 | **15 min** | Tray and latches still to be designed; 5.7 kN on eight latches |
 | Glass panels in frames on clamps | About 17 kg | 145 kg | 1,500 | 20 min | 1.6 of 4,000 Pa. Too heavy |
 | Strips of twin-wall plastic (maker's van guide) | About 3 kg, ASSUMED | 62 kg | 500 | As above | Its strength is given nowhere |
 
@@ -123,13 +123,13 @@ Only the panel "far 3" lies beside it. In the CAD 12 mm are free between panel a
 | End hook | 2.4 / 3.1 kN | 2.4 / 1.8 | 0.30 / 0.39 |
 
 - **The weak place is the heel.** There the foot pulls hardest, and there no glass fibre can lie over it, because the plate stands up. The even wedge in the sum hides that; peeling may be several times worse. **Only a pull test can tell.**
-- **Room:** 7 to 8 mm of 12 at the inner hooks, 9 at the end ones. So 3 to 5 mm are left for a crooked panel, its growth and dirt. Tight. Ice between hook and curb is not looked at.
-- Not known: shade of the 20 mm lip on cells, and how steel hooks and wires are earthed (electrical).
-- **The two lengthwise wires do not fit either:** between two panels in a row the layout leaves 10 mm. One pair over the whole row, tied down at its front and rear, would do; then nothing but the cross wires stops one loose panel from sliding against the next. Not shown.
+- **Room:** 7 to 8 mm of 12 at the inner hooks, 9 at the end ones. So 3 to 5 mm are left for a crooked panel, its growth and dirt. Tight. Ice between hook and curb is still to be looked at.
+- Still unknown: shade of the 20 mm lip on cells, and how steel hooks and wires are earthed (electrical).
+- **The two lengthwise wires do not fit either:** between two panels in a row the layout leaves 10 mm. One pair over the whole row, tied down at its front and rear, would do; then nothing but the cross wires stops one loose panel from sliding against the next. Still to be shown.
 
 **The leads' lane, also asked by wiring** (a 40 mm gap in every strip of the far row): **not as drawn.** It takes 4% of the glue, so 2.05 becomes 1.98 and, with one inner line open, 1.03 becomes **0.99, less than the wind.** It also makes 30 new strip ends a panel, where peeling starts. Rather leave the strip's top and its glue whole and cut an opening of about 40 x 18 mm through its two webs, with a rubber sleeve; the leads are threaded in before the panel is glued. To be drawn and tried with the pull test.
 
-## Not shown
+## Still to be shown
 
 - **The test that decides:** panel on its strips on real roof, air bag from below, pulled **until it fails**. Aim 7.4 kPa (twice the upper wind), at least 5.1. At least three samples, one of them aged by heat and shaking. Then the same with the glue cut, on wires alone, pushed forward and sideways too.
 - **One strip with the leads' openings** (40 x 18 mm through both webs) in the same pull test, the first inner strip, where the load is highest. Look at the glue and the webs beside the opening: neither is calculated.
@@ -140,4 +140,4 @@ Only the panel "far 3" lies beside it. In the CAD 12 mm are free between panel a
 - The maker's yes for glass fibre under its glue, for this panel on a vehicle, and for wires: its van guide says "Do not place anything on the modules, even for a moment". Nobody has been asked. **If it says no to wires, the second hold is open again.**
 - Ground panels, screens, skylight and dish, which VT-07 covers too.
 
-**Review:** a separate reviewer found 12 faults in the first design (aluminium tubes and bolts). The worst: its bolts held the tubes, not the panel. The design was changed for that. A second look at the new design found 8 more: wires on the strips' ends would have peeled them off, the panel could have slid out forward, 12 strips were too few. All were worked in; this last version was not reviewed again. The corrections of 2026-12-25 came out of the study of stronger panels and a second look at the fit; they were not reviewed separately, and neither was section 7.
+**Review:** a separate reviewer found 12 faults in the first design (aluminium tubes and bolts). The worst: its bolts held the tubes, not the panel. The design was changed for that. A second look at the new design found 8 more: wires on the strips' ends would have peeled them off, the panel could have slid out forward, 12 strips were too few. All were worked in; this last version still needs a second review. The corrections of 2026-12-25 came out of the study of stronger panels and a second look at the fit; they still need a review separately, and neither was section 7.

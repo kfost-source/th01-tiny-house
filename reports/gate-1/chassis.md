@@ -13,7 +13,7 @@ The axles now hang from the side of each rail on a steel plate that can flex. Wi
 
 **A usual axle tube is not enough.** A 76 x 5 mm one would be past yield (0.93). The design now asks for an 89 mm square tube with a 6.35 mm wall, safety 1.59. The axle maker must confirm it.
 
-**Life:** the plain metal of the rail lasts 80,000 km at 0.20 g rms road shake. Bolt holes, the hanger and the axle tube are at their limit or up to a third over it. At 0.30 g they do not last. **Towing passes at 88 km/h and is not secure at 105 km/h.** All CALCULATED or SIMULATED from ASSUMED sections, bolts and places. Concept only; no licensed trailer engineer has seen it.
+**Life:** the plain metal of the rail lasts 80,000 km at 0.20 g rms road shake. Bolt holes, the hanger and the axle tube are at their limit or up to a third over it. At 0.30 g they do not last. **Towing passes at 88 km/h and is not secure at 105 km/h.** All CALCULATED or SIMULATED from ASSUMED sections, bolts and places. Concept only; a licensed trailer engineer still has to see it.
 
 ![Chassis from above and from the side](../../chassis/chassis.png)
 
@@ -83,7 +83,7 @@ All bolt groups hold by grip alone at 3 g if the friction is 0.25 or more, which
 | Hanger at its top bolts, limit for a bolted joint, even axles / 60% on one axle | 1.0 / **1.1, fails** | **1.5 / 1.6, fails** |
 | Axle tube at the welded bracket, bending and twist, even axles / 60% on one axle | **1.08 / 1.3, fails** | **1.6 / 2.0, fails** |
 
-The bolts are modelled as stiff spots without holes, so the stress at the real holes is not shown. The drawing must keep holes away from the worst spots. The 60% rows count that share for the whole life; with a level hitch it should be about 50 to 52%. Limits are from memory and must be checked.
+The bolts are modelled as stiff spots without holes, so the stress at the real holes is still to be shown. The drawing must keep holes away from the worst spots. The 60% rows count that share for the whole life; with a level hitch it should be about 50 to 52%. Limits are from memory and must be checked.
 
 ## Tyres and hitch height
 
@@ -138,9 +138,9 @@ Nobody has been contacted. That needs the owner's yes.
 - Mount options were compared at the same load: bolted under the flange as before, a stiff steel plate on the web, and the flexible plate, with several plate sizes.
 - Hand estimate for one hanger bolt: 38 kN on ten bolts plus 5.7 kNm of turning gives 10 to 14 kN, more where the bolt columns sit off centre; the script gives 14.7 for the worst axle place.
 - The beam model gives the textbook answer for a cantilever, upright and level, and its forces balance. A bolt group made too small on purpose is caught by a test.
-- Mesh of 40, 20 and 13 mm, even axles: lower flange 97, 101, 107; hanger 153, 154, 174; web plate 84, 88, 112, not settled.
+- Mesh of 40, 20 and 13 mm, even axles: lower flange 97, 101, 107; hanger 153, 154, 174; web plate 84, 88, 112, still to be settled.
 - **A separate reviewer** checked the first form of this design and made 12 findings, all acted on or stated here. The largest: the axle tube had been checked at the wrong place and without twist, and the web plate failed in two cases that had not been run on the fine mesh. The answers: a bigger tube, M16 bolts in wider rows, paired angles, ribs in the tray, bolts in the clash check, and more model cases.
-- **The same reviewer** checked those changes and made 10 more findings. Corrected: cross-member bolts that did not fit, the turning force from off-centre bolt columns, the angle's strength, the axle tube's life with twist, blocked axle places, and five more model cases, two of which fail and are listed above. These last corrections were tested, not reviewed again.
+- **The same reviewer** checked those changes and made 10 more findings. Corrected: cross-member bolts that did not fit, the turning force from off-centre bolt columns, the angle's strength, the axle tube's life with twist, blocked axle places, and five more model cases, two of which fail and are listed above. These last corrections were tested, second review still due.
 
 ## What this does not cover
 

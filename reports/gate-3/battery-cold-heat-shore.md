@@ -38,7 +38,7 @@ Data sheet: charging 0 to 55 °C, discharging -20 to 55. No lower current near 0
 
 **Our case switch stays at 42 °C.** It was set 45 less 2 for the warmer core and 1 for its own error, so at 45 it would allow cells of about 48. It may move up only when the difference between case and cells has been measured. In the cooling study's hard case it stops charging in Atlanta on up to 55 days a year.
 
-**Does the soft limit work? ASSUMED yes, not proven.** Victron's staff write that the limit makes room for what the inverter draws, but only roughly and slowly; its manual does not say it for a limit of zero. A small error does no harm here: up to 45 °C the cells may still be charged. **If it fails, the hard stop acts and the house lives on what is stored.**
+**Does the soft limit work? ASSUMED yes, still to be proven.** Victron's staff write that the limit makes room for what the inverter draws, but only roughly and slowly; its manual does not say it for a limit of zero. A small error does no harm here: up to 45 °C the cells may still be charged. **If it fails, the hard stop acts and the house lives on what is stored.**
 
 **How long is that?** At the 15 A that half A draws in Atlanta's worst 3 hours, about 4.5 hours from half full to 20% (CALCULATED).
 
@@ -82,12 +82,12 @@ A broken earth without a fire can also give a tingle, from filters in the machin
   3. **At the alarm the board opens shore by itself and goes on measuring. If it still says "frame live": stay inside, touch nothing outside, call the operator of the site. Residents do not pull the plug.** With fire or gas at the same time: out, over the insulated steps.
   4. **A low reading means "no alarm", never "safe".** It reads near zero with a broken earth and no fault yet, with a rod too near the anchors, and it changes with the neighbours' load. So the earth is also tested by itself at every arrival.
 - **For the ladder study: no bed window counts as a way out against a live frame without insulated ladder and caps over the wall metal, whatever the post.** A post can turn live after its check, a smoke alarm can be dead, a contactor welded, and the cut leaves a live earth connected. The cut and the watch make it rarer; they do not replace the caps. In a fire people use the window anyway.
-- **Leaving a house with a live frame.** People stay inside, except in fire or gas: then out at once by the nearest way without smoke, whatever the meter says. **Never touch bare metal of the house and the ground at the same time. Down the insulated steps, hand on the insulated rail, onto the ground, then let go and don't reach back. Then short steps for the first 3 m, and touch no strap, chain or leg. Only if the steps are missing: let go of everything and jump, feet together.** At the wind alarm also out by the insulated steps. That steps and rail insulate when wet is not tested.
+- **Leaving a house with a live frame.** People stay inside, except in fire or gas: then out at once by the nearest way without smoke, whatever the meter says. **Never touch bare metal of the house and the ground at the same time. Down the insulated steps, hand on the insulated rail, onto the ground, then let go and don't reach back. Then short steps for the first 3 m, and touch no strap, chain or leg. Only if the steps are missing: let go of everything and jump, feet together.** At the wind alarm also out by the insulated steps. That steps and rail insulate when wet is still to be tested.
 - Larger remedy, not taken: an isolating transformer in the inlet, as on boats, ends both cases. Rough weight 25 to 35 kg (ASSUMED); the house has hardly any weight left.
 
 **Open:** guard and contactors by name; what the electrical code for trailers says about each point.
 
-Reviewed by a separate reader (Claude): 7 findings, all worked in. The worst: the first version sent people out to a live post, and counted the bed windows. The corrections were not read again.
+Reviewed by a separate reader (Claude): 7 findings, all worked in. The worst: the first version sent people out to a live post, and counted the bed windows. The corrections still need a second reading.
 
 ## 6. Economy setting of the inverters
 
@@ -95,8 +95,8 @@ Agreed with one condition: **off whenever somebody sleeps on battery,** and only
 
 ## 7. The battery's fuse, its leads and its gas
 
-- **Fuse: a Class T of 125 or 150 A at 125 V DC in a holder with ignition protection** (SAE J1171 and ISO 8846 by a [dealer's page](https://www.delcity.net/store/fuses-fuse-accessories/holders-circuit-taps/class-t-ignition-protected/), cover fastened; maker's sheet not read). Such a fuse is closed and filled with sand and breaks 20 kA by the maker's page for the 225 A size; ours can give 6.6.
-- **That proof is for petrol vapour.** Battery gas is mostly hydrogen and lights more easily. So it is not enough alone: **the holder sits in a small case of its own, IP67, filled round the holder with sealing compound but for the cover, at the front end, 0.65 m from the gas outlets and lower than the fire floor.** **OPEN, a question for the fire engineer, beside the ban on sleeping over this battery: may this fuse open in battery gas?** Not solved here.
+- **Fuse: a Class T of 125 or 150 A at 125 V DC in a holder with ignition protection** (SAE J1171 and ISO 8846 by a [dealer's page](https://www.delcity.net/store/fuses-fuse-accessories/holders-circuit-taps/class-t-ignition-protected/), cover fastened; maker's sheet still to be read). Such a fuse is closed and filled with sand and breaks 20 kA by the maker's page for the 225 A size; ours can give 6.6.
+- **That proof is for petrol vapour.** Battery gas is mostly hydrogen and lights more easily. So it falls short alone: **the holder sits in a small case of its own, IP67, filled round the holder with sealing compound but for the cover, at the front end, 0.65 m from the gas outlets and lower than the fire floor.** **OPEN, a question for the fire engineer, beside the ban on sleeping over this battery: may this fuse open in battery gas?** Not solved here.
 - **It cannot sit where no gas comes:** the first 180 mm of lead would then become metres without a fuse. That is the worse danger.
 - **Plugs, service plug and clamp:** never opened under load; the service plug only with the red switch off.
 - **Holes for the leads: place a) of ICD-14,** under the power bay, ahead of the frame's cross-member. **None goes through the fire floor,** which begins at x 2,584. y 1,690, between the rails' webs; half A x 2,270 and 2,335, half B x 2,405 and 2,470; signals y 1,755, x 2,300 and 2,437. Each in a steel sleeve with a gas-tight fire seal, half A and half B in separate pipes. It lies inside the 0.6 m round the pack where no hole was wanted; accepted because the other place doubles the length of lead that is always live.

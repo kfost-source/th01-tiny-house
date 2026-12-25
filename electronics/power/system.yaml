@@ -91,7 +91,7 @@ circuits:
   - {id: W04, n: "Bus to inverter (2 off)",                    v: 51.2, a: inv,   m: 0.8, awg: -1, fuse: 125, dev: Class T fuse, src: battery, maker: [125, 125]}
   - {id: W05, n: "Roof 3 controller to bus",                   v: 51.2, a: roof3, m: 0.8, awg: 4,  fuse: 70,  dev: "DC breaker", src: battery, maker: [70, 80]}
   - {id: W06, n: "150/35 controllers to bus (3 off)",          v: 51.2, a: m35,   m: 0.8, awg: 6,  fuse: 45,  dev: DC breaker, src: battery, maker: [40, 45]}
-  - {id: W07, n: "Roof strings to controllers (2 off)",        v: 84,   a: pv1,   m: 6,   awg: 10, fuse: 20,  dev: "shutdown unit at each panel, two-pole switch; the panels cannot overload the wire", src: panels}
+  - {id: W07, n: "Roof strings to controllers (2 off)",        v: 84,   a: pv1,   m: 6,   awg: 8,  fuse: 20,  dev: "shutdown unit at each panel, two-pole switch; the panels cannot overload the wire", src: panels}
   - {id: W08, n: "Ground leads (2 off), with plugs",           v: 84,   a: pv2,   m: 15,  awg: 8,  fuse: 40,  dev: "two-pole DC breaker at the house inlet, opened by the red switch too", src: panels}
   - {id: W09, n: "Garden lamps, one bank per half (2 off)",    v: 51.2, a: lamp,  m: 6,   awg: 12, fuse: 15,  dev: "fuse, then low-voltage relay", src: battery}
   - {id: W10, n: "48 to 24 V converter (2 off)",               v: 51.2, a: dcdc,  m: 0.8, awg: 12, fuse: 15,  dev: "fuse, ahead of the low-voltage relay", src: battery}

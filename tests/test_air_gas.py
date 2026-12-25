@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("air_gas", ROOT / "sim/air-and-gas/air_gas.py")
 ag = importlib.util.module_from_spec(spec); spec.loader.exec_module(ag)
 PAGE = (ROOT / "reports/gate-4/before-people.md").read_text(encoding="utf-8")
-LINES = re.findall(r"^\| .+ \| ((?:SAF|SYS|LEG)-\d+|new) \| \*\*(Fails|Not shown|Partly)", PAGE, re.M)
+LINES = re.findall(r"^\| .+ \| ((?:SAF|SYS|LEG)-\d+|new) \| \*\*(Fails|Still to be shown|Partly)", PAGE, re.M)
 
 
 def test_results_are_up_to_date():
@@ -39,5 +39,5 @@ def test_page_names_every_safety_rule_once():
 
 
 def test_page_counts_its_lines():
-    n = [sum(s == w for _, s in LINES) for w in ("Fails", "Not shown", "Partly")]
-    assert f"of the {len(LINES)} lines below **{n[0]} fail on paper, {n[1]} are not shown and {n[2]} hold in part.**" in PAGE
+    n = [sum(s == w for _, s in LINES) for w in ("Fails", "Still to be shown", "Partly")]
+    assert f"of the {len(LINES)} lines below **{n[0]} fail on paper, {n[1]} are still to be shown and {n[2]} hold in part.**" in PAGE

@@ -18,9 +18,9 @@ When the commit is in main the point can be closed, unless the last column names
 
 | Point | Settled by | Rest |
 | --- | --- | --- |
-| N-13 roof anchor | In main, SAF-26: platform with a rail, the leash is only an extra, its anchor tested to 22 kN | Build plan names both (f7df8ef). Whether plate and roof carry 22 kN is not calculated |
+| N-13 roof anchor | In main, SAF-26: platform with a rail, the leash is only an extra, its anchor tested to 22 kN | Build plan names both (f7df8ef). Whether plate and roof carry 22 kN is still to be calculated |
 | N-10 front legs | In main: 52 kN each in the build plan and in T-04, until the newer sum is reviewed | The review of that sum |
-| N-01 bed door | In main, SAF-14: the tight door stands open, shuts on smoke, 10 cm² of cracks at most, then a no-air sound within 60 s | Cracks not measured; the sounder is not drawn |
+| N-01 bed door | In main, SAF-14: the tight door stands open, shuts on smoke, 10 cm² of cracks at most, then a no-air sound within 60 s | Cracks still to be measured; the sounder is still to be drawn |
 | M-55 acid rinse | SAF-15 and 46, in main: own container of 25 L, 15 minutes, no power | **Not settled by that:** no place, nothing drawn or tried; step D4 of the build plan fills acid with "running water ready" only. No acid aboard until it is shown |
 | M-32 heater's vessel | ef5e53b: 5 L vessel of its own, charge checked twice a year | Electrical's end switch |
 | M-09 water heater | ef5e53b: 750 W | |
@@ -84,7 +84,7 @@ When the commit is in main the point can be closed, unless the last column names
 | **N-06** | Shell | Not shown today. "With all glue gone the bolts **must** hold 3 g, 0.8 g and 0.5 g with 1.5, for 80,000 km, and a mark must show movement." One table, one line each, with what was reached |
 | **M-51** | Shell | "The roof is planned for 1.9 kPa of snow. Card: how deep that is, dry and wet, and what people do before it is reached." |
 | **M-56** | Trailer | One table: latch, chains, breakaway switch, front legs, least load on the truck, each with a part or "none found" |
-| **M-53** | Layout | "Extinguisher beside the front door, blanket beside the hob, both drawn." Ladders are designed (DEC-050, c20b4dc), but SAF-40 is not met: 71 s with one window jammed |
+| **M-53** | Layout | "Extinguisher beside the front door, blanket beside the hob, both drawn." Ladders are designed (DEC-050, c20b4dc), but SAF-40 is unmet: 71 s with one window jammed |
 | **N-34** † | Layout | The list of openings within 3 m of the heater's exhaust, once its place is fixed |
 
 ### Cloud threads
@@ -105,12 +105,12 @@ When the commit is in main the point can be closed, unless the last column names
 | Point | The two sides | Proposal |
 | --- | --- | --- |
 | **N-27, N-48** cold nights off the grid | Kurt wants a life off the grid much like on a hookup. The rule of 04:00 UTC: nobody sleeps there on battery under 10 °C | **The energy is there for one night if the big loads are locked off by wire.** At -15 °C, from full to empty: 19.9 hours new, 15.9 aged, 8.0 aged with one of the two units dead. Without the lock 11.5, 9.2 and 4.6 hours. But such a night takes about 14 kWh, more than the roof brings on most winter days, so not many in a row. Proposal: electrical draws the lock, climate then sets a line for battery nights, and the alarm gets a third position whose green lamp needs the lock's own contact. **Until then the strict rule stays.** Climate, electrical |
-| **N-09, M-58** battery place † in part | The owner: on board at all times, flat under the floor like in an electric car. Fire and gas: no outlet is shown to leave a way out clear; blast in a closed box is not solved; tanks hang in the same bays | [ICD-14](ICD-14-floor-battery.md) holds one set of sizes for the five threads. Nothing opens under the floor; gas-tight floor above; plumbing says which tanks can move. Pack, gas, cells, road, trailer |
+| **N-09, M-58** battery place † in part | The owner: on board at all times, flat under the floor like in an electric car. Fire and gas: no outlet is shown to leave a way out clear; blast in a closed box is still to be solved; tanks hang in the same bays | [ICD-14](ICD-14-floor-battery.md) holds one set of sizes for the five threads. Nothing opens under the floor; gas-tight floor above; plumbing says which tanks can move. Pack, gas, cells, road, trailer |
 | **N-37** cool sleeping place | SAF-21 asks 24 hours without the climate units. Climate reaches about 20, with the bed window shut for cooling and open for air | The rule says "leave" for hot nights without cooling; the wet pad only gives time to go. Climate and requirements |
 | **N-07** frame and shell | Each counts on the other for twist | One joint run with the repaired neck, frame alone first; until then neither counts the other. Trailer, shell |
 | **N-15** moving water | Drinking tank 0.7 m wide, limit 0.6 | The tank travels empty. About 2.3 L stay after draining. READY blocks above 5 L, because the probe cannot tell less from empty (ASSUMED), and asks for the tank lever's switch to be shut after draining; a broken probe counts as full (agreed by plumbing). A forgotten half-full tank is run once by sway; walls (2.8 kg) only if it fails. Sway, plumbing |
 | **M-61** garden front | Interior has a frame of its own (cae3096), 2.5 to 2.7 kN on a floor bolt; that the inserts hold 3.0 is ASSUMED | Shell shows by a pull test that they hold 2.7 kN, factor included, or draws a plate |
-| **N-12** roof panels | Mount on paper (DEC-044), rule not shown | Stays open until pull tests; no panel on the road before |
+| **N-12** roof panels | Mount on paper (DEC-044), rule still to be shown | Stays open until pull tests; no panel on the road before |
 | **M-38** † diesel cans | SAF-42: outdoors, 3 m from ways out, never full in the house. No place drawn | One closed box on the truck, one marked place at the stop. Loading plan and layout |
 | **M-60** sunny drive | Garden, newer: goal 25 °C, up to 30 for a driving day, 35 for 3 hours at most, above that no drive; lamps off, shade, wet roots (all ASSUMED). Nothing cools or airs it on the road | Climate sums sun mats, closed blind and one small fan on the garden's battery half; else drive early, and not above a forecast it names |
 | **N-33** garden screen | Heat wants it down, wind over 10 m/s wants it up | On a hot, windy day it stays up and the house counts as without shade: the heat alarm's times decide, nobody waits for the wind |
@@ -128,4 +128,4 @@ When the commit is in main the point can be closed, unless the last column names
 
 ## Checks
 
-Every open point stands in at least one list; a test counts them. One separate review by a Claude helper, 12 findings, worked in: five sentences left out a danger, two points stood in the wrong list, two sentences sounded like results. It opened the commits of list A; the corrections were not reviewed again.
+Every open point stands in at least one list; a test counts them. One separate review by a Claude helper, 12 findings, worked in: five sentences left out a danger, two points stood in the wrong list, two sentences sounded like results. It opened the commits of list A; the corrections still need a second review.

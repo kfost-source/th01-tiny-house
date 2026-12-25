@@ -2,7 +2,7 @@
 
 > **Which controls:** every result here was made with version 1 of the control program. Version 2 is in the repository since 2026-12-25 and is not joined to the twin yet, so nothing here says how it behaves ([why](../../sim/twin/controls-1/README.md)).
 
-**Status: PROVISIONAL. Everything here is SIMULATED from ASSUMED inputs. Nothing is measured, and nothing here says the house is safe.** Run 25 December 2026 for the shorter gooseneck (DEC-036), six fixed roof panels, two battery halves and weather of 2023 to 2025. `sim/twin/`. This replaces the first version of the same day.
+**Status: PROVISIONAL. Everything here is SIMULATED from ASSUMED inputs. Everything is still to be measured, and nothing here says the house is safe.** Run 25 December 2026 for the shorter gooseneck (DEC-036), six fixed roof panels, two battery halves and weather of 2023 to 2025. `sim/twin/`. This replaces the first version of the same day.
 
 ## Question and answer
 
@@ -50,14 +50,14 @@ A day counts by its worst hour. *Saving* starts when a half is under 50% and end
 | Climate units that need a fifth less power for heating and cooling | -1 | -2 | -2 | -14 | -19 |
 | Cold tap water of 8 °C, or a hot water tank without its extra jacket | +12 | +22 | +12 | +30 | +31 |
 | Without the four small savings decided for now | +8 | +11 | +7 | +16 | +15 |
-| Air under the house 8 °C warmer than the weather report, not 3 °C | 0 | +2 | 0 | +24 | +8 |
-| Charging stops at 45 °C, not 42 °C | 0 | 0 | 0 | -7 | 0 |
-| Charging already stops under 4 °C, not 0 °C | +26 | +16 | 0 | 0 | +7 |
+| Air under the house 8 °C warmer than the weather report instead of 3 °C | 0 | +2 | 0 | +24 | +8 |
+| Charging stops at 45 °C instead of 42 °C | 0 | 0 | 0 | -7 | 0 |
+| Charging already stops under 4 °C instead of 0 °C | +26 | +16 | 0 | 0 | +7 |
 | The sun still feeds the house while charging is stopped | 0 | 0 | 0 | -5 | 0 |
 | Battery without any heat or frost limit | -5 | -6 | 0 | -11 | -1 |
 
 - **The choice of climate machine is still open;** the table has today's two units. A fifth less power is an example, not a product. Their waiting power is in: 0.16 kWh a day, worth about 3 to 8 hookup days. A machine that heats below -25 °C changes the cold plan, not this count.
-- **The air under the house decides Phoenix,** and nobody has measured it.
+- **The air under the house decides Phoenix,** and it is still to be measured.
 - Hot water stays hot all day: 1.6 kWh a day, with the habits 1.2 and 0.95. Heating it once a day is not allowed by the germ rule yet.
 
 **Hours a full battery lasts without any sun in January,** saving mode, until the first half is at 20%: median, and in brackets the bad tenth.
@@ -67,9 +67,9 @@ A day counts by its worst hour. *Saving* starts when a half is under 50% and end
 | New, the plan | 27 (21) | 18 (9) | 36 (30) | 43 (42) | 42 (30) |
 | Worn, the plan | 23 (15) | 13 (7) | 29 (25) | 35 (34) | 33 (24) |
 
-So 72 hours without sun (SYS-003) is not met in any city in this mode. The deeper 72-hour mode is a run of its own, below.
+So 72 hours without sun (SYS-003) is unmet in any city in this mode. The deeper 72-hour mode is a run of its own, below.
 
-**Too kind:** no snow, shade or dirt beyond the 78% counted; no guests; no frost heater for the fresh air (about 78 kWh a year in Minneapolis, reviewer's count); a cold battery holds as much as a warm one by day; steps of one hour in the battery's temperature (steps of 5 minutes: 3 more hookup days in Phoenix, at most 1 elsewhere, reviewer's count). The plan counts on things that are not built: small refrigerator, pressure cooker, low-power valves, quieter fresh-air unit, heater jacket. In the plan the rooms are above 60% humidity on saving days for longer than SYS-004 allows in Minneapolis, Seattle and Atlanta; the five habits cure that. **Too strict:** nobody is ever away.
+**Too kind:** no snow, shade or dirt beyond the 78% counted; no guests; no frost heater for the fresh air (about 78 kWh a year in Minneapolis, reviewer's count); a cold battery holds as much as a warm one by day; steps of one hour in the battery's temperature (steps of 5 minutes: 3 more hookup days in Phoenix, at most 1 elsewhere, reviewer's count). The plan counts on things that are still to be built: small refrigerator, pressure cooker, low-power valves, quieter fresh-air unit, heater jacket. In the plan the rooms are above 60% humidity on saving days for longer than SYS-004 allows in Minneapolis, Seattle and Atlanta; the five habits cure that. **Too strict:** nobody is ever away.
 
 **Other battery sizes** (28.6 kWh, and 14.3 kWh as one store) stay in `offgrid_table.csv` as a record, with the older loads and the older bedtime sum. Do not compare them with this table line by line.
 
@@ -94,11 +94,11 @@ So 72 hours without sun (SYS-003) is not met in any city in this mode. The deepe
 | Six panels, one pack of 24.6 kWh; older | 151; 61 | 98; 29 | 119; 59 | 130; 56 | 92; 17 |
 | Six panels, one battery of 15 kWh | 0 | 0 | 0 | 0 | 0 |
 
-- **The ground boards exist on paper only** (`gate2/ground-panels-wet`) and may not be used yet. Strong wind is not counted. Off under 0 °C costs four boards 0 to 5 days. With water hot all day (`boards.csv`): eight boards 38, 106, 104, 0, 15; six 47, 114, 120, 1, 22; two 88, 147, 158, 20, 71; none 126, 189, 198, 158, 180.
+- **The ground boards exist on paper only** (`gate2/ground-panels-wet`) and may not be used yet. Strong wind is left out of the count. Off under 0 °C costs four boards 0 to 5 days. With water hot all day (`boards.csv`): eight boards 38, 106, 104, 0, 15; six 47, 114, 120, 1, 22; two 88, 147, 158, 20, 71; none 126, 189, 198, 158, 180.
 - **Nights use a draft rule** of the climate study, its table of 25 December, 05:10. Usable kWh above empty in the half with the rooms' unit: 6 at +16 °C or warmer, 6.5 at +10 to +15, 8 at +7, 9 at +5, 11 at +2, 12 at 0, 10 above +24; 6 in the other half; 0.8 more in each, because the battery stops at 20%. None in frost, and none under +7 °C with an aged battery, which also holds a tenth less in the cold. Near 0 °C the battery is full enough on 0 to 3% of nights with six panels. Today's rule, in force, allows only 10 °C and warmer; 98, 89, 83, 116 and 100 of those nights have enough on six panels.
 - **Shoots only** (0.5 kWh a day): 2 to 21 g a day on six panels, 27 to 50 g with the boards, after 15% loss; 0 to 3 more hookup days.
 - **Garden:** the smallest one with leaves (1.1 kWh of lamps, 1.4 with pumps, a day) gives 1 to 21 g a day on six panels and 39 to 79 g with the ground boards, after 15% loss. The plants keep starting over.
-- **How long a full battery lasts without sun in January,** saving mode, until the first half is at 20%, median: 30, 20, 45, 55 and 51 hours. So 72 hours (SYS-003) is not met.
+- **How long a full battery lasts without sun in January,** saving mode, until the first half is at 20%, median: 30, 20, 45, 55 and 51 hours. So 72 hours (SYS-003) is unmet.
 - **All heating is on half A here.** Split evenly between the halves, the hookup days with the ground boards fall from 37 to 20 in Denver and 103 to 90 in Minneapolis; with six panels they change by 3 at most.
 
 **What helps, one change at a time, six panels, range over the five cities** (`offgrid_levers.csv`):
@@ -253,7 +253,7 @@ Both climate units dead, garden lamps off at once, two people still inside (`coo
 
 ## 72 hours without sun (SYS-003)
 
-Aged battery, five cities, every month. Both halves stay over 20% in 9 of 60 months as it is, in 19 with the strict saver at once, in 17 with all measures and a warmer house. The strict saver lets the rooms fall to 15 °C, so it misses the 16 °C limit in winter. In January the first half passes 20% after 30 h (Minneapolis) to 65 h (Phoenix). **Not met.**
+Aged battery, five cities, every month. Both halves stay over 20% in 9 of 60 months as it is, in 19 with the strict saver at once, in 17 with all measures and a warmer house. The strict saver lets the rooms fall to 15 °C, so it misses the 16 °C limit in winter. In January the first half passes 20% after 30 h (Minneapolis) to 65 h (Phoenix). **Unmet.**
 
 ## Where the battery stands
 
@@ -273,7 +273,7 @@ Half-minute steps, 5 to 10 seconds around events: the real control code (`softwa
 | Against the older house model | `compare.csv`: electricity within 2.5% in Atlanta, Denver and Seattle, 10% lower in Phoenix, where cooling is split over two machines |
 | Energy balance | Within 1% where no half was cut off. Up to 25% off in runs where a half stands flat for weeks, because each start by hand gives the model energy. Do not use those runs for energy |
 | A measured case | **Not done** |
-| Separate reviews | Eleven: first version, year table, water and switch rules, lead battery, off-grid table, levers with garden, night count with the last inputs, lost cooling, the off-grid table (its own code matched all 25 cells tried; wording and the 14.3 kWh comparison corrected, not read again), garden gap (two conclusions withdrawn), the last table for the chosen battery (its own loop matched all five cities; nights were 5 to 16 too few and a battery heater was counted that no longer exists, both corrected, not read again). The one on lost cooling found the row "glass bare" too kind: the inside blinds were still down. The one on nights matched days and nights exactly with its own code. Findings worked in or stated. **Not reviewed:** the corrections after it, the count with fewer boards, and the sections of this text outside "A year off the grid" |
+| Separate reviews | Eleven: first version, year table, water and switch rules, lead battery, off-grid table, levers with garden, night count with the last inputs, lost cooling, the off-grid table (its own code matched all 25 cells tried; wording and the 14.3 kWh comparison corrected, second reading still due), garden gap (two conclusions withdrawn), the last table for the chosen battery (its own loop matched all five cities; nights were 5 to 16 too few and a battery heater was counted that no longer exists, both corrected, second reading still due). The one on lost cooling found the row "glass bare" too kind: the inside blinds were still down. The one on nights matched days and nights exactly with its own code. Findings worked in or stated. **Review still due:** the corrections after it, the count with fewer boards, and the sections of this text outside "A year off the grid" |
 
 ## Left out, and which way it errs
 
@@ -285,7 +285,7 @@ Half-minute steps, 5 to 10 seconds around events: the real control code (`softwa
 | Defrosting and wear of the climate units, sensor noise, mistakes of people | **too good** |
 | Forecast errors: the night count uses the low that came | **too good** |
 | Travel days when moving with the season | **too good** |
-| "Normal" already counts savings that are not built, such as the foam jacket on the water heater | **too good** |
+| "Normal" already counts savings that are still to be built, such as the foam jacket on the water heater | **too good** |
 | People would leave, plug in or start the truck | too bad |
 | Germs, smoke, gas, food quality | not judged |
 
