@@ -2,10 +2,10 @@
 
 2026-12-25. For the garden with eleven crops that takes about 2.9 kWh a day ([smallest garden](smallest-garden.md)), no mushrooms. `python garden/garden_care.py`. **Minutes and amounts are ASSUMED unless a source is named; nobody has run this garden.**
 
-**Result: about 38 minutes a day, 4.5 hours a week, for both together** (26 to 55). **About $2,140 a year and 43 kg of supplies,** for about 127 g of fresh food a day, 46 kg a year. **That needs an outside hookup every day of the year.** Off the grid the same house grows almost nothing, see the table. **It is a hobby with fresh food, not a way to save money.**
+**Result: about 38 minutes a day, 4.5 hours a week, for both together** (26 to 55). **About $2,220 a year and 43 kg of supplies,** for about 127 g of fresh food a day, 46 kg a year. **That needs an outside hookup every day of the year.** Off the grid the same house grows almost nothing, see the table. **It is a hobby with fresh food, not a way to save money.**
 
 - **22 of the 38 minutes belong to the dosing machine, hygiene and records,** almost whatever the garden's size. One can go today, about four once alarms and logs are built: 38 becomes 35.
-- **Seed, mats and plant food are not the dear part** (about $410), but pH probes and test liquids ($660), laboratory ($570) and acid ($250).
+- **Seed, mats and plant food are not the dear part** (about $410), but pH probes and test liquids ($660), laboratory ($650) and acid ($250).
 - **Nobody home: not allowed yet for more than a day.** Three safeguards are missing, see below. With them: 3 days easy, 7 with preparation, 14 only with a visitor every second day.
 
 ## What a kilogram of food costs
@@ -14,10 +14,10 @@
 
 | | Food, g a day | kg a year | Minutes a day, now / after the cut | $ a year, without power | **Hours for a kg** | **$ for a kg** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Off the grid,** living normally | 9 (1 to 21) | 3 | 20 / 17 | 1,760 | **35** (Denver 17) | **510** (Denver 234) |
-| **Off the grid,** lamps on until the battery is nearly empty | 30 (19 to 48) | 11 | 22 / 19 | 1,800 | **12** | **164** |
-| **At a post,** eleven crops | 127 | 46 | 38 / 35 | 2,140 | **5.1** | **50** |
-| **At a post,** full garden, 14 or more crops | 412 (354 to 467 by city) | 150 | 58 / 54 | 2,950 | **2.3** | **24** |
+| **Off the grid,** living normally | 9 (1 to 21) | 3 | 20 / 17 | 1,840 | **35** (Denver 17) | **534** (Denver 245) |
+| **Off the grid,** lamps on until the battery is nearly empty | 30 (19 to 48) | 11 | 22 / 19 | 1,890 | **12** | **172** |
+| **At a post,** eleven crops | 127 | 46 | 38 / 35 | 2,220 | **5.1** | **51** |
+| **At a post,** full garden, 14 or more crops | 412 (354 to 467 by city) | 150 | 58 / 54 | 3,030 | **2.3** | **24** |
 | At a post, trays of shoots only, no machine, no acid | 51 | 19 | 10 / – | 470 | **3.2** | **27** |
 | **Off the grid, shoots only,** cooked, no laboratory | 10 (2 to 21) | 4 | 4 / – | 60 | **7.3** | **17** |
 | **Off the grid, shoots only,** until the battery is nearly empty | 24 (18 to 32) | 9 | 6 / – | 110 | **4.3** | **13** |
@@ -47,7 +47,7 @@
 
 **The lasting plants should live, the harvest stops, and about 5 kg of food are lost: as much as five weeks give.** If the vines die, about 6 kg. Nobody has tried it; days and weeks are ASSUMED, water CALCULATED.
 
-The day before leaving, pick everything that is ripe: all shoots, the whole shelf of radish, carrot and beet, the lettuce that is big enough. Cut chard, basil and green onions back to their hearts, and take the fruit and the upper half of cucumber and tomato. For the drive the tanks are pumped low and the roots stay wet, as on every [moving day](moving-day.md). **The dosing machine then stays off and the acid stays locked in its own tub in the outside box (only when no frost is forecast; for frost it has no place yet, so then do not go) until the house is back at a post.** At the new place each of the two tanks gets 5 L of plain water by hand. In so little light that lasts the leaves about a month and the vines 19 days; in heat half of that, so the vines get 5 L more after a week. Twice a week somebody measures strength and pH with the hand meters and thins with plain water above 2.5 mS/cm. **The pumps never stop:** without flow, leaves last about 24 hours and vines 12. The leaves stand together on the lowest high shelf under dim lamps, about 0.3 kWh a day with the pump. One day without any lamp does no harm; two to four days of dim light are what we counted on so far, so two weeks of it are a guess. The vines get no lamps and live on the garden window; they drop flowers and small fruit, and in a dark northern winter they may die. The roots' shelf stays empty. A whole low shelf of shoots gives 51 g a day for another 0.5 kWh, but only if the battery can spare that about nine days running. **In frost or great heat the plants need the climate machine; if the battery cannot carry it, they are lost in a day or two, and people's needs come first.** Back at a post, the eye rinse is filled and tried before the acid box opens, the machine rinses itself, and the lamps come up over three or four days. **Water that stood warm for two weeks is not trusted: drain, scrub and refill both loops first, cook everything from them until three monthly tests are clean again** ([food safety](food-safety.md)). Shoots are back after 10 days, cut leaves after two to three weeks, fruit after about five, lettuce and most roots after seven. New tomatoes would take three months.
+The day before leaving, pick everything that is ripe: all shoots, the whole shelf of radish, carrot and beet, the lettuce that is big enough. Cut chard, basil and green onions back to their hearts, and take the fruit and the upper half of cucumber and tomato. For the drive the tanks are pumped low and the roots stay wet, as on every [moving day](moving-day.md). **The dosing machine then stays off and the acid stays locked in its own tub in the outside box (when frost is possible: [none aboard, or closed inside the house](../reports/gate-3/acid-in-frost.md)) until the house is back at a post.** At the new place each of the two tanks gets 5 L of plain water by hand, filtered and through the UV lamp, or boiled and cooled. In so little light that lasts the leaves about a month and the vines 19 days; in heat half of that, so the vines get 5 L more after a week. Twice a week somebody measures strength and pH with the hand meters and thins with plain water above 2.5 mS/cm. **The pumps never stop:** without flow, leaves last about 24 hours and vines 12. The leaves stand together on the lowest high shelf under dim lamps, about 0.3 kWh a day with the pump. One day without any lamp does no harm; two to four days of dim light are what we counted on so far, so two weeks of it are a guess. The vines get no lamps and live on the garden window; they drop flowers and small fruit, and in a dark northern winter they may die. The roots' shelf stays empty. A whole low shelf of shoots gives 51 g a day for another 0.5 kWh, but only if the battery can spare that about nine days running. **In frost or great heat the plants need the climate machine; if the battery cannot carry it, they are lost in a day or two, and people's needs come first.** Back at a post, the eye rinse is filled and tried before the acid box opens, the machine rinses itself, and the lamps come up over three or four days. **Water that stood warm for two weeks is not trusted: drain, scrub and refill both loops first, cook everything from them until three monthly tests are clean again** ([food safety](food-safety.md)). Shoots are back after 10 days, cut leaves after two to three weeks, fruit after about five, lettuce and most roots after seven. New tomatoes would take three months.
 
 - **Moving every few weeks between a post and a wild place, the garden hardly ever bears in full.** Then grow shoots and cut leaves only.
 
@@ -62,7 +62,7 @@ The day before leaving, pick everything that is ripe: all shoots, the whole shel
 
 - **Never cut:** scrubbing the loops, the machine's monthly calibration and safety test, the monthly check of the hand meters, the weekly look at the probes (15 minutes, dosing report), scalding the shoot trays, washed hands. In the log always: each batch with seed lot, dates, grams, who and what was thrown away, and each cleaning, meter check and alarm.
 - **The eye rinse stays at new water every week.** A preserver might stretch that and save a minute, but the rule is not ours to change and no maker has said yes for our bag.
-- **The first year needs more laboratory:** loop water every month for half a year, about $160 and four trips more. Food from the loops is cooked until three **monthly** tests in a row are clean.
+- **The first year needs more laboratory:** water of both loops every month for half a year, about $320 and four trips more. Food from the loops is cooked until three **monthly** tests in a row are clean.
 - **The big saving is not in this list** but in having no loops and no machine: shoots alone take 10 minutes.
 
 ## Time
@@ -106,7 +106,7 @@ The day before leaving, pick everything that is ripe: all shoots, the whole shel
 | Lamps and a pump, put aside | 0.3 | 32 | ASSUMED |
 | Gloves, goggles, brushes | 1 | 40 | ASSUMED |
 | **Together** | **about 43** | **about 1,570** | |
-| Laboratory: shoots and lettuce twice a year, loop water four times | | 568 | 72 a sample SOURCED, shipping and water tests ASSUMED |
+| Laboratory: lettuce twice a year; water of the leaf loop and of the sun wall's loop, four times each | | 652 | 106 for a lettuce sample SOURCED, shipping and water tests ASSUMED. No test of shoots: they are always cooked |
 
 - **Power on top:** 2.9 kWh a day is about 1,060 kWh a year; about 850 of it is bought at a post, $150 (twin, five cities).
 - **Acid in one-litre bottles is dear because of our own rule.** Four litres in one jug cost $64, as much as one, but no more than 1 L may be aboard. 0.8 L of each bottle can be used. **Not solved:** a coupler that fits a bought bottle, and where the rest goes.

@@ -77,7 +77,7 @@ Every city, season and crop with low, expected and high: `garden/year/vt21_crops
 ## Proposals
 
 1. **Use 6.4 weeks for a move,** 513 g/day, in DEC-021 and the target options (food study).
-2. **SAF-19 should cover shoots too:** two clean batches before the first raw meal, then twice a year (requirements).
+2. **SAF-19 should cover shoots too:** always cooked, no test lets them be eaten raw (changed 25 December, requirements).
 3. **SYS-013 needs a wording without mushrooms** if the owner leaves them out: jar sprouts, once tested, could take the sixth group, or five groups are enough (requirements, after the owner's choice).
 
 ## Needed from the food study
