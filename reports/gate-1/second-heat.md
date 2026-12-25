@@ -2,7 +2,17 @@
 
 **Question:** below about -25 °C the climate units stop and one diesel heater is the only heat. What happens when it fails, and may people sleep there?
 
-**Answer:** set a limit instead of carrying a second burner. **Nobody sleeps in the house when the forecast low is under -20 °C**, unless it is on shore power with two electric heaters that together give 2.25 kW, tried that evening, **and the forecast low is not under -25 °C.** That costs about 4 kg and roughly 12 nights a year in Minneapolis, 1 in Denver, none in Seattle, Phoenix or Atlanta. Down to -20 °C the climate units are the second source.
+**Answer:** set a limit instead of carrying a second burner. **Nobody sleeps in the house when the forecast low is under -20 °C, also not on shore power.** That costs roughly 12 nights a year in Minneapolis, 1 in Denver, none in Seattle, Phoenix or Atlanta. Down to -20 °C the climate units are the second source.
+
+**The exception for shore power is withdrawn (2026-12-25).** No heater may stand in the bed space, because nothing there may start a fire. All a 30 A connection carries is 2.25 kW. On the old house that holds the rooms at 18 °C down to -30 °C, but the gooseneck house with its raised bed loses about a quarter more:
+
+| Outside, 2.25 kW in the rooms, shell 15% leakier | Rooms | Bed, door open | Bed, curtain and bed fan | Bed, curtain, fan off | Bed, door shut, bed fan on | Bed, door shut, fan off |
+| --- | --- | --- | --- | --- | --- | --- |
+| -20 °C | 18 °C | 17 | 16 | 14 | 15 | 8 |
+| -25 °C | 16 °C | 15 | 14 | 12 | 13 | 5 |
+| -30 °C | 11 °C | 10 | 9 | 7 | 8 | 0 |
+
+CALCULATED, steady state, not reviewed yet (`sim/moisture/bed_far_heater.py`); fresh air enters in the rooms. Blown straight to the bed it makes the bed 3 to 13 K colder. To be repeated on the chosen house.
 
 SIMULATED on the old bumper-pull body from ASSUMED inputs (`sim/moisture/second_heat.py`). One separate review; its points on the battery are written in. Nothing is measured, and nothing here calls any state safe.
 
@@ -17,7 +27,7 @@ House at 18 °C, no sun, two people. Hours until the rooms pass 10 °C / 5 °C /
 | -30 °C | 3.1 / 7.0 / 12 | 7.3 / 17 / 31 | 18 / 57 / never |
 | -34 °C | 2.7 / 6.0 / 10 | 5.7 / 13 / 23 | 12 / 29 / never |
 
-With 3 kW the rooms stay at 18 °C even at -34 °C. **With 2.25 kW** (1,000 W at the bed, 1,250 in the rooms: all that a 30 A connection carries) they hold 18 °C down to -30 °C. At -34 °C they fall to 16 °C after a day and 15 after three. So the limit on shore power is a forecast low of -25 °C, which leaves 5 K for a wrong forecast. By the weather files, Minneapolis has about 3 nights a year colder than that. "Never" means within three days.
+With 3 kW the rooms stay at 18 °C even at -34 °C. **With 2.25 kW** (all that a 30 A connection carries) they hold 18 °C down to -30 °C. At -34 °C they fall to 16 °C after a day and 15 after three. That is the old house; see the table above for the new one. "Never" means within three days.
 
 ## When to leave
 
@@ -52,7 +62,7 @@ The 1 kW heater is not the second source, because it empties the battery. It is 
 | 4. Propane | 2 | 2 | 1 | 2 | 1.8 |
 | 5. Wood stove | 1 | 3 | 1 | 2 | 1.7 |
 
-**1 and 2 tie.** Option 1 is taken: it contains the limit and adds nights at a hookup for 4 kg. Leave room for option 3 if someone wants to live off-grid in such cold.
+**Option 2 is taken since 2026-12-25.** Option 1 tied with it, but its heaters turned out too weak for the gooseneck house. Electric heaters on shore power may still help down to -20 °C. Leave room for option 3 if someone wants to live off-grid in such cold.
 
 ## Why -20 °C
 
@@ -69,6 +79,6 @@ Weather of 2023 to 2025. Seattle and Atlanta had none under -15 °C.
 
 **Rule for the evening, down to -20 °C:** diesel heater running, **both** climate units tried in heating, **each** battery half at 90% or more. If one of the three is missing, do not sleep there that night when frost under -10 °C is forecast.
 
-**On shore power with both electric heaters:** they take 19 A, box and pipe warmers 1.7, fans and controllers 1.8, together 22.5 A of the 24 A that a 30 A connection may carry for hours. The water heater's 6.3 A no longer fits. **So heat the water before the night; no hot water and no battery charging while both heaters run.** A lock must do this (sums by the electrical work).
+**On shore power, two electric heaters as a help down to -20 °C, none in the bed space:** they take 19 A, box and pipe warmers 1.7, fans and controllers 1.8, together 22.5 A of the 24 A that a 30 A connection may carry for hours. The water heater's 6.3 A no longer fits. **So heat the water before the night; no hot water and no battery charging while both heaters run.** A lock must do this (sums by the electrical work).
 
 **Unproven:** the units' heat below -15 °C and with iced coils, the heat loss of the real shell, the lock described under the evening rule, the bed space over the truck, which loses more than this body.

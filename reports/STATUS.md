@@ -154,7 +154,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Result:** with cooling lost, a Phoenix or Atlanta July is dangerous. With bare glass, rooms at 28 °C can pass 32 °C 40 minutes after cooling is lost at noon. Windows do not fix it. Outside screens double the time or better.
 - **Battery sizing:** rooms at 27 °C take 10.6 kWh/day of cooling in the hottest three Phoenix days with screens, 14.2 with bare glass, 6.9 and 10.3 in Atlanta. Phoenix needs the screens.
 - **Leave rule:** alarm at once, screens first, weak people and pets leave at the alarm, everybody after 30 minutes or at 30 °C.
-- **Deep frost:** nobody sleeps there when the forecast low is under -20 °C, except on shore power with two electric heaters, and then not under -25 °C. One burner is not enough below -25 °C (`reports/gate-1/second-heat.md`).
+- **Deep frost:** nobody sleeps there when the forecast low is under -20 °C, also not on shore power, because two electric heaters are too weak for the gooseneck house. One burner is not enough below -25 °C (`reports/gate-1/second-heat.md`).
 - **Diesel:** 25 L carried. Met with real weather, not shown for three days without any sun, not met at -37 °C. Frost heaters up to 5.2 kWh/day.
 - **Second way to cool:** a fan with a wet pad on its own battery, 33 °C at the bed in the worst Phoenix hour. At 50 °C outside not shown, and its battery lasts 20 of the 24 hours asked. Leaving stays the first answer.
 - **Refrigerant (SAF-25 not met):** a one-minute leak gives 44% of the burnable limit on the floor; a 3 m long trough brings that to about 22 to 26% on paper, over 30% if it spills unevenly. Needs a test and a technician.

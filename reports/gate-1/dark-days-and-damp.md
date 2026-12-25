@@ -2,7 +2,7 @@
 
 **Answer 1, summer:** without cooling the house is **dangerous in a Phoenix July and in an Atlanta July**. Rooms reach 48 to 57 °C in Phoenix and 40 to 49 °C in Atlanta. Opening windows does not fix it. **With bare glass, rooms at 28 °C can pass 32 °C 40 minutes after cooling is lost at noon.** Outside screens on all glass double that in Phoenix and more than triple it in Atlanta. Leaving is the first answer. A fan with a wet pad can hold the bed space for a day.
 
-**Answer 2, winter:** in a Minneapolis January the diesel heater holds 18 °C for three days. **Nobody sleeps there when the forecast low is under -20 °C, unless on shore power** ([second-heat.md](second-heat.md)). Down to that, 25 L of diesel is 1.5 times the need with real weather; for three days without any sun it is not shown.
+**Answer 2, winter:** in a Minneapolis January the diesel heater holds 18 °C for three days. **Nobody sleeps there when the forecast low is under -20 °C, also not on shore power** ([second-heat.md](second-heat.md)). Down to that, 25 L of diesel is 1.5 times the need with real weather; for three days without any sun it is not shown.
 
 **Answer 3, damp:** the garden's humidity limit follows the outdoor temperature in winter. That costs almost nothing with winter crops and takes the skylight corner from wet half the time to 6%. Gutters are still needed.
 

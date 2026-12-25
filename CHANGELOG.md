@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Deep frost, gas, scalding and spills: a limit for sleeping there, with or without shore power (`reports/gate-1/second-heat.md`); a trough against leaking refrigerant, 22 to 26% of the burnable limit on paper, not met; a fan with a wet pad as the second way to cool; frost check of every drinking pipe; garden tray for a broken loop and the acid eye rinse. After a third and a fourth separate review.
+- Deep frost, gas, scalding and spills: nobody sleeps there under -20 °C, also not on shore power (`reports/gate-1/second-heat.md`); a trough against leaking refrigerant, 22 to 26% of the burnable limit on paper, not met; a fan with a wet pad as the second way to cool; frost check of every drinking pipe; garden tray for a broken loop and the acid eye rinse. After a third and a fourth separate review.
 - Three days without cooling or sun, a tested rule for leaving, loads at 27 °C for sizing the battery, outside screens, bed space, small second supply fan, refrigerant and winter garden humidity: `reports/gate-1/dark-days-and-damp.md`. Water system after two reviews: hot valve behind 60 °C, heater and leak protection, load list `water/loads-water-climate.csv`. Shared numbers unchanged.
 - Battery place: behind the wheels only with a fire barrier under the floor and 300 mm to the rear edge (`reports/gate-3/battery-place.md`). Kinds of bed door compared (`fire-options.md`). New hazard HZ-71, a live ground panel on wet grass.
 - List of 67 protections that can fail unnoticed, each with test, interval and end date (`safety/protections.md`, SAF-41). For 43 no part is chosen; examples and prices for the ten most dangerous (`safety/missing-parts.md`).
