@@ -19,7 +19,7 @@ LIST = (ROOT / "interfaces/mismatches.md").read_text(encoding="utf-8")
 
 def test_every_mark_in_a_sheet_is_in_the_list():
     listed = set(re.findall(r"^\| \*\*(M-\d\d)\*\*", LIST, re.M)); used = {m for s in SHEETS for m in re.findall(r"M-\d\d", s.read_text(encoding="utf-8"))}
-    assert len(SHEETS) == 12 and used <= listed and set(C.status(C.figures())) <= listed
+    assert len(SHEETS) == 13 and used <= listed and set(C.status(C.figures())) <= listed
 
 
 def test_links_in_the_index_exist():
@@ -35,7 +35,7 @@ def test_heater_by_hand():
 def test_a_corrected_heater_and_pump_close_their_mismatches(monkeypatch):
     monkeypatch.setitem(C.L["Water heater"], "run", 1440)
     for l in C.L.values():
-        if "pump" in l["n"].lower(): monkeypatch.setitem(l, "half", C.L["Essential: water shutoff valve"]["half"]); monkeypatch.setitem(l, "shed", 0)
+        if "pump" in l["n"].lower(): monkeypatch.setitem(l, "half", C.L[C.ROWS["valve"]]["half"]); monkeypatch.setitem(l, "shed", 0)
     s = C.status(C.figures()); assert not (s["M-09"] or s["M-06"] or s["M-07"])
 
 
@@ -84,14 +84,14 @@ def test_load_list_is_complete_or_says_so():
     F = own_name("first_tests")
     assert len({l["id"] for l in F.LOADS}) == len(F.LOADS)
     for l in F.LOADS: assert l["src"] and (l.get("gap") or None not in (l["run"], l["start"], l["h"], l["half"])), l["id"]
-    for d in {tuple(x) for v in F.VESSELS.values() for x in v["drops"]}: assert any(l[0] == d[0] and l[1] == d[1] and l[2]["gap"] for l in F.load("water/system.yaml")["links"] if len(l) > 2), d
+    for d in {tuple(x) for v in F.VESSELS.values() for x in v["drops"]}: assert any(l[0] == d[0] and l[1] == d[1] and (l[2].get("gap") or l[2].get("breaker")) for l in F.load("water/system.yaml")["links"] if len(l) > 2), d
 
 
-def test_status_of_the_49_disagreements_counts_right():
+def test_status_of_the_54_disagreements_counts_right():
     text = (ROOT / "interfaces/disagreements-status.md").read_text(encoding="utf-8")
     groups = {name: re.findall(r"^\| N-(\d\d) ", part, re.M) for name, part in re.findall(r"\| \*\*(Closed|Decided|Open)[^*]*\*\* \| \| \|\n(.*?)(?=\| \| \*\*|\n\n)", text, re.S)}
-    assert {k: len(v) for k, v in groups.items()} == {"Closed": 1, "Decided": 19, "Open": 29}
-    assert sorted(int(n) for v in groups.values() for n in v) == list(range(1, 50))
+    assert {k: len(v) for k, v in groups.items()} == {"Closed": 1, "Decided": 19, "Open": 34}
+    assert sorted(int(n) for v in groups.values() for n in v) == list(range(1, 55))
     reg = yaml.safe_load((ROOT / "interfaces/mismatches.yaml").read_text(encoding="utf-8"))
     still = {k for k, m in reg.items() if m["status"] == "open"}
     assert still == set(re.findall(r"M-\d\d", text.split("## The older list")[1])) and f"{len(reg)} points: {len(still)} open" in text
@@ -127,7 +127,7 @@ def test_cold_night_alarm_shows_its_sums():
 def test_every_open_point_is_sorted_once_into_the_closing_lists():
     text = (ROOT / "interfaces/disagreements-to-close.md").read_text(encoding="utf-8"); found = set(re.findall(r"\b[MN]-\d\d\b", text))
     register = yaml.safe_load((ROOT / "interfaces/mismatches.yaml").read_text(encoding="utf-8"))
-    assert found == {k for k, m in register.items() if m["status"] == "open"} | {f"N-{i:02d}" for i in range(1, 50)}
+    assert found == {k for k, m in register.items() if m["status"] == "open"} | {f"N-{i:02d}" for i in range(1, 55)}
 
 
 def test_nights_off_the_grid_show_their_sums():

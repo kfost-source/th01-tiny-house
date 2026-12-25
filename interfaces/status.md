@@ -1,6 +1,6 @@
 # Status of the mismatches
 
-Made by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit. 34 open, 17 answered, 10 decided, 0 closed. Rows FM-... are in [safety/fmea.csv](../safety/fmea.csv), explained in [the failure analysis](../reports/gate-3/failure-analysis.md). *Answered*: the owner has an answer on paper, still to be pushed and verified. *Decided*: chosen, but the design files do not show it yet.
+Made by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit. 31 open, 20 answered, 10 decided, 0 closed. Rows FM-... are in [safety/fmea.csv](../safety/fmea.csv), explained in [the failure analysis](../reports/gate-3/failure-analysis.md). *Answered*: the owner has an answer on paper, still to be pushed and verified. *Decided*: chosen, but the design files do not show it yet.
 
 | No. | Mismatch | Owner | Status | In the design files | Decision | Proof | Failure analysis |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -45,22 +45,22 @@ Made by `python interfaces/check.py --write` from `mismatches.yaml`; do not edit
 | M-61 | nobody owns what holds the glass front of the garden on the road (safety) | layout, garden, shell | open | not calculable |  | IT-26 | no row |
 | M-03 | flow of the fresh-air fans at 15 W not stated | climate | open | not calculable |  | IT-13 | FM-C04, FM-C05 |
 | M-05 | a lost batch does not fit in the waste tank | water, electrical | decided | still there | Project coordinator, 2026-12-25: the stop is at 90% now, not 95%, and it never cuts off the acid rinse. EARLIER: Controls and project coordinator, 2026-12-24: no feeding permit at 95% waste, and a batch starts only with 33 L free. The permit goes through the level signal (M-04 unit). Cutting feed pump P-501 is the emergency stop only; water and electrical add a direct level switch. | IT-09 | FM-W19 |
-| M-06 | water pump and main valve on different halves | electrical | answered | still there | Electrical, 2026-12-24: Main valve and drinking pump both on half A; one link moves both to B. | IT-16 | FM-P02, FM-P03, FM-W01 |
-| M-07 | drinking and nutrient pumps go off at 35% charge | electrical | answered | still there | Electrical, 2026-12-24: The drinking pump is never switched off. Garden pumps run down to 12%, at quarter time below 35%. TO CHECK by the food thread: whether plants on a thin film stand quarter time. | IT-16, IT-19 | FM-P03, FM-W24 |
+| M-06 | water pump and main valve on different halves | electrical | answered | gone | Electrical, 2026-12-24: Main valve and drinking pump both on half A; one link moves both to B. | IT-16 | FM-P02, FM-P03, FM-W01 |
+| M-07 | drinking and nutrient pumps go off at 35% charge | electrical | answered | gone | Electrical, 2026-12-24: The drinking pump is never switched off. Garden pumps run down to 12%, at quarter time below 35%. TO CHECK by the food thread: whether plants on a thin film stand quarter time. | IT-16, IT-19 | FM-P03, FM-W24 |
 | M-08 | 24 V supply B smaller than its loads together | electrical | answered | still there | Electrical, 2026-12-24: A second 24 V supply for the dosing machine. The flush pump shares it and is locked out during a batch. TO CHECK: a batch takes about 28 minutes in the simulator, and the toilet could not be flushed for that long. | IT-18, IT-20 | FM-P12 |
 | M-09 | water heater 1440 or 750 W | water | open | still there |  | IT-18 | no row |
-| M-10 | changing water hardness stops the dosing machine | water, garden | open | not calculable |  | IT-10 | no row |
+| M-10 | changing water hardness stops the dosing machine | water, garden | answered | not calculable | Garden, 2026-12-25, in main (f2044a2): the new water is measured once or twice and the machine is told; rarely. TO CHECK: plumbing confirms the way of the 27 L through P-501 and the waste tank. | IT-10 | no row |
 | M-11 | feed tank smaller than a large delivery | garden, controls | decided | not calculable | Controls and project coordinator, 2026-12-24: one draw stays at 25 L or 5 minutes at most; one delivery at most 20 L, with a pause between, because the unit of M-04 never shows more free room. First filling uses 'allow long draws', 30 minutes. | IT-08 | no row |
 | M-12 | dosing water in the waste sum too small | water | open | still there |  | IT-09 | no row |
 | M-13 | loads missing from the electrical list | water, climate, garden, electrical | open | not calculable |  | IT-18, IT-19 | no row |
 | M-14 | one inverter over its limit with the climate unit at its most | electrical | answered | still there | Electrical, 2026-12-24: A current relay on the room unit holds the water heater off. Relay not chosen. | IT-18 | FM-P09 |
 | M-15 | no drying after one inverter is lost | electrical | answered | not calculable | Electrical, 2026-12-24: Room unit and dehumidifier may share one inverter, 2,080 W. TO CHECK: that is under the 2,200 W at 40 °C but over the 1,940 W an inverter gives in the hottest power bay. | IT-14 | FM-C14, FM-P09 |
 | M-17 | coil water older than 24 hours | water | open | not calculable |  | IT-11 | no row |
-| M-18 | nobody holds the nutrient water at 18 to 22 °C | garden, climate | open | not calculable |  | IT-15 | no row |
+| M-18 | nobody holds the nutrient water at 18 to 22 °C | garden, climate | answered | not calculable | Garden, DEC-032: no chiller; the garden is cooled to 24 °C when the water passes 24. TO CHECK: climate sets that value. | IT-15 | no row |
 | M-19 | garden pump on the road or not | garden | decided | not calculable | Controls, 2026-12-24: the loop pump runs on the road, 24 V from half B, with at most 25 L in the garden tank. Water still has to write it into its Travel mode. Garden, 2026-12-25, replaces 'one loop pump': shelves 20 s and sun wall 30 s every 5 minutes, always in pulses, root trays only at stops, 12, 8 and 5 L in the tanks (ICD-02, 'A move'). | IT-16 | no row |
 | M-21 | four or five water zones | water | open | not calculable |  | IT-17 | no row |
 | M-24 | dosing machine may run at night | garden, controls | decided | not calculable | Controls and project coordinator, 2026-12-24: feeding from 8 to 20 h only, by the permit through the level signal. | IT-21 | no row |
-| M-25 | feed tank runs empty in Away | water, garden | open | not calculable |  | IT-11 | no row |
+| M-25 | feed tank runs empty in Away | water, garden | answered | not calculable | Garden, DEC-032: 2 days without a top-up, then 10 L a day. | IT-11 | no row |
 | M-26 | what the voltage relay switches off | electrical, controls | open | not calculable |  | IT-16 | FM-K04 |
 | M-46 | arrival takes longer than 20 minutes | controls, layout | open | not calculable |  | IT-26 | no row |
 | M-49 | how often to test and flush | controls, water | open | not calculable |  | IT-26 | FM-K15 |

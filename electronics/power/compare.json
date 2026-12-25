@@ -1,0 +1,101 @@
+{
+ "strings": {
+  "two controllers, half A: 2 roof + 4 ground": {
+   "panels": 6,
+   "watts": 2580,
+   "v_cold": 116.05391999999999,
+   "v_cold_tol": 121.856616,
+   "v_hot": 69.636,
+   "isc": 32.22,
+   "imp": 30.72
+  },
+  "two controllers, half B: 4 roof + 4 ground": {
+   "panels": 8,
+   "watts": 3440,
+   "v_cold": 116.05391999999999,
+   "v_cold_tol": 121.856616,
+   "v_hot": 69.636,
+   "isc": 42.96,
+   "imp": 40.96
+  },
+  "all-in-one, roof: 5 in a row": {
+   "panels": 5,
+   "watts": 2150,
+   "v_cold": 290.1348,
+   "v_cold_tol": 304.64154,
+   "v_hot": 174.09,
+   "isc": 10.74,
+   "imp": 10.24
+  },
+  "all-in-one, ground: 4 in a row, twice": {
+   "panels": 8,
+   "watts": 3440,
+   "v_cold": 232.10783999999998,
+   "v_cold_tol": 243.713232,
+   "v_hot": 139.272,
+   "isc": 21.48,
+   "imp": 20.48
+  }
+ },
+ "weights": {
+  "present": 47.05,
+  "two inverters, two controllers with arc detection": 51.099999999999994,
+  "all-in-one and small spare": 34.199999999999996,
+  "two all-in-ones, one per half": 50.8
+ },
+ "idle_w": {
+  "two inverters": 22,
+  "all-in-one": 50,
+  "difference_kwh_day": 0.672
+ },
+ "fit": {
+  "inverter_on_side_wall": {
+   "needs_d": 477,
+   "needs_h": 778,
+   "ok": true
+  },
+  "between_inverters": 661,
+  "controllers_side_by_side": {
+   "needs_w": 602,
+   "has_w": 661,
+   "ok": true
+  },
+  "left_under_controllers_h": 402,
+  "all_in_one": {
+   "needs_h": 1288,
+   "has_h": 980,
+   "ok": false
+  }
+ },
+ "cables": {
+  "amps_half": 79.4332913710972,
+  "before": {
+   "kg": 6.711039999999998,
+   "loss_w": 25.238591112182498
+  },
+  "awg_1_0": {
+   "kg": 10.737663999999997,
+   "drop_v": 0.25418653238751104,
+   "loss_w": 40.381745779492
+  },
+  "awg_2_0": {
+   "kg": 13.527449599999999,
+   "drop_v": 0.2014428269171025,
+   "loss_w": 32.002533530247405
+  },
+  "inverter_run_m": 5.6,
+  "all_in_one": {
+   "amps": 187.66842606016672,
+   "need_a": 234.5855325752084,
+   "kg": 10.737663999999997,
+   "drop_v": 0.30026948169626677,
+   "loss_w": 56.35110102384043
+  }
+ },
+ "heat": {
+  "bay_c": 53,
+  "inverter_w": 1940,
+  "all_in_one_ok": false,
+  "all_in_one_heat_w": 153.54838709677406
+ }
+}

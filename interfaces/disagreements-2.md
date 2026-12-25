@@ -1,10 +1,10 @@
 # Where two designs disagree, part 2
 
-2026-12-25, found while writing [ICD-08](ICD-08-garden-sleeping.md), [ICD-09](ICD-09-shell-chassis.md), [ICD-10](ICD-10-solar-roof.md), [ICD-11](ICD-11-towing-tanks.md), [ICD-13](ICD-13-cold-night-alarm.md) and the [climate sequences](climate-sequences.md). For the shorter gooseneck. It continues [mismatches.md](mismatches.md); the numbers are separate so that nobody else's list changes.
+2026-12-25, found while writing [ICD-08](ICD-08-garden-sleeping.md), [ICD-09](ICD-09-shell-chassis.md), [ICD-10](ICD-10-solar-roof.md), [ICD-11](ICD-11-towing-tanks.md), [ICD-13](ICD-13-cold-night-alarm.md), [ICD-14](ICD-14-outside-battery.md) and the [climate sequences](climate-sequences.md). For the shorter gooseneck. It continues [mismatches.md](mismatches.md); the numbers are separate so that nobody else's list changes.
 
 **Nothing is settled here.** Each owner named in the last column decides. Many come from branches not merged yet and may be gone by the time they are. "Extends" or "same as" an M-number means: one decision closes both.
 
-**In short:** 49 points, 37 of them about people's safety or health. Worst: on a refrigerant leak the controls would start the fan that climate forbids (N-17); most fans and the garden unit have no smoke stop (N-19); on battery gas the controls keep a fan on and may light the heater (N-42); a roof panel may be too weak for our own wind rule before any mount is drawn (N-12); the frame counts on the shell and the shell on the frame (N-07).
+**In short:** 54 points, 41 of them about people's safety or health. Worst: on a refrigerant leak the controls would start the fan that climate forbids (N-17); most fans and the garden unit have no smoke stop (N-19); on battery gas the controls keep a fan on and may light the heater (N-42); a roof panel may be too weak for our own wind rule before any mount is drawn (N-12); the frame counts on the shell and the shell on the frame (N-07).
 
 ## Safety and health of people
 
@@ -43,6 +43,10 @@
 | **N-47** | SYS-006: people sleep on shore power down to -15 °C with the two **climate units** | Electrical: the shore-loss siren arms only when a **shore heater** is switched on | Shore power fails and the siren stays silent (reopens N-43) | Electrical |
 | **N-48** | Cold night alarm: wakes at 40% of a half | SYS-006 lets each half fall to 20% by morning, SAF-22 wakes at 20% and 50%, and nobody says how full it must be at bedtime **on shore power** | Woken on an allowed night, or shore power fails over an empty battery | Requirements, climate |
 | **N-49** | Cold night alarm: wakes at 16 °C at the bed; SAF-14 asks 16 °C or more there | Electrical draws 15 °C; climate finds 16 to 17 °C at -20 °C outside in normal running with the curtain | False calls near the line, or a call that comes late | Climate, electrical |
+| **N-50** | The outside battery unit: own heater on at 0 °C, off at 5 | Electrical: charging stops at 4 °C and comes back at 6, after four hours | Charging stays blocked as long as the cold lasts; or a warm case frees a frozen core | Battery, electrical |
+| **N-51** | Outside in Phoenix the cells reach 46 to 53 °C (battery thread) | SAF-02: no cell above 45 °C; electrical stops charging at 40 to 42 °C | The place fails the rule; no charging when cooling needs it | Battery, electrical |
+| **N-52** | One battery unit is a whole half; it can switch itself off | Electrical's voltage peak counts three packs dropping out at once as the rare case; controls have no alarm for a half that goes dark | Half the house dark, a voltage peak, and nobody woken by what may be a failing cell | Electrical, controls |
+| **N-53** | Outside unit: tells faults only by data; its stop acts by closing a contact | SAF-22, SAF-41 and ICD-13 want alarms without software, and a broken wire that is noticed | A failing unit stays silent | Electrical |
 | **N-44** | Climate: bed window open for 5 minutes clears stale air | Card 9: until the meter reads under 1,500, and left open if a fan is dead | Air is bad again after some hours, with sleepers in it | Climate |
 | **N-45** | SAF-21, card 3: children, older and ill people leave **now**, the others shut the screens | Climate report: "close the outside screens **first**", then those people leave | Five minutes lost by the weakest | Climate |
 | **N-46** | SAF-21: nobody who cannot leave alone, pets included, stays when the forecast is above 30 °C | Controls: Away mode keeps 12 to 27 °C "for pets" | A pet depends on one machine | Controls, requirements |
@@ -68,4 +72,5 @@
 | **N-38** | Controls: lamps follow their own battery half. Hood on when cooking | Twin: when half B's dryer stops, half A's lamps run on and the rooms reach 75%; the hood makes warm rain worse. Charging stops at 50 °C in the code, 45 °C in SAF-02, 44 °C in the newest advice | Damp, and a battery that charges too hot | Controls, electrical |
 | **N-39** | DEC-029: with the room unit lost, the garden unit can follow the rooms | No output to the garden unit exists | Cooling is lost although a unit works | Controls |
 | **N-05** | SYS-010 30 dBA; brief 25 for the garden | Pump runs 2 of every 15 minutes all night; outdoor unit 1.7 m from the pillow. No sound value for either | Nobody can say if the bed is quiet | Garden, climate |
+| **N-54** | Shared file and weight list: 30.7 kWh, 412 kg with box | Two outside units: 28.6 kWh, 490 to 537 kg complete | Weight, hitch and every sum of hours are off | Requirements, weight |
 | **N-11** | Shared numbers and DEC-006: five roof panels | Electrical and layout: six, or four. The sixth covers the hood outlet and pushes the fan into a wall | Odd number: one row is dead. Weight 14 kg each | Requirements, after the weight decision |
