@@ -55,9 +55,10 @@ Data `electronics/power/wiring.yaml`, program `wiring.py`, all faults and the re
 
 **On the road it cannot hold:** refrigerator and garden pumps run while driving, and then the truck's plug is in. **The order, a proposal, not tried:**
 
-- **Leaving:** shore plug out. Everybody and everything out over the steps. **Red switch outside off,** steps up, straps off, truck plug in. Then the red switch on, and nobody aboard or holding on.
-- **Arriving:** **red switch outside off before anybody touches the house.** Truck plug out and into its parking socket, straps, both steps, red switch on, shore plug last.
-- **Open: the start buttons are inside.** After the red switch somebody must go in to start the house, over steps that are already up. Either a start button beside the red switch, or the refrigerator stays off for the drive.
+- **Leaving:** read the frame's voltage while everything is still on, then post breaker off, shore plug out. Everybody and everything out over the steps, somebody looks through the house. **Red switch outside off,** steps up, straps off, truck plug in. Then red switch on and the start button beside it, and nobody aboard or holding on.
+- **Arriving:** **red switch outside off before anybody touches the house.** Truck plug out and into its parking socket, straps, both steps, red switch on, start from inside, shore plug last.
+- **New: a start button outside,** one for each half, beside the red switch under a locked cover (sheet E1, lines 113 and 114). It works only while the truck plug is out of its parking socket. Then refrigerator, garden pumps, gas fans and alarms run; climate units, heaters, lamps, other fans and house water stay off by relay. **Wall sockets, router and dish are live too,** so pull everything that is plugged in. Not read by a second reader. Parked, the house starts from inside only.
+- **The frame reading counts before the plug is pulled and before anybody steps down.** With plug and red switch off a low reading says nothing about the post. A high one still means: do not touch.
 - The handbook's page for moving day must say the same.
 
 Left over: battery leads and roof leads stay live inside the house, behind their covers. The old metal entry steps (12 kg) go. The steps are not designed, and must pass a wet test first (card 13).
@@ -132,7 +133,7 @@ Checked against `gate2/interior-short` 3e8c066, by its numbers, not in CAD.
 | **Alarm box 1** | **Its place is taken** by the control cabinet (x 1,215 to 1,560, y 0 to 600, z 1,995 to 2,440). New place: **above the front door, inside,** x 1,370 to 1,670, y 2,016 to 2,146, z 2,100 to 2,400. The door ends at 2,050 and opens outwards. Points x 1,410 and 1,630, z 2,140 and 2,360, four bolts into plates, so that 6 kg cannot fall into the way out |
 | Alarm box 2 | Fits: x -485 to -265, z 1,875 to 2,125 on the bed's door-side wall. 365 mm to the window, 265 to the bed door |
 | Power bay, ties to the ceiling | Free. x 2,205 and 3,351 lie inside the bay, 20 mm under the ceiling, 365 mm from the mixing fans |
-| Four lead holes, 32 mm | At x 2,262, 2,334, 2,410 and 2,482, so 40 mm of floor stay between them (CAD); the shell thread is asked. Free. **The plan draws them 24 mm: change.** 98 mm to the fire floor's tube |
+| Four lead holes, 32 mm | At x 2,262, 2,334, 2,410 and 2,482, so 40 mm of floor stay between them (CAD). **No doubler needed on paper** (shell thread: about 60 of 75 N/mm² at the hole's edge, part SIMULATED, part by hand). Round and smooth, not one long slot, nothing nearer to the wheel box, a sleeve glued through both skins against water. Free. **The plan draws them 24 mm: change.** 98 mm to the fire floor's tube |
 | Lead holes and the rail | The rails are channels with the web inside and flanges **outwards** (`chassis/chassis.yaml`), web at y 1,794. The two signal holes sit at y 1,746 to 1,770, moved 3 mm by CAD so that 40 mm of floor stay beside the lead holes: **24 mm free to the web.** If CAD turns the flange inwards, it reaches 1,705 and all six move 67 mm towards the aisle |
 | Inside main switch | Free, on the bay's front, 1.1 m behind the front door's hole |
 

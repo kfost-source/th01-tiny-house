@@ -51,7 +51,7 @@ USES = {}                                                                       
 for _i, _l in enumerate(LINES):
     for _n in [c.lstrip("/") for c in contacts(_l["row"])] + _l["from"]: USES.setdefault(_n, set()).add(_i)
 PLAIN = sorted({c.lstrip("/") for l in LINES for c in contacts(l["row"])} - COILS)
-OPEN_AT_REST = ("START.", "RESET.", "ARST.", "ASK.HB1", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD")      # not pressed, not chosen
+OPEN_AT_REST = ("START.", "OUTS.", "RESET.", "ARST.", "ASK.HB1", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD")      # not pressed, not chosen
 HEALTHY = {c: not c.startswith(OPEN_AT_REST) for c in PLAIN}
 
 

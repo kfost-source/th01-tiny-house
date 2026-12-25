@@ -21,6 +21,7 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   PLUG: "Service plug at the battery, lock contact"
   HOT75: "Power bay heat, 75 °C"
   START: "Start button inside, one a half"
+  OUTS: "Start button outside, under a locked cover, one a half"
   TW: "Start window, 10 s from the press"
   AD: "Maker's box: giving power allowed"
   AC: "Maker's box: charging allowed"
@@ -108,6 +109,7 @@ sheets:
     each_half: true
     notes:
       - "Either switch, the red one outside or the main one inside, opens the same loops. Each has six poles: two for half A, two for half B, two for shore. One welded pole changes nothing."
+      - "The outside start works only while the truck plug is out of its parking socket: then fans, climate units, heaters, lamps and water stay off by relay, and refrigerator, garden pumps, gas fans and alarms run. Wall sockets, router and dish are live too: pull what is plugged in. Parked, the house starts from inside only."
       - "Chargers stop at once. The two battery cut-offs follow 0.5 s later by two separate timers, so the panels never push into an empty bus."
       - "The button must have been let go before each start, and holds only for 10 s. A stuck button starts nothing."
       - "Hold it until the lamp is lit: it also wakes the maker's box, which wants 2 s. After a fault the box goes to standby by itself after 10 minutes and waits for a person."
@@ -116,9 +118,9 @@ sheets:
     lines:
       - {n: 101, from: [L48$h], row: [F2, RED.$h1, MAIN.$h1, PLUG.$h1, HOT75.$h1, KGD1], to: [">STOP$h1"], does: "Stop line 1 of the half"}
       - {n: 102, from: [L48$h], row: [F2, RED.$h2, MAIN.$h2, PLUG.$h2, HOT75.$h2, KGD2], to: [">STOP$h2"], does: "Stop line 2: own fuse, own poles, own wires"}
-      - {n: 103, from: [STOP$h1], row: [[[/START.$h3], [KARM$h]]], to: [KARM$h], does: "Armed: the button has been let go"}
-      - {n: 113, from: [STOP$h1], row: [[[START.$h1, KARM$h, TW.$h], [KS$h, AD.$h]]], to: [KS$h], does: "Stop relay 1, held in while the half runs"}
-      - {n: 114, from: [STOP$h2], row: [[[START.$h2, KARM$h, TW.$h], [KSC$h, AD.$h]]], to: [KSC$h], does: "Stop relay 2"}
+      - {n: 103, from: [STOP$h1], row: [[[/START.$h3, /OUTS.$h3], [KARM$h]]], to: [KARM$h], does: "Armed: both buttons have been let go"}
+      - {n: 113, from: [STOP$h1], row: [[[START.$h1, KARM$h, TW.$h], [OUTS.$h1, /PARK.$h3, KARM$h, TW.$h], [KS$h, AD.$h]]], to: [KS$h], does: "Stop relay 1, held in while the half runs"}
+      - {n: 114, from: [STOP$h2], row: [[[START.$h2, KARM$h, TW.$h], [OUTS.$h2, /PARK.$h4, KARM$h, TW.$h], [KSC$h, AD.$h]]], to: [KSC$h], does: "Stop relay 2"}
       - {n: 104, from: [L48$h], row: [F2, KS$h], to: [KST$h], does: "Timer 1, lets go 0.5 s later"}
       - {n: 105, from: [L48$h], row: [F2, KSC$h], to: [KSU$h], does: "Timer 2, lets go 0.5 s later"}
       - {n: 106, from: [L48$h], row: [F2, KST$h, [[VEQ.$h], [K1$h]]], to: [K1$h], does: "Our own cut-off, in minus"}
