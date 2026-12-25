@@ -102,7 +102,7 @@
 
 - a smoke, carbon monoxide, battery gas or refrigerant alarm sounds, **explained or not.** Nobody goes back in until the fire service or a qualified technician says so (SAF-45);
 - any room reaches 30 °C, or cooling is not back in 30 minutes on a hot day (SAF-21);
-- the heat is out in frost (SYS-006 says how fast), the forecast low is under the line on handbook card 4 (provisional: on battery 10 °C; on shore power -15 °C, with the room unit alone -5 °C, with the garden unit alone any frost), or the diesel heater runs while someone sleeps;
+- the heat is out in frost (SYS-006 says how fast), the forecast low is under the line on handbook card 4 (provisional: on battery 10 °C; on shore power -15 °C, with the room unit alone -5 °C, with the garden unit alone or none 10 °C), or the diesel heater runs while someone sleeps;
 - 22 m/s or a severe thunderstorm, tornado or hurricane watch or warning is forecast (SAF-17);
 - hydrogen sulfide is over 0.07 ppm at any reading, or over 0.02 ppm averaged over 24 hours, or a drain smells of sewage (SAF-46);
 - there is no fuelled vehicle at the house, or no shelter in reach, on a day when SAF-43 asks for one;

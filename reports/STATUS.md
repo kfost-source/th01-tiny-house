@@ -536,7 +536,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Result:** with cooling lost, a Phoenix or Atlanta July is dangerous. With bare glass, rooms at 28 °C can pass 32 °C 40 minutes after cooling is lost at noon. Windows do not fix it. Outside screens double the time or better.
 - **Battery sizing:** rooms at 27 °C take 10.6 kWh/day of cooling in the hottest three Phoenix days with screens, 14.2 with bare glass, 6.9 and 10.3 in Atlanta. Phoenix needs the screens.
 - **Leave rule:** alarm at once, screens first, weak people and pets leave at the alarm, everybody after 30 minutes or at 30 °C.
-- **Deep frost:** nobody sleeps there when the forecast low is under -20 °C, except on shore power with two electric heaters, and then not under -25 °C. One burner is not enough below -25 °C (`reports/gate-1/second-heat.md`).
+- **Deep frost:** sleeping there ends at a forecast low of -15 °C with both climate units on shore power, -5 with the room unit alone on shore power, +10 on battery until lamps, dehumidifier and water heater are locked off by wire, then +2 with both and +5 with the room unit alone, never in frost with only the garden unit or none. Nobody sleeps while the diesel heater runs, until its gas test has passed. One burner is not enough below -25 °C (`reports/gate-1/second-heat.md`).
 - **Diesel:** 25 L carried. Met with real weather, not shown for three days without any sun, not met at -37 °C. Frost heaters up to 5.2 kWh/day.
 - **Second way to cool:** a fan with a wet pad on its own battery, 33 °C at the bed in the worst Phoenix hour. At 50 °C outside not shown, and its battery lasts 20 of the 24 hours asked. Leaving stays the first answer.
 - **Refrigerant (SAF-25 not met):** a one-minute leak gives 44% of the burnable limit on the floor; a 3 m long trough brings that to about 22 to 26% on paper, over 30% if it spills unevenly. Needs a test and a technician.
@@ -544,6 +544,14 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Garden humidity in winter:** the limit follows the skylight corner, 70% at most. Gutters stay.
 - **Checked:** three separate reviewers; the third made 12 findings, all acted on. Old bumper-pull body: repeat on the chosen trailer.
 - **Files:** `reports/gate-1/dark-days-and-damp.md`, `sim/moisture/`.
+
+## Truck and driver licence (2026-12-25)
+
+- **Result:** a truck with single rear wheels rated 13,500 lb or less keeps the pair at 26,000 lb, the ordinary licence class in seven of nine states read. Double-wheel pickups are rated 14,000 lb and pass the line.
+- **Tight points:** a door sticker of at least 4,200 lb (the load is about 4,050); and a rear axle rating at least 3,900 lb above the weighed empty rear axle. On paper Ford's F-350 passes with its largest tyres, not with 17 in ones, and the diesel not with 18 in all-season. Options lower every figure. Two exact setups pass on paper, only as basic trucks: Ford F-350 2025 with the 7.3 l gas engine and all-terrain tyres, and, narrowly, Ram 3500 Tradesman gas with the 4.10 axle.
+- **Unproven:** no real door label was seen; a combined rating printed on it could undo the answer. Chevrolet and GMC figures are not from GM directly. Most states unread.
+- **Checked:** by three separate reviews, acted on; the last corrections were not reviewed again.
+- **Files:** `reports/gate-1/truck-and-licence.md`.
 
 ## Legal check of the three trailers (2026-12-24)
 
@@ -750,6 +758,8 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **SAF-25 is not met:** 46% of the burnable limit on the room floor after a leak in one minute.
 - **Changed:** heater out in frost means gone within 2 hours, not 8; nobody sleeps there below -20 °C forecast, with one exception on shore power; stale-air alarm at 2,000 ppm; hot water 60 minutes at 60 °C every time. From climate after its review; the new times are not reviewed again, nothing is tested.
 - **SAF-25 is not met:** 44% or more of the burnable limit on the room floor after a leak in one minute.
+- **Changed:** heater out in frost means gone within 2 hours, not 8; nobody sleeps there below a forecast low of -15 °C with both climate units on shore power, -5 with the room unit alone; on battery +2 with both and +5 with the room unit alone (climate, 2026-12-25, CALCULATED, one separate review; replaces -10 and 0 on battery, which the cards still say); stale-air alarm at 2,000 ppm; hot water 60 minutes at 60 °C every time. From climate after its review; the new times are not reviewed again, nothing is tested.
+- **SAF-25 is not met:** 46% of the burnable limit on the room floor after a leak in one minute without trough and fan; 21 to 26% with them on paper, not tested.
 - M-02, M-20, M-33 and M-36 updated in `interfaces/mismatches.yaml`.
 
 ## Two safety sums (Gate 3, 2026-12-25)
