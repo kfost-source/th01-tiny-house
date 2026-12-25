@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Lamps for the garden shelves: light per joule taken from the 48 V battery, and what one 1.0 m shelf needs (reports/gate-3/garden-lamps.md).   python garden/lamps.py
 Efficacies, watts and lengths are SOURCED (links in the report). The steps from battery to lamp are marked."""
 INVERTER = .93          # electronics/power/system.yaml (gate1/electrical), ASSUMED there; 95% is the best point
