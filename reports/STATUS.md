@@ -2,6 +2,13 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Are the ground panels worth it (2026-12-25)
+
+- **Result, SIMULATED:** if any, four boards on the wet grass way. They save about 80 days a year that need a hookup (mean of five cities), eight save about 100, two about 60. Four: 98 kg, $3,800 to 5,300. Eight: 191 kg, $7,100 to 9,200.
+- **The rule stays: no ground panels connected outdoors.** Buy nothing before the bench test; the weight must be found elsewhere first.
+- **Unproven:** snow, wind days and absence are not counted; prices partly assumed; the twin's run was not reviewed separately.
+- **Files:** `reports/gate-2/ground-panels-worth.md`, `electronics/ground-panels/worth.py`, `twin_boards.csv`, `tests/test_ground_panels_worth.py`. Made in the cloud: still to be copied to the owner's computer. **Next:** electrical judges the wet grass way.
+
 ## Which nights need ground anchors, SAF-17 (2026-12-25)
 
 - **LOWERED 2026-12-25 after the shell study's review, and this counts over the figures below:** out before a real gust of 18 m/s; sleeping up to a forecast of 3 (wet or unknown) or 6 m/s (firm, dry) without straps, 11 or 13 with six. Six straps straight out do not hold lengthwise from about 21 m/s; one lost strap is not covered at 22.
