@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Ways out of floor plan 5: `reports/gate-2/plan-5-ways-out.md`, `interior/short/rear_steps.py`. Rear steps in one piece that hang on the guard bar, inside main switch by the bath wall, extinguisher on the bay's end panel, grip at the top stairs, side lamps. Hand sums only.
 - Floor plan 5 of the shorter gooseneck, for CAD: `reports/gate-2/plan-5.md`. Battery after DEC-055, bare climate units and both outdoor units at the rear, garden closed to the ceiling, dosing machine 450 mm forward so that its stop button can be reached, garden window 2.15 m² instead of 2.78, gas fans at both climate units, about 5,540 kg. The small skylight stays. Light model repaired: the garden's glass front was a solid wall in it. Seats may not be used before a gas test.
 - Both trailer finalists planned to the same depth and compared: `reports/gate-2/finalists.md`. Larger escape windows, places for climate units, heaters and troughs, both parts lists corrected. Open: the battery box beside the front door.
 - Interior of a gooseneck 1.0 m shorter and a new bumper-pull sketch: `interior/short/`, `reports/gate-2/interior-short.md`. Power equipment and dosing machine apart, bath window as second way out, seven faults listed in plan A's last additions. `pytest tests` runs in one go again.

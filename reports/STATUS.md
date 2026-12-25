@@ -4,10 +4,11 @@
 
 ## Floor plan 5 of the chosen trailer (2026-12-25)
 
-- **The shorter gooseneck, 7.4 m body, is the owner's choice.** Plan 5 is the one CAD builds: no unplanned overlaps, about 5,540 kg with 120 kg of belongings in the truck (CALCULATED).
+- **The shorter gooseneck, 7.4 m body, is the owner's choice.** Plan 5 is the one CAD builds: no unplanned overlaps, about 5,547 kg with 120 kg of belongings in the truck (CALCULATED).
 - **Dosing machine:** moved 450 mm forward so that its screen and stop button can be reached; about 20 g of food a day less.
 - **Misses:** seats closed until a gas test, and with people at the table the ways to front door and bath are under 600 mm, climate units too near dosing machine, hood and glass door, stairs 1,521 mm high.
 - **Unproven:** hold for the garden front's rear post under the skylight, standing at the machine beside the water cabinet, hood opening beside the front door, air for two stacked outdoor units, doors after a slide, storm place for the loose panels, daylight of plan 5. A separate reader calls it good enough to draw; the last small changes came after that.
+- **Rear way out:** steps in one piece that hang on the guard bar, main switch and extinguisher in reach, grip and side lamps placed: `reports/gate-2/plan-5-ways-out.md`. Not a usable way out until sized, built and tested; the trailer study has to confirm the bar.
 - **Next:** the CAD model, the daylight run and the gas test.
 - **Files:** `reports/gate-2/plan-5.md`, `interior/short/plan.py`, `cad/route/plans/gooseneck-7400.yaml`.
 
