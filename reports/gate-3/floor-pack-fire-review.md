@@ -6,6 +6,46 @@
 
 **Decided since by the project lead, provisional (05:12 UTC):** no gas-tight tray, an open frame with the pipe straight on the battery's own valves. A gas outlet is a must-have. "Nothing opens under the floor" stays, so the weak place at the tray's rear end proposed below is dropped.
 
+## The open frame as drawn: 05:30 UTC
+
+Read: pack page and sheet at 32eeccb, road page at e4ab36d. Sums: `sim/fire/under_floor.py`, CALCULATED, a vent rule used outside its range, not reviewed.
+
+**1. Grating or plate with fire board? The slotted guard, without board.** One cell's gas (about 210 L) makes the 238 L of air round a half burnable with either; 14 L are enough. What differs is the push if it lights:
+
+| Below the battery | Open, m² | Highest pressure, slow / fast gas, bar |
+| --- | --- | --- |
+| Plate with board, both side strips open | 0.45 | 0.03 / 0.23 |
+| The same, one strip shut by ice or mud | 0.22 | 0.10 / **1.74** |
+| **Road's slotted guard, ends open** | 1.12 | **0.01 / 0.04** |
+| The same, ends shut | 0.42 | 0.03 / 0.27 |
+
+- **So the ends matter more than the slots.** The 0.35 m² over each cross tube must stay open: no drain, cable, box, jacket or shield there. That is a condition, not a wish.
+- 0.04 bar still lifts the fire floor with about 4 kN a bay, 0.1 with 11. It must be held down against that; the drawing shows only that it hangs.
+- Ice, mud and snow close openings. Look before every night; a drift under the house counts as shut: nobody aboard. This is for one cell, not for sixteen.
+
+**2. Would the board have given sleepers time?** In a grass fire of a minute, no: the battery as a whole warms from 35 to about 51 °C. In a tire or car fire, yes for the battery: without it the whole battery is near 130 °C after about 10 minutes (road study: outer cells after 14). But flames also come up the side strips and the ends, and **people must be gone in the first two minutes with or without it.** What gives them time is a siren, not a board.
+
+**3. A burning wheel beside the parked house, people asleep.** After the alarm two people need 53 to 99 s to the ground by the bed windows with ladders, about 70 if both use one window, about 80 with a person who needs help. The battery joins in after 5 to 15 minutes. **So on paper there is time, but only if the siren starts with the fire.** The smoke alarms indoors do not see a fire outside until windows break, and nobody knows how soon that is. Without a heat sensor at every wheel, wired to the bed siren: **not shown.** With it: possible on paper, not tried. Conditions:
+   - Out by the window **away from** the fire, both by the same one if needed; front door only if the wheel on its side is not the one that burns. Ladders at both bed windows.
+   - The siren and its sensors have their own battery and live when the house is off. It says "fire outside", because the reflex is to look out or to go for the door.
+   - Bare ground 1.5 m round, one hour's wait after a drive, no skirt, no cloth covers, no car, barbecue or bin beside the wheels: all four of the road study's proposals, yes.
+   - The garden window over the sun-side wheels is the first way in. That is for layout and shell: not answered here.
+
+**4. Which fire part buys people the least for its weight?**
+
+| Part | kg | What it buys people |
+| --- | --- | --- |
+| Heat sensors and siren | 2 | The minutes themselves. Most of all |
+| Gas pipes with second mouths and jackets | 40 | Without them no way out at all |
+| Fire floor, first board and steel | about 29 | 10 to 12 minutes |
+| Rail shields, outside and inside | 22 | A bare rail softens in about a minute, inside the time people need; shielded 21 to 35 |
+| **Fire floor, second board** | about 12 | From 10 to 12 minutes up to 35 to 39. **Least for people who can walk,** who are out in two |
+| Board on the guard | 7 | Nothing they can count on: already out |
+
+**We do not advise dropping the second board now:** SAF-01 asks 30 minutes, it is the time for somebody who cannot get out alone and for helpers, and one board has a straight joint for hot gas. If weight forces it, that is a change of the requirement, for the owner after a fire engineer.
+
+**The winter cover** closes the ends: only on a parked house with nobody in it, and off before anybody charges. Agreed with the pack page.
+
 ## If the pipe does not take the gas: where does it go, and who can still get out?
 
 What the fire engineer must see first. Times the mark for lasting harm (95 ppm for 10 minutes, scaled to 30 s, ASSUMED), all gas in 30 s, light wind straight at the opening. CALCULATED with the rule of `sim/fire/battery_spec.py`, which was made for longer distances than 1.1 m. "Nobody" means: no way out that we can show.
