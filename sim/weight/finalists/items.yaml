@@ -2,9 +2,9 @@
 # The two trailers still compared: corrections to their parts lists, every item with owner and range, and the savings plan. Read by finalist_weights.py. 2026-12-24, DEC-028.
 # Pairs are always [shorter gooseneck, bumper-pull with the 0.5 m longer tongue], kg. All ASSUMED unless a text says otherwise.
 trailers:
-  short:  {name: "gooseneck 1.0 m shorter",           list: "interior/short/masses six panels.csv",                    chassis: [1361, 1459, 1682], chassis_middle: 1512}
-  tongue: {name: "bumper-pull, tongue 0.5 m longer",  list: "interior/short/masses bumper-pull, longer tongue.csv",    chassis: [1155, 1226, 1410], chassis_middle: 1274}
-# chassis: 5%, likely, 95% point, from the trailer thread's working model, run here 2026-12-24 15:27. Not committed there, NOT reviewed. The gooseneck has the stronger neck. Its rails still miss 1.5 in the plate model.
+  short:  {name: "gooseneck 1.0 m shorter",           list: "interior/short/masses six panels.csv",                    chassis: [1366, 1465, 1691], chassis_middle: 1518}
+  tongue: {name: "bumper-pull, tongue 0.5 m longer",  list: "interior/short/masses bumper-pull, longer tongue.csv",    chassis: [1182, 1257, 1447], chassis_middle: 1305}
+# chassis: 5%, likely, 95% point and middle, sim/gooseneck/compare.txt on gate1/neck-frame, commit cbc1202 of 2026-12-25, its review under way. Rail plates are inside both
 common_error: .03                # one error on everything but the chassis, whose own range already holds a shared error: every weight moves the same way, standard deviation, ASSUMED. A reviewer found .015 too small: the sums grew 2 to 4% within a day
 
 corrections:                     # [budget line, short, tongue, why]
@@ -112,7 +112,7 @@ savings:
   rear cross-member as the rear guard:          {group: 3, state: idea,      owner: trailer,    short: [-25, -15, 0], tongue: [-25, -15, 0], costs: "must meet the guard's sizes and strength", why: "35 kg guessed; compliance matrix CM-32"}
   no separate frame under the power bay:        {group: 3, state: idea,      owner: interior,   short: [-12, -12, 0], tongue: [-12, -12, 0], costs: "116 kg at head height on cupboard panels: strength first", why: "3.4 kN at 3 g; screws in foam-core board hold 187 N each"}
   no extra stiffener at the step:               {group: 3, state: idea,      owner: shell,      short: [-25, -15, 0], tongue: [0, 0, 0], costs: "none if the shell run of the shorter house agrees", why: "guessed before the shell model"}
-  thinner cross-members:                        {group: 3, state: idea,      owner: trailer,    short: [0, 0, 0], tongue: [-17, -12, 0], costs: "never run, no fatigue check", why: "by likeness to the gooseneck. NOT for the gooseneck: its frame already misses 1.5 without any saving"}
+  thinner hitch beam, lighter front of the neck: {group: 3, state: idea,    owner: trailer,    short: [-19, -19, 0], tongue: [0, 0, 0], costs: "none known; not run by this study", why: "the trailer study, up to 19 kg"}
   floor skin 2.6 mm under fixed furniture:      {group: 3, state: idea,      owner: shell,      short: [-5, -4, 0], tongue: [-8, -6, 0], costs: "a foot load just passes", why: "2.0 mm fails"}
 
 # Sets run through the model as a whole.
@@ -125,4 +125,4 @@ sets:
   the same with six panels:                          [electrical, ground-panel anchors, empty diesel cans, 40 of 270, 1 m2, chemicals]
 # What the truck carries, kg. share of the house on the hitch: usual, and the most the trailer thread runs. people: two. always: spare wheel 40 and its carrier 4 (DEC-015), house anchors, straps and drive machine 46. All ASSUMED
 truck: {people: 150, always: 90, short: {share: [.19, .25], hitch: 60}, tongue: {share: [.14, .16], hitch: 45}}
-# Known and NOT counted: the metal battery box, bay lining and heater locker of the fire study, not designed yet, a garden floor edge, more bolts from the shell study; rail plates on the bumper-pull, 15 to 30 kg (6 on the gooseneck are in its chassis). Brakes that cannot lock are inside both chassis weights.
+# Known and NOT counted: the metal battery box, bay lining and heater locker of the fire study, not designed yet, a garden floor edge, more bolts from the shell study. Brakes that cannot lock are inside both chassis weights.

@@ -1,8 +1,8 @@
 rank,item,owner,low_kg,likely_kg,high_kg,how_known,what_settles_it,share_of_spread,narrows_range_kg
-1,chassis,trailer,1361,1459,1682,CALCULATED from sections and an ASSUMED parts list,"axle maker's sheet, then the frame in CAD with every weld and bolt",0.3419,80.1
-2,skins and foam,shell,641.4,721.4,831.4,CALCULATED: areas; foam SOURCED; skin density and thickness ASSUMED,maker's sheet for the skin; weigh 1 m2 of finished panel,0.0553,11.9
+1,chassis,trailer,1366,1465,1691,CALCULATED from sections and an ASSUMED parts list,"axle maker's sheet, then the frame in CAD with every weld and bolt",0.3475,82.0
+2,skins and foam,shell,641.4,721.4,831.4,CALCULATED: areas; foam SOURCED; skin density and thickness ASSUMED,maker's sheet for the skin; weigh 1 m2 of finished panel,0.0548,11.8
 3,"other furniture, inner walls, coatings, lamps, power bay box",interior,158.0,192.0,237.0,"ASSUMED, part by part","cut lists from CAD, then a maker's board weight",0.0095,2.0
-4,"trays, shelves, lamps, second mushrooms",garden,124.5,155.5,201.5,ASSUMED,makers' sheets for lamps and shelves; draw the trays,0.0091,1.9
+4,"trays, shelves, lamps, second mushrooms",garden,124.5,155.5,201.5,ASSUMED,makers' sheets for lamps and shelves; draw the trays,0.009,1.9
 5,"plants, wet root media, water in channels",garden,43,68,102,ASSUMED,"plant one tray, let it drain and weigh it",0.0053,1.1
 6,glue and resin,shell,29,52,84,CALCULATED from 0.25 kg/m2,weigh the same test panel before and after gluing,0.0046,1.0
 7,"cables, fuses, boxes, rack, safety parts",electrical,121.0,146.0,176.0,"CALCULATED cable schedule, rest ASSUMED",cable routes from CAD; makers' sheets for fuses and boxes,0.0046,1.0
@@ -12,9 +12,9 @@ rank,item,owner,low_kg,likely_kg,high_kg,how_known,what_settles_it,share_of_spre
 11,window glass,shell,167,191,211,"CALCULATED, 28 kg/m2 from a SOURCED build-up",maker's sheet with the weight of a laminated vacuum unit,0.0029,0.6
 12,fire barrier,electrical,10,25,50,"ASSUMED; board would be about 50 kg, a ceramic blanket 25",choose blanket or board against a battery fire,0.0025,0.5
 13,"heated covers, stone guard, outside doors, panel storage, wheel covers, small parts",all,59.0,76.0,98.0,ASSUMED,draw them in CAD,0.0023,0.5
-14,"tanks, pumps, pipes, filters, heater",water,135.0,154.0,170.0,"part SOURCED, tanks and pipes ASSUMED",makers' sheets for tanks; try how much water stays after draining,0.0019,0.4
+14,"tanks, pumps, pipes, filters, heater",water,135.0,154.0,170.0,"part SOURCED, tanks and pipes ASSUMED",makers' sheets for tanks; try how much water stays after draining,0.0018,0.4
 15,"bathroom: shower, basin, toilet, fan",interior,60.3,74.3,94.3,"ASSUMED, by area",choose shower walls and pan,0.0018,0.4
-16,rear guard,trailer,21,35,53,ASSUMED,"decide whether the rear cross-member can be the guard, then draw it",0.0016,0.3
+16,rear guard,trailer,21,35,53,ASSUMED,"decide whether the rear cross-member can be the guard, then draw it",0.0015,0.3
 17,"corner patches, back-up bolts, rear bars",shell,25,35,55,"CALCULATED, provisional",the shell run for the chosen trailer,0.0014,0.3
 18,ground panels with backing,electrical,100,110,130,"panels SOURCED, backing ASSUMED",build and weigh one ground panel,0.0014,0.3
 19,"dosing machine base, side walls, new parts",garden,24,37,54,ASSUMED,"draw them in CAD, check road shock",0.0014,0.3

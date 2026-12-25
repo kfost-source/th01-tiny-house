@@ -1,29 +1,29 @@
 rank,item,owner,low_kg,likely_kg,high_kg,how_known,what_settles_it,share_of_spread,narrows_range_kg
-1,chassis,trailer,1155,1226,1410,CALCULATED from sections and an ASSUMED parts list,"axle maker's sheet, then the frame in CAD with every weld and bolt",0.2391,51.7
-2,skins and foam,shell,718.8,798.8,908.8,CALCULATED: areas; foam SOURCED; skin density and thickness ASSUMED,maker's sheet for the skin; weigh 1 m2 of finished panel,0.0609,12.5
-3,"other furniture, inner walls, coatings, lamps, power bay box",interior,189.0,223.0,268.0,"ASSUMED, part by part","cut lists from CAD, then a maker's board weight",0.0105,2.1
-4,"trays, shelves, lamps, second mushrooms",garden,124.5,155.5,201.5,ASSUMED,makers' sheets for lamps and shelves; draw the trays,0.01,2.0
-5,"plants, wet root media, water in channels",garden,43,68,102,ASSUMED,"plant one tray, let it drain and weigh it",0.0059,1.2
-6,glue and resin,shell,34,57,89,CALCULATED from 0.25 kg/m2,weigh the same test panel before and after gluing,0.0051,1.0
-7,"cables, fuses, boxes, rack, safety parts",electrical,121.0,146.0,176.0,"CALCULATED cable schedule, rest ASSUMED",cable routes from CAD; makers' sheets for fuses and boxes,0.0051,1.0
-8,frames round openings,shell,49,70,99,"ASSUMED, 1.7 kg/m",draw one window opening and its frame in CAD,0.0042,0.9
-9,"hard points, plates, sealant, trim",shell,29,47,76,ASSUMED,list every fixing point in CAD,0.0038,0.8
-10,interior parts nobody has listed,interior,0,20,45,ASSUMED,complete parts list from CAD,0.0034,0.7
+1,chassis,trailer,1182,1257,1447,CALCULATED from sections and an ASSUMED parts list,"axle maker's sheet, then the frame in CAD with every weld and bolt",0.2532,55.4
+2,skins and foam,shell,718.8,798.8,908.8,CALCULATED: areas; foam SOURCED; skin density and thickness ASSUMED,maker's sheet for the skin; weigh 1 m2 of finished panel,0.0598,12.4
+3,"other furniture, inner walls, coatings, lamps, power bay box",interior,189.0,223.0,268.0,"ASSUMED, part by part","cut lists from CAD, then a maker's board weight",0.0103,2.1
+4,"trays, shelves, lamps, second mushrooms",garden,124.5,155.5,201.5,ASSUMED,makers' sheets for lamps and shelves; draw the trays,0.0099,2.0
+5,"plants, wet root media, water in channels",garden,43,68,102,ASSUMED,"plant one tray, let it drain and weigh it",0.0058,1.2
+6,glue and resin,shell,34,57,89,CALCULATED from 0.25 kg/m2,weigh the same test panel before and after gluing,0.005,1.0
+7,"cables, fuses, boxes, rack, safety parts",electrical,121.0,146.0,176.0,"CALCULATED cable schedule, rest ASSUMED",cable routes from CAD; makers' sheets for fuses and boxes,0.005,1.0
+8,frames round openings,shell,49,70,99,"ASSUMED, 1.7 kg/m",draw one window opening and its frame in CAD,0.0041,0.8
+9,"hard points, plates, sealant, trim",shell,29,47,76,ASSUMED,list every fixing point in CAD,0.0037,0.8
+10,interior parts nobody has listed,interior,0,20,45,ASSUMED,complete parts list from CAD,0.0033,0.7
 11,window glass,shell,187.3,211.3,231.3,"CALCULATED, 28 kg/m2 from a SOURCED build-up",maker's sheet with the weight of a laminated vacuum unit,0.0032,0.7
-12,fire barrier,electrical,10,25,50,"ASSUMED; board would be about 50 kg, a ceramic blanket 25",choose blanket or board against a battery fire,0.0027,0.6
-13,"heated covers, stone guard, outside doors, panel storage, wheel covers, small parts",all,59.0,76.0,98.0,ASSUMED,draw them in CAD,0.0026,0.5
-14,"tanks, pumps, pipes, filters, heater",water,135.0,154.0,170.0,"part SOURCED, tanks and pipes ASSUMED",makers' sheets for tanks; try how much water stays after draining,0.0021,0.4
-15,"bathroom: shower, basin, toilet, fan",interior,60.3,74.3,94.3,"ASSUMED, by area",choose shower walls and pan,0.002,0.4
+12,fire barrier,electrical,10,25,50,"ASSUMED; board would be about 50 kg, a ceramic blanket 25",choose blanket or board against a battery fire,0.0027,0.5
+13,"heated covers, stone guard, outside doors, panel storage, wheel covers, small parts",all,59.0,76.0,98.0,ASSUMED,draw them in CAD,0.0025,0.5
+14,"tanks, pumps, pipes, filters, heater",water,135.0,154.0,170.0,"part SOURCED, tanks and pipes ASSUMED",makers' sheets for tanks; try how much water stays after draining,0.002,0.4
+15,"bathroom: shower, basin, toilet, fan",interior,60.3,74.3,94.3,"ASSUMED, by area",choose shower walls and pan,0.0019,0.4
 16,rear guard,trailer,21,35,53,ASSUMED,"decide whether the rear cross-member can be the guard, then draw it",0.0017,0.3
-17,"corner patches, back-up bolts, rear bars",shell,25,35,55,"CALCULATED, provisional",the shell run for the chosen trailer,0.0016,0.3
-18,ground panels with backing,electrical,100,110,130,"panels SOURCED, backing ASSUMED",build and weigh one ground panel,0.0016,0.3
+17,"corner patches, back-up bolts, rear bars",shell,25,35,55,"CALCULATED, provisional",the shell run for the chosen trailer,0.0015,0.3
+18,ground panels with backing,electrical,100,110,130,"panels SOURCED, backing ASSUMED",build and weigh one ground panel,0.0015,0.3
 19,"dosing machine base, side walls, new parts",garden,24,37,54,ASSUMED,"draw them in CAD, check road shock",0.0015,0.3
 20,"window frames, hinges, locks",shell,38.9,52.9,68.9,"ASSUMED, 1.5 kg/m",maker's sheet for one frame profile,0.0015,0.3
 21,battery box,electrical,30.0,45.0,60.0,ASSUMED,draw it in CAD,0.0015,0.3
 22,"ducts, fans, air exchanger, mounts",climate,46.0,59.0,75.0,ASSUMED,duct routes from CAD; maker's sheet for the exchanger,0.0014,0.3
 23,garden panes and rails,garden,18,30,45,"CALCULATED, 3 mm plastic",choose the sheet; draw the rails,0.0012,0.2
 24,edge angles and corner glue,shell,57,66,82,"ASSUMED laminate, 1.2 kg/m",weigh a 1 m corner sample,0.0011,0.2
-25,controls and network,controls,25.0,35.0,50.0,ASSUMED,parts list with makers' sheets,0.0011,0.2
+25,controls and network,controls,25.0,35.0,50.0,ASSUMED,parts list with makers' sheets,0.001,0.2
 26,dosing machine,garden,154.5,162.5,178.5,"CALCULATED from its design files, never weighed; range ASSUMED",put the real machine on a scale,0.001,0.2
 27,kitchen board,interior,23,33,47,"ASSUMED, between two SOURCED boards",choose a board with a fire class; cut list,0.001,0.2
 28,ground panel anchors and straps,electrical,8,15,30,ASSUMED,"wind check, then makers' sheets",0.0008,0.2

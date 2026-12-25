@@ -14,11 +14,11 @@
 
 ## Weight of the two trailers still compared (2026-12-25)
 
-- **Neither meets the 10% rule (DEC-028, open).** Bumper-pull with the longer tongue: likely 5,352 kg, 5.6% under the limit, middle of the draws 5,474 kg, 3.5%. Shorter gooseneck: 5,458 kg, 3.7%, middle 5,586 kg, 1.5%. Fire steps, about 27 kg, are in.
-- **Odds:** 10% rule 1% and under 1%, the 7% of the next gate 10% and 3%, under the limit 89% and 69%. These replace the older weights elsewhere on this page.
-- **With all food and light kept** and 40 kg of belongings in the truck, the middles are 5,400 and 5,512 kg. With less glass and four roof panels 5,342 and 5,454.
-- **On the truck, all told:** bumper-pull 2,380 to 2,752 lb, shorter gooseneck 3,039 to 3,910 lb.
-- **Unproven:** both chassis weights are working figures; rail plates on the bumper-pull (15 to 30 kg) are not in; nothing has been weighed.
+- **Neither meets the 10% rule (DEC-028, open).** Bumper-pull with the longer tongue: likely 5,383 kg, 5.1% under the limit, middle of the draws 5,505 kg, 2.9%. Shorter gooseneck: 5,464 kg, 3.6%, middle 5,592 kg, 1.4%. Fire steps, about 27 kg, are in.
+- **Odds:** 10% rule 1% and under 1%, the 7% of the next gate 7% and 3%, under the limit 85% and 68%. These replace the older weights elsewhere on this page.
+- **With all food and light kept** and 40 kg of belongings in the truck, the middles are 5,431 and 5,519 kg. With less glass and four roof panels 5,373 and 5,461. A body 1.0 m shorter would bring the bumper-pull to about 5,178, by hand estimate; 0.5 m shorter with 120 kg of belongings in the truck to about 5,222.
+- **On the truck, all told:** bumper-pull 2,389 to 2,752 lb, shorter gooseneck 3,041 to 3,910 lb.
+- **Unproven:** both chassis weights are in review; nothing has been weighed.
 - **Next:** the owner chooses the trailer, then which savings to take. Weigh or source first: axles, a square metre of wall panel.
 - **Files:** `reports/gate-1/gooseneck-weight.md`, `sim/weight/finalists/` (table, sets, plan, a mass control sheet for each), `tests/test_weight_finalists.py`.
 

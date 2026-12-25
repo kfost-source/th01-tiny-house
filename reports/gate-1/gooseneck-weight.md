@@ -1,10 +1,10 @@
 # Weight of the two trailers still compared, and what can come out
 
-> 2026-12-25. Status: Concept. Decision: DEC-028, open until the trailer is chosen. Files: `sim/weight/finalists/`. Reviewed separately three times; the last additions, 39 to 41 kg of them, and the new odds were not reviewed. Nothing has been weighed.
+> 2026-12-25. Status: Concept. Decision: DEC-028, open until the trailer is chosen. Files: `sim/weight/finalists/`. Reviewed separately four times; the last corrections, up to 4 kg on the bigger changes, were not reviewed again. Nothing has been weighed.
 
 **Question:** how heavy is the house on each trailer, against 12,500 lb (5,670 kg) with everything aboard, and how does it get the margin back? (SYS-001)
 
-**Answer:** today **neither trailer meets the 10% rule, and neither is likely to meet the 7% asked for at the next gate.** The bumper-pull has a 1% chance of the 10% rule and 10% of the 7%, the shorter gooseneck under 1% and 3%. The bumper-pull is lighter by about 113 kg, in about 8 of 10 draws. The long gooseneck of 8.6 m was dropped: about an even chance of being over the limit.
+**Answer:** today **neither trailer meets the 10% rule, and neither is likely to meet the 7% asked for at the next gate.** The bumper-pull has a 1% chance of the 10% rule and 7% of the 7%, the shorter gooseneck under 1% and 3%. The bumper-pull is lighter by about 88 kg, in about 3 of 4 draws. The long gooseneck of 8.6 m was dropped: about an even chance of being over the limit.
 
 ## Weights
 
@@ -13,17 +13,20 @@ All CALCULATED from mostly ASSUMED weights. "Middle" is the middle of 200,000 dr
 | | Likely, margin | Middle, margin | 10% rule | 7% | Under the limit |
 | --- | --- | --- | --- | --- | --- |
 | **Today** | | | | | |
-| Bumper-pull, 8.0 m body, longer tongue | 5,352 kg, 5.6% | 5,474 kg, 3.5% | 1% | 10% | 89% |
-| Gooseneck, 1.0 m shorter | 5,458, 3.7% | 5,586, 1.5% | under 1% | 3% | 69% |
+| Bumper-pull, 8.0 m body, longer tongue | 5,383 kg, 5.1% | 5,505 kg, 2.9% | 1% | 7% | 85% |
+| Gooseneck, 1.0 m shorter | 5,464, 3.6% | 5,592, 1.4% | under 1% | 3% | 68% |
 | **All food and light kept:** steps with little loss, 40 kg of belongings in the truck | | | | | |
-| Bumper-pull | 5,275, 7.0% | 5,400, 4.8% | 3% | 21% | 96% |
-| Gooseneck | 5,381, 5.1% | 5,512, 2.8% | 1% | 7% | 83% |
+| Bumper-pull | 5,306, 6.4% | 5,431, 4.2% | 2% | 16% | 93% |
+| Gooseneck | 5,387, 5.0% | 5,519, 2.7% | 1% | 7% | 82% |
 | **Also 1 m² less glass and four roof panels** | | | | | |
-| Bumper-pull | 5,217, 8.0% | 5,342, 5.8% | 7% | 33% | 98% |
-| Gooseneck | 5,323, 6.1% | 5,454, 3.8% | 2% | 14% | 90% |
+| Bumper-pull | 5,248, 7.4% | 5,373, 5.2% | 4% | 27% | 97% |
+| Gooseneck | 5,329, 6.0% | 5,461, 3.7% | 2% | 13% | 89% |
 
 - **In since the last review:** the fire steps of `reports/gate-3/fire-options.md` (on its own branch, provisional), 28.5 kg on the gooseneck and 26.5 on the bumper-pull, most of it a bed door that shuts itself.
-- **Not in yet:** rail plates on the bumper-pull, 15 to 30 kg; metal battery box, bay lining and heater locker, not designed. Both chassis weights, 1,226 and 1,459 kg, are the trailer study's working figures, not reviewed.
+- **Not in yet:** metal battery box, bay lining and heater locker, not designed; more bolts from the shell study.
+- **Perhaps counted twice, not taken out:** 2 kg of alarms on both, 1 to 2 kg of curtain, and up to 8 kg of deck guard on the gooseneck.
+- **The fire steps do not meet the 3 minutes of SAF-10.** They only bring the house nearer.
+- **Chassis:** 1,257 and 1,465 kg with rail plates, from the trailer study (`sim/gooseneck/compare.txt` on its own branch), its review under way.
 - **The odds are probably a little hopeful.** They assume the sums are as likely too high as too low. So far most corrections went up. About 11 kg of small water parts and a garden floor edge are not in.
 
 ## On the truck
@@ -32,8 +35,8 @@ With all food and light kept. Hitch load, hitch, two people, spare wheel, house 
 
 | | Usual | Worst: 5,670 kg at the highest hitch share |
 | --- | --- | --- |
-| Bumper-pull, 14 to 16% | 1,079 kg, 2,380 lb | 1,248 kg, 2,752 lb |
-| Gooseneck, 19 to 25% | 1,378 kg, 3,039 lb | 1,774 kg, 3,910 lb |
+| Bumper-pull, 14 to 16% | 1,084 kg, 2,389 lb | 1,248 kg, 2,752 lb |
+| Gooseneck, 19 to 25% | 1,380 kg, 3,041 lb | 1,774 kg, 3,910 lb |
 
 The gooseneck's worst case is more than the 3,100 lb asked of the truck so far, and more than the example truck of `gooseneck.md`. The written hitch limit is still 21%; 25% is a proposal. The truck's rear axle and hitch have their own ratings.
 
@@ -52,11 +55,33 @@ The gooseneck's worst case is more than the 3,100 lb asked of the truck so far, 
 | Shower curtain instead of door and frame | 10, an idea | Splashes and damp |
 | No third mushroom box | 10 | About 80 g of food a day. **Keep it:** the cheapest food per kilogram |
 
-**3. Ideas nobody has shown, not counted:** one cover for sun and cold per window (30), rear cross-member as the rear guard (15), no separate frame under the power bay (12), no stiffener at the step (15, gooseneck), thinner cross-members (12, bumper-pull), thinner floor skin under furniture (4 to 6).
+**3. Ideas nobody has shown, not counted:** one cover for sun and cold per window (30), rear cross-member as the rear guard (15), no separate frame under the power bay (12), no stiffener at the step (15, gooseneck), thinner hitch beam and lighter front of the neck (up to 19, gooseneck), thinner floor skin under furniture (4 to 6).
 
-**Not touched:** safety equipment, dosing machine, skylight, the eight ground panels, both climate units, battery packs. **No steel comes out of the gooseneck's frame:** in a frame model not yet reviewed, its rails missed the safety factor of 1.5 before any saving.
+**Not touched:** safety equipment, dosing machine, skylight, the eight ground panels, both climate units, battery packs. **No thinner cross-members on the bumper-pull:** the frame study leaves it little fatigue life to spare.
 
 **What only moves:** 56 kg goes from the house to the truck in the set with all food and light, besides the 46 kg of anchors, straps and drive machine that always ride there. It is not saved for the trip as a whole.
+
+## Bigger changes, bumper-pull only
+
+**Rough estimates by hand, no model, nothing drawn.** Each starts from the set that keeps all food and light, middle 5,431 kg, 4.2%. The 7% needs 158 kg less, the 10% rule 328.
+
+| One change | kg off | Middle, margin | Given up |
+| --- | --- | --- | --- |
+| Body about 1.0 m shorter | 253 (210 to 300) | 5,178, 8.7% | The table corner with both benches, their storage and two windows. Four roof panels, so about 49 g of food a day. A new second way out at that end |
+| Body 0.5 m shorter | 129 (105 to 150) | 5,302, 6.5% | A table for two becomes a folding one with one bench; four roof panels |
+| Four battery packs instead of six | 100 (90 to 110) | 5,331, 6.0% | A third of the stored power: dark days, cooling at night. If one half of the bank fails, less is left for cooling and alarms |
+| 120 kg of belongings in the truck instead of 40 | 80 | 5,351, 5.6% | More loading at each move. The truck's worst case becomes about 1,328 kg, 2,928 lb |
+| Garden emptied and dry for each move | 80 (55 to 95) | 5,351, 5.6% | The plants. Weeks to months until the garden is full again. Includes the 25 L of the next row |
+| Less water on the road | up to 15 | 5,416, 4.5% | Little. The table never counted full tanks: only 20 L to drink and 25 L for the garden |
+
+- **Two together:** 0.5 m shorter and 120 kg of belongings, about 5,222 kg, 7.9%.
+- **The 10% rule on the middle takes at least two big steps.** 1.0 m shorter with 120 kg of belongings, with a dry garden, or with four battery packs lands at about 5,078 to 5,098 kg. Without shortening it takes nearly everything at once: four packs, 120 kg, dry garden, less glass, four roof panels. That lands on the rule. All of this is about even odds, before the parts that are not designed yet.
+- **The full metre does not quite fit as drawn:** only about 0.94 m is free behind the kitchen and the dosing machine. The new way out would sit beside the dosing machine.
+- **Hitch share** rises from 14 to about 16% with the metre gone unless the axles move forward, and the battery box leaves only 67 mm there.
+- **The sum for one metre of body:** shell 114 kg, rails and cross-members 45, finishes 8, wires and ducts 5, so 172. Then roof panels 28, table and benches less a folding table with seats 23, and heavy window glass gone with the wall 30. For the 0.5 m: half the body metre, 28 for the panels, 15 of furniture.
+- **Taking the metre from the garden instead** keeps the table and costs much of the food. Not worked out.
+- A shorter body needs its own run for sway, hitch load, frame and roof layout.
+- **Settled by the owner, so not offered:** the dosing machine stays, and the ground panels stay on the house.
 
 ## Rules that come with it
 
