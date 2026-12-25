@@ -4,11 +4,58 @@
 
 **Weights:** the interior's parts lists (aa778ef) with their chassis rows replaced by the parts of the trailer study (cbc1202), each at its own place (`make_lists.py`): 5,404 kg, filled to 5,670 kg (12,500 lb), 270 kg of belongings in it. **The battery box and what goes with it (361 kg) stand behind the wheels,** clear of the front door. The chassis is expected to gain about another 100 kg.
 
-## Answers
+## Last check with the frozen house (2026-12-25)
+
+`plan5_check.py`, `layout_plan5.csv`, results `plan5_*`. Frame version 1 (gate1/neck-frame d4b363aa), floor plan 5 (fffbbb7e), weights of the shared numbers' revision 15 (17405af2), battery in the floor, axles 5.61 m behind the pin. **Where this section and the older text below differ, this section counts.** CALCULATED (hitch) and SIMULATED (the rest) from ASSUMED tyres, springs and trucks.
+
+**Do today's tables still stand? Yes, except one row of the wind table, which gets slower:** in gusts of 10 to 12 m/s, 5 mph in every bend instead of 10. 55 mph, the dry and wet bend speeds and the other wind rows stay. Nothing was raised.
+
+**Line for the loading page: "The hitch scale must show 1,070 to 1,225 kg (2,360 to 2,700 lb), with the house level. Under or over: do not drive, move the load, weigh again. The whole house must weigh 5,670 kg (12,500 lb) or less."** This one range holds for every house up to 5,670 kg: 18.8% of it is 1,066 kg.
+
+| 5,670 kg, axles 5.61 m | Hitch |
+| --- | --- |
+| As planned | **1,222 kg, 21.6%** (reader's own sum 1,216; weight study 1,217) |
+| 25 kg of the belongings at the front wall by mistake | 1,231 kg, **over** |
+| 25 kg of them on the bed deck | 1,239 kg, **over** |
+| 25 kg more, brought to the front wall / the deck | 1,235 / 1,243 kg, **over** |
+| Half the belongings at the front wall, the old packing rule | 1,249 kg, **over** |
+| All 150 kg in the aisle by the wheels | 1,212 kg |
+| All 150 kg at the rear wall | 1,166 kg |
+| Light house, 5,100 kg | 1,120 kg, 22.0% |
+| Warning case, 5,951 kg, never a pass | 1,283 kg, **over**, and too heavy |
+
+- **New packing rule: nothing at the front wall or on the bed deck, belongings only in their marked places.** The old rule (half at either wall) is withdrawn for the front.
+- **The plan leaves 3 kg.** About every second house built to it would show too much. Aim for 1,150 to 1,200 kg: leave things out of the stairs first (30 kg there is 14 kg on the hitch). The axles can go no further forward than 5.61 m; each 20 mm back adds 14 kg.
+
+| Test, light 5,100 kg to heavy 5,670 kg | Result |
+| --- | --- |
+| Swing left at 55 mph, limit 5% | as planned 0.5%; at 18% on the hitch, axles 20 mm either way, 3.5% |
+| 1,024 sets of varied inputs, soft springs | as planned at 5,670 kg 100% pass; at 18% on the hitch 87% heavy, 80% light |
+| Pull that lifts a wheel | 0.475 g with 53 mm off centre (the light house; 41 mm loaded); bad case 0.44; several troubles 0.385 |
+| Water left over, 4 + 3 + 2 L, garden tanks open at 25 L | 4.9% at the lowest hitch the scale allows. **No room to spare.** At a true 18% the light house has 5.5%, which the 1,070 kg on the scale rules out |
+| The same tanks 2 degrees out of level (0.9 + 2 + 1.6 L) | 4.4% |
+| One wall in each garden tank | swing as if there were no water in them, at any rate from 0.8 to 1.75 Hz. Not covered: bouncing on rough roads |
+| Braking, wet: 30 mph in bends down to 130 m, 35 mph in a gentle one of 340 m; dry: 40 mph up to 0.15 g | in its lane in every case, also light and at 18% |
+
+**Wind, several troubles at once, light house, what the lightest wheel keeps** (gust 1.3 times the forecast, 2% slope, the worse of two places where the wind presses, side 22.0 m² instead of 21.0):
+
+| Forecast gust | Straight | Bend | Street corner, 15 m |
+| --- | --- | --- | --- |
+| up to 6 m/s | 55 mph 29% | 40 mph 11% | 10 mph 39% |
+| up to 8 | 50 mph 11% (6% at 18% on the hitch) | 30 mph 10% | 10 mph 24% |
+| up to 9 | 45 mph 11% (7%) | 25 mph 7% | 10 mph 16%; at 12 m radius 5% |
+| up to 10 | 40 mph 13% | 25 mph, 0.10 g 12% | 8 mph 20% |
+| up to 12, only to shelter | 30 mph 13% | **10 mph, 0.10 g: 0%. So 5 mph** | 5 mph 17% |
+
+At 5 mph a bend pulls no harder than the street corner in the same row.
+
+**Not done, on the list:** water swinging together with a wind gust (both near 0.5 Hz in the worst case); the trailer bouncing with the walled tanks; burst tyre, sway help and fatigue with the new house; the 5,951 kg house in wind.
+
+## Answers (older house, 5.67 m)
 
 1. **The gooseneck passes every sway case at 88 km/h.** The worst leaves 1.8% of the swing; the limit is 5%.
 2. **Axles 5.66 to 5.67 m behind the pin.** Fix them only after weighing.
-3. **The balance is tight.** The hitch must show at least 18.8% of the house and at most 1,225 kg (2,700 lb) on the scale. **The upper figure is for planning and not proven:** the foot of the riser is being repaired. At most half the belongings at one end wall.
+3. **The balance is tight.** The hitch must show at least 18.8% of the house and at most 1,225 kg (2,700 lb) on the scale. **The upper figure is for planning and not proven:** the foot of the riser is being repaired. At most half the belongings at one end wall (withdrawn for the front wall, see the last check).
 4. **30 to 35 mph on a wet road is a rule people must follow, not something the trailer guarantees.** 35 mph on straights, 30 mph in bends.
 5. **SAF-04 is not fully met, dry or wet.** At 88 km/h in the 0.18 g bend on a dry road the pair stays in its lane with all brakes working, and barely with one axle failed. It leaves the lane if one inner wheel's brake or all house brakes fail, and on a wet road even with all brakes.
 6. **House brakes need anti-lock on every wheel.** Wheels that lock on a wet road swing the house out.
@@ -23,8 +70,8 @@
 - At most 88 km/h (55 mph).
 - **Dry bends:** where a yellow sign shows a speed, drive 10 mph under it, and never over 64 km/h (40 mph). Braking alone would allow 72 km/h (45 mph); a light wind with a sloping road does not.
 - **Wet roads:** 56 km/h (35 mph), and 48 km/h (30 mph) in every bend, or 10 mph under the yellow sign if that is less. Slower still in very tight bends: nothing under a 130 m radius was run.
-- **Packing:** at most half the belongings (135 kg) at the front wall and at most half at the rear wall, the rest in their places. Waste and drinking tanks empty, garden storage tanks at 25 L.
-- **Weigh the hitch after every loading change,** with the house level: at least 18.8% of the house and at most 1,225 kg on the scale. 1 degree of slope changes it by about 20 kg.
+- **Packing:** nothing at the front wall or on the bed deck, belongings only in their marked places. Waste and drinking tanks empty, garden storage tanks at 25 L.
+- **Weigh the hitch after every loading change,** with the house level: 1,070 to 1,225 kg on the scale, and the whole house at most 5,670 kg. 1 degree of slope changes it by about 20 kg.
 - **Wind:** the table under "Side wind".
 - **Brake, do not swerve.** Wheels off the road edge: foot off, do not jerk back, return slowly where the edge is low.
 - If the house's anti-lock fails: house brakes set to 0.2 g, wet-road speeds, brake gently.
@@ -199,7 +246,7 @@ Not covered: brakes that fade or build up slowly, downhill, bumps, a truck with 
 | 6 to 8 m/s (18 mph) | 50 mph | 30 mph | 10 mph | 8 / 8% |
 | 8 to 9 m/s (20 mph) | 45 mph | 25 mph | 10 mph | 8 / 8% |
 | 9 to 10 m/s (22 mph) | 40 mph | 25 mph and 15 mph under the sign (0.10 g) | 8 mph | 12 / 14% |
-| 10 to 12 m/s (27 mph), only to reach shelter | 30 mph | **10 mph** | **5 mph**, not run | 17% / not run at 10 mph; 4.5% at 15 mph and 0.10 g |
+| 10 to 12 m/s (27 mph), only to reach shelter | 30 mph | **5 mph** | **5 mph** | 13% / 17% (frozen house; at 10 mph and 0.10 g nothing is left) |
 | Over 12 m/s | do not tow | | | |
 
 The figures stack: several troubles at once, a gust 1.3 times the forecast, and a road that slopes 2% the wrong way, on straights too (`wind_steps.py slope`; `wind_rule` holds the older, looser bends). About 3% more slope would use up the rows with 8%. \* Also always 10 mph under the yellow sign; at a sign of 15 mph drive 5. The higher of forecast and measured gust counts. The factor 1.3 is ASSUMED and has no source yet.
@@ -309,41 +356,9 @@ The study's 0.20 g covers the neck and overlap. The rail over the front axle see
 9. A second person checked the corrected wind runs with their own model, written before reading the results. Force, signs and the worst direction hold. **The author's wind table was too loose:** no allowance for a gust above the forecast. Their stricter steps became the rule.
 10. A third reading with hand sums (`reports/gate-2/sway-second-reading.md`) found the balance rule wrong for added parts, too little left in three wind rows once the road slopes, no reserve for leftover water, and lifting figures that held only for a centred house. All changed here.
 11. A separate reader ran the corrected wind table (120 runs). It holds up to 10 m/s, straight and in bends, and the added 0.02 g is a fair stand-in for the slope, within 0.6 points. The shelter row, street corners and bends without a sign were too fast and are slower now.
+12. **A separate reader checked the last run** with their own sums and runs. The list, hitch and wind cells hold. They found the old front-wall packing rule over the limit, the side of the house 1 m² too small, the wind pressing too far forward for bends, a water sweep that stopped above the worst rate, and the light house further off centre. All taken over and run again. The second run and this text were not read again.
+
 **Not reviewed:** the balance rule's kg m figures, the packing sum, the battery study cases, the runs on leftover water, track and tyre, and this text.
-
-## Handover: the last rerun, for the cloud
-
-**Not run yet. Start only when frame version 1 and floor plan 5 are frozen.** Everything above still stands on the older list: 5,404 kg, frame 1,465 kg, battery group of 361 kg behind the wheels, axles 5.67 m behind the pin.
-
-**Install:** Python 3.12 with numpy, scipy, pyyaml, matplotlib and pytest; and PyChrono 10.0.0 from conda-forge in an environment of its own (that a Linux build exists there was not checked). `export TOOL_CHRONO_PYTHON=<that environment's python> OPENBLAS_NUM_THREADS=1`. The runs use processor count minus two at once, 12 at most (`N` in `run_all.py`); lower it if memory is short.
-
-**First, unchanged:** `python sim/towing/garden_water.py dry` (432 runs) and `python sim/towing/wind_steps.py slope` (122 runs). Together they took under 10 minutes on the owner's busy computer. They must give the same `results/water_dry.txt` and `results/wind_slope.txt` within 0.2 points. If not, stop and report.
-
-**Then work in a copy of `sim/towing`,** because the tests and this report read the old results. Room x + 2,437 mm = distance behind the pin.
-
-| Input | Now | New | Where |
-| --- | --- | --- | --- |
-| Frame, all `chassis` rows with axles and wheels | 1,465 kg | 1,580 kg, also 1,450 and 1,760; no spare wheel aboard | `layout_short.csv`; `make_lists.py` builds it. Ask the trailer thread whether 1,580 includes axles and wheels |
-| Battery | 361 kg behind the wheels | 515 kg, middle at room x 3,070, about 500 mm above the road | Replace the four rows named in `WITH`, then set `BATTERY = None` in `layout_final.use()`. **Otherwise the code moves the battery behind the wheels again without a word.** `balance_rule.rule()` sets it too. Leave `battery=None` in `tipping.items()` |
-| Axles | 5.67 m | the frozen place (last word 5.63 m), and 20 mm either way | `HOUSES` in `layout_final.py`, `AX` in `tipping.py`, `garden_water.py` and `side_wind.py`, `NEW` in `brake_turn.py`, the 5.67 in `compare_cases.py` |
-| Dosing machine with base, walls and parts | room x 4,114 | 450 mm further forward, 3,664 | four rows of the list. Ask whether the box with two diesel cans moves too |
-| Garden water | 25 L in all | the same: 12, 8 and 5 L, **not 25 a tank** | `WATER` in `garden_water.py`; the list's row stays 25 kg |
-| Drinking tank | 30 kg in the list | 4 kg at most | the list's row |
-| Rear waste tank | middle at room x 2,293 or 4,097.5 | 4,105 | `xr` in `dry()` |
-| Leftovers | 0 / 4 / 9 / 16 L | add 0.9 + 2.0 + 1.6 L (2 degrees out of level) | `dry()` |
-| Sideways offset | 24 mm | sum of kg × (`y_mm` - 1,073) / kg from the new list; the old one gives 24 | `off` in `BASE` of `tipping.py`. Several troubles and the bad case keep 70 mm |
-
-If the new list is heavier than a load case (4,950 or 5,373 kg), the code fills up with a **negative** weight in mid-house. Raise the lightest case to what the new house weighs without water and belongings. Above 5,670 kg stop and report.
-
-**Runs, one after the other:**
-
-1. `balance_rule.py` and `packing.py` (hand sums, seconds): hitch at most 1,225 kg and at least 18.8% on the scale, with half the belongings at either end wall. Axles at the frozen place and 20 mm either way.
-2. `garden_water.py dry` at the three axle places. Limit 5% of the swing left.
-3. **The garden tanks with one wall each.** Plumbing gives 0.99 to 1.31 swings a second; the formula here gives 0.84, 1.03 and 1.19 for 5, 8 and 12 L. The springs with their tyres sit at 1.4 to 1.75. So run all 25 L at 0.8, 1.0, 1.2, 1.3, 1.4 and 1.75 in place of `(.45, .5, .55)`, for sway and for the wheel load. The model rolls and sways but has no road bumps: the trailer bouncing on a rough road needs `ride.py` or a hand sum, and is not covered by this run.
-4. `tipping.py`: the pull that lifts a wheel. Expected 0.45 to 0.50 g, which already includes body lean. Do not take lean off twice.
-5. `wind_steps.py slope`: the wind table. The worst row is 10 to 12 m/s in bends.
-
-Then a separate reader. **The driving rules may only become stricter from this run.** If the pull falls under 0.43 g in the plain cases or 0.37 g with several troubles, the bend speeds must come down.
 
 ## Limits
 
@@ -352,4 +367,4 @@ Then a separate reader. **The driving rules may only become stricter from this r
 - Body roll, tyres, springs, brakes and drivers are simple models.
 - Nothing published was found for the side stiffness of a trailer tyre of this size. It is the guess most likely to change the sway result.
 
-Files: `sim/towing/make_lists.py`, `layout_short.csv`, `layout_ball.csv`, `layout_final.py`, `compare_cases.py`, `compare_cases.yaml`, `balance_rule.py`, `brake_turn.py`, `weight_error.py`, `ride.py`, `hitch_window.py`, `packing.py`, `tipping.py`, `side_wind.py`, `wind_steps.py`, `burst_tyre.py`, `sway_help.py`, `garden_water.py`, `results/layout_short_*`, `results/compare_*`, `results/balance_rule.*`, `results/brake_*`, `results/weight_error.*`, `results/ride.*`, `results/hitch_*`, `results/packing.*`, `results/tipping*`, `results/side_wind*`, `results/wind_steps.*`, `results/burst_tyre.*`, `results/sway_help.*`, `results/water_*`, `tests/test_sway_88.py`.
+Files: `sim/towing/make_lists.py`, `layout_short.csv`, `layout_ball.csv`, `layout_final.py`, `compare_cases.py`, `compare_cases.yaml`, `balance_rule.py`, `brake_turn.py`, `weight_error.py`, `ride.py`, `hitch_window.py`, `packing.py`, `tipping.py`, `plan5_check.py`, `layout_plan5.csv`, `side_wind.py`, `wind_steps.py`, `burst_tyre.py`, `sway_help.py`, `garden_water.py`, `results/layout_short_*`, `results/compare_*`, `results/balance_rule.*`, `results/brake_*`, `results/weight_error.*`, `results/ride.*`, `results/hitch_*`, `results/packing.*`, `results/tipping*`, `results/side_wind*`, `results/wind_steps.*`, `results/burst_tyre.*`, `results/sway_help.*`, `results/water_*`, `tests/test_sway_88.py`.
