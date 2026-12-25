@@ -1,0 +1,89 @@
+Gas of a tight battery pack in the floor, led away by a duct. HAND SUM, CALCULATED from ASSUMED and SOURCED inputs; no simulation, no test. No amount and no distance here is safe. Written by sim/fire/floor_vent.py.
+Counted with 36 g of hydrogen fluoride and 220 L of gas a kWh, light wind of 1 m/s. Marks: 95 ppm of hydrogen fluoride (flat) or scaled to the time (ASSUMED), a quarter of the burnable limit 5.8 %
+  sense check: 36 g a kWh is 20% of all the gas; all fluorine in the salt could give about 90 g, with the binder 160
+
+1 THE MOST THAT MAY FAIL, kWh, by outlet. Poison: scaled mark (flat mark), without filter / 90 % held / 99 % held | burnable gas
+  low at the rear edge, all in 30 s | 0.04 (0.01) / 0.43 (0.10) / 4.33 (0.97) | 0.29
+  low at the rear edge, all in 300 s | 0.14 (0.10) / 1.37 (0.97) / 13.71 (9.69) | 2.90
+  end of a pipe 10 m behind the house, all in 30 s | 0.74 (0.17) / 7.44 (1.66) / 74.42 (16.64) | 4.98
+  end of a pipe 10 m behind the house, all in 300 s | 2.35 (1.66) / 23.54 (16.64) / 235.35 (166.42) | 49.79
+  raised pipe, 1.5 m above the panels, all in 30 s | 2.70 (0.60) / 27.05 (6.05) / 270.45 (60.47) | 18.09
+  raised pipe, 1.5 m above the panels, all in 300 s | 8.55 (6.05) / 85.52 (60.47) / 855.24 (604.75) | 180.95
+  one cell: 50 Ah 0.16, 100 Ah 0.32, 280 Ah 0.90, 314 Ah 1.00 kWh
+  front door decides for the first two; distances m: front door 3.1 / 12.9, bath window 3.9 / 13.7, bed window door side 5.8 / 15.7, bed window sun side 6.0 / 16.0
+
+2 CALM NIGHT, low outlet: air needed to thin the hydrogen fluoride to 95 ppm, m3, and radius of a half ball of that air, m, filter 0 / 90 / 99 %
+  0.32 kWh | 146 m3, 4.1 m / 15 m3, 1.9 m / 1 m3, 0.9 m
+  1.0 kWh | 455 m3, 6.0 m / 45 m3, 2.8 m / 5 m3, 1.3 m
+  4.0 kWh | 1819 m3, 9.5 m / 182 m3, 4.4 m / 18 m3, 2.1 m
+  dry gas weighs 18 g a mole against 29 for air: lighter also when cold, if hydrocarbons are counted as methane; with a tenth of electrolyte vapour of 90 g a mole 25
+
+3 PRESSURE IN THE PACK when valves burst, hot gas at 326 C, duct of 7 m with 4 bends, with a filter of 0.15 m2 x 0.1 m, grains 3 mm (without filter) | force on a lid of 0.43 m2
+  1 x 100 Ah, 50 mm | 55 L/s, 28 m/s | 2.1 (1.9) kPa | 92 kg
+  1 x 100 Ah, 80 mm | 55 L/s, 11 m/s | 0.4 (0.2) kPa | 17 kg
+  1 x 100 Ah, 100 mm | 55 L/s, 7 m/s | 0.2 (0.1) kPa | 11 kg
+  1 x 280 Ah, 50 mm | 154 L/s, 79 m/s | 15.9 (15.2) kPa | 697 kg
+  1 x 280 Ah, 80 mm | 154 L/s, 31 m/s | 2.5 (1.8) kPa | 109 kg
+  1 x 280 Ah, 100 mm | 154 L/s, 20 m/s | 1.4 (0.7) kPa | 60 kg
+  2 x 280 Ah, 50 mm | 309 L/s, 157 m/s | 63.1 (60.8) kPa | 2764 kg
+  2 x 280 Ah, 80 mm | 309 L/s, 61 m/s | 9.4 (7.2) kPa | 412 kg
+  2 x 280 Ah, 100 mm | 309 L/s, 39 m/s | 4.9 (2.6) kPa | 214 kg
+  4 x 280 Ah, 50 mm | 618 L/s, 315 m/s | 251.1 (243.3) kPa | 11004 kg
+  4 x 280 Ah, 80 mm | 618 L/s, 123 m/s | 36.4 (28.6) kPa | 1596 kg
+  4 x 280 Ah, 100 mm | 618 L/s, 79 m/s | 18.3 (10.6) kPa | 804 kg
+  1 x 314 Ah, 50 mm | 173 L/s, 88 m/s | 20.0 (19.1) kPa | 875 kg
+  1 x 314 Ah, 80 mm | 173 L/s, 34 m/s | 3.1 (2.3) kPa | 136 kg
+  1 x 314 Ah, 100 mm | 173 L/s, 22 m/s | 1.7 (0.8) kPa | 73 kg
+  2 x 314 Ah, 50 mm | 346 L/s, 176 m/s | 79.2 (76.5) kPa | 3472 kg
+  2 x 314 Ah, 80 mm | 346 L/s, 69 m/s | 11.7 (9.0) kPa | 514 kg
+  2 x 314 Ah, 100 mm | 346 L/s, 44 m/s | 6.1 (3.3) kPa | 265 kg
+  4 x 314 Ah, 50 mm | 693 L/s, 353 m/s | 315.6 (306.0) kPa | 13832 kg
+  4 x 314 Ah, 80 mm | 693 L/s, 138 m/s | 45.6 (36.0) kPa | 2000 kg
+  4 x 314 Ah, 100 mm | 693 L/s, 88 m/s | 22.9 (13.3) kPa | 1004 kg
+
+4 LEAKS while the burst lasts: hot L/s through one gap of 1 cm2, and its share of the flow of one 314 Ah cell
+  1 kPa | 3.2 L/s | 1.8%
+  5 kPa | 7.1 L/s | 4.1%
+  10 kPa | 10.1 L/s | 5.8%
+  30 kPa | 17.4 L/s | 10.1%
+  into the rooms, our limit indoors, 3 ppm: 0.09 g in all of 34 m3 | 0.24% of one 314 Ah cell
+  into the rooms, lasting harm, 95 ppm: 2.69 g in all of 34 m3 | 7.48% of one 314 Ah cell
+  into the space under the floor, 30 s, front door 2.5 m: 0.22 g flat, 1.0 scaled | 0.6% and 3% of one 314 Ah cell
+
+5 A BLAST IN THE PACK
+  30 L of free air burns when 1.8 to 15 L of gas are in it (upper limit 40 % ASSUMED): from 0.02 to 0.1 s after a 314 Ah cell bursts, longer with a slow one
+  shut in, such a mix gives about 7.4 bar: 32 tonnes on the lid. No duct of 80 or 100 mm empties it in time
+  with nitrogen under 6.7 % of oxygen it does not burn: 43 L of nitrogen for one fill down to 5 %; a day's warming by 20 K breathes 2.0 L
+
+6 THE FILTER
+  15 L, 11 kg of grains; hot gas of one 314 Ah cell passes at 1.2 m/s and stays 0.03 s at the peak; loaded with 36 g it holds 0.32 % of its weight, with all 27 kWh 9 %
+  published filter: 36 L of grains, 1,640 ppm in, 3 ppm out: 99.8% held; ours is 2.4 times smaller and would get up to 196141 ppm
+
+7 ONE CELL IN 30 s, light wind: hydrogen fluoride in ppm at the front door / nearer bed window, filter holding 0 | 90 | 99 %. Half the wind doubles it
+  100 Ah, low at the rear edge | 1054 / 364 | 105 / 36 | 11 / 4
+  100 Ah, flush with the roof, or a raised pipe that was not raised | 1538 / 521 | 154 / 52 | 15 / 5
+  100 Ah, raised pipe | 50 / 50 | 5 / 5 | 1 / 1
+  280 Ah, low at the rear edge | 2952 / 1019 | 295 / 102 | 30 / 10
+  280 Ah, flush with the roof, or a raised pipe that was not raised | 4306 / 1459 | 431 / 146 | 43 / 15
+  280 Ah, raised pipe | 141 / 141 | 14 / 14 | 1 / 1
+  314 Ah, low at the rear edge | 3311 / 1143 | 331 / 114 | 33 / 11
+  314 Ah, flush with the roof, or a raised pipe that was not raised | 4829 / 1636 | 483 / 164 | 48 / 16
+  314 Ah, raised pipe | 158 / 158 | 16 / 16 | 2 / 2
+
+8 CALM, and the gas of a raised pipe sinks round the house instead of rising: mean in the 124 m3 of air within 1 m of walls and roof, ppm, filter 0 / 90 / 99 %
+  one 100 Ah cell | 112 / 11 / 1
+  one 280 Ah cell | 313 / 31 / 3
+  one 314 Ah cell | 351 / 35 / 4
+
+9 THE ONE ASSUMED FACTOR: raised pipe in a crosswind, gas in the lee of the house so many times the average, one cell in 30 s, ppm, filter 0 / 90 / 99 %
+  100 Ah, factor 1 | 17 / 2 / 0
+  100 Ah, factor 3 | 50 / 5 / 1
+  100 Ah, factor 10 | 167 / 17 / 2
+  280 Ah, factor 1 | 47 / 5 / 0
+  280 Ah, factor 3 | 141 / 14 / 1
+  280 Ah, factor 10 | 469 / 47 / 5
+  one 280 Ah cell passes 95 ppm at factor 3 without a filter if its gas takes at least 44 s
+
+10 WIND ON THE RAISED PIPE, 1.5 m x 0.11 m, drag 1.2 (ASSUMED)
+  22 m/s | 57 N, 43 Nm at the joint
+  45 m/s | 241 N, 180 Nm at the joint

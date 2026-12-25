@@ -1043,3 +1043,11 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Decided:** no window behind the hob, hob only with the table folded away, no door assigned to a seat, tins and jars only under the power bay.
 - **Unproven:** all of it, hand sums. Fine fire simulations were skipped by the owner. Non-burning board at the hob, bay end and ceiling is not calculated. No steps at the glass door in the plan yet.
 - **Next:** a plan whose table does not stand in front of the hob; burn test; trials in the dark.
+
+## Gas from a battery in the floor (Gate 3, 2026-12-25, draft, no independent review)
+
+- **Result:** not shown to let two sleepers out. Only a pipe ending 1.5 m above the roof panels comes near, for one failing cell. Outlets under the floor, at the side, at the rear edge and flush with the roof fail.
+- **Decides:** one ASSUMED factor for crosswind; with a 9 second burst neither 100 nor 280 Ah passes (about 167 and 470 ppm against 95); slower release may. A flow simulation of eight runs is described; input files are not prepared.
+- **New:** a filter in the duct against hydrogen fluoride. One published trial with another cell chemistry; counted as margin only.
+- **Unproven:** all of it. Read by the bed fire thread, whose limits it uses; the separate review was stopped by an automatic filter. A fire engineer decides.
+- **Files:** `reports/gate-3/floor-battery-vent.md`, `floor-battery-filter.md`, `floor-battery-duct.md`, `fire-engineer-questions.md`, `fire-engineer-cost.md`, `fire-engineer-letter.md` (NOT SENT), `sim/fire/floor_vent.py`, `.txt`, `tests/test_floor_vent.py`.
