@@ -21,7 +21,7 @@ Script and numbers: `sim/loading/` (`plan.yaml`, `loading.py`, `results.txt`). O
 | Six closed boxes, 9 mm plywood | 31.5 | ASSUMED |
 | Table 11, two seats 10 | 21 | ASSUMED, interior list |
 | Drinking water: 12 in the cab, 8 in the bed | 20 | CALCULATED; the 12 by SAF-43 |
-| **Window ladders:** two for the bed 23.1, one short one for the bath 7.3 | 30.4 | CALCULATED in the ladder design (DEC-050, branch `gate2/escape-times`), partly ASSUMED. The dealer read sells this ladder to fire departments only; the fallback is 2.7 kg heavier each |
+| **Window ladders:** two for the bed 23.1, one short one for the bath 7.3 | 30.4 | CALCULATED in the ladder design (branch `gate2/escape-times`), partly ASSUMED. The dealer read sells this ladder to fire departments only; the fallback is 2.7 kg heavier each |
 | **Four chocks** | 16.4 | SOURCED: [9 lb each](https://www.webstaurantstore.com/wheel-chock-8x8x12-9lb/829WC689B.html), shipping weight |
 | **Neck prop** | 10.9 | SOURCED: [Ultra-Fab tripod, 24 lb](https://www.etrailer.com/p-UF19-950400.html) |
 | Empty diesel cans, ground panel anchors | 8 + 8 | ASSUMED, DEC-028 |
