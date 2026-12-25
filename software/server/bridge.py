@@ -46,9 +46,14 @@ def news(old, new):
     return out
 
 
+def awake():
+    """Seconds since the start, sleep included. Windows, where only the tests run, has no such clock by that name."""
+    return time.clock_gettime(time.CLOCK_BOOTTIME) if hasattr(time, "CLOCK_BOOTTIME") else time.monotonic()
+
+
 class Bridge:
     """All the thinking, without cable, broker or clock. `publish(topic, text)` and `write(bytes)` are given from outside."""
-    def __init__(self, publish, write, box=None, folder=None, up=lambda: time.clock_gettime(getattr(time, "CLOCK_BOOTTIME", time.CLOCK_MONOTONIC))):
+    def __init__(self, publish, write, box=None, folder=None, up=awake):
         self.last_mode = self.up_heard = None; self.up, self.said, self.gusts, self.limits = up, W.Said(), {}, limits.load()      # `up` only counts upwards: no wrong or set clock makes an old answer young
         self.publish, self.write, self.box, self.dir = publish, write, M.Outbox(box), folder; self.last_put = {}; self.v = {}; self.heard = None; self.told = {}; self.last_all = -1e9; self.lines = link.Lines(link.FROM_HOUSE); self.blind = self.started = None; self.backup_days = None; self.sent = {}; self.alive = None; self.full = False; self.prev = -1e9
     def save(self, name, obj):

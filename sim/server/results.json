@@ -7,7 +7,7 @@
   "network/gate.py": "fd0104bb9d72bf23",
   "network/messages.py": "aab7fd99ed7d976d",
   "server/backup.py": "0101efd05979e782",
-  "server/bridge.py": "f01f07279c26e999",
+  "server/bridge.py": "70321a6274e9cd77",
   "server/ha/blind.js": "ec8001a26454ce95",
   "server/ha/configuration.yaml": "fdab5da715c73d19",
   "server/ha/http.json": "7d32ed3746f0aa0a",
@@ -41,11 +41,11 @@
  "seen": {
   "first start, seconds": [
    true,
-   2.6
+   10.9
   ],
   "all signals reach the screens, seconds": [
    true,
-   8.1
+   1.5
   ],
   "two residents with accounts of their own, no rights over the server": [
    true,
@@ -77,7 +77,7 @@
   ],
   "smoke: red line with the card, seconds": [
    true,
-   1.0
+   1.5
   ],
   "the card opens without internet": [
    true,
@@ -97,7 +97,7 @@
   ],
   "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
    true,
-   20.5
+   14.5
   ],
   "they arrive, danger included": [
    true,
@@ -107,7 +107,7 @@
     "**SMOKE. Everyone out now** Follow the card. Go back in only",
     "ALARM in the house: smoke, gas or carbon monoxide. Do not go",
     "Leak found. Water is shut off. 2 times.",
-    "Mode changed. It began 2 min ago; the message was held up."
+    "Mode changed."
    ]
   ],
   "all over: red is gone, seconds": [
@@ -124,7 +124,7 @@
   ],
   "all settled, ticked and typed in: no reason found, seconds": [
    true,
-   0.5
+   1.0
   ],
   "52 typed on a screen in \u00b0F stays 52 there and is 11.1 \u00b0C for the rules": [
    true,
@@ -155,7 +155,7 @@
     [
      "Gusts up to 12 mph (5.4 m/s), typed in, just now",
      "Gusts up to 7 mph (3.1 m/s), from the weather service, just now",
-     "Strongest wind on the roof in the 2 minutes watched: 5 mph (2.2 m/s)",
+     "Strongest wind on the roof in the 1 minutes watched: 5 mph (2.2 m/s)",
      "Low of 11.1 \u00b0C (52 \u00b0F), typed in, just now",
      "Low of -20 \u00b0C (-4 \u00b0F), from the weather service, just now",
      "Outside now: 12 \u00b0C (53.6 \u00b0F)"
@@ -164,7 +164,7 @@
   ],
   "Forget all answers: every box empty, seconds": [
    true,
-   1.5
+   0.5
   ],
   "with hours of five seconds: no reason found": [
    true,
@@ -172,7 +172,7 @@
   ],
   "and twelve such hours later the forecast is too old and the boxes go out, seconds": [
    true,
-   39.5
+   39.9
   ],
   "all of that said nothing to the house: words the gateway let through": [
    true,
@@ -195,11 +195,11 @@
   ],
   "the roof measures 31 mph, the forecast says 12: No, seconds": [
    true,
-   0.5
+   1.0
   ],
   "arrived: the answers for the trip are gone, seconds": [
    true,
-   1.0
+   1.5
   ],
   "and it did the same as its twin all the time, steps that differ": [
    true,
@@ -223,15 +223,15 @@
   ],
   "server back: uncovered, seconds": [
    true,
-   "2.9"
+   "2.8"
   ],
   "bridge hangs 45 s: the gateway never waits, longest write ms": [
    true,
-   0.24
+   0.21
   ],
   "what the wire could not hold is thrown away, reports": [
    true,
-   164
+   163
   ],
   "the screens say unknown, not the last value": [
    true,
@@ -252,7 +252,7 @@
   "killed 12 times at random moments: always back, slowest s": [
    true,
    [
-    18.9,
+    17.4,
     "ha"
    ]
   ],
@@ -262,7 +262,7 @@
   ],
   "backup while running, tried at once": [
    true,
-   "backup: 77 files, tried, 2.0 MB"
+   "backup: 78 files, tried, 1.9 MB"
   ],
   "one changed bit is noticed": [
    true,
@@ -270,13 +270,13 @@
   ],
   "restored: old password works, screens right again, seconds": [
    true,
-   14.2
+   15.2
   ],
   "restored: history is there, rows before and after": [
    true,
    [
-    2937,
-    3039
+    2804,
+    2906
    ]
   ],
   "nothing installed that calls a company outside": [
@@ -288,7 +288,7 @@
   ],
   "house with a dying server and its twin without one: steps that differ": [
    true,
-   "0 of 2117"
+   "0 of 1528"
   ]
  }
 }

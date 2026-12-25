@@ -37,14 +37,14 @@ Limit set before the run: no answer but "No" in any bad case, and not one step i
 | Try | Result |
 | --- | --- |
 | As delivered, every box ticked and a good forecast | No: anchors, ladders and legs do not exist yet |
-| The same with the unsettled points taken out for the test | no reason found, after 0.5 s; for towing 1.0 s |
+| The same with the unsettled points taken out for the test | no reason found, after 1.0 s; for towing 1.0 s |
 | Forecast of 68 °F while it is 54 °F outside | No: the forecast is wrong |
-| Forecast of 12 mph, the roof measures 31 mph | No, after 0.5 s |
+| Forecast of 12 mph, the roof measures 31 mph | No, after 1.0 s |
 | Weather service with a forecast from two days ago | not taken |
 | Weather service, fresh, -20 °C and 10 km/h, screens in °F and mph | No, with the right numbers |
 | Forecast and ticks left alone for 8 hours (run fast) | No, the boxes go out by themselves |
 | Server restarted; trip over | every answer forgotten |
-| **Words that reached the house from the sleep page; steps in which the house differed from its twin** | **0; 0 of 2,117** |
+| **Words that reached the house from the sleep page; steps in which the house differed from its twin** | **0; 0 of 1,528** |
 
 For the test the server's ten minutes of watching the wind were cut to none; they are tried in the test file.
 
