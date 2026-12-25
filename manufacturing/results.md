@@ -8,8 +8,8 @@ Made by `python manufacturing/plan.py` from `plan.yaml` and `cost.yaml`. Do not 
 | --- | --- |
 | Builders' own hours | 2,403 (1,329 to 4,233) |
 | Of these, hours of a third and fourth person, likely | 142 on about 15 days |
-| Paid professionals' hours | 657 (345 to 1,234) |
-| Calendar, two builders, five days a week, months | 19.1 (14.2 to 28.3) |
+| Paid professionals' hours | 661 (347 to 1,242) |
+| Calendar, two builders, five days a week, months | 19.2 (14.2 to 28.4) |
 
 | Module, builders' own hours | Likely (low to high) |
 | --- | --- |
@@ -28,15 +28,15 @@ Each amount is the average over the draws near the middle total, so the columns 
 | chassis | $31,500 | $31,600 |
 | tools and jigs | $14,300 | $14,300 |
 | tests, inspections and engineers' reviews | $36,100 | $36,200 |
-| licensed trades | $64,000 | $64,300 |
-| hall rent | $48,400 | $48,600 |
+| licensed trades | $64,500 | $64,800 |
+| hall rent | $48,600 | $48,800 |
 | shipping and tax | $25,600 | $25,700 |
 | reserve for forgotten things | $38,500 | $38,500 |
 | building work without a licence | $0 | $160,300 |
-| **total, middle and range** | $439,100 ($330,200 to $578,100) | $600,500 ($435,200 to $815,400) |
-| two owners with a hall of their own | $390,900 ($291,900 to $516,500) |  |
+| **total, middle and range** | $439,900 ($330,700 to $579,100) | $601,200 ($435,700 to $816,400) |
+| two owners with a hall of their own | $391,400 ($292,200 to $517,200) |  |
 
-Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): Things forgotten so far $44,500; Paid: electrician $33,800; Paid: trailer engineer $29,500; Hall rent $29,200; Shipping and tax $23,600.
+Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): Things forgotten so far $44,500; Paid: electrician $34,300; Paid: trailer engineer $29,500; Hall rent $29,400; Shipping and tax $23,600.
 
 ## Cost, US dollars
 
@@ -46,9 +46,9 @@ Middle value, and the range that holds 8 of 10 draws.
 | --- | --- |
 | parts | $233,500 ($190,300 to $283,600) |
 | shipping, tax, forgotten things | $63,700 ($37,300 to $101,100) |
-| paid professionals | $92,900 ($60,300 to $137,100) |
-| workshop rent | $48,000 ($35,200 to $64,400) |
-| **All bills** | $439,100 ($330,200 to $578,100) |
+| paid professionals | $93,400 ($60,600 to $137,900) |
+| workshop rent | $48,200 ($35,300 to $64,700) |
+| **All bills** | $439,900 ($330,700 to $579,100) |
 | builders' own hours, if they were paid | $159,000 ($95,900 to $249,500) |
 
 | One module alone, parts with shipping and forgotten things | |
@@ -172,10 +172,11 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | K5 | record | Server and internet unplugged | Nothing essential changes. The 30-day test follows | SYS-008 |
 | R1 | hold | Weight, middle, and axle place | The two readings agree within 0.5%, which leaves the hitch load about 15 to 30 kg unsure. Total with axles, garden water and cargo 5,670 kg or less, with 3% to spare. The trailer engineer signs the axle place | SYS-001, chassis.md |
 | R2 | hold | Axles square to the hitch, bolts, wheel nuts | Left and right distance from hitch to axle within 3 mm (ASSUMED). Torque marked by a second person. Anti-lock ring and sensor on every wheel. Every wheel holds the engineer's torque for 15 minutes after the breakaway pull | DEC-018, SAF-04 |
-| R3 | hold | Hanger bolts before the tray hides them | Every paint mark photographed. Tray bolts at torque | chassis.md, what others must know, point 5 |
+| R3 | hold | Hanger bolts before the frame hides them | Every paint mark photographed. Frame bolts at torque | chassis.md, what others must know, point 5 |
 | R4 | hold | Chocks, level, legs, jacks, neck prop, second latch, chains | Chocks in before the first stand is lowered. Never more than 1 degree out of level (ASSUMED). Rated 2.0 times the worst calculated load, full tanks and four guests, not what the scale read in step R1. Open until reviewed: front legs 52 kN (11,700 lb) each, rear jacks 20 kN each, tyres carry 54% or more | SAF-16, SAF-32 |
 | R9 | hold | Moving list, then level, chocks and legs | Every line signed before the wheels turn. Afterwards as in step R4 | SAF-16, SAF-27, SAF-28, SAF-32 |
 | R10 | hold | Every anchor and strap | 14 kN along the strap for a minute (the scale shows 11.3 to 12.7), head moves 50 mm at most; open until the shell study is reviewed. Every strap opens by hand, with two actions, without whipping | SAF-17, SAF-40, reports/gate-4/faster-anchors.md |
+| R11 | hold | Voltage frame to stake with post, sun and battery on, one after the other | 12 V direct or less and 5 V alternating or less, each time; the 30 mA sensor trips on its test button. Limits are electrical's judgement, read by its reviewer | HZ-59, SAF-17, reports/gate-4/faster-anchors.md |
 | R5 | witness | Lamps and rear bar | All lamps of FMVSS 108. Lower edge of the bar 560 mm or less above the road | LEG-03, SAF-07 |
 | R6 | hold | Test list | Every rule of `interfaces/safety-coverage.md` has a passed test on real parts. Today 29 of 51 have not even a written one | interfaces/test-plan.md, SAF-41 |
 | R7 | hold | Scale ticket | 12,500 lb or less with the scale's error. Hitch share inside the limits the sway study sets. No tyre, axle or truck rating passed | SYS-001, SAF-05, SAF-38, LEG-01 |
@@ -229,7 +230,7 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | C1 | Air ducts, exchanger, hood and fans | S10 | 1 | 2 | 53 | 2 | Technician with EPA 608 certificate |
 | C2 | Set and connect the climate units | C1, E3 | 2 | 3 | 8 | 20 | Technician with EPA 608 certificate, Licensed electrician |
 | C5 | Let the refrigerant in | C2, K2, G5 | 2 | 3 | 3 | 4 | Technician with EPA 608 certificate |
-| C4 | Measure the air | C2, E6, I3, K4, I4, R4, R10 | 1 | 2 | 18 | 0 | no |
+| C4 | Measure the air | C2, E6, I3, K4, I4, R4, R11 | 1 | 2 | 18 | 0 | no |
 | I1 | Close linings and lay the floor covering | W4, E1, C1, K2, K3 | 2 | 2 | 90 | 4 | State or label inspector |
 | I2 | Kitchen and storage | I1 | 2 | 2 | 110 | 0 | no |
 | I3 | Bed, guards, rails and ladders | I1 | 2 | 2 | 55 | 0 | no |
@@ -254,9 +255,10 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | R3 | Fix the frame of the battery units | R2, E2 | 2 | 2 | 18 | 0 | no |
 | R4 | Hitch, legs, jacks and chains | R2, R3 | 2 | 2 | 26 | 4 | Licensed engineer for trailers |
 | R9 | Move the house out of the hall and set it up again | R4, R5 | 2 | 2 | 16 | 3 | Licensed engineer for trailers |
-| R10 | Set and pull-test the ground anchors | R9 | 2 | 2 | 16 | 4 | Licensed structural engineer |
+| R10 | Set and pull-test the ground anchors | R9, E9, E10 | 2 | 2 | 16 | 4 | Licensed structural engineer |
+| R11 | First switching on with ground straps on | R10, I4 | 2 | 3 | 0 | 4 | Licensed electrician |
 | R5 | Lights, tape, rear guard and labels | R2 | 1 | 2 | 26 | 0 | no |
-| R6 | Try every protection and every mode | C4, E7, E9, K5, D4, W7, I4, R4, R5, R10 | 2 | 3 | 90 | 20 | Licensed electrician, Licensed plumber |
+| R6 | Try every protection and every mode | C4, E9, K5, D4, W7, I4, R4, R5, R11 | 2 | 3 | 90 | 20 | Licensed electrician, Licensed plumber |
 | R7 | Certified scale | R4, R5, R6, G6 | 2 | 1 | 10 | 0 | no |
 | R8 | Papers, and the first tow | R7 | 2 | 3 | 30 | 16 | Licensed engineer for trailers, State or label inspector |
 

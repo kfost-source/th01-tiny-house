@@ -50,7 +50,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 2. Try the warmer with its thermostat bridged.
 3. Weigh the frame and, apart from it, the units.
 
->i **Open: product, place, frame, shield.** The owner decided on 2026-12-25: about 27 kWh of lithium in two wall units. No maker read allows a towed house, and no place is shown that lets everybody out. **Do not order or build before the maker allows it in writing and the drawing is released.**
+>i **Open: product, place, frame, shield.** The owner decided on 2026-12-25: about 27 kWh of lithium; later that day: low in the floor and sealed, as in an electric car. **This step still shows two wall units until that design has figures.** No maker read allows a towed house, and no place is shown that lets everybody out. **Do not order or build before the maker allows it in writing and the drawing is released.**
 
 **Hold point:** Frost lock and warmer. **Limit:** No charging below 3 °C or from 44 °C on, with any one part stuck and no computer. Voltage peak 3 V or more below the lowest rating. The design does not pass all of this yet. (Source: SAF-02, reports/gate-3/charge-faults.md)
 
@@ -71,7 +71,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 
 1. Mount inverters, fuses, breakers, transfer switches and controllers as drawn, with the makers' clearances.
 2. Tighten every lug to the maker's torque and mark it.
-3. Fit the outside hatch, vent, smoke sensor and red switch, **and the main switch where it can be reached from inside.** Beside it the fixed meter between frame and ground stake, with its test button (not drawn yet).
+3. Fit the outside hatch, vent, smoke sensor and red switch, **and the main switch inside, at least 1.25 m from the threshold,** so that nobody reaches it from the grass. The fixed meter between frame and ground stake shows inside and outside and has a test button. The entry step is insulated from the ground (none of this is drawn yet).
 
 **Hold point:** Torque marks, clearances, one-line diagram as built. **Limit:** All marked by a second person. The electrician signs the diagram. (Source: DEC-024)
 
@@ -174,7 +174,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 * [Outlet and ground-fault tester]{Qty: 1, Cat: tool}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 
-1. Test the outlet with the post tester before the lead goes in. If ground straps are already on, nobody outside touches house or truck while anything is on.
+1. Test the outlet with the post tester before the lead goes in. **No ground strap is on in this step.**
 2. Plug in through the miswiring guard, once for each half. Watch the earth link of each inverter open.
 3. Plan the wrong posts with the electrician: live and neutral swapped, no earth, low voltage. Try them only on a bench supply with limited current.
 4. Press the red switch with shore power on.
@@ -195,7 +195,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 
-1. The house stands outdoors since step R9, in full sun. If ground straps are already on, nobody outside touches house or truck while anything is on. **The clamp against voltage peaks must have passed on the bench in step E2.**
+1. The house stands outdoors since step R9, in full sun. **No ground strap is on in this step.** **The clamp against voltage peaks must have passed on the bench in step E2.**
 2. Close one string at a time, one half at a time.
 3. Put the frost sensors in ice water and watch the charge current for ten minutes.
 4. Press the red switch and read the voltages before it and 30 s after it.
@@ -216,7 +216,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 * [Common hand tools]{Qty: 1, Cat: tool}
 
-1. **On hold: for now these panels may not be connected on any ground.** Fit the locked inlet box, whose cover opens the switch.
+1. **On hold: these panels may not be connected on any ground for now.** The inlet stays locked and the house goes on without them; if they are ever allowed, step R6 is repeated for them. Fit the locked inlet box, whose cover opens the switch.
 2. Make the leads and put the warning on both ends.
 3. Practise: switch off, then plug. Pack and strap the stack for the road.
 

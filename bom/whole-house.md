@@ -2,7 +2,7 @@
 
 Made by `python bom/whole_house.py` from `parts.csv` and `whole-house.yaml`. The same table for a spreadsheet: `whole-house.csv`.
 
-**157 lines: 10 chosen, 79 candidates, 45 without a product, 23 ruled out.** Nothing is bought, nobody was asked for a quote, and every choice is provisional. 26 products have no price and 33 no weight.
+**158 lines: 10 chosen, 79 candidates, 46 without a product, 23 ruled out.** Nothing is bought, nobody was asked for a quote, and every choice is provisional. 26 products have no price and 33 no weight.
 
 Read on 2026-12-25 from the merged reports and all open branches. It holds what is bought as a product, and gaps where a bought part has no product. It does not hold the frame, body, tanks' shapes and other things made for this house: their material is in `manufacturing/cost.yaml`. Links and prices were not all read again.
 
@@ -52,6 +52,7 @@ Products found since then, for the owner to judge: [candidates.md](candidates.md
 | S-22 | small relays: watchdogs, voltage and 5% charge, heater against hood, room unit's smoke stop | 1 | P-20, P-30, P-51, P-63, P-65 |  | Controls |
 | F-14 | bed door that shuts at every smoke alarm | 1 | Door, seals, holder with its own battery |  | Fire and way out |
 | B-11 | triple glass for the two bed windows, bath window and rear glass door, in our own frames | 4 | Frames are made here: 28, 28, 24 and 45 kg. No glass maker named for the panes. All windows and doors about $10,600, rough. Reserve for the rear door: Cascadia Universal |  | Sun screens, windows and doors |
+| B-13 | air flap for the hood, hole 500 x 200 mm | 1 | About 3 kg, ASSUMED. Place to be settled |  | Sun screens, windows and doors |
 | B-12 | skylight pane | 1 | Toughened vacuum glass with a laminated pane; Fineo and LandVac read as examples only |  | Shell |
 | B-02 | front door, 818 x 1,986 mm clear | 1 | Made here: flat 60 mm foam leaf, 31 kg, with a bought push bar that is not named |  | Sun screens, windows and doors |
 | B-03 | latches and push bar of the rear glass door | 1 | Three car-type latches in two stages, not named here |  | Sun screens, windows and doors |
@@ -327,6 +328,7 @@ The settled rows add up to +12 kg (CALCULATED). **This is not a change to the ho
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | B-01 | garden window, fixed | [Alpen Zenith ZR-6, thin triple glass, laminated inside](https://www.thinkalpen.com/zenith-residential-windows), made to size | 1 | 80 ASSUMED | 247 | not found | chosen | Sun screens, windows and doors | The kitchen window, 16 kg and 0.50 m², is out: it stood right behind the hob. 247 counts all windows and the skylight (gate2/windows-door, DEC-049) |
 | B-11 | triple glass for the two bed windows, bath window and rear glass door, in our own frames | none | 4 |  |  |  | no product found | Sun screens, windows and doors | Frames are made here: 28, 28, 24 and 45 kg. No glass maker named for the panes. All windows and doors about $10,600, rough. Reserve for the rear door: Cascadia Universal (gate2/windows-door, DEC-049) |
+| B-13 | air flap for the hood, hole 500 x 200 mm | none | 1 |  |  |  | no product found | Sun screens, windows and doors | About 3 kg, ASSUMED. Place to be settled (gate2/wind-on-glass, sim/windows/version-3.csv) |
 | B-12 | skylight pane | none | 1 |  |  |  | no product found | Shell | Toughened vacuum glass with a laminated pane; Fineo and LandVac read as examples only (gate2/outside-parts, DEC-048) |
 | B-02 | front door, 818 x 1,986 mm clear | none | 1 |  | 28 |  | no product found | Sun screens, windows and doors | Made here: flat 60 mm foam leaf, 31 kg, with a bought push bar that is not named (gate2/windows-door, DEC-049) |
 | B-03 | latches and push bar of the rear glass door | none | 1 |  |  |  | no product found | Sun screens, windows and doors | Three car-type latches in two stages, not named here (gate2/windows-door, DEC-049) |

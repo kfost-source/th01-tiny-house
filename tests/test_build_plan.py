@@ -117,3 +117,12 @@ def test_front_legs_stand_before_the_raised_floor():
 def test_gas_and_sun_come_last():
     N = plan.STEPS; assert {"K2", "G5"} <= set(N["C5"]["needs"]) and "R9" in N["E10"]["needs"] and N["E7"]["needs"] == ["E10"]
     assert N["W1"]["check"]["kind"] == "hold" and "frontlegs" in N["S11"]["parts"] and "60 upright slots" in " ".join(N["C2"]["do"])
+
+def test_order_sheets_say_do_not_send():
+    d = ROOT / "manufacturing/order-sheets"; F = sorted(d.glob("[01]*.md")); assert len(F) == 10
+    for f in F + [d / "README.md"]:
+        t = f.read_text(encoding="utf-8"); assert "**DO NOT SEND." in t[:400], f.name
+        for x in re.findall(r"\]\(([^)#]+)\)", t): assert x.startswith("http") or (f.parent / x).exists(), (f.name, x)
+    for f in F:
+        t = f.read_text(encoding="utf-8")
+        for h in ("**Not before:**", "## Sizes and loads", "## Still open", "## Papers to ask for", "## When it arrives"): assert h in t, (f.name, h)
