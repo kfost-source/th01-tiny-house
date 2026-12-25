@@ -72,7 +72,28 @@ In the newest floor plan (7.4 m body, first version) three shelves of 1.0 x 0.54
 | Dosing machine | Off, outlets off, acid locked away (food study, `reports/gate-3/chemicals-on-the-road.md`, still on its own branch) |
 | Alarm in the cab | One flow switch for each loop and one level mark for each tank. Alarm when two pulses in a row bring no flow, or the water does not come back. **A stopped pump is the real danger, not the 25 L** |
 
-If a pump stops: leaf crops on wet mats last about a day in the dark and 8 hours in full light; in a bare channel under 2. Vines about half a day, root trays about a day (CALCULATED or ASSUMED).
+### If the pumps stop
+
+**One hour without pumps harms nothing that stands on a wet mat or in clay.** All water then runs back into the tanks, where 25 L have room. How long roots stay wet by day (CALCULATED from ASSUMED mats; nobody tried it):
+
+| | Normal warmth, 25 °C | Hot garden, 35 °C (drinking about twice as much, ASSUMED) |
+| --- | --- | --- |
+| Leaves on wet mats | about 24 hours | about 12 |
+| Vines in the gutter with a mat | about 12 | about 6 |
+| Vines without a mat, sweet potatoes on film | about 6 | **about 3** |
+| Potatoes in clay | days | days |
+
+**The heat is worse than the dry hour.** A closed garden in the sun can pass 35 °C, and then leaves wilt even on wet mats. Nobody has yet shown how it is cooled on the road.
+
+**What the driver sees:** one amber lamp, "garden pump", and one short tone. No red, no siren: it is never a reason to stop on the shoulder.
+
+**What the driver does:**
+
+1. Drive on to the next proper stop, **within 2 hours, within 1 hour if the garden is hotter than 30 °C.**
+2. Engine off, house level enough to walk in. Look for water on the floor first. If there is some: pump switch off, wipe, leave the pumps off.
+3. Garden pump switch off and on once. Flow comes back: wait for two pulses, go on.
+4. No flow: take a cup and pour water from each tank over its own plants, 1 L for the sun wall, 1 L for the high shelves, half a litre for the root trays. Three minutes. **Repeat every 2 hours and drive on.**
+5. No fix by evening: feed by hand as on arrival, lamps off.
 
 ## The days around a move
 

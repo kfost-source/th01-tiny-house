@@ -14,9 +14,9 @@ for i in range(3): box(1628 + 643 * i, 1628 + 643 * i + 640, 543, 603, P)
 for i, n in enumerate(("leaves", "roots", "roots")): text(1948 + 643 * i, 612, n, 11)
 box(1628, 3552, 700, 790, "#c9d9bf", V); text(2590, 730, "gutter for the vines, on the wall", 11)
 for i in range(9): o.append(f'<path d="M{x(1700 + 222 * i):.0f} {y(790):.0f} L{x(1700 + 222 * i):.0f} {y(2400):.0f}" stroke="{V}" stroke-width="2" stroke-dasharray="2 4"/>')
-for z in (1350, 1850): box(1625, 3555, z, z + 25, A); box(1750, 2450, z - 30, z, L); box(2730, 3430, z - 30, z, L)
+for z in (1350, 1850): box(1625, 3555, z, z + 25, A); [box(1660 + 630 * k, 2220 + 630 * k, z - 30, z, L) for k in range(3)]
 for a in (3613, 4588): box(a, a + 25, 1300, 2440, A)
-for z in (1445, 1775, 2105): box(3638, 4588, z, z + 35, P); box(3638, 3688, z - 30, z + 35, "#7ec0c9"); box(4538, 4588, z - 30, z + 35, "#7ec0c9"); box(3800, 4430, z + 285, z + 305, L); text(4113, z + 60, "leaves", 11)
+for z in (1505, 1815, 2125): box(3638, 4588, z, z + 35, P); box(3638, 3688, z - 30, z + 35, "#7ec0c9"); box(4538, 4588, z - 30, z + 35, "#7ec0c9"); box(3800, 4430, z + 255, z + 275, L); text(4113, z + 60, "leaves", 11)
 lx = X0 + 40
 for i, (c, n) in enumerate(((A, "aluminium tube"), (P, "folded pan with liner"), ("#7ec0c9", "gutter at both ends"), (L, "lamps"), ("#c9d9bf", "vines"))): box(lx + 640 * i, lx + 640 * i + 60, -150, -90, c); text(lx + 640 * i + 80, -145, n, 12, "start")
 text(X0, 2475, "Garden rack seen from the walkway. The three low shelves stand opposite and are not shown.", 13, "start")

@@ -17,11 +17,11 @@ trays,Tie net and strings,1,0.3,0.3,15,ASSUMED,any plastic trellis net
 high,"End frame: 2 uprights, 4 rungs",2,3.21,6.42,64.17,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
 high,Gutter with two 25 mm outlets and strainers,6,0.25,1.5,18,ASSUMED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010"
 low,"End frame: 2 uprights, 4 rungs",2,3.43,6.86,68.64,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
-lamps,"Lamp bar, 100 W, or two of 50 W",8,1.1,8.8,205,SOURCED,"Photontek 100 W, trimleaf.com (bom/parts.csv G-01). 1,148 mm long: does not fit a 1,000 mm shelf, a shorter bar of the same weight per watt is ASSUMED"
-lamps,"Clips, cables, drivers",1,3.0,3.0,80,ASSUMED,
+lamps,"Lamp, 0.6 m, 27 W, 48 V side: LED strip in a sealed aluminium channel",28,0.45,12.6,30,ASSUMED,"strip Bridgelux EB Gen 3, 560 mm, 19.2 V, 1.4 A, digikey.co.uk 13181791, GBP 9.54, SOURCED; channel, cover, sealing ASSUMED"
+lamps,"Clips, cables, current drivers",1,3.0,3.0,200,ASSUMED,
 fixing,"Joint: corner plates, 3 mm, two bolts, sleeves",56,0.08,4.48,5,ASSUMED,"5052 plate, M6 A4-70"
-fixing,"Clip that holds a pan down, two bolts",36,0.04,1.44,3,ASSUMED,bent 5052 strip
+fixing,"Clip that holds a pan down, two bolts",36,0.04,1.44,3,ASSUMED,"5052 plate 4 mm, 60 mm wide, bent"
 fixing,Wall and floor insert with 100 x 100 x 2 mm plate behind the skin,40,0.09,3.6,9,ASSUMED,potted M6 insert; to be chosen with the shell study
 fixing,Bonding strap,5,0.08,0.4,6,ASSUMED,"SAF-09, 0.1 ohm"
 mushrooms,"First mushroom box, as listed",1,15.5,15.5,0,ASSUMED,not designed here
-spare,Not listed: 12%,1,11.22,11.22,0,ASSUMED,
+spare,Not listed: 12%,1,11.67,11.67,0,ASSUMED,

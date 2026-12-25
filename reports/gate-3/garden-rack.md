@@ -2,7 +2,7 @@
 
 2026-12-25. Paper design by hand sums; no CAD, no FEM, nothing built or bought. `python garden/rack.py` gives every number, [garden/rack_parts.csv](../../garden/rack_parts.csv) is the parts list.
 
-**Result: about 120 kg instead of the 155 kg in the weight list, 35 kg (77 lb) less.** Please count on 30: the range is 108 to 142 kg. Weights of tube and sheet are SOURCED; clips, gutters, inserts and "not listed" are ASSUMED. The goal of 135 kg is met at the likely value, not at the top of the range. Price about 4,700 USD, 1,640 of it lamps.
+**Result: about 124 kg instead of the 155 kg in the weight list, 31 kg (68 lb) less.** The range is 110 to 145 kg. Weights of tube and sheet are SOURCED; lamps, clips, gutters, inserts and "not listed" are ASSUMED. The goal of 135 kg is met at the likely value, not at the top of the range. Price about 4,000 USD, 1,040 of it lamps.
 
 This is the second version. A separate review of the first found posts standing in the trays, wall forces too low and rims that could buckle; the corrections below have not been reviewed again.
 
@@ -15,10 +15,10 @@ This is the second version. A separate review of the first found posts standing 
 | Root trays with vines above | 90 | Trays, rails, end frames, lamp rails, vine gutter | 36.7 |
 | High shelves | 30 | Three shelves with gutters | 19.6 |
 | Low shelves | 20 | Three shelves, watered by hand | 15.4 |
-| Lamps, fixings | in the above | Eight bars of 100 W, clips; joints, inserts, bonding | 21.7 |
+| Lamps, fixings | in the above | 28 lamps of 27 W, clips; joints, inserts, bonding | 25.5 |
 | First mushroom box | 15.5 | Unchanged, not designed here | 15.5 |
-| Not listed | 0 | 12% | 11.2 |
-| **Together** | **155.5** | | **120 kg** |
+| Not listed | 0 | 12% | 11.7 |
+| **Together** | **155.5** | | **124 kg** |
 
 **Not in either number, and still in the weight list on their own:** wet clay and roots 35 kg, other wet mats 10, plants 15, water in channels 8, the garden's glass front 30 (taken to include the front of the high shelves), tanks 25, return pipes, third mushroom box 10. **The rack must not carry the glass front;** nobody has drawn how that is held.
 
@@ -36,11 +36,12 @@ This is the second version. A separate review of the first found posts standing 
 - **Liner:** food-contact HDPE, 1.6 mm. **The plant food water is meant never to touch metal, and the liner lifts out for scrubbing.** How liner, gutter and outlet join is not drawn yet. Aluminium anodised, tube ends capped. Copper in the plant food eats bare aluminium, so a scratched pan has to be looked at.
 - **Gutters:** at both ends of each high shelf and at the front and back of each tray, an outlet of 25 mm in each corner. **Water enters in the middle of a shelf and runs both ways.**
 - **Frame:** tube of 1 inch, front rail and its feet 1 1/2 inch, wall 1/8 inch.
-- **Bolts:** stainless M6 in pairs with plastic sleeves and washers, so that steel and aluminium do not eat each other. **A bonding strap on each frame,** because lamps on house voltage hang over water (SAF-09).
+- **Bolts:** stainless M6 in pairs with plastic sleeves and washers, so that steel and aluminium do not eat each other. **A bonding strap on each frame,** as SAF-09 asks.
 - **End frames** stand beside the window and are bolted to the solid wall there. They carry the ends of the front rail, both lamp rails and the vines' top rail. Nothing stands in front of the trays.
 - **Two front feet** at x = 2,165 and 3,245 mm, in front of the drinking water tank. The rail runs at 505 mm, just above the tanks. **The drinking tank, 1,110 mm long, cannot come out between them (1,042 mm):** one foot has to be unbolted.
 - **Low shelves** come off with four nuts, so that the dosing machine can roll out. Their back hangs on the wall and does not stand on the wheel cover. They stay off the nutrient loop: water cannot run back from there across the walkway. **An option, not counted:** the cabinet study's bay panel can replace one of their end frames, 3.6 kg less.
-- **The far drain of the high shelves** crosses 15 mm above the dosing machine. A drip there would land on the machine, so it needs a second pipe around it or another way.
+- **The far drain of the high shelves** must cross above the dosing machine; behind it and beside it there is no room. The lowest shelf now stands at 1,505 mm, so that one pipe without a joint fits in an open sleeve with 15% fall, just above the machine. The sleeve ends past the machine's edge over the floor tray, where the leak sensor feels a drip (plumbing thread's proposal). The shelves stand 310 mm apart; about 220 mm are left for plants.
+- **Lamps on 48 V, not on house voltage:** strips of 560 mm, two in a row on one current driver, sealed in an aluminium channel. They fit every shelf and match the power plan, which feeds the lamps from 48 V.
 
 **Growing area 2.8 m², about 0.2 too little.** High shelves 1.34, low shelves 1.05, one leaf tray 0.43. The plan needs 2.5 for leaves and 0.5 for shoots; the gutters and frames take the difference. That is about 6% of the leaves and shoots.
 
@@ -54,9 +55,11 @@ Loads of SAF-08: 3 g up and down, 0.8 g forward, 0.5 g sideways, 1.5 times on yi
 | End frame, with a whole foot gone | 2.6 |
 | Pan of the high shelves / of the trays, rims included | 3.3 / 3.7 |
 | Front rail as built | 4.6 |
+| Clip that holds a tray down | 2.8 |
+| Rung joints, bolts and tube wall | 6.3 |
 | All other parts | 5.5 and more |
 
-Hand sums; twist, joints between pan and frame, and loads in two directions at once are not checked.
+Hand sums; twist and loads in two directions at once are not checked. A rung joint with one of its two bolts open turns like a hinge; the other three rungs then hold the shelf's front (7.3).
 
 **The weak point is not the rack but the house wall,** a thin skin on foam. Each insert must hold, 1.5 times included and one open:
 
@@ -78,12 +81,12 @@ Nobody has shown that wall or floor hold this. **First targets for the shell stu
 
 - Years of shaking: only single hard bumps are checked. Bolts can work loose; look at them before each move.
 - Joints, holes, the way of the drains, and a section through gutter and rung.
-- **No bar lamp was found that fits a 1.0 m or 0.7 m shelf;** the chosen one is 1,148 mm long. The same weight per watt is ASSUMED.
+- **The lamps are our own build,** not a listed product: sealing, heat and safety approval are open. The strip gives about 2.8 µmol/J (our estimate from 185 lm/W), the food plan counts on 3.2. The usual driver type takes 56 V at most and the battery can go higher while charging: the electrical thread has to say.
 - Aluminium in warm wet garden air for years. The liner and the washers are the answer on paper only.
 - The floor plan is a first version. The weights are not put into `params/th01.yaml`; that is for the requirements and weight threads.
 
 ## Next
 
-CAD of the rack on Kurt's computer; pull test of an insert; choose shorter lamps; the third mushroom box and the glass front.
+CAD of the rack on Kurt's computer; pull test of an insert; a sealed lamp sample; the third mushroom box and the glass front.
 
-**Sources, read 2026-12-25:** [1 in tube](https://speedymetals.com/p-4681-1-sq-wall-sq-tube-6063-t52-aluminum.aspx), [1 1/2 in tube](https://speedymetals.com/p-4678-1-12-sq-wall-sq-tube-6063-t52-aluminum.aspx), [thin tube, weight only](https://www.metalsdepot.com/aluminum-products/aluminum-square-tube), [aluminium sheet](https://speedymetals.com/p-1938-005-5052-h32-aluminum-sheet.aspx), [HDPE sheet](https://www.usplastic.com/product/1-16-x-48-x-96-hdpe-sheet/46010), [lamp](https://trimleaf.com/products/photontek-100w-full-spectrum-supplemental-led-light-bar). The review corrected the sheet's yield strength to 159 N/mm². Yield strengths are usual handbook values, not read off a data sheet.
+**Sources, read 2026-12-25:** [1 in tube](https://speedymetals.com/p-4681-1-sq-wall-sq-tube-6063-t52-aluminum.aspx), [1 1/2 in tube](https://speedymetals.com/p-4678-1-12-sq-wall-sq-tube-6063-t52-aluminum.aspx), [thin tube, weight only](https://www.metalsdepot.com/aluminum-products/aluminum-square-tube), [aluminium sheet](https://speedymetals.com/p-1938-005-5052-h32-aluminum-sheet.aspx), [HDPE sheet](https://www.usplastic.com/product/1-16-x-48-x-96-hdpe-sheet/46010), [LED strip](https://www.digikey.co.uk/en/products/detail/bridgelux/BXEB-L0560Z-30E4000-C-D3/13181791). **Ready-made fallback for the shelves:** [AC Infinity S16](https://acinfinity.com/hydroponics-growers/ionbeam-s16-full-spectrum-led-grow-light-bars-samsung-lm301h-evo-16-inch/), four bars of 406 mm, 42 W, splash-proof, 90 USD, 1.6 kg ([weight](https://hydrobuilder.com/products/ac-infinity-ionbeam-s16-full-spectrum-led-grow-light-bars-4-bar-kit-16-inch)); one kit a shelf, about 3 kg more in all, but on house voltage. Yield strengths are usual handbook values, not read off a data sheet.
