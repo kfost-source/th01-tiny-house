@@ -42,7 +42,7 @@ def model(p):
     for i in range(3): body -= box(L, 4, 12, (0, 4 + i * 9, H - 11))
     s = R["tube"]; F = R["front"]; l0 = a + s + 60; lamps = [(l0 + (R["trays"]["length"] - 2 * s - 120 - L) * (i % 2), F - s - (i // 2 + 1) * (W + 20), z - H) for z in R["lamp_rails"] for i in range(R["lamps_on_rail"])]      # as in garden_rack.py
     for k, name in (("high", "stacked shelves"), ("low", "low shelves")):
-        q = R[k]; x0 = B[name][0]; y0 = 0 if k == "high" else B[name][3] - q["deep"]; lamps += [(x0 + (q["length"] - L) / 2, y0 + q["deep"] * f - W / 2, z + 245) for z in q["z"] for f in (1 / 3, 2 / 3)]
+        q = R[k]; x0 = B[name][0]; y0 = 0 if k == "high" else B[name][3] - q["deep"]; lamps += [(x0 + (q["length"] - L) / 2, y0 + q["deep"] * f - W / 2, z + q["lamp_up"]) for z in q["z"] for f in (1 / 3, 2 / 3)]
     g.add("LED-3401", "Plant lamp 27 W, aluminium body with cooling fins", body, lamps, "FIN-QO-DARK", kg=D["lamp"]["kg"] - .06, label="ASSUMED")
     g.add("LED-3402", "Clear strip of the plant lamp", soft(box(L - 6, W - 9, 5.8), 2, lambda e: at_z(0)(e) and e.length > 50), [(x + 3, y + 4.5, z + 6) for x, y, z in lamps], "FIN-QO-LAMPGROW", "polycarbonate"); g.add("LED-3403", "End cap of the plant lamp", box(3, W, H), [(x + d, y, z) for x, y, z in lamps for d in (0, L - 3)], "FIN-QO-PIPEDARK", "polyethylene")
 

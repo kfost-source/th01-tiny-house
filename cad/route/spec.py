@@ -16,6 +16,7 @@ STRUCTURE = yaml.safe_load((HERE / "structure.yaml").read_text(encoding="utf-8")
 FINISHES = yaml.safe_load((HERE / "finishes.yaml").read_text(encoding="utf-8"))
 NUMBER = re.compile(r"^TH01-([A-Z]{3})-([A-Z]{3})-(\d{4})-([A-Z])$")
 LEVELS = ("L1", "L2", "L3", "L4")
+NOTICE = "TH-01 tiny house, draft. CONCEPT: do not build, live in or tow. No warranty. No Onshape copy exists yet. Bought parts are our own simplified drawings, not the makers' models; product names belong to their makers. License CERN-OHL-S 2.0. Source: https://github.com/kfost-source/th01-tiny-house"      # short form of NOTICE.md, goes into every model
 CLASH = 1.0                                # mm3; less is touching faces and rounding
 WORST = ("ASSUMED", "CALCULATED", "SIMULATED", "SOURCED", "MEASURED")      # weakest first
 
@@ -126,6 +127,7 @@ def write_job(m, p, out):
                                      Supplier=q.supplier or "none", Fidelity=q.fidelity, FinishID=q.finish, Maintenance=q.maintenance, TypedCG=" ".join(f"{c:g}" for c in q.cg) if q.cg else "none")))
     job = dict(model=m.name, revision=p["meta"]["revision"], whole_house=m.whole_house, states=list(m.states), allow=[list(a) for a in m.allow], parts=parts,
                structure={s: dict(name=x["name"], assemblies={a: y["name"] for a, y in x["assemblies"].items()}) for s, x in STRUCTURE.items()})
+    job["notice"] = NOTICE
     if m.road: job["road"] = m.road
     job["id"] = hashlib.sha256(json.dumps(job, sort_keys=True).encode()).hexdigest()[:16]      # travels inside every output, so an old file is found out
     (out / "job.json").write_text(json.dumps(job, indent=1), encoding="utf-8", newline="\n"); return job

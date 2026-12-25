@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
 # Garden rack: what garden/rack.py, garden/rack_drawing.py and garden/rack_parts.csv of gate3/garden-moving-day (9c5ab31) say, in the plan's axes, mm.
-# Floor plan 5 (dfbff87c) ends trays and vines 450 mm earlier and has one high shelf; garden/rack.py and garden-rack.md of gate3/garden-safe-food (d75e38f5) give feet and depths. Three shorter trays, their steps and the high shelf's heights are chosen here: garden has not drawn them yet.
+# Floor plan 5 (dfbff87c) ends trays and vines 450 mm earlier and has one high shelf; garden/rack.py and garden-rack.md of gate3/garden-safe-food (d75e38f5) give feet and depths. Three shorter trays, their steps and the high shelf's height were chosen here and confirmed by garden on 2026-12-25; wall: the uprights' distance from the wall, clear of the glued angle at the roof.
 # x from the inside of the lower front wall to the rear, y from the sun-side wall, z from the lower floor. Places marked "chosen here" are not in that study.
 plan: gooseneck-7400
 blocks:              # last read from floor plan 5, dfbff87c; the plan file wins when it is there
@@ -12,13 +12,13 @@ tube: {big: [38.1, 3.175], small: [25.4, 3.175], thin: [25.4, 1.5875]}      # ou
 sheet: 1.27
 liner: 1.5875
 lip: 15              # turned inward: the study takes it off the growing area
-trays: {first: 28, step: 493, along: 490, deep: 738, rim: 60, ribs: 3, z: 543.1, y: 42, wall: 40, length: 1530, wall_to_front: 800, feet: [565, 1301], top: 2425}
+trays: {first: 28, step: 493, along: 490, deep: 780, rim: 60, ribs: 3, z: 543.1, y: 0, wall: 40, length: 1530, wall_to_front: 800, feet: [565, 1301], top: 2425}
 ties_z: [560, 1475, 2370]          # chosen here; the study counts three
 lamp_rails_z: [1350, 1850]
 top_rail_y: 40      # clear of the glued angle at the roof's edge; chosen here
 vine_gutter: {from: 28, length: 1474, z: 700, high: 90, deep: 150}      # 330 mm unfolded = 90 + 150 + 90
-high: {length: 997, along: 942, deep: 600, rim: 35, ribs: 3, z: [1655], posts: [1600, 1950], tie: 1920, wall_posts_end: 1950}      # the uprights on the wall end under the glued angle at the roof's edge; chosen here
-low: {length: 715, along: 660, deep: 560, rim: 35, ribs: 2, z: [215, 590, 965], posts: [175, 1335], tie: 1305}      # heights of the shelves chosen here, 375 mm apart
+high: {length: 997, along: 942, deep: 600, rim: 35, ribs: 3, z: [1655], lamp_up: 255, posts: [1600, 1950], tie: 1920, wall_posts_end: 1950}      # the uprights on the wall end under the glued angle at the roof's edge; chosen here
+low: {length: 715, along: 660, deep: 560, rim: 35, ribs: 2, z: [215, 590, 965], lamp_up: 245, posts: [175, 1335], tie: 1305}      # heights of the shelves chosen here, 375 mm apart
 ledge: [25, 3]
 lamp: {size: [560, 30, 30], kg: 0.45, label: ASSUMED, on_rail: 6}      # on_rail: on each lamp rail; two over each shelf. garden/rack.py has newer lamps, 480 mm strips and 1.2 m bars; no drawing of them yet
 hand_total: 118.5    # kg of the list without the first mushroom box, which the plan has in its own block

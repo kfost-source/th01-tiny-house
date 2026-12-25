@@ -6,6 +6,7 @@ blocks:              # new places of blocks that the plan has
   "tail lamp, sun side": {boxes: [[5007, 5193, -60, 90, -285, -185]], why: "stands behind the moved bar; chosen here"}
   "tail lamp, door side": {boxes: [[5007, 5193, 2056, 2206, -285, -185]], why: "as the other one"}
   strap ring 1: {boxes: [[2425, 2485, 1090, 1150, 0, 15]], why: "reports/gate-3/floor-under-garden.md of gate3/garden-safe-food: y 1,090 or more"}
+  drinking water: {boxes: [[2155, 3130, 45, 755, 175, 515]], why: "PROVISIONAL, coordinator 2026-12-25: clear of the garden's front rail; plumbing confirms"}
 openings:            # new sizes of holes that the plan has. NOT in it: 32 mm for the battery leads' holes (wiring plans d760282). At the plan's places only 33 mm would stay between them, and the drawing asks for 40; they stay 24 until their places are settled
   bed air intake: {v: [2345, 2400], why: "shell: ends at z 2,400"}
 new:                 # blocks that the plan does not have
