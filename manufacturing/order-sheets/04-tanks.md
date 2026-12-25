@@ -13,12 +13,11 @@ Seven welded plastic tanks for a towed house, with walls inside, sockets, inspec
 
 | | Value | How firm |
 | --- | --- | --- |
-| Drinking water | 165 L, inside the house at x 2,170 to 3,115, y 60 to 740 mm: outside 945 x 680, two upright walls inside. Its tray has sides of 350 mm | Floor plan 5 |
-| Under the stairs | 28.7 L on two posts, drain at x 440 | Floor plan 5 |
+| Drinking water | 165 L, inside the house at x 2,170 to 3,115, y 60 to 740 mm: outside 945 x 680, two upright ribs inside the front wall (about 40 mm, open at the floor), a hollow for the valves at x 3,005 to 3,115, y 400 to 730, 120 high. Its tray has sides of 350 mm | Floor plan 5 |
+| Caught rain and condensate, under the stairs | 28.7 L on two posts, drain at x 440 | Floor plan 5 |
 | Garden, **three parts, not joined below water** | the two drawn in plan 3 were 116 L, 360 x 790 x 490 mm, and 40 L, 192 x 545 x 490 mm; the third is not measured here | Take the sizes from the drawing of floor plan 5 |
-| Front dirty tank | 640 x 1,380 x 230 mm. **Two** full welded walls make three chambers of about 530, 355 and 430 mm: toilet in the middle (33 L to its stop), shower on both sides (89 L), joined by two welded 40 mm tubes. A vent and a dump valve for each side | Plumbing study |
+| Front dirty tank | 640 x 1,380 x 230 mm. **Four inner walls;** which chambers they make for toilet and shower is to be drawn again. A vent and a dump valve for each side | Plumbing study, **open** |
 | Rear dirty tank | 660 x 1,258 x 150 mm (x 3,775 to 4,435, y 465 to 1,723), 63 L to its stop. **Four inner walls** in each dirty tank; how they part it is to be drawn again | Plumbing study |
-| Caught rain and condensate | 25 L, 480 x 490 x 170 mm | Plan 3, drawn |
 | Full weight | filled to the stop: front 139 kg, rear 75, drinking about 180 (ASSUMED: 165 L and 15 kg), garden 180. **If the stop fails and they fill to the brim: front about 217, rear about 136** (outside boxes of 203 and 124 L, less for the plastic) | CALCULATED. The engineer chooses which one the fixing carries |
 | Room under the drinking tank | a few millimetres above the wheel cover. **A full tank bulges and would sit on it:** give the bulge, and it needs a support | Plan 3 |
 | Straps of the drinking tank | x 2,330, 2,430, 2,840 and 2,940 mm, ties at 2,270, 2,590 and 2,890; each bolt for 5 kN | Plumbing study |

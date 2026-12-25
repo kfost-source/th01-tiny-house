@@ -23,7 +23,7 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 1. **First, indoors, the floor under garden and drinking tank:** a sealed sheet with a rim of 140 mm, without a joint or bolt between x 2,540 and 3,760 mm, nothing electrical below the rim. Leave 150 mm of water behind a temporary edge for a day and look from below.
 2. Put the tanks made to size on their brackets, each with two separate fixings.
 3. Front dirty tank at x 120 to 760 mm, rear one at x 3,775 to 4,435, y 465 to 1,723, 63 L, behind the rear axle. **Nothing hangs in the battery's place, x 2,584 to 3,732.** A steel heat shield goes under the rear tank: the battery's gas pipes pass below it, 50 mm of air over their jackets. **Four inner walls in each dirty tank,** with level strips and a rinse pipe, or the water sways too hard on the road.
-4. Drinking tank: 165 L, x 2,170 to 3,115 mm, with two upright walls inside, in a tray with sides of 350 mm whose sump lies ahead of the battery. Straps at x 2,330 and 2,430, 2,840 and 2,940, ties at 2,270, 2,590 and 2,890; **every strap bolt sized for 5 kN.**
+4. Drinking tank: 165 L, x 2,170 to 3,115 mm, with two upright ribs inside its front wall and a hollow for the valves, in a tray with sides of 350 mm whose sump lies ahead of the battery. Straps at x 2,330 and 2,430, 2,840 and 2,940, ties at 2,270, 2,590 and 2,890; **every strap bolt sized for 5 kN.**
 5. The tank under the stairs on two posts, 28.7 L, drain at x 440. It rides empty.
 6. **The three garden tanks are not joined below water:** one leak must not empty all.
 7. Set the pan with its drain under the drinking tank.
@@ -83,7 +83,7 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 2. Leave an open drop of 25 mm or more wherever drinking water meets anything else.
 3. Slope every pipe to its frost drain. No dead end longer than 1 m.
 4. Ten frost valves, by the plumbing list.
-5. Fit main valve, quick valve, relief valve at 4 bar and the expansion vessel.
+5. Fit the city inlet valve that shuts without current, and main valve, quick valve, relief valve at 4 bar and the expansion vessel.
 
 **Witness point:** Open drops and labels, against the water diagram. **Limit:** 25 mm or more and twice the pipe bore. `python water/check_system.py` passes for the pipes as built. (Source: SAF-11, DEC-023)
 

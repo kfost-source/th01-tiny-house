@@ -22,7 +22,7 @@ Two rubber torsion axles for a gooseneck house trailer, cut to our width, with e
 | Track, middle to middle of tyre | 2,020 mm (79.5 in) as drawn, or 2,185 mm (86 in). With 235 mm tyres 2,185 leaves no room for bulge and covers; 2,159 (85 in) is the widest that reads as fitting | **OPEN**, see below |
 | Rim width and offset | not chosen. **Track is hub face to hub face only with zero-offset rims:** the shop must cut to the hub face, so rim and offset come first | **OPEN** |
 | Whole width | 2,438 mm (96 in) at most, tyres and covers inside | Rule in our numbers |
-| Mount | side bracket for a plate on the inner face of each rail, plates 1,494 mm (58.8 in) apart; axle centre 5.3 to 5.7 m behind the pin | Project notes, provisional |
+| Mount | plain tube, clamped in a notch 112 mm wide of a hanger plate on the inner face of each rail, 1,426 mm clear between the plates | Frame file, provisional |
 | Load just outside the mount, 3 g, 60% on one axle, least hitch load | about 10.8 kNm bending with 6.2 twist at 2,020 mm track; 14.2 with 6.2 at 2,185. **The tube must take 1.5 times both without yielding** | CALCULATED by hand by the reviewer of these sheets, to be renewed |
 | One wheel, hub, rim and tyre after the neighbour bursts | 2,170 to 2,780 kg (4,780 to 6,130 lb) for a moment. **No rating found covers it** | CALCULATED |
 | Tube | **6 x 4 x 1/4 in, standing, passing under the rails;** nothing welded to it, clamped in a notch of the hanger. The older 4 in square tube is out | Frame file version 1. To be calculated again with the loads above |
@@ -48,7 +48,7 @@ Two rubber torsion axles for a gooseneck house trailer, cut to our width, with e
 ## Ask the shop
 
 - Bending and twist the tube takes for good, and for 80,000 km. Longest overhang from mount to wheel.
-- Can the side bracket be welded on by you, for six M16 bolts? Drawing before you start.
+- Can the tube stay plain, with nothing welded to it between the arms? Drawing before you start.
 - Load of one hub, its bearings and studs, one rim and one tyre at 55 mph, with the rim's own pressure rating, **and the short overload each may take.**
 - Does the anti-lock work when the trailer breaks away from the truck? In the papers read, Dexter's does not.
 - Weight of every part. Time to deliver: 3 to 4 weeks was read, no return.
@@ -63,9 +63,9 @@ Two rubber torsion axles for a gooseneck house trailer, cut to our width, with e
 ## When it arrives, before anything is cut
 
 - Rating plates against the order; same maker on brakes, hubs, control unit.
-- Hub face to hub face, tube wall, bracket holes, within 2 mm (ASSUMED).
+- Hub face to hub face, tube wall, within 2 mm (ASSUMED).
 - Tyres: size, load range G, date code no older than a year (ASSUMED). Rim fits stud and hub.
-- Weigh it and write it in the weight list beside our figure. We count 250 to 312 kg for the axles, 152 to 184 for four wheels.
+- Weigh it and write it in the weight list beside our figure. We count 266 to 328 kg for the axles, 152 to 184 for four wheels.
 - Spin each hub, switch each brake on the bench with a 12 V supply.
 
 Sources: `reports/gate-1/gooseneck.md`, `chassis.md`, branch `gate1/neck-frame`, `bom/candidates.md` (T-01, T-02), project notes for track and axle place.

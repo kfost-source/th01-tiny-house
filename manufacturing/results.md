@@ -72,7 +72,7 @@ Likely (low to high), before shipping and tax.
 | Frame metal, plates and bolts | house | $18,000 ($11,000 to $33,000) | ASSUMED | about 1,040 kg without axles, before the neck joint is redesigned. One 25 ft length of 10 in channel costs $2,333 for 136 lb in a web shop, $17 a pound, https://www.onlinemetals.com/en/buy/aluminum/10-x-2-6-x-0-24-aluminum-channel-6061-t6-extruded-american-standard/pid/14708; trade price ASSUMED at about half |
 | Axles, brakes, wheels, lamps | house | $6,000 ($3,200 to $10,000) | ASSUMED | a stock pair of 7,000 lb axles with brakes, wheels and lamps is $3,187, https://farmwheel.com/p-2284-14000-lb-brake-torsion-axle-trailer-kit-both-axles-with-brakes.aspx; ours need a thicker tube and a side bracket |
 | Anti-lock for the brakes | house | $1,600 ($700 to $3,500) | ASSUMED | brakes made for it are $224 an axle, https://www.etrailer.com/Trailer-Brakes/Lippert/LC83PX%20.html; hubs, sensors and control unit not priced |
-| Coupler, chains, legs, jacks, neck prop | house | $2,500 ($1,300 to $4,600) | ASSUMED | judgment; hand-cranked legs of 52 kN, jacks of 20 kN, levelling ramps |
+| Coupler, chains, legs, jacks, neck prop | house | $2,500 ($1,300 to $4,600) | ASSUMED | judgment; hand-cranked legs of 52 kN, jacks of 28 kN, levelling ramps |
 | Flat body panels, bought cut to size | house | $31,600 ($21,600 to $49,900) | ASSUMED | area from plan.py times the panel price |
 | Angles, patches, glue, inserts, wheel covers, curb | house | $5,500 ($3,000 to $10,000) | ASSUMED | judgment; the step in the body is in it |
 | Skylight | house | $4,700 ($3,200 to $7,500) | ASSUMED | 2 m² times the glass price |
@@ -125,7 +125,7 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | S1 | hold | Size, weight, sound and test strip | Every plate of the list within 5 mm (ASSUMED). No dull place larger than a hand (ASSUMED). The strip breaks in the foam. Weight within 5% | wall-core study, DEC-005; interfaces/fixing-points.md |
 | S2 | hold | Openings, wall strips, inserts | Within 2 mm. Strips 300 mm or more, and no opening within 500 mm of the step. Pull one insert in twenty to the test load the engineer gives | DEC-027, DEC-031, reports/gate-2/escape-ladder-design.md |
 | S3 | hold | Strip width and thickness, bolts, place of the panel | Strip 5 mm within 0.5 and at least 50 mm wide all along, seen from the side. Panel within 2 mm of its marks. Every bolt can be seen from below; there is none over the fire floor. The 10 mm gap is free from end to end | DEC-027, DEC-031, SAF-37 |
-| S11 | hold | Strip, bolts, height, front legs | Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Front legs locked. Rated 52 kN (11,700 lb) each, by the frame study, which no engineer has read | DEC-027, SAF-16, chassis/frame-v1.yaml |
+| S11 | hold | Strip, bolts, height, front legs | Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Front legs locked. Their rating is open: 52 kN (11,700 lb) each by the frame study, which no engineer has read | DEC-027, SAF-16, chassis/frame-v1.yaml |
 | S4 | hold | Upright, square, angles | 2 mm over the height, diagonals within 4 mm (ASSUMED). No gap in any glue line | DEC-027 |
 | S5 | record | List of parts that can no longer be taken out | None, or a written reason | brief 9.1, replaceable |
 | S8 | hold | Step corner | Doublers without a dull place. No opening within 500 mm | DEC-027, deck-shell.md |
@@ -252,6 +252,8 @@ No drawing of the whole house is released, so no step may be built. In these ste
 | T3 | Put the frame together | Neck joint, cross tubes, shoes and battery frame have sizes and positions on paper, no released drawing. Lowering the frame between the rails was not tried in CAD |
 | S1 | Get the flat panels | The plate list is a first one, on paper. Its values are calculated, not reviewed, and no plate was ever pulled |
 | S2 | Cut openings and set patches and inserts | The ladder points have a study's sketch with sizes, no released drawing. That the wall's edge holds them is not shown. Not drawn at all: the plate for the cupboards, fixings for gas pipes and entry steps. Nor the size of the lead holes with their sleeves |
+| S3 | Glue and bolt the floor to the frame | Floor bolts on brackets at the rails' webs instead of through the flanges |
+| S11 | Lay the raised floor over the truck | Bolts of the raised floor on brackets at the neck's webs |
 | S9 | Fit windows, skylight and door | Outside screens and the skylight's frame are not drawn. Ladder points: a study's sketch only |
 | W1 | Hang and strap the tanks | Tanks made to size, their brackets, and the heat shield under the rear tank |
 | W2 | Drains and vents | The heater's drain has no place. The vent of the rear tank neither |
@@ -328,7 +330,7 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | E10 | First sun on the battery | E6, R9, E9 | 2 | 3 | 0 | 9 | Licensed electrician |
 | C1 | Air ducts, exchanger, hood and fans | S10 | 1 | 2 | 53 | 2 | Technician with EPA 608 certificate |
 | C6 | Lay and test the refrigerant pipes | C1, S7 | 2 | 3 | 4 | 10 | Technician with EPA 608 certificate |
-| C2 | Set and connect the climate units | C6, E3, I1 | 2 | 3 | 4 | 10 | Technician with EPA 608 certificate, Licensed electrician |
+| C2 | Set and connect the climate units | C6, E3, I1, E8, I2, G5 | 2 | 3 | 4 | 10 | Technician with EPA 608 certificate, Licensed electrician |
 | C5 | Let the refrigerant in | C2, K2, G5, E5, K6 | 2 | 3 | 3 | 4 | Technician with EPA 608 certificate |
 | C4 | Measure the air | C2, E6, I3, K4, I4, R4, R11 | 1 | 2 | 18 | 0 | no |
 | I1 | Close linings and lay the floor covering | W4, E1, C1, C6, E11, E12, K2, K3 | 2 | 2 | 90 | 4 | State or label inspector |

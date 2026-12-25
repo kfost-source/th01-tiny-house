@@ -37,7 +37,7 @@
 * [Glue roller, notched spreader, scales and a timer]{Qty: 1, Cat: tool}
 
 1. Build the side walls, the locked door and the vent to outdoors.
-2. The machine stands at x 3,206 to 4,203 mm; screen, stop and main switch are on its rear end and stay in reach. The can for rejected batches gets a drawer beside it, x 3,640 to 4,165.
+2. The machine stands at x 3,206 to 4,203 mm; screen, stop and main switch are on its rear end and stay in reach. The can for rejected batches gets a drawer under it, x 3,640 to 4,165, that slides out to the walkway.
 3. Set the tray, then roll the machine in over the ramp.
 4. Bolt the road mounts. **The machine has no mounting points yet,** so this step cannot be finished today.
 5. Roll it out again once, to prove that it can leave.
@@ -62,7 +62,7 @@
 * [Laptop with the project's test programs]{Qty: 1, Cat: tool}
 
 1. Fill the machine through an open drop, never through a joined pipe.
-2. Connect the outlets to the three loops and the drain to the waste tank.
+2. Connect the outlets to the three loops and the drain hose to the can under the machine, **never to a tank**.
 3. Fit the small unit between the level sensors and the unchanged machine.
 
 **Hold point:** Dye test. **Limit:** Dye at ten times strength, pressure lost: none at any tap after 24 h. (Source: SAF-11, ICD-02)
@@ -79,9 +79,9 @@
 * [Common hand tools]{Qty: 1, Cat: tool}
 
 1. Its place by floor plan 5: in front of the garden glass, 27 kg when full, empty on the road.
-2. Its place by floor plan 5 is in front of the garden's glass. Hang the rinse that works without power, about 27 kg full, on two fixings at the garden end next to the machine, over the garden tray, with the raised grate below it. It gets its own clean water and joins no pipe of the house.
+2. Its place by floor plan 5 is in front of the garden's glass. Hang the rinse that works without power, about 27 kg full, on two fixings, with the raised grate below it. It gets its own clean water and joins no pipe of the house.
 3. Fill it. Water of 16 to 38 °C, changed as its maker asks.
-4. Start it with one hand and let it run for 15 minutes with all power off. The water goes to the tray, never to the waste tank.
+4. Start it with one hand and let it run for 15 minutes with all power off. The water goes into its own catch of 25 L or more, never into a dirty tank.
 5. Walk to it from the machine with eyes shut.
 6. For every drive: acid locked away first, then empty the rinse. At the new place fill and try it first, then open the acid.
 

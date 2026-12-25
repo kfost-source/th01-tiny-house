@@ -6,6 +6,9 @@ Every line needs a written answer first.
 
 | What | Where it is written | Who closes it | Closed before step |
 | --- | --- | --- | --- |
+| The bolts that hold the floors go through flanges where the frame file allows no hole; brackets on the webs are not drawn | DEC-031 against chassis/frame-v1.yaml | structures and trailer | P6 |
+| Changing the packers for the axle hangers with the fire floor in place: whether the shared bolts can be drawn outward was not tried | manufacturing/plan.yaml, T3 and R2 | CAD and trailer | P6 |
+| The hood's air hole lies 180 mm from the front door's hole, 300 are asked | reports/gate-2/plan-5.md | shell | P5 |
 | The new steel neck and its joint to the aluminium rail are drawn and hold by calculation only. No engineer has read them; friction of the faces, axle clamp, legs and coupler are open | chassis/frame-v1.yaml | structures and trailer engineer | P6 |
 | The share of the weight on the hitch, 19.4% by calculation, is not weighed. Over 21% or 1,225 kg the frame is not proven | reports/gate-2/plan-5.md | sway | P6 |
 | No released drawing exists. Every size here comes from studies and the frozen floor plan 5 | DEC-026 | CAD | P6 |

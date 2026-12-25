@@ -121,7 +121,7 @@ crosstubes:
     Description: "80 x 80 x 4 mm, 1,420 long, strength 700; angles with an 8 mm shoe at each end, shims of 3 mm"
 gaspipes:
     Name: "Gas pipes of the battery with folding tops"
-    Description: "80 mm inside, stainless steel 316, 1.0 mm in the low run, 0.6 on the riser. About 46 kg with second mouths, jackets 6 more, a guard of three flat bars under their lowest point 4"
+    Description: "80 mm inside, stainless steel 316, 1.0 mm in the low run, 0.6 on the riser. About 46 kg with second mouths, jackets 6 more, a guard of three flat bars under their lowest point 6"
 batteryguard:
     Name: "Slotted steel guard, water contacts, heat sensors"
     Description: "About 37 kg with hangers, under both batteries"
@@ -201,7 +201,7 @@ relays:
     Name: "Alarm relays, float switches, contacts"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 sensors:
-    Name: "Sensors and bus cable"
+    Name: "Sensors and bus cable, three refrigerant sensors among them"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 network:
     Name: "Home server, network box, satellite dish"

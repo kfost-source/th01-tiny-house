@@ -52,7 +52,7 @@ def test_only_the_chosen_trailer_is_left():
 def test_open_work_is_not_dressed_up_as_an_instruction():
     """The neck joint, the legs, the hitch share and the battery box are still being designed."""
     N = plan.STEPS; assert "No engineer has read it" in N["T3"]["note"] and "cannot be signed" in N["T3"]["note"] and "open" in N["R1"]["note"] and "open" in N["R4"]["note"].lower()
-    assert all("open" in N[i]["check"]["limit"].lower() for i in ("S11", "R4", "T3")) and any("neck and aluminium" in b[0] for b in plan.P["blockers"])
+    assert all("open" in N[i]["check"]["limit"].lower() for i in ("S11", "R4", "T3")) and any("neck and its joint to the aluminium rail" in b[0] for b in plan.P["blockers"])
 
 def test_raised_floor_before_walls():
     assert before("S11", "S4") and before("S4", "S8") and before("S8", "S6")
