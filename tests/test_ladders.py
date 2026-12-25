@@ -82,8 +82,8 @@ def test_leak_by_hand():
 
 
 def test_inserts_at_the_edge():
-    e = L.edge(); assert min(e["bed_apart"], e["bed_strip"], e["bath"]) >= 1      # allowed pull, shell's own factor is in it
-    assert f"{e['bed_apart']} times inside" in TEXT and f"{e['bed_strip']} with the strip" in TEXT and f"{e['bath_n'] / 1000:.2f} kN of 1.6" in TEXT
+    e = L.edge(); assert min(e["bed_apart"], e["bath"]) >= 1 > e["bed_low"] and "this row does NOT hold yet" in TEXT      # allowed pull, shell's own factor is in it; the lower row waits for a larger plate
+    assert f"{e['bed_apart']} times inside" in TEXT and f"{e['bath_n'] / 1000:.2f} kN of 1.55" in TEXT and L.BATH["rows"] == 0.6 and L.BATH["hook"] == 0.2
 
 
 def test_plates_bars_and_uplift():

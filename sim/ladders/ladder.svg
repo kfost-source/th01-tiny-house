@@ -37,6 +37,8 @@
 <circle cx="358.0" cy="215.3" r="2.4" fill="#fff" stroke="#1565c0"/>
 <circle cx="358.0" cy="246.8" r="2.4" fill="#fff" stroke="#1565c0"/>
 <circle cx="358.0" cy="278.3" r="2.4" fill="#fff" stroke="#1565c0"/>
+<rect x="337" y="131.3" width="4.6" height="5" fill="#c62828"/>
+<rect x="337" y="191.3" width="4.6" height="5" fill="#c62828"/>
 <text x="366.0" y="125.3" text-anchor="start">sill 1.70 m</text>
 <text x="366.0" y="283.3" text-anchor="start">ends 0.19 m above the ground</text>
 <text x="366.0" y="216.3" text-anchor="start">leg on the wall</text>
