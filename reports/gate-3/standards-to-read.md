@@ -8,7 +8,7 @@
 
 So the order is: read free first, buy one paper, then see what is left.
 
-**The one question for Kurt:** *May we open free reader accounts at NFPA and UL, and buy the RV battery rule if it costs $100 or less?* An account needs a name and an email address, so Kurt opens it or says which address may be used. Without a yes, gates 2 and 3 go on with the RV rules marked unread.
+**The one question for the owner:** *May we open free reader accounts at NFPA and UL, and buy the RV battery rule if it costs $100 or less?* An account needs a name and an email address, so the owner opens it or says which address may be used. Without a yes, gates 2 and 3 go on with the RV rules marked unread.
 
 ## Ranked by use per dollar
 
@@ -37,7 +37,7 @@ Washington State's plan check for RVs names exactly three papers: NFPA 1192 2026
 ## Limits of the free readers
 
 - On screen only: no print, download or copied text ([report](https://practicetestgeeks.com/nfpa/nfpa-org-free-access), a third party). So a person reads and we note the numbers in our own words. **We may not put the text in the open repository.**
-- A thread cannot sign in for Kurt. Someone has to sit at the screen. The list is ready: [25 look-ups for one hour](look-ups.md).
+- A thread cannot sign in for the owner. Someone has to sit at the screen. The list is ready: [25 look-ups for one hour](look-ups.md).
 - Each site's own terms must be read before an account is opened; we did not see them.
 - Reading a rule does not make the house meet it. An inspector still has to say so.
 
