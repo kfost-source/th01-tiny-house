@@ -3,6 +3,21 @@
 **The question (SYS-014):** the brief asks for 800 g of fresh food a day. The garden plan (DEC-021) gives about 630. Lower the target, add some weight, or pay for all of it?
 **Recommendation: option 1. Keep the plan and set the limit to 450 g/day from March to October in every city, moves included, and 300 over the winter.** Raise it after the grow trial. The house has little or no spare weight, and electricity limits the garden first. If you both like mushrooms, option 1b is the cheapest food there is.
 
+**All figures below count the eight ground panels as out every day. For now they may not lie on wet or dewy ground.** Until a safe mounting exists, the plan gives this (first ESTIMATE, `garden/dry_ground_only.py`):
+
+| Plan, g/day, never moved / four moves | Panels out every day | Dry ground only | Months with the full garden, dry ground only |
+| --- | --- | --- | --- |
+| Phoenix | 739 / 631 | 733 / 625 | 12 |
+| Denver | 694 / 586 | 670 / 562 | 11 |
+| Atlanta | 598 / 490 | **399 / 291** | 1 |
+| Minneapolis | 566 / 458 | **392 / 284** | 4 |
+| Seattle | 548 / 440 | **405 / 297** | 3 |
+| **Average** | **629 / 521** | **520 / 412** | |
+
+- **In the three damp cities the garden falls back to winter mode for most of the year:** mostly mushrooms, leaves and shoots. Without mushrooms about 180 g a day are left there. The limit of 450 and the 15 crops then hold only in Phoenix and Denver.
+- **Mounting the panels off the ground is worth more food there than any choice below,** about 170 to 200 g a day. Choose the target after that is settled.
+- The estimate takes the share of yearly sun that the electrical work expects to lose (95% Seattle, 86% Atlanta, 79% Minneapolis, 14% Denver, 6% Phoenix), the same in every month. Damp winters lose more, dry summers less. Even with no ground panels at all the average stays at 402, because winter mode partly runs on outside power (3 to 7 kWh a day).
+
 New here: the screens now hang **outside** the glass and the garden window stays open, so the plants get more sun than with the first inside shades. That is worth about 10 g a day. All food figures are for a house that never moves / one that moves four times a year. **Each move now costs 6.4 weeks of mushrooms, not 4:** the first harvest on straw takes about 40 days.
 
 | | 1. Keep the plan, lower the target | 1b. Plus a third batch of mushrooms | 2. Best for about 50 kg without new shelves | 3. What 800 really takes |

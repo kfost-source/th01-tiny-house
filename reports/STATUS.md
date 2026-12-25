@@ -26,6 +26,7 @@
 ## Garden and dosing machine joined (2026-12-24)
 
 - **Harvest with the screens outside the glass:** the plan gives **629 g/day, 521 with four moves a year,** not 620 and 552. Mushrooms now lose 6.4 weeks after each move, not 4. Weakest city March to October 617 / 509. Recommended limit instead of 800: 450, and 300 in winter; four roof panels would miss the 450 (428). The owner decides after the trailer (`reports/gate-1/harvest-target.md`).
+- **Ground panels only on dry ground (rule since 2026-12-25) would cut the plan** to about 400 g/day in Seattle, Minneapolis and Atlanta, average 520 instead of 629 (first ESTIMATE, `garden/dry_ground_only.py`). A mounting off the ground brings it back; the choice of the food target waits for it.
 - **Mushrooms are optional (DEC-032). No safe level of their spores is known for a home.** Without them 409 g/day, 397 in the weakest city, 188 in the darkest winters: both limits would be missed. All leaf trays lit from outside power bring the winter to about 324.
 - **Level unit (DEC-032):** about 7 kg, lets the unchanged dosing machine feed three 43 L loops, 20 L at a time. 47 cases in the machine's own simulator, 30 of them faults: no loop ran dry without an alarm; two faults together spill up to 6 L through the overflow pipe into the floor tray.
 - **Dose limit:** the litre of acid in the bottle is the only true limit; a timer relay on feed pump P-501 (22 minutes a day) is a backstop.
