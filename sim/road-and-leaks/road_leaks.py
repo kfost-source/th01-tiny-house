@@ -176,7 +176,7 @@ def report():
         top, wet, t = flood(d); name = f"drain {d*1000:.0f} mm inside" if d else "drain blocked"
         say.append(f"  {name}: water stands {top*1000:.0f} mm high  level {word(top <= rim)}, off level {word(top + low <= rim)}; a sensor at each end, the first wet after {wet:.0f} s {word(wet <= LIM['IT-53']['alarm_s'])}; " + (f"empty after {t/60:.0f} min" if d else "200 L stay in tank and tray"))
     say.append(f"  hole in the side: the jet would fly {jet()*1000:.0f} mm; the tray's side stands {f['pan']['beyond']*1000:.0f} mm away and {rim*1000:.0f} mm high, the water in the tank {200 / 1000 / f['tank']['area']*1000:.0f}  {word(rim >= 0.2 / f['tank']['area'])}")
-    say.append("  where the drain comes out under the house is not drawn, and no battery place is settled  NOT SHOWN")
+    say.append("  the 55 mm are a least figure: friction in the narrow gap is left out. NOT SHOWN: splash, pipe openings in the tray's side, relay and sounder of the alarm, where the drain comes out under the house. The battery box where interior/cad_blocks.csv still has it lies partly under the tank and is not kept dry  FAILS; that place is withdrawn, no other is settled")
     depth, wet, dry, under = on_the_floor(); say.append("  a burst pipe outside the tray, if 200 L end on the floor: " + ", ".join(f"{k} {v*1000:.0f} mm" for k, v in depth.items()))
     say.append(f"  the two places the rule names: power bay, {float(by_name('power bay')['z0']):.0f} mm up  {word(any(x.startswith('power bay') for x in dry))}")
     say.append(f"  other blocks with electrical parts whose underside (mm) is lower than the water; the height of their sockets and pumps is not drawn: {', '.join(wet)}. Higher: {', '.join(dry)}. Under the floor: {', '.join(under)}")
@@ -189,6 +189,7 @@ def report():
     for k, stops in h["stops"].items():
         one = [d for d in stops if dead_parts(k, {d}) is None]
         say.append(f"  {k}: {len(stops)} {'part sees' if len(stops) == 1 else 'parts see'} it, by the design's intent; with any one dead " + (f"nothing stops the heat  {word(False)}" if one else f"another still acts  {word(True)}, if they share no contact and no supply"))
+    say.append("  half full, house valve shut: only LS-103 surely sees it, because LS-104 sits at the element, which may still be under water  NOT SHOWN")
     say.append(f"  temperature valve, 99 C and water at {lim['boil_c']} C or less with everything else stuck: NOT SHOWN, no valve chosen; it must carry {h['watts']} W or more. The heater's own valve opens at 6 bar, not 4")
     return "\n".join(say) + "\n"
 

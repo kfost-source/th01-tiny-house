@@ -1,6 +1,6 @@
 # What must be true before anyone sleeps in or tows this house
 
-2026-12-25. **Today nobody may sleep in it and nobody may tow it.** The house exists only on paper, and of the 56 lines below **28 fail on paper, 22 are not shown and 6 hold in part.** None is proven.
+2026-12-25. **Today nobody may sleep in it and nobody may tow it.** The house exists only on paper, and of the 56 lines below **29 fail on paper, 21 are not shown and 6 hold in part.** None is proven.
 
 **How to read it.** *Fails*: our own sums say it misses the limit. *Not shown*: no result, or parts not chosen or drawn. *Partly*: some of the limit holds on paper. Nothing was measured, so "holds" never means more than "on paper". Owner is the kind of work that must close the line; all full limits are in the [safety rules](../../requirements/safety-and-legal.sdoc). The state comes from the rules' own notes, their newest text on branch `gate2/shorter-gooseneck`, and the [virtual tests](which-tests-can-run.md).
 
@@ -44,7 +44,7 @@
 | No Legionella in the hot water | SAF-12 | **Fails:** drinking water gets too warm in a hot summer. The newest design flushes by itself, but keeps pipes at 43 to 45 °C; a specialist must judge that | Plumbing |
 | Drinking water cannot be polluted | SAF-11 | **Partly:** drawn right, not tried | Plumbing |
 | Caught water is never drunk by mistake | SAF-13 | **Not shown** | Plumbing |
-| The water heater cannot burst or burn dry | SAF-34 | **Not shown:** on paper any one dead sensor is now covered; too much pressure if the vessel loses its charge, and the last valve is not chosen | Plumbing |
+| The water heater cannot burst or burn dry | SAF-34 | **Not shown:** on paper an empty heater is covered with any one guard dead, a half-full one is not shown; too much pressure if the vessel loses its charge or its air warms to 35 °C; last valve not chosen | Plumbing |
 | A cracked tank does not flood the house or reach the battery | SAF-35 | **Not shown:** on paper the new tray holds the water; where its drain comes out is not drawn | Plumbing |
 | Leaks are shut off within a minute | SYS-009 | **Fails** for a hidden leak while a tap runs, and at the tank | Plumbing, controls |
 | Shower with reused water stays locked off until germ tests pass | SAF-33 | **Not shown:** no lock drawn | Plumbing |
@@ -69,7 +69,7 @@
 | The hitch carries its right share, measured before each trip | SAF-38 | **Not shown:** figures in revision, no scale chosen | Sway, weight |
 | No swing at 55 mph (88 km/h) | SAF-03 | **Partly:** holds in the model with the right hitch load | Sway |
 | Stops in time and stays in its lane, also on a wet road | SAF-04 | **Fails** on a wet road at 55 mph, and on a dry one with one inner wheel's brake dead. For now 35 mph on wet roads, 30 in wet bends, which only the driver can keep | Sway, trailer |
-| Does not roll over in a swerve or a side gust | SAF-30 | **Not shown:** at the limit. For now slower from a forecast gust of 8 m/s (18 mph), no towing above 14 m/s (31 mph); provisional, not reviewed | Sway |
+| Does not roll over in a swerve or a side gust | SAF-30 | **Fails:** the rule's gust of 20 m/s (45 mph) at full speed can lift a wheel. For now slower from a forecast gust of 8 m/s (18 mph), no towing above 14 m/s (31 mph); provisional, and in our worst case a wheel can still lift from 10 m/s | Sway |
 | A burst tyre does not throw it out of its lane | SAF-31 | **Fails** in a curve or strong side wind; no tyre alarm chosen | Sway |
 | If the coupler opens, the chains hold | SAF-32 | **Fails** unless the chains are short or soft; none chosen | Trailer |
 | The raised part never meets the truck | SAF-28 | **Fails** at 6 degrees of tilt | Trailer, layout |

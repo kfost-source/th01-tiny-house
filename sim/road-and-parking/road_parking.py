@@ -87,6 +87,12 @@ def wind_limit(speed, share=1.0):
     ok = [g for g in np.arange(0, 30, .5) if lean(g, speed)["use"]["lightest", "middle"] <= share]; return max(ok) if ok else None
 
 
+def step(gust, speed):
+    """Share of the resistance used, middle and severe case, for the worst direction of the gust from square to 60 degrees from ahead. The severe case takes the softer springs of the newest sway model."""
+    w = D["wind"]; soft = w["spring_loss"][2] / w["soft"]; ways = [lean(gust * math.cos(a), speed + gust * math.sin(a))["use"] for a in np.radians(np.arange(0, 61, 2))]
+    return tuple(f * max(u[n, c] for u in ways for n in ("full", "lightest")) for c, f in (("middle", 1.0), ("severe", soft)))
+
+
 # ---------------------------------------------------------------- IT-48
 def supports(load, gone=None):
     """Stiff house on springs that only push. load: list of (kg, x, y). Returns force on each support and how far, in m, the balance point lies inside the feet (minus: it tips)."""
@@ -183,7 +189,7 @@ def report():
     l = lean(); say.append("IT-47 rolling over. Steady side pull that lifts a wheel, on springs: " + ", ".join(f"{a:.2f} to {b:.2f} g with the balance point at {z:.2f} m {word(a >= LIM['IT-47']['side_g'])}" for z, (a, b) in l["side"].items()) + ". The sway study's 3D model: 0.57 g in one turn, about 0.52 in its newest, unmerged state; 0.49 g with 3% of the wheel's load left in a swerve")
     say.append(f"  20 m/s gust at 88 km/h, {l['area']:.1f} m2 of side. Share of the resistance used, 1.00 lifts a wheel: " + "; ".join(f"{n}, {k} {v:.2f} {word(v < 1)}" for (n, k), v in l["use"].items()))
     say.append("  highest gust without a lifted wheel, lightest house, middle case: " + ", ".join(f"{wind_limit(v / 3.6) or 0:.1f} m/s at {v} km/h ({wind_limit(v / 3.6, 2 / 3) or 0:.1f} with 1.5 in reserve)" for v in (88, 72, 56)))
-    say.append("  the handbook's steps, forecast gust and speed, straight road, middle and severe case, worse of full and light house: " + "; ".join(f"{u} m/s at {v} km/h {max(use[n, 'middle'] for n in ('full', 'lightest')):.2f} and {max(use[n, 'severe'] for n in ('full', 'lightest')):.2f} {word(max(use.values()) < 1)}" for u, v in D["wind"]["steps"] for use in [lean(u, v / 3.6)["use"]]))
+    say.append("  the handbook's steps on a straight road, worse of full and light house, worst direction of the gust, middle and severe case: " + "; ".join(f"{u} m/s at {v} km/h {m:.2f} and {s:.2f} {word(s < 1)}" for u, v in D["wind"]["steps"] for m, s in [step(u, v / 3.6)]))
     g = legs(); say.append("IT-48 legs, full tanks and four people over the hitch end or at the rear wall")
     say.append(f"  least distance of the balance point inside its feet: all legs {min(x[2] for x in g if not x[1])*1000:.0f} mm; " + ", ".join(f"without {n} {min(x[2] for x in g if x[1] == n)*1000:.0f}" for n in sorted({x[1] for x in g if x[1]})) + f"  {word(min(x[2] for x in g) > 0)}")
     l = D["legs"]; w, one = leg_worst(g, True), leg_worst(g, False); need = LIM["IT-48"]["jack_factor"]; more = l["rear_planned"] / l["rating"]["rear"]; low = l["rating"]["front"] / l["low_leg"]

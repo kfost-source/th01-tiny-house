@@ -55,7 +55,7 @@ IT-53 cracked tank, 200 L through 25 mm, second run with the stepped tray. Sides
   drain 25 mm inside: water stands 167 mm high  level PASSES, off level PASSES; a sensor at each end, the first wet after 0 s PASSES; empty after 14 min
   drain 40 mm inside: water stands 55 mm high  level PASSES, off level PASSES; a sensor at each end, the first wet after 0 s PASSES; empty after 10 min
   hole in the side: the jet would fly 483 mm; the tray's side stands 10 mm away and 345 mm high, the water in the tank 308  PASSES
-  where the drain comes out under the house is not drawn, and no battery place is settled  NOT SHOWN
+  the 55 mm are a least figure: friction in the narrow gap is left out. NOT SHOWN: splash, pipe openings in the tray's side, relay and sounder of the alarm, where the drain comes out under the house. The battery box where interior/cad_blocks.csv still has it lies partly under the tank and is not kept dry  FAILS; that place is withdrawn, no other is settled
   a burst pipe outside the tray, if 200 L end on the floor: level, only the free floor 26 mm, off level towards an end 75 mm, off level towards a side 46 mm, off level towards a corner 103 mm
   the two places the rule names: power bay, 1340 mm up  PASSES
   other blocks with electrical parts whose underside (mm) is lower than the water; the height of their sockets and pumps is not drawn: water treatment (0), water heater (100), kitchen (0), garden tanks (0). Higher: dosing machine (175), power bay (1340), breaker panel (1350), climate units (2110), stacked shelves (175), root trays, vines above (500). Under the floor: low power box (-290), battery box (-532)
@@ -69,4 +69,5 @@ IT-54 water heater, as the plumbing design has it
   too hot: 4 parts see it, by the design's intent; with any one dead another still acts  PASSES, if they share no contact and no supply
   empty, house valve open: 3 parts see it, by the design's intent; with any one dead another still acts  PASSES, if they share no contact and no supply
   empty, house valve shut: 2 parts see it, by the design's intent; with any one dead another still acts  PASSES, if they share no contact and no supply
+  half full, house valve shut: only LS-103 surely sees it, because LS-104 sits at the element, which may still be under water  NOT SHOWN
   temperature valve, 99 C and water at 105 C or less with everything else stuck: NOT SHOWN, no valve chosen; it must carry 1440 W or more. The heater's own valve opens at 6 bar, not 4
