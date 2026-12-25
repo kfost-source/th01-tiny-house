@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Seven states compared for title, number, inspection and fees of a home-built trailer (`reports/gate-3/home-state.md`); whether a battery without a listing can get the RV label (`reports/gate-3/floor-battery-rules.md`).
 - Draft of a first letter to an outside inspector, not sent (`reports/gate-3/inspector-letter-draft.md`), and everything that needs a signature, in order, with likely cost (`reports/gate-3/signatures.md`).
 - Rules for a battery in the floor (`reports/gate-3/floor-battery-rules.md`): no road rule read forbids it, the RV label wants a listed battery. What must be signed and seen open before and during the build (`reports/gate-3/before-the-build.md`). Truck limits raised to 4,500 lb at the sticker and 4,100 at the rear axle; only a plain gas Ford F-350 passes on paper.
 - Real tests PT-40 to PT-42 added (burn test of the bed space, no price found; frozen dirty tank; tank tray), PT-06, PT-08 and PT-30 stricter. Label 5: nobody sleeps here when gusts over 18 m/s (40 mph) are forecast.
