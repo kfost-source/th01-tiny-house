@@ -26,7 +26,7 @@ def tray(name):
     return tuple(sorted((a + 2 * C["ends"], row + 2 * C["sides"]), reverse=True)) + (h * p.get("layers", 1) + C["over"] + B["stack"]["below"][0][1],)
 
 
-def body(name): a, b, h = tray(name); s = 2 * (B["shield"]["t"] + B["shield"]["gap"]); return a + s, b + s, h
+def body(name): a, b, h = tray(name); return a, b + 2 * B["air"], h      # room of one half: moving air ahead of it and behind it
 
 
 def layouts(name):
@@ -37,15 +37,20 @@ def layouts(name):
 
 
 def air_left(name):
-    """Air left between tray and tire shield, front and rear, in the tighter bay, mm."""
-    return (min(b - a for a, b in B["places"]["split"].values()) - 2 * B["shield"]["t"] - tray(name)[1]) / 2
+    """Air ahead of the battery and behind it in the tighter bay, mm."""
+    return (min(b - a for a, b in B["places"]["split"].values()) - tray(name)[1]) / 2
+
+
+def starts():
+    """Front edge of each half's room."""
+    return [a for a, _ in B["places"]["split"].values()]
 
 
 def middles(name, layout):
     long, short, _ = body(name); f1 = B["bays"]["front"][1]
     if layout == "both ahead of the axles": return [f1 - (long if 2 * short + 40 <= width() else 2 * short + 40) / 2] * 2
     if layout == "both between the tubes": return [sum(between_tubes()) / 2] * 2
-    return [a + short / 2 for a, _ in B["places"]["split"].values()]
+    return [a + short / 2 for a in starts()]
 
 
 def lowest(name):
@@ -54,9 +59,9 @@ def lowest(name):
 
 
 def crash(name):
-    """Half behind the wheels, mm: from its shield and from the battery itself to the body's rear face and to the back of the guard bar."""
+    """Half behind the wheels, mm: from the battery itself to the body's rear face and to the back of the guard bar."""
     a = B["places"]["split"]["one behind the wheels"][0]; long, short, _ = body(name); end = a + short; cell = end - (short - tray(name)[1]) / 2 - (0 if B["packs"][name].get("open") else C["sides"]); bar = B["duct"]["guard_bar_rear"]
-    return {"shield to body": F["body_rear"] - end, "shield to bar": bar - end, "battery to body": F["body_rear"] - cell, "battery to bar": bar - cell}
+    return {"battery to body": F["body_rear"] - cell, "battery to bar": bar - cell}
 
 
 def ducts(starts):
@@ -105,12 +110,12 @@ def lid(across):
 
 def closed(name, layout):
     """Both halves with everything, kg. All parts but the packs ASSUMED."""
-    p = B["packs"][name]; long, short, h = tray(name); a, b, _ = body(name); plate = 2 * long * short * 1e-6; side = 2 * 2 * (long + short) * h * 1e-6; split = layout == "one between, one behind"; f = B["fire_floor"]; along = (short if split else long) if p["n"] == 1 or split else long
+    p = B["packs"][name]; long, short, h = tray(name); plate = 2 * long * short * 1e-6; side = 2 * 2 * (long + short) * h * 1e-6; split = layout == "one between, one behind"; f = B["fire_floor"]; along = (short if split else long) if p["n"] == 1 or split else long
     mid = middles(name, layout); q = B["lid"]
     return {"batteries": packs(name) * p["kg"], "trays: stainless steel, 1.2 mm": (plate + side) * B["tray_steel"]["t"] * B["tray_steel"]["rho"] / 1000, "steel lids, 1 mm": plate * 7.85 * 1.1, "ribs on the lids": 2 * round(long / q["rib_pitch"]) * short / 1000 * q["rib_kg_m"],
-            "contactors, pre-charge, main fuse, own box": 12., "second mouths with membranes, flanges, seals": 4., "arms to the rails": arms(name, 1)["kg both halves"], "angles on the rail webs": B["rail_parts"]["angles"], "tire fire shield on the rail webs": B["rail_parts"]["web_shield"], "ribs under the tray floors": B["tray_ribs"]["kg"],
-            "guard, 2 mm strong steel with runners": 2 * a * b * 1e-6 * B["guard_kg_m2"], "fire floor over both bays": f["wide"] * sum(f["bays"]) * 1e-6 * f["kg_m2"], "gas pipes to above the roof": ducts([m + along / 2 + B["shield"]["t"] + B["shield"]["gap"] for m in mid])["kg"],
-            "gas filters": B["filter_kg"], "jackets on the gas pipes": ducts([0, 0])["jacket_kg"], "cables by the fuse box to the inverters": cable_kg(), "cooling loop (cooling thread)": 13., "fire shield round sides and underside": 2 * (a * b + 2 * (a + b) * (h + B["shield"]["gap"])) * 1e-6 * B["shield"]["kg_m2"]}
+            "contactors, pre-charge, main fuse, own box": 12., "second mouths with membranes, flanges, seals": 4., "arms to the rails": arms(name, 1)["kg both halves"], "angles on the rail webs": B["rail_angles"], "ribs under the tray floors": B["tray_ribs"]["kg"],
+            "fire floor over both bays": f["wide"] * sum(f["bays"]) * 1e-6 * f["kg_m2"], "gas pipes to above the roof": ducts([m + along / 2 + B["air"] for m in mid])["kg"],
+            "gas filters": B["filter_kg"], "jackets on the gas pipes": ducts([0, 0])["jacket_kg"], "cables by the fuse box to the inverters": cable_kg(), "cooling loop (cooling thread)": 13.} | B["road"]["kg"]
 
 
 def weight(name, layout):
@@ -124,7 +129,7 @@ def weight(name, layout):
 
 def hung(name):
     """What hangs on the arms of one half, kg."""
-    w = weight(name, "one between, one behind"); return sum(w[k] for k in w if not k.startswith(("jackets", "contactors", "arms", "angles", "tire", "fire", "guard", "gas", "cables"))) / 2
+    w = weight(name, "one between, one behind"); return sum(w[k] for k in w if not k.startswith(("jackets", "contactors", "arms", "angles", "fire", "guard", "clamps", "warning", "gas", "cables"))) / 2
 
 
 def balance(kg, xs, z=520):
@@ -142,8 +147,8 @@ def report():
         t = tray(n); lo, hi = poison(n); out += ["", f"{n}: {packs(n)} packs, {packs(n) * p['kwh']:.1f} kWh, {packs(n) * p['kg']:.0f} kg; tray of one half {t[0]} x {t[1]} x {t[2]:.0f} mm; lowest point {lowest(n):.0f} mm above the road; one cell {lo:.1f} to {hi:.1f} g hydrogen fluoride"]
         for l, ok in layouts(n).items():
             if ok: w = sum(weight(n, l).values()); m, s, z = balance(w, middles(n, l)); out.append(f"  {l}: fits; {w:.0f} kg; house {m:.0f}, {m - H['cap']:+.0f} against the cap; hitch {s:.1%}; mass {z:.0f} high")
-            else: out.append(f"  {l}: does not fit" + (f"; {air_left(n):.0f} mm of air to the tire shield instead of {B['shield']['gap']}" if l == "one between, one behind" and tray(n)[0] + 200 < width() else ""))
-    n, l = "RoyPow MBmax14.3H", "one between, one behind"; long, short, _ = tray(n); mid = middles(n, l); d, c = ducts([m + short / 2 + B["shield"]["t"] + B["shield"]["gap"] for m in mid]), lid(short); out += ["", f"{n}, {l}:"] + [f"  {k}: {v:.1f}" for k, v in weight(n, l).items()]
+            else: out.append(f"  {l}: does not fit" + (f"; {air_left(n):.0f} mm of air ahead and behind instead of {B['air']}" if l == "one between, one behind" and tray(n)[0] + 200 < width() else ""))
+    n, l = "RoyPow MBmax14.3H", "one between, one behind"; long, short, _ = tray(n); mid = middles(n, l); d, c = ducts([m + short / 2 + B["air"] for m in mid]), lid(short); out += ["", f"{n}, {l}:"] + [f"  {k}: {v:.1f}" for k, v in weight(n, l).items()]
     out += [f"  pipes {d['mm'][0]:.0f} and {d['mm'][1]:.0f} mm, end {d['end']} above the road; gaps " + ", ".join(f"{k} {v:.0f}" for k, v in d["gaps"].items())]
     out.append("  gas pipes to the nearest door or window, mm: " + ", ".join(f"{k} {v:.0f}" for k, v in pipe_to_openings().items())); out.append(f"  jacket outside at gas of 300 and 500 degrees C: {jacket_outside(300):.0f} and {jacket_outside(500):.0f} degrees C")
     out.append("  crash room behind the rear half, mm: " + ", ".join(f"{k} {v:.0f}" for k, v in crash(n).items()))

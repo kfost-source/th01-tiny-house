@@ -5,10 +5,10 @@
 ## Battery in the floor: one open frame for either of two finished batteries (2026-12-25)
 
 - **Result, on paper:** no finished battery meets both musts, running alone at 48 V and an outlet for a gas pipe. RoyPow MBmax14.3H is first for fire, EPT 48 V first for wiring. None is chosen. **Nobody sleeps aboard with this battery** until a fire engineer says otherwise.
-- **Drawn:** one half between the axle tubes, one behind the wheels, in open steel frames without a gas-tight tray; fire floor, tire shield, guard, pipes at the sun-side rear corner. Hitch 19.2 to 19.4%, lowest point 309 to 312 mm.
-- **Weight:** at least 459 kg (RoyPow) or 437 (EPT); the house is then 45 or 23 kg over 5,670.
-- **Unproven:** spread, leaks under the open frame, ways out at the rear, minutes of the tire shield, frost and heat without insulation, place of the fuse box, valves and plugs.
-- **Checked:** 17 tests; one separate reviewer (12 findings) and the fire study (7), acted on. The open frame has not been reviewed.
+- **Drawn:** one half between the axle tubes, one behind the wheels, in open steel frames without a gas-tight tray; fire floor, fire board on the rails, guard, pipes at the sun-side rear corner. Hitch 19.1 to 19.2%, lowest point 312 to 315 mm.
+- **Weight:** at least 475 kg (RoyPow) or 455 (EPT); the house is then 61 or 41 kg over 5,670.
+- **Unproven:** spread, leaks under the open frame, ways out at the rear, an hour of tire fire (rails hold 21 to 35 minutes), frost and heat without insulation, place of the fuse box, valves and plugs.
+- **Checked:** 18 tests; one separate reviewer (12 findings) and the fire study (7), acted on. The open frame has not been reviewed.
 - **Files:** `reports/gate-3/floor-pack.md`, `floor-pack-sheet.svg`, `sim/floor-pack/`, `tests/test_floor_pack.py`, branch `gate2/floor-pack`, still to be copied to the project's computer. **Next:** cooling, road and gas count the open frame again; questions to makers wait for the owner's yes.
 
 ## Escape ladders at the bed windows and the bath window (2026-12-25)
