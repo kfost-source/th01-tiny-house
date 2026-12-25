@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- What published rules ask of a 30 kWh battery on a towable home, and our two places against them (`reports/gate-3/battery-rules.md`).
 - Compliance matrix: 14 new lines and a result for each of the 57 rules; the ten gaps before registration, insurance or inspection (`reports/gate-3/compliance-status.md`).
 - Truck ratings and driver licences for the 12,500 lb house: `reports/gate-1/truck-and-licence.md`, compliance matrix rows CM-42 and CM-43.
 - **Correction, safety:** nobody sleeps in the house when the forecast low is under -20 °C, also not on shore power. The exception named in an earlier entry below was wrong and is withdrawn after climate's review.

@@ -168,6 +168,12 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** many pass limits are the team's first choice. State licence rules come from summaries. The published NFPA 1192 is unread.
 - **Old results** about the trailer, layout and climate below were made for the 10,000 lb limit and stay as the record of their time.
 
+## Rules for the battery's place (2026-12-25)
+
+- **Result:** no US rule found settles where a 30 kWh battery goes on a towable home. House rules, guidance for us, ask 914 mm to doors and windows and forbid sleeping rooms. As drawn, the side wall ahead of the wheels misses that. For the front wall under the bed it is not shown, and people would sleep above it.
+- **Unproven:** the current RV standards, NFPA 855 chapter 15 and the 2026 electrical code are unread. Meeting 914 mm would not meet our own SAF-01.
+- **Files:** `reports/gate-3/battery-rules.md`, matrix row CM-47.
+
 ## The house against the rules (2026-12-25)
 
 - **Result:** of 57 rules, 9 are met on paper, 6 not met, 34 unknown, 8 do not apply. No rule was found that forbids the house, but it cannot be registered, insured or inspected yet.
