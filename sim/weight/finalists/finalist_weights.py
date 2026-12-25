@@ -47,6 +47,17 @@ def sheet(t, R, like):
     return [f"  {i:2} {q['item'][:60]:61}{q['owner']:12}{q['low']:6.0f}{q['kg']:7.0f}{q['high']:6.0f}" for i, q in enumerate(R[:10], 1)] + ["  known as " + ", ".join(f"{k} {sum(q['kg'] for q in R if q['known'].startswith(k)):.0f} kg" for k in ("SOURCED", "CALCULATED", "ASSUMED", "a rule", "part"))]
 
 
+def packages(t="short"):
+    """The packages for the chosen trailer, with what they do to the hitch and the truck."""
+    H, K = D["hitch"], D["truck"]; _, _, like, _, _ = house(t); rows_ = sets(t, D["packages"][t]); o = []
+    for line, (n, pick) in zip(rows_, D["packages"][t].items()):
+        d = m = l = 0
+        for w in pick: k, s = next((k, s) for k, s in {**D["savings"], **D["bigger"]}.items() if k.startswith(w)); d += s[t][1] * s.get("h", D["h_of_the_others"].get(w)); m += s.get("truck", 0); l += s[t][1]
+        use = H["usual"] * like + d; load = K["people"] + K["always"] + K[t]["hitch"] + m
+        o.append(f"{line[:56 + len(HEAD)]}{m:8}{use:7.0f} {H['worst'] + d:6.0f}{load + use:7.0f} to {load + H['limit']:.0f} kg = {(load + use) * 2.20462:.0f} to {(load + H['limit']) * 2.20462:.0f} lb")
+    return o
+
+
 def sets(t, wanted=None):
     """Each set of savings drawn as a whole, and what then rests on the truck."""
     R, _, like, tot, _ = house(t); K = D["truck"]; o = []
@@ -70,8 +81,7 @@ def main():
         plan.append(f"    into the truck: {truck} kg")
     comp = ["Sets run as a whole. Last columns: kg that move into the truck, and everything on the truck: hitch load at the usual share and likely weight, and at the largest share and the full limit, with hitch, two people, spare wheel, house anchors and what moved in."]
     for t in T: comp += ["", f"{D['trailers'][t]['name']:56}{HEAD}   moved   on the truck", *sets(t)]
-    pack = ["Ways to 7% on the middle and 95% odds under the limit. Bigger changes are hand estimates. Every row holds the base set: little loss, chemicals low, 40 kg of belongings in the truck."]
-    for t in T: pack += ["", f"{D['trailers'][t]['name']:56}{HEAD}   moved   on the truck", *sets(t, {n: D["base"] + p for n, p in D["packages"][t].items()})]
+    pack = ["The gooseneck's way back. Hand estimates. hitch: usual load, and the sway study's worst case moved by what is taken out (limit %d). truck: everything on it at the usual hitch load and at the limit." % D["hitch"]["limit"], "", f"{D['trailers']['short']['name']:56}{HEAD}   moved   hitch         truck", *packages()]
     a, b = (house(t)[3] for t in T); tab += [f"the bumper-pull is lighter in {(b < a).mean():.0%} of the draws, by {np.median(a - b):.0f} kg in the middle", "low and high: 5 and 95% points for the chassis, outermost ends for every other item"]
     for f, o in (("table.txt", tab), ("plan.txt", plan), ("sets.txt", comp), ("packages.txt", pack)): (HERE / f).write_text("\n".join(o) + "\n", encoding="utf-8", newline="\n"); print("\n".join(o), "\n")
 
