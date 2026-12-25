@@ -55,22 +55,22 @@ def middles(name, layout):
 
 def lowest(name):
     """Lowest point of the guard above the road, mm."""
-    s = B["stack"]; return F["floor_underside"] - sum(q[1] for q in s["above"] + s["below"]) - (B["open_frame"]["under"] - s["below"][0][1] if B["packs"][name].get("open") else 0) - B["packs"][name]["size"][2] * B["packs"][name].get("layers", 1)
+    s = B["stack"]; return F["floor_underside"] - sum(q[1] for q in s["above"] + s["below"]) - (B["open_frame"]["under"] - s["below"][0][1] if B["packs"][name].get("open") else 0) - B["packs"][name]["size"][2] * B["packs"][name].get("layers", 1) + B["packs"][name].get("higher", 0)
 
 
 def crash(name):
     """Half behind the wheels, mm: from the battery itself to the body's rear face and to the back of the guard bar."""
     a = B["places"]["split"]["one behind the wheels"][0]; long, short, _ = body(name); end = a + short; cell = end - (short - tray(name)[1]) / 2 - ((tray(name)[1] - B["packs"][name]["size"][1]) / 2 if B["packs"][name].get("open") else C["sides"]); bar = B["duct"]["guard_bar_rear"]
-    return {"battery to body": F["body_rear"] - cell, "battery to bar": bar - cell}
+    return {"battery to body": F["body_rear"] - cell, "battery to bar": bar - cell, "rear tube to bar": bar - end}
 
 
 def ducts(starts):
     """Length of each pipe, weight of both, gaps to what they pass under the floor, height of their end. mm, kg."""
     d = B["duct"]; r = d["pipe"]["outside"]; top = d["panel_top"] + d["end_above_panels"]; (ya, yb), (ua, ub), (xa, xb), yr = d["leave_y"], d["under_bar_y"], d["rise"]["x"], d["rise"]["y"]
     one = [xa - starts[0] + d["pass_y"] - ya + d["pass_y"] - yr + top - d["run_z"], xb - starts[1] + yb - yr + top - d["run_z"]]
-    t = d["things"]; up, low = d["run_z"] + r / 2, d["run_z"] - r / 2; gaps = {k: (low - v if k == "axle tubes top" else v - up) for k, v in t.items()}
+    skin = lambda w: math.pi * (r - w) * w * d["pipe"]["rho"] / 1e6; t = d["things"]; up, low = d["run_z"] + r / 2, d["run_z"] - r / 2; gaps = {k: (low - v if k == "axle tubes top" else v - up) for k, v in t.items()}
     gaps |= {"arms underside": B["arms"]["z"] - B["arms"]["high"] / 2 - up, "rear guard bar, behind it": xb - r / 2 - d["jacket"]["t"] - d["guard_bar_rear"], "sun-side rail": ub - r / 2 - (F["rail_mid_y"] - F["rail_web"] + F["rail_free"])}
-    return {"mm": one, "kg": sum(one) / 1000 * math.pi * (r - d["pipe"]["wall"]) * d["pipe"]["wall"] * d["pipe"]["rho"] / 1e6 + d["brackets_kg"], "gaps": gaps, "end": top, "jacket_kg": 2 * (d["jacket"]["up_to"] - d["run_z"]) / 1000 * (math.pi * ((r / 2 + d["jacket"]["t"]) ** 2 - r * r / 4) * d["jacket"]["rho"] * 1e-6 + d["jacket"]["foil_kg_m"])}
+    return {"mm": one, "kg": (skin(d["pipe"]["wall"]) * 2 * (top - d["run_z"]) + skin(d["pipe"]["low_wall"]) * (sum(one) - 2 * (top - d["run_z"]))) / 1000 + d["brackets_kg"], "gaps": gaps, "end": top, "jacket_kg": 2 * (d["jacket"]["up_to"] - d["run_z"]) / 1000 * (math.pi * ((r / 2 + d["jacket"]["t"]) ** 2 - r * r / 4) * d["jacket"]["rho"] * 1e-6 + d["jacket"]["foil_kg_m"])}
 
 
 def jacket_outside(gas, air=35):
@@ -115,8 +115,8 @@ def closed(name, layout):
     p = B["packs"][name]; long, short, h = tray(name); plate = 2 * long * short * 1e-6; side = 2 * 2 * (long + short) * h * 1e-6; split = layout == "one between, one behind"; f = B["fire_floor"]; along = (short if split else long) if p["n"] == 1 or split else long
     mid = middles(name, layout); q = B["lid"]
     return {"batteries": packs(name) * p["kg"], "trays: stainless steel, 1.2 mm": (plate + side) * B["tray_steel"]["t"] * B["tray_steel"]["rho"] / 1000, "steel lids, 1 mm": plate * 7.85 * 1.1, "ribs on the lids": 2 * round(long / q["rib_pitch"]) * short / 1000 * q["rib_kg_m"],
-            "contactors, pre-charge and measuring in the power bay": 1. * B["power"]["contactors"], "fuses, clamps and service plugs at the batteries": 1. * B["power"]["clamps"], "heater pads": 1. * B["power"]["pads"], "second mouths with membranes, flanges, seals": 4., "cross tubes from rail to rail": arms(name, 1)["kg both halves"], "angles on the rail webs": B["rail_angles"], "ribs under the tray floors": B["tray_ribs"]["kg"],
-            "fire floor over both bays": f["wide"] * sum(f["bays"]) * 1e-6 * f["kg_m2"] + f["edges"]["kg"], "gas pipes to above the roof": ducts([m + along / 2 + B["air"] for m in mid])["kg"],
+            "contactors, control boxes and measuring in the power bay": 1. * B["power"]["boxes"].get(name, B["power"]["contactors"]), "fuses, clamps and service plugs at the batteries": 1. * B["power"]["clamps"], "heater pads": 1. * B["power"]["pads"], "second mouths with membranes, flanges, seals": 4., "cross tubes from rail to rail": arms(name, 1)["kg both halves"], "angles on the rail webs": B["rail_angles"], "ribs under the tray floors": B["tray_ribs"]["kg"],
+            "fire floor over both bays": f["wide"] * sum(f["bays"]) * 1e-6 * f["kg_m2"] + f["edges"]["kg"] + f["hold_down"], "gas pipes to above the roof": ducts([m + along / 2 + B["air"] for m in mid])["kg"],
             "gas filters": B["filter_kg"], "jackets on the gas pipes": ducts([0, 0])["jacket_kg"], "cables straight up into the power bay": cable_kg()} | B["road"]["kg"]
 
 
@@ -129,7 +129,7 @@ def weight(name, layout):
     return w
 
 
-GROUPS = {"batteries": ["batteries"], "hanging: cross tubes, rail angles, frames": ["cross tubes", "angles", "open steel", "trays", "steel lids", "ribs"], "guard with its hangers": ["guard", "hangers"], "fire floor under the house": ["fire floor"], "fire shields on the rails": ["fire shields"],
+GROUPS = {"batteries": ["batteries"], "hanging: cross tubes, rail angles, frames": ["cross tubes", "angles", "open steel", "trays", "steel lids", "ribs"], "guard with its hangers": ["guard", "posts"], "fire floor under the house": ["fire floor"], "fire shields on the rails": ["fire shields"],
           "gas pipes with second mouths": ["gas", "second"], "jackets on the pipes": ["jackets"], "cables, fuses, contactors": ["cables", "contactors", "fuses"], "heater pads": ["heater"], "warning in the cab": ["warning"]}
 
 
@@ -140,7 +140,7 @@ def grouped(name, layout):
 
 def hung(name):
     """What hangs on the arms of one half, kg."""
-    w = weight(name, "one between, one behind"); return sum(w[k] for k in w if not k.startswith(("jackets", "contactors", "cross tubes", "angles", "hangers", "fire", "guard", "fuses", "warning", "gas", "cables"))) / 2
+    w = weight(name, "one between, one behind"); return sum(w[k] for k in w if not k.startswith(("jackets", "contactors", "cross tubes", "angles", "posts", "fire", "guard", "fuses", "warning", "gas", "cables"))) / 2
 
 
 def balance(kg, xs, z=520):

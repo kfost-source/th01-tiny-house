@@ -12,8 +12,8 @@ def test_stored_results_are_fresh(): assert (ROOT / "sim/floor-pack/results.txt"
 
 
 def test_tray_and_height_by_hand():
-    assert K.tray(EPT) == pytest.approx((810 + 48, 465, 250 + 6 + 4)); assert K.lowest(EPT) == pytest.approx(700 - 41 - 20 - 1 - 5 - 250 - 4 - 20 - 27)
-    assert K.between_tubes() == pytest.approx((5670 - 2437 - 150 - 450 + 51 + 14, 5670 - 2437 - 150 + 450 - 51 - 14))
+    assert K.tray(EPT) == pytest.approx((810 + 48, 465, 250 + 6 + 4)); assert K.lowest(EPT) == pytest.approx(700 - 41 - 20 - 1 - 5 - 250 - 4 - 40 - 27)
+    assert K.between_tubes() == pytest.approx((5630 - 2437 - 150 - 450 + 51 + 14, 5630 - 2437 - 150 + 450 - 51 - 14))
 
 
 def test_moving_air_ahead_and_behind():
@@ -23,7 +23,7 @@ def test_moving_air_ahead_and_behind():
     assert not K.layouts("RoyPow S51150A-A")[SPLIT] and not K.layouts("Victron SuperPack NG")[SPLIT]
 
 
-def test_mg_hangs_six_too_low(): assert K.lowest("MG RS230") == pytest.approx(294) and K.lowest(ROY) > 300 and K.layouts("MG RS230")[SPLIT]
+def test_mg_hangs_ten_too_low(): assert K.lowest("MG RS230") == pytest.approx(274 + 10 + 6) and K.lowest(ROY) > 300 and K.layouts("MG RS230")[SPLIT]
 
 
 def test_expion_leaves_room_for_the_pipe():
@@ -31,14 +31,14 @@ def test_expion_leaves_room_for_the_pipe():
 
 
 def test_weight_and_hitch_by_moments():
-    w = K.weight(EPT, SPLIT); kg = sum(w.values()); assert w["batteries"] == 204 and w["fire floor over both bays"] == pytest.approx(1.44 * 1.408 * 19.1 + 2)
+    w = K.weight(EPT, SPLIT); kg = sum(w.values()); assert w["batteries"] == 204 and w["fire floor over both bays"] == pytest.approx(1.44 * 1.423 * 19.1 + 4)
     xs = K.middles(EPT, SPLIT); m, h, _ = K.balance(kg, xs); assert K.balance(kg, [K.centre(EPT, SPLIT)])[1] < h; assert m == pytest.approx(5659 - 403 + kg)
-    lever = (5659 * 2175 - 403 * 4167 + kg / 2 * sum(xs)) / m; assert h == pytest.approx((5670 - 2437 - lever) / 5670)
-    assert K.balance(kg, K.middles(EPT, AHEAD))[1] > h > .188
+    lever = (5659 * 2175 - 403 * 4167 + kg / 2 * sum(xs)) / m; assert h == pytest.approx((5630 - 2437 - lever) / 5630)
+    assert K.balance(kg, K.middles(EPT, AHEAD))[1] > h > .18
 
 
 def test_cross_tubes_by_statics():
-    q = K.arms(ROY, 140); a = (1500 - 858) / 2; iw, iu = (80 * 60 ** 3 - 75 * 55 ** 3) / 12, (60 * 80 ** 3 - 55 * 75 ** 3) / 12; p = 140 * 9.81 * 20
+    q = K.arms(ROY, 140); a = (1500 - 858) / 2; iw, iu = (80 * 60 ** 3 - 72 * 52 ** 3) / 12, (60 * 80 ** 3 - 52 * 72 ** 3) / 12; p = 140 * 9.81 * 20
     tip = p * (598 - (700 - 67 - 123.5)) / 565 / 2; assert q["along"] == pytest.approx(p / 4 * a * 30 / iw + tip * a * 40 / iu, rel=1e-6)
     sag = 140 * 9.81 / 4 * a * a * (3 * 1500 - 4 * a) / 6 / 210000 / iw; assert q["hertz along"] == pytest.approx(math.sqrt(9810 / sag) / 2 / math.pi)
 
@@ -59,7 +59,7 @@ def test_pipes_stand_off_doors_and_windows():
     assert K.pipe_to_openings([(4940, 490)])["glass door"] < 200      # the place given up
 
 
-def test_crash_room(): q = K.crash(EPT); assert q["battery to body"] == 4813 - 3754 - 80 - 20 - 425 and q["battery to bar"] == 4890 - 3754 - 80 - 20 - 425
+def test_crash_room(): q = K.crash(EPT); assert q["rear tube to bar"] == 4890 - 3652 - 625 > 580 and q["battery to body"] == 4813 - 3652 - 80 - 20 - 425 and q["battery to bar"] == 4890 - 3652 - 80 - 20 - 425
 
 
 def test_jacket_by_its_two_heat_flows():
@@ -74,7 +74,7 @@ def test_open_frame_replaces_the_closed_tray():
 
 
 def test_road_parts_are_counted_once():
-    w = K.weight(ROY, SPLIT); assert sum(K.B["road"]["kg"].values()) == pytest.approx(61.0) and sum(k.startswith("guard") for k in w) == 1 and not any("tire" in k for k in w)
+    w = K.weight(ROY, SPLIT); assert sum(K.B["road"]["kg"].values()) == pytest.approx(71.0) and sum(k.startswith("guard") for k in w) == 1 and not any("tire" in k for k in w)
 
 
 @pytest.mark.parametrize("name", [ROY, EPT, "Expion360 Edge"])

@@ -1,92 +1,92 @@
-clear between the rails 1442 mm; between the axle tubes x 2698 to 3468
+clear between the rails 1442 mm; between the axle tubes x 2658 to 3428
 
-RoyPow MBmax14.3H: 2 packs, 28.7 kWh, 224 kg; tray of one half 858 x 465 x 257 mm; lowest point 335 mm above the road; one cell 14.3 to 32.3 g hydrogen fluoride
-  both ahead of the axles: fits; 493 kg; house 5749, +79 against the cap; hitch 20.7%; mass 1560 high
+RoyPow MBmax14.3H: 2 packs, 28.7 kWh, 224 kg; tray of one half 858 x 465 x 257 mm; lowest point 315 mm above the road; one cell 14.3 to 32.3 g hydrogen fluoride
+  both ahead of the axles: fits; 550 kg; house 5806, +136 against the cap; hitch 20.1%; mass 1550 high
   both between the tubes: does not fit
-  one between, one behind: fits; 490 kg; house 5746, +76 against the cap; hitch 18.9%; mass 1560 high
+  one between, one behind: fits; 545 kg; house 5801, +131 against the cap; hitch 18.2%; mass 1551 high
 
-EPT Svenner: 2 packs, 28.7 kWh, 224 kg; tray of one half 858 x 469 x 257 mm; lowest point 335 mm above the road; one cell 14.3 to 32.3 g hydrogen fluoride
-  both ahead of the axles: fits; 488 kg; house 5744, +74 against the cap; hitch 20.7%; mass 1561 high
+EPT Svenner: 2 packs, 28.7 kWh, 224 kg; tray of one half 858 x 469 x 257 mm; lowest point 315 mm above the road; one cell 14.3 to 32.3 g hydrogen fluoride
+  both ahead of the axles: fits; 525 kg; house 5781, +111 against the cap; hitch 20.2%; mass 1554 high
   both between the tubes: does not fit
   one between, one behind: does not fit; 19 mm of air ahead and behind instead of 20
 
-EPT 48 V: 2 packs, 28.6 kWh, 204 kg; tray of one half 858 x 465 x 260 mm; lowest point 332 mm above the road; one cell 14.3 to 32.3 g hydrogen fluoride
-  both ahead of the axles: fits; 473 kg; house 5729, +59 against the cap; hitch 20.7%; mass 1563 high
+EPT 48 V: 2 packs, 28.6 kWh, 204 kg; tray of one half 858 x 465 x 260 mm; lowest point 312 mm above the road; one cell 14.3 to 32.3 g hydrogen fluoride
+  both ahead of the axles: fits; 510 kg; house 5766, +96 against the cap; hitch 20.2%; mass 1557 high
   both between the tubes: does not fit
-  one between, one behind: fits; 470 kg; house 5726, +56 against the cap; hitch 19.0%; mass 1564 high
+  one between, one behind: fits; 505 kg; house 5761, +91 against the cap; hitch 18.3%; mass 1558 high
 
-Vanguard Fi7.0L: 4 packs, 28.0 kWh, 200 kg; tray of one half 924 x 582 x 291 mm; lowest point 301 mm above the road; one cell 0.3 to 0.6 g hydrogen fluoride
+Vanguard Fi7.0L: 4 packs, 28.0 kWh, 200 kg; tray of one half 924 x 582 x 291 mm; lowest point 281 mm above the road; one cell 0.3 to 0.6 g hydrogen fluoride
   both ahead of the axles: does not fit
   both between the tubes: does not fit
   one between, one behind: does not fit; -38 mm of air ahead and behind instead of 20
 
-MG RS230: 2 packs, 23.6 kWh, 190 kg; tray of one half 858 x 465 x 298 mm; lowest point 294 mm above the road; one cell 11.8 to 26.5 g hydrogen fluoride
-  both ahead of the axles: fits; 459 kg; house 5715, +45 against the cap; hitch 20.7%; mass 1566 high
+MG RS230: 2 packs, 23.6 kWh, 190 kg; tray of one half 858 x 465 x 298 mm; lowest point 290 mm above the road; one cell 11.8 to 26.5 g hydrogen fluoride
+  both ahead of the axles: fits; 500 kg; house 5756, +86 against the cap; hitch 20.2%; mass 1558 high
   both between the tubes: does not fit
-  one between, one behind: fits; 456 kg; house 5712, +42 against the cap; hitch 19.1%; mass 1567 high
+  one between, one behind: fits; 496 kg; house 5752, +82 against the cap; hitch 18.4%; mass 1559 high
 
-Flash 51.2 V 210 Ah: 2 packs, 21.4 kWh, 224 kg; tray of one half 678 x 649 x 288 mm; lowest point 304 mm above the road; one cell 5.4 to 12.1 g hydrogen fluoride
+Flash 51.2 V 210 Ah: 2 packs, 21.4 kWh, 224 kg; tray of one half 678 x 649 x 288 mm; lowest point 284 mm above the road; one cell 5.4 to 12.1 g hydrogen fluoride
   both ahead of the axles: does not fit
   both between the tubes: does not fit
   one between, one behind: does not fit; -71 mm of air ahead and behind instead of 20
 
-RoyPow S51150A-A: 4 packs, 30.7 kWh, 260 kg; tray of one half 848 x 774.8 x 225 mm; lowest point 367 mm above the road; one cell 7.7 to 17.3 g hydrogen fluoride
+RoyPow S51150A-A: 4 packs, 30.7 kWh, 260 kg; tray of one half 848 x 774.8 x 225 mm; lowest point 347 mm above the road; one cell 7.7 to 17.3 g hydrogen fluoride
   both ahead of the axles: does not fit
   both between the tubes: does not fit
   one between, one behind: does not fit; -134 mm of air ahead and behind instead of 20
 
-RoyPow S51230L: 2 packs, 23.6 kWh, 190 kg; tray of one half 607 x 580 x 303 mm; lowest point 289 mm above the road; one cell 11.8 to 26.5 g hydrogen fluoride
+RoyPow S51230L: 2 packs, 23.6 kWh, 190 kg; tray of one half 607 x 580 x 303 mm; lowest point 269 mm above the road; one cell 11.8 to 26.5 g hydrogen fluoride
   both ahead of the axles: does not fit
   both between the tubes: does not fit
   one between, one behind: does not fit; -36 mm of air ahead and behind instead of 20
 
-Expion360 Edge: 8 packs, 24.6 kWh, 243 kg; tray of one half 1170 x 498 x 217 mm; lowest point 375 mm above the road; one cell 0.2 to 0.4 g hydrogen fluoride
+Expion360 Edge: 8 packs, 24.6 kWh, 243 kg; tray of one half 1170 x 498 x 217 mm; lowest point 355 mm above the road; one cell 0.2 to 0.4 g hydrogen fluoride
   both ahead of the axles: does not fit
   both between the tubes: does not fit
   one between, one behind: does not fit; 4 mm of air ahead and behind instead of 20
 
-Victron SuperPack NG: 6 packs, 30.7 kWh, 246 kg; tray of one half 919 x 658 x 180 mm; lowest point 412 mm above the road; one cell 5.1 to 11.5 g hydrogen fluoride
+Victron SuperPack NG: 6 packs, 30.7 kWh, 246 kg; tray of one half 919 x 658 x 180 mm; lowest point 392 mm above the road; one cell 5.1 to 11.5 g hydrogen fluoride
   both ahead of the axles: does not fit
   both between the tubes: does not fit
   one between, one behind: does not fit; -76 mm of air ahead and behind instead of 20
 
-AllSpark chassis mount: 6 packs, 30.7 kWh, 308 kg; tray of one half 964 x 598 x 207 mm; lowest point 385 mm above the road; one cell 5.1 to 11.5 g hydrogen fluoride
+AllSpark chassis mount: 6 packs, 30.7 kWh, 308 kg; tray of one half 964 x 598 x 207 mm; lowest point 365 mm above the road; one cell 5.1 to 11.5 g hydrogen fluoride
   both ahead of the axles: does not fit
   both between the tubes: does not fit
   one between, one behind: does not fit; -46 mm of air ahead and behind instead of 20
 
 RoyPow MBmax14.3H, one between, one behind:
   batteries: 224.0
-  contactors, pre-charge and measuring in the power bay: 8.0
+  contactors, control boxes and measuring in the power bay: 28.0
   fuses, clamps and service plugs at the batteries: 12.0
   heater pads: 2.0
   second mouths with membranes, flanges, seals: 4.0
-  cross tubes from rail to rail: 37.4
+  cross tubes from rail to rail: 55.3
   angles on the rail webs: 13.6
-  fire floor over both bays: 40.7
-  gas pipes to above the roof: 30.3
+  fire floor over both bays: 43.1
+  gas pipes to above the roof: 35.0
   gas filters: 0.0
   jackets on the gas pipes: 6.2
   cables straight up into the power bay: 10.5
   guard, slotted steel plate with rims: 34.2
-  hangers of the guard, on the cross tubes: 6.0
+  posts from the cross tubes to the guard, five a tube: 16.0
   fire shields on the rails, outside with skirt: 12.8
   fire shields on the rails, inside: 6.0
   warning in the cab: 2.0
   open steel frames: 40.0
-  pipes 8404 and 6251 mm, end 4972 above the road; gaps axle tubes top 29, cross-members underside 28, rear guard bar underside 15, arms underside 13, rear guard bar, behind it 5, sun-side rail 18
+  pipes 8404 and 6353 mm, end 4972 above the road; gaps axle tubes top 29, cross-members underside 28, rear guard bar underside 15, arms underside 13, rear guard bar, behind it 5, sun-side rail 18
   gas pipes to the nearest door or window, mm: glass door 719, bath window 3736, garden window (fixed) 1382, front door 3759, bed window sun side 5995, bed window door side 6203
   jacket outside at gas of 300 and 500 degrees C: 77 and 109 degrees C
-  crash room behind the rear half, mm: battery to body 514, battery to bar 591
-  the same with others, kg: EPT 48 V 470, MG RS230 456, Expion360 Edge 513; Expion360 in a closed tray
-  cross tubes, RoyPow MBmax14.3H, a half of 135 kg, all ends: along the road 202, up and down 31 of 700 N/mm2; 34 and 42 Hz of 30
-  cross tubes, RoyPow MBmax14.3H, a half of 135 kg, one end missing: along the road 404, up and down 61 of 700 N/mm2; 34 and 42 Hz of 30
-  cross tubes, EPT 48 V, a half of 125 kg, all ends: along the road 188, up and down 28 of 700 N/mm2; 35 and 44 Hz of 30
-  cross tubes, EPT 48 V, a half of 125 kg, one end missing: along the road 375, up and down 57 of 700 N/mm2; 35 and 44 Hz of 30
-  cross tubes, MG RS230, a half of 118 kg, all ends: along the road 185, up and down 27 of 700 N/mm2; 36 and 45 Hz of 30
-  cross tubes, MG RS230, a half of 118 kg, one end missing: along the road 370, up and down 53 of 700 N/mm2; 36 and 45 Hz of 30
-  cross tubes, Expion360 Edge, a half of 147 kg, all ends: along the road 107, up and down 17 of 700 N/mm2; 58 and 72 Hz of 30
-  cross tubes, Expion360 Edge, a half of 147 kg, one end missing: along the road 213, up and down 34 of 700 N/mm2; 58 and 72 Hz of 30
+  crash room behind the rear half, mm: battery to body 616, battery to bar 693, rear tube to bar 613
+  the same with others, kg: EPT 48 V 505, MG RS230 496, Expion360 Edge 548; Expion360 in a closed tray
+  cross tubes, RoyPow MBmax14.3H, a half of 135 kg, all ends: along the road 135, up and down 20 of 700 N/mm2; 41 and 52 Hz of 30
+  cross tubes, RoyPow MBmax14.3H, a half of 135 kg, one end missing: along the road 270, up and down 41 of 700 N/mm2; 41 and 52 Hz of 30
+  cross tubes, EPT 48 V, a half of 125 kg, all ends: along the road 126, up and down 19 of 700 N/mm2; 43 and 54 Hz of 30
+  cross tubes, EPT 48 V, a half of 125 kg, one end missing: along the road 251, up and down 38 of 700 N/mm2; 43 and 54 Hz of 30
+  cross tubes, MG RS230, a half of 118 kg, all ends: along the road 124, up and down 18 of 700 N/mm2; 44 and 55 Hz of 30
+  cross tubes, MG RS230, a half of 118 kg, one end missing: along the road 248, up and down 35 of 700 N/mm2; 44 and 55 Hz of 30
+  cross tubes, Expion360 Edge, a half of 147 kg, all ends: along the road 71, up and down 11 of 700 N/mm2; 70 and 89 Hz of 30
+  cross tubes, Expion360 Edge, a half of 147 kg, one end missing: along the road 143, up and down 23 of 700 N/mm2; 70 and 89 Hz of 30
   one tube end on the rail, EPT 48 V, all ends / one missing, kN: along 6.1 / 12.3, up 1.4 / 2.8, across 4.9 / 9.8
   one tube end on the rail, RoyPow MBmax14.3H, all ends / one missing, kN: along 6.6 / 13.2, up 1.5 / 3.0, across 5.3 / 10.6
   one tube end on the rail, Expion360 Edge, all ends / one missing, kN: along 7.2 / 14.4, up 1.6 / 3.2, across 5.8 / 11.5

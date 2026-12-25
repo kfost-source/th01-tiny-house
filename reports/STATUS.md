@@ -4,9 +4,9 @@
 
 ## Battery in the floor: one open frame, three finished batteries that fit, none chosen (2026-12-25)
 
-- **Result, on paper:** the MG RS230 is the only finished battery found that by its manual works at 48 V and has a gas outlet; 23.6 kWh, 6 mm too low, wants a dry place, not yet read by the other studies. RoyPow, EPT and Expion360 each miss a must. None is chosen. **Nobody sleeps aboard with this battery** until a fire engineer says otherwise.
-- **Drawn:** one half between the axle tubes, one behind the wheels, in open steel frames on cross tubes from rail to rail; fire floor, fire board on the rails, slotted guard, pipes at the sun-side rear corner. Hitch 18.9% to 19.1%, 18.8 asked.
-- **Weight:** at least 456 kg (MG), 490 (RoyPow), 470 (EPT), 513 (Expion360); target 400 not reached. House with everything aboard 42 to 99 kg over 5,670; with the owner's weight plan about 5,572 to 5,629.
+- **Result, on paper:** the MG RS230 is the only finished battery found that by its manual works at 48 V and has a gas outlet; 23.6 kWh, 10 mm too low, wants a dry place, not yet read by the other studies. RoyPow, EPT and Expion360 each miss a must. MG is the first candidate to draw with, none is chosen. **Nobody sleeps aboard with this battery** until a fire engineer says otherwise.
+- **Drawn:** one half between the axle tubes, one behind the wheels, in open steel frames on cross tubes from rail to rail; fire floor, fire board on the rails, slotted guard, pipes at the sun-side rear corner. Hitch 18.2% to 18.4% with the axles at 5.63 m, 18.8 asked: trailer and weight have to settle it.
+- **Weight, control boxes included:** at least 496 kg (MG), 545 (RoyPow), 505 (EPT); target 400 not reached, low cross tubes would save about 37. House with everything aboard 82 to 131 kg over 5,670; with the owner's weight plan about 5,612 to 5,661.
 - **Unproven:** spread, leaks under the open frame, ways out at the rear, an hour of tire fire (rails hold 21 to 35 minutes), Phoenix in summer, live leads up to the power bay, valves and plugs.
 - **Checked:** 21 tests; two separate reviews (12 and 10 findings) and the fire study (7), acted on. The cross tubes that came out of the second have not been reviewed.
 - **Files:** `reports/gate-3/floor-pack.md`, `floor-pack-sheet.svg`, `sim/floor-pack/`, `tests/test_floor_pack.py`, branch `gate2/floor-pack`, still to be copied to the project's computer. **Next:** cooling, road and gas count the open frame again; questions to makers wait for the owner's yes.

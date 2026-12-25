@@ -20,7 +20,7 @@ xs = [a for a, _ in B["places"]["split"].values()]; ys = [mid - long / 2] * 2
 t(X0, 26, f"{NAME}: {K.packs(NAME)} batteries, one between the axle tubes, one behind the wheels" + ("" if layers == 1 else f", {layers} layers"), 17); t(X0, 45, "From above, front of the house left, door side below. To scale. Drawn from the maker's outside size; plugs and valves not drawn")
 r(-137, F["body_rear"], -137, 2283, "#fafafa")
 for s in (-1, 1): r(0, 4800, mid + s * 750 - 15, mid + s * 750 + 15, "#9aa5b1")
-for a in (2533, 3703): r(a - 51, a + 51, mid - 721, mid + 721, "#dfe4ea")
+for a in (2533,): r(a - 51, a + 51, mid - 721, mid + 721, "#dfe4ea")
 for a in (ax - 450, ax + 450):
     r(a - 201, a - 99, mid - 900, mid + 900, "#c9d1d9")
     for y in (mid - 1010, mid + 1010): r(a - 390, a + 390, y - 118, y + 118, "#666")
@@ -29,7 +29,7 @@ for y in ys[:1]:
         for e in (x, x + short - 60): r(e, e + 60, mid - 750, mid + 750, "#8a97a5")
 r(3370, 3650, 380, 780, "#d9e8f5", extra='stroke-dasharray="4 3"'); t(px(3510), py(600), "drains", 11, "middle")
 r(120, 760, 383, 1763, "#d9e8f5"); t(px(440), py(1090), "dirty water", 11, "middle"); r(1860, 2460, 383, 1763, "#d9e8f5"); t(px(2160), py(1090), "dirty water 2,", 11, "middle"); t(px(2160), py(1160), "moved here", 11, "middle")
-tl, ts, _ = K.tray(NAME); GL, GS = B["road"]["guard"]; OUT = B["road"]["rail_board"]["outside"]; backs = (sum(K.between_tubes()) / 2, 3584 + GS / 2)      # the rear guard hangs on the rear axle tube and on the rear half's rear cross tube
+tl, ts, _ = K.tray(NAME); GL, GS = B["road"]["guard"]; OUT = B["road"]["rail_board"]["outside"]; backs = [a + short / 2 for a in K.starts()]      # each guard hangs on its half's two cross tubes
 for m in backs: r(m - GS / 2, m + GS / 2, mid - GL / 2, mid + GL / 2, "#777", "#333", 'fill-opacity="0.35"')
 for s in (-1, 1): r(2300, 4300, mid + s * (750 + OUT / 2) - 15, mid + s * (750 + OUT / 2) + 15, "#8c5a2b", "#5c3a1a")
 for i, (x, y) in enumerate(zip(xs, ys)):
@@ -44,9 +44,9 @@ r(4818, 4890, -60, 2206, "#777"); r(2184, 3366, 1540, 2142, "none", "#6b4fa0", '
 t(X0, SIDE + 5, "From the side"); r(-137, F["body_rear"], 697, 837, "#eee", f=pz); t(px(100), pz(745), "house floor", 11, fill="#666")
 r(0, 4800, *F["rail_z"], "none", "#9aa5b1", 'stroke-dasharray="6 4"', pz); t(px(100), pz(430), "main rail", 11, fill="#666")
 low = K.lowest(NAME); s = B["stack"]; above = [q[1] for q in s["above"]]; top = F["floor_underside"]
-for a, b in ((K.between_tubes()[0] - 14, K.between_tubes()[1] + 14), (3754, 4364)): r(a, b, top - above[0], top - sum(above[:2]), "#c0392b", "#c0392b", f=pz)
+for a, b in ((K.between_tubes()[0] - 14, K.between_tubes()[1] + 14), (3652, 4277)): r(a, b, top - above[0], top - sum(above[:2]), "#c0392b", "#c0392b", f=pz)
 for x in xs:
-    z = top - sum(above[:2]); floor = low + sum(q[1] for q in s["below"][1:]); r(x + (short - ts) / 2, x + (short + ts) / 2, z, floor, "#f2c57c", "#a15c00", f=pz)
+    z = top - sum(above[:2]) + P.get("higher", 0); floor = low + sum(q[1] for q in s["below"][1:]); r(x + (short - ts) / 2, x + (short + ts) / 2, z, floor, "#f2c57c", "#a15c00", f=pz)
 for m in backs: r(m - GS / 2, m + GS / 2, low, low + 27, "#333", f=pz)
 for a in (ax - 450, ax + 450): r(a - 201, a - 99, 284, 436, "#c9d1d9", f=pz); S.append(f'<circle cx="{px(a):.1f}" cy="{pz(390):.1f}" r="{390 * k:.1f}" fill="none" stroke="#555" stroke-dasharray="3 3"/>')
 way([(xs[1] + short - B["air"] - B["arms"]["wide"], d["run_z"]), (rise[0], d["run_z"]), (rise[0], 1000)], pipe, pz); r(4818, 4890, 560, 660, "#777", f=pz)
