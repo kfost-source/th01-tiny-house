@@ -52,8 +52,9 @@ The food study counts 33 minutes a day in all, 25 without mushrooms. The round a
 1. **Two weeks before:** plant no new vines or shoots that would be at their tallest on the road.
 2. **Two days before:** pick all that is ripe, cut all shoots, tie vines to the frame.
 3. **Mushrooms:** fill no new bags in the last 40 days, they would give nothing in time. Keep picking until the day before, throw all bags away closed, carry only dry straw. Then the time before the move costs no harvest.
-4. **On the road:** lamps off, loop pumps on (`reports/gate-1/spare-weight-food.md`).
-5. **On arrival:** top up the loops, sow shoots the same day, fill the first two straw bags.
+4. **Water:** stop feeding the loops three days before; the tanks travel with 12, 8 and 5 L, the roots stay wet, lamps off, all three pumps on. The whole day step by step: [moving day](moving-day.md).
+5. **On arrival, before 17:00:** one delivery of 20 L for each loop, then the lamps; sow shoots the same day, fill the first straw bags.
+6. **Proposed:** take the closed bags that still grow in the dark along. A move then costs about 1 kg of mushrooms instead of 10.
 
 ## Seed, straw and salts to carry for a month
 

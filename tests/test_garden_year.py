@@ -66,3 +66,11 @@ def test_grow_trial_table_is_current():
     assert b.g_day_exp["lettuce"] == pytest.approx(.25 * 14 * 8.37, abs=.06)
     assert b.week9_kg_exp["lettuce"] == pytest.approx(3 * 26 * .25 / 3 * 14 * 8.37 / 1000, abs=.01)                     # three batches of a third of the tub, 26 days each
     assert b.week9_kg_exp["chard"] < .6 * b.g_day_exp["chard"] * 45 / 1000                                           # most of what chard earned in 45 days is still on the plant
+
+
+def test_moving_day_page_agrees_with_its_sums():
+    import moving_day as m
+    text = (ROOT / "garden/moving-day.md").read_text(encoding="utf-8"); hot = m.DRINK["driving, lamps off, hot bright day"]
+    assert sum(l["moves"] for l in m.LOOPS.values()) == 25 and [round(m.lasts(l["moves"], n, hot)) for n, l in m.LOOPS.items()] == [40, 30, 36] and "| **40** | **30** | **36** |" in text
+    assert round(sum(m.need(n, hot) for n in m.LOOPS)) == 21 and m.tipped(8, .4, .28, .76)[1] > .03 and m.tipped(8, .4, .76, .28)[1] == 0
+    h = m.harvest(); assert round(h["mushrooms_none_taken"], 1) == 9.9 and round(h["mushrooms_dark_bags_taken"], 1) == 1.1
