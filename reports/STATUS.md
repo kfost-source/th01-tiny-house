@@ -2,6 +2,17 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Interior materials, colors and light (2026-12-25)
+
+- **Proposed (DEC-043, provisional):** "Quiet oak" for the shorter gooseneck: pale walls, oiled oak only on low fronts, table and headboard, pale linoleum, moss green wool, aluminium honeycomb board.
+- **On paper:** weight about equal to today's list, garden blind included. Fixed finishes hold 625 against 3,166 MJ. Lamps 37 W, 45 Wh a day. Materials about $5,585, $3,500 more than today's.
+- **Biggest risk:** 60 kg or more if the board only comes with 1.0 mm skins.
+- **Affects others:** the room stores about 4 times its air's moisture, not 6 (3.0 to 5.8), so the moisture study should run 3 and 4. The garden's lamps need a blind in four parts, 9.3 kg, and a fixed strip up to the skylight that also shuts an air path. The blind has no line in the weight list.
+- **Files:** `reports/gate-2/interior-scheme.md`, `interior/scheme/`, `decisions/DEC-043.md`, `tests/test_interior_scheme.py`.
+- **Checked:** by a separate reviewer, 12 findings, acted on or stated; the corrections were not reviewed again.
+- **Unproven:** every built-up piece in a fire, damp or on the road; the board's fire class; all light figures (hand sums); board areas. Pictures are impressions.
+- **Next:** written proof of the board; samples only with the owner's yes; furniture details into CAD.
+
 ## Which test and design stand behind each rule (2026-12-25)
 
 - **Result:** 0 of 68 requirements have passed their virtual test, and no real test has started. 22 have at least a design, a numbered virtual test and a planned real test; for 14 of these the virtual test already misses its limit. 7 rules have no test of any kind, 12 no planned real test, 37 nothing designed or no file that names them. The page lists them, worst first.
