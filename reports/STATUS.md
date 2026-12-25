@@ -497,7 +497,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 - **Result:** of 57 rules, 9 are met on paper, 6 not met, 34 unknown, 8 do not apply. No rule was found that forbids the house, but it cannot be registered, insured or inspected yet.
 - **First gaps:** no home state, no inspector for a self-built full-time home, frame and weight not proven, no accepted battery place. All ten with who can close them are in the report.
-- **Second floor plan checked** (`reports/gate-3/plan-2-against-rules.md`): front door and way past the table better; stair headroom worse. Before version 3 is final: draw rear guard, steps, lamps and climate unit together; bath window hole from 860 mm; stair landing at 700 to 710 mm; settle the weight, 5,459 or 5,543 kg.
+- **Second floor plan checked** (`reports/gate-3/plan-2-against-rules.md`): front door and way past the table better; stair headroom worse. Before version 3 is final: draw rear guard, steps, lamps and climate unit together, with the unit counted as the rearmost point; bath window hole from 860 mm; settle the weight, 5,459 or 5,543 kg.
 - **Unproven:** the RV standard is unread, most states too. Checked by one reviewer; the corrections were not reviewed again.
 - **Files:** `reports/gate-3/compliance-status.md`, `requirements/compliance-matrix.csv` (columns result and result_reason).
 
