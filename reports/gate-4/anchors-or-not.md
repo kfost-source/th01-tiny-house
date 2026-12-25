@@ -17,7 +17,7 @@
 
 **Why 8 on dry ground too, not 10:** 8 is shell's 15 less the 7 for a wrong forecast. For dry ground nobody has worked out a figure for the straight straps; 10 would need a real 17. If shell shows 17, 10 comes back. With a forecast error of 3.5 a forecast of 8 passes a real 15 on about 2 nights in 100, a forecast of 10 on about 8.
 
- The house stands level to 1 degree in both cases: shell's reviewed figures name no steeper ground. A lawn gets dew on most nights, so for a lawn take the wet column. On asphalt "six" means rated eyes. **With a strap lost nobody stays.** So all six loops are looked at before going to bed.
+ The house stands level to 1 degree in both cases: shell's reviewed figures name no steeper ground. A lawn gets dew on most nights, so for a lawn take the wet column. On asphalt "six" means rated eyes. **On ice, packed snow or slick mud nobody sleeps, straps or not:** the house would slide about 0.4 m at a real 15 (shell). **With a strap lost nobody stays.** So all six loops are looked at before going to bed.
 
 **So in practice nobody sleeps without anchors.** A forecast gust of 3 m/s is an almost still night, and few nights stay that calm. Whoever wants to sleep in the house needs a place with six anchors.
 

@@ -46,10 +46,10 @@
 **Yes, with the stand and about $20 more (ASSUMED), if done like this.** The older pass mark in [anchor-stand.md](anchor-stand.md) is 50 mm.
 
 1. The mark must be independent: a straight batten on two pegs, each at least 1 m from the anchor and from the tripod's feet, which press the soil down. Not the house, not the tripod.
-2. Two rulers on the anchor's head, up and sideways. Together = root of the two squares: 25 up and 25 sideways are already 35.
-3. Zero before the first pull, not after the light one. Else the slack that a storm takes up is left out.
+2. Two rulers on the anchor's head, up and sideways. **What counts is the way along the strap** (shell): 0.64 x up + 0.77 x sideways at 40 degrees. 20 up and 20 sideways are 28.
+3. **Pull to about 1 kN, mark, then the first full pull counts** (shell). A second pull reads less and proves nothing.
 4. Read at the full number after one minute, from 3 m away with a phone's zoom or a glass. **Nobody bends over a tight line.**
-5. Reading error about 3 mm, batten 2 (ASSUMED). **So pass at 30, not 35.** It must stand still at the end of the minute.
+5. Reading error about 3 mm, batten 2 (ASSUMED). **So pass at 30, not 35** (adopted by shell). It must stand still at the end of the minute.
 
 - The stand pulls 15.6 to 17.5 kN in all, not 14. So the head moves more than under a strap: on the careful side, and some good anchors will fail.
 - **A pull on dry ground says nothing about the same anchor after rain.** The figure counts for the ground it was measured on.
