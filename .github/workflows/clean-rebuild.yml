@@ -3,7 +3,7 @@ name: clean rebuild
 on:
   workflow_dispatch:
   push:
-    paths: [requirements.txt, tools/rebuild.py, "tests/*.py", "data/weather/**", .github/workflows/clean-rebuild.yml]
+    paths: [requirements.txt, tools/rebuild.py, "data/weather/**", .github/workflows/clean-rebuild.yml]
 permissions: {contents: read}
 jobs:
   rebuild:

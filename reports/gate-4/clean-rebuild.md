@@ -4,12 +4,12 @@
 
 **Result: now yes on a clean Linux machine, for everything the rebuild command covers. Before today it was no.** SYS-018 is still not met: it asks for a person outside the team, and for a release, and there is none.
 
-| | Before: `main` at 1275b2c, following the README | After: commit 6ee71c8, weather stored |
+| | Before: `main` at 1275b2c, following the README | After: commit 95709e6, joined with `main` 17aa5fd |
 | --- | --- | --- |
 | Machine | Fresh cloud container, Python 3.12 | GitHub's own Ubuntu 26.04 machine, Python 3.12.16, nothing of ours on it |
-| Steps passed | 10 of 22 (one more not noted) | **22 of 22** |
+| Steps passed | 10 of 22 (one more not noted) | **25 of 25** (the build plan added three) |
 | Time | 93 s | about 2 minutes, and as long again to install |
-| Log | Not kept | [run 51699222799](https://github.com/kfost-source/th01-tiny-house/actions/runs/51699222799) |
+| Log | Not kept | [run 51702563050](https://github.com/kfost-source/th01-tiny-house/actions/runs/51702563050) |
 
 **What was wrong:** the README did not name build123d, matplotlib, scipy, FreeCAD or Blender, so ten steps failed (scipy had been added by hand). In the container the weather step failed too, but only because that container may not reach NASA. On GitHub's machine the first clean run (commit 3879dcb) fetched the weather by itself and passed too.
 
@@ -21,34 +21,37 @@ Tools on the clean machine: FreeCAD 26.3 (`FreeCAD_26.3-Linux-x86_64.AppImage`, 
 
 ```
 parameters     pass   159 parameters checked, 0 errors
-tests          pass   19 passed in 1.73s
+tests          pass   19 passed in 1.33s
 mass roll-up   pass   frame checked in detail for 4536 kg, less 10%: NOT ENOUGH for 5175 kg, a frame for
 power          pass   | Rack | 8 | 8.0 |
-power tests    pass   15 passed in 0.25s
+power tests    pass   15 passed in 0.26s
 layout         pass   layout B front bath: pass
 space model    pass   clashes: none
-layout tests   pass   19 passed in 44.78s
+layout tests   pass   19 passed in 35.26s
 frame loads    pass   aluminium 10 in channel, 6.1 lb/ft   S 269 cm3, 9.0 kg/m, 1 g 31 N/mm2, 3 g safety
 frame mass     pass      frame with coupler and jacks 544 / 642 / 774 kg (budget 420); running gear 311 
 frame 3D       pass   bars under the asked safety of 1.5: 0
 chassis model  pass   clashes, axles back, wheels up: running gear and exhaust: none
 frame joints   pass   joints under the asked safety: 0
-chassis tests  pass   10 passed in 47.56s
+chassis tests  pass   10 passed in 45.32s
 budgets        pass   Atlanta             19.88                  17.95            7.14              1.31
-CAD route rules pass   55 passed in 9.60s
-CAD route test parts pass   time: FreeCAD 5 s, all 20 s
-CAD equipment  pass   time: FreeCAD 6 s, all 14 s
-CAD joints     pass   time: FreeCAD 7 s, all 15 s
+CAD route rules pass   55 passed in 10.30s
+CAD route test parts pass   time: FreeCAD 4 s, all 20 s
+CAD equipment  pass   time: FreeCAD 4 s, all 14 s
+CAD joints     pass   time: FreeCAD 6 s, all 13 s
 CAD equipment weights pass   all four |  |  |  |  |  | 70.6 | 73.5
-CAD equipment rules pass   16 passed in 5.79s
-requirements   pass   Total execution time ........................................ 5.04s
+CAD equipment rules pass   16 passed in 4.13s
+requirements   pass   Total execution time ........................................ 4.74s
+build plan     pass   build plan: 69 steps, all links good, 18 files up to date
+service and set-up pass   service tables up to date
+build plan tests pass   16 passed in 4.85s
 ```
 
-The same run passed every other test in the repository: **240 passed, 6 skipped.** The six need the dosing machine's own project.
+The same run passed every other test in the repository: **343 passed, 6 skipped.** The six need the dosing machine's own project.
 
-**The first run with the newest `main` found a real fault:** 25 of 25 steps passed on Linux, but 15 tests failed when all tests run together, because two programs are both called `size.py` and one test loaded the wrong one. Each test file passed by itself, so nobody had seen it. Cured in `tests/test_garden_year.py`.
+**The run before it found a real fault in `main`** ([51700952623](https://github.com/kfost-source/th01-tiny-house/actions/runs/51700952623)): 25 of 25 steps passed on Linux, but 15 tests failed when all tests run together, because two programs are both called `size.py` and one test loaded the wrong one. Each test file passed by itself, so nobody had seen it. Cured in `tests/test_garden_year.py`. `tests/test_names.py` now fails when two files that tests load share a name, and the check on every pull request runs all tests in one go, about 3 minutes instead of a few seconds.
 
-**One run before that failed** ([51699026368](https://github.com/kfost-source/th01-tiny-house/actions/runs/51699026368)): Blender's download server refused the file, so the rebuild was skipped. The download now tries again up to five times.
+**An earlier run failed** ([51699026368](https://github.com/kfost-source/th01-tiny-house/actions/runs/51699026368)): Blender's download server refused the file, so the rebuild was skipped. The download now tries again up to five times.
 
 "Pass" for the mass roll-up means that the script ran. **It still says that no frame has been checked for the present weight.**
 

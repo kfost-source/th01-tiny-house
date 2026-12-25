@@ -40,7 +40,7 @@ Gate 4 asks that all of them pass or have an accepted plan. The plan is the colu
 | **VT-22** Daylight | Part | 50% asked, 91% found for the lower floor of the long gooseneck and 94 to 96% for the first house. Glare not judged | `sim/daylight/`, `interior/daylight.csv` † | Glare at table and work place; the chosen house | Layout |
 | **VT-23** Eight headings | **Not started** | The house model only faces south | – | Turn the model; SYS-016, SYS-017 | Digital twin |
 | **VT-24** Glass on the road | **Not started** | – | – | Shock, twist, stones, side wind | Shell |
-| **VT-25** Rebuild from GitHub | Part | From the old README it failed. With the full package list all 22 rebuild steps and 240 further tests pass on GitHub's own clean Linux machine. On a clean Windows machine 22 of 25 steps pass, Blender crashes in three. No outsider, no release yet | [clean rebuild](clean-rebuild.md) † | Repeat on the release; then a person outside the team, for SYS-018 | This work, then an outsider |
+| **VT-25** Rebuild from GitHub | Part | From the old README it failed. With the full package list all 25 rebuild steps and 343 further tests pass on GitHub's own clean Linux machine. On a clean Windows machine 22 of 25 steps pass, Blender crashes in three. No outsider, no release yet | [clean rebuild](clean-rebuild.md) † | Repeat on the release; then a person outside the team, for SYS-018 | This work, then an outsider |
 
 ## One next step for each test that misses or is partly done
 
