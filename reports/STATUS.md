@@ -2,6 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Steps at both doors, version 2 (2026-12-25)
+
+- **Done:** one flight for both doors, treads level on hinged links. On paper it carries two people, gives way for 288 mm when the house sinks and follows for 280 when it rises. Four ways compared, a bought rated step among them (DEC-062). A separate reader looked twice; the last five mends are covered by sums and tests only.
+- **Weight:** 22 kg more in the house: about 5,752 kg in the middle, 82 over 5,670. Truck 17 kg more.
+- **Unmet today:** wet with salt 5,400 ohm to the first tread, 24,000 asked. A wheel caught fast still props up the house. The front steps are lost if the front falls off its legs. **The rear door stays outside the count of ways out until load test, wet test and trials are passed.**
+- **Files:** `reports/gate-2/door-steps.md`, `sim/door-steps/`, `tests/test_door_steps.py`. Six CalculiX files are prepared, NOT RUN.
+- **Next:** CAD draws them; shared numbers, loading plan (three truck boxes, about 100 litres) and SAF-40 follow the list on that page; then the runs, then a first sample.
+
 ## Shared numbers, revision 17, and the house weighed again (2026-12-25, night)
 
 - **On paper the house is still over its limit: 5,729 kg in the middle, 59 over 5,670.** 9 of 10 draws lie between 5,454 and 6,010; really under with 36% odds, through the departure check with 16%. Empty, without water and belongings, about 5,552 (5,277 to 5,833). 18 kg lighter than before: dryer 24 out, garden duct and flap 3, trays 1 and battery guard 2 in. CALCULATED from mostly ASSUMED weights.

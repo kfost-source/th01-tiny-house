@@ -1,0 +1,92 @@
+CALCULATED by steps.py from ASSUMED sections. Design stage: building, load test and trial still to come. Loads: two people, 2 kN each (1.5 times 300 lb), on the front edges, 165 off the middle.
+rise 196.25 and going 255, plate 60 under the floor; 37.6 degrees on level ground; slings stop at 65, folded at 17.8
+
+GLASS FIBRE AND PIVOTS: stress, limit, factor, asked
+  link, level ground, 2 kN each on treads 1 and 2: 39 of 207, 5.37 times, 2.5 asked
+  link, level ground, 2 kN each on treads 2 and 3: 27 of 207, 7.80 times, 2.5 asked
+  link, house sunk 100, treads 1 and 2: 42 of 207, 4.89 times, 2.5 asked
+  link, lower end in the air at the slings, treads 2 and 3: 62 of 207, 3.31 times, 2.5 asked
+  link, lower end in the air, both on tread 3: 66 of 207, 3.14 times, 2.5 asked
+  link's two walls against the pivot, worst case: 34 of 90, 2.67 times, 2.5 asked
+  pivot of 16, bent from plug to link: 241 of 450, 1.87 times, 1.5 asked
+  front crossbar, 2 kN in the middle of the edge: 57 of 207, 3.62 times, 2.5 asked
+  grating's edge, 2 kN on three bars: 38 of 207, 5.48 times, 2.5 asked
+  plate's inner edge, 2 kN in the middle, third bar and four bars of the grating: 52 of 207, 3.97 times, 2.5 asked
+  rail post, 890 N sideways at the rail's upper end: 74 of 207, 2.78 times, 2.5 asked
+  rail post's welded aluminium knee, same push, against yield beside a weld: 66 of 105, 1.59 times, 1.5 asked
+  crossbar beside the rail's socket, the same push: 71 of 207, 2.92 times, 2.5 asked
+  crossbar's middle, the same push and a person of 1,334 N on the tread's edge: 75 of 207, 2.75 times, 2.5 asked
+  plate's front crossbar over the holder's jaw, link and sling added: 67 of 207, 3.11 times, 2.5 asked
+  first tread's rear crossbar at the sling: 73 of 207, 2.83 times, 2.5 asked
+  one sling, N against its working load: 5686 of 9810, 1.73 times, 1.0 asked
+  the other sling gone, N against its working load: 7503 of 9810, 1.31 times, 1.0 asked
+  the other sling gone, first tread's rear crossbar: 97 of 207, 2.14 times, 1.5 asked
+
+FRAME AND HOLDERS: stress, yield, factor, asked
+  rear: guard bar, twist, tube 100 x 72 x 6, all at one end: 71 of 345, 4.83 times, 1.5 asked
+  rear: one arm 12 x 100 at the rail's end, 79% on it, a third person on the plate: 172 of 345, 2.00 times, 1.5 asked
+  rear: the same, all on one arm: 217 of 345, 1.59 times, 1.5 asked
+  rear holder: leg 50 x 8 beside the pin's hole of 26: 175 of 345, 1.97 times, 1.5 asked
+  rear holder: pin of 25 under the bar, bent, lever 16: 351 of 640, 1.82 times, 1.5 asked
+  rear holder: post of two flats 50 x 8: 69 of 345, 4.97 times, 1.5 asked
+  holder arm 12 x 72 under the front jaw, pressed, a third person on the plate's edge: 176 of 345, 1.96 times, 1.5 asked
+  holder arm's inner end, 2 kN at the plate's inner edge: 19 of 345, 18.07 times, 1.5 asked
+  jaw's upper lip, lifted by the rear crossbar: 196 of 345, 1.76 times, 1.5 asked
+  latch, 1 kN outward on one, lever 25: 78 of 345, 4.42 times, 1.5 asked
+  wheel axle of 12, 1.3 kN, lever 30: 230 of 450, 1.96 times, 1.5 asked
+  front, a third person on the plate and the own weight in all rows: arm 60 x 60 x 5 at the sleeve's mouth, y 960: 215 of 345, 1.60 times, 1.5 asked
+  front: post, two plates 90 x 6: 136 of 345, 2.53 times, 1.5 asked
+  front: sleeve 75 x 75 x 6 at the base plate: 141 of 345, 2.44 times, 1.5 asked
+  front: base plate 160 x 20: 162 of 345, 2.14 times, 1.5 asked
+  front: rail's web beside the bolts, over 240, with the 10 mm doubler: 67 of 240, 3.56 times, 1.5 asked
+  front: the doubler itself: 91 of 240, 2.64 times, 1.5 asked
+  front: rail's flanges bent by the twist, floor left out: 119 of 240, 2.02 times, 1.5 asked
+
+SUMS rear_kNm 3.07, one_holder_kNm 2.22, twist_in_rail_kNm 5.07, lift_kN 6.52, push_kN 10.76
+
+HOW IT MOVES, mm
+  house may sink: 288
+  house may rise before the lower end lifts: 280
+  foot goes out when the house sinks 100: 67
+  foot comes in at the stop: 350
+  rise and going at the stop: 292, 136
+  link over the guard bar's corner: level, stop, slings stretched: 49, 14, 10
+  leaf clears the rail, worst angle: rear, front: 120, 20
+  handrail post over the front link: level, stop, slings stretched: 167, 40, 12
+  front fallen, rear up 290 and tipped 10 degrees: lower end over the ground: 138
+
+SINKING HOUSE: force up on both holders together, N; 1,000 allowed. Friction 0.1 to 0.2: wheels, 0.4 to 0.6: wheels stuck, on the runners
+  ground 0 lower, 38 degrees, empty: 11 at 0.1, 24 at 0.2, 58 at 0.4, 112 at 0.6; jams at 1.30
+  ground 0 lower, 38 degrees, a person on the lowest tread: 122 at 0.1, 266 at 0.2, 651 at 0.4, 1256 at 0.6; jams at 1.30
+  ground 50 lower, 42 degrees, empty: 13 at 0.1, 28 at 0.2, 71 at 0.4, 147 at 0.6; jams at 1.13
+  ground 50 lower, 42 degrees, a person on the lowest tread: 142 at 0.1, 315 at 0.2, 802 at 0.4, 1658 at 0.6; jams at 1.13
+  ground 100 lower, 46 degrees, empty: 15 at 0.1, 34 at 0.2, 90 at 0.4, 207 at 0.6; jams at 0.98
+  ground 100 lower, 46 degrees, a person on the lowest tread: 167 at 0.1, 377 at 0.2, 1017 at 0.4, 2336 at 0.6; jams at 0.98
+  ground 200 lower, 55 degrees, empty: 22 at 0.1, 53 at 0.2, 177 at 0.4, 826 at 0.6; jams at 0.69
+  ground 200 lower, 55 degrees, a person on the lowest tread: 246 at 0.1, 592 at 0.2, 1989 at 0.4, 9307 at 0.6; jams at 0.69
+
+FOLDED, mm: angle 18, length 1344, width 680, height 190
+
+WET WITH SALT, ohm; 24,000 asked
+  to a hand or foot at the first tread: 5395
+  to a hand on the rail, 0.6 m up its post: 35395
+  to the ground: 16887
+
+KG
+  plate and three gratings: 8.5
+  eight crossbars: 6.1
+  third bar under the plate: 0.6
+  four links: 3.9
+  16 pivots with plugs and bushings: 4.3
+  foot panels with runners: 2.8
+  rail, two posts: 2.9
+  eight tie bars: 1.0
+  two knees of the rail: 3.0
+  two sockets, slings, clips, quick pins: 3.0
+  one flight, all of it: 36.0
+  two rear holders with pins: 10.8
+  two front arms with pins: 21.9
+  doubler on the rail: 2.3
+  front base plates 5 thicker: 3.4
+  HOUSE, rear steps and what the frame gains, 30 counted so far: 52.5
+  TRUCK, front steps, 41 counted so far: 57.9
