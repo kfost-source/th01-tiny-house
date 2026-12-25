@@ -50,14 +50,14 @@ IT-52 one burst tyre at 88 km/h; 440 mm to the lane's edge
   12 m/s, curve: soft 775 mm FAILS, rim on the road 824 mm FAILS, wheel locked 947 mm FAILS
   the driver holds the truck in its lane in all of these. NOT TESTED: the truck itself, cab warning, wheel nuts, stability control
   not in the limit: the good tyre on that side then carries 1.60 times its rating (load range F), 1.26 times its rating (load range G)
-IT-53 cracked tank, 200 L through 25 mm. Rim 100 mm; 35 mm of it lost when the house stands 3% off level
-  drain 25 mm inside: water stands 115 mm high  level FAILS, off level FAILS; sensor at the low end wet after 4 s PASSES, at the high end also wet PASSES; empty after 13 min
-  drain 32 mm inside: water stands 72 mm high  level PASSES, off level FAILS; sensor at the low end wet after 5 s PASSES, at the high end also wet PASSES; empty after 9 min
-  drain 40 mm inside: water stands 42 mm high  level PASSES, off level PASSES; sensor at the low end wet after 5 s PASSES, at the high end also wet PASSES; empty after 9 min
-  drain 50 mm inside: water stands 22 mm high  level PASSES, off level PASSES; sensor at the low end wet after 6 s PASSES, at the high end it stays dry FAILS; empty after 9 min
-  hole in the side: the jet flies 498 mm, the pan reaches 30 mm past the tank  FAILS
-  if it all ends on the floor: level, only the free floor 26 mm, off level towards an end 75 mm, off level towards a side 46 mm, off level towards a corner 103 mm
-  the two places the rule names: power bay, 1340 mm up  PASSES; battery box, under the floor and partly under the tank, not kept dry by anything drawn  FAILS
+IT-53 cracked tank, 200 L through 25 mm, second run with the stepped tray. Sides 345 mm; 34 mm of it lost when the house stands 3% off level
+  drain blocked: water stands 291 mm high  level PASSES, off level PASSES; a sensor at each end, the first wet after 0 s PASSES; 200 L stay in tank and tray
+  drain 25 mm inside: water stands 167 mm high  level PASSES, off level PASSES; a sensor at each end, the first wet after 0 s PASSES; empty after 14 min
+  drain 40 mm inside: water stands 55 mm high  level PASSES, off level PASSES; a sensor at each end, the first wet after 0 s PASSES; empty after 10 min
+  hole in the side: the jet would fly 483 mm; the tray's side stands 10 mm away and 345 mm high, the water in the tank 308  PASSES
+  where the drain comes out under the house is not drawn, and no battery place is settled  NOT SHOWN
+  a burst pipe outside the tray, if 200 L end on the floor: level, only the free floor 26 mm, off level towards an end 75 mm, off level towards a side 46 mm, off level towards a corner 103 mm
+  the two places the rule names: power bay, 1340 mm up  PASSES
   other blocks with electrical parts whose underside (mm) is lower than the water; the height of their sockets and pumps is not drawn: water treatment (0), water heater (100), kitchen (0), garden tanks (0). Higher: dosing machine (175), power bay (1340), breaker panel (1350), climate units (2110), stacked shelves (175), root trays, vines above (500). Under the floor: low power box (-290), battery box (-532)
 IT-54 water heater, as the plumbing design has it
   heater's own vessel 2 L: 3.9 bar from 8 to 65 C  FAILS; 4.8 bar at the cut-out's 80 C, the 4 bar valve opens
@@ -67,6 +67,6 @@ IT-54 water heater, as the plumbing design has it
   5 L vessel, its air warmed by the heater: to 8 C 3.1 bar PASSES, to 35 C 3.5 bar FAILS, to 65 C 3.9 bar FAILS; charge lost 3.7 bar FAILS. 8 L, air at 65 C: 3.7 bar FAILS
   probe stuck: 65 to 80 C in 11 min, then the own cut-out  PASSES. If nothing stops it: 100 C after 25 min, 2.3 kg of steam an hour, dry 6.3 h later
   too hot: 4 parts see it, by the design's intent; with any one dead another still acts  PASSES, if they share no contact and no supply
-  empty, house valve open: 2 parts see it, by the design's intent; with any one dead another still acts  PASSES, if they share no contact and no supply
-  empty, house valve shut: 1 part sees it, by the design's intent; with any one dead nothing stops the heat  FAILS
+  empty, house valve open: 3 parts see it, by the design's intent; with any one dead another still acts  PASSES, if they share no contact and no supply
+  empty, house valve shut: 2 parts see it, by the design's intent; with any one dead another still acts  PASSES, if they share no contact and no supply
   temperature valve, 99 C and water at 105 C or less with everything else stuck: NOT SHOWN, no valve chosen; it must carry 1440 W or more. The heater's own valve opens at 6 bar, not 4

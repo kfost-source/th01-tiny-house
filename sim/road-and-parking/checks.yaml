@@ -36,6 +36,7 @@ chains:                      # IT-46
 wind:                        # IT-47
   gust: 20.0
   speed: 24.44               # 88 km/h, DEC-030
+  steps: [[8, 88], [10, 88], [12, 72], [14, 48]]               # m/s and km/h: highest gust and speed of each step in handbook/routines/2-before-driving-off.md, provisional. ADDED 2026-12-25
   air: 1.225
   side: [0.9, 1.2, 1.5]      # side force over dynamic pressure of the total wind and side area
   roof: [0.0, 0.3, 0.6]      # lift over the same pressure and the plan area

@@ -1,6 +1,6 @@
 # What must be true before anyone sleeps in or tows this house
 
-2026-12-25. **Today nobody may sleep in it and nobody may tow it.** The house exists only on paper, and of the 56 lines below **30 fail on paper, 20 are not shown and 6 hold in part.** None is proven.
+2026-12-25. **Today nobody may sleep in it and nobody may tow it.** The house exists only on paper, and of the 56 lines below **28 fail on paper, 22 are not shown and 6 hold in part.** None is proven.
 
 **How to read it.** *Fails*: our own sums say it misses the limit. *Not shown*: no result, or parts not chosen or drawn. *Partly*: some of the limit holds on paper. Nothing was measured, so "holds" never means more than "on paper". Owner is the kind of work that must close the line; all full limits are in the [safety rules](../../requirements/safety-and-legal.sdoc). The state comes from the rules' own notes, their newest text on branch `gate2/shorter-gooseneck`, and the [virtual tests](which-tests-can-run.md).
 
@@ -13,7 +13,7 @@
 | **Fire and ways out** | | | |
 | After the smoke alarm everybody has 3 minutes or more to get out | SAF-10 | **Fails:** 30 to 55 seconds are left by the first sum. By a newer one about 114 (36 to 199) for a fire in the bed with today's bedding, and about 36 for two people at the table in a kitchen fire | Fire |
 | Two ways out of the bed, also when the bed itself burns | SAF-40 | **Fails** for a fire in the bed; no window chosen | Fire, layout |
-| Both people are on the ground within 60 seconds | SYS-011 | **Fails:** about 70 seconds, times guessed | Fire, layout |
+| Both people are on the ground within 60 seconds | SYS-011 | **Fails:** 53 seconds with a window each, 71 with one jammed, 83 to 99 with a person who needs help; times guessed | Fire, layout |
 | Every alarm sounds different, wakes people and says what to do | SAF-44 | **Not shown:** no list of sounds, no sounder chosen | Controls |
 | Going back in after an alarm: who decides, with which meter | SAF-45 | **Not shown:** no meters or values chosen | Fire |
 | Every protection can be tested, and is | SAF-41 | **Not shown:** half of them have no part chosen | Controls |
@@ -35,7 +35,7 @@
 | Any one failure leaves light, air, alarms and water | SYS-006 | **Fails:** 72 of 116 single failures still hurt or stop something | Electrical, controls |
 | Everything important also works by hand, without the server | SYS-007 | **Fails:** missing are a fuel tap for the diesel heater, a switch for the water heater and others | Controls |
 | Straps on every night, and they hold the storm; each anchor pull-tested | SAF-17 | **Fails:** three straps a side hold on paper up to a gust of 22 m/s (49 mph), when people must already be gone. The 45 m/s storm is not shown, weak ground is too weak | Shell |
-| A car or a shelter within reach, and reserve water | SAF-43 | **Not shown:** no checklist asks for it | Owner's guides |
+| A car or a shelter within reach, and reserve water | SAF-43 | **Not shown:** the arriving page asks for it now; nobody has tried it in the cold | Owner's guides |
 | Snow, hail and a person on the roof | SAF-29 | **Fails** beside the skylight by sag; hail not studied | Shell |
 | Stands on legs that hold twice their load, never tips | SAF-16 | **Fails:** front legs 1.5 to 1.7 times on uneven ground; rear jacks need about 28 kN, the rule asks only 20. It does not tip | Trailer |
 | Does not roll away on a slope | SAF-27 | **Fails** on wet grass and ice; holds on a road while the wheels keep their weight | Trailer |
@@ -44,8 +44,8 @@
 | No Legionella in the hot water | SAF-12 | **Fails:** drinking water gets too warm in a hot summer. The newest design flushes by itself, but keeps pipes at 43 to 45 °C; a specialist must judge that | Plumbing |
 | Drinking water cannot be polluted | SAF-11 | **Partly:** drawn right, not tried | Plumbing |
 | Caught water is never drunk by mistake | SAF-13 | **Not shown** | Plumbing |
-| The water heater cannot burst or burn dry | SAF-34 | **Fails:** one dead sensor can leave an empty heater on | Plumbing |
-| A cracked tank does not flood the house or reach the battery | SAF-35 | **Fails:** no pan drawn, water sprays past any that fits | Plumbing |
+| The water heater cannot burst or burn dry | SAF-34 | **Not shown:** on paper any one dead sensor is now covered; too much pressure if the vessel loses its charge, and the last valve is not chosen | Plumbing |
+| A cracked tank does not flood the house or reach the battery | SAF-35 | **Not shown:** on paper the new tray holds the water; where its drain comes out is not drawn | Plumbing |
 | Leaks are shut off within a minute | SYS-009 | **Fails** for a hidden leak while a tap runs, and at the tank | Plumbing, controls |
 | Shower with reused water stays locked off until germ tests pass | SAF-33 | **Not shown:** no lock drawn | Plumbing |
 | Used water goes where the law allows | LEG-04 | **Partly:** met on paper | Plumbing |
