@@ -1,0 +1,14 @@
+SIMULATED, sections and places ASSUMED. Largest load on one front and one rear leg, kN, house on its tyres, worst of both sides and of the shell giving no help or full help against twist
+
+gooseneck, 1 m shorter
+  all legs firm: front 13.6, rear 0.2; tyres carry at least 56%
+  one front leg sinks 20 mm: front 19.9, rear 1.7; tyres carry at least 57%
+  one rear leg sinks 20 mm: front 13.6, rear 0.2; tyres carry at least 56%
+  one front leg gone: front 26.4, rear 2.2; tyres carry at least 57%
+  one rear leg gone: front 13.6, rear 0.2; tyres carry at least 56%
+  one tyre flat: front 21.1, rear 6.5; tyres carry at least 47%
+  all legs wound 10 mm too far: front 13.7, rear 2.4; tyres carry at least 56%
+  anchor test, 10 kN down at one front leg: front 23.6, rear 0.2; tyres carry at least 48%
+  anchor test, 20 kN down at one front leg: front 33.6, rear 0.2; tyres carry at least 42%
+  anchor test, 20 kN down at one rear leg: front 14.7, rear 20.2; tyres carry at least 49%
+  20 kN down at a front leg that also sits 20 mm low on the other side: front 39.9, rear 1.7; tyres carry at least 43%

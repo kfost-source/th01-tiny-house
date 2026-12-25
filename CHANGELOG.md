@@ -4,6 +4,7 @@
 
 - Shell rechecked with floor plan 5, the battery under the floor and frame version 1: false stress from very thin mesh strips found and removed, door corner and hood opening were never weak, back-up bolts moved to the frame's webs and doubled, strips as channels, skylight frame through the roof (`reports/gate-2/shell-version-1.md`). `sim/ground-anchors/six.py` is now `six_straps.py`, because it hid a library of that name.
 - Shell version 1 frozen on paper (`reports/gate-2/shell-version-1.md`): least skin, built-in plates and their spacing, ladder places with a safety-critical strip, larger strengthened corner over the front door, wind as a reserve only.
+- Frame of the 7.4 m gooseneck, version 1 for layout and CAD (`chassis/frame-v1.yaml`, `reports/gate-1/neck-frame.md`): both corners at the riser as bent plate, battery tubes of DEC-055 as cross-members, no crossed braces under the floor, wheel forces that follow the load, about 1,610 kg. Payload the truck needs corrected to 4,200 lb.
 - Food figures corrected for 2.28 m² and 15% leaf loss: 412 / 208 / 49 g a day (`reports/gate-1/food-choices.md`).
 - Newest design changes read against the rules (`reports/gate-3/changes-against-rules.md`): two clashes on paper, the unlisted battery and the gas pipes where a rear lamp belongs; the main fuse has moved to each battery since.
 - Seven states compared for title, number, inspection and fees of a home-built trailer (`reports/gate-3/home-state.md`); whether a battery without a listing can get the RV label (`reports/gate-3/floor-battery-rules.md`).

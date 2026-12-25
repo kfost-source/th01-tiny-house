@@ -1,0 +1,59 @@
+gooseneck, 1 m shorter: body 4.95 m, overall 7.40 m, rails aluminium channel 12 in, 8.3 lb/ft
+  chassis kg: low 1458, likely 1619 (middle of the draws), high 1806, sum of the single likely values 1552; house 5539 (5378 to 5726), margin 2.3% (-1.0% to 5.2%), room under 10% -436, under 7% -266
+  own list, likely 5480 kg, 18% on the hitch: axles 5.50 m, centre of mass 4.49 m behind the hitch, 1.55 m up, hitch 1011 kg
+  own list, likely 5480 kg, 20% on the hitch: axles 5.66 m, centre of mass 4.50 m behind the hitch, 1.55 m up, hitch 1121 kg
+  own list, likely 5480 kg, 22% on the hitch: axles 5.82 m, centre of mass 4.51 m behind the hitch, 1.55 m up, hitch 1233 kg
+  own list, limit 5670 kg, 18% on the hitch: axles 5.52 m, centre of mass 4.50 m behind the hitch, 1.54 m up, hitch 1046 kg
+  own list, limit 5670 kg, 20% on the hitch: axles 5.67 m, centre of mass 4.51 m behind the hitch, 1.54 m up, hitch 1160 kg
+  own list, limit 5670 kg, 22% on the hitch: axles 5.84 m, centre of mass 4.52 m behind the hitch, 1.54 m up, hitch 1276 kg
+  frame alone, shock 3 g: rail 2.57, neck, light 3.21, lap 3.37
+  axle tube by hand at 3 g, 60% on one axle, with the arm's twist: 89 mm square 1.39, 102 mm square 1.88
+  frame alone, braking 0.8 g, all wheels: rail 3.71, neck, light 5.37, lap 5.49
+  frame alone, house brakes dead, truck stops both at 0.5 g: neck, light 2.75, pin beam 2.94, rail 4.72
+  frame alone, side 0.5 g: neck cross-members 2.70, neck, light 2.97, pin beam 3.33
+  frame alone, side 0.4 g and braking 0.4 g: neck, light 3.16, neck cross-members 3.75, pin beam 3.77
+  frame alone, one wheel 100 mm up: axle tube 8.34, rail 8.83, neck, light 9.42
+  shell clamped, shock 3 g: rail 2.65, lap 3.69, lap corner 3.84; twist kNm shell, raised part 0.1, shell 1.9
+  shell clamped, braking 0.8 g, all wheels: rail 3.78, lap 5.81, neck, light 5.92; twist kNm shell, raised part 0.0, shell 0.6
+  shell clamped, house brakes dead, truck stops both at 0.5 g: neck, light 3.25, pin beam 3.60, rail 4.81; twist kNm shell, raised part 0.0, shell 0.6
+  shell clamped, side 0.5 g: hanger 4.26, neck corner 5.28, riser 5.94; twist kNm shell, raised part 1.4, shell 6.3
+  shell clamped, side 0.4 g and braking 0.4 g: rail 4.95, hanger 4.97, neck corner 5.55; twist kNm shell, raised part 1.1, shell 5.1
+  shell clamped, one wheel 100 mm up: axle tube 9.87, rail 10.16, hanger 12.86; twist kNm shell, raised part 0.1, shell 2.6
+  shell hinged, shock 3 g: rail 2.64, lap 3.61, lap corner 3.78; twist kNm shell, raised part 0.6, shell 4.3
+  shell hinged, braking 0.8 g, all wheels: rail 3.76, lap 5.69, neck, light 5.87; twist kNm shell, raised part 0.2, shell 1.4
+  shell hinged, house brakes dead, truck stops both at 0.5 g: neck, light 2.90, pin beam 3.05, rail 4.79; twist kNm shell, raised part 0.2, shell 1.4
+  shell hinged, side 0.5 g: hanger 4.09, riser 5.20, neck cross-members 5.33; twist kNm shell, raised part 5.5, shell 13.8
+  shell hinged, side 0.4 g and braking 0.4 g: hanger 4.80, rail 4.87, riser 5.26; twist kNm shell, raised part 4.4, shell 11.2
+  shell hinged, one wheel 100 mm up: axle tube 9.64, rail 10.05, lap 12.95; twist kNm shell, raised part 0.2, shell 4.8
+  worst cross-member end along kN 0.0, fore-aft 0.3, up 0.1, twist kNm 2.1, upright 0.1, flat 0.2: safety of rail bolts 5.36, angle leg 32.02, tube bolts 1.76; shear on a bolt at the rail and the tube (4.1, 12.6) kN, grip 11.8
+  life, 1 g against what lasts 80,000 km at 0.20 g rms, worst of frame alone, clamped and hinged, over 1 misses: 20.5% on the hitch: hanger 0.70, axle tube 0.87, neck cross-members 0.14, diagonals 0.11, axle brace 0.13, neck 0.68, neck corner 0.55, riser corner 0.73, riser 0.74, pin beam 0.59, lap corner 0.44, lap 0.46, cross-members 0.08, rail 0.72; 22.5% on the hitch: hanger 0.69, axle tube 0.84, neck cross-members 0.15, diagonals 0.12, axle brace 0.19, neck 0.76, neck corner 0.63, riser corner 0.83, riser 0.84, pin beam 0.65, lap corner 0.50, lap 0.53, cross-members 0.10, rail 0.87
+    neck beams and risers: 172, 176, 225
+    laps, gussets at the feet: 92, 108, 124
+    pin beam: 38, 38, 55
+    light cross-members, foot brace, diagonals: 40, 51, 72
+    cover plates, gussets, stiffeners, bolts: 59, 86, 119
+    lower rails: 119, 121, 147
+    aluminium cross-members, outriggers, battery beam: 68, 76, 92
+    joints of the aluminium frame: 18, 27, 38
+    coating of the steel: 6, 12, 20
+    edge beams and outriggers of the raised part: 0, 15, 35
+    tank cradles and battery packers: 5, 9, 15
+    web plates, clip angles, packers: 39, 48, 62
+    axle hangers and mounts for more load: 55, 70, 93
+    gooseneck coupler: 22, 27, 38
+    chains and breakaway: 5, 6, 8
+    hitch beam - 10 mm plates 300 long over and under, coupler sleeve 127 square with 12.7 wall, 6 bolts a side in the overlap: 8, 12, 17
+    sixteen strap points for storms, 21 kN each: 16, 23, 35
+    extra for two rear jacks of 28 kN, beyond the drawn light ones: 10, 16, 23
+    brackets inside the rails every 600 mm: 4, 6, 10
+    two landing legs, 52 kN each: 54, 70, 92
+    rear jacks, lights, tie-down lugs, shelf: 20, 28, 45
+    two 7000 lb axles with brakes, 6 x 4 in tubes: 266, 291, 328
+    crossed flats at the axles and doubled angles: 8, 12, 19
+    small metal not listed, 5% of the frame: 12, 24, 38
+    four 16 in wheels with tyres: 152, 160, 184
+    small parts and brakes that cannot lock: 6, 10, 16
+    web plates at the cross-member ahead of the axles, 300 x 280 x 12.7, longer ones behind the overlap, end plates of 6 mm in the rails' front ends: 6, 8, 12
+    allowance: plate over the front legs for the storm case: 2, 4, 8
+    rear guard for 350 kN with crush tubes, beyond the 35 kg in the house list: 0, 5, 20
+    steel shield behind the tyres, 3 mm: 8, 14, 20
