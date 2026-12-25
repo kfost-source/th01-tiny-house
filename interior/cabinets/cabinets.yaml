@@ -78,7 +78,7 @@ cupboards:
   hob cupboard:
     outer: {W: 595, D: 560, H: 900}
     where: "a type: its place may still move. Its right end is the bay panel, which the weight list already has, so it is not made twice"
-    carries: {drawers: 10, hob and worktop: 14.2}
+    carries: {drawers: 10, hob and worktop: 9}
     parts:
       - [left end with the heater opening, 1, H - 20, D - 20, board, [2, 2], [0, 1], 6, paint]
       - [lining between heater and drawers, 1, H - 210, D - 40, board, [1, 1], [1, 1], 9, in]
@@ -96,7 +96,7 @@ cupboards:
       screws and earth strap: .35          # A
       steel sheet beside and behind the heater: 1.1       # 0.28 m2 of 0.5 mm, C
 drawer_box: {side: 4.4, bottom: 2.7, glue: 1.03, heat_kg: 17, usd: 38}      # 6.5 mm and 4 mm birch for every kind of board; S weights, handbook above
-worktop: {m2: .33, kg: 7.8, note: "20 mm board with laminate on both sides; the same for every kind, not counted in the sums"}
+worktop: {m2: .33, kg: 2.6, note: "20 mm board with laminate on both sides; the same for every kind, not counted in the sums"}
 loads: {down_g: 3, forward_g: .8, side_g: .5, factor: 1.5}        # requirement for things inside, two fixings, one may be open
 wall_bolts: {n: 8, rows: 2, height: 615}
 hinge_screws_apart: 32       # mm, the two screws of a hinge plate, A
@@ -107,10 +107,10 @@ variants:                    # the same cut lists with one change
 house:                       # the plan's blocks: kg in the plan file without appliances, m2 by the box rule of interior/scheme/scheme.py, m2 of end walls that a neighbour already gives, fittings kg (A)
   linen cabinet:        {plan: 9, m2: 1.47, shared: .45, by: bath wall, fittings: .6}
   "cleaning, mushrooms": {plan: 8, m2: 3.84, shared: 1.26, by: bath wall, fittings: 1.2}
-  clothes shelf:        {plan: 3, cut: 1.49, fittings: .3}                          # open: three shelves and two ends, so counted from its real parts
+  clothes cupboard:     {plan: 3, cut: 2.35, fittings: 1.1}      # three shelves, two ends 1.49 m2 and two doors 0.86: the bed fire study wants clothes at the bed behind closed fronts that do not burn easily
   overhead cupboard:    {plan: 9, drawn: overhead cupboard}
-  hob cupboard:         {plan: 20.8, drawn: hob cupboard}                         # 35 less hob 6.4 and worktop 7.8
-  kitchen:              {plan: 19.6, m2: 2.78, shared: .45, by: bay panel 2, fittings: 6}      # 60 less fridge 30, worktop 7.4, sink and tap 3
+  hob cupboard:         {plan: 26.0, drawn: hob cupboard}                         # 35 less hob 6.4 and worktop 2.6
+  kitchen:              {plan: 23.5, m2: 2.78, shared: .45, by: bay panel 2, fittings: 6}      # 60 less fridge 30, worktop 3.5, sink and tap 3
   two seats:            {plan: 10, m2: 2.12, shared: 0, fittings: 2.5}             # cushions
   bath wall:            {plan: 10, wall: 1.89}
   stair wall:           {plan: 12, wall: 2.46}
@@ -120,6 +120,17 @@ house:                       # the plan's blocks: kg in the plan file without ap
 lean:                        # less furniture instead of lighter board, kg saved against the drawn way, C by hand from 5.95 kg/m2 and A fittings
   cloth front instead of the door, cleaning cupboard: 5.0       # 400 x 2,100 door 5.0, hinges and latches .7, cloth and straps back .7
   cloth front instead of the door, linen cabinet: 1.7
-  hanging cloth shelf for clothes instead of board: 6.0         # 9.2 to about 3
   two folding stools instead of two fixed seats: 8.6            # 14.6 to about 6
   lift-out crates instead of three drawers at the sink: 4.0
+shower:                      # 820 x 846 x 2,050; two sides are the house wall and the step, one is a partition, one is the door
+  plan: 53                   # 33 walls and pan at 4 kg/m2 on 8.3 m2, 20 frame, door, tap, drain: sim/weight/savings.yaml
+  parts:                     # [kg, usd, how known]
+    waterproof coat on house walls and ceiling, 4.1 m2 at .5: [2.1, 120, "C from A: epoxy barrier 0.25 mm and two thin top coats; https://totalboat.com/cdn/shop/files/totalboat-totalprotect-tds-102224.pdf"]
+    partition, 1.73 m2 of 15 mm aluminium honeycomb, same coat: [9.9, 410, "C, 5.2 and .5 kg/m2"]
+    tray 800 x 800 x 70 of 4 mm ABS: [3.7, 175, "size, thickness and 149 EUR S, weight C at 1,040 kg/m3; https://reimo.com/en/camping-shop/motorhome-caravan-sanitary-water-system-toilets/plastic-sinks-shower-trays/14011/shower-tray-800-x-800-mm-white"]
+    foam and board bed under the tray: [1.5, 30, A]
+    roller door 36 x 67 in: [2.7, 215, "S, 6 lb and 214.95 USD; https://recpro.com/rv-retractable-rolling-shower-door/"]
+    side posts and sill: [1.2, 60, A]
+    glass tape in corners, sealant: [.6, 40, A]
+    tap, hose, hand shower, drain, plate for a grab bar: [4.5, 250, A]
+  sheets_instead_of_coat: 2.6      # kg/m2 more on 5.15 m2 with 1.9 mm FRP sheet and glue, A at 1,500 kg/m3

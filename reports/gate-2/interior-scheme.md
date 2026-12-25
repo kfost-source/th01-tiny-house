@@ -4,7 +4,7 @@
 
 ## Result
 
-> **Newer, same day:** the cupboards were drawn part by part in [cabinets.md](cabinets.md). With edges, joints and nuts the board weighs about 5.5 kg/m² instead of 4.8, about 15 kg more than the sums below. Leaving out some furniture can win back about 25 kg. The three schemes keep their order.
+> **Newer, same day:** the cupboards were drawn part by part in [cabinets.md](cabinets.md). With edges, joints and nuts the board weighs about 5.5 kg/m² instead of 4.8, about 15 kg more than the sums below. Leaving out some furniture can win back about 19 kg, and the shower can lose about 27. The three schemes keep their order.
 
 **Use "Quiet oak": pale lime-white walls, oiled oak only where a hand goes, pale sand linoleum, moss green wool, and the garden as the only strong color.**
 

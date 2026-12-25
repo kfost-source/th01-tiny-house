@@ -36,4 +36,4 @@ def test_drawer_fits_between_its_supports():
 def test_choice_and_report():
     a, f, b = (SAVED[k]["house"] for k in (AL, FOAM, BIRCH)); assert a["heat_mj"] < f["heat_mj"] / 5 and a["kg"] < b["kg"] and abs(sum(K.C["lean"].values()) - a["lean_saves"]) < .05
     t = (ROOT / "reports/gate-2/cabinets.md").read_text(encoding="utf-8")
-    for x in (f"{a['kg']} kg", f"{f['kg']} kg", f"{b['kg']} kg", f"{a['heat_mj']} MJ", f"about {a['lean_kg']:.0f} kg", f"{SAVED[AL]['overhead cupboard']['total']} kg", f"{SAVED[AL]['hob cupboard']['total']} kg", f"{SAVED[AL]['road']['hinge_screw_pull']} N"): assert x in t, x
+    for x in (f"{a['kg']} kg", f"{f['kg']} kg", f"{b['kg']} kg", f"{a['heat_mj']} MJ", f"about {a['lean_kg']:.0f} kg", f"**{SAVED['shower']['kg']}**", f"{SAVED[AL]['overhead cupboard']['total']} kg", f"{SAVED[AL]['hob cupboard']['total']} kg", f"{SAVED[AL]['road']['hinge_screw_pull']} N"): assert x in t, x
