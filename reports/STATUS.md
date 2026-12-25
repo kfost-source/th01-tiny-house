@@ -4,7 +4,7 @@
 
 ## The chosen battery in the shared numbers, and stricter rules (2026-12-25)
 
-- **`params/th01.yaml` revision 13 holds the battery of DEC-055:** two MG RS230, 23.6 kWh, 515 kg with frame, guard and pipes, sizes and places in `battery_pack`. Likely weight 5,522 kg. **Hitch load, axle place, 72 hours without sun and the control study are not redone with it.**
+- **`params/th01.yaml` revision 13 holds the battery of DEC-055:** two MG RS230, 23.6 kWh, 515 kg with frame, guard and pipes, sizes and places in `battery_pack`. Weights and hitch load from the weight study: likely 5,520 kg, middle about 5,609, hitch about 1,160 kg. **Axle place, 72 hours without sun and the control study are not redone with it.**
 - **New danger HZ-73 and rule SAF-49: a wheel burns under the house while people sleep.** It cannot be shown today that they get out in time.
 - **Stricter, all provisional:** everybody out before a gust of 15 m/s, no sleep above a forecast of 11 m/s on wet or 13 on dry ground (SAF-17, being counted again). Sleep on battery only above 10 °C; on shore power down to a forecast of -5 °C with both units and +2 °C with one, bed door open and bed fan running (SYS-006). Nobody sleeps in the raised bed before its self-closing door is fitted and tried (HZ-74). Shoots always cooked (SAF-19). Ways out in a battery fire (SAF-01).
 - **Fixings (SAF-08):** loads one at a time, 0.5 g rearward added, all together at 60%.

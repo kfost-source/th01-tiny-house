@@ -6,7 +6,7 @@
 
 ## Before anyone sleeps in it
 
-**Even when every line is met:** nobody sleeps, naps included, while a battery is under the floor, until its gas path is proven (SAF-01), and **on battery nobody sleeps when the forecast low is under 10 °C (50 °F).** On shore power the lines are a forecast low of -5 °C (23 °F) with both climate units and +2 °C (36 °F) with the room's alone, with both battery halves at 90% at bedtime, the bed's door open and its fan running. With only the garden's unit, or none, the line is 10 °C too. People are woken at 80% battery on shore power in frost, at 40% on battery, and when shore power is lost: they get up at once, dress, start the vehicle with its exhaust clear and leave. All provisional. Nobody sleeps above a forecast gust of 11 m/s (25 mph) on wet or 13 m/s (29 mph) on dry ground, and everybody is out before 15 m/s (34 mph), or when the bed or rooms reach 30 °C.
+**Even when every line is met:** nobody sleeps, naps included, while a battery is under the floor, until its gas path is proven (SAF-01), and **on battery nobody sleeps when the forecast low is under 10 °C (50 °F).** On shore power the lines are a forecast low of -5 °C (23 °F) with both climate units and +2 °C (36 °F) with the room's alone, with both battery halves at 90% at bedtime, the bed's door or curtain open, the bed fan and the mixing fans running and the thermometer at the bed; otherwise 10 °C. With only the garden's unit, or none, the line is 10 °C too. People are woken at 80% battery on shore power in frost, at 40% on battery, and when shore power is lost: they get up at once, dress, start the vehicle with its exhaust clear and leave. All provisional. Nobody sleeps above a forecast gust of 11 m/s (25 mph) on wet or 13 m/s (29 mph) on dry ground, and everybody leaves at a measured 12 m/s (27 mph), or when the bed or rooms reach 30 °C.
 
 | What must be true | Rule | Today | Owner |
 | --- | --- | --- | --- |
@@ -32,7 +32,7 @@
 | No mold, no spores from the mushrooms | SAF-20 | **Not shown** | Climate, garden |
 | **Heat, cold and storm** | | | |
 | The house does not get deadly hot when the cooling stops | SAF-21 | **Fails:** 41 to 49 °C; people must leave | Climate |
-| Heat and unfrozen water for 24 hours with the power lost at -37 °C | SAF-22 | **Fails:** fuel in the heater for about 15 hours. Draining takes 8 minutes for drinking water, 38 for all water; 10 allowed | Climate, plumbing |
+| Heat and unfrozen water for 24 hours with the power lost at -37 °C | SAF-22 | **Fails:** no heat is left when the battery or its inverters fail. Draining takes 8 minutes for drinking water, 38 for all water; 10 allowed | Climate, plumbing |
 | Any one failure leaves light, air, alarms and water | SYS-006 | **Fails:** 72 of 116 single failures still hurt or stop something | Electrical, controls |
 | Everything important also works by hand, without the server | SYS-007 | **Fails:** missing are a fuel tap for the diesel heater, a switch for the water heater and others | Controls |
 | Straps on every night, and they hold the storm; each anchor pull-tested | SAF-17 | **Fails:** three straps a side hold by a careful sum up to a gust of 15 m/s (34 mph), when people must already be gone; being counted again. The 45 m/s storm is not shown, weak ground is too weak. Today's frame has anchor places for two of six; ten do not fit | Shell |
