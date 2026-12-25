@@ -1,97 +1,74 @@
-# Gooseneck neck, corner and lower frame
+# Frame of the shorter gooseneck, version 1
 
-> 2026-12-24. Status: Concept, sizes only, no CAD. Files: `sim/gooseneck/neck.yaml`, `neck_frame.py`, `neck.txt`, `brakes.py`, `brakes.txt`. Trailer: `gooseneck.md`, DEC-020.
+> 2026-12-25. Status: Concept, for layout and CAD. Data for drawing: `chassis/frame-v1.yaml`. Models: `sim/gooseneck/neck_frame.py`, `foot.py`, `savings.py`, `rail_local.py`, `legs.py`, `compare.py`, sizes in `neck.yaml`. Trailer: DEC-036. The frame of the older 8.6 m gooseneck is in this file's history.
 
-**Question:** can the neck and its corner carry bumps, twist, side load, braking and the parked house, and does that change the weight or the choice? (VT-02, VT-03, SYS-001)
-**Answer:** **the steel neck alone carries bumps, braking, one wheel up and parking** with a safety of 1.7 or more on yield. **It does not carry hard cornering alone: there the shell must take the twist.** The corner does not come out much heavier. The likely chassis is 1,250 kg, 8 kg more than before the 200 mm cut of the raised part, so the choice stands.
+**Question:** can neck, risers and lower frame of the 7.4 m house carry bumps, bends, braking and the parked house at 5,670 kg, and what do they weigh? (VT-02, VT-03, SYS-001)
+**Answer:** **on paper yes, at 88 km/h, with 1.85 or better on yield where 1.5 is asked.** The frame weighs about **1,590 kg, range 1,460 to 1,770,** with axles and wheels, without a spare wheel. Its life of 80,000 km hangs on a guessed ride. Nothing was built or measured, and no licensed engineer has seen it.
 
-## Results (SIMULATED, beams, ASSUMED sections, 5,670 kg, 17, 19 and 21% on the hitch)
+## What it is
 
-| Case | Smallest safety on yield, shell helps against twist only | Frame alone |
-| --- | --- | --- |
-| shock 3 g | 2.81, riser | 1.71, cross-members |
-| braking 0.8 g, all wheels | 4.00, rail | 4.05, riser |
-| house brakes dead, truck stops both at 0.5 g | 2.73, pin beam | 2.18, pin beam |
-| side 0.5 g | 4.11, riser | 0.72, neck cross-members. **Too little** |
-| side 0.5 g and braking 0.4 g | 3.49, riser | 0.72, neck cross-members. **Too little** |
-| one wheel 100 mm up | 9.42, riser | 2.93, neck cross-members |
-| parked, four people over the pin | 7.45, rail | 6.81, rail |
-| parked, people, one front leg 20 mm low | 6.70, rail | 6.73, rail |
+- **Neck:** two steel 8 in beams, the front 0.9 m lighter, a closed tube at the hitch, one light channel ahead and one in the corner, two flat braces.
+- **Both corners are one bent piece of plate a side.** Upper: inner radius 250 mm, web 8, flanges 16. Lower: radius 200, web 14, flanges 18, steel of 450 yield; it runs on as the overlap bolted to the rail. Earlier corners from welded beams with gussets wore out too early.
+- **A 4 x 3 in tube between the two lower corners,** bolted on with end plates. A weld on the corner's web there would have used 1.2 to 1.5 of its life.
+- **Rails:** 12 in aluminium channel, flanges outward, with 12.7 mm plates on the web behind the overlap and beside the axles. Four aluminium cross-members at x 3,305, 3,890, 4,500 and 7,100, and the battery's two steel tubes at 5,061 and 6,129 (DEC-055).
+- **Axles:** middle 5,630 mm behind the pin, tubes 6 x 4 in, wall 6.35 mm, at 238 to 390 mm above the road so that they pass under the rails. That is the lowest part of the house.
+- **Heights:** top of the rails 699.5, underside of the floor 700, finished floor 845, 8 mm more than before because the floor is drawn 145 mm thick.
+- **Rear guard bar:** 120 mm further back than drawn before, on plates that run straight back from the rails, so that the battery's gas pipes rise between bar and wall. Place only, not run on this frame.
 
-1.5 is asked. In the side cases the frame alone falls short at the light cross-members, the overlap, the lower cross-members and the rail.
+## Results
 
-- **Life:** at 1 g the most used places are at 0.90 (overlap), 0.80 (neck corner) and 0.79 (riser) of what lasts 80,000 km at 0.20 g rms, **if the shell helps against twist.** Without it, uneven load side to side takes the overlap to about 1.7 times its limit. Gusset welds are counted as class 50, cross-member welds as class 80 (ASSUMED).
-- **The 0.20 g is a guess the 80,000 km hangs on.** With today's sizes and 21% on the hitch the overlap is the first part to miss that life, at a ride of about 0.22 g rms. The neck corner and riser follow at about 0.25 g. The sway study is working out the real ride.
-- **Corner web:** 130 N/mm² of shear at 3 g against 133 allowed. Nothing to spare: draw a stiffener in.
-- **Overlap bolts:** four M16 at each end hold by friction with 1.56 (friction 0.25 ASSUMED, must be tested).
+SIMULATED, sections and weld classes ASSUMED. 5,670 kg, up to 22.5% on the hitch, frame alone and with a shell on stiff and hinged joints.
 
-## The parts
-
-| Part | Size |
-| --- | --- |
-| Neck beams and risers | steel 8 in, 18 lb/ft, 1,580 mm apart. Cover plates 300 mm each way from the corner, 1.6 times the section |
-| Risers | stand outside the lower front wall, centre 2,190 mm behind the pin |
-| Overlap | steel 10 in channel, 15.3 lb/ft, 810 mm along each rail web. Cut by 300 mm as the weight study asked. Shorter still leaves the bolts too little arm |
-| Lower rails | aluminium 12 in channel, 8.3 lb/ft |
-| Across the neck | one 8 in beam at the pin, two light channels, two flat diagonals, one light channel between the riser feet |
-
-## What the shell must take
-
-The twist is new work for the shell and its joints to the frame:
-
-| Case | Lower shell | Raised part |
-| --- | --- | --- |
-| Side 0.5 g, with or without braking | 5.5 kNm | 1.3 kNm |
-| 3 g shock, one side 10% heavier | 2.6 kNm | 0.1 |
-| One wheel 100 mm up | 2.5 kNm | 0.1 |
-| Parked, four people over the pin, one front leg 20 mm low | 7.4 kNm, and one leg lifts off | 0.2 |
-
-These depend on the shell's twist stiffness, a guess of 1,900 N/mm (shear stiffness times skin thickness, a quarter left for openings).
-
-**Side walls as deep beams.** If the walls are glued to neck and rails, they take load whether we count it or not. With glass-fibre skins and half the raised wall left for openings, the bending in the neck corner falls from 30.7 to 8.4 kNm a side at 3 g. That is near the 58 to 71% found by hand in the shell joints study. **It is not counted in the sizes above.** The glue lines at the step must still be sized for it.
-
-**Stiffness of the steel neck,** for the shell study, with the lower rails held behind the overlap: 10 kN at the pin moves it 11.6 mm up and turns the corner 3.5 mrad. 10 kN sideways moves it 37 mm without the shell.
-
-## Standing on its legs
-
-With the tanks full and four people over the pin (6,280 kg in all) the front legs carry 16 and 20 kN, the rear jacks 9 and 12 kN. With one front leg 20 mm low, a stiff house stands on three legs and the worst leg carries 26 kN. **Choose front legs rated for at least 40 kN each** (ASSUMED reserve of 1.5). Wind, and people walking about, are not checked.
-
-## The locker under the raised part
-
-The clear width between the risers is 1,447 mm, from y 350 to 1,796 in room measure. **The locker and climate units need 1,466, so they are about 20 mm too wide;** plan 1,420. The brace between the riser feet sits at 429 to 531 mm above the road, just under the locker's underside at 544. Hang the 152 kg on the risers, not on the wall: at 3 g that is 2.3 kN on each side, small next to the neck's own load. It was not run as its own case.
-
-## Chassis weight
-
-Every part has its own low, likely and high weight in `neck.yaml`. All low gives 1,055 kg and all high 1,564. Parts varied on their own, 90% of the draws fall between **1,241 and 1,337 kg**, middle 1,288. The spread upward from the likely 1,250 kg is thus about 90 kg, not 290. This holds only if the parts are wrong in different directions; a wrong load or a wrong rule would move them together.
-
-## House brakes that cannot lock, a first look
-
-The house may brake itself this hard before its lightest wheel locks (CALCULATED, equal push on all four wheels, friction ASSUMED):
-
-| | Dry, 0.8 | Wet, 0.5 | Snow, 0.25 |
+| Part | Lowest on yield, 1.5 asked | Case | Use of the life limit |
 | --- | --- | --- | --- |
-| Axles and sides even | 0.54 g | 0.36 g | 0.19 g |
-| 40% on one axle | 0.45 g | 0.30 g | 0.16 g |
-| 40% on one axle, one side 10% light | 0.41 g | 0.27 g | 0.14 g |
-| The same in a 0.3 g bend | 0.27 g | 0.17 g | 0.09 g |
+| Neck beams | 3.9 | 3 g shock | 0.92 |
+| Neck, light front part | 2.7 | 0.5 g sideways with 0.4 g braking | 0.84 |
+| Upper corner, plate model | 2.3 | 3 g | 0.81 planned nose, 0.85 light nose |
+| Lower corner, plate model, steel of 450 yield | 2.5 | 3 g | 0.86 planned nose, **0.95 light nose** |
+| Neck cross-members | 2.7 | sideways with braking | 0.07 |
+| Beam at the hitch, plate model | **1.85** | house brakes dead, truck stops both at 0.5 g | 0.64 |
+| Tube between the feet | 3.0 | sideways with braking | not judged |
+| Rail, plate model | 1.86 | 3 g, web behind the front plate | 0.53 without holes in the flanges, **1.00 with** |
+| Rail beside the axles, plate model | 2.1 | 0.5 g sideways | not judged |
+| Axle tube / hangers | 3.5 / 3.7 | sideways | 0.86 / 0.56 |
+| Cross-member ends: rail bolts, angle, tube bolts | 5.1 / 8.2 / 1.66 | worst of all cases | not judged |
+| Overlap bolts | 17 kN on one M16, friction holds 22 | 3 g | |
 
-**A firm stop on a wet road can lock a wheel, and the sway study shows what follows.** A lower brake setting only trades that for a longer stop and more push on the truck.
 
-| Option | For | Against |
-| --- | --- | --- |
-| 1. Electric drum brakes, set low | Light, cheap, known | Can still lock on wet roads and in bends |
-| **2. Electric drum brakes with a trailer ABS** | Made for 5,200 to 7,000 lb axles, by retailers' lists. About 5 kg (ASSUMED) | Limited to makers' own hubs and sensors |
-| 3. Hydraulic disc brakes, electric pump, with ABS | Stronger and steadier when hot | Heavier, more parts, fluid; one ABS unit for this was found |
-| 4. Truck's own trailer sway control | No weight | Does not stop a locked wheel |
+- **Life** means use of the limit for 80,000 km at 0.20 g rms, over 1 misses. **The 0.20 g is a guess.** At 0.30 g every use rises 1.5 times and the corners last about 24,000 km. A cheap acceleration logger on the first drives has to settle it.
+- **Wheels:** the first wheel lifts at about 0.5 g sideways, the model tips between 0.55 and 0.60. With body lean 0.45 to 0.50 on the road (reviewer's estimate). An earlier message of ours put it lower; that was a fault in the search for lifted wheels, now replaced.
+- **A light nose is the foot's hard case:** at the same hitch load, less weight ahead of the riser bends it more. 540 kg, the lightest the weight list allows, is run. So no loading rule is needed.
 
-**Go on with option 2.** That such systems exist rests on search summaries only: [an ABS brake for 5,200 to 7,000 lb axles](https://www.etrailer.com/Trailer-Brakes/Lippert/LC83PX%20.html), [a stand-alone unit for hydraulic discs](https://cdn.shopify.com/s/files/1/1726/5421/files/website_version_Standalone_ABS_Installation_and_User_Guide_1.1_DEC2018.pdf). How well they hold the house straight still has to be simulated.
+## Found in the last runs
+
+- **The plates beside the axles were too thin.** With 8 mm the rail's web there reached 1.34 at 0.5 g sideways. Now 12.7 mm: 2.1. With 10 mm it was 1.6.
+- **The axles stood in the wrong place in our runs at the heaviest hitch load:** 90 mm too far back, because the program moved them to reach that load. They now stay at 5,630 and the load moves instead. In the beam model the corner loads fall 1 to 7%, so the corner runs, done before, are on the hard side. They were not repeated.
+- **The axle tubes ran through the rails** (found by the first whole-house model). They now hang 46 mm lower. That changes the corner loads by less than 0.3%.
+
+## Limits that belong to version 1
+
+| Limit | Value |
+| --- | --- |
+| Total | 5,670 kg |
+| On the hitch | 1,225 kg on the scale, for the truck's sake. The frame was run to 1,276 |
+| Speed | 88 km/h |
+| Axle place | 20 mm either way of 5,630, drilled after weighing the bare house, then fixed. No slots |
+| Holes | none in the rails' flanges from x 2,300 to 5,000, none in any flange of neck, corners or riser |
+| Welds | none on the axle tube near its hangers, none on the lower corner's web and flanges beyond those drawn |
+| Front legs | rated 52 kN each, twice the worst load. Never test an anchor while one leg stands low |
+
+## Weight
+
+The reviewer's 1,580 kg, from parts each with a low, likely and high weight, plus 12 for the thicker plates beside the axles, rounded. The sum of the likely values is 1,543; most parts can only turn out heavier. All parts with weights and places are in `chassis/frame-v1.yaml`. The spare wheel rides in the truck. Weakest figure: the axles, 291 kg, without a maker's sheet.
 
 ## Checks
 
-- Hand sum for the corner: 11.7 kN at the pin, 2.2 m arm, less the raised part's own weight, about 21 kNm at 1 g for both sides, 63 at 3 g, 35 for the heavier side without the shell. The model gives 31.
-- Forces and reactions balance to 0.1 N in every case. Bars of 200 mm instead of 100 give the same smallest safety within 0.01, tried on an earlier version of the same model.
-- An early run had the risers turned the wrong way and gave false failures; found and corrected.
+- Five separate reviews by someone other than the author. They withdrew two of our answers (the first foot, and the tipping figure) and moved the tube between the feet.
+- The reviewer ran the lower corner on their own with the aluminium rail beside it, checked the wheels in five cases (forces balance to 41 N) and the lower flange by hand.
+- Corner models on two meshes, 9 and 6 mm: at most 0.07 apart in life use. Rail plates on 20 and 12 mm: at most 0.5 apart where the safety is over 4, 0.05 where it is lowest.
 
-## What this does not cover
+## Open
 
-Weld and bolt details, warping of the open sections, a fine model of the corner, the hanger and axle tube at the new load, the frame's hold on the floor (the shell joints study gives 1.67 for the drawn frame at 4,536 kg, the gooseneck needs its own check), the coupler, wind on the parked house, and slopes. The raised part's own beams for people and bed. Section sizes are from memory. **Not yet reviewed by anyone but the author.** Nothing was built or measured, and nothing here is a safety approval.
+Joint of the battery's front tube, which shares the hanger's bolts, bolts and end plate of the tube between the feet, weld of the lowered neck member, slip and heat in the overlap, a trial piece bent and welded, legs, jacks and pads as real parts, coupler and safety chains, rear guard and lamps, crash sums for the battery, the wider track of 2,160 mm, the truck's rear axle and tyres, a frame and body run together. **A licensed engineer has to review it before anything is built or towed (DEC-020).**
+
+**Older outputs:** `compare.txt`, `rail_local.txt`, `rail_both.txt` and `legs.txt` were made on earlier forms of the frame and were not repeated. Version 1 stands on `savings.txt` and `foot.txt`.

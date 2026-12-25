@@ -26,14 +26,26 @@ def sec(name, f=1.0, up=False):
 DES = S.design(NAME, OPT)
 
 
+AXLE, SHIFT = [None], [0.]      # AXLE: middle of the axles, m behind the pin, when it is fixed: then the load moves until the hitch carries its share. None: the axles move instead
+
+
 def items():
     """Everything on the frame at the limit: [kg, x mm, z mm, length mm]."""
-    return [(m, 1000 * x, 1000 * z, 1000 * max(l, .05)) for m, x, z, l in DES["full"] if x != "axle"]
+    return [(m, 1000 * (x + SHIFT[0]), 1000 * z, 1000 * max(l, .05)) for m, x, z, l in DES["full"] if x != "axle"]
+
+
+def place(share):
+    """Middle of the axles, m. With a fixed place: sets how far everything but the axles has to stand further back (minus: forward) for this share on the hitch."""
+    SHIFT[0] = 0.; full = DES["full"]
+    if AXLE[0] is None: return S.axle_for(full, share)
+    a, b = -.5, .5; at = lambda d: S.axle_for([q if q[1] == "axle" else (q[0], q[1] + d, *q[2:]) for q in full], share)
+    for _ in range(40): SHIFT[0] = (a + b) / 2; a, b = (SHIFT[0], b) if at(SHIFT[0]) < AXLE[0] else (a, SHIFT[0])
+    return AXLE[0]
 
 
 def build(case, step=100, share=.19, shell=True, walls=False, joint="clamped"):
     """joint: how the shell holds the beams against twist. clamped, or hinged: passes only up and down forces. The truth lies between."""
-    c = Q["cases"][case]; f = Frame(step); near = lambda ids, x, a=0: min(ids, key=lambda i: abs(f.n[i][a] - x)); L = f.links.append; nk, rs, rl, lp, co = (Q[k] for k in ("neck", "riser", "rail", "lap", "corner")); ax = 1000 * S.axle_for(DES["full"], share); gap = 1000 * S.GAP; wx = [ax - gap / 2, ax + gap / 2]
+    c = Q["cases"][case]; f = Frame(step); near = lambda ids, x, a=0: min(ids, key=lambda i: abs(f.n[i][a] - x)); L = f.links.append; nk, rs, rl, lp, co = (Q[k] for k in ("neck", "riser", "rail", "lap", "corner")); ax = 1000 * place(share); gap = 1000 * S.GAP; wx = [ax - gap / 2, ax + gap / 2]
     N, R, W = {}, {}, {}; fr = lambda q, a, b: (q - a) / (b - a)
     for s in (-1, 1):
         x0, x1 = nk["x"]; cn = co["neck"]; xs = [q[0] for q in Q["neck_cross"].values()] + [Q["diagonals"]["from"][0]]
@@ -42,14 +54,14 @@ def build(case, step=100, share=.19, shell=True, walls=False, joint="clamped"):
         if "light" in nk: lq = sec(nk["light"]); own = set(N[s]); f.bars = [("neck, light", i, j, lq) if n == "neck" and i in own and f.n[j][0] <= nk["light_to"] + 1 else (n, i, j, q) for n, i, j, q in f.bars]
         t = f.member("riser corner", (x1, s * nk["y"], nk["z"]), (x1, s * nk["y"], nk["z"] - co["reach"]), sec(rs["sec"], up=True)); L((e[-1], t[0]))
         r = f.member("riser", (x1, s * nk["y"], nk["z"] - co["reach"]), (x1, s * nk["y"], rs["z"][0]), sec(rs["sec"], up=True)); L((t[-1], r[0])); W[s] = r
-        k = lp["x"][0] + co["lap"]; a = f.member("lap corner", (lp["x"][0], s * lp["y"], rl["z"]), (k, s * lp["y"], rl["z"]), sec("lap", co.get("lap_factor", co["factor"])), [fr(q, lp["x"][0], k) for q in lp["bolts"] if q < k]); b = f.member("lap", (k, s * lp["y"], rl["z"]), (lp["x"][1], s * lp["y"], rl["z"]), sec("lap"), [fr(q, k, lp["x"][1]) for q in lp["bolts"] if q > k]); L((r[-1], a[0])); L((a[-1], b[0])); a += b
+        k = lp["x"][0] + co["lap"]; a = f.member("lap corner", (lp["x"][0], s * lp["y"], rl["z"]), (k, s * lp["y"], rl["z"]), {**sec("lap", co.get("lap_factor", co["factor"])), **({"J": co["lap_J"]} if "lap_J" in co else {})}, [fr(q, lp["x"][0], k) for q in lp["bolts"] if q < k]); b = f.member("lap", (k, s * lp["y"], rl["z"]), (lp["x"][1], s * lp["y"], rl["z"]), sec("lap"), [fr(q, k, lp["x"][1]) for q in lp["bolts"] if q > k]); L((r[-1], a[0])); L((a[-1], b[0])); a += b
         R[s] = f.member("rail", (rl["x"][0], s * rl["y"], rl["z"]), (rl["x"][1], s * rl["y"], rl["z"]), sec("C12"), [fr(q, *rl["x"]) for q in [*Q["cross"].values(), *[x - Q["axle"]["arm"] for x in wx], *lp["bolts"], Q["legs"]["x"], Q["legs"]["rear"]]])
         for q in lp["bolts"]: L((near(a, q), near(R[s], q), lp["stiff"] * lp["rows"]))
     for n, x in Q["cross"].items(): bt = n.startswith("battery"); z = 598 if bt else 700 - 63.5; i = f.member("battery tube" if bt else "cross-members", (x, -rl["y"], z), (x, rl["y"], z), sec("battery tube" if bt else "C5")); L((near(R[-1], x), i[0])); L((near(R[1], x), i[-1]))
-    for n, (x, q) in Q["neck_cross"].items():
-        i = f.member("pin beam" if q == "pin" else "neck cross-members", (x, -nk["y"], nk["z"]), (x, nk["y"], nk["z"]), sec(q), [.5]); L((near(N[-1], x), i[0])); L((near(N[1], x), i[-1]))
+    for n, (x, q, *zz) in Q["neck_cross"].items():               # a third entry: its height, inside the web of the upper corner piece
+        z = zz[0] if zz else nk["z"]; at = {s: near([k for m in f.bars if m[0] == "riser corner" for k in m[1:3] if f.n[k][1] * s > 0], z, 2) if zz else near(N[s], x) for s in (-1, 1)}; i = f.member("pin beam" if q == "pin" else "neck cross-members", (x, -nk["y"], z), (x, nk["y"], z), sec(q), [.5]); L((at[-1], i[0])); L((at[1], i[-1]))
         if q == "pin": mid = min(i, key=lambda n: abs(f.n[n][1]))
-    i = f.member("foot tube", (rs["x"], -nk["y"], Q["foot_brace"]["z"]), (rs["x"], nk["y"], Q["foot_brace"]["z"]), sec(Q["foot_brace"]["sec"])); [L((W[s][-1], i[e])) for s, e in ((-1, 0), (1, -1))]
+    fb = Q["foot_brace"]; i = f.member("foot tube", (fb["x"], -nk["y"], fb["z"]), (fb["x"], nk["y"], fb["z"]), sec(fb["sec"])); [L((near([k for m in f.bars if m[0] in ("lap", "lap corner") for k in m[1:3] if f.n[k][1] * s > 0], fb["x"]), i[e])) for s, e in ((-1, 0), (1, -1))]
     d = Q["diagonals"]
     for s in (-1, 1): i = f.member("diagonals", (d["from"][0], -s * nk["y"], nk["z"]), (d["to"][0], s * nk["y"], nk["z"]), sec("flat")); L((near(N[-s], d["from"][0]), i[0])); L((near(N[s], d["to"][0]), i[-1]))
     if walls:                                                      # side walls as deep beams tied to neck and rails; only to learn what they would take
@@ -105,8 +117,8 @@ def finish(f, c, pin, N, R, step_x, wx, ax):
             tb = f.member("axle tube", (r, -q["y"], q["tube_z"]), (r, q["y"], q["tube_z"]), dict(A=A, Iy=I, Iz=Iz, J=2 * ((u - w_) * (h - w_)) ** 2 * w_ / (u + h - 2 * w_) * k, zy=h / 2, yz=u / 2, Aw=A / 2, Wt=2 * (u - w_) * (h - w_) * w_, mat="steel", k=k, kg=0))
             for s, e in ((-1, 0), (1, -1)):
                 m = f.member("hanger", (r, s * q["y"], q["top"]), (r, s * q["y"], q["foot"]), dict(A=k * b * t, Iy=k * b * t ** 3 / 12, Iz=k * t * b ** 3 / 12, J=k * b * t ** 3 / 3, zy=t / 2, yz=b / 2, Aw=k * b * t, Wt=b * t * t / 3, mat="steel", k=k, kg=0)); L((near(f, R[s], r), m[0])); L((m[-1], tb[e])); h = f.node(x, s * w["y"], 0, new=True); L((tb[e], h)); g = c.get("lift", 0) if (x, s) == (wx[0], -1) else 0; f.k[h, 2] = w["rate"]; f.k[h, 1] = w["side"]; add(f.f, (h, 2), w["rate"] * g); f.sup.append((h, g, w["rate"])); own = next((q[0] for q in DES["full"] if q[1] == "axle"), Q["axle"]["kg"]); add(f.f, (h, 2), -own * G * up / 4); add(f.f, (h, 1), own * G * sd / 4); add(f.f, (h, 0), -own * G * br / 4 if c.get("push") else tot * G * br / 4)
-    if c.get("strap"):                                             # one strap pulls down and outwards at the ear 130 mm under the middle of the foot
-        i = next(j for n, i, j, q in f.bars if n == "riser" and f.n[j][1] > 0 and abs(f.n[j][2] - Q["riser"]["z"][0]) < 1); d, o = (1000 * v for v in c["strap"]); add(f.f, (i, 2), -d); add(f.f, (i, 1), o); add(f.f, (i, 3), 130 * o)
+    if c.get("strap"):                                             # one strap pulls down and outwards at an ear under the web of the lower corner piece
+        ex, ey, ez = Q["ear"]; i = near(f, [k for m in f.bars if m[0] in ("lap", "lap corner") for k in m[1:3] if f.n[k][1] > 0], ex); d, o = (1000 * v for v in c["strap"]); add(f.f, (i, 2), -d); add(f.f, (i, 1), o); add(f.f, (i, 3), (Q["rail"]["z"] - ez) * o + (Q["neck"]["y"] - ey) * d)
     f.tot, f.ax = tot, ax; return f
 
 
@@ -164,7 +176,7 @@ def stiffness():
 
 def spread(n=200000):
     """Chassis weight range: every part between its low and high on its own, drawn 200,000 times, next to all low and all high."""
-    w, *_ = weight(); own = {"neck beams and risers": w["neck beams and risers"], "laps, gussets at the feet": w["laps on the rails"] + w["gussets at the riser feet"], "pin beam": w["pin beam"], "light cross-members, foot brace, diagonals": w["light cross-members"] + w["diagonals"], "lower rails": 2 * OPT["body"] * DES["rail"][1]}
+    w, *_ = weight(); own = {"neck beams and risers": w["neck beams and risers"], "lower corner pieces with the overlaps": w["laps on the rails"], "upper corner pieces": w["upper corner pieces"], "pin beam": w["pin beam"], "light cross-members, foot brace, diagonals": w["light cross-members"] + w["diagonals"], "lower rails": 2 * OPT["body"] * DES["rail"][1]}
     T = {k: [v[0], own.get(k, v[1]), v[2]] for k, v in Q["mass"].items()}; r = np.random.default_rng(1); t = sum(r.triangular(*v, n) for v in T.values()); return [sum(v[i] for v in T.values()) for i in range(3)], np.percentile(t, [5, 50, 95]), T
 
 

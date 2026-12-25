@@ -56,7 +56,7 @@ def setup(name):
     return [o["share"], o["most"]], o
 
 
-WEBS = dict(web=8.0, thicker=[(2250, 3500, 12.7)])                  # mm: plates beside the rail webs, and the thick one behind the overlap. With 8 mm there too the flange falls to 1.43 at 3 g
+WEBS = dict(web=8.0, thicker=[(2250, 3500, 12.7), (4400, 6500, 12.7)])                  # mm: plates beside the rail webs, and the thick one behind the overlap. With 8 mm there too the flange falls to 1.43 at 3 g. The second one is behind the axle hangers: with 8 mm 1.34, with 10 mm 1.61 at 0.5 g sideways
 
 
 def rail_plates():
@@ -69,7 +69,7 @@ def rail_plates():
 def parts():
     w = N.weight()[0] if "tongue" not in N.Q else None; own = {"neck beams and risers": w["neck beams and risers"], "lower corner pieces with the overlaps": w["laps on the rails"], "upper corner pieces": w["upper corner pieces"], "pin beam": w["pin beam"], "light cross-members, foot brace, diagonals": w["light cross-members"] + w["diagonals"]} if w else {}; T = {}
     for k, v in N.Q["mass"].items(): T[k] = list(v); T[k][1] = own.get(k, v[1])
-    r = 2 * N.OPT["body"] * N.DES["rail"][1]; T["lower rails"] = [.985 * r, r, 1.22 * r]; return T
+    r = 2 * N.OPT["body"] * N.DES["rail"][1]; T["lower rails"] = [.985 * r, r, 1.04 * r]; return T
 
 
 def tri(u, a, c, b):
@@ -106,7 +106,7 @@ def axle_tube(P, side, wall, arm, out):
 def places(T, ax):
     """Where every part of a chassis sits: {part: (likely kg, m behind pin or ball, z)}, "axle" for what rides on the wheels. From the drawn places in neck.yaml."""
     q = N.Q; a, b = (v / 1000 for v in q["rail"]["x"]); mid = (a + b) / 2; r = q["riser"]["x"] / 1000; n0, n1 = (v / 1000 for v in q["neck"]["x"]); ln, lr = n1 - n0 - .725, .25; nk = (ln * (n0 + n1 - .725) / 2 + lr * r) / (ln + lr); cr = [v / 1000 for v in q["cross"].values()]; f = .55; out = {}; bump = "tongue" in q; fw = 2.6 if bump else nk
-    at = {"neck beams": (nk, 1.80), "lower corner": (2.36, .62), "upper corner": (1.66, 1.70), "pin beam": (0, 1.73), "light cross": (1.63, 1.4), "cover plates": (1.7, 1.2), "lower rails": (mid, f), "aluminium cross": ((sum(cr) / len(cr) + mid) / 2, .62), "joints": (mid, f), "coating": (nk, 1.3), "edge beams": (1.1, 1.85), "tank cradles": (mid, .5), "web plates": ((2.8 + ax) / 2, f), "axle hangers": (ax, .5), "gooseneck coupler": (0, 1.4), "chains": (0, 1.2), "two landing": (r, .6), "rear jacks": ((a + b) / 2 if bump else b - .3, .5), "two 7000": ("axle", 0), "crossed flats": (ax, .56), "small metal": ((fw + mid) / 2, .8), "four 16": ("axle", 0), "small parts": ("axle", 0), "doubled angles": (ax, .56), "angles for the battery": (6.0, .55), "fire shield": (ax, .55), "clamps": (ax, .5), "hitch beam": (.5, 1.5), "sixteen": (mid, f), "extra for two": (b - .3, .5), "rear guard": (b, .5), "steel shield": (ax + .75, .45), "extra for four": ((q["tongue"]["x"][1] / 1000 + b) / 2 if bump else b, .5), "brackets": (mid, f), "allowance: plate": (r, .6), "tongue legs": (sum(q["tongue"]["x"]) / 2000 if bump else 0, f), "plates and bolts": (.7 * q["tongue"]["x"][1] / 1000 if bump else 0, f), "ball coupler": (.3, f), "tongue jack": (.6, .7)}
+    at = {"neck beams": (nk, 1.80), "lower corner": (2.36, .62), "upper corner": (1.66, 1.70), "pin beam": (0, 1.73), "light cross": (1.63, 1.4), "cover plates": (1.7, 1.2), "lower rails": (mid, f), "aluminium cross": ((sum(cr) / len(cr) + mid) / 2, .62), "joints": (mid, f), "coating": (nk, 1.3), "edge beams": (1.1, 1.85), "tank cradles": (mid, .5), "web plates": ((2.8 + ax) / 2, f), "axle hangers": (ax, .5), "gooseneck coupler": (0, 1.4), "chains": (0, 1.2), "two landing": (q["legs"]["x"] / 1000 if "legs" in q else r, .6), "rear jacks": ((a + b) / 2 if bump else b - .3, .5), "two 7000": ("axle", 0), "crossed flats": (ax, .56), "small metal": ((fw + mid) / 2, .8), "four 16": ("axle", 0), "small parts": ("axle", 0), "doubled angles": (ax, .56), "angles for the battery": (6.0, .55), "fire shield": (ax, .55), "clamps": (ax, .5), "hitch beam": (.5, 1.5), "sixteen": (mid, f), "extra for two": (b - .3, .5), "rear guard": (b, .5), "steel shield": (ax + .75, .45), "extra for four": ((q["tongue"]["x"][1] / 1000 + b) / 2 if bump else b, .5), "brackets": (mid, f), "allowance: plate": (r, .6), "tongue legs": (sum(q["tongue"]["x"]) / 2000 if bump else 0, f), "plates and bolts": (.7 * q["tongue"]["x"][1] / 1000 if bump else 0, f), "ball coupler": (.3, f), "tongue jack": (.6, .7)}
     for k, v in T.items(): out[k] = (v[1], *next(x for s, x in at.items() if k.startswith(s)))
     return out
 

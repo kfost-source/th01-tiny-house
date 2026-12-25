@@ -15,14 +15,14 @@ STRENGTH = ("shock 3 g", "braking 0.8 g, all wheels", "house brakes dead, truck 
 
 def setup(steps=ALL):
     """The shorter gooseneck as neck.yaml has it, with all lighter parts, or with only some of them: the heavier part is put back for the others. Returns {step: kg saved}."""
-    sh, _ = K.setup(NAME); Q = N.Q; Q["cases"]["one g"] = {"up": 1}; s = Q["sections"]; kg = {}; SHARES[:] = sh; w = lambda n: N.sec(n)["kg"]
+    sh, _ = K.setup(NAME); N.AXLE[0] = K.BOX[NAME][2]; Q = N.Q; Q["cases"]["one g"] = {"up": 1}; s = Q["sections"]; kg = {}; SHARES[:] = sh; w = lambda n: N.sec(n)["kg"]
     al = N.MT["aluminium"]["rho"]; new = K.rail_plates()[0](5075); old = (*new, (3740, 4040)); ln = lambda q: sum(b - a for a, b in q) + 38 * 2 * 4 + 710
     for step, n, f in (("hitch beam", "pin", 1.58), ("members", "C5", 1.5 * len(Q["cross"]))):
         a, t = w(n), s[n]["t"]; s[n]["t"] = 6.35; kg[step] = (w(n) - a) * f - (3 if n == "pin" else 0)
         if step in steps: s[n]["t"] = t
     nk = Q["neck"]; kg["neck"] = 2 * (nk["light_to"] - nk["x"][0]) / 1000 * (w("neck") - w(nk["light"])) - SPLICE
     if "neck" not in steps: nk.pop("light")
-    kg["webs"] = 281e-9 * al * 2 * (ln(old) * R.PL - ln(new) * K.WEBS["web"] - 1250 * (R.PL - K.WEBS["web"])); WEB[:] = [K.WEBS, new] if "webs" in steps else [dict(web=R.PL), old]
+    kg["webs"] = 281e-9 * al * 2 * (ln(old) * R.PL - ln(new) * K.WEBS["web"] - (1250 + 1200) * (R.PL - K.WEBS["web"])); WEB[:] = [K.WEBS, new] if "webs" in steps else [dict(web=R.PL), old]
     return {k: v for k, v in kg.items() if k in steps}
 
 
@@ -101,12 +101,12 @@ def rail():
     for c, low in (("shock 3 g", True), ("side 0.5 g", False), (R.SB, False)):
         f = R.frame(c, low, share=SHARES[1], shell=False); hx = min(float(p[0]) for k, p, *_ in R.loads(f, 1) if k == "hanger"); k = dict(over=(WEB[1][0], (hx - 440, hx + 280), *WEB[1][2:]), ribs=[end], **WEB[0]); J += [(c, f, s, 20, k) for s in (-1, 1)] + ([(c + ", mesh 12", f, 1, 12, k)] if c != "side 0.5 g" else [])
     for sh in SHARES: f = R.frame("one g", share=sh, joint="hinged"); hx = min(float(p[0]) for k, p, *_ in R.loads(f, 1) if k == "hanger"); J += [(f"one g, {sh:.1%}", f, 1, 20, dict(over=(WEB[1][0], (hx - 440, hx + 280), *WEB[1][2:]), floor=True, ribs=[end], **WEB[0]))]
-    with ThreadPoolExecutor(4) as ex: return list(zip(J, ex.map(lambda j: R.solve(j[1], j[2], j[3], **j[4]), J)))
+    with ThreadPoolExecutor(1) as ex: return list(zip(J, ex.map(lambda j: R.solve(j[1], j[2], j[3], **j[4]), J)))
 
 
 def main():
     out = []; say = lambda t: (out.append(t), print(t, flush=True))
-    say(f"SIMULATED, sections ASSUMED. {NAME}, axles 5.67 m behind the pin, 5,670 kg, planned and largest hitch load, frame alone and with a shell on stiff and hinged joints. 1.5 on yield asked; use of the life limit at {RIDE} g rms, over 1 misses.")
+    say(f"SIMULATED, sections ASSUMED. {NAME}, axles 5.63 m behind the pin, 5,670 kg, planned and largest hitch load, frame alone and with a shell on stiff and hinged joints. 1.5 on yield asked; use of the life limit at {RIDE} g rms, over 1 misses.")
     for lab, st_ in (("as chosen", ALL),):
         kg = setup(st_); li = "hitch beam" in st_; o, l, j, P = beams(); say(f"\n{lab}: {sum(kg.values()):.0f} kg saved " + ", ".join(f"{k} {v:.1f}" for k, v in kg.items()) + f"; hitch {SHARES[0]:.1%} and {SHARES[1]:.1%}\n  strength: " + ", ".join(f"{n} {v[0]:.2f} ({v[1]})" for n, v in sorted(o.items(), key=lambda q: q[1][0])[:12])); say("  life: " + ", ".join(f"{n} {v:.2f}" for n, v in sorted(l.items(), key=lambda q: -q[1]))); say("  cross-member ends: " + ", ".join(f"{k} {v:.2f}" for k, v in j.items()))
         if TIPS: say(f"  tips over before the load is reached, left out: {TIPS}")

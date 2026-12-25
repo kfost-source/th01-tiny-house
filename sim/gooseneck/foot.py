@@ -71,8 +71,21 @@ def wrench(f, side, names, axis, at):
     raise ValueError(names)
 
 
-def solve(model, w):
-    m, P, bc, ids, kg = model; p, g, mo = w; F = np.zeros_like(P); A = np.hstack([np.vstack([np.eye(3), skew(P[i] - p)]) for i in ids]); F[ids] += np.linalg.lstsq(A, np.r_[g, mo], rcond=None)[0].reshape(-1, 3)
+def entering(f, side, case):
+    """What comes in at the lower piece itself, through the bolted end plate of the tube between the feet: the tube's own force, and the strap on its ear under the tube. [(point, force, moment, box of the nodes that take it)]"""
+    out = []; q = N.Q["sections"]["foot tube"]; b = N.Q["foot_brace"]; x0, x1, z0, z1 = b["plate"]; box = ((x0 + x1) / 2, (x1 - x0) / 2, (z0 + z1) / 2, (z1 - z0) / 2)
+    for (n, i, j, _), e in zip(f.bars, f.el):
+        for k, o in ((i, 0), (j, 6)):
+            if n == "foot tube" and abs(f.n[k][1] - side * N.Q["neck"]["y"]) < 1: v = e[3].T @ (e[2] @ e[3] @ f.u[e[1]]); out.append((np.array(f.n[k]) * [1, side, 1], -v[o:o + 3] * [1, side, 1], -v[o + 3:o + 6] * [side, 1, side], box))
+    s = N.Q["cases"][case].get("strap")
+    if s and side > 0: out.append((np.array(N.Q["ear"], float), np.array([0, s[1], -s[0]]) * 1000., np.zeros(3), box))
+    return out
+
+
+def solve(model, w, more=()):
+    m, P, bc, ids, kg = model; F = np.zeros_like(P)
+    for p, g, mo, at in ((*w, None), *more):
+        i_ = ids if at is None else np.where((abs(P[:, 0] - at[0]) <= at[1] + 5) & (abs(P[:, 1] - YW) < .1) & (abs(P[:, 2] - at[2]) <= at[3] + 5))[0]; A = np.hstack([np.vstack([np.eye(3), skew(P[i] - p)]) for i in i_]); F[i_] += np.linalg.lstsq(A, np.r_[g, mo], rcond=None)[0].reshape(-1, 3)
     T = ["*NODE, NSET=NALL"] + [f"{i + 1},{q[0]:.3f},{q[1]:.3f},{q[2]:.3f}" for i, q in enumerate(P)]; own = []
     for k, v in m.el.items():
         T.append(f"*ELEMENT, TYPE=S8R, ELSET={k}")
@@ -124,13 +137,14 @@ def main():
     say(f"SIMULATED, sections and weld classes ASSUMED. Corners of the riser, {sh:.1%} of 5,670 kg on the hitch, frame alone. Use of the limit at 1 g for 80,000 km at 0.20 g rms, stress in N/mm2, place in mm; over 1 misses")
     F = {c: N.run(c, share=sh, step=100, shell=False)[0] for c in cases}; H = {c: N.run(c, share=sh, step=100, joint="hinged")[0] for c in cases[1:]}; full = N.DES["full"]; N.DES["full"] = light_nose(full); Fl = N.run("one g", share=sh, step=100, shell=False)[0]; Fs = N.run("shock 3 g", share=sh, step=100, shell=False)[0]; N.DES["full"] = full
     for lab, make, shapes, cut in [q for q in (("lower corner", lower, LOWER, (("riser", "riser corner"), 2, LOW["cut"] + 150)), ("upper corner", upper, UPPER, (("neck", "neck corner", "neck, light"), 0, UP["cut"]))) if q[0].split()[0] in sys.argv or not {"lower", "upper"} & set(sys.argv)]:
+        low = entering if make is lower else lambda *a: ()
         for s_, k in shapes.items():
             for h in ((9,) if quick else (9, 6)):
                 for nose, f in (("planned nose", F["one g"]), (f"nose of {NOSE} kg", Fl)):
                     if quick and nose[0] == "p": continue
-                    mod = make(h, **k); w = wrench(f, 1, *cut); r, v = tell(solve(mod, w)); say(f"{lab}, {s_}, mesh {h}, {mod[4]:.0f} kg a side, {nose}: " + ", ".join(f"{n} {q[0]:.2f} ({q[1]} at {q[2]})" for n, q in r.items()) + ("" if nose[0] == "p" else f"; 3 g {tell(solve(mod, wrench(Fs, 1, *cut)))[1]}" if h == 9 else ""))
+                    mod = make(h, **k); w = wrench(f, 1, *cut); r, v = tell(solve(mod, w, low(f, 1, "one g"))); say(f"{lab}, {s_}, mesh {h}, {mod[4]:.0f} kg a side, {nose}: " + ", ".join(f"{n} {q[0]:.2f} ({q[1]} at {q[2]})" for n, q in r.items()) + ("" if nose[0] == "p" else f"; 3 g {tell(solve(mod, wrench(Fs, 1, *cut), low(Fs, 1, "shock 3 g")))[1]}" if h == 9 else ""))
             if quick: say(f"   cut: at {w[0].round().tolist()} force {(w[1] / 1e3).round(2).tolist()} kN, moment {(w[2] / 1e6).round(2).tolist()} kNm"); continue
-            mod = make(9, **k); say("   strength: " + "; ".join(f"{c}, {w_}: {min(tell(solve(mod, wrench(f[c], s, *cut)))[1] for s in (1, -1))}" for c in cases[1:] for w_, f in (("frame alone", F), ("shell hinged", H))))
+            mod = make(9, **k); say("   strength: " + "; ".join(f"{c}, {w_}: {min(tell(solve(mod, wrench(f[c], s, *cut), low(f[c], s, c)))[1] for s in (1, -1))}" for c in cases[1:] for w_, f in (("frame alone", F), ("shell hinged", H))))
             if s_ == next(iter(shapes)) and "all" not in sys.argv: break
     (N.S.HERE / "foot.txt").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
 

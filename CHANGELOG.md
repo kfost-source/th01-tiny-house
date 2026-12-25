@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Frame of the 7.4 m gooseneck, version 1 for layout and CAD (`chassis/frame-v1.yaml`, `reports/gate-1/neck-frame.md`): both corners at the riser as bent plate, battery tubes of DEC-055 as cross-members, no crossed braces under the floor, wheel forces that follow the load, about 1,590 kg. Payload the truck needs corrected to 4,200 lb.
 - Real tests PT-40 to PT-42 added (burn test of the bed space, no price found; frozen dirty tank; tank tray), PT-06, PT-08 and PT-30 stricter. Label 5: nobody sleeps here when gusts over 18 m/s (40 mph) are forecast.
 - Three virtual tests run again on the newer design: a cracked drinking tank and a dry water heater are caught on paper now (SAF-34, SAF-35 from *fails* to *not shown*). The rule's 20 m/s gust can lift a wheel (SAF-30 now *fails*); in the worst case so can three of the handbook's four wind steps (`reports/gate-4/which-tests-can-run.md`). Before-people page: 29 fail, 21 not shown, 6 partly.
 - Truck carries six house anchors (433 kg in all); nobody sleeps on wet, soft or steep ground; pull test no longer against the house; stricter wind steps for towing, written only on card 10; what to do at an electric shock.
