@@ -24,6 +24,7 @@ These sheets say what passes between two systems of the house, who owns it, and 
 | [Status](status.md) | Running list: owner, status and decision for each mismatch |
 | [Load list](loads.yaml) | First full list of electrical loads, with gaps for the owners to fill (M-13) |
 | [First tests](first-tests.md), [dead pipes](dead-pipes.md) | What the first tests of the plan gave |
+| [owed.md](owed.md) | What each side still owes the other, one table per system, by thread |
 | [ICD-14](ICD-14-floor-battery.md) | Battery pack under the floor, one set of sizes for five threads. **Draft,** nothing shown to work |
 | [ICD-13](ICD-13-cold-night-alarm.md) | The alarm that wakes people on a cold night: what wakes them, test, lamps, who does what. **Draft** |
 | [Test plan](test-plan.md) | How each connection and each safety point will be proven. **Draft** |

@@ -90,7 +90,7 @@ def test_load_list_is_complete_or_says_so():
 def test_status_of_the_54_disagreements_counts_right():
     text = (ROOT / "interfaces/disagreements-status.md").read_text(encoding="utf-8")
     groups = {name: re.findall(r"^\| N-(\d\d) ", part, re.M) for name, part in re.findall(r"\| \*\*(Closed|Decided|Open)[^*]*\*\* \| \| \|\n(.*?)(?=\| \| \*\*|\n\n)", text, re.S)}
-    assert {k: len(v) for k, v in groups.items()} == {"Closed": 1, "Decided": 19, "Open": 34}
+    assert {k: len(v) for k, v in groups.items()} == {"Closed": 2, "Decided": 30, "Open": 22}
     assert sorted(int(n) for v in groups.values() for n in v) == list(range(1, 55))
     reg = yaml.safe_load((ROOT / "interfaces/mismatches.yaml").read_text(encoding="utf-8"))
     still = {k for k, m in reg.items() if m["status"] == "open"}
@@ -135,3 +135,14 @@ def test_nights_off_the_grid_show_their_sums():
     spec = U.spec_from_file_location("cold_night", ROOT / "sim/interfaces/cold_night.py"); N = U.module_from_spec(spec); spec.loader.exec_module(N)
     text = (ROOT / "interfaces/disagreements-to-close.md").read_text(encoding="utf-8"); a, b, c = (f"{N.full_night(-15, s):.1f}" for s in (1, .8, .4)); d, e, f = (f"{N.full_night(-15, s, N.UNLOCKED):.1f}" for s in (1, .8, .4))
     assert f"{a} hours new, {b} aged, {c} aged with one of the two units dead" in text and f"lock {d}, {e} and {f} hours" in text and round(N.load(-15) / 100) == 14
+
+
+def test_every_line_still_owed_names_its_threads_and_no_open_point_is_missing():
+    text = (ROOT / "interfaces/owed.md").read_text(encoding="utf-8"); status = (ROOT / "interfaces/disagreements-status.md").read_text(encoding="utf-8")
+    register = yaml.safe_load((ROOT / "interfaces/mismatches.yaml").read_text(encoding="utf-8"))
+    closed = set(re.findall(r"^\| (N-\d\d) ", status.split("**Closed on paper")[1].split("**Decided")[0], re.M))
+    want = {k for k, m in register.items() if m["status"] == "open"} | {f"N-{i:02d}" for i in range(1, 55)} - closed
+    want |= {k for k, m in register.items() if re.search(r"TO CHECK|STILL SAID|NOT ", str(m["decision"]))}
+    assert want <= set(re.findall(r"\b[MN]-\d\d\b", text)) and not closed & set(re.findall(r"\bN-\d\d\b", text))
+    names = set(re.findall(r"\*\*(\w+)\*\* = ", text))
+    for row in re.findall(r"^\| (?!Owes|---)([^|]+) \| ([^|]+) \|", text, re.M): assert set(", ".join(row).split(", ")) <= names, row

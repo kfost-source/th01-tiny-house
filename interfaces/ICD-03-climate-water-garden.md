@@ -35,10 +35,10 @@ Sources: `reports/gate-1/climate-units.md` (DEC-029), `2-moisture-heat-water.md`
 
 | Item | Value | Tag | Owner |
 | --- | --- | --- | --- |
-| Fresh air | 15 L/s in every mode, two fans on separate supplies; 7.5 L/s with one stopped (SAF-14) | ASSUMED, `params/th01.yaml` | Climate |
-| Way of the fresh air (PROVISIONAL) | **Into the rooms first,** all of it. The bed fan then moves room air to the bed: 10 L/s or more, 20 if a door can shut the bed space off | CALCULATED, table below | Climate |
+| Fresh air | 15 L/s in every mode, two fans on separate supplies; with one stopped 7.5 L/s is the least allowed (SAF-14), 10 is planned (air page) | ASSUMED, `params/th01.yaml` | Climate |
+| Way of the fresh air (PROVISIONAL) | **Into the rooms first,** all of it. The bed fan then moves 20 L/s of room air to the bed (air page, waiting; SAF-14 asks 10, or 20 where a door can shut the bed space off) | CALCULATED, table below | Climate |
 | Hood, shower fan | 95 and 25 L/s, straight outdoors; hood only with a window open | SOURCED | Climate |
-| Backup heater | Never together with hood or shower fan | SAF-23 | **Nobody owns the lock, M-01** |
+| Diesel or other spare heater | None in the design any more. Heat comes from the two climate units only | Project lead, 2026-12-25 | |
 | Fan stopped (PROVISIONAL) | 2,500 ppm carbon dioxide after 1.2 to 1.4 h, 5,000 after 3.8 to 5.6 h | CALCULATED | Alarm: controls |
 
 **Changed on 2026-12-25.** This sheet sent 10 of the 15 L/s straight from outdoors to the bed. In deep cold that gives 6 to 11 °C there (climate's study, in review). Carbon dioxide at the pillow with the new way, after 8 hours, two people asleep / awake at rest, `sim/interfaces/safety_first.py`, CALCULATED from ASSUMED inputs, leaks of 0.2 per hour counted:
@@ -66,9 +66,9 @@ Sources: `reports/gate-1/climate-units.md` (DEC-029), `2-moisture-heat-water.md`
 | Door shut, bed fan running | 15 | **misses** |
 | Curtain drawn, no bed fan | 14 | **misses** |
 
-So in such cold the door stays open, or the curtain is drawn with the bed fan running. A bed door that is kept shut against fire disagrees with both warmth and air: **M-59**.
+So in such cold the door stays open, or the curtain is drawn with the bed fan running. **Decided in SAF-14: the bed door stands open for sleeping and shuts on smoke only** (N-01, M-59).
 
-**On battery alone at -20 °C** the first half is used up after about 6 hours from full, sooner from less (climate's study, in review). People would have to leave in the middle of the night, so they leave before it. **Newer, provisional:** on battery nobody sleeps there under -10 °C, on shore power under -15 °C (handbook card 4).
+**On battery alone at -20 °C** the first half is used up after about 6 hours from full, sooner from less (climate's study, in review). People would have to leave in the middle of the night, so they leave before it. **In force, SYS-006, provisional:** on battery nobody sleeps there with a forecast low under 10 °C until the big loads are locked off at night by wire; on shore power under -15 °C with both units, -5 °C with the room unit alone, and only with 90% in both halves at bedtime.
 
 ## 5. Heat between water and air
 

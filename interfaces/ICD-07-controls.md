@@ -33,15 +33,16 @@
 | `inverter_a_ok`, `inverter_b_ok`, `contactor_a_closed`, `contactor_b_closed`, `tie_closed`, `shore_a` | on/off, A | Electrical to controls | Load choice, alarms | Counts as lost |
 | `batt_v`, `batt_i`, `batt_t_min`, `batt_t_max` | V, A, °C | Electrical to controls | Warning before cooling stops | Alarm; charging already stops by thermostat |
 | Room and garden temperature, humidity | °C, % | Climate to controls | Units, damper, heat alarm when cooling is lost or at 28 °C, "leave" at 30 °C, cold message at 8 °C (C) | Own contacts of the wall panel and of the climate controller sound the alarm without the server (C) |
-| Room unit running, fault | two contacts | Climate to controls | Cooling lost; heater waits (C) | Counts as cooling lost |
+| Room unit running, fault | two contacts | Climate to controls | Cooling or heating lost (C) | Counts as lost |
 | Outside screens, position; wind | up/down, m/s | Climate to controls | Down before the heat, in for wind and travel (C) | Message; by hand |
-| Carbon dioxide at the bed | ppm | Climate to controls | "Open the hand vent"; also sounds when fan 1 stops (C) | Own battery alarm (C) |
+| Carbon dioxide at the bed | ppm | Climate to controls | At 2,000 ppm "open a bed window wide" (SAF-14; the small hand vent is not enough, M-30); also sounds when fan 1 stops (C) | Own battery alarm at 2,000 ppm (C, setting still 2,500, N-25) |
 | Fresh-air fan turning | on/off, each fan | Climate to controls | Wakes people when it stops (C) | Counts as stopped |
 | Refrigerant in the garden | % of limit | Climate to relays outside the garden; which design builds them is open | See "Refrigerant leak" below. **Prepared, not switched on** | Counts as a fault: message, garden doors stay shut, doorway fan stays off (SAF-25). **M-02** |
-| Backup heater running | on/off | Climate to hood and shower fan | Fans blocked | **M-01** |
-| Carbon monoxide | alarm contact | Own device to backup heater and both air fans | Heater off within 60 s (SAF-23), both fans to full, by relay too (C), **unless there is smoke** (M-28). Blind to slow leaks: **M-29** | Own battery alarm |
-| Smoke | alarm contact | Own device to controls | Both air fans off **until a person resets them** (was 30 minutes); room unit off; it may return after 30 quiet minutes if both smoke alarms are silent and neither has failed. The bed supply fan stops too. Smoke wins over carbon monoxide; both alarms sound, everybody leaves. PROVISIONAL, **M-28** | Own battery alarm |
-| Gas | alarm contact | Battery box detector to bay fan and alarm, wired | Bay fan on | Alarm |
+| Carbon monoxide | alarm contact | Own device to both air fans | 10 ppm for an hour, or 9 over 8 hours, wakes everybody; 35 ppm within 60 s (SAF-23). **Source unknown: an engine outside, a fire or the battery. Everybody out.** Fans off with smoke **or battery gas** (M-28). Otherwise both fans to full, as decided for a burner in the house; **that burner is gone, and with an engine outside the fans may draw it in: climate decides again.** Not programmed: **M-29** | Own battery alarm |
+| Smoke | alarm contact | Own device to controls | **Every fan that moves room air off until a person resets it** (SAF-14): both air fans, bed fan, dehumidifier, shower, doorway and wet-pad fan, **and the hood** (decided 2026-12-25, provisional until a fire engineer answers). Hob off. Both climate units off; **nothing comes back by itself:** a person resets after the release of SAF-45. (SAF-22 would allow a return after a single sensor's alarm, with two of three clear for 30 minutes and none rising; not planned.) The program brings the room unit back after 10 minutes, **which is wrong.** Smoke wins over carbon monoxide; everybody leaves. PROVISIONAL, **M-28, N-19, N-20** | Own battery alarm |
+| Battery gas | alarm contacts from the pack and from the rooms | By wire to the alarms, the relays and the stop loops, then controls | **Every room fan off and everything that can spark or heat off:** climate units, dehumidifier, hob, electric heaters, preheater, water heater, lamps, dosing machine, warmers, charging, then inverters ([ICD-14](ICD-14-floor-battery.md), section 4). Everybody out. No fan at the battery until a fire engineer decides. **Not wired, N-42** | Counts as gas |
+| One battery half off, cause not known | contact | Electrical to alarms, controls | Alarm at the bed too: **everybody out first.** Changing over to the other half comes after that and only keeps the house from freezing | Counts as off. **N-52** |
+| Road contact | on/off | House to controls and fans | Both air fans, bed fan, both climate units off on the road. Today it reaches fan 1 only | Counts as driving: not ready, message. **N-40** |
 | Load cells, departure contacts | kg, on/off | House to controls | Departure check (C) | Not ready to leave |
 
 ## Refrigerant leak
@@ -56,17 +57,16 @@ From climate's review, 2026-12-25. **Prepared, but not switched on until the mak
 | Garden unit's own fan | Off when the garden unit leaks | It would blow the gas out of the garden |
 | Fresh-air fans 1 and 2 | On | Thin the gas |
 | Bed fan, doorway fan | Off | They would carry the gas to the bed and between garden and rooms |
-| Hob, electric heaters, water heater, diesel heater, both lamp banks, **dosing machine** (electrical cuts its 24 V feed from outside; the machine stays unchanged; restart only by the check in [ICD-01](ICD-01-dosing-machine.md)) | Off, by relays outside the gas area | Could light it |
+| Hob, electric heaters, preheater, dehumidifier, water heater, both lamp banks, **dosing machine** (electrical cuts its 24 V feed from outside; the machine stays unchanged; restart only by the check in [ICD-01](ICD-01-dosing-machine.md)) | Off, by relays outside the gas area | Could light it |
 | Leak sensor and alarm | On | |
 
-**Order with other alarms** (provisional): smoke or battery gas wins, then every fan that moves room air stops; **the battery bay's own fan runs on battery gas** and is stopped only as its own row says. An unknown gas counts as battery gas for now. That also stops the fans that would thin out a real refrigerant leak: a question for the technician. After a leak nothing returns by itself, also not after a power cut: a person resets it once SAF-45 is met.
+**Order with other alarms** (provisional): smoke or battery gas wins, then every fan that moves room air stops. **The old battery bay had a fan of its own that ran on battery gas; the pack under the floor has none** until a fire engineer decides (SAF-14 still points here for it). An unknown gas counts as battery gas for now. That also stops the fans that would thin out a real refrigerant leak: a question for the technician. After a leak nothing returns by itself, also not after a power cut: a person resets it once SAF-45 is met.
 
 **Not settled, for climate, electrical and the technician:**
 
 - **The control design says otherwise in one point:** its list (`reports/gate-1/controls-next.md`, 3.4) never cuts the bed fan on a leak. It follows climate's older answer and has to change if this table is confirmed.
 - **Garden unit's fan when the room unit leaks:** climate has not said. If it may be off then too, one rule serves both leaks and the controls need not know which unit leaks.
 - **The room unit has no leak sensor** in any design; the only one planned hangs in the garden.
-- **Diesel heater:** it needs 240 s of run-on after a stop, from its own battery ([ICD-05](ICD-05-electrical-climate.md)). A relay that cuts its supply would stop that. The relay should give the normal stop signal; whether its flame may burn on for those minutes is a question for the maker.
 - **Not in climate's list:** dehumidifier (a compressor with its own refrigerant), garden fans, hood, shower fan, UV lamps, pumps, sockets. Lamps come from the earlier answer to M-02 and are kept here.
 - **In frost** everything that heats is off. People need the warm vehicle of SAF-43, and the water parts must drain by themselves (SAF-22).
 - **The red switch stops the fans** too, so it is not for a leak. Its label: "Only for smoke or fire you see, or when somebody can't let go of a live part. Never for a smell, hissing or a gas alarm." (M-39).

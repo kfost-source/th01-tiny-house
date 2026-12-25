@@ -10,7 +10,7 @@
 - **The lead version is out.** No N or M point hung on it alone. Its page stays as a record. Its one softer rule, "a dead gas sensor does not stop the fans", goes with it: **with lithium a lost gas signal counts as gas.**
 - **What stays:** the carbon monoxide alarm, because the truck, a generator or a neighbor can also make it; every fan rule for battery gas.
 - **What now needs an answer:** cold nights off the grid (first row of list C), and pipes and plants in an empty house in frost, where only drains and a neighbor are left.
-- **To be read again once a product is chosen:** M-26 (voltage relay), N-38 (charging stop at 40 to 42 °C), N-47 and N-48 (a charge signal by wire for each unit), M-13 (load list), ICD-04 to 07. Wall units may bring their own inverter and may tell their charge only through an app; not looked up here.
+- **To be read again once a product is chosen:** the voltage relay, N-38 (charging stop at 40 to 42 °C), N-47 and N-48 (a charge signal by wire for each unit), M-13 (load list), ICD-04 to 07. Wall units may bring their own inverter and may tell their charge only through an app; not looked up here.
 
 ## A. Settled on a branch that waits to merge
 
@@ -18,18 +18,12 @@ When the commit is in main the point can be closed, unless the last column names
 
 | Point | Settled by | Rest |
 | --- | --- | --- |
-| N-13 roof anchor | c1dab8c, SAF-26: platform with a rail, the leash is only an extra, its anchor tested to 22 kN | Build plan names both (f7df8ef). Whether plate and roof carry 22 kN is not calculated |
-| N-10 front legs | f7df8ef: 52 kN each in the build plan and in T-04, until the newer sum is reviewed | The review of that sum |
-| N-01, M-59 bed door | c1dab8c, SAF-14: the tight door stands open, shuts on smoke, 10 cm² of cracks at most, then a no-air sound within 60 s | Cracks not measured; the sounder is not drawn |
-| M-55 eye rinse | c1dab8c, SAF-15 and 46: own container of 25 L, 15 minutes, no power | No acid aboard until it is shown |
-| M-30 vent too weak | 2e830c2, card 5: bed window wide open, the small vent is not enough | |
-| M-27 blocked overflow | 8a031f7: feed tank with an open rim 25 mm below the inlet and a spill pan, cup overflow to its own pan | Test IT-12 |
-| M-17 old coil water | 8a031f7 and f2044a2: a timer drains what is older than 24 hours | |
+| N-13 roof anchor | In main, SAF-26: platform with a rail, the leash is only an extra, its anchor tested to 22 kN | Build plan names both (f7df8ef). Whether plate and roof carry 22 kN is not calculated |
+| N-10 front legs | In main: 52 kN each in the build plan and in T-04, until the newer sum is reviewed | The review of that sum |
+| N-01 bed door | In main, SAF-14: the tight door stands open, shuts on smoke, 10 cm² of cracks at most, then a no-air sound within 60 s | Cracks not measured; the sounder is not drawn |
+| M-55 acid rinse | SAF-15 and 46, in main: own container of 25 L, 15 minutes, no power | **Not settled by that:** no place, nothing drawn or tried; step D4 of the build plan fills acid with "running water ready" only. No acid aboard until it is shown |
 | M-32 heater's vessel | ef5e53b: 5 L vessel of its own, charge checked twice a year | Electrical's end switch |
 | M-09 water heater | ef5e53b: 750 W | |
-| M-03 fan power | be4d702: in main: exchanger 15 L/s at about 16 W | Climate accepted it provisionally. Quiet version with two soft silencers and the preheater away from the stairs: ad74573, waiting |
-| M-26 voltage relay | b81c4a6: this relay drops lamps and the lesser 120 V loads; the room unit has one of its own at 48.8 V | |
-| M-57 wet ground panels | DEC-039, in main: none is connected on any ground for now | Comes back if one is |
 
 ## B. One thread can fix it alone
 
@@ -112,15 +106,14 @@ When the commit is in main the point can be closed, unless the last column names
 | --- | --- | --- |
 | **N-27, N-48** cold nights off the grid | Kurt wants a life off the grid much like on a hookup. The rule of 04:00 UTC: nobody sleeps there on battery under 10 °C | **The energy is there for one night if the big loads are locked off by wire.** At -15 °C, from full to empty: 19.9 hours new, 15.9 aged, 8.0 aged with one of the two units dead. Without the lock 11.5, 9.2 and 4.6 hours. But such a night takes about 14 kWh, more than the roof brings on most winter days, so not many in a row. Proposal: electrical draws the lock, climate then sets a line for battery nights, and the alarm gets a third position whose green lamp needs the lock's own contact. **Until then the strict rule stays.** Climate, electrical |
 | **N-09, M-58** battery place † in part | The owner: on board at all times, flat under the floor like in an electric car. Fire and gas: no outlet is shown to leave a way out clear; blast in a closed box is not solved; tanks hang in the same bays | [ICD-14](ICD-14-floor-battery.md) holds one set of sizes for the five threads. Nothing opens under the floor; gas-tight floor above; plumbing says which tanks can move. Pack, gas, cells, road, trailer |
-| **N-37, M-31** cool sleeping place | SAF-21 asks 24 hours without the climate units. Climate reaches about 20, with the bed window shut for cooling and open for air | The rule says "leave" for hot nights without cooling; the wet pad only gives time to go. Climate and requirements |
-| **M-39** red switch | Electrical: it makes both halves dark. Air: the fans that clear a gas stop with it | Label and card: "Only for smoke or fire you see, or when somebody can't let go of a live part. Never for a smell, hissing or a gas alarm." Sleepers never depend on it. Electrical, layout |
+| **N-37** cool sleeping place | SAF-21 asks 24 hours without the climate units. Climate reaches about 20, with the bed window shut for cooling and open for air | The rule says "leave" for hot nights without cooling; the wet pad only gives time to go. Climate and requirements |
 | **N-07** frame and shell | Each counts on the other for twist | One joint run with the repaired neck, frame alone first; until then neither counts the other. Trailer, shell |
 | **N-15** moving water | Drinking tank 0.7 m wide, limit 0.6 | The tank travels empty. About 2.3 L stay after draining. READY blocks above 5 L, because the probe cannot tell less from empty (ASSUMED), and asks for the tank lever's switch to be shut after draining; a broken probe counts as full (agreed by plumbing). A forgotten half-full tank is run once by sway; walls (2.8 kg) only if it fails. Sway, plumbing |
 | **M-61** garden front | Interior has a frame of its own (cae3096), 2.5 to 2.7 kN on a floor bolt; that the inserts hold 3.0 is ASSUMED | Shell shows by a pull test that they hold 2.7 kN, factor included, or draws a plate |
 | **N-12** roof panels | Mount on paper (DEC-044), rule not shown | Stays open until pull tests; no panel on the road before |
 | **M-38** † diesel cans | SAF-42: outdoors, 3 m from ways out, never full in the house. No place drawn | One closed box on the truck, one marked place at the stop. Loading plan and layout |
 | **M-60** sunny drive | Garden, newer: goal 25 °C, up to 30 for a driving day, 35 for 3 hours at most, above that no drive; lamps off, shade, wet roots (all ASSUMED). Nothing cools or airs it on the road | Climate sums sun mats, closed blind and one small fan on the garden's battery half; else drive early, and not above a forecast it names |
-| **N-33, M-44** garden screen | Heat wants it down, wind over 10 m/s wants it up | On a hot, windy day it stays up and the house counts as without shade: the heat alarm's times decide, nobody waits for the wind |
+| **N-33** garden screen | Heat wants it down, wind over 10 m/s wants it up | On a hot, windy day it stays up and the house counts as without shade: the heat alarm's times decide, nobody waits for the wind |
 | **N-40** alarm on the road | A fire in the house is not heard in the truck | One radio alarm in the cab for smoke and battery gas, with a lamp that shows the link lives; else a look at every stop. Controls, network |
 | **N-05** noise at the pillow | 30 dBA asked; exchanger 12 to 15 too loud without a silencer, pump and outdoor unit unknown | One sum of all night machines, by climate. Garden: no pump chosen; a typical one lists up to 40 dB at 1 m, which alone could break 30 dBA; it would run one minute in 30 at night and must be tried at the pillow |
 | **M-43** loose panels in a storm | Kurt has decided that the eight loose panels come along. DEC-039 connects none on any ground for now, and no place outdoors is drawn | Draw a place, in the house on the road and outdoors at the stop, that holds the storm of SAF-17. Until then nobody sleeps with the stack in the aisle. Whether they may ever be connected on the ground is for the project to solve. Layout, electrical |
@@ -128,10 +121,10 @@ When the commit is in main the point can be closed, unless the last column names
 | **N-50** frost lock | Lock frees at 6 °C, a pack's own heater stops at 5; the case can be warm and the core frozen | The warmer's switch-off lies above the lock's release, about 8 °C. After frost no charging until a cold chamber test has set the wait. Pack, electrical |
 | **N-51** heat of the pack | No sum for the floor pack; SAF-02 allows 45 °C | The rule stays; insulation, shade and cooling must be shown to hold it. Pack |
 | **N-52** a half goes dark by itself | Nobody is woken, and the voltage jumps | "One battery unit off without a known cause: alarm at the bed, everybody out, nobody sleeps there until the cause is known." A clamp for the peak. Electrical, controls |
-| **N-53** no fault by wire | Wall units tell faults by data only | In a pack of our own: two sensors of different kinds in each half's case and heat contacts on the cells, wired to the alarms. Pack, electrical |
+| **N-53** no fault by wire | Wall units tell faults by data only | Ask the module's papers first. Else two sensors of different kinds in each tray and heat contacts on the module's case, wired to the alarms. Pack, electrical |
 | **N-54** energy and weight | 30.7 kWh and 412 kg in the lists; the owner wants about 27 | Until the pack has a weight: 27 kWh, 412 kg, marked as waiting. Pack, requirements, weight |
 
-**Closed already:** N-35. **Answered in main since:** the M-points on water hardness, nutrient water and days away (DEC-032).
+**Closed already:** N-35, and N-03 (no mushroom box in the first build). **Answered in main or decided since:** thirteen older points, listed in [mismatches.md](mismatches.md). **Decided by the project lead at 04:49 UTC:** N-02, N-19, N-33, N-37, N-40, N-51, N-52, N-54; the words stand in [disagreements-status.md](disagreements-status.md) and win over the proposals here.
 
 ## Checks
 
