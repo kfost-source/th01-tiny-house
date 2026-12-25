@@ -6,7 +6,7 @@ import pack as K
 B, F = K.B, K.F; L = "one between, one behind"; Q = B["arms"]; D = B["duct"]
 ONE = {"room": [2584, 3477], "battery": [2744, 3397], "gap": 100}      # both MG with the long side along the road, side by side, between the axle tubes; 100 ahead for the plugs, 20 behind; tubes at both ends
 # Road thread, "High or low", 9f4d846, hand sums, not reviewed. Low tubes carry RoyPow, the MG only fits under high ones: kg for two halves
-LOW = {"hanging": 53.4 + 16.6 + 5.5 + 24 + 4 + 13, "guard": 34.2}; NO_PADS = -19. + 7.5; MEMBER = 11.      # road thread fa28179: 13 for two struts at the rails' top, 7.5 for end plates on high tubes. 5.5: angles 8 instead of 6 thick (anchor thread's review). Steel angles fitted tight in place of pads; the frame's own cross-member at 3,703, needed unless a high tube of the rear half replaces it
+LOW = {"hanging": 53.4 + 16.6 + 5.5 + 24 + 4 + 13, "guard": 34.2}; NO_PADS = -19. + 16.6; MEMBER = 11.      # road thread fa28179: 13 for two struts at the rails' top, 16.6 for a second steel angle at each end of high tubes (680c82a). 5.5: angles 8 instead of 6 thick (anchor thread's review). Steel angles fitted tight in place of pads; the frame's own cross-member at 3,703, needed unless a high tube of the rear half replaces it
 GUARD_ONE = 29.                                                        # road thread: the longer bay needs runners 35 deep, 25 kg, and rims 4, for a jack
 FRAME_ONE, GUARD_WIDTH = 40., 926                                      # kg of the one larger frame, scaled from half a frame by the anchor thread's review, ESTIMATE; guard as wide as frame
 

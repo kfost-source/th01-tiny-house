@@ -2,25 +2,25 @@
 
 2026-12-25. **DRAFT for the owner's choice. Read once by a separate reader for hanging, fit and weight, findings worked in; fire, gas and wiring parts not reviewed. Hand sums; nothing bought, built or tested, nobody contacted. Weights are not to be quoted before the weight study agrees. Nobody sleeps aboard with any of these before a fire engineer says otherwise.** Details, sources and open points: [floor-pack.md](floor-pack.md).
 
-**Recommended: keep A with RoyPow as the working design, and open MG's drawing before anything is built on B.** B, both MG in one place, would save about 70 kg against MG in two places and 99 against RoyPow and lose little. But with the axle tubes as high as the trailer study needs them, its gas pipes have a window of about 12 mm. The gas study would not plan on that, and the fire study refuses B if anything can touch or shake a pipe. If the drawing shows real room, B is the better way.
+**Recommended: keep A with RoyPow as the working design, and open MG's drawing before anything is built on B.** B, both MG in one place, would save about 74 kg against MG in two places and 94 against RoyPow and lose little. But with the axle tubes as high as the trailer study needs them, its gas pipes have a window of about 12 mm. The gas study would not plan on that, and the fire study refuses B if anything can touch or shake a pipe. If the drawing shows real room, B is the better way.
 
 ![Three ways](floor-battery-ways.svg)
 
 | | A, two places: MG | A, two places: RoyPow | **B, one place: MG** | C, one battery: MG | C, one battery: RoyPow |
 | --- | --- | --- | --- | --- | --- |
 | Energy, kWh, about 27 asked | 23.6 | 28.7 | **23.6** | 11.8 | 14.3 |
-| **Weight, at least, kg** | **528** | **557** | **458** | **286** | **295** |
-| House with everything aboard, against 5,670 kg | +114 | +143 | +44 | -128 | -119 |
-| House with the owner's weight plan, door steps and ladder plates, against 5,670 kg | +11 | +40 | -59 | -231 | -222 |
+| **Weight, at least, kg** | **537** | **557** | **463** | **291** | **295** |
+| House with everything aboard, against 5,670 kg | +123 | +143 | +49 | -123 | -119 |
+| House with the owner's weight plan, door steps and ladder plates, against 5,670 kg | +20 | +40 | -54 | -226 | -222 |
 | Hitch share, only to compare the ways | 18.2% | 18.2% | 19.0% | 19.7% | 19.7% |
 | Lowest point, mm, 300 asked | 294 | 315 | 284 | 294 | 315 |
 | Reserve when one battery fails | Yes for a fault, no in a fire | Yes for a fault, no in a fire | Yes for a fault, no in a fire | **No spare** | **No spare** |
 
 ## What blocks each way
 
-**All three:** a fire engineer has to judge the gas. The maker has to say yes to a towed house: MG's manual wants a "moisture free" place, which an open frame is not; RoyPow's needs a box nobody has published. The aluminium rails lead heat round the fire floor. A second hold is counted, not solved: the rails have no ledge on the inside, so it has to be a strap to a steel cross-member. A push of 100 kN from the side, our own choice of number, is by the road study's hand sum passed with low tubes and not yet shown for high ones; nothing is simulated.
+**All three:** a fire engineer has to judge the gas. The maker has to say yes to a towed house: MG's manual wants a "moisture free" place, which an open frame is not; RoyPow's needs a box nobody has published. The aluminium rails lead heat round the fire floor. A second hold is counted, not solved: the rails have no ledge on the inside, so it has to be a strap to a steel cross-member. A push of 100 kN from the side, our own choice of number, is passed by the road study's hand sums, not reviewed and not simulated: with high tubes only if each tube end gets two steel angles (counted). For B the rail itself is not summed, nor are the bolts.
 
-- **A. Two places.** Over the limit with everything aboard. **With the owner's weight plan RoyPow is still about 40 kg over it,** once insulated door steps (32 kg) and ladder plates (5 kg, both ASSUMED) are in, which no list had before. So A needs weight taken from elsewhere. The split came from space: two RoyPow or EPT do not fit in one place. RoyPow hangs on low cross tubes, which take a side push of about 135 kN even in the bad case, with one strut a battery at the rails' top. Their hanging angles have to be 8 mm thick, which is counted. The front place has only 2 mm to spare for all tolerances. MG fits only under high ones, which need taller steel angles and end plates (counted, strength to be summed again), and there a jack still presses the battery into the fire floor.
+- **A. Two places.** Over the limit with everything aboard. **With the owner's weight plan RoyPow is still about 40 kg over it,** once insulated door steps (32 kg) and ladder plates (5 kg, both ASSUMED) are in, which no list had before. So A needs weight taken from elsewhere. The split came from space: two RoyPow or EPT do not fit in one place. RoyPow hangs on low cross tubes, which take a side push of about 135 kN even in the bad case, with one strut a battery at the rails' top. Their hanging angles have to be 8 mm thick, which is counted. The front place has only 2 mm to spare for all tolerances. MG fits only under high ones, which need two tall steel angles at each end (counted), and there a jack still presses the battery into the fire floor.
 - **B. One place.** Fits only with MG and only by its outside size: each lies with its long side along the road, x 2,744 to 3,397, side by side with 100 mm between them.
   - RoyPow and EPT are 800 and 810 mm long, and the axle tubes leave 798. Behind the rear axle two of any kind reach into the crash zone. Ahead of the wheels the fire study said no.
   - **The gas outlets and plugs then point to front and rear, where the cross tubes and axle tubes are.** By the manual's picture (page 18, measured with a ruler, about 10 mm of error) the outlet's middle is about 172 mm above the bottom, so its pipe would touch the cross tube's height. It has to drop first and then pass over the axle tube, whose top is at 436 mm. The gas study finds 12 mm of play there. The axle's cross tube is fixed to the frame, so wheel travel does not use that up, but bending of the frame and building tolerance do. In A the pipe passes with about 28 mm. The power plugs sit at the cross tube's height at the front end. MG's drawing is public, but this cloud session cannot open that site.
@@ -29,7 +29,7 @@
   - Fire study, a rough judgment: no outright refusal, if the 100 mm stay empty, both pipes stay separate and the bay's gas openings are counted again.
   - Better than A: a car from behind meets about 1.5 m of free room, and the glass door is 1.4 m from the battery instead of 0.6. The front door gets no farther away, about 0.8 m, and tires stand on both sides in every way.
   - Road study, rough hand sums: better than A for something struck from ahead, worse for a jack. The longer guard needs ribs 10 mm deeper, so the battery's guard ends at 284 mm, and that with only 30 mm of air over it, not simulated.
-  - Mounts by the same hand sum as A: 465 of 700 N/mm² with one end loose, 32 Hz, 30 asked. The frame of 40 kg is scaled from A's, an ESTIMATE. The angles must be thicker than A's, not counted.
+  - Mounts by the same hand sum as A: 465 of 700 N/mm² with one end loose, 32 Hz, 30 asked. The frame of 40 kg is scaled from A's, an ESTIMATE. Whether B's angles must be thicker than A's is open.
 - **C. One battery.** Shown only as the price of the full size; it is about half of what the owner asked for. The digital twin gives 1 to 30 more hookup days a year, about a third less time without sun, and nothing in reserve for cold nights.
 
 **Heat and frost, every way** (cooling study, SIMULATED for MG, nothing measured): the hottest day brings the battery to 36 to 42 °C in Seattle, 40 to 48 in Denver, Minneapolis and Atlanta, and 51 to 56 in Phoenix. MG stops charging at 45 °C and stops giving power at 55, so Phoenix in high summer is out without cooling. Two batteries are no reserve in heat, because both hang in the same air. MG's case can also be colder than the dew point, on 1 to 33 days a year in Minneapolis, so a splash cover alone does not meet its "non-condensing" place.
@@ -39,7 +39,7 @@
 | kg | A: MG | A: RoyPow | **B: MG** | C: MG | C: RoyPow |
 | --- | --- | --- | --- | --- | --- |
 | Batteries | 190 | 224 | 190 | 95 | 112 |
-| Hanging: cross tubes, rail angles, frames | 128 | 128 | 95 | 75 | 69 |
+| Hanging: cross tubes, rail angles, frames | 138 | 128 | 100 | 80 | 69 |
 | Guard with its hangers | 50 | 34 | 37 | 25 | 17 |
 | Fire floor under the house | 49 | 49 | 24 | 24 | 24 |
 | Fire shields on the rails | 19 | 19 | 19 | 19 | 19 |
@@ -48,9 +48,9 @@
 | Cables, fuses, contactors | 38 | 50 | 37 | 18 | 24 |
 | Heater pads | 2 | 2 | 2 | 1 | 1 |
 | Warning in the cab | 2 | 2 | 2 | 2 | 2 |
-| **Together, at least** | **528** | **557** | **458** | **286** | **295** |
+| **Together, at least** | **537** | **557** | **463** | **291** | **295** |
 
-**From A to B with MG** about 70 kg fall away: 33 of tubes, angles and frames, 13 of guard and 25 of fire floor, while the pipes grow by 4. The two gas pipes stay separate, asked by both the fire and the gas study. RoyPow's boxes are a guess of 10 kg each. Mounts follow the road study's newest count (hand sums, not reviewed).
+**From A to B with MG** about 74 kg fall away: 38 of tubes, angles and frames, 13 of guard and 25 of fire floor, while the pipes grow by 4. The two gas pipes stay separate, asked by both the fire and the gas study. RoyPow's boxes are a guess of 10 kg each. Mounts follow the road study's newest count (hand sums, not reviewed).
 
 **Hitch share:** these figures come from floor plan 3 with the frame as one lump. Another study with the frame's parts in their places gets 20.1 to 21.0% with a 505 kg battery. So only the difference counts: B puts about one point more on the hitch than A. No axle should move because of this table.
 
