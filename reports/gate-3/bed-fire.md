@@ -63,6 +63,7 @@ Conditions of this study for the window and latch design (`shades-and-shutters.m
 - **If bars stand before the glass** (proposed by the windows thread, against falling through broken glass; laminated toughened glass is not shown to hold a sleeper): somebody in smoke may push on a bar instead of the push bar. We count 3 to 10 s for that (ASSUMED). If it happens to one person in three, case 8 falls from 90 to 88% and a hard start from 71 to 67; if to everybody, to 86 and 59 (CALCULATED, same mixes, flap not counted). So the push bar must be the only thing that stands out, glows and feels different, with no bar over or beside it.
 - **What it costs:** the flap about 2 s and the bar at the rear half of the window about 1 s more reach (both ASSUMED). Case 8 then falls from 90 to 88%, a hard start from 71 to 65%. Ten seconds would cost 9 and 24 points. **Heads stay at the front end:** the other way round is a longer way to the window.
 - **The flap as drawn since** (`gate2/wind-on-glass` 425a2e2): the push bar is 326 x 60 mm and lies 38 mm deep behind it. We count about 2 s more for finding it, 5 in all: 86%, hard start 60%. **With a body lying on the flap it does not lift,** and the red loop needs 124 N against 89 allowed. Then the other person must pull the body away first, 5 to 15 s: 82 to 66%, in a hard start 47 to 11%, if it is possible at all. Seconds ASSUMED, shares CALCULATED with the same time added at both windows, nothing tried. **Alone in bed there is nobody to pull:** not solved.
+- **The push bar as drawn since** (3633372) needs about 40 N in calm air, not our 50 to 70, so that it stays under 89 with a person leaning on it. Accepted: a sleeper's knee pushes harder than either, so the flap must keep it off, not the force. The red loop needs 72 N in the worst case, 102 with a worn liner: a yearly pull with a scale.
 - **A grab handle inside at the hinge side:** the window swings away while somebody pushes over a 2.3 m drop.
 - **No child sleeps in that bed for now.** No child is in our sums.
 - **Still open:** one jammed latch keeps that window shut. Then both leave by the other one, 69 to 71 s after the alarm by the ladder study (`escape-ladder-design.md`, 54 with a window each, about 80 with a person who needs help). SYS-011 allows 60. Above about 18 m/s of wind on that side 89 N does not open it.
@@ -120,7 +121,7 @@ A to D weigh about 3.4 kg; with F 10.4 kg. **Order: A and B now, C when the bed 
 ## Conflicts with the other designs
 
 - **A 1 kW shore heater inside the bed space** (planned for nights under -20 °C) starts fires where we want none, but keeps sleepers warm. Our advice: outside the bed door, warmth brought in as air. If that is too cold, nobody sleeps there on such nights. The coordinator has followed this; climate works it out.
-- **SAF-14 and the self-closing bed door:** SAF-14 forbids a tight bed door and must be changed before one is built. See `bed-door.md`.
+- **SAF-14 and the self-closing bed door:** SAF-14 has been changed since and allows this one tight door. See `bed-door.md`.
 - **SAF-40** asks for two ways that share nothing. For a bed fire all ways share the bed space.
 - **The sliding door** lies on the bed side. A fire there presses it to its guides, which makes it harder to move.
 - **The drinking tank** cannot both feed daily life and keep 105 L for a spray.
