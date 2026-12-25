@@ -16,16 +16,16 @@ A house on a trailer for two people, towed at up to 89 km/h (55 mph). It stands 
 | | Value | How firm |
 | --- | --- | --- |
 | Garden window: pieces | 1 | counted |
-| Garden window: finished hole | 1,850 x 1,500 mm, ± 2 | plan, not released |
-| Garden window: frame, outside | 1,840 x 1,490 mm, + 0 / - 3 | ASSUMED, 5 mm gap all round |
-| Garden window: heat loss, whole window | at most 0.80 W/m²K | asked |
-| Garden window: weight, complete | 86 kg (81 to 92); most we accept 92 | CALCULATED, parts of it ASSUMED |
-| Garden window: glass unit | 1,720 x 1,370 mm, ± 2 | CALCULATED |
+| Garden window: finished hole | 1,435 x 1,500 mm, ± 2 | plan, not released |
+| Garden window: frame, outside | 1,425 x 1,490 mm, + 0 / - 3 | ASSUMED, 5 mm gap all round |
+| Garden window: heat loss, whole window | at most 0.81 W/m²K | asked |
+| Garden window: weight, complete | 67 kg (63 to 73); most we accept 73 | CALCULATED, parts of it ASSUMED |
+| Garden window: glass unit | 1,305 x 1,370 mm, ± 2 | CALCULATED |
 | Garden window: panes, outside to inside | 3.9 toughened; 1.1 thin; 3.2 + 3.2 toughened, laminated mm | CALCULATED for the wind |
 | Garden window: thickness of the unit | about 37 mm | CALCULATED |
-| Garden window: weight of the unit | 69 kg; most we accept 73 | CALCULATED |
+| Garden window: weight of the unit | 52 kg; most we accept 55 | CALCULATED |
 | Garden window: middle of the glass | heat loss at most 0.70 W/m²K, sun let in at least 0.55 | a maker's published glass |
-| Garden window: pull outwards | 2,300 Pa (48 psf) without harm, 4,600 Pa (96 psf) without breaking | factor 1.55, from published pressures |
+| Garden window: pull outwards | 2,370 Pa (50 psf) without harm, 4,740 Pa (99 psf) without breaking | factor 1.6, from published pressures |
 | Garden window: push inwards | 1,780 Pa (37 psf) without harm, 3,560 Pa (74 psf) without breaking | factor 1.2, ASSUMED |
 
 - Pressures are gusts of about 3 seconds at sea level. At 2,600 m they are about a quarter lower, but there the gas in the gap pushes too: count both.

@@ -7,14 +7,14 @@
 **Decided by the project lead on 2026-12-25 (provisional):**
 
 1. **Adopted:** the siren from the wheel sensors and the bed door that shuts itself. These two decide.
-2. **Held back, not in the design:** a fire curtain inside the garden window that falls with the siren, about 17 kg. Its room is reserved. **After its own review it must not be counted as protection:** the fire can go round it through wheel cover and wall.
+2. **Held back, not in the design:** a fire curtain inside the garden window that falls with the siren, about 16 kg. Its room is reserved. **After its own review it must not be counted as protection:** the fire can go round it through wheel cover and wall.
 3. **Window off the wheels:** only if a real fire shows that it is needed; it would cost three quarters of the glass.
 
 There is **no night shutter** in the design; it was dropped in DEC-042. What hangs outside this window is a sun roller of plastic cloth. It does not stop flames. It should be up at night.
 
 ## Where the window stands
 
-The hole is 1,850 x 1,500 mm, 800 mm above the floor, from x 1,665 to 3,515. The front sun-side tire (middle at about x 2,850 to 2,940) is right below it, the rear one (3,750 to 3,840) at its rear end. By the road study the flames of one tire reach 1.5 m above the floor and those of two 2.3 m, the full height of the glass.
+**Floor plan 5:** the hole is 1,435 x 1,500 mm, 800 mm above the floor, from x 1,665 to 3,100 (it ended at 3,515 before). The front sun-side tire, middle at about x 2,740, is still right below it. The rear one, middle at about 3,640, now begins some 0.15 m behind the glass (tire of 0.76 m ASSUMED). **So one tire is as bad as before.** With two, the glass may last a little longer than the table says; that is not counted. By the road study the flames of one tire reach 1.5 m above the floor and those of two 2.3 m, the full height of the glass.
 
 ## What tests of others say
 
@@ -52,19 +52,19 @@ Weights CALCULATED from ASSUMED sizes, prices ASSUMED unless a source stands the
 
 | Way | Gives | Weight | Price | Daylight | Main snag |
 | --- | --- | --- | --- | --- | --- |
-| **Fire curtain inside, falls by itself with the siren** | Closes the hole after the glass has gone, but not the wall beside it. [Products](https://source.thenbs.com/product/fire-curtain-fibreroll-s/nehX9xS2eSh72MvUEt1Cjk/4Z3Dukh5S8dEgxNh6kCoMn) are rated 30 minutes and more and hold smoke back | own light one 17 kg; product about 56 | $500 to 1,500, ours | all | Ten open points, see below. Ours is not a rated product |
-| Steel shutter inside, shut every night | The same, and holds flames for certain longer than cloth we have not tried; gets hot and shines into the garden | 19 kg with rails, folds and latch | $500 to 1,200 | all by day | **No room:** it can go neither up (window ends 2,300, rack 2,440) nor aside (shelves), and the vines stand in the way of folding leaves. By hand every evening |
+| **Fire curtain inside, falls by itself with the siren** | Closes the hole after the glass has gone, but not the wall beside it. [Products](https://source.thenbs.com/product/fire-curtain-fibreroll-s/nehX9xS2eSh72MvUEt1Cjk/4Z3Dukh5S8dEgxNh6kCoMn) are rated 30 minutes and more and hold smoke back | own light one 16 kg; product about 44 | $500 to 1,500, ours | all | Ten open points, see below. Ours is not a rated product |
+| Steel shutter inside, shut every night | The same, and holds flames for certain longer than cloth we have not tried; gets hot and shines into the garden | 17 kg with rails, folds and latch | $500 to 1,200 | all by day | **No room:** it can go neither up (window ends 2,300, rack 2,440) nor aside (shelves), and the vines stand in the way of folding leaves. By hand every evening |
 | Steel ledge over the wheels, 600 mm deep, 3 m long, out when parked | Second pane, two tires: 114 s if it takes off 30% of the heat, 199 s if 60% | 16 kg | $400 to 1,000 | all | **Unproven.** The 60% is from flames out of a room's window, as quoted in a thesis. Here it stands in the middle of the flame. A deflector on the bus brought 9 min 48 s instead of 4 min 40, "unsure" by the testers. May hold heat at the battery |
-| Steel shutter outside, wool behind it, shut at night | 8 to 10 kW/m² reach the glass | 25 kg | $800 to 1,800 | all by day | By hand from outside, up to 3.2 m over the ground; only 9 mm of room on each side on the road |
+| Steel shutter outside, wool behind it, shut at night | 8 to 10 kW/m² reach the glass | 21 kg | $800 to 1,800 | all by day | By hand from outside, up to 3.2 m over the ground; only 9 mm of room on each side on the road |
 | Steel over rock wool on the wall below the window | Wall doesn't feed the fire | 42 kg, road study | not looked at | all | Buys nothing while the window breaks first, and is needed as soon as something closes the window. Not adopted |
-| Fire-rated glass ceramic outside, 5 mm | Made for flames | about +7 kg | $1,600 to 2,700, a [maker's budget guide](https://anemostat.com/wp-content/uploads/2020/10/glazing_budget_guide.pdf), some years old | nearly all | [Sheets end at 1.21 m width](https://onedayglass.com/wp-content/uploads/2025/01/fireLIte-fact-sheet-final.pdf): a bar in the middle. Not tempered: twice the road wind not shown. The frame stays the weak point |
-| Outer pane 6 mm instead of 3.9 | About half as long again for that pane | +13 kg | about $200 | all | Too little alone; more crumbs if it breaks |
-| Window off the wheels, ends at x 2,120 | No glass over the front tire | lighter | | **about three quarters of the glass lost** | Against the brief; the light can't be made up elsewhere |
+| Fire-rated glass ceramic outside, 5 mm | Made for flames | about +5 kg | $1,600 to 2,700 for the longer window, a [maker's budget guide](https://anemostat.com/wp-content/uploads/2020/10/glazing_budget_guide.pdf), some years old | nearly all | [Sheets end at 1.21 m width](https://onedayglass.com/wp-content/uploads/2025/01/fireLIte-fact-sheet-final.pdf): a bar in the middle. Not tempered: twice the road wind not shown. The frame stays the weak point |
+| Outer pane 6 mm instead of 3.9 | About half as long again for that pane | +9 kg | about $200 | all | Too little alone; more crumbs if it breaks |
+| Window off the wheels, ends at about x 2,010 | No glass over the front tire | lighter | | **about three quarters of the glass lost** | Against the brief; the light can't be made up elsewhere |
 | Water running down the glass | [Held 2 hours in tests](https://publications-cnrc.canada.ca/fra/voir/td/?id=e286334f-57d3-4d8f-9ece-e8c6caeef447) | | | all | 70 L a minute for each metre of width: our tank lasts 2 to 3 minutes |
 
 ## The curtain, if it is ever built
 
-- **Cloth** of coated glass fibre with steel wires, 0.7 mm, 0.78 kg/m² (SOURCED), 1,950 mm wide, on a steel tube above the window. Rolled up 54 mm thick, 64 with loose turns (CALCULATED); 75 to 80 with bar and cover (ASSUMED). Together about 17 kg, 12 in the first version.
+- **Cloth** of coated glass fibre with steel wires, 0.7 mm, 0.78 kg/m² (SOURCED), 1,535 mm wide, on a steel tube above the window. Rolled up 54 mm thick, 64 with loose turns (CALCULATED); 75 to 80 with bar and cover (ASSUMED). Together about 16 kg.
 - **Room reserved (project lead, 05:47 UTC):** the garden study makes the trays 740 deep instead of 780, for about 4 g of food a day, and hangs the vines' top rail between the end frames. That gives 40 mm behind the trays and 65 above the glass. **65 is 10 to 15 too little for the roll,** and it would overlap the skylight's edge, 40 mm from the wall.
 - **Bottom edge:** at 800 mm, on a steel ledge at 795, not at 750 as counted first. So the vine gutter, 700 to 790, can stay. Leaves, lamps and cables need more room than the trays: 60 mm from the wall above 790.
 
@@ -73,11 +73,11 @@ Weights CALCULATED from ASSUMED sizes, prices ASSUMED unless a source stands the
 | Question | Answer | What it needs |
 | --- | --- | --- |
 | Does it stop the fire? | **Not alone.** The cover right over the tire is plastic foam, the wall below is glass fibre on foam; fire can go round it. Its rails would hang on the same wall | Steel and rock wool on arch and wall too (42 kg, road study), rails on a steel frame |
-| What comes through? | **Heat.** The cloth gets 620 to 725 °C hot and shines 35 to 55 kW/m² into the garden, enough to light plants. Smoke through 355 cm² if 5 mm stay open all round | Nothing that burns close behind it, metal net for the vines, ledge below, deeper side laps |
+| What comes through? | **Heat.** The cloth gets 620 to 725 °C hot and shines 35 to 55 kW/m² into the garden, enough to light plants. Smoke through about 310 cm² if 5 mm stay open all round | Nothing that burns close behind it, metal net for the vines, ledge below, deeper side laps |
 | Does it fall without power? | Yes, if a magnet holds it: dead battery or cut cable drops it. **But a controller stuck at "on" or a missed sensor stops siren and curtain together** | A link that melts in the holding line, without electronics |
 | Does it fall when it should not? | Yes: power cut, red switch, bumps. Then the garden is dark and the glass cold; nobody is hurt | Own small battery, pin for the road on the departure list |
 | Does tray or plant stop it? | **It can.** At the start only the bar pulls, about 20 N; a drag of little more than 1 N on one end can tilt and jam it. Half-way means open | Bar of 3 to 4 kg with guides at least 150 mm long, loose rails, a "fully down" contact, a drop once a month with wet leaves |
-| Does the glass stop it? | The inner glass, about 47 kg, may slump onto the cloth in one sheet | Bars that hold it back; a test |
+| Does the glass stop it? | The inner glass, about 36 kg, may slump onto the cloth in one sheet | Bars that hold it back; a test |
 | What does it do to a person? | With its brake a nudge. With a failed brake 5.4 m/s, about 59 J: it can hurt a head or a hand of somebody bent over the trays. Nobody climbs out there: the window is fixed glass | A limiter that can't fail open, at most 0.15 m/s, rounded bar, covered rails, sign "not a way out" |
 | Food | Glass-fibre dust irritates skin and eyes, and every trial sheds some over the plants | Coated on both sides, sewn edges, closed cover, wipe test |
 

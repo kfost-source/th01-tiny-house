@@ -49,7 +49,7 @@ door_way: {fixed_side: 70, sill: 80, leaf_in_way: 60, push_bar: 67}      # what 
 limits: {u: 0.9, oval: [610, 432], way: 330, force: 89}
 wind:                                           # on the road
   speed: 49.2                                   # SAF-08: 105 km/h plus 20 m/s
-  out: {garden: 1.55, kitchen: 1.3, bath: 1.7, "bed, sun": 1.7, "bed, door": 1.7, rear door: 1.4}      # pull outwards, share of the wind's pressure; ASSUMED, latch study (reports/gate-2/latches-and-hinges.md); garden CALCULATED from published pressures, side_wind.py
+  out: {garden: 1.6, kitchen: 1.3, bath: 1.7, "bed, sun": 1.7, "bed, door": 1.7, rear door: 1.4}      # pull outwards, share of the wind's pressure; ASSUMED, latch study (reports/gate-2/latches-and-hinges.md); garden CALCULATED from published pressures, side_wind.py
   out_high: {bath: 2.5, "bed, sun": 2.5, "bed, door": 2.5}      # its upper case, near the front edge
   in: 1.2                                       # push inwards, the same source
   door_rating_pa: 1915                          # 40 lb/ft2, SOURCED, Cascadia data sheet, single outswing door
@@ -58,7 +58,7 @@ stress_mpa: 65                                  # what a tempered pane may see; 
 tube: {rooms: [kitchen], argon: 0.0163, air: 0.0242}      # W/mK at about 0 C, book values. A thin breathing tube lets the argon go: the gas in the gap becomes air
 height: {warm_k: 20, factory: 1600, design: 2600, cold_k: 30}      # rise above the place where the glass was sealed; and the gas 20 K warmer. design: highest place for which twice the wind is asked. factory: height where Alpen may seal its glass, ASSUMED from the town of its address; cold: gas colder than on the day of sealing
 price_usd:                                      # none is an offer
-  garden:       [1300, 1900, 2800]              # owners' posts: about 45 a square foot for a fixed 4 x 6 ft unit of the same maker's plastic line, some years old; raised by 40% ASSUMED
+  garden:       [1000, 1500, 2200]              # owners' posts: about 45 a square foot for a fixed 4 x 6 ft unit of the same maker's plastic line, some years old; raised by 40% ASSUMED
   kitchen:      [500, 750, 1100]                # the same posts: 535 for 24 x 27 in, fixed
   bath:         [900, 1400, 2200]               # glass 50 to 90 a square foot ASSUMED, frame material 200, hardware and safety parts 300
   "bed, sun":   [900, 1400, 2200]
@@ -71,7 +71,7 @@ front:                                          # front door; 813 x 1,981.2 mm i
   own: {side: 44, sill: 20, leaf: 60, skins_mm: 2.0,  core_kg_m3: 33, hardware: [6.6, 8.1, 9.6]}                       # skins of the house wall, 1.2 outside and 0.8 inside, 2.0 together; box edges as in the windows; hardware: own bar, flap, three latches, three hinges; ASSUMED
 travel_sun:                                     # covers for a drive on a 40 degree day
   sun: {garden: 400, skylight: 950}             # W/m2 at noon on the window's outside, ASSUMED
-  skylight: {seen_m2: 1.61, g: 0.50}            # 1,870 x 1,070 less 70 of frame all round; brief
+  skylight: {seen_m2: 1.29, g: 0.50}            # 1,824 x 906 less 70 of frame all round; brief
   mat: {reflects: 0.90, kg_m2: 0.265}           # bubble foil, 0.868 oz/ft2 SOURCED (Reflectix); 97% is for heat rays, 0.90 for sunlight ASSUMED
   roller: 0.14                                  # share through our own white roller, sim/covers
   panel: {reflects: 0.80, leak: 0.02, kg_m2: 2.4, rails_kg: 1.5}      # two halves of 25 mm foam with 0.3 mm aluminium skins; ASSUMED
@@ -150,7 +150,7 @@ over_wheel:                                     # garden window above a burning 
     inner: [9.0, 10.4]                          # second pane, both tempered, 3.0 m: 5 of 20 failed, the middle is that of those five
   people: {middle: 66, slow waking: 87, slowest: 131}      # s from siren to ground, bed fire study
   siren: 30                                     # s from the heat to the siren, road study
-  lip: {deep: 600, long: 3000, cut: [0.3, 0.6]}       # steel ledge over the wheels; x 1,350 to 4,350, 0.3 m past the glass; 0.6 m takes about 60% off the wall above, SOURCED, Oleszkiewicz as quoted in a thesis of Lund, for flames out of a room's window, not out of a wheel arch; 30% ASSUMED for a poor one
+  lip: {deep: 600, long: 3000, cut: [0.3, 0.6]}       # steel ledge over the wheels; x 1,350 to 4,350, 0.3 m past the glass as it was before floor plan 5; 0.6 m takes about 60% off the wall above, SOURCED, Oleszkiewicz as quoted in a thesis of Lund, for flames out of a room's window, not out of a wheel arch; 30% ASSUMED for a poor one
   steel: {mm: 0.5, ledge_mm: 0.8, kg_m3: 7850, front: 0.9, back: 0.5}      # shine of a hot sheet's two faces, ASSUMED
   wool: {mm: 13, kg_m3: 96, k: 0.15, foil_kg_m2: 0.6}       # ceramic wool behind the shutter's sheet, W/mK when hot; ASSUMED
   shutter: {over: 50, frame_kg: 7}              # laps the hole all round, mm; rails, folds, latch; ASSUMED

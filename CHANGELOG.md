@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Windows follow floor plan 5: garden window 1,435 x 1,500 mm, 67 instead of 86 kg, windows and rear door 201 kg, rollers and screens 18 kg, about $10,150; glass, wind, order sheet and wheel fire sums redone. A fixed bar sunk into the bath wall as grip at the bath window (DEC-049, DEC-042).
 - Food figures corrected for 2.28 m² and 15% leaf loss: 412 / 208 / 49 g a day (`reports/gate-1/food-choices.md`).
 - Newest design changes read against the rules (`reports/gate-3/changes-against-rules.md`): two clashes on paper, the unlisted battery and the gas pipes where a rear lamp belongs; the main fuse has moved to each battery since.
 - Seven states compared for title, number, inspection and fees of a home-built trailer (`reports/gate-3/home-state.md`); whether a battery without a listing can get the RV label (`reports/gate-3/floor-battery-rules.md`).

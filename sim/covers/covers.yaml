@@ -1,16 +1,16 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
 # Sun screens and night covers of the shorter gooseneck. Lengths mm, areas m2, weights kg unless a name says otherwise. Every number carries its label.
 # Who confirms the ASSUMED ones: layout the holes and which way they open; shell the frame's place, screws and hinges; a sample screen the roll, rail, spring, times and weights.
-# Windows: finished holes from interior/short/plan.py on gate2/interior-short (ASSUMED sizes). high: along the way the screen travels.
+# Windows: finished holes from interior/short/plan.py on gate2/interior-short (ASSUMED sizes); garden window x 1,665 to 3,100 since floor plan 5. high: along the way the screen travels.
 # kind: roller = our own, cranked from the room; framed = bought to size, screwed to the leaf for the hot season
 windows:
-  garden:       {side: sun,  wide: 1850, high: 1500, kind: roller, escape: false, inside_panel: false}
+  garden:       {side: sun,  wide: 1435, high: 1500, kind: roller, escape: false, inside_panel: false}
   bath:         {side: sun,  wide: 660,  high: 1160, kind: framed, escape: true,  inside_panel: false}
   bed, sun:     {side: sun,  wide: 950,  high: 800,  kind: framed, escape: true,  inside_panel: true}
   bed, door:    {side: door, wide: 950,  high: 800,  kind: framed, escape: true,  inside_panel: true}
   kitchen:      {side: door, wide: 586,  high: 860,  kind: framed, escape: false, inside_panel: true}     # opening not settled
   rear door:    {side: rear, wide: 760,  high: 1930, kind: framed, escape: false, inside_panel: true}     # glass door, a way out with its own lock; coordinator's size of 2026-12-25, about, not drawn yet
-  skylight:     {side: roof, wide: 1870, high: 1070, kind: roller, escape: false, inside_panel: false}    # opening not settled; size from interior/concepts.yaml, plan A
+  skylight:     {side: roof, wide: 1824, high: 906,  kind: roller, escape: false, inside_panel: false}    # floor plan 5 (fffbbb7e) has 1,824 x 941; 35 mm narrower asked by the coordinator, exact size with layout's next push: ASSUMED
 house: {body_width: 2420, travel_width: 2438, wall: 137, frame_side: 70, frame_deep: 70, frame_now: 30, fixed_side: 30, sash_gap: 6, head_notch: 16}    # params/th01.yaml; frame place from cad/route/models/joints.py on gate2/house-scripts
 glass: {u: 0.9, shgc: 0.50, angle_dirt: 0.80, kg_m2: 28, r_inside: 0.13}      # u, shgc: brief; the rest as in sim/moisture/house.py and the weight study
 shares: {window edge: 0.814, window corner: 0.773, skylight edge: 0.818, skylight corner: 0.726}           # SIMULATED, sim/shell-joints/joints.csv, chosen builds, open surface
