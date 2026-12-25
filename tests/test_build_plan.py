@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent
 def load(path):
     spec = importlib.util.spec_from_file_location(path.replace("/", "_"), ROOT / path); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
 
-plan, service = load("manufacturing/plan.py"), load("sim/service/service.py")
+plan, service, savings = load("manufacturing/plan.py"), load("sim/service/service.py"), load("manufacturing/savings.py")
 
 def before(trailer, a, b):
     """True when b can start only after a."""
@@ -65,6 +65,16 @@ def test_cost_split_adds_up(t):
     assert x["owners_total"] == c["all bills"] and x["owners"]["builders"] == 0
     for k in ("owners", "paid"): assert abs(sum(x[k].values()) - x[k + "_total"][1]) < 1500
     assert x["paid_total"][1] > x["owners_total"][1] > x["no_hall"][1] and len(x["guesses"]) == 5
+
+def test_savings_page():
+    D = savings.D; top = D["top"]; whole = {l["name"] for l in plan.C["lines"]}
+    assert len(top) == 20 and len(D["ways"]) == 10 and all(x.get("line", x.get("of", "")) in whole | {""} for x in top)
+    assert all("](http" in x["found"] or "bom/parts.csv" in x["found"] for x in top if x["kind"] != "guess")
+    assert all(w["weight"] and w["safety"] and savings.saving(w) > 0 for w in D["ways"])
+    split = sum(x["likely"] for x in top if x.get("of") == "Door, outside screens, gutters"); assert split == savings.LINES["Door, outside screens, gutters"]
+    glass = sum(savings.likely(x) for x in top if "glass" in x); assert abs(glass - savings.LINES["Windows and skylight"]) < 1
+    assert sum(map(savings.likely, top)) < savings.parts_total()
+    assert (savings.HERE / "savings.md").read_text(encoding="utf-8") == savings.page()
 
 def test_service_verdicts():
     J = {j["id"]: j for j in service.D["jobs"]}

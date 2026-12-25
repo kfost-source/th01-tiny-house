@@ -1,0 +1,69 @@
+# What the parts cost, and ten ways to pay less
+
+> **DO NOT BUILD FROM THIS.** Made by `python manufacturing/savings.py` from `savings.yaml`. Numbers for the 8.0 m bumper-pull. Prices as read on the web on the day given; nobody was contacted, no quote exists.
+
+## Answers
+
+- **Only about $31,800 of the $171,500 for parts rests on a published price of the very part.** The 20 dearest lines make up $159,800: $21,100 with such a price, $65,400 with the price of something like it, $73,300 pure guess. Looking the prices up did not move the total. (The cost page shows more for parts, $187,400: that is the average near the middle of the draws, and guesses run over more often than under. This page adds up the likely values.)
+- **Ways that lose little save about $48,600,** from about $425,900 to $377,300. Those you will notice save up to $35,700 more. The last three save the most, but cost warmth, 74 kg, or the machine the owner chose; they are not recommended as things stand.
+- None of them removes a safety rule. Three are known to add weight and one has no weight given; the house has none to spare.
+
+## The 20 dearest parts lines
+
+| | Line | Likely | Kind | What was found | Read |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Flat body panels, bought cut to size | $36,100 | near: price of something like it | A Chinese maker lists glass-fibre and XPS panels up to 100 mm thick at $34 per m² from 100 m² on, without freight and duty ([Hengyi](https://hycomposite.en.made-in-china.com/product/MEtYvWelsapI/China-XPS-PU-Foam-Refrigerated-Truck-Insulated-FRP-XPS-Sandwich-Panel.html)). A US maker asked $22 per ft² for 46 mm in 2024 ([forum post](https://forum.expeditionportal.com/threads/frp-composite-panels-us-source.241640/latest)). Ours: 135 mm, $38 per ft² guessed | 2026-12-25 |
+| 2 | Nutrient Dosing Machine | $18,500 | guess | Its own project's estimate for one prototype. It says itself that no seller has quoted | 2026-12-25 |
+| 3 | Windows with vacuum glass | $17,500 | near: price of something like it | Vacuum glass $120 to 220 per ft² installed ([Colfax Glass](https://www.colfaxglass.com/blog/vacuum-insulated-glass-vig-historic-foothill-homes)). Laminated pane and special frame on top are guessed | 2026-12-25 |
+| 4 | Kitchen, bath, furniture, linings, bed | $15,000 | guess | Only stock cabinets have a price: $50 to 100 a running foot ([HomeAdvisor](https://www.homeadvisor.com/cost/cabinets/)) | 2026-12-25 |
+| 5 | Six batteries | $8,800 | **published price** | $1,470.99 each, out of stock ([Inverters R Us](https://invertersrus.com/product/eg4-eg4lp48v100av2/)). Second shop $1,547, sold out ([US Solar Supplier](https://ussolarsupplier.com/products/lithium-battery-48v-100ah-server-rack-battery-w-no-display-ul1973-ul9540a-eg4)) | 2026-12-24 |
+| 6 | Cables, breakers, switches, ducts | $7,000 | guess | Plain 120 V wiring of a tiny house is about $625 ([The Tiny Life](https://thetinylife.com/tiny-house-electrical/)); a finished 3 ft battery cable $55 ([Current Connected](https://www.currentconnected.com/product/pm-bc)). Ours has four voltages and two halves | 2026-12-25 |
+| 7 | Racks, trays, pumps, garden front, mushroom boxes | $6,500 | guess | No price looked for that fits: nothing is drawn | 2026-12-25 |
+| 8 | 14 solar panels | $6,200 | **published price** | 669 Australian dollars each ([Solar 4 RVs](https://www.solar4rvs.com.au/sunman-earc-430w-flexible-solar-panel)), at 0.66 from memory. No US price could be read | 2026-12-25 |
+| 9 | Parts in the list without a price | $5,800 | guess | One of them now has a price: the hob, $389 ([KaTom](https://www.katom.com/162-SINC2B115.html)) | 2026-12-25 |
+| 10 | Sensors, load cells, relays, boxes, test board | $5,000 | guess | Load cells not chosen | 2026-12-25 |
+| 11 | Skylight, 2 m² | $4,700 | near: price of something like it | A house skylight of 2.1 m², laminated double glass: $802, out of stock ([The Skylight Guys](https://theskylightguys.com/store/fixed-skylights/fcm-series/fcm-4672/)). Not made for the road; ours has vacuum glass | 2026-12-25 |
+| 12 | Angles, patches, glue, inserts, wheel covers, curb | $4,500 | guess | Glue and inserts not chosen | 2026-12-25 |
+| 13 | Tanks made to size, pipes, fittings, sensors | $4,500 | near: price of something like it | A 50 gallon tank from an existing mould, made to order in 3 to 5 weeks: $311 ([Tank Supply Direct](https://www.tanksupplydirect.com/products/50-gallon-custom-roto-mold-rv-water-tank-mpn-w-208)). Many moulds exist; one may fit | 2026-12-25 |
+| 14 | Diesel backup heater | $3,500 | **published price** | $3,524, sold out at the shop read (bom/parts.csv, C-03) | 2026-12-24 |
+| 15 | Battery box, power bay, fire barriers | $3,500 | guess | Fire parts not chosen | 2026-12-25 |
+| 16 | Outside screens and gutters | $3,000 | guess | Not designed | 2026-12-25 |
+| 17 | Two climate units | $2,600 | **published price** | $1,395.00 and $1,182.59 (bom/parts.csv, C-01 and C-02) | 2026-12-24 |
+| 18 | Extinguishers, more alarms, anchors, straps, panel store | $2,500 | guess | Anchors not designed | 2026-12-25 |
+| 19 | Front door | $2,500 | near: price of something like it | Camper doors cost $1,489 to 1,982 ([Tern Overland](https://ternoverland.com/arctic-tern-entry-doors/)), but are at most 660 mm wide. Ours is 760 | 2026-12-25 |
+| 20 | Air ducts, fans, dampers, line sets | $2,000 | guess | Not drawn | 2026-12-25 |
+
+Outside the parts sum, the two dearest chassis lines. **Frame metal, $15,000 (guess):** one web shop asks $17 a pound for a single channel ([OnlineMetals](https://www.onlinemetals.com/en/buy/aluminum/10-x-2-6-x-0-24-aluminum-channel-6061-t6-extruded-american-standard/pid/14708)); a trade page names $3.50 to 6.00 a pound for small orders, 10 to 40% more for extrusions ([Hugh Aluminum](https://www.hugh-aluminum.com/aluminum-6061-cost-per-pound/)). **Axles, brakes, wheels, $6,000 (near):** stock kits cost $3,187 ([FarmWheel](https://farmwheel.com/p-2284-14000-lb-brake-torsion-axle-trailer-kit-both-axles-with-brakes.aspx)); ours needs a thicker tube and a side bracket.
+
+## Ten ways to pay less
+
+Ranked by what is lost, then by dollars. Each taken alone. Less for parts also means less shipping, tax and reserve (26% on top). All savings CALCULATED from mostly ASSUMED numbers; read them as rough.
+
+| | Way | Saves | Lost | Weight | What you lose | What must stay for safety | Evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Rent a farm shop or barn instead of an industrial hall | **$26,200** | little | none | Has to be found: dry, level floor that carries the stands, door 3.0 x 4.3 m. Heat it for the glue weeks; the heating is not counted. On own land with an own hall the whole rent falls away | Glue needs 18 to 25 °C and dry air, stands need a firm floor. A tent does not do | $6 is the low end of asking rents in Vermont ([Innovation Bays](https://innovationbays.com/guide/what-it-costs-to-rent-shop-space-in-vermont/)). No barn rent of this size found |
+| 2 | Give the engineers finished drawings once, not drafts three times | **$7,900** | little | none | Nothing, but the drawings come later | Every signature stays. Fewer hours, not fewer questions | 48 of 128 hours, ASSUMED |
+| 3 | Borrow, hire, or sell the tools again | **$7,600** | little | none | Time to fetch and sell | Hoist, torque wrenches and load cells must have valid papers | Of $13,000 for tools and jigs, ASSUMED |
+| 4 | One order of frame metal from a metal trader, in full lengths | **$6,900** | little | none | A quote is needed, and offcuts | Same alloy and temper, with the mill's test paper | About 1,790 lb at $5.30 against $8.40. Between the trade page's low and high price |
+| 5 | Owners pull cables, hang pipes and mount boxes; licensed people plan, connect, test and sign | **$20,700** | you will notice | none | About 190 more hours of your own work. **Only where the state allows it,** and only if an electrician agrees to sign for it | Every hold and witness point stays. No owner touches the battery, the power bay's lugs or the roof panels' wires | Half of the likely hours, ASSUMED |
+| 6 | Plain furniture: stock cabinets, plywood, one simple bath | **$10,100** | you will notice | +30 to 60 kg (ASSUMED), about 0.5 to 1 point of margin that we do not have | The light, fitted interior; a bit of storage | Two fixings an item and two latches a door stay. No unlined wood near hob, battery or power bay | $15,000 to $7,000, ASSUMED |
+| 7 | Skylight from the house-building trade | **$4,900** | you will notice | unknown, the shop gives none. Weigh it first | Vacuum glass: more heat lost, wet edge in frost. It is not made for road shaking | Laminated inside pane is a must, and it has to pass the shake test. If it cannot, this way is closed | $802 against $4,736 ([The Skylight Guys](https://theskylightguys.com/store/fixed-skylights/fcm-series/fcm-4672/)) |
+| 8 | Panels from an overseas maker of truck bodies | **$28,000** | much | about +34 kg if the inside skin can only be 1.0 mm instead of 0.8; the floor's 4.2 mm skin is extra. Any roof change goes through DEC-005 again | At most 100 mm in the list, not 135: about a third more heat lost through walls and floor, in a house that is already short of winter power. Climate, dew point and strength must be worked out again. If the maker glues the drawn 135 mm, most of this loss goes away. No visit, no easy complaint, months of waiting. Asking them needs your yes | Nothing is used before test strips of the same batch have broken in the foam. The structural engineer must accept the maker | $34 per m² ([Hengyi](https://hycomposite.en.made-in-china.com/product/MEtYvWelsapI/China-XPS-PU-Foam-Refrigerated-Truck-Insulated-FRP-XPS-Sandwich-Panel.html)); 40 ft container $5,900 to 8,300 in December ([Linktrans](https://us.link-trans.com/resources/freight-market-insights/weekly-update-2026-12-15)); duty about 41.7% ([TariffsTool](https://www.tariffstool.com/hts/other-plastic-plates-3921)), class not confirmed; inland $3,000 ASSUMED |
+| 9 | A small doser instead of the Nutrient Dosing Machine | **$20,200** | much | about -140 kg | **The owner has decided on the machine (DEC-002).** Listed only so that its price is visible. More hand work, fewer nutrients in balance | The limits on each dose and each day, the tray and the lock must be shown again for the small doser | $19,550 with its bay against about $3,500, ASSUMED. A controller without pumps is NZ$3,001.50 with tax, sold out ([Bluelab](https://global.bluelab.com/bluelab-intellidose-controller-kit)) |
+| 10 | Triple glass in glass-fibre frames instead of vacuum glass | **$12,100** | much | **+74 kg** (10 kg per m² of 7.4), about 1.3 points of margin that we do not have | Warmth at the edges; the dew-point study must run again | Escape windows keep their size and force. Laminated inner pane stays | $220 to $100 per ft², ASSUMED. Double glass with a low-heat coating is $37.54 per ft² without a frame ([Glassupply](https://glassupply.com/insulated-glass/)) |
+
+**Own hall instead of a rented one:** saves the whole rent, about $43,700.
+
+## Looked at, not among the ten
+
+- **Cheaper batteries:** [Eco-Worthy](https://www.eco-worthy.com/products/eco-worthy-51-2v-100ah-lifepo4-lithium-battery-5-12kwh-capacity-server-rack-battery) asks $890, $3,500 less for six, 9 kg heavier. Its page names low-temperature protection without a figure. Our rule on frozen charging is not even met with the present battery, so this waits.
+- **Ready steel gooseneck trailer:** $8,600 to 10,899 with axles ([Advanced Trailers](https://advancedtrailermfg.com/gooseneck-trailers/14k-heavy-duty-gooseneck-trailer/), [Tiny House Basics](https://www.tinyhousebasics.com/tinyhousetrailers/)), against about $31,000. A steel frame was some 220 kg heavier in our own sums on the old layout. **Over the weight margin, so not counted.** The one idea here that is worth asking the weight work about.
+- **Never a saving:** the listed diesel heater, alarms, relief valves, anti-lock brakes, engineers' signatures, test pieces, the certified scale.
+
+A cheaper stand-in for each special part, with what it loses: [the guide's list](../docs/build-guide/substitutes.md).
+
+## Not known
+
+- Whether any of these sellers would sell one house's worth, or at that price.
+- Savings overlap a little: a shorter build also shortens the rent.
+- Exchange rates are from memory. Several items were sold out.
