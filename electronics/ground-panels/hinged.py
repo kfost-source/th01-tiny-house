@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Solar leaves hinged at the roof edge: sun, weight, wind, width. CALCULATED from hinged.yaml, on_house.yaml and tray.yaml.
 Run: python3 electronics/ground-panels/hinged.py   (writes hinged.md beside it; weather files as in tray.py)"""
 import math, pathlib

@@ -1,0 +1,28 @@
+part,number,value
+"upward pull on one anchor, one lost, N","people, 22 m/s",2235
+"upward pull on one anchor, one lost, N","people, 45 m/s",50949
+"upward pull on one anchor, one lost, N","empty, 22 m/s",3994
+"upward pull on one anchor, one lost, N","empty, 45 m/s",52708
+"friction misses on wet grass, N",people: wheels / front legs,0 / 5878
+"friction misses on wet grass, N",empty: wheels / front legs,0 / 6508
+"front leg beside the anchor, N",people: before / at the test / at 10.5 kN,8276 / 20015 / 25884
+"front leg beside the anchor, N",empty: before / at the test / at 10.5 kN,7162 / 18900 / 24770
+ground under the big pad at the test,kPa,41
+"pins, eight in front",N,5880
+anchor plate folds at,N,16000
+arm at 7000 N,factor,1.76
+arm at 7000 N,hanger_n,15758
+arm at 7000 N,inner_n,8758
+arm at 10500 N,factor,1.17
+arm at 10500 N,hanger_n,23638
+arm at 10500 N,inner_n,13138
+anchor shaft at the test,"bending / limit, N m; pull, N/mm2",61 / 398; 25
+"weight of soil lifted, N",moist / soaked,8800 / 4000
+one pin in soft clay,N,1050
+nut at the test,N m,28
+"weight, kg, and price",anchor,3.4
+"weight, kg, and price",six_all,136
+"weight, kg, and price",slanted_all,108
+"weight, kg, and price",pins,18
+"weight, kg, and price",usd,1296
+"minutes, one person",six / one anchor,110 / 16.0

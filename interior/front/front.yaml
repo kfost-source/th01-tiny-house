@@ -7,9 +7,10 @@ place:
   beams_z: [545, 1917]       # undersides of the lower and the upper beam; the upper one ends at 1,955 under the spill trough
   ceiling: 2440
   skylight: [1654, 3597, 92, 1058]
-  high: {x: [3613, 4613], y: 540, z: [1300, 2440]}      # front of the high shelves
-  ends: {rear: [540, 803], entry: [600, 803]}           # y of the two gaps at the sides, closed from the lower beam to the ceiling
+  high: {x: [3613, 4613], y: 604, z: [1300, 2440]}      # inner face of the frame before the high shelves, which reach y 600 since the second floor plan
+  ends: {rear: [604, 803], entry: [600, 803]}           # y of the two gaps at the sides, closed from the lower beam to the ceiling
 leaves: {n: 3, overlap: 20, tracks: 2, play: 15}
+slot: [612, 674]             # z, open for good in every leaf: no film, flap or blind here. The trays' rims end at 603
 tube: {a: 38.1, t: 3.175, kg_m: 1.191, usd_m: 21.9, yield: 110, source: "posts: the same tube as the beams, since all directions at once are counted; until the third version 1/16 in"}
 beam: {a: 38.1, t: 3.175, kg_m: 1.191, usd_m: 21.9, yield: 110, source: "both beams: 1-1/2 x 1/8 in, https://speedymetals.com/p-4678-1-12-sq-wall-sq-tube-6063-t52-aluminum.aspx, S"}
 step: 1000                   # N, someone steps or sits on the lower beam, A; a middle foot that unbolts halves its span
@@ -39,15 +40,15 @@ other:                       # [number, kg each, usd each, how known]
   end plates at the ceiling, 5 mm, two bolts: [2, .25, 15, "C, 100 x 180 mm"]
   foot angles at the floor, 2 x 2 x 1/4 in, 45 wide: [4, .08, 6, "C, one on each side of a post, two M6 through the post"]
   middle foot that unbolts, with plate: [1, .55, 20, C]
-  hanger for the trough's free end: [1, .35, 15, A]
+  tight cover of the floor gap, x 2,600 to 3,600: [1, .35, 10, "C, 1 mm aluminium, 130 mm high, lifts off"]
   house inserts, potted, with plate: [16, .09, 9, "A, as in the rack"]
   locking pins, two on each sliding leaf, with blocks: [10, .10, 12, A]
   flush handles: [5, .05, 6, A]
   turn catches of the covers: [12, .03, 4, A]
   trough brackets: [3, .12, 10, A]
   brush seals and drip lip: [1, .8, 60, A]
-skirt: {kg_m2: 2.7, z: [130, 545], usd_m2: 60, note: "1 mm coated aluminium, three lift-off covers before the tanks; the lowest 130 mm stay open for good"}
-free_floor: [2170, 3280, 76]     # x of the drinking tank, the only one that stands clear of the floor (175 mm), less the middle foot and one foot of the rack
+skirt: {kg_m2: 2.7, z: [130, 545], usd_m2: 60, note: "1 mm coated aluminium, three lift-off covers before the tanks; the lowest 130 mm stay open up to x 2,600, the rest has its own tight cover"}
+free_floor: [2170, 2600, 38]     # from the drinking tank's end, the only tank that stands clear of the floor (175 mm), to 1 m before the dosing machine (climate, 2026-12-25), less one foot of the rack
 hangs_on_upper_beam: {spill trough: 4.3, blind with tube: 6.5, light strip: 2.2}      # kg, counted elsewhere (climate; interior/scheme)
 spare: .10
 load: {up_down: 3.0, forward: .8, sideways: .5}      # g, SAF-08

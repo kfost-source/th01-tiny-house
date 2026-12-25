@@ -59,11 +59,11 @@ def door(cp=WALL["rear door"]):
     return q(ROAD) * cp * DOOR["wide"] * DOOR["high"] / 2 + 0.5 * G * DOOR["kg"] / 2 + LEAF["seal_n_m"] * (DOOR["high"] + DOOR["wide"])
 
 
-def strips(outer=(20.0, 8.0), inner=(27.0, 5.0), depth=70.0, sheet=3.2, gpa=40.0):
-    """Straight-fibre glass strips (wide, thick, mm) under the sheet on both faces of one upright of the rear door's leaf, sizes from gate2/windows-door: stiffness with them, N m2, and weight, kg."""
+def strips(outer=(8.0, 7.0), inner=(8.0, 7.0), depth=70.0, sheet=3.2, gpa=130.0):
+    """Pultruded carbon strips (wide, thick, mm) under the sheet on both faces of one upright of the rear door's leaf, sizes from gate2/windows-door: stiffness with them, N m2, and weight, kg."""
     ei, area = FRAME_EI, 0
     for w, t in (outer, inner): ei += w * t * (depth / 2 - sheet - t / 2) ** 2 * gpa * 1e-3; area += w * t
-    return round(ei), round(area * 1e-6 * 1900 * DOOR["high"], 2)
+    return round(ei), round(area * 1e-6 * 1600 * DOOR["high"], 2)
 
 
 def release(load, n=3): return round(RELEASE["share"] * load + n * RELEASE["spring_n"])       # N at the bar, bar and cables one to one

@@ -1,0 +1,28 @@
+group,part,number,low,kg,high,label,weight_line,keep,source
+fresh air,RenewAire EV Premium S,1,14.5,14.5,14.5,SOURCED,"ducts, fans, air exchanger, mounts",yes,"maker's submittal, 32 lb"
+fresh air,"soft silencers 125 mm, 1.0 m, 25 mm wool",2,1.2,2,3.5,ASSUMED,"ducts, fans, air exchanger, mounts",yes,Systemair SCD sheet gives no weight
+fresh air,"insulated flexible duct 125 mm, about 5 m",1,1.5,3,4.5,ASSUMED,"ducts, fans, air exchanger, mounts",yes,"0.6 kg/m; wool 0.19 by its density, the rest skins"
+fresh air,"flat duct above the stairs, 0.7 m, insulated",1,0.6,1,1.6,ASSUMED,"ducts, fans, air exchanger, mounts",yes,not chosen
+fresh air,"collars 6 to 5 inch, tee, grilles, hangers, soft feet",1,2,3,5,ASSUMED,"ducts, fans, air exchanger, mounts",yes,not chosen
+fresh air,"wall caps, two",2,0.8,1.5,2.5,ASSUMED,"ducts, fans, air exchanger, mounts",yes,not chosen
+fresh air,second board with mineral wool on the bed wall,1,2,3,4,ASSUMED,"ducts, fans, air exchanger, mounts",yes,about 0.8 m2
+fresh air,"preheater 1 kW, S&P DH6 or alike",1,3.5,4.5,5.5,ASSUMED,"ducts, fans, air exchanger, mounts",yes,weight of the like-sized RenewAire RH-W; S&P's guide gives none
+spare fan,"F2, 10 L/s, with its damper, cap and short duct",1,2.5,4,6,ASSUMED,"ducts, fans, air exchanger, mounts",yes,dark-days report has about 2 kg for spare and bed fan; none chosen
+spare fan,way-out damper 125 mm,1,1,1.5,2,ASSUMED,"ducts, fans, air exchanger, mounts",yes,"AKDLL125-TF24, weight not on the page"
+bed,bed fan 20 L/s with grille and short lined duct,1,1.2,2,3.5,ASSUMED,"ducts, fans, air exchanger, mounts",yes,none chosen
+garden,"fans that stir the garden air, 20 to 30 W",1,1,2,4,ASSUMED,"ducts, fans, air exchanger, mounts",yes,water/loads-water-climate.csv has watts only
+garden,damper and duct to outdoors,1,2,3,6,ASSUMED,"ducts, fans, air exchanger, mounts",yes,"part of the 9 kg 'damper, lines, drain pump' of climate, sim/weight/savings.yaml"
+garden,doorway fan 150 L/s and refrigerant sensor,1,1,1.5,3,ASSUMED,"ducts, fans, air exchanger, mounts",yes,reports/gate-1/climate-units.md
+garden,ceiling duct to shelves outside the garden,1,3,5,8,ASSUMED,none,no,garden/spare_weight.py; in no weight line
+bath,shower fan 25 L/s,1,2,3,4,ASSUMED,bathroom,yes,sim/weight/savings.yaml
+bath,"duct, flap and cap",1,0.75,1.5,2.5,ASSUMED,"heated covers, stone guard, outside doors, panel storage, wheel covers, small parts",yes,half of the 3 kg of DEC-017
+kitchen,hood 95 L/s,1,2,4,7,ASSUMED,"worktop, sink, hob, hood, slides",yes,none chosen; that line's 22 kg are not split
+kitchen,"duct, flap and cap",1,0.75,1.5,2.5,ASSUMED,"heated covers, stone guard, outside doors, panel storage, wheel covers, small parts",yes,half of the 3 kg of DEC-017
+hot-night rescue,wet pad fan 100 L/s,1,3,6,11,ASSUMED,"wet pad fan, eye rinse",yes,dark-days report
+mushroom box,small fan and filter,1,0.3,0.5,1,ASSUMED,"trays, shelves, lamps, second mushrooms",yes,"inside the 6 kg for rack, bags and fan"
+not moved air,two electric wall heaters,2,5,6,7,ASSUMED,"ducts, fans, air exchanger, mounts",yes,"interior/short/masses six panels.csv, climate rows"
+not moved air,"refrigerant sleeves, seals, two drip troughs",1,11,13,15,SOURCED,"ducts, fans, air exchanger, mounts",yes,"sim/weight/finalists/items.yaml: at least 13, commit 2804f45"
+not moved air,"mounts of the climate units, second mount and pipes",1,7,10,13,ASSUMED,"ducts, fans, air exchanger, mounts",yes,"6 in savings.yaml, 4 in climate-units.md"
+not moved air,"refrigerant lines, condensate pump",1,4,6,8,ASSUMED,"ducts, fans, air exchanger, mounts",yes,"the rest of the 9 kg 'damper, lines, drain pump'"
+bed,old air duct and grilles at the bed,1,0,3,3,ASSUMED,"ladders, handrail, vent, duct, box for the cans",no,interior/short/masses six panels.csv; replaced by the bed fan
+spare fan,hand vent in the front door,1,0.5,1,2,ASSUMED,"ladders, handrail, vent, duct, box for the cans",yes,interior/short/masses six panels.csv

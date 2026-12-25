@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Checks of sim/air-and-gas and of the page before-people.md: sums done another way, and nothing left out."""
 import importlib.util
 import re

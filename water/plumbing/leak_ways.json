@@ -1,33 +1,30 @@
 {
  "hole_l_s": 0.74,
+ "drinking_tub": {
+  "highest_water_mm": 337,
+  "under_the_edge_mm": 8,
+  "kg": 7.8
+ },
  "garden_tanks_l": {
   "by the wall": 57,
   "second": 57,
   "third": 42
  },
- "tubs": {
-  "drinking": {
-   "highest_water_mm": 337,
-   "under_the_edge_mm": 8,
-   "kg": 7.8
+ "garden_tubs_dropped_kg": 8.4,
+ "garden_floor": {
+  "free_m2": 0.73,
+  "water_mm": {
+   "0 deg": 78,
+   "1 deg": 96,
+   "2 deg": 115
   },
-  "garden, two large": {
-   "highest_water_mm": 429,
-   "under_the_edge_mm": 51,
-   "kg": 5.3
-  },
-  "garden, third": {
-   "highest_water_mm": 396,
-   "under_the_edge_mm": 84,
-   "kg": 3.1
-  }
+  "more_rim_kg": 1.1
  },
- "tubs_kg": 16.2,
  "no_second_tank": {
   "front_days_all_water": 1.7,
   "with_saver_habits": 2.2,
   "garden_resting_and_saver": 2.7,
-  "by_gravity_stop_would_leave_l": 34,
-  "by_gravity_days": 0.6
+  "by_gravity_stop_would_leave_l": 35,
+  "by_gravity_days": 0.7
  }
 }

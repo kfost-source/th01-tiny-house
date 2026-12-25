@@ -6,7 +6,7 @@ LOOPS = dict(leaves=dict(moves=12.0, in_flight=4.0, share=.40, flow=12.0, ec=1.6
 # moves: litres in the tank on the road. in_flight: litres that leave the tank when the pump runs: at least one pulse: 4 L in 20 s, 1.5 L in 30 s; a steady run would take about 8 L from the leaf tank (reviewer's estimate). share: part of the day's drinking. flow: L/min (garden/loop_loads.py). wet: litres held by mats, clay and roots, 28 in all
 DEAD = 2.0                                                                    # L that no pump reaches: about 10 mm on the floor
 DRINK = {"driving, lamps off, normal day": 4.0, "driving, lamps off, hot bright day": 9.0, "parked, lamps on, normal day": 22.5, "parked, lamps on, July": 30.0}      # L a day for the whole garden (reports/gate-1/spare-weight-food.md; garden-interfaces.md)
-TANK = dict(along=.28, across=.76)                                            # m, floor of one tank: a third of the 0.84 x 0.76 m place in layout/layouts.yaml. The newest plan has only 0.36 and 0.19 m along the road there: to be done again
+TANKS = dict(leaves=(.17, .78), sun_wall=(.17, .78), roots=(.182, .535))                                            # m along and across the road, inside, of the three tanks: the 360 x 790 mm place of plan gooseneck-7400 (af72790) split lengthwise, and the 192 x 545 mm place
 
 
 def lasts(litres, name, drink): l = LOOPS[name]; return (litres - DEAD - l["in_flight"]) / (drink * l["share"]) * 24                 # hours
@@ -81,9 +81,9 @@ if __name__ == "__main__":
     for d, q in DRINK.items(): print(f"{d}: lasts h", {n: round(lasts(l["moves"], n, q)) for n, l in LOOPS.items()}, "| three tanks of 8.3 L:", {n: round(lasts(25 / 3, n, q)) for n in LOOPS}, "| L for 24 h", {n: round(need(n, q), 1) for n in LOOPS}, round(sum(need(n, q) for n in LOOPS), 1))
     for n, l in LOOPS.items():
         for g, q in ((.4, "stop at 0.4 g"), (.1, "10% slope")):
-            for a, b, w in ((TANK["along"], TANK["across"], "short side along the road"), (TANK["across"], TANK["along"], "long side along the road")):
+            for a, b, w in ((*TANKS[n], "short side along the road"), (*TANKS[n][::-1], "long side along the road")):
                 for v, t in ((l["moves"] - l["in_flight"], "start"), (DEAD + 1, "nearly used up")): r = tipped(v, g, a, b); print(f"{n}, {q}, {w}, {t} {v:.0f} L: reaches {r[0] * 1000:.0f} of {a * 1000:.0f} mm, middle {r[1] * 1000:.0f} mm, front wall {r[2] * 1000:.0f} mm")
-        print(n, "wave sideways, Hz:", round(wave(l["moves"], TANK["across"], TANK["along"]), 2), "across the long side,", round(wave(l["moves"], TANK["along"], TANK["across"]), 2), "across the short; a 1.5 L well lasts", round(1.5 / l["flow"] * 60, 1), "s")
+        print(n, "wave sideways, Hz:", round(wave(l["moves"], *TANKS[n][::-1]), 2), "across the long side,", round(wave(l["moves"], *TANKS[n]), 2), "across the short; a 1.5 L well lasts", round(1.5 / l["flow"] * 60, 1), "s")
         for q in ("driving, lamps off, hot bright day",): d = DRINK[q] * l["share"]; print("   after a hot day's drive", round(d, 1), "L drunk: strength", round(stronger(n, d), 2), "from", l["ec"], "pH", round(ph_after(n, d), 2), "from", l["ph"])
     print("stop from 55 mph at 0.4 g:", round(24.6 / (.4 * 9.81), 1), "s; surface tips", round(degrees(atan(.4))), "degrees")
     print("hours with lamps on after a hot drive:", {n: [round(after_drive(n, q), 1) for q in (22.5, 30.0)] for n in LOOPS})

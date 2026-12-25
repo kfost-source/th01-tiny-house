@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Small test model that proves the CAD route. NOT part of the house.
 
 A 900 x 700 mm piece of the sun-side wall with a window opening, two aluminium angles, four bolts, a screw in the foam, a hinged flap and

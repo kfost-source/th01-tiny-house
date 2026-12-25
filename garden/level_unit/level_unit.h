@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: CERN-OHL-S-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Level unit between the garden's three nutrient loops and the unchanged Nutrient Dosing Machine. It stands in for the machine's crop kits (M-04, M-05, M-11, M-24). Portable C++11, no heap.
 // It can never add anything. It only decides which loop may be fed, and the parts outside it fail shut: one valve for each loop and a contact in the feed pump's wire.
 #pragma once

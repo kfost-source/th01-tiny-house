@@ -1,10 +1,12 @@
 # Which license covers what, before the first release
 
-2026-12-25. Desk check of the repository, the brief (8.8) and public license texts. **No license file was changed, no release was made, nobody was contacted. This is not legal advice.** Web pages were read through a page reader, some from stored copies.
+2026-12-25. Desk check of the repository, the brief (8.8) and public license texts. **No release was made, nobody was contacted. This is not legal advice.** Web pages were read through a page reader, some from stored copies.
 
 **Answer:** the three licenses in [LICENSES](../../LICENSES/README.md) fit and can stay. Eight points are open. **The most urgent one is free to avoid: nothing should go to a free Onshape account yet.**
 
 **The repository is already public and already offers its files under these licenses.** Whoever has a copy keeps its license. So a later change binds only later copies. The two additions below only give more rights; a stricter license would not reach old copies. It also means that material of others must be kept out **before each upload**, not before a release.
+
+> **Answered on 2026-12-25: yes, with the two additions ([DEC-051](../../decisions/DEC-051.md)).** Since then the table, the notices in programs, the list for other files, the note on the dosing machine and `THIRD-PARTY.md` are in place. The text below is the state before. **Still open:** conflict 1 (Onshape, a question of its own), conflict 2 (FreeCAD fields, CAD thread), and a line inside each text file, which waits until the open branches are joined.
 
 ## One question for the owner
 
@@ -24,6 +26,21 @@
 | **6** | **Most files name no license, and none names a holder.** 207 of 653 files carry a license line; no text file (`.md`) does | The brief asks for a notice in every file that can hold one; CERN's [guide](https://cdn.hackaday.io/files/1888788080956352/cern_ohl_s_v2_user_guide.pdf) also asks for a copyright line | After the yes, a script adds the line to texts, diagrams and requirement files. One list, `REUSE.toml` ([standard](https://reuse.software/spec-3.3/)), covers tables, pictures and models. To claim that standard, the overview must move out of `LICENSES/`. Which name stands there is the owner's choice; the account name `kfost-source` is enough for a start |
 | **7** | **Six programs carry the hardware tag** against our own table: `sim/air-and-gas/air_gas.py`, `sim/road-and-leaks/road_leaks.py`, `sim/interfaces/dosing_cases.cpp`, `tests/test_air_gas.py`, `test_bom.py`, `test_road_leaks.py`. The reviewer counted 12 more on open branches | A reader gets two answers | Correct them after the yes, or make them "either" where they draw parts |
 | **8** | **The note on the Nutrient Dosing Machine is incomplete.** Its software is MIT and one symbol file is CC BY-SA 4.0; our note names only CERN-OHL-P 2.0 and CC BY 4.0 | No harm: none of its files is copied here | Complete the note after the yes |
+
+## Onshape: three ways
+
+Prices from Onshape's [page](https://www.onshape.com/en/pricing), terms from its [terms of use](https://www.onshape.com/en/legal/terms-of-use) of 2020-07-15; both stored copies of 2026-12-24, read through a page reader.
+
+| | A. Without it, for the first release | B. Free plan, knowingly | C. Paid plan |
+| --- | --- | --- | --- |
+| Cost | none | none | **$1,500 a year** (Standard, one person, billed yearly, no monthly plan) |
+| Our license | holds everywhere | that copy may be used without sharing changes, for good | a public document can carry a LICENSE tab with our terms, which then count |
+| Risk | the brief's third model is missing | the plan is for non-commercial work; once others have contributed, we may not give their work away like that | after cancelling, Onshape may delete the content; what falls back to free may become public under its terms: unclear |
+| What strangers get | FreeCAD, STEP and Blender files; FreeCAD is free to install | also a model to turn in the browser | the same as B |
+
+**What is lost without Onshape:** a model that anyone can turn in the browser, moving doors and folding parts there, and one independent check: whether our solids survive in a CAD program with another geometry core. Reading our STEP file a second time does not replace it (DEC-026). SYS-012 asks for three equal models, so its Onshape part would stay **not shown**.
+
+**Decided on 2026-12-25: A.** The coordinator chose it under the owner's standing word to go with what is recommended; the owner can change it. The release page must say openly that the Onshape model is missing. Nothing is burned: B or C can follow any day, while B cannot be taken back. If that one check is wanted sooner, a plain test part that says nothing about the house can go to the free plan.
 
 ## Which license for which kind
 

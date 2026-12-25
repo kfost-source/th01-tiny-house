@@ -9,12 +9,12 @@ HERE = Path(__file__).resolve().parent; ROOT = HERE.parent; GUIDE = ROOT / "docs
 load = lambda n: yaml.safe_load((HERE / n).read_text(encoding="utf-8"))
 P, C, PARTS, SUBS = load("plan.yaml"), load("cost.yaml"), load("parts.yaml"), load("substitutes.yaml")
 STEPS = {s["id"]: s for s in P["steps"]}; PAGE = P["pages"]
-HANDS = {"electrician", "plumber", "refrigeration", "welder", "burner"}      # these do the work themselves; the others read, look and sign on top of the builder's hours
+HANDS = {"electrician", "plumber", "refrigeration", "welder"}      # these do the work themselves; the others read, look and sign on top of the builder's hours
 RATE = {"electrician": "electrician", "plumber": "plumber", "welder": "welder", "trailer_engineer": "trailer_engineer", "structural_engineer": "trailer_engineer", "fire_engineer": "trailer_engineer"}
 CREW, DAY_H, WEEK_D = 2, 6.0, 5                                             # ASSUMED: two builders, 6 useful hours a day, 5 days a week
 FT2 = 10.7639
 # outside sizes in metres, from the body lengths and room height in params and the short-gooseneck study. Gross: openings are cut out of whole panels
-BODY = dict(length=7.4, wall=2 * 4.95 * 2.44 + 2 * 2.45 * 1.40 + 2.15 * (2.44 + 1.40 + 1.04), glass=6.68 + 2.0)   # shorter gooseneck
+BODY = dict(length=7.4, wall=2 * 4.95 * 2.44 + 2 * 2.45 * 1.40 + 2.15 * (2.44 + 1.40 + 1.04), glass=6.18 + 2.0)   # shorter gooseneck, without the kitchen window (0.50 m²)
 FLAT = 2.42
 area = lambda: BODY["wall"] + 2 * BODY["length"] * FLAT
 
@@ -88,10 +88,10 @@ def months(days): return days / WEEK_D / 52 * 12
 def hall(cal): return months(cal[0] - cal[1]["P3"][0])                       # the hall is rented from step P3 on
 
 def bom():
-    """US dollar prices of the parts list by group letter. E-04 is the second choice for E-03, W-09 and W-10 are stock tanks that do not fit: left out."""
+    """US dollar prices of the parts list by group letter. E-04 is the second choice for E-03, W-09 and W-10 are stock tanks that do not fit: left out. The diesel heater and its cans (C-03, C-07) are out, and the battery (E-01) has its own cost line."""
     d = {}
     for r in csv.DictReader(open(ROOT / "bom/parts.csv", encoding="utf-8")):
-        if r["price"] and r["currency"] == "USD" and r["id"] not in ("E-04", "W-09", "W-10"): d[r["id"][0]] = d.get(r["id"][0], 0) + float(r["price"]) * float(r["quantity"])
+        if r["price"] and r["currency"] == "USD" and r["id"] not in ("E-04", "W-09", "W-10", "C-03", "C-07", "E-01"): d[r["id"][0]] = d.get(r["id"][0], 0) + float(r["price"]) * float(r["quantity"])
     return d
 
 def lines():

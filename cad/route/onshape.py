@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Upload the STEP file to a public Onshape document and read back what Onshape made of it, for the match check.
 
 NOT YET RUN AGAINST ONSHAPE: there is no login on this computer. Written from the public API guide (onshape-public.github.io/docs, read 2026-12-24);

@@ -1,0 +1,61 @@
+<!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
+# 4. Water tanks, made to size
+
+> **DO NOT SEND. NOT AN ORDER, NOT A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. No licensed person has read it. Sending it, or asking any shop, needs the owner's yes first.
+
+**Not before:** the floor frame is drawn around them, and one sample tank has been frozen with dirty water and come through.
+
+## What
+
+Five welded plastic tanks for a towed house, with walls inside, sockets, inspection opening and vent. The three with drinking or plant water in a plastic approved for it.
+
+## Sizes and loads we have
+
+| | Value | How firm |
+| --- | --- | --- |
+| Drinking water | 200 L, box 1,110 x 700 x 325 mm, inside the house | Plan 2, drawn |
+| Garden, two parts | 116 L, 360 x 790 x 490 mm; 40 L, 192 x 545 x 490 mm | Plan 2, drawn |
+| Front dirty tank | 640 x 1,380 x 230 mm. **Two** full welded walls make three chambers of about 530, 355 and 430 mm: toilet in the middle (33 L to its stop), shower on both sides (89 L), joined by two welded 40 mm tubes. A vent and a dump valve for each side | Plumbing study |
+| Rear dirty tank | 675 x 1,223 x 150 mm, two walls with 40 mm holes, into parts of 322, 426 and 395 mm; 65 L to its stop | Plumbing study |
+| Caught rain and condensate | 25 L, 480 x 490 x 170 mm | Plan 2, drawn |
+| Full weight | front 139 kg, rear 75, drinking 219, garden 180 | CALCULATED |
+| Fixing | for the FULL weight at 3 g up, 0.8 g lengthwise, 0.5 g sideways, though they travel nearly empty | Interface sheet |
+| Moving water | no free surface wider than 600 mm across the house. **The drinking tank (700) and the larger garden tank (790) break this** unless a wall with holes low and high runs lengthwise | Decided, DEC-012 |
+| On the road | 25 L in the garden tanks, all others empty | Fixed (owner), DEC-040. Older pages say 55 L |
+| Plastic and frost | **polyethylene, not polypropylene;** no screwed fitting in the wet part; room for ice above the 90% stop; dirty tanks to live through -37 °C outdoors | Plumbing study's proposal |
+| Heat | the shower side of the front tank may get short bursts of 99 °C water from a safety valve | Plumbing study |
+
+**None of these is released.** "Fixed" means decided by the owner; everything else is a study's figure and may move.
+
+## Still open: no price is worth much before these
+
+| Open | Who settles it |
+| --- | --- |
+| Sizes of all tanks in version 3 of the floor plan; stock tanks do not fit | layout, plumbing |
+| Whether the drinking tank's wall is drawn lengthwise | plumbing |
+| Wheel covers and cross-members, if the track grows | trailer, layout |
+| Smaller dirty tanks, being compared | plumbing |
+| Low sump at the drinking tank's valve | plumbing |
+
+## Ask the shop
+
+- Which polyethylene, wall thickness and weld you propose for these loads and this frost, and the weight of each tank.
+- Can inner walls be welded all round and tested with water on one side only?
+- Largest socket you weld in; we need 38 mm drains and 50 mm or more for the toilet side.
+- Have your tanks stood freezing when part full?
+- Time: 4 to 5 weeks was read for one stock type.
+- Return terms in writing, what cannot be returned, freight, and how long the price holds.
+
+## Papers to ask for
+
+- Paper that the plastic is fit for drinking water, by its standard and number.
+- Leak test record for each chamber.
+
+## When it arrives, before anything is cut
+
+- Fill each with water for 24 hours on a flat floor; parted chambers one side at a time. Not one drop.
+- Outer sizes with sockets, and full bulge: measure again when full.
+- Smell: rinse, let stand a day, smell and taste nothing in the drinking tank.
+- Weigh it and write it in the weight list beside our figure.
+
+Sources: branch `gate2/water-after-move` (`reports/gate-2/plumbing.md`), `interfaces/ICD-11-towing-tanks.md`, plan `gate2/interior-short`.
