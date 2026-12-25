@@ -19,7 +19,7 @@ LIST = (ROOT / "interfaces/mismatches.md").read_text(encoding="utf-8")
 
 def test_every_mark_in_a_sheet_is_in_the_list():
     listed = set(re.findall(r"^\| \*\*(M-\d\d)\*\*", LIST, re.M)); used = {m for s in SHEETS for m in re.findall(r"M-\d\d", s.read_text(encoding="utf-8"))}
-    assert len(SHEETS) == 11 and used <= listed and set(C.status(C.figures())) <= listed
+    assert len(SHEETS) == 12 and used <= listed and set(C.status(C.figures())) <= listed
 
 
 def test_links_in_the_index_exist():
@@ -87,11 +87,11 @@ def test_load_list_is_complete_or_says_so():
     for d in {tuple(x) for v in F.VESSELS.values() for x in v["drops"]}: assert any(l[0] == d[0] and l[1] == d[1] and l[2]["gap"] for l in F.load("water/system.yaml")["links"] if len(l) > 2), d
 
 
-def test_status_of_the_46_disagreements_counts_right():
+def test_status_of_the_49_disagreements_counts_right():
     text = (ROOT / "interfaces/disagreements-status.md").read_text(encoding="utf-8")
     groups = {name: re.findall(r"^\| N-(\d\d) ", part, re.M) for name, part in re.findall(r"\| \*\*(Closed|Decided|Open)[^*]*\*\* \| \| \|\n(.*?)(?=\| \| \*\*|\n\n)", text, re.S)}
-    assert {k: len(v) for k, v in groups.items()} == {"Closed": 2, "Decided": 18, "Open": 26}
-    assert sorted(int(n) for v in groups.values() for n in v) == list(range(1, 47))
+    assert {k: len(v) for k, v in groups.items()} == {"Closed": 1, "Decided": 19, "Open": 29}
+    assert sorted(int(n) for v in groups.values() for n in v) == list(range(1, 50))
     reg = yaml.safe_load((ROOT / "interfaces/mismatches.yaml").read_text(encoding="utf-8"))
     still = {k for k, m in reg.items() if m["status"] == "open"}
     assert still == set(re.findall(r"M-\d\d", text.split("## The older list")[1])) and f"{len(reg)} points: {len(still)} open" in text
@@ -103,3 +103,15 @@ def test_cart_study_adds_up_and_names_real_dangers_and_rules():
     for mark in set(re.findall(r"\b(?:HZ-\d\d|SAF-\d\d|SYS-\d{3})\b", text + sheet)): assert mark in known, mark
     assert 272 + 14 + 124 == 410 and "| Two carts with two Discover units | 410 | +48 |" in text and 410 - 362 == 48
     assert "STUDY" in text and "STUDY" in sheet and "never locks a door" in sheet
+
+
+def test_cold_night_alarm_shows_its_sums():
+    import importlib.util as U
+    spec = U.spec_from_file_location("cold_night", ROOT / "sim/interfaces/cold_night.py"); N = U.module_from_spec(spec); spec.loader.exec_module(N)
+    text = (ROOT / "interfaces/ICD-13-cold-night-alarm.md").read_text(encoding="utf-8")
+    for t in (-10, -15):
+        row = next(r for r in text.splitlines() if r.startswith(f"| {t} °C, ")); want = [k * N.hours(t, 40, 20, h, f) for k, f in ((1, 1), (N.AGED, 1), (N.AGED, 1.5)) for h in (2, 1)]
+        assert [float(x) for x in re.findall(r"([\d.]+) h", row)] == [round(w, 1) for w in want]
+    need = [round(N.battery(c)[0]) for c in N.CHAINS.values()]; assert need == [187, 49] and "needs 187 Wh of the 197" in text and "needs 49 of 49" in text
+    marks = "".join(p.read_text(encoding="utf-8") for p in (ROOT / "requirements").glob("*.sdoc"))
+    assert all(m in marks for m in re.findall(r"SAF-\d\d|SYS-\d{3}", text))

@@ -1,15 +1,15 @@
 # Where the disagreements between designs stand
 
-2026-12-25, checked against the newest commit of every branch at 03:05 UTC, and again after the first batch of branches was merged (main 58d275c); N-27, M-61 and the smoke section at 03:41 UTC. It covers the 46 points N-01 to N-46 of [disagreements-2.md](disagreements-2.md) and the older M-points of [status.md](status.md).
+2026-12-25, checked against the newest commit of every branch at 03:05 UTC, and again after the first batch of branches was merged (main 58d275c); N-27, M-61 and the smoke section at 03:41 UTC. N-43 and the new N-47 to N-49 at 03:48 UTC. It covers the 49 points N-01 to N-49 of [disagreements-2.md](disagreements-2.md) and the older M-points of [status.md](status.md).
 
-**Result: 2 of the 46 are closed on paper, 18 are decided but at least one design still says the old thing, 26 are open.** Controls lead 20 of the 44 that are left. **First to fix:** on battery gas the program keeps a fan on and lets the diesel heater burn (N-42). Nothing here is built, programmed or tested. "Closed" means only that the texts now agree; several of those texts are not merged yet.
+**Result: 1 of the 49 is closed on paper, 19 are decided but at least one design still says the old thing, 29 are open.** Controls lead 20 of the 48 that are left. **First to fix:** on battery gas the program keeps a fan on and lets the diesel heater burn (N-42). Nothing here is built, programmed or tested. "Closed" means only that the texts now agree; several of those texts are not merged yet.
 
 | No. | Point | What settles it, or what is missing | Next step by |
 | --- | --- | --- | --- |
-| | **Closed on paper (2)** | | |
+| | **Closed on paper (1)** | | |
 | N-35 | Garden vent shuts at 3 or 2 °C | No conflict: 3 °C comes before 2. That it shuts without power is not drawn, and stays open under SAF-22 | |
-| N-43 | Shore power lost at night | Electrical has drawn two sirens on their own batteries, and one more call at 15 °C | |
-| | **Decided, not carried through (18)** | | |
+| | **Decided, not carried through (19)** | | |
+| N-43 | Shore power lost at night | Electrical has drawn two sirens with their own batteries. **Taken back from "closed": they arm only with a shore heater on (N-47).** The whole alarm is in [ICD-13](ICD-13-cold-night-alarm.md) | Electrical |
 | N-42 | Battery gas and refrigerant | Two separate signals, drawn by electrical. **Today the program keeps fan 1 running on battery gas and does not stop the diesel heater;** the controls' plan has no rule for it either | Controls |
 | N-17 | Fan on a refrigerant leak | Doorway fan stays off. **The controls' README and signal list still start a garden fan on a leak.** The controls' plan and electrical keep the bed fan on, the newer table in ICD-07 stops it; climate has to confirm the table | Controls, electrical, climate |
 | N-18 | "Open the garden doors, start the fan" | Only when no gas alarm sounds. The controls' text and screen still say it without that | Controls |
@@ -28,7 +28,7 @@
 | N-11 | Number of roof panels | Six (DEC-040). Shared file still five | Requirements |
 | N-14 | Water on the road | No drinking water, 25 L in the garden. Shared file still 55 L; the READY lamp accepts 70 | Requirements, controls |
 | N-16 | Load on the hitch | At least 18.8%, at most 1,225 kg on the scale (project lead). Shared file, SAF-05 and program have older figures | Requirements, controls |
-| | **Open (26)** | | |
+| | **Open (29)** | | |
 | N-19 | Fans in smoke | Fresh-air and bed fans and room unit are planned. Garden unit, dehumidifier, shower, mushroom, doorway and wet-pad fans have no smoke stop | Controls |
 | N-20 | Heater after smoke | Program lets it start by itself after 30 minutes. SAF-22 wants two clear sensors out of three, or a person | Controls |
 | N-23 | Heat in Emergency | Text says 12 °C, table and setting 17; heater "off" in the table, allowed in the setting | Controls |
@@ -42,6 +42,9 @@
 | N-21 | Which machines exist | Climate's list of machines for the controls is missing | Climate |
 | N-28 | Diesel left when leaving | 8 L in all, or one unopened 10 L can | Climate |
 | N-37 | Cool sleeping place | 20 of 24 hours; bed window shut for cooling, open for air | Climate |
+| N-47 | The cold night alarm does not arm with the climate units | New. Evening test or own frost thermostat arms it (ICD-13, a proposal) | Electrical |
+| N-48 | How full the battery must be, and when it wakes people | New. Proposal: 50% on shore power at bedtime, wake at 40% | Requirements, climate |
+| N-49 | 16 or 15 °C at the bed | New. 16 to 17 °C may be normal near the line | Climate, electrical |
 | N-02 | Air at the pillow | Fresh air into the rooms first is now in ICD-03. What plants breathe out at night is in no sum | Climate |
 | N-32 | When the 30 minutes count | SAF-21: from the alarm. Climate and controls: only above 26 °C or when warmer outside | Requirements |
 | N-34 | Windows near the exhaust | The heater's place moved again, so the list of windows is out of date | Layout |

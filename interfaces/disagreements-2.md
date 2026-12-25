@@ -1,10 +1,10 @@
 # Where two designs disagree, part 2
 
-2026-12-25, found while writing [ICD-08](ICD-08-garden-sleeping.md), [ICD-09](ICD-09-shell-chassis.md), [ICD-10](ICD-10-solar-roof.md), [ICD-11](ICD-11-towing-tanks.md) and the [climate sequences](climate-sequences.md). For the shorter gooseneck. It continues [mismatches.md](mismatches.md); the numbers are separate so that nobody else's list changes.
+2026-12-25, found while writing [ICD-08](ICD-08-garden-sleeping.md), [ICD-09](ICD-09-shell-chassis.md), [ICD-10](ICD-10-solar-roof.md), [ICD-11](ICD-11-towing-tanks.md), [ICD-13](ICD-13-cold-night-alarm.md) and the [climate sequences](climate-sequences.md). For the shorter gooseneck. It continues [mismatches.md](mismatches.md); the numbers are separate so that nobody else's list changes.
 
 **Nothing is settled here.** Each owner named in the last column decides. Many come from branches not merged yet and may be gone by the time they are. "Extends" or "same as" an M-number means: one decision closes both.
 
-**In short:** 46 points, 34 of them about people's safety or health. Worst: on a refrigerant leak the controls would start the fan that climate forbids (N-17); most fans and the garden unit have no smoke stop (N-19); on battery gas the controls keep a fan on and may light the heater (N-42); a roof panel may be too weak for our own wind rule before any mount is drawn (N-12); the frame counts on the shell and the shell on the frame (N-07).
+**In short:** 49 points, 37 of them about people's safety or health. Worst: on a refrigerant leak the controls would start the fan that climate forbids (N-17); most fans and the garden unit have no smoke stop (N-19); on battery gas the controls keep a fan on and may light the heater (N-42); a roof panel may be too weak for our own wind rule before any mount is drawn (N-12); the frame counts on the shell and the shell on the frame (N-07).
 
 ## Safety and health of people
 
@@ -40,6 +40,9 @@
 | **N-03** | SAF-20: mushroom chamber 5 Pa below the room, filtered outdoors | Its fan stops whenever the heater runs. No alarm, and a third box stands under the power bay | Spores in the rooms on cold nights | Garden |
 | **N-42** | SAF-14: room fans stop on battery gas. SAF-22: no heater after battery gas | Controls: fan 1 stays on in Emergency; the heater's stop loop and the panel's permit do not look at gas. One word "gas" for two gases that need opposite fans | Gas is drawn into the rooms, or a flame starts beside it | Controls, with climate and electrical |
 | **N-43** | Climate: when shore power is lost at night an alarm with its own battery wakes everybody, and again at 15 °C | No such alarm is drawn; the controls do not know the two shore heaters | People sleep on while both heaters are off below -20 °C | Electrical, controls |
+| **N-47** | SYS-006: people sleep on shore power down to -15 °C with the two **climate units** | Electrical: the shore-loss siren arms only when a **shore heater** is switched on | Shore power fails and the siren stays silent (reopens N-43) | Electrical |
+| **N-48** | Cold night alarm: wakes at 40% of a half | SYS-006 lets each half fall to 20% by morning, SAF-22 wakes at 20% and 50%, and nobody says how full it must be at bedtime **on shore power** | Woken on an allowed night, or shore power fails over an empty battery | Requirements, climate |
+| **N-49** | Cold night alarm: wakes at 16 °C at the bed; SAF-14 asks 16 °C or more there | Electrical draws 15 °C; climate finds 16 to 17 °C at -20 °C outside in normal running with the curtain | False calls near the line, or a call that comes late | Climate, electrical |
 | **N-44** | Climate: bed window open for 5 minutes clears stale air | Card 9: until the meter reads under 1,500, and left open if a fan is dead | Air is bad again after some hours, with sleepers in it | Climate |
 | **N-45** | SAF-21, card 3: children, older and ill people leave **now**, the others shut the screens | Climate report: "close the outside screens **first**", then those people leave | Five minutes lost by the weakest | Climate |
 | **N-46** | SAF-21: nobody who cannot leave alone, pets included, stays when the forecast is above 30 °C | Controls: Away mode keeps 12 to 27 °C "for pets" | A pet depends on one machine | Controls, requirements |
