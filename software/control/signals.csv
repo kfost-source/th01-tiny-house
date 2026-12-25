@@ -126,9 +126,25 @@ ac_ok,sensor,room unit has power and reports no fault,CLM,yes/no,,1,counts as lo
 ac_on,sensor,running current of the room unit,CLM,yes/no,,1,counts as not running
 heat_risk,bus,CLM,PNL server,yes/no,,1,counts as yes: people who are out get a message
 lamps_rest,bus,CLM,GDN,yes/no,,1,counts as no
+damp_rest,bus,CLM,GDN,yes/no,,10,lamps as planned
 no_power_for_cooling,bus,PWR,PNL server,yes/no,,1,counts as yes: people who are out get a message
-refr_rooms,sensor,"leak sensor in the box of the rooms unit, own battery",CLM PNL relay,yes/no,,1,alarm; doorway fan locked
-refr_garden,sensor,"leak sensor in the box of the garden unit, own battery",CLM PNL relay,yes/no,,1,alarm; doorway fan locked
+refr_rooms,sensor,"two leak sensors for the rooms unit, in its box and low in the room, own battery",CLM PNL relay,yes/no,,1,alarm; doorway fan locked. Every fan stops until a technician has confirmed the plan with fans (ICD-07)
+refr_garden,sensor,"two leak sensors for the garden unit, in its box and low in the garden, own battery",CLM PNL relay,yes/no,,1,alarm; doorway fan locked. Every fan stops until a technician has confirmed the plan with fans (ICD-07)
+refr_fault,copy,fault contact of the leak sensors,CLM relay,yes/no,,1,alarm; doorway fan locked
+house_empty,copy,"key ""house empty"" in the outside wall, two contacts in a row, behind its relay",CLM PWR PNL relay,yes/no,,1,counts as somebody aboard: the diesel heater never starts by itself
+burner_hand,copy,"start button on the diesel heater's own panel, relay and 2 h timer",CLM relay,yes/no,,1,counts as not pressed
+smoke_out,copy,"button SMOKE OUTSIDE, relay that stops every fan",CLM PNL,yes/no,,1,counts as not pressed
+co2_bed,sensor,meter of the bed alarm,CLM,ppm,300..20000,10,the two room meters count alone
+dehum_ok,sensor,fault contact of the dehumidifier,CLM,yes/no,,1,counts as failed: garden lamps off while it is damp
+forecast_high,bus,home server,CLM,degC,-60..60,10,"counts as too hot: nobody alone here"
+night_lock,copy,"wired switch ""sleeping on battery"" for lamps, dehumidifier and water heater: NOT DRAWN YET",CLM,yes/no,,1,counts as missing: no sleeping below 10 C on battery
+post_lock,copy,"at night on a 30 A post only inverter A hangs on the post: NOT DRAWN YET",,yes/no,,1,not used yet
+unit_air_k,sensor,air out of the rooms unit against the room,CLM,K,-30..60,10,counts as a failed unit after 20 minutes of heating
+ac_heats,copy,rooms unit is asked to heat,CLM,yes/no,,1,counts as no
+forecast_gust,bus,home server,CLM,m/s,0..80,10,"counts as too strong: ""do not sleep here tonight"""
+gu_ok,sensor,fault contact of the garden unit,CLM,yes/no,,1,counts as out: colder nights are no longer allowed
+forecast_low,bus,home server,CLM,degC,-60..50,10,"counts as too cold: ""do not sleep here tonight"""
+door_batt,sensor,small battery of the bed door release,PNL,0-1,0..1,60,alarm: open the bed window
 pipe_t,sensor,probe on the coldest pipe,WTR,degC,-30..80,60,freeze alarm; frost valves need no software
 heater_full,sensor,level contact in the water heater,PWR relay,yes/no,,1,heater stays off
 btn_long,button,long draws allowed for 30 min,WTR PNL,pressed,,1,only the moment of pressing counts

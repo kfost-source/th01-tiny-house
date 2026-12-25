@@ -31,14 +31,20 @@ leak:
   salt_max_us_cm: 1500   # conductivity behind the filter; nutrient water is well above, drinking water below
   second_opinion_s: 30   # the panel controller's own look at the main meter
   waste_warn: 0.80       # nothing can stop a gravity toilet being used, so warn early
-  tank_full: 0.95        # agreed with the water design, DEC-023
+  tank_full: 0.95        # grey water tank, DEC-023
+  waste_full: 0.90       # N-41: here the water to toilet, shower and sink stops
   valve_close_s: 8       # slow end of 3 to 8 s found for small motor valves; a spring or solenoid valve must be no slower
 power:                   # state of charge at which each stage of shedding starts; released 5 points higher. Agreed with the electrical design, DEC-024
   shed: [0.45, 0.35, 0.25, 0.12]      # for each battery half by itself: they run apart
   volts_fine: 51.4       # above this, lightly loaded, a half is not nearly empty, whatever one level sensor says
+  night_wake: 0.40       # on a cold night on battery this level in either half wakes people, loud at once: the heat will not last until morning. Climate, CALCULATED, under review
+  night_wake_shore: 0.80 # on shore power in frost: the post gives less than the house uses
+  night_out: 0.20        # and here everybody goes. In the worst case 1.3 to 1.4 h lie between the two
+  night_cold_c: 10       # a night counts as cold below this outdoors, or when nobody knows. ASSUMED
   normal_floor: 0.20     # the battery maker asks not to go lower in normal use: call for outside power
   charge_min_t: 3        # degC, plain thermostat that stops the chargers, on a sensor that is not the battery's own
-  charge_max_t: 45      # degC, no cell passes this (SAF-02). The worse of the two thermometers counts, hot and cold. A plain thermostat at the same limit is PROPOSED here; electrical must confirm it
+  charge_max_t: 45      # degC, no cell passes this (SAF-02). The worse of the two thermometers counts, hot and cold. 
+  charge_max_wire_t: 42 # degC, plain thermostat that stops the chargers without software. Electrical design: 40 to 42, switch not chosen
   release: 0.05
   soc_disagree: 0.10
   floor_hours: 72        # Energy saver has to last this long, SYS-003
@@ -60,7 +66,8 @@ power:                   # state of charge at which each stage of shedding start
   relay_closes_v: 53.0
 climate:
   smoke_quiet_s: 1800    # SAF-22: after a single smoke sensor of three has alarmed, heating and cooling come back once two have read clear this long. After two or more: only by a person. Fans always wait for a person. A fire engineer must agree
-  night_hours: [22, 7]   # nobody sleeps while the diesel heater runs, until a gas test has passed. It is blocked in these hours and whenever the night switch at the bed is on. Only the knob at Away lifts the hours, never the switch
+  diesel_fitted: false   # Kurt, 2026-12-24: no diesel heater. Its rules below stay, unused, and are still tested with this on "true"
+  night_hours: [22, 7]   # nobody sleeps while the diesel heater runs, until a gas test has passed. It is blocked in these hours and whenever the night switch at the bed is on. Only the key "house empty", turned from outside, lifts the hours, never the switch
   co_hour_ppm: 10        # SAF-23, low-level meters: this much for an hour stops the heater and wakes people
   co_8h_ppm: 9           # or this much averaged over 8 hours
   co_fast_ppm: 35        # or this much within 60 s
@@ -73,10 +80,29 @@ climate:
   leave_at_c: 30         # any room this warm: second, separate loud alarm, everyone leaves now. The separate heat alarm has the same limit and needs no software
   co2_boost: 1000        # ppm
   co2_alarm: 2000
+  smoke_out_s: 3600      # the button SMOKE OUTSIDE shuts the house for this long at most: it is no stay
+  smoke_out_co2: 5000    # nobody stays above this
+  alone_max_c: 30        # no pet, and no person who needs help, stays alone when more than this is forecast, or frost
+  arrival_remind_s: 1200 # Arrival reminds after this time; it never ends by itself
   fresh_min_l_s: 5       # below this airflow the other fan starts
   water_short: 0.35      # drinking tank under this: garden vent shut to save water, unless the air or the heat needs it. ASSUMED
   damper_min_out: 3      # degC outside; colder than this the garden vent stays shut
   backup_start: 12       # degC in the room, or 2.5 K under the mode's setting if that is lower
+  backup_start_alone: 2  # K under the setting, when no climate unit can hold the rooms: SAF-22 asks for 18 degC
+  sleep_low_c: {shore2: -15, shore1: -5, battery2: 2, battery1: 5, none: 0}   # nobody sleeps here when the forecast low is below this: by shore power or battery, with both units or the room unit alone; "none" is also the garden unit alone: never when frost is forecast. Climate, CALCULATED, provisional
+  sleep_no_lock_c: 10    # on battery, as long as no wired night lock keeps lamps, dehumidifier and water heater off at night. The lock is not drawn yet
+  bedtime_full: 0.97     # on shore power in frost both halves must be full at bedtime. What counts as full: ASSUMED
+  bed_wake_c: 15         # this cold at the bed for bed_wake_s wakes people
+  bed_wake_s: 1200
+  bed_wake_now_c: 13     # and this at once
+  unit_air_k: 5          # a unit counts as failed when it is asked to heat and its air is less than this warmer than the room for unit_air_s
+  unit_air_s: 1200
+  empty_start_c: 8       # the diesel heater starts by itself at this room temperature, only behind the key "house empty"
+  hand_run_s: 7200       # a wired timer stops a hand start after this, unless somebody presses again
+  gust_no_sleep: 18      # m/s: nobody sleeps here when more is forecast, and more at night wakes people, because the bed windows may not open. PROVISIONAL
+  hand_start_s: 600      # a hand start of the diesel heater ends when no flame has come in this time
+  key_wait_s: 120        # turning the key "house empty" sounds the siren this long first; a button inside cancels it
+  door_batt_warn: 0.25   # small battery that holds the bed door open: people are told long before it is empty
   backup_band: 3         # K warmer before it stops
   backup_min_run_s: 1800
   backup_min_off_s: 600
@@ -92,7 +118,6 @@ climate:
   burner_retry_s: 21600
   unit_min_out_c: -24    # such room units stop at -25
   one_room_s: 900        # one thermometer alone over 28 degC must stay so this long: a sunny spot or a false reading is not a hot house
-  leave_from_c: 26       # the 30 minutes count only when rooms are this warm, or it is warmer outdoors than in
   heat_clear_s: 300      # cooling must be back this long before the 30 minutes start anew
   screens_out_c: 22      # outside screens go down from here in the hot season, before the heat: they help only when already down
   screens_wind_m_s: 10   # and come in above this wind, or when the wind is not known. ASSUMED

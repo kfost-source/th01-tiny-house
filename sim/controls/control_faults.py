@@ -34,7 +34,15 @@ def controller_faults():
 
 
 def hardware_faults():
-    for k in ("feed_A", "feed_B", "half_a", "half_b", "inverter_a", "inverter_b", "fan1", "fan2", "heatpump", "backup", "relay_wet", "relay_co", "relay_air", "relay_gas", "gas_contact_1", "gas_contact_2", "co_meter_rooms", "co_meter_bed", "refr_rooms_sensor", "refr_garden_sensor", "bed_fan", "garden_pump", "heat_alarm", "co2_alarm", "screens", "frost", "alarm_1", "thermostat_wall"): yield k, "dead", {k: "dead"}
+    for k in ("feed_A", "feed_B", "half_a", "half_b", "inverter_a", "inverter_b", "fan1", "fan2", "heatpump", "backup", "relay_wet", "relay_co", "relay_air", "relay_gas", "gas_contact_1", "gas_contact_2", "co_meter_rooms", "co_meter_bed", "refr_rooms_1", "refr_rooms_2", "refr_garden_1", "refr_garden_2", "garden_unit", "door_charger", "dehum", "bed_fan", "garden_pump", "heat_alarm", "co2_alarm", "screens", "frost", "alarm_1", "thermostat_wall"): yield k, "dead", {k: "dead"}
+    yield "refr_rooms_1", "dead inside", {"refr_rooms_1": "dead inside"}
+    yield "relay_hob", "stuck closed", {"relay_hob": "stuck closed"}
+    for k in ("stream_in", "stream_out"): yield k, "blocked", {k: "blocked"}
+    for i in (1, 2): yield f"key_{i}", "stuck closed", {f"key_{i}": "stuck closed"}
+    yield "key_1", "wire broken", {"key_1": "wire broken"}
+    yield "hood_flow", "always says yes", {"hood_flow": "always says yes"}
+    for v in ("stuck on", "dead inside", "wire broken"): yield "heat_hob", v, {"heat_hob": v}
+    yield "heatpump", "coil thick with frost", {"heatpump": "coil thick with frost"}
     yield "heatpump", "runs, does nothing", {"heatpump": "runs, does nothing"}
     for k in ("rooms", "bed"): yield f"co_meter_{k}", "reads zero", {f"co_meter_{k}": "reads zero"}
     yield "timer_night", "stuck at day", {"timer_night": "stuck at day"}
@@ -44,7 +52,7 @@ def hardware_faults():
     yield "valve", "stuck open", {"valve": "stuck open"}
     yield "relay_pump", "stuck on", {"relay_pump": "stuck on"}
     for k in ("relay_loop", "relay_hood", "relay_shower", "relay_burner_gas", "thermostat_charge", "thermostat_hot"): yield k, "bridged", {k: "bridged"}
-    for k in ("water", "fan1", "heatpump", "burner"):
+    for k in ("water", "fan1", "fan2", "heatpump", "burner"):
         for v in (True, False): yield f"relay_road_{k}", f"stuck {'at Travel' if v else 'at Home'}", {f"relay_road_{k}": v}
     for g in ("f1", "f2", "b", "ru", "gu"):
         for i in (1, 2):
@@ -103,10 +111,18 @@ DEMANDS = {
     "refrigerant leak and battery gas together": (400, 1, ev(refr={"rooms": True}, batt_gas=True), {}),
     "battery warms past 45 C in the sun": (4 * 3600, 30, None, dict(t_out=50, t_room=25.0, hour=11.0, soc=.5, t_batt=44.8, sun_w=noon)),
     "carbon monoxide, burner on": (600, 1, ev(co=True), dict(hour=10.0, t_out=-20, t_room=7.0)),
-    "slow carbon monoxide, 12 ppm, burner on": (7200, 5, ev(co_ppm=12.0), dict(hour=10.0, t_out=-27, t_room=7.0)),
+    "slow carbon monoxide, 12 ppm, burner on": (7200, 5, ev(co_ppm=12.0), dict(hour=10.0, t_out=-22, t_room=7.0)),
     "bath window opened, burner on": (600, 1, ev(win={"bath": True}), dict(hour=10.0, t_out=-20, t_room=7.0)),
     "entrance door left open, burner on": (600, 1, ev(door_open=True), dict(hour=10.0, t_out=-20, t_room=7.0)),
     "climate unit dies at night, -10 C, two asleep": (8 * 3600, 30, ev(faults={"heatpump": "dead"}), dict(t_out=-10, hour=23.0)),
+    "one climate unit fails at night, -12 C": (6 * 3600, 30, ev(faults={"heatpump": "dead"}), dict(t_out=-12, hour=23.0, shore=1500.0)),
+    "smoke while cooking": (600, 1, ev(smoke=True), dict(hour=12.0, cooking=True)),
+    "fire at the hob, only the heat sensor sees it": (600, 1, ev(hob_fire=True), dict(hour=12.0, cooking=True)),
+    "refrigerant leak while cooking": (600, 1, ev(refr={"rooms": True}), dict(hour=12.0, cooking=True)),
+    "smoke outside, house shut, two at home": (7200, 5, ev(btn={"smoke_out": True}), dict(hour=12.0)),
+    "cold night, battery at a third, -5 C": (8 * 3600, 30, None, dict(t_out=-5, hour=23.0, soc=.36)),
+    "both units thick with frost, -15 C, on battery": (8 * 3600, 30, ev(faults={"heatpump": "coil thick with frost", "garden_unit": "dead"}), dict(t_out=-15, hour=22.5)),
+    "shore power fails at night, -13 C": (6 * 3600, 30, ev(shore=False, sun_w=lambda now: 0.0), dict(t_out=-13, hour=23.0, shore=1500.0)),
     "night after an evening with the burner, -22 C": (12 * 3600, 30, None, dict(t_out=-22, hour=20.0, knob="SAVER", soc=.9)),
     "hood on, room cold": (900, 2, ev(win={"desk": True}, btn={"hood": True, "shower_fan": True}), dict(t_out=-20, t_room=9.0)),
     "cold night, -20 C": (12 * 3600, 30, None, dict(t_out=-20, hour=20.0)),
@@ -147,9 +163,9 @@ def one(job):
     else:
         secs, dt, event, st = DEMANDS[demand]; start = st.get("hour", 0) * 3600
         if "hidden" in demand or "tank leaks" in demand: f["hidden_leak"] = True
-        st = dict(st); shore = st.pop("shore", 0)
+        st = dict(st); shore = st.pop("shore", 0); cooking = st.pop("cooking", False)
         if shore: st["sun_w"] = lambda now: shore
-        h = H.House(**st); h.shore = bool(shore); h.run(60 if dt < 60 else 120, dt); h.faults = f; h.run(240, dt); ready = 0
+        h = H.House(**st); h.shore = bool(shore); h.win["desk"] = cooking; h.btn.update(hood=cooking, hob=cooking); h.run(60 if dt < 60 else 120, dt); h.btn["hob"] = False; h.faults = f; h.run(240, dt); ready = 0
         each = {"hands": lambda x: x.tap.update(kitchen=(x.now - x.start) % 90 < 15), "chatter": lambda x: x.smoke_at.__setitem__(1, (x.now - x.start) % 1500 > 60), "brief smoke": lambda x: x.smoke_at.__setitem__(1, x.now - x.start < 900)}.get(event) if isinstance(event, str) else None
         if event and not each: event(h)
         h.run(secs - 300, dt, each)
