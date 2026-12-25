@@ -19,7 +19,7 @@ These do not exist yet: **stop, nobody can tow or sleep by this page.**
 ## The week before
 
 1. Print the [cards](../README.md) and routines, one set for the front door, one for the bed. <!-- NO RULE -->
-2. At home everyone reads cards 0 to 9 and 11, every driver card 10. <!-- NO RULE -->
+2. At home everyone reads cards 0 to 9, 11, 13, 14, every driver card 10. <!-- NO RULE -->
 3. Find red switch, main water valve, extinguisher, mode knob, alarm buttons.† <!-- SAF-41, M-39, M-53 -->
 4. Do the [practice weekend](6-first-weekend.md), above all the [ways out](3-glass-and-shades.md).† <!-- SAF-16, SAF-40, M-53 -->
 5. Choose [where to park](2-where-to-park.md), and a second place. <!-- guides -->
@@ -50,14 +50,15 @@ These do not exist yet: **stop, nobody can tow or sleep by this page.**
 
 | Forecast or fact | Do |
 | --- | --- |
-| Gusts forecast over 29 mph (13 m/s), on wet or unknown ground 25 mph (11 m/s)* | Sleep elsewhere. Card 8 |
-| Not all six straps on, or a bed window without its ladder; thunderstorm; soaked, soft, steep or icy ground* | Sleep elsewhere |
-| A real gust of 34 mph (15 m/s), or a storm watch* | Everybody leaves now. Card 8 |
+| Gusts forecast over 18 mph (8 m/s)* | Sleep elsewhere. Card 8 |
+| Not all six straps on, or a bed window without its ladder; thunderstorm; soaked, soft, steep, slick or icy ground* | Sleep elsewhere |
+| A real gust of 27 mph (12 m/s), or a storm watch* | Everybody leaves now. Card 8 |
 | The bed fan is dead, or a heat sensor at wheels or battery is silent* | Sleep elsewhere |
 | Less than an hour after a drive, or one hub hotter than the rest* | Sleep elsewhere |
-| Low under 50 °F (10 °C) on battery, a 20 or 15 A outlet, or with the garden unit only or none. On a 30 A post: 14 °F (-10 °C); room unit only, 23 °F (-5 °C)* | Sleep elsewhere |
+| Low under 50 °F (10 °C) on battery, a 20 or 15 A outlet, or with the garden unit only or none. On a 30 A post: 23 °F (-5 °C), room unit alone 36 °F (2 °C)* | Sleep elsewhere |
+| The raised bed's door does not yet close itself at an alarm* | Sleep elsewhere |
 | High over 95 °F (35 °C) or low under 14 °F (-10 °C), any day or the day before* | Do not stay |
-| Frost, and not both battery halves full, or no tested wake-up alarm for lost heat; a dry lawn* | Sleep elsewhere |
+| No tested wake-up alarm for lost heat, in frost; a dry lawn* | Sleep elsewhere |
 | 77 °F (25 °C) or more | No child, helpless person or pet alone here. Card 3 |
 
 ---

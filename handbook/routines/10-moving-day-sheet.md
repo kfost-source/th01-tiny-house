@@ -9,12 +9,13 @@
 **Days before**
 
 - [ ] New ground: land owner's yes, **buried lines marked 3 working days ahead, six anchors with plates delivered there.*** <!-- SAF-17, guides -->
-- [ ] Two evenings before: feed the garden for the last time. <!-- food -->
+- [ ] [Old acid](14-plant-food.md) handed in. <!-- dosing -->
+- [ ] Two evenings before: feed the garden last. <!-- food -->
 
 **The evening before, by daylight: 2 h 30 of work**
 
 - [ ] Ground panels, if any are out, in **while dry.** <!-- SAF-09, guides -->
-- [ ] Pick, tie vines, harvest mushrooms, throw the bags away closed. Dosing machine empty, acid locked away. <!-- food, dosing -->
+- [ ] Pick, tie vines, harvest mushrooms, throw the bags away closed. Dosing machine and its can empty, no acid travels. <!-- food, dosing -->
 - [ ] Belongings boxed; table, boxes A, B, F into the [truck](8-packing-the-truck.md). <!-- guides -->
 - [ ] Waste tanks empty. Last shower over: water heater's breaker off. **Its water still scalds next morning.** <!-- SAF-34, guides -->
 - [ ] **Ladders, prop, anchors stay until all are out.** <!-- SAF-16, SAF-17, SAF-40 -->
@@ -58,7 +59,7 @@ Firm ground, no rain or wind forecast.* <!-- SAF-17, anchors -->
 
 **[Anchors](16-anchors.md) first, at every night's stop.** <!-- SAF-17 -->
 
-**Arrive 5½ hours before sunset and by 16:45. One with a helper: 6½ hours, by 15:30.*** 100 miles is no winter trip. **Rain, ice, dark or gusts over 22 mph: do not unhitch, sleep elsewhere.** <!-- guides -->
+**Arrive 5½ hours before sunset and by 16:45. One with a helper: 6½ hours, by 15:30.*** **Rain, ice, dark or gusts over 13 mph: do not unhitch, sleep elsewhere.** <!-- guides -->
 
 **Too late, something missing?** Sleep elsewhere.† <!-- SAF-17, M-45 -->
 

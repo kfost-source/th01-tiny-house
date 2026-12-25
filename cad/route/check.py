@@ -97,7 +97,7 @@ def clash_count(job, fc):
 def road_rows(job, fc, p):
     """Width, height and length in the drawn (travel) state. Only for the whole house."""
     if not job["whole_house"]: return []
-    b = fc["boxes"][job["states"][0]]; L = p["limits"]; r = job["road"]; f, e = min(b[0], r["ends"][0]), max(b[3], r["ends"][1]); lo, hi = L["tongue_fraction_min"]["value"], L["tongue_fraction_max"]["value"]      # the frame is not drawn, so the ends come from the plan
+    b = fc["boxes"][job["states"][0]]; L = p["limits"]; r = job["road"]; f, e = min(b[0], r["ends"][0]), max(b[3], r["ends"][1]); lo, hi = L["tongue_fraction_min"]["value"], p["layout"]["tongue_load"]["max"] / L["loaded_mass"]["value"]      # the frame is not drawn, so the ends come from the plan
     hitch = [(f"hitch share, {k}, {w}", "whole model", s, lim, ok) for k, s in r["hitch"].items() for w, lim, ok in (("least", lo, s >= lo), ("most", hi, s <= hi))]
     return [(f"travel {n}, mm", "whole model", v, L[k]["max"], v <= L[k]["max"]) for n, v, k in (("width", 2 * max(-b[1], b[4]), "travel_width"), ("height", b[5], "travel_height"), ("length, coupler to rearmost point", e - f, "overall_length"))] + hitch
 

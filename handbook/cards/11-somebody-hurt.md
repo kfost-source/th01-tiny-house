@@ -6,7 +6,7 @@
 
 1. **Stop. Is the danger still there?** Smoke, gas, live electricity: do not go in and do not touch, or there will be two of you. <!-- NO RULE, SAF-23 -->
 2. **Call the emergency number** (911 in the US) by mobile phone, on loud, or send somebody to call. Say where you are and what happened. Do what they say. <!-- NO RULE -->
-3. **Not awake and not breathing normally (gasping is not breathing):** on their back on a firm floor, push hard and fast in the middle of the chest, at least 2 in (5 cm) deep, about twice a second. Do not stop until help takes over. Send somebody for a defibrillator, use it as soon as it comes. <!-- aid -->
+3. **Not awake and not breathing normally (gasping is not breathing):** on their back on a firm floor, push hard and fast in the middle of the chest, at least 2 in (5 cm) deep, about twice a second. Do not stop until help takes over. Send somebody for a defibrillator. <!-- aid -->
 4. **Not awake, but breathing normally:** on their side, mouth low. Keep watching the breath. **After a fall leave them as you found them,** unless they are in danger or cannot breathe freely. <!-- aid -->
 5. **Bleeding hard:** press on it firmly with a cloth until it stops. An arm or leg still bleeds hard: a bought tourniquet, if you have one. <!-- aid -->
 
@@ -15,7 +15,7 @@
 **Not reviewed by a professional.** No single switch cuts everything: solar panels stay live by day, roof leads up to 30 seconds more, battery terminals always.† <!-- electrical, M-39 -->
 
 1. **Do not touch or grab the person.** <!-- aid -->
-2. **You are outside and the house is plugged in: breaker off at the post first. Touch no wall, it can be live.** Then the red switch, only if you reach it without touching the wall. **Inside:** red switch; shout for somebody outside to switch off the post, never step out for it.*† <!-- electrical, M-39 -->
+2. **House tingles or moved: card 13, call the operator. Only while somebody hangs on it: a person outside pushes the post's breaker off with dry wood or plastic, never the plug. House and post still count as live.** **Inside:** main switch by the door (planned), never step out for the post.*† <!-- electrical, M-39 -->
 3. Still hanging on it? Stand on something dry. **Push the wire away, or them, with dry wood, plastic or cardboard.** <!-- aid, electrical -->
 4. Call by mobile phone: the red switch cuts the house's internet. Then steps 3 and 4 above. **It also stops the fans: open a window.** <!-- electrical, SAF-14 -->
 5. Somebody who seems well after a shock sees a doctor too. <!-- aid -->

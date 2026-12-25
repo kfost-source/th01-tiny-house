@@ -8,7 +8,7 @@
 
 **Before**
 
-- [ ] Firm ground, slope 3% or less, gusts **forecast** below 22 mph (10 m/s). Truck and house in one straight line. <!-- SYS-002, SAF-17, makers -->
+- [ ] Firm ground, slope 3% or less, gusts **forecast** below 13 mph (6 m/s). Truck and house in one straight line. <!-- SYS-002, SAF-17, makers -->
 - [ ] **Ice, dark or rain: do not unhitch here,** drive on or stay coupled and sleep elsewhere. **Wet ground:** set the anchors straight after this page, before anything else.* <!-- SAF-17 -->
 - [ ] Nobody in the house. Head and body never under the raised part or the coupler. <!-- makers, SAF-16 -->
 - [ ] One side low? Find a better place. No ramps yet: nobody has worked out how to come off them (open). <!-- guides, SAF-27 -->

@@ -15,8 +15,8 @@ truck_ok,monitor,truck charger,PWR,yes/no,,1,shown only
 inverter_a_ok,monitor,inverter A,PWR,yes/no,,1,alarm
 inverter_b_ok,monitor,inverter B,PWR,yes/no,,1,alarm
 tie_closed,monitor,essentials tie switch,PWR,yes/no,,1,alarm while closed
-contactor_a_closed,monitor,battery half A,PWR,yes/no,,1,shown only; no software may close it
-contactor_b_closed,monitor,battery half B,PWR,yes/no,,1,shown only; no software may close it
+contactor_a_closed,monitor,battery half A,PWR PNL siren,yes/no,,1,"counts as dropped out: siren, everybody out; no software may close it"
+contactor_b_closed,monitor,battery half B,PWR PNL siren,yes/no,,1,"counts as dropped out: siren, everybody out; no software may close it"
 frost_amps_a,sensor,current to the frost warmers,PWR,A,0..10,10,counts as freezing: refrigerator off at the last stage
 frost_amps_b,sensor,current to the frost warmers,PWR,A,0..10,10,counts as freezing: refrigerator off at the last stage
 flow_main,sensor,meter after pump and pressure tank; must show 0.1 L/min,WTR PNL,L/min,0..20,1,water off
@@ -47,7 +47,7 @@ rh_garden,sensor,garden,CLM,0-1,0..1,60,garden vent shut; dehumidifier follows t
 co2_a,sensor,bed,CLM,ppm,300..20000,10,the higher believable reading counts; none: full air
 co2_b,sensor,living,CLM,ppm,300..20000,10,as co2_a
 airflow1,sensor,behind fan 1,CLM relay,L/s,0..40,1,fan 2 starts
-airflow2,sensor,behind fan 2,CLM,L/s,0..40,1,alarm
+airflow2,sensor,behind fan 2,CLM,L/s,0..40,1,"alarm, at the latest at the daily run of the spare fan"
 t_out,sensor and bus,outside in the shade,CLM,degC,-40..60,60,garden vent stays shut; lowest humidity limit in the garden
 win_desk,sensor,contact,CLM relay,open/shut,,1,hood stays off
 win_lounge,sensor,contact,CLM relay,open/shut,,1,backup heater stays off
@@ -59,9 +59,18 @@ km_h,sensor,wheel speed,TRV PNL,km/h,0..130,1,no warning on the move: walk round
 knob,button,mode knob,PNL and a road contact,position,,1,last mode stays
 road_contact,button,a second contact of the knob at Travel,CLM PNL,yes/no,,1,the house does not shut down for the road
 btn_help,button,emergency button,PNL,pressed,,1,none
-smoke,copy,alarm relay,PNL relay,yes/no,,1,alarm and message that the wire is broken; the siren and the stop relays never need it
-co,copy,alarm relay,PNL relay,yes/no,,1,alarm that the wire is broken and burner off; the burner stop never needs it
-gas,copy,battery bay detector,PNL,yes/no,,1,alarm that the wire is broken and bay fan on; the bay fan never needs it
+smoke,copy,alarm relay,PNL CLM PWR relay,yes/no,,1,"alarm and message that the wire is broken; during an alarm it cannot be reset. The siren and the stop relays never need it"
+co,copy,alarm relay,PNL CLM PWR relay,yes/no,,1,"alarm that the wire is broken; during an alarm it cannot be reset. The stop of all fans never needs it"
+batt_gas,copy,"battery detector, two contacts",PNL CLM PWR GDN relay,yes/no,,1,"counts as gas: everything that can spark or heat off, nothing switches on, everybody out"
+smoke_fault,copy,three smoke sensors in the rooms of two kinds and two at the bed,PNL,yes/no,,1,alarm: a sensor is broken
+heat_stop,copy,stop relays of the climate units,CLM PNL,yes/no,,1,"with no alarm standing: HEATING IS OFF, the stop relays have dropped"
+night,copy,"timer relay and switch at the bed; the key ""house empty"" lifts the timer only",CLM PNL relay,yes/no,,1,counts as night: the wake-ups are on
+co_low_rooms,sensor,low-level carbon monoxide meter in the rooms,PNL relay,ppm,0..500,5,"alarm, and no reset while it is dead; its own relay stops every fan and sounds the siren"
+co_low_bed,sensor,low-level carbon monoxide meter in the bed's supply air,PNL relay,ppm,0..500,5,"alarm, and no reset while it is dead; its own relay stops every fan and sounds the siren"
+win_bath_1,sensor,"bath window, first circuit, notices a short",CLM relay,open/shut,,1,diesel heater stops and does not start
+win_bath_2,sensor,"bath window, second circuit, notices a short",CLM relay,open/shut,,1,diesel heater stops and does not start
+door_1,sensor,"entrance door, first circuit, notices a short",CLM relay,open/shut,,1,diesel heater stops after 30 s and does not start
+door_2,sensor,"entrance door, second circuit, notices a short",CLM relay,open/shut,,1,diesel heater stops after 30 s and does not start
 mode,bus,PNL,all,word,,1,last mode stays
 shed_a,bus,PWR,CLM GDN,stage,0..4,1,counts as stage 1: that lamp bank half
 shed_b,bus,PWR,CLM GDN,stage,0..4,1,counts as stage 1: that lamp bank half
@@ -117,8 +126,25 @@ ac_ok,sensor,room unit has power and reports no fault,CLM,yes/no,,1,counts as lo
 ac_on,sensor,running current of the room unit,CLM,yes/no,,1,counts as not running
 heat_risk,bus,CLM,PNL server,yes/no,,1,counts as yes: people who are out get a message
 lamps_rest,bus,CLM,GDN,yes/no,,1,counts as no
+damp_rest,bus,CLM,GDN,yes/no,,10,lamps as planned
 no_power_for_cooling,bus,PWR,PNL server,yes/no,,1,counts as yes: people who are out get a message
-refrigerant,sensor,leak sensor in the garden (DEC-029),PNL relay,yes/no,,1,not in the logic yet: garden unit off and garden fan on by relay
+refr_rooms,sensor,"two leak sensors for the rooms unit, in its box and low in the room, own battery",CLM PNL relay,yes/no,,1,alarm; doorway fan locked. Every fan stops until a technician has confirmed the plan with fans (ICD-07)
+refr_garden,sensor,"two leak sensors for the garden unit, in its box and low in the garden, own battery",CLM PNL relay,yes/no,,1,alarm; doorway fan locked. Every fan stops until a technician has confirmed the plan with fans (ICD-07)
+refr_fault,copy,fault contact of the leak sensors,CLM relay,yes/no,,1,alarm; doorway fan locked
+house_empty,copy,"key ""house empty"" in the outside wall, two contacts in a row, behind its relay",CLM PWR PNL relay,yes/no,,1,"counts as somebody aboard. It never silences a wake-up, only the knob at Away does"
+burner_hand,copy,"start button on the diesel heater's own panel, relay and 2 h timer",CLM relay,yes/no,,1,counts as not pressed
+smoke_out,copy,"button SMOKE OUTSIDE, relay that stops every fan",CLM PNL,yes/no,,1,counts as not pressed
+co2_bed,sensor,meter of the bed alarm,CLM,ppm,300..20000,10,the two room meters count alone
+dehum_ok,sensor,fault contact of the dehumidifier,CLM,yes/no,,1,counts as failed: garden lamps off while it is damp
+forecast_high,bus,home server,CLM,degC,-60..60,10,"counts as too hot: nobody alone here"
+night_lock,copy,"wired switch ""sleeping on battery"" for lamps, dehumidifier and water heater: NOT DRAWN YET",CLM,yes/no,,1,counts as missing: no sleeping below 10 C on battery
+post_lock,copy,"at night on a 30 A post only inverter A hangs on the post: NOT DRAWN YET",,yes/no,,1,not used yet
+unit_air_k,sensor,air out of the rooms unit against the room,CLM,K,-30..60,10,counts as a failed unit after 20 minutes of heating
+ac_heats,copy,rooms unit is asked to heat,CLM,yes/no,,1,counts as no
+forecast_gust,bus,home server,CLM,m/s,0..80,10,"counts as too strong: ""do not sleep here tonight"""
+gu_ok,sensor,fault contact of the garden unit,CLM,yes/no,,1,counts as out: colder nights are no longer allowed
+forecast_low,bus,home server,CLM,degC,-60..50,10,"counts as too cold: ""do not sleep here tonight"""
+door_batt,sensor,small battery of the bed door release,PNL,0-1,0..1,60,alarm: open the bed window
 pipe_t,sensor,probe on the coldest pipe,WTR,degC,-30..80,60,freeze alarm; frost valves need no software
 heater_full,sensor,level contact in the water heater,PWR relay,yes/no,,1,heater stays off
 btn_long,button,long draws allowed for 30 min,WTR PNL,pressed,,1,only the moment of pressing counts
@@ -126,7 +152,7 @@ cup_full,copy,level switches of flush cup and garden feed tank,WTR,yes/no,,1,not
 loop_lock,copy,key switch of the reusing shower,WTR,locked/open,,,locked until germ tests pass; not in the logic
 screens,actuator,CLM,outside screens,down/in,,,stay as they are; a person can move them by hand
 screens_down,sensor,contact on the outside screens,CLM,yes/no,,1,counts as not down: the panel asks a person
-wind,sensor,wind on the roof,CLM,m/s,0..60,1,counts as strong: screens come in
+wind,sensor,wind on the roof,CLM,m/s,0..60,1,"counts as strong: screens come in, alarm, and no sleeping tonight"
 screens_in_yes,sensor,first contact: outside screens in and locked,TRV PNL loop,yes/no,,1,READY stays dark
 screens_in_no,sensor,second contact: outside screens in and locked,TRV PNL,yes/no,,1,READY stays dark
 tell_out,contact,CLM and PNL one each,separate heat alarm,open/closed,,,open: people who are out get a message
@@ -143,3 +169,10 @@ feed_permit,contact,GDN,unit between the loop level sensors and the dosing machi
 unit_on_b,sensor,changeover of the room unit,PWR,yes/no,,1,counts as on half B
 hob_ok,relay,PWR,hob contactor,yes/no,,,hob off
 resting,bus,WTR,PNL,list of zones,,10,no zone rests
+batt_wet_a,monitor,water in the case of battery half A,PNL PWR siren,yes/no,,1,"counts as wet: siren, everybody out"
+batt_wet_b,monitor,water in the case of battery half B,PNL PWR siren,yes/no,,1,"counts as wet: siren, everybody out"
+airflow_bed,sensor,behind the bed fan,CLM,yes/no,,1,counts as no air: wakes people
+water_drained,copy,contact of the drain valve,CLM,yes/no,,10,counts as not drained
+test_days,panel,days since the last monthly test,CLM,days,0..999,3600,counts as due
+gone,bus,PNL,CLM PWR,yes/no,,1,counts as somebody at home
+t_cold,bus,CLM,PWR,degC,-60..60,10,counts as cold

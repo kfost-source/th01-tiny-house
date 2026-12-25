@@ -7,14 +7,14 @@
 ## 1. One "no" and you drive on
 
 - [ ] You are allowed to stay there overnight, and phones work. <!-- NO RULE -->
-- [ ] Firm and dry, slope 3% or less: 3 cm in a metre, 3/8 inch in a foot. One front leg may have to carry 2.7 t (5,900 lb).* The pads under the legs are not designed. <!-- SYS-002, SAF-16, guides -->
+- [ ] Firm and dry, slope 3% or less: 3 cm in a metre, 3/8 inch in a foot. To sleep there half of that, 1 degree.* One front leg may have to carry 2.7 t (5,900 lb).* The pads under the legs are not designed. <!-- SYS-002, SAF-16, guides -->
 - [ ] **Buried lines marked, land owner agrees to anchors.** US: call 811 three business days ahead. Not marked: no night there. A set of six anchors waits there.* <!-- SAF-17, guides -->
-- [ ] Firm, dry ground: ground anchors go in and hold. Soaked, soft, icy, rock, asphalt, sand, mud: nobody sleeps there.*† <!-- SAF-17, M-45 -->
+- [ ] Firm, dry ground: ground anchors go in and hold. Soaked, soft, ice, packed snow, rock, asphalt, sand, mud: nobody sleeps there.*† <!-- SAF-17, M-45 -->
 - [ ] No hollow, ravine or shore that can flood. <!-- NO RULE -->
 - [ ] No dead tree or dead branch that could reach the house. No bare ridge. <!-- NO RULE -->
 - [ ] No steep dip or hump on the way in: the raised part comes close to the truck.* <!-- SAF-28 -->
 - [ ] No engine or generator within 10 m (33 ft), your neighbours' too.* <!-- SAF-23 -->
-- [ ] **Name a solid building within 15 minutes, open day and night.** None? Do not stay when gusts over 25 mph (11 m/s) are forecast.* <!-- SAF-43, NO RULE -->
+- [ ] **Name a solid building within 15 minutes, open day and night.** None? Do not stay when gusts over 18 mph (8 m/s) are forecast.* <!-- SAF-43, NO RULE -->
 - [ ] **No stay with a high over 95 °F (35 °C), or a low under 14 °F (-10 °C) on any day of it or the day before:** the battery.* <!-- electrical -->
 - [ ] Heat, frost or storm forecast: shelter or a fuelled vehicle in reach, see [Arriving](../routines/1-arriving.md).* <!-- SAF-43 -->
 

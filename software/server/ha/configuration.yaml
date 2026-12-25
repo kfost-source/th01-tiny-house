@@ -22,7 +22,7 @@ recorder:
   purge_keep_days: 60                 # every change for two months; hourly averages are kept for good
   commit_interval: 30                 # a pulled plug costs half a minute of history and spares the disk
   include:
-    entity_globs: [sensor.th01_*, binary_sensor.th01_*, sensor.house_*, button.th01_*, input_boolean.house_*, automation.house_*]
+    entity_globs: [sensor.th01_*, binary_sensor.th01_*, sensor.house_*, button.th01_*, switch.th01_*, number.th01_*, input_boolean.house_*, automation.house_*]
 lovelace:
   dashboards:
     house-screens: {mode: yaml, title: House, icon: mdi:home, show_in_sidebar: true, filename: ui-lovelace.yaml}

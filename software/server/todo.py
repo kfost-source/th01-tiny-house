@@ -1,15 +1,60 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """What to do now: turns the alarms of the controllers, and a few readings, into a short list for the screens. It only advises. The panel by the door says the
 alarms without it, danger sounds without it, and the emergency cards hang on the wall. Words follow handbook/cards; card names are files there."""
-DANGER, SOON, HINT = 3, 2, 1
+import limits
+DANGER, SOON, HINT = 3, 2, 1; LIMITS = limits.load()
 FIRE, CO, HOT, COLD, DARK, GAS, WATER, STORM, AIR = "1-smoke-or-fire", "2-carbon-monoxide", "3-cooling-lost", "4-heating-lost", "5-no-power-at-night", "6-refrigerant-leak", "7-unsafe-water", "8-storm-warning", "9-stale-air-alarm"
-EMERGENCY = {"smoke": ("SMOKE. Everyone out now", FIRE), "co": ("CARBON MONOXIDE. Everyone out now", CO), "gas": ("GAS AT THE BATTERY. Everyone out now", FIRE), "person": ("Somebody pressed the emergency button", None)}
+EMERGENCY = {"smoke": ("SMOKE. Everyone out now", FIRE), "co": ("CARBON MONOXIDE. Everyone out now", CO), "batt_gas": ("GAS AT THE BATTERY. Everyone out now", FIRE), "battery": ("BATTERY FAULT. Everyone out now", FIRE),
+    "refr_rooms": ("REFRIGERANT GAS IN THE ROOMS. Everyone out now", GAS), "refr_garden": ("REFRIGERANT GAS IN THE GARDEN. Everyone out now", GAS), "person": ("Somebody pressed the emergency button", None)}
 RULES = (      # words in the alarm, level, what to do, card. The first that fits counts, so the dangerous ones stand first
     ("SMOKE AND CARBON MONOXIDE", DANGER, "Everyone out now. Call the fire service from outside.", FIRE),
+    ("SMOKE: EVERYONE LEAVE NOW", DANGER, "Everyone out now. Call the fire service from outside.", FIRE),
+    ("AIR IS USED UP", DANGER, "Everyone out now, by the way with the least smoke.", AIR),
+    ("NO FRESH AIR, BOTH FANS STAND STILL", DANGER, "You do not know why? Everybody outside now, do not stop to air. It may be a gas.", AIR),
+    ("NO FRESH AIR: the fans wait for a person", DANGER, "Stay outside. The fans start only after somebody has pressed the reset at the house.", AIR),
+    ("NO FRESH AIR AT THE BED", DANGER, "Get up and open the bed door. The fan at the bed has failed.", AIR),
+    ("carbon monoxide at 9 ppm", DANGER, "Everyone outside now. Then find out why.", CO),
+    ("HEAT WILL NOT LAST UNTIL MORNING", DANGER, "Everybody up. Plug in outside power, or pack and leave now.", COLD),
+    ("THE POST GIVES LESS", DANGER, "Everybody up. Turn off what you can, or pack and leave now.", COLD),
+    ("THE ROOM UNIT IS OUT", DANGER, "Everybody up, dress, leave now for a warm building. Turn the knob to Away as you go.", COLD),
+    ("both climate units are out", SOON, "Nobody sleeps here. Have them repaired. In frost leave within two hours, by day too.", COLD),
+    ("DO NOT SLEEP HERE TONIGHT", SOON, "Find another place to sleep while it is still light.", COLD),
+    ("nobody is woken by strong wind", SOON, "Nobody sleeps here before the wind sensor is repaired.", STORM),
+    ("SMOKE OUTSIDE", SOON, "Get ready and leave while the way is clear. Shut every window and the hand vent.", None),
+    ("If you cannot leave safely yet", SOON, "Open the bed window on the side away from the smoke, only as long as you need it.", AIR),
+    ("BATTERY NEARLY EMPTY", DANGER, "Everybody up, dress, leave now for a warm building. The heat is about to end.", COLD),
+    ("TOO COLD OUTSIDE FOR WHAT STILL WORKS", DANGER, "Everybody up, dress, leave now for a warm building. Turn the knob to Away as you go.", COLD),
+    ("NOT WARM ENOUGH, WAKE UP", DANGER, "Everybody up, dress, leave now for a warm building. Turn the knob to Away as you go.", COLD),
+    ("HEATING IS OFF after the alarm", SOON, "Go back in only when the fire service or a technician says so. Then reset at the house, or have the water drained before it freezes.", COLD),
+    ("HEATING IS OFF and so are the fans", DANGER, "Look for smoke. None? Press the reset at the house. No air and no heat until then: open a bed window, or go outside.", AIR),
+    ("STRONG WIND, WAKE UP", DANGER, "Unlock the entrance door, dress, leave now for a solid building, by truck alone or on foot. Never open a strap.", STORM),
+    ("A CLIMATE UNIT HAS STOPPED", SOON, "Get up and look: is it colder outside than the alarm allows, or will it be? Then leave now.", COLD),
+    ("a climate unit is out", SOON, "Page Sleep here: type in the forecast. Colder than the alarm allows: sleep elsewhere. Have the unit repaired.", COLD),
+    ("no forecast for tonight", SOON, "Page Sleep here: look the forecast up and type it in before you sleep.", STORM),
+    ("CARBON MONOXIDE: everyone", DANGER, "Everyone outside now, pets too. Do not stop to air, touch no switch. Bed door shut: out by the bed window. Call the fire service from outside.", CO),
+    ("carbon monoxide meter dead", SOON, "Replace it. Nobody sleeps here without it.", CO),
+    ("BATTERY GAS, GET OUT", DANGER, "Everyone leaves now and stays far away. Touch no switch. A battery can burn again hours later.", FIRE),
+    ("BATTERY FAULT, GET OUT", DANGER, "Everyone leaves now and stays far away. Call the fire service from outside.", FIRE),
+    ("REFRIGERANT GAS, GET OUT", DANGER, "Everyone outside now. Entrance door stays open, garden doors shut. No switch, no flame.", GAS),
+    ("battery, somebody works on it", SOON, "Nobody sleeps here until it is repaired. Is nobody working on it now? Everyone out, and call for help from outside.", FIRE),
+    ("the wire that tells about the stop relays", SOON, "Have the wire repaired. The relays themselves still work.", None),
+    ("Nobody goes back in before", DANGER, "Wait outside, far away. The reset button is no permission.", None),
+    ("ONE ROOM IS OVER 30 C", DANGER, "Look at that room now. True? Everyone and all pets out, to a cool place.", HOT),
+    ("NOBODY ALONE HERE", SOON, "Take pets and anybody who needs help with you.", HOT),
+    ("FROST IS FORECAST", SOON, "Drain the water before you go.", COLD),
+    ("the post gives less than", SOON, "Turn off what you can, or look for another post.", None),
+    ("the spare fan gives no air", SOON, "Have it repaired. Nobody sleeps here with one fan.", AIR),
+    ("BED DOOR WILL SHUT", SOON, "Its small battery is running out. Open the bed window, or sleep elsewhere.", None),
+    ("a refrigerant sensor is dead", SOON, "Have it repaired. The doorway fan stays locked until then.", None),
+    ("the dehumidifier has failed", SOON, "Have it repaired. The garden lamps stay off while it is damp.", None),
+    ("MONTHLY TEST IS DUE", SOON, "Press every alarm, look at every relay lamp, blow at every sensor.", None),
+    ("Arrival is still on", SOON, "Finish the arriving list, then turn the knob.", None),
+    ("do not agree: the diesel heater", SOON, "Have the contact repaired. The heater will not start.", None),
+    ("START THE DIESEL HEATER BY HAND", SOON, "Only while everybody is awake. Nobody sleeps while it runs.", COLD),
     ("EVERYONE LEAVE NOW", DANGER, "Everyone and all pets out now, to a cool place.", HOT),
     ("COOLING LOST", DANGER, "Children, older, ill or pregnant people and pets leave now. The others: outside screens down, then follow the card.", HOT),
     ("NOT ENOUGH POWER TO COOL", SOON, "Plug in outside power, or leave with your pets before the heat.", HOT),
-    ("NO HEAT", DANGER, "House power out too, or colder than -10 °C outside (-15 on shore power): everybody gone within 2 hours. Milder: heat with the climate units. Somebody must come.", COLD),
+    ("NO HEAT", DANGER, "A cold night, or no climate unit heats: everybody up, dress, into the vehicle, leave now, also by day. Somebody must come.", COLD),
     ("freezing and battery low", DANGER, "Get outside power within hours, or drain the water and leave.", COLD),
     ("NO FRESH AIR", DANGER, "Open a bed window wide. Rear and bath window stay shut while the diesel heater runs.", AIR),
     ("stale air", SOON, "Open a bed window wide. Rear and bath window stay shut while the diesel heater runs.", AIR),
@@ -62,8 +107,9 @@ ELSE = (SOON, "Read the panel by the door.", None)
 def rule(alarm): return next(((lv, do, card) for words, lv, do, card in RULES if words in alarm), ELSE)
 
 
-def todo(v, blind_s=0, backup_days=None, hour=12, most=8, own=()):
-    """v: the last believed readings by name. blind_s: how long the controllers have not been heard. None: not heard since the start. own: what
+def todo(v, blind_s=0, backup_days=None, hour=12, most=8, own=(), straps=False):
+    """v: the last believed readings by name. blind_s: how long the controllers have not been heard. None: not heard since the start. straps: whether somebody has
+    told the page Sleep here that six straps are set. own: what
     the server has to say about itself. A blind screen says so first and advises nothing old."""
     item = lambda lv, title, do="", card=None: {"level": lv, "title": title[:150], "do": do, "card": card or ""}
     if blind_s is None: return [item(SOON, "This server has just started and has not heard the house yet", "Believe the panel by the door, not the screens."), *(item(*o) for o in own)]
@@ -75,10 +121,13 @@ def todo(v, blind_s=0, backup_days=None, hour=12, most=8, own=()):
     soc = [n(k) for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b") if n(k) is not None]
     hint(n("level_fresh") is not None and n("level_fresh") < 35, "Drinking tank under a third", "Fill it soon.")
     hint(n("level_waste") is not None and 65 <= n("level_waste") <= 80, "Waste tank two thirds full", "Plan to empty it.")
-    out += [item(*o) for o in own]; shore = v.get("shore_ok") is True; gone = -15 if shore else -10; sleep = -15 if shore else 0      # card 4, and stricter on battery than the card still says: no night in frost without shore power (2026-12-25)
-    if n("t_out") is not None and n("t_out") <= sleep: out.append(item(DANGER if n("t_out") <= gone and any(w in said for w in ("NO HEAT", "BURNER DID NOT START", "freezing and battery low")) else SOON, f"Too cold outside to sleep here {'on shore power' if shore else 'on battery'}", f"Nobody sleeps here tonight. Heater out and {gone} °C or colder: everybody gone within 2 hours.", COLD))
-    if n("wind") is not None and n("wind") >= 15: out.append(item(DANGER, "Dangerous wind", "Go to a solid building, by truck alone or on foot. Never open a strap or tow the house in this wind.", STORM) if n("wind") >= 22 else item(SOON, "Strong wind", "Read the forecast now. At 22 m/s (50 mph) or a warning, leave early for a solid building.", STORM))
-    hint(n("t_out") is not None and sleep < n("t_out") < 5 and not 8 <= hour < 16, "Frost tonight?", "Nobody sleeps here when the night goes under " + ("-15 °C, or under -5 °C with only the room unit working." if shore else "0 °C without shore power.") + " The house does not know the forecast: ask, or leave in time.")
+    shore = v.get("shore_ok") is True; line = (LIMITS or {}).get("both_c" if shore else "battery_c")      # card 4, read by limits.py
+    if line is None: own = (*own, (SOON, "The limits from the handbook are missing on this server", "Use the printed cards."))
+    out += [item(*o) for o in own]; cold = line is not None and n("t_out") is not None and n("t_out") < line
+    if cold: out.append(item(DANGER if any(w in said for w in ("NO HEAT", "BURNER DID NOT START", "freezing and battery low")) else SOON, f"Too cold outside to sleep here {'on shore power' if shore else 'on battery'}", f"Tonight sleep elsewhere, or plug into a 30 A post. No climate unit heats? Leave now." if not shore else "Leave before the night. No climate unit heats? Leave now.", COLD))
+    wind = None if n("wind") is None or not LIMITS else n("wind") / .44704 + .5; row = "straps" if straps else "none"; go = LIMITS and LIMITS["leave_gust"][row]; soon = LIMITS and (max(LIMITS["sleep_gust"][row]) or max(LIMITS["sleep_gust"]["straps"]))      # mph; half a mile an hour early, because the sensor's steps are half a metre a second
+    if wind is not None and wind >= min(soon, go): out.append(item(DANGER, "Dangerous wind", "Leave now for a solid building, by truck alone or on foot. Never open a strap or tow the house in this wind." + ("" if straps else " Counted as a house without straps: nobody has ticked them on the page Sleep here."), STORM) if wind >= go else item(SOON, "Strong wind", f"Read the forecast now. At {go:.0f} mph ({go * .44704:.0f} m/s) or a warning, leave early for a solid building.", STORM))
+    hint(line is not None and n("t_out") is not None and line < n("t_out") < max(5, line + 5) and not 8 <= hour < 16, "Cold night ahead?", "The house does not know the forecast. Page Sleep here: type it in, and see what speaks against staying.")
     hint(n("t_out") is not None and n("t_out") >= 22 and v.get("screens_down") is False and "HOT DAY" not in said and 7 <= hour < 18, "Warm day", "Outside screens down now: they help only when they are down before the heat.")
     hint(max((n(k) or 0 for k in ("co2_a", "co2_b"))) > 1200 and "air" not in said, "Air is getting stale", "Open a bed window for ten minutes. Rear and bath window stay shut while the diesel heater runs.")
     hint(len(soc) == 4 and min(soc) >= 95 and (n("charge_w_a") or 0) + (n("charge_w_b") or 0) > 800 and v.get("mode") == "HOME", "Batteries full and the sun shines", "Good time to cook, wash or bake.")

@@ -2,7 +2,7 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 
-**Two people, by day, dry, gusts under 20 mph (9 m/s). House on its legs, wheels chocked, no truck, no anchor straps.* Nobody sleeps aboard; evenings everybody out, unplugged.** One does, one reads aloud; swap at every step. <!-- SAF-17, NO RULE -->
+**Two people, by day, dry, forecast gusts under 13 mph (6 m/s). House on its legs, wheels chocked, no truck, no anchor straps.* Nobody sleeps aboard; evenings everybody out, unplugged.** One does, one reads aloud; swap at every step. <!-- SAF-17, NO RULE -->
 
 - **Smoke, smell, hissing, a real alarm, somebody unwell: out, touch no switch, [card 0](../cards/0-which-card.md).** <!-- SAF-10, SAF-23 -->
 - **A tingle, or volts over the limit:** [Shore power](../routines/12-shore-power.md), step 4. <!-- electrical, FM-P25 -->
@@ -14,7 +14,7 @@ The electrician has made sure: never plugged in, battery and inverters off, sola
 
 | | Do | Right |
 | --- | --- | --- |
-| 1 | Read cards 0 to 9 and 11 aloud. Write number, address, meeting place on card 0 <!-- NO RULE --> | Phone and extinguisher in place |
+| 1 | Read cards 0 to 9, 11, 13, 14 aloud. Write number, address, meeting place on card 0 <!-- NO RULE --> | Phone and extinguisher in place |
 | 2 | Legs, chocks, vents <!-- SAF-16, SAF-14 --> | Locked, tight, free |
 | 3 | **Water heater's breaker off, taped, tagged. All weekend** <!-- SAF-34 --> | An empty heater burns |
 | 4 | Find red switch, main water valve, mode knob. Red: do not press† <!-- SAF-41, M-39 --> | Say: smoke or fire yes; smell, hissing, gas alarm never |

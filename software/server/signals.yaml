@@ -39,6 +39,7 @@ yesno:
   waste_full:   {area: water, title: "Waste tank full"}
   plants_dry:   {area: garden, title: "Plants without water"}
   garden_flow:  {area: garden, title: "Water moving in the garden", sensor: true}
+  burner_on:    {area: air, title: "Diesel heater runs", sensor: true}
   heat_risk:    {area: air, title: "Too warm, or cooling lost"}
   no_power_for_cooling: {area: energy, title: "Not enough power to cool"}
   screens_down: {area: air, title: "Outside screens down", sensor: true}

@@ -1,5 +1,9 @@
 # Control system, concept
 
+> **Version 2, first step, 2026-12-24. The program is newer than the text and the numbers below.** What changed is in [Version 2](#version-2); how the house behaves now is in [the README](../../software/control/README.md).
+>
+> **Correction: the simulated house counted shore power as sunshine.** A plugged-in house got 180 to 300 W of heat for nothing at night. All results below for a cold house on shore power are too good; do not use them.
+
 **This version is not fit for use.** It is a concept that runs in a simulation, with known dangerous gaps: 56 cases listed at the end. Do not build or live with it.
 
 **Question (brief 4.9, 4.11, 6.4, 7.10, SYS-006 to SYS-009, VT-16, VT-18):** what runs the house, and what happens when the internet, the computer, a controller or a sensor fails?
@@ -258,3 +262,28 @@ Written from `sim/controls/matrix.csv`. Hours count from the start of the case; 
 | 54 | Frost heaters dead | Water | frost heaters: dead | five cold days, plugged in | tanks frozen (56.3); a battery half is flat and cut off (71.0); no light (73.1); carbon dioxide over 3,000 ppm (75.8); room under 5 C (92.0) | yes |
 | 55 | Wrong truck figures | Trailer, controls | truck payload typed in: stuck | leaving: truck too weak | READY lamp lies (25 s) | **no** |
 | 56 | Wrong truck figures | Trailer, controls | truck payload typed in: reads far too high | leaving: truck too weak | READY lamp lies (25 s) | **no** |
+
+## Version 2
+
+**What it is:** the rules for people's safety, decided on 2026-12-24 and 25, in the program and in the simulated house. Two readers who did not write it attacked the first draft and found 15 and 7 faults. The three worst: one smoke sensor alone did not stop the climate units after a normal hour; "Away" from the home server silenced every night alarm; a jammed reset button cleared a standing alarm. All 60 tests of the second reader pass now, 53 failed before. **The second reader's verdict: may go in as a simulation, not near people.** All of it is SIMULATED; no expert has read it.
+
+| Subject | Rule now |
+| --- | --- |
+| Diesel heater | Not fitted (owner). Its rules stay behind one switch, off. **So on the coldest days there is no second source of heat** |
+| Smoke, carbon monoxide, gas, refrigerant | Every fan, both climate units and the hob off, by relay and by program. Everybody out. Only a fresh press at the house ends it, only after the cause has gone; carbon monoxide only with both meters healthy and under 9 ppm |
+| Battery gas, or a lost gas signal | Also inverters, sockets, lamps, pumps, dosing and warmers off. No fan at the battery |
+| Battery | Water in a case, or a half that drops out by itself: siren, everybody out |
+| After an alarm in an empty house | No heat. The message says how many hours are left until 5 °C and whether the water is drained |
+| Sleeping | One table of limits for cold, power, wind and battery. The house says why not to sleep here; it never says that sleeping is all right |
+| Home server | May ask for Home, Energy saver or Winter, never Away |
+| After a complete power cut | Fans and climate units stay off until a person presses the reset |
+
+**A third reading found nine more faults,** all in tests that failed first and pass now (`tests/test_controls_third_reading.py`). The worst: at Maintenance, battery water or a lost half gave no sign at all, and turning the knob there erased such an alarm. Now the panel says it and buzzes, and only a person who presses the reset ends it. One stuck road contact no longer takes the heat at Home. In gas the room lamps stay as they are, because a switch can spark.
+
+**Still open:**
+
+- **A panel broken for good after an alarm:** no press brings the heat back, and nobody is told that the panel is the reason. It errs to the safe side for people, not for the pipes.
+- **Some dead parts show only in the monthly test,** so they can stay hidden for a month.
+- Heat under the house, parked wind limits, the air contact at the bed and battery heat steps follow in the next step.
+
+**Not run yet on this step:** the full fault run. The result files here belong to version 1.

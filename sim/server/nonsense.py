@@ -32,7 +32,7 @@ def noise(kind, r):
     return b""
 
 
-BAD = {"smoke": ("smoke", True), "kitchen leak": ("leak", {"kitchen": 2.0}), "gas at the battery": ("gas", True)}
+BAD = {"smoke": ("smoke", True), "kitchen leak": ("leak", {"kitchen": 2.0}), "gas at the battery": ("batt_gas", True)}
 
 
 def pair(**kw): kw = {"people": 2, "knob": "AUTO", "hour": 8, "sun_w": lambda now: 900.0, **kw}; return H.House(server=False, **kw), H.House(server=False, **kw)
@@ -79,9 +79,9 @@ def screens_side(seed, n=20000):
 
 
 def stamp():
-    """Every file that this run has used, so that a test can tell when one has changed since."""
+    """Every file that this run has used, so that a test can tell when one has changed since. Not read_handbook.py: it does not run on the server, and tests/test_may_we.py tries it on the handbook of the day."""
     import hashlib
-    d = ROOT / "software"; e = d / "server"; return {f.relative_to(d).as_posix(): hashlib.sha256(f.read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:16] for f in sorted([*e.glob("*.py"), *e.glob("*.yaml"), *e.glob("ha/**/*.yaml"), *e.glob("ha/*.js*"), *e.glob("system/*"), e / "install.sh", *(d / "network" / n for n in ("gate.py", "messages.py", "broker.conf", "broker.acl"))])}
+    d = ROOT / "software"; e = d / "server"; return {f.relative_to(d).as_posix(): hashlib.sha256(f.read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:16] for f in sorted([*(f for f in e.glob("*.py") if f.name != "read_handbook.py"), *e.glob("*.yaml"), *e.glob("ha/**/*.yaml"), *e.glob("ha/*.js*"), *e.glob("system/*"), e / "install.sh", *(d / "network" / n for n in ("gate.py", "messages.py", "broker.conf", "broker.acl"))])}
 
 
 def main(a):
