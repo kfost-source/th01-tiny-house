@@ -2,7 +2,7 @@
 
 **Answer 1, summer:** without cooling the house is **dangerous in a Phoenix July and in an Atlanta July**. Rooms reach 48 to 57 °C in Phoenix and 40 to 49 °C in Atlanta. Opening windows does not fix it. **With bare glass, rooms at 28 °C can pass 32 °C 40 minutes after cooling is lost at noon.** Outside screens on all glass double that in Phoenix and more than triple it in Atlanta. Leaving is the first answer. A fan with a wet pad can hold the bed space for a day.
 
-**Answer 2, winter:** in a Minneapolis January the diesel heater holds 18 °C for three days. **Nobody sleeps there when the forecast low is under -20 °C, also not on shore power** ([second-heat.md](second-heat.md)). Down to that, 25 L of diesel is 1.5 times the need with real weather; for three days without any sun it is not shown.
+**Answer 2, winter:** in a Minneapolis January the diesel heater holds 18 °C for three days. **Sleeping there ends at a forecast low -15 °C with both climate units on shore power, -10 on battery, -5 with one unit on shore power, 0 with one on battery, never in frost with none** ([second-heat.md](second-heat.md)). Down to -20 °C, 25 L of diesel is 1.5 times the need with real weather; for three days without any sun it is not shown.
 
 **Answer 3, damp:** the garden's humidity limit follows the outdoor temperature in winter. That costs almost nothing with winter crops and takes the skylight corner from wet half the time to 6%. Gutters are still needed.
 
@@ -182,7 +182,7 @@ Diesel heater holding 18 °C, winter crops without lamps (`three_days.py`):
 | Case | Out within |
 | --- | --- |
 | Diesel heater runs, forecast low -20 °C or warmer | Stay. Leave while one unopened 10 L can is left |
-| Diesel heater out, -20 °C or warmer | Stay on one climate unit while the first battery half lasts (about 6 to 8 hours aged). Leave when it reaches 20% or a unit fails |
+| Diesel heater out, -20 °C or warmer | Awake people stay on one climate unit while the first battery half lasts (about 6 to 8 hours aged). Leave when it reaches 20% or a unit fails |
 | Diesel heater out, colder | 2 hours |
 | Diesel heater and house power out | 2 hours. At -30 °C the rooms are at 10 °C after 3 hours |
 | Carbon monoxide alarm | At once |

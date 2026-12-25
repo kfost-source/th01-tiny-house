@@ -2,9 +2,7 @@
 
 **Question:** below about -25 °C the climate units stop and one diesel heater is the only heat. What happens when it fails, and may people sleep there?
 
-**Answer:** set a limit instead of carrying a second burner. **Nobody sleeps in the house when the forecast low is under -20 °C, also not on shore power.** That costs roughly 12 nights a year in Minneapolis, 1 in Denver, none in Seattle, Phoenix or Atlanta. Down to -20 °C the climate units are the second source.
-
-**Nobody sleeps while the diesel heater runs, until its gas test has passed** (DEC-017, 2026-12-25). So the two climate units carry every night, and when both fail in frost people get up and leave.
+**Answer:** set a limit instead of carrying a second burner. **Sleeping there ends at a forecast low -15 °C with both climate units on shore power, -10 on battery, -5 with one unit on shore power, 0 with one on battery, never in frost with none.** No exception for shore power. The older limit of -20 °C had no reserve once the diesel heater may not run while people sleep; where it still stands below it is history.
 
 ## Climate units as the only heat at night (2026-12-25, not reviewed yet)
 
@@ -13,11 +11,23 @@
 | | Holds down to, normal frost on the coil | Thick frost | **Forecast low allowed, 5 K kept for a wrong forecast** |
 | --- | --- | --- | --- |
 | Both units, shore power | -20 °C | -20 °C | **-15 °C** |
-| Both units, aged battery | -20 °C | -16 °C | **-10 °C** |
+| Both units, aged battery | -17 °C | -14 °C | **-10 °C** |
 | One unit, shore power | -13 °C | -9 °C | **-5 °C** |
-| One unit, aged battery | -7 °C | -5 °C | **0 °C** |
+| One unit, aged battery | -6 °C | -4 °C | **0 °C** |
 
-- **These limits are stricter than the -20 °C below and replace it for sleeping.** Two electric heaters of 2.25 kW on shore power hold 16 °C at the pillow down to -21 °C by themselves; with them on board and tried that evening a failed unit does not lower the -15 °C.
+**One aged battery half through a 10 hour night at a steady temperature, kWh** (`night_battery.csv`; both halves hold 11.0 each when full, 7.7 between 90 and 20%):
+
+| | Units draw together | Other night loads, half A / B | The fuller loaded half uses | Left in the morning | Reaches 20% after |
+| --- | --- | --- | --- | --- | --- |
+| Both units, -10 °C, normal / thick frost | 7.3 / 8.9 | 1.1 / 2.4 | 5.4 / 6.2 | 41 / 34% | 14 / 12 h |
+| Both units, -15 °C (forecast 5 K wrong) | 9.8 / 11.9 | 1.1 / 2.8 | 6.9 / 7.9 | 28 / **18%** | 11 / **9.7 h** |
+| Both units, -20 °C | 12.8 / 15.5 | 1.1 / 3.3 | 8.6 / 10.1 | **12 / -2%** | **9.0 / 7.6 h** |
+| One unit, 0 °C | 3.4 / 4.1 | 1.4 on its half | 4.8 / 5.5 | 47 / 40% | 16 / 14 h |
+| One unit, -5 °C (forecast 5 K wrong) | 5.2 / 6.3 | 1.9 on its half | 7.1 / 8.2 | 26 / **16%** | 11 / **9.4 h** |
+
+**So -10 and 0 °C hold.** Only thick frost and a forecast 5 K wrong together miss by a quarter to half an hour. The 6 hours named elsewhere are another case: one unit alone at -20 °C on one aged half.
+
+- Two electric heaters of 2.25 kW on shore power hold 16 °C at the pillow down to -21 °C by themselves; with them on board and tried that evening a failed unit does not lower the -15 °C.
 - Nights a year with a low under 0 / -5 / -10 / -15 °C: Minneapolis 153 / 91 / 53 / 30, Denver 154 / 68 / 19 / 4, Atlanta 49 / 10 / 1 / 0, Seattle 22 / 2 / 1 / 0, Phoenix 4 / 0 / 0 / 0.
 - ASSUMED: frost on the coil takes 15% of the heat, thick frost 30%; an aged battery keeps 80%; colder than -15 °C our own straight line through the maker's figures.
 
@@ -96,7 +106,7 @@ The 1 kW heater is not the second source, because it empties the battery. It is 
 
 Weather of 2023 to 2025. Seattle and Atlanta had none under -15 °C.
 
-**Rule for the evening, down to -20 °C:** diesel heater running, **both** climate units tried in heating, **each** battery half at 90% or more. If one of the three is missing, do not sleep there that night when frost under -10 °C is forecast.
+**Rule for the evening:** both climate units tried in heating, each battery half at 90% or more, then read the limit in the table above. A unit that fails moves the limit at once.
 
 **On shore power, two electric heaters as a help down to -20 °C, none in the bed space:** they take 19 A, box and pipe warmers 1.7, fans and controllers 1.8, together 22.5 A of the 24 A that a 30 A connection may carry for hours. The water heater's 6.3 A no longer fits. **So heat the water before the night; no hot water and no battery charging while both heaters run.** A lock must do this (sums by the electrical work).
 
