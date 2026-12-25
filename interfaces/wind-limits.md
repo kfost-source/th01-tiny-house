@@ -24,7 +24,7 @@ Found by searching the branches named here. Sheets on the owner's computer that 
 | `software/control/settings.yaml` (gate3/controls-2), `gust_no_sleep: 18` | One number for forecast and for wind at night | Two numbers: forecast 11 (13 only if a person says firm and dry), measured 15; with no straps set 3 and 8 | Controls |
 | `software/control/logic.py` and its README, wind alarm at night | Wakes over 18: "be ready to leave" | Wakes over 15: **leave now** | Controls |
 | `software/server/todo.py` in main | 22 written in the program | Read it from card 8, as gate5/may-we does | Home server |
-| `software/server/limits.py`, `read_handbook.py` (gate5/may-we) | Read card 8, one number for sleeping (15 to 45 mph) and one for leaving (30 to 60) | Must learn two kinds of ground and "no straps". **Until then a changed card can make the server refuse all limits** and say no to everything, which is the careful side | Home server |
+| `software/server/limits.py`, `read_handbook.py` (gate5/may-we) | **Done, by the network thread's word, 06:08 UTC, not read here:** reads card 8 in its new form with ground, straps, and forecast apart from measured. "Not told" counts as wet and as no straps. Comes with the handbook at 17e4da7 | Nothing more | Home server |
 
 ## Reports: the number is a rule there too
 

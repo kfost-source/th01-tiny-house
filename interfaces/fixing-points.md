@@ -3,7 +3,7 @@
 
 2026-12-25. **FIRST LIST, on paper only. Plates are glued in while the panels are made, so nothing on this list can be added later.** Loads CALCULATED by hand sums or taken from the owners' pages; plates from the shell thread, CALCULATED, not reviewed, never pulled. Places from their owners or set here, **checked against floor plan 4** (gate2/interior-short 0f121d72), which still shows the older battery, tanks and drains.
 
-**75 things, 251 points, about 60 kg of plates. 9 things have no place at all, 18 ask more than their plate may carry, 22 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
+**76 things, 253 points, about 60 kg of plates. 10 things have no place at all, 18 ask more than their plate may carry, 22 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
 
 x runs from the inside of the front wall to the rear, y from the sun wall to the door wall, z up from the house floor, mm. Load: kN on one point, 1.5 counted in, one neighbour open. Allowed: shell's table with a factor of 2 inside, less near a hole, and less near another plate by how hard that one is pulled.
 
@@ -36,7 +36,7 @@ x runs from the inside of the front wall to the rear, y from the sun wall to the
 
 | | Thing | Owner | Points | Load | Why open |
 | --- | --- | --- | --- | --- | --- |
-| FP-18 | Control cabinet, home server, alarm panel | Controls | 4 | 0.69 | 35 kg in the weight list, no box in the plan |
+| FP-18 | Control cabinet with home server | Controls | 4 | 0.69 | 35 kg in the weight list with the alarm panel, about 2 of it server, router and gateway (ASSUMED). The network thread proposes the inside wall next to the power bay, not checked for width or strength: closed, ventilated, out of guests' reach, not in the bed area, not under a climate unit, away from the battery's gas path and from sink and shower |
 | FP-19 | Two boxes for alarm batteries and barriers | Electrical | 8 | 0.17 | must stand where battery gas does not come; weight ASSUMED for both |
 | FP-21 | Gas sensor, relay and mixing fan at each climate unit | Climate | 4 | 0.08 | not chosen, not weighed (05:33 UTC); kg ASSUMED |
 | FP-22 | Dehumidifier | Climate | 4 | 0.36 | no box in the plan |
@@ -45,6 +45,7 @@ x runs from the inside of the front wall to the rear, y from the sun wall to the
 | FP-71 | Spare fan with two dampers | Air | 2 | 0.32 | weight assumed, count is a guess; needs an intake of its own |
 | FP-78 | Climate unit of the rooms, indoors | Climate | 4 | 0.21 | plan 4 has it at x 1,215 to 1,415, y 120 to 849, z 1,998 to 2,290, behind it the bath wall that ends at 2,100. It needs the square tubes up to the ceiling to hang on, or points in the ceiling |
 | FP-80 | Eye and skin rinse | Interior | 2 | 1.59 | new in plan 4: 27 kg full, empty on the road, over the garden trays at x 3,240 to 3,560, y 250 to 550, z 1,700 to 2,100. In front of the window, so nothing there to screw it to |
+| FP-82 | Alarm panel by the entrance door | Controls | 2 | 0.18 | not in the cabinet: a person going out has to see it (network thread, 06:08 UTC). Weight and count ASSUMED, already in the 35 kg of the cabinet |
 
 ## Plates that meet something
 
@@ -104,7 +105,7 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-15 | Power bay, wall | Electrical | door | 3,145, 3,290 | 2,146 | 1,400, 2,360 | 4 | 2.16 | wall, 1.43 | set | 85 + 25 + 12 frame + 48 wiring + 12 contactors and fuses + 10 for the two Master LV boxes of DEC-055, unless they are in the 12. Clear of its own hatch only at the rear end |
 | FP-16 | Power bay, wall under the hatch | Electrical | door | 2,264, 2,606, 2,955 | 2,146 | 1,355 | 3 | 2.16 | wall, 1.69 | set | the same body |
 | FP-17 | Power bay, feet of its frame | Electrical | floor | 2,205, 3,351 | 1,640 | 0 | 2 | 2.16 | floor, 2.98 | set | the weight list has a frame of 12 kg with four posts to the floor and ties to wall and roof, not designed; the two rear posts would stand on the wheel cover or at the wall and are left out |
-| FP-18 | Control cabinet, home server, alarm panel | Controls | open | ? | ? | ? | 4 | 0.69 | wall, if it is one, 2.40 | open | 35 kg in the weight list, no box in the plan |
+| FP-18 | Control cabinet with home server | Controls | open | ? | ? | ? | 4 | 0.69 | wall, if it is one, 2.40 | open | 35 kg in the weight list with the alarm panel, about 2 of it server, router and gateway (ASSUMED). The network thread proposes the inside wall next to the power bay, not checked for width or strength: closed, ventilated, out of guests' reach, not in the bed area, not under a climate unit, away from the battery's gas path and from sink and shower |
 | FP-19 | Two boxes for alarm batteries and barriers | Electrical | open | ? | ? | ? | 8 | 0.17 | wall, if it is one, 2.40 | open | must stand where battery gas does not come; weight ASSUMED for both |
 | FP-20 | Climate unit of the garden, indoors | Climate | rear | 4,676 | 1,397, 1,926 | 2,070, 2,230 | 4 | 0.43 | wall, 1.56 | set | box of plan 4, x 4,476 to 4,676, y 1,297 to 2,026, z 1,998 to 2,290; bare unit, 10.8 kg by its sheet |
 | FP-21 | Gas sensor, relay and mixing fan at each climate unit | Climate | open | ? | ? | ? | 4 | 0.08 | wall, if it is one, 2.40 | open | not chosen, not weighed (05:33 UTC); kg ASSUMED |
@@ -163,6 +164,7 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-79 | Pots pull-out | Interior | door | 2,330, 2,550 | 2,146 | 300, 780 | 4 | 1.74 | wall, 1.94 | set | new in plan 4: 14 kg and 30 of contents, x 2,216 to 2,616 |
 | FP-80 | Eye and skin rinse | Interior | open | ? | ? | ? | 2 | 1.59 | wall, if it is one, 2.40 | open | new in plan 4: 27 kg full, empty on the road, over the garden trays at x 3,240 to 3,560, y 250 to 550, z 1,700 to 2,100. In front of the window, so nothing there to screw it to |
 | FP-81 | Catch tank under the stairs, side | Plumbing | door | 120, 400 | 2,146 | 430 | 2 | 0.50 | wall, 2.38 | set | the same tank |
+| FP-82 | Alarm panel by the entrance door | Controls | open | ? | ? | ? | 2 | 0.18 | wall, if it is one, 2.40 | open | not in the cabinet: a person going out has to see it (network thread, 06:08 UTC). Weight and count ASSUMED, already in the 35 kg of the cabinet |
 
 ## Outside: no plate and no value yet
 

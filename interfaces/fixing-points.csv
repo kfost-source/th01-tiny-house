@@ -55,10 +55,10 @@ FP-16,"Power bay, wall under the hatch",Electrical,door,2606,2146,1355,2.16,wall
 FP-16,"Power bay, wall under the hatch",Electrical,door,2955,2146,1355,2.16,wall,120x120,5,2.4,set
 FP-17,"Power bay, feet of its frame",Electrical,floor,2205,1640,0,2.16,floor,120x120,5,3.6,set
 FP-17,"Power bay, feet of its frame",Electrical,floor,3351,1640,0,2.16,floor,120x120,5,3.6,set
-FP-18,"Control cabinet, home server, alarm panel",Controls,any,,,,0.69,"wall, if it is one",120x120,5,2.4,open
-FP-18,"Control cabinet, home server, alarm panel",Controls,any,,,,0.69,"wall, if it is one",120x120,5,2.4,open
-FP-18,"Control cabinet, home server, alarm panel",Controls,any,,,,0.69,"wall, if it is one",120x120,5,2.4,open
-FP-18,"Control cabinet, home server, alarm panel",Controls,any,,,,0.69,"wall, if it is one",120x120,5,2.4,open
+FP-18,Control cabinet with home server,Controls,any,,,,0.69,"wall, if it is one",120x120,5,2.4,open
+FP-18,Control cabinet with home server,Controls,any,,,,0.69,"wall, if it is one",120x120,5,2.4,open
+FP-18,Control cabinet with home server,Controls,any,,,,0.69,"wall, if it is one",120x120,5,2.4,open
+FP-18,Control cabinet with home server,Controls,any,,,,0.69,"wall, if it is one",120x120,5,2.4,open
 FP-19,Two boxes for alarm batteries and barriers,Electrical,any,,,,0.17,"wall, if it is one",120x120,5,2.4,open
 FP-19,Two boxes for alarm batteries and barriers,Electrical,any,,,,0.17,"wall, if it is one",120x120,5,2.4,open
 FP-19,Two boxes for alarm batteries and barriers,Electrical,any,,,,0.17,"wall, if it is one",120x120,5,2.4,open
@@ -250,3 +250,5 @@ FP-80,Eye and skin rinse,Interior,any,,,,1.59,"wall, if it is one",120x120,5,2.4
 FP-80,Eye and skin rinse,Interior,any,,,,1.59,"wall, if it is one",120x120,5,2.4,open
 FP-81,"Catch tank under the stairs, side",Plumbing,door,120,2146,430,0.5,wall,120x120,5,2.4,set
 FP-81,"Catch tank under the stairs, side",Plumbing,door,400,2146,430,0.5,wall,120x120,5,2.4,set
+FP-82,Alarm panel by the entrance door,Controls,any,,,,0.18,"wall, if it is one",120x120,5,2.4,open
+FP-82,Alarm panel by the entrance door,Controls,any,,,,0.18,"wall, if it is one",120x120,5,2.4,open
