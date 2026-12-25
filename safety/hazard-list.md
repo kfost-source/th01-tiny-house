@@ -22,7 +22,7 @@ Reviewed at the end of Gate 1, 2026-12-24. **All 65 are open.** None may be clos
 | HZ-16 | Fold-out panels (16 to 19 m²) fail in wind while parked | Occupants, bystanders | 4 | Fixings that hold a storm with nobody home, two each | SAF-17 | Yes, structural |
 | HZ-17 | Ultraviolet lamp exposure | Occupants, technicians | 3 | Lamp off when any cover opens | SAF-24 | No |
 | HZ-18 | Refrigerant leak, worst in the small closed garden box | Occupants | 4 | Low-hazard refrigerant, detector, ventilation | SAF-25 | Yes, refrigeration |
-| HZ-19 | Falling from the roof | Technicians, builders | 4 | Work from the ground where possible, anchor point | SAF-26 | No |
+| HZ-19 | Falling from the roof | Technicians, builders | 4 | Work from the ground, or from a platform or scaffold with a rail; a leash only as an extra | SAF-26 | No |
 | HZ-20 | Lightning and power surges | Occupants | 4 | Bonding, surge protection | SAF-09 | Yes, electrician |
 | HZ-21 | Microbes or metals in water caught by the drying coils | Occupants | 3 | Coated coils, filter, ultraviolet light, never left standing, lab tests, never to a drinking tap | SAF-13 | Yes, water specialist |
 | HZ-22 | Garden damper stuck open in frost, freezing pipes and plants | Occupants | 2 | Outdoor temperature lock, freeze alarm | SAF-22 | No |

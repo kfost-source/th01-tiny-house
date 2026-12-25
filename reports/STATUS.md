@@ -2,6 +2,18 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Trailer chosen, and the rules after it (2026-12-24)
+
+- **The owner chose the shorter gooseneck, 7.4 m body (DEC-036).** The bumper-pull was recommended, for its weight and living space. Both sides are written down.
+- **The weight limit is not met yet:** 5,705 kg in the middle case, 35 kg over, 42% chance of staying under (CALCULATED, not reviewed). A plan of what to take out follows.
+- **`params/th01.yaml` still holds the old 8.6 m gooseneck.** Length, axle and battery place follow with the final plan file.
+- **Rules changed:** a self-closing bed door is allowed, under conditions (SAF-14); two different frost stops at the battery (SAF-02); in deep cold two electric heaters on shore power, and nobody sleeps there under -25 °C (SYS-006); roof work only from the ground or a railed platform (SAF-26); shoots tested before they are eaten raw (SAF-19); airing after the truck's engine ran (SYS-002).
+- **Not met, and not reworded:** SYS-013 (crops), SYS-002 (42 minutes against 20), SAF-18 (scalding), SAF-25 (refrigerant).
+- **Service jobs (VT-19):** cleaning the dosing machine takes about 240 minutes against 10. An exception that is not met.
+- **VT-06 and VT-12 prove no rule:** the brief asks only for a reported result. VT-15 belongs to SYS-014 (light on plants) and SYS-010 (dark at the pillow).
+- **Unproven:** all of it is on paper. The places for the bed heater, backup heater and diesel cans are not found.
+- **Next:** final plan into the shared numbers; the weight plan to the owner; real tests for SAF-07, SAF-42, SAF-24, SAF-46, LEG-02 and LEG-03.
+
 ## Real tests, expert reviews and clean rebuild (2026-12-25)
 
 - **All gates on one page:** `reports/gates-1-to-5.md`, what the brief asks, where it is, what is missing. No gate is closed.
