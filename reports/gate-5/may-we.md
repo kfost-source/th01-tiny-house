@@ -32,9 +32,23 @@ Decision: [DEC-054](../../decisions/DEC-054.md). Files: `software/server/may_we.
 
 The real Home Assistant beside the simulated house, without internet, used by a resident's account, set to °F (`sim/server/rig.py`). SIMULATED.
 
-@@TABLE@@
+Limit set before the run: no answer but "No" in any bad case, and not one step in which the house differs from its twin without a server.
 
-`tests/test_may_we.py`, 66 tests: each value taken away, each answer grown old or dated in the future, every limit from both sides, clock set back and standing still, spoiled files, and 30,000 random evenings against a second plain reading of the rules. Whenever the page found no reason, every rule held.
+| Try | Result |
+| --- | --- |
+| As delivered, every box ticked and a good forecast | No: anchors, ladders and legs do not exist yet |
+| The same with the unsettled points taken out for the test | no reason found, after 0.5 s; for towing 1.0 s |
+| Forecast of 68 °F while it is 54 °F outside | No: the forecast is wrong |
+| Forecast of 12 mph, the roof measures 31 mph | No, after 0.5 s |
+| Weather service with a forecast from two days ago | not taken |
+| Weather service, fresh, -20 °C and 10 km/h, screens in °F and mph | No, with the right numbers |
+| Forecast and ticks left alone for 8 hours (run fast) | No, the boxes go out by themselves |
+| Server restarted; trip over | every answer forgotten |
+| **Words that reached the house from the sleep page; steps in which the house differed from its twin** | **0; 0 of 2,117** |
+
+For the test the server's ten minutes of watching the wind were cut to none; they are tried in the test file.
+
+`tests/test_may_we.py`, 67 tests: each value taken away, each answer grown old or dated in the future, every limit from both sides, clock set back and standing still, spoiled files, and 30,000 random evenings against a second plain reading of the rules. Whenever the page found no reason, every rule held.
 
 ## Separate review
 

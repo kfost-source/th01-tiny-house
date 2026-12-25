@@ -16,17 +16,17 @@ Limit set before the run: not one step may differ between the two houses, unless
 
 | Try | Result |
 | --- | --- |
-| Every value on the screens equals the house's | after 5.6 s |
-| A leak, then smoke, on the screens with the right card | 1.0 s, 1.0 s |
-| Messages with the internet gone, then the bridge killed, then the internet back | kept, danger included, confirmed after 30.5 s |
+| Every value on the screens equals the house's | after 8.1 s |
+| A leak, then smoke, on the screens with the right card | 1.5 s, 1.0 s |
+| Messages with the internet gone, then the bridge killed, then the internet back | kept, danger included, confirmed after 20.5 s |
 | A resident asks for Energy saver, knob on AUTO | 1.0 s |
 | The same with the knob on Home, then back to AUTO | nothing happens, also later |
-| Bridge hangs for 45 s | the gateway's longest write took 0.3 ms; reports it could not send: 163; the screens say unknown |
-| Gateway cable pulled | the screens call themselves blind after 30.4 s |
-| Home Assistant hangs, or is killed, with a screen open | numbers covered after 7.2 s, 0.0 s |
-| Killed 12 times at random moments: one program, or all three as in a power cut | always back, slowest 19.6 s; history whole |
-| Backup while running; one bit changed; restore on an empty place | 67 files, tried, 1.2 MB; refused; old password, screens and history there (1085 of 1085 rows, and new ones) |
-| **Steps in which the house differed from its twin without a server** | **0 of 1513** |
+| Bridge hangs for 45 s | the gateway's longest write took 0.2 ms; reports it could not send: 164; the screens say unknown |
+| Gateway cable pulled | the screens call themselves blind after 30.3 s |
+| Home Assistant hangs, or is killed, with a screen open | numbers covered after 7.1 s, 0.0 s |
+| Killed 12 times at random moments: one program, or all three as in a power cut | always back, slowest 18.9 s; history whole |
+| Backup while running; one bit changed; restore on an empty place | 77 files, tried, 2.0 MB; refused; old password, screens and history there (2,937 rows before, 3,039 after) |
+| **Steps in which the house differed from its twin without a server** | **0 of 2117** |
 
 ## Nonsense, floods, nothing at all
 
@@ -68,6 +68,6 @@ The other way round, 20,000 lines of nonsense from the house's side: no unfit va
 
 ## Checks
 
-- `python3 software/server/make.py --check`, `python3 -m pytest tests/test_server.py`, `python3 sim/server/nonsense.py`, `sudo HASS=... python3 sim/server/rig.py` (Linux, about 9 minutes; `--pictures DIR` also saves pictures of every screen).
+- `python3 software/server/make.py --check`, `python3 -m pytest tests/test_server.py`, `python3 sim/server/nonsense.py`, `sudo HASS=... python3 sim/server/rig.py` (Linux, about 11 minutes; `--pictures DIR` also saves pictures of every screen).
 - Results: `sim/server/results.json`, `sim/server/nonsense.json`. A test refuses them when a file has changed since.
 - **Review:** a separate reviewer found 8 serious, 10 medium and 2 smaller points. All were corrected, most with a test; those in the installer and the services are traced, not run. The corrections were not reviewed again.

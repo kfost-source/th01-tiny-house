@@ -25,7 +25,7 @@ without = lambda d, k: {x: y for x, y in d.items() if x != k}
 # --- the limits have one place, the handbook
 def test_limits_follow_the_handbook(tmp_path):
     b = tmp_path / "h"; shutil.copytree(ROOT / "handbook", b); f = b / "cards/10-sway-or-burst-tyre.md"; t = f.read_text(encoding="utf-8"); g = R.read(b); old = f"{g['wind'][0]['upto']:.0f} mph"
-    f.write_text(t.replace(f"Up to {old} (", "Up to 17 mph (", 1), encoding="utf-8"); assert R.read(b)["wind"][0]["upto"] == 17
+    f.write_text(re.sub(rf"Up to {old} \(\d+ m/s\)", "Up to 11 mph (5 m/s)", t, count=1), encoding="utf-8"); assert R.read(b)["wind"][0]["upto"] == 11
     for a, z in ((f"Up to {old} (", "Up to twenty mph ("), ("**Do not set off**", "Better not"), (f"Up to {old} (", "Up to 60 mph (")): f.write_text(t.replace(a, z, 1), encoding="utf-8"); pytest.raises(ValueError, R.read, b)
     f.write_text(t, encoding="utf-8"); c = b / "cards/4-heating-lost.md"; u = c.read_text(encoding="utf-8"); c.write_text(u.replace("forecast low is under 50 °F (10 °C)", "forecast low is under 41 °F (5 °C)"), encoding="utf-8"); assert R.read(b)["battery_c"] == 5
     for a, z in (("50 °F (10 °C)", "59 °F (10 °C)"), ("(-15 °C)", "(-12,5 °C)"), ("5 °F (-15 °C)", "-149 °F (-101 °C)")): assert a in u; c.write_text(u.replace(a, z), encoding="utf-8"); pytest.raises(ValueError, lambda: limits.fits({**R.read(b), "tanks_l": L["tanks_l"]}))
@@ -47,7 +47,7 @@ def test_no_limit_is_written_down_a_second_time():
 
 def test_without_limits_the_answer_is_no(tmp_path, monkeypatch):
     for x in W.both(HOUSE, said(NIGHT), TIME, None, (3, 60), False).values(): assert x["answer"] == W.NO
-    monkeypatch.setattr(limits, "HERE", tmp_path / "a/b"); assert limits.load() is None; (tmp_path / "a/b").mkdir(parents=True); (tmp_path / "a/b/limits.json").write_text("{"); assert limits.load() is None
+    monkeypatch.setattr(limits, "HERE", tmp_path / "a/b"); monkeypatch.setattr(R, "HERE", tmp_path / "a/b"); assert limits.load() is None; (tmp_path / "a/b").mkdir(parents=True); (tmp_path / "a/b/limits.json").write_text("{"); assert limits.load() is None
 
 
 def test_the_installed_set_carries_the_limits(tmp_path):
