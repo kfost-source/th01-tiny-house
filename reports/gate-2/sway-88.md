@@ -311,6 +311,40 @@ The study's 0.20 g covers the neck and overlap. The rail over the front axle see
 11. A separate reader ran the corrected wind table (120 runs). It holds up to 10 m/s, straight and in bends, and the added 0.02 g is a fair stand-in for the slope, within 0.6 points. The shelter row, street corners and bends without a sign were too fast and are slower now.
 **Not reviewed:** the balance rule's kg m figures, the packing sum, the battery study cases, the runs on leftover water, track and tyre, and this text.
 
+## Handover: the last rerun, for the cloud
+
+**Not run yet. Start only when frame version 1 and floor plan 5 are frozen.** Everything above still stands on the older list: 5,404 kg, frame 1,465 kg, battery group of 361 kg behind the wheels, axles 5.67 m behind the pin.
+
+**Install:** Python 3.12 with numpy, scipy, pyyaml, matplotlib and pytest; and PyChrono 10.0.0 from conda-forge in an environment of its own (that a Linux build exists there was not checked). `export TOOL_CHRONO_PYTHON=<that environment's python> OPENBLAS_NUM_THREADS=1`. The runs use processor count minus two at once, 12 at most (`N` in `run_all.py`); lower it if memory is short.
+
+**First, unchanged:** `python sim/towing/garden_water.py dry` (432 runs) and `python sim/towing/wind_steps.py slope` (122 runs). Together they took under 10 minutes on the owner's busy computer. They must give the same `results/water_dry.txt` and `results/wind_slope.txt` within 0.2 points. If not, stop and report.
+
+**Then work in a copy of `sim/towing`,** because the tests and this report read the old results. Room x + 2,437 mm = distance behind the pin.
+
+| Input | Now | New | Where |
+| --- | --- | --- | --- |
+| Frame, all `chassis` rows with axles and wheels | 1,465 kg | 1,580 kg, also 1,450 and 1,760; no spare wheel aboard | `layout_short.csv`; `make_lists.py` builds it. Ask the trailer thread whether 1,580 includes axles and wheels |
+| Battery | 361 kg behind the wheels | 515 kg, middle at room x 3,070, about 500 mm above the road | Replace the four rows named in `WITH`, then set `BATTERY = None` in `layout_final.use()`. **Otherwise the code moves the battery behind the wheels again without a word.** `balance_rule.rule()` sets it too. Leave `battery=None` in `tipping.items()` |
+| Axles | 5.67 m | the frozen place (last word 5.63 m), and 20 mm either way | `HOUSES` in `layout_final.py`, `AX` in `tipping.py`, `garden_water.py` and `side_wind.py`, `NEW` in `brake_turn.py`, the 5.67 in `compare_cases.py` |
+| Dosing machine with base, walls and parts | room x 4,114 | 450 mm further forward, 3,664 | four rows of the list. Ask whether the box with two diesel cans moves too |
+| Garden water | 25 L in all | the same: 12, 8 and 5 L, **not 25 a tank** | `WATER` in `garden_water.py`; the list's row stays 25 kg |
+| Drinking tank | 30 kg in the list | 4 kg at most | the list's row |
+| Rear waste tank | middle at room x 2,293 or 4,097.5 | 4,105 | `xr` in `dry()` |
+| Leftovers | 0 / 4 / 9 / 16 L | add 0.9 + 2.0 + 1.6 L (2 degrees out of level) | `dry()` |
+| Sideways offset | 24 mm | sum of kg × (`y_mm` - 1,073) / kg from the new list; the old one gives 24 | `off` in `BASE` of `tipping.py`. Several troubles and the bad case keep 70 mm |
+
+If the new list is heavier than a load case (4,950 or 5,373 kg), the code fills up with a **negative** weight in mid-house. Raise the lightest case to what the new house weighs without water and belongings. Above 5,670 kg stop and report.
+
+**Runs, one after the other:**
+
+1. `balance_rule.py` and `packing.py` (hand sums, seconds): hitch at most 1,225 kg and at least 18.8% on the scale, with half the belongings at either end wall. Axles at the frozen place and 20 mm either way.
+2. `garden_water.py dry` at the three axle places. Limit 5% of the swing left.
+3. **The garden tanks with one wall each.** Plumbing gives 0.99 to 1.31 swings a second; the formula here gives 0.84, 1.03 and 1.19 for 5, 8 and 12 L. The springs with their tyres sit at 1.4 to 1.75. So run all 25 L at 0.8, 1.0, 1.2, 1.3, 1.4 and 1.75 in place of `(.45, .5, .55)`, for sway and for the wheel load. The model rolls and sways but has no road bumps: the trailer bouncing on a rough road needs `ride.py` or a hand sum, and is not covered by this run.
+4. `tipping.py`: the pull that lifts a wheel. Expected 0.45 to 0.50 g, which already includes body lean. Do not take lean off twice.
+5. `wind_steps.py slope`: the wind table. The worst row is 10 to 12 m/s in bends.
+
+Then a separate reader. **The driving rules may only become stricter from this run.** If the pull falls under 0.43 g in the plain cases or 0.37 g with several troubles, the bend speeds must come down.
+
 ## Limits
 
 - Weights are listed, not weighed, and the chassis will still change.
