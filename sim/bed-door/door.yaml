@@ -2,9 +2,10 @@
 opening: {y: [1658, 2106], z: [1149, 2440], strip: 150}   # stop strip 20 mm inside the wall's end to hinge post; deck to ceiling; strip with the bed fan's slot at the top. Plan: gate2/interior-short, interior/short/plan.py; far wall at y 2146
 leaf: {lap: [17, 20], below: 40, gap_top: 20, thick: 25}        # laps stop and post, 3 mm clear of the stair wall's face at y 1,638; hangs below the deck's edge and seals on the riser's face
 skin: {cold_mm: 0.6, hot_mm: 0.4, steel: 7850, wool_mm: 20, wool: 150, rim_kg_m: 0.3, pane_kg: 0.4}
-kg: {frame_per_m: 0.95, hinges_springs: 1.6, damper: 0.4, magnet_switches: 0.5, battery: 1.8, cord: 0.2}
-seal: {n_per_m: [5, 8, 20], loss_nm: 0.6}                 # soft silicone tube squeezed 4 mm; friction in hinges and damper seals
-spring: {shut_nm: 4.0, open_nm: 2.5, n: 2}                # each of two; a linkage makes them weak where the leaf stands open
+kg: {frame_per_m: 0.95, hinges_springs: 2.4, damper: 0.4, magnet_switches: 0.5, battery: 1.8, cord: 0.2}
+seal: {n_per_m: [20, 30, 50], loss_nm: 0.6}               # softest class found with a published force: over 20 to 50 N/m at 4 mm, SOURCED, SINTEF approval of Schlegel QL 3078, polyurethane foam, good to 55 C only. A silicone tube for hot smoke in the same class: ASSUMED, 30 the middle; friction in hinges and damper seals
+spring: {shut_nm: 15, open_nm: 2.5, n: 2, last_deg: 3}    # each of two; a linkage makes them strong only over the last degrees
+lever: 4                                                  # the handle is a lever that pries the leaf off its seal, 4 to 1; it holds nothing
 handle: 0.45                                              # m from the hinge line
 allowed_n: 22                                             # SAF-14
 tilt_deg: 2                                               # house out of level
@@ -14,5 +15,5 @@ wind_factor: 0.8                                          # share of the wind's 
 magnet: {n: 120, w: [1.0, 2.0, 3.0], days: 7}             # 120 N touching, 24 V SOURCED (RS 171-9654); far less across a gap; watts ASSUMED; days of warning, SAF-14
 cord_arm: 0.15                                            # m from the hinge line where the pull cord takes hold
 hot: {steel_per_k: 12.0e-6, across_k: [40, 250]}          # skins differ by: first minute of ordinary smoke / harsh case
-leak: {asked_cm2: 10, mobile_home_l_s_m2: 5.08, pa: 75, cd: 0.65}     # 1.0 cfm/ft2 at 75 Pa: most a hinged outer door of a US mobile home may leak, SOURCED, AAMA 1702.2-1995
+leak: {asked_cm2: 10, hot_cm2: 43, holds_s: [489, 231, 112], mobile_home_l_s_m2: 5.08, pa: 75, cd: 0.65}     # 1.0 cfm/ft2 at 75 Pa: most a hinged outer door of a US mobile home may leak, SOURCED, AAMA 1702.2-1995. hot: worn and hot, fire options study. holds_s: thin, middle, thick smoke behind 10 cm2, bed fire study, wheel-fire-sleepers.md
 test: {pa: 25}

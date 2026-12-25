@@ -7,7 +7,7 @@ P = Path(__file__).resolve().parent.parent / "sim/bed-door/door.py"; s = importl
 
 def test_forces_by_hand():
     assert d.seal(5) == pytest.approx(5 * .485 * 1.311 + 2 * 5 * .485 ** 2 / 2, abs=.01)      # free edge at its full arm, top and bottom at half
-    assert d.spare(5) > 1 and d.spare(20) < 0 and d.handle() <= d.D["allowed_n"] and d.hold() < d.D["magnet"]["n"] / 2
+    assert d.spare(30) > 1 and d.spare(50) < 0 and d.holds(43)[2] < 30 and d.handle() <= d.D["allowed_n"] and d.hold() < d.D["magnet"]["n"] / 2
 
 
 def test_leak_hole_and_drops():
