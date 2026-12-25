@@ -74,10 +74,10 @@ Each latch gets a contact that says "fully shut" in the cab. Rear and front door
 
 Each latch hangs on two headed studs in a slide on the window's leaf. The handle draws the three slides by 10 mm through a rod. Then the leaf goes, and a stuck latch stays on its striker at the fixed frame. It works whether bar, cable or latch is jammed (`sim/windows/release.md`, CALCULATED from ASSUMED sizes):
 
-- **Hand force for all three slides together, seals and 18 m/s of wind pulling:** 52 N, 83 with dirty slides, of 89 allowed. Hand's way 80 mm. Frozen slides are not covered; they sit on the warm side of the seals.
+- **Hand force for all three slides together, seals and 18 m/s of wind pulling:** 52 N, 83 with dirty slides, of 89 allowed. Hand's way 80 mm. Frozen slides are not covered; they sit on the warm side of the seals. **A bent or frozen leaf stays shut with this handle too,** and 83 N leaves almost nothing for a weak person. So the trial needs somebody weak, one hand, lying on their side.
 - **It holds 6.7 kN at each latch** with at least 2.3 times to yield. How base plate and slide are fixed in the 3.2 mm sheet of the leaf is not worked out; the same is true for every latch and hinge here.
 - **It does not open by itself:** each slide has its own spring, 5 times stronger than 3 g. The rod can only push, so if it breaks nothing opens, and one failed slide frees one latch only.
-- **But handle and rod are a second single part that frees everything.** So it has its own cover with a contact to the cab, its own way apart from the bar's cables, and stands where no arm or blanket catches it.
+- **But handle and rod are a second single part that frees everything.** So it has its own cover with a contact to the cab, its own way apart from the bar's cables, and its place above the bar, 100 to 150 mm away, where a blanket or a hanging hand does not reach it. It is a loop to pull, so that it feels different from the bar in the dark (place: judgment of the bed fire study; check it against the mattress in a mock-up).
 - **From outside** nothing can be reached: all of it lies inside the inner seal. A wire past the seals was not tried.
 - **Left behind on the frame:** three latches, 754 mm of way left of 786. They need round covers, so that clothes do not catch.
 - Weight 1.1 kg a window.

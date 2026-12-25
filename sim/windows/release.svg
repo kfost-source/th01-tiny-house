@@ -109,10 +109,10 @@ z
 " clip-path="url(#pe73cb4754c)" style="fill: #f4c542; stroke: #333333; stroke-linejoin: miter"/>
    </g>
    <g id="patch_12">
-    <path d="M 260.836364 345.438545 
-L 316.472727 345.438545 
-L 316.472727 323.184 
-L 260.836364 323.184 
+    <path d="M 260.836364 239.729455 
+L 316.472727 239.729455 
+L 316.472727 217.474909 
+L 260.836364 217.474909 
 z
 " clip-path="url(#pe73cb4754c)" style="fill: url(#h03a5712b87); stroke: #c0504d; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
@@ -122,27 +122,27 @@ L 339.098182 182.238545
 " clip-path="url(#pe73cb4754c)" style="fill: none; stroke: #c0504d; stroke-width: 3; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
-    <path d="M 266.4 334.311273 
-L 339.098182 334.311273 
+    <path d="M 266.4 228.602182 
+L 339.098182 228.602182 
 " clip-path="url(#pe73cb4754c)" style="fill: none; stroke: #c0504d; stroke-width: 7; stroke-linecap: round"/>
    </g>
    <g id="patch_13">
-    <path d="M 178.420489 367.896368 
-Q 222.387581 353.274285 266.354674 338.652202 
+    <path d="M 179.806783 196.880941 
+Q 223.081892 211.493911 266.357 226.106881 
 " style="fill: none; stroke: #888888; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_1">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(62.4 379.126134)">one red handle under its</text>
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(62.4 391.128869)">own cover, glows in the dark</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(62.4 178.835225)">one red loop to pull, under its</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(62.4 190.83796)">own cover, glows in the dark</text>
    </g>
    <g id="patch_14">
-    <path d="M 193.680897 203.870829 
-Q 265.393257 211.494232 337.105617 219.117634 
+    <path d="M 193.680897 369.448006 
+Q 265.393257 363.09517 337.105617 356.742335 
 " style="fill: none; stroke: #888888; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_2">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(69.818182 193.671589)">rod: only pushes, so if it</text>
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(69.818182 205.674323)">breaks, nothing opens</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(69.818182 371.707952)">rod: only pushes, so if it</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(69.818182 383.710687)">breaks, nothing opens</text>
    </g>
    <g id="patch_15">
     <path d="M 140.548039 267.243238 

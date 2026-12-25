@@ -446,10 +446,10 @@ z
 " clip-path="url(#p0846e7ab97)" style="fill: none; stroke-dasharray: 5.92,2.56; stroke-dashoffset: 0; stroke: #224466; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_46">
-    <path d="M 913.08 380.232 
-L 968.52 380.232 
-L 968.52 361.752 
-L 913.08 361.752 
+    <path d="M 913.08 271.2 
+L 968.52 271.2 
+L 968.52 252.72 
+L 913.08 252.72 
 z
 " clip-path="url(#p0846e7ab97)" style="fill: url(#hb5e706f92a); stroke: #b3261e; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
@@ -489,18 +489,18 @@ L 1011.024 213.912
 " clip-path="url(#p0846e7ab97)" style="fill: none; stroke: #b3261e; stroke-width: 2.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_8">
-    <path d="M 918.624 370.992 
-L 1011.024 370.992 
+    <path d="M 918.624 261.96 
+L 1011.024 261.96 
 " clip-path="url(#p0846e7ab97)" style="fill: none; stroke: #b3261e; stroke-width: 5; stroke-linecap: square"/>
    </g>
    <g id="patch_47">
-    <path d="M 853.696484 254.945885 
-Q 882.570921 275.429143 911.445359 295.912401 
+    <path d="M 819.529558 291.743547 
+Q 843.133339 294.299962 866.737121 296.856377 
 " style="fill: none; stroke: #888888; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_14">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(743.064 236.38068)">red flap, glows in the dark. Down, it</text>
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(743.064 248.383414)">blocks the bar: lift it, then push</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(728.28 288.12468)">red flap, glows in the dark. Down, it</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(728.28 300.127414)">blocks the bar: lift it, then push</text>
    </g>
    <g id="patch_48">
     <path d="M 821.907915 354.236053 
@@ -512,14 +512,14 @@ Q 849.969514 339.9678 878.031113 325.699547
     <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(743.064 377.743414)">to each latch</text>
    </g>
    <g id="patch_49">
-    <path d="M 881.495616 385.562863 
-Q 900.020341 380.39425 918.545067 375.225637 
+    <path d="M 867.806701 245.596843 
+Q 893.183056 253.4813 918.559411 261.365757 
 " style="fill: none; stroke: #888888; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_16">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(728.28 396.699312)">red handle under its own cover:</text>
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(728.28 408.702047)">frees all three latches if</text>
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(728.28 420.704781)">something is jammed</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(728.28 215.595312)">red loop under its own cover:</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(728.28 227.598047)">frees all three latches if</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(728.28 239.600781)">something is jammed</text>
    </g>
    <g id="patch_50">
     <path d="M 653.399924 467.787919 
