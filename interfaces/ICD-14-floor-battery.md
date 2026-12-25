@@ -1,6 +1,6 @@
 # ICD-14: battery pack under the floor
 
-2026-12-25, second version. **DRAFT on paper. Nothing is drawn, bought, built or tested, and no fire test exists for such a pack.** The owner's words, passed on by the project lead (04:39 UTC): "Design the battery compartment similar to how an EV would be designed ... plant the battery in the floor down low to reduce center of gravity." It replaces the sheet for two outside wall units (commit 89427cc, kept as a record there).
+2026-12-25, second version. **DRAFT on paper. Nothing is drawn, bought, built or tested, and no fire test exists for such a pack.** The owner's words, passed on by the project lead (04:39 UTC): "Design the battery compartment similar to how an EV would be designed ... plant the battery in the floor down low to reduce center of gravity." **A finished product with the maker's dimensions, no pack of our own** (project lead, 04:49 UTC): two sealed modules, each in a tray of ours. It replaces the sheet for two outside wall units (commit 89427cc, kept as a record there).
 
 **Five threads, one set of sizes.** Pack = "Design EV-style floor battery pack" (lead, owns every size). Gas = "Vent floor battery gas away". Cells = "Stop fire spreading between battery cells". Road = "Protect floor battery on the road". This sheet = "Write how the house systems connect". **○ means: no figure yet, the owner named fills it in.** Nobody uses a size that is not in section 1.
 
@@ -76,7 +76,7 @@ From the pack thread, 04:47 UTC, first version: `sim/floor-pack/pack.yaml`, bran
 
 - **Aim:** cells at about 8 to 10 °C in winter, by insulation all round and a warmer of our own. Bare cases cost much power: by electrical's review (passed on by the project lead at 04:42 UTC, no page seen here) Denver would miss about 950 instead of 650 kWh a year, Minneapolis 2,120 instead of 1,540.
 - **The frost trap (N-50).** If a pack's own heater stops at 5 °C and charging is freed only at 6, a frozen pack never charges again. **The warmer's switch-off point lies above the lock's release point:** charging stops at 4 °C and comes back at 6 (electrical; SAF-02 asks 3 at least), so the warmer holds 8 to 10. The lock is never lowered to fit a heater.
-- **A lock on the case can free a frozen core.** In a pack of our own the sensors sit at the coldest cell, two of different kinds, and the wait after frost is set by a cold chamber test.
+- **A lock on the case can free a frozen core.** The modules are sealed, so our sensors sit on their cases, two of different kinds, and only a cold chamber test can set the wait after frost.
 - **Warmer:** thermostat, a hand-reset cut-out at 43 °C and a heat fuse in line (SAF-02), a lamp for "tripped". It must not need the frozen half's own charge. **Both halves share one frost, so with both flat and frozen only a shore lead, the truck or milder weather helps.** No feed from one half to the other without electrical's word: it would be a way past the locks.
 - **Heat:** no cell over 45 °C at 50 °C outdoors (SAF-02). Under the floor there is shade, but the road is hot, the insulation keeps the pack's own heat in, and the guard shuts out the wind. The old box needed a liquid loop. **A loop crosses the gas-tight floor nowhere; it goes round outside.** Coolant that leaks into a 48 V pack is a fire of its own: no joint inside the case.
 - **Too hot also opens the disconnect** (SAF-02), not only the charging: a second, higher heat contact opens that half's cut-off without software.
@@ -88,7 +88,7 @@ From the pack thread, 04:47 UTC, first version: `sim/floor-pack/pack.yaml`, bran
 
 | Signal | How | To | The house does | Lost | Owner |
 | --- | --- | --- | --- | --- | --- |
-| **First sign of a failing cell** | Gas sensor or pressure switch **inside each half's case,** two of different kinds, and heat contacts on the cells. They run on the alarm battery, or on one fused, isolated converter for each half ahead of the cut-off, marked "live after switch-off": gas can come after the switch-off | Alarms by wire, controls | "Battery, get out." **By wire, everything off that blows or can spark: all fans, both climate units, dehumidifier, hob, all electric heaters, both halves' pack warmers, charging, then inverters and that half's cut-off.** Alarms and exit lights stay on | Counts as alarm if the data or that half is lost too. Alone: loud, everybody up, nobody sleeps there until mended | Cells, pack; alarms: electrical |
+| **First sign of a failing cell** | Gas sensor or pressure switch **inside each half's tray,** two of different kinds, and heat contacts on the module's case. They see a failing cell only once the module lets something out; the module's own warning comes by data. They run on the alarm battery, or on one fused, isolated converter for each half ahead of the cut-off, marked "live after switch-off": gas can come after the switch-off | Alarms by wire, controls | "Battery, get out." **By wire, everything off that blows or can spark: all fans, both climate units, dehumidifier, hob, all electric heaters, both halves' pack warmers, charging, then inverters and that half's cut-off.** Alarms and exit lights stay on | Counts as alarm if the data or that half is lost too. Alone: loud, everybody up, nobody sleeps there until mended | Cells, pack; alarms: electrical |
 | **Battery gas in the house** | Detectors at the fresh-air inlet and low in the rooms above the pack | The same | "Gas, get out", the same things off | **Counts as gas** | Climate |
 | Relief opening or duct has opened | Contact or tear wire | The same | As the first sign | Counts as open: not ready to leave, message | Gas |
 | Frost lock, hot lock | Plain thermostats, two loops each; hot at 40 to 42 °C | Electrical | No charging | No charging | Pack, electrical |
@@ -98,7 +98,7 @@ From the pack thread, 04:47 UTC, first version: `sim/floor-pack/pack.yaml`, bran
 | Cells' voltages, current, temperatures | Data, isolated from the frame | Controls | Load steps, message | Charge counts as low | Controls |
 | Cut-off open or welded | Auxiliary contact | Electrical, controls | Lamp | Counts as welded | Electrical |
 
-**A pack of our own needs a battery guard of its own** (cell voltages, temperatures, current), and its failure must open the cut-off. Who chooses it is not said: pack thread, with electrical.
+**The module brings its own battery guard.** Whether it tells a fault by a plain contact is not known (N-53).
 
 ## 5. When something fails
 
@@ -114,7 +114,7 @@ From the pack thread, 04:47 UTC, first version: `sim/floor-pack/pack.yaml`, bran
 
 ## 6. What proves it
 
-None run. **A pack of our own has no maker's paper: every proof is ours.**
+None run. The maker's papers cover the module alone. **Tray, duct, fire floor and guard are ours, and so is every proof of them.**
 
 | Check | Passes if |
 | --- | --- |
@@ -127,11 +127,11 @@ None run. **A pack of our own has no maker's paper: every proof is ours.**
 | Half switched off at full solar and full load, 20 times | Voltage stays under the lowest rating on that half |
 | Earth, case to bar | 0.1 ohm or less, dry and wet |
 
-**These tests need a laboratory, money and a fire engineer. Only the owner decides that.** Until they are done nobody sleeps above or in front of a pack of our own.
+**These tests need a laboratory, money and a fire engineer. Only the owner decides that.** Until they are done nobody sleeps above or in front of it.
 
 ## Open, and who answers
 
-- **Pack:** all ○ of section 1; mounts; water or air; who builds it. A pack built by us has no listing, and the RV rules ask for listed batteries (`reports/gate-3/battery-rules.md`). **A finished flat pack from a maker with a fire test would settle more points than any drawing of ours.**
+- **Pack:** all ○ of section 1; mounts; water or air; does the module tell a fault by wire; is it listed, as the RV rules ask (`reports/gate-3/battery-rules.md`); do its papers allow towing, a tray without wind, and a duct on its valves.
 - **Gas:** inside of the case, duct, outlet, the gap under the floor.
 - **Cells:** does a second cell follow; litres, seconds, poison; minutes of warning.
 - **Road:** guard, side crash, jack, water.
