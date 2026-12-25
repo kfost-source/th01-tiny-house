@@ -195,7 +195,7 @@ gas_test_h,sensor,battery gas detector: hours since its last good self-check,CLM
 air_test_h,sensor,carbon dioxide alarm at the bed: hours since its last good self-check,CLM PNL,h,0..999,3600,counts as overdue: nobody sleeps here
 wet_siren,out,PNL,battery siren relay,yes/no,,1,"counts as yes: with the knob at Maintenance and water in a battery the siren sounds at night, and always when the panel is dead"
 frame_live_2,sensor,"second meter between the frame and the soil, on a rod of its own; frame_live is the first",PNL TRV,yes/no,,1,said on the panel; the other meter still watches
-wind and all SAF-50 lines: {line}_age_s,sensor,"seconds since the last pulse of that line: every contact and reading of SAF-50 is fed by pulses, so that a line that stands still shows",TRV PNL,s,0..1e6,1,not ready
+wind and all SAF-50 lines: {line}_age_s,sensor,"seconds since the last pulse of that line: every contact and reading of SAF-50 is fed by pulses, so that a line that stands still shows. The climate controller reads the pulse of the wind",TRV PNL CLM,s,0..1e6,1,not ready
 {place}_yes and {place}_no,sensor,"two-way contact on each travel place of the 6 straps, both sleeves of the front step arms, the rear guard bar and the packet with the rear steps. NOT DRAWN YET",TRV PNL,yes/no,,1,both the same: contact broken and not ready
 forecast_wind,entry,"wind that the forecast says for this hour, looked up or typed in",TRV PNL,m/s,0..90,,not ready
 forecast_wind_age_h,entry,its age,TRV PNL,h,,,not ready; also after 3 h

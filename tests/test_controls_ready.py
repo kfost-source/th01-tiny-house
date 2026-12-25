@@ -328,3 +328,24 @@ def test_a_driver_is_warned_of_smoke_although_the_panel_is_dead():
 
 def test_a_long_power_cut_is_no_proof_that_somebody_set_the_clock():
     m = {}; w = L.CONTROLLERS["PNL"](m); w.clock(66000.0); w.clock(0.0); w.clock(3000.0); w = L.CONTROLLERS["PNL"](m); w.clock(18000.0); assert m["hour_unknown"]; w.clock(18001.0); w.clock(60000.0); assert not m["hour_unknown"]
+
+
+# ---------------------------------------------------------------- silent failures that the full fault run found
+@pytest.mark.parametrize("f, d", [(f, d) for f in ({"cell_max_a": 0.0}, {"cell_max_a": ("times", .88)}) for d in ("a cell at 46 C, two at home, nobody presses anything", "a cell at 46 C in the sun", "a cell at 54 C, two asleep") if not (f["cell_max_a"] and "54" in d)])
+def test_a_battery_thermometer_that_lies_against_the_makers_contact_sends_everybody_out(f, d): r = R.one(("x", "x", f, d, True)); assert not r["broken_rule"], r
+
+
+def test_a_battery_signal_that_stands_still_is_said_aloud():
+    h = H.House(hour=12).run(60); h.faults = {"cell_max_a": "stuck"}; h.run(20); assert says(h, "battery A does not tell its hottest cell") and h.act["buzzer"]
+
+
+def test_a_wind_signal_that_stands_still_counts_as_a_broken_meter():
+    h = H.House(hour=23, t_out=15).run(60); h.faults = {"wind": "stuck"}; h.run(20); assert says(h, "wind sensor broken") and h.act["buzzer"]
+
+
+def test_a_climate_unit_that_stands_although_its_contact_says_well_wakes_people_in_the_cold():
+    for v in ("stuck", True): r = R.one(("ac_ok", "x", {"ac_ok": v}, "climate unit dies at night, -5 C, server asks for Away, they stay", True)); assert not r["broken_rule"], r
+
+
+def test_a_leaking_tank_beside_a_live_frame_sends_nobody_outside():
+    h = H.House(hour=12, t_out=15).run(60); h.frame_v = 230.0; h.faults = {"wet_tanks": True}; h.run(60); assert says(h, "THE DRINKING TANK", "stay inside") and not any("outside now" in a for a in words(h)) and not h.harm

@@ -92,6 +92,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("freezing and battery low", DANGER, "Get outside power within hours, or drain the water and leave.", COLD),
     ("NO FRESH AIR", DANGER, "Open a bed window wide. Rear and bath window stay shut while the diesel heater runs.", AIR),
     ("stale air", SOON, "Open a bed window wide. Rear and bath window stay shut while the diesel heater runs.", AIR),
+    ("leave it alone, the frame is live", DANGER, "Stay inside and leave the tank alone. Call the operator of the site about the live frame first.", WATER),
     ("THE DRINKING TANK MAY BE LEAKING", DANGER, "Drain it outside now. No valve can stop it.", WATER),
     ("salt in the drinking water", SOON, "Do not drink, cook or wash with it, boiling does not help. Use the sealed bottles. Have the water tested.", WATER),
     ("ultraviolet light and drinking pump are off because", SOON, "Drink from the sealed bottles. The lamp is not broken: it is off as long as the gas alarm stands.", WATER),

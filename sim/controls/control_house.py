@@ -40,7 +40,7 @@ def volts(soc):
 def sends_out(text):
     """Does this text send people out? Everything that speaks of leaving counts, except the phrases listed here, so that a new text is caught without anybody thinking of it. The program goes the other way and lists what counts."""
     if "stay inside" in text: return False
-    for x in ("LEAVE TODAY", "Leave nobody", "Everyone leaves if", "If a second one stops, everybody leaves"): text = text.replace(x, "")
+    for x in ("LEAVE TODAY", "Leave nobody", "Everyone leaves if", "If a second one stops, everybody leaves", "leave it alone"): text = text.replace(x, "")
     return bool(re.search(r"(?i)\bleav|\bget out\b|goes? outside|outside now", text))
 
 

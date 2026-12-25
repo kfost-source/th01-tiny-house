@@ -47,6 +47,7 @@ power:                   # state of charge at which each stage of shedding start
   cell_warn_c: 42        # hottest cell of a half: alarm. Battery thread, DEC-055, provisional
   cell_leave_today_c: 45 # leave today; the maker's own contact stops charging here, too
   cell_cool_c: 40        # "leave today" ends, and charging may start again, only below this. ASSUMED
+  cell_lie_s: 10         # the maker's 45 C contact is open and the thermometer says less than cell_cool_c for this long: nobody knows, everybody out. ASSUMED
   cell_out_c: 53         # everybody out: at about 55 the battery cuts itself off and takes fans and cooling with it
   maint_siren_h: [21, 8]    # knob at Maintenance and water in a battery: by day words and the buzzer, between these hours the siren as well. Decided by the coordinator, 2026-12-25
   normal_floor: 0.20     # the battery maker asks not to go lower in normal use: call for outside power
@@ -150,6 +151,7 @@ climate:
   screens_out_c: 22      # outside screens go down from here in the hot season, before the heat: they help only when already down
   screens_wind_m_s: 10   # and come in above this wind, or when the wind is not known. ASSUMED
   cooling_late_s: 200    # cooling asked for this long and the unit does not run, although it reports no fault: such units wait about 3 minutes between starts
+  heating_late_s: 600    # asked for heat and standing still for this long: counts as a climate unit that is out. ASSUMED
   leave_after_s: 1800    # everyone leaves if the cooling is not back by then. Our own choice, not a medical rule; never longer
   co2_alarm_own: 2000    # ppm, SAF-14, separate alarm with its own battery
   sensor_disagree_k: 3
