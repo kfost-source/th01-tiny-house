@@ -51,6 +51,17 @@ Read 2026-12-24 from the public repository `kfost-source/nutrient-dosing-machine
 
 **Place in the house (DEC-013):** curb side, 3,500 to 4,497 mm from the inside of the front wall, about 0.2 m behind the axle centre, on a 110 mm base over a wheel space, between two full-height walls. 726 mm free in front, open above. Taking it out needs a ramp or lift.
 
+**Two signals cut its power from outside, by relay, no software; the machine itself is not changed:**
+
+| Signal | What it does | Coming back |
+| --- | --- | --- |
+| Acid alarm (asked for by the garden, sensor and place still to be named by them) | 24 V feed off | By a person, once the acid is dealt with. The eye rinse keeps running (SAF-46) |
+| Refrigerant leak (electrical, [ICD-07](ICD-07-controls.md)) | 24 V feed off | By a person, once SAF-45 is met |
+
+**A cut in the middle of a batch has a price (M-05):** when somebody presses OK afterwards, the machine drains 16 to 23 L, at worst 33 L (simulated). If its drain or tray is what leaks, that runs into the spill. So before anybody restores power or presses OK: drain and tray looked at and dry, 33 L of room in the waste tank. **Acid sensor, its alarm and the eye rinse have a supply of their own,** because the machine's own leak sensor and fan are presumably dead after the cut. What keeps a charge inside the machine is a question for its documents.
+
+By its documents the valves then close and everything stops within 1 s, and it waits for a person before it starts again (SOURCED, simulated there). A cut in the middle of a delivery leaves an alarm to clear and an unknown part of the dose in the loop: **measure the loop before feeding again.** Nothing here is tested with the machine.
+
 ## Requests for that project (not sent)
 
 1. Fixed mounting points and a 3 g road shock case for the 162.5 kg machine, travelling empty.

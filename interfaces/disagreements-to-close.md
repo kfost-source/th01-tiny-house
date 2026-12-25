@@ -106,7 +106,7 @@ When the commit is in main the point can be closed, unless the last column names
 | --- | --- | --- |
 | **N-09, M-58** battery place | Fire: no place on the house is shown to let everybody out. Life off the grid needs a big battery | Waits for Kurt's choice. Until then heater and battery places are drawn as two versions, not one |
 | **N-37, M-31** cool sleeping place | SAF-21 asks 24 hours without the climate units. Climate reaches about 20, with the bed window shut for cooling and open for air | The rule says "leave" for hot nights without cooling; the wet pad only gives time to go. Climate and requirements |
-| **M-39** red switch | Electrical: it makes both halves dark. Air: the fans that clear a gas stop with it | Label and card: "Only for smoke or fire you see. Never for a smell, hissing or a gas alarm." Sleepers never depend on it. Electrical, layout |
+| **M-39** red switch | Electrical: it makes both halves dark. Air: the fans that clear a gas stop with it | Label and card: "Only for smoke or fire you see, or when somebody can't let go of a live part. Never for a smell, hissing or a gas alarm." Sleepers never depend on it. Electrical, layout |
 | **N-07** frame and shell | Each counts on the other for twist | One joint run with the repaired neck, frame alone first; until then neither counts the other. Trailer, shell |
 | **N-15** moving water | Drinking tank 0.7 m wide, limit 0.6 | The tank travels empty and READY blocks the drive with water in it. A forgotten half-full tank is run once by sway; walls (2.8 kg) only if it fails. Sway, plumbing |
 | **M-61** garden front | Interior has a frame of its own (cae3096), 2.5 to 2.7 kN on a floor bolt; that the inserts hold 3.0 is ASSUMED | Shell shows by a pull test that they hold 2.7 kN, factor included, or draws a plate |
@@ -116,7 +116,7 @@ When the commit is in main the point can be closed, unless the last column names
 | **N-33, M-44** garden screen | Heat wants it down, wind over 10 m/s wants it up | On a hot, windy day it stays up and the house counts as without shade: the heat alarm's times decide, nobody waits for the wind |
 | **N-40** alarm on the road | A fire in the house is not heard in the truck | One radio alarm in the cab for smoke and battery gas, with a lamp that shows the link lives; else a look at every stop. Controls, network |
 | **N-05** noise at the pillow | 30 dBA asked; exchanger 12 to 15 too loud without a silencer, pump and outdoor unit unknown | One sum of all night machines, by climate; garden gives its pump |
-| **M-43** loose panels in a storm | DEC-039 connects none, but eight stay on the weight list and no place outdoors is drawn | Leave them at home, or draw an outdoor place that holds the storm of SAF-17. Until then nobody sleeps with the stack in the aisle. Layout; whether they come along is Kurt's to say |
+| **M-43** loose panels in a storm | Kurt has decided that the eight loose panels come along. DEC-039 connects none on any ground for now, and no place outdoors is drawn | Draw a place, in the house on the road and outdoors at the stop, that holds the storm of SAF-17. Until then nobody sleeps with the stack in the aisle. Whether they may ever be connected on the ground is for the project to solve. Layout, electrical |
 
 **Closed already:** N-35.
 

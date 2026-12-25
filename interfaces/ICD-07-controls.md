@@ -56,7 +56,7 @@ From climate's review, 2026-12-25. **Prepared, but not switched on until the mak
 | Garden unit's own fan | Off when the garden unit leaks | It would blow the gas out of the garden |
 | Fresh-air fans 1 and 2 | On | Thin the gas |
 | Bed fan, doorway fan | Off | They would carry the gas to the bed and between garden and rooms |
-| Hob, electric heaters, water heater, diesel heater, both lamp banks | Off, by relays outside the gas area | Could light it |
+| Hob, electric heaters, water heater, diesel heater, both lamp banks, **dosing machine** (electrical cuts its 24 V feed from outside; the machine stays unchanged; restart only by the check in [ICD-01](ICD-01-dosing-machine.md)) | Off, by relays outside the gas area | Could light it |
 | Leak sensor and alarm | On | |
 
 **Order with other alarms** (provisional): smoke or battery gas wins, then every fan that moves room air stops; **the battery bay's own fan runs on battery gas** and is stopped only as its own row says. An unknown gas counts as battery gas for now. That also stops the fans that would thin out a real refrigerant leak: a question for the technician. After a leak nothing returns by itself, also not after a power cut: a person resets it once SAF-45 is met.
@@ -67,9 +67,9 @@ From climate's review, 2026-12-25. **Prepared, but not switched on until the mak
 - **Garden unit's fan when the room unit leaks:** climate has not said. If it may be off then too, one rule serves both leaks and the controls need not know which unit leaks.
 - **The room unit has no leak sensor** in any design; the only one planned hangs in the garden.
 - **Diesel heater:** it needs 240 s of run-on after a stop, from its own battery ([ICD-05](ICD-05-electrical-climate.md)). A relay that cuts its supply would stop that. The relay should give the normal stop signal; whether its flame may burn on for those minutes is a question for the maker.
-- **Not in climate's list:** dehumidifier (a compressor with its own refrigerant), garden fans, hood, shower fan, UV lamps, pumps, dosing machine, sockets. Lamps come from the earlier answer to M-02 and are kept here.
+- **Not in climate's list:** dehumidifier (a compressor with its own refrigerant), garden fans, hood, shower fan, UV lamps, pumps, sockets. Lamps come from the earlier answer to M-02 and are kept here.
 - **In frost** everything that heats is off. People need the warm vehicle of SAF-43, and the water parts must drain by themselves (SAF-22).
-- **The red switch stops the fans** too, so it is not for a leak (M-39).
+- **The red switch stops the fans** too, so it is not for a leak. Its label: "Only for smoke or fire you see, or when somebody can't let go of a live part. Never for a smell, hissing or a gas alarm." (M-39).
 
 ## The level unit
 
