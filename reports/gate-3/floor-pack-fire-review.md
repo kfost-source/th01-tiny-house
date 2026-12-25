@@ -18,7 +18,7 @@ What the fire engineer must see first. Times the mark for lasting harm (95 ppm f
 | **Expion360,** no outlet, one small cell | **Under the floor** | Bed windows under the mark; front door 1 to 2 times over it |
 | **Expion360,** the fire goes through one battery | **Under the floor** | **Nobody.** 49 to 110 g: bed windows 13 to 50 times over |
 
-**These lines count one cell for RoyPow and EPT. The spread study says: plan for a whole module of 16.** Then even a free pipe is not enough in every case. From the high mouth, one cell a minute: about 32 to 70 ppm on average at the openings, under the mark of 95; all 16 within 30 s: 1,000 to 2,300 ppm, over the 760 that endanger life in that time (CALCULATED, all on one ASSUMED factor).
+**These lines count one cell for RoyPow and EPT. The spread study says: plan for a whole module of 16.** Then even a free pipe is not enough in every case. From the high mouth, one cell a minute: about 31 to 70 ppm on average at the openings, under the mark of 95; all 16 within 30 s: 1,000 to 2,300 ppm, over the 760 that endanger life in that time (CALCULATED, all on one ASSUMED factor).
 
 **An open frame must really be open.** The gas of one cell overfills one floor bay (spread study). Stone guard, tire shield and frost jacket each want to close it; together they would build the closed box again. The guard is a grating and not a plate, and the shield stands on the frame, 20 to 30 mm off, with moving air behind it.
 
