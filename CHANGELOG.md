@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- What holds the roof panels (DEC-038, provisional): wind factor 1.7 instead of a guessed 1.4, 15 glass-fibre strips under each panel, glue and a net of wires (`reports/gate-2/roof-panel-mounts.md`, `sim/roof-mounts/`). SAF-08 stays not shown.
+- What holds the roof panels (DEC-043, provisional): wind factor 1.7 instead of a guessed 1.4, 15 glass-fibre strips under each panel, glue and a net of wires (`reports/gate-2/roof-panel-mounts.md`, `sim/roof-mounts/`). SAF-08 stays not shown.
 - Battery place: behind the wheels only with a fire barrier under the floor and 300 mm to the rear edge (`reports/gate-3/battery-place.md`). Kinds of bed door compared (`fire-options.md`). New hazard HZ-71, a live ground panel on wet grass.
 - List of 67 protections that can fail unnoticed, each with test, interval and end date (`safety/protections.md`, SAF-41). For 43 no part is chosen; examples and prices for the ten most dangerous (`safety/missing-parts.md`).
 - Every pull request now runs all tests in one go. `tests/test_names.py` catches two files with one name; two such pairs (`size.py`, `joints.py`) no longer collide.
