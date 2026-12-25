@@ -143,7 +143,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 * [Pull tester for inserts and glue]{Qty: 1, Cat: tool}
 
 1. **Days before: have the buried lines marked, and get the land owner's yes.** Without marks nothing goes into the ground.
-2. Before entry steps, hose and cables: post unplugged, roof solar off, ground panels unplugged, batteries and inverters off by the red switch, truck's 12 V plug out, lock or tag on the switch, wait a minute. The line never runs near solar wires or battery terminals: they stay live. Never in a thunderstorm. **Then measure direct and alternating voltage between frame and a metal stake at least 2 m from wheels, legs and anchors. Over 12 V: fit nothing, touch nothing, call the electrician.**
+2. Before entry steps, hose and cables: post unplugged, roof solar off, ground panels unplugged, batteries and inverters off by the red switch, truck's 12 V plug out, lock or tag on the switch, wait a minute. The line never runs near solar wires or battery terminals: they stay live. Never in a thunderstorm. **Then measure direct and alternating voltage between frame and a metal stake at least 2 m from wheels, legs and anchors. Over 12 V direct or 5 V alternating: fit nothing, touch nothing, call the electrician.**
 3. Set the six anchors at the places and angles the engineer draws, each with its listed side plate.
 4. **Pull each one with the test stand, never against the house:** one line round a block, from the anchor on the other side to a hoist under a tripod. **The scale shows only the upward part. Stop at 11.3 kN for the rear anchors, 11.5 middle, 11.8 front sun side, 12.7 front door side, never at 14.**
 5. Shield or long lever at the hoist, blankets over the line on both sides. Stand beside the wall on the side of the tripod towards the far anchor, never behind the anchor or over the block. A second person keeps the other side clear, nobody is in or under the house. Look at each shaft: a bent one is not used again.
@@ -168,13 +168,13 @@ Now the house is weighed, the axles get their place, and every protection is tri
 * [Outlet and ground-fault tester]{Qty: 1, Cat: tool}
 * [Carbon monoxide and carbon dioxide meters with a log]{Qty: 1, Cat: tool}
 
-1. In the order of `reports/gate-4/faster-anchors.md`, "The electricity". Dry day, daylight.
+1. In the order of `reports/gate-4/faster-anchors.md`, "The electricity". Dry day, daylight. The second person stays outside and sees that the door stays open. If the battery gas alarm has sounded, nobody goes in.
 2. Before it, see that the start after the red switch can be done without a hand on the house from the ground. **Today's drawing has the start button outside, so this step cannot be done yet.**
-3. Switch off again in the same order, step out only at 12 V or less, then take one strap off.
+3. Switch off again in the same order, step out only under both limits, then take one strap off.
 
 >i **Not solved on paper.** Until this step has passed nobody lives in the house on battery or shore power with straps on, and so nobody sleeps in it.
 
-**Hold point:** Voltage frame to stake with post, sun and battery on, one after the other. **Limit:** 12 V or less each time, both kinds; the 30 mA sensor trips on its test button. The electrician confirms or lowers the 12 V. (Source: HZ-59, SAF-17, reports/gate-4/faster-anchors.md)
+**Hold point:** Voltage frame to stake with post, sun and battery on, one after the other. **Limit:** 12 V direct or less and 5 V alternating or less, each time; the 30 mA sensor trips on its test button. Limits are electrical's judgement, still with its reviewer. (Source: HZ-59, SAF-17, reports/gate-4/faster-anchors.md)
 
 ## R5. Lights, tape, rear guard and labels {pagestep}
 
