@@ -7,7 +7,7 @@
 - The missing circuits are drawn, nine sheets. A small program tries every sheet: each wire broken, each contact stuck, each relay stuck, against 15 events in three states of the household. **No single one of these keeps a danger running,** except the hand switch for the garden lamps, where one stuck contact leaves half the lamps on.
 - **One whole sensor or switch that always says "well" is not caught** for refrigerant, wet floor, the truck plug's socket, and the main or red switch itself. Smoke, carbon monoxide, battery gas, wheels and frame watch have two devices each.
 - **That checks the plan on paper, not a house.** Not tried: two faults at once, shorts between wires, wrong wiring, timing, fire in the bay.
-- **72 hours without sun is not reachable where the house needs heat.** Aged battery, everything off that may go off: about 67 h with no heating at all, 24 h in a Minneapolis January.
+- **72 hours without sun is not reachable where the house needs heat.** Aged battery, everything off that may go off: about 63 h with no heating at all, 23 h in a Minneapolis January.
 - Weight of the power equipment: 156 kg, was 154. The old packs' cables are out, 121 relays and contactors are in.
 - The relays need more power than planned: 41 W off the grid instead of 12.
 
@@ -163,29 +163,29 @@ Checked against `gate2/interior-short` 3e8c066, by its numbers, not in CAD.
 
 | Average January day | Needs a day | New battery lasts | Aged battery lasts |
 | --- | --- | --- | --- |
-| Neither heating nor cooling | 5.4 kWh | 83 h | **67 h** |
-| Phoenix | 6.0 | 76 h | 61 h |
-| Atlanta | 7.3 | 62 h | 50 h |
-| Seattle | 7.6 | 59 h | 47 h |
-| Denver | 11.0 | 41 h | 33 h |
-| Minneapolis | 15.3 | 30 h | **24 h** |
+| Neither heating nor cooling | 5.7 kWh | 79 h | **63 h** |
+| Phoenix | 6.3 | 72 h | 58 h |
+| Atlanta | 7.6 | 60 h | 48 h |
+| Seattle | 7.9 | 57 h | 46 h |
+| Denver | 11.3 | 40 h | 32 h |
+| Minneapolis | 15.6 | 29 h | **23 h** |
 
-- **Stays on:** refrigerator, fresh air, gas fans, alarms, controls, one lamp, phones, router, water by hand for 2 h a day, one simple hot meal.
-- **The household switches off:** hot water, dish and server, garden lamps, dryer, garden climate unit, dosing machine, three quarters of the garden pumping. Normal life without a post needs 10.2 kWh a day before any heating.
-- **Not reachable, said plainly:** an aged battery misses 72 hours in every city's January, and by 5 hours even with no heating at all. Minneapolis would need about 72 kWh of battery. The two halves cannot help each other except by the changeover knob, so real life is worse. Hot summers were not counted; there cooling alone empties it.
+- **Stays on:** refrigerator, fresh air, gas fans, leak sensors, garden fan, alarms, controls, one lamp, phones, router, water by hand for 2 h a day, one simple hot meal.
+- **The household switches off:** hot water, dish and server, garden lamps, dryer, garden climate unit, dosing machine, three quarters of the garden pumping. Normal life without a post needs 10.6 kWh a day before any heating.
+- **Not reachable, said plainly:** an aged battery misses 72 hours in every city's January, and by 9 hours even with no heating at all. Minneapolis would need about 73 kWh of battery. The two halves cannot help each other except by the changeover knob, so real life is worse. Hot summers were not counted; there cooling alone empties it.
 - **Proposal for the requirement:** 72 hours only where no heating or cooling is needed and with a new battery. Otherwise the house says in the morning how many hours are left, and people plug in or leave.
 
 ## The charge marks and the 10 °C line, on 23.6 kWh
 
-Half A carries the room unit. Flat out with the few loads that stay: 1.29 kW. The inverters stop at 12%.
+Half A carries the room unit. Flat out with the few loads that stay: 1.30 kW. The inverters stop at 12%.
 
 | Mark | Aged half, hours to 12%, flat out | A tenth lost to cold as well | Finding |
 | --- | --- | --- | --- |
-| 80%, on a post in frost | 5.0 | 4.5 | Holds: people have 2 hours to leave |
+| 80%, on a post in frost | 4.9 | 4.4 | Holds: people have 2 hours to leave |
 | 50%, awake on the units | 2.8 | 2.5 | Holds |
 | **40%, on battery** | 2.0 | **1.8** | **Just misses the 2 hours if the unit runs flat out.** At 10 °C outside it needs far less, so the mark may stay for the nights that are allowed. **Never use it in frost** |
 
-*10 °C line:** not quite. The climate study asks 6.5 kWh above empty in the half with the room unit for lows of 10 to 15 °C. An aged half at 90% has 7.4 above the 12% stop, but **6.4 with a tenth lost to cold.** At 95% it has 7.1. **So on battery the bedtime mark must be 95%, not 90,** or the line goes up to 16 °C. A line at 7 °C needs 8 and fails either way.
+**10 °C line: it holds, and the bedtime mark stays at 90%.** The climate study's table for this battery asks 6.3 kWh above empty in the half with the room unit for lows of 10 to 15 °C (`nights-on-27-kwh.md`, `gate2/cold-nights`). It counts 110 W of small loads; ours are 160 W by night, so in the worst case, all of them on that half, it needs 7.1. A cold, aged half at 90% holds 7.3. **Only 0.2 kWh are left over**, and climate's 72% for cold and age is assumed. A line at 7 °C does not fit. *Corrected on 2026-12-25: an earlier version asked for 95%. It used the table for a larger battery and took the reserve off twice.*
 
 ## Open
 

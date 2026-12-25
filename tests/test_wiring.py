@@ -109,3 +109,8 @@ def test_three_days_by_hand():
     assert D.usable(.8) / 3 == pytest.approx(5.03, abs=.01); assert D.above(.4) == pytest.approx(2.64, abs=.01); assert D.hours(.8, D.base(1)) < 72; assert D.heat("Minneapolis") == pytest.approx(9.9, abs=.1)
     r = (ROOT / "reports/gate-3/wiring-plans.md").read_text(encoding="utf-8")
     for c in D.JANUARY_72H: d = D.base(1) + D.heat(c); assert re.search(rf"\| {c} \| {d:.1f} \| {D.hours(1, d):.0f} h \| \**{D.hours(.8, d):.0f} h", r), c
+
+
+def test_bedtime_mark_holds_at_ten_degrees():
+    """6.3 + (0.1605 - 0.110) x 14 / 0.92 = 7.07 kWh against 11.8 x (0.72 - 0.10) = 7.32."""
+    assert D.BED_NEED == pytest.approx(7.07, abs=.02) and D.bed_has(.9) == pytest.approx(7.32, abs=.02) and D.BED_NEED < D.bed_has(.9)
