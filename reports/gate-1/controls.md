@@ -314,66 +314,76 @@ Written from `sim/controls/matrix.csv`. Hours count from the start of the case; 
 
 ### Second round: READY, flash code, gas fans
 
-**A simulation only. The trays under the climate units are untested, so nothing here shows that they catch a leak: SAF-25 stays not met.**
+**Status: simulated. The gas test of the trays under the climate units comes next; until it passes, SAF-25 stays open.**
 
-**READY stays dark in danger (SAF-50).** The travel controller and the panel each look by themselves and keep their own memory; both must say yes, on top of the older departure list. Every line needs its own signal, and a line whose pulse stands still for 8 seconds counts as none.
+**READY stays dark in danger (SAF-50).** The travel controller and the panel each look by themselves and keep their own memory; both must say yes, on top of the older departure list. Every line needs its own signal, and a line whose pulse stands still for 8 seconds counts as missing. **Missing, broken, frozen and contradicting all count as bad.**
 
 | Line | Good only when |
 | --- | --- |
-| Wind | No gust over 10 m/s in 30 minutes **that the controller has really watched.** A stop on the road, a restart or a set clock begins the half hour anew |
-| Wind meter | It turned within a day, and does not read under half of the hour's forecast for 30 minutes |
-| Forecast | Highest gust of the whole trip, not older than 3 hours, 10 m/s or less, and not lower than the wind now |
-| Straps, steps | All ten places: six strap holders, both front sleeves, the rear guard bar, the step packet in the aisle; and no strap pulls |
+| Wind | At most 10 m/s for 30 minutes **that the controller has really watched.** A stop on the road, a restart, a set clock or a gap over 5 seconds begins the half hour anew |
+| Wind meter | It turned within a day, and reads at least half of the hour's forecast |
+| Forecast | Highest gust of the whole trip, at most 3 hours old, at most 10 m/s, at least as high as the wind now, on a line whose pulse is alive |
+| Straps, steps | All ten places full: six strap holders, both front sleeves, the rear guard bar, the step packet in the aisle; every strap slack |
 | Fire board | Healthy, own battery good, self-test within 24 hours |
-| Batteries | Hottest cell of each under 42 °C, not absurdly colder than its pack, and the maker's own 45 °C contact closed |
-| Alarms | None of any kind on the panel, both alarm boxes, the heat alarm and the tilt alarm quiet, both frame meters low |
-| Cleared by a person | After 45 °C in a cell, smoke, fire, gas, carbon monoxide, a battery fault or a live frame a **qualified person** names what is cleared, with a key. No reset button, no time and no restart does it |
+| Batteries | Hottest cell and both pack thermometers under 42 °C, in agreement within 2 K, and the maker's own 45 °C contact closed |
+| Alarms | All quiet: panel, each other controller asked directly, both alarm boxes, heat alarm, tilt alarm, both frame meters. Every smoke, refrigerant and carbon monoxide sensor alive. Carbon dioxide at most 2,000 ppm |
+| Cleared by a person | After 45 °C in a cell, smoke, fire, gas, carbon monoxide, water in a battery, a battery fault or a live frame a **qualified person** names what is cleared, with a key. Buttons, time and restarts leave the lamp dark |
 
-The panel names the reason. Front steps and arms in the truck are one more line that a person confirms. The question about the forecast has become a real entry with an age.
+**Both alarm boxes remember, too,** on their own batteries. So smoke or a hot cell during a complete power cut still keeps READY dark afterwards. The panel names the reason.
 
-**What this rule costs:** on a hot day (over 28 °C indoors) or a cold one (under 8 °C) the heat alarm keeps READY dark, although nobody is aboard. After every stop on the road the lamp needs 30 calm minutes. A burnt toast needs the qualified person. That is the rule's own wording; whether it is meant so is for the owner of SAF-50.
+**What this rule costs:** over 28 °C or under 8 °C indoors the heat alarm keeps READY dark, even in an empty house. After every stop on the road the lamp needs 30 calm minutes. Burnt toast needs the qualified person, and so does a monthly alarm test that reaches the boxes. That is the rule's own wording; its owner decides whether to keep it.
 
-**Flash code of a battery box** (`software/control/flash_code.py`). The box flashes a number for ten minutes and forgets it. The alarm board now counts the flashes, believes two equal groups in a row, writes the number down and shows it for as long as that half is off. Its contact lies in the START line: **only 5 and 8 let anybody start; unknown means no start;** the same half twice within a day stays off. How long the maker's flashes and pauses last is not known: measure it.
+**Flash code of a battery box** (`software/control/flash_code.py`). The box flashes a number for ten minutes and then forgets it. The alarm board counts the flashes, believes two equal groups in a row, writes the number down and shows it for as long as that half is off. Its two contacts lie in the START line.
+
+- **Only 5 and 8 allow a start. An unknown number means NO START.**
+- One try after a trip; with code 5 a second one. A second trip within a day: the half stays off for a professional.
+- A new number replaces the old one, also after the red switch. Once a number calls for a professional, that stands until the half runs again.
+- Looking at the lamp too slowly gives "unknown" instead of a wrong number.
+- **To measure on the real box:** how long flashes and pauses last (ASSUMED). A gap over 1 second inside a number would be misread.
+- The hour of waiting before anybody goes back in stands in words only; the contact closes as soon as a harmless number is read.
 
 **Gas fans under the climate units** (climate fa8c382). They run in every mode, on the road and in a refrigerant leak, and stop only for smoke, fire outside, carbon monoxide and battery or unknown gas.
 
-- **One without air for 30 s:** both units, hob, water heater, garden lamps, dosing machine, drinking pump and its ultraviolet lamp go off by relay. Nobody sleeps there. **In frost that is a house without heat.**
-- **A second one:** everybody out.
+- **One without air for 30 s:** both units, hob, water heater, garden lamps, dosing machine, drinking pump and its ultraviolet lamp go off by relay, until a person presses the reset while every fan blows. The seconds of a fan that comes and goes add up. **NOBODY SLEEPS THERE. IN FROST: DRAIN THE WATER AND LEAVE, the house has no heat then.**
+- **A second one: EVERYBODY OUT.**
+- The panel says both by itself when the climate controller is silent or lies.
 - **Garden lamps** go off at 30 °C by a heat switch and by the program, on again under 28.
-- **Neither climate unit may blow slowly.** No controller can choose its step; the program watches the air of both and switches a unit off below 100 L/s until a person presses the reset.
+- **Each climate unit must blow at its high step.** The step is set by hand; the program watches the air of both and switches a unit off below 100 L/s until a person presses the reset.
 
-**Parts that had nothing behind them, now two of each:** frame meters, battery gas detectors (both as on the wiring sheets), smoke sensors in the closed garden and air sensors at each wheel. The second garden smoke sensor is new and is on no parts list.
+**Texts agree now.** With a live frame, "stay inside" gives way to every text that sends people out, and "plug in" disappears. In strong wind no text asks for an open window.
 
-**The old test of the clock** (`test_controls_third_reading.py`) passes, but no longer proves much: with 23.6 instead of 30 kWh its house goes dark on the third day. The same test with outside power stands in `tests/test_controls_ready.py`.
+**Parts that now have a second one behind them:** frame meters, battery gas detectors (both as on the wiring sheets), smoke sensors in the closed garden, air sensors at each wheel, the contact in the START line. A live frame also has its own sounder. The second garden smoke sensor and the second START contact are new for the parts list.
 
-### Fault run: only a sample
+**The old test of the clock** (`test_controls_third_reading.py`) passes, but proves little today: with 23.6 instead of 30 kWh its house goes dark on the third day. The same test with outside power stands in `tests/test_controls_ready.py`.
 
-**The full run has not been done on version 3.** It is about 81,000 cases and takes about 2.5 hours on four cloud processors; it needs neither a personal computer nor GitHub. `matrix.csv`, `stories.csv`, `run.log` and `results.json` in `sim/controls/` still belong to version 1. Start it with `python sim/controls/control_faults.py --workers 4`; a stopped run goes on where it was.
+### Fault run
 
-**Sample:** 2,992 cases, a quarter of all broken controllers and parts against every demand, on the state of 2026-12-25 07:14 UTC, **before** the reader's findings and the rule about dead refrigerant sensors. 29 broke a rule (SIMULATED):
-
-- 24 end with rooms under 5 °C or a flat battery half in deep cold or in Phoenix. There is no second source of heat, so a failed climate unit, climate controller or power controller has nothing behind it. An alarm or message came each time.
-- **One was silent: a dead meter between frame and soil does not notice a live frame.** Nothing stands behind that meter.
-- A gas detector that is dead inside: no gas alarm. Found by the daily self-check, not by the fault.
-- A smoke sensor in the closed garden with a broken wire: a fire there does not shut the bed door by itself. The broken wire is told at once.
-- The relay between hob and climate units welded: mended since, the program now holds the room unit as well.
-- A lost battery half while the other one was already dead: dark, exit lights only.
+**The full run on this version is under way in the cloud.** Its results replace this paragraph.
 
 ### Read by somebody else
 
-A separate reader found 15 points and said no to that state. 13 are mended, each with a test. The three worst: the lit bed window could point at the fire when that side's sensor was known to be dead; after 22 h every reason not to sleep here vanished; "stay inside" and "leave now" stood on the panel together. **The corrections were not read again.** Two points belong to others:
+**First reader, 15 points:** 13 mended with a test each, two went to others. READY became SAF-50. The cold limits of the handbook's card 4 (-5 °C with both units, 2 °C with one) are milder than the program's (0 and 5); the stricter one should win.
 
-- **READY could light in strong wind, with straps still on, with a dead fire board or with a cell at 46 °C.** Became SAF-50, now in the program, see above.
-- **Cold limits differ:** the handbook's card 4 and the page "May we sleep here tonight?" allow a forecast of -5 °C with both units and 2 °C with one; the program asks for 0 and 5. The stricter one should win.
+**Second reader (a separate Claude, on `3850ab3b`), 24 points, verdict "no" for that state.** The reader also went through the 13 earlier corrections: nine held, two were mended halfway, two only in the cases that had a test. The worst of the new points:
 
-**Asked for, not in the program yet:**
+- Smoke, gas or a hot cell while both controllers were without power left no trace, and the reset button then lit READY.
+- One lying panel could light READY beside an alarm of another controller.
+- An old harmless flash code hid a new dangerous one; a set clock wiped out "twice within a day".
+- "Stay inside" still stood beside "leave now" with an almost empty battery.
+- **Some checks of the simulated house were too soft and hid these cases.** They are stricter now.
+
+Mended with a test each: 1 to 15, 17 to 22 and 24, and both halfway points. **These last corrections were read by their author only.** Open from that list: 16 (the hour of waiting is only a text) and 23 (a unit that stops its indoor fan while it defrosts would be switched off after a minute: ask the maker).
+
+**Asked for, still to be programmed:**
 
 - Two levels for refrigerant, 3% and 10%. The program does the 10% actions at the first signal, which is the stricter side, but it also stops fresh air: `refrigerant_fans` stays off until the gas table is agreed.
-- The garden fan of 30 L/s and its stop at a dead refrigerant sensor, the hood flap's contact, the light switch that opens the solar cut-offs at dusk. None of these exists in the simulated house.
+- The garden fan of 30 L/s and its stop at a dead refrigerant sensor, the hood flap's contact, the light switch that opens the solar cut-offs at dusk. The simulated house has to get them first.
 - A reset of its own for the live frame, and the plug pulled before it: a low reading may only mean that the relay has opened. The shared alarm button does it today.
-- Forecasts carry no age in the simulated house. An old one after the server's death would still count.
-- After an alarm the bed door opens by itself in the simulated house. A real one must be pushed back by a person.
+- An age for the forecast of the night. An old one after the server's death still counts there; for the trip the age is in.
+- A pulse on the wind line for the climate controller: a wind signal that freezes at "calm" hides a storm from it at night.
+- A bed door that a person has to push back after an alarm. In the simulated house it opens by itself.
 - Two alarm boxes that watch each other (climate).
+- A second watcher for a climate unit that blows too slowly while the climate controller is dead.
 - The cold thermostat -20 °C and "neither unit comes back in 5 minutes" as their own wake-ups; today the cold limits and the unit alarm cover both cases.
 - A daily word about the dosing can, and its check after 45 L of cleaning water.
 - The diesel heater's rules can go (DEC-058). They stay behind one switch, off, because other tests still use them.
