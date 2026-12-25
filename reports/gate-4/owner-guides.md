@@ -1,0 +1,108 @@
+# Behind the owner's guides
+
+> **Concept. Nothing here is measured, and no professional has read the guides.** Written 2026-12-25 for the **shorter gooseneck**, which the owner chose that day. `sim/owner-guides/guides.py`, `handbook/guides/`, `tests/test_handbook.py`.
+
+**Question:** what do quick start, parking guide, glass and shade schedule and end-of-life plan (brief 8.3, 4.13) have to say, and how much of it can be said today?
+**Answer:** all four exist as drafts. They can be read, not yet followed: the places of switches, the anchors, the leg pads, the ladders, the screens and the night shutters are not designed.
+
+## Where each figure comes from
+
+| Figure in the guides | Label | Source |
+| --- | --- | --- |
+| 55 mph; 35 mph on a wet road | owner's decision; **provisional** | DEC-030; coordinator, 2026-12-25, braking runs not reviewed |
+| 35 minutes until people may enter, 146 more before sleeping, 3.4 hours to pack | ASSUMED minutes, added up | `reports/gate-4/service-and-setup.md`, gooseneck. The 5 hours of daylight are those 3.0 plus 2 to spare (our choice). Sunset in mid-October about 18:20 to 19:00 (reviewer) |
+| Water for about 3 days | SIMULATED | Twin, VT-12: 184 usable litres at 64.5 a day, 2.8 days. Refilling every second day is our choice. Branch `gate5/digital-twin` |
+| On battery no sleeping under a forecast low of 10 °C. On shore power not under a forecast low of -15 °C with both climate units, -5 with the room unit alone, not in frost with the garden unit alone or none. Replaces the plain -20 °C, 2026-12-25 | CALCULATED by climate, **not reviewed, provisional** | through the coordinator; climate's report follows |
+| Ground panels only when dry | provisional | Coordinator, until electrical shows a fix for a broken earth wire at up to 116 V |
+| Leave at 22 m/s, anchors from 15 m/s | CALCULATED, provisional | SAF-17 |
+| Slope 3%, 6° between truck and house, 26 kN on one front leg | ASSUMED, CALCULATED, SIMULATED | SYS-002; `reports/gate-1/gooseneck.md`; `neck-frame.md` on `gate1/neck-frame`, 20 mm out of level |
+| 7.8 m behind the hitch | CALCULATED from ASSUMED sizes | `reports/gate-2/finalists.md` on `gate2/interior-short`, climate unit at the rear counted |
+| Row of ground panels 17 x 2 m | CALCULATED | 8 x 2.054 m = 16.4 m and gaps; 2 m of depth ASSUMED |
+| Garden window on the driver's side | from the plan | Door on the curb side, garden opposite. Left faces south when the nose points west |
+| 90% of the best winter sun within 30° | SOURCED | The brief, quoting [NREL](https://www.nrel.gov/docs/fy01osti/29236.pdf); not opened by us |
+| Up to 1.8 kWh a day for a wrong heading | SIMULATED | `sim/twin/headings.csv` on `gate5/digital-twin`: 1.2 to 1.8 for north, full crops, five cities. Ground panels stay south |
+| Screens down over 22 °C, in over 10 m/s, warm season 25 °C within 7 days | ASSUMED limits | `software/control/settings.yaml` on `gate1/controls` |
+| Outside the warm season: screens down by hand when rooms pass 25 °C | ASSUMED | Our advice. The control draft does nothing with the screens then |
+| Weights at the end of life | ASSUMED, added up | `masses six panels.csv` on `gate2/interior-short`; frame 1,570 kg by hand from the chassis work, 1,225 in that list. Rounded |
+| Alarms 10 years, extinguisher 12 | SOURCED there | `safety/protections.csv` on `gate3/protections` |
+
+## Screens, month by month
+
+`sim/owner-guides/screens.csv`: the control rule run over every hour of 2023 to 2025 in five cities. CALCULATED. Share of days on which the screens go down in daylight, %:
+
+| | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Seattle | 0 | 0 | 0 | 1 | 15 | 13 | 57 | 58 | 27 | 3 | 0 | 0 |
+| Minneapolis | 0 | 0 | 1 | 4 | 39 | 80 | 98 | 91 | 82 | 15 | 0 | 0 |
+| Denver | 0 | 0 | 0 | 4 | 30 | 78 | 99 | 99 | 87 | 35 | 0 | 0 |
+| Atlanta | 0 | 0 | 0 | 50 | 84 | 100 | 100 | 99 | 100 | 77 | 26 | 0 |
+| Phoenix | 5 | 32 | 47 | 91 | 99 | 100 | 100 | 100 | 100 | 99 | 70 | 53 |
+
+**Hand check:** Phoenix averages about 36 °C in July, so the screens should be down all day: 100% and 13.0 daylight hours. Seattle's warmest July hours average 23 °C, so about half the days: 57%.
+**Left out:** wind. The weather files have none, so days when the wind keeps the screens in are counted as screen days.
+
+## Glass schedule, shorter gooseneck
+
+Finished holes, from `interior/short/plan.py` on `gate2/interior-short`. ASSUMED sizes. An opening window loses 70 mm on each side.
+
+| Window | Side | Hole, mm | m² | Opens | Way out | Outside screen |
+| --- | --- | --- | --- | --- | --- | --- |
+| Garden | driver's | 1,850 x 1,500 | 2.78 | no | no | only when cooling is lost |
+| Bath, frosted | driver's | 660 x 1,160 | 0.77 | yes | yes | over 22 °C |
+| Bed | driver's | 950 x 800 | 0.76 | yes | yes | over 22 °C, opens with the window |
+| Bed | door side | 950 x 800 | 0.76 | yes | yes | the same |
+| Kitchen | door side | 586 x 860 | 0.50 | not settled | no | over 22 °C |
+| Rear | rear | 1,150 x 1,030 | 1.18 | yes | yes | the same |
+| Skylight | roof | about 1,650 x 1,210 | 2.0 | not settled | no | over 22 °C |
+| **All** | | | **8.75** | | | |
+
+- **Asked of the glass:** 0.9 W/m²K or less for the whole window, 0.50 or more of the sun's heat through on the sun side (brief 4.13). No product is chosen.
+- **Night shutters:** the brief asks for them, the weight list holds 32 kg, no drawing has them. By hand, 9 m² of glass at 0.9 W/m²K with a shutter of 0.6 m²K/W (ASSUMED) would lose 2.8 W/K less: 1.2 kWh of heat in a 14-hour night at 30 K. Behind them, as behind blinds, the glass gets colder and wetter; the joints study finds the skylight corner wet when air stands still.
+
+## Sun, trees and power
+
+`sun_heights.csv` is plain geometry: noon height is 90° less latitude, plus or minus 23.4°. The tree distance keeps the sun on ground level from 10 to 14 o'clock solar time on 21 December, for a row of trees running east to west. `shaded_place.csv`, winter (December to February), eight ground and six roof panels, kWh a day (CALCULATED):
+
+| | Open | Trees to 30° in the south | Roof panels alone, open |
+| --- | --- | --- | --- |
+| Seattle | 8.0 | 4.0 | 2.5 |
+| Minneapolis | 11.8 | 6.5 | 3.7 |
+| Denver | 18.4 | 11.4 | 5.9 |
+| Atlanta | 17.4 | 14.0 | 5.8 |
+| Phoenix | 22.8 | 18.7 | 7.4 |
+
+- **Winter need:** the house model uses about 19 kWh a day in a Minneapolis January with few crops (SIMULATED, old floor plan), more than the 11.8 it gets. Hence "shore power" in the guide.
+- **In wet or snowy winters the ground panels stay packed under today's rule,** and the last column is what is left. That makes the fix for the ground panels worth more than any choice of place.
+- **Tree losses are at least these:** the bright sky behind the trees is left in.
+- The sun files are averages over tens of kilometres. Fog and mountains of one valley are not in them.
+
+## End of life: what we looked up
+
+Read on 2026-12-25 through a page reader, some as stored copies. US only.
+
+- **Batteries:** never in household waste or recycling bins; for large ones ask the maker or the installer ([EPA](https://www.epa.gov/recycle/used-lithium-ion-batteries)). Damaged ones may not fly and need special packing ([EPA](https://www.epa.gov/hw/lithium-ion-battery-recycling-frequently-asked-questions)).
+- **Refrigerant:** knowingly letting it out is against the law, HFCs included ([EPA](https://www.epa.gov/ods-phaseout/homeowners-and-consumers-frequently-asked-questions)). A licence is needed for work that opens the circuit.
+- **Solar panels:** some count as hazardous waste and some do not, even of one model. EPA was still working on a simpler rule on 30 September 2026 ([EPA](https://www.epa.gov/hw/end-life-solar-panels-regulations-and-management)). Whether the frameless type in our parts list is accepted anywhere is **not known**.
+- **Glass fibre:** a pilot in Rhode Island turned 60 to 100 t of boats into feed for cement ([CompositesWorld](https://compositesworld.com/news/rhode-island-launches-fiberglass-recycling-initiative)). No outlet for glass fibre glued to foam was found. So about 1 t of the house has no good end.
+
+**What the design could still do:** bolt what need not be glued; mark each panel with its foam and glue; keep the battery packs and the climate units removable in one piece; put gas type and amount on each unit. Shell, electrical and climate decide.
+
+## Where the handbook and today's rules disagree
+
+**Later the same day:** the older pages were corrected, see [handbook for the shorter gooseneck](handbook-gooseneck.md). The list stays as the record of what was wrong. Points 3 and 5 are still open in part: no way to switch off wet panels, no anchor force.
+
+Not changed here, because those pages belong to another thread:
+
+1. Cards and routines still describe the longer house: a window over a sun bench, a battery under the front door.
+2. Card 4 and the winter page allow sleeping on shore power in any cold. The newer rule stops at -25 °C.
+3. The arrival page sets up ground panels without asking whether the ground is dry. **No page says how to switch them off once it is wet,** and card 8 and the departure page order just that. Electrical has to answer.
+4. "Before driving off" has no wet-road speed, and its hitch figures are the longer house's (1,167 kg at most; the present plan is 1,125, or 1,256 with belongings at the front wall).
+5. **No page says how and when to unhitch,** and none gives the force or the way of the anchor pull test.
+6. The arrival page puts the anchors before entering; the set-up study lets people enter first on a calm dry day. It needs three parts: before entering, before sleeping, next day.
+7. Every day: screens down at 22 °C "and sunny"; the control rule looks at the season, not the sun.
+
+The quick start names the ones that can hurt somebody, in a table at its top. That table goes once the pages are corrected.
+
+## Checked
+
+A separate reviewer followed the quick start as a first-time owner and recomputed the tables: 21 findings. **The verdict on the first version: a first-time owner cannot get through it.** Worst: the fire card shows another house, window practice before the house stands firm, ground panels left live on wet ground, no unhitching steps, no figure for the anchor test. What lies in our pages is corrected; what lies in older pages is flagged as above. **Even now the honest result for a first-time owner is "stop":** no hitch figures, no anchor figure. Sun heights, tree distances, all 60 screen months, the shaded place and the quoted sources agreed. The corrections were tested, not reviewed again. Not checked by the reviewer: the web links and the frame weight.

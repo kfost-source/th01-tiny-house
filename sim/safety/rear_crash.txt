@@ -1,0 +1,8 @@
+Rear crash and the battery box. HAND SUM, CALCULATED from ASSUMED and SOURCED inputs. Not a crash simulation, not a proof.
+Work to be taken by both vehicles, kJ: car at 30 km/h 56, car at 50 km/h 157, car at 80 km/h 402, pickup at 30 km/h 87, pickup at 50 km/h 241, pickup at 80 km/h 616, truck at 30 km/h 243, truck at 50 km/h 676, truck at 80 km/h 1730
+A guard that just takes its 20 kJ is used up at car 25 km/h, pickup 20 km/h, truck 12 km/h. Beyond that nothing is proven
+63 mm, force rising evenly to 350 kN at 125 mm: car 13 km/h, pickup 11 km/h, truck 6 km/h
+63 mm: room used up at car 27 km/h, pickup 21 km/h, truck 13 km/h with an even 350 kN; with half that force car 19, pickup 15, truck 9
+200 mm: room used up at car 47 km/h, pickup 38 km/h, truck 23 km/h with an even 350 kN; with half that force car 33, pickup 27, truck 16
+346 mm: room used up at car 62 km/h, pickup 50 km/h, truck 30 km/h with an even 350 kN; with half that force car 44, pickup 35, truck 21
+1.14 m: room used up at car 113 km/h, pickup 91 km/h, truck 54 km/h with an even 350 kN; with half that force car 80, pickup 64, truck 38

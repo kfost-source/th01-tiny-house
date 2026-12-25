@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """The interface sheets name real files and real mismatches, and the check can tell an open mismatch from a closed one. A corrected design must not fail here."""
 import importlib.util, re, sys
+import yaml
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -11,14 +12,14 @@ def own_name(name):
 
 
 C = own_name("check")
-SHEETS = sorted((ROOT / "interfaces").glob("ICD-0[2-9]*.md"))
+SHEETS = [s for s in sorted((ROOT / "interfaces").glob("ICD-*.md")) if s.name[:6] != "ICD-01"]
 FMEA = {l.split(",")[0] for l in (ROOT / "safety/fmea.csv").read_text(encoding="utf-8").splitlines()}
 LIST = (ROOT / "interfaces/mismatches.md").read_text(encoding="utf-8")
 
 
 def test_every_mark_in_a_sheet_is_in_the_list():
     listed = set(re.findall(r"^\| \*\*(M-\d\d)\*\*", LIST, re.M)); used = {m for s in SHEETS for m in re.findall(r"M-\d\d", s.read_text(encoding="utf-8"))}
-    assert len(SHEETS) == 6 and used <= listed and set(C.status(C.figures())) <= listed
+    assert len(SHEETS) == 10 and used <= listed and set(C.status(C.figures())) <= listed
 
 
 def test_links_in_the_index_exist():
@@ -34,14 +35,14 @@ def test_heater_by_hand():
 def test_a_corrected_heater_and_pump_close_their_mismatches(monkeypatch):
     monkeypatch.setitem(C.L["Water heater"], "run", 1440)
     for l in C.L.values():
-        if "pump" in l["n"].lower(): monkeypatch.setitem(l, "half", C.L["Essential: water shutoff valve"]["half"]); monkeypatch.setitem(l, "shed", 0)
+        if "pump" in l["n"].lower(): monkeypatch.setitem(l, "half", C.L[C.ROWS["valve"]]["half"]); monkeypatch.setitem(l, "shed", 0)
     s = C.status(C.figures()); assert not (s["M-09"] or s["M-06"] or s["M-07"])
 
 
 def test_the_register_and_the_list_and_the_test_plan_agree():
     reg = C.load("interfaces/mismatches.yaml"); listed = set(re.findall(r"^\| \*\*(M-\d\d)\*\*", LIST, re.M)); plan = (ROOT / "interfaces/test-plan.md").read_text(encoding="utf-8")
     tests = {t: row for row in plan.splitlines() for t in re.findall(r"^\| \*\*(IT-\d\d)\*\*", row)}
-    assert set(reg) == listed and sum(m["safety"] for m in reg.values()) == 34
+    assert set(reg) == listed and sum(m["safety"] for m in reg.values()) == 39
     for n, m in reg.items():
         assert m["status"] in ("open", "answered", "decided", "closed") and (m["status"] == "open") == (m["decision"] is None), n
         assert all(f in FMEA for f in m.get("fmea", [])), n
@@ -49,8 +50,8 @@ def test_the_register_and_the_list_and_the_test_plan_agree():
 
 
 def test_every_sheet_has_a_test():
-    plan = (ROOT / "interfaces/test-plan.md").read_text(encoding="utf-8")
-    for s in SHEETS: assert f"## {s.name[:6]}" in plan, s.name
+    plan = (ROOT / "interfaces/test-plan.md").read_text(encoding="utf-8"); more = (ROOT / "interfaces/test-plan-2.md").read_text(encoding="utf-8")
+    for s in SHEETS: assert f"## {s.name[:6]}" in plan or f"| {s.name[:6]}: " in more, s.name
 
 
 def test_closed_but_still_there_is_reported(monkeypatch):
@@ -83,4 +84,14 @@ def test_load_list_is_complete_or_says_so():
     F = own_name("first_tests")
     assert len({l["id"] for l in F.LOADS}) == len(F.LOADS)
     for l in F.LOADS: assert l["src"] and (l.get("gap") or None not in (l["run"], l["start"], l["h"], l["half"])), l["id"]
-    for d in {tuple(x) for v in F.VESSELS.values() for x in v["drops"]}: assert any(l[0] == d[0] and l[1] == d[1] and l[2]["gap"] for l in F.load("water/system.yaml")["links"] if len(l) > 2), d
+    for d in {tuple(x) for v in F.VESSELS.values() for x in v["drops"]}: assert any(l[0] == d[0] and l[1] == d[1] and (l[2].get("gap") or l[2].get("breaker")) for l in F.load("water/system.yaml")["links"] if len(l) > 2), d
+
+
+def test_status_of_the_46_disagreements_counts_right():
+    text = (ROOT / "interfaces/disagreements-status.md").read_text(encoding="utf-8")
+    groups = {name: re.findall(r"^\| N-(\d\d) ", part, re.M) for name, part in re.findall(r"\| \*\*(Closed|Decided|Open)[^*]*\*\* \| \| \|\n(.*?)(?=\| \| \*\*|\n\n)", text, re.S)}
+    assert {k: len(v) for k, v in groups.items()} == {"Closed": 2, "Decided": 18, "Open": 26}
+    assert sorted(int(n) for v in groups.values() for n in v) == list(range(1, 47))
+    reg = yaml.safe_load((ROOT / "interfaces/mismatches.yaml").read_text(encoding="utf-8"))
+    still = {k for k, m in reg.items() if m["status"] == "open"}
+    assert still == set(re.findall(r"M-\d\d", text.split("## The older list")[1])) and f"{len(reg)} points: {len(still)} open" in text

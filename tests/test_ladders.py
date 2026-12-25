@@ -1,0 +1,59 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Escape ladders: limits, statics a second way, and the report quotes the script."""
+import csv, importlib.util, math
+from pathlib import Path
+import pytest
+ROOT = Path(__file__).resolve().parents[1]
+_s = importlib.util.spec_from_file_location("ladders", ROOT / "sim/ladders/ladders.py"); L = importlib.util.module_from_spec(_s); _s.loader.exec_module(L)
+TEXT = (ROOT / "reports/gate-2/escape-ladder-design.md").read_text(encoding="utf-8"); k = lambda n: f"{n / 1000:.1f}"
+
+
+def test_stored_results_are_fresh():
+    with open(ROOT / "sim/ladders/results.csv", encoding="utf-8") as f: assert [tuple(r.values()) for r in csv.DictReader(f)] == [tuple(map(str, r)) for r in L.rows()]
+    assert (ROOT / "sim/ladders/ladder.svg").read_text(encoding="utf-8") == L.svg()
+
+
+@pytest.mark.parametrize("way", L.WAY)
+def test_stands_and_stays_below_the_sill(way):
+    w = L.WAY[way]; a, d = L.lean(way); assert L.ANGLE[0] <= a <= L.ANGLE[1] and math.hypot(d, w["sill"] - w["below"]) == pytest.approx(w["length"] - L.TOP, abs=0.01)
+    assert w["below"] - L.TOP * math.sin(math.radians(a)) > 0.05 and w["below"] < w["sill"] - w["wall_end"]      # window clears the rails; the plate is on the wall
+
+
+def test_lever_by_statics():
+    """Foot on ice: moments about the pivot give the foot's push, and the moment in the ladder just below the person's rung is that push times the way back to the foot."""
+    a = math.radians(60); free = L.WAY["bed"]["length"] - L.TOP; best = 0
+    for n in range(1, 200):
+        t = n * free / 200; foot = (t * math.cos(a) + L.OUT) / (free * math.cos(a)); best = max(best, foot * math.cos(a) * (free - t))
+    assert best == pytest.approx(L.lever("bed", 60), rel=0.01)
+
+
+def test_foot_and_pivot_balance():
+    up, foot = L.lowest_rung("bed"); assert foot - L.PERSON * L.G * L.HARD == pytest.approx(up / L.WORSE, abs=3)
+
+
+def test_factors():
+    p = L.pivots("bed"); assert p["insert_factor"] >= 1.5 and p["tongue_factor"] >= 1.5 and L.post_factor() >= 1.5 and L.RAIL["limit"] / L.plate_mpa() >= 1.5
+    for w in L.WAY: b = L.bend(w, L.ANGLE[0]); assert b["rail_factor"] >= 1.5 and b["all_on_one_rail_factor"] >= 1 and b["share_of_label_same_use"] <= 1
+    assert L.FOOT[1] > 0.483 and max(L.lowest_rung(w, L.ANGLE[1])[0] for w in L.WAY) + L.shove() < 3500      # plate wider than the ladder; what each hold against lifting must carry
+
+
+def test_bath_by_moments():
+    b = L.BATH; r = L.bath(); assert (r["leg_pushes_n"] * b["legs"]) / L.WORSE == pytest.approx(L.PERSON * L.G * L.HARD * (L.OUT + b["off"]), rel=0.01)
+    assert r["insert_factor"] >= 1.5 and b["below"] + b["legs"] < b["sill"] - b["wall_end"] and b["below"] - L.TOP > 0.05
+
+
+def test_seconds_by_hand():
+    down = 2.386 / 0.3; head = 20 + 2.4 + 3 + 10 + 10
+    assert L.seconds() == pytest.approx((head, head + down)) and L.seconds(jammed=True) == pytest.approx((head + down + 10, head + 2 * down + 10))      # the one who crosses over has to wait anyway
+    assert L.seconds(helped=True) == pytest.approx((head + 20 + 2 * down + 10, head + 20 + 3 * down + 10))
+    assert L.seconds(jammed=True, together=True)[1] > 60 and L.seconds(helped=True, together=True, quick=True)[1] > 60      # not met, as the report says
+
+
+def test_report_quotes_the_script():
+    p = L.pivots("bed"); B = L.bend("bed", 60.0); bed = L.WAY["bed"]["kg"] + sum(L.KG.values()); h = L.hanging(); lo, hi = L.ground_range("bed"); b = L.bath()
+    for x in (f"{k(p['down_n'])} kN down, {k(p['out_or_in_n'])} kN out or in", f"{k(p['pull_per_bolt_n'])} kN pull and {k(p['shear_per_bolt_n'])} kN shear", f"{p['insert_factor']:.1f} times, if", f"{B['rail_mpa']} MPa | {B['rail_factor']} times", f"ours uses {B['share_of_label_same_use']:.0%}", f"it would be {B['share_of_label_bench']:.1f} times",
+              f"**{-lo:.2f} / {hi:.2f} m**", f"| {L.lean('bed')[0]:.0f}° |", f"| {L.lean('bed')[1] + L.OFF:.2f} m |", f"**{2 * bed + b['kg']:.1f} kg in the truck;**", f"with {k(h[0])} kN m; on pivots {k(h[1])}.", f"in by {L.sinks('bed', 0.05)} m if it sinks 50 mm, by {L.sinks('bed', 0.10)} at 100",
+              f"{k(L.lowest_rung('bed', L.ANGLE[1])[0] + L.shove())} kN together", f"{k(b['down_n'])} kN down, {k(b['out_n'])} out", f"| {b['insert_factor']:.1f} times, rows", " | ".join(f"{x}{' m' if i == 0 else ''}" for i, x in enumerate(L.drop(L.WAY["bed"]["sill"]).values()))): assert x in TEXT, x
+    for c in L.CASES.values():
+        a, q = L.seconds(**c), L.seconds(quick=True, **c); assert f"| {a[0]:.0f} | **{a[1]:.0f}** | {q[1]:.0f} |" in TEXT, c
+    assert f"{L.share()}% of random mixes" in TEXT and f"only {L.share('slow_climb')}%" in TEXT and f"held {L.post_factor()} times" in TEXT and f"lowest rung {b['lowest_rung_m']:.2f} m above" in TEXT and f"{3 * sum(L.WALL_KG.values()):.1f} kg in the house" in TEXT

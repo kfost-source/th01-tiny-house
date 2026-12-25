@@ -1,0 +1,21 @@
+plan,site,option,machine,dry_kwh_day,total_kwh_day,garden_rh_mean,garden_over_80_pct,winter_garden_over_80_pct,room_over_60_pct,plants_stopped_l,hours_at_full_pct,garden_low_c
+full,Denver,B,"ducted, 25 kg",3.65,26.12,0.65,0.02,0.08,0.09,6.67,0.02,18.41
+full,Denver,B,"household, 18.6 kg",3.96,26.52,0.65,0.02,0.08,0.08,7.81,0.04,18.41
+full,Minneapolis,B,"ducted, 25 kg",4.87,29.18,0.66,0.02,0.06,0.89,8.89,0.04,18.36
+full,Minneapolis,B,"household, 18.6 kg",5.28,29.7,0.66,0.05,0.18,0.92,9.81,0.26,18.36
+full,Seattle,B,"ducted, 25 kg",5.42,27.36,0.67,0.04,0.17,0.3,4.93,0.05,18.44
+full,Seattle,B,"household, 18.6 kg",5.88,27.94,0.67,0.06,0.25,0.46,6.88,0.19,18.44
+full,Phoenix,B,"ducted, 25 kg",3.58,31.52,0.64,0.02,0.08,0.03,7.13,0.02,18.55
+full,Phoenix,B,"household, 18.6 kg",3.89,31.95,0.64,0.02,0.08,0.03,8.27,0.02,18.55
+full,Atlanta,B,"ducted, 25 kg",4.93,30.49,0.67,0.02,0.06,1.59,9.22,0.02,18.43
+full,Atlanta,B,"household, 18.6 kg",5.35,31.05,0.67,0.02,0.06,1.71,10.14,0.12,18.43
+winter,Denver,B,"ducted, 25 kg",0.21,11.54,0.54,0.0,0.0,0.0,0.0,0.0,18.42
+winter,Denver,B,"household, 18.6 kg",0.23,11.56,0.54,0.0,0.0,0.0,0.0,0.0,18.42
+winter,Minneapolis,B,"ducted, 25 kg",0.57,13.23,0.59,0.0,0.0,0.22,0.0,0.0,18.4
+winter,Minneapolis,B,"household, 18.6 kg",0.61,13.28,0.59,0.0,0.0,0.21,0.0,0.0,18.4
+winter,Seattle,B,"ducted, 25 kg",0.92,10.6,0.61,0.0,0.0,0.21,0.0,0.0,18.47
+winter,Seattle,B,"household, 18.6 kg",1.0,10.67,0.61,0.0,0.0,0.18,0.0,0.0,18.47
+winter,Phoenix,B,"ducted, 25 kg",0.09,13.62,0.52,0.0,0.0,0.0,0.0,0.0,18.91
+winter,Phoenix,B,"household, 18.6 kg",0.1,13.63,0.52,0.0,0.0,0.0,0.0,0.0,18.91
+winter,Atlanta,B,"ducted, 25 kg",0.75,12.65,0.59,0.0,0.0,0.68,0.0,0.0,18.48
+winter,Atlanta,B,"household, 18.6 kg",0.81,12.72,0.59,0.0,0.0,0.65,0.0,0.0,18.48

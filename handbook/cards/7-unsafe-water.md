@@ -12,7 +12,7 @@
 
 1. Do not drink, cook, brush teeth, or wash food or babies with it. <!-- NO RULE -->
 2. Shut the hand valve at the tank. <!-- water -->
-3. Drink from the sealed bottles: 12 litres (3 gallons), two days for two people. No clean water by then: buy more or leave.† <!-- SAF-43, M-42 -->
+3. Drink the sealed water: 12 litres (3 gallons), two days for two people. No clean water by then: buy more or leave.† <!-- SAF-43, M-42 -->
 4. Do not use the one-litre button either.† <!-- M-42 -->
 5. **Warm tank:** empty it and fill it fresh before use. <!-- SAF-12 -->
 6. **Salt:** plant food may have got in. **Boiling does not help.** Call a water specialist and have the water tested.† <!-- SAF-11, M-42, NO RULE -->

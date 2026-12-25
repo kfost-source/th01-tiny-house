@@ -3,6 +3,21 @@
 **The question (SYS-014):** the brief asks for 800 g of fresh food a day. The garden plan (DEC-021) gives about 630. Lower the target, add some weight, or pay for all of it?
 **Recommendation: option 1. Keep the plan and set the limit to 450 g/day from March to October in every city, moves included, and 300 over the winter.** Raise it after the grow trial. The house has little or no spare weight, and electricity limits the garden first. If you both like mushrooms, option 1b is the cheapest food there is.
 
+**This page is overtaken where it counts the ground panels.** The basis since 2026-12-25 is six panels fixed on the roof and no loose ones, because those may not be connected outdoors until a way without danger is shown. **The choices for the owner are now in [food-choices.md](food-choices.md).** The tables below count eight ground panels as out every day; they still show what weight, shelves and batches of mushrooms bring.
+
+How the place of the panels changes the plan (two batches of mushrooms, never moved, lamps in winter mode on outside power; `garden/solar_places.py`, CALCULATED, checked by someone other than the author):
+
+| Panels besides six on the roof | Denver | Minneapolis | Seattle | Phoenix | Atlanta | Average |
+| --- | --- | --- | --- | --- | --- | --- |
+| Eight on the ground, every day | 694 | 566 | 548 | 739 | 598 | **629** |
+| Eight on the ground, only when it is dry | 670 | 414 | 409 | 733 | 408 | **527** |
+| None | 408 | 408 | 408 | 408 | 408 | **408** |
+| Sliding tray of six on the house, always out / in for a quarter of the sun | 626 / 594 | 514 / 474 | 519 / 493 | 666 / 595 | 515 / 461 | **568 / 523** |
+
+The tray was dropped: wind and outings would keep it in for 25 to 45% of the sun, and it weighs 27 to 60 kg. The skylight's share of the crop light comes from another floor layout.
+
+**Moves:** the plants keep their water on the road (owner's decision, 2026-12-25). The figures never counted a loss for them. What four moves cost is the mushrooms, whose straw travels dry; wet it would weigh about 16 kg more per batch.
+
 New here: the screens now hang **outside** the glass and the garden window stays open, so the plants get more sun than with the first inside shades. That is worth about 10 g a day. All food figures are for a house that never moves / one that moves four times a year. **Each move now costs 6.4 weeks of mushrooms, not 4:** the first harvest on straw takes about 40 days.
 
 | | 1. Keep the plan, lower the target | 1b. Plus a third batch of mushrooms | 2. Best for about 50 kg without new shelves | 3. What 800 really takes |

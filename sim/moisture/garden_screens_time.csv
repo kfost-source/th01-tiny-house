@@ -1,0 +1,28 @@
+site,rule,shortest_h_to_32C,at_hour,at_month,outdoors_then,one_in_100_h,under_1h_pct,under_1h_hours_a_year
+Phoenix,all glass above 22 C,1.0,10,10,21.95,1.58,0.0,0.0
+Phoenix,all glass above 25 C,0.92,11,4,23.96,1.17,0.08,2.33
+Phoenix,all glass above 28 C,0.83,10,10,27.79,1.0,0.8,22.33
+Phoenix,all glass above 30 C,0.75,11,10,29.73,0.92,2.25,62.67
+Phoenix,"above 22 C, garden window above 28 C",1.0,10,10,21.95,1.58,0.0,0.0
+Phoenix,"above 22 C, garden window above 30 C",1.0,10,10,21.95,1.58,0.0,0.0
+Phoenix,"above 22 C, garden window with open fabric",1.0,10,10,21.95,1.58,0.0,0.0
+Phoenix,"above 22 C, garden window always open",1.0,10,10,21.95,1.42,0.0,0.0
+Phoenix,"above 22 C, garden window and skylight always open",0.83,13,4,37.57,0.92,4.06,113.0
+Atlanta,all glass above 22 C,0.75,12,4,22.31,1.33,0.02,0.67
+Atlanta,all glass above 25 C,0.67,11,4,23.87,1.17,0.06,1.67
+Atlanta,all glass above 28 C,0.67,11,4,23.87,1.0,0.31,8.67
+Atlanta,all glass above 30 C,0.67,11,4,23.87,1.0,0.79,22.0
+Atlanta,"above 22 C, garden window above 28 C",0.75,12,4,22.31,1.33,0.02,0.67
+Atlanta,"above 22 C, garden window above 30 C",0.75,12,4,22.31,1.33,0.02,0.67
+Atlanta,"above 22 C, garden window with open fabric",0.75,12,4,22.31,1.33,0.02,0.67
+Atlanta,"above 22 C, garden window always open",0.75,12,4,22.31,1.33,0.02,0.67
+Atlanta,"above 22 C, garden window and skylight always open",0.75,12,4,22.31,1.25,0.02,0.67
+Denver,all glass above 22 C,0.92,10,4,24.12,1.17,0.06,1.67
+Denver,all glass above 25 C,0.83,11,10,22.86,1.0,0.26,7.33
+Denver,all glass above 28 C,0.83,10,9,26.77,0.92,1.37,38.0
+Denver,all glass above 30 C,0.67,9,7,29.21,0.92,3.04,84.67
+Denver,"above 22 C, garden window above 28 C",0.92,10,4,24.12,1.17,0.06,1.67
+Denver,"above 22 C, garden window above 30 C",0.92,10,4,24.12,1.17,0.06,1.67
+Denver,"above 22 C, garden window with open fabric",0.92,10,4,24.12,1.17,0.06,1.67
+Denver,"above 22 C, garden window always open",0.92,10,4,24.12,1.17,0.06,1.67
+Denver,"above 22 C, garden window and skylight always open",0.92,10,4,24.12,1.17,0.06,1.67
