@@ -30,5 +30,5 @@ def test_page_shows_the_numbers():
     t = (ROOT / "reports/gate-2/light-board.md").read_text(encoding="utf-8")
     for v in S["ways"].values():
         for k in ("all_in", "ten_blocks", "less_furniture"): assert str(v[k]) in t, (k, v[k])
-    k = S["joints"]["kitchen"]
-    for x in (f"{S['hinges']['clothes cupboard']['two']} N", f"{S['hinges']['clothes cupboard']['three']} N", f"{k['floor_rivet']} N", f"{k['rail_rivet']} N", f"{k['rail_joint']:,} N", f"{k['floor_joint']:,} N", f"{S['joints']['cleaning, mushrooms']['bolt_pull']} N", f"{S['to_count']:.0f} kg"): assert x in t, x
+    k = S["joints"]["hob cupboard"]
+    for x in (f"{S['hinges']['clothes cupboard']['two']} N", f"{S['hinges']['clothes cupboard']['three']} N", f"{k['floor_rivet']} N", f"{k['rail_rivet']} N", f"{k['rail_joint']:,} N", f"{k['floor_joint']:,} N", f"{k['bolt_pull']:,} N", f"{S['to_count']:.0f} kg"): assert x in t, x

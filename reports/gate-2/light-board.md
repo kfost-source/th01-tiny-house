@@ -6,8 +6,8 @@
 
 - **The board exists, made to order, from more than one maker.** Three name 0.5 mm skins. **None prints the smallest order, the price or the wait.** Only a question to them settles that, and it needs the owner's yes.
 - **Weight to count: 4.3 kg/m² bare, 5.95 all in on cupboards, 5.2 on inner walls. Ten blocks: 115 kg with less furniture,** third hinges and thicker bath and stair walls, against 118.5 in the plan. Do not book the 3 kg. Without less furniture they are 134 kg, 16 over.
-- **If no maker takes a small order: a frame of half-inch aluminium tube with thin painted sheet.** All of it is stock. 110 kg on paper, 126 with three-quarter-inch tube. It is more work, about 80 hours against 30, looks more like a boat than like furniture, and **its strength is not checked yet.**
-- **The first drawing's joints did not all hold; with four changes they do on paper:** three hinges on every door, eight rivets a corner, five at each end of a wall rail, wall bolts right through the rail. Not tested.
+- **If no maker takes a small order: cupboards of half-inch aluminium tube with thin painted sheet, inner walls of stock honeycomb.** All of it is stock. Counted part by part it is **124 kg, 6 over the plan,** not the 110 of the rough sum below. So it is the way back, not the main way. See `tube-frame.md`.
+- **The first drawing's joints did not all hold; with four changes they do on paper:** three hinges on every door, eight rivets a corner, seven at each end of a wall rail, wall bolts right through the rail, in pairs near its ends. Not tested.
 
 ## Who makes it
 
@@ -36,7 +36,7 @@
 
 - **Gluing ourselves is not worth it.** [Two sheets](https://www.aircraftspruce.com/catalog/mepages/3003_alsheet.php) cost as much as a finished board, and [Hexcel](https://hexcel.com/wp-content/uploads/2026/01/Adhesive_Bonding_Technology.pdf) asks for etched or anodized skins, which a home workshop should not do. A bad glue line cannot be seen.
 - **Slats and fewer backs:** the cupboards have no backs already. Slats may replace shelves, but not where clothes must stay closed in or near the pan. Few kilos, not counted.
-- **The tube frame** uses [white 0.76 mm trailer sheet](https://centrevilletrailer.com/product-category/enclosed-trailer/aluminum-sheets/), $134 each for four, and [tube at about $5.60 a meter](https://www.speedymetals.com/p-4675-34-sq-wall-sq-tube-6063-t52-aluminum.aspx). Walls get sheet on both sides. Its weight is less sure than the honeycomb's: **draw one cupboard this way and check its strength before counting on 110.** Thin sheet drums, so 0.2 kg/m² of damping is in the sum.
+- **The tube frame** uses [white 0.76 mm trailer sheet](https://centrevilletrailer.com/product-category/enclosed-trailer/aluminum-sheets/), $134 each for four, and [tube at about $5.60 a meter](https://www.speedymetals.com/p-4675-34-sq-wall-sq-tube-6063-t52-aluminum.aspx). Walls get sheet on both sides. **The 109.5 is a rough sum; the count in `tube-frame.md` gives 124** with walls that hold a falling person. Thin sheet drums, so 0.2 kg/m² of damping is in the sum.
 
 ## Joints on the road
 
@@ -44,18 +44,18 @@ Loads: 0.8 g along the house, 3 g up and down, 0.5 g across, together, times 1.5
 
 | Joint | Worst load, factor inside | Holds | Reserve |
 | --- | --- | --- | --- |
-| Floor of a cupboard on its end, glue alone | 1,603 N, sink cupboard | 14,000 N at 1 MPa in shear (ASSUMED low; peel not counted) | large |
-| **The same, rivets alone,** 8 a corner, one missing | 229 N a rivet | 400 N (ASSUMED) | 1.7 |
-| End of the upper wall rail, 90 mm, glue alone | 1,236 N | 2,250 N | 1.8 |
-| **The same, rivets alone,** 5, one missing | 309 N a rivet | 400 N | **1.3** |
+| Floor of a cupboard on its end, glue alone | 1,756 N, hob cupboard | 14,000 N at 1 MPa in shear (ASSUMED low; peel not counted) | large |
+| **The same, rivets alone,** 8 a corner, one missing | 251 N a rivet | 400 N (ASSUMED) | 1.6 |
+| End of the upper wall rail, 90 mm, glue alone | 1,577 N | 2,250 N | 1.4 |
+| **The same, rivets alone,** 7, one missing | 263 N a rivet | 400 N | **1.5** |
 | Hinge screw in a glued-in nut, one hinge open, **two hinges on the clothes cupboard** | 735 N | 637 N in 15 mm, 532 in 12.7 mm (CALCULATED low) | **0.9 and 0.7: fails** |
 | The same door with **three hinges** | 70 N | the same | over 7 |
-| Wall bolt, one open | 951 N pull, cleaning cupboard; 465 across, sink | through the rail with a washer, never on a glued-in nut | the plate in the house wall is still open |
+| Wall bolt, one open | 1,265 N pull, 509 across, hob cupboard | through the rail with a washer, never on a glued-in nut | the plate in the house wall is still open |
 
 - **So every door gets three hinges,** about 1 kg in all (ASSUMED). `cabinets.md` had checked only the small overhead doors with two.
 - **A glued-in nut in exactly our skins was [tested](https://eprints.soton.ac.uk/65075/1/CEAS_manuscript-414v2.pdf): 3,750 N,** in a thicker, denser core. The hand formula gives 499 N for that test, so it is far on the low side. It replaces nothing: our own board needs its own pull test.
 - **The order must name the core:** 9.5 mm cells and 59 kg/m³ (3.7 lb/ft³) or finer. In the maker's coarsest core the hinge nut holds 182 N by the formula, **too little even for the small overhead doors on two hinges.**
-- **Rule for the workshop:** every corner gets glue and eight rivets, five at a rail end, so that a bad glue line does not open a cupboard.
+- **Rule for the workshop:** every corner gets glue and eight rivets, seven at a rail end, so that a bad glue line does not open a cupboard.
 - **A person who falls against a wall** bends 15 mm board by about 30 mm and 19 mm board by 19, if only floor and ceiling hold it. So the bath and stair walls want 19 mm. 500 N is a mild fall. A full 900 mm shelf of the planned 10 mm board bends about 7 mm at 3 g: give it a front lip.
 
 ## Questions for the makers, ready but not sent
@@ -67,9 +67,9 @@ Smallest order in 0.5 mm skins; price for seven sheets with freight; wait; weigh
 - Any price or wait for the light board; whether the makers sell to a private person.
 - Whether the skins stay flat and free of dents. 0.5 mm dents easily.
 - Fire: skins and core do not burn, the glue does. A thin sheet lets heat through, so the board near the pan stays as in `material-board.md`.
-- **Strength of the tube frame,** and the corners against peeling.
+- The corners against peeling.
 - Shaking for years, and the place where bolts meet the house wall.
 
 Inputs and sums: `interior/cabinets/light-board.yaml`, `light_board.py`, `light-board.txt`. Way back: `cabinets.md`, fire-retardant poplar.
 
-**Read by a separate reviewer.** Found and corrected: the clothes doors on two hinges, too few rivets, unchecked rail ends, a wall bolt sum with no bolt open, a light sink load, the tube's weight. The corrected sums were not read a second time.
+**Read by a separate reviewer.** Found and corrected: the clothes doors on two hinges, too few rivets, unchecked rail ends, a wall bolt sum with no bolt open, a light sink load, the tube's weight. Later corrected by the author: 50 kg of belongings at the hob, clothes doors that face the truck. The corrected sums were not read a second time.

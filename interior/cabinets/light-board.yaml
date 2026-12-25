@@ -21,13 +21,13 @@ fixings:                      # insert or nut pulled straight out
   core_shear_mpa: {28.8: .41, 83: 1.45}        # weaker direction, S: easycomposites.co.uk/19mm-aluminium-honeycomb and .eu/6mm-aluminium-honeycomb
   tested: {n: 3750, skin_mm: .5, core_mm: 19, core_kg_m3: 83, plug_depth_mm: 7.3}     # S: https://eprints.soton.ac.uk/65075/1/CEAS_manuscript-414v2.pdf
   nut_in_tube_n: 4500         # S, one laboratory value, M5 in 1.57 mm aluminium: https://www.eugenefast.com/home/page/resources/rivet-nut-engineering-reference
-cupboards_loaded:             # kg inside when towed, A except the overhead one; W along the house, all mm
+cupboards_loaded:             # kg inside when towed, A except the overhead one and the 50 kg of belongings at the hob in floor plan version 3; W along the house, all mm
   overhead cupboard: {inside: 29, W: 595, D: 320, H: 750, wall_bolts: 8}
-  hob cupboard:      {inside: 19, W: 595, D: 560, H: 900, wall_bolts: 6}
-  clothes cupboard:  {inside: 30, W: 900, D: 400, H: 1000, wall_bolts: 8}
+  hob cupboard:      {inside: 59, W: 595, D: 560, H: 900, wall_bolts: 8}
+  clothes cupboard:  {inside: 30, W: 950, D: 320, H: 900, wall_bolts: 8, turned: true}      # its doors face the truck
   kitchen:           {inside: 52, W: 900, D: 560, H: 900, wall_bolts: 8}       # refrigerator 20, food or pans 25, worktop, sink and tap 6.5
   "cleaning, mushrooms": {inside: 40, W: 380, D: 600, H: 2050, wall_bolts: 8}   # tins, jars, steel tool box
-rivets: {per_joint: 8, per_rail_end: 5, shear_n: 400, d_mm: 3.2, skin_mm: .5, bearing_mpa: 250}      # A; the skin gives way before the rivet does
+rivets: {per_joint: 8, per_rail_end: 7, shear_n: 400, d_mm: 3.2, skin_mm: .5, bearing_mpa: 250}      # A; the skin gives way before the rivet does
 glue: {leg_mm: 25, design_mpa: 1.0}      # A, far under a data sheet because the skins are only rubbed and wiped
 sag: {skin_mpa: 69000, skin_mm: .508, shelf: {W: 900, D: 400, kg: 15}, wall: {high: 2050, wide: 800, push_n: 500}}      # A loads: a full shelf at 3 g, a person who falls against the middle of a wall held at floor and ceiling only
 doors:                        # worst doors, hinges at both ends 100 mm in; the hinge plate's two screws are 32 mm apart

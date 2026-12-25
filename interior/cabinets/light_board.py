@@ -32,9 +32,9 @@ def insert(core_kg_m3, core_mm):
 def joints(name):
     """One loaded cupboard at 0.8 g along the house, 3 g down and 0.5 g sideways together, factor 1.5, one fixing open. N."""
     c, l = L["cupboards_loaded"][name], K.C["loads"]; own = K.house("aluminium honeycomb")["rows"][name]["kg"]; m = own + c["inside"]; n = c["wall_bolts"]; q = l["factor"]
-    along, down, side = (m * G * l[k] * q for k in ("forward_g", "down_g", "side_g")); push = c["inside"] * G * l["forward_g"] * q        # the things inside push on one end panel
+    along, down, side = (m * G * l[k] * q for k in ("forward_g", "down_g", "side_g")); push = c["inside"] * G * l["side_g" if c.get("turned") else "forward_g"] * q; along, side = (side, along) if c.get("turned") else (along, side)        # the things inside push on one end panel
     riv = L["rivets"]; hold = min(riv["shear_n"], riv["d_mm"] * riv["skin_mm"] * riv["bearing_mpa"]); g = L["glue"]
-    floor = math.hypot(push / 2, down / 2); tip = down * c["D"] / 2 / (c["H"] * .8); swing = along * c["D"] / 2 / (c["W"] * .7)        # everything on the floor board, which hangs on its two ends; the upper wall rail takes the tipping, one end of both rails the swing
+    floor = math.hypot(push / 2, down / 2); tip = (down * c["D"] / 2 + side * c["H"] / 2) / (c["H"] * .8); swing = along * c["D"] / 2 / (c["W"] * .7)        # everything on the floor board, which hangs on its two ends; the upper wall rail takes the tipping, one end of both rails the swing
     rail = math.hypot(tip / 2 + side / 4 + swing / 2, down / 4, along / 4); pull = tip / (n / 2 - 1) + side / (n - 1) + swing; a, b = riv["per_joint"] - 1, riv["per_rail_end"] - 1
     return dict(mass=round(m, 1), along=round(along), down=round(down), end_push=round(push), floor_joint=round(floor), floor_rivet=round(floor / a), floor_glue_holds=round(c["D"] * g["leg_mm"] * g["design_mpa"]), rail_joint=round(rail), rail_rivet=round(rail / b), rail_glue_holds=round(90 * g["leg_mm"] * g["design_mpa"]), rivet_reserve=round(hold / max(floor / a, rail / b), 1), bolt_shear=round(math.hypot(along, down) / (n - 1)), bolt_pull=round(pull))
 
