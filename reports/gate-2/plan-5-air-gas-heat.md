@@ -58,6 +58,7 @@ No unit and no pipe is in the garden now, so gas gets in only through the floor 
 - **New: the worktop.** Sink, refrigerator and hob are beside it. No plug, switch or open flame under the garden's unit, and none on the shelf under the rooms' unit.
 - **The gas fans at the units are missing in plan 5.** [own-gas-sensor.md](own-gas-sensor.md) asks for 110 L/s at **each** unit, always on, drawing at the unit. The four fans under the ceiling, 1.6 to 2.4 m away, do not replace them; with all the gas in their stream it would carry 27% toward the bed. Needed: three 200 mm fans at each unit, about 3 W each set. Until they are there and tested, there is no protection against a fast leak. Both sets together: about 4 kg with guards and mounts (ASSUMED), 6 W day and night or 0.14 kWh a day, about 26 dBA at 1 m and 19 at the pillow, which lifts the quiet night from 27 to about 28 dBA (CALCULATED from the maker's figures in free air; 30 allowed).
 - **Garden fan, bed fan, ceiling fans and hood flap stop at the refrigerant alarm and at a dead sensor; the gas fans at the units stay on.** If the garden fan kept running it would pull room gas in. Without it the garden can reach 33 °C. A third sensor stays at the garden's floor.
+- **Side wall 1, between garden and dosing machine: all leaks together at most 5 cm².** Even with pure gas standing 0.3 m deep against it for a minute, the garden's mixed air then stays near 13% of the burnable limit (CALCULATED, hand sum; 5 cm² let through 1.2 L/s at 10 Pa). It has a joint, a notch, three hose holes and a floor opening of 60 x 150 mm for two pipes to seal (garden thread); none is shown to be tight. **The rubber block in the floor opening may take at most 2 of the 5 cm²:** pressed in, no gap over 0.3 mm on average along its roughly 0.7 m of edges. Left out, it is 90 cm² and the limit is broken.
 - **With the unit's fan on,** its stream carries 24%, but 37% if a third of the air goes back in. That is over 25 too.
 
 ## 4. Heat, damp and water in the shorter house
@@ -93,14 +94,15 @@ The unit's underside is at 1,998 mm, 34 less than our own rule for walkways. **A
 
 | | Conditions |
 | --- | --- |
-| Daily minute | **Climate unit off**, gas sensor healthy and quiet. Once gas fans at the unit are built, tested and seen running, the unit may stay on |
-| Monthly cleaning, hoses, anything with a cover open that needs no power | **Machine unplugged** from outside the gas area. Both climate units off, gas fans seen running, sensor quiet, glass door open. No flame, no power tool |
-| Monthly calibration and safety test, weekly look at the probes (15 minutes), **with power** | Both climate units off, sensor quiet, **gas fans at the units seen running,** glass door open. Covers shut except where the probes come out; plugs stay in. The 3% warning cuts the machine's power from outside the gas area by itself, nobody switches it off by hand |
+| Daily minute, and emptying the can (about 5 minutes, machine stopped) | **Climate unit off**, gas sensor healthy and quiet. Once gas fans at the unit are built, tested and seen running, the unit may stay on |
+| Scrubbing, hoses, any electronics' box open | **Machine unplugged** from outside the gas area. Both climate units off, gas fans seen running, sensor quiet, glass door open. No flame, no power tool |
+| Calibration, safety test, weekly look at the probes, telling the machine that its water is new, pouring in the cleaner and pressing Start: **with power** | The same, but electronics' boxes shut and plugs left in. At the 3% warning the machine loses its power by itself |
+| Cleaning cycle, about 35 minutes, **with power** | All doors of the machine shut. The person watches the tub from the aisle **toward the front door, at x 2,600 or less,** about 1.9 m from the units. **Both units stay off,** gas fans running, sensor quiet; the glass door may be shut. Not when it is really colder than -5 °C outdoors: the rooms cool by about 3 °C |
 | No gas fans, or one that stands still | No calibration and no cleaning there. The climate units are not filled or used without them |
 | At the 3% warning | Out by the front door |
 | Always | No seat. Padded lower edge. People over about 1.95 m stoop |
 
-`garden-care.md` counts 90 minutes a month for calibration, safety test and cleaning together. Split it: in frost at most 15 minutes at a time, then the units warm the house again; in summer in the cool of the morning.
+**In pieces** (garden thread, from the machine's manual and program 3.11.0, not tried): calibration can stop after each probe, for pH after both cups. All probes go back before "Finish"; after a hurried exit probes first, only then OK. The safety test cannot be split, about 5 minutes (ASSUMED). In frost at most 15 minutes at a time with the glass door open, in summer in the cool of the morning. Start a few days before a probe is due.
 
 **Why calibration may have power:** a unit that is off still holds its 0.49 kg. With 110 L/s drawn past it, a one-minute leak gives 24% of the burnable limit in the stream and about 32% with what is already in the room, perhaps 45% in its middle: under the limit where it can burn, though over the 25% of SAF-25 (CALCULATED, not tested; leaks faster than half a minute are not covered). Without the fans nearly pure gas falls from the shelf top toward the machine, and one spark would do.
 

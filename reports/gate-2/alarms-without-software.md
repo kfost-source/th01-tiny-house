@@ -53,12 +53,12 @@
 | Low level in the drinking tank | empty | Dry pump. The tank can still be filled: the inlet valve below is not on this contact |
 
 - **The tape must be a watched one.** A plain tape only closes when wet, so a cut tape looks dry for ever. A resistor at its far end shows that it is whole.
-- **The water heater has a contact of its own: water standing in it, felt at its top.** The level in the tank is not enough: after a frost drain the heater can be empty beside a full tank, and burn dry.
+- **The water heater has two guards of its own, both reset by hand: no water at its top (LS-103), and its element too hot or dry (LS-104).** The level in the tank is not enough: after a frost drain the heater can be empty beside a full tank, and burn dry.
 - **Places for tape:** under the kitchen sink, dosing machine, shower and basin, toilet pump, water heater, drinking tank, garden floor under the trays, **and in the drip tray under each climate unit,** not on the worktop, where every splash would set it off.
-- **City water at a campsite:** a pump contact does not stop it. The inlet has a valve of its own that shuts without current. It hangs on the tapes and the tank floats, not on "tank low". The pipe before it stays under pressure: outdoors only.
+- **City water at a campsite:** a pump contact does not stop it. The inlet has a valve of its own, XV-107, that shuts without current. It hangs on the tapes and the tank floats, not on "tank low". The pipe before it stays under pressure: outdoors only.
 - **The garden's pump is not in this chain:** a wet kitchen must not dry out the roots. It has a chain of its own: garden tape, low level, no flow for 30 minutes gives an alarm.
 - **After a stop** only what comes in those 25 seconds and the water in the pipes runs out. The pan under the drinking tank stays, with its drain to the outside, for a cracked tank.
-- **4 L by hand without power** (SYS-006) come from a tap at the tank, before XV-101.
+- **4 L by hand without power** come from a carried 15 L canister that stays full while somebody lives aboard (plumbing, 2026-12-25). No tap at the tank: it would be one more opening below the water, above the battery. SYS-006 still says "from the tank"; its wording has to follow.
 - **Climate units' water:** a float in the drain pan stops cooling, not the fan.
 
 SYS-009 asks for a stop within 60 seconds of a leak of 0.5 L a minute. The timer does not do that; only a tape under the leak does. **Behind walls it is not met.**
