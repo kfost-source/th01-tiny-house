@@ -41,7 +41,7 @@
 | Every day | Look at every zone and the water alarm, pick, touch or fan the tomato and pepper flowers, wipe up | 15 to 20 |
 | Every third day | Cut a tray of shoots, sow the next one | 10 |
 | Twice a week | Move seedlings, plant lettuce, tie up vines | 20 |
-| Every two weeks | Empty, scrub and refill one nutrient loop, 43 L ([loop hygiene](loop-hygiene.md)) | 70 |
+| Every two weeks | Just before its refill: empty (about 21 L), scrub and refill one nutrient loop, 20 L a day for two days ([loop hygiene](loop-hygiene.md)) | 70 |
 | Once a week | Wipe trays and glass, fill two straw bags if mushrooms are chosen, weigh and write down the harvest | 40 |
 | Once a month | Check pH and salt meters, order seed | 60 |
 

@@ -1,7 +1,7 @@
 # Germs in the nutrient loops
 
 **Question (SAF-19):** the drinking and feed lines have filters and UV lamps, but nothing treats the 43 L that go round in each nutrient loop. What should?
-**Answer: no method here makes a loop free of germs. Keep them out, empty and scrub one loop every two weeks, and cook everything from the loops until tests are clean.** Cost: no weight, no power, about 5 minutes a day, and about 8 L a week more water. A small LED lamp on the leaf loop is a second line to try in the grow trial, not to rely on. **Peroxide in the running loop is out,** it harms lettuce. Proposal, CALCULATED and SOURCED, nothing tested. A food-safety specialist has to review it.
+**Answer: no method here makes a loop free of germs. Keep them out, empty and scrub one loop every two weeks, and cook everything from the loops until tests are clean.** Cost: no weight, no power, about 5 minutes a day, and about 17 L a week of water. A small LED lamp on the leaf loop is a second line to try in the grow trial, not to rely on. **Peroxide in the running loop is out,** it harms lettuce. Proposal, CALCULATED and SOURCED, nothing tested. A food-safety specialist has to review it.
 
 ## Why it matters
 
@@ -22,7 +22,7 @@ One 43 L loop unless it says otherwise.
 | Weight | about 2.5 kg | 1 kg | **about 97 kg** with its water, 1.8 m high, 0.21 m wide | 0 |
 | Power | 0.15 kWh/day | 0 | under 0.1 | 0 |
 | Work | 15 min a month, wipe the window, change the filter | 5 min every 3 days, by hand | 1 hour every 2 months | 70 min every 2 weeks, ASSUMED |
-| Water | 0 | 0 | rinse | about 28 L a week with rinsing, today 20 |
+| Water | 0 | 0 | rinse | about 17 L a week with rinsing: 21 L of loop and 12 L of rinse every 2 weeks |
 | Harm to food | None left in the water | Decays to water and oxygen; stabilizers unknown | None | None if the cleaner is rinsed twice |
 | With the 1 N sulfuric acid | No reaction. Lamp away from the acid bay | **Keep apart:** together a stronger oxidizer; closed bottles can burst | None | Cleaner and acid never in one bucket |
 | On the road | Fine, no mercury in LEDs | Bottle may leak | **Sand moves and dries, weeks to recover** | Empty loops are light |
@@ -46,12 +46,12 @@ Three loops of 25 L, emptied every four weeks, use 19 L a week and hold 54 kg le
 3. **Always cook what stands in the water:** radish, beet, carrot, the white end of green onions.
 4. **Keep leaves dry.** Water only at the roots. A splashed leaf goes out.
 5. **Every two weeks one loop in turn,** so each every six weeks:
-   - **Empty the waste tank first. It needs 98 L free:** 43 L of loop, 12 of rinsing, 10 from the waiting tub, and the 33 L that must stay free before the dosing machine may feed (ICD-07). That is most of a 120 L tank, and all of a 100 L one.
+   - **Do it just before that loop's refill, when only about 21 L is left in it** (food study, 25 December). The waste tank then takes 33 L: 21 of loop and 12 of rinsing. **Have 66 L free before you start,** because 33 L must stay free before the dosing machine may feed (ICD-07). The 120 L tank stops filling at 90%, so it has about 94 L at most when empty: 28 L to spare, less if it was not quite empty. The other two loops keep running.
    - Outlet of the dosing machine off. **Pull the plugs of that loop's pump and of the lamps above it** before draining or spraying.
    - Leaf loop: plants with their lids into a clean tub with 10 L of new solution and an air pump. Do it when a batch of lettuce is cut.
    - Vines and potatoes cannot be moved. Between crops scrub their beds; with plants in them only drain, wipe the tub and refill, pump off for under 30 minutes.
    - Scrub tub, channels and hose. Wet all of it with 3% peroxide from a spray bottle, about half a litre, and keep it wet for 10 minutes (ASSUMED), goggles and gloves on, window open. Rinse twice with drinking water.
-   - Refill in three parts of 20 L or less, because the feed tank holds 25 L and the level unit allows 20 at a time. That takes some hours; the plants stay in the waiting tub.
+   - Pour the 10 L from the waiting tub back into the loop with the plants, not down the drain. **Refill over two days, one delivery of up to 20 L each day,** because the feed tank holds 25 L and the level unit allows 20 at a time. With the 10 L that is about 30 L on the first day; do not start the loop pump before its intake is covered.
    - Check strength and pH, plants back, plugs in last. Peroxide never goes into the dosing machine this way; its own cleaning has its own program.
 6. **Test** the leaf loop for E. coli every month for the first half year, then every three months and after any illness. Limit: none in 100 mL (ASSUMED, stricter than the 126 in 100 mL the review quotes for field crops).
 7. **If E. coli is found, someone was ill, or dirty water got in:** throw away all plants of that loop with their roots, scrub, refill, test again, cook until clean. Changing the water alone is not enough, the germs sit on the roots. **After vomiting or diarrhoea do this whatever the test says:** the test does not show viruses.
@@ -63,9 +63,9 @@ Three loops of 25 L, emptied every four weeks, use 19 L a week and hold 54 kg le
 
 | Who | What |
 | --- | --- |
-| Food study | One loop empty for an hour every two weeks; root crops of loop 1 to loop 3, or cooked; loop size stays 43 L |
-| Water | 98 L free in the waste tank on that day; is it 100 or 120 L? Can the same LED unit take nutrient water? |
-| Dosing, controls | The outlet off during the change, then three deliveries of 20 L or less (M-11) |
+| Food study | One loop out of use every two weeks while the other two run: agreed 25 December; root crops of loop 1 to loop 3, or cooked; loop size stays 43 L |
+| Water | 66 L free in the waste tank (120 L) before the change. Can the same LED unit take nutrient water? |
+| Dosing, controls | The outlet off during the change, then one delivery of up to 20 L on each of two days (M-11) |
 | Electrical | A plug or switch for each loop pump and the lamps above it, in reach; later 19 W for the UV lamp |
 | Requirements | SAF-19 has no word on loops: the test in step 6 is a proposal |
 
