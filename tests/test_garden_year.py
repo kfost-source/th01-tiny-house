@@ -83,7 +83,7 @@ def test_moving_day_page_agrees_with_its_sums():
 def test_garden_rack_holds_and_its_list_is_current():
     import csv, rack
     text = (ROOT / "reports/gate-3/garden-rack.md").read_text(encoding="utf-8"); rows = list(csv.DictReader(open(ROOT / "garden/rack_parts.csv", encoding="utf-8")))
-    assert abs(sum(float(r["kg"]) for r in rows) - rack.total()) < .3 and rack.total() < 137 and f"{rack.total():.0f} kg" in text
+    assert abs(sum(float(r["kg"]) for r in rows) - rack.total()) < .3 and rack.total() < 131 and len([r for r in rows if r['group'] == 'high']) == 5 and f"{rack.total():.0f} kg" in text
     R, F, _ = rack.checks(); assert min(k for *_, k in R) >= rack.SF
     for f in F.values(): assert f"{f:,.0f} N" in text
 
@@ -113,3 +113,40 @@ def test_mushroom_box():
     sys.path.insert(0, str(ROOT / "garden")); import mushroom_box as m, smallest_garden as g; text = (ROOT / "garden/mushroom-box.md").read_text(encoding="utf-8"); f = m.food()
     assert f"{f['low']:.0f} to {f['high']:.0f} g a day" in text and f"{f['low_moves']:.0f} to {f['high_moves']:.0f} g a day on average" in text and g.BOX["exp"] == round(f["mid"])
     a = m.air(); assert f"{a['whole_door']:.0f} L/s" in text and f"fan for {a['fan']:.1f} L/s" in text and f"Fan {m.fan_w(a['fan']):.0f} W" in text
+
+
+def test_reach_and_top_shelf():
+    import fit_plan as F; text = (ROOT / "reports/gate-3/garden-rack.md").read_text(encoding="utf-8")
+    for step in (0, 200, 400): assert " | ".join(str(F.deepest(z, 642, step)) for z in list(F.HEIGHT.values())[:2]) in text
+    assert F.deepest(2200, 642, 200) is None and F.deepest(1890, 642, 200) > 285 and f"{F.CLEAR:.0f} mm;" in text          # the back tray's rim, 285 in, is within reach
+    t = F.top_shelf(); a = t["no top shelf"]; assert f"{a['all_m2']:.2f} m² instead of 2.79" in text and a["with_side"] < 1100 < t["half a top shelf"]["with_side"] and F.rack.area()["high"] == pytest.approx(a["high_m2"])
+    for r in t.values(): assert f"{r['with_side']:,.0f} N" in text and f"{r['g_day']:.0f}" in text
+    plan = dict(blocks=[dict(name="shelf over the rear window", boxes=[[4426, 4676, 620, 1450, 2110, 2400]])]); assert [c[0] for c in F.clashes(plan)] == ["leaves of the high shelves"]
+
+
+def test_a_year_of_care():
+    import garden_care as K; text = (ROOT / "garden/garden-care.md").read_text(encoding="utf-8"); m = K.minutes(); usd = sum(x[2] for x in K.supplies()); lab = sum(x[1] for x in K.LAB)
+    assert f"about {m['all']:.0f} minutes a day, {m['hours_week']:.1f} hours a week" in text and f"${round(usd + lab, -1):,.0f} a year and {sum(x[1] for x in K.supplies()):.0f} kg" in text
+    for heat, start, row in ((1, 23, "leaves 17, vines 15"), (2, 23, "8 and 8"), (1, 41, "36 and 31"), (2, 41, "18 and 15")):
+        d = K.days_away(heat, start); assert row in text and all(str(int(d[k] + .5)) in row or str(int(d[k])) in row for k in ("leaves", "vines"))
+
+
+def test_what_a_kilogram_costs():
+    import care_cases as V, garden_care as K; text = (ROOT / "garden/garden-care.md").read_text(encoding="utf-8"); m = V.minutes(1); own = K.minutes()
+    assert abs(m["all"] - own["all"]) < .01 and abs(m["plants"] - own["plants"]) < .01       # the eleven crops are the same garden in both files
+    dark = sum(V.TWIN_DARK.values()) / 5
+    for i, food, name in ((0, None, "living normally"), (0, dark, "nearly empty |"), (1, None, "**At a post,** eleven"), (2, None, "**At a post,** full"), (3, None, "shoots only, no machine")):
+        c = V.case(i, food=food); row = next(x for x in text.splitlines() if x.startswith("|") and name in x); cut = "–" if i == 3 else f"{V.case(i, True, food)['minutes']:.0f}"
+        hours = f"**{c['hours_kg']:.0f}**" if c["hours_kg"] > 10 else f"**{c['hours_kg']:.1f}**"
+        assert f"| {c['minutes']:.0f} / {cut} | {round(c['usd'], -1):,.0f} | {hours}" in row and f"**{c['usd_kg']:.0f}**" in row, (row, c)
+    for k in V.CUT:
+        a, b = (x[k][1][0] * x[k][1][1] / 365 for x in (V.TIMES, V.CUT)); assert f"| {k} | {a:.1f} | {b:.1f} |" in text, k
+    w = V.switch(); assert f"about {w['away'] + w['after']:.0f} kg of food are lost" in text and 4.5 < (w["away"] + w["after"]) / (V.G_DAY[1] * 7 / 1000) < 5.8
+    assert not {"Scrub a loop", "Machine once a month", "Eye rinse", "Check the hand meters", "Probes in second liquids", "Shoots: cut, scald, sow"} & set(V.CUT)       # food and acid safety: never cut
+
+
+def test_why_less_than_the_full_garden():
+    import pytest, why_less as W; f = ROOT / "garden/spare_weight_mix.csv"
+    if not f.exists(): pytest.skip("the food study's mix is not on this branch")
+    r = W.steps(f); text = (ROOT / "garden/garden-care.md").read_text(encoding="utf-8")
+    assert all(f"{r[k]:.0f}" in text for k in ("full", "area", "light", "loss", "small")) and r["area"] < r["full"] / 2

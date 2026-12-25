@@ -4,6 +4,8 @@
 
 **Result: 1.1 kWh a day for lamps gives about 93 g of fresh food on a fully lit day for two people** (72 to 121), from one high shelf of lettuce and chard and one low shelf of pea shoots. With pumps and the climate machine's extra work about 1.4 kWh. Everything else in the garden is dark.
 
+**Lit days are rare off the grid.** With six roof panels and normal living the house twin gives this garden 1 to 23 g a day over the year (Atlanta 1, Minneapolis 2, Seattle and Phoenix 13, Denver 23; SIMULATED, `sim/twin/offgrid.csv`, branch `gate5/digital-twin`). 93 g every day needs a hookup.
+
 **It is a bowl of salad, not a meal.** About 60 g of it are pea shoots, which live mostly on their seed: stored food made fresh. Only about 33 g are won from light.
 
 | Step | Lit | Lamps, kWh/day | Pumps | Climate machine, more | **All that is extra, kWh/day** | Draw with all lit | Hours, leaves / shoots | Food on a lit day, g (low to high) |
@@ -12,7 +14,9 @@
 | Shoots only | 1 low shelf | 0.40 | 0.02 | 0.10 | **0.5** | 54 W | – / 7.4 | 60 (47 to 73) |
 | Smallest with food | 1 high of leaves, 1 low of shoots | 1.07 | 0.06 | 0.28 | **1.4** | 109 W | 12.3 / 7.4 | 93 (72 to 121) |
 | Small | 2 high, 2 low | 2.14 | 0.10 | 0.56 | **2.8** | 217 W | 12.3 / 7.4 | 187 (144 to 242) |
-| Winter garden | 3 high, 2 low | 3.14 | 0.22 | 0.82 | **4.2** | 272 W | 14.4 / 7.4 | 237 (182 to 314) |
+| Winter garden | 2 high, 2 low | 2.36 | 0.22 | 0.62 | **3.2** | 217 W | 14.4 / 7.4 | 198 (152 to 258) |
+
+The high shelves are counted here as one large mat, 0.46 m². The loose trays now planned have 0.44, so 5% fewer leaves, about 2 g a shelf. The 15% loss of leaves is in all figures.
 
 **For the simulation of the days:** one lit shelf draws 54 W, no more is built in. Any time between 6:00 and 22:00 will do. **The leaves need 12 hours and more, so on a short winter day about 3 of them come from the battery.** Count a state for the shelves (growing, alive, resting, days until the next food), not grams for each lit day.
 
@@ -63,7 +67,7 @@ The sun on the vines, 7.5 mol/m² a day, is the spring and autumn mean of an old
 - **One:** lamps off, pumps in pulses. Costs about that day's growth.
 - **Two to four:** the "alive" step for the leaves, shoots off. Leaves get thin.
 - **Longer:** cut and eat what stands, let the shelf rest. New shoots take about 10 days, lettuce about seven weeks from seed.
-- **So the average is lower than the table.** If a quarter of the days are dark, it is at most about 70 g a day, before what a restart costs.
+- **So the average is lower than the table.** If a quarter of the days are dark, it is at most about 70 g a day, before what a restart costs. Six roof panels alone give far fewer lit days, see the top.
 - One shelf of shoots takes 34 g of dry peas a day, about 1 kg a month. **Simply cooking the peas gives more calories,** shoots give the greens. Cooked until the clean tests are passed.
 
 ## What rests

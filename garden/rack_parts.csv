@@ -1,8 +1,8 @@
 group,part,number,kg_each,kg,usd_each,label,product
 trays,Pan that carries itself,3,3.26,9.78,156.58,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
 trays,Lift-out liner,3,1.03,3.09,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
-high,Pan that carries itself,3,3.24,9.72,156.38,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
-high,Lift-out liner,3,1.04,3.12,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
+high,Pan that carries itself,2,3.24,6.48,156.38,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
+high,Lift-out liner,2,1.04,2.08,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
 low,Pan that carries itself,3,2.16,6.48,121.32,CALCULATED,"5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube"
 low,Lift-out liner,3,0.7,2.1,0,CALCULATED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010 (price in the pan)"
 trays,Front rail,1,2.36,2.36,43.33,CALCULATED,"6063-T52 square tube 1-1/2 x 1/8 in, speedymetals.com 4678"
@@ -14,19 +14,20 @@ trays,"Vine gutter, folded sheet with liner, 330 mm developed",1,3.21,3.21,45,CA
 trays,Top rail for the vines' strings,1,1.5,1.5,29.97,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
 trays,Gutter with two 25 mm outlets and strainers,6,0.3,1.8,18,ASSUMED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010"
 trays,Tie net and strings,1,0.3,0.3,15,ASSUMED,any plastic trellis net
-high,"End frame: 2 uprights, 4 rungs",2,3.37,6.74,67.35,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
-high,Gutter with two 25 mm outlets and strainers,6,0.25,1.5,18,ASSUMED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010"
+high,"End frame: 2 uprights, 3 rungs",2,2.95,5.9,59.03,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
+high,Gutter with two 25 mm outlets and strainers,4,0.25,1.0,18,ASSUMED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010"
+high,"Loose tray, 400 x 275 mm, rim 30, one end open",8,0.23,1.84,8,ASSUMED,"HDPE sheet 1/16 in, food contact, usplastic.com 46010"
 low,"End frame: 2 uprights, 4 rungs",2,3.43,6.86,68.64,CALCULATED,"6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"
-lamps,"Shelf lamp, 0.48 m, 23 W: coated LED strip on an open aluminium rail, with its small driver",12,0.35,4.2,47,ASSUMED,"strip Crescience FLUXstrip cSpec Enhanced, 0.04 kg, EUR 27.90, driver RECOM RCDE-48-1.05, SOURCED (reports/gate-3/garden-lamps.md); rail, clips, exchange rates ASSUMED"
+lamps,"Shelf lamp, 0.48 m, 23 W: coated LED strip on an open aluminium rail, with its small driver",10,0.35,3.5,47,ASSUMED,"strip Crescience FLUXstrip cSpec Enhanced, 0.04 kg, EUR 27.90, driver RECOM RCDE-48-1.05, SOURCED (reports/gate-3/garden-lamps.md); rail, clips, exchange rates ASSUMED"
 lamps,"Bar over root trays and vines, 1.2 m, 70 W, 120 V, IP66",6,1.25,7.5,205,ASSUMED,"Philips production module 3.1, weight SOURCED; no price found, that of a Photontek bar taken"
 lamps,"Clips, cables, two separated 28 V supplies, dry box",1,4.5,4.5,350,ASSUMED,"two Mean Well DDR-240C-24 of 0.76 kg, SOURCED"
-fixing,"Joint: corner plates, 3 mm, two bolts, sleeves",56,0.08,4.48,5,ASSUMED,"5052 plate, M6 A4-70"
-fixing,"Cross bar over a pan, holds liner and plants down, two fixings each",18,0.13,2.34,6,ASSUMED,5052 strip or thin tube
-fixing,"Ledge angle on a rung, carries a shelf pan",12,0.21,2.52,6,ASSUMED,aluminium angle 25 x 25 x 3 mm
+fixing,"Joint: corner plates, 3 mm, two bolts, sleeves",52,0.08,4.16,5,ASSUMED,"5052 plate, M6 A4-70"
+fixing,"Cross bar over a pan, holds liner and plants down, two fixings each",16,0.13,2.08,6,ASSUMED,5052 strip or thin tube
+fixing,"Ledge angle on a rung, carries a shelf pan",10,0.21,2.1,6,ASSUMED,aluminium angle 25 x 25 x 3 mm
 fixing,"Second plate, two more bolts and metal spacers, end frames beside the window",12,0.25,3.0,8,ASSUMED,"lock nuts, stated torque"
 fixing,Floor fixing at a front foot of the low shelves,2,0.15,0.3,9,ASSUMED,
-fixing,"Clip that holds a pan down, two bolts",36,0.04,1.44,3,ASSUMED,"5052 plate 4 mm, 60 mm wide, bent"
+fixing,"Clip that holds a pan down, two bolts",32,0.04,1.28,3,ASSUMED,"5052 plate 4 mm, 60 mm wide, bent"
 fixing,Wall and floor insert with 100 x 100 x 2 mm plate behind the skin,40,0.09,3.6,9,ASSUMED,potted M6 insert; to be chosen with the shell study
 fixing,Bonding strap,5,0.08,0.4,6,ASSUMED,"SAF-09, 0.1 ohm"
 mushrooms,"First mushroom box, as listed",1,15.5,15.5,0,ASSUMED,not designed here
-spare,Not listed: 12%,1,12.9,12.9,0,ASSUMED,
+spare,Not listed: 12%,1,12.22,12.22,0,ASSUMED,
