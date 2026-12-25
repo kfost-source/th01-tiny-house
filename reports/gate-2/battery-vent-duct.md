@@ -1,5 +1,7 @@
 # A vent duct for the lead battery, up the rear wall
 
+> **Closed by the owner on 2026-12-25:** lithium in wall units, always on board. Kept as a record; see [batteries on board](battery-on-board-units.md).
+
 2026-12-25. **DRAFT, hand sums: `sim/battery-box/vent_duct.py`. Not drawn, tested or shown to be safe; the fire thread has not judged it.** For the [lead battery box](battery-hookup-box.md) of the hookup version. Places from layout's plan af72790, kitchen window counted as fixed.
 
 **Answer: not finished. A duct of 100 mm can carry the gas away, but only with a watched fan. When the duct is blocked or the fan stops, charging must stop. The second way out for the gas and the smoke of a fire are not solved.** Hydrogen is so little lighter than air at these amounts that the weather decides which way the air goes.

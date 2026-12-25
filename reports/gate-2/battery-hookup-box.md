@@ -1,5 +1,7 @@
 # The lead battery of the hookup version: box, protection, hours
 
+> **Closed by the owner on 2026-12-25:** lithium in wall units, always on board. Kept as a record; see [batteries on board](battery-on-board-units.md).
+
 2026-12-25. **DRAFT on paper. Not drawn, built or tested; nothing here is shown to be safe.** Belongs to [the three choices](battery-if-no-carts.md). Sums: `sim/battery-box/hookup.py`, CALCULATED from ASSUMED values unless said. **The fire thread has judged hydrogen and floor by hand sums** (`reports/gate-3/lead-box-hydrogen.md`, branch `gate3/battery-carts`): worth keeping as the fallback, but only with weak charging.
 
 **Weakest point: deep cold without power.** In -20 °C eight **new, full** batteries last **10 to 16 hours** as the house is designed now, 8 to 13 when aged. Only with frost heaters and backup heater off, so the house goes cold and the water must be out first, do low fans, lights and controls last 35 to 57 hours, 28 to 45 when aged. **SYS-003 (72 hours) is not met.** It buys time to leave, not to stay.

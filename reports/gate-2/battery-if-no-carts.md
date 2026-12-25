@@ -1,5 +1,7 @@
 # If Kurt says no to the carts
 
+> **Closed by the owner on 2026-12-25:** lithium in wall units, always on board. Kept as a record; see [batteries on board](battery-on-board-units.md).
+
 2026-12-25. **DRAFT on paper; nothing chosen, bought or shown to be safe.** Sums: `sim/battery-box/hookup.py`. Carts: [battery-cart.md](battery-cart.md). **The lead battery in detail: [battery-hookup-box.md](battery-hookup-box.md).**
 
 **There is a fallback: live at a hookup and keep only a small sealed lead battery for outages.** It drops the lithium fire and 110 to 255 kg against the carts, and the garden can have its full light. **It gives up a main goal: the house no longer lives on its own power.** Weakest point: in deep cold the battery lasts less than a day.

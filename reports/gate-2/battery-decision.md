@@ -1,5 +1,7 @@
 # Must the house live away from a hookup?
 
+> **Closed by the owner on 2026-12-25:** lithium in wall units, always on board. Kept as a record; see [batteries on board](battery-on-board-units.md).
+
 2026-12-25. **Ready to decide the direction, not to build.** All on paper; nothing built, tested or shown to be safe. Money and weights are partly guesses.
 
 **What you choose between** (no garden, every saving in, SIMULATED with three weather years):
