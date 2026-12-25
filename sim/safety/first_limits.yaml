@@ -1,0 +1,33 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inputs of first_limits.py. SI units unless the name says otherwise. The waste tank's size comes from params/th01.yaml.
+bar:                          # SAF-07, test IT-41
+  spread_n: 350000            # SOURCED G1, S5.2.1(c): load spread over the bar
+  point_n: 50000              # SOURCED G1, S5.2.1(a) and (b): load at one place, 3/8 of the width from the middle, and in the middle
+  work_j: 20000               # SOURCED G1, S5.2.2: to be taken by bending, within the travel below
+  travel_m: 0.125             # SOURCED G1
+  body_m: 2.420               # DEC-004
+  side_gap_m: 0.100           # SOURCED G2: largest gap on each side
+  tube_m: 0.100               # SOURCED G1, S5.1: least height of the bar. Square tube ASSUMED
+  yield_pa: 345.0e+6          # ASSUMED: common structural steel
+  budget_kg: 35               # SAF-07, bar and tape together
+cans:                         # SAF-42, test IT-42
+  can_l: 10                   # two cans, interior/concepts.yaml
+  tray_m: [0.40, 0.50]        # ASSUMED: about the floor of two cans side by side
+  burn_kg_m2_s: 0.039         # SOURCED G5, table 6, for kerosene: the nearest fuel in the table. Diesel itself is not in it; heavy fuel oil 0.035
+  heat_j_kg: 43.2e+6          # SOURCED G5, kerosene; heavy fuel oil 39.7
+  small_fire_per_m: 3.5       # SOURCED G5, kerosene: a small fire burns more slowly; heavy fuel oil 1.7
+  radiated: [0.15, 0.60]      # SOURCED G6: share of the heat that leaves as radiation; sooty fuels such as diesel lie towards the upper end
+  chosen_m: 3.0               # provisional choice for SAF-42, 2026-12-25, not yet in the rule
+  skin_w_m2: 2500             # SOURCED G3: strong pain on bare skin, limit for a way out
+rinse_l: 25                   # SAF-46: room always kept for the acid rinse
+stop_share: 0.90              # SAF-46: tap water stops here
+uv:                           # SAF-24, test IT-43. Limit for a day, mJ/cm2, and the time it is spread over
+  hours: 8
+  day_mj_cm2: {254: 6.0, 265: 3.7, 270: 3.0, 275: 3.1, 280: 3.4}      # SOURCED G4
+sources:
+  G1: "49 CFR 571.223, https://www.law.cornell.edu/cfr/text/49/571.223 (read as a summary, 2026-12-25)"
+  G2: "49 CFR 571.224 S5.1.1, https://www.ecfr.gov/current/title-49/section-571.224 (read as a summary, 2026-12-25)"
+  G3: "Engineers Australia, Society of Fire Safety, practice note on tenability criteria, section 5.1, https://www.engineersaustralia.org.au/sites/default/files/2024-01/tenability-criteria-practice-note_0.pdf (summary)"
+  G4: "ICNIRP guidelines on exposure to ultraviolet radiation, 2004, tables 1 and 2, https://www.icnirp.org/cms/upload/publications/ICNIRPUV2004.pdf (read as a summary, 2026-12-25)"
+  G5: "NBSIR 85-3195, table 6, after Babrauskas, https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir85-3195.pdf (read as a summary of a scanned page, 2026-12-25)"
+  G6: "PDHonline course M312, radiant heat flux from fire, https://pdhonline.com/courses/m312/Radiant%20Flux.pdf (teaching text, summary, 2026-12-25)"

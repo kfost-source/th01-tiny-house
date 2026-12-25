@@ -24,9 +24,9 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 2. Set the pan with its drain under the drinking tank.
 3. Insulate and heat the tanks that hang outside.
 
->i **The two trailers differ.** The places of the grey and waste tanks differ: see the drawing of your trailer. Neither trailer has a drawing yet.
+>i The places of the grey and waste tanks are not drawn yet.
 
-**Record point:** Fixings and the fill height. **Limit:** Holds with any one fixing open. (Source: SAF-08, SAF-35)
+**Hold point:** Fixings, fill height, and a broken tank tried with a hose before any tank is filled. **Limit:** Holds with any one fixing open. 200 L poured into the pan as through a 25 mm hole all runs outdoors. (Source: SAF-08, SAF-35)
 
 ## W2. Drains and vents {pagestep}
 
@@ -44,9 +44,9 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 
 1. Fall of at least 1 in 50 to the tank. Vent above the roof.
 2. Dry trap at every inlet except the toilet.
-3. Close the ends and put 10 inches of water gauge (2.5 kPa) of air on the pipes.
+3. Close the ends and do the test the inspector has named in writing.
 
-**Witness point:** Air test of the drains before anything covers them. **Limit:** 10 inches of water gauge holds. Holding time as the inspector asks. (Source: NOAH inspection guide, stage 3; code UNREAD)
+**Witness point:** Test of the drains before anything covers them. **Limit:** Kind of test, height and time: ask the inspector first, this step waits for the answer. (Source: code UNREAD. The NOAH guide names a 10 ft column of water, which may be a misprint for 10 inches)
 
 ## W3. Drinking water pipes and valves {pagestep}
 

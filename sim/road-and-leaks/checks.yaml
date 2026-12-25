@@ -1,0 +1,65 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inputs and pass limits of road_leaks.py: tests IT-51 to IT-54. Limits were committed before the program was written or run (0783a84) and not changed since; inputs marked ADDED or CORRECTED came later. SI units. ASSUMED unless a line says otherwise.
+limits:
+  IT-51: {rule: SAF-08, factor: 1.5, points: 4}                # with either of two fixings open the other holds 1.5 times the load and nothing tips over; at most 4 bolts in the panel to a fixing (PROPOSED)
+  IT-52: {rule: SAF-31, lane: 3.7}                             # one burst tyre at 88 km/h: the whole house stays in a 3.7 m lane
+  IT-53: {rule: SAF-35, over_rim: 0, past_pan: 0, alarm_s: 60} # 200 L through a 25 mm hole: nothing over the rim of the pan, no jet past its edge, sensor wet within 60 s
+  IT-54: {rule: SAF-34, bar: 3.5, valve_margin: 1.0, boil_c: 105}   # 3.5 bar or less from 8 to 65 C; temperature valve carries the whole heater power at 105 C or less
+loose:                      # IT-51
+  g: {up: 3.0, down: 3.0, forward: 0.8, side: 0.5}             # SAF-08, one at a time
+  bolt: {pull: [1000, 2000], shear: [1500, 3000]}              # N at yield, one insert glued into the foam panel; weak and good. Hand figure from the shear strength of the foam, no product
+  least: 2.0                # kg
+  sizes: interior/cad_blocks.csv                               # place, size and weight of each block, plan A
+  skip: [skylight, window, door, roof panel, side wall]      # by the first word(s) of the name. Glass and outside panels have their own tests, VT-07 and VT-24. CORRECTED after the first run: the outdoor units and the shelf over the window had been left out by mistake
+  uncounted: {water heater: 23, breaker panel: 5}              # kg, the plan has 0 for them; heater with its 15 L. ADDED after the review. The backup heater hangs outside
+  hung: [power bay, wall cupboards, shelf over the window]     # hang on a wall, so their weight also pulls the top bolts out. ADDED after the review
+  full: {drinking water: 200}                                  # kg, the same tank towed full by mistake. ADDED
+  aboard: {garden tanks: 33, "root trays, vines above": 15, dosing machine: 10, kitchen: 15, linen cabinet: 10, stairs: 10}   # kg of water, plants and belongings on the road; drinking tank empty, DEC-040
+burst:                      # IT-52
+  mass: 5670
+  hitch_share: [0.18, 0.21, 0.23]
+  axles: 5.67               # m behind the pin
+  rear: 8.25                # m, rear wall behind the pin
+  half_width: 1.21
+  wheel_y: 1.01
+  speed: 24.44
+  grip_per_load: [4.0, 5.7] # 1/rad, side stiffness of a tyre over its load; 5.7 sim/towing/inputs.yaml
+  left: 3                   # tyres that still steer
+  drag: {soft: 0.10, rim on the road: 0.30, wheel locked: 0.80}     # of the load the burst wheel still carries
+  carries: [0.3, 1.0]       # share of its old load on the burst wheel
+  swing: 2.0                # it swings past the steady angle, at most twice as far
+  off_centre: 0.20          # m, the driver is not in the middle of the lane
+  wind: {calm: 0, 8 m/s: 8, 12 m/s: 12}                        # m/s from the side, steady. ADDED after the review
+  curve_g: 0.15             # sideways push in a curve that its banking does not take up. ADDED after the review
+  side: {area: 20.4, centre: 4.38, full: 1.2, full_at: 40, air: 1.225}      # m2, m behind the pin, side force figure and the angle from which it counts in full: middle case of sim/road-and-parking. ADDED after the review
+  rating_kg: {load range F: 1449, load range G: 1851}          # one tyre, sim/gooseneck/inputs.yaml
+flood:                      # IT-53
+  tank: {litres: 200, block: drinking water, area: 0.62}       # place from the plan; m2 inside, plumbing.yaml on gate2/plumbing. CORRECTED after the review: the outside size was used
+  hole: 0.025
+  cd: 0.62
+  pan: {rim: 0.10, beyond: 0.03, area: 0.63}                   # m, m2; the pan is nowhere drawn. The area is what the wheel cover leaves free under the tank: CORRECTED after the review
+  drain: [0.025, 0.032, 0.040, 0.050]                          # m, inside
+  drain_cd: 0.5             # entry and short pipe
+  tilt: 0.03                # house off level
+  sensor: 0.005             # m of water that wets the sensor
+  house: {length: 5.676, width: 2.146}                         # m, inside, sun wall to far wall, plan A. ADDED with the question where the water runs
+  electric: [water treatment, water heater, dosing machine, kitchen, power bay, low power box, breaker panel, battery box, climate units, stacked shelves, "root trays, vines above", garden tanks]   # blocks with mains or 24 V parts in them. ADDED
+heater:                     # IT-54
+  litres: 15.0              # DEC-023
+  watts: 1440               # SOURCED, Bosch sheet, sim/water/inputs.yaml
+  cold: 8
+  hot: 65
+  vessel: [2, 3, 5, 8]      # L; 5 is drawn, 2 is what the parts search found
+  precharge: 1.2            # bar, sim/water/inputs.yaml
+  start: 2.7                # bar, the pump's cut-out: the worst start
+  cutout: 80                # CORRECTED after the first run to the plumbing design, DEC-041 on gate2/plumbing 9d45516: probe 65 C, own cut-out 80 C, maker's cut-out 95 C, own 5 L vessel on the heater's side of the check valve
+  hold: 65                  # ADDED, the same design
+  maker_cutout: 95          # ADDED, the same design
+  limit_cutout: 90          # C, SAF-34
+  stops:                    # ADDED. What takes the heat away, each with its own relay: which trouble does it see?
+    too hot: {probe at 65 C: 65, own cut-out: 80, maker's cut-out: 95, temperature valve: 99}
+    empty, house valve open: {no water at the top (LS-103): 1, pressure low for 20 s (PS-101): 1}
+    empty, house valve shut: {no water at the top (LS-103): 1}     # PS-101 sits before that valve and still sees pressure. CORRECTED after the review
+  vessel_air: [8, 35, 65]   # C, the air in the vessel at the end: it hangs 0.1 m from the heater. ADDED after the review
+  lost_charge: 0.0          # bar, a vessel nobody pumped up again. ADDED after the review
+  valve_watts: 3000         # W that a small temperature and pressure valve can carry away; to be read from a data sheet

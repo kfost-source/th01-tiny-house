@@ -1,0 +1,35 @@
+tank,fill,litres,hitch_kg,width_m,depth_mm,wave_hz,swings_kg
+drinking water,on the road,30,2.7,0.7,39,0.44,24
+drinking water,half,100.0,9.0,0.7,129,0.76,73
+drinking water,full,200,17.9,0.7,257,0.96,115
+grey water,half,60.0,-1.2,1.3,51,0.27,48
+grey water,full,120,-2.5,1.3,103,0.38,95
+waste,on the road,5,2.5,1.2,7,0.11,4
+waste,half,60.0,29.7,1.2,81,0.37,48
+waste,full,120,59.3,1.2,161,0.51,92
+garden,on the road,25,6.4,0.79,64,0.5,20
+garden,half,78.0,19.9,0.79,200,0.81,53
+garden,full,156,39.7,0.79,401,0.95,73
+caught water,half,12.5,5.9,0.49,94,0.93,9
+caught water,full,25,11.8,0.49,189,1.15,14
+
+sum,value
+"water damp carried into the rooms, L/day",8.013
+"light at the shelves, lux",1.701e+04
+"noise left for all others beside a 25 dBA garden, dBA",28.35
+"bolt load at 0.8 g braking, glue gone, kN each",2.051
+safety of that bolt on its allowed load,1.463
+"lift on a roof panel, 105 km/h + 20 m/s head wind, Pa",2073
+"lift on a roof panel, 105 km/h + 20 m/s head wind, kN",4.654
+"panel's rated load over that lift, 105 km/h + 20 m/s head wind",1.158
+"lift on a roof panel, 88 km/h + 20 m/s head wind, Pa",1694
+"lift on a roof panel, 88 km/h + 20 m/s head wind, kN",3.803
+"panel's rated load over that lift, 88 km/h + 20 m/s head wind",1.417
+"lift on a roof panel, parked, 45 m/s, Pa",1736
+"lift on a roof panel, parked, 45 m/s, kN",3.898
+"panel's rated load over that lift, parked, 45 m/s",1.382
+"drinking tank with a 25 mm hole, L/s at first",0.6614
+"hitch share with the waste tank full, %",20.43
+"hitch with the waste tank full, kg",1182
+"weight added with every tank full, kg",561
+"hitch with every tank full, kg",1240

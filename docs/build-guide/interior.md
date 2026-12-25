@@ -45,7 +45,7 @@ Linings, kitchen, bath and furniture. Leave the gaps that the shell needs to sta
 3. Fit two latches to every door and drawer.
 4. Set the hob with its fire lining.
 
->i **The two trailers differ.** Gooseneck: storage stairs and a table that folds away. Bumper-pull: base under the bed and two fixed benches.
+>i The stairs hold storage, and the table folds away.
 
 **Record point:** Fixings, gaps and latches. **Limit:** Every item over 2 kg holds with one fixing open. 20 mm of gap. (Source: SAF-08, DEC-027)
 
@@ -65,7 +65,7 @@ Linings, kitchen, bath and furniture. Leave the gaps that the shell needs to sta
 2. Hang one escape ladder at each window that needs it and climb down each one.
 3. Fit the lights on the way out, with their own battery.
 
->i **The two trailers differ.** Gooseneck: stairs, handrail and guard at the raised bed. Bumper-pull: no stairs, but a low bed that must leave 600 mm of way.
+>i The raised bed needs stairs, a handrail and a guard. It also needs a second way out; that is not solved.
 
 **Hold point:** Getting out in the dark. **Limit:** Each person on the ground within 60 s from the bed. Guard holds 0.9 kN. The present study says the second person needs 68 to 71 s. (Source: SYS-011, SAF-36, fire-and-escape.md)
 
