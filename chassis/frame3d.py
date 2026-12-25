@@ -44,9 +44,9 @@ class Frame:
         for (i, a), v in s.k.items(): Kg[6 * i + a, 6 * i + a] += v
         for (i, a), v in s.f.items(): P[6 * i + a] += v
             # stiff links between bars that are bolted together off centre
-        for i, j in s.links:
+        for i, j, *turn in s.links:                                     # a third entry: a bolt column of that stiffness, N/mm, free to turn about the axis across the house
             r = X[j] - X[i]; B = np.zeros((6, 12)); B[:, :6] = -np.eye(6); B[:, 6:] = np.eye(6); B[:3, 3:6] -= np.array([[0, r[2], -r[1]], [-r[2], 0, r[0]], [r[1], -r[0], 0]]); ix = [*range(6 * i, 6 * i + 6), *range(6 * j, 6 * j + 6)]
-            Kg[np.ix_(ix, ix)] += B.T @ np.diag([1e7] * 3 + [1e11] * 3) @ B
+            Kg[np.ix_(ix, ix)] += B.T @ np.diag([turn[0] if turn else 1e7] * 3 + [1e11, 0 if turn else 1e11, 1e11]) @ B
         s.u = np.linalg.solve(Kg, P); s.res = np.abs(Kg @ s.u - P).max(); return s
     def stress(s):
         """Per member: largest edge stress (axial + both bendings), web shear, and where."""

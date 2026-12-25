@@ -1,0 +1,21 @@
+crop,loop,nursery_days,first_harvest_days,harvest_days,plots,plants_m2,dli,photoperiod_h,ec_ms_cm,ph,eat,sources
+lettuce,leaves,18,26,4,6,35,14,16,1.5,5.8,leaves,"nursery 14 to 21 days, 21 to 35 days in the bed, 30 to 40 plants/m2, EC about 1.5: SOURCED UKY CCD-CP-63"
+chard,leaves,18,28,62,3,25,14,16,1.5,5.8,"leaves and stems",ASSUMED growing practice
+kale,leaves,18,35,70,2,16,14,16,1.5,5.8,leaves,ASSUMED growing practice
+spinach,leaves,10,25,10,2,60,14,14,1.5,5.8,leaves,ASSUMED growing practice; bolts in long days
+basil,leaves,18,21,45,2,40,14,16,1.5,5.8,leaves,"EC 1.0 to 1.6, pH 5.5 to 6.0 SOURCED OSU HLA-6722; days ASSUMED"
+parsley,leaves,28,35,90,1,40,14,16,1.5,5.8,leaves,ASSUMED growing practice
+green_onion,leaves,14,42,10,3,200,14,16,1.5,5.8,whole plant,ASSUMED growing practice
+radish,leaves,0,26,5,3,150,14,14,1.5,5.8,root and leaves,ASSUMED growing practice
+baby_carrot,leaves,0,60,12,2,250,14,16,1.5,5.8,root,ASSUMED growing practice
+beet,leaves,10,45,14,2,60,14,16,1.5,5.8,root and leaves,ASSUMED growing practice
+bush_pea,leaves,0,55,15,2,60,14,16,1.5,5.8,pods,ASSUMED growing practice
+tomato,fruit,28,60,60,2,9,20,16,2.0,5.8,ripe fruit only,"28 to 48 days from flower to ripe fruit at 21 to 26 C: SOURCED WUR 713304; rest ASSUMED"
+pepper,fruit,45,60,150,1,9,20,16,2.0,5.8,fruit,ASSUMED growing practice
+cucumber,fruit,24,31,59,3,4,20,16,2.0,5.8,fruit,"sow 3 to 4 weeks before, first fruit 31 days after transplanting: SOURCED Johnny's; harvest over about 12 weeks SOURCED ACES, cut to 59 days here"
+climbing_bean,fruit,0,55,35,1,12,20,16,2.0,5.8,"pods, cooked",ASSUMED growing practice
+strawberry,fruit,0,60,240,1,12,17,16,2.0,5.8,fruit,ASSUMED growing practice
+potato,roots,10,105,7,3,10,25,12,1.5,5.8,"tubers only, never green",harvest at 112 days SOURCED NASA film trial (NTRS 20040112117); 12 hours of light SOURCED NASA CR-177646 (reports/gate-1/weight-savings.md)
+sweet_potato,roots,14,40,85,1,8,25,12,1.5,5.8,roots and leaves,ASSUMED growing practice
+pea_shoot,water,0,9,2,5,0,11,16,0,6.0,shoots,"8 to 10 days, 150 g of seed a tray: SOURCED Utah State; up to 14 days at True Leaf Market"
+radish_microgreen,water,0,9,2,4,0,11,16,0,6.0,shoots,"8 to 12 days, 42 g of seed a tray: SOURCED Utah State"

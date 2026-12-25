@@ -1,0 +1,16 @@
+model equipment, parameters revision 11, job 102ac18ac3019d7b, 38 part numbers, 56 placed parts, mesh detail normal
+FreeCAD 26.3.0; STEP AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF {1 0 10303 442 1 1 4 }; Blender 5.3.1
+FreeCAD to STEP     PASS   1011 of 1011 checks
+    worst volume, share: 0 (limit 0.001)
+    worst box, mm: 0 (limit 0.1)
+    worst interface point, mm: 0 (limit 0.05)
+    worst center of gravity, mm: 0 (limit 1)
+FreeCAD to Blender  PASS   1179 of 1179 checks
+    worst volume, share: 2.12e-07 (limit 0.005)
+    worst box, mm: 0.000376 (limit 0.5)
+    worst interface point, mm: 0.000815 (limit 0.5)
+    worst center of gravity, mm: 5.26e-05 (limit 2)
+FreeCAD to Onshape  NOT RUN
+clash check PASS   6 close pairs in 1 states and 0 steps of movement, 0 unplanned
+mass drawn 1410.439 kg, center 4428.8, 4694.9, 403.2 mm (drawn parts only, travel state)
+RESULT: PASS, without Onshape

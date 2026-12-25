@@ -1,0 +1,163 @@
+# 3. Water
+
+>!! **DO NOT BUILD FROM THIS.** This house exists only on paper. No drawing is released, no licensed person has read it, and nothing here has been built or tested.
+
+Four kinds of water that must never meet. Every pipe is tested before anything covers it.
+
+{{BOM}}
+
+## W1. Hang and strap the tanks {pagestep}
+
+**Time:** 45 person-hours (25 to 80), a guess. **People:** 2. **Skill:** experienced hobby builder.
+
+**First finish:** S10.
+
+>!! Working under the house. A full tank comes loose on the road.
+
+* [Tanks made to size]{Qty: 3}
+* [Pans with drain and sensor]{Qty: Some}
+* [Common hand tools]{Qty: 1, Cat: tool}
+* [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
+* [Four bottle jacks, 5 t each, and a trolley jack]{Qty: 1, Cat: tool}
+
+1. Put the tanks made to size on their brackets, each with two separate fixings.
+2. Set the pan with its drain under the drinking tank.
+3. Insulate and heat the tanks that hang outside.
+
+>i **The two trailers differ.** The places of the grey and waste tanks differ: see the drawing of your trailer. Neither trailer has a drawing yet.
+
+**Record point:** Fixings and the fill height. **Limit:** Holds with any one fixing open. (Source: SAF-08, SAF-35)
+
+## W2. Drains and vents {pagestep}
+
+**Time:** 36 person-hours (20 to 60), a guess. **People:** 1. **Skill:** experienced hobby builder.
+
+**First finish:** W1.
+
+>! **Licensed person:** licensed plumber. See [who must do what](licensed.md).
+
+>!! Sewer gas in the bedroom.
+
+* [Drain pipes, vents, dry traps]{Qty: Some}
+* [Common hand tools]{Qty: 1, Cat: tool}
+* [Low-pressure gauge and air pump for drains]{Qty: 1, Cat: tool}
+
+1. Fall of at least 1 in 50 to the tank. Vent above the roof.
+2. Dry trap at every inlet except the toilet.
+3. Close the ends and put 10 inches of water gauge (2.5 kPa) of air on the pipes.
+
+**Witness point:** Air test of the drains before anything covers them. **Limit:** 10 inches of water gauge holds. Holding time as the inspector asks. (Source: NOAH inspection guide, stage 3; code UNREAD)
+
+## W3. Drinking water pipes and valves {pagestep}
+
+**Time:** 60 person-hours (35 to 100), a guess. **People:** 1. **Skill:** experienced hobby builder.
+
+**First finish:** W1.
+
+>! **Licensed person:** licensed plumber. See [who must do what](licensed.md).
+
+>!! Plant food or sewage in the drinking water.
+
+* [Drinking water pipes, valves, pump, tap switches]{Qty: Some}
+* [Common hand tools]{Qty: 1, Cat: tool}
+* [Line laser, long tape, and a string line]{Qty: 1, Cat: tool}
+
+1. Colour and label the four kinds of water before the first pipe goes in.
+2. Leave an open drop of 25 mm or more wherever drinking water meets anything else.
+3. Slope every pipe to its frost drain. No dead end longer than 1 m.
+4. Fit main valve, quick valve, relief valve at 4 bar and the expansion vessel.
+
+**Witness point:** Open drops and labels, against the water diagram. **Limit:** 25 mm or more and twice the pipe bore. `python water/check_system.py` passes for the pipes as built. (Source: SAF-11, DEC-023)
+
+## W4. Pressure test before covering {pagestep}
+
+**Time:** 12 person-hours (6 to 25), a guess. **People:** 2. **Skill:** experienced hobby builder. **Then wait** 1 days.
+
+**First finish:** W3, W2.
+
+>! **Licensed person:** licensed plumber. See [who must do what](licensed.md).
+
+>!! Never test water pipes with compressed air: a break throws parts.
+
+* [Water pressure pump with gauge]{Qty: 1, Cat: tool}
+* [Common hand tools]{Qty: 1, Cat: tool}
+
+1. Fill with water, let the air out, and raise the pressure with the parts that cannot take it left out.
+2. Look at every joint with a dry paper towel.
+3. Take photographs of all pipes with a ruler in the picture.
+
+**Witness point:** Water pressure. **Limit:** 100 psi (6.9 bar) on the bare pipes, as the label scheme asks. No drop, no wet joint. (Source: NOAH inspection guide, stage 3; code UNREAD)
+
+## W5. Heater, pump, filters and light {pagestep}
+
+**Time:** 35 person-hours (20 to 60), a guess. **People:** 1. **Skill:** experienced hobby builder.
+
+**First finish:** W4, I1, E8.
+
+>! **Licensed person:** licensed plumber; licensed electrician. See [who must do what](licensed.md).
+
+>!! Empty heater burns out. Burst heater. Ultraviolet light in the eyes.
+
+* [Water heater, two probes, 4 bar valve, valve for temperature and pressure, cut-out, mixers]{Qty: Some}
+* [Ultraviolet units with lid switch]{Qty: 2}
+* [Common hand tools]{Qty: 1, Cat: tool}
+* [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
+
+1. Fit the heater with two water probes, each on its own relay, and the cut-out that is reset by hand.
+2. Fit **both** safety valves: the one that opens at 4 bar, and a second one for temperature and pressure. Lead both to a drain that can be seen.
+3. Fit the tap mixers and the shower valve.
+4. Fit the lid switch of the ultraviolet lamp and try it with a paper card, never by eye.
+
+**Hold point:** Heater locks, both valves and tap heat. **Limit:** No power with the tank empty or half full, 10 of 10 times. First valve opens at 4 bar, cut-out acts at 90 °C or less, second valve opens at 99 °C or less. 49 °C or less at every tap. Try the valves on a bench, outdoors, as the plumber decides. (Source: SAF-34, SAF-18, SAF-24)
+
+## W6. Shower, basin, toilet and sink {pagestep}
+
+**Time:** 36 person-hours (20 to 60), a guess. **People:** 1. **Skill:** experienced hobby builder.
+
+**First finish:** W5, I1.
+
+>!! Leak behind the shower.
+
+* [Shower, basin, toilet, sink]{Qty: Some}
+* [Common hand tools]{Qty: 1, Cat: tool}
+
+1. Connect and leave every joint reachable.
+2. Set the toilet straight over its tank and check the seal.
+3. Leave the loop shower locked off.
+
+**Record point:** Each fitting run for 10 minutes. **Limit:** No drop. Every drain empties. (Source: SYS-009)
+
+## W7. Clean, flush and send samples {pagestep}
+
+**Time:** 14 person-hours (8 to 25), a guess. **People:** 1. **Skill:** careful beginner. **Then wait** 21 days.
+
+**First finish:** W6, E6, K4, C4, D3.
+
+>! **Licensed person:** accredited water laboratory. See [who must do what](licensed.md).
+
+>!! No chlorine near the dosing machine's acid: poisonous gas.
+
+* [Common hand tools]{Qty: 1, Cat: tool}
+
+1. Clean tank and pipes by the method the water specialist chose. It is not chosen yet.
+2. Flush until a test strip shows no chlorine in tank, pipes and drains. **Take every chlorine product out of the house for good.** Only then may acid come in, step D4.
+3. Let the house stand for 14 days with no tap opened, then take the samples in the laboratory's own bottles.
+4. Nobody drinks from the taps until the results are back.
+
+**Hold point:** Laboratory report. **Limit:** No coliform bacteria in 100 mL. Legionella under 1 colony per mL after 14 idle days. No chlorine left in the drains, no chlorine product aboard. (Source: SAF-11, SAF-12, SAF-15)
+
+
+[Tanks made to size]: Parts.yaml#tanks
+[Pans with drain and sensor]: Parts.yaml#pans
+[Common hand tools]: Tools.yaml#hand
+[Torque wrenches, 5 to 300 N·m, with a calibration paper]: Tools.yaml#torque
+[Four bottle jacks, 5 t each, and a trolley jack]: Tools.yaml#jacks
+[Drain pipes, vents, dry traps]: Parts.yaml#drainparts
+[Low-pressure gauge and air pump for drains]: Tools.yaml#airgauge
+[Drinking water pipes, valves, pump, tap switches]: Parts.yaml#freshparts
+[Line laser, long tape, and a string line]: Tools.yaml#laser
+[Water pressure pump with gauge]: Tools.yaml#pressure
+[Water heater, two probes, 4 bar valve, valve for temperature and pressure, cut-out, mixers]: Parts.yaml#heaterparts
+[Ultraviolet units with lid switch]: Parts.yaml#uv
+[Multimeter, insulation tester and earth resistance meter]: Tools.yaml#meter
+[Shower, basin, toilet, sink]: Parts.yaml#bathparts

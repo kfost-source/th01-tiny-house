@@ -1,0 +1,2281 @@
+{
+ "dew_room": 11.610584037368278,
+ "dew_garden": 16.274037613700088,
+ "need_room": 0.6971156141086541,
+ "need_garden": 0.8210636754281277,
+ "extra_heat_W_K": {
+  "wall to floor": 0.45721163662758163,
+  "wall to roof": 0.30390623918569803,
+  "wall corner": 0.19929908381278671
+ },
+ "extra_heat_aluminium_W_K": {
+  "wall to floor": 7.129377432335707,
+  "wall to roof": 6.621916453712297,
+  "wall corner": 1.5939570935484644
+ },
+ "behind_a_cupboard": {
+  "wall to floor": 13.708470633158484,
+  "wall to roof": 14.921161848999166,
+  "wall corner": 14.557984335457663,
+  "wheel cover": 11.317528625271098,
+  "corner, two walls and floor": 9.4192683361974,
+  "corner, two walls and roof": 11.307922490868071
+ },
+ "finer": [
+  {
+   "joint": "wall to floor",
+   "build": "foam to foam",
+   "rsi": 0.25,
+   "t_min": 16.15434073347312,
+   "f": 0.8436884107571975,
+   "at": [
+    139,
+    141,
+    500
+   ],
+   "heat_balance": -6.412648190234904e-13,
+   "cells": 22730,
+   "change": -0.009677769861326624
+  },
+  {
+   "joint": "wall to roof",
+   "build": "foam to foam",
+   "rsi": 0.25,
+   "t_min": 17.153281234367554,
+   "f": 0.8759122978828243,
+   "at": [
+    139,
+    124,
+    500
+   ],
+   "heat_balance": -5.000444502911705e-13,
+   "cells": 18873,
+   "change": -0.01722691562716605
+  },
+  {
+   "joint": "wall corner",
+   "build": "foam to foam",
+   "rsi": 0.25,
+   "t_min": 16.8890352451765,
+   "f": 0.867388233715371,
+   "at": [
+    139,
+    139,
+    500
+   ],
+   "heat_balance": -8.695266728864226e-13,
+   "cells": 18560,
+   "change": -0.02037215687452587
+  },
+  {
+   "joint": "window edge",
+   "build": "glass-fibre frame, glass 30 mm deep",
+   "rsi": 0.25,
+   "t_min": 12.557301997360426,
+   "f": 0.727654903140659,
+   "at": [
+    100,
+    406,
+    500
+   ],
+   "heat_balance": 4.172662215751188e-12,
+   "cells": 25512,
+   "change": 0.005642686058017432
+  },
+  {
+   "joint": "skylight edge",
+   "build": "100 mm foam curb",
+   "rsi": 0.25,
+   "t_min": 12.42937865803039,
+   "f": 0.7235283438074319,
+   "at": [
+    -34,
+    418,
+    500
+   ],
+   "heat_balance": -3.7054803669889225e-12,
+   "cells": 25330,
+   "change": -0.010770458540166672
+  },
+  {
+   "joint": "wheel cover",
+   "build": "40 mm PVC, inner skin cut",
+   "rsi": 0.25,
+   "t_min": 14.667125063727742,
+   "f": 0.795713711733153,
+   "at": [
+    137,
+    239,
+    500
+   ],
+   "heat_balance": 5.3290705182007514e-14,
+   "cells": 20237,
+   "change": -0.026606869791978127
+  },
+  {
+   "joint": "door sill",
+   "build": "two seals",
+   "rsi": 0.25,
+   "t_min": 10.718731677899523,
+   "f": 0.6683461831580492,
+   "at": [
+    56,
+    167,
+    500
+   ],
+   "heat_balance": -1.120881165661558e-12,
+   "cells": 22065,
+   "change": 0.0317372079532241
+  },
+  {
+   "joint": "inverter bay wall",
+   "build": "50 mm foam, skin cut, bay lined",
+   "rsi": 0.25,
+   "t_min": 15.717716690904723,
+   "f": 0.829603764222733,
+   "at": [
+    137,
+    452,
+    500
+   ],
+   "heat_balance": 3.135269821541442e-12,
+   "cells": 18097,
+   "change": -0.028588229337362492
+  },
+  {
+   "joint": "frame bolt",
+   "build": "blind insert",
+   "rsi": 0.25,
+   "t_min": 19.14218262603725,
+   "f": 0.9400704072915242,
+   "at": [
+    1,
+    1,
+    139
+   ],
+   "heat_balance": 3.9867864565223954e-10,
+   "cells": 40437,
+   "change": -0.0005963488090863223
+  },
+  {
+   "joint": "gooseneck step",
+   "build": "beam",
+   "rsi": 0.25,
+   "t_min": 19.183452483019583,
+   "f": 0.9414016930006317,
+   "at": [
+    137,
+    -450,
+    500
+   ],
+   "heat_balance": 8.7220008992972e-11,
+   "cells": 21834,
+   "change": -1.625129755211674e-06
+  },
+  {
+   "joint": "window corner",
+   "build": "glass-fibre frame, glass 30 mm deep",
+   "rsi": 0.25,
+   "t_min": 10.796068111956155,
+   "f": 0.6708409068372952,
+   "at": [
+    77,
+    471,
+    471
+   ],
+   "heat_balance": 8.649410077055109e-10,
+   "cells": 189966,
+   "change": -0.09798864835669718
+  },
+  {
+   "joint": "skylight corner",
+   "build": "100 mm foam curb",
+   "rsi": 0.25,
+   "t_min": 9.492783873573053,
+   "f": 0.6287994797926791,
+   "at": [
+    -34,
+    401,
+    401
+   ],
+   "heat_balance": 4.341959236597859e-09,
+   "cells": 294115,
+   "change": -0.11634577382404032
+  },
+  {
+   "joint": "bay, wall and floor",
+   "build": "50 mm foam, skin cut, bay lined",
+   "rsi": 0.25,
+   "t_min": 12.18146724698177,
+   "f": 0.715531201515541,
+   "at": [
+    140,
+    353,
+    141
+   ],
+   "heat_balance": 2.962302270148598e-08,
+   "cells": 182976,
+   "change": -0.16777820928863996
+  },
+  {
+   "joint": "corner, two walls and floor",
+   "build": "foam to foam",
+   "rsi": 0.25,
+   "t_min": 12.21030186033006,
+   "f": 0.7164613503332278,
+   "at": [
+    140,
+    140,
+    141
+   ],
+   "heat_balance": 7.832138049224113e-09,
+   "cells": 214027,
+   "change": -0.1204806760249788
+  },
+  {
+   "joint": "corner, two walls and roof",
+   "build": "foam to foam",
+   "rsi": 0.25,
+   "t_min": 13.99497544468979,
+   "f": 0.7740314659577351,
+   "at": [
+    140,
+    139,
+    125
+   ],
+   "heat_balance": 1.0270319261707073e-08,
+   "cells": 181259,
+   "change": -0.11492731069075646
+  }
+ ],
+ "rows": [
+  {
+   "joint": "wall to floor",
+   "build": "aluminium",
+   "rsi": 0.13,
+   "t_min": -5.073518820432035,
+   "f": 0.15891874772799885,
+   "at": [
+    137,
+    143,
+    500
+   ],
+   "heat_balance": -1.2785505987267243e-10,
+   "cells": 9339,
+   "psi": 0.41585262671113554
+  },
+  {
+   "joint": "wall to floor",
+   "build": "aluminium",
+   "rsi": 0.2,
+   "t_min": -6.279826797716442,
+   "f": 0.12000558717043736,
+   "at": [
+    137,
+    143,
+    500
+   ],
+   "heat_balance": -1.367901347748557e-10,
+   "cells": 9339
+  },
+  {
+   "joint": "wall to floor",
+   "build": "aluminium",
+   "rsi": 0.25,
+   "t_min": -6.7854174216781935,
+   "f": 0.10369621220392924,
+   "at": [
+    137,
+    143,
+    500
+   ],
+   "heat_balance": -1.5082157744927827e-10,
+   "cells": 9339
+  },
+  {
+   "joint": "wall to floor",
+   "build": "channel",
+   "rsi": 0.13,
+   "t_min": 16.75923411957836,
+   "f": 0.86320110063156,
+   "at": [
+    139,
+    142,
+    500
+   ],
+   "heat_balance": 5.586642259913788e-13,
+   "cells": 8490,
+   "psi": 0.03566219006440688
+  },
+  {
+   "joint": "wall to floor",
+   "build": "channel",
+   "rsi": 0.2,
+   "t_min": 15.640789282222794,
+   "f": 0.8271222349104127,
+   "at": [
+    139,
+    142,
+    500
+   ],
+   "heat_balance": 2.6556534749033744e-13,
+   "cells": 8490
+  },
+  {
+   "joint": "wall to floor",
+   "build": "channel",
+   "rsi": 0.25,
+   "t_min": 14.955859480368554,
+   "f": 0.8050277251731791,
+   "at": [
+    139,
+    142,
+    500
+   ],
+   "heat_balance": 3.6060043839825084e-13,
+   "cells": 8490
+  },
+  {
+   "joint": "wall to floor",
+   "build": "foam to foam",
+   "rsi": 0.13,
+   "t_min": 17.74055980430424,
+   "f": 0.894856767880782,
+   "at": [
+    140,
+    141,
+    500
+   ],
+   "heat_balance": 4.707345624410664e-14,
+   "cells": 8191,
+   "psi": 0.026668900876550494
+  },
+  {
+   "joint": "wall to floor",
+   "build": "foam to foam",
+   "rsi": 0.2,
+   "t_min": 16.77191881883591,
+   "f": 0.8636102844785778,
+   "at": [
+    140,
+    141,
+    500
+   ],
+   "heat_balance": -4.11226608321158e-13,
+   "cells": 8191
+  },
+  {
+   "joint": "wall to floor",
+   "build": "foam to foam",
+   "rsi": 0.25,
+   "t_min": 16.164018503334447,
+   "f": 0.8440005968817563,
+   "at": [
+    140,
+    141,
+    500
+   ],
+   "heat_balance": -2.7267077484793845e-13,
+   "cells": 8191
+  },
+  {
+   "joint": "wall to floor",
+   "build": "wall runs past the floor",
+   "rsi": 0.13,
+   "t_min": 18.470220621552002,
+   "f": 0.9183942135984516,
+   "at": [
+    140,
+    141,
+    500
+   ],
+   "heat_balance": 7.380762667708041e-13,
+   "cells": 8191,
+   "psi": 0.020512761660575668
+  },
+  {
+   "joint": "wall to floor",
+   "build": "wall runs past the floor",
+   "rsi": 0.2,
+   "t_min": 17.619310113265982,
+   "f": 0.8909454875247091,
+   "at": [
+    140,
+    141,
+    500
+   ],
+   "heat_balance": 1.376676550535194e-13,
+   "cells": 8191
+  },
+  {
+   "joint": "wall to floor",
+   "build": "wall runs past the floor",
+   "rsi": 0.25,
+   "t_min": 17.073095278745225,
+   "f": 0.8733256541530717,
+   "at": [
+    140,
+    141,
+    500
+   ],
+   "heat_balance": 3.5793590313915047e-13,
+   "cells": 8191
+  },
+  {
+   "joint": "wall to floor",
+   "build": "trim",
+   "rsi": 0.13,
+   "t_min": 17.731166813269294,
+   "f": 0.8945537681699772,
+   "at": [
+    140,
+    141,
+    500
+   ],
+   "heat_balance": -2.717470692914503e-11,
+   "cells": 8375,
+   "psi": 0.026846672569107027
+  },
+  {
+   "joint": "wall to floor",
+   "build": "trim",
+   "rsi": 0.2,
+   "t_min": 16.760376894465338,
+   "f": 0.8632379643375916,
+   "at": [
+    140,
+    141,
+    500
+   ],
+   "heat_balance": -3.249311930630938e-11,
+   "cells": 8375
+  },
+  {
+   "joint": "wall to floor",
+   "build": "trim",
+   "rsi": 0.25,
+   "t_min": 16.151259071956027,
+   "f": 0.8435890023211622,
+   "at": [
+    140,
+    141,
+    500
+   ],
+   "heat_balance": -3.1312730186527915e-11,
+   "cells": 8375
+  },
+  {
+   "joint": "wall to floor",
+   "build": "frame",
+   "rsi": 0.13,
+   "t_min": 17.867738001951693,
+   "f": 0.8989592903855385,
+   "at": [
+    140,
+    141,
+    500
+   ],
+   "heat_balance": -2.433253598610463e-11,
+   "cells": 9777,
+   "psi": 0.015231239125308882
+  },
+  {
+   "joint": "wall to floor",
+   "build": "frame",
+   "rsi": 0.2,
+   "t_min": 16.93724676161142,
+   "f": 0.868943443922949,
+   "at": [
+    140,
+    141,
+    500
+   ],
+   "heat_balance": -2.7838176208661025e-11,
+   "cells": 9777
+  },
+  {
+   "joint": "wall to floor",
+   "build": "frame",
+   "rsi": 0.25,
+   "t_min": 16.35277862673678,
+   "f": 0.8500896331205412,
+   "at": [
+    140,
+    141,
+    500
+   ],
+   "heat_balance": -1.2670753335441987e-11,
+   "cells": 9777
+  },
+  {
+   "joint": "wall to roof",
+   "build": "aluminium",
+   "rsi": 0.13,
+   "t_min": -5.534291930440695,
+   "f": 0.14405509901804212,
+   "at": [
+    137,
+    126,
+    500
+   ],
+   "heat_balance": -7.16759984698001e-11,
+   "cells": 8063,
+   "psi": 0.38625270961924274
+  },
+  {
+   "joint": "wall to roof",
+   "build": "aluminium",
+   "rsi": 0.2,
+   "t_min": -6.675044784202413,
+   "f": 0.1072566198644383,
+   "at": [
+    137,
+    126,
+    500
+   ],
+   "heat_balance": -7.649525457509299e-11,
+   "cells": 8063
+  },
+  {
+   "joint": "wall to roof",
+   "build": "aluminium",
+   "rsi": 0.25,
+   "t_min": -7.1465909973612725,
+   "f": 0.09204545169802347,
+   "at": [
+    137,
+    126,
+    500
+   ],
+   "heat_balance": -9.425527025541669e-11,
+   "cells": 8063
+  },
+  {
+   "joint": "wall to roof",
+   "build": "channel",
+   "rsi": 0.13,
+   "t_min": 17.248965495900308,
+   "f": 0.8789988869645261,
+   "at": [
+    139,
+    124,
+    500
+   ],
+   "heat_balance": 5.488942633746774e-13,
+   "cells": 6930,
+   "psi": 0.0273667980787603
+  },
+  {
+   "joint": "wall to roof",
+   "build": "channel",
+   "rsi": 0.2,
+   "t_min": 16.214357370987763,
+   "f": 0.8456244313221859,
+   "at": [
+    139,
+    124,
+    500
+   ],
+   "heat_balance": 7.336353746723034e-13,
+   "cells": 6930
+  },
+  {
+   "joint": "wall to roof",
+   "build": "channel",
+   "rsi": 0.25,
+   "t_min": 15.573122331531142,
+   "f": 0.8249394300493916,
+   "at": [
+    139,
+    124,
+    500
+   ],
+   "heat_balance": 8.109068971862143e-13,
+   "cells": 6930
+  },
+  {
+   "joint": "wall to roof",
+   "build": "foam to foam",
+   "rsi": 0.13,
+   "t_min": 18.54270387097492,
+   "f": 0.9207323829346747,
+   "at": [
+    139,
+    124,
+    500
+   ],
+   "heat_balance": 1.0302869668521453e-13,
+   "cells": 6657,
+   "psi": 0.017726682173687475
+  },
+  {
+   "joint": "wall to roof",
+   "build": "foam to foam",
+   "rsi": 0.2,
+   "t_min": 17.707626565258273,
+   "f": 0.893794405330912,
+   "at": [
+    139,
+    124,
+    500
+   ],
+   "heat_balance": 1.0658141036401503e-13,
+   "cells": 6657
+  },
+  {
+   "joint": "wall to roof",
+   "build": "foam to foam",
+   "rsi": 0.25,
+   "t_min": 17.17050814999472,
+   "f": 0.8764680048385394,
+   "at": [
+    139,
+    124,
+    500
+   ],
+   "heat_balance": 3.1796787425264483e-13,
+   "cells": 6657
+  },
+  {
+   "joint": "wall corner",
+   "build": "aluminium",
+   "rsi": 0.13,
+   "t_min": -4.294505463110728,
+   "f": 0.1840482108673959,
+   "at": [
+    137,
+    138,
+    500
+   ],
+   "heat_balance": -6.144418307485466e-12,
+   "cells": 9527,
+   "psi": 0.16331527597832626
+  },
+  {
+   "joint": "wall corner",
+   "build": "aluminium",
+   "rsi": 0.2,
+   "t_min": -5.363485634327443,
+   "f": 0.1495649795378244,
+   "at": [
+    137,
+    138,
+    500
+   ],
+   "heat_balance": -4.3227643686805095e-11,
+   "cells": 9527
+  },
+  {
+   "joint": "wall corner",
+   "build": "aluminium",
+   "rsi": 0.25,
+   "t_min": -5.851480852231191,
+   "f": 0.13382319831512288,
+   "at": [
+    137,
+    138,
+    500
+   ],
+   "heat_balance": -1.2509104863056564e-11,
+   "cells": 9527
+  },
+  {
+   "joint": "wall corner",
+   "build": "channel",
+   "rsi": 0.13,
+   "t_min": 17.210330033033202,
+   "f": 0.8777525817107484,
+   "at": [
+    139,
+    140,
+    500
+   ],
+   "heat_balance": 7.638334409421077e-13,
+   "cells": 6764,
+   "psi": 0.029663931929531595
+  },
+  {
+   "joint": "wall corner",
+   "build": "channel",
+   "rsi": 0.2,
+   "t_min": 16.142607535273402,
+   "f": 0.8433099204926904,
+   "at": [
+    139,
+    140,
+    500
+   ],
+   "heat_balance": 6.31494856406789e-13,
+   "cells": 6764
+  },
+  {
+   "joint": "wall corner",
+   "build": "channel",
+   "rsi": 0.25,
+   "t_min": 15.481250798275552,
+   "f": 0.8219758322024372,
+   "at": [
+    139,
+    140,
+    500
+   ],
+   "heat_balance": 6.332712132461893e-13,
+   "cells": 6764
+  },
+  {
+   "joint": "wall corner",
+   "build": "foam to foam",
+   "rsi": 0.13,
+   "t_min": 18.360512605756437,
+   "f": 0.9148552453469818,
+   "at": [
+    139,
+    140,
+    500
+   ],
+   "heat_balance": -2.788880237858393e-13,
+   "cells": 6059,
+   "psi": 0.02041998809557241
+  },
+  {
+   "joint": "wall corner",
+   "build": "foam to foam",
+   "rsi": 0.2,
+   "t_min": 17.475765960619377,
+   "f": 0.8863150309877218,
+   "at": [
+    139,
+    140,
+    500
+   ],
+   "heat_balance": -4.796163466380676e-13,
+   "cells": 6059
+  },
+  {
+   "joint": "wall corner",
+   "build": "foam to foam",
+   "rsi": 0.25,
+   "t_min": 16.909407402051027,
+   "f": 0.8680454000661622,
+   "at": [
+    139,
+    140,
+    500
+   ],
+   "heat_balance": -4.75175454539567e-13,
+   "cells": 6059
+  },
+  {
+   "joint": "window edge",
+   "build": "aluminium frame",
+   "rsi": 0.13,
+   "t_min": -0.1305341850723707,
+   "f": 0.31836986499766545,
+   "at": [
+    100,
+    400,
+    500
+   ],
+   "heat_balance": 6.508571459562518e-12,
+   "cells": 8225
+  },
+  {
+   "joint": "window edge",
+   "build": "aluminium frame",
+   "rsi": 0.2,
+   "t_min": -2.368588339925843,
+   "f": 0.24617456967981152,
+   "at": [
+    100,
+    400,
+    500
+   ],
+   "heat_balance": 5.329070518200751e-12,
+   "cells": 8225
+  },
+  {
+   "joint": "window edge",
+   "build": "aluminium frame",
+   "rsi": 0.25,
+   "t_min": -3.3878043768947563,
+   "f": 0.21329663300339496,
+   "at": [
+    100,
+    406,
+    500
+   ],
+   "heat_balance": 2.326316916878568e-11,
+   "cells": 8225
+  },
+  {
+   "joint": "window edge",
+   "build": "glass-fibre frame",
+   "rsi": 0.13,
+   "t_min": 14.51937051743879,
+   "f": 0.7909474360464126,
+   "at": [
+    77,
+    460,
+    500
+   ],
+   "heat_balance": 4.75175454539567e-12,
+   "cells": 8225
+  },
+  {
+   "joint": "window edge",
+   "build": "glass-fibre frame",
+   "rsi": 0.2,
+   "t_min": 12.713088241977603,
+   "f": 0.7326802658702453,
+   "at": [
+    77,
+    460,
+    500
+   ],
+   "heat_balance": 3.653966018646315e-12,
+   "cells": 8225
+  },
+  {
+   "joint": "window edge",
+   "build": "glass-fibre frame",
+   "rsi": 0.25,
+   "t_min": 11.624327212098411,
+   "f": 0.6975589423257552,
+   "at": [
+    77,
+    460,
+    500
+   ],
+   "heat_balance": 4.392930463836819e-12,
+   "cells": 8225
+  },
+  {
+   "joint": "window edge",
+   "build": "glass-fibre frame, glass 30 mm deep",
+   "rsi": 0.13,
+   "t_min": 15.246330134764284,
+   "f": 0.8143977462827189,
+   "at": [
+    100,
+    406,
+    500
+   ],
+   "heat_balance": 2.0303758674344863e-12,
+   "cells": 8470
+  },
+  {
+   "joint": "window edge",
+   "build": "glass-fibre frame, glass 30 mm deep",
+   "rsi": 0.2,
+   "t_min": 13.561041320235123,
+   "f": 0.7600335909753265,
+   "at": [
+    100,
+    406,
+    500
+   ],
+   "heat_balance": 9.663381206337363e-13,
+   "cells": 8470
+  },
+  {
+   "joint": "window edge",
+   "build": "glass-fibre frame, glass 30 mm deep",
+   "rsi": 0.25,
+   "t_min": 12.551659311302409,
+   "f": 0.7274728810097552,
+   "at": [
+    100,
+    406,
+    500
+   ],
+   "heat_balance": 1.2789769243681803e-12,
+   "cells": 8470
+  },
+  {
+   "joint": "window edge",
+   "build": "lined opening",
+   "rsi": 0.13,
+   "t_min": 14.502636829948145,
+   "f": 0.7904076396757466,
+   "at": [
+    77,
+    460,
+    500
+   ],
+   "heat_balance": 4.9116266609416925e-12,
+   "cells": 9613
+  },
+  {
+   "joint": "window edge",
+   "build": "lined opening",
+   "rsi": 0.2,
+   "t_min": 12.721797811106354,
+   "f": 0.7329612197131082,
+   "at": [
+    77,
+    460,
+    500
+   ],
+   "heat_balance": 3.8831160509289475e-12,
+   "cells": 9613
+  },
+  {
+   "joint": "window edge",
+   "build": "lined opening",
+   "rsi": 0.25,
+   "t_min": 11.656034754117492,
+   "f": 0.6985817662618545,
+   "at": [
+    77,
+    460,
+    500
+   ],
+   "heat_balance": 4.765965400110872e-12,
+   "cells": 9613
+  },
+  {
+   "joint": "window edge",
+   "build": "lined, frame flush outside",
+   "rsi": 0.13,
+   "t_min": 14.458107349876247,
+   "f": 0.7889712048347176,
+   "at": [
+    47,
+    460,
+    500
+   ],
+   "heat_balance": 2.8332891588433995e-12,
+   "cells": 9072
+  },
+  {
+   "joint": "window edge",
+   "build": "lined, frame flush outside",
+   "rsi": 0.2,
+   "t_min": 12.655038555518727,
+   "f": 0.7308076953393139,
+   "at": [
+    47,
+    460,
+    500
+   ],
+   "heat_balance": 1.6786572132332367e-12,
+   "cells": 9072
+  },
+  {
+   "joint": "window edge",
+   "build": "lined, frame flush outside",
+   "rsi": 0.25,
+   "t_min": 11.575882183004271,
+   "f": 0.6959961994517507,
+   "at": [
+    47,
+    460,
+    500
+   ],
+   "heat_balance": 2.234656903965515e-12,
+   "cells": 9072
+  },
+  {
+   "joint": "window edge",
+   "build": "lined, frame 50 mm in",
+   "rsi": 0.13,
+   "t_min": 14.537553330005327,
+   "f": 0.7915339783872686,
+   "at": [
+    97,
+    460,
+    500
+   ],
+   "heat_balance": 5.293543381412746e-12,
+   "cells": 9401
+  },
+  {
+   "joint": "window edge",
+   "build": "lined, frame 50 mm in",
+   "rsi": 0.2,
+   "t_min": 12.769837068148234,
+   "f": 0.7345108731660721,
+   "at": [
+    97,
+    460,
+    500
+   ],
+   "heat_balance": 4.225952920933196e-12,
+   "cells": 9401
+  },
+  {
+   "joint": "window edge",
+   "build": "lined, frame 50 mm in",
+   "rsi": 0.25,
+   "t_min": 11.70982217982012,
+   "f": 0.7003168445103265,
+   "at": [
+    97,
+    460,
+    500
+   ],
+   "heat_balance": 4.988010005035903e-12,
+   "cells": 9401
+  },
+  {
+   "joint": "window edge",
+   "build": "lined, vacuum pane inside",
+   "rsi": 0.13,
+   "t_min": 13.756235541406259,
+   "f": 0.7663301787550406,
+   "at": [
+    77,
+    460,
+    500
+   ],
+   "heat_balance": -5.133671265866724e-13,
+   "cells": 9613
+  },
+  {
+   "joint": "window edge",
+   "build": "lined, vacuum pane inside",
+   "rsi": 0.2,
+   "t_min": 11.872945090545274,
+   "f": 0.7055788738885572,
+   "at": [
+    77,
+    460,
+    500
+   ],
+   "heat_balance": 5.844214001626824e-13,
+   "cells": 9613
+  },
+  {
+   "joint": "window edge",
+   "build": "lined, vacuum pane inside",
+   "rsi": 0.25,
+   "t_min": 10.768354502055614,
+   "f": 0.6699469194211489,
+   "at": [
+    77,
+    460,
+    500
+   ],
+   "heat_balance": 2.1316282072803006e-13,
+   "cells": 9613
+  },
+  {
+   "joint": "window edge",
+   "build": "lined, vacuum pane alone",
+   "rsi": 0.13,
+   "t_min": 8.966439007447322,
+   "f": 0.6118206131434619,
+   "at": [
+    61,
+    460,
+    500
+   ],
+   "heat_balance": 3.623767952376511e-12,
+   "cells": 8566
+  },
+  {
+   "joint": "window edge",
+   "build": "lined, vacuum pane alone",
+   "rsi": 0.2,
+   "t_min": 6.771612600897257,
+   "f": 0.5410197613192663,
+   "at": [
+    61,
+    460,
+    500
+   ],
+   "heat_balance": 3.90087961932295e-12,
+   "cells": 8566
+  },
+  {
+   "joint": "window edge",
+   "build": "lined, vacuum pane alone",
+   "rsi": 0.25,
+   "t_min": 5.575199031721864,
+   "f": 0.5024257752168343,
+   "at": [
+    61,
+    460,
+    500
+   ],
+   "heat_balance": 2.390976305832737e-12,
+   "cells": 8566
+  },
+  {
+   "joint": "skylight edge",
+   "build": "aluminium curb",
+   "rsi": 0.13,
+   "t_min": -0.5467262538226905,
+   "f": 0.30494431439281644,
+   "at": [
+    -34,
+    400,
+    500
+   ],
+   "heat_balance": -1.8403056856186595e-12,
+   "cells": 4715
+  },
+  {
+   "joint": "skylight edge",
+   "build": "aluminium curb",
+   "rsi": 0.2,
+   "t_min": -2.8103884504977437,
+   "f": 0.2319229532097502,
+   "at": [
+    -34,
+    400,
+    500
+   ],
+   "heat_balance": 2.007993771258043e-11,
+   "cells": 4715
+  },
+  {
+   "joint": "skylight edge",
+   "build": "aluminium curb",
+   "rsi": 0.25,
+   "t_min": -3.8261522860175177,
+   "f": 0.19915637787040266,
+   "at": [
+    -34,
+    400,
+    500
+   ],
+   "heat_balance": 2.497557716196752e-11,
+   "cells": 4715
+  },
+  {
+   "joint": "skylight edge",
+   "build": "foam curb",
+   "rsi": 0.13,
+   "t_min": 13.834461830771401,
+   "f": 0.7688536074442388,
+   "at": [
+    -57,
+    430,
+    500
+   ],
+   "heat_balance": -2.716049607442983e-12,
+   "cells": 6671
+  },
+  {
+   "joint": "skylight edge",
+   "build": "foam curb",
+   "rsi": 0.2,
+   "t_min": 11.780763950830673,
+   "f": 0.7026052887364734,
+   "at": [
+    -34,
+    400,
+    500
+   ],
+   "heat_balance": -1.8047785488306545e-12,
+   "cells": 6671
+  },
+  {
+   "joint": "skylight edge",
+   "build": "foam curb",
+   "rsi": 0.25,
+   "t_min": 10.568642276709653,
+   "f": 0.6635045895712791,
+   "at": [
+    -34,
+    400,
+    500
+   ],
+   "heat_balance": -2.2577495428777183e-12,
+   "cells": 6671
+  },
+  {
+   "joint": "skylight edge",
+   "build": "100 mm foam curb",
+   "rsi": 0.13,
+   "t_min": 15.366881467956015,
+   "f": 0.818286498966323,
+   "at": [
+    -34,
+    400,
+    500
+   ],
+   "heat_balance": 1.5099033134902129e-12,
+   "cells": 8713
+  },
+  {
+   "joint": "skylight edge",
+   "build": "100 mm foam curb",
+   "rsi": 0.2,
+   "t_min": 13.588719706902374,
+   "f": 0.7609264421581411,
+   "at": [
+    -34,
+    418,
+    500
+   ],
+   "heat_balance": 1.7816859099184512e-12,
+   "cells": 8713
+  },
+  {
+   "joint": "skylight edge",
+   "build": "100 mm foam curb",
+   "rsi": 0.25,
+   "t_min": 12.440149116570558,
+   "f": 0.723875777953889,
+   "at": [
+    -34,
+    418,
+    500
+   ],
+   "heat_balance": 7.673861546209082e-13,
+   "cells": 8713
+  },
+  {
+   "joint": "skylight edge",
+   "build": "foam curb, vacuum pane inside",
+   "rsi": 0.13,
+   "t_min": 13.068597097366478,
+   "f": 0.7441482934634348,
+   "at": [
+    -57,
+    430,
+    500
+   ],
+   "heat_balance": 1.0036416142611415e-12,
+   "cells": 6558
+  },
+  {
+   "joint": "skylight edge",
+   "build": "foam curb, vacuum pane inside",
+   "rsi": 0.2,
+   "t_min": 10.962563728865366,
+   "f": 0.6762117331892054,
+   "at": [
+    -57,
+    430,
+    500
+   ],
+   "heat_balance": 1.7781331962396507e-12,
+   "cells": 6558
+  },
+  {
+   "joint": "skylight edge",
+   "build": "foam curb, vacuum pane inside",
+   "rsi": 0.25,
+   "t_min": 9.739846492372958,
+   "f": 0.6367692416894503,
+   "at": [
+    -57,
+    430,
+    500
+   ],
+   "heat_balance": 1.7053025658242404e-12,
+   "cells": 6558
+  },
+  {
+   "joint": "wheel cover",
+   "build": "20 mm XPS",
+   "rsi": 0.13,
+   "t_min": 12.211391409116871,
+   "f": 0.7164964970682861,
+   "at": [
+    138,
+    239,
+    500
+   ],
+   "heat_balance": 2.842170943040401e-14,
+   "cells": 6472
+  },
+  {
+   "joint": "wheel cover",
+   "build": "20 mm XPS",
+   "rsi": 0.2,
+   "t_min": 10.083351821164886,
+   "f": 0.6478500587472544,
+   "at": [
+    138,
+    239,
+    500
+   ],
+   "heat_balance": 1.4210854715202004e-14,
+   "cells": 6472
+  },
+  {
+   "joint": "wheel cover",
+   "build": "20 mm XPS",
+   "rsi": 0.25,
+   "t_min": 8.870918256201238,
+   "f": 0.6087392985871366,
+   "at": [
+    138,
+    239,
+    500
+   ],
+   "heat_balance": 1.7408297026122455e-13,
+   "cells": 6472
+  },
+  {
+   "joint": "wheel cover",
+   "build": "30 mm XPS",
+   "rsi": 0.13,
+   "t_min": 13.978205199557177,
+   "f": 0.7734904903082961,
+   "at": [
+    138,
+    239,
+    500
+   ],
+   "heat_balance": -3.730349362740526e-13,
+   "cells": 6825
+  },
+  {
+   "joint": "wheel cover",
+   "build": "30 mm XPS",
+   "rsi": 0.2,
+   "t_min": 12.128178944728582,
+   "f": 0.7138122240235026,
+   "at": [
+    138,
+    239,
+    500
+   ],
+   "heat_balance": 2.6290081223123707e-13,
+   "cells": 6825
+  },
+  {
+   "joint": "wheel cover",
+   "build": "30 mm XPS",
+   "rsi": 0.25,
+   "t_min": 11.041033844981323,
+   "f": 0.6787430272574619,
+   "at": [
+    138,
+    239,
+    500
+   ],
+   "heat_balance": 1.9895196601282805e-13,
+   "cells": 6825
+  },
+  {
+   "joint": "wheel cover",
+   "build": "40 mm PVC",
+   "rsi": 0.13,
+   "t_min": 15.221366874478857,
+   "f": 0.8135924798218986,
+   "at": [
+    138,
+    239,
+    500
+   ],
+   "heat_balance": 3.339550858072471e-13,
+   "cells": 6945
+  },
+  {
+   "joint": "wheel cover",
+   "build": "40 mm PVC",
+   "rsi": 0.2,
+   "t_min": 13.643161834645927,
+   "f": 0.762682639827288,
+   "at": [
+    138,
+    239,
+    500
+   ],
+   "heat_balance": 7.620570841027074e-13,
+   "cells": 6945
+  },
+  {
+   "joint": "wheel cover",
+   "build": "40 mm PVC",
+   "rsi": 0.25,
+   "t_min": 12.69745024467853,
+   "f": 0.7321758143444687,
+   "at": [
+    138,
+    239,
+    500
+   ],
+   "heat_balance": 7.585043704239069e-13,
+   "cells": 6945
+  },
+  {
+   "joint": "wheel cover",
+   "build": "40 mm PVC, inner skin cut",
+   "rsi": 0.13,
+   "t_min": 16.825541874717945,
+   "f": 0.8653400604747724,
+   "at": [
+    368,
+    139,
+    500
+   ],
+   "heat_balance": 5.115907697472721e-13,
+   "cells": 6945
+  },
+  {
+   "joint": "wheel cover",
+   "build": "40 mm PVC, inner skin cut",
+   "rsi": 0.2,
+   "t_min": 15.558834186076304,
+   "f": 0.8244785221314936,
+   "at": [
+    368,
+    139,
+    500
+   ],
+   "heat_balance": 8.419931418757187e-13,
+   "cells": 6945
+  },
+  {
+   "joint": "wheel cover",
+   "build": "40 mm PVC, inner skin cut",
+   "rsi": 0.25,
+   "t_min": 14.69373193351972,
+   "f": 0.796571997855475,
+   "at": [
+    138,
+    239,
+    500
+   ],
+   "heat_balance": 8.846257060213247e-13,
+   "cells": 6945
+  },
+  {
+   "joint": "wheel cover",
+   "build": "50 mm PVC, inner skin cut",
+   "rsi": 0.13,
+   "t_min": 17.27476971893098,
+   "f": 0.8798312812558381,
+   "at": [
+    368,
+    139,
+    500
+   ],
+   "heat_balance": -3.730349362740526e-14,
+   "cells": 7199
+  },
+  {
+   "joint": "wheel cover",
+   "build": "50 mm PVC, inner skin cut",
+   "rsi": 0.2,
+   "t_min": 16.128845685227947,
+   "f": 0.8428659898460629,
+   "at": [
+    368,
+    139,
+    500
+   ],
+   "heat_balance": 1.9895196601282805e-13,
+   "cells": 7199
+  },
+  {
+   "joint": "wheel cover",
+   "build": "50 mm PVC, inner skin cut",
+   "rsi": 0.25,
+   "t_min": 15.356038515208581,
+   "f": 0.817936726297051,
+   "at": [
+    138,
+    239,
+    500
+   ],
+   "heat_balance": 2.2382096176443156e-13,
+   "cells": 7199
+  },
+  {
+   "joint": "wheel cover",
+   "build": "50 mm PVC, cut, foam strips in the corners",
+   "rsi": 0.13,
+   "t_min": 16.775743632974574,
+   "f": 0.863733665579825,
+   "at": [
+    178,
+    239,
+    500
+   ],
+   "heat_balance": 4.3876013933186186e-13,
+   "cells": 8964
+  },
+  {
+   "joint": "wheel cover",
+   "build": "50 mm PVC, cut, foam strips in the corners",
+   "rsi": 0.2,
+   "t_min": 15.610870342026466,
+   "f": 0.8261571078073053,
+   "at": [
+    178,
+    239,
+    500
+   ],
+   "heat_balance": -2.3803181647963356e-13,
+   "cells": 8964
+  },
+  {
+   "joint": "wheel cover",
+   "build": "50 mm PVC, cut, foam strips in the corners",
+   "rsi": 0.25,
+   "t_min": 14.892714868432007,
+   "f": 0.8029908022074842,
+   "at": [
+    178,
+    239,
+    500
+   ],
+   "heat_balance": 3.907985046680551e-13,
+   "cells": 8964
+  },
+  {
+   "joint": "door sill",
+   "build": "aluminium",
+   "rsi": 0.13,
+   "t_min": 0.1281272382850709,
+   "f": 0.3267137818801636,
+   "at": [
+    50,
+    159,
+    500
+   ],
+   "heat_balance": 5.222489107836736e-13,
+   "cells": 7168
+  },
+  {
+   "joint": "door sill",
+   "build": "aluminium",
+   "rsi": 0.2,
+   "t_min": -2.0656576954276638,
+   "f": 0.25594652595394635,
+   "at": [
+    50,
+    159,
+    500
+   ],
+   "heat_balance": 5.467626351673971e-12,
+   "cells": 7168
+  },
+  {
+   "joint": "door sill",
+   "build": "aluminium",
+   "rsi": 0.25,
+   "t_min": -3.0598313451528902,
+   "f": 0.2238764082208745,
+   "at": [
+    50,
+    159,
+    500
+   ],
+   "heat_balance": 5.993427976136445e-12,
+   "cells": 7168
+  },
+  {
+   "joint": "door sill",
+   "build": "glass fibre",
+   "rsi": 0.13,
+   "t_min": 10.314239581681548,
+   "f": 0.6552980510219855,
+   "at": [
+    50,
+    162,
+    500
+   ],
+   "heat_balance": -1.0267342531733448e-12,
+   "cells": 7168
+  },
+  {
+   "joint": "door sill",
+   "build": "glass fibre",
+   "rsi": 0.2,
+   "t_min": 8.132448480225294,
+   "f": 0.5849176929104933,
+   "at": [
+    50,
+    162,
+    500
+   ],
+   "heat_balance": -4.2454928461665986e-13,
+   "cells": 7168
+  },
+  {
+   "joint": "door sill",
+   "build": "glass fibre",
+   "rsi": 0.25,
+   "t_min": 6.942123419653871,
+   "f": 0.5465201103114152,
+   "at": [
+    50,
+    162,
+    500
+   ],
+   "heat_balance": -4.2810199829546036e-13,
+   "cells": 7168
+  },
+  {
+   "joint": "door sill",
+   "build": "two seals",
+   "rsi": 0.13,
+   "t_min": 13.657486768203224,
+   "f": 0.7631447344581685,
+   "at": [
+    56,
+    168,
+    500
+   ],
+   "heat_balance": -8.01136934569513e-13,
+   "cells": 7469
+  },
+  {
+   "joint": "door sill",
+   "build": "two seals",
+   "rsi": 0.2,
+   "t_min": 11.781007528907972,
+   "f": 0.7026131460938055,
+   "at": [
+    56,
+    168,
+    500
+   ],
+   "heat_balance": 1.545430450278218e-13,
+   "cells": 7469
+  },
+  {
+   "joint": "door sill",
+   "build": "two seals",
+   "rsi": 0.25,
+   "t_min": 10.686994469946299,
+   "f": 0.6673224022563322,
+   "at": [
+    56,
+    168,
+    500
+   ],
+   "heat_balance": -9.876544027065393e-13,
+   "cells": 7469
+  },
+  {
+   "joint": "inverter bay wall",
+   "build": "30 mm foam",
+   "rsi": 0.13,
+   "t_min": 14.617367958497939,
+   "f": 0.7941086438225141,
+   "at": [
+    138,
+    432,
+    500
+   ],
+   "heat_balance": -2.3092638912203256e-13,
+   "cells": 4742
+  },
+  {
+   "joint": "inverter bay wall",
+   "build": "30 mm foam",
+   "rsi": 0.2,
+   "t_min": 12.875780039619967,
+   "f": 0.7379283883748377,
+   "at": [
+    138,
+    432,
+    500
+   ],
+   "heat_balance": -2.788880237858393e-13,
+   "cells": 4742
+  },
+  {
+   "joint": "inverter bay wall",
+   "build": "30 mm foam",
+   "rsi": 0.25,
+   "t_min": 11.840461173836959,
+   "f": 0.7045310056076438,
+   "at": [
+    138,
+    432,
+    500
+   ],
+   "heat_balance": -1.794120407794253e-13,
+   "cells": 4742
+  },
+  {
+   "joint": "inverter bay wall",
+   "build": "50 mm foam",
+   "rsi": 0.13,
+   "t_min": 16.14461345323253,
+   "f": 0.84337462752363,
+   "at": [
+    138,
+    452,
+    500
+   ],
+   "heat_balance": -4.405364961712621e-13,
+   "cells": 5006
+  },
+  {
+   "joint": "inverter bay wall",
+   "build": "50 mm foam",
+   "rsi": 0.2,
+   "t_min": 14.728509416032349,
+   "f": 0.7976938521300758,
+   "at": [
+    138,
+    452,
+    500
+   ],
+   "heat_balance": -4.547473508864641e-13,
+   "cells": 5006
+  },
+  {
+   "joint": "inverter bay wall",
+   "build": "50 mm foam",
+   "rsi": 0.25,
+   "t_min": 13.863390455776116,
+   "f": 0.7697867888960037,
+   "at": [
+    138,
+    452,
+    500
+   ],
+   "heat_balance": -2.5224267119483557e-13,
+   "cells": 5006
+  },
+  {
+   "joint": "inverter bay wall",
+   "build": "50 mm foam, skin cut, bay lined",
+   "rsi": 0.13,
+   "t_min": 17.69777247643785,
+   "f": 0.8934765314979952,
+   "at": [
+    138,
+    452,
+    500
+   ],
+   "heat_balance": -4.778399897986674e-13,
+   "cells": 6070
+  },
+  {
+   "joint": "inverter bay wall",
+   "build": "50 mm foam, skin cut, bay lined",
+   "rsi": 0.2,
+   "t_min": 16.5043582268986,
+   "f": 0.8549792976418903,
+   "at": [
+    138,
+    452,
+    500
+   ],
+   "heat_balance": -5.861977570020827e-13,
+   "cells": 6070
+  },
+  {
+   "joint": "inverter bay wall",
+   "build": "50 mm foam, skin cut, bay lined",
+   "rsi": 0.25,
+   "t_min": 15.746304920242086,
+   "f": 0.8305259651690995,
+   "at": [
+    138,
+    452,
+    500
+   ],
+   "heat_balance": -5.417888360170764e-13,
+   "cells": 6070
+  },
+  {
+   "joint": "frame bolt",
+   "build": "through",
+   "rsi": 0.13,
+   "t_min": 1.8404355424933847,
+   "f": 0.38194953362881884,
+   "at": [
+    1,
+    1,
+    139
+   ],
+   "heat_balance": 6.045219880235209e-12,
+   "cells": 13910
+  },
+  {
+   "joint": "frame bolt",
+   "build": "through",
+   "rsi": 0.2,
+   "t_min": 0.49833775848860284,
+   "f": 0.3386560567254388,
+   "at": [
+    1,
+    1,
+    139
+   ],
+   "heat_balance": -2.8280378039369225e-11,
+   "cells": 13910
+  },
+  {
+   "joint": "frame bolt",
+   "build": "through",
+   "rsi": 0.25,
+   "t_min": -0.14309646623178907,
+   "f": 0.3179646301215552,
+   "at": [
+    1,
+    1,
+    139
+   ],
+   "heat_balance": 1.2050194175827755e-11,
+   "cells": 13910
+  },
+  {
+   "joint": "frame bolt",
+   "build": "blind insert",
+   "rsi": 0.13,
+   "t_min": 20.000747141853342,
+   "f": 0.9677660368339788,
+   "at": [
+    1,
+    1,
+    139
+   ],
+   "heat_balance": -7.285405612122986e-11,
+   "cells": 21314
+  },
+  {
+   "joint": "frame bolt",
+   "build": "blind insert",
+   "rsi": 0.2,
+   "t_min": 19.493500512010236,
+   "f": 0.9514032423229108,
+   "at": [
+    1,
+    1,
+    139
+   ],
+   "heat_balance": -2.0822493729255598e-10,
+   "cells": 21314
+  },
+  {
+   "joint": "frame bolt",
+   "build": "blind insert",
+   "rsi": 0.25,
+   "t_min": 19.142778974846337,
+   "f": 0.9400896443498818,
+   "at": [
+    1,
+    1,
+    139
+   ],
+   "heat_balance": -6.520969875190019e-11,
+   "cells": 21314
+  },
+  {
+   "joint": "gooseneck step",
+   "build": "plain",
+   "rsi": 0.13,
+   "t_min": 20.027555938308822,
+   "f": 0.9686308367196395,
+   "at": [
+    137,
+    -450,
+    500
+   ],
+   "heat_balance": -6.785683126508957e-13,
+   "cells": 5714
+  },
+  {
+   "joint": "gooseneck step",
+   "build": "plain",
+   "rsi": 0.2,
+   "t_min": 19.528794896077613,
+   "f": 0.9525417708412134,
+   "at": [
+    137,
+    -450,
+    500
+   ],
+   "heat_balance": -8.526512829121202e-13,
+   "cells": 5714
+  },
+  {
+   "joint": "gooseneck step",
+   "build": "plain",
+   "rsi": 0.25,
+   "t_min": 19.18256889914691,
+   "f": 0.9413731902950616,
+   "at": [
+    137,
+    -450,
+    500
+   ],
+   "heat_balance": -5.222489107836736e-13,
+   "cells": 5714
+  },
+  {
+   "joint": "gooseneck step",
+   "build": "beam",
+   "rsi": 0.13,
+   "t_min": 20.028029163474176,
+   "f": 0.9686461020475541,
+   "at": [
+    137,
+    -450,
+    500
+   ],
+   "heat_balance": -7.650413635928999e-11,
+   "cells": 7216
+  },
+  {
+   "joint": "gooseneck step",
+   "build": "beam",
+   "rsi": 0.2,
+   "t_min": 19.52951123389532,
+   "f": 0.9525648785127523,
+   "at": [
+    137,
+    -450,
+    500
+   ],
+   "heat_balance": -7.169909110871231e-11,
+   "cells": 7216
+  },
+  {
+   "joint": "gooseneck step",
+   "build": "beam",
+   "rsi": 0.25,
+   "t_min": 19.183454108149338,
+   "f": 0.9414017454241722,
+   "at": [
+    137,
+    -450,
+    500
+   ],
+   "heat_balance": -7.855494033037758e-11,
+   "cells": 7216
+  },
+  {
+   "joint": "window corner",
+   "build": "glass-fibre frame",
+   "rsi": 0.13,
+   "t_min": 12.650054664600706,
+   "f": 0.730646924664539,
+   "at": [
+    77,
+    462,
+    462
+   ],
+   "heat_balance": -2.608052440677966e-09,
+   "cells": 86394
+  },
+  {
+   "joint": "window corner",
+   "build": "glass-fibre frame",
+   "rsi": 0.2,
+   "t_min": 10.73248886752418,
+   "f": 0.668789963468522,
+   "at": [
+    77,
+    462,
+    462
+   ],
+   "heat_balance": -4.464297376216564e-09,
+   "cells": 86394
+  },
+  {
+   "joint": "window corner",
+   "build": "glass-fibre frame",
+   "rsi": 0.25,
+   "t_min": 9.605112941030855,
+   "f": 0.6324229980977695,
+   "at": [
+    77,
+    462,
+    462
+   ],
+   "heat_balance": -3.5030209843966986e-09,
+   "cells": 86394
+  },
+  {
+   "joint": "window corner",
+   "build": "glass-fibre frame, glass 30 mm deep",
+   "rsi": 0.13,
+   "t_min": 13.968583573365347,
+   "f": 0.7731801152698499,
+   "at": [
+    77,
+    472,
+    472
+   ],
+   "heat_balance": 2.4526136677138766e-09,
+   "cells": 93418
+  },
+  {
+   "joint": "window corner",
+   "build": "glass-fibre frame, glass 30 mm deep",
+   "rsi": 0.2,
+   "t_min": 12.043795906953497,
+   "f": 0.711090190546887,
+   "at": [
+    77,
+    472,
+    472
+   ],
+   "heat_balance": -2.7644411204619246e-09,
+   "cells": 93418
+  },
+  {
+   "joint": "window corner",
+   "build": "glass-fibre frame, glass 30 mm deep",
+   "rsi": 0.25,
+   "t_min": 10.894056760312852,
+   "f": 0.6740018309778338,
+   "at": [
+    77,
+    472,
+    472
+   ],
+   "heat_balance": -7.868451668002763e-09,
+   "cells": 93418
+  },
+  {
+   "joint": "skylight corner",
+   "build": "foam curb",
+   "rsi": 0.13,
+   "t_min": 10.075010808069402,
+   "f": 0.6475809938086904,
+   "at": [
+    -34,
+    402,
+    402
+   ],
+   "heat_balance": 3.907668855163138e-09,
+   "cells": 93677
+  },
+  {
+   "joint": "skylight corner",
+   "build": "foam curb",
+   "rsi": 0.2,
+   "t_min": 7.927632959583539,
+   "f": 0.5783107406317272,
+   "at": [
+    -34,
+    402,
+    402
+   ],
+   "heat_balance": 3.310858698313268e-09,
+   "cells": 93677
+  },
+  {
+   "joint": "skylight corner",
+   "build": "foam curb",
+   "rsi": 0.25,
+   "t_min": 6.731890983349228,
+   "f": 0.539738418817717,
+   "at": [
+    -34,
+    402,
+    402
+   ],
+   "heat_balance": 6.64498678304426e-10,
+   "cells": 93677
+  },
+  {
+   "joint": "skylight corner",
+   "build": "100 mm foam curb",
+   "rsi": 0.13,
+   "t_min": 12.500500326168419,
+   "f": 0.7258225911667232,
+   "at": [
+    -34,
+    402,
+    402
+   ],
+   "heat_balance": 1.5620216231582162e-10,
+   "cells": 153637
+  },
+  {
+   "joint": "skylight corner",
+   "build": "100 mm foam curb",
+   "rsi": 0.2,
+   "t_min": 10.661668075471525,
+   "f": 0.666505421789404,
+   "at": [
+    -34,
+    402,
+    402
+   ],
+   "heat_balance": -1.164612850601543e-09,
+   "cells": 153637
+  },
+  {
+   "joint": "skylight corner",
+   "build": "100 mm foam curb",
+   "rsi": 0.25,
+   "t_min": 9.609129647397094,
+   "f": 0.632552569270874,
+   "at": [
+    -34,
+    402,
+    402
+   ],
+   "heat_balance": 4.1209808898656775e-09,
+   "cells": 153637
+  },
+  {
+   "joint": "bay, wall and floor",
+   "build": "50 mm foam",
+   "rsi": 0.13,
+   "t_min": 12.569446936132719,
+   "f": 0.72804667535912,
+   "at": [
+    140,
+    353,
+    141
+   ],
+   "heat_balance": 1.230578794420012e-08,
+   "cells": 88929
+  },
+  {
+   "joint": "bay, wall and floor",
+   "build": "50 mm foam",
+   "rsi": 0.2,
+   "t_min": 10.942790612615644,
+   "f": 0.675573890729537,
+   "at": [
+    140,
+    353,
+    141
+   ],
+   "heat_balance": -2.5990853913526735e-09,
+   "cells": 88929
+  },
+  {
+   "joint": "bay, wall and floor",
+   "build": "50 mm foam",
+   "rsi": 0.25,
+   "t_min": 10.01000889630693,
+   "f": 0.6454841579453848,
+   "at": [
+    140,
+    353,
+    141
+   ],
+   "heat_balance": -1.7922883177590165e-08,
+   "cells": 88929
+  },
+  {
+   "joint": "bay, wall and floor",
+   "build": "50 mm foam, skin cut, bay lined",
+   "rsi": 0.13,
+   "t_min": 14.591945909044984,
+   "f": 0.7932885777111285,
+   "at": [
+    140,
+    353,
+    141
+   ],
+   "heat_balance": 1.9698797260048195e-08,
+   "cells": 108126
+  },
+  {
+   "joint": "bay, wall and floor",
+   "build": "50 mm foam, skin cut, bay lined",
+   "rsi": 0.2,
+   "t_min": 13.183701048065409,
+   "f": 0.7478613241311423,
+   "at": [
+    140,
+    353,
+    141
+   ],
+   "heat_balance": 2.9508853582882466e-08,
+   "cells": 108126
+  },
+  {
+   "joint": "bay, wall and floor",
+   "build": "50 mm foam, skin cut, bay lined",
+   "rsi": 0.25,
+   "t_min": 12.34924545627041,
+   "f": 0.7209434018151745,
+   "at": [
+    140,
+    353,
+    141
+   ],
+   "heat_balance": -1.79928250076955e-09,
+   "cells": 108126
+  },
+  {
+   "joint": "corner, two walls and floor",
+   "build": "foam to foam",
+   "rsi": 0.13,
+   "t_min": 14.48171212214496,
+   "f": 0.7897326491014504,
+   "at": [
+    140,
+    140,
+    141
+   ],
+   "heat_balance": 3.426118233562647e-08,
+   "cells": 120812
+  },
+  {
+   "joint": "corner, two walls and floor",
+   "build": "foam to foam",
+   "rsi": 0.2,
+   "t_min": 13.12573401972611,
+   "f": 0.7459914199911648,
+   "at": [
+    140,
+    140,
+    141
+   ],
+   "heat_balance": 1.905612601049711e-08,
+   "cells": 120812
+  },
+  {
+   "joint": "corner, two walls and floor",
+   "build": "foam to foam",
+   "rsi": 0.25,
+   "t_min": 12.33078253635504,
+   "f": 0.7203478237533883,
+   "at": [
+    140,
+    140,
+    141
+   ],
+   "heat_balance": 9.915374743485472e-09,
+   "cells": 120812
+  },
+  {
+   "joint": "corner, two walls and roof",
+   "build": "foam to foam",
+   "rsi": 0.13,
+   "t_min": 16.07419764318719,
+   "f": 0.8411031497802319,
+   "at": [
+    140,
+    139,
+    126
+   ],
+   "heat_balance": 1.8334436191480563e-08,
+   "cells": 103958
+  },
+  {
+   "joint": "corner, two walls and roof",
+   "build": "foam to foam",
+   "rsi": 0.2,
+   "t_min": 14.84778310810302,
+   "f": 0.8015413905839683,
+   "at": [
+    140,
+    139,
+    126
+   ],
+   "heat_balance": 2.426323053583701e-08,
+   "cells": 103958
+  },
+  {
+   "joint": "corner, two walls and roof",
+   "build": "foam to foam",
+   "rsi": 0.25,
+   "t_min": 14.109902755380546,
+   "f": 0.7777387985606627,
+   "at": [
+    140,
+    139,
+    126
+   ],
+   "heat_balance": 5.4958864126319895e-09,
+   "cells": 103958
+  }
+ ]
+}

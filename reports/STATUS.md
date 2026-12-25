@@ -1,27 +1,93 @@
 # Status
 
-**2026-12-24. Stage: Concept. Gate 1 studies are combined, the floor plan is chosen and the chassis is sized and drawn.** Recommendation: get the weight down before detailing anything.
+**2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
+
+## First build plan, service jobs and set-up time (2026-12-25)
+
+- **On paper only. Do not build from it.** 69 steps with jigs, tools, hours, licensed work and a check after each. The house is built on stands, weighed, and only then gets its axles. The trailer is not chosen: steps that differ are marked.
+- **Size of the job:** about 2,900 to 3,000 hours, 550 to 630 of them by professionals; 18 to 19 months for two people at full time (14 to 28). **All bills about $426,000 to $435,000, range $324,000 to $568,000,** without the builders' own time or a truck. Nearly every figure is ASSUMED, no quote exists.
+- **Provisional (DEC-034):** body panels bought cut to size.
+- **Not met:** service jobs within 10 minutes (six of the 20 commonest fail, 11 cannot be shown); set-up by one person in 20 minutes (SYS-002): about 35 minutes on a calm dry day until people may enter, hours if the anchors must come first; about 3.6 hours for the whole list. Both trailers alike.
+- **Files:** `manufacturing/README.md`, `docs/build-guide/`, `reports/gate-4/service-and-setup.md`, `sim/service/`, `decisions/DEC-034.md`, `tests/test_build_plan.py`.
+- **Unproven:** every hour, most prices, whether a maker sells such panels one house at a time. 15 points stop a build today (`docs/build-guide/blockers.md`).
+- **Checked:** by a separate reviewer, 12 findings, acted on; the corrections were tested, not reviewed again. New needs without a design or weight: roof anchor, rear hold-down bars, prop under the neck.
+- **Next:** owner picks the trailer; access list into CAD; requirements role decides SYS-002 and VT-19; quotes only with the owner's yes.
 
 ## New direction: gooseneck, 12,500 lb (2026-12-24)
 
-- **Chosen at concept level (DEC-020):** a gooseneck with the bed area over the truck, 8.4 m overall, confirmed by the owner. Likely 5,147 kg (11,347 lb), 9.2% under the new limit, **44 kg short of the 10% rule**, about 160 kg with the drafts for food and power.
+- **Chosen at concept level (DEC-020):** a gooseneck with the bed area over the truck, 8.6 m overall. Newest likely weights: present gooseneck 5,368 kg, 5.3% under the limit; a gooseneck 1.0 m shorter 5,161 kg, 9.0%; a bumper-pull with an 8.0 m body 4,966 kg, 12.4% (DEC-028, CALCULATED from ASSUMED parts). **Only the last keeps the 10% rule.** The owner has been asked which trailer. The shared numbers still add up to 5,175 kg until then.
 - **Truck:** any truck rated for it; needs 3,100 lb payload, 22,000 lb combined and an 8 ft bed. An electric pickup is no longer a condition.
-- **Way back:** a bumper-pull with an 8.0 m body, 410 kg lighter, about as steady when loaded as planned, less forgiving when loaded wrong.
-- **Towing:** up to 88 km/h only, 19% of the weight on the hitch, never under 17%, at most 100 kg of load over the truck.
-- **Neck and frame (concept):** in the 3D model the steel neck alone carries bumps, braking and parking. In hard cornering the shell must carry the twist: 5.5 kNm, and 7.4 kNm parked on three legs. See `reports/gate-1/neck-frame.md`.
-- **Unproven:** house brakes that cannot lock, the shell's help against twist, weld details, legs in wind, way out of the raised part, every weight.
-- **Next:** cut weight, interior layout, shell joints for the twist, then CAD. `params/th01.yaml` and the sections below still describe the 10,000 lb bumper-pull.
+- **Way back:** a bumper-pull with an 8.0 m body, 428 kg lighter. **The trailer choice is open:** the gooseneck is not shown to be steadier, and the bumper-pulls have not had the same sway test.
+- **Hitch load:** 19% planned, never under 18% (raised from 17%, in review), 88 km/h (55 mph) at most, decided by the owner (DEC-030), at most 100 kg of loose things over the truck. 105 km/h is not supported (`reports/gate-1/gooseneck-sway.md`).
+- **Unproven:** brakes that cannot lock, the neck corner, twist and side bending, braking in a turn, legs, way out of the raised part, every weight.
+- **Next:** cut weight, interior layout, sway study, 3D frame model of the neck, then CAD. `params/th01.yaml` revision 10 holds the gooseneck's weights and outer places, at concept level. The places inside still wait for DEC-022. The studies below describe the 10,000 lb bumper-pull; its numbers are frozen in `reports/gate-1/params-bumper-pull.yaml`, which `load_bumper_pull()` reads.
 - **Files:** `reports/gate-1/gooseneck.md`, `decisions/DEC-020.md`, `sim/gooseneck/`, `tests/test_gooseneck.py`.
+
+## More food for more weight (2026-12-24)
+
+- **Plan (DEC-021):** better lamps, half a square metre of root trays turned into leaf trays, a second batch of mushrooms and a sixth roof panel. 475 to **620 g/day** for a net 14 kg, or 552 with four moves a year (518 if mushrooms need six weeks to restart). Fallback with four roof panels: 571, or 503.
+- **Misses the 800 g/day of SYS-014 in every city:** 595 to 745 from March to October. The 300 of winter is met. Electricity stops it first, then care time. **The owner has to settle the target:** three options in `reports/gate-1/harvest-target.md`. 800 takes a third batch of mushrooms, 106 kg if never moved or 174 kg with four moves, and room that is not there. **SYS-013 holds only while parked** and outside winter mode: mushrooms are the 15th crop.
+- **Weight:** the house is over the 10% rule; DEC-028 owns the total and must hold six roof panels and only half a square metre of root trays gone.
+- **Variety kept:** a full square metre of leaf trays would save 10 kg more, but cost most potatoes and tomatoes.
+- **No room:** 0.95 m² of new shelves (+36 g/day, 37 kg). Power equipment took the place over the dosing machine.
+- **Correction:** the food figures in the sections below are month averages with 0.9 kWh/day of hot water. Hour by hour and with 1.7 kWh they are about 11% lower.
+- **Power:** still about 0.8 kWh/day of outside power in months with the full garden.
+- **Files:** `reports/gate-1/spare-weight-food.md`, `decisions/DEC-021.md`, `garden/spare_weight.py`, `garden/spare_weight_days.py`, `garden/spare_weight_crops.csv`, `tests/test_spare_weight.py`. Proposed shared numbers are in the report, not applied.
+- **Checked:** by a separate reviewer twice, 12 and 8 findings, corrected or stated. The last corrections were not reviewed again.
+- **Unproven:** every yield, care time and added weight; four weeks of rest after a move; 15 L of garden water on the road; the house model on the gooseneck body.
+
+## Interior of the gooseneck house (2026-12-24)
+
+- **Chosen (DEC-022): plan A, rear window.** Bed over the truck, bath beside the stairs, garden and kitchen in the middle, table for two to eat and work at a big rear window. Replaces floor plan B.
+- **Likely 5,260 kg (11,596 lb), 157 kg over the 10% rule,** with the 1,250 kg chassis and 158 kg of power equipment in it. Heavy end 5,546 kg. 19.0% on the hitch with axles at 3,390 mm.
+- **Load over the truck 115 kg, aim 100.** The sway thread passed 145, but must run again with these places.
+- **Daylight:** the lower floor is lit well 91% of daytime hours in the worst case, the bed area 84% (50% asked).
+- **Power equipment** sits in a closed bay above the dosing machine, opened only from outside. Daily switches are low outside and at eye level inside.
+- **Missed:** headroom over the top two stairs, 1,802 and 1,590 mm against 1,880.
+- **Provisional:** rear window and power hatch, until the shell work confirms them.
+- **Unproven:** all ways out, legs and fire barrier of the power bay, whether the dosing machine may stand below it, a battery fire with someone in the bath, two people working a full day at the table. No mock-up exists.
+- **Checked:** twice by a separate reviewer, 12 and 11 findings, fixed or stated. The last changes were tested, not reviewed.
+- **Next:** sway, trailer and shell with `interior/masses.csv`; CAD from `interior/cad_blocks.csv`; mock-up of stairs, bath and work table.
+- **Files:** `reports/gate-2/interior.md`, `interior/`, `tests/test_interior.py`.
+
+## CAD route (2026-12-24)
+
+- **Result:** one command builds a FreeCAD master, a STEP file and a Blender model from the shared numbers, then checks match, clashes and mass (DEC-026). Test parts only; the house is not drawn.
+- **Proven:** the test parts match in FreeCAD, STEP and Blender. 20 planted faults were all caught, among them a hole 1 mm off, a mirrored part, an old file, a lost part and a flap that hits something only while it opens.
+- **Size trial:** 800 simple parts built and checked in 68 s.
+- **Not run:** Onshape. It needs an API key pair from the owner's Onshape account.
+- **Ready for the gooseneck:** part names for neck, coupler, raised floor and steps; road limits and weight cap switch on for the house.
+- **Before the house can be drawn:** the final layout, and a look in `finishes.yaml` for each material. The densities are in `params/th01.yaml` now; the house refuses materials typed elsewhere. The chassis and layout models must be rewritten in the new form.
+- **Unproven:** real, detailed parts at house size, hitch and axle loads from CAD, true surface finishes.
+- **Files:** `cad/route/README.md`, `cad/parity/test-rig/`, `decisions/DEC-026.md`, `tests/test_cad_route.py`.
+- **Checked:** by a separate reviewer, 12 findings, most fixed, the rest listed in DEC-026. The fixes were tested, not reviewed again.
+
+## Loose CAD parts (2026-12-24)
+
+- **Result:** 38 equipment and 86 joint part numbers drawn as separate parts, not placed. They match in FreeCAD, STEP and Blender, no clashes. Most equipment is an outline that reserves space, not a design.
+- **Weights:** mostly typed from the list, so agreement proves little. Angles by volume: 70.6 kg against 73.5 in the study.
+- **Fixed:** the CAD build failed in fresh checkouts because it wrote over read-only files. It now builds in a scratch folder; `--release` takes the locks and replaces the files in `cad/`.
+- **Not drawn:** power bay, solar controllers, and every part without an agreed size, listed in `cad/route/equipment.yaml`.
+- **Conflicts found:** the outdoor climate units need about 406 mm of depth, the plan gives 330; the greywater tank is too light or holds too little once insulated.
+- **To be updated:** waste tank 120 L, outside screens, bed fan, alarm battery, power bay place.
+- **Unproven:** Onshape has not run.
+- **Checked:** by a separate reviewer, 10 findings, fixed or stated; the fixes were tested, not reviewed again.
+- **Next:** agreed sizes for the listed parts; the house itself waits for the trailer choice.
+- **Files:** `reports/gate-2/equipment-cad.md`, `cad/route/models/equipment.py`, `joints.py`, `cad/parts/`, `tests/test_equipment_cad.py`.
 
 ## Where the design stands
 
-See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8.
+The points marked *old trailer* must be shown again for the gooseneck.
 
-- Floor plan B, front bath (DEC-013, DEC-014): everything fits, see `reports/gate-1/layout.md`.
-- **Likely weight 4,368 kg (9,630 lb), margin 3.7%, 286 kg short of the 10% rule.** The 23 small items that were in no budget line are a line of their own (301 kg), so this is the full count. The backup heater and kitchen duct added 29 kg (DEC-017), the new axle mount, stronger axle tube and tyres 59 kg (DEC-018). Before the weight study it was 4,518 kg (DEC-016). Odds of keeping 10%: 0 to 5%. Odds of staying under the cap: 61 to 74%. Nothing has been weighed.
-- Axles 5.64 m behind the ball for a planned 1,041 lb on the hitch. The mount reaches from 5.53 to 5.83 m. Set it after weighing.
+See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 10.
+
+- *Old trailer:* floor plan B, front bath (DEC-013, DEC-014), see `reports/gate-1/layout.md`.
+- **Limit 12,500 lb (5,670 kg) with everything aboard (DEC-019). Likely 5,368 kg on the present gooseneck: 5.3% margin, 265 kg over the 10% rule (DEC-028).** No frame has been checked in detail for this weight (`chassis.design_mass` is still the old frame's 4,536 kg). Nothing has been weighed.
+- **No safe second way out of the raised bed is known yet** (SYS-011).
+- Axles about 5.83 m behind the pin for 19% on the hitch, 980 kg. Set them after weighing.
+- Hot water needs 2.2 kWh/day, 1.3 more than the moisture and crop results below assume. `garden/crop_optimizer.py` reads the live file, so its next run will show less harvest.
 - Food at most about 660 g/day in the best months with the garden vented, 650 with its water kept, against 800. More shelves do not close the gap while the water is kept; more solar power would be needed. Over a year 454 to 592 g/day if the plants' water is kept, 463 to 619 if not.
-- Daylight passes in the model with a wide margin. Humidity passes only with steam extraction and if the interior stores moisture as assumed. Sway passes at the 88 km/h design speed; at 105 km/h it is not secure.
+- *Old trailer:* daylight passes in the model with a wide margin. Humidity passes only with steam extraction and if the interior stores moisture as assumed.
 - Winter power falls short in Minneapolis and Seattle, by up to about 10 kWh/day with the heat that extraction takes. A cooling failure in summer is dangerous, and a heating failure in deep cold freezes the house. A diesel backup heater under the floor is chosen (DEC-017), not bought or tested.
 - Nothing has been built or measured.
 
@@ -36,17 +102,64 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 
 ## Next
 
-1. **Owner: may the truck carry the ground panels (133 kg)?** Until then they ride in the house. About 153 kg would still be missing, and the chassis has nothing left to give: see the options in `reports/gate-1/weight-savings.md`.
+1. Run the bumper-pulls A and E through the same sway test and settle the trailer (DEC-020). Then take weight out (DEC-028), check the gooseneck in detail, find the second way out, then food and power within what is left. The ten conditions are in `reports/gate-1/closing.md`.
 2. Chassis: size the axle tube, the flexible hanger and the neck again for the gooseneck, in simulation.
 3. Confirm the backup heater's listing. Choose foam and fire barrier for the battery box: 34 mm is there for both. The shell study must let the floor carry the frame's sideways shear.
 4. Grow trial: plant water use and yields move the results most. Add potatoes on a nutrient film with 3 cm of clay.
+
+## Electrical (2026-12-24)
+
+- **Chosen at concept level (DEC-024):** two equal halves that run apart, each with three battery packs, a 3 kVA inverter/charger, two solar controllers and a 24 V supply. 30.7 kWh and 5.59 kW stay. One failure takes at most one half.
+- **Open hazard:** no listed solar arc detector or ground-fault device found for this design. If none exists, change to the all-in-one inverter. Nothing may be built before that.
+- **Not met:** 72 hours without sun (SYS-003) never works in the ordinary saver mode, and not always in the strict one with the backup heater. The hours are being rerun, because a review found them too long. The requirement needs a decision. How damp or hot the house gets in that mode is not checked.
+- **Weight:** 147 kg against 116 budgeted. That leaves the gooseneck house 88 kg short of the 10% rule instead of 57.
+- **For more food:** four more ground panels, about 69 kg, bring 16 to 27 points more crop light. Two more battery packs, 105 kg, bring 0 to 2.
+- **Unproven:** every load, pack resistance, fuse curves, wire lengths on the gooseneck, codes unread. `params/th01.yaml` is not changed; proposed values are in the report.
+- **Locker under the bed (DEC-022) is too small:** 611 mm wide, about 1,200 needed, and it needs a fire barrier. The outdoor climate units or the locker must move.
+- **Next:** settle the locker with the layout, find the solar protection, then redo lengths on the gooseneck layout.
+- **Files:** `reports/gate-1/electrical.md`, `decisions/DEC-024.md`, `electronics/power/`, `tests/test_power.py`.
+- **Checked:** by a separate reviewer twice, 12 and 8 findings, acted on or stated. The last corrections and the locker study were tested, not reviewed again.
+
+## First failure analysis (Gate 3 work, 2026-12-24)
+
+- **Result:** SYS-006 is not met. 116 failures in water, power, climate and controls: at least 72 can alone hurt somebody or stop something people need, 8 could not be judged. Worst patterns: house power goes off at night, the air stops and nobody is woken; and below about -25 °C one diesel heater is the only heat. **Nobody sleeps there when the forecast low is under -20 °C, except on shore power with two fixed heaters tried that evening.**
+- **Files:** `reports/gate-3/failure-analysis.md`, `safety/fmea.csv`, `tests/test_fmea.py`.
+- **Reviewed three times** by someone else (14, 16 and 12 findings), as were the newer safety rules (27 findings, 8 critical); the last corrections and the leaving times in deep cold were not reviewed again. The burner must never restart by itself after a carbon monoxide alarm.
+- **Next:** each thread takes the dangers without a fix, listed at the top of the report.
+- **Unproven:** all scores are judgement. Much rests on drafts of the power, control and layout designs. Trailer, frame and shell are left out until the trailer is chosen.
+
+## New weight limit and Gate 1 close-out (job 6, 2026-12-24)
+
+- **Result:** go, with conditions; the 10% weight test is not met. 67 requirements (18 top-level, 49 safety and legal), each with a pass limit, proof and owner. 66 hazards, all open, each tied to a requirement. 2 requirements are met on paper, 9 partly, 21 are not met.
+- **Law above 10,000 lb:** no federal commercial licence for private trips, but some states want a special one (California above 10,000 lb). A rear guard and reflective tape come in, unless the house counts as living quarters. A bumper hitch stops at about 10,000 lb with the present 1,100 lb limit. A gooseneck needs a heavier truck.
+- **Files:** `reports/gate-1/closing.md`, `decisions/DEC-019.md`, `requirements/`, `safety/`, `reports/gate-1/legal-path.md`, `tests/test_requirements.py`.
+- **Checked:** by a separate reviewer, 15 findings, acted on. A second check of the corrections and the gooseneck values made 8 more, also acted on.
+- **Unproven:** many pass limits are the team's first choice. State licence rules come from summaries. The published NFPA 1192 is unread.
+- **Old results** about the trailer, layout and climate below were made for the 10,000 lb limit and stay as the record of their time.
+
+## Legal check of the three trailers (2026-12-24)
+
+- **Result:** no law read rules out any of the three everywhere. The goosenecks need a second way out of the sleeping deck. The bumper-pull needs extra side lamps and is over Ford's 60 ft² front limitation as drawn. In California, from 2027 the special licence for all three is only for trailers used exclusively for recreation.
+- **Unproven:** the main points were reviewed separately and corrected, the rest was not. The published NFPA 1192 and most states are unread.
+- **Next:** design the way down from the deck if a gooseneck stays; ask the truck's maker about the front area before choosing a truck.
+- **Files:** `reports/gate-1/legal-three-trailers.md`, `sim/legal-sizes/`, `requirements/compliance-matrix.csv`.
+
+## Climate units (2026-12-24)
+
+- **Result (DEC-029):** two small 115 V units, one for the rooms and one for the garden, and the dehumidifier stays. About +15 kg. Fallback: one unit with a plate exchanger, about -20 kg, warmer garden, no spare.
+- **One unit lost:** with garden doors open and a fan, a Phoenix July peaks at 34 °C in the rooms, against 49 with no cooling.
+- **Deep cold:** the units stop at -25 °C, so the backup heater is needed in Minneapolis even when both work.
+- **Shared number, entered in revision 11:** climate line 132 to 147 kg, likely house 5,175 kg.
+- **Unproven:** exact models, control by the room's sensor, refrigerant in a small closed garden, a wall unit in damp air.
+- **Files:** `reports/gate-1/climate-units.md`, `sim/moisture/units.py`, `sim/moisture/unit_lost.py`.
 
 ## Water system, concept (2026-12-24)
 
 - **Result (DEC-023):** pump and pressure tank, 15 L heater held at 60 °C, holding tanks, and an open drop through air wherever drinking water meets other water. A test fails if a pipe on the drawing joins the two. Parts fit the present 156 kg. Pipe routes and tank places wait for the new layout.
 - **Shower:** 12 L each. The loop that reuses one person's own water is a later module, locked off until germ tests pass.
-- **Tanks:** keep 200 L, about 3 days. 300 L gives 4.7 days for 25 kg more on the road and 125 kg parked: leave room for it.
-- **Proposed shared numbers, not entered:** `hot_water` 0.9 to 2.2 kWh/day; 20 L a week of old nutrient water.
+- **Tanks:** 200 / 120 / 100 L, 2.9 days. 300 L gives 4.4 days for 28 kg more on the road and 128 kg parked: leave room for it.
+- **Toilet:** plain gravity toilet right above the waste tank, fed from an open cup by a small pump. Saves about 19 kg, uses about 8 L/day (assumed).
+- **Shared numbers, entered in revision 10:** `hot_water` 0.9 to 2.2 kWh/day; 20 L a week of old nutrient water. **Proposed, not entered:** `toilet` 3 to 8 L/day; waste tank 80 to 100 L.
 - **Not met or not shown:** draining the whole house in one action, automatic flushing of every tap, any leak shut within 60 seconds (SYS-009), full emptying before frost, clean water in the loop.
 - **Files:** `reports/gate-1/water-system.md`, `water/`, `sim/water/`, `tests/test_water.py`.
 - **Checked:** by a separate reviewer, 13 findings, acted on or stated; the corrections were not reviewed again. No physical test.
@@ -131,7 +244,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 
 - **Result:** build and inspect the house to NFPA 1192, the RV standard. Its legal category, and whether people may live in it, is decided place by place. See `reports/gate-1/legal-path.md`.
 - **Decided by the owner:** body width of 2,420 instead of 2,550 mm, now in `params/th01.yaml`, which stays under the federal manufactured-home size test (a housing lawyer should confirm). See `decisions/DEC-004.md`.
-- **Unproven:** 7 of 27 rows in `requirements/compliance-matrix.csv` are UNREAD, NFPA 1192 among them. The rest were read as summaries, not word for word. No authority has been asked.
+- **Unproven:** at that time 7 of 27 rows in `requirements/compliance-matrix.csv` were UNREAD, NFPA 1192 among them. The rest were read as summaries, not word for word. No authority has been asked.
 - **Foam walls:** the design basis appears to need no gypsum board, only a tested inside surface. That is not a safety finding: a fire engineer must judge the wall.
 - **Next:** read NFPA 1192 (2015 and 2026), then pick an inspector and a first place to park.
 
@@ -145,8 +258,88 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 8
 
 ## Gooseneck sway (2026-12-24, supports DEC-020)
 
-- **Result:** with 19% of the weight planned on the hitch, the 8.6 m gooseneck passes the sway test at 88 km/h, also at 12,500 lb. 17% is a sound lowest share at 88 km/h if at most 100 kg travels over the truck and spare weight stays on the lower floor. 105 km/h is not supported.
+- **Result:** with 19% of the weight planned on the hitch, the 8.6 m gooseneck passes the sway test at 88 km/h, also at 12,500 lb. 17% was found a sound lowest share at 88 km/h, since raised to 18% by later runs in review, if at most 100 kg travels over the truck and spare weight stays on the lower floor. 105 km/h is not supported.
 - **Files:** `reports/gate-1/gooseneck-sway.md`, `sim/towing/gooseneck.yaml`, `gooseneck.py`, `gooseneck_gate.py`, `tests/test_gooseneck_sway.py`.
 - **Checked:** two hand models, the old bumper-pull numbers, and a separate reviewer with a model of their own; 7 findings, acted on and tested, not reviewed again.
 - **Unproven:** tyre stiffness, trailer springs, truck and places are assumed. Locked wheels in a turn swing the house out or fold the pair, so brakes need their own study.
 - **Next:** repeat with the real layout and CAD masses. `params/th01.yaml` was not touched.
+
+## Shell joints (2026-12-24, DEC-027)
+
+- **Result:** panels meet foam to foam with glued glass-fibre angles, no metal through the foam. Every chosen joint stays above the room's dew point at -10 °C outdoors in the model. Tightest: floor corner and inverter bay 0.7 °C, skylight corner 0.9 °C.
+- **Still wet:** garden air (70%) on windows, skylight, door, wheel covers and three-way corners; anything tight behind furniture at outer corners.
+- **Floor holds the frame:** glue alone 1.28 at the weak corner, glue and eight bolts per side 1.67, against 1.5. Drawn bumper-pull frame at 4,536 kg only; the gooseneck needs its own check.
+- **For the new floor plan:** wheel covers 42 mm instead of 20, inverter bay wall 50 mm plus 25 mm lining, air gaps behind furniture, garden windows further apart than 120 mm (that strip fails), no opening within 0.5 m of the step corner.
+- **For the neck model:** the side walls may take 58 to 71% of the neck's bending, so they belong in it.
+- **Weight:** angles and glue about 73 kg on the gooseneck, 16 kg over the first allowance. Shared numbers unchanged.
+- **Unproven:** no joint built or tested, the glazed wall in 3D, ageing of glue and foam, most conductivities of window parts.
+- **Checked:** by a separate reviewer, 10 findings, acted on or stated. The corrections were tested, not reviewed again.
+- **Files:** `reports/gate-1/shell-joints.md`, `decisions/DEC-027.md`, `sim/shell-joints/`, `tests/test_shell_joints.py`.
+
+## Interface sheets (Gate 3, first part, 2026-12-24)
+
+- **Result:** six sheets say what passes between water, garden, dosing machine, climate, electrical and controls, with owner and behaviour on failure. **25 mismatches found at first,** seven touching people's safety or health, `interfaces/mismatches.md`.
+- **Worst:** inverters right above the machine that holds acid and nitrate salts; no lock between backup heater and extraction fans; refrigerant above the limit of SAF-25; without level sensors the dosing machine sends about 121 L/day instead of 20; loss of either battery half stops the tap water.
+- **Files:** `interfaces/`, `sim/interfaces/`, `tests/test_interfaces.py`. `params/th01.yaml` and the other designs were not touched.
+- **Unproven:** the dosing results come from that project's own simulator with assumed loops of 43 L; controls are quoted from working notes; nothing is built or measured.
+- **Running list:** `interfaces/status.md`, now 32 mismatches, 13 of them about safety or health: 17 open, 8 answered on paper, 7 decided, none closed.
+- **Test procedures:** `interfaces/test-procedures.md`, a draft for loss of cooling, stale air, smoke, carbon monoxide and drinking water. Hand sums and fault tables ran (CALCULATED, inputs ASSUMED); no test is finished. As drawn, 6 of 13 single faults go wrong with smoke, an ordinary carbon monoxide alarm misses slow leaks (M-29), and nothing cools a sleeping place when the units are lost (M-31). One separate review, 15 findings, acted on; corrections tested, not reviewed again.
+- **Test plan:** `interfaces/test-plan.md`, a draft of 25 tests. Begun: single losses and drinking-water barriers as tables of logic (`first-tests.md`), dead pipes (`dead-pipes.md`), the dosing machine with a level unit (SIMULATED, `tests/test_dosing_unit.py`).
+- **Load list:** `interfaces/loads.yaml`, 54 loads, 44 with gaps for their owners.
+- **Test procedures, part 2:** `interfaces/test-procedures-2.md`. CALCULATED: the closed garden fails the refrigerant limit, and with climate's two openings a leak within one minute still does; one stuck probe or relay heats an empty tank, and a stuck thermostat a full one without limit; the heater's zone valve takes away its room to expand (M-32); Home fails the hot-water limit on `main` and passes the one in review, and Energy saver refuses showers that do not follow the heating closely. One separate review, 12 findings, acted on; corrections tested, not reviewed again.
+- **Level unit:** the unchanged dosing machine can be told when to feed through its level signal, but only if the unit changes its offset while the machine is idle and each loop is entered as 44 L or less.
+- **Checked** in three rounds by separate reviewers, 13, 14 and 10 findings, acted on; corrections tested, not reviewed again.
+- **Next:** each owner settles the mismatches; check ICD-07 against the control report when it is merged; add trailer, body and positions after the trailer choice.
+- **Tests skipped, not passed:** the six in `tests/test_dosing_unit.py` need `NDM` set to `v3/controls` of the dosing machine's repository, and nine in `test_moisture.py` and `test_spare_weight.py` need weather files (`reports/gate-0/budget_check.py`). A full run without them says nothing about those.
+
+## Owner's handbook, first draft (Gate 3, 2026-12-24)
+
+- **Result:** nine emergency cards and five routines in `handbook/`, one short page each. Every step names its rule in a hidden comment; `NO RULE` marks common advice that no document of this project holds.
+- **Found:** 23 places where a step has no design or two texts disagree, M-33 to M-55 in `interfaces/mismatches.md`. The list now has 55: 34 about safety, 31 open after nine provisional answers put into the cards on the same day (going back in, sealed water, storm, deep frost, blackout lamps, refrigerant leak). The worst had been: no rule for going back in after an alarm, three different times for leaving in deep frost, a blackout that does not say why, no other water after a bad fill. All four now have a provisional answer on paper, none is drawn.
+- **Unproven:** all of it. A separate reviewer had 20 findings on the first version, another 16 on the changed cards; acted on, corrections not reviewed again. No professional has read it and nobody has tried a card. `tests/test_handbook.py` checks form and sources, not whether a step is right.
+- **Next:** owners answer M-33 to M-55; test IT-26 walks through every card; then quick start, list of protections with dates, end-of-life plan.
+
+## Parts and prices, first list (Gate 3, 2026-12-24)
+
+- **Result:** `bom/parts.csv`, 44 example parts for water, power, climate, kitchen, controls, garden and safety, with links, prices, weights and sizes. `bom/README.md` says where they differ from the design.
+- **Heavier than counted:** two steel diesel cans +4 kg, refrigerator +3, drinking pump +2. MidNite solar controllers are twice as long as the Victron ones. **Lighter:** dehumidifier -6, air exchanger -3, neither to be booked yet.
+- **Do not fit the need:** smoke relay without house power, tap mixing valve at the pump's pressure, water heater at 1,440 W, garden lamps on 120 V, stock tanks under the floor, a slower spring valve, a pump too strong for the frost valve.
+- **Cost:** about $26,600 for the 33 lines priced in dollars, $3,900 of it for parts that do not fit the need. Trailer, body, windows, wiring, furniture, tax and shipping are not in it.
+- **Unproven:** prices are of one day or older copies; nothing was weighed; several quantities are ASSUMED. Spare parts, replacement times and most substitutes are missing.
+- **Checked** by a separate reviewer, 16 findings, acted on; corrections tested, not reviewed again.
+- **Replacements:** `bom/replacements.md`. Fitting published figures exist for smoke relay, mixing valve, 750 W heater and expansion vessel, each with a condition. **Nothing fitting was found** for the main valve at the tank on this 24 V bus, for a frost valve that surely drains at 3.8 bar, or for 48 V garden lamps at 3.0 µmol/J; there the design has to change.
+- **Next:** owners answer the misfits; look up tanks to order, a 750 W heater, 48 V lamps, breakers and sensors.
+
+## Which test proves which safety rule (Gate 3, 2026-12-24)
+
+- **Result:** `interfaces/safety-coverage.md`, made from `safety-coverage.yaml` by `coverage.py`. Of 49 safety rules, 31 have no test of their limits: 9 have none at all, and 22 are only read, in the walk through the handbook (IT-26), which proves no number. 22 of those 31 guard against harm that can kill several people. 21 have neither such a test nor any part. The plan checks the main limits of 10 rules and a piece of 8 more. No rule has both a full test and all its parts.
+- **First to close:** list of protections (SAF-41), electric shock (SAF-09), battery (SAF-01, 02), heat without cooling (SAF-21, known to fail), fire and ways out (SAF-10, 40, SYS-011), wind (SAF-17). None needs the trailer except the last two in part.
+- **Corrected:** IT-06, IT-13 and IT-25 had softer limits than the rules; nothing was run against the new ones.
+- **Hazards no rule really covers:** HZ-24, 30, 56 and 58, in part.
+- **Unproven:** the judgments are by hand. One separate review, 18 findings, acted on, corrections not reviewed again. No rule is proven by any of this.
+
+## Emergency cards stricter in frost (2026-12-25)
+
+- **Changed:** heater out in frost means gone within 2 hours, not 8; nobody sleeps there below -20 °C forecast, with one exception on shore power; stale-air alarm at 2,000 ppm; hot water 60 minutes at 60 °C every time. From climate after its review; the new times are not reviewed again, nothing is tested.
+- **SAF-25 is not met:** 46% of the burnable limit on the room floor after a leak in one minute.
+- M-02, M-20, M-33 and M-36 updated in `interfaces/mismatches.yaml`.
+
+## Two safety sums (Gate 3, 2026-12-25)
+
+- **Frozen battery (SAF-02), `reports/gate-3/charge-faults.md`:** not met by either draft. One stuck part lets it charge down to -5 °C unnoticed; the first voltage peak in full sun is held by nothing; a stuck warmer heats the box to 69 °C. A change with 17 parts passes on paper but can leave the house without power in frost.
+- **Fire against escape (SAF-10, SAF-40, SYS-011), `reports/gate-3/fire-and-escape.md`:** neither trailer gives enough time: 30 to 55 s for most fires against 45 to 65 needed. The bumper-pull is better, usually by seconds, so fire does not decide the trailer. A fire in the bed leaves no way out in either. A smoke-tight bed door and slow-burning bedding help most, and the door conflicts with the air plan.
+- **Unproven:** hand sums with many ASSUMED times. One separate review each, acted on, corrections not reviewed again. A fire engineer and an electrician must judge.
+- **More time in a fire, `reports/gate-3/fire-options.md`:** six steps, about 28 kg, bring sleepers from 35 to 40 s to about 95 to 120 (gooseneck) or 110 to 140 s (bumper-pull), middle case; no set reaches the 180 s asked in every fire, and the harsh case fails. The first four steps weigh under 9 kg. The bed door that shuts itself needs SAF-14 changed. Two separate reviews; the last corrections were not reviewed again. The project coordinator adopted all six steps, provisional; the result stays "not met".
+- **Hot taps (SAF-18), `reports/gate-3/tap-temperature.md`:** not met; no change shown to pass yet.
+
+## The garden's year and the grow trial (Gate 3, 2026-12-25)
+
+- **VT-21: FAIL.** Settled year, expected yields: Denver 688, Phoenix 723, Atlanta 582, Minneapolis 552, Seattle 542 g/day; from March to October 586 to 729, 800 asked. Without mushrooms 322 to 503, and winter's 300 is missed in Minneapolis and Seattle. CALCULATED from ASSUMED yields.
+- **Calendar:** 52 weeks for each city, with and without mushrooms, from sowing to picking. New: a move costs mushrooms 6.4 weeks, not four, so **about 513 g/day with four moves, not 552**. Proposed for DEC-021, not applied.
+- **SYS-013** passes in three cities while parked and with mushrooms, and misses one weekly count of 35 in Minneapolis and Seattle.
+- **Menu:** calories and protein are covered with the dry store; calcium, vitamins A, C, B12 and D are not. A daily shopping list closes all but D. Mushrooms are 35% of the harvest and little of the nutrition.
+- **Grow trial: planned, not started, nothing bought.** Stage 1 about 1,570 USD and 9 weeks, both stages about 2,130 USD and 18 weeks. Starts only on the owner's word.
+- **Food-safety plan: a draft that no specialist has reviewed.** Open: germs already in the loops, chlorine for the drinking tank (M-16), the mushroom fan against the backup heater (M-01), tests of shoots (SAF-19).
+- **No place or design yet for:** 0.2 m² of seedlings, a third lamp channel for the root trays, heating the straw, 1.3 kg of pea seed a month.
+- **Checked:** by a separate reviewer, 18 findings, 3 serious, corrected or stated; corrections tested, not reviewed again. Harvests are those of DEC-021 on `main`; run `garden/garden_year.py` again when the food study delivers `garden/spare_weight_mix.csv`.
+- **Files:** `reports/gate-3/vt-21-food-year.md`, `garden/calendar.md`, `recipes.md`, `menu.md`, `food-safety.md`, `garden/year/`, `tests/grow-trial/`, `tests/test_garden_year.py`.

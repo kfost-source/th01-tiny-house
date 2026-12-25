@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Weight that could come off the gooseneck with the 1 m shorter body, all in one model, tried without help from the shell. SIMULATED, sections ASSUMED, nothing booked.
+"""The chosen gooseneck with the 1 m shorter body: strength, life, bolts of the overlap, hitch beam and rail plates in one go, next to the heavier parts it had before. SIMULATED, sections ASSUMED.
 Run with the toolset loaded and ccx on the path:  python sim/gooseneck/savings.py     writes savings.txt"""
 import os, re, shutil, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
@@ -7,33 +7,38 @@ from pathlib import Path
 import numpy as np
 import neck_frame as N, compare as K, rail_local as R
 from frame_loads import fatigue_1g
-NAME = "gooseneck, 1 m shorter"; RIDE = .20; CUT = 800; SPLICE = 4                                 # the lighter neck beam ends at CUT mm behind the pin, 3 kg are for thicker plates at the hitch; kg of plates and weld at both splices, ASSUMED
-LIGHT = dict(mat="steel", kind="beam", d=203, b=102, tf=6.5, tw=5.8)                                 # 8 in, 13 lb/ft
-W80 = fatigue_1g("steel, welded cross-member on the flange", RIDE); HOLE = fatigue_1g("aluminium, bolt holes in the flange", RIDE)
-LIFE = {"neck": W80, "neck, light": W80 * 63 / 80, "neck cross-members": W80 * 63 / 80, "pin beam": W80 * 63 / 80, "riser": W80, "neck corner": W80 * .625, "riser corner": W80 * .625, "lap": W80 * .625, "lap corner": W80 * .625, "cross-members": HOLE, "rail": HOLE}      # stress at 1 g that lasts 80,000 km; the splice and the ends of the small tubes as weld class 63, ASSUMED
-STRENGTH = ("shock 3 g", "braking 0.8 g, all wheels", "house brakes dead, truck stops both at 0.5 g", "side 0.5 g", "side 0.5 g and braking 0.4 g", "one wheel 100 mm up")
+NAME = "gooseneck, 1 m shorter"; RIDE = .20; SPLICE = 4; ALL = ("hitch beam", "neck", "members", "webs")      # SPLICE: kg of plates and weld at both splices of the neck, ASSUMED. Hitch beam: 3 kg go back on for thicker plates at the hitch
+W80 = fatigue_1g("steel, welded cross-member on the flange", RIDE)
+LIFE = {**K.life(), "neck, light": W80 * 63 / 80}                                                   # stress at 1 g that lasts 80,000 km; the splice as weld class 63, ASSUMED
+STRENGTH = ("shock 3 g", "braking 0.8 g, all wheels", "house brakes dead, truck stops both at 0.5 g", "side 0.5 g", "side 0.4 g and braking 0.4 g", "one wheel 100 mm up")
 
 
-def setup(light=True, short=False, members=False):
-    """The shorter gooseneck as it is, or with the savings. Returns the kg saved."""
-    K.setup(NAME); Q = N.Q; Q["cases"]["one g"] = {"up": 1}; Q["cases"]["one g, one side heavier"] = {**Q["cases"]["shock 3 g, one side 10% heavier"], "up": 1} if "shock 3 g, one side 10% heavier" in Q["cases"] else {"up": 1}
-    if not light: return 0
-    kg = lambda: (sum(N.weight()[0].values()), N.sec("C5")["kg"]); a = kg(); s = Q["sections"]; s["C5"]["t"] = 4.8 if members else s["C5"]["t"]; s["pin"]["t"] = 4.8; s["neck light"] = LIGHT
-    if short: Q["lap"]["x"] = [2190, 2800]; Q["lap"]["bolts"] = [2350, 2450, 2700, 2800]
-    b = kg(); old = N.build; q_ = N.sec("neck light")
-    def new(c, **k):
-        f = old(c, **k); f.bars = [("neck, light", i, j, q_) if n == "neck" and f.n[j][0] <= CUT + 1 else (n, i, j, q) for n, i, j, q in f.bars]; return f
-    N.build = new; return a[0] - b[0] + 9 * (a[1] - b[1]) + 2 * (CUT + 120) / 1000 * (N.sec("neck")["kg"] - q_["kg"]) - SPLICE - 3
+def setup(steps=ALL):
+    """The shorter gooseneck as neck.yaml has it, with all lighter parts, or with only some of them: the heavier part is put back for the others. Returns {step: kg saved}."""
+    sh, _ = K.setup(NAME); Q = N.Q; Q["cases"]["one g"] = {"up": 1}; s = Q["sections"]; kg = {}; SHARES[:] = sh; w = lambda n: N.sec(n)["kg"]
+    al = N.MT["aluminium"]["rho"]; new = K.rail_plates()[0](5075); old = (*new, (3740, 4040)); ln = lambda q: sum(b - a for a, b in q) + 38 * 2 * 4 + 710
+    for step, n, f in (("hitch beam", "pin", 1.58), ("members", "C5", 1.5 * len(Q["cross"]))):
+        a, t = w(n), s[n]["t"]; s[n]["t"] = 6.35; kg[step] = (w(n) - a) * f - (3 if n == "pin" else 0)
+        if step in steps: s[n]["t"] = t
+    nk = Q["neck"]; kg["neck"] = 2 * (nk["light_to"] - nk["x"][0]) / 1000 * (w("neck") - w(nk["light"])) - SPLICE
+    if "neck" not in steps: nk.pop("light")
+    kg["webs"] = 281e-9 * al * 2 * (ln(old) * R.PL - ln(new) * K.WEBS["web"] - 1250 * (R.PL - K.WEBS["web"])); WEB[:] = [K.WEBS, new] if "webs" in steps else [dict(web=R.PL), old]
+    return {k: v for k, v in kg.items() if k in steps}
+
+
+SHARES, WEB, TIPS = [], [], []
 
 
 def beams():
     o, l, e, P = {}, {}, [], {}
-    for sh in (.18, .225, .25):
-        for how in (dict(shell=False), dict(joint="hinged")):
+    for sh in SHARES:
+        for how in (dict(shell=False), {}, dict(joint="hinged")):
             for c in STRENGTH:
-                f, st, p, *_ = N.run(c, share=sh, step=100, **how); P[c, sh] = np.array(p, float); e += K.ends(f)
+                try: f, st, p, *_ = N.run(c, share=sh, step=100, **how)
+                except RuntimeError: TIPS.append((c, sh, str(how))); continue                          # the house tips over before this load is reached
+                P[c, sh] = np.array(p, float); e += K.ends(f)
                 for n, v in st.items(): o[n] = min(o.get(n, (99,)), (v[1] / v[0], c))
-            for c in ("one g", "one g, one side heavier") if sh < .25 else ():
+            for c in ("one g",):
                 f, st, p, *_ = N.run(c, share=sh, step=100, **how); P[c, sh] = np.array(p, float)
                 for n, v in st.items():
                     if n in LIFE: l[n] = max(l.get(n, 0), v[0] / LIFE[n])
@@ -41,11 +46,19 @@ def beams():
 
 
 def lap_bolts():
-    """Safety on slip of the overlap's bolts at 3 g and in the side case with braking, by the forces at the riser's foot, four M16 on each pair of columns as drawn."""
-    b = N.Q["lap"]["bolts"]; arm = (b[2] + b[3] - b[0] - b[1]) / 2; q = N.S.C["frame"] if "bolt_kN" in N.S.C["frame"] else N.CH["joints"]; out = {}
-    for c in STRENGTH:
-        f = N.run(c, share=.25, step=100, shell=False)[0]; v = [x for x in f.el if x[0] == "riser"]; M = max((max(abs((x[2] @ x[3] @ f.u[x[1]])[[o + 4, o + 5]])), abs((x[2] @ x[3] @ f.u[x[1]])[o])) for x in v for o in (0, 6) if abs((x[5], x[6])[o // 6][2] - N.Q["riser"]["z"][0]) < 1); out[c] = (M[0] / 1e6, (M[0] / arm + M[1] / 2) / 1e3)
-    return arm, out
+    """Largest force on one bolt of the overlap, kN, {case: (bolts bear or hold at once, bolts loose in their holes)}. The first is the stiffness of a bolt in a tight hole by Huth's formula, the second a ninth of it, for a joint that has slipped. Grip of one M16 of class 8.8 by friction: 22 kN."""
+    l = N.Q["lap"]; g = N.Q["corner_checks"]; keep = l["stiff"]; out = {}
+    for c in (*STRENGTH, "one g"):
+        r = []
+        for k in (keep, keep / 9):
+            l["stiff"] = k; F = 0
+            try: f = N.run(c, share=SHARES[1], step=100, shell=False)[0]
+            except RuntimeError: TIPS.append((c, SHARES[1], "bolts")); r.append(float("nan")); continue
+            for i, j, *t in f.links:
+                if t: d = f.u[6 * j:6 * j + 3] - f.u[6 * i:6 * i + 3] - np.cross(f.u[6 * i + 3:6 * i + 6], np.array(f.n[j]) - np.array(f.n[i])); F = max(F, float(np.linalg.norm(d)) * t[0] / l["rows"] / 1000)
+            r.append(F)
+        out[c] = r
+    l["stiff"] = keep; return g["bolt_kN"] * g["friction"], out
 
 
 def pin(P, t, h=12, sleeve=102, ts=9.5, saddle=0):
@@ -82,31 +95,29 @@ def pin(P, t, h=12, sleeve=102, ts=9.5, saddle=0):
     return out
 
 
-def rail(short):
-    """The rail's plates with the overlap as drawn or shorter, with the longer web plates that are in the weight, floor glued or not."""
-    J, fr = [], {}
-    for c, low in (("shock 3 g", True), ("side 0.5 g", False), (R.SB, False)): fr[c] = R.frame(c, low, share=.25, shell=False)
-    fr["1 g"] = R.frame("one g", share=.25, joint="hinged"); hx = min(float(p[0]) for k, p, *_ in R.loads(fr["1 g"], 1) if k == "hanger"); over = ((2250, 3500), (hx - 440, hx + 280), (3740, 4040)); end = N.Q["rail"]["x"][0] - 10; x1 = N.Q["rail"]["x"][1]; ribs = [x for x in np.arange(2700, x1 - 200, 600)]
-    for c in ("shock 3 g", "side 0.5 g", R.SB): J += [(c, fr[c], s, 20, dict(over=over, ribs=[end])) for s in (-1, 1)]
-    J += [(R.SB + ", ribs every 600", fr[R.SB], 1, 20, dict(over=over, ribs=[end, *ribs])), (R.SB + ", mesh 12", fr[R.SB], 1, 12, dict(over=over, ribs=[end])), ("one g, floor glued", fr["1 g"], 1, 20, dict(over=over, floor=True, ribs=[end])), ("one g, floor glued", fr["1 g"], -1, 20, dict(over=over, floor=True, ribs=[end])), ("one g, floor glued, ribs every 600", fr["1 g"], 1, 20, dict(over=over, floor=True, ribs=[end, *ribs]))]
-    with ThreadPoolExecutor(4) as ex: return hx, list(zip(J, ex.map(lambda j: R.solve(j[1], j[2], j[3], **j[4]), J)))
+def rail():
+    """The rail's plates at the largest hitch load, floor let go in the strength cases and glued for the life at the planned load."""
+    J, end = [], N.Q["rail"]["x"][0] - 10
+    for c, low in (("shock 3 g", True), ("side 0.5 g", False), (R.SB, False)):
+        f = R.frame(c, low, share=SHARES[1], shell=False); hx = min(float(p[0]) for k, p, *_ in R.loads(f, 1) if k == "hanger"); k = dict(over=(WEB[1][0], (hx - 440, hx + 280), *WEB[1][2:]), ribs=[end], **WEB[0]); J += [(c, f, s, 20, k) for s in (-1, 1)] + ([(c + ", mesh 12", f, 1, 12, k)] if c != "side 0.5 g" else [])
+    for sh in SHARES: f = R.frame("one g", share=sh, joint="hinged"); hx = min(float(p[0]) for k, p, *_ in R.loads(f, 1) if k == "hanger"); J += [(f"one g, {sh:.1%}", f, 1, 20, dict(over=(WEB[1][0], (hx - 440, hx + 280), *WEB[1][2:]), floor=True, ribs=[end], **WEB[0]))]
+    with ThreadPoolExecutor(4) as ex: return list(zip(J, ex.map(lambda j: R.solve(j[1], j[2], j[3], **j[4]), J)))
 
 
 def main():
     out = []; say = lambda t: (out.append(t), print(t, flush=True))
-    say(f"SIMULATED, sections ASSUMED. {NAME}, 5,670 kg, 18, 22.5 and 25% on the hitch, life at 22.5%, frame alone and with a shell on hinged joints. 1.5 on yield asked; use of the life limit at {RIDE} g rms, over 1 misses.")
-    for lab, li, sh in (("as it is", False, False), ("two savings: thinner hitch beam and lighter front of the neck", True, False)):
-        kg = setup(li, sh); o, l, j, P = beams(); say(f"\n{lab}: {kg:.0f} kg saved\n  strength: " + ", ".join(f"{n} {v[0]:.2f} ({v[1]})" for n, v in sorted(o.items(), key=lambda q: q[1][0])[:9])); say("  life: " + ", ".join(f"{n} {v:.2f}" for n, v in sorted(l.items(), key=lambda q: -q[1]))); say("  cross-member ends: " + ", ".join(f"{k} {v:.2f}" for k, v in j.items()))
-        arm, b = lap_bolts(); say(f"  overlap bolts, columns {arm:.0f} mm apart: " + "; ".join(f"{c}: {m:.1f} kNm, {F:.0f} kN on a pair of columns, safety on slip {132 / F:.2f} with 6 bolts a pair" for c, (m, F) in b.items()))
-        if not sh:
-            for (c, s_), p in P.items():
-                if s_ == .25 and c in ("shock 3 g", "house brakes dead, truck stops both at 0.5 g", R.SB, "one g"):
-                    v = p[:3] * 1000; t = N.Q["sections"]["pin"]["t"]; r = pin(v, t, sleeve=127, ts=12.7, saddle=10 if li else 6); say(f"  hitch beam as plates, wall {t} with plates of {10 if li else 6} mm over and under the hitch, {c}, ball force {np.round(p[:3], 1).tolist()} kN: " + ", ".join(f"{n} {q[0]:.0f} at {q[1]}" for n, q in r.items()) + f"; lowest safety {345 / max(q[0] for q in r.values()):.2f}")
-        hx, q = rail(sh)
-        for (c, f, s, h, k), r in q:
-            if "one g" in c: a, b_ = (R.worst(r, [p], (3000, 5000), "pr") for p in ("BOT", "TOP")); say(f"  rail plates, {c}, side {s}: bottom flange {a[0]:.0f} at x {a[1][0]}, top {b_[0]:.0f} at x {b_[1][0]}; life {max(a[0], b_[0]) / R.LIM['no holes in the flange'] * RIDE:.2f} without flange holes, {max(a[0], b_[0]) / R.LIM['holes in the flange'] * RIDE:.2f} with")
+    say(f"SIMULATED, sections ASSUMED. {NAME}, axles 5.67 m behind the pin, 5,670 kg, planned and largest hitch load, frame alone and with a shell on stiff and hinged joints. 1.5 on yield asked; use of the life limit at {RIDE} g rms, over 1 misses.")
+    for lab, st_ in (("as chosen", ALL),):
+        kg = setup(st_); li = "hitch beam" in st_; o, l, j, P = beams(); say(f"\n{lab}: {sum(kg.values()):.0f} kg saved " + ", ".join(f"{k} {v:.1f}" for k, v in kg.items()) + f"; hitch {SHARES[0]:.1%} and {SHARES[1]:.1%}\n  strength: " + ", ".join(f"{n} {v[0]:.2f} ({v[1]})" for n, v in sorted(o.items(), key=lambda q: q[1][0])[:12])); say("  life: " + ", ".join(f"{n} {v:.2f}" for n, v in sorted(l.items(), key=lambda q: -q[1]))); say("  cross-member ends: " + ", ".join(f"{k} {v:.2f}" for k, v in j.items()))
+        if TIPS: say(f"  tips over before the load is reached, left out: {TIPS}")
+        g, b = lap_bolts(); say(f"  overlap, largest force on one M16, kN, tight holes / after slip, grip by friction {g:.0f}: " + "; ".join(f"{c}: {F[0]:.1f} / {F[1]:.1f}" for c, F in b.items()))
+        for (c, s_), p in P.items():
+            if s_ == SHARES[1] and c in ("shock 3 g", "house brakes dead, truck stops both at 0.5 g", R.SB, "one g"):
+                v = p[:3] * 1000; t = N.Q["sections"]["pin"]["t"]; r = pin(v, t, sleeve=127, ts=12.7, saddle=10 if li else 6); say(f"  hitch beam as plates, wall {t} with plates of {10 if li else 6} mm over and under the hitch, {c}, ball force {np.round(p[:3], 1).tolist()} kN: " + ", ".join(f"{n} {q[0]:.0f} at {q[1]}" for n, q in r.items()) + f"; lowest safety {345 / max(q[0] for q in r.values()):.2f}")
+        for (c, f, s, h, k), r in rail():
+            if "one g" in c: a, b_ = (R.worst(r, [p], (3000, 5000), "pr") for p in ("BOT", "TOP")); say(f"  rail plates, {c}, floor glued: bottom flange {a[0]:.0f} at x {a[1][0]}, top {b_[0]:.0f} at x {b_[1][0]}; life {max(a[0], b_[0]) / R.LIM['no holes in the flange'] * RIDE:.2f} without flange holes, {max(a[0], b_[0]) / R.LIM['holes in the flange'] * RIDE:.2f} with")
             else: say(f"  rail plates, {c}, side {s}: " + ", ".join(f"{n} {240 / (a := R.worst(r, p))[0]:.2f} at {a[1]}" for n, p in (("flanges", ["TOP", "BOT"]), ("web", ["WEB"]), ("web with plate", ["WEBP"]))))
-    (N.S.HERE / "savings.txt").write_text("\n".join(out) + "\n", encoding="utf-8")
+    (N.S.HERE / "savings.txt").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__": main()

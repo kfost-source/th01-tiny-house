@@ -1,7 +1,7 @@
 # Concept water system
 
 **Question (brief 4.5, SYS-006, SYS-009):** how does water get in, get warm, get used, get out and stay safe, and what would bigger tanks buy?
-**Answer:** a small 12 or 24 V pressure system, a 15 L electric heater held at 60 °C, plain holding tanks, and **an open drop through air wherever drinking water meets anything else**. The parts count fits inside the present 156 kg. A shower that reuses its own water for one person is planned as a module, but **it stays locked off until germ tests pass**; the short shower works from day one on the same water. **Keep 200 L of drinking water, about 3 days.** The next size, 300 L, gives 4.7 days for 25 kg on the road and 125 kg parked. **Hot water needs about 2.2 kWh/day, not the 0.9 budgeted.** SIMULATED and CALCULATED from many ASSUMED inputs. Nothing is built, bought or measured, and a plumber and a water specialist must review it. Decision: [DEC-023](../../decisions/DEC-023.md).
+**Answer:** a small 12 or 24 V pressure system, a 15 L electric heater held at 60 °C, plain holding tanks, and **an open drop through air wherever drinking water meets anything else**. The parts count fits inside the present 156 kg. A shower that reuses its own water for one person is planned as a module, but **it stays locked off until germ tests pass**; the short shower works from day one on the same water. **Keep 200 L of drinking water, a little under 3 days, with a 100 L waste tank.** The next size, 300 L, gives 4.4 days for 28 kg on the road and 128 kg parked. The toilet is a plain gravity one, fed from an open cup. **Hot water needs about 2.2 kWh/day, not the 0.9 budgeted.** SIMULATED and CALCULATED from many ASSUMED inputs. Nothing is built, bought or measured, and a plumber and a water specialist must review it. Decision: [DEC-023](../../decisions/DEC-023.md).
 
 **Three things the brief asks are not met or not shown yet:** draining the whole house in one action, flushing every tap by itself, and finding any leak within 60 seconds.
 
@@ -83,25 +83,38 @@ The shared number is 0.9. **I propose 2.2.** Switching the heater off between us
 | | Saves | Weight on the road | Verdict |
 | --- | --- | --- | --- |
 | **Holding tanks, short or looped showers** | 46 L/day against ordinary showers | none | **Chosen** |
-| Small treatment plant for toilet and cleaning | 5 L/day, 0.3 days per fill | about 25 kg, or 90 kg per day gained | Bigger tanks give a day for 15 kg |
-| Filtered shower water to the toilet | 3 L/day, 0.17 days | 2 to 3 kg | Later. The plumbing code asks for [treatment to NSF 350](https://www.iccsafe.org/wp-content/uploads/2018_ipc_ess_p135-36.pdf) |
+| Small treatment plant for toilet and cleaning | 5 L/day, 0.2 days per fill | about 25 kg, or 108 kg per day gained | Bigger tanks give a day for 16 kg |
+| Filtered shower water to the toilet | 8 L/day, 0.4 days | 2 to 3 kg | Later, and worth more since the gravity toilet. The plumbing code asks for [treatment to NSF 350](https://www.iccsafe.org/wp-content/uploads/2018_ipc_ess_p135-36.pdf) |
 
-A capped port stays on the grey tank. Untreated greywater may be kept for reuse only [24 hours](https://19january2025snapshot.epa.gov/waterreuse/summary-floridas-water-reuse-guideline-or-regulation-onsite-non-potable-water-reuse), so the 120 L tank is a holding tank, vented above the roof and rinsed when emptied. Every inlet to the grey and waste tanks has a dry trap against gas. Kitchen and toilet go to the waste tank. Drains use [dry traps](https://cdn.shopify.com/s/files/1/0398/5411/2925/files/HepvO-US-RV-Plumbing-Applications-June-2021.pdf), which hold no water that could freeze or slosh out. In humid months the coils catch more than the plants drink. That surplus runs outdoors, as from any air conditioner. Into the waste tank it would cut the stay to 2.7 days (Atlanta, July). The rules for it are UNREAD.
+A capped port stays on the grey tank. Untreated greywater may be kept for reuse only [24 hours](https://19january2025snapshot.epa.gov/waterreuse/summary-floridas-water-reuse-guideline-or-regulation-onsite-non-potable-water-reuse), so the 120 L tank is a holding tank, vented above the roof and rinsed when emptied. Every inlet to the grey and waste tanks except the toilet has a dry trap against gas. Kitchen and toilet go to the waste tank. Drains use [dry traps](https://cdn.shopify.com/s/files/1/0398/5411/2925/files/HepvO-US-RV-Plumbing-Applications-June-2021.pdf), which hold no water that could freeze or slosh out. In humid months the coils catch more than the plants drink. That surplus runs outdoors, as from any air conditioner. Into the waste tank it would cut the stay to about 2.6 days (Atlanta, July). The rules for it are UNREAD.
+
+## The toilet
+
+Changed after the first version: a gravity toilet straight above the waste tank instead of a vacuum toilet. It saves about 21 kg by the weight study, **19 kg after the flush pump below**. The [Dometic 300/310/320 manual](https://cdn.shopify.com/s/files/1/1216/0450/files/Dometic_300_310_320_RV_Toilet_Owners_Manual.pdf) was read:
+
+- **Supply:** 30 to 100 psi (2.1 to 6.9 bar), 11.4 to 18.9 L/min recommended, 9.5 at least. **Our pipes give 5.7 L/min at 2 bar, so it cannot hang on them.**
+- **So:** the 3 L flush cup stays, filled through an open drop, with its own small flush pump (about 2 kg, ASSUMED, not chosen). That keeps the rule that no pipe joins drinking water and toilet. The toilet's vacuum breaker is a second barrier.
+- **Water per flush:** the manual gives **no litres**. It says 1 to 2 seconds for liquids, and for solids until the bowl is clean. At the recommended flow that is 0.2 to 0.6 L for the short one. With 10 short ones of 0.4 L and 2 long ones of 2 L, two people use **8 L/day (ASSUMED)** against 3 in the shared numbers.
+- **Effect:** with the old 80 L waste tank that one would fill first, in 2.7 days. With 100 L it lasts 3.3 days, and drinking water is the limit again: 2.9 days, 2.7 with the vent open.
+- **Place:** it may only drop straight into a tank below it. The tank's vent must be clear.
+- **Smell:** a little water on the flap keeps the gas out. If the flap leaks or dries, in frost or storage, gas comes in, so the lid, the seal and the gas alarm matter.
+- **Overfull:** the 95% stop blocks the flush pump. Nothing stops urine, so the alarm must come well before, at 80%.
 
 ## What bigger tanks buy
 
 | Drinking / grey / waste, L | Days, garden closed / vented | Road, tanks empty as planned | Road, drinking tank full | Parked: extra | Parked, every tank full | Filling at 10 L/min |
 | --- | --- | --- | --- | --- | --- | --- |
-| **200 / 120 / 80** | 3.2 / 2.9 | 5,160 kg, 9.0% | 5,330 kg | 0 | 5,660 kg | 20 min |
-| 260 / 150 / 105 | 4.1 / 3.8 | +14 kg, 8.7% | 5,404 kg | +74 kg | 5,789 kg | 26 min |
-| **300 / 175 / 120** | 4.7 / 4.4 | +25 kg, 8.6% | 5,455 kg | +125 kg | 5,880 kg | 30 min |
-| 400 / 230 / 155 | 6.2 / 5.8 | +48 kg, 8.1% | 5,578 kg | +248 kg | 6,093 kg | 40 min |
-| 500 / 285 / 190 | 7.6 / 7.3 | +72 kg, 7.7% | 5,702 kg | +372 kg | 6,307 kg | 50 min |
+| 200 / 120 / 80 (before) | 2.7 / 2.7 | 5,160 kg, 9.0% | 5,330 kg | 0 | 5,660 kg | 20 min |
+| **200 / 120 / 100** | 2.9 / 2.7 | +3 kg, 8.9% | 5,333 kg | +3 kg | 5,683 kg | 20 min |
+| 260 / 150 / 120 | 3.8 / 3.5 | +17 kg, 8.7% | 5,407 kg | +77 kg | 5,807 kg | 26 min |
+| **300 / 175 / 140** | 4.4 / 4.1 | +28 kg, 8.5% | 5,458 kg | +128 kg | 5,903 kg | 30 min |
+| 400 / 230 / 180 | 5.9 / 5.4 | +52 kg, 8.1% | 5,582 kg | +252 kg | 6,122 kg | 40 min |
+| 500 / 285 / 225 | 7.3 / 6.8 | +78 kg, 7.6% | 5,708 kg | +378 kg | 6,348 kg | 50 min |
 
-CALCULATED on the likely gooseneck weight of 5,160 kg (DEC-020), which includes 30 L of drinking and 25 L of garden water. The cap is 5,670 kg, 10% margin is 5,103 kg. **The house already misses the 10% margin by 57 kg**, so any added water makes that worse. A full 200 L drinking tank on the road stays under the cap with 6% left; a full 500 L tank goes over it. Every extra day needs 120 L of tanks, because used water needs room too, and about 15 kg on the road. "Parked: extra" compares full drinking tanks. "Every tank full" cannot come from one fill, but it can happen after a refill without emptying, so jacks and frame must carry it.
+CALCULATED on the likely gooseneck weight of 5,160 kg (DEC-020), which includes 30 L of drinking and 25 L of garden water. The cap is 5,670 kg, 10% margin is 5,103 kg. **The house already misses the 10% margin by 57 kg**, so any added water makes that worse. A full 200 L drinking tank on the road stays under the cap with 6% left; a full 500 L tank goes over it. Every extra day needs 130 L of tanks, because used water needs room too, and about 16 kg on the road. The 19 kg saved by the toilet are not taken off here. "Parked: extra" compares full drinking tanks. "Every tank full" cannot come from one fill, but it can happen after a refill without emptying, so jacks and frame must carry it.
 
-- **Recommendation:** build 200 / 120 / 80 and ask the floor plan to leave room for 300 / 175 / 120. The 25 kg should be spent only after the house is back inside its 10% margin.
-- **Old nutrient water** was in no sum before. At 20 L a week (ASSUMED), thrown out and replaced, it costs 0.15 days. That is why 200 L gives 3.2 days here and 3.3 in the moisture report.
+- **Recommendation:** build 200 / 120 / 100 and ask the floor plan to leave room for 300 / 175 / 140. The 28 kg should be spent only after the house is back inside its 10% margin.
+- **Old nutrient water** was in no sum before. At 20 L a week (ASSUMED), thrown out and replaced, it costs 0.1 days. With the toilet's 5 L/day more, 200 L gives 2.9 days here and 3.3 in the moisture report.
 - **Two kinds of refill:** the table assumes the garden's water comes back. In dry air with the vent open it is the right-hand figure.
 
 ## Frost
@@ -181,7 +194,7 @@ No single fault in this list puts other water into drinking water, **as long as 
 
 | For | Proposal |
 | --- | --- |
-| Shared numbers | `hot_water` 0.9 to 2.2 kWh/day, 1.7 until the loop shower is used. Loop heater 1.7 kW peak, never with the tank heater. New: old nutrient water 20 L a week. Tanks and weights stay |
+| Shared numbers | `hot_water` 0.9 to 2.2 kWh/day, 1.7 until the loop shower is used. Loop heater 1.7 kW peak, never with the tank heater. New: old nutrient water 20 L a week. `toilet` 3 to 8 L/day. Waste tank 80 to 100 L. Water line and its loose rows together 149 to 151 kg (139 to 141 counted, 11 for forgotten parts) |
 | Requirements | SYS-009 can be met only for pipes under pressure with taps shut. That needs tap switches. Say so, and ask for drip pans with sensors elsewhere |
 | Floor plan | Room for 300 L of drinking water. Heater within 5 m of pipe to each outlet, better 3 m. Fall of 1 in 50 to one low point. The feed tank rim and the fill inlet must be visible. Hand levers within reach |
 | Chassis | Frame and jacks for every tank full |
@@ -190,7 +203,7 @@ No single fault in this list puts other water into drinking water, **as long as 
 
 ## Checked and not checked
 
-- A separate reviewer found 13 faults, none of them a path for other water into drinking water. The worst: a hot cleaning run that could scald, frost drains without air inlets and above the heater, a leak rule that could not tell a leak from a tap, and no room for heated water to expand. All were fixed in the design or are stated here. The changes were not reviewed again.
+- A separate reviewer found 13 faults, none of them a path for other water into drinking water. The worst: a hot cleaning run that could scald, frost drains without air inlets and above the heater, a leak rule that could not tell a leak from a tap, and no room for heated water to expand. All were fixed in the design or are stated here. The changes, and the gravity toilet that came later, were not reviewed again.
 - **Unproven, most important first:** cleanness of the shower loop, whether everything empties before frost, 12 L being enough, the heat drop in the shower, tank heat loss, pump and meter approvals, all pipe lengths, all weights but the heater, pump and LED units.
 - NFPA 1192, the plumbing codes themselves and NSF 350 are UNREAD. The linked summaries were read, not the standards.
 

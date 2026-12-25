@@ -10,8 +10,9 @@ import numpy as np, pandas as pd
 from scipy.optimize import LinearConstraint, Bounds, milp
 
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parent; sys.path.insert(0, str(ROOT / "params"))
-from check_params import load  # noqa: E402
-P = load(); Z = P["garden"]["zones"]; val = lambda *k: __import__("functools").reduce(lambda d, x: d[x], k, P)["value"]
+from check_params import load, load_bumper_pull  # noqa: E402
+# The house model behind the climate figures (sim/moisture) reads the frozen bumper-pull numbers, so this study reads the same file and never mixes in newer ones.
+P = load_bumper_pull(); Z = P["garden"]["zones"]; val = lambda *k: __import__("functools").reduce(lambda d, x: d[x], k, P)["value"]
 C = pd.read_csv(HERE / "crops.csv").set_index("crop"); N = pd.read_csv(HERE / "nutrients_usda.csv").set_index("food").fillna(0)
 # Two adults, one woman and one man aged 19 to 50, per day. US dietary reference intakes; from memory, to be checked against the tables.
 NEED = dict(kcal=4400, protein_g=102, fiber_g=63, vit_a_ug=1600, vit_c_mg=165, vit_k_ug=210, folate_ug=800, vit_e_mg=30, vit_b6_mg=2.6,
@@ -80,6 +81,7 @@ def solve(cl, case="exp", o=BASE, min_g=0.0, goal="nutrition", grid=False, extra
     for g_ in o["groups"]: add([(ib[i], 1) for i, c in enumerate(crops) if C.group[c] == g_], 1, np.inf, "food groups")
     mu = N.loc["oyster_mushroom", nu].astype(float).values / 100 * MUSH[case]; w = lambda i, f: [(il[i], f), (ix[i], f * EXTRA)]
     for k, u in enumerate(nu): add([(is_[k], 1)] + [t for i, c in enumerate(crops) for t in w(i, -y[i] * F[c][u] / NEED[u])], -np.inf, mu[k] / NEED[u], "nutrient")
+    for c, q in o.get("least", {}).items(): add([(il[crops.index(c)], 1), (ix[crops.index(c)], 1)], q, np.inf, "least of a crop")          # mol/day that a crop must get, used by spare_weight.py
     if min_g: add([t for i in range(n) for t in w(i, y[i])], min_g - MUSH[case], np.inf, "harvest")
     cost = np.zeros(nv); cost[is_] = -1 / m if goal == "nutrition" else -1e-4; f = 1e-6 if goal == "nutrition" else 1e-3
     cost[il] = -y * f; cost[ix] = -y * EXTRA * f; cost[ih] = 1e-6; cost[ip] = 1e-7
@@ -150,4 +152,10 @@ def main():
     print("hand check", hand); json.dump(dict(denver_april=ex, spread=sp, hand_check=hand), open(HERE / "crop_summary.json", "w"), indent=1)
 
 
-if __name__ == "__main__": main()
+def same_numbers():
+    """Stop when TH01_PARAMS names numbers that the stored climate figures were not made with."""
+    old = load(ROOT / "reports/gate-1/params-bumper-pull.yaml"); bad = [k for k in ("garden", "moisture", "energy_full", "energy_winter", "water") if P.get(k) != old.get(k)]
+    if bad and "--climate-redone" not in sys.argv: sys.exit(f"Stopped: TH01_PARAMS has other values for {', '.join(bad)} than the climate figures in sim/moisture were made with. Rerun sim/moisture with the same TH01_PARAMS first, then add --climate-redone.")
+
+
+if __name__ == "__main__": same_numbers(); main()

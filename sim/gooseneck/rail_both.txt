@@ -1,37 +1,37 @@
-SIMULATED, sections ASSUMED. Rails with their plates, 5,670 kg, most load on the hitch (gooseneck 25%, bumper-pull 16%), shell gives no help, floor lets go in the strength cases. 1.5 on yield asked; in brackets without the stress of local bending.
+SIMULATED, sections ASSUMED. Rails with their plates, 5,670 kg, most load on the hitch (gooseneck 22.5%, bumper-pull 16%), battery box behind the wheels, shell gives no help, floor lets go in the strength cases. 1.5 on yield asked; in brackets without the stress of local bending.
 
 gooseneck, 1 m shorter
-  shock 3 g, sun side, mesh 20: flanges 1.90 (1.98) at [3610, -734, 694], web 1.78 (1.85) at [3730, -725, 689], web with plate 2.45 (3.39) at [2996, -725, 652]
-  shock 3 g, door side, mesh 20: flanges 1.69 (1.77) at [3590, 734, 694], web 1.55 (1.62) at [3510, 725, 689], web with plate 2.13 (3.04) at [4872, 725, 673]
-  shock 3 g, door side, mesh 12: flanges 1.66 (1.74) at [3590, 731, 694], web 1.50 (1.58) at [3506, 725, 689], web with plate 2.19 (3.09) at [4868, 725, 678]
-  side 0.5 g, sun side, mesh 20: flanges 4.92 (5.78) at [2996, -734, 694], web 4.87 (5.23) at [3730, -725, 689], web with plate 3.57 (9.72) at [2996, -725, 652]
-  side 0.5 g, door side, mesh 20: flanges 3.72 (5.42) at [4852, 734, 694], web 4.40 (4.78) at [5952, 725, 689], web with plate 3.99 (8.66) at [4872, 725, 673]
-  side 0.5 g and braking 0.4 g, sun side, mesh 20: flanges 2.53 (2.90) at [6390, -734, 400], web 2.48 (2.56) at [4852, -725, 410], web with plate 1.99 (4.94) at [6172, -725, 589]
-  side 0.5 g and braking 0.4 g, door side, mesh 20: flanges 2.72 (2.81) at [3880, 734, 400], web 2.88 (3.11) at [5592, 725, 410], web with plate 2.18 (5.07) at [6192, 725, 589]
-  side 0.5 g and braking 0.4 g, door side, mesh 12: flanges 2.70 (2.72) at [5272, 817, 400], web 2.79 (3.03) at [5588, 725, 406], web with plate 2.12 (4.98) at [6186, 725, 584]
-  life at 22.5%, sun side: bottom flange 34 N/mm2 at x 3590, top 28 at x 3570; use 0.50 without holes there, 0.94 with
-  life at 22.5%, door side: bottom flange 34 N/mm2 at x 3590, top 28 at x 3570; use 0.51 without holes there, 0.96 with
+  shock 3 g, sun side, mesh 20: flanges 2.29 (2.40) at [3590, -734, 694], web 2.11 (2.20) at [3510, -725, 689], web with plate 3.13 (3.95) at [2996, -725, 652]
+  shock 3 g, door side, mesh 20: flanges 2.08 (2.18) at [3570, 734, 694], web 1.86 (1.97) at [3510, 725, 689], web with plate 2.76 (3.57) at [4831, 725, 673]
+  shock 3 g, door side, mesh 12: flanges 2.04 (2.14) at [3578, 731, 694], web 1.80 (1.91) at [3506, 725, 689], web with plate 2.84 (3.63) at [4827, 725, 678]
+  side 0.5 g, sun side, mesh 20: flanges 6.05 (6.76) at [2996, -734, 694], web 5.53 (6.11) at [3730, -725, 689], web with plate 4.17 (10.96) at [2996, -725, 652]
+  side 0.5 g, door side, mesh 20: flanges 4.36 (5.45) at [4811, 734, 694], web 4.27 (4.73) at [5911, 725, 689], web with plate 4.57 (9.09) at [4831, 725, 673]
+  side 0.5 g and braking 0.4 g, sun side, mesh 20: flanges 3.47 (3.67) at [5811, -734, 694], web 3.16 (3.27) at [4811, -725, 410], web with plate 2.71 (6.37) at [6107, -725, 589]
+  side 0.5 g and braking 0.4 g, door side, mesh 20: flanges 3.38 (3.57) at [5611, 734, 694], web 2.88 (3.12) at [5551, 725, 410], web with plate 2.78 (5.26) at [6107, 725, 589]
+  side 0.5 g and braking 0.4 g, door side, mesh 12: flanges 3.34 (3.42) at [5547, 731, 400], web 2.79 (3.05) at [5547, 725, 406], web with plate 2.73 (5.18) at [6108, 725, 584]
+  life at 20.2%, sun side: bottom flange 26 N/mm2 at x 3570, top 21 at x 3570; use 0.39 without holes there, 0.74 with
+  life at 20.2%, door side: bottom flange 27 N/mm2 at x 3570, top 21 at x 3570; use 0.41 without holes there, 0.77 with
 
 bumper-pull, tongue 0.5 m longer
-  shock 3 g, sun side, mesh 20: flanges 1.95 (2.04) at [5030, -734, 694], web 1.85 (1.91) at [4890, -725, 689], web with plate 1.84 (3.40) at [2374, -725, 410]
-  shock 3 g, door side, mesh 20: flanges 1.65 (1.72) at [4990, 734, 694], web 1.53 (1.59) at [4890, 725, 689], web with plate 1.64 (2.79) at [2374, 725, 410]
-  shock 3 g, door side, mesh 12: flanges 1.62 (1.69) at [5018, 731, 694], web 1.48 (1.55) at [4886, 725, 689] UNDER 1.5, web with plate 1.84 (2.78) at [2351, 725, 418]
-  side 0.5 g, sun side, mesh 20: flanges 4.29 (5.24) at [6678, -734, 694], web 3.93 (4.54) at [6508, -725, 689], web with plate 3.28 (7.64) at [6640, -725, 610]
-  side 0.5 g, door side, mesh 20: flanges 2.04 (3.15) at [6678, 734, 694], web 2.64 (2.84) at [4890, 725, 689], web with plate 1.98 (5.10) at [6658, 725, 673]
-  side 0.5 g and braking 0.4 g, sun side, mesh 20: flanges 3.81 (3.96) at [6449, -734, 694], web 3.40 (3.52) at [6508, -725, 689], web with plate 2.80 (6.96) at [8104, -725, 589]
-  side 0.5 g and braking 0.4 g, door side, mesh 20: flanges 3.27 (3.43) at [7560, 734, 694], web 2.75 (2.96) at [7560, 725, 689], web with plate 3.07 (4.82) at [8084, 725, 589]
-  side 0.5 g and braking 0.4 g, door side, mesh 12: flanges 3.16 (3.29) at [7556, 731, 694], web 2.60 (2.91) at [7556, 725, 689], web with plate 2.98 (4.76) at [8093, 725, 584]
-  life at 14.0%, sun side: bottom flange 38 N/mm2 at x 4990, top 30 at x 4930; use 0.56 without holes there, 1.05 with
-  life at 14.0%, door side: bottom flange 38 N/mm2 at x 4990, top 30 at x 4930; use 0.57 without holes there, 1.07 with
+  shock 3 g, sun side, mesh 20: flanges 1.94 (2.03) at [5280, -734, 694], web 1.83 (1.90) at [5140, -725, 689], web with plate 1.83 (3.37) at [2374, -725, 410]
+  shock 3 g, door side, mesh 20: flanges 1.68 (1.76) at [5220, 734, 694], web 1.55 (1.63) at [5140, 725, 689], web with plate 1.64 (2.81) at [2374, 725, 410]
+  shock 3 g, door side, mesh 12: flanges 1.66 (1.74) at [5220, 731, 694], web 1.51 (1.59) at [5136, 725, 689], web with plate 1.84 (2.80) at [2351, 725, 418]
+  side 0.5 g, sun side, mesh 20: flanges 4.17 (5.13) at [6750, -734, 694], web 3.90 (4.44) at [6580, -725, 689], web with plate 3.29 (7.57) at [6712, -725, 610]
+  side 0.5 g, door side, mesh 20: flanges 2.10 (3.33) at [6750, 734, 694], web 2.71 (2.99) at [5140, 725, 689], web with plate 2.05 (5.15) at [6730, 725, 673]
+  side 0.5 g and braking 0.4 g, sun side, mesh 20: flanges 4.10 (4.27) at [6520, -734, 694], web 3.57 (3.76) at [6580, -725, 689], web with plate 3.34 (7.38) at [8498, -725, 589]
+  side 0.5 g and braking 0.4 g, door side, mesh 20: flanges 2.92 (3.44) at [6750, 734, 694], web 2.79 (2.96) at [7777, 725, 689], web with plate 2.84 (5.07) at [6750, 725, 673]
+  side 0.5 g and braking 0.4 g, door side, mesh 12: flanges 3.04 (3.29) at [6746, 731, 694], web 2.63 (2.90) at [7773, 725, 689], web with plate 2.78 (5.05) at [6746, 725, 678]
+  life at 12.6%, sun side: bottom flange 31 N/mm2 at x 5220, top 24 at x 3689; use 0.46 without holes there, 0.87 with
+  life at 12.6%, door side: bottom flange 32 N/mm2 at x 5220, top 25 at x 3689; use 0.47 without holes there, 0.89 with
 
 bumper-pull, tongue as drawn
-  shock 3 g, sun side, mesh 20: flanges 2.13 (2.24) at [3592, -734, 694], web 1.90 (2.11) at [3937, -725, 689], web with plate 2.06 (4.16) at [1874, -725, 410]
-  shock 3 g, door side, mesh 20: flanges 1.73 (1.81) at [3532, 734, 400], web 1.65 (1.69) at [3410, 725, 410], web with plate 1.81 (3.35) at [1874, 725, 410]
-  shock 3 g, door side, mesh 12: flanges 1.71 (1.78) at [3537, 731, 400], web 1.60 (1.65) at [3941, 725, 689], web with plate 2.03 (3.33) at [1851, 725, 418]
-  side 0.5 g, sun side, mesh 20: flanges 4.45 (5.83) at [6116, -734, 694], web 4.37 (5.04) at [5947, -725, 689], web with plate 3.49 (8.33) at [6078, -725, 610]
-  side 0.5 g, door side, mesh 20: flanges 2.18 (3.13) at [6116, 734, 694], web 2.44 (2.85) at [4033, 725, 689], web with plate 2.11 (5.71) at [6098, 725, 673]
-  side 0.5 g and braking 0.4 g, sun side, mesh 20: flanges 3.79 (4.19) at [7203, -734, 694], web 3.63 (3.73) at [5947, -725, 689], web with plate 2.56 (7.23) at [7525, -725, 589]
-  side 0.5 g and braking 0.4 g, door side, mesh 20: flanges 3.21 (3.29) at [6983, 734, 400], web 2.59 (2.90) at [4033, 725, 410], web with plate 2.74 (4.73) at [7505, 725, 589]
-  side 0.5 g and braking 0.4 g, door side, mesh 12: flanges 3.08 (3.15) at [6979, 731, 400], web 2.42 (2.82) at [4029, 725, 406], web with plate 2.68 (4.67) at [7513, 725, 584]
-  life at 14.0%, sun side: bottom flange 36 N/mm2 at x 3552, top 28 at x 3511; use 0.54 without holes there, 1.02 with
-  life at 14.0%, door side: bottom flange 37 N/mm2 at x 3552, top 28 at x 3592; use 0.55 without holes there, 1.03 with
+  shock 3 g, sun side, mesh 20: flanges 2.11 (2.22) at [3755, -734, 694], web 1.88 (2.09) at [3937, -725, 689], web with plate 2.03 (4.11) at [1874, -725, 410]
+  shock 3 g, door side, mesh 20: flanges 1.75 (1.83) at [3572, 734, 694], web 1.65 (1.70) at [3937, 725, 689], web with plate 1.81 (3.39) at [1874, 725, 410]
+  shock 3 g, door side, mesh 12: flanges 1.73 (1.79) at [3537, 731, 400], web 1.61 (1.67) at [3941, 725, 689], web with plate 2.03 (3.36) at [1851, 725, 418]
+  side 0.5 g, sun side, mesh 20: flanges 4.14 (5.48) at [6250, -734, 694], web 4.10 (4.73) at [6080, -725, 689], web with plate 3.31 (7.89) at [6212, -725, 610]
+  side 0.5 g, door side, mesh 20: flanges 2.10 (3.17) at [6250, 734, 694], web 2.43 (2.88) at [4033, 725, 689], web with plate 2.05 (5.77) at [6250, 725, 673]
+  side 0.5 g and braking 0.4 g, sun side, mesh 20: flanges 4.32 (4.50) at [6020, -734, 694], web 3.80 (3.97) at [6080, -725, 689], web with plate 3.33 (7.84) at [7978, -725, 589]
+  side 0.5 g and braking 0.4 g, door side, mesh 20: flanges 3.11 (3.21) at [3491, 734, 400], web 2.70 (2.88) at [7203, 725, 689], web with plate 3.09 (4.94) at [7978, 725, 589]
+  side 0.5 g and braking 0.4 g, door side, mesh 12: flanges 3.06 (3.15) at [3489, 731, 400], web 2.58 (2.83) at [7198, 725, 689], web with plate 3.01 (4.92) at [7982, 725, 596]
+  life at 13.1%, sun side: bottom flange 34 N/mm2 at x 3552, top 26 at x 3511; use 0.50 without holes there, 0.95 with
+  life at 13.1%, door side: bottom flange 34 N/mm2 at x 3552, top 26 at x 3511; use 0.51 without holes there, 0.96 with

@@ -43,9 +43,9 @@ def loads(f, s):
     X = np.array(f.n); rail = {i for n, i, j, q in f.bars if n == "rail" for i in (i, j) if X[i][1] * s > 0}; kind = {}
     for n, i, j, q in f.bars: kind.setdefault(i, n); kind.setdefault(j, n)
     out = [("floor", X[i], np.array([f.f.get((i, a), 0.) for a in range(3)]), np.array([f.f.get((i, a), 0.) for a in (3, 4, 5)])) for i in sorted(rail)]
-    for i, j in f.links:
+    for i, j, *turn in f.links:
         if (i in rail) == (j in rail): continue
-        r = X[j] - X[i]; B = np.zeros((6, 12)); B[:, :6] = -np.eye(6); B[:, 6:] = np.eye(6); B[:3, 3:6] -= skew(r); u = np.r_[f.u[6 * i:6 * i + 6], f.u[6 * j:6 * j + 6]]; g = -B.T @ np.diag([1e7] * 3 + [1e11] * 3) @ B @ u; me, ot = (i, j) if i in rail else (j, i); k = g[:6] if me == i else g[6:]; out.append((kind[ot], X[me], k[:3], k[3:]))
+        r = X[j] - X[i]; B = np.zeros((6, 12)); B[:, :6] = -np.eye(6); B[:, 6:] = np.eye(6); B[:3, 3:6] -= skew(r); u = np.r_[f.u[6 * i:6 * i + 6], f.u[6 * j:6 * j + 6]]; g = -B.T @ np.diag([turn[0] if turn else 1e7] * 3 + [1e11, 0 if turn else 1e11, 1e11]) @ B @ u; me, ot = (i, j) if i in rail else (j, i); k = g[:6] if me == i else g[6:]; out.append((kind[ot], X[me], k[:3], k[3:]))
     return out
 
 
@@ -112,7 +112,7 @@ def worst(r, part, x=(0, 1e5), what="vm", joint=None):
 
 
 AXLE_M = 7.5; LIM = {k: fatigue_1g(f"aluminium, {n}", 1) for k, n in (("no holes in the flange", "plain flange, holes only in the web"), ("holes in the flange", "bolt holes in the flange"))}      # kNm of both rails over the front axle at rest that its 0.35 g belongs to; stress at 1 g that lasts, at 1 g rms
-SB = "side 0.5 g and braking 0.4 g"; FIX = ((2250, 3400), (5000, 5720)); STRAP = [("BOT", 2900, 4400, 8)]
+SB = "side 0.4 g and braking 0.4 g"; FIX = ((2250, 3400), (5000, 5720)); STRAP = [("BOT", 2900, 4400, 8)]
 
 
 def moved(r, f, s, to):
