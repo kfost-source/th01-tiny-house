@@ -563,6 +563,8 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 ## Electrical (2026-12-24)
 
 **Newest, 2026-12-25 (branch gate3/battery-and-night):**
+
+- **MG battery in cold and heat, shore power in a fire, alarm board** (`reports/gate-3/battery-cold-heat-shore.md`, `night-alarm-board.md`), SIMULATED and hand sums, one review. Unproven: soft solar limit, shore with the battery off, fuse in battery gas, places against plan 4. **No bed window counts against a live frame without insulated ladder and caps.** Next: drawings, guard and contactors by name.
 - **Battery:** two separate 48 V halves in the floor, about 27 kWh, behind the two inverters we have. What such a pack must have, and three ready-made ones judged: `reports/gate-3/wall-batteries.md`. None is chosen.
 - **Off the grid without a garden (SIMULATED):** 692 kWh a year missing in Denver, 1,603 Minneapolis, 1,097 Seattle, 453 Phoenix (in summer), 723 Atlanta. `reports/gate-3/power-balance.md`, `electronics/power/no_garden.py`.
 - **Night lock, inside main switch, steps for leaving a house with a live frame:** `reports/gate-3/night-and-touch.md`. The lock may be drawn. **Nobody sleeps relying on it.**
