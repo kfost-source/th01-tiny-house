@@ -1,0 +1,825 @@
+{
+"boxes": {
+"low power box": {
+"box": [
+100,
+1100,
+-137,
+213,
+-445,
+-145
+],
+"kind": "power",
+"outside": "side",
+"kg": {
+"power_wiring": 10,
+"interior": 4
+}
+},
+"chemical box": {
+"box": [
+100,
+640,
+1933,
+2283,
+-445,
+-145
+],
+"kind": "dosing",
+"outside": "side",
+"kg": {
+"trailer_extras": 17
+}
+},
+"outdoor units": {
+"box": [
+-487,
+-157,
+743,
+1463,
+-290,
+205
+],
+"kind": "climate",
+"outside": true,
+"kg": {
+"climate": 25
+}
+},
+"battery box": {
+"box": [
+1800,
+2420,
+370,
+1776,
+-532,
+-140
+],
+"kind": "power",
+"kg": {
+"battery": 316
+}
+},
+"treated greywater": {
+"box": [
+2900,
+3800,
+423,
+1723,
+-290,
+-140
+],
+"kind": "water",
+"liters": 120,
+"kg": {
+"water_system": 12
+}
+},
+"waste tank": {
+"box": [
+120,
+740,
+473,
+1673,
+-345,
+-140
+],
+"kind": "water",
+"liters": 120,
+"kg": {
+"water_system": 14
+}
+},
+"backup heater": {
+"box": [
+3850,
+4500,
+373,
+673,
+-390,
+-150
+],
+"kind": "climate"
+},
+"heater fuel": {
+"box": [
+3850,
+4150,
+1400,
+1650,
+-340,
+-150
+],
+"kind": "climate"
+},
+"shower": {
+"box": [
+0,
+820,
+0,
+846,
+0,
+2050
+],
+"kind": "bath",
+"kg": {
+"bathroom": 53
+}
+},
+"linen cabinet": {
+"box": [
+835,
+1135,
+0,
+500,
+0,
+900
+],
+"kind": "bath",
+"store": 0.75,
+"kg": {
+"interior": 9
+}
+},
+"basin": {
+"box": [
+835,
+1135,
+505,
+865,
+750,
+900
+],
+"kind": "bath",
+"kg": {
+"bathroom": 14
+}
+},
+"toilet": {
+"box": [
+0,
+600,
+997,
+1457,
+0,
+800
+],
+"kind": "bath",
+"kg": {
+"bathroom": 12.3
+}
+},
+"bath wall": {
+"box": [
+1140,
+1170,
+0,
+900,
+0,
+2100
+],
+"kind": "wall",
+"kg": {
+"interior": 10
+}
+},
+"stair wall": {
+"box": [
+0,
+1170,
+1608,
+1638,
+0,
+2100
+],
+"kind": "wall",
+"kg": {
+"interior": 12
+}
+},
+"shelf over the bath": {
+"box": [
+0,
+1140,
+0,
+1608,
+2100,
+2440
+],
+"kind": "living",
+"store": 0.6,
+"kg": {
+"interior": 6
+}
+},
+"stairs": {
+"box": [
+0,
+940,
+1638,
+2146,
+0,
+1063
+],
+"kind": "stairs",
+"steps": 5,
+"store": 0.25,
+"kg": {
+"interior": 26
+}
+},
+"water heater": {
+"box": [
+20,
+420,
+1700,
+2100,
+100,
+600
+],
+"kind": "water",
+"inside": "stairs"
+},
+"catch tank": {
+"box": [
+430,
+700,
+1650,
+2140,
+60,
+360
+],
+"kind": "water",
+"liters": 25,
+"inside": "stairs",
+"kg": {
+"water_system": 4
+}
+},
+"cleaning, mushrooms": {
+"box": [
+1190,
+1590,
+0,
+600,
+0,
+2100
+],
+"kind": "garden",
+"store": 0.35,
+"kg": {
+"garden_doser": 15.5,
+"interior": 8
+},
+"front": [
+"far",
+600
+]
+},
+"garden tanks": {
+"box": [
+1610,
+1970,
+5,
+795,
+0,
+490
+],
+"kind": "water",
+"liters": 116,
+"kg": {
+"water_system": 25
+}
+},
+"drinking water": {
+"box": [
+2170,
+3280,
+60,
+760,
+175,
+500
+],
+"kind": "water",
+"liters": 200,
+"kg": {
+"water_system": 19
+}
+},
+"water treatment": {
+"box": [
+3290,
+3570,
+255,
+780,
+0,
+490
+],
+"kind": "water",
+"kg": {
+"water_system": 48
+}
+},
+"root trays, vines above": {
+"box": [
+1600,
+3580,
+0,
+800,
+500,
+2440
+],
+"kind": "garden",
+"kg": {
+"garden_doser": 90
+},
+"front": [
+"far",
+600
+]
+},
+"stacked shelves": {
+"box": [
+3613,
+4613,
+0,
+540,
+1300,
+2440
+],
+"tiers": 3,
+"kind": "garden",
+"kg": {
+"garden_doser": 30
+},
+"front": [
+"far",
+600
+]
+},
+"kitchen": {
+"box": [
+3770,
+4646,
+1586,
+2146,
+0,
+900
+],
+"kind": "living",
+"store": 0.35,
+"kg": {
+"interior": 60,
+"water_system": 40
+},
+"front": [
+"sun",
+700
+]
+},
+"wall cupboards": {
+"box": [
+1980,
+2575,
+1826,
+2146,
+1550,
+2300
+],
+"kind": "living",
+"store": 0.8,
+"kg": {
+"interior": 9
+}
+},
+"shelf over the window": {
+"box": [
+3775,
+4640,
+1926,
+2146,
+1870,
+2150
+],
+"kind": "living",
+"store": 0.6,
+"kg": {
+"interior": 3
+}
+},
+"side wall 1": {
+"box": [
+3583,
+3613,
+0,
+620,
+0,
+1295
+],
+"kind": "wall"
+},
+"dosing machine": {
+"box": [
+3616,
+4613,
+5,
+615,
+175,
+1255
+],
+"kind": "dosing",
+"kg": {
+"garden_doser": 162.5
+},
+"front": [
+"far",
+700
+]
+},
+"power bay": {
+"box": [
+2580,
+3765,
+1536,
+2146,
+1340,
+2420
+],
+"kind": "power",
+"kg": {
+"power_wiring": 85,
+"interior": 25
+},
+"open": [
+2640,
+3440,
+1450,
+2350
+]
+},
+"side wall 2": {
+"box": [
+4616,
+4646,
+0,
+620,
+0,
+1295
+],
+"kind": "wall"
+},
+"sun bench": {
+"box": [
+4226,
+4676,
+620,
+1240,
+0,
+450
+],
+"kind": "living",
+"store": 0,
+"seat": true,
+"kg": {
+"interior": 6
+},
+"soft": true
+},
+"far bench": {
+"box": [
+3180,
+3580,
+805,
+1205,
+0,
+450
+],
+"kind": "living",
+"store": 0,
+"seat": true,
+"kg": {
+"interior": 4
+},
+"soft": true
+},
+"table": {
+"box": [
+3590,
+4216,
+620,
+1240,
+710,
+750
+],
+"kind": "living",
+"soft": true,
+"kg": {
+"interior": 11
+}
+},
+"breaker panel": {
+"box": [
+1885,
+1975,
+1840,
+2120,
+1400,
+2000
+],
+"kind": "power"
+},
+"climate units": {
+"box": [
+1175,
+1590,
+0,
+2146,
+2110,
+2440
+],
+"kind": "climate",
+"kg": {
+"climate": 41
+}
+},
+"climate units 2": {
+"box": [
+1600,
+1970,
+810,
+2146,
+2110,
+2440
+],
+"kind": "climate",
+"kg": {
+"climate": 33
+}
+},
+"bed": {
+"box": [
+-2420,
+-390,
+60,
+1590,
+1063,
+1263
+],
+"kind": "living",
+"seat": true,
+"kg": {
+"interior": 28
+}
+},
+"clothes shelf": {
+"box": [
+-360,
+-40,
+0,
+950,
+1063,
+1963
+],
+"kind": "living",
+"store": 0.7,
+"kg": {
+"interior": 3
+}
+},
+"deck guard": {
+"box": [
+-30,
+0,
+0,
+1638,
+1063,
+1993
+],
+"kind": "rail",
+"kg": {
+"interior": 8
+}
+},
+"outdoor unit, rear": {
+"kind": "climate",
+"outside": "rear",
+"kg": {
+"climate": 25
+},
+"box": [
+4813,
+5183,
+1500,
+2220,
+0,
+495
+]
+},
+"wall heater": {
+"kind": "climate",
+"inside": "hob cupboard",
+"kg": {
+"climate": 3
+},
+"box": [
+1980,
+2080,
+1750,
+2000,
+250,
+650
+]
+},
+"hob cupboard": {
+"kind": "living",
+"store": 0.1,
+"kg": {
+"interior": 35
+},
+"box": [
+1980,
+2575,
+1586,
+2146,
+0,
+900
+]
+},
+"bay panel 1": {
+"kind": "wall",
+"kg": {
+"interior": 4
+},
+"box": [
+2580,
+2610,
+1586,
+2146,
+0,
+1335
+]
+},
+"bay panel 2": {
+"kind": "wall",
+"kg": {
+"interior": 4
+},
+"box": [
+3735,
+3765,
+1586,
+2146,
+0,
+1335
+]
+},
+"low shelves": {
+"kind": "garden",
+"tiers": 3,
+"kg": {
+"garden_doser": 20
+},
+"box": [
+3018,
+3733,
+1546,
+2146,
+175,
+1335
+]
+},
+"third mushroom box": {
+"kind": "garden",
+"kg": {
+"garden_doser": 10
+},
+"box": [
+2612,
+3012,
+1590,
+2140,
+175,
+975
+]
+},
+"trough, room unit": {
+"kind": "climate",
+"kg": {
+"climate": 2
+},
+"box": [
+1180,
+3180,
+1380,
+1530,
+1955,
+2105
+]
+},
+"trough, garden unit": {
+"kind": "climate",
+"kg": {
+"climate": 2
+},
+"box": [
+1600,
+4600,
+815,
+965,
+1955,
+2105
+]
+},
+"garden tanks 2": {
+"kind": "water",
+"liters": 40,
+"box": [
+1970,
+2162,
+255,
+800,
+0,
+490
+]
+}
+},
+"glass": [
+[
+"south",
+1665,
+3515,
+800,
+2300
+],
+[
+"south",
+500,
+1160,
+940,
+2100
+],
+[
+"south",
+-2050,
+-1100,
+1390,
+2190
+],
+[
+"rear",
+300,
+1450,
+900,
+1930
+],
+[
+"far",
+3790,
+4376,
+1000,
+1860
+],
+[
+"far",
+-1800,
+-850,
+1390,
+2190
+]
+],
+"door": [
+960,
+1720
+],
+"skylight": [
+1675,
+3545,
+40,
+1110
+],
+"bath_door": [
+1140,
+1170,
+900,
+1608
+],
+"vines": [
+1605,
+3575,
+180,
+1300,
+2360
+],
+"trays": [
+1602,
+3578,
+0,
+760
+],
+"length": 4676,
+"W": 2146,
+"H": 2440,
+"F0": -2450,
+"Z": 1063,
+"who": "short"
+}

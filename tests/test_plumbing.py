@@ -1,0 +1,84 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Plumbing: every section empties, planted faults are caught, no single fault scalds, results on file are current."""
+import copy, csv, json, math, sys
+from pathlib import Path
+import pytest
+ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT / "water/plumbing"))
+pytest.importorskip("networkx")
+import empties as C  # noqa: E402
+import scald as S  # noqa: E402
+import freeze as F  # noqa: E402
+import supports as P  # noqa: E402
+import loop as LO  # noqa: E402
+import tanks as TK  # noqa: E402
+D = C.load(); BEST = next(w for w in S.WAYS if w.startswith("5"))
+
+
+def test_every_section_empties(): assert C.empties(D)[0] == []
+
+
+@pytest.mark.parametrize("name", [n for n, v in D["nodes"].items() if v.get("drain")])
+def test_a_missing_drain_is_caught(name): d = copy.deepcopy(D); d["nodes"][name]["drain"] = False; assert C.empties(d)[0]
+
+
+@pytest.mark.parametrize("name", [n for n, v in D["nodes"].items() if v.get("air")])
+def test_a_missing_air_inlet_is_caught(name): d = copy.deepcopy(D); d["nodes"][name]["air"] = False; assert C.empties(d)[0]
+
+
+@pytest.mark.parametrize("name", ["CB", "CS", "HB", "HS", "CK", "HK"])
+def test_a_sag_is_caught(name): d = copy.deepcopy(D); d["nodes"][name]["z"] = 0.05; assert C.empties(d)[0]
+
+
+def test_nothing_on_the_wall_under_the_bath_window_is_high(): assert max(D["nodes"][n]["z"] for n in ("CS", "CB", "CE", "HS", "HB", "HE")) < .4
+
+
+def test_long_runs_still_fall_with_the_house_one_degree_out():
+    N = D["nodes"]
+    for q in C.pipes(D):
+        if q["m"] > .5 and q["bore"] != "vessel": assert abs(N[q["a"]]["z"] - N[q["b"]]["z"]) / q["m"] > math.tan(math.radians(D["rules"]["tilt_deg"]))
+
+
+def test_drain_time_by_hand():
+    a = math.pi / 4 * .008 ** 2 * .6; assert C.drain_minutes(D, 17, .55, .04) == pytest.approx(.017 / a / math.sqrt(2 * 9.81 * (.255 + .1)) / 60, rel=.12)
+
+
+def test_water_behind_the_central_mixer(): assert max(C.behind_mixer(D).values()) < 3.0
+def test_one_tap_gets_its_flow(): assert all(C.at_tap(D, t, h)["l_min"] >= w[0] for t, w in C.OUT.items() for h in (True, False))
+def test_no_single_fault_scalds_with_the_chosen_way(): assert all(v["peak_c"] <= 49 for v in S.table()[BEST].values())
+def test_the_old_ways_fail(): t = S.table(); assert all(max(v["peak_c"] for v in t[w].values()) > 49 for w in S.WAYS if w[0] in "1234")
+def test_probe_and_valves_must_be_quick(): q = S.OPEN; assert S.slug(1, q=q) < S.COIL < S.slug(1.5, q=q) and S.slug(1, act=2, q=q) < S.COIL < S.slug(1, act=2.5, q=q)      # with the flow limiter dead
+def test_no_drain_pipe_runs_under_the_floor():
+    for q in D["used"]:
+        x0, x1, y0, y1, *_ = D["used_tanks"][q["into"].split(",")[0]]["box"]; x, y = q["at"]; run = abs(q["fixture"][0] - x) + abs(q["fixture"][1] - y)
+        t = D["used_tanks"][q["into"].split(",")[0]]; r = {"1 1/4 in": 21, "1 1/2 in": 24, "3 in": 44.5}[q["size"]] + 25; w = 30 + t["wall_mm"]      # the pipe with 25 mm for its flange, not only its middle
+        assert x0 + w + r <= x <= x1 - w - r and y0 + w + r <= y <= y1 - w - r and run * .02 + 48 < 175 and run < 900, q["id"]      # above the floor, under the cabinets, with 2% of fall
+        assert all(abs(y - v) >= r + t["wall_mm"] / 2 for v in t["walls_y"]), q["id"]
+def test_a_leaning_house_leaves_little_in_the_dirty_tanks(): assert max(C.held_back(D).values()) < 5
+def test_by_pass_needs_its_checks():
+    e = dict(cold_lost=1, bypass=1); assert S.cold_tap(e | dict(no_by_pass_checks=1)) > 49 and S.cold_tap(e) < 49 and all(S.cold_tap(e | {k: 1}) < 49 for k in ("cv102", "cv103"))
+
+def test_only_the_toilet_drops_into_its_chamber():
+    c = D["used_tanks"]["front"]["toilet_chamber"]; inside = [q["id"] for q in D["used"] if c["x"][0] < q["at"][0] < c["x"][1] and c["y"][0] < q["at"][1] < c["y"][1]]
+    assert inside == ["D4"] == [q["id"] for q in D["used"] if "toilet" in q["into"]]
+def test_dirty_tanks_hold_what_the_report_says():
+    # NOT as long as the drinking water, 2.8 days: the frame leaves the front tank no more room
+    assert set(C.used_litres(D)) == set(D["used_l_day"]) and all(v / D["used_l_day"][k] > 2.2 for k, v in C.used_litres(D).items())
+def test_a_tank_at_its_stop_has_room_for_ice(): r = F.main(); assert r["room_for_ice"]["stopped at 90%"] > 0 > r["room_for_ice"]["stopped at 95%"] and r["garden"]["155 L, -37 C, 30 mm foam and lids"]["hours_to_0"] is None
+def test_freezing_by_hand(): v = F.under_floor([0, 1000, 0, 1000, -300, -100], 100, -20, .03, start=10, hours=5); assert v["hours_to_0"] is None and v["w_per_k"] == pytest.approx(1.8 / (.03 / .035 + .05) + 1 / (.1 / .035), abs=.06)
+def test_straps_hold_full_tanks(): o = P.main()["loads"]; assert all(o[k]["edge_mpa"] < P.LIMIT and o[k]["at_3g"]["skin_mpa"] < P.LIMIT and o[k]["at_3g"]["foam_shear_mpa"] < P.FOAM_SHEAR / 1.5 and o[k]["rest"]["sag_mm"] < 2 for k in ("front tank", "rear tank", "drinking tank")) and max(o[k]["web_share"] for k in ("drinking tank", "garden tanks")) < .7
+def test_no_dead_part_and_ordinary_loss_of_cold_water_scalds(): h = S.hidden(BEST); assert len(h) == 45 and max(h.values()) <= 49
+def test_the_second_trip_is_needed(): assert any({"trip A dead", "trip B dead"} == set(p[:2]) for p in S.pairs(BEST))
+def test_leaving_out_the_loop_costs_time_not_litres(): l = LO.lost(); a, b, c = l.values(); assert a == b and c["drinking_days"] < 2 and LO.main()["left_out_kg"] == 9.6
+def test_tank_table(): rows, a, f = TK.main(); assert rows["Drinking tank"]["litres"] >= 200 and sum(r["litres"] for r in a.values()) > 155 > sum(r["litres"] for r in f.values())
+def test_basin_pipes_fit_the_far_tap(): z = D["nodes"]; assert all(math.hypot(.8, z["TMV-2"]["z"] - z[t]["z"]) <= .9 < D["rules"]["dead_pipe_m"] for t in ("CB", "HB"))
+def test_drain_card_needs_no_power(): assert not any(w in s["what"] for s in D["steps"] for w in ("Press", "pump runs", "button"))
+
+
+def test_results_on_file_are_current():
+    r = json.loads((ROOT / "water/plumbing/results.json").read_text(encoding="utf-8")); assert r["litres_behind_central_mixer"] == C.behind_mixer(D)
+    assert json.loads((ROOT / "water/plumbing/scald.json").read_text(encoding="utf-8"))["single_faults"] == json.loads(json.dumps(S.table()))
+
+
+def test_parts_cover_every_valve():
+    rows = list(csv.DictReader((ROOT / "water/plumbing/parts.csv").open(encoding="utf-8"))); n = lambda t: next(int(r["number"]) for r in rows if t in r["tags"])
+    assert n("DV-101") == 1 + sum(bool(v.get("drain")) for v in D["nodes"].values()) and n("VB-102") == sum(bool(v.get("air")) for v in D["nodes"].values()) - 1

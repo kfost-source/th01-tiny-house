@@ -88,10 +88,10 @@
 | Pass limit | From |
 | --- | --- |
 | 1,500 ppm or less at the pillow over 8 h | SAF-14 |
-| With any one fan stopped **1,800 ppm or less, and 7.5 L/s or more to the bed** without anyone's help | SAF-14 |
-| Fans stop only on smoke or battery gas, and an alarm then wakes people | SAF-14, in review |
+| With any one fan stopped **1,800 ppm or less, and 7.5 L/s or more of outdoor air into the house** without anyone's help | SAF-14 |
+| Fans stop only on smoke, battery gas or refrigerant (then only bed fan and doorway fan), and an alarm then wakes people | SAF-14, in review |
 | Alarm at 2,000 ppm without software and house power, 75 dBA at the pillow; a stopped fan and "house power is off" also wake people | SAF-14 |
-| 10 L/s or more to the bed place at all times, by its own supply fan | SAF-14 |
+| 10 L/s or more of room air to the bed place at all times, by its own supply fan; 20 with a door | SAF-14 |
 | Vent open by hand in 60 s; 7.5 L/s with power lost | SAF-14, SYS-006 |
 | Air at the pillow 16 °C or more. Vent and intakes 3 m or more from heater exhaust and battery vent, clear of 0.5 m of snow; intakes can be shut by hand against smoke outdoors | SAF-14, in review |
 
@@ -107,6 +107,8 @@
 | Then the hand vent alone, 2 K warmer inside, after 8 h | 2,500 / 3,500 | |
 | Hand vent, and a bed window open equally little | 1,600 / 2,200 | |
 | **One bed window wide open,** 0.78 x 0.68 m | **700 / 900** | |
+
+**Changed on 2026-12-25:** fresh air now enters the rooms first, because outdoor air blown to the bed is too cold there. The rows above are the old way; the new way is in [ICD-03](ICD-03-climate-water-garden.md), section 4.
 
 **Reading it.** Behind a door there is little time once every fan has stopped, so the curtain is better. In still air at 2 K **the hand vent alone swaps only 1.7 L/s,** and 5 with a bed window open equally little: both below the 7.5 of SYS-006. **One bed window wide open swaps about 23 L/s, right at the bed.** Without wind and without a difference in temperature nothing moves. In the row "one fan stopped, two thirds to the bed" the bed gets 5 L/s: the 10 L/s limit fails, and so does the 7.5 L/s in review. Behind a door 1,730 / 2,360 ppm also fails the 1,800 in review for people awake; behind the curtain it passes.
 

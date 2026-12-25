@@ -1,0 +1,43 @@
+Battery box, CALCULATED from ASSUMED inputs. N/mm2 unless named. 3 g with 1.5 on yield, 8 and 20 g against yield.
+
+outside, along x across, mm: (650.0, 1436.0)
+free to each rail, mm: 7.0
+height left for lid and barrier under the house floor, mm: 38.0
+free over the packs, mm: 6
+in front of the packs for fuses and cables, mm: 61
+to the inside of the rear wall if it grows both ways, mm: 194.0
+to the outer rear edge, mm: 331.0
+tray must go down so that the packs pass under the rails, mm: 261.5
+tray sides pass under the rails after, mm: 265.5
+air under the tray today, mm: 308
+
+box without packs 70.2 kg, with packs 341.4 kg
+
+3 g: sheet between the ribs: 39.7 of 107, reserve 2.69
+3 g: rib under the packs: 165.6 of 160, reserve 0.97  TOO LITTLE
+3 g: sag of rib, mm: 4.2
+3 g: front and rear wall as beams between the rails: 14.6 of 107, reserve 7.33
+3 g upward: bars over the packs: 165.3 of 157, reserve 0.95  TOO LITTLE
+8 g along: foam, kPa: 51.8 of 150, reserve 2.90
+8 g along: sheet between the ribs: 164.8 of 160, reserve 0.97  TOO LITTLE
+8 g along: rib in the wall: 194.1 of 240, reserve 1.24
+8 g along: lid as a flat beam between the rails: 41.7 of 235, reserve 5.64
+8 g along: one bolt, bearing in the tray, N: 2232.6 of 9600, reserve 4.30
+8 g along: one bolt, shear, N: 2232.6 of 23200, reserve 10.39
+20 g along: foam, kPa: 129.4 of 150, reserve 1.16
+20 g along: sheet between the ribs: 411.9 of 160, reserve 0.39  TOO LITTLE
+20 g along: rib in the wall: 485.3 of 240, reserve 0.49  TOO LITTLE
+20 g along: lid as a flat beam between the rails: 104.2 of 235, reserve 2.25
+20 g along: one bolt, bearing in the tray, N: 5581.4 of 9600, reserve 1.72
+20 g along: one bolt, shear, N: 5581.4 of 23200, reserve 4.16
+8 g sideways: foam at the rail, kPa: 142.1 of 150, reserve 1.06
+
+tray of aluminium 2.5 mm: sheet 16.1 kg, box 66.9 kg, least reserve up to 8 g 0.68 (8 g along: sheet between the ribs)
+tray of aluminium 3 mm: sheet 19.3 kg, box 70.2 kg, least reserve up to 8 g 0.95 (3 g upward: bars over the packs)
+tray of aluminium 4 mm, as drawn before: sheet 25.8 kg, box 76.7 kg, least reserve up to 8 g 0.94 (3 g upward: bars over the packs)
+tray of stainless steel 1.2 mm: sheet 22.7 kg, box 73.4 kg, least reserve up to 8 g 0.20 (8 g along: sheet between the ribs)
+
+600 C under the lid for 30 min, 37 mm wool in full: underside of the house floor 370 C, top 30 C
+600 C under the lid for 30 min, 12 mm over the bars: underside of the house floor 573 C, top 30 C
+800 C under the lid for 30 min, 37 mm wool in full: underside of the house floor 554 C, top 30 C
+800 C under the lid for 30 min, 12 mm over the bars: underside of the house floor 773 C, top 30 C

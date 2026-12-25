@@ -17,7 +17,7 @@
 - [ ] **NOBODY SLEEPS WHILE THE DIESEL HEATER RUNS:** its exhaust can reach the bed's air. This holds until a gas test in the finished house has passed.* It runs only while people are awake, not while doors stand open. <!-- climate, SAF-23 -->
 - [ ] A climate unit stops at night, even one of the two: everybody up, dress, leave at once, card 4. **No working wake-up alarm: nobody sleeps here in frost.*** <!-- climate, M-36 -->
 - [ ] Fuel for three days aboard? In the worst cold 5 L lasts less than a day.* <!-- SAF-22, heater -->
-- [ ] Heater runs and only 8 L (2 gal) is left, tank and cans together: leave, card 4. Refill only with the heater off and cold.* <!-- climate, M-36 -->
+- [ ] Heater runs and only one unopened 10 L can is left: leave, card 4. Refill only with the heater off and cold.* <!-- climate, M-36 -->
 - [ ] Heater **off** before the bath window or the front door is opened; the rear window stays shut while it runs. **To escape, open any at once. Never lock the bath window.**† <!-- heater, M-54 -->
 - [ ] Air alarm: open a bed window. Shut it again when the alarm is quiet **and a fan runs.**† <!-- SAF-14, M-40 -->
 - [ ] **Forecast low under these lines: nobody sleeps here. On battery: 50 °F (10 °C).** On shore power: 5 °F (-15 °C) with both climate units, 23 °F (-5 °C) with the room unit only; garden unit only or none: any frost. **Both battery halves full at bedtime.** Any frost forecast: a warm vehicle at hand. **Post fails on a frost night: everybody up at once, into the vehicle, leave.*** <!-- climate, M-36, SAF-43 -->
