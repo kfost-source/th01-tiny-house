@@ -124,7 +124,7 @@ Stages can overlap, so the days of work do not add up to a calendar. The four se
 
 Checked by drawing, model or inspection, with no physical test here: SAF-10, SAF-39, SYS-012, SYS-018.
 
-**Added on 2026-12-25:** PT-35 to PT-39, for rules that had no test of any kind. Their virtual halves are IT-27 to IT-30 of the [test plan](../../interfaces/test-plan.md).
+**Added on 2026-12-25:** PT-35 to PT-39, for rules that had no test of any kind. Their virtual halves are IT-41 to IT-44 of the [test plan](../../interfaces/test-plan.md).
 
 ## Safety while testing
 

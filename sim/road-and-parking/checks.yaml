@@ -1,13 +1,13 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-# Inputs and pass limits of road_parking.py: tests IT-31 to IT-36. Limits were committed before the first run; see the git history. SI units, x behind the hitch pin, z above the road.
+# Inputs and pass limits of road_parking.py: tests IT-45 to IT-50. Limits were committed before the first run; see the git history. SI units, x behind the hitch pin, z above the road.
 # Provisional copies on 2026-12-25 from work in review: gate1/neck-frame cbc1202 (N), gate2/sway-105 cc9fbbd (S), gate2/deck-shell 3149782 (D), gate1/gooseneck (G). ASSUMED unless a line says otherwise.
 limits:
-  IT-31: {rule: SAF-27, factor: 1.5}                                   # SAF-27 says: no movement. The factor is PROPOSED, for a hand sum
-  IT-32: {rule: SAF-32, cab_mm: 0, tailgate_mm: 0, factor: 1.0}        # no part touches the cab, hitch end stays ahead of the tailgate, chain load at or below breaking strength
-  IT-33: {rule: SAF-30, side_g: 0.5, wheel_load: 0.0}                  # no wheel lifts at 0.5 g steady, nor in a 20 m/s side gust at the speed limit
-  IT-34: {rule: SAF-16, jack_factor: 2.0, tip: 0.0}                    # jack rating 2.0 times its load; with one jack gone, and with 400 kg over the hitch end, it does not tip
-  IT-35: {rule: SAF-29, factor: 2.0, sag: 180}                         # 2.0 on glue and foam, sag 1/180 of the span
-  IT-36: {rule: SAF-28, gap_mm: 75, yaw: 90, tilt: 6}                  # 75 mm at every angle up to 90 degrees sideways and 6 degrees up, down and rolled
+  IT-45: {rule: SAF-27, factor: 1.5}                                   # SAF-27 says: no movement. The factor is PROPOSED, for a hand sum
+  IT-46: {rule: SAF-32, cab_mm: 0, tailgate_mm: 0, factor: 1.0}        # no part touches the cab, hitch end stays ahead of the tailgate, chain load at or below breaking strength
+  IT-47: {rule: SAF-30, side_g: 0.5, wheel_load: 0.0}                  # no wheel lifts at 0.5 g steady, nor in a 20 m/s side gust at the speed limit
+  IT-48: {rule: SAF-16, jack_factor: 2.0, tip: 0.0}                    # jack rating 2.0 times its load; with one jack gone, and with 400 kg over the hitch end, it does not tip
+  IT-49: {rule: SAF-29, factor: 2.0, sag: 180}                         # 2.0 on glue and foam, sag 1/180 of the span
+  IT-50: {rule: SAF-28, gap_mm: 75, yaw: 90, tilt: 6}                  # 75 mm at every angle up to 90 degrees sideways and 6 degrees up, down and rolled
 house:
   mass: 5670                 # cap
   light: 4500                # D, lightest case of the storm sum
@@ -19,36 +19,38 @@ house:
   wheel_r: 0.390             # N
   body: {length: 5.95, from: 2.30, floor: 0.697, roof: 3.40}           # lower body, G and the finalists' report
   raised: {length: 2.45, from: -0.15, floor: 1.624, half: 1.21}        # G; half the finished width of DEC-004
-slope:                       # IT-31
+slope:                       # IT-45
   grade: 0.10
   ground: {dry road: 0.70, wet road: 0.50, wet grass: 0.30, ice: 0.10}       # grip of rubber
   tyre_on_chock: [0.5, 0.3]  # dry, wet
   chock: {angle: 40}         # degrees, steepness of the chock's face where the tyre touches it
-chains:                      # IT-32
+chains:                      # IT-46
   strength: 55600            # N, each: the label weight of 12,500 lb, least that SAF-32 allows
   brake_g: 0.8
+  house_brakes_g: [0.0, 0.5]  # dead, as the test says; working at 0.5 g. ADDED after the first run
   cab_gap: 0.117             # main, SAF-28: room to the cab on level ground with an 8 ft bed
   to_tailgate: 1.276         # G: overhang 1,326 less 50
   slack: [0.05, 0.10, 0.20, 0.30]      # way the house can run before the chains are tight
   stiffness: [1.0e+6, 3.0e+6, 10.0e+6] # N/m, two chains with their anchors, bed and frame
-wind:                        # IT-33
+wind:                        # IT-47
   gust: 20.0
   speed: 24.44               # 88 km/h, DEC-030
   air: 1.225
   side: [0.9, 1.2, 1.5]      # side force over dynamic pressure of the total wind and side area
   roof: [0.0, 0.3, 0.6]      # lift over the same pressure and the plan area
+  full_at: 40                # degrees between wind and house from which these figures count in full; less in proportion before. ADDED after the first run
   gust_kick: [1.0, 1.3, 1.6] # how much further it leans because the gust comes suddenly
   spring_loss: 0.80          # share of the rigid resistance that is left on springs and tyres; S: 0.57 g on springs against 0.62 to 0.66 rigid
-legs:                        # IT-34
+legs:                        # IT-48
   front: [2.35, 0.75]        # N
   rear: [7.90, 0.75]
   rating: {front: 40000, rear: 22000}       # N each. Front N, least asked there; rear: 5,000 lb jacks
   wheel_rate: 180000         # N/m each, N
   leg_rate: 3000000
   tanks: {kg: 210, x: 5.20}  # N
-  people: {kg: 400, x: 0.0, y: [0.0, 0.8]}  # four adults over the pin, in the middle and all to one side
+  people: {kg: 400, x: 0.0, y: [0.0, 0.8], rear_x: 7.5}  # four adults over the pin, in the middle and all to one side; rear_x, all at the rear wall, ADDED after the first run
   side_shift: 0.05           # balance point off the centre line
-roof:                        # IT-35, D and DEC-005
+roof:                        # IT-49, D and DEC-005
   skins: [1.2, 0.8]          # mm
   core: 120
   E: 18000                   # MPa
@@ -62,7 +64,8 @@ roof:                        # IT-35, D and DEC-005
   person: 1000               # N on 300 x 300
   spread: 800                # mm of roof that helps to carry one person
   beside_skylight: 0.5       # share of that at the edge of the skylight
-turn:                        # IT-36
+  skylight: 1870             # mm long, D. Half of its snow hangs on each edge, over half the span. ADDED after the first run
+turn:                        # IT-50
   cab: 1.377                 # G: long bed 1,427 less 50
   cab_half: 1.00
   cab_top: 2.00

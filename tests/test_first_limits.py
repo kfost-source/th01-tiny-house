@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""The first sums for IT-27 to IT-30 agree with sums done another way, and their saved page is up to date."""
+"""The first sums for IT-41 to IT-44 agree with sums done another way, and their saved page is up to date."""
 import importlib.util
 from pathlib import Path
 

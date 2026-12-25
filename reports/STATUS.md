@@ -4,7 +4,7 @@
 
 ## Tests for the seven rules that had none (2026-12-25)
 
-- **Written, not run:** four virtual tests (IT-27 to IT-30) and five real ones (PT-35 to PT-39) for the rear bar, the diesel cans, the ultraviolet lamp and the waste tank. Width (LEG-02), label (LEG-03) and model parity (SYS-012) need no numbered virtual test; the reasons are in `requirements/traceability.md`.
+- **Written, not run:** four virtual tests (IT-41 to IT-44) and five real ones (PT-35 to PT-39) for the rear bar, the diesel cans, the ultraviolet lamp and the waste tank. Width (LEG-02), label (LEG-03) and model parity (SYS-012) need no numbered virtual test; the reasons are in `requirements/traceability.md`.
 - **First sums show three rules that need another look** (CALCULATED, partly from ASSUMED values): diesel cans 1 m from a way out are too close if the tray burns: 1.2 to 2.3 m would be the least in still air. Now proposed: 3 m and never upwind, where the sum gives 1.5 kW/m² at most against 2.5 allowed; a fire engineer has to confirm it; the waste tank's stop at 90% leaves 12 L where the acid rinse needs 25, so the rinse is to get its own container; the ultraviolet limit fits a 254 nm lamp, and LED lamps need about half, 0.1 microwatt/cm² (ICNIRP).
 - **Rear bar:** a steel tube of about 23 kg can do it on paper, without posts and brackets; 35 kg are in the budget. The frame must take 175 kN at each post, and 17.5 kNm of bending for every 0.1 m the bar hangs below it. No real test loads our own rear frame.
 - **Unproven:** all of it. No bar, can, lamp or tank stop is drawn. The burning figures are those of kerosene, the nearest fuel in the source; sources were read as summaries.

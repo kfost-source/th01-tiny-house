@@ -69,8 +69,8 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 
 | Rule | Harm | Test | Part | What is missing | First step | Owner |
 | --- | --- | --- | --- | --- | --- | --- |
-| **SAF-42** Diesel is stored safely | 5 | **main limits** (IT-26, IT-28) | incomplete | IT-28 is written, not run: no agreed place. By a first sum a burning tray is still too hot on a way out at the rule's 1 m; the least would be 1.2 to 2.3 m in still air. Now proposed: 3 m, never upwind | Draw a stand and tray for two cans 3 m or more from every way out, then ask the fire engineer | Climate |
-| **SAF-07** Rear end seen and safe to hit | 5 | **main limits** (IT-27) | **none** | IT-27 is written, not run: bar, posts and tape are not drawn. By a first sum the bar alone takes 23 of the 35 kg, and the frame must carry 175 kN at each post plus the bending from it | Draw the bar with the rear end of the frame | Chassis and towing |
+| **SAF-42** Diesel is stored safely | 5 | **main limits** (IT-26, IT-42) | incomplete | IT-42 is written, not run: no agreed place. By a first sum a burning tray is still too hot on a way out at the rule's 1 m; the least would be 1.2 to 2.3 m in still air. Now proposed: 3 m, never upwind | Draw a stand and tray for two cans 3 m or more from every way out, then ask the fire engineer | Climate |
+| **SAF-07** Rear end seen and safe to hit | 5 | **main limits** (IT-41) | **none** | IT-41 is written, not run: bar, posts and tape are not drawn. By a first sum the bar alone takes 23 of the 35 kg, and the frame must carry 175 kN at each post plus the bending from it | Draw the bar with the rear end of the frame | Chassis and towing |
 | **SAF-21** Heat with nobody there | 5 | **main limits** (IT-25, IT-26) | **none** | **Known to fail: 41 to 49 °C in the model, and no second means of cooling is found.** Screens and second alarm not chosen; closing all screens in 5 minutes needs a trial | Choose the second means, or change the rule | Building physics |
 | **SAF-10** Time to get out of a fire | 5 | a piece (IT-22, IT-26) | incomplete | **Fails by the first sum in both houses:** 30 to 55 s left after the alarm for most fires, 45 to 65 needed, 180 or more asked. No measured escape time, no 75 dBA at the pillow | Ladder at each bed window, linked alarms, slow bedding, hob cut-off: under 9 kg. Then the bed door that shuts itself, in a real fire model (reports/gate-3/fire-options.md) | Safety |
 | **SAF-14** Air to breathe at night | 5 | **main limits** (IT-13, IT-16, IT-22, IT-26) | incomplete | Bed fan, hand vent and the sounder for 'house power is off' not chosen; the monitor found does not state its loudness. Fresh air while the exchanger defrosts is a step of procedure B, not run yet | Choose a carbon dioxide alarm with 75 dBA at the pillow and its own battery | Climate |
@@ -88,9 +88,9 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | **SAF-12** No Legionella | 4 | **main limits** (IT-05, IT-24, IT-26) | incomplete | Laboratory and 14-day trial are later. Automatic flush, thermometer and hot valve not chosen | Choose how unused pipes flush without a person | Water |
 | **SAF-11** Drinking water stays clean | 4 | **main limits** (IT-12, IT-26) | incomplete | Dye and laboratory tests are later. Fittings with their sizes not chosen | Overflow sizes, then the pairs of faults | Water |
 | **SYS-009** Leaks | 4 | **main limits** (IT-17) | incomplete | A leak at the tank or before the main valve. The spring valve takes up to 25 s, accepted for now, where 8 were counted; the 1.6 L in the pressure tank can feed a leak for about 190 s | Leak times again with the chosen valves | Water |
-| **SAF-24** No ultraviolet light on people | 3 | **main limits** (IT-29) | **none** | IT-29 is written, not run. The rule's limit is for 254 nm; the lamps named so far use LEDs, where the limit is about half, 0.1 microwatt/cm² | Ask in the parts search for a lamp with its own cover switch, and for its wavelength | Water |
+| **SAF-24** No ultraviolet light on people | 3 | **main limits** (IT-43) | **none** | IT-43 is written, not run. The rule's limit is for 254 nm; the lamps named so far use LEDs, where the limit is about half, 0.1 microwatt/cm² | Ask in the parts search for a lamp with its own cover switch, and for its wavelength | Water |
 | **SAF-13** Caught water is not drinking water | 3 | a piece (IT-11) | incomplete | Age of the water only; lead, copper and germs need a laboratory | Choose filter and lamp | Water |
-| **SAF-46** Sewage stays out of the rooms | 3 | **main limits** (IT-30) | **none** | IT-30 is written, not run. **Fails as specified:** a stop at 90% leaves 12 L in the 120 L tank, the acid rinse needs 25. The controls still stop at 95% | Give the rinse its own container. A lower stop would come before the warning at 80%. Then draw vent and stop | Water |
+| **SAF-46** Sewage stays out of the rooms | 3 | **main limits** (IT-44) | **none** | IT-44 is written, not run. **Fails as specified:** a stop at 90% leaves 12 L in the 120 L tank, the acid rinse needs 25. The controls still stop at 95% | Give the rinse its own container. A lower stop would come before the warning at 80%. Then draw vent and stop | Water |
 
 ## Every safety rule and its test
 
@@ -102,7 +102,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | SAF-04 | HZ-02, HZ-37, HZ-69 | none | **none** | Wheel-lock sum of the trailer thread, sim/gooseneck/brakes.txt on branch gate1/neck-frame; locked wheels swing the house out 17 to 37 degrees | **none** |
 | SAF-05 | HZ-15, HZ-25, HZ-29, HZ-64 | IT-22, IT-26 | a piece | READY logic in the control thread's simulated house, not merged | **none** |
 | SAF-06 | HZ-02, HZ-29 | none | **none** | Frame models, reports/gate-1/gooseneck.md and chassis.md | incomplete |
-| SAF-07 | HZ-30 | IT-27 | **main limits** | First sum, sim/safety/first_limits.txt | **none** |
+| SAF-07 | HZ-30 | IT-41 | **main limits** | First sum, sim/safety/first_limits.txt | **none** |
 | SAF-08 | HZ-03, HZ-24 | none | **none** | Loose CAD parts exist, reports/gate-2/equipment-cad.md | **none** |
 | SAF-09 | HZ-04, HZ-20, HZ-38, HZ-47, HZ-50, HZ-59, HZ-71 | IT-26 | words only | Fault sums of the electrical thread, DEC-024, in review | incomplete |
 | SAF-10 | HZ-05, HZ-23 | IT-22, IT-26 | a piece | Fire sum, reports/gate-3/fire-and-escape.md | incomplete |
@@ -119,7 +119,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | SAF-21 | HZ-14, HZ-53, HZ-54 | IT-25, IT-26 | **main limits** | House model; procedure A in test-procedures.md holds the newer limits | **none** |
 | SAF-22 | HZ-22, HZ-26, HZ-44, HZ-54 | IT-25, IT-26 | **main limits** | Backup heat model, reports/gate-1/backup-heat-extraction.md | incomplete |
 | SAF-23 | HZ-27, HZ-28, HZ-62, HZ-66 | IT-02, IT-26 | **main limits** | none found | incomplete |
-| SAF-24 | HZ-17 | IT-29 | **main limits** | First sum, sim/safety/first_limits.txt | **none** |
+| SAF-24 | HZ-17 | IT-43 | **main limits** | First sum, sim/safety/first_limits.txt | **none** |
 | SAF-25 | HZ-18 | IT-03, IT-26 | **main limits** | none found | incomplete |
 | SAF-26 | HZ-19 | IT-26 | words only | none found | **none** |
 | SAF-27 | HZ-32 | IT-26 | words only | none found | **none** |
@@ -137,11 +137,11 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | SAF-39 | HZ-49 | IT-01 | a piece | none found | needs none |
 | SAF-40 | HZ-05, HZ-33, HZ-66 | IT-26 | words only | reports/gate-3/fire-and-escape.md and fire-options.md | incomplete |
 | SAF-41 | HZ-55, HZ-58 | IT-26 | words only | safety/protections.md; safety/missing-parts.md | **none** |
-| SAF-42 | HZ-63 | IT-26, IT-28 | **main limits** | First sum, sim/safety/first_limits.txt | incomplete |
+| SAF-42 | HZ-63 | IT-26, IT-42 | **main limits** | First sum, sim/safety/first_limits.txt | incomplete |
 | SAF-43 | HZ-65 | IT-26 | words only | none found | needs none |
 | SAF-44 | HZ-67 | IT-26 | words only | At least eight kinds of alarm are asked for | **none** |
 | SAF-45 | HZ-68 | IT-26 | words only | Owner's handbook, cards 1, 2, 6 and 9 | **none** |
-| SAF-46 | HZ-58 | IT-30 | **main limits** | First sum, sim/safety/first_limits.txt | **none** |
+| SAF-46 | HZ-58 | IT-44 | **main limits** | First sum, sim/safety/first_limits.txt | **none** |
 | SYS-006 | HZ-56 | IT-16, IT-23, IT-25, IT-26 | **main limits** | safety/fmea.csv | incomplete |
 | SYS-007 | whole house | IT-16, IT-23 | **main limits** | First list in reports/gate-3/failure-analysis.md | incomplete |
 | SYS-008 | whole house | IT-23 | a piece | Control thread's simulated house, not merged | needs none |
@@ -178,7 +178,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | IT-24 | SAF-12 |
 | IT-25 | SAF-21, SAF-22, SYS-006 |
 | IT-26 | SAF-01, SAF-03, SAF-05, SAF-09, SAF-10, SAF-11, SAF-12, SAF-14, SAF-15, SAF-16, SAF-17, SAF-19, SAF-20, SAF-21, SAF-22, SAF-23, SAF-25, SAF-26, SAF-27, SAF-28, SAF-29, SAF-30, SAF-31, SAF-32, SAF-33, SAF-34, SAF-37, SAF-38, SAF-40, SAF-41, SAF-42, SAF-43, SAF-44, SAF-45, SYS-006 |
-| IT-27 | SAF-07 |
-| IT-28 | SAF-42 |
-| IT-29 | SAF-24 |
-| IT-30 | SAF-46 |
+| IT-41 | SAF-07 |
+| IT-42 | SAF-42 |
+| IT-43 | SAF-24 |
+| IT-44 | SAF-46 |

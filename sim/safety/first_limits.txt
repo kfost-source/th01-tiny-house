@@ -1,4 +1,4 @@
-First sums for IT-27 to IT-30. HAND SUMS, CALCULATED from ASSUMED and SOURCED inputs. Not a proof: nothing is drawn yet.
+First sums for IT-41 to IT-44. HAND SUMS, CALCULATED from ASSUMED and SOURCED inputs. Not a proof: nothing is drawn yet.
 Rear bar: 2220 mm wide or more; two posts, best 460 mm in from the ends, with 175 kN each into the frame
 Rear bar: 20 kJ within 125 mm needs 160 kN on average
 Rear bar: a 100 mm square steel tube needs a wall of 3.5 mm and weighs 23 kg without posts, brackets and tape; 35 kg are in the budget for all of it. Dents, buckling and crushing at the posts not counted

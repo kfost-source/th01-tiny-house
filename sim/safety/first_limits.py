@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Hand sums behind the tests IT-27 to IT-30: what the rear bar, the diesel cans, the ultraviolet lamp and the waste tank must reach.
+"""Hand sums behind the tests IT-41 to IT-44: what the rear bar, the diesel cans, the ultraviolet lamp and the waste tank must reach.
    python sim/safety/first_limits.py [--write]     --write renews first_limits.txt
 
 Nothing here is a proof: no bar, can, lamp or tank stop is drawn yet."""
@@ -42,7 +42,7 @@ def report():
     b, c, l = bar(), cans(), uv()
     t = tank(yaml.safe_load((HERE.parents[1] / "params/th01.yaml").read_text(encoding="utf-8"))["water"]["tank_waste"]["value"])
     return "\n".join([
-        "First sums for IT-27 to IT-30. HAND SUMS, CALCULATED from ASSUMED and SOURCED inputs. Not a proof: nothing is drawn yet.",
+        "First sums for IT-41 to IT-44. HAND SUMS, CALCULATED from ASSUMED and SOURCED inputs. Not a proof: nothing is drawn yet.",
         f"Rear bar: {b['width']*1000:.0f} mm wide or more; two posts, best {b['over']*1000:.0f} mm in from the ends, with {b['post']/1000:.0f} kN each into the frame",
         f"Rear bar: 20 kJ within 125 mm needs {b['mean']/1000:.0f} kN on average",
         f"Rear bar: a 100 mm square steel tube needs a wall of {b['wall']*1000:.1f} mm and weighs {b['kg']:.0f} kg without posts, brackets and tape; {D['bar']['budget_kg']} kg are in the budget for all of it. Dents, buckling and crushing at the posts not counted",

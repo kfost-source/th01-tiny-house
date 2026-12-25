@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Tests for the rules that had none: IT-27 to IT-30 and PT-35 to PT-39 for rear bar, diesel cans, ultraviolet lamp and waste tank, with first sums (`sim/safety/first_limits.py`). No rule and no shared number changed.
+- Tests for the rules that had none: IT-41 to IT-44 and PT-35 to PT-39 for rear bar, diesel cans, ultraviolet lamp and waste tank, with first sums (`sim/safety/first_limits.py`). No rule and no shared number changed.
 - `requirements/traceability.md`: each rule with its design, tests and hazards, made by `requirements/trace.py`. A broken link or a new gap fails the checks.
 - Battery place: behind the wheels only with a fire barrier under the floor and 300 mm to the rear edge (`reports/gate-3/battery-place.md`). Kinds of bed door compared (`fire-options.md`). New hazard HZ-71, a live ground panel on wet grass.
 - List of 67 protections that can fail unnoticed, each with test, interval and end date (`safety/protections.md`, SAF-41). For 43 no part is chosen; examples and prices for the ten most dangerous (`safety/missing-parts.md`).
