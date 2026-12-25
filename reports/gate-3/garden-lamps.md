@@ -55,7 +55,12 @@ A plain small driver such as the [RECOM RCDE-48](https://www.farnell.com/datashe
 - It says nothing about the voltage between the lamp's wires and earth, which may be near 50 V in normal running.
 - It ends at 60 V, only 3 V above the charging voltage. A spike could take out many at once.
 
-For wet places [30 V of steady direct current](https://iaeimagazine.org/2004/november2004/low-voltage-lighting-systems-operating-at-30-volts-or-less/) is the limit named in the US electrical code's low-voltage rules (as explained in 2004; the present text was not read). **Asked of the electrical thread: a separated driver, at least 75 V in, never above 30 V out even with nothing connected, a fuse before each, in a dry box.**
+For wet places [30 V of steady direct current](https://iaeimagazine.org/2004/november2004/low-voltage-lighting-systems-operating-at-30-volts-or-less/) is the limit named in the US electrical code's low-voltage rules (as explained in 2004; the present text was not read). **Two ways, for the electrical thread to choose:**
+
+1. **A separated driver:** at least 75 V in, never above 30 V out even with nothing connected.
+2. **A plain driver with a cut-off at 28 V,** without software, reset by hand (electrical's proposal). It catches a loose plug if it senses each driver's output on the driver's side of the plug. **It works only with a driver whose lamp minus is the battery minus;** with others a wire can stand 50 V above the frame while the cut-off reads 23 V. It can fail unseen, so it belongs on the monthly test list. The figure would then be about 2.8.
+
+Both need a fuse before each driver and a dry box.
 
 ## Not shown
 
