@@ -508,6 +508,19 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** no real door label was seen; a combined rating printed on it could undo the answer. Chevrolet and GMC figures are not from GM directly. Most states unread.
 - **Checked:** by three separate reviews, acted on; the last corrections were not reviewed again.
 - **Files:** `reports/gate-1/truck-and-licence.md`.
+## Three days without cooling or sun, and dry windows in winter (2026-12-24)
+
+- **Result:** with cooling lost, a Phoenix or Atlanta July is dangerous. With bare glass, rooms at 28 °C can pass 32 °C 40 minutes after cooling is lost at noon. Windows do not fix it. Outside screens double the time or better.
+- **Battery sizing:** rooms at 27 °C take 10.6 kWh/day of cooling in the hottest three Phoenix days with screens, 14.2 with bare glass, 6.9 and 10.3 in Atlanta. Phoenix needs the screens.
+- **Leave rule:** alarm at once, screens first, weak people and pets leave at the alarm, everybody after 30 minutes or at 30 °C.
+- **Deep frost:** nobody sleeps there when the forecast low is under -20 °C, except on shore power with two electric heaters, and then not under -25 °C. One burner is not enough below -25 °C (`reports/gate-1/second-heat.md`).
+- **Diesel:** 25 L carried. Met with real weather, not shown for three days without any sun, not met at -37 °C. Frost heaters up to 5.2 kWh/day.
+- **Second way to cool:** a fan with a wet pad on its own battery, 33 °C at the bed in the worst Phoenix hour. At 50 °C outside not shown, and its battery lasts 20 of the 24 hours asked. Leaving stays the first answer.
+- **Refrigerant (SAF-25 not met):** a one-minute leak gives 44% of the burnable limit on the floor; a 3 m long trough brings that to about 22 to 26% on paper, over 30% if it spills unevenly. Needs a test and a technician.
+- **Exhaust:** at the rear of the shorter gooseneck it would end beside a way out. Open with the layout.
+- **Garden humidity in winter:** the limit follows the skylight corner, 70% at most. Gutters stay.
+- **Checked:** three separate reviewers; the third made 12 findings, all acted on. Old bumper-pull body: repeat on the chosen trailer.
+- **Files:** `reports/gate-1/dark-days-and-damp.md`, `sim/moisture/`.
 
 ## Legal check of the three trailers (2026-12-24)
 
@@ -527,12 +540,13 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Water system, concept (2026-12-24)
 
-- **Result (DEC-023):** pump and pressure tank, 15 L heater held at 60 °C, holding tanks, and an open drop through air wherever drinking water meets other water. A test fails if a pipe on the drawing joins the two. Parts fit the present 156 kg. Pipe routes and tank places wait for the new layout.
+- **Result (DEC-023):** pump and pressure tank, 15 L heater held at 60 °C, holding tanks, and an open drop through air wherever drinking water meets other water. A test fails if a pipe on the drawing joins the two. Parts counted 165 kg: 156 in the shared line, 7 in small rows beside it. Pipe routes and tank places wait for the new layout.
 - **Shower:** 12 L each. The loop that reuses one person's own water is a later module, locked off until germ tests pass.
-- **Tanks:** 200 / 120 / 100 L, 2.9 days. 300 L gives 4.4 days for 28 kg more on the road and 128 kg parked: leave room for it.
+- **Tanks:** 200 / 120 / 120 L in outline, 2.8 days. As it can be built the waste tank holds 104 L and lasts 3.0 days to its stop. 300 L gives 4.2 days for 28 kg more on the road and 128 kg parked: leave room for it.
 - **Toilet:** plain gravity toilet right above the waste tank, fed from an open cup by a small pump. Saves about 19 kg, uses about 8 L/day (assumed).
-- **Shared numbers, entered in revision 10:** `hot_water` 0.9 to 2.2 kWh/day; 20 L a week of old nutrient water. **Proposed, not entered:** `toilet` 3 to 8 L/day; waste tank 80 to 100 L.
-- **Not met or not shown:** draining the whole house in one action, automatic flushing of every tap, any leak shut within 60 seconds (SYS-009), full emptying before frost, clean water in the loop.
+- **Shared numbers, entered in revision 10:** `hot_water` 0.9 to 2.2 kWh/day; 20 L a week of old nutrient water. Revision 11 has the toilet and the waste tank.
+- **Not met or not shown:** draining the whole house in one action, automatic flushing of every tap, any leak shut within 60 seconds (SYS-009), full emptying before frost, clean water in the loop, cleaning without chlorine, a 185 mm deep waste tank that empties without clogging.
+- **Added after the reviews:** hot tap water only after two probes show 60 °C, protection of the heater against running dry or bursting, a second shut-off valve, a load list per battery half (`water/loads-water-climate.csv`).
 - **Files:** `reports/gate-1/water-system.md`, `water/`, `sim/water/`, `tests/test_water.py`.
 - **Checked:** by a separate reviewer, 13 findings, acted on or stated; the corrections were not reviewed again. No physical test.
 
@@ -711,6 +725,8 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 - **Changed:** heater out in frost means gone within 2 hours, not 8; on battery nobody sleeps there when frost is forecast (the limits -10 and 0 °C are withdrawn: the battery switches the climate units off at 35% and 25%, not 20%); on shore power not below a forecast low of -15 °C with both climate units, -5 with the room unit alone, not in frost with the garden unit alone; wake people when the post fails, at 40% battery, when a unit stops and at 16 °C at the bed, alarms not designed (climate, 2026-12-25, CALCULATED, last figures being checked; replaces -20); stale-air alarm at 2,000 ppm; hot water 60 minutes at 60 °C every time. From climate after its review; the new times are not reviewed again, nothing is tested.
 - **SAF-25 is not met:** 46% of the burnable limit on the room floor after a leak in one minute.
+- **Changed:** heater out in frost means gone within 2 hours, not 8; nobody sleeps there below -20 °C forecast, with one exception on shore power; stale-air alarm at 2,000 ppm; hot water 60 minutes at 60 °C every time. From climate after its review; the new times are not reviewed again, nothing is tested.
+- **SAF-25 is not met:** 44% or more of the burnable limit on the room floor after a leak in one minute.
 - M-02, M-20, M-33 and M-36 updated in `interfaces/mismatches.yaml`.
 
 ## Two safety sums (Gate 3, 2026-12-25)

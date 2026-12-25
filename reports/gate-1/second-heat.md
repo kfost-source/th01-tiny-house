@@ -1,0 +1,74 @@
+# A second heat source for deep frost
+
+**Question:** below about -25 °C the climate units stop and one diesel heater is the only heat. What happens when it fails, and may people sleep there?
+
+**Answer:** set a limit instead of carrying a second burner. **Nobody sleeps in the house when the forecast low is under -20 °C**, unless it is on shore power with two electric heaters that together give 2.25 kW, tried that evening, **and the forecast low is not under -25 °C.** That costs about 4 kg and roughly 12 nights a year in Minneapolis, 1 in Denver, none in Seattle, Phoenix or Atlanta. Down to -20 °C the climate units are the second source.
+
+SIMULATED on the old bumper-pull body from ASSUMED inputs (`sim/moisture/second_heat.py`). One separate review; its points on the battery are written in. Nothing is measured, and nothing here calls any state safe.
+
+## How fast the rooms cool
+
+House at 18 °C, no sun, two people. Hours until the rooms pass 10 °C / 5 °C / 0 °C, for a shell that loses 15% more than planned:
+
+| Outside | Both out, vent open a hand's width | Diesel out, 1 kW from the house battery | On shore, 1.5 kW |
+| --- | --- | --- | --- |
+| -20 °C | 4.8 / 11 / 19 | 18 / 60 / never | stays above 10 |
+| -25 °C | 3.8 / 8.6 / 15 | 11 / 26 / 69 | 47 / never / never |
+| -30 °C | 3.1 / 7.0 / 12 | 7.3 / 17 / 31 | 18 / 57 / never |
+| -34 °C | 2.7 / 6.0 / 10 | 5.7 / 13 / 23 | 12 / 29 / never |
+
+With 3 kW the rooms stay at 18 °C even at -34 °C. **With 2.25 kW** (1,000 W at the bed, 1,250 in the rooms: all that a 30 A connection carries) they hold 18 °C down to -30 °C. At -34 °C they fall to 16 °C after a day and 15 after three. So the limit on shore power is a forecast low of -25 °C, which leaves 5 K for a wrong forecast. By the weather files, Minneapolis has about 3 nights a year colder than that. "Never" means within three days.
+
+## When to leave
+
+| Case | Time |
+| --- | --- |
+| **Both out:** no diesel heater, no house power | **Leave now, out within 2 hours.** At -30 °C the rooms are at 10 °C after 3 hours |
+| **Diesel heater out, house power on, under -20 °C outside** | 1 kW heater on in the open rooms, **out within 2 hours too.** The heater only gives spare time: at -30 °C the rooms are at 10 °C after 7 hours instead of 3 |
+| **Shore power lost, diesel heater runs** | An alarm with its own battery wakes people at once, and again when a room passes 15 °C. One stays awake, all pack, and leave at first light or within 6 hours |
+| Diesel heater out, house power on, -20 °C or warmer | Run one unit on one battery half. When that half reaches 20%, or a unit fails, leave or plug in; the other half with the other unit covers the packing |
+
+The 1 kW heater is not the second source, because it empties the battery. It is not used in the shut bed space: with the fans as designed the air there goes stale or too cold.
+
+**Carbon monoxide comes first:** everybody out at once, the meter is read from outdoors, then the table applies.
+
+**An empty house** is drained before people leave when frost is forecast and there is no shore power.
+
+## Options
+
+| | Weight | Power | Space | Fire and carbon monoxide | Works at -34 °C, alone |
+| --- | --- | --- | --- | --- | --- |
+| **1. Limit of -20 °C, shore heaters below it** | **about 4 kg** (ASSUMED) | 2.25 kW, 19 A of the 24 A a 30 A inlet carries for hours | two heaters, fixed | Hot surface, no fumes. Own circuits, 0.9 m from bedding, never loose | Yes, only where there is shore power |
+| 2. Limit only | 0 | none | none | None added | Nobody is there |
+| 3. Second small diesel heater, class [Autoterm Air 2D](https://www.caravanrvcamping.com.au/product/autoterm-12v-2kw-diesel-heater-with-rotary-controller), 0.8 to 2 kW | about 23 kg with its own tank, 12 V battery, housing and exhaust (ASSUMED from the first one's list) | 10 to 29 W | a second box under the floor | **A second burner and exhaust.** Snow or waxed fuel can stop both. The gas alarm must stop both | Rooms at about 8 °C after three days with 2 kW (between our 1.5 and 3 kW runs) |
+| 4. Propane heater, vented | about 35 kg with a cylinder | a few W | a gas locker outdoors | Gas in a house without gas; the one read burns indoors | **Doubtful:** at -34 °C the cylinder gives about [8 psi](https://www.regoproducts.com/content/dam/pes/pdfs/L-545_Servicemans_Manual.pdf) against 28 at -18 °C |
+| 5. Wood stove | 15 to 25 kg | none | clearances the plan does not have | Burns indoors, needs tending at night | Yes, while someone feeds it |
+
+| Score, 1 to 5, ASSUMED | Safety of people 40% | Works when needed 30% | Weight and space 20% | Effort 10% | Sum |
+| --- | --- | --- | --- | --- | --- |
+| **1. Limit and shore heaters** | 5 | 4 | 4 | 4 | **4.4** |
+| 2. Limit only | 5 | 3 | 5 | 5 | 4.4 |
+| 3. Second diesel heater | 3 | 4 | 2 | 2 | 3.0 |
+| 4. Propane | 2 | 2 | 1 | 2 | 1.8 |
+| 5. Wood stove | 1 | 3 | 1 | 2 | 1.7 |
+
+**1 and 2 tie.** Option 1 is taken: it contains the limit and adds nights at a hookup for 4 kg. Leave room for option 3 if someone wants to live off-grid in such cold.
+
+## Why -20 °C
+
+- **One** climate unit gives about 1.65 kW at -20 °C and holds the rooms near 17 °C, on about 1.0 kW of electricity. **The battery is two halves that run apart, one unit on each** (DEC-024). One aged full half runs its unit for 8 hours, 12 when new; with frost heaters and other loads about 6 when aged (CALCULATED). **So a night at -20 °C takes one whole half and part of the other, and both units must work.** At -25 °C one unit leaves 9 °C after three days, and the maker's range ends there.
+- The maker publishes 1.82 kW and a COP of 2.07 at -15 °C ([sheet](https://hvacdirect.com/media/pdf/Infinity-DIYC-STDSZ-Sub-09W-HP115B-09Z-HP115B-072325.pdf)). **Colder values are our own straight line** (ASSUMED).
+- The 5 K between -20 and -25 °C are for a wrong forecast.
+
+| Nights a year with a low under | -15 °C | -20 °C | -25 °C | -30 °C |
+| --- | --- | --- | --- | --- |
+| Minneapolis | 22.5 | 11.8 | 3.0 | 1.0 |
+| Denver | 2.8 | 0.8 | 0 | 0 |
+
+Weather of 2023 to 2025. Seattle and Atlanta had none under -15 °C.
+
+**Rule for the evening, down to -20 °C:** diesel heater running, **both** climate units tried in heating, **each** battery half at 90% or more. If one of the three is missing, do not sleep there that night when frost under -10 °C is forecast.
+
+**On shore power with both electric heaters:** they take 19 A, box and pipe warmers 1.7, fans and controllers 1.8, together 22.5 A of the 24 A that a 30 A connection may carry for hours. The water heater's 6.3 A no longer fits. **So heat the water before the night; no hot water and no battery charging while both heaters run.** A lock must do this (sums by the electrical work).
+
+**Unproven:** the units' heat below -15 °C and with iced coils, the heat loss of the real shell, the lock described under the evening rule, the bed space over the truck, which loses more than this body.
