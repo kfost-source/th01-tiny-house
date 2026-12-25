@@ -6,31 +6,29 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 
 | | Quick | Likely | Slow |
 | --- | --- | --- | --- |
-| Two people, six anchors come along | 2:09 | 3:51 | 6:42 |
-| Two people, anchors stay in the ground | 2:02 | 3:36 | 6:18 |
-| One, with a helper for the ladders, six anchors come along | 2:46 | 5:01 | 8:43 |
-| One, with a helper for the ladders, anchors stay in the ground | 2:31 | 4:31 | 7:55 |
+| Two people | 2:03 | 3:39 | 6:24 |
+| One, with a helper for the ladders | 2:31 | 4:31 | 7:55 |
 
 ## 50 miles, 1:07 on the road with stops. Start at 07:00: ready for the night at
 
 | Anchors at the new place | Two people: likely (all slow) | One, with a helper for ladders and pull tests |
 | --- | --- | --- |
-| six, new ground | 15:50 (19:54) | 17:59 (23:12) |
-| six, waiting in the ground | 15:13 (19:07) | 17:03 (22:00) |
+| six, new ground | 15:38 (19:36) | 17:29 (22:24) |
+| six, waiting in the ground | 15:01 (18:49) | 16:33 (21:12) |
 
 ## 100 miles, 2:43 on the road with stops. Start at 07:00: ready for the night at
 
 | Anchors at the new place | Two people: likely (all slow) | One, with a helper for ladders and pull tests |
 | --- | --- | --- |
-| six, new ground | 17:26 (21:31) | 19:35 (00:48 next day) |
-| six, waiting in the ground | 16:49 (20:44) | 18:39 (23:36) |
+| six, new ground | 17:14 (21:13) | 19:05 (00:00 next day) |
+| six, waiting in the ground | 16:37 (20:26) | 18:09 (22:48) |
 
 ## 200 miles, 5:17 on the road with stops. Start at 07:00: ready for the night at
 
 | Anchors at the new place | Two people: likely (all slow) | One, with a helper for ladders and pull tests |
 | --- | --- | --- |
-| six, new ground | 20:00 (00:04 next day) | 22:09 (03:22 next day) |
-| six, waiting in the ground | 19:23 (23:17) | 21:13 (02:10 next day) |
+| six, new ground | 19:48 (23:46) | 21:39 (02:34 next day) |
+| six, waiting in the ground | 19:11 (22:59) | 20:43 (01:22 next day) |
 
 ## Latest moment to stop at the new place, to be ready by 22:00 even if every step is slow. Dry, calm and by daylight only
 
@@ -59,12 +57,12 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 | Bedding, seats to the truck | 5 | 10 | 18 | our guess |
 | Post breaker off, shore lead in; screens in | 6 | 12 | 20 | our guess |
 | Garden lids, plugs, pump pulses; sink washed | 3 | 6 | 12 | our guess |
-| Knob to Travel. Drinking tank empty until nothing runs: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md) | 20 | 38 | 60 | service study: whole drain about 38 minutes |
+| Knob to Travel. Drinking tank empty, valve open 3 minutes or more: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md) | 20 | 38 | 60 | service study: whole drain about 38 minutes |
 | Both waste tanks empty | 8 | 13 | 20 | sim/service J05 |
 | Climate units, hob off; latches, windows; 12 L water to cab. **All out for good** | 6 | 10 | 20 | our guess |
 | Window ladders onto the rack, tied | 8 | 15 | 25 | our guess |
 | Inverters, house power, roof solar off, one minute, measure volts; house straps off. Somebody stays here now | 5 | 10 | 20 | our guess |
-| Six anchors out (staying: caps on, 6 minutes) | 18 | 36 | 60 | our guess |
+| Caps on the six anchors; they stay | 3 | 6 | 12 | our guess |
 | Steps in, neck prop out, rear jacks up | 3 | 6 | 12 | our guess |
 | Rest of packing part 1, strapped | 10 | 20 | 35 | our guess |
 | [Hitching](7-hitching.md), every test | 20 | 35 | 60 | our guess |

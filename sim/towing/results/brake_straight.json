@@ -1,0 +1,3026 @@
+{
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4020082861885181,
+  "rear": 0.4782971152265264,
+  "angle": 1.6008466581386986,
+  "metres": 74.45633757119576,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2864357831816109,
+  "rear": 0.29768745954193926,
+  "angle": 1.231795527960805,
+  "metres": 49.28644452192752,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.1762748574291224,
+  "rear": 0.15342082196303883,
+  "angle": 0.8366662857069382,
+  "metres": 29.300879948656846,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.38480911440178395,
+  "rear": 0.21316116131347473,
+  "angle": 4.59383223586493,
+  "metres": 71.25673705584008,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2747792633091017,
+  "rear": 0.09162915438639624,
+  "angle": 3.184650387505218,
+  "metres": 47.16976162820825,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.1688173971584924,
+  "rear": 0.059195098302447485,
+  "angle": 1.838622115046029,
+  "metres": 28.021027530061993,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.39371077396001897,
+  "rear": 0.5328059923283109,
+  "angle": 2.8048598994873255,
+  "metres": 76.89322929451512,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2845459177449492,
+  "rear": 0.31257844660915224,
+  "angle": 1.39260309320703,
+  "metres": 50.879005058374936,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.1775360072858576,
+  "rear": 0.15571258243844668,
+  "angle": 0.903403949806099,
+  "metres": 30.2318264804275,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.42576525600188253,
+  "rear": 0.540055751042075,
+  "angle": 2.128681885329105,
+  "metres": 90.16941855761849,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.30826460732841116,
+  "rear": 0.34687215521441844,
+  "angle": 1.4824879197025007,
+  "metres": 59.67478520679457,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.19421258215674275,
+  "rear": 0.17933856254308322,
+  "angle": 0.9929925328369339,
+  "metres": 35.43250519684494,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4437835565823065,
+  "rear": 0.5657309923828702,
+  "angle": 2.2867207852887312,
+  "metres": 98.7607741263569,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.32139207208097437,
+  "rear": 0.3666705067988396,
+  "angle": 1.5393530001715632,
+  "metres": 65.32799125773538,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.20326594946566237,
+  "rear": 0.193453723255003,
+  "angle": 1.0427624571608616,
+  "metres": 38.74213139615654,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4635301092229686,
+  "rear": 0.5941613960104735,
+  "angle": 2.488563481097974,
+  "metres": 109.16899307787432,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3355801214143962,
+  "rear": 0.38788433697457647,
+  "angle": 1.6017595453169247,
+  "metres": 72.12343804375013,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.21289530427360015,
+  "rear": 0.20826855227848542,
+  "angle": 1.0957709024567588,
+  "metres": 42.76254889567164,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|88|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.5096251169001906,
+  "rear": 0.6600562306447879,
+  "angle": 3.013721717645706,
+  "metres": 138.34637883729002,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|72|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3679173315034086,
+  "rear": 0.4353309691748124,
+  "angle": 1.7445711484797954,
+  "metres": 91.18706782678501,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|56|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.23425305835506938,
+  "rear": 0.24046062128356827,
+  "angle": 1.21309038260059,
+  "metres": 54.00639088598409,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.268099449755449,
+  "rear": 1.240690133655604,
+  "angle": 2.6142124730988754,
+  "metres": 110.39132958784549,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.9267380941942308,
+  "rear": 0.8424381125754653,
+  "angle": 1.825179708616211,
+  "metres": 73.40061147919151,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.6242040902637292,
+  "rear": 0.5178719801489265,
+  "angle": 1.2086187270930875,
+  "metres": 43.74786726170339,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.8081900246145289,
+  "rear": 1.7645204137190182,
+  "angle": 19.465708527726523,
+  "metres": 105.26618375757565,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.6668599443439585,
+  "rear": 1.9504862292761886,
+  "angle": 20.72192962744214,
+  "metres": 70.02751338962003,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.5160680363703438,
+  "rear": 1.3717958166670028,
+  "angle": 14.369823196150255,
+  "metres": 41.69128028798433,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.313955303318765,
+  "rear": 1.3578803653723444,
+  "angle": 5.912428096172073,
+  "metres": 110.81487175483603,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.0238156241845338,
+  "rear": 0.9065909542603249,
+  "angle": 3.528528229832465,
+  "metres": 73.68078535201883,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.6764296120448756,
+  "rear": 0.5468620613288048,
+  "angle": 1.9219116514098111,
+  "metres": 43.91837047228634,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 2.038831080264487,
+  "rear": 2.0500767073873134,
+  "angle": 3.5341555017281823,
+  "metres": 123.19351076986226,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.5496600874765565,
+  "rear": 1.4525932282205265,
+  "angle": 2.1189072514576317,
+  "metres": 81.80174376843442,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.9718558391333684,
+  "rear": 0.8305180989593888,
+  "angle": 1.2431089485337314,
+  "metres": 48.71123001924754,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 2.3303197068583774,
+  "rear": 2.3441749852402265,
+  "angle": 3.9577390253039537,
+  "metres": 136.05492574328798,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.7229790157945626,
+  "rear": 1.6913068247081788,
+  "angle": 1.9375393844365665,
+  "metres": 90.55725004279996,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.1172114950916117,
+  "rear": 0.9866452528512633,
+  "angle": 1.3421980367982742,
+  "metres": 54.00543712268197,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 2.6490786072017998,
+  "rear": 2.674176692850058,
+  "angle": 3.341713182853847,
+  "metres": 155.25560255385568,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.8589039516970263,
+  "rear": 1.8488627280688903,
+  "angle": 2.010082241144528,
+  "metres": 103.3789963188946,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.2540714698304996,
+  "rear": 1.1547083255033097,
+  "angle": 1.3939314317312788,
+  "metres": 61.63649333466577,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|house brakes off": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 4.311000068502563,
+  "rear": 4.3527759004501725,
+  "angle": 3.744702828310521,
+  "metres": 216.10636323621821,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|house brakes off": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 2.2749954714701324,
+  "rear": 2.2857384332612067,
+  "angle": 2.2500264196638957,
+  "metres": 144.0939959728078,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|house brakes off": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.6321042132163222,
+  "rear": 1.6070664296171728,
+  "angle": 1.5191394628878436,
+  "metres": 85.96871226657865,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4232210840927807,
+  "rear": 0.5699129356084525,
+  "angle": 2.492645896224719,
+  "metres": 195.05667836069665,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.32616245273516853,
+  "rear": 0.403644445346551,
+  "angle": 1.4521047168046823,
+  "metres": 129.71303955732878,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.22452750935359278,
+  "rear": 0.24529328338655954,
+  "angle": 1.07642609722861,
+  "metres": 77.33059128676412,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4232210840927807,
+  "rear": 0.5699129356084525,
+  "angle": 2.492645896224719,
+  "metres": 195.05667836069665,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.32616245273516853,
+  "rear": 0.403644445346551,
+  "angle": 1.4521047168046823,
+  "metres": 129.71303955732878,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.22452750935359278,
+  "rear": 0.24529328338655954,
+  "angle": 1.07642609722861,
+  "metres": 77.33059128676412,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4406324103100093,
+  "rear": 0.5958147502941165,
+  "angle": 2.6767436527898503,
+  "metres": 246.56595879260513,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.33981213306143293,
+  "rear": 0.42447843878496205,
+  "angle": 1.508532398786137,
+  "metres": 163.98994551493573,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.23472864166275792,
+  "rear": 0.261230398749421,
+  "angle": 1.1255791673580355,
+  "metres": 97.76782627831544,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4499591006510397,
+  "rear": 0.6097770850203116,
+  "angle": 2.7851381087636944,
+  "metres": 284.1461620339669,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3470498159334951,
+  "rear": 0.4355169777148072,
+  "angle": 1.5643498087607,
+  "metres": 189.01716767662975,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.24007656855170562,
+  "rear": 0.2695361731971152,
+  "angle": 1.1516902213934637,
+  "metres": 112.69341787944252,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.45477269062371367,
+  "rear": 0.617015809399803,
+  "angle": 2.8434749134721025,
+  "metres": 307.5945480059482,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3507821496833522,
+  "rear": 0.4411975750678301,
+  "angle": 1.6048698422734902,
+  "metres": 204.6026777087767,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2428254265374352,
+  "rear": 0.2737805025689876,
+  "angle": 1.1651783899567563,
+  "metres": 122.02295151596314,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4597288179309143,
+  "rear": 0.624471050277607,
+  "angle": 2.9043289317401415,
+  "metres": 335.2725873906046,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.35458590043821536,
+  "rear": 0.4469901328577971,
+  "angle": 1.6470311175358774,
+  "metres": 223.0467473880995,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.24562137817686797,
+  "rear": 0.2780888807192406,
+  "angle": 1.178924310025478,
+  "metres": 132.99788335551023,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.46998645026697855,
+  "rear": 0.6434098669228803,
+  "angle": 3.0356188248403058,
+  "metres": 406.0969698655525,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.362468297719027,
+  "rear": 0.4589261630656585,
+  "angle": 1.7354124125051038,
+  "metres": 272.0328808187346,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2513554023079788,
+  "rear": 0.28690784355356036,
+  "angle": 1.2072102148739685,
+  "metres": 162.2214825966549,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4205635151594549,
+  "rear": 0.585729560043079,
+  "angle": 2.9123967880241044,
+  "metres": 195.474692915326,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.32441148883057547,
+  "rear": 0.4108104981518215,
+  "angle": 1.5377935446964015,
+  "metres": 129.79561352181977,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.22366861224494816,
+  "rear": 0.24688169642437724,
+  "angle": 1.0815509504119734,
+  "metres": 77.33038000603753,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4205317003138094,
+  "rear": 0.6075794941634882,
+  "angle": 3.6090749638516324,
+  "metres": 195.03472136967025,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.32441148883057547,
+  "rear": 0.41378344325467753,
+  "angle": 1.7331103941056785,
+  "metres": 129.68019489881422,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.22366861224494816,
+  "rear": 0.24688169642437724,
+  "angle": 1.0815509504119734,
+  "metres": 77.33038000603753,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4389874778497141,
+  "rear": 0.602117298271585,
+  "angle": 2.940506159575329,
+  "metres": 246.51370871436635,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.3385717739223341,
+  "rear": 0.42668806118525104,
+  "angle": 1.5789994636994489,
+  "metres": 163.98746753103788,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2340496498414624,
+  "rear": 0.26166227641380946,
+  "angle": 1.1262324158039458,
+  "metres": 97.7677342883297,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4487457307568219,
+  "rear": 0.6160738660330654,
+  "angle": 3.0485995863822613,
+  "metres": 284.1237845018406,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.34603660185210616,
+  "rear": 0.43773609459512597,
+  "angle": 1.6546432904875945,
+  "metres": 189.01465933112814,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.23948473459326702,
+  "rear": 0.26999719328604155,
+  "angle": 1.1520804260850537,
+  "metres": 112.6933357261089,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4537920000583362,
+  "rear": 0.6235161679219614,
+  "angle": 3.1126793729608444,
+  "metres": 307.5700368948101,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.34987540199503364,
+  "rear": 0.443504860078183,
+  "angle": 1.6971412623820514,
+  "metres": 204.599901600133,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2422721830534127,
+  "rear": 0.27428608462134485,
+  "angle": 1.1657143173509878,
+  "metres": 122.02285691619574,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.45899017507265233,
+  "rear": 0.6382793336189553,
+  "angle": 3.1830679557172106,
+  "metres": 335.2443416156748,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.35381713542682497,
+  "rear": 0.4494513027237524,
+  "angle": 1.7421618929998035,
+  "metres": 223.04349176375496,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2451166460190643,
+  "rear": 0.27865686181078764,
+  "angle": 1.1797021826197147,
+  "metres": 132.99776054359305,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|house brakes off": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4697821625990783,
+  "rear": 0.6915732790599968,
+  "angle": 3.3442558304252064,
+  "metres": 406.05552238980215,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|house brakes off": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.3619505029472056,
+  "rear": 0.4618398139970966,
+  "angle": 1.8408403907717512,
+  "metres": 272.02772055933434,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|house brakes off": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2509532070895277,
+  "rear": 0.2876530553465544,
+  "angle": 1.2087188914543314,
+  "metres": 162.22122724495384,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|88|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.32074796634046016,
+  "rear": 0.3832611194717354,
+  "angle": 1.2359891539156678,
+  "metres": 73.40361154685031,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|72|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.24093923230161257,
+  "rear": 0.25160130292175026,
+  "angle": 0.9813467792715049,
+  "metres": 48.805142138966865,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|56|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.1568825598978069,
+  "rear": 0.1367395830988159,
+  "angle": 0.712381808746764,
+  "metres": 29.092835725601873,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.31250190128745026,
+  "rear": 0.14661965752651418,
+  "angle": 3.6786678314956065,
+  "metres": 70.21808857392602,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.23378132946958652,
+  "rear": 0.07882673966025724,
+  "angle": 2.6925968759734755,
+  "metres": 46.66511606300215,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.15122023402995222,
+  "rear": 0.05343853326900028,
+  "angle": 1.657539062408419,
+  "metres": 27.815170244571025,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.31814462455477005,
+  "rear": 0.4110367079464983,
+  "angle": 1.7807651311044217,
+  "metres": 75.67174961270572,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2410158487052237,
+  "rear": 0.2641596230125967,
+  "angle": 1.0981245298499742,
+  "metres": 50.30615864729127,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.1584124839873031,
+  "rear": 0.1394467110226849,
+  "angle": 0.7540492855604951,
+  "metres": 30.000262812712947,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3393881546293703,
+  "rear": 0.4297968006071038,
+  "angle": 1.4936971923515787,
+  "metres": 88.55735402214287,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2580189186549883,
+  "rear": 0.2902655838784164,
+  "angle": 1.1610562544515954,
+  "metres": 58.85559137573876,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.17159208551817137,
+  "rear": 0.15863334593943876,
+  "angle": 0.8178821707655967,
+  "metres": 35.104109474533814,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.35115941506466913,
+  "rear": 0.44739431116882233,
+  "angle": 1.5515931689206268,
+  "metres": 96.7950304247116,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.26728661938679654,
+  "rear": 0.3048549366610875,
+  "angle": 1.2010408559069337,
+  "metres": 64.34523819014458,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.17863571181974325,
+  "rear": 0.17008341416740172,
+  "angle": 0.8534499362310173,
+  "metres": 38.364261967653064,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3639227916003794,
+  "rear": 0.4665493039170796,
+  "angle": 1.683107514112155,
+  "metres": 106.71547741741814,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2771887680092838,
+  "rear": 0.32028510818186184,
+  "angle": 1.244975037148551,
+  "metres": 70.9377277823094,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.18605151669857029,
+  "rear": 0.1819576770314133,
+  "angle": 0.8913827582181972,
+  "metres": 42.289062021788965,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|88|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3931362136755359,
+  "rear": 0.5100346322084331,
+  "angle": 2.0103212365130316,
+  "metres": 134.31764136991924,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|72|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.29934013892021405,
+  "rear": 0.3541382783922509,
+  "angle": 1.346185340444147,
+  "metres": 89.29441843286152,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|56|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.20221364208798054,
+  "rear": 0.20728472315486327,
+  "angle": 0.975679901494921,
+  "metres": 53.228909089029315,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 2,
+  "hitch": 6.056805493147781,
+  "rear": 3.8634213832350968,
+  "angle": 40.399143738446355,
+  "metres": 98.90542775199103,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 2.8953846417416025,
+  "rear": 2.6059221391613456,
+  "angle": 3.037368098103387,
+  "metres": 65.8344273519592,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.4127154937536481,
+  "rear": 1.0194939342906446,
+  "angle": 1.4638241270789887,
+  "metres": 39.2335712033363,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 4,
+  "hitch": 2.9846727166570415,
+  "rear": 2.4501181724963383,
+  "angle": 40.21291227322409,
+  "metres": 92.9685216152192,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 1,
+  "hitch": 2.190329777317914,
+  "rear": 2.5567000012315657,
+  "angle": 40.129423102384045,
+  "metres": 62.09180431882308,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.2165245615557934,
+  "rear": 1.6177576011054111,
+  "angle": 20.46288236770179,
+  "metres": 37.164900393051326,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 1,
+  "hitch": 6.588604652908508,
+  "rear": 1.8707548324211545,
+  "angle": 40.29025430088852,
+  "metres": 98.39335777205508,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 2.8437984797483664,
+  "rear": 1.892076295144793,
+  "angle": 25.12314793663411,
+  "metres": 65.44732726387954,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.4305137116466617,
+  "rear": 0.955959142888742,
+  "angle": 2.879280791053691,
+  "metres": 39.0562678868985,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 8,
+  "hitch": 3.685554810045,
+  "rear": 2.851727697566346,
+  "angle": 40.4774847720339,
+  "metres": 109.10710891869667,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 3,
+  "hitch": 4.386424834773965,
+  "rear": 3.9463352098724385,
+  "angle": 40.31244227471702,
+  "metres": 72.48892292008583,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 2.097324028035651,
+  "rear": 1.6132612559783395,
+  "angle": 2.494982600453205,
+  "metres": 43.24634067874415,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 8,
+  "hitch": 2.9309488450481327,
+  "rear": 3.0883883060971655,
+  "angle": 40.55844136374428,
+  "metres": 119.59671006628389,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 4,
+  "hitch": 5.62969740173646,
+  "rear": 5.125179935342668,
+  "angle": 40.51249092602217,
+  "metres": 80.00429876274582,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 2.7074539714571113,
+  "rear": 2.1813639823682167,
+  "angle": 2.9134727465287678,
+  "metres": 47.70041269067228,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 8,
+  "hitch": 5.27893746967248,
+  "rear": 5.302381740317284,
+  "angle": 40.61940634065289,
+  "metres": 134.6437535928202,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 6,
+  "hitch": 3.409677980998732,
+  "rear": 2.559900773575334,
+  "angle": 40.574702031547844,
+  "metres": 89.59645150299261,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 3.944909946087052,
+  "rear": 3.3253506674213558,
+  "angle": 3.396000781723193,
+  "metres": 53.787528146621085,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|88|house brakes off": {
+  "runs": 12,
+  "folded": 10,
+  "hitch": 2.5594783245375567,
+  "rear": 2.072334479503266,
+  "angle": 40.65505098115773,
+  "metres": 179.83797512577516,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|72|house brakes off": {
+  "runs": 12,
+  "folded": 8,
+  "hitch": 3.016526899783642,
+  "rear": 3.0345815421796996,
+  "angle": 40.61250061697866,
+  "metres": 119.70168542209404,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|56|house brakes off": {
+  "runs": 12,
+  "folded": 2,
+  "hitch": 3.872551951748755,
+  "rear": 3.576475273244843,
+  "angle": 40.62383573709382,
+  "metres": 71.79038469992862,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4232210840927807,
+  "rear": 0.5699129356084525,
+  "angle": 2.492645896224719,
+  "metres": 195.05667836069665,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.32616245273516853,
+  "rear": 0.403644445346551,
+  "angle": 1.4521047168046823,
+  "metres": 129.71303955732878,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.22452750935359278,
+  "rear": 0.24529328338655954,
+  "angle": 1.07642609722861,
+  "metres": 77.33059128676412,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4232210840927807,
+  "rear": 0.5699129356084525,
+  "angle": 2.492645896224719,
+  "metres": 195.05667836069665,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.32616245273516853,
+  "rear": 0.403644445346551,
+  "angle": 1.4521047168046823,
+  "metres": 129.71303955732878,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.22452750935359278,
+  "rear": 0.24529328338655954,
+  "angle": 1.07642609722861,
+  "metres": 77.33059128676412,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4406324103100093,
+  "rear": 0.5958147502941165,
+  "angle": 2.6767436527898503,
+  "metres": 246.56595879260513,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.33981213306143293,
+  "rear": 0.42447843878496205,
+  "angle": 1.508532398786137,
+  "metres": 163.98994551493573,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.23472864166275792,
+  "rear": 0.261230398749421,
+  "angle": 1.1255791673580355,
+  "metres": 97.76782627831544,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4499591006510397,
+  "rear": 0.6097770850203116,
+  "angle": 2.7851381087636944,
+  "metres": 284.1461620339669,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3470498159334951,
+  "rear": 0.4355169777148072,
+  "angle": 1.5643498087607,
+  "metres": 189.01716767662975,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.24007656855170562,
+  "rear": 0.2695361731971152,
+  "angle": 1.1516902213934637,
+  "metres": 112.69341787944252,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.45477269062371367,
+  "rear": 0.617015809399803,
+  "angle": 2.8434749134721025,
+  "metres": 307.5945480059482,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3507821496833522,
+  "rear": 0.4411975750678301,
+  "angle": 1.6048698422734902,
+  "metres": 204.6026777087767,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2428254265374352,
+  "rear": 0.2737805025689876,
+  "angle": 1.1651783899567563,
+  "metres": 122.02295151596314,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4597288179309143,
+  "rear": 0.624471050277607,
+  "angle": 2.9043289317401415,
+  "metres": 335.2725873906046,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.35458590043821536,
+  "rear": 0.4469901328577971,
+  "angle": 1.6470311175358774,
+  "metres": 223.0467473880995,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.24562137817686797,
+  "rear": 0.2780888807192406,
+  "angle": 1.178924310025478,
+  "metres": 132.99788335551023,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.46998645026697855,
+  "rear": 0.6434098669228803,
+  "angle": 3.0356188248403058,
+  "metres": 406.0969698655525,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.362468297719027,
+  "rear": 0.4589261630656585,
+  "angle": 1.7354124125051038,
+  "metres": 272.0328808187346,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2513554023079788,
+  "rear": 0.28690784355356036,
+  "angle": 1.2072102148739685,
+  "metres": 162.2214825966549,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4205635151594549,
+  "rear": 0.585729560043079,
+  "angle": 2.9123967880241044,
+  "metres": 195.474692915326,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.32441148883057547,
+  "rear": 0.4108104981518215,
+  "angle": 1.5377935446964015,
+  "metres": 129.79561352181977,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.22366861224494816,
+  "rear": 0.24688169642437724,
+  "angle": 1.0815509504119734,
+  "metres": 77.33038000603753,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4205317003138094,
+  "rear": 0.6075794941634882,
+  "angle": 3.6090749638516324,
+  "metres": 195.03472136967025,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.32441148883057547,
+  "rear": 0.41378344325467753,
+  "angle": 1.7331103941056785,
+  "metres": 129.68019489881422,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.22366861224494816,
+  "rear": 0.24688169642437724,
+  "angle": 1.0815509504119734,
+  "metres": 77.33038000603753,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4389874778497141,
+  "rear": 0.602117298271585,
+  "angle": 2.940506159575329,
+  "metres": 246.51370871436635,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.3385717739223341,
+  "rear": 0.42668806118525104,
+  "angle": 1.5789994636994489,
+  "metres": 163.98746753103788,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2340496498414624,
+  "rear": 0.26166227641380946,
+  "angle": 1.1262324158039458,
+  "metres": 97.7677342883297,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4487457307568219,
+  "rear": 0.6160738660330654,
+  "angle": 3.0485995863822613,
+  "metres": 284.1237845018406,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.34603660185210616,
+  "rear": 0.43773609459512597,
+  "angle": 1.6546432904875945,
+  "metres": 189.01465933112814,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.23948473459326702,
+  "rear": 0.26999719328604155,
+  "angle": 1.1520804260850537,
+  "metres": 112.6933357261089,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4537920000583362,
+  "rear": 0.6235161679219614,
+  "angle": 3.1126793729608444,
+  "metres": 307.5700368948101,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.34987540199503364,
+  "rear": 0.443504860078183,
+  "angle": 1.6971412623820514,
+  "metres": 204.599901600133,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2422721830534127,
+  "rear": 0.27428608462134485,
+  "angle": 1.1657143173509878,
+  "metres": 122.02285691619574,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.45899017507265233,
+  "rear": 0.6382793336189553,
+  "angle": 3.1830679557172106,
+  "metres": 335.2443416156748,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.35381713542682497,
+  "rear": 0.4494513027237524,
+  "angle": 1.7421618929998035,
+  "metres": 223.04349176375496,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2451166460190643,
+  "rear": 0.27865686181078764,
+  "angle": 1.1797021826197147,
+  "metres": 132.99776054359305,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|house brakes off": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4697821625990783,
+  "rear": 0.6915732790599968,
+  "angle": 3.3442558304252064,
+  "metres": 406.05552238980215,
+  "ok": false
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|house brakes off": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.3619505029472056,
+  "rear": 0.4618398139970966,
+  "angle": 1.8408403907717512,
+  "metres": 272.02772055933434,
+  "ok": true
+ },
+ "gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|house brakes off": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2509532070895277,
+  "rear": 0.2876530553465544,
+  "angle": 1.2087188914543314,
+  "metres": 162.22122724495384,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.37980889340178126,
+  "rear": 0.41736287595092764,
+  "angle": 1.7066464602282485,
+  "metres": 75.17332191484097,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.27288691213040145,
+  "rear": 0.25601411794494755,
+  "angle": 1.3788215770924235,
+  "metres": 49.846364926505856,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.1691781666386652,
+  "rear": 0.11841356724659957,
+  "angle": 0.9698276239262105,
+  "metres": 29.674266878251203,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3632551531901485,
+  "rear": 0.21819568879527448,
+  "angle": 3.2828259457364295,
+  "metres": 71.46003863391162,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2603335499212743,
+  "rear": 0.08914497911829417,
+  "angle": 2.397095830230541,
+  "metres": 47.378260947281916,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.15988354668271684,
+  "rear": 0.05860669459296319,
+  "angle": 1.487662183250349,
+  "metres": 28.187691192449883,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3730510045258567,
+  "rear": 0.43391014239152514,
+  "angle": 2.0025808580904236,
+  "metres": 79.01552774361355,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.27282516627681314,
+  "rear": 0.2651837277469015,
+  "angle": 1.5615927166263466,
+  "metres": 52.36930879867689,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.17194069922083907,
+  "rear": 0.13027879640276596,
+  "angle": 1.0633527526656343,
+  "metres": 31.15607784031019,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4104526663077977,
+  "rear": 0.49004865461288205,
+  "angle": 2.1769460252739266,
+  "metres": 94.36579545478263,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.30137703934365684,
+  "rear": 0.30969906872295694,
+  "angle": 1.7113905132188931,
+  "metres": 62.49985920657619,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.19230946211544964,
+  "rear": 0.16420175114317048,
+  "angle": 1.1911839864278535,
+  "metres": 37.13139161941101,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4318357680873317,
+  "rear": 0.5235550932926016,
+  "angle": 2.2825720019816433,
+  "metres": 104.56052893469382,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3174725331069831,
+  "rear": 0.33469647056351554,
+  "angle": 1.7977207178061325,
+  "metres": 69.18960181060069,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.20360187183447295,
+  "rear": 0.17672876515392918,
+  "angle": 1.261117405797782,
+  "metres": 41.098534182555184,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4554578753678393,
+  "rear": 0.560477740353031,
+  "angle": 2.6211811613201905,
+  "metres": 117.21578045435338,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3350532252083624,
+  "rear": 0.36182294690178834,
+  "angle": 1.8920353138192831,
+  "metres": 77.46036941158086,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.21578522643830797,
+  "rear": 0.19238721843572737,
+  "angle": 1.3357141979194442,
+  "metres": 45.97624607416058,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|88|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.5371679329126693,
+  "rear": 0.7481858939551427,
+  "angle": 3.6853931957526997,
+  "metres": 155.15852870665498,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|72|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.37579715225937427,
+  "rear": 0.42397792638675424,
+  "angle": 2.109639433369622,
+  "metres": 101.94592973423246,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|56|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.24344587539331916,
+  "rear": 0.23201236282293436,
+  "angle": 1.5023405463615722,
+  "metres": 60.387277212620184,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.5029863139774008,
+  "rear": 0.5644199282252191,
+  "angle": 2.090180147646429,
+  "metres": 111.20643087473803,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.38400585878139304,
+  "rear": 0.37358761411860986,
+  "angle": 1.753043096397211,
+  "metres": 73.90451420514631,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2624782809872078,
+  "rear": 0.2233822862258516,
+  "angle": 1.3718302591544407,
+  "metres": 44.056861203127944,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.5647047768374063,
+  "rear": 1.75070592067095,
+  "angle": 9.99625858342409,
+  "metres": 105.08532457445924,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.3215129716890045,
+  "rear": 1.5203230762204514,
+  "angle": 8.827173106538266,
+  "metres": 69.89675425465386,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2202210207590814,
+  "rear": 1.0029877319865173,
+  "angle": 6.4920649034889415,
+  "metres": 41.63917549017038,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.7644594245487445,
+  "rear": 0.8040995696879654,
+  "angle": 3.1675779854380015,
+  "metres": 113.20180333452497,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.5531350033621127,
+  "rear": 0.5399173575496928,
+  "angle": 2.373941826810742,
+  "metres": 75.24901579533932,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.40455426787431276,
+  "rear": 0.3178572787923123,
+  "angle": 1.6367958013039534,
+  "metres": 44.85761867701279,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.8140345506275917,
+  "rear": 1.8332406658442262,
+  "angle": 2.8350350755151803,
+  "metres": 127.23064368125524,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.425932429483716,
+  "rear": 1.2787558253652014,
+  "angle": 1.99813913669521,
+  "metres": 84.46450646800847,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.8854889672475529,
+  "rear": 0.697670553411037,
+  "angle": 1.4782476356444272,
+  "metres": 50.2890184921923,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 2.0736125467384823,
+  "rear": 2.0813041812844073,
+  "angle": 3.2449814672735906,
+  "metres": 143.0175996972166,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.6208034751094724,
+  "rear": 1.5720592995244613,
+  "angle": 2.006777144630492,
+  "metres": 95.14108601046605,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.0572850288372941,
+  "rear": 0.880721964388985,
+  "angle": 1.593027337649697,
+  "metres": 56.71778207601987,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 2.309105788316966,
+  "rear": 2.329824746158738,
+  "angle": 3.0450236850838466,
+  "metres": 166.52770979182523,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.7616722520871595,
+  "rear": 1.7433873157687727,
+  "angle": 2.137669666819701,
+  "metres": 110.80052311294422,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.2381698324682742,
+  "rear": 1.0770856170838954,
+  "angle": 1.660984288397127,
+  "metres": 66.07588241348674,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|house brakes off": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 3.156194045278363,
+  "rear": 3.2665960281229447,
+  "angle": 5.716808179594911,
+  "metres": 247.84088152617966,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|house brakes off": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 2.1684785683886547,
+  "rear": 2.1806147157614397,
+  "angle": 2.495070229564808,
+  "metres": 165.2210987906412,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|house brakes off": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.605788165818188,
+  "rear": 1.5831072565400826,
+  "angle": 1.8241921260843632,
+  "metres": 98.5735924037105,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4243545617106231,
+  "rear": 0.5463051684266536,
+  "angle": 2.362623829067976,
+  "metres": 196.12449063984704,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.32588930055134435,
+  "rear": 0.37794452889763636,
+  "angle": 1.7544987801066885,
+  "metres": 130.37045195015233,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2236044218092297,
+  "rear": 0.2220165892747007,
+  "angle": 1.3382764189038265,
+  "metres": 77.7166265042043,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4243545617106231,
+  "rear": 0.5463051684266536,
+  "angle": 2.362623829067976,
+  "metres": 196.12449063984704,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.32588930055134435,
+  "rear": 0.37794452889763636,
+  "angle": 1.7544987801066885,
+  "metres": 130.37045195015233,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2236044218092297,
+  "rear": 0.2220165892747007,
+  "angle": 1.3382764189038265,
+  "metres": 77.7166265042043,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.44740441414067034,
+  "rear": 0.5835739777984811,
+  "angle": 2.7106303494460207,
+  "metres": 254.77428777468765,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3440646128241309,
+  "rear": 0.4069454285598353,
+  "angle": 1.850010528008263,
+  "metres": 169.42809726700406,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.23708833223247697,
+  "rear": 0.24300616618731863,
+  "angle": 1.4158727131771676,
+  "metres": 101.0055712637056,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4598308465488794,
+  "rear": 0.6242373300037847,
+  "angle": 2.912363488000027,
+  "metres": 299.68646580627933,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3537988118242365,
+  "rear": 0.4224518691834219,
+  "angle": 1.9013750019641562,
+  "metres": 199.3122012865697,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.24425159222724385,
+  "rear": 0.2541468956909846,
+  "angle": 1.4571714941675935,
+  "metres": 118.82360484768078,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.46628686578370226,
+  "rear": 0.6560971980943555,
+  "angle": 3.021225201243825,
+  "metres": 328.6410909851724,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.35885126358547526,
+  "rear": 0.430477502034486,
+  "angle": 1.9280739042127215,
+  "metres": 218.6003611703253,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2479558833963797,
+  "rear": 0.2598932951743848,
+  "angle": 1.47853428469702,
+  "metres": 130.32360858296406,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.47293336322592316,
+  "rear": 0.6898294001166081,
+  "angle": 3.135996728859471,
+  "metres": 363.8219574626491,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.36401647244712765,
+  "rear": 0.4387147490248277,
+  "angle": 1.9552925952976727,
+  "metres": 242.02232334056288,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.25173471995691155,
+  "rear": 0.2657637044257715,
+  "angle": 1.5003201702780327,
+  "metres": 144.30145769371052,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4867756308193011,
+  "rear": 0.7636179691876478,
+  "angle": 3.385321053176736,
+  "metres": 441.34119026171675,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.37476210152066336,
+  "rear": 0.45579053373650225,
+  "angle": 2.0123026521013436,
+  "metres": 308.00766376437537,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2595609715167769,
+  "rear": 0.2778978060690205,
+  "angle": 1.5453314921905257,
+  "metres": 183.65180585982617,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4222730972239391,
+  "rear": 0.5596312285949321,
+  "angle": 2.6710730421211806,
+  "metres": 196.20952672608777,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.32427115412707186,
+  "rear": 0.3820566646916913,
+  "angle": 1.7560857872625213,
+  "metres": 130.36996698774743,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2227053412197916,
+  "rear": 0.22241870733267277,
+  "angle": 1.3364896317950439,
+  "metres": 77.71665301533368,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4222730972239391,
+  "rear": 0.5634111415829778,
+  "angle": 2.9150546595455906,
+  "metres": 196.11885767958628,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.32427115412707186,
+  "rear": 0.3820566646916913,
+  "angle": 1.7560857872625213,
+  "metres": 130.36996698774743,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2227053412197916,
+  "rear": 0.22241870733267277,
+  "angle": 1.3364896317950439,
+  "metres": 77.71665301533368,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.44638367846894444,
+  "rear": 0.6012891737286427,
+  "angle": 2.915094823957151,
+  "metres": 254.7579889767834,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.34301413121088875,
+  "rear": 0.408723852443551,
+  "angle": 1.8466306835553334,
+  "metres": 169.42689004717357,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2364045352595305,
+  "rear": 0.2431781885609805,
+  "angle": 1.4129704953459463,
+  "metres": 101.00562777257775,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.45941408864180255,
+  "rear": 0.669722131317263,
+  "angle": 3.143304675115089,
+  "metres": 299.6640290363723,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.35306297346260673,
+  "rear": 0.42460960038674694,
+  "angle": 1.899008872365952,
+  "metres": 199.31044211874143,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.24369179767666133,
+  "rear": 0.2544696081946041,
+  "angle": 1.4549298146531597,
+  "metres": 118.82366184080443,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4662255137342213,
+  "rear": 0.7086438411357241,
+  "angle": 3.271942915975262,
+  "metres": 328.61288060430746,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.3582815724676784,
+  "rear": 0.4329015483023697,
+  "angle": 1.926828787228842,
+  "metres": 218.59804966215052,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.24746527153853992,
+  "rear": 0.26031751710412143,
+  "angle": 1.4767319458431454,
+  "metres": 130.32365160853698,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4732230462691774,
+  "rear": 0.750867820514962,
+  "angle": 3.4109717438851246,
+  "metres": 363.7851351784093,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.363639273524561,
+  "rear": 0.44143229794946637,
+  "angle": 1.9553525009505828,
+  "metres": 242.01917204601264,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2513171062002586,
+  "rear": 0.26630696841730656,
+  "angle": 1.4990318080656249,
+  "metres": 144.30147093410477,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|house brakes off": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4968880072774238,
+  "rear": 0.8471289308903333,
+  "angle": 4.08081297901961,
+  "metres": 441.2829705637391,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|house brakes off": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.3747962769185667,
+  "rear": 0.45931021798021604,
+  "angle": 2.0315810921142274,
+  "metres": 308.00130865315236,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|house brakes off": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2593094574588385,
+  "rear": 0.2787351647499707,
+  "angle": 1.5456326106271157,
+  "metres": 183.6516708553877,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|88|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3161171929496459,
+  "rear": 0.3477469165893284,
+  "angle": 1.3686598791322924,
+  "metres": 74.54212038592445,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|72|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.23715224185465117,
+  "rear": 0.22283066135155982,
+  "angle": 1.1537768353511202,
+  "metres": 49.52755375149354,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|56|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.1538036074541801,
+  "rear": 0.108717435295093,
+  "angle": 0.865570345908484,
+  "metres": 29.53715530196694,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.30442101179757747,
+  "rear": 0.17351307703440105,
+  "angle": 2.722241734913018,
+  "metres": 70.7871388867772,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2270402454717093,
+  "rear": 0.07792603329152648,
+  "angle": 2.0638742441206777,
+  "metres": 47.03412041301142,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.14597258855568557,
+  "rear": 0.05356833595630495,
+  "angle": 1.351706092422636,
+  "metres": 28.056189766983696,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3108497641287663,
+  "rear": 0.3589656218966094,
+  "angle": 1.5887837236043458,
+  "metres": 78.17289124653067,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.236583908798016,
+  "rear": 0.22996244707941416,
+  "angle": 1.2857169812064317,
+  "metres": 51.95252152075281,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.15612410761855142,
+  "rear": 0.11876093023457641,
+  "angle": 0.9328452043976042,
+  "metres": 30.967549192955065,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3375988454273291,
+  "rear": 0.4009708173171107,
+  "angle": 1.7186601252221714,
+  "metres": 93.10745919523237,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.25825848892925474,
+  "rear": 0.26483557336000235,
+  "angle": 1.3964329779223486,
+  "metres": 61.867935841311315,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.17282761225899734,
+  "rear": 0.1476676573317351,
+  "angle": 1.0299255862353272,
+  "metres": 36.88976320646884,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3526604624771775,
+  "rear": 0.42528842576589043,
+  "angle": 1.7970509358881388,
+  "metres": 102.94880279031412,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.27029555899384805,
+  "rear": 0.28408263760901975,
+  "angle": 1.4605164717002352,
+  "metres": 68.40949557292495,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.18195670102335504,
+  "rear": 0.15805747428809758,
+  "angle": 1.0828296886696012,
+  "metres": 40.78618323539288,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.36909942094830533,
+  "rear": 0.4517956882482652,
+  "angle": 1.8842154001709928,
+  "metres": 115.08576310052358,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.28330155837395365,
+  "rear": 0.3047289439140923,
+  "angle": 1.5306739052478302,
+  "metres": 76.51402205909162,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.1917074923522204,
+  "rear": 0.1709449306176063,
+  "angle": 1.1391576371196337,
+  "metres": 45.60658250714164,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|88|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.40718486918542235,
+  "rear": 0.5128215081834118,
+  "angle": 2.378667003949492,
+  "metres": 150.69628915675344,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|72|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.31289665336499417,
+  "rear": 0.35120862677212594,
+  "angle": 1.6928525745471092,
+  "metres": 100.19786844849422,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|56|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2134695060429597,
+  "rear": 0.20285910139076815,
+  "angle": 1.2651567670058976,
+  "metres": 59.72019732304406,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 2.77954971124284,
+  "rear": 2.5879921258799756,
+  "angle": 2.7019518836376615,
+  "metres": 100.19129928796127,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.9931409180218735,
+  "rear": 1.6645430921525393,
+  "angle": 1.6982758562094478,
+  "metres": 66.62564295731455,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.0648561527034244,
+  "rear": 0.6325855776038595,
+  "angle": 1.5045857373016667,
+  "metres": 39.71594354466113,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.6294920994601372,
+  "rear": 1.2551961553227013,
+  "angle": 16.78799513250965,
+  "metres": 94.47182798822996,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.397646865648702,
+  "rear": 1.6489645000384021,
+  "angle": 15.96511484374608,
+  "metres": 62.93691656946449,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.8558742178492365,
+  "rear": 1.1634233209828682,
+  "angle": 9.60340723674962,
+  "metres": 37.50631887355955,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 2.9208027228892695,
+  "rear": 2.902194543010892,
+  "angle": 9.127394245883638,
+  "metres": 101.12351839424528,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 2.2123981412870855,
+  "rear": 1.8498275662104144,
+  "angle": 3.451438220140864,
+  "metres": 67.19994020378395,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 1.203927815157114,
+  "rear": 0.6769351899286579,
+  "angle": 1.8470574767805998,
+  "metres": 40.09787874301864,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 5,
+  "hitch": 8.68409312444793,
+  "rear": 8.235233803279662,
+  "angle": 40.48608334408449,
+  "metres": 112.9444906731744,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 1,
+  "hitch": 9.04387471882659,
+  "rear": 6.329725955227998,
+  "angle": 40.46985795934205,
+  "metres": 75.01820721685296,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 2.0320198792342943,
+  "rear": 1.3165244754207834,
+  "angle": 3.1188767516584623,
+  "metres": 44.715400941432755,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 7,
+  "hitch": 3.4652710710361503,
+  "rear": 3.3986798758896657,
+  "angle": 40.48348172823071,
+  "metres": 125.54713774514775,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 3,
+  "hitch": 4.878498928329335,
+  "rear": 4.325459591651427,
+  "angle": 40.50574178030404,
+  "metres": 83.80249945994545,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 2.6764480762171607,
+  "rear": 1.8982485609764739,
+  "angle": 3.553877955788162,
+  "metres": 50.02750036203585,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 8,
+  "hitch": 4.023843916411408,
+  "rear": 4.065127026748209,
+  "angle": 40.45372159620593,
+  "metres": 143.71102033552853,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 6,
+  "hitch": 9.96691812811436,
+  "rear": 7.712469505457278,
+  "angle": 40.42314455793756,
+  "metres": 95.63470886195107,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 3.7814203934865005,
+  "rear": 2.9402469657238535,
+  "angle": 4.055142729074118,
+  "metres": 57.296266838636654,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|88|house brakes off": {
+  "runs": 12,
+  "folded": 10,
+  "hitch": 2.6453102825327384,
+  "rear": 2.1719823865157317,
+  "angle": 40.59306933367705,
+  "metres": 201.99888618097472,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|72|house brakes off": {
+  "runs": 12,
+  "folded": 7,
+  "hitch": 3.903844853802515,
+  "rear": 3.9237342092041443,
+  "angle": 40.42328263605359,
+  "metres": 134.6022237699169,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|56|house brakes off": {
+  "runs": 12,
+  "folded": 2,
+  "hitch": 5.84279890302403,
+  "rear": 5.308274061579247,
+  "angle": 40.51723559122873,
+  "metres": 80.60225689686054,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4243545617106231,
+  "rear": 0.5463051684266536,
+  "angle": 2.362623829067976,
+  "metres": 196.12449063984704,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.32588930055134435,
+  "rear": 0.37794452889763636,
+  "angle": 1.7544987801066885,
+  "metres": 130.37045195015233,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock works, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2236044218092297,
+  "rear": 0.2220165892747007,
+  "angle": 1.3382764189038265,
+  "metres": 77.7166265042043,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4243545617106231,
+  "rear": 0.5463051684266536,
+  "angle": 2.362623829067976,
+  "metres": 196.12449063984704,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.32588930055134435,
+  "rear": 0.37794452889763636,
+  "angle": 1.7544987801066885,
+  "metres": 130.37045195015233,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.5 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2236044218092297,
+  "rear": 0.2220165892747007,
+  "angle": 1.3382764189038265,
+  "metres": 77.7166265042043,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.44740441414067034,
+  "rear": 0.5835739777984811,
+  "angle": 2.7106303494460207,
+  "metres": 254.77428777468765,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3440646128241309,
+  "rear": 0.4069454285598353,
+  "angle": 1.850010528008263,
+  "metres": 169.42809726700406,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.3 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.23708833223247697,
+  "rear": 0.24300616618731863,
+  "angle": 1.4158727131771676,
+  "metres": 101.0055712637056,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4598308465488794,
+  "rear": 0.6242373300037847,
+  "angle": 2.912363488000027,
+  "metres": 299.68646580627933,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.3537988118242365,
+  "rear": 0.4224518691834219,
+  "angle": 1.9013750019641562,
+  "metres": 199.3122012865697,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.2 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.24425159222724385,
+  "rear": 0.2541468956909846,
+  "angle": 1.4571714941675935,
+  "metres": 118.82360484768078,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.46628686578370226,
+  "rear": 0.6560971980943555,
+  "angle": 3.021225201243825,
+  "metres": 328.6410909851724,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.35885126358547526,
+  "rear": 0.430477502034486,
+  "angle": 1.9280739042127215,
+  "metres": 218.6003611703253,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.15 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2479558833963797,
+  "rear": 0.2598932951743848,
+  "angle": 1.47853428469702,
+  "metres": 130.32360858296406,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.47293336322592316,
+  "rear": 0.6898294001166081,
+  "angle": 3.135996728859471,
+  "metres": 363.8219574626491,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.36401647244712765,
+  "rear": 0.4387147490248277,
+  "angle": 1.9552925952976727,
+  "metres": 242.02232334056288,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.1 g": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.25173471995691155,
+  "rear": 0.2657637044257715,
+  "angle": 1.5003201702780327,
+  "metres": 144.30145769371052,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.4867756308193011,
+  "rear": 0.7636179691876478,
+  "angle": 3.385321053176736,
+  "metres": 441.34119026171675,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.37476210152066336,
+  "rear": 0.45579053373650225,
+  "angle": 2.0123026521013436,
+  "metres": 308.00766376437537,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|house brakes off": {
+  "runs": 6,
+  "folded": 0,
+  "hitch": 0.2595609715167769,
+  "rear": 0.2778978060690205,
+  "angle": 1.5453314921905257,
+  "metres": 183.65180585982617,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4222730972239391,
+  "rear": 0.5596312285949321,
+  "angle": 2.6710730421211806,
+  "metres": 196.20952672608777,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.32427115412707186,
+  "rear": 0.3820566646916913,
+  "angle": 1.7560857872625213,
+  "metres": 130.36996698774743,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock works, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2227053412197916,
+  "rear": 0.22241870733267277,
+  "angle": 1.3364896317950439,
+  "metres": 77.71665301533368,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4222730972239391,
+  "rear": 0.5634111415829778,
+  "angle": 2.9150546595455906,
+  "metres": 196.11885767958628,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.32427115412707186,
+  "rear": 0.3820566646916913,
+  "angle": 1.7560857872625213,
+  "metres": 130.36996698774743,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.5 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2227053412197916,
+  "rear": 0.22241870733267277,
+  "angle": 1.3364896317950439,
+  "metres": 77.71665301533368,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.44638367846894444,
+  "rear": 0.6012891737286427,
+  "angle": 2.915094823957151,
+  "metres": 254.7579889767834,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.34301413121088875,
+  "rear": 0.408723852443551,
+  "angle": 1.8466306835553334,
+  "metres": 169.42689004717357,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.3 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2364045352595305,
+  "rear": 0.2431781885609805,
+  "angle": 1.4129704953459463,
+  "metres": 101.00562777257775,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.45941408864180255,
+  "rear": 0.669722131317263,
+  "angle": 3.143304675115089,
+  "metres": 299.6640290363723,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.35306297346260673,
+  "rear": 0.42460960038674694,
+  "angle": 1.899008872365952,
+  "metres": 199.31044211874143,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.2 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.24369179767666133,
+  "rear": 0.2544696081946041,
+  "angle": 1.4549298146531597,
+  "metres": 118.82366184080443,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4662255137342213,
+  "rear": 0.7086438411357241,
+  "angle": 3.271942915975262,
+  "metres": 328.61288060430746,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.3582815724676784,
+  "rear": 0.4329015483023697,
+  "angle": 1.926828787228842,
+  "metres": 218.59804966215052,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.15 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.24746527153853992,
+  "rear": 0.26031751710412143,
+  "angle": 1.4767319458431454,
+  "metres": 130.32365160853698,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4732230462691774,
+  "rear": 0.750867820514962,
+  "angle": 3.4109717438851246,
+  "metres": 363.7851351784093,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.363639273524561,
+  "rear": 0.44143229794946637,
+  "angle": 1.9553525009505828,
+  "metres": 242.01917204601264,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.1 g": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2513171062002586,
+  "rear": 0.26630696841730656,
+  "angle": 1.4990318080656249,
+  "metres": 144.30147093410477,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|house brakes off": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.4968880072774238,
+  "rear": 0.8471289308903333,
+  "angle": 4.08081297901961,
+  "metres": 441.2829705637391,
+  "ok": false
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|house brakes off": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.3747962769185667,
+  "rear": 0.45931021798021604,
+  "angle": 2.0315810921142274,
+  "metres": 308.00130865315236,
+  "ok": true
+ },
+ "bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|house brakes off": {
+  "runs": 12,
+  "folded": 0,
+  "hitch": 0.2593094574588385,
+  "rear": 0.2787351647499707,
+  "angle": 1.5456326106271157,
+  "metres": 183.6516708553877,
+  "ok": true
+ }
+}

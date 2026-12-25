@@ -1,0 +1,12 @@
+name,made_as,w,l_mm,w_mm,h_mm,kg,glass_mm,rear_pa,rear_how,voc,isc,tc_pmax,tc_voc,price,source,gap_mm,load_is
+Sunman SMF430F (today),sheet,430,2054,1093,2,7.3,0,2400,5 lines 493 mm apart,49.8,10.74,0.0038,0.0028,,https://energus.com.au/wp-content/uploads/2025/03/SMF-Installation-Manual-2024B-AU.pdf,10,not said
+LONGi LR7-60HVHL,frame,540,1990,1134,30,16.3,1.6,2400,maker's clamps,44.88,15.25,0.0026,,no US price found,https://static.longi.com/LR_7_60_HVHL_535_560_W_EN_8582051c27.pdf,10,not said
+AIKO A500-MCE54Mw,frame,500,1762,1134,30,20.6,3.2,2400,maker's clamps,41.3,14.96,0.0026,0.0022,A$320 with tax in Australia,https://aikosolar.com/wp-content/uploads/2025/07/Neostar-3P54-Mono-Glass-475-500W.pdf,10,not said
+ZKFN SolarPegaL-S 505,sheet,505,1957,1130,2.2,11.7,1.1,2400,"6 lines at most 350 mm apart, installation guide V3.4.2",39.87,15.4,0.0033,0.0027,no price found,https://www.zkfnsolar.com/assets/doc/spec/SolarPegaL-S_TDS_202605_V6.1.2_EN.pdf,20,test load
+ZKFN SolarPega-S 515,sheet,515,1957,1130,2.7,15.2,1.6,2400,"6 lines at most 350 mm apart, installation guide V3.4.2",39.61,15.78,0.0033,0.0027,no price found,https://www.zkfnsolar.com/assets/doc/spec/SolarPega-S_TDS_202605_V5.1.2_EN.pdf,20,test load
+DAS Solar lightweight,sheet,475,2148,1134,9,10.2,0,2400,not stated,,,,,no price found,https://www.das-solar.com/en/site/series_details/1450,10,not said
+ZKFN SolarVela MAX,sheet,555,2250,1200,1.8,7.6,0,2400,not stated,53.01,12.92,0.0029,0.0026,no price found,https://www.zkfnsolar.com/assets/doc/spec/SolarVela-MAX_TDS_202605_V1.3.1_EN.pdf,20,test load
+Sunman SMF520J,sheet,520,2246,1197,2,7.7,0,2400,not stated,49.5,13.56,0.0034,0.0026,no price found,https://sunmanafrica.co.za/wp-content/uploads/2024/12/SUNMAN-520-CI-SERIES.pdf,10,not said
+REC470AA Pure-RX,frame,470,1728,1205,30,22.7,3.2,6000,"three rails, six clamps, maker's internal test; 4,000 certified on four clamps",65.7,8.95,0.0024,0.0024,$367 to 371 in the US,https://www.recgroup.com/sites/default/files/2025-04/Web_DS_REC%20Alpha%20Pure-RX_EN%20US_042025.pdf,10,test load
+Trina NEG9RH.25 (445 W),frame,445,1762,1134,35,22.0,3.2,5400,maker's clamps,35.7,15.84,0.0029,0.0024,not looked for,https://www-cdn.trinasolar.com/wwwstorage/sites/17/DT-M-0130-NA-EN-A-Datasheet_Vertex-S_NEG9RH.25_2026_A.pdf,10,not said
+made to order: 120 half cells of the SolarVela kind,sheet,462,1900,1134,1.8,6.3,0,2400,not stated,44.2,12.92,0.0029,0.0026,no offer exists,ASSUMED from the cells of the SolarVela MAX sheet,20,test load

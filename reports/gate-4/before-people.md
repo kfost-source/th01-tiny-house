@@ -11,7 +11,7 @@
 | What must be true | Rule | Today | Owner |
 | --- | --- | --- | --- |
 | **Fire and ways out** | | | |
-| After the smoke alarm everybody has 3 minutes or more to get out | SAF-10 | **Fails:** 30 to 55 seconds are left by the first sum. By a newer one about 114 (36 to 199) for a fire in the bed with today's bedding, and about 36 for two people at the table in a kitchen fire | Fire |
+| After the smoke alarm everybody has 3 minutes or more to get out | SAF-10 | **Fails:** 30 to 55 seconds are left by the first sum. By a newer one about 114 (36 to 199) for a fire in the bed with today's bedding, and about 36 for two people at the table in a kitchen fire. A first coarse fire simulation of the bed is worse than the sums, 31 to 58 seconds, and decides nothing | Fire |
 | Two ways out of the bed, also when the bed itself burns | SAF-40 | **Fails** for a fire in the bed; no window chosen | Fire, layout |
 | Both people are on the ground within 60 seconds | SYS-011 | **Fails:** 53 seconds with a window each, 71 with one jammed, 83 to 99 with a person who needs help; times guessed | Fire, layout |
 | Every alarm sounds different, wakes people and says what to do | SAF-44 | **Not shown:** no list of sounds, no sounder chosen; the alarm that wakes people when the house gets cold is designed on paper only | Controls |
@@ -90,6 +90,8 @@
 1. **Battery place** (battery, fire). It also decides water, weight and layout.
 2. **The bed: ways out and fresh air** (fire, layout, climate).
 3. **Refrigerant leak, and heat with the cooling lost** (climate). For the heat the answer may stay "leave in time".
+
+**Two open points that no design work closes:** a fire test of a whole battery is in no budget (25,000 to 60,000 dollars by one seller's page, more with house and duct, [PT-45](physical-tests.md)); and nobody is assigned to sign the fresh air at the bed since the diesel heater went out of the plan ([reviews](../../safety/reviews/README.md)).
 
 **For towing:**
 

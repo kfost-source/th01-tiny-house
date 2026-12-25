@@ -10,7 +10,7 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 
 **Time:** 45 person-hours (25 to 80), a guess. **People:** 2. **Skill:** experienced hobby builder.
 
-**First finish:** S10.
+**First finish:** S10, F1.
 
 >!! Working under the house. A full tank comes loose on the road.
 
@@ -20,13 +20,20 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 * [Four bottle jacks, 5 t each, and a trolley jack]{Qty: 1, Cat: tool}
 
-1. Put the tanks made to size on their brackets, each with two separate fixings.
-2. Set the pan with its drain under the drinking tank.
-3. Insulate and heat the tanks that hang outside.
+1. **First, indoors, the floor under garden and drinking tank:** a sealed sheet with a rim of 140 mm, without a joint or bolt between x 2,540 and 3,760 mm, nothing electrical below the rim. Leave 150 mm of water behind a temporary edge for a day and look from below.
+2. Put the tanks made to size on their brackets, each with two separate fixings.
+3. Front dirty tank at x 120 to 760 mm, rear one at x 3,775 to 4,435, y 500 to 1,723, behind the rear axle. **Nothing hangs in the battery's place, x 2,584 to 3,732.** A steel heat shield goes under the rear tank: the battery's gas pipes pass 41 mm below it. **Four inner walls in each dirty tank,** with level strips and a rinse pipe, or the water sways too hard on the road.
+4. Drinking tank: a tray with sides of 345 mm, its sump ahead of the battery at x 2,380 to 2,500, two straps side by side at each of two places.
+5. Set the pan with its drain under the drinking tank.
+6. Insulate and heat the tanks that hang outside.
 
->i The places of the grey and waste tanks are not drawn yet.
+>! **NOT DRAWN YET:** Tanks made to size, their brackets, and the heat shield under the rear tank.
 
-**Hold point:** Fixings, fill height, and a broken tank tried with a hose before any tank is filled. **Limit:** Holds with any one fixing open. 200 L poured into the pan as through a 25 mm hole all runs outdoors. (Source: SAF-08, SAF-35)
+>i **SAF-35 (a broken tank) is not met before there is room for the tray and the trial has passed.** Places by the plumbing study (under-the-floor.md). Layout still has to find about 15 mm round the drinking tank.
+
+**Hold point:** Fixings, fill height, and a broken tank tried with a hose before any tank is filled. **Limit:** Holds with any one fixing open. 200 L poured into the pan as through a 25 mm hole all runs outdoors. Not a drop below the garden floor after a day. (Source: SAF-08, SAF-35)
+
+**Before it is covered:** Our own photograph or film. Tank straps, one opened; nothing in the battery's place. Hidden by W4.
 
 ## W2. Drains and vents {pagestep}
 
@@ -42,11 +49,16 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 * [Common hand tools]{Qty: 1, Cat: tool}
 * [Low-pressure gauge and air pump for drains]{Qty: 1, Cat: tool}
 
-1. Fall of at least 1 in 50 to the tank. Vent above the roof.
-2. Dry trap at every inlet except the toilet.
-3. Close the ends and do the test the inspector has named in writing.
+1. **No drain through the floor between x 2,540 and 3,760 mm, none through a wheel cover.** Holes by the plumbing list: shower, toilet, basin, relief valves and garden feed to the front tank; sink at x 4,340, y 1,635 and dosing machine with garden tray at x 4,340, y 590 to the rear one; the drinking tank's drain and its tray's at x 2,440; one funnel for four frost drains at x 3,800, y 400.
+2. Fall of at least 1 in 50 to the tank. Vent above the roof.
+3. Dry trap at every inlet except the toilet.
+4. Close the ends and do the test the inspector has named in writing.
 
-**Witness point:** Test of the drains before anything covers them. **Limit:** Kind of test, height and time: ask the inspector first, this step waits for the answer. (Source: code UNREAD. The NOAH guide names a 10 ft column of water, which may be a misprint for 10 inches)
+>! **NOT DRAWN YET:** The heater's drain has no place. The vent of the rear tank neither.
+
+>i **SAF-22 (draining before frost) is not met:** the drinking tank drains 1.5 m from the bath window, the frost funnel 1.1 m from the rear door.
+
+**Witness point:** Test of the drains before anything covers them. **Limit:** Kind of test, height and time: ask the inspector first, this step waits for the answer. (Source: reports/gate-2/under-the-floor.md; code UNREAD. The NOAH guide names a 10 ft column of water, which may be a misprint for 10 inches)
 
 ## W3. Drinking water pipes and valves {pagestep}
 
@@ -87,6 +99,8 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 3. Take photographs of all pipes with a ruler in the picture.
 
 **Witness point:** Water pressure. **Limit:** 100 psi (6.9 bar) on the bare pipes, as the label scheme asks. No drop, no wet joint. (Source: NOAH inspection guide, stage 3; code UNREAD)
+
+**Before it is covered:** **STOP 3**, state or label inspector. All pipes with slopes, vents and straps; water pressure on bare pipes; drains. NOAH fills drains 3 m high: ask. Hidden by I1.
 
 ## W5. Heater, pump, filters and light {pagestep}
 

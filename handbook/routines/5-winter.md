@@ -2,9 +2,11 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 
+**Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven. Only then do the lines on cold and wind count.*** <!-- SAF-01, electrical -->
+
 **Before the first hard frost**
 
-- [ ] A battery that is flat **and** frozen: **never charge it below 37 °F (3 °C) in its cells.** Warm it first, then shore power, or the truck as on card 5.† <!-- SAF-02, M-37, guides -->
+- [ ] A battery that is flat **and** frozen: **never charge it below 37 °F (3 °C) in its cells.** Do not warm it yourself: call an electrician.† <!-- SAF-02, M-37, guides -->
 - [ ] Try both bed windows, screens shut. <!-- SAF-40 -->
 - [ ] Practise draining the water once, in daylight. **After it: bottled water only,** [page 15](15-water-after-a-move.md).† <!-- SAF-22, NO RULE, M-52 -->
 - [ ] Knob to Winter: a quarter of the lamps, less food.* <!-- controls -->
@@ -17,14 +19,20 @@
 
 - [ ] A climate unit stops at night, even one of the two: everybody up, dress, leave at once, card 4. **No working wake-up alarm: nobody sleeps here in frost.*** <!-- climate, M-36 -->
 - [ ] Air alarm: open a bed window. Shut it again when the alarm is quiet **and a fan runs.**† <!-- SAF-14, M-40 -->
-- [ ] **Forecast low under your line: nobody sleeps here.** On battery, on a 20 or 15 A outlet, or with the garden unit only or none: 50 °F (10 °C). On a 30 A post: 5 °F (-15 °C) with both climate units, 23 °F (-5 °C) with the room unit only. **Both battery halves full at bedtime.** A warm vehicle at hand. **Post fails on such a night: everybody up at once, into the vehicle, leave.** [Shore power](12-shore-power.md).* <!-- climate, electrical, M-36, SAF-43 -->
-- [ ] Colder than 14 °F (-10 °C) outside: bed door and curtain stay open at night.* <!-- climate -->
+- [ ] **Forecast low under your line on [card 4](../cards/4-heating-lost.md): nobody sleeps here. Both battery halves full at bedtime.** A warm vehicle at hand. **Post fails on such a night: everybody up at once, into the vehicle, leave.** [Shore power](12-shore-power.md).* <!-- climate, electrical, M-36, SAF-43 -->
+- [ ] **Forecast under 14 °F (-10 °C): nobody stays here.*** <!-- climate, electrical -->
 - [ ] Nobody who cannot leave alone, and no pet, stays alone.* <!-- SYS-006 -->
 
 **After snow**
 
 - [ ] Dig free: air intakes, front door, the ground below all windows. <!-- SAF-14, SAF-40 -->
 - [ ] Snow on the roof: do not climb up. When it gets deep, stay elsewhere.† <!-- SAF-26, SAF-29, M-51 -->
+
+**Nobody at home for a while**
+
+- [ ] Look at the forecast for the whole time. **It may go under 5 °F (-15 °C): [drain the water](11-water.md) before you leave, also when plugged in.** One false smoke alarm stops the heat until somebody comes.* <!-- climate, SAF-22 -->
+- [ ] **Under -13 °F (-25 °C) the house does not stay warm,** even plugged in and without a fault. Expect to lose the plants.* <!-- climate -->
+- [ ] A message on the phone protects nothing unless somebody can be there within three hours.* <!-- climate, controls -->
 
 **Leaving the house for the winter**
 

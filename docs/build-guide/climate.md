@@ -30,11 +30,35 @@ Two small climate units, fresh air and steam extraction. **The diesel heater is 
 
 **Hold point:** Distances, slopes and sleeves, before the linings. **Limit:** 3 m or more. No low point without a drain. No bubble at any sleeve. (Source: SAF-14, SAF-23, SAF-25)
 
+**Before it is covered:** **STOP 3**, state or label inspector. Ducts, slopes, dampers, sleeves. Hidden by I1.
+
+## C6. Lay and test the refrigerant pipes {pagestep}
+
+**Time:** 14 person-hours (8 to 25), a guess. **People:** 2. **Skill:** trade level.
+
+**First finish:** C1, S7.
+
+>! **Licensed person:** technician with epa 608 certificate. See [who must do what](licensed.md).
+
+>!! Nitrogen under high pressure.
+
+* [Gas-tight sleeves for refrigerant pipes]{Qty: Some}
+* [Common hand tools]{Qty: 1, Cat: tool}
+
+1. First close the patches of lining that will lie behind the units.
+2. The technician lays the pipes through the sleeves, makes the joints outside walls and sleeves, all in sight, and caps the ends.
+3. Test with dry nitrogen, then draw a vacuum. Leave the pipes capped.
+4. **The linings close only after this.** A joint opened later is tested again.
+
+**Witness point:** Every pipe joint in sight, nitrogen test, vacuum. **Limit:** As the unit's maker asks. (Source: SAF-25, DEC-035)
+
+**Before it is covered:** **STOP 3**, state or label inspector. Every refrigerant joint, nitrogen test, vacuum. Hidden by I1, C2.
+
 ## C2. Set and connect the climate units {pagestep}
 
-**Time:** 28 person-hours (16 to 50), a guess. **People:** 2. **Skill:** trade level.
+**Time:** 14 person-hours (8 to 25), a guess. **People:** 2. **Skill:** trade level.
 
-**First finish:** C1, E3.
+**First finish:** C6, E3, I1.
 
 >! **Licensed person:** technician with epa 608 certificate; licensed electrician. See [who must do what](licensed.md).
 
@@ -45,16 +69,19 @@ Two small climate units, fresh air and steam extraction. **The diesel heater is 
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 
 1. The builder hangs the brackets and units with the makers' clearances, on rubber.
-2. **The certified technician connects the lines,** tests with nitrogen and draws the vacuum. **The gas valves stay shut** until step C5.
-3. Fit the leak trough under each indoor unit, front edge level: its **60 upright slots of 5 mm** let spilled gas out in a thin sheet, so none may be painted, taped or blocked (DEC-035). Then fit the two garden openings that nobody can shut.
+2. **The certified technician connects the tested pipes,** tests every new joint with nitrogen and draws the vacuum again. **The gas valves stay shut** until step C5.
+3. **Neither leak troughs nor closed boxes:** troughs were given up, and a reader turned the boxes down on 2026-12-25. The indoor units hang bare over furniture that is fixed. No seat, bed or loose thing lies within 1.5 m of a unit. **Places and gas test are open:** without both this step cannot be signed. Then fit the two garden openings that nobody can shut.
+4. Lock the breakers of both units off. They stay locked until step C5: a unit must not run with its gas valves shut.
 
-**Hold point:** Leak test, vacuum report, trough slots. **Limit:** As the unit's maker asks. Gas valves shut and tagged. All 60 slots of each trough counted and free, front edge level. (Source: SAF-25 is NOT met, DEC-029, DEC-035)
+>! **NOT DRAWN YET:** The indoor units' new places over fixed furniture. The place of table and seats depends on it.
+
+**Hold point:** Leak test, vacuum report, places of the indoor units. **Limit:** As the unit's maker asks. Gas valves shut and tagged. Nothing loose and no seat within 1.5 m; the released drawing is open. (Source: SAF-25 is NOT met, DEC-029, DEC-035)
 
 ## C5. Let the refrigerant in {pagestep}
 
 **Time:** 7 person-hours (4 to 14), a guess. **People:** 2. **Skill:** trade level.
 
-**First finish:** C2, K2, G5.
+**First finish:** C2, K2, G5, E5, K6.
 
 >! **Licensed person:** technician with epa 608 certificate. See [who must do what](licensed.md).
 
@@ -62,9 +89,11 @@ Two small climate units, fresh air and steam extraction. **The diesel heater is 
 
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 
-1. Only when the garden openings, the leak troughs and the wired alarm work, and SAF-25 has been accepted in writing. **Today it is not met.**
-2. The technician opens the valves and looks for leaks at every joint and at both sleeve ends.
-3. Look again at the openings after step G6, with plants in, and at the joints after the first 80 km.
+1. Only after the second high-voltage test (E5) and with every alarm and protection tried (K6). Then unlock the units' breakers, after the gas is in and no leak is found.
+2. Only when the garden openings, the free space round the units and the wired alarm work, and SAF-25 has been accepted in writing. **Today it is not met.**
+3. The technician opens the valves and looks for leaks at every joint and at both sleeve ends.
+4. Look again at the openings after step G6, with plants in, and at the joints after the first 80 km.
+5. Every 120 V wire added since step E5 gets its earth and insulation test before it is switched on.
 
 **Hold point:** Openings, alarm, joints with gas in. **Limit:** Two openings of 1,000 cm² each, free. Alarm 10 of 10 times, doorway fan stays off. No leak found. (Source: SAF-25, SAF-44)
 
@@ -82,7 +111,7 @@ Two small climate units, fresh air and steam extraction. **The diesel heater is 
 
 1. Measure the air at every grille and set the dampers.
 2. Stop each fan in turn.
-3. **Only after the legs are locked, the prop stands under the neck, the anchors are in, the alarms are tried and the rule for cold nights is met.** Let two people sleep a night with a second person awake and a logging meter at the pillow.
+3. **Only after the legs are locked, the prop stands under the neck, the anchors are in, the alarms are tried, the rule for cold nights is met, a fire engineer has allowed sleeping over the battery in writing, and the gas pipes passed that evening's blow test.** Let two people sleep a night with a second person awake and a logging meter at the pillow.
 
 **Hold point:** Fresh air at the bed. **Limit:** 10 L/s or more of room air at the bed (20 with a bed door), 1,500 ppm or less over 8 h; with one fan stopped 7.5 L/s of outdoor air into the house and 1,800 ppm or less. (Source: SAF-14)
 

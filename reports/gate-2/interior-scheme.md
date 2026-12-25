@@ -163,7 +163,7 @@ Nothing hangs on or in front of the two doors and the escape windows: no hook, s
 5. **Dark-room test** of the blind: 10 or less in the evening measure at the seats, 1 lux or less at the pillow with the garden lamps on.
 6. **Dimmed lamps:** no flicker, no radio noise.
 
-The samples list with shown prices is `interior/scheme/samples.csv`; the samples cost about $450 (ASSUMED). **Ordering them needs the owner's yes.**
+The samples list with shown prices is `interior/scheme/samples.csv`; the samples cost about $580 (ASSUMED). **Real products are in `material-board.md`: shops stock the light board with 0.8 or 1.0 mm skins only,** the 0.5 mm counted here is a special order. **Ordering them needs the owner's yes.**
 
 ## How sure is this
 

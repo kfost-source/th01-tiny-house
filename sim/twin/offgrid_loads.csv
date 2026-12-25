@@ -1,0 +1,361 @@
+garden,city,line,normal_kwh_day,saving_kwh_day
+no garden,Denver,hot water,1.72,1.18
+no garden,Denver,cooking,0.75,0.54
+no garden,Denver,dish and server,0.53,0.27
+no garden,Denver,lights and room devices,0.9,0.56
+no garden,Denver,air exchanger,0.41,0.41
+no garden,Denver,refrigerator,0.51,0.51
+no garden,Denver,water valves held open,0.49,0.49
+no garden,Denver,small controllers,0.59,0.59
+no garden,Denver,"alarms, sensors and escape lights",0.69,0.69
+no garden,Denver,inverters switched on,0.33,0.33
+no garden,Denver,contactor coils,0.29,0.29
+no garden,Denver,standby of packs and converters,0.36,0.36
+no garden,Denver,solar controllers at rest,0.14,0.14
+no garden,Denver,drinking pump and small fans,0.28,0.28
+no garden,Denver,phone-network router,0.08,0.08
+no garden,Denver,"home server, more than thought",0.16,0.16
+no garden,Denver,bed fan,0.06,0.06
+no garden,Denver,heating,1.27,0.64
+no garden,Denver,cooling,1.36,0.47
+no garden,Denver,drying the air,0.03,0.0
+no garden,Denver,frost warmers,0.1,0.1
+no garden,Denver,coil fans,0.17,0.05
+no garden,Denver,TOTAL,11.2,8.2
+no garden,Minneapolis,hot water,1.72,1.18
+no garden,Minneapolis,cooking,0.75,0.54
+no garden,Minneapolis,dish and server,0.53,0.27
+no garden,Minneapolis,lights and room devices,0.9,0.56
+no garden,Minneapolis,air exchanger,0.41,0.41
+no garden,Minneapolis,refrigerator,0.51,0.51
+no garden,Minneapolis,water valves held open,0.49,0.49
+no garden,Minneapolis,small controllers,0.59,0.59
+no garden,Minneapolis,"alarms, sensors and escape lights",0.69,0.69
+no garden,Minneapolis,inverters switched on,0.33,0.33
+no garden,Minneapolis,contactor coils,0.29,0.29
+no garden,Minneapolis,standby of packs and converters,0.36,0.36
+no garden,Minneapolis,solar controllers at rest,0.14,0.14
+no garden,Minneapolis,drinking pump and small fans,0.28,0.28
+no garden,Minneapolis,phone-network router,0.08,0.08
+no garden,Minneapolis,"home server, more than thought",0.16,0.16
+no garden,Minneapolis,bed fan,0.06,0.06
+no garden,Minneapolis,heating,2.41,1.77
+no garden,Minneapolis,cooling,1.02,0.43
+no garden,Minneapolis,drying the air,0.46,0.06
+no garden,Minneapolis,frost warmers,0.32,0.32
+no garden,Minneapolis,coil fans,0.18,0.05
+no garden,Minneapolis,TOTAL,12.7,9.6
+no garden,Seattle,hot water,1.72,1.18
+no garden,Seattle,cooking,0.75,0.54
+no garden,Seattle,dish and server,0.53,0.27
+no garden,Seattle,lights and room devices,0.9,0.56
+no garden,Seattle,air exchanger,0.41,0.41
+no garden,Seattle,refrigerator,0.51,0.51
+no garden,Seattle,water valves held open,0.49,0.49
+no garden,Seattle,small controllers,0.59,0.59
+no garden,Seattle,"alarms, sensors and escape lights",0.69,0.69
+no garden,Seattle,inverters switched on,0.33,0.33
+no garden,Seattle,contactor coils,0.29,0.29
+no garden,Seattle,standby of packs and converters,0.36,0.36
+no garden,Seattle,solar controllers at rest,0.14,0.14
+no garden,Seattle,drinking pump and small fans,0.28,0.28
+no garden,Seattle,phone-network router,0.08,0.08
+no garden,Seattle,"home server, more than thought",0.16,0.16
+no garden,Seattle,bed fan,0.06,0.06
+no garden,Seattle,heating,0.69,0.29
+no garden,Seattle,cooling,0.46,0.07
+no garden,Seattle,drying the air,0.61,0.11
+no garden,Seattle,frost warmers,0.01,0.01
+no garden,Seattle,coil fans,0.14,0.02
+no garden,Seattle,TOTAL,10.2,7.4
+no garden,Phoenix,hot water,1.72,1.18
+no garden,Phoenix,cooking,0.75,0.54
+no garden,Phoenix,dish and server,0.53,0.27
+no garden,Phoenix,lights and room devices,0.9,0.56
+no garden,Phoenix,air exchanger,0.41,0.41
+no garden,Phoenix,refrigerator,0.51,0.51
+no garden,Phoenix,water valves held open,0.49,0.49
+no garden,Phoenix,small controllers,0.59,0.59
+no garden,Phoenix,"alarms, sensors and escape lights",0.69,0.69
+no garden,Phoenix,inverters switched on,0.33,0.33
+no garden,Phoenix,contactor coils,0.29,0.29
+no garden,Phoenix,standby of packs and converters,0.36,0.36
+no garden,Phoenix,solar controllers at rest,0.14,0.14
+no garden,Phoenix,drinking pump and small fans,0.28,0.28
+no garden,Phoenix,phone-network router,0.08,0.08
+no garden,Phoenix,"home server, more than thought",0.16,0.16
+no garden,Phoenix,bed fan,0.06,0.06
+no garden,Phoenix,heating,0.04,0.0
+no garden,Phoenix,cooling,4.52,3.09
+no garden,Phoenix,drying the air,0.04,0.0
+no garden,Phoenix,frost warmers,0.0,0.0
+no garden,Phoenix,coil fans,0.41,0.26
+no garden,Phoenix,TOTAL,13.3,10.3
+no garden,Atlanta,hot water,1.72,1.18
+no garden,Atlanta,cooking,0.75,0.54
+no garden,Atlanta,dish and server,0.53,0.27
+no garden,Atlanta,lights and room devices,0.9,0.56
+no garden,Atlanta,air exchanger,0.41,0.41
+no garden,Atlanta,refrigerator,0.51,0.51
+no garden,Atlanta,water valves held open,0.49,0.49
+no garden,Atlanta,small controllers,0.59,0.59
+no garden,Atlanta,"alarms, sensors and escape lights",0.69,0.69
+no garden,Atlanta,inverters switched on,0.33,0.33
+no garden,Atlanta,contactor coils,0.29,0.29
+no garden,Atlanta,standby of packs and converters,0.36,0.36
+no garden,Atlanta,solar controllers at rest,0.14,0.14
+no garden,Atlanta,drinking pump and small fans,0.28,0.28
+no garden,Atlanta,phone-network router,0.08,0.08
+no garden,Atlanta,"home server, more than thought",0.16,0.16
+no garden,Atlanta,bed fan,0.06,0.06
+no garden,Atlanta,heating,0.34,0.09
+no garden,Atlanta,cooling,2.0,1.29
+no garden,Atlanta,drying the air,0.98,0.16
+no garden,Atlanta,frost warmers,0.01,0.01
+no garden,Atlanta,coil fans,0.34,0.15
+no garden,Atlanta,TOTAL,12.0,8.6
+"a few plants, no lamps",Denver,hot water,1.72,1.18
+"a few plants, no lamps",Denver,cooking,0.75,0.54
+"a few plants, no lamps",Denver,dish and server,0.53,0.27
+"a few plants, no lamps",Denver,lights and room devices,0.9,0.56
+"a few plants, no lamps",Denver,air exchanger,0.41,0.41
+"a few plants, no lamps",Denver,refrigerator,0.51,0.51
+"a few plants, no lamps",Denver,water valves held open,0.49,0.49
+"a few plants, no lamps",Denver,small controllers,0.59,0.59
+"a few plants, no lamps",Denver,"alarms, sensors and escape lights",0.69,0.69
+"a few plants, no lamps",Denver,inverters switched on,0.33,0.33
+"a few plants, no lamps",Denver,contactor coils,0.29,0.29
+"a few plants, no lamps",Denver,standby of packs and converters,0.36,0.36
+"a few plants, no lamps",Denver,solar controllers at rest,0.14,0.14
+"a few plants, no lamps",Denver,drinking pump and small fans,0.28,0.28
+"a few plants, no lamps",Denver,phone-network router,0.08,0.08
+"a few plants, no lamps",Denver,"home server, more than thought",0.16,0.16
+"a few plants, no lamps",Denver,bed fan,0.06,0.06
+"a few plants, no lamps",Denver,plants: pumps,0.45,0.45
+"a few plants, no lamps",Denver,heating,1.22,0.6
+"a few plants, no lamps",Denver,cooling,1.4,0.48
+"a few plants, no lamps",Denver,drying the air,0.03,0.0
+"a few plants, no lamps",Denver,frost warmers,0.1,0.1
+"a few plants, no lamps",Denver,coil fans,0.17,0.05
+"a few plants, no lamps",Denver,TOTAL,11.7,8.6
+"a few plants, no lamps",Minneapolis,hot water,1.72,1.18
+"a few plants, no lamps",Minneapolis,cooking,0.75,0.54
+"a few plants, no lamps",Minneapolis,dish and server,0.53,0.27
+"a few plants, no lamps",Minneapolis,lights and room devices,0.9,0.56
+"a few plants, no lamps",Minneapolis,air exchanger,0.41,0.41
+"a few plants, no lamps",Minneapolis,refrigerator,0.51,0.51
+"a few plants, no lamps",Minneapolis,water valves held open,0.49,0.49
+"a few plants, no lamps",Minneapolis,small controllers,0.59,0.59
+"a few plants, no lamps",Minneapolis,"alarms, sensors and escape lights",0.69,0.69
+"a few plants, no lamps",Minneapolis,inverters switched on,0.33,0.33
+"a few plants, no lamps",Minneapolis,contactor coils,0.29,0.29
+"a few plants, no lamps",Minneapolis,standby of packs and converters,0.36,0.36
+"a few plants, no lamps",Minneapolis,solar controllers at rest,0.14,0.14
+"a few plants, no lamps",Minneapolis,drinking pump and small fans,0.28,0.28
+"a few plants, no lamps",Minneapolis,phone-network router,0.08,0.08
+"a few plants, no lamps",Minneapolis,"home server, more than thought",0.16,0.16
+"a few plants, no lamps",Minneapolis,bed fan,0.06,0.06
+"a few plants, no lamps",Minneapolis,plants: pumps,0.45,0.45
+"a few plants, no lamps",Minneapolis,heating,2.35,1.71
+"a few plants, no lamps",Minneapolis,cooling,1.06,0.45
+"a few plants, no lamps",Minneapolis,drying the air,0.44,0.06
+"a few plants, no lamps",Minneapolis,frost warmers,0.32,0.32
+"a few plants, no lamps",Minneapolis,coil fans,0.18,0.05
+"a few plants, no lamps",Minneapolis,TOTAL,13.1,10.0
+"a few plants, no lamps",Seattle,hot water,1.72,1.18
+"a few plants, no lamps",Seattle,cooking,0.75,0.54
+"a few plants, no lamps",Seattle,dish and server,0.53,0.27
+"a few plants, no lamps",Seattle,lights and room devices,0.9,0.56
+"a few plants, no lamps",Seattle,air exchanger,0.41,0.41
+"a few plants, no lamps",Seattle,refrigerator,0.51,0.51
+"a few plants, no lamps",Seattle,water valves held open,0.49,0.49
+"a few plants, no lamps",Seattle,small controllers,0.59,0.59
+"a few plants, no lamps",Seattle,"alarms, sensors and escape lights",0.69,0.69
+"a few plants, no lamps",Seattle,inverters switched on,0.33,0.33
+"a few plants, no lamps",Seattle,contactor coils,0.29,0.29
+"a few plants, no lamps",Seattle,standby of packs and converters,0.36,0.36
+"a few plants, no lamps",Seattle,solar controllers at rest,0.14,0.14
+"a few plants, no lamps",Seattle,drinking pump and small fans,0.28,0.28
+"a few plants, no lamps",Seattle,phone-network router,0.08,0.08
+"a few plants, no lamps",Seattle,"home server, more than thought",0.16,0.16
+"a few plants, no lamps",Seattle,bed fan,0.06,0.06
+"a few plants, no lamps",Seattle,plants: pumps,0.45,0.45
+"a few plants, no lamps",Seattle,heating,0.64,0.26
+"a few plants, no lamps",Seattle,cooling,0.48,0.07
+"a few plants, no lamps",Seattle,drying the air,0.59,0.1
+"a few plants, no lamps",Seattle,frost warmers,0.01,0.01
+"a few plants, no lamps",Seattle,coil fans,0.14,0.02
+"a few plants, no lamps",Seattle,TOTAL,10.6,7.8
+"a few plants, no lamps",Phoenix,hot water,1.72,1.18
+"a few plants, no lamps",Phoenix,cooking,0.75,0.54
+"a few plants, no lamps",Phoenix,dish and server,0.53,0.27
+"a few plants, no lamps",Phoenix,lights and room devices,0.9,0.56
+"a few plants, no lamps",Phoenix,air exchanger,0.41,0.41
+"a few plants, no lamps",Phoenix,refrigerator,0.51,0.51
+"a few plants, no lamps",Phoenix,water valves held open,0.49,0.49
+"a few plants, no lamps",Phoenix,small controllers,0.59,0.59
+"a few plants, no lamps",Phoenix,"alarms, sensors and escape lights",0.69,0.69
+"a few plants, no lamps",Phoenix,inverters switched on,0.33,0.33
+"a few plants, no lamps",Phoenix,contactor coils,0.29,0.29
+"a few plants, no lamps",Phoenix,standby of packs and converters,0.36,0.36
+"a few plants, no lamps",Phoenix,solar controllers at rest,0.14,0.14
+"a few plants, no lamps",Phoenix,drinking pump and small fans,0.28,0.28
+"a few plants, no lamps",Phoenix,phone-network router,0.08,0.08
+"a few plants, no lamps",Phoenix,"home server, more than thought",0.16,0.16
+"a few plants, no lamps",Phoenix,bed fan,0.06,0.06
+"a few plants, no lamps",Phoenix,plants: pumps,0.45,0.45
+"a few plants, no lamps",Phoenix,heating,0.03,0.0
+"a few plants, no lamps",Phoenix,cooling,4.6,3.14
+"a few plants, no lamps",Phoenix,drying the air,0.03,0.0
+"a few plants, no lamps",Phoenix,frost warmers,0.0,0.0
+"a few plants, no lamps",Phoenix,coil fans,0.42,0.26
+"a few plants, no lamps",Phoenix,TOTAL,13.8,10.8
+"a few plants, no lamps",Atlanta,hot water,1.72,1.18
+"a few plants, no lamps",Atlanta,cooking,0.75,0.54
+"a few plants, no lamps",Atlanta,dish and server,0.53,0.27
+"a few plants, no lamps",Atlanta,lights and room devices,0.9,0.56
+"a few plants, no lamps",Atlanta,air exchanger,0.41,0.41
+"a few plants, no lamps",Atlanta,refrigerator,0.51,0.51
+"a few plants, no lamps",Atlanta,water valves held open,0.49,0.49
+"a few plants, no lamps",Atlanta,small controllers,0.59,0.59
+"a few plants, no lamps",Atlanta,"alarms, sensors and escape lights",0.69,0.69
+"a few plants, no lamps",Atlanta,inverters switched on,0.33,0.33
+"a few plants, no lamps",Atlanta,contactor coils,0.29,0.29
+"a few plants, no lamps",Atlanta,standby of packs and converters,0.36,0.36
+"a few plants, no lamps",Atlanta,solar controllers at rest,0.14,0.14
+"a few plants, no lamps",Atlanta,drinking pump and small fans,0.28,0.28
+"a few plants, no lamps",Atlanta,phone-network router,0.08,0.08
+"a few plants, no lamps",Atlanta,"home server, more than thought",0.16,0.16
+"a few plants, no lamps",Atlanta,bed fan,0.06,0.06
+"a few plants, no lamps",Atlanta,plants: pumps,0.45,0.45
+"a few plants, no lamps",Atlanta,heating,0.32,0.08
+"a few plants, no lamps",Atlanta,cooling,2.07,1.33
+"a few plants, no lamps",Atlanta,drying the air,0.94,0.14
+"a few plants, no lamps",Atlanta,frost warmers,0.01,0.01
+"a few plants, no lamps",Atlanta,coil fans,0.35,0.15
+"a few plants, no lamps",Atlanta,TOTAL,12.4,9.1
+"small garden, 2 kWh of lamps while living normally",Denver,hot water,1.72,1.18
+"small garden, 2 kWh of lamps while living normally",Denver,cooking,0.75,0.54
+"small garden, 2 kWh of lamps while living normally",Denver,dish and server,0.53,0.27
+"small garden, 2 kWh of lamps while living normally",Denver,lights and room devices,0.9,0.56
+"small garden, 2 kWh of lamps while living normally",Denver,air exchanger,0.41,0.41
+"small garden, 2 kWh of lamps while living normally",Denver,refrigerator,0.51,0.51
+"small garden, 2 kWh of lamps while living normally",Denver,water valves held open,0.49,0.49
+"small garden, 2 kWh of lamps while living normally",Denver,small controllers,0.59,0.59
+"small garden, 2 kWh of lamps while living normally",Denver,"alarms, sensors and escape lights",0.69,0.69
+"small garden, 2 kWh of lamps while living normally",Denver,inverters switched on,0.33,0.33
+"small garden, 2 kWh of lamps while living normally",Denver,contactor coils,0.29,0.29
+"small garden, 2 kWh of lamps while living normally",Denver,standby of packs and converters,0.36,0.36
+"small garden, 2 kWh of lamps while living normally",Denver,solar controllers at rest,0.14,0.14
+"small garden, 2 kWh of lamps while living normally",Denver,drinking pump and small fans,0.28,0.28
+"small garden, 2 kWh of lamps while living normally",Denver,phone-network router,0.08,0.08
+"small garden, 2 kWh of lamps while living normally",Denver,"home server, more than thought",0.16,0.16
+"small garden, 2 kWh of lamps while living normally",Denver,bed fan,0.06,0.06
+"small garden, 2 kWh of lamps while living normally",Denver,plants: pumps,0.45,0.45
+"small garden, 2 kWh of lamps while living normally",Denver,heating,1.19,0.6
+"small garden, 2 kWh of lamps while living normally",Denver,cooling,1.4,0.48
+"small garden, 2 kWh of lamps while living normally",Denver,drying the air,0.22,0.0
+"small garden, 2 kWh of lamps while living normally",Denver,frost warmers,0.1,0.1
+"small garden, 2 kWh of lamps while living normally",Denver,coil fans,0.19,0.05
+"small garden, 2 kWh of lamps while living normally",Denver,garden lamps,2.28,0.0
+"small garden, 2 kWh of lamps while living normally",Denver,TOTAL,14.1,8.6
+"small garden, 2 kWh of lamps while living normally",Minneapolis,hot water,1.72,1.18
+"small garden, 2 kWh of lamps while living normally",Minneapolis,cooking,0.75,0.54
+"small garden, 2 kWh of lamps while living normally",Minneapolis,dish and server,0.53,0.27
+"small garden, 2 kWh of lamps while living normally",Minneapolis,lights and room devices,0.9,0.56
+"small garden, 2 kWh of lamps while living normally",Minneapolis,air exchanger,0.41,0.41
+"small garden, 2 kWh of lamps while living normally",Minneapolis,refrigerator,0.51,0.51
+"small garden, 2 kWh of lamps while living normally",Minneapolis,water valves held open,0.49,0.49
+"small garden, 2 kWh of lamps while living normally",Minneapolis,small controllers,0.59,0.59
+"small garden, 2 kWh of lamps while living normally",Minneapolis,"alarms, sensors and escape lights",0.69,0.69
+"small garden, 2 kWh of lamps while living normally",Minneapolis,inverters switched on,0.33,0.33
+"small garden, 2 kWh of lamps while living normally",Minneapolis,contactor coils,0.29,0.29
+"small garden, 2 kWh of lamps while living normally",Minneapolis,standby of packs and converters,0.36,0.36
+"small garden, 2 kWh of lamps while living normally",Minneapolis,solar controllers at rest,0.14,0.14
+"small garden, 2 kWh of lamps while living normally",Minneapolis,drinking pump and small fans,0.28,0.28
+"small garden, 2 kWh of lamps while living normally",Minneapolis,phone-network router,0.08,0.08
+"small garden, 2 kWh of lamps while living normally",Minneapolis,"home server, more than thought",0.16,0.16
+"small garden, 2 kWh of lamps while living normally",Minneapolis,bed fan,0.06,0.06
+"small garden, 2 kWh of lamps while living normally",Minneapolis,plants: pumps,0.45,0.45
+"small garden, 2 kWh of lamps while living normally",Minneapolis,heating,2.23,1.71
+"small garden, 2 kWh of lamps while living normally",Minneapolis,cooling,0.99,0.45
+"small garden, 2 kWh of lamps while living normally",Minneapolis,drying the air,1.0,0.06
+"small garden, 2 kWh of lamps while living normally",Minneapolis,frost warmers,0.32,0.32
+"small garden, 2 kWh of lamps while living normally",Minneapolis,coil fans,0.24,0.05
+"small garden, 2 kWh of lamps while living normally",Minneapolis,garden lamps,2.28,0.0
+"small garden, 2 kWh of lamps while living normally",Minneapolis,TOTAL,15.8,10.0
+"small garden, 2 kWh of lamps while living normally",Seattle,hot water,1.72,1.18
+"small garden, 2 kWh of lamps while living normally",Seattle,cooking,0.75,0.54
+"small garden, 2 kWh of lamps while living normally",Seattle,dish and server,0.53,0.27
+"small garden, 2 kWh of lamps while living normally",Seattle,lights and room devices,0.9,0.56
+"small garden, 2 kWh of lamps while living normally",Seattle,air exchanger,0.41,0.41
+"small garden, 2 kWh of lamps while living normally",Seattle,refrigerator,0.51,0.51
+"small garden, 2 kWh of lamps while living normally",Seattle,water valves held open,0.49,0.49
+"small garden, 2 kWh of lamps while living normally",Seattle,small controllers,0.59,0.59
+"small garden, 2 kWh of lamps while living normally",Seattle,"alarms, sensors and escape lights",0.69,0.69
+"small garden, 2 kWh of lamps while living normally",Seattle,inverters switched on,0.33,0.33
+"small garden, 2 kWh of lamps while living normally",Seattle,contactor coils,0.29,0.29
+"small garden, 2 kWh of lamps while living normally",Seattle,standby of packs and converters,0.36,0.36
+"small garden, 2 kWh of lamps while living normally",Seattle,solar controllers at rest,0.14,0.14
+"small garden, 2 kWh of lamps while living normally",Seattle,drinking pump and small fans,0.28,0.28
+"small garden, 2 kWh of lamps while living normally",Seattle,phone-network router,0.08,0.08
+"small garden, 2 kWh of lamps while living normally",Seattle,"home server, more than thought",0.16,0.16
+"small garden, 2 kWh of lamps while living normally",Seattle,bed fan,0.06,0.06
+"small garden, 2 kWh of lamps while living normally",Seattle,plants: pumps,0.45,0.45
+"small garden, 2 kWh of lamps while living normally",Seattle,heating,0.54,0.26
+"small garden, 2 kWh of lamps while living normally",Seattle,cooling,0.4,0.07
+"small garden, 2 kWh of lamps while living normally",Seattle,drying the air,1.32,0.1
+"small garden, 2 kWh of lamps while living normally",Seattle,frost warmers,0.01,0.01
+"small garden, 2 kWh of lamps while living normally",Seattle,coil fans,0.22,0.02
+"small garden, 2 kWh of lamps while living normally",Seattle,garden lamps,2.28,0.0
+"small garden, 2 kWh of lamps while living normally",Seattle,TOTAL,13.5,7.8
+"small garden, 2 kWh of lamps while living normally",Phoenix,hot water,1.72,1.18
+"small garden, 2 kWh of lamps while living normally",Phoenix,cooking,0.75,0.54
+"small garden, 2 kWh of lamps while living normally",Phoenix,dish and server,0.53,0.27
+"small garden, 2 kWh of lamps while living normally",Phoenix,lights and room devices,0.9,0.56
+"small garden, 2 kWh of lamps while living normally",Phoenix,air exchanger,0.41,0.41
+"small garden, 2 kWh of lamps while living normally",Phoenix,refrigerator,0.51,0.51
+"small garden, 2 kWh of lamps while living normally",Phoenix,water valves held open,0.49,0.49
+"small garden, 2 kWh of lamps while living normally",Phoenix,small controllers,0.59,0.59
+"small garden, 2 kWh of lamps while living normally",Phoenix,"alarms, sensors and escape lights",0.69,0.69
+"small garden, 2 kWh of lamps while living normally",Phoenix,inverters switched on,0.33,0.33
+"small garden, 2 kWh of lamps while living normally",Phoenix,contactor coils,0.29,0.29
+"small garden, 2 kWh of lamps while living normally",Phoenix,standby of packs and converters,0.36,0.36
+"small garden, 2 kWh of lamps while living normally",Phoenix,solar controllers at rest,0.14,0.14
+"small garden, 2 kWh of lamps while living normally",Phoenix,drinking pump and small fans,0.28,0.28
+"small garden, 2 kWh of lamps while living normally",Phoenix,phone-network router,0.08,0.08
+"small garden, 2 kWh of lamps while living normally",Phoenix,"home server, more than thought",0.16,0.16
+"small garden, 2 kWh of lamps while living normally",Phoenix,bed fan,0.06,0.06
+"small garden, 2 kWh of lamps while living normally",Phoenix,plants: pumps,0.45,0.45
+"small garden, 2 kWh of lamps while living normally",Phoenix,heating,0.04,0.0
+"small garden, 2 kWh of lamps while living normally",Phoenix,cooling,4.83,3.14
+"small garden, 2 kWh of lamps while living normally",Phoenix,drying the air,0.12,0.0
+"small garden, 2 kWh of lamps while living normally",Phoenix,frost warmers,0.0,0.0
+"small garden, 2 kWh of lamps while living normally",Phoenix,coil fans,0.45,0.26
+"small garden, 2 kWh of lamps while living normally",Phoenix,garden lamps,2.28,0.0
+"small garden, 2 kWh of lamps while living normally",Phoenix,TOTAL,16.5,10.8
+"small garden, 2 kWh of lamps while living normally",Atlanta,hot water,1.72,1.18
+"small garden, 2 kWh of lamps while living normally",Atlanta,cooking,0.75,0.54
+"small garden, 2 kWh of lamps while living normally",Atlanta,dish and server,0.53,0.27
+"small garden, 2 kWh of lamps while living normally",Atlanta,lights and room devices,0.9,0.56
+"small garden, 2 kWh of lamps while living normally",Atlanta,air exchanger,0.41,0.41
+"small garden, 2 kWh of lamps while living normally",Atlanta,refrigerator,0.51,0.51
+"small garden, 2 kWh of lamps while living normally",Atlanta,water valves held open,0.49,0.49
+"small garden, 2 kWh of lamps while living normally",Atlanta,small controllers,0.59,0.59
+"small garden, 2 kWh of lamps while living normally",Atlanta,"alarms, sensors and escape lights",0.69,0.69
+"small garden, 2 kWh of lamps while living normally",Atlanta,inverters switched on,0.33,0.33
+"small garden, 2 kWh of lamps while living normally",Atlanta,contactor coils,0.29,0.29
+"small garden, 2 kWh of lamps while living normally",Atlanta,standby of packs and converters,0.36,0.36
+"small garden, 2 kWh of lamps while living normally",Atlanta,solar controllers at rest,0.14,0.14
+"small garden, 2 kWh of lamps while living normally",Atlanta,drinking pump and small fans,0.28,0.28
+"small garden, 2 kWh of lamps while living normally",Atlanta,phone-network router,0.08,0.08
+"small garden, 2 kWh of lamps while living normally",Atlanta,"home server, more than thought",0.16,0.16
+"small garden, 2 kWh of lamps while living normally",Atlanta,bed fan,0.06,0.06
+"small garden, 2 kWh of lamps while living normally",Atlanta,plants: pumps,0.45,0.45
+"small garden, 2 kWh of lamps while living normally",Atlanta,heating,0.32,0.08
+"small garden, 2 kWh of lamps while living normally",Atlanta,cooling,1.96,1.33
+"small garden, 2 kWh of lamps while living normally",Atlanta,drying the air,1.66,0.14
+"small garden, 2 kWh of lamps while living normally",Atlanta,frost warmers,0.01,0.01
+"small garden, 2 kWh of lamps while living normally",Atlanta,coil fans,0.43,0.15
+"small garden, 2 kWh of lamps while living normally",Atlanta,garden lamps,2.28,0.0
+"small garden, 2 kWh of lamps while living normally",Atlanta,TOTAL,15.4,9.1

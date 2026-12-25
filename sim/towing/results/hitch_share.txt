@@ -1,0 +1,31 @@
+5385 kg as planned: 20.1% = 1080 kg
+    half the belongings at the rear wall: 19.4% = 1047 kg
+    half the belongings at the front wall: 21.3% = 1146 kg
+    all at the rear wall: 18.8% = 1014 kg
+    all at the front wall: 22.5% = 1211 kg
+5670 kg as planned: 19.8% = 1125 kg
+    half the belongings at the rear wall: 19.3% = 1092 kg
+    half the belongings at the front wall: 21.0% = 1191 kg
+    all at the rear wall: 18.7% = 1059 kg
+    all at the front wall: 22.2% = 1256 kg
+Swing left after three cycles, limit 5%: long bed / short bed / short bed with soft springs. Truck of 3,700 kg, 57% on its front axle, pin 0.05 m ahead of the rear axle, two people in it and 60 kg of hitch gear
+5385|0.14    hitch 754 kg: 4.6% / 6.4% / 11.6%; truck front axle 2118 kg, rear axle 2396 kg
+5385|0.15    hitch 808 kg: 3.2% / 4.2% / 7.9%; truck front axle 2118 kg, rear axle 2450 kg
+5385|0.16    hitch 862 kg: 2.2% / 2.7% / 5.4%; truck front axle 2119 kg, rear axle 2503 kg
+5385|0.17    hitch 915 kg: 1.5% / 1.8% / 3.6%; truck front axle 2119 kg, rear axle 2556 kg
+5385|0.18    hitch 969 kg: 1.0% / 1.1% / 2.4%; truck front axle 2120 kg, rear axle 2609 kg
+5385|0.2     hitch 1077 kg: 0.3% / 0.3% / 0.8%; truck front axle 2121 kg, rear axle 2716 kg
+5385|0.22    hitch 1185 kg: 0.2% / 0.2% / 0.5%; truck front axle 2123 kg, rear axle 2822 kg
+5385|0.24    hitch 1292 kg: 0.1% / 0.1% / 0.3%; truck front axle 2124 kg, rear axle 2929 kg
+5385|0.26    hitch 1400 kg: 0.1% / 0.1% / 0.2%; truck front axle 2125 kg, rear axle 3035 kg
+5385|0.28    hitch 1508 kg: 0.0% / 0.0% / 0.1%; truck front axle 2126 kg, rear axle 3142 kg
+5670|0.14    hitch 794 kg: 4.0% / 5.5% / 10.0%; truck front axle 2118 kg, rear axle 2436 kg
+5670|0.15    hitch 851 kg: 2.8% / 3.6% / 6.7%; truck front axle 2119 kg, rear axle 2492 kg
+5670|0.16    hitch 907 kg: 1.9% / 2.3% / 4.5%; truck front axle 2119 kg, rear axle 2548 kg
+5670|0.17    hitch 964 kg: 1.2% / 1.4% / 2.9%; truck front axle 2120 kg, rear axle 2604 kg
+5670|0.18    hitch 1021 kg: 0.8% / 0.7% / 1.6%; truck front axle 2121 kg, rear axle 2660 kg
+5670|0.2     hitch 1134 kg: 0.2% / 0.2% / 0.6%; truck front axle 2122 kg, rear axle 2772 kg
+5670|0.22    hitch 1247 kg: 0.1% / 0.1% / 0.4%; truck front axle 2123 kg, rear axle 2884 kg
+5670|0.24    hitch 1361 kg: 0.1% / 0.1% / 0.2%; truck front axle 2125 kg, rear axle 2996 kg
+5670|0.26    hitch 1474 kg: 0.0% / 0.0% / 0.1%; truck front axle 2126 kg, rear axle 3108 kg
+5670|0.28    hitch 1588 kg: 0.0% / 0.0% / 0.1%; truck front axle 2127 kg, rear axle 3220 kg

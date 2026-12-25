@@ -10,7 +10,7 @@ STEP = re.compile(r"^(\d+\.|- ) ?")
 visible = lambda t: re.sub(r"<!--.*?-->", "", t)
 
 
-def test_all_pages_are_there(): assert len(PAGES) == 32 and all(f"({p.relative_to(BOOK).as_posix()})" in read(BOOK / "README.md") for p in PAGES)
+def test_all_pages_are_there(): assert len(PAGES) == 35 and all(f"({p.relative_to(BOOK).as_posix()})" in read(BOOK / "README.md") for p in PAGES)
 
 
 @pytest.mark.parametrize("page", PAGES, ids=lambda p: p.stem)

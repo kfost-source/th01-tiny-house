@@ -41,6 +41,8 @@
 3. Bolt the road mounts. **The machine has no mounting points yet,** so this step cannot be finished today.
 4. Roll it out again once, to prove that it can leave.
 
+>! **NOT DRAWN YET:** The machine's mounting points for the road.
+
 **Hold point:** Tray, distance and way out. **Limit:** Tray holds 110% of the largest bottle. 0.5 m or more from the power bay. The machine passes with 10 mm each side. (Source: SAF-15, SAF-39)
 
 ## D3. Water, drain and level unit {pagestep}
@@ -64,11 +66,34 @@
 
 **Hold point:** Dye test. **Limit:** Dye at ten times strength, pressure lost: none at any tap after 24 h. (Source: SAF-11, ICD-02)
 
+## D5. Eye and skin rinse, before any acid {pagestep}
+
+**Time:** 6 person-hours (3 to 12), a guess. **People:** 2. **Skill:** experienced hobby builder.
+
+**First finish:** D2, G5.
+
+>!! Acid in an eye with no water within reach.
+
+* [Eye and skin rinse, 15 minutes without power]{Qty: 1}
+* [Common hand tools]{Qty: 1, Cat: tool}
+
+1. Hang the rinse that works without power, about 27 kg full, on two fixings at the garden end next to the machine, over the garden tray, with the raised grate below it. It gets its own clean water and joins no pipe of the house.
+2. Fill it. Water of 16 to 38 °C, changed as its maker asks.
+3. Start it with one hand and let it run for 15 minutes with all power off. The water goes to the tray, never to the waste tank.
+4. Walk to it from the machine with eyes shut.
+5. For every drive: acid locked away first, then empty the rinse. At the new place fill and try it first, then open the acid.
+
+>! **NOT DRAWN YET:** The place of the rinse.
+
+>i **Open: the place.** The water study put it over the garden tray (provisional). Floor plan version 3 and the storage list do not show it. Until layout has drawn it and this step has passed, **no acid container is opened or brought aboard.** The bottle station of under 1 L does not count.
+
+**Hold point:** The rinse itself, with water, no power. **Limit:** 15 minutes at 1.5 L/min or more, both eyes, hands free after one movement; reached from the machine in 10 s with eyes shut (ASSUMED); nothing in the way. (Source: SAF-15, M-55, PT-09)
+
 ## D4. Water run, then chemicals {pagestep}
 
 **Time:** 18 person-hours (10 to 32), a guess. **People:** 2. **Skill:** experienced hobby builder. **Then wait** 3 days.
 
-**First finish:** D3, E6, K4, W7, R4.
+**First finish:** D3, D5, E6, K4, W7, R4.
 
 >!! Acid. Acid with any chlorine product makes poisonous gas.
 
@@ -77,7 +102,7 @@
 * [Common hand tools]{Qty: 1, Cat: tool}
 
 1. Run three days with plain water. Cut the power in the middle of a batch.
-2. Goggles, gloves and running water ready. Only then fill the stocks and the acid.
+2. **No acid before the rinse of step D5 has passed.** Fill and try it again the same day, with a second person beside it. Goggles and gloves on. Only then fill the stocks and the acid.
 3. Feed one loop, measure by hand, then the others.
 
 **Hold point:** Stop on fault and a second measurement. **Limit:** Everything off within 1 s of a power cut. Hand meter agrees within the machine's own limits. (Source: ICD-01)
@@ -91,4 +116,5 @@
 [Level unit between sensors and machine]: Parts.yaml#levelunit
 [24 V bench supply with current limit]: Tools.yaml#bench24
 [Laptop with the project's test programs]: Tools.yaml#laptop
+[Eye and skin rinse, 15 minutes without power]: Parts.yaml#eyerinse
 [Plant food stocks, pH down, pH up]: Parts.yaml#stocks

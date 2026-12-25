@@ -2,7 +2,7 @@
 
 > **DO NOT BUILD FROM THIS.** On paper only, 2026-12-25. Nothing is bought, chosen for good or called safe. Prices are likely values from `cost.yaml`, mostly ASSUMED.
 
-**Answer: today, buy nothing big.** First single samples and their tests. Then the engineers sign the drawings (step P6). Then the ten things the frame and the body are built around, delivered and measured before any metal is cut. The rest comes later, when its place exists and can be measured.
+**Answer: today, buy nothing big.** Which test to pay for first: [first-money.md](first-money.md). First single samples and their tests. Then the engineers sign the drawings (step P6). Then the ten things the frame and the body are built around, delivered and measured before any metal is cut. The rest comes later, when its place exists and can be measured.
 
 | Wave | What | When | Money |
 | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ One sheet for each, not to be sent yet: [order sheets](order-sheets/README.md). 
 
 | Thing | Not before | Why |
 | --- | --- | --- |
-| **The battery,** about 27 kWh of lithium, now planned low in the floor | the maker writes that a towed house is allowed; its fire test names how much gas; a place exists that lets everybody out; the lock against frozen charging passed on the bench (PT-07) | fire and poison gas. Tesla's manual for its wall unit says no to anything that moves. **Two wall units would be $7,700 to 23,500 for something you may not be allowed to use** |
+| **The battery,** 23.6 kWh of lithium low in the floor: two MG RS230 side by side as working design, nothing bought | the maker writes that a towed house is allowed; its fire test names how much gas; a place exists that lets everybody out; the lock against frozen charging passed on the bench (PT-07) | fire and poison gas. Tesla's manual for its wall unit says no to anything that moves. **The batteries read with a price come to $6,400 to 22,000 together, for something you may not be allowed to use** |
 | **Axles, coupler, frame metal, body panels** | wall pieces and glued joints pulled apart, cold and hot (PT-02, PT-03); bed, stairs and window tried in plywood (PT-06); the engineer signed track, hitch share, neck joint and one burst tyre | the glue holds the house together, and the bed trial can change the floor plan |
 | **Nutrient dosing machine,** about $18,450 | road mounts drawn; door and bay tried with a full-size dummy; the bay shaken and tilted with dummy weight and real bottles (PT-32). **When it comes, before any acid and before it enters the house:** its trial with plain water (PT-09) | nobody has built one yet, and it holds acid |
 | **The garden's climate unit** | a leak played with a harmless gas in a mock-up of the garden. A new test: PT-20 comes only in the finished house | gas that can burn, in a small room |

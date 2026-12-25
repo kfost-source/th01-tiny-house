@@ -6,7 +6,7 @@
 
 **All weights are provisional.*** Only two people ride. **A rack over the cab (open) carries the window ladders.**
 
-## The truck, about 1,077 lb (488 kg)
+## The truck, about 962 lb (436 kg)
 
 ![Truck bed from above](../../sim/loading/truck.svg)
 
@@ -19,10 +19,10 @@
 
 - [ ] Spare wheel stays bolted at the front, driver's side. Table on it, box A on top. **Lifting the wheel, 97 lb (44 kg), takes two.** <!-- guides -->
 - [ ] Seats in box C, box D on it. 8 L water can in box B, not in frost. **Lids locked.** <!-- SAF-43, guides -->
-- [ ] Neck prop and shore cord, places 7 and 8, when they are off the house; box E on them, the tripod's pads flat on E. Box G (hoist, scale, test tools) beside box C. Panel anchors, place 11. Test blankets, head plate and chain in a bag by the tailgate, curb side. **Push pole, the driver's bar, and house anchors longer than 33 in (85 cm) have no place yet.**† <!-- SAF-16, guides, M-45 -->
+- [ ] Neck prop and shore cord, places 7 and 8, when they are off the house; box E on them, the tripod's pads flat on E. Box G (hoist, scale, test tools) beside box C. Panel anchors, place 11. Test blankets, head plate and chain in a bag by the tailgate, curb side. **Push pole and the driver's bar have no place yet.**† The house anchors stay at their place. <!-- SAF-16, guides, M-45 -->
 - [ ] **The window ladders,** two long, one short, onto the cab rack with the tripod's tubes, two people, step. Two ties each. Nothing behind the cab's back wall. <!-- SAF-40, SAF-28, SAF-08, guides -->
 - [ ] Rain covers low over the load, the curb side's front part after part 2. <!-- guides -->
-- [ ] **Nothing higher than 16 inches (41 cm) above the bed floor.** Only two exceptions, only at their places: side plates 18 in (46 cm), pads flat on box E 19½ in (49 cm). **Red areas empty.*** <!-- SAF-28, guides -->
+- [ ] **Nothing higher than 16 inches (41 cm) above the bed floor.** One exception: the tripod's pads flat on box E, 19½ in (49 cm). **Red areas empty.*** <!-- SAF-28, guides -->
 - [ ] **Two straps on every piece in the bed,** now. Shake each one. <!-- SAF-08 -->
 - [ ] Cab: three bags on the rear bench, each under a buckled belt, three on the floor behind the front seats, with 12 L of sealed water in soft pouches. Nothing above the front seats' backs. <!-- SAF-08, guides -->
 
@@ -30,7 +30,7 @@
 
 **Part 2: hitched, standing beside the front of the bed, curb side**
 
-- [ ] The six house anchors one by one, their side plates on edge behind them, strap gear, meter and stake, jack and wrenches, pads, ramps, chocks, in this order. **Nothing on top.** <!-- SAF-17, SAF-27, guides -->
+- [ ] Strap gear, battery driver, meter and stake, jack and wrenches, pads, ramps, chocks, in this order. **Nothing on top.** <!-- SAF-17, SAF-27, guides -->
 - [ ] Two straps on each. Shake them. <!-- SAF-08 -->
 
 **Flat tyre on the house?** Well off the road, get out, call for help. <!-- guides -->

@@ -1,0 +1,121 @@
+loads,case,worn,city,normal_days,saving_days,hookup_days,hookup_kwh,charge_stopped_days,sun_lost_kwh,battery_without_power_days,battery_highest_c,battery_lowest_c,nights_off_grid,nights_at_10_or_warmer,nights_0_or_warmer,nights_7_or_warmer,nights_10_or_warmer,nights_near_0,near_0_enough_pct,january_nights_empty_pct,nights_at_10_and_days_to_35,january_no_sun_h,january_no_sun_bad_tenth_h,hookup_days_nov_to_feb,hookup_days_jun_to_sep,days_over_35,normal_use_kwh_day
+plan,table,False,Denver,173,64,129,677,55,201,0,38.3,-17.6,152,97,220,135,99,62,0,100,89,27,21,112,0,5,11.5
+plan,table,True,Denver,110,103,152,756,55,180,0,38.4,-17.6,73,64,220,135,99,62,0,100,57,23,15,118,3,5,11.5
+plan,sun feeds the house while charging is stopped,False,Denver,174,63,129,586,55,105,0,38.3,-17.6,152,97,220,135,99,62,0,100,89,27,21,112,0,5,11.5
+plan,sun feeds the house while charging is stopped,True,Denver,110,104,151,666,55,88,0,38.4,-17.6,73,64,220,135,99,62,0,100,57,23,15,118,3,5,11.5
+plan,air under the house 8 K warmer,False,Denver,172,65,129,677,57,202,0,43.4,-17.6,152,97,220,135,99,62,0,100,89,27,21,112,0,5,11.5
+plan,air under the house 8 K warmer,True,Denver,109,104,152,756,57,182,0,43.5,-17.6,73,64,220,135,99,62,0,100,56,23,15,118,3,5,11.5
+plan,"charging stops at 45 C, back at 43",False,Denver,173,64,129,677,55,201,0,38.3,-17.6,152,97,220,135,99,62,0,100,89,27,21,112,0,5,11.5
+plan,"charging stops under 4 C, back at 6",False,Denver,161,50,155,1063,122,659,0,38.3,-17.6,150,97,220,135,99,62,0,100,89,27,21,120,0,5,11.5
+plan,no temperature limits,False,Denver,175,67,124,493,0,0,0,38.3,-17.6,152,97,220,135,99,62,0,100,89,27,21,109,0,5,11.5
+plan,without the decided savings,False,Denver,158,71,137,728,55,201,0,38.3,-17.6,147,95,220,135,99,62,0,100,87,27,20,116,1,5,11.8
+plan,climate units that use a fifth less for heating and cooling,False,Denver,181,57,128,631,55,201,0,38.3,-17.6,156,98,220,135,99,62,0,100,90,29,22,112,0,5,10.9
+plan,"cold tap water of 8 C, or a tank without its jacket",False,Denver,143,82,141,743,55,201,0,38.3,-17.6,138,93,220,135,99,62,0,100,85,26,20,117,1,5,12.0
+five habits,table,False,Denver,196,52,117,610,55,200,0,38.2,-17.6,163,99,220,135,99,62,0,100,90,29,22,104,0,5,10.6
+five habits,table,True,Denver,157,74,135,680,55,180,0,38.3,-17.6,97,85,220,135,99,62,0,100,77,24,17,114,1,5,10.6
+five habits,sun feeds the house while charging is stopped,False,Denver,196,54,116,525,55,111,0,38.2,-17.6,163,99,220,135,99,62,0,100,90,29,22,104,0,5,10.6
+five habits,sun feeds the house while charging is stopped,True,Denver,157,76,133,594,55,93,0,38.3,-17.6,97,85,220,135,99,62,0,100,77,24,17,114,1,5,10.6
+five habits,air under the house 8 K warmer,False,Denver,196,52,117,610,56,202,0,43.3,-17.6,163,99,220,135,99,62,0,100,90,29,22,104,0,5,10.6
+five habits,air under the house 8 K warmer,True,Denver,157,74,135,680,57,181,0,43.4,-17.6,96,84,220,135,99,62,0,100,76,24,17,114,1,5,10.6
+five habits,"charging stops at 45 C, back at 43",False,Denver,196,52,117,610,55,200,0,38.2,-17.6,163,99,220,135,99,62,0,100,90,29,22,104,0,5,10.6
+five habits,"charging stops under 4 C, back at 6",False,Denver,183,34,149,981,122,658,0,38.2,-17.6,160,99,220,135,99,62,0,100,90,29,22,117,0,5,10.6
+five habits,no temperature limits,False,Denver,198,58,109,431,0,0,0,38.2,-17.6,163,99,220,135,99,62,0,100,90,29,22,99,0,5,10.6
+five habits,without the decided savings,False,Denver,190,52,123,656,55,201,0,38.2,-17.6,157,98,220,135,99,62,0,100,90,28,21,109,0,5,11.0
+five habits,climate units that use a fifth less for heating and cooling,False,Denver,203,48,114,562,55,200,0,38.2,-17.6,165,99,220,135,99,62,0,100,90,31,24,103,0,5,10.1
+five habits,"cold tap water of 8 C, or a tank without its jacket",False,Denver,187,56,123,644,55,200,0,38.3,-17.6,156,98,220,135,99,62,0,100,89,28,21,109,0,5,11.0
+plan,table,False,Minneapolis,69,99,197,1634,85,318,3,39.9,-27.0,99,78,222,159,132,48,0,100,77,18,9,120,22,2,12.9
+plan,table,True,Minneapolis,35,92,238,1744,85,286,3,40.0,-27.0,36,30,222,159,132,48,0,100,30,13,7,120,46,2,12.9
+plan,sun feeds the house while charging is stopped,False,Minneapolis,69,100,197,1468,85,149,3,39.9,-27.0,99,78,222,159,132,48,0,100,77,18,9,120,22,2,12.9
+plan,sun feeds the house while charging is stopped,True,Minneapolis,35,94,237,1581,85,122,3,40.0,-27.0,36,30,222,159,132,48,0,100,30,13,7,120,46,2,12.9
+plan,air under the house 8 K warmer,False,Minneapolis,70,97,199,1639,88,323,3,45.0,-27.0,98,77,222,159,132,48,0,100,76,18,9,120,23,2,12.9
+plan,air under the house 8 K warmer,True,Minneapolis,35,92,238,1748,87,290,3,45.1,-27.0,36,30,222,159,132,48,0,100,30,13,7,120,47,2,12.9
+plan,"charging stops at 45 C, back at 43",False,Minneapolis,69,99,197,1634,85,318,3,39.9,-27.0,99,78,222,159,132,48,0,100,77,18,9,120,22,2,12.9
+plan,"charging stops under 4 C, back at 6",False,Minneapolis,63,90,213,1910,139,619,3,39.9,-27.0,97,78,222,159,132,48,0,100,77,18,9,120,22,2,12.9
+plan,no temperature limits,False,Minneapolis,69,106,191,1329,0,0,0,39.9,-26.9,99,78,222,159,132,48,0,100,77,18,9,120,22,2,12.9
+plan,without the decided savings,False,Minneapolis,58,100,208,1710,85,318,3,39.9,-27.0,87,68,222,159,132,48,0,100,68,18,9,120,29,2,13.2
+plan,climate units that use a fifth less for heating and cooling,False,Minneapolis,81,90,195,1496,85,318,3,40.0,-27.0,105,83,222,159,132,48,0,100,81,20,14,120,20,2,12.2
+plan,"cold tap water of 8 C, or a tank without its jacket",False,Minneapolis,52,95,219,1736,85,318,3,39.9,-27.0,80,62,222,159,132,48,0,100,61,17,9,120,35,2,13.4
+five habits,table,False,Minneapolis,94,82,189,1618,85,318,3,39.9,-27.0,108,83,222,159,132,48,0,100,81,19,10,120,19,2,12.1
+five habits,table,True,Minneapolis,53,95,218,1723,85,286,3,40.0,-27.0,43,36,222,159,132,48,0,100,36,15,7,120,36,2,12.1
+five habits,sun feeds the house while charging is stopped,False,Minneapolis,95,84,187,1457,85,155,3,39.9,-27.0,108,83,222,159,132,48,0,100,81,19,10,120,19,2,12.1
+five habits,sun feeds the house while charging is stopped,True,Minneapolis,53,95,218,1566,85,128,3,40.0,-27.0,43,36,222,159,132,48,0,100,36,15,7,120,36,2,12.1
+five habits,air under the house 8 K warmer,False,Minneapolis,94,82,190,1621,88,323,3,45.0,-27.0,107,82,222,159,132,48,0,100,80,19,10,120,20,2,12.1
+five habits,air under the house 8 K warmer,True,Minneapolis,53,93,220,1727,87,291,3,45.1,-27.0,43,36,222,159,132,48,0,100,36,15,7,120,38,2,12.1
+five habits,"charging stops at 45 C, back at 43",False,Minneapolis,94,82,189,1618,85,318,3,39.9,-27.0,108,83,222,159,132,48,0,100,81,19,10,120,19,2,12.1
+five habits,"charging stops under 4 C, back at 6",False,Minneapolis,88,76,202,1890,139,618,3,39.9,-27.0,106,83,222,159,132,48,0,100,81,19,10,120,19,2,12.1
+five habits,no temperature limits,False,Minneapolis,95,89,182,1312,0,0,0,39.9,-27.0,108,83,222,159,132,48,0,100,81,19,10,120,19,2,12.1
+five habits,without the decided savings,False,Minneapolis,81,87,198,1695,85,318,3,39.9,-27.0,101,78,222,159,132,48,0,100,77,19,10,120,24,2,12.5
+five habits,climate units that use a fifth less for heating and cooling,False,Minneapolis,106,77,183,1484,85,318,3,40.0,-27.0,117,90,222,159,132,48,0,100,88,21,16,120,15,2,11.4
+five habits,"cold tap water of 8 C, or a tank without its jacket",False,Minneapolis,78,89,199,1673,85,318,3,39.9,-27.0,100,78,222,159,132,48,0,100,76,19,10,120,24,2,12.5
+plan,table,False,Seattle,109,53,203,946,3,8,0,35.3,-7.2,118,76,346,175,104,46,0,100,76,36,30,120,15,0,10.4
+plan,table,True,Seattle,84,54,228,1045,3,7,0,35.4,-7.2,68,57,346,175,104,46,0,100,57,29,25,120,30,0,10.4
+plan,sun feeds the house while charging is stopped,False,Seattle,109,53,203,941,3,3,0,35.3,-7.2,118,76,346,175,104,46,0,100,76,36,30,120,15,0,10.4
+plan,sun feeds the house while charging is stopped,True,Seattle,84,54,228,1041,3,3,0,35.4,-7.2,68,57,346,175,104,46,0,100,57,29,25,120,30,0,10.4
+plan,air under the house 8 K warmer,False,Seattle,109,53,203,946,3,8,0,40.3,-7.2,118,76,346,175,104,46,0,100,76,36,30,120,15,0,10.4
+plan,air under the house 8 K warmer,True,Seattle,84,54,228,1045,3,7,0,40.4,-7.2,68,57,346,175,104,46,0,100,57,29,25,120,30,0,10.4
+plan,"charging stops at 45 C, back at 43",False,Seattle,109,53,203,946,3,8,0,35.3,-7.2,118,76,346,175,104,46,0,100,76,36,30,120,15,0,10.4
+plan,"charging stops under 4 C, back at 6",False,Seattle,109,53,203,1000,19,62,0,35.3,-7.2,118,76,346,175,104,46,0,100,76,36,30,120,15,0,10.4
+plan,no temperature limits,False,Seattle,109,53,203,938,0,0,0,35.3,-7.2,118,76,346,175,104,46,0,100,76,36,30,120,15,0,10.4
+plan,without the decided savings,False,Seattle,100,55,210,1023,3,8,0,35.4,-7.2,113,73,346,175,104,46,0,100,73,35,29,120,17,0,10.8
+plan,climate units that use a fifth less for heating and cooling,False,Seattle,110,55,201,926,3,8,0,35.3,-7.2,119,77,346,175,104,46,0,100,77,38,32,120,14,0,10.2
+plan,"cold tap water of 8 C, or a tank without its jacket",False,Seattle,98,53,215,1053,3,8,0,35.3,-7.2,110,72,346,175,104,46,0,100,72,34,29,120,20,0,10.9
+five habits,table,False,Seattle,122,49,194,1014,3,8,0,35.3,-7.2,127,77,346,175,104,46,0,100,77,43,34,120,14,0,9.7
+five habits,table,True,Seattle,97,49,220,1115,3,7,0,35.4,-7.2,76,58,346,175,104,46,0,100,58,32,28,120,28,0,9.7
+five habits,sun feeds the house while charging is stopped,False,Seattle,122,49,194,1010,3,3,0,35.3,-7.2,127,77,346,175,104,46,0,100,77,43,34,120,14,0,9.7
+five habits,sun feeds the house while charging is stopped,True,Seattle,97,49,220,1111,3,3,0,35.4,-7.2,76,58,346,175,104,46,0,100,58,32,28,120,28,0,9.7
+five habits,air under the house 8 K warmer,False,Seattle,122,49,194,1014,3,8,0,40.3,-7.2,127,77,346,175,104,46,0,100,77,43,34,120,14,0,9.7
+five habits,air under the house 8 K warmer,True,Seattle,97,49,220,1115,3,7,0,40.4,-7.2,76,58,346,175,104,46,0,100,58,32,28,120,28,0,9.7
+five habits,"charging stops at 45 C, back at 43",False,Seattle,122,49,194,1014,3,8,0,35.3,-7.2,127,77,346,175,104,46,0,100,77,43,34,120,14,0,9.7
+five habits,"charging stops under 4 C, back at 6",False,Seattle,122,49,194,1068,19,62,0,35.3,-7.2,127,77,346,175,104,46,0,100,77,43,34,120,14,0,9.7
+five habits,no temperature limits,False,Seattle,122,49,194,1006,0,0,0,35.3,-7.2,127,77,346,175,104,46,0,100,77,43,34,120,14,0,9.7
+five habits,without the decided savings,False,Seattle,115,48,202,1093,3,8,0,35.3,-7.2,120,75,346,175,104,46,0,100,75,41,33,120,18,0,10.0
+five habits,climate units that use a fifth less for heating and cooling,False,Seattle,124,48,193,998,3,8,0,35.3,-7.2,129,78,346,175,104,46,0,99,78,44,37,120,14,0,9.4
+five habits,"cold tap water of 8 C, or a tank without its jacket",False,Seattle,115,49,202,1071,3,8,0,35.3,-7.2,118,73,346,175,104,46,0,100,73,41,33,120,17,0,10.0
+plan,table,False,Phoenix,103,89,174,780,86,448,0,49.6,3.6,122,90,362,309,255,10,0,56,53,43,42,68,95,146,13.6
+plan,table,True,Phoenix,66,76,223,980,87,404,0,49.6,3.6,62,57,362,309,255,10,0,87,34,35,34,93,106,146,13.6
+plan,sun feeds the house while charging is stopped,False,Phoenix,104,93,169,465,86,125,0,49.6,3.6,123,91,362,309,255,10,0,56,52,43,42,68,89,146,13.6
+plan,sun feeds the house while charging is stopped,True,Phoenix,67,80,219,671,87,94,0,49.6,3.6,62,57,362,309,255,10,0,87,34,35,34,93,102,146,13.6
+plan,air under the house 8 K warmer,False,Phoenix,87,81,198,1708,146,1449,0,54.6,3.6,104,73,362,309,255,10,0,56,52,43,42,68,113,146,13.6
+plan,air under the house 8 K warmer,True,Phoenix,57,67,242,1840,146,1307,0,54.6,3.6,50,44,362,309,255,10,0,87,34,35,34,93,116,146,13.6
+plan,"charging stops at 45 C, back at 43",False,Phoenix,104,94,167,436,44,93,0,49.7,3.6,123,91,362,309,255,10,0,56,52,43,42,68,87,146,13.6
+plan,"charging stops under 4 C, back at 6",False,Phoenix,103,89,174,783,87,451,0,49.6,3.6,122,90,362,309,255,10,0,57,53,43,42,68,95,146,13.6
+plan,no temperature limits,False,Phoenix,105,98,163,346,0,0,0,49.8,3.6,124,92,362,309,255,10,0,56,52,43,42,68,83,146,13.6
+plan,without the decided savings,False,Phoenix,95,81,190,854,86,448,0,49.6,3.6,111,83,362,309,255,10,0,77,48,42,40,76,99,146,13.9
+plan,climate units that use a fifth less for heating and cooling,False,Phoenix,113,93,160,614,87,454,0,49.6,3.6,136,102,362,309,255,10,0,55,59,44,42,67,85,146,12.7
+plan,"cold tap water of 8 C, or a tank without its jacket",False,Phoenix,88,73,204,917,86,447,0,49.6,3.6,107,79,362,309,255,10,0,82,45,39,38,86,102,146,14.2
+five habits,table,False,Phoenix,129,110,127,630,86,448,0,49.6,3.6,149,111,362,309,255,10,0,28,66,51,49,34,85,146,12.7
+five habits,table,True,Phoenix,94,91,181,793,87,405,0,49.6,3.6,81,70,362,309,255,10,0,67,42,41,39,69,99,146,12.7
+five habits,sun feeds the house while charging is stopped,False,Phoenix,132,116,117,330,86,133,0,49.6,3.6,151,113,362,309,255,10,0,28,66,51,49,34,75,146,12.7
+five habits,sun feeds the house while charging is stopped,True,Phoenix,94,98,174,493,87,101,0,49.6,3.6,83,72,362,309,255,10,0,67,42,41,39,68,93,146,12.7
+five habits,air under the house 8 K warmer,False,Phoenix,106,99,160,1537,146,1450,0,54.6,3.6,127,89,362,309,255,10,0,28,64,51,49,34,113,146,12.7
+five habits,air under the house 8 K warmer,True,Phoenix,81,80,205,1638,146,1306,0,54.6,3.6,67,55,362,309,255,10,0,67,41,41,39,69,114,146,12.7
+five habits,"charging stops at 45 C, back at 43",False,Phoenix,134,115,117,295,44,94,0,49.7,3.6,151,113,362,309,255,10,0,28,66,51,49,34,75,146,12.7
+five habits,"charging stops under 4 C, back at 6",False,Phoenix,129,108,129,633,87,451,0,49.6,3.6,149,111,362,309,255,10,0,34,66,51,49,36,85,146,12.7
+five habits,no temperature limits,False,Phoenix,136,121,109,209,0,0,0,49.8,3.6,151,113,362,309,255,10,0,28,66,51,49,34,67,146,12.7
+five habits,without the decided savings,False,Phoenix,116,104,146,688,86,447,0,49.6,3.6,138,102,362,309,255,10,0,42,61,48,47,50,88,146,13.1
+five habits,climate units that use a fifth less for heating and cooling,False,Phoenix,144,104,118,482,87,454,0,49.6,3.6,162,123,362,309,255,10,0,28,71,51,50,32,80,146,11.8
+five habits,"cold tap water of 8 C, or a tank without its jacket",False,Phoenix,112,103,150,694,86,448,0,49.6,3.6,135,101,362,309,255,10,0,42,61,47,46,52,89,146,13.2
+plan,table,False,Atlanta,53,126,187,505,6,22,0,41.5,-6.2,87,69,325,251,221,28,0,98,62,42,30,101,61,25,12.2
+plan,table,True,Atlanta,24,102,240,708,6,20,0,41.5,-6.2,22,18,325,251,221,28,0,99,18,33,24,111,83,25,12.2
+plan,sun feeds the house while charging is stopped,False,Atlanta,53,126,187,496,6,13,0,41.5,-6.2,87,69,325,251,221,28,0,98,62,42,30,101,61,25,12.2
+plan,sun feeds the house while charging is stopped,True,Atlanta,24,102,240,699,6,11,0,41.5,-6.2,22,18,325,251,221,28,0,99,18,33,24,111,83,25,12.2
+plan,air under the house 8 K warmer,False,Atlanta,52,119,195,566,41,88,0,46.5,-6.2,83,64,325,251,221,28,0,98,61,42,30,101,69,25,12.2
+plan,air under the house 8 K warmer,True,Atlanta,24,97,245,767,41,80,0,46.5,-6.2,22,18,325,251,221,28,0,99,18,33,24,111,87,25,12.2
+plan,"charging stops at 45 C, back at 43",False,Atlanta,53,126,187,505,6,22,0,41.5,-6.2,87,69,325,251,221,28,0,98,62,42,30,101,61,25,12.2
+plan,"charging stops under 4 C, back at 6",False,Atlanta,49,123,194,643,30,174,0,41.5,-6.2,85,68,325,251,221,28,0,99,61,42,30,106,61,25,12.2
+plan,no temperature limits,False,Atlanta,53,127,186,484,0,0,0,41.5,-6.2,87,69,325,251,221,28,0,96,62,42,30,100,61,25,12.2
+plan,without the decided savings,False,Atlanta,41,122,202,586,6,22,0,41.5,-6.2,73,57,325,251,221,28,0,98,54,40,29,106,66,25,12.6
+plan,climate units that use a fifth less for heating and cooling,False,Atlanta,61,137,168,437,6,22,0,41.5,-6.2,103,84,325,251,221,28,0,96,74,42,32,101,43,25,11.7
+plan,"cold tap water of 8 C, or a tank without its jacket",False,Atlanta,36,112,218,644,6,22,0,41.5,-6.2,64,49,325,251,221,28,0,99,47,38,29,109,74,25,12.8
+five habits,table,False,Atlanta,75,125,166,484,6,22,0,41.5,-6.2,103,81,325,251,221,28,0,81,73,47,34,90,54,25,11.4
+five habits,table,True,Atlanta,38,105,223,682,6,20,0,41.5,-6.2,29,25,325,251,221,28,0,96,24,37,28,103,81,25,11.4
+five habits,sun feeds the house while charging is stopped,False,Atlanta,75,126,165,476,6,14,0,41.5,-6.2,103,81,325,251,221,28,0,81,73,47,34,90,54,25,11.4
+five habits,sun feeds the house while charging is stopped,True,Atlanta,39,104,223,674,6,12,0,41.5,-6.2,29,25,325,251,221,28,0,96,24,37,28,103,81,25,11.4
+five habits,air under the house 8 K warmer,False,Atlanta,72,117,176,541,41,89,0,46.5,-6.2,98,76,325,251,221,28,0,81,72,47,34,90,64,25,11.4
+five habits,air under the house 8 K warmer,True,Atlanta,37,99,229,740,41,80,0,46.5,-6.2,29,25,325,251,221,28,0,96,24,37,28,103,87,25,11.4
+five habits,"charging stops at 45 C, back at 43",False,Atlanta,75,125,166,484,6,22,0,41.5,-6.2,103,81,325,251,221,28,0,81,73,47,34,90,54,25,11.4
+five habits,"charging stops under 4 C, back at 6",False,Atlanta,71,118,177,620,30,174,0,41.5,-6.2,101,80,325,251,221,28,0,94,72,47,34,101,54,25,11.4
+five habits,no temperature limits,False,Atlanta,75,125,165,463,0,0,0,41.5,-6.1,103,81,325,251,221,28,0,81,73,47,34,90,54,25,11.4
+five habits,without the decided savings,False,Atlanta,62,120,183,562,6,22,0,41.5,-6.2,90,72,325,251,221,28,0,89,65,45,33,97,61,25,11.8
+five habits,climate units that use a fifth less for heating and cooling,False,Atlanta,91,127,148,433,6,22,0,41.5,-6.2,121,99,325,251,221,28,0,81,86,48,37,90,37,25,10.9
+five habits,"cold tap water of 8 C, or a tank without its jacket",False,Atlanta,60,123,183,555,6,22,0,41.5,-6.2,90,71,325,251,221,28,0,89,63,44,32,98,59,25,11.8

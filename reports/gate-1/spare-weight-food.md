@@ -1,5 +1,7 @@
 # What the 12,500 lb limit can do for food
 
+**Overtaken on 2026-12-25.** Two reasons: these figures count eight solar panels on the ground, which may not be connected for now; and wherever the lamps ran on the house's own sun, the sums gave them all spare sun before the battery was charged, which was too kind. The figures with mushrooms are also not for the first build, which has none. Newest figures: [food-choices.md](food-choices.md).
+
 **Question (SYS-013, SYS-014):** the limit rose to 5,670 kg. What is the best way to turn weight into food?
 **Answer: about 620 g/day instead of 475, for a net 14 kg.** The plan is better lamps, half a square metre of root trays turned into leaf trays, a second batch of mushrooms and a sixth roof panel. With four moves a year it is 552 g/day, because the mushrooms start again after each move; 518 if they need six weeks instead of four.
 

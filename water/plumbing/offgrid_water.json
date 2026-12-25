@@ -1,0 +1,228 @@
+{
+ "use": {
+  "shower": 24.0,
+  "basin": 8.0,
+  "kitchen": 12.0,
+  "to drink": 8.0,
+  "toilet": 8.0,
+  "cleaning": 2.0,
+  "dosing machine rinse": 4.2,
+  "old plant water": 2.9,
+  "plants, not caught": 2.4
+ },
+ "sum_l_day": 71.5,
+ "ways": {
+  "today": {
+   "litres_a_day": 71.5,
+   "days": {
+    "drinking": 2.8,
+    "grey": 2.8,
+    "kitchen": 2.9,
+    "toilet": 3.0
+   },
+   "ends_first": "drinking",
+   "lasts": 2.8
+  },
+  "today, toilet needs 12 L": {
+   "litres_a_day": 75.5,
+   "days": {
+    "drinking": 2.6,
+    "grey": 2.8,
+    "kitchen": 2.9,
+    "toilet": 2.2
+   },
+   "ends_first": "toilet",
+   "lasts": 2.2
+  },
+  "rain, dew or shower water for the toilet only": {
+   "litres_a_day": 63.5,
+   "days": {
+    "drinking": 3.1,
+    "grey": 2.8,
+    "kitchen": 2.9,
+    "toilet": 3.0
+   },
+   "ends_first": "grey",
+   "lasts": 2.8
+  },
+  "plant water changed every two weeks": {
+   "litres_a_day": 70.0,
+   "days": {
+    "drinking": 2.9,
+    "grey": 2.8,
+    "kitchen": 3.1,
+    "toilet": 3.0
+   },
+   "ends_first": "grey",
+   "lasts": 2.8
+  },
+  "garden rests": {
+   "litres_a_day": 64.2,
+   "days": {
+    "drinking": 3.1,
+    "grey": 2.8,
+    "kitchen": 4.4,
+    "toilet": 3.0
+   },
+   "ends_first": "grey",
+   "lasts": 2.8
+  },
+  "garden's damper open, Denver or Phoenix": {
+   "litres_a_day": 82.1,
+   "days": {
+    "drinking": 2.4,
+    "grey": 2.8,
+    "kitchen": 2.9,
+    "toilet": 3.0
+   },
+   "ends_first": "drinking",
+   "lasts": 2.4
+  },
+  "shorter showers, less at the taps": {
+   "litres_a_day": 58.5,
+   "days": {
+    "drinking": 3.4,
+    "grey": 4.0,
+    "kitchen": 3.4,
+    "toilet": 3.0
+   },
+   "ends_first": "toilet",
+   "lasts": 3.0
+  },
+  "the same, shorter flushes, 6 L": {
+   "litres_a_day": 56.5,
+   "days": {
+    "drinking": 3.5,
+    "grey": 4.0,
+    "kitchen": 3.4,
+    "toilet": 3.7
+   },
+   "ends_first": "kitchen",
+   "lasts": 3.4
+  },
+  "thrift and plant water every two weeks": {
+   "litres_a_day": 57.0,
+   "days": {
+    "drinking": 3.5,
+    "grey": 4.0,
+    "kitchen": 3.7,
+    "toilet": 3.0
+   },
+   "ends_first": "toilet",
+   "lasts": 3.0
+  },
+  "the same, and 8 L of other water for the toilet": {
+   "litres_a_day": 49.0,
+   "days": {
+    "drinking": 4.1,
+    "grey": 4.0,
+    "kitchen": 3.7,
+    "toilet": 3.0
+   },
+   "ends_first": "toilet",
+   "lasts": 3.0
+  },
+  "thrift and garden rests": {
+   "litres_a_day": 51.2,
+   "days": {
+    "drinking": 3.9,
+    "grey": 4.0,
+    "kitchen": 5.5,
+    "toilet": 3.0
+   },
+   "ends_first": "toilet",
+   "lasts": 3.0
+  },
+  "thrift, garden rests, 8 L of other water": {
+   "litres_a_day": 43.2,
+   "days": {
+    "drinking": 4.6,
+    "grey": 4.0,
+    "kitchen": 5.5,
+    "toilet": 3.0
+   },
+   "ends_first": "toilet",
+   "lasts": 3.0
+  }
+ },
+ "dew_l_day": {
+  "Denver": {
+   "mean": 0.0,
+   "best_month": 0.0,
+   "months_without": 12
+  },
+  "Minneapolis": {
+   "mean": 1.1,
+   "best_month": 4.6,
+   "months_without": 8
+  },
+  "Seattle": {
+   "mean": 0.5,
+   "best_month": 2.7,
+   "months_without": 9
+  },
+  "Phoenix": {
+   "mean": 0.5,
+   "best_month": 2.9,
+   "months_without": 9
+  },
+  "Atlanta": {
+   "mean": 2.6,
+   "best_month": 7.7,
+   "months_without": 6
+  }
+ },
+ "rain": {
+  "Phoenix": {
+   "mean_l_day": 6.6,
+   "l_a_wet_day": 73,
+   "wet_days": 33
+  },
+  "Denver": {
+   "mean_l_day": 14.1,
+   "l_a_wet_day": 61,
+   "wet_days": 84
+  },
+  "Minneapolis": {
+   "mean_l_day": 29.1,
+   "l_a_wet_day": 89,
+   "wet_days": 119
+  },
+  "Seattle": {
+   "mean_l_day": 36.2,
+   "l_a_wet_day": 85,
+   "wet_days": 156
+  },
+  "Atlanta": {
+   "mean_l_day": 46.4,
+   "l_a_wet_day": 146,
+   "wet_days": 116
+  }
+ },
+ "shower_water_to_toilet_days": {
+  "grey": 3.7,
+  "drinking": 3.1,
+  "kitchen": 2.9,
+  "toilet": 3.0,
+  "lasts": 2.9
+ },
+ "week": {
+  "today": {
+   "fresh_l": 500,
+   "fresh_to_bring_l": 300,
+   "dirty_l": 449,
+   "dirty_while_parked_l": 266,
+   "tote_loads": 4,
+   "one_bag_is_enough": true
+  },
+  "saver habits, 6 L flush": {
+   "fresh_l": 396,
+   "fresh_to_bring_l": 196,
+   "dirty_l": 344,
+   "dirty_while_parked_l": 161,
+   "tote_loads": 3,
+   "one_bag_is_enough": true
+  }
+ },
+ "carried_away_for_one_more_day_l": 64.1
+}

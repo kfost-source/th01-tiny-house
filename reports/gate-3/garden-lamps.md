@@ -7,7 +7,7 @@
 - **On the shelves 2.7 (2.5 to 2.9):** a coated LED strip of 480 mm on an open rail, two to a shelf, from the 48 V side. It is the only good one found that fits a 1.0 m shelf.
 - **Over root trays and vines 2.9 (2.8 to 3.25):** a finished 120 V bar of 1.2 m with IP66, the Philips production module 3.1 (120 to 277 V by its sheet, which is the European edition; the American one is to be read before buying). It fits only there, and there it is the better choice.
 
-Twelve strips and six bars give about 2,200 µmol/s for about 780 W from the battery at full power, a little over the plan's 760; so they run 2 to 3% dimmed.
+Ten strips and six bars give about 2,050 µmol/s for about 720 W from the battery at full power, under the plan's 760. (With the third high shelf, now out, it was twelve strips, 2,200 and 780 W.)
 
 **The strip must not go into the wet garden before** its supply is built as below and it has passed a splash and damp test. It has no wet-place rating.
 
@@ -66,7 +66,7 @@ Read from the sheets:
 - The supply takes 33.6 to 67.2 V, separates by 4,000 V, weighs 0.76 kg, and can be set from 24 to 28 V: **fits.**
 - **Its over-voltage guard acts only between 28.8 and 35 V, so it may pass 30 V when it fails. A cut-off at 30 V behind each supply is needed.**
 - The [small driver](https://www.farnell.com/datasheets/2883722.pdf) needs up to 3 V more than the strip's 23.1 V, so set the supply to 27 or 28 V, not 24.
-- Two supplies are enough for twelve strips, one for each half: about 160 W into each and 148 W out, 5.3 A at 28 V, of 240 W.
+- **Since the top shelf is out there are ten strips, not twelve.** Two supplies are enough for twelve, one for each half: about 160 W into each and 148 W out, 5.3 A at 28 V, of 240 W.
 - **A small driver that fails usually lets the full 28 V through.** The strip then takes far more than its 1 A, and the 30 V cut-off sees nothing wrong: a hot spot in a wet place. **So each strip gets its own fuse or electronic limit of about 1.5 A, and each rail a switch that opens when it gets too hot.** This fault belongs in the damp test.
 
 For wet places [30 V of steady direct current](https://iaeimagazine.org/2004/november2004/low-voltage-lighting-systems-operating-at-30-volts-or-less/) is the limit named in the US electrical code's low-voltage rules (as explained in 2004; the present text was not read).

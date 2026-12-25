@@ -4,24 +4,24 @@
    "drinking": 200,
    "toilet": 33,
    "grey": 89,
-   "kitchen": 65
+   "kitchen": 62
   },
   "kg": {
-   "drinking": 16.9,
+   "drinking": 18.2,
    "drinking_tray": 11.0,
-   "front": 16.7,
-   "front_tray": 6.2,
-   "rear": 9.6,
-   "rear_tray": 5.9,
+   "front": 18.1,
+   "front_tray": 6.5,
+   "rear": 10.2,
+   "rear_tray": 6.1,
    "warmers": 12.0
   },
-  "kg_total": 78.3,
+  "kg_total": 82.1,
   "days": {
    "drinking": 2.8,
    "drinking_without_garden": 3.9,
    "toilet": 2.8,
    "grey": 2.8,
-   "kitchen": 3.1
+   "kitchen": 3.0
   },
   "saves_kg": 0.0
  },
@@ -30,129 +30,129 @@
    "drinking": 203,
    "toilet": 33,
    "grey": 89,
-   "kitchen": 65
+   "kitchen": 62
   },
   "kg": {
-   "drinking": 14.3,
+   "drinking": 15.5,
    "drinking_tray": 11.0,
-   "front": 16.7,
-   "front_tray": 6.2,
-   "rear": 9.6,
-   "rear_tray": 5.9,
+   "front": 18.1,
+   "front_tray": 6.5,
+   "rear": 10.2,
+   "rear_tray": 6.1,
    "warmers": 12.0
   },
-  "kg_total": 75.7,
+  "kg_total": 79.4,
   "days": {
    "drinking": 2.9,
    "drinking_without_garden": 4.0,
    "toilet": 2.8,
    "grey": 2.8,
-   "kitchen": 3.1
+   "kitchen": 3.0
   },
-  "saves_kg": 2.6
+  "saves_kg": 2.7
  },
  "drinking 150 L": {
   "litres": {
-   "drinking": 152,
+   "drinking": 154,
    "toilet": 33,
    "grey": 89,
-   "kitchen": 65
+   "kitchen": 62
   },
   "kg": {
-   "drinking": 13.8,
+   "drinking": 14.7,
    "drinking_tray": 9.2,
-   "front": 16.7,
-   "front_tray": 6.2,
-   "rear": 9.6,
-   "rear_tray": 5.9,
+   "front": 18.1,
+   "front_tray": 6.5,
+   "rear": 10.2,
+   "rear_tray": 6.1,
    "warmers": 12.0
   },
-  "kg_total": 73.4,
+  "kg_total": 76.8,
   "days": {
-   "drinking": 2.1,
+   "drinking": 2.2,
    "drinking_without_garden": 3.0,
    "toilet": 2.8,
    "grey": 2.8,
-   "kitchen": 3.1
+   "kitchen": 3.0
   },
-  "saves_kg": 4.9
+  "saves_kg": 5.3
  },
  "all about two days": {
   "litres": {
-   "drinking": 143,
-   "toilet": 24,
-   "grey": 66,
-   "kitchen": 46
+   "drinking": 147,
+   "toilet": 25,
+   "grey": 67,
+   "kitchen": 44
   },
   "kg": {
-   "drinking": 13.2,
+   "drinking": 14.1,
    "drinking_tray": 9.0,
-   "front": 14.2,
-   "front_tray": 5.4,
-   "rear": 7.6,
-   "rear_tray": 5.0,
+   "front": 15.3,
+   "front_tray": 5.6,
+   "rear": 8.0,
+   "rear_tray": 5.2,
    "warmers": 10.5
   },
-  "kg_total": 64.9,
+  "kg_total": 67.7,
   "days": {
-   "drinking": 2.0,
-   "drinking_without_garden": 2.8,
-   "toilet": 2.0,
+   "drinking": 2.1,
+   "drinking_without_garden": 2.9,
+   "toilet": 2.1,
    "grey": 2.1,
-   "kitchen": 2.2
+   "kitchen": 2.1
   },
-  "saves_kg": 13.4
+  "saves_kg": 14.4
  },
  "all about one and a half days": {
   "litres": {
-   "drinking": 108,
+   "drinking": 111,
    "toilet": 19,
-   "grey": 50,
-   "kitchen": 35
+   "grey": 51,
+   "kitchen": 34
   },
   "kg": {
-   "drinking": 10.8,
+   "drinking": 11.5,
    "drinking_tray": 7.6,
-   "front": 12.6,
-   "front_tray": 4.9,
-   "rear": 6.6,
-   "rear_tray": 4.6,
+   "front": 13.4,
+   "front_tray": 5.1,
+   "rear": 6.9,
+   "rear_tray": 4.7,
    "warmers": 9.6
   },
-  "kg_total": 56.7,
+  "kg_total": 58.8,
   "days": {
-   "drinking": 1.5,
-   "drinking_without_garden": 2.1,
+   "drinking": 1.6,
+   "drinking_without_garden": 2.2,
    "toilet": 1.6,
    "grey": 1.6,
-   "kitchen": 1.7
+   "kitchen": 1.6
   },
-  "saves_kg": 21.6
+  "saves_kg": 23.3
  },
  "one day": {
   "litres": {
-   "drinking": 74,
+   "drinking": 78,
    "toilet": 14,
-   "grey": 36,
-   "kitchen": 26
+   "grey": 37,
+   "kitchen": 25
   },
   "kg": {
-   "drinking": 8.7,
+   "drinking": 9.2,
    "drinking_tray": 6.4,
-   "front": 11.1,
-   "front_tray": 4.5,
-   "rear": 5.6,
-   "rear_tray": 4.2,
+   "front": 11.8,
+   "front_tray": 4.6,
+   "rear": 5.8,
+   "rear_tray": 4.3,
    "warmers": 8.7
   },
-  "kg_total": 49.2,
+  "kg_total": 50.8,
   "days": {
-   "drinking": 1.0,
+   "drinking": 1.1,
    "drinking_without_garden": 1.5,
    "toilet": 1.2,
-   "grey": 1.1,
+   "grey": 1.2,
    "kitchen": 1.2
   },
-  "saves_kg": 29.1
+  "saves_kg": 31.3
  }
 }

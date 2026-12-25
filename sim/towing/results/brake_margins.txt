@@ -1,0 +1,146 @@
+House at 5,670 kg, driver who steers back to the circle driven before braking; worst of three drivers (and loads). m from that circle, + outside; room 0.56 m each way. Truck with anti-lock, rear axle braked for its weaker side
+speed km/h, side pull g, house braking without anti-lock (force over the load at rest), truck at its anti-lock limit. Then the bend that gives 0.30 g at 88 km/h at lower speeds, anti-lock working
+gooseneck 1 m shorter|dry|88|0.18|0                                                        hitch -1.62, rear +0.21 before, -1.41 most, angle 1 deg, 79 m; OUT
+gooseneck 1 m shorter|dry|88|0.18|0.1                                                      hitch -1.14, rear +0.21 before, -0.89 most, angle 1 deg, 68 m; OUT
+gooseneck 1 m shorter|dry|88|0.18|0.15                                                     hitch -0.95, rear +0.21 before, -0.71 most, angle 1 deg, 63 m; OUT
+gooseneck 1 m shorter|dry|88|0.18|0.2                                                      hitch -0.79, rear +0.21 before, -0.56 most, angle 1 deg, 59 m; OUT
+gooseneck 1 m shorter|dry|88|0.18|0.25                                                     hitch -0.67, rear +0.21 before, -0.45 most, angle 1 deg, 56 m; OUT
+gooseneck 1 m shorter|dry|88|0.18|0.3                                                      hitch -0.57, rear +0.21 before, -0.36 most, angle 1 deg, 53 m; OUT
+gooseneck 1 m shorter|dry|88|0.18|0.35                                                     hitch -0.48, rear +0.21 before, -0.31 most, angle 1 deg, 50 m; in the lane
+gooseneck 1 m shorter|dry|88|0.18|0.4                                                      hitch -0.41, rear +0.21 before, +0.28 most, angle 1 deg, 47 m; in the lane
+gooseneck 1 m shorter|dry|88|0.18|0.45                                                     hitch -0.37, rear +0.21 before, +0.38 most, angle 2 deg, 45 m; in the lane
+gooseneck 1 m shorter|dry|88|0.18|0.5                                                      hitch -0.38, rear +0.21 before, +0.41 most, angle 2 deg, 44 m; in the lane
+gooseneck 1 m shorter|dry|88|0.18|0.6                                                      hitch -0.47, rear +0.21 before, +0.41 most, angle 2 deg, 42 m; in the lane
+gooseneck 1 m shorter|dry|88|0.18|0.7                                                      hitch -0.50, rear +0.21 before, +0.62 most, angle 3 deg, 41 m; OUT
+gooseneck 1 m shorter|dry|88|0.18|0.8                                                      hitch -0.22, rear +0.21 before, +2.24 most, angle 18 deg, 39 m; OUT
+gooseneck 1 m shorter|wet|88|0.10|0                                                        hitch -0.91, rear +0.11 before, -0.91 most, angle 1 deg, 139 m; OUT
+gooseneck 1 m shorter|wet|88|0.10|0.1                                                      hitch -0.85, rear +0.11 before, -0.79 most, angle 0 deg, 110 m; OUT
+gooseneck 1 m shorter|wet|88|0.10|0.15                                                     hitch -0.77, rear +0.11 before, -0.69 most, angle 0 deg, 99 m; OUT
+gooseneck 1 m shorter|wet|88|0.10|0.2                                                      hitch -0.68, rear +0.11 before, -0.58 most, angle 0 deg, 91 m; OUT
+gooseneck 1 m shorter|wet|88|0.10|0.25                                                     hitch -0.59, rear +0.11 before, -0.48 most, angle 0 deg, 83 m; OUT
+gooseneck 1 m shorter|wet|88|0.10|0.3                                                      hitch -0.44, rear +0.11 before, -0.33 most, angle 2 deg, 77 m; in the lane
+gooseneck 1 m shorter|wet|88|0.10|0.35                                                     hitch -0.51, rear +0.11 before, -0.39 most, angle 2 deg, 74 m; in the lane
+gooseneck 1 m shorter|wet|88|0.10|0.4                                                      hitch -0.15, rear +0.11 before, +3.85 most, angle 33 deg, 70 m; OUT
+gooseneck 1 m shorter|wet|88|0.10|0.45                                                     hitch -0.15, rear +0.11 before, +4.65 most, angle 40 deg, 65 m; FOLDED 3 of 3
+gooseneck 1 m shorter|wet|88|0.10|0.5                                                      hitch -0.17, rear +0.11 before, +4.66 most, angle 40 deg, 69 m; FOLDED 3 of 3
+gooseneck 1 m shorter|wet|88|0.10|0.6                                                      hitch -0.17, rear +0.11 before, +4.50 most, angle 40 deg, 69 m; FOLDED 1 of 3
+gooseneck 1 m shorter|wet|88|0.10|0.7                                                      hitch -0.17, rear +0.11 before, +4.50 most, angle 40 deg, 69 m; FOLDED 1 of 3
+gooseneck 1 m shorter|wet|88|0.10|0.8                                                      hitch -0.17, rear +0.11 before, +4.50 most, angle 40 deg, 69 m; FOLDED 1 of 3
+gooseneck 1 m shorter|wet|88|0.18|0                                                        hitch -1.92, rear +0.22 before, -1.87 most, angle 1 deg, 142 m; OUT
+gooseneck 1 m shorter|wet|88|0.18|0.1                                                      hitch -1.58, rear +0.22 before, -1.39 most, angle 1 deg, 112 m; OUT
+gooseneck 1 m shorter|wet|88|0.18|0.15                                                     hitch -1.35, rear +0.22 before, -1.12 most, angle 1 deg, 101 m; OUT
+gooseneck 1 m shorter|wet|88|0.18|0.2                                                      hitch -1.12, rear +0.22 before, -0.88 most, angle 1 deg, 92 m; OUT
+gooseneck 1 m shorter|wet|88|0.18|0.25                                                     hitch -0.79, rear +0.22 before, -0.61 most, angle 2 deg, 84 m; OUT
+gooseneck 1 m shorter|wet|88|0.18|0.3                                                      hitch -0.72, rear +0.22 before, +0.62 most, angle 3 deg, 79 m; OUT
+gooseneck 1 m shorter|wet|88|0.18|0.35                                                     hitch -0.75, rear +0.22 before, +0.73 most, angle 4 deg, 76 m; OUT
+gooseneck 1 m shorter|wet|88|0.18|0.4                                                      hitch -0.44, rear +0.22 before, +3.84 most, angle 35 deg, 71 m; OUT
+gooseneck 1 m shorter|wet|88|0.18|0.45                                                     hitch -0.13, rear +0.22 before, +4.79 most, angle 40 deg, 50 m; FOLDED 3 of 3
+gooseneck 1 m shorter|wet|88|0.18|0.5                                                      hitch -0.16, rear +0.22 before, +4.78 most, angle 40 deg, 52 m; FOLDED 3 of 3
+gooseneck 1 m shorter|wet|88|0.18|0.6                                                      hitch -0.16, rear +0.22 before, +4.75 most, angle 40 deg, 52 m; FOLDED 3 of 3
+gooseneck 1 m shorter|wet|88|0.18|0.7                                                      hitch -0.16, rear +0.22 before, +4.75 most, angle 40 deg, 52 m; FOLDED 3 of 3
+gooseneck 1 m shorter|wet|88|0.18|0.8                                                      hitch -0.16, rear +0.22 before, +4.75 most, angle 40 deg, 52 m; FOLDED 3 of 3
+gooseneck 1 m shorter|wet|72|0.12|0                                                        hitch -1.04, rear +0.13 before, -0.97 most, angle 1 deg, 93 m; OUT
+gooseneck 1 m shorter|wet|72|0.12|0.1                                                      hitch -0.75, rear +0.13 before, -0.63 most, angle 1 deg, 74 m; OUT
+gooseneck 1 m shorter|wet|72|0.12|0.15                                                     hitch -0.62, rear +0.13 before, -0.49 most, angle 1 deg, 66 m; OUT
+gooseneck 1 m shorter|wet|72|0.12|0.2                                                      hitch -0.52, rear +0.13 before, -0.39 most, angle 1 deg, 61 m; in the lane
+gooseneck 1 m shorter|wet|72|0.12|0.25                                                     hitch -0.43, rear +0.13 before, -0.31 most, angle 1 deg, 56 m; in the lane
+gooseneck 1 m shorter|wet|72|0.12|0.3                                                      hitch -0.34, rear +0.13 before, +0.32 most, angle 1 deg, 52 m; in the lane
+gooseneck 1 m shorter|wet|72|0.12|0.35                                                     hitch -0.40, rear +0.13 before, +0.37 most, angle 2 deg, 50 m; in the lane
+gooseneck 1 m shorter|wet|72|0.12|0.4                                                      hitch -0.24, rear +0.13 before, +3.70 most, angle 32 deg, 47 m; OUT
+gooseneck 1 m shorter|wet|72|0.12|0.45                                                     hitch -0.21, rear +0.13 before, +4.58 most, angle 40 deg, 44 m; FOLDED 3 of 3
+gooseneck 1 m shorter|wet|72|0.12|0.5                                                      hitch -0.24, rear +0.13 before, +4.51 most, angle 40 deg, 46 m; FOLDED 1 of 3
+gooseneck 1 m shorter|wet|72|0.12|0.6                                                      hitch -0.25, rear +0.13 before, +4.25 most, angle 38 deg, 46 m; OUT
+gooseneck 1 m shorter|wet|72|0.12|0.7                                                      hitch -0.25, rear +0.13 before, +4.25 most, angle 38 deg, 46 m; OUT
+gooseneck 1 m shorter|wet|72|0.12|0.8                                                      hitch -0.25, rear +0.13 before, +4.25 most, angle 38 deg, 46 m; OUT
+gooseneck 1 m shorter|speed|88|all brakes work                                             hitch -0.76, rear +0.37 before, -0.55 most, angle 2 deg, 59 m; OUT
+gooseneck 1 m shorter|speed|88|front axle failed                                           hitch -1.03, rear +0.37 before, -0.83 most, angle 2 deg, 79 m; OUT
+gooseneck 1 m shorter|speed|88|one wheel failed, outside of the turn                       hitch -0.78, rear +0.37 before, -0.54 most, angle 3 deg, 69 m; OUT
+gooseneck 1 m shorter|speed|88|all house brakes failed                                     hitch -2.18, rear +0.37 before, -1.93 most, angle 1 deg, 121 m; OUT
+gooseneck 1 m shorter|speed|84|all brakes work                                             hitch -0.59, rear +0.33 before, +0.41 most, angle 2 deg, 53 m; OUT
+gooseneck 1 m shorter|speed|84|front axle failed                                           hitch -0.79, rear +0.33 before, -0.64 most, angle 2 deg, 71 m; OUT
+gooseneck 1 m shorter|speed|84|one wheel failed, outside of the turn                       hitch -0.61, rear +0.33 before, +0.44 most, angle 2 deg, 62 m; OUT
+gooseneck 1 m shorter|speed|84|all house brakes failed                                     hitch -1.69, rear +0.33 before, -1.44 most, angle 1 deg, 110 m; OUT
+gooseneck 1 m shorter|speed|80|all brakes work                                             hitch -0.46, rear +0.29 before, +0.35 most, angle 2 deg, 48 m; in the lane
+gooseneck 1 m shorter|speed|80|front axle failed                                           hitch -0.63, rear +0.29 before, -0.49 most, angle 2 deg, 64 m; OUT
+gooseneck 1 m shorter|speed|80|one wheel failed, outside of the turn                       hitch -0.47, rear +0.29 before, +0.38 most, angle 2 deg, 55 m; in the lane
+gooseneck 1 m shorter|speed|80|all house brakes failed                                     hitch -1.27, rear +0.29 before, -1.03 most, angle 2 deg, 99 m; OUT
+gooseneck 1 m shorter|speed|76|all brakes work                                             hitch -0.36, rear +0.25 before, +0.30 most, angle 2 deg, 43 m; in the lane
+gooseneck 1 m shorter|speed|76|front axle failed                                           hitch -0.50, rear +0.25 before, -0.37 most, angle 2 deg, 57 m; in the lane
+gooseneck 1 m shorter|speed|76|one wheel failed, outside of the turn                       hitch -0.36, rear +0.25 before, +0.33 most, angle 2 deg, 49 m; in the lane
+gooseneck 1 m shorter|speed|76|all house brakes failed                                     hitch -0.95, rear +0.25 before, -0.76 most, angle 2 deg, 89 m; OUT
+gooseneck 1 m shorter|speed|72|all brakes work                                             hitch -0.28, rear +0.22 before, +0.25 most, angle 2 deg, 38 m; in the lane
+gooseneck 1 m shorter|speed|72|front axle failed                                           hitch -0.40, rear +0.22 before, -0.27 most, angle 2 deg, 51 m; in the lane
+gooseneck 1 m shorter|speed|72|one wheel failed, outside of the turn                       hitch -0.27, rear +0.22 before, +0.28 most, angle 1 deg, 44 m; in the lane
+gooseneck 1 m shorter|speed|72|all house brakes failed                                     hitch -0.70, rear +0.22 before, -0.58 most, angle 2 deg, 80 m; OUT
+bumper-pull, tongue 0.5 m longer|dry|88|0.18|0                                             hitch -1.41, rear +0.25 before, -0.87 most, angle 2 deg, 86 m; OUT
+bumper-pull, tongue 0.5 m longer|dry|88|0.18|0.1                                           hitch -0.80, rear +0.25 before, -0.50 most, angle 2 deg, 73 m; OUT
+bumper-pull, tongue 0.5 m longer|dry|88|0.18|0.15                                          hitch -0.64, rear +0.25 before, -0.38 most, angle 2 deg, 67 m; OUT
+bumper-pull, tongue 0.5 m longer|dry|88|0.18|0.2                                           hitch -0.56, rear +0.25 before, +0.29 most, angle 2 deg, 63 m; OUT
+bumper-pull, tongue 0.5 m longer|dry|88|0.18|0.25                                          hitch -0.48, rear +0.25 before, +0.29 most, angle 2 deg, 59 m; in the lane
+bumper-pull, tongue 0.5 m longer|dry|88|0.18|0.3                                           hitch -0.41, rear +0.25 before, +0.30 most, angle 2 deg, 55 m; in the lane
+bumper-pull, tongue 0.5 m longer|dry|88|0.18|0.35                                          hitch -0.35, rear +0.25 before, +0.30 most, angle 2 deg, 52 m; in the lane
+bumper-pull, tongue 0.5 m longer|dry|88|0.18|0.4                                           hitch -0.30, rear +0.25 before, +0.31 most, angle 2 deg, 49 m; in the lane
+bumper-pull, tongue 0.5 m longer|dry|88|0.18|0.45                                          hitch -0.24, rear +0.25 before, +0.34 most, angle 2 deg, 47 m; in the lane
+bumper-pull, tongue 0.5 m longer|dry|88|0.18|0.5                                           hitch -0.19, rear +0.25 before, +0.45 most, angle 2 deg, 44 m; in the lane
+bumper-pull, tongue 0.5 m longer|dry|88|0.18|0.6                                           hitch -0.30, rear +0.25 before, +0.48 most, angle 1 deg, 42 m; in the lane
+bumper-pull, tongue 0.5 m longer|dry|88|0.18|0.7                                           hitch -0.44, rear +0.25 before, +0.49 most, angle 1 deg, 41 m; in the lane
+bumper-pull, tongue 0.5 m longer|dry|88|0.18|0.8                                           hitch -0.37, rear +0.25 before, +1.88 most, angle 9 deg, 40 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|88|0.10|0                                             hitch -1.28, rear +0.14 before, -1.21 most, angle 1 deg, 155 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|88|0.10|0.1                                           hitch -0.98, rear +0.14 before, -0.80 most, angle 1 deg, 118 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|88|0.10|0.15                                          hitch -0.79, rear +0.14 before, -0.59 most, angle 1 deg, 105 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|88|0.10|0.2                                           hitch -0.62, rear +0.14 before, -0.45 most, angle 1 deg, 95 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|88|0.10|0.25                                          hitch -0.49, rear +0.14 before, -0.36 most, angle 1 deg, 86 m; in the lane
+bumper-pull, tongue 0.5 m longer|wet|88|0.10|0.3                                           hitch -0.41, rear +0.14 before, -0.30 most, angle 1 deg, 79 m; in the lane
+bumper-pull, tongue 0.5 m longer|wet|88|0.10|0.35                                          hitch -0.36, rear +0.14 before, +0.37 most, angle 1 deg, 75 m; in the lane
+bumper-pull, tongue 0.5 m longer|wet|88|0.10|0.4                                           hitch +0.32, rear +0.14 before, +2.88 most, angle 16 deg, 72 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|88|0.10|0.45                                          hitch +0.24, rear +0.14 before, +4.50 most, angle 26 deg, 70 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|88|0.10|0.5                                           hitch +0.26, rear +0.14 before, +3.89 most, angle 22 deg, 71 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|88|0.10|0.6                                           hitch +0.26, rear +0.14 before, +3.89 most, angle 22 deg, 71 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|88|0.10|0.7                                           hitch +0.26, rear +0.14 before, +3.89 most, angle 22 deg, 71 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|88|0.10|0.8                                           hitch +0.26, rear +0.14 before, +3.89 most, angle 22 deg, 71 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|88|0.18|0                                             hitch -2.79, rear +0.28 before, -2.55 most, angle 2 deg, 158 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|88|0.18|0.1                                           hitch -1.82, rear +0.28 before, -1.31 most, angle 2 deg, 120 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|88|0.18|0.15                                          hitch -1.34, rear +0.28 before, -0.99 most, angle 2 deg, 106 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|88|0.18|0.2                                           hitch -1.06, rear +0.28 before, -0.76 most, angle 2 deg, 96 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|88|0.18|0.25                                          hitch -0.84, rear +0.28 before, -0.60 most, angle 2 deg, 87 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|88|0.18|0.3                                           hitch -0.67, rear +0.28 before, +0.69 most, angle 2 deg, 81 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|88|0.18|0.35                                          hitch -0.67, rear +0.28 before, +0.79 most, angle 3 deg, 77 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|88|0.18|0.4                                           hitch -0.44, rear +0.28 before, +2.19 most, angle 11 deg, 73 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|88|0.18|0.45                                          hitch +0.29, rear +0.28 before, +7.11 most, angle 40 deg, 62 m; FOLDED 3 of 3
+bumper-pull, tongue 0.5 m longer|wet|88|0.18|0.5                                           hitch +0.31, rear +0.28 before, +7.03 most, angle 40 deg, 66 m; FOLDED 3 of 3
+bumper-pull, tongue 0.5 m longer|wet|88|0.18|0.6                                           hitch +0.31, rear +0.28 before, +6.95 most, angle 40 deg, 68 m; FOLDED 3 of 3
+bumper-pull, tongue 0.5 m longer|wet|88|0.18|0.7                                           hitch +0.31, rear +0.28 before, +6.95 most, angle 40 deg, 68 m; FOLDED 3 of 3
+bumper-pull, tongue 0.5 m longer|wet|88|0.18|0.8                                           hitch +0.31, rear +0.28 before, +6.95 most, angle 40 deg, 68 m; FOLDED 3 of 3
+bumper-pull, tongue 0.5 m longer|wet|72|0.12|0                                             hitch -1.25, rear +0.16 before, -1.08 most, angle 2 deg, 104 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|72|0.12|0.1                                           hitch -0.74, rear +0.16 before, -0.51 most, angle 2 deg, 79 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|72|0.12|0.15                                          hitch -0.54, rear +0.16 before, -0.35 most, angle 2 deg, 70 m; in the lane
+bumper-pull, tongue 0.5 m longer|wet|72|0.12|0.2                                           hitch -0.40, rear +0.16 before, -0.27 most, angle 2 deg, 63 m; in the lane
+bumper-pull, tongue 0.5 m longer|wet|72|0.12|0.25                                          hitch -0.33, rear +0.16 before, -0.21 most, angle 2 deg, 58 m; in the lane
+bumper-pull, tongue 0.5 m longer|wet|72|0.12|0.3                                           hitch -0.24, rear +0.16 before, +0.33 most, angle 2 deg, 53 m; in the lane
+bumper-pull, tongue 0.5 m longer|wet|72|0.12|0.35                                          hitch -0.27, rear +0.16 before, +0.42 most, angle 1 deg, 50 m; in the lane
+bumper-pull, tongue 0.5 m longer|wet|72|0.12|0.4                                           hitch -0.16, rear +0.16 before, +2.71 most, angle 15 deg, 48 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|72|0.12|0.45                                          hitch -0.18, rear +0.16 before, +4.58 most, angle 26 deg, 47 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|72|0.12|0.5                                           hitch -0.17, rear +0.16 before, +4.02 most, angle 23 deg, 47 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|72|0.12|0.6                                           hitch -0.17, rear +0.16 before, +4.02 most, angle 23 deg, 47 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|72|0.12|0.7                                           hitch -0.17, rear +0.16 before, +4.02 most, angle 23 deg, 47 m; OUT
+bumper-pull, tongue 0.5 m longer|wet|72|0.12|0.8                                           hitch -0.17, rear +0.16 before, +4.02 most, angle 23 deg, 47 m; OUT
+bumper-pull, tongue 0.5 m longer|speed|88|all brakes work                                  hitch -0.60, rear +0.48 before, +0.57 most, angle 3 deg, 59 m; OUT
+bumper-pull, tongue 0.5 m longer|speed|88|front axle failed                                hitch -0.99, rear +0.48 before, -0.65 most, angle 4 deg, 81 m; OUT
+bumper-pull, tongue 0.5 m longer|speed|88|one wheel failed, outside of the turn            hitch +1.08, rear +0.48 before, +1.04 most, angle 3 deg, 69 m; OUT
+bumper-pull, tongue 0.5 m longer|speed|88|all house brakes failed                          hitch -2.76, rear +0.48 before, -2.02 most, angle 3 deg, 133 m; OUT
+bumper-pull, tongue 0.5 m longer|speed|84|all brakes work                                  hitch -0.48, rear +0.42 before, +0.50 most, angle 3 deg, 53 m; in the lane
+bumper-pull, tongue 0.5 m longer|speed|84|front axle failed                                hitch -0.79, rear +0.42 before, +0.48 most, angle 4 deg, 73 m; OUT
+bumper-pull, tongue 0.5 m longer|speed|84|one wheel failed, outside of the turn            hitch +0.93, rear +0.42 before, +0.84 most, angle 3 deg, 62 m; OUT
+bumper-pull, tongue 0.5 m longer|speed|84|all house brakes failed                          hitch -2.19, rear +0.42 before, -1.51 most, angle 3 deg, 121 m; OUT
+bumper-pull, tongue 0.5 m longer|speed|80|all brakes work                                  hitch -0.37, rear +0.37 before, +0.43 most, angle 3 deg, 48 m; in the lane
+bumper-pull, tongue 0.5 m longer|speed|80|front axle failed                                hitch -0.63, rear +0.37 before, +0.41 most, angle 3 deg, 66 m; OUT
+bumper-pull, tongue 0.5 m longer|speed|80|one wheel failed, outside of the turn            hitch +0.79, rear +0.37 before, +0.66 most, angle 3 deg, 56 m; OUT
+bumper-pull, tongue 0.5 m longer|speed|80|all house brakes failed                          hitch -1.71, rear +0.37 before, -1.22 most, angle 3 deg, 110 m; OUT
+bumper-pull, tongue 0.5 m longer|speed|76|all brakes work                                  hitch -0.29, rear +0.32 before, +0.37 most, angle 3 deg, 43 m; in the lane
+bumper-pull, tongue 0.5 m longer|speed|76|front axle failed                                hitch -0.49, rear +0.32 before, +0.35 most, angle 3 deg, 59 m; in the lane
+bumper-pull, tongue 0.5 m longer|speed|76|one wheel failed, outside of the turn            hitch +0.67, rear +0.32 before, +0.50 most, angle 3 deg, 50 m; OUT
+bumper-pull, tongue 0.5 m longer|speed|76|all house brakes failed                          hitch -1.32, rear +0.32 before, -0.96 most, angle 3 deg, 99 m; OUT
+bumper-pull, tongue 0.5 m longer|speed|72|all brakes work                                  hitch -0.22, rear +0.27 before, +0.31 most, angle 3 deg, 38 m; in the lane
+bumper-pull, tongue 0.5 m longer|speed|72|front axle failed                                hitch -0.38, rear +0.27 before, +0.30 most, angle 3 deg, 53 m; in the lane
+bumper-pull, tongue 0.5 m longer|speed|72|one wheel failed, outside of the turn            hitch +0.55, rear +0.27 before, +0.35 most, angle 3 deg, 45 m; in the lane
+bumper-pull, tongue 0.5 m longer|speed|72|all house brakes failed                          hitch -1.03, rear +0.27 before, -0.74 most, angle 3 deg, 89 m; OUT

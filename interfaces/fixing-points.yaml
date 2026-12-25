@@ -1,0 +1,147 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Every place in walls, floor and roof that needs a plate built into the panel. Read by sim/interfaces/fixing_points.py.
+# mm, room measure of interior/short/plan.py (gate2/interior-short, version 4, 0f121d72): x from the inside of the front wall towards the rear, y from the inside of the sun wall towards the door wall, z up from the house floor (add 837 for the road).
+# points: every x with every y with every z. kn: load on ONE point, 1.5 in it, one neighbour open. Or kg (with contents) and at (its middle, x y z): then the script solves it as a stiff body on equal springs with SAF-08 as settled; before 06:00 UTC 3 g up or down with 0.8 g along and 0.5 g across at once, 1.5, each point open in turn.
+# pts: single places instead of every x with every z. shares: its plate may meet that of the thing named, they are one plate.
+# body: lines with the same name hold one and the same thing; kg and at stand in the first of them.
+# place: drawn (an owner's drawing or plan), set (put here by this thread inside the item's box, its owner must say yes), open (nobody has a place), gone (not in the house; the line stays so that the FP numbers do not move). New things go to the end of items.
+plates:      # shell's table of 06:04 UTC, passed on by the coordinator: allowed straight pull, factor 2 inside, CALCULATED, not reviewed, never pulled. Skin of at least 11 GPa and 150 MPa, to be proven on samples
+  wall:       {size: [120, 120], thick: 5, kg: .19, kn: 2.4}      # 2.6 behind the outer skin
+  wall 160:   {size: [160, 160], thick: 8, kg: .55, kn: 3.3}
+  wall 200:   {size: [200, 200], thick: 8, kg: .86, kn: 5.1, holds: 2}
+  floor:      {size: [120, 120], thick: 5, kg: .19, kn: 3.6}
+  floor 160:  {size: [160, 160], thick: 8, kg: .55, kn: 5.3}
+  post:       {size: [250, 350], thick: 8, kg: 1.9, kn: 8.1, holds: 2}
+  roof:       {size: [80, 80], thick: 4, kg: .07, kn: 1.3}
+  roof 120:   {size: [120, 120], thick: 5, kg: .19, kn: 1.8}
+  bed ladder: {size: [330, 80], thick: 5, kg: .36, kn: 1.6, holds: 2, edge: true}      # shell's older value at the hole's edge, for the upper row. 330 long ASSUMED here: bolts 250 mm apart
+  bath ladder: {size: [760, 70], thick: 5, kg: .72, kn: 1.6, holds: 4, edge: true}      # the same; shell has to run the joined frame
+near:        # share of the value that is left, by free distance in mm; between them straight lines, the last one of each ASSUMED
+  hole:  [[0, .8], [20, 1]]
+  plate: [[0, .5], [40, .65], [80, .75], [130, .9], [163, 1]]
+house: {length: 4676, width: 2146, height: 2440, deck: 1149, nose: -2437, wheel_x: [2273, 4193], wheel_y: [252, 1894], wheel_z: 172}
+battery: {x: [2584, 3732], y: [323, 1823]}      # DEC-055: fire floor, cross tube to cross tube, rail middle to rail middle. Plates in the floor above it are blind
+holes:       # finished holes, same plan; kitchen drain by plumbing.md. [wall, along from, to, z from, to]; floor and ceiling: x from, to, y from, to
+  - [sun, 1665, 3515, 800, 2300, garden window]
+  - [sun, 500, 1160, 860, 2020, bath window]
+  - [sun, -2050, -1100, 1390, 2190, bed window sun side]
+  - [door, -1800, -850, 1390, 2190, bed window door side]
+  - [door, 1040, 1946, 0, 2050, front door]
+  - [rear, 700, 1460, 0, 1930, rear glass door]
+  - [door, 2246, 3046, 1450, 2350, hatch of the power bay]
+  - [sun, 860, 1010, 2200, 2350, exchanger outlet]
+  - [door, 120, 340, 2355, 2410, bed air intake]
+  - [door, 200, 700, 1650, 1780, hood air flap]
+  - [rear, 1520, 1600, 250, 330, pipes to the rear unit]
+  - [floor, 250, 360, 1170, 1280, toilet drain]
+  - [floor, 400, 460, 440, 500, shower drain]
+  - [floor, 4310, 4370, 1605, 1665, kitchen drain]
+  - [floor, 4315, 4365, 565, 615, garden tray and dosing machine drain]
+  - [floor, 645, 695, 845, 895, basin drain]
+  - [floor, 2415, 2465, 635, 685, drain at 2440/660]      # these three by plumbing.md a1c78d56, 50 mm wide ASSUMED
+  - [floor, 2415, 2465, 455, 505, drain at 2440/480]
+  - [floor, 3775, 3825, 375, 425, drain at 3800/400]
+  - [door, 3866, 3986, 2270, 2390, hood outlet]
+  - [ceiling, 1714, 3562, 89, 1030, skylight]
+items:
+  - {n: "Garden trays, back rail", by: Garden, wall: sun, x: [1660, 2036, 2412, 2788, 3164, 3540], z: [540], kn: .73, place: set, why: "rack.py: 0.67 up or down with 0.28 pull"}
+  - {n: "Garden trays, two front feet, two bolts each", by: Garden, wall: floor, x: [2114, 2254, 3194, 3334], y: [780], kn: 1.12, place: set, why: "rack.py, pulled up, a bolt open"}
+  - {n: "Garden end frames beside the window", by: Garden, wall: sun, x: [1585, 3595], z: [1000, 1950], kn: 2.3, place: set, why: "about 1.4 on the frame, up to 2.3 on the bolt from prying (gate3/garden-safe-food 7e871b90). The standard plate holds it with 20 mm to the hole, so 5 mm further out than Garden's 1,590 and 3,590; Garden has to agree"}
+  - {n: "Vine gutter", by: Garden, wall: sun, x: [1700, 2300, 2880, 3480], z: [705], kn: .16, place: drawn, why: "rack.py"}
+  - {n: "Top rail of the vines", by: Garden, wall: any, place: gone, why: "no plate: it hangs between the end frames"}
+  - {n: "High shelves", by: Garden, wall: sun, x: [3667, 4596], z: [1400, 1780, 2160], kn: .97, place: set, why: "rack report: up and outward together"}
+  - {n: "Low shelves, wall", by: Garden, wall: door, x: [2679, 3266], z: [500, 1200], kn: .87, place: set, why: "rack.py, each nut. One end may go to the power bay's panel"}
+  - {n: "Low shelves, front feet", by: Garden, wall: floor, x: [2632, 3200], y: [1560], kn: .87, place: set, why: "taken as the wall nuts; no sum of its own"}
+  - {n: "Garden glass front, front post", by: Interior, wall: floor, plate: post, x: [1581], y: [825], kn: 5.2, place: drawn, why: "garden-front.md: 2.5 a bolt, both at once 5.2 taken as twice 2.6; one alone 2.7"}
+  - {n: "Garden glass front, front post head", by: Interior, wall: ceiling, x: [1541, 1621], y: [825], kn: .46, place: set, why: "garden-front.md, sideways"}
+  - {n: "Garden glass front, middle foot that unbolts", by: Interior, wall: floor, x: [2600], y: [825], kn: .71, place: set, why: "garden-front.md, one bolt gone"}
+  - {n: "Dosing machine, bolts 2 to 6 under the front rail", by: Garden, wall: floor, x: [3920, 4050, 4210, 4340, 4470], y: [640], kn: 3.0, place: set, why: "1.9 kN in one direction at a time; all at once 4.9, of it 60% (garden-dosing-base.md). The plates stand 10 to 40 mm apart, so each is worth about half: fewer bolts further apart, or larger plates. **The bolt at 4,340 sits on the drain at y 590.** Garden has to lay it out again"}
+  - {n: "Dosing machine, two wall shoes", by: Garden, wall: sun, plate: wall 200, x: [3736, 4512], z: [238, 488], kn: 3.0, place: set, why: "two bolts of 1.5 to a plate, x 3,671 and 3,801, 4,447 and 4,577. 1.12 kN a bolt in one direction at a time, raised by a third for gravity on the bump. Garden has to count it again; the push along the wall counts only up to 30 mm off the skin"}
+  - {n: "Cleaning cupboard", by: Interior, wall: sun, x: [1275, 1475], z: [300, 1750], kg: 56, at: [1405, 300, 1050], place: set, why: "16 kg and 40 of contents (Interior, 05:54 UTC)"}
+  - {n: "Power bay, wall", by: Electrical, body: bay, wall: door, x: [3145, 3290], z: [1400, 2360], kg: 192, at: [2775, 1841, 1880], place: set, why: "85 + 25 + 12 frame + 48 wiring + 12 contactors and fuses + 10 for the two Master LV boxes of DEC-055, unless they are in the 12. Clear of its own hatch only at the rear end"}
+  - {n: "Power bay, wall under the hatch", by: Electrical, body: bay, wall: door, x: [2264, 2606, 2955], z: [1355], place: set, why: "the same body"}
+  - {n: "Power bay, feet of its frame", by: Electrical, body: bay, wall: floor, x: [2205, 3351], y: [1640], place: set, why: "the weight list has a frame of 12 kg with four posts to the floor and ties to wall and roof, not designed; the two rear posts would stand on the wheel cover or at the wall and are left out"}
+  - {n: "Control cabinet, home server, alarm panel", by: Controls, wall: any, count: 4, kg: 35, place: open, why: "35 kg in the weight list, no box in the plan"}
+  - {n: "Two boxes for alarm batteries and barriers", by: Electrical, wall: any, count: 8, kg: 20, place: open, why: "must stand where battery gas does not come; weight ASSUMED for both"}
+  - {n: "Climate unit of the garden, indoors", by: Climate, wall: rear, y: [1397, 1926], z: [2070, 2230], kg: 10.8, at: [4576, 1661, 2144], place: set, why: "box of plan 4, x 4,476 to 4,676, y 1,297 to 2,026, z 1,998 to 2,290; bare unit, 10.8 kg by its sheet"}
+  - {n: "Gas sensor, relay and mixing fan at each climate unit", by: Climate, wall: any, count: 4, kg: 4, place: open, why: "not chosen, not weighed (05:33 UTC); kg ASSUMED"}
+  - {n: "Dehumidifier", by: Climate, wall: any, count: 4, kg: 18.6, place: open, why: "no box in the plan"}
+  - {n: "Air exchanger over the bath", by: Air, wall: ceiling, x: [610, 1090], y: [300, 800], kg: 14.5, at: [850, 552, 2270], place: set, why: "Air says yes, 05:44 UTC, on paper. Soft hangers; its door swings down, so nothing may hang below it"}
+  - {n: "Preheater 1 kW", by: Air, wall: ceiling, x: [65, 237], y: [1360, 1530], kg: 4.5, at: [151, 1446, 2222], place: set, why: "box of plan 4, y 1,300 to 1,592; four points, because two on one line let it swing down with one open. Weight assumed"}
+  - {n: "Silencer to the bed", by: Air, wall: ceiling, x: [50, 140], y: [150, 500, 850], kg: 2, at: [95, 500, 2200], place: set, why: "box of plan 4, x 5 to 185, y 0 to 1,000; soft, about 1 kg and its straight duct, assumed"}
+  - {n: "Hood", by: Interior, wall: door, x: [3831, 4021], z: [1610, 1810], kg: 5, at: [3926, 1896, 1610], place: set, why: "the cupboard over it is gone, so it needs a hold of its own"}
+  - {n: "Drinking tank, feet of the beams under its tray", by: Plumbing, wall: floor, plate: floor 160, x: [2170, 2705, 3240], y: [262, 760], kn: 3.2, place: set, why: "no rings any more: two pairs of straps of 3.1 kN end on the beams at y 262 and 760 (gate2/quick-drain a1c78d56). 9.7 kN upward together, 3.2 a foot. The feet at y 262 stand partly on the wheel cover, Plumbing has to say what they stand on"}
+  - {n: "Drinking tank, end stops", by: Plumbing, wall: floor, x: [2105, 3345], y: [340, 580], kn: 2.6, place: drawn, why: "the one stop left holds it (gate2/quick-drain a1c78d56)"}
+  - {n: "Garden tanks, straps", by: Plumbing, wall: any, count: 4, kn: 2.9, place: open, why: "no ring fits beside the tanks, they fill the floor from wall to glass front. Plumbing asks for tanks 40 mm narrower, about 8 L less; then 2.9 kN on each end with one of two straps lost (gate2/quick-drain a1c78d56)"}
+  - {n: "Water treatment vessels", by: Plumbing, body: vessels, wall: floor, plate: floor 160, x: [3414], y: [320, 700], kg: 48, at: [3430, 518, 245], place: set, why: "moved from 3,500 for the glass front's post plate, Plumbing has to agree"}
+  - {n: "Water treatment vessels, back", by: Plumbing, body: vessels, wall: sun, plate: wall 200, x: [3310, 3550], z: [370], place: set, why: "Plumbing said yes to a third point at x 3,415, but three plates there would overlap; two larger ones, 240 apart, do it instead. Shell had thought of 160 x 160, too little at this distance"}
+  - {n: "Water heater under the stairs", by: Plumbing, wall: floor, x: [160, 625], y: [1750, 2080], kg: 20, at: [350, 1892, 215], place: set, why: "10.4 kg and its water, rounded up, ASSUMED"}
+  - {n: "Catch tank under the stairs, front", by: Plumbing, wall: front, y: [1720, 2070], z: [430], kn: .5, place: set, why: "Plumbing's proposal, Layout has to confirm; 4 kg and 30 L"}
+  - {n: "Toilet", by: Plumbing, wall: floor, x: [140, 460], y: [1070, 1390], kn: 1.5, place: set, why: "a person who sways, ASSUMED"}
+  - {n: "Grab bar in the shower", by: Interior, wall: sun, plate: wall 160, x: [80, 360], z: [950], kn: 1.67, place: set, why: "1,112 N with 1.5, level"}
+  - {n: "Level grab bar under the bath window", by: Anchors, wall: sun, x: [880, 1080], z: [700], kn: 1.35, place: drawn, why: "0.9 kN with 1.5. Ladder page e84be5b1: 30 mm clear of the ladder's upper bar; whether a hand reaches it over the sill is assumed, to be tried"}
+  - {n: "Linen cabinet, the step to the bath window", by: Interior, wall: floor, x: [935, 1115], y: [90, 410], kn: 1.5, place: set, why: "somebody stands on it, ASSUMED; the weight goes straight down, the plates stop it tipping and jumping. 24 kg with contents"}
+  - {n: "Shower tray and curtain rail", by: Interior, wall: any, place: gone, why: "no plate: glued, the rail screws to the casing over the bath; the curtain must come off its hooks before 200 N, ASSUMED"}
+  - {n: "Bay panels 1 and 2", by: Interior, body: panels, wall: floor, x: [2199, 3351], y: [1790], kg: 10.6, at: [2775, 1866, 668], place: set, why: "5.3 kg each; the low shelves may hang on the second"}
+  - {n: "Bay panel 1, back", by: Interior, body: panels, wall: door, x: [2199], z: [300, 850], place: set, why: "the same; counted as one body, though they are two"}
+  - {n: "Side wall 1 beside the dosing machine", by: Garden, body: sidewall, wall: sun, x: [3638], z: [800, 1180], kg: 6, at: [3638, 310, 625], place: set, why: "middle of the wall in plan 4, x 3,623 to 3,653; Garden gave 3,621 from plan 3. Bolts sealed, gas-tight to 1,250 mm; weight ASSUMED"}
+  - {n: "Bath wall", by: Interior, wall: floor, x: [1195], y: [250, 780], kn: .9, place: set, why: "the grab bar on it, 0.9 at its lower and upper hold; basin 14 kg hangs on it too"}
+  - {n: "Bath wall, head", by: Interior, wall: ceiling, x: [1195], y: [250, 780], kn: .9, place: set, why: "as its foot. The wall is 2,100 high, two square tubes of 25 mm go on to the ceiling"}
+  - {n: "Stair wall", by: Interior, wall: floor, x: [100, 1100], y: [1623], kn: .9, place: set, why: "somebody leans on it"}
+  - {n: "Stairs with drawers", by: Interior, body: stairs, wall: floor, x: [810, 940], y: [1720, 2070], kg: 86, at: [600, 1892, 500], place: set, why: "26 kg and 60 of contents, low steps full; the middle is a guess"}
+  - {n: "Stairs, top", by: Interior, body: stairs, wall: front, y: [1720, 2070], z: [950], place: set, why: "the same body, held at the step of the house"}
+  - {n: "Handrail at the stairs", by: Interior, wall: door, pts: [[930, 1194], [550, 1544], [150, 1912]], kn: 1.35, place: set, why: "0.9 kN with 1.5; x and z, 900 over the line of the steps. A second rail bolts through the stair wall"}
+  - {n: "Kitchen block, wall", by: Interior, body: kitchen, wall: door, x: [4320, 4590], z: [300, 800], kg: 102, at: [4456, 1866, 450], place: set, why: "62 kg and 40 of contents"}
+  - {n: "Kitchen block, floor", by: Interior, body: kitchen, wall: floor, x: [4470, 4610], y: [1650], place: set, why: "the same body; the drain takes the place at the front corner"}
+  - {n: "Hob block and worktops, wall", by: Interior, body: hob, wall: door, x: [3955, 4186], z: [770], kg: 83, at: [4064, 1866, 450], place: set, why: "17 + 16 and 50 of contents"}
+  - {n: "Hob block and worktops, floor", by: Interior, body: hob, wall: floor, x: [3955, 4180], y: [1650], place: set, why: "the same body"}
+  - {n: "Fridge", by: Interior, wall: door, x: [3441, 3816], z: [300, 750], kg: 33, at: [3628, 1851, 500], place: set, why: "18 kg and 15 of food; its own feet cannot hold it at 3 g"}
+  - {n: "Food drawers", by: Interior, wall: door, x: [2276, 2408, 2540], z: [1000, 1210], kg: 26, at: [2416, 1796, 1160], place: set, why: "6 kg and 20 of tins, ASSUMED"}
+  - {n: "Extinguisher at the entrance", by: Fire, wall: door, x: [2045], z: [800, 1050], kn: .13, place: set, why: "3 kg, one of two holds left"}
+  - {n: "Extinguisher at the rear glass door", by: Layout, wall: any, count: 2, kg: 3, place: open, why: "fire asks: side away from the gas pipes, z 800 and 1,050, reachable from the threshold, not over the hob, not behind the open door. Only 126 mm of wall lie there between door hole and kitchen block"}
+  - {n: "Shelf over the rear window", by: Interior, wall: any, place: gone, why: "not in plan 4, the garden unit hangs there"}
+  - {n: "Table", by: Interior, wall: any, place: gone, why: "loose on its own legs, no plate (table-place.md)"}
+  - {n: "Two stools", by: Interior, wall: any, place: gone, why: "no plate; on the road in the strapped load in the aisle"}
+  - {n: "Load rings in the aisle for the road", by: Layout, wall: floor, plate: floor 160, x: [1700, 2590, 3480], y: [1100, 1400], kn: 1.95, place: set, why: "265 kg, 2 g up and 1.5 on two of three straps: 13 table and stools, ASSUMED, 110 ground panels, 95 belongings, 12 rear steps, 35 anchors and straps; three straps, one lost. The slant of a strap makes it more"}
+  - {n: "Escape ladders when stowed", by: Anchors, wall: any, kg: 54, place: gone, why: "they ride in the truck, 53.6 kg"}
+  - {n: "Bed base", by: Interior, wall: deck, x: [-2330, -1405, -480], y: [130, 1520], kg: 60, at: [-1405, 825, 1300], place: set, why: "28 kg, mattress and bedding ASSUMED"}
+  - {n: "Clothes shelf", by: Interior, body: clothes, wall: sun, x: [-300, -100], z: [1300, 1950], kg: 45, at: [-200, 475, 1600], place: set, why: "15 kg and 30 of clothes. The plan's label allows 10 kg, so this is careful"}
+  - {n: "Clothes shelf, foot at its free end", by: Interior, body: clothes, wall: deck, x: [-310, -185], y: [900], place: set, why: "the same body; 950 across, so the wall alone is a long lever"}
+  - {n: "Bed wall and door, foot", by: Interior, wall: deck, x: [-60], y: [120, 820, 1520], kn: 1.35, place: set, why: "guard 0.9 kN with 1.5"}
+  - {n: "Bed wall and door, head", by: Interior, wall: ceiling, plate: roof 120, x: [-60], y: [120, 590, 1060, 1520], kn: 1.05, place: set, why: "guard 0.9 kN with 1.5 at 1.0 m over the deck, ASSUMED: 1,000 of 1,291 mm goes to the head. The door's hinge side needs a point close by"}
+  - {n: "Bed ladder door side, plates of two bolts", by: Anchors, wall: door, plate: bed ladder, x: [-1550, -1100], z: [1230, 1350], kn: 2.4, place: drawn, why: "escape-ladder-design.md: 2.4 on the harder lower bolt if the foot slides, 1.4 on an upper one in normal use. Shell has to answer. The page has bolts at 100 and 350 mm from the window's middle in one place, 125 and 375 in another; the first stands here"}
+  - {n: "Bed ladder sun side, plates of two bolts", by: Anchors, wall: sun, plate: bed ladder, x: [-1800, -1350], z: [1230, 1350], kn: 2.4, place: drawn, why: "the same"}
+  - {n: "Bath ladder, two bars of four bolts", by: Anchors, wall: sun, plate: bath ladder, x: [830], z: [325, 825], kn: 1.55, place: drawn, why: "bolts at x 530, 730, 930, 1,130, one joined frame; hardest bolt, nothing to spare. Shell has to run the whole frame and confirm the length"}
+  - {n: "Grab bars at the bed window, door side", by: Anchors, wall: door, x: [-1900, -750], z: [1490, 1890], kn: 1.35, place: drawn, why: "0.9 kN with 1.5; 100 mm outside the hole. Not checked against blind, flap and mattress"}
+  - {n: "Silencer for used air", by: Air, wall: ceiling, x: [415, 515], y: [330, 750, 1170], kg: 1, at: [465, 750, 2200], place: set, why: "box of plan 4, x 375 to 555, y 250 to 1,250; weight assumed. Air gave x 370 and 525, y up to 1,530 from plan 3"}
+  - {n: "Spare fan with two dampers", by: Air, wall: any, count: 2, kg: 5.5, place: open, why: "weight assumed, count is a guess; needs an intake of its own"}
+  - {n: "Grab bars at the bed window, sun side", by: Anchors, wall: sun, x: [-2150, -1000], z: [1490, 1890], kn: 1.35, place: drawn, why: "0.9 kN with 1.5; 100 mm outside the hole. Not checked against blind, flap and mattress"}
+  - {n: "Garden glass front, rear post, with the first bolt of the dosing machine's rail", by: "Interior, Garden", wall: floor, plate: post, x: [3685], y: [735], kn: 7.1, place: set, why: "one plate, settled with shell. Post 5.2 at x 3,579 and 3,659, y 825, and 1.9 at 3,790/640, the same direction; all at once at 60% is 6.1. The outer holes sit 20 mm from the plate's edge: shell has to say yes to that"}
+  - {n: "Garden glass front, rear post head", by: Interior, wall: ceiling, x: [3650], y: [775, 875], kn: 0.46, place: set, why: "garden-front.md, sideways; both bolts behind the post, clear of the skylight"}
+  - {n: "Bay panel 2, back", by: Interior, body: panels, wall: door, x: [3351], z: [300, 950], shares: Fridge, place: set, why: "at z 300 one plate with the fridge, x 3,291 to 3,501"}
+  - {n: "Stair wall, head", by: Interior, wall: ceiling, x: [100, 1100], y: [1623], kn: .9, place: set, why: "as its foot; the same square tubes as at the bath wall"}
+  - {n: "Side wall 1, floor", by: Garden, body: sidewall, wall: floor, x: [3638], y: [330, 500], place: set, why: "the same body"}
+  - {n: "Climate unit of the rooms, indoors", by: Climate, wall: any, count: 4, kg: 10.8, place: open, why: "plan 4 has it at x 1,215 to 1,415, y 120 to 849, z 1,998 to 2,290, behind it the bath wall that ends at 2,100. It needs the square tubes up to the ceiling to hang on, or points in the ceiling"}
+  - {n: "Pots pull-out", by: Interior, wall: door, x: [2330, 2550], z: [300, 780], kg: 44, at: [2416, 1865, 575], place: set, why: "new in plan 4: 14 kg and 30 of contents, x 2,216 to 2,616"}
+  - {n: "Eye and skin rinse", by: Interior, wall: any, count: 2, kg: 27, place: open, why: "new in plan 4: 27 kg full, empty on the road, over the garden trays at x 3,240 to 3,560, y 250 to 550, z 1,700 to 2,100. In front of the window, so nothing there to screw it to"}
+  - {n: "Catch tank under the stairs, side", by: Plumbing, wall: door, x: [120, 400], z: [430], kn: .5, place: set, why: "the same tank"}
+outside:     # shell's plates are for the inside; nobody has a value for the outer skin
+  - ["Rear outdoor unit, 25 kg", Climate, "x 4,823 to 5,193, y 1,500 to 2,220, floor height; whether on the frame or the wall is not said"]
+  - ["Two battery gas pipes, never joined: clamps every 0.5 m, folding joint at the roof edge, a catch for the folded top", "Gas, Pack, Build", "sun-side rear corner, x 4,960 and 5,095, to 1.5 m over the roof panels. Raised, one pipe: 57 N and 43 Nm in a 22 m/s gust, 241 N and 180 Nm at 45 (floor-battery-duct.md). Road shake not counted"]
+  - ["Bed ladder's hook plates on the outside", Anchors, "flat steel of 5 mm is too weak (420 N/mm²); thicker or folded, not sized"]
+  - ["Post beside each bed and bath window, two sockets each, 1.5 kN in any direction", Anchors, "x -810 (door side) and -1,060 (sun side), and 1,200 at the bath window; at sill height and 0.8 m higher. **Possible clash:** at the beds the lower socket comes close to the front edge of the rear grab bar's plate"]
+  - ["Pads for the bath ladder's legs, 1.5 kN push each", Anchors, "0.75 m under its plates"]
+  - ["Sun rollers at the garden window and the skylight, side rails", "Windows, Shell", "1.2 kN a screw was assumed for an insert glued into the outer skin; nobody has a value. Windows proposes a solid glass-fibre strip in the hole's side edges, or screws into the window's frame. Until then the rollers stay in above 10 m/s, about 60 N a screw. The framed screens sit on the window leaves and need no plate"]
+  - ["Insulated entry steps at both doors: hooks that carry steps, rail and a person", "Layout, Build", "front door and rear glass door, about 16 kg each, ASSUMED; no load on the hooks known. The rail stands on the lower part of the steps, not on the door frame"]
+  - ["Tail lamps, marker lamps, dish, sensors", "Trailer, Network", "lamp place clashes with the gas pipes"]
+  - ["Two roof anchor plates 600 x 160 x 8, ten M8 each, 22.2 kN", Shell, "900 and 3,500 mm behind the pin; solved in deck-shell.md"]
+  - ["Roof panels on glass-fibre strips", Air, "glued on the outside, no plate (roof-panel-mounts.md)"]
+left_out:    # in the plan or the weight list, but gone
+  - "Wall heater (no electric heaters since 05:22 UTC), third mushroom box (not in the first build), refrigerant troughs, side wall 2"
+floor_later: # holes the floor panel needs while it lies flat
+  - "Four holes for the battery leads, two a battery, each with a gas-tight steel sleeve. **Not placed.** The plugs are at the front end, x 2,744, y about 829 and 1,317; no hole may cross the fire floor, x 2,584 to 3,732. Either x 2,250 to 2,480 under the power bay or ahead of x 2,144, see ICD-14 (Electrical, Pack, Shell)"
+small:       # under 2 kg each: a screw nut, no plate, but the place must be known because of cables and doors
+  - "Exit lights 12, sirens 3, smoke, gas, carbon monoxide, heat and leak sensors, thermometers"
+  - "Lamps at bed and door, buttons, breaker labels, sockets, cable and pipe clips"
+  - "Bed fan (about 2 kg, Air: screw nuts in the fixed strip over the bed doorway), doorway fan, shower fan, garden air fans, dampers, grilles"
+  - "Blinds, curtains, fire board behind the hob (12 kg on many screws), window blinds"

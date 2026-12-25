@@ -1,0 +1,11 @@
+city,gust_factor,dry_nights,real_under_3_pct,real_under_6_pct,real_under_7_pct,real_under_8_pct,real_under_11_pct,real_under_13_pct,real_under_15_pct,real_under_18_pct,no_straps_nights_error_3.5,no_straps_alarm_nights_error_3.5,six_straps_nights_error_3.5,six_straps_alarm_nights_error_3.5,no_straps_nights_error_5.0,no_straps_alarm_nights_error_5.0,six_straps_nights_error_5.0,six_straps_alarm_nights_error_5.0,no_straps_nights_perfect,six_straps_nights_perfect,six_straps_real_18
+Denver,1.5,184,1,14,33,43,79,88,96,99,66,15.0,274,1.1,85,27.4,257,2.0,18,307,0.1
+Denver,1.86,184,1,11,14,24,52,69,83,95,37,12.3,214,6.0,55,25.9,207,10.1,15,227,0.3
+Minneapolis,1.5,142,0,11,25,39,73,86,95,99,49,11.7,255,1.7,69,24.0,241,3.2,9,292,0.1
+Minneapolis,1.86,142,0,8,11,19,47,65,82,93,26,9.9,191,5.5,42,22.1,188,9.3,7,197,0.4
+Seattle,1.5,64,0,19,46,58,87,93,98,100,59,6.5,281,0.6,79,14.6,262,1.1,10,322,0.0
+Seattle,1.86,64,0,9,19,34,67,83,91,97,33,9.3,228,2.4,53,20.1,217,4.4,3,251,0.2
+Phoenix,1.5,319,1,42,69,80,96,98,99,100,155,9.0,337,0.3,160,14.1,316,0.5,133,355,0.0
+Phoenix,1.86,319,1,27,42,58,85,94,97,99,110,17.1,309,1.1,124,27.9,289,2.1,90,338,0.1
+Atlanta,1.5,182,0,18,41,55,86,92,97,99,78,11.5,289,0.8,96,21.7,270,1.5,37,324,0.0
+Atlanta,1.86,182,0,8,18,31,65,81,90,96,47,14.1,238,3.3,65,26.9,225,5.4,17,265,0.3
