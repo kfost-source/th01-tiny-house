@@ -7,6 +7,8 @@
 - **Result:** the truck load is about 429 kg (945 lb), spare wheel and **ten** anchors included: 335 kg in the 8 ft bed under a limit of 43 cm, six closed boxes among it; in the crew cab, bench in, 42 kg of soft bags and 12 L of water in soft pouches, **nothing hard behind people**; both window ladders on a rack over the cab. CALCULATED from mostly ASSUMED sizes, tried by nobody.
 - **Spare wheel compared:** upright in the bed the house hits it at about 52 degrees of turn; left at home two people can be stranded; without the rack 50 to 65 kg of things stay home. No weight is added to the house.
 - **A 4,200 lb door sticker leaves only 41 kg** at the highest hitch load.
+- **Rear axle: yes on paper for bare trucks, not shown for a real one:** 328 to 671 lb left with a full tank, diesel Ram the tightest. Proposed buying rule 4,000 lb instead of 3,900.
+- **Moving day** (`reports/gate-4/moving-day.md`, `sim/moving/`): two people can do about 100 miles in a dry day; one alone cannot, two steps need a helper. All minutes ASSUMED.
 - **Tying down is not solved:** no known tie points in the bed hold SAF-08's 3 g.
 - **Example truck:** Ford F-350 2025, gas, single wheels, crew cab, all-terrain tyres (pull request 50). `reports/gate-1/gooseneck.md` still names payload figures that leave the people out; its owner has to correct that.
 - **The chains cannot be reached by hand** from the side of the bed as drawn. Nobody can hitch until trailer solves it.

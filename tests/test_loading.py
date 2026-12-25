@@ -49,3 +49,9 @@ def test_needed_first_lies_free():
 
 def test_results_are_current():
     for n, t in {"results.txt": L.report(), "truck.svg": L.draw_truck(), "house.svg": L.draw_house()}.items(): assert (ROOT / "sim/loading" / n).read_text(encoding="utf-8") == t, n
+
+
+def test_rear_axle_by_hand():
+    """Whole load on the axle: 1,225 x 0.989 + 150 x 0.385 + 429 + 60 kg = 1,758 kg = 3,875 lb; a bare gas Ford has 7,230 - 2,880 = 4,350."""
+    a = L.axle(); assert a["full"] == pytest.approx(3875, abs=6) and a["left"]["Ford F-350 gas"][2] == pytest.approx(475, abs=6) and a["placed"] < a["full"]
+    assert min(v[1] for v in a["left"].values()) > 0        # every truck listed, bare, even if its published weight left the fuel out

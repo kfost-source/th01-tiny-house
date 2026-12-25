@@ -46,6 +46,13 @@ spare_wheel: [44, 785, 785, 235]        # kg and mm, with its carrier, for the s
 crash: 20               # g, ASSUMED
 bed_factor: 1.5         # SAF-08, on yield, with one fixing open
 other_truck_load: {two people: 150, hitch kit in the bed: 60}      # ASSUMED, the same list
+axle:                   # the truck's rear axle. x as above; kg and lb. Trucks: rating and empty rear axle in lb, bare, single wheels, from reports/gate-1/truck-and-licence.md on compliance/truck-licence, weak sources there
+  x: 50                 # the ball sits 50 mm ahead of it
+  wheelbase: 4468       # Ford, 175.9 in, 2025 technical specifications
+  hitch: 1225           # kg on the ball at most, provisional
+  places: {roof: -2850, cab: -2050, spread: -60, people: -2700, hitch kit: 0}       # middle of each, ASSUMED: ladders reach forward from 200 ahead of the cab's back wall, bags on the rear bench and behind the front seats
+  fuel: {gallons: 48, lb_per_gallon: {gas: 6.1, diesel: 7.1}, x: -1450}     # tank size SOURCED, the same Ford sheet; place and density ASSUMED. Counted for every truck, though Ram's may be smaller
+  trucks: {Ford F-350 gas: [7230, 2880, gas], Ford F-350 diesel (guess): [7230, 3050, diesel], Chevrolet 3500 HD gas: [7250, 2918, gas], Ram 3500 gas: [7000, 2906, gas], Ram 3500 diesel: [7000, 2993, diesel]}
 sticker: 1905           # kg, 4,200 lb, provisional
 house:                  # x from the front wall of the lower floor, 2,300 mm behind the ball
   wall: 2300

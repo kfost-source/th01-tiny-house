@@ -28,6 +28,14 @@ behind people: soft things only, 54 kg; in a crash of 20 g one bag of 7 kg pulls
 on the rack over the cab: 32.4 kg with the rack
 spare wheel standing upright at the bed's front: nose within 75 mm from 48 degrees of turn, touches from 52; full-lock circles of 55 and 60 ft hold 65 and 53 degrees
 
+TRUCK'S REAR AXLE
+added to the empty axle: 3679 lb with each thing in its place, 3877 with the whole load counted on it; a full tank presses 195 lb (gas) or 226 (diesel) on it
+Ford F-350 gas: left 671 lb; 477 if the published empty weight leaves the fuel out; 473 with the whole load on the axle
+Ford F-350 diesel (guess): left 501 lb; 275 if the published empty weight leaves the fuel out; 303 with the whole load on the axle
+Chevrolet 3500 HD gas: left 653 lb; 459 if the published empty weight leaves the fuel out; 455 with the whole load on the axle
+Ram 3500 gas: left 415 lb; 221 if the published empty weight leaves the fuel out; 217 with the whole load on the axle
+Ram 3500 diesel: left 328 lb; 102 if the published empty weight leaves the fuel out; 130 with the whole load on the axle
+
 HOUSE
 stays: 150 kg, of it within a metre of the rear wall 55 (was 130, limit 134), above 0.9 m 5, over the truck 0
 middle of it 2876 mm from the front wall, axles at 3370

@@ -2,7 +2,7 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 
-**Alone, calm and dry: about 42 minutes for part 1, 70 to Home.* Anchors come on top.** <!-- guides -->
+**Alone, calm and dry: about 42 minutes for part 1, 76 to Home.* Anchors come on top.** <!-- guides -->
 
 ## 1. Before anyone goes in
 
@@ -18,7 +18,7 @@
 ## 2. Before anyone sleeps
 
 - [ ] **NEVER SKIP, two people: hang both window ladders at the bed windows.** Ground cleared. Hooks latched: **pull each one up hard by hand, it must hold.** Foot on a plate on firm ground, about 3.5 ft (1.1 m) from the wall, tied. Nothing above the sill: the window must open fully over it. Then one person's full weight on the lowest rung: the foot must not sink. Alone, or too tired? Sleep elsewhere. No ladder: nobody sleeps here.† <!-- SAF-40, M-53, guides -->
-- [ ] Three anchors a side, **only where buried lines are marked.** Each pull-tested along its strap, one at a time: two people, nobody near the line or under the house. No force is set yet: **nobody sleeps here until it is.**† <!-- SAF-17, M-45, M-46 -->
+- [ ] Ten anchors, or six, three a side, on firm, dry, level ground;* **only where buried lines are marked.** Each pull-tested along its strap, one at a time: two people, nobody near the line or under the house. No force is set yet: **nobody sleeps here until it is.**† <!-- SAF-17, M-45, M-46 -->
 - [ ] **Prop under the neck** (not chosen yet) every time someone sleeps there.* Set it from the side, legs locked, chocks tight, never go under. Not possible: nobody sleeps here. <!-- SAF-16, guides -->
 - [ ] Shore power: test the post, then plug in.† <!-- FM-P25, M-46 -->
 - [ ] Knob to Arrival. Fill the drinking tank through the open funnel. <!-- controls, SAF-11 -->

@@ -71,8 +71,16 @@ def hook():
     return r
 
 
+def axle():
+    """What is added to the empty rear axle, lb: each thing in its place, and everything counted in full on it; then what is left on each truck: [placed, placed and the fuel missing from the published weight, all on the axle]."""
+    a = P["axle"]; share = lambda x: 1 + (x - a["x"]) / a["wheelbase"]; T = P["truck_items"].values(); mid = lambda v: v["at"][0] + v["size"][0] / 2 if "at" in v else a["places"][v["place"]]
+    o = P["other_truck_load"]; people = o["two people"] * share(a["places"]["people"]); kit = o["hitch kit in the bed"]; ball = a["hitch"] * share(0)
+    placed = (ball + people + kit * share(a["places"]["hitch kit"]) + sum(v["kg"] * share(mid(v)) for v in T)) * LB; full = (ball + people + kit + sum(v["kg"] for v in T)) * LB; f = a["fuel"]; tank = {k: f["gallons"] * d * share(f["x"]) for k, d in f["lb_per_gallon"].items()}
+    return {"placed": placed, "full": full, "fuel": tank, "left": {n: [r - e - placed, r - e - placed - tank[k], r - e - full] for n, (r, e, k) in a["trucks"].items()}}
+
+
 def report():
-    T = P["truck_items"]; bs = boxes(); f = truck_faults(bs); s = sum(v["kg"] for v in T.values()); bed = sum(v["kg"] for v in T.values() if "place" not in v); cab = sum(v["kg"] for v in T.values() if v.get("place") == "cab"); h = house(); k = hook(); o = sum(P["other_truck_load"].values()); a = P["hook"]
+    T = P["truck_items"]; bs = boxes(); f = truck_faults(bs); s = sum(v["kg"] for v in T.values()); bed = sum(v["kg"] for v in T.values() if "place" not in v); cab = sum(v["kg"] for v in T.values() if v.get("place") == "cab"); h = house(); k = hook(); x = axle(); o = sum(P["other_truck_load"].values()); a = P["hook"]
     lines = ["Made by loading.py from plan.yaml. CALCULATED from ASSUMED and SOURCED sizes.", "", "TRUCK", f"faults in the plan: {f or 'none'}"]
     lines += [f"  {n}: {T[n]['kg']} kg, top {q[2][1]:.0f} of {limit(q):.0f} mm allowed, {limit(q) - q[2][1]:.0f} spare" for n, q in bs.items()]
     lines += [f"lowest limit anywhere in the bed: {limit([[-1317, 1175], [-849, 849]]):.0f} mm above its floor", f"in the bed {bed:.1f} kg, in the cab {cab:.1f} kg, covers, straps, roof {s - bed - cab:.1f} kg, together {s:.0f} kg = {s * LB:.0f} lb",
@@ -80,7 +88,8 @@ def report():
               f"to hold it by SAF-08, {P['bed_factor']} on yield at 3 g with one fixing open: {bed * 3 * 9.81 * P['bed_factor'] / 1000:.1f} kN upward",
               f"behind people: soft things only, {cab:.0f} kg; in a crash of {P['crash']} g one bag of 7 kg pulls {7 * P['crash'] * 9.81 / 1000:.1f} kN",
               f"on the rack over the cab: {sum(v['kg'] for v in T.values() if v.get('place') == 'roof'):.1f} kg with the rack",
-              f"spare wheel standing upright at the bed's front: nose within {P['neck']['clear']} mm from {upright()[0]:.0f} degrees of turn, touches from {upright()[1]:.0f}; full-lock circles of 55 and 60 ft hold {full_lock(55):.0f} and {full_lock(60):.0f} degrees", "", "HOUSE",
+              f"spare wheel standing upright at the bed's front: nose within {P['neck']['clear']} mm from {upright()[0]:.0f} degrees of turn, touches from {upright()[1]:.0f}; full-lock circles of 55 and 60 ft hold {full_lock(55):.0f} and {full_lock(60):.0f} degrees", "", "TRUCK'S REAR AXLE", f"added to the empty axle: {x['placed']:.0f} lb with each thing in its place, {x['full']:.0f} with the whole load counted on it; a full tank presses {x['fuel']['gas']:.0f} lb (gas) or {x['fuel']['diesel']:.0f} (diesel) on it",
+              *[f"{n}: left {a_:.0f} lb; {b:.0f} if the published empty weight leaves the fuel out; {c:.0f} with the whole load on the axle" for n, (a_, b, c) in x["left"].items()], "", "HOUSE",
               f"stays: {h['kg']} kg, of it within a metre of the rear wall {h['rear']} (was {h['rear_before']}, limit {P['house']['rear_limit']}), above 0.9 m {h['high']}, over the truck 0", f"middle of it {h['middle']:.0f} mm from the front wall, axles at {h['axle']}", f"its part of the hitch load {h['hitch']:+.0f} kg; the older plan of 270 kg {h['hitch_before']:+.0f}", f"garden water {P['house']['garden_water'][0]} kg on board, not in these sums, {P['house']['garden_water'][0] * (h['axle'] - P['house']['garden_water'][1]) / P['house']['axle']:+.0f} kg on the hitch", "", "LADDER ARM",
               f"worse side {k['one']:.0f} N, arm of {a['section'][0]} x {a['section'][1]} mm, aluminium {k['aluminium']['kg']:.1f} kg a pair, steel {k['steel']['kg']:.1f}",
               *[f"{w}: {k[c]:.0f} N/mm2, aluminium {k['aluminium'][c]:.1f} times to yield" for w, c in (("hanging free", "free"), ("hanging free in side wind", "free_wind"), (f"resting on the wall {a['stand_off']} mm lower", "rest"), ("the same in side wind, foot tied", "tied"), ("the same in side wind, foot not tied", "both"))],
