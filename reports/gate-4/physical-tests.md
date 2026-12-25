@@ -2,20 +2,20 @@
 
 2026-12-25. Brief 6.5. **Nothing here has been started, bought or booked, and nobody was contacted.** Costs are for testing only, not for the house, its parts or travel. They are rough: most are ASSUMED, and the SOURCED ones are list prices from the web, not offers. A separate reviewer found the first order of these tests too dangerous; it was changed, and not reviewed again.
 
-**Result: 42 tests in six stages.** Fourteen of the 18 bench tests can start now, before the plan is final, as soon as the owner agrees to spend money. The burn test PT-40 waits for the bed door and the bedding, and has no price yet, so **the total is too low.** PT-34 waits for the anchor design, PT-35 for the rear bar and PT-38 for the lamp, and PT-06 has to be repeated on the final plan. **The first purchase to make is the grow trial (PT-01):** it takes 9 weeks for its first stage and 18 for both, longer than any other bench test, and every food number rests on it. The plan advises stage 1 first, about 1,570 dollars.
+**Result: 44 tests in six stages.** Fourteen of the 20 bench tests can start now, before the plan is final, as soon as the owner agrees to spend money. The burn test PT-40 waits for the bed door and the bedding, and has no price yet; the sound test PT-44 has none either, so **the total is too low.** PT-43 and PT-44 wait until the exchanger is chosen. PT-34 waits for the anchor design, PT-35 for the rear bar and PT-38 for the lamp, and PT-06 has to be repeated on the final plan. **The first purchase to make is the grow trial (PT-01):** it takes 9 weeks for its first stage and 18 for both, longer than any other bench test, and every food number rests on it. The plan advises stage 1 first, about 1,570 dollars.
 
 **The table is short. Where a rule in `requirements/` says more, the rule counts in full.**
 
 <!-- table -->
 | Stage | Tests | Days of work | Longest single test | Cost, US dollars |
 | --- | --- | --- | --- | --- |
-| A. Bench and mock-up, before anything big is ordered | 18 | 93 | 18 weeks | 15,720 to 45,530 |
+| A. Bench and mock-up, before anything big is ordered | 20 | 125 | 18 weeks | 21,470 to 57,280 |
 | B. Bare trailer, before the house goes on it | 3 | 9 | 2 weeks | 8,100 to 25,000 |
 | C. Closed shell, before the interior goes in | 5 | 8 | 1 week | 1,950 to 7,000 |
 | D. Finished house, standing still, nobody sleeps in it | 11 | 76 | 5 weeks | 3,800 to 12,600 |
 | E. On the scale, the track and the road | 4 | 8 | 2 weeks | 7,100 to 22,800 |
 | F. Living in it, watched | 1 | 40 | 52 weeks | 300 to 1,500 |
-| **All** | **42** | **234** | | **36,970 to 114,430** |
+| **All** | **44** | **266** | | **42,720 to 126,180** |
 
 ### A. Bench and mock-up, before anything big is ordered
 
@@ -39,6 +39,8 @@
 | **PT-40** Burn test of the bed space: full-size box of 2.45 x 2.146 x 1.377 m with our wall lining, bed door, fan openings and the bedding we buy, and 0.6 m or more of the lower room. Fire on the bedding, once with the door shutting 10 s after the alarm, once open, better twice each | SAF-10, SYS-011 | Both windows stay usable for longer than the slowest person of PT-06 needs, counted from the alarm: 3 m of sight, under 60 °C and 1,400 ppm of carbon monoxide at 0.3, 0.6 and 0.8 m. A fire engineer judges it together with PT-06 and PT-30. Decides DEC-046 | The box, its fittings, smoke, heat and gas meters of the laboratory. Nobody inside | Fire laboratory, fire engineer | 2 days, 8 weeks | 0 to 0. NO PRICE FOUND, nobody asked; not in the totals |
 | **PT-41** Dirty tank frozen to -37 °C: a 20 L cell with our stub and valve, full, half and nearly empty | SAF-22 | No drop on the paper under it, no white weld, the valve still works | Freezer cell; dry ice only outdoors, lid never sealed, gloves | Workshop | 3 days, 3 weeks | 600 to 1,200. ASSUMED, reports/gate-2/water-tests.md, W9 |
 | **PT-42** Tank tray: a 300 mm strip of skin, foam and glue, wet and frozen to -20 °C 20 times, then bent cold and at 50 °C | SAF-06, SAF-08 | 0.14 MPa of shear or more, twice what 3 g gives under the drinking tank | Freezer, weights or a small press, three strips | Workshop | 3 days, 4 weeks | 100 to 400. ASSUMED, W16 of the same page |
+| **PT-43** Fresh-air exchanger in real frost, before it is built in: ducts, preheater, dampers, filters half loaded, in a cold room. Parts A to H of the fresh-air report. Nobody breathes its air | SAF-14, SYS-006 | With preheater at -10, -15 and -20 °C, 72 hours each: 15 L/s or more both ways, within 10%, no ice in the core. Frozen on purpose: the second fan and the damper take over within 60 seconds with 10 L/s or more and the alarm sounds. One fan dead, damper and alarms ten of ten. One miss in A or C to F fails it. Says nothing below -20 °C and does not replace PT-19 or PT-22 | Exchanger and heater (1,757, SOURCED), cold room with a humid room beside it, flow meters in four ducts | Heating technician or test laboratory | 30 days, 6 weeks | 5,750 to 11,750. Cold room and meters ASSUMED, reports/gate-2/quiet-air.md |
+| **PT-44** Sound of the fresh air at the bed: the real fan, one soft silencer and a piece of bed wall | SAF-14 | 28.3 dBA or less at the pillow, everything but the garden together. On paper the fresh air alone makes 27 to 29 | Fan of PT-43, silencer, wall piece, sound level meter | Owner or workshop | 2 days, 2 weeks | 0 to 0. NO PRICE FOUND, not in the totals; reports/gate-2/quiet-air.md |
 
 ### B. Bare trailer, before the house goes on it
 
@@ -127,7 +129,7 @@ Stages can overlap, so the days of work do not add up to a calendar. The four se
 
 Checked by drawing, model or inspection, with no physical test here: SAF-39, SYS-012, SYS-018.
 
-**Added on 2026-12-25:** PT-35 to PT-39, for rules that had no test of any kind. Their virtual halves are IT-41 to IT-44 of the [test plan](../../interfaces/test-plan.md). Later the same day PT-40 to PT-42 came in, and PT-06, PT-08 and PT-30 became stricter: **no fire simulation that could decide anything will be run for the bed** (owner's decision), so only a burn test can show how long people have, and the [water tests](../gate-2/water-tests.md) asked for more.
+**Added on 2026-12-25:** PT-35 to PT-39, for rules that had no test of any kind. Their virtual halves are IT-41 to IT-44 of the [test plan](../../interfaces/test-plan.md). Later the same day PT-40 to PT-42 came in, and PT-06, PT-08 and PT-30 became stricter: **no fire simulation that could decide anything will be run for the bed** (owner's decision), so only a burn test can show how long people have. PT-43 and PT-44 come from the [fresh-air study](../gate-2/quiet-air.md): how the air exchanger behaves in frost, and how loud it is at the bed. The [water tests](../gate-2/water-tests.md) asked for more.
 
 ## Safety while testing
 

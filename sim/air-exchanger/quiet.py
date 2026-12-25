@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Sound of the fresh-air exchanger at the pillow, stale air at slower speeds, and the spare fan's way out. CALCULATED; inputs are labelled below.
 Run: python3 sim/air-exchanger/quiet.py   (writes quiet.md beside it)"""
 import csv, importlib.util, math, pathlib

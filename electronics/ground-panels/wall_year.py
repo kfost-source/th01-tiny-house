@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Outside power a year with panels on the sun wall, turned, shaded, at real losses. SIMULATED with the electrical study's hourly run (no garden, all savings).
 Needs electronics/power/roof_only.py and no_garden.py of gate2/roof-only-power (f4a1bc2) and the unpacked weather.
 Run: python3 electronics/ground-panels/wall_year.py   (writes wall_year.csv beside it)"""
