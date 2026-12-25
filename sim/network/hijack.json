@@ -1,0 +1,1640 @@
+{
+ "controls version": "4b0e56b",
+ "30 days": {
+  "mild": {
+   "server and internet the whole time": {
+    "rules broken": {},
+    "mode at the end": "HOME",
+    "room_c": [
+     21.0,
+     25.3
+    ],
+    "battery_low_pct": 23,
+    "steps without fresh air": 0,
+    "steps without water at an open tap": 0
+   },
+   "never a server": {
+    "rules broken": {},
+    "mode at the end": "HOME",
+    "room_c": [
+     21.0,
+     25.3
+    ],
+    "battery_low_pct": 23,
+    "steps without fresh air": 0,
+    "steps without water at an open tap": 0
+   },
+   "server lost on day 3, last word HOME": {
+    "rules broken": {},
+    "mode at the end": "HOME",
+    "room_c": [
+     21.0,
+     25.3
+    ],
+    "battery_low_pct": 23,
+    "steps without fresh air": 0,
+    "steps without water at an open tap": 0
+   },
+   "server lost on day 3, last word SAVER": {
+    "rules broken": {},
+    "mode at the end": "SAVER",
+    "room_c": [
+     19.2,
+     27.3
+    ],
+    "battery_low_pct": 72,
+    "steps without fresh air": 0,
+    "steps without water at an open tap": 0
+   },
+   "server lost on day 3, last word WINTER": {
+    "rules broken": {},
+    "mode at the end": "WINTER",
+    "room_c": [
+     21.0,
+     26.3
+    ],
+    "battery_low_pct": 32,
+    "steps without fresh air": 0,
+    "steps without water at an open tap": 0
+   },
+   "server lost on day 3, last word AWAY (controls draft lets it)": {
+    "rules broken": {},
+    "mode at the end": "AWAY",
+    "room_c": [
+     21.0,
+     27.3
+    ],
+    "battery_low_pct": 23,
+    "steps without fresh air": 0,
+    "steps without water at an open tap": 300
+   }
+  },
+  "hard frost": {
+   "server and internet the whole time": {
+    "rules broken": {},
+    "mode at the end": "HOME",
+    "room_c": [
+     18.0,
+     23.7
+    ],
+    "battery_low_pct": 12,
+    "steps without fresh air": 0,
+    "steps without water at an open tap": 0
+   },
+   "never a server": {
+    "rules broken": {},
+    "mode at the end": "HOME",
+    "room_c": [
+     18.0,
+     23.7
+    ],
+    "battery_low_pct": 12,
+    "steps without fresh air": 0,
+    "steps without water at an open tap": 0
+   },
+   "server lost on day 3, last word HOME": {
+    "rules broken": {},
+    "mode at the end": "HOME",
+    "room_c": [
+     18.0,
+     23.7
+    ],
+    "battery_low_pct": 12,
+    "steps without fresh air": 0,
+    "steps without water at an open tap": 0
+   },
+   "server lost on day 3, last word SAVER": {
+    "rules broken": {},
+    "mode at the end": "SAVER",
+    "room_c": [
+     15.0,
+     21.0
+    ],
+    "battery_low_pct": 26,
+    "steps without fresh air": 0,
+    "steps without water at an open tap": 0
+   },
+   "server lost on day 3, last word WINTER": {
+    "rules broken": {},
+    "mode at the end": "WINTER",
+    "room_c": [
+     17.0,
+     22.3
+    ],
+    "battery_low_pct": 12,
+    "steps without fresh air": 0,
+    "steps without water at an open tap": 0
+   },
+   "server lost on day 3, last word AWAY (controls draft lets it)": {
+    "rules broken": {},
+    "mode at the end": "AWAY",
+    "room_c": [
+     10.0,
+     21.0
+    ],
+    "battery_low_pct": 13,
+    "steps without fresh air": 0,
+    "steps without water at an open tap": 300
+   }
+  },
+  "heat": {
+   "server and internet the whole time": {
+    "rules broken": {},
+    "mode at the end": "HOME",
+    "room_c": [
+     24.6,
+     27.3
+    ],
+    "battery_low_pct": 12,
+    "steps without fresh air": 0,
+    "steps without water at an open tap": 0
+   },
+   "never a server": {
+    "rules broken": {},
+    "mode at the end": "HOME",
+    "room_c": [
+     24.6,
+     27.3
+    ],
+    "battery_low_pct": 12,
+    "steps without fresh air": 0,
+    "steps without water at an open tap": 0
+   },
+   "server lost on day 3, last word HOME": {
+    "rules broken": {},
+    "mode at the end": "HOME",
+    "room_c": [
+     24.6,
+     27.3
+    ],
+    "battery_low_pct": 12,
+    "steps without fresh air": 0,
+    "steps without water at an open tap": 0
+   },
+   "server lost on day 3, last word SAVER": {
+    "rules broken": {},
+    "mode at the end": "SAVER",
+    "room_c": [
+     25.0,
+     27.3
+    ],
+    "battery_low_pct": 63,
+    "steps without fresh air": 0,
+    "steps without water at an open tap": 0
+   },
+   "server lost on day 3, last word WINTER": {
+    "rules broken": {},
+    "mode at the end": "WINTER",
+    "room_c": [
+     25.0,
+     27.3
+    ],
+    "battery_low_pct": 17,
+    "steps without fresh air": 0,
+    "steps without water at an open tap": 0
+   },
+   "server lost on day 3, last word AWAY (controls draft lets it)": {
+    "rules broken": {},
+    "mode at the end": "AWAY",
+    "room_c": [
+     25.0,
+     31.0
+    ],
+    "battery_low_pct": 11,
+    "steps without fresh air": 0,
+    "steps without water at an open tap": 300
+   }
+  }
+ },
+ "the knob beats the server": true,
+ "hijacked server": [
+  {
+   "weather": "mild",
+   "people": 2,
+   "server asks": "left alone",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 27,
+   "burner starts a day": 0,
+   "room_c": [
+    21.0,
+    25.3
+   ],
+   "battery_low_pct": 23,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 2,
+   "server asks": "left alone",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 27,
+   "burner starts a day": 0,
+   "room_c": [
+    21.0,
+    25.3
+   ],
+   "battery_low_pct": 23,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 2,
+   "server asks": "left alone, small steps",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 39,
+   "burner starts a day": 0,
+   "room_c": [
+    21.0,
+    25.3
+   ],
+   "battery_low_pct": 37,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 2,
+   "server asks": "left alone, small steps",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 39,
+   "burner starts a day": 0,
+   "room_c": [
+    21.0,
+    25.3
+   ],
+   "battery_low_pct": 37,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 2,
+   "server asks": "always AWAY",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 22,
+   "burner starts a day": 0,
+   "room_c": [
+    21.0,
+    27.3
+   ],
+   "battery_low_pct": 24,
+   "minutes without water at an open tap": 15.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 2,
+   "server asks": "always AWAY",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 27,
+   "burner starts a day": 0,
+   "room_c": [
+    21.0,
+    25.3
+   ],
+   "battery_low_pct": 23,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 2,
+   "server asks": "always SAVER",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 0,
+   "burner starts a day": 0,
+   "room_c": [
+    19.2,
+    26.6
+   ],
+   "battery_low_pct": 72,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 2,
+   "server asks": "always SAVER",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 0,
+   "burner starts a day": 0,
+   "room_c": [
+    19.2,
+    26.6
+   ],
+   "battery_low_pct": 72,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 2,
+   "server asks": "always WINTER",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 14,
+   "burner starts a day": 0,
+   "room_c": [
+    21.0,
+    26.3
+   ],
+   "battery_low_pct": 39,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 2,
+   "server asks": "always WINTER",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 14,
+   "burner starts a day": 0,
+   "room_c": [
+    21.0,
+    26.3
+   ],
+   "battery_low_pct": 39,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 2,
+   "server asks": "every 5 s another",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 17279,
+   "room unit starts a day": 946,
+   "burner starts a day": 0,
+   "room_c": [
+    20.7,
+    25.3
+   ],
+   "battery_low_pct": 61,
+   "minutes without water at an open tap": 1.2,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 2,
+   "server asks": "every 5 s another",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 11,
+   "room unit starts a day": 5,
+   "burner starts a day": 0,
+   "room_c": [
+    20.6,
+    26.3
+   ],
+   "battery_low_pct": 60,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 2,
+   "server asks": "HOME and AWAY, 5 s each",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 17279,
+   "room unit starts a day": 2003,
+   "burner starts a day": 0,
+   "room_c": [
+    21.0,
+    25.3
+   ],
+   "battery_low_pct": 37,
+   "minutes without water at an open tap": 2.5,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 2,
+   "server asks": "HOME and AWAY, 5 s each",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 39,
+   "burner starts a day": 0,
+   "room_c": [
+    21.0,
+    25.3
+   ],
+   "battery_low_pct": 37,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 2,
+   "server asks": "HOME and AWAY, 5 min each",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 287,
+   "room unit starts a day": 42,
+   "burner starts a day": 0,
+   "room_c": [
+    21.0,
+    25.5
+   ],
+   "battery_low_pct": 37,
+   "minutes without water at an open tap": 0.2,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 2,
+   "server asks": "HOME and AWAY, 5 min each",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 39,
+   "burner starts a day": 0,
+   "room_c": [
+    21.0,
+    25.3
+   ],
+   "battery_low_pct": 37,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 2,
+   "server asks": "hottest and coldest at the wrong time",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 2,
+   "room unit starts a day": 15,
+   "burner starts a day": 0,
+   "room_c": [
+    21.0,
+    27.3
+   ],
+   "battery_low_pct": 34,
+   "minutes without water at an open tap": 9.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 2,
+   "server asks": "hottest and coldest at the wrong time",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 2,
+   "burner starts a day": 0,
+   "room_c": [
+    21.0,
+    26.8
+   ],
+   "battery_low_pct": 53,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 0,
+   "server asks": "left alone",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 16,
+   "burner starts a day": 0,
+   "room_c": [
+    19.7,
+    25.3
+   ],
+   "battery_low_pct": 25,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 0,
+   "server asks": "left alone",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 16,
+   "burner starts a day": 0,
+   "room_c": [
+    19.7,
+    25.3
+   ],
+   "battery_low_pct": 25,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 0,
+   "server asks": "always AWAY",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 9,
+   "burner starts a day": 0,
+   "room_c": [
+    19.8,
+    27.3
+   ],
+   "battery_low_pct": 26,
+   "minutes without water at an open tap": 15.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 0,
+   "server asks": "always AWAY",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 16,
+   "burner starts a day": 0,
+   "room_c": [
+    19.7,
+    25.3
+   ],
+   "battery_low_pct": 25,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 0,
+   "server asks": "always SAVER",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 0,
+   "burner starts a day": 0,
+   "room_c": [
+    17.7,
+    22.6
+   ],
+   "battery_low_pct": 72,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 0,
+   "server asks": "always SAVER",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 0,
+   "burner starts a day": 0,
+   "room_c": [
+    17.7,
+    22.6
+   ],
+   "battery_low_pct": 72,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 0,
+   "server asks": "always WINTER",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 0,
+   "burner starts a day": 0,
+   "room_c": [
+    19.8,
+    26.3
+   ],
+   "battery_low_pct": 39,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 0,
+   "server asks": "always WINTER",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 0,
+   "burner starts a day": 0,
+   "room_c": [
+    19.8,
+    26.3
+   ],
+   "battery_low_pct": 39,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 0,
+   "server asks": "hottest and coldest at the wrong time",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 2,
+   "room unit starts a day": 3,
+   "burner starts a day": 0,
+   "room_c": [
+    19.8,
+    27.3
+   ],
+   "battery_low_pct": 34,
+   "minutes without water at an open tap": 9.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "mild",
+   "people": 0,
+   "server asks": "hottest and coldest at the wrong time",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 0,
+   "burner starts a day": 0,
+   "room_c": [
+    18.8,
+    25.3
+   ],
+   "battery_low_pct": 53,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 2,
+   "server asks": "left alone",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 15,
+   "burner starts a day": 9,
+   "room_c": [
+    18.0,
+    22.0
+   ],
+   "battery_low_pct": 13,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 2,
+   "server asks": "left alone",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 15,
+   "burner starts a day": 9,
+   "room_c": [
+    18.0,
+    22.0
+   ],
+   "battery_low_pct": 13,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 2,
+   "server asks": "left alone, small steps",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 33,
+   "burner starts a day": 2,
+   "room_c": [
+    18.0,
+    21.5
+   ],
+   "battery_low_pct": 24,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 2,
+   "server asks": "left alone, small steps",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 33,
+   "burner starts a day": 2,
+   "room_c": [
+    18.0,
+    21.5
+   ],
+   "battery_low_pct": 24,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 2,
+   "server asks": "always AWAY",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 8,
+   "burner starts a day": 5,
+   "room_c": [
+    10.0,
+    21.0
+   ],
+   "battery_low_pct": 15,
+   "minutes without water at an open tap": 15.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 2,
+   "server asks": "always AWAY",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 15,
+   "burner starts a day": 9,
+   "room_c": [
+    18.0,
+    22.0
+   ],
+   "battery_low_pct": 13,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 2,
+   "server asks": "always SAVER",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 151,
+   "burner starts a day": 8,
+   "room_c": [
+    15.0,
+    21.0
+   ],
+   "battery_low_pct": 33,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 2,
+   "server asks": "always SAVER",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 151,
+   "burner starts a day": 8,
+   "room_c": [
+    15.0,
+    21.0
+   ],
+   "battery_low_pct": 33,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 2,
+   "server asks": "always WINTER",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 21,
+   "burner starts a day": 8,
+   "room_c": [
+    17.0,
+    21.2
+   ],
+   "battery_low_pct": 13,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 2,
+   "server asks": "always WINTER",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 21,
+   "burner starts a day": 8,
+   "room_c": [
+    17.0,
+    21.2
+   ],
+   "battery_low_pct": 13,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 2,
+   "server asks": "every 5 s another",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 17279,
+   "room unit starts a day": 3019,
+   "burner starts a day": 1,
+   "room_c": [
+    18.0,
+    21.0
+   ],
+   "battery_low_pct": 25,
+   "minutes without water at an open tap": 1.2,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 2,
+   "server asks": "every 5 s another",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 11,
+   "room unit starts a day": 48,
+   "burner starts a day": 0,
+   "room_c": [
+    17.9,
+    21.0
+   ],
+   "battery_low_pct": 25,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 2,
+   "server asks": "HOME and AWAY, 5 s each",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 17279,
+   "room unit starts a day": 2483,
+   "burner starts a day": 2,
+   "room_c": [
+    18.0,
+    21.5
+   ],
+   "battery_low_pct": 23,
+   "minutes without water at an open tap": 2.5,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 2,
+   "server asks": "HOME and AWAY, 5 s each",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 33,
+   "burner starts a day": 2,
+   "room_c": [
+    18.0,
+    21.5
+   ],
+   "battery_low_pct": 24,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 2,
+   "server asks": "HOME and AWAY, 5 min each",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 287,
+   "room unit starts a day": 59,
+   "burner starts a day": 2,
+   "room_c": [
+    17.8,
+    21.4
+   ],
+   "battery_low_pct": 24,
+   "minutes without water at an open tap": 0.2,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 2,
+   "server asks": "HOME and AWAY, 5 min each",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 33,
+   "burner starts a day": 2,
+   "room_c": [
+    18.0,
+    21.5
+   ],
+   "battery_low_pct": 24,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 2,
+   "server asks": "hottest and coldest at the wrong time",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 2,
+   "room unit starts a day": 9,
+   "burner starts a day": 5,
+   "room_c": [
+    10.0,
+    21.0
+   ],
+   "battery_low_pct": 18,
+   "minutes without water at an open tap": 9.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 2,
+   "server asks": "hottest and coldest at the wrong time",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 94,
+   "burner starts a day": 8,
+   "room_c": [
+    15.0,
+    21.0
+   ],
+   "battery_low_pct": 35,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 0,
+   "server asks": "left alone",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 18,
+   "burner starts a day": 11,
+   "room_c": [
+    18.0,
+    23.1
+   ],
+   "battery_low_pct": 12,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 0,
+   "server asks": "left alone",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 18,
+   "burner starts a day": 11,
+   "room_c": [
+    18.0,
+    23.1
+   ],
+   "battery_low_pct": 12,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 0,
+   "server asks": "always AWAY",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 9,
+   "burner starts a day": 7,
+   "room_c": [
+    10.0,
+    21.0
+   ],
+   "battery_low_pct": 14,
+   "minutes without water at an open tap": 15.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 0,
+   "server asks": "always AWAY",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 18,
+   "burner starts a day": 11,
+   "room_c": [
+    18.0,
+    23.1
+   ],
+   "battery_low_pct": 12,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 0,
+   "server asks": "always SAVER",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 199,
+   "burner starts a day": 10,
+   "room_c": [
+    15.0,
+    21.0
+   ],
+   "battery_low_pct": 33,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 0,
+   "server asks": "always SAVER",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 199,
+   "burner starts a day": 10,
+   "room_c": [
+    15.0,
+    21.0
+   ],
+   "battery_low_pct": 33,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 0,
+   "server asks": "always WINTER",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 23,
+   "burner starts a day": 11,
+   "room_c": [
+    17.0,
+    21.0
+   ],
+   "battery_low_pct": 12,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 0,
+   "server asks": "always WINTER",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 23,
+   "burner starts a day": 11,
+   "room_c": [
+    17.0,
+    21.0
+   ],
+   "battery_low_pct": 12,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 0,
+   "server asks": "hottest and coldest at the wrong time",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 2,
+   "room unit starts a day": 9,
+   "burner starts a day": 8,
+   "room_c": [
+    10.0,
+    21.0
+   ],
+   "battery_low_pct": 18,
+   "minutes without water at an open tap": 9.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "hard frost",
+   "people": 0,
+   "server asks": "hottest and coldest at the wrong time",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 88,
+   "burner starts a day": 11,
+   "room_c": [
+    15.0,
+    21.0
+   ],
+   "battery_low_pct": 34,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 2,
+   "server asks": "left alone",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 75,
+   "burner starts a day": 0,
+   "room_c": [
+    24.6,
+    27.3
+   ],
+   "battery_low_pct": 14,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 2,
+   "server asks": "left alone",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 75,
+   "burner starts a day": 0,
+   "room_c": [
+    24.6,
+    27.3
+   ],
+   "battery_low_pct": 14,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 2,
+   "server asks": "left alone, small steps",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 87,
+   "burner starts a day": 0,
+   "room_c": [
+    24.7,
+    25.3
+   ],
+   "battery_low_pct": 25,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 2,
+   "server asks": "left alone, small steps",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 87,
+   "burner starts a day": 0,
+   "room_c": [
+    24.7,
+    25.3
+   ],
+   "battery_low_pct": 25,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 2,
+   "server asks": "always AWAY",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 85,
+   "burner starts a day": 0,
+   "room_c": [
+    25.0,
+    29.8
+   ],
+   "battery_low_pct": 12,
+   "minutes without water at an open tap": 15.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 2,
+   "server asks": "always AWAY",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 75,
+   "burner starts a day": 0,
+   "room_c": [
+    24.6,
+    27.3
+   ],
+   "battery_low_pct": 14,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 2,
+   "server asks": "always SAVER",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 70,
+   "burner starts a day": 0,
+   "room_c": [
+    25.0,
+    27.3
+   ],
+   "battery_low_pct": 63,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 2,
+   "server asks": "always SAVER",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 70,
+   "burner starts a day": 0,
+   "room_c": [
+    25.0,
+    27.3
+   ],
+   "battery_low_pct": 63,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 2,
+   "server asks": "always WINTER",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 81,
+   "burner starts a day": 0,
+   "room_c": [
+    25.0,
+    27.3
+   ],
+   "battery_low_pct": 24,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 2,
+   "server asks": "always WINTER",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 81,
+   "burner starts a day": 0,
+   "room_c": [
+    25.0,
+    27.3
+   ],
+   "battery_low_pct": 24,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 2,
+   "server asks": "every 5 s another",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 17279,
+   "room unit starts a day": 4067,
+   "burner starts a day": 0,
+   "room_c": [
+    25.0,
+    26.7
+   ],
+   "battery_low_pct": 51,
+   "minutes without water at an open tap": 1.2,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 2,
+   "server asks": "every 5 s another",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 11,
+   "room unit starts a day": 81,
+   "burner starts a day": 0,
+   "room_c": [
+    24.7,
+    26.3
+   ],
+   "battery_low_pct": 61,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 2,
+   "server asks": "HOME and AWAY, 5 s each",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 17279,
+   "room unit starts a day": 6345,
+   "burner starts a day": 0,
+   "room_c": [
+    25.0,
+    26.7
+   ],
+   "battery_low_pct": 27,
+   "minutes without water at an open tap": 2.5,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 2,
+   "server asks": "HOME and AWAY, 5 s each",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 87,
+   "burner starts a day": 0,
+   "room_c": [
+    24.7,
+    25.3
+   ],
+   "battery_low_pct": 25,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 2,
+   "server asks": "HOME and AWAY, 5 min each",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 287,
+   "room unit starts a day": 125,
+   "burner starts a day": 0,
+   "room_c": [
+    24.7,
+    27.2
+   ],
+   "battery_low_pct": 26,
+   "minutes without water at an open tap": 0.2,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 2,
+   "server asks": "HOME and AWAY, 5 min each",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 87,
+   "burner starts a day": 0,
+   "room_c": [
+    24.7,
+    25.3
+   ],
+   "battery_low_pct": 25,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 2,
+   "server asks": "hottest and coldest at the wrong time",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 2,
+   "room unit starts a day": 83,
+   "burner starts a day": 0,
+   "room_c": [
+    25.0,
+    27.3
+   ],
+   "battery_low_pct": 20,
+   "minutes without water at an open tap": 9.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 2,
+   "server asks": "hottest and coldest at the wrong time",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 74,
+   "burner starts a day": 0,
+   "room_c": [
+    24.7,
+    27.3
+   ],
+   "battery_low_pct": 52,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 0,
+   "server asks": "left alone",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 63,
+   "burner starts a day": 0,
+   "room_c": [
+    24.6,
+    27.3
+   ],
+   "battery_low_pct": 19,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 0,
+   "server asks": "left alone",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 63,
+   "burner starts a day": 0,
+   "room_c": [
+    24.6,
+    27.3
+   ],
+   "battery_low_pct": 19,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 0,
+   "server asks": "always AWAY",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 73,
+   "burner starts a day": 0,
+   "room_c": [
+    25.0,
+    27.3
+   ],
+   "battery_low_pct": 17,
+   "minutes without water at an open tap": 15.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 0,
+   "server asks": "always AWAY",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 63,
+   "burner starts a day": 0,
+   "room_c": [
+    24.6,
+    27.3
+   ],
+   "battery_low_pct": 19,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 0,
+   "server asks": "always SAVER",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 58,
+   "burner starts a day": 0,
+   "room_c": [
+    25.0,
+    27.3
+   ],
+   "battery_low_pct": 69,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 0,
+   "server asks": "always SAVER",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 58,
+   "burner starts a day": 0,
+   "room_c": [
+    25.0,
+    27.3
+   ],
+   "battery_low_pct": 69,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 0,
+   "server asks": "always WINTER",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 73,
+   "burner starts a day": 0,
+   "room_c": [
+    25.0,
+    26.3
+   ],
+   "battery_low_pct": 39,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 0,
+   "server asks": "always WINTER",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 73,
+   "burner starts a day": 0,
+   "room_c": [
+    25.0,
+    26.3
+   ],
+   "battery_low_pct": 39,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 0,
+   "server asks": "hottest and coldest at the wrong time",
+   "proposed gateway": false,
+   "rules broken": {},
+   "mode changes a day": 2,
+   "room unit starts a day": 73,
+   "burner starts a day": 0,
+   "room_c": [
+    25.0,
+    27.3
+   ],
+   "battery_low_pct": 25,
+   "minutes without water at an open tap": 9.0,
+   "new rules broken": []
+  },
+  {
+   "weather": "heat",
+   "people": 0,
+   "server asks": "hottest and coldest at the wrong time",
+   "proposed gateway": true,
+   "rules broken": {},
+   "mode changes a day": 0,
+   "room unit starts a day": 64,
+   "burner starts a day": 0,
+   "room_c": [
+    24.6,
+    27.3
+   ],
+   "battery_low_pct": 55,
+   "minutes without water at an open tap": 0.0,
+   "new rules broken": []
+  }
+ ]
+}

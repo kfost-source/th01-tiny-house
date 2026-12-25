@@ -44,6 +44,16 @@
 - **Next:** cut weight, interior layout, sway study, 3D frame model of the neck, then CAD. `params/th01.yaml` revision 10 holds the gooseneck's weights and outer places, at concept level. The places inside still wait for DEC-022. The studies below describe the 10,000 lb bumper-pull; its numbers are frozen in `reports/gate-1/params-bumper-pull.yaml`, which `load_bumper_pull()` reads.
 - **Files:** `reports/gate-1/gooseneck.md`, `decisions/DEC-020.md`, `sim/gooseneck/`, `tests/test_gooseneck.py`.
 
+## Network, security and updates (Gate 3 work, 2026-12-25)
+
+- **Result (DEC-033):** six small networks with everything shut except four openings. The six controllers have no address and no radio; one serial gateway passes a few words in. Messages go one way. Looking in from far away is off by default and ends at a page that can only show. Updates by cable, signed, one controller at a time, with a way back by itself.
+- **Proven in simulation (VT-18):** no opening beyond the plan from guests, things, both outside lines, IPv4 and IPv6; 30 days without internet and server with no safety rule broken, as long as the server's last word was not Away; power cut after every write of an update still leaves a working program.
+- **Found:** a hijacked server could ask the controls draft for Away around sleeping people: 10 °C in frost, no water. The server should lose that word, and the gateway needs a limit. The router's 4 to 12 W are missing in the load list. The first candidate controller can hold only one signing key.
+- **Unproven:** a real router, the server's own software, Bluetooth and Wi-Fi of bought machines, Tailscale and the messages. No security specialist has looked.
+- **Next:** controls take over the list in the report; the requirements thread takes HZ-70 and SAF-47; choose the router, then repeat the scan on it.
+- **Files:** `reports/gate-3/network-security.md`, `software/network/`, `software/update/`, `safety/threat-model.md`, `sim/network/`, `tests/test_network.py`, `tests/test_update.py`.
+- **Review:** a separate reviewer found four serious mistakes, all fixed and tested again; the fixes themselves had no second review.
+
 ## More food for more weight (2026-12-24)
 
 - **Plan (DEC-021):** better lamps, half a square metre of root trays turned into leaf trays, a second batch of mushrooms and a sixth roof panel. 475 to **620 g/day** for a net 14 kg, or 552 with four moves a year (518 if mushrooms need six weeks to restart). Fallback with four roof panels: 571, or 503.
