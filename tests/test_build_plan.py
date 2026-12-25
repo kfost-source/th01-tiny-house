@@ -115,5 +115,5 @@ def test_front_legs_stand_before_the_raised_floor():
     assert "never catches a fall" in " ".join(plan.STEPS["S6"]["do"]) and "harness on the anchor" not in " ".join(plan.STEPS["E4"]["do"])
 
 def test_gas_and_sun_come_last():
-    N = plan.STEPS; assert {"K2", "G5"} <= set(N["C5"]["needs"]) and "R4" in N["E10"]["needs"] and N["E7"]["needs"] == ["E10"]
+    N = plan.STEPS; assert {"K2", "G5"} <= set(N["C5"]["needs"]) and "R9" in N["E10"]["needs"] and N["E7"]["needs"] == ["E10"]
     assert N["W1"]["check"]["kind"] == "hold" and "frontlegs" in N["S11"]["parts"] and "60 upright slots" in " ".join(N["C2"]["do"])
