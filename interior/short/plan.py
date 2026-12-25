@@ -199,6 +199,13 @@ for n_, y0_ in (("room", 80), ("garden", 1480)): put(f"gas fans, {n_} unit", [46
 put("dryer", [1225, 1550, 20, 520, 10, 610], kind="climate", inside="cleaning, mushrooms", kg={"climate": 24}); b["climate units"]["kg"] = {"climate": b["climate units"]["kg"]["climate"] - 24}      # size ASSUMED. Its weight was in the units' line. Dries the rooms through a louvred door, second duct from the garden through the garden's entrance end
 put("garden fan with gas-tight flap", [1500, 1560, 630, 790, 2240, 2400], kind="climate", kg={"climate": 1.5}); C["over_budget"]["climate"] += 5.5      # 30 L/s, opening about 150 cm2 through the garden's entrance end
 put("outdoor unit, rear, upper", [4823, 5193, 1560, 2280, 645, 1140]); put("drip tray, upper unit", [4823, 5193, 1560, 2280, 600, 630]); c["holes"]["bed air intake"] = ["far", 120, 340, 2350, 2400]
+# last places from plumbing (gate2/quick-drain add90c2a, plumbing-plan-5.md), wiring (gate3/wiring-plans d760282) and shell (hood opening holds where it was run)
+put("water treatment", [4390, 4653, 5, 220, 0, 1000]); put("pots pull-out", [2216, 2616, 1590, 2045, 240, 975]); put("drinking water", [2170, 3115, 45, 775, 175, 515], liters=170); put("can for rejected batches", [3640, 4165, 310, 640, 10, 130])
+put("treated greywater", [3775, 4435, 465, 1723, -298, -148], liters=63); H_.pop("drain into the rear tank"); H_["pump, suction, cold, hot"] = ["floor", 4530, 4590, 80, 140]; H_["hood air flap"] = ["far", 360, 860, 2075, 2295]
+put("frost pipe under the floor, out", [4535, 4585, -125, 140, -280, -200], kind="water", outside="rear", kg={"water_system": .4}); put("frost pipe under the floor, forward", [4150, 4535, -125, -75, -280, -200], kind="water", outside="rear", kg={"water_system": .5}); C["over_budget"]["water_system"] = C["over_budget"].get("water_system", 0) + .9
+put("shut-off valve of the machine", [4220, 4380, 0, 60, 820, 880], kind="water", soft=True, kg={"water_system": .3}); C["over_budget"]["water_system"] += .3
+put("alarm box 1", [1370, 1670, 2016, 2146, 2100, 2400], kind="power", soft=True, kg={"automation": 3}); C["over_budget"]["automation"] += 3      # weight ASSUMED
+put("strap ring 1", [2425, 2485, 1090, 1150, 0, 15]); put("fire blanket", [3250, 3330, 1506, 1536, 1345, 1595])      # flat on the power bay's front, glued bracket, no screw through it
 C["concepts"][A] = c
 
 

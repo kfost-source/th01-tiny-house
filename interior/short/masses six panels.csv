@@ -2,7 +2,7 @@ budget_line,item,kg,room_x_mm,y_mm,above_road_mm,length_mm
 power_wiring,low power box,10,600,38,542,1000
 interior,low power box,4,600,38,542,1000
 trailer_extras,chemical box,17,370,2108,542,540
-water_system,treated greywater,12,4105,1112,622,660
+water_system,treated greywater,12,4105,1094,622,660
 water_system,waste tank,14,440,1073,577,640
 bathroom,shower,34,430,423,1870,860
 interior,linen cabinet,9,1025,250,1070,300
@@ -16,7 +16,7 @@ water_system,catch tank,4,250,1895,1370,480
 interior,"cleaning, mushrooms",14,1388,424,1840,345
 water_system,garden tanks,25,1790,380,1090,360
 water_system,drinking water,19,2642,410,1190,945
-water_system,water treatment,48,2416,1818,1348,400
+water_system,water treatment,48,4522,112,1345,263
 garden_doser,"root trays, vines above",90,2365,420,2322,1530
 garden_doser,stacked shelves,9,3704,300,2620,997
 interior,kitchen,22,4456,1866,1295,420
@@ -44,10 +44,10 @@ interior,food drawers,6,2416,1796,2005,400
 interior,extinguisher,1,2035,2090,1770,90
 interior,rear steps,12,2865,1190,900,750
 climate,air exchanger,14.5,850,552,3116,571
-interior,pots pull-out,6,2416,1818,1718,400
+interior,pots pull-out,6,2416,1818,1452,400
 interior,"worktop, one piece",13,3724,1831,1711,715
 interior,fire wall beside the fridge,4,3874,1866,1261,20
-interior,fire blanket,1,3290,1521,1970,80
+interior,fire blanket,1,3290,1521,2315,80
 garden_doser,"side wall 1, removable end",1,3188,710,1470,30
 interior,eye and skin rinse,5,2950,400,2745,320
 interior,seat 1,0.1,1430,1080,1070,360
@@ -75,13 +75,13 @@ automation,control cabinet,35,1388,300,3062,345
 garden_doser,"garden top, front",6.4,2366,825,3040,1608
 garden_doser,"garden top, entrance end",0.4,1568,402,3060,12
 garden_doser,"garden rear end, above the side wall",1.2,3162,402,2690,15
-garden_doser,can for rejected batches,2,3928,475,915,475
+garden_doser,can for rejected batches,2,3902,475,915,525
 interior,bed door post,1,-15,2126,2640,30
 interior,bed door strip with fan slot,1,-15,1872,3210,30
 interior,"cushions, lamps, shelf, tray at the bed",4,-2350,825,2344,140
 interior,"stair rail, room for it",2,750,1660,2372,500
 interior,padded edge over the stairs,1,10,1872,3155,20
-interior,strap ring 1,0.5,2455,880,852,60
+interior,strap ring 1,0.5,2455,1120,852,60
 interior,strap ring 2,0.5,2455,1500,852,60
 interior,strap ring 3,0.5,4510,880,852,60
 interior,strap ring 4,0.5,4510,1500,852,60
@@ -111,6 +111,10 @@ climate,"gas fans, room unit",2,4646,380,2740,60
 climate,"gas fans, garden unit",2,4646,1780,2740,60
 climate,dryer,24,1388,270,1155,325
 climate,garden fan with gas-tight flap,1.5,1530,710,3165,60
+water_system,"frost pipe under the floor, out",0.4,4560,8,605,50
+water_system,"frost pipe under the floor, forward",0.5,4342,-100,605,385
+water_system,shut-off valve of the machine,0.3,4300,30,1695,160
+automation,alarm box 1,3,1520,2081,3095,300
 solar,ground panels,110,2365,1163,1445,2050
 power_wiring,wiring,63,2038,1073,2745,4676
 climate,ducts,17.5,2038,1073,2745,4676
@@ -153,7 +157,7 @@ small_items,Wet root media left in the trays,35.0,2365,420,2322,1530
 small_items,Living plants,15.0,2365,420,2322,1530
 small_items,Water left in channels and pipes,8.0,3704,300,2620,997
 small_items,Garden front and end panes with sliders,30.0,2365,420,2322,1530
-small_items,Heated covers for the two tanks under the floor,12.0,4105,1112,622,660
+small_items,Heated covers for the two tanks under the floor,12.0,4105,1094,622,660
 small_items,Dosing machine base and road mounts,20.0,3704,355,1560,997
 small_items,Side walls of the dosing machine bay,12.0,3704,355,1560,997
 small_items,Dosing machine parts chosen in December,5.0,3704,355,1560,997
