@@ -1,0 +1,35 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Garden plumbing between dosing machine, garden tanks, trays, sun wall and high shelf. Plan axes, mm: x from the inside of the lower front wall to the rear, y from the sun side, z from the lower floor.
+# SOURCED from the garden's pages (gate3/garden-safe-food 83bc23e4, reports/gate-3/outlet-hoses.md and dosing-rejects.md): three separate loops, valve and meter on each feed, returns 32 mm inside with at least 15% fall, one for each end of the shelf, joined only at the tank, overflows, can, outlets 2, 3 and 5 for the crops, straight stubs through side wall 1. Everything else here is ASSUMED, chosen to fit floor plan 5.
+# Not sized for flow by a test, nothing built. No clamps, plugs, cables, floats or probes are drawn.
+wall: 5                                    # of the tanks
+tanks:                                     # outside, low and high corner without the lid; litres: water up to the overflow's edge with the pumps stopped; flight: litres that a pulse of the pump keeps in pipes and trays and that come back when it stops (garden/moving_day.py), steady: the same in a long run
+  sun:  {n: 3501, name: "Tank of the sun wall loop", box: [1612, 8, 8, 1782, 748, 440], litres: 42.5, flight: 1.5, steady: 1.5}
+  leaf: {n: 3502, name: "Tank of the leaf loop", box: [1796, 8, 8, 1966, 748, 440], litres: 42.5, flight: 4, steady: 8}
+  root: {n: 3503, name: "Tank of the root tray loop, narrow", box: [1978, 258, 16, 2150, 755, 476], litres: 33, flight: 1.5, steady: 1.5}      # stands on 8 mm stop strips; 36 L would leave no air under the lid
+lid: 4
+pump: {size: [70, 60, 60], kg: 0.6, watts: {sun: 10, leaf: 18, root: 10}}       # in the water, sealed, low voltage: no switch or plug below the gas slot
+valve: {size: [46, 40, 80], kg: 0.45}      # shut without power
+meter: {size: [44, 36, 36], kg: 0.10}
+tubes: {feed: [12.7, 9.5], supply: [22, 18], small: [16, 12], return: [36, 32], outlet: [28, 25], overflow: [20, 16]}      # outside, inside
+channel:                                   # all lines run between the sun wall (y 0) and drinking tank (y 45) and machine (y 50), one above the other
+  y: 22
+  y_return: 25
+  x: 3161                                  # heights below hold here; from here toward the tanks everything falls by "fall"
+  fall: 0.15
+  z: {far: 367, near: 408, supply: 442, feed root: 463, feed leaf: 484.5, feed sun: 506}      # the far line lies lowest, because it passes below the place where the near one comes down
+bend: 63.5                                 # SOURCED by the garden: least bend of the machine's 12.7 mm tube without a fitting
+feeds:                                     # machine outlet and y of its end; y of the valve. The one that goes farthest from the sun wall lies lowest
+  root: {outlet: 2, y: 457.3, valve_y: 195}
+  leaf: {outlet: 3, y: 352.3, valve_y: 135}
+  sun:  {outlet: 5, y: 142.3, valve_y: 75}
+outlet: {x: 3244.6, z: 547.0, upper_z: 667.0, drain_y: 247.3, leg_x: 3224.6}      # from models/dosing_machine.py at the plan's block [3206, 4203, 50, 660, 175, 1255]; checked when built. leg_x: plug-in elbow of the drain, 20 mm from the outlet's face, ASSUMED by the garden
+elbow: 24                                  # length and width of a push-on elbow, drawn as a round block
+plugs: {length: 20, at: [[562.3, 547], [247.3, 547], [562.3, 667], [457.3, 667], [352.3, 667]]}
+drain: {under: [435, 242], edge: [3750, 680, 197], face_z: 115, valve_at: 0.6, coupling: [641, 700, 16]}      # SOURCED: y and z below the machine, x and y before the can, height of the way into its face. edge z, share of the way at which the valve stands, coupling (y from, to, radius) ASSUMED
+platform: {top: 175, y1: 660}              # SOURCED, not drawn here
+tray_drain: {x: 3939, y: 641, z: 390, funnel_y: 689}      # machine's own leak tray, worked by hand. The funnel stands before the can, because the platform covers its lid; ASSUMED
+trays: {leaf: [1668, 2118], root: [2121, 3104], y: [0, 780], floor: 543, front_strip: 1648, corner_x: [1692, 2094], corner_y: [41, 745], into: 1850, into_y: [41, 725]}      # places of the rack on gate2/house-draft b8649a1c, but its first tray 40 mm shorter at the front, so that the gutter's drain and three small tubes find room (agreed by the garden, ad67d555). corner: the leaf tray's four outlets; into: where they enter the tank
+shelf: {near: 3276, far: 4132, front: 555, back: 60, outlets_z: 1654, supply_x: 3244, over: [1290, 3188, 46], middle: 3704, water_z: 1760}      # pan at z 1,655. over: above side wall 1 the supply steps to this x and y, because pan and uprights fill the place behind the machine
+rings: {sun: [1700], leaf: [1900], root: [2020, 2062], y: 775, r: 14, strap: [25, 3]}      # floor rings SOURCED (garden/floor_points.py); straight straps over the lids and their width ASSUMED, not drawn, kept free
+can: {box: [3640, 310, 10, 4165, 640, 130], wall: 3, mouth: 45, at: [3900, 480]}      # box SOURCED; mouth: radius, for washing and soda, under a screw lid, ASSUMED
