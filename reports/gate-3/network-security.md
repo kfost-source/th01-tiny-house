@@ -18,7 +18,7 @@ Design: [network](../../software/network/README.md), [updates and recovery](../.
 
 ## 1. Who reaches whom (VT-18)
 
-`sim/network/lab.py` builds the house network in one Linux computer: 10 machines, both outside lines, a real tunnel, the real Linux firewall and the real message broker. Pass limit, set before the run: what is reached is exactly what the plan allows; one extra opening is a fail. SIMULATED.
+`sim/network/lab.py` builds the house network in one Linux computer: 11 machines, both outside lines, a real tunnel, the real Linux firewall and the real message broker. Pass limit, set before the run: what is reached is exactly what the plan allows; one extra opening is a fail. SIMULATED.
 
 | | IPv4 only, on the computer itself | IPv4 and IPv6, in an emulated computer |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ Design: [network](../../software/network/README.md), [updates and recovery](../.
 
 The scan of all ports found 8883 from the camera and 8080 from the tunnel, nothing else, and every open port of an unprotected neighbor, as a control. A visitor who borrows a phone's address: 0 of 50 packets arrived, while the same packets from the real phone did.
 
-- **Hand check:** the plan has four openings between networks, so a scan of all ports into the server may find 443 from home, 8080 from the tunnel, and 8883 from things. It found just these.
+- **Hand check:** the plan has four openings between networks, so a scan of the server may find 443 from home, 8080 from the tunnel, and 8883 from things. It found 8080 and 8883 and nothing more; 443 from home was tried port by port, on 14 TCP and 9 UDP ports, not with the full scan.
 - **Can the test see a hole?** Ten were planted one at a time, among them a forgotten IPv6 rule, a phone network let into the house, and visitors who see each other. All ten were noticed, each at the expected place. One of them, a rules file that lets everything by, never got as far as the scan: the start script refused it.
 - **One lock at a time:** with the router wide open, strangers still get nothing from the server. With the server's lock missing, the router alone holds the plan.
 - **Damaged rules file, or the firewall program itself broken:** nothing passes and the router answers nobody, except at its service socket, which is needed for the repair. In the second case that socket has no filter at all.
