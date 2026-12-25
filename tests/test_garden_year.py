@@ -58,7 +58,7 @@ def test_menu_uses_what_the_garden_gives(mode, full):
 
 
 def test_nutrients_by_hand():
-    n = pd.read_csv(Y / "nutrients.csv").set_index("loop"); assert n.N_mg_l["leaves"] == pytest.approx(1.5 / .348 * 2.44 * 14.007, abs=.1)          # EC 1.5 needs 4.31 mL of each stock in a litre
+    n = pd.read_csv(Y / "nutrients.csv").set_index("loop"); assert n.N_mg_l["leaves"] == pytest.approx(1.6 / .348 * 2.44 * 14.007, abs=.1)          # EC 1.6 needs 4.60 mL of each stock in a litre
 
 
 def test_grow_trial_table_is_current():
@@ -97,4 +97,5 @@ def test_lamp_choice_is_the_best_that_fits():
 
 def test_dosing_base():
     sys.path.insert(0, str(ROOT / "garden")); import dosing_base as b; text = (ROOT / "reports/gate-3/garden-dosing-base.md").read_text(encoding="utf-8")
-    assert f"Base {b.base():.1f} kg" in text and round(sum(b.OLD.values()) - b.base() - 2 * b.WALL) == 12 and round(b.forces()["pull up at one hook, 3 g bump"]) == 1232
+    f = b.forces(); assert "**338**" in text and b.gap() == 338 and b.gap() > b.COVER["top"] + 100                            # the first version did not reach the machine
+    for k in ("pull at one hook, one of four open", "of six fixings, one open", "one end lifts in braking, about the floor"): assert f"{f[k]:,.0f}" in text

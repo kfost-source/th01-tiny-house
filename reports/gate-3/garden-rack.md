@@ -54,9 +54,9 @@
 | Root trays, high shelves, dosing machine | Same places. High shelves 60 mm deeper |
 | Low shelves | Same size, 399 mm nearer the front door, now under the power bay. Fits |
 | Skylight | Slightly smaller, 1,714 to 3,562 mm; still over the trays |
-| Walkway between glass front and low shelves | 715 mm. **At the far bench only 306 mm** where bench and low shelves overlap (x 3,180 to 3,334), and 346 mm between bench and fridge. The bench has to be movable, or the way to the rear door is too narrow |
+| Walkway between glass front and low shelves | 715 mm, 702 at a real post. **At the far bench only 306 mm** where bench and low shelves overlap (x 3,180 to 3,334), and 346 mm between bench and fridge. The bench has to be movable, or the way to the rear door is too narrow |
 | Reach to the high shelves | Over the table, 1.1 m from its edge: fold the table away to harvest |
-| Machine 30 mm to the rear (check of plan 2) | No effect on the high shelves: they hang on the outside wall and end 20 mm above side wall 1 |
+| Machine and side wall 1 **have to move 30 mm to the rear** (check of plan 2) | Otherwise the front's real post keeps the machine from rolling out. No effect on the high shelves: they hang on the outside wall and end 20 mm above side wall 1 |
 | Third mushroom box | Opens to the front. Food drawers may stand above it, for tins, jars and tightly closed boxes; 100 mm at the back stay free for its air pipe |
 | Garden tanks | Two of 170 x 780 mm and one of 182 x 535 mm inside, 480 high. 43 L stand 324 and 442 mm high |
 
@@ -80,11 +80,13 @@ A leak of the garden climate unit could collect under the trays. The climate stu
 
 **The dosing machine does not stand under the trays.** It stands beside them, behind side wall 1, and reaches from 175 to 1,255 mm, so most of it is lower than the slot. It has pump motors, relays, two contactors and a fan, was not made for gas, and is not changed. So:
 
-1. Side wall 1 is gas-tight from the floor to 1,295 mm, every hose and cable through it sealed. It ends at y 620, the glass front begins at 801: **the end between them has to be closed too,** or gas walks around the wall.
-2. The "refrigerant" signal cuts the machine's power by a relay outside the garden and keeps it off. Cutting is harmless: its valves close by themselves. The same cut-off serves the acid alarm of [VT-17](vt-17-dosing-faults.md).
+1. Side wall 1 is gas-tight from the floor to 1,250 mm, 576 above the slot, every hose and cable through it sealed. Only the drain's notch from 1,250 to 1,295 is open. It ends at y 620, the glass front begins at 801: **the end between them has to be closed too,** gas-tight but removable, because the machine rolls out past it.
+2. The "refrigerant" signal cuts the machine's power by a relay outside the garden and keeps it off. **For the water this is believed harmless, not shown:** its slow valves need a minute of power before they can close by themselves, and a power cut in the middle of a batch was not among the tested faults. **It is not proof against a spark:** the machine's own contactors drop out and its valve motors run on for seconds just then. So the signal must come early, at a small part of the burnable limit. The same relay could serve the acid alarm of VT-17; that signal does not exist yet.
 3. The same signal cuts everything under the trays. Roots then last as above.
 
-**Not shown:** gas that flows out of the slot and sinks to the floor in front of the machine. That is a sum for the climate thread; until it is done the machine may not run while that unit's signal is out of order.
+4. **A gas sensor near the floor under the trays.** Below the slot stands about 0.45 m³ of free air; about 0.14 kg of the refrigerant would fill it to the burnable limit (limit from memory, 0.31 kg/m³). A dead sensor counts as gas. Power comes back only after that space is aired and somebody has looked.
+
+**The larger danger is not under the trays.** The garden unit's trough, x 1,600 to 4,600, is meant to let leaked gas down as a thin curtain **outside** the glass front. A third of it hangs 235 mm in front of the dosing machine, which has a fan that draws in air. Side wall 1 does nothing there. **Proposal: end the trough at x 3,600,** or keep the machine without power whenever that unit's signal is out of order. The climate thread decides; until then **the machine is not shown to be free of gas.** The same goes for gas that sinks out of the slot.
 
 ## Does it hold on the road?
 
