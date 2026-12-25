@@ -1,19 +1,19 @@
 Sets run as a whole. Last columns: kg that move into the truck, and everything on the truck: hitch load at the usual share and likely weight, and at the largest share and the full limit, with hitch, two people, spare wheel, house anchors and what moved in.
 
 gooseneck 1.0 m shorter                                  likely margin  middle margin    10%   90%  10%r   7%r   cap   moved   on the truck
-  as it stands                                             5633   0.7%    5705  -0.6%   5488  5925    0%    1%   42%       0   1393 to 1740 kg = 3072 to 3837 lb
-  little loss only                                         5596   1.3%    5671  -0.0%   5454  5892    0%    1%   50%      16   1402 to 1756 kg = 3091 to 3872 lb
-  and 40 kg of belongings; six panels, all the glass       5556   2.0%    5631   0.7%   5414  5852    0%    2%   59%      56   1435 to 1796 kg = 3163 to 3961 lb
-  and 1 m2 less glass                                      5526   2.5%    5602   1.2%   5384  5822    0%    3%   65%      56   1429 to 1796 kg = 3150 to 3961 lb
-  and four roof panels                                     5498   3.0%    5573   1.7%   5356  5793    0%    4%   71%      56   1424 to 1796 kg = 3139 to 3961 lb
-  and chemicals run low                                    5493   3.1%    5569   1.8%   5351  5789    0%    4%   72%      56   1423 to 1796 kg = 3136 to 3961 lb
-  the same with six panels                                 5521   2.6%    5597   1.3%   5380  5818    0%    3%   66%      56   1428 to 1796 kg = 3148 to 3961 lb
+  as it stands                                             5639   0.6%    5710  -0.7%   5493  5931    0%    0%   41%       0   1394 to 1740 kg = 3074 to 3837 lb
+  little loss only                                         5602   1.2%    5677  -0.1%   5459  5898    0%    1%   48%      16   1403 to 1756 kg = 3094 to 3872 lb
+  and 40 kg of belongings; six panels, all the glass       5562   1.9%    5637   0.6%   5419  5858    0%    2%   58%      56   1436 to 1796 kg = 3165 to 3961 lb
+  and 1 m2 less glass                                      5532   2.4%    5607   1.1%   5390  5828    0%    2%   64%      56   1430 to 1796 kg = 3153 to 3961 lb
+  and four roof panels                                     5504   2.9%    5578   1.6%   5361  5799    0%    4%   70%      56   1425 to 1796 kg = 3141 to 3961 lb
+  and chemicals run low                                    5499   3.0%    5574   1.7%   5357  5795    0%    4%   71%      56   1424 to 1796 kg = 3139 to 3961 lb
+  the same with six panels                                 5527   2.5%    5603   1.2%   5385  5823    0%    3%   65%      56   1429 to 1796 kg = 3151 to 3961 lb
 
 bumper-pull, tongue 0.5 m longer                         likely margin  middle margin    10%   90%  10%r   7%r   cap   moved   on the truck
-  as it stands                                             5593   1.4%    5665   0.1%   5454  5878    0%    1%   51%       0   1091 to 1215 kg = 2405 to 2679 lb
-  little loss only                                         5556   2.0%    5632   0.7%   5420  5845    0%    2%   59%      16   1102 to 1231 kg = 2429 to 2714 lb
-  and 40 kg of belongings; six panels, all the glass       5516   2.7%    5592   1.4%   5380  5805    0%    3%   68%      56   1136 to 1271 kg = 2505 to 2803 lb
-  and 1 m2 less glass                                      5486   3.2%    5562   1.9%   5350  5775    0%    4%   74%      56   1132 to 1271 kg = 2496 to 2803 lb
-  and four roof panels                                     5458   3.7%    5533   2.4%   5322  5746    0%    6%   79%      56   1128 to 1271 kg = 2487 to 2803 lb
-  and chemicals run low                                    5453   3.8%    5529   2.5%   5317  5742    0%    6%   80%      56   1127 to 1271 kg = 2486 to 2803 lb
-  the same with six panels                                 5481   3.3%    5557   2.0%   5346  5771    0%    4%   75%      56   1131 to 1271 kg = 2494 to 2803 lb
+  as it stands                                             5598   1.3%    5671  -0.0%   5459  5884    0%    1%   50%       0   1092 to 1215 kg = 2407 to 2679 lb
+  little loss only                                         5561   1.9%    5637   0.6%   5426  5850    0%    1%   58%      16   1103 to 1231 kg = 2431 to 2714 lb
+  and 40 kg of belongings; six panels, all the glass       5521   2.6%    5597   1.3%   5386  5810    0%    3%   67%      56   1137 to 1271 kg = 2507 to 2803 lb
+  and 1 m2 less glass                                      5491   3.1%    5567   1.8%   5356  5781    0%    4%   73%      56   1133 to 1271 kg = 2497 to 2803 lb
+  and four roof panels                                     5463   3.6%    5539   2.3%   5327  5752    0%    5%   78%      56   1129 to 1271 kg = 2489 to 2803 lb
+  and chemicals run low                                    5458   3.7%    5534   2.4%   5323  5748    0%    6%   79%      56   1128 to 1271 kg = 2487 to 2803 lb
+  the same with six panels                                 5486   3.2%    5563   1.9%   5351  5776    0%    4%   74%      56   1132 to 1271 kg = 2496 to 2803 lb

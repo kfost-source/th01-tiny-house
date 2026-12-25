@@ -1,12 +1,10 @@
-The gooseneck's way back. Hand estimates. hitch: usual load, and the sway study's worst case moved by what is taken out (limit 1276). truck: everything on it at the usual hitch load and at the limit.
+The gooseneck's way back. Hand estimates. balance: kg m taken out ahead / behind, limits 400 and 480. hitch: usual load, kg. truck: everything on it at the usual hitch load and at the limit of 1276 kg
 
-gooseneck 1.0 m shorter                                  likely margin  middle margin    10%   90%  10%r   7%r   cap   moved   hitch         truck
-  today                                                    5633   0.7%    5705  -0.6%   5488  5925    0%    1%   42%       0   1070   1256   1393 to 1599 kg = 3072 to 3525 lb
-  group 1, 40 kg of belongings, chemicals low              5551   2.1%    5627   0.8%   5410  5847    0%    2%   60%      56   1045   1231   1424 to 1655 kg = 3140 to 3649 lb
-  the same, lighter legs                                   5494   3.1%    5572   1.7%   5355  5793    0%    4%   71%      56   1039   1225   1418 to 1655 kg = 3127 to 3649 lb
-  MILD                                                     5339   5.8%    5426   4.3%   5208  5646    3%   19%   92%     175   1029   1215   1527 to 1774 kg = 3367 to 3911 lb
-  MIDDLE - mild, less glass, four roof panels              5281   6.9%    5367   5.3%   5150  5588    6%   29%   96%     175   1013   1198   1511 to 1774 kg = 3331 to 3911 lb
-  STRONG - middle, dry garden, 200 kg in truck             5149   9.2%    5236   7.7%   5018  5457   22%   59%   99%     255   1015   1201   1593 to 1854 kg = 3512 to 4087 lb
-  instead: mild and four battery packs                     5239   7.6%    5326   6.1%   5108  5546    9%   38%   98%     175   1011   1197   1509 to 1774 kg = 3328 to 3911 lb
-  mild, and the lighter frame                              5294   6.6%    5384   5.0%   5165  5605    5%   26%   95%     175   1018   1204   1516 to 1774 kg = 3342 to 3911 lb
-  middle, and the lighter frame                            5236   7.7%    5325   6.1%   5107  5547   10%   38%   98%     175   1001   1187   1499 to 1774 kg = 3306 to 3911 lb
+gooseneck 1.0 m shorter                                  likely margin  middle margin    10%   90%  10%r   7%r   cap  moved   balance    hitch   truck
+  today                                                    5639   0.6%    5710  -0.7%   5493  5931    0%    0%   41%      0        0 /   0    1116     3173 to 3525 lb
+  mild - 120 kg of belongings in the truck                 5345   5.7%    5431   4.2%   5213  5652    3%   18%   92%    185      177 /  69    1066     3470 to 3933 lb
+  middle - 160 kg                                          5305   6.4%    5391   4.9%   5173  5612    5%   25%   95%    225      177 /  88    1069     3565 to 4021 lb
+  strong - 200 kg, garden dried, kitchen window            5198   8.3%    5285   6.8%   5067  5506   14%   47%   99%    265      177 / 148    1072     3659 to 4109 lb
+  mild and the lighter frame                               5290   6.7%    5378   5.2%   5160  5599    5%   27%   95%    185      281 /  81    1050     3434 to 3933 lb
+  middle and the lighter frame                             5250   7.4%    5338   5.9%   5120  5559    8%   35%   97%    225      281 / 100    1052     3528 to 4021 lb
+  strong and the lighter frame                             5143   9.3%    5231   7.7%   5013  5453   23%   60%   99%    265      281 / 160    1055     3622 to 4109 lb

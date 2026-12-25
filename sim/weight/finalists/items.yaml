@@ -8,6 +8,7 @@ trailers:
 common_error: .03                # one error on everything but the chassis, whose own range already holds a shared error: every weight moves the same way, standard deviation, ASSUMED. A reviewer found .015 too small: the sums grew 2 to 4% within a day
 
 corrections:                     # [budget line, short, tongue, why]
+  new protections, 2026-12-25:                [power_wiring, 5.5, 5.5, "coordinator's message, about"]
   electrical 207 instead of 158 kg:          [power_wiring, 43, 43, "electrical thread, commit d2f22c9: 207 with every safety measure, 11 of it frost locks and two fixed heaters. The heaters, 6 kg, stand in the interior lists already, so 49 less 6"]
   window and skylight glass, real area:      [windows_doors, 19.9, 21.2, "28 instead of 24.5 kg/m2, and the list shares 265 kg over the windows whatever their area: 6.68 and 7.41 m2 here"]
   no inside shades:                          [windows_doors, -14, -14, "outside screens do that work"]
@@ -126,31 +127,36 @@ sets:
   the same with six panels:                          [electrical, ground-panel anchors, empty diesel cans, 40 of 270, 1 m2, chemicals]
 
 # The gooseneck's way back, 2026-12-25. Kurt chose it at 01:55 UTC; the bumper-pull's packages are in the history (commit 4f3f758).
-# Hand estimates. h: share of each kilogram taken out that comes off the hitch, (axle - place) / 5.55 m; negative = the hitch gets heavier
+# Hand estimates, reviewed once. Six battery packs and six roof panels stay: with four packs the house never lasts 72 hours in January, and ground panels may not lie on wet or dewy ground.
+# m: kilograms times metres taken out ahead of 4.65 m behind the pin, and behind the axles at 5.67 m. Limits 400 and 480 (sway study). h: kg off the hitch for each kg out, (3233 - place) / 5670
 bigger:
-  lighter legs:                          {state: simulated, truck: 0,  h: .1,   short: [-62, -57, -45], tongue: [0, 0, 0], costs: nothing, why: "trailer thread, 26 front and 31 rear, not reviewed"}
-  lighter frame, second step:            {state: idea,      truck: 0,  h: .25,  short: [-80, -45, 0],   tongue: [0, 0, 0], costs: "nothing, if the frame still lasts", why: "trailer thread's first hand sum of 80; carried as a range"}
-  table and benches ride in the truck:   {state: plausible, truck: 21, h: -0.3,  short: [-21, -21, -10], tongue: [0, 0, 0], costs: "carry three light pieces in at each stop", why: "11, 6 and 4 kg in the list; they are put up for each meal anyway"}
-  shore cord and ground leads in the truck: {state: plausible, truck: 8, h: .1, short: [-12, -8, -4],   tongue: [0, 0, 0], costs: "nothing", why: "cord 7.5, leads about 4 after shortening; loose parts"}
-  80 more kg of belongings:              {state: plausible, truck: 80, h: .2,   short: [-80, -80, -80], tongue: [0, 0, 0], costs: "about 8 more boxes in and out at each move", why: "120 of 270 kg in the truck, from the stairs and the aisle"}
-  160 more kg of belongings:             {state: plausible, truck: 160, h: .05, short: [-160, -160, -160], tongue: [0, 0, 0], costs: "about 16 more boxes at each move", why: "200 of 270 kg in the truck, 60 of it from the kitchen behind the axles"}
-  drinking water filled on arrival:      {state: plausible, truck: 10, h: -0.1,  short: [-20, -18, -10], tongue: [0, 0, 0], costs: "10 L in bottles in the truck until the first tap", why: "the 20 L on the road"}
-  garden water drained, plants stay:     {state: plausible, truck: 0,  h: .05,  short: [-33, -28, -15], tongue: [0, 0, 0], costs: "plants live on wet roots for the driving day; risky in heat", why: "25 L tank and 8 kg in channels, some stays"}
-  dry garden:                            {state: plausible, truck: 0,  h: .09,  short: [-95, -80, -55], tongue: [0, 0, 0], costs: "the plants; weeks to months until the garden is full again", why: "plants, media, channels, 25 L tank. In place of the row above"}
-  four battery packs:                    {state: plausible, truck: 0,  h: .18,  short: [-110, -100, -90], tongue: [0, 0, 0], costs: "a third of the stored power; less for cooling and alarms if one half fails", why: "two packs of 45 kg and part of the box"}
+  lighter legs:                          {state: simulated, truck: 0,  h: 0.1,   m: [57, 42], short: [-62, -57, -45], tongue: [0, 0, 0], costs: nothing, why: "trailer thread, 26 front and 31 rear, not reviewed; places assumed"}
+  lighter frame:                         {state: idea,      truck: 0,  h: 0.3,   m: [104, 12], short: [-70, -55, -35], tongue: [0, 0, 0], costs: nothing, why: "trailer thread, first full run 70, two parts to be made stronger again; rerun under way"}
+  table and benches ride in the truck:   {state: plausible, truck: 21, h: -0.12, m: [0, 15],  short: [-21, -21, -10], tongue: [0, 0, 0], costs: "carry three light pieces in at each stop", why: "11, 6 and 4 kg in the list; they are put up for each meal anyway"}
+  shore cord and ground leads in the truck: {state: plausible, truck: 8, h: 0.46, m: [13, 0], short: [-12, -8, -4],   tongue: [0, 0, 0], costs: nothing, why: "cord 7.5, leads about 4 after shortening; loose parts"}
+  80 more kg of belongings:              {state: plausible, truck: 80, h: 0.14,  m: [9, 0],   short: [-80, -80, -80], tongue: [0, 0, 0], costs: "about 8 more boxes in and out at each move", why: "120 of 270 kg in the truck: 5 from the stairs, 75 from the aisle"}
+  120 more kg of belongings:             {state: plausible, truck: 120, h: 0.07, m: [9, 19],  short: [-120, -120, -120], tongue: [0, 0, 0], costs: "about 12 more boxes at each move", why: "160 of 270 kg: 5 stairs, 95 aisle, 20 kitchen"}
+  160 more kg of belongings:             {state: plausible, truck: 160, h: 0.02, m: [9, 59],  short: [-160, -160, -160], tongue: [0, 0, 0], costs: "about 16 more boxes at each move", why: "200 of 270 kg: 5 stairs, 95 aisle, 60 kitchen"}
+  drinking water filled on arrival:      {state: plausible, truck: 20, h: 0.09,  m: [0, 0],   short: [-20, -18, -10], tongue: [0, 0, 0], costs: "20 L in bottles in the truck until the first tap", why: "the 20 L on the road; 10 would last two people about 5 hours in heat"}
+  garden water drained, plants stay:     {state: plausible, truck: 0,  h: 0.17,  m: [9, 5],   short: [-33, -28, -15], tongue: [0, 0, 0], costs: "at most about 4 hours at up to 25 C, ASSUMED; in heat the water stays in", why: "25 L tank and 8 kg in channels, some stays"}
+  dry garden:                            {state: plausible, truck: 0,  h: 0.12,  m: [9, 12],  short: [-95, -80, -55], tongue: [0, 0, 0], costs: "the plants; weeks to months until the garden is full again", why: "plants, media, channels, 25 L tank. In place of the row above"}
+  half a square metre less glass:        {state: plausible, truck: 0,  h: -0.15, m: [0, 13],  short: [-20, -15, -10], tongue: [0, 0, 0], costs: "the small kitchen window", why: "the only window that is not garden, skylight or a way out"}
 packages:
   short:
     today:                                          []
-    "group 1, 40 kg of belongings, chemicals low":  [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals]
-    "the same, lighter legs":                       [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals, lighter legs]
-    MILD:                                           [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals, lighter legs, table and, shore cord, 80 more, drinking water, garden water]
-    MIDDLE - mild, less glass, four roof panels:    [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals, lighter legs, table and, shore cord, 80 more, drinking water, garden water, 1 m2, four instead]
-    STRONG - middle, dry garden, 200 kg in truck:   [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals, lighter legs, table and, shore cord, 160 more, drinking water, dry garden, 1 m2, four instead]
-    "instead: mild and four battery packs":         [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals, lighter legs, table and, shore cord, 80 more, drinking water, garden water, four battery]
-    "mild, and the lighter frame":                  [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals, lighter legs, table and, shore cord, 80 more, drinking water, garden water, lighter frame]
-    "middle, and the lighter frame":                [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals, lighter legs, table and, shore cord, 80 more, drinking water, garden water, 1 m2, four instead, lighter frame]
-h_of_the_others: {electrical: .2, ground-panel anchors: .09, empty diesel cans: -0.18, 40 of 270: .48, chemicals: .49, 1 m2: -0.23, four instead: .84}
-hitch: {usual: .19, worst: 1256, limit: 1276}      # share DEC-020; worst of the sway study today, and the trailer thread's limit in any loading
+    mild - 120 kg of belongings in the truck:       [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals, lighter legs, table and, shore cord, drinking water, 80 more, garden water]
+    middle - 160 kg:                                [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals, lighter legs, table and, shore cord, drinking water, 120 more, garden water]
+    strong - 200 kg, garden dried, kitchen window:  [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals, lighter legs, table and, shore cord, drinking water, 160 more, dry garden, half a]
+    mild and the lighter frame:                     [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals, lighter legs, table and, shore cord, drinking water, 80 more, garden water, lighter frame]
+    middle and the lighter frame:                   [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals, lighter legs, table and, shore cord, drinking water, 120 more, garden water, lighter frame]
+    strong and the lighter frame:                   [electrical, ground-panel anchors, empty diesel cans, 40 of 270, chemicals, lighter legs, table and, shore cord, drinking water, 160 more, dry garden, half a, lighter frame]
+of_the_others:                                       # h and m of the savings above
+  electrical: {h: 0.2, m: [10, 0]}
+  ground-panel anchors: {h: 0.11, m: [0, 0]}
+  empty diesel cans: {h: -0.16, m: [0, 7]}
+  40 of 270: {h: 0.49, m: [70, 0]}
+  chemicals: {h: 0.5, m: [9, 0]}
+hitch: {usual: 0.198, limit: 1276, ahead: 400, behind: 480}      # sway study, axles 5.67 m behind the pin
 
 # What the truck carries, kg. share of the house on the hitch: usual, and the most the trailer thread runs. people: two. always: spare wheel 40 and its carrier 4 (DEC-015), house anchors, straps and drive machine 69. All ASSUMED
 truck: {people: 150, always: 113, short: {share: [.19, .25], hitch: 60}, tongue: {share: [.14, .16], hitch: 45}}

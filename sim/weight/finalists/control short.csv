@@ -1,11 +1,11 @@
 rank,item,owner,low_kg,likely_kg,high_kg,how_known,what_settles_it,share_of_spread,narrows_range_kg
-1,chassis,trailer,1455,1620,1804,CALCULATED from sections and an ASSUMED parts list,"axle maker's sheet, then the frame in CAD with every weld and bolt",0.3749,91.3
-2,skins and foam,shell,641.4,721.4,831.4,CALCULATED: areas; foam SOURCED; skin density and thickness ASSUMED,maker's sheet for the skin; weigh 1 m2 of finished panel,0.0524,11.6
+1,chassis,trailer,1455,1620,1804,CALCULATED from sections and an ASSUMED parts list,"axle maker's sheet, then the frame in CAD with every weld and bolt",0.3744,91.2
+2,skins and foam,shell,641.4,721.4,831.4,CALCULATED: areas; foam SOURCED; skin density and thickness ASSUMED,maker's sheet for the skin; weigh 1 m2 of finished panel,0.0523,11.6
 3,"other furniture, inner walls, coatings, lamps, power bay box",interior,158.0,192.0,237.0,"ASSUMED, part by part","cut lists from CAD, then a maker's board weight",0.009,2.0
 4,"trays, shelves, lamps, second mushrooms",garden,124.5,155.5,201.5,ASSUMED,makers' sheets for lamps and shelves; draw the trays,0.0086,1.9
 5,"plants, wet root media, water in channels",garden,43,68,102,ASSUMED,"plant one tray, let it drain and weigh it",0.005,1.1
 6,glue and resin,shell,29,52,84,CALCULATED from 0.25 kg/m2,weigh the same test panel before and after gluing,0.0044,1.0
-7,"cables, fuses, boxes, rack, safety parts",electrical,126.0,151.0,181.0,"CALCULATED cable schedule, rest ASSUMED",cable routes from CAD; makers' sheets for fuses and boxes,0.0044,1.0
+7,"cables, fuses, boxes, rack, safety parts",electrical,131.5,156.5,186.5,"CALCULATED cable schedule, rest ASSUMED",cable routes from CAD; makers' sheets for fuses and boxes,0.0044,1.0
 8,frames round openings,shell,42,63,92,"ASSUMED, 1.7 kg/m",draw one window opening and its frame in CAD,0.0036,0.8
 9,"hard points, plates, sealant, trim",shell,24,42,71,ASSUMED,list every fixing point in CAD,0.0032,0.7
 10,interior parts nobody has listed,interior,0,20,45,ASSUMED,complete parts list from CAD,0.0029,0.6

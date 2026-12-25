@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Weight of the two trailers still compared (DEC-028, open): bumper-pull likely 5,383 kg, shorter gooseneck 5,464; neither meets the 10% rule. Savings plan, load on the truck and a mass control sheet for each in `sim/weight/finalists/`. The long gooseneck is dropped. `params/th01.yaml` is not changed.
+- Weight of the shorter gooseneck, chosen by the owner (DEC-028, not final): likely over 12,500 lb as designed, 41% odds of staying under; three packages bring it to 92, about 95 and 99%. Mass control sheet and truck load in `sim/weight/finalists/`. `params/th01.yaml` is not changed.
 - Second review of the safety rules: nobody sleeps in the house when the forecast low is under -20 °C, except on shore power with two fixed heaters tried that evening; truck engine and generators 10 m away; anchors every night and before 15 m/s; SAF-45 on going back in after an alarm, HZ-68, a reserve of 12 L of water. `safety/fmea.csv` now has 116 failures. The refrigerant leak in the garden is not solved.
 - Interface sheets ICD-02 to ICD-07 between water, garden, dosing machine, climate, electrical and controls, and 25 places where two designs disagree (`interfaces/mismatches.md`, `interfaces/check.py`, `sim/interfaces/`), a running list of them, now 28 (`interfaces/status.md`), a first load list, a draft test plan and its first results. No design and no shared number changed.
 - Loose CAD parts: equipment, furniture, panels and the DEC-027 joints (`cad/route/models/equipment.py`, `joints.py`, `reports/gate-2/equipment-cad.md`). The CAD build no longer writes into `cad/`; `--release` does, with Git LFS locks, so it runs in a fresh checkout.

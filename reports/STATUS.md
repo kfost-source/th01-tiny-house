@@ -12,15 +12,15 @@
 - **Next:** cut weight, interior layout, sway study, 3D frame model of the neck, then CAD. `params/th01.yaml` revision 10 holds the gooseneck's weights and outer places, at concept level. The places inside still wait for DEC-022. The studies below describe the 10,000 lb bumper-pull; its numbers are frozen in `reports/gate-1/params-bumper-pull.yaml`, which `load_bumper_pull()` reads.
 - **Files:** `reports/gate-1/gooseneck.md`, `decisions/DEC-020.md`, `sim/gooseneck/`, `tests/test_gooseneck.py`.
 
-## Weight of the two trailers still compared (2026-12-25)
+## Weight of the shorter gooseneck (2026-12-25)
 
-- **Neither meets the 10% rule (DEC-028, open).** Bumper-pull with the longer tongue: likely 5,383 kg, 5.1% under the limit, middle of the draws 5,505 kg, 2.9%. Shorter gooseneck: 5,464 kg, 3.6%, middle 5,592 kg, 1.4%. Fire steps, about 27 kg, are in.
-- **Odds:** 10% rule 1% and under 1%, the 7% of the next gate 7% and 3%, under the limit 85% and 68%. These replace the older weights elsewhere on this page.
-- **With all food and light kept** and 40 kg of belongings in the truck, the middles are 5,431 and 5,519 kg. With less glass and four roof panels 5,373 and 5,461. A body 1.0 m shorter would bring the bumper-pull to about 5,178, by hand estimate; 0.5 m shorter with 120 kg of belongings in the truck to about 5,222.
-- **On the truck, all told:** bumper-pull 2,389 to 2,752 lb, shorter gooseneck 3,041 to 3,910 lb.
-- **Unproven:** both chassis weights are in review; nothing has been weighed.
-- **Next:** the owner chooses the trailer, then which savings to take. Weigh or source first: axles, a square metre of wall panel.
-- **Files:** `reports/gate-1/gooseneck-weight.md`, `sim/weight/finalists/` (table, sets, plan, a mass control sheet for each), `tests/test_weight_finalists.py`.
+- **The owner chose the gooseneck of 7.4 m.** As designed it is likely over 12,500 lb: middle of the draws 5,710 kg, 41% odds of staying under (DEC-028, not final). This replaces older weights elsewhere on this page.
+- **Way back, proposed:** 160 of 270 kg of belongings, table and benches ride in the truck, water is filled on arrival, the garden is drained, lighter legs. Middle 5,391 kg, 4.9% margin, about 95% odds. All glass, six roof panels and six battery packs stay.
+- **7% on the middle** only with the strong package and a lighter frame. **The 10% rule is out of reach.**
+- **Truck:** payload sticker of at least 4,200 lb. The licence question for trucks with double rear wheels is open.
+- **Unproven:** frame weight (rerun under way), lighter legs, every weight in the house. Metal battery box, bay lining and heater locker are not in.
+- **Next:** the owner chooses a package; final frame weight; weigh one square metre of wall panel; try one drained tray.
+- **Files:** `reports/gate-1/gooseneck-weight.md`, `sim/weight/finalists/packages.txt`, `control short.csv`, `tests/test_weight_finalists.py`.
 
 ## More food for more weight (2026-12-24)
 
