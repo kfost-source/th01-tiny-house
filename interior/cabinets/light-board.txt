@@ -1,0 +1,22 @@
+as planned, 15 mm, 0.5 mm skins        bare 4.3 | cupboards 5.95, walls 5.2 kg/m2 | ten blocks 132.4 kg, with less furniture 113.1 on 15.7 m2, plan 118.5 | board $3243 | 31 h
+NuComb-A, 12.7 mm, walls 19 mm         bare 3.89 | cupboards 5.57, walls 5.17 kg/m2 | ten blocks 127.3 kg, with less furniture 109.2 on 15.7 m2, plan 118.5 | board price not printed | 31 h
+Ayrlite 2022, 15 mm                    bare 3.65 | cupboards 5.34, walls 4.55 kg/m2 | ten blocks 120.4 kg, with less furniture 103.1 on 15.7 m2, plan 118.5 | board price not printed | 31 h
+stock board, 12.7 mm, 0.8 mm skins     bare 5.8 | cupboards 7.5, walls 6.7 kg/m2 | ten blocks 161.3 kg, with less furniture 137.2 on 15.7 m2, plan 118.5 | board $3243 | 31 h
+glued by ourselves, 16 mm              bare 4.59 | cupboards 6.22, walls 5.49 kg/m2 | ten blocks 137.6 kg, with less furniture 117.5 on 15.7 m2, plan 118.5 | board $3858 | 63 h
+half-inch tube frame, 0.76 mm sheet    bare 2.59 | cupboards 5.3, walls 5.69 kg/m2 | ten blocks 126.8 kg, with less furniture 109.5 on 15.7 m2, plan 118.5 | board $1853 | 79 h
+3/4 inch tube frame, 0.76 mm sheet     bare 2.59 | cupboards 6.66, walls 6.18 kg/m2 | ten blocks 147.4 kg, with less furniture 125.9 on 15.7 m2, plan 118.5 | board $1853 | 79 h
+
+hinge screw, clothes cupboard, one hinge open: 735 N with two hinges, 70 N with three, factor inside
+   as planned, 15 mm                  637 N, 0.9 and 9.1 times
+   NuComb-A, 12.7 mm                  532 N, 0.7 and 7.6 times
+   NuComb-A, 12.7 mm, coarse core     182 N, 0.2 and 2.6 times
+   glued, 15 mm fine core             1025 N, 1.4 and 14.6 times
+   glued, 20 mm coarse core           386 N, 0.5 and 5.5 times
+   tested 3750 N, the same formula says 499
+overhead cupboard: {'mass': 40.7, 'along': 479, 'down': 1797, 'end_push': 341, 'floor_joint': 914, 'floor_rivet': 131, 'floor_glue_holds': 8000, 'rail_joint': 683, 'rail_rivet': 114, 'rail_glue_holds': 2250, 'rivet_reserve': 3.1, 'bolt_shear': 266, 'bolt_pull': 449}
+hob cupboard: {'mass': 78.0, 'along': 918, 'down': 3443, 'end_push': 695, 'floor_joint': 1756, 'floor_rivet': 251, 'floor_glue_holds': 14000, 'rail_joint': 1577, 'rail_rivet': 263, 'rail_glue_holds': 2250, 'rivet_reserve': 1.5, 'bolt_shear': 509, 'bolt_pull': 1265}
+clothes cupboard: {'mass': 45.1, 'along': 332, 'down': 1991, 'end_push': 221, 'floor_joint': 1002, 'floor_rivet': 143, 'floor_glue_holds': 8000, 'rail_joint': 754, 'rail_rivet': 126, 'rail_glue_holds': 2250, 'rivet_reserve': 2.8, 'bolt_shear': 288, 'bolt_pull': 414}
+kitchen: {'mass': 71.3, 'along': 839, 'down': 3148, 'end_push': 612, 'floor_joint': 1603, 'floor_rivet': 229, 'floor_glue_holds': 14000, 'rail_joint': 1364, 'rail_rivet': 227, 'rail_glue_holds': 2250, 'rivet_reserve': 1.7, 'bolt_shear': 465, 'bolt_pull': 965}
+cleaning, mushrooms: {'mass': 55.9, 'along': 658, 'down': 2468, 'end_push': 471, 'floor_joint': 1256, 'floor_rivet': 179, 'floor_glue_holds': 15000, 'rail_joint': 1046, 'rail_rivet': 174, 'rail_glue_holds': 2250, 'rivet_reserve': 2.2, 'bolt_shear': 365, 'bolt_pull': 1037}
+to count, with third hinges and 19 mm bath and stair walls: 115.1 kg against 118.5
+bending in mm by thickness: {'10': {'shelf': 6.6, 'wall': 71}, '12.7': {'shelf': 4.0, 'wall': 43}, '15': {'shelf': 2.8, 'wall': 30}, '19.05': {'shelf': 1.7, 'wall': 19}}
