@@ -1,0 +1,521 @@
+{
+ "cupboards": {
+  "half": {
+   "linen cabinet": {
+    "kg": {
+     "tube": 1.05,
+     "strips": 0.04,
+     "rails": 0.25,
+     "sheet": 1.08,
+     "damping": 0.1,
+     "rivets": 0.07,
+     "gussets": 0.06,
+     "glue": 0.06,
+     "nuts": 0.02,
+     "touch_up": 0.03,
+     "fittings": 0.6
+    },
+    "total": 3.4,
+    "tube_m": 5.5,
+    "sheet_m2": 0.53,
+    "rivets": 149,
+    "road": {
+     "mass": 13.4,
+     "shelf_mpa": 47,
+     "shelf_sag": 0.8,
+     "upright_mpa": 21,
+     "sheet_mpa": 57,
+     "cross_mpa": 79,
+     "rail_mpa": 43,
+     "tube_reserve": 1.4,
+     "corner_rivet": 43,
+     "rail_rivet": 97,
+     "rivet_reserve": 5.5,
+     "bolt_pull": 444,
+     "bolt_shear": 122,
+     "door_latch": 0
+    }
+   },
+   "cleaning, mushrooms": {
+    "kg": {
+     "tube": 4.98,
+     "strips": 0.2,
+     "rails": 0.31,
+     "sheet": 5.41,
+     "damping": 0.55,
+     "rivets": 0.24,
+     "gussets": 0.17,
+     "glue": 0.21,
+     "nuts": 0.03,
+     "touch_up": 0.13,
+     "fittings": 1.2
+    },
+    "total": 13.4,
+    "tube_m": 26.2,
+    "sheet_m2": 2.63,
+    "rivets": 478,
+    "road": {
+     "mass": 53.4,
+     "shelf_mpa": 48,
+     "shelf_sag": 1.3,
+     "upright_mpa": 22,
+     "sheet_mpa": 30,
+     "cross_mpa": 60,
+     "rail_mpa": 96,
+     "tube_reserve": 1.8,
+     "corner_rivet": 172,
+     "rail_rivet": 249,
+     "rivet_reserve": 2.1,
+     "bolt_pull": 987,
+     "bolt_shear": 349,
+     "door_latch": 0
+    }
+   },
+   "clothes cupboard": {
+    "kg": {
+     "tube": 5.96,
+     "strips": 0.23,
+     "rails": 0.78,
+     "sheet": 5.42,
+     "damping": 0.62,
+     "rivets": 0.23,
+     "gussets": 0.14,
+     "glue": 0.25,
+     "nuts": 0.13,
+     "touch_up": 0.13,
+     "fittings": 1.4
+    },
+    "total": 15.3,
+    "tube_m": 28.0,
+    "sheet_m2": 2.63,
+    "rivets": 470,
+    "road": {
+     "mass": 45.3,
+     "shelf_mpa": 29,
+     "shelf_sag": 0.8,
+     "upright_mpa": 15,
+     "sheet_mpa": 28,
+     "cross_mpa": 16,
+     "rail_mpa": 69,
+     "tube_reserve": 3.8,
+     "corner_rivet": 145,
+     "rail_rivet": 189,
+     "rivet_reserve": 2.8,
+     "bolt_pull": 416,
+     "bolt_shear": 290,
+     "door_latch": 88
+    }
+   },
+   "overhead cupboard": {
+    "kg": {
+     "tube": 3.14,
+     "strips": 0.15,
+     "rails": 0.49,
+     "sheet": 3.06,
+     "damping": 0.4,
+     "rivets": 0.16,
+     "gussets": 0.11,
+     "glue": 0.17,
+     "nuts": 0.13,
+     "touch_up": 0.07,
+     "fittings": 3.2
+    },
+    "total": 11.1,
+    "tube_m": 15.1,
+    "sheet_m2": 1.49,
+    "rivets": 328,
+    "road": {
+     "mass": 40.1,
+     "shelf_mpa": 53,
+     "shelf_sag": 2.3,
+     "upright_mpa": 29,
+     "sheet_mpa": 65,
+     "cross_mpa": 37,
+     "rail_mpa": 60,
+     "tube_reserve": 1.7,
+     "corner_rivet": 129,
+     "rail_rivet": 168,
+     "rivet_reserve": 3.2,
+     "bolt_pull": 442,
+     "bolt_shear": 262,
+     "door_latch": 53
+    }
+   },
+   "hob cupboard": {
+    "kg": {
+     "tube": 3.57,
+     "strips": 0.15,
+     "rails": 0.49,
+     "sheet": 2.73,
+     "damping": 0.43,
+     "rivets": 0.1,
+     "gussets": 0.1,
+     "glue": 0.1,
+     "nuts": 0.18,
+     "touch_up": 0.07,
+     "fittings": 10.23
+    },
+    "total": 18.1,
+    "tube_m": 18.7,
+    "sheet_m2": 1.33,
+    "rivets": 198,
+    "road": {
+     "mass": 77.1,
+     "shelf_mpa": 0,
+     "shelf_sag": 0.0,
+     "upright_mpa": 37,
+     "sheet_mpa": 0,
+     "cross_mpa": 0,
+     "rail_mpa": 157,
+     "tube_reserve": 3.0,
+     "corner_rivet": 248,
+     "rail_rivet": 390,
+     "rivet_reserve": 1.4,
+     "bolt_pull": 1251,
+     "bolt_shear": 503,
+     "door_latch": 0
+    }
+   },
+   "kitchen": {
+    "kg": {
+     "tube": 5.35,
+     "strips": 0.21,
+     "rails": 0.74,
+     "sheet": 4.75,
+     "damping": 0.57,
+     "rivets": 0.17,
+     "gussets": 0.11,
+     "glue": 0.17,
+     "nuts": 0.13,
+     "touch_up": 0.12,
+     "fittings": 2.4
+    },
+    "total": 14.7,
+    "tube_m": 26.0,
+    "sheet_m2": 2.31,
+    "rivets": 331,
+    "road": {
+     "mass": 66.7,
+     "shelf_mpa": 72,
+     "shelf_sag": 1.8,
+     "upright_mpa": 60,
+     "sheet_mpa": 44,
+     "cross_mpa": 77,
+     "rail_mpa": 125,
+     "tube_reserve": 1.4,
+     "corner_rivet": 215,
+     "rail_rivet": 319,
+     "rivet_reserve": 1.7,
+     "bolt_pull": 903,
+     "bolt_shear": 435,
+     "door_latch": 96
+    }
+   }
+  },
+  "three_quarter": {
+   "linen cabinet": {
+    "kg": {
+     "tube": 1.65,
+     "strips": 0.04,
+     "rails": 0.25,
+     "sheet": 1.08,
+     "damping": 0.1,
+     "rivets": 0.07,
+     "gussets": 0.06,
+     "glue": 0.06,
+     "nuts": 0.02,
+     "touch_up": 0.03,
+     "fittings": 0.6
+    },
+    "total": 3.9,
+    "tube_m": 5.5,
+    "sheet_m2": 0.53,
+    "rivets": 149,
+    "road": {
+     "mass": 13.9,
+     "shelf_mpa": 18,
+     "shelf_sag": 0.2,
+     "upright_mpa": 9,
+     "sheet_mpa": 57,
+     "cross_mpa": 31,
+     "rail_mpa": 45,
+     "tube_reserve": 1.9,
+     "corner_rivet": 45,
+     "rail_rivet": 100,
+     "rivet_reserve": 5.3,
+     "bolt_pull": 460,
+     "bolt_shear": 127,
+     "door_latch": 0
+    }
+   },
+   "cleaning, mushrooms": {
+    "kg": {
+     "tube": 7.83,
+     "strips": 0.2,
+     "rails": 0.31,
+     "sheet": 5.41,
+     "damping": 0.55,
+     "rivets": 0.24,
+     "gussets": 0.17,
+     "glue": 0.21,
+     "nuts": 0.03,
+     "touch_up": 0.13,
+     "fittings": 1.2
+    },
+    "total": 16.3,
+    "tube_m": 26.2,
+    "sheet_m2": 2.63,
+    "rivets": 478,
+    "road": {
+     "mass": 56.3,
+     "shelf_mpa": 19,
+     "shelf_sag": 0.3,
+     "upright_mpa": 11,
+     "sheet_mpa": 30,
+     "cross_mpa": 23,
+     "rail_mpa": 101,
+     "tube_reserve": 3.7,
+     "corner_rivet": 181,
+     "rail_rivet": 262,
+     "rivet_reserve": 2.0,
+     "bolt_pull": 1041,
+     "bolt_shear": 367,
+     "door_latch": 0
+    }
+   },
+   "clothes cupboard": {
+    "kg": {
+     "tube": 8.4,
+     "strips": 0.23,
+     "rails": 0.78,
+     "sheet": 5.42,
+     "damping": 0.62,
+     "rivets": 0.23,
+     "gussets": 0.14,
+     "glue": 0.25,
+     "nuts": 0.13,
+     "touch_up": 0.13,
+     "fittings": 1.4
+    },
+    "total": 17.7,
+    "tube_m": 28.0,
+    "sheet_m2": 2.63,
+    "rivets": 470,
+    "road": {
+     "mass": 47.7,
+     "shelf_mpa": 29,
+     "shelf_sag": 0.8,
+     "upright_mpa": 8,
+     "sheet_mpa": 28,
+     "cross_mpa": 6,
+     "rail_mpa": 72,
+     "tube_reserve": 3.8,
+     "corner_rivet": 153,
+     "rail_rivet": 199,
+     "rivet_reserve": 2.7,
+     "bolt_pull": 438,
+     "bolt_shear": 305,
+     "door_latch": 88
+    }
+   },
+   "overhead cupboard": {
+    "kg": {
+     "tube": 4.53,
+     "strips": 0.15,
+     "rails": 0.49,
+     "sheet": 3.06,
+     "damping": 0.4,
+     "rivets": 0.16,
+     "gussets": 0.11,
+     "glue": 0.17,
+     "nuts": 0.13,
+     "touch_up": 0.07,
+     "fittings": 3.2
+    },
+    "total": 12.5,
+    "tube_m": 15.1,
+    "sheet_m2": 1.49,
+    "rivets": 328,
+    "road": {
+     "mass": 41.5,
+     "shelf_mpa": 53,
+     "shelf_sag": 2.3,
+     "upright_mpa": 13,
+     "sheet_mpa": 65,
+     "cross_mpa": 14,
+     "rail_mpa": 62,
+     "tube_reserve": 1.7,
+     "corner_rivet": 133,
+     "rail_rivet": 174,
+     "rivet_reserve": 3.1,
+     "bolt_pull": 458,
+     "bolt_shear": 271,
+     "door_latch": 53
+    }
+   },
+   "hob cupboard": {
+    "kg": {
+     "tube": 5.61,
+     "strips": 0.15,
+     "rails": 0.49,
+     "sheet": 2.73,
+     "damping": 0.43,
+     "rivets": 0.1,
+     "gussets": 0.1,
+     "glue": 0.1,
+     "nuts": 0.18,
+     "touch_up": 0.07,
+     "fittings": 10.23
+    },
+    "total": 20.2,
+    "tube_m": 18.7,
+    "sheet_m2": 1.33,
+    "rivets": 198,
+    "road": {
+     "mass": 79.2,
+     "shelf_mpa": 0,
+     "shelf_sag": 0.0,
+     "upright_mpa": 18,
+     "sheet_mpa": 0,
+     "cross_mpa": 0,
+     "rail_mpa": 162,
+     "tube_reserve": 6.3,
+     "corner_rivet": 255,
+     "rail_rivet": 400,
+     "rivet_reserve": 1.3,
+     "bolt_pull": 1285,
+     "bolt_shear": 517,
+     "door_latch": 0
+    }
+   },
+   "kitchen": {
+    "kg": {
+     "tube": 7.79,
+     "strips": 0.21,
+     "rails": 0.74,
+     "sheet": 4.75,
+     "damping": 0.57,
+     "rivets": 0.17,
+     "gussets": 0.11,
+     "glue": 0.17,
+     "nuts": 0.13,
+     "touch_up": 0.12,
+     "fittings": 2.4
+    },
+    "total": 17.1,
+    "tube_m": 26.0,
+    "sheet_m2": 2.31,
+    "rivets": 331,
+    "road": {
+     "mass": 69.1,
+     "shelf_mpa": 72,
+     "shelf_sag": 1.8,
+     "upright_mpa": 26,
+     "sheet_mpa": 44,
+     "cross_mpa": 30,
+     "rail_mpa": 130,
+     "tube_reserve": 1.5,
+     "corner_rivet": 222,
+     "rail_rivet": 330,
+     "rivet_reserve": 1.6,
+     "bolt_pull": 936,
+     "bolt_shear": 451,
+     "door_latch": 96
+    }
+   }
+  }
+ },
+ "walls": {
+  "three_quarter": {
+   "bath wall": {
+    "kg": 11.9,
+    "mpa": 205,
+    "reserve": 0.5,
+    "bend": 76
+   },
+   "stair wall": {
+    "kg": 15.4,
+    "mpa": 205,
+    "reserve": 0.5,
+    "bend": 76
+   },
+   "bay panel 1": {
+    "kg": 5.1,
+    "mpa": 130,
+    "reserve": 0.8,
+    "bend": 20
+   },
+   "bay panel 2": {
+    "kg": 5.1,
+    "mpa": 130,
+    "reserve": 0.8,
+    "bend": 20
+   }
+  },
+  "one": {
+   "bath wall": {
+    "kg": 13.1,
+    "mpa": 126,
+    "reserve": 0.9,
+    "bend": 35
+   },
+   "stair wall": {
+    "kg": 16.8,
+    "mpa": 126,
+    "reserve": 0.9,
+    "bend": 35
+   },
+   "bay panel 1": {
+    "kg": 5.6,
+    "mpa": 80,
+    "reserve": 1.4,
+    "bend": 9
+   },
+   "bay panel 2": {
+    "kg": 5.6,
+    "mpa": 80,
+    "reserve": 1.4,
+    "bend": 9
+   }
+  },
+  "stock board": {
+   "bath wall": {
+    "kg": 13.3,
+    "mpa": 53,
+    "reserve": 2.2,
+    "bend": 21
+   },
+   "stair wall": {
+    "kg": 17.3,
+    "mpa": 53,
+    "reserve": 2.2,
+    "bend": 21
+   },
+   "bay panel 1": {
+    "kg": 5.3,
+    "mpa": 54,
+    "reserve": 2.1,
+    "bend": 9
+   },
+   "bay panel 2": {
+    "kg": 5.3,
+    "mpa": 54,
+    "reserve": 2.1,
+    "bend": 9
+   }
+  }
+ },
+ "drum_hz": {
+  "290 x 740": 23,
+  "290 x 370": 32,
+  "470 x 890": 10,
+  "470 x 445": 16,
+  "560 x 900": 7
+ },
+ "ten_blocks": {
+  "three_quarter": 120.5,
+  "one": 124.1,
+  "stock board": 124.2,
+  "ordered light board, 19 mm": 114.6
+ }
+}

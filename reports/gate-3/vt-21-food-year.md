@@ -1,5 +1,7 @@
 # VT-21: harvest over 52 weeks by crop, zone and season
 
+**OVERTAKEN, 25 December 2026. Do not quote the totals on this page.** They come from the food study's older model, which gave the lamps the sun before the battery, counted panels on wet ground and no loss of leaves. **New, for 2.28 m², six roof panels, no mushrooms (CALCULATED, in review):** 412 g a day on a hookup, 208 with at most 4 kWh a day extra, 31 (roughly 30 to 50) with no extra power for the garden, because beds die after more than four dark days in a row; never plugged in 1 to 21. The weeks, crops and growing times on this page still stand.
+
 **Question (SYS-013, SYS-014):** what does the garden give in each season, in five cities, with low, expected and high yields?
 **Result: FAIL at expected yields. No city reaches 800 g/day from March to October.** Expected 566 to 773 g/day in spring and summer. Winter's 300 passes with mushrooms, and fails without them in Minneapolis and Seattle. **SYS-013 (15 crops, six groups) passes in Denver, Phoenix and Atlanta while parked and with mushrooms. It fails by one weekly count of 35, the last of October, in Minneapolis and Seattle,** and without mushrooms everywhere. CALCULATED from ASSUMED yields; nothing has been grown.
 
@@ -75,7 +77,7 @@ Every city, season and crop with low, expected and high: `garden/year/vt21_crops
 ## Proposals
 
 1. **Use 6.4 weeks for a move,** 513 g/day, in DEC-021 and the target options (food study).
-2. **SAF-19 should cover shoots too:** two clean batches before the first raw meal, then twice a year (requirements).
+2. **SAF-19 should cover shoots too:** always cooked, no test lets them be eaten raw (changed 25 December, requirements).
 3. **SYS-013 needs a wording without mushrooms** if the owner leaves them out: jar sprouts, once tested, could take the sixth group, or five groups are enough (requirements, after the owner's choice).
 
 ## Needed from the food study

@@ -147,8 +147,8 @@ def test_ground_panels_are_never_wired():
     assert "E7" not in plan.STEPS and "groundpanels" not in plan.PARTS and "nothing in this plan connects them" in " ".join(plan.STEPS["R7"]["do"])
 
 def test_order_sheets_say_do_not_send():
-    d = ROOT / "manufacturing/order-sheets"; F = sorted(d.glob("[01]*.md")); assert len(F) == 10
-    for f in F + [d / "README.md"]:
+    d = ROOT / "manufacturing/order-sheets"; F = sorted(d.glob("[01][0-9]-*.md")); assert len(F) == 10
+    for f in d.glob("*.md"):                                              # the detail sheets 07a to 07e too
         t = f.read_text(encoding="utf-8"); assert "**DO NOT SEND." in t[:400], f.name
         for x in re.findall(r"\]\(([^)#]+)\)", t): assert x.startswith("http") or (f.parent / x).exists(), (f.name, x)
     for f in F:

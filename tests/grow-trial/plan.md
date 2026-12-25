@@ -1,5 +1,7 @@
 # Grow trial: plan
 
+**Overtaken in part, 25 December 2026:** yearly food totals on this page (such as 629, 620, 409 or 324 g a day) come from the food study's older model, with no loss of leaves. Newest figures: [garden care](../../garden/garden-care.md).
+
 **Status: planned. Nothing has been bought or started. It starts only when the owner says so.**
 
 **Question (SYS-013, SYS-014, brief 6.5):** do the crops that carry the food plan give what the crop model says, for each mole of light? Every yield in this project is ASSUMED. This trial replaces the most important ones with MEASURED numbers.

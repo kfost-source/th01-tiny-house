@@ -1,5 +1,7 @@
 # Quicker ways to anchor the house for one person
 
+> **Limits lowered on 2026-12-25 after the shell study's review.** Where this page names a higher wind, [anchors-or-not.md](anchors-or-not.md#shells-reviewed-limits) counts: people are out before a real gust of 15 m/s, not 22; sleeping up to a forecast of 3 or 6 m/s without straps, 8 with six. **By day too: without straps everybody is out before a real 10 m/s on wet or unknown ground, 13.5 on firm dry ground,** whatever the table of stops below says.
+
 > **On paper only. DO NOT BUILD FROM THIS.** Every minute is ASSUMED. Nobody has set or pulled one of these anchors for the project, and nothing here is called safe.
 
 **Question:** SAF-17 asks for anchors at every stop where people sleep. Each is pull-tested. What makes that quicker without holding less?

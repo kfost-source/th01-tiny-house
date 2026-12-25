@@ -119,6 +119,7 @@ At least 70% of the steam must leave (DEC-007). Both fans were already in the we
 | Dry it with the room machines | All water kept, but this is the case in which Atlanta and Minneapolis fail | Out |
 
 - **Cost in heat:** about 2.6 kWh/day of warm air in a Minneapolis January, or 1.4 kWh/day more electricity. Over the year 0.2 kWh/day or less. **That is on top of the winter shortage already reported**, which becomes about 10 kWh/day in Minneapolis in January.
+- **Newer (2026-12-25): [an opening of its own](../gate-2/hood-air.md).** Older:
 - **Replacement air:** 95 L/s needs about 0.055 m² of opening. Only the 480 mm desk window on the sun side suits: opened 115 mm it does it, and it is 3.5 m from the exhaust. The kitchen window is too close to the hood and the big sun window belongs to the closed garden.
 - **In deep cold the hood throws out about 5 kW while it runs**, more than the backup heater gives. So it stays off then: cook with lids, or not at all.
 - **The 70% is unproven** at both places until steam is measured.

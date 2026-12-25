@@ -1,40 +1,40 @@
 {
  "loads": {
   "front tank": {
-   "full_kg": 139,
+   "full_kg": 140,
    "rest": {
     "skin_mpa": 5.2,
     "foam_shear_mpa": 0.016,
     "sag_mm": 0.5
    },
    "at_3g": {
-    "skin_mpa": 15.5,
-    "foam_shear_mpa": 0.048,
+    "skin_mpa": 15.7,
+    "foam_shear_mpa": 0.049,
     "sag_mm": 1.6
    },
-   "edge_mpa": 32,
-   "hanger_n": 510,
-   "stop_n": 1089,
-   "side_n": 680,
-   "kg": 6.2
+   "edge_mpa": 33,
+   "hanger_n": 515,
+   "stop_n": 1100,
+   "side_n": 687,
+   "kg": 6.5
   },
   "rear tank": {
-   "full_kg": 75,
+   "full_kg": 71,
    "rest": {
-    "skin_mpa": 3.3,
-    "foam_shear_mpa": 0.01,
-    "sag_mm": 0.4
+    "skin_mpa": 3.1,
+    "foam_shear_mpa": 0.009,
+    "sag_mm": 0.3
    },
    "at_3g": {
-    "skin_mpa": 9.9,
-    "foam_shear_mpa": 0.029,
-    "sag_mm": 1.1
+    "skin_mpa": 9.2,
+    "foam_shear_mpa": 0.028,
+    "sag_mm": 1.0
    },
    "edge_mpa": 15,
-   "hanger_n": 274,
-   "stop_n": 585,
-   "side_n": 366,
-   "kg": 5.9
+   "hanger_n": 261,
+   "stop_n": 557,
+   "side_n": 348,
+   "kg": 6.1
   },
   "drinking tank": {
    "full_kg": 219,
@@ -51,27 +51,37 @@
    "row_n": 4215,
    "edge_mpa": 118,
    "arm_mpa": 38,
-   "webs": 3,
+   "tie_mpa": 61,
+   "tie_bolts_n": [
+    2949,
+    3451
+   ],
+   "bolts_a_place": 2,
+   "bolt_with_its_partner_lost_n": 5000,
+   "leg_mpa": 19,
+   "webs": 4,
    "up_n": 4297,
-   "web_share": 0.54,
-   "end_stop_each_n": 859,
-   "side_stop_each_n": 537,
-   "kg": 11.0
+   "strap_end_n": 2417,
+   "web_share": 0.78,
+   "one_end_stop_left_n": 2578,
+   "one_side_stop_left_n": 1611,
+   "kg": 15.0
   },
   "garden tanks": {
    "full_kg": 180,
    "webs": 4,
    "up_n": 3532,
-   "web_share": 0.33,
+   "strap_end_n": 2901,
+   "web_share": 0.93,
    "stop_n": 1413,
    "side_n": 883,
-   "kg": 1.7
+   "kg": 3.1
   },
   "vessels, feed tank, flush cup": {
    "kg": 0.8
   }
  },
- "straps_kg": 25.6,
+ "straps_kg": 31.5,
  "straps_kg_before": 15,
  "drains": {
   "D1": 0.23,
@@ -80,23 +90,24 @@
   "D3": 0.46,
   "D5": 0.52,
   "D6": 0.52,
+  "D8": 0.2,
   "D7": 0.52,
   "three vents, two and two joined at the ceiling, two through the roof": 1.12,
-  "six dry traps": 1.2,
-  "backwater valve and hand valve": 0.6,
+  "seven dry traps": 1.4,
+  "backwater valve and two hand valves": 0.8,
   "hose to pump the garden low": 0.3,
   "fittings": 0.8,
   "caps and hose ends": 0.5
  },
- "drains_kg": 8.1,
+ "drains_kg": 8.7,
  "drains_kg_before": 11,
  "first_drawing_pipe_kg": 7.3,
  "tanks_kg": {
-  "front": 16.7,
+  "front": 18.1,
   "front_before": 14,
-  "rear": 9.6,
+  "rear": 10.0,
   "rear_before": 8.4,
   "second_dump_valve": 0.8
  },
- "net_kg": 12.4
+ "net_kg": 20.7
 }

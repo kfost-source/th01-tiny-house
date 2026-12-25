@@ -20,7 +20,7 @@
 
 1. Water heater's breaker off, then the water breaker. **Open no tap.*** <!-- water, SAF-34 -->
 2. **Everybody 7 ft (2 m) away from the outlets: up to 149 °F (65 °C),** also hours later.* <!-- water, SAF-34 -->
-3. House level. Tank's lever to DRAIN until a minute after the last run: a part-full tank swings the house most. Then back to SHUT. The pipes stay full.* <!-- water -->
+3. House level to 1°. Tank's lever to DRAIN for at least 3 minutes and until one minute after the last run; a zero on the gauge is no proof. A part-full tank swings the house most. Then back to SHUT. The pipes stay full.* <!-- water -->
 4. Hand valve before the water heater shut, then its drain knob open. Empty? Shut.* <!-- water -->
 
 ## Mild move: on arrival

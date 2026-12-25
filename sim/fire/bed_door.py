@@ -106,6 +106,7 @@ def runs(d, jobs):
 def report():
     o = []; W = lambda *a: o.append(" ".join(str(x) for x in a)); d = draw(); w = I["headline_share"]; pc = lambda v: f"{v:.0%}"
     W("Which bed door in a fire? HAND SUM, CALCULATED from ASSUMED and SOURCED inputs. Not a fire model, not a proof of safety. Written by sim/fire/bed_door.py.")
+    W("IN DOUBT since 2026-12-25: every share with the bed door open. A coarse simulation loses the windows 54 to 58 s after the alarm, this sum almost never. See reports/gate-3/fire-simulation-yardstick.md.")
     W(f"{d['n']} random mixes, the same for every door. Shares are shares of our guesses, NOT chances of survival. Bedding and windows as chosen in DEC-038.\n")
     W("1 CHECK against options.py, kitchen fire, middle case, door shut 10 s after the alarm, and never"); c1 = check(); W(f"  first limit behind the door {c1[0]:.0f} s after the start, options.py {c1[1]:.0f}; with the door open {c1[2]:.0f}, options.py {c1[3]:.0f}\n")
     def table(title, **k):

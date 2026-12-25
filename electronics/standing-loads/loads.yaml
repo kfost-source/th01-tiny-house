@@ -1,0 +1,39 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Everything that is on around the clock, off the grid, no garden. w at the machine, bus as in electronics/power/system.yaml. src: S sheet or page, C counted, A ASSUMED.
+# counted: is it in the twin's day table already? people: true = protects people, not touched. half: share on battery half A.
+on_all_day:
+  alarms, gas and water sensors, escape lights: {w: 25.5, bus: 24 V, half: .66, src: A, owner: electrical and controls, people: true, counted: true, why: "fire, gas, leak and frost watch, way out in the dark"}
+  two inverters at rest:                {w: 13.75, bus: 48 V, half: .5, src: S, owner: electrical, people: false, counted: true, why: "11 W each; B already off 18 hours a day"}
+  small controllers and their sensors:  {w: 22, bus: 24 V, half: .5, src: A, owner: controls, people: partly, counted: true, why: "six boards at 2 W, coils 4, sensors 4, gateway and screen 2"}
+  refrigerator:                         {w: 18.75, bus: 24 V, half: 0, src: C, owner: daily power, people: false, counted: true, why: "food; 0.45 kWh a day, small model"}
+  tap valves held open:                 {w: 18, bus: 24 V, half: 1, src: A, owner: plumbing, people: partly, counted: true, why: "they fall shut without power: leak and scald guard; back to 28 W if no frugal hot valves are found"}
+  water heater keeping hot:             {w: 19, bus: 120 V, half: 1, src: C, owner: plumbing, people: true, counted: true, why: "0.4 to 0.5 kWh a day through the jacket; germ rule"}
+  air exchanger:                        {w: 16, bus: 120 V, half: 1, src: A, owner: climate, people: true, counted: true, why: "fresh air, SAF-14"}
+  standby of battery packs and 24 V converters: {w: 15, bus: 48 V, half: .5, src: S, owner: electrical, people: false, counted: true, why: "six old packs 7.7, two converters 7.7"}
+  battery and solar contactors:         {w: 12, bus: 48 V, half: .5, src: A, owner: electrical, people: true, counted: true, why: "held shut by power, so they open when it fails"}
+  home server:                          {w: 8.9, bus: 24 V, half: 1, src: A, owner: home server, people: false, counted: true, why: "screens, history, messages; the house runs without it"}
+  solar controllers at rest:            {w: 6, bus: 48 V, half: .5, src: A, owner: electrical, people: false, counted: true, why: "one forum figure"}
+  drinking pump, average:               {w: 5, bus: 24 V, half: .5, src: A, owner: plumbing, people: false, counted: true, why: "80 W for about 35 minutes a day is 2 W on average"}
+  other small fans, average:            {w: 5.4, bus: 24 V, half: .5, src: A, owner: climate, people: partly, counted: true, why: "0.13 kWh a day for all of them; which ones was never listed"}
+  phone network router:                 {w: 3, bus: 24 V, half: .5, src: S, owner: network, people: partly, counted: true, why: "carries warnings to a phone far away"}
+  bed fan, average:                     {w: 2.1, bus: 24 V, half: 0, src: A, owner: climate, people: true, counted: true, why: "fresh air at the bed while people sleep"}
+  two climate units waiting:            {w: 6.25, bus: 120 V, half: .8, src: A, owner: climate, people: partly, counted: false, why: "5 W each; the garden unit only 6 hours a day, as long as inverter B is on"}
+  bed door holder:                      {w: 3, bus: 24 V, half: .5, src: S, owner: bed fire, people: true, counted: false, why: "lets the bed door shut in a fire; 125 mA at 24 V by a maker's sheet (dormakaba); has its own battery (DEC-046), its charger's loss is not in"}
+  earth-leak sensors on the roof leads: {w: 3, bus: 24 V, half: .5, src: A, owner: electrical, people: true, counted: false, why: "three at 1 W"}
+unknown:      # on all day, no figure or no part yet; not in the sums
+  battery control boxes: "MG: 8.7 W each while on, as given by the battery thread; its sheet also names 5.6 W, for which model is not clear. RoyPow, the working choice: no figure found"
+  siren and night alarm board: "protects people; electrical is listing its current"
+  low carbon monoxide meter, water mist standing by: "protect people; no part chosen"
+better_figure:      # the table is too high; nothing is bought or switched
+  solar controllers at rest: {load: solar controllers at rest, w: 1.5, note: "maker's tables at 48 V: 10 mA and under 20 mA (S)"}
+  drinking pump: {load: "drinking pump, average", w: 2.0, note: "80 W x 35 minutes (C from A)"}
+if_chosen:      # in a row of its own
+  two MG battery boxes in place of the old packs: {load: standby of battery packs and 24 V converters, w: 25.1, note: "2 x 8.7 W instead of 7.7"}
+rest:      # what may rest; w is the new average, one step at a time; state: decided = by the coordinator, provisional, 2026-12-25; agreed = its owner says yes on paper; later = not now
+  taps shut from 22 to 6 h, a button opens them: {load: tap valves held open, w: 12.4, state: agreed, ask: plumbing, usd: 20, needs: "main valve not switched; owner switches it on, only on battery, not the default; the clock only shuts, in series behind the latches, and never feeds a reset; the button never overrides a trip, leak, frost or germ guard, opens cold water and the toilet's valve only, and can be pressed again without limit (burn or acid on the skin); in the morning cold first, hot 5 s later and only with pressure; daily flush between 6 and 22 h; relief valve PSV-102 fitted"}
+  travel and garden controllers asleep: {load: small controllers and their sensors, w: 18, state: decided, ask: controls, usd: 0, needs: "panel, water, climate and power controllers never sleep; the panel must know asleep from dead; the road contact wakes the travel controller at once"}
+  relay coils held with less current: {load: small controllers and their sensors, w: 19.5, state: decided, ask: controls, usd: 20, needs: "a coil that lets go must still fall to the safe side; shaking on the road and heat tested"}
+  other four controllers on frugal boards: {load: small controllers and their sensors, w: 18, state: later, ask: controls, usd: 80, needs: "not now: their code is under repair; no board chosen; never asleep, the watchdogs stay as they are"}
+  climate units cut off while idle: {load: two climate units waiting, w: null, worth: false, ask: climate, usd: 60, needs: "relay that closes without the controller when rooms leave 17 to 27 °C; not in frost; the maker's word that cutting power does no harm"}
+  inverters in the maker's economy setting: {load: two inverters at rest, w: 11, state: decided, ask: electrical, usd: 0, needs: "maker's manual: about 20% less; its data sheet: 7 instead of 11 W, which would double this; test with climate units and exchanger"}
+  frugal small computer as home server: {load: home server, w: 5.1, state: decided, ask: home server, usd: null, needs: "upper bound: 3.6 W idle with cables and nothing running, 1 to 2 for its disk; not measured under our own work, no model or price"}

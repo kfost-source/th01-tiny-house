@@ -1,9 +1,9 @@
 # The 800 g/day target: options for the owner
 
+**Overtaken on 2026-12-25.** Two reasons: these figures count eight solar panels on the ground, which may not be connected for now; and wherever the lamps ran on the house's own sun, the sums gave them all spare sun before the battery was charged, which was too kind. The figures with mushrooms are also not for the first build, which has none. Newest figures: [food-choices.md](food-choices.md).
+
 **The question (SYS-014):** the brief asks for 800 g of fresh food a day. The garden plan (DEC-021) gives about 630. Lower the target, add some weight, or pay for all of it?
 **Recommendation: option 1. Keep the plan and set the limit to 450 g/day from March to October in every city, moves included, and 300 over the winter.** Raise it after the grow trial. The house has little or no spare weight, and electricity limits the garden first. If you both like mushrooms, option 1b is the cheapest food there is.
-
-**This page is overtaken where it counts the ground panels.** The basis since 2026-12-25 is six panels fixed on the roof and no loose ones, because those may not be connected outdoors until a way without danger is shown. **The choices for the owner are now in [food-choices.md](food-choices.md).** The tables below count eight ground panels as out every day; they still show what weight, shelves and batches of mushrooms bring.
 
 How the place of the panels changes the plan (two batches of mushrooms, never moved, lamps in winter mode on outside power; `garden/solar_places.py`, CALCULATED, checked by someone other than the author):
 

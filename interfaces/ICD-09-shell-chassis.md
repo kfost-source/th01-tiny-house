@@ -16,6 +16,8 @@ Shorter gooseneck: body 7.4 m, about 2.3 m of it over the truck. The shell is on
 
 No bolt goes through floor or wall (cold bridge and leak). Steel, aluminium and glass fibre are kept apart by the glue strip or a washer.
 
+**Plates for everything screwed to walls, floor and roof from inside: one list, [fixing points](fixing-points.md).** They are glued in while the panels are made.
+
 ## 2. Loads that cross
 
 | Case | What crosses | State |
@@ -35,7 +37,7 @@ No bolt goes through floor or wall (cold bridge and leak). Steel, aluminium and 
 | Rails | Need web brackets or a closed section, because the open rail rolls. This is most of the 12 mm | Chassis |
 | Wheel covers | 42 mm of foam at least; the garden tank steps round them | Shell |
 | Underside of the floor | About 700 mm above the road, before the axle place is final | Chassis |
-| Battery box | Behind the wheels, x about 3,857 to 4,467 mm; its fire barrier must fit into the 140 mm floor. The backup heater now drawn there must move, and has no place | Trailer study, PROVISIONAL. **N-09** |
+| Battery | **Under the floor, two open frames between the rails by the wheels,** hung on the frame; sizes only from [ICD-14](ICD-14-floor-battery.md). The shell owes a floor without a hole over them. **The house floor counts as no fire barrier and, in a fire, as no gas seal** | Pack thread, PROVISIONAL. **N-09** |
 | Boxes at the front | Hang on the risers of the neck, not on the wall. 1,447 mm is free, 1,466 was drawn | Chassis, interior |
 
 ## 4. Heat, water and corrosion

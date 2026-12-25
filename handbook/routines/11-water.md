@@ -27,18 +27,11 @@ One person, about 8 minutes, no power needed. There is **no single handle.** Lab
 
 1. **After any drain: bottled water only, no tap, no shower.** What to do: [Tap water after a move](15-water-after-a-move.md).*† <!-- SAF-12, water, M-16 -->
 2. **Heater breaker still off.** All drain knobs shut, pump and filter in, then the frost lock reset. Water breaker on, for the pump. <!-- water -->
-3. The heater's hand vent open until water comes, then shut it. Rinse the hot pipe, below, heater still cold. Then each tap until no air comes; stand back, do not drink or wash with it. Only then the heater breaker.* <!-- water, SAF-34 -->
+3. The heater's hand vent open until water comes, then shut it. Then each cold tap until no air comes; stand back, do not drink or wash with it. Only then the heater breaker.* <!-- water, SAF-34 -->
 
 ## Rinsing the hot pipe
 
-Provisional: a single button RINSE ALL may replace this.* **After a filling you may do it. After the hot water has shut itself off: only the plumber,** because the cause must be found first. Buttons, lamp and labels exist on paper only.* <!-- water, SAF-18 -->
-
-1. All taps shut. Everybody 2 m (7 ft) away from the outlets. <!-- water -->
-2. Heater bay: open the knob marked RINSE. Press button 1.* <!-- water -->
-3. Hold the push valve marked COLD until the lamp shows: 2 L have run, all three thermometers under 104 °F (40 °C).* <!-- water -->
-4. Let go for 10 seconds. Lamp goes out? Stop: a hot valve leaks. Plumber.* <!-- water -->
-5. Hold it again, shut the knob, press button 2. Keep holding until the lamp is steady.* <!-- water -->
-6. Let go. The hot side opens by itself when the tank is hot enough.* <!-- water -->
+**One button, RINSE ALL, is planned and not designed.** Until it exists: no hot water after a drain.*† Everybody 2 m (7 ft) away from the outlets when it runs. <!-- water, SAF-18, M-52 -->
 
 ## Water on the floor
 
