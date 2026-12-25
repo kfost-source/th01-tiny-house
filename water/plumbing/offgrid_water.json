@@ -1,0 +1,188 @@
+{
+ "use": {
+  "shower": 24.0,
+  "basin": 8.0,
+  "kitchen": 12.0,
+  "to drink": 8.0,
+  "toilet": 8.0,
+  "cleaning": 2.0,
+  "dosing machine rinse": 4.2,
+  "old plant water": 2.9,
+  "plants, not caught": 2.4
+ },
+ "sum_l_day": 71.5,
+ "ways": {
+  "today": {
+   "litres_a_day": 71.5,
+   "days": {
+    "drinking": 2.8,
+    "grey": 2.8,
+    "kitchen": 3.1,
+    "toilet": 4.1
+   },
+   "ends_first": "drinking",
+   "lasts": 2.8
+  },
+  "today, toilet needs 12 L": {
+   "litres_a_day": 75.5,
+   "days": {
+    "drinking": 2.6,
+    "grey": 2.8,
+    "kitchen": 3.1,
+    "toilet": 2.8
+   },
+   "ends_first": "drinking",
+   "lasts": 2.6
+  },
+  "rain, dew or shower water for the toilet only": {
+   "litres_a_day": 63.5,
+   "days": {
+    "drinking": 3.1,
+    "grey": 2.8,
+    "kitchen": 3.1,
+    "toilet": 4.1
+   },
+   "ends_first": "grey",
+   "lasts": 2.8
+  },
+  "plant water changed every two weeks": {
+   "litres_a_day": 70.0,
+   "days": {
+    "drinking": 2.9,
+    "grey": 2.8,
+    "kitchen": 3.3,
+    "toilet": 4.1
+   },
+   "ends_first": "grey",
+   "lasts": 2.8
+  },
+  "garden rests": {
+   "litres_a_day": 62.0,
+   "days": {
+    "drinking": 3.2,
+    "grey": 2.8,
+    "kitchen": 4.6,
+    "toilet": 4.1
+   },
+   "ends_first": "grey",
+   "lasts": 2.8
+  },
+  "shorter showers, less at the taps": {
+   "litres_a_day": 58.5,
+   "days": {
+    "drinking": 3.4,
+    "grey": 4.0,
+    "kitchen": 3.6,
+    "toilet": 4.1
+   },
+   "ends_first": "drinking",
+   "lasts": 3.4
+  },
+  "thrift and plant water every two weeks": {
+   "litres_a_day": 57.0,
+   "days": {
+    "drinking": 3.5,
+    "grey": 4.0,
+    "kitchen": 3.9,
+    "toilet": 4.1
+   },
+   "ends_first": "drinking",
+   "lasts": 3.5
+  },
+  "the same, and 8 L of other water for the toilet": {
+   "litres_a_day": 49.0,
+   "days": {
+    "drinking": 4.1,
+    "grey": 4.0,
+    "kitchen": 3.9,
+    "toilet": 4.1
+   },
+   "ends_first": "kitchen",
+   "lasts": 3.9
+  },
+  "thrift and garden rests": {
+   "litres_a_day": 49.0,
+   "days": {
+    "drinking": 4.1,
+    "grey": 4.0,
+    "kitchen": 5.9,
+    "toilet": 4.1
+   },
+   "ends_first": "grey",
+   "lasts": 4.0
+  },
+  "thrift, garden rests, 8 L of other water": {
+   "litres_a_day": 41.0,
+   "days": {
+    "drinking": 4.9,
+    "grey": 4.0,
+    "kitchen": 5.9,
+    "toilet": 4.1
+   },
+   "ends_first": "grey",
+   "lasts": 4.0
+  }
+ },
+ "dew_l_day": {
+  "Denver": {
+   "mean": 0.0,
+   "best_month": 0.0,
+   "months_without": 12
+  },
+  "Minneapolis": {
+   "mean": 1.1,
+   "best_month": 4.6,
+   "months_without": 8
+  },
+  "Seattle": {
+   "mean": 0.5,
+   "best_month": 2.7,
+   "months_without": 9
+  },
+  "Phoenix": {
+   "mean": 0.5,
+   "best_month": 2.9,
+   "months_without": 9
+  },
+  "Atlanta": {
+   "mean": 2.6,
+   "best_month": 7.7,
+   "months_without": 6
+  }
+ },
+ "rain": {
+  "Phoenix": {
+   "mean_l_day": 6.6,
+   "l_a_wet_day": 73,
+   "wet_days": 33
+  },
+  "Denver": {
+   "mean_l_day": 14.1,
+   "l_a_wet_day": 61,
+   "wet_days": 84
+  },
+  "Minneapolis": {
+   "mean_l_day": 29.1,
+   "l_a_wet_day": 89,
+   "wet_days": 119
+  },
+  "Seattle": {
+   "mean_l_day": 36.2,
+   "l_a_wet_day": 85,
+   "wet_days": 156
+  },
+  "Atlanta": {
+   "mean_l_day": 46.4,
+   "l_a_wet_day": 146,
+   "wet_days": 116
+  }
+ },
+ "shower_water_to_toilet_days": {
+  "grey": 3.7,
+  "drinking": 3.1,
+  "kitchen": 3.1,
+  "toilet": 4.1,
+  "lasts": 3.1
+ },
+ "carried_away_for_one_more_day_l": 61.1
+}

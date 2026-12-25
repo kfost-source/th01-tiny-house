@@ -27,7 +27,7 @@
  },
  "drinking tank walls 5 mm": {
   "litres": {
-   "drinking": 203,
+   "drinking": 202,
    "toilet": 33,
    "grey": 89,
    "kitchen": 65
@@ -43,7 +43,7 @@
   },
   "kg_total": 75.7,
   "days": {
-   "drinking": 2.9,
+   "drinking": 2.8,
    "drinking_without_garden": 4.0,
    "toilet": 2.8,
    "grey": 2.8,
@@ -53,7 +53,7 @@
  },
  "drinking 150 L": {
   "litres": {
-   "drinking": 152,
+   "drinking": 153,
    "toilet": 33,
    "grey": 89,
    "kitchen": 65
@@ -69,7 +69,7 @@
   },
   "kg_total": 73.4,
   "days": {
-   "drinking": 2.1,
+   "drinking": 2.2,
    "drinking_without_garden": 3.0,
    "toilet": 2.8,
    "grey": 2.8,
@@ -79,7 +79,7 @@
  },
  "all about two days": {
   "litres": {
-   "drinking": 143,
+   "drinking": 145,
    "toilet": 24,
    "grey": 66,
    "kitchen": 46
@@ -105,7 +105,7 @@
  },
  "all about one and a half days": {
   "litres": {
-   "drinking": 108,
+   "drinking": 109,
    "toilet": 19,
    "grey": 50,
    "kitchen": 35
@@ -131,7 +131,7 @@
  },
  "one day": {
   "litres": {
-   "drinking": 74,
+   "drinking": 76,
    "toilet": 14,
    "grey": 36,
    "kitchen": 26
@@ -147,7 +147,7 @@
   },
   "kg_total": 49.2,
   "days": {
-   "drinking": 1.0,
+   "drinking": 1.1,
    "drinking_without_garden": 1.5,
    "toilet": 1.2,
    "grey": 1.1,

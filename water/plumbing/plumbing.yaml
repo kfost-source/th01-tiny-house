@@ -179,9 +179,9 @@ used_tanks:                  # litres are worked out in empties.py from these wa
   # two full walls along the house, against water that swings at the house's own rate (sway study). Toilet water in the middle, grey on both sides; two 40 mm tubes welded through the toilet chamber, one at the floor and one at the top, join the grey sides, so one valve empties both
   rear:  {box: [3760, 4435, 500, 1723, -290, -140], wall_mm: 4, was: "greywater tank 900 x 1300, 120 L nominal", walls_y: [860, 1290], drain: "1 1/2 in"}      # each wall with a 40 mm hole at the floor and one at the top
 water_tanks:                 # for tanks.py; only these lengths need to change when layout's redraw is ready
-  drinking: {x: [2170, 3280], y_low: [262, 760], y_step: 60, z: [150, 208, 500], wall_mm: 6, air_mm: 20}
+  drinking: {x: [2170, 3280], y_low: [262, 760], y_step: 60, z: [150, 208, 500], wall_mm: 6, air_mm: 20, fall: 0.02}      # fall: 2% both ways to the drain corner, adopted 2026-12-25, tanks-run-dry.md
   garden: {wall_mm: 4, boxes: {"garden tanks": [1610, 1970, 5, 795, 0, 490], "garden tanks 2": [1970, 2162, 255, 800, 0, 490]}}
-held_after_drain_l: 2.3      # stays in the drinking tank with 1 degree of lean, tanks.md
+held_after_drain_l: 2.3      # stays in the drinking tank with 1 degree of lean and the old floor falling 1%; kept as the careful figure for the peroxide sum. With 2%: run_dry.json
 level_reading:               # SAF-05: the departure check may trust "empty" only when all three say so
   - "pressure at the tank's lowest point, through a tube outside the waste"
   - "sensor strip on the outside of the wall; it reads through 4 or 5 mm of plastic. If the two differ by more than 5 L, or one is lost: not empty"
@@ -191,8 +191,9 @@ used:                        # fixture: where the water leaves the fixture (cent
   - {id: D2, a: "Basin, dry trap", fixture: [1025, 685], at: [670, 870], into: "front, grey", size: "1 1/4 in", m: 1.0}
   - {id: D4, a: "Toilet, straight down", fixture: [300, 1227], at: [300, 1227], into: "front, toilet", size: "3 in", m: 0.3}
   - {id: D3, a: "Kitchen sink, dry trap", fixture: [4456, 1866], at: [4340, 1635], into: "rear, kitchen", size: "1 1/2 in", m: 0.6}
-  - {id: D5, a: "Garden tray, hand valve shut, dry trap, backwater valve; joins D6 behind it, one hole in the floor", fixture: [3560, 600], at: [4340, 590], into: "rear, kitchen", size: "1 1/4 in", m: 0.8}
+  - {id: D5, a: "Garden tray, hand valve kept shut (a dry trap alone does not hold back refrigerant), backwater valve; hole through the garden wall sealed gas-tight; clear of the dosing machine's wheels and feet; joins D6 behind it, one hole in the floor", fixture: [3560, 600], at: [4340, 590], into: "rear, kitchen", size: "1 1/4 in", m: 0.8}
   - {id: D6, a: "Dosing machine, open drop, dry trap", fixture: [3866, 520], at: [4340, 590], into: "rear, kitchen", size: "1 1/4 in", m: 0.8}
+  - {id: D8, a: "Garden's feed tank under the stairs, hand valve HV-106 kept shut, dry trap; joins D7 behind its trap, one hole in the floor", fixture: [560, 1680], at: [600, 1680], into: "front, grey", size: "1 1/4 in", m: 0.3}      # opened by hand only, and only if 25 L are free below. Tank box x 430-700, y 1650-2140, z 60-360, interior/concepts.yaml
   - {id: D7, a: "Funnel of the heater's relief valves, metal pipe, dry trap", fixture: [200, 1750], at: [600, 1680], into: "front, grey", size: "1 1/4 in", m: 0.8}
 used_l_day: {"front, toilet": 12, "front, grey": 32, "rear, kitchen": 21}      # toilet sized for 12, 8 likely; shower 24 and basin 8; kitchen 12, cleaning 2, dosing machine 4.2, old plant water 2.9
 # Water that stays in a part after draining. Litres ASSUMED. breaks: what a freeze may crack
@@ -210,6 +211,11 @@ drain:
   tank_bore_mm: 38
   tank_hose: {m: 2.5, outlet_z: -0.30, k: 4.4, f: 0.026}      # hose to a point 2 m from the steps; entry, valve, three bends and exit, wall friction. ASSUMED
   tank_area_m2: 0.65         # stepped tank, mean over its height: low part 1,110 x 498 from z 0.155, 192 wide over the wheel cover from z 0.21, less walls and corners. 200 L stand about 0.31 m high
+quick_drain:                 # adopted provisionally 2026-12-25 (coordinator); reports/gate-2/quick-frost-drain.md. The steps below still describe the single knobs
+  handles: {water bay: [DV-106, DV-104, DV-102, DV-105], heater bay: [DV-103, DV-107], kitchen: [DV-108, DV-109]}      # quarter turn, beside the frost valves, which still open by themselves
+  heater_drain_bore_mm: 12.07      # 1/2 in ball valve beside DV-103
+  switches: 3                # one on each handle; while the heater bay's is not shut, XV-105 and XV-106 get no power, by wire, as with ZS-107
+  kg: 1.7                    # ASSUMED
 steps:                       # one person, NO POWER needed. act: minutes of hands, ASSUMED. after: which steps must be done. run: minutes it drains alone, from empties.py. wait: not before all sections are empty
   - {id: 1, what: "Send everyone 2 m away from the outlets under the house: up to 65 °C. Heater breaker and water breaker off. Every spring valve shuts by itself", act: 0.5, after: []}
   - {id: 2, what: "Water bay: lever of the tank valve HV-101, then the four knobs DV-106, 104, 102, 105 half a turn", act: 0.75, after: [1], run: [tank, suction, pump, cold, hot]}

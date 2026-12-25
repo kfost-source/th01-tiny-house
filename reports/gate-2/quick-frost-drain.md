@@ -7,7 +7,7 @@
 - **All water in 10 minutes: no.** The service study's 38 minutes become about 69 in gloves. 27 of the 38 are the dirty tanks at a sewer and the dosing machine.
 - **Drinking water, heater and toilet: about 9 minutes in gloves on paper,** with linked handles and a wider drain at the heater, the pump left in place. With the pump carried out 10.5. With hands a third slower 12 to 14. **So 10 minutes are possible, not shown.**
 - **Today's design misses it:** the listed 8 minutes with warm hands are about 14 in gloves.
-- **What stays aboard must be able to freeze, or stay warm.** Garden tanks in foam stay above 0 °C for 24 hours, on paper. **Dirty tanks, the garden's feed tank and the dosing machine are not solved.**
+- **What stays aboard must be able to freeze, or stay warm.** Garden tanks in foam stay above 0 °C for 24 hours, on paper. **Dirty tanks and the dosing machine are not solved.** The garden's feed tank now has a drain, but only if the front tank has 25 L free.
 - **Without the diesel heater nothing gives heat when all house power is lost.** Then the first half of SAF-22, 18 °C for 24 hours at -37 °C, is missed as well. Draining saves pipes, not people: **in that case leave first.**
 
 ## Why gloves count nearly double
@@ -43,7 +43,7 @@ One quarter-turn handle in each place moves all drains there together. The frost
 | Way | Gloves, min | Weight, price | Verdict |
 | --- | --- | --- | --- |
 | Eight knobs, each alone, the same work | 10.4 | 0 | Too slow |
-| **Three linked handles, wider heater drain** | **8.7** | 8 small ball valves, three bars, three switches: 1.7 kg, $250 (ASSUMED) | **Proposed** |
+| **Three linked handles, wider heater drain** | **8.7** | 8 small ball valves, three bars, three switches: 1.7 kg, $250 (ASSUMED) | **Adopted provisionally** |
 | Blowing out with a 12 V compressor, after draining | 20 more | [2.2 kg, $109](https://viaircorp.com/products/89p-rvs-portable), up to 20 A | **For winter storage, not for an emergency.** Needs power. At most [30 psi](https://www.keystonerv.com/owners-how-to/plumbing-winterizaton--compressed-air-method) (2 bar), says a trailer maker, whose whole job takes about two hours. The only way that clears mixers and check valves |
 | RV antifreeze pumped through all pipes | not counted | about 4 L, [3.8 kg a gallon](https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/JC_Whitlam_AF1_Specification_Sheet.pdf) | **No:** needs pump and power, feeds germs, and has to be rinsed out |
 | The same, half a litre into the toilet | in step 6 | 1 L aboard, 1 kg | **Worth trying.** The maker's figures are for bursting, not freezing: -46 °C pure, -23 half mixed with water. It turns to ice at -29 and -9. Whether it reaches flush pump and valve is not shown |
@@ -59,7 +59,7 @@ One quarter-turn handle in each place moves all drains there together. The frost
 | Lamp and flow meter 0.02 L | Drains through | Not shown |
 | **Garden tanks, full (155 L)** | Stay, with 30 mm of foam and lids | Above 0 °C, if they start at 18 °C and lose no more than assumed (CALCULATED). Pumps and pipes of the loops are not in the sum. The plants die |
 | Garden tanks pumped low (25 L) | Stay | **Freeze after 11 to 16 hours** |
-| **Garden's feed tank, 25 L** | **Stays: it has no drain yet,** and its water may not go on the ground | Freezes within hours; pump P-501 may crack |
+| **Garden's feed tank, 25 L** | **Runs by hand valve HV-106 into the shower side of the front tank,** if 25 L are free there; about 2 minutes, alone. Its water may not go on the ground | If the front tank is full it stays, freezes within hours, and pump P-501 may crack |
 | Garden's channels and mats | Run back into the tanks | Not looked at |
 | **Dirty tanks, up to 187 L** | Stay | **Freeze after a few hours.** Room for the ice at the 90% stop; not tested, valves are the weak point |
 | **Dosing machine, up to about 59 L** | Stays. Emptying it takes 15 minutes, 27 in gloves | **Not known.** Its acid is in there or beside it: thaw only with goggles, behind its tray |
@@ -81,6 +81,6 @@ This is softer than "all water in 10 minutes", so **Kurt decides.**
 3. Dosing machine: which parts hold water, and can it be left to freeze?
 4. Layout: the kitchen handle within reach without emptying the cupboard; drain outlets 2 m from the glass door.
 
-5. Feed tank: a drain into the rear dirty tank, 25 L.
+5. Draw the three handles and their switches; the plan records them, no picture shows them.
 
 Sums: `water/plumbing/drain_time.py`; freezing times `water/plumbing/freeze.py`. **Review:** one separate reviewer, 8 points. The worst: the wait for the heater was missing, the handles got credit for work left out, and a second heater drain would have got round a scald guard. All acted on; this version was not reviewed again.
