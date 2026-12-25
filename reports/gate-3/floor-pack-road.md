@@ -12,7 +12,7 @@
 2. **Open on purpose,** so that a failing battery's gas can leave: no closed tray, no board round the battery, no shield under it, no jacket.
 3. **What lets gas out lets flames in.** With fire gas of 650 °C under the whole battery its outer cells pass 80 °C after about 5 minutes and 130 °C after about 14. **60 minutes of tyre fire are not shown.** The rail lasts 21 to 35 minutes with a shield on both faces, a bare one about one.
 4. **A side crash is held to about 19 km/h by a car, not 30.** No speed is shown from behind.
-5. **Weight, everything found so far in it: low tubes 496 kg with EPT and 536 with RoyPow, high tubes 535 and 575.** Not agreed yet. **400 kg is not reached,** see [High or low](#high-or-low-the-count-so-far).
+5. **Weight, with everything found so far: low tubes about 499 kg with EPT and 539 with RoyPow, high tubes about 527 and 567.** Not agreed yet. **400 kg is not reached,** see [High or low](#high-or-low-the-count-so-far).
 6. **After any crash, hard knock, flood or fire near it: nobody in the house, no charging, 40 m away, until a trained person has opened it.**
 
 ## Which rules look at this, and which don't
@@ -72,25 +72,40 @@ x behind the hitch pin, z above the road, mm. "Yes" means on paper.
 
 ### High or low: the count so far
 
+**Both pass 100 kN from the side by hand. Low needs no extra part; high needs steel angles fitted tight at the rail. Low is about 28 kg lighter.** Both counted the same way: a 600 mm wide plate pushes on the rail's outside, half on each flange; plastic, flange ends held fast, aluminium 240 N/mm² with no weld near. Nothing simulated.
+
 | | Low, 336 to 416 mm | High, 558 to 638 mm |
 | --- | --- | --- |
-| Whole battery, EPT / RoyPow | **496 / 536** | 535 / 575 |
-| MG RS230 | doesn't fit | 526, guard ends at 284 mm |
-| 100 kN from the side | Lower flange held by the tubes. The upper one spans 1,100 mm and holds 54 kN of the 50 it gets; **with one strut of 50 x 50 x 3 for each half at the rails' top 73** | The thin web bends at about 51 kN a tube, 24 beside a weld. **Pad plates needed** |
-| Side hit by a car, first sum | 16 km/h with the strut, 14 without | 19 with the pads |
-| Open ends for gas | 0.35 m², 0.25 where the strut is | 0.27 m² |
-| Jack at the guard's edge | Straight into the tube | Over 20 posts, which dent the tube |
-| Second hold if bolts or angles fail | Angles can hook over the rail's lower flange | A strap of its own |
+| **What fails first** | The rail's upper flange: it bends between the cross-members, 1,100 mm apart | The rail's thin web: the tube pushes through it |
+| **At how much, as drawn** | **About 174 kN; first yield at 99.** Pushed at one point instead of over 600 mm: 108 | **About 70 kN** (51 kN a tube by a separate reader, one tube can get 73 of 100). Beside a weld about 33 |
+| Next weak place | The tube's end, only 21 mm high on the rail: 90 kN; it gets 50, or 72 if the push comes at 480 mm | The rail rolls, because the tube's middle is 51 mm over the rail's |
+| **Lightest cure** | None needed. For more: one strut of 50 x 50 x 3 for each half at the rails' top, 13 kg for both | **Steel angles 100 x 50 x 6 as high as the web, fitted tight between both flanges:** 300 of 355 N/mm², about 118 kN. 3 kg more than aluminium ones. The eight pad plates of 19 kg are then not needed |
+| Whole battery, EPT / RoyPow, on the pack thread's new list (546 / 586) | **about 499 / 539** | about 527 / 567 |
+| Open ends for gas | 0.35 m² | 0.27 m² |
+| Jack at the guard's edge | Straight into the tube | Over 20 posts |
+| MG RS230 | Doesn't fit: its tubes would sit under the rail | Fits with 30 mm of air over the guard |
 
-- **Low weighs 39 kg less and is simpler, so we recommend it for RoyPow and EPT.** Its price is about 3 km/h in a side crash. Both speeds are hand sums, so the simulation decides.
-- **We don't count on the joint of floor and rail** to hold the rail's top: 50 kN on a few bolts in thin glass-fibre skins isn't shown.
-- **In the low figure:** 143.4 from the table under Weight, two struts 13, the frame's own cross-member at 3,703 which the high version replaces 11, second holds 4, and 325 or 365 for the rest of the pack list. **In the high one:** pack list 505 or 545 and about 30 that a separate reader found missing (pads, posts' heads, steel angles, second holds; ESTIMATED).
-- **From the same reading, taken in for both:** steel angles, never aluminium; a hook over the rail's lower flange at every tube end that alone carries the half at 4.5 g, 8 kN; slots of 12 x 50 mm every 30 mm instead of 20 every 50, so that no rod of 15 mm gets through (open area the same; the prepared simulation still has 20); 185 kg for one half instead of 160, so loads are 16% higher than in our table.
-- **A jack springs the tube 14 mm, and 6 mm above the battery lies the fire floor.** In the low version the battery hangs 10 mm lower, 16 mm above and 37 below. After any jack mark: look at the fire floor.
+- **We recommend low for RoyPow and EPT.** The cars' speeds given elsewhere, 14 to 19 km/h, are for a hit at one point and are the worst case for low tubes.
+- **We don't count on the joint of floor and rail** to hold the rail's top. If it does, that is reserve.
+- **Low against high, kg:** tubes 53.4 against 55.3, angles 16.6 both, frame 24 against 40, guard 34.2 both, posts with heads 0 against 21, second holds 4 both, the frame's own cross-member at 3,703 11 against 0. **143 against 171.**
+
+**Where the 100 kN come from, and what the rules ask:**
+
+| Rule | Side | For a trailer like ours? |
+| --- | --- | --- |
+| UN R100, battery test | **100 kN on the battery itself.** We borrowed the number and put it on the rail, so that the battery feels nothing. Only for cars and vans (M1, N1), and the force may be replaced by one from the car's own crash data ([Australian copy of the rule](https://www.legislation.gov.au/F2023L01529/asmade/2023-11-20/text/1/pdf), read in part). The plate of 600 mm is from memory | No, cars and vans with electric drive |
+| [UN R73](https://digitallibrary.un.org/record/665146/files/%5BE_%5DECE_TRANS_WP.29_GRSG_2009_18-EN.pdf), side guards of lorries and trailers | **1 kN** on a disc of 220 mm, bending 150 mm at most. For cyclists and people on foot, not for cars | Classes N2, N3, O3, O4 in countries that use UN rules; not the US |
+| US side underride | **Nothing.** "There are currently no Federal requirements for side underride guards on trailers" ([notice of 2023](https://www.govinfo.gov/content/pkg/FR-2023-04-21/html/2023-08451.htm)). Tests with cars were run at 35 and 40 mph (56 and 64 km/h); no force is given | Under study for new trailers over 10,000 lb |
+| FMVSS 305a | No crash test over 4,536 kg | Trailers not named |
+
+So **100 kN is our own choice,** a hundred times the published side guard for trailers, and far below what a car at 35 mph brings. It stands for "the battery isn't touched in a slow hit", no more.
+
+- **From the separate reading, taken in for both:** steel angles, never aluminium; a hook over the rail's lower flange at every tube end that alone carries the half at 4.5 g, 8 kN; slots of 12 x 50 mm every 30 mm instead of 20 every 50, so that no rod of 15 mm gets through (open area the same; the prepared simulation still has 20); 185 kg for one half instead of 160, so loads are 16% higher than in our table.
+- **A jack springs the tube 14 mm, and 6 mm above the battery lies the fire floor.** Posts can't lead it to the tube's ends without another beam. So the battery hangs 10 mm lower: 16 mm above it, and 37 or 30 over the guard. After any jack mark: look at the fire floor.
 
 ### Tubes high: the pack thread's pick
 
-Tubes at 558 to 638 mm, 80 x 60 x 2.5, guard on hangers below them (`gate2/floor-pack` 76b739d). **Better in a side crash:** the push runs from rail to rail at half the rail's height. One tube buckles at about 400 kN, so 100 kN pass. **On one condition: the tube's end touches the rail's web,** over a thin plastic plate. Then angles and bolts take almost nothing. The 21 N/mm² we gave for the web were wrong: they counted the hollow tube as solid. Its wall presses with 95 N/mm² at 4 mm, and the web bends (separate reader), so it needs pad plates. With a gap, angle and bolts would have to carry 100 kN, and they can't.
+Tubes at 558 to 638 mm, 80 x 60 x 2.5, guard on hangers below them (`gate2/floor-pack` 76b739d). **Better in a side crash:** the push runs from rail to rail at half the rail's height. One tube buckles at about 400 kN, so 100 kN pass. **On one condition: the tube's end touches the rail's web,** over a thin plastic plate. Then angles and bolts take almost nothing. The 21 N/mm² we gave for the web were wrong: they counted the hollow tube as solid. Its wall presses with 95 N/mm² at 4 mm, and the web bends (separate reader), so it needs the steel angles above, fitted tight. With a gap, angle and bolts would have to carry 100 kN, and they can't.
 
 **High tubes shut the top of both ends.** The tube reaches to 1 mm under the fire floor, so nothing is open over it. Below it 0.27 m² are left at each end with the posts and 40 mm of air over the guard, 0.24 with 20 mm, instead of the 0.35 the bed fire thread counted with. And about 30 litres under the fire floor, between the tubes, have no way out upward. **Counted again by the bed fire thread: still open enough for one cell, about 0.05 to 0.06 bar.** The 30 litres stay burnable, so no plug, joint or switch there.
 
