@@ -146,27 +146,18 @@ Checked against `gate2/interior-short` 3e8c066, by its numbers, not in CAD.
 | --- | --- |
 | Round the rear of the skylight | Blocked: 9 mm between the last far panel and the crosswise one, and the hold-down wires use the roof's edges |
 | Through the skylight's curb | Possible, but ends in the wet garden, and needs a pipe across the whole ceiling |
-| **A lane under the far row, then the door-side wall into the power bay** | Works on paper |
+| **Through openings in the strips under the far row, then the door-side wall into the power bay** | Works on paper |
 
-- **Lane:** a 40 mm gap in the glass-fibre strips under the three far panels, at y 1,800 to 1,840, 25 mm high, along the house. It takes away 4% of the glue there: the roof thread's factor 2.05 becomes about 1.97. Strip ends are tapered, or they start to peel. **The roof thread must agree.**
-- Sun-side panels: leads run across the house between two strips and join the lane. Crosswise panel: straight forward into the lane.
+- **Openings, not a gap** (roof thread, `roof-panel-mounts.md` section 7 on `gate2/roof-mounts-test-load`): each hollow glass-fibre strip under the three far panels keeps its top and all its glue. Only its two sides get an opening 40 mm wide and 18 high, at y 1,800 to 1,840, with a rubber sleeve. My earlier 40 mm gap took 4% of the glue; with one line open the panel then held less than the wind pulls. Sketch: [roof-leads.svg](../../electronics/power/roof-leads.svg).
+- **Room:** the sleeve (1.5 mm, A) leaves 37 x 15 mm: four leads of 8 mm side by side need 32. **Plugs do not pass** (about 19 mm thick, A), so they are put on after threading. The leads go in before the panel is glued.
+- **Strength of a strip's top over the opening,** by hand, SAF-08 with the upper wind: 22 N/mm² in 1 mm of glass fibre, against about 150 (A). The sides and the glue line next to the opening are not calculated; the roof thread adds one such strip to its pull test.
+- Sun-side panels: leads run across the house between two strips and join the others at the openings. Crosswise panel: straight forward through the openings.
 - **Out:** between two strips to the door side at x about 3,200, over the roof's edge, a drop loop, then level through the wall at z about 2,380 into the bay. A small cover in a 30 mm pocket, so the house gets no wider. It can be seen from a ladder. Metal pipe or box from there to the cut-offs.
-- **Bend radius 64 mm or more** (8 times an 8 mm lead, A). Between two strips 113 mm or more are free. **Edges:** rubber lip on every strip end, a rounded sill 15 mm at the roof's edge, sleeves, a clip every 300 mm, nothing touching the panel's back.
+- **Bend radius 64 mm or more** (8 times an 8 mm lead, A). Between two strips 113 mm or more are free. **Edges:** a sleeve in every opening, a rounded sill 15 mm at the roof's edge. The strips carry the leads every 153 mm, so no clips under the panels. Nothing touching the panel's back.
 - **Usual solar wire is not enough here.** Under the panels it gets 71 to 87 °C, plus its own warmth. A 90 °C wire may carry 41% at 80 °C and 29% at 85 °C ([table](https://www.elliottelectric.com/StaticPages/ElectricalReferences/ElectricalTables/ambient-temperature-correction-factors.aspx), S), nothing above. 8 AWG then gives 16 A at 85 °C, and a string asks for 16.8 with the code's margins. **So 8 AWG of a kind for 105 °C or more, wet and in the sun, plugs too; none is chosen.** About 1 kg more, not in the table.
 - **Open:** the shutdown units. They are 23 mm thick, fit in the 25 mm gap with 2 mm to spare, and are rated to 75 °C at full current ([sheet](https://ressupply.com/documents/tigo/TS4-A-F_Data_Sheet.pdf), S). It gets hotter there. Free, airy place: the sun side beside the skylight, 124 mm wide.
 
-**Steel hold-down wires at the skylight. A proposal for the roof thread:** on that side the wire ends in a flat steel hook, 5 mm thick and 80 mm wide, that goes round the panel's edge and down to a foot laminated **under** the panel. With 1 mm of rubber on each side it needs 7 mm, 8 with tolerance; 12 mm are free in front and 13 on the door side (CAD). The 2.5 mm wire is fixed to the hook's lip above the panel, so no wire lies in the gap. All tightening is done on the free side. The sizes are below. The other ways are a skylight 30 mm narrower, or nothing under the wires there.
-
-| Hook, for the CAD draft | Size, all ASSUMED |
-| --- | --- |
-| Plate | 5 mm thick, 80 mm wide, duplex stainless steel (gives way at about 450 N/mm²) |
-| Foot | 120 mm long, from the outside of the upright inwards under the panel, flat on the roof's skin, 2 mm of glass fibre laminated over it. Bend at the foot 10 mm inside radius |
-| Upright | 40 mm high over all: strip 25, glue 6, panel 3, rubber 1, lip 5 |
-| Lip | 20 mm long over the panel's edge, welded on square, with a slot for the wire's end |
-| Place | One in each space between two glass-fibre strips, 93 mm wide there. **The wires were planned every 170 mm and the strips every 153, so the wires must follow the strips.** None fits between the two strips 70 mm apart at each end |
-| Weight | About 0.55 kg each, not in any list |
-
-By hand (CALCULATED), 1.6 kN sideways at 38 mm height and 0.2 kN up: 182 N/mm² in the plate, a factor of 2.5. At the foot's edge 0.34 N/mm² pull on the roof's foam, which holds 1.1 (S), a factor of 3.2 as an even wedge; real peeling at the edge can be several times worse and needs a pull test. Whether the lip shades cells is not known. The roof thread must agree.
+**Steel hold-down wires at the skylight: no hook.** The skylight gets 35 mm narrower instead (coordinator; roof thread, section 7), so the wires end low on the roof as on the other side. The steel hook proposed here before is withdrawn. All wires follow the strips, every 153 mm.
 
 ## 72 hours without sun (SYS-003)
 
