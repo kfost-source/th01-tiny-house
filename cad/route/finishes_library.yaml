@@ -31,3 +31,6 @@ FIN-QO-CURTAIN:  {material: none, color: [0.740, 0.700, 0.610], roughness: 1.00,
 FIN-QO-BATHFLOOR: {material: none, color: [0.520, 0.480, 0.400], roughness: 0.60, metallic: 0.0, pattern: sand, label: ASSUMED}
 FIN-QO-MIRROR:   {material: glass, color: [0.900, 0.910, 0.900], roughness: 0.02, metallic: 1.0, label: ASSUMED}
 FIN-QO-WALL:     {material: none, color: [0.800, 0.780, 0.710], roughness: 0.92, metallic: 0.0, pattern: paint, label: ASSUMED}
+# asked for by the dosing machine's model; steel, stop red and screen black are FIN-QO-STEEL, FIN-QO-SAFETY and FIN-QO-BLACK
+FIN-QO-YELLOW:   {material: none, color: [0.850, 0.560, 0.020], roughness: 0.40, metallic: 0.0, label: ASSUMED}
+FIN-QO-TANK:     {material: polyethylene, color: [0.860, 0.870, 0.840], roughness: 0.35, metallic: 0.0, see_through: 0.55, label: ASSUMED}

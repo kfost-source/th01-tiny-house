@@ -121,7 +121,7 @@ def model(p):
     add(4082, "Food drawer, folded steel", tray(pw - 40, q[3] - q[2] - T - 10, dh - 50, 1.0, 6), [(x + 18, y + T, z + 12) for x, y, z in at], "FIN-QO-STEEL", "stainless"); add(4083, "Runner of a food drawer", box(12, q[3] - q[2] - T - 20, 20), [(x + 4, y + T + 5, z + 30) for x, y, z in at] + [(x + pw - gap - 16, y + T + 5, z + 30) for x, y, z in at], "FIN-QO-ZINC", kg=.5, label="ASSUMED")
 
     # ---- fire blanket in its case
-    q = B["fire blanket"]; s = soft(rounded(q[1] - q[0], q[3] - q[2] - 2, q[5] - q[4], 5), 2, at_z(q[5] - q[4])); add(4091, "Fire blanket in its case", s, [(q[0], q[2], q[4])], "FIN-QO-SAFETY", kg=1.0, label="ASSUMED"); add(4092, "Pull tab of the fire blanket", soft(box(12, 2, 45), .6), [(q[0] + x, q[2] - 2.1, q[4] - 20) for x in (18, 50)], "FIN-QO-BLACK", kg=.01, label="ASSUMED")
+    q = B["fire blanket"]; s = soft(rounded(q[1] - q[0], q[3] - q[2] - 2, q[5] - q[4], 5), 2, at_z(q[5] - q[4])); add(4091, "Fire blanket in its case", s, [(q[0], q[2], q[4])], "FIN-QO-SAFETY", kg=1.0, label="ASSUMED"); add(4092, "Pull tab of the fire blanket", soft(box(12, 2, 45), .6, upright), [(q[0] + x, q[2] - 2.1, q[4] - 20) for x in (18, 50)], "FIN-QO-BLACK", kg=.01, label="ASSUMED")
 
     # ---- housing of the power bay: two ends, floor and two doors. What stands inside is not decided and not drawn
     q = B["power bay"]; w, h = q[1] - q[0], q[5] - q[4]; dd = q[3] - ang - q[2] - T - 2; lin = lambda n, *a, **k: g.add(f"LIN-{n}", *a, **k)
