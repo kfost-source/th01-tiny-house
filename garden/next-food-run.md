@@ -20,3 +20,19 @@
 **The high shelf's two pans:** two rows of lettuce in one, two of chard in the other, about 220 mm apart.
 
 **The run has to show:** choices B and C too. In C nothing of the shelf comes back.
+
+## If the garden loses 450 mm at its rear end
+
+Asked on 2026-12-25, because the dosing machine may move forward. Hand sum: the 176 g of the 412 g run that are not leaves, split by crop like the older mix; 450 of 1,980 mm are 23%.
+
+| | g a day lost |
+| --- | --- |
+| Cucumber | 24 |
+| Tomato | 7 |
+| Pepper, beans | 2 |
+| Potato, sweet potato | 4 |
+| **Together at first** | **about 38** |
+| Back, if these plants' lamp power goes to the leaf shelves | about 15 to 20 |
+| **Left** | **about 20 (15 to 30),** or 4 to 5 for each 100 mm |
+
+How much of the vines' light comes from lamps, about half, is ASSUMED. More shelf elsewhere gives only about 3 g for each 0.1 m², because power is the limit.

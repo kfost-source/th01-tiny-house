@@ -2,7 +2,7 @@
 
 2026-12-25, second version. `python garden/floor_points.py` checks and draws. CALCULATED; places from plumbing, interfaces, interior and the garden.
 
-**Result: two long aluminium plates of 6 mm carry all pulls but two spots, and those miss by 2 and 8%.** At 8 mm nothing misses. Two more spots pass only because we measure between the middles of the groups. The eight short plates of the first version are out: shell says 40 mm between plates is too little, and 8.1 kN counts only for a pull near a plate's middle.
+**Result: two long aluminium plates of 8 mm, 36 kg (decided by the coordinator, 2026-12-25).** Measured between the middles of the groups nothing misses. Counted from bolt to bolt one spot would be 1% over: the glass front's rear post with vessel and dosing foot, 8.1 kN of 8.0, all pulling at full value at once. **6 mm would be too thin** at two to four spots. The dosing machine's place is open again, so its foot here waits for layout. The eight short plates of the first version are out: shell says 40 mm between plates is too little, and 8.1 kN counts only for a pull near a plate's middle.
 
 ![Two long plates from above](floor-under-garden.svg)
 
@@ -29,7 +29,7 @@ Together 1.67 m²: **27 kg at 6 mm, 36 at 8.** Shell counted 21 kg for about 1.3
 
 And the rear post with vessel and dosing foot would come to 8.1, over the 8.0 of an 8 mm plate too.
 
-The first two count a lost strap and the full bump everywhere at once, so they are on the careful side. **Shell should run all four spots; if they fail, 8 mm there or everywhere.**
+The first two count a lost strap and the full bump everywhere at once, so they are on the careful side. **So the plates are 8 mm.**
 
 **Every other pair or group nearer than 250 mm stays under 5.3.** No bolt is nearer than 100 mm to an edge.
 

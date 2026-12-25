@@ -5,7 +5,7 @@ mm; x from the front wall, y from the sun wall. Loads kN upward with the factor 
 from math import hypot
 from pathlib import Path
 OUT = Path(__file__).resolve().parents[1] / "reports/gate-3/floor-under-garden.svg"
-ALLOW, EDGE, APART, THICK = {5: 4.0, 6: 5.3, 8: 8.0}, 100, 250, 6                # kN for one pull by plate thickness; mm to the plate's edge and to the next pull: shell, by hand, 2026-12-25; thickness chosen
+ALLOW, EDGE, APART, THICK = {5: 4.0, 6: 5.3, 8: 8.0}, 100, 250, 8                # kN for one pull by plate thickness; mm to the plate's edge and to the next pull: shell, by hand, 2026-12-25; thickness decided by the coordinator, 2026-12-25
 STRIP = 1.13                                                                   # kN on one ring of the narrow garden tank: 51 kg, 3 g, factor 1.5, half at each side, the other strap lost
 PLATES = {"1": [(1430, 2273, 135, 925), (2273, 2400, 252, 925)], "2": [(2480, 3841, 252, 925)]}   # each as rectangles side by side
 G = [  # who, kN of the whole group, its bolts. Bolts of one group count as one pull

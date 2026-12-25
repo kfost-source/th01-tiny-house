@@ -197,7 +197,7 @@ def test_food_safety_plan_agrees_with_itself():
 
 
 def test_floor_under_the_garden():
-    sys.path.insert(0, str(ROOT / "garden")); import floor_points as F, dosing_base as B; text = (ROOT / "reports/gate-3/floor-under-garden.md").read_text(encoding="utf-8"); edge, both, more = F.misses()
-    assert not edge and [x[3] for x in both] == [5.4] and [x[2] for x in more] == [5.75] and F.misses(8) == ([], [], []) and "**5.4**" in text and "**5.75**" in text and f"{F.kg():.0f} kg at 6 mm, {F.kg(8):.0f} at 8" in text
+    sys.path.insert(0, str(ROOT / "garden")); import floor_points as F, dosing_base as B; text = (ROOT / "reports/gate-3/floor-under-garden.md").read_text(encoding="utf-8"); edge, both, more = F.misses(6)
+    assert not edge and [x[3] for x in both] == [5.4] and [x[2] for x in more] == [5.75] and F.THICK == 8 and F.misses() == ([], [], []) and "**5.4**" in text and "**5.75**" in text and f"{F.kg():.0f} kg at 6 mm, {F.kg(8):.0f} at 8" in text
     foot = next(g for g in F.G if "dosing" in g[0]); assert foot[1] == pytest.approx(max(B.feet(k)[1] for k in list(B.CASES)[:3]), abs=.02) and foot[2] == [(x, y) for x in B.FOOT_X[0] for y in B.FOOT_Y]
     assert F.draw() == F.OUT.read_text(encoding="utf-8")
