@@ -67,12 +67,16 @@ x behind the hitch pin, z above the road, mm. "Yes" means on paper.
 - **Battery:** on two angles between the tubes, 20 mm of air all round, straps over it. **Guard:** bolted under both tubes, so both its ends are held, in front and at the rear; no clamps on the axle tubes. 47 mm of air up to the battery instead of 20, because no board lies on it any more. Lowest point about 309 mm.
 - **Room:** the front bay is 627 mm long and this needs 625. RoyPow and EPT fit the same frame.
 - **A jack of 44 kN right under a tube's middle** gives 673 of 700 N/mm² and springs it about 14 mm. The battery goes along; of the 20 mm of air above it 6 remain.
-- **Open area of one half:** 0.32 m² beside the guard and 0.10 in its slots, 52% of the underside, and 0.35 m² over each tube to front and rear. The bed fire thread has to say whether that is enough.
+- **Open area of one half:** 0.32 m² beside the guard and 0.10 in its slots, 52% of the underside, and 0.35 m² over each tube to front and rear. For one cell's gas that is enough if both ends stay free (bed fire thread: about 0.04 bar if it lights, 0.27 with the ends shut). For a whole battery nothing is shown.
 - **Weak point: a hit from the side.** High tubes meet the rail in the middle of its web, low ones only at its lower edge, so the rail may roll over them. If the simulation says so, the tubes go back up and the guard hangs from them on longer angles; that costs an estimated 10 to 20 kg.
 
 ### Tubes high: the pack thread's pick
 
 Tubes at 558 to 638 mm, 80 x 60 x 2.5, guard on hangers below them (`gate2/floor-pack` 76b739d). **Better in a side crash:** the push runs from rail to rail at half the rail's height. One tube buckles at about 400 kN, so 100 kN pass. **On one condition: the tube's end touches the rail's web,** over a thin plastic plate. Then the web takes 21 N/mm² and angles and bolts take almost nothing. With a gap, angle and bolts would have to carry 100 kN, and they can't.
+
+**High tubes shut the top of both ends.** The tube reaches to 1 mm under the fire floor, so nothing is open over it. Below it 0.27 m² are left at each end with the posts and 40 mm of air over the guard, 0.24 with 20 mm, instead of the 0.35 the bed fire thread counted with. And about 30 litres under the fire floor, between the tubes, have no way out upward. The bed fire thread has to count again.
+
+**Condition in both layouts: the ends stay free.** No drain, cable, box or cover there, and a look for snow, ice and mud before every night.
 
 **Not solved yet: a jack at the guard's front or rear edge, in the middle of the house.** The tube's 461 N/mm² in the pack list holds only if the guard hangs at its corners, and then its edge must bridge 858 mm with 9.4 kNm, without any beam there. Two ways out, about equal in weight:
 
@@ -157,7 +161,16 @@ One dimension, 950 °C at the sides and 650 below for 60 minutes, both sides at 
 
 - **How it can start:** a brake or bearing still hot after the drive, dry grass or leaves, a barbecue or a neighbour's fire, arson. How often: not found.
 - **How high:** about 1.9 m of flame for one tyre and 2.8 for two, tips 1.5 and 2.3 m above the floor (CALCULATED from the 900 kW test; half of it for one tyre ASSUMED). The wall and the garden window above the wheels stand in it.
-- **How it gets in: through the windows, long before the floor.** NIST burnt tyres on a real bus: the fire climbed the side, broke the windows and got in that way; the floor heated far more slowly. From then on nobody could have survived after 7 minutes near the fire and 11 anywhere inside ([abstract](https://www.nist.gov/node/585331)). Of the measures tried, steel instead of plastic outside worked best. The minutes until the windows broke are not in the abstract.
+- **How it gets in: through the windows, long before the floor.** NIST burnt tyres on a real bus ([paper of 2012](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=911549), [first two tests](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=911743), both read through a reader that sums up). Counted from a tyre that burns steadily by itself:
+
+| Outside of the bus above the wheel | Window gave way after |
+| --- | --- |
+| Plastic fender and glass fibre panel, as built | **4 min 40 s and 6 min 3 s**; a third time 6 min 39 s in the text, 11 min 19 s in the table |
+| The same with a steel deflector | 9 min 48 s |
+| The same with a coating that swells | 32 min 26 s |
+| **Steel fender and panel** | **Not in 41 min.** Stopped because it was 600 °C behind the panel |
+
+- **What that means here:** the windows were laminated double panes and their height over the tyre is not readable, so the minutes don't carry over. The order does: **what is outside above the wheel decides.** Metal alone isn't enough, the wall behind it must not burn. After the window broke, nobody could have survived after 7 minutes near the fire and 11 anywhere inside.
 - **Ways out:** the front door ends about half a metre ahead of the door-side front tyre. **With that wheel burning, take the front door as lost.** The bed windows are 3 m and more ahead of the wheels, on both sides: go out on the side away from the fire. The rear glass door is about 0.8 m behind the rear tyres.
 - **Then the battery:** it may join in after 5 to 15 minutes, with poisonous gas. So everybody is out and 40 m away first, and nobody looks for the cause.
 
@@ -183,7 +196,7 @@ One dimension, 950 °C at the sides and 650 below for 60 minutes, both sides at 
 
 CALCULATED for a thin steel probe that follows the air in 30 seconds (ASSUMED), from 20 °C. With a second reading to confirm: **siren within 30 seconds after hot air reaches it.** That leaves about 4½ minutes until bare cells pass 80 °C and 13 until 130, counted from full flames. A growing fire leaves more. A flame that misses every sensor isn't in this. A silent sensor shows amber, and nobody sleeps in the house until it works.
 
-**Not shown:** whether siren, sleepers and bed windows are fast enough for this fire. That belongs to the bed fire thread.
+**Out in time?** By the bed fire thread's page (`wheel-fire-sleepers.md`, `gate3/bed-fire-simulated` 3bd4bac) both are on the ground after 66 to 87 seconds in the middle and 131 at the slowest 1 in 100, through the bed window away from the fire. Against the battery's 4½ minutes that leaves time. **Not shown for the garden window over the wheels.** Its rules are part of ours: a siren with its own sound, the window to use lights up by itself, the same signal shuts the bed door, and **without a working sensor at every wheel nobody sleeps in the house.**
 
 ## A warning that reaches the driver
 
@@ -262,6 +275,7 @@ CALCULATED, both halves together (`hand.txt`), every line once. Pack list: `gate
 
 ## What the owner checks
 
+- **Before every night:** both ends of each battery bay free of snow, ice, mud and leaves.
 - **Before every trip, 2 minutes with a lamp:** no dent, no drip, no torn skin, drain holes open, all four hubs and tyres green on the cab display.
 - **At the first stop after 25 to 50 miles:** hand near each wheel, not on it. One hotter than the rest: don't drive on.
 - **Lift only at the painted points on the rails. Never under the battery, its guard, its tubes or the axle tubes.**
