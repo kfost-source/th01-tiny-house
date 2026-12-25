@@ -3,6 +3,7 @@
 ## Unreleased, Concept stage
 
 - Nobody sleeps in the house at forecast gusts over 34 mph (15 m/s), before 40 (18): one number on every page until the shell study decides. Tanks drained until nothing runs before a drive; the truck's rear axle is weighed.
+- Handbook cut for a new owner: contents by occasion, one table for "may we sleep here tonight", engineers' notes on their own page.
 - Handbook guide for living without a hookup: about 80 to 190 normal days a year, simulated.
 - Handbook pages for shore power, plant food, tap water after a move and ground anchors. With only the garden unit or none nobody sleeps there under a forecast low of 10 °C. The diesel heater is out of every page: without power the house has no heat, so on a frost night everybody leaves, stays only beside a cleared road near a warm building, and goes before a snowstorm.
 - Truck carries six house anchors and their test gear (488 kg in all); nobody sleeps on wet, soft or steep ground; pull test no longer against the house; stricter wind steps for towing, written only on card 10; what to do at an electric shock.

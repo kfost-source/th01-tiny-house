@@ -15,7 +15,7 @@ leave:
   - {id: bring, min: [5, 10, 18], needs: [look], text: "Bedding, seats to the truck"}
   - {id: outside, min: [6, 12, 20], needs: [bring], text: "Post breaker off, shore lead in; screens in"}
   - {id: lids, min: [3, 6, 12], needs: [garden], text: "Garden lids, plugs, pump pulses; sink washed"}
-  - {id: water, min: [20, 38, 60], needs: [lids], src: "service study: whole drain about 38 minutes", text: "Knob to Travel. Drinking tank empty until nothing runs: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md)"}
+  - {id: water, min: [20, 38, 60], needs: [lids], src: "service study: whole drain about 38 minutes", text: "Knob to Travel. Drinking tank empty, valve open 3 minutes or more: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md)"}
   - {id: waste, min: [8, 13, 20], needs: [water], src: "sim/service J05", text: "Both waste tanks empty"}
   - {id: inside, min: [6, 10, 20], needs: [water, bring], text: "Climate units, hob off; latches, windows; 12 L water to cab. **All out for good**"}
   - {id: ladders, min: [8, 15, 25], needs: [inside, outside, waste], people: 2, text: "Window ladders onto the rack, tied"}

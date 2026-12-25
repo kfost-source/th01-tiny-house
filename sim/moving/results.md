@@ -59,7 +59,7 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 | Bedding, seats to the truck | 5 | 10 | 18 | our guess |
 | Post breaker off, shore lead in; screens in | 6 | 12 | 20 | our guess |
 | Garden lids, plugs, pump pulses; sink washed | 3 | 6 | 12 | our guess |
-| Knob to Travel. Drinking tank empty until nothing runs: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md) | 20 | 38 | 60 | service study: whole drain about 38 minutes |
+| Knob to Travel. Drinking tank empty, valve open 3 minutes or more: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md) | 20 | 38 | 60 | service study: whole drain about 38 minutes |
 | Both waste tanks empty | 8 | 13 | 20 | sim/service J05 |
 | Climate units, hob off; latches, windows; 12 L water to cab. **All out for good** | 6 | 10 | 20 | our guess |
 | Window ladders onto the rack, tied | 8 | 15 | 25 | our guess |

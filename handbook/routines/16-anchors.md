@@ -13,12 +13,12 @@
 - [ ] Buried lines are marked. Else no anchor.† <!-- NO RULE, M-45 -->
 - [ ] Before entry steps, hose and cables. Nobody in or under the house. **Never in a thunderstorm.*** <!-- anchors, SAF-09 -->
 - [ ] **Power off: post unplugged, inverters and house power off, roof solar off, the truck's 12 V plug out, tag on the switch, wait a minute.** Which switch does it is still open.*† <!-- anchors, electrical, M-46 -->
-- [ ] **Measure volts, AC and DC,** from the frame to a metal stake in the soil, 7 ft (2 m) from wheels, legs and anchors. **Over 12 V: stop, touch nothing, electrician. Less is no proof.***† <!-- FM-P25, M-46, electrical -->
+- [ ] **Measure volts, AC and DC,** from the frame to a metal stake in the soil, 7 ft (2 m) from wheels, legs and anchors. **Over 12 V direct or 5 V alternating: stop, touch nothing, electrician. Less is no proof, only no alarm.***† <!-- FM-P25, M-46, electrical -->
 
 ## 2. Set and test each one
 
 - [ ] Both anchors of a line in, each with its plate beside the shaft, on the house's side, top level with the grass.* <!-- anchors -->
-- [ ] Line, never near solar wires or battery terminals, they stay live: hook it to the far anchor, push it under the house with the pole, round the block on the near anchor, up to the hoist under the tripod. Ground under the tripod no steeper than 5 degrees.* <!-- anchors -->
+- [ ] Line, never near solar wires or battery terminals, they stay live: hook it to the far anchor, push it under the house with the pole, round the block on the near anchor, up to the hoist under the tripod. Ground under the tripod no steeper than 5 degrees; beside the wheels its foot points outward.* <!-- anchors -->
 - [ ] **Pull test only with the tripod, never against the house.** One at a time. The second person keeps the other side clear. Blankets over the line on both sides.* <!-- anchors, SAF-17 -->
 - [ ] **Stand beside the wall, on the side of the tripod towards the far anchor:** behind a front anchor, ahead of a middle one. Never behind the pull or over the block. **No long lever or shield for your hand: no pull test.*** <!-- anchors, SAF-17 -->
 - [ ] Pull lightly, let off, mark the head. Then slowly to the number, hold one minute.* <!-- anchors -->
@@ -38,7 +38,7 @@
 ## 3. Straps on
 
 - [ ] Hook all six straps, tighten until the painted loop is straight; after the last test tighten every one again.* <!-- anchors, SAF-17 -->
-- [ ] **Do not switch the house on from the door while a strap is on.** Order: [Shore power](12-shore-power.md). Not settled, so not yet.*† <!-- anchors, electrical, M-46 -->
+- [ ] **With straps on, nobody switches the house on yet, not even two people,** and so nobody sleeps here: both switches are outside. Planned order: [Shore power](12-shore-power.md).*† <!-- anchors, electrical, M-46 -->
 - [ ] After wind, rain and every morning: look at straps and ground, touch nothing that moves.* <!-- SAF-17, NO RULE -->
 
 **Straps come off before hitching, the power off first.*** <!-- anchors, SAF-09, SAF-17 -->

@@ -31,7 +31,7 @@ Six roof panels, 27 kWh of battery, every planned saving built. **Simulated, rou
 ## What never gives way to saving
 
 - **Fresh air and alarms stay on.** <!-- SAF-14, SAF-23 -->
-- **On battery nobody sleeps here when the forecast low is under 50 °F (10 °C),** however full it is: [card 4](../cards/4-heating-lost.md).* <!-- climate, M-36 -->
+- **On battery nobody sleeps here when the forecast low is under 50 °F (10 °C),** however full it is, a limit still being worked on: [card 4](../cards/4-heating-lost.md).* <!-- climate, M-36 -->
 - **86 °F (30 °C) or more:** saving is no reason to stay hot. [Card 3](../cards/3-cooling-lost.md). <!-- SAF-43, SYS-006 -->
 - Know the next post before you need it: [Shore power](../routines/12-shore-power.md). <!-- NO RULE -->
 

@@ -28,7 +28,7 @@
 | 07:10-07:20 | A | 07:30-07:40 | Bedding, seats to the truck |
 | 07:20-07:32 | A | 07:40-07:52 | Post breaker off, shore lead in; screens in |
 | 07:30-07:36 | B | 07:52-07:58 | Garden lids, plugs, pump pulses; sink washed |
-| 07:36-08:14 | A | 07:58-08:36 | Knob to Travel. Drinking tank empty until nothing runs: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md) |
+| 07:36-08:14 | A | 07:58-08:36 | Knob to Travel. Drinking tank empty, valve open 3 minutes or more: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md) |
 | 08:14-08:27 | B | 08:36-08:49 | Both waste tanks empty |
 | 08:14-08:24 | A | 08:49-08:59 | Climate units, hob off; latches, windows; 12 L water to cab. **All out for good** |
 | 08:27-08:42 | both | 08:59-09:14 **helper** | Window ladders onto the rack, tied |
