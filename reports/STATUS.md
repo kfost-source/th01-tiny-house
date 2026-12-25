@@ -48,8 +48,11 @@
 
 ## Loading plan for moving day (2026-12-25)
 
-- **Result:** the truck load is about 336 kg (740 lb): 274 kg in the 8 ft bed, 125 of it in five closed boxes, both window ladders included, under a limit of 43 cm; in the crew cab, bench in, 42 kg of soft bags and 12 L of water in soft pouches, **nothing hard behind people.** CALCULATED from mostly ASSUMED sizes, tried by nobody. Three reviews, the last corrections not reviewed again.
-- **It works only if the house's spare wheel (44 kg) moves to the trailer.** If it stays in the bed, 47 kg have no place. DEC-015 still puts it in the truck.
+- **Result:** the truck load is about 429 kg (945 lb), spare wheel and **ten** anchors included: 335 kg in the 8 ft bed under a limit of 43 cm, six closed boxes among it; in the crew cab, bench in, 42 kg of soft bags and 12 L of water in soft pouches, **nothing hard behind people**; both window ladders on a rack over the cab. CALCULATED from mostly ASSUMED sizes, tried by nobody.
+- **Spare wheel compared:** upright in the bed the house hits it at about 52 degrees of turn; left at home two people can be stranded; without the rack 50 to 65 kg of things stay home. No weight is added to the house.
+- **Least door sticker now 4,300 lb** (was 4,200): leaves 86 kg at the highest hitch load.
+- **Rear axle: yes on paper for bare trucks, not shown for a real one:** 328 to 671 lb left with a full tank, diesel Ram the tightest. Buying rule raised from 3,900 to 4,000 lb.
+- **Moving day** (`reports/gate-4/moving-day.md`, `sim/moving/`): two people can do about 100 miles in a dry day; one alone cannot, two steps need a helper. All minutes ASSUMED.
 - **Tying down is not solved:** no known tie points in the bed hold SAF-08's 3 g.
 - **Example truck:** Ford F-350 2025, gas, single wheels, crew cab, all-terrain tyres (pull request 50). `reports/gate-1/gooseneck.md` still names payload figures that leave the people out; its owner has to correct that.
 - **The chains cannot be reached by hand** from the side of the bed as drawn. Nobody can hitch until trailer solves it.
@@ -57,7 +60,7 @@
 - **Found on the way:** the neck prop on sale only steadies, it cannot carry the hitch load; pads of 19 mm are not calculated for the legs.
 - **Ladder hook:** hanging free it bends in side wind (0.9 times to yield). Recommended to draw: an arm that drops into a deep flush socket, stand-off legs on the wall 650 mm lower, foot always tied (3.0 times). Socket, latch and wall not shown.
 - **New page:** the garden on the road, from the garden study's plan on paper.
-- **Next:** trailer: spare wheel's place, chains, tie points, prop, pads. Structures: the hook. Garden: do pumps draw from tanks at 25 L. Layout: crates and ground panels both stand in the aisle.
+- **Next:** trailer: chains, tie points, roof rack and its clearance, prop, pads. Structures: the hook. Garden: do pumps draw from tanks at 25 L. Layout: crates and ground panels both stand in the aisle.
 - **Files:** `reports/gate-4/loading-plan.md`, `sim/loading/`, `handbook/routines/8-packing-the-truck.md`, `tests/test_loading.py`. Cloud work: still to be copied to the owner's computer.
 
 ## Handbook for the shorter gooseneck, hitching, ladders (2026-12-25)
