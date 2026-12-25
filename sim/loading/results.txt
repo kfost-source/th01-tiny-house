@@ -2,28 +2,39 @@ Made by loading.py from plan.yaml. CALCULATED from ASSUMED and SOURCED sizes.
 
 TRUCK
 faults in the plan: none
-  two bed window ladders, flat, arms folded: 18.4 kg, top 390 of 427 mm allowed, 37 spare
-  closed box A, flat, hard belongings: 34 kg, top 150 of 427 mm allowed, 277 spare
-  table, folded, on box A: 11 kg, top 230 of 427 mm allowed, 197 spare
-  closed box B, tall, hard belongings and 8 L of water: 51 kg, top 400 of 451 mm allowed, 51 spare
+  table, folded, on the wheel: 11 kg, top 315 of 427 mm allowed, 112 spare
+  spare wheel of the house and its carrier: 44 kg, top 235 of 427 mm allowed, 192 spare
+  closed box A, on the table: 21 kg, top 410 of 427 mm allowed, 17 spare
+  closed box B, with 8 L of water: 45 kg, top 400 of 451 mm allowed, 51 spare
   closed box C, the two seats: 15 kg, top 235 of 442 mm allowed, 207 spare
-  closed box D, hard belongings: 12.5 kg, top 350 of 463 mm allowed, 113 spare
-  closed box E, hard belongings: 12.5 kg, top 300 of 446 mm allowed, 146 spare
+  closed box D, on box C: 17 kg, top 410 of 442 mm allowed, 32 spare
   neck prop, folded: 10.9 kg, top 200 of 511 mm allowed, 311 spare
   shore cord and surge guard: 7.5 kg, top 200 of 528 mm allowed, 328 spare
-  ground panel anchors: 8 kg, top 150 of 450 mm allowed, 300 spare
-  house anchors, straps, drive machine, test tools: 56 kg, top 250 of 439 mm allowed, 189 spare
-  four pads, on the anchors: 6.7 kg, top 330 of 440 mm allowed, 110 spare
+  closed box E, on prop and cord: 17 kg, top 400 of 512 mm allowed, 112 spare
+  closed box F, by the tailgate: 12.5 kg, top 300 of 446 mm allowed, 146 spare
+  ground panel anchors, on the wheel box: 8 kg, top 380 of 491 mm allowed, 111 spare
+  ten house anchors, straps, drive machine, test tools: 79 kg, top 380 of 439 mm allowed, 59 spare
+  four pads, on edge: 6.7 kg, top 305 of 472 mm allowed, 167 spare
   four chocks, two and two, on the ramps: 16.4 kg, top 410 of 427 mm allowed, 17 spare
+  jack, wheel wrench, torque wrench: 10 kg, top 250 of 462 mm allowed, 212 spare
   two levelling ramps: 6 kg, top 100 of 429 mm allowed, 329 spare
   empty diesel cans in their box: 8 kg, top 350 of 462 mm allowed, 112 spare
 lowest limit anywhere in the bed: 426 mm above its floor
-in the bed 273.9 kg, in the cab 54.0 kg, covers and straps 8.0 kg, together 336 kg = 741 lb
-with people and hitch kit 546 kg; a door sticker of 1905 kg then leaves 1359 kg = 2996 lb for the hitch load
-to hold the bed's load at 0.8 g forward: 2.1 kN in all, 0.5 g sideways 1.3, 3 g upward 8.1 kN
-to hold it by SAF-08, 1.5 on yield at 3 g with one fixing open: 12.1 kN upward
+in the bed 335.0 kg, in the cab 54.0 kg, covers, straps, roof 52.4 kg, together 441 kg = 973 lb
+with people and hitch kit 651 kg; a door sticker of 1950 kg then leaves 1299 kg = 2863 lb for the hitch load
+to hold the bed's load at 0.8 g forward: 2.6 kN in all, 0.5 g sideways 1.6, 3 g upward 9.9 kN
+to hold it by SAF-08, 1.5 on yield at 3 g with one fixing open: 14.8 kN upward
 behind people: soft things only, 54 kg; in a crash of 20 g one bag of 7 kg pulls 1.4 kN
-spare wheel, 44 kg, not in the truck; if it must ride in the bed, 47 kg have no place
+on the rack over the cab: 44.4 kg with the rack
+spare wheel standing upright at the bed's front: nose within 75 mm from 48 degrees of turn, touches from 52; full-lock circles of 55 and 60 ft hold 65 and 53 degrees
+
+TRUCK'S REAR AXLE
+added to the empty axle: 3688 lb with each thing in its place, 3903 with the whole load counted on it; a full tank presses 195 lb (gas) or 226 (diesel) on it
+Ford F-350 gas: left 662 lb; 467 if the published empty weight leaves the fuel out; 447 with the whole load on the axle
+Ford F-350 diesel (guess): left 492 lb; 265 if the published empty weight leaves the fuel out; 277 with the whole load on the axle
+Chevrolet 3500 HD gas: left 644 lb; 449 if the published empty weight leaves the fuel out; 429 with the whole load on the axle
+Ram 3500 gas: left 406 lb; 211 if the published empty weight leaves the fuel out; 191 with the whole load on the axle
+Ram 3500 diesel: left 319 lb; 92 if the published empty weight leaves the fuel out; 104 with the whole load on the axle
 
 HOUSE
 stays: 150 kg, of it within a metre of the rear wall 55 (was 130, limit 134), above 0.9 m 5, over the truck 0
