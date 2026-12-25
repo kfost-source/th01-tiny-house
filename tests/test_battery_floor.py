@@ -43,3 +43,21 @@ def test_fire_shield_as_only_insulation():
 
 def test_tubes_belong_inside_the_fire_board():
     assert F.loop_w_k(1.0, 5) > 2.5 > F.loop_w_k(.26, 5) > 1.5 and F.loop_w_k(1.0, 5, True) < 1
+
+
+def test_open_frame_loop():
+    import floor_loop as L
+    size, kg = L.HALVES["EPT 48 V, one"]; hot = np.full(24 * 20, 46.0); cold = np.full(24 * 20, -20.0); last = lambda **k: L.run(hot, size, kg, own=25.0, supply=20.0, **k).high.iloc[-1]
+    ua, g, out = L.paths(size, ends=True); link = 1 / (1 / L.TUBES + 1 / L.RADIATOR + 1 / L.FLOW); t = last(ends=True)      # by hand: rest with the pump running
+    assert abs(25 + ua * (46 - t) + g * ((g * t + link * 20 + out * 46) / (g + link + out) - t)) < 1
+    assert last(ends=True, board=True) < last(ends=True) < last() < last(loop=False)
+    low = lambda **k: L.run(cold, size, kg, **k).low.iloc[-1]; assert low(heater=150.0) > low() > low(loop=False)
+    assert abs(low(loop=False) - (-20 + L.OWN_W / L.paths(size, plate=False)[0])) < .2
+    assert (L.run(cold, size, kg, heater=150.0).electric_w <= 155.1).all()
+    assert 2 < L.hours_to(size, kg, 10, -10, -34, ends=True) < 5 and L.hours_to(size, kg, 5, -10, -5) == float("inf")
+    assert abs(L.pad_w(np.array([-20.0]), size, 2.0)[0] - ((2 * (.81 * .425 + .81 * .25 + .425 * .25) * 5 + .5) * 22 - 12)) < .1 and L.pad_w(np.array([5.0]), size, 2.0)[0] == 0
+
+
+def test_heights_in_the_freed_bay():
+    import floor_loop as L
+    h = {k: L.lowest(k) for k in L.STACKS}; assert h == {"EPT, one bare plate": 320, "EPT, board under it": 310, "Epoch, one bare plate": 296}

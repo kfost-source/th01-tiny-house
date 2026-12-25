@@ -1,5 +1,7 @@
 # 48 V batteries made for electric vehicles: do they fit the floor?
 
+> **Newer:** The battery now hangs bare in an open frame. Its heat, frost and loop are on [this page](battery-floor-loop.md); the heat figures below are for wrapped trays and stay as a record.
+
 2026-12-25. **DRAFT. Published sheets, manuals and shop pages, read as text through a reader program. Nothing bought or tested; nobody contacted. Nothing here is called safe.** Asked: a finished battery of the modern kind common in electric vehicles, 10 to 15 kWh a half at 48 V. Room for the batteries of one half, by the pack thread: 463 mm along the house, 1,126 across, 250 high.
 
 ## Answer

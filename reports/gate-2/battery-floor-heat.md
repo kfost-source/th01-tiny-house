@@ -1,5 +1,7 @@
 # Heat and frost of a flat battery under the floor
 
+> **Newer:** The battery now hangs bare in an open frame. Its heat, frost and loop are on [this page](battery-floor-loop.md); the heat figures below are for wrapped trays and stay as a record.
+
 2026-12-25. **DRAFT. SIMULATED from ASSUMED inputs, nothing built or measured. Nothing here is called safe.** Asked: what keeps a flat sealed battery under the floor within its limits, with at most about 15 W a half for warmth on a frosty night.
 
 ## Answer

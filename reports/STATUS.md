@@ -25,6 +25,8 @@
 - **Files:** `reports/gate-2/outside-parts-in-wind.md`, `sim/outside-parts/`, `sim/nose-wind/`. **Next:** run `ahead` on the project's computer; shell redraws the skylight edge.
 ## Finished flat batteries for the floor, draft (2026-12-25, branch gate2/battery-on-board)
 
+**2026-12-25, newer: heat and frost in the open frame** (`reports/gate-2/battery-floor-loop.md`, `sim/battery-box/floor_loop.py`). Simulated, nothing measured. No cooling loop outside Phoenix if the air under the house is at most about 3 K warmer than the weather report; Phoenix from June to September fails (49 °C). EPT is too cold to give power on about 30 days a year in Minneapolis. Heater pads only with outside power, 400 W a half, up to 6.6 kWh a night. Unproven: the air temperature under a parked house, the inside of the batteries. Next: measure that air; run MG RS230 with its own water path if Phoenix is wanted.
+
 - [battery-flat-packs.md](gate-2/battery-flat-packs.md): real sizes, weights, listings and prices. First to draw: eight Expion360 Edge (558 x 450 x 105 mm, 24.6 kWh, 243 kg, UL 1973). Best fire paper: two RoyPow MBmax14.3H (800 x 465 x 247 mm, 28.7 kWh, 224 kg, ship approval, no UL listing found).
 - [battery-floor-heat.md](gate-2/battery-floor-heat.md): foam plus a small liquid loop holds 45 C in the hard case only with rooms at 28 C or cooler; frost needs foam, no warmth at night. SIMULATED from ASSUMED inputs, run for the MBmax only.
 - Unproven: spread and gas of every one of them, a sealed tray against the Edge's manual, loop conductance. One separate review, corrections not reviewed again; listings and prices were added after it.
