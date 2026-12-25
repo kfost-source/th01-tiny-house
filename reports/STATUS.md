@@ -65,6 +65,14 @@
 - **Next:** shell calculates the front door's hole, 906 x 2,050 mm; the wind simulation gives factors for garden and rear wall; with the owner's yes, questions to the makers and one bed window as a sample.
 - **Files:** `reports/gate-2/windows-and-doors.md`, `sim/windows/`, `decisions/DEC-049.md`, `tests/test_windows.py`.
 - **Next:** trailer thread (rear joint, front ears, thicker angles), shell thread (its anchor sum with these places).
+## Ground panels on wet grass, a new way on paper (2026-12-25)
+
+- **Way to work out:** two 24 V panels side by side on each board, own lead, small isolated converters (Hoymiles HMS-500) in a box at the house. 29 V outdoors after any one failure, inside SAF-09. About 64% of today's power into the battery, 16 to 52 kg more, about $6,000 to 8,000 with panels.
+- **The rule stays: no ground panels connected outdoors.** Open first: the 48 V side when the battery drops out in full sun, the converter behind our inverters, an earth-fault device for both directions.
+- **Out or second:** 120 V leads over the grass, today's string with sensors, a portable power station.
+- **Checked:** one separate electrical review, 12 findings, it changed the choice; corrections not reviewed again. Nothing tested. **Next:** electrical judges, the twin reruns the hookup days.
+- **Files:** `reports/gate-2/ground-panels-wet.md`, `electronics/ground-panels/wet.py`, `tests/test_ground_panels_wet.py`.
+
 ## Fresh air: quiet, light, no heater over the stairs (2026-12-25)
 
 - **Provisional:** preheater of another make in the shelf over the bath, set to -7 °C; two soft silencers of about 1 kg; all fresh air into the rooms, a bed fan of 20 L/s; a way out for the spare fan's air; same setting off the grid as on it. About 33 kg instead of 43.

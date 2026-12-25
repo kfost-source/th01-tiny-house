@@ -20,6 +20,9 @@
 - Fires counted on the second floor plan (`reports/gate-3/new-plan-fires.md`): leave by the door on your side of the fire, hob only with the table folded away, no window behind it.
 - Fire between roof panels, bed windows and skylight (`reports/gate-3/roof-fire.md`): not solved, three measures of about 7 kg delay it.
 - False alarms from cooking, sensors, fire panel and extinguishers compared (`reports/gate-3/alarms-and-extinguishers.md`, added to DEC-047): 1 to 4 a month with the hood running, goal of one not shown.
+- Ground panels on wet grass, four ways compared by what a person can touch (`reports/gate-2/ground-panels-wet.md`): a way with 29 V outdoors exists on paper, about 64% of the power; not allowed yet.
+- Handbook: on battery nobody sleeps in the house when the forecast low is under 10 °C; the battery limits of -10 and 0 °C are withdrawn. Card 10 says when not to set off.
+- Garden joined to the dosing machine (DEC-032): level unit in `garden/level_unit/` tested in the machine's own simulator, daily dose limit in hardware, mushrooms optional because no safe spore level is known for a home. Harvest page redone with the screens outside: 629 g/day, 521 with four moves (6.4 weeks without mushrooms after each, not 4), 409 without mushrooms. `params/th01.yaml` is not changed; values proposed.
 - Handbook: on battery nobody sleeps in the house when frost is forecast; the battery limits of -10 and 0 °C are withdrawn. Card 10 says when not to set off.
 - Nobody sleeps in the house at forecast gusts over 34 mph (15 m/s), before 40 (18): one number on every page until the shell study decides. Tanks drained until nothing runs before a drive; the truck's rear axle is weighed.
 - Handbook guide for living without a hookup: about 80 to 190 normal days a year, simulated.
