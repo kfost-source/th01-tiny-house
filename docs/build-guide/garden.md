@@ -91,16 +91,20 @@
 
 >!! The closed garden can fill with refrigerant.
 
-* [Garden glass front with sliders]{Qty: Some}
+* [Garden glass front, side wall in two pieces, film frames up to the ceiling]{Qty: Some}
 * [Common hand tools]{Qty: 1, Cat: tool}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 
 1. Move the racks in and bolt them to the inserts.
-2. Fit the glass front and end panes with their sliders and latches.
-3. Leave the two gas openings of 1,000 cm² each clear for good.
-4. Repeat the 48-hour leak test. Pumps and lamps run only from the temporary supply of step E8, through its ground-fault breaker.
+2. Side wall 1 in its two pieces, the lower one on two hooks, so that it lifts out; the three pipes pass its notch.
+3. **The garden is closed up to the ceiling:** clear film in light frames, about 9 kg, that lift out by hand.
+4. Fit the glass front and end panes with their sliders and latches.
+5. Leave the slot of the garden front open for good, and try the garden's fan and gas-tight flap.
+6. Repeat the 48-hour leak test. Pumps and lamps run only from the temporary supply of step E8, through its ground-fault breaker.
 
-**Hold point:** Fixings, leaks, openings. **Limit:** Two fixings an item. No drop. Openings clear with grown plants. (Source: SAF-08, SAF-25)
+>! **NOT DRAWN YET:** The rear post of the garden front stands under the skylight's hole: what holds it there is not calculated. Film frames are a study's idea.
+
+**Hold point:** Fixings, leaks, openings. **Limit:** Two fixings an item. No drop. Slot clear with grown plants, flap tight. (Source: SAF-08, SAF-25)
 
 ## G6. First planting {pagestep}
 
@@ -131,6 +135,6 @@
 [Outlet and ground-fault tester]: Tools.yaml#gfci
 [Mushroom boxes, filter and fan]: Parts.yaml#mushroom
 [Low-pressure gauge and air pump for drains]: Tools.yaml#airgauge
-[Garden glass front with sliders]: Parts.yaml#gardenfront
+[Garden glass front, side wall in two pieces, film frames up to the ceiling]: Parts.yaml#gardenfront
 [Torque wrenches, 5 to 300 N·m, with a calibration paper]: Tools.yaml#torque
 [Seeds, seedlings and plant labels]: Parts.yaml#seeds

@@ -13,7 +13,7 @@ Sandwich panels with glass-fibre skins and foam core, no metal and no wood insid
 
 | | Value | How firm |
 | --- | --- | --- |
-| Whole body, outside | 7,400 mm long (4,950 low part), 2,420 wide, about 2,700 high | Width fixed (owner); rest plan 3 |
+| Whole body, outside | 7,400 mm long (4,950 low part), 2,420 wide, about 2,700 high | Width fixed (owner); rest floor plan 5 |
 | Floor | 4,950 x 2,420 mm; core 135 XPS in two bonded boards; skins 1.2 outside, 4.2 inside | DEC-005; size CALCULATED |
 | Walls | core 135 XPS; skins 1.2 outside, 0.8 inside; 137 thick | DEC-005 |
 | Two side walls | 7,400 x 2,700 over all, L-shaped. In one piece or joined: open | CALCULATED |
@@ -33,8 +33,8 @@ Sandwich panels with glass-fibre skins and foam core, no metal and no wood insid
 
 | Open | Who settles it |
 | --- | --- |
-| Version 5 of the floor plan, and with it every opening | layout |
-| **Plates glued in while the panel is made** (`interfaces/fixing-points.md`): 251 points, about 60 kg. 120 x 120 x 5 mm in walls and floor, 160 x 160 x 8 or 200 x 200 x 8 for more, 80 x 80 x 4 or 120 x 120 x 5 in the roof, long ones at the ladders. 18 things ask more than their plate carries, 22 plates meet something, 9 things have no place. **No order before those lists are empty** | all owners, shell |
+| Every opening on a released drawing. Floor plan 5 is frozen: garden window 1,440 x 1,500 mm, skylight 1.72 m² | layout, CAD |
+| **Plates glued in while the panel is made** (`interfaces/fixing-points.md`): 81 things, 253 points, about 81 kg. 120 x 120 x 5 mm in walls and floor, 160 x 160 x 8 or 200 x 200 x 8 for more, 80 x 80 x 4 or 120 x 120 x 5 in the roof, two long ones of 6 mm in the floor under the garden, one of 240 x 250 at each bed window, a glass-fibre frame at the bath window. 18 things ask more than their plate carries, 20 plates meet something, 9 things have no place. **No order before those lists are empty** | all owners, shell |
 | Firmer foam and 2 mm patches round skylight and big openings are **needed;** by the shop or by us | structures |
 | Flame rating of both foams; no US rating found | fire, legal |
 | Glass-fibre strips under the roof panels: laminated in the shop or later | roof panels |

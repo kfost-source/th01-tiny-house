@@ -3,7 +3,7 @@
 
 > **DO NOT SEND. NOT AN ORDER, NOT A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. No licensed person has read it. Sending it, or asking any shop, needs the owner's yes first.
 
-**Not before:** version 4 of the floor plan is frozen, because these three set a drain hole and the depth of the kitchen.
+**Not before:** the sizes below are checked against a released drawing of floor plan 5: these three set a drain hole and the depth of the kitchen.
 
 ## What
 

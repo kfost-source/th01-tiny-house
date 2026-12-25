@@ -4,9 +4,9 @@
   16
  ],
  "own_hours": [
-  1431,
-  2593,
-  4562
+  1434,
+  2598,
+  4572
  ],
  "paid_hours": [
   389,
@@ -16,20 +16,20 @@
  "working_days": [
   320,
   445,
-  667
+  668
  ],
  "months": [
   14.8,
-  20.5,
+  20.6,
   30.8
  ],
  "longest_chain_days": 377,
  "modules": {
   "house": {
    "own": [
-    1119,
-    2024,
-    3541
+    1122,
+    2029,
+    3551
    ],
    "paid": [
     375,
@@ -92,18 +92,18 @@
   ],
   "workshop rent": [
    37800,
-   51700,
-   69900
+   51800,
+   70000
   ],
   "all bills": [
-   341800,
-   457200,
-   603600
+   341900,
+   457300,
+   603700
   ],
   "builders' own hours, if they were paid": [
-   104200,
-   171200,
-   269200
+   104400,
+   171600,
+   269800
   ]
  },
  "share": {
@@ -113,7 +113,7 @@
    "tools and jigs": 14400,
    "tests and reviews": 39200,
    "licensed trades": 72800,
-   "hall rent": 52300,
+   "hall rent": 52400,
    "shipping and tax": 26100,
    "reserve": 38900,
    "builders": 0
@@ -127,17 +127,17 @@
    "hall rent": 52200,
    "shipping and tax": 26000,
    "reserve": 39300,
-   "builders": 171800
+   "builders": 172200
   },
   "owners_total": [
-   341800,
-   457200,
-   603600
+   341900,
+   457300,
+   603700
   ],
   "paid_total": [
-   455300,
-   630100,
-   860500
+   455600,
+   630500,
+   861100
   ],
   "no_hall": [
    301600,
@@ -155,7 +155,7 @@
    ],
    [
     "Hall rent",
-    32100
+    32200
    ],
    [
     "Paid: trailer engineer",
@@ -372,7 +372,7 @@
    "ASSUMED"
   ],
   [
-   "Climate units over fixed furniture: brackets, covers, sensors",
+   "Climate units over fixed furniture: brackets, gas fans, contacts, sensors",
    "house",
    [
     300,

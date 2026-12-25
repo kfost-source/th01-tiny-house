@@ -20,12 +20,13 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 * [Pull tester for inserts and glue]{Qty: 1, Cat: tool}
 
 1. Recommended: buy the glued flat panels, cut to size, from a panel maker (DEC-034). To make them yourself, see [panels at home](panels-at-home.md).
-2. **Every plate that later holds a bolt is glued in while the panel is made;** none can be added later. The list of fixing points (interfaces/fixing-points.md) counts 251 points and about 60 kg of plates: 120 x 120 x 5 mm behind the inner skin of a wall (2.4 kN) or floor (3.6 kN), 160 x 160 x 8 for more, 80 x 80 x 4 in the roof (1.3 kN). Near a hole or another plate a plate holds less, down to half. **Order no panel before its lists are empty:** 18 things ask more than their plate may carry, 22 plates meet a hole or each other, 9 things have no place, and gas pipes, entry steps and outdoor unit have no plate at all yet. **Ladder points, ladder post sockets, grab bars, fixings of the gas pipes and entry steps belong in this list too.**
-3. Compare every plate mark on the delivered panel with the list, place by place.
-4. Measure each panel and weigh it.
-5. Tap the whole face with a coin. A dull sound is a place without glue.
-6. Break the test strip that came from the same batch.
-7. Wait until the windows and the door are in your hands. The 42 days are a guess for glass that comes 12 weeks after the order; it can be 20.
+2. **Every plate that later holds a bolt is glued in while the panel is made;** none can be added later. The list of fixing points (interfaces/fixing-points.md) counts 253 points on 81 things and about 81 kg of plates: 120 x 120 x 5 mm behind the inner skin of a wall (2.4 kN) or floor (3.6 kN), 160 x 160 x 8 for more, 80 x 80 x 4 in the roof (1.3 kN). Near a hole or another plate a plate holds less, down to half. **Order no panel before its lists are empty:** 18 things ask more than their plate may carry, 20 plates meet a hole or each other, 9 things have no place. Two long plates of 6 mm in the floor carry the garden. **Ladder points, ladder post sockets, grab bars, fixings of the gas pipes and entry steps belong in this list too.**
+3. Side wall 1 of the garden comes in two pieces, cut about 515 mm above the floor, with a notch for three pipes: so it can be lifted out later.
+4. Compare every plate mark on the delivered panel with the list, place by place.
+5. Measure each panel and weigh it.
+6. Tap the whole face with a coin. A dull sound is a place without glue.
+7. Break the test strip that came from the same batch.
+8. Wait until the windows and the door are in your hands. The 42 days are a guess for glass that comes 12 weeks after the order; it can be 20.
 
 >! **NOT DRAWN YET:** The plate list is a first one, on paper. Its values are calculated, not reviewed, and no plate was ever pulled.
 
@@ -58,8 +59,9 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 3. Glue 2 mm patches at the corners of the big openings, inside and outside.
 4. Set the blind inserts in glue with the drilling block. **No bolt may go right through a panel.**
 5. **Check what the maker glued in (step S1), nothing of it can be set now:** the inlays for the six ladder points (two under each bed window, two under the bath window), for the grab bars inside the three windows and the pads at the bath. No metal of a point may reach the frame or go through to the other skin.
-6. Check in the same way: ladder post sockets, wall fixings of the two gas pipes and their folding tops, hooks and rail of the entry steps at both doors. **One missing: the panel goes back.** Cut the floor holes by the plumbing list. **No hole, bolt or screw goes through the floor over the battery, x 2,540 to 3,760 mm;** the plates there are glued in from above and stay blind. The four battery leads go through the floor under the power bay at y 1,690 mm, x 2,270, 2,335, 2,405 and 2,470, signal cables at y 1,755, x 2,300 and 2,437.
-7. Leave at least 300 mm of wall between two openings.
+6. Check in the same way: ladder post sockets, wall fixings of the two gas pipes and their folding tops, hooks and rail of the entry steps at both doors. **One missing: the panel goes back.** Cut the floor holes by the plumbing list for floor plan 5; the list, not this page, counts. **No hole, bolt or screw goes through the floor over the battery, x 2,540 to 3,760 mm;** the plates there are glued in from above and stay blind. The four battery leads go through the floor under the power bay at y 1,690 mm, x 2,270, 2,335, 2,405 and 2,470, signal cables at y 1,758, x 2,300 and 2,437, 24 mm or more from the rail's web.
+7. Garden window 1,440 x 1,500 mm, skylight opening for 1.72 m², air hole of the hood high in the wall (x 360 to 860, z 2,075 to 2,295 mm), pipes of both climate units out through the rear wall behind each indoor unit.
+8. Leave at least 300 mm of wall between two openings.
 
 >! **NOT DRAWN YET:** The ladder points have a study's sketch with sizes, no released drawing. That the wall's edge holds them is not shown. Not drawn at all: the plate for the cupboards, fixings for gas pipes and entry steps. Nor the size of the lead holes with their sleeves.
 
@@ -119,11 +121,11 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 * [Level build stands]{Qty: 1, Cat: tool}
 * [Glue strip spacers]{Qty: 1, Cat: tool}
 
-1. Fit the two front legs under the risers and lock them before anything heavy lies on the neck. Take the two stands under the risers away only then.
+1. Fit the two front legs at the foot of the neck, 2,350 mm behind the pin, and lock them before anything heavy lies on the neck. Take the two stands under the risers away only then.
 2. Glue the raised floor to the neck beams with the same elastic strip and bolts as the lower floor.
 3. Check its height and slope against the lower floor: the walls will stand on both.
 
-**Hold point:** Strip, bolts, height, front legs. **Limit:** Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Front legs locked. Their rating is open: 2.0 times the worst load, 52 kN (11,700 lb) each until the newer sum is reviewed. (Source: DEC-027, SAF-16, neck-frame.md)
+**Hold point:** Strip, bolts, height, front legs. **Limit:** Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Front legs locked. Rated 52 kN (11,700 lb) each, by the frame study, which no engineer has read. (Source: DEC-027, SAF-16, chassis/frame-v1.yaml)
 
 **Before it is covered:** Our own photograph or film. The same for the raised floor. Hidden by S4.
 
@@ -275,7 +277,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 >!! Large glass. A window that will not open in a fire.
 
 * [Windows with vacuum glass]{Qty: Some}
-* [Skylight, about 2 m²]{Qty: 1}
+* [Skylight, 1.72 m²]{Qty: 1}
 * [Front door, 760 mm opening]{Qty: 1}
 * [Light outside screens for all glass]{Qty: Some}
 * [Ladder points: flush plates, solid inlays, post sockets, grab bars]{Qty: Some}
@@ -353,7 +355,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 [Wheel cover panels, 40 mm PVC foam]: Parts.yaml#wheelcovers
 [Power bay panels, 50 mm, and 25 mm lining]: Parts.yaml#baypanels
 [Windows with vacuum glass]: Parts.yaml#windows
-[Skylight, about 2 m²]: Parts.yaml#skylight
+[Skylight, 1.72 m²]: Parts.yaml#skylight
 [Front door, 760 mm opening]: Parts.yaml#door
 [Light outside screens for all glass]: Parts.yaml#screens
 [Blower door or a calibrated fan]: Tools.yaml#blower
