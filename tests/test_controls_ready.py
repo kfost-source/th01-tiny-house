@@ -29,7 +29,7 @@ def spoil(h, how, k):
     else: h.faults[f"line_{k}"] = how
 
 
-SPOILT = [("bad", k) for k in BAD] + [(how, k) for how in ("cut", "frozen") for k in H.LINES if (how, k) not in (("frozen", "trip_gust"), ("frozen", "forecast_wind"))]      # a forecast is typed in: it may stand still for three hours
+SPOILT = [("bad", k) for k in BAD] + [(how, k) for how in ("cut", "frozen") for k in H.LINES]
 @pytest.mark.parametrize("how, k", SPOILT)
 def test_each_line_alone_keeps_the_lamp_dark_within_ten_seconds_and_is_named(how, k):
     h = R.trip(); assert lit(h, 20); spoil(h, how, k); h.run(10); assert not h.act["ready"] and missing(h), (how, k)
@@ -38,7 +38,7 @@ def test_each_line_alone_keeps_the_lamp_dark_within_ten_seconds_and_is_named(how
 
 def test_a_line_that_froze_at_its_good_value_before_the_danger_came():
     for k in BAD:
-        if k in ("trip_gust", "cell_max_b"): continue
+        if k == "cell_max_b": continue
         h = R.trip().run(20); spoil(h, "frozen", k); h.run(3); BAD[k](h); h.run(8); assert not h.act["ready"], k
 
 
@@ -58,7 +58,7 @@ def test_one_lying_controller_cannot_light_it(n):
 def test_the_wind_counts_for_half_an_hour_that_somebody_really_watched():
     h = R.trip().run(5); h.wind = 11.0; h.run(2); h.wind = 2.0; h.run(1700, 5); assert not h.act["ready"] and any("wind at the house" in m for m in missing(h)); h.run(200, 5); assert h.act["ready"]
     h = R.trip().run(5); h.faults = {"TRV": "unplugged"}; h.run(120); h.faults = {}; h.run(60); assert not h.act["ready"], "it was away and saw nothing"
-    h = R.trip().run(5); h.faults = {"TRV": ("clock", 0), "PNL": ("clock", 0)}; h.run(60); assert not h.act["ready"], "a restart without a clock proves nothing"
+    h = R.trip(hour=12).run(5); h.faults = {"TRV": ("clock", 0), "PNL": ("clock", 0)}; h.run(60); assert not h.act["ready"], "a restart without a clock proves nothing"
     h = R.trip().run(5); h.nvm["TRV"]["clock"] -= 7200; h.nvm["PNL"]["clock"] -= 7200; h.run(5); assert not h.act["ready"], "a clock set forward proves nothing"
 
 
@@ -85,7 +85,7 @@ def test_an_alarm_that_was_reset_still_waits_for_the_person_named_in_saf_45(star
 
 def test_a_silent_panel_or_an_alarm_of_any_kind_keeps_it_dark():
     h = R.trip().run(5); h.faults = {"garden_flow": False}; h.run(2000, 5); assert says(h, "PLANTS WITHOUT WATER") and not h.act["ready"]
-    s = R.trip().sense(); t = L.Travel(h.nvm["TRV"]); t.nvm.update(gap=1.0, calm_s=7200.0, still_s=0.0, wait=[]); assert {n: ok for n, ok, _ in t.dangers(0, s, set(), None)}["no alarm stands"] is None
+    s = R.trip().sense(); t = L.Travel(h.nvm["TRV"]); t.nvm.update(gap=1.0, calm_s=7200.0, still_s=0.0, wait=[]); assert {n: ok for n, ok, _ in t.dangers(0, s, set(), None, h.bus)}["no alarm stands"] is None
 
 
 def test_straps_and_steps_in_use_are_the_normal_day_and_the_house_says_nothing(): h = H.House(hour=12, t_out=15).run(300); assert not words(h) and not h.harm
@@ -149,15 +149,13 @@ def test_numbers_that_do_not_agree_a_cut_group_and_a_steady_lamp_are_no_code():
 
 def test_the_same_half_twice_within_a_day_stays_off_and_a_switch_by_hand_is_no_trip():
     r = F.Reader("a"); r.step(0, True, True); watch(r, lamp(8), 1, 60); r.step(4000, True, True); o = watch(r, lamp(8), 5000, 5060); assert not o["start_ok"] and "2 times within a day" in o["text"]
-    r.step(6000, True, True); r.step(200000, True, True); assert watch(r, lamp(8), 200001, 200060)["start_ok"]
-    r = F.Reader("a"); r.step(0, True, True); o = r.step(1, False, False, by_hand=True); assert o["start_ok"] and not o["text"]
+    [r.step(t, True, True) for t in range(6000, 200001, 200)]; assert watch(r, lamp(8), 200001, 200060)["start_ok"]
+    r = F.Reader("a"); r.step(0, True, True); o = r.step(1, False, False, by_hand=True); assert not o["start_ok"] and not o["text"]; f = lamp(8); o = [r.step(1 + i / 10, f(1 + i / 10), False, True) for i in range(400)][-1]; assert o["start_ok"] and not o["text"]
 
 
 def test_in_the_house_the_start_line_stays_open_without_a_harmless_number():
     for code, dark, back in ((8, None, True), (6, None, False), (8, "dark", False)):
-        h = H.House(soc={"a": .8, "b": .3}, hour=12, t_out=15, sun_w=lambda now: 1500.0).run(30); h.on["b"] = False; h.faults = {"box_lamp_b": dark} if dark else {}; h.run(60); h.box_code["b"] = code
-        if code != 8: h.readers["b"].nvm["code"] = code      # our own relay always shows 8, so the maker's fault is written in
-        h.run(5); assert says(h, "battery B, flash code"); h.btn["start"] = True; h.run(10); assert h.on["b"] is back, (code, dark)
+        h = H.House(soc={"a": .8, "b": .3}, hour=12, t_out=15, sun_w=lambda now: 1500.0).run(30); h.trip_code["b"] = code; h.on["b"] = False; h.faults = {"box_lamp_b": dark} if dark else {}; h.run(65); assert says(h, "battery B, flash code"); h.btn["start"] = True; h.run(10); assert h.on["b"] is back, (code, dark)
     h = H.House(soc={"a": .8, "b": .3}, hour=12, t_out=15).run(30); h.on["b"] = False; h.faults = {"code_board": "dead"}; h.run(5); assert says(h, "reader of its flash code is silent"); h.btn["start"] = True; h.sun_w = lambda now: 1500.0; h.run(5); assert not h.on["b"]
 
 
@@ -199,3 +197,134 @@ def test_the_units_own_fan_may_never_blow_slowly():
 def test_a_clock_that_was_set_in_a_house_with_outside_power():
     """The third reading's test of this lost its meaning with the smaller battery: that house goes dark on the third day. The same with outside power."""
     h = H.House(hour=12, t_out=5, sun_w=lambda now: 1500.0); h.shore = True; h.forecast_low = 0; h.obey = False; h.run(60); h.nvm["CLM"]["clock"] += 300; h.run(3 * 86400, 60); assert all(h.on.values()) and h.bus.d["alarms"][1] > h.now - 120 and not says(h, "TONIGHT")
+
+
+# ---------------------------------------------------------------- what the separate reader of the second round found
+def clear_all(h, *names): h.cleared = (); h.run(2); h.cleared = names; h.run(3); h.cleared = (); return h
+HAPPENS = {"smoke": (dict(smoke=True), dict(smoke=False)), "co": (dict(co=True), dict(co=False)), "batt_gas": (dict(batt_gas=True), dict(batt_gas=False)), "battery": (dict(batt_wet=True), dict(batt_wet=False)), "cell_a": (dict(cell_over=36.0), dict(cell_over=0.0))}
+def put(h, d): [setattr(h, k, v) for k, v in d.items()]
+
+
+@pytest.mark.parametrize("what", HAPPENS)
+def test_what_happened_while_both_controllers_were_dark_is_kept_by_the_alarm_boxes(what):
+    on, off = HAPPENS[what]; h = R.trip(hour=12).run(20); h.cut = True; h.on = {"a": False, "b": False}; h.run(5); put(h, on); h.run(60); put(h, off); h.run(5); h.on = {"a": True, "b": True}; h.run(5)
+    press(h); press(h, "can"); press(h); h.run(2000, 5); assert not h.act["ready"] and any("uncleared alarm" in m for m in missing(h)), what
+    clear_all(h, what, "battery"); h.confirm = L.BY_HAND; h.run(30); assert h.act["ready"] and not h.harm, (missing(h), h.harm)
+
+
+@pytest.mark.parametrize("f", ({"cell_max_a": ("times", .88)}, {"line_cell_max_a": "cut"}, {"line_cell_max_a": "frozen"}, {"TRV": "unplugged", "PNL": "unplugged"}))
+def test_a_cell_at_46_is_remembered_although_its_reading_was_low_cut_frozen_or_unread(f):
+    h = R.trip(hour=12).run(20); h.faults = dict(f); h.cell_over = 46 - h.t_batt; h.run(60); assert not h.act["ready"]; h.cell_over = 0.0; h.run(5); h.faults = {}; h.run(5); press(h); h.run(2000, 5); assert not h.act["ready"] and not h.harm; clear_all(h, "cell_a"); assert lit(h, 20), missing(h)
+
+
+def test_a_warm_pack_counts_like_a_warm_cell():
+    h = R.trip(t_batt=44.5).run(5); h.faults = {"cell_max_a": 43.0, "cell_max_b": 43.0}; h.run(20); assert not h.act["ready"]; h.faults = {"cell_max_a": 40.0, "cell_max_b": 40.0}; h.run(30); assert not h.act["ready"] and not h.harm
+
+
+@pytest.mark.parametrize("k", ("smoke", "co", "batt_gas"))
+def test_an_alarm_wire_stuck_at_quiet_lets_no_button_light_the_lamp(k):
+    on, off = HAPPENS[k]; h = R.trip().run(20); h.faults = {k: "stuck"}; h.run(2); put(h, on); h.run(15); assert not h.act["ready"]; put(h, off); press(h); press(h); h.run(60); assert not h.act["ready"] and not h.harm
+
+
+@pytest.mark.parametrize("f", ({"wet_bath": True}, {"refr_rooms_1": "dead"}, {"smoke_1": "wire broken"}, {"co_meter_bed": "dead"}, {"CLM": "unplugged"}, {"GDN": "unplugged"}, {"co2_a": 4000.0}))
+def test_a_panel_that_says_nothing_and_lights_everything_hides_no_other_alarm(f):
+    h = R.trip().run(20); h.faults = {"PNL": {"out": R.ON["PNL"], "say": {"alarms": [], "emergency": [], "mode": "TRAVEL"}}, **f}; h.run(20); assert not h.act["ready"], f
+
+
+def test_a_gust_while_both_controllers_hang_is_not_called_calm():
+    h = R.trip().run(20); h.faults = {"TRV": "frozen", "PNL": "frozen"}; h.run(3); h.wind = 25.0; h.run(50); h.wind = 2.0; h.run(2); h.faults = {}; h.run(1700, 5); assert not h.act["ready"]; h.run(300, 5); assert h.act["ready"]
+    h = R.trip().run(20); h.faults = {n: ("reboots", 15, 11) for n in ("TRV", "PNL")}; h.run(300); assert not h.act["ready"]
+
+
+def test_water_in_a_battery_while_somebody_works_on_it_by_day_still_waits_for_a_person():
+    h = R.trip(hour=12); h.knob = "MAINT"; h.run(10); h.batt_wet = True; h.run(60); h.batt_wet = False; h.run(5); h.knob = "TRAVEL"; h.run(60); assert not h.act["ready"] and any("battery fault" in m for m in missing(h)); clear_all(h, "battery"); assert lit(h, 20), missing(h)
+
+
+def test_the_panel_says_why_it_alone_keeps_the_lamp_dark():
+    h = R.trip().run(20); h.faults = {"PNL": "frozen"}; h.run(70); h.faults = {}; h.run(60); assert not h.act["ready"] and any("wind" in x for x in h.bus.d["trip_no"][0])
+
+
+def test_a_clock_put_right_by_three_seconds_costs_nothing():
+    h = R.trip(hour=12).run(20); [h.nvm[n].update(clock=h.now + 3) for n in ("TRV", "PNL")]; assert lit(h, 10)
+
+
+def test_a_new_number_takes_the_place_of_an_old_one_but_never_frees_a_half():
+    def after(*codes):
+        r = F.Reader("a"); r.step(0, True, True); t = 1.0
+        for n in codes: o = watch(r, lamp(n, t), t, t + 60); t += 60
+        return o
+    assert not after(8, 6)["start_ok"] and "code 6" in after(8, 6)["text"] and not after(6, 8)["start_ok"] and after(8, 5)["start_ok"]
+
+
+def test_one_try_after_a_trip_and_a_second_only_when_the_filling_had_not_finished():
+    def go(code, presses, wait=20):
+        r = F.Reader("a"); r.step(0, True, True); f = lamp(code); watch(r, f, 1, 60); t = 60.0; oks = []
+        for _ in range(presses):
+            for i in range(wait * 10): o = r.step(t, f(t), False, start=i < 10); t += .1; oks += [o["start_ok"]] if i == 0 else []
+        return oks
+    assert go(8, 3) == [True, False, False] and go(5, 3) == [True, True, False] and go(6, 2) == [False, False]
+    r = F.Reader("a"); r.step(0, True, True); f = lamp(8); watch(r, f, 1, 60); r.step(60, f(60), False, start=True); o = watch(r, None, 60.1, 700); assert not o["start_ok"] and "does not run" in o["text"]
+
+
+def test_a_fault_right_after_the_red_switch_is_read_like_any_other():
+    r = F.Reader("a"); r.step(0, True, True); f = lamp(6); o = [r.step(1 + i / 10, f(1 + i / 10), False, True) for i in range(500)][-1]; assert not o["start_ok"] and "NOBODY STARTS IT" in o["text"]
+    r = F.Reader("a"); r.step(0, True, True); o = [r.step(1 + i / 10, False, False, True) for i in range(6200)][-1]; assert not o["start_ok"] and "unknown" in o["text"], "nobody read it: no start"
+
+
+def test_a_clock_that_is_set_makes_no_day_pass_for_the_second_trip():
+    r = F.Reader("a"); r.step(0, True, True); watch(r, lamp(8), 101, 160); r.step(200, True, True); r.step(1.7e9, True, True); o = watch(r, lamp(8, 1.7e9), 1.7e9 + 1, 1.7e9 + 60); assert not o["start_ok"] and "2 times" in o["text"]
+
+
+@pytest.mark.parametrize("every", (.3, .35, .4, .45, .9))
+def test_a_slow_look_reads_no_number_instead_of_a_wrong_one(every):
+    for n in F.MEANING:
+        r = F.Reader("a"); r.step(0, True, True); f = lamp(n); [r.step(1 + i * every, f(1 + i * every), False) for i in range(int(200 / every))]; assert r.nvm["code"] is None
+
+
+@pytest.mark.parametrize("f", ({}, {"relay_start": "bridged"}, {"relay_start_2": "bridged"}))
+def test_a_tripped_battery_in_the_house_is_started_only_as_the_table_says(f):
+    for d in ("a battery box trips with code 6, somebody presses START", "a battery box trips with code 8 twice, somebody presses START each time"): r = R.one(("x", "x", f, d, True)); assert not r["broken_rule"], r
+
+
+LIVE = dict(hour=2, t_out=7)
+@pytest.mark.parametrize("st, more", [(dict(soc=.17), {}), (dict(soc=.3), {}), (dict(soc=.9), dict(smoke_out=True)), (dict(soc=.9), dict(co_ppm=10.0)), (dict(soc=.9), dict(wind=14.0))])
+def test_a_live_frame_never_says_stay_inside_or_plug_in_beside_a_text_that_sends_out(st, more):
+    h = H.House(**{**LIVE, **st}); h.obey = False; h.run(60); h.frame_v = 230.0; put(h, more); h.run(900, 5); assert says(h, "THE FRAME ") and not h.harm, words(h)
+    assert not (any("stay inside" in a for a in words(h)) and any(H.sends_out(a) for a in words(h) if "THE FRAME" not in a))
+
+
+def test_every_text_of_the_program_that_speaks_of_leaving_is_known_to_the_live_frame():
+    """The program lists what sends people out, the simulated house whatever speaks of leaving at all. Both must agree on every text in logic.py."""
+    import re
+    src = (ROOT / "software/control/logic.py").read_text(encoding="utf-8"); src = src[src.index("class Power"):src.index("SENDS_OUT =")]; found = [x for x in re.findall(r'"((?:[^"\\\\]|\\\\.)*)"', src) if " " in x and H.sends_out(x) and "THE FRAME" not in x and "on nothing else" not in x and "drain it outside now" not in x and "If you cannot leave safely yet" not in x]      # the two last ones send nobody out
+    assert len(found) > 8 and not [x for x in found if not L.SENDS_OUT.search(x)], [x for x in found if not L.SENDS_OUT.search(x)]
+
+
+def test_in_strong_wind_no_text_asks_for_a_window():
+    for more in (dict(door_fault=True), dict(bed=1900.0), dict(co2=2500.0)): h = H.House(hour=23, t_out=15); h.obey = False; h.run(60); h.wind = 14.0; put(h, more); h.run(300); assert says(h, "STRONG WIND") and not any(L.OPEN_WINDOW.search(a) for a in words(h)) and not h.harm, words(h)
+
+
+@pytest.mark.parametrize("clm", ("unplugged", {"say": {"clm_alarm": []}, "out": {"danger": False}}))
+def test_the_panel_tells_of_dead_gas_fans_when_the_climate_controller_does_not(clm):
+    h = H.House(hour=3, t_out=15).run(60); h.obey = False; h.faults = {"CLM": clm, "tray_r1": "dead"}; h.run(60); assert says(h, "A GAS FAN AT A CLIMATE UNIT HAS STOPPED"); h.faults["tray_g1"] = "dead"; h.run(60); assert says(h, "EVERYONE LEAVE NOW") and h.act["danger"] and not h.harm
+
+
+def test_a_gas_fan_that_comes_and_goes_is_caught_and_stays_off_until_the_reset():
+    h = H.House(hour=12, t_out=5, t_room=17).run(60); h.obey = False
+    for i in range(120): h.faults = {} if i % 30 >= 27 else {"tray_r2": "dead"}; h.run(1)
+    h.faults = {}; h.run(600); assert h.hp == "off" and not h.act["garden_unit"] and says(h, "A GAS FAN") and not says(h, "ultraviolet light has failed"); press(h); h.run(10); assert h.hp == "heat" and not says(h, "A GAS FAN") and not h.harm
+
+
+def test_the_words_about_gas_fans_fit_together():
+    h = H.House(hour=2, t_out=8).run(120); h.obey = False; h.faults = {"tray_r1": "dead"}; h.run(300); assert not any("sleep here only" in a or "ultraviolet light has failed" in a for a in words(h)) and says(h, "WAKE UP")
+    h = H.House(hour=12, t_out=-20).run(120); h.obey = False; h.faults = {"tray_r1": "dead"}; h.run(120); assert says(h, "drain the water and leave now") and h.act["text"]
+    h = H.House(hour=14, t_out=38, t_room=27.8).run(60); h.obey = False; h.faults = {"tray_r1": "dead", "tray_g1": "dead"}; h.run(600); assert not any("Open the garden doors" in a for a in words(h))
+    h = R.trip().run(20); h.faults = {"tray_r1": "dead"}; h.run(60); assert not h.act["ready"] and says(h, "no departure")
+
+
+def test_a_driver_is_warned_of_smoke_although_the_panel_is_dead():
+    h = R.trip().run(20); h.km_h = 80; h.faults = {"PNL": "unplugged"}; h.smoke = True; h.run(20); assert h.out["TRV"]["cab_warning"] and "smoke" in h.bus.d["trv_alarm"][0][0]
+
+
+def test_a_long_power_cut_is_no_proof_that_somebody_set_the_clock():
+    m = {}; w = L.CONTROLLERS["PNL"](m); w.clock(66000.0); w.clock(0.0); w.clock(3000.0); w = L.CONTROLLERS["PNL"](m); w.clock(18000.0); assert m["hour_unknown"]; w.clock(18001.0); w.clock(60000.0); assert not m["hour_unknown"]

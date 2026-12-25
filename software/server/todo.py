@@ -7,6 +7,7 @@ FIRE, CO, HOT, COLD, DARK, GAS, WATER, STORM, AIR = "1-smoke-or-fire", "2-carbon
 EMERGENCY = {"smoke": ("SMOKE. Everyone out now", FIRE), "fire_out": ("FIRE UNDER OR BESIDE THE HOUSE. Everyone out now", FIRE), "co": ("CARBON MONOXIDE. Everyone out now", CO), "batt_gas": ("GAS AT THE BATTERY. Everyone out now", FIRE), "battery": ("BATTERY FAULT. Everyone out now", FIRE),
     "refr_rooms": ("REFRIGERANT GAS IN THE ROOMS. Everyone out now", GAS), "refr_garden": ("REFRIGERANT GAS IN THE GARDEN. Everyone out now", GAS), "person": ("Somebody pressed the emergency button", None)}
 RULES = (      # words in the alarm, level, what to do, card. The first that fits counts, so the dangerous ones stand first
+    ("NO WINDOW in this wind", DANGER, "Everybody outside now by a door, to a solid building. The bed windows may not open in this wind.", STORM),
     ("SMOKE AND CARBON MONOXIDE", DANGER, "Everyone out now. Call the fire service from outside.", FIRE),
     ("SMOKE: EVERYONE LEAVE NOW", DANGER, "Everyone out now. Call the fire service from outside.", FIRE),
     ("AIR IS USED UP", DANGER, "Everyone out now, by the way with the least smoke.", AIR),
@@ -14,6 +15,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("NO FRESH AIR: the fans wait for a person", DANGER, "Stay outside. The fans start only after somebody has pressed the reset at the house.", AIR),
     ("NO FRESH AIR AT THE BED", DANGER, "Get up and open the bed door. The fan at the bed has failed.", AIR),
     ("carbon monoxide at 9 ppm", DANGER, "Everyone outside now. Then find out why.", CO),
+    ("HEAT WILL NOT LAST UNTIL MORNING, WAKE UP: pack and leave", DANGER, "Everybody up, pack and leave now. The frame may be live: touch no cable, plug nothing in.", COLD),
     ("HEAT WILL NOT LAST UNTIL MORNING", DANGER, "Everybody up. Plug in outside power, or pack and leave now.", COLD),
     ("THE POST GIVES LESS", DANGER, "Everybody up. Turn off what you can, or pack and leave now.", COLD),
     ("THE ROOM UNIT IS OUT", DANGER, "Everybody up, dress, leave now for a warm building. Turn the knob to Away as you go.", COLD),
@@ -33,6 +35,8 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("THE FRAME MAY BE LIVE AS WELL", DANGER, "Everyone out now, one at a time, over the insulated steps. None there: let go of everything, jump, feet together, touch nothing.", "13-voltage-or-moved"),
     ("THE FRAME IS LIVE", DANGER, "Stay inside, touch nothing outside, leave the plug alone. Call the site's operator. Fire, gas or cold: out over the insulated steps, one at a time.", "13-voltage-or-moved"),
     ("both meters between frame and soil", SOON, "Nobody knows whether the frame is live. Step off only over the insulated steps, one at a time, and have both repaired today.", "13-voltage-or-moved"),
+    ("AT THE CLIMATE UNITS WITHOUT AIR", SOON, "Do not drive off, and nobody goes in. Have the gas fans mended, then press the reset.", GAS),
+    ("AND NOTHING HEATS", DANGER, "A gas fan at a climate unit has stopped, so no unit heats. Drain the water and leave now for a warm building.", COLD),
     ("GAS FANS AT THE CLIMATE UNITS ARE DEAD", DANGER, "Everyone outside now, pets too. No switch, no flame. A leak could gather. Nobody comes back before the fans are mended.", GAS),
     ("A GAS FAN AT A CLIMATE UNIT", SOON, "Nobody sleeps here until it is mended. No heat, cooling, hob or running water until then: in frost or heat leave now.", GAS),
     ("ROOM UNIT SWITCHED OFF", SOON, "Have its fan step looked at, then press the reset. In a cold night leave now.", GAS),
@@ -90,6 +94,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("stale air", SOON, "Open a bed window wide. Rear and bath window stay shut while the diesel heater runs.", AIR),
     ("THE DRINKING TANK MAY BE LEAKING", DANGER, "Drain it outside now. No valve can stop it.", WATER),
     ("salt in the drinking water", SOON, "Do not drink, cook or wash with it, boiling does not help. Use the sealed bottles. Have the water tested.", WATER),
+    ("ultraviolet light and drinking pump are off because", SOON, "Drink from the sealed bottles. The lamp is not broken: it is off as long as the gas alarm stands.", WATER),
     ("ultraviolet light", SOON, "Drink from the sealed bottles. The taps stay shut until a water specialist has tested the water, also after a new lamp.", WATER),
     ("HEAT ALARM DOES NOT ANSWER", SOON, "Leave nobody and no pet alone in the house. Look at the heat alarm.", None),
     ("STOP, EVERYBODY GET AWAY", DANGER, "Stop the truck away from buildings and people. Everybody out and far away. Call the fire service.", FIRE),
@@ -160,7 +165,7 @@ def todo(v, blind_s=0, backup_days=None, hour=12, most=8, own=(), straps=False):
     if wind is not None and wind >= min(soon, go): out.append(item(DANGER, "Dangerous wind", "Leave now for a solid building, by truck alone or on foot. Never open a strap or tow the house in this wind." + ("" if straps else " Counted as a house without straps: nobody has ticked them on the page Sleep here."), STORM) if wind >= go else item(SOON, "Strong wind", f"Read the forecast now. At {go:.0f} mph ({go * .44704:.0f} m/s) or a warning, leave early for a solid building.", STORM))
     hint(line is not None and n("t_out") is not None and line < n("t_out") < max(5, line + 5) and not 8 <= hour < 16, "Cold night ahead?", "The house does not know the forecast. Page Sleep here: type it in, and see what speaks against staying.")
     hint(n("t_out") is not None and n("t_out") >= 22 and v.get("screens_down") is False and "HOT DAY" not in said and 7 <= hour < 18, "Warm day", "Outside screens down now: they help only when they are down before the heat.")
-    hint(max((n(k) or 0 for k in ("co2_a", "co2_b"))) > 1200 and "air" not in said, "Air is getting stale", "Open a bed window for ten minutes. Rear and bath window stay shut while the diesel heater runs.")
+    hint(max((n(k) or 0 for k in ("co2_a", "co2_b"))) > 1200 and "air" not in said and "STRONG WIND" not in said, "Air is getting stale", "Open a bed window for ten minutes. Rear and bath window stay shut while the diesel heater runs.")
     hint(len(soc) == 4 and min(soc) >= 95 and (n("charge_w_a") or 0) + (n("charge_w_b") or 0) > 800 and v.get("mode") == "HOME", "Batteries full and the sun shines", "Good time to cook, wash or bake.")
     hint(v.get("mode") == "MAINT", "Maintenance", "Turn the knob back when the work is done.")
     hint(backup_days is None or backup_days > 2, "No fresh backup of this server", "Look at the page Server.")

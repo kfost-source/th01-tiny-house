@@ -155,7 +155,7 @@ def test_with_the_panel_dead_the_climate_controller_still_sends_people_out_of_th
 
 
 def test_a_clock_that_was_set_again_ends_the_warning_about_the_hour():
-    h = H.House(hour=30).run(30); w = L.CONTROLLERS["CLM"]({}); w.nvm["hour_unknown"] = True; w.nvm["clock"] = 1000.0; s = h.sense(); w.step(1000.0 + 5 * 3600, s, h.bus); assert not w.nvm["hour_unknown"]
+    h = H.House(hour=30).run(30); w = L.CONTROLLERS["CLM"]({}); w.nvm["hour_unknown"] = True; w.nvm["clock"] = 1000.0; s = h.sense(); w.step(1000.0, s, h.bus); w.step(1000.0 + 5 * 3600, s, h.bus); assert not w.nvm["hour_unknown"]
 
 
 @pytest.mark.parametrize("hour, faults, unknown, siren", [(12, {}, False, False), (20.5, {}, False, False), (21.2, {}, False, True), (3, {}, False, True), (7.8, {}, False, True), (8.2, {}, False, False), (12, {}, True, True), (12, {"PNL": "unplugged"}, False, True), (3, DEAD, False, True)])

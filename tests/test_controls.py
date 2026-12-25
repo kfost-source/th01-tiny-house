@@ -506,11 +506,12 @@ def test_every_rule_can_fire():
     h = H.House(); h.shore = True; h.frame_v = 60.0; h.faults = {"frame_meter": "dead"}; go(h, 60)
     h = H.House(); h.smoke = True; h.faults = {"bed_door": "sticks", "bed_door_shut": True}; go(h, 120)
     h = H.House(); h.cell_over = 36.0; h.faults = {"cell_max_a": 20.0}; go(h, 120)
-    h = H.House(); h.faults = {"PNL": {"say": {"alarms": ["THE FRAME IS LIVE: stay inside", "STRONG WIND"]}}}; go(h, 30)
+    h = H.House(); h.faults = {"PNL": {"say": {"alarms": ["THE FRAME IS LIVE: stay inside", "everybody leaves now"]}}}; go(h, 30)
+    h = H.House(); h.faults = {"PNL": {"say": {"alarms": ["STRONG WIND: the bed windows may not open", "stale air: open a window"]}}}; go(h, 30)
     mute = {"CLM": {"say": {"clm_alarm": []}, "out": {"danger": False}}}
-    h = H.House(hour=12); h.faults = {"tray_r1": "dead", "tray_r2": "dead", "relay_tray": "bridged", **mute}; go(h, 400); h = H.House(hour=12); h.refr["rooms"] = True; h.faults = {"tray_supply": "dead", "tray_battery": "dead", **mute, "air_tray_r1": "always says yes"}; go(h, 60)
+    h = H.House(hour=12); h.faults = {"tray_r1": "dead", "tray_r2": "dead", "relay_tray": "bridged", **mute, "PNL": {"say": {"alarms": []}, "out": {"danger": False, "buzzer": False}}}; go(h, 400); h = H.House(hour=12); h.refr["rooms"] = True; h.faults = {"tray_supply": "dead", "tray_battery": "dead", **mute, "air_tray_r1": "always says yes"}; go(h, 60)
     h = H.House(hour=12, t_room=31, soc=1.0); h.faults = {"lamp_switch": "bridged", "GDN": {"out": R.ON["GDN"]}}; go(h, 300)
-    h = H.House(soc={"a": .8, "b": .05}, sun_w=lambda now: 1500.0); h.run(5); h.faults = {"relay_start": "bridged"}; h.box_code["b"] = 6; h.btn["start"] = True; go(h, 5)
+    h = H.House(soc={"a": .8, "b": .05}, sun_w=lambda now: 1500.0); h.run(5); h.faults = {"relay_start": "bridged", "relay_start_2": "bridged"}; h.box_code["b"] = 6; h.btn["start"] = True; go(h, 5)
     h = H.House(t_out=-5, t_room=12); h.faults = {"unit_fan": "slow", "CLM": "unplugged"}; go(h, 400)
     h = R.trip(); h.wind = 14.0; h.faults = {"TRV": {"out": R.ON["TRV"]}, "PNL": {"out": R.ON["PNL"]}}; go(h, 30)
     assert seen == set(H.House.RULES), set(H.House.RULES) - seen
@@ -518,7 +519,7 @@ def test_every_rule_can_fire():
 
 def test_every_signal_is_in_the_list():
     listed = {r["name"] for r in csv.DictReader(open(ROOT / "software/control/signals.csv", encoding="utf-8"))}; s = H.House().run(5)
-    pairs = {f"{k}{e}" for k in (*L.LATCHES, *L.STATES, *L.STOWED) for e in ("_yes", "_no")} | {f"{k}_age_s" for k in H.LINES if k not in H.HOURS}
+    pairs = {f"{k}{e}" for k in (*L.LATCHES, *L.STATES, *L.STOWED) for e in ("_yes", "_no")} | {f"{k}_age_s" for k in H.LINES}
     used = set(s.sense()) - {"levels_raw"} - pairs; said = {k for k in s.bus.d if not k.endswith("_alarm")}
     assert used <= listed, used - listed; assert said <= listed, said - listed
 

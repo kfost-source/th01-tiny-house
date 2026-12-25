@@ -5,6 +5,7 @@ lockout_trips: 3         # this many watchdog trips in lockout_s and the relay s
 lockout_s: 600
 watchdog_s: 2            # a controller that misses this loses its outputs; they fall to the hard-wired default
 seen_s: 43200           # "seen" keeps the chirp of an alarm off this long. Danger cannot be silenced
+clock_step_s: 10        # a clock set back by no more than this is only put right. ASSUMED
 stale_s: 10              # a bus value older than this is treated as missing
 leak:
   flow_l_min: 0.5        # SOURCED, SYS-009
@@ -203,18 +204,19 @@ ready:                   # SAF-50, dangers that keep READY dark at once. The two
   meter_low_s: 1800
   forecast_h: 3          # both forecasts, looked up or typed in, count this long
   fresh_s: 8             # a signal whose pulse has stood still this long is none. SAF-50 allows 60 s for fire board and cells, but also wants the lamp dark in 10
-  gap_s: 60              # a controller that was away longer than this has not watched the wind
+  gap_s: 5               # a controller that was away longer than this has not watched the wind, and counts the 30 minutes anew
   fire_test_h: 24        # last self-test of the siren board for fire outside; it makes one every fire_test_every_h
   fire_test_every_h: 12  # ASSUMED
-  cell_below_pack_k: 5   # a hottest cell this much colder than the pack's own thermometer is a lie. ASSUMED
+  cell_below_pack_k: 2   # a hottest cell this much colder than the pack's own thermometers is a lie. ASSUMED. They, too, must be under cell_warn_c
 gas_fans:                # fans in sloping trays under both climate units, reports/gate-3/gas-leak-fix.md (climate fa8c382). THE TRAY IS UNTESTED: nothing here shows that it catches a leak, SAF-25 stays not met
-  proven_s: 30           # an air switch without air for this long: both climate units, hob, water heater, garden lamps, dosing machine, drinking pump and its ultraviolet lamp off by relay. ASSUMED
+  proven_s: 30           # an air switch without air for this long, seconds of a fan that comes and goes added up (forgotten ten times more slowly): both climate units, hob, water heater, garden lamps, dosing machine, drinking pump and its ultraviolet lamp off by relay. ASSUMED
   own_battery_h: 0.25    # the fans' own battery, 15 minutes or more (wiring 0110818c)
   # a unit's own fan is set to its high step by hand and no controller has a wire to it; slow is forbidden until a gas test has passed with it. The program only looks
   unit_least_l_s: 100    # less air than this while it runs counts as the slow step (64 L/s; the middle one gives 111)
   unit_slow_s: 60        # ASSUMED
 flash_code:              # lamp of the battery box, read by the alarm board, wiring 0110818c. HOW LONG THE FLASHES AND PAUSES ARE IS NOT KNOWN; the three times are ASSUMED and must be measured on the real box
   pause_s: 1.0           # dark for longer than this ends a group of flashes
+  look_s: 0.25           # two looks at the lamp further apart than this: what was counted is thrown away
   steady_s: 2.0          # lit for longer than this: the half runs
   gone_s: 600            # the maker's box goes dark after 10 minutes, and the code with it
   again_s: 86400         # the same half trips again within a day: it stays off
