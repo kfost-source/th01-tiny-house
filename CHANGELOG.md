@@ -3,6 +3,7 @@
 ## Unreleased, Concept stage
 
 - Fire barrier between battery box and floor, eight build-ups and its test (`reports/gate-3/fire-barrier.md`); check of the new frost locks (`reports/gate-3/frost-check.md`). M-56 to M-58 added. No design changed.
+- Six places for the battery box judged and its blast worked out by hand (`reports/gate-3/blast-vent.md`): with six packs in a closed box none can be shown to work. New failure FM-C31 (bed door shut, bed fan stopped). The exception for sleeping on shore power below -20 °C is withdrawn.
 - Battery place: behind the wheels only with a fire barrier under the floor and 300 mm to the rear edge (`reports/gate-3/battery-place.md`). Kinds of bed door compared (`fire-options.md`). New hazard HZ-71, a live ground panel on wet grass.
 - List of 67 protections that can fail unnoticed, each with test, interval and end date (`safety/protections.md`, SAF-41). For 43 no part is chosen; examples and prices for the ten most dangerous (`safety/missing-parts.md`).
 - Every pull request now runs all tests in one go. `tests/test_names.py` catches two files with one name; two such pairs (`size.py`, `joints.py`) no longer collide.

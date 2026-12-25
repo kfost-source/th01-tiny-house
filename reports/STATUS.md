@@ -134,7 +134,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## First failure analysis (Gate 3 work, 2026-12-24)
 
-- **Result:** SYS-006 is not met. 116 failures in water, power, climate and controls: at least 72 can alone hurt somebody or stop something people need, 8 could not be judged. Worst patterns: house power goes off at night, the air stops and nobody is woken; and below about -25 °C one diesel heater is the only heat. **Nobody sleeps there when the forecast low is under -20 °C, except on shore power with two fixed heaters tried that evening.**
+- **Result:** SYS-006 is not met. 117 failures in water, power, climate and controls: at least 73 can alone hurt somebody or stop something people need, 8 could not be judged. Worst patterns: house power goes off at night, the air stops and nobody is woken; and below about -25 °C one diesel heater is the only heat. **Nobody sleeps there when the forecast low is under -20 °C, except on shore power with two fixed heaters tried that evening.**
 - **Files:** `reports/gate-3/failure-analysis.md`, `safety/fmea.csv`, `tests/test_fmea.py`.
 - **Reviewed three times** by someone else (14, 16 and 12 findings), as were the newer safety rules (27 findings, 8 critical); the last corrections and the leaving times in deep cold were not reviewed again. The burner must never restart by itself after a carbon monoxide alarm.
 - **Next:** each thread takes the dangers without a fix, listed at the top of the report.
@@ -332,7 +332,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Emergency cards stricter in frost (2026-12-25)
 
-- **Changed:** heater out in frost means gone within 2 hours, not 8; nobody sleeps there below -20 °C forecast, with one exception on shore power; stale-air alarm at 2,000 ppm; hot water 60 minutes at 60 °C every time. From climate after its review; the new times are not reviewed again, nothing is tested.
+- **Changed:** heater out in frost means gone within 2 hours, not 8; nobody sleeps there below -20 °C forecast, **without exception** (the one on shore power was withdrawn on 2026-12-25); stale-air alarm at 2,000 ppm; hot water 60 minutes at 60 °C every time. From climate after its review; the new times are not reviewed again, nothing is tested.
 - **SAF-25 is not met:** 46% of the burnable limit on the room floor after a leak in one minute.
 - M-02, M-20, M-33 and M-36 updated in `interfaces/mismatches.yaml`.
 
@@ -350,6 +350,8 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Mismatches, 2026-12-25:** M-16 answered (no chlorine, peroxide of 3% or less), M-05 stop at 90%, M-01 also covers the mushroom box fan. Climate's other answers wait for its merge.
 - **Fire barrier under the floor, `reports/gate-3/fire-barrier.md`, shorter gooseneck:** proposal 15 minutes instead of 30; steel, blanket, microporous board, steel (46 mm, 20 kg/m²) inside the floor, no air gap. Plan 80 to 110 kg. **Blast and gas are not solved and come first.** In a kitchen fire the second diner at the table does not get out in time. Hand sums (`sim/fire/barrier.py`), two separate reviews.
 - **Frost check of electrical's draft, `reports/gate-3/frost-check.md`:** the main chargers hold on paper; a shorted diode in the gas detector's feed, one shared timer or one shared cable does not. A false gas alarm, or a single box warmer, takes charging and warmth away together. One review.
+- **Battery places and blast, `reports/gate-3/blast-vent.md`:** six packs block the panel so far that a published rule gives 2 to 4 bar. Advice: no own closed box; look for a cabinet for outdoors with a published test of the complete unit. The locker on the sun side is the least bad for study, unproven. One review.
+- **New failure FM-C31:** bed door shut and bed fan stopped at night: cold and stale air together. Alarm asked of controls.
 - **New mismatches M-56 to M-58:** hitch parts not chosen, wet ground panels cannot be made dead first, battery box without a way out for vent and blast.
 
 ## The garden's year and the grow trial (Gate 3, 2026-12-25)
