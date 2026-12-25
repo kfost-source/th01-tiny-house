@@ -16,7 +16,7 @@ We are designing a one-off tiny house on a road trailer, in which two people sle
 2. How many runs were made, at what charge and starting temperature? Which cell was started, and how?
 3. How many cells ran away in each run, and how was that checked? How hot did the cells beside it get? At what temperature does this cell's valve open?
 4. How many litres of which gases came out, how fast at the strongest, and how many grams of hydrogen fluoride, measured how? Did the gas burn, or was it kept from burning?
-5. How hot was the case, where, and for how long was it watched? Was a fan, cooling fluid or extinguisher running? Was a second battery connected?
+5. How hot was the case, where, and for how long was it watched? Was a fan, cooling fluid or extinguisher running, and is there a result without it? Was a second battery connected?
 6. Was it tested with two cells failing at once, crushed, in salt water, or with aged cells?
 
 **Our use, please answer in writing**
@@ -41,7 +41,7 @@ We are designing a one-off tiny house on a road trailer, in which two people sle
 - *EPTechnologies:* Is the 48 V version the same inside as the ship version with the DNV approval, and does that fire test cover it?
 - *RoyPow:* Is the lasting current of one MBmax14.3H 100 or 140 A? Your papers give both.
 - *Expion360:* Does every cell have its own fuse, and was one cell forced to fail in a full battery?
-- *MG Energy Systems, RS230:* May we have the report of the spread test under IEC 62619, 7.3.3? What are size, weight and price of the Master LV for two batteries that each work on their own? Your manual asks for a moisture-free place: is an open steel frame under a towed house allowed, with IP65? What is the state of the Lloyd's approval? For the gas pipe: what length, bends and counter-pressure do you allow, at what pressure does the relief open, does it stand 1 kPa of test air from the pipe side, and what gas temperature do the seals of flange kit MG3000473 stand? May the kit be used outside a rack?
+- *MG Energy Systems, RS230:* May we have the report of the spread test under IEC 62619, 7.3.3? How many cells ran away in each run? Did the flooding fluid of your manual run in that test, and is there a result without it? What are size, weight and price of the Master LV for two batteries that each work on their own? Your manual asks for a moisture-free place: is an open steel frame under a towed house allowed, with IP65? What is the state of the Lloyd's approval? For the gas pipe: what length, bends and counter-pressure do you allow, at what pressure does the relief open, does it stand 1 kPa of test air from the pipe side, and what gas temperature do the seals of flange kit MG3000473 stand? May the kit be used outside a rack?
 
 The design will be published as open source. Please mark anything that we may read but not publish.
 
