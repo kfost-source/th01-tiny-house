@@ -16,7 +16,8 @@
 
 - **Place: only if the grey water tank moves.** In layout's newest plan (`gate2/interior-short`, af72790) that tank fills the place behind the wheels, and a block of 0.8 x 0.9 m fits only ahead of them. Checked on the plan, CALCULATED, not drawn:
   - **Best left: three rows of three places behind the wheels, x 3,857 to 4,467, about 0.61 x 1.08 m between the rails,** narrow side of the batteries along the house, eight places used. The grey water tank (675 x 903 mm) goes ahead of the wheels. Plumbing (hand sum): yes, at about x 1,300 to 2,315, not further forward, where the pipe would lie in the frost; forgotten full it puts about 16 kg more on the hitch. **Tank and diesel heater fit side by side there on paper:** tank y 870 to 1,773, heater y 373 to 673 as drawn, 0.2 m between them, the fuel tank moved ahead of the heater. The heater's heat on a plastic tank needs a shield. Layout must confirm.
-  - **What stays wrong there:** the diesel heater ends 1.3 m from the box, its exhaust about 1.8 m; the fire thread asks 3 m. Moving it forward gives 2.4 m at most. The sun side duct ends about 1.1 m from the rear glass door, the other one under the kitchen window. **So either the heater goes, or the fire thread accepts less.**
+  - **Only without the diesel heater:** the fire thread's advice (`reports/gate-3/lead-box-hydrogen.md` section 6, a85d7d2, hand reasoning). The heater would end 1.3 m from the box, its exhaust 1.8 m; it asks 3 m, and a lock does not replace that. So nothing heats while people pack or in an empty house without power. Climate is judging. The tank then has the bay to itself.
+  - **The ducts' ends are not solved.** The sun side one ends about 1.1 m from the rear glass door, the other under the kitchen window, which opens; both on one side would be shut by one snow bank. The path worth a sketch: low inlets on both sides and one closed duct up the outside wall to above the roof edge. Its size, wind, ice and smoke are not worked out; buried or iced means no charging.
   - Out: ahead of the wheels (beside the heater, under front door and bath window; hitch 1,276 to 1,295 kg against 1,225). One row across (1.41 m long, 1.40 between the rails). Beside the tank as it stands (two or three batteries). The sun side strip (60 mm out of balance to the heavier side).
   - Straps for a crash, and stone and spray guards that leave the slots open, are not designed.
 - **Not a closed box.** A tray with foam on the sides and below, and a steel cover sloping to **two long slots at the top edge, 0.8 m x 40 mm each, on opposite sides,** with as much open mesh low down. **Each slot needs its own rising duct to the outside edge of the house;** ending under the floor it would fill the bays between the beams. Air washes only over the tops, foam that does not burn sits tight around the rest. Never airtight; [a maker says so too](https://lifelinebatteries.com/wp-content/uploads/2015/12/manual.pdf). The floor above: no hole, steel, an air gap, a board that does not burn. The plastic cases could burn for over two hours, so this buys time to leave.
@@ -63,10 +64,9 @@ It stays off until reset by hand and sounds an alarm that needs no house power. 
 | Heat alarm with phone link | alarm battery | about 178 h, half in cold |
 | Escape lights | main battery in the load list; **must move to the alarm battery** | then about 29 h, 9 with sirens sounding, half of that in cold; 90 minutes are asked |
 | Fans, low | main battery | 10 to 16; 35 to 57 without any heating |
-| Backup heater | main battery, 30 W; electrical asks for its own | 10 to 16 |
 | Bed door | meant to shut without power, **not checked** | must open by hand from both sides and keep the air gap of SAF-14 |
 
-**So in frost without power nobody sleeps in the house, and everybody leaves the same day. If the heater stops too: out within 2 hours.** Drain the water (about 38 minutes) only if time allows. The climate thread's sleeping rules hold as well.
+**So without power in the cold nobody sleeps in the house, and everybody leaves at once,** because without the diesel heater nothing warms it. Drain the water (about 38 minutes) only if time allows. The climate thread's sleeping rules hold as well.
 
 ## Fire rules it would still need
 
