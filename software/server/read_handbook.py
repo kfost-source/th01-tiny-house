@@ -75,7 +75,7 @@ def read(book):
     quick = "guides/1-quick-start"; x = find(quick, rf"\| High over {T} or low under {T}, any day or the day before \| Do not stay \|"); g["high_c"] = cold(quick, *x[:2]); g["low_c"] = cold(quick, *x[2:])
     if g["low_c"] > g["both_c"]: raise ValueError("the quick start's low without a stay is warmer than card 4's line")
     five, = find("guides/5-without-a-hookup", rf"Battery at bedtime: both halves at {N}%, refrigerator on half B\. Less: plug in or sleep elsewhere")
-    g["battery_pct"], = find(c4, rf"On battery both halves at {N}% at bedtime"); agree("charge at bedtime, card 4 and guide 5", g["battery_pct"], five, 0); find(c4, "bed fan and mixing fans running, units on high all night"); find(c4, "Both battery halves full at bedtime"); g["bed_c"] = cold("card 4", *find(c4, rf"a unit stops, or at the bed {T}"))
+    g["battery_pct"], = find(c4, rf"On battery both halves at {N}% at bedtime"); agree("charge at bedtime, card 4 and guide 5", g["battery_pct"], five, 0); find(c4, "bed fan and mixing fans running, units on high all night"); find(c4, "Both battery halves full at bedtime"); g["bed_c"] = cold("card 4", *find(c4, rf"a unit stops, at the bed {T} for"))
     g["sleep_gust"], g["leave_gust"], g["gust_out"] = gusts(text[c8])
     g["wind"], g["gust_go"] = steps(raw["cards/10-sway-or-burst-tyre"])
     front, _, rear, _, fresh, _ = find(leave, rf"Left after draining, at most: {N} L \({N} qt\) in front, {N} L \({N} qt\) at the rear, {N} L \({N} gal\) in the drinking tank"); g["left_l"] = {"waste": min(front, rear), "grey": min(front, rear), "fresh": fresh}      # nothing says which of the two waste tanks is in front: the smaller figure for both

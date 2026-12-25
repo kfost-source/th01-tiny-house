@@ -13,14 +13,14 @@
   "server/ha/http.json": "7d32ed3746f0aa0a",
   "server/ha/packages/house.yaml": "6884d678ef5f0c67",
   "server/ha/packages/people.yaml": "cc2fbb8522c2940a",
-  "server/ha/packages/th01_signals.yaml": "ec97c3b5812ba5c4",
+  "server/ha/packages/th01_signals.yaml": "db348cb89a8cf072",
   "server/ha/secrets.example.yaml": "34d3238b4525cd26",
-  "server/ha/ui-lovelace.yaml": "4b50f3ec82d50347",
+  "server/ha/ui-lovelace.yaml": "bc3fac5126b667dc",
   "server/install.sh": "912faa8e7b7aebec",
-  "server/limits.py": "2fea72a214b0960f",
+  "server/limits.py": "c4b53a640dd9ced0",
   "server/link.py": "324861197bc09342",
   "server/make.py": "47f92e2e6f3b5594",
-  "server/may_we.py": "5a5b2d28ae8e3a73",
+  "server/may_we.py": "187ee532e4cbe964",
   "server/setup_ha.py": "b3e7f1e56164ba9f",
   "server/signals.yaml": "121730aad04d003b",
   "server/system/90-th01.rules": "d714b940f5cbfd8f",
@@ -36,16 +36,16 @@
   "server/system/th01-offline.service": "0f0c1440dea60538",
   "server/system/th01-server": "699416a90ea14468",
   "server/system/th01-watch.service": "9f2a11017b009007",
-  "server/todo.py": "a0504afd6e4fc04d"
+  "server/todo.py": "0b9022fb3090491a"
  },
  "seen": {
   "first start, seconds": [
    true,
-   2.8
+   2.5
   ],
   "all signals reach the screens, seconds": [
    true,
-   6.1
+   8.6
   ],
   "two residents with accounts of their own, no rights over the server": [
    true,
@@ -97,7 +97,7 @@
   ],
   "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
    true,
-   4.5
+   10.5
   ],
   "they arrive, danger included": [
    true,
@@ -167,7 +167,7 @@
   ],
   "Forget all answers: every box empty, seconds": [
    true,
-   1.5
+   1.0
   ],
   "with hours of five seconds: no reason found": [
    true,
@@ -175,7 +175,7 @@
   ],
   "and twelve such hours later the forecast is too old and the boxes go out, seconds": [
    true,
-   40.0
+   39.4
   ],
   "all of that said nothing to the house: words the gateway let through": [
    true,
@@ -198,7 +198,7 @@
   ],
   "the roof measures 31 mph, the forecast says 12: No, seconds": [
    true,
-   1.0
+   1.5
   ],
   "arrived: the answers for the trip are gone, seconds": [
    true,
@@ -226,11 +226,11 @@
   ],
   "server back: uncovered, seconds": [
    true,
-   "2.2"
+   "2.9"
   ],
   "bridge hangs 45 s: the gateway never waits, longest write ms": [
    true,
-   0.5
+   0.24
   ],
   "what the wire could not hold is thrown away, reports": [
    true,
@@ -246,16 +246,16 @@
   ],
   "cable pulled: the screens call themselves blind, seconds": [
    true,
-   30.4
+   30.3
   ],
   "cable back, seconds": [
    true,
-   1.0
+   0.0
   ],
   "killed 12 times at random moments: always back, slowest s": [
    true,
    [
-    17.7,
+    18.8,
     "ha"
    ]
   ],
@@ -273,13 +273,13 @@
   ],
   "restored: old password works, screens right again, seconds": [
    true,
-   14.2
+   13.1
   ],
   "restored: history is there, rows before and after": [
    true,
    [
-    2938,
-    3047
+    2926,
+    3035
    ]
   ],
   "nothing installed that calls a company outside": [
@@ -291,7 +291,7 @@
   ],
   "house with a dying server and its twin without one: steps that differ": [
    true,
-   "0 of 1472"
+   "0 of 1507"
   ]
  }
 }

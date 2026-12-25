@@ -592,7 +592,8 @@ mqtt:
     payload_off: SAY s_alarms OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: Both alarm boxes, at the pillow and by the front door, show green; no climate unit has leaked gas since its last repair
+  - name: Both alarm boxes, at the pillow and by the front door, show green; no climate unit has leaked gas since its last repair; the refrigerator runs on battery
+      half B
     unique_id: th01_s_boxes
     state_topic: th01/house/said/s_boxes
     command_topic: ask/mode
@@ -628,7 +629,7 @@ mqtt:
     payload_off: SAY s_post OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: 'Cold night: the room climate unit blows warm, on high all night'
+  - name: 'Cold night: the room climate unit blows warm, on high all night; the bed fan and the mixing fans run'
     unique_id: th01_s_room
     state_topic: th01/house/said/s_room
     command_topic: ask/mode

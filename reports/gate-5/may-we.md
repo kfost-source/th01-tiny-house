@@ -35,7 +35,7 @@ Since 2026-12-25 card 8 has two tables, and the page reads both (handbook 682912
 
 - A hot room without cooling: the list "What to do now" sends everybody out, as card 3 does now.
 
-**With the handbook's batch `gate4/driver-cards-2` (21d1b37):**
+**With the handbook's batch `gate4/driver-cards-2` (21d1b37), not yet read by a second person:**
 
 - Colder limits, read there as always: on a 30 A post a forecast low of at least 32 °F (0 °C) with both climate units, 41 °F (5 °C) with the room unit alone. Under 23 °F (-5 °C) nobody stays, by day either, and the page now says so.
 - Both battery halves need more than 90% at bedtime, on battery and on a cold night at a post. Card 4 and guide 5 must say the same number, or the build stops.
@@ -60,14 +60,14 @@ Limit set before the run: no answer but "No" in any bad case, and not one step i
 | Try | Result |
 | --- | --- |
 | As delivered, every box ticked and a good forecast | No: anchors, ladders and legs do not exist yet |
-| The same with the unsettled points taken out for the test | no reason found, after 0.5 s; for towing within seconds |
+| The same with the unsettled points taken out for the test | no reason found, after 0.5 s; for towing 1.0 s |
 | Forecast of 68 °F while it is 54 °F outside | No: the forecast is wrong |
-| Forecast of 12 mph, the roof measures 31 mph | No, after 1.0 s |
+| Forecast of 12 mph, the roof measures 31 mph | No, after 1.5 s |
 | Weather service with a forecast from two days ago | not taken |
 | Weather service, fresh, -20 °C and 10 km/h, screens in °F and mph | No, with the right numbers |
 | Forecast and ticks left alone for 8 hours (run fast) | No, the boxes go out by themselves |
 | Server restarted; trip over | every answer forgotten |
-| **Words that reached the house from the sleep page; steps in which the house differed from its twin** | **0; 0 of 1,472** |
+| **Words that reached the house from the sleep page; steps in which the house differed from its twin** | **0; 0 of 1,507** |
 
 For the test the server's ten minutes of watching the wind were cut to none; they are tried in the test file.
 
