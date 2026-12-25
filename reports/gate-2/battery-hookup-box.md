@@ -8,7 +8,9 @@
 | --- | --- | --- |
 | Strings of 48 V | one: a single bad battery takes everything | two, one for each half of the house |
 | Weight with box; house, limit 5,670 kg | 155 kg; 5,251 | 300 kg; 5,396 |
-| Hitch behind the wheels, 21% allowed | 22.1% | **21.04%, just over** |
+| Hitch, axles 5.67 m behind the pin | 1,159 kg, 22.1% | **1,135 kg, 21.0%** |
+
+**New hitch rule (provisional): at most 1,225 kg on the scale and at least 18.8%, no longer 21%.** With belongings at the front wall the hitch grows by 136 to 174 kg (from the sway thread's runs), to 1,271 to 1,309 with eight at 5.67 m: too much. **At about 5.55 m it fits:** 1,043 kg, 19.3%, and 1,179 to 1,217 with belongings in front. CALCULATED, not run.
 
 ## The box
 
@@ -25,7 +27,7 @@
 1. voltage just above the normal charge in cold;
 2. a hot battery, or a lost temperature signal, felt in the middle of each string;
 3. too much current into one string: a battery with a bad cell can heat itself at normal voltage;
-4. hydrogen under the highest point of the cover, 0.4% (ASSUMED). This opens both strings and sends a message. **1% is the gas alarm: fans off, everybody out.** A dead sensor stops charging, but the fans stay on; safety must still decide that.
+4. hydrogen under the highest point of the cover, 0.4% (ASSUMED). This opens both strings and sends a message. **1% is the gas alarm: fans off, everybody out.** A dead sensor stops charging, sounds a loud alarm, and the fans stay on (provisional, only while the box has no opening into the house).
 
 Two contacts in line, each checked by itself every month. The two strings are never joined.
 
