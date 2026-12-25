@@ -10,9 +10,9 @@ Kinds: **law** on the road; **label** = RV or tiny-house inspection; **house** =
 
 1. **Gas pipes and guard bar want the same place (own; the bar is law).** Plan 5 has the bar at x 4,848 to 4,920. Both pipes end at x 4,840 and go on at the same x as the bar, above it.
    - Between the bar's top (620 above the road) and the house's underside (697) are 77. A pipe is 82.
-   - Under the bar it does not work either: [DEC-055](https://github.com/kfost-source/th01-tiny-house/blob/gate2/floor-pack/decisions/DEC-055.md) has the pipe's middle at 505 there, so its top is at 546. The bar begins at 520.
-   - **Cure:** DEC-055's own proposal, bar at x 4,935 to 5,007 and both pipes rising between bar and wall. By our sum it fits the law better: 186 instead of 273 ahead of the units' rear face, 305 allowed. The steps of the glass door, drawn from x 4,950, then move back too.
-   - **The same pipes are drawn too high under the dirty tank:** 6 of air. DEC-055 has them lower, with 50 and a steel shield.
+   - Under the bar it does not work either: the battery decision (branch `gate2/floor-pack`, not merged here yet; its sizes: [list](https://github.com/kfost-source/th01-tiny-house/blob/gate2/floor-pack/sim/floor-pack/dec-055.yaml)) has the pipe's middle at 505 there, so its top is at 546. The bar begins at 520.
+   - **Cure:** the battery decision's own proposal, bar at x 4,935 to 5,007 and both pipes rising between bar and wall. By our sum it fits the law better: 186 instead of 273 ahead of the units' rear face, 305 allowed. The steps of the glass door, drawn from x 4,950, then move back too.
+   - **The same pipes are drawn too high under the dirty tank:** 6 of air. the battery decision has them lower, with 50 and a steel shield.
 2. **Both outdoor units beside the second way out (own).** The length is fine, see below. But:
    - **One knock at the rear can take both heat pumps at once,** the only heating. Our rule then is: leave.
    - **They stand 40 beside the glass door's hole and 90 beside its steps.** In winter they drip meltwater there: ice on a way out. Leaking gas that burns can reach the same place.
@@ -21,7 +21,7 @@ Kinds: **law** on the road; **label** = RV or tiny-house inspection; **house** =
    - **Cure:** start the rail behind the open leaf, at x 500, and give the top steps an upright grip on the stair wall. Try it on the cardboard model.
 4. **The two stools stand in front of two doors (own: 600).** Stool 1 is 40 in front of the bath door and leaves 348 beside it. Stool 2 stands before the front door and leaves 456. The program calls stools movable, so its "700 at the narrowest" is the way without them. They wait for the gas test anyway. **Cure:** the ways must also be counted with table and stools set up, or one stool goes.
 5. **Balance: nothing to spare (own: 18.8% on the hitch).** 18.6 as drawn. The two units at the rear cost 0.4; with one at the front it would be 19.0.
-   - The garden's heavier top and the bar farther back make it 18.5. With the axles the full 20 back that DEC-055 allows: 18.8.
+   - The garden's heavier top and the bar farther back make it 18.5. With the axles the full 20 back that the battery decision allows: 18.8.
    - The program still allows 30, and the stair drawers must stay full: without their 60 kg it is 18.5 even then.
    - **Cure:** fix the axles 20 back now, or bring one unit forward. Then no correction is left for after the weighing, so tell the trailer study.
 
@@ -43,8 +43,8 @@ Kinds: **law** on the road; **label** = RV or tiny-house inspection; **house** =
 | --- | --- |
 | Battery without a UL 1973 or 2054 listing | **Clash with the label,** unchanged |
 | Fuse at each battery, within 457 and reachable | **Not drawn.** Still open |
-| Distance between the two batteries, 100 | Known departure in DEC-055 (914 in home rules) |
-| Guard bar: lower edge, ends, distance from the rear | **Fits as drawn:** 520 (560 allowed), 77 from each side (100), 273 (305). With the floor 8 higher, as DEC-055 now says, 528 |
+| Distance between the two batteries, 100 | Known departure in the battery decision (914 in home rules) |
+| Guard bar: lower edge, ends, distance from the rear | **Fits as drawn:** 520 (560 allowed), 77 from each side (100), 273 (305). With the floor 8 higher, as the battery decision now says, 528 |
 | Outside size | **Fits:** 2,420 wide, about 7,790 long, about 3,470 high with the pipes folded. With a pipe up 4,970: that must stop the departure |
 | Units on the rear wall | Lower unit from 837 above the road, upper one up to 1,877. **Both count as the trailer's rear end** by the strict reading |
 | Glass door as a way out | **Fits by size:** about 620 x 1,790 by the plan's sum. The leaf opens to the sun side, away from the units |
@@ -57,7 +57,7 @@ Kinds: **law** on the road; **label** = RV or tiny-house inspection; **house** =
 
 ## Where this is weak
 
-- **Two files are older than their source:** the plan has the floor at 837, DEC-055 now 845, and the axle tubes moved down to 238 above the road. Take both over before CAD draws.
+- **Two files are older than their source:** the plan has the floor at 837, the battery decision now 845, and the axle tubes moved down to 238 above the road. Take both over before CAD draws.
 - Lamp rules for wide trailers, the plate's size and the breaker's working space are from memory or from earlier pages, not opened again. RV clauses come from committee papers.
 - The hitch sums use the plan's own weights, rounded; good to about 0.1 points.
 - The pictures of plan 5 were not looked at; the boxes in the plan file were.
