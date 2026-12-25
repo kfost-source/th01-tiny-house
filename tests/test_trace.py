@@ -46,6 +46,7 @@ def test_planted_faults_are_caught():
     d = copy.deepcopy(DATA); d["pt"]["PT-01"] += ", SAF-39"; assert any("SAF-39: listed under 'real'" in x for x in trace.stale(d))
     assert "SAF-98: no test of any kind" in after(lambda d: d["req"].update({"SAF-98": dict(d["req"]["SAF-07"], UID="SAF-98", PROOF="Judgment.")}))
     enough = lambda i, why: lambda d: d["gaps"].setdefault("enough", {}).update({i: why})
-    assert "SAF-39: somebody can be hurt" in after(enough("SAF-39", {"real": "A look at the drawing is quite enough here"})).replace("trace-gaps.yaml enough ", "") and "LEG-02: unknown rule, or no proper reason" in after(enough("LEG-02", {"virtual": "yes"}))
+    assert "SAF-39: this rule needs" in after(enough("SAF-39", {"real": "A look at the drawing is quite enough here"})) and "SYS-001: this rule needs" in after(enough("SYS-001", {"virtual": "A look at the drawing is quite enough here"}))
+    assert "LEG-02: this rule needs" in after(enough("LEG-02", {"real": "A look at the drawing is quite enough here"})) and "LEG-02: no proper reason" in after(enough("LEG-02", {"virtual": "yes"}))
     assert "VT-01: unknown state" in after(lambda d: d["vt"].update({"VT-01": ("Weight", "pass not shown")}))
     assert "SAF-01: no row in safety-coverage" in after(lambda d: d["cover"].pop("SAF-01")) and "SAF-12: unknown word" in after(lambda d: d["cover"]["SAF-12"].update(test="mst"))

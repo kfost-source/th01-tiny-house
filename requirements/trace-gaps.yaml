@@ -2,7 +2,7 @@
 # Known gaps in the links between requirements, designs and tests. Read by trace.py. Being listed here is not a permission: it only keeps a NEW gap from slipping in.
 # When a gap closes, trace.py asks to take it out. Add one only with a word to the requirement's owner.
 # test: no test of any kind   virtual: no numbered virtual test   real: no real test, with the reason   design: nothing designed, or no file names it
-# enough: a numbered virtual or real test is not needed, with the reason; refused for a rule that guards people
+# enough: a numbered virtual or real test is not needed, with the reason; refused unless trace.py lists the rule under MAY_BE_READ
 # loose: a test that belongs to no requirement   decision: named somewhere, but on a branch that is not merged
 test: []
 virtual: [LEG-01, LEG-04, SAF-04, SAF-09, SAF-16, SAF-18, SAF-19, SAF-27, SAF-28, SAF-29, SAF-30, SAF-31, SAF-32, SAF-33, SAF-36, SAF-41, SAF-43, SAF-44, SAF-45]

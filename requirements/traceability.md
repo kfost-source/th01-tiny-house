@@ -2,7 +2,7 @@
 
 Made by `python requirements/trace.py --write`; do not edit. The links come from the requirement files, decisions, study reports, build plan, test lists, hazard list and failure table.
 
-**0 of 68 requirements have passed their virtual test, and no real test has started.** 23 have at least a design, a numbered virtual test and a planned real test; for 14 of these the virtual test already misses its limit.
+**0 of 68 requirements have passed their virtual test, and no real test has started.** 22 have at least a design, a numbered virtual test and a planned real test; for 14 of these the virtual test already misses its limit.
 
 **A link proves little.** It says that a file names the requirement, not that the design is good or finished, nor that the test covers the whole limit. "None" can also mean that the work exists but never names the requirement; then its author adds the number.
 
@@ -29,7 +29,7 @@ The trailer is the shorter gooseneck, chosen by the owner on 2026-12-25. Most li
 
 ## Where reading, measuring or a script is enough
 
-No numbered test is asked for here, so these are not counted as gaps. **None of them has been done.**
+No numbered test is asked for here, so these are not counted as gaps, nor as rules with a test. **None of them has been done.**
 
 | Requirement | Instead of | Why |
 | --- | --- | --- |
@@ -79,7 +79,7 @@ No numbered test is asked for here, so these are not counted as gaps. **None of 
 | **SAF-04** Brakes | Not met | **nothing designed**; [DEC-030](../decisions/DEC-030.md); steps R2, R4, R8 | also VT-05 (part) | PT-12, PT-13, PT-24 | HZ-02, HZ-37, HZ-69 | Chassis and towing |
 | **SAF-05** Departure check | Not designed | **none**; steps R7 | VT-01 (misses), VT-16 (misses), VT-20 (misses), IT-22 (not run); plan checks only a piece | PT-26, PT-23 | HZ-15, HZ-25, HZ-29, HZ-64 | Chassis and towing |
 | **SAF-06** Everything is rated for the load | Not met yet | [chassis](../reports/gate-1/chassis.md) (by coverage), [gooseneck](../reports/gate-1/gooseneck.md) (by coverage) | VT-02 (part, already misses), VT-03 (part, already misses), VT-04 (not started) | PT-02, PT-03, PT-11 | HZ-02, HZ-29 | Chassis and towing |
-| **SAF-07** Rear end seen and safe to hit | Not designed | **none**; steps R5 | IT-27 (not run); plan checks main limits | PT-35, PT-36 | HZ-30 | Chassis and towing |
+| **SAF-07** Rear end seen and safe to hit | Not designed | **none**; steps R5 | IT-27 (not run); plan checks main limits | PT-36, PT-35 | HZ-30 | Chassis and towing |
 | **SAF-08** Nothing comes loose | Not studied | **nothing designed**; [DEC-030](../decisions/DEC-030.md), [equipment-cad](../reports/gate-2/equipment-cad.md) (by coverage); steps W1, I2, G1, G5 | VT-07 (part), VT-24 (not started) | PT-03, PT-32, PT-33, PT-31 | HZ-03, HZ-24 | Structures |
 | **SAF-09** No electric shock | Not met on published data | [DEC-024](../decisions/DEC-024.md); steps T4, E8, E4, E5, E7 | **none** | PT-17 | HZ-04, HZ-20, HZ-38, HZ-47, HZ-50, HZ-59, failures: HZ-01, HZ-05, HZ-08, HZ-14, HZ-39, HZ-40, HZ-52, HZ-53, HZ-55 | Electrical power |
 | **SAF-10** Time to get out of a fire | Not met in either trailer still open | [legal-three-trailers](../reports/gate-1/legal-three-trailers.md), [fire-and-escape](../reports/gate-3/fire-and-escape.md), [fire-options](../reports/gate-3/fire-options.md); steps I4 | VT-14 (misses), IT-22 (not run); plan checks only a piece | **none** | HZ-05, HZ-23, failures: HZ-01, HZ-04, HZ-27, HZ-28, HZ-55, HZ-66 | Safety |
