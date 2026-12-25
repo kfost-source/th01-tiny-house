@@ -1,0 +1,37 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Which supply feeds each hard-wired protection. Drawn by guard_supply.py. Concept; no part is chosen unless named
+supplies:
+  packA: "HALF A, AHEAD OF ITS CONTACTOR\n48 V, own small fuse. Alive after\nthe red switch, until the pack is flat"
+  packB: "HALF B, AHEAD OF ITS CONTACTOR\nthe same"
+  busA: "HALF A, BEHIND ITS CONTACTOR\n48 V bus and essential 24 V"
+  busB: "HALF B, BEHIND ITS CONTACTOR\n48 V bus and essential 24 V"
+  alarm: "ALARM BATTERY, 12.8 V\ncharged from both halves\nthrough fuses and diodes"
+  heater: "DIESEL HEATER'S OWN BATTERY\n12.8 V, 640 Wh, a charger\non each half"
+  panel: "PANEL A OR B, 120 V\nbehind the own/other switch"
+  own: "ITS OWN, OR NONE\nbattery inside the device,\nor a switch that needs no power"
+  shore: "SHORE POWER ITSELF\nbehind the miswiring guard\nand the main breaker"
+guards:
+  - {name: "Listed smoke and carbon monoxide alarms\nfor people, linked", from: [own], cuts: "Sound only", lost: "Chirps when low. Test weekly to monthly, as the maker says"}
+  - {name: "Two smoke detectors with relay, 12 V,\neach with a supervising relay", from: [alarm], cuts: "Contact in the coil line of the air-fan relays A and B", lost: "All air fans stop, the no-air alarm at the bed wakes people:\nopen a window. The smoke alarms still sound", open: true}
+  - {name: "Air-fan relay A / B", from: [busA, busB], cuts: "The exchanger, bed-space, transfer, doorway\nand tank fans of its own half", lost: "The fans of that half have no power either. The second bed fan\nis fed from both halves through its own relay on each"}
+  - {name: "No-air and carbon dioxide alarm at the bed,\nsiren 2 for shore loss and 15 °C", from: [own], cuts: "Sound only", lost: "Low-battery sound; 6 Ah, 72 hours"}
+  - {name: "Heat alarm, house air sensors, siren 1 for\nshore loss and 15 °C", from: [alarm], cuts: "Sound and phone message", lost: "Silent. The sixth panel lamp is dark when the button is held.\nNeeds a low-battery sound of its own", open: true}
+  - {name: "Carbon monoxide detector with relay,\nlatched until reset by hand", from: [heater], cuts: "Start line of the diesel heater", lost: "The heater cannot start; it has no power either. The rooms cool,\nthe cold alarm sounds"}
+  - {name: "Hood and shower fan contactor", from: [busB], cuts: "Fans that could pull exhaust inside.\nIts rest contact lets the diesel heater start", lost: "Fans off, heater may start: safe"}
+  - {name: "Refrigerant sensor in the garden", from: [busB], cuts: "Garden unit, both lamp banks, through a relay\non each half", lost: "Garden unit and all lamps off. Plants lose light, people nothing"}
+  - {name: "Floor and pan leak sensors", from: [busA], cuts: "Main valves XV-101 and XV-102", lost: "Both valves shut. Water by hand at the tank drain"}
+  - {name: "Water heater: pressure, level, valve switch", from: [busA], cuts: "Water heater", lost: "No hot water"}
+  - {name: "Waste tank level, feed pump timer", from: [busB], cuts: "Garden feed pump P-501", lost: "Pump off. Plants by hand"}
+  - {name: "Stop loop A / B: red switch, 75 °C bay heat,\nhot-joint contacts, 5% voltage relay", from: [packA, packB], cuts: "Battery contactor of its half; solar and shore first", lost: "That half goes dark, the other carries on"}
+  - {name: "Bay smoke sensor A / B", from: [busA, busB], cuts: "Inverter and solar of its half after 30 s; bed alarm", lost: "That half's inverter and solar stop; 24 V stays"}
+  - {name: "Frost and heat loops 1 and 2, per half;\nvoltage relay, measuring on the bus", from: [packA, packB], cuts: "Every charger of its half, two ways", lost: "That half does not charge. From flat: the start button feeds\nthe loops from shore or truck, frost switches stay in line"}
+  - {name: "Warmer cut-out 43 °C and heat fuse", from: [own], cuts: "Its warmer", lost: "Nothing to lose: works by heat alone"}
+  - {name: "48.8 V relay with the second contactor", from: [busA, busB], cuts: "Room unit. Coil on the half that feeds panel A", lost: "Room unit off, the heat alarm sounds"}
+  - {name: "Lamp, hob and heater 1 locks", from: [panel], cuts: "See electrical-safety.md. Coil of each on its own panel's 120 V,\nbehind the own/other switch", lost: "Lamps, garden machines and heater 1 stay off"}
+  - {name: "Battery gas detector and box fan", from: [packA, packB], cuts: "Starts the box fan, bed alarm, stops charging", lost: "Both feeds lost: no gas warning. Its fault contact must sound\nthe bed alarm", open: true}
+  - {name: "Contactor of the direct shore panel", from: [shore], cuts: "Heater 2 and the battery-box warmer. The red switch\nopens it by its own contact", lost: "Both have no power either. The shore-loss siren wakes people"}
+  - {name: "Relay at 24 A on the inlet", from: [shore], cuts: "Shore contactor of inverter B, never a heater", lost: "Inverter B lives on its battery"}
+  - {name: "Earth-fault device and wire check of the\nground panels, per half", from: [busA, busB], cuts: "Solar contactors and the signal of the shutdown\nunits. Its relay is held in to permit solar", lost: "No solar on that half", open: true}
+  - {name: "Watch relay on the two earth links;\ncurrent sensor round both links", from: [busA, busB], cuts: "Solar contactors of both halves and the shutdown\nunits' signal. Relay held in through the frame", lost: "No solar on either half, lamp lit; loads run on"}
+  - {name: "Relay KH2 for the second hot and\nfrost switches, per half", from: [busA, busB], cuts: "Loop 2 of its half: every charger", lost: "That half does not charge. From flat: the start\nsupply feeds this row too", open: true}
+  - {name: "Voltage clamps, two per half", from: [busA, busB], cuts: "Nothing: they put a resistor across the bus\nabove 60.5 V", lost: "Fed by the bus they guard. A dead one is not noticed:\nyearly test", open: true}
