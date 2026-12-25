@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Why the eleven crops give 136 g a day where the full garden gives about 490: area, light, losses, choice of crops, one after the other (garden/garden-care.md).   python garden/why_less.py [spare_weight_mix.csv]
+"""Why the eleven crops give about 126 g a day where the full garden gives over 400: area, light, losses, choice of crops, one after the other (garden/garden-care.md).   python garden/why_less.py [spare_weight_mix.csv]
 The full garden here is "plan, no mushrooms" of garden/spare_weight_mix.csv (on main), months with the full garden only, mean of the five cities. CALCULATED from ASSUMED yields (crops.csv)."""
 import csv, sys
 from collections import defaultdict
@@ -36,8 +36,8 @@ def steps(path):
     f, n = full(path); z, s = zones(f), zones(small()); total = lambda d: sum(v[2] for v in d.values())
     area = {k: s[k][0] * v[2] / v[0] for k, v in z.items() if k in s}                             # same crops and light, but the small garden's areas
     light = {k: area[k] * (s[k][1] / s[k][0]) / (z[k][1] / z[k][0]) for k in area}                # its light for each m2
-    leaf = sum(v[2] for c, v in f.items() if g.C[c]["dry_exp"] == "0.42" and g.C[c]["zone"] == "shelves") / z["shelves"][2]
-    loss = dict(light, shelves=light["shelves"] * (1 - leaf * (1 - LOSS)))                      # 15% loss for leaves
+    out = lambda k: sum(v[2] for c, v in f.items() if g.lossy(c) and g.C[c]["zone"] == k) / z[k][2]
+    loss = {k: light[k] * (1 - out(k) * (1 - LOSS)) for k in light}                                # 15% loss for leaves, herbs and shoots
     return dict(months=n, full=total(z), full_m2=sum(v[0] for v in z.values()), area=sum(area.values()), light=sum(light.values()), loss=sum(loss.values()), small=total(s), small_m2=sum(v[0] for v in s.values()), zones=z, own=s)
 
 

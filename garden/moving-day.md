@@ -104,7 +104,7 @@ In the newest floor plan (7.4 m body, first version) three shelves of 1.0 x 0.54
 | **Morning of the move** | Lamps off. Measure strength and pH. **Let each tank out to 12, 8 and 5 L, pumps stopped and channels drained: about 45 L in all, up to 75 if the tanks were full, about 60 in winter.** At a sewer with its valve open: each loop's own pump lifts its water through a hose into the kitchen sink, one loop after the other, the hose rinsed between, its end below the rim, never in the drinking water (plumbing thread, PR 58). **Food is washed in that sink: afterwards rinse sink, tap and hose and wipe them with dish soap.** 15 to 20 minutes. Only now switch the loops to "out of use"; until then their low-water alarm stays on |
 | Before driving | Lids, plugs, plates. Dosing machine emptied and locked. Pulses on, flows green in the cab |
 | Every stop | Pumps in pulses for 10 minutes, look: three flows, no water in the floor tray |
-| **Arrival** | Plugs out. Lamps stay off, pumps go on. **As soon as there is a tap or the house tank is filled, at the latest next morning: 5 L of plain clean water into each tank by hand.** Never from the drinking water in the truck; the garden can wait |
+| **Arrival** | Plugs out. Lamps stay off, pumps go on. **As soon as there is a tap or the house tank is filled, at the latest next morning: 5 L of plain clean water into each tank by hand.** Never from the drinking water in the truck; the garden can wait. **The water goes through the filter and UV lamp first, or is boiled and cooled. If neither is possible, cook everything from the loops until three monthly tests are clean again** ([food safety](food-safety.md)) |
 | **Next morning, from 08:00** | Eye rinse water first, then the acid. Tell the machine that the water is new and let it measure. Then 20 L for each loop, **sun wall first if the machine lets you choose** (not checked). Lamps on after all three |
 
 **Why not let the plants drink the tanks down for three days?** The loops drink at different speeds. A leaf or sun wall tank at 21 L is dry in less than two days, the root tank still has too much after seven, and the rest becomes too salty.
@@ -118,7 +118,7 @@ In the newest floor plan (7.4 m body, first version) three shelves of 1.0 x 0.54
 | Plants: a day without lamps, some broken leaves and dropped fruit (ASSUMED) | about 0.7 kg | 8 g/day |
 | Mushrooms, all bags thrown away as planned | **9.9 kg** | 108 g/day |
 
-**So almost the whole loss is mushrooms, not plants.** The year gives about 513 g/day with four moves, against 629 without. From March to October, with two moves in that time, the plants lose about 1.4 kg.
+**So almost the whole loss is mushrooms, not plants.** The year gives about 513 g/day with four moves, against 629 without (both **overtaken** on 25 December 2026: older power model, no loss of leaves; the new figure without mushrooms is 412 on a hookup, see [garden care](garden-care.md)). From March to October, with two moves in that time, the plants lose about 1.4 kg.
 
 ### Can the mushroom gap be made smaller?
 

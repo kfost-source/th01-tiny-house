@@ -2,21 +2,21 @@
 
 2026-12-25. For a house that lives off the grid. `python garden/smallest_garden.py`. CALCULATED from ASSUMED yields (`crops.csv`); nothing has been grown. Checked by a separate reviewer; the corrections were not reviewed again.
 
-**Result: 1.1 kWh a day for lamps gives about 93 g of fresh food on a fully lit day for two people** (72 to 121), from one high shelf of lettuce and chard and one low shelf of pea shoots. With pumps and the climate machine's extra work about 1.4 kWh. Everything else in the garden is dark.
+**Result: 1.1 kWh a day for lamps gives about 84 g of fresh food on a fully lit day for two people** (72 to 110), from one high shelf of lettuce and chard and one low shelf of pea shoots. With pumps and the climate machine's extra work about 1.4 kWh. Everything else in the garden is dark.
 
-**Lit days are rare off the grid.** With six roof panels and normal living the house twin gives this garden 1 to 23 g a day over the year (Atlanta 1, Minneapolis 2, Seattle and Phoenix 13, Denver 23; SIMULATED, `sim/twin/offgrid.csv`, branch `gate5/digital-twin`). 93 g every day needs a hookup.
+**Lit days are rare off the grid.** With six roof panels and normal living the house twin gives this garden 1 to 21 g a day over the year (Atlanta 1, Minneapolis 2, Seattle and Phoenix 12, Denver 21; the twin's figures less the loss of shoots; SIMULATED, `sim/twin/offgrid.csv`, branch `gate5/digital-twin`). 84 g every day needs a hookup. **For long stays off the grid shoots alone are the better choice:** 2 to 21 g a day living normally, 18 to 32 with the lamps on until the battery is nearly empty, without loops, acid or dosing machine.
 
-**It is a bowl of salad, not a meal.** About 60 g of it are pea shoots, which live mostly on their seed: stored food made fresh. Only about 33 g are won from light.
+**It is a bowl of salad, not a meal.** About 51 g of it are pea shoots, which live mostly on their seed: stored food made fresh. Only about 33 g are won from light.
 
 | Step | Lit | Lamps, kWh/day | Pumps | Climate machine, more | **All that is extra, kWh/day** | Draw with all lit | Hours, leaves / shoots | Food on a lit day, g (low to high) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Alive, hardly any food | 1 high shelf, dim | 0.22 | 0.02 | 0.06 | **0.3** | 54 W | 4.1 / – | 0 |
-| Shoots only | 1 low shelf | 0.40 | 0.02 | 0.10 | **0.5** | 54 W | – / 7.4 | 60 (47 to 73) |
-| Smallest with food | 1 high of leaves, 1 low of shoots | 1.07 | 0.06 | 0.28 | **1.4** | 109 W | 12.3 / 7.4 | 93 (72 to 121) |
-| Small | 2 high, 2 low | 2.14 | 0.10 | 0.56 | **2.8** | 217 W | 12.3 / 7.4 | 187 (144 to 242) |
-| Winter garden | 2 high, 2 low | 2.36 | 0.22 | 0.62 | **3.2** | 217 W | 14.4 / 7.4 | 198 (152 to 258) |
+| Shoots only | 1 low shelf | 0.40 | 0.02 | 0.10 | **0.5** | 54 W | – / 7.4 | 51 (47 to 62) |
+| Smallest with food | 1 high of leaves, 1 low of shoots | 1.07 | 0.06 | 0.28 | **1.4** | 109 W | 12.3 / 7.4 | 84 (72 to 110) |
+| Small | 2 high, 2 low | 2.14 | 0.10 | 0.56 | **2.8** | 217 W | 12.3 / 7.4 | 169 (144 to 220) |
+| Winter garden | 2 high, 2 low | 2.36 | 0.22 | 0.62 | **3.2** | 217 W | 14.4 / 7.4 | 180 (152 to 236) |
 
-The high shelves are counted here as one large mat, 0.46 m². The loose trays now planned have 0.44, so 5% fewer leaves, about 2 g a shelf. The 15% loss of leaves is in all figures.
+The high shelves are counted here as one large mat, 0.46 m². The loose trays now planned have 0.44, so 5% fewer leaves, about 2 g a shelf. A loss of 15% of leaves, herbs and shoots is in all likely and high figures, since 25 December 2026 for shoots too.
 
 **For the simulation of the days:** one lit shelf draws 54 W, no more is built in. Any time between 6:00 and 22:00 will do. **The leaves need 12 hours and more, so on a short winter day about 3 of them come from the battery.** Count a state for the shelves (growing, alive, resting, days until the next food), not grams for each lit day.
 
@@ -26,7 +26,7 @@ Lamps only; with the climate machine's extra work every figure falls by a tenth 
 
 | Crop | g for each lamp kWh | g for each m² a day |
 | --- | --- | --- |
-| Pea shoots, radish shoots (mostly from seed) | 150 | 180 |
+| Pea shoots, radish shoots (mostly from seed) | 127 | 153 |
 | Cucumber, with the window's sun | 63 | 88 |
 | Lettuce | 59 | 85 |
 | Tomato, with the sun | 55 | 77 |
@@ -51,12 +51,12 @@ Lamps only; with the climate machine's extra work every figure falls by a tenth 
 
 | Garden with many crops | Lit | Extra, kWh/day | Crops | Food on a lit day, g |
 | --- | --- | --- | --- | --- |
-| **1.4 kWh** | high shelf: lettuce, chard, basil, green onion; low shelf: pea and radish shoots | 1.4 | 6 | 88 (68 to 113) |
-| with one mushroom box | | 1.6, in frost 2.1 | 7 | 139 to 174 |
-| **2.8 kWh** | the same, a low shelf of radish, small carrots and beet, 0.35 m² of cucumber and tomato | 2.9 | 11 | 136 (99 to 180) |
-| with one mushroom box | | 3.1, in frost 3.6 | 12 | 187 to 222 |
+| **1.4 kWh** | high shelf: lettuce, chard, basil, green onion; low shelf: pea and radish shoots | 1.4 | 6 | 79 (68 to 102) |
+| with one mushroom box | | 1.6, in frost 2.1 | 7 | 130 to 165 |
+| **2.8 kWh** | the same, a low shelf of radish, small carrots and beet, 0.35 m² of cucumber and tomato | 2.9 | 11 | 127 (99 to 169) |
+| with one mushroom box | | 3.1, in frost 3.6 | 12 | 178 to 213 |
 
-**Recommendation: the garden with many crops, and later one mushroom box where the house stands for more than two months, once its open points are closed.** **Variety costs almost no food won from light:** about 28 g against 33 at 1.4 kWh, and 75 against 67 at 2.8. The simple 2.8 kWh garden shows 187 g only because it has a second shelf of shoots, that is, stored seed.
+**Recommendation: the garden with many crops, and later one mushroom box where the house stands for more than two months, once its open points are closed.** **Variety costs almost no food won from light:** about 28 g against 33 at 1.4 kWh, and 75 against 67 at 2.8. The simple 2.8 kWh garden shows 169 g only because it has a second shelf of shoots, that is, stored seed.
 
 **The 2.8 kWh garden may need 3.3.** The lamp bars hang over the middle of the trays; if only half of their light reaches the narrow row of vines instead of 85%, it takes 0.35 kWh more, in summer a further 0.2. Radish and carrots have no loss taken off yet; they may give 15% less.
 
@@ -67,7 +67,7 @@ The sun on the vines, 7.5 mol/m² a day, is the spring and autumn mean of an old
 - **One:** lamps off, pumps in pulses. Costs about that day's growth.
 - **Two to four:** the "alive" step for the leaves, shoots off. Leaves get thin.
 - **Longer:** cut and eat what stands, let the shelf rest. New shoots take about 10 days, lettuce about seven weeks from seed.
-- **So the average is lower than the table.** If a quarter of the days are dark, it is at most about 70 g a day, before what a restart costs. Six roof panels alone give far fewer lit days, see the top.
+- **So the average is lower than the table.** If a quarter of the days are dark, it is at most about 63 g a day, before what a restart costs. Six roof panels alone give far fewer lit days, see the top.
 - One shelf of shoots takes 34 g of dry peas a day, about 1 kg a month. **Simply cooking the peas gives more calories,** shoots give the greens. Cooked until the clean tests are passed.
 
 ## What rests

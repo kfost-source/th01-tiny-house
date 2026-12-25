@@ -1,5 +1,7 @@
 # Winter food without mushrooms
 
+**Overtaken in part, 25 December 2026:** yearly food totals on this page (such as 629, 620, 409 or 324 g a day) come from the food study's older model, with no loss of leaves. Newest figures: [garden care](garden-care.md).
+
 **Question (SYS-014):** in winter mode the garden gives about 188 g/day without mushrooms, and 300 is asked. What can fill the gap of 112 g/day without spores?
 **Answer: keep all 2.5 m² of leaf shelves on in winter, not 1.0 m². That gives about 324 g/day (221 to 453) for about 2.9 kWh/day more outside power and 6 minutes more work.** CALCULATED from ASSUMED yields with the crop program unchanged. Nothing has been grown. **It only just works, and on two conditions:**
 
