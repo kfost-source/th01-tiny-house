@@ -121,6 +121,14 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Electrical (2026-12-24)
 
+**Newest, 2026-12-25 (branch gate3/battery-and-night):**
+- **Battery:** two separate 48 V halves in the floor, about 27 kWh, behind the two inverters we have. What such a pack must have, and three ready-made ones judged: `reports/gate-3/wall-batteries.md`. None is chosen.
+- **Off the grid without a garden (SIMULATED):** 692 kWh a year missing in Denver, 1,603 Minneapolis, 1,097 Seattle, 453 Phoenix (in summer), 723 Atlanta. `reports/gate-3/power-balance.md`, `electronics/power/no_garden.py`.
+- **Night lock, inside main switch, steps for leaving a house with a live frame:** `reports/gate-3/night-and-touch.md`. The lock may be drawn. **Nobody sleeps relying on it.**
+- **Battery dropping out in full sun:** a capacitor row of about 6 kg on each half is proposed instead of a fast switch. `reports/gate-3/battery-drop-out.md`. **The ban on ground panels stays.**
+- **Unproven:** all of it is paper; last corrections not reviewed again; trailer use of any battery not confirmed by a maker.
+- **Next:** drawings of main switch, night lock, alarm chain, gas cut-offs; alarm for a dark battery half; wet limit of 15 or 30 V to be settled.
+
 - **Chosen at concept level (DEC-024):** two equal halves that run apart, each with three battery packs, a 3 kVA inverter/charger, two solar controllers and a 24 V supply. 30.7 kWh and 5.59 kW stay. One failure takes at most one half.
 - **Open hazards:** no listed solar arc detector is shown for the chosen controllers, and nobody has confirmed that they work with the chosen earth-fault device (`reports/gate-1/solar-safety.md`). Six earth faults have no answer yet; the voltage peak if a battery drops off the bus in full sun has a proposed clamp, no product and no test yet (`reports/gate-3/electrical-safety.md`). **Nothing may be built until a listing is shown or a licensed electrician accepts it.**
 - **Heat wave:** strict mode keeps one room unit on above 27 °C. Aged battery, no sun, nobody switching: at least 11 hours in Phoenix and 17 in Atlanta with outside screens, 8 and 9 without. With all solar and screens, 72 hours hold in 96 of 100 starts in Phoenix with the unit on half B, 90 on half A, aged, worst 35 hours, and always in Atlanta. SIMULATED, rebuilt by a separate reviewer.

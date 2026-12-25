@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Night lock, fifth version (may be drawn, not relied on); steps for leaving a house with a live frame; what a battery in the floor must have; three ready-made batteries judged; capacitor row against the voltage peak; ground panels for wet weather judged (`reports/gate-3/night-and-touch.md`, `wall-batteries.md`, `battery-drop-out.md`).
 - Two wall batteries of about 14 kWh behind our own inverters proposed, Tesla Powerwall ruled out by its maker off the grid; off-grid mode with a whole-year run; night lock, second version (`reports/gate-3/wall-batteries.md`, `night-and-touch.md`).
 - Night switch for sleeping on battery or on a 30 A post, first steps at a live house, 30 mA solar sensor as a must (`reports/gate-3/night-and-touch.md`, `electronics/power/night.py`). Found: an inverter cannot be held under 9.5 A, so 15 and 20 A outlets carry only one.
 - Power balance (`reports/gate-3/power-balance.md`): six roof panels do not carry two people all year in any of the five cities, not even without a garden. One table of daily use for all sums, panels on the wall, a third pair of panels switched to the emptier half, hob cut-off and bed-door magnet. First draft on batteries apart from the house (`reports/gate-3/battery-apart.md`).

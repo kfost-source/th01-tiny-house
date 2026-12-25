@@ -169,5 +169,6 @@ def test_night_lock():
 def test_battery_drop_out():
     import dropout as D
     assert all(D.store(a, 500)["peak"] <= D.WANT for a in D.CASES.values())      # even with a slow stop
+    assert D.store(max(D.CASES.values()), 100, farad=520, mohm=1.6, v0=60.)["peak"] < D.LIMIT      # aged row, full battery, stop within 0.1 s
     assert min(D.bare(a, 20, 20) for a in D.CASES.values()) > D.LIMIT             # nothing done is not good enough
     assert 2 * 58 * 1.05 * (1 + .0028 * 59) < 150

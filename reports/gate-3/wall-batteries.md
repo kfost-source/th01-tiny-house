@@ -123,8 +123,8 @@ From public pages only; nobody was contacted.
 | Four side by side as one half | **Yes, as two strings of two on one busbar,** cables of equal length; "more than two in one string" is forbidden. 240 A lasting, 12.3 kWh, about 122 kg. Three strings: 18.4 kWh, 183 kg |
 | Victron | Named, with the data cable |
 | Data from outside | Voltage, current, temperature, charge, warnings. **No wired signal** for charge or fault |
-| **How its switches behave** | They open on short circuit, overcurrent, heat, cold and full, and **close again by themselves once the fault is gone.** So our own contactor must latch open. What happens when a switch fails is not stated |
-| Cold | Stops charging at 0 °C, discharging at -20 °C. Its heater works between 0 and 15 °C and has a button on each battery, so it can stay off at night |
+| **How its switches behave** | They open on short circuit, overcurrent, heat, cold and full, and **close again by themselves once the fault is gone.** It tries again every 60 s and locks after three times. So our own contactor must latch open **at the first trip.** It trips at 58.4 V, so our relay must sit lower. What happens when a switch fails is not stated |
+| Cold | **Only 12 A each from 0 to 10 °C,** 48 A for four, while up to about 95 A can come: the chargers need a lower limit in the cold. The manual asks for a switch that cuts solar below 0 °C. Stops charging at 0 °C, discharging at -20 °C. Its heater works between 0 and 15 °C and has a button on each battery, so it can stay off at night |
 | Place | "Enclosed compartment with vents", protected from water; upright, flat or upside down, never with the terminals facing down |
 | Warranty | Excludes collision and road debris |
 
