@@ -2,7 +2,7 @@
 
 Made by `python bom/whole_house.py` from `parts.csv` and `whole-house.yaml`. The same table for a spreadsheet: `whole-house.csv`.
 
-**154 lines: 10 chosen, 84 candidates, 42 without a product, 18 ruled out.** Nothing is bought, nobody was asked for a quote, and every choice is provisional. 27 products have no price and 34 no weight.
+**155 lines: 10 chosen, 84 candidates, 43 without a product, 18 ruled out.** Nothing is bought, nobody was asked for a quote, and every choice is provisional. 27 products have no price and 34 no weight.
 
 Read on 2026-12-25 from the merged reports and all open branches. It holds what is bought as a product, and gaps where a bought part has no product. It does not hold the frame, body, tanks' shapes and other things made for this house: their material is in `manufacturing/cost.yaml`. Links and prices were not all read again.
 
@@ -13,7 +13,7 @@ Read on 2026-12-25 from the merged reports and all open branches. It holds what 
 
 ## 1. Parts without a product
 
-Products found since then, for the owner to judge: [candidates.md](candidates.md). A line leaves this list only when its owner says yes.
+Products found since then, for the owner to judge: [candidates.md](candidates.md). A line leaves this list only when its owner says yes. Products that may be gone when the house is ordered: [at-risk.md](at-risk.md).
 
 | Line | Needed for | Pieces | What is known | Found | Owner |
 | --- | --- | --- | --- | --- | --- |
@@ -25,27 +25,28 @@ Products found since then, for the owner to judge: [candidates.md](candidates.md
 | E-24 | way to use ground panels without shock | 1 | DEC-039: six panels fixed on the roof, none that move. The eight loose ones stay aboard and are not connected for now. Missing: an isolated converter that also controls solar charging; none found |  | Ground panels |
 | E-25 | small pump for battery cooling, 48 V bus or 24.2 V | 2 | Koolance PMP-450S, $107.51, read for its size: too heavy and at its voltage limit. Falls away with outdoor units |  | Battery cooling and place |
 | C-10 | wet pad fan for the bed, 100 L/s, 25 W | 1 | SAF-21 asks for 24 h on its battery, about 20 are there | 1 | Climate study |
-| W-30 | drinking water pump, 24 V, 2.8 bar or less | 1 | The water study used a Pentair Aqua King II, 1.9 kg, for its flow. That one 'gives only 5.7 L/min at 2 bar'. No part number with a price for 24 V and this pressure | 2 | Water study |
-| W-31 | two 5 L pressure vessels, flow-through, one for hot water | 2 | Nearest: Zilmet Hydro-Pro 2 L, £27, not flow-through | 2 | Plumbing |
+| W-30 | drinking water pump, 24 V, 2.8 bar or less, without sparks | 1 | The water study used a Pentair Aqua King II, 1.9 kg, for its flow. That one 'gives only 5.7 L/min at 2 bar'. **New: it stands in the garden bay, where leaked refrigerant can collect, so brushless and sealed, with a pressure sensor instead of a switch, or in a tight vented box** | 5 | Water study |
+| W-31 | two 5 L pressure vessels, flow-through, one for hot water | 2 | Plumbing says yes to a Reflex Refix DD 8 L for both sides as candidate, see candidates | 2 | Plumbing |
 | W-32 | tanks made to size: drinking, grey and waste | 3 | No stock tank fits. No maker asked. Dirty tanks 26.9 kg with trays (CALCULATED) |  | Plumbing |
-| W-33 | small parts: top-up valves, check valves, relief valves, flow limiter, by-pass and vent valves, heater guards | 1 | 12 lines there say 'not chosen' |  | Plumbing |
+| W-33 | small parts: top-up valves, check valves, relief valves, flow limiter, by-pass and vent valves, heater guards | 1 | Named since: Watts LF600 check valves, two at $112.64; Watts LF530C 4 bar relief, two at $132.28; Watts LF1XL temperature and pressure valve, no price. **None yet:** second hot valve, second heat trip, flow limiter, by-pass and vent valves, nine frost drains, 14 air inlets. Heater jacket: mineral wool, 4.2 kg, $40 to $80 (ASSUMED) |  | Plumbing |
 | W-35 | drinking water filter | 1 | 7 kg with the ultraviolet lamp, ASSUMED | 2 | Water study |
-| K-04 | smaller hob, about 300 mm wide, 120 V | 1 | Read: Dometic CI 21, 620 x 381 mm, 1,440 W, 6.0 kg, too wide |  | Interior materials and lighting |
+| K-04 | smaller hob, about 300 mm wide, 120 V | 1 | Nearest: Breville Control Freak Home BMC800, with heat sensor, see candidates. Read before: Dometic CI 21, 620 x 381 mm, too wide | 1 | Interior materials and lighting |
 | K-05 | hood, 200 cfm (95 L/s) | 1 | The one listed, C-06, is too weak and no longer made | 2 | Climate study |
 | K-06 | cut-off that stops the hob before oil lights, 120 V | 1 | nothing yet. The one retrofit kit found, FireChief stove guard, is for 230 V and no longer sold | 1 | Fire and way out |
 | N-06 | tyre pressure alarm, four wheels and the spare, display in the truck | 1 | nothing yet | 1 | Trailer |
+| N-07 | home server: small computer with Debian, 4 GB | 1 | Model open. The one example found draws about 6 W more than the Home Assistant Green, about 0.14 kWh a day. Needs a clock that lives through a power cut |  | Network security |
 | N-03 | about 70 sensors and contacts: level, flow, salt, damp, doors, latches | 70 | No type named | 5 | Controls |
 | N-04 | load cells at the axle mounts and the hitch | 5 | The five are in the house; the physical tests ask for a separate test set | 1 | Trailer |
-| G-03 | root trays, shelves, channels, pumps, film of the garden front | 1 | Trays, shelves and lamps 155.5, panes 30, both ASSUMED. The front is designed: 41.8 kg, about $1,670 (gate2/garden-front). Film: Ceres clear ETFE 0.1 mm, no price |  | Garden and food |
-| S-23 | smoke and carbon monoxide alarms that may be used in a towable house, linked | 5 | P-01, five places. Two kinds of smoke sensor are asked for. S-01 is ruled out by its maker |  | Fire and way out |
+| G-03 | root trays, shelves, channels, pumps, film of the garden front | 1 | Trays, shelves and lamps 155.5, panes 30, both ASSUMED. The front is designed: 44.8 kg, about $1,690 (gate2/garden-front). Film: Ceres clear ETFE 0.1 mm, no price |  | Garden and food |
+| S-23 | smoke and carbon monoxide alarms that may be used in a towable house, linked | 5 | P-01, five places. Two kinds of smoke sensor are asked for. S-01 is ruled out by its maker. **Alarms for vehicles exist, but none found that can also cut the hob, stop the fans or shut the bed door** |  | Fire and way out |
 | S-24 | protection parts of the electrics: cut-outs of the battery, tank and pipe warmers, plain 5 °C thermostats, test switches of the relay supply, power bay fan and heat alarm, insulation check of the solar wires | 1 | P-21, P-53, P-55, P-62, P-64 | 2 | Electrical design |
 | S-25 | protection parts of heater and garden vent: 8 °C start thermostat with own battery, outlet heat cut-out, stops by smoke, window, road, warm room and water zone, frost thermostat and wax opener | 1 | P-32, P-58, P-59, P-66, P-67 | 2 | Climate study |
 | S-26 | protection parts of the water: hot-water lock with thermometer, lid switches of the ultraviolet lamps | 1 | P-38, P-43. The loop shower's lock (P-57) is left out with that shower |  | Water study |
 | S-27 | READY loop of latches and jacks, lamp for hand switches | 1 | P-48, P-52 |  | Controls |
-| S-10 | carbon dioxide alarm at the bed, own battery, 2,000 ppm, 75 dBA | 1 | Forensics wall monitor, $895, has no battery. Kidde KEKCO2MB, a lead, out of stock |  | Safety list |
+| S-10 | carbon dioxide alarm at the bed, own battery, 2,000 ppm, 75 dBA | 1 | Forensics wall monitor, $895, has no battery. Kidde KEKCO2MB, a lead, out of stock |  | Controls |
 | S-17 | eye rinse for 15 minutes, no power, 22.5 L | 1 | An own rinse over the garden tray is drawn | 2 | Water study |
 | S-20 | alarms with their own battery: power off, heat 28 and 30 °C, frost 4 °C, drinking tank 25 °C | 5 | P-07, P-08, P-09, P-10, P-56 | 3 | Safety list |
-| S-21 | exit lights | 4 | P-28 | 1 | Safety list |
+| S-21 | exit lights | 4 | P-28. Not on 120 V: 12 or 24 V from the alarm battery, or a lamp with its own battery that charges from there | 1 | Electrical design |
 | S-22 | small relays: watchdogs, voltage and 5% charge, heater against hood, room unit's smoke stop | 1 | P-20, P-30, P-51, P-63, P-65 |  | Controls |
 | F-14 | bed door that shuts at every smoke alarm | 1 | Door, seals, holder with its own battery |  | Fire and way out |
 | B-11 | triple glass for the two bed windows, bath window and rear glass door, in our own frames | 4 | Frames are made here: 28, 28, 24 and 45 kg. No glass maker named for the panes. All windows and doors about $10,600, rough. Reserve for the rear door: Cascadia Universal |  | Sun screens, windows and doors |
@@ -58,7 +59,7 @@ Products found since then, for the owner to judge: [candidates.md](candidates.md
 | T-01 | two 7,000 lb axles with brakes, wheels and load range G tyres | 1 | $3,187 for a stock pair at farmwheel.com is the price source only | 4 | Trailer |
 | T-03 | gooseneck coupler and safety chains | 1 | Bulldog 25,000 lb is named for its weight only: 21.2 kg, 27 with bolts and collar (ASSUMED) | 3 | Trailer |
 | T-04 | front legs of 52 kN, rear jacks of 20 kN | 4 | nothing yet | 3 | Trailer |
-| T-07 | ten ground anchors, battery driver, straps, test gauge | 1 | Kind is named: auger anchor for manufactured homes, 48 or 60 in. No model. 77 to 79 kg in the truck and 8 on the house, ASSUMED |  | Build plan and service |
+| T-07 | six ground anchors with side plates, battery driver, strap gear, test stand | 1 | Kind is named: auger anchor for manufactured homes, 48 or 60 in. No model. About 134 kg in the truck and 20 kg of brackets on the house, ASSUMED. Strap gear and brackets about $1,900, stand and tools $1,100 |  | Build plan and service |
 
 The safety list counts 43 of 67 protections without a part (`safety/protections.md`). Most are grouped in the lines above; for nine a candidate stands in the whole list, and a few are only a check, not a part.
 
@@ -86,11 +87,11 @@ The safety list counts 43 of 67 protections without a part (`safety/protections.
 | C-05 | Frigidaire 50 pint | out of stock at one shop, 'available' at $287 at another (stored copy, undated) | candidate | Climate study |
 | W-08 | HepvO BV1B 1 1/2 in | back order | candidate | Plumbing |
 | W-12 | Dometic 310 | sold out at both shops read | candidate | Water study |
-| W-13 | Isotemp SPA 15 L, 115 V | sold out | candidate | Plumbing |
 | K-03 | Dometic CRX 80 | its page names a successor, 9620001483 | candidate | Interior materials and lighting |
-| A-02 | Home Assistant Green | end of January | candidate | Network security |
+| A-02 | Home Assistant Green | end of January; $199 at the maker now | candidate | Network security |
+| N-01 | Teltonika RUTX11 | maker: last order 3 February 2027 | candidate | Network security |
 | S-09 | CO Experts 2016-10 | sold out | candidate | Safety list |
-| S-10 | carbon dioxide alarm at the bed, own battery, 2,000 ppm, 75 dBA | Kidde KEKCO2MB, a lead, out of stock | no product found | Safety list |
+| S-10 | carbon dioxide alarm at the bed, own battery, 2,000 ppm, 75 dBA | Kidde KEKCO2MB, a lead, out of stock | no product found | Controls |
 
 ## 3. Weights and prices that differ from the lists
 
@@ -106,9 +107,9 @@ Weights against the weight list of 2026-12-24, 19:07 (branch `gate1/weight-goose
 | F-08 | Blind in front of the garden | 9.9 kg | not listed | +9.9 | add as its own line, as the interior report asks. The heavier board has used up what the lighter finishes saved | Interior materials and lighting |
 | C-05, C-08 | Dehumidifier | 18.6 kg (Frigidaire) or 24.9 (Santa Fe) | 25 kg | open | say which one. The lighter one saves 6.4 kg, but the moisture figures rest on the other | Climate study |
 | C-04 | Fresh-air exchanger | 10.8 kg | 14 kg | open | 3 less, but not before its behaviour in frost is known | Climate study |
-| S-18 | Ladders at the bed windows | 12.8 kg bare, about 18.4 with hooks | 8 kg in the house | open | take the 8 out of the house: the new ones ride in the truck | Owner's quick guides |
-| W-13, W-01 | Water heater | about 10.4 kg (230 V sister model) | 7.8 or 10.4: the water study has both in different versions | open | look first which one is in the 161.5 kg for water; read the weight of the 115 V model | Weight list |
-| W-04, W-14, W-15, W-16, W-18, W-19, W-20, W-21 | Plumbing in all | about 8 kg more: valves, pipe and guards 25.6 kg against about 21, 12.1 more for tanks, trays and drains, 9.6 less for the shower loop, 0.6 to prepare for it | the water study's figures | +8 | add. The shower valve (2.4 kg) is only here, not in the shower row | Plumbing |
+| S-18 | Ladders at the bed windows | 30.4 kg for two and a short one, in the truck | 8 kg in the house | open | take the 8 out of the house: the new ones ride in the truck | Owner's quick guides |
+| W-13, W-01 | Water heater | 7.5 kg by a shop (115 V model); 10.4 is its 230 V sister | 7.8 or 10.4: the water study has both in different versions | open | look first which one is in the 161.5 kg for water | Weight list |
+| W-04, W-14, W-15, W-16, W-18, W-19, W-20, W-21 | Plumbing in all | about 11 kg more, and 4.2 for the heater's jacket: valves, pipe and guards 27.9 kg against about 21, 12.1 more for tanks, trays and drains, 9.6 less for the shower loop, 0.6 to prepare for it | the water study's figures | +15 | add. The shower valve (2.4 kg) is only here, not in the shower row | Plumbing |
 | E-26 | Fire barrier with box sides, frame, vent and panel | 80 to 110 kg | 30 kg | open | the fire thread asks to count 80 to 110; falls away with outdoor units | Fire and way out |
 | E-25 | Battery cooling | 13.5 kg (10 to 17) | 8 kg | open | about 6 more with today's packs; falls away with outdoor units | Battery cooling and place |
 | B-01 | Skylight frame and glass | 2 kg more, 11 with thicker inner glass | 48 kg | +2 | add 2; the thicker glass is open | Shell |
@@ -119,17 +120,17 @@ Weights against the weight list of 2026-12-24, 19:07 (branch `gate1/weight-goose
 | K-03, K-01 | Refrigerator | 20 kg for an 80 L one | 30 kg | open | 10 less if the smaller one is taken | Interior materials and lighting |
 | B-09 | Pipe sleeves and troughs | at least 13 kg | 13 (4 and 9) | +0 | agrees; drains and cable tubes are missing in both | Build plan and service |
 | S-28 | Powder extinguisher at the rear glass door | 1.8 kg | not listed | open | not final | Fire and way out |
-| G-03 | Garden front: posts, sliding leaves, film | 41.8 kg | 30 for panes | +12 | add | Interior materials and lighting |
+| G-03 | Garden front: posts, sliding leaves, film | 44.8 kg | 30 for panes | +15 | add | Interior materials and lighting |
 | B-01, B-03 | Windows and rear glass door | 222 kg (208 to 242) | 215 kg | +7 | add (DEC-049) | Sun screens, windows and doors |
 | B-02 | Front door | 31 kg | 28 kg | +3 | add (DEC-049) | Sun screens, windows and doors |
 | W-12 | Toilet | 10.9 kg | 12.3 kg | -1.4 | small | Water study |
 
-The settled rows add up to +3 kg (CALCULATED). **This is not a change to the house's weight.** The weight study has taken most of these changes in since that version; it finds about +2 kg left where this list first had -20. With six packs under the floor, barrier and cooling alone bring 56 to 86 kg back; with two outdoor units the battery brings 35 to 57.
+The settled rows add up to +12 kg (CALCULATED). **This is not a change to the house's weight.** The weight study has taken most of these changes in since that version; it finds about +2 kg left where this list first had -20. With six packs under the floor, barrier and cooling alone bring 56 to 86 kg back; with two outdoor units the battery brings 35 to 57.
 
 | Lines | What | Found | Cost file has | What to do | Owner |
 | --- | --- | --- | --- | --- | --- |
 | F-01 | Kitchen, bath, furniture, linings, bed | about $3,900 of board, $1,355 for the shower without its valve, $1,780 mattress and comforter; finishes with board $5,585 | $15,000 (8,000 to 30,000) | fits inside the range; worktop, sink, refrigerator, hob and work hours are not in the found figures | Interior materials and lighting |
-| W-04, W-14, W-15, W-16, W-17, W-18, W-19, W-20, W-21, W-22, W-33 | Tanks, pipes, fittings, sensors | about $5,700 for the plumbing's valves alone, without the main valve, tanks, vessels and pipe | $4,500 (2,500 to 8,000) | raise the cost line; the frost valves in it also stand in 'Parts without a price' | Build plan and service |
+| W-04, W-14, W-15, W-16, W-17, W-18, W-19, W-20, W-21, W-22, W-33 | Tanks, pipes, fittings, sensors | about $6,400 for the plumbing's valves alone, without the main valve, tanks, vessels and pipe | $4,500 (2,500 to 8,000) | raise the cost line; the frost valves in it also stand in 'Parts without a price' | Build plan and service |
 | B-05, B-06 | Sun screens | about $1,800, rough | inside $5,500 for door, screens and gutters | fits, if the door costs under about $3,000; the rear glass door is new and not in the line | Build plan and service |
 | E-27 | Mounts of six roof panels | $2,400, ASSUMED | no line of its own | add | Build plan and service |
 | B-09 | Pipe sleeves | $1,320 and a drain valve of $347 | inside $2,000 for ducts, fans, dampers and line sets | take the $347 out: the plumbing ruled that valve out | Build plan and service |
@@ -205,7 +206,7 @@ The settled rows add up to +3 kg (CALCULATED). **This is not a change to the hou
 | W-10 | drinking tank, 200 L | Elkhart EPI 0164W, 54 gal | 1 | not found |  | [$384.95](https://recpro.com/54-gallon-rv-water-tank-51-x-20-x-13-elkhart-plastics-epi-0164w/) | ruled out | Layout | 1,295 mm long, 1,110 are free. See W-32 (bom/parts.csv) |
 | W-11 | second barrier for drinking water | [AquiSense PearlAqua Micro 12C](https://caravanmods.com.au/collections/all-products-1/products/pearlaqua-oem-12c-gen-aquasense) | 2 | not found | 0.32 | not found | candidate | Water study | Certified for materials and strength, not for killing germs (bom/parts.csv) |
 | W-12 | toilet | Dometic 310, 302310071 | 1 | 10.9 SOURCED | 12.3 | [$281.99](https://overtons.com/dometic-ceramic-310-series-rv-toilet-with-hand-sprayer-117986.html) | candidate | Water study | Sold out at both shops read. From bom/parts.csv |
-| W-13 | heat drinking water with 750 W, 15 L | Isotemp SPA 15 L, 115 V, 6P1523SPA0003 | 1 | 10.4 ASSUMED | 9.6 | [$695](https://www.defender.com/product.jsp?id=2357037) | candidate | Plumbing | Sold out. $695 to $727. Weight is that of the 230 V Slim (SOURCED for it) (bom/replacements.md, gate1/dark-days) |
+| W-13 | heat drinking water with 750 W, 15 L | Isotemp SPA 15 L, 115 V, 6P1523SPA0003 | 1 | 7.5 SOURCED | 9.6 | [$724.53](https://www.fisheriessupply.com/isotherm-spa-water-heaters/6p1523spa0003) | candidate | Plumbing | 10 in stock at the shop read. 16.5 lb by its page; another study counts 10.4 kg from the 230 V sister (bom/replacements.md, gate1/dark-days) |
 | W-14 | quick valve behind the pump | GC Valves NS711 1/2 in 24 V | 1 | 0.78 SOURCED |  | [$140](https://cdn.automationdirect.com/static/specs/gcwv71.pdf) | chosen | Plumbing | Needs 0.55 bar. If that is a loss across it, the taps go weak (gate2/plumbing) |
 | W-15 | central mixer, 43 °C | Caleffi 521342A 1/2 in | 1 | 0.907 SOURCED |  | [$121.63](https://www.supplyhouse.com/Caleffi-521342A-1-2-Threaded-Scald-Protection-3-Way-Thermostatic-Mixing-Valve-2-CV-Lead-Free) | chosen | Plumbing | ASSE 1070; at the heater 1017 is usual (gate2/plumbing) |
 | W-16 | air inlets | Watts LFN36M1 1/2 in, 0556030 | 11 | 0.113 SOURCED |  | [$66.19](https://www.supplyhouse.com/Watts-0556030-1-2-LFN36M1-Lead-Free-Water-Service-Vacuum-Relief-Valve) | candidate | Plumbing | From gate2/plumbing |
@@ -219,10 +220,10 @@ The settled rows add up to +3 kg (CALCULATED). **This is not a change to the hou
 | W-24 | frost valve, second type | ThermOmegaTech HAT/FP 1/2 in, 114-212100-035 | 0 | not found |  | [$347](https://cooneybrothers.com/thermomegatech-114-212100-035) | ruled out | Plumbing | The sleeve study still lists it as the heater's drain for $347; the plumbing rules it out, because it shuts again when water runs (gate2/refrigerant-sleeves, gate2/plumbing) |
 | W-25 | shower tray | Reimo ABS tray 800 x 800 x 70 mm, 4 mm, 14011 | 1 | 3.7 CALCULATED |  | [€149](https://reimo.com/en/camping-shop/motorhome-caravan-sanitary-water-system-toilets/plastic-sinks-shower-trays/14011/shower-tray-800-x-800-mm-white) | candidate | Interior materials and lighting | Fits with millimetres to spare (gate2/interior-scheme, reports/gate-2/cabinets.md) |
 | W-26 | shower walls, 4.1 m² | Crane Composites Glasbord smooth 1.9 mm, FSFM | 1 | 12.9 CALCULATED |  | [$200 ASSUMED](https://www.buildsite.com/pdf/cranecomposites/Glasbord-Smooth-Panels-FSFM-Product-Data-1876012.pdf) | candidate | Interior materials and lighting | Weight with glue. Whole shower 33 kg, plan with 35; the weight list has 53, less 5 (gate2/interior-scheme) |
-| W-30 | drinking water pump, 24 V, 2.8 bar or less | none | 1 |  | 1.9 |  | no product found | Water study | The water study used a Pentair Aqua King II, 1.9 kg, for its flow. That one 'gives only 5.7 L/min at 2 bar'. No part number with a price for 24 V and this pressure (bom/replacements.md, gate1/dark-days) |
-| W-31 | two 5 L pressure vessels, flow-through, one for hot water | none | 2 | 1.7 ASSUMED |  |  | no product found | Plumbing | Nearest: Zilmet Hydro-Pro 2 L, £27, not flow-through (gate2/plumbing) |
+| W-30 | drinking water pump, 24 V, 2.8 bar or less, without sparks | none | 1 |  | 1.9 |  | no product found | Water study | The water study used a Pentair Aqua King II, 1.9 kg, for its flow. That one 'gives only 5.7 L/min at 2 bar'. **New: it stands in the garden bay, where leaked refrigerant can collect, so brushless and sealed, with a pressure sensor instead of a switch, or in a tight vented box** (bom/replacements.md, gate1/dark-days) |
+| W-31 | two 5 L pressure vessels, flow-through, one for hot water | none | 2 | 1.7 ASSUMED |  |  | no product found | Plumbing | Plumbing says yes to a Reflex Refix DD 8 L for both sides as candidate, see candidates (gate2/plumbing) |
 | W-32 | tanks made to size: drinking, grey and waste | none | 3 |  |  |  | no product found | Plumbing | No stock tank fits. No maker asked. Dirty tanks 26.9 kg with trays (CALCULATED) (bom/README.md, gate2/plumbing) |
-| W-33 | small parts: top-up valves, check valves, relief valves, flow limiter, by-pass and vent valves, heater guards | none | 1 |  |  |  | no product found | Plumbing | 12 lines there say 'not chosen' (gate2/plumbing, water/plumbing/parts.csv) |
+| W-33 | small parts: top-up valves, check valves, relief valves, flow limiter, by-pass and vent valves, heater guards | none | 1 |  |  |  | no product found | Plumbing | Named since: Watts LF600 check valves, two at $112.64; Watts LF530C 4 bar relief, two at $132.28; Watts LF1XL temperature and pressure valve, no price. **None yet:** second hot valve, second heat trip, flow limiter, by-pass and vent valves, nine frost drains, 14 air inlets. Heater jacket: mineral wool, 4.2 kg, $40 to $80 (ASSUMED) (gate2/plumbing, water/plumbing/parts.csv) |
 | W-34 | kitchen sink | Ruvati RVH8215, 15 x 15 in | 1 | not found |  | [$349](https://directsinks.com/products/ruvati-15-x-15-inch-workstation-drop-in-topmount-16-gauge-stainless-steel-bar-prep-rv-sink-rvh8215) | candidate | Interior materials and lighting | From interior thread |
 | W-36 | basin in the bath | LaSalle Bristol 16156PWA, ABS | 1 | not found |  | [$17.73](https://www.walmart.com/ip/620591236) | candidate | Interior materials and lighting | 346 x 270 mm (interior thread) |
 | W-37 | lever taps | Moen 5995 | 2 | not found |  | not found | candidate | Interior materials and lighting | 5.7 L/min, NSF 61. 365 mm high, to be checked at the basin. Link, price and weight not in our files (interior thread) |
@@ -234,8 +235,8 @@ The settled rows add up to +3 kg (CALCULATED). **This is not a change to the hou
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | K-01 | keep food cold | [Dometic CRX 110E, 3.8 cu ft](https://upfitterswholesale.com/products/dometic-crx-110e-refrigerator-9105306133), 9105306133 | 1 | 30.0 SOURCED | 30 | not found | ruled out | Interior materials and lighting | Sold out; the maker's US address for it now opens the category page (2026-12-25). 593 mm deep, does not fit a 500 mm deep kitchen. Still in the weight list. An 80 L one is looked at, K-03 (bom/parts.csv) |
 | K-02 | cook | [Summit SINC2B115, two rings](https://www.summitappliance.com/catalog/model/SINC2B115) | 1 | 6.4 SOURCED |  | not found | candidate | Interior materials and lighting | From bom/parts.csv |
-| K-03 | smaller refrigerator | [Dometic CRX 80](https://www.dometic.com/en/product/dometic-coolmatic-crx-80-9105306570), 9105306570 | 1 | 20 SOURCED |  | not found | candidate | Interior materials and lighting | Its page names a successor, 9620001483. 640 x 475 x 528 mm. 10 kg lighter than K-01, but still deeper than 500 mm. No price (gate2/interior-scheme) |
-| K-04 | smaller hob, about 300 mm wide, 120 V | none | 1 |  |  |  | no product found | Interior materials and lighting | Read: Dometic CI 21, 620 x 381 mm, 1,440 W, 6.0 kg, too wide (gate2/interior-scheme) |
+| K-03 | smaller refrigerator | [Dometic CRX 80](https://www.dometic.com/en/product/dometic-coolmatic-crx-80-9105306570), 9105306570 | 1 | 20 SOURCED |  | not found | candidate | Interior materials and lighting | Its page names a successor, 9620001483. 640 x 475 x 528 mm. Interior keeps it: the row is 560 mm deep at the sink. Its successor NRX 80C is 537 mm deep, 20 kg, $1,175: draw that one (gate2/interior-scheme) |
+| K-04 | smaller hob, about 300 mm wide, 120 V | none | 1 |  |  |  | no product found | Interior materials and lighting | Nearest: Breville Control Freak Home BMC800, with heat sensor, see candidates. Read before: Dometic CI 21, 620 x 381 mm, too wide (gate2/interior-scheme) |
 | K-05 | hood, 200 cfm (95 L/s) | none | 1 |  |  |  | no product found | Climate study | The one listed, C-06, is too weak and no longer made (bom/README.md) |
 | K-06 | cut-off that stops the hob before oil lights, 120 V | none | 1 |  | 0.5 |  | no product found | Fire and way out | The one retrofit kit found, FireChief stove guard, is for 230 V and no longer sold. From gate3/bed-fire, reports/gate-3/kitchen-fire.md |
 
@@ -244,14 +245,15 @@ The settled rows add up to +3 kg (CALCULATED). **This is not a change to the hou
 | Line | For | Maker and model | Pieces | Weight, kg | Counted, kg | Price each | State | Owner | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A-01 | six small controllers | DFRobot Edge101, DFR0886 | 6 | 0.335 SOURCED |  | [$57](https://www.dfrobot.com/product-2934.html) | candidate | Controls | Its older chip holds one update key only (network study): choose a board with a newer chip, or accept that (bom/parts.csv) |
-| A-02 | home server | Home Assistant Green | 1 | 0.34 SOURCED |  | [$159.95](https://ameridroid.com/products/home-assistant-green) | candidate | Network security | End of January. Needs its coin cell, or it wakes without a clock (bom/parts.csv) |
+| A-02 | home server | Home Assistant Green | 1 | 0.34 SOURCED |  | [$159.95](https://ameridroid.com/products/home-assistant-green) | candidate | Network security | End of January; $199 at the maker now. **Replaced by DEC-045: a small computer with Debian and 4 GB, model open, see N-07.** Kept only as the way back (bom/parts.csv) |
 | A-03 | internet | Starlink Mini | 1 | 1.53 SOURCED |  | [$499](https://starlink.com/public-files/specification_sheet_mini.pdf) | candidate | Network security | A newer Mini 2 is given as 19 W on average. The outside parts study counts 1.2 kg (bom/parts.csv) |
 | A-04 | tell people who are out | MarCELL M2 | 1 | not found |  | [$169](https://www.absoluteautomation.com/products/marcell-cellular-power-temperature-freeze-alarm) | candidate | Controls | Own battery 24 to 48 h, 72 asked. No better one shown, see bom/replacements.md (bom/parts.csv) |
 | A-05 | stale air alarm at the bed | Aranet4 | 1 | not found |  | [$189](https://aranet.com/products/aranet4/) | ruled out | Safety list | Loudness not stated, 75 dBA asked. See S-10 (bom/parts.csv) |
 | A-06 | refrigerant leak | Sensirion SGD43S-M3-S5 | 2 | not found |  | [currency not stated, 89.68](https://www.newark.com/sensirion/sgd43s-m3-s5/gas-detect-sensor-refrigerant/dp/29AM6333) | candidate | Climate study | Price read on the Canadian site, currency not shown. The maker's sheet names R-32 and R-454B (bom/parts.csv) |
 | N-06 | tyre pressure alarm, four wheels and the spare, display in the truck | none | 1 |  |  |  | no product found | Trailer | From coordinator 2026-12-25 |
 | N-05 | spare small controller | DFRobot Edge101, DFR0886 | 1 | 0.335 SOURCED |  | [$57](https://www.dfrobot.com/product-2934.html) | candidate | Network security | From gate3/network-security |
-| N-01 | router with phone modem | Teltonika RUTX11 | 1 | 0.456 SOURCED |  | [$366](https://gridconnect.com/products/teltonika-rutx11-cat6-industrial-cellular-router-with-dual-sim-and-wi-fi) | candidate | Network security | First by points. Fallback OpenWrt One, $89 at launch, with switch and modem. 3.5 to 12 W are missing in the power list (gate3/network-security, DEC-033) |
+| N-07 | home server: small computer with Debian, 4 GB | none | 1 |  |  |  | no product found | Network security | Model open. The one example found draws about 6 W more than the Home Assistant Green, about 0.14 kWh a day. Needs a clock that lives through a power cut (DEC-045, gate5/home-server) |
+| N-01 | router with phone modem | Teltonika RUTX11 | 1 | 0.456 SOURCED |  | [$366](https://gridconnect.com/products/teltonika-rutx11-cat6-industrial-cellular-router-with-dual-sim-and-wi-fi) | candidate | Network security | Maker: last order 3 February 2027. First by points. Fallback OpenWrt One, $89 at launch, with switch and modem. 3.5 to 12 W are missing in the power list (gate3/network-security, DEC-033) |
 | N-02 | clock that keeps time for 30 days | [Analog Devices DS3231](https://www.analog.com/media/en/knowledge-bundles/ds3231.md) | 1 | not found |  | not found | candidate | Network security | From gate3/network-security |
 | N-03 | about 70 sensors and contacts: level, flow, salt, damp, doors, latches | none | 70 |  | 14 |  | no product found | Controls | No type named (reports/gate-1/controls.md, bom/README.md) |
 | N-04 | load cells at the axle mounts and the hitch | none | 5 |  |  |  | no product found | Trailer | The five are in the house; the physical tests ask for a separate test set (reports/gate-1/controls.md, reports/gate-4) |
@@ -262,7 +264,7 @@ The settled rows add up to +3 kg (CALCULATED). **This is not a change to the hou
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | G-01 | lamps | Photontek 100 W bar | 8 | 1.1 SOURCED |  | [$205](https://trimleaf.com/products/photontek-100w-full-spectrum-supplemental-led-light-bar) | candidate | Garden and food | Provisional answer: 120 V bars at 2.9 µmol/J with a lock while cooking (bom/parts.csv) |
 | G-02 | mix and dose plant food | Nutrient Dosing Machine 3.11.0, the owner's own project | 1 | 162.5 CALCULATED | 162.5 | [$18,450](https://github.com/kfost-source/nutrient-dosing-machine) | chosen | Garden and food | Decided by the owner. Never weighed (DEC-002, manufacturing/cost.yaml) |
-| G-03 | root trays, shelves, channels, pumps, film of the garden front | none | 1 |  | 185.5 |  | no product found | Garden and food | Trays, shelves and lamps 155.5, panes 30, both ASSUMED. The front is designed: 41.8 kg, about $1,670 (gate2/garden-front). Film: Ceres clear ETFE 0.1 mm, no price (gate1/weight-gooseneck, bom/README.md) |
+| G-03 | root trays, shelves, channels, pumps, film of the garden front | none | 1 |  | 185.5 |  | no product found | Garden and food | Trays, shelves and lamps 155.5, panes 30, both ASSUMED. The front is designed: 44.8 kg, about $1,690 (gate2/garden-front). Film: Ceres clear ETFE 0.1 mm, no price (gate1/weight-gooseneck, bom/README.md) |
 
 ### Safety
 
@@ -275,7 +277,7 @@ The settled rows add up to +3 kg (CALCULATED). **This is not a change to the hou
 | S-05 | rinse eyes at the dosing machine | PhysiciansCare double 16 oz station, 24-102-001 | 1 | not found |  | [$30.99](https://www.webstaurantstore.com/physicianscare-24-102-001-16-oz-double-eyewash-wall-station/99924102001.html) | ruled out | Safety list | Under 1 L, 15 minutes of rinsing asked. See S-17 (bom/parts.csv) |
 | S-06 | second way out | [Kidde two-storey ladder, 13 ft](https://argo.webstaurantstore.com/kidde-13-2-story-escape-ladder-468093-1-000-lb-capacity/472468093.html), 468093 | 2 | 4.0 SOURCED | 8 | not found | ruled out | Owner's quick guides | Thrown out by hand, used once. Replaced by a ladder that hangs ready, S-18 (bom/parts.csv) |
 | S-28 | powder extinguisher beside the rear glass door | Kidde RESSP | 1 | 1.8 SOURCED |  | $26 ASSUMED | candidate | Fire and way out | Not final. No link in our list yet (message of the fire thread, gate3/kitchen-fire) |
-| S-23 | smoke and carbon monoxide alarms that may be used in a towable house, linked | none | 5 |  |  |  | no product found | Fire and way out | P-01, five places. Two kinds of smoke sensor are asked for. S-01 is ruled out by its maker (safety/protections.md, DEC-046) |
+| S-23 | smoke and carbon monoxide alarms that may be used in a towable house, linked | none | 5 |  |  |  | no product found | Fire and way out | P-01, five places. Two kinds of smoke sensor are asked for. S-01 is ruled out by its maker. **Alarms for vehicles exist, but none found that can also cut the hob, stop the fans or shut the bed door** (safety/protections.md, DEC-046) |
 | S-24 | protection parts of the electrics: cut-outs of the battery, tank and pipe warmers, plain 5 °C thermostats, test switches of the relay supply, power bay fan and heat alarm, insulation check of the solar wires | none | 1 |  |  |  | no product found | Electrical design | P-21, P-53, P-55, P-62, P-64 (safety/protections.md) |
 | S-25 | protection parts of heater and garden vent: 8 °C start thermostat with own battery, outlet heat cut-out, stops by smoke, window, road, warm room and water zone, frost thermostat and wax opener | none | 1 |  |  |  | no product found | Climate study | P-32, P-58, P-59, P-66, P-67 (safety/protections.md) |
 | S-26 | protection parts of the water: hot-water lock with thermometer, lid switches of the ultraviolet lamps | none | 1 |  |  |  | no product found | Water study | P-38, P-43. The loop shower's lock (P-57) is left out with that shower (safety/protections.md) |
@@ -283,7 +285,7 @@ The settled rows add up to +3 kg (CALCULATED). **This is not a change to the hou
 | S-07 | relay for the hard-wired protections | Phoenix Contact PSR-MS35, 2904953 | 1 | not found |  | [£105.21](https://www.automation24.co.uk/safety-relay-phoenix-2904953-psr-ms35-1no-24dc-sc) | candidate | Electrical design | Several are needed, number not settled. The feed is not drawn (safety/missing-parts.md) |
 | S-08 | smoke stop of the fans and stop of the heater | System Sensor COSMO-4W | 1 | not found |  | [$145.37](https://www.jmac.com/System_Sensor_COSMO4W_p/SYSTEM-SENSOR-COSMO4W.htm) | candidate | Climate study | Carbon monoxide only from about 70 ppm. Smoke alone: System Sensor 4WTAR-B, $89.70 (safety/missing-parts.md) |
 | S-09 | carbon monoxide, 10 ppm for an hour | CO Experts 2016-10 | 2 | not found |  | [$189.95](https://trutechtools.com/CO-Experts-2016-10-Low-Level-Carbon-Monoxide-Health-Monitor) | candidate | Safety list | Sold out. No relay, so people must stop the heater (safety/missing-parts.md) |
-| S-10 | carbon dioxide alarm at the bed, own battery, 2,000 ppm, 75 dBA | none | 1 |  |  |  | no product found | Safety list | Kidde KEKCO2MB, a lead, out of stock. Forensics wall monitor, $895, has no battery (safety/missing-parts.md) |
+| S-10 | carbon dioxide alarm at the bed, own battery, 2,000 ppm, 75 dBA | none | 1 |  |  |  | no product found | Controls | Kidde KEKCO2MB, a lead, out of stock. Forensics wall monitor, $895, has no battery (safety/missing-parts.md) |
 | S-11 | stopped-fan switch | [Dwyer ADPS, type 8](https://www.kele.com/product/pressure/differential-pressure-switches/dwyer/adps-06-1-n), ADPS-08 | 2 | not found |  | not found | candidate | Climate study | The $39.20 read is the price of type 6. A blocked duct can still press (safety/missing-parts.md) |
 | S-12 | battery gas detector | Forensics hydrogen monitor | 1 | not found |  | [$695](https://www.forensicsdetectors.com/products/hydrogen-gas-detector-for-battery) | candidate | Battery cooling and place | Fed by the battery it watches; to 50 °C, the bay may reach 53 (safety/missing-parts.md) |
 | S-13 | heat sensor in the power bay | System Sensor 5604 | 1 | not found |  | [$22.37](https://www.jmac.com/System_Sensor_5604_p/SYSTEM-SENSOR-5604.htm) | candidate | Electrical design | Cannot be tested. Sister 5602 looks better, no price (safety/missing-parts.md) |
@@ -291,10 +293,10 @@ The settled rows add up to +3 kg (CALCULATED). **This is not a change to the hou
 | S-15 | breakaway brake battery | Dexter 34-285 | 1 | not found |  | [$180.53](https://www.etrailer.com/TPBRK/Dexter/34-285.html) | candidate | Trailer | Only for two Dexter actuators, K71-650 and K71-651 (safety/missing-parts.md) |
 | S-16 | second fuel valve of the heater | Murphy SV-12, 55700221 | 1 | not found |  | [$169.50](https://primebuy.com/product/fw-murphy-55700221-sv-12-diesel-fuel-shutoff-valve-12-vdc) | candidate | Climate study | Flow with a small heater pump not checked (safety/missing-parts.md) |
 | S-17 | eye rinse for 15 minutes, no power, 22.5 L | none | 1 |  | 1.5 |  | no product found | Water study | An own rinse over the garden tray is drawn (gate1/dark-days, bom/README.md) |
-| S-18 | ladders at the two bed windows | [Duo-Safety 750-A, 8 ft](https://cdn.shopify.com/s/files/1/0565/0720/3649/files/750A.pdf) | 2 | 6.4 SOURCED | 8 | not found | candidate | Owner's quick guides | Recommended to draw. A dealer's page data shows $340.18, not confirmed (gate2/escape-times). With hooks and handles 9.2 kg each in the truck list. Rear and bath windows need one too (gate4/handbook-gooseneck, gate4/loading-plan) |
+| S-18 | ladders at the two bed windows | [Duo-Safety 750-A, 8 ft](https://cdn.shopify.com/s/files/1/0565/0720/3649/files/750A.pdf) | 2 | 6.4 SOURCED | 8 | not found | candidate | Owner's quick guides | Recommended to draw. A dealer's page data shows $340.18, not confirmed (gate2/escape-times). With hooks and handles 9.2 kg each in the truck list. The two and a short one for the bath weigh 30.4 kg and ride in the truck; the rear window needs none (gate4/handbook-gooseneck, gate4/loading-plan) |
 | S-19 | hand water mist | UltraFire 2 L water mist | 1 | 3.9 SOURCED |  | [£55.21](https://www.safelincs.co.uk/2-litre-water-mist-fire-extinguisher-ultrafire/) | ruled out | Fire and way out | DEC-038 keeps water spray only as a test (gate3/bed-fire) |
 | S-20 | alarms with their own battery: power off, heat 28 and 30 °C, frost 4 °C, drinking tank 25 °C | none | 5 |  |  |  | no product found | Safety list | P-07, P-08, P-09, P-10, P-56 (safety/protections.md) |
-| S-21 | exit lights | none | 4 |  |  |  | no product found | Safety list | P-28 (safety/protections.md) |
+| S-21 | exit lights | none | 4 |  |  |  | no product found | Electrical design | P-28. Not on 120 V: 12 or 24 V from the alarm battery, or a lamp with its own battery that charges from there (safety/protections.md) |
 | S-22 | small relays: watchdogs, voltage and 5% charge, heater against hood, room unit's smoke stop | none | 1 |  |  |  | no product found | Controls | P-20, P-30, P-51, P-63, P-65 (safety/protections.md) |
 
 ### Furniture and finishes
@@ -343,4 +345,4 @@ The settled rows add up to +3 kg (CALCULATED). **This is not a change to the hou
 | T-04 | front legs of 52 kN, rear jacks of 20 kN | none | 4 |  |  |  | no product found | Trailer | From manufacturing/cost.yaml, project notes |
 | T-05 | prop under the neck | [Ultra-Fab tripod](https://www.etrailer.com/p-UF19-950400.html), 19-950400 | 1 | 10.9 SOURCED |  | not found | candidate | Owner's quick guides | Rides in the truck. Price not in our files (gate4/loading-plan) |
 | T-06 | wheel chocks | [rubber chock 8 x 8 x 12 in, 9 lb](https://www.webstaurantstore.com/wheel-chock-8x8x12-9lb/829WC689B.html), 829WC689B | 4 | 4.1 SOURCED |  | not found | candidate | Owner's quick guides | Shipping weight. Rides in the truck. Price not in our files (gate4/loading-plan) |
-| T-07 | ten ground anchors, battery driver, straps, test gauge | none | 1 |  | 0 |  | no product found | Build plan and service | Kind is named: auger anchor for manufactured homes, 48 or 60 in. No model. 77 to 79 kg in the truck and 8 on the house, ASSUMED (gate4/anchor-rule) |
+| T-07 | six ground anchors with side plates, battery driver, strap gear, test stand | none | 1 |  | 0 |  | no product found | Build plan and service | Kind is named: auger anchor for manufactured homes, 48 or 60 in. No model. About 134 kg in the truck and 20 kg of brackets on the house, ASSUMED. Strap gear and brackets about $1,900, stand and tools $1,100 (gate4/anchor-stand-in-plan, gate4/strap-bracket, gate4/anchor-stand) |
