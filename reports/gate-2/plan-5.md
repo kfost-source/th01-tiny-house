@@ -92,7 +92,7 @@ Share of daytime hours when three quarters of the lower room has 300 lux or more
 
 ## Checks
 
-- Plan check: nothing missing. FreeCAD to STEP 4098 of 4098, to Blender 4917 of 4917, PASS. Clash check PASS, 576 close pairs, 0 unplanned.
+- Plan check: nothing missing. FreeCAD to STEP 4128 of 4128, to Blender 4953 of 4953, PASS. Clash check PASS, 584 close pairs, 0 unplanned.
 - The drawing tool ends with FAIL on weight, 6,104 kg: for each budget line it takes the largest of drawn, planned and old budget.
 - Plan 3 and plan 4 were read by the interior thread. Plan 5 was read by the compliance thread (`reports/gate-3/plan-5-against-rules.md`, commit 7aada45), before the dosing machine moved. Its findings are worked in here or listed as open. **Nobody has read this last state.**
 - Run it: `PANELS=6 python interior/short/plan.py`, then `interior/short/cad_plan.py`, `interior/short/finalists.py short daylight`, `pytest tests/test_interior_short.py`.
