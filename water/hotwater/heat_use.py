@@ -29,7 +29,7 @@ def day(ua, cold=18.0, shower_l=24.0, shower_c=40.0, sink_l=12.0, visits=VISITS,
 
 WINDOW = [(h, 1.0, 38.0) for h in (13.5, 14.5, 15.5, 16.75, 17.0, 17.25)]      # saver mode: 6 L of warm sink water a day, all while the hot valve is open
 
-FLUSH = 3.4                                            # L a day through QV-1 and QV-3 into the drains when the hot valve opens: once the content of the hot main to each
+FLUSH = 3.7                                            # L a day through QV-1 and QV-3 into the drains when the hot valve opens: once the content of the hot main to each
 
 
 def saver(ua, cold=18.0):

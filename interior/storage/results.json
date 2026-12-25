@@ -1,0 +1,296 @@
+{
+ "litres": 1080,
+ "kg": 214.5,
+ "groups": {
+  "clothes": [
+   360,
+   44.5
+  ],
+  "bedding": [
+   75,
+   14
+  ],
+  "kitchen": [
+   140,
+   23
+  ],
+  "food": [
+   60,
+   45
+  ],
+  "bath and cleaning": [
+   105,
+   18
+  ],
+  "work and papers": [
+   55,
+   20
+  ],
+  "tools and garden": [
+   100,
+   26
+  ],
+  "free time": [
+   135,
+   24
+  ],
+  "waste": [
+   50,
+   0
+  ]
+ },
+ "boxes": {
+  "A": {
+   "high_mm": 77,
+   "litres": [
+    33,
+    44.7
+   ],
+   "kg": [
+    11.6,
+    15
+   ]
+  },
+  "B": {
+   "high_mm": 382,
+   "litres": [
+    75,
+    84.4
+   ],
+   "kg": [
+    27,
+    28
+   ]
+  },
+  "D": {
+   "high_mm": 157,
+   "litres": [
+    28,
+    35.0
+   ],
+   "kg": [
+    12.6,
+    13
+   ]
+  },
+  "E": {
+   "high_mm": 182,
+   "litres": [
+    32,
+    41.6
+   ],
+   "kg": [
+    12.4,
+    13
+   ]
+  },
+  "F": {
+   "high_mm": 282,
+   "litres": [
+    12,
+    25.0
+   ],
+   "kg": [
+    5.4,
+    9
+   ]
+  }
+ },
+ "packed": {
+  "books": [
+   15,
+   8
+  ],
+  "plates, cups, cutlery": [
+   30,
+   6.0
+  ],
+  "pots, pans, lids": [
+   35,
+   7
+  ],
+  "bought food, dry and tins": [
+   60,
+   30
+  ],
+  "house tools, screws, spare parts": [
+   40,
+   18.0
+  ]
+ },
+ "parked": {
+  "clothes cupboard": [
+   180,
+   22
+  ],
+  "shelf over the bath": [
+   195,
+   24.5
+  ],
+  "hooks in the bath": [
+   60,
+   6
+  ],
+  "stairs": [
+   105,
+   34
+  ],
+  "on the bed": [
+   0,
+   5
+  ],
+  "linen cabinet": [
+   60,
+   10
+  ],
+  "kitchen": [
+   120,
+   18
+  ],
+  "cleaning cupboard": [
+   155,
+   20
+  ],
+  "food pull-out": [
+   60,
+   30
+  ],
+  "fridge": [
+   0,
+   15
+  ],
+  "shelf over the rear door": [
+   40,
+   9
+  ],
+  "truck boxes": [
+   75,
+   15
+  ],
+  "truck bed": [
+   30,
+   6
+  ]
+ },
+ "road": {
+  "truck bags": [
+   275,
+   41
+  ],
+  "stairs": [
+   90,
+   12.5
+  ],
+  "none": [
+   90,
+   0
+  ],
+  "cleaning cupboard": [
+   145,
+   17
+  ],
+  "linen cabinet": [
+   65,
+   9
+  ],
+  "truck boxes": [
+   180,
+   69
+  ],
+  "kitchen": [
+   120,
+   16
+  ],
+  "fridge": [
+   0,
+   15
+  ],
+  "food pull-out": [
+   60,
+   6
+  ],
+  "aisle crates": [
+   105,
+   23
+  ],
+  "on the aisle crates": [
+   30,
+   6
+  ]
+ },
+ "place_l": 1115,
+ "overhead_l": 426,
+ "overhead_kg": 35,
+ "lost_l": 176,
+ "truck_kg": 110,
+ "house_kg": 104.5,
+ "pantry_l": 61,
+ "pull_n": {
+  "up or down": 1589,
+  "along the house": 424,
+  "across": 265
+ },
+ "full": {
+  "clothes cupboard, kg": 2.2,
+  "cleaning cupboard, kg": 1.0,
+  "food pull-out, L on the road": 0.98,
+  "food pull-out, L": 0.98,
+  "shelf over the bath, kg": 0.98,
+  "truck bags, kg on the road": 0.98,
+  "truck bags, L on the road": 0.98,
+  "stairs, L": 0.95,
+  "clothes cupboard, L": 0.94,
+  "truck, kg": 0.92,
+  "shelf over the rear door, kg": 0.9,
+  "kitchen, L on the road": 0.9,
+  "kitchen, L": 0.9,
+  "truck boxes, kg on the road": 0.88,
+  "cleaning cupboard, L": 0.88,
+  "aisle crates, L on the road": 0.88,
+  "cleaning cupboard, kg on the road": 0.85,
+  "linen cabinet, L on the road": 0.84,
+  "truck boxes, L on the road": 0.84,
+  "cleaning cupboard, L on the road": 0.82,
+  "stairs, L on the road": 0.82,
+  "all, kg": 0.79,
+  "linen cabinet, L": 0.78,
+  "shelf over the rear door, L": 0.77,
+  "house, kg": 0.7,
+  "linen cabinet, kg": 0.67,
+  "stairs, kg on the road": 0.62,
+  "linen cabinet, kg on the road": 0.6,
+  "stairs, kg": 0.57,
+  "shelf over the bath, L": 0.52,
+  "aisle crates, kg on the road": 0.46,
+  "kitchen, kg on the road": 0.29,
+  "kitchen, kg": 0.23,
+  "food pull-out, kg on the road": 0.2
+ },
+ "house_kg_at_30_more": 158.9,
+ "too_full_at_30_more": [
+  "all, kg",
+  "truck, kg",
+  "house, kg",
+  "truck bags, L on the road",
+  "truck bags, kg on the road",
+  "truck boxes, L on the road",
+  "truck boxes, kg on the road",
+  "aisle crates, L on the road",
+  "stairs, L on the road",
+  "linen cabinet, L on the road",
+  "cleaning cupboard, L on the road",
+  "cleaning cupboard, kg on the road",
+  "kitchen, L on the road",
+  "food pull-out, L on the road",
+  "clothes cupboard, L",
+  "clothes cupboard, kg",
+  "shelf over the bath, kg",
+  "linen cabinet, L",
+  "stairs, L",
+  "cleaning cupboard, L",
+  "cleaning cupboard, kg",
+  "kitchen, L",
+  "shelf over the rear door, kg",
+  "food pull-out, L"
+ ]
+}

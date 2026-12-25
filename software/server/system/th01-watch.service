@@ -1,0 +1,11 @@
+[Unit]
+Description=TH-01: starts Home Assistant again when it hangs
+After=th01-ha.service
+
+[Service]
+ExecStart=/opt/th01/th01-server watch
+Restart=always
+RestartSec=60
+
+[Install]
+WantedBy=multi-user.target

@@ -22,7 +22,7 @@ This is a first draft for strangers who may one day build the house, or only one
 1. [.](controls.md){step}
 1. [.](road.md){step}
 
-The pages are not done strictly one after the other. Each step names the steps that must be finished first. The battery box, for example, is hung only after the axles.
+The pages are not done strictly one after the other. Each step names the steps that must be finished first. The frame of the battery units, for example, is hung only after the axles.
 
 ## Only one part of it
 

@@ -54,7 +54,7 @@ Read: handbook on `batch/finished-2` (716fd5e). The pages are drafts and mark mo
 
 | Page | It says | The design | Change |
 | --- | --- | --- | --- |
-| Card 4; routine 5, Winter | Card: "Turn the drain handle: tank, pipes, water heater". Winter: "Drain all water", "Practise draining", no steps | **There is no single handle.** One lever and four knobs in the water bay, two knobs in the heater bay, then taps, purge levers and toilet, about 8 minutes | Nine steps of [plumbing](plumbing.md#draining-the-drinking-water-one-person-no-power-needed). First: **everyone 2 m away, up to 65 °C** |
+| Card 4; routine 5, Winter | Card: "Turn the drain handle: tank, pipes, water heater". Winter: "Drain all water", "Practise draining", no steps | **There is no single handle.** One lever and four knobs in the water bay, two knobs in the heater bay, two under the sink, then taps, purge levers and toilet, about 8 minutes | Nine steps of [plumbing](plumbing.md#draining-the-drinking-water-one-person-no-power-needed). First: **everyone 2 m away, up to 65 °C** |
 | Card 7, step 2 | "Shut the hand valve at the tank" | Two levers sit there: one shuts, **the other empties 200 L** | Say which: "the lever marked SHUT, not the red one marked DRAIN" (colours proposed) |
 | Before driving off; moving-day sheet | "Let it cool", breaker off the evening before | 65 °C needs about 9 h to reach 49 °C in a room of 21 °C, **about 17 h with the jacket** | "Treat it as scalding also the next morning" |
 | Arriving | Fill, then heater breaker on | After a drain: all drain knobs shut, frost lock reset, heater vent open while filling, coil and main through the cold by-pass, each tap until no air comes | Add these steps before "breaker on" |

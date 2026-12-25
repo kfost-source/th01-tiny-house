@@ -1,0 +1,33 @@
+part,number,value
+"hardest strap at 18 m/s, people","holds front from sliding / one of three lost, tipping, N",5915 / 0
+"hardest strap at 22 m/s, people","holds front from sliding / one of three lost, tipping, N",10260 / 3477
+"hardest strap at 25 m/s, people","holds front from sliding / one of three lost, tipping, N",14089 / 10411
+"hardest strap at 45 m/s, people","holds front from sliding / one of three lost, tipping, N",49955 / 79263
+"hardest strap at 18 m/s, empty","holds front from sliding / one of three lost, tipping, N",6303 / 0
+"hardest strap at 22 m/s, empty","holds front from sliding / one of three lost, tipping, N",10648 / 6214
+"hardest strap at 25 m/s, empty","holds front from sliding / one of three lost, tipping, N",14478 / 13147
+"hardest strap at 45 m/s, empty","holds front from sliding / one of three lost, tipping, N",49911 / 81999
+"front eye lost at 22 m/s, people","middle strap door side / sun side, N",14164 / 19137
+"strap reaches 14 kN, people","all hold / front eye lost, m/s",24.9 / 19.6
+"strap reaches 14 kN, empty","all hold / front eye lost, m/s",24.6 / 19.2
+sleeping,"forecast gust, m/s",15
+"one strip, end eye, 14 kN",times held: lift / slide / roll,2.6 / 2.33 / 2.16
+"one strip, end eye, 21 kN",times held: lift / slide / roll,1.74 / 1.45 / 1.44
+"one strip, end eye, 14 kN, water to its top",times held: lift / slide / roll,1.5 / 1.06 / 1.24
+"one strip, end eye, 14 kN, by weight alone",slide,1.13
+"one strip, end eye, 21 kN, by weight alone",slide,0.65
+"one strip, all straps at 22 m/s","sum, N; times held: lift / slide / roll",13198; 5.14 / 4.4 / 2.29
+"one strip, 14 kN on all three","sum, N; times held: lift / slide / roll",42000.0; 1.61 / 1.18 / 0.72
+"one bored pier, upward, N","firm clay / sand / sand, 2.0 m deep",25100 / 12600 / 20400
+"asked of one eye upward, N",14 / 21 kN,8999 / 13499
+amounts,gravel_tons,25.1
+amounts,concrete_m3,3.78
+amounts,concrete_yards,4.9
+amounts,concrete_kg,8880.0
+amounts,steel_kg,100
+cost,"gravel, set anchors, $ / person-hours",1500 to 2900 / 21
+cost,"gravel, two concrete strips, $ / person-hours",2900 to 5600 / 38
+"minutes, one person",strange_lawn,146.0
+"minutes, one person",here,35.0
+"minutes, one person",leaving,18.0
+house 10 cm off its marks,"strap angle, degrees, and length, m",44 0.88; 40 0.96; 36 1.04
