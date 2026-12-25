@@ -57,7 +57,7 @@ The same run passed every other test in the repository: **343 passed, 6 skipped.
 
 ## What this does not show
 
-- **All of it on Windows.** On GitHub's clean Windows machine 22 of 25 steps pass ([run 51700952623](https://github.com/kfost-source/th01-tiny-house/actions/runs/51700952623), with the build plan's three new steps). The three CAD build steps fail because Blender crashes (access violation, after messages that OpenGL functions are missing). The likely cause is that this machine has no graphics driver; not proven. Nobody has tried a clean Windows computer with a screen.
+- **All of it on Windows.** On GitHub's clean Windows machine 22 of 25 steps passed; the three CAD build steps failed because Blender crashed while drawing ([run 51700952623](https://github.com/kfost-source/th01-tiny-house/actions/runs/51700952623)). Its last words before the crash say that OpenGL functions are missing. The same build route has run on the owner's Windows computer (DEC-026), so Windows as such is probably not the cause. **That the missing graphics driver is, is likely but not proven:** a trial with software drawing was not made. These steps are now marked SKIPPED there, with the reason, and the last line says "NOT a full rebuild".
 - **An outsider.** The workflow was written by the team. A person who only has the README may still get stuck.
 - **"Every file opens."** CAD files were built and compared, not each opened by hand. Onshape was not run.
 - **Work on open branches.** Controls, sway, shell, fire, water drawing and others are not in `main`, so nobody can rebuild them from there yet. When they merge, their packages belong in `requirements.txt`.

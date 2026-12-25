@@ -37,8 +37,7 @@ jobs:
       - if: always()
         uses: actions/upload-artifact@v4
         with: {name: clean-rebuild, path: "rebuild.log\ntests.log\n_scratch/weather/*.csv", include-hidden-files: true}
-  windows:            # by hand only: GitHub's Windows machine has no graphics driver, and Blender 5.3.1 crashes there in the three CAD build steps
-    if: github.event_name == 'workflow_dispatch'
+  windows:
     runs-on: windows-latest
     timeout-minutes: 60
     defaults: {run: {shell: bash}}
@@ -60,7 +59,8 @@ jobs:
           F=$(find freecad -iname 'freecadcmd.exe' | head -1); B=$(find blender -name 'blender.exe' | head -1); echo "$F | $B"
           echo "TOOL_FREECADCMD=$(cygpath -w "$PWD/$F")" >> "$GITHUB_ENV"
           echo "TOOL_BLENDER=$(cygpath -w "$PWD/$B")" >> "$GITHUB_ENV"
-      - run: python tools/rebuild.py
+      # GitHub's Windows machine offers no working OpenGL, and Blender 5.3.1 crashes there while it draws. See reports/gate-4/clean-rebuild.md
+      - run: python tools/rebuild.py --skip-cad-build "Blender crashes on this machine, which has no working OpenGL"
       - name: Every other test in the repository
         if: always()
         run: python -m pytest -q -p no:cacheprovider -rs tests
