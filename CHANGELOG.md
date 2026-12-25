@@ -3,6 +3,7 @@
 ## Unreleased, Concept stage
 
 - Complete plumbing on paper for the shorter gooseneck (`water/plumbing/`, `reports/gate-2/plumbing.md`): drawing, pipe list, parts, drain-down steps, seven ways against scalding compared, each drain straight into the tank under it, tank straps, dirty tanks in frost (DEC-041 provisional). No shared number changed.
+- Towing range study (VT-06), corrected after a separate review: `sim/range/`, `reports/gate-2/towing-range.md`, `tests/test_towing_range.py`. On an ordinary day about 130 km with a 170 kWh electric pickup, 520 km with a diesel (examples). Weight does not separate the two trailers; drag might. Shared numbers unchanged.
 - `requirements/traceability.md`: each rule with its design, tests and hazards, made by `requirements/trace.py`. A broken link or a new gap fails the checks.
 - Battery place: behind the wheels only with a fire barrier under the floor and 300 mm to the rear edge (`reports/gate-3/battery-place.md`). Kinds of bed door compared (`fire-options.md`). New hazard HZ-71, a live ground panel on wet grass.
 - List of 67 protections that can fail unnoticed, each with test, interval and end date (`safety/protections.md`, SAF-41). For 43 no part is chosen; examples and prices for the ten most dangerous (`safety/missing-parts.md`).
