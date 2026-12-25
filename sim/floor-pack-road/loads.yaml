@@ -60,6 +60,7 @@ road:
   speed_kmh: 88.5                 # owner's limit, 55 mph
   flat_drop: 130                  # loaded radius 345 to rim edge about 215
   bump: 75                        # upward wheel travel, 100 in the old layout file
+  pipe_guard: {low: 290, rear_edge: 4660, tube: 3493, wheel: 3643, tail: 4813, skid: [8, 40, 250], scrape_kN: 10}      # room x; gate2/floor-pack d0c3a3f. wheel 150 behind its tube: pack.yaml. Skid and its load ASSUMED
   curb: 150
   test_J: 150                     # GB 38031-2025, 30 mm ball, three hits: SOURCED second hand (AVL paper)
   things:                         # kg, punch mm, share of the energy that reaches the face

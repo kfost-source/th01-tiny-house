@@ -56,6 +56,10 @@ def rows():
         m = min(best); add(f"  {n}: slope change cleared up to {m[0]:.0f} deg, worst at x {m[1]}; the part between the wheels only meets what fits between them")
     add(f"  behind the last wheel the body's own rear edge clears {math.degrees(math.atan(395 / (h['rear'] - 6120))):.0f} deg")
     low = u - r["flat_drop"] - r["bump"]; add(f"  guard {u} mm; one tyre flat and wheel up on its stop: {low} mm, against a curb of {r['curb']} mm")
+    q = r["pipe_guard"]; a = lambda z, x, c: math.degrees(math.atan(z / (x - c))); T, C = q["tube"], q["wheel"]; X, Z = q["rear_edge"], q["low"]
+    add(f"  gas pipes' guard behind the wheels, {Z} mm, rear edge at room x {X}: slope change cleared {a(Z, X, C):.1f} deg from the wheel, {a(Z, X, T):.1f} counted from the axle tube; wheels pushed up {r['bump']}: {a(Z - r['bump'], X, C):.1f} and {a(Z - r['bump'], X, T):.1f}; rail's tail {a(394, q['tail'], C):.1f} and {a(394, q['tail'], T):.1f}")
+    left = Z - math.tan(math.radians(6)) * (X - C); add(f"  at 6 deg, where the neck meets the truck, {left:.0f} mm stay under it, {left - r['bump']:.0f} with the wheels pushed up; over a curb {Z - r['curb']}, {Z - r['curb'] - r['bump']} with the wheels pushed up; one tire flat and at its stop on level road {Z - r['bump'] - r['flat_drop']}")
+    b, h2, l = q["skid"]; f = q["scrape_kN"] * 1000; add(f"  one flat bar {b} x {h2} on edge over {l} mm with {q['scrape_kN']} kN in its middle: {f * l / 4 / (b * h2 ** 2 / 6):.0f} N/mm2 of 355, bends {f * l ** 3 / (48 * 210000 * b * h2 ** 3 / 12):.1f} mm; three bars {3 * b * h2 * l * 7.85e-6:.1f} kg")
     add(f"  whole house {W:.1f} kN; one wheel {W * 0.81 / 4:.1f}, one side's two wheels {W * 0.81 / 2:.1f} kN: the misplaced jack")
     add("THINGS HIT AT", r["speed_kmh"], "km/h")
     for n, (m, d, share) in r["things"].items():

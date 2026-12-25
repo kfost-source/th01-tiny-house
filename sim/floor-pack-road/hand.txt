@@ -6,6 +6,9 @@ GROUND
   ahead of the wheels: slope change cleared up to 17 deg, worst at x 3500; the part between the wheels only meets what fits between them
   behind the last wheel the body's own rear edge clears 19 deg
   guard 309 mm; one tyre flat and wheel up on its stop: 104 mm, against a curb of 150 mm
+  gas pipes' guard behind the wheels, 290 mm, rear edge at room x 4660: slope change cleared 15.9 deg from the wheel, 14.0 counted from the axle tube; wheels pushed up 75: 11.9 and 10.4; rail's tail 18.6 and 16.6
+  at 6 deg, where the neck meets the truck, 183 mm stay under it, 108 with the wheels pushed up; over a curb 140, 65 with the wheels pushed up; one tire flat and at its stop on level road 85
+  one flat bar 8 x 40 on edge over 250 mm with 10 kN in its middle: 293 N/mm2 of 355, bends 0.4 mm; three bars 1.9 kg
   whole house 54.2 kN; one wheel 11.0, one side's two wheels 22.0 kN: the misplaced jack
 THINGS HIT AT 88.5 km/h
   stone of 0.3 kg thrown up, full road speed: 91 J, goes through 0.4 mm of mild steel

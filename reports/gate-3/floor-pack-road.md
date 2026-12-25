@@ -52,6 +52,25 @@ x behind the hitch pin, z above the road, mm. "Yes" means on paper.
 
 **The ground:** lowest point about 309 mm. The axle tubes hang at about 309 and the main rails at 395. Behind the last wheel a ramp of 28° clears the battery; the body's own tail touches first, at about 19°. **But with one flat tyre and that wheel pushed up to its stop only about 104 mm are left, less than a 150 mm kerb.** So the guard must be able to slide, not only to miss.
 
+### The gas pipes' guard under the sun-side rail
+
+New place in DEC-055 (`gate2/floor-pack` d0c3a3f): underside 290 mm, room x 4,420 to 4,660. By hand, not reviewed.
+
+| Change of slope that just touches | Wheels at rest | Wheels pushed up 75 mm |
+| --- | --- | --- |
+| This guard, from the wheel's middle, 150 mm behind its axle tube | 15.9° | 11.9° |
+| The same, counted from the axle tube, the careful way | **14.0°** | 10.4° |
+| The rail's tail, careful way | 16.6° | not used |
+
+**So this guard now touches before the tail.** But the front end sets the limit: the raised part meets the truck at about 6° (SAF-28, `gooseneck.md`). At 6° this guard still has 183 mm, 108 with the wheels pushed up.
+
+- **Limit, provisional: no change of slope over 1 inch in a foot, 8 cm in a metre, about 4.7°,** at walking pace. Steeper: don't drive in. This is not a proof for the front: the 75 mm asked there end at 1.5°, so somebody watches the gap between truck and house.
+- **Curbs:** 150 mm pass under it with 140 to spare, 65 with the wheels pushed up. **With one flat tire and its wheel on its stop only 85 mm are left:** no curb and no driveway until the wheel is changed.
+- **It needs stiff bars.** The pipes lie in a slit: 13 mm above the guard's underside, 9 mm below the rail. A knock that bends the guard presses them against the rail.
+- **Shape:** three flat steel bars 8 x 40 on edge, across the road beside and between the pipes, undersides at 290, one of them the front edge; the slotted sheet between them; sloped lips of about 30° in front and behind. One bar takes 10 kN in its middle (293 of 355 N/mm², bends 0.4 mm). About 1.9 kg for the bars.
+- **Not a rest for the house and not for a jack.** The 10 kN are our own choice. Fixing to the frame, room for the lips and the clash check are open.
+- **After any scrape:** look at it, and blow test the pipes before anyone sleeps in the house.
+
 ### The rear tube
 
 **Yes, the rear cross tube is a hard part.** Behind it are 511 mm to the back of the guard bar, 69 less than the 580 mm we asked for. That number was our own rule of thumb, for the battery and with nothing hard between; it is no law and no test value. What it should secure is 300 mm of soft room, and about 410 are left between tube and bar if the bar is 100 mm deep (ASSUMED).
