@@ -110,7 +110,7 @@
 
 ## Escape ladders at the bed windows and the bath window (2026-12-25)
 
-- **Beds (DEC-050, provisional):** a bought 8 ft fire ladder that leans out from two pivots under the sill, foot on a plate, a post on the wall beside the window. **Bath:** 1.5 m of ladder hanging upright on the wall. 30.4 kg in the truck, 6.9 in the house.
+- **Beds (DEC-050, provisional):** **redone 2026-12-25 for the lower sills of plan 3** (2.23 and 1.70 m above the road): a bought ladder cut to 2.31 m, two pull-out feet for ground up to 15 cm higher or lower, leaning from two pivots 0.10 m under the sill, foot on a plate, a post on the wall. **Bath:** 1.4 m of ladder hanging upright. One ladder cannot do both. 31.4 kg in the truck, 6.9 in the house. Open: inserts 35 to 40 mm from the hole's edge (shell), the maker's yes to cut and tubes, nobody has climbed it.
 - **SAF-40 and SYS-011 are not met:** 53 s with a window each, 71 with one jammed (63 with both on the ladder), 83 to 99 with a person who needs help; 60 allowed. Whether such a person may sleep in the raised bed is for the owner to decide.
 - **Not shown:** a seller who may sell it to us, the ladder at our angle, soft or sloping ground, wall inserts, that anyone gets down. Two separate reviews, 22 findings, acted on; last corrections not reviewed again.
 - **Files:** `reports/gate-2/escape-ladder-design.md`, `sim/ladders/`, `tests/test_ladders.py`. **Next:** shell answers what the wall can hold; one mock-up.
