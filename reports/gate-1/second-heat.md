@@ -2,9 +2,15 @@
 
 **Question:** below about -25 °C the climate units stop and one diesel heater is the only heat. What happens when it fails, and may people sleep there?
 
-**Answer:** set a limit instead of carrying a second burner. **Sleeping there ends at a forecast low of -15 °C with both climate units on shore power, -5 with the room unit alone on shore power, +2 on battery with both, +5 on battery with the room unit alone, never in frost with only the garden unit or none.** No exception for shore power. The older limit of -20 °C had no reserve once the diesel heater may not run while people sleep; where it still stands below it is history.
+**Answer:** set a limit instead of carrying a second burner. **Sleeping there ends at a forecast low of -15 °C with both climate units on shore power, -5 with the room unit alone on shore power, +10 on battery until lamps, dehumidifier and water heater are locked off by wire, then +2 with both and +5 with the room unit alone, never in frost with only the garden unit or none.** No exception for shore power. The older limit of -20 °C had no reserve once the diesel heater may not run while people sleep; where it still stands below it is history.
 
 ## Climate units as the only heat at night (2026-12-25, after a separate review)
+
+**Checked twice by separate reviewers. The second one found:**
+
+- **The two battery rows count only once lamps, dehumidifier and water heater are locked off by wire for the night.** The load shedding as drawn lets them run down to 35%. With four hours of lamps half B lasts 9 hours at -3 °C instead of 13, with the dehumidifier as well only 3. **Until that lock exists, nobody sleeps on battery when the forecast low is under +10 °C** (ASSUMED: from there the bed stays near 15 °C without any heat).
+- **Shore power needs the same kind of lock.** The inverters may take 12 A each, charging included. With one 1,250 W heater that is 34 A, with both heaters 43, on a post that carries 24 for hours. The lock must limit both inverters together to 13 A beside one heater and 5 A beside two. Whether they can be set that low is not known. **Until then no electric heater runs at night on a 30 A post.**
+- **After the post fails the hours depend on the charge at that moment,** see below. So hold 90% on shore power and sound an alarm at 80%.
 
 16 °C at the pillow for 12 hours at a steady temperature, curtain with the bed fan on, 15 L/s of fresh air, shell 15% leakier, aged battery at 90% in the evening (CALCULATED, `sim/moisture/night_limit.py`):
 
@@ -20,8 +26,17 @@
 - **The reserve:** 5 K for a wrong forecast with normal frost, or thick frost with a right forecast. Not both together; then the alarm must wake people in time.
 - **Why the battery limits rose from -10 and 0 °C the same day:** the electrical design switches the garden unit off at 35% and the room unit at 25%, not at 20%, and a night is nearer 12 than 10 hours. With a forecast 5 K wrong the heat would have stopped while people slept.
 - **Night mode, a wish to controls and electrical:** everything else off first, lamps and dehumidifier locked off, both units allowed down to 20%. It would hold about 4 K colder with both units, before the 10% for cold. Not built, so not counted.
-- **Alarms at the bed:** a unit stops, a half is at 40%, the bed is at 16 °C, shore power is lost. Without any heat at -10 °C the bed is under 16 °C after about half an hour, at 12 after 4 hours, at 10 after about 7 (reviewer, bed's heat store ASSUMED). There is time to leave if somebody is woken.
-- **Shore power lost at night: wake people. The battery limits count at once.** If the post fails at the start of the night at -15 °C, both units run about 6 hours on an aged, cold battery (5 at -20 °C); the room unit alone 8 to 9 hours at -5. That is time to pack, not a night.
+- **Alarms at the bed:** a unit stops, a half is at 40%, the bed is at 15 °C for 20 minutes, shore power is lost. Without any heat at -10 °C the bed is under 16 °C after about half an hour, at 12 after 4 hours, at 10 after about 7 (reviewer, bed's heat store ASSUMED). There is time to leave if somebody is woken.
+- **Shore power lost at night: wake people. The battery limits count at once.** Hours until heating is switched off, by the charge when the post fails (reviewer's sum, normal and thick frost):
+
+| Charge | Both units, -15 °C | Room unit alone, -5 °C |
+| --- | --- | --- |
+| 90% | 6 to 7 | 8 to 9.5 |
+| 60% | about 3 | 4.5 to 5 |
+| 50% | about 1.7 | 3 to 3.7 |
+| 35% | 0 | about 1.4 |
+
+  With no heat at -15 °C the bed falls from 16 to 12 °C in 2 hours, 10 in 3, 5 in 7. **People get up at once and leave.**
 - **The garden unit alone does not count:** its heat must pass the doorway, the garden would need to be about 6.5 K warmer than the rooms, and its own thermostat may stop it earlier. With both units running the table does count its heat; that is not shown until it follows a sensor in the rooms.
 
 **One night on aged halves, kWh** (`night_battery.csv`; a full half holds 11.0):
@@ -32,7 +47,18 @@
 | -5 °C (forecast 5 K wrong) | 7.0 / 8.5 | 4.8 / 5.6 | 5.8 / 6.5 | 40 / 31% | 12.7 / **11.2 h** |
 | -10 °C | 9.8 / 11.9 | 6.2 / 7.3 | 7.7 / 8.8 | 24 / 10% | **9.4 / 8.3 h** |
 
-- **Electric heaters on shore power, as the reserve for a failed unit:** two fixed ones, 1,000 and 1,250 W, in the rooms, 0.9 m from bedding, one near the bed's opening, never in the bed space. Each on its own circuit ahead of the inverters, dead without shore power. **Both together leave no room for a climate unit** (about 30 A against 24); a lock allows one unit and one heater, 19 to 21 A, which hold 16.6 °C at the pillow at -15 °C and 16.1 at -20 (14 with thick frost and the 1,000 W one), or two heaters and no unit. About 4 kg. Wires and breakers are not drawn.
+- **Electric heaters on shore power, as the reserve for a failed unit:** two fixed ones, 1,000 and 1,250 W, in the rooms, 0.9 m from bedding, one near the bed's opening, never in the bed space. Each on its own circuit ahead of the inverters, dead without shore power. **Both together leave no room for a climate unit** (about 30 A against 24); a lock allows one unit and one heater, 19 to 21 A if nothing charges, which hold 16.6 °C at the pillow at -15 °C and 16.1 at -20 (14 with thick frost and the 1,000 W one), or two heaters and no unit. About 4 kg. Wires and breakers are not drawn.
+- **What could win nights back on battery** (`night_mode.csv`, aged and cold, not built, not counted; lowest temperature held with normal / thick frost):
+
+| | Today, switch-off at 25 and 35% | Night mode, both units to 20% | Room unit alone to 15% |
+| --- | --- | --- | --- |
+| Both units, no heat recovery | -4 / -2 °C | -8 / -6 °C | |
+| Both units, air exchanger that keeps 74% | -6 / -4 °C | **-10 / -8 °C** | |
+| Room unit alone, no heat recovery | -1 / 0 °C | -2 / 0 °C | -3 / -1 °C |
+| Room unit alone, with the exchanger | -4 / -2 °C | -5 / -3 °C | **-6 / -4 °C** |
+
+  With the 5 K of reserve the best case would allow a forecast low of about -5 °C with both units and -1 with the room unit alone. The exchanger's own preheater does not matter here: it starts near -10 °C.
+- **Alarms that do not cry wolf:** 16 °C at the pillow is normal near the limits, so the cold alarm sounds at 15 °C for 20 minutes or 13 °C at once (ASSUMED). A defrost pause lasts [15 minutes at most at one maker](https://assist.fujitsugeneral.com.au/support/solutions/articles/6000134807-wall-mounted-split-defrost-flow-sequence); ours is not known.
 - Nights a year with a low under 0 / -5 / -10 / -15 °C: Minneapolis 153 / 91 / 53 / 30, Denver 154 / 68 / 19 / 4, Atlanta 49 / 10 / 1 / 0, Seattle 22 / 2 / 1 / 0, Phoenix 4 / 0 / 0 / 0.
 - Not modelled: heating pauses while a unit defrosts, and both may defrost at once. ASSUMED: frost on the coil takes 15% of the heat, thick frost 30%; an aged battery keeps 80%; colder than -15 °C our own straight line through the maker's figures.
 

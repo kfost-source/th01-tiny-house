@@ -2,7 +2,7 @@
 
 **Answer 1, summer:** without cooling the house is **dangerous in a Phoenix July and in an Atlanta July**. Rooms reach 48 to 57 °C in Phoenix and 40 to 49 °C in Atlanta. Opening windows does not fix it. **With bare glass, rooms at 28 °C can pass 32 °C 40 minutes after cooling is lost at noon.** Outside screens on all glass double that in Phoenix and more than triple it in Atlanta. Leaving is the first answer. A fan with a wet pad can hold the bed space for a day.
 
-**Answer 2, winter:** in a Minneapolis January the diesel heater holds 18 °C for three days. **Sleeping there ends at a forecast low of -15 °C with both climate units on shore power, -5 with the room unit alone on shore power, +2 on battery with both, +5 on battery with the room unit alone, never in frost with only the garden unit or none** ([second-heat.md](second-heat.md)). Down to -20 °C, 25 L of diesel is 1.5 times the need with real weather; for three days without any sun it is not shown.
+**Answer 2, winter:** in a Minneapolis January the diesel heater holds 18 °C for three days. **Sleeping there ends at a forecast low of -15 °C with both climate units on shore power, -5 with the room unit alone on shore power, +10 on battery until lamps, dehumidifier and water heater are locked off by wire, then +2 with both and +5 with the room unit alone, never in frost with only the garden unit or none** ([second-heat.md](second-heat.md)). Down to -20 °C, 25 L of diesel is 1.5 times the need with real weather; for three days without any sun it is not shown.
 
 **Answer 3, damp:** the garden's humidity limit follows the outdoor temperature in winter. That costs almost nothing with winter crops and takes the skylight corner from wet half the time to 6%. Gutters are still needed.
 
@@ -237,6 +237,7 @@ Both indoor units hold a gas that burns and is heavier than air. The example uni
 **Garden, the unit's fan running and the sensor dead:** 18%, or 23% with the garden 5 K warmer, if the leak takes 4 minutes. **29 to 32% if it takes one.** A sensor that stops the fan within 15 or 30 seconds keeps it at 10 or 19%.
 
 - **In a closed bed space** it would be 21% mixed and 100% in the layer on the floor. That is why no unit hangs there.
+- **A slot in the garden front from 612 to 674 mm, about 1,120 cm², instead of the opening at the floor** (`garden_leak.py`, formula of two openings): 19% of the limit, 23 with a warm garden, 30 if all leaks within a minute, the same as before, **for gas that mixes above the trays.** It does not help gas that gets under them: about 1.1 m³ lies below the slot, and half of the charge there would be 74% of the limit, all of it 147%. So: the smaller gap at the floor stays open too; no joint, valve or refrigerant pipe below the slot; pumps, switches and plugs there that cannot light gas; a second sensor at the floor under the trays. Not met as SAF-25, a test decides.
 - **The room unit holds 0.53 kg, not 0.49** (maker's data found on 2026-12-25). Its figures above rise by about 8%: trough 24 to 28% instead of 22 to 26, own fan 27% at the outlet instead of 25.
 - Never more than 0.55 kg in one unit. **On a leak the doorway fan must not start,** and the alarm means "gas, get out".
 - **SAF-25 is not met until the trough is tested and a refrigeration technician has judged it.**

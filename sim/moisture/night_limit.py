@@ -6,6 +6,7 @@ import pandas as pd
 import bed_far_heater as F
 import house as H
 from second_heat import unit_cop, unit_kw
+FRESH = 15.0      # L/s of outdoor air without heat recovery; 3.9 stands for the same air through an exchanger that keeps 74%
 CASE = "curtain, bed fan on"; NOMINAL = 15.0; WAY = .92
 
 
@@ -16,10 +17,10 @@ def other(to, half):
 
 def state(to, units, frost):
     """Bed at full heat; share of full heat that keeps 16 C; electricity of one unit at that share, kW."""
-    full = units * unit_kw(to) * frost; best = F.bed(to, CASE, 0., 15., full * 1000)[0]; lo, hi = 0.0, 1.0
+    full = units * unit_kw(to) * frost; best = F.bed(to, CASE, 0., FRESH, full * 1000)[0]; lo, hi = 0.0, 1.0
     for _ in range(30):
         m = (lo + hi) / 2
-        if F.bed(to, CASE, 0., 15., full * 1000 * m)[0] < 16: lo = m
+        if F.bed(to, CASE, 0., FRESH, full * 1000 * m)[0] < 16: lo = m
         else: hi = m
     return best, hi, unit_kw(to) * hi / unit_cop(to)
 
@@ -45,3 +46,10 @@ if __name__ == "__main__":
     rows = [dict(units=u, frost=n, shore=limit(u, f), night_mode_new=limit(u, f, 1.0), night_mode_aged=limit(u, f, .8), as_drawn_aged=limit(u, f, .8, floor=AS_DRAWN), as_drawn_aged_cold=limit(u, f, .72, floor=AS_DRAWN)) for u in (2, 1) for n, f in (("normal", .85), ("thick", .70))]
     T = pd.DataFrame(rows); T.to_csv(H.HERE / "night_limit.csv", index=False, lineterminator="\n"); print(T.to_string(index=False))
     N = pd.DataFrame([night(t, u, f, .8, floor=fl) for fl in (AS_DRAWN, (.20, .20)) for u in (2, 1) for t in (0., -5., -10., -15.) for f in (.85, .70)]).round(2); N.to_csv(H.HERE / "night_battery.csv", index=False, lineterminator="\n"); print(N.drop(columns=["age", "holds_kwh"]).to_string(index=False))
+    out = []          # what a night mode and the new air exchanger would give; aged, cold battery
+    for air, fresh in (("no heat recovery", 15.0), ("exchanger, 74%", 3.9)):
+        FRESH = fresh
+        for mode, fl in (("as drawn 25/35%", AS_DRAWN), ("night mode, both to 20%", (.20, .20)), ("room unit to 15%, garden unit off", (.15, .35))):
+            for u in ((1,) if "15%" in mode else (2, 1)):
+                out.append(dict(air=air, mode=mode, units=u, normal=limit(u, .85, .72, floor=fl), thick=limit(u, .70, .72, floor=fl)))
+    M = pd.DataFrame(out); M.to_csv(H.HERE / "night_mode.csv", index=False, lineterminator="\n"); print(M.to_string(index=False))
