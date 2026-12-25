@@ -12,10 +12,10 @@ This page covers gas and pipe only. The battery itself: pack thread. The other q
 | --- | --- |
 | Way | From the battery's own outlet, low along the frame, up the sun-side rear corner, to 1.5 m above the roof panels. Never joined |
 | Size | 80 mm inside. 1.0 mm stainless 316 in the low run, 0.6 on the riser |
-| **Over the axle tube** | **Round.** One straight fall from the outlet, middle at z 527, to z 465 at x 3,775, the front of the dirty tank. Behind that 5 to 20 mm a metre to the drain cap. A flattened piece is the reserve, below |
+| **Path, middle of the pipe** | z 527 at the outlet, 500 behind the axle tube (x 3,544), 431 at the front of the dirty tank (x 3,775), 427 at the low point just behind the tank (x 4,450), up to 505 at the rear bar (x 4,890). Round all the way; a flattened piece is the reserve, below |
 | Start | MG: its flange kit MG3000473. RoyPow: a steel cap over its valves, not drawn, because no drawing of the valves could be read |
 | Behind it | Air nozzle, a clamp on the battery's frame, **then** the 100 mm steel bellows, then the trailer's frame, never the axle. So the bellows takes up what battery and trailer move against each other. Clamps on the low run let it slide: hot, it grows by about 18 mm. A clip against slipping, a drip collar |
-| Fall | Away from the battery, 20 mm a metre if there is room, never under 5. Screw cap at the lowest point |
+| Water | Runs to **one low point with a screw cap at x 4,450,** from the battery's side and back from the riser. At least 5 mm a metre |
 | Top | Folds down for the road; cap and 10 mm mesh; a switch shows whether it is up |
 | Second mouth | On the riser at 3.6 m, 4 kPa, as drawn by the pack thread. For emergencies only |
 | Checks | Blow test every evening. **Leak test at each set-up: hold 0.3 kPa with the plug in and measure the air it takes,** instead of 1 kPa watched for five minutes. One degree of warming changes a closed pipe by about 0.35 kPa, so watching the pressure would show nothing |
@@ -27,12 +27,11 @@ This page covers gas and pipe only. The battery itself: pack thread. The other q
 
 Yes on paper, now that the pack thread has moved the rear cross tube 235 mm back. By `sim/fire/pipe_flat.py`, CALCULATED from DEC-055 and the dirty tank's place (branch `gate2/quick-drain`), which the pipes pass under:
 
-| MG's outlet | Air over the axle tube, 5 mm of tolerance taken off | Air under the rear cross tube | Air under the dirty tank | Fall |
-| --- | --- | --- | --- | --- |
-| At z 527, as measured in the manual's picture | 21 mm | 32 mm | 41 mm | 164 mm a metre |
-| 10 mm lower | 15 mm | 35 mm | 41 mm | 138 mm a metre |
+| MG's outlet | Air over the axle tube, 5 mm of tolerance taken off | Under the rear cross tube | Between the pipe's 25 mm jacket and the dirty tank |
+| --- | --- | --- | --- |
+| At z 527, as measured in the manual's picture, or 10 mm lower | 18 mm | 49 mm, 24 with the jacket | 50 mm |
 
-Water runs away from the battery in both cases. **Two things are open:** the plastic tank needs a heat shield of steel over the hot pipes, not drawn; and at the rear bar the pipe's middle ends near z 445, so pipe and drain cap hang more than 100 mm below the bar. The road study has to accept that. No pipe turns to the sun side before x 4,435, because of the drain at y 400. MG's real drawing must confirm the outlet and the size of the flange, which we do not know.
+Water runs away from the battery in both cases. **Open:** the tank's foam softens at about 75 °C (plumbing thread, from memory), while the pack thread counts 77 to 109 °C on the jacket's outside. So a steel shield with air on both sides goes between them; whether it keeps the tank below 70 °C is not calculated. The low point hangs near 360 mm with its jacket, plus the cap: the road study has to accept that. No pipe turns to the sun side before x 4,435, because of the drain at y 400. MG's real drawing must confirm the outlet and the size of the flange, which we do not know.
 
 **Reserve, if the drawing shows less room:** a flattened piece over the axle tube, 50 mm high and 111 wide inside, same area, starting right at the flange. Friction for one 230 Ah cell rises from 1.4 to 1.5 kPa, the flat side bends with 38 N/mm² at 10 kPa. MG's manual asks for "an inner diameter of 80 mm", so this would need its yes.
 
