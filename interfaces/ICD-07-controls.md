@@ -20,12 +20,12 @@
 | One draw at most 25 L or 5 min | | Controls (C) | Leak hidden behind a tap. "Allow long draws", 30 minutes, for the first filling | Agreed, M-11 |
 | Salt behind the filter | µS/cm | Water to controls | Nutrients in drinking water | Main valve shuts |
 | Lamp fault UV-101 | on/off | Water to controls | Untreated water | Main valve shuts |
-| Tank levels, 80% alarm, 95% stop | 0 to 100% | Water to controls | Grey: shower, basin. Waste: kitchen, toilet, **dosing drains** | Waste and grey count as full (C). Drinking and feed tank: counted as nothing yet, only a message |
+| Tank levels, 80% alarm, 90% stop of the waste tank (was 95%), **never of the acid rinse** | 0 to 100% | Water to controls | Grey: shower, basin. Waste: kitchen, toilet, **dosing drains** | Waste and grey count as full (C). Drinking and feed tank: counted as nothing yet, only a message |
 | Fill meter on the shore water | L | Water to controls | Filling stops at the tank's size (C) | Filling by eye |
 | Hot tank thermometer | °C | Water to controls | 60 °C kept, Legionella (C, M-20) | Counts as too cold: message |
 | Pipe temperature | °C | Water to controls | Frost: warn and drain (C) | Counts as frost; the frost valves need no signal |
 | Feeding permit `feed_permit` | dry contact, closed = may feed (C) | Controls to the level unit, which shows the machine full loops without it | 8 to 20 h, 33 L free in the waste tank (C) | **No feeding,** with an alarm. See "The level unit" |
-| Emergency stop of the feed `doser` | on/off (C) | Controls, and a waste level switch by wire, to feed pump P-501 | Waste tank at 95% | Pump off. The machine then waits for a person |
+| Emergency stop of the feed `doser` | on/off (C) | Controls, and a waste level switch by wire, to feed pump P-501 | Waste tank at 90% (was 95%) | Pump off, **eye rinse stays on**. The machine then waits for a person |
 | Dosing state and alarms | text | Dosing machine to controls | Show and pass on | Only `GET /state` on its own computer. Alarm if silent |
 | Loop level, litres arrived, pH, salt, temperature | %, L, 0 to 14, mS/cm, °C | Garden to the level unit and controls | When to feed; the machine checks that what it sent arrived | Unit shows full: no feeding, alarm. Sensors not chosen, **M-04, M-18** |
 | Nutrient loop flow | on/off | Garden to controls | Loud alarm at once (C) | Counts as stopped |
