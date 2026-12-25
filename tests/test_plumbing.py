@@ -93,3 +93,7 @@ def test_parts_cover_every_valve():
 def test_peroxide_dose():
     import disinfect as X; r = X.main(); assert r["peroxide_3_percent_l"] * 30 / 200 == pytest.approx(.3) and r["left_mg_l"]["with_one_rinse_of_20_l"] < .5 and X.STRENGTH <= 30      # never more than 3%
     t = (C.HERE.parent.parent / "reports/gate-2/water-after-a-move.md").read_text(encoding="utf-8"); assert f"About {r['hands_min']['day_1']} minutes of work on the first day and {r['hands_min']['day_2']} on the second" in t
+def test_quick_drain():
+    import drain_time as X; r = X.main(); w = r["linked handles, heater drain 12.07 mm"]; assert w == [4.8, 8.7, 11.6] and r["linked handles, heater drain 6 mm"][1] > 10      # the report's numbers
+    assert X.job(2, 6, False, 1) > sum(s[2] for s in X.STEPS) + X.LOOK      # the look waits for the slowest outlet
+def test_smaller_tanks(): import tank_sizes as X; r = X.main(); assert r["today"]["litres"]["drinking"] == 200 and 12 < r["all about two days"]["saves_kg"] < 15 and r["one day"]["saves_kg"] > 25

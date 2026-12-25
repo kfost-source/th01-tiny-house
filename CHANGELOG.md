@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Frost drain by one person in gloves (`reports/gate-2/quick-frost-drain.md`): about 9 minutes on paper for the drinking side with linked handles, not for all water. Smaller tanks compared and not taken (`reports/gate-2/smaller-tanks.md`).
 - Tap water after a move (`reports/gate-2/water-after-a-move.md`): pipes stay full in mild weather, 3% peroxide for 24 hours after a frost drain. Paper only.
 - Plumbing on floor plan 2: kitchen pipes over the rear glass door with two more frost drains, rear dirty tank wider, heater jacket 500 mm wide, relief valve on the cold pipes (`reports/gate-2/plumbing.md`).
 - Handbook: on battery nobody sleeps in the house when frost is forecast; the battery limits of -10 and 0 °C are withdrawn. Card 10 says when not to set off.

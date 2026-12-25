@@ -234,6 +234,8 @@ Every tank is taken **full**, although it travels empty: somebody will forget. L
 
 ## The 10-minute rule
 
+**Newer:** [the same job in gloves, with linked handles, and a newer wording](quick-frost-drain.md).
+
 SAF-22 asks one person to drain **all** water in 10 minutes. The service study counts about 38 minutes, with a sewer needed for the dirty tanks. The rule itself lets waste, grey and garden water stay if the tanks survive freezing solid, or stay above 0 °C for 24 hours without heat. So I calculated that (`water/plumbing/freeze.py`). Dirty tanks start at 2 °C, the least their heaters hold; indoors starts at 18 °C.
 
 | Hours to 0 °C, then ice after 24 h | -20 °C outside | -37 °C outside |
