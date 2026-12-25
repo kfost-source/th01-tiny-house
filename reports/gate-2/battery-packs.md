@@ -149,6 +149,20 @@ Not in the sum: stronger frame for 10.7 kN per unit, protection against salt, ha
 
 The difference is smaller than the guesses in it. This unit ships by freight truck only, at a price not read. The warranty also ends at 46.5 MWh, or if more than 9,300 kWh go through in a year; half this house uses far less, about 13 kWh a day at most.
 
+## Layout's place: on edge, sun side, ahead of the wheels
+
+Two units, 900 long, 465 high, 247 deep, bottom about 227 mm above the road.
+
+- **On edge is not forbidden, but not recommended either.** The vehicle manual recommends the back down and forbids only the back up. Any other way it must be held against movement and strain on the connections, be checked regularly, and "may affect performance and the warranty". It names no edge, and says nothing about driving. **So the maker must answer in writing which edge may be down on the road. The fire test covers upright on a wall only.**
+- **Why it may matter:** cells of this kind are about 207 mm tall and the case is 247 deep, so they probably stand upright only with the unit on its back (ASSUMED from the sizes). The manual shows breather valves; the text does not say on which side. They must face neither the house nor the road.
+- **Height above the road:** no figure for driving; the feet give 48 to 78 mm on the ground. 227 mm is less than the 300 asked of the trailer's lowest part.
+- **Water:** low-pressure jets and spray are allowed. **Not allowed: high-pressure washing, standing in water, salt spray, condensation,** places that may flood. So no ford, no pressure washer. Stone chips: nothing said.
+- **Between units** 25 mm, but 180 with the maker's cable box on them. Layout has 100, so that box does not fit between.
+- **Openings:** 0.95 m to the garden window against 0.91 asked. That is 4 cm of room, and that window must count as closed only if it cannot open.
+- **Sun:** "Do not install in direct sunlight." A low sun of 800 W/m² on the bare side brings about 200 W, some 13 °C more: past the unit's own stop in Phoenix. A light shade with an open gap of 30 to 50 mm, free at top and bottom, lets through perhaps 20 to 40 W, 1 to 3 °C (all CALCULATED by hand from ASSUMED values). **So a shade with an air gap is needed and enough against the sun, not against 48 °C air.** The gap is also the way out for gas.
+
+**Pytes V10α in the same place:** 640 wide, 260 deep, 520 high, upright as it is meant to stand on wall or ground. IP66, and its [data sheet](https://manuals.plus/m/7bf9e2b07b1ec03f764224fdb0739f8efcd3eb14f235f1cfc48e681190c44651) names corrosion class C4-M, better for the road than Discover's salt ban. But it is 55 mm higher, so its bottom would hang near 170 mm. Two units give 20 kWh, too little; four give 40 kWh at 394 kg. No word on driving. **It does not solve the place.**
+
 ## What would settle it
 
 1. **Layout:** a place in the shade for two units, 0.91 m from every door, window and air inlet, not over a tyre, not at the rear end, gas free to rise away from the house. **If there is none, the idea falls.**
