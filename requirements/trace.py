@@ -47,7 +47,7 @@ def read():
     d["also"] = {}  # rows of the list of 25 that name a requirement themselves
     for l in text(ROOT / "reports/gate-4/virtual-tests.md").splitlines():
         if m := re.match(r"\| \**(VT-\d\d)\b", l): d["also"].setdefault(m[1], set()).update(re.findall(REQ, l))
-    d["kept"] = {h for m in re.findall(r"((?:HZ-\d\d(?:, | and )?)+) are kept for", text(ROOT / "safety/hazard-list.md")) for h in re.findall(HZ, m)}  # numbers promised to a thread
+    d["kept"] = {h for m in re.findall(r"((?:HZ-\d\d(?:, | and )?)+) (?:are|is) (?:kept for|used on another branch)", text(ROOT / "safety/hazard-list.md")) for h in re.findall(HZ, m)}  # numbers promised to a thread
     d["harm"] = {h: int(n) for h, n in re.findall(r"^\| (HZ-\d\d) \|[^|]*\|[^|]*\| (\d) \|", text(ROOT / "safety/hazard-list.md"), re.M)}
     m = re.search(r"Run so far, all in part: (.+?)\. See", text(ROOT / "interfaces/test-plan.md")); assert m, "test-plan.md no longer says which tests were run"
     d["run"] = set(re.findall(IT, m[1]))

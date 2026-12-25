@@ -197,11 +197,29 @@ def report():
     P("  idea, NOT counted: the bed's own fan keeps blowing 10 L/s of outdoor air. Pressure behind the door, Pa: " + ", ".join(f"{1e4 * g:.0f} cm2 {pressure(10, g):.0f}" for g in (.002, .003, .005, .0075)) + ". A fire presses with about 10 Pa at the top of a door (NBSIR 80-2004)")
     P("\n   BATHROOM, one person awake, alarms as in set 4, kind level: left / ground / rule (its own shut door not calculated)")
     for h in HOUSES: P(f"  {h} | " + " | ".join(f"{f} {q['left']:.0f} / {q['ground']:.0f} / {q['need']:.0f}" for f in FIRES for q in [E.best(h, f, "bath", lag=10, esc=dict(people=1))]))
+    P("\n9 WHICH KIND OF BED DOOR: stands open, shut 10 s after the alarm, worst of five fires. New / worn and hot: crack area, cm2, and seconds left. mixed: smoke stays in the upper half of the bed space")
+    LV["mixed"] = dict(LV["middle"], bed_mix=.5)
+    for h in HOUSES:
+        for n, k in O["door_kinds"].items(): a = kind_leak(h, k); P(f"  {n} | {h} | {1e4 * a[0]:.0f} / {1e4 * a[1]:.0f} cm2 | " + " | ".join(f"{v} {stands_open(h, v, a[0], 10):.0f} / {stands_open(h, v, a[1], 10):.0f}" for v in ("middle", "mixed", "harsh")))
+        P(f"  no door | {h} | - | " + " | ".join(f"{v} {worst(h, v, ('alarms', 'ladders'))['left']:.0f}" for v in ("middle", "harsh")) + " | needed, second person down: " + " / ".join(f"{needed(h, LV[v], 'windows')[1]:.0f}" for v in ("middle", "harsh")))
+        for v in ("middle", "mixed", "harsh"): P(f"  crack area to seconds | {h} | {v} | " + ", ".join(f"{c} cm2 {stands_open(h, v, c / 1e4, 10):.0f}" for c in (5, 10, 20, 30, 45, 60, 100, 200)))
+    del LV["mixed"]
     M, H, R, T = O["mist"], O["house_pump"], O["sprinkler"], O["tested_room"]; hyd = M["flow"] / 6e4 * M["bar"] * 1e5
     P("\n8 WATER"); P(f"  mist {M['flow']} L/min at {M['bar']} bar: {hyd:.0f} W in the water, about {hyd / M['efficiency']:.0f} W from the battery, {hyd / M['efficiency'] / 24:.0f} A at 24 V, {M['flow'] * M['minutes']:.0f} L in {M['minutes']} min")
     P(f"  house pump: {H['flow'] / R['flow']:.0%} of the {R['flow']} L/min of the mobile home sprinkler; that sprinkler empties {H['tank']} L in {H['tank'] / R['flow']:.1f} min; it was tested with {R['flow'] * R['minutes']} L")
     P(f"  house pump over the tested room of {T['area']} m2: {H['flow'] / T['area']:.2f} mm/min; tested sprinkler {T['flow'] / T['area']:.2f}")
     return "\n".join(o) + "\n"
+
+
+def kind_leak(house, k):
+    """Crack area of one door kind for our size, m2: new at room heat, and the worst counted, twice the hot figure."""
+    d = O["door"][house]; w, h = d["width"], d["height"]
+    if "gap_all_mm" in k: new = k["gap_all_mm"] / 1000 * 2 * (w + h)
+    else: new = leak_area(k["head_jambs"] * (w + 2 * h)) + (leak_area(k["threshold"] * w) if "threshold" in k else k["gap_mm"] / 1000 * w)
+    return new, 2 * new * k["hot"]
+
+
+def stands_open(house, level, leak=None, shuts=None): return min((lambda r: r[0] - r[1])(held_open(house, f, level, LV[level]["lag_new"], shuts=shuts, leak=leak)) for f in OUTSIDE)
 
 
 def most_leak(house, level):
