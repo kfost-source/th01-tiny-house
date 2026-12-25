@@ -31,7 +31,7 @@
 - **GitHub shows no license,** because the texts sit in `LICENSES/` and there is no file it recognises in the main folder. A short `LICENSE.md` that points there would do; it adds no new terms, but it touches licensing, so the owner should see it first.
 - **List of things made by others:** only the dosing machine and the weather are named. Python packages, fonts, pictures and textures are not listed with their licenses.
 - **`SAFETY.md`** should carry the worst known failures by name (fire escape, wet braking, frost charging, heat), not only the fields that are unproven.
-- **Clean rebuild:** works on a clean Linux machine ([report](clean-rebuild.md)). A clean Windows computer and an outsider are still to come.
+- **Clean rebuild:** works on a clean Linux machine ([report](clean-rebuild.md)). On Windows three CAD steps are open, and an outsider is still to come.
 - **Git LFS allowance:** downloads by the public count against the owner's 10 GiB a month (brief 8.8). Put the big files in the release itself.
 - **Privacy:** run `python tools/privacy_check.py` on the owner's computer, with the private word list, over the whole history. In the cloud that list is missing, so only the public rules run.
 - **Release text:** the Concept label, "Do not build, live in or tow", known problems and what was never reviewed must stand in the first lines, not at the end.

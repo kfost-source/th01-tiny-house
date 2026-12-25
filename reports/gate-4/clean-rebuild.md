@@ -46,13 +46,15 @@ requirements   pass   Total execution time .....................................
 
 The same run passed every other test in the repository: **240 passed, 6 skipped.** The six need the dosing machine's own project.
 
-**One run in between failed** ([51699026368](https://github.com/kfost-source/th01-tiny-house/actions/runs/51699026368)): Blender's download server refused the file, so the rebuild was skipped. The download now tries again up to five times.
+**The first run with the newest `main` found a real fault:** 25 of 25 steps passed on Linux, but 15 tests failed when all tests run together, because two programs are both called `size.py` and one test loaded the wrong one. Each test file passed by itself, so nobody had seen it. Cured in `tests/test_garden_year.py`.
+
+**One run before that failed** ([51699026368](https://github.com/kfost-source/th01-tiny-house/actions/runs/51699026368)): Blender's download server refused the file, so the rebuild was skipped. The download now tries again up to five times.
 
 "Pass" for the mass roll-up means that the script ran. **It still says that no frame has been checked for the present weight.**
 
 ## What this does not show
 
-- **Windows.** The project is made on Windows, the clean run was Linux. Nobody has tried a clean Windows computer.
+- **All of it on Windows.** On GitHub's clean Windows machine 22 of 25 steps pass ([run 51700952623](https://github.com/kfost-source/th01-tiny-house/actions/runs/51700952623), with the build plan's three new steps). The three CAD build steps fail because Blender crashes (access violation, after messages that OpenGL functions are missing). The likely cause is that this machine has no graphics driver; not proven. Nobody has tried a clean Windows computer with a screen.
 - **An outsider.** The workflow was written by the team. A person who only has the README may still get stuck.
 - **"Every file opens."** CAD files were built and compared, not each opened by hand. Onshape was not run.
 - **Work on open branches.** Controls, sway, shell, fire, water drawing and others are not in `main`, so nobody can rebuild them from there yet. When they merge, their packages belong in `requirements.txt`.

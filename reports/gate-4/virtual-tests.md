@@ -40,7 +40,7 @@ Gate 4 asks that all of them pass or have an accepted plan. The plan is the colu
 | **VT-22** Daylight | Part | 50% asked, 91% found for the lower floor of the long gooseneck and 94 to 96% for the first house. Glare not judged | `sim/daylight/`, `interior/daylight.csv` † | Glare at table and work place; the chosen house | Layout |
 | **VT-23** Eight headings | **Not started** | The house model only faces south | – | Turn the model; SYS-016, SYS-017 | Digital twin |
 | **VT-24** Glass on the road | **Not started** | – | – | Shock, twist, stones, side wind | Shell |
-| **VT-25** Rebuild from GitHub | Part | From the old README it failed. With the full package list all 22 rebuild steps and 240 further tests pass on GitHub's own clean Linux machine. No Windows, no outsider, no release yet | [clean rebuild](clean-rebuild.md) † | Repeat on the release; then a person outside the team, for SYS-018 | This work, then an outsider |
+| **VT-25** Rebuild from GitHub | Part | From the old README it failed. With the full package list all 22 rebuild steps and 240 further tests pass on GitHub's own clean Linux machine. On a clean Windows machine 22 of 25 steps pass, Blender crashes in three. No outsider, no release yet | [clean rebuild](clean-rebuild.md) † | Repeat on the release; then a person outside the team, for SYS-018 | This work, then an outsider |
 
 ## One next step for each test that misses or is partly done
 
@@ -68,7 +68,7 @@ The step that brings it closest to passing. "Alone enough?" says whether that st
 | VT-20 | Put the six fixes, about 21 kg, in the parts and weight lists | No: 22 to 23 minutes are left, and about 27 if the monthly alarm test may not be shortened, because that fix changes SAF-41 | Weight, requirements | Build plan |
 | VT-21 | Settle the food target: 800 g, or what the power and weight allow | Yes, if the target moves; otherwise more power, light and care time | The owner, after the trailer | Garden prepares, the owner decides |
 | VT-22 | Glare at the table and the work place, both finalists, plants fully grown | No: the daylight share has to be run on the chosen house too | – | Layout |
-| VT-25 | The same clean rebuild on GitHub's Windows machine | No, SYS-018 needs an outsider and a release | – | This work, `gate4/test-campaign` |
+| VT-25 | The same clean rebuild on a Windows computer with a graphics driver | No, SYS-018 needs an outsider and a release | A clean Windows computer | This work, `gate4/test-campaign` |
 
 **First, because they wait for nothing:** VT-05, 16, 17, 18, 07, 08, 09, 12, 15 and 22. **Only the owner can move** VT-21 and the last part of VT-01.
 
