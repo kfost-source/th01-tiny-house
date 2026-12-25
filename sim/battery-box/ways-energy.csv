@@ -1,0 +1,21 @@
+size,city,light_pct,outside_kwh_year,outside_days_year,h72_halves_alone_pct,h72_loads_moved_pct,h72_moved_aged_pct
+"six packs, 30.7 kWh",Denver,74.5,239,71,100,100,99
+"six packs, 30.7 kWh",Minneapolis,33.0,883,145,97,99,91
+"six packs, 30.7 kWh",Seattle,33.3,442,147,100,100,100
+"six packs, 30.7 kWh",Phoenix,73.4,84,46,100,100,100
+"six packs, 30.7 kWh",Atlanta,32.3,208,67,100,100,100
+"two Discover, 32.2 kWh",Denver,74.7,231,68,100,100,100
+"two Discover, 32.2 kWh",Minneapolis,33.1,874,140,98,99,94
+"two Discover, 32.2 kWh",Seattle,33.3,434,144,100,100,100
+"two Discover, 32.2 kWh",Phoenix,73.5,78,42,100,100,100
+"two Discover, 32.2 kWh",Atlanta,32.4,196,62,100,100,100
+"four packs or two Pytes, 20 kWh",Denver,72.6,332,101,0,92,0
+"four packs or two Pytes, 20 kWh",Minneapolis,31.9,985,171,0,80,0
+"four packs or two Pytes, 20 kWh",Seattle,32.9,527,176,0,100,0
+"four packs or two Pytes, 20 kWh",Phoenix,72.1,142,70,0,100,0
+"four packs or two Pytes, 20 kWh",Atlanta,31.1,333,103,0,100,0
+"one Discover, 16.1 kWh",Denver,70.0,404,125,0,0,0
+"one Discover, 16.1 kWh",Minneapolis,31.0,1073,195,0,0,0
+"one Discover, 16.1 kWh",Seattle,32.4,592,195,0,0,0
+"one Discover, 16.1 kWh",Phoenix,68.8,180,83,0,0,0
+"one Discover, 16.1 kWh",Atlanta,30.1,421,127,0,0,0

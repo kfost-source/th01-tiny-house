@@ -1,0 +1,22 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Battery box as one design, shorter gooseneck, six packs. mm, kg, N. Everything ASSUMED unless a note says otherwise. x along the road, y across, z above the road.
+packs: {count: 6, kg: 45.2, size: [483, 442, 155], wide: 3, high: 2}      # SOURCED, bom/parts.csv
+place: {bottom: 308, floor: 700, rail_gap: 1450, rail_z: [394.5, 699.5], rail_web: 7.4, rail_fy: 240, wall_behind: 209, edge_more: 137}      # floor and rails: chassis and neck studies; 1450 is free width between the rails less hangers and clips, from the layout's 22 mm each side
+case: {inside: [544, 1330, 316], t: 1.0, rho: 2680}                       # watertight, 5052 sheet
+board: {t: 4, rho: 900}                                                    # fire board inside the foam
+foam: {ends: 45, rails: 45, below: 30, rho: 40, strong_kpa: 150}           # adopted 2026-12-25; crush strength ASSUMED, a maker's sheet must confirm
+tray: {t: 3.0, up: 660, rho: 2680, fy: 160, E: 70000}                      # 5052-H32; sides end below the floor, the lid closes the rest
+ribs: {n: 6, floor: [25, 4, 30], wall: [30, 3, 30], fy: 240, rho: 2700}    # height, thickness, foot width; along the road under the packs and up the front and rear walls. 6061-T6, bolted or riveted, not welded
+lid: {t: 0.8, rho: 7850, bar: [25, 2], bar_n: 3, bar_kg_m: 1.36, fy: 235, zone: 38, wool_rho: 128}      # steel, so that it is still there after the aluminium has melted; one square tube over each stack; wool over it up to the house floor
+bolts: {d: 10, per_side: 6, area: 58, fu: 800}                            # M10, class 8.8, through tray side and rail web
+loads: {shock_g: 3.0, yield_factor: 1.5, hold_g: 8, wish_g: 20, up_g: 3.0}      # shock and 8 g from the chassis study, 20 g along the road from the battery place study
+other_kg:                                                                 # besides tray, ribs, case, board, foam, lid, wool, bars
+  loop without the case: 8.3                                              # cooling study: 13.5 less the 5.2 of the case
+  bolts, packers, isolation from the rails: 1.6
+  seals and rim of plastic: 1.0
+  "fuses, bars and short cables in the box": 3.0
+  gas detector, probes, warmer: 1.0
+  gas pipe of steel 80 mm, 1.5 m, with flap: 2.0
+  stone shield under the front edge: 0.8
+  sealing, rivets, drain: 0.8
+fire: {hot_c: [600, 800], minutes: 30, start_c: 30, wool_k: [0.05, 0.00022], wool_cp: 1000, floor_mm: 140, floor_k: 0.025, floor_rho: 40, floor_cp: 1400, skin_mm: 2, skin_k: 0.3, skin_rho: 1800, skin_cp: 1000}      # wool_k: at 0 C and rise per degree
