@@ -15,7 +15,7 @@
 | `bridge.py` | Checks each report, tells the screens, carries a wish back, holds messages until the internet is there, sends the sign of life |
 | `todo.py` | "What to do now": each alarm with its action and card, danger first |
 | `may_we.py` | "May we sleep here tonight?", "May we tow today?": No, or no reason found against it. Never a yes ([report](../../reports/gate-5/may-we.md)) |
-| `limits.py` | Reads the limits for both out of the handbook. `limits.py --read` after somebody has compared a new rule |
+| `read_handbook.py`, `limits.py` | The first reads the limits for both out of the handbook when the set is built, the second checks them on the server. `read_handbook.py --read` after somebody has compared a new rule |
 | `ha/` | Home Assistant: screens, automations, history, web page settings |
 | `backup.py` | Nightly, encrypted, opened again before it counts. Keeps 7 days, 5 weeks, 12 months, and the one from before the last update |
 | `setup_ha.py` | Makes the accounts without clicking, and switches off what would call companies outside |

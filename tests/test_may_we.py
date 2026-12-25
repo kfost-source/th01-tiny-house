@@ -5,8 +5,8 @@ from pathlib import Path
 import pytest, yaml
 ROOT = Path(__file__).resolve().parents[1]; S = ROOT / "software/server"
 sys.path[:0] = [str(S), str(ROOT / "software/network")]
-import bridge as B, limits, link, make, may_we as W, todo as T  # noqa: E402
-L = limits.built(); SETTLED = {**L, "open": []}; H = 3600; TIME = 5e5
+import bridge as B, limits, link, make, may_we as W, read_handbook as R, todo as T  # noqa: E402
+L = R.built(); SETTLED = {**L, "open": []}; H = 3600; TIME = 5e5
 HOUSE = {"mode": "HOME", "knob": "AUTO", "alarms": [], "emergency": [], "missing": [], "wind": 3, "t_out": 12, "t_room2": 19, "shore_ok": True, "strict": False, "burner_on": False, "level_waste": 0, "level_grey": 0, "level_fresh": 0, **dict.fromkeys(("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b"), 96)}
 NIGHT = {"s_low": 11, "s_gust": 15, **{k: "ON" for k in W.TICKS if k[0] == "s"}}; TRIP = {"t_gust": 15, "t_total": 12000, "t_hitch": 2400, **{k: "ON" for k in W.TICKS if k[0] == "t"}}
 fahr = lambda c: round(c * 1.8 + 32, 1)      # the page takes °F
@@ -24,22 +24,22 @@ without = lambda d, k: {x: y for x, y in d.items() if x != k}
 
 # --- the limits have one place, the handbook
 def test_limits_follow_the_handbook(tmp_path):
-    b = tmp_path / "h"; shutil.copytree(ROOT / "handbook", b); f = b / "cards/10-sway-or-burst-tyre.md"; t = f.read_text(encoding="utf-8"); g = limits.read(b); old = f"{g['wind'][0]['upto']:.0f} mph"
-    f.write_text(t.replace(f"Up to {old} (", "Up to 17 mph (", 1), encoding="utf-8"); assert limits.read(b)["wind"][0]["upto"] == 17
-    for a, z in ((f"Up to {old} (", "Up to twenty mph ("), ("**Do not set off**", "Better not"), (f"Up to {old} (", "Up to 60 mph (")): f.write_text(t.replace(a, z, 1), encoding="utf-8"); pytest.raises(ValueError, limits.read, b)
-    f.write_text(t, encoding="utf-8"); c = b / "cards/4-heating-lost.md"; u = c.read_text(encoding="utf-8"); c.write_text(u.replace("forecast low is under 50 °F (10 °C)", "forecast low is under 41 °F (5 °C)"), encoding="utf-8"); assert limits.read(b)["battery_c"] == 5
-    for a, z in (("50 °F (10 °C)", "59 °F (10 °C)"), ("(-15 °C)", "(-12,5 °C)"), ("5 °F (-15 °C)", "-149 °F (-101 °C)")): assert a in u; c.write_text(u.replace(a, z), encoding="utf-8"); pytest.raises(ValueError, lambda: limits.fits({**limits.read(b), "tanks_l": L["tanks_l"]}))
-    c.write_text(u.replace("None is designed yet", "It hangs at the bed"), encoding="utf-8"); pytest.raises(ValueError, limits.read, b)      # a rule that is settled now needs a person, not a guess
+    b = tmp_path / "h"; shutil.copytree(ROOT / "handbook", b); f = b / "cards/10-sway-or-burst-tyre.md"; t = f.read_text(encoding="utf-8"); g = R.read(b); old = f"{g['wind'][0]['upto']:.0f} mph"
+    f.write_text(t.replace(f"Up to {old} (", "Up to 17 mph (", 1), encoding="utf-8"); assert R.read(b)["wind"][0]["upto"] == 17
+    for a, z in ((f"Up to {old} (", "Up to twenty mph ("), ("**Do not set off**", "Better not"), (f"Up to {old} (", "Up to 60 mph (")): f.write_text(t.replace(a, z, 1), encoding="utf-8"); pytest.raises(ValueError, R.read, b)
+    f.write_text(t, encoding="utf-8"); c = b / "cards/4-heating-lost.md"; u = c.read_text(encoding="utf-8"); c.write_text(u.replace("forecast low is under 50 °F (10 °C)", "forecast low is under 41 °F (5 °C)"), encoding="utf-8"); assert R.read(b)["battery_c"] == 5
+    for a, z in (("50 °F (10 °C)", "59 °F (10 °C)"), ("(-15 °C)", "(-12,5 °C)"), ("5 °F (-15 °C)", "-149 °F (-101 °C)")): assert a in u; c.write_text(u.replace(a, z), encoding="utf-8"); pytest.raises(ValueError, lambda: limits.fits({**R.read(b), "tanks_l": L["tanks_l"]}))
+    c.write_text(u.replace("None is designed yet", "It hangs at the bed"), encoding="utf-8"); pytest.raises(ValueError, R.read, b)      # a rule that is settled now needs a person, not a guess
 
 
 def test_a_new_rule_anywhere_in_the_handbook_makes_both_pages_say_no(tmp_path):
-    b = tmp_path / "h"; shutil.copytree(ROOT / "handbook", b); assert not [o for o in limits.read(b)["open"] if "new rule" in o[1]], limits.unread(b); f = b / "guides/2-where-to-park.md"; f.write_text(f.read_text(encoding="utf-8") + "\n- Under a bridge nobody sleeps.\n", encoding="utf-8")
-    assert [o[0] for o in limits.read(b)["open"] if "new rule" in o[1]] == ["sleep", "tow"]
+    b = tmp_path / "h"; shutil.copytree(ROOT / "handbook", b); assert not [o for o in R.read(b)["open"] if "new rule" in o[1]], R.unread(b); f = b / "guides/2-where-to-park.md"; f.write_text(f.read_text(encoding="utf-8") + "\n- Under a bridge nobody sleeps.\n", encoding="utf-8")
+    assert [o[0] for o in R.read(b)["open"] if "new rule" in o[1]] == ["sleep", "tow"]
 
 
 def test_no_limit_is_written_down_a_second_time():
     """The numbers of the handbook stand in none of our programs."""
-    for n in ("may_we.py", "limits.py", "todo.py", "bridge.py"):
+    for n in ("may_we.py", "limits.py", "read_handbook.py", "todo.py", "bridge.py"):
         t = (S / n).read_text(encoding="utf-8").replace(",", "")
         for k in ("total_lb", "hitch_lb", "hitch_pct"): assert not re.search(rf"\b{L[k]:g}\b", t), (n, k)
         assert not re.search(r"\b(22|26|34|40|50) mph|-15 °C|\b18\.8\b", t), n
@@ -60,7 +60,7 @@ def test_today_both_answers_are_no_whatever_people_tick():
 
 
 def test_with_everything_settled_good_and_told():
-    a, b = sleep(), tow(); assert (a["answer"], a["why"]) == (W.NONE, []) and (b["answer"], b["why"]) == (W.NONE, []) and "55 mph" in b["more"][0]; assert not re.search(r"\b(yes|safe)\b", json.dumps([a, b]), re.I)
+    a, b = sleep(), tow(); assert (a["answer"], a["why"]) == (W.NONE, []) and (b["answer"], b["why"]) == (W.NONE, []) and "At most" in b["more"][0]; assert not re.search(r"\b(yes|safe)\b", json.dumps([a, b]), re.I)
     c = sleep(t_out=-3, a={"s_low": -10}); assert c["answer"] == W.NONE and "both climate units" not in text(c)
 
 
@@ -121,8 +121,11 @@ def test_nonsense_typed_in():
 
 # --- wind steps, weights, house
 def test_towing_speeds():
-    m = lambda g, **a: tow(a={"t_gust": g, **a})["more"]; assert "55 mph. Bends at most 45" in m(18)[0] and "55 mph. Bends at most 35" in m(19)[0] and "45 mph. Bends at most 30" in m(21)[0] and "45 mph" in m(22)[0]
-    assert tow(a={"t_gust": 23})["answer"] == W.NO and not tow(a={"t_gust": 23})["more"]; w = tow(a={"t_dry": "OFF"}); assert w["answer"] == W.NONE and "35 mph. Bends at most 30" in w["more"][0]
+    m = lambda g, **a: tow(a={"t_gust": g, **a})["more"]; below = 0
+    for s in L["wind"]:                                                      # each line of card 10 at both its ends, whatever its numbers are tonight
+        for g in (below + 1 if below else 8, s["upto"]): assert f"{s['speed']:.0f} mph. Bends at most {min(s['bend'], L['bend']):.0f} mph" in m(g)[0]
+        assert f"{min(s['speed'], L['wet']):.0f} mph. Bends at most {min(s['bend'], L['wet_bend']):.0f} mph" in m(s["upto"], t_dry="OFF")[0]; below = s["upto"]
+    x = tow(a={"t_gust": L["gust_go"] + 1}); assert x["answer"] == W.NO and not x["more"]
 
 
 def test_ice_is_no_matter_of_speed(): assert tow(a={"t_ice": "OFF", "t_dry": "OFF"})["answer"] == W.NO

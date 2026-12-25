@@ -4,7 +4,7 @@
 
 **Answer:** yes, in simulation. The pages know two answers, **"No"** and **"No reason found against it"**. There is no yes. **As delivered both say No, whatever people type or tick:** the handbook says that anchors, ladders, legs, coupler and the cold night alarm do not exist yet, and the pages read that there.
 
-Decision: [DEC-054](../../decisions/DEC-054.md). Files: `software/server/may_we.py` (rules), `limits.py` (reads the handbook), `ha/ui-lovelace.yaml` (pages Sleep here? and Tow today?).
+Decision: [DEC-054](../../decisions/DEC-054.md). Files: `software/server/may_we.py` (rules), `read_handbook.py` (reads the limits there), `ha/ui-lovelace.yaml` (pages Sleep here? and Tow today?).
 
 ## Where an answer comes from
 
@@ -17,7 +17,7 @@ Decision: [DEC-054](../../decisions/DEC-054.md). Files: `software/server/may_we.
 
 - **Missing, too old or not believable counts as No.** The page says which, what to do, and which card to take. An order to leave stands first.
 - **Answers grow old by a clock that nobody can set:** 3 to 8 hours, the green lamps 14, weights a day, the place a week (ASSUMED, but for the 14 hours of ICD-13). All are gone when the knob goes to or from Travel, when the house was not heard for 5 minutes, and when the server restarts.
-- **Limits are read, not copied.** New numbers on a card reach the page by themselves. Changed words stop the build. A new or changed line anywhere in the handbook with "nobody sleeps", "do not tow" and the like makes both pages say No until a person has compared it with the rules (`python3 software/server/limits.py --read`).
+- **Limits are read, not copied.** New numbers on a card reach the page by themselves. Changed words stop the build. A new or changed line anywhere in the handbook with "nobody sleeps", "do not tow" and the like makes both pages say No until a person has compared it with the rules (`python3 software/server/read_handbook.py --read`).
 - **It lights nothing.** What people type stays in the server. The green lamps and the READY lamp are looked at by a person, who ticks that they are lit.
 
 ## The forecast without internet
@@ -60,4 +60,4 @@ Left as they are: a number outside the box's range is refused by the screen and 
 ## Needed from others
 
 - **Controls:** `burner_on`, `wind`, `t_room2`, `shore_ok` on the bus; which outlet the post has, so that nobody must tick it.
-- **Guides:** change a forbidding line as you like; tell this thread, or compare and run `limits.py --read`.
+- **Guides:** change a forbidding line as you like; tell this thread, or compare and run `read_handbook.py --read`.

@@ -842,7 +842,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 - **Result:** two pages of the home server answer "No" or "No reason found against it", never yes. Today both say No, because the handbook says that anchors, ladders, legs, coupler and the cold night alarm do not exist yet. Tried with lying, old and missing forecasts and without internet, SIMULATED. DEC-054.
 - **Files:** `reports/gate-5/may-we.md`, `software/server/may_we.py`, `limits.py`, `tests/test_may_we.py`.
-- **For everybody who edits the handbook:** the pages read their limits there. A new line that forbids sleeping or towing keeps them at No until somebody has compared it (`python3 software/server/limits.py --read`).
+- **For everybody who edits the handbook:** the pages read their limits there. A new line that forbids sleeping or towing keeps them at No until somebody has compared it (`python3 software/server/read_handbook.py --read`).
 - **Unproven:** people have not used the pages; wind, bed temperature and outside power are not on the bus yet; corrections after the review were not reviewed again.
 - **Next:** controls bring the readings; a trial with two people. Still to be copied to Kurt's computer.
 

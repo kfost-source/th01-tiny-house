@@ -8,7 +8,7 @@ from pathlib import Path
 import yaml
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parents[1]; OUT = HERE / "ha/packages/th01_signals.yaml"
 sys.path.insert(0, str(HERE))
-import bridge as B, limits, may_we as W  # noqa: E402
+import bridge as B, may_we as W, read_handbook  # noqa: E402
 DEVICE = {"identifiers": ["th01_house"], "name": "House", "manufacturer": "TH-01"}
 
 
@@ -62,7 +62,7 @@ def bundle(out):
     """Everything the installer copies. An existing folder is refused, so that nothing old stays inside."""
     out.mkdir(parents=True); prog = out / "th01/server"; prog.mkdir(parents=True); (out / "th01/network").mkdir()
     for n in ("bridge.py", "link.py", "todo.py", "limits.py", "may_we.py", "backup.py", "signals.yaml"): shutil.copy(HERE / n, prog / n)
-    (prog / "limits.json").write_text(json.dumps(limits.built(), indent=1) + "\n", encoding="utf-8")
+    (prog / "limits.json").write_text(json.dumps(read_handbook.built(), indent=1) + "\n", encoding="utf-8")
     for n in ("messages.py", "look.py", "server.nft", "broker.conf", "broker.acl"): shutil.copy(ROOT / "software/network" / n, out / "th01/network" / n)
     shutil.copytree(HERE / "ha", out / "ha"); shutil.copytree(HERE / "system", out / "system"); shutil.copy(HERE / "setup_ha.py", prog); shutil.copy(HERE / "install.sh", out); shutil.copy(HERE / "README.md", out)
     www = out / "ha/www/house"; www.mkdir(parents=True)
@@ -71,7 +71,7 @@ def bundle(out):
 
 
 def main(a):
-    limits.built(); text = signals(); bad = [f"not known to the controls: {n}" for n in unknown_names()]
+    read_handbook.built(); text = signals(); bad = [f"not known to the controls: {n}" for n in unknown_names()]
     if "--out" in a: bundle(Path(a[a.index("--out") + 1])); print("home server set: written")
     elif "--check" in a: bad += [] if OUT.exists() and OUT.read_text(encoding="utf-8") == text else ["th01_signals.yaml is out of date: run make.py"]
     else: OUT.write_text(text, encoding="utf-8", newline="\n")

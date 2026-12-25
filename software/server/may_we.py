@@ -7,7 +7,6 @@ import todo as T
 NO, NONE = "No", "No reason found against it"; HOUR = 3600
 WRONG_C, WRONG_MPH = 1.0, 5.0      # ASSUMED: so much colder, or windier, than the forecast says it can become, and the forecast is not believed
 FULL_PCT = 90              # "both battery halves full at bedtime" on card 4; the figure is that of ICD-13
-EMPTY_PCT = 2              # ASSUMED: what the level sensor of an empty tank may still say
 WIND_MIN = 10              # ASSUMED: minutes within the last hour that the wind must have been watched
 # key: page, question, hours it counts (ASSUMED, but for the 14 hours of ICD-13), and for numbers the smallest, the largest, the unit
 TICKS = {
@@ -175,7 +174,7 @@ def tow(v, said, now, L, measured=None):
     if hitch is not None and hitch > L["hitch_lb"]: p.no(FIRM, f"Too much on the hitch: {hitch:,.0f} lb, at most {L['hitch_lb']:,.0f}", "Move things from front to rear, never past the mark, and weigh again.", LEAVE)
     if hitch is not None and total is not None and hitch < total * L["hitch_pct"] / 100: p.no(FIRM, f"Too little on the hitch: {hitch:,.0f} lb, at least {math.ceil(total * L['hitch_pct'] / 100):,}", "The house would swing. Load by the plan and weigh again.", LEAVE)
     for k, name in (("waste", "Waste tank"), ("grey", "Grey tank"), ("fresh", "Drinking tank")):
-        y = num(v.get(f"level_{k}")); most = 100 * L["waste_l"] / L["tanks_l"][k] if k in L["tanks_l"] else EMPTY_PCT
+        y = num(v.get(f"level_{k}")); most = 100 * L["left_l"][k] / L["tanks_l"][k]
         if y is None: p.no(UNKNOWN, f"{name}: its level is unknown", "Look, and empty it.", LEAVE)
         elif y > most: p.no(FIRM, f"{name}: still {y:.0f}% full", "Empty it. A part-full tank swings the house most, and a gauge at zero is no proof.", LEAVE)
     miss = v.get("missing")
@@ -186,7 +185,7 @@ def tow(v, said, now, L, measured=None):
     p.open(L, "tow"); p.ticks(SPEED_TICKS); more = []
     if road:
         dry = said.get(now, "t_dry"); speed = min([road["speed"], L["top"]] + ([] if dry else [L["wet"]])); bend = min([L["bend"], road["bend"]] + ([] if dry else [L["wet_bend"]]))
-        more = [f"At most {speed:.0f} mph. Bends at most {bend:.0f} mph, and always {L['sign']:.0f} mph under the yellow sign." + ("" if dry else " Counted as a wet road: nobody has said that it is dry."), "Bridges, high banks and passes: slower still, by the next line of card 10. Ice or snow on the way: stop at the first place off the road. Look at the wind again every hour on the road."]
+        more = [f"At most {speed:.0f} mph. Bends at most {bend:.0f} mph, and always {L['sign']:.0f} mph under the yellow sign. Ramps, street corners and bends without a sign slower still, a tight corner {L['corner']:.0f} mph." + ("" if dry else " Counted as a wet road: nobody has said that it is dry."), "Bridges, high banks and passes: slower still, by the next line of card 10. Ice or snow on the way: stop at the first place off the road. Look at the wind again every hour on the road."]
     return p.end(more)
 
 
