@@ -1,11 +1,13 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """VT-17, chemical faults of the dosing machine on TH-01's three loops.   NDM=/path/to/nutrient-dosing-machine/v3/controls python sim/interfaces/dosing_faults.py
-Builds and runs dosing_faults.cpp (about 40 minutes on four cores), keeps the worst of the 9 runs of each fault without a helper and of the 9 with one: dosing_faults.csv. --sums prints the hand sums only.
+Builds and runs dosing_faults.cpp (about 45 minutes on four cores), keeps the worst of the 9 runs of each fault without a helper and of the 9 with one: dosing_faults.csv. Some faults again in harder water, one row for each water: dosing_faults_hard.csv.
+--sums prints the hand sums only. Raw outputs of earlier runs can be given as files; a later file replaces the same fault of an earlier one, files after --hard are the harder waters.
+Two things the simulator assumes: the day relay cuts by litres, not minutes, and somebody empties the waste tank every midnight.
 SIMULATED with the other project's own program and simulator, unchanged. Nothing measured; that machine was never built."""
 import csv, io, os, subprocess, sys, tempfile
 from math import log10
 from pathlib import Path
-HERE = Path(__file__).resolve().parent; OUT = HERE / "dosing_faults.csv"
+HERE = Path(__file__).resolve().parent; OUT = HERE / "dosing_faults.csv"; HARD = HERE / "dosing_faults_hard.csv"
 LOOP, SMALLEST, STRENGTH = 43.0, 21.0, (1.6, 2.0, 1.8)                         # L full, L just before a refill, mS/cm of plant food in loops 1 to 3 (reports/gate-3/garden-interfaces.md)
 
 
@@ -29,8 +31,19 @@ def extra_a(litres=20.0, strength=1.6):
     each = strength * litres / (.144 + .072 + .132); extra = (.08 * each * 1.1 + 25) / 1.1 / each; return each, extra, extra * .144 / .348
 
 
-def reduce(text):
-    rows = list(csv.DictReader(io.StringIO(text))); keys = []
+def merge(texts):
+    """Rows of several raw outputs. A fault that comes again replaces all its earlier rows."""
+    kept = {}
+    for t in texts:
+        new = {}
+        for r in csv.DictReader(io.StringIO(t)):
+            if r["fault"] != "fault": new.setdefault((r["group"], r["fault"]), []).append(r)
+        kept.update(new)
+    return [r for part in kept.values() for r in part]
+
+
+def reduce(rows):
+    keys = []
     for r in rows:
         k = (r["group"], r["fault"], r["helper"])
         if k not in keys: keys.append(k)
@@ -44,6 +57,11 @@ def reduce(text):
     return out
 
 
+def save(path, rows):
+    with path.open("w", newline="") as f: w = csv.DictWriter(f, rows[0], lineterminator="\n"); w.writeheader(); w.writerows(rows)
+    print(len(rows), "rows in", path.name)
+
+
 def sums():
     for to in (5.0, 4.0, 3.0): print(f"1 N acid that brings a loop from pH 5.8 to {to}: {acid_ml(to):.0f} mL in 43 L, {acid_ml(to, SMALLEST):.0f} mL in 21 L; of 10 N acid {acid_ml(to, SMALLEST, normal=10):.1f} mL")
     print(f"pH up that brings 43 L to pH 7.0: {base_ml(7.0):.0f} mL; the whole 1 L bottle is {1000 / LOOP:.0f} meq/L")
@@ -54,10 +72,12 @@ def sums():
 if __name__ == "__main__":
     sums()
     if "--sums" in sys.argv: sys.exit()
-    if len(sys.argv) > 1: text = Path(sys.argv[1]).read_text()                 # raw output of an earlier run
+    if len(sys.argv) > 1:
+        a = sys.argv[1:]; k = a.index("--hard") if "--hard" in a else len(a); normal, hard = [Path(x).read_text() for x in a[:k]], [Path(x).read_text() for x in a[k + 1:]]
     else:
         ndm = os.environ["NDM"]; exe = Path(tempfile.mkdtemp()) / "faults"
-        subprocess.run(["g++", "-std=gnu++11", "-O2", "-w", f"-I{ndm}/core", f"-I{ndm}/sim", f"-I{HERE.parent.parent}/garden/level_unit", str(HERE / "dosing_faults.cpp"), "-o", str(exe), "-pthread"], check=True); text = subprocess.run([str(exe)], capture_output=True, text=True, check=True).stdout
-    rows = reduce(text)
-    with OUT.open("w", newline="") as f: w = csv.DictWriter(f, rows[0], lineterminator="\n"); w.writeheader(); w.writerows(rows)
-    print(len(rows), "rows in", OUT.name)
+        subprocess.run(["g++", "-std=gnu++11", "-O2", "-w", f"-I{ndm}/core", f"-I{ndm}/sim", f"-I{HERE.parent.parent}/garden/level_unit", str(HERE / "dosing_faults.cpp"), "-o", str(exe), "-pthread"], check=True)
+        run = lambda *a: subprocess.run([str(exe), *a], capture_output=True, text=True, check=True).stdout
+        normal = [run()]; hard = [run(f, "3", "110", "94", "2,2.5,3") for f in ("no fault", "wrong reading", "driver shorted", "stuck off", "pH up bottle, counted")]
+    rows = reduce(merge(normal)); save(OUT, rows)
+    if hard: raw = merge(hard); save(HARD, [dict(alk_meq_l=w, **r) for w in ("2.0", "2.5", "3.0") for r in reduce([x for x in raw if x["alk_meq_l"] == w])])
