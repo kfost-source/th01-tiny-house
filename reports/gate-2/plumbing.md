@@ -1,5 +1,7 @@
 # Plumbing of the shorter gooseneck: frost, scalding, germs
 
+> **Floor plan 5 changed this:** drinking tank 170 L, new places. [Plumbing in floor plan 5](plumbing-plan-5.md) counts where the two differ.
+
 2026-12-25. Concept, on paper. Nothing bought, built, tested or put into CAD; nobody contacted.
 
 **Question:** can every water pipe be laid so that it empties before it freezes, and no hot tap can burn anyone, without letting germs grow? (SAF-12, 18, 22, 34)
@@ -12,7 +14,7 @@
 - **Germs:** the tank stays at 65 °C. Behind the mixer stands at most 1.8 L at 43 °C, flushed by itself after a day without use. A German rule allows 3 L; the American advice is stricter, and 43 °C is worse than 45 for this. **A water specialist must decide.**
 - **Draining the drinking water takes one person about 8 minutes, tank and pump included and without power.** The minutes of hand work are ASSUMED. For **all** water aboard the service study counts about 38 minutes, so SAF-22 as written is not met. New wording [below](#the-10-minute-rule).
 - **No sewage stands in any pipe any more:** every fixture drains into the tank below it. Four of the seven drains first run up to 0.8 m above the floor, none under it.
-- **Weight: about 31 kg more than the water study counted** (11 of them stronger tank straps and feet, more inner walls and steeper floors, 2026-12-25), and about 22 kg more once the shower that reuses its water is left out: 7.8 kg for pipes, valves and guards, 23.3 kg for tanks, trays and drains, less 9.6 for that shower, plus 0.6 to prepare for it. An earlier version said 7 and minus 2; **the fourth review showed that its tank stand did not fit over the wheel cover and that the tank floors were not carried.**
+- **Weight: about 33 kg more than the water study counted** (13 of them stronger tank straps and feet, more inner walls and steeper floors, 2026-12-25), and about 24 kg more once the shower that reuses its water is left out: 8.2 kg for pipes, valves and guards, 24.9 kg for tanks, trays and drains, less 9.6 for that shower, plus 0.6 to prepare for it. An earlier version said 7 and minus 2; **the fourth review showed that its tank stand did not fit over the wheel cover and that the tank floors were not carried.**
 
 ![All pipes](../../water/plumbing/plumbing.svg)
 
@@ -234,10 +236,10 @@ Every tank is taken **full**, although it travels empty: somebody will forget. L
 | Drinking tank | 219 | Tray with sides as high as the tank, on two rows of legs; 4 [ratchet straps](https://airgas.com/product/Tools-and-Hardware/MRO-%26-Plant-Maintenance/Material-Handling-Pulling-Lifting-%26-Leveling/p/L446A101) of 700 lb (3.1 kN; the page also says 1k, to be asked), end and side stops | 19 and 0.07 MPa, edge of the row beside the wheel cover 118 MPa, straps 78% with one lost, 3 g and 1.5 (SAF-08) | 17.5 |
 | Garden tanks | 180 | 4 of the same straps, floor rings, stops | Straps 93% with one lost | 4.0 |
 | Vessels, feed tank, flush cup | | Clips and one strap | | 0.8 |
-| **All of these** | | | | **34.8, was 15** |
+| **All of these** | | | | **35.4, was 15** |
 | **Drains, traps, vents** | | [Pipe by its sheet](https://www.westlakepipe.com/sites/default/files/PL-LC-001-US-EN-0522.1_D1785-D2665.pdf), vents in thin 32 mm pipe | | **8.7, was 11** |
 | **Dirty tanks** and a second dump valve | | 18.1 and 10.0 kg with four inner walls each, by wall area | | **28.9, was 22.4** |
-| **Together** | | | | **+23.3** |
+| **Together** | | | | **+24.9** |
 
 - **The drinking tank steps over the wheel cover.** The old stand would have stood inside it. Now 0.5 m of the tank's width goes down to 150 mm above the floor and 0.2 m lies over the cover with 5 mm of air. Top still at 500 mm, 200 L (corners ASSUMED). It is a tank made to order.
 - **Straps (corrected 2026-12-25, by SAF-08):** two straps side by side at each of two places, x 2,330 and 2,430, 2,990 and 3,090, so that one may be lost: 2.4 kN on each end. Three single straps would not do, because with an end strap gone the middle one carries everything (4.8 kN). They run OUTSIDE the leak tray and end on the beams that carry it (y 262 and 760), so the tray gets no slots and the floor no rings over the battery; the feet then hold 9.7 kN upward together. **No foot stands on the wheel cover:** the beams stand on three cross ties lying on the floor (aluminum, y 262 to 760, x 2,270, 2,725 and 3,055, 4.8 kg; places from the garden's drawing of two long floor plates), each held at two places **by two bolts a place** (y 355 and 415, 610 and 670), 12 in all. The first is a box 40 x 40 x 4, the other two are solid bars 60 x 25 with sunk bolts, **because the tank's drain pipe passes over them; a tie 40 high would have hit it.** With 3.2 kN on each foot a place holds 3.2 kN, tie 63 MPa. The tank reaches 225 mm past the last tie: its beams see 77 MPa there, of 160. **Size every bolt for 5 kN:** a separate reviewer showed that with one bolt a place a lost one makes the tie pry on the floor and its neighbour takes 4.6 to 7.7 kN (floor stiffness ASSUMED). The pair with one lost was not worked out by itself. **The end stops stand on the two long beams, not on a tie,** because a tie 40 mm wide would tip and pull about 10 kN on a bolt; all six legs then share the push of 2.6 kN, 19 MPa in each if both its ends are stiff (CALCULATED). So the stops need no floor points of their own. Blind bolts over the battery; whether the two long plates carry it is for shell (`reports/gate-3/floor-under-garden.md` on `gate3/garden-safe-food`). One stop left at the end must hold 2.6 kN, at the side 1.6.

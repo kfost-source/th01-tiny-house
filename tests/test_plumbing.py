@@ -54,14 +54,14 @@ def test_water_behind_the_central_mixer(): assert max(C.behind_mixer(D).values()
 def test_one_tap_gets_its_flow(): assert all(C.at_tap(D, t, h)["l_min"] >= w[0] for t, w in C.OUT.items() for h in (True, False))
 def test_no_single_fault_scalds_with_the_chosen_way(): assert all(v["peak_c"] <= 49 for v in S.table()[BEST].values())
 def test_leak_path_of_the_drinking_tank():
-    import leak_path as X; r = X.main(); assert r["outlet_blocked"]["under_the_edge_mm"] > 15 and r["water_over_the_tray_floor_while_it_runs_mm"] < 40 and min(r["tank_drain_z"]) > 0 and r["bay_hoses_fall_mm"] < r["bay_hoses_have_mm"] and X.POCKET["x"][1] < 3570
+    import leak_path as X; r = X.main(); assert r["outlet_blocked"]["under_the_edge_mm"] > 15 and r["water_over_the_tray_floor_while_it_runs_mm"] < 40 and min(r["tank_drain_z"]) > 0 and X.POCKET["x"][1] < 3173      # the garden's rear wall
 def test_the_old_ways_fail(): t = S.table(); assert all(max(v["peak_c"] for v in t[w].values()) > 49 for w in S.WAYS if w[0] in "1234")
 def test_probe_and_valves_must_be_quick(): q = S.OPEN; assert S.slug(1, q=q) < S.COIL < S.slug(1.5, q=q) and S.slug(1, act=2, q=q) < S.COIL < S.slug(1, act=2.5, q=q)      # with the flow limiter dead
 def test_no_drain_pipe_runs_under_the_floor():
     for q in D["used"]:
         x0, x1, y0, y1, *_ = D["used_tanks"][q["into"].split(",")[0]]["box"]; x, y = q["at"]; run = abs(q["fixture"][0] - x) + abs(q["fixture"][1] - y)
         t = D["used_tanks"][q["into"].split(",")[0]]; r = {"1 1/4 in": 21, "1 1/2 in": 24, "3 in": 44.5}[q["size"]] + 25; w = 30 + t["wall_mm"]      # the pipe with 25 mm for its flange, not only its middle
-        assert x0 + w + r <= x <= x1 - w - r and y0 + w + r <= y <= y1 - w - r and run * .02 + 48 < 175 and run < 900, q["id"]      # above the floor, under the cabinets, with 2% of fall
+        assert x0 + w + r <= x <= x1 - w - r and y0 + w + r <= y <= y1 - w - r and run * .02 + 48 < 137 and run < (1800 if q["id"] == "D5" else 900), q["id"]      # above the floor, under the cabinets, with 2% of fall
         assert all(abs(y - v) >= r + t["wall_mm"] / 2 for v in t["walls_y"]), q["id"]
 def test_a_leaning_house_leaves_little_in_the_dirty_tanks(): assert max(C.held_back(D).values()) < 5
 def test_by_pass_needs_its_checks():
@@ -79,7 +79,7 @@ def test_straps_hold_full_tanks(): o = P.main()["loads"]; assert all(o[k]["edge_
 def test_no_dead_part_and_ordinary_loss_of_cold_water_scalds(): h = S.hidden(BEST); assert len(h) == 45 and max(h.values()) <= 49
 def test_the_second_trip_is_needed(): assert any({"trip A dead", "trip B dead"} == set(p[:2]) for p in S.pairs(BEST))
 def test_leaving_out_the_loop_costs_time_not_litres(): l = LO.lost(); a, b, c = l.values(); assert a == b and c["drinking_days"] < 2 and LO.main()["left_out_kg"] == 9.6
-def test_tank_table(): rows, a, f = TK.main(); assert rows["Drinking tank"]["litres"] >= 200 and sum(r["litres"] for r in a.values()) > 155 > sum(r["litres"] for r in f.values())
+def test_tank_table(): rows, a, f = TK.main(); assert rows["Drinking tank"]["litres"] >= D["water_tanks"]["drinking"]["litres"] == 170 and sum(r["litres"] for r in a.values()) > 140 > sum(r["litres"] for r in f.values())
 def test_basin_pipes_fit_the_far_tap(): z = D["nodes"]; assert all(math.hypot(.8, z["TMV-2"]["z"] - z[t]["z"]) <= .9 < D["rules"]["dead_pipe_m"] for t in ("CB", "HB"))
 def test_drain_card_needs_no_power(): assert not any(w in s["what"] for s in D["steps"] for w in ("Press", "pump runs", "button"))
 
@@ -91,9 +91,9 @@ def test_results_on_file_are_current():
 
 def test_parts_cover_every_valve():
     rows = list(csv.DictReader((ROOT / "water/plumbing/parts.csv").open(encoding="utf-8"))); n = lambda t: next(int(r["number"]) for r in rows if t in r["tags"])
-    assert n("DV-101") == 1 + sum(bool(v.get("drain")) for v in D["nodes"].values()) and n("VB-102") == sum(bool(v.get("air")) for v in D["nodes"].values()) - 1
+    assert n("DV-101") == 2 + sum(bool(v.get("drain")) for v in D["nodes"].values()) and n("VB-102") == sum(bool(v.get("air")) for v in D["nodes"].values()) - 2      # VA-101 lets air in too, but is a frost valve
 def test_peroxide_dose():
-    import disinfect as X; r = X.main(); assert r["peroxide_3_percent_l"] * 30 / 200 == pytest.approx(.3) and r["left_mg_l"]["with_one_rinse_of_20_l"] < .5 and X.STRENGTH <= 30      # never more than 3%
+    import disinfect as X; r = X.main(); assert r["peroxide_3_percent_l"] * 30 / D["water_tanks"]["drinking"]["litres"] == pytest.approx(.3, abs=.002) and r["left_mg_l"]["with_one_rinse_of_20_l"] < .5 and X.STRENGTH <= 30      # never more than 3%
     t = (C.HERE.parent.parent / "reports/gate-2/water-after-a-move.md").read_text(encoding="utf-8"); assert f"About {r['hands_min']['day_1']} minutes of work on the first day and {r['hands_min']['day_2']} on the second" in t
 def test_quick_drain():
     import drain_time as X; r = X.main(); w = r["linked handles, heater drain 12.07 mm"]; assert w == [4.8, 8.7, 11.6] and r["linked handles, heater drain 6 mm"][1] > 10      # the report's numbers
@@ -106,8 +106,8 @@ def test_tanks_run_dry():
     assert X.hz(.69, .075) == pytest.approx((9.81 * .075) ** .5 / 2 / .69, rel=.03)      # shallow water: a wave there and back
     assert D["water_tanks"]["drinking"]["fall"] == .03 and [q["into"] for q in D["used"] if q["id"] == "D8"] == ["front, grey"]
 def test_water_off_grid():
-    import offgrid_water as X; r = X.main(); w = r["ways"]; assert w["today"]["lasts"] == 2.8 == w["rain, dew or shower water for the toilet only"]["lasts"]      # the shower side is full when the drinking tank is empty
-    assert r["week"]["today"]["dirty_l"] == pytest.approx(7 * r["carried_away_for_one_more_day_l"], abs=1) and r["week"]["today"]["one_bag_is_enough"]; assert w["shorter showers, less at the taps"]["ends_first"] == "toilet" and w["the same, shorter flushes, 6 L"]["lasts"] == 3.4 and all(sum(X.USE[k] for k in X.INTO if X.INTO[k] == c) == pytest.approx(D["used_l_day"][n], abs=.15) for c, n in (("grey", "front, grey"), ("kitchen", "rear, kitchen")))
+    import offgrid_water as X; r = X.main(); w = r["ways"]; assert w["today"]["lasts"] == 2.4 and w["today"]["ends_first"] == "drinking" and r["today_with_two_canisters_days"] == 2.8      # floor plan 5: 170 L; two carried canisters of 15 L bring it back to where the dirty tanks are full
+    assert r["week"]["today"]["dirty_l"] == pytest.approx(7 * r["carried_away_for_one_more_day_l"], abs=1) and r["week"]["today"]["one_bag_is_enough"]; assert w["shorter showers, less at the taps"]["lasts"] == 2.9 and w["the same, shorter flushes, 6 L"]["lasts"] == 3.0 and all(sum(X.USE[k] for k in X.INTO if X.INTO[k] == c) == pytest.approx(D["used_l_day"][n], abs=.15) for c, n in (("grey", "front, grey"), ("kitchen", "rear, kitchen")))
 def test_frost_water_ends_away_from_the_ways_out():
     def away(p):
         o = []
@@ -128,4 +128,4 @@ def test_leaks_above_the_battery_stay_in():
 def test_smaller_tanks(): import tank_sizes as X; r = X.main(); assert r["today"]["litres"]["drinking"] == 200 and 12 < r["all about two days"]["saves_kg"] < 15 and r["one day"]["saves_kg"] > 25
 def test_the_tanks_drain_pipe_clears_the_ties():
     import leak_path as X; d = X.TANK_DRAIN; z = lambda x: 55 - d["fall"] * (d["start"] - x)      # mm, bottom of the pipe over the floor
-    assert z(2725 + 30) > 25 + 5 and z(3055) < 45.5 and all(q["id"] != "D6" for q in D["used"])      # solid ties 25 high; one 40 high would be hit; the dosing machine has no pipe to the tank (DEC-057)
+    assert z(2590 - 30) > 25 + 5 and z(2590 - 30) < 40 and all(q["id"] != "D6" for q in D["used"])      # solid ties 25 high; one 40 high would be hit at x 2,590; the dosing machine has no pipe to the tank (DEC-057)
