@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Days a year off the grid that ground panels win, and what a day costs. SIMULATED hour by hour with a small battery balance, fitted to the whole-house
 twin's days in 15 cases (six roof panels; eight ground panels every day; the same on dry days only) and used only to read between them. The twin's rerun with these boards (sim/twin/boards.csv on gate5/digital-twin) is what the report uses.
 Run: python3 electronics/ground-panels/worth.py [file.csv.gz]   (writes worth.md; with a name also the hourly output of one board, for the twin)"""
