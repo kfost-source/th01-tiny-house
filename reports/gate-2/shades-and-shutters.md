@@ -106,7 +106,7 @@ SYS-011 asks for 10 seconds, 89 N, no key; the bed fire study for one push and a
 | Frozen seam | the bar lifts with up to 620 N: breaks a seam of ice about 0.8 mm wide on bare aluminium ([487 kPa](https://www.nature.com/articles/srep42181), SOURCED), 3.7 on a face that sheds ice (100 kPa, ASSUMED) | **only this far.** A crust over the window is not shown |
 | Seals drag more than 7 N per metre (beds) or 10 (bath) | the spring alone no longer opens it; push by hand | sum; seals not chosen |
 | Gas spring dead | the person must push the window all the way, at the beds over a 2.3 m drop | weak: test it |
-| Gust above 18 m/s on that side | too hard. The other bed window lies in the lee. People now leave at 18 (provisional), so the gap is closed on paper | sum |
+| Gust above 18 m/s on that side | too hard. The other bed window lies in the lee. People are out before 15 (provisional), so the gap is closed on paper | sum |
 
 - **Three hollow seals, not one:** at -10 °C the frame then has 14.3 °C at its coldest spot inside; with one 8.7, wet (SIMULATED; corners not run). Dry frame and easy opening pull against each other.
 - **The far side opens outwards by 10 mm,** or the bath window jams.
@@ -138,7 +138,7 @@ Only the two rollers move. The framed screens stay on; what gust they stand is n
 | --- | --- | --- | --- |
 | 10 m/s | 0.4 kN/m | 10 times | **today's limit: above it the rollers go up.** It stays until a sample has been tested |
 | 17 m/s (38 mph) | 0.9 | 3.8 times | the limit once a sample has held twice this pull |
-| 22 m/s | 1.4 | 2.4 times | careful side: people now leave at a gust of 18 m/s (provisional, 2026-12-25), rollers up first |
+| 22 m/s | 1.4 | 2.4 times | careful side: sleepers are out before a real gust of 15 m/s (provisional, 2026-12-25), rollers up first |
 | 26 m/s | 1.7 | 1.8 times | a sudden thunderstorm |
 | 36 m/s | 2.8 | 1.0: screws give way | not planned for |
 

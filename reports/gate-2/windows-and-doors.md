@@ -97,7 +97,7 @@ Each latch hangs on two headed studs in a slide on the window's leaf. The handle
 | The push bar, pushed further, draws the slides | no searching, saves perhaps 3 to 4 s | 48 mm more of push, 69 with the liner worn off; the bar is 45 mm deep. And one jammed bar stops both |
 | Hinge pins pulled out | simple | a leaf of 30 kg falls 2.4 m, onto the ladder or a person; on the road a wrong pull loses the window |
 
-**SYS-011 stays not met, SAF-10 too** (bed fire study, by message): the bed windows are the planned ways out in size, place and way of opening, not shown ones. Missing: the push measured on a sample with frost and wind, trials in the dark, a fire engineer. Nobody sleeps in the house when gusts over 18 m/s are forecast (coordinator, provisional), because 89 N no longer opens the window then.
+**SYS-011 stays not met, SAF-10 too** (bed fire study, by message): the bed windows are the planned ways out in size, place and way of opening, not shown ones. Missing: the push measured on a sample with frost and wind, trials in the dark, a fire engineer. **Wind limits for sleeping, provisional (anchor study, 2026-12-25): only up to a forecast gust of 8 m/s with six straps, 3 without straps; alarm at a real 12 (8 without straps), everybody out before a real 15.** So the push by hand has to work up to 15; that 89 N still open the window at 18 is a reserve.
 
 ## Does anything collide when a window opens fully?
 
@@ -377,7 +377,7 @@ Why: the glass is not shown to hold a person once both inner sheets are broken. 
 
 ## For ladder and grab bar at the escape windows
 
-- **Solid strip in the lower edge of the holes at both bed windows and the bath window:** glass fibre, 5 mm, glued to both skins (shell study, simulated there, not reviewed). It lies **outside our sizes:** 950 x 800 and 660 x 1,160 are the finished holes, so the raw cut is 5 mm lower. Our frame screws may bite in it, but only between the ladder's bolts, and none goes right through. Whether 5 mm hold our screws is not worked out.
+- **Solid strip in the lower edge of the holes at both bed windows and the bath window:** glass fibre, 5 mm, glued to both skins (shell study, simulated there, not reviewed). It lies **outside our sizes:** 950 x 800 and 660 x 1,160 are the finished holes, so the raw cut is 5 mm lower. The strip is a must at all three windows (shell). **Our frame's screws stay clear of it:** at the lower edge the frame is glued, and screwed only into the hole's sides and top; whether that is enough is not worked out. The ladder's plates are glued aluminium, 5 mm: beds 100 x 250 above and 120 x 250 below with bolts 160 mm under the hole, bath 100 x 760 (`gate2/ladders-lower-sills`).
 - **Bath window with a live house frame:** latches, hinges and spring are metal and can be touched from the ground, so it is not shown as a way out then (ladder study). Plastic caps over hinges and spring and a plastic lip on the leaf's edge would help; not drawn. The strikers stay bare, or the latches won't hold.
 
 ## Order sheets
