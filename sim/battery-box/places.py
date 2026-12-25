@@ -9,7 +9,7 @@ NOW = (4160, 1073, -336)
 PLACES = {"B under the floor behind the wheels (now)": [(341, 4160, 1073, -336)], "A locker, sun side, rear": [(341, 3985, 330, 500)], "C under the garden, ahead of the axles": [(341, 1834, 623, -336)], "D outside on the rear wall": [(341, 5105, 1850, 300)],
           "E under the neck": [(341, -320, 1073, 250)], "G side boxes, other packs": [(227, 1220, 38, -300), (57, 4450, 38, -300), (57, 4450, 2108, -300)]}
 SIZE = dict(x=1.06, y=.66, z=.64)                     # locker A, outside
-ROOM_SIDE, OUTER, FLOOR = 1 / (.26 + .025 / .038 + .020 / .021), 1 / (.17 + .045 / .034), .3      # W/m2K inner walls with barrier G when cool, blanket and microporous board (from memory); outer wall with 45 mm foam; W/K to the road side through the floor and leaks
+ROOM_SIDE, OUTER, FLOOR = 1 / (.26 + .025 / .038 + .020 / .021), 1 / (.17 + .045 / .034), .6      # W/m2K inner walls with barrier G when cool, blanket and microporous board (from memory); outer wall with 45 mm foam; W/K to the road side: 0.3 through its own floor, 0.3 for vent, joints and posts (ASSUMED)
 
 
 def balance(parts):
@@ -38,17 +38,16 @@ def wall_n_mm2(kpa, post_mm=200, sheet=1.0, high=640, post=(40, 20, 2)):
 def weight_kg():
     """Locker A without packs. Barrier G is 20.2 kg/m2 with its two steel sheets (reports/gate-3/fire-barrier.md, branch gate3/fire-barrier)."""
     s = SIZE; g = 20.2; inner = s["x"] * s["y"] + (s["x"] + 2 * s["y"]) * s["z"]
-    return {"barrier G on top, back and two ends": inner * g, "barrier D, 17 kg/m2, under the packs": s["x"] * s["y"] * 17, "wall between the halves, G": s["y"] * s["z"] * g, "steel frame, posts and mounts (ASSUMED)": 22, "outer wall: light panel, hinges, stays, seals (ASSUMED)": 4.5, "drip tray and shelves (ASSUMED)": 4, "vent pipe, gas detector, fuses, short cables, bolts (ASSUMED)": 9, "house wall left out": -s["x"] * s["z"] * 8}
+    return {"barrier G on top, back and two ends": inner * g, "barrier D, 17 kg/m2, under the packs": s["x"] * s["y"] * 17, "wall between the halves, G": s["y"] * s["z"] * g, "fire-side sheet 1.0 instead of 0.73 mm, for the push": inner * .27 * 7.85, "steel frame: 10 m of posts and ribs, two rings, mounts": 10 * 1.76 + 2 * 2 * (s["x"] + s["y"]) * 1.76 + 4, "outer wall: light panel, hinges, stays, seals (ASSUMED)": 4.5, "drip tray and shelves (ASSUMED)": 4, "vent pipe, gas detector, fuses, short cables, bolts (ASSUMED)": 9, "house wall left out": -s["x"] * s["z"] * 8}
 
 
 def versions():
     """Totals with packs, kg. Areas in m2 from the sizes below; everything else ASSUMED. Sheet steel 0.73 mm is 5.7 kg/m2, two of them are in barrier G."""
     first = weight_kg(); loop = 7; ours = 271.2; narrow = 6 * 44
-    ends = 2 * SIZE["y"] * SIZE["z"]; inner = SIZE["x"] * SIZE["y"] + SIZE["x"] * SIZE["z"] + ends; save = {"no wall between the halves": -first["wall between the halves, G"], "ends of blanket only, where garden tank and corner stand": -ends * (20.2 - 14.6), "room-side sheet 0.4 instead of 0.73 mm": -inner * 2.6,
-        "house floor left out below, 1 mm steel and foam instead": -first["barrier D, 17 kg/m2, under the packs"] + SIZE["x"] * SIZE["y"] * (9.2 - 10), "frame: floor over the rail carries, posts and foot ring only": -8}
-    light = sum(first.values()) + loop + sum(save.values()); n = dict(x=.85, y=.68, z=.60); less = inner - (n["x"] * n["y"] + (n["x"] + 2 * n["y"]) * n["z"]); in_locker = light - less * 17.6 - (SIZE["x"] * SIZE["y"] - n["x"] * n["y"]) * 9.2
+    inner = SIZE["x"] * SIZE["y"] + (SIZE["x"] + 2 * SIZE["y"]) * SIZE["z"]; save = {"no wall between the halves": -first["wall between the halves, G"], "room-side sheet 0.4 instead of 0.73 mm": -inner * 2.6, "house floor left out under the locker, barrier stays": SIZE["x"] * SIZE["y"] * (1.8 - 10), "frame without the upper ring's outer half and with lighter mounts": -4}
+    light = sum(first.values()) + loop + sum(save.values()); n = dict(x=.85, y=.68, z=.60); less = inner - (n["x"] * n["y"] + (n["x"] + 2 * n["y"]) * n["z"]); in_locker = light - less * 19.7 - (SIZE["x"] * SIZE["y"] - n["x"] * n["y"]) * 8.8
     top = 2.30 * .33 + 2 * .62 * .33; low = 2 * (2.30 * .33) + 2 * 2 * (.62 * .33); front = 2.30 * .33 + 2 * .33 ** 2 + 2 * (.62 * .33 + 2 * .33 ** 2); side = top * 20.2 + low * 7.5 + front * 4 + 12 + 12 + 12 + 6 + 3      # brackets; vents, detectors, fuses; loop; cables; stone shield
-    return {"box under the floor, floor barrier 38 to 65": (ours + 70 + 38, ours + 70 + 65), "locker, first sum": (ours + sum(first.values()) + loop,), "locker, light": (ours + light,), "locker, light, narrow packs": (narrow + in_locker,), "side boxes, narrow packs": (narrow + side,), "in the weight lists": (ours + 58,)}, save
+    return {"box under the floor, floor barrier 38 to 65": (ours + 70 + 38, ours + 70 + 65), "locker, first sum": (ours + sum(first.values()) + loop,), "locker, light": (ours + light,), "locker, light, narrow packs": (narrow + in_locker,), "side boxes, narrow packs": (narrow + side,), "in the weight lists": (ours + 91,)}, save
 
 
 if __name__ == "__main__":

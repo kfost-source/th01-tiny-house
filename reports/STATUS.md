@@ -2,6 +2,16 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Places for the battery box, draft (2026-12-25)
+
+- **Result, on paper:** seven places compared. First: a gas-tight locker on the sun side at the rear, opened only from outdoors, whose outer wall blows out. About 370 kg with packs if four savings hold, 394 if not, against 362 in the weight lists.
+- **It does not fit today's plan:** dosing machine, water treatment box, root trays, garden glass, backup heater and diesel cans are in the way. It stands beside table and seat, and nobody has judged that.
+- **Needs a loop:** half size 38.4 °C in the hard case, 39.8 with rooms at 30 °C.
+- **Unproven:** blast pressure, vent, glass, frame at 8 g sideways, all weights. SAF-01 not met.
+- **Files:** `reports/gate-2/battery-places.md`, `sim/battery-box/`, `tests/test_battery_places.py`. `box.py` there holds first sums for a complete box under the floor, paused and not reviewed; parts of it fall short.
+- **Checked:** by a separate reviewer, 10 findings, worked in; the corrections not reviewed.
+- **Next:** layout redraws; the fire thread judges; then the locker in detail.
+
 ## Battery box cooling, draft (2026-12-25)
 
 - **Result, on paper, six packs:** without cooling the box behind the wheels reaches 46.5 °C in a Phoenix heat wave and cannot charge all week. **A small liquid loop to the rooms, with tubes under the packs' metal floor, and lower tray ribs** hold it at 37 °C, 39 in the hard case, with 45 mm of foam on the sides and 30 below. About 13.5 kg (the earlier 9 was too low) and $600, all ASSUMED.

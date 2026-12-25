@@ -14,5 +14,10 @@ def test_locker_needs_a_loop_and_a_small_one_does():
     assert P.locker_c(28, 45.4, 18, 0) > 40 > P.locker_c(30, 45.4, 18, 1.5)
 
 
-def test_locker_weighs_about_a_hundred():
-    assert sum(P.weight_kg().values()) == pytest.approx(99, abs=2)
+def test_light_locker_keeps_its_fire_barrier_and_its_weight():
+    v, save = P.versions(); assert v["locker, light"][0] == pytest.approx(370, abs=5) and v["locker, first sum"][0] > v["locker, light"][0]
+    assert not any("barrier" in k and "stays" not in k for k in save)
+
+
+def test_inner_wall_is_weighed_as_strong_as_it_is_summed():
+    assert P.wall_n_mm2(10, sheet=1.0)[0] < 235 < P.wall_n_mm2(10, sheet=.73)[0]
