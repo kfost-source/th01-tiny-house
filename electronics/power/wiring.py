@@ -51,7 +51,7 @@ USES = {}                                                                       
 for _i, _l in enumerate(LINES):
     for _n in [c.lstrip("/") for c in contacts(_l["row"])] + _l["from"]: USES.setdefault(_n, set()).add(_i)
 PLAIN = sorted({c.lstrip("/") for l in LINES for c in contacts(l["row"])} - COILS)
-OPEN_AT_REST = ("START.", "OUTS.", "BOXB.", "BOXO.", "RESET.", "ARST.", "ASK.HB1", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD")      # not pressed, not chosen
+OPEN_AT_REST = ("START.", "OUTS.", "BOXB.", "BOXO.", "RESET.", "ARST.", "ASK.HB1", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD", "KEY.", "KEYW.")      # not pressed, not chosen
 HEALTHY = {c: not c.startswith(OPEN_AT_REST) for c in PLAIN}
 
 
@@ -103,18 +103,27 @@ class House:
                 if c not in self.frozen and self.x[c] != v: self.x[c] = v; dirty |= USES[c]
         return self.settle(dirty)
 
+    def unlock(self):
+        """As the professional does: main switch off, key, main switch on. The box is off meanwhile and allows nothing."""
+        self.settle(); self.set(MAIN=False, AD=False, AC=False); self.set(KEY=True, KEYW=True); self.set(KEYW=False); self.set(KEY=False); return self.set(MAIN=True)
+
     def start(self):
-        """As a person does: everything well, press start and both hand resets, let go, start window over."""
-        self.settle(); self.set(ARST=True); self.set(ARST=False); self.set(START=True, RESET=True, LEAKR=True); self.set(START=False, RESET=False, LEAKR=False); return self.set(TW=False, TF=False)
+        """As people do: lock cleared, everything well, press start and both hand resets, let go, start window over, the box runs and allows, fill window over."""
+        self.unlock(); self.set(ARST=True); self.set(ARST=False); self.set(START=True, RESET=True, LEAKR=True); self.set(START=False, RESET=False, LEAKR=False); self.set(TW=False); return self.set(AD=True, AC=True).set(TF=False, TB=False)
+
+    def fault(self, cut=(), weld=(), stuck=(), frozen=()):
+        """Something breaks while the house runs."""
+        self.cut, self.weld, self.stuck, self.frozen = self.cut | set(cut), self.weld | set(weld), self.stuck | set(stuck), self.frozen | set(frozen); return self.settle()
 
     def night(self, post=True): return self.set(NLday=False, NLslp=True, NLp30=post, NLbat=not post, NLnop=not post)
 
 
-AIR = {"EXCHANGER", "SPAREFAN", "BEDFAN", "DOORFAN", "HOOD", "MIXFANS", "GARDENFAN", "HOODFLAP"}      # every fan that may bring smoke or gas in; the gas fans at the units come on top
+AIR = {"EXCHANGER", "SPAREFAN", "BEDFAN", "DOORFAN", "HOOD", "MIXFANS", "GARDENFAN", "HOODFLAP", "GARDENFLAP", "EXCFAST"}      # every fan that may bring smoke or gas in; the gas fans at the units come on top
 UNITS = {"ROOMUNIT", "GARDENUNIT"}
+GASFANS = {f"GASFAN{x}" for x in ("R1", "R2", "R3", "R4", "G1", "G2", "G3")}
 UNDER = {"DOSING", "WATERPUMP", "UVLAMP"}      # stand under the room unit: off together
 LAMPS = {"STRIPSA", "STRIPSB", "BARSA", "BARSB"}
-HEAT = {"WATERHEATER", "HOB", "COOKER", "DRYER", "PREHEATER"}
+HEAT = {"WATERHEATER", "HOB", "COOKER", "PREHEATER"}
 CHARGE = {"SOLARA", "SOLARB", "SHOREA", "SHOREB", "TRUCKCHARGE"}
 WARM = {"WARMA", "WARMB"}
 STAY = {"STAYIN1", "STAYIN2"}
@@ -125,11 +134,15 @@ KEEP = HALVES | {"node:SH"}      # goes on
 CASES = {
     "Main switch off": (dict(MAIN=False), HALVES | {"node:SH"} | CHARGE | WARM | UNITS | HEAT | LAMPS | AIR, set()),
     "Red switch off": (dict(RED=False), HALVES | {"node:SH"} | CHARGE | WARM | UNITS | HEAT | LAMPS | AIR, set()),
-    "Battery gas": (dict(BG=False), AIR | UNITS | LAMPS | HEAT | {"GASFANS"} | UNDER | WARM | HALVES, SIRENS),
-    "Refrigerant": (dict(RGR=False), UNITS | LAMPS | HEAT | AIR - {"EXCHANGER", "SPAREFAN"} | {"GARDENPUMPS"} | UNDER, SIRENS | {"EXCHANGER", "GASFANS"}),
-    "Gas fan without air": (dict(GFA=False), UNITS | LAMPS | HEAT | UNDER, {"EXCHANGER"}),
-    "Smoke": (dict(SM=False), AIR | UNITS | HEAT | LAMPS | {"node:SH", "DOORMAGNET", "GASFANS"}, set()),
-    "Carbon monoxide": (dict(CO=False), AIR | UNITS | {"GASFANS"}, set()),
+    "Battery gas": (dict(BG=False), AIR | UNITS | LAMPS | HEAT | GASFANS | UNDER | WARM | HALVES, SIRENS),
+    "Refrigerant": (dict(RGR=False), UNITS | LAMPS | HEAT | AIR - {"EXCHANGER", "SPAREFAN"} | {"GARDENPUMPS"} | UNDER, SIRENS | GASFANS | {"EXCHANGER"}),
+    "One gas fan of the room unit without air": (dict(GFR__1=False), UNITS | LAMPS | HEAT | UNDER, {"EXCHANGER"}),
+    "One gas fan of the garden unit without air": (dict(GFG__3=False), UNITS | LAMPS | HEAT | UNDER, {"EXCHANGER"}),
+    "Garden at 30 °C": (dict(LT30=False), LAMPS, {"EXCHANGER"} | GASFANS),
+    "No air through the exchanger": (dict(AIRX=False), {"PREHEATER"}, GASFANS),
+    "Half A off, exchanger still": (dict(AD__A=False, AC__A=False, DROP__A=False, AIRX=False), {"PREHEATER"}, set()),
+    "Smoke": (dict(SM=False), AIR | UNITS | HEAT | LAMPS | {"node:SH", "DOORMAGNET"} | GASFANS, set()),
+    "Carbon monoxide": (dict(CO=False), AIR | UNITS | GASFANS, set()),
     "On the road": (dict(PARK=False), AIR | UNITS | LAMPS | HEAT | {"XV101+XV102", "XVIN"} | UNDER, set()),
     "Frame live": (dict(FV=False), {"node:SH", "SHOREA", "SHOREB"} | SIRENS, STAY | {"EXCHANGER"}),
     "Battery case too cold": (dict(COLD1=False, COLD2=False, W6H1=False, W6H2=False, AC=False), CHARGE, KEEP),
@@ -137,7 +150,7 @@ CASES = {
     "Battery too hot": (dict(HOT1=False, HOT2=False, AC=False), CHARGE | WARM, KEEP),
     "Lamp switch at the bed": (dict(BEDL=False), LAMPS, {"EXCHANGER"}),
     "Floor wet": (dict(FLOOR=False), {"XV101+XV102", "WATERPUMP", "XVIN"}, set()),
-    "Fire outside": (dict(WHEEL=False), AIR | UNITS | HEAT | {"DOORMAGNET", "GASFANS"}, SIRENS),
+    "Fire outside": (dict(WHEEL=False), AIR | UNITS | HEAT | GASFANS | {"DOORMAGNET"}, SIRENS),
 }
 
 
@@ -151,18 +164,18 @@ def case(name, house=None, **faults):
     event, off, on = CASES[name]; h = house.copy() if house else House(**faults).start(); return lost(h.set(**event), off, on)
 
 
-BASES = {"both climate units on": {}, "cooking, both climate units off": {"ASK__HB1": True, "NOHB": False}, "asleep on a post": {"NLday": False, "NLslp": True, "NLnop": False}}      # what the household is doing
+BASES = {"both climate units on": {}, "cooking, both climate units off": {"ASK__HB1": True, "NOHB": False}, "drying in frost": {"ASK__CK1": False, "ASK__WH": False, "OUT3": False}, "asleep on a post": {"NLday": False, "NLslp": True, "NLnop": False}}      # what the household is doing
 def sensors():
-    """Families of contacts that hang on one device. Smoke, CO, battery gas, wheels and frame watch have two devices: odd and even contacts."""
+    """Families of contacts that hang on one device. Smoke, CO, battery gas, wheels, frame watch, water and heat at the batteries, heat in the bay and the garden's heat switch have two devices: odd and even contacts. Every gas fan has its own air switch."""
     out = {}
     for c in PLAIN:
-        f = c.split(".")[0]; out.setdefault(f + (" " + "21"[int(c[-1]) % 2] if f in ("SM", "CO", "BG", "WHEEL", "FV", "GFA") else ""), set()).add(c)
+        f = {"H45": "battery probe", "H53": "battery probe"}.get(c.split(".")[0], c.split(".")[0]); own = " " + "21"[int(c[-1]) % 2] if f in ("SM", "CO", "BG", "WHEEL", "FV", "LT30", "WET", "HOT75", "battery probe") else " " + c[-2] if f in ("GFR", "GFG") else ""; out.setdefault(f + own, set()).add(c)
     return out
 
 
 def one_fault(f):
-    """What one fault leaves running in each case. Only that counts, and a call on which no sounder works. A siren that the fault itself had set off before the event is not counted. Second: does it stop all fresh air by itself?"""
-    h = House(**f).start(); out = {}
+    """What one fault that arises while the house runs leaves running in each case. Only that counts, and a call on which no sounder works. A siren that the fault itself had set off before the event is not counted. Second: does it stop all fresh air by itself?"""
+    h = running().fault(**f); out = {}
     for state in BASES.values():
         g = h.copy().set(**state)
         for n in CASES:
@@ -171,10 +184,18 @@ def one_fault(f):
     return out, not h.run & {"EXCHANGER", "SPAREFAN"}
 
 
+@functools.cache
+def _running(): return House().start()
+def running(): return _running().copy()
+
+
+def single_faults():
+    return [("cut", l["key"], dict(cut=[l["key"]])) for l in LINES] + [("weld", (l["key"], c), dict(weld=[(l["key"], c)])) for l in LINES for c in contacts(l["row"])] + [("stuck", r, dict(stuck=[r])) for r in sorted(COILS)] + [("frozen", n, dict(frozen=c)) for n, c in sensors().items()]
+
+
 def try_all():
     """Each case with one contact welded, one relay stuck, one wire broken, one whole sensor frozen on "well"."""
-    F = [("cut", l["key"], dict(cut=[l["key"]])) for l in LINES] + [("weld", (l["key"], c), dict(weld=[(l["key"], c)])) for l in LINES for c in contacts(l["row"])] + [("stuck", r, dict(stuck=[r])) for r in sorted(COILS)] + [("frozen", n, dict(frozen=c)) for n, c in sensors().items()]
-    out = {n: dict(plain=case(n), cut={}, weld={}, stuck={}, frozen={}) for n in CASES}; NO_AIR.clear()
+    F = single_faults(); out = {n: dict(plain=case(n), cut={}, weld={}, stuck={}, frozen={}) for n in CASES}; NO_AIR.clear()
     with ProcessPoolExecutor() as pool:
         for (kind, name, _), (got, still) in zip(F, pool.map(one_fault, [f for *_, f in F], chunksize=8)):
             if still: NO_AIR.append(f"{kind} {name}")
@@ -183,6 +204,66 @@ def try_all():
 
 
 NO_AIR = []
+# ---------------------------------------------------------------- the start lock
+LOCKS = {      # what must lock the START button until the professional's key
+    "Battery gas": dict(BG=False), "Battery at 45 °C": dict(H45=False), "Battery at 53 °C": dict(H53=False), "Power bay at 75 °C": dict(HOT75=False), "Water at the batteries": dict(WET=False),
+    "Fire outside": dict(WHEEL=False), "Both halves drop out, nobody switched": dict(AD=False, AC=False, DROP=False)}
+
+
+def runs(h): return bool({"V24A", "V24B"} & h.nodes)
+
+
+def press(h, button="START", filling=(), box=True, trips=False):
+    """One whole start by a person: START, filling, FULL, BOX. filling: a danger that comes and goes while it fills. box: it says yes. trips: it drops out right after. True: a half came on at some moment; with a danger or a trip only what comes after that counts."""
+    on = lambda: bool({"BUSA", "BUSB"} & h.nodes); key = "BOXO" if button == "OUTS" else "BOXB"; no = dict(AD=False, AC=False, DROP=False); h.asked = False
+    def hold_box(): h.set(**{key: True}); h.asked = h.asked or bool({"BOXKEYA", "BOXKEYB"} & h.run); h.set(**dict.fromkeys(no, True)) if box else None; came = on(); h.set(**{key: False}); return came
+    h.set(**no, VEQ=False, TW=True, TF=True, TB=True); h.set(**{button: True}); came = on(); h.set(**{button: False}); h.set(TW=False); came |= on()
+    if filling: h.set(**filling).set(**dict.fromkeys(filling, True)); came = on()
+    h.set(VEQ=True, DROP=True); came |= hold_box()
+    if trips: h.set(**no); came = on(); h.set(DROP=True); came |= hold_box()
+    h.set(TB=False); came |= on(); h.set(TF=False); return came | on()
+
+
+def owner_tries(h):
+    """Everything an owner can reach: both switches, START and BOX inside and outside, all resets, a jammed button, the truck plug, and waiting for a power loss. Names the try that brought a half back."""
+    def flick(s): h.set(**{s: False}); h.set(AD=False, AC=False, DROP=False); h.set(**{s: True})
+    def resets(): h.set(ARST=True, RESET=True, LEAKR=True); h.set(ARST=False, RESET=False, LEAKR=False)
+    if not {"BUSA", "BUSB"} & h.nodes and press(h): return "START"
+    for s in ("MAIN", "RED"):
+        flick(s); resets()
+        if press(h): return f"{s} off and on, START"
+    h.set(START=True, BOXB=True, TW=True, TB=True, TF=True, VEQ=True); flick("RED"); h.set(DROP=True, AD=True, AC=True)
+    if {"BUSA", "BUSB"} & h.nodes: return "START and BOX jammed"
+    h.set(START=False, BOXB=False, PARK=False); flick("RED")
+    if press(h, "OUTS"): return "START outside"
+    h.set(PARK=True); live, h.live = h.live, set(); h.settle(); h.live = live; h.settle(); flick("MAIN"); resets()
+    return "after a power loss" if press(h) else None
+
+
+def switched_off(f): return running().fault(**f).set(MAIN=False).set(AD=False, AC=False, DROP=False).set(MAIN=True)
+
+
+def lock_fault(f):
+    """Each danger while the house runs, and again in the middle of a start; a trip right after the start; a box that refuses."""
+    out = {}
+    for n, e in LOCKS.items():
+        trip = "AD" in e; h = running().fault(**f).set(**e); out[n] = owner_tries(h if trip else h.set(**dict.fromkeys(e, True)))
+        if trip: continue
+        h = switched_off(f); out[n + ", during the filling"] = "the start goes on" if press(h, filling=e) else owner_tries(h)
+    h = switched_off(f); out["Half trips right after its start"] = "BOX again" if press(h, trips=True) else owner_tries(h) if h.asked else None
+    h = switched_off(f); press(h, box=False); out["Box refuses to run"] = owner_tries(h) if h.asked else None; return out      # asked: a fault that keeps START, the fill window or BOX dead leaves the box at rest, and nothing has gone wrong yet
+
+
+def try_lock():
+    """The danger comes, goes away again, and the owner tries everything: with all parts well, then with each single fault."""
+    F = single_faults(); out = {n: dict(plain=x, cut={}, weld={}, stuck={}, frozen={}) for n, x in lock_fault({}).items()}
+    with ProcessPoolExecutor() as pool:
+        for (kind, name, _), got in zip(F, pool.map(lock_fault, [f for *_, f in F], chunksize=8)):
+            for n, way in got.items():
+                if way: out[n][kind][name] = [way]
+    return out
+
+
 # ---------------------------------------------------------------- drawing
 STEP, H, X0 = 118, 92, 150
 COL = {"L48": "#b3261e", "BUS": "#b3261e", "STOP": "#b3261e", "SUN": "#b3261e", "ALM": "#6a3d9a", "GR": "#6a3d9a", "MAGB": "#6a3d9a", "POST": "#1f4e9c", "SH": "#1f4e9c", "DIR": "#1f4e9c", "INV": "#1f4e9c", "V12": "#8a5a00", "V24": "#00695c", "PSS": "#00695c", "PSD": "#00695c", "SL": "#00695c"}
@@ -283,6 +364,8 @@ def page():
     f = lambda d: "; ".join(f"{(k if isinstance(k, str) else k[1] + ' in line ' + k[0])}: {', '.join(x.replace('node:', 'supply ') for x in v)}" for k, v in d.items()) or "nothing"
     for n, r in R.items(): o.append(f"| **{n}** | {', '.join(r['plain']) or 'as planned'} | {f(r['cut'])} | {f(r['weld'])} | {f(r['stuck'])} | {f(r['frozen'])} |")
     air = "; ".join(x.replace("cut ", "line ") for x in NO_AIR); o += ["", "**Single faults that stop all fresh air by themselves** (danger comes first, so a broken wire in the alarm chain stops the fans; 'fresh air stopped' must then wake people): " + (air or "none") + "."]
+    L = try_lock(); o += ["", "## The lock after heat or gas", "", "The danger comes, goes away again, and the owner then tries everything within reach: both switches off and on, START and BOX inside and outside, jammed buttons, every reset, a power loss of the whole house. **\"nothing\" means: no fault of this kind lets a battery half come back without the professional's key.**", "", "| What happened | All parts well | One wire broken | One contact stuck closed | One relay stuck in | One whole sensor or switch says \"well\" for ever |", "| --- | --- | --- | --- | --- | --- |"]
+    for n, r in L.items(): o.append(f"| **{n}** | {r['plain'] or 'stays locked'} | {f(r['cut'])} | {f(r['weld'])} | {f(r['stuck'])} | {f(r['frozen'])} |")
     if "parts" in C:
         t = tally(); ms = list(modes()); o += ["", "## Relays and contactors", "", "| Part | Number | kg | " + " | ".join(f"W held, {m}" for m in ms) + " |", "| --- | --- | --- |" + " --- |" * len(ms)] + [f"| {C['parts'][k]['name']} | {v['n']} | {v['kg']:.1f} | " + " | ".join(f"{v['w'][m]:.1f}" for m in ms) + " |" for k, v in t.items()] + [f"| **Together** | {sum(v['n'] for v in t.values())} | {sum(v['kg'] for v in t.values()):.1f} | " + " | ".join(f"{sum(v['w'][m] for v in t.values()):.0f}" for m in ms) + " |"]
     return "\n".join(o) + "\n"

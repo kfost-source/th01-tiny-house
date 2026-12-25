@@ -41,8 +41,8 @@ def strings():
 def peaks():
     L = {l["n"]: l for l in C["loads"]}; out = {}
     for n, t in C["together"].items():
-        run = sum(L[x]["run"] for x in t["with"]); start = max(run - L[x]["run"] + L[x]["peak"] for x in t["with"])
-        out[n] = dict(run_w=run, start_w=start, share_of_hot_rating=run / INV["w40"], ok=run <= INV["w40"] and start <= INV["w_peak"])
+        run = sum(L[x]["run"] for x in t["with"]) + t.get("bars", 0); limit = INV["w25" if t.get("cold") else "w40"]; start = max(run - L[x]["run"] + L[x]["peak"] for x in t["with"])
+        out[n] = dict(run_w=run, start_w=start, share_of_hot_rating=run / INV["w40"], ok=run <= limit and start <= INV["w_peak"])
     return out
 
 
@@ -73,7 +73,7 @@ def circuits(packs):
     lo = B["v_low"]; ess = [l for l in C["loads"] if l["n"].startswith("Essential")]
     dc = dc_half()
     inv = INV["w25"] / INV["eff"] / lo; A = dict(pack=B["amps_max"], half=inv + dc, inv=inv, roof3=26, m35=35, pv1=PV["isc"] * 1.25, pv2=2 * PV["isc"] * 1.25, lamp=max(C["lamp_share"].values()) * 760 / lo, dcdc=C["dcdc"]["w"] / C["dcdc"]["eff"] / lo,
-        ess=sum(l["peak"] for l in ess if l["bus"] == "24 V") / 24.2 / 2, dose=237 / 24.2, fridge=120 / 24.2, frost=95 / lo, truck=C["truck"]["w"] / C["truck"]["eff"] / C["truck"]["v"], shore=24, out=INV["w25"] / 120, split=15.4, hob=15, small=750 / 120, sock=12)
+        ess=sum(l["peak"] for l in ess if l["bus"] == "24 V") / 24.2 / 2, dose=237 / 24.2, fridge=120 / 24.2, frost=95 / lo, truck=C["truck"]["w"] / C["truck"]["eff"] / C["truck"]["v"], shore=24, out=INV["w25"] / 120, split=15.4, hob=15, small=1000 / 120, sock=12)
     rows = []
     for c in C["circuits"]:
         a, (mm2, r, a75, a90) = A[c["a"]], AWG[c["awg"]]; big = c["dev"].lower().startswith("class t"); amp = a90 if big else a75
@@ -248,7 +248,7 @@ if __name__ == "__main__":
     T.append("## Solar strings\n"); head("String", "Controller", "W", "Coldest open voltage, with 5% tolerance", "Limit V", "Hot working V", "Short-circuit A", "Limit A", "Result")
     for n, r in R["strings"].items(): row(n, r["controller"], r["watts"], f"{r['v_cold']:.0f} / {r['v_cold_max']:.0f}", r["v_limit"], f"{r['v_hot']:.0f}", f"{r['isc']:.1f}", r["isc_limit"], "pass" if r["ok"] else "FAIL")
     T.append("\n## Loads together\n"); head("Case", "Running W", "Worst start W", "Share of the 2,200 W hot rating", "Result")
-    for n, r in R["peaks"].items(): row(n, r["run_w"], r["start_w"], f"{100 * r['share_of_hot_rating']:.0f}%", "pass" if r["ok"] else "over")
+    for n, r in R["peaks"].items(): row(n, r["run_w"], r["start_w"], f"{100 * r['share_of_hot_rating']:.0f}%", ("pass, cold rating" if C["together"][n].get("cold") else "pass") if r["ok"] else "over")
     T.append("\n## Wires\n"); head("No.", "Circuit", "V", "Design A", "Wire", "Wire carries A", "Fuse or breaker A", "Length one way m", "Drop %", "Protection", "Result")
     for r in R["circuits"]: row(r["id"], r["n"], r["v"], f"{r['amps']:.1f}", r["wire"], r["ampacity"], r["fuse"], r["m"], f"{r['drop_pct']:.1f}", r["dev"], "pass" if r["ok"] else "FAIL")
     T.append("\n## Battery short circuit, kA\n"); head("One pack's resistance", "At one pack, from its half", "At one half's bus", "If the halves were joined", "A from each pack: bus short", "converter short", "far end of a lamp cable")

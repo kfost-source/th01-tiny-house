@@ -2,13 +2,24 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## House wiring plans, third round: start lock, fan switches, roof edge (2026-12-25, evening)
+
+- **On paper only, branch `gate3/wiring-plans`, on main 87362d45.** After heat, battery gas, water or fire at the batteries, a drop-out nobody switched, or a box that refuses, START and BOX of the half stay dead until a professional turns a key inside the closed bay (SAF-45). A power loss, a dead sensor or a broken wire locks too. Tried by `wiring.py`: 15 cases with every single fault, none lets an owner start.
+- **Price:** a false alarm of a battery sensor or one loose wire needs a professional; winter storage needs the service plugs pulled, or both batteries are empty in about three weeks and lock. Smoke alone leaves the lock open on purpose.
+- **Settled:** lamp FULL in the START button, LOCKED beside it, READY only in the cab. Shore plug before the start, then half A, half B, meter after each. The person at the red switch stands beside the corner; under the raised part is forbidden.
+- **Climate's points are in:** an air switch at each of the seven gas fans, two groups on two supplies, garden lamps off at 30 °C, garden flap with the exchanger's fast step. The dryer is out of the electrical load list; frost heater on half B, only with air flowing. SAF-25 stays UNMET.
+- **Roof leads at the edge:** four ways compared; a rounded glass-fibre saddle, bend 45 mm, with a fine-stranded lead for 120 °C (`roof_edge.py`, `roof-edge.svg`). Shell and roof have to check strength, warmth and the wire ends beside it.
+- **Numbers now:** relays 56 W (49), power equipment 159.6 kg (157.9), aged battery without sun and heating 58 h (61), bedtime mark stays 90%. These win over the sections below.
+- **Checked:** a sixth separate reader, 12 findings, among them three ways past the first lock; mended and tried again. The corrections still need a second reading.
+- **Open:** maker's answers on the box's contacts (if "allowed" rests closed, every start would lock), second probes, tapes and heat switches for the parts list, `interfaces/loads.yaml` and parts list still carry the dryer, yearly runs with 56 W and the new drying, copy to the owner's computer. **For the control program:** list in the report. **Next:** second reading, then paused.
+
 ## Shared numbers, revision 17, and the house weighed again (2026-12-25, night)
 
 - **On paper the house is still over its limit: 5,729 kg in the middle, 59 over 5,670.** 9 of 10 draws lie between 5,454 and 6,010; really under with 36% odds, through the departure check with 16%. Empty, without water and belongings, about 5,552 (5,277 to 5,833). 18 kg lighter than before: dryer 24 out, garden duct and flap 3, trays 1 and battery guard 2 in. CALCULATED from mostly ASSUMED weights.
 - **Hitch 21.4%:** 1,212 kg at 5,670 kg, 1,225 at the middle weight, exactly the most the scale may show. Range 1,070 to 1,225, house level.
 - **Entered in `params/th01.yaml`:** no separate dryer (DEC-061), garden beds 4.11 m² (`beds_plan5`; the older `zones` stay until the moisture and twin studies are run again), food 343 / 205 / 32 g a day, climate machines 27 W on standby, relays 49 W, battery 530 kg, 0.030 m² of slots in its guard. **The guard's 22 runs are still to come,** so its numbers are provisional.
 - **Rules:** window ladders are forbidden in wind above 10 m/s except as a way out from fire, smoke, gas, strange smell or carbon monoxide (SAF-40); an air contact for each gas fan, no flame within 2 m of a climate unit, slow fan step forbidden until the gas test (SAF-25).
-- **Safety mismatch settled:** the wiring plans' flash table allowed a battery restart after heat or gas once the cause was gone. It now forbids it, as the owner's page 18 does, and SAF-45 says so too. The wires alone still allow it; a lock is still to be designed (electrical).
+- **Safety mismatch settled:** the wiring plans' flash table allowed a battery restart after heat or gas once the cause was gone. It now forbids it, as the owner's page 18 does, and SAF-45 says so too. The lock in the wires is drawn since (section above).
 - **Fails today:** SYS-001, SYS-003 (61 h aged without heating, 72 asked), SYS-010 (31 to 33 dBA on damp nights, 30 allowed), SAF-25 (58% of the burnable limit in the stream, 25 allowed; 141 at the drinking pump with every fan dead, where the tray makes it worse than the 115 without; the garden's gas fans give 106 L/s, 110 asked), SYS-004 in Minneapolis (92.5%, 95 asked).
 - **Checked:** one separate reader rebuilt the weight and hitch with own draws and got the same; gaps found in the gas figures, the gas fans' parts and the battery restart are worked in, second reading still due.
 - **Open:** electrical draws an air switch for each gas fan (the sheets have two a unit); energy, moisture and towing studies still run on older numbers; `interfaces/loads.yaml`, parts list and cost still carry the dryer; watts of the garden fan at 60 L/s; duct and flap still to be drawn; rear dirty tank 63 L.
@@ -187,7 +198,7 @@
 - **On paper only, branch `gate3/wiring-plans`, built on PR 106.** Main switch on the bath wall, power bay with two screwed panels, START and BOX buttons for each half inside and outside.
 - **A tripped battery box is set back from outside the bay:** START, about 5 minutes of filling, then BOX. Only if the fault code is known and harmless; the alarm board that keeps the code is still to be made.
 - **A mistake of the first round is mended:** no start would have held with the real box. **Climate's rule is in:** gas fans run on at refrigerant; smoke, battery gas, unknown gas and carbon monoxide stop all fans and both units; drinking pump, its lamp and the dosing machine go off together at 3%.
-- **Numbers now:** relays 49 W (41 before), power equipment 157.9 kg (155.6), aged battery without sun and heating 61 h (63), bedtime mark stays 90%. These win over the section below.
+- **Numbers now:** relays 49 W (41 before), power equipment 157.9 kg (155.6), aged battery without sun and heating 61 h (63), bedtime mark stays 90%. Newer ones: third round, at the top.
 - **Checked:** `wiring.py` tries every single broken wire, stuck contact and stuck relay; a fifth separate reader, 12 findings, worked in or open; corrections still need a second reading.
 - **Open:** maker's answers on the box, roof leads at the roof's edge (bend too wide for the pocket), relays for real direct current, lid on breaker panel and reset box (0.18 m from the door hole), handbook routine 2, CAD, copy to the owner's computer. Paused.
 

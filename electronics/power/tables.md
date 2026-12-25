@@ -14,12 +14,14 @@
 
 | Case | Running W | Worst start W | Share of the 2,200 W hot rating | Result |
 | --- | --- | --- | --- | --- |
-| A room unit hard, heater held off | 1430 | 2030 | 65% | pass |
-| A if that relay fails | 2180 | 2780 | 99% | pass |
-| B no cooking | 1580 | 4600 | 72% | pass |
-| B cooking | 1900 | 2800 | 86% | pass |
-| B if the pause fails | 3380 | 6400 | 154% | over |
-| One inverter lost, cooling and drying | 2080 | 5100 | 95% | pass |
+| A room unit hard, heater held off | 1700 | 2300 | 77% | pass |
+| A if that relay fails | 2390 | 2990 | 109% | over |
+| B no cooking | 1210 | 2110 | 55% | pass |
+| B in frost on a 30 A post | 2210 | 3110 | 100% | pass, cold rating |
+| B cooker socket | 1910 | 2810 | 87% | pass |
+| B cooking | 2110 | 3010 | 96% | pass |
+| B if the pause fails | 3010 | 3910 | 137% | over |
+| One inverter lost, cooling and drying | 1800 | 2700 | 82% | pass |
 
 ## Wires
 
@@ -45,7 +47,7 @@
 | W18 | Inverter to its panel (2 off) | 120 | 20.0 | 10 AWG | 30 | 30 | 1.5 | 0.2 | breaker, then own/other switch that also switches the neutral | pass |
 | W19 | Room mini-split; garden mini-split | 120 | 15.4 | 12 AWG | 20 | 20 | 5 | 0.8 | ground-fault breaker, switch at the machine | pass |
 | W20 | Hob | 120 | 15.0 | 12 AWG | 20 | 20 | 2 | 0.3 | ground-fault breaker | pass |
-| W21 | Water heater; dehumidifier | 120 | 6.2 | 14 AWG | 15 | 15 | 4 | 0.4 | ground-fault breaker | pass |
+| W21 | Water heater; exchanger's frost heater | 120 | 8.3 | 14 AWG | 15 | 15 | 4 | 0.6 | ground-fault breaker | pass |
 | W22 | Sockets, rooms and kitchen | 120 | 12.0 | 12 AWG | 20 | 20 | 7 | 0.9 | ground-fault and arc-fault breaker | pass |
 
 ## Battery short circuit, kA
@@ -69,7 +71,7 @@
 - hours_a_12_to_5pct: 18.5
 - hours_b_12_to_5pct: 12.8
 - hours_b_with_95w_frost: 5.7
-- power electronics and wiring: 157.9 kg against 116 kg budgeted; this size adds 0 kg of battery and panels
+- power electronics and wiring: 159.6 kg against 116 kg budgeted; this size adds 0 kg of battery and panels
 
 ## Settings and shared limits
 
@@ -105,7 +107,7 @@
 | Four solar controllers (S) | 0 | 6.8 |
 | Truck charger (S) | 5 | 1.8 |
 | Fuses, breakers, buses, solar shutdown | 14 | 15.0 |
-| Relays and contactors of sheets E1 to E9 | 0 | 22.8 |
+| Relays and contactors of sheets E1 to E9 | 0 | 24.4 |
 | Four charge meters with shunts, earth-fault switch | 0 | 2.4 |
 | Two house panels and own/other switches | 5 | 6.0 |
 | Bus and truck cables, from the schedule | 6 | 8.2 |
