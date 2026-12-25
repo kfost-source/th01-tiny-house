@@ -38,5 +38,7 @@
 | E10 | Does the red switch leave anything alive that a fire fighter could touch? What must the sign outside say? | |
 | E11 | May the dosing machine and water pipes stay where they are drawn? | |
 | E12 | Which measurements do you want before first power, and which each year? | |
+| E13 | What stops the voltage peak when the packs switch off, and is a relay fast enough? | |
+| E14 | Which surge and lightning protection does it need, on the solar, shore and data side? Do people stay inside in a thunderstorm? | |
 
 **Counts as a change:** any battery, inverter, controller, fuse or wire size, place of the battery, number of panels.

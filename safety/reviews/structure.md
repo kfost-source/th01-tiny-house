@@ -36,5 +36,7 @@
 | S8 | Do legs and ground carry the house with full tanks, four guests, and one leg gone? | |
 | S9 | Does the roof carry snow of 1.9 kPa and one person, and the anchor point 22 kN? | |
 | S10 | What must be looked at each year, and what sign means: do not tow, do not enter? | |
+| S11 | Do roof and skylight take 25 mm hail, and the big windows stones and twist on the road? | |
+| S12 | Can one person free every strap in two minutes without it whipping, and is that release still strong enough? | |
 
 **Counts as a change:** opening, core, skin, glue, bolt, frame section, weight over the label, a new place for anything above 50 kg.

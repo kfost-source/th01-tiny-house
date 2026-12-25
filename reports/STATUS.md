@@ -5,12 +5,12 @@
 ## Real tests, expert reviews and clean rebuild (2026-12-25)
 
 - **Virtual tests:** none of the 25 has passed in full: 6 miss their limit, 12 are run in part, 1 has no file yet, 6 are not started. Each has a next step and an owner role. Most must be repeated once the trailer is chosen.
-- **Real tests:** 27 planned in six stages, about 27,000 to 77,000 dollars, mostly ASSUMED. Ten need no trailer choice. The grow trial should be bought first. Nothing is started, bought or booked.
+- **Real tests:** 31 planned in six stages, about 29,000 to 88,000 dollars, mostly ASSUMED. Ten can start before the trailer is chosen. The grow trial should be bought first. Nothing is started, bought or booked.
 - **Reviews:** six question sheets (fire, trailer, structure, electrical, gas and refrigerant, water), about 7,500 to 24,000 dollars, ASSUMED. None is ready to send; nobody was contacted.
 - **Ten largest risks** ranked again. New at the top: protections that fail together or die unseen, and heat or cold with the machines dead.
-- **Clean rebuild (VT-25):** the README's package list was too short. Now `requirements.txt` and stored weather; 22 of 22 steps pass on GitHub's clean Linux machine. Not tried on a clean Windows computer or by an outsider, so SYS-018 is not met.
+- **Clean rebuild (VT-25):** the README's package list was too short. Now `requirements.txt` and stored weather; 22 of 22 steps and 240 other tests pass on GitHub's clean Linux machine. Not tried on a clean Windows computer or by an outsider, so SYS-018 is not met.
 - **Concept 0.1:** not ready. First the owner's yes to the license table, the trailer choice, and merging the finished branches.
-- **Checked:** @@REVIEW@@
+- **Checked:** by a separate reviewer, 19 findings. The worst were about the order and the stop rules of the real tests: house without anchors, sleeping before the escape trial, gas tests with people near. All were acted on; the corrections were not reviewed again. Web prices were not checked by the reviewer.
 - **Next:** the missing virtual tests go to their threads; a yes for the first real tests; rank the risks again at the next gate.
 - **Files:** `reports/gate-4/`, `safety/reviews/`, `safety/risk-register.md`, `tests/physical/`, `data/weather/`, `requirements.txt`, `.github/workflows/clean-rebuild.yml`.
 

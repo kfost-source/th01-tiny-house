@@ -5,7 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 STAGES = {"A": "A. Bench and mock-up, before anything big is ordered", "B": "B. Bare trailer, before the house goes on it",
           "C": "C. Closed shell, before the interior goes in", "D": "D. Finished house, standing still, nobody sleeps in it",
-          "E": "E. On the road and on its ground", "F": "F. Living in it, watched"}
+          "E": "E. On the scale, the track and the road", "F": "F. Living in it, watched"}
 
 
 def build():

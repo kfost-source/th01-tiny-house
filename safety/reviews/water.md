@@ -1,6 +1,6 @@
 # Question sheet: water
 
-**For:** a licensed plumber (W1 to W6) and a water hygiene specialist (W6 to W11). **Rules:** SAF-11 to 13, 18, 33 to 35, LEG-04, SYS-009.
+**For:** a licensed plumber (W1 to W6, W12, W14) and a water hygiene specialist (W6 to W11, W13). **Rules:** SAF-11 to 13, 18, 33 to 35, LEG-04, SYS-009.
 
 **Status: Concept. Not ready to send.** No plumbing code was read.
 
@@ -39,5 +39,7 @@
 | W10 | May water from the air dryers go on food plants after filter and ultraviolet light? | |
 | W11 | Which samples, where, how often, in the first year and after? | |
 | W12 | Where may this house empty its waste, and what paper does that need? | |
+| W13 | Is greywater reuse really locked off as delivered, and is our lock enough? | |
+| W14 | If the 200 L tank cracks, do pan and drain carry it outside before it reaches battery or power bay? | |
 
 **Counts as a change:** any new joint between two kinds of water, tank, heater, mixer, valve, pipe material, disinfection.

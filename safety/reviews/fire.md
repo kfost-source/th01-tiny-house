@@ -17,7 +17,7 @@
 
 ## What we already know is wrong or thin
 
-- **Most fires leave sleepers 30 to 55 seconds after the alarm. They need 45 to 65. Our rule asks for at least 180.** Measures adopted since give perhaps 95 to 140.
+- **Most fires leave sleepers 30 to 55 seconds after the alarm. They need 45 to 65. Our rule asks for at least 180.** Measures adopted since are reported to give 95 to 140; no file shows it yet.
 - **A fire in the bed leaves no way out** if one metre from the flame counts as lost.
 - Hob, battery, power bay and front door stand close together: four of six fires take the door.
 - The walls are plastic foam and glass fibre. Their inside facing has not been fire tested.
@@ -34,11 +34,12 @@
 | F5 | Which way out counts for a fire in the bed itself? Must the plan change? | |
 | F6 | Must hob, battery and front door be moved apart, and how far? | |
 | F7 | Which box, barrier and vent does the battery need? Where may its gas go? | |
-| F8 | Which facing must cover the foam inside? Which test report do you want? | |
-| F9 | Where do the alarms go, which kinds, and may the fans stop on smoke while people sleep? | |
-| F10 | May the dosing machine and the diesel stand where they are drawn? | |
-| F11 | Which extinguisher, blanket, sign and card? What must fire fighters know from outside? | |
-| F12 | When may people go back in after smoke, battery gas or a false alarm? | |
-| F13 | May two people sleep in it at all in this form? | |
+| F8 | Can battery gas explode in the box, under the floor or indoors? Is 3 ppm of hydrogen fluoride for 30 minutes the right limit, and how is it shown? We calculated neither | |
+| F9 | Which facing must cover the foam inside? Which test report do you want? | |
+| F10 | Where do the alarms go, which kinds, and may the fans stop on smoke while people sleep? | |
+| F11 | May the dosing machine and the diesel stand where they are drawn? | |
+| F12 | Which extinguisher, blanket, sign and card? What must fire fighters know from outside? | |
+| F13 | When may people go back in after smoke, battery gas or a false alarm? | |
+| F14 | May two people sleep in it at all in this form? | |
 
 **Counts as a change:** plan, bed, window, door, hob, battery, fuel, inside facing, alarm, bed door or vent.

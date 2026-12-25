@@ -1,19 +1,21 @@
 # The real tests that no computer can replace
 
-2026-12-25. Brief 6.5. **Nothing here has been started, bought or booked, and nobody was contacted.** Costs are for testing only, not for the house, its parts or travel. They are rough: most are ASSUMED, and the SOURCED ones are list prices from the web, not offers.
+2026-12-25. Brief 6.5. **Nothing here has been started, bought or booked, and nobody was contacted.** Costs are for testing only, not for the house, its parts or travel. They are rough: most are ASSUMED, and the SOURCED ones are list prices from the web, not offers. A separate reviewer found the first order of these tests too dangerous; it was changed, and not reviewed again.
 
-**Result: 27 tests in six stages.** The first ten need no trailer choice and can start as soon as the owner agrees to spend money. **The first purchase to make is the grow trial (PT-01):** it takes 16 weeks, longer than any other bench test, and every food number rests on it.
+**Result: 31 tests in six stages.** The ten bench tests can start before the trailer is chosen, as soon as the owner agrees to spend money; PT-06 has to be repeated on the chosen plan. **The first purchase to make is the grow trial (PT-01):** it takes 16 weeks, longer than any other bench test, and every food number rests on it.
+
+**The table is short. Where a rule in `requirements/` says more, the rule counts in full.**
 
 <!-- table -->
 | Stage | Tests | Days of work | Longest single test | Cost, US dollars |
 | --- | --- | --- | --- | --- |
-| A. Bench and mock-up, before anything big is ordered | 10 | 70 | 16 weeks | 7,650 to 18,900 |
-| B. Bare trailer, before the house goes on it | 3 | 9 | 2 weeks | 7,800 to 24,000 |
-| C. Closed shell, before the interior goes in | 3 | 5 | 1 week | 850 to 2,800 |
-| D. Finished house, standing still, nobody sleeps in it | 6 | 64 | 5 weeks | 2,700 to 7,700 |
-| E. On the road and on its ground | 4 | 11 | 3 weeks | 7,550 to 22,500 |
+| A. Bench and mock-up, before anything big is ordered | 10 | 70 | 16 weeks | 8,550 to 21,600 |
+| B. Bare trailer, before the house goes on it | 3 | 9 | 2 weeks | 8,100 to 25,000 |
+| C. Closed shell, before the interior goes in | 5 | 8 | 1 week | 1,750 to 6,300 |
+| D. Finished house, standing still, nobody sleeps in it | 9 | 72 | 5 weeks | 3,350 to 10,800 |
+| E. On the scale, the track and the road | 3 | 7 | 2 weeks | 7,050 to 22,400 |
 | F. Living in it, watched | 1 | 40 | 52 weeks | 300 to 1,500 |
-| **All** | **27** | **199** | | **26,850 to 77,400** |
+| **All** | **31** | **206** | | **29,100 to 87,600** |
 
 ### A. Bench and mock-up, before anything big is ordered
 
@@ -21,69 +23,85 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | **PT-01** Grow trial: shoots, leaves, fruiting crops, potatoes, mushrooms | SYS-013, SYS-014, SAF-19, SAF-20 | Grams, water given off and care minutes per crop, each with its spread. Mushroom box 5 Pa under the room; spores in room air no higher than outdoors | 1 m² of the real lamps, trays, recipes, scale, humidity logger, power meter | Owner | 20 days, 16 weeks | 400 to 900. ASSUMED in tests/grow-trial/plan.md |
 | **PT-02** Wall coupons: skin pulled off the core, and glue in shear, cold, room and hot | VT-02, SAF-06, SAF-29 | 2.0 or more on the glue at every temperature, on the lowest coupon | About 40 cut coupons, a testing laboratory | Composite test laboratory | 3 days, 6 weeks | 3,800 to 7,600. SOURCED prices, one or two materials (note 1) |
-| **PT-03** Joints: insert pull, corner angle, glue strip on the rail, two-window corner; new and after wet heat and frost | SAF-37, SAF-06, SAF-08 | 1.5 on metal, 2.0 on glue. Bolts alone hold the body | Test frame, 20 kN jack, load cell, 30 small samples | Workshop and structural engineer | 10 days, 8 weeks | 800 to 2,500. ASSUMED |
+| **PT-03** Joints: insert pull, corner angle, glue strip on the rail, two-window corner; new and after wet heat and frost | SAF-37, SAF-06, SAF-08 | 1.5 on metal, 2.0 on glue. Bolts alone hold the body | Test frame, 20 kN jack, load cell, 30 small samples, screen between jack and people | Workshop and structural engineer | 10 days, 8 weeks | 800 to 2,500. ASSUMED |
 | **PT-04** Cold box: one real corner, one window edge, one wall behind a cabinet | SYS-005, VT-09 | No surface that faces the room under 11.6 °C at -10 °C outside | Chest freezer or cold room, 12 thermometers, infrared camera | Owner or workshop | 5 days, 2 weeks | 300 to 900. ASSUMED |
 | **PT-05** How much damp the wall lining, wood and cloth take up and give back | SYS-004, VT-08 | At least the storage the climate model assumes. A third of it fails four of five cities | Two closed boxes, salt solutions, 1 g scale | Owner | 8 days, 5 weeks | 100 to 300. ASSUMED |
-| **PT-06** Full-size bed, stairs, window and bath in plywood: get out in the dark, wake to the alarm, use the bath | SYS-011, SAF-36, SAF-40, SAF-44 | Five adults of different size: opening in 10 s with 89 N or less, feet on the ground within 60 s, 75 dBA at the pillow, 10 of 10 alarm calls understood | Plywood, the real window and ladder, sound meter, soft mats, a second person guarding | Owner and four helpers | 6 days, 3 weeks | 700 to 2,000. ASSUMED |
-| **PT-07** Battery and inverter on a bench: frost lock, stop input, voltage peak, dead relay | SAF-02 | No charging under 3 °C with any one part dead; bus voltage stays under the lowest rating; ten of ten | One pack, one inverter, one controller, power supply, scope, fire-safe place outdoors | Licensed electrician | 4 days, 2 weeks | 600 to 1,800. ASSUMED, the house's own parts are used and not counted |
-| **PT-08** Water board: leaks, mixer, heater with its thermostat bridged, draining, frost | SYS-009, SAF-18, SAF-34, SAF-22 | Flow stopped after 60 s, ten of ten in each zone; 49 °C or less at tap; no power into an empty heater; one person drains it all in 10 minutes | The house's real valves, pump, heater and pipe on a board, fast thermometer, blast shield for the heater | Licensed plumber | 6 days, 3 weeks | 400 to 1,200. ASSUMED, the house's own parts not counted |
-| **PT-09** Dosing machine with plain water and dye: overdose, empty and swapped bottle, stuck pump | VT-17, SAF-15 | The cut-off stops every delivery and every day's total without software | The machine, measuring cylinders, dye. No acid until this has passed | Owner | 3 days, 1 week | 50 to 200. ASSUMED |
+| **PT-06** Full-size bed, stairs, window, ladder and bath in plywood, at both window heights still open, 2.29 and 1.80 m: get out in the dark, wake to the alarm. Again for the chosen plan | SYS-011, SAF-36, SAF-40, SAF-44 | Ladder holds 1.5 kN of sandbags first. Then five adults: each way open in 10 s with 89 N or less, feet down within 60 s; three trials in the dark by both adults, one with an adult helping a person played by an adult; 75 dBA at the pillow; 10 of 10 calls understood, half from sleep | Plywood, the real window and ladder, sound meter, soft mats, a second person guarding | Owner and four helpers | 6 days, 3 weeks | 700 to 2,000. ASSUMED |
+| **PT-07** Frost lock, stop input, voltage peak and dead relay, on a bench. **Cool the sensors, never the cells** | SAF-02 | No charging under 3 °C with any one part dead; bus voltage stays under the lowest rating; ten of ten | Battery simulator or a pack kept only for tests, one inverter, one controller, power supply, scope. Outdoors, away from buildings. Maker's fire report read first | Licensed electrician | 4 days, 2 weeks | 1,500 to 4,500. ASSUMED, with one pack that never goes into the house |
+| **PT-08** Water board: leaks, mixer, heater with its thermostat bridged, draining, frost | SYS-009, SAF-18, SAF-34, SAF-22 | Leak: flow stopped after 60 s, ten of ten in each zone. Tap: 49 °C or less at every setting and within 5 s of losing cold water. Heater: no power when empty; 3.5 bar or less when heating shut in; relief at 4 bar; hand-reset cut-out at 90 °C with the thermostat bridged; last valve open at 99 °C and water never over 105 °C with both bridged; each ten of ten. One person drains it all in 10 minutes | The house's real valves, pump, heater and pipe on a board, fast thermometer. Heater behind a blast shield, watched from a distance, with a remote power cut | Licensed plumber | 6 days, 3 weeks | 400 to 1,200. ASSUMED, the house's own parts not counted |
+| **PT-09** Dosing machine with plain water and dye: overdose, empty and swapped bottle, stuck pump | VT-17, SAF-15 | The cut-off stops every delivery and every day's total without software. Eye rinse beside it runs 15 minutes at 1.5 L/min, lukewarm, without power. No acid aboard until both pass | The machine, measuring cylinders, dye. No acid until this has passed | Owner | 3 days, 1 week | 50 to 200. ASSUMED |
 | **PT-10** Shower loop rig | SAF-33 | 20 showers in a row: no E. coli, no Pseudomonas, Legionella under 1 per mL | Loop pod, laboratory bottles | Water specialist and laboratory | 5 days, 4 weeks | 500 to 1,500. ASSUMED. Only if the loop is built; it stays locked off until then |
 
 ### B. Bare trailer, before the house goes on it
 
 | Test | Proves | Passes when | Needs | Who | Work, start to end | US dollars |
 | --- | --- | --- | --- | --- | --- | --- |
-| **PT-11** Frame: weld inspection, then a proof load with sandbags and gauges | SAF-06, VT-02, SAF-16 | No crack, no lasting bend, stress within 20% of the model | Sandbags or water bags, 12 strain gauges, dye or magnetic weld test | Trailer engineer and weld inspector | 4 days, 2 weeks | 1,500 to 5,000. ASSUMED |
-| **PT-12** Coupler, chains, breakaway, parking on a 10% slope | SAF-32, SAF-04, SAF-27 | Brakes hold 15 minutes on their own battery; nothing moves in 24 hours | Load cell, winch, slope, stop blocks behind the wheels | Trailer workshop | 2 days, 1 week | 300 to 1,000. ASSUMED |
-| **PT-13** Bare trailer with ballast in place of the house: brakes and swing | SAF-04, SAF-03, SAF-30, VT-05 | 20 to 0 mph within 40 ft; no wheel locks in a wet bend; swing down to 5% after three cycles at 55 mph | Closed track, ballast at the real height, outriggers, logger | Vehicle test specialist | 3 days, 2 weeks | 6,000 to 18,000. SOURCED track day and driver rates of 2022 plus ASSUMED set-up (note 2) |
+| **PT-11** Frame: weld inspection, then a proof load with sandbags and gauges | SAF-06, VT-02 | No crack, no lasting bend, stress within 20% of the model | Sandbags or water bags, 12 strain gauges, dye or magnetic weld test | Trailer engineer and weld inspector | 4 days, 2 weeks | 1,500 to 5,000. ASSUMED |
+| **PT-12** Weigh the trailer with ballast at the house's full weight. Coupler, chains, breakaway, parking on a 10% slope | SAF-32, SAF-04, SAF-27 | Weight on every axle, side and hitch under its rating. Chains hold the label weight. Brakes act at once and hold 15 minutes on their own battery. At full weight nothing moves in 24 hours | Ballast, wheel scales, load cell, winch, slope, stop blocks behind the wheels. Nobody within reach of a chain or cable under load | Trailer workshop | 2 days, 1 week | 600 to 2,000. ASSUMED |
+| **PT-13** Trailer with ballast in place of the house, on a closed track: brakes and swing, in rising steps from 20 mph | SAF-04, SAF-03, SAF-30, VT-05 | All limits of SAF-03, 04 and 30, stability control off and 10% of the cargo misplaced: 20 to 0 mph within 40 ft; full stop from 55 mph in a 0.18 g turn, dry and wet, no wheel locked, stays in lane; swing down to 5% after three cycles; no wheel lifts at 0.5 g | Brought by a carrier. Ballast at the real height, outriggers, logger. The specialist releases each step and stops at the first growing swing or lifted wheel | Vehicle test specialist | 3 days, 2 weeks | 6,000 to 18,000. SOURCED track day and driver rates of 2022 plus ASSUMED set-up (note 2) |
 
 ### C. Closed shell, before the interior goes in
 
 | Test | Proves | Passes when | Needs | Who | Work, start to end | US dollars |
 | --- | --- | --- | --- | --- | --- | --- |
+| **PT-25** **First of this stage.** Anchors: pull test in the real ground, straps, and letting them go by hand | SAF-17 | Every anchor used holds its design load; at least three more pulls to failure; certified by the engineer. One person frees every strap in 2 minutes, two actions each | Hydraulic puller, load cell, keep-out zone for the cable | Structural or soils engineer | 1 day, 1 week | 500 to 2,000. ASSUMED (method: note 6) |
 | **PT-14** Water spray on every joint, door, window, skylight and duct | SYS-009, VT-24 | No drop inside after 15 minutes at each place, before and again after PT-23 | Spray bar, pressure gauge, fan, dye | Workshop | 2 days, 1 week | 100 to 400. ASSUMED |
 | **PT-15** Air leakage and infrared pictures | SYS-005, SYS-004, SAF-14 | Leakage at or under the climate model's value; no cold spot the model did not show | Blower door, infrared camera, 15 °C or more between in and out | Energy tester | 1 day, 1 week | 350 to 900. SOURCED price of one house test (note 3) |
-| **PT-16** Roof, rails and guard: 1 kN on 300 x 300 mm, 0.9 kN on the bed guard, 22 kN on the harness anchor | SAF-29, SAF-36, SAF-26 | 2.0 on glue, sag of 1/180 or less, nothing loosens | Weights, dial gauges, load cell | Structural engineer | 2 days, 1 week | 400 to 1,500. ASSUMED |
+| **PT-16** Roof panel: snow load and hail. Bed guard, harness anchor | SAF-29, SAF-36, SAF-26 | 1.9 kPa and 1.0 kN on 300 x 300 mm, then twice that on a spare panel without failure; sag of 1/180 or less; 25 mm hail opens nothing. Guard 0.9 kN. Anchor 22 kN | Weights, dial gauges, load cell, ice balls. Nobody on or under the roof; screen for the anchor pull | Structural engineer | 2 days, 1 week | 400 to 1,500. ASSUMED |
+| **PT-28** Legs, jacks and raised part with sandbags; then one jack taken away | SAF-16 | 2.0 times the leg load; 400 kg over the hitch end does not tip it; with one jack gone it does not tip; tilt alarm at 1 degree | Sandbags or water bags, load cells, safety stands just below the frame. Nobody inside or beneath | Structural engineer | 2 days, 1 week | 400 to 1,500. ASSUMED |
 
 ### D. Finished house, standing still, nobody sleeps in it
 
 | Test | Proves | Passes when | Needs | Who | Work, start to end | US dollars |
 | --- | --- | --- | --- | --- | --- | --- |
-| **PT-17** Electrical inspection and measurement, shore power off first | SAF-09, SAF-02, SAF-01 | Bonding 0.1 ohm or less; earth-fault trip at 6 mA or less; solar wires at 30 V or less inside after 30 s | Insulation, bonding and earth-fault testers | Licensed electrician or inspector | 2 days, 1 week | 500 to 1,500. ASSUMED |
+| **PT-17** Electrical inspection and measurement, shore power off first | SAF-09, SAF-02 | All limits of SAF-09, among them: bonding 0.1 ohm or less; trip at 6 mA or less on every outlet, and the limit for earth faults on the direct-current side; 30 s after the switch 30 V or less inside and 80 V or less at the panels | Insulation, bonding and earth-fault testers | Licensed electrician or inspector | 2 days, 1 week | 500 to 1,500. ASSUMED |
 | **PT-18** Battery acceptance: capacity, balance, every cut-out, 72 hours without sun | SAF-02, SYS-003, VT-11 | Within the maker's limits, ten of ten; 72 hours to no lower than 20% | Load, logger, thermal camera, somebody present the whole time | Licensed electrician | 5 days, 1 week | 300 to 900. ASSUMED |
-| **PT-19** Diesel heater, fumes and fresh air at the bed; every fan stopped in turn | SAF-14, SAF-23 | Carbon monoxide 9 ppm or less over 8 hours; 7.5 L/s at the bed with one fan stopped. Carbon dioxide from a bottle stands in for sleepers | Low-level meters, flow hood, smoke pen, carbon dioxide bottle. Nobody sleeps inside | Heating technician | 3 days, 1 week | 400 to 1,200. ASSUMED |
-| **PT-20** Refrigerant circuits: tightness, and a leak played with a harmless tracer gas | SAF-25 | No leak found; tracer stays under the figure that stands for 25% of the burnable limit | Leak detector, tracer gas with its meter. Never the real refrigerant | Refrigeration technician | 2 days, 1 week | 400 to 1,200. ASSUMED |
+| **PT-19** Diesel heater, fumes and fresh air at the bed; every fan stopped in turn | SAF-14, SAF-23 | All limits of SAF-14 and 23, among them: carbon monoxide 9 ppm or less over 8 hours; 10 L/s at the bed, 7.5 with one fan stopped. Carbon dioxide let in from a bottle stands in for sleepers | Low-level meters, flow hood, smoke pen, carbon dioxide bottle. **Nobody inside while gas flows:** dosed and read from outside, stopped at 5,000 ppm; oxygen 19.5% or more and carbon dioxide under 1,500 ppm before anyone goes in | Heating technician | 3 days, 1 week | 400 to 1,200. ASSUMED |
+| **PT-20** Refrigerant circuits: tightness, and a leak played with a harmless tracer gas | SAF-25 | No leak found. Every fan off: tracer stays under what stands for 25% of the burnable limit and for the ASHRAE 34 limit; oxygen 19.5% or more | Leak detector, tracer gas with its meter, oxygen meter. Never the real refrigerant. Nobody inside while gas flows | Refrigeration technician | 2 days, 1 week | 400 to 1,200. ASSUMED |
 | **PT-21** Drinking water: pressure, dye for 24 hours, then laboratory | SAF-11, SAF-12, SAF-13, LEG-04 | No dye at any tap; no coliforms in 100 mL; Legionella limit of SAF-12 after 14 idle days; lead and copper under the limits | Dye, gauges, sample bottles | Licensed plumber and accredited laboratory | 18 days, 4 weeks | 800 to 2,000. SOURCED laboratory prices plus ASSUMED plumber (note 4) |
-| **PT-22** Noise at the pillow, light, alarms, dead server, pulled plugs, 30 days without internet, humidity log | SYS-004, SYS-006, SYS-007, SYS-008, SYS-010, SYS-015 | 30 dBA or less each night hour; every line worked by hand; humidity 40 to 60% in 95% of hours | Class 1 sound meter (hired), light meter, loggers | Owner and controls engineer | 34 days, 5 weeks | 300 to 900. ASSUMED |
+| **PT-22** Noise at the pillow, light, dead server, pulled plugs, 30 days without internet; humidity sensors checked | SYS-006, SYS-007, SYS-008, SYS-010, SYS-015 | 30 dBA or less each night hour; every line worked by hand; nothing asks for a login. Humidity is judged only with people living there, in PT-27 | Class 1 sound meter (hired), light meter, loggers | Owner and controls engineer | 34 days, 5 weeks | 300 to 900. ASSUMED |
+| **PT-26** Set up and pack down alone; the 20 service tasks; departure check with twenty planted errors | SYS-002, VT-19, VT-20, SAF-05 | Three runs on three days, 20 minutes or less, all safety checks kept; tasks in 10 minutes; all twenty errors caught | Stopwatch, camera, a watcher who may stop it | Owner | 4 days, 1 week | 0 to 100. ASSUMED |
+| **PT-29** 200 L let out of the tank through a 25 mm hole; bottle trays filled with water | SAF-35, SAF-15 | Pan and drain carry it outdoors, no water on the floor or at battery and power bay, alarm within 60 s; trays hold 110% of the largest bottle | Tank valve, hoses. Battery out of the box, all power off | Licensed plumber | 1 day, 1 week | 150 to 500. ASSUMED |
+| **PT-30** Escape and alarm trials in the finished house itself, with one dead protection of each kind, and with people who have never seen it | SYS-011, SAF-28, SAF-36, SAF-40, SAF-41, SAF-43, SAF-44, SAF-45 | As PT-06, on the real ways out and with screens shut; every dead protection found at its next test; 10 of 10 people choose rightly whether to go back in; everybody away to vehicle or shelter in the cold and in the heat | Rescue line, mats, blacked-out windows, a second person at each way out | Owner, four helpers, fire engineer as watcher | 3 days, 1 week | 500 to 2,500. ASSUMED |
 
-### E. On the road and on its ground
+### E. On the scale, the track and the road
 
 | Test | Proves | Passes when | Needs | Who | Work, start to end | US dollars |
 | --- | --- | --- | --- | --- | --- | --- |
-| **PT-23** Weighing: each axle, each side, hitch, empty and full | SYS-001, SAF-05, SAF-38, LEG-01 | 12,500 lb or less after adding the scale's error; hitch share as planned | Certified truck scale, wheel scales | Owner with a rated truck | 1 day, 1 week | 50 to 400. SOURCED public scale price plus ASSUMED wheel scales (note 5) |
-| **PT-24** Finished house on the track, from 20 mph upwards, then a shake-down road trip of 500 km | SAF-03, SAF-04, SAF-08, SAF-31, VT-03 | As PT-13; nothing loose, no new leak, ride at or under the figure used for the frame's life | Track, outriggers, loggers for shake and strain | Vehicle test specialist | 5 days, 3 weeks | 7,000 to 20,000. as PT-13 |
-| **PT-25** Anchors: pull test in the real ground | SAF-17 | At least three pulls; certified load by the engineer | Hydraulic puller, load cell | Structural or soils engineer | 1 day, 1 week | 500 to 2,000. ASSUMED (method: note 6) |
-| **PT-26** Set up and pack down alone; the 20 service tasks; four guests | SYS-002, VT-19, VT-20, SAF-16 | Three runs on three days, 20 minutes or less, all safety checks kept; tasks in 10 minutes | Stopwatch, camera, a watcher who may stop it | Owner | 4 days, 1 week | 0 to 100. ASSUMED |
+| **PT-23** Weighing the finished house: each axle, each side, hitch, empty and full | SYS-001, SAF-05, SAF-38, LEG-01 | 12,500 lb or less after adding the scale's error; hitch share as planned | Certified truck scale, wheel scales | Owner with a rated truck | 1 day, 1 week | 50 to 400. SOURCED public scale price plus ASSUMED wheel scales (note 5) |
+| **PT-24** Finished house on the closed track, brought by a carrier, rising steps from 20 mph | SAF-03, SAF-04, SAF-30, SAF-31 | As PT-13, with the real load. Tyre and hub warning finds every planted fault within 60 s | As PT-13 | Vehicle test specialist | 3 days, 2 weeks | 6,000 to 18,000. as PT-13 |
+| **PT-31** First road trip, 500 km, in steps of 50, 150 and 300 km. Only after PT-23 and PT-24 have passed | SAF-08, SAF-31, VT-03 | Nothing loose, wheel nuts checked at 80 km, no leak when PT-14 is repeated, ride at or under the figure used for the frame's life | Loggers for shake and strain, following car, look round at every stop | Vehicle test specialist and owner | 3 days, 1 week | 1,000 to 4,000. ASSUMED |
 
 ### F. Living in it, watched
 
 | Test | Proves | Passes when | Needs | Who | Work, start to end | US dollars |
 | --- | --- | --- | --- | --- | --- | --- |
-| **PT-27** Supervised stay: 2 awake days, 7 nights with a watcher, 30 days, then four seasons | All of it | No open danger; every alarm explained; log against the model | Loggers, second home at hand, daily check sheet | Owner and one watcher | 40 days, 52 weeks | 300 to 1,500. ASSUMED |
+| **PT-27** Supervised stay: 2 days awake, 7 nights with a watcher outside, 30 days, then four seasons | SYS-004, SYS-014, SYS-016, SYS-017, and all of it together | No stop rule below is ever met; humidity 40 to 60% in 95% of hours over 30 days; log against the model | Loggers, second home at hand, daily check sheet | Owner and one watcher | 40 days, 52 weeks | 300 to 1,500. ASSUMED |
 <!-- end -->
 
 ## The order, and where to stop
 
-1. **Start together:** PT-01, PT-05, PT-06, PT-02. PT-05 costs least and can overturn the humidity result; PT-06 can overturn the floor plan; PT-02 and PT-03 can overturn the wall.
-2. **Order no trailer** before PT-02, PT-03 and PT-06 have passed and the trailer and structural [reviews](../../safety/reviews/README.md) are answered.
-3. **Put no house on the frame** before PT-11 and PT-12. PT-13 comes here too: a bad swing or a locking wheel is far cheaper to cure on a bare trailer.
-4. **Close no wall** before PT-14 and PT-15.
-5. **Nobody sleeps inside** before PT-17 to PT-22 have passed and the electrical, fire, gas and water reviews are signed.
-6. **No public road** before PT-23, and only to a scale or a closed track until PT-24 has passed. Even the drive to the scale and the track needs the trailer specialist's yes and a legal plate, or a carrier.
-7. **PT-27 last.** Two full days awake, then seven nights with a watcher outside, then 30 days, then one winter and one summer. Any alarm that nobody can explain ends the stay.
+1. **Start together:** PT-01, PT-05, PT-06, PT-02. PT-05 costs little and can overturn the humidity result; PT-06 can overturn the floor plan; PT-02 and PT-03 can overturn the wall.
+2. **Order no battery** before its maker's fire report is read. **Order no trailer** before PT-02, PT-03 and PT-06 have passed and the trailer and structural [reviews](../../safety/reviews/README.md) are answered.
+3. **Put no house on the frame** before PT-11, PT-12 and PT-13, in that order. A bad swing or a locking wheel is far cheaper to cure on a bare trailer. An unproven trailer goes to the track on a carrier.
+4. **Leave no shell outdoors overnight, and let nobody work in it,** before PT-25. A bare shell is lighter than the house and tips sooner. **From then on, in every stage:** anchors on every night and whenever it is left alone; without anchors nobody is inside once 15 m/s is forecast; everybody is out and well away from it at a forecast of 22 m/s, anchors or not.
+5. **Close no wall** before PT-14 and PT-15. **Nobody goes into the raised part** before PT-28.
+6. **Nobody sleeps inside** before all of this is done on the finished house: PT-17 to PT-22, PT-25, PT-26, PT-28 to PT-30; the fire model VT-14 and the battery's fire report; and the signed reviews for fire, electrical, gas, water and structure. **A bed that fails SAF-40 is not slept in.**
+7. **No public road** before PT-23 and PT-24 have passed, the plate is legal and the trailer review is signed. PT-23 is done on wheel scales where the house stands; a public scale comes later, as a check on the way. Before that the house travels on a carrier.
+8. **PT-27 last.**
 
-Stages can overlap, so the days of work do not add up to a calendar. The longest chain is about a year after the build, because of the four seasons.
+**The stay ends at once, and everybody goes out, when:**
+
+- a smoke, carbon monoxide, battery gas or refrigerant alarm sounds, **explained or not.** Nobody goes back in until the fire service or a qualified technician says so (SAF-45);
+- any room reaches 30 °C, or cooling is not back in 30 minutes on a hot day (SAF-21);
+- the heat is out in frost (SYS-006 says how fast), or the forecast low is under -20 °C, except as SYS-006 allows;
+- 22 m/s or a severe thunderstorm, tornado or hurricane watch or warning is forecast (SAF-17);
+- there is no fuelled vehicle at the house, or no shelter in reach, on a day when SAF-43 asks for one;
+- any protection is found dead. After a carbon dioxide alarm people open the vent as the card says, and the stay stops until the cause is cured.
+
+The next step of the stay starts only when the cause is found, cured and tested. **No night in summer heat or hard frost** before the heat and cold tests below have passed.
+
+Stages can overlap, so the days of work do not add up to a calendar. The four seasons alone take a year after the build.
 
 ## Needed, but no price found
 
@@ -96,13 +114,14 @@ Stages can overlap, so the days of work do not add up to a calendar. The longest
 | Clear day at 15 °C with no cooling; eight headings | SYS-016, SYS-017 | Needs only the right day; do it during PT-27 |
 | Ultraviolet lamp: light outside the cover | SAF-24 | A meter for 254 nm has to be hired; do it with PT-08 |
 
-Checked by drawing, label, list or paper trial, not by a physical test: SAF-07, SAF-10, SAF-25 in part, SAF-28, SAF-35 in part, SAF-39, SAF-41 to SAF-43, SAF-45, LEG-02, LEG-03, SYS-012, SYS-018.
+Checked by drawing, model, label or inspection, with no physical test here: SAF-07, SAF-10, SAF-39, SAF-42, LEG-02, LEG-03, SYS-012, SYS-018. **Still without a test:** road shake with full dosing bottles (SAF-15; with water in PT-31), the latch cycles (SAF-08) and the 10,000 strap cycles (SAF-17).
 
 ## Safety while testing
 
-- **No test uses the real hazard when a harmless stand-in exists:** dye for sewage, water for acid, bottled carbon dioxide for sleepers, a tracer for refrigerant, sandbags for people on a frame.
-- Heater, battery, proof load, track and anchor tests are done with nobody inside or beneath, a barrier, and one person whose only task is to say stop.
-- PT-06 climbs up to 2.3 m: rescue line, mats, a second adult at the ground, no children.
+- **No test uses the real hazard when a milder stand-in exists:** dye for sewage, water for acid, a tracer for refrigerant, sandbags for people on a frame, legs or roof. **A stand-in is not harmless:** carbon dioxide and tracer gas push out the air. Nobody is inside while gas flows, and oxygen is measured before anyone goes in.
+- Battery, heater, proof load, chain, jack, anchor, harness and track tests: nobody inside, beneath, or in line with a chain or cable; a barrier; one person whose only task is to say stop.
+- A battery pack that was frozen, overcharged or shorted in a test never goes into the house.
+- PT-06 and PT-30 climb up to 2.3 m: rescue line, mats, a second adult at the ground, no children.
 - Write the pass limit down before the test. A failed test is recorded and repeated in full after the cure.
 
 ## Notes on prices

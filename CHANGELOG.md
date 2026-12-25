@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- State of all 25 virtual tests, plan of 27 real tests, question sheets for six professional reviews, risk register ranked again, gaps before a first release (`reports/gate-4/`, `safety/reviews/`, `tests/physical/`). `requirements.txt`, stored weather for the five cities (`data/weather/`) and a clean rebuild on GitHub's machine; the README's rebuild steps were incomplete. No design and no shared number changed.
+- State of all 25 virtual tests, plan of 31 real tests, question sheets for six professional reviews, risk register ranked again, gaps before a first release (`reports/gate-4/`, `safety/reviews/`, `tests/physical/`). `requirements.txt`, stored weather for the five cities (`data/weather/`) and a clean rebuild on GitHub's machine; the README's rebuild steps were incomplete. No design and no shared number changed.
 - Interface tests IT-02, 05, 06, 13, 16 and 25 brought up to the present safety rules. Not run against them.
 - Second review of the safety rules: nobody sleeps in the house when the forecast low is under -20 °C, except on shore power with two fixed heaters tried that evening; truck engine and generators 10 m away; anchors every night and before 15 m/s; SAF-45 on going back in after an alarm, HZ-68, a reserve of 12 L of water. `safety/fmea.csv` now has 116 failures. The refrigerant leak in the garden is not solved.
 - Interface sheets ICD-02 to ICD-07 between water, garden, dosing machine, climate, electrical and controls, and 25 places where two designs disagree (`interfaces/mismatches.md`, `interfaces/check.py`, `sim/interfaces/`), a running list of them, now 28 (`interfaces/status.md`), a first load list, a draft test plan and its first results. No design and no shared number changed.

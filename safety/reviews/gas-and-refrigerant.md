@@ -1,6 +1,6 @@
 # Question sheet: gas, heat and refrigerant
 
-**For:** a certified refrigeration technician (G1 to G5) and a licensed heating technician (G6 to G11). There is no cooking gas aboard; "gas" here is refrigerant, fumes and stale air. **Rules:** SAF-14, 22, 23, 25, 42.
+**For:** a certified refrigeration technician (G1 to G5, G12) and a licensed heating technician (G6 to G11, G13). There is no cooking gas aboard; "gas" here is refrigerant, fumes and stale air. **Rules:** SAF-14, 22, 23, 25, 42.
 
 **Status: Concept. Not ready to send.**
 
@@ -15,7 +15,7 @@
 
 ## What we already know is wrong or thin
 
-- **A full leak in one minute leaves about 46% of the burnable limit on the room floor; our rule allows 25%.** A trough under each unit might bring it to 15% on paper. No test.
+- **A full leak in one minute leaves about 46% of the burnable limit on the room floor; our rule allows 25%.** A trough under each unit is reported to bring it to 15% on paper; no file yet, no test.
 - The leak sensor found is made for R-32; the garden unit read uses R-454B.
 - No lock between heater and extraction fans has been chosen.
 - The place of the second diesel can is not drawn.
@@ -35,5 +35,7 @@
 | G9 | Are the carbon monoxide steps right: 10 ppm for an hour, 35 ppm at once, both with the heater locked out? | |
 | G10 | Are tank, line and two cans placed right? What happens at -40 °C with this fuel? | |
 | G11 | Is 7.5 L/s at the bed enough with one fan dead, and what is the way to prove it? | |
+| G12 | Does the whole charge stay under the ASHRAE 34 limit, and oxygen at 19.5% or more, in the closed garden with every fan off? | |
+| G13 | Are 1,500 ppm of carbon dioxide at the pillow, the alarm at 2,000 and 'nobody stays above 5,000' the right steps? | |
 
 **Counts as a change:** unit, refrigerant, charge, heater, any fan or duct, a new opening within 3 m of the exhaust.
