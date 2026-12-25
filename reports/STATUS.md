@@ -2,13 +2,19 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Escape ladders at the bed windows and the bath window (2026-12-25)
+
+- **Proposed:** a bought 8 ft fire ladder that leans out from two pivots under the sill, foot on a plate, a post beside the window to hold. 11.6 kg each in the truck, 6 ft at the bath 10.2; 1.8 kg a window in the wall.
+- **SAF-40 and SYS-011 are missed on paper:** 54 s with a window each, but 69 to 71 with one jammed window and about 80 for a person who needs help; 60 allowed.
+- **Not shown:** the ladder at our angle, soft or sloping ground, wall inserts, that anyone gets down. One separate reviewer, 12 findings, acted on; corrections not reviewed again.
+- **Files:** `reports/gate-2/escape-ladder-design.md`, `sim/ladders/`, `tests/test_ladders.py`. **Next:** shell answers what the wall can hold; one mock-up.
+
 ## Escape window latches, and moving solar panels (2026-12-25)
 
-- **Windows, proposal for `gate2/shades-shutters`:** hinge at the front edge, two car-type latches, one bar, no bolt outside. One latch alone holds 4.9 times the pull on the road, 3.7 in the upper case. **Not shown:** that frame and glass stand one open latch (the loose corner opens 17 to 22 mm in a bare aluminium frame), and release in frost or under load. Seals must be softer.
+- **Windows, proposal for `gate2/shades-shutters`:** hinge at the front edge, three car-type latches, one bar, no bolt outside. One latch alone holds 4.9 times the pull on the road, 3.7 in the upper case. With one open the loose corner moves 3 to 11 mm. **The rear glass door is too soft** in the same frame. Release in frost or under load not shown. Seals must be softer.
 - **Moving panels, proposal for `gate2/loose-panels`:** keep six fixed, draw none now. Four moving ones cost 155 to 177 kg, not 137. If one is drawn: trays with four rails. In from 10 m/s gusts, all in by 14, and in when nobody is home.
 - **SAF-08, SAF-17 stay not shown.** One separate reviewer, 12 findings, acted on; corrections not reviewed again.
-- **Files:** `reports/gate-2/latches-and-hinges.md`, `sim/holds/`, `tests/test_holds.py`. **Next:** window owner asks for a leaf that stands the twist, or adds a third latch.
-
+- **Files:** `reports/gate-2/latches-and-hinges.md`, `sim/holds/`, `tests/test_holds.py`.
 ## Skylight, dish, screens and stored panels in wind (2026-12-25)
 
 - **Result (DEC-048, provisional):** the first hold of each part is strong enough on paper. A second hold is worked out only for the skylight's glass and the ground panels on the road. SAF-08 and SAF-17 stay not shown.

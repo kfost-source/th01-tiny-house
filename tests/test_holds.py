@@ -47,3 +47,12 @@ def test_report_quotes_the_script():
     for x in (f"**{k(b['latch_side_n'])} / {k(B['latch_side_n'])} kN**", f"{b['latch_factor_one_open']} / {B['latch_factor_one_open']}", f"{k(b['hinge_all_n'])} / {k(B['hinge_all_n'])}", f"**{c + 0.01:.0f} mm, {C:.0f} in the upper case**", f"{4500 / j[0]:.1f} / {4500 / j[1]:.1f}", "| " + " | ".join(f"+{m}" for m in more) + " |",
               "| **" + "** | **".join(f"{base + m}{' kg' if i == 0 else ''}" for i, (base, m) in enumerate(zip((137, 137, 138, 138), more))) + "** |", f"{pair('swing_arm')} | {pair('leaf_arm')} | {pair('tray_edge')} | {pair('tray4_edge')} |", " | ".join(f"**{pair(n)}**" for n in ("swing_one_end_gone", "leaf_one_arm_gone", "tray_edge_one_rail_gone", "tray4_edge_one_rail_gone")),
               f"{k(r['swing_corner_one_open'])} / {k(R['swing_corner_one_open'])} kN | **{k(r['leaf_lock_one_open'])} / {k(R['leaf_lock_one_open'])}** | {k(r['tray4_foot_one_open'])} / {k(R['tray4_foot_one_open'])},", f"{H.limit(s[0])} / {H.limit(s[1])} | {H.limit(s[0] * 22 / 23.9)} / **{H.limit(s[1] * 22 / 23.9)}**"): assert x in TEXT, x
+
+
+def test_three_latches():
+    """Any two hold with a factor of 2; one corner open: moments about the middle latch leave nothing for the other corner. The report has the numbers."""
+    for n in H.WIN:
+        lo, hi = (H.three(H.window(n, H.ROAD, c)["latch_side_n"], H.WIN[n]["high"]) for c in (1.7, 2.5)); assert hi["factor_one_open"] >= 2 and hi["loose_corner_mm"] < 30
+        assert abs(lo["middle_n"] + 2 * lo["corner_n"] - lo["worst_one_open_n"]) <= 2 and f"{lo['factor_one_open']} / {hi['factor_one_open']}" in TEXT
+    d = H.three(H.door(), H.DOOR["high"]); assert d["factor_one_open"] >= 2 and d["loose_corner_mm"] > 30 and f"**{d['loose_corner_mm']:.0f}**" in TEXT and f"| **{d['worst_one_open_n'] / 1000:.1f}** |" in TEXT
+    assert H.release(H.window("bed", 22, 1.7, 0)["latch_side_n"]) < 89

@@ -35,6 +35,41 @@ part,number,value
 "bath window, road, factor 2.5",hinge_all_n,1908
 "bath window, road, factor 2.5",latch_factor_one_open,3.6
 "bath window, road, factor 2.5",second_catch_factor,2.4
+"bed window, three latches, factor 1.7",middle_n,857
+"bed window, three latches, factor 1.7",corner_n,257
+"bed window, three latches, factor 1.7",worst_one_open_n,1371
+"bed window, three latches, factor 1.7",loose_corner_mm,2.7
+"bed window, three latches, factor 1.7",middle_open_bow_mm,2.3
+"bed window, three latches, factor 1.7",factor_one_open,4.9
+"bed window, three latches, factor 2.5",middle_n,1138
+"bed window, three latches, factor 2.5",corner_n,341
+"bed window, three latches, factor 2.5",worst_one_open_n,1821
+"bed window, three latches, factor 2.5",loose_corner_mm,3.6
+"bed window, three latches, factor 2.5",middle_open_bow_mm,3.0
+"bed window, three latches, factor 2.5",factor_one_open,3.7
+"bath window, three latches, factor 1.7",middle_n,881
+"bath window, three latches, factor 1.7",corner_n,264
+"bath window, three latches, factor 1.7",worst_one_open_n,1410
+"bath window, three latches, factor 1.7",loose_corner_mm,8.6
+"bath window, three latches, factor 1.7",middle_open_bow_mm,7.2
+"bath window, three latches, factor 1.7",factor_one_open,4.7
+"bath window, three latches, factor 2.5",middle_n,1164
+"bath window, three latches, factor 2.5",corner_n,349
+"bath window, three latches, factor 2.5",worst_one_open_n,1863
+"bath window, three latches, factor 2.5",loose_corner_mm,11.4
+"bath window, three latches, factor 2.5",middle_open_bow_mm,9.5
+"bath window, three latches, factor 2.5",factor_one_open,3.6
+"rear door, three latches",latch_side_n,2110
+"rear door, three latches",middle_n,1319
+"rear door, three latches",corner_n,396
+"rear door, three latches",worst_one_open_n,2110
+"rear door, three latches",loose_corner_mm,59.3
+"rear door, three latches",middle_open_bow_mm,49.4
+"rear door, three latches",factor_one_open,3.2
+rear door,"EI for 20 mm at a loose corner, N m2",11860
+"bar, three latches","calm, N",48
+"bar, three latches","22 m/s, N",58
+"bar, three latches","road, 1.7, N",99
 "bed window, parked, 22 m/s, factor 1.7",latch_side_n,550
 "bed window, parked, 22 m/s, factor 1.7",each_of_two_n,275
 "bath window, parked, 22 m/s, factor 1.7",latch_side_n,583

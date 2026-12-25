@@ -43,6 +43,25 @@ def leaf(name, load):
     return dict(ei_for_2_mm_bow=round(bow), loose_corner_mm=round(2 * load / 2 * c1 * c2 / (c1 + c2) * 1000, 1))
 
 
+# three latches and the frame of branch gate2/windows-door (2026-12-25): leaf 34 x 70 mm, glass fibre round foam, EI as given there; rear glass door in the same frame
+FRAME_EI = 4000.0; DOOR = dict(wide=0.760, high=1.930, kg=43.0)
+WALL = {"beds, bath: within 0.9 m of a sharp front corner": 1.7, "garden, kitchen": 1.3, "rear door": 1.4, "all, inwards": 1.2}      # share of the road rule's pressure. From memory of the US code's wall values (1.4 at corners and 1.1 between, 1.0 inwards, 0.18 from indoors), UNREAD; rear: 1.6 in the storm of 45 m/s, more than the wake pulls on the road
+RELEASE = dict(share=0.05, spring_n=10.0)                                               # each latch's pull on its cable: share of its load (pawl takes half, friction 0.3, lever 1 to 3) and its return spring; ASSUMED, no maker's figure
+
+
+def three(load, high, ei=FRAME_EI):
+    """Latch side with three latches, corners and middle, load N spread along it. All shut: the middle one takes 5/8. A corner open: the load balances on the middle one, which takes all, and the loose corner opens as the edge bends over it. Middle open: half each. Frame's twist and glass left out."""
+    w = load / high; half = high / 2; return dict(middle_n=round(5 / 8 * load), corner_n=round(3 / 16 * load), worst_one_open_n=round(load), loose_corner_mm=round(2 * w * half ** 4 / (8 * ei) * 1000, 1), middle_open_bow_mm=round(5 / 384 * w * high ** 4 / ei * 1000, 1), factor_one_open=round(CAR["shut"] / load, 1))
+
+
+def door(cp=WALL["rear door"]):
+    """Rear glass door, latch side: wind, half a g on its mass, seals; no gas spring counted."""
+    return q(ROAD) * cp * DOOR["wide"] * DOOR["high"] / 2 + 0.5 * G * DOOR["kg"] / 2 + LEAF["seal_n_m"] * (DOOR["high"] + DOOR["wide"])
+
+
+def release(load, n=3): return round(RELEASE["share"] * load + n * RELEASE["spring_n"])       # N at the bar, bar and cables one to one
+
+
 def jerk(load, gap_mm, give_mm=10): return round(load * (gap_mm + give_mm) / give_mm)     # N: mean force on a catch that stops the leaf within give_mm after it flew gap_mm; the wind keeps pulling
 
 
@@ -72,6 +91,8 @@ def limit(tips, factor=1.5): return round(tips / math.sqrt(factor), 1)          
 
 def rows():
     r = [(f"{n} window, road, factor {c}", k, x) for n in WIN for c, cp in CP.items() for k, x in window(n, ROAD, cp).items()]
+    r += [(f"{n} window, three latches, factor {c}", k, x) for n in WIN for c, cp in CP.items() for k, x in three(window(n, ROAD, cp)["latch_side_n"], WIN[n]["high"]).items()] + [("rear door, three latches", k, x) for k, x in dict(latch_side_n=round(door()), **three(door(), DOOR["high"])).items()] + [("rear door", "EI for 20 mm at a loose corner, N m2", round(FRAME_EI * three(door(), DOOR["high"])["loose_corner_mm"] / 20))]
+    r += [("bar, three latches", f"{n}, N", release(f)) for n, f in (("calm", window("bed", 0, 0, 0)["latch_side_n"]), ("22 m/s", window("bed", 22, 1.7, 0)["latch_side_n"]), ("road, 1.7", window("bed", ROAD, 1.7)["latch_side_n"]))]
     r += [(f"{n} window, parked, 22 m/s, factor 1.7", k, x) for n in WIN for k, x in window(n, 22, 1.7, 0).items() if k in ("latch_side_n", "each_of_two_n")]
     r += [(f"{n} window's frame, factor {c}", k, x) for n in WIN for c, cp in CP.items() for k, x in leaf(n, window(n, ROAD, cp)["latch_side_n"]).items()] + [(f"{n} window, last millimetre by hand, N", "seals and spring", round(LEAF["seal_n_m"] * (WIN[n]["wide"] + WIN[n]["high"]) + LEAF["spring_n"] * LEAF["spring_arm"] / WIN[n]["wide"])) for n in WIN]
     r += [(f"bed window, catch, factor {c}", f"jerk after {g} mm, N", jerk(window("bed", ROAD, cp)["latch_side_n"], g)) for c, cp in CP.items() for g in (8, 100)] + [("panel frame", k, x) for k, x in frame_kg().items()]

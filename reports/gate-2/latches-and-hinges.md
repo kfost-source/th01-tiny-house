@@ -4,8 +4,8 @@
 
 **Answers, on paper only:**
 
-1. **Windows: hinge at the front edge, two car-type latches at the rear edge, one bar inside.** The latch side pulls with 1.4 kN on the road, 1.8 in the upper case. One latch alone holds 4.9 times that, 3.7 in the upper case. **The window's own frame and glass are not shown to stand it when one latch is open.**
-2. **Moving panels: keep the six fixed ones, add none now.** Four moving panels cost **155 to 177 kg**, not 137: the stiff frames were missing. If panels must come in whenever nobody is home, the gain is 22% a year at best.
+1. **Windows: hinge at the front edge, three car-type latches at the rear edge (corners and middle), one bar inside.** The latch side pulls with 1.4 kN on the road, 1.8 in the upper case. One latch alone holds 4.9 times that, 3.7 in the upper case. **Two would be strong enough, but the frame could not stand one open latch;** section "Three latches" has the newest frame and the rear door.
+2. **Moving panels: keep the six fixed ones, add none now.** Four moving panels cost **155 to 177 kg**, not 137: the stiff frames were missing. If panels must come in whenever nobody is home, the gain is 22% a year at best, 13 to 18 after the panel study's own review.
 3. **If one is drawn anyway: the sliding tray, with four rails.** When a part breaks, its panel stays caught over the roof. That is a judgement about how it fails, not a win on weight.
 4. **Moving panels start in at a 10 m/s gust and are all in by 14.**
 
@@ -35,6 +35,37 @@ With one latch open the loose corner is pulled out and the frame twists. In a ba
 - With both latches shut the free edge should bow 2 mm at most: 3.6 kN m² for the bed, 13.2 for the bath, of 14.6 in this tube. Aluminium conducts heat.
 - **Way out if the glass cannot take it:** a third latch in the middle of the edge. Then no single open latch twists the leaf, but three must let go in a fire.
 
+### Three latches, the glass-fibre frame and the rear door
+
+Newest window design (branch `gate2/windows-door`): leaf 34 x 70 mm of glass fibre round foam, bending stiffness about 4 kN m² (its owner's figure), triple glass. **With two latches only the bed window's edge would be stiff enough, and twist would be worse than above. So three.**
+
+| Factor 1.7 / 2.5 | Bed | Bath | Rear glass door, 760 x 1,930, 43 kg |
+| --- | --- | --- | --- |
+| Latch side in all | 1.4 / 1.8 kN | 1.4 / 1.9 | 2.1 |
+| All shut: middle, each corner | 0.9 / 1.1, 0.3 | 0.9 / 1.2, 0.3 | 1.3, 0.4 |
+| **One corner open: the middle one carries all** | **1.4 / 1.8** | **1.4 / 1.9** | **2.1** |
+| One latch of 6.7 kN then holds | 4.9 / 3.7 times | 4.7 / 3.6 | 3.2 |
+| Loose corner opens by | 3 / 4 mm | 9 / 11 | **59** |
+| Middle one open: edge bows | 2 / 3 mm | 7 / 10 | **49** |
+
+- **Any two of the three hold with more than the factor of 2 that SAF-08 asks.** Twist and glass are left out; the glass helps.
+- **The rear door is too soft in this frame.** For 20 mm at most it needs about 12 kN m², three times as much, or a fourth latch.
+
+**Two points from the window study's reviewer:**
+
+- **One bar frees all latches, so one knock or jam reaches all.** The flap must block the bar while it is down, so that two things have to happen. Each latch gets its own cable, and **its own small pull at the latch,** so that a jammed bar still leaves a way: three pulls.
+- **Release with the window leaning on the latches.** The gas spring's 320 N act along the window and load the latches with only 43 N. By a rough model of a latch (ASSUMED) the bar needs about 50 N in calm air and 60 at 22 m/s, of 89 allowed. On the road it would be 100. **Must be measured, on the second position too.**
+
+### Wind on each wall, as shares of the road rule's 1.48 kPa
+
+| Opening | Outwards | Inwards |
+| --- | --- | --- |
+| Beds; bath, because it starts 0.5 m behind the lower body's front corner | **1.7**, upper 2.5 | 1.2 |
+| Garden window, kitchen | **1.3** | 1.2 |
+| Rear door | **1.4** | 1.2 |
+
+ASSUMED: the first row as on the roof, the others from the US building code's wall values from memory, UNREAD. **At the rear not the road decides but the storm:** the wake pulls with perhaps 0.5, but 45 m/s against a parked house gives 1.6 at its corners, as much as 1.4 on the road. The 1.1 used so far is too low for all three.
+
 ### Which side the hinge
 
 **The front edge, towards the truck.** Hinged at the rear, the wind gets behind a loose window and tears it open.
@@ -45,7 +76,7 @@ With one latch open the loose corner is pulled out and the frame twists. In a ba
 
 ### Which latch
 
-| | **Two car-type latches, one bar** | One rod with two or three rollers | Rubber strip, pane pushed out | Two sliding bolts |
+| | **Car-type latches, one bar** (two counted) | One rod with two or three rollers | Rubber strip, pane pushed out | Two sliding bolts |
 | --- | --- | --- | --- | --- |
 | Weight, ASSUMED | about 1.2 kg | about 1.0 | 0.5 | 0.6 |
 | Holds with one open | yes: 4.9 / 3.7 | **no: one rod works all** | one hold only | yes |
@@ -59,10 +90,10 @@ With one latch open the loose corner is pulled out and the frame twists. In a ba
 What this choice needs:
 
 1. **Softer seals and a pull handle.** Three hollow seals at 180 N per metre in all (ASSUMED) need **360 N by hand** for the last millimetres, 390 at the bath. The window study counted 77. People would leave the window on the second catch, where it looks shut. TriMark names [20 to 25 lb of seal load, 50 at most](https://pdf.directindustry.com/pdf/trimark/050-0250-single-rotor-latch-linkage/15812-825391.html) (about 100, at most 220 N) for one of its latches (SOURCED).
-2. **The second catch at about 8 mm, not at 100.** The bed fire study wants one at 100 mm or less (agreed by message, not in a file yet). A window that flies 100 mm at speed hits the catch with 15 to 20 kN.
+2. **The second catch at about 8 mm, not at 100.** The bed fire study first wanted one at 100 mm and has dropped it (`bed-fire.md` on `gate3/bed-fire`). A window that flies 100 mm at speed hits the catch with 15 to 20 kN.
 3. **The second catch is an extra, not a hold to count on.** At rest it holds 3.3 / 2.5 times the load. After a jump of 8 mm, stopped within 10 (ASSUMED), 1.8 / 1.4, and under 1 if the stop is springy.
-4. **No bolt outside.** A forgotten one locks people in, and the window study had already left it out. The two holds of SAF-08 are the two latches. What both share is the bar: the flap over it must keep it from moving on the road.
-5. **In sleep:** a flap that is lifted first, and 50 to 70 N at the bar (bed fire study, by message). The spring acts along the window and adds only 43 N at the latch side.
+4. **No bolt outside.** A forgotten one locks people in, and the window study had already left it out. The holds of SAF-08 are the latches themselves. What both share is the bar: the flap over it must keep it from moving on the road.
+5. **In sleep:** a flap that is lifted first, and 50 to 70 N at the bar (bed fire study). The spring acts along the window and adds only 43 N at the latch side.
 6. **In a fire, one jammed latch keeps this window shut.** So: separate cables, a try of every window at each arrival, the second window as the other way out.
 
 **Still a gap:** above 18 m/s of wind against that side, 89 N no longer opens the window (window study). **Release under load, in frost and with ice must be measured;** no maker's figure for the release force was found.
@@ -135,7 +166,7 @@ The empty house without straps must keep the 1.5 of SAF-17 against tipping, pane
 ## Checks
 
 - Sums: `sim/holds/results.csv`, `tests/test_holds.py`. Forces out at 22 m/s use the panel study's own formula, so their agreement is no second proof.
-- **Review:** a separate reviewer found 12 faults, all acted on. The worst: an outside bolt that could lock people in; a frame check that left out twist (22 mm, not 7); the tray praised as lightest when it is not; the case "nobody home" missing from the power. They recomputed the wind, window and panel forces and found them right. The corrections were not reviewed again.
+- **Review:** a separate reviewer found 12 faults, all acted on. The worst: an outside bolt that could lock people in; a frame check that left out twist (22 mm, not 7); the tray praised as lightest when it is not; the case "nobody home" missing from the power. They recomputed the wind, window and panel forces and found them right. The corrections, and all of "Three latches" and "Wind on each wall", were not reviewed again.
 
 ## Not covered
 
