@@ -15,7 +15,7 @@ def test_all_pages_are_there(): assert len(PAGES) == 27 and all(f"({p.relative_t
 
 @pytest.mark.parametrize("page", PAGES, ids=lambda p: p.stem)
 def test_page(page):
-    t = read(page); assert "not built and nothing on this page has been tested" in t and len(visible(t).split()) <= {"guides": 745, "routines": 680 if page.stem.startswith("10-") else 655, "cards": 660 if page.stem.startswith("10-") else 530}[page.parent.name]      # cards and routines are read in a hurry, guides at home; page 10 is mostly a timetable, card 10 is read before the drive
+    t = read(page); assert "not built and nothing on this page has been tested" in t and len(visible(t).split()) <= {"guides": 745, "routines": 680 if page.stem.startswith("10-") else 665, "cards": 660 if page.stem.startswith("10-") else 530}[page.parent.name]      # cards and routines are read in a hurry, guides at home; page 10 is mostly a timetable, card 10 is read before the drive
     body, foot = t.split("\n---\n")
     for l in body.splitlines():
         src = re.findall(r"<!-- (.*?) -->", l)

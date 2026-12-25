@@ -20,8 +20,8 @@
 - [ ] Heater runs and only 8 L (2 gal) is left, tank and cans together: leave, card 4. Refill only with the heater off and cold.* <!-- climate, M-36 -->
 - [ ] Heater **off** before the bath window or the front door is opened; the rear window stays shut while it runs. **To escape, open any at once. Never lock the bath window.**† <!-- heater, M-54 -->
 - [ ] Air alarm: open a bed window. Shut it again when the alarm is quiet **and a fan runs.**† <!-- SAF-14, M-40 -->
-- [ ] **Forecast low under these lines: nobody sleeps here.** **On battery: any frost.** On shore power: 5 °F (-15 °C) with both climate units, 23 °F (-5 °C) with the room unit only; garden unit only or none: any frost. Leave before the night. **Any frost forecast: a warm vehicle or shelter at hand. If the post fails on a frost night: wake everybody, leave for a warm place.*** <!-- climate, M-36, SAF-43 -->
-- [ ] 30 A post: one electric heater and one climate unit, never two heaters and a unit.* <!-- climate -->
+- [ ] **Forecast low under these lines: nobody sleeps here. On battery: 50 °F (10 °C).** On shore power: 5 °F (-15 °C) with both climate units, 23 °F (-5 °C) with the room unit only; garden unit only or none: any frost. **Both battery halves at 90% at bedtime.** Any frost forecast: a warm vehicle at hand. **Post fails on a frost night: everybody up at once, into the vehicle, leave.*** <!-- climate, M-36, SAF-43 -->
+- [ ] 30 A post: no electric heater at night. By day one heater and one climate unit.* <!-- climate -->
 - [ ] Colder than 14 °F (-10 °C) outside: bed door and curtain stay open at night.* <!-- climate -->
 - [ ] Nobody who cannot leave alone, and no pet, stays alone.* <!-- SYS-006 -->
 

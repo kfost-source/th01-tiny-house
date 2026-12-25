@@ -27,7 +27,7 @@
 - [ ] **[Filling again](11-water.md): bottled water only after any drain, no tap, no shower,** until a way to disinfect is chosen.* Water heater's breaker on only when its tank is full. No hot water until the green lamp is lit.† <!-- SAF-12, SAF-34, M-48 -->
 - [ ] Drinking water from the truck inside.† <!-- M-42 -->
 - [ ] Phone works? Else leave no pet alone.* <!-- controls -->
-- [ ] 86 °F (30 °C) or more forecast: fuelled vehicle or shelter 10 minutes on foot, a gallon (4 L) of water each, a phone. **Frost forecast: nobody sleeps here on battery. On shore power: only above your line on [card 4](../cards/4-heating-lost.md).*** <!-- SAF-43, climate, SYS-006 -->
+- [ ] 86 °F (30 °C) or more forecast: fuelled vehicle or shelter 10 minutes on foot, a gallon (4 L) of water each, a phone. **Low under 50 °F (10 °C): nobody sleeps here on battery. On shore power: only above your line on [card 4](../cards/4-heating-lost.md).*** <!-- SAF-43, climate, SYS-006 -->
 - [ ] Read the cards aloud. Knob to Home. <!-- NO RULE, controls -->
 
 ## 3. Next day

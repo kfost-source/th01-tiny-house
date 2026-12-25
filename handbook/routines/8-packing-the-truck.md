@@ -12,7 +12,7 @@
 
 **The day before**
 
-- [ ] Weigh your things: 265 lb (120 kg) in all. Hard ones, 172 lb (78 kg), into the closed boxes: A 33 lb (15 kg), B 62 (28), D and E 29 (13) each, F 20 (9). <!-- guides -->
+- [ ] Weigh your things: 265 lb (120 kg) in all. Hard ones, 172 lb (78 kg), into the closed boxes: A 33 lb (15 kg), B 62 (28), D and E 29 (13) each, F 20 (9). **A books, plates; B pots, tins; D, F tools; E food, cups.*** <!-- guides -->
 - [ ] Soft ones, clothes and bedding, into six bags of 15 lb (7 kg) at most. <!-- SAF-08, guides -->
 
 **Part 1: everybody up and out for good, BEFORE the truck backs under the house**
@@ -42,7 +42,7 @@
 
 | Place | Most |
 | --- | --- |
-| Aisle by the wheels, two crates locked to the floor: books, tools, tins | 110 lb (50 kg) |
+| Aisle by the wheels, two crates locked to the floor: sport things, laptops. In frost: tins, jars | 110 lb (50 kg) |
 | Kitchen drawers: bottom, top | 99 lb (45 kg), 22 lb (10 kg) |
 | Lowest two stair steps | 44 lb (20 kg) |
 | Hob cupboard, linen cabinet, at the bottom | 22 lb (10 kg) each |
@@ -52,7 +52,7 @@
 - [ ] Every latch shut. Nothing loose. <!-- SAF-05, SAF-08 -->
 - [ ] Never more than 295 lb (134 kg) in the last metre at the rear wall, however little rides elsewhere.* <!-- SAF-38, guides -->
 
-**On arrival** the drinking water goes indoors. Never leave it in a freezing truck. <!-- SAF-43 -->
+**On arrival** the drinking water goes indoors, then boxes B and E: pots, food. Never leave it in a freezing truck. <!-- SAF-43 -->
 
 ---
 \* provisional, may still change. Sums and sizes: [loading plan](../../reports/gate-4/loading-plan.md).
