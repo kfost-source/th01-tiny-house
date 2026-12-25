@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
 # Inputs of first_limits.py. SI units unless the name says otherwise. The waste tank's size comes from params/th01.yaml.
-bar:                          # SAF-07, test IT-27
+bar:                          # SAF-07, test IT-41
   spread_n: 350000            # SOURCED G1, S5.2.1(c): load spread over the bar
   point_n: 50000              # SOURCED G1, S5.2.1(a) and (b): load at one place, 3/8 of the width from the middle, and in the middle
   work_j: 20000               # SOURCED G1, S5.2.2: to be taken by bending, within the travel below
@@ -10,7 +10,7 @@ bar:                          # SAF-07, test IT-27
   tube_m: 0.100               # SOURCED G1, S5.1: least height of the bar. Square tube ASSUMED
   yield_pa: 345.0e+6          # ASSUMED: common structural steel
   budget_kg: 35               # SAF-07, bar and tape together
-cans:                         # SAF-42, test IT-28
+cans:                         # SAF-42, test IT-42
   can_l: 10                   # two cans, interior/concepts.yaml
   tray_m: [0.40, 0.50]        # ASSUMED: about the floor of two cans side by side
   burn_kg_m2_s: 0.039         # SOURCED G5, table 6, for kerosene: the nearest fuel in the table. Diesel itself is not in it; heavy fuel oil 0.035
@@ -21,7 +21,7 @@ cans:                         # SAF-42, test IT-28
   skin_w_m2: 2500             # SOURCED G3: strong pain on bare skin, limit for a way out
 rinse_l: 25                   # SAF-46: room always kept for the acid rinse
 stop_share: 0.90              # SAF-46: tap water stops here
-uv:                           # SAF-24, test IT-29. Limit for a day, mJ/cm2, and the time it is spread over
+uv:                           # SAF-24, test IT-43. Limit for a day, mJ/cm2, and the time it is spread over
   hours: 8
   day_mj_cm2: {254: 6.0, 265: 3.7, 270: 3.0, 275: 3.1, 280: 3.4}      # SOURCED G4
 sources:

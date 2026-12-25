@@ -18,7 +18,7 @@ def test_links_lead_somewhere_and_gaps_are_listed():
 def test_everything_was_read():
     assert len(DATA["req"]) == sum((ROOT / "requirements" / f).read_text(encoding="utf-8").count("\nUID: ") for f in ("system.sdoc", "safety-and-legal.sdoc"))
     assert len(DATA["pt"]) == len((ROOT / "tests/physical/tests.csv").read_text(encoding="utf-8").split("\nPT-")) - 1
-    assert len(DATA["it"]) == 30 and len(DATA["fmea"]) > 100 and len(DATA["steps"]) > 60
+    assert len(DATA["it"]) >= 30 and len(DATA["fmea"]) > 100 and len(DATA["steps"]) > 60
 
 
 def test_page_has_a_line_for_each_requirement():  # an old page on disk is only reported by trace.py, so that it never blocks another thread

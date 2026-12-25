@@ -79,7 +79,7 @@ No numbered test is asked for here, so these are not counted as gaps, nor as rul
 | **SAF-04** Brakes | Not met | **nothing designed**; [DEC-030](../decisions/DEC-030.md); steps R2, R4, R8 | also VT-05 (part) | PT-12, PT-13, PT-24 | HZ-02, HZ-37, HZ-69 | Chassis and towing |
 | **SAF-05** Departure check | Not designed | **none**; steps R7 | VT-01 (misses), VT-16 (misses), VT-20 (misses), IT-22 (not run); plan checks only a piece | PT-26, PT-23 | HZ-15, HZ-25, HZ-29, HZ-64 | Chassis and towing |
 | **SAF-06** Everything is rated for the load | Not met yet | [chassis](../reports/gate-1/chassis.md) (by coverage), [gooseneck](../reports/gate-1/gooseneck.md) (by coverage) | VT-02 (part, already misses), VT-03 (part, already misses), VT-04 (not started) | PT-02, PT-03, PT-11 | HZ-02, HZ-29 | Chassis and towing |
-| **SAF-07** Rear end seen and safe to hit | Not designed | **none**; steps R5 | IT-27 (not run); plan checks main limits | PT-36, PT-35 | HZ-30 | Chassis and towing |
+| **SAF-07** Rear end seen and safe to hit | Not designed | **none**; steps R5 | IT-41 (not run); plan checks main limits | PT-36, PT-35 | HZ-30 | Chassis and towing |
 | **SAF-08** Nothing comes loose | Not studied | **nothing designed**; [DEC-030](../decisions/DEC-030.md), [equipment-cad](../reports/gate-2/equipment-cad.md) (by coverage); steps W1, I2, G1, G5 | VT-07 (part), VT-24 (not started) | PT-03, PT-32, PT-33, PT-31 | HZ-03, HZ-24 | Structures |
 | **SAF-09** No electric shock | Not met on published data | [DEC-024](../decisions/DEC-024.md); steps T4, E8, E4, E5, E7 | **none** | PT-17 | HZ-04, HZ-20, HZ-38, HZ-47, HZ-50, HZ-59, HZ-71, failures: HZ-01, HZ-05, HZ-08, HZ-14, HZ-39, HZ-40, HZ-52, HZ-53, HZ-55 | Electrical power |
 | **SAF-10** Time to get out of a fire | Not met in either trailer still open | [legal-three-trailers](../reports/gate-1/legal-three-trailers.md), [fire-and-escape](../reports/gate-3/fire-and-escape.md), [fire-options](../reports/gate-3/fire-options.md); steps I4 | VT-14 (misses), IT-22 (not run); plan checks only a piece | **none** | HZ-05, HZ-23, failures: HZ-01, HZ-04, HZ-27, HZ-28, HZ-55, HZ-66 | Safety |
@@ -96,7 +96,7 @@ No numbered test is asked for here, so these are not counted as gaps, nor as rul
 | **SAF-21** Heat with nobody there | Not met | **nothing designed**; [DEC-029](../decisions/DEC-029.md) | VT-23 (not started), IT-25 (not run); plan checks main limits | **none** | HZ-14, HZ-53, HZ-54, failures: HZ-22, HZ-26, HZ-55 | Building physics |
 | **SAF-22** Cold with the power lost | Not met | [DEC-017](../decisions/DEC-017.md), [DEC-023](../decisions/DEC-023.md), [backup-heat-extraction](../reports/gate-1/backup-heat-extraction.md) (by coverage) | VT-13 (part), IT-25 (not run); plan checks main limits | PT-08 | HZ-22, HZ-26, HZ-44, HZ-54, failures: HZ-01, HZ-14, HZ-56, HZ-57 | Climate |
 | **SAF-23** Backup heater and hood do no harm | Not designed beyond the concept | **none**; steps C1, C3 | IT-02 (not run); plan checks main limits | PT-19 | HZ-27, HZ-28, HZ-62, HZ-66, failures: HZ-55 | Climate |
-| **SAF-24** No ultraviolet light on people | Not designed | **none**; steps W5 | IT-29 (not run); plan checks main limits | PT-38 | HZ-17 | Water |
+| **SAF-24** No ultraviolet light on people | Not designed | **none**; steps W5 | IT-43 (not run); plan checks main limits | PT-38 | HZ-17 | Water |
 | **SAF-25** Refrigerant leak | Not met | **none**; steps C2, G5 | IT-03 (not run); plan checks main limits | PT-20 | HZ-18, failures: HZ-55 | Climate |
 | **SAF-26** Work on the roof | Not designed | **none**; steps S6, E4 | VT-19 (misses) | PT-16 | HZ-19 | Service |
 | **SAF-27** Does not roll away | Not studied | **none**; steps R8 | **none** | PT-12 | HZ-32 | Chassis and towing |
@@ -114,11 +114,11 @@ No numbered test is asked for here, so these are not counted as gaps, nor as rul
 | **SAF-39** No chemicals at the power bay | Not met | [DEC-024](../decisions/DEC-024.md); steps D2 | IT-01 (not run); plan checks only a piece | **none** | HZ-49, failures: HZ-09 | Electrical power |
 | **SAF-40** Two ways out of every sleeping area | Not met | [fire-and-escape](../reports/gate-3/fire-and-escape.md), [fire-options](../reports/gate-3/fire-options.md) (by coverage); steps S9 | VT-14 (misses) | PT-06, PT-30 | HZ-05, HZ-33, HZ-66 | Safety |
 | **SAF-41** Protections are tested | Not designed | **nothing designed**; [tap-temperature](../reports/gate-3/tap-temperature.md), [service-and-setup](../reports/gate-4/service-and-setup.md); steps K2, R6 | also VT-20 (misses) | PT-30 | HZ-55, HZ-58, failures: HZ-04, HZ-05, HZ-08, HZ-17, HZ-20, HZ-53 | Safety |
-| **SAF-42** Diesel is stored safely | Not designed | **none** | IT-28 (not run); plan checks main limits | PT-37 | HZ-63 | Climate |
+| **SAF-42** Diesel is stored safely | Not designed | **none** | IT-42 (not run); plan checks main limits | PT-37 | HZ-63 | Climate |
 | **SAF-43** Somewhere to go | Not designed | **none** | **none** | PT-30 | HZ-65 | Safety |
 | **SAF-44** Alarms are told apart | Not designed | **nothing designed**; [fire-options](../reports/gate-3/fire-options.md); steps I4 | **none** | PT-06, PT-30 | HZ-67, failures: HZ-08, HZ-53 | Software and controls |
 | **SAF-45** Going back in | Not designed | **none** | **none** | PT-30 | HZ-68 | Safety |
-| **SAF-46** Sewage stays out of the rooms | Not designed | **nothing designed**; [DEC-023](../decisions/DEC-023.md) | IT-30 (not run); plan checks main limits | PT-27, PT-39 | HZ-58 | Water |
+| **SAF-46** Sewage stays out of the rooms | Not designed | **nothing designed**; [DEC-023](../decisions/DEC-023.md) | IT-44 (not run); plan checks main limits | PT-27, PT-39 | HZ-58 | Water |
 
 ## Law
 
