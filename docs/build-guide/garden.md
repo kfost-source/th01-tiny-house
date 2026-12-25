@@ -19,7 +19,7 @@
 * [Drill, step drills, reamers and a clamp-on drill guide]{Qty: 1, Cat: tool}
 * [Wet bench for the garden]{Qty: 1, Cat: tool}
 
-1. Build the shelf rack and the root-tray rack with the vine wires above.
+1. Build the shelf rack, without the former top shelf, and the root-tray rack with the vine wires above.
 2. Use only plastics whose maker names them for food or drinking water.
 3. Slope each channel to its drain.
 4. Build the racks so that every part passes the front door, 760 mm wide.
@@ -87,7 +87,7 @@
 
 **Time:** 45 person-hours (25 to 80), a guess. **People:** 2. **Skill:** experienced hobby builder.
 
-**First finish:** G2, G3, G4, I1.
+**First finish:** G2, G3, G4, I1, E8.
 
 >!! The closed garden can fill with refrigerant.
 
@@ -98,7 +98,7 @@
 1. Move the racks in and bolt them to the inserts.
 2. Fit the glass front and end panes with their sliders and latches.
 3. Leave the two gas openings of 1,000 cm² each clear for good.
-4. Repeat the 48-hour leak test.
+4. Repeat the 48-hour leak test. Pumps and lamps run only from the temporary supply of step E8, through its ground-fault breaker.
 
 **Hold point:** Fixings, leaks, openings. **Limit:** Two fixings an item. No drop. Openings clear with grown plants. (Source: SAF-08, SAF-25)
 

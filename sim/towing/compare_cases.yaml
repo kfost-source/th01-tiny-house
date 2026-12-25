@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Trailers compared at 88 km/h, all at the 12,500 lb limit. Whole house: kg, cg_x (metres behind the ball or pin), cg_z (metres above the road).
+# front, rear: walls of the lower body. nose: front of the raised part. axles: metres behind ball or pin, one run for each.
+# house: taken from its weight list (make_lists.py), filled to 5,670 kg on the lower floor. The bumper-pull as drawn is the same list with a 0.5 m shorter tongue.
+# battery: the battery box and its barrier, guard and doors (361 kg) this far behind the axles, clear of the front door; without it they stand as in the list.
+# place: planned place of the belongings, as a share of the lower floor.
+speed: 24.44
+cargo: 270                                    # kg of belongings that can all go to the rear or front wall
+bars: [0.5, 1.0]                              # spring bars of the bumper-pull, as the share of the lost front axle load they give back; run for the axle place in bars_at
+trailers:
+  gooseneck 1 m shorter:                {house: short, kind: pin,  nose: -0.15, front: 2.30, rear: 7.25, place: 0.632, axles: [5.50, 5.60], hitch_max: 1276}
+  gooseneck, battery behind the wheels: {house: short, kind: pin,  nose: -0.15, front: 2.30, rear: 7.25, place: 0.632, axles: [5.60, 5.67], hitch_max: 1276, battery: 0.924}
+  bumper-pull, tongue 0.5 m longer:     {house: ball,  kind: ball, nose: 2.30, front: 2.30, rear: 10.30, place: 0.625, axles: [7.50, 7.64], bars_at: 7.50, hitch_max: 907}
+  bumper-pull, battery behind the wheels: {house: ball, kind: ball, nose: 2.30, front: 2.30, rear: 10.30, place: 0.625, axles: [7.74, 7.93], hitch_max: 907, battery: 0.924}
+  bumper-pull as drawn:                 {house: ball_drawn, kind: ball, nose: 1.80, front: 1.80, rear: 9.80, place: 0.625, axles: [7.02], hitch_max: 907}

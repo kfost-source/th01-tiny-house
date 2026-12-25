@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Finalist 1. Places ASSUMED, from branch gate2/interior-short (f6f9926), interior/short/finalists.py: 4.23 m2 of sun glass, 2.45 m2 of other glass. Skylight 2 m2 as in DEC-006.
+name: Shorter gooseneck, bed over the truck
+outer_length_mm: 4950
+inner_length_mm: 4676
+glass_m2: {south: 4.23, garden: 2.775, rear: 1.18, far: 1.27}
+raised: {length_m: 2.65, width_m: 2.146, height_m: 1.377}     # sim/moisture/bed_space.py on branch gate1/dark-days

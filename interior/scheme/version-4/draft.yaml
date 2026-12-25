@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Four camera places for the first Blender draft of the whole house. Page: reports/gate-2/first-pictures.md. mm: x from the front of the lower floor, y from the sun side, z from the floor.
+# Tried with views.py on floor plan version 4 (gate2/interior-short 0f121d72) plus the parts under "moved". Places and lenses ASSUMED, by eye.
+frame: {width: 1600, height: 1067, sensor: 36}
+moved:       # coordinator, 2026-12-25 06:09 UTC, for version 5; boxes x0 x1 y0 y1 z0 z1
+  climate unit, garden: [[1600, 1800, 40, 769, 1998, 2290]]
+  climate unit, room: [[4476, 4676, 30, 759, 1998, 2290]]
+  entrance cupboard: [[1215, 1595, 0, 600, 0, 1850], [1215, 1555, 600, 849, 0, 1850]]
+  inside main switch: [[3060, 3240, 1496, 1536, 1400, 1650]]
+  phone shelf, steel: []
+shots:
+  A evening at the bed:     {eye: [-180, 1350, 1900], target: [-2300, 900, 1450], lens: 16, light: evening}
+  B kitchen with garden:    {eye: [4540, 1000, 1550], target: [2700, 1420, 1000], lens: 18, light: day}
+  C garden in the sun:      {eye: [1700, 1700, 1550], target: [2750, 450, 1150], lens: 20, light: day}
+  D outside from the entry: {eye: [3300, 9500, 763], target: [1300, 2283, 900], lens: 30, light: dusk}

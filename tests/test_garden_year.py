@@ -83,7 +83,7 @@ def test_moving_day_page_agrees_with_its_sums():
 def test_garden_rack_holds_and_its_list_is_current():
     import csv, rack
     text = (ROOT / "reports/gate-3/garden-rack.md").read_text(encoding="utf-8"); rows = list(csv.DictReader(open(ROOT / "garden/rack_parts.csv", encoding="utf-8")))
-    assert abs(sum(float(r["kg"]) for r in rows) - rack.total()) < .3 and rack.total() < 137 and f"{rack.total():.0f} kg" in text
+    assert abs(sum(float(r["kg"]) for r in rows) - rack.total()) < .3 and rack.total() < 131 and len([r for r in rows if r['group'] == 'high']) == 5 and f"{rack.total():.0f} kg" in text
     R, F, _ = rack.checks(); assert min(k for *_, k in R) >= rack.SF
     for f in F.values(): assert f"{f:,.0f} N" in text
 
@@ -113,3 +113,91 @@ def test_mushroom_box():
     sys.path.insert(0, str(ROOT / "garden")); import mushroom_box as m, smallest_garden as g; text = (ROOT / "garden/mushroom-box.md").read_text(encoding="utf-8"); f = m.food()
     assert f"{f['low']:.0f} to {f['high']:.0f} g a day" in text and f"{f['low_moves']:.0f} to {f['high_moves']:.0f} g a day on average" in text and g.BOX["exp"] == round(f["mid"])
     a = m.air(); assert f"{a['whole_door']:.0f} L/s" in text and f"fan for {a['fan']:.1f} L/s" in text and f"Fan {m.fan_w(a['fan']):.0f} W" in text
+
+
+def test_reach_and_top_shelf():
+    import fit_plan as F; text = (ROOT / "reports/gate-3/garden-rack.md").read_text(encoding="utf-8")
+    for step in (0, 200, 400): assert " | ".join(str(F.deepest(z, 642, step)) for z in list(F.HEIGHT.values())[:2]) in text
+    assert F.deepest(2200, 642, 200) is None and F.deepest(1890, 642, 200) > 285 and f"{F.CLEAR:.0f} mm;" in text          # the back tray's rim, 285 in, is within reach
+    t = F.top_shelf(); a = t["no top shelf"]; assert f"{a['all_m2']:.2f} m² instead of 2.79" in text and a["with_side"] < 1100 < t["half a top shelf"]["with_side"] and F.rack.area()["high"] == pytest.approx(a["high_m2"])
+    for r in t.values(): assert f"{r['with_side']:,.0f} N" in text and f"{r['g_day']:.0f}" in text
+    plan = dict(blocks=[dict(name="shelf over the rear window", boxes=[[4426, 4676, 620, 1450, 2110, 2400]])]); assert [c[0] for c in F.clashes(plan)] == ["leaves of the high shelves"]
+
+
+def test_a_year_of_care():
+    import garden_care as K; text = (ROOT / "garden/garden-care.md").read_text(encoding="utf-8"); m = K.minutes(); usd = sum(x[2] for x in K.supplies()); lab = sum(x[1] for x in K.LAB)
+    assert f"about {m['all']:.0f} minutes a day, {m['hours_week']:.1f} hours a week" in text and f"${round(usd + lab, -1):,.0f} a year and {sum(x[1] for x in K.supplies()):.0f} kg" in text
+    for heat, start, row in ((1, 23, "leaves 17, vines 15"), (2, 23, "8 and 8"), (1, 41, "36 and 31"), (2, 41, "18 and 15")):
+        d = K.days_away(heat, start); assert row in text and all(str(int(d[k] + .5)) in row or str(int(d[k])) in row for k in ("leaves", "vines"))
+
+
+def test_what_a_kilogram_costs():
+    import care_cases as V, garden_care as K; text = (ROOT / "garden/garden-care.md").read_text(encoding="utf-8"); m = V.minutes(1); own = K.minutes()
+    assert abs(m["all"] - own["all"]) < .01 and abs(m["plants"] - own["plants"]) < .01       # the eleven crops are the same garden in both files
+    dark = sum(V.TWIN_DARK.values()) / 5 * V.KEPT
+    for i, food, name in ((0, None, "living normally"), (0, dark, "nearly empty |"), (1, None, "**At a post,** eleven"), (2, None, "**At a post,** full"), (3, None, "shoots only, no machine")):
+        c = V.case(i, food=food); row = next(x for x in text.splitlines() if x.startswith("|") and name in x); cut = "–" if i == 3 else f"{V.case(i, True, food)['minutes']:.0f}"
+        hours = f"**{c['hours_kg']:.0f}**" if c["hours_kg"] > 10 else f"**{c['hours_kg']:.1f}**"
+        assert f"| {c['minutes']:.0f} / {cut} | {round(c['usd'], -1):,.0f} | {hours}" in row and f"**{c['usd_kg']:.0f}**" in row, (row, c)
+    for d, name in ((V.SHOOTS, "shoots only,** cooked"), (V.SHOOTS_DARK, "shoots only,** until")):
+        c = V.shoots_off_grid(sum(d.values()) / 5); row = next(x for x in text.splitlines() if x.startswith("|") and name in x); assert f"| {c['minutes']:.0f} / – | {round(c['usd'], -1):.0f} | **{c['hours_kg']:.1f}** | **{c['usd_kg']:.0f}** |" in row, (row, c)
+    for k in V.CUT:
+        a, b = (x[k][1][0] * x[k][1][1] / 365 for x in (V.TIMES, V.CUT)); assert f"| {k} | {a:.1f} | {b:.1f} |" in text, k
+    w = V.switch(); assert f"about {w['away'] + w['after']:.0f} kg of food are lost" in text and 4.5 < (w["away"] + w["after"]) / (V.G_DAY[1] * 7 / 1000) < 5.8
+    assert not {"Scrub a loop", "Machine once a month", "Eye rinse", "Check the hand meters", "Probes in second liquids", "Shoots: cut, scald, sow"} & set(V.CUT)       # food and acid safety: never cut
+
+
+def test_why_less_than_the_full_garden():
+    import pytest, why_less as W; f = ROOT / "garden/spare_weight_mix.csv"
+    if not f.exists(): pytest.skip("the food study's mix is not on this branch")
+    r = W.steps(f); text = (ROOT / "garden/garden-care.md").read_text(encoding="utf-8")
+    assert all(f"{r[k]:.0f}" in text for k in ("full", "area", "light", "loss", "small")) and r["area"] < r["full"] / 2
+
+
+def test_acid_and_the_chemical_box():
+    sys.path.insert(0, str(ROOT / "garden/acid")); import acid as A, garden_care as K; text = (ROOT / "reports/gate-3/garden-chemicals.md").read_text(encoding="utf-8"); p = A.per_litre(); d = pd.read_csv(A.FILE)
+    assert all(abs(p[k] / k - .93) < .2 for k in p) and d.waits.sum() == 0 and d.left_l.min() < A.STOPS < d.warned_at_l.max() < .41         # acid follows alkalinity; below 0.15 L no new batch
+    for name, share in (("Tap water only", 1), ("Half tap", .5), ("One part tap", 1 / 3), ("Nearly all", .1)):
+        f, e = A.bottles("full", share), A.bottles("eleven", share); row = next(x for x in text.splitlines() if x.startswith("|") and name in x); assert f"{f['litres']:.1f} / {-(-f['bottles'] // 1):.0f} / " in row and f"{f['days']:.0f}" in row and f"{e['litres']:.1f} / {-(-e['bottles'] // 1):.0f}" in row, (row, f, e)
+    lo, hi = A.slack(1 / 3); assert f"between {100 * lo:.0f} and {100 * hi:.0f}%" in text and next(x[1] for x in K.supplies() if x[0].startswith("Acid")) == pytest.approx(4.4)
+    for k, v in A.distances().items(): assert k in ("bath window and its ladder", "inverter bay", "kitchen") or f"{v:,}" in text, (k, v)
+
+
+def test_two_gardens_side_by_side():
+    sys.path.insert(0, str(ROOT / "garden")); import care_cases as V; text = (ROOT / "garden/garden-care.md").read_text(encoding="utf-8"); a, b = V.case(1), V.case(2); ten = lambda x: f"{round(x, -1):,.0f}"
+    assert f"| **All together** | **${ten(a['usd'] + a['power_usd'])}** | **${ten(b['usd'] + b['power_usd'])}** |" in text and f"| **For a kilogram** | **${a['usd_kg']:.0f}** | **${b['usd_kg']:.0f}** |" in text
+
+
+def test_dosing_machine_holds_with_one_bolt_open():
+    sys.path.insert(0, str(ROOT / "garden")); import dosing_base as B, rack; text = (ROOT / "reports/gate-3/garden-dosing-base.md").read_text(encoding="utf-8")
+    F = {k: (B.wall_bolt(k), B.feet(k)[1]) for k in B.CASES}; alone, both, net, old = F.values(); row = lambda n: next(x for x in text.splitlines() if x.startswith("|") and n in x)
+    assert max(alone[0], both[0], net[0]) < 2.4 and max(alone[1], both[1], net[1]) < 3.6 < old[1] and net[1] + B.POST["pull"] < B.PLATE["allows"] and "not shown to meet SAF-08" in text              # shell's plates: wall 2.4, floor 3.6 kN, the long one 8.1
+    for n, v in (("Each direction alone", alone), ("All together at 60%", both), ("without gravity's help", net), ("first careful count", old)): assert f"{v[0]:.1f}" in row(n) and f"{v[1]:.1f}" in row(n), (n, v)
+    assert B.supports((0, 0, 3), False)[:, 2].sum() == pytest.approx(181 * 9.81 * 4.5 / 1000) and next(x[3] for x in rack.checks()[0] if "Top rail" in x[0]) > 1.5
+
+
+def test_acid_in_frost():
+    sys.path.insert(0, str(ROOT / "garden/acid")); import acid as A; text = (ROOT / "reports/gate-3/acid-in-frost.md").read_text(encoding="utf-8"); h = A.hours_to_zero
+    assert -2.3 < A.freezing() < -1.6 and "about -2 °C" in text and "0.5 M" in text
+    assert 1 < h(-10, 30) < h(-10, 50) < 2 and round(h(-10, 30, jug_l=2)) == 6 and round(h(-10, 50, jug_l=2)) == 8 and "6 to 8 hours" in text
+    assert "no acid travels with the house" in text and "nobody opens the tank" in text and round(A.bottles("full", 1)["days"]) == 28 and "28 days" in text
+
+
+def test_rejected_water_and_its_can():
+    sys.path.insert(0, str(ROOT / "garden/acid")); import reject_can as R; text = (ROOT / "reports/gate-3/dosing-rejects.md").read_text(encoding="utf-8"); w = R.worst()
+    assert 900 < w.loc["acid pump", "worst_go_net_acid_meq"] <= w.all_sour_water_meq.max() <= 1000 * R.BOTTLE and w.longest_go_l.max() < R.FREE and w.loc["no fault", "all_sour_water_meq"] == 0
+    assert R.DOSE > 1.3 * R.BOTTLE * R.SODA and R.CAN - R.FEED > R.FREE and R.FEED + w.longest_go_l.max() < R.DEAD < R.CAN and R.days() > 3 and 6.9 < R.ph_after()[1] < 7.1
+    assert all(k in text for k in ("120 g", "At **15 L**", "**At 46 L", "closes by itself", "Stir first"))
+
+
+def test_food_safety_plan_agrees_with_itself():
+    s = (ROOT / "garden/food-safety.md").read_text(encoding="utf-8"); assert len([x for x in s.split("\n") if x[:2].rstrip(".").isdigit() and ". **" in x[:6]]) == 10 or s.count("\n10. ") == 1
+    for k in ("cleaned and refilled", "Wash all food", "Eat shoots and cut leaves the same day"): assert k not in s
+    assert "Shoots are always cooked" in s and "STEC" in s and "Emergency" in s and "Legionella" in s and "4 hours" in s and "each new seed lot" in s
+
+
+def test_floor_under_the_garden():
+    sys.path.insert(0, str(ROOT / "garden")); import floor_points as F, dosing_base as B; G = next(p for p in F.P if p[0] == "G"); text = (ROOT / "reports/gate-3/floor-under-garden.md").read_text(encoding="utf-8")
+    assert not F.faults() and F.draw() == F.OUT.read_text(encoding="utf-8") and (G[1:3], G[3:5]) == (B.PLATE["x"], B.PLATE["y"])
+    assert next(f for w, f, _ in G[5] if "dosing" in w) == pytest.approx(max(B.feet(k)[1] for k in list(B.CASES)[:3]), abs=.02)
+    for p in F.P: assert any(x.startswith(f"| {p[0]} |") and f"{F.load(p):.1f}" in x and f"{p[1]:,} to {p[2]:,}, {p[3]} to {p[4]}" in x for x in text.splitlines()), p[0]

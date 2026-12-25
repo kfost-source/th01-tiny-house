@@ -36,12 +36,13 @@ MOVE = 28 / 365                                                              # s
 def kilos(c, k=1): return W.weight(c["add"], c["panels"], c["packs"] - 6, k, c["roof"], c["mush"], c["swap"])
 
 
-def dispatch(r, winter, panels, packs, roof=0, more_w=0.0, start=0.5, reserve=RESERVE):
-    """Hourly books. winter: True where outside power may run the lamps. Returns lamp kWh lost, outside kWh and sun not used."""
+def dispatch(r, winter, panels, packs, roof=0, more_w=0.0, start=0.5, reserve=RESERVE, battery_first=False):
+    """Hourly books. winter: True where outside power may run the lamps. Returns lamp kWh lost, outside kWh and sun not used.
+    battery_first: lamps get power only from what the battery holds above its reserve. Without it they take all spare sun, even when the battery is low, and the house then draws more at night: too kind to the lamps, kept so that the older studies can be repeated."""
     cap = packs * PACK * USABLE; soc = start * cap; sun = EFF * ((ROOF + PANEL_KW * roof) * r.flat.values + PANEL_KW * panels * r.tilt50.values) / 1000
     lamp = r.lamp.values * (1 + LF) / 1000; rest = r.total_w.values / 1000 - lamp + more_w * (1 + LF) / 1000; lost, out, spill, bat = (np.zeros(len(r)) for _ in range(4))
     for h in range(len(r)):
-        free = sun[h] - rest[h]; give = lamp[h] if winter[h] else min(lamp[h], max(0.0, soc + free - reserve * cap) if free < 0 else free + max(0.0, soc - reserve * cap)); lost[h] = lamp[h] - give
+        free = sun[h] - rest[h]; give = lamp[h] if winter[h] else min(lamp[h], max(0.0, soc + min(free, 0.0) - reserve * cap)) if battery_first else min(lamp[h], max(0.0, soc + free - reserve * cap) if free < 0 else free + max(0.0, soc - reserve * cap)); lost[h] = lamp[h] - give
         x = soc + free - give; out[h] = max(0.0, -x); spill[h] = max(0.0, x - cap); soc = min(cap, max(0.0, x)); bat[h] = soc
     return lost / (1 + LF), out, spill, bat
 

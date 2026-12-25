@@ -1,5 +1,7 @@
 # The battery cart, on paper
 
+> **Closed by the owner on 2026-12-25:** lithium in wall units, always on board. Kept as a record; see [batteries on board](battery-on-board-units.md).
+
 2026-12-25. **DRAFT for a decision, not a design to build from. Hand sums; no drawing, no prototype, no fire test.** Why carts at all: [four ways on one page](battery-choice.md).
 
 ## The weakest point

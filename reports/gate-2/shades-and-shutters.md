@@ -82,7 +82,7 @@ White fabric on a 38 mm tube with a spring, zip edges held in side rails, two fl
 | Crank | 18 turns, 13 N | 13 turns, 12 N, by pole |
 
 - **Garden roll: 5 mm to spare instead of 1.** The head of the window frame gets a 16 mm notch outside, which costs 0.2 °C: 15.5 °C at the coldest spot inside, dew point 11.6 (SIMULATED, `frame_notch.csv`). It just fits at 2.4 mm a turn. No maker's figure for the zip's thickness was found; if thicker, two half screens, 3.0 kg more.
-- **Side rail, our own:** aluminium angle 30 x 15 x 2 with its short leg cut to a 2.3 mm lip, on a flat bar 10 x 4, slippery tape, M4 screws every 150 mm. **0.33 kg per metre.** The zip, 2.0 mm, cannot pass the 1.2 mm slit. At 22 m/s the rail is pulled with 1.4 kN per metre; screws hold at least 2.4 times that if an insert carries 1,200 N (ASSUMED), the aluminium 8 times. The screws must sit 20 mm or more from the edge of the frame.
+- **Side rail, our own:** aluminium angle 30 x 15 x 2 with its short leg cut to a 2.3 mm lip, on a flat bar 10 x 4, slippery tape, M4 screws every 150 mm. **0.33 kg per metre.** The zip, 2.0 mm, cannot pass the 1.2 mm slit. At 22 m/s the rail is pulled with 1.4 kN per metre; screws hold at least 2.4 times that if an insert carries 1,200 N (ASSUMED), the aluminium 8 times. The screws must sit 20 mm or more from the edge of the frame. **What they go into is not designed:** the 1,200 N are for a threaded insert glued into the wall's outer skin, and nobody has a value for that skin. Until shell has one, the rails want a solid glass-fibre strip in the hole's side edges, as at the ladders, or screws into the window's frame. The limit of 10 m/s (about 60 N a screw) stays.
 - **Cords and children:** no cord in the room.
 - **Skylight:** the surround grows by about 70 mm; the roof is about 3.4 m above the road, the limit 4.11.
 - **On the road** both are up, held by magnets; a contact each tells the departure check (SAF-05).
@@ -106,7 +106,7 @@ SYS-011 asks for 10 seconds, 89 N, no key; the bed fire study for one push and a
 | Frozen seam | the bar lifts with up to 620 N: breaks a seam of ice about 0.8 mm wide on bare aluminium ([487 kPa](https://www.nature.com/articles/srep42181), SOURCED), 3.7 on a face that sheds ice (100 kPa, ASSUMED) | **only this far.** A crust over the window is not shown |
 | Seals drag more than 7 N per metre (beds) or 10 (bath) | the spring alone no longer opens it; push by hand | sum; seals not chosen |
 | Gas spring dead | the person must push the window all the way, at the beds over a 2.3 m drop | weak: test it |
-| Gust above 18 m/s on that side | too hard. The other bed window lies in the lee. People leave before 22 (SAF-17): a gap remains | sum |
+| Gust above 18 m/s on that side | too hard. The other bed window lies in the lee. People are out before 15 (provisional), so the gap is closed on paper | sum |
 
 - **Three hollow seals, not one:** at -10 °C the frame then has 14.3 °C at its coldest spot inside; with one 8.7, wet (SIMULATED; corners not run). Dry frame and easy opening pull against each other.
 - **The far side opens outwards by 10 mm,** or the bath window jams.
@@ -138,7 +138,7 @@ Only the two rollers move. The framed screens stay on; what gust they stand is n
 | --- | --- | --- | --- |
 | 10 m/s | 0.4 kN/m | 10 times | **today's limit: above it the rollers go up.** It stays until a sample has been tested |
 | 17 m/s (38 mph) | 0.9 | 3.8 times | the limit once a sample has held twice this pull |
-| 22 m/s | 1.4 | 2.4 times | people leave before this (SAF-17), rollers up first |
+| 22 m/s | 1.4 | 2.4 times | careful side: sleepers are out before a real gust of 15 m/s (provisional, 2026-12-25), rollers up first |
 | 26 m/s | 1.7 | 1.8 times | a sudden thunderstorm |
 | 36 m/s | 2.8 | 1.0: screws give way | not planned for |
 

@@ -1,4 +1,5 @@
 Which bed door in a fire? HAND SUM, CALCULATED from ASSUMED and SOURCED inputs. Not a fire model, not a proof of safety. Written by sim/fire/bed_door.py.
+IN DOUBT since 2026-12-25: every share with the bed door open. A coarse simulation loses the windows 54 to 58 s after the alarm, this sum almost never. See reports/gate-3/fire-simulation-yardstick.md.
 2000 random mixes, the same for every door. Shares are shares of our guesses, NOT chances of survival. Bedding and windows as chosen in DEC-038.
 
 1 CHECK against options.py, kitchen fire, middle case, door shut 10 s after the alarm, and never

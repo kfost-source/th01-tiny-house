@@ -4,12 +4,40 @@
 
 ## Answer
 
-**There is now a way on paper that stays under 30 V outdoors, whatever single thing breaks.** Each board carries two 24 V panels side by side and has its own lead to a small isolated converter in a box at the house. Nothing has to switch off in time.
+**There is now a way on paper that stays under 30 V outdoors after any single failure looked at.** Each board carries two 24 V panels side by side and has its own lead to a small isolated converter in a box at the house. Nothing has to switch off in time.
 
 - **What is new:** the converter that was missing. [Hoymiles HiFlow Pro HMS-500](https://www.hoymiles.com/uploadfile/1/202607/b4a49b26c0.pdf): starts at 22 V, works down to 16, isolated, follows the sun, makes 120 V, 1.8 kg, [$165](https://ussolarsupplier.com/products/hoymiles-hiflow-pro-lv-500w-120v-plug-in-wifi-microinverter-hms-500-1wm-lv).
-- **Price of it:** about a third less power into the battery, 2.1 to 2.2 kW instead of 3.3. 16 kg more with the lightest panels, for which no US seller was found, 52 more with [Renogy 200 W](https://solarpowerpicks.com/solar-panels/reviews/renogy-200w-flexible-solar-panel/) ones, which are on sale. About $6,000 to 8,000 with panels.
+- **Price of it:** about a third less power into the battery, 2.1 to 2.2 kW instead of 3.3. 16 kg more with the lightest panels, for which no US seller was found, 52 more with [Renogy 200 W](https://solarpowerpicks.com/solar-panels/reviews/renogy-200w-flexible-solar-panel/) ones, which are on sale. About $7,100 to 9,200 with panels, leads and backs (corrected; [is it worth it?](ground-panels-worth.md)).
 - **Not solved:** nobody has shown this converter behind our Victron inverters, and it could harm the 48 V side when the battery drops out in full sun.
-- **The rule stays: no ground panels connected outdoors** until electrical accepts it, both tests below are passed and a licensed electrician agrees.
+- **The rule stays: no ground panels connected outdoors** until electrical accepts it, both tests below are passed and a licensed electrician agrees. **Electrical accepts way 1 for a bench test only, not for connecting.**
+- **30 V is the milder of two limits.** Under the stricter one, 15 V, way 1 fails too: next section.
+
+## Which wet limit holds, 30 V or 15 V?
+
+Both exist. The number 15 stands for two different things. All read as quotes in other papers, not in the standards.
+
+| Rule | Direct current, wet | Alternating current, wet |
+| --- | --- | --- |
+| US wiring rules, "low-voltage contact limit", [Article 680, pools](https://pacodealliance.com/wp-content/uploads/2023/12/Article-680-Swimming-Pools-by-Mike-Holt.pdf) | **30 V if it is continuous; 12.4 V peak if it is chopped 10 to 200 times a second** | 15 V |
+| International, [IEC 61140 and 60364-7-716](https://www.ieee802.org/3/ad_hoc/PDCC/public/2021/ES1_LPS_SELV_1_0821.pdf) | **15 V** ("in all others" than dry places) | not looked up |
+
+**Neither is written for a panel lead on grass.** The pool rule is borrowed: it is the nearest US rule for wet skin.
+
+**Does our 29 V stay smooth in every fault? Not shown.** The panel itself gives smooth direct current. The converter can chop it:
+
+- A failed converter that starts, trips and starts again pulls the lead up and down. At 10 to 200 times a second the limit falls to 12.4 V.
+- A converter that makes 120 V draws its power in 120 pulses a second. Good capacitors smooth that; worn ones let more through (general knowledge, no figure from the maker).
+- With the converter pulled off or dead and open, the lead is smooth again, at the full 29 V.
+
+**What way 1 becomes:**
+
+| Reading | Way 1 |
+| --- | --- |
+| 30 V, smooth current shown on the bench, also with a converter failed on purpose | Passes with 0.8 V to spare; 30.7 V with the harsher temperature figure does not pass |
+| 30 V, but the current is chopped after a failure | **Fails** |
+| **15 V (stricter)** | **Fails, by a factor of two.** Panels for it would need half the voltage: double the amperes, about four times the copper for the same loss, and a converter that starts at about 11 V. None was looked for |
+
+**My advice:** design to the stricter reading until a licensed electrician says in writing which one holds. **So way 1 may go on the bench, but on wet ground it is not a solution yet.** On dry ground a cut lead can still end up in wet grass the next morning, so the ban makes no exception for dry days.
 
 ## Four ways
 
@@ -23,7 +51,7 @@ DC is direct, AC alternating current. **AC is far worse:** a hand locks on from 
 | Lead cut through | **45 mA DC** from one end, 58 with both held. Stays, painful, may lock a hand on | trips; then the other core still gives **186 mA AC for 1 to 2 s.** Live and neutral held: 240 mA AC, no device sees it. **Can kill** | 189 to 244 mA DC, stays. **Can kill** | as 2 |
 | Cracked panel on wet grass | **45 mA DC, 58 at most** | 75 to 97 mA DC; with today's panels 94 to 122. No device sees it | up to 244 against the house | by its panels |
 | A protection dead as well | isolation broken **and** a wire bared: up to 120 V AC, behind the same earth-fault trip as a socket | 120 V stays on a bared lead | 122 V stays | as 2 |
-| Within SAF-09, 30 V after one fault | **yes: 29.2 V;** 30.7 with the harsher temperature figure | **no** | **no** | no |
+| Within SAF-09, 30 V after one fault | **yes, if the current stays smooth: 29.2 V;** 30.7 with the harsher temperature figure; not within 15 V | **no** | **no** | no |
 | Amperes, lead weight, loss | 16 A in each of eight leads, 20 kg, 8% | 13 A in two leads, 8 kg, 2% | 21 A, 7 kg, as today | short |
 | kW on the 120 V side / into the battery (today 3.05 / 3.28) | 2.3 / 2.1 | 3.0 / 2.8 | as today | less, two more conversions |
 | kg against today | +16 (Sunman), +52 (Renogy) | -2 (folding), +18 (today's) | +3 to +10 | +60 to +90, ASSUMED |
@@ -60,11 +88,22 @@ True for ways 1 and 2 alike.
 
 ## What it would bring
 
-Six roof panels alone leave 98 / 159 / 167 / 77 / 121 days a year with a need for a hookup, without a garden (Denver, Minneapolis, Seattle, Phoenix, Atlanta; the twin, by the coordinator). With eight of today's panels in any weather 28 / 92 / 74 / 0 / 6. **Way 1 lies between:** its 2.1 kW into the battery is 64% of today's 3.3. The twin must rerun it: 2.3 kW on the 120 V side, 0.93 into the battery, off on a hookup, in frost charging stops and in strong wind.
+**Newer days are in [ground-panels-worth.md](ground-panels-worth.md): four boards are the better buy.** The older ones: six roof panels alone leave 98 / 159 / 167 / 77 / 121 days a year with a need for a hookup, without a garden (Denver, Minneapolis, Seattle, Phoenix, Atlanta; the twin, by the coordinator). With eight of today's panels in any weather 28 / 92 / 74 / 0 / 6. **Way 1 lies between:** its 2.1 kW into the battery is 64% of today's 3.3. The twin must rerun it: 2.3 kW on the 120 V side, 0.93 into the battery, off on a hookup, in frost charging stops and in strong wind.
 
 ## Before anybody connects one
 
-1. **Bench, about $900 for one MultiPlus-type test with one converter and two panels, if an inverter can be borrowed (ASSUMED):** battery full; battery cut off in full sun; load dropped; shore plugged and pulled; red switch; one contactor welded. Pass: 48 V side never above 60 V, nothing flows out of the inlet, no voltage on a pulled plug.
+**Must be there first** (electrical and its reviewer, 2026-12-25):
+
+- **"Stop charging" also opens the converters' contactors.** They charge past the solar controllers, so today's stop does not reach them.
+- **An earth-fault device that works in both directions exists,** with a part number. None was found.
+- **The bench has shown what the 120 V does when the inverter stops while the converters still feed.**
+- **An insulation test before each start.** No good result, no start.
+- **Fuses at the wet plugs,** about 27 A for each half (electrical's figure).
+- **The wet limit is settled in writing** by a licensed electrician.
+
+The two tests:
+
+1. **Bench, about $900 for one MultiPlus-type test with one converter and two panels, if an inverter can be borrowed (ASSUMED):** battery full; battery cut off in full sun; load dropped; shore plugged and pulled; red switch; one contactor welded; **the inverter stopped while the converters feed; a converter failed on purpose, with a scope on the panel lead.** Pass: the lead stays smooth, no chopping between 10 and 200 times a second; 48 V side never above 60 V, nothing flows out of the inlet, no voltage on a pulled plug.
 2. **Wet grass, a resistor of 500 ohm in place of a person:** wire bared, lead cut with a spade, panel cracked, isolation bridged. Pass: 30 V or less everywhere, and 2 mA or less with one bare wire. Repeat with 1,000, 2,000 and 10,000 ohm for the 120 V trip.
 3. Electrical accepts it, then a licensed electrician.
 
@@ -74,6 +113,6 @@ Six roof panels alone leave 98 / 159 / 167 / 77 / 121 days a year with a need fo
 
 Power behind long leads; the panel's volts (24 V panels' figures come from a review page and a sheet without temperature data); weight of boards and box; leakage of the converters; that any insurer, inspector or maker accepts it. All makers' papers were read as text through a tool, not the drawings.
 
-**Checked:** one separate electrical review, 12 findings, worked in; it changed the choice from way 2 to way 1. The corrected version was not reviewed again.
+**Checked:** one separate electrical review, 12 findings, worked in; it changed the choice from way 2 to way 1. The corrected version, and the section on 15 or 30 V, were not reviewed again.
 
 Files: `electronics/ground-panels/wet.py`, `wet.yaml`, `wet.md`, `tests/test_ground_panels_wet.py`.

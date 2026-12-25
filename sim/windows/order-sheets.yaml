@@ -1,0 +1,80 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Words of the order sheets; sizes, weights and wind come from windows.yaml through order_sheets.py. Nothing here has been sent. No name, address or place may stand here.
+house: "A house on a trailer for two people, towed at up to 89 km/h (55 mph). It stands anywhere from sea level to 2,600 m, in -30 to 45 °C, wet and salty air, and it shakes on the road. Single pieces, not a series. The wall is 137 mm thick: 135 of foam, glass-fibre skins of 1.2 outside and 0.8 inside. All sizes are width x height, seen from outside."
+before: "**Not before:** the owner's yes to contact and to the price; the hole sizes compared with the released drawing; the open points below closed, or named to the shop."
+escape: "**Not a proven way out.** These openings are meant as ways out, but that stands on paper only. They may count only after a sample was opened by hand in the dark, with ice and jammed, and a fire engineer agreed."
+loads: ["Pressures are gusts of about 3 seconds at sea level. At 2,600 m they are about a quarter lower, but there the gas in the gap pushes too: count both.", "The pressures come again and again for 25 years. How often is not settled: say what your proof covers."]
+glass_must: ["Strong panes toughened, edges ground, heat-soak tested.", "**A lasting safety mark on every strong pane,** readable after fitting, and the kind of glass, toughened or laminated, readable from outside: rescuers must know which one they can break.", "**The thin middle pane strengthened, or both halves of the gap joined by an opening.** Without one of the two we do not order.", "Two gaps of 12.6 mm, argon at least 90%, heat coatings as the values need.", "Double rim seal, warm spacer, no metal bridge, no breathing tube.", "Sealed at about 1,600 m above the sea, or say at what height.", "No pane may touch another. The big one may bulge up to 20 mm."]
+glass_ask: ["Real weight, and how thick the thin pane is?", "How far may the unit climb, come down and cool before the seal suffers?", "Which plastic sheet between glued panes, and how thick? We count 0.76 mm."]
+glass_papers: ["**Safety glass, for houses and for vehicles:** proof of 16 CFR 1201 Category II or ANSI Z97.1 class A, or of ANSI Z26.1 with its AS number. From memory. By our legal list a US letter of 1972 says that the federal vehicle glass rule does not apply to trailers, but the rules for RVs still want safety glass: a person must settle which mark is needed.", "To ASTM C1048, C1172, E1300 and E2190, or EN 12150, 14449 and 1279. The numbers are from memory: check them before sending.", "What pull in MPa each pane may see, face and edge."]
+frame_must: ["Closed sections of 3.2 mm glass-fibre sheet glued round foam, no metal from inside to outside.", "White, washable, stands salt and sun. Three hollow EPDM seals round the leaf.", "We supply hinges, latches with cables, push bar with flap, pulls, gas spring and contacts. You leave the places flat and glue in our plates.", "Outer corners of the fixed frame rounded to 13 mm, ± 2: the hole has 10 and a square corner would touch it.", "Room for three hinges and three latches in two stages of at least 6.7 kN each. At most 89 N at the bar to open."]
+frame_papers: ["Fire class of sheet, foam and glue.", "A class for tightness against air and driving rain.", "How the glued corners were tried."]
+papers: ["A drawing with real sizes, tolerances and weight before anything is made.", "Price, time, packing, and who pays when it arrives broken.", "Whether the warranty holds on a trailer."]
+arrive: ["Weigh it. Over the most we accept: stop and ask, do not fit.", "Measure width, height and both diagonals."]
+glass_arrive: ["Look at every pane edge and the seal in low light: no chips, no fog, no hair between the panes.", "Read the safety mark of every strong pane against the mark named in the order."]
+fixing: ["How latches and hinges are fixed in the 3.2 mm sheet, and the drawing of the plates: **neither exists yet**", "windows and doors study"]
+sheets:
+  07a-garden-window:
+    title: "Garden window, fixed"
+    what: "One window that never opens, frame and glass. Thought of: Alpen Zenith ZR-6, glass-fibre frame with thin triple glass."
+    rows: [garden]
+    glass: true
+    most: {garden: 92}
+    must: ["Inner side laminated. **It must stay in its frame with both sheets broken,** at the road pull. Two toughened sheets on a soft plastic sheet can sag when both break: propose a stiffer plastic (ionoplast) or one sheet heat-strengthened if it still carries the pressures above, and show it by a test.", "White on both sides. Frame about 89 mm deep, flush with the wall inside, so 48 mm back from the outer face.", "The frame itself holds the glass against the pull, not only the glue of the seal."]
+    open: [["Wind on our own shape. If the simulation finds more pull, the glass gets thicker", "wind simulation"], ["Place of the hole", "layout"]]
+    pieces: {garden: "1"}
+    ask: ["Can the outer pane be 3.9 mm with the others at 3.2?", "Up to which pressure is the frame tried, pull and push?"]
+    lines: B-01
+  07b-glass-units:
+    title: "Glass units for bed windows, bath window and rear glass door"
+    what: "Loose units without a frame: two for the beds and one spare, one for the bath and one spare, one for the rear door."
+    rows: ["bed, sun", bath, rear door]
+    glass: true
+    only_glass: true
+    escape: true
+    must: ["**Beds:** inner side laminated. It may crack, but **with both sheets broken it must stay in its frame** and hold a person who falls against it (100 kg, slowly; ASSUMED). Two toughened sheets on a soft plastic sheet can sag then: propose a stiffer plastic (ionoplast) or one sheet heat-strengthened if it still carries the pressures above, and show it by a test. Nobody is to leave through broken glass.", "**Bath and rear door:** inner side toughened, not laminated.", "**Bath:** frosted or patterned."]
+    pieces: {"bed, sun": "2 and 1 spare", bath: "1 and 1 spare", rear door: "1"}
+    open: [["Broken bed glass under a person: load and test", "windows and doors study"], ["Lower edge of the bath window, 860 mm", "layout"]]
+    ask: ["Is 3.2 mm enough for you at the height of the rear door?", "Frosted on which face, and does that weaken the pane?"]
+    lines: B-11
+  07c-front-door:
+    title: "Front door, solid"
+    what: "One flat leaf with its frame, from the maker of the wall panels or a glass-fibre shop. Opens outwards past 90°, hinges at the front edge (right, seen from outside), push bar, no key needed from inside."
+    rows: [front door]
+    escape: true
+    frame: true
+    size: [906, 2050]
+    kg: [31, 33, 35]
+    factor: 1.7
+    most: {front door: 35}
+    must: ["60 mm foam, skins of glass fibre 1.2 mm outside and 0.8 inside, closed box edges.", "Clear way at least 818 x 1,986 mm. Threshold 20 mm."]
+    pieces: {front door: "1"}
+    open: [["Depth of the frame and its place in the wall", "windows and doors study"], ["Bending of the leaf, dents, heat loss", "windows and doors study"], ["Lock against strangers from outside", "owner"], FIX]
+    ask: ["Is it cheaper cut from the wall panels?", "How flat does it stay with sun outside and 20 °C inside, or frost outside?"]
+    lines: B-02
+  07d-air-flap:
+    title: "Fresh air flap, air in, for the kitchen hood"
+    what: "One insulated flap that lets outdoor air **in** while the hood runs, with frame, spring and 24 V motor. It is no outlet and carries no grease. Hinges at the top, opens outwards to 60°. The motor holds it open; without power the spring shuts it."
+    not_ready: "**Not ready to quote.** Air flow, size and place wait for the climate study."
+    rows: [air flap]
+    size: [500, 200]
+    kg: [2, 3, 5]
+    factor: 1.7
+    most: {air flap: 5}
+    must: ["95 L/s with no more than 6 Pa, insect mesh included.", "One contact says open, one says shut.", "A hand can pull it shut from inside. Shut and latched for the road."]
+    pieces: {air flap: "1"}
+    open: [["Air flow, size, place. **Not in the floor plan yet**", "climate study, layout"], ["Fire class needed so near the hob", "fire study"], ["Motor, spring, latch for the road; weight is a guess", "windows and doors study"]]
+    ask: ["Is there a finished fresh-air flap for cold climates of this size, tight and insulated?", "Does it shut with ice on it?", "Fire class of flap, foam and seals?"]
+    lines: B-13
+  07e-frames:
+    title: "Frames with leaf for bed windows, bath window and rear glass door"
+    what: "Two for the beds, one for the bath, one for the rear door, each a fixed frame with a side-hinged leaf that opens outwards to 100°. The glass comes from sheet 07b."
+    rows: ["bed, sun", bath, rear door]
+    escape: true
+    frame: true
+    most: {"bed, sun": 34, bath: 27, rear door: 47}
+    must: ["Hinges, seen from outside: bed window on the sun side left, bed window on the far side right, bath left, rear door left.", "**Clear way with everything mounted, at least:** beds 774 x 712 mm; bath 484 x 1,072, 457 beside a flap that stands out; rear door 560 x 1,780, 493 at the bar.", "Frame 70 mm deep, set 30 mm back from the outer face, so 37 mm of wall stay inside. Stiffness of the leaf's upright at least 4.0 kN m², rear door 15.", "**Rear door:** two pultruded carbon strips 8 x 7 mm in each upright. Threshold at most 80 mm; 20 is wanted.", "**Beds:** also room inside for the red loop with its rod and the pin that blocks it on the road; nothing to pull outside, and four flat places on each upright for the feet of our bars, that bear 4 kN each.", "**Bath:** stands in the shower, all metal stainless."]
+    pieces: {"bed, sun": "2, mirrored", bath: "1", rear door: "1"}
+    open: [["Shop drawing", "CAD"], ["Push at the bar, ice, red handle: not tried", "sample"], ["Radius in the corners of the holes, 10 mm assumed", "wall study"], FIX]
+    ask: ["How do you glue the corners and the carbon strips, and how do you check them?", "What would one bed window as a sample cost?"]
+    lines: "B-11, with B-03 and B-04 for the hardware"

@@ -1,0 +1,4722 @@
+{
+ "88 km/h|0.00 g|0 m/s|rolls on|no burst|outer front": {
+  "off": 0.0,
+  "folded": false,
+  "load": 1.0000000000022717
+ },
+ "88 km/h|0.00 g|0 m/s|gentle stop|no burst|outer front": {
+  "off": 0.0,
+  "folded": false,
+  "load": 1.000000000000173
+ },
+ "88 km/h|0.00 g|8 m/s|gentle stop|no burst|outer front": {
+  "off": 0.7143828752739191,
+  "folded": false,
+  "load": 1.2844586675421248
+ },
+ "88 km/h|0.00 g|12 m/s|gentle stop|no burst|outer front": {
+  "off": 1.2752508430561857,
+  "folded": false,
+  "load": 1.4500986031625425
+ },
+ "88 km/h|0.00 g|0 m/s|hard stop|no burst|outer front": {
+  "off": 0.0,
+  "folded": false,
+  "load": 1.000000000000173
+ },
+ "88 km/h|0.00 g|0 m/s|rolls on|drags, keeps 20%|outer front": {
+  "off": 0.1261332975262212,
+  "folded": false,
+  "load": 1.799999999999952
+ },
+ "88 km/h|0.00 g|0 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 0.2469066211190187,
+  "folded": false,
+  "load": 1.799999999999952
+ },
+ "88 km/h|0.00 g|8 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 0.6739596948845217,
+  "folded": false,
+  "load": 2.203296334304506
+ },
+ "88 km/h|0.00 g|12 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 1.2205017218399963,
+  "folded": false,
+  "load": 2.4689965702315257
+ },
+ "88 km/h|0.00 g|0 m/s|hard stop|drags, keeps 20%|outer front": {
+  "off": 0.2914862813746418,
+  "folded": false,
+  "load": 1.799999999999952
+ },
+ "88 km/h|0.00 g|0 m/s|rolls on|wheel locks, keeps 20%|outer front": {
+  "off": 0.32934497733093077,
+  "folded": false,
+  "load": 1.799999999999952
+ },
+ "88 km/h|0.00 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.12349988207589097,
+  "folded": false,
+  "load": 1.799999999999952
+ },
+ "88 km/h|0.00 g|8 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.7964759761232509,
+  "folded": false,
+  "load": 2.185508637826143
+ },
+ "88 km/h|0.00 g|12 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 1.3440484408390676,
+  "folded": false,
+  "load": 2.4483796360921937
+ },
+ "88 km/h|0.00 g|0 m/s|hard stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.16334129645112727,
+  "folded": false,
+  "load": 1.799999999999952
+ },
+ "88 km/h|0.00 g|0 m/s|rolls on|drags, keeps 50%|outer front": {
+  "off": 0.31896172261294886,
+  "folded": false,
+  "load": 1.49999999999996
+ },
+ "88 km/h|0.00 g|0 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 0.13550612576014404,
+  "folded": false,
+  "load": 1.49999999999996
+ },
+ "88 km/h|0.00 g|8 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 0.8228449346346223,
+  "folded": false,
+  "load": 1.8467659948684099
+ },
+ "88 km/h|0.00 g|12 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 1.4118563301198999,
+  "folded": false,
+  "load": 2.072337445827103
+ },
+ "88 km/h|0.00 g|0 m/s|hard stop|drags, keeps 50%|outer front": {
+  "off": 0.1798143261337323,
+  "folded": false,
+  "load": 1.49999999999996
+ },
+ "88 km/h|0.00 g|0 m/s|rolls on|wheel locks, keeps 50%|outer front": {
+  "off": 0.8063515597596613,
+  "folded": false,
+  "load": 1.510641629691508
+ },
+ "88 km/h|0.00 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.40827485121741175,
+  "folded": false,
+  "load": 1.49999999999996
+ },
+ "88 km/h|0.00 g|8 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 1.1397139377375751,
+  "folded": false,
+  "load": 1.8148604411738336
+ },
+ "88 km/h|0.00 g|12 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 1.710315282321022,
+  "folded": false,
+  "load": 2.0300852623103727
+ },
+ "88 km/h|0.00 g|0 m/s|hard stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.25246610199142727,
+  "folded": false,
+  "load": 1.49999999999996
+ },
+ "88 km/h|0.00 g|0 m/s|rolls on|drags, keeps 100%|outer front": {
+  "off": 0.6532891647808472,
+  "folded": false,
+  "load": 1.0414231994295373
+ },
+ "88 km/h|0.00 g|0 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 0.3081370983969805,
+  "folded": false,
+  "load": 1.01491157145664
+ },
+ "88 km/h|0.00 g|8 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 1.1056085716841626,
+  "folded": false,
+  "load": 1.2458476979131448
+ },
+ "88 km/h|0.00 g|12 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 1.7622853695474787,
+  "folded": false,
+  "load": 1.3961301091546987
+ },
+ "88 km/h|0.00 g|0 m/s|hard stop|drags, keeps 100%|outer front": {
+  "off": 0.1935505498886808,
+  "folded": false,
+  "load": 1.01491157145664
+ },
+ "88 km/h|0.00 g|0 m/s|rolls on|wheel locks, keeps 100%|outer front": {
+  "off": 1.5599046949896993,
+  "folded": false,
+  "load": 1.0813926886534004
+ },
+ "88 km/h|0.00 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 0.965775040693743,
+  "folded": false,
+  "load": 1.0389379009765516
+ },
+ "88 km/h|0.00 g|8 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 1.7066707102704122,
+  "folded": false,
+  "load": 1.205249079668746
+ },
+ "88 km/h|0.00 g|12 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 2.2810254695016816,
+  "folded": false,
+  "load": 1.3408345349973931
+ },
+ "88 km/h|0.00 g|0 m/s|hard stop|wheel locks, keeps 100%|outer front": {
+  "off": 0.5727720775954408,
+  "folded": false,
+  "load": 1.0377544872834505
+ },
+ "88 km/h|0.00 g|0 m/s|rolls on|drags, keeps 20%|outer rear": {
+  "off": 0.1512624834545121,
+  "folded": false,
+  "load": 1.8814993740121362
+ },
+ "88 km/h|0.00 g|0 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 0.27653720513762214,
+  "folded": false,
+  "load": 1.8814993740121362
+ },
+ "88 km/h|0.00 g|8 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 0.7404989214856696,
+  "folded": false,
+  "load": 2.3835998570749677
+ },
+ "88 km/h|0.00 g|12 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 1.3802366669316095,
+  "folded": false,
+  "load": 2.6863755547477717
+ },
+ "88 km/h|0.00 g|0 m/s|hard stop|drags, keeps 20%|outer rear": {
+  "off": 0.35535097145715633,
+  "folded": false,
+  "load": 1.8814993740121362
+ },
+ "88 km/h|0.00 g|0 m/s|rolls on|wheel locks, keeps 20%|outer rear": {
+  "off": 0.39349183588817904,
+  "folded": false,
+  "load": 1.9034806193899048
+ },
+ "88 km/h|0.00 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.16535670680731884,
+  "folded": false,
+  "load": 1.8699388123191851
+ },
+ "88 km/h|0.00 g|8 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.8878832901797693,
+  "folded": false,
+  "load": 2.36223504284871
+ },
+ "88 km/h|0.00 g|12 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 1.5243199245820414,
+  "folded": false,
+  "load": 2.660508073634817
+ },
+ "88 km/h|0.00 g|0 m/s|hard stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.19523085816334912,
+  "folded": false,
+  "load": 1.866750080385777
+ },
+ "88 km/h|0.00 g|0 m/s|rolls on|drags, keeps 50%|outer rear": {
+  "off": 0.3582070729105087,
+  "folded": false,
+  "load": 1.5622288674099234
+ },
+ "88 km/h|0.00 g|0 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 0.14681406423642746,
+  "folded": false,
+  "load": 1.5332092887223525
+ },
+ "88 km/h|0.00 g|8 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 0.8142640319019436,
+  "folded": false,
+  "load": 1.9440315932915853
+ },
+ "88 km/h|0.00 g|12 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 1.3891976629910743,
+  "folded": false,
+  "load": 2.19298635156178
+ },
+ "88 km/h|0.00 g|0 m/s|hard stop|drags, keeps 50%|outer rear": {
+  "off": 0.20526858850951957,
+  "folded": false,
+  "load": 1.5287217906975592
+ },
+ "88 km/h|0.00 g|0 m/s|rolls on|wheel locks, keeps 50%|outer rear": {
+  "off": 0.9008532808283275,
+  "folded": false,
+  "load": 1.59709135846932
+ },
+ "88 km/h|0.00 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.4577760675789713,
+  "folded": false,
+  "load": 1.567043164779457
+ },
+ "88 km/h|0.00 g|8 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 1.1674480343856333,
+  "folded": false,
+  "load": 1.9056868182572648
+ },
+ "88 km/h|0.00 g|12 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 1.7248531608191868,
+  "folded": false,
+  "load": 2.141776233944471
+ },
+ "88 km/h|0.00 g|0 m/s|hard stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.3074388923068721,
+  "folded": false,
+  "load": 1.5153204718443363
+ },
+ "88 km/h|0.00 g|0 m/s|rolls on|drags, keeps 100%|outer rear": {
+  "off": 0.6594765700524352,
+  "folded": false,
+  "load": 1.0506384370214708
+ },
+ "88 km/h|0.00 g|0 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 0.3155615346360387,
+  "folded": false,
+  "load": 1.0155016613861996
+ },
+ "88 km/h|0.00 g|8 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 0.948741112322059,
+  "folded": false,
+  "load": 1.2515795822917124
+ },
+ "88 km/h|0.00 g|12 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 1.4592594615242918,
+  "folded": false,
+  "load": 1.4058877989754839
+ },
+ "88 km/h|0.00 g|0 m/s|hard stop|drags, keeps 100%|outer rear": {
+  "off": 0.20689434667440879,
+  "folded": false,
+  "load": 1.0155016613861996
+ },
+ "88 km/h|0.00 g|0 m/s|rolls on|wheel locks, keeps 100%|outer rear": {
+  "off": 1.5768356156712255,
+  "folded": false,
+  "load": 1.096093449470807
+ },
+ "88 km/h|0.00 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 0.9786385799249703,
+  "folded": false,
+  "load": 1.0550851470348273
+ },
+ "88 km/h|0.00 g|8 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 1.5836979270223386,
+  "folded": false,
+  "load": 1.2062007355341575
+ },
+ "88 km/h|0.00 g|12 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 2.0435265514247205,
+  "folded": false,
+  "load": 1.3462470091920467
+ },
+ "88 km/h|0.00 g|0 m/s|hard stop|wheel locks, keeps 100%|outer rear": {
+  "off": 0.5937454190667449,
+  "folded": false,
+  "load": 1.039165089430003
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|no burst|outer front": {
+  "off": 0.1364694015172745,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|no burst|outer front": {
+  "off": 0.7453957355394323,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|no burst|outer front": {
+  "off": 0.1977593665861832,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|drags, keeps 20%|outer front": {
+  "off": 0.2590783254722737,
+  "folded": false,
+  "load": 2.1253159243711446
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 0.6053334458196105,
+  "folded": false,
+  "load": 2.1253159243711446
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|drags, keeps 20%|outer front": {
+  "off": 0.2651129184071124,
+  "folded": false,
+  "load": 2.1253159243711446
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 20%|outer front": {
+  "off": 0.4554340748971981,
+  "folded": false,
+  "load": 2.1253159243711446
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.7044177763225434,
+  "folded": false,
+  "load": 2.1253159243711446
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.20307329687557285,
+  "folded": false,
+  "load": 2.1253159243711446
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|drags, keeps 50%|outer front": {
+  "off": 0.4703095999565221,
+  "folded": false,
+  "load": 1.7710966036426203
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 0.6980164345415005,
+  "folded": false,
+  "load": 1.7710966036426203
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|drags, keeps 50%|outer front": {
+  "off": 0.21776199509679373,
+  "folded": false,
+  "load": 1.7710966036426203
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 50%|outer front": {
+  "off": 1.0494993648331956,
+  "folded": false,
+  "load": 1.7710966036426203
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.9448823358256959,
+  "folded": false,
+  "load": 1.7710966036426203
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.196472492856401,
+  "folded": false,
+  "load": 1.7710966036426203
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|drags, keeps 100%|outer front": {
+  "off": 0.9019892722321856,
+  "folded": false,
+  "load": 1.2008374558394133
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 0.8647941120958649,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|drags, keeps 100%|outer front": {
+  "off": 0.1963504681178847,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 100%|outer front": {
+  "off": 1.9564541784301355,
+  "folded": false,
+  "load": 1.1956659195698331
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 1.385032655814939,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 100%|outer front": {
+  "off": 0.22120849102407192,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|drags, keeps 20%|inner front": {
+  "off": 0.16850545513830184,
+  "folded": false,
+  "load": 1.4753341891047191
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 20%|inner front": {
+  "off": 0.9123455425161637,
+  "folded": false,
+  "load": 1.650380948614597
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|drags, keeps 20%|inner front": {
+  "off": 0.4330677136963459,
+  "folded": false,
+  "load": 1.5686786329907776
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 20%|inner front": {
+  "off": 0.34033941047505323,
+  "folded": false,
+  "load": 1.4753341891047191
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 20%|inner front": {
+  "off": 0.8224227515318034,
+  "folded": false,
+  "load": 1.6388211743434842
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 20%|inner front": {
+  "off": 0.3570253293815995,
+  "folded": false,
+  "load": 1.5505295874268246
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|drags, keeps 50%|inner front": {
+  "off": 0.3218769839897959,
+  "folded": false,
+  "load": 1.233187021595857
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 50%|inner front": {
+  "off": 0.8327659296641059,
+  "folded": false,
+  "load": 1.3824525744160228
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|drags, keeps 50%|inner front": {
+  "off": 0.37105669117875095,
+  "folded": false,
+  "load": 1.3093508519585533
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 50%|inner front": {
+  "off": 0.72585863405277,
+  "folded": false,
+  "load": 1.2604319722416168
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 50%|inner front": {
+  "off": 0.5519209242717125,
+  "folded": false,
+  "load": 1.3517880973934244
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 50%|inner front": {
+  "off": 0.24216323707662468,
+  "folded": false,
+  "load": 1.2715101451896513
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|drags, keeps 100%|inner front": {
+  "off": 0.5977701109867439,
+  "folded": false,
+  "load": 1.19804674893507
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 100%|inner front": {
+  "off": 0.6726463097891155,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|drags, keeps 100%|inner front": {
+  "off": 0.2753545588467432,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 100%|inner front": {
+  "off": 1.3045603043912024,
+  "folded": false,
+  "load": 1.2161528655264007
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 100%|inner front": {
+  "off": 0.500590715163753,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 100%|inner front": {
+  "off": 0.18474776762161582,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|drags, keeps 20%|outer rear": {
+  "off": 0.23215217255733478,
+  "folded": false,
+  "load": 2.2244257323285037
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 0.5649082269090968,
+  "folded": false,
+  "load": 2.1524942444550477
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|drags, keeps 20%|outer rear": {
+  "off": 0.3955791021552386,
+  "folded": false,
+  "load": 2.1253159243711446
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 20%|outer rear": {
+  "off": 0.43999603698784995,
+  "folded": false,
+  "load": 2.227997783059933
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.6876756732350486,
+  "folded": false,
+  "load": 2.1253159243711446
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.3055680179764977,
+  "folded": false,
+  "load": 2.1253159243711446
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|drags, keeps 50%|outer rear": {
+  "off": 0.38940426457099875,
+  "folded": false,
+  "load": 1.8256980642067573
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 0.66938422392127,
+  "folded": false,
+  "load": 1.7710966036426203
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|drags, keeps 50%|outer rear": {
+  "off": 0.31128212785688447,
+  "folded": false,
+  "load": 1.7710966036426203
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 50%|outer rear": {
+  "off": 1.020625743289088,
+  "folded": false,
+  "load": 1.8435619812336417
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.9501416821169641,
+  "folded": false,
+  "load": 1.7710966036426203
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.18450669859498703,
+  "folded": false,
+  "load": 1.7710966036426203
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|drags, keeps 100%|outer rear": {
+  "off": 0.6805134547216767,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 0.824138087198321,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|drags, keeps 100%|outer rear": {
+  "off": 0.21893622637958288,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 100%|outer rear": {
+  "off": 1.8005466108656947,
+  "folded": false,
+  "load": 1.1949777649429631
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 1.332146853481845,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 100%|outer rear": {
+  "off": 0.2102508073591025,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|drags, keeps 20%|inner rear": {
+  "off": 0.3031911928661657,
+  "folded": false,
+  "load": 1.5725669447802895
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 20%|inner rear": {
+  "off": 0.9106713322616997,
+  "folded": false,
+  "load": 1.7574137780708246
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|drags, keeps 20%|inner rear": {
+  "off": 0.45419056121409085,
+  "folded": false,
+  "load": 1.6790009501166896
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 20%|inner rear": {
+  "off": 0.5049409897699206,
+  "folded": false,
+  "load": 1.5901232252680495
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 20%|inner rear": {
+  "off": 0.7987820139082942,
+  "folded": false,
+  "load": 1.7443882319689095
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 20%|inner rear": {
+  "off": 0.3590460138312892,
+  "folded": false,
+  "load": 1.6571338884820368
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|drags, keeps 50%|inner rear": {
+  "off": 0.5048401072439219,
+  "folded": false,
+  "load": 1.3086633023579184
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 50%|inner rear": {
+  "off": 0.8083252447853511,
+  "folded": false,
+  "load": 1.4374483910695572
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|drags, keeps 50%|inner rear": {
+  "off": 0.3551964706026638,
+  "folded": false,
+  "load": 1.365214661519058
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 50%|inner rear": {
+  "off": 0.9377491483014637,
+  "folded": false,
+  "load": 1.345190134017367
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 50%|inner rear": {
+  "off": 0.4832683283988217,
+  "folded": false,
+  "load": 1.4041846426068214
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 50%|inner rear": {
+  "off": 0.23700592381248953,
+  "folded": false,
+  "load": 1.322731254177368
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|drags, keeps 100%|inner rear": {
+  "off": 0.7900245531732253,
+  "folded": false,
+  "load": 1.2215182930186603
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 100%|inner rear": {
+  "off": 0.6288700670407934,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|drags, keeps 100%|inner rear": {
+  "off": 0.25344039243816496,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 100%|inner rear": {
+  "off": 1.4684469702721117,
+  "folded": false,
+  "load": 1.2374992853915106
+ },
+ "88 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 100%|inner rear": {
+  "off": 0.594098471758798,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 100%|inner rear": {
+  "off": 0.17599571666335123,
+  "folded": false,
+  "load": 1.1939744372143055
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|no burst|outer front": {
+  "off": 0.24095657658068603,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|no burst|outer front": {
+  "off": 1.1634027576197354,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|no burst|outer front": {
+  "off": 5.510929174991645,
+  "folded": false,
+  "load": 1.5766171529932638
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|no burst|outer front": {
+  "off": 10.506970187303068,
+  "folded": false,
+  "load": 1.7576961692512825
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|no burst|outer front": {
+  "off": 0.31240680911059826,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|drags, keeps 20%|outer front": {
+  "off": 0.39439874765980676,
+  "folded": false,
+  "load": 2.285059898285559
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 1.0303985698809015,
+  "folded": false,
+  "load": 2.285059898285559
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 5.787985103907374,
+  "folded": false,
+  "load": 2.837910875387875
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 10.86985655890328,
+  "folded": false,
+  "load": 3.1638531046523086
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|drags, keeps 20%|outer front": {
+  "off": 0.30797260508927593,
+  "folded": false,
+  "load": 2.285059898285559
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 20%|outer front": {
+  "off": 0.6046043802898566,
+  "folded": false,
+  "load": 2.285059898285559
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 1.131913688971622,
+  "folded": false,
+  "load": 2.285059898285559
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 5.37918735034674,
+  "folded": false,
+  "load": 2.837910875387875
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 9.935827263008548,
+  "folded": false,
+  "load": 3.1638531046523086
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.31263994625294345,
+  "folded": false,
+  "load": 2.285059898285559
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|drags, keeps 50%|outer front": {
+  "off": 0.6132404807403304,
+  "folded": false,
+  "load": 1.9042165819046328
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 1.1271409467825038,
+  "folded": false,
+  "load": 1.9042165819046328
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 5.454488498981846,
+  "folded": false,
+  "load": 2.364925729489896
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 10.097661505368478,
+  "folded": false,
+  "load": 2.6365442538769237
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|drags, keeps 50%|outer front": {
+  "off": 0.3120660020825312,
+  "folded": false,
+  "load": 1.9042165819046328
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 50%|outer front": {
+  "off": 1.249433902905821,
+  "folded": false,
+  "load": 1.9042165819046328
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 1.3559842927124919,
+  "folded": false,
+  "load": 1.9042165819046328
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 4.485408146892496,
+  "folded": false,
+  "load": 2.364925729489896
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 7.763320956798964,
+  "folded": false,
+  "load": 2.6365442538769237
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.32363805318232153,
+  "folded": false,
+  "load": 1.9042165819046328
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|drags, keeps 100%|outer front": {
+  "off": 1.1033731278856749,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 1.2920025032694298,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 4.935742540481442,
+  "folded": false,
+  "load": 1.5766171529932638
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 8.546849261640432,
+  "folded": false,
+  "load": 1.7576961692512825
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|drags, keeps 100%|outer front": {
+  "off": 0.3189447773556253,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 100%|outer front": {
+  "off": 2.24696665641153,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 1.7517164145691027,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 3.8493938806316805,
+  "folded": false,
+  "load": 1.5766171529932638
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 5.870762367028647,
+  "folded": false,
+  "load": 1.7576961692512825
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 100%|outer front": {
+  "off": 0.33880861464746204,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|drags, keeps 20%|inner front": {
+  "off": 0.2585815696819509,
+  "folded": false,
+  "load": 1.3164570167769778
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 20%|inner front": {
+  "off": 1.3414911724408967,
+  "folded": false,
+  "load": 1.6422503668393336
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 20%|inner front": {
+  "off": 6.344504674069412,
+  "folded": false,
+  "load": 1.5766171529932638
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 20%|inner front": {
+  "off": 11.635345294237595,
+  "folded": false,
+  "load": 1.7576961692512825
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|drags, keeps 20%|inner front": {
+  "off": 0.49745490441682705,
+  "folded": false,
+  "load": 1.5669773584729838
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 20%|inner front": {
+  "off": 0.33718268641541727,
+  "folded": false,
+  "load": 1.3314144187012704
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 20%|inner front": {
+  "off": 1.2514042383162973,
+  "folded": false,
+  "load": 1.6333093928663096
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 20%|inner front": {
+  "off": 6.00347046209464,
+  "folded": false,
+  "load": 1.5766171529932638
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 20%|inner front": {
+  "off": 11.254148866105822,
+  "folded": false,
+  "load": 1.7576961692512825
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 20%|inner front": {
+  "off": 0.4316686045124811,
+  "folded": false,
+  "load": 1.5486020450216973
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|drags, keeps 50%|inner front": {
+  "off": 0.32073431243026107,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 50%|inner front": {
+  "off": 1.2628870906188467,
+  "folded": false,
+  "load": 1.377450725404519
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 50%|inner front": {
+  "off": 6.066474495614727,
+  "folded": false,
+  "load": 1.5766171529932638
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 50%|inner front": {
+  "off": 11.315740129397795,
+  "folded": false,
+  "load": 1.7576961692512825
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|drags, keeps 50%|inner front": {
+  "off": 0.4405406075359224,
+  "folded": false,
+  "load": 1.3076758063565033
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 50%|inner front": {
+  "off": 0.694357705129562,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 50%|inner front": {
+  "off": 0.9747159021006269,
+  "folded": false,
+  "load": 1.3503911611644854
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 50%|inner front": {
+  "off": 5.299903839254853,
+  "folded": false,
+  "load": 1.5766171529932638
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 50%|inner front": {
+  "off": 10.380102580056814,
+  "folded": false,
+  "load": 1.7576961692512825
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 50%|inner front": {
+  "off": 0.3635569649328545,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|drags, keeps 100%|inner front": {
+  "off": 0.580127897213913,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 100%|inner front": {
+  "off": 1.1015470840494004,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 100%|inner front": {
+  "off": 5.578731746959306,
+  "folded": false,
+  "load": 1.5766171529932638
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 100%|inner front": {
+  "off": 10.845319628488994,
+  "folded": false,
+  "load": 1.7576961692512825
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|drags, keeps 100%|inner front": {
+  "off": 0.38833492354240207,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 100%|inner front": {
+  "off": 1.2379501077286932,
+  "folded": false,
+  "load": 1.3052961799164293
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 100%|inner front": {
+  "off": 0.541757946208179,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 100%|inner front": {
+  "off": 4.310255591769703,
+  "folded": false,
+  "load": 1.5766171529932638
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 100%|inner front": {
+  "off": 8.841220843088536,
+  "folded": false,
+  "load": 1.7576961692512825
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 100%|inner front": {
+  "off": 0.30268528917650883,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|drags, keeps 20%|outer rear": {
+  "off": 0.3582098204278168,
+  "folded": false,
+  "load": 2.411275749567433
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 0.97839743885595,
+  "folded": false,
+  "load": 2.3225348690919225
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 5.995434670264785,
+  "folded": false,
+  "load": 2.837910875387875
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 11.1536646935009,
+  "folded": false,
+  "load": 3.1638531046523086
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|drags, keeps 20%|outer rear": {
+  "off": 0.44193884057648347,
+  "folded": false,
+  "load": 2.285059898285559
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 20%|outer rear": {
+  "off": 0.6101822632256813,
+  "folded": false,
+  "load": 2.4029212853993798
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 1.1043184058004272,
+  "folded": false,
+  "load": 2.291305248617667
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 5.550863208435487,
+  "folded": false,
+  "load": 2.837910875387875
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 10.149327302496772,
+  "folded": false,
+  "load": 3.1638531046523086
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.3415108340278721,
+  "folded": false,
+  "load": 2.285059898285559
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|drags, keeps 50%|outer rear": {
+  "off": 0.5528236203990673,
+  "folded": false,
+  "load": 1.9694142054713455
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 1.0826450330044963,
+  "folded": false,
+  "load": 1.9042165819046328
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 5.550918323513372,
+  "folded": false,
+  "load": 2.364925729489896
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 10.172695193983941,
+  "folded": false,
+  "load": 2.6365442538769237
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|drags, keeps 50%|outer rear": {
+  "off": 0.34573472525664783,
+  "folded": false,
+  "load": 1.9042165819046328
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 50%|outer rear": {
+  "off": 1.1622611979058775,
+  "folded": false,
+  "load": 1.9667832404977992
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 1.3372568766693576,
+  "folded": false,
+  "load": 1.9042165819046328
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 4.481005039495642,
+  "folded": false,
+  "load": 2.364925729489896
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 7.762606606336988,
+  "folded": false,
+  "load": 2.6365442538769237
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.3019393264624455,
+  "folded": false,
+  "load": 1.9042165819046328
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|drags, keeps 100%|outer rear": {
+  "off": 0.8351257279118158,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 1.2183869054024399,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 4.8171302866083465,
+  "folded": false,
+  "load": 1.5766171529932638
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 8.42920990421078,
+  "folded": false,
+  "load": 1.7576961692512825
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|drags, keeps 100%|outer rear": {
+  "off": 0.35855400169947416,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 100%|outer rear": {
+  "off": 2.0163755117754363,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 1.6453046368309856,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 3.5553836220422568,
+  "folded": false,
+  "load": 1.5766171529932638
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 5.5262675879235985,
+  "folded": false,
+  "load": 1.7576961692512825
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 100%|outer rear": {
+  "off": 0.3205600820919017,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|drags, keeps 20%|inner rear": {
+  "off": 0.36695141935126685,
+  "folded": false,
+  "load": 1.4115746521705843
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 20%|inner rear": {
+  "off": 1.3292999711860034,
+  "folded": false,
+  "load": 1.7468641301624799
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 20%|inner rear": {
+  "off": 6.4642275003166105,
+  "folded": false,
+  "load": 1.6174623098795984
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 20%|inner rear": {
+  "off": 11.810352461526008,
+  "folded": false,
+  "load": 1.7576961692512825
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|drags, keeps 20%|inner rear": {
+  "off": 0.4979313854726115,
+  "folded": false,
+  "load": 1.6763860124876713
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 20%|inner rear": {
+  "off": 0.5504845235209928,
+  "folded": false,
+  "load": 1.4339515558094151
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 20%|inner rear": {
+  "off": 1.2171141698535735,
+  "folded": false,
+  "load": 1.737052537105441
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 20%|inner rear": {
+  "off": 6.086168635140552,
+  "folded": false,
+  "load": 1.6140434086972384
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 20%|inner rear": {
+  "off": 11.40799634861844,
+  "folded": false,
+  "load": 1.7576961692512825
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 20%|inner rear": {
+  "off": 0.4312339328758412,
+  "folded": false,
+  "load": 1.6543733311953617
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|drags, keeps 50%|inner rear": {
+  "off": 0.5644617800698484,
+  "folded": false,
+  "load": 1.3155917624058515
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 50%|inner rear": {
+  "off": 1.224946518951299,
+  "folded": false,
+  "load": 1.431384064455085
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 50%|inner rear": {
+  "off": 6.083419329550338,
+  "folded": false,
+  "load": 1.5766171529932638
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 50%|inner rear": {
+  "off": 11.406612905036354,
+  "folded": false,
+  "load": 1.7576961692512825
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|drags, keeps 50%|inner rear": {
+  "off": 0.42754838258542804,
+  "folded": false,
+  "load": 1.3630028663960945
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 50%|inner rear": {
+  "off": 0.9604945244315104,
+  "folded": false,
+  "load": 1.3301573591943425
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 50%|inner rear": {
+  "off": 0.8924374152318819,
+  "folded": false,
+  "load": 1.4024789665214454
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 50%|inner rear": {
+  "off": 5.329090315951817,
+  "folded": false,
+  "load": 1.5766171529932638
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 50%|inner rear": {
+  "off": 10.442240539675822,
+  "folded": false,
+  "load": 1.7576961692512825
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 50%|inner rear": {
+  "off": 0.3558942243135448,
+  "folded": false,
+  "load": 1.320542344824127
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|drags, keeps 100%|inner rear": {
+  "off": 0.84675795873369,
+  "folded": false,
+  "load": 1.3077004598727626
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 100%|inner rear": {
+  "off": 1.0397782185987126,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 100%|inner rear": {
+  "off": 5.549579208042758,
+  "folded": false,
+  "load": 1.5766171529932638
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 100%|inner rear": {
+  "off": 10.838330457634413,
+  "folded": false,
+  "load": 1.7576961692512825
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|drags, keeps 100%|inner rear": {
+  "off": 0.37556429607508335,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 100%|inner rear": {
+  "off": 1.460726795043854,
+  "folded": false,
+  "load": 1.317432777203651
+ },
+ "88 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 100%|inner rear": {
+  "off": 0.5835567759979199,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 100%|inner rear": {
+  "off": 4.308930759878194,
+  "folded": false,
+  "load": 1.5766171529932638
+ },
+ "88 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 100%|inner rear": {
+  "off": 8.850583070639289,
+  "folded": false,
+  "load": 1.7576961692512825
+ },
+ "88 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 100%|inner rear": {
+  "off": 0.2913321634019894,
+  "folded": false,
+  "load": 1.2914590242599981
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|no burst|outer front": {
+  "off": 0.4000818200228764,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|no burst|outer front": {
+  "off": 1.6166379467415481,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|no burst|outer front": {
+  "off": 0.44115362895888666,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|drags, keeps 20%|outer front": {
+  "off": 0.5876964374143654,
+  "folded": false,
+  "load": 2.4362871761600897
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 1.4930926174938008,
+  "folded": false,
+  "load": 2.4362871761600897
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|drags, keeps 20%|outer front": {
+  "off": 0.45846716536669874,
+  "folded": false,
+  "load": 2.4362871761600897
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 20%|outer front": {
+  "off": 0.8407478831488788,
+  "folded": false,
+  "load": 2.4362871761600897
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 1.5947802739097483,
+  "folded": false,
+  "load": 2.4362871761600897
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.4595328988287406,
+  "folded": false,
+  "load": 2.4362871761600897
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|drags, keeps 50%|outer front": {
+  "off": 0.8500772617168764,
+  "folded": false,
+  "load": 2.0302393134667414
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 1.5923828568339786,
+  "folded": false,
+  "load": 2.0302393134667414
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|drags, keeps 50%|outer front": {
+  "off": 0.4600151094451803,
+  "folded": false,
+  "load": 2.0302393134667414
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 50%|outer front": {
+  "off": 1.5027672064397848,
+  "folded": false,
+  "load": 2.0302393134667414
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 1.7933761395921692,
+  "folded": false,
+  "load": 2.0302393134667414
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.4632270355609194,
+  "folded": false,
+  "load": 2.0302393134667414
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|drags, keeps 100%|outer front": {
+  "off": 1.357771390613891,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 1.74969958029709,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|drags, keeps 100%|outer front": {
+  "off": 0.4633756002076552,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 100%|outer front": {
+  "off": 2.6241200901503134,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 2.134145067472275,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 100%|outer front": {
+  "off": 0.46888214267676176,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|drags, keeps 20%|inner front": {
+  "off": 0.4402672947065298,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 20%|inner front": {
+  "off": 1.808967455952768,
+  "folded": false,
+  "load": 1.6348086832414255
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|drags, keeps 20%|inner front": {
+  "off": 0.5966484681619022,
+  "folded": false,
+  "load": 1.5651222725220864
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 20%|inner front": {
+  "off": 0.44720396744349955,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 20%|inner front": {
+  "off": 1.717262448504357,
+  "folded": false,
+  "load": 1.6280617598967813
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 20%|inner front": {
+  "off": 0.5477196156881519,
+  "folded": false,
+  "load": 1.5469027367587496
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|drags, keeps 50%|inner front": {
+  "off": 0.45366365791676344,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 50%|inner front": {
+  "off": 1.7300483439622667,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|drags, keeps 50%|inner front": {
+  "off": 0.5567562553882794,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 50%|inner front": {
+  "off": 0.6520190844362332,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 50%|inner front": {
+  "off": 1.4335659963544458,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 50%|inner front": {
+  "off": 0.49177909355472593,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|drags, keeps 100%|inner front": {
+  "off": 0.5579836270385385,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 100%|inner front": {
+  "off": 1.5658773272720623,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|drags, keeps 100%|inner front": {
+  "off": 0.527579100137018,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 100%|inner front": {
+  "off": 1.1626915542638017,
+  "folded": false,
+  "load": 1.3936803164219385
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 100%|inner front": {
+  "off": 0.8305649228371976,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 100%|inner front": {
+  "off": 0.43196405685506534,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|drags, keeps 20%|outer rear": {
+  "off": 0.552366342991661,
+  "folded": false,
+  "load": 2.5958082868880434
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 1.4301057347469168,
+  "folded": false,
+  "load": 2.4804425451384753
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|drags, keeps 20%|outer rear": {
+  "off": 0.4813265956240116,
+  "folded": false,
+  "load": 2.4362871761600897
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 20%|outer rear": {
+  "off": 0.8534032560531841,
+  "folded": false,
+  "load": 2.5800184472046337
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 1.556394240048519,
+  "folded": false,
+  "load": 2.4503049453455885
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.4595831262219576,
+  "folded": false,
+  "load": 2.4362871761600897
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|drags, keeps 50%|outer rear": {
+  "off": 0.7866014485114761,
+  "folded": false,
+  "load": 2.1142880052956685
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 1.5306478941657815,
+  "folded": false,
+  "load": 2.0302393134667414
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|drags, keeps 50%|outer rear": {
+  "off": 0.4680844761402909,
+  "folded": false,
+  "load": 2.0302393134667414
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 50%|outer rear": {
+  "off": 1.392760453612084,
+  "folded": false,
+  "load": 2.0914468206998555
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 1.7456682416266744,
+  "folded": false,
+  "load": 2.0302393134667414
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.4326384883086689,
+  "folded": false,
+  "load": 2.0302393134667414
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|drags, keeps 100%|outer rear": {
+  "off": 1.1353571406813217,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 1.6357667538844112,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|drags, keeps 100%|outer rear": {
+  "off": 0.5419290386803937,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 100%|outer rear": {
+  "off": 2.331382562913518,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 1.9661230794388302,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 100%|outer rear": {
+  "off": 0.44068051739623115,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|drags, keeps 20%|inner rear": {
+  "off": 0.41877874289366446,
+  "folded": false,
+  "load": 1.402853417765524
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 20%|inner rear": {
+  "off": 1.7860077862343928,
+  "folded": false,
+  "load": 1.7373220054716145
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|drags, keeps 20%|inner rear": {
+  "off": 0.5997358665283059,
+  "folded": false,
+  "load": 1.6733231055669617
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 20%|inner rear": {
+  "off": 0.5780519966526754,
+  "folded": false,
+  "load": 1.4064327138078558
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 20%|inner rear": {
+  "off": 1.6720619876672345,
+  "folded": false,
+  "load": 1.730161586775307
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 20%|inner rear": {
+  "off": 0.5484571284011963,
+  "folded": false,
+  "load": 1.6514860672335578
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|drags, keeps 50%|inner rear": {
+  "off": 0.6043447395946941,
+  "folded": false,
+  "load": 1.3983944097781036
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 50%|inner rear": {
+  "off": 1.678298700868993,
+  "folded": false,
+  "load": 1.4257059991176628
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|drags, keeps 50%|inner rear": {
+  "off": 0.5447201300434017,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 50%|inner rear": {
+  "off": 0.9624092696272442,
+  "folded": false,
+  "load": 1.4065932542881383
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 50%|inner rear": {
+  "off": 1.3388557832282686,
+  "folded": false,
+  "load": 1.4008354060830779
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 50%|inner rear": {
+  "off": 0.4830685663932286,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|drags, keeps 100%|inner rear": {
+  "off": 0.8798110156952248,
+  "folded": false,
+  "load": 1.3931018518289973
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 100%|inner rear": {
+  "off": 1.4867251329213218,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|drags, keeps 100%|inner rear": {
+  "off": 0.5116648923672642,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 100%|inner rear": {
+  "off": 1.4354301916769145,
+  "folded": false,
+  "load": 1.4074640940101297
+ },
+ "88 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 100%|inner rear": {
+  "off": 0.8044689440820321,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "88 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 100%|inner rear": {
+  "off": 0.41883697567186573,
+  "folded": false,
+  "load": 1.3869419905544444
+ },
+ "72 km/h|0.00 g|0 m/s|rolls on|no burst|outer front": {
+  "off": 0.0,
+  "folded": false,
+  "load": 1.0000000000013591
+ },
+ "72 km/h|0.00 g|0 m/s|gentle stop|no burst|outer front": {
+  "off": 0.0,
+  "folded": false,
+  "load": 1.0000000000005604
+ },
+ "72 km/h|0.00 g|8 m/s|gentle stop|no burst|outer front": {
+  "off": 0.4846423001129174,
+  "folded": false,
+  "load": 1.2091810571981796
+ },
+ "72 km/h|0.00 g|12 m/s|gentle stop|no burst|outer front": {
+  "off": 0.8016313683793221,
+  "folded": false,
+  "load": 1.3144946880813384
+ },
+ "72 km/h|0.00 g|0 m/s|hard stop|no burst|outer front": {
+  "off": 0.0,
+  "folded": false,
+  "load": 1.0000000000005604
+ },
+ "72 km/h|0.00 g|0 m/s|rolls on|drags, keeps 20%|outer front": {
+  "off": 0.11312249144845117,
+  "folded": false,
+  "load": 1.7999999999999903
+ },
+ "72 km/h|0.00 g|0 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 0.2159790987241737,
+  "folded": false,
+  "load": 1.7999999999999903
+ },
+ "72 km/h|0.00 g|8 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 0.4466823091160193,
+  "folded": false,
+  "load": 2.082170309592231
+ },
+ "72 km/h|0.00 g|12 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 0.7417798222879829,
+  "folded": false,
+  "load": 2.257468446271553
+ },
+ "72 km/h|0.00 g|0 m/s|hard stop|drags, keeps 20%|outer front": {
+  "off": 0.1336255918774867,
+  "folded": false,
+  "load": 1.7999999999999903
+ },
+ "72 km/h|0.00 g|0 m/s|rolls on|wheel locks, keeps 20%|outer front": {
+  "off": 0.2944350638589692,
+  "folded": false,
+  "load": 1.7999999999999903
+ },
+ "72 km/h|0.00 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.08793854841853685,
+  "folded": false,
+  "load": 1.7999999999999903
+ },
+ "72 km/h|0.00 g|8 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.5480630360951999,
+  "folded": false,
+  "load": 2.063972790002976
+ },
+ "72 km/h|0.00 g|12 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.8475318219228958,
+  "folded": false,
+  "load": 2.236521852058444
+ },
+ "72 km/h|0.00 g|0 m/s|hard stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.06495363487519419,
+  "folded": false,
+  "load": 1.7999999999999903
+ },
+ "72 km/h|0.00 g|0 m/s|rolls on|drags, keeps 50%|outer front": {
+  "off": 0.284870949138507,
+  "folded": false,
+  "load": 1.4999999999999918
+ },
+ "72 km/h|0.00 g|0 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 0.09913896076583358,
+  "folded": false,
+  "load": 1.4999999999999918
+ },
+ "72 km/h|0.00 g|8 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 0.5620682911988975,
+  "folded": false,
+  "load": 1.7428800489413865
+ },
+ "72 km/h|0.00 g|12 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 0.8787273744982325,
+  "folded": false,
+  "load": 1.8895993970217204
+ },
+ "72 km/h|0.00 g|0 m/s|hard stop|drags, keeps 50%|outer front": {
+  "off": 0.06357855039078239,
+  "folded": false,
+  "load": 1.4999999999999918
+ },
+ "72 km/h|0.00 g|0 m/s|rolls on|wheel locks, keeps 50%|outer front": {
+  "off": 0.7146256341957178,
+  "folded": false,
+  "load": 1.4999999999999918
+ },
+ "72 km/h|0.00 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.3381893453915376,
+  "folded": false,
+  "load": 1.4999999999999918
+ },
+ "72 km/h|0.00 g|8 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.8204240795045145,
+  "folded": false,
+  "load": 1.7115882886791463
+ },
+ "72 km/h|0.00 g|12 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 1.1363519614487836,
+  "folded": false,
+  "load": 1.8494180604233985
+ },
+ "72 km/h|0.00 g|0 m/s|hard stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.18387215264277296,
+  "folded": false,
+  "load": 1.4999999999999918
+ },
+ "72 km/h|0.00 g|0 m/s|rolls on|drags, keeps 100%|outer front": {
+  "off": 0.5792512370328537,
+  "folded": false,
+  "load": 1.0219082682547544
+ },
+ "72 km/h|0.00 g|0 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 0.23951263165598075,
+  "folded": false,
+  "load": 1.0148959023405988
+ },
+ "72 km/h|0.00 g|8 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 0.7714879222044341,
+  "folded": false,
+  "load": 1.1743266866903488
+ },
+ "72 km/h|0.00 g|12 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 1.1189324917466614,
+  "folded": false,
+  "load": 1.2718736012759304
+ },
+ "72 km/h|0.00 g|0 m/s|hard stop|drags, keeps 100%|outer front": {
+  "off": 0.1389115299723847,
+  "folded": false,
+  "load": 1.0148959023405988
+ },
+ "72 km/h|0.00 g|0 m/s|rolls on|wheel locks, keeps 100%|outer front": {
+  "off": 1.363194316744904,
+  "folded": false,
+  "load": 1.041632999647508
+ },
+ "72 km/h|0.00 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 0.8196317339620947,
+  "folded": false,
+  "load": 1.0378793916306486
+ },
+ "72 km/h|0.00 g|8 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 1.2710386573390358,
+  "folded": false,
+  "load": 1.134518666966365
+ },
+ "72 km/h|0.00 g|12 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 1.5826644586503733,
+  "folded": false,
+  "load": 1.2217309952798645
+ },
+ "72 km/h|0.00 g|0 m/s|hard stop|wheel locks, keeps 100%|outer front": {
+  "off": 0.43224573071349354,
+  "folded": false,
+  "load": 1.0378793916306486
+ },
+ "72 km/h|0.00 g|0 m/s|rolls on|drags, keeps 20%|outer rear": {
+  "off": 0.13726853354270954,
+  "folded": false,
+  "load": 1.8813744705775755
+ },
+ "72 km/h|0.00 g|0 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 0.24369745433315287,
+  "folded": false,
+  "load": 1.8813744705775755
+ },
+ "72 km/h|0.00 g|8 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 0.47894070345989487,
+  "folded": false,
+  "load": 2.2462007287497534
+ },
+ "72 km/h|0.00 g|12 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 0.8044087646395701,
+  "folded": false,
+  "load": 2.443018170802956
+ },
+ "72 km/h|0.00 g|0 m/s|hard stop|drags, keeps 20%|outer rear": {
+  "off": 0.16841540287480025,
+  "folded": false,
+  "load": 1.8813744705775755
+ },
+ "72 km/h|0.00 g|0 m/s|rolls on|wheel locks, keeps 20%|outer rear": {
+  "off": 0.35586660930595726,
+  "folded": false,
+  "load": 1.8817312000348585
+ },
+ "72 km/h|0.00 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.11786602996972456,
+  "folded": false,
+  "load": 1.8664151365229684
+ },
+ "72 km/h|0.00 g|8 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.6089537566389974,
+  "folded": false,
+  "load": 2.2189363438960084
+ },
+ "72 km/h|0.00 g|12 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.942916992120955,
+  "folded": false,
+  "load": 2.4165801443266153
+ },
+ "72 km/h|0.00 g|0 m/s|hard stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.08314215709698836,
+  "folded": false,
+  "load": 1.8664151365229684
+ },
+ "72 km/h|0.00 g|0 m/s|rolls on|drags, keeps 50%|outer rear": {
+  "off": 0.32452747298243734,
+  "folded": false,
+  "load": 1.5462089719112415
+ },
+ "72 km/h|0.00 g|0 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 0.10436343421874576,
+  "folded": false,
+  "load": 1.528489218995712
+ },
+ "72 km/h|0.00 g|8 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 0.5608414204573514,
+  "folded": false,
+  "load": 1.8275141784995117
+ },
+ "72 km/h|0.00 g|12 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 0.8685135137327883,
+  "folded": false,
+  "load": 1.9900240578173438
+ },
+ "72 km/h|0.00 g|0 m/s|hard stop|drags, keeps 50%|outer rear": {
+  "off": 0.0758582149394343,
+  "folded": false,
+  "load": 1.528489218995712
+ },
+ "72 km/h|0.00 g|0 m/s|rolls on|wheel locks, keeps 50%|outer rear": {
+  "off": 0.8093093058884198,
+  "folded": false,
+  "load": 1.5603554680254172
+ },
+ "72 km/h|0.00 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.39119843966504786,
+  "folded": false,
+  "load": 1.5308222371853182
+ },
+ "72 km/h|0.00 g|8 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.8671818330397991,
+  "folded": false,
+  "load": 1.7895270284215414
+ },
+ "72 km/h|0.00 g|12 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 1.1813117344986368,
+  "folded": false,
+  "load": 1.9422980139217978
+ },
+ "72 km/h|0.00 g|0 m/s|hard stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.21277328253932432,
+  "folded": false,
+  "load": 1.5021589276232676
+ },
+ "72 km/h|0.00 g|0 m/s|rolls on|drags, keeps 100%|outer rear": {
+  "off": 0.5963056627999761,
+  "folded": false,
+  "load": 1.0276569335389505
+ },
+ "72 km/h|0.00 g|0 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 0.2415211967303815,
+  "folded": false,
+  "load": 1.0155181811784582
+ },
+ "72 km/h|0.00 g|8 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 0.6880030005872714,
+  "folded": false,
+  "load": 1.178117338831823
+ },
+ "72 km/h|0.00 g|12 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 0.9668542503300599,
+  "folded": false,
+  "load": 1.279595038204524
+ },
+ "72 km/h|0.00 g|0 m/s|hard stop|drags, keeps 100%|outer rear": {
+  "off": 0.14293539256112966,
+  "folded": false,
+  "load": 1.0155181811784582
+ },
+ "72 km/h|0.00 g|0 m/s|rolls on|wheel locks, keeps 100%|outer rear": {
+  "off": 1.4018336691166529,
+  "folded": false,
+  "load": 1.0513542412936545
+ },
+ "72 km/h|0.00 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 0.8433942112521023,
+  "folded": false,
+  "load": 1.0393234579816948
+ },
+ "72 km/h|0.00 g|8 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 1.2270214116117188,
+  "folded": false,
+  "load": 1.1333273703680609
+ },
+ "72 km/h|0.00 g|12 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 1.486126403127884,
+  "folded": false,
+  "load": 1.223927734806532
+ },
+ "72 km/h|0.00 g|0 m/s|hard stop|wheel locks, keeps 100%|outer rear": {
+  "off": 0.4425155734883774,
+  "folded": false,
+  "load": 1.0393234579816948
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|no burst|outer front": {
+  "off": 0.09664362065353771,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|no burst|outer front": {
+  "off": 0.506158202708491,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|no burst|outer front": {
+  "off": 0.1258928247469271,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|drags, keeps 20%|outer front": {
+  "off": 0.19032168999387977,
+  "folded": false,
+  "load": 2.1268249241881447
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 0.38467170052950905,
+  "folded": false,
+  "load": 2.1268249241881447
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|drags, keeps 20%|outer front": {
+  "off": 0.16531532487084633,
+  "folded": false,
+  "load": 2.1268249241881447
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 20%|outer front": {
+  "off": 0.4287088425296588,
+  "folded": false,
+  "load": 2.1268249241881447
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.4809114366864833,
+  "folded": false,
+  "load": 2.1268249241881447
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.15696232028795976,
+  "folded": false,
+  "load": 2.1268249241881447
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|drags, keeps 50%|outer front": {
+  "off": 0.4411047174746159,
+  "folded": false,
+  "load": 1.7723541034901207
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 0.4822193976557969,
+  "folded": false,
+  "load": 1.7723541034901207
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|drags, keeps 50%|outer front": {
+  "off": 0.16365826090941482,
+  "folded": false,
+  "load": 1.7723541034901207
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 50%|outer front": {
+  "off": 0.9864843059025361,
+  "folded": false,
+  "load": 1.7723541034901207
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.7201671328160728,
+  "folded": false,
+  "load": 1.7723541034901207
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.14300588000156722,
+  "folded": false,
+  "load": 1.7723541034901207
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|drags, keeps 100%|outer front": {
+  "off": 0.8460961987563564,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 0.6544990430500093,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|drags, keeps 100%|outer front": {
+  "off": 0.17343733174749332,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 100%|outer front": {
+  "off": 1.8201768395866225,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 1.0226254047468046,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 100%|outer front": {
+  "off": 0.14387490841102135,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|drags, keeps 20%|inner front": {
+  "off": 0.15123046816813712,
+  "folded": false,
+  "load": 1.4737899015158842
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 20%|inner front": {
+  "off": 0.7984082248153186,
+  "folded": false,
+  "load": 1.6619799361943817
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|drags, keeps 20%|inner front": {
+  "off": 0.23918075598862742,
+  "folded": false,
+  "load": 1.5668189886904786
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 20%|inner front": {
+  "off": 0.29510496034043854,
+  "folded": false,
+  "load": 1.4737899015158842
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 20%|inner front": {
+  "off": 0.6432889370609587,
+  "folded": false,
+  "load": 1.6438394343752523
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 20%|inner front": {
+  "off": 0.1998605803049145,
+  "folded": false,
+  "load": 1.5490145675864442
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|drags, keeps 50%|inner front": {
+  "off": 0.2782666166327772,
+  "folded": false,
+  "load": 1.235558097529607
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 50%|inner front": {
+  "off": 0.6645296412410175,
+  "folded": false,
+  "load": 1.3875504695596415
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|drags, keeps 50%|inner front": {
+  "off": 0.20719868665378272,
+  "folded": false,
+  "load": 1.3080767769885544
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 50%|inner front": {
+  "off": 0.6104186733843449,
+  "folded": false,
+  "load": 1.2627218231677773
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 50%|inner front": {
+  "off": 0.33246548220523664,
+  "folded": false,
+  "load": 1.350184680486697
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 50%|inner front": {
+  "off": 0.1563519827165578,
+  "folded": false,
+  "load": 1.2713607377791076
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|drags, keeps 100%|inner front": {
+  "off": 0.5040345286870433,
+  "folded": false,
+  "load": 1.197059462328463
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 100%|inner front": {
+  "off": 0.4347013722826887,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|drags, keeps 100%|inner front": {
+  "off": 0.17017349553401573,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 100%|inner front": {
+  "off": 1.0719560270524653,
+  "folded": false,
+  "load": 1.2134626588248991
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 100%|inner front": {
+  "off": 0.28628685416407507,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 100%|inner front": {
+  "off": 0.14226811068954248,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|drags, keeps 20%|outer rear": {
+  "off": 0.16577545847866304,
+  "folded": false,
+  "load": 2.223452086830531
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 0.35922359472778,
+  "folded": false,
+  "load": 2.152273875754789
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|drags, keeps 20%|outer rear": {
+  "off": 0.18807082744660875,
+  "folded": false,
+  "load": 2.1268249241881447
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 20%|outer rear": {
+  "off": 0.4255026061020999,
+  "folded": false,
+  "load": 2.2144844359814595
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.4476312899716959,
+  "folded": false,
+  "load": 2.1268249241881447
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.17796104437235272,
+  "folded": false,
+  "load": 2.1268249241881447
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|drags, keeps 50%|outer rear": {
+  "off": 0.35102388160311193,
+  "folded": false,
+  "load": 1.8181389674679815
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 0.4196529971002292,
+  "folded": false,
+  "load": 1.7723541034901207
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|drags, keeps 50%|outer rear": {
+  "off": 0.18513033098247433,
+  "folded": false,
+  "load": 1.7723541034901207
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 50%|outer rear": {
+  "off": 0.9839028050734555,
+  "folded": false,
+  "load": 1.8088543407705033
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.6993865310221281,
+  "folded": false,
+  "load": 1.7723541034901207
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.16066673028569767,
+  "folded": false,
+  "load": 1.7723541034901207
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|drags, keeps 100%|outer rear": {
+  "off": 0.6699339333528656,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 0.5603513134248033,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|drags, keeps 100%|outer rear": {
+  "off": 0.19672569207830293,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 100%|outer rear": {
+  "off": 1.7360551874538146,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 0.9607916125031579,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 100%|outer rear": {
+  "off": 0.14233812100587784,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|drags, keeps 20%|inner rear": {
+  "off": 0.2767719814324323,
+  "folded": false,
+  "load": 1.5716693958855816
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 20%|inner rear": {
+  "off": 0.7900499925496547,
+  "folded": false,
+  "load": 1.7736852305227664
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|drags, keeps 20%|inner rear": {
+  "off": 0.2489898624315856,
+  "folded": false,
+  "load": 1.6763640762744991
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 20%|inner rear": {
+  "off": 0.44698292959668606,
+  "folded": false,
+  "load": 1.5620249789206149
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 20%|inner rear": {
+  "off": 0.6029433183986725,
+  "folded": false,
+  "load": 1.7522236833814888
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 20%|inner rear": {
+  "off": 0.1985630187480183,
+  "folded": false,
+  "load": 1.655141885771752
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|drags, keeps 50%|inner rear": {
+  "off": 0.4483540847801919,
+  "folded": false,
+  "load": 1.286025114885873
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 50%|inner rear": {
+  "off": 0.6118576607709656,
+  "folded": false,
+  "load": 1.4440122816301155
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|drags, keeps 50%|inner rear": {
+  "off": 0.19679224952335517,
+  "folded": false,
+  "load": 1.3641465706457414
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 50%|inner rear": {
+  "off": 0.8055919954079513,
+  "folded": false,
+  "load": 1.311287587621406
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 50%|inner rear": {
+  "off": 0.30313900420202344,
+  "folded": false,
+  "load": 1.4021872031359102
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 50%|inner rear": {
+  "off": 0.15136952356539268,
+  "folded": false,
+  "load": 1.3233112945424852
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|drags, keeps 100%|inner rear": {
+  "off": 0.6850912386351524,
+  "folded": false,
+  "load": 1.2071753557997613
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 100%|inner rear": {
+  "off": 0.361257451578922,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|drags, keeps 100%|inner rear": {
+  "off": 0.16188333512661757,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 100%|inner rear": {
+  "off": 1.2259350909979503,
+  "folded": false,
+  "load": 1.223495592137993
+ },
+ "72 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 100%|inner rear": {
+  "off": 0.3576627529299117,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 100%|inner rear": {
+  "off": 0.15180953980183176,
+  "folded": false,
+  "load": 1.1938374624884323
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|no burst|outer front": {
+  "off": 0.15224599455564203,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|no burst|outer front": {
+  "off": 0.7822219916351401,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|no burst|outer front": {
+  "off": 2.78204862994977,
+  "folded": false,
+  "load": 1.4981272231304712
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|no burst|outer front": {
+  "off": 4.386941362184274,
+  "folded": false,
+  "load": 1.6184518220009694
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|no burst|outer front": {
+  "off": 0.20016192012730016,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|drags, keeps 20%|outer front": {
+  "off": 0.25884170761526093,
+  "folded": false,
+  "load": 2.2873275159891464
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 0.6969844328373256,
+  "folded": false,
+  "load": 2.2873275159891464
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 3.028954318123567,
+  "folded": false,
+  "load": 2.6966290016348484
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 4.759925060156576,
+  "folded": false,
+  "load": 2.9132132796017447
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|drags, keeps 20%|outer front": {
+  "off": 0.2522182103161299,
+  "folded": false,
+  "load": 2.2873275159891464
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 20%|outer front": {
+  "off": 0.5325626546317608,
+  "folded": false,
+  "load": 2.2873275159891464
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.7772724575674488,
+  "folded": false,
+  "load": 2.2873275159891464
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 2.7272797619528433,
+  "folded": false,
+  "load": 2.6966290016348484
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 4.224451051207211,
+  "folded": false,
+  "load": 2.9132132796017447
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.24148502792127147,
+  "folded": false,
+  "load": 2.2873275159891464
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|drags, keeps 50%|outer front": {
+  "off": 0.558812394293227,
+  "folded": false,
+  "load": 1.9061062633242887
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 0.7867901049489774,
+  "folded": false,
+  "load": 1.9061062633242887
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 2.778769824970226,
+  "folded": false,
+  "load": 2.247190834695707
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 4.317854027634155,
+  "folded": false,
+  "load": 2.427677733001454
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|drags, keeps 50%|outer front": {
+  "off": 0.25020230924593534,
+  "folded": false,
+  "load": 1.9061062633242887
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 50%|outer front": {
+  "off": 1.1942579865067842,
+  "folded": false,
+  "load": 1.9061062633242887
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.9878979160777703,
+  "folded": false,
+  "load": 1.9061062633242887
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 2.269462555855995,
+  "folded": false,
+  "load": 2.247190834695707
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 3.362125103364633,
+  "folded": false,
+  "load": 2.427677733001454
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.22413820421434139,
+  "folded": false,
+  "load": 1.9061062633242887
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|drags, keeps 100%|outer front": {
+  "off": 1.048168094019161,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 0.9463489996626322,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 2.475001498604996,
+  "folded": false,
+  "load": 1.4981272231304712
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 3.720093915759435,
+  "folded": false,
+  "load": 1.6184518220009694
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|drags, keeps 100%|outer front": {
+  "off": 0.2748195997070866,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 100%|outer front": {
+  "off": 2.142125555670191,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 1.242861015266783,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 2.100782912203698,
+  "folded": false,
+  "load": 1.4981272231304712
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 2.7343566582297854,
+  "folded": false,
+  "load": 1.6184518220009694
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 100%|outer front": {
+  "off": 0.22054474017335224,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|drags, keeps 20%|inner front": {
+  "off": 0.1730303566080238,
+  "folded": false,
+  "load": 1.3141069355705248
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 20%|inner front": {
+  "off": 1.1267994506206946,
+  "folded": false,
+  "load": 1.6591678208922684
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 20%|inner front": {
+  "off": 3.3220441980229793,
+  "folded": false,
+  "load": 1.5697914390461651
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 20%|inner front": {
+  "off": 5.209835645168397,
+  "folded": false,
+  "load": 1.6184518220009694
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|drags, keeps 20%|inner front": {
+  "off": 0.28351884851781506,
+  "folded": false,
+  "load": 1.564510395953152
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 20%|inner front": {
+  "off": 0.2927880607646216,
+  "folded": false,
+  "load": 1.3408963138212586
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 20%|inner front": {
+  "off": 0.9577888831651649,
+  "folded": false,
+  "load": 1.6410759219371116
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 20%|inner front": {
+  "off": 3.05186981491579,
+  "folded": false,
+  "load": 1.5524593363275048
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 20%|inner front": {
+  "off": 4.859917320361717,
+  "folded": false,
+  "load": 1.6184518220009694
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 20%|inner front": {
+  "off": 0.2633825981175164,
+  "folded": false,
+  "load": 1.5469232955353496
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|drags, keeps 50%|inner front": {
+  "off": 0.2769642508418997,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 50%|inner front": {
+  "off": 0.9823396146397272,
+  "folded": false,
+  "load": 1.3851458204638185
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 50%|inner front": {
+  "off": 3.0937307276333,
+  "folded": false,
+  "load": 1.4981272231304712
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 50%|inner front": {
+  "off": 4.918122874651488,
+  "folded": false,
+  "load": 1.6184518220009694
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|drags, keeps 50%|inner front": {
+  "off": 0.2675518717828709,
+  "folded": false,
+  "load": 1.3067105217571795
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 50%|inner front": {
+  "off": 0.5746636499698639,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 50%|inner front": {
+  "off": 0.5857593308627429,
+  "folded": false,
+  "load": 1.3479187311811998
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 50%|inner front": {
+  "off": 2.603352042476132,
+  "folded": false,
+  "load": 1.4981272231304712
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 50%|inner front": {
+  "off": 4.251964685108959,
+  "folded": false,
+  "load": 1.6184518220009694
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 50%|inner front": {
+  "off": 0.23202630597398866,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|drags, keeps 100%|inner front": {
+  "off": 0.48157028744174113,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 100%|inner front": {
+  "off": 0.73496061725956,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 100%|inner front": {
+  "off": 2.7830139287667066,
+  "folded": false,
+  "load": 1.4981272231304712
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 100%|inner front": {
+  "off": 4.513448686546269,
+  "folded": false,
+  "load": 1.6184518220009694
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|drags, keeps 100%|inner front": {
+  "off": 0.2509941062511416,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 100%|inner front": {
+  "off": 0.9902799872215837,
+  "folded": false,
+  "load": 1.30445196915611
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 100%|inner front": {
+  "off": 0.3877057178897303,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 100%|inner front": {
+  "off": 2.0976663184830215,
+  "folded": false,
+  "load": 1.4981272231304712
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 100%|inner front": {
+  "off": 3.502909112258749,
+  "folded": false,
+  "load": 1.6184518220009694
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 100%|inner front": {
+  "off": 0.21394206380426795,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|drags, keeps 20%|outer rear": {
+  "off": 0.24425392299644955,
+  "folded": false,
+  "load": 2.4112345163680775
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 0.6231300508119944,
+  "folded": false,
+  "load": 2.321766028281116
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 3.1981653333027396,
+  "folded": false,
+  "load": 2.6966290016348484
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 5.051259326684544,
+  "folded": false,
+  "load": 2.9132132796017447
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|drags, keeps 20%|outer rear": {
+  "off": 0.2977078464460874,
+  "folded": false,
+  "load": 2.2873275159891464
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 20%|outer rear": {
+  "off": 0.513735401437657,
+  "folded": false,
+  "load": 2.3928243344332403
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.7220911538543646,
+  "folded": false,
+  "load": 2.289750091271692
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 2.8419688879529303,
+  "folded": false,
+  "load": 2.6966290016348484
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 4.41867231655587,
+  "folded": false,
+  "load": 2.9132132796017447
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.2831594811381706,
+  "folded": false,
+  "load": 2.2873275159891464
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|drags, keeps 50%|outer rear": {
+  "off": 0.4603423841567178,
+  "folded": false,
+  "load": 1.9645312967388515
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 0.6864375698058325,
+  "folded": false,
+  "load": 1.9061062633242887
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 2.842109936608125,
+  "folded": false,
+  "load": 2.247190834695707
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 4.424849031498297,
+  "folded": false,
+  "load": 2.427677733001454
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|drags, keeps 50%|outer rear": {
+  "off": 0.2907859983587855,
+  "folded": false,
+  "load": 1.9061062633242887
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 50%|outer rear": {
+  "off": 1.1526507616536605,
+  "folded": false,
+  "load": 1.9351224221077912
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.9281355968795424,
+  "folded": false,
+  "load": 1.9061062633242887
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 2.2704583124095734,
+  "folded": false,
+  "load": 2.247190834695707
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 3.3876695894963973,
+  "folded": false,
+  "load": 2.427677733001454
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.2568283454464222,
+  "folded": false,
+  "load": 1.9061062633242887
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|drags, keeps 100%|outer rear": {
+  "off": 0.7991184280726884,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 0.7900898308246269,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 2.414266214483945,
+  "folded": false,
+  "load": 1.4981272231304712
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 3.6623782181277704,
+  "folded": false,
+  "load": 1.6184518220009694
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|drags, keeps 100%|outer rear": {
+  "off": 0.31853652384683073,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 100%|outer rear": {
+  "off": 2.014472923744563,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 1.1328964525511083,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 1.8831169448051241,
+  "folded": false,
+  "load": 1.4981272231304712
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 2.4891085691914725,
+  "folded": false,
+  "load": 1.6184518220009694
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 100%|outer rear": {
+  "off": 0.2418126417426265,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|drags, keeps 20%|inner rear": {
+  "off": 0.33774624324161096,
+  "folded": false,
+  "load": 1.4112806119728165
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 20%|inner rear": {
+  "off": 1.101412169123364,
+  "folded": false,
+  "load": 1.7701976435211009
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 20%|inner rear": {
+  "off": 3.4153748081584183,
+  "folded": false,
+  "load": 1.6727317851191594
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 20%|inner rear": {
+  "off": 5.373505482633703,
+  "folded": false,
+  "load": 1.6184518220009694
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|drags, keeps 20%|inner rear": {
+  "off": 0.28504413880637003,
+  "folded": false,
+  "load": 1.6731510612031282
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 20%|inner rear": {
+  "off": 0.4885859703883284,
+  "folded": false,
+  "load": 1.422973875788242
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 20%|inner rear": {
+  "off": 0.899247784259785,
+  "folded": false,
+  "load": 1.7488699690421623
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 20%|inner rear": {
+  "off": 3.127854724389266,
+  "folded": false,
+  "load": 1.652263984439391
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 20%|inner rear": {
+  "off": 4.981874026358071,
+  "folded": false,
+  "load": 1.6184518220009694
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 20%|inner rear": {
+  "off": 0.2649821013707765,
+  "folded": false,
+  "load": 1.6526001549361904
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|drags, keeps 50%|inner rear": {
+  "off": 0.5018575876271143,
+  "folded": false,
+  "load": 1.3105901784827554
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 50%|inner rear": {
+  "off": 0.9052540128519126,
+  "folded": false,
+  "load": 1.441269384402895
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 50%|inner rear": {
+  "off": 3.12983909928019,
+  "folded": false,
+  "load": 1.4981272231304712
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 50%|inner rear": {
+  "off": 4.984272364424186,
+  "folded": false,
+  "load": 1.6184518220009694
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|drags, keeps 50%|inner rear": {
+  "off": 0.2631694915403955,
+  "folded": false,
+  "load": 1.3623472347727084
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 50%|inner rear": {
+  "off": 0.8161730089381081,
+  "folded": false,
+  "load": 1.3174044283270157
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 50%|inner rear": {
+  "off": 0.5178441477941647,
+  "folded": false,
+  "load": 1.3996463347937034
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 50%|inner rear": {
+  "off": 2.6181598590939075,
+  "folded": false,
+  "load": 1.4981272231304712
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 50%|inner rear": {
+  "off": 4.283603948846974,
+  "folded": false,
+  "load": 1.6184518220009694
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 50%|inner rear": {
+  "off": 0.22458100046986829,
+  "folded": false,
+  "load": 1.3219109364816124
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|drags, keeps 100%|inner rear": {
+  "off": 0.7269469097402066,
+  "folded": false,
+  "load": 1.302427908165679
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 100%|inner rear": {
+  "off": 0.6229402850151473,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|drags, keeps 100%|inner rear": {
+  "off": 2.7706950575449696,
+  "folded": false,
+  "load": 1.4981272231304712
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|drags, keeps 100%|inner rear": {
+  "off": 4.501514955890769,
+  "folded": false,
+  "load": 1.6184518220009694
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|drags, keeps 100%|inner rear": {
+  "off": 0.2399555875232977,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 100%|inner rear": {
+  "off": 1.1934057380738068,
+  "folded": false,
+  "load": 1.317393786954796
+ },
+ "72 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 100%|inner rear": {
+  "off": 0.374617920535286,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.15 g|8 m/s|gentle stop|wheel locks, keeps 100%|inner rear": {
+  "off": 2.0869777139985786,
+  "folded": false,
+  "load": 1.4981272231304712
+ },
+ "72 km/h|0.15 g|12 m/s|gentle stop|wheel locks, keeps 100%|inner rear": {
+  "off": 3.4944147787796567,
+  "folded": false,
+  "load": 1.6184518220009694
+ },
+ "72 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 100%|inner rear": {
+  "off": 0.22553966066357134,
+  "folded": false,
+  "load": 1.2907273634135215
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|no burst|outer front": {
+  "off": 0.21510853271735186,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|no burst|outer front": {
+  "off": 1.0806225262224984,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|no burst|outer front": {
+  "off": 0.28217016747416324,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|drags, keeps 20%|outer front": {
+  "off": 0.36450728622304496,
+  "folded": false,
+  "load": 2.4439945740411253
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 1.030448181734215,
+  "folded": false,
+  "load": 2.4439945740411253
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|drags, keeps 20%|outer front": {
+  "off": 0.3622873419979271,
+  "folded": false,
+  "load": 2.4439945740411253
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 20%|outer front": {
+  "off": 0.6755626849150929,
+  "folded": false,
+  "load": 2.4439945740411253
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 1.0936726383906716,
+  "folded": false,
+  "load": 2.4439945740411253
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.34784964003142704,
+  "folded": false,
+  "load": 2.4439945740411253
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|drags, keeps 50%|outer front": {
+  "off": 0.7147323813148887,
+  "folded": false,
+  "load": 2.036662145034271
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 1.112927000612757,
+  "folded": false,
+  "load": 2.036662145034271
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|drags, keeps 50%|outer front": {
+  "off": 0.3577878109365997,
+  "folded": false,
+  "load": 2.036662145034271
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 50%|outer front": {
+  "off": 1.45288254319712,
+  "folded": false,
+  "load": 2.036662145034271
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 1.2734270850047267,
+  "folded": false,
+  "load": 2.036662145034271
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.32361778236605687,
+  "folded": false,
+  "load": 2.036662145034271
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|drags, keeps 100%|outer front": {
+  "off": 1.3005156103650677,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 1.2595489727148106,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|drags, keeps 100%|outer front": {
+  "off": 0.4029845784450856,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 100%|outer front": {
+  "off": 2.530270720964637,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 1.472971127257864,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 100%|outer front": {
+  "off": 0.3207656490205295,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|drags, keeps 20%|inner front": {
+  "off": 0.2380154325953754,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 20%|inner front": {
+  "off": 1.479838922128181,
+  "folded": false,
+  "load": 1.6562906461226545
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|drags, keeps 20%|inner front": {
+  "off": 0.3658220980094029,
+  "folded": false,
+  "load": 1.5627653978635692
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 20%|inner front": {
+  "off": 0.28759918154500497,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 20%|inner front": {
+  "off": 1.2987376813021,
+  "folded": false,
+  "load": 1.638215702179091
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 20%|inner front": {
+  "off": 0.3475509144968498,
+  "folded": false,
+  "load": 1.5457502281229645
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|drags, keeps 50%|inner front": {
+  "off": 0.2784993861144187,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 50%|inner front": {
+  "off": 1.325535205482879,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|drags, keeps 50%|inner front": {
+  "off": 0.351567545957721,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 50%|inner front": {
+  "off": 0.5348294383751977,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 50%|inner front": {
+  "off": 0.9007934623989513,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 50%|inner front": {
+  "off": 0.31162079263387454,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|drags, keeps 100%|inner front": {
+  "off": 0.45911242716371703,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 100%|inner front": {
+  "off": 1.0617355433739704,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|drags, keeps 100%|inner front": {
+  "off": 0.3423983684885741,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 100%|inner front": {
+  "off": 0.9102941853973334,
+  "folded": false,
+  "load": 1.3938742234019055
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 100%|inner front": {
+  "off": 0.5650901152915822,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 100%|inner front": {
+  "off": 0.2921588328445637,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|drags, keeps 20%|outer rear": {
+  "off": 0.3729219957808425,
+  "folded": false,
+  "load": 2.6004530394678826
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 0.9347393233066441,
+  "folded": false,
+  "load": 2.484541521443136
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|drags, keeps 20%|outer rear": {
+  "off": 0.43747849992996635,
+  "folded": false,
+  "load": 2.4439945740411253
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 20%|outer rear": {
+  "off": 0.6889979828243895,
+  "folded": false,
+  "load": 2.575502422069535
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 1.0132998900310497,
+  "folded": false,
+  "load": 2.4511814286276756
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.41613972592168125,
+  "folded": false,
+  "load": 2.4439945740411253
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|drags, keeps 50%|outer rear": {
+  "off": 0.6224084336163855,
+  "folded": false,
+  "load": 2.113791318578107
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 0.9688231857553262,
+  "folded": false,
+  "load": 2.036662145034271
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|drags, keeps 50%|outer rear": {
+  "off": 0.42349362477165187,
+  "folded": false,
+  "load": 2.036662145034271
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 50%|outer rear": {
+  "off": 1.3892899600641329,
+  "folded": false,
+  "load": 2.066517503481286
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 1.1680417301023454,
+  "folded": false,
+  "load": 2.036662145034271
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.375955532960063,
+  "folded": false,
+  "load": 2.036662145034271
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|drags, keeps 100%|outer rear": {
+  "off": 1.0468122280213663,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 1.0294665480276706,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|drags, keeps 100%|outer rear": {
+  "off": 0.48026613853667754,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 100%|outer rear": {
+  "off": 2.386462328855032,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 1.3082723940361234,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 100%|outer rear": {
+  "off": 0.3671095331133074,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|drags, keeps 20%|inner rear": {
+  "off": 0.3825987209357038,
+  "folded": false,
+  "load": 1.4056499061345293
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 20%|inner rear": {
+  "off": 1.4376413285000638,
+  "folded": false,
+  "load": 1.766765510385998
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|drags, keeps 20%|inner rear": {
+  "off": 0.3691458823035987,
+  "folded": false,
+  "load": 1.670854992192709
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 20%|inner rear": {
+  "off": 0.5149323353751072,
+  "folded": false,
+  "load": 1.4073007622910478
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 20%|inner rear": {
+  "off": 1.222457474424175,
+  "folded": false,
+  "load": 1.7455755363071557
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 20%|inner rear": {
+  "off": 0.3479667158414941,
+  "folded": false,
+  "load": 1.650876795203557
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|drags, keeps 50%|inner rear": {
+  "off": 0.537208478691042,
+  "folded": false,
+  "load": 1.4005753560762582
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 50%|inner rear": {
+  "off": 1.2260612352880003,
+  "folded": false,
+  "load": 1.4385915455867517
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|drags, keeps 50%|inner rear": {
+  "off": 0.3454225727475091,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 50%|inner rear": {
+  "off": 0.8128535955694645,
+  "folded": false,
+  "load": 1.4063559750645553
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 50%|inner rear": {
+  "off": 0.7568715966090735,
+  "folded": false,
+  "load": 1.3969908611002513
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 50%|inner rear": {
+  "off": 0.30332313263957644,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|drags, keeps 100%|inner rear": {
+  "off": 0.7500161750501491,
+  "folded": false,
+  "load": 1.3949880324490116
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 100%|inner rear": {
+  "off": 0.9219734101986603,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|drags, keeps 100%|inner rear": {
+  "off": 0.32812612799958174,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 100%|inner rear": {
+  "off": 1.1532482635936674,
+  "folded": false,
+  "load": 1.408580310539586
+ },
+ "72 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 100%|inner rear": {
+  "off": 0.5496506633773492,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "72 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 100%|inner rear": {
+  "off": 0.30463552659782067,
+  "folded": false,
+  "load": 1.3878043523231431
+ },
+ "56 km/h|0.00 g|0 m/s|rolls on|no burst|outer front": {
+  "off": 0.0,
+  "folded": false,
+  "load": 1.00000000000048
+ },
+ "56 km/h|0.00 g|0 m/s|gentle stop|no burst|outer front": {
+  "off": 0.0,
+  "folded": false,
+  "load": 1.00000000000048
+ },
+ "56 km/h|0.00 g|0 m/s|hard stop|no burst|outer front": {
+  "off": 0.0,
+  "folded": false,
+  "load": 1.00000000000048
+ },
+ "56 km/h|0.00 g|0 m/s|rolls on|drags, keeps 20%|outer front": {
+  "off": 0.10131328413936654,
+  "folded": false,
+  "load": 1.7999999999998384
+ },
+ "56 km/h|0.00 g|0 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 0.13794876269617418,
+  "folded": false,
+  "load": 1.7999999999998384
+ },
+ "56 km/h|0.00 g|0 m/s|hard stop|drags, keeps 20%|outer front": {
+  "off": 0.02879137507313243,
+  "folded": false,
+  "load": 1.7999999999998384
+ },
+ "56 km/h|0.00 g|0 m/s|rolls on|wheel locks, keeps 20%|outer front": {
+  "off": 0.263150836335376,
+  "folded": false,
+  "load": 1.7999999999998384
+ },
+ "56 km/h|0.00 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.05852369533934534,
+  "folded": false,
+  "load": 1.7999999999998384
+ },
+ "56 km/h|0.00 g|0 m/s|hard stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.04790322299593122,
+  "folded": false,
+  "load": 1.7999999999998384
+ },
+ "56 km/h|0.00 g|0 m/s|rolls on|drags, keeps 50%|outer front": {
+  "off": 0.2543350271675772,
+  "folded": false,
+  "load": 1.4999999999998654
+ },
+ "56 km/h|0.00 g|0 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 0.055288928834166674,
+  "folded": false,
+  "load": 1.4999999999998654
+ },
+ "56 km/h|0.00 g|0 m/s|hard stop|drags, keeps 50%|outer front": {
+  "off": 0.04686589970113717,
+  "folded": false,
+  "load": 1.4999999999998654
+ },
+ "56 km/h|0.00 g|0 m/s|rolls on|wheel locks, keeps 50%|outer front": {
+  "off": 0.6350247774170863,
+  "folded": false,
+  "load": 1.4999999999998654
+ },
+ "56 km/h|0.00 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.26769837345457015,
+  "folded": false,
+  "load": 1.4999999999998654
+ },
+ "56 km/h|0.00 g|0 m/s|hard stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.13019630787812336,
+  "folded": false,
+  "load": 1.4999999999998654
+ },
+ "56 km/h|0.00 g|0 m/s|rolls on|drags, keeps 100%|outer front": {
+  "off": 0.5142187497135438,
+  "folded": false,
+  "load": 1.014825786921105
+ },
+ "56 km/h|0.00 g|0 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 0.18492582703705363,
+  "folded": false,
+  "load": 1.014825786921105
+ },
+ "56 km/h|0.00 g|0 m/s|hard stop|drags, keeps 100%|outer front": {
+  "off": 0.09963059213430456,
+  "folded": false,
+  "load": 1.014825786921105
+ },
+ "56 km/h|0.00 g|0 m/s|rolls on|wheel locks, keeps 100%|outer front": {
+  "off": 1.2014825796606523,
+  "folded": false,
+  "load": 1.0378764072196613
+ },
+ "56 km/h|0.00 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 0.5962540892216438,
+  "folded": false,
+  "load": 1.0378764072196613
+ },
+ "56 km/h|0.00 g|0 m/s|hard stop|wheel locks, keeps 100%|outer front": {
+  "off": 0.2696155045853963,
+  "folded": false,
+  "load": 1.0378764072196613
+ },
+ "56 km/h|0.00 g|0 m/s|rolls on|drags, keeps 20%|outer rear": {
+  "off": 0.12371316214800643,
+  "folded": false,
+  "load": 1.8812068576924459
+ },
+ "56 km/h|0.00 g|0 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 0.16146012730974577,
+  "folded": false,
+  "load": 1.8812068576924459
+ },
+ "56 km/h|0.00 g|0 m/s|hard stop|drags, keeps 20%|outer rear": {
+  "off": 0.03570995144859242,
+  "folded": false,
+  "load": 1.8812068576924459
+ },
+ "56 km/h|0.00 g|0 m/s|rolls on|wheel locks, keeps 20%|outer rear": {
+  "off": 0.3201140189377362,
+  "folded": false,
+  "load": 1.8659856140731432
+ },
+ "56 km/h|0.00 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.07459786273320179,
+  "folded": false,
+  "load": 1.8659856140731432
+ },
+ "56 km/h|0.00 g|0 m/s|hard stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.06047264636844256,
+  "folded": false,
+  "load": 1.8659856140731432
+ },
+ "56 km/h|0.00 g|0 m/s|rolls on|drags, keeps 50%|outer rear": {
+  "off": 0.2922026548964607,
+  "folded": false,
+  "load": 1.5314037858896101
+ },
+ "56 km/h|0.00 g|0 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 0.06497422928838195,
+  "folded": false,
+  "load": 1.5281790504844392
+ },
+ "56 km/h|0.00 g|0 m/s|hard stop|drags, keeps 50%|outer rear": {
+  "off": 0.05547009766255981,
+  "folded": false,
+  "load": 1.5281790504844392
+ },
+ "56 km/h|0.00 g|0 m/s|rolls on|wheel locks, keeps 50%|outer rear": {
+  "off": 0.7251552357172618,
+  "folded": false,
+  "load": 1.5259919418905987
+ },
+ "56 km/h|0.00 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.31310299541652775,
+  "folded": false,
+  "load": 1.5018629054242205
+ },
+ "56 km/h|0.00 g|0 m/s|hard stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.15200261588257077,
+  "folded": false,
+  "load": 1.5018629054242205
+ },
+ "56 km/h|0.00 g|0 m/s|rolls on|drags, keeps 100%|outer rear": {
+  "off": 0.5353393962519688,
+  "folded": false,
+  "load": 1.015463587027927
+ },
+ "56 km/h|0.00 g|0 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 0.19086663983924612,
+  "folded": false,
+  "load": 1.015463587027927
+ },
+ "56 km/h|0.00 g|0 m/s|hard stop|drags, keeps 100%|outer rear": {
+  "off": 0.10335756101556466,
+  "folded": false,
+  "load": 1.015463587027927
+ },
+ "56 km/h|0.00 g|0 m/s|rolls on|wheel locks, keeps 100%|outer rear": {
+  "off": 1.2480139053371913,
+  "folded": false,
+  "load": 1.0393080101817926
+ },
+ "56 km/h|0.00 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 0.6150200524967722,
+  "folded": false,
+  "load": 1.0393080101817926
+ },
+ "56 km/h|0.00 g|0 m/s|hard stop|wheel locks, keeps 100%|outer rear": {
+  "off": 0.2789243952899184,
+  "folded": false,
+  "load": 1.0393080101817926
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|no burst|outer front": {
+  "off": 0.07273645015857255,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|no burst|outer front": {
+  "off": 0.2793511494375025,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|no burst|outer front": {
+  "off": 0.08385942586448891,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|drags, keeps 20%|outer front": {
+  "off": 0.18581088810091728,
+  "folded": false,
+  "load": 2.127666719424924
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 0.24390699410898264,
+  "folded": false,
+  "load": 2.127666719424924
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|drags, keeps 20%|outer front": {
+  "off": 0.12844073578477833,
+  "folded": false,
+  "load": 2.127666719424924
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 20%|outer front": {
+  "off": 0.4278442291956992,
+  "folded": false,
+  "load": 2.127666719424924
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.27194337818139047,
+  "folded": false,
+  "load": 2.127666719424924
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.12065049649336856,
+  "folded": false,
+  "load": 2.127666719424924
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|drags, keeps 50%|outer front": {
+  "off": 0.4348309232678105,
+  "folded": false,
+  "load": 1.7730555995207702
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 0.27323002753777814,
+  "folded": false,
+  "load": 1.7730555995207702
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|drags, keeps 50%|outer front": {
+  "off": 0.1266101802607693,
+  "folded": false,
+  "load": 1.7730555995207702
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 50%|outer front": {
+  "off": 0.9948539888536345,
+  "folded": false,
+  "load": 1.7730555995207702
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.41912407180856803,
+  "folded": false,
+  "load": 1.7730555995207702
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.10754718409521047,
+  "folded": false,
+  "load": 1.7730555995207702
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|drags, keeps 100%|outer front": {
+  "off": 0.8295327373505188,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 0.3891273445038621,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|drags, keeps 100%|outer front": {
+  "off": 0.13359964613803754,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 100%|outer front": {
+  "off": 1.8423828102443736,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 0.538423823140306,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 100%|outer front": {
+  "off": 0.09275285500845598,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|drags, keeps 20%|inner front": {
+  "off": 0.1141455829059339,
+  "folded": false,
+  "load": 1.4728777142378042
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 20%|inner front": {
+  "off": 0.5086162328543367,
+  "folded": false,
+  "load": 1.6581025309835113
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|drags, keeps 20%|inner front": {
+  "off": 0.11548160667379648,
+  "folded": false,
+  "load": 1.5642543034176128
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 20%|inner front": {
+  "off": 0.22325667760060242,
+  "folded": false,
+  "load": 1.4757774481875077
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 20%|inner front": {
+  "off": 0.3861840343546419,
+  "folded": false,
+  "load": 1.6401597231931602
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 20%|inner front": {
+  "off": 0.10349072915076363,
+  "folded": false,
+  "load": 1.5461377776379
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|drags, keeps 50%|inner front": {
+  "off": 0.20942084964815422,
+  "folded": false,
+  "load": 1.2425395165108242
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 50%|inner front": {
+  "off": 0.40283152117686427,
+  "folded": false,
+  "load": 1.3843582191506605
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|drags, keeps 50%|inner front": {
+  "off": 0.10578925171023457,
+  "folded": false,
+  "load": 1.3053603128519122
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 50%|inner front": {
+  "off": 0.457340751751417,
+  "folded": false,
+  "load": 1.2766057109372722
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 50%|inner front": {
+  "off": 0.22110916468855635,
+  "folded": false,
+  "load": 1.3469507409102974
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 50%|inner front": {
+  "off": 0.09347064107438996,
+  "folded": false,
+  "load": 1.2671225194863365
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|drags, keeps 100%|inner front": {
+  "off": 0.37867759066978124,
+  "folded": false,
+  "load": 1.1960288088613737
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 100%|inner front": {
+  "off": 0.25524358564675254,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|drags, keeps 100%|inner front": {
+  "off": 0.09872637314015265,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 100%|inner front": {
+  "off": 0.7890112734419574,
+  "folded": false,
+  "load": 1.2119511443597983
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 100%|inner front": {
+  "off": 0.1443715109575976,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 100%|inner front": {
+  "off": 0.10816054930882046,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|drags, keeps 20%|outer rear": {
+  "off": 0.15954926237012046,
+  "folded": false,
+  "load": 2.218958735403265
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 0.23661882693448888,
+  "folded": false,
+  "load": 2.14862086975803
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|drags, keeps 20%|outer rear": {
+  "off": 0.15426102292309452,
+  "folded": false,
+  "load": 2.127666719424924
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 20%|outer rear": {
+  "off": 0.4406492336535166,
+  "folded": false,
+  "load": 2.198477462851468
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.2578079245300273,
+  "folded": false,
+  "load": 2.127666719424924
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.14446563432986181,
+  "folded": false,
+  "load": 2.127666719424924
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|drags, keeps 50%|outer rear": {
+  "off": 0.3765671891132172,
+  "folded": false,
+  "load": 1.8082542172602845
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 0.2477136038901051,
+  "folded": false,
+  "load": 1.7730555995207702
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|drags, keeps 50%|outer rear": {
+  "off": 0.15068885195975668,
+  "folded": false,
+  "load": 1.7730555995207702
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 50%|outer rear": {
+  "off": 1.0221827212727135,
+  "folded": false,
+  "load": 1.7730555995207702
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.3998366084710767,
+  "folded": false,
+  "load": 1.7730555995207702
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.12729964070462074,
+  "folded": false,
+  "load": 1.7730555995207702
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|drags, keeps 100%|outer rear": {
+  "off": 0.71450365343361,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 0.31471116089704765,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|drags, keeps 100%|outer rear": {
+  "off": 0.15755870250430348,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 100%|outer rear": {
+  "off": 1.803832054521223,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 0.5040792864695334,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 100%|outer rear": {
+  "off": 0.1075914204949413,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|drags, keeps 20%|inner rear": {
+  "off": 0.22578945662968408,
+  "folded": false,
+  "load": 1.572341105847412
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 20%|inner rear": {
+  "off": 0.4925373015843775,
+  "folded": false,
+  "load": 1.76894753378774
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|drags, keeps 20%|inner rear": {
+  "off": 0.11802291641396323,
+  "folded": false,
+  "load": 1.6709587506193755
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 20%|inner rear": {
+  "off": 0.3571709695320635,
+  "folded": false,
+  "load": 1.5665047916503432
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 20%|inner rear": {
+  "off": 0.3460316505171761,
+  "folded": false,
+  "load": 1.7476522006075625
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 20%|inner rear": {
+  "off": 0.10495294056246962,
+  "folded": false,
+  "load": 1.6496845857572955
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|drags, keeps 50%|inner rear": {
+  "off": 0.3601875703776898,
+  "folded": false,
+  "load": 1.2879345311760924
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 50%|inner rear": {
+  "off": 0.35161438757083374,
+  "folded": false,
+  "load": 1.440298043140311
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|drags, keeps 50%|inner rear": {
+  "off": 0.10405417652563642,
+  "folded": false,
+  "load": 1.3586170276195686
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 50%|inner rear": {
+  "off": 0.6279661614445047,
+  "folded": false,
+  "load": 1.3239214050691657
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 50%|inner rear": {
+  "off": 0.20751387593165305,
+  "folded": false,
+  "load": 1.3983969999143315
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 50%|inner rear": {
+  "off": 0.09103168347212431,
+  "folded": false,
+  "load": 1.3151411013002838
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|drags, keeps 100%|inner rear": {
+  "off": 0.539528462255447,
+  "folded": false,
+  "load": 1.2071560526229144
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|drags, keeps 100%|inner rear": {
+  "off": 0.23187231064804337,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|drags, keeps 100%|inner rear": {
+  "off": 0.0944933501673404,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|rolls on|wheel locks, keeps 100%|inner rear": {
+  "off": 0.9233355671307493,
+  "folded": false,
+  "load": 1.2227441738612277
+ },
+ "56 km/h|0.10 g|0 m/s|gentle stop|wheel locks, keeps 100%|inner rear": {
+  "off": 0.1364972339854944,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.10 g|0 m/s|hard stop|wheel locks, keeps 100%|inner rear": {
+  "off": 0.11845988294658127,
+  "folded": false,
+  "load": 1.1915269491330547
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|no burst|outer front": {
+  "off": 0.11676330546237068,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|no burst|outer front": {
+  "off": 0.43389577725417894,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|no burst|outer front": {
+  "off": 0.13285593355806213,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|drags, keeps 20%|outer front": {
+  "off": 0.25612945667197096,
+  "folded": false,
+  "load": 2.2905886300189398
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 0.40599690507707464,
+  "folded": false,
+  "load": 2.2905886300189398
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|drags, keeps 20%|outer front": {
+  "off": 0.19474280660895715,
+  "folded": false,
+  "load": 2.2905886300189398
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 20%|outer front": {
+  "off": 0.5581660515000806,
+  "folded": false,
+  "load": 2.2905886300189398
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.44349214830555184,
+  "folded": false,
+  "load": 2.2905886300189398
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.1850196731895153,
+  "folded": false,
+  "load": 2.2905886300189398
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|drags, keeps 50%|outer front": {
+  "off": 0.5713543487340189,
+  "folded": false,
+  "load": 1.9088238583491164
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 0.45185773534103646,
+  "folded": false,
+  "load": 1.9088238583491164
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|drags, keeps 50%|outer front": {
+  "off": 0.1925872184222044,
+  "folded": false,
+  "load": 1.9088238583491164
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 50%|outer front": {
+  "off": 1.2588941726577048,
+  "folded": false,
+  "load": 1.9088238583491164
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.5731706708374418,
+  "folded": false,
+  "load": 1.9088238583491164
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.1692267747894789,
+  "folded": false,
+  "load": 1.9088238583491164
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|drags, keeps 100%|outer front": {
+  "off": 1.0573394527765743,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 0.560708940212578,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|drags, keeps 100%|outer front": {
+  "off": 0.21096901186129458,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 100%|outer front": {
+  "off": 2.21886313790867,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 0.660263791999995,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 100%|outer front": {
+  "off": 0.15886800837046167,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|drags, keeps 20%|inner front": {
+  "off": 0.1335301635175199,
+  "folded": false,
+  "load": 1.3197211259045178
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 20%|inner front": {
+  "off": 0.7049527669848032,
+  "folded": false,
+  "load": 1.6532023882199947
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|drags, keeps 20%|inner front": {
+  "off": 0.1579990635434001,
+  "folded": false,
+  "load": 1.560442699239084
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 20%|inner front": {
+  "off": 0.20638061529029983,
+  "folded": false,
+  "load": 1.3551545195732038
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 20%|inner front": {
+  "off": 0.5732598000706162,
+  "folded": false,
+  "load": 1.6354266296791913
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 20%|inner front": {
+  "off": 0.15148539517926451,
+  "folded": false,
+  "load": 1.5418094403855598
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|drags, keeps 50%|inner front": {
+  "off": 0.19465175732869966,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 50%|inner front": {
+  "off": 0.5927606232145592,
+  "folded": false,
+  "load": 1.3803804533237443
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|drags, keeps 50%|inner front": {
+  "off": 0.15347216590811286,
+  "folded": false,
+  "load": 1.301352431300919
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 50%|inner front": {
+  "off": 0.39705605320008885,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 50%|inner front": {
+  "off": 0.36153423284045516,
+  "folded": false,
+  "load": 1.3430978848325965
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 50%|inner front": {
+  "off": 0.140703424276154,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|drags, keeps 100%|inner front": {
+  "off": 0.3352966400879325,
+  "folded": false,
+  "load": 1.2881593237845068
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 100%|inner front": {
+  "off": 0.4238046583911341,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|drags, keeps 100%|inner front": {
+  "off": 0.14867613225402465,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 100%|inner front": {
+  "off": 0.6668782320065247,
+  "folded": false,
+  "load": 1.3025531598783149
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 100%|inner front": {
+  "off": 0.26852142232422693,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 100%|inner front": {
+  "off": 0.1639250809919588,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|drags, keeps 20%|outer rear": {
+  "off": 0.22830640782208889,
+  "folded": false,
+  "load": 2.407751444818805
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 0.37841934750608175,
+  "folded": false,
+  "load": 2.3182522987358105
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|drags, keeps 20%|outer rear": {
+  "off": 0.24385576157851574,
+  "folded": false,
+  "load": 2.2905886300189398
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 20%|outer rear": {
+  "off": 0.5742772882527447,
+  "folded": false,
+  "load": 2.37895820816332
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.40730114207394763,
+  "folded": false,
+  "load": 2.2905886300189398
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.23006422149921946,
+  "folded": false,
+  "load": 2.2905886300189398
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|drags, keeps 50%|outer rear": {
+  "off": 0.5035878695977942,
+  "folded": false,
+  "load": 1.956872972735463
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 0.3941569546457231,
+  "folded": false,
+  "load": 1.9088238583491164
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|drags, keeps 50%|outer rear": {
+  "off": 0.23627995167231575,
+  "folded": false,
+  "load": 1.9088238583491164
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 50%|outer rear": {
+  "off": 1.2742530360344517,
+  "folded": false,
+  "load": 1.9088238583491164
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.5253495353418884,
+  "folded": false,
+  "load": 1.9088238583491164
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.20446834624297594,
+  "folded": false,
+  "load": 1.9088238583491164
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|drags, keeps 100%|outer rear": {
+  "off": 0.9197114258378747,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 0.4390934333917187,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|drags, keeps 100%|outer rear": {
+  "off": 0.25406626436571855,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 100%|outer rear": {
+  "off": 2.1270593885907374,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 0.6000778321286191,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 100%|outer rear": {
+  "off": 0.18590910081709922,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|drags, keeps 20%|inner rear": {
+  "off": 0.26682210274668705,
+  "folded": false,
+  "load": 1.4112138302019492
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 20%|inner rear": {
+  "off": 0.6683690142204739,
+  "folded": false,
+  "load": 1.7630313229559813
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|drags, keeps 20%|inner rear": {
+  "off": 0.15965919239533832,
+  "folded": false,
+  "load": 1.664915562290105
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 20%|inner rear": {
+  "off": 0.37459299453698236,
+  "folded": false,
+  "load": 1.4359471438373026
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 20%|inner rear": {
+  "off": 0.5148567397811235,
+  "folded": false,
+  "load": 1.7420598760972512
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 20%|inner rear": {
+  "off": 0.15220563795421072,
+  "folded": false,
+  "load": 1.6430767829105597
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|drags, keeps 50%|inner rear": {
+  "off": 0.3880936891613658,
+  "folded": false,
+  "load": 1.3119493471266541
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 50%|inner rear": {
+  "off": 0.5174854115860512,
+  "folded": false,
+  "load": 1.4355283646372414
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|drags, keeps 50%|inner rear": {
+  "off": 0.1510410108438407,
+  "folded": false,
+  "load": 1.3523876265253008
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 50%|inner rear": {
+  "off": 0.602789085835667,
+  "folded": false,
+  "load": 1.3175946625327997
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 50%|inner rear": {
+  "off": 0.3399388715912153,
+  "folded": false,
+  "load": 1.3938614164147134
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 50%|inner rear": {
+  "off": 0.14334743679313533,
+  "folded": false,
+  "load": 1.3086628806506948
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|drags, keeps 100%|inner rear": {
+  "off": 0.5468992514302897,
+  "folded": false,
+  "load": 1.3028240735939178
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|drags, keeps 100%|inner rear": {
+  "off": 0.3728450134369439,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|drags, keeps 100%|inner rear": {
+  "off": 0.1528399079250562,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|rolls on|wheel locks, keeps 100%|inner rear": {
+  "off": 0.8390796825862594,
+  "folded": false,
+  "load": 1.316607382181082
+ },
+ "56 km/h|0.15 g|0 m/s|gentle stop|wheel locks, keeps 100%|inner rear": {
+  "off": 0.2524358576406769,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.15 g|0 m/s|hard stop|wheel locks, keeps 100%|inner rear": {
+  "off": 0.1762464196078497,
+  "folded": false,
+  "load": 1.2879142889657904
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|no burst|outer front": {
+  "off": 0.16819026984190089,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|no burst|outer front": {
+  "off": 0.6039879296070296,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|no burst|outer front": {
+  "off": 0.18928245009078637,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|drags, keeps 20%|outer front": {
+  "off": 0.3635028592507581,
+  "folded": false,
+  "load": 2.451299972441525
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 20%|outer front": {
+  "off": 0.5819603624777301,
+  "folded": false,
+  "load": 2.451299972441525
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|drags, keeps 20%|outer front": {
+  "off": 0.2799207571233353,
+  "folded": false,
+  "load": 2.451299972441525
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 20%|outer front": {
+  "off": 0.732875522605724,
+  "folded": false,
+  "load": 2.451299972441525
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.6304564601781806,
+  "folded": false,
+  "load": 2.451299972441525
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 20%|outer front": {
+  "off": 0.26728973554973834,
+  "folded": false,
+  "load": 2.451299972441525
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|drags, keeps 50%|outer front": {
+  "off": 0.7481601551740198,
+  "folded": false,
+  "load": 2.042749977034604
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 50%|outer front": {
+  "off": 0.6479877621401613,
+  "folded": false,
+  "load": 2.042749977034604
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|drags, keeps 50%|outer front": {
+  "off": 0.27582305180486344,
+  "folded": false,
+  "load": 2.042749977034604
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 50%|outer front": {
+  "off": 1.5723822038465727,
+  "folded": false,
+  "load": 2.042749977034604
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.7369688436601649,
+  "folded": false,
+  "load": 2.042749977034604
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 50%|outer front": {
+  "off": 0.24614693171672286,
+  "folded": false,
+  "load": 2.042749977034604
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|drags, keeps 100%|outer front": {
+  "off": 1.3299482103415556,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 100%|outer front": {
+  "off": 0.7452658396431815,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|drags, keeps 100%|outer front": {
+  "off": 0.309032997053734,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 100%|outer front": {
+  "off": 2.614716779526603,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer front": {
+  "off": 0.7875610454135682,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 100%|outer front": {
+  "off": 0.24052516040255512,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|drags, keeps 20%|inner front": {
+  "off": 0.18606194187039193,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 20%|inner front": {
+  "off": 0.9191728038720441,
+  "folded": false,
+  "load": 1.648532145051038
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|drags, keeps 20%|inner front": {
+  "off": 0.21204765957467941,
+  "folded": false,
+  "load": 1.5555076083202035
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 20%|inner front": {
+  "off": 0.20452538317557867,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 20%|inner front": {
+  "off": 0.7781010214795288,
+  "folded": false,
+  "load": 1.6306321247112787
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 20%|inner front": {
+  "off": 0.2034625069503022,
+  "folded": false,
+  "load": 1.536105594592949
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|drags, keeps 50%|inner front": {
+  "off": 0.2127979110198055,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 50%|inner front": {
+  "off": 0.7998397936701167,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|drags, keeps 50%|inner front": {
+  "off": 0.2060157655431567,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 50%|inner front": {
+  "off": 0.3417553726303879,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 50%|inner front": {
+  "off": 0.5280153780429089,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 50%|inner front": {
+  "off": 0.1924261113282313,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|drags, keeps 100%|inner front": {
+  "off": 0.2998483209798195,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 100%|inner front": {
+  "off": 0.6189323402268343,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|drags, keeps 100%|inner front": {
+  "off": 0.2067461584976229,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 100%|inner front": {
+  "off": 0.5629900494338216,
+  "folded": false,
+  "load": 1.3918471902976681
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 100%|inner front": {
+  "off": 0.40238406087250667,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 100%|inner front": {
+  "off": 0.22653920976878794,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|drags, keeps 20%|outer rear": {
+  "off": 0.33471001700485203,
+  "folded": false,
+  "load": 2.5978459665676366
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 20%|outer rear": {
+  "off": 0.539061690639258,
+  "folded": false,
+  "load": 2.4787277158342595
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|drags, keeps 20%|outer rear": {
+  "off": 0.35754999678918864,
+  "folded": false,
+  "load": 2.451299972441525
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 20%|outer rear": {
+  "off": 0.7570069447899215,
+  "folded": false,
+  "load": 2.562660309624338
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.5655876423501951,
+  "folded": false,
+  "load": 2.451299972441525
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 20%|outer rear": {
+  "off": 0.3379367345287392,
+  "folded": false,
+  "load": 2.451299972441525
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|drags, keeps 50%|outer rear": {
+  "off": 0.6672701691212666,
+  "folded": false,
+  "load": 2.107131830976941
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 50%|outer rear": {
+  "off": 0.5488648644971335,
+  "folded": false,
+  "load": 2.042749977034604
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|drags, keeps 50%|outer rear": {
+  "off": 0.3438978576207319,
+  "folded": false,
+  "load": 2.042749977034604
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 50%|outer rear": {
+  "off": 1.5636861941316766,
+  "folded": false,
+  "load": 2.042749977034604
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.658292626373381,
+  "folded": false,
+  "load": 2.042749977034604
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 50%|outer rear": {
+  "off": 0.3006193454020831,
+  "folded": false,
+  "load": 2.042749977034604
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|drags, keeps 100%|outer rear": {
+  "off": 1.1636949407933344,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 100%|outer rear": {
+  "off": 0.5699519177914141,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|drags, keeps 100%|outer rear": {
+  "off": 0.3814661454107977,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 100%|outer rear": {
+  "off": 2.4641714635252185,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 100%|outer rear": {
+  "off": 0.6996030789701706,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 100%|outer rear": {
+  "off": 0.284896728141689,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|drags, keeps 20%|inner rear": {
+  "off": 0.2894125073259062,
+  "folded": false,
+  "load": 1.4078791272671891
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 20%|inner rear": {
+  "off": 0.863753668370137,
+  "folded": false,
+  "load": 1.7573701103646904
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|drags, keeps 20%|inner rear": {
+  "off": 0.2137497931627479,
+  "folded": false,
+  "load": 1.6574155190228763
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 20%|inner rear": {
+  "off": 0.37726756987453314,
+  "folded": false,
+  "load": 1.4090807925952749
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 20%|inner rear": {
+  "off": 0.7026045796820171,
+  "folded": false,
+  "load": 1.7361773679965293
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 20%|inner rear": {
+  "off": 0.2046187555211958,
+  "folded": false,
+  "load": 1.6349582062968198
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|drags, keeps 50%|inner rear": {
+  "off": 0.3976069265626876,
+  "folded": false,
+  "load": 1.4022961751493945
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 50%|inner rear": {
+  "off": 0.7044001122176411,
+  "folded": false,
+  "load": 1.4309689215770147
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|drags, keeps 50%|inner rear": {
+  "off": 0.2029507589380728,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 50%|inner rear": {
+  "off": 0.5696302061321177,
+  "folded": false,
+  "load": 1.4068546885354376
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 50%|inner rear": {
+  "off": 0.4820843709542686,
+  "folded": false,
+  "load": 1.3895696174817966
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 50%|inner rear": {
+  "off": 0.20660396594225006,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|drags, keeps 100%|inner rear": {
+  "off": 0.5382923851161223,
+  "folded": false,
+  "load": 1.3957284307265887
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|drags, keeps 100%|inner rear": {
+  "off": 0.5343763214631139,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|drags, keeps 100%|inner rear": {
+  "off": 0.2174421426837796,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|rolls on|wheel locks, keeps 100%|inner rear": {
+  "off": 0.7612839256184714,
+  "folded": false,
+  "load": 1.4078910098293265
+ },
+ "56 km/h|0.20 g|0 m/s|gentle stop|wheel locks, keeps 100%|inner rear": {
+  "off": 0.3831350994863385,
+  "folded": false,
+  "load": 1.3847198177853022
+ },
+ "56 km/h|0.20 g|0 m/s|hard stop|wheel locks, keeps 100%|inner rear": {
+  "off": 0.23952969372155053,
+  "folded": false,
+  "load": 1.3847198177853022
+ }
+}

@@ -16,6 +16,8 @@
 
 The first six together about 7,500 to 24,000 dollars. ASSUMED, except that [house structural engineers](https://www.angi.com/articles/how-much-does-structural-engineer-cost/mn/minneapolis) are listed at 110 to 150 dollars an hour (SOURCED, one city). A stamp on the drawings costs extra, and trailer work may cost more.
 
+**Open: who signs the fresh air?** Questions G11 and G13, fresh air and stale air at the bed, were meant for the heating technician. The diesel heater is out of the plan, so nobody is assigned to them now. **The fire engineer is needed twice:** an early opinion before everybody else, and the signature after the battery's fire test. All signatures in one order: [signatures](../../reports/gate-3/signatures.md).
+
 **Smaller questions, one letter each:** a chemical safety specialist for the acid (SAF-15); a food safety laboratory for sprouts (SAF-19); a sound check of alarm words with people who are hard of hearing (SAF-44). **Later, for the finished house:** an independent RV inspector (NFPA 1192), the state's inspector for plate and number (LEG-03), the local office where it will stand (LEG-04).
 
 ## What every packet contains

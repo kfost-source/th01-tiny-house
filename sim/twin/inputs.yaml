@@ -1,0 +1,71 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# What the twin needs and no other file holds. Shared numbers stay in params/th01.yaml, control settings in software/control/settings.yaml, climate inputs in sim/moisture/house.py,
+# electrical inputs in electronics/power/system.yaml. Everything here is ASSUMED unless its note says otherwise.
+sources:                      # models still on their own branch are read from _scratch/open/<name> until they are on main. See README.md
+  controls: {branch: main, needs: software/control/logic.py}
+  dark-days: {branch: gate1/dark-days, needs: water/loads-water-climate.csv}
+
+solar:
+  roof_panels: {a: 2, b: 4}   # six on the roof (settled provisionally) and eight on the ground, by half as in reports/gate-1/solar-safety.md
+  ground_panels: {a: 4, b: 4}
+  charge_set_a: {a: 50, b: 60}      # solar-safety report
+  ground_in_use: false        # not allowed on any surface until electrical has shown a safe way, 2026-12-25. true: on the ground when it is dry, see wet_ground
+rooms:
+  moisture_store: 4.0         # materials store so many times the moisture of the air, 3.0 to 5.8: gate2/interior-scheme 7e40172. Was 6 in sim/moisture/house.py
+battery_place: outdoor air    # one of the places below. Neither type nor place is decided on 2026-12-25; this one stands for none of them
+battery_places:               # every number for ONE half. ASSUMED or worked out by hand, not reviewed, unless noted
+  outdoor air:                # neutral: 30.7 kWh in two halves, shaded, no heat path to the rooms. Charging stops where the control code and the maker of the packs stop it, not at our own 41 C, which outdoor air passes in Phoenix by itself
+    {kwh: 15.35, out_w_k: 17.0, jacket_w_k: 2.0, rooms_w_k: 0.0, kj_k: 135, own_w: 7, sun_w: 40, loop_w_k: 0.0, warmer_w: 90, warm_on_c: 5, warm_off_c: 8, own_heater: false, stop_c: 50, again_c: 47, charge_min_c: 4, off_low_c: -20, off_high_c: 55}
+  open cage:                  # three packs behind the wheels in outside air, shaded, no heat path to the rooms
+    {kwh: 15.0, out_w_k: 20.0, jacket_w_k: 2.0, rooms_w_k: 0.0, kj_k: 135, own_w: 7, sun_w: 40, loop_w_k: 0.0, warmer_w: 60, warm_on_c: 5, warm_off_c: 8, own_heater: false, stop_c: 41, again_c: 38, charge_min_c: 4, off_low_c: -20, off_high_c: 55}
+  outdoor unit:               # one weatherproof 16.1 kWh unit; kwh, heater and limits from the maker's manual, https://discoverbattery.com/s4x_files/resources/dlm-16000-48v.pdf, read by the battery cooling thread
+    {kwh: 16.08, out_w_k: 15.0, jacket_w_k: 1.5, rooms_w_k: 0.0, kj_k: 136, own_w: 7, sun_w: 40, loop_w_k: 0.0, warmer_w: 250, warm_on_c: 5, warm_off_c: 8, own_heater: true, stop_c: 55, again_c: 51, charge_min_c: 4, off_low_c: -25, off_high_c: 55}
+  locker:                     # half of the gas-tight locker inside the outline, on hold
+    {kwh: 15.0, out_w_k: 0.525, jacket_w_k: 0.525, rooms_w_k: 0.6, kj_k: 125, own_w: 7, sun_w: 0, loop_w_k: 0.75, warmer_w: 45, warm_on_c: 10, warm_off_c: 10, own_heater: false, stop_c: 41, again_c: 38, charge_min_c: 4, off_low_c: -20, off_high_c: 55}
+loop: {on_c: 34, off_c: 32, w: 9}      # liquid loop from the locker to the rooms, never while the rooms are warmer
+shore:                        # 30 A at 120 V, 80% of it for hours on end
+  most_w: 2880
+  heaters_w: [1250, 1000]     # rooms, then bed; fixed, own circuits. No hot water while both run
+wet_ground: day               # if ground panels are in use: off "day" on every day with wet ground in a sunny hour, "hour" only until it is dry, "never" as in the first version. sim/twin/ground.py
+helpers:                      # small machines on paper only, ASSUMED unless noted
+  door_fan_l_s: 150
+  door_fan_w: 35              # loads-water-climate.csv
+  wet_pad_l_s: 100            # sim/moisture/second_cooling.py on gate1/dark-days
+  tank_air_w: 10              # fan that blows warm room air round the water tanks
+battery:
+  heat_share: 0.5             # share of the loss each way that becomes heat in the packs, the rest in cables; 1.0 in the hard case. Standby comes on top
+  each_way: 0.98              # inside the battery and its cables, electronics/power/size.py
+  aged: 0.80                  # share of the capacity left in an old battery
+climate:                      # DEC-029, two units; the first four from sim/moisture/unit_lost.py
+  cool_w: 2300
+  room_heat_w: 1900
+  garden_heat_w: 1750
+  unit_stop_c: -25
+  dryer_w: 900                # heat the dehumidifier can take out as water: 580 W at about 2.3 L/kWh
+  burner_w: 3000
+  burner_own_w: 30            # fan and pump, charged back into its own battery from half A
+  set_band: 0.5               # the units throttle down over about 1 K around the setting
+  screen_pass: 0.15           # outside screens, closed fabric, sim/moisture/garden_screens.py
+  hood_l_s: 95                # DEC-017
+  shower_fan_l_s: 25
+  steam_caught: 0.70          # share of the steam that hood and shower fan catch, as in the moisture study
+  road_leak_times: 3          # air leakage on the road against parked
+people:
+  heat_w: 65                  # each, home all day; the moisture study uses 41 on average and 65 for outages
+  shower_l: 12                # th01.yaml: 24 L a day for two
+  steam_kg: {shower: 0.375, dinner: 0.75}        # 1.5 L a day in th01.yaml, split as in sim/moisture/house.py
+water:
+  shower_rise_k: 22           # 40 C from 18 C, sim/water
+  basin_rise_k: 12            # 60% of basin water warm at 38 C
+  kitchen_rise_k: 6.5         # the same for 12 of the 22 L, the rest is cold
+  cold_c: 18
+  heater_w: 750
+  heater_c: [57, 60]
+  garden_target: 0.80         # share of the loops the machine refills to
+  drained_l_day: 4.2          # rinses of the dosing machine, into the waste tank
+  tank_w_k: 12                # drinking tank to room air, 200 L indoors, bare plastic
+  evaporated_l_day: 4.0       # drunk or cooked, leaves as breath and steam: never reaches the waste tank
+cooking_kwh: {breakfast: 0.25, lunch: 0.25, dinner: 0.70}     # 1.2 kWh a day in th01.yaml
+hob_w: 1800
+snow: {roof: 0.0, ground: 0.0}       # share of sun that passes when snow lies on the panels and nobody clears them
+diesel: {asleep: false, tank_l: 5, cans_l: 20, kwh_per_l: 8.16}     # 0.49 L/h at 4 kW, maker's sheet through sim/moisture/three_days.py      # asleep: may the heater run while people sleep. Not since 2026-12-25

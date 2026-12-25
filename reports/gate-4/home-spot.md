@@ -1,5 +1,7 @@
 # A home spot: a place with fixed eyes for the house
 
+> **Limits lowered on 2026-12-25 after the shell study's review.** Where this page names a higher wind, [anchors-or-not.md](anchors-or-not.md#shells-reviewed-limits) counts: people are out before a real gust of 15 m/s, not 22; sleeping up to a forecast of 3 or 6 m/s without straps, 8 with six.
+
 > **First page, on paper only. DO NOT BUILD FROM THIS.** Nothing was dug, poured or pulled, and nothing here is called safe. SAF-17 is unchanged. The batteries stay on board, so there is no battery stand here.
 
 **Question:** what would a place look like where the house needs no new anchors at each arrival, what wind does it take for sleeping, and what does it cost?

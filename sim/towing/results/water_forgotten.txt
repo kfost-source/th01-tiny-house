@@ -1,0 +1,19 @@
+What the lightest house wheel keeps, evasive move of 0 / 0.015 / 0.02 / 0.03 rad (up to about 0 / 0.17 / 0.24 / 0.34 g), worse way first; then the greatest lean in degrees
+no loose water, 4950 kg, gust 0 m/s: 100% / 44% / 29% / 6%; 0.0 / 2.9 / 3.6 / 4.9
+no loose water, 4950 kg, gust 8 m/s: 52% / 16% / 5% / 0%; 2.4 / 4.3 / 4.9 / 75.3
+front waste tank, full, 122 L, 5072 kg, gust 0 m/s: 100% / 46% / 31% / 8%; 0.0 / 2.8 / 3.5 / 4.8
+front waste tank, full, 122 L, 5072 kg, gust 8 m/s: 55% / 18% / 8% / 0%; 2.3 / 4.2 / 4.7 / 75.8
+front waste tank, half full, 61 L, 5011 kg, gust 0 m/s: 100% / 45% / 30% / 7%; 0.0 / 2.8 / 3.6 / 4.8
+front waste tank, half full, 61 L, 5011 kg, gust 8 m/s: 53% / 17% / 6% / 0%; 2.4 / 4.3 / 4.8 / 75.6
+rear waste tank, full, 65 L, 5015 kg, gust 0 m/s: 100% / 44% / 29% / 6%; 0.0 / 2.9 / 3.6 / 4.8
+rear waste tank, full, 65 L, 5015 kg, gust 8 m/s: 53% / 16% / 5% / 0%; 2.4 / 4.3 / 4.9 / 75.4
+rear waste tank, half full, 32 L, 4982 kg, gust 0 m/s: 100% / 44% / 29% / 6%; 0.0 / 2.9 / 3.6 / 4.9
+rear waste tank, half full, 32 L, 4982 kg, gust 8 m/s: 52% / 16% / 5% / 0%; 2.4 / 4.3 / 4.9 / 75.4
+drinking tank, no inner walls, full, 200 L, 5150 kg, gust 0 m/s: 100% / 45% / 30% / 7%; 0.0 / 2.8 / 3.6 / 4.8
+drinking tank, no inner walls, full, 200 L, 5150 kg, gust 8 m/s: 54% / 17% / 7% / 0%; 2.3 / 4.2 / 4.8 / 75.6
+drinking tank, no inner walls, half full, 100 L, 5050 kg, gust 0 m/s: 100% / 44% / 30% / 6%; 0.0 / 2.9 / 3.6 / 4.8
+drinking tank, no inner walls, half full, 100 L, 5050 kg, gust 8 m/s: 53% / 16% / 6% / 0%; 2.4 / 4.3 / 4.9 / 75.4
+front waste tank as in the earlier design, one wall, half full, 60 L, 5010 kg, gust 0 m/s: 100% / 45% / 30% / 7%; 0.0 / 2.8 / 3.6 / 4.8
+front waste tank as in the earlier design, one wall, half full, 60 L, 5010 kg, gust 8 m/s: 53% / 17% / 6% / 0%; 2.4 / 4.3 / 4.8 / 75.5
+rear waste tank as in the earlier design, one wall, half full, 36 L, 4986 kg, gust 0 m/s: 100% / 45% / 30% / 7%; 0.0 / 2.8 / 3.6 / 4.8
+rear waste tank as in the earlier design, one wall, half full, 36 L, 4986 kg, gust 8 m/s: 53% / 16% / 5% / 0%; 2.4 / 4.3 / 4.9 / 75.4

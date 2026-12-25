@@ -1,0 +1,18 @@
+{
+ "nothing left|rear tank ahead of the axles|0.18": 0.0349,
+ "nothing left|rear tank ahead of the axles|0.2": 0.0287,
+ "nothing left|rear tank at its old place|0.18": 0.0349,
+ "nothing left|rear tank at its old place|0.2": 0.0287,
+ "2 + 1 + 1 L|rear tank ahead of the axles|0.18": 0.0391,
+ "2 + 1 + 1 L|rear tank ahead of the axles|0.2": 0.0337,
+ "2 + 1 + 1 L|rear tank at its old place|0.18": 0.0376,
+ "2 + 1 + 1 L|rear tank at its old place|0.2": 0.0332,
+ "4 + 3 + 2 L|rear tank ahead of the axles|0.18": 0.0468,
+ "4 + 3 + 2 L|rear tank ahead of the axles|0.2": 0.0408,
+ "4 + 3 + 2 L|rear tank at its old place|0.18": 0.0431,
+ "4 + 3 + 2 L|rear tank at its old place|0.2": 0.0401,
+ "8 + 5 + 3 L|rear tank ahead of the axles|0.18": 0.0557,
+ "8 + 5 + 3 L|rear tank ahead of the axles|0.2": 0.0499,
+ "8 + 5 + 3 L|rear tank at its old place|0.18": 0.0517,
+ "8 + 5 + 3 L|rear tank at its old place|0.2": 0.05
+}

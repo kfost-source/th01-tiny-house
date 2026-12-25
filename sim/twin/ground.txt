@@ -1,0 +1,5 @@
+Denver: rain or snow on 85 days a year, dew on 72, ground panels off on 126
+Minneapolis: rain or snow on 120 days a year, dew on 201, ground panels off on 242
+Seattle: rain or snow on 153 days a year, dew on 262, ground panels off on 314
+Phoenix: rain or snow on 33 days a year, dew on 16, ground panels off on 30
+Atlanta: rain or snow on 116 days a year, dew on 270, ground panels off on 222

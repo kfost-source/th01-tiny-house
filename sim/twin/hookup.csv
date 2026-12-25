@@ -1,0 +1,121 @@
+design,city,battery,loads,use_kwh_day,outside_kwh_year,days_without_outside_power,nights_starting_full,nights_away,nights_away_low_2c,nights_away_low_10c,nights_low_2c,nights_low_10c
+today's design,Denver,big,evenly,13.5,1509,87,357,87,77,39,195,99
+today's design,Denver,big,as used,13.5,1510,83,355,83,74,37,195,99
+today's design,Denver,big,hot water at noon,13.5,1507,89,358,89,79,40,195,99
+today's design,Denver,"lead, least",evenly,13.5,2179,0,0,0,0,0,195,99
+today's design,Denver,"lead, least",as used,13.5,2283,0,0,0,0,0,195,99
+today's design,Denver,"lead, least",hot water at noon,13.5,2084,0,0,0,0,0,195,99
+today's design,Denver,"lead, filled up",evenly,13.5,2191,0,0,0,0,0,195,99
+today's design,Denver,"lead, filled up",as used,13.5,2299,0,0,0,0,0,195,99
+today's design,Denver,"lead, filled up",hot water at noon,13.5,2102,0,0,0,0,0,195,99
+today's design,Denver,none,evenly,13.5,2906,0,0,0,0,0,195,99
+today's design,Denver,none,as used,13.5,3086,0,0,0,0,0,195,99
+today's design,Denver,none,hot water at noon,13.5,2729,0,0,0,0,0,195,99
+today's design,Minneapolis,big,evenly,14.9,2763,33,316,33,32,17,199,132
+today's design,Minneapolis,big,as used,14.9,2763,30,315,31,30,16,199,132
+today's design,Minneapolis,big,hot water at noon,14.9,2763,35,317,37,36,20,199,132
+today's design,Minneapolis,"lead, least",evenly,14.9,3190,0,0,0,0,0,199,132
+today's design,Minneapolis,"lead, least",as used,14.9,3277,0,0,0,0,0,199,132
+today's design,Minneapolis,"lead, least",hot water at noon,14.9,3142,0,0,0,0,0,199,132
+today's design,Minneapolis,"lead, filled up",evenly,14.9,3204,0,0,0,0,0,199,132
+today's design,Minneapolis,"lead, filled up",as used,14.9,3296,0,0,0,0,0,199,132
+today's design,Minneapolis,"lead, filled up",hot water at noon,14.9,3161,0,0,0,0,0,199,132
+today's design,Minneapolis,none,evenly,14.9,3714,0,0,0,0,0,199,132
+today's design,Minneapolis,none,as used,14.9,3880,0,0,0,0,0,199,132
+today's design,Minneapolis,none,hot water at noon,14.9,3614,0,0,0,0,0,199,132
+today's design,Seattle,big,evenly,12.4,2034,85,364,85,85,54,312,104
+today's design,Seattle,big,as used,12.4,2035,82,364,82,82,52,312,104
+today's design,Seattle,big,hot water at noon,12.4,2033,85,364,87,87,55,312,104
+today's design,Seattle,"lead, least",evenly,12.4,2500,0,0,0,0,0,312,104
+today's design,Seattle,"lead, least",as used,12.4,2591,0,0,0,0,0,312,104
+today's design,Seattle,"lead, least",hot water at noon,12.4,2437,0,0,0,0,0,312,104
+today's design,Seattle,"lead, filled up",evenly,12.4,2514,0,0,0,0,0,312,104
+today's design,Seattle,"lead, filled up",as used,12.4,2610,0,0,0,0,0,312,104
+today's design,Seattle,"lead, filled up",hot water at noon,12.4,2458,0,0,0,0,0,312,104
+today's design,Seattle,none,evenly,12.4,2996,0,0,0,0,0,312,104
+today's design,Seattle,none,as used,12.4,3168,0,0,0,0,0,312,104
+today's design,Seattle,none,hot water at noon,12.4,2914,0,0,0,0,0,312,104
+today's design,Phoenix,big,evenly,15.9,1690,50,365,50,50,41,354,254
+today's design,Phoenix,big,as used,15.9,1691,49,365,49,49,40,354,254
+today's design,Phoenix,big,hot water at noon,15.9,1689,54,365,54,54,43,354,254
+today's design,Phoenix,"lead, least",evenly,15.9,2265,0,0,0,0,0,354,254
+today's design,Phoenix,"lead, least",as used,15.9,2390,0,0,0,0,0,354,254
+today's design,Phoenix,"lead, least",hot water at noon,15.9,2175,0,0,0,0,0,354,254
+today's design,Phoenix,"lead, filled up",evenly,15.9,2283,0,0,0,0,0,354,254
+today's design,Phoenix,"lead, filled up",as used,15.9,2408,0,0,0,0,0,354,254
+today's design,Phoenix,"lead, filled up",hot water at noon,15.9,2197,0,0,0,0,0,354,254
+today's design,Phoenix,none,evenly,15.9,3014,0,0,0,0,0,354,254
+today's design,Phoenix,none,as used,15.9,3219,0,0,0,0,0,354,254
+today's design,Phoenix,none,hot water at noon,15.9,2782,0,0,0,0,0,354,254
+today's design,Atlanta,big,evenly,14.3,2073,25,365,26,25,12,309,221
+today's design,Atlanta,big,as used,14.3,2073,24,365,24,23,10,309,221
+today's design,Atlanta,big,hot water at noon,14.3,2073,24,365,27,26,13,309,221
+today's design,Atlanta,"lead, least",evenly,14.3,2532,0,0,0,0,0,309,221
+today's design,Atlanta,"lead, least",as used,14.3,2614,0,0,0,0,0,309,221
+today's design,Atlanta,"lead, least",hot water at noon,14.3,2487,0,0,0,0,0,309,221
+today's design,Atlanta,"lead, filled up",evenly,14.3,2542,0,0,0,0,0,309,221
+today's design,Atlanta,"lead, filled up",as used,14.3,2630,0,0,0,0,0,309,221
+today's design,Atlanta,"lead, filled up",hot water at noon,14.3,2501,0,0,0,0,0,309,221
+today's design,Atlanta,none,evenly,14.3,3149,0,0,0,0,0,309,221
+today's design,Atlanta,none,as used,14.3,3306,0,0,0,0,0,309,221
+today's design,Atlanta,none,hot water at noon,14.3,3025,0,0,0,0,0,309,221
+with the savings,Denver,big,evenly,10.7,836,214,360,214,183,99,195,99
+with the savings,Denver,big,as used,10.7,837,213,360,213,183,99,195,99
+with the savings,Denver,big,hot water at noon,10.7,834,216,362,216,185,99,195,99
+with the savings,Denver,"lead, least",evenly,10.7,1439,0,0,0,0,0,195,99
+with the savings,Denver,"lead, least",as used,10.7,1556,0,0,0,0,0,195,99
+with the savings,Denver,"lead, least",hot water at noon,10.7,1284,0,0,0,0,0,195,99
+with the savings,Denver,"lead, filled up",evenly,10.7,1451,0,0,0,0,0,195,99
+with the savings,Denver,"lead, filled up",as used,10.7,1571,0,0,0,0,0,195,99
+with the savings,Denver,"lead, filled up",hot water at noon,10.7,1303,0,0,0,0,0,195,99
+with the savings,Denver,none,evenly,10.7,2260,0,0,0,0,0,195,99
+with the savings,Denver,none,as used,10.7,2419,0,0,0,0,0,195,99
+with the savings,Denver,none,hot water at noon,10.7,2007,0,0,0,0,0,195,99
+with the savings,Minneapolis,big,evenly,12.2,1855,125,326,126,115,79,199,132
+with the savings,Minneapolis,big,as used,12.2,1856,123,324,123,113,77,199,132
+with the savings,Minneapolis,big,hot water at noon,12.2,1852,124,326,127,116,80,199,132
+with the savings,Minneapolis,"lead, least",evenly,12.2,2409,0,0,0,0,0,199,132
+with the savings,Minneapolis,"lead, least",as used,12.2,2510,0,0,0,0,0,199,132
+with the savings,Minneapolis,"lead, least",hot water at noon,12.2,2309,0,0,0,0,0,199,132
+with the savings,Minneapolis,"lead, filled up",evenly,12.2,2424,0,0,0,0,0,199,132
+with the savings,Minneapolis,"lead, filled up",as used,12.2,2527,0,0,0,0,0,199,132
+with the savings,Minneapolis,"lead, filled up",hot water at noon,12.2,2331,0,0,0,0,0,199,132
+with the savings,Minneapolis,none,evenly,12.2,3032,0,0,0,0,0,199,132
+with the savings,Minneapolis,none,as used,12.2,3188,0,0,0,0,0,199,132
+with the savings,Minneapolis,none,hot water at noon,12.2,2861,0,0,0,0,0,199,132
+with the savings,Seattle,big,evenly,9.7,1307,147,364,147,146,83,312,104
+with the savings,Seattle,big,as used,9.7,1308,145,364,145,144,82,312,104
+with the savings,Seattle,big,hot water at noon,9.7,1306,148,364,149,149,84,312,104
+with the savings,Seattle,"lead, least",evenly,9.7,1729,0,0,0,0,0,312,104
+with the savings,Seattle,"lead, least",as used,9.7,1830,0,0,0,0,0,312,104
+with the savings,Seattle,"lead, least",hot water at noon,9.7,1626,0,0,0,0,0,312,104
+with the savings,Seattle,"lead, filled up",evenly,9.7,1745,0,0,0,0,0,312,104
+with the savings,Seattle,"lead, filled up",as used,9.7,1850,0,0,0,0,0,312,104
+with the savings,Seattle,"lead, filled up",hot water at noon,9.7,1650,0,0,0,0,0,312,104
+with the savings,Seattle,none,evenly,9.7,2311,0,0,0,0,0,312,104
+with the savings,Seattle,none,as used,9.7,2475,0,0,0,0,0,312,104
+with the savings,Seattle,none,hot water at noon,9.7,2167,0,0,0,0,0,312,104
+with the savings,Phoenix,big,evenly,12.7,733,129,365,129,129,93,354,254
+with the savings,Phoenix,big,as used,12.7,733,129,365,129,128,92,354,254
+with the savings,Phoenix,big,hot water at noon,12.7,731,134,365,134,134,94,354,254
+with the savings,Phoenix,"lead, least",evenly,12.7,1359,0,0,0,0,0,354,254
+with the savings,Phoenix,"lead, least",as used,12.7,1511,0,0,0,0,0,354,254
+with the savings,Phoenix,"lead, least",hot water at noon,12.7,1195,0,0,0,0,0,354,254
+with the savings,Phoenix,"lead, filled up",evenly,12.7,1373,0,0,0,0,0,354,254
+with the savings,Phoenix,"lead, filled up",as used,12.7,1521,0,0,0,0,0,354,254
+with the savings,Phoenix,"lead, filled up",hot water at noon,12.7,1218,0,0,0,0,0,354,254
+with the savings,Phoenix,none,evenly,12.7,2228,0,0,0,0,0,354,254
+with the savings,Phoenix,none,as used,12.7,2432,0,0,0,0,0,354,254
+with the savings,Phoenix,none,hot water at noon,12.7,1922,0,0,0,0,0,354,254
+with the savings,Atlanta,big,evenly,11.4,1042,104,365,105,100,68,309,221
+with the savings,Atlanta,big,as used,11.4,1042,107,365,107,102,69,309,221
+with the savings,Atlanta,big,hot water at noon,11.4,1040,105,365,108,103,70,309,221
+with the savings,Atlanta,"lead, least",evenly,11.4,1680,0,0,0,0,0,309,221
+with the savings,Atlanta,"lead, least",as used,11.4,1772,0,0,0,0,0,309,221
+with the savings,Atlanta,"lead, least",hot water at noon,11.4,1577,0,0,0,0,0,309,221
+with the savings,Atlanta,"lead, filled up",evenly,11.4,1690,0,0,0,0,0,309,221
+with the savings,Atlanta,"lead, filled up",as used,11.4,1785,0,0,0,0,0,309,221
+with the savings,Atlanta,"lead, filled up",hot water at noon,11.4,1591,0,0,0,0,0,309,221
+with the savings,Atlanta,none,evenly,11.4,2413,0,0,0,0,0,309,221
+with the savings,Atlanta,none,as used,11.4,2561,0,0,0,0,0,309,221
+with the savings,Atlanta,none,hot water at noon,11.4,2209,0,0,0,0,0,309,221
