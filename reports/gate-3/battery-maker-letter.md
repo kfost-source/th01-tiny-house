@@ -21,15 +21,25 @@ We are designing a one-off tiny house on a road trailer, in which two people sle
 
 **Our use, please answer in writing**
 
-7. Where does gas leave the case? Was a pipe fitted in the test, at what pressure does the outlet open, and what back pressure is allowed?
-8. May it lie flat in a closed tray under a floor that is vented to the outside, be towed on roads, meet road salt, and run alone at 48 V? What shaking was it tested for?
+7. Where does gas leave the case? Was a pipe fitted in the test, at what pressure does the outlet open, and what back pressure is allowed? **If it has no outlet: can one be fitted by you, and would the fire test still hold?**
+8. May it lie flat in a closed tray under a floor that is vented to the outside, be towed on roads, meet road salt? What shaking was it tested for?
 9. May we have a drawing with plugs, bolts and valves, the free space it needs, the listings it holds, and the price?
+
+**Electrical**
+
+10. May one battery run alone at 48 V, and with which extra parts?
+11. Is a switch built in that cuts the battery off, on one pole or both, and can an outside wire open it?
+12. What fuse does it have or need: size, and the largest short-circuit current it can break? What short-circuit current can the battery give?
+13. Is precharge for the inverters built in, or must we add it, and for how much capacitance?
+14. Can we read each cell's voltage and temperature, over which connection, and is its description open to customers?
+15. Which signals come out by plain wire: charge allowed, discharge allowed, fault, overheating?
+16. May we have the full installation and service manual?
 
 [Only one of these lines]
 
-- *EPTechnologies:* Is the 48 V version the same inside as the ship version with the DNV approval? Can the voltage of each cell be read?
-- *RoyPow:* Can one MBmax14.3H run alone at 48 V, and with which switch box, of what size and weight?
-- *Expion360:* Does every cell have its own fuse, and was one cell forced to fail in a full battery? Can the voltage of each cell be read?
+- *EPTechnologies:* Is the 48 V version the same inside as the ship version with the DNV approval?
+- *RoyPow:* Which switch box does one MBmax14.3H need, of what size and weight?
+- *Expion360:* Does every cell have its own fuse, and was one cell forced to fail in a full battery?
 
 The design will be published as open source. Please mark anything that we may read but not publish.
 
@@ -40,4 +50,4 @@ Thank you,
 
 ---
 
-**Not for the letter:** what counts as an answer is in `battery-test-report-check.md` (branch `gate3/battery-spread`, 44ac0c5). Even a perfect report leaves the gas path to be judged for a whole battery. Questions 1 to 8 come from the cell and pack threads. Checked by the author only.
+**Not for the letter:** what counts as an answer is in `battery-test-report-check.md` (branch `gate3/battery-spread`, 44ac0c5). Even a perfect report leaves the gas path to be judged for a whole battery. Questions 1 to 9 come from the cell and pack threads, 10 to 16 from the electrical thread's list of unknowns. Checked by the author only.
