@@ -56,7 +56,6 @@
 - Fires counted on the second floor plan (`reports/gate-3/new-plan-fires.md`): leave by the door on your side of the fire, hob only with the table folded away, no window behind it.
 - Fire between roof panels, bed windows and skylight (`reports/gate-3/roof-fire.md`): not solved, three measures of about 7 kg delay it.
 - False alarms from cooking, sensors, fire panel and extinguishers compared (`reports/gate-3/alarms-and-extinguishers.md`, added to DEC-047): 1 to 4 a month with the hood running, goal of one not shown.
-- Handbook: on battery nobody sleeps in the house when the forecast low is under 10 °C; the battery limits of -10 and 0 °C are withdrawn. Card 10 says when not to set off.
 - Garden joined to the dosing machine (DEC-032): level unit in `garden/level_unit/` tested in the machine's own simulator, daily dose limit in hardware, mushrooms optional because no safe spore level is known for a home. Harvest page redone with the screens outside: 629 g/day, 521 with four moves (6.4 weeks without mushrooms after each, not 4), 409 without mushrooms. `params/th01.yaml` is not changed; values proposed.
 - Dosing faults run in the simulator (VT-17, not passed: seven reasons, a fix for each), also in harder water, and a failure analysis of garden and dosing machine with three fault trees (`safety/fmea-garden.csv`, 42 failures).
 - Every pull request now runs all tests in one go. `tests/test_names.py` catches two files with one name; two such pairs (`size.py`, `joints.py`) no longer collide.
