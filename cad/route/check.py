@@ -87,6 +87,13 @@ def clash_rows(job, fc):
     return rows + [("places tried for clashes", f"{fc['pairs']} close pairs, {len(fc['boxes'])} views", 0, 0, True)]
 
 
+def clash_count(job, fc):
+    """Each state counted on its own: overlapping placed parts, and how many pairs of part numbers these are. Then how many remain when the same overlap in two states counts once."""
+    q = [(x[1].rsplit(" in ", 1)) for x in clash_rows(job, fc) if x[0] == "clash, mm3"]; kinds = lambda v: len({frozenset(n.split("#")[0] for n in w.split(" / ")) for w in v})
+    each = [(s, {w for w, t in q if t == s}) for s in fc["boxes"]]; once = {w for w, _ in q}
+    return "; ".join(f"{s}: {len(v)} overlaps of {kinds(v)} kinds" for s, v in each) + f"; each counted once: {len(once)} of {kinds(once)} kinds"
+
+
 def road_rows(job, fc, p):
     """Width, height and length in the drawn (travel) state. Only for the whole house."""
     if not job["whole_house"]: return []

@@ -12,6 +12,7 @@ FreeCAD to STEP     PASS   7368 of 7368 checks
 FreeCAD to Blender  PASS   8841 of 8841 checks
 FreeCAD to Onshape  NOT RUN
 clash check FAIL   843 close pairs in 2 states, 134 unplanned
+    travel: 81 overlaps of 41 kinds; home: 53 overlaps of 36 kinds; each counted once: 81 of 41 kinds
 ```
 
 The result is FAIL because of the clashes and because a draft has no released parts list. The parity checks were run on the Blender file before `looks.py` changed its materials; `looks.py` moves and reshapes nothing. The three files were copied to the project folder and opened there: 491 solids in the STEP file, 491 pieces in Blender.
@@ -72,16 +73,20 @@ Volume of the largest one, cm3 (SIMULATED geometry). "both" is driving and parke
 | Battery MG RS230 11.8 kWh, our outline | Gas pipe of battery 1, under the floor | 0.6 | both |
 | Battery MG RS230 11.8 kWh, our outline | Gas pipe of battery 2, under the floor | 0.6 | both |
 
-What is behind them:
+**134 is both states added up.** On the road there are 81 overlaps, parked 53. Counted once, 81 remain, because everything that overlaps parked also overlaps on the road. Each state was always judged on its own, so none of them comes from mixing the two; the summary now also counts them apart. All 81 are really in the drawing.
 
-1. **Frame and floor, 7.5 mm.** The frame study has the rails' top at 699.5 over the road, the plan has the floor's underside at 692. One of them must move. Trailer and floor plan threads.
-2. **Rails and wheel covers.** The covers' inner sides reach into the rails' upper flange. Same threads.
-3. **Axle tubes and rails, 16.5 mm.** With the tube's middle at 360 the tube's top is at 411, the rail's lower edge at 394.5. The axle's real arms and height are not drawn. Trailer thread.
-4. **Grab bars at the bath window** meet shower, bath wall and entrance cupboard. Floor plan version 5 moves these.
-5. **Dosing machine and its holder.** The machine is a block that also contains the holder's space. Goes when the real machine is drawn.
-6. **Garden uprights, holder's feet and removable wall** meet inside angles and foot angles by a few millimeters. Mine to correct.
-7. **Gas pipes and the rear guard bar.** The bar needs two openings or the pipes another way out. Battery thread.
-8. **Battery ring, pipe ends, coupler:** joints not drawn as joints yet. Mine to correct.
+| Group | Kinds | What it is | Who changes it |
+| --- | --- | --- | --- |
+| Rails and cross-members in the floor | 8 | The frame study has the rails' top at 699.5 over the road, the plan the floor's underside at 692: 7.5 mm (cross-members 8) | trailer, with floor plan |
+| Rails and wheel covers | 6 | The covers' inner sides reach into the rails' flange | trailer, with shell |
+| Axle tubes and rails | 1 | Tube's top at 411, rail's lower edge at 394.5: 16.5 mm. Real arms and height are not drawn | trailer |
+| Grab bars at the bath window | 3 | In shower, bath wall, entrance cupboard | floor plan 5 |
+| Dosing machine and its holder | 7 | The machine is a block that contains the holder's space | goes with the real machine, dosing machine thread |
+| Pads on the wall shoes, on the road | 2 | The pads run into the shoes by a corner | this thread |
+| Holder's feet, rail and shoe, garden's uprights and rail, against the shell's inside angles | 5 | Need notches or packers | this thread; the feet garden |
+| Removable wall and garden post | 2 | Wall block meets post and foot angle | floor plan 5 |
+| Gas pipes and rear guard bar | 2 | The bar needs two openings, or the pipes another way out | battery |
+| Battery ring, pipe ends, coupler | 5 | Joints not drawn as joints | this thread |
 
 **Tight, no overlap:** the gas pipes pass the axle tubes' clamps (top at 436) with 20 mm; the axles may still move 10 mm back or 30 forward. Below the rear cross tube 45 mm, below the ring's rear bar 29 mm. The two pipes touch each other if they slant toward the sun side from x 4,450 behind the pin; turned squarely at 4,480 and 4,600 they keep 18 mm.
 
