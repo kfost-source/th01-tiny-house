@@ -42,3 +42,13 @@ def test_wall_units_show_their_sums():
         assert [float(n) for n in re.findall(r"([\d.]+)%", row)] == [round(p, 1) for p in got]
         assert [float(n.replace(",", "")) for n in re.findall(r"([\d,]+) ppm", row)] == pytest.approx([p * 1e4 * O.G["co"] / whole for p in got], abs=5.1)
     for n in (2, 4, 8): assert f"{cell * n:.0f} L | {max(O.distances(cell * n, 30)):.1f} m" in page
+
+
+def test_gas_in_wind_shows_its_sums():
+    import wind_outlets as W
+    page = (ROOT / "reports/gate-3/gas-in-wind.md").read_text(encoding="utf-8"); assert (ROOT / "sim/fire/wind_outlets.txt").read_text(encoding="utf-8") == W.report()
+    for title, q in zip(("**One fast cell", "**Four fast cells"), W.GAS.values()):
+        part = page.split(title)[1].split("\n\n")[1]
+        for k in W.OPEN:
+            row = next(r for r in part.splitlines() if r.lower().startswith(f"| {k} |")); want = [f(q, W.string(o, k)) for o in ("low", "roof") for f in (lambda q, s: W.share(q, s, "building rule"), lambda q, s: W.share(q, s, "older rule"))] + [W.raised(q, k)]
+            assert [float(x) for x in re.findall(r"\d+\.\d+", row.split("|", 2)[2])] == pytest.approx(want, abs=.051), k

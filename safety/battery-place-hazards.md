@@ -1,6 +1,6 @@
 # What hangs on the battery's place
 
-2026-12-25. **STUDY for a decision that is not made.** "Carts" means the two carts of [ICD-12](../interfaces/ICD-12-battery-carts.md): battery outdoors, 5 to 10 m away, while people live in the house. "Fixed" means any place under or on the house. Paper only; no distance is proven and nothing here is called safe.
+2026-12-25. **DECIDED since: the batteries stay on board at all times (Kurt), so the column "Fixed" counts and every gain of the carts below is gone. HZ-23 and HZ-01 stay open in full.** The page stays as a record. "Carts" means the two carts of [ICD-12](../interfaces/ICD-12-battery-carts.md): battery outdoors, 5 to 10 m away, while people live in the house. "Fixed" means any place under or on the house. Paper only; no distance is proven and nothing here is called safe.
 
 **Result: carts close no danger.** They take the fire away from floor and beds while the carts stand outside. In exchange people must move two loads of 160 kg at every stop, and a live cable lies on the ground. **Only the battery part of HZ-23 rests on the place alone.** Two disagreements between designs would end with a choice, M-58 and the battery part of N-09. **No weight is saved.**
 

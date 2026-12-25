@@ -17,7 +17,7 @@ These sheets say what passes between two systems of the house, who owns it, and 
 | [ICD-09](ICD-09-shell-chassis.md) | Shell and chassis |
 | [ICD-10](ICD-10-solar-roof.md) | Solar roof and structure |
 | [ICD-11](ICD-11-towing-tanks.md) | Towing and water tanks: weight and moving water |
-| [ICD-12](ICD-12-battery-carts.md) | Battery on two carts and the house. **Study: carts are not chosen** |
+| [ICD-12](ICD-12-battery-carts.md) | Battery on two carts and the house. **Record only: carts are out, the batteries stay on board** |
 | [Climate sequences](climate-sequences.md) | Which unit, fan, damper and screen does what in seven situations, and what happens when one fails. **Draft** |
 | [Disagreements, part 2](disagreements-2.md) | 46 more points where two designs disagree, N-01 to N-46, none settled |
 | [Mismatches](mismatches.md) | Where two designs disagree, worst first |
