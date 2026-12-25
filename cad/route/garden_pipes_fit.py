@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Garden plumbing against the dosing machine and against the boxes of the floor plan; falls, litres and the machine's outlets. TH01_PLAN may name the plan file.   python cad/route/garden_pipes_fit.py
 A box of the plan is a space kept for something, so an overlap there can be meant. Every one is printed."""
 import os, sys

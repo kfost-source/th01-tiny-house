@@ -76,7 +76,7 @@ def test_locker_by_hand():
 
 def test_all_in_one_comparison():
     """Hand sums: two in a row 116 V, five in a row 290 V; 688 + 500 + 100 mm is more than the 980 mm of the bay."""
-    import compare as K
+    import compare_inverters as K
     s = K.strings(); w = K.weights(); assert max(r["v_cold_tol"] for n, r in s.items() if n.startswith("two")) < K.CLASSIC["v_max"]
     assert s["all-in-one, roof: 5 in a row"]["v_cold"] == pytest.approx(290.1, abs=.2) and w["all-in-one and small spare"] < w["present"]
     f = K.fit(); assert f["inverter_on_side_wall"]["ok"] and f["controllers_side_by_side"]["ok"] and not f["all_in_one"]["ok"]

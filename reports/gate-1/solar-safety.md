@@ -9,7 +9,7 @@
 
 ## Side by side
 
-CALCULATED with `electronics/power/compare.py` from makers' manuals (SOURCED) and ASSUMED small parts.
+CALCULATED with `electronics/power/compare_inverters.py` from makers' manuals (SOURCED) and ASSUMED small parts.
 
 | | DEC-024 as it is | **Two inverters, two controllers with arc detection** | One all-in-one and a small spare inverter |
 | --- | --- | --- | --- |
@@ -208,7 +208,7 @@ Largest first. CALCULATED from the wire schedule where it says so, otherwise ASS
 ## Checks
 
 - Cooling in a heat wave without sun: see [electrical.md](electrical.md).
-- `electronics/power/compare.py`, `tests/test_power.py`.
+- `electronics/power/compare_inverters.py`, `tests/test_power.py`.
 - Hand sum: 2 x 49.8 V x (1 + 0.0028 x 59) = 116 V; five in a row 290 V. Cable: 4 x 2.8 x 67.4 mm² x 0.00896 = 6.8 kg for each half.
 - Independent review: 7 findings, all acted on. It agreed with two inverters and rejected the two controllers as first written, which led to the four conditions. Two more reviews found the 116 V shock hazard and what its first repair lacked. The present earth-fault device, the cooled box and the weight list were not reviewed.
 

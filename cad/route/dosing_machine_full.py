@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Full version of the Nutrient Dosing Machine at its place in the house: copies of the machine project's own matched FreeCAD and Blender files, every part as it is, moved as one piece.
 
 python cad/route/dosing_machine_full.py FOLDER        FOLDER is the machine's repository. It is only read. TH01_PLAN may name another plan file
