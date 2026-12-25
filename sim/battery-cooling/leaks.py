@@ -4,7 +4,7 @@
 import sys
 import numpy as np, pandas as pd
 import cool as C
-FOLDER = sys.argv[1] if len(sys.argv) > 1 else C.ROOT / "_scratch/weather"
+FOLDER = sys.argv[1] if len(sys.argv) > 1 else C.ROOT / "data/weather"
 FOAM, BOARD, SHEET, RIB, STEP = .034, .25, 138.0, 167.0, .001      # W/mK: foam, fire board (ASSUMED), 5052 and 6061 aluminium; 1 mm grid
 RIBS, SPAN, PITCH = 6, .62, 234                                    # chassis/chassis.yaml "tray"; the ribs run along the road, between the front and rear tray sides
 

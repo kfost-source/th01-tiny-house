@@ -4,7 +4,7 @@
 import sys
 import pandas as pd
 import cool as C
-FOLDER = sys.argv[1] if len(sys.argv) > 1 else C.ROOT / "_scratch/weather"; T, S, ix = C.weather("Phoenix", FOLDER); a = ix.get_loc(pd.Timestamp("2023-07-05 07:00", tz="UTC")); sl = slice(a, a + 408)
+FOLDER = sys.argv[1] if len(sys.argv) > 1 else C.ROOT / "data/weather"; T, S, ix = C.weather("Phoenix", FOLDER); a = ix.get_loc(pd.Timestamp("2023-07-05 07:00", tz="UTC")); sl = slice(a, a + 408)
 INNER = {6: (.544, 1.330, .316), 4: (.544, .888, .316)}      # m, inside of the case; packs three or two wide, two high
 LEAK = 1.4                                                   # W/K of ribs, cables, rim, bolts and vent: the twin's 3.4 less 2.0 of plain foam; three quarters of it with four packs. ASSUMED
 summer, winter = [], []

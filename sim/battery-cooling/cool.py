@@ -78,7 +78,7 @@ def one(job):
     return dict(group=group, case=name, **say(r.iloc[trim:]))
 
 
-FOLDER = sys.argv[1] if len(sys.argv) > 1 and __name__ == "__main__" else ROOT / "_scratch/weather"
+FOLDER = sys.argv[1] if len(sys.argv) > 1 and __name__ == "__main__" else ROOT / "data/weather"
 if __name__ == "__main__":
     from multiprocessing import Pool
     ix = weather("Phoenix", FOLDER)[2]; a = ix.get_loc(pd.Timestamp("2023-07-05 07:00", tz="UTC")); b = a + 24 * 17; hot = I["hot_day_k"]; hard = dict(add_k=5, mohm=40); old = (I["stop_old"]["opens_c"], I["stop_old"]["closes_c"]); jobs = []
