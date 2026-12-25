@@ -2,6 +2,13 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Batteries always on board: fire (2026-12-25)
+
+- **No place on board is shown to let everybody out of a battery fire.** Least bad: one unit low in a notch in each long side behind the wheels. Then the rear wall, the open bay under the floor, the sun side ahead of the wheels, front and rear.
+- **What decides:** hydrogen fluoride at the bed windows in wind from the rear, 2.5 to 6 times the danger mark scaled to five minutes. CALCULATED with a rough rule, yields SOURCED. Two things could change it: an alarm some three minutes before the first gas, or a pack whose own gas outlet is piped above the roof. Neither is shown for any unit.
+- **No product fits yet:** too wide, or salt spray forbidden. A battery fire in two standing units: about 1 in 10,000 a year or more.
+- **Files:** `reports/gate-3/battery-on-board.md`, `wall-battery-places.md`, `sim/fire/on_board.py`, `side_door.py`, `tests/test_battery_on_board.py`. **Next:** one mock-up test with gas and poison measured at the ways out; the full test reports from makers, once contact is allowed.
+
 ## Escape ladders at the bed windows and the bath window (2026-12-25)
 
 - **Beds (DEC-050, provisional):** a bought 8 ft fire ladder that leans out from two pivots under the sill, foot on a plate, a post on the wall beside the window. **Bath:** 1.5 m of ladder hanging upright on the wall. 30.4 kg in the truck, 6.9 in the house.

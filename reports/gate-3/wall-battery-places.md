@@ -2,7 +2,7 @@
 
 2026-12-25. The owner wants about 27 kWh of lithium in wall units, no lead. Asked by the coordinator: front wall, rear wall, truck bed, carts at 5 to 10 m. Judgment and hand sums on published papers read through a page reader; nothing tested, nobody contacted. Not a fire engineer's word. Older studies: `open-unit.md` (branch gate3/battery-carts), `battery-rules.md`, `battery-place.md`.
 
-**Since then (04:25 UTC, passed on by the coordinator) the owner has decided that the batteries stay on board at all times.** Carts and a home stand are out. The places on board follow in `battery-on-board.md` (coming).
+**Since then (04:25 UTC, passed on by the coordinator) the owner has decided that the batteries stay on board at all times.** Carts and a home stand are out. The places on board follow in [battery-on-board.md](battery-on-board.md).
 
 **Result: no place is shown from which everybody gets out. On the house: no. The least bad is away from the house, 10 m or more, and even there gas can reach the house on a calm night.** A tested wall unit is clearly better than any box of ours. It does not make a place right by itself.
 
@@ -80,7 +80,7 @@ The [edition of March 2026](https://www.energy-storage.news/ul9540a-new-edition-
 | Gas led off over the roof | **Only in part.** One fast cell, 7 L a second, fits easily through a 125 mm pipe. But the pipe or hood fills with a mixture that burns on the way, and one cell can make 3.8 m³ of it. Open below, the wind blows gas out at the sides; closed, it is the closed box we could not vouch for |
 | **Gas and poison miss at least one way out, in every wind** | **This one fails last** |
 
-**Why the last one fails.** The house is about 7.4 m long, so no way out is farther than 6 m from the rear. Gas at a quarter of the burnable limit, our mark, reaches 5.8 m from one fast cell and 11.6 from four. **Poison is worse:** at 5.7 m in light wind, four cells in 5 minutes stay under 30 ppm of hydrogen fluoride only if they give off 0.9 g a kWh or less; one fast cell 0.4; on a calm night about 0.1. We count with 12 to 200, from tests of other cells, some of them burning; unburnt gas may hold far less, **and no paper we read says how much** for these units.
+**Why the last one fails.** The house is about 7.4 m long, so no way out is farther than 6 m from the rear. Gas at a quarter of the burnable limit, our mark, reaches 5.8 m from one fast cell and 11.6 from four. **Poison is worse:** at 5.7 m in light wind, four cells in 5 minutes stay under 30 ppm of hydrogen fluoride only if they give off 0.9 g a kWh or less; one fast cell 0.4; on a calm night about 0.1. We count with 12 to 200, from tests of other cells, some of them burning; **Corrected at 04:35 UTC:** cells that did not burn gave 16 or 36 in one study, so a unit with 0.1 is hardly to be found. For these units themselves no paper we read gives it.
 
 **So the single thing to ask a maker or a laboratory: litres, seconds and hydrogen fluoride of a failing unit.** One cell only, slow, and about 0.1 g a kWh or less would make the rear wall of another floor plan worth a burn test. Without that figure nothing helps on the house. Off the house the same figure decides whether 10 m are enough.
 
