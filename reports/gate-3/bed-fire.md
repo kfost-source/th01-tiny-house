@@ -79,7 +79,7 @@ Weight and price are extra to the six measures already adopted. "Not found": no 
 | G. Hand bottle, water mist, 2 L | Not counted | 3.9 kg | about $74 (B19) | 2 L | 15 s of water. Only for a very small fire, and only with the way out behind you |
 | H. Automatic gas extinguisher | **Advise against** | about 11 kg | $1,850 to 2,050 (B20) | 0 | See below |
 
-A to D weigh about 3.4 kg; with F 10.4 kg. **Order: A and B now, C when the bed is bought, D with the window design, E after a fire model, F only as a test project.**
+A to D weigh about 3.4 kg; with F 10.4 kg. **Order: A and B now, C when the bed is bought, D with the window design, E after a burn test, F only as a test project.**
 
 ### Bedding: what the tests say
 
@@ -122,7 +122,9 @@ A to D weigh about 3.4 kg; with F 10.4 kg. **Order: A and B now, C when the bed 
 - **The sliding door** lies on the bed side. A fire there presses it to its guides, which makes it harder to move.
 - **The drinking tank** cannot both feed daily life and keep 105 L for a spray.
 
-## What I would run on the owner's computer (FDS 6.11.2, not run)
+## Simulations first planned, now not coming
+
+**The owner skipped the fine runs on 2026-12-25. The escape times at the bed stay hand calculations, not shown.** Two bed fires with 10 cm cells still run; they are too coarse to decide anything (`fire-simulation-yardstick.md`, which also describes the real test). The list stays for whoever takes it up:
 
 1. **Base:** bed space 2.45 x 2.146 x 1.377 m joined to the lower room by the 0.508 m door. Fire on the mattress at the middle of the head half, 0.00293 kW/s² up to 525 kW, soot 0.038. Cells 5 cm, then 2.5 cm to check. Door shuts 10 s after the alarm.
 2. **The same with the door open.** This tests the strongest claim: 80 against 96%.

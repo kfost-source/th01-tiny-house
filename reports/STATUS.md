@@ -536,12 +536,12 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 ## A fire that starts in the bed (Gate 3, 2026-12-25, DEC-038)
 
 - **Result:** SAF-10 is not met. For the shorter gooseneck, two people get out by their own windows in 80% of random mixes as adopted, 90% with 3.4 kg of simple steps. If any touch of the flames counts as lost, about 3 in 10. These are shares of guesses, not chances.
-- **Bed door:** shutting itself harms in a bed fire (80 against 96%), but it still wins over all fires: see DEC-046 below. First case for FDS. If smoke hangs 0.2 m lower, 80% falls to 53.
+- **Bed door:** shutting itself harms in a bed fire (80 against 96%), but it still wins over all fires: see DEC-046 below. Not shown, and no fine simulation is coming. If smoke hangs 0.2 m lower, 80% falls to 53.
 - **Chosen, provisional:** no battery, charger, outlet or heater at the bed; two alarms of different kinds and a carbon monoxide alarm over it; wool and cotton bedding; push-open windows. No gas extinguisher. Water spray only as a test project.
 - **Unproven:** all of it. No fire program, no trial. One separate review, 10 findings, acted on; corrections not reviewed again.
 - **Unsolved:** the person on whom the fire starts, helpless people, a hard start.
 - **Files:** `reports/gate-3/bed-fire.md`, `decisions/DEC-038.md`, `sim/fire/bed_fire.py`, `.yaml`, `.txt`, `tests/test_bed_fire.py`. `params/th01.yaml` was not touched.
-- **Next:** six FDS cases on the owner's computer, listed in the report; door force and escape trials.
+- **Next:** a burn test of the bed space (`fire-simulation-yardstick.md`), door force and escape trials. The fine fire simulations were skipped by the owner on 2026-12-25: bed times stay hand calculations.
 
 ## Bed door and kitchen fire (Gate 3, 2026-12-25, DEC-046 and DEC-047)
 
@@ -550,7 +550,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Kitchen fire with two at the table (`reports/gate-3/kitchen-fire.md`):** 34% out in time by the rear window as drawn; by layout's glass door with fixed steps 89% bent low, 63% upright, 73% if the steps are missing, 58% half asleep, 74% if smoke hangs 0.2 m lower. Past the hob to the front door: withdrawn as advice after review.
 - **Before anybody runs:** against a forgotten pan a hob that limits the pan to 250 °C, then the smoke alarm cutting the hob's circuit. Against a fire that starts at once a fast smoke sensor in the rooms (62 of 100 not out in time without it, 11 with it), then nothing burnable round the hob. An automatic extinguisher comes too late for the people. No hush button that makes a sensor deaf; about 7 false alarms a month are expected and not solved.
 - **Unproven:** all of it. Hand sums, no fire program, no trial. Two separate reviews; the last corrections were not reviewed again. SAF-10 stays not met.
-- **Next:** FDS bed door shut against open, then an oil fire on the hob; cut-off tried on our induction hob by a laboratory; escape trials in the dark.
+- **Next:** cut-off tried on our induction hob by a laboratory; escape trials in the dark.
 - **Files:** also `decisions/DEC-046.md`, `DEC-047.md`, `sim/fire/bed_door.*`, `sim/fire/kitchen_fire.*`, `tests/test_bed_door.py`, `tests/test_kitchen_fire.py`.
 
 ## False alarms and extinguishers (Gate 3, 2026-12-25, added to DEC-047)

@@ -1,5 +1,15 @@
 # What the first fire simulations may change
 
+**Outcome, 2026-12-25, 03:51 UTC: almost nothing, because the runs that could count are not coming.** The owner said no to the six small runs at 2.5 cm, and the bed fires at 5 cm are left out too. Only two bed fires at 10 cm run, and by the rule below they decide nothing, whatever they show.
+
+- **The escape times at the bed stay hand calculations.** Bed door, emergency card and the 60 seconds stay **not shown**. SYS-011 and SAF-10 stay not met.
+- **What would show it, proposed for the list of real tests:**
+  1. **Burn test of the bed space** at a fire laboratory: a full-size box of 2.45 x 2.146 x 1.377 m with our wall lining, bed door, fan openings and the bedding we buy, with 0.6 m or more of the lower room. Fire on the bedding. Once with the door shutting 10 s after the alarm, once open, better twice each. Measured at 0.3, 0.6 and 0.8 m at both windows: sight, °C, carbon monoxide, heat, and when each alarm rings. It passes if both windows stay usable for longer than the slowest person of the trials needs. Price not found, nobody asked.
+  2. **Escape trials** in the dark, from lying down to the road (PT-06, PT-30), with somebody weak and with one window blocked. They give the seconds people need, the burn gives the seconds they have. Neither is enough alone.
+  3. A fire engineer judges both.
+
+Everything below is kept as it was written, for whoever takes the simulations up again.
+
 Written 2026-12-25, **before any result was seen,** so that nobody fits the judgment to the outcome. Cases: `bed-fire.md`, section on FDS. Forecast: `sim/fire/fds_forecast.py`, CALCULATED. Not reviewed.
 
 **The yardstick:** two people need 28 s (quick), 42 (middle) or 58 (slow) after the alarm until both heads are out of the bed windows (`bed-fire.md`, line 8). At the window their heads are 0.6 to 0.8 m above the bed space's floor. "Lost" is the first of: sight under 3 m, 60 °C, 1,400 ppm of carbon monoxide.
