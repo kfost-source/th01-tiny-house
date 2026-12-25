@@ -83,7 +83,7 @@ guard:                                          # bed windows: four bars on the 
   ends: [56, 894]                               # from the hinge's edge of the hole; the feet reach over the box of the leaf's uprights
   foot_kg: 0.08                                 # each end, with plate, insert and screws
   heights: [1590, 1700, 1885, 2015]             # middle of each bar over the house floor
-  on_the_leaf: {lower latch: [1490, 1530], middle latch: [1770, 1810], upper latch: [2040, 2080], push bar: [1760, 1820], "flap, shut": [1755, 1825], red loop: [1930, 1990]}      # heights, from draw.py and release.py; the loop 25 mm higher and the push bar 60 instead of 90 mm high, other than drawn there
+  on_the_leaf: {lower latch: [1490, 1530], middle latch: [1770, 1810], upper latch: [2040, 2080], push bar: [1760, 1820], "flap, shut": [1755, 1825], red loop: [1930, 1990]}      # heights, from draw.py and window_release.py; the loop 25 mm higher and the push bar 60 instead of 90 mm high, other than drawn there
   behind: 20                                    # leaf's face to the glass, draw.py
   flap:                                         # over the push bar; bears on three ribs, the ribs on the second and third bar; hinge on top, lifts towards the room, falls shut by itself
     load_n: 3000                                # what it must stand without touching the push bar; ASSUMED, a thrown body

@@ -1,4 +1,4 @@
-<!-- made by sim/windows/release.py, do not edit -->
+<!-- made by sim/windows/window_release.py, do not edit -->
 # One handle for a jammed bed window: numbers
 
 CALCULATED from `windows.yaml`; sizes, friction and seconds are ASSUMED. Nothing built or tried.

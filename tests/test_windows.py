@@ -72,7 +72,7 @@ def test_nothing_meets_when_a_leaf_opens():
 
 
 def test_handle_for_a_jam():
-    s = importlib.util.spec_from_file_location("window_release", ROOT / "sim/windows/release.py"); X = importlib.util.module_from_spec(s); s.loader.exec_module(X); R = W.C["release"]
+    s = importlib.util.spec_from_file_location("window_release", ROOT / "sim/windows/window_release.py"); X = importlib.util.module_from_spec(s); s.loader.exec_module(X); R = W.C["release"]
     assert X.pull(R["wind"], max(R["friction"])) <= W.C["limits"]["force"] and all(n >= 2 for _, n in X.holds().values()) and min(X.shake()) >= 2 and all(X.striker(n)[2] >= W.C["factor"] for n in ("bath", "bed, sun", "rear door")) and R["claw_off"] < R["studs"]["apart"] / 2 and X.parting()[0] < X.parting()[1] and R["slide"]["stroke"] >= (R["slide"]["hole"] + R["slide"]["slot"]) / 2 and W.C["latch_place"]["striker"] == W.C["latch_place"]["free"] + R["striker"]["claw_in"] and X.way_left(True) >= W.C["limits"]["oval"][1]
     assert abs(X.side_load(0) - (180 * 1.75 + 43)) < 1
 

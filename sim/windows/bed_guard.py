@@ -4,7 +4,7 @@ python sim/windows/bed_guard.py          writes bed-guard.md
 python sim/windows/bed_guard.py --check  fails when bed-guard.md is out of date"""
 import math, sys
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parent)); import windows as W, clash as K, release as L
+sys.path.insert(0, str(Path(__file__).resolve().parent)); import windows as W, clash as K, window_release as L
 HERE = Path(__file__).resolve().parent; G = W.C["guard"]; PICK = W.PICK["bed, sun"]
 
 
