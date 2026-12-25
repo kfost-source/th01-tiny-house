@@ -13,7 +13,7 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 | [5. No power at night](cards/5-no-power-at-night.md) | [Winter](routines/5-winter.md) |
 | [6. Refrigerant leak](cards/6-refrigerant-leak.md) | [Unhitching](routines/6-unhitching.md) |
 | [7. Water that may be unsafe](cards/7-unsafe-water.md) | [Hitching](routines/7-hitching.md) |
-| [8. Storm warning](cards/8-storm-warning.md) | [Packing for moving day](routines/8-packing-the-truck.md), [The garden on the road](routines/9-garden-on-the-road.md) |
+| [8. Storm warning](cards/8-storm-warning.md) | [Packing for moving day](routines/8-packing-the-truck.md), [The garden on the road](routines/9-garden-on-the-road.md), [Moving day on a clock](routines/10-moving-day-sheet.md) |
 | [9. Stale-air alarm](cards/9-stale-air-alarm.md) | |
 
 | Guides, to read at home |

@@ -4,7 +4,7 @@ Made by `python sim/service/fast.py` from `fast.yaml` and `service.yaml`, for th
 
 ## The three clocks
 
-Dry daylight, firm ground, slope 3% or less, forecast gust below 15 m/s: the ten anchors come after Home mode, before the night. Minutes from the truck stopping: middle, and the range of 8 out of 10 draws.
+Dry daylight, firm ground, slope 3% or less, forecast gust below 15 m/s: ten anchors, which wet, soft or steep ground asks for, come after Home mode, before the night; with six, see below. Minutes from the truck stopping: middle, and the range of 8 out of 10 draws.
 
 Recommended: F2, F4, F6, F7. All: also F1 and F3 and F5.
 
@@ -25,16 +25,16 @@ Ready by themselves, no hands: hot water about 60 to 90 minutes after the heater
 
 ## With the weather
 
-Ten anchors every night (SAF-17). Before anyone goes in when the ground is wet, icy or sloping or the forecast gust is 15 m/s or more. Today's steps, no changes. **Six anchors count only if the review of the shell study confirms them.**
+Anchors at every stop where people sleep (SAF-17): **six on firm dry ground, level or up to 4 degrees; ten on wet, soft or steeper ground; no sleeping on ice** (shell study, reviewed, provisional). Before anyone goes in when the ground is wet, icy or sloping or the forecast gust is 15 m/s or more. Today's steps, no changes.
 
-| Weather | Who | people may go in | Home mode | ready for the night | the same with 6 anchors, if the review confirms it: in / Home / night |
+| Weather | Who | people may go in | Home mode | ready for the night | the same with 6 anchors, firm dry ground only: in / Home / night |
 | --- | --- | --- | --- | --- | --- |
 | Calm and dry, anchors before the night | one person | 42 (35 to 51) | 76 (62 to 92) | 407 (317 to 524) | 42 / 76 / 290 |
 | Calm and dry, anchors before the night | two people | 41 (34 to 49) | 64 (52 to 77) | 234 (184 to 299) | 41 / 64 / 176 |
 | Windy and dry, anchors first | one person | 337 (257 to 446) | 370 (285 to 484) | 403 (318 to 519) | 220 / 253 / 285 |
 | Windy and dry, anchors first | two people | 189 (146 to 246) | 211 (164 to 272) | 238 (192 to 297) | 130 / 153 / 178 |
-| Windy, rain after dark, anchors first | one person | 505 (386 to 669) | 556 (427 to 725) | 603 (467 to 779) | 330 / 380 / 427 |
-| Windy, rain after dark, anchors first | two people | 283 (219 to 369) | 317 (246 to 409) | 344 (271 to 440) | 195 / 229 / 256 |
+| Windy, rain after dark, anchors first | one person | 505 (386 to 669) | 556 (427 to 725) | 603 (467 to 779) | rain: ten |
+| Windy, rain after dark, anchors first | two people | 283 (219 to 369) | 317 (246 to 409) | 344 (271 to 440) | rain: ten |
 
 ## Every step
 
@@ -65,7 +65,7 @@ Likely minutes for one adult, quickest and slowest in brackets.
 | S22. Hose off, look at the tank | ready for the night | 2 (1 to 3.5) | 1 (0.5 to 2) | SAF-11 |
 | S24. Screw prop under the neck, when somebody sleeps over the pin | ready for the night | 4 (2 to 7) | 4 (2 to 7) | SAF-16, frame study |
 | S25. Belongings from the truck, 120 kg in about eight trips, stowed clear of every way out | ready for the night | 16 (9 to 28) | 16 (9 to 28) | weight plan, SAF-40 |
-| S11. Full set of ground anchors, ten, each pull-tested | ready for the night | 286 (163 to 472) | 286 (163 to 472) | SAF-17: every night, and before anyone goes in on wet, icy or sloping ground or with a forecast gust of 15 m/s or more |
+| S11. Ground anchors, six or ten, each pull-tested | ready for the night | 286 (163 to 472) | 286 (163 to 472) | SAF-17: every night, and before anyone goes in on wet, icy or sloping ground or with a forecast gust of 15 m/s or more |
 | S14. Phone check, plan for heat or cold, read the cards aloud | ready for the night | 5 (3 to 8) | 5 (3 to 8) | SAF-43 |
 
 Likely hands-on minutes before people may go in: 32.3 today, 27.3 recommended, 20.8 with all changes, plus what is left of the 10 minutes of airing.
@@ -148,7 +148,7 @@ Minutes saved: the middle time with all changes, against all but this one.
 | F6 | Quick coupling, still through the open drop. A float shuts it, a second switch of its own kind shuts it if the float fails, and the overflow runs outdoors | ASSUMED. The air gap of SAF-11 stays | Float stuck open: no water inside the house. The leak test stays a job for a person, 5 minutes, because pipes are drained before every trip |
 | F7 | Shore lead on a reel, joined at the house end, with a post tester. One bar for all latches of a cupboard, table fixed to the wall. Garden refill from one valve, through its open drop and with its level switch | ASSUMED | The reel is always fully unwound, or has a heat cut-out. The dosing machine itself stays unchanged (DEC-002) |
 
-The number, kind and load of the anchors belong to the shell study: ten screws, 57 kg and a 12 kg drive machine, with about 10 kg of test tools; six are under review there. Found here for it: a 36-inch aluminium screw anchor weighs 9 lb and costs $143.10 (https://americanearthanchors.com/pe36-hex-36-inch-penetrator-with-2-inch-hex-head/), and pulled out at 8,400 lb in the best ground of the maker's report and 500 lb in the worst (https://americanearthanchors.com/content/Testing%20Reports%20&%20Letters/Penetrator%20Test%20Reports%202018.pdf). No source found gives minutes for one anchor. An idea for it: anchor points left in the ground at places the house returns to, each pulled again to its load on arrival.
+The number, kind and load of the anchors belong to the shell study: ten screws, 57 kg and a 12 kg drive machine, with about 10 kg of test tools. Six are enough on firm dry ground, provisional. Found here for it: a 36-inch aluminium screw anchor weighs 9 lb and costs $143.10 (https://americanearthanchors.com/pe36-hex-36-inch-penetrator-with-2-inch-hex-head/), and pulled out at 8,400 lb in the best ground of the maker's report and 500 lb in the worst (https://americanearthanchors.com/content/Testing%20Reports%20&%20Letters/Penetrator%20Test%20Reports%202018.pdf). No source found gives minutes for one anchor. An idea for it: anchor points left in the ground at places the house returns to, each pulled again to its load on arrival.
 
 ## Looked at and dropped
 
