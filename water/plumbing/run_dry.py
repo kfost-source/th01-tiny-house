@@ -22,9 +22,9 @@ def left(floor, walls, holes, drain, slope, turn):
 
 
 def tank(x, y, low, along, across, walls_y=(), hole_x=None, hole=.04, step=None):
-    """x, y inside sizes in m; low: place of the drain; the floor rises from it by `across` per m of x and `along` per m of y. step: (y from which the floor is higher, its height, its own fall)."""
+    """x, y inside sizes in m; low: place of the drain; the floor rises from it by `across` per m of x and `along` per m of y. step: (y from which the floor is higher, its height, its own fall along y; along x it falls like the rest)."""
     nx, ny = round(x / S), round(y / S); di, dj = min(nx - 1, int(low[0] / S)), min(ny - 1, int(low[1] / S)); f = {(i, j): across * abs(i - di) * S + along * abs(j - dj) * S for i in range(nx) for j in range(ny)}
-    if step: f = {p: (h if p[1] * S >= step[0] else step[1] + step[2] * (step[0] - p[1] * S)) for p, h in f.items()}
+    if step: f = {p: (h if p[1] * S >= step[0] else step[1] + step[2] * (step[0] - p[1] * S) + across * abs(p[0] - di) * S) for p, h in f.items()}
     rows = [round(w / S) for w in walls_y]; w = {(i, j) for i in range(nx) for j in rows}; hx = di if hole_x is None else int(hole_x / S); k = int(hole / S / 2); holes = {(i, j) for j in rows for i in range(hx - k, hx + k)}
     return f, w, holes, (di, dj)
 
@@ -38,7 +38,7 @@ def tanks(more=1.0, drinking=None):
     fall = drinking or D["water_tanks"]["drinking"]["fall"]; r = D["used_tanks"]["rear"]; b = r["box"]; X, Y = (b[1] - b[0] - 68) / 1000, (b[3] - b[2] - 68) / 1000; y0 = b[2] + 34; w = [(v - y0) / 1000 for v in r["walls_y"]]
     f = D["used_tanks"]["front"]; c = f["box"]; XF, YF = (c[1] - c[0] - 70) / 1000, (c[3] - c[2] - 70) / 1000; yf = c[2] + 35; a, e = ((v - yf) / 1000 for v in f["walls_y"]); d = D["water_tanks"]["drinking"]
     XD = (d["x"][1] - d["x"][0]) / 1000 - .012; low = (d["y_low"][0] - d["y_step"]) / 1000; YD = (d["y_low"][1] - d["y_step"]) / 1000 - .012
-    return {"rear dirty": tank(X, Y, (X / 2, sum(w) / len(w)), r["falls"][1] * more, r["falls"][0] * more, w), "front, grey": tank(XF, YF, (XF / 2, a - .05), .02 * more, .04 * more, (a, e)), "front, toilet": tank(XF, e - a, (XF / 2, .05), .02 * more, .04 * more), "drinking": tank(XD, YD, (.02, YD - .02), fall, fall, [w / 1000 - (d["y_low"][0] - d["y_step"]) / 1000 + low - .004 for w in d["walls_y"]], step=(low, .058, .02))}
+    return {"rear dirty": tank(X, Y, (X / 2, sum(w) / len(w)), r["falls"][1] * more, r["falls"][0] * more, w), "front, grey": tank(XF, YF, (XF / 2, a - .05), .02 * more, .04 * more, (a, e)), "front, toilet": tank(XF, e - a, (XF / 2, .05), .02 * more, .04 * more), "drinking": tank(XD, YD, (.02, YD - .02), fall, fall, [(w - d["y_step"] - 6) / 1000 for w in d["walls_y"]], step=(low - .006, .058, fall))}
 
 
 def cells(ends, walls, thick):

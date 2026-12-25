@@ -39,7 +39,7 @@
 
 ## 3. The acid on the shower floor during a move
 
-**No. Acid must never reach a dirty tank.** One way exists already: the dosing machine's rejected batches carry acid into the rear dirty tank. The garden thread has to limit them, make them neutral first, or catch them in their own can.
+**No. Acid must never reach a dirty tank.** One way exists already: the dosing machine's rejected batches carry acid into the rear dirty tank. The garden thread has now decided for a can of its own, DEC-057, provisional: [under the floor](under-the-floor.md).
 
 1. **Can the drain be shut?** Yes, by a rubber plug that a wing nut widens, made for testing drains, [1 1/2 in](https://zoro.com/shaw-plugs-mech-exp-plug-wing-nut-1-12in-72003/i/G4346431). A dry trap alone does not count. But a plug can be forgotten, and then nothing stands between acid and tank.
 2. **What would 1 L do in the tank? Possibly make a deadly gas.** Acid drives hydrogen sulfide out of old dirty water. Two liters left in an "empty" tank with 10 mg/L of sulfide (ASSUMED) are enough for about 140 ppm in its air (CALCULATED). A tank with 60 L of such water and little air could pass 2,000 ppm (the reviewer's sum), which kills quickly; [100 ppm is immediately dangerous](https://cdc.gov/niosh/idlh/7783064.html). [Two plumbers died](https://stacks.cdc.gov/view/cdc/164396) after sulfuric acid had been poured into a home's waste water tank; that page does not name the gas. Tank, pipe and rubber probably stand 5% acid for a while (general knowledge, not looked up); sensors and metal parts may not.

@@ -56,6 +56,9 @@
     2949,
     3451
    ],
+   "bolts_a_place": 2,
+   "bolt_with_its_partner_lost_n": 5000,
+   "leg_mpa": 19,
    "webs": 4,
    "up_n": 4297,
    "strap_end_n": 2417,
