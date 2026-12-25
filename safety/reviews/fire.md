@@ -9,19 +9,19 @@
 | Item | Now | Must be ready first |
 | --- | --- | --- |
 | Floor plan with every bed, door, window, hob, battery, fuel | Both finalists, Concept | Chosen plan |
-| Time left against time needed | `reports/gate-3/fire-and-escape.md` on `gate3/fire-escape`, hand sum | Fire model (VT-14) with the measures included |
+| Time left against time needed | `reports/gate-3/fire-and-escape.md` and `fire-options.md`, hand sums | Fire model (VT-14) with the measures included |
 | Wall, floor, ceiling and bedding materials with fire data | Names, no test reports | Data sheets |
 | Battery maker's fire test (UL 9540A) | Not read | The report |
 | Measured escape times | None | PT-06 |
-| Emergency card and alarm list | Drafts on `gate3/handbook` | One list of alarms |
+| Emergency card and alarm list | Drafts in `handbook/` | One list of alarms |
 
 ## What we already know is wrong or thin
 
-- **Most fires leave sleepers 30 to 55 seconds after the alarm. They need 45 to 65. Our rule asks for at least 180.** Measures adopted since are reported to give 95 to 140; no file shows it yet.
+- **Most fires leave sleepers 30 to 55 seconds after the alarm. They need 45 to 65. Our rule asks for at least 180.** Six measures, adopted provisionally, give about 95 to 140 (`reports/gate-3/fire-options.md`).
 - **A fire in the bed leaves no way out** if one metre from the flame counts as lost.
 - Hob, battery, power bay and front door stand close together: four of six fires take the door.
 - The walls are plastic foam and glass fibre. Their inside facing has not been fire tested.
-- A door that keeps smoke from the bed also keeps out fresh air. A flap that shuts at the alarm is only an idea.
+- A door that keeps smoke from the bed also keeps out fresh air. A door that shuts itself at the alarm is studied on paper only.
 
 ## Questions
 

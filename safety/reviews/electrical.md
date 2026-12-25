@@ -9,7 +9,7 @@
 | Item | Now | Must be ready first |
 | --- | --- | --- |
 | One-line diagram, protection study, wire list | `electronics/power/`, `reports/gate-1/electrical.md`, DEC-024 | Lengths on the chosen plan |
-| Fault table for charging and frost | `reports/gate-3/charge-faults.md` on `gate3/charge-faults` | A draft that passes |
+| Fault table for charging and frost | `reports/gate-3/charge-faults.md` | A draft that passes |
 | Earth-fault table, with the voltage a person can touch | None | To be made |
 | Part list with listings | About three quarters of the parts priced, many listings missing | Listing number for each |
 | Place of battery and power bay, fire barrier | Drawn for an older plan | Chosen plan |

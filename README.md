@@ -31,7 +31,7 @@ The full list is in [restated brief and gaps](reports/gate-0/restated-brief-and-
 | [decisions/](decisions/) | One file per decision |
 | [interfaces/](interfaces/) | How subsystems meet |
 | [safety/](safety/) | Risk register, hazard list and question sheets for professional reviews |
-| [garden/](garden/) | Crop and nutrient tables, crop optimizer |
+| [garden/](garden/) | Crop and nutrient tables, crop optimizer, [planting calendar](garden/calendar.md), recipes, menu, food safety |
 | [sim/](sim/) | Daylight and roof studies, heat, moisture and water model |
 | [water/](water/) | Water system: parts, connections, diagram and the check that keeps drinking water apart |
 | [tests/](tests/) | Tool checks, automatic tests, grow trial and other real tests |
