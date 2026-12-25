@@ -13,7 +13,7 @@ TASKS = [  # name, minutes each time, times a year, share: plants or fixed. All 
     ("Cut a tray of shoots, wash and scald it, sow the next", 15, 82, "plants"),
     ("Sow, move and thin young plants", 20, 52, "plants"),
     ("Wipe trays and glass, write down the harvest", 25, 52, "fixed"),
-    ("Try the pH probes in the second maker's liquids", 10, 52, "fixed"),
+    ("Try the pH probes in the second maker's liquids", 15, 52, "fixed"),
     ("Empty, scrub and refill one of the two water loops", 70, 17, "fixed"),
     ("Machine: calibrate, safety test, clean, look at tubes", 90, 12, "fixed"),
     ("Order and fetch seed, cleaner and test liquids; check the hand meters", 45, 12, "fixed"),

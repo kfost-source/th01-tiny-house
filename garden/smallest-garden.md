@@ -4,6 +4,8 @@
 
 **Result: 1.1 kWh a day for lamps gives about 93 g of fresh food on a fully lit day for two people** (72 to 121), from one high shelf of lettuce and chard and one low shelf of pea shoots. With pumps and the climate machine's extra work about 1.4 kWh. Everything else in the garden is dark.
 
+**Lit days are rare off the grid.** With six roof panels and normal living the house twin gives this garden 1 to 23 g a day over the year (Atlanta 1, Minneapolis 2, Seattle and Phoenix 13, Denver 23; SIMULATED, `sim/twin/offgrid.csv`, branch `gate5/digital-twin`). 93 g every day needs a hookup.
+
 **It is a bowl of salad, not a meal.** About 60 g of it are pea shoots, which live mostly on their seed: stored food made fresh. Only about 33 g are won from light.
 
 | Step | Lit | Lamps, kWh/day | Pumps | Climate machine, more | **All that is extra, kWh/day** | Draw with all lit | Hours, leaves / shoots | Food on a lit day, g (low to high) |
@@ -63,7 +65,7 @@ The sun on the vines, 7.5 mol/m² a day, is the spring and autumn mean of an old
 - **One:** lamps off, pumps in pulses. Costs about that day's growth.
 - **Two to four:** the "alive" step for the leaves, shoots off. Leaves get thin.
 - **Longer:** cut and eat what stands, let the shelf rest. New shoots take about 10 days, lettuce about seven weeks from seed.
-- **So the average is lower than the table.** If a quarter of the days are dark, it is at most about 70 g a day, before what a restart costs.
+- **So the average is lower than the table.** If a quarter of the days are dark, it is at most about 70 g a day, before what a restart costs. Six roof panels alone give far fewer lit days, see the top.
 - One shelf of shoots takes 34 g of dry peas a day, about 1 kg a month. **Simply cooking the peas gives more calories,** shoots give the greens. Cooked until the clean tests are passed.
 
 ## What rests

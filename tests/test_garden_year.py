@@ -129,3 +129,23 @@ def test_a_year_of_care():
     assert f"about {m['all']:.0f} minutes a day, {m['hours_week']:.1f} hours a week" in text and f"${round(usd + lab, -1):,.0f} a year and {sum(x[1] for x in K.supplies()):.0f} kg" in text
     for heat, start, row in ((1, 23, "leaves 17, vines 15"), (2, 23, "8 and 8"), (1, 41, "36 and 31"), (2, 41, "18 and 15")):
         d = K.days_away(heat, start); assert row in text and all(str(int(d[k] + .5)) in row or str(int(d[k])) in row for k in ("leaves", "vines"))
+
+
+def test_what_a_kilogram_costs():
+    import care_cases as V, garden_care as K; text = (ROOT / "garden/garden-care.md").read_text(encoding="utf-8"); m = V.minutes(1); own = K.minutes()
+    assert abs(m["all"] - own["all"]) < .01 and abs(m["plants"] - own["plants"]) < .01       # the eleven crops are the same garden in both files
+    dark = sum(V.TWIN_DARK.values()) / 5
+    for i, food, name in ((0, None, "living normally"), (0, dark, "nearly empty |"), (1, None, "**At a post,** eleven"), (2, None, "**At a post,** full"), (3, None, "shoots only, no machine")):
+        c = V.case(i, food=food); row = next(x for x in text.splitlines() if x.startswith("|") and name in x); cut = "–" if i == 3 else f"{V.case(i, True, food)['minutes']:.0f}"
+        hours = f"**{c['hours_kg']:.0f}**" if c["hours_kg"] > 10 else f"**{c['hours_kg']:.1f}**"
+        assert f"| {c['minutes']:.0f} / {cut} | {round(c['usd'], -1):,.0f} | {hours}" in row and f"**{c['usd_kg']:.0f}**" in row, (row, c)
+    for k in V.CUT:
+        a, b = (x[k][1][0] * x[k][1][1] / 365 for x in (V.TIMES, V.CUT)); assert f"| {k} | {a:.1f} | {b:.1f} |" in text, k
+    assert not {"Scrub a loop", "Machine once a month", "Eye rinse", "Check the hand meters", "Probes in second liquids", "Shoots: cut, scald, sow"} & set(V.CUT)       # food and acid safety: never cut
+
+
+def test_why_less_than_the_full_garden():
+    import pytest, why_less as W; f = ROOT / "garden/spare_weight_mix.csv"
+    if not f.exists(): pytest.skip("the food study's mix is not on this branch")
+    r = W.steps(f); text = (ROOT / "garden/garden-care.md").read_text(encoding="utf-8")
+    assert all(f"{r[k]:.0f}" in text for k in ("full", "area", "light", "loss", "small")) and r["area"] < r["full"] / 2

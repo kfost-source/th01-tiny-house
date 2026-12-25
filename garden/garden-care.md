@@ -2,11 +2,58 @@
 
 2026-12-25. For the garden with eleven crops that takes about 2.9 kWh a day ([smallest garden](smallest-garden.md)), no mushrooms. `python garden/garden_care.py`. **Minutes and amounts are ASSUMED unless a source is named; nobody has run this garden.**
 
-**Result: about 38 minutes a day, 4.4 hours a week, for both together** (26 to 55). **About $2,260 a year and 46 kg of supplies,** for about 136 g of fresh food a day, 50 kg a year if no day is dark. So each kilogram costs about 4.6 hours and $46, without power and equipment. **It is a hobby with fresh food, not a way to save money.**
+**Result: about 38 minutes a day, 4.5 hours a week, for both together** (26 to 55). **About $2,260 a year and 46 kg of supplies,** for about 136 g of fresh food a day, 50 kg a year. **That needs an outside hookup every day of the year.** Off the grid the same house grows almost nothing, see the table. **It is a hobby with fresh food, not a way to save money.**
 
-- **21 of the 38 minutes belong to the dosing machine, hygiene and records,** whatever the garden's size.
+- **22 of the 38 minutes belong to the dosing machine, hygiene and records,** almost whatever the garden's size. One can go today, about four once alarms and logs are built: 38 becomes 35.
 - **Seed, mats and plant food are not the dear part** (about $410), but pH probes and test liquids ($660), laboratory ($570) and acid ($380).
 - **Nobody home: not allowed yet for more than a day.** Three safeguards are missing, see below. With them: 3 days easy, 7 with preparation, 14 only with a visitor every second day.
+
+## What a kilogram of food costs
+
+`python garden/care_cases.py`. No mushrooms, no top shelf. Power bought at $0.18 (ASSUMED) is in the last column. Equipment is not.
+
+| | Food, g a day | kg a year | Minutes a day, now / after the cut | $ a year, without power | **Hours for a kg** | **$ for a kg** |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Off the grid,** living normally | 10 (1 to 23) | 4 | 20 / 17 | 1,820 | **32** (Denver 16) | **480** (Denver 220) |
+| **Off the grid,** lamps on until the battery is nearly empty | 33 (21 to 53) | 12 | 22 / 19 | 1,870 | **11** | **154** |
+| **At a post,** eleven crops | 136 | 50 | 38 / 35 | 2,260 | **4.7** | **49** |
+| **At a post,** full garden, 14 or more crops | about 440, provisional | 162 | 59 / 56 | 3,580 | **2.2** | **26** |
+| At a post, trays of shoots only, no machine, no acid | 60 | 22 | 10 / – | 470 | **2.7** | **23** |
+
+- **Off the grid** means the smallest garden, six roof panels, average of five cities, and a hookup on the 121 to 197 days a year when the house itself cannot do without (SIMULATED by the house twin). Plant work and seed are counted only for food that really grows. The eight ground panels would give more, but may not be used yet.
+- **There the garden is hardly worth its work:** machine, tests and laboratory cost nearly the same for 4 kg as for 50. **Proposal: loops and dosing machine at rest, shoots only,** on days with power to spare. The twin has not run that yet, so its food is not known.
+- **The full garden breaks the one-litre acid rule in practice:** about 12 L a year, 23 bottles, about $1,450, a new one every 16 days. A better bottle matters most there.
+
+## Why 136 g here and 492 g on food's page
+
+Food's 577 g is Atlanta with a batch of mushrooms; without mushrooms the five cities average 492 g, with up to 12 kWh a day from outside. `python garden/why_less.py`, CALCULATED, one step after the other:
+
+| Step | g a day |
+| --- | --- |
+| Full garden, food's page, no mushrooms | 492 |
+| Without the extra bought light (our reading of the difference): the plan's own mix, months when all of it runs | 435 |
+| **On 1.48 m² in place of 4.84 m²** (cucumber and tomato 0.35 for 1.77, shelves 0.80 for 2.18, no potato trays, shoots 0.33 for 0.48) | **159** |
+| Leaves get 12 mol of light a day in place of 16 | 132 |
+| 15% of the leaves counted as lost; **food's page counts no such loss** | 123 |
+| Other choice of crops: more shoots, less potato | 136 |
+
+- **Area is nearly all of it.** For each m² the two gardens are close: 92 g here, 90 g in the plan.
+- **One real difference in the sums:** with the same 15% loss food's 492 g would be about 460. Food and garden should use one rule; that is for the food study to settle.
+- "About 440 g" in the table is 492 g less the top shelf (0.72 m² at 66 g, ASSUMED). The food study's own recount will replace it.
+
+## Cutting the 22 minutes
+
+| | Now, a day | After | What changes, and why it may |
+| --- | --- | --- | --- |
+| Order and fetch | 1.0 | 0.3 | **Today.** Four times a year, but each acid bottle when it is needed. The full garden saves nothing here |
+| Laboratory samples | 1.0 | 0.7 | **Today,** the same samples on four dates, from the second year on |
+| Look round | 5.0 | 3.0 | **Later.** Alarms watch flow, level and floor water, people look at leaves and lamps. First the alarms must be built and tested |
+| Wipe, write down | 3.6 | 2.8 | **Later.** Machine and lamps write their own logs, once they do. Wiping stays weekly |
+
+- **Never cut:** scrubbing the loops, the machine's monthly calibration and safety test, the monthly check of the hand meters, the weekly look at the probes (15 minutes, dosing report), scalding the shoot trays, washed hands. In the log always: each batch with seed lot, dates, grams, who and what was thrown away, and each cleaning, meter check and alarm.
+- **The eye rinse stays at new water every week.** A preserver might stretch that and save a minute, but the rule is not ours to change and no maker has said yes for our bag.
+- **The first year needs more laboratory:** loop water every month for half a year, about $160 and four trips more. Food from the loops is cooked until three **monthly** tests in a row are clean.
+- **The big saving is not in this list** but in having no loops and no machine: shoots alone take 10 minutes.
 
 ## Time
 
@@ -18,7 +65,7 @@
 | Every 4 to 5 days | Cut a tray of shoots, wash and scald it, sow the next | 15 | 3.4 |
 | Every week | Sow, move and thin young plants | 20 | 2.8 |
 | | Wipe trays and glass, write down the harvest | 25 | 3.6 |
-| | Try the pH probes in a second maker's liquids | 10 | 1.4 |
+| | Try the pH probes in a second maker's liquids | 15 | 2.1 |
 | | Refill the eye rinse bag and try it | 10 | 1.4 |
 | Every 3 weeks | Empty, scrub and refill one of the two water loops | 70 | 3.3 |
 | Every month | Machine: calibrate, safety test, clean | 90 | 3.0 |
@@ -51,7 +98,7 @@
 | **Together** | **about 46** | **about 1,700** | |
 | Laboratory: shoots and lettuce twice a year, loop water four times | | 568 | 72 a sample SOURCED, shipping and water tests ASSUMED |
 
-- **Power on top:** 2.9 kWh a day is about 1,060 kWh a year, from the roof or a post.
+- **Power on top:** 2.9 kWh a day is about 1,060 kWh a year; about 850 of it is bought at a post, $150 (twin, five cities).
 - **Acid is dear because of our own rule.** Four litres in one jug cost $64, as much as one, but no more than 1 L may be in the machine. It wants about half a litre in its bottle at all times, and nothing may be poured from bottle to bottle, so half of each litre comes back as waste. **Not solved:** where it goes, and a better bottle.
 - **The first year costs more:** a hand meter, pots and brushes are not in it.
 
@@ -65,7 +112,7 @@ The house has no spare storage. **What leaves with the mushrooms makes the room:
 | Spare pump, tubes, strainers, gloves, meters | a year | about 10 | Shelf over the rear door, the 10 L booked for filters |
 | Dry salts, stock A and C | 3 months, 0.9 kg | 2 | **Outside, own box.** Two of them feed a fire: never with seed, straw, paper, oil |
 | Stock B salts, bicarbonate, test liquids | 3 months | 3 | Outside, second box |
-| Acid | one bottle in the machine, one in reserve | 2 | Outside, a box of its own with a tray, empty but for acid |
+| Acid | one bottle, in the machine; **no reserve,** the handbook allows 1 L aboard | 1 | On the road and when away: outside, a box of its own with a tray, empty but for acid |
 | Peroxide, 3% | 1 L at a time | 1 | Outside, fourth box, away from acid and salts |
 
 - **Not solved: the outside boxes.** The plan has one of 540 x 350 x 300 mm for all; the rules ask for four, frost-free and away from the battery. The new battery place in the floor may need that spot.
@@ -99,7 +146,7 @@ The house has no spare storage. **What leaves with the mushrooms makes the room:
 | **What you lose** | 2 to 3 days of shoots | a week of shoots, some cucumbers | two weeks of harvest, 10 days more without shoots, perhaps the vines |
 | On return (minutes) | 20 | 60 | 180, with measuring and a loop change |
 
-- **A visitor, 20 minutes, every second day:** look, water the shelves by hand, pick. Washed hands, nobody who is ill. **What comes from the loops is cooked** until three monthly tests are clean, radish, beet and carrot always. Never touches acid or machine.
+- **A visitor, 20 minutes, every second day:** look, water the shelves by hand, pick. Washed hands, nobody who is ill. **What comes from the loops is cooked** until three monthly tests in a row are clean, radish, beet and carrot always. Never touches acid or machine.
 - **In frost or heat do not leave the garden on battery alone:** without the climate machine the plants are lost in a day or two (ASSUMED).
 - **If a pump stood still, or anything lay in warm water:** throw it away, do not taste it.
 - **Longer than two weeks:** empty and scrub the loops, start again. Shoots after 10 days, lettuce after seven weeks, tomatoes after three to four months.
@@ -109,4 +156,4 @@ The house has no spare storage. **What leaves with the mushrooms makes the room:
 - Every minute in this list. **The grow trial is the place to time them:** a clock beside the garden costs nothing.
 - Whether plants, pumps and mats behave for 14 days as calculated, and whether the vines come back after a cut.
 - The machine's peroxide amount, the life of its probes and tubes, the acid bottle's half litre.
-- **Checked** by a separate reviewer, six findings on this page, all acted on; the corrections were not reviewed again.
+- **Checked** by separate reviewers, six findings on the page and eight on the cost table and the cuts, all acted on; the corrections and the comparison with food's page were not reviewed again.
