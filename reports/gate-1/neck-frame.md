@@ -11,7 +11,7 @@
 - **Both corners are one bent piece of plate a side.** Upper: inner radius 250 mm, web 8, flanges 16. Lower: radius 200, web 14, flanges 18, steel of 450 yield; it runs on as the overlap bolted to the rail. Earlier corners from welded beams with gussets wore out too early.
 - **A 4 x 3 in tube between the two lower corners,** bolted on with end plates. A weld on the corner's web there would have used 1.2 to 1.5 of its life.
 - **Rails:** 12 in aluminium channel, flanges outward, with 12.7 mm plates on the web behind the overlap and beside the axles. Four aluminium cross-members at x 3,305, 3,890, 4,500 and 7,100, and the battery's two steel tubes at 5,061 and 6,129 (DEC-055).
-- **Axles:** middle 5,630 mm behind the pin, tubes 6 x 4 in, wall 6.35 mm, at 238 to 390 mm above the road so that they pass under the rails. That is the lowest part of the house.
+- **Axles:** middle 5,630 mm behind the pin, tubes 6 x 4 in, wall 6.35 mm, at 230 to 382 mm above the road so that they pass 12.5 mm under the rails, in a notch of the hangers. That is the lowest part of the house.
 - **Heights:** top of the rails 699.5, underside of the floor 700, finished floor 845, 8 mm more than before because the floor is drawn 145 mm thick.
 - **Rear guard bar:** 120 mm further back than drawn before, on plates that run straight back from the rails, so that the battery's gas pipes rise between bar and wall. Place only, not run on this frame.
 
@@ -29,9 +29,10 @@ SIMULATED, sections and weld classes ASSUMED. 5,670 kg, up to 22.5% on the hitch
 | Beam at the hitch, plate model | **1.85** | house brakes dead, truck stops both at 0.5 g | 0.64 |
 | Tube between the feet | 3.0 | sideways with braking | not judged |
 | Rail, plate model | 1.86 | 3 g, web behind the front plate | 0.53 without holes in the flanges, **1.00 with** |
-| Rail beside the axles, plate model | 2.1 | 0.5 g sideways | not judged |
+| Rail beside the axles, plate model | 1.86 | 0.5 g sideways | not judged |
 | Axle tube / hangers | 3.5 / 3.7 | sideways | 0.86 / 0.56 |
 | Cross-member ends: rail bolts, angle, tube bolts | 5.1 / 8.2 / 1.66 | worst of all cases | not judged |
+| Hanger bolts, shared with the battery's tubes, ten M16 | 41% of the grip | braking 0.8 g | 0.49 in the web, 0.63 in the hanger |
 | Overlap bolts | 17 kN on one M16, friction holds 22 | 3 g | |
 
 
@@ -41,9 +42,9 @@ SIMULATED, sections and weld classes ASSUMED. 5,670 kg, up to 22.5% on the hitch
 
 ## Found in the last runs
 
-- **The plates beside the axles were too thin.** With 8 mm the rail's web there reached 1.34 at 0.5 g sideways. Now 12.7 mm: 2.1. With 10 mm it was 1.6.
+- **The plates beside the axles were too thin.** With 8 mm the rail's web there reached 1.34 at 0.5 g sideways. Now 12.7 mm: 1.9 at the axles' final place.
 - **The axles stood in the wrong place in our runs at the heaviest hitch load:** 90 mm too far back, because the program moved them to reach that load. They now stay at 5,630 and the load moves instead. In the beam model the corner loads fall 1 to 7%, so the corner runs, done before, are on the hard side. They were not repeated.
-- **The axle tubes ran through the rails** (found by the first whole-house model). They now hang 46 mm lower. That changes the corner loads by less than 0.3%.
+- **The axle tubes ran through the rails** (found by the first whole-house model). They now hang 54 mm lower, and 26 mm further back because the arm stands steeper. Corner loads change by less than 0.3% (run at 46 mm).
 
 ## Limits that belong to version 1
 
@@ -69,6 +70,6 @@ The reviewer's 1,580 kg, from parts each with a low, likely and high weight, plu
 
 ## Open
 
-Joint of the battery's front tube, which shares the hanger's bolts, bolts and end plate of the tube between the feet, weld of the lowered neck member, slip and heat in the overlap, a trial piece bent and welded, legs, jacks and pads as real parts, coupler and safety chains, rear guard and lamps, crash sums for the battery, the wider track of 2,160 mm, the truck's rear axle and tyres, a frame and body run together. **A licensed engineer has to review it before anything is built or towed (DEC-020).**
+The clamp that holds the axle tube to its hangers (one on a single face could use twice the hanger's life, reviewer's estimate; check it before steel is cut), the axle maker's chart for a hub 84 mm above the tube, bolts and end plate of the tube between the feet, weld of the lowered neck member, slip and heat in the overlap, a trial piece bent and welded, legs, jacks and pads as real parts, coupler and safety chains, rear guard and lamps, crash sums for the battery, the wider track of 2,160 mm, the truck's rear axle and tyres, a frame and body run together. **A licensed engineer has to review it before anything is built or towed (DEC-020).**
 
-**Older outputs:** `compare.txt`, `rail_local.txt`, `rail_both.txt` and `legs.txt` were made on earlier forms of the frame and were not repeated. Version 1 stands on `savings.txt` and `foot.txt`.
+**Older outputs:** `compare.txt`, `rail_local.txt`, `rail_both.txt` and `legs.txt` were made on earlier forms of the frame and were not repeated. Version 1 stands on `savings.txt`, `foot.txt` and `hanger_bolts.txt`. `savings.txt` was run with the axle tubes 8 mm higher and 26 mm further forward; the parts near the axles were run again at the final place.

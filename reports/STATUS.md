@@ -157,7 +157,7 @@
 
 ## Frame of the shorter gooseneck, version 1 (2026-12-25)
 
-- **Frozen for layout and CAD, on paper only:** `chassis/frame-v1.yaml`; reasons, results and limits in `reports/gate-1/neck-frame.md`. About 1,590 kg, range 1,460 to 1,770, with axles and wheels, without a spare wheel. Axles 5.63 m behind the pin, 20 mm either way, drilled after weighing the bare house. Finished floor 845 mm above the road, axle tubes at 238 are the lowest part.
+- **Frozen for layout and CAD, on paper only:** `chassis/frame-v1.yaml`; reasons, results and limits in `reports/gate-1/neck-frame.md`. About 1,590 kg, range 1,460 to 1,770, with axles and wheels, without a spare wheel. Axles 5.63 m behind the pin, 20 mm either way, drilled after weighing the bare house. Finished floor 845 mm above the road, axle tubes at 230 are the lowest part.
 - **Changed:** both corners at the riser are one bent piece of plate a side; the older welded corners wore out too early. No cross-member runs through the front dirty tank or the battery any more.
 - **Checked:** five separate reviews. They withdrew our first foot and an early tipping figure.
 - **Unproven:** the ride the 80,000 km hangs on, weld classes, axle weight, everything on real parts. No licensed review.

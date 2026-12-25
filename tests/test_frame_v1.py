@@ -16,7 +16,7 @@ def test_places_agree_with_the_model():
 
 
 def test_axle_tubes_pass_under_the_rails_and_the_floor_lies_on_them():
-    assert D["axles"]["tubes"]["z"][1] < D["rails"]["z"][0] and D["rails"]["z"][1] <= D["heights"]["floor_underside"]
+    assert D["axles"]["tubes"]["z"][1] + 10 <= D["rails"]["z"][0] and D["rails"]["z"][1] <= D["heights"]["floor_underside"]
 
 
 def test_foot_tube_lies_on_the_foot_plate_and_under_the_outdoor_unit():
@@ -27,3 +27,10 @@ def test_foot_tube_lies_on_the_foot_plate_and_under_the_outdoor_unit():
 def test_battery_clears_axle_tubes_and_members():
     x0, x1 = 2744 + 2437, 3397 + 2437; half = D["axles"]["tubes"]["box_x"] / 2                         # DEC-055, house to pin
     front, rear = D["axles"]["tubes"]["x_middle"]; assert front + half < x0 and x1 < rear - half and all(not x0 - 51 < x < x1 + 51 for x in D["cross_members"]["x"])
+
+
+def test_hanger_bolts_fit_the_hanger_and_miss_the_battery_tubes():
+    b = D["hanger_bolts"]
+    for n, (h0, h1), tube in zip(("front", "rear"), D["axles"]["hangers"]["x"], D["battery_tubes"]["x"]):
+        x = sorted({*b[n]["hanger"], *b[n]["tube"]}); assert all(q - p >= 48 for p, q in zip(x, x[1:]))
+        assert all(h0 + 25 <= q <= h1 - 25 for q in b[n]["hanger"]) and all(abs(q - tube) >= 40 + 15 for q in b[n]["tube"])
