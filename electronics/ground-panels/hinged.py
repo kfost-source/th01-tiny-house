@@ -32,7 +32,8 @@ def weigh(v, unsure=1.0):
     """kg added to six fixed panels and no loose ones; change of the hitch load."""
     share = lambda x: (H.C["axle_x"] - x) / (H.C["axle_x"] - H.C["pin_x"]); kg = hitch = 0
     for k in v["leaves"]:
-        m = P["kg"] + gear(unsure)
+        if v.get("swing"): u = {I["unsure"][0]: I["swing_unsure"][0], I["unsure"][1]: I["swing_unsure"][1]}.get(unsure, 1)
+        m = P["kg"] + (sum(I["swing_kg"].values()) * u + I["leaf_kg"]["shutdown"] if v.get("swing") else gear(unsure))
         if k in v["double"]: m = 2 * (P["kg"] + gear(unsure) * I["second_leaf_gear"])
         kg += m; hitch += m * share(I["places"][k]["x"])
     return kg, hitch
@@ -60,7 +61,7 @@ def tips_turning(v, kg, b=.75):
 def swing(v):
     """Swing-over panel: arm length m, height over its feet when at rest and at the top, and the worst arm at rest at gust v, kN (one end takes 0.625)."""
     a = math.radians(I["swing"]["low_deg"]); r = OUT / 2 / math.cos(a); far = 1 + (H.C["outer_half"] - 1) / 2
-    M = (H.q(v) * PRESS * AREA * far + (P["kg"] + 3) * G / 1e3) * OUT / 2 * I["arm"]["share"]
+    M = (H.q(v) * PRESS * AREA * far + (P["kg"] + 14) * G / 1e3) * OUT / 2 * I["arm"]["share"]
     return r, r * math.sin(a), r, M / (I["swing"]["foot"] * math.sin(a))
 
 
@@ -79,7 +80,8 @@ def sun(v, W, slope, away="home", gust=None, turn=0, **hard):
     down = 0 if v.get("swing") else sum(I["places"][p]["side"] == "sun" for p in v["leaves"]); level = panels(v) - down
     for m in range(12):
         i = N["month"] == m + 1; f, h = flat[i].sum() * k / years, hang[i].sum() * k / years
-        total[m] = ((6 + level) * f + down * h) * (1 - lost[m]) + working_in(v) * f * lost[m]
+        c = len(v["leaves"]) / 4 * f if v.get("swing") else 0; s = I["swing_shade"]
+        total[m] = -c * ((s["december_out"] if m == 11 else s["year_out"]) * (1 - lost[m]) + s["in"] * lost[m]) + ((6 + level) * f + down * h) * (1 - lost[m]) + working_in(v) * f * lost[m]
     return total
 
 

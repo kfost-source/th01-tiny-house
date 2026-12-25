@@ -19,6 +19,7 @@ def test_panels_out_and_in():
 
 def test_weight_by_hand():
     assert L.weigh(V["L4"])[0] == pytest.approx(4 * (13.75 + 20 + .49), abs=.1)        # 2 + 3.3 + 5 + 1.2 + 1 + 2.5 + 5 = 20
+    assert L.weigh(V["W4"])[0] == pytest.approx(4 * (13.75 + 31 + .49), abs=.1)
 
 
 def test_no_leaves_is_the_bare_house():
@@ -38,4 +39,4 @@ def test_level_leaf_is_the_flat_sum_and_noon_by_hand():
 
 def test_swing_arms_by_hand():
     r, rest, top, kn = L.swing(22); assert 2 * r * math.cos(math.radians(25)) == pytest.approx(1.093) and rest == pytest.approx(1.093 / 2 * math.tan(math.radians(25)))
-    assert kn == pytest.approx((.29645 * 1.2 * 2.245 * 1.12 + 16.75 * 9.81 / 1e3) * .5465 * .625 / (.3 * math.sin(math.radians(25))), rel=2e-3)
+    assert kn == pytest.approx((.29645 * 1.2 * 2.245 * 1.12 + 27.75 * 9.81 / 1e3) * .5465 * .625 / (.3 * math.sin(math.radians(25))), rel=2e-3)

@@ -17,6 +17,9 @@ upright: 2.0                 # A  push factor on a leaf that stands upright at t
 label_share: 0.75            # A  electricity against the label, all losses
 slope: [0, 20, 30]           # degrees the sun-side leaves may hang down
 frame_kg: {bare: [20, 35, 60]}          # A  rigid earthed ground frame for four
+swing_kg: {frame_over_the_back: 5.5, end_to_end_shaft: 3.5, arms: 3.3, feet: 4.0, drive: 6.0, corner_locks: 3.0, second_catch: 2.0, cable_in_metal_hose: 1.0, small: 2.7}   # A  swing-over panel, after its review (28 to 33 kg)
+swing_unsure: [0.8, 1.4]     # A
+swing_shade: {year_out: 0.3, december_out: 0.5, 'in': 0.2}      # CALCULATED by the reviewer, hour by hour, cell strings dark, sun wall to the south: whole panels lost to the raised panels' shade
 swing:       # A  leaf carried across level on two pairs of equal arms, one pair at each end; the leaf stays face up
   low_deg: 25                # the arms never lie flatter than this, or they would lose their hold
   foot: 0.30                 # m between the two feet of a pair, across the house
