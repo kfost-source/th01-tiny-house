@@ -47,3 +47,17 @@ def test_a_full_tank_takes_back_what_the_pump_kept_in_the_pipes():
 
 def test_pipes_leave_the_tanks_walls_whole_beside_them():
     b = G.D["tanks"]["root"]["box"]; assert all(x + 14 <= b[3] - G.D["wall"] for x, _, z in G.lines()["return root"][4] if z < b[5])
+
+
+def test_every_pipe_part_is_one_closed_solid():
+    for n, name, s, *_ in G.shapes(): assert len(s.solids()) == 1 and s.is_valid, (n, name, [round(q.volume) for q in s.solids()])
+
+
+def test_a_side_branch_ends_on_the_middle_line_of_its_pipe():
+    """An end beside the line would stand open and drip: found in a picture, not by the clash check."""
+    for n, v in G.lines().items():
+        for _, pts, *_ in (v[5] if len(v) > 5 else ()):
+            x, y, z = pts[-1]; d = []
+            for a, b in zip(v[4], v[4][1:]):
+                L = [q - p for p, q in zip(a, b)]; k = max(0, min(1, sum((e - p) * l for e, p, l in zip((x, y, z), a, L)) / sum(l * l for l in L))); d.append(math.dist((x, y, z), [p + k * l for p, l in zip(a, L)]))
+            assert min(d) < .5, n

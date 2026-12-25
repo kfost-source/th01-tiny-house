@@ -8,6 +8,7 @@ from pathlib import Path
 import yaml
 from build123d import Align, Box, Circle, Cylinder, FilletPolyline, Location, Plane, Pos, Rectangle, Rot, loft, sweep
 from spec import HERE, Model, Part
+from models import shapes as _finishes  # noqa: F401  brings in finishes_library.yaml
 MIN = (Align.MIN,) * 3; UP = (Align.CENTER, Align.CENTER, Align.MIN)
 D = yaml.safe_load((HERE / "dosing_machine.yaml").read_text(encoding="utf-8"))
 

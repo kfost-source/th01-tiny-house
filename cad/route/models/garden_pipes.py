@@ -7,6 +7,7 @@ python cad/route/garden_pipes_fit.py               against the dosing machine an
 import yaml
 from build123d import Align, Box, Circle, Cone, Cylinder, FilletPolyline, Location, Plane, Pos, Rot, Vector, sweep
 from spec import HERE, Model, Part
+from models import shapes as _finishes  # noqa: F401  brings in finishes_library.yaml
 MIN = (Align.MIN,) * 3; UP = (Align.CENTER, Align.CENTER, Align.MIN)
 D = yaml.safe_load((HERE / "garden_pipes.yaml").read_text(encoding="utf-8"))
 box = lambda a, b: Pos(*a) * Box(*[q - p for p, q in zip(a, b)], align=MIN)
@@ -33,11 +34,11 @@ def lines():
     out["supply root"] = (3527, "Supply of the root trays, over the leaf tray", "small", 12, [(2095, 330, 81), (2095, 330, 500), (s, 330, 500), (s, 330, 645), (2400, 330, 645)])
     for n, x, k in (("near", sh["near"], 3531), ("far", sh["far"], 3532)):
         z = at(n, x); drop = sh["outlets_z"] - 28 - c["fall"] * (sh["front"] - R)
-        out[f"return {n}"] = (k, f"Return of the high shelf's {n} end, open at its top", "return", 24, [(x, sh["front"], sh["outlets_z"]), (x, sh["front"], sh["outlets_z"] - 28), (x, R, drop), (x, R, z), (2150, R, at(n, 2150)), (2050, 50, at(n, 2050) - 2), (1950, 50, at(n, 1950) - 2)], [(8, [(x, sh["back"], sh["outlets_z"]), (x, sh["back"], sh["outlets_z"] - 28 - c["fall"] * (sh["front"] - sh["back"]))])])
-    fl, q, (x0, x1) = tr["floor"] - 1, tr["into"], tr["corner_x"]
-    for k, w, y, yi in zip((3533, 3536), ("sun", "walkway"), tr["corner_y"], tr["into_y"]):
-        h = fl - 25; arm = lambda x: [(x, y, fl), (x, y, h), (q, yi, h - c["fall"] * abs(x - q))]
-        out[f"return leaf tray {w}"] = (k, f"Drain of the leaf tray's two corners at the {w} side", "outlet", 20, [*arm(x1), (q, yi, 425)], [(20, arm(x0))])
+        out[f"return {n}"] = (k, f"Return of the high shelf's {n} end, open at its top", "return", 24, [(x, sh["front"], sh["outlets_z"]), (x, sh["front"], sh["outlets_z"] - 28), (x, R, drop), (x, R, z), (2150, R, at(n, 2150)), (2050, 50, at(n, 2050) - 2), (1950, 50, at(n, 1950) - 2)], [(8, [(x, sh["back"], sh["outlets_z"]), (x, sh["back"], sh["outlets_z"] - 28 - c["fall"] * (sh["front"] - sh["back"]))], "outlet")])
+    fl = tr["floor"] - 1
+    for i, (x, q) in enumerate(zip(tr["corner_x"], tr["into"])):
+        for j, (w, y, yi) in enumerate(zip(("sun", "walkway"), tr["corner_y"], tr["into_y"])):
+            h = fl - 25; side = ("front", "rear")[i]; out[f"return leaf tray {side} {w}"] = ((3533, 3536, 3537, 3538)[2 * i + j], f"Drain of the leaf tray's corner at its {side} end, {w} side, into the leaf tank", "outlet", 20, [(x, y, fl), (x, y, h), (q, yi, h - D["channel"]["fall"] * abs(x - q)), (q, yi, 425)])
     out["return root"] = (3534, "Outlet of the root trays at their front end, into their tank; the other corners have no drain yet", "outlet", 8, [(2140, 480, fl - 2), (2124, 480, 455)])
     out["return sun"] = (3535, "Outlet of the vines' gutter, down before the leaf tray into the sun wall's tank", "return", 24, [(s + 1, 75, 698), (s + 1, 75, 425)])
     lev = {n: level(n) + D["tubes"]["overflow"][1] / 2 for n in T}      # the pipe's lower inner edge is the overflow's edge
@@ -60,7 +61,7 @@ def level(n):
 
 def tube(kind, r, pts, solid=False, side=()):
     """Hollow or, for cutting holes, full. r may be a list of (radius, corners) that follow each other."""
-    if side: bore = lambda f: [f(kind, *q) for q in ((r, pts), *side)]; a, i = bore(lambda *q: tube(*q, True)), bore(lambda *q: tube(*q, "bore")); s = a[0]; [s := s + v for v in a[1:]]; return s if solid else s - i[0] - i[1]
+    if side: bore = lambda f: [f(q[2] if len(q) > 2 else kind, *q[:2]) for q in ((r, pts), *side)]; a, i = bore(lambda *q: tube(*q, True)), bore(lambda *q: tube(*q, "bore")); s = a[0]; [s := s + v for v in a[1:]]; return s if solid else s - i[0] - i[1]      # a branch as wide as its pipe would meet it in a line that no program reads well: keep it narrower
     if isinstance(r, list): s = [tube(kind, *q, solid) for q in r]; w = s[0]; [w := w + q for q in s[1:]]; return w
     straight = lambda a, b, c: (Vector(*b) - Vector(*a)).get_angle(Vector(*c) - Vector(*b)) < .2; pts = [q for k, q in enumerate(pts) if k in (0, len(pts) - 1) or not straight(pts[k - 1], q, pts[k + 1])]
     a, i = D["tubes"][kind]; a = i if solid == "bore" else a
@@ -74,31 +75,31 @@ def shapes():
     for k, (n, q) in enumerate(D["tanks"].items()):
         a, b = q["box"][:3], q["box"][3:]; s = box(a, b) - box([v + w for v in a], [b[0] - w, b[1] - w, b[2] + 1]); lid = box([a[0], a[1], b[2]], [b[0], b[1], b[2] + t])
         for v in solid.values(): s, lid = s - v, lid - v
-        out += [(q["n"], q["name"], s, "FIN-SPACE-WATER", pe), (q["n"] + 3, f"Lid of the {n} tank", lid, "FIN-BOARD-WHITE", pe)]
+        out += [(q["n"], q["name"], s, "FIN-QO-TANK", pe), (q["n"] + 3, f"Lid of the {n} tank", lid, "FIN-QO-LID", pe)]
         px, py = {"sun": (D["trays"]["front_strip"], 170), "leaf": (1922, 150), "root": (2095, 330)}[n]; dx, dy, dz = D["pump"]["size"]
         if n == "sun": px = a[0] + w + dx / 2 + 1
         if n == "leaf": dy = 250                      # with its fork to two lines
-        out.append((3511 + k, f"Pump of the {n} loop, {D['pump']['watts'][n]} W, in the water", box((px - dx / 2, py - dy / 2, a[2] + w), (px + dx / 2, py + dy / 2, a[2] + w + dz)), "FIN-RUBBER-BLACK", dict(mass=D["pump"]["kg"], mass_label="ASSUMED")))
+        out.append((3511 + k, f"Pump of the {n} loop, {D['pump']['watts'][n]} W, in the water", box((px - dx / 2, py - dy / 2, a[2] + w), (px + dx / 2, py + dy / 2, a[2] + w + dz)), "FIN-QO-BLACK", dict(mass=D["pump"]["kg"], mass_label="ASSUMED")))
     for k, n in enumerate(D["feeds"]):
         y = D["feeds"][n]["valve_y"]; z = {"root": 467, "leaf": 422, "sun": 465}[n]
         for j, (what, x) in enumerate((("valve", 2106), ("meter", 2050))):
             dx, dy, dz = D[what]["size"]; low = z - 18; s = box((x - dx / 2, y - dy / 2, low), (x + dx / 2, y + dy / 2, low + dz)) - solid[f"feed {n}"]
             if what == "valve" and low + dz > 515: s = box((x - dx / 2, y - dy / 2, z + 18 - dz), (x + dx / 2, y + dy / 2, z + 18)) - solid[f"feed {n}"]
-            out.append((3561 + k + 3 * j, f"{'Feed valve, shut without power' if what == 'valve' else 'Arrival meter'}, {n} loop", s, "FIN-RUBBER-BLACK", dict(mass=D[what]["kg"], mass_label="ASSUMED")))
-    out.append((3567, "Hand valve that holds the leaf tray's branch back, so that the high shelf gets its water", box((1770, 245, 476), (1800, 275, 508)) - solid["supply leaf tray"], "FIN-RUBBER-BLACK", dict(mass=.08, mass_label="ASSUMED")))
+            out.append((3561 + k + 3 * j, f"{'Feed valve, shut without power' if what == 'valve' else 'Arrival meter'}, {n} loop", s, "FIN-QO-BLACK", dict(mass=D[what]["kg"], mass_label="ASSUMED")))
+    out.append((3567, "Hand valve that holds the leaf tray's branch back, so that the high shelf gets its water", box((1770, 245, 476), (1800, 275, 508)) - solid["supply leaf tray"], "FIN-QO-BLACK", dict(mass=.08, mass_label="ASSUMED")))
     q = D["can"]; a, b, cw = q["box"][:3], q["box"][3:], q["wall"]; m = q["at"]
-    out.append((3552, "Can for rejected water, slides out to the walkway", box(a, b) - box([v + cw for v in a], [v - cw for v in b]) - hole(*m, q["mouth"], b[2] - cw - 1, b[2] + 1) - solid["drain"] - solid["funnel neck"], "FIN-BOARD-WHITE", pe))
+    out.append((3552, "Can for rejected water, slides out to the walkway", box(a, b) - box([v + cw for v in a], [v - cw for v in b]) - hole(*m, q["mouth"], b[2] - cw - 1, b[2] + 1) - solid["drain"] - solid["funnel neck"], "FIN-QO-LID", pe))
     d, o = D["drain"], D["outlet"]; s = d["valve_at"]; x, y, z = (a + (b - a) * s for a, b in zip((o["leg_x"], *d["under"]), d["edge"])); zp = D["platform"]["top"]
-    out.append((3553, "Shutoff valve of the drain on the platform, shut without power", box((x - 30, y - 28, zp + 3), (x + 30, y + 28, z + 35)) - solid["drain"], "FIN-RUBBER-BLACK", dict(mass=D["valve"]["kg"], mass_label="ASSUMED")))
+    out.append((3553, "Shutoff valve of the drain on the platform, shut without power", box((x - 30, y - 28, zp + 3), (x + 30, y + 28, z + 35)) - solid["drain"], "FIN-QO-BLACK", dict(mass=D["valve"]["kg"], mass_label="ASSUMED")))
     (x, y, _), (y0, y1, rc), fz = d["edge"], d["coupling"], d["face_z"]
-    out.append((3554, "Coupling that closes both ends by itself", Pos(x, y0, fz) * Rot(-90, 0, 0) * Cylinder(rc, y1 - y0, align=UP) - solid["drain"], "FIN-RUBBER-BLACK", dict(mass=.15, mass_label="ASSUMED")))
-    out.append((3555, "Drip cup under the coupling, hung on the can", box((x - 32, y0 - 1, 62), (x + 32, y1 + 8, 90)) - box((x - 30, y0 + 1, 64), (x + 30, y1 + 6, 91)), "FIN-BOARD-WHITE", pe))
-    q = D["tray_drain"]; out.append((3557, "Funnel for the machine's own leak tray, capped when not in use", Pos(q["x"], q["funnel_y"], 140) * (Cone(12, 28, 34, align=UP) - Pos(0, 0, 2) * Cone(10.2, 26.5, 33, align=UP) - Pos(0, 0, -1) * Cylinder(8, 5, align=UP)), "FIN-BOARD-WHITE", pe))
+    out.append((3554, "Coupling that closes both ends by itself", Pos(x, y0, fz) * Rot(-90, 0, 0) * Cylinder(rc, y1 - y0, align=UP) - solid["drain"], "FIN-QO-BLACK", dict(mass=.15, mass_label="ASSUMED")))
+    out.append((3555, "Drip cup under the coupling, hung on the can", box((x - 32, y0 - 1, 62), (x + 32, y1 + 8, 90)) - box((x - 30, y0 + 1, 64), (x + 30, y1 + 6, 91)), "FIN-QO-LID", pe))
+    q = D["tray_drain"]; out.append((3557, "Funnel for the machine's own leak tray, capped when not in use", Pos(q["x"], q["funnel_y"], 140) * (Cone(12, 28, 34, align=UP) - Pos(0, 0, 2) * Cone(10.2, 26.5, 33, align=UP) - Pos(0, 0, -1) * Cylinder(8, 5, align=UP)), "FIN-QO-LID", pe))
     e = D["elbow"] / 2; X, Z = D["channel"]["x"], D["outlet"]["z"]
-    out += [(3581 + k, f"Push-on elbow on the stub of outlet {q['outlet']}", Pos(X - e, q["y"], Z) * Rot(0, 90, 0) * Cylinder(e, 2 * e, align=UP) - solid[f"stub {n}"] - solid[f"feed {n}"], "FIN-BOARD-WHITE", dict(mass=.02, mass_label="ASSUMED")) for k, (n, q) in enumerate(D["feeds"].items())]
+    out += [(3581 + k, f"Push-on elbow on the stub of outlet {q['outlet']}", Pos(X - e, q["y"], Z) * Rot(0, 90, 0) * Cylinder(e, 2 * e, align=UP) - solid[f"stub {n}"] - solid[f"feed {n}"], "FIN-QO-LINER", dict(mass=.02, mass_label="ASSUMED")) for k, (n, q) in enumerate(D["feeds"].items())]
     g = D["plugs"]; ox = D["outlet"]["x"] - .1
-    out += [(3591 + k, "Plug in an outlet that is not used", Pos(ox - g["length"], y, z) * Rot(0, 90, 0) * Cylinder(6.35, g["length"], align=UP), "FIN-BOARD-WHITE", dict(mass=.005, mass_label="ASSUMED")) for k, (y, z) in enumerate(g["at"])]
-    out += [(v[0], v[1], tube(v[2], v[3], v[4], False, *v[5:]), "FIN-SPACE-WATER" if v[2] in ("return", "outlet") or k.startswith("overflow") else "FIN-SPACE-GARDEN", pe) for k, v in L.items()]
+    out += [(3591 + k, "Plug in an outlet that is not used", Pos(ox - g["length"], y, z) * Rot(0, 90, 0) * Cylinder(6.35, g["length"], align=UP), "FIN-QO-LINER", dict(mass=.005, mass_label="ASSUMED")) for k, (y, z) in enumerate(g["at"])]
+    out += [(v[0], v[1], tube(v[2], v[3], v[4], False, *v[5:]), "FIN-QO-PIPEDARK" if v[2] in ("return", "outlet") or k.startswith("overflow") else "FIN-QO-PIPE", pe) for k, v in L.items()]
     return out
 
 
@@ -108,6 +109,5 @@ def model(p):
         lo = s.bounding_box().min; own = s.moved(Location((-lo.X, -lo.Y, -lo.Z))); line = next((v for v in lines().values() if v[0] == n), None)
         if line: e = (line[4] or line[3][0][1])[0]; pts = {"start": (e[0] - lo.X, e[1] - lo.Y, e[2] - lo.Z)}
         else: c = min(own.vertices(), key=lambda v: (v.X + v.Y + v.Z, v.X, v.Y)); pts = {"corner": (c.X, c.Y, c.Z)}
-        if "material" in kw: kw = dict(mass=round(own.volume * 1e-9 * p["materials"][kw["material"]]["density"]["value"], 4), mass_label="CALCULATED")      # the finishes are stand-ins and belong to no material
         sysm = "WAT-FRS" if n < 3511 else "GRW-DOS"; parts.append(Part(f"TH01-{sysm}-{n}-A", name, own, fin, [Location((lo.X, lo.Y, lo.Z))], points=pts, **kw))
     return Model("garden_pipes", parts)
