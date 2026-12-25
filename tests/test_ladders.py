@@ -16,12 +16,27 @@ def test_stored_results_are_fresh():
 @pytest.mark.parametrize("way", L.WAY)
 def test_stands_and_stays_below_the_sill(way):
     w = L.WAY[way]; a, d = L.lean(way); assert L.ANGLE[0] <= a <= L.ANGLE[1] and math.hypot(d, w["sill"] - w["below"]) == pytest.approx(w["length"] - L.TOP, abs=0.01)
-    assert w["below"] - L.TOP * math.sin(math.radians(a)) > 0.05 and w["below"] < w["sill"] - w["wall_end"]      # window clears the rails; the plate is on the wall
+    assert w["below"] - L.TOP * math.sin(math.radians(a)) > 0.05 and w["sill"] - w["below"] - L.PLATE["rows"] / 2 - L.PLATE["edge"] > L.DECK and w["below"] < w["sill"] - w["wall_end"]      # window clears the rails; the plate is on the wall
+
+
+def test_ground_15_cm_either_way():
+    for g, long in ((0.15, False), (0.0, False), (-0.15, True), (-0.20, True)):
+        a = math.degrees(math.asin((2.127 - g) / (2.26 + 0.15 * long))); assert L.lean("bed", g, long)[0] == pytest.approx(a, abs=0.06) and L.ANGLE[0] <= a <= L.ANGLE[1]
+        assert f"| {a:.0f}° | {L.lean('bed', g, long)[1] + L.OFF:.2f} m | {L.last_step('bed', g, long):.2f} m |" in TEXT
+    lo, hi = L.tape("bed"); lo2, hi2 = L.tape("bed", True); wet, wet2 = L.tape("bed", False, 0.05)[1], L.tape("bed", True, 0.05)[1]
+    assert lo2 < 2.24 <= wet and lo <= 2.227 - 0.15 and wet2 >= 2.227 + 0.15 and f"less than **{lo:.2f} m**" in TEXT and f"**2.24 to {hi2:.2f} m,** on a lawn that is wet or may get wet **{wet2:.2f}**" in TEXT and f"feet in end at {wet:.2f}" in TEXT
+    near, far = L.foot_range(); assert near <= 0.70 and far >= 1.20 and all(0.70 <= L.lean('bed', g, l)[1] + L.OFF <= 1.2001 for g, l in ((0.15, False), (0.0, False), (-0.15, True), (-0.20, True)))
+    assert max(L.pull_out()) * 1.5 < L.RAIL["limit"] and "{} MPa in the tube, {} at the pin".format(*L.pull_out()) in TEXT
+
+
+def test_bath_ground():
+    b = L.bath(); end, rung = b["lowest_end_m"], b["lowest_rung_m"]
+    for n, g in (("15 cm higher", 0.15), ("Level", 0), ("15 cm lower", -0.15)): assert f"| {n} | {end - g:.2f}" in TEXT and f"{rung - g:.2f}" in TEXT and end - g > 0.03
 
 
 def test_lever_by_statics():
     """Foot on ice: moments about the pivot give the foot's push, and the moment in the ladder just below the person's rung is that push times the way back to the foot."""
-    a = math.radians(60); free = L.WAY["bed"]["length"] - L.TOP; best = 0
+    a = math.radians(60); free = L.reach("bed", True); best = 0
     for n in range(1, 200):
         t = n * free / 200; foot = (t * math.cos(a) + L.OUT) / (free * math.cos(a)); best = max(best, foot * math.cos(a) * (free - t))
     assert best == pytest.approx(L.lever("bed", 60), rel=0.01)
@@ -43,16 +58,16 @@ def test_bath_by_moments():
 
 
 def test_seconds_by_hand():
-    down = 2.386 / 0.3; head = 20 + 2.4 + 3 + 10 + 10
+    down = 2.227 / 0.3; head = 20 + 2.4 + 3 + 10 + 10
     assert L.seconds() == pytest.approx((head, head + down)) and L.seconds(jammed=True) == pytest.approx((head + down + 10, head + 2 * down + 10))      # the one who crosses over has to wait anyway
     assert L.seconds(helped=True) == pytest.approx((head + 20 + 2 * down + 10, head + 20 + 3 * down + 10))
     assert L.seconds(jammed=True, together=True)[1] > 60 and L.seconds(helped=True, together=True, quick=True)[1] > 60      # not met, as the report says
 
 
 def test_report_quotes_the_script():
-    p = L.pivots("bed"); B = L.bend("bed", 60.0); bed = L.WAY["bed"]["kg"] + sum(L.KG.values()); h = L.hanging(); lo, hi = L.ground_range("bed"); b = L.bath()
+    p = L.pivots("bed"); B = L.bend("bed", 60.0); bed = L.WAY["bed"]["kg"] + sum(L.KG.values()); h = L.hanging(); b = L.bath()
     for x in (f"{k(p['down_n'])} kN down, {k(p['out_or_in_n'])} kN out or in", f"{k(p['pull_per_bolt_n'])} kN pull and {k(p['shear_per_bolt_n'])} kN shear", f"{p['insert_factor']:.1f} times, if", f"{B['rail_mpa']} MPa | {B['rail_factor']} times", f"ours uses {B['share_of_label_same_use']:.0%}", f"it would be {B['share_of_label_bench']:.1f} times",
-              f"**{-lo:.2f} / {hi:.2f} m**", f"| {L.lean('bed')[0]:.0f}° |", f"| {L.lean('bed')[1] + L.OFF:.2f} m |", f"**{2 * bed + b['kg']:.1f} kg in the truck;**", f"with {k(h[0])} kN m; on pivots {k(h[1])}.", f"in by {L.sinks('bed', 0.05)} m if it sinks 50 mm, by {L.sinks('bed', 0.10)} at 100",
+              f"**{2 * bed + b['kg']:.1f} kg in the truck;**", f"with {k(h[0])} kN m; on pivots {k(h[1])}.", f"in by {L.sinks('bed', 0.05)} m if it sinks 50 mm, by {L.sinks('bed', 0.10)} at 100",
               f"{k(L.lowest_rung('bed', L.ANGLE[1])[0] + L.shove())} kN together", f"{k(b['down_n'])} kN down, {k(b['out_n'])} out", f"| {b['insert_factor']:.1f} times, rows", " | ".join(f"{x}{' m' if i == 0 else ''}" for i, x in enumerate(L.drop(L.WAY["bed"]["sill"]).values()))): assert x in TEXT, x
     for c in L.CASES.values():
         a, q = L.seconds(**c), L.seconds(quick=True, **c); assert f"| {a[0]:.0f} | **{a[1]:.0f}** | {q[1]:.0f} |" in TEXT, c

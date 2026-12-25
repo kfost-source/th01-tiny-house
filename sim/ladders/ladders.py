@@ -7,35 +7,65 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent; G = 9.81; q = lambda v: 0.5 * 1.225 * v * v
 PERSON = 150.0; HARD = 2.0; WORSE = 0.7                       # kg, asked; times weight for a hard step or a caught slip, ASSUMED; share on the worse side, ASSUMED
 PULL = 0.3                                                    # sideways, in or out, of the same load, ASSUMED
-# heights above the road, m. Beds: 2.30 on gate4/loading-plan, and the neck goes up 0.086; bath: floor 0.837 and sill 0.940, gate2/interior-short
-WAY = {"bed": dict(sill=2.386, wall_end=1.706, length=2.496, below=0.19, kg=6.35)}      # length: the dealer's closed length, 8 ft 2.25 in; kg: 8 ft from the maker's sheet, 14 lb
-BATH = dict(sill=1.777, wall_end=0.70, length=1.50, below=0.16, off=0.18, legs=0.85, rows=0.25, rungs=5, kg_m=2.6, kg=dict(arms=1.2, holds=0.4, legs=0.5, post=1.3))      # hangs upright, two legs on the wall this far under the pivots; the same rails cut to 1.5 m, kg ASSUMED
+# heights above the road, m: floor 0.837 and sills 1.390 and 0.860 over it, plan version 3 as drawn, gate2/interior-short d357b2d (before: 2.386 and 1.777)
+WAY = {"bed": dict(sill=2.227, wall_end=1.706, length=2.31, below=0.10, kg=5.9)}      # rails cut to 2.31 m from the dealer's 2.496 (8 ft 2.25 in, 14 lb): maker must allow it; kg by length
+LONG = 0.15                                                   # m, the feet pull out of both rails by this much, one pin hole each: second setting for lower ground
+DECK = 2.046                                                  # m above the road: top of the glued angle outside the deck floor, 1.209 in room measure; a plate must end above it
+BATH = dict(sill=1.697, wall_end=0.70, length=1.40, below=0.16, off=0.18, legs=0.75, rows=0.25, rungs=5, top=3, bolts=6, kg_m=2.6, kg=dict(arms=1.2, holds=0.4, legs=0.5, post=1.3))      # hangs upright, two legs on the wall this far under the pivots; the same rails cut to 1.40 m, kg ASSUMED
 REACH = {"small woman": 1.808, "middle woman": 1.945, "middle man": 2.106, "tall man": 2.260}      # m, standing grip height, 5th, 50th, 50th, 95th percentile, NC State tables, SOURCED
 RULE = dict(wake=20.0, crawl=1.2 / 0.5, open=10.0, flap=3.0, climb=10.0, speed=0.3, jam=5.0, cross=2.146 / 0.5, limit=60.0)      # s and m/s: fire study's inputs; flap and reach: bed fire study; jam: s until somebody gives up on a stuck window, ASSUMED; cross: from one window to the other
 QUICK = 5.0                                                                             # s, slowest single push in the bed fire study, ASSUMED
 DRAW = dict(open=(3.0, 14.0), climb=(7.6, 13.0), slow_climb=(5.0, 30.0), speed=(0.15, 0.5))      # window and climb from bus trials in the dark, SOURCED in the bed fire study; slow climb and ladder: first fire study, ASSUMED
 OUT = 0.35                                                    # m, a person's middle outside the rung they stand on: the most, for someone who leans back, ASSUMED
-TOP = 0.10; OFF = 0.10                                        # m: rail above the pivot; pivot from the wall's face
+TOP = 0.05; OFF = 0.10                                        # m: rail above the pivot; pivot from the wall's face
 ANGLE = (60.0, 75.5)                                          # degrees: flattest we accept, ASSUMED; the usual pitch of a leaning ladder, one out to four up
 LABEL = 3340.0                                                # N, 750 lb on the maker's sheet, which does not say at which pitch
 RAIL = dict(high=70.0, wide=30.0, t=3.0, limit=215.0)         # mm, aluminium channel: height SOURCED (2.75 in), the rest ASSUMED; yield, 6061-T6 welded nowhere, MPa: careful value
-PLATE = dict(rows=0.120, bolts=4, insert=3000.0)              # wall plate: distance between its two rows of M8, four in all; one insert in the shell, N, ASSUMED and untested
+PLATE = dict(rows=0.120, bolts=4, insert=3000.0, edge=0.015)              # wall plate: distance between its two rows of M8, four in all; one insert in the shell, N, ASSUMED and untested
 TONGUE = dict(wide=50.0, t=5.0, arm=8.0, limit=205.0)         # stainless hook tongue behind the plate, mm, MPa
 WIND = dict(area=0.44, drag=1.5)                              # gate4/loading-plan, for 8 ft
 FOOT = (0.30, 0.60, 0.004)                                    # m, aluminium plate under both rails (0.483 wide), and its thickness
 POST = dict(od=38.0, wall=3.0, pull=1100.0, span=0.80)        # mm; two wall sockets this far apart, m; a hand that catches 150 kg pulls with up to 74% of body weight, SOURCED for a rung
-KG = {"arms with pivots": 0.8, "two holds against lifting on each arm": 0.4, "foot plate, hinged": 2.2, "two pegs": 0.5, "post": 1.3}; WALL_KG = {"two wall plates, inserts, stiffening": 1.1, "two grab bars inside": 0.7, "two sockets for the post": 0.5}      # ASSUMED from sizes
+KG = {"arms with pivots": 0.8, "two holds against lifting on each arm": 0.4, "foot plate, hinged": 2.2, "two pull-out feet with pins": 1.1, "two pegs": 0.5, "post": 1.3}; WALL_KG = {"two wall plates, inserts, stiffening": 1.1, "two grab bars inside": 0.7, "two sockets for the post": 0.5}      # ASSUMED from sizes
 
 
-def lean(way, ground=0.0):
+def reach(way, long=False): return WAY[way]["length"] - TOP + (LONG if long else 0.0)      # pivot to foot, m
+
+
+def lean(way, ground=0.0, long=False):
     """Angle in degrees and foot distance from the pivot, m; ground: how much higher (+) or lower the ground is. None if the ladder does not reach."""
-    w = WAY[way]; free = w["length"] - TOP; h = w["sill"] - w["below"] - ground
+    w = WAY[way]; free = reach(way, long); h = w["sill"] - w["below"] - ground
     return (round(math.degrees(math.asin(h / free)), 1), round(math.sqrt(free ** 2 - h ** 2), 2)) if h < free else None
 
 
-def ground_range(way):
+def ground_range(way, long=False):
     """Ground lower / higher than the road by this much still gives an angle inside ANGLE, m."""
-    w = WAY[way]; h = w["sill"] - w["below"]; free = w["length"] - TOP; return tuple(round(h - free * math.sin(math.radians(a)), 2) for a in ANGLE[::-1])
+    w = WAY[way]; h = w["sill"] - w["below"]; free = reach(way, long); return tuple(round(h - free * math.sin(math.radians(a)), 2) for a in ANGLE[::-1])
+
+
+def tape(way, long=False, sink=0.0):
+    """What an owner measures: sill down to the ground where the foot will stand, least and most, m; sink: how far a wet lawn may give."""
+    lo, hi = ground_range(way, long); return round(WAY[way]["sill"] - hi, 2), round(WAY[way]["sill"] - lo - sink, 2)
+
+
+def last_step(way, ground=0.0, long=False):
+    """Lowest rung above the ground, m; seven rungs 0.33 apart, the first at the pivot, ASSUMED."""
+    return round((reach(way, long) - 6 * 0.33) * math.sin(math.radians(lean(way, ground, long)[0])), 2)
+
+
+def pull_out():
+    """Pull-out foot: alloy tube 60 x 25 x 3 in the rail, worse side, hard step: bending where it leaves the rail and bearing of the 8 mm pin, MPa. Foot push from the lowest rung."""
+    f = lowest_rung("bed", ANGLE[0], True)[1] * WORSE; z = (25 * 60 ** 3 - 19 * 54 ** 3) / 12 / 30; return round(f * math.cos(math.radians(ANGLE[0])) * LONG * 1000 / z), round(lowest_rung("bed", ANGLE[1])[1] * WORSE / (8 * RAIL["t"]))
+
+
+def foot_range():
+    """Foot from the wall that is right in both settings, m."""
+    d = [reach("bed", l) * math.cos(math.radians(a)) + OFF for l in (False, True) for a in ANGLE]; return round(max(d[1], d[3]), 2), round(min(d[0], d[2]), 2)
+
+
+def upright_bed():
+    """The other way for the beds: hung upright, legs on the wall just above its lower end; what each hook pulls and each leg pushes, N."""
+    w = WAY["bed"]; arm = w["sill"] - w["below"] - w["wall_end"] - 0.05; return round(PERSON * G * HARD * WORSE * (OUT + BATH["off"]) / arm)
 
 
 def pivots(way):
@@ -46,13 +76,13 @@ def pivots(way):
 
 def lever(way, angle, out=OUT):
     """Largest bending moment in the ladder per newton of person, m: rung at t from the pivot, person `out` metres outside it, foot on ice."""
-    free = WAY[way]["length"] - TOP; c = math.cos(math.radians(angle)); return max((t * c + out) * (1 - t / free) for t in (i * free / 400 for i in range(400)))
+    free = reach(way, True); c = math.cos(math.radians(angle)); return max((t * c + out) * (1 - t / free) for t in (i * free / 400 for i in range(400)))
 
 
 def bend(way, angle):
     """Bending in the worse rail with the hard step, MPa and factor on yield; then 150 kg standing still against the label: used alike at the usual pitch, and as a bare bench load pressed on the middle at that pitch."""
     r = RAIL; i = r["t"] * r["high"] ** 3 / 12 + 2 * ((r["wide"] - r["t"]) * r["t"]) * ((r["high"] - r["t"]) / 2) ** 2; m = PERSON * G * lever(way, angle); s = m * HARD * WORSE * 1000 / (i / (r["high"] / 2)); steep = ANGLE[1]
-    return dict(rail_mpa=round(s), rail_factor=round(r["limit"] / s, 1), all_on_one_rail_factor=round(r["limit"] / s * WORSE, 1), share_of_label_same_use=round(m / (LABEL * lever(way, steep)), 2), share_of_label_bench=round(m / (LABEL * math.cos(math.radians(steep)) * (WAY[way]["length"] - TOP) / 4), 2))
+    return dict(rail_mpa=round(s), rail_factor=round(r["limit"] / s, 1), all_on_one_rail_factor=round(r["limit"] / s * WORSE, 1), share_of_label_same_use=round(m / (LABEL * lever(way, steep)), 2), share_of_label_bench=round(m / (LABEL * math.cos(math.radians(steep)) * reach(way, True) / 4), 2))
 
 
 def side_wind(v, wide=0.45):
@@ -66,9 +96,9 @@ def hanging():
     load = PERSON * G * HARD; return round(load * (OUT + 0.18)), round(load * OFF)
 
 
-def lowest_rung(way, angle=None):
+def lowest_rung(way, angle=None, long=False):
     """Person on the lowest rung, past the foot: the ladder tips about its foot and pulls the worse pivot up; and the foot's push on the ground, N."""
-    free = WAY[way]["length"] - TOP; a = math.radians(angle or lean(way)[0]); d = free * math.cos(a); x = d - 0.33 * math.cos(a) + OUT; load = PERSON * G * HARD; return round(load * (x / d - 1) * WORSE), round(load * x / d)
+    free = reach(way, long); a = math.radians(angle or lean(way)[0]); d = free * math.cos(a); x = d - 0.33 * math.cos(a) + OUT; load = PERSON * G * HARD; return round(load * (x / d - 1) * WORSE), round(load * x / d)
 
 
 def shove(way="bed", wide=0.45):
@@ -85,9 +115,9 @@ def post_factor():
     d, w = POST["od"], POST["wall"]; z = math.pi * (d ** 4 - (d - 2 * w) ** 4) / (32 * d); return round(RAIL["limit"] / (POST["pull"] * POST["span"] / 4 * 1000 / z), 1)
 
 
-def sinks(way, by):
+def sinks(way, by, long=False):
     """The foot comes this much nearer to the house when it sinks by that much, m; or it hangs free."""
-    new = lean(way, -by); return round(lean(way)[1] - new[1], 2) if new else "hangs"
+    new = lean(way, -by, long); return round(lean(way, 0.0, long)[1] - new[1], 2) if new else "hangs"
 
 
 def drop(sill): return {k: round(max(0.0, sill - r), 2) for k, r in REACH.items()}      # m under the feet of somebody who hangs from the sill at full length
@@ -95,8 +125,8 @@ def drop(sill): return {k: round(max(0.0, sill - r), 2) for k, r in REACH.items(
 
 def bath():
     """Upright ladder on hooks and two legs: weight, and forces for the hard step on the worse side, N. The climber's lever is held by the hooks pulling out and the legs pushing in."""
-    b = BATH; load = PERSON * G * HARD; out = load * (OUT + b["off"]) / b["legs"] * WORSE; v = load * WORSE; row = v * b["off"] / b["rows"] + out; pull = row / 2; shear = v / PLATE["bolts"]
-    return dict(kg=round(b["length"] * b["kg_m"] + sum(b["kg"].values()), 1), down_n=round(v), out_n=round(out), leg_pushes_n=round(out), insert_factor=round(PLATE["insert"] / (pull + shear), 2), lowest_rung_m=round(b["sill"] - b["below"] - 0.33 * (b["rungs"] - 1), 2), lowest_end_m=round(b["sill"] - b["below"] - b["length"] + TOP, 2))
+    b = BATH; load = PERSON * G * HARD; out = load * (OUT + b["off"]) / b["legs"] * WORSE; v = load * WORSE; row = v * b["off"] / b["rows"] + out + v * PULL; pull = row / b["top"]; shear = v / b["bolts"]
+    return dict(pull_per_bolt_n=round(pull), kg=round(b["length"] * b["kg_m"] + sum(b["kg"].values()), 1), down_n=round(v), out_n=round(out), leg_pushes_n=round(out), insert_factor=round(PLATE["insert"] / (pull + shear), 2), lowest_rung_m=round(b["sill"] - b["below"] - 0.33 * (b["rungs"] - 1), 2), lowest_end_m=round(b["sill"] - b["below"] - b["length"] + TOP, 2))
 
 
 def seconds(jammed=False, together=False, quick=False, helped=False, r=RULE):
@@ -122,6 +152,11 @@ def slide_slope(way): return round(90 - lean(way)[0], 1)       # degrees: the fo
 
 def rows():
     r = [(w, "angle and foot distance on level ground", " / ".join(map(str, lean(w)))) for w in WAY] + [(w, "ground lower and higher that still works, m", " / ".join(map(str, ground_range(w)))) for w in WAY] + [(w, "ground falling to the house that lets the foot slip, degrees", slide_slope(w)) for w in WAY]
+    r += [(f"bed, feet {'out' if l else 'in'}", "sill to ground, least / most / most on a wet lawn, m", " / ".join(f"{x:.2f}" for x in (*tape("bed", l), tape("bed", l, 0.05)[1]))) for l in (False, True)]
+    r += [(f"bed, ground {g:+.2f} m, feet {'out' if l else 'in'}", "angle / foot from the pivot / last step, m", " / ".join(map(str, (*lean("bed", g, l), last_step("bed", g, l))))) for g, l in ((0.15, False), (0.0, False), (-0.15, True), (-0.20, True))]
+    r += [("bed", "foot from the wall, right in both settings, m", " / ".join(f"{x:.2f}" for x in foot_range())), ("bed", "foot sinks until the ladder hangs: feet in on level ground / feet out at the wet limit, m", f"{reach('bed') - 2.127:.2f} / {reach('bed', True) - tape('bed', True, 0.05)[1] + 0.10:.2f}"), ("bed", "one foot out, one in: tilt sideways, degrees", round(math.degrees(math.asin(LONG / 0.45))))]
+    r += [("pull-out foot", "bending / pin bearing, MPa", " / ".join(map(str, pull_out()))), ("beds, upright instead", "each hook pulls, each leg pushes, N", upright_bed()), ("bed, wall plate", "lower edge above the deck's angle, m", round(WAY["bed"]["sill"] - WAY["bed"]["below"] - PLATE["rows"] / 2 - PLATE["edge"] - DECK, 3))]
+    r += [(f"person of {p} kg", "worse plate down / worst rail at 60 degrees, N and MPa", f"{pivots('bed')['down_n'] * p / PERSON:.0f} / {bend('bed', ANGLE[0])['rail_mpa'] * p / PERSON:.0f}") for p in (45, 150)]
     r += [("wall plate", k, x) for k, x in pivots("bed").items()] + [(f"{w}, rails at {a} degrees", k, x) for w in WAY for a in (ANGLE[0], lean(w)[0]) for k, x in bend(w, a).items()]
     r += [(f"empty, {v} m/s along the wall", k, x) for v in (22, 45) for k, x in side_wind(v).items()] + [("hung stiffly / pivots", "moment on both, N m", " / ".join(map(str, hanging())))]
     r += [(f"{w}, {n}", "person on the lowest rung lifts one pivot with / foot pushes, N", " / ".join(map(str, lowest_rung(w, a)))) for w in WAY for n, a in (("level", None), ("steepest", ANGLE[1]))] + [("bed", "person pushes along the wall, foot not held, one pivot up, N", shove()), ("foot plate", "bending, MPa", plate_mpa()), ("post", "factor", post_factor())] + [(w, f"foot sinks {round(1000 * b)} mm: comes in by, m", sinks(w, b)) for w in WAY for b in (0.05, 0.10, 0.20)] + [("foot plate", "pressure on the ground, kPa", round(lowest_rung("bed", ANGLE[1])[1] / (FOOT[0] * FOOT[1]) / 1000))]
