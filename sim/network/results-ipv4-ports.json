@@ -1,8 +1,8 @@
 {
  "files tested": {
-  "router.nft": "96132386a345d8b8",
-  "server.nft": "d207075ef7340471",
-  "start.sh": "bd64efabc2806ad8",
+  "router.nft": "306d4cdffd922321",
+  "server.nft": "c24ab63760e6a6f7",
+  "start.sh": "58365eb77f4073a9",
   "broker.acl": "a94ea83c3976c590",
   "broker.conf": "3407710968f2692d"
  },
@@ -27,12 +27,14 @@
   "camera to 203.0.113.10": [],
   "server to 10.41.10.11": [],
   "far to 10.41.40.2": [
-   443
+   8080
   ],
   "far to 10.41.10.11": [],
   "internet to 100.64.7.2": [],
   "internet to 100.65.7.2": [],
   "internet to 10.41.40.2": [],
+  "cell to 100.65.7.2": [],
+  "cell to 10.41.40.2": [],
   "home1 to 10.41.10.12": [
    22,
    53,

@@ -29,7 +29,7 @@ Sources: `reports/gate-1/climate-units.md` (DEC-029), `2-moisture-heat-water.md`
 
 ## 3. Refrigerant in the garden
 
-0.49 kg in a closed 4.2 m³ garden gives about 39% of the amount that can burn (climate report, limit from memory). SAF-25 allows 25% **with every fan off**. The report answers with a sensor, a fan and lamps off, and no design carries that chain: **M-02**.
+0.49 kg in a closed 4.2 m³ garden gives about 39% of the amount that can burn (climate report, limit from memory). SAF-25 allows 25% **with every fan off**. The report answers with a sensor, a fan and lamps off, and no design carries that chain. Newer answer, not reviewed: two openings of 1,000 cm² that cannot be shut, 1.8 m apart in height: **M-02**.
 
 ## 4. Air for people
 

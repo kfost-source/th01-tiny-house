@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 load = lambda p: yaml.safe_load((ROOT / p).read_text(encoding="utf-8"))
 LOADS, VESSELS = load("interfaces/loads.yaml")["loads"], load("interfaces/barriers.yaml")["vessels"]
 # a function works if every load of each group has power ("all"), or if one of them has ("any")
-FUNCTIONS = {"tap water": "all", "plants watered": "all", "nutrient feed": "all", "fresh air": "any", "refrigerator": "all", "escape lights": "any", "alarms": "any", "hot water": "all", "cooling": "any", "drying": "any", "heating": "any", "remote messages": "all",
+FUNCTIONS = {"tap water": "all", "plants watered": "all", "nutrient feed": "all", "fresh air": "any", "air at the bed": "all", "refrigerator": "all", "escape lights": "any", "alarms": "any", "hot water": "all", "cooling": "any", "drying": "any", "heating": "any", "remote messages": "all",
              "plants lit": "any", "flush": "all", "cooking": "all", "frost": "any", "garden cooling": "all"}
 LOSS = {"half A": lambda l: l["half"] == "A", "half B": lambda l: l["half"] == "B", "24 V supply A": lambda l: l["half"] == "A" and l["bus"] == "24 V", "24 V supply B": lambda l: l["half"] == "B" and l["bus"] == "24 V",
         "inverter A": lambda l: l["half"] == "A" and l["bus"] == "120 V", "inverter B": lambda l: l["half"] == "B" and l["bus"] == "120 V", "all house power": lambda l: l["half"] != "own"}
