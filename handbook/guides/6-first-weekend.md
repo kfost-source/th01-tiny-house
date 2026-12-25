@@ -2,7 +2,7 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 
-**Two people, by day, dry, gusts under 20 mph (9 m/s). House on its legs, wheels chocked, no truck, no anchor straps.* Nobody sleeps aboard; evenings everybody out, unplugged.** One does, one reads aloud; swap at every step. <!-- SAF-17, NO RULE -->
+**Two people, by day, dry, forecast gusts under 13 mph (6 m/s). House on its legs, wheels chocked, no truck, no anchor straps.* Nobody sleeps aboard; evenings everybody out, unplugged.** One does, one reads aloud; swap at every step. <!-- SAF-17, NO RULE -->
 
 - **Smoke, smell, hissing, a real alarm, somebody unwell: out, touch no switch, [card 0](../cards/0-which-card.md).** <!-- SAF-10, SAF-23 -->
 - **A tingle, or volts over the limit:** [Shore power](../routines/12-shore-power.md), step 4. <!-- electrical, FM-P25 -->

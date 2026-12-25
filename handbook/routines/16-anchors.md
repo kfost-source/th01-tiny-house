@@ -4,7 +4,7 @@
 
 **Nobody sleeps in this house yet,** naps included: its battery's gas has no proven way out, six places for anchors can exist, today's frame has two, and no anchor is chosen.*† <!-- anchors, SAF-17, M-45 -->
 
-**No night on soaked, soft, steep (over 4 degrees) or icy ground, peat or loose fill, in a thunderstorm, above the gusts on [card 8](../cards/8-storm-warning.md), or without a working 30 mA sensor.*** <!-- anchors, electrical, SAF-17 -->
+**No night on soaked, soft, steep (over 1 degree) or icy ground, peat or loose fill, in a thunderstorm, above the gusts on [card 8](../cards/8-storm-warning.md), or without a working 30 mA sensor.*** <!-- anchors, electrical, SAF-17 -->
 
 **Anchors do not travel. Every place has its own set of six with their plates; it is delivered there before you come and stays, with caps on.*** Each is pulled again at every arrival. <!-- anchors -->
 

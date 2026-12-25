@@ -4,21 +4,21 @@
 
 **Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven. Only then do the lines on cold and wind count.*** <!-- SAF-01, electrical -->
 
-**Gusts over 25 mph (11 m/s) in the forecast, or a watch for a severe thunderstorm, tornado or hurricane.*** <!-- M-45 -->
+**Gusts over 18 mph (8 m/s) in the forecast, or a watch for a severe thunderstorm, tornado or hurricane.*** <!-- M-45 -->
 
 **Warning now, or the storm is here?** Go to a solid building at once if you can reach it safely. You cannot? Call the emergency number, do what they say. **Tornado and no building near: out of the house, away from trees and vehicles, lie flat in the lowest dry place, arms over your head.** <!-- aid -->
 
 | Forecast gusts: sleep here only up to* | Ground wet or unknown | Ground firm and dry |
 | --- | --- | --- |
-| **Six straps set** | 25 mph (11 m/s) | 29 mph (13 m/s) |
+| **Six straps set** | 18 mph (8 m/s) | 18 mph (8 m/s) |
 | **No straps, or not sure** | nobody sleeps here | nobody sleeps here |
 
 | Gust measured at the house* | Leave now, awake or not |
 | --- | --- |
-| **Six straps set** | 34 mph (15 m/s) |
+| **Six straps set** | 27 mph (12 m/s) |
 | **No straps, or not sure** | 18 mph (8 m/s) |
 
-**Everybody is out before a real gust of 40 mph (18 m/s).*** The forecast counts until 9 in the morning. Dew is wet. Soaked, soft or icy ground, or a thunderstorm: nobody sleeps here. <!-- SAF-17, anchors, M-45 -->
+**Everybody is out before a real gust of 34 mph (15 m/s).*** The forecast counts until 9 in the morning. Dew is wet. Soaked, soft or icy ground, a strap lost, or a thunderstorm: nobody sleeps here. <!-- SAF-17, anchors, M-45 -->
 
 1. **Leave early for a solid building:** at a **watch** for a severe thunderstorm, tornado or hurricane, or at an order to go. This house is no shelter.* <!-- M-45 -->
 2. **Soft or wet ground, still calm: unplug now, roof solar off.** Already blowing: leave the plug alone.* <!-- electrical -->
