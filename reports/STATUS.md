@@ -116,6 +116,16 @@
 - **What decides:** hydrogen fluoride at the bed windows in wind from the rear, 2.5 to 6 times the danger mark scaled to five minutes. CALCULATED with a rough rule, yields SOURCED. Two things could change it: an alarm some three minutes before the first gas, or a pack whose own gas outlet is piped above the roof. Neither is shown for any unit.
 - **No product fits yet:** too wide, or salt spray forbidden. A battery fire in two standing units: about 1 in 10,000 a year or more.
 - **Files:** `reports/gate-3/battery-on-board.md`, `wall-battery-places.md`, `sim/fire/on_board.py`, `side_door.py`, `tests/test_battery_on_board.py`. **Next:** one mock-up test with gas and poison measured at the ways out; the full test reports from makers, once contact is allowed.
+## One failed battery cell in a bought floor module (2026-12-25)
+
+- **Result, on paper:** two modules have ship approval with a test for "no propagation between cells" (RoyPow 14.3 kWh; EPTechnologies' ship version, not its 48 V version). Our simulation gives 280 Ah cells no margin. Plan for a whole module lost, and do not count on the second one.
+- **Small round cells** (Expion360 Edge): with copper bars between them a published test lost all ten; plan for one whole battery lost.
+- **Floor barrier, provisional:** 41 mm, 19.1 kg/m², 20 mm of open air above; 48 to 60 °C after 30 minutes by hand sum. No screw through it; upper skin plain steel, joints staggered and gas-tight.
+- **The gap above the barrier** needs mesh and a strip that swells shut at the edges. The floor is not shown to stand a 60 minute tyre fire. Tray figures are for the old closed tray; the open frame is not drawn or run.
+- **A tray wrapped in fire board or foam loses the margin:** in the hard case one failed cell takes the row from 45 °C at the start (fire board) or 40 °C (thick foam).
+- **The day a maker's test report arrives:** `reports/gate-3/battery-test-report-check.md`, 14 points with pass, not enough, stop. Gas path, barrier and way out stay sized for a whole module even if all pass.
+- **Unproven:** everything by test. No test report of any module was read. Two separate reviews, 20 findings, acted on; the wrapped tray and the last corrections not reviewed again.
+- **Files:** `reports/gate-3/battery-spread.md`, `sim/battery-spread/`, `tests/test_battery_spread.py`, on branch `gate3/battery-spread`, still to be copied to the owner's computer. **Next:** the maker's test report, once contact is allowed.
 
 ## Escape ladders at the bed windows and the bath window (2026-12-25)
 

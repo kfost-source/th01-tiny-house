@@ -1,0 +1,104 @@
+A bought module in our floor tray. Lumps of heat, inside of the case ASSUMED. SIMULATED, sim/battery-spread/bought.py. Degrees C, hottest value and after how many hours.
+
+RoyPow size, 16 cells of 280 Ah, high heat, 25 mm of fire board under the floor
+  one cell
+    hottest cell that did not fail itself: 89 (0.9 h)
+    lid: 136 (0.0 h)
+    rest of case: 83 (0.1 h)
+    tray: 60 (0.4 h)
+    fire board, underside: 75 (0.4 h)
+    above the board, at the floor's foam: 66 (1.4 h)
+    module beside it: 46 (5.7 h)
+  four cells, one a minute as in Discover's test
+    hottest cell that did not fail itself: 131 (1.8 h)
+    lid: 307 (0.1 h)
+    rest of case: 162 (0.2 h)
+    tray: 114 (0.5 h)
+    fire board, underside: 164 (0.4 h)
+    above the board, at the floor's foam: 135 (1.5 h)
+    module beside it: 54 (8.0 h)
+    foam of the floor reaches 75 after 16 min
+  all 16
+    lid: 501 (1.3 h)
+    rest of case: 396 (1.3 h)
+    tray: 335 (1.4 h)
+    fire board, underside: 458 (1.3 h)
+    above the board, at the floor's foam: 371 (2.2 h)
+    module beside it: 111 (6.8 h)
+    foam of the floor reaches 75 after 23 min
+  all 16 fast
+    lid: 555 (0.3 h)
+    rest of case: 401 (0.5 h)
+    tray: 343 (0.6 h)
+    fire board, underside: 488 (0.3 h)
+    above the board, at the floor's foam: 366 (1.7 h)
+    module beside it: 113 (6.1 h)
+    foam of the floor reaches 75 after 11 min
+  all 16 within 3 minutes
+    lid: 735 (0.0 h)
+    rest of case: 402 (0.4 h)
+    tray: 344 (0.5 h)
+    fire board, underside: 483 (0.1 h)
+    above the board, at the floor's foam: 365 (1.6 h)
+    module beside it: 113 (6.0 h)
+    foam of the floor reaches 75 after 5 min
+  all 16 at once
+    lid: 954 (0.0 h)
+    rest of case: 402 (0.4 h)
+    tray: 344 (0.5 h)
+    fire board, underside: 479 (0.1 h)
+    above the board, at the floor's foam: 365 (1.6 h)
+    module beside it: 113 (6.0 h)
+    foam of the floor reaches 75 after 4 min
+
+All 16 fast, floor's foam and the module beside it, by fire board
+  0 mm: foam 637, at 75 after 2 min, other module 116
+  12 mm: foam 461, at 75 after 6 min, other module 115
+  25 mm: foam 366, at 75 after 11 min, other module 113
+  40 mm: foam 295, at 75 after 18 min, other module 111
+
+All 16 fast, what the module beside it depends on (valves opened from 129 to 140 in tests; its nearer row is hotter than this average)
+  free air under the tray, nothing burns: 113, tray 343
+  still air, skirt or snow, 3 W/m2K: 155, tray 380
+  a fifth of the gas burns in the case: 133, tray 398
+  half of it burns: 169, tray 487
+  still air and a fifth burns: 183, tray 435
+
+One 280 Ah cell: hydrogen fluoride low 14 g, usual 32 g, review 47 g; all gas usual 210 L, high 420 L
+All 16: hydrogen fluoride low 229 g, usual 516 g, review 745 g; all gas usual 3360 L, high 6720 L
+
+EPT Svenner size, same cells assumed, 102 kg, no gas outlet
+  one cell, 30% of the gas heat stays: lid 177, tray 61, floor foam behind 25 mm of plain board 68, other module 46
+  one cell, all of it stays because there is no outlet: lid 402, tray 63, floor foam behind 25 mm of plain board 90 (75 after 18 min), other module 47
+  all 16 fast, 30% stays: lid 590, tray 353, floor foam behind 25 mm of plain board 375 (75 after 10 min), other module 123
+  all 16 fast, all stays: lid 915, tray 415, floor foam behind 25 mm of plain board 452 (75 after 5 min), other module 148
+  all 16 fast, all stays, still air under the tray: lid 915, tray 450, floor foam behind 25 mm of plain board 459 (75 after 5 min), other module 201
+  one cell, all stays and a fifth of the gas burns in the case: lid 582, tray 64, floor foam behind 25 mm of plain board 111 (75 after 10 min), other module 47
+  one cell, all stays and half burns: lid 786, tray 67, floor foam behind 25 mm of plain board 139 (75 after 6 min), other module 48
+  all 16 fast, all stays, a fifth burns, still air: lid 1079, tray 510, floor foam behind 25 mm of plain board 518 (75 after 4 min), other module 234
+
+Barrier under the floor: 41 mm, 19.1 kg/m2, cold side after 30 and 60 min, with open air above (without)
+  800 C at once: 48 (52), 76 (156)
+  1,000 C at once: 52 (60), 91 (207)
+  furnace curve: 45 (45), 74 (139)
+  hotter by, K, steady: stainless M5 screw through it, plain steel screw, 2 mm joint in one board only, 2 mm slit through both
+    800 C, upper skin plain steel: 103, 182, 3, 32
+    1,000 C, upper skin plain steel: 131, 230, 3, 64
+    800 C, upper skin stainless: 206, 324, 4, 54
+    1,000 C, upper skin stainless: 261, 410, 6, 108
+  weight: ahead of the axles 1.48 m2 28 kg, between 1.12 m2 21 kg, behind 0.88 m2 17 kg
+
+Pack of small round cells, 4.0 Ah each, 240 cells: hottest neighbour
+  air between, usual heat: 75
+  plastic between, usual heat: 75
+  plastic, high heat: 86
+  plastic, high heat, corner: 129
+  plastic, usual heat, its 14 parallel cells empty a tenth into it: 128
+  the same, high heat: 139
+  the same, high heat, corner: 239
+  a tenth, usual heat, corner: 217
+  they empty a third, usual heat: 252
+  a third, high heat: 263
+  a third, usual heat, corner: 474
+  a third, high heat, corner: 496
+  one cell: hydrogen fluoride 0.20 to 0.46 g, gas 3.0 to 6.0 L; whole pack 49 to 111 g, 720 to 1440 L

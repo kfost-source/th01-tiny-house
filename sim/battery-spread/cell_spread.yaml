@@ -1,0 +1,54 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inputs of cell_spread.py. SI units, temperatures in degrees C. Sources at the end.
+cells:            # t: thickness along the row, w: width, h: height, m; kg; ah. dimensions and mass SOURCED (S1, S2, S5, S7); 280 Ah: size from S9, mass from S3
+  50 Ah:      {t: 0.029, w: 0.135, h: 0.180, kg: 1.395, ah: 50}
+  100 Ah:     {t: 0.036, w: 0.130, h: 0.200, kg: 2.0, ah: 100}      # the thin 105 Ah shape; the square 100 Ah shape has less touching area
+  100 Ah S2:  {t: 0.036, w: 0.130, h: 0.212, kg: 2.245, ah: 100}
+  280 Ah:     {t: 0.072, w: 0.174, h: 0.207, kg: 5.42, ah: 280}
+cp: 1100          # J/kgK, S1
+kx: 0.98          # W/mK through the thickness, S2
+kz: 20.0          # W/mK up and down; S2 gives 24.9 for the stack, less for gaps. ASSUMED
+react:            # self-heating: rate = one K a minute at T2, a fiftieth of that at T1 (usual definition), Arrhenius between and beyond, until the heat is used up
+  {T1: 117, T2: 180, top: 10.0}     # T1, T2 from S2, the lowest T2 read (S4: 200.65, S8: 274); top: fastest, K/s, ASSUMED
+heat: {usual: 400, high: 546}       # kJ of heat kept in the cell per kg. high: 1226 kJ for 2.245 kg, S2. usual: chosen so that the bare 50 Ah test spreads as published; about the electric energy stored
+check: {h_side: 1.5, h_top: 3.0}    # W/m2K around the 50 Ah test, wrapped in ceramic board; chosen together with "usual"
+between:          # layer between two cells: conductance in W/m2K at mean temperature
+  bare: 400                         # cells pressed together, ASSUMED; the tests do not notice 200 to 1000
+  aerogel: {k20: 0.018, k400: 0.040}      # W/mK. k20 S1; k400 ASSUMED, makers show a rise with heat but no figure we could read
+  worn: 2.0                         # the same sheet pressed thin, wet or old conducts this much more, ASSUMED
+  mica: 0.25                        # W/mK, ASSUMED
+  gap: {k: 0.05, emissivity: 0.8}   # air gap with radiation, ASSUMED
+  potting: 0.3                      # W/mK, ASSUMED
+shields:           # heat losses of the row, W/m2K, when a tyre fire shield of 25 mm board stands round the tray; 0.75 from the road protection thread, the rest ASSUMED
+  board on four sides and below: {h_under: 0.75, h_side: 0.75, h_top: 5.0}
+  board on the two tyre sides and below: {h_under: 0.75, h_side: 1.9, h_top: 5.0}
+  the same, a little less cooling at the lid: {h_under: 0.75, h_side: 1.9, h_top: 4.0}
+  shield on the frame, moving air between: {h_under: 4.0, h_side: 2.5, h_top: 5.0}
+  shield on the frame, less air below: {h_under: 2.5, h_side: 1.9, h_top: 5.0}
+  shield on the frame, hardly any cooling at the lid: {h_under: 4.0, h_side: 2.5, h_top: 1.0}
+  shield on the frame, less air everywhere: {h_under: 2.5, h_side: 1.9, h_top: 1.0}
+wrapped:          # heat loss of the module in its tray, W/m2K of battery surface, hand sums of the cooling thread, liquid loop counted as zero; used on all sides here
+  foam 20 mm at the sides, tray as first drawn: 2.4
+  fire board 25 mm at the sides and below: 1.5
+  foam 25, 50 and 20 mm: 1.3
+bare_start: [46, 50, 53, 55]      # no insulation, losses as in 'air'
+wrapped_start: [25, 30, 35, 40, 45]
+wrapped_plates_mm: [3, 6, 12, 20]      # aluminium under the row, the whole of it touching every cell through the soft layer
+base: {pad_m: 0.002, pad_k: 1.0}    # soft heat-conducting layer under each cell, ASSUMED
+plate: {m: 0.006, k: 200, rho: 2700, cp: 900}      # aluminium under the row
+air: {h_under: 5.0, h_side: 3.0, h_top: 5.0}       # W/m2K, ASSUMED; h_side also at the narrow sides
+design: {start: 45, row: 8, burst_s: 60, hours: 6, vent: 140}      # vent is compared with the hottest face. start: warmest cell our own limits allow; vent: lowest valve temperature read (S3: about 140; S6: 129 in one study at the surface)
+lid: {gone: 0.20, cp: 1.5, over: 500, shares: [0.05, 0.15]}      # share of the cell's weight blown out (S1, S2), kJ/kgK and K above the pack (ASSUMED), share of that heat left on the lid of each neighbour (ASSUMED)
+wire_kj_per_ah: 0.45                # heat a parallel neighbour gives through the shared wire, 22.4 kJ for a 50 Ah cell, S1
+round: {kg: 0.266, ah: 15, d: 0.0333, h: 0.1405, rows: 16, side: 18, mm: 6, k: [0.1, 0.3], k_cell: 1.0, facing: 0.5}      # EVE C33 as named by the pack thread. k: foam, usual and worn, ASSUMED; facing: share of the diameter that counts as flat wall between two cells, ASSUMED
+sources:
+  S1: "Zhou and others 2022, Process Safety and Environmental Protection 164, 517. Four 50 Ah cells, bare and with 3 mm aerogel. Text read, graphs not seen. https://akkudoktor.net/uploads/short-url/2m4M1UZnBJzrje0ONzZpgcEx0bh.pdf"
+  S2: "Batteries 2025, 11, 109. Four 100 Ah cells, test and model. Text read, tables not seen. https://www.mdpi.com/2313-0105/11/3/109"
+  S3: "Batteries 2026, 12, 195. 52 cells of 280 Ah with aerogel. Text read, tables not seen. https://www.mdpi.com/2313-0105/12/6/195"
+  S4: "280 Ah cell without heat loss, table of temperatures only. https://esst.cip.com.cn/EN/Y2022/V11/I8/2411"
+  S5: "EVE LF105 shape as given in S2; LF100LA data sheet 1.98 kg"
+  S6: "305 Ah cells, heated and overcharged, 10 runs each. https://www.sciencedirect.com/science/article/pii/S0950423026002500"
+  S7: "S1 gives size and mass of the 50 Ah cell"
+  S8: "Batteries 2024, 10, 176. https://www.mdpi.com/2313-0105/10/6/176"
+  S9: "Size of a 280 Ah cell rounded from S10 (170 x 70 x 200 mm); 174 x 72 x 207 from memory of the usual cell, ASSUMED"
+  S10: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13363917/"
