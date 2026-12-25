@@ -22,5 +22,10 @@ def test_clash_is_found(): assert F.gap((0, 10, 0, 10), (5, 20, 5, 20)) < 0 < F.
 
 def test_every_row_has_owner_and_state():
     for i in D["items"]:
-        assert i["by"] and i["why"] and i["place"] in ("drawn", "set", "open"), i["n"]
+        assert i["by"] and i["why"] and i["place"] in ("drawn", "set", "open", "gone"), i["n"]
         assert (i["place"] == "open") == ("count" in i) and (i["place"] != "open" or not F.points(i)), i["n"]
+
+
+def test_a_line_that_is_gone_keeps_the_other_numbers():
+    ids = {r["id"]: r["item"]["n"] for r in F.table(D)}
+    for k, i in enumerate(D["items"], 1): assert ids.get(f"FP-{k:02d}") == (None if i["place"] == "gone" else i["n"])

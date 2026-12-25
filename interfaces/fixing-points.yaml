@@ -3,13 +3,13 @@
 # mm, room measure of interior/short/plan.py (gate2/interior-short d357b2d): x from the inside of the front wall towards the rear, y from the inside of the sun wall towards the door wall, z up from the house floor (add 837 for the road).
 # points: every x with every y with every z. kn: load on ONE point, 1.5 in it, one neighbour open. Or kg (with contents) and at (its middle, x y z): then the script solves it as a stiff body on equal springs, 3 g up or down with 0.8 g along and 0.5 g across at once, 1.5, each point open in turn.
 # body: lines with the same name hold one and the same thing; kg and at stand in the first of them.
-# place: drawn (an owner's drawing or plan), set (put here by this thread inside the item's box, its owner must say yes), open (nobody has a place).
+# place: drawn (an owner's drawing or plan), set (put here by this thread inside the item's box, its owner must say yes), open (nobody has a place), gone (not in the house; the line stays so that the FP numbers do not move). New things go to the end of items.
 plates:      # shell's standard, 05:28 UTC, SIMULATED, not reviewed, never pulled
   wall:  {size: [120, 120], thick: 5, kg: .19, kn: 2.4}
   floor: {size: [120, 120], thick: 5, kg: .19, kn: 3.6}
   post:  {size: [200, 300], thick: 8, kg: 1.3, kn: 8.0, holds: 2}
   roof:  {size: [80, 80], thick: 4, kg: .07, kn: 1.3}
-  bed ladder:  {size: [250, 80], thick: 5, kg: .27, kn: 1.6, holds: 2}      # allowed on the harder bolt at the hole's edge, with shell's later answer (gate2/ladders-lower-sills ff9a9b5)
+  bed ladder:  {size: [330, 80], thick: 5, kg: .36, kn: 1.6, holds: 2}      # two bolts 250 mm apart (gate2/ladders-lower-sills e84be5b1). Shell names 250 long, which cannot hold them with an edge; 330 ASSUMED here
   bath ladder: {size: [760, 70], thick: 5, kg: .72, kn: 1.6, holds: 4}      # shell counted 600 long; 760 to be confirmed
 house: {length: 4676, width: 2146, height: 2440, deck: 1149, nose: -2437, wheel_x: [2273, 4193], wheel_y: [252, 1894], wheel_z: 172}
 holes:       # finished holes, same plan; kitchen drain by plumbing.md. [wall, along from, to, z from, to]; floor and ceiling: x from, to, y from, to
@@ -66,8 +66,8 @@ items:
   - {n: "Catch tank under the stairs", by: Plumbing, wall: any, count: 4, kg: 34, place: open, why: "4 kg and 30 L, ASSUMED"}
   - {n: "Toilet", by: Plumbing, wall: floor, x: [140, 460], y: [1070, 1390], kn: 1.5, place: set, why: "a person who sways, ASSUMED"}
   - {n: "Grab bar in the shower", by: Interior, wall: any, count: 2, kn: 1.67, place: open, why: "1,112 N with 1.5; on the solid part of a wall"}
-  - {n: "Level grab bar under the bath window", by: Anchors, wall: sun, x: [880, 1080], z: [600], kn: 1.35, place: set, why: "0.9 kN with 1.5. Moved from z 760 by the fire thread, because the ladder's bar has nothing to spare; the ladder thread has to say whether it still helps the climb"}
-  - {n: "Linen cabinet, the step to the bath window", by: Interior, wall: sun, x: [935, 1115], z: [200, 390], kn: 1.5, place: set, why: "somebody stands on it, ASSUMED; the cabinet itself is 24 kg with contents"}
+  - {n: "Level grab bar under the bath window", by: Anchors, wall: sun, x: [880, 1080], z: [700], kn: 1.35, place: drawn, why: "0.9 kN with 1.5. Ladder page e84be5b1: 30 mm clear of the ladder's upper bar; whether a hand reaches it over the sill is assumed, to be tried"}
+  - {n: "Linen cabinet, the step to the bath window", by: Interior, wall: sun, x: [935, 1115], z: [200, 460], kn: 1.5, place: set, why: "somebody stands on it, ASSUMED; the cabinet itself is 24 kg with contents. Upper hold moved from 390, clear of the ladder's lower bar, which cannot move"}
   - {n: "Shower tray, curtain rail and hatch", by: Interior, wall: any, count: 6, kg: 34, place: open, why: "glued sheets need none; the rail hangs on solid nuts"}
   - {n: "Bay panels 1 and 2", by: Interior, body: panels, wall: floor, x: [2199, 3351], y: [1790], kg: 8, at: [2775, 1866, 668], place: set, why: "4 kg each; the low shelves may hang on the second"}
   - {n: "Bay panels 1 and 2, back", by: Interior, body: panels, wall: door, x: [2199, 3351], z: [300, 850], place: set, why: "the same; counted as one body, though they are two"}
@@ -90,22 +90,24 @@ items:
   - {n: "Table", by: Interior, wall: any, count: 4, kn: 1.5, place: open, why: "a person leans on it, ASSUMED; no leg or bracket is drawn"}
   - {n: "Two stools hung up for the road", by: Interior, wall: any, count: 4, kg: 6, place: open, why: "no hook drawn"}
   - {n: "Load rings in the aisle for the road", by: Layout, wall: floor, x: [1700, 2590, 3480], y: [1060, 1400], kn: 2.8, place: set, why: "252 kg: 110 ground panels, 95 belongings, 12 rear steps, 35 anchors and straps; three straps, one lost. The slant of a strap makes it more"}
-  - {n: "Escape ladders when stowed for the road, three", by: Anchors, wall: any, count: 6, kg: 36, place: open, why: "about 12 kg each; low and near the axles. While anybody sleeps they stand outside, set up"}
+  - {n: "Escape ladders when stowed", by: Anchors, wall: any, kg: 54, place: gone, why: "they ride in the truck, 53.6 kg"}
   - {n: "Bed base", by: Interior, wall: deck, x: [-2330, -1405, -480], y: [130, 1520], kg: 60, at: [-1405, 825, 1300], place: set, why: "28 kg, mattress and bedding ASSUMED"}
   - {n: "Clothes shelf", by: Interior, body: clothes, wall: sun, x: [-300, -100], z: [1300, 1950], kg: 40, at: [-200, 475, 1600], place: set, why: "15 kg and 25 of clothes. The plan's label allows 10 kg, so this is careful"}
   - {n: "Clothes shelf, foot at its free end", by: Interior, body: clothes, wall: deck, x: [-310, -185], y: [900], place: set, why: "the same body; 950 across, so the wall alone is a long lever"}
   - {n: "Bed wall and door, foot", by: Interior, wall: deck, x: [-60], y: [120, 820, 1520], kn: 1.35, place: set, why: "guard 0.9 kN with 1.5"}
   - {n: "Bed wall and door, head", by: Interior, wall: ceiling, x: [-60], y: [120, 820, 1520], kn: 1.35, place: set, why: "the same; the door swings on it"}
-  - {n: "Bed ladder door side, plates of two bolts", by: Anchors, wall: door, plate: bed ladder, x: [-1575, -1075], z: [1230, 1350], kn: 1.4, place: drawn, why: "escape-ladder-design.md: harder bolt, shell's sum. The ladder's load is doubled for a hard step; no further 1.5"}
-  - {n: "Bed ladder sun side, plates of two bolts", by: Anchors, wall: sun, plate: bed ladder, x: [-1825, -1325], z: [1230, 1350], kn: 1.4, place: drawn, why: "the same"}
-  - {n: "Bath ladder, two bars of four bolts", by: Anchors, wall: sun, plate: bath ladder, x: [830], z: [325, 825], kn: 1.55, place: drawn, why: "hardest bolt; nothing to spare. Shell has to confirm the length"}
-  - {n: "Grab bars at the bed windows", by: Anchors, wall: any, count: 8, kn: 1.35, place: open, why: "0.9 kN with 1.5; upright, one each side, 0.10 to 0.50 m over the sill; may not narrow the opening"}
+  - {n: "Bed ladder door side, plates of two bolts", by: Anchors, wall: door, plate: bed ladder, x: [-1550, -1100], z: [1230, 1350], kn: 2.4, place: drawn, why: "escape-ladder-design.md: 2.4 on the harder lower bolt if the foot slides, 1.4 on an upper one in normal use. Shell has to answer. The page has bolts at 100 and 350 mm from the window's middle in one place, 125 and 375 in another; the first stands here"}
+  - {n: "Bed ladder sun side, plates of two bolts", by: Anchors, wall: sun, plate: bed ladder, x: [-1800, -1350], z: [1230, 1350], kn: 2.4, place: drawn, why: "the same"}
+  - {n: "Bath ladder, two bars of four bolts", by: Anchors, wall: sun, plate: bath ladder, x: [830], z: [325, 825], kn: 1.55, place: drawn, why: "bolts at x 530, 730, 930, 1,130, one joined frame; hardest bolt, nothing to spare. Shell has to run the whole frame and confirm the length"}
+  - {n: "Grab bars at the bed window, door side", by: Anchors, wall: door, x: [-1900, -750], z: [1490, 1890], kn: 1.35, place: drawn, why: "0.9 kN with 1.5; 100 mm outside the hole. Not checked against blind, flap and mattress"}
   - {n: "Silencer for used air", by: Air, wall: ceiling, x: [370, 525], y: [570, 1050, 1530], kg: 1, at: [448, 1054, 2270], place: set, why: "Air's points, inside x 333 to 562, y 530 to 1,578; weight assumed"}
   - {n: "Spare fan with two dampers", by: Air, wall: any, count: 2, kg: 5.5, place: open, why: "weight assumed, count is a guess; needs an intake of its own"}
+  - {n: "Grab bars at the bed window, sun side", by: Anchors, wall: sun, x: [-2150, -1000], z: [1490, 1890], kn: 1.35, place: drawn, why: "0.9 kN with 1.5; 100 mm outside the hole. Not checked against blind, flap and mattress"}
 outside:     # shell's plates are for the inside; nobody has a value for the outer skin
   - ["Rear outdoor unit, 25 kg", Climate, "x 4,823 to 5,193, y 1,500 to 2,220, floor height; whether on the frame or the wall is not said"]
   - ["Two battery gas pipes, never joined: clamps every 0.5 m, folding joint at the roof edge, a catch for the folded top", "Gas, Pack, Build", "sun-side rear corner, x 4,960 and 5,095, to 1.5 m over the roof panels. Raised, one pipe: 57 N and 43 Nm in a 22 m/s gust, 241 N and 180 Nm at 45 (floor-battery-duct.md). Road shake not counted"]
-  - ["Post beside each bed window, two sockets each, 1.5 kN in any direction", Anchors, "behind the window's rear edge, at sill height and 0.8 m higher"]
+  - ["Bed ladder's hook plates on the outside", Anchors, "flat steel of 5 mm is too weak (420 N/mm²); thicker or folded, not sized"]
+  - ["Post beside each bed and bath window, two sockets each, 1.5 kN in any direction", Anchors, "x -810 (door side) and -1,060 (sun side), and 1,200 at the bath window; at sill height and 0.8 m higher. **Possible clash:** at the beds the lower socket comes close to the front edge of the rear grab bar's plate"]
   - ["Pads for the bath ladder's legs, 1.5 kN push each", Anchors, "0.75 m under its plates"]
   - ["Sun rollers at the garden window and the skylight, side rails", "Windows, Shell", "1.2 kN a screw was assumed for an insert glued into the outer skin; nobody has a value. Windows proposes a solid glass-fibre strip in the hole's side edges, or screws into the window's frame. Until then the rollers stay in above 10 m/s, about 60 N a screw. The framed screens sit on the window leaves and need no plate"]
   - ["Insulated entry steps at both doors: hooks that carry steps, rail and a person", "Layout, Build", "front door and rear glass door, about 16 kg each, ASSUMED; no load on the hooks known. The rail stands on the lower part of the steps, not on the door frame"]

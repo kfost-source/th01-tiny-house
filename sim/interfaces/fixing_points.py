@@ -69,6 +69,7 @@ def clashes(D):
 def table(D):
     rows = []
     for k, i in enumerate(D["items"], 1):
+        if i["place"] == "gone": continue      # keeps the other numbers where they are
         P = D["plates"][plate(i, D)]; f = load(i, D); n = len(points(i)) or i["count"]
         rows.append(dict(id=f"FP-{k:02d}", item=i, n=n, plate=plate(i, D) if i["wall"] != "any" else "wall, if it is one", f=f, limit=P["kn"], kg=n * P["kg"], over=f is None or f > P["kn"]))
     return rows
@@ -82,7 +83,7 @@ def text(D):
          f"**{len(R)} things, {n} points, about {sum(r['kg'] for r in R):.0f} kg of plates. {len(opened)} things have no place at all, {len(over)} ask more than their plate may carry, {len(C)} plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.", "",
          "x runs from the inside of the front wall to the rear, y from the sun wall to the door wall, z up from the house floor, mm. Load: kN on one point, 1.5 counted in, one neighbour open. If shell's \"allowed\" already holds a reserve, we count it twice, on the careful side.", ""]
     o += ["## Asks more than the plate may carry", "", "| | Thing | Load | Plate | Allowed |", "| --- | --- | --- | --- | --- |"] + [f"| {r['id']} | {r['item']['n']} | {f(r['f'])} | {r['plate']} | {r['limit']} |" for r in over] + ["",
-          "**Dosing machine:** each bar needs two holds that do not share a bolt, or the wall and floor carry too much. **Drinking tank:** its straps, rated 1.33 kN, are too weak by the same rule. **The ladders stand just inside their value (1.4 and 1.55 of 1.6 kN on the hardest bolt), with no further 1.5.**", ""]
+          "**Dosing machine:** each bar needs two holds that do not share a bolt, or the wall and floor carry too much. **Drinking tank:** its straps, rated 1.33 kN, are too weak by the same rule. **The ladders:** in normal use just inside their value (1.4 and 1.55 of 1.6 kN on the hardest bolt), with no further 1.5; if a bed ladder's foot slides, a lower bolt gets 2.4 and is over it.", ""]
     o += ["## No place yet", "", "| | Thing | Owner | Points | Load | Why open |", "| --- | --- | --- | --- | --- | --- |"] + [f"| {r['id']} | {r['item']['n']} | {r['item']['by']} | {r['n']} | {f(r['f'])} | {r['item']['why']} |" for r in opened] + [""]
     o += ["## Plates that meet something", "", "Under 35 mm to a hole is listed; shell asks for \"away from edges\" without a number.", "", "| Thing | Where | What |", "| --- | --- | --- |"]; seen = {}
     for a, w, p, t in C: seen.setdefault((a, w, t), []).append(p)
