@@ -64,30 +64,30 @@ With the bed door nothing is counted after 420 s from ignition ('over'): nobody 
   2 mist, no door | bumper | kind | 85 / 48 / 180 | 53 / 48 / 180 | 121 / 48 / 180 | no way (42 / 48) | 53 / 48 / 180 | 53 / 48 / 180
   2 mist, no door | bumper | middle | 48 / 48 / 180 | 50 / 48 / 180 | 50 / 48 / 180 | no way (33 / 48) | 50 / 48 / 180 | 50 / 48 / 180
   2 mist, no door | bumper | harsh | 19 / 77 / 231 | 19 / 77 / 231 | 19 / 77 / 231 | no way (6 / 77) | 19 / 77 / 231 | 19 / 77 / 231
-  3 bed door | gooseneck | kind | 207 / 50 / 180 * | 191 / 50 / 180 * | 222 / 50 / 180 * | no way (39 / 50) | 191 / 50 / 180 * | 191 / 50 / 180 *
-  3 bed door | gooseneck | middle | 121 / 50 / 180 | 123 / 50 / 180 | 119 / 50 / 180 | no way (21 / 50) | 123 / 50 / 180 | 123 / 50 / 180
+  3 bed door | gooseneck | kind | 207 / 50 / 180 * | 191 / 50 / 180 * | 222 / 50 / 180 * | no way (19 / 50) | 191 / 50 / 180 * | 191 / 50 / 180 *
+  3 bed door | gooseneck | middle | 121 / 50 / 180 | 123 / 50 / 180 | 119 / 50 / 180 | no way (8 / 50) | 123 / 50 / 180 | 123 / 50 / 180
   3 bed door | gooseneck | harsh | 18 / 80 / 240 | 18 / 80 / 240 | 18 / 80 / 240 | no way (-10 / 80) | 18 / 80 / 240 | 18 / 80 / 240
-  3 bed door | bumper | kind | 304 / 48 / 180 * | 263 / 48 / 180 * | over 399 / 48 / 180 * | no way (42 / 48) | 263 / 48 / 180 * | 263 / 48 / 180 *
-  3 bed door | bumper | middle | 140 / 48 / 180 | 141 / 48 / 180 | 140 / 48 / 180 | no way (33 / 48) | 141 / 48 / 180 | 141 / 48 / 180
-  3 bed door | bumper | harsh | 19 / 77 / 231 | 19 / 77 / 231 | 19 / 77 / 231 | no way (6 / 77) | 19 / 77 / 231 | 19 / 77 / 231
-  4 bed door and slow bedding | gooseneck | kind | 207 / 50 / 180 * | 191 / 50 / 180 * | 222 / 50 / 180 * | no way (86 / 50) | 191 / 50 / 180 * | 191 / 50 / 180 *
-  4 bed door and slow bedding | gooseneck | middle | 121 / 50 / 180 | 123 / 50 / 180 | 119 / 50 / 180 | no way (60 / 50) | 123 / 50 / 180 | 123 / 50 / 180
-  4 bed door and slow bedding | gooseneck | harsh | 18 / 80 / 240 | 18 / 80 / 240 | 18 / 80 / 240 | no way (50 / 80) | 18 / 80 / 240 | 18 / 80 / 240
-  4 bed door and slow bedding | bumper | kind | 304 / 48 / 180 * | 263 / 48 / 180 * | over 399 / 48 / 180 * | no way (81 / 48) | 263 / 48 / 180 * | 263 / 48 / 180 *
-  4 bed door and slow bedding | bumper | middle | 140 / 48 / 180 | 141 / 48 / 180 | 140 / 48 / 180 | no way (81 / 48) | 141 / 48 / 180 | 141 / 48 / 180
-  4 bed door and slow bedding | bumper | harsh | 19 / 77 / 231 | 19 / 77 / 231 | 19 / 77 / 231 | no way (71 / 77) | 19 / 77 / 231 | 19 / 77 / 231
-  4b outward doors instead of windows | gooseneck | kind | 207 / 47 / 180 * | 191 / 47 / 180 * | 222 / 47 / 180 * | no way (112 / 47) | 191 / 47 / 180 * | 191 / 47 / 180 *
-  4b outward doors instead of windows | gooseneck | middle | 121 / 47 / 180 | 123 / 47 / 180 | 119 / 47 / 180 | no way (60 / 47) | 123 / 47 / 180 | 123 / 47 / 180
-  4b outward doors instead of windows | gooseneck | harsh | 18 / 77 / 232 | 18 / 77 / 232 | 18 / 77 / 232 | no way (50 / 77) | 18 / 77 / 232 | 18 / 77 / 232
-  4b outward doors instead of windows | bumper | kind | 304 / 45 / 180 * | 263 / 45 / 180 * | over 399 / 45 / 180 * | no way (123 / 45) | 263 / 45 / 180 * | 263 / 45 / 180 *
-  4b outward doors instead of windows | bumper | middle | 140 / 45 / 180 | 141 / 45 / 180 | 140 / 45 / 180 | no way (81 / 45) | 141 / 45 / 180 | 141 / 45 / 180
-  4b outward doors instead of windows | bumper | harsh | 19 / 73 / 218 | 19 / 73 / 218 | 19 / 73 / 218 | no way (71 / 73) | 19 / 73 / 218 | 19 / 73 / 218
-  5 all of it | gooseneck | kind | over 401 / 50 / 180 * | 191 / 50 / 180 * | 216 / 50 / 180 * | no way (86 / 50) | over 395 / 50 / 180 * | 191 / 50 / 180 *
-  5 all of it | gooseneck | middle | 121 / 50 / 180 | 123 / 50 / 180 | 119 / 50 / 180 | no way (50 / 50) | 201 / 50 / 180 * | 123 / 50 / 180
-  5 all of it | gooseneck | harsh | 18 / 80 / 240 | 18 / 80 / 240 | 18 / 80 / 240 | no way (50 / 80) | 18 / 80 / 240 | 18 / 80 / 240
-  5 all of it | bumper | kind | over 401 / 48 / 180 * | 257 / 48 / 180 * | 278 / 48 / 180 * | no way (81 / 48) | over 395 / 48 / 180 * | 257 / 48 / 180 *
-  5 all of it | bumper | middle | 138 / 48 / 180 | 140 / 48 / 180 | 136 / 48 / 180 | no way (43 / 48) | 265 / 48 / 180 * | 140 / 48 / 180
-  5 all of it | bumper | harsh | 19 / 77 / 231 | 19 / 77 / 231 | 19 / 77 / 231 | no way (64 / 77) | 19 / 77 / 231 | 19 / 77 / 231
+  3 bed door | bumper | kind | 304 / 48 / 180 * | 263 / 48 / 180 * | over 399 / 48 / 180 * | no way (14 / 48) | 263 / 48 / 180 * | 263 / 48 / 180 *
+  3 bed door | bumper | middle | 140 / 48 / 180 | 141 / 48 / 180 | 140 / 48 / 180 | no way (14 / 48) | 141 / 48 / 180 | 141 / 48 / 180
+  3 bed door | bumper | harsh | 19 / 77 / 231 | 19 / 77 / 231 | 19 / 77 / 231 | no way (-6 / 77) | 19 / 77 / 231 | 19 / 77 / 231
+  4 bed door and slow bedding | gooseneck | kind | 207 / 50 / 180 * | 191 / 50 / 180 * | 222 / 50 / 180 * | no way (44 / 50) | 191 / 50 / 180 * | 191 / 50 / 180 *
+  4 bed door and slow bedding | gooseneck | middle | 121 / 50 / 180 | 123 / 50 / 180 | 119 / 50 / 180 | no way (44 / 50) | 123 / 50 / 180 | 123 / 50 / 180
+  4 bed door and slow bedding | gooseneck | harsh | 18 / 80 / 240 | 18 / 80 / 240 | 18 / 80 / 240 | no way (34 / 80) | 18 / 80 / 240 | 18 / 80 / 240
+  4 bed door and slow bedding | bumper | kind | 304 / 48 / 180 * | 263 / 48 / 180 * | over 399 / 48 / 180 * | no way (50 / 48) | 263 / 48 / 180 * | 263 / 48 / 180 *
+  4 bed door and slow bedding | bumper | middle | 140 / 48 / 180 | 141 / 48 / 180 | 140 / 48 / 180 | no way (50 / 48) | 141 / 48 / 180 | 141 / 48 / 180
+  4 bed door and slow bedding | bumper | harsh | 19 / 77 / 231 | 19 / 77 / 231 | 19 / 77 / 231 | no way (40 / 77) | 19 / 77 / 231 | 19 / 77 / 231
+  4b outward doors instead of windows | gooseneck | kind | 207 / 47 / 180 * | 191 / 47 / 180 * | 222 / 47 / 180 * | no way (56 / 47) | 191 / 47 / 180 * | 191 / 47 / 180 *
+  4b outward doors instead of windows | gooseneck | middle | 121 / 47 / 180 | 123 / 47 / 180 | 119 / 47 / 180 | no way (44 / 47) | 123 / 47 / 180 | 123 / 47 / 180
+  4b outward doors instead of windows | gooseneck | harsh | 18 / 77 / 232 | 18 / 77 / 232 | 18 / 77 / 232 | no way (34 / 77) | 18 / 77 / 232 | 18 / 77 / 232
+  4b outward doors instead of windows | bumper | kind | 304 / 45 / 180 * | 263 / 45 / 180 * | over 399 / 45 / 180 * | no way (50 / 45) | 263 / 45 / 180 * | 263 / 45 / 180 *
+  4b outward doors instead of windows | bumper | middle | 140 / 45 / 180 | 141 / 45 / 180 | 140 / 45 / 180 | no way (50 / 45) | 141 / 45 / 180 | 141 / 45 / 180
+  4b outward doors instead of windows | bumper | harsh | 19 / 73 / 218 | 19 / 73 / 218 | 19 / 73 / 218 | no way (40 / 73) | 19 / 73 / 218 | 19 / 73 / 218
+  5 all of it | gooseneck | kind | over 401 / 50 / 180 * | 191 / 50 / 180 * | 216 / 50 / 180 * | no way (44 / 50) | over 395 / 50 / 180 * | 191 / 50 / 180 *
+  5 all of it | gooseneck | middle | 121 / 50 / 180 | 123 / 50 / 180 | 119 / 50 / 180 | no way (44 / 50) | 201 / 50 / 180 * | 123 / 50 / 180
+  5 all of it | gooseneck | harsh | 18 / 80 / 240 | 18 / 80 / 240 | 18 / 80 / 240 | no way (34 / 80) | 18 / 80 / 240 | 18 / 80 / 240
+  5 all of it | bumper | kind | over 401 / 48 / 180 * | 257 / 48 / 180 * | 278 / 48 / 180 * | no way (50 / 48) | over 395 / 48 / 180 * | 257 / 48 / 180 *
+  5 all of it | bumper | middle | 138 / 48 / 180 | 140 / 48 / 180 | 136 / 48 / 180 | no way (46 / 48) | 265 / 48 / 180 * | 140 / 48 / 180
+  5 all of it | bumper | harsh | 19 / 77 / 231 | 19 / 77 / 231 | 19 / 77 / 231 | no way (40 / 77) | 19 / 77 / 231 | 19 / 77 / 231
 
 5 WEIGHT, MONEY, POWER of the sets (dollars: priced parts only)
   0 as drawn | gooseneck | 0.0 kg | 0 $ | no price: - | 0.0 W all day, 0 Wh

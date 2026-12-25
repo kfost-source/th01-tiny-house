@@ -99,7 +99,7 @@ def case(house, fire, level, have):
     """have: set of part names. left and needed from the alarm, rule of SAF-10, and whether the 1 m rule leaves any way."""
     L = LV[level]; lag = L["lag_new" if "alarms" in have else "lag_now"]; ex = "exits" in have or ("windows" if "ladders" in have else False); door = "door" in have; out, ground = needed(house, L, ex)
     if fire == "bed":      # the way beside the bed is lost by the 1 m rule: the number is for information, never counted
-        h = head(house, L, ex); t, a = open_room(house, fire, level, h, "bedding" in have, door and "closer" not in have)      # the door that shuts itself stays open when the alarm at the bed rings first
+        h = head(house, L, ex); t, a = open_room(house, fire, level, h, "bedding" in have, door)      # any alarm shuts the door, a bed fire too
         if "mist" in have: t = min(t, max(L["mist_on"], a)) if level != "kind" else t
         return dict(left=t - a - lag, out=out, ground=ground, need=max(180, 3 * ground), counts=False, capped=False)
     if door:
@@ -111,7 +111,7 @@ def case(house, fire, level, have):
 
 
 def bed_fire(house, level, slow_bed):
-    """After the alarm at the bed: seconds until the flames give 2.5 kW/m2 at 0.5 and at 0.25 m, a point source that sends out 30% of its heat, and until the smoke limit. The bed door stays open."""
+    """After the alarm at the bed: seconds until the flames give 2.5 kW/m2 at 0.5 and at 0.25 m, a point source that sends out 30% of its heat, and until the smoke limit. Without a bed door, or while it stands open."""
     L = LV[level]; t, a = open_room(house, "bed", level, head(house, L, "windows"), slow_bed); g = growth("bed", L, slow_bed)
     return *(math.sqrt(2.5 * 4 * math.pi * r * r / .3 / g) - a - L["lag_new"] for r in (.5, .25)), t - a - L["lag_new"]
 

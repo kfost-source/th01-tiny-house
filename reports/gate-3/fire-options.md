@@ -3,7 +3,7 @@
 **Result: no set we found gives the 3 minutes of SAF-10 in every fire, in either house.** One set of cheap and light steps brings sleepers from about 35 to 40 s after the alarm to **about 95 to 120 s in the gooseneck and 110 to 140 in the bumper-pull,** and cuts the time two people need from about 70 to **50 s.** It weighs about 28 and 26 kg.
 
 - **In the harsh case the set is not enough.** Then 18 and 19 s are left and 80 and 77 are needed. Harsh means a fast fire, slow people, a leaky door and heads held high. A door that shuts within 5 s gives 37 and 45.
-- **A fire in the bed has a chance only with slow-burning bedding and both people out at once.** Our own 1 m rule still calls both windows lost.
+- **For a fire in the bed there is still no way out to rely on.** Slow-burning bedding gives a chance, no more.
 - **The bed door gives the most seconds and the most trouble.** It must be nearly tight: 180 s in the middle case needs all its cracks together below about 10 cm² (gooseneck) or 14 (bumper-pull). One tested smoke door had about 13, ordinary doors 70 to 140.
 
 This is a hand sum, not a fire model and not a test. No fire program (CFAST, FDS) is installed here, so none was run. **Nothing here shows that a design is safe. A fire engineer must judge.** Times are CALCULATED by `sim/fire/options.py` from ASSUMED and SOURCED inputs in `sim/fire/options.yaml`; full numbers in `sim/fire/options.txt`.
@@ -46,31 +46,42 @@ Seconds left for kitchen / battery box / power bay / entrance / diesel, **middle
 
 ## The bed door that shuts itself
 
-**How it works.** It stands open day and night, held by a magnet with its own battery. When an alarm **outside** the bed space rings first, the magnet lets go and a closer swings it shut in about 10 s. When the alarm **over the bed** rings first, it stays open, because a shut door makes a bed fire worse.
+**How it works.** It stands open day and night, held by a magnet with its own battery. **Any alarm lets it go,** and a closer swings it shut. An earlier idea, to leave it open when the alarm over the bed rings first, was dropped after the second review: nobody can be sure which alarm rings first, and one dead alarm would leave the door open in a kitchen fire.
 
-- **Fresh air:** while it stands open the bed gets air as behind today's curtain, and its own fan goes on. No fixed gap and no flap are needed. Standing open costs only 2 to 3 s against a door shut every evening, because little smoke has reached the bed by then. It also works when nobody thinks of it.
-- **After a false alarm** it is shut and the fans may be off. Asleep, two people then pass 2,000 ppm of carbon dioxide after about 16 (G) or 25 minutes (B), and 5,000 after 73 or 113. So: the smoke alarm wakes them; the carbon dioxide alarm at the bed, on its own battery, wakes them again; one push opens the door. **Nobody may sleep on behind it.** If the bed's own fan still runs, about 1,100 ppm.
-- **When house power fails** the magnet must hold on its battery. If that empties too, the door shuts and **must sound**, because no fan may be running.
-- **Nobody locked in or caught:** no lock, no latch, only a soft catch; it opens by a push from both sides at 22 N or less (ASSUMED, to be set); it closes slowly, stops at a hand, has a finger guard and a window to see through. It is never the way out: that is the window.
-- **What can go wrong,** left in G / B, middle: works 119 / 140; needs 30 s to shut 111 / 134; seal gone 90 / 108; does not shut 43 / 48; every fire one class faster 72 / 87. A bag or blanket in the doorway means "does not shut": the monthly test must close it.
-- **SAF-14 must be changed:** it forbids a tight bed door. Proposed words: "or a door that is held open and shuts only at a smoke alarm outside the bed space, opens by a push, and sounds when it is shut."
+| | Kind | Middle | Harsh |
+| --- | --- | --- | --- |
+| Door shut every evening, left in G / B | 204 / 272 | 121 / 142 | 42 / 49 |
+| Stands open, shuts itself (5, 10, 20 s) | 191 / 263 | 119 / 140 | 18 / 19 |
+| Needs 20 s in every case | 163 / 241 | 116 / 138 | 18 / 19 |
+
+- **Fresh air:** while it stands open the bed gets air as behind today's curtain, and its own fan goes on. No fixed gap and no flap are needed. It also works when nobody thinks of it. **Limit for the test: shut within 10 s of the alarm.** Building rules allow 10 s just to begin closing ([IBC, explained](https://idighardware.com/2025/11/decoded-fusible-links-and-smoke-activated-hold-opens/)), so this must be asked for.
+- **After a false alarm, or when the magnet's battery is empty,** the door is shut and no fan may run. Two people awake pass 2,000 ppm of carbon dioxide after 11 (G) or 16 minutes (B), asleep after 16 or 25; 5,000 after 46 minutes at the earliest. After a night about 25,000 or 17,000 ppm, which harms.
+- **How a sleeper notices.** First: a switch on the door with its own battery drives a **low voice sounder of 520 Hz and a bed shaker,** again and again until a window is open or the door is latched open. It waits while a smoke alarm sounds. The low tone woke 92% of people hard of hearing, the usual high one about 57%, a shaker about 80%, a flashing light 27% ([study](https://hearingreview.com/inside-hearing/research/current-smoke-alarms-unable-to-wake-millions-of-hard-of-hearing)). Independent back-up: the carbon dioxide alarm at the bed, 2,000 ppm, own battery, same low tone. Both use the "no fresh air" sound of SAF-44, not a fifth one.
+- **What people do: open a bed window wide within 10 minutes. Never the door first:** the fire may be real and an alarm dead. The door is opened only after a look for smoke, and latched open, because the closer shuts it again. It must not open by itself: a silent alarm may be a burnt one.
+- **Nobody locked in or caught:** no lock, no latch, only a soft catch; a push of 22 N or less opens it from both sides (ASSUMED); it closes slowly, stops at a hand, has a finger guard and a window to see through. No force limit for a child is found yet. The way out is the window, not this door.
+- **What can go wrong,** left in G / B, middle: seal gone 90 / 108; does not shut 43 / 48; every fire one class faster 72 / 87. A bag in the doorway means "does not shut": the monthly test must close it.
+- **SAF-14 must be changed:** it forbids a tight bed door. The requirements thread has written stricter words. From this study three changes to them are proposed: it shuts at **any** smoke alarm, not only one outside the bed space; its own sounder uses the "no fresh air" sound and waits while a smoke alarm sounds; and people open a bed window first, the door only after a look for smoke.
+- **Can pressure hold it shut?** 22 N at the handle holds against about 63 Pa on the gooseneck's door and 37 Pa on the bumper-pull's (CALCULATED, 0.70 and 1.20 m², hinged at one side, closer not counted). The bed fan at its full 40 Pa needs 14 and 24 N, so **in the bumper-pull that alone is too much.** A fire in a tight house may press harder; not calculated. That is one more reason why the window is the way out. Loose bedding in the doorway is not solved.
 
 ## A fire in the bed
 
-| | Gooseneck | Bumper-pull |
+**There is no way out here to rely on.** With slow-burning bedding both people may get out, but only if the fire stays small, starts away from both and leaves both windows free. Then 0 to 20 s are to spare in the middle case.
+
+| Seconds after the alarm over the bed, middle case | Gooseneck | Bumper-pull |
 | --- | --- | --- |
-| Time to get out, both at once, through both windows | 42 s | 42 s |
-| Ordinary bedding: smoke limit / too hot half a metre from the flames | 21 / 6 s | 33 / 8 s |
-| **Slow bedding: smoke limit / too hot at half a metre** | **60 / 70 s** | **81 / 63 s** |
-| The same, too hot at a quarter metre | 22 s | 15 s |
-| Slow bedding, harsh case: smoke limit / needed | 50 / 65 s | 71 / 65 s |
+| Time to get out, both at once, through both windows / one after the other through one | 42 / 59 | 42 / 57 |
+| Ordinary bedding: smoke limit / too hot half a metre from the flames | 21 / 6 | 33 / 8 |
+| Slow bedding, door open: smoke limit / too hot at half a metre | 60 / 70 | 81 / 63 |
+| Slow bedding, door shut: smoke limit | 44 | 50 |
+| Slow bedding that grows as in one NIST bedclothes test, door open | 47 / 51 | 67 / 47 |
+| Harsh, slow bedding: smoke / too hot / needed | 50 / 60 / 65 | 71 / 53 / 65 |
 
-Seconds after the alarm over the bed, CALCULATED; the flames as a point that sends out 30% of its heat, limit 2.5 kW/m² (ASSUMED). Foot end or window makes no difference to the smoke: what counts is to be off the mattress within about 15 s and never closer than half a metre.
+CALCULATED; the flames are a point that sends out 30% of its heat, limit 2.5 kW/m² (ASSUMED). One window in turn and the NIST growth are the second reviewer's runs. **A quarter metre from the flames it is too hot after 22 (G) or 15 s (B), and the sum lets nobody move before 20 s:** whoever lies where it starts is burnt.
 
-- **What this changes:** with ordinary bedding there is no way. With slow bedding both can get out in the middle case with about 20 s to spare, in the gooseneck's harsh case not. **The 1 m rule still calls the windows lost,** because no opening in the bed space can be farther than 0.75 m (G) or 0.62 m (B) from the mattress. Whether half a metre is enough for a small fire is a question for the fire engineer.
+- **The 1 m rule still calls the windows lost,** because no opening in the bed space can be farther than 0.75 m (G) or 0.62 m (B) from the mattress. A fire engineer must rule.
 - **What removes most of it:** in US homes 6,400 fires a year begin in mattress or bedding, with 290 deaths. Smoking and open flame start 36% of them and cause 66% of the deaths ([CPSC](https://www.cpsc.gov/s3fs-public/2021-to-2023-Residential-Fire-Loss-Estimates-Annual-Fire-Loss-Report.pdf)). So: no smoking, candle or charging in the bed space, no outlet or heater there. The other 64% is not broken down.
-- **Mattress:** US ones must already resist an open flame; after that rule deaths in bed fires started by flames fell about 82% ([NIST](https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2092.pdf)). Fires from cigarettes did not fall. So ask for a smoulder test as well (for example BS 7177, which exists for this; its limits were not read). Bedclothes alone can still add up to 400 kW.
-- **What remains:** a fire that starts under somebody asleep, a child or a helpless person in the bed, smouldering without flames (carbon monoxide before heat, not calculated), and ordinary blankets brought in later.
+- **Mattress:** US ones must already resist an open flame; after that rule deaths in bed fires started by flames fell by 67 to 82%, depending on the method ([NIST](https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2092.pdf)). Fires from cigarettes did not fall. So ask for a smoulder test as well (for example BS 7177, whose limits were not read). Bedclothes alone can still add up to 400 kW.
+- **What remains:** the person beside whom it starts, a child or a helpless person, burning clothes, smouldering without flames (carbon monoxide before heat, not calculated), and ordinary blankets brought in later.
 
 ## Water, honestly
 
@@ -115,4 +126,4 @@ Seconds after the alarm over the bed, CALCULATED; the flames as a point that sen
 - **We count nothing after 7 minutes from ignition.** Battery gas can explode; hydrogen fluoride and cyanide are not in the sum.
 - **The alarm priced here** is made for 40 to 100 °F, not for a cold power bay, and is sold as a 120 V model with a back-up battery. Another type is needed there.
 - **Sources were read through a page reader that summarises.** All are listed in `sim/fire/options.yaml`.
-- **Checked** by one separate reviewer, 8 findings, acted on: outward doors gave almost nothing over two windows with ladders. The door that stands open, the bed-fire heat and these corrections came later and were not reviewed.
+- **Checked** by one separate reviewer, 8 findings, acted on: outward doors gave almost nothing over two windows with ladders. The door that stands open and the bed fire were checked in a second review, 6 findings, acted on: any alarm now shuts the door, and the bed fire was painted too kindly. The last corrections were not reviewed again.
