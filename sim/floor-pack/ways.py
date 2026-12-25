@@ -9,10 +9,10 @@ ONE = {"room": [2584, 3732], "battery": [2763, 3416], "gap": 100}      # both MG
 LOW = {"hanging": 53.4 + 16.6 + 5.5 + 24 + 4 + 13, "guard": 34.2}; NO_PADS = -19. + 16.6; MEMBER = 11.      # road thread fa28179: 13 for two struts at the rails' top, 16.6 for a second steel angle at each end of high tubes (680c82a). 5.5: angles 8 instead of 6 thick (anchor thread's review). Steel angles fitted tight in place of pads; the frame's own cross-member at 3,703, needed unless a high tube of the rear half replaces it
 TUBE_WIDE = 80                                                        # cross tubes 80 x 80 x 4 in the one place, for 30 Hz (anchor thread's reading of 2f59110)
 BARS, BAR_I = 12.7, (50 * 68 ** 3 - 42 * 60 ** 3) / 12               # kg; two crossbars 68 along x 50 high x 4 behind the end plates, from side beam to side beam 960 apart, mm4
-PIPE_EXTRA = 9.                                                       # kg; shield ESTIMATE by this thread, guard 6 with three bars, hooks and post. Only counted for the way that was decided
+PIPE_EXTRA = 10.                                                       # kg; shield ESTIMATE by this thread, guard 7 with three bars, hooks and post. Only counted for the way that was decided
 ANGLES = 5.5                                                          # kg, rail angles 8 instead of 6 thick
 JOINTS = 5.                                                           # kg, end plates and bolts of joints.py beyond the 4 kg already in the frame, ESTIMATE
-CRADLES = 9.7                                                        # more than the 21 kg first counted for bearers and stops: two cradles of 14.7 (CAD's 13.6 as drawn plus cross pieces); strip feet and corner plates 3, front crossbar gone 4; rear crossbar's wall 5 instead of 4 mm 1.7
+CRADLES = 10.7                                                       # more than the 21 kg first counted for bearers and stops: two cradles of 14.7 (CAD's 13.6 as drawn plus cross pieces); strip feet and corner plates 3, front crossbar gone 4; rear crossbar's wall 5 instead of 4 mm 1.7; ribs, gussets, thicker rear plates 1
 SIDE_BEAMS, SPLASH = 14., 5.                                          # two beams 80 x 40 x 4 from tube to tube beside the batteries, 7 kg/m; cover on four sides, ESTIMATE
 GUARD_ONE = 29.                                                        # road thread: the longer bay needs runners 35 deep, 25 kg, and rims 4, for a jack
 FRAME_ONE, GUARD_WIDTH = 40., 926                                      # kg of the one larger frame, scaled from half a frame by the anchor thread's review, ESTIMATE; guard as wide as frame
@@ -26,7 +26,7 @@ def pipes(starts):
 
 def lines(name, way):
     """As mounts() plus the splash cover that the MG needs."""
-    w = mounts(name, way); w["splash cover, open below"] = 0. if name.startswith("RoyPow") else SPLASH * (.5 if way == "single" else 1); w["shield under the dirty tank 3, guard under the pipes 6"] = PIPE_EXTRA if way == "together" else 0.; return w
+    w = mounts(name, way); w["splash cover, open below"] = 0. if name.startswith("RoyPow") else SPLASH * (.5 if way == "single" else 1); w["shield under the dirty tank 3, guard under the pipes 7"] = PIPE_EXTRA if way == "together" else 0.; return w
 
 
 def mounts(name, way):

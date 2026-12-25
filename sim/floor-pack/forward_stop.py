@@ -55,7 +55,7 @@ def strip(load, thick, out=12, aside=48):
     return (load / 75 / thick + load * out * 6 / 75 / thick ** 2 + load * aside * 6 / thick / 75 ** 2) / 355
 
 
-def plate(thick=6, g=6.): return BATTERY * G * g / 4 * 41 / (75 * thick ** 2 / 6) / 355          # cradle plate between leg and block, bump of SAF-08 times 1.5
+def plate(thick=6, g=6., lever=57): return BATTERY * G * g / 4 * lever / (75 * thick ** 2 / 6) / 355          # cradle plate, bump of SAF-08 times 1.5; lever 57 in front, 75 behind by the last reader
 
 
 def feet(g=.8, factor=1.5): return (BATTERY * G * g * factor / 1000) / (3 * 20 / (.2 * 8) * .1)      # share of friction under three of four M8 at 20 Nm, nut factor 0.2, friction 0.1: all ASSUMED
@@ -71,4 +71,4 @@ def hertz():
 if __name__ == "__main__":
     for n, v in (("0.8 g times 1.5", forward(.8, 1.5)), ("20 g", forward(20)), ("20 g, no leg missing", forward(20, 1, 0)), ("Hz", hertz())): print(n, {k: round(x, 2) for k, x in v.items()})
     print("bolted corner at 20 g, share of one M10", round(old_bolts(forward(20, 1, 0)["twist on one side beam, kN m"] * 1e6), 2)); print("friction under the feet at 0.8 g times 1.5, one bolt missing", round(feet(), 2)); print("jack 45 kN under the guard, half on the front tube, mm up", round(max(sag([(a, 5625.) for a in ARMS], x) for x in ARMS), 1))
-    print("rear strip 8 and 12 mm; half a jack on three", [round(strip(7500, t), 2) for t in (8, 12)], "whole jack on three", [round(strip(15000, t), 2) for t in (8, 12)], "on two", [round(strip(22500, t), 2) for t in (8, 12)], "on one", round(strip(45000, 12), 2)); print("cradle plate 6 mm", round(plate(), 2))
+    print("rear strip 8 and 12 mm; half a jack on three", [round(strip(7500, t), 2) for t in (8, 12)], "whole jack on three", [round(strip(15000, t), 2) for t in (8, 12)], "on two", [round(strip(22500, t), 2) for t in (8, 12)], "on one", round(strip(45000, 12), 2)); print("cradle plate, front 6 and rear 8 mm", round(plate(), 2), round(plate(8, 6., 75), 2))

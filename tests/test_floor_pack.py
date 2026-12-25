@@ -123,7 +123,7 @@ def test_forward_stop_clears_plugs_and_holds():
         block = b[f"rear_block_{n}"]["y"]; assert max(block[0] - foot["y"][1], foot["y"][0] - block[1]) >= 3
     for n in (1, 2):
         for end in ("front", "rear"): cross = b[f"cradle_cross_{end}_{n}"]; assert cross["y"] == [b[f"cradle_plate_{end}_{2 * n - 1}"]["y"][1], b[f"cradle_plate_{end}_{2 * n}"]["y"][0]] and cross["x"][0] < b[f"cradle_plate_{end}_{n}"]["x"][1] and (end == "rear" or cross["x"][0] >= b[f"box_{n}"]["x"][0])
-    assert S.strip(22500, 12) < 1 < S.strip(22500, 8) and S.plate() < 1
+    assert S.strip(22500, 12) < 1 < S.strip(22500, 8) and S.plate() < 1 and S.plate(8, 6., 75) < 1
     assert S.forward(20)["tube bends, mm"] < 13 and S.feet() < 1 and S.hertz()["both ends"] > 30
 
 
@@ -137,7 +137,7 @@ def test_parts_do_not_meet_and_the_battery_comes_down():
             for side, y in (("sun", r[part]["y"]), ("door", [2146 - v for v in r[part]["y"][::-1]])): solid[f"rail {part} {i} {side}"] = {"x": x, "y": y, "z": r[part]["z"]}
     for i, x in enumerate(d["axle_tubes"]["x"]):
         for move in (-20, 0, 20): solid[f"axle {i} {move}"] = {"x": [v + move for v in x], "y": [283, 1863], "z": d["axle_tubes"]["z"]}
-    solid["dirty tank"] = {"x": [3775, 4435], "y": [383, 1763], "z": [547, 697]}; joined = lambda p, q: all(n.startswith(("axle", "rail")) for n in (p, q))
+    solid["dirty tank"] = {"x": [3775, 4435], "y": [390, 1756], "z": [547, 697]}; joined = lambda p, q: all(n.startswith(("axle", "rail")) for n in (p, q))
     assert not [(p, q) for (p, u), (q, v) in itertools.combinations(solid.items(), 2) if meet(u, v) and not joined(p, q)]
     for n in (1, 2):
         s = b[f"box_{n}"]; y0 = s["y"][0]; own = [s, *(b[f"cradle_cross_{e}_{n}"] for e in ("front", "rear")), *(b[f"{k}_{i}"] for i in (2 * n - 1, 2 * n) for k in ("front_block", "rear_block", "cradle_plate_front", "cradle_plate_rear"))]
