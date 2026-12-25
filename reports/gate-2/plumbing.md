@@ -299,7 +299,7 @@ SAF-22 asks one person to drain **all** water in 10 minutes. The service study c
 
 ### The smallest test that shows it
 
-**One cell of our own tank, not a whole tank, in a chest freezer. About $600 to $1,200 and four to five weeks, mostly waiting.** So far nothing is bought and ordered; it needs the owner's yes.
+**One cell of our own tank, not a whole tank, in a chest freezer. About $600 to $1,200 and four to five weeks, mostly waiting.** So far nothing is bought or ordered; it needs the owner's yes.
 
 | Way | Shows | Cost | Verdict |
 | --- | --- | --- | --- |

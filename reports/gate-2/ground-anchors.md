@@ -70,7 +70,7 @@ Times the wind force at a gust of 22 m/s before the house slides 50 mm, tips or 
 ## Testing an anchor at each stop
 
 1. Pull **along the strap,** not level, to **14 kN (3,150 lb)** with a 1.5 t lever hoist and a hanging scale in line. Wait a minute. The head may move 50 mm at most.
-2. Pulling through its own strap against the house works on paper, one place at a time, with the opposite strap tight: it presses the corner down with 10 kN and sideways with 10 kN.
+2. Pulling through its own strap against the house works on paper, one place at a time, with the opposite strap tight: it presses the corner down with 10 kN and sideways with 10 kN. **Withdrawn on 2026-12-25: pulling against the house is forbidden, use the stand.**
 3. The test proves 14 kN and no more: twice the hardest pull at 22 m/s with ten anchors holding (7 kN).
 
 Before the first use, also pull three of the chosen anchors to 21 kN in each soil class.

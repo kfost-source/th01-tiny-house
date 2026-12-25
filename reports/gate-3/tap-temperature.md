@@ -1,6 +1,6 @@
 # SAF-18: how hot can the water at the taps get, and what stops it
 
-2026-12-25. Desk study. One separate review, 7 findings, acted on in this text; the corrections still need a second review, and the script still holds the first version of the change. Hand sums from published limits; so far nothing is bought, tested and measured.
+2026-12-25. Desk study. One separate review, 7 findings, acted on in this text; the corrections still need a second review, and the script still holds the first version of the change. Hand sums from published limits; so far nothing is bought, tested or measured.
 
 **Result: today's design does not meet SAF-18.** At the shower 17 of 18 single events do not pass, at the basin 14 of 18. Two reasons stand out. **49 °C is the setting, but also the limit.** A mixer may drift 2 °C (SOURCED), so a 49 °C setting can give 51. **When the cold water stops, hot water does not.** The heater has its own pressure vessel. It still pushes out about 1.2 L, or 15 seconds of shower (CALCULATED).
 

@@ -1,6 +1,6 @@
 # House wiring plans, sheets E1 to E9
 
-2026-12-25, electrical. **CONCEPT, NOT FOR CONSTRUCTION. So far nothing is bought, built and tested, and nobody sleeps aboard with this battery (DEC-055).** Labels: S = SOURCED, A = ASSUMED, the rest CALCULATED or SIMULATED as said.
+2026-12-25, electrical. **CONCEPT, NOT FOR CONSTRUCTION. So far nothing is bought, built or tested, and nobody sleeps aboard with this battery (DEC-055).** Labels: S = SOURCED, A = ASSUMED, the rest CALCULATED or SIMULATED as said.
 
 **Result**
 

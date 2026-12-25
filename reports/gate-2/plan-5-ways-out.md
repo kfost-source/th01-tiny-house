@@ -57,7 +57,7 @@
 | Rear room to front door | 0.7 m, in reach in passing |
 | Bed to rear door | 0.6 m, in reach in passing |
 | Bed to front door | 1.0 m: **do not go back for it** |
-| Rear room to rear door | failed: **do not go for it** |
+| Rear room to rear door | this way does not go past it: **do not go for it** |
 
 That belongs on the emergency card. The red switch outside stays for these cases.
 

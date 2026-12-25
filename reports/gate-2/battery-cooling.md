@@ -1,6 +1,6 @@
 # Keeping the house batteries cool
 
-2026-12-25, for the shorter gooseneck, the owner's choice, with six packs. Desk study for [SAF-02](../../requirements/safety-and-legal.sdoc): no cell above 45 °C and no half switched off at 50 °C outdoors. **DRAFT. SIMULATED and CALCULATED from ASSUMED inputs. So far nothing is bought, built and measured, and nothing here says the battery is safe.**
+2026-12-25, for the shorter gooseneck, the owner's choice, with six packs. Desk study for [SAF-02](../../requirements/safety-and-legal.sdoc): no cell above 45 °C and no half switched off at 50 °C outdoors. **DRAFT. SIMULATED and CALCULATED from ASSUMED inputs. So far nothing is bought, built or measured, and nothing here says the battery is safe.**
 
 > **Correction, 2026-12-25: the packs give off more heat than this study counts, so its "holds below 40 °C" is withdrawn.** It takes 14 W: standby, coils and resistance. The review of the digital twin points out that at small currents most of a cell's loss is not resistance. With 1% of the energy lost in the packs each way (ASSUMED, no maker's figure) that adds about 26 W in the Phoenix week, 52 W at 2%.
 >

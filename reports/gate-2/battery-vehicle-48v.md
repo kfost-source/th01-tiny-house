@@ -29,7 +29,7 @@
 | Cells | 16 blocks of 150 Ah | "automotive-grade", not named | not named | small round 26650 |
 | Discharge in frost | **-10 °C** | -20 | **-10** | -20 |
 | Charging, lasting current each | 0 to 55 °C, 150 A | 0 to 55 °C, 30 A (table text unclear) | -20 to 55 °C with its own charger, else from 0; 105 A | 0 to 55 °C, 30 A |
-| Position | Upright | none found | Any but upside down, 25 mm of air around each | Any, terminals to side or top |
+| Position | Upright | no statement found | Any but upside down, 25 mm of air around each | Any, terminals to side or top |
 | US price each, sale to anybody | **$2,899, in stock** (with cart parts) | kit of the sister S51105 $2,885 | $2,690, at least 8 | $800 sale to 2,749 |
 
 Sources: Epoch [shop](https://www.epochbatteries.com/products/48v-150ah-lithium-golf-cart-battery-kit), [manual](https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_BB51150A-Kit-1_User_Manual_Letter.pdf), [data sheet](https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_BB51150A-Kit-1_Technical_Data_Sheet.pdf); RoyPow [brochure](https://www.roypow.com/uploads/ROYPOW-LiFePO4-Batteries-for-Golf-Carts-Brochure-Ver.-September-02-2026.pdf), [kit price](https://advantagebatteries.com/shop/cc-roypow-48v-105ah-lithium-battery-kit/); US Battery [data sheet](https://www.usbattery.com/us_48v_105_926/), [quick guide](https://www.usbattery.com/wp-content/uploads/2024/09/USBattery_Quickstart_924.pdf), [shop](https://www.solar-electric.com/us-battery-essential-li-us-48v-105.html); Expion360 [monitoring](https://expion360.com/pages/lithium-battery-monitoring), [adapter](https://expion360.com/products/e360-victron-communication-adapter-m12), rest on the [first table](battery-flat-packs.md).

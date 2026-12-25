@@ -98,7 +98,7 @@ If the air is already at 2,000 ppm, the tight door reaches 2,500 after 10 minute
 | Screens outside, 5% of the sun; impossible on the road | 22 to 23 | 24 to 25 | 26 to 27 |
 
 - **Rule: mats in, blind shut, garden cooled to 18 to 20 °C before leaving, at most 5 hours on a hot day,** in the morning. Then park, screens out, unit on.
-- **No outdoor air through the garden:** it gets hotter, 33 to 39 °C after 5 hours. A small fan inside only moves the air and helps the leaves; its cooling is off.
+- **No outdoor air through the garden:** it gets hotter, 33 to 39 °C after 5 hours. A small fan inside only moves the air and helps the leaves; it gives no cooling.
 - Holding 25 °C would take the climate unit and 2.1 to 2.4 kWh in 10 hours. Units stay off on the road.
 
 ## Water

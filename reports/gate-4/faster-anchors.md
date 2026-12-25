@@ -8,7 +8,7 @@
 
 **Answer: on firm dry ground about 2 hours for two people, plus 8 minutes for the electricity. One person alone cannot do it.** Six anchors, a battery driver turns them, each is tested with a stand. Where anchors and plates stay in the ground from an earlier visit: about 80 minutes for two. **On wet, soft or steeper ground nobody sleeps in this house:** that asks for ten anchors, and only six places can exist on it. **These are targets, not times.**
 
-> **Corrected on 2026-12-25.** The first version said 90 minutes alone and 45 for two, by pulling each anchor through its own strap against the house. **That way is withdrawn:** it is still to be shown to be safe for the legs, and on wet grass the house could slide. It also took ten places for granted.
+> **Corrected on 2026-12-25.** The first version said 90 minutes alone and 45 for two, by pulling each anchor through its own strap against the house. **That way is withdrawn:** its safety for the legs is unproven, and on wet grass the house could slide. It also took ten places for granted.
 
 ## How many anchors: the rule, provisional
 

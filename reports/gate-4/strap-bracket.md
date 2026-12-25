@@ -11,7 +11,7 @@
 - **Bought turnbuckle, short chain, and a spring across a loop of the chain. Loop straight means tight.**
 - **Weight for six: about 20 kg on the house, 23 in the truck. Price about $1,900,** plus about $660 for hoist, scale and meter.
 - **Unmet: letting go.** Six straps take one person 3 to 4 minutes, SAF-17 allows 2.
-- **Pulling the anchors against the house, as the anchor report plans it, is still to be shown to be safe for the legs.** We advise a stand over the anchor.
+- **Pulling the anchors against the house, as the anchor report plans it, is unproven as safe for the legs.** We advise a stand over the anchor.
 
 ![Cut across the house, and the bracket from outside](../../sim/strap-bracket/bracket.svg)
 
