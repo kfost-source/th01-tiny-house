@@ -263,7 +263,7 @@ No drawing of the whole house is released, so no step may be built. In these ste
 | F1 | Fire floor over the battery's place | A layer sketch exists. Still to be drawn: the loose edge strips, hangers, hold-downs, the watertight sheet with its edges, the swelling strip (no product chosen) |
 | E6 | Battery in, first power | The splash cover, and the flange joint: its size is still unknown. Whether the battery's own valve stands test air from outside is still to be asked |
 | F3 | Guard under the battery, water and heat sensors | The opening for a hand at the fuse, sensor holders. The guard as drawn now still has to be simulated |
-| C1 | Air ducts, exchanger, hood and fans | Gas fans, their contacts and grilles: places in floor plan 5, no drawing, no product. The fire study still has to read the dryer under the control cabinet |
+| C1 | Air ducts, exchanger, hood and fans | Trays, gas fans, their contacts and grilles: sketch in reports/gate-3/gas-leak-fix.md, still to be drawn, products still to be chosen. The garden's duct and flap still have to be drawn |
 | C2 | Set and connect the climate units | Brackets, drip trays and pipes: places in floor plan 5 only. Person, water pump and lamp stand close under the rooms' unit; still to be solved |
 | I2 | Kitchen and storage | The plates behind kitchen, hob, fridge, food drawers and power bay carry less than is asked; one long plate is proposed, without a value. Cupboards themselves only as a layout plan |
 | I3 | Bed, guards, rails and ladders | Ladders and points: a study's sketch, no maker found, no label. No window is shown as a way out while the frame is live |

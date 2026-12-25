@@ -89,7 +89,7 @@ Weight about 1.2 kg for a month's seed, about 14.7 kg of seed a year in A, 3 min
 
 This was the count before the shared drying. "Lamps by season", 50 or 44% by month and the small fan to the outdoors (`garden/no_dryer_vent.py`) are answered by the climate study: **one drying start, 53%, all year.**
 
-## Number changes for the shared list (still to be made)
+## Number changes for the shared list (entered on 2026-12-25, revision 17)
 
 | | From | To |
 | --- | --- | --- |

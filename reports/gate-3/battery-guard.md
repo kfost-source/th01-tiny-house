@@ -93,7 +93,7 @@ All worked in; these corrections are still to be read again. The three largest:
 
 ## Numbers that change
 
-For "Keep shared numbers and rules current"; `params/th01.yaml` is untouched.
+Entered in `params/th01.yaml`, revision 17, as provisional until the runs are in.
 
 | Number | Version 2 | Version 3 |
 | --- | --- | --- |

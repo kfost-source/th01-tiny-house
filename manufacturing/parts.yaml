@@ -46,7 +46,7 @@ powerbay: {name: "Inverters, controllers, fuses, breakers, switches"}
 solar: {name: "Roof solar panels and shutdown units", qty: 6}
 batteries: {name: "MG Energy Systems RS230, 48 V", qty: 2, note: "Working design, nothing bought. 11.8 kWh and 95 kg each. No public price. Not before its maker allows a towed house and this place in writing"}
 eyerinse: {name: "Eye and skin rinse, 15 minutes without power", qty: 1, note: "Still to be chosen. Read: Bradley S19-921, 26.5 L, 1.6 kg empty, 27 full, line S-17 of the parts list."}
-ducts: {name: "Ducts, exchanger, dryer, fans, damper, hood", note: "Six gas fans of 200 mm with airflow contacts, garden fan with gas-tight flap. No product chosen"}
+ducts: {name: "Ducts, exchanger, fans, damper, hood", note: "Two trays with gas fans of 140 mm, an airflow contact for each fan, garden fan with gas-tight flap, garden duct with flap. No product chosen"}
 climateunits: {name: "Climate units, 115 V, 9,000 Btu/h", qty: 2, note: "Both on the rear wall, bare, over the plant shelf and over the sink"}
 linings: {name: "Linings, floor covering, fire lining"}
 kitchen: {name: "Cupboards, worktop, latches, hob, refrigerator"}

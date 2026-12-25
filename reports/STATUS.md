@@ -2,6 +2,17 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Shared numbers, revision 17, and the house weighed again (2026-12-25, night)
+
+- **On paper the house is still over its limit: 5,729 kg in the middle, 59 over 5,670.** 9 of 10 draws lie between 5,454 and 6,010; really under with 36% odds, through the departure check with 16%. Empty, without water and belongings, about 5,552 (5,277 to 5,833). 18 kg lighter than before: dryer 24 out, garden duct and flap 3, trays 1 and battery guard 2 in. CALCULATED from mostly ASSUMED weights.
+- **Hitch 21.4%:** 1,212 kg at 5,670 kg, 1,225 at the middle weight, exactly the most the scale may show. Range 1,070 to 1,225, house level.
+- **Entered in `params/th01.yaml`:** no separate dryer (DEC-061), garden 4.11 m², food 343 / 205 / 32 g a day, climate machines 27 W on standby, relays 49 W, battery 530 kg, 0.030 m² of slots in its guard. **The guard's 22 runs are still to come,** so its numbers are provisional.
+- **Rules:** window ladders are forbidden in wind above 10 m/s except as a way out from fire, smoke, gas, strange smell or carbon monoxide (SAF-40); an air contact for each gas fan, no flame within 2 m of a climate unit, slow fan step forbidden until the gas test (SAF-25).
+- **Safety mismatch settled:** the wiring plans' flash table allowed a battery restart after heat or gas once the cause was gone. It now forbids it, as the owner's page 18 does. The wires alone still allow it; a lock is still to be designed (electrical).
+- **Fails today:** SYS-001, SYS-003 (61 h aged without heating, 72 asked), SYS-010 (31 to 33 dBA on damp nights, 30 allowed), SAF-25 (58% of the burnable limit in the stream, 25 allowed; the garden's gas fans give 106 L/s, 110 asked), SYS-004 in Minneapolis (92.5%, 95 asked).
+- **Open:** energy, moisture and towing studies still run on older numbers; `interfaces/loads.yaml`, parts list and cost still carry the dryer; watts of the garden fan at 60 L/s; duct and flap still to be drawn; rear dirty tank 63 L.
+- **Next free numbers:** DEC-062, HZ-76, SAF-51, P-72, FM-P30, FM-C33.
+
 ## Food in floor plan 5, with the shared drying (2026-12-25)
 
 - **Result, CALCULATED from ASSUMED yields:** g a day on a hookup / at most 4 kWh a day extra / without extra power: **343 / 205 / 32**, if the hookup also gives the drying's extra power; **316 / 198 / 32** if it comes out of the same limit. Garden lamps full, drying from 53% all year. A separate dryer would give 357 / 205 / 34, none and lamps at 60% 277 / 196 / 32. So 66 of the 80 g come back. The older plan gave 412 / 208 / 31.
@@ -10,7 +21,8 @@
 - **More shoots:** 0.4 m² bring +29 g a day on a hookup, for 14.7 kg of bought pea seed a year (1.2 kg a month aboard): 40 g of dry seed a day, more than the gain. Advice: stay at 0.5 m².
 - **Open:** water a real climate unit catches per kWh (if 1.3 L, 299 g inside the limit or 730 kWh a year more), yields, noise, SAF-25.
 - **Read by a separate reader:** findings worked in and run again, pages read a second time and mended; the sum inside the limit waits for an independent check.
-- **Files:** `reports/gate-2/plan-5-food.md` with the number changes, `reports/gate-1/food-choices.md`, `garden/plan5_food.py`, `garden/new_drying_climate.py`. Still to be copied into the shared numbers. **Next:** weigh the water at a real unit.
+- **Files:** `reports/gate-2/plan-5-food.md` with the number changes, `reports/gate-1/food-choices.md`, `garden/plan5_food.py`, `garden/new_drying_climate.py`. Its number changes are in revision 17. **Next:** weigh the water at a real unit.
+
 ## Owner's handbook after the evening design (2026-12-25)
 
 - **Done:** towing range, READY lamp, both doors' steps, START and BOX (new page 18), jack spot, garden drying, bed windows in wind. The rule that a fire engineer judges the battery's gas before anybody sleeps aboard stands on every page that speaks of sleeping there. 39 pages.
@@ -108,7 +120,10 @@
 - **Draft in `README.md`,** for a stranger. No release made, no tag, no license changed. Checked by one separate reader: 12 findings, acted on; the corrected page still needs a second reading.
 - **Found on the way:** `reports/gate-4/before-people.md` still counts the diesel heater, which is out; the clean rebuild on record is an older, shorter list of 25 steps; the repository has a first name on several pages.
 - **Next:** repeat the figures when the chosen house is drawn; the owner's yes before any release. Still to be copied to the owner's computer.
-## Last weight run with frame version 1.1, and new rules (2026-12-25)
+
+## Weight run before this one, with frame version 1.1, and new rules (2026-12-25)
+
+**Its weights are overtaken by revision 17, at the top.**
 
 - **On paper the house is over its limit: 5,747 kg in the middle, 77 over 5,670.** 9 of 10 draws lie between 5,471 and 6,028; really under with 32% odds, through the departure check with 14%. Empty, without water and belongings, about 5,570 (5,294 to 5,851). CALCULATED from mostly ASSUMED weights. No savings hunt, by the owner's word; the scale decides and things come out in the order of `reports/gate-1/gooseneck-weight.md`.
 - **Checked:** one separate reader, 11 findings worked in, second reading still due; own draws gave 5,749.
@@ -117,7 +132,6 @@
 - **`params/th01.yaml` revision 16.**
 - **New rules:** SAF-50 (READY stays dark in strong wind, with straps or steps on, with a dead fire board, a warm cell or any alarm), SAF-40 (steps at both doors before anyone sleeps, 2.8 m free behind the house, one person at a time on a hanging flight, a flight gives way when the house sinks, nobody goes back for the main switch), SAF-38 and SAF-05 (hitch range, nothing packed at the front wall or on the bed deck), SAF-30 (5 mph in every bend above 10 m/s). New hazard HZ-75. None of them is met.
 - **Open:** the program still has to learn SAF-50 (controls); how a locked flight gives way (layout); a place in the truck bed for the front steps, 41 kg, and table and stools, truck or aisle (loading plan); garden areas after the food rerun; rear dirty tank 63 L.
-- **Next free numbers:** DEC-061, HZ-76, SAF-51, P-72, FM-P30, FM-C33.
 
 ## Floor plan 5, newest frame and battery in the shared numbers, house weighed again, older (2026-12-25)
 

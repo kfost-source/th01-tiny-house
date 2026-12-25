@@ -48,7 +48,6 @@ Linings, kitchen, bath and furniture. Leave the gaps that the shell needs to sta
 4. Fit two latches to every door and drawer.
 5. Set the hob with its fire lining. The kitchen worktop is one piece, and a non-combustible wall stands beside the refrigerator.
 6. The fire blanket hangs on a glued bracket on the power bay's front. **No screw goes into the bay.** Table and stools are strapped for the road, and stay unused until the gas test of step C2 has passed.
-7. Fit the dryer at the bottom of the entrance cupboard, behind a louvred door, on its two ducts. The fire study still has to read this place.
 
 >! **STILL TO BE DRAWN:** The plates behind kitchen, hob, fridge, food drawers and power bay carry less than is asked; one long plate is proposed, without a value. Cupboards themselves only as a layout plan.
 

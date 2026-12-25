@@ -122,7 +122,7 @@ The gas gathers in the pan and pours out 128 lower, so it mixes with less air. T
 
 **This trades food and humidity for fire safety and weight. It is easy to undo, but the owner should hear it.**
 
-## Number changes for the shared list (still to be made)
+## Number changes for the shared list (entered on 2026-12-25, revision 17)
 
 | | From | To |
 | --- | --- | --- |
