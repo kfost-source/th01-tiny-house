@@ -81,13 +81,16 @@ The first row is from the reviewed shell study, the second is CALCULATED there t
 ## Before any anchor goes in, every time
 
 - **Buried gas, power and water lines are marked, and the land owner agrees.** The US number 811 asks for a call 2 to 3 business days ahead. The rods go 1.2 to 1.5 m deep. Not marked: no anchor, and so no night there. This was missing from the set-up lists.
-- **The electricity,** because with one fault the frame can carry a voltage (HZ-59). First judgement of the electrical thread, not calculated, not reviewed. Never in a thunderstorm. About 8 minutes for the first four steps (ASSUMED).
-  1. Test the post before anything is plugged in.
-  2. **Everything off:** breaker at the post off, plug out, house power off, roof solar off, ground panels unplugged. Wait one minute. Whether battery and inverters must be cut off as well is open: electrical thread.
-  3. **Measure before the first line or strap:** direct and alternating voltage between the frame and a metal stake in the soil about 1 m away. **Over 12 V: touch nothing, fit nothing, call an electrician.**
-  4. Straps on, then the sources come back one at a time: battery and roof solar, then the post, then ground panels. **Measure again after each one, before anybody touches the house from the ground.** Over 12 V: the same rule, that source off. **A low reading is no proof that all is well.**
-  5. Without the working 30 mA sensor: no anchors, and so nobody sleeps there. Steps 2 and 3 again before the straps come off.
-  - **Not solved:** the switch for house power is at the door, so whoever switches it on stands on the ground and touches the house before it can be measured. Asked of the electrical thread.
+- **The electricity,** because with one fault the frame can carry a voltage (HZ-59). Judgement of the electrical thread, going to its reviewer, not calculated. Never in a thunderstorm. About 8 minutes in all (ASSUMED); the extra walk inside is not counted.
+  1. **Everything off:** post unplugged, roof solar off, ground panels unplugged, batteries and inverters off by the red switch outside, the truck's 12 V plug out. Lock or tag on the switch. Wait one minute. **Solar wires in daylight and battery terminals stay live, so the test line never runs near them.**
+  2. **Measure before the first line or strap:** direct and alternating voltage between the frame and a metal stake at least 2 m from wheels, legs and anchors. **Over 12 V: touch nothing, fit nothing, call an electrician.**
+  3. Test the anchors, straps on, entry steps up. **Air the house for 10 minutes with the door open, without power,** then read the carbon monoxide meter at the door: below 9 ppm before anybody steps in. That an open door is enough is not shown; the meter decides.
+  4. **Switch on and measure from inside.** The stake's insulated wire leads to a fixed meter in the house, with a test button that proves meter and wire. Post off at its breaker, tested with the post tester, then plugged in. One person goes inside, then somebody turns the post's breaker on. **From here nobody outside touches house or truck.** Inside: post, solar and battery one after the other, both voltages read each time.
+  5. **Alone** (not after an anchor test, which takes two): post breaker on first, the house's main switch still off, step in, switch on inside. Only if the post tester showed good, because the plug's earth wire is already on the frame.
+  6. **High reading:** over 12 V (our limit from step 2, electrical has to confirm it): off inside, post breaker off, wait a minute, read again. Low again: step out, no power until an electrician has found the fault. **Still over 12 V: stay inside, nobody touches the house, call the electrician.** If there is fire or smoke, leave at once: jump clear with both feet, never touching house and ground together. **A low reading is no proof that all is well.**
+  7. **The first time ever is a test with the electrician** (step R6 of the build plan), not an evening on the road.
+  8. Without the working 30 mA sensor: no anchors, and so nobody sleeps there. Steps 1 and 2 again before the straps come off.
+  - **So the main switch must be within reach from inside;** the red switch stays outside. Meter, stake and wire are not in the design yet. A rubber mat is only an extra.
 - **Before entry steps, hose and cables are in place,** because the test line runs under the house.
 - Nobody inside, straps clear of every way out (SAF-40), no engine running at the house (SAF-23).
 

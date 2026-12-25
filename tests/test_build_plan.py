@@ -71,7 +71,7 @@ def test_cost_split_adds_up():
 
 def test_savings_page():
     D = savings.D; top = D["top"]; whole = {l["name"] for l in plan.C["lines"]}
-    assert len(top) == 20 and len(D["ways"]) == 10 and all(x.get("line", x.get("of", "")) in whole | {""} for x in top)
+    assert len(top) == 20 and len(D["ways"]) == 9 and all(x.get("line", x.get("of", "")) in whole | {""} for x in top)
     assert all("](http" in x["found"] or "bom/parts.csv" in x["found"] for x in top if x["kind"] != "guess")
     assert all(w["weight"] and w["safety"] and savings.saving(w) > 0 for w in D["ways"])
     split = sum(x["likely"] for x in top if x.get("of") == "Door, outside screens, gutters"); assert split == savings.LINES["Door, outside screens, gutters"]

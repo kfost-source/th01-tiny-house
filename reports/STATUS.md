@@ -373,10 +373,17 @@
 - **Files:** `reports/gate-4/service-access.md`, `sim/service/access.yaml`, `access.py`, `access.md`, `tests/test_service_access.py`. Separate reviewer twice, 10 and 8 findings, acted on; the last corrections were tested, not reviewed again.
 - **Next:** list of places to layout, water and climate; a mock-up.
 
+## Order to buy in, and the plan after the battery decision (2026-12-25)
+
+- **Buy nothing big today.** First samples and their tests, then signed drawings, then ten things the frame and body are built around (about $98,000 before shipping and tax). Wall batteries, body panels in number, axles, dosing machine, garden climate unit, escape windows, anchors and made tanks never before their test: `manufacturing/buying-order.md`.
+- **Out of steps, prices and parts list:** diesel heater, kitchen window; six battery packs replaced by two lithium wall units, product open. 72 steps, about 19 months, bills about $439,000 (330,000 to 578,000), was $443,000. **Open: what heats when both climate units stop in frost.**
+- **Ground anchors and electricity:** everything off, measure, then switch on and measure from inside. The first time is a test with the electrician (R6), and after anchors the house is aired through the open door without power. Electrical's judgement, not reviewed. Needs a main switch in reach from inside and a fixed meter.
+- **Refrigerator:** Dometic NRX 80E, niche 590 mm deep.
+
 ## Parts that may disappear, and a lead battery (2026-12-25)
 
-- **22 named products are gone, going, without a US seller or only for builders; for 8 no second one was found.** Those that would change the design most: the EG4 battery pack, the small controllers (Edge101), the light Sunman roof panels, the Truma frost valve, the Dexter anti-lock brakes. Look again before every order.
-- **Sealed lead battery:** products exist for most of it. No fitting voltage guard and no direct-current warmer found; 5 A a string is below what two makers advise; about $6,100 before box, meters and warmers, against $3,100 planned.
+- **22 named products are gone, going, without a US seller or only for builders; for 8 no second one was found.** Those that would change the design most: the small controllers (Edge101), the light Sunman roof panels, the Truma frost valve, the Dexter anti-lock brakes. Look again before every order.
+- **Sealed lead battery, a record only since the owner chose lithium:** products exist for most of it. No fitting voltage guard and no direct-current warmer found; 5 A a string is below what two makers advise; about $6,100 before box, meters and warmers, against $3,100 planned.
 - **Drinking water pump:** still none that meets every point. It now stands where refrigerant can collect, so no brushes and no sparking switch, or a tight vented box.
 - **Files:** `bom/at-risk.md`, `bom/lead-battery.md`, `bom/candidates.md`, `bom/whole-house.md`. Separate reviewer, 10 findings, worked in, not reviewed again. Pages read on 2026-12-25, nobody asked.
 - **Next:** each owner takes the second choice into the drawing; questions to makers wait for the owner's yes.

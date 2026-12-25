@@ -109,7 +109,6 @@ rest:
   W3: ["Ruler, the checking program", "Every place where two waters meet", plumber, "Take apart and draw again. No filling"]
   W7: ["Sterile bottles of the laboratory, chlorine strips", "As the laboratory asks", water_lab, "Nobody drinks or showers. Clean again, 14 idle days again. No acid aboard"]
   E1: ["Wire schedule, insulation tester, camera", "Every cable", electrician, "Replace the cable. The wall stays open"]
-  C3: ["Calibrated carbon monoxide logger, test gas, stopwatch", "8 hours; alarm 10 times", burner, "Heater locked out and fuel off. Nobody sleeps there"]
   C4: ["Air flow hood, carbon dioxide logger", "Each fan stopped in turn; one watched night", second, "Nobody sleeps with the windows shut"]
   I1: ["Signed list, photographs", "Every earlier point", inspector, "The lining waits"]
   I3: ["Stopwatch, pull scale, weights", "Three trials at full height, in the dark, both adults, with a rescue line", second, "That bed is not slept in"]

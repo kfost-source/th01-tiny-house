@@ -2,7 +2,7 @@
 
 > **DO NOT BUILD FROM THIS.** Made by `python manufacturing/inspection.py`. The house exists only on paper. Nothing here has been measured, and a pass would not mean safe, certified or road legal.
 
-**105 checks for 61 points where work must stop** (hold) or an outside inspector should look (witness), in the 73 steps of the [build plan](README.md). The five groups that can hurt people first come first. The 12 lighter record points are in [results.md](results.md).
+**104 checks for 60 points where work must stop** (hold) or an outside inspector should look (witness), in the 72 steps of the [build plan](README.md). The five groups that can hurt people first come first. The 12 lighter record points are in [results.md](results.md).
 
 ## Rules for every point
 
@@ -166,7 +166,6 @@ Steps with rows above need those rows **and** the limit here.
 | C1 | Distances, slopes and sleeves, before the linings | 3 m or more. No low point without a drain. No bubble at any sleeve | SAF-14, SAF-23, SAF-25 | see above | see above | Technician with EPA 608 certificate; A second person who did not do the work | see above |
 | C2 | Leak test, vacuum report, trough slots | As the unit's maker asks. Gas valves shut and tagged. All 60 slots of each trough counted and free, front edge level | SAF-25 is NOT met, DEC-029, DEC-035 | see above | see above | Technician with EPA 608 certificate | see above |
 | C5 | Openings, alarm, joints with gas in | Two openings of 1,000 cm² each, free. Alarm 10 of 10 times, doorway fan stays off. No leak found | SAF-25, SAF-44 | see above | see above | Technician with EPA 608 certificate | see above |
-| C3 | Carbon monoxide and stop loop | 9 ppm or less at the pillow over 8 h. Burner off within 60 s of 35 ppm. It never restarts by itself | SAF-23, DEC-017 | Calibrated carbon monoxide logger, test gas, stopwatch | 8 hours; alarm 10 times | Technician trained on the diesel heater | Heater locked out and fuel off. Nobody sleeps there |
 | C4 | Fresh air at the bed | 10 L/s or more of room air at the bed (20 with a bed door), 1,500 ppm or less over 8 h; with one fan stopped 7.5 L/s of outdoor air into the house and 1,800 ppm or less | SAF-14 | Air flow hood, carbon dioxide logger | Each fan stopped in turn; one watched night | A second person who did not do the work | Nobody sleeps with the windows shut |
 | I1 | Signed open-wall visit | Every earlier witness point has a name and a date | P2 | Signed list, photographs | Every earlier point | State or label inspector | The lining waits |
 | I3 | Getting out in the dark | Each person on the ground within 60 s from the bed. Guard holds 0.9 kN. The present study says the second person needs 68 to 71 s | SYS-011, SAF-36, fire-and-escape.md | Stopwatch, pull scale, weights | Three trials at full height, in the dark, both adults, with a rescue line | A second person who did not do the work | That bed is not slept in |

@@ -17,7 +17,7 @@ Every line needs a written answer first.
 | A fast refrigerant leak passes the limit | SAF-25, DEC-029 | climate | P6 |
 | Glue, insert and slip strengths are ASSUMED | DEC-027, DEC-031 | test pieces in step P4 | P6 |
 | Ground anchors, straps, legs, jacks and neck prop are not designed | DEC-031, SAF-16, SAF-17 | structures | P6 |
-| The battery box moves to a place that opens only to the outside; place, weight and barrier are open | reports/STATUS.md | electrical | P6 |
+| The two lithium wall units have no place that is shown to let everybody out, and no maker read allows them in a towed house | reports/STATUS.md | electrical | P6 |
 | Stock tanks do not fit, and tanks made to size are not drawn | bom/README.md | water | P5 |
 | The dosing machine has no road mounts and has never been built | ICD-01 | dosing | D2 |
 | The controllers' program is not written | ICD-07 | controls | K1 |

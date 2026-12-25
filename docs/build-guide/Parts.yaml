@@ -111,7 +111,7 @@ cables:
     Name: "Cables, ducts and labels"
     Description: "Sizes: electronics/power/, still for the old layout"
 batterybox:
-    Name: "Battery box, barrier, vent, warmer, sensors"
+    Name: "Frame, shield, warmer and sensors for the battery units"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 powerbay:
     Name: "Inverters, controllers, fuses, breakers, switches"
@@ -120,8 +120,8 @@ solar:
     Name: "Roof solar panels and shutdown units"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 batteries:
-    Name: "Battery packs, 48 V 100 Ah"
-    Description: "No type chosen yet. See bom/parts.csv in the repository."
+    Name: "Lithium wall units, about 13.5 kWh each"
+    Description: "Product open. Not before its maker allows a towed house in writing"
 groundpanels:
     Name: "Ground solar panels with leads"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
@@ -131,9 +131,6 @@ ducts:
 climateunits:
     Name: "Climate units, 115 V, 9,000 Btu/h"
     Description: "One for the rooms, one for the garden"
-dieselheater:
-    Name: "Diesel heater with steel housing, exhaust and tank"
-    Description: "No type chosen yet. See bom/parts.csv in the repository."
 linings:
     Name: "Linings, floor covering, fire lining"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
@@ -201,7 +198,7 @@ wheels:
     Name: "Wheels and tyres, one spare"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 tray:
-    Name: "Battery tray"
+    Name: "Frame of the battery units"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 rearjacks:
     Name: "Rear jacks"

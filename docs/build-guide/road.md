@@ -59,22 +59,22 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 **Hold point:** Axles square to the hitch, bolts, wheel nuts. **Limit:** Left and right distance from hitch to axle within 3 mm (ASSUMED). Torque marked by a second person. Anti-lock ring and sensor on every wheel. Every wheel holds the engineer's torque for 15 minutes after the breakaway pull. (Source: DEC-018, SAF-04)
 
-## R3. Hang the battery tray and box {pagestep}
+## R3. Fix the frame of the battery units {pagestep}
 
 **Time:** 18 person-hours (10 to 32), a guess. **People:** 2. **Skill:** experienced hobby builder.
 
 **First finish:** R2, E2.
 
->!! Box of over 300 kg under the house.
+>!! Frame and units of over 300 kg.
 
-* [Battery tray]{Qty: 1}
+* [Frame of the battery units]{Qty: 1}
 * [Four bottle jacks, 5 t each, and a trolley jack]{Qty: 1, Cat: tool}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 
-1. Only now: with the tray in place the hanger bolts cannot be reached any more, 21 mm are left.
-2. Lift the empty box with the trolley jack. The packs follow in step E6.
+1. Only now: a frame near the axles may hide the hanger bolts.
+2. Lift the empty frame with the trolley jack. The units follow in step E6.
 
->i The 21 mm come from an older frame. The box is now planned behind the wheels and is still being drawn. Measure on the real frame first.
+>i **The place is open:** on the house, on a frame that is set down at the site, or on a fixed stand. This step falls away if the units do not ride on the house.
 
 **Hold point:** Hanger bolts before the tray hides them. **Limit:** Every paint mark photographed. Tray bolts at torque. (Source: chassis.md, what others must know, point 5)
 
@@ -143,12 +143,12 @@ Now the house is weighed, the axles get their place, and every protection is tri
 * [Pull tester for inserts and glue]{Qty: 1, Cat: tool}
 
 1. **Days before: have the buried lines marked, and get the land owner's yes.** Without marks nothing goes into the ground.
-2. Before entry steps, hose and cables: post off, plug out, house power and roof solar off, ground panels unplugged, wait a minute. Never in a thunderstorm. **Then measure direct and alternating voltage between frame and a metal stake 1 m away. Over 12 V: fit nothing, touch nothing, call the electrician.**
+2. Before entry steps, hose and cables: post unplugged, roof solar off, ground panels unplugged, batteries and inverters off by the red switch, truck's 12 V plug out, lock or tag on the switch, wait a minute. The line never runs near solar wires or battery terminals: they stay live. Never in a thunderstorm. **Then measure direct and alternating voltage between frame and a metal stake at least 2 m from wheels, legs and anchors. Over 12 V: fit nothing, touch nothing, call the electrician.**
 3. Set the six anchors at the places and angles the engineer draws, each with its listed side plate.
 4. **Pull each one with the test stand, never against the house:** one line round a block, from the anchor on the other side to a hoist under a tripod. **The scale shows only the upward part. Stop at 11.3 kN for the rear anchors, 11.5 middle, 11.8 front sun side, 12.7 front door side, never at 14.**
 5. Shield or long lever at the hoist, blankets over the line on both sides. Stand beside the wall on the side of the tripod towards the far anchor, never behind the anchor or over the block. A second person keeps the other side clear, nobody is in or under the house. Look at each shaft: a bent one is not used again.
-6. Fit the straps. Bring the sources back one at a time and measure again after each, before anybody touches the house from the ground. The 30 mA sensor must work.
-7. Open every strap by hand once while it is tight, and time it. Before straps come off: everything off and measured again.
+6. Fit the straps and the entry steps. **Everything stays off in this step:** post, sun and battery each have their first trial with the electrician in E9 and E10. The first switching on with straps on is part of step R6.
+7. Open every strap by hand once while it is tight, and time it. Before straps come off: still everything off, and measured again.
 
 >i **Open:** kind, number, places and test load belong to the shell study. For nights: six on firm dry ground, provisional. Wet, soft or steeper ground asks for ten, and this house has no ten places: nobody sleeps in it there. Two of the six places fit today's frame; the others need a change of it. Opening six straps is counted at 3 to 4 minutes for one person, so the 2 minutes are not met on paper.
 
@@ -190,8 +190,9 @@ Now the house is weighed, the axles get their place, and every protection is tri
 * [Infrared camera]{Qty: 1, Cat: tool}
 
 1. Work through the test plan and the test procedures, one fault at a time, with the way out open.
-2. Walk through every card and routine of the handbook and change what cannot be done.
-3. Run three winter nights and three hot days with people who can leave at once. The seasons decide when: 60 days of waiting are a guess, half a year is possible.
+2. **First switching on with ground anchors on, electrician present,** in the order of `reports/gate-4/faster-anchors.md`: post breaker off, post tested, plugged in; house aired with the door open, carbon monoxide below 9 ppm; one person inside; then the post breaker on, and nobody outside touches house or truck. Inside: post, solar, battery one after the other, both voltages read each time.
+3. Walk through every card and routine of the handbook and change what cannot be done.
+4. Run three winter nights and three hot days with people who can leave at once. The seasons decide when: 60 days of waiting are a guess, half a year is possible.
 
 **Hold point:** Test list. **Limit:** Every rule of `interfaces/safety-coverage.md` has a passed test on real parts. Today 29 of 51 have not even a written one. (Source: interfaces/test-plan.md, SAF-41)
 
@@ -243,7 +244,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 [Mag drill or drill guide with clamps (aluminium is not magnetic: clamp it)]: Tools.yaml#magdrill
 [Torque wrenches, 5 to 300 N·m, with a calibration paper]: Tools.yaml#torque
 [Axle hanger drill template]: Tools.yaml#J8
-[Battery tray]: Parts.yaml#tray
+[Frame of the battery units]: Parts.yaml#tray
 [Rear jacks]: Parts.yaml#rearjacks
 [Screw prop under the neck]: Parts.yaml#neckprop
 [Safety chains and breakaway switch]: Parts.yaml#chains

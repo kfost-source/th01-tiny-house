@@ -6,14 +6,14 @@ Made by `python manufacturing/plan.py` from `plan.yaml` and `cost.yaml`. Do not 
 
 | | Likely (low to high) |
 | --- | --- |
-| Builders' own hours | 2,417 (1,337 to 4,258) |
+| Builders' own hours | 2,403 (1,329 to 4,233) |
 | Of these, hours of a third and fourth person, likely | 142 on about 15 days |
-| Paid professionals' hours | 669 (351 to 1,254) |
-| Calendar, two builders, five days a week, months | 19.4 (14.2 to 28.4) |
+| Paid professionals' hours | 657 (345 to 1,234) |
+| Calendar, two builders, five days a week, months | 19.1 (14.2 to 28.3) |
 
 | Module, builders' own hours | Likely (low to high) |
 | --- | --- |
-| house | 1,862 (1,033 to 3,262) |
+| house | 1,848 (1,025 to 3,237) |
 | garden | 204 (112 to 355) |
 | dosing | 101 (56 to 181) |
 | controls | 250 (136 to 460) |
@@ -24,19 +24,19 @@ Each amount is the average over the draws near the middle total, so the columns 
 
 | | Two owners do all work that needs no licence | Everybody is paid |
 | --- | --- | --- |
-| parts and materials | $181,900 | $182,200 |
-| chassis | $31,500 | $31,500 |
+| parts and materials | $180,700 | $180,900 |
+| chassis | $31,500 | $31,600 |
 | tools and jigs | $14,300 | $14,300 |
-| tests, inspections and engineers' reviews | $36,300 | $36,300 |
-| licensed trades | $66,000 | $65,900 |
-| hall rent | $49,000 | $49,000 |
-| shipping and tax | $25,700 | $25,800 |
-| reserve for forgotten things | $38,400 | $38,800 |
-| building work without a licence | $0 | $161,500 |
-| **total, middle and range** | $443,000 ($335,100 to $578,800) | $605,500 ($439,800 to $818,200) |
-| two owners with a hall of their own | $394,500 ($296,900 to $517,500) |  |
+| tests, inspections and engineers' reviews | $36,100 | $36,200 |
+| licensed trades | $64,000 | $64,300 |
+| hall rent | $48,400 | $48,600 |
+| shipping and tax | $25,600 | $25,700 |
+| reserve for forgotten things | $38,500 | $38,500 |
+| building work without a licence | $0 | $160,300 |
+| **total, middle and range** | $439,100 ($330,200 to $578,100) | $600,500 ($435,200 to $815,400) |
+| two owners with a hall of their own | $390,900 ($291,900 to $516,500) |  |
 
-Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): Things forgotten so far $44,200; Paid: electrician $34,000; Paid: trailer engineer $29,300; Hall rent $29,200; Shipping and tax $23,300.
+Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): Things forgotten so far $44,500; Paid: electrician $33,800; Paid: trailer engineer $29,500; Hall rent $29,200; Shipping and tax $23,600.
 
 ## Cost, US dollars
 
@@ -44,12 +44,12 @@ Middle value, and the range that holds 8 of 10 draws.
 
 | | |
 | --- | --- |
-| parts | $234,700 ($193,400 to $282,300) |
-| shipping, tax, forgotten things | $64,200 ($37,600 to $101,000) |
-| paid professionals | $94,900 ($61,700 to $139,500) |
-| workshop rent | $48,400 ($35,600 to $64,800) |
-| **All bills** | $443,000 ($335,100 to $578,800) |
-| builders' own hours, if they were paid | $160,100 ($96,500 to $251,500) |
+| parts | $233,500 ($190,300 to $283,600) |
+| shipping, tax, forgotten things | $63,700 ($37,300 to $101,100) |
+| paid professionals | $92,900 ($60,300 to $137,100) |
+| workshop rent | $48,000 ($35,200 to $64,400) |
+| **All bills** | $439,100 ($330,200 to $578,100) |
+| builders' own hours, if they were paid | $159,000 ($95,900 to $249,500) |
 
 | One module alone, parts with shipping and forgotten things | |
 | --- | --- |
@@ -63,9 +63,10 @@ Likely (low to high), before shipping and tax.
 
 | Line | Module | Dollars | Label | Basis |
 | --- | --- | --- | --- | --- |
-| Parts already priced in the parts list, without lamps and controls | house | $22,600 ($20,300 to $29,400) | SOURCED | bom/parts.csv, without the stock tanks, which do not fit |
+| Parts already priced in the parts list, without lamps and controls | house | $10,100 ($9,100 to $13,100) | SOURCED | bom/parts.csv, without the stock tanks, which do not fit |
 | Lamps already priced | garden | $1,600 ($1,500 to $2,300) | SOURCED | bom/parts.csv |
 | Controllers, server, dish, already priced | controls | $1,400 ($1,200 to $1,800) | SOURCED | bom/parts.csv |
+| Two lithium wall units, about 27 kWh | house | $9,500 ($7,700 to $23,500) | ASSUMED | product open. Low: two EG4 outdoor units at $3,835, https://signaturesolar.com/eg4-allweather-wallmount-battery-48v-314ah-16kwh/. Middle: two Discover units with gateways, $9,247 in bom/whole-house.md. High: Powerwall 3 and its expansion unit, installed, $20,100 to 23,500, https://teslarefer.com/blog/tesla-powerwall-3-cost |
 | 14 solar panels | house | $6,200 ($4,500 to $9,500) | ASSUMED | 9,366 Australian dollars in bom/parts.csv at 0.66, the exchange rate from memory; no US seller found |
 | Parts in the list without a price | house | $5,800 ($3,500 to $9,000) | ASSUMED | fuses, contactors, frost valves, spring valves, water lamps, refrigerator, hob, ladders |
 | Frame metal, plates and bolts | house | $18,000 ($11,000 to $33,000) | ASSUMED | about 1,040 kg without axles, before the neck joint is redesigned. One 25 ft length of 10 in channel costs $2,333 for 136 lb in a web shop, $17 a pound, https://www.onlinemetals.com/en/buy/aluminum/10-x-2-6-x-0-24-aluminum-channel-6061-t6-extruded-american-standard/pid/14708; trade price ASSUMED at about half |
@@ -74,11 +75,11 @@ Likely (low to high), before shipping and tax.
 | Coupler, chains, legs, jacks, neck prop | house | $2,500 ($1,300 to $4,600) | ASSUMED | judgment; hand-cranked legs of 52 kN, jacks of 20 kN, levelling ramps |
 | Flat body panels, bought cut to size | house | $31,600 ($21,600 to $49,900) | ASSUMED | area from plan.py times the panel price |
 | Angles, patches, glue, inserts, wheel covers, curb | house | $5,500 ($3,000 to $10,000) | ASSUMED | judgment; the step in the body is in it |
-| Windows and skylight | house | $20,600 ($14,000 to $32,700) | ASSUMED | glass area times the glass price |
+| Windows and skylight | house | $19,400 ($13,200 to $30,800) | ASSUMED | glass area times the glass price |
 | Door, outside screens, gutters | house | $5,500 ($3,000 to $11,000) | ASSUMED | judgment |
 | Tanks made to size, pipes, fittings, sensors | house | $4,500 ($2,500 to $8,000) | ASSUMED | judgment; stock tanks are $305 to 508 each in bom/parts.csv and do not fit |
 | Cables, breakers, switches, ducts | house | $7,000 ($4,000 to $12,000) | ASSUMED | judgment, 63 kg of wiring |
-| Battery box, power bay, fire barriers | house | $3,500 ($1,800 to $7,000) | ASSUMED | judgment; fire parts may grow |
+| Battery frame and shield, power bay | house | $3,500 ($1,800 to $7,000) | ASSUMED | judgment; fire parts may grow |
 | Air ducts, fans, dampers, line sets | house | $2,000 ($1,000 to $4,000) | ASSUMED | judgment |
 | Kitchen, bath, furniture, linings, bed | house | $15,000 ($8,000 to $30,000) | ASSUMED | judgment; light boards cost more than plywood |
 | Extinguishers, more alarms, anchors, straps, panel store | house | $2,500 ($1,200 to $5,000) | ASSUMED | judgment; anchors are not designed |
@@ -98,7 +99,7 @@ Likely (low to high), before shipping and tax.
 | plumber | $110 ($80 to $200) | SOURCED | $45 to 200, master $80 to 200, https://angi.com/articles/plumber-cost.htm; middle ASSUMED |
 | welder | $95 ($60 to $125) | SOURCED | $60 to 125, https://www.angi.com/articles/welding-cost.htm; middle ASSUMED |
 | trailer engineer | $165 ($100 to $230) | SOURCED | structural engineer $100 to 230, https://homeadvisor.com/cost/architects-and-engineers/hire-an-engineer; a trailer engineer is ASSUMED the same |
-| other | $140 ($90 to $220) | ASSUMED | refrigeration, burner, inspector, laboratory |
+| other | $140 ($90 to $220) | ASSUMED | refrigeration, inspector, laboratory |
 | own | $60 ($35 to $90) | ASSUMED | what a small workshop might charge for the builder's own hours |
 
 ## Every inspection point
@@ -149,7 +150,6 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | C1 | hold | Distances, slopes and sleeves, before the linings | 3 m or more. No low point without a drain. No bubble at any sleeve | SAF-14, SAF-23, SAF-25 |
 | C2 | hold | Leak test, vacuum report, trough slots | As the unit's maker asks. Gas valves shut and tagged. All 60 slots of each trough counted and free, front edge level | SAF-25 is NOT met, DEC-029, DEC-035 |
 | C5 | hold | Openings, alarm, joints with gas in | Two openings of 1,000 cm² each, free. Alarm 10 of 10 times, doorway fan stays off. No leak found | SAF-25, SAF-44 |
-| C3 | hold | Carbon monoxide and stop loop | 9 ppm or less at the pillow over 8 h. Burner off within 60 s of 35 ppm. It never restarts by itself | SAF-23, DEC-017 |
 | C4 | hold | Fresh air at the bed | 10 L/s or more of room air at the bed (20 with a bed door), 1,500 ppm or less over 8 h; with one fan stopped 7.5 L/s of outdoor air into the house and 1,800 ppm or less | SAF-14 |
 | I1 | witness | Signed open-wall visit | Every earlier witness point has a name and a date | P2 |
 | I2 | record | Fixings, gaps and latches | Every item over 2 kg holds with one fixing open. 20 mm of gap | SAF-08, DEC-027 |
@@ -217,7 +217,7 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | W6 | Shower, basin, toilet and sink | W5, I1 | 1 | 2 | 36 | 0 | no |
 | W7 | Clean, flush and send samples | W6, E6, K4, C4, D3 | 1 | 1 | 14 | 2 | Accredited water laboratory |
 | E1 | Run cables before the linings | S10 | 1 | 3 | 25 | 55 | Licensed electrician |
-| E2 | Build the battery box on the bench | P5 | 1 | 3 | 29 | 16 | Licensed electrician, Fire engineer |
+| E2 | Prepare the two battery units on the bench | P5 | 1 | 3 | 29 | 16 | Licensed electrician, Fire engineer |
 | E3 | Fit out the power bay | E1, S7 | 1 | 3 | 0 | 70 | Licensed electrician |
 | E8 | Temporary supply for tests | E3 | 1 | 3 | 0 | 8 | Licensed electrician |
 | E4 | Roof panels and roof shutdown | S6, E1, E3 | 2 | 3 | 10 | 26 | Licensed electrician |
@@ -229,8 +229,7 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | C1 | Air ducts, exchanger, hood and fans | S10 | 1 | 2 | 53 | 2 | Technician with EPA 608 certificate |
 | C2 | Set and connect the climate units | C1, E3 | 2 | 3 | 8 | 20 | Technician with EPA 608 certificate, Licensed electrician |
 | C5 | Let the refrigerant in | C2, K2, G5 | 2 | 3 | 3 | 4 | Technician with EPA 608 certificate |
-| C3 | Diesel backup heater | R3, E3 | 1 | 3 | 14 | 12 | Technician trained on the diesel heater |
-| C4 | Measure the air | C2, C3, E6, I3, K4, I4, R4, R10 | 1 | 2 | 18 | 0 | no |
+| C4 | Measure the air | C2, E6, I3, K4, I4, R4, R10 | 1 | 2 | 18 | 0 | no |
 | I1 | Close linings and lay the floor covering | W4, E1, C1, K2, K3 | 2 | 2 | 90 | 4 | State or label inspector |
 | I2 | Kitchen and storage | I1 | 2 | 2 | 110 | 0 | no |
 | I3 | Bed, guards, rails and ladders | I1 | 2 | 2 | 55 | 0 | no |
@@ -248,11 +247,11 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | K1 | Six controllers on a test board | P5 | 1 | 3 | 75 | 0 | no |
 | K2 | Hard-wired protection | E1, S10 | 1 | 3 | 29 | 16 | Licensed electrician |
 | K3 | Sensors and signal wires | S10 | 1 | 2 | 45 | 0 | no |
-| K4 | Join controls and house | K1, K2, K3, E6, W6, C5, C3, R4 | 2 | 3 | 75 | 0 | no |
+| K4 | Join controls and house | K1, K2, K3, E6, W6, C5, R4 | 2 | 3 | 75 | 0 | no |
 | K5 | Server, network and Starlink | K4 | 1 | 2 | 26 | 0 | no |
 | R1 | Weigh the house on its stands | I2, I3, I4, W6, G5, D2, E4, C2, K3 | 2 | 2 | 16 | 6 | Licensed engineer for trailers |
 | R2 | Drill the webs and hang the axles | R1 | 2 | 3 | 70 | 6 | Licensed engineer for trailers |
-| R3 | Hang the battery tray and box | R2, E2 | 2 | 2 | 18 | 0 | no |
+| R3 | Fix the frame of the battery units | R2, E2 | 2 | 2 | 18 | 0 | no |
 | R4 | Hitch, legs, jacks and chains | R2, R3 | 2 | 2 | 26 | 4 | Licensed engineer for trailers |
 | R9 | Move the house out of the hall and set it up again | R4, R5 | 2 | 2 | 16 | 3 | Licensed engineer for trailers |
 | R10 | Set and pull-test the ground anchors | R9 | 2 | 2 | 16 | 4 | Licensed structural engineer |
