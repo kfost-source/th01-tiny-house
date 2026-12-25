@@ -121,7 +121,7 @@ A to D weigh about 3.4 kg; with F 10.4 kg. **Order: A and B now, C when the bed 
 ## Conflicts with the other designs
 
 - **A 1 kW shore heater inside the bed space** (planned for nights under -20 °C) starts fires where we want none, but keeps sleepers warm. Our advice: outside the bed door, warmth brought in as air. If that is too cold, nobody sleeps there on such nights. The coordinator has followed this; climate works it out.
-- **SAF-14 and the self-closing bed door:** SAF-14 forbids a tight bed door and must be changed before one is built. See `bed-door.md`.
+- **SAF-14 and the self-closing bed door:** SAF-14 has been changed since and allows this one tight door. See `bed-door.md`.
 - **SAF-40** asks for two ways that share nothing. For a bed fire all ways share the bed space.
 - **The sliding door** lies on the bed side. A fire there presses it to its guides, which makes it harder to move.
 - **The drinking tank** cannot both feed daily life and keep 105 L for a spray.

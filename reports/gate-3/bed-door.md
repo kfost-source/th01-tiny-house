@@ -8,7 +8,7 @@
 - **What helps more than electronics:** a door that really shuts, and a fast sensor in the rooms. With only a light-scatter sensor out there the simple door falls from 89 to 65%.
 - **A curtain or an open doorway is worse:** 81 and 55% in a fire elsewhere.
 - **"Out in time" is not "unhurt".** In a bed fire the flames touch a sleeper in most mixes: out in time and never touched is 35% with the simple door, 37 with the deciding one, 38 with none.
-- **Two conditions:** its holder has its own battery, so that an empty house battery does not shut sleepers in, and SAF-14 must be changed first. It forbids a tight bed door.
+- **Two conditions:** its holder has its own battery, so that an empty house battery does not shut sleepers in, and SAF-14 allows exactly this one tight door and no other: open in normal life, shut only by smoke or when its magnet lets go, 10 cm² of cracks at most (changed since; it forbade any tight door before).
 
 This is a hand sum with 2,000 random mixes, `sim/fire/bed_door.py`, inputs and sources in `sim/fire/bed_door.yaml` (D1 to D6). No fire program, no test. **Shares are shares of our guesses, not chances of survival, and nothing here says the bed is safe.** SAF-10 stays not met. For the shorter gooseneck with the bedding and windows of DEC-038. Choice: DEC-046.
 

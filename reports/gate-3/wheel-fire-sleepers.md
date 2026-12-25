@@ -35,6 +35,8 @@ Harsh reading: 60 s after full flames the window is open and the whole room beyo
 | 92 cm², worn | 53 / 25 / 12 | **No** |
 
 - **So 10 cm² is a condition for sleeping, not a wish:** measured on the built door, and again every year. The door is not designed; its leak and its force on the handle are unsolved (`bed-fan-hole.md`).
+- **Air and smoke do not fight here.** The door is open all night and tight only once an alarm has rung. Tight, two sleepers reach 2,500 ppm of carbon dioxide after about 22 minutes (climate study); they are gone in under three. So no gap with flaps in the leaf is needed, one part less that can jam. A strip that swells in heat is no answer alone: the first smoke is too cool for it.
+- **10 cm² may be out of reach:** one tested smoke door had about 13 (SAF-14's own note). Then thick smoke leaves about 86 s instead of 112, and the slowest miss it.
 - **If it sticks open** (we count 15% of the times), smoke reaches the bed soon after the window goes. Nothing here holds then. A fire curtain inside the garden window (windows study, about 12 kg, untested) would be the second barrier for that. First the door, which helps in every fire; the curtain is for the fire engineer to judge.
 - The garden's sun roller of plastic is up at night.
 
