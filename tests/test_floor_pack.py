@@ -97,6 +97,6 @@ def test_cad_file_matches_the_decision():
 
 
 def test_frame_and_joints_hold():
-    import sys; sys.path.insert(0, str(ROOT / "sim/floor-pack")); import joints as J
+    import sys; sys.path.insert(0, str(ROOT / "sim/floor-pack")); import pack_joints as J
     for c in J.CASES:
         for part, share in J.used(c).items(): assert 0 <= share < (1 if c.startswith("crash") else .35), (c, part)

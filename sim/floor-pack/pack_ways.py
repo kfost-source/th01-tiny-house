@@ -10,7 +10,7 @@ LOW = {"hanging": 53.4 + 16.6 + 5.5 + 24 + 4 + 13, "guard": 34.2}; NO_PADS = -19
 TUBE_WIDE = 80                                                        # cross tubes 80 x 80 x 4 in the one place, for 30 Hz (anchor thread's reading of 2f59110)
 BARS, BAR_I = 12.7, (50 * 68 ** 3 - 42 * 60 ** 3) / 12               # kg; two crossbars 68 along x 50 high x 4 behind the end plates, from side beam to side beam 960 apart, mm4
 ANGLES = 5.5                                                          # kg, rail angles 8 instead of 6 thick
-JOINTS = 5.                                                           # kg, end plates and bolts of joints.py beyond the 4 kg already in the frame, ESTIMATE
+JOINTS = 5.                                                           # kg, end plates and bolts of pack_joints.py beyond the 4 kg already in the frame, ESTIMATE
 SIDE_BEAMS, SPLASH = 14., 5.                                          # two beams 80 x 40 x 4 from tube to tube beside the batteries, 7 kg/m; cover on four sides, ESTIMATE
 GUARD_ONE = 29.                                                        # road thread: the longer bay needs runners 35 deep, 25 kg, and rims 4, for a jack
 FRAME_ONE, GUARD_WIDTH = 40., 926                                      # kg of the one larger frame, scaled from half a frame by the anchor thread's review, ESTIMATE; guard as wide as frame

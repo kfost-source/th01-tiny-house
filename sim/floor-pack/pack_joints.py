@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Frame of DEC-055 against SAF-08 and the crash loads: tubes, side beams, crossbars, plates, bolts. Hand formulas, CALCULATED; strengths and bolt numbers ASSUMED. Prints used / allowed.
-  python sim/floor-pack/joints.py"""
+  python sim/floor-pack/pack_joints.py"""
 import pack_ways as W
 G, X0, X1 = 9.81, 2624, 3692                                            # cross tubes' middles, room x
 BARS, HALF, RAIL = (2702, 3439), 480, 750                              # crossbars' middles; side beams' and rail webs' distance from the middle
