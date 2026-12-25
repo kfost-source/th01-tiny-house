@@ -12,7 +12,7 @@
 2. **Open on purpose,** so that a failing battery's gas can leave: no closed tray, no board round the battery, no shield under it, no jacket.
 3. **What lets gas out lets flames in.** With fire gas of 650 °C under the whole battery its outer cells pass 80 °C after about 5 minutes and 130 °C after about 14. **60 minutes of tyre fire are not shown.** The rail lasts 21 to 35 minutes with a shield on both faces, a bare one about one.
 4. **A side crash is held to about 19 km/h by a car, not 30.** No speed is shown from behind.
-5. **Weight, high tubes: the pack list says 470 kg with EPT and 490 with RoyPow. By our sum about 27 kg are missing there for a jack in the wrong place,** so 497 and 517. Low tubes give 470 and 490 in full. **400 kg is not reached,** see [Weight](#weight).
+5. **Weight, everything found so far in it: low tubes 496 kg with EPT and 536 with RoyPow, high tubes 535 and 575.** Not agreed yet. **400 kg is not reached,** see [High or low](#high-or-low-the-count-so-far).
 6. **After any crash, hard knock, flood or fire near it: nobody in the house, no charging, 40 m away, until a trained person has opened it.**
 
 ## Which rules look at this, and which don't
@@ -70,11 +70,29 @@ x behind the hitch pin, z above the road, mm. "Yes" means on paper.
 - **Open area of one half:** 0.32 m² beside the guard and 0.10 in its slots, 52% of the underside, and 0.35 m² over each tube to front and rear. For one cell's gas that is enough if both ends stay free (bed fire thread: about 0.04 bar if it lights, 0.27 with the ends shut). For a whole battery nothing is shown.
 - **Weak point: a hit from the side.** High tubes meet the rail in the middle of its web, low ones only at its lower edge, so the rail may roll over them. If the simulation says so, the tubes go back up and the guard hangs from them on longer angles; that costs an estimated 10 to 20 kg.
 
+### High or low: the count so far
+
+| | Low, 336 to 416 mm | High, 558 to 638 mm |
+| --- | --- | --- |
+| Whole battery, EPT / RoyPow | **496 / 536** | 535 / 575 |
+| MG RS230 | doesn't fit | 526, guard ends at 284 mm |
+| 100 kN from the side | Lower flange held by the tubes. The upper one spans 1,100 mm and holds 54 kN of the 50 it gets; **with one strut of 50 x 50 x 3 for each half at the rails' top 73** | The thin web bends at about 51 kN a tube, 24 beside a weld. **Pad plates needed** |
+| Side hit by a car, first sum | 16 km/h with the strut, 14 without | 19 with the pads |
+| Open ends for gas | 0.35 m², 0.25 where the strut is | 0.27 m² |
+| Jack at the guard's edge | Straight into the tube | Over 20 posts, which dent the tube |
+| Second hold if bolts or angles fail | Angles can hook over the rail's lower flange | A strap of its own |
+
+- **Low weighs 39 kg less and is simpler, so we recommend it for RoyPow and EPT.** Its price is about 3 km/h in a side crash. Both speeds are hand sums, so the simulation decides.
+- **We don't count on the joint of floor and rail** to hold the rail's top: 50 kN on a few bolts in thin glass-fibre skins isn't shown.
+- **In the low figure:** 143.4 from the table under Weight, two struts 13, the frame's own cross-member at 3,703 which the high version replaces 11, second holds 4, and 325 or 365 for the rest of the pack list. **In the high one:** pack list 505 or 545 and about 30 that a separate reader found missing (pads, posts' heads, steel angles, second holds; ESTIMATED).
+- **From the same reading, taken in for both:** steel angles, never aluminium; a hook over the rail's lower flange at every tube end that alone carries the half at 4.5 g, 8 kN; slots of 12 x 50 mm every 30 mm instead of 20 every 50, so that no rod of 15 mm gets through (open area the same; the prepared simulation still has 20); 185 kg for one half instead of 160, so loads are 16% higher than in our table.
+- **A jack springs the tube 14 mm, and 6 mm above the battery lies the fire floor.** In the low version the battery hangs 10 mm lower, 16 mm above and 37 below. After any jack mark: look at the fire floor.
+
 ### Tubes high: the pack thread's pick
 
-Tubes at 558 to 638 mm, 80 x 60 x 2.5, guard on hangers below them (`gate2/floor-pack` 76b739d). **Better in a side crash:** the push runs from rail to rail at half the rail's height. One tube buckles at about 400 kN, so 100 kN pass. **On one condition: the tube's end touches the rail's web,** over a thin plastic plate. Then the web takes 21 N/mm² and angles and bolts take almost nothing. With a gap, angle and bolts would have to carry 100 kN, and they can't.
+Tubes at 558 to 638 mm, 80 x 60 x 2.5, guard on hangers below them (`gate2/floor-pack` 76b739d). **Better in a side crash:** the push runs from rail to rail at half the rail's height. One tube buckles at about 400 kN, so 100 kN pass. **On one condition: the tube's end touches the rail's web,** over a thin plastic plate. Then angles and bolts take almost nothing. The 21 N/mm² we gave for the web were wrong: they counted the hollow tube as solid. Its wall presses with 95 N/mm² at 4 mm, and the web bends (separate reader), so it needs pad plates. With a gap, angle and bolts would have to carry 100 kN, and they can't.
 
-**High tubes shut the top of both ends.** The tube reaches to 1 mm under the fire floor, so nothing is open over it. Below it 0.27 m² are left at each end with the posts and 40 mm of air over the guard, 0.24 with 20 mm, instead of the 0.35 the bed fire thread counted with. And about 30 litres under the fire floor, between the tubes, have no way out upward. The bed fire thread has to count again.
+**High tubes shut the top of both ends.** The tube reaches to 1 mm under the fire floor, so nothing is open over it. Below it 0.27 m² are left at each end with the posts and 40 mm of air over the guard, 0.24 with 20 mm, instead of the 0.35 the bed fire thread counted with. And about 30 litres under the fire floor, between the tubes, have no way out upward. **Counted again by the bed fire thread: still open enough for one cell, about 0.05 to 0.06 bar.** The 30 litres stay burnable, so no plug, joint or switch there.
 
 **Condition in both layouts: the ends stay free.** No drain, cable, box or cover there, and a look for snow, ice and mud before every night.
 
@@ -85,7 +103,7 @@ Tubes at 558 to 638 mm, 80 x 60 x 2.5, guard on hangers below them (`gate2/floor
 
 **With no board on the guard, RoyPow and EPT have room to spare:** the lowest point is 335 and 332 mm. The guard should hang 20 mm lower, with 40 mm of air instead of 20.
 
-**A thinner guard for the MG RS230** (288 mm high, guard ends at 294): 20 mm high in all instead of 27 bends for good at 30 kN of 45, too weak. With 2.5 mm steel and runners every 80 it holds 48 by hand and costs about 7 kg more. But it is softer, and only 20 mm of air are left. **So the MG doesn't fit until a simulation shows less than 18 mm.**
+**A thinner guard for the MG RS230** (288 mm high, guard ends at 294): 20 mm high in all instead of 27 bends for good at 30 kN of 45, too weak. With 2.5 mm steel and runners every 80 it holds 48 by hand and costs about 7 kg more. But it is softer, and only 20 mm of air are left. **With 30 mm of air, which the bed fire thread accepts, we agree provisionally:** the older guard moved 13 mm, slots may add some, a guess of 20 at most. The simulation must show less than 25.
 
 ## The guard
 
@@ -198,6 +216,27 @@ CALCULATED for a thin steel probe that follows the air in 30 seconds (ASSUMED), 
 
 **Out in time?** By the bed fire thread's page (`wheel-fire-sleepers.md`, `gate3/bed-fire-simulated` 3bd4bac) both are on the ground after 66 to 87 seconds in the middle and 131 at the slowest 1 in 100, through the bed window away from the fire. Against the battery's 4½ minutes that leaves time. **Not shown for the garden window over the wheels.** Its rules are part of ours: a siren with its own sound, the window to use lights up by itself, the same signal shuts the bed door, and **without a working sensor at every wheel nobody sleeps in the house.**
 
+### A steel field on the wall above the wheels
+
+**Proposal, firm, asked by the bed fire thread and the coordinator:** a field that can't burn over each wheel pair. Our wall is glass-epoxy over foam, so it stands on the bad side of NIST's test. CALCULATED by hand from ASSUMED values (`hand.txt`).
+
+- **Build:** 0.5 mm stainless steel, 25 mm of rock wool that drains, then the wall's skin. **It must sit in a recess of about 30 mm:** the body is 2,420 mm wide and 2,438 are allowed, so only 9 mm a side are free.
+- **Where first:** on both sides from the wheel arch to the garden window's sill, 0.72 to 1.64 m above the road, room x 2,120 to 4,340, and the floor's underside over the tyres. **6.3 m², about 42 kg.** The flame of one tyre reaches about 2.3 m: fields up to 2.6 m, beside the window and on the door side, make it 9.2 m² and 61 kg.
+- **Bare steel isn't enough.** With 600 °C behind the panel, as in the test:
+
+| Behind the steel | Foam at its limit of 75 °C after | Wall skin at 300 °C, may light, after |
+| --- | --- | --- |
+| Air gap only | seconds | about ½ minute |
+| 10 mm rock wool | ½ minute | 4 minutes |
+| **25 mm rock wool** | **2 minutes** | **12 minutes** |
+
+- **What it buys:** about 12 minutes before the wall behind may light, counted from a hot panel. People need 87 to 131 seconds to the ground. The foam melts early, so the wall is lost, but the people aren't in it.
+- **Lighter and thin enough for the 9 mm: a coat that swells in heat, 3 mm, about 23 kg.** In a [laboratory test](https://pmc.ncbi.nlm.nih.gov/articles/PMC5455531) at 50 kW/m² the back of a glass-epoxy sheet reached 180 °C after 166 to 222 s, bare after 76. 1 mm helps little. One of three coats lost its effect after a day in water, and weather wasn't tested. Second choice.
+- **The window stays the weak point.** One tyre's flame covers its lower 0.7 m. In [tests](https://link.springer.com/article/10.1007/s10694-024-01656-z) plain glass cracked after about 1 MJ/m², double panes with a plain back pane after 2.5 to 10, with a tempered one after 9 to 17.5. In full flames of 30 to 60 kW/m² (ASSUMED) that is **17 to 33 s, 42 s to 5½ min, and 2½ to 10 min.** Cracked isn't fallen out. Triple glass with a laminated inner pane was not in the tests.
+- **For the window, in this order:** 1. no window over the wheels (layout: it would have to end at x 2,120 instead of 3,515); 2. a steel shutter inside, shut every night, 2.8 m² and about 16 kg, which holds flames back after the glass goes, but gets hot; 3. tempered outer pane. An outside shutter has no room for the road.
+- **So on the sun side the field alone doesn't show enough time.** On the door side there is no window, and there it does its full work.
+- **For shell:** recess, fixing, water behind the steel, cold bridge. **For weight:** 42 kg, with the shutter 58, on a house that is over its limit.
+
 ## A warning that reaches the driver
 
 Nobody is in the house on the road, so its own alarm helps nobody. SAF-31 already asks the cab to know within 60 seconds when a tyre is 20% low or a hub is 30 °C hotter than the others or above 110 °C.
@@ -243,7 +282,7 @@ CALCULATED, both halves together (`hand.txt`), every line once. Pack list: `gate
 - **Our 455 kg of the second state** held the rail's outer shield once and **not the angles, 13.6.** It also rested on a pack list without cross tubes; so it was too low.
 - **The house with everything aboard stays over its limit:** by the pack thread's sum about 5,726 kg with EPT and 5,746 with RoyPow against 5,670. On the road, with belongings in the truck, about 5,583 and 5,603 (weight thread's basis, being renewed).
 
-- **This table is for low tubes.** For high ones the pack list 76b739d counts, plus about 27 kg for posts and thicker tubes: EPT 497, RoyPow 517, MG about 483 and 7 for its guard.
+- **This table is for low tubes before the later findings.** The newest totals are under [High or low](#high-or-low-the-count-so-far).
 
 **Can it be 400 kg? No.** With EPT:
 
@@ -299,5 +338,5 @@ CALCULATED, both halves together (`hand.txt`), every line once. Pack list: `gate
 ## Checks
 
 - **First and second state were read separately** (ground anchor thread, hand sums, no run repeated), five findings each. The worst: a jack under one cross tube; fire gas inside the rail; 19 instead of 30 km/h; then no rear hold for the guard, a free edge that fails, a gap used up, clamps lower than the guard, a house over its limit. Guard and battery on common tubes are the answer to the four about the guard.
-- **This third state, and the high tubes, have not been read by anyone but the author.** To look at first: the low tubes in a side crash, and the angles they hang on.
+- **The high tubes were read too, 8 findings** (`open-frame-hanging-review.md`), taken in above. **The comparison of high and low and the steel field have not been read by anyone but the author.** To look at first: the low tubes in a side crash, and the angles they hang on.
 - `tests/test_floor_pack_road.py`: 5 passed.

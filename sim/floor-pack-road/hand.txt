@@ -57,6 +57,9 @@ TUBES HIGH, GUARD ON HANGERS
   guard 2.5 mm, 20 high in all, runners every 80: 48 kN of 45, about 32 kg/m2
 OPEN AREA of one half: beside the guard 0.32 m2, slots 0.10, together 52% of the underside; over each beam 0.35 m2 toward front and rear
 SIDE CRASH, the rail alone: 210 kN over 50 mm = 10.5 kJ: car at 19 km/h, pickup 16
+SIDE PUSH BY HEIGHT OF THE TUBES, plastic, flanges only, ends fixed: one flange holds 105 kN between tubes 565 apart, 54 between cross-members 1100 apart
+  low tubes hold only the lower flange: 100 kN in the middle puts 50 on the upper one, 54 is the most: whole rail 108 kN, car 14 km/h; tubes near half height hold both: 210 kN, 19 km/h
+  low tubes and one strut 50 x 50 x 3 a half at the rails' top, 6.4 kg, buckles at 208 kN: longest free length 0.81 m, upper flange 73 kN, whole rail 147, car 16 km/h
 WEIGHT, both halves, kg
   four cross beams: 47.8
   guard with slots, two of 625 x 870 mm: 28.3
@@ -72,3 +75,14 @@ WEIGHT, both halves, kg
 A WHEEL BURNING BESIDE THE STANDING HOUSE (Heskestad's flame height)
   one tyre, half of the test with two, 450 kW: flame 1.9 m, its tip 1.5 m over the floor
   two tyres, 900 kW: flame 2.8 m, its tip 2.3 m over the floor
+FIRE FIELD ON THE WALL ABOVE THE WHEELS
+  room x 2.12 to 4.34; to the sill, one side 2.0 m2; up to 2.6 m over the road: beside the window 0.8, door side 2.1; floor's underside over the wheels, both sides 2.2
+  first step, both sides to the sill and the floor's underside: 6.3 m2, steel and wool 42 kg, swelling coat of 3 mm 23 kg
+  with the higher fields: 9.2 m2, steel and wool 61 kg, swelling coat of 3 mm 33 kg
+  panel at 600 C, steel and an air gap: wall skin at 75 C (foam limit) after 0.1 min, 300 C (may light) after 0.6
+  panel at 600 C, rock wool 10 mm: wall skin at 75 C (foam limit) after 0.6 min, 300 C (may light) after 3.9
+  panel at 600 C, rock wool 25 mm: wall skin at 75 C (foam limit) after 1.9 min, 300 C (may light) after 12.5
+  glass, first pane, plain: cracks after 17 to 33 s in full flames
+  glass, both panes plain: cracks after 42 to 333 s in full flames
+  glass, back pane tempered: cracks after 150 to 583 s in full flames
+  steel shutter 0.5 mm over the whole garden window: 2.8 m2, 16 kg with rails

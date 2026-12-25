@@ -30,6 +30,25 @@ kg:                               # both halves; m2, kg/m2 (or number, kg)
   pack_list:                      # lines of gate2/floor-pack db2d5bc that these parts replace; our second state is in there
     RoyPow: {total: 527, cross tubes: 43.5, angles: 13.6, open frames: 40, guard: 41.4, clamps: 7, board on the guard: 7.1, rail shield outside: 16.4, rail shield inside: 6, warning: 2, rear hangers: 3}
     EPT: {total: 507, cross tubes: 43.5, angles: 13.6, open frames: 40, guard: 41.4, clamps: 7, board on the guard: 7.1, rail shield outside: 16.4, rail shield inside: 6, warning: 2, rear hangers: 3}
+side:                             # a push of 100 kN on the rail's two outer flanges, half on each; rail 12 in channel, flanges 102 x 11.9
+  flange: [102, 11.9, 240]
+  span: {tubes: 565, cross-members at the top: 1100}      # 2,533 and about 3,650 room x
+apron:                            # fire field on the wall above the wheels; room x and height over the road, m
+  wheels: [2.423, 4.043]
+  beside: 0.3                     # each side of the wheels, ASSUMED
+  arch: 0.72
+  sill: 1.637                     # garden window 1.665 to 3.515, up to 3.137 (floor plan version 3)
+  over_tip: 0.3                   # over the flame of one tyre, ASSUMED
+  window: [1.665, 3.515, 3.137]
+  floor_strip: 0.5                # underside of the floor over the wheels, each side, ASSUMED
+  steel_C: 600                    # behind the steel panel in NIST's test
+  skin: {J_m2K: 2280, start: 20}  # 1.2 mm glass-epoxy
+  layers:                         # mm, W/mK hot, kg/m3, J/kgK. ASSUMED
+    rock wool 10 mm: [10, 0.08, 120, 900]
+    rock wool 25 mm: [25, 0.08, 120, 900]
+  kg_m2: {steel 0.5 mm with battens: 4.4, rock wool 25 mm: 3.0, foam that goes: -0.8, swelling coat 3 mm: 3.6}
+  glass_MJ: {"first pane, plain": [1.0, 1.0], both panes plain: [2.5, 10], back pane tempered: [9, 17.5]}      # Willi and others 2025, SOURCED, through a reader; first crack, not falling out
+  flame_kW_m2: [30, 60]           # on a wall in the flames, ASSUMED
 parked:                           # a wheel burning beside the standing house
   kW: {"one tyre, half of the test with two": 450, two tyres: 900}      # 900: abstract of a test of 1995, SOURCED; half of it ASSUMED
   across: 0.75                    # m, tyre seen as a round fire

@@ -98,12 +98,29 @@ def rows():
     add(f"OPEN AREA of one half: beside the guard {beside:.2f} m2, slots {low:.2f}, together {100 * (beside + low) / bay:.0f}% of the underside; over each beam {S * (700 - 41 - B['z'][1]) / 1e6:.2f} m2 toward front and rear")
     Z = 2 * 11.9 * 102 ** 2 / 4 + 281 * 7.4 ** 2 / 4; F = 8 * Z * 240 / 600; J = F * q["hinge_travel"] / 1000
     v = lambda m: 3.6 * math.sqrt(2 * 2 * J * (m + h["kg"]) / (m * h["kg"])); add(f"SIDE CRASH, the rail alone: {F / 1000:.0f} kN over {q['hinge_travel']} mm = {J / 1000:.1f} kJ: car at {v(2000):.0f} km/h, pickup {v(3500):.0f}")
+    d = L["side"]; fw, ft, fy2 = d["flange"]; mf = fw ** 2 * ft / 4 * fy2 / 1e6; lo, hi = (8 * mf / (x / 1000) for x in d["span"].values()); add(f"SIDE PUSH BY HEIGHT OF THE TUBES, plastic, flanges only, ends fixed: one flange holds {lo:.0f} kN between tubes {d['span']['tubes']} apart, {hi:.0f} between cross-members {d['span']['cross-members at the top']} apart")
+    add(f"  low tubes hold only the lower flange: 100 kN in the middle puts 50 on the upper one, {hi:.0f} is the most: whole rail {2 * hi:.0f} kN, car {v(2000) * math.sqrt(2 * hi * 1000 / F):.0f} km/h; tubes near half height hold both: {F / 1000:.0f} kN, {v(2000):.0f} km/h")
+    h8 = lambda x: 8 * mf / x; ks = 4 * 3 * 47 * S * 7.85e-6; Is = (50 ** 4 - 44 ** 4) / 12
+    add(f"  low tubes and one strut 50 x 50 x 3 a half at the rails' top, {ks:.1f} kg, buckles at {math.pi ** 2 * B['E'] * Is / S ** 2 / 1000:.0f} kN: longest free length 0.81 m, upper flange {h8(0.81):.0f} kN, whole rail {2 * h8(0.81):.0f}, car {v(2000) * math.sqrt(2 * h8(0.81) * 1000 / F):.0f} km/h")
     new = {"four cross beams": 4 * kg_beam, "guard with slots, two of %d x %d mm" % tuple(g["size"]): 2 * gkg, **{k: a[0] * a[1] for k, a in L["kg"]["new"].items()}}; add("WEIGHT, both halves, kg")
     for k, a in new.items(): add(f"  {k}: {a:.1f}")
     n = sum(new.values()); add(f"  together {n:.1f}")
     for k, o in L["kg"]["pack_list"].items(): old = sum(o.values()) - o["total"]; add(f"  {k}: {old:.1f} out of the pack list, {o['total']} becomes {o['total'] - old + n:.0f}")
     p2 = L["parked"]; add("A WHEEL BURNING BESIDE THE STANDING HOUSE (Heskestad's flame height)")
     for k, Q in p2["kW"].items(): f = 0.235 * Q ** 0.4 - 1.02 * p2["across"]; add(f"  {k}, {Q} kW: flame {f:.1f} m, its tip {p2['start_z'] + f - p2['floor_z']:.1f} m over the floor")
+    a = L["apron"]; w0, w1 = a["wheels"][0] - a["beside"], a["wheels"][1] + a["beside"]; tip = p2["start_z"] + 0.235 * 450 ** 0.4 - 1.02 * p2["across"] + a["over_tip"]; add("FIRE FIELD ON THE WALL ABOVE THE WHEELS")
+    low = (w1 - w0) * (a["sill"] - a["arch"]); sun = (w1 - a["window"][1]) * (tip - a["sill"]); door = (w1 - w0) * (tip - a["sill"]); fl = 2 * (w1 - w0) * a["floor_strip"]; m = a["kg_m2"]; full = m["steel 0.5 mm with battens"] + m["rock wool 25 mm"] + m["foam that goes"]
+    add(f"  room x {w0:.2f} to {w1:.2f}; to the sill, one side {low:.1f} m2; up to {tip:.1f} m over the road: beside the window {sun:.1f}, door side {door:.1f}; floor's underside over the wheels, both sides {fl:.1f}")
+    for n, q2 in (("first step, both sides to the sill and the floor's underside", 2 * low + fl), ("with the higher fields", 2 * low + fl + sun + door)): add(f"  {n}: {q2:.1f} m2, steel and wool {q2 * full:.0f} kg, swelling coat of 3 mm {q2 * m['swelling coat 3 mm']:.0f} kg")
+    sk = a["skin"]; T1 = a["steel_C"] + 273
+    def reach(goal, R, C):
+        T, t9 = sk["start"], 0
+        while T < goal and t9 < 7200:
+            T += ((a["steel_C"] - T) / R if R else 0.56 * 5.67e-8 * (T1 ** 4 - (T + 273) ** 4)) / C; t9 += 1
+        return t9
+    for n, (d9, k9, r9, c9) in {"steel and an air gap": (0, 1, 0, 0), **a["layers"]}.items(): R, C = d9 / 1000 / k9, sk["J_m2K"] + r9 * c9 * d9 / 2000; add(f"  panel at {a['steel_C']} C, {n}: wall skin at 75 C (foam limit) after {reach(75, R, C) / 60:.1f} min, 300 C (may light) after {reach(300, R, C) / 60:.1f}")
+    for n, (e0, e1) in a["glass_MJ"].items(): add(f"  glass, {n}: cracks after {e0 * 1000 / a['flame_kW_m2'][1]:.0f} to {e1 * 1000 / a['flame_kW_m2'][0]:.0f} s in full flames")
+    add(f"  steel shutter 0.5 mm over the whole garden window: {(a['window'][1] - a['window'][0]) * (a['window'][2] - a['sill']):.1f} m2, {(a['window'][1] - a['window'][0]) * (a['window'][2] - a['sill']) * 4.4 + 4:.0f} kg with rails")
     return out
 
 

@@ -6,7 +6,8 @@
 
 - **Result, by hand sums:** battery and stone guard hang together on two steel tubes for each half, open so that gas can leave. It stands stones, kerbs and a misplaced jack. **Not held:** a side hit above about 19 km/h, any rear crash speed, a tyre fire of an hour: cells about 5 minutes, shielded rail 21 to 35.
 - **Parked:** a burning wheel gets in through the windows and takes the front door. Bare ground 1.5 m round the house, an hour's wait after a drive, sensors awake.
-- **Weight:** with the high tubes the pack thread chose, 470 kg with EPT and 490 with RoyPow, and by our sum about 27 more for a jack in the wrong place. 400 is not reached.
+- **Weight:** low tubes 496 kg with EPT, 536 with RoyPow; high tubes 535 and 575. Not agreed yet; 400 is not reached.
+- **Wall above the wheels:** burns. Proposed: steel over 25 mm of rock wool in a recess, 42 kg, and a steel shutter inside the garden window, 16 kg.
 - **Unproven:** everything by test. The older guard was simulated in a cloud container and must be run again on the project's computer; the guard drawn now was never simulated. The third state was read only by its author.
 - **Files:** `reports/gate-3/floor-pack-road.md`, `sim/floor-pack-road/`, `tests/test_floor_pack_road.py`. Still to be copied to the owner's computer. **Next:** the five guard runs, posts and tubes under a jack, side push.
 
