@@ -82,3 +82,15 @@ def test_side_wind_on_the_garden():
     near = (2.42 - 1.665) / 1.85; b = 1.1 - .3 * math.log10(1.85 * 1.5); assert abs(out[0][1] - (near * b + (1 - near) * .5 + .2)) < .001      # by hand
     pulls = [v for _, v in out]; assert max(pulls[:3] + pulls[5:]) <= W.C["wind"]["out"]["garden"] < min(pulls[3:5]) and inn[0][1] < W.C["wind"]["in"]
     assert min(X.limit(h, k, t, 1) for _, h, k, t in X.AIR) > .99 * pulls[2] and min(X.limit(h, k, t, -1) for _, h, k, t in X.AIR) > inn[0][1]
+
+
+def load(name): s = importlib.util.spec_from_file_location("window_" + name, ROOT / f"sim/windows/{name}.py"); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
+
+
+def test_two_plate_methods_agree():
+    a, b = (v / 1e3 for v in W.pane(W.PICK["garden"])); q = 200; g = load("plate_grid").Grid(a, b, 40, 32).curve(.0039, [q / 4, q]); p = P.Plate(a, b, .0039); s = p.solve(q).stress()[0]
+    assert abs(g[1][-1] / p.mean_bulge() - 1) < .02 and abs(g[3][-1] / s - 1) < .04
+
+
+def test_list_for_version_3():
+    v = load("version3"); assert abs(v.total("likely") - (W.total() - sum(W.kg(W.PICK["kitchen"])) + 3)) < .01 and 860 + 44 <= 914 and all(v.HERE.joinpath(n).read_text(encoding="utf-8") == t for n, t in v.pages().items())

@@ -134,7 +134,10 @@ Left out: soft seals, screw heads, cables, ice, the open leaf against ground pan
 
 In none of these cases does the sum say that the two strong panes break, as long as the seal is tight. What is lost is part of the double strength that SAF-08 asks. The frost numbers are cautious: they let the two glued inner sheets slide freely. Fully glued, all cases of a truck pass.
 
-**Two weak spots a second reviewer found:** (1) **The thin middle pane was never checked.** It must bend with the others: about 19 MPa beside the close truck, 44 at twice the wind at -30 °C, while plain glass takes roughly 23 (from memory). Its strength is a question for the maker, before the order. (2) **If the seal has failed,** the outer pane alone has only 1.0 times beside a close truck at -30 °C. A garden window that fogs between the panes is a reason not to drive in strong wind until it is replaced.
+**Two weak spots a second reviewer found, now calculated by two methods each** (`sim/windows/thin-pane.md`, sums of shapes and a grid of points, up to 19% apart at the highest loads; not reviewed separately):
+
+1. **The thin middle pane, 1.1 mm.** If both halves of the gap are closed for themselves, it sees 11 MPa at the road wind, 17 with a truck a lane apart, 21 with one very close. Plain glass takes about 23 in a short gust (from memory). So it holds each wind once, but **not twice at sea level** (24 to 52). It never touches its neighbours (3.3 mm left at least). If it breaks, the pieces stay between two whole panes: warmth is lost, nobody is hit. **Two cures without weight, to ask the maker:** the thin pane strengthened, or a small opening that joins both halves, then it carries almost nothing.
+2. **A failed seal.** The worst leak goes to the room, then the outer pane carries the wind alone: 1.5 to 1.9 times at the road wind, 1.0 to 1.3 beside a very close truck. If the leak goes outdoors, the inner pair has 2.1 to 2.7 and 1.4 to 1.7 times. By these sums it holds, but not with the double strength of SAF-08. **So: a garden window that fogs between the panes is replaced before the next long tow; until then never in strong wind or frost.**
 
 **For the towing guide and the storm card (their owners decide):** in strong wind let trucks pass at a full lane's distance; all windows and doors shut before a storm and before every drive.
 
@@ -174,6 +177,13 @@ Five more papers on lorries, containers and trains show the sides only as pictur
 - **Asleep:** nobody cooks, the hood is off, the flap is shut. It is no fresh air for the night; that is the air exchanger's work.
 - **Cold:** 95 L/s of air at -10 °C needs about 3.7 kW to reach 20 °C, more than the whole house loses in deep cold (2.8 to 3.2 kW, heat study). In frost: hood on its lowest step and short. The flap does not solve this.
 - **Place to check:** sun-side wall, x 3,850 to 4,350, height 1,950 to 2,150, above the dosing machine; 330 mm to the garden window and to the rear corner. The hood blows out on the other side of the house. **The diesel cans hang on this same wall when parked: they or the flap must move,** and the heater's exhaust leaves on this side too, so heater and hood stay shut out against each other.
+
+## List for the third version of the plan
+
+**Windows, rear door and air flap together 217 kg (204 to 236), without the kitchen window; front door 33 kg on its own line.** Holes, edges, weights and hinge sides: `sim/windows/version-3.md` and `.csv`. The weight list has 198 kg for the same openings, so 19 over. The wall that closes the kitchen window's hole (0.5 m²) is not in it: it belongs to the wall. The kitchen loses its only daylight of its own.
+
+- **Bath window:** hole from 860 to 2,020. The way then begins 904 above the floor, 914 allowed, so no step is needed. **Reach:** the straight way is through the shower, which covers 360 of the 660. So there: a curtain only, no fixed glass, no shower edge to climb, and 700 mm of free floor before the window. The basin must not stand between the door and the window.
+- **Air flap:** 500 x 200, smaller if the climate study needs less air; at half the flow 250 x 200.
 
 ## The windows in the newest plan
 
