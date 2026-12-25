@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Last interface sheets and climate sequences (2026-12-25)
+
+- **On paper only.** Four new sheets for the shorter gooseneck, which the owner has chosen: garden and bed (ICD-08), shell and chassis (ICD-09), solar roof (ICD-10), towing and water tanks (ICD-11). `interfaces/climate-sequences.md` says which machine does what at home, away, on the road, in deep cold, heat, smoke and a refrigerant leak, and what happens when one fails.
+- **Found:** 46 more points where two designs disagree, 34 about people (`interfaces/disagreements-2.md`), none settled. Worst: on a refrigerant leak the controls start the fan that climate forbids; on battery gas they keep a fan on and may light the heater; seven of 16 climate machines are unknown to the controls; four of five water tanks are wider than the sway rule allows.
+- **By hand (CALCULATED):** a roof panel holds 1.16 times our wind rule where 2.0 is asked, if the ASSUMED wind factor of 1.4 is right. Never drive with a full waste tank, as drawn.
+- **Unproven:** all of it. Tank places, axles and hitch loads are provisional; the frame is being recalculated.
+- **Checked:** by a separate reviewer, 15 findings, all worked in; the corrections were tested, not reviewed again.
+- **Files:** `interfaces/`, `sim/interfaces/more_sheets.py`, `tests/test_more_sheets.py`. **Next:** owners answer the N-points, controls first; then tests IT-27 to IT-31 (`interfaces/test-plan-2.md`).
+
 ## First build plan, service jobs and set-up time (2026-12-25)
 
 - **On paper only. Do not build from it.** 69 steps with jigs, tools, hours, licensed work and a check after each. The house is built on stands, weighed, and only then gets its axles. The trailer is not chosen: steps that differ are marked.
