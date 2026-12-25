@@ -10,7 +10,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("EVERYONE LEAVE NOW", DANGER, "Everyone and all pets out now, to a cool place.", HOT),
     ("COOLING LOST", DANGER, "Children, older, ill or pregnant people and pets leave now. The others: outside screens down, then follow the card.", HOT),
     ("NOT ENOUGH POWER TO COOL", SOON, "Plug in outside power, or leave with your pets before the heat.", HOT),
-    ("NO HEAT", DANGER, "House power out too, or colder than your line on the card: dress, into the warm vehicle, leave now. Milder: heat with the climate units. Somebody must come.", COLD),
+    ("NO HEAT", DANGER, "A cold night, or no climate unit heats: everybody up, dress, into the vehicle, leave now, also by day. Somebody must come.", COLD),
     ("freezing and battery low", DANGER, "Get outside power within hours, or drain the water and leave.", COLD),
     ("NO FRESH AIR", DANGER, "Open a bed window wide. Rear and bath window stay shut while the diesel heater runs.", AIR),
     ("stale air", SOON, "Open a bed window wide. Rear and bath window stay shut while the diesel heater runs.", AIR),
@@ -78,10 +78,10 @@ def todo(v, blind_s=0, backup_days=None, hour=12, most=8, own=()):
     hint(n("level_waste") is not None and 65 <= n("level_waste") <= 80, "Waste tank two thirds full", "Plan to empty it.")
     shore = v.get("shore_ok") is True; line = (LIMITS or {}).get("both_c" if shore else "battery_c")      # card 4, read by limits.py
     if line is None: own = (*own, (SOON, "The limits from the handbook are missing on this server", "Use the printed cards."))
-    out += [item(*o) for o in own]; cold = line is not None and n("t_out") is not None and n("t_out") <= line
-    if cold: out.append(item(DANGER if any(w in said for w in ("NO HEAT", "BURNER DID NOT START", "freezing and battery low")) else SOON, f"Too cold outside to sleep here {'on shore power' if shore else 'on battery'}", f"Nobody sleeps here tonight. Heater out and under {line:.0f} °C: leave now, 2 hours at the very most.", COLD))
+    out += [item(*o) for o in own]; cold = line is not None and n("t_out") is not None and n("t_out") < line
+    if cold: out.append(item(DANGER if any(w in said for w in ("NO HEAT", "BURNER DID NOT START", "freezing and battery low")) else SOON, f"Too cold outside to sleep here {'on shore power' if shore else 'on battery'}", f"Tonight sleep elsewhere, or plug into a 30 A post. No climate unit heats? Leave now." if not shore else "Leave before the night. No climate unit heats? Leave now.", COLD))
     wind = None if n("wind") is None or not LIMITS else n("wind") / .44704 + .5; go = LIMITS and LIMITS["gust_leave"]      # mph; half a mile an hour early, because the sensor's steps are half a metre a second
-    if wind is not None and wind >= LIMITS["gust_anchors"]: out.append(item(DANGER, "Dangerous wind", "Go to a solid building, by truck alone or on foot. Never open a strap or tow the house in this wind.", STORM) if wind >= go else item(SOON, "Strong wind", f"Read the forecast now. At {go:.0f} mph ({go * .44704:.0f} m/s) or a warning, leave early for a solid building.", STORM))
+    if wind is not None and wind >= LIMITS["gust"]: out.append(item(DANGER, "Dangerous wind", "Go to a solid building, by truck alone or on foot. Never open a strap or tow the house in this wind.", STORM) if wind >= go else item(SOON, "Strong wind", f"Read the forecast now. At {go:.0f} mph ({go * .44704:.0f} m/s) or a warning, leave early for a solid building.", STORM))
     hint(line is not None and n("t_out") is not None and line < n("t_out") < max(5, line + 5) and not 8 <= hour < 16, "Cold night ahead?", "The house does not know the forecast. Page Sleep here: type it in, and see what speaks against staying.")
     hint(n("t_out") is not None and n("t_out") >= 22 and v.get("screens_down") is False and "HOT DAY" not in said and 7 <= hour < 18, "Warm day", "Outside screens down now: they help only when they are down before the heat.")
     hint(max((n(k) or 0 for k in ("co2_a", "co2_b"))) > 1200 and "air" not in said, "Air is getting stale", "Open a bed window for ten minutes. Rear and bath window stay shut while the diesel heater runs.")

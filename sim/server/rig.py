@@ -154,7 +154,7 @@ def notes(s, token): return [x["message"] for x in s.sh_ws(token, {"type": "pers
 
 WEATHER = """# a stand-in for a weather service, for this test only: hourly forecast from now plus a shift, in °C and km/h
 input_number:
-  rig_low: {min: -60, max: 50, initial: 4, step: 0.1}
+  rig_low: {min: -60, max: 50, initial: 15, step: 0.1}
   rig_gust: {min: 0, max: 200, initial: 10}
   rig_shift: {min: -99, max: 99, initial: 0}
 template:
@@ -183,18 +183,19 @@ def may_we(s, gw, R, pics):
     def fresh(hour=None):
         """The bridge started again, with everything settled that the handbook still calls open; `hour`: how many seconds an hour lasts for the answers."""
         (prog / "limits.json").write_text(json.dumps({**lim, "open": []})); f = prog / "may_we.py"
+        f.write_text(f.read_text().replace("WIND_MIN = 10 ", "WIND_MIN = 0 "))                       # the ten minutes of watching the wind are tried in tests/test_may_we.py
         if hour: f.write_text(f.read_text().replace("HOUR = 3600", f"HOUR = {hour}"))
         s.kill("bridge"); s.start("bridge"); time.sleep(3); return wait(lambda: page("sleep")["state"] == W.NO and "hear" not in text("sleep"), 60)
-    def night(): tick("s"); put("s_low", 40); put("s_gust", 12)
-    gw.both(lambda h: (setattr(h, "shore", True), setattr(h, "wind", 2.0))); wait(lambda: have("binary_sensor.th01_shore_ok") == "on", 60)
-    night(); time.sleep(3); R["as delivered: every box ticked and a good forecast, still No, because the handbook calls the pull test unsettled"] = is_("sleep", W.NO) and "pull test" in text("sleep"), text("sleep")[:300]
+    def night(): tick("s"); put("s_low", 52); put("s_gust", 12)
+    gw.both(lambda h: (setattr(h, "shore", True), setattr(h, "wind", 2.0), setattr(h, "t_out", lambda now: 12.0))); wait(lambda: have("binary_sensor.th01_shore_ok") == "on", 60)
+    night(); time.sleep(3); R["as delivered: every box ticked and a good forecast, still No, because the handbook says that anchors, ladders and legs do not exist yet"] = is_("sleep", W.NO) and "anchors are not chosen" in text("sleep"), text("sleep")[:300]
     if pics: pictures(s, pics / "today", "sleep,tow")
     fresh(); R["a restart forgets every answer"] = have("switch.th01_s_storm") == "off" and have("number.th01_s_low") in ("unknown", "unavailable") and is_("sleep", W.NO), have("switch.th01_s_storm")
-    night(); R["all settled, ticked and typed in: no reason found, seconds"] = (t := wait(lambda: is_("sleep", W.NONE), 30)) is not None, t if t is not None else text("sleep")[:500]; R["40 typed on a screen in °F stays 40 there and is 4 °C for the rules"] = "4 °C (40 °F)" in json.dumps(page("sleep")["attributes"]["facts"], ensure_ascii=False) and float(have("number.th01_s_low")) == 40, page("sleep")["attributes"]["facts"]
+    night(); R["all settled, ticked and typed in: no reason found, seconds"] = (t := wait(lambda: is_("sleep", W.NONE), 30)) is not None, t if t is not None else text("sleep")[:500]; R["52 typed on a screen in °F stays 52 there and is 11.1 °C for the rules"] = "11.1 °C (52 °F)" in json.dumps(page("sleep")["attributes"]["facts"], ensure_ascii=False) and float(have("number.th01_s_low")) == 52, page("sleep")["attributes"]["facts"]
     if pics: pictures(s, pics / "settled", "sleep")
-    put("s_low", 68); R["a forecast that lies, 68 °F tonight while it is 46 °F outside: No"] = wait(lambda: is_("sleep", W.NO) and "forecast is wrong" in text("sleep"), 30) is not None, text("sleep")[:160]; put("s_low", 40); wait(lambda: is_("sleep", W.NONE), 30)
+    put("s_low", 68); R["a forecast that lies, 68 °F tonight while it is 54 °F outside: No"] = wait(lambda: is_("sleep", W.NO) and "forecast is wrong" in text("sleep"), 30) is not None, text("sleep")[:160]; put("s_low", 52); wait(lambda: is_("sleep", W.NONE), 30)
     service(-20, 10, -48); time.sleep(3); R["a weather service with a forecast from the day before yesterday: not taken"] = is_("sleep", W.NONE), page("sleep")["attributes"]["facts"]; service(-20, 10, 0)
-    R["the same one fresh, -20 °C and 10 km/h: No, and the numbers arrive in the right units"] = wait(lambda: is_("sleep", W.NO) and "Too cold: -20 °C" in text("sleep") and "Gusts up to 7 mph, from the weather" in json.dumps(page("sleep")["attributes"]["facts"]), 30) is not None, (text("sleep")[:160], page("sleep")["attributes"]["facts"])
+    R["the same one fresh, -20 °C and 10 km/h: No, and the numbers arrive in the right units"] = wait(lambda: is_("sleep", W.NO) and "Too cold: -20 °C" in text("sleep") and "Gusts up to 7 mph (3.1 m/s), from the weather" in json.dumps(page("sleep")["attributes"]["facts"]), 30) is not None, (text("sleep")[:160], page("sleep")["attributes"]["facts"])
     if pics: pictures(s, pics / "cold", "sleep")
     do("button", "press", "button.th01_new_s"); R["Forget all answers: every box empty, seconds"] = (t := wait(lambda: have("switch.th01_s_storm") == "off" and is_("sleep", W.NO), 30)) is not None, t
     fresh(5); night(); R["with hours of five seconds: no reason found"] = wait(lambda: is_("sleep", W.NONE), 20) is not None, text("sleep")[:300]; R["and twelve such hours later the forecast is too old and the boxes go out, seconds"] = (t := wait(lambda: is_("sleep", W.NO) and have("number.th01_s_low") == "unknown" and have("switch.th01_s_ways") == "off", 110)) is not None, t
@@ -204,7 +205,7 @@ def may_we(s, gw, R, pics):
     if pics: pictures(s, pics / "settled", "tow")
     gw.both(lambda h: setattr(h, "wind", 14.0)); R["the roof measures 31 mph, the forecast says 12: No, seconds"] = (t := wait(lambda: is_("tow", W.NO) and "forecast is wrong" in text("tow"), 40)) is not None, t
     if pics: pictures(s, pics / "windy", "tow")
-    gw.both(lambda h: (setattr(h, "knob", "AUTO"), setattr(h, "wind", 2.0), setattr(h, "confirm", ()), h.level.update(level), setattr(h, "shore", False))); R["arrived: the answers for the trip are gone, seconds"] = (t := wait(lambda: have("switch.th01_t_hitched") == "off" and have("sensor.th01_mode") != "TRAVEL", 60)) is not None, t
+    gw.both(lambda h: (setattr(h, "knob", "AUTO"), setattr(h, "wind", 2.0), setattr(h, "confirm", ()), h.level.update(level), setattr(h, "shore", False), setattr(h, "t_out", lambda now: 8.0))); R["arrived: the answers for the trip are gone, seconds"] = (t := wait(lambda: have("switch.th01_t_hitched") == "off" and have("sensor.th01_mode") != "TRAVEL", 60)) is not None, t
     (prog / "limits.json").write_text(json.dumps(lim)); (s.ha / "packages/rig_weather.yaml").unlink(); own.write_text(was); s.kill("bridge"); s.kill("ha", signal.SIGTERM); s.start("bridge", "ha"); s.up()
     R["and it did the same as its twin all the time, steps that differ"] = gw.apart == 0, gw.apart
 

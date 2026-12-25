@@ -15,11 +15,11 @@ leave:
   - {id: bring, min: [5, 10, 18], needs: [look], text: "Bedding, seats to the truck"}
   - {id: outside, min: [6, 12, 20], needs: [bring], text: "Post breaker off, shore lead in; screens in"}
   - {id: lids, min: [3, 6, 12], needs: [garden], text: "Garden lids, plugs, pump pulses; sink washed"}
-  - {id: water, min: [20, 38, 60], needs: [lids], src: "service study: whole drain about 38 minutes", text: "Knob to Travel. House water, drinking tank out: hot"}
+  - {id: water, min: [20, 38, 60], needs: [lids], src: "service study: whole drain about 38 minutes", text: "Knob to Travel. Drinking tank empty until nothing runs: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md)"}
   - {id: waste, min: [8, 13, 20], needs: [water], src: "sim/service J05", text: "Both waste tanks empty"}
-  - {id: inside, min: [6, 10, 20], needs: [water, bring], text: "Heaters, hob off; latches, windows; 12 L water to cab. **All out for good**"}
+  - {id: inside, min: [6, 10, 20], needs: [water, bring], text: "Climate units, hob off; latches, windows; 12 L water to cab. **All out for good**"}
   - {id: ladders, min: [8, 15, 25], needs: [inside, outside, waste], people: 2, text: "Window ladders onto the rack, tied"}
-  - {id: straps, min: [5, 10, 20], needs: [ladders], text: "Roof solar off, one minute, measure volts; house straps off. Somebody stays here now"}
+  - {id: straps, min: [5, 10, 20], needs: [ladders], text: "Inverters, house power, roof solar off, one minute, measure volts; house straps off. Somebody stays here now"}
   - {id: anchors, min: [18, 36, 60], needs: [straps], both: true, prepared: [3, 6, 12], text: "Six anchors out (staying: caps on, 6 minutes)"}
   - {id: prop, min: [3, 6, 12], needs: [anchors], text: "Steps in, neck prop out, rear jacks up"}
   - {id: bed, min: [10, 20, 35], needs: [prop], both: true, text: "Rest of packing part 1, strapped"}
@@ -27,14 +27,14 @@ leave:
   - {id: tyres, min: [6, 10, 16], needs: [hitch], src: "sim/service J14", text: "Tyres, wheel nuts"}
   - {id: part2, min: [10, 15, 25], needs: [hitch], text: "Packing part 2"}
   - {id: round, min: [3, 5, 10], needs: [tyres, part2], text: "Walk round, nobody inside. Go"}
-  - {id: scale, min: [15, 30, 60], needs: [round], text: "Scale: 12,250 lb at most, hitch 18.8% to 2,700 lb. Else do not drive"}
+  - {id: scale, min: [15, 30, 60], needs: [round], text: "Scale: 12,250 lb at most, hitch 18.8% to 2,700 lb, truck and its rear axle under the door label. Else do not drive"}
 road:       # ASSUMED: average speed with a limit of 55 mph; stop every 2 hours, 10 minutes with the garden pumps on (garden study) and 10 more for chocks and a look; wheel nuts after the first 50 miles
   mph: 45
   stop_every: 120
   stop: 20
   nuts: 10
-arrive:     # minutes from stopping until ready for the night: [quick, likely, slow]. Middles from reports/gate-4/faster-anchors.md on gate4/anchor-rule, its working choice: battery driver, dry and calm, and 18 minutes alone or 9 for two on top, because each anchor is pulled with a stand and not against the house (strap-bracket.md on gate4/strap-bracket). Only six places exist on the house. Two people: 2 minutes an anchor more than its table, because anchors are tested one at a time. Quick and slow: 0.78 and 1.29 of the middle, as in fast-setup.md
-  extra: [9, 15, 30]        # not in those pages: 5 minutes to measure volts before the first strap, ladders down from the rack, 5 L into each garden tank. ASSUMED
-  six, new ground:       {two: [119, 153, 197], alone: [171, 219, 283]}
-  six, waiting in the ground: {two: [102, 131, 169], alone: [136, 174, 224]}
+arrive:     # minutes from stopping until ready for the night: [quick, likely, slow]. Middles from reports/gate-4/faster-anchors.md and fast-setup.md on gate4/anchor-stand-in-plan (f7df8ef), its working choice: battery driver, stand, anchors before anybody goes in, 8 minutes for power off and volts included. Two people: 222 new, 185 waiting. alone = one works, one only watches: that branch gives 335 with today's machine; less 54 for the driver (204 - 150) is 281, less 110 for anchors that wait (204 - 94) is 225, CALCULATED here. Only six places can exist. Quick and slow: 0.78 and 1.29 of the middle, as in fast-setup.md
+  extra: [5, 10, 20]        # not in those pages: ladders down from the rack, 5 L into each garden tank. ASSUMED
+  six, new ground:       {two: [173, 222, 286], alone: [219, 281, 362]}
+  six, waiting in the ground: {two: [144, 185, 239], alone: [176, 225, 290]}
 bed_time: "22:00"

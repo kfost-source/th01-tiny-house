@@ -13,10 +13,10 @@
 | **Hissing or a strange smell, no smoke** | Out. In bed: by your bed window. Touch no switch, not even the red one | 6 |
 | **Somebody hurt** | Look: is the danger still there? | 11 |
 | Air alarm at the bed, everybody well, no smoke | Bed window wide open | 9 |
-| Everything dark, no smoke, no smell | Bed window wide open. Diesel heater running: out instead | 5 |
+| Everything dark, no smoke, no smell | Bed window wide open | 5 |
 | Getting cold in frost, or shore power gone in frost | Wake everybody. Go somewhere warm | 4 |
 | Getting hot | Children, old and ill people out first | 3 |
-| Storm warning, or gusts over 40 mph (18 m/s) forecast | To a solid building | 8 |
+| Storm warning, or gusts over 34 mph (15 m/s) forecast | To a solid building | 8 |
 | Water on the floor | Keep away from anything electric | [Water page](../routines/11-water.md) |
 | Water smells, tastes or looks wrong | No tap | 7 |
 | On the road: the house sways, a tyre bursts | Grip the wheel firmly, small slow movements, foot slowly off the pedal | 10, read it before |

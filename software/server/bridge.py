@@ -2,7 +2,7 @@
 """Runs on the home server between the gateway's serial cable and the message broker. Tells the screens what the controllers report, and carries one of three
 words back. Nothing in the house waits for this program. It keeps the messages for people who are out until the internet is there, and sends the sign of life.
     python3 bridge.py /etc/th01/bridge.yaml"""
-import collections, json, os, re, socket, sys, threading, time, urllib.request
+import json, os, re, socket, sys, threading, time, urllib.request
 from pathlib import Path
 import yaml
 HERE = Path(__file__).resolve().parent
@@ -10,7 +10,7 @@ sys.path[:0] = [str(HERE), str(HERE.parent / "network")]
 import limits, link, may_we as W, messages as M, todo as T  # noqa: E402
 SIG = yaml.safe_load((HERE / "signals.yaml").read_text(encoding="utf-8"))
 WORDS = ("HOME", "SAVER", "WINTER")
-AGAIN_S, BLIND_S, OLD_S = 15, 30, 40                      # everything is told again this often; the screens call a value unknown after OLD_S without it
+AGAIN_S, BLIND_S, OLD_S, AWAY_S = 15, 30, 40, 300                      # everything is told again this often; the screens call a value unknown after OLD_S without it
 topic = lambda name: f"th01/{next(d[name]['area'] for d in SIG.values() if name in d)}/{name}"
 SLOW = {topic(n) for n in SIG["number"]}                   # readings only every AGAIN_S, or two months of history would fill the disk; alarms, words and yes or no at once
 
@@ -48,8 +48,8 @@ def news(old, new):
 
 class Bridge:
     """All the thinking, without cable, broker or clock. `publish(topic, text)` and `write(bytes)` are given from outside."""
-    def __init__(self, publish, write, box=None, folder=None, up=time.monotonic):
-        self.last_mode = None; self.up, self.said, self.gusts, self.limits = up, W.Said(), collections.deque(maxlen=8000), limits.load()      # `up` only counts upwards: no wrong or set clock makes an old answer young
+    def __init__(self, publish, write, box=None, folder=None, up=lambda: time.clock_gettime(getattr(time, "CLOCK_BOOTTIME", time.CLOCK_MONOTONIC))):
+        self.last_mode = self.up_heard = None; self.up, self.said, self.gusts, self.limits = up, W.Said(), {}, limits.load()      # `up` only counts upwards: no wrong or set clock makes an old answer young
         self.publish, self.write, self.box, self.dir = publish, write, M.Outbox(box), folder; self.last_put = {}; self.v = {}; self.heard = None; self.told = {}; self.last_all = -1e9; self.lines = link.Lines(link.FROM_HOUSE); self.blind = self.started = None; self.backup_days = None; self.sent = {}; self.alive = None; self.full = False; self.prev = -1e9
     def save(self, name, obj):
         """Whole or not at all, also when the plug is pulled."""
@@ -80,11 +80,14 @@ class Bridge:
         elif new.get("emergency") or any(T.rule(a)[0] == T.DANGER for a in new["alarms"] or []):   # just started, in the middle of something bad
             for k in news({}, new): self.put(now, k)
         if new["alarms"] is None: new["alarms"] = []
+        u = self.up()
+        if self.up_heard is not None and u - self.up_heard > AWAY_S: self.said.forget("s", "t", "n")      # nobody knows whether the house has moved meanwhile
+        self.up_heard = u
         if new["mode"]:                                                      # another place, or another trip: what was told no longer counts
-            if new["mode"] == "TRAVEL" != self.last_mode: self.said.forget("s"); self.said.forget("n")
-            if self.last_mode == "TRAVEL" != new["mode"]: self.said.forget("t"); self.said.forget("n")
+            if new["mode"] == "TRAVEL" != self.last_mode: self.said.forget("s", "n")
+            if self.last_mode == "TRAVEL" != new["mode"]: self.said.forget("s", "t", "n")
             self.last_mode = new["mode"]
-        if new["wind"] is not None: self.gusts.append((self.up(), W.mph(new["wind"])))
+        if new["wind"] is not None: m = int(u // 60); self.gusts[m] = max(self.gusts.get(m, 0), W.mph(new["wind"] + SIG["number"]["wind"]["step"] / 2)); self.gusts = {k: g for k, g in self.gusts.items() if k > m - 60}      # the upper edge of the sensor's step
         self.v, self.heard = new, now
     def tick(self, now, hour):
         """Once a second."""
@@ -96,10 +99,12 @@ class Bridge:
         out = {t: "None" if x is None else ("ON" if x else "OFF") if type(x) is bool else str(len(x)) if isinstance(x, list) else str(x) or "none" for t, x in say.items()}
         for n in SIG["list"]:
             if topic(n) in say: out[topic(n) + "/words"] = json.dumps({"words": (self.v[n] or [])[:12]})
-        do = T.todo(self.v, None if self.heard is None and silent <= BLIND_S else silent, self.backup_days, hour, own=own)
+        try: do = T.todo(self.v, None if self.heard is None and silent <= BLIND_S else silent, self.backup_days, hour, own=own)
+        except Exception as e: do = [{"level": T.SOON, "title": f"This list has a fault ({type(e).__name__})", "do": "Read the panel by the door.", "card": ""}]
         out["th01/house/todo"] = json.dumps({"level": max([x["level"] for x in do], default=0), "count": len(do), "list": do}); out["th01/house/hears"] = "OFF" if blind else "ON"
         u = self.up()
-        for page, x in W.both(self.v, self.said, u, self.limits, max((g for t, g in self.gusts if u - t <= W.WIND_KEEP), default=None), blind).items(): out[f"th01/house/{page}"] = json.dumps(x, ensure_ascii=False)
+        seen = [g for k, g in self.gusts.items() if k > u // 60 - 60]
+        for page, x in W.both(self.v, self.said, u, self.limits, seen and (max(seen), len(seen)), blind).items(): out[f"th01/house/{page}"] = json.dumps(x, ensure_ascii=False)
         for k in (*W.TICKS, *W.NUMBERS): out[f"th01/house/said/{k}"] = self.said.show(u, k)
         every = now - self.last_all >= AGAIN_S
         for t, x in out.items():

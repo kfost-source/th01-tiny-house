@@ -7,12 +7,12 @@
 1. Shout, wake the others. Do not wait for an alarm. Everybody out, pets too if they are at hand. <!-- SAF-10, NO RULE -->
 2. **In bed: out by your bed window. Anywhere else: out by the nearest way with no smoke:** front door, bed windows, bath window. Go at the first sound.† <!-- interior, SAF-40, FM-P01, M-53 -->
 3. **Only a small pan on fire?** Hob off, lid on, never water, never carry the pan. Not out at once: everybody out.† <!-- NO RULE, SAF-10, FM-C25, M-53 -->
-4. **By window: lift the red flap, push the bar.** Nothing moves? Draw the three small red pulls, one after the other, push again. Still stuck: **the other window; the bed windows do not break.** A glass hammer (planned) hangs at the bath window, only if all else fails. Climb down the ladder backwards, one hand always on ladder or post. **The rear window has no ladder: use it last.** Fire or smoke under a window: take another. The heater's pipe beside the bath window's landing is hot. The bed windows are 2.3 m (7½ ft) up, the others about 1.8 m (6 ft): do not jump unless fire forces you.† <!-- SAF-40, M-53 -->
+4. **By window: lift the red flap, push the bar.** Nothing moves? Draw the three small red pulls, one after the other, push again. Still stuck: **the other window; the bed windows do not break.** A glass hammer (planned) hangs at the bath window, only if all else fails. Climb down the ladder backwards, one hand always on ladder or post. **The rear window has no ladder: use it last.** Fire or smoke under a window: take another. The bed windows are 2.3 m (7½ ft) up, the others about 1.8 m (6 ft): do not jump unless fire forces you.† <!-- SAF-40, M-53 -->
 5. Stay low. Shut the door behind you if you can. <!-- NO RULE -->
 6. Go far from the house, to the side the wind comes from. Battery smoke is poisonous. <!-- NO RULE, SAF-01 -->
-7. Call the emergency number (911 in the US). Say: **lithium battery, solar panels, diesel.** <!-- NO RULE -->
+7. Call the emergency number (911 in the US). Say: **lithium battery, solar panels.** <!-- NO RULE -->
 8. **Never fight a battery fire. Never go back in, also when the smoke has stopped.** <!-- brief -->
-9. Press the red switch only if you see smoke or fire and pass it on your way. **Smell or hissing only: never.**† <!-- electrical, M-39 -->
+9. Press the red switch only if you see smoke or fire and pass it on your way. **Smell, hissing or a gas alarm: never.**† <!-- electrical, M-39 -->
 
 **What the house does:** both fresh-air fans and the bed fan stop and stay off.* **Nobody goes back in** until the fire service or a qualified technician says so, not even when the noise stops.* <!-- M-28, SAF-45, M-41 -->
 

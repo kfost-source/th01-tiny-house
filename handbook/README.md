@@ -15,9 +15,9 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 | [6. Refrigerant leak](cards/6-refrigerant-leak.md) | [Unhitching](routines/6-unhitching.md) |
 | [7. Water that may be unsafe](cards/7-unsafe-water.md) | [Hitching](routines/7-hitching.md) |
 | [8. Storm warning](cards/8-storm-warning.md) | [Packing for moving day](routines/8-packing-the-truck.md), [The garden on the road](routines/9-garden-on-the-road.md), [Moving day on a clock](routines/10-moving-day-sheet.md) |
-| [9. Stale-air alarm](cards/9-stale-air-alarm.md) | |
-| [10. The house sways, or a tyre bursts](cards/10-sway-or-burst-tyre.md), for the cab | |
-| [11. Somebody is hurt](cards/11-somebody-hurt.md) | |
+| [9. Stale-air alarm](cards/9-stale-air-alarm.md) | [Shore power](routines/12-shore-power.md) |
+| [10. The house sways, or a tyre bursts](cards/10-sway-or-burst-tyre.md), for the cab | [Ground anchors](routines/16-anchors.md) |
+| [11. Somebody is hurt](cards/11-somebody-hurt.md) | [Plant food, acid and probes](routines/14-plant-food.md), [Tap water after a move](routines/15-water-after-a-move.md) |
 
 | Guides, to read at home |
 | --- |
@@ -31,7 +31,7 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 | Word | Means |
 | --- | --- |
 | Climate unit | One of the two machines that heat and cool the house by electricity |
-| Backup heater | The diesel heater. Only while everybody is awake |
+| 30, 20, 15 A | How much current the post's outlet gives; it stands on the outlet or its breaker |
 | Shore power, shore lead | Electricity from a post at the site, and its cable |
 | Knob: Home, Winter, Travel, Arrival | The switch that tells the house how to run |
 | Loop | One of the garden's three rounds of water: leaves, sun wall, roots |

@@ -52,6 +52,7 @@ def test_results_are_current():
 
 
 def test_rear_axle_by_hand():
-    """Whole load on the axle: 1,225 x 0.989 + 150 x 0.385 + 433 + 60 kg = 1,762 kg = 3,885 lb; a bare gas Ford has 7,230 - 2,880 = 4,350."""
-    a = L.axle(); assert a["full"] == pytest.approx(3885, abs=6) and a["left"]["Ford F-350 gas"][2] == pytest.approx(465, abs=6) and a["placed"] < a["full"]
-    assert min(v[1] for v in a["left"].values()) > 0        # every truck listed, bare, even if its published weight left the fuel out
+    """Whole load on the axle: 1,225 x 0.989 + 150 x 0.385 + 488 + 60 kg = 1,817 kg = 4,007 lb; a bare gas Ford has 7,230 - 2,880 = 4,350."""
+    a = L.axle(); assert a["full"] == pytest.approx(4007, abs=6) and a["left"]["Ford F-350 gas"][2] == pytest.approx(343, abs=6) and a["placed"] < a["full"]
+    short = {k for k, v in a["left"].items() if v[1] <= 0}; assert short == {"Ram 3500 diesel"}        # bare, if the published weight left the fuel out: with the heavier test gear this one is over, and the pages must say so
+    assert "falls 4 lb short" in (ROOT / "reports/gate-4/loading-plan.md").read_text(encoding="utf-8")

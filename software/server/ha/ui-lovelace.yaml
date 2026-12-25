@@ -87,35 +87,37 @@ views:
               - a weather radio, 162.400 to 162.550 MHz in the US, day and night. An ordinary radio does not receive it
               - somebody who can look: a neighbour, the camp office, a friend on the phone
 
-              **No gust is named?** Type one and a half times the strongest wind. **You find nothing?** Then the answer stays No.
+              **In mph.** Meters a second times 2.24, km/h times 0.62. **No gust is named?** Type one and a half times the strongest wind. **You find nothing?** Then the answer stays No.
 
-              It counts for 12 hours. To type the same number again, press Forget all answers first.
+              It counts for 8 hours. To type the same number again, press Forget all answers first.
       - cards:
           - {type: heading, heading: Look yourself and tick, icon: mdi:clipboard-check}
           - type: entities
             grid_options: {columns: full}
             show_header_toggle: false
             entities:
-              - {type: section, label: "No storm watch or warning, a solid building within 15 minutes is named, the vehicle is ready"}
+              - {type: section, label: "No storm or snowstorm forecast, watch or warning; a solid building within 15 minutes named; vehicle, water and phone ready"}
               - {entity: switch.th01_s_storm, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Every painted loop straight; ground firm, dry and level, no rain or ice until morning"}
+              - {type: section, label: "Every painted loop straight; ground firm, dry, level, no peat or loose fill; no rain or ice until morning"}
               - {entity: switch.th01_s_ground, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Unhitched, legs locked, prop under the neck, six anchors in and each pull-tested here"}
+              - {type: section, label: "Unhitched, legs locked, prop under the neck, six anchors pull-tested here, frame under 12 V to the ground"}
               - {entity: switch.th01_s_placed, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Both window ladders hang, both bed windows opened once, every way out clear"}
+              - {type: section, label: "Two people hung both window ladders, both bed windows opened once, ways out and air vents clear, no deep snow"}
               - {entity: switch.th01_s_ways, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Every alarm and the 30 mA sensor answered the test button"}
               - {entity: switch.th01_s_alarms, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Diesel heater off, and off all night. No electric heater on a 30 A post"}
-              - {entity: switch.th01_s_diesel, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "No flame, no diesel heater and no electric heater, all night"}
+              - {entity: switch.th01_s_heater, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Cold night: plugged into a 30 A post, road cleared, a warm building in walking distance"}
+              - {entity: switch.th01_s_post, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Cold night: the room climate unit blows warm"}
               - {entity: switch.th01_s_room, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Cold night: the garden climate unit blows warm"}
               - {entity: switch.th01_s_garden, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Cold night: alarm tested this evening, I see both green lamps NIGHT OK lit"}
               - {entity: switch.th01_s_lamps, name: I have looked, icon: mdi:eye-check-outline}
-          - {type: button, entity: button.th01_new_s, name: Forget all answers, icon: mdi:eraser, show_icon: false, grid_options: {columns: full, rows: 1}}
-          - {type: markdown, grid_options: {columns: full}, content: "An answer goes out by itself: after 12 to 14 hours, the place and the alarm test after a week, all of them when the knob goes to Travel or this server restarts. **This page lights no lamp and silences no alarm. The green lamps at the bed and the printed cards count more than it does.**"}
+          - {type: button, entity: button.th01_new_s, name: Forget all answers, icon: mdi:eraser, show_icon: false, tap_action: {action: perform-action, perform_action: button.press, target: {entity_id: button.th01_new_s}, confirmation: {text: "Empties every box and number of this page, on all screens."}}, grid_options: {columns: full, rows: 1}}
+          - {type: markdown, grid_options: {columns: full}, content: "An answer goes out by itself: after 8 hours, the green lamps after 14, the place and the alarm test after a week. All of them when the knob goes to or from Travel, when the house has not been heard for 5 minutes, or when this server restarts. **This page lights no lamp and silences no alarm. The green lamps at the bed and the printed cards count more than it does.**"}
   - title: Tow today?
     path: tow
     icon: mdi:truck-trailer
@@ -159,7 +161,7 @@ views:
               - a weather radio, 162.400 to 162.550 MHz in the US, day and night. An ordinary radio does not receive it
               - somebody who can look: a neighbour, the camp office, a friend on the phone
 
-              **No gust is named?** Type one and a half times the strongest wind. **You find nothing?** Then the answer stays No.
+              **In mph.** Meters a second times 2.24, km/h times 0.62. **No gust is named?** Type one and a half times the strongest wind. **You find nothing?** Then the answer stays No.
 
               The gust counts for 3 hours, the weights for a day.
       - cards:
@@ -170,17 +172,21 @@ views:
             entities:
               - {type: section, label: "No storm watch or warning on the whole way"}
               - {entity: switch.th01_t_storm, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "No ice and no snow on the whole way"}
+              - {entity: switch.th01_t_ice, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Packed by the loading plan; tanks, garden and dosing machine done by the list"}
               - {entity: switch.th01_t_packed, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Truck and its rear axle weighed: not over the numbers on its door label"}
+              - {entity: switch.th01_t_truck, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Tyre pressure and wheel nuts checked"}
               - {entity: switch.th01_t_wheels, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Hitched by the list to its end: lift test, pull test, brakes, lamps"}
+              - {type: section, label: "Hitched by day and dry, by the list to its end: lift test, pull test, brakes, lamps"}
               - {entity: switch.th01_t_hitched, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Walked round: nobody and no animal inside, windows shut, I see the READY lamp lit"}
               - {entity: switch.th01_t_walk, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Road dry, and no rain or ice on the way"}
+              - {type: section, label: "Road dry, and no rain on the way"}
               - {entity: switch.th01_t_dry, name: I have looked, icon: mdi:eye-check-outline}
-          - {type: button, entity: button.th01_new_t, name: Forget all answers, icon: mdi:eraser, show_icon: false, grid_options: {columns: full, rows: 1}}
+          - {type: button, entity: button.th01_new_t, name: Forget all answers, icon: mdi:eraser, show_icon: false, tap_action: {action: perform-action, perform_action: button.press, target: {entity_id: button.th01_new_t}, confirmation: {text: "Empties every box and number of this page, on all screens."}}, grid_options: {columns: full, rows: 1}}
           - {type: markdown, grid_options: {columns: full}, content: "An answer goes out by itself: after 3 to 4 hours, wheels and packing after a day, all of them after the trip or when this server restarts. **This page is no READY lamp. Only the lamp by the door and the paper list count.**"}
   - title: Energy
     path: energy

@@ -21,7 +21,7 @@ These things do not exist yet, so the answer is **stop: nobody can tow or sleep 
 
 1. Print the [cards](../README.md) and routines, one set for the front door, one for the bed. <!-- NO RULE -->
 2. Everyone sleeping there reads cards 0 to 9 and 11 aloud, every driver card 10. <!-- NO RULE -->
-3. Find and touch: red power switch, main water valve, heater stop, extinguisher, mode knob, alarm test buttons. Write their places on card 1.† <!-- SAF-41, M-39, M-53 -->
+3. Find and touch: red power switch, main water valve, extinguisher, mode knob, alarm test buttons. Write their places on card 1.† <!-- SAF-41, M-39, M-53 -->
 4. Try the [ways out](3-glass-and-shades.md): front door, bath window, both bed windows. **House level, chocked, legs locked, dry, calm, by day, a helper outside.** No ladder: do not climb, and **nobody sleeps in this house.**† <!-- SAF-16, SAF-40, M-53 -->
 5. Choose [where to park](2-where-to-park.md), and a second place. It needs drinking water: you arrive with only 20 L (5 gal), in the truck. <!-- guides -->
 6. Check the forecast for the road and every night against the table below. <!-- SAF-43, SAF-30 -->
@@ -30,8 +30,8 @@ These things do not exist yet, so the answer is **stop: nobody can tow or sleep 
 
 7. Truck, provisional: single rear wheels, rating 13,500 lb at most, payload on the door sticker 4,300 lb or more, rear axle rating less its weighed empty load 4,000 lb or more.* Do all of [Before driving off](../routines/2-before-driving-off.md), with [Hitching](../routines/7-hitching.md). About 2½ hours the evening before; on the day 4 for two, 5 to 6 alone with a helper: [clock](../routines/10-moving-day-sheet.md).* <!-- guides -->
 8. Drive 55 mph (88 km/h) at most, **on a wet road 35 mph (56 km/h), and 30 mph (48 km/h) in every bend.*** Nobody rides in the house. **Something in the road: brake, don't swerve. Swaying or burst tyre: card 10.** Wind: card 10. On your first trip wait for a calm day.*† <!-- SAF-03, SAF-30, guides, M-45 -->
-9. **Arrive at least 5 hours before sunset.** In mid-October about 1 pm: a start at 7 leaves some 80 miles (130 km). <!-- guides -->
-10. Do [Unhitching](../routines/6-unhitching.md) and [Arriving](../routines/1-arriving.md), two people: ladders and anchor tests need both. 3 to 4 hours for two, 4½ to 7 with one and a helper. Wet ground: anchors **before** anyone goes in.*† <!-- guides, SAF-17, M-45 -->
+9. **Arrive at least 5½ hours before sunset,** one with a helper 6½. Mid-October: about 12:30, some 50 miles (80 km). <!-- guides -->
+10. Do [Unhitching](../routines/6-unhitching.md) and [Arriving](../routines/1-arriving.md), two people: ladders and anchor tests need both. About 4 hours for two, 5 with one and a helper. [Anchors](../routines/16-anchors.md) **before** anyone goes in.*† <!-- guides, SAF-17, M-45 -->
 11. Too late, dark, rain or wind? Stay hitched, drive on or sleep elsewhere. Unhitched and an anchor fails? Nobody sleeps here; hitch again only by day, dry, in low wind.*† <!-- SAF-17, M-45 -->
 
 ## The first evening
@@ -49,10 +49,10 @@ These things do not exist yet, so the answer is **stop: nobody can tow or sleep 
 
 | Forecast or fact | Do |
 | --- | --- |
-| Gusts over 40 mph (18 m/s)* | Sleep elsewhere: the bed windows may not open |
+| Gusts over 34 mph (15 m/s)* | Sleep elsewhere |
 | Gusts of 50 mph (22 m/s), or a storm watch* | Everybody leaves early for a solid building. Card 8 |
 | An anchor does not hold | Sleep elsewhere |
-| Low, on battery: under 50 °F (10 °C). On shore power: low under 5 °F (-15 °C); room unit only, 23 °F (-5 °C); garden unit only or none, any frost* | Sleep elsewhere |
+| Low under 50 °F (10 °C) on battery, a 20 or 15 A outlet, or with the garden unit only or none. On a 30 A post: 5 °F (-15 °C); room unit only, 23 °F (-5 °C)* | Sleep elsewhere |
 | 86 °F (30 °C) or more | Nobody stays who cannot leave alone, no pet either. Card 3 |
 
 ---

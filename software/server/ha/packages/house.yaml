@@ -57,7 +57,7 @@ automation:
   - id: house_forecast
     alias: House forecast from a weather service
     # does nothing as delivered: there is no weather.house_forecast until the owner adds a service and gives it this name. Such a service learns where the house stands.
-    # Only a forecast that starts now and covers the next 12 hours is handed on, and gusts only when every hour has one. What is typed in on the page counts beside it; the worse one wins
+    # Only a forecast that starts now and covers the next 12 hours is handed on, and gusts only when every hour has one. It can only make an answer worse: somebody must still type the forecast in, because this one ends after 14 hours and may have a gap
     triggers: [{trigger: time_pattern, minutes: "/30"}, {trigger: state, entity_id: weather.house_forecast}]
     conditions: "{{ states('weather.house_forecast') not in ['unknown', 'unavailable'] }}"
     actions:

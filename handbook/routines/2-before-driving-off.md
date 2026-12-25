@@ -10,15 +10,15 @@
 
 - [ ] **Both waste tanks empty, always.** What the drain leaves, 5 L (1.3 gal) at most in each: more makes the house swing.* <!-- SAF-05, guides -->
 - [ ] Belongings into [the truck](8-packing-the-truck.md): 265 lb (120 kg). The rest by the loading plan at the door.*† **Anchors, neck prop, window ladders and drinking water stay in place until everybody is up and out on the day.** <!-- SAF-38, SAF-17, SAF-40, M-47, guides -->
-- [ ] No full diesel can inside.† <!-- SAF-42, M-38 -->
 
 **Inside**
 
-- [ ] Backup heater off and cold before doors stand open. Hob off. <!-- controls, SAF-42 -->
-- [ ] Knob to Travel. **Water heater's breaker off the evening before; its water still scalds next morning. [Drain](11-water.md) the house's water, not the garden's.** **Drinking tank empty,** **both waste tanks empty.** <!-- SAF-34, SAF-05, SAF-22, controls, guides -->
+- [ ] Climate units and hob off. <!-- controls -->
+- [ ] Knob to Travel. **Water heater's breaker off the evening before; its water still scalds next morning. House water, not the garden's: mild all the way, [page 15](15-water-after-a-move.md); frost possible, [page 11](11-water.md).** **Drinking tank and both waste tanks: house level, every drain open until a minute after the last run, then shut.** A part-full tank swings the house most.* <!-- SAF-34, SAF-05, SAF-22, controls, guides -->
 - [ ] **Garden:** [its own page](9-garden-on-the-road.md). Tanks pumped down to 25 L (7 gal), **never the water at the roots.** Not shown yet that the pumps can feed plants from tanks this low: until then do not tow.* <!-- controls, guides -->
 - [ ] Dosing machine parked and empty, bottles closed and locked, tray dry. Refrigerator stays on. <!-- dosing, SAF-15, controls -->
-- [ ] Every latch, window, vent and skylight shut. <!-- SAF-05 -->
+- [ ] Every latch, vent, skylight, **every window and both doors shut:** one left open to the wind nearly doubles the pull on the garden glass.* <!-- SAF-05, windows -->
+- [ ] Garden window fogged **between** its panes? Its seal has failed: no drive in strong wind or frost until it is replaced.* <!-- windows -->
 
 **Outside**
 
@@ -32,6 +32,7 @@
 
 - [ ] Total shown: 12,250 lb (5,557 kg) or less. <!-- SAF-05 -->
 - [ ] **Level ground.** Hitch weight: **not under 18.8% of the house's weight, not over 2,700 lb (1,225 kg).***† At 12,000 lb that is 2,256 to 2,700 lb. Else do not drive. <!-- SAF-38, M-47, guides -->
+- [ ] **Truck's rear axle and whole truck: not over the numbers on its door label.** Else do not drive. <!-- SAF-38, guides -->
 - [ ] Too much? Move things from front to rear, never past 295 lb (134 kg) there. Then weigh again. <!-- SAF-38, guides -->
 
 **Go**
@@ -44,4 +45,4 @@
 - [ ] After 50 miles: wheel nuts again. <!-- SAF-31 -->
 
 ---
-\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-38, M-42, M-43, M-45 and M-47 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-42, M-43, M-45 and M-47 in the [list](../../interfaces/mismatches.md).

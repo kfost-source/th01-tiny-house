@@ -484,7 +484,7 @@ mqtt:
     availability_topic: th01/house/bridge
     device: *id001
   switch:
-  - name: No storm watch or warning, a solid building within 15 minutes is named, the vehicle is ready
+  - name: No storm or snowstorm forecast, watch or warning; a solid building within 15 minutes named; vehicle, water and phone ready
     unique_id: th01_s_storm
     state_topic: th01/house/said/s_storm
     command_topic: ask/mode
@@ -496,7 +496,7 @@ mqtt:
     payload_off: SAY s_storm OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: Every painted loop straight; ground firm, dry and level, no rain or ice until morning
+  - name: Every painted loop straight; ground firm, dry, level, no peat or loose fill; no rain or ice until morning
     unique_id: th01_s_ground
     state_topic: th01/house/said/s_ground
     command_topic: ask/mode
@@ -508,7 +508,7 @@ mqtt:
     payload_off: SAY s_ground OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: Unhitched, legs locked, prop under the neck, six anchors in and each pull-tested here
+  - name: Unhitched, legs locked, prop under the neck, six anchors pull-tested here, frame under 12 V to the ground
     unique_id: th01_s_placed
     state_topic: th01/house/said/s_placed
     command_topic: ask/mode
@@ -520,7 +520,7 @@ mqtt:
     payload_off: SAY s_placed OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: Both window ladders hang, both bed windows opened once, every way out clear
+  - name: Two people hung both window ladders, both bed windows opened once, ways out and air vents clear, no deep snow
     unique_id: th01_s_ways
     state_topic: th01/house/said/s_ways
     command_topic: ask/mode
@@ -544,16 +544,28 @@ mqtt:
     payload_off: SAY s_alarms OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: Diesel heater off, and off all night. No electric heater on a 30 A post
-    unique_id: th01_s_diesel
-    state_topic: th01/house/said/s_diesel
+  - name: No flame, no diesel heater and no electric heater, all night
+    unique_id: th01_s_heater
+    state_topic: th01/house/said/s_heater
     command_topic: ask/mode
     retain: false
     availability_topic: th01/house/bridge
     device: *id001
-    default_entity_id: switch.th01_s_diesel
-    payload_on: SAY s_diesel ON
-    payload_off: SAY s_diesel OFF
+    default_entity_id: switch.th01_s_heater
+    payload_on: SAY s_heater ON
+    payload_off: SAY s_heater OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: 'Cold night: plugged into a 30 A post, road cleared, a warm building in walking distance'
+    unique_id: th01_s_post
+    state_topic: th01/house/said/s_post
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_post
+    payload_on: SAY s_post ON
+    payload_off: SAY s_post OFF
     state_on: 'ON'
     state_off: 'OFF'
   - name: 'Cold night: the room climate unit blows warm'
@@ -604,6 +616,18 @@ mqtt:
     payload_off: SAY t_storm OFF
     state_on: 'ON'
     state_off: 'OFF'
+  - name: No ice and no snow on the whole way
+    unique_id: th01_t_ice
+    state_topic: th01/house/said/t_ice
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_t_ice
+    payload_on: SAY t_ice ON
+    payload_off: SAY t_ice OFF
+    state_on: 'ON'
+    state_off: 'OFF'
   - name: Packed by the loading plan; tanks, garden and dosing machine done by the list
     unique_id: th01_t_packed
     state_topic: th01/house/said/t_packed
@@ -614,6 +638,18 @@ mqtt:
     default_entity_id: switch.th01_t_packed
     payload_on: SAY t_packed ON
     payload_off: SAY t_packed OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: 'Truck and its rear axle weighed: not over the numbers on its door label'
+    unique_id: th01_t_truck
+    state_topic: th01/house/said/t_truck
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_t_truck
+    payload_on: SAY t_truck ON
+    payload_off: SAY t_truck OFF
     state_on: 'ON'
     state_off: 'OFF'
   - name: Tyre pressure and wheel nuts checked
@@ -628,7 +664,7 @@ mqtt:
     payload_off: SAY t_wheels OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: 'Hitched by the list to its end: lift test, pull test, brakes, lamps'
+  - name: 'Hitched by day and dry, by the list to its end: lift test, pull test, brakes, lamps'
     unique_id: th01_t_hitched
     state_topic: th01/house/said/t_hitched
     command_topic: ask/mode
@@ -652,7 +688,7 @@ mqtt:
     payload_off: SAY t_walk OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: Road dry, and no rain or ice on the way
+  - name: Road dry, and no rain on the way
     unique_id: th01_t_dry
     state_topic: th01/house/said/t_dry
     command_topic: ask/mode
