@@ -473,6 +473,14 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** no lawyer was asked, license texts were read as summaries, pictures were not looked at one by one.
 - **Files:** `LICENSES/README.md`, `REUSE.toml`, `THIRD-PARTY.md`, `tools/license_check.py`, `reports/gate-4/release-licenses.md`.
 
+## Places that allow a self-built house on wheels (2026-12-25)
+
+- **Result:** eight places with a rule were read, none fits today's design without changes or an answer from the office. Placer County, California, is the most promising. **An outside inspector's label for NFPA 1192 is the paper to go for** (five of eight); the park model label (seven of eight) is probably closed to a house this small and narrow.
+- **Off the grid is possible for power, not for water and sewer.** Fire zones can ask for a fire-resisting outer skin and sprinklers, which we do not have.
+- **Next:** when contact is allowed, ask Pacific West and NOAH first, about the battery above all.
+- **Unproven:** read as summaries; nobody was asked; the standards are unread.
+- **Files:** `reports/gate-3/places-that-allow-it.md`.
+
 ## Places to stand, and home wall batteries (2026-12-25)
 
 - **Result:** no place is confirmed to take this house; many parks want a seal that a self-built house cannot get. Seattle, Atlanta and Denver do not allow living in it on a house lot, by the texts read; Phoenix and Minneapolis are not established.

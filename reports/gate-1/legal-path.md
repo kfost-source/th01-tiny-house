@@ -68,7 +68,7 @@ Scores 1 (poor) to 5 (good) are ASSUMED judgments. Weights: moves freely 30%, ho
 
 ## Where people may live in it
 
-These examples were chosen because their sources could be read, and to show how differently places treat the same house. They are not a recommendation of where to go.
+**Newer and longer:** [eight places that allow it](../gate-3/places-that-allow-it.md). These examples were chosen because their sources could be read, and to show how differently places treat the same house. They are not a recommendation of where to go.
 
 | Place | What we found | What it means for TH-01 |
 | --- | --- | --- |
