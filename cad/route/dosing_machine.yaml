@@ -1,0 +1,98 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0 AND CERN-OHL-P-2.0
+# Light model of the Nutrient Dosing Machine 3.11.0. Its sizes are taken from that design, Copyright 2026 Kurt Foster, CERN-OHL-P-2.0.
+# The machine is not changed here. This is a simplified copy of its outside with the larger parts behind its windows: no screws, cables, hoses, small fittings or labels. The windows are a little smaller than the real ones, so that latch and lock sit on the door frame.
+#
+# Axes of the numbers below are the machine's own, mm: x from the screen end to the outlet end, y from the front door to the rear panel, z from the floor under its wheels.
+# add, cut: box: low corner, high corner. cyl: axis, the two other coordinates of the axis in the order x y z, radius, from, to. pipe: radius, bend radius, points. taper: low rectangle x0 y0 x1 y1 z, high rectangle.
+# copies: shift of each copy. carries: names of the machine's own parts whose weight is in this one, as patterns. What no part carries is in the frame.
+machine: {version: 3.11.0, empty_kg: 162.5, center: [437, 274, 512], label: CALCULATED, basis: "layout3_results.json: 157.5 kg modelled and 5 kg allowance; without any liquid"}
+envelope: {low: [-25.6, -29.2, 0], high: [971.8, 581.7, 1080.8], basis: "layout3_parts.json; the published length 997.1 mm goes from the stop button to the handle"}
+place:
+  plan: gooseneck-7400
+  block: dosing machine
+  turn: 180                         # about the vertical. 180: front door to the walkway, outlets toward the truck
+  corner: [-25.6, -28, 972.8, 582.3]        # x0 y0 x1 y1 of the machine that is laid into the block, as in dosing_hold.yaml
+  floor: 0                          # the block's low z is the height of the floor under the wheels
+  noted: [3206, 4203, 50, 660, 175, 1255]     # used only where the plan file is missing. Floor plan 5 as announced on 2026-12-25: 450 mm further forward than plan 4 and 45 mm toward the walkway
+
+parts:
+  - {n: 3001, name: "Frame of 25 mm square and 40 x 25 mm base tubes, stainless", finish: FIN-ALU-MILL, carries: ["rail (front|rear)", "^Post ", "^(Base|Top) cross", "cross tube", "^Scale beam", "adapter plate"],
+     add: [[box, 20,0,168, 910,25,208], [box, 20,60,168, 910,85,208], [box, 20,475,168, 910,500,208], [box, 20,535,168, 910,560,208],
+           [box, 20,25,168, 45,60,208], [box, 20,85,168, 45,475,208], [box, 20,500,168, 45,535,208], [box, 170,25,168, 195,60,208], [box, 170,85,168, 195,475,208], [box, 170,500,168, 195,535,208],
+           [box, 380,25,168, 405,60,208], [box, 380,85,168, 405,475,208], [box, 380,500,168, 405,535,208], [box, 620,25,168, 645,60,208], [box, 620,85,168, 645,475,208], [box, 620,500,168, 645,535,208],
+           [box, 885,25,168, 910,60,208], [box, 885,85,168, 910,475,208], [box, 885,500,168, 910,535,208],
+           [box, 170,0,208, 195,25,984], [box, 885,0,208, 910,25,984], [box, 170,535,208, 195,560,984], [box, 885,535,208, 910,560,984],
+           [box, 195,0,317, 885,25,342], [box, 195,535,317, 885,560,342], [box, 195,0,757, 885,25,782], [box, 195,535,757, 885,560,782],
+           [box, 170,0,984, 910,25,1009], [box, 170,535,984, 910,560,1009], [box, 170,25,984, 195,535,1009], [box, 885,25,984, 910,535,1009],
+           [box, 603,25,317, 628,535,342], [box, 360,25,767, 380,535,782], [box, 542,25,767, 562,535,782],
+           [box, 17.5,-21,158, 127.5,85,168], [box, 17.5,475,158, 127.5,581,168], [box, 802.5,-21,158, 912.5,85,168], [box, 802.5,475,158, 912.5,581,168]],
+     cut: [[box, 19,2,170, 911,23,206], [box, 19,62,170, 911,83,206], [box, 19,477,170, 911,498,206], [box, 19,537,170, 911,558,206]],
+     points: {base tube front screen end: [20,0,168], base tube front outlet end: [910,0,168], base tube rear screen end: [20,560,168], base tube rear outlet end: [910,560,168]}}
+  - {n: 3002, name: "Ballast plate, 5 mm steel", finish: FIN-STEEL-ZINC, carries: ["^Ballast plate"], add: [[box, 134,-1,163, 796,561,168]]}
+  - {n: 3003, name: "Caster 125 mm with brake, on its rubber pad", finish: FIN-RUBBER-BLACK, carries: ["^Caster \\d", "^Caster rubber"], copies: [[0,0,0], [0,515,0], [785.2,0,0], [785.2,515,0]],
+     add: [[box, 21.6,-20.9,138.5, 123.4,65.9,158], [box, 60,3,62.5, 112,52,138.5], [cyl, y, 112.1,62.5, 62.5, 8,48]], points: {wheel center: [112.1,8,62.5]}}
+  - {n: 3004, name: Tank shelf, finish: FIN-ALU-MILL, carries: ["^Tank shelf"], add: [[box, 195,0,342, 885,560,345]]}
+  - {n: 3005, name: Drip tray pan, finish: FIN-ALU-MILL, carries: ["^Drip tray pan", "^Tray slide", "^Tray (rear|stop|end)"], add: [[box, 204.3,26.4,211, 875.7,533.6,311.6]], cut: [[box, 206.8,28.9,213.5, 873.2,531.1,312]]}
+  - {n: 3006, name: Drip tray front with handle, finish: FIN-SKIN-WHITE, carries: ["^Drip tray front", "^Tray (handle|front)"],
+     add: [[box, 197.6,6,210.6, 882.4,18,313.4], [box, 471.3,-29.2,257.3, 628.7,-19,274.7], [box, 471.3,-19,257.3, 481.3,6,274.7], [box, 618.7,-19,257.3, 628.7,6,274.7]], cut: [[box, 230,5,214, 250,19,234]]}
+  - {n: 3007, name: "Drain valve of the drip tray, worked by hand", finish: FIN-ALU-MILL, carries: ["^Tray drain"], add: [[box, 233,-12,217, 247,26.4,231], [box, 234.7,-22.8,219.5, 264.2,-12,228.5]]}
+  - {n: 3010, name: Mounting plate behind the control box, finish: FIN-SKIN-WHITE, carries: ["^Enclosure mounting"], add: [[box, 167,0,208, 170,560,1009]]}
+  - {n: 3011, name: Rear panel, finish: FIN-SKIN-WHITE, carries: ["^Rear skin"], add: [[box, 170,560,208, 910,562,1009]], cut: [[cyl, y, 230,594, 14, 559,563]]}
+  - {n: 3012, name: Outlet panel, finish: FIN-SKIN-WHITE, carries: ["^Outlet panel"], add: [[box, 910,0,208, 913,560,624]],
+     cut: [[cyl, x, 70,372, 13.5, 909,914], [cyl, x, 175,372, 13.5, 909,914], [cyl, x, 280,372, 13.5, 909,914], [cyl, x, 385,372, 13.5, 909,914], [cyl, x, 490,372, 13.5, 909,914],
+           [cyl, x, 70,492, 13.5, 909,914], [cyl, x, 175,492, 13.5, 909,914], [cyl, x, 280,492, 13.5, 909,914], [cyl, x, 385,492, 13.5, 909,914]]}
+  - {n: 3013, name: Top deck, finish: FIN-SKIN-WHITE, carries: ["^Top deck"], add: [[box, 170,0,1009, 910,560,1012]],
+     cut: [[cyl, z, 279,280, 85, 1008,1013], [cyl, z, 461,280, 85, 1008,1013], [cyl, z, 643,280, 85, 1008,1013], [cyl, z, 823,275, 49, 1008,1013], [cyl, z, 823,380, 49, 1008,1013], [cyl, z, 823,485, 49, 1008,1013]]}
+  - {n: 3014, name: "Front door, frame with latch and key lock", finish: FIN-RUBBER-BLACK, carries: ["^Front door (frame|latch|key|hinge)"],
+     add: [[box, 171.3,-10,316.3, 908.7,-1,1007.7], [box, 860,-28,440, 876,-10,488], [cyl, y, 868,714, 15.4, -19.3,-10]], cut: [[box, 198,-11,343, 847,0,981]], points: {hinge side foot: [171.3,-10,316.3], free side foot: [908.7,-10,316.3]}}
+  - {n: 3015, name: Front door window, finish: FIN-GLASS, carries: ["^Front door window"], add: [[box, 198,-6,343, 847,-2,981]]}
+  - {n: 3016, name: "Service door, frame with latch and key lock", finish: FIN-RUBBER-BLACK, carries: ["^Service door (frame|latch|key|hinge)"],
+     add: [[box, 911,1.3,626.3, 920,558.7,1007.7], [box, 920,510,650, 938,526,698], [cyl, x, 42,674, 15.4, 920,929.3]], cut: [[box, 910,19.8,698, 921,540.2,989.2]]}
+  - {n: 3017, name: Service door window, finish: FIN-GLASS, carries: ["^Service door window"], add: [[box, 912,19.8,698, 916,540.2,989.2]]}
+  - {n: 3018, name: Push handle at the outlet end, finish: FIN-ALU-MILL, carries: ["^(Push handle|Handle grip) outlet"],
+     add: [[box, 885.4,5.4,1012, 910.6,74.6,1016], [box, 885.4,485.4,1012, 910.6,554.6,1016], [pipe, 12.5, 20, [898,40,1014], [898,40,1030], [956,40,1064], [956,520,1064], [898,520,1030], [898,520,1014]], [cyl, y, 956,1064, 16, 130,430]]}
+  - {n: 3019, name: Push handle at the screen end, finish: FIN-ALU-MILL, carries: ["^(Push handle|Handle grip) screen"],
+     add: [[box, 169.4,5.4,1012, 194.6,74.6,1016], [box, 169.4,485.4,1012, 194.6,554.6,1016], [pipe, 12.5, 20, [182,40,1014], [182,40,1030], [60,40,1064], [60,520,1064], [182,520,1030], [182,520,1014]], [cyl, y, 60,1064, 16, 130,430]]}
+  - {n: 3020, name: Lifting eye, finish: FIN-ALU-MILL, carries: ["^Lift eye"], copies: [[0,0,0], [0,370,0], [716,0,0], [716,370,0]], add: [[cyl, z, 182,95, 12.5, 1012,1024], [cyl, x, 95,1042, 21.9, 177,187]], cut: [[cyl, x, 95,1042, 12, 176,188]]}
+  - {n: 3021, name: Signal light on top, finish: FIN-GLASS, carries: ["^Beacon"], add: [[cyl, z, 215,500, 26, 1012,1026], [cyl, z, 215,500, 22.7, 1026,1056]], cut: [[box, 169,485,1011, 195,555,1016.1]]}
+  - {n: 3022, name: "Stock tank A, B or C with lid, 4 L cone at the bottom", finish: FIN-RUBBER-BLACK, carries: ["^TK-[ABC] ", "^Fill collar", "^LT-[ABC]", "^HV-", "^Outlet elbow"], copies: [[0,0,0], [182,0,0], [364,0,0]],
+     add: [[taper, 249,250,309,310,679, 190,93,368,467,801], [box, 190,93,801, 368,467,975], [cyl, z, 279,280, 70, 975,997], [cyl, z, 279,280, 82.6, 997,1035]], points: {middle of the lid: [279,280,1035]}}
+  - {n: 3023, name: "Acid bottle 4.4 L, body", finish: FIN-SKIN-WHITE, carries: ["^BT-D", "^Acid scale", "^WT-02"], add: [[box, 743.5,28.5,803, 883.5,216.5,1009], [box, 773.3,60,785, 853.7,140,803]]}
+  - {n: 3024, name: "Cover over the acid bottle, key locked", finish: FIN-SKIN-WHITE, carries: ["^Acid cover"], add: [[box, 737.3,19.3,1012, 884.2,221.7,1047]]}
+  - {n: 3025, name: "Bottle 1 L in its cup: strength, pH up, spare", finish: FIN-SKIN-WHITE, carries: ["^BT-[EUS]"], copies: [[0,0,0], [0,105,0], [0,210,0]], add: [[cyl, z, 823,275, 52, 785,845], [cyl, z, 823,275, 47.6, 845,1018.5], [cyl, z, 823,275, 32, 1018.5,1036.6]]}
+  - {n: 3026, name: Shelf under the bottles, finish: FIN-ALU-MILL, carries: ["^Cartridge shelf"], add: [[box, 740,0,782, 885,560,785]]}
+  - {n: 3027, name: "Work top for calibration, cups not drawn", finish: FIN-RUBBER-BLACK, carries: ["^Work top", "^Calibration cup"], add: [[box, 211.3,23.3,1012, 735.7,182.7,1020]]}
+  - {n: 3028, name: Stirring paddle in its clips, finish: FIN-SKIN-WHITE, carries: ["^Stirring", "^Paddle"], add: [[box, 260.8,471.8,1020.3, 602,538.2,1037.7], [box, 391,491.8,1012, 409,518.2,1020.3], [box, 551,491.8,1012, 569,518.2,1020.3]]}
+  - {n: 3030, name: "Control box, closed, as one block with its mount", finish: FIN-SKIN-WHITE, carries: ["^Enclosure$", "^Back panel", "^PLC", "^(CB|SR|WD|K|TE|OS|SP|PS-02|F)-?\\d?", "^Slotted duct"], group: Control box, add: [[box, 11,79.7,403.7, 150,480.3,1004.3], [box, 150,200,500, 167,360,900]]}
+  - {n: 3031, name: Door of the control box, finish: FIN-SKIN-WHITE, carries: ["^Enclosure door", "^Door lock"], add: [[box, 0,81,405, 11,479,1003]], points: {hinge side foot: [0,479,405], free side foot: [0,81,405]}}
+  - {n: 3032, name: Screen, finish: FIN-RUBBER-BLACK, carries: ["^HMI"], add: [[box, -6.5,149.6,762.8, 0,410.4,955.2]]}
+  - {n: 3033, name: Yellow cup of the stop button, finish: FIN-SPACE-POWER, carries: ["^E-stop recess"], add: [[cyl, x, 395,607, 57.4, -2.4,0]]}
+  - {n: 3034, name: Red stop button, finish: FIN-SPACE-POWER, carries: ["^E-stop, "], add: [[cyl, x, 395,607, 21.6, -25.6,-2.4]], points: {button face: [-25.6,395,607]}}
+  - {n: 3035, name: Main switch, finish: FIN-RUBBER-BLACK, carries: ["^QS-1"], add: [[box, -4.5,376.8,445.8, 0,453.2,522.2], [cyl, x, 415,484, 28.9, -25,-4.5]]}
+  - {n: 3036, name: "Lamp: alarm, check or ready", finish: FIN-GLASS, carries: ["^Lamp (ALARM|CHECK|READY)"], copies: [[0,0,0], [0,55,0], [0,110,0]], add: [[cyl, x, 150,694, 16, -4.6,0], [cyl, x, 150,694, 12, -12.2,-4.6]]}
+  - {n: 3037, name: Reset button, finish: FIN-ALU-MILL, carries: ["^Reset button"], add: [[cyl, x, 190,607, 16, -9,0]]}
+  - {n: 3038, name: Sun hood pushed in over the screen, finish: FIN-RUBBER-BLACK, carries: ["^Sun hood"], add: [[box, 3.6,107.6,1004.3, 141.9,452.4,1007], [box, 1.5,250,1004.3, 6,310,1013]]}
+  - {n: 3039, name: "Care cabinet with gloves, goggles and buffers", finish: FIN-SKIN-WHITE, carries: [], group: Care cabinet, add: [[box, 15,485.2,373.2, 167,556.8,834.8], [cyl, x, 500,604, 13, -4,15]]}
+  - {n: 3040, name: Mains adapter on its tray, finish: FIN-RUBBER-BLACK, carries: [], group: Power, add: [[box, 23.4,164.4,218, 167,398.6,238], [box, 39.5,172,238, 144.5,392,272.2]]}
+  - {n: 3041, name: Four probe boxes under their cover, finish: FIN-SKIN-WHITE, carries: ["^Probe box (AT-0[123]|tray|splash)"], add: [[box, 21.5,445.5,208, 165.5,554.5,370.5]]}
+  - {n: 3042, name: Fifth probe box on its shelf, finish: FIN-SKIN-WHITE, carries: ["^Probe box"], add: [[box, 25.6,149.6,295.6, 167,274.4,333.6], [box, 27.6,142,333.6, 91.4,282,376.4]]}
+  - {n: 3043, name: "Water wand with its hose hanging down, hose loop not drawn", finish: FIN-RUBBER-BLACK, carries: ["^Wand"], add: [[cyl, z, 75,40, 14, 998,1040], [cyl, z, 75,40, 7, 300,998]]}
+  - {n: 3050, name: "Mixing tank 19 L on its weighing plate", finish: FIN-SKIN-WHITE, carries: ["^TK-M", "^WT-01"], add: [[box, 408.7,88.8,375, 716.1,472.2,380], [box, 408.7,88.8,380, 716.1,472.2,615], [cyl, z, 561.4,308.8, 96, 615,633.9]]}
+  - {n: 3051, name: Break tank for house water, finish: FIN-SKIN-WHITE, carries: [], group: Break tank, add: [[box, 414.3,476.3,345, 733.7,552.7,534]]}
+  - {n: 3052, name: Wall between the wet side and the valves, finish: FIN-ALU-MILL, carries: ["^Bay divider"], add: [[box, 737,25,345, 740,535,757]]}
+  - {n: 3053, name: "Batch pump or water pump, 24 V", finish: FIN-RUBBER-BLACK, carries: [], group: Pumps, copies: [[0,0,0], [0,0,116]], add: [[box, 224.3,140.8,351.8, 327.7,198,451.7], [box, 235.4,198,356.4, 316.6,331,437.6]]}
+  - {n: 3054, name: Flow cell with three probes, finish: FIN-GLASS, carries: ["^FC-01"], add: [[box, 208,52,345, 398,110,446], [cyl, z, 238,81, 15, 446,532], [cyl, z, 303,81, 15, 446,532], [cyl, z, 368,81, 15, 446,492]]}
+  - {n: 3055, name: Outlet check cell with two probes, finish: FIN-GLASS, carries: ["^OC-01"], add: [[box, 604,13,345, 716,67,446], [cyl, z, 634,40, 15, 446,532], [cyl, z, 688,40, 15, 446,492]]}
+  - {n: 3056, name: "Box with the three stock pumps", finish: FIN-SKIN-WHITE, carries: ["^DB-01", "^DP-[ABC]", "^SB-1"], add: [[box, 205,72,644, 715,140,764], [box, 240,30.8,670.4, 318,72,737.6], [box, 422,30.8,670.4, 500,72,737.6], [box, 604,30.8,670.4, 682,72,737.6]]}
+  - {n: 3057, name: "Box with the four small pumps for acid, pH up and strength", finish: FIN-SKIN-WHITE, carries: ["^DB-02", "^DP-[DEFU]"], add: [[box, 765,30,644, 835,530,756.5], [box, 835,83,670.4, 876.2,161,737.6], [box, 835,172,672.5, 870,224,735.5], [box, 835,236,670.4, 876.2,314,737.6], [box, 835,354,672.5, 870,406,735.5]]}
+  - {n: 3058, name: "Valve manifold, lower or upper", finish: FIN-SKIN-WHITE, carries: ["^MF-01", "^Manifold"], copies: [[0,0,0], [0,0,119.7]], add: [[box, 742.3,45,351.8, 776.7,515,392.2]]}
+  - {n: 3059, name: "Motor ball valve of an outlet, 1 to 9", finish: FIN-RUBBER-BLACK, carries: ["^ZV-\\d motor"], copies: [[0,0,0], [0,105,0], [0,210,0], [0,315,0], [0,420,0], [0,0,120], [0,105,120], [0,210,120], [0,315,120]],
+     add: [[box, 776.7,54,356, 845,86,388], [box, 795,60,388, 830,80,394], [box, 778.4,39,394, 848.3,101,448.6]]}
+  - {n: 3060, name: "Outlet 1 to 9, bulkhead for 1/2 in tube", finish: FIN-SKIN-WHITE, carries: ["^ZV-\\d (outlet|tube)"], copies: [[0,0,0], [0,105,0], [0,210,0], [0,315,0], [0,420,0], [0,0,120], [0,105,120], [0,210,120], [0,315,120]],
+     add: [[cyl, x, 70,372, 6.35, 845,880], [cyl, x, 70,372, 13, 880,913], [cyl, x, 70,372, 19, 903.4,910], [cyl, x, 70,372, 17.5, 913,932], [cyl, x, 70,372, 10.2, 932,934.2]], points: {tube end: [934.2,70,372]}}
+  - {n: 3061, name: Series valve in the outlet line, finish: FIN-RUBBER-BLACK, carries: ["^SV-01"], add: [[box, 781.6,461.9,478, 850.4,518,530.4], [box, 789.9,467.8,530.4, 838.2,512.2,580.6]]}
+  - {n: 3062, name: "Water inlet: hose thread 3/4 in GHT, strainer, valve, meter", finish: FIN-ALU-MILL, carries: ["^BH-02", "^Inlet elbow", "^ST-01", "^IV-01", "^FT-01", "^Fill spout"],
+     add: [[cyl, y, 230,594, 13.2, 540,579.3], [cyl, y, 230,594, 20.8, 562,566], [box, 216.4,498.4,580.4, 261,548,607.6], [box, 250,477,574, 326,547,616], [cyl, z, 288,512, 33.6, 508,574], [box, 326,498,580, 334.2,526,608], [box, 334.2,484,580, 403,540,682.6], [box, 403,503.4,585.4, 516.6,520.6,602]],
+     points: {hose thread end: [230,579.3,594]}}
+  - {n: 3063, name: Air pump 1, finish: FIN-RUBBER-BLACK, carries: ["^AP-01"], add: [[box, 488,481.2,629.2, 608,532.8,686.8]]}
+  - {n: 3064, name: Air pump 2 or 3, finish: FIN-RUBBER-BLACK, carries: ["^AP-0[23]"], copies: [[0,0,0], [60,0,0]], add: [[box, 613.2,481.2,564, 670.8,532.8,684]]}
