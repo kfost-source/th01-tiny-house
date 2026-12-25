@@ -1,0 +1,21 @@
+city,gust_factor,nights,under_7_pct,under_11_pct,under_15_pct,under_18_pct
+Denver,1.5,year,36,80,96,99
+Denver,1.5,December to February,51,89,99,99
+Denver,1.86,year,16,54,84,95
+Denver,1.86,December to February,23,71,91,98
+Minneapolis,1.5,year,31,75,95,99
+Minneapolis,1.5,December to February,26,72,93,98
+Minneapolis,1.86,year,15,50,84,94
+Minneapolis,1.86,December to February,11,43,80,92
+Seattle,1.5,year,48,88,98,100
+Seattle,1.5,December to February,48,78,99,100
+Seattle,1.86,year,19,69,91,97
+Seattle,1.86,December to February,20,62,87,98
+Phoenix,1.5,year,72,96,99,100
+Phoenix,1.5,December to February,86,100,100,100
+Phoenix,1.86,year,47,87,97,99
+Phoenix,1.86,December to February,56,96,100,100
+Atlanta,1.5,year,44,88,97,99
+Atlanta,1.5,December to February,28,76,93,98
+Atlanta,1.86,year,21,69,90,96
+Atlanta,1.86,December to February,10,50,79,91

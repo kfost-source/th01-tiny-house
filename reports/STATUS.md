@@ -965,6 +965,16 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Checked:** by a separate reviewer, 18 findings, 3 serious, corrected or stated; corrections tested, not reviewed again. Harvests are those of DEC-021 on `main`; run `garden/garden_year.py` again when the food study delivers `garden/spare_weight_mix.csv`.
 - **Files:** `reports/gate-3/vt-21-food-year.md`, `garden/calendar.md`, `recipes.md`, `menu.md`, `food-safety.md`, `garden/year/`, `tests/grow-trial/`, `tests/test_garden_year.py`.
 
+## Digital twin, second version (Gate 5, 2026-12-25)
+
+- **Result, PROVISIONAL and SIMULATED from assumed inputs:** without a garden, on six roof panels and 27 kWh, the house needs a hookup on 117 days a year in Denver, 175 Minneapolis, 183 Seattle, 117 Phoenix, 150 Atlanta. With eight ground boards that exist on paper only: 37, 103, 98, 0, 13. Moving with the season helps most, a bigger battery little.
+- **Still failing:** frost without outside power (no power after 42 h in the coldest week with snow), lost cooling in Phoenix (39 °C), 14 days of water (2.8 days in normal use), 72 hours without sun in most months, humidity on a plain weekday.
+- **Repairs shown in the model only:** room unit that runs from either battery half (33.0 to 27.4 °C in the heat wave), hood off in damp weather, plugging in at 50%.
+- **Files:** `reports/gate-5/digital-twin.md`, `sim/twin/`, `sim/twin/switch-rules.md`, `tests/test_twin.py`. `params/th01.yaml` was not touched.
+- **Needs:** branch `gate1/dark-days` for the twin and `gate2/roof-only-power` for `offgrid.py` until they are on main (`sim/twin/README.md`). Without them, numba or the weather files, tests are skipped, not passed.
+- **Checked** by seven separate reviews, findings worked in or stated; the last corrections were not reviewed again. No measured case.
+- **Next:** controls takes the switch rules and the earlier cold warning; rerun with the battery pack in the floor. Still has to be copied to the owner's computer.
+
 ## A fire that starts in the bed (Gate 3, 2026-12-25, DEC-038)
 
 - **Result:** SAF-10 is not met. For the shorter gooseneck, two people get out by their own windows in 80% of random mixes as adopted, 90% with 3.4 kg of simple steps. If any touch of the flames counts as lost, about 3 in 10. These are shares of guesses, not chances.
