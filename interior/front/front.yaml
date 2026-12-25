@@ -1,15 +1,17 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
 # Front of the garden: two posts, two beams, sliding panes. Read by front.py. mm, kg. Labels: S sourced (link), C calculated, A assumed.
-# Places from cad/route/plans/gooseneck-7400.yaml (gate2/interior-short, 374a64e) and garden/rack.py (gate3/garden-moving-day, 0fe62ca).
+# Places from cad/route/plans/gooseneck-7400.yaml, floor plan 5, frozen (gate2/interior-short, fffbbb7e); floor bolts as in garden/floor_points.py (gate3/garden-safe-food, 5d843453).
 place:
-  x: [1562, 3638]            # outer faces of the two posts: beside the garden, clear of tanks and skylight
+  x: [1562, 3188]            # outer faces of the two posts. The front one stands under solid roof, the rear one under the skylight's hole
   y: [806, 844]              # the rack's rail and feet reach y 800; the two tracks stand 3 mm over on each side
-  beams_z: [545, 1917]       # undersides of the lower and the upper beam; the upper one ends at 1,955 under the spill trough
+  beams_z: [545, 1917]       # undersides of the lower and the upper beam
   ceiling: 2440
-  skylight: [1654, 3597, 92, 1058]
-  high: {x: [3613, 4613], y: 604, z: [1300, 2440]}      # inner face of the frame before the high shelves, which reach y 600 since the second floor plan
-  ends: {rear: [604, 803], entry: [600, 803]}           # y of the two gaps at the sides, closed from the lower beam to the ceiling
-leaves: {n: 3, overlap: 20, tracks: 2, play: 15}
+  skylight: [1714, 3538, 89, 1030]
+  middle_foot: 2600          # on the garden's floor plate 2; the seam of the plates lies under the span's middle
+  high: {x: [3190, 4219], y: 604, z: [1600, 1955]}      # inner face of the frame before the one high shelf over the dosing machine; its top in line with the upper beam
+  ends: {rear: [760, 803], entry: [760, 803]}           # y of the two gaps between the front and side wall 1 or the entrance cupboard, both 760 deep
+  ends_z: {rear: 1250, entry: 1990}                     # closed from the floor to here; above it the sheets of upper.yaml
+leaves: {n: 2, overlap: 20, tracks: 2, play: 15}
 slot: [612, 674]             # z, open for good in every leaf: no film, flap or blind here. The trays' rims end at 603
 tube: {a: 38.1, t: 3.175, kg_m: 1.191, usd_m: 21.9, yield: 110, source: "posts: the same tube as the beams, since all directions at once are counted; until the third version 1/16 in"}
 beam: {a: 38.1, t: 3.175, kg_m: 1.191, usd_m: 21.9, yield: 110, source: "both beams: 1-1/2 x 1/8 in, https://speedymetals.com/p-4678-1-12-sq-wall-sq-tube-6063-t52-aluminum.aspx, S"}
@@ -34,28 +36,27 @@ film_pull:                   # N/mm, for the ETFE. Aluminium and film shrink dif
   parked: -20                # coldest empty house, A
 chosen: polyester film 0.05 mm in frames      # the ETFE was chosen until 2026-12-25: it gives off hydrogen fluoride when it burns
 other:                       # [number, kg each, usd each, how known]
-  double track, lower, 1.9 m: [1, .76, 40, "A, 0.4 kg/m"]
-  double track, upper, 37 mm deep: [1, 1.5, 55, "A; a leaf stands 22 mm in it with 15 mm free above, because the two beams come up to 10 mm closer on the road"]
-  frame at the high shelves, 4.3 m of post tube: [1, 2.7, 70, "C, two rails and two uprights"]
-  tracks for the high shelves, 1.0 m: [2, .5, 30, A]
-  corner plates on both faces, bolts 100 mm apart, sleeves: [8, .16, 9, A]
-  end plates at the ceiling, 5 mm, two bolts: [2, .25, 15, "C, 100 x 180 mm"]
+  double track, lower, 1.6 m: [1, .64, 40, "A, 0.4 kg/m"]
+  double track, upper, 37 mm deep: [1, 1.2, 45, "A; a leaf stands 22 mm in it with 15 mm free above, because the two beams come up to 10 mm closer on the road"]
+  frame at the high shelf, 2.6 m of tube 1-1/2 x 1/16 in: [1, 1.6, 45, "C, two rails and two uprights, screwed to the shelf's uprights"]
+  tracks for the high shelf, 1.0 m: [2, .5, 30, A]
+  corner plates on both faces, bolts 100 mm apart, sleeves: [12, .16, 9, A]
+  end plate at the front post's head, 5 mm, two bolts: [1, .25, 15, "C, 100 x 180 mm"]
   foot angles at the floor, 2 x 2 x 1/4 in, 45 wide: [4, .08, 6, "C, one on each side of a post, two M6 through the post"]
   middle foot that unbolts, with plate: [1, .55, 20, C]
-  tight cover of the floor gap, x 2,600 to 3,600: [1, .35, 10, "C, 1 mm aluminium, 130 mm high, lifts off"]
+  tight cover of the floor gap, whole length: [1, .55, 15, "C, 1 mm aluminium, 130 mm high, lifts off"]
   house inserts, potted, with plate: [16, .09, 9, "A, as in the rack"]
-  locking pins, two on each sliding leaf, with blocks: [10, .10, 12, A]
-  flush handles: [5, .05, 6, A]
-  turn catches of the covers: [12, .03, 4, A]
-  trough brackets: [3, .12, 10, A]
+  locking pins, two on each sliding leaf, with blocks: [8, .10, 12, A]
+  flush handles: [4, .05, 6, A]
+  turn catches of the covers: [8, .03, 4, A]
   brush seals and drip lip: [1, .8, 60, A]
-skirt: {kg_m2: 2.7, z: [130, 545], usd_m2: 60, note: "1 mm coated aluminium, three lift-off covers before the tanks; the lowest 130 mm stay open up to x 2,600, the rest has its own tight cover"}
-free_floor: [2170, 2600, 38]     # from the drinking tank's end, the only tank that stands clear of the floor (175 mm), to 1 m before the dosing machine (climate, 2026-12-25), less one foot of the rack
-hangs_on_upper_beam: {spill trough: 4.3, blind with tube: 6.5, light strip: 2.2}      # kg, counted elsewhere (climate; interior/scheme)
+skirt: {kg_m2: 2.7, z: [130, 545], usd_m2: 60, note: "1 mm coated aluminium, two lift-off covers before the tanks; the lowest 130 mm have their own tight cover"}
+hangs_on_upper_beam: {blind with tube: 5.1}      # kg, counted elsewhere (interior/scheme), shortened with the front
+head_rail: {to: 3600, z: 2372, a: 38.1, t: 3.175, kg_m: 1.191, usd_m: 21.9}      # one tube between the posts' heads and on to the solid ceiling behind the skylight, because no ceiling stands over the rear post; its end sits in a sleeve that lets it slide up and down
 spare: .10
 load: {up_down: 3.0, forward: .8, sideways: .5}      # g, SAF-08
 factor: 1.5
-pin_from_corner: 100         # mm
+pin_from_corner: 150         # mm, 100 while the leaves were narrower
 push: 200                    # N, a hand or hip against the middle of a leaf, A
 budget: 30                   # sim/weight/finalists/items.yaml, "garden panes and rails"
 combined:                    # all directions at the same moment, combined.py
@@ -63,12 +64,13 @@ combined:                    # all directions at the same moment, combined.py
     posts with 1/16 in walls, as in the third version: {t: 1.588, kg_m: .626}
     posts with 1/8 in walls: {t: 3.175, kg_m: 1.191}
   corner_stiffness: [1, 1.0e+6, 1.0e+7, 1.0e+8, 1.0e+10]      # Nmm per rad, from loose to rigid, A
-  offset: {spill trough: [0, 100, 100], blind with tube: [0, 100, 0], light strip: [0, 0, 250]}      # mm from the upper beam's middle to the part's middle, A from the drawing
+  offset: {blind with tube: [0, 100, 0]}      # mm from the upper beam's middle to the part's middle, A from the drawing
   house_leans: 5             # mm the ceiling shifts against the floor, both ways at once, A
   hole: 6.5                  # mm, bolt holes near the outer faces
   bolt: 6
   bolts_apart: 100
-  angle_stiffness: [1000, 2.0e+4]      # N/mm of a foot angle at its bolt, soft to a clamped leg, A
+  angle_stiffness: [1000, 2.0e+4, 6.0e+4]      # N/mm of a foot angle at its bolt, soft to a fully clamped leg on a floor that does not give, C and A
+  end_play: 4                # mm the rail's far end slides before its stop holds
   floor_bolt: 49             # mm from the post's middle, one on each side along the house
   foot_angle: {wide: 45, t: 6.35, yield: 240}      # 6061-T6, 2 x 2 x 1/4 in, on washers so that it does not pry; yield from general tables, A
   heat_moves: 2              # mm the posts are pushed apart or together, aluminium against the house at 40 K, C

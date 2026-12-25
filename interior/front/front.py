@@ -24,9 +24,8 @@ def sizes():
     high = p["high"]
     leaf = ((span + (l["n"] - 1) * l["overlap"]) / l["n"], p["beams_z"][1] - p["beams_z"][0] - a - l["play"])
     small = ((high["x"][1] - high["x"][0] - 2 * a + l["overlap"]) / 2, high["z"][1] - high["z"][0] - 2 * a - l["play"])
-    tall = p["ceiling"] - p["beams_z"][0]
     slot = (C["slot"][1] - C["slot"][0]) * (span - 2 * l["n"] * C["film_frame"]["wide"]) / 100      # cm2 with all leaves shut; stiles taken off
-    return dict(slot_cm2=slot, span=span, leaf=leaf, small=small, rear=(p["ends"]["rear"][1] - p["ends"]["rear"][0], tall), entry=(p["ends"]["entry"][1] - p["ends"]["entry"][0], tall), one_open=leaf[0] - 2 * l["overlap"], two_open=span - leaf[0], air_low_cm2=(C["free_floor"][1] - C["free_floor"][0] - C["free_floor"][2]) * C["skirt"]["z"][0] / 100,
+    return dict(slot_cm2=slot, span=span, leaf=leaf, small=small, **{n: (y[1] - y[0], p["ends_z"][n]) for n, y in p["ends"].items()}, one_open=leaf[0] - 2 * l["overlap"], two_open=span - leaf[0],
                 skirt=(span, C["skirt"]["z"][1] - C["skirt"]["z"][0]))
 
 
@@ -54,10 +53,10 @@ def parts(pane):
     add = lambda name, n, kg, usd: rows.append((name, n, round(kg, 3), round(usd, 1)))
     add("post, floor to ceiling", 2, p["ceiling"] / 1000 * t["kg_m"], p["ceiling"] / 1000 * t["usd_m"])
     add("beam, lower and upper", 2, s["span"] / 1000 * C["beam"]["kg_m"], s["span"] / 1000 * C["beam"]["usd_m"])
+    r = C["head_rail"]; run = (r["to"] - p["x"][0] - t["a"]) / 1000; add("rail over the leaves, on to the ceiling behind the skylight", 1, run * r["kg_m"], run * r["usd_m"])
     add("sliding leaf before the trays", C["leaves"]["n"], *leaf_mass(pane, *s["leaf"], slot=True))
-    add("sliding leaf before the high shelves", 2, *leaf_mass(pane, *s["small"]))
-    add("fixed pane at the rear end", 1, *leaf_mass(pane, *s["rear"]))
-    for name, (w, h) in {"sheet at the entry end": s["entry"], "covers before the tanks": s["skirt"]}.items():
+    add("sliding leaf before the high shelf", 2, *leaf_mass(pane, *s["small"]))
+    for name, (w, h) in {"sheet at the entry end": s["entry"], "sheet at the rear end": s["rear"], "covers before the tanks": s["skirt"]}.items():
         add(name, 1, w * h / 1e6 * C["skirt"]["kg_m2"], w * h / 1e6 * C["skirt"]["usd_m2"])
     for name, (n, kg, usd, _) in C["other"].items():
         add(name, n, kg, usd)
@@ -75,7 +74,7 @@ def checks(pane):
     low = leaves + rows["beam, lower and upper"] / 2 + rows["covers before the tanks"] + .8
     high = sum(C["hangs_on_upper_beam"].values()) + rows["beam, lower and upper"] / 2 + 1.5
     post = rows["post, floor to ceiling"] / 2
-    ends = (rows["fixed pane at the rear end"] + rows["sheet at the entry end"]) / 2
+    ends = (rows["sheet at the rear end"] + rows["sheet at the entry end"]) / 2
     H, zl, zh = p["ceiling"], p["beams_z"][0] + t["a"] / 2, p["beams_z"][1] + t["a"] / 2
     beam = lambda kg, a: a * G * kg * s["span"] / 8 / z
     sag = lambda kg: 5 * kg * G / s["span"] * s["span"] ** 4 / (384 * E * i)
