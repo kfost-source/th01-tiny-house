@@ -79,9 +79,10 @@
 - **Result:** scripts draw floor, walls, roof, openings, joints and placed parts from one plan file, for a gooseneck or a one-level trailer. Files: `cad/route/plans/README.md`, `cad/route/models/house.py`, `reports/gate-2/house-scripts.md`.
 - **Proven:** on two small made-up bodies, matching in FreeCAD, STEP and Blender without clashes. A reviewer found nine faults in the checks; fixed and tested.
 - **Added:** 24 loose parts with published sizes, `cad/route/devices.yaml`, guesses marked. None is a chosen product.
-- **Unproven:** the real house; Onshape.
+- **First trial of the shorter gooseneck:** 202 pieces, no clashes, 5,353 of 5,670 kg, 19.0% on the hitch loaded. Not final, files not kept.
+- **Unproven:** Onshape; frame, door hardware and hatch leaf are not drawn.
 - **Open:** a wall heater that is not sunk into the foam, and its weight (6.4 kg for the example pair, 4 counted); battery packs 483 mm wide, 470 in the plan; the 8,600 mm length limit, now that the shorter gooseneck is chosen.
-- **Next:** a trial of the chosen shorter gooseneck from the layout's plan file.
+- **Next:** the house again once battery, skylight, window frames and rear end are settled.
 
 ## Loose CAD parts (2026-12-24)
 

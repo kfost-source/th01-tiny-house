@@ -2,6 +2,7 @@
 """What the drawn house weighs beside the plan's own weight list, and where the weight sits.
 
 python cad/route/house_weights.py cad/route/plans/dummy-step.yaml [--out FILE.csv]        default: _scratch/cad/<plan>/weights.csv
+A line that comes out lighter than the list, usually by glue, inserts and paint, is filled up to the list for the balance on the road.
 Volumes come from the part script; build.py shows that FreeCAD, STEP and Blender hold the same volumes. A `space` carries the weight typed in the plan, so it proves nothing.
 """
 import argparse, collections, csv, sys
@@ -29,6 +30,9 @@ def weigh(p, plan):
     def balance(where):
         M = sum(k for k, _ in where); a = plan["axle"]["x"]; hitch = sum(k * (a - c[0]) for k, c in where) / (a - plan["coupler_x"]); return dict(kg=M, cg=[sum(k * c[j] for k, c in where) / M for j in range(3)], hitch_kg=hitch, hitch_share=hitch / M)
     own = [(i[2], i[3]) for i in items if i[3]] + [(r[2], r[3]) for r in rest if r[3] and r[0] not in p["load_budget"]]; load = [(r[2], r[3]) for r in rest if r[0] in p["load_budget"]]
+    for r in rows:                             # what the list has and nobody drew (glue, inserts, paint, trim) rides in the middle of what is drawn of that line
+        at = [i for i in items if i[0] == r["line"] and i[3]]; w = sum(i[2] for i in at)
+        if r["by_volume"] and w and r["difference"] < 0: own.append((-r["difference"], [sum(i[2] * i[3][j] for i in at) / w for j in range(3)]))
     lost = [i for i in items if not i[3]] + [r for r in rest if not r[3]]; blocks = [(n, line, want, drawn) for n, line, want, drawn, _ in b.block_kg if drawn and abs(want - drawn) > .05]
     return b, rows, dict(empty=balance(own), loaded=balance(own + load), no_place_on_the_road=sum(i[2] for i in lost)), blocks
 

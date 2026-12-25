@@ -1,7 +1,7 @@
 # Drawing the house from one plan file
 
 **Question:** once the trailer is chosen, can the house be drawn quickly, without typing its sizes into a script?
-**Answer:** yes, shown on two small made-up bodies, one with a floor over the truck and one on one level. **No real house has been drawn.** The owner has since chosen the shorter gooseneck; its plan file is the next step.
+**Answer:** yes, shown on two small made-up bodies, one with a floor over the truck and one on one level. The chosen shorter gooseneck has been drawn once as a trial, see below.
 
 ## How it works
 
@@ -55,6 +55,14 @@ Found on the way:
 
 Frame, neck and axles; glue strips on the frame; doublers at the step; frames, hinges and locks of door and hatch; leaf of the hatch; seals without a thickness; power bay (kept empty); strap brackets for the anchors.
 
+## First trial of the chosen house
+
+The layout's plan file `gooseneck-7400` (branch `gate2/interior-short`, 374a64e, status trial) was drawn on 2026-12-25: 197 part numbers, 202 pieces, 3,015 of 3,015 checks in STEP and 3,621 of 3,621 in Blender, no unplanned clash on the road or at home. Files not kept, because the plan is not final. Pictures: `python cad/route/pictures.py gooseneck-7400`.
+
+- **Weight:** 5,353 of 5,670 kg, 5.6% spare, 10% wanted (CALCULATED from the list and the drawn parts).
+- **On the hitch:** 19.4% empty, 19.0% loaded, inside 18 to 21%. A first run said 17.99%: it left out 280 kg of shell that is on the list and not drawn, probably mostly glue, inserts, paint and trim (the wall study assumes about 229 kg of these; not proven). Such weight now rides in the middle of what is drawn of its line.
+- **Still to change:** place of the battery, skylight, window frames, rear end. Two blocks, outdoor units and dosing machine, are drawn as the plan's box although a better size exists.
+
 ## Limits
 
-The two real plans have not been run. The parameter file's 8,600 mm length limit is older than the present trailers and must now be set for the chosen trailer. Upload to Onshape not run: no key. Checking weights typed in a plan proves only that they were added up correctly.
+The parameter file's 8,600 mm length limit is older than the present trailers and must now be set for the chosen trailer. Upload to Onshape not run: no key. Checking weights typed in a plan proves only that they were added up correctly.

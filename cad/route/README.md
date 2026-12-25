@@ -23,6 +23,7 @@ python -m pytest tests/test_cad_route.py        the rules alone, seconds
 | `house_weights.py` | The drawn house beside the plan's weight list, and the load on the hitch |
 | `equipment.yaml` | Where each loose part gets its size and weight, and the list of parts without an agreed size |
 | `devices.yaml` | The same for parts whose size was published later (parts list in `bom/`): examples, not chosen products. Every guess stands in `assumed` |
+| `pictures.py` | Pictures of a built house for looking only: outside, inside, two cuts, blocks named |
 | `equipment_weights.py` | Loose parts and joints beside the mass list; writes `cad/parts/*-weights.csv` |
 
 A plain build writes only to `_scratch/cad/<model>/out` and checks the parts against the released list in `cad/parts`. It works in any fresh checkout. A build that stops early leaves `RESULT: NOT FINISHED` in the summary there. Trials with `--set` need their own `--out` folder.

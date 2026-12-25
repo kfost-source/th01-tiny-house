@@ -89,13 +89,19 @@ def test_loose_parts_are_the_real_ones_in_their_place(built):
 
 
 def test_weights_and_hitch_load_agree_with_a_hand_sum():
-    b, rows, t, blocks = house_weights.weigh(P, PLANS["dummy-step"]); r = {x["line"]: x for x in rows}; e, l = t["empty"], t["loaded"]; own = sum(x["together"] for k, x in r.items() if k not in P["load_budget"])
+    b, rows, t, blocks = house_weights.weigh(P, PLANS["dummy-step"]); r = {x["line"]: x for x in rows}; e, l = t["empty"], t["loaded"]; own = sum(max(x["together"], x["plan_list"]) if x["by_volume"] else x["together"] for k, x in r.items() if k not in P["load_budget"])      # drawn lines are filled up to the list
     assert r["interior"]["together"] == pytest.approx(71) and r["water_system"]["not_drawn"] == 12 and r["water_system"]["together"] == 30 and r["shell"]["note"] == "LOOK" and t["no_place_on_the_road"] == 12
     assert e["kg"] == pytest.approx(own - 12) and l["kg"] == pytest.approx(e["kg"] + 50); a = PLANS["dummy-step"]["axle"]["x"]; c = PLANS["dummy-step"]["coupler_x"]; assert e["hitch_kg"] == pytest.approx(e["kg"] * (a - e["cg"][0]) / (a - c)); assert l["hitch_kg"] - e["hitch_kg"] == pytest.approx((10 * (a - 1300) + 40 * (a - 2000)) / (a - c))
 
 
 def test_the_later_loose_parts_can_be_placed_too():
     b = house.assemble(P, spoil(lambda q: q["blocks"].append(dict(name="smoke relay", kind="parts", use=["TH01-SAF-ALM-0101-A"], boxes=[[400, 540, 700, 840, 1840, 1895]], kg={"safety": 0.2})))); assert sum(q.number == "TH01-SAF-ALM-0101-A" for q in b.parts) == 1
+
+
+def test_weight_that_nobody_drew_rides_with_its_line():
+    a = house_weights.weigh(P, spoil(lambda q: None))[2]["empty"]; q = spoil(lambda q: q["list_kg"].update(shell=q["list_kg"]["shell"] + 100)); b, rows, t, _ = house_weights.weigh(P, q); t = t["empty"]
+    s = [(x.shape.volume * 1e-9 * P["materials"][x.material]["density"]["value"], x.shape.moved(b.home.inverse() * x.at[0]).center().X) for x in b.parts if "-SHL-" in x.number and next(r for r in rows if r["line"] == "shell") and x.number.split("-")[2] not in ("WIN", "SKY", "DOR")]
+    x = sum(k * c for k, c in s) / sum(k for k, _ in s); arm = (b.plan["axle"]["x"] - x) / (b.plan["axle"]["x"] - b.plan["coupler_x"]); assert t["kg"] == pytest.approx(a["kg"] + 100) and t["hitch_kg"] == pytest.approx(a["hitch_kg"] + 100 * arm, abs=1)
 
 
 def spoil(f, name="dummy-step"): q = copy.deepcopy(PLANS[name]); f(q); return q
