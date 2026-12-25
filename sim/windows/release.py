@@ -16,14 +16,14 @@ def side_load(v):
 
 
 def pull(v, friction):
-    """Hand at the handle, N. Each slide rubs on two faces with the latch's load; the claw grips between the studs, so nothing levers; all three springs and the handle's own come on top."""
-    h = R["handle"]; return (2 * friction * side_load(v) + 3 * R["slide"]["spring_n"] + h["spring_n"]) / h["ratio"]
+    """Hand at the handle, N. Each slide rubs on two faces with the latch's load; the claw grips between the studs, so nothing levers; all three springs, the handle's own and the losses in rod and lever come on top."""
+    h = R["handle"]; return (2 * friction * side_load(v) + 3 * R["slide"]["spring_n"] + h["spring_n"]) / h["ratio"] / h["efficiency"]
 
 
 def holds():
     """Stress in MPa and times to yield. The claw grips up to claw_off beside the middle between the two studs, so one takes more than half: neck of that stud, edge of the slot, stud's head on the slide."""
     s, p = R["studs"], R["slide"]; f = R["hold_n"] * (.5 + R["claw_off"] / s["apart"]); y = R["yield_mpa"]; lip = (s["head"] - p["slot"]) / 2
-    x = {"neck of the worse stud, pulled": f / (pi * s["neck"] ** 2 / 4), "edge of the slot, bent": f / 2 * (lip / 2 + p["slot"] / 2 - s["neck"] / 2) * 6 / (s["head"] * p["thick"] ** 2), "stud's head on the slide": f / (2 * lip * s["head"] * pi / 4)}
+    x = {"neck of the worse stud, pulled": f / (pi * s["neck"] ** 2 / 4), "edge of the slot, bent": f / 2 * (lip / 2 + p["slot"] / 2 - s["neck"] / 2) * 6 / (s["head"] * p["thick"] ** 2), "slide between its guides, bent": f * p["guides"] / 4 * 6 / (p["net_wide"] * p["thick"] ** 2), "stud's head on the slide": f / (2 * lip * s["head"] * pi / 4)}
     return {k: (v, y / v) for k, v in x.items()}
 
 
@@ -38,6 +38,11 @@ def shake():
     g = 9.81 * R["shake_g"]; return R["slide"]["spring_n"] / (R["slide"]["kg"] * g), R["handle"]["spring_n"] / (R["handle"]["rod_kg"] * g)
 
 
+def parting():
+    """The leaf turns about its pins while the studs leave: how far a stud's head goes sideways over its own length in the slide, and the room round it in the hole, mm."""
+    x = R["slide"]["thick"] + 4; far = K.OPENINGS["bed"][0] - 80; y = 50 + K.S["deep"]; return x * y / far + x ** 2 / 2 / far, (R["slide"]["hole"] - R["studs"]["head"]) / 2
+
+
 def way_left(flap):
     """Clear width when the latches stay behind on the frame, mm."""
     w = K.OPENINGS["bed"][0]; s = K.S; return K.way("bed", flap) + s["striker"] - (s["free"] + s["wide"])
@@ -48,7 +53,7 @@ def seconds(): return sum(R["seconds"].values()), R["normal"] + sum(R["seconds"]
 
 def bar_way(friction, hand=70):
     """How much further the push bar itself would have to go to draw the slides, mm."""
-    return (pull(R["wind"], friction) * R["handle"]["ratio"] - R["handle"]["spring_n"]) * R["slide"]["stroke"] / hand
+    return (2 * friction * side_load(R["wind"]) + 3 * R["slide"]["spring_n"]) * R["slide"]["stroke"] / hand
 
 
 def text():
@@ -58,7 +63,7 @@ def text():
     t("Way of the hand", f"{R['slide']['stroke'] * R['handle']['ratio']} mm")
     for k, (s, n) in holds().items(): t(f"{R['hold_n']:,} N on one latch: {k}", f"{s:.0f} MPa, {n:.1f} times to yield")
     for n in ("bath", "bed, sun", "rear door"): a, b, c = striker(n); t(f"Striker's bracket {R['striker']['wide']} x {R['striker']['thick']} mm, {a} mm out from the frame, {n}: whole latch side on it", f"bears {b:,.0f} N, {c:.1f} times to yield")
-    a, b = shake(); t(f"Springs against {R['shake_g']} g: one slide / rod and handle", f"{a:.1f} / {b:.1f} times"); t("Way left with the latches behind, flap flat / standing out", f"{way_left(False):.0f} / {way_left(True):.0f} mm, 432 asked")
+    a, b = shake(); t(f"Springs against {R['shake_g']} g: one slide / rod and handle", f"{a:.1f} / {b:.1f} times"); a, b = parting(); t("Sideways while the studs leave / room round them", f"{a:.1f} / {b:.1f} mm"); t("What the springs alone put against a pull at the loop", f"{(3 * R['slide']['spring_n'] + R['handle']['spring_n']) / R['handle']['ratio']:.0f} N: nothing on the road, so a pin blocks the rod"); t("Way left with the latches behind, flap flat / standing out", f"{way_left(False):.0f} / {way_left(True):.0f} mm, 432 asked")
     t("If the push bar drew the slides itself, at 70 N: further way, slides plain / dirty", f"{bar_way(R['friction'][1]):.0f} / {bar_way(R['friction'][2]):.0f} mm; the bar is {W.ESCAPE.E['bar']['deep']} mm deep")
     a, b = seconds(); t("Seconds more than a normal opening", " + ".join(f"{v} {k}" for k, v in R["seconds"].items()) + f" = {a}"); t("Second person on the ground, one window jammed", f"about {b} s, 60 asked"); return "\n".join(o + [""])
 
@@ -81,7 +86,7 @@ def picture():
         ax.add_patch(B((-38, base - 16 + d), 52, 4, fc=steel, ec=dark)); ax.add_patch(B((-38, base - 44 + d), 52, 28, fc=dark)); ax.add_patch(B((-18, base - 34 + d), 80, 8, fc="#d9a441", ec=dark)); ax.add_patch(B((58, base - 34 + d), 10, 36 - d, fc="#d9a441", ec=dark)); ax.set_xlim(-75, 95); ax.set_ylim(-112, 48); ax.set_title(title, loc="left", weight="bold")
         return base, d
     latch(b, False, "Latch held on the leaf"); note(b, (-30, -8), (-70, -68), "red slide with keyhole slots:\nholds two headed studs"); note(b, (-20, -30), (-70, -100), "latch, 6.7 kN"); note(b, (62, -20), (30, -92), "striker on the fixed\nframe; its grip lies\nbetween the studs"); b.text(-55, 38, "outdoors"); b.text(-20, 15, "leaf")
-    latch(c, True, "Slide drawn 11 mm: the leaf goes, the latch stays"); c.annotate("", (-15, 46), (-15, 24), arrowprops=dict(arrowstyle="->", color=red, lw=2)); note(c, (-15, -75), (-70, -104), "stuck latch stays on its striker"); 
+    latch(c, True, "Slide drawn 15 mm: the leaf goes, the latch stays"); c.annotate("", (-15, 46), (-15, 24), arrowprops=dict(arrowstyle="->", color=red, lw=2)); note(c, (-15, -75), (-70, -104), "stuck latch stays on its striker"); 
     for x in (a, b, c): x.set_aspect("equal"); x.axis("off")
     fig.suptitle("TH-01: one handle frees a jammed bed window", x=.02, ha="left", fontsize=16, weight="bold"); fig.text(.02, .03, "Concept, nothing built or tried. Sketch of the principle, sizes ASSUMED. Not for making parts.", color="#b3261e"); fig.savefig(HERE / "release.svg", metadata={"Date": None})
     for f in sys.argv[1:]: fig.savefig(f, dpi=100)

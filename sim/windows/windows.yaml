@@ -77,26 +77,26 @@ latch_place:                                    # for clash.py; places of our ow
   wide: 40                                      # latch on the room side of the leaf, beside the seal strip
   deep: 30
   free: 12                                      # between latch and seal strip, seen from the room; with 3 the latch hits the strip as the leaf swings, with 8 nothing is left after sag
-  striker: 20                                   # the pin on the fixed frame reaches this far past the seal strip
-  flap: 62                                      # height of the flap: what it stands out when lifted, if it does not fold flat
+  striker: 32                                   # the bracket on the fixed frame reaches this far past the seal strip, to the claw
+  flap: 35                                      # most the flap may stand out when lifted; better fold flat
   door_bar_end: 100                             # rear door: bar from here to here, from each edge of the hole
   post: {beside: 40, out: 100, od: 38}          # ladder's post: beside the hole, its middle from the wall's face, diameter; ladder study
 release:                                        # bed windows: one red handle that lets all three latches go of the leaf when the bar, a cable or a latch is jammed; own design, sizes ASSUMED
   hold_n: 6700                                  # what a slide must hold, as the latch
-  studs: {apart: 26, neck: 10, head: 16}        # headed stainless studs on the latch's plate, through keyhole slots
-  slide: {thick: 5, stroke: 11, slot: 10.4, spring_n: 10, kg: 0.06}      # one for each latch, pushed shut by its own spring
+  studs: {apart: 26, neck: 10, head: 16}        # headed stainless studs on the latch's plate, through keyhole slots; tapered, because the leaf swings while they leave
+  slide: {thick: 9, stroke: 15, slot: 10.4, hole: 19, guides: 26, net_wide: 30, spring_n: 10, kg: 0.10}      # one for each latch, pushed shut by its own spring
   claw_off: 8                                   # how far the claw's grip may lie from the middle between the studs, mm. RULE: it must lie between them; the first drawing had it outside, which put about 15 kN on one stud (latch study)
   striker: {wide: 40, thick: 12, claw_in: 20, yield_mpa: 205, kg: 0.2}      # stainless bracket from the fixed frame to the claw; claw_in: from the latch's edge
   yield_mpa: 205                                # stainless 304, book value
   friction: [0.15, 0.30, 0.50]                  # greased, plain, dirty; two faces of the slide
-  handle: {ratio: 8, spring_n: 25, rod_kg: 0.4}
+  handle: {ratio: 10, efficiency: 0.7, spring_n: 25, rod_kg: 0.4}
   shake_g: 3                                    # along the slide
   wind: 18                                      # m/s on that side when somebody must get out: nobody sleeps there above (coordinator, provisional)
   spring_side_n: 43                             # what the gas spring adds at the latches, latch study
   deeper: 12                                    # latch stands this much further into the room on its slide
   seconds: {notice: 3, cover: 1, pull: 2, push again: 2}      # more than a normal opening, ASSUMED
   normal: 54                                    # second person on the ground, a window for each; ladder study, ASSUMED times
-  kg: 1.1                                       # each window, over three small pulls; ASSUMED from sizes
+  kg: 1.4                                       # each window, over three small pulls; ASSUMED from sizes
 old:                                            # what the weight list has now, sim/weight/savings.yaml
   glass_kg_m2: 24.5
   frame_kg_m: 1.5

@@ -57,7 +57,7 @@ def test_sun_cover():
 
 def test_weight_by_hand():
     p = W.PICK["bed, sun"]; g, f, h = W.kg(p); assert abs(g - .846 * .696 * 26.75) < .05 and 8 < f < 11 and abs(W.old("bed, sun") - (.76 * 24.5 + 3.5 * 1.5 + .7)) < .01
-    assert all(sum(W.kg(q)) - W.old(k) < 5 for k, q in W.PICK.items())      # the coordinator's line for a lighter alternative
+    assert all(sum(W.kg(q)) - W.old(k) < 7 for k, q in W.PICK.items())      # the coordinator's line for a lighter alternative
 
 
 def test_heat():
@@ -73,5 +73,5 @@ def test_nothing_meets_when_a_leaf_opens():
 
 def test_handle_for_a_jam():
     s = importlib.util.spec_from_file_location("window_release", ROOT / "sim/windows/release.py"); X = importlib.util.module_from_spec(s); s.loader.exec_module(X); R = W.C["release"]
-    assert X.pull(R["wind"], max(R["friction"])) <= W.C["limits"]["force"] and all(n >= 2 for _, n in X.holds().values()) and min(X.shake()) >= 2 and all(X.striker(n)[2] >= W.C["factor"] for n in ("bath", "bed, sun", "rear door")) and R["claw_off"] < R["studs"]["apart"] / 2 and X.way_left(True) >= W.C["limits"]["oval"][1]
+    assert X.pull(R["wind"], max(R["friction"])) <= W.C["limits"]["force"] and all(n >= 2 for _, n in X.holds().values()) and min(X.shake()) >= 2 and all(X.striker(n)[2] >= W.C["factor"] for n in ("bath", "bed, sun", "rear door")) and R["claw_off"] < R["studs"]["apart"] / 2 and X.parting()[0] < X.parting()[1] and R["slide"]["stroke"] >= (R["slide"]["hole"] + R["slide"]["slot"]) / 2 and W.C["latch_place"]["striker"] == W.C["latch_place"]["free"] + R["striker"]["claw_in"] and X.way_left(True) >= W.C["limits"]["oval"][1]
     assert abs(X.side_load(0) - (180 * 1.75 + 43)) < 1

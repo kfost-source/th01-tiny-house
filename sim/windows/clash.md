@@ -18,18 +18,18 @@ CALCULATED from plan views, shut to 105°, sizes from `windows.yaml` and `../cov
 | hinge arm | seal strips | 75 at 0° | 75 at 0° | 75 at 0° |
 | hinge arm | fixed frame | 4 at 0° | 4 at 0° | 4 at 0° |
 | hinge arm | wall | 6 at 105° | 6 at 105° | 6 at 105° |
-| hinge arm | strikers | 560 at 31° | 847 at 34° | 659 at 32° |
+| hinge arm | strikers | 548 at 30° | 835 at 34° | 647 at 32° |
 | hinge arm | ladder's post | 663 at 49° | 950 at 47° | none there |
 | push bar and ribs | seal strips | 46 at 5° | 49 at 3° | 47 at 4° |
 | push bar and ribs | fixed frame | 59 at 6° | 63 at 4° | 61 at 5° |
 | push bar and ribs | wall | 82 at 14° | 88 at 10° | 85 at 12° |
-| push bar and ribs | strikers | 27 at 4° | 30 at 3° | 28 at 4° |
+| push bar and ribs | strikers | 15 at 4° | 18 at 3° | 16 at 4° |
 | push bar and ribs | ladder's post | 129 at 23° | 133 at 16° | none there |
-| flap, lifted | seal strips | 27 at 11° | 37 at 7° | 31 at 10° |
-| flap, lifted | fixed frame | 41 at 12° | 51 at 8° | 45 at 10° |
-| flap, lifted | wall | 63 at 20° | 75 at 14° | 69 at 18° |
-| flap, lifted | strikers | 8 at 10° | 18 at 7° | 12 at 9° |
-| flap, lifted | ladder's post | 111 at 29° | 121 at 20° | none there |
+| flap, lifted | seal strips | 36 at 9° | 43 at 6° | 39 at 7° |
+| flap, lifted | fixed frame | 50 at 10° | 57 at 6° | 53 at 8° |
+| flap, lifted | wall | 72 at 18° | 81 at 12° | 76 at 15° |
+| flap, lifted | strikers | 5 at 8° | 12 at 5° | 8 at 6° |
+| flap, lifted | ladder's post | 120 at 26° | 127 at 18° | none there |
 | latch with its pull | seal strips | 6 at 3° | 6 at 3° | 7 at 2° |
 | latch with its pull | fixed frame | 20 at 4° | 20 at 3° | 21 at 3° |
 | latch with its pull | wall | 42 at 12° | 45 at 9° | 44 at 10° |
@@ -39,7 +39,7 @@ CALCULATED from plan views, shut to 105°, sizes from `windows.yaml` and `../cov
 
 |  | bath | bed | rear door |
 | --- | --- | --- | --- |
-| flap folded flat | 496 | 786 | 563 |
-| flap standing out 62 mm | 442 | 757 | 502 |
+| flap folded flat | 484 | 774 | 551 |
+| flap standing out 35 mm | 457 | 772 | 517 |
 
 Needed: 432 mm.
