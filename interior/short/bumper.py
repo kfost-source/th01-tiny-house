@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Parts list of the bumper-pull with an 8.0 m body (bumper-pull.png): the short gooseneck's parts, put where this plan has them.
-Not chosen. The parts are read from the gooseneck's plan as it stands today, so the weight compared in reports/gate-2/finalists.md is the one of commit 83a4a1b.
+Not chosen, and no longer kept up: it borrows the gooseneck's parts, and that plan has moved on. It runs at commit 83a4a1b, the state compared in reports/gate-2/finalists.md.
 Same columns as masses.csv, x from the inside of the front wall, y from the sun side, height above the road. Ball at x -1,937, or -2,437 with the 0.5 m longer tongue.
 Rear way out on the door side, both outdoor units at the front. Everything ASSUMED like the gooseneck's list; the chassis is the likely 1,087 kg of the four-trailer comparison (sim/weight, DEC-028). Six roof panels."""
 import csv

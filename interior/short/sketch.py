@@ -8,18 +8,18 @@ from matplotlib.patches import Rectangle as Rc
 HERE = Path(__file__).resolve().parent; W, T, L, F0 = 2146, 137, 4676, -2450
 C = dict(living="#cbb9a0", garden="#85b470", bath="#b9c6cf", power="#de7861", dose="#b79ad6", stairs="#ad8d6e", table="#e4dacd", wall="#444")
 bath = [("shower", "bath", 0, 860, 0, 846), ("toilet", "bath", 0, 600, 997, 1457), ("low\ncabinet,\nbasin", "bath", 875, 1175, 0, 865), ("", "wall", 1180, 1210, 0, 900), ("", "wall", 0, 1170, 1608, 1638), ("stairs", "stairs", 0, 1000, 1638, 2146)]
-garden = [("mush-\nrooms", "garden", 1215, 1595, 0, 600), ("garden", "garden", 1600, 3580, 0, 800), ("dosing machine,\nplant shelves above", "dose", 3616, 4613, 5, 615)]
+garden = [("mush-\nrooms", "garden", 1215, 1595, 0, 600), ("garden", "garden", 1600, 3580, 0, 800), ("dosing machine,\nplant shelves above", "dose", 3639, 4636, 5, 615)]
 bay = ("power bay, shelves\nand 3rd mushroom\nbox below", "power", 2580, 3765, 1536, 2146); kitchen = ("sink, fridge", "living", 3770, 4646, 1646, 2146); kit = ("worktop, fridge  |  hob  |  sink", "living", 3366, 4666, 1586, 2146); bay2 = (bay[0], "power", 2184, 3366, 1536, 2146); hatch2 = (2246, 3046); hob = ("hob", "living", 1980, 2575, 1586, 2146); hatch = (2640, 3440)
 bed = [("bed", "living", -2420, -390, 60, 1590), ("clothes", "living", -360, -40, 0, 950)]
 # windows: side, from, to, height of the glass box, is it a way out
-out = [("sun", -2050, -1100, 800, 1), ("far", -1800, -850, 800, 1), ("sun", 500, 1160, 1180, 1), ("sun", 1665, 3515, 1500, 0)]
+out = [("sun", -2050, -1100, 800, 1), ("far", -1800, -850, 800, 1), ("sun", 500, 1160, 1170, 1), ("sun", 1665, 3515, 1500, 0)]
 V = {
     "1 - table at the rear window": dict(door=(1040, 1946), hatch=hatch2, fixed=bed + bath + garden + [bay2, kit],
-        fold=[("spring\nseat", "living", 4283, 4670, 640, 1040), ("table\n626 x 500", "table", 3650, 4276, 620, 1120), ("loose\nstool", "living", 3180, 3580, 840, 1240)], glass=out + [("rear", 700, 1460, 1930, 1), ("far", 3790, 4376, 860, 0)],
-        note="Kitchen in one row, hob 1.83 m from the front door and 0.60 m from the glass door, power bay 0.24 m from the front door, dosing machine with its acid across the aisle. Two sit face to face, 500 mm wide each.\nWith the table up, 466 mm stays free beside the kitchen: sideways only, but never shut."),
+        fold=[("loose\nstool", "living", 4300, 4660, 640, 1040), ("table 290\n+ flap 210", "table", 3670, 4296, 620, 1120), ("loose\nstool", "living", 3260, 3620, 870, 1230)], glass=out + [("rear", 700, 1460, 1930, 1)],
+        note="Kitchen in one row, hob 1.83 m from the front door and 0.60 m from the glass door, power bay 0.24 m from the front door, dosing machine with its acid across the aisle. Two sit face to face, 500 mm wide each.\nFlap up: 466 mm to the kitchen, 396 at the hob. Flap down: 606 or more. The hob only runs with the whole table folded away."),
     "2 - table over the truck by day": dict(door=(1040, 1946), hatch=hatch2, fixed=bath + garden + [bay2, kit, ("clothes", "living", -360, -40, 0, 950), ("seat, half the bed", "living", -2420, -1670, 60, 1590), ("seat, half the bed", "living", -1130, -390, 60, 1590)],
-        fold=[("table\n500 x 1,300", "table", -1650, -1150, 180, 1480)], glass=out + [("rear", 700, 1460, 1930, 1), ("far", 3790, 4376, 860, 0)],
-        note="The bed becomes two seats and a table each morning. Two sit 650 mm wide each or more, under a 1.38 m ceiling, with a window on both sides. Food goes up five steps and the bed is made up every night."),
+        fold=[("table\n500 x 1,300", "table", -1650, -1150, 180, 1480)], glass=out + [("rear", 700, 1460, 1930, 1)],
+        note="The bed becomes two seats and a table each morning. Two sit 650 mm wide each or more, under a 1.29 m ceiling, with a window on both sides. Food goes up five steps and the bed is made up every night."),
 }
 k = 2135; mv = lambda q: (q[0], q[1], q[2] + k, q[3] + k, q[4], q[5])
 V["bumper-pull"] = dict(F0=0, L=7726, title="Bumper-pull, 8.0 m body", door=(1040 + k, 1800 + k), hatch=(hatch[0] + k, hatch[1] + k),
@@ -66,8 +66,8 @@ def draw(name, v):
     if B: a.add_patch(Rc((x0, 370), 620, 1406, fc="none", ec="#de7861", ls="-.", lw=1.6, zorder=6)); a.text(x0 + 310, 1330 if B else 1400, "battery,\nunder the floor", fontsize=7.5, ha="center", va="center", color="#b4482d", zorder=7)
     if B: a.plot([2130, 2720], [W - 20, W - 20], color="#c0392b", lw=3); a.plot([2115, 2115], [1522, W], color="#c0392b", lw=1, ls="--"); a.text(2425, W - 90, "bed door, open", fontsize=7, ha="center", color="#c0392b")
     else: a.plot([-20, -20], [1078, 1638], color="#c0392b", lw=3); a.plot([-20, -20], [1638, W], color="#c0392b", lw=1, ls="--"); a.text(-60, 1360, "bed door, open", fontsize=7, rotation=90, ha="right", va="center", color="#c0392b")
-    a.text(L + 620, -430, "diesel cans: on a stand,\n3 m or more from every way out", fontsize=8, ha="right", va="center", color="#8a4b00")
-    x = 7300 if B else 2500; a.annotate("heater exhaust", (x, -T), (x, -T - 230), ha="center", fontsize=8.5, color="#555", arrowprops=dict(arrowstyle="<-", color="#555"))
+    if B: a.text(L + 620, -430, "diesel cans: on a stand,\n3 m or more from every way out", fontsize=8, ha="right", va="center", color="#8a4b00")
+    if B: x = 7300; a.annotate("heater exhaust", (x, -T), (x, -T - 230), ha="center", fontsize=8.5, color="#555", arrowprops=dict(arrowstyle="<-", color="#555"))
     for q in ([(-T - 370, y, 270, 720) for y in (150, 1220)] if "title" in v else [(-T - 370, 743, 270, 720), (L + T + 100, 1500, 270, 720)]): a.add_patch(Rc(q[:2], q[2], q[3], fc="#ddd", ec="#333", ls=":")); a.text(q[0] + 135, q[1] + 360, "outdoor\nunit", rotation=90, ha="center", va="center", fontsize=7.5)
     a.set_title(v.get("title", f"Gooseneck 1.0 m shorter, variant {name}"), loc="left", fontweight="bold"); a.text(F0 - T, -560, v["note"] + "\nTruck at the left, sun side at the bottom. Dashed: folds away. Sketch only: strength and daylight not worked out.", fontsize=9, va="top")
     a.set_xlim(F0 - 560, L + 650); a.set_ylim(-1000, W + 560); a.set_aspect("equal"); a.axis("off"); f.savefig(HERE / (f"{name}.png" if "title" in v else f"variant {name}.png"), dpi=120, facecolor="white", bbox_inches="tight"); plt.close(f)
