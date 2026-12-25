@@ -35,6 +35,17 @@ def under_house(litres_s, wind=None):
     return litres_s / 1000 / (flow + litres_s / 1000)
 
 
+def burst_hf():
+    """Hydrogen fluoride while one cell blows, mg/s, low and high."""
+    c = D["gas"]["cell"]; return [c["kwh"] * x * 1000 / c["seconds"] for x in D["gas"]["hf_g_per_kwh"]]
+
+
+def from_below(wind):
+    """Fans off, but the leaks draw from under the house: carbon monoxide and hydrogen fluoride indoors, ppm, high figures."""
+    gas, _, hf, _ = source(); share = under_house(gas[1], wind)
+    return indoors(share * D["gas"]["co_share"][1] * 1e6, False), indoors(share * hf[1] / gas[1] * 1000 * HF_PPM, False)
+
+
 def wake(per_s, wind):
     """The same unit as per_s, for each m3 of air behind the house."""
     return per_s / (D["wake"]["mix"] * wind * D["wake"]["side"])
@@ -79,15 +90,19 @@ def report():
            f"IT-55 one battery pack fails under or beside the house: {gas[0]:.2f} to {gas[1]:.2f} L/s of gas for an hour, one cell {burst:.0f} L/s for {D['gas']['cell']['seconds']} s, hydrogen fluoride {hf[0]:.0f} to {hf[1]:.0f} mg/s"]
     for name, w in [(f"open under the house, wind {w} m/s", w) for w in D["wind"]] + [("behind a skirt", None)]:
         a, b = under_house(gas[1], w), D["gas"]["cell"]["litres"] / 1000 / (D["under"]["length"] * D["under"]["width"] * D["under"]["height"])
-        say.append(f"  {name}: {a:.2%} gas while it goes on, {b:.2%} by one cell at once if mixed, {low:.2%} allowed  {word(max(a, a + b) <= low)}")
+        say.append(f"  {name}: {a:.2%} gas while it goes on, {b:.2%} more by one cell at once if mixed, {low:.2%} allowed  {word(a + b <= low)}; two cells at once {word(a + 2 * b <= low)}")
     for w in D["wind"]:
         c, h = [wake(x * 1000, w) for x in co], [wake(x, w) * HF_PPM for x in hf]
         for fans in (True, False):
             cc, hh = [indoors(x, fans) for x in c], [indoors(x, fans) for x in h]
             say.append(f"  indoors after {L['minutes']} minutes, wind {w} m/s, fans {'running' if fans else 'off, windows shut'}: carbon monoxide {cc[0]:.1f} to {cc[1]:.1f} ppm {word(cc[1] <= L['co_ppm'])}, hydrogen fluoride {hh[0]:.2f} to {hh[1]:.1f} ppm {word(hh[1] <= L['hf_ppm'])}")
+    for name, w in [(f"wind {w} m/s", w) for w in D["wind"]] + [("skirt", None)]:
+        c, h = from_below(w); say.append(f"  indoors after {L['minutes']} minutes, fans off, but air leaks in through the floor, {name}: carbon monoxide up to {c:.0f} ppm {word(c <= L['co_ppm'])}, hydrogen fluoride up to {h:.1f} ppm {word(h <= L['hf_ppm'])}")
     for m in D["ways_out"]:
         h = [way_out(hf[i], w, m) * HF_PPM for i, w in ((0, D["wind"][-1]), (1, D["wind"][0]))]; c = way_out(burst * D["gas"]["co_share"][1] * 1000, D["wind"][0], m)
         say.append(f"  straight downwind of the box, {m} m: hydrogen fluoride {h[0]:.1f} to {h[1]:.0f} ppm {word(h[1] <= L['escape_hf_ppm'])}, carbon monoxide while one cell blows {c:.0f} ppm {word(c <= L['escape_co_ppm'])}")
+        b = [way_out(x, w, m) * HF_PPM for x, w in zip(burst_hf(), (D["wind"][-1], D["wind"][0]))]; say.append(f"    while one cell blows: hydrogen fluoride {b[0]:.0f} to {b[1]:.0f} ppm  {word(b[1] <= L['escape_hf_ppm'])}")
+    far = next(m for m in range(1, 200) if way_out(burst_hf()[1], D["wind"][0], m) * HF_PPM <= L["escape_hf_ppm"]); say.append(f"  downwind of a bursting cell it is under {L['escape_hf_ppm']} ppm only from about {far} m, nearly calm, high figure")
     L = LIM["IT-56"]; say.append("IT-56 two people asleep for 8 hours, carbon dioxide in the bed space, worst of its two sizes and two leaks")
     for (case, name), ((end, top, _, five), alarm) in nights().items():
         lim = L["normal_ppm"] if case == "both ducts free" else L["one_blocked_ppm"]

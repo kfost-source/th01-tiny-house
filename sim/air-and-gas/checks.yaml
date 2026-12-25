@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-# Inputs and pass limits of air_gas.py: tests IT-55 and IT-56. Limits were committed before the program was written or run; see the git history. SI units. ASSUMED unless a line says otherwise.
+# Inputs and pass limits of air_gas.py: tests IT-55 and IT-56. Limits were committed before the program was written or run (392a8b4) and not changed since; inputs marked ADDED came after the review. SI units. ASSUMED unless a line says otherwise.
 limits:
   IT-55: {rule: SAF-01, lel_share: 0.25, co_ppm: 50, hf_ppm: 3, minutes: 30, escape_hf_ppm: 30, escape_co_ppm: 1200}   # indoors SAF-01; on the way out the level that is dangerous at once (US NIOSH, IDLH), PROPOSED, for seconds only
   IT-56: {rule: SAF-14, normal_ppm: 1500, one_blocked_ppm: 1800, alarm_ppm: 2000, never_ppm: 5000, hours: 8}
@@ -7,7 +7,7 @@ gas:                        # IT-55. One pack fails, 5.12 kWh; no spread, as SAF
   kwh: 5.12
   litres_per_kwh: [126, 368]        # SOURCED there
   seconds: 3600                     # all of it; ASSUMED there from a module test
-  cell: {litres: 100, seconds: 10}  # one cell at once
+  cell: {litres: 100, seconds: 10, kwh: 0.32}      # one cell at once; kwh ADDED: its hydrogen fluoride comes out in the same seconds
   lel: 0.0595                       # SOURCED there
   co_share: [0.12, 0.23]            # SOURCED there
   hf_g_per_kwh: [5, 50]             # high SOURCED there; low ASSUMED, others measured far less
