@@ -1,6 +1,6 @@
 # The garden's side of the interfaces
 
-**Result:** a small **level unit** lets the unchanged dosing machine feed this garden: at most 20 L at a time, one loop at a time, only by day. In 45 simulated cases, 29 of them faults, no loop ran dry without an alarm (SIMULATED, in the machine's own simulator with our program). Nothing is built, and no sensor has been tested in nutrient water.
+**Result:** a small **level unit** lets the unchanged dosing machine feed this garden: at most 20 L at a time, one loop at a time, only by day. In 47 simulated cases, 30 of them faults, no loop ran dry without an alarm (SIMULATED, in the machine's own simulator with our program). Nothing is built, and no sensor has been tested in nutrient water.
 
 **What is still weak:** every stop needs a person within one to four days, because the loops then run dry. The most acid that can go in is one litre, all that is in the bottle; that would kill the plants of one loop. A small leak, under about 0.5 L an hour, is seen only by the floor sensor. Two faults together can spill about 6 L over the edge of a loop, through its overflow pipe into the floor tray. No safe level of mushroom spores for a home was found.
 
@@ -18,10 +18,10 @@ It plugs into the machine's socket for crop kits and answers as three kits (addr
 | At most one delivery a day for each loop (14 hours apart) | A leaking loop must not be refilled without end |
 | Passes over a loop that got its turn and no water for 3 hours | One blocked loop must not starve the others |
 | Alarm and stop for a loop when its bottom float says dry and its sensor does not | A sensor that reads high would dry the plants out unseen |
-| Alarm and stop for a loop when its level falls more than 2 L in 3.5 hours **in the dark, midnight to 08:00** | Leak. By day a thirsty loop looks the same as a leaking one. **The lamps must be off from midnight to 08:00** |
+| Alarm and stop for a loop when its level falls more than 2 L in 3.5 hours **in the dark, between 22:00 and 06:00** | Leak. By day a thirsty loop looks the same as a leaking one. It starts an hour after the lamps go off, and only at night: 2 hours after the permit ends at 20:00. Without any lamp signal for 26 hours it goes by the permit alone |
 | Cuts the feed pump when litres reach a loop whose valve should be shut | Valve stuck open |
 | Alarm when a loop with room has waited 2 days, or is low for 4 hours | Forgotten loop |
-| One turn is one delivery: the loop shows full as soon as a delivery ends | A loop that empties fast must not get a second 20 L |
+| One turn is one delivery: when a delivery ends, the loop shows at least what it had plus what arrived | A loop that empties fast must not get a second 20 L |
 | A switch "out of use" for each loop | Drained for travel or for scrubbing, without a false alarm. The other loops keep running |
 | The reset button counts only when freshly pressed | A jammed button must not hide a fault |
 | Keeps its memory through a power cut, with a check number | A restart must not confuse the machine. Damaged memory: alarm, no feeding |
@@ -73,6 +73,7 @@ Then the wet mats carry leaf crops for about 8 hours more under lamps. The unit 
 | `alive`, controls to unit | From the hardware watchdog of the water controller. Tells a normal night from dead controls | No new batch, alarm after 10 s |
 | `busy`, unit to controls | From the choice of a loop until all is still. When it opens, the controls open the permit for 60 s and read the waste tank | Feeding stops after a batch; the unit alarms after 15 minutes of daytime permit |
 | Alarm contact, unit to controls | Closed while healthy | Alarm |
+| `lamps_off`, controls to unit | Closed while the garden lamps are off (06:00 to 22:00 on) | Leaks are judged by the end of the permit instead |
 | `P-501 limiter`, spare contact of the timer relay to the controls | Closed while the day's 22 minutes are not used up; opens when it cuts, so that a cut does not look like a dead pump | Looks like a cut: the controls keep the permit open and say so |
 
 **One more thing the controls must check:** close the permit only with **at least 23 L in the feed tank**. A 20 L delivery draws about 22.5 L (SIMULATED), and an empty feed tank in a batch stops the machine until a person comes.
@@ -81,7 +82,7 @@ Then the wet mats carry leaf crops for about 8 hours more under lamps. The unit 
 
 SIMULATED: `garden/level_unit/unit_cases.cpp` with the unit's real program `level_unit.h`, dosing machine 3.11.0, three loops of 43 L.
 
-All 45 cases: largest delivery 20.1 L, no delivery started at night, never two valves opened by the unit at once, most drawn in one day 95 L, no loop dry without an alarm. With one fault the highest loop reached 42.1 of 43 L. A normal batch keeps `busy` closed for 29 minutes at most.
+All 47 cases: largest delivery 20.1 L, no delivery started at night, never two valves opened by the unit at once, most drawn in one day 95 L, no loop dry without an alarm. With one fault the highest loop reached 42.1 of 43 L. A normal batch keeps `busy` closed for 29 minutes at most.
 
 | Case | What happened | Highest loop, L | Deliveries in days | Alarm contact at the end |
 | --- | --- | --- | --- | --- |
@@ -96,8 +97,9 @@ All 45 cases: largest delivery 20.1 L, no delivery started at night, never two v
 | Feed water gets harder in one step, machine told to measure it | Fed normally | 41 | 7 in 6 | Healthy |
 | Feed water gets much softer in one step, measured twice | Fed normally | 41 | 7 in 6 | Healthy |
 | Feed water swings between 0.8 and 1.2 every day, measured once each time | Fed normally | 41 | 12 in 10 | Healthy |
+| Lamps on through one night, loop 1 drinks 10 L in it | Fed normally, no false leak | 42 | 12 in 10 | Healthy |
 | Drinking with the sun, loop 1 drinks 12 L a day | Fed normally | 41 | 16 in 10 | Healthy |
-| Drinking with the sun, loop 1 drinks 15 L a day | Fed normally | 42 | 14 in 10 | Healthy |
+| Drinking with the sun, loop 1 drinks 15 L a day | Fed normally | 41 | 14 in 10 | Healthy |
 | Winter, 6 L a day in all | Fed normally | 41 | 6 in 20 | Healthy |
 | Loop 1 drained for travel and switched out of use | The other two fed normally | 41 | 8 in 10 | Healthy |
 | July, 30 L a day, and one measurement of new water | Fed normally, 94 L drawn on that day | 41 | 18 in 10 | Healthy |
@@ -120,6 +122,7 @@ All 45 cases: largest delivery 20.1 L, no delivery started at night, never two v
 | Feed water gets harder in one step, not announced | Machine stops, waits for a person | 41 | 3 in 6 | Alarm |
 | Feed water gets much softer in one step, measured once | Machine stops, waits for a person | 41 | 4 in 6 | Alarm |
 | Feed tank runs dry in a batch | Machine stops, waits for a person | 24 | 0 in 4 | Alarm |
+| Lamp signal lost, and loop 1 leaks half a litre an hour | Leak seen all the same; loop 1 off | 41 | 9 in 10 | Alarm |
 | Loop 1 loses 30 L in 10 minutes as its turn begins | One batch, no second one; loop 1 off | 41 | 5 in 6 | Alarm |
 | Loop 1 leaks 1 L an hour and the reset button is jammed | Leak seen all the same; loop 1 off | 41 | 6 in 6 | Alarm |
 | Level sensor of loop 1 stuck at 30 L | Bottom float finds it before the loop is dry; loop 1 off | 41 | 8 in 10 | Alarm |
@@ -301,7 +304,7 @@ The crops behind the plan, per city and month: `garden/spare_weight_mix.csv` (ma
 
 - The dosing machine was never built. Its simulator is the only witness here.
 - Real sensors: a dip tube can clog, a turbine meter can jam on roots, a probe drifts. The bench test needs all three in used nutrient water for a month.
-- The leak check needs dark nights. If the permit stays closed for more than 4 hours by day, for example with a full waste tank, a very thirsty loop can raise a false leak alarm.
+- The leak check needs dark nights. If the permit stays closed for more than 2 hours by day, for example with a full waste tank, **and** no lamp signal comes, a very thirsty loop can raise a false leak alarm. The same if the lamps stay off by day while the sun shines.
 - Overflow pipes, floor sensor and hand tests are not in the simulator. Real plants drink unevenly over the day and loop pumps move water into the channels; the leak limit has to be set again on the real loops.
 - Three equal loops of 43 L are an assumption. Above 44 L the machine would never feed a loop that shows 20 L of room; much smaller loops would run nearly dry before their turn. Other sizes need a new run.
 - Mats, pumps, mushroom air and spores are hand sums or judgement.
