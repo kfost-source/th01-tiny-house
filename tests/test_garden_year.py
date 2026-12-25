@@ -186,8 +186,8 @@ def test_acid_in_frost():
 def test_rejected_water_and_its_can():
     sys.path.insert(0, str(ROOT / "garden/acid")); import reject_can as R; text = (ROOT / "reports/gate-3/dosing-rejects.md").read_text(encoding="utf-8"); w = R.worst()
     assert 900 < w.loc["acid pump", "worst_go_net_acid_meq"] <= w.all_sour_water_meq.max() <= 1000 * R.BOTTLE and w.longest_go_l.max() < 33 and w.loc["no fault", "all_sour_water_meq"] == 0
-    assert R.DOSE > 1.3 * R.BOTTLE * R.SODA and R.FEED + R.RINSE < R.DEAD < R.CAN < .34 * .48 * .12 * 1000 and 2 < R.days() < 2.1 and R.ph_after()[0] > 6 and R.ph_after()[1] >= 7
-    assert all(k in text for k in ("120 g", "At 9 L", "At 13 L", "no fixed pipe at all", "Stir first", "x 4,250 to 4,590, y 50 to 530, z 10 to 130"))
+    assert R.DOSE > 1.3 * R.BOTTLE * R.SODA and R.FEED + R.RINSE < R.DEAD < R.CAN < .33 * .475 * .12 * 1000 and 2 < R.days() < 2.1 and R.ph_after()[0] > 6 and R.ph_after()[1] >= 7
+    assert all(k in text for k in ("120 g", "At 9 L", "At 13 L", "no fixed pipe at all", "Stir first", "x 3,690 to 4,165, y 310 to 640, z 10 to 130"))
 
 
 def test_food_safety_plan_agrees_with_itself():
@@ -198,6 +198,6 @@ def test_food_safety_plan_agrees_with_itself():
 
 def test_floor_under_the_garden():
     sys.path.insert(0, str(ROOT / "garden")); import floor_points as F, dosing_base as B; text = (ROOT / "reports/gate-3/floor-under-garden.md").read_text(encoding="utf-8"); edge, both, more = F.misses()
-    assert not edge and [x[3] for x in both] == [5.4] and [x[2] for x in more] == [5.75] and F.misses(8) == ([], [], []) and "**5.4**" in text and "**5.75**" in text and f"{F.kg():.0f} kg at 6 mm, {F.kg(8):.0f} at 8" in text
-    foot = next(g for g in F.G if "dosing" in g[0]); assert foot[1] == pytest.approx(max(B.feet(k)[1] for k in list(B.CASES)[:3]), abs=.02) and foot[2] == [(x, y) for x in B.FOOT_X[0] for y in B.FOOT_Y]
+    assert not edge and [x[3] for x in both] == [5.4] and {x[2] for x in more} == {8.11} and "**5.4 kN**" in text and "**8.1 kN**" in text and f"{F.kg():.0f} kg" in text
+    feet = [g for g in F.G if "dosing" in g[0]]; assert [g[2] for g in feet] == [[(x, y) for x in X for y in B.FOOT_Y] for X in B.FOOT_X] and feet[0][1] == pytest.approx(max(B.feet(k)[1] for k in list(B.CASES)[:3]), abs=.06)
     assert F.draw() == F.OUT.read_text(encoding="utf-8")

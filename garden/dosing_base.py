@@ -15,7 +15,7 @@ OLD = {"Base and road mounts": 20.0, "Side wall 1": 6.0, "Side wall 2": 6.0}    
 t = rack.TUBE["1.5"]["kg"]                                                     # kg/m
 # Heights over the wheels' contact in the machine's own model, mm (SOURCED, layout3_parts.json)
 MODEL = dict(caster_plate=157, ballast_plate=163, rails=168, rails_top=208, tray_front=211)
-COVER = dict(top=172, rear_end=4193, inward=252)                                # wheel cover, floor plan
+COVER = dict(top=172, rear_end=4153, inward=252)                                # wheel cover, floor plan
 WALL = 1.295 * .62 * 1.15 * rack.SHEET + .5                                     # one folded sheet of 1.27 mm with 15% for its folds, and fixings
 
 
@@ -33,7 +33,7 @@ def forces():
 # Held without changing it: its four base tubes, 40 x 25 mm, end open behind pushed-in plugs, eight ends in all. A steel bar at each end of the machine reaches into them with a tongue each (layout3_parts.json)
 ENDS, TONGUES, INTO = (20, 910), 8, 20                                          # mm along the machine, model axes; tongues; mm that one reaches in: 24 are free before the wheels' screw sleeves
 CG = (437, 274, 512)                                                            # mm, empty (layout3_results.json)
-TUBE = dict(high=40, wide=25, t=2.0)                                            # mm; wall ASSUMED from the tube's weight in the model, 1.84 kg/m
+TUBE = dict(high=40, wide=25, t=2.0)                                            # mm; wall 2.0 measured in the machine's own model by the import thread
 
 
 def held(forward=.8, sideways=.5, up=3.0):
@@ -53,9 +53,9 @@ def lift(rise=1 / 6, friction=.15, screw=.012):
 
 
 # Holds that do not share a bolt (SAF-08: one of them open). Room measure of floor plan 3, mm: x from the front wall, y from the sun wall, z from the floor. Floor plan 5
-BARS, SHOE_X, SHOE_Z, LEG_Y = (3711, 4617), ((3711, 3841), (4487, 4617)), (238, 488), 640
-TUBE_X0 = 4629                                                                 # the doors face the walkway, so the machine's own x runs backwards: room x = 4,629 - model x (machine's block x 3,656 to 4,653, read in its model by the import thread)
-FOOT_X, FOOT_Y = ((3681, 3741), (4560, 4620)), (616, 664)                       # four M8 a foot; both feet come off when parked
+BARS, SHOE_X, SHOE_Z, LEG_Y = (3261, 4167), ((3261, 3391), (4037, 4167)), (238, 488), 685
+TUBE_X0, BACK_Y = 4179, 635                                                    # the doors face the walkway, so the machine's own x and y run backwards: room x = 4,179 - model x, y = 635 - model y (block x 3,206 to 4,203, y 50 to 660: 450 mm forward, decided 2026-12-25)
+FOOT_X, FOOT_Y = ((3231, 3291), (4137, 4197)), (670, 710)                       # four M8 a foot; both feet come off when parked
 # g, SAF-08 as settled 2026-12-25: each alone at full value, and all together at 60%; gravity always acts
 ALONE = [(0, 0, 3.0), (0, 0, -3.0), (.8, 0, 0), (-.5, 0, 0), (0, .5, 0), (0, -.5, 0)]; TOGETHER = [(.6 * x, .6 * y, .6 * z) for x, y, z in product((.8, -.5), (.5, -.5), (3, -3))]
 WEIGHT = lambda C: [(x, y, z - g) for x, y, z in C for g in ((1,) if z < 0 else (1, 1 / SF))]      # gravity that helps is not multiplied by the factor 1.5
@@ -71,7 +71,7 @@ def shared(at, places, free, want, soft):
 
 def supports(case, turned, one_bar=None, wall=1.0, kg=KG + 13.5):
     """kN at shoe, shoe, leg, leg (x, y, z) for one load in g; the shoes hold no pull away from the wall. one_bar: only this bar takes the push along the road, because a tongue slides out of its tube. wall: how much stiffer the wall is than the floor. 13.5 kg: bars, legs, tray."""
-    x = TUBE_X0 - CG[0]; at = np.array([sum(BARS) - x if turned else x, 590 - CG[1], FLOOR * 1000 + CG[2]]); want = np.r_[np.array(case) * SF * G * kg / 1000, 0, 0, 0]
+    x = TUBE_X0 - CG[0]; at = np.array([sum(BARS) - x if turned else x, BACK_Y - CG[1], FLOOR * 1000 + CG[2]]); want = np.r_[np.array(case) * SF * G * kg / 1000, 0, 0, 0]
     along = lambda b: "x" if one_bar in (None, b) else ""
     return shared(at, [(BARS[0], 22, 363), (BARS[1], 22, 363), (BARS[0], LEG_Y, 0), (BARS[1], LEG_Y, 0)], [along(0) + "z", along(1) + "z", along(0) + "yz", along(1) + "yz"], want, [1 / wall, 1 / wall, 1, 1])
 
