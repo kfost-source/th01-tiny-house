@@ -4,7 +4,7 @@
 
 | | Run of 412 g | Floor plan 5 |
 | --- | --- | --- |
-| Leaf shelves | 1.78 m² | **1.34 m²,** one high shelf fewer |
+| Leaf shelves | 1.78 m² | **1.29 m²,** one high shelf fewer, and the leaf tray 0.35 in place of 0.40 for the vine gutter's drain (1 to 2 g a day) |
 | Shoots | 0.50 m² | 0.50 m² |
 | Vines on the sun wall | 2.00 m², tops at 2,400 mm | **1.55 m²,** tops at 2,360 mm |
 | Root trays | 1.00 m² | **0.77 m²** |

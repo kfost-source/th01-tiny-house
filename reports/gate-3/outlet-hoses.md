@@ -21,7 +21,9 @@ All CALCULATED. The elbows' sizes are ASSUMED, because the maker's pages read gi
 - **A straight stub of about 98 mm** of the machine's own 12.7 mm tube goes from the outlet through the wall and ends in a push-on elbow at x 3,161. No joint sits in the 42 mm.
 - **The seal:** a hole of 35 in the sheet, over it a soft rubber disc of 3 mm with a hole of 10, held by a ring with four screws. The hole leaves the tube 11 to every side, because the machine is raised about 8 at its front for the road, which can tip its outlets by about 5 against the wall. It grips the tube, lets machine and wall move against each other, and is about 8 thick with its ring. A hard cable gland would hold as well, but it is longer and cannot give way.
 - **From the elbows** toward the sun wall in the 43 mm behind the trays, one above the other: the elbows of outlets 2 and 3 are turned down 12 degrees, so near the sun wall the three lie at about z 480, 502 and 547. Then forward at y 15, behind trays and drinking tank (they begin at y 40 and 45), to the garden tanks at x 2,150 and less.
-- **Taking the wall out:** machine off, outlets closed, a cloth below. **The last trays come out first,** because the elbows sit 350 to 660 mm behind the glass front. Then the elbows off, and the wall leaves forward through the trays' space: the glass front and the garden's rear end stand in every other way. That it passes the drinking tank and the glass front has to be shown in a drawing. Nobody has to reach into the 42 mm.
+- **The wall is two pieces, cut at about z 515,** joint overlapped with a gasket (coordinator, 2026-12-25). In one piece it cannot leave: the drinking tank, the glass front's rear post and the garden's rear end stand in its way.
+- **Taking it out:** machine off, outlets closed, a cloth below. The last tray first, because the elbows sit 350 to 660 mm behind the glass front. Then the elbows off, and the upper piece forward off the stubs by 35 mm and out through the tray's place. Then the lower piece, straight up. Its floor bolts lie between tank and machine: how a hand reaches them is open. Nobody has to reach into the 42 mm for the hoses.
+- **A notch at the sun wall,** 47 wide, z 345 to 450, in the lower piece, for the high shelf's supply and two returns, with a fitted seal.
 
 ## The drain for rejected water
 
@@ -35,14 +37,14 @@ All CALCULATED. The elbows' sizes are ASSUMED, because the maker's pages read gi
 
 ## The machine's own leak tray
 
-**Its drain (by hand, x 3,930, y 655, z 399, on the walkway side) goes through a short hose into an open funnel in the can's lid edge, never into the pumped hose,** or the pump could push water back into the tray (plumbing). The funnel is capped when not in use. The tray holds 18 L or more, the can 16.5, and **no float stops this valve.** So: goggles, gloves, can emptied first, fresh soda in, open the valve only while watching, shut it at 8 L, test and empty, then the rest.
+**Its drain (by hand, x 3,930, y 655, z 399, on the walkway side) goes through a short hose into an open funnel in front of the can, since the platform covers the lid, never into the pumped hose,** or the pump could push water back into the tray (plumbing). The funnel is capped when not in use. The tray holds 18 L or more, the can 16.5, and **no float stops this valve.** So: goggles, gloves, can emptied first, fresh soda in, open the valve only while watching, shut it at 8 L, test and empty, then the rest.
 
 ## Open
 
-- **Gas-tight is not shown.** The disc has to be tried with smoke or bubbles, and its rubber has to stand the burnable gas and the plant food.
+- **Gas-tight is not shown,** and there are now five places to seal: three discs, the joint at z 515 and the notch. The disc has to be tried with smoke or bubbles, and its rubber has to stand the burnable gas and the plant food.
 - The rubber has to be tried for wear from the drive.
 - Real elbows, and the three tubes in the 43 mm, need a drawing: 3 mm free is little.
 - **Checked:** one separate reader recomputed it, six findings, worked in, not read again.
 - Where a dripping elbow is noticed: a leak sensor on the floor behind the trays is proposed to plumbing.
 - Cables X20 and SV-S leave at the machine's rear and go round the wall's end or through a fourth seal: interfaces.
-- The funnel for the tray drain and the hose's way over the platform are not drawn. This last part was read by plumbing, not by a separate reader.
+- The machine-in-house thread has drawn hose, elbows and stubs against c114e0d4: they fit, the hose falls 45 on 580 and clears the platform by 16. Provisional until its reader is done.
