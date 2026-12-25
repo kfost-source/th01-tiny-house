@@ -36,7 +36,7 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 
 | Word | Means |
 | --- | --- |
-| Red switch | Cuts the house's power. Planned outside, on the driver's side near the front corner, above the shore lead's inlet; the two start buttons sit under a locked flap below it. From the front door it is a walk round the neck |
+| Red switch | Cuts the house's power. Planned outside, on the front wall under the raised bed, at the corner on the driver's side; a sign on that side points to it. The two start buttons sit under a locked flap below it. From the front door it is a walk round the neck |
 | Climate unit | One of the two machines that heat and cool the house by electricity |
 | 30, 20, 15 A | How much current the post's outlet gives; it stands on the outlet or its breaker |
 | Shore power, shore lead | Electricity from a post at the site, and its cable |
