@@ -1,5 +1,7 @@
 # Two wall units of lithium: judged by fire in two places
 
+**MERGED into `reports/gate-3/wall-battery-places.md` (bed fire thread, branch `gate3/false-alarms`). Where the two differ, that page counts.** This one stays only for its sums, which a test repeats.
+
 2026-12-25. **DRAFT, a study for the battery thread. Hand sums, no test of our own; nothing here calls a unit or a place safe.** Kurt decided for about 27 kWh in wall units of the Powerwall kind. Example here: two Tesla Powerwall 3. Method and limits: [open-unit.md](open-unit.md).
 
 **Result:**

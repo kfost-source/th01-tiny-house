@@ -60,7 +60,7 @@ Weights ASSUMED or CALCULATED by the battery thread and the [fire barrier study]
 | Box and its foam | **Falls** | part of the 70 kg for the box |
 | Cooling loop to the rooms | **Falls**; shade instead. Phoenix cells still reach 46 to 53 °C, and SAF-02 allows 45 | about 13 |
 | Vent duct, box fan, detector in the box | Falls; detectors at inlets and under the floor instead | not listed |
-| Shield on the wall | Falls at 5 m or more, if a fire engineer agrees | 69 to 116, in no list today |
+| Shield on the wall | Falls at 10 m or more, if a fire engineer agrees | 69 to 116, in no list today |
 | Winter jacket, sun sheet | **New** | 14 |
 | Carts, drives, lift, cables of 8 m, plugs, fuses and switches, alarm battery | **New** | 124 |
 | 13 m of cable instead of 8 | New, not in the sum | about 8 for both |
