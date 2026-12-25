@@ -10,7 +10,7 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent; FILE = HERE / "drain_acid.csv"
 SODA, MOL_L = 84.0, 24.0                                                       # g of sodium bicarbonate for one equivalent of acid; L of gas from one mol at 20 °C
 BOTTLE = 1.0                                                                    # equivalents: 1 L of 1 N acid, all that may be aboard
-DAILY, CAN, DOSE, FEED, DEAD, RINSE = 4.2, 15.0, 120.0, 9.0, 13.0, 2.7          # L of rinse water a day (M-12); L inside; g of soda after each emptying; L at which the first float stops the feed and the second shuts the hose and cuts the machine's 24 V; L of an ordinary rinse
+DAILY, CAN, DOSE, FEED, DEAD, RINSE = 4.2, 16.5, 120.0, 9.0, 13.0, 2.7          # L of rinse water a day (M-12); L inside; g of soda after each emptying; L at which the first float stops the feed and the second shuts the hose and cuts the machine's 24 V; L of an ordinary rinse
 
 
 # The machine's simulator forgets acid that is pumped while nothing flows. In a temporary copy of it that acid reaches the mixing tank: the careful reading.

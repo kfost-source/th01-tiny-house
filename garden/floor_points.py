@@ -7,18 +7,18 @@ from pathlib import Path
 OUT = Path(__file__).resolve().parents[1] / "reports/gate-3/floor-under-garden.svg"
 THICK, ONE, PAIR, EDGE, APART = 8, 8.0, 5.3, 100, 250                          # mm; kN for one pull alone and, ASSUMED, for all that pull within 250 mm of it; kN for two nearer than that; mm to the plate's edge and to the next pull's nearest bolt. Shell, by hand, 2026-12-25: 7 kN hold at 250 mm, not at 165; 5.3 is its value for one pull on 6 mm
 STRIP = 1.13                                                                   # kN on one ring of the narrow garden tank: 51 kg, 3 g, factor 1.5, half at each side, the other strap lost
-TANK = 3.5 * 185 / 219                                                         # kN at each point of the drinking tank: plumbing's 3.5 for 219 kg, 30 L and some steel less
+TANK = {(2270, 355): 2.0, (2270, 665): 1.4, (2590, 355): 1.6, (2590, 665): 1.1, (2890, 355): 2.9, (2890, 665): 2.0}   # kN at each place of the drinking tank, one strap of a pair lost, plumbing df3da6da
 PLATES = {"1": [(1430, 2233, 135, 925), (2233, 2400, 252, 925)], "2": [(2480, 3391, 252, 925)], "3": [(4032, 4302, 505, 865)]}   # each as rectangles side by side; 3 is a little more than shell's 250 x 350, 8.1 kN in its middle
 G = [  # who, kN of the whole group, its bolts. Bolts of one group count as one pull
     ("long garden tanks, ring", 2.9, [(1700, 775)]), ("long garden tanks, ring", 2.9, [(1900, 775)]),
     ("narrow garden tank, rings", STRIP, [(2020, 235), (2062, 235)]), ("narrow garden tank, rings", STRIP, [(2020, 775), (2062, 775)]),
-    *[("drinking tank", TANK, [(x, y), (x, y + 60)]) for x in (2270, 2590, 2890) for y in (355, 665)],
+    *[("drinking tank", k, [(x, y), (x, y + 60)]) for (x, y), k in TANK.items()],
     ("garden tray foot", 1.12, [(2114, 780), (2254, 780)]), ("garden tray foot", 1.12, [(2850, 780), (2990, 780)]),
     ("glass front, front post", 2.5, [(1532, 825), (1630, 825)]), ("glass front, middle foot", .71, [(2600, 825)]), ("glass front, rear post", 2.5, [(3120, 825), (3218, 825)]),
     *[("dosing machine, foot", 2.51, [(x, y) for x in X for y in (670, 710)]) for X in ((3231, 3291), (4137, 4197))], ("side wall 1", .30, [(3188, 355), (3188, 450)])]
 HOLES = [(2440, 660, 30), (2440, 480, 24), (4192, 546, 21), (4352, 590, 21)]      # drinking tank's pipes in the gap; garden tray's drain, through plate 3; funnel for the can: x, y, radius
 PACK = (2540, 3760)                                                             # between these x no bolt goes through the floor
-CAN = (3690, 4165, 310, 640)                                                    # the can for rejected water; it slides out to larger y
+CAN = (3640, 4165, 310, 640)                                                    # the can for rejected water; it slides out to larger y
 COVER = (2233, 4153, 252)                                                       # wheel cover, up to this y
 
 

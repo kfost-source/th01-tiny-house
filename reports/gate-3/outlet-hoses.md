@@ -26,14 +26,16 @@ All CALCULATED. The elbows' sizes are ASSUMED, because the maker's pages read gi
 ## The drain for rejected water
 
 - **Outlet 9** (y 247, z 667) gets a plug-in elbow, put in before the wall. **Its leg leans 24 degrees toward the walkway,** because outlet 4 lies straight below. So it passes between outlets 4 and 3, 48 mm from their middles, and comes to y 409 at z 300. There it bends back under the machine with the full 64 mm bend, to about y 435, z 242. It meets no frame, wheel or wheel cover there.
-- **The last part, to the can, is not solved.** Only about 7 mm are free between the can's lid and the platform's tubes, too little for a 13 mm hose, and the shut-off valve has no place yet. The hose has to come down between the platform's tubes onto a coupling in the lid that is opened by hand before the can slides out. Plumbing and layout draw it.
+- **The last part comes in at the can's walkway face, not from above** (agreed with plumbing, 2026-12-25): over the platform, falling, to about x 3,750, y 680, above the platform's edge (z 175) and under the machine's steel (z 332), then down and into the face at z 115. Between can and platform only 7 mm are free, too little for a hose, and a coupling there would be opened by feel.
+- **The shut-off valve and its cable** sit on the platform, where about 150 mm are free. **No low spot in the hose:** what stays there runs out at the coupling.
+- **The coupling closes both ends by itself,** stands in sight with a small guard and a drip cup, and reaches to about y 700, 40 mm past the machine. The legs' places (x up to 3,311 and from 4,117) stay clear.
 - **It never passes the wall.** A soft clamp keeps the elbow from turning and lets the machine move.
 - **It can carry acid at about 3 bar behind a closed wall.** So elbow, its seal and the tube must be rated for 6 bar and for 1 N sulfuric acid by their maker (not looked up), and a leak sensor lies on the floor below it.
 - Elbow and tube stay reachable only with the wall out. Every monthly look is from the walkway end with a lamp.
 
 ## The machine's own leak tray
 
-**No hose to the can.** The tray (drain by hand at x 3,930, y 655, z 399, on the walkway side) holds 18 L or more, the can 15. Goggles, gloves, can drawn out and emptied, fresh soda in, then a jug at a time from the valve into it. Test and empty as always.
+**Its drain (by hand, x 3,930, y 655, z 399, on the walkway side) goes through a short hose into an open funnel in the can's lid edge, never into the pumped hose,** or the pump could push water back into the tray (plumbing). The funnel is capped when not in use. The tray holds 18 L or more, the can 16.5, and **no float stops this valve.** So: goggles, gloves, can emptied first, fresh soda in, open the valve only while watching, shut it at 8 L, test and empty, then the rest.
 
 ## Open
 
@@ -43,4 +45,4 @@ All CALCULATED. The elbows' sizes are ASSUMED, because the maker's pages read gi
 - **Checked:** one separate reader recomputed it, six findings, worked in, not read again.
 - Where a dripping elbow is noticed: a leak sensor on the floor behind the trays is proposed to plumbing.
 - Cables X20 and SV-S leave at the machine's rear and go round the wall's end or through a fourth seal: interfaces.
-- The can in floor plan 5 is still drawn at y 260 to 600; newer is y 310 to 640 ([dosing-rejects.md](dosing-rejects.md)).
+- The funnel for the tray drain and the hose's way over the platform are not drawn. This last part was read by plumbing, not by a separate reader.

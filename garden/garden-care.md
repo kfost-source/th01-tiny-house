@@ -89,7 +89,7 @@ The day before leaving, pick everything that is ripe: all shoots, the whole shel
 | | Try the pH probes in a second maker's liquids | 15 | 2.1 |
 | | Refill the eye rinse bag and try it | 10 | 1.4 |
 | Every 3 weeks | Empty, scrub and refill one of the two water loops | 70 | 3.3 |
-| Every month | Machine: calibrate, safety test, clean | 90 | 3.0 |
+| Every month | Machine: calibrate probe by probe, safety test in one piece, clean; never more than 15 minutes at a time beside it ([where to stand](../reports/gate-3/dosing-rejects.md)) | 90 | 3.0 |
 | | Order and fetch things, check the hand meters | 45 | 1.5 |
 | Every 6 weeks | Refill plant food or change the acid; samples for the laboratory | 30; 45 | 1.6 |
 | Once a year | New probes and pump tubes | 240 | 0.7 |
