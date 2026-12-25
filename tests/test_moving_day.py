@@ -33,5 +33,5 @@ def test_road(): assert M.road(200) == pytest.approx(200 / 45 * 60 + 2 * 20 + 10
 def test_pages_are_current():
     assert (ROOT / "sim/moving/results.md").read_text(encoding="utf-8") == M.report() and M.PAGE.read_text(encoding="utf-8") == M.page()
     t = M.PAGE.read_text(encoding="utf-8")
-    for c, n in (("ten, new ground", "244 | 417"), ("six, new ground", "186 | 300"), ("ten, waiting in the ground", "149 | 226")): assert n in t and n == " | ".join(str(M.D["arrive"][c][k][1] + M.D["arrive"]["extra"][1]) for k in ("two", "alone"))
-    assert all(M.latest(c, p) in t for c in (M.CASES[0], M.CASES[2]) for p in (1, 2))
+    for c, n in (("ten, new ground", "191 | 269"), ("six, new ground", "154 | 211"), ("ten, waiting in the ground", "154 | 195")): assert n in t and n == " | ".join(str(M.D["arrive"][c][k][1] + M.D["arrive"]["extra"][1]) for k in ("two", "alone"))
+    assert all(M.latest(c, p) in t for c in M.CASES[:1] for p in (1, 2))

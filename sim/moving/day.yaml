@@ -33,10 +33,10 @@ road:       # ASSUMED: average speed with a limit of 55 mph; stop every 2 hours,
   stop_every: 120
   stop: 20
   nuts: 10
-arrive:     # minutes from stopping until ready for the night: [quick, likely, slow]. From reports/gate-4/fast-setup.md and faster-anchors.md, dry and calm. Lines without a range there get 0.78 to 1.29 of the middle, as their neighbours have
+arrive:     # minutes from stopping until ready for the night: [quick, likely, slow]. Middles from reports/gate-4/faster-anchors.md on gate4/anchor-rule, its working choice: battery driver, straps on the house, each anchor tested through its strap; dry and calm. Two people: 2 minutes an anchor more than its table, because anchors are tested one at a time. Quick and slow: 0.78 and 1.29 of the middle, as in fast-setup.md
   extra: [6, 10, 20]        # not in those pages: ladders down from the rack, 5 L into each garden tank. ASSUMED
-  ten, new ground:       {two: [184, 234, 299], alone: [317, 407, 524]}
-  six, new ground:       {two: [137, 176, 227], alone: [226, 290, 374]}
-  ten, waiting in the ground: {two: [108, 139, 179], alone: [168, 216, 279]}
-  six, waiting in the ground: {two: [93, 119, 154], alone: [137, 176, 227]}      # CALCULATED: 40 minutes of work less than ten
+  ten, new ground:       {two: [141, 181, 233], alone: [202, 259, 334]}
+  six, new ground:       {two: [112, 144, 186], alone: [157, 201, 259]}
+  ten, waiting in the ground: {two: [112, 144, 186], alone: [144, 185, 239]}
+  six, waiting in the ground: {two: [95, 122, 157], alone: [122, 156, 201]}
 bed_time: "22:00"

@@ -21,7 +21,7 @@ faults in the plan: none
   empty diesel cans in their box: 8 kg, top 350 of 462 mm allowed, 112 spare
 lowest limit anywhere in the bed: 426 mm above its floor
 in the bed 335.0 kg, in the cab 54.0 kg, covers, straps, roof 40.4 kg, together 429 kg = 947 lb
-with people and hitch kit 639 kg; a door sticker of 1905 kg then leaves 1266 kg = 2790 lb for the hitch load
+with people and hitch kit 639 kg; a door sticker of 1950 kg then leaves 1311 kg = 2889 lb for the hitch load
 to hold the bed's load at 0.8 g forward: 2.6 kN in all, 0.5 g sideways 1.6, 3 g upward 9.9 kN
 to hold it by SAF-08, 1.5 on yield at 3 g with one fixing open: 14.8 kN upward
 behind people: soft things only, 54 kg; in a crash of 20 g one bag of 7 kg pulls 1.4 kN

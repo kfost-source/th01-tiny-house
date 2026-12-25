@@ -51,13 +51,13 @@
 | --- | --- | --- |
 | People may go in | 41 | 42 |
 | Water in, leak test, Home | 64 | 76 |
-| **Ready to sleep: ten new anchors** | 244 | 417 |
-| Six new, only on firm, dry, level ground | 186 | 300 |
-| Ten waiting in the ground, straps on the house | 149 | 226 |
+| **Ready to sleep: ten new anchors** | 191 | 269 |
+| Six new: only firm, dry, 4 degrees at most | 154 | 211 |
+| Ten waiting in the ground | 154 | 195 |
 
 **Wet, icy, sloping, or 34 mph (15 m/s) forecast: anchors first,** nobody goes in before. <!-- SAF-17 -->
 
-**Arrive 5 hours before sunset, and never after** 16:30 for new anchors, 18:30 for waiting ones; one with helper 12:45 and 17:00.* **Rain, wind or dark: sleep elsewhere.** <!-- guides -->
+**Arrive 5 hours before sunset, never after** 17:45; one with helper 16:00.* **Rain, wind or dark: sleep elsewhere.** <!-- guides -->
 
 **Too late, or no anchors, ladders or prop?** Sleep elsewhere. Where the empty house may stand is open.† <!-- SAF-17, M-45 -->
 

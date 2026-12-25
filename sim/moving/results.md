@@ -15,37 +15,37 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 
 | Anchors at the new place | Two people: likely (all slow) | One, with a helper for ladders and pull tests |
 | --- | --- | --- |
-| ten, new ground | 16:14 (20:27) | 20:29 (02:34 next day) |
-| six, new ground | 15:16 (19:15) | 18:32 (00:04 next day) |
-| ten, waiting in the ground | 14:39 (18:27) | 17:18 (22:29) |
-| six, waiting in the ground | 14:19 (18:02) | 16:38 (21:37) |
+| ten, new ground | 15:21 (19:21) | 18:01 (23:24) |
+| six, new ground | 14:44 (18:34) | 17:03 (22:09) |
+| ten, waiting in the ground | 14:44 (18:34) | 16:47 (21:49) |
+| six, waiting in the ground | 14:22 (18:05) | 16:18 (21:11) |
 
 ## 100 miles, 2:43 on the road with stops. Start at 07:00: ready for the night at
 
 | Anchors at the new place | Two people: likely (all slow) | One, with a helper for ladders and pull tests |
 | --- | --- | --- |
-| ten, new ground | 17:50 (22:04) | 22:05 (04:10 next day) |
-| six, new ground | 16:52 (20:52) | 20:08 (01:40 next day) |
-| ten, waiting in the ground | 16:15 (20:04) | 18:54 (00:05 next day) |
-| six, waiting in the ground | 15:55 (19:39) | 18:14 (23:13) |
+| ten, new ground | 16:57 (20:58) | 19:37 (01:00 next day) |
+| six, new ground | 16:20 (20:11) | 18:39 (23:45) |
+| ten, waiting in the ground | 16:20 (20:11) | 18:23 (23:25) |
+| six, waiting in the ground | 15:58 (19:42) | 17:54 (22:47) |
 
 ## 200 miles, 5:17 on the road with stops. Start at 07:00: ready for the night at
 
 | Anchors at the new place | Two people: likely (all slow) | One, with a helper for ladders and pull tests |
 | --- | --- | --- |
-| ten, new ground | 20:24 (00:37 next day) | 00:39 next day (06:44 next day) |
-| six, new ground | 19:26 (23:25) | 22:42 (04:14 next day) |
-| ten, waiting in the ground | 18:49 (22:37) | 21:28 (02:39 next day) |
-| six, waiting in the ground | 18:29 (22:12) | 20:48 (01:47 next day) |
+| ten, new ground | 19:31 (23:31) | 22:11 (03:34 next day) |
+| six, new ground | 18:54 (22:44) | 21:13 (02:19 next day) |
+| ten, waiting in the ground | 18:54 (22:44) | 20:57 (01:59 next day) |
+| six, waiting in the ground | 18:32 (22:15) | 20:28 (01:21 next day) |
 
 ## Latest moment to stop at the new place, to be ready by 22:00 even if every step is slow. Dry, calm and by daylight only
 
 | Anchors | Two people | One, with a helper |
 | --- | --- | --- |
-| ten, new ground | 16:30 | 12:45 |
-| six, new ground | 17:45 | 15:15 |
-| ten, waiting in the ground | 18:30 | 17:00 |
-| six, waiting in the ground | 19:00 | 17:45 |
+| ten, new ground | 17:45 | 16:00 |
+| six, new ground | 18:30 | 17:15 |
+| ten, waiting in the ground | 18:30 | 17:30 |
+| six, waiting in the ground | 19:00 | 18:15 |
 
 ## The evening before: 2:32 (1:32 to 4:30) of work for one, about half for two
 
