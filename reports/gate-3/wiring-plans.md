@@ -2,7 +2,7 @@
 
 2026-12-25, electrical. **CONCEPT, NOT FOR CONSTRUCTION. Nothing is bought, built or tested, and nobody sleeps aboard with this battery (DEC-055).** Labels: S = SOURCED, A = ASSUMED, the rest CALCULATED or SIMULATED as said.
 
-*Result**
+**Result**
 
 - The missing circuits are drawn, nine sheets. A small program tries every sheet: each wire broken, each contact stuck, each relay stuck, against 15 events in three states of the household. **No single one of these keeps a danger running,** except the hand switch for the garden lamps, where one stuck contact leaves half the lamps on.
 - **One whole sensor or switch that always says "well" is not caught** for refrigerant, wet floor, the truck plug's socket, and the main or red switch itself. Smoke, carbon monoxide, battery gas, wheels and frame watch have two devices each.
@@ -27,9 +27,9 @@ Data `electronics/power/wiring.yaml`, program `wiring.py`, all faults and the re
 | [E8](../../electronics/power/wiring/E8.svg) | Alarm chain, both sirens, bed door magnet, frame watch |
 | [E9](../../electronics/power/wiring/E9.svg) | Router, dish, water valves, pump |
 
-*How it is built:** everything that may run is held in by current, so a broken wire means off. Every cut against danger has two ways with their own contacts, relays and fuses; where one sensor feeds both, it is named above. After a stop a person starts again, and a stuck button starts nothing.
+**How it is built:** everything that may run is held in by current, so a broken wire means off. Every cut against danger has two ways with their own contacts, relays and fuses; where one sensor feeds both, it is named above. After a stop a person starts again, and a stuck button starts nothing.
 
-*Choices made here, easy to change:**
+**Choices made here, easy to change:**
 
 - **Main switch and red switch have six poles,** two for each half and two for shore. With four, one welded pole kept half the house on.
 - **Gas, smoke and carbon monoxide relays are fed from both batteries and one alarm battery.** Before, one flat alarm battery stopped all fresh air.
@@ -51,9 +51,9 @@ Data `electronics/power/wiring.yaml`, program `wiring.py`, all faults and the re
 
 ## Before anybody plugs in
 
-*Rule, parked: no plug and no main switch on until insulated steps hang at both doors.** Straps may go on first, with nothing plugged in and the main switch off; the roof panels are then cut off as well. No danger seen in that order.
+**Rule, parked: no plug and no main switch on until insulated steps hang at both doors.** Straps may go on first, with nothing plugged in and the main switch off; the roof panels are then cut off as well. No danger seen in that order.
 
-*On the road it cannot hold:** refrigerator and garden pumps run while driving, and then the truck's plug is in. **The order, a proposal, not tried:**
+**On the road it cannot hold:** refrigerator and garden pumps run while driving, and then the truck's plug is in. **The order, a proposal, not tried:**
 
 - **Leaving:** shore plug out. Everybody and everything out over the steps. **Red switch outside off,** steps up, straps off, truck plug in. Then the red switch on, and nobody aboard or holding on.
 - **Arriving:** **red switch outside off before anybody touches the house.** Truck plug out and into its parking socket, straps, both steps, red switch on, shore plug last.
@@ -62,7 +62,7 @@ Data `electronics/power/wiring.yaml`, program `wiring.py`, all faults and the re
 
 Left over: battery leads and roof leads stay live inside the house, behind their covers. The old metal entry steps (12 kg) go. The steps are not designed, and must pass a wet test first (card 13).
 
-*After pulling the shore plug its pins must be dead.** That hangs on the inverter's own guard against feeding back. Choose one with proof, and measure in a trial.
+**After pulling the shore plug its pins must be dead.** That hangs on the inverter's own guard against feeding back. Choose one with proof, and measure in a trial.
 
 ## Products
 
@@ -138,9 +138,9 @@ Checked against `gate2/interior-short` 3e8c066, by its numbers, not in CAD.
 
 ## Roof: two different kinds of wire
 
-*The 10 mm beside the skylight are the problem of the thin steel wires that hold the panels down** (`roof-panel-mounts.md`), not of the power leads. Both are answered, both are sketches.
+**The 10 mm beside the skylight are the problem of the thin steel wires that hold the panels down** (`roof-panel-mounts.md`), not of the power leads. Both are answered, both are sketches.
 
-*Power leads. Chosen: under the panels, then through the wall, no hole in the roof.**
+**Power leads. Chosen: under the panels, then through the wall, no hole in the roof.**
 
 | Way | Finding |
 | --- | --- |
@@ -155,7 +155,7 @@ Checked against `gate2/interior-short` 3e8c066, by its numbers, not in CAD.
 - **Usual solar wire is not enough here.** Under the panels it gets 71 to 87 °C, plus its own warmth. A 90 °C wire may carry 41% at 80 °C and 29% at 85 °C ([table](https://www.elliottelectric.com/StaticPages/ElectricalReferences/ElectricalTables/ambient-temperature-correction-factors.aspx), S), nothing above. 8 AWG then gives 16 A at 85 °C, and a string asks for 16.8 with the code's margins. **So 8 AWG of a kind for 105 °C or more, wet and in the sun, plugs too; none is chosen.** About 1 kg more, not in the table.
 - **Open:** the shutdown units. They are 23 mm thick, fit in the 25 mm gap with 2 mm to spare, and are rated to 75 °C at full current ([sheet](https://ressupply.com/documents/tigo/TS4-A-F_Data_Sheet.pdf), S). It gets hotter there. Free, airy place: the sun side beside the skylight, 124 mm wide.
 
-*Steel hold-down wires at the skylight. A proposal for the roof thread:** on that side the wire ends in a flat steel hook, 5 mm thick and 80 mm wide, that goes round the panel's edge and down to a foot laminated **under** the panel. With 1 mm of rubber on each side it needs 7 mm, 8 with tolerance; 12 mm are free in front and 13 on the door side (CAD). The 2.5 mm wire is fixed on top of the hook, over the panel's frame, so no wire lies in the gap. All tightening is done on the free side. By hand 1.6 kN at 30 mm height bends it with 144 N/mm²; common stainless steel gives way at about 205 (A). The peel at the foot is not calculated. The other ways are a skylight 30 mm narrower, or nothing under the wires there.
+**Steel hold-down wires at the skylight. A proposal for the roof thread:** on that side the wire ends in a flat steel hook, 5 mm thick and 80 mm wide, that goes round the panel's edge and down to a foot laminated **under** the panel. With 1 mm of rubber on each side it needs 7 mm, 8 with tolerance; 12 mm are free in front and 13 on the door side (CAD). The 2.5 mm wire is fixed on top of the hook, over the panel's frame, so no wire lies in the gap. All tightening is done on the free side. By hand 1.6 kN at 30 mm height bends it with 144 N/mm²; common stainless steel gives way at about 205 (A). The peel at the foot is not calculated. The other ways are a skylight 30 mm narrower, or nothing under the wires there.
 
 ## 72 hours without sun (SYS-003)
 
@@ -185,7 +185,7 @@ Half A carries the room unit. Flat out with the few loads that stay: 1.30 kW. Th
 | 50%, awake on the units | 2.8 | 2.5 | Holds |
 | **40%, on battery** | 2.0 | **1.8** | **Just misses the 2 hours if the unit runs flat out.** At 10 °C outside it needs far less, so the mark may stay for the nights that are allowed. **Never use it in frost** |
 
-**10 °C line: it holds, and the bedtime mark stays at 90%.** The climate study's table for this battery asks 6.3 kWh above empty in the half with the room unit for lows of 10 to 15 °C (`nights-on-27-kwh.md`, `gate2/cold-nights`). It counts 110 W of small loads; ours are 160 W by night, so in the worst case, all of them on that half, it needs 7.1. A cold, aged half at 90% holds 7.3. **Only 0.2 kWh are left over**, and climate's 72% for cold and age is assumed. A line at 7 °C does not fit. *Corrected on 2026-12-25: an earlier version asked for 95%. It used the table for a larger battery and took the reserve off twice.*
+**10 °C line: it holds, and the bedtime mark stays at 90%.** The climate study's table for this battery asks 6.3 kWh above empty in the half with the room unit for lows of 10 to 15 °C (`nights-on-27-kwh.md`, `gate2/cold-nights`). It counts 110 W of small loads; ours are 160 W by night, so in the worst case, all of them on that half, it needs 7.1. A cold, aged half at 90% holds 7.3. **Only 0.2 kWh are left over**, and climate's 72% for cold and age is assumed. A line at 7 °C does not fit. **It holds only with the refrigerator and the garden's stirring fans on half B;** on A they take 0.3 to 0.4 more and it no longer fits. The other half needs 5.7 and holds 7.3. **The 40% alarm may still sound before morning:** in the worst case half A falls from 90 to about 36% in 12 hours, and even a full battery falls to about 37% in 14. The alarm stays, because it means get up and look, but people must know it. A fourth separate reader checked this sum. *Corrected on 2026-12-25: an earlier version asked for 95%. It used the table for a larger battery and took the reserve off twice.*
 
 ## Open
 
@@ -204,4 +204,4 @@ Half A carries the room unit. Flat out with the few loads that stay: 1.30 kW. Th
 - The yearly runs still count 12 W for relays. 41 W is about 0.7 kWh a day more; off-grid days shrink a little.
 - The parts list needs the products above; its owner adds them.
 
-*Review:** two separate readers (Claude, not people), 12 and 7 findings, worked in. **Nobody has read the last corrections.** The worst of the first: the small converter that fills the capacitors led past both battery cut-offs, so one stuck relay kept half the house live after "off". The worst of the second: with a live frame at night the siren sent people out while the other sounder told them to stay. The first reader also read handbook cards 11 and 13: card 13's order agrees with these papers. **Card 11 must say that a person who had a shock is first pulled at least 3 m clear by dry clothes, before anybody touches them for heart massage.** A first-aid professional must confirm.
+**Review:** four separate readers (Claude, not people), 12, 7, 5 and 3 findings, worked in; the third read only the relay saving, the fourth only the bedtime charge. **Nobody has read the last corrections.** The worst of the first: the small converter that fills the capacitors led past both battery cut-offs, so one stuck relay kept half the house live after "off". The worst of the second: with a live frame at night the siren sent people out while the other sounder told them to stay. The first reader also read handbook cards 11 and 13: card 13's order agrees with these papers. **Card 11 must say that a person who had a shock is first pulled at least 3 m clear by dry clothes, before anybody touches them for heart massage.** A first-aid professional must confirm.
