@@ -14,17 +14,17 @@ def bumper():
     """The bumper-pull as a plan of its own: rear part of the short gooseneck moved back by k, bed and bath at the front, benches at the rear."""
     c = K.copy.deepcopy(P.c); b = {}
     for n, x in c["boxes"].items():
-        if x["box"][0] >= 1172 and x["box"][5] > 0 and n not in ("trough, room unit", "climate units", "sun bench", "far bench", "table"): q = x["box"]; b[n] = x | dict(box=[q[0] + k, q[1] + k, *q[2:]])
+        if x["box"][0] >= 1172 and x["box"][5] > 0 and n not in ("trough, room unit", "shelf over the rear window", "climate units", "sun bench", "far bench", "table"): q = x["box"]; b[n] = x | dict(box=[q[0] + k, q[1] + k, *q[2:]])
     add = lambda n, kind, *q, **m: b.__setitem__(n, dict(kind=kind, box=list(q)) | m)
-    add("bed", "living", 40, 2070, 0, 1530, 0, 600, seat=True, store=.55); add("bed wall", "wall", 2100, 2130, 0, 1522, 0, 2440)
+    add("bed", "living", 40, 2070, 0, 1530, 0, 600, seat=True, store=.3); add("bed wall", "wall", 2100, 2130, 0, 1522, 0, 2440)
     add("bath side wall", "wall", 2130, 3305, 1522, 1552, 0, 2100); add("bath wall", "wall", 3275, 3305, 0, 900, 0, 2100); add("shower", "bath", 2140, 2910, 0, 760, 0, 2050); add("toilet", "bath", 2140, 2740, 911, 1371, 0, 800); add("linen cabinet", "bath", 2920, 3270, 0, 400, 0, 900, store=.75); add("basin", "bath", 2920, 3270, 400, 760, 750, 900)
     add("shelf over the bath", "living", 2130, 3270, 0, 990, 2100, 2440, store=.6); add("climate units", "climate", 2135, 3225, 1000, 1522, 2110, 2440); add("trough, room unit", "climate", 2135, 4135, 1555, 1685, 1955, 2105); add("ceiling heater", "climate", 1000, 1290, 1551, 1841, 2300, 2440)
-    add("sun bench", "living", 6785, 7726, 0, 550, 0, 450, seat=True, store=.8); add("far bench", "living", 6800, 7726, 1596, 2146, 0, 450, seat=True, store=.8); add("table", "living", 6860, 7680, 700, 1446, 710, 750, soft=True)
+    add("rear upper shelf, sun", "living", 6785, 7726, 0, 250, 1500, 2250, store=.8); add("rear upper shelf, far", "living", 6800, 7726, 1896, 2146, 1960, 2260, store=.8); add("sun bench", "living", 6785, 7726, 0, 550, 0, 450, seat=True, store=.8); add("far bench", "living", 6800, 7726, 1596, 2146, 0, 450, seat=True, store=.8); add("table", "living", 6860, 7680, 700, 1446, 710, 750, soft=True)
     import bumper as B
     f = dict(sun="south", far="far", rear="rear"); sill = {("sun", 400): 900, ("far", 400): 900, ("sun", 2230): 940, ("sun", 1665 + k): 800, ("sun", 6790): 700, ("far", 6760): 700, ("rear", 480): 900, ("far", 5875): 1000}
     c.update(length=B.L, boxes=b, glass=[[f[s], u, w, sill[s, u], sill[s, u] + h] for s, u, w, h, _ in S.V["bumper-pull"]["glass"]], door=list(S.V["bumper-pull"]["door"]), bath_door=[3275, 3305, 900, 1522], bath_x=[2100, 3305],
         skylight=[c["skylight"][0] + k, c["skylight"][1] + k, *c["skylight"][2:]], vines=[c["vines"][0] + k, c["vines"][1] + k, *c["vines"][2:]], trays=[c["trays"][0] + k, c["trays"][1] + k, *c["trays"][2:]],
-        life=dict(sleep=[1100, 1830], bath=[3100, 1210], cook=[2280 + k, 1200], eat=[6740, 1073]), sit={"seat on the bench": [7250, 330, 1180], "pillow": [300, 700, 850]}, pv=[v[:2] for v in B.PV.values()], ball=-2437, axle=round(B.balance(B.rows(500), .13, 500)["axle"]))
+        life=dict(sleep=[1100, 1830], bath=[3100, 1210], cook=[2280 + k, 1200], eat=[6740, 1073]), sit={"seat on the bench": [7250, 330, 1180], "pillow": [300, 700, 850]}, pv=[v[:2] for v in B.PV.values()], ball=-2437, axle=B.AXLE)
     K.F0 = 0; K.E["length"] = [B.L, B.L]; return c
 
 
@@ -54,7 +54,7 @@ def section():
         if b[2] < 600 and b[3] < 1000 or x["kind"] == "bath" or "bath" in q: continue
         R(b[0], b[1], b[4], b[5], fc=K.COL[x["kind"]], ec="#333", lw=.8, alpha=.9)
         if b[1] - b[0] > 420 and b[5] - b[4] > 120: a.text((b[0] + b[1]) / 2, (b[4] + b[5]) / 2, q.replace("far bench", "bench"), ha="center", va="center", fontsize=8.5)
-    for x0, x1, z0, z1, t, col in ((3970, 4590, -532, -140, "battery", "power"), (2170, 2790, -345, -140, "waste tank", "water"), (1100, 2000, -290, -140, "greywater", "water"), (6100, 6750, -390, -150, "heater", "climate")): R(x0, x1, z0, z1, fc=K.COL[col], ec="#333"); a.text((x0 + x1) / 2, (z0 + z1) / 2, t, ha="center", va="center", fontsize=8.5)
+    for x0, x1, z0, z1, t, col in ((5920, 6540, -532, -140, "battery", "power"), (2170, 2790, -345, -140, "waste tank", "water"), (1100, 2000, -290, -140, "greywater", "water"), (7000, 7650, -390, -150, "heater", "climate")): R(x0, x1, z0, z1, fc=K.COL[col], ec="#333"); a.text((x0 + x1) / 2, (z0 + z1) / 2, t, ha="center", va="center", fontsize=8.5)
     for t in (-450, 450): a.add_patch(Ellipse((c["axle"] + t, r0 + 388), 776, 776, fc="#222", zorder=1.5))
     R(0, n, -445, -140, fc="none", ec="#777"); a.plot([c["ball"], 100], [-360, -300], color="#777", lw=9, solid_capstyle="butt"); a.plot([c["ball"]] * 2, [r0, -330], color="#777", lw=1, ls=":"); a.text(c["ball"], -250, "ball, tongue 0.5 m longer", ha="left", fontsize=8.5); a.axhline(r0, color="#444", lw=1.5)
     def person(x, z, h, sit=False):

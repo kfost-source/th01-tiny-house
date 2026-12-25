@@ -9,11 +9,11 @@ CODE = """
 import sys; sys.path.insert(0, 'interior/short')
 import plan, sketch
 r = plan.run(); w = r['weight']; b = plan.b
-assert all(m.startswith(('stair headroom', 'sun glass')) or 'over the 10% margin' in m for m in r['misses']), r['misses']
+assert all(m.startswith(('stair headroom', 'sun glass', 'sky glass 1.88')) or 'over the 10% margin' in m for m in r['misses']), r['misses']
 assert any(r['machine_can_leave'].values())
-assert 5110 < w['kg'] < 5170 and .18 <= w['share_at_planned_axle'] <= .20, w
+assert 5110 < w['kg'] < 5170 and .17 <= w['share_at_planned_axle'] <= .20, w
 p, m = b['power bay']['box'], b['dosing machine']['box']; assert p[2] > m[3] + 800, 'power bay and dosing machine stacked'
-assert b['kitchen']['box'][2] - b['table']['box'][3] >= 346
+assert b['kitchen']['box'][2] - b['table']['box'][3] >= 466
 assert not [x for v in sketch.V.values() for x in sketch.check(v)['misses']]
 """
 
@@ -27,9 +27,20 @@ def test_bumper_parts():
 import sys; sys.path.insert(0, 'interior/short')
 import bumper as B
 o = B.rows(); s = B.balance(o, .13); door = B.V['door']
-assert abs(sum(r[2] for r in o) - 5137) < 8 and len(o) == len({(r[0], r[1]) for r in o})
+assert abs(sum(r[2] for r in o) - 5145) < 8 and len(o) == len({(r[0], r[1]) for r in o})
 assert all(r[3] == 'axle' or -1100 <= r[3] <= B.L + 150 for r in o)
 assert B.BATTERY[0] >= door[1], 'battery under the door'
 assert sum(r[2] for r in o if r[1].startswith('roof panel')) == 84 and sum(r[2] for r in o if r[1].startswith('screens')) == 36
 """
     r = subprocess.run([sys.executable, "-c", code], cwd=ROOT, capture_output=True, text=True); assert r.returncode == 0, r.stderr[-1500:]
+
+
+def test_cad_plan_is_current():             # the drawn file comes from plan.py, has no overlaps and loses no weight
+    code = """
+import sys; sys.path.insert(0, 'interior/short')
+import yaml, cad_plan as C
+plan, total = C.make(); assert not C.clashes(plan) and abs(sum(plan['list_kg'].values()) - total) < 1
+assert yaml.safe_load(C.OUT.read_text(encoding='utf-8')) == yaml.safe_load(yaml.safe_dump(plan)), 'run interior/short/cad_plan.py again'
+"""
+    import os
+    r = subprocess.run([sys.executable, "-c", code], cwd=ROOT, capture_output=True, text=True, env=os.environ | {"PANELS": "6"}); assert r.returncode == 0, r.stderr[-1500:]

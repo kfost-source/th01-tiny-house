@@ -20,12 +20,12 @@ def short(q, ax):
     c = K.copy.deepcopy(P.c); b = c["boxes"]["battery box"]["box"]; b[:2] = q; o = K.masses(c); return o
 
 
-for n, q in (("short, as drawn", (1800, 2420)), ("short, behind the axles", (3680, 4300)), ("short, at the rear wall", (4050, 4670))):
+for n, q in (("short, first drawing", (1800, 2420)), ("short, behind the axles", (3680, 4300)), ("short, at the rear wall", (4050, 4670))):
     for ax in (3063, 3113, 3163): report(n, short(q, ax), PIN, ax, P.c["door"], q, "")
 for ax in (3163, 3230): q = (ax + 617, ax + 617 + LEN); report("short, close behind the axles", short(q, ax), PIN, ax, P.c["door"], q, "")
-DRAWN = B.BATTERY
+DRAWN = (3970, 4590)
 for door in ((3175, 3935), (2700, 3460), (2600, 3360)):
-    for n, q in (("bumper, as drawn", DRAWN), ("bumper, axle at 7.50 m", (3775, 4395)), ("bumper, behind the axles", (5685, 6305))):
+    for n, q in (("bumper, first drawing", DRAWN), ("bumper, axle at 7.50 m", (3775, 4395)), ("bumper, behind the axles", (5685, 6305))):
         B.BATTERY = q; o = B.rows(500); [report(n, o, -2437, ax, door, q, "") for ax in (5063, 5199)]
 for ax in (5063, 5199, 5263, 5300):
     q = B.BATTERY = (ax + 617, ax + 617 + LEN); report("bumper, close behind the axles", B.rows(500), -2437, ax, (3175, 3935), q, "")

@@ -1,0 +1,77 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Writes the shorter gooseneck as a plan file for the drawing scripts (format: cad/route/plans/README.md). Nothing is typed twice: places and weights come from plan.py.
+PANELS=6 is the drawn case; every hole also works with four."""
+import os
+os.environ.setdefault("PANELS", "6")
+from collections import defaultdict  # noqa: E402
+from pathlib import Path  # noqa: E402
+import yaml  # noqa: E402
+import plan as P  # noqa: E402
+
+OUT = Path(__file__).resolve().parents[2] / "cad/route/plans/gooseneck-7400.yaml"
+FL, W, H, D = P.E["floor"], P.K.W, P.K.H, P.K.D; COVER = (252, 175); LABEL = "ASSUMED"
+CODE = P.C["cad_names"] | {"bed door, open": "INT-LIN", "deck guard": "INT-LIN", "hob cupboard": "INT-KIT", "bay panel 1": "INT-LIN", "bay panel 2": "INT-LIN", "low shelves": "GRW-SHV", "third mushroom box": "GRW-MSH", "wall heater": "CLI-HTR", "outdoor unit, rear": "CLI-HPM",
+                           "trough, room unit": "CLI-HPM", "trough, garden unit": "CLI-HPM", "shelf over the rear window": "INT-STR", "garden tanks": "WAT-FRS", "garden tanks 2": "WAT-FRS"}
+NAME = {"deck guard": "bed wall", "bed door, open": "bed door"}
+# budget line of the interior's own "extras", as the drawing scripts know them
+LINE = {"rear guard": "rear_guard_tape", "lining": "raised_part", "stiffer": "shell", "second ladder": "raised_part", "ladder at": "raised_part", "handrail": "raised_part", "screens": "windows_doors", "air duct": "climate", "hand vent": "windows_doors", "frame under": "interior", "patches": "shell", "escape ladder": "raised_part", "box for": "small_items"}
+# weight that the list keeps in one sum and the drawing needs per block: {block: {line: kg}}, and the row it is taken from
+MOVE = {"backup heater": ({"small_items": 20}, "Backup diesel"), "heater fuel": ({"small_items": 6}, "Backup diesel"), "side wall 1": ({"garden_doser": 6}, "Side walls of"), "side wall 2": ({"garden_doser": 6}, "Side walls of"), "breaker panel": ({"power_wiring": 8}, "wiring")}
+KG = {"wall heater": {"small_items": 3}, "stairs": {"raised_part": 26}, "chemical box": {"garden_doser": 17}, "garden tanks": {"water_system": 18.6}, "garden tanks 2": {"water_system": 6.4}, "water heater": {"water_system": 8}, "kitchen": {"interior": 60, "water_system": 32}}
+
+
+def round_wheels(b, x0, x1):
+    """The box without the part that the wheel cover takes, as one to four boxes."""
+    a0, a1, y0, y1, z0, z1 = b; i, top = COVER
+    if z0 >= top or a1 <= x0 or a0 >= x1 or z1 < 0 or (y0 >= i and y1 <= W - i): return [b]
+    o = [[a0, x0, y0, y1, z0, z1]] if a0 < x0 else []; o += [[x1, a1, y0, y1, z0, z1]] if a1 > x1 else []; a0, a1 = max(a0, x0), min(a1, x1); m0, m1 = max(y0, i), min(y1, W - i)
+    if m0 < m1: o.append([a0, a1, m0, m1, z0, z1])
+    if y0 < i: o.append([a0, a1, y0, min(i, y1), top, z1])
+    if y1 > W - i: o.append([a0, a1, max(W - i, y0), y1, top, z1])
+    return o
+
+
+def make():
+    P.run(); c, b = P.c, P.b; axle = P.E["axle"]["planned"]; wheels = [axle - 900, axle + 900]; blocks, count, taken, drawn = [], defaultdict(int), defaultdict(float), set()
+    num = lambda k: (count.__setitem__(CODE[k], count[CODE[k]] + 1), f"TH01-{CODE[k]}-{2000 + count[CODE[k]]}-A")[1]
+    for k, q in b.items():
+        kg = KG.get(k) or (MOVE[k][0] if k in MOVE else dict(q["kg"])); o = dict(name=NAME.get(k, k), kind="battery" if k == "battery box" else "space", number=num(k), boxes=round_wheels(q["box"], *wheels), kg=kg); drawn.add(k)
+        if k in MOVE: taken[MOVE[k][1]] += sum(kg.values())
+        if o["kind"] == "space": o["label"] = LABEL
+        if isinstance(q.get("inside"), str): o["inside"] = [q["inside"]]
+        if k == "table": x = q["box"]; o["boxes"] = [[*x[:4], 0, x[5] - x[4]]]; o["home"] = [0, 0, x[4]]      # lies on the floor on the road
+        blocks.append(o)
+    CODE["roof panel"] = "PWR-SOL"; l, w = P.C["roof"]["panel"]
+    for k, (x, y) in P.C["roof"]["centres"].items():
+        a, e = (w, l) if "crosswise" in k else (l, w); blocks.append(dict(name=f"roof panel {k}", kind="space", number=num("roof panel"), boxes=[[x - a // 2, x + a // 2, y - e // 2, y + e // 2, H + 160, H + 195]], kg={"solar": 14}, label=LABEL))
+    un = []
+    for line, item, kg, x, y, z, _ in P.K.masses(c):
+        if item in drawn or line == "windows_doors" or item.startswith("roof panel") or item.endswith("shell") and line == "shell": continue
+        line = {"water": "travel_water"}.get(line) or (next(v for k, v in LINE.items() if item.startswith(k)) if line == "trailer_extras" else line)
+        kg -= next((v for k, v in taken.items() if item.startswith(k)), 0)
+        if kg > .05: un.append(dict(line=line, item=item, kg=round(kg, 1), at=[round(axle if x == "axle" else x), round(y), round(z - FL)]))
+    tot = defaultdict(float)
+    for q in blocks:
+        for a, m in q["kg"].items(): tot[a] += m
+    for q in un: tot[q["line"]] += q["kg"]
+    for line, item, kg, *_ in P.K.masses(c):
+        if line == "windows_doors" or item.endswith("shell") and line == "shell": tot[line] += kg
+    side = dict(south="sun", far="far", rear="rear"); names = {("south", 1665): ("garden window", "fixed"), ("south", 500): ("bath window", "out"), ("south", -2050): ("bed window sun side", "out"), ("rear", 300): ("rear window", "out"), ("far", 3790): ("kitchen window", "out"), ("far", -1800): ("bed window door side", "out")}
+    op = [dict(name=names[s, u][0], kind="window", side=side[s], u=[u, w_], v=[z0, z1], opens=names[s, u][1]) for s, u, w_, z0, z1 in c["glass"]]; s = c["skylight"]; h = b["power bay"]["open"]
+    op += [dict(name="skylight", kind="skylight", side="roof", u=s[:2], v=s[2:], opens="fixed"), dict(name="front door", kind="door", side="far", u=c["door"], v=[0, 2000], opens="out"), dict(name="bay hatch", kind="hatch", side="far", u=h[:2], v=h[2:], opens="out")]
+    op += [dict(name=k, kind="hole", side=q[0], u=q[1:3], v=q[3:]) for k, q in c["holes"].items()]
+    return dict(name="gooseneck-7400", status="trial", sizes_are="finished hole", coupler_x=P.E["pin"], ends=dict(front=-2600, rear=b["outdoor unit, rear"]["box"][1] + 12),
+                body=dict(length=P.L, width=W, height=H, floor_above_road=FL, deck=dict(front=P.K.F0, floor=D["floor"])), wheels=dict(x=wheels, inward=252, top=172), axle=dict(x=axle), openings=op, blocks=blocks, undrawn=un, list_kg={k: round(v, 1) for k, v in tot.items()}), sum(r[2] for r in P.K.masses(c))
+
+
+def clashes(plan):
+    """Blocks that share space, except where one is inside the other on purpose."""
+    q = [(b["name"], x, set(b.get("inside", []))) for b in plan["blocks"] for x in b["boxes"]]
+    return sorted({(m, n) for i, (m, a, s) in enumerate(q) for n, b, t in q[:i] if m != n and n not in s and m not in t and all(a[j] < b[j + 1] and b[j] < a[j + 1] for j in (0, 2, 4))})
+
+
+if __name__ == "__main__":
+    plan, total = make(); print("clashes", clashes(plan)); print("kg", round(sum(plan["list_kg"].values()), 1), "own list", round(total, 1)); assert abs(sum(plan["list_kg"].values()) - total) < 9, "weight lost between the lists"
+    f = lambda v: yaml.safe_dump(v, default_flow_style=True, sort_keys=False, width=10000).strip(); t = ["# SPDX-License-Identifier: CERN-OHL-S-2.0", "# The shorter gooseneck, 7.4 m body. Written by interior/short/cad_plan.py from interior/short/plan.py: change it there, not here."]
+    for k, v in plan.items(): t += [f"{k}:", *("  - " + f(x) for x in v)] if isinstance(v, list) else [f"{k}: " + f(v).removesuffix("\n...")]
+    OUT.parent.mkdir(parents=True, exist_ok=True); OUT.write_text("\n".join(t) + "\n", encoding="utf-8", newline="\n"); print("written")
