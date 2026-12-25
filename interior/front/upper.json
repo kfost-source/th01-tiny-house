@@ -9,66 +9,66 @@
   "polycarbonate": 1.36
  },
  "rows": {
-  "three panels": 7.46,
+  "three panels": 3.36,
   "rail": 0.82,
   "two channels": 1.0,
   "strip in the skylight's well": 0.5,
   "two sheets at the rear end": 3.43,
   "small parts": 2.22,
   "sheet at the entrance end": 1.36,
-  "not listed": 1.68
+  "not listed": 1.27
  },
- "total_kg": 18.5,
+ "total_kg": 14.0,
  "film_g": {
   "leaves": 213,
   "strip": 23,
-  "panels": 107,
-  "all": 343
+  "panels": 45,
+  "all": 281
  },
- "film_mj": 7.9,
+ "film_mj": 6.5,
  "etfe_was_g": 532,
  "fluoride_limit_g": 1.9,
- "swing_needs_mm": 13.6,
- "gasket_mj": 7.6,
- "moves_mm": 186.9,
- "jump_n": 110,
- "rail_reserve": 6.2,
+ "swing_needs_mm": 20.3,
+ "gasket_mj": 0.0,
+ "moves_mm": 167.2,
+ "jump_n": 49,
+ "rail_reserve": 7.0,
  "rail_sag_mm": 1.9,
  "frame": {
   "all bolts": {
    "reserve": {
-    "post": 2.42,
-    "beam": 2.45,
-    "tube wall at a bolt": 3.3,
-    "foot angle": 1.77
+    "post": 2.85,
+    "beam": 3.22,
+    "tube wall at a bolt": 4.03,
+    "foot angle": 1.83
    },
-   "bolt_kn": 2.6,
-   "ceiling_kn": 0.53,
-   "gap_mm": 11.7,
-   "hz": 6.7
+   "bolt_kn": 2.52,
+   "ceiling_kn": 0.46,
+   "gap_mm": 9.1,
+   "hz": 7.2
   },
   "one bolt gone": {
    "reserve": {
-    "post": 2.36,
-    "beam": 2.45,
-    "tube wall at a bolt": 3.15,
-    "foot angle": 1.59
+    "post": 2.78,
+    "beam": 3.08,
+    "tube wall at a bolt": 3.84,
+    "foot angle": 1.71
    },
-   "bolt_kn": 2.9,
-   "ceiling_kn": 0.54,
-   "gap_mm": 12.2,
-   "hz": 6.7
+   "bolt_kn": 2.71,
+   "ceiling_kn": 0.47,
+   "gap_mm": 9.6,
+   "hz": 7.2
   },
   "one head loose": {
    "reserve": {
-    "post": 1.93,
-    "beam": 1.91,
-    "tube wall at a bolt": 1.59,
-    "foot angle": 1.7
+    "post": 2.19,
+    "beam": 2.23,
+    "tube wall at a bolt": 1.85,
+    "foot angle": 1.78
    },
-   "bolt_kn": 2.72,
-   "ceiling_kn": 0.57,
-   "gap_mm": 11.7,
+   "bolt_kn": 2.6,
+   "ceiling_kn": 0.51,
+   "gap_mm": 9.1,
    "hz": 1.0
   }
  }

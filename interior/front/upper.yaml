@@ -13,7 +13,7 @@ small:                       # [number, kg each], A
   cross rail at the rear with wall clips: [1, .6]
   brackets of the rail: [2, .08]
 entry: {y: [0, 806], z: [1990, 2440]}      # one sheet over the entrance cupboard, as the rear ones
-chosen: glass
+chosen: film      # coordinator, 2026-12-25; glass stays closed longer in a fire, but weighs 4.5 kg more and can fall
 glass: {kg_m2: 7.5, edge: 8, wide: 12.7, deep: 12.7, kg_m: .15, gasket_kg_m: .06, gasket_mj_kg: 20}      # 3 mm toughened in an open aluminium channel 1/2 x 1/2 x 1/16 in (11.1 deep, 9.5 wide inside), 8 mm deep in a silicone gasket on setting blocks, C and A
 safety_film: {kg_m2: .14, mj_kg: 23}      # 0.1 mm clear polyester on the room side, under the gasket, so that crumbs stay in the frame, A
 sheet: {kg_m2: 2.4, mj_kg: 31}      # 2 mm polycarbonate

@@ -1,6 +1,6 @@
 # The garden's front: what holds the panes
 
-**2026-12-25. Shorter gooseneck, first floor plan. Proposal, part of DEC-043.** Ninth version: no film with fluorine any more, glass above. Earlier: closed up to the ceiling; an open air slot in the leaves, asked for by the climate and garden threads; before that thicker posts, new feet and all road loads at once. Several separate reviews; findings at the end. Hand sums only. Nothing was drawn in CAD, built or tested.
+**2026-12-25. Shorter gooseneck, first floor plan. Proposal, part of DEC-043.** Tenth version: the clear film without fluorine everywhere, no glass. Earlier: closed up to the ceiling; an open air slot in the leaves, asked for by the climate and garden threads; before that thicker posts, new feet and all road loads at once. Several separate reviews; findings at the end. Hand sums only. Nothing was drawn in CAD, built or tested.
 
 ## Result
 
@@ -8,9 +8,9 @@
 - **Leaves of stretched clear polyester film, 0.05 mm, flame retardant and without fluorine, in thin aluminium frames.** It replaces ETFE (2026-12-25), which gives off hydrogen fluoride when it burns. It weighs least and is little fuel: 7 MJ against 302 for clear plastic sheet. This matters because the front stands beside the way to the front door.
 - **About 45 kg against 30 in the weight list** (CALCULATED from partly ASSUMED parts). The thicker posts add 3 kg to the third version, the slot 0.8. The second said 32: it had left out the film's clamps, a frame at the high shelves, stronger joints and locks. Blind, light strip and spill trough (both last are gone now) hang on it and have their own lines (of the blind's 9.3 kg, 6.5 hang here; the rest is at the other shelves).
 - **Possible savings, not booked, about 4.5 kg:** the garden rack's own end frames carry the two leaves of the high shelves (3.0), and cloth instead of aluminium before the tanks (1.5, ASSUMED).
-- **On paper the frame holds all road loads at the same moment** with at least 1.77 times to yield where 1.5 is needed, 1.59 with one floor bolt gone and the same with one post's head loose, the new panels included and the spill trough gone. The lowest part is the angle at a post's foot.
-- **Each floor bolt must hold 2.6 kN, 2.9 when its neighbour is gone,** factor included. The house's floor inserts are planned with an ASSUMED 3.0 kN that nobody has tested. No bolt goes through the floor (DEC-027).
-- **New: closed up to the ceiling** with three lift-out panels of toughened glass, a clear strip in the skylight's shaft and white sheets at both ends, 18.5 kg.
+- **On paper the frame holds all road loads at the same moment** with at least 1.83 times to yield where 1.5 is needed, 1.71 with one floor bolt gone and 1.78 with one post's head loose, the new panels included and the spill trough gone. The lowest part is the angle at a post's foot.
+- **Each floor bolt must hold 2.5 kN, 2.7 when its neighbour is gone,** factor included. The house's floor inserts are planned with an ASSUMED 3.0 kN that nobody has tested. No bolt goes through the floor (DEC-027).
+- **New: closed up to the ceiling** with three lift-out panels of the same film, a clear strip in the skylight's shaft and white sheets at both ends, 14.0 kg.
 - **MUST: the closed garden has its own smoke alarm.** The garden is not lit or run without it. Details under "Closed up to the ceiling".
 - **Not ready to build:** the floor plan has to make room (five points below), and nobody has seen this film beside plants.
 
@@ -36,8 +36,8 @@ Heat per kilogram, most prices and small parts are ASSUMED. Beams, posts and sma
 | With the new panels above | Needed | Film leaves | Glass leaves |
 | --- | --- | --- | --- |
 | Opens by hand | yes | 2.6 kg | 7.9 kg: slides, but lifting it out over the trays is work for two |
-| Foot angle, times to yield; one floor bolt gone | 1.5 | 1.77; 1.59 | **1.31; 1.18** |
-| Pull on a floor bolt; one gone | 3.0 kN at most (ASSUMED insert) | 2.6; 2.9 | **3.5; 3.9** |
+| Foot angle, times to yield; one floor bolt gone | 1.5 | 1.83; 1.71 | **1.35; 1.25** |
+| Pull on a floor bolt; one gone | 3.0 kN at most (ASSUMED insert) | 2.5; 2.7 | **3.4; 3.7** |
 | Locking pin, if the other is open | 650 N | about 600 | **about 1,800** |
 
 Thicker feet and pins could be made. The floor's inserts are the real limit. Thinner glass, 1.6 mm and [chemically strengthened](https://www.agc-yourglass.com/sites/default/files/agc_docs/Factsheet_ThinGlass_1219_EN.pdf), would save weight, but by a hand sum a push of 200 N bends it by some 40 mm, and the leaves pass 4 mm apart.
@@ -92,31 +92,23 @@ Thicker feet and pins could be made. The floor's inserts are the real limit. Thi
 
 ## Closed up to the ceiling
 
-**Three lift-out panels of toughened glass above the three leaves, a clear strip in the skylight's shaft, two white metal sheets at the rear end and one over the entrance cupboard: 18.5 kg** (CALCULATED from partly ASSUMED parts, one tenth spare, `upper.py`). The old narrow pieces at both ends go (2.2 and 1.0), and so do the two sheets of the old opening (2.2, other line), so the house gains **about 14 kg. Floor plan 5 (f9ed123d) books 3.**
+**Three lift-out panels of the same polyester film above the three leaves, a clear strip in the skylight's shaft, two white metal sheets at the rear end and one over the entrance cupboard: 14.0 kg** (CALCULATED from partly ASSUMED parts, one tenth spare, `upper.py`). The old narrow pieces at both ends go (2.2 and 1.0), and so do the two sheets of the old opening (2.2, other line), so the house gains **about 9 kg. Floor plan 5 (f9ed123d) books 3.**
 
-**Glass was the coordinator's decision, 2026-12-25,** taken when the only film was ETFE with its hydrogen fluoride. With the film without fluorine the sums look different:
+**Film or glass above, decided by the coordinator, 2026-12-25: film.** Glass was chosen first, because the only film then gave off hydrogen fluoride. That reason is gone; less weight up high and nothing that can fall count for more.
 
-| Three panels | **Toughened glass 3 mm** | Polyester film, as in the leaves | Polycarbonate 2 mm |
+| Three panels | **Polyester film, as in the leaves** | Toughened glass 3 mm | Polycarbonate 2 mm |
 | --- | --- | --- | --- |
-| One panel | **2.5 kg with its safety film** | 1.1 kg | 1.4 kg |
-| Everything above | **18.5 kg** | 14.0 kg | about 15 kg |
-| Can burn | 10 MJ: safety film 2.5, soft gasket 7.6 (silicone, 20 MJ/kg ASSUMED) | about 1 MJ and a thin cord | 72 MJ |
-| In a fire | stays closed longer; how long is not shown, the leaves below open first | melts away early | melts and burns |
-| Can fall and hurt | yes, so four measures | hardly | no |
-| Verdict | **drawn and booked** | **this thread would take it now: 4.5 kg less and nothing to fall** | no |
+| One panel | **1.1 kg** | 2.5 kg with its safety film | 1.4 kg |
+| Everything above | **14.0 kg** | 18.5 kg | about 15 kg |
+| Can burn | **about 1 MJ and a thin cord** | 10 MJ: safety film 2.5, soft gasket 7.6 (silicone, 20 MJ/kg ASSUMED) | 72 MJ |
+| **In a fire** | **melts away early** | **stays closed longer;** how long is not shown, the leaves below open first | melts and burns |
+| Can fall and hurt | hardly | yes; needs tests with a broken pane, shaking and a drop | no |
+| Frame, one floor bolt gone | **1.71 times to yield** | 1.59 | |
+| Verdict | **choice** | the way back, if fire asks for it: one word in `upper.yaml` | no |
 
-Changing over is one word in `upper.yaml`; the frame then has 1.71 times to yield instead of 1.59 with a floor bolt gone.
-
-**What is meant to stop glass from falling. Not shown before it is tested:**
-
-1. **Its own frame:** an open aluminium channel, 1/2 x 1/2 x 1/16 inch, around all four sides, the pane 8 mm deep in a silicone gasket on setting blocks. It touches metal nowhere. (The leaves' closed tube has no seat for glass.) The corner joints are not drawn yet.
-2. **If it breaks:** toughened glass falls into crumbs. A clear polyester film of 0.1 mm is glued on the room side and **reaches under the gasket on all four sides,** so that the crumbs hang in it like a mat instead of raining on heads and food.
-3. **On the road:** two spring pins hold it down, 110 N for both, factor included, where one may carry 650. Above, the frame reaches 15 mm into the channel.
-4. **If the frame comes loose:** two steel cords from each panel to the rail, always hooked, also on the road. They catch it in the hand too, and if a post's head loses its bolts and the front moves 187 mm.
-
-**Tests before the first one is hung:** break one panel on purpose in its frame, shake one on its rail, and drop one into its cords. If one fails, the panels ride lying flat in a padded box, or become film.
-
-- **Clear film without fluorine in all: 343 g of polyester, 7.9 MJ** (ASSUMED 23 MJ/kg): 213 g in the leaves, 107 g on the glass, **23 g in the skylight's strip.** The gaskets come on top. No fluorine and no chlorine, if the safety film is bought that way.
+- **What the film gives away:** once it melts, smoke and heat of a garden fire come into the room, and a room fire reaches the plants. Count neither leaves nor panels as a fire barrier.
+- **Held on the road:** two spring pins on each panel, 49 N for both, factor included, where one may carry 650. Above, the frame reaches 15 mm into the channel. Two thin steel cords to the rail stay hooked on the road and catch it in the hand too.
+- **Clear film without fluorine in all: 281 g of polyester, 6.5 MJ** (ASSUMED 23 MJ/kg): 213 g in the leaves, 45 g in the panels, **23 g in the skylight's strip.**
 - **Both ends:** 1 mm aluminium with folded edges, warm white. No fuel, and no fire barrier.
 
 ### MUST: a smoke alarm of its own
@@ -132,18 +124,18 @@ Changing over is one word in `upper.yaml`; the frame then has 1.71 times to yiel
 
 | Part | Detail |
 | --- | --- |
-| Three panels | 661 x 399 mm, channel frame, **their uprights in line with the leaves below, but 13 mm wide.** So it reads as one tall window with a line at 1,955 mm |
-| Rail | square tube 1 x 1/16 in between the posts, z 2,372 to 2,397, under the sleeves at their heads. It moves with the front, not with the ceiling. 6.2 times to yield on the road, sags 2 mm |
+| Three panels | 661 x 399 mm, frame tube as the leaves, **their uprights in line with the leaves below.** So it reads as one tall window with a line at 1,955 mm |
+| Rail | square tube 1 x 1/16 in between the posts, z 2,372 to 2,397, under the sleeves at their heads. It moves with the front, not with the ceiling. 7.0 times to yield on the road, sags 2 mm |
 | Upper channel | hangs under the rail, 31 deep and 23 wide inside. It holds the panel by 15 mm, 16 stay free above |
 | Lower channel | 10 mm deep, on the upper beam; holes let drops run back into the garden. Soft strips in both stop the rattle |
-| **Taking one out** | blind up, pull two pins, lift 12 mm, swing the foot toward you (needs 14 of the 23 mm, soft strips not counted), lower. Grip at 1.97 m, so most people need the 200 mm step. Two steel cords hold the panel until they are unhooked. **Only a mock-up shows whether it goes easily** |
+| **Taking one out** | blind up, pull two pins, lift 12 mm, swing the foot toward you (needs 20 of the 23 mm, so soft strips of 1 mm at most), lower. Grip at 1.97 m, so most people need the 200 mm step. Two steel cords hold the panel until they are unhooked. **Only a mock-up shows whether it goes easily** |
 | **On the road** | panels stay in, held as above. Six pins more on the departure list, and a look at twelve turn catches |
 | **Skylight's shaft** | **the panel itself does not reach up into it, a fixed strip does:** **the same polyester film as in the leaves, 0.05 mm, 23 g, 0.5 MJ,** from the rail to the skylight's glass, z 2,397 to 2,562, x 1,714 to 3,538, clamped to a light bar at the skylight's frame, with a loose fold of 15 mm. Reason: the front moves on the road and the roof does not go with it; a rigid piece would need a gap there. It never has to come out for the vines. The bar needs the skylight thread's yes. Beside the shaft a brush closes the last 43 mm |
 | Rear end | two sheets one above the other, x 3,605 to 3,620, y 0 to 804, z 1,250 to 1,955 and 1,955 to 2,440, joint in line with the front's. Foot in a channel, four captive turn catches each, no lifting needed. Hoses and cables pass below z 1,250. The frame before the high shelves (x 3,613 on) has to start behind them, at x 3,656 |
 | Entrance end | one sheet over the cupboard, x 1,562 to 1,574, y 0 to 804, z 1,990 to 2,440, the same way |
 | Blind | tube on brackets at the posts' heads, z 2,375 to 2,435; covers panels and leaves. About 0.5 kg more cloth |
 
-**The front's frame still holds all road loads at once** with panels, rail and the higher blind on it: 1.77 times to yield, 1.59 with one floor bolt gone, 1.59 with one post's head loose (1.5 needed). **Only because the spill trough is gone:** with its 4.3 kg on the beam it is 1.36, and a floor bolt pulls 3.1 kN. **There is nothing left for more weight.** The floor bolts pull 2.6 kN, 2.9 when the neighbour is gone, of 3.0 ASSUMED for the inserts. With a loose head the front moves up to 187 mm, and the panels can leave their channel and hang in their cords: those bolts stay on the check list. The tables below are for the front without the panels.
+**The front's frame still holds all road loads at once** with panels, rail and the higher blind on it: 1.83 times to yield, 1.71 with one floor bolt gone, 1.78 with one post's head loose (1.5 needed). The spill trough is not counted, because it is gone; with its 4.3 kg back the lowest would be 1.55. The floor bolts pull 2.5 kN, 2.7 when the neighbour is gone, of 3.0 ASSUMED for the inserts. With a loose head the front moves up to 167 mm, and the panels can leave their channel and hang in their cords: those bolts stay on the check list. The tables below are for the front without the panels.
 
 ### What it costs in light
 
@@ -159,8 +151,8 @@ So the strip has to be clear, and a clear rear end gains nothing. **This eats mo
 
 ### For others to decide
 
-1. **Fire: is the polyester film good enough in leaves and strip?** Glass there does not work with this front. The same film above too, or glass? Kind and place of the garden's smoke alarm.
-2. **Shell: the floor inserts** now need 2.9 of the 3.0 kN that nobody has tested.
+1. **Fire: is the polyester film good enough in leaves, panels and strip?** Glass in the leaves does not work with this front; above it does. Kind and place of the garden's smoke alarm.
+2. **Shell: the floor inserts** need 2.7 of the 3.0 kN that nobody has tested.
 3. **Climate: slot and floor gap are now the only openings.** No climate unit hangs in the garden in floor plan 5; if one comes back, it has neither its free space (120 mm at each side) nor an upper way out for a leak.
 4. **Garden: the high shelves behind the rear end** no longer share the garden's air.
 5. **Evening light:** the blind covers the panels, not the strip in the skylight's well, about 0.33 m². The limit of 10 was not shown before and is less likely now. Measure; in reserve a flap of blind cloth, 0.2 kg.
@@ -227,5 +219,5 @@ A harder fall bends the leaf, and it can leave its track; behind it are the tray
 - Tracks and latches as real products; a shop's price.
 - **Changed 2026-12-25 after climate's and the garden's answers:** floor gap, trough's end, no shelf, high leaves. A fourth reviewer read these changes; the leaves' width and three figures were corrected after that and not read again.
 - **Checked** by three separate reviewers. The first changed the posts, beams, pane, trough's place and air openings; the second the locks, film thickness, leaf frames, joints and weight; the third looked only at all road loads at once, found the frame's sums right and its feet, single pin and leaf gap wrong. The new feet were tested, not reviewed again. A fourth reviewer looked at the slot alone: area and leaf hold, but the gas and light sums were put too mildly; corrected.
-- **The top** (`upper.py`) was read by a fifth reviewer: panel and rail stood in the same place, the channel was too shallow, the rear sheets cut into the shelf frame, the loose head was not counted, metal at the rear was praised too much. Corrected. **Ninth version, one more reader:** glass had no seat in its frame, the trough was still counted in one place and gone in another, the gasket's fuel was missing, "no glass falls" was more than shown. Corrected, not read again.
+- **The top** (`upper.py`) was read by a fifth reviewer: panel and rail stood in the same place, the channel was too shallow, the rear sheets cut into the shelf frame, the loose head was not counted, metal at the rear was praised too much. Corrected. **Ninth version, one more reader:** glass had no seat in its frame, the trough was still counted in one place and gone in another, the gasket's fuel was missing, "no glass falls" was more than shown. **Tenth version:** film above, so the points about glass fall away. Not read again.
 - **Files:** `interior/front/` (`front.yaml` inputs, `front.py`, `upper.py`, `combined.py`, `draw.py`, `parts.csv`, `results.txt`), `tests/test_garden_front.py`.
