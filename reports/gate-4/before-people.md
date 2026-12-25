@@ -1,12 +1,12 @@
 # What must be true before anyone sleeps in or tows this house
 
-2026-12-25. **Today nobody may sleep in it and nobody may tow it.** The house exists only on paper, and of the 56 lines below **29 fail on paper, 21 are not shown and 6 hold in part.** None is proven.
+2026-12-25. **Today nobody may sleep in it and nobody may tow it.** The house exists only on paper, and of the 57 lines below **28 fail on paper, 23 are not shown and 6 hold in part.** None is proven.
 
 **How to read it.** *Fails*: our own sums say it misses the limit. *Not shown*: no result, or parts not chosen or drawn. *Partly*: some of the limit holds on paper. Nothing was measured, so "holds" never means more than "on paper". Owner is the kind of work that must close the line; all full limits are in the [safety rules](../../requirements/safety-and-legal.sdoc). The state comes from the rules' own notes, their newest text on branch `gate2/shorter-gooseneck`, and the [virtual tests](which-tests-can-run.md).
 
 ## Before anyone sleeps in it
 
-**Even when every line is met:** nobody sleeps while the diesel heater runs, and **on battery nobody sleeps when the forecast low is under 10 °C (50 °F),** until garden lamps, dehumidifier and water heater are locked off at night by wire. After that the lines are +2 °C with both climate units and +5 °C with the room's alone. On shore power they are -15 °C (5 °F) and -5 °C (23 °F), with both battery halves at 90% at bedtime. With only the garden's unit, or none, the line is 10 °C too. People are woken at 80% battery on shore power in frost, at 40% on battery, and when shore power is lost: they get up at once, dress, go to the warm vehicle and leave. All provisional. Everybody leaves at a forecast gust of 22 m/s (49 mph), or when the bed or rooms reach 30 °C.
+**Even when every line is met:** nobody sleeps, naps included, while a battery is under the floor, until its gas path is proven (SAF-01), and **on battery nobody sleeps when the forecast low is under 10 °C (50 °F),** until garden lamps, dehumidifier and water heater are locked off at night by wire. After that the lines are +2 °C with both climate units and +5 °C with the room's alone. On shore power they are -15 °C (5 °F) and -5 °C (23 °F), with both battery halves at 90% at bedtime. With only the garden's unit, or none, the line is 10 °C too. People are woken at 80% battery on shore power in frost, at 40% on battery, and when shore power is lost: they get up at once, dress, go to the warm vehicle and leave. All provisional. Everybody leaves at a forecast gust of 18 m/s (40 mph), or when the bed or rooms reach 30 °C.
 
 | What must be true | Rule | Today | Owner |
 | --- | --- | --- | --- |
@@ -24,9 +24,9 @@
 | Chemicals and fuel are kept away from the power bay | SAF-39 | **Fails** in the last merged plan: the acid machine is under the power bay. The newest plan parts them | Layout |
 | **Air** | | | |
 | Fresh air at the bed all night, also with one fan lost or a duct blocked | SAF-14 | **Fails:** snow or leaves on a shared air intake give more than 5,000 ppm after 4 to 6 hours. With free ducts it holds on paper | Climate |
-| Diesel heater: no carbon monoxide at the pillow, also in wind and snow | SAF-23 | **Not shown:** lock and sensor not drawn; a "house empty" key, so that it never runs while people sleep, is missing | Climate |
+| No burner in the house, no exhaust from an engine outside, no carbon monoxide at the pillow | SAF-23 | **Not shown:** the diesel heater is out of the design, but the control draft still runs the fans at full on carbon monoxide; sensors not chosen | Controls |
 | A refrigerant leak cannot burn | SAF-25 | **Fails:** up to 60% of the burnable limit on the floor, 25 allowed | Climate |
-| Diesel cans 3 m or more from every way out, over a tray | SAF-42 | **Fails:** the newest place is 1.2 m from the rear way out and above the heater | Layout |
+| No fuel aboard, and none near a way out | SAF-42 | **Not shown:** tank, cans and filler are out of the design; the drawings and lists still have them | Layout |
 | Sewage and its gas stay out of the rooms | SAF-46 | **Not shown:** stop at 90% and rinse container not drawn | Plumbing |
 | No mold, no spores from the mushrooms | SAF-20 | **Not shown** | Climate, garden |
 | **Heat, cold and storm** | | | |
@@ -67,6 +67,7 @@
 | Loaded house weighs 12,500 lb (5,670 kg) or less, on a scale | SYS-001 | **Fails its reserve:** about 5,460 kg planned, 3.7% under the limit, 10% asked now. The limit itself holds in 85 to 89% of our estimates | Weight |
 | Frame, neck joint, axles, coupler and tyres carry the load | SAF-06 | **Fails:** the neck joint is too weak and is being redesigned | Trailer |
 | The hitch carries its right share, measured before each trip | SAF-38 | **Not shown:** figures in revision, no scale chosen | Sway, weight |
+| Dirty tanks are proven empty, every part of them | SAF-48 | **Not shown:** no strips drawn, and the controls know one level for each tank | Plumbing, controls |
 | No swing at 55 mph (88 km/h) | SAF-03 | **Partly:** holds in the model with the right hitch load | Sway |
 | Stops in time and stays in its lane, also on a wet road | SAF-04 | **Fails** on a wet road at 55 mph, and on a dry one with one inner wheel's brake dead. For now 35 mph on wet roads, 30 in wet bends, which only the driver can keep | Sway, trailer |
 | Does not roll over in a swerve or a side gust | SAF-30 | **Fails:** the rule's gust of 20 m/s (45 mph) at full speed can lift a wheel. For now slower from a forecast gust of 8 m/s (18 mph), no setting off above 10 m/s (22 mph), no towing above 12 m/s (27 mph); provisional, the sway study's last check is still running | Sway |
