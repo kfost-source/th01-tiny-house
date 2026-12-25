@@ -23,9 +23,10 @@ def sizes():
     span = p["x"][1] - p["x"][0] - 2 * a
     high = p["high"]
     leaf = ((span + (l["n"] - 1) * l["overlap"]) / l["n"], p["beams_z"][1] - p["beams_z"][0] - a - l["play"])
-    small = ((high["x"][1] - high["x"][0] + l["overlap"]) / 2, high["z"][1] - high["z"][0] - 40)
+    small = ((high["x"][1] - high["x"][0] - 2 * a + l["overlap"]) / 2, high["z"][1] - high["z"][0] - 2 * a - l["play"])
     tall = p["ceiling"] - p["beams_z"][0]
-    return dict(span=span, leaf=leaf, small=small, rear=(p["ends"]["rear"][1] - p["ends"]["rear"][0], tall), entry=(p["ends"]["entry"][1] - p["ends"]["entry"][0], tall), one_open=leaf[0] - 2 * l["overlap"], two_open=span - leaf[0], air_low_cm2=(C["free_floor"][1] - C["free_floor"][0] - C["free_floor"][2]) * C["skirt"]["z"][0] / 100,
+    slot = (C["slot"][1] - C["slot"][0]) * (span - 2 * l["n"] * C["film_frame"]["wide"]) / 100      # cm2 with all leaves shut; stiles taken off
+    return dict(slot_cm2=slot, span=span, leaf=leaf, small=small, rear=(p["ends"]["rear"][1] - p["ends"]["rear"][0], tall), entry=(p["ends"]["entry"][1] - p["ends"]["entry"][0], tall), one_open=leaf[0] - 2 * l["overlap"], two_open=span - leaf[0], air_low_cm2=(C["free_floor"][1] - C["free_floor"][0] - C["free_floor"][2]) * C["skirt"]["z"][0] / 100,
                 skirt=(span, C["skirt"]["z"][1] - C["skirt"]["z"][0]))
 
 
@@ -35,12 +36,13 @@ def film_pull(temperature, t):
     return max(0.0, f["when_fitted"] + (f["fitted_at"] - temperature) * f["expansion_gap"] * f["modulus"] * t / (1 - f["poisson"]))
 
 
-def leaf_mass(pane, w, h):
+def leaf_mass(pane, w, h, slot=False):
     """kg and usd of one leaf with its edge parts."""
     q, area = C["panes"][pane], w * h / 1e6
     kg, usd = area * q["kg"], area * q["usd"] * 1.25      # a quarter of offcut
     if q.get("film"):
         f = C["film_frame"]; run = (2 * (w + h) + w) / 1000; kg += run * (f["kg_m"] + f["clamp_kg_m"]) + .1; usd += run * (f["usd_m"] + f["clamp_usd_m"])      # .1 for riveted corners
+        if slot: kg += w / 1000 * f["kg_m"]; usd += w / 1000 * f["usd_m"]      # the bar above the slot; film and clamp only move up to it
     else:
         run = q["stiles"] * (w + h) / 1000; kg += run * C["stile"]["kg_m"]; usd += run * C["stile"]["usd_m"]      # a frame on all four sides, none for thick glass
     return kg, usd
@@ -52,7 +54,7 @@ def parts(pane):
     add = lambda name, n, kg, usd: rows.append((name, n, round(kg, 3), round(usd, 1)))
     add("post, floor to ceiling", 2, p["ceiling"] / 1000 * t["kg_m"], p["ceiling"] / 1000 * t["usd_m"])
     add("beam, lower and upper", 2, s["span"] / 1000 * C["beam"]["kg_m"], s["span"] / 1000 * C["beam"]["usd_m"])
-    add("sliding leaf before the trays", C["leaves"]["n"], *leaf_mass(pane, *s["leaf"]))
+    add("sliding leaf before the trays", C["leaves"]["n"], *leaf_mass(pane, *s["leaf"], slot=True))
     add("sliding leaf before the high shelves", 2, *leaf_mass(pane, *s["small"]))
     add("fixed pane at the rear end", 1, *leaf_mass(pane, *s["rear"]))
     for name, (w, h) in {"sheet at the entry end": s["entry"], "covers before the tanks": s["skirt"]}.items():

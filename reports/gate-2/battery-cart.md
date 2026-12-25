@@ -8,7 +8,11 @@
 
 **And no distance is shown to be enough.** 5 m is the least we plan with. By the fire thread's rough sums gas falls to a quarter of its burning limit at about 5.8 m in light wind and about 16 m on a calm night. **Poison reaches further:** carbon monoxide about 1,000 ppm at 4 m and still 170 at 10 m; hydrogen fluoride may be worse and is not known. **So 10 m where there is room, and the longer cable as the normal one.**
 
-**The next weakest:** the carts do not yet fit well under the frame, and they put 23.6% on the hitch against 21% allowed.
+**Shock: only with a new earthing design.** Electrical's first judgement (not calculated, not reviewed) is **no** to a cart on a plain cable from the house, see "Shock" below.
+
+**The next weakest:** the carts clash with the diesel heater in layout's newest plan, do not yet fit well under the frame, and they put 23.6% on the hitch against 21% allowed.
+
+**Two of our own demands pull against each other.** For shock, electrical would rather have the batteries on the trailer's own frame. For fire, no place on the house studied so far lets everybody out. No design we have meets both.
 
 ## The cart in short
 
@@ -26,7 +30,20 @@ The earlier pages say 370 kg "or more". This is the more: drive wheels, plugs in
 
 ## 1. Where they ride
 
-**Both ahead of the wheels, across the middle line, at about x 1,110 to 1,610 and 1,620 to 2,120.** The plan is free there once the old battery box is gone; cross-members are not checked. **The backup heater can then stay behind the wheels,** where the plan has it, 1.7 m away (climate asks 1.0 m from exhaust and hot pipe; to be checked for the pipes).
+**Both ahead of the wheels, across the middle line, at about x 1,110 to 1,610 and 1,620 to 2,120.** The plan is free there once the old battery box is gone; cross-members are not checked. **But climate reports that the diesel heater now stands there:** x 1,950 to 2,600 in layout's newest plan, exhaust to the sun side at x 2,100. The second cart as drawn hits it.
+
+**The heater has no place beside the carts.** The fire thread wants it back behind the wheels (ICD-12 section 7, branch `gate3/battery-carts`). Layout finds that it hits the grey water tank there and that its exhaust would end near the rear glass door (`gate2/interior-short`, af72790). Beside the carts with 0.17 m is **refused.** The strip outside the rail is the carts' way out.
+
+**So the carts keep these places only if the house has no diesel heater.** On the plan both then fit, and the low power box can stay (it ends at x 1,100, the first cart begins at 1,110). It saves about 26 kg. Nobody may sleep while it runs or on battery heat in frost anyway. **But then nothing heats when both heat pumps fail or it is too cold for them,** DEC-017 and SAF-22 ask for the heater, and SYS-006 for heat for 24 hours. Climate must judge. If the heater must stay, **the carts have no place.**
+
+**Older proposal:** both carts move forward to about x 760 to 1,260 and 1,280 to 1,780. That leaves only about 0.17 m to the heater, not the 1.0 m climate asks (ASSUMED value). So instead of distance:
+
+- **A hard-wired lock:** the heater cannot run while a cart is in its bay, and never while driving.
+- **Before a cart comes in,** the heater has been off for a set time, and its case and exhaust are measured cold enough. Values open.
+- **A shield** of steel and mineral wool between them, open to the ground so it holds no gas. Fuel tank and line stay out of the carts' bay.
+- **Price:** the low power box (x 100 to 1,100) blocks the first cart's way out and must move or shrink; about 0.3 m further forward adds roughly 0.4 points on the hitch. And with a cart stuck in its bay in frost there is no heater, so nobody stays, which is the rule anyway.
+
+If the heater finds no room behind the wheels, carts and heater do not fit together.
 
 | Place | Room | Sideways | Hitch | |
 | --- | --- | --- | --- | --- |
@@ -36,7 +53,7 @@ The earlier pages say 370 kg "or more". This is the more: drive wheels, plugs in
 | In the truck | About 380 kg of payload left, plus the hitch load that already uses it | none | less | no: too heavy, and the truck cannot leave alone |
 
 - **Getting out:** a lift lowers the cart, then it rolls out sideways to the sun side under the frame rail. **Only 59 mm are left there on flat ground, 14 with a 45 mm jacket on, none where the ground bends by 1 in 20.** Sheet and jacket come off first. A rut, a soft tire or a house not standing level can jam it or crush a hand. **In the bay itself only 5 to 10 mm are left over the cart, unless its wheels hang below 300 mm above the road.** So the cart must get flatter or the frame higher. The rail's height comes from an older frame file.
-- **Hitch:** 23.6% with the axles 5.67 m behind the pin, about 22.0% at the 5.55 m of the interior plan. For 21% they go to about 5.48 m. The trailer thread plans plates for 5.3 to 5.7 m, but has not run the frame's strength for that. The wheel cover then begins only about 20 mm behind the second cart's way out. (The 22.0% on the earlier page was for one cart behind the wheels and 370 kg.)
+- **Hitch:** 23.6% with the axles 5.67 m behind the pin, about 22.0% at the 5.55 m of the interior plan. For 21% they go to about 5.48 m. **That is not enough when belongings lie at the front wall.** The sway thread ran 361 kg at 5.48 m: 1,115 kg on the hitch, but 1,251 to 1,289 with belongings in front, limit 1,250 (SIMULATED, not reviewed). With our 410 kg, hand sums on its figures: 1,264 to 1,302 at 5.48 m, 1,225 to 1,263 at 5.43, **1,185 to 1,224 at 5.38.** New hitch rule (provisional): at most 1,225 kg on the scale and at least 18.8%, no longer 21%. **The sway thread now finds 5.44 m** (5.41 to 5.47 allowed) for 410 kg at x 1,615, with a packing rule: at most half the belongings at the front wall and at most half at the rear wall. (CALCULATED from the parts list, not reviewed; the earthing parts are not in it.) This replaces our sums above. There the wheel cover then takes some of the second cart's way out. Moved forward as in the older proposal it needs 5.38 m with nothing to spare. What this does to driving and tipping is being run again. The trailer thread plans plates for 5.3 to 5.7 m, but has not run the frame's strength for that. At 5.48 m the wheel cover begins only about 20 mm behind the second cart's way out; at 5.38 it reaches about 80 mm into it. (The 22.0% on the earlier page was for one cart behind the wheels and 370 kg.)
 - **Two locks for each cart on the road.** If the lift let go, 160 kg would fall into traffic.
 - **Guard:** stones, spray and salt from the truck's wheels hit this place. A plate ahead of it must not close the bay, or gas collects.
 
@@ -64,7 +81,7 @@ A common British guide for one person: about 200 N (men) or 150 N (women) to sta
 3. Roll it out. Brake, chocks, anchor.
 4. Plug in, switch on, put on shade or jacket.
 
-**Leaving is the same backward, and nobody is in the house once the first cart is back under it.**
+**Leaving is the same backward, and nobody is in the house once the first cart is back under it.** On the road cart B stays on a short fixed socket in its bay for garden pumps, refrigerator and controls; cart A is off; no charging and no inverter.
 
 **Must be built in, not only written down, and is not designed yet:** the pilot contacts stop every charger and the inverter of that half, not only the switch on the cart, so the house side of the plug is dead too; a soft start when plugging in; an alarm in the cab if a lock is open, a cart is missing or a cable is still plugged in.
 
@@ -84,7 +101,7 @@ A common British guide for one person: about 200 N (men) or 150 N (women) to sta
 | **Cable** | 13 m for 10 m distance, two wires of 35 mm² (about AWG 2). At 80 A it loses 2.1%, at 125 A 3.3%. 8 m for the least distance: 1.3 and 2.0%. The weight counts 8 m; 13 m add about 4 kg a cart | Loss of an average day is far smaller |
 | **Plug** | Two small pilot contacts break first and open the switch on the cart, then the main pins part without current. Such plugs [exist](https://www.mouser.com/datasheet/2/22/ds_sbs-1668190.pdf) for 110 A at most; it is not rain-proof, so it sits in a box | A larger one for 125 A; electrical chooses |
 | **Short circuit** | Fuse on the cart before the cable; one unit gives up to 7.2 kA | Fuse to be chosen |
-| **Shock** | Under 60 V between the wires. **But the house frame may stand at up to 122 V with one earth fault (HZ-59).** The cart's case and cable screen must not carry that out onto the lawn | **Electrical must solve this first** |
+| **Shock** | Under 60 V between the wires. **But the house frame may stand at up to 122 V with one earth fault (HZ-59).** The maker asks to tie the unit's case to earth, so the case on the lawn could carry it | **A plain cable is refused; see below** |
 | **Tripping** | Bright rubber cover where people walk; lay it away from both doors and all ways out | Handbook |
 | **Sun** | A white sheet 150 mm above the unit, sloping, open on all four sides | Phoenix: cells 46 to 53 °C in shade, stops at 55 |
 | **Frost** | Jacket of 45 mm mineral wool from the first cold nights in October to the end of May in the north; see below | Gas side unknown; jacket not in any test |
@@ -92,6 +109,19 @@ A common British guide for one person: about 200 N (men) or 150 N (women) to sta
 | **Ground** | Slope at most 1 in 20, chocks both ways, four feet; never in a hollow, where water and gas stay | Soft ground |
 | **Wind** | The bare cart does not tip in a 45 m/s gust, but it slides: 718 N against about 630 N of friction. **With the sun sheet on it can lift, slide and nearly tip.** So: anchor always, one that also holds against lifting, and the sheet off before a storm | CALCULATED, not reviewed by the wind thread |
 | **Rain** | Case is IP65. Bottom at least 80 mm above ground; not in standing water | Flood: leave, do not wade to the carts |
+
+### Shock
+
+With the unit's case tied to the house frame, the cart on the lawn stands at the frame's voltage while a person stands on wet grass. A ground rod does not cure it and no fuse trips. **Electrical could accept a cart only with all of this** (first judgement, not calculated or reviewed):
+
+- The case tied to its own cart frame and rod, never to the house. **Whether the maker accepts that is unknown.**
+- Battery minus no longer tied to the house frame, or an isolating converter between cart and house.
+- A closed, insulating cover; plugs that cannot be touched or pulled under load; a Class T fuse at the battery.
+- A watch on the insulation that opens both poles at both ends.
+
+**The one way electrical finds worth drawing:** the whole 48 V side loses its tie to the frame and is watched; the first fault opens both poles at both ends. Its parts: about 22 kg and $1,000 to 1,500 a cart without the battery (guess), so with the rest about $14,000 to 16,000 in all. Three things can end it: the maker's rule about the case, the solar controllers, US rules.
+
+**Our sum, a guess, close to that:** cable about 13 kg a cart (electrical) instead of our 7, so 12 kg more; covers, rods and watch perhaps 5 kg. **About 427 kg in all.** With isolating converters perhaps 25 kg and $3,000 to 6,000 more, and a few percent of all energy. None of it is in the 410 kg, the money or the hitch above.
 
 ### Cold
 
@@ -152,8 +182,11 @@ Prices for 1 to 5 are guesses. For 6 one [trade page](https://sunlithenergy.com/
 - Two loads of 160 kg out and in at every stop, 12 to 15 minutes each way, with a motor.
 - No sleeping where they cannot stand 5 m away. That rules out many small campsites and any night at a rest stop.
 - A distance that is reasoned, not proven.
+- A new earthing design that nobody has drawn yet.
 - A jacket on both from October to May in the north.
+
+If the answer is no: [battery-if-no-carts.md](battery-if-no-carts.md).
 
 ## Checks
 
-`python sim/battery-box/cart.py`; `tests/test_battery_neck.py`. One separate review by a Claude helper, eight findings, worked in: a person was sent to a unit without asking whether it burns, unplugging was missing, the sun sheet in wind, the space under the frame, poison left out. **The corrections and the whole part on cold were not reviewed again.** Questions to climate (pipes), trailer (rail, frame), layout (space, way out) and electrical (shock) are open.
+`python sim/battery-box/cart.py`; `tests/test_battery_neck.py`. One separate review by a Claude helper, eight findings, worked in: a person was sent to a unit without asking whether it burns, unplugging was missing, the sun sheet in wind, the space under the frame, poison left out. **The corrections and the whole part on cold were not reviewed again.** The shock part, the new hitch figures and the heater part came later and were not reviewed. Questions to climate (pipes), trailer (rail, frame) and layout (space, way out) are open.

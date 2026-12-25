@@ -11,12 +11,12 @@ COL = dict(c="#1f6fb4", h="#c0281c", m="#e07b16", w="#a0469b"); SIZE = dict(q="3
 X = {"AC-102": .9, "DV-103": 1.9, "E-101": 3.1, "EH": 3.1, "VB-103": 2.2, "XV-105": 3.1, "TMV-4": 4.3, "VB-M": 5.1, "FL-101": 5.35, "TS-105": 5.7, "TS-106": 6.1, "HC": 7.9, "HV-102": 4.75, "CV-102": 4.75, "DV-107": 7.9, "XV-106": 8.4, "VB-HX": 8.9, "CV-101": 5.6, "CH": 6.6, "XV-104": 7.0, "CT": 10.2, "XV-103": 10.2, "VB-T": 10.2,
      "CS": 14.0, "HS": 14.8, "HV-1": 14.4, "VB-B": 14.0, "VB-HB": 14.8, "SM": 15.6, "QV-3": 16.4, "SH-1": 15.6, "CB": 19.0, "HB": 19.8, "TMV-2": 19.4, "VB-BC": 19.0, "VB-BH": 19.8, "BAS": 21.0,
      "HE": 23.4, "CE": 23.4, "HW": 25.0, "DV-105": 25.0, "CW": 26.4, "DV-102": 26.4, "UV-101": 26.4, "FT-101": 26.4, "VB-102": 26.4, "XV-102": 27.4, "VB-104": 28.4, "F-101": 28.9, "PO": 30.6, "DV-104": 30.6, "AC-101": 29.9, "P-101": 31.8, "SJ": 33.1, "DV-106": 33.1, "XV-101": 34.2, "T-101": 34.9,
-     "CK": 42.6, "HK": 43.4, "TMV-3": 43.0, "KC2": 41.9, "VB-K": 41.9, "QV-2": 41.2, "VB-HK": 43.9, "QV-1": 44.6, "KIT": 45.4}
+     "CR": 40.7, "HR": 41.2, "VB-KT": 40.7, "VB-HT": 41.2, "CX": 42.4, "HX": 45.3, "DV-108": 42.4, "DV-109": 45.3, "CK": 42.4, "HK": 45.3, "TMV-3": 43.0, "KC2": 41.9, "VB-K": 41.9, "QV-2": 41.2, "VB-HK": 43.9, "QV-1": 44.6, "KIT": 46.4}
 
 
 def main():
     f, a = plt.subplots(figsize=(34, 17)); P = lambda n: (X[n], Y(N[n]["z"])); T = lambda x, y, s, **k: a.text(x, y, s, **(dict(fontsize=11, ha="center", va="center", zorder=9) | k))
-    for x0, x1, t in ((-.3, 8.7, "HEATER BAY, under the stairs"), (8.7, 12.4, "TOILET, front wall"), (12.4, 17.6, "SHOWER, front wall"), (17.6, 22.4, "BASIN"), (22.4, 34.5, "WATER BAY beside the drinking tank"), (34.5, 40.3, "DRINKING TANK, then on\nto the kitchen (rear wall)"), (40.3, 47.6, "KITCHEN, far side")):
+    for x0, x1, t in ((-.3, 8.7, "HEATER BAY, under the stairs"), (8.7, 12.4, "TOILET, front wall"), (12.4, 17.6, "SHOWER, front wall"), (17.6, 22.4, "BASIN"), (22.4, 34.5, "WATER BAY beside the drinking tank"), (34.5, 40.3, "DRINKING TANK, then on to\nthe kitchen, OVER the rear door"), (40.3, 47.6, "KITCHEN, far side")):
         a.add_patch(Rectangle((x0, 0), x1 - x0, Y(2.35), fc="#f7f7f4" if int(x0 * 10) % 2 else "#eef2f4", ec="#c9c9c9", lw=1, zorder=0)); T((x0 + x1) / 2, Y(2.24), t, fontsize=12.5, weight="bold", color="#333")
     a.add_patch(Rectangle((-.3, -.5), 47.9, .5, fc="#d8cdb8", ec="none", zorder=0)); T(38.2, -.25, "floor", fontsize=11, color="#6b5b3a")
     for z in (0, .1, .2, .3, .4, .5, .6, .7, .8, 1.2, 1.6, 2.0): a.plot([-.3, 47.6], [Y(z)] * 2, color="#dddddd", lw=.7, zorder=.5); T(-.5, Y(z), f"{z:.1f} m", ha="right", fontsize=10.5, color="#555")
@@ -40,12 +40,12 @@ def main():
         elif u == "AC-102": pts = [(.9, p[1] + .2), (.9, Y(.135)), (2.5, Y(.13))]
         elif u == "VB-HK": pts = [p, (43.9, Y(.60)), (43.0, Y(.60))]
         elif u == "KC2" and v == "TMV-3": pts = [p, (43.0, p[1])]
-        elif u in ("CK",) or u == "HK": pts = [p, r]
+        elif u in ("CK", "HK", "CR", "HR") and r[1] != p[1]: pts = [p, r]
         elif abs(p[0] - r[0]) < .01 or q["m"] > .52 and u not in ("TMV-2", "HV-1"): pts = [p, r]
         elif u in ("TMV-2", "HV-1", "TMV-3") and v in ("CB", "HB", "CS", "HS", "CK", "HK"): pts = [p, (r[0], p[1]), r]
         else: pts = [p, (r[0], p[1]), r] if p[1] > r[1] and u != "VB-M" else [p, r]
         a.plot(*zip(*pts), color=c, lw=lw, zorder=2 + (q["kind"] != "c") * .2, solid_joinstyle="round")
-        if q["m"] >= .25 and not q.get("coil") and u not in ("FL-101", "TS-105", "CV-101", "TMV-4", "XV-101", "F-101", "UV-101", "P-101", "CE", "HE"):
+        if q["m"] >= .25 and N[v]["z"] < 2 and not q.get("coil") and u not in ("FL-101", "TS-105", "CV-101", "TMV-4", "XV-101", "F-101", "UV-101", "P-101", "CE", "HE"):
             fall = (N[u]["z"] - N[v]["z"]) / q["m"]; k = max(zip(pts, pts[1:]), key=lambda s: abs(s[0][0] - s[1][0]) + abs(s[0][1] - s[1][1])); m = ((k[0][0] + k[1][0]) / 2, (k[0][1] + k[1][1]) / 2); flat = abs(k[0][0] - k[1][0]) > 1.2
             s = f"{SIZE[q['bore']]} in, {q['m']:.2g} m" + (f", falls {fall * 100:.1f}%" if fall < .12 else "")
             if flat: T(m[0] + (0 if u not in ("HK", "CK") else 1.6), m[1] + (.24 if q["kind"] == "m" else -.24), s, fontsize=9.5, color=c, bbox=dict(fc="white", ec="none", pad=.4, alpha=.85))

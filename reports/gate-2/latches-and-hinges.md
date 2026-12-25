@@ -49,11 +49,11 @@ Newest window design (branch `gate2/windows-door`): leaf 34 x 70 mm of glass fib
 | Middle one open: edge bows | 2 / 3 mm | 7 / 10 | **49** |
 
 - **Any two of the three hold with more than the factor of 2 that SAF-08 asks.** Twist and glass are left out; the glass helps.
-- **The rear door is too soft in this frame.** For 20 mm at most it needs about 12 kN m². **Answer: a stiffer leaf, not a fourth latch,** because every latch can jam. Strips of straight-fibre glass under the sheet, 20 x 8 mm outside and 27 x 5 inside (sizes from the window owner), give 13.6 kN m² (40 GPa, ASSUMED). The loose corner then opens 17 mm and the edge bows 14, for **1.1 kg an upright.** They do not cross the frame, so they carry no cold through it. The hinge upright gets the same, and three hinges, so that one open hinge is held too. Agreed with the window owner.
+- **The rear door is too soft in this frame.** For 20 mm at most it needs about 12 kN m². **Answer: a stiffer leaf, not a fourth latch,** because every latch can jam. Two pultruded carbon strips, 8 x 7 mm, just under the sheet on each side (sizes from the window owner, whose reviewer found the first, wider glass strips do not fit beside the glass), give 15.7 kN m² (130 GPa, ASSUMED). With the short edges' load counted the loose corner opens 18 mm and the edge bows 11 (window study), for **about 0.7 kg in all.** The hinge upright gets the same, and three hinges, so that one open hinge is held too. Each latch must hold at least 6.7 kN.
 
 **Two points from the window study's reviewer:**
 
-- **One bar frees all latches, so one knock or jam reaches all.** The flap must block the bar while it is down, so that two things have to happen. Each latch gets its own cable, and **its own small pull at the latch,** so that a jammed bar still leaves a way: three pulls.
+- **One bar frees all latches, so one knock or jam reaches all.** The flap must block the bar while it is down, so that two things have to happen. Each latch gets its own cable, and **its own small pull at the latch that stays drawn,** because a two-stage latch may catch again, so that a jammed bar still leaves a way: three pulls.
 - **Release with the window leaning on the latches.** The gas spring's 320 N act along the window and load the latches with only 43 N. By a rough model of a latch (ASSUMED) the bar needs about 50 N in calm air and 60 at 22 m/s, of 89 allowed. On the road it would be 100. **Must be measured, on the second position too.**
 
 ### Wind on each wall, as shares of the road rule's 1.48 kPa

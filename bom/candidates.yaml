@@ -9,7 +9,7 @@ notes:
     - "**The anti-lock decides the axle's maker.** Dexter's axle can be cut to our width, but its control unit is sold to trailer builders only. Lippert's kit is on open sale, but no Lippert axle in our width was found. Their brakes and hubs do not mix."
     - "**Studs:** the rims found take 1/2 or 9/16 in, some of the hubs have 5/8."
   controls:
-    - "**Two kinds of siren, neither does all:** one plays our high-low sound on 12 or 24 V, one has the low tone that wakes best but plays nothing else. Whether both together at the bed are the answer is for controls and a circuit designer."
+    - "**No siren does all:** the one with a gas rating is quieter, one plays our high-low sound on 12 or 24 V, one has the low tone that wakes best but plays nothing else. Whether both together at the bed are the answer is for controls and a circuit designer."
     - "**No carbon dioxide alarm found that runs a night on its own battery, sounds at 2,000 ppm and is loud enough.** Five were read or listed."
   fire:
     - "**No smoke or carbon monoxide alarm found that is both for vehicles and linked.** The one RV model found is sold out."
@@ -19,7 +19,7 @@ notes:
   water:
     - "**No product trips at 46 °C, reacts in a second and is reset by hand,** as the second hot-water trip should."
   electrical:
-    - "**No exit light found with its own battery that charges from 12 or 24 V DC.** Those with a battery want 120 or 230 V, those for 24 V hang on one shared battery. Not found is not proof that none exists; a small battery box beside each 24 V lamp is the other way, not drawn."
+    - "**No exit light found with a gas rating, its own battery, 12 or 24 V supply and enough light together.** Not found is not proof that none exists; a small battery box beside each 24 V lamp is the other way, not drawn."
     - "**Hand-reset cut-outs are rated for AC, our circuits are DC.** That is the gap for almost every simple thermostat found."
 offers:
   - {line: E-20, fits: partly, part: "Bender RCMB131-01, B94042131, one for each panel row", values: "trips at 3.5 to 100 mA DC; 30 ms at five times the setting, 140 at twice; 32 A; -25 to 70 °C", price: not found, link: "https://www.bender.de/fileadmin/content/Products/d/e/RCMB131-01_D00358_D_XXEN.pdf", but: "32 A is too little for a whole half. Set at 30 mA it does not promise 30 ms at 100 mA; at 20 mA it does, the contactor's time comes on top. Not written for solar"}
@@ -177,3 +177,7 @@ offers:
   - {line: S-29, fits: partly, part: 'Hosiden Besson Banshee 90001R5', values: '9 to 30 V DC, 3 to 14 mA, 32 sounds from 420 Hz, high-low 800 and 1,000 Hz 87 dB at 12 V and 96 at 24 V in 1 m, second sound by wire, -40 to 70 °C, IP66', price: £37.20 without tax, stock: 71 in stock, link: 'https://uk.rs-online.com/web/p/electronic-sounders/7553996', but: 'sound table read on the sheet of its sister 90001R0; not low enough to wake heavy sleepers best; the pause of 5 s needs a timer; weight not found; not shown safe in burnable gas'}
   - {line: S-29, fits: partly, part: 'System Sensor HWL-LF, 520 Hz', values: '16 to 33 V DC, 78 to 111 mA, 76 or 80 dBA by the UL test, 142 x 119 x 38 mm, 0 to 49 °C, 520 Hz', price: not found, link: 'https://s3.amazonaws.com/sdepot.com/lit/BRK001/LSERIES-LOW-FREQ_DS.pdf', but: 'the low tone made for bedrooms, but only that tone: no high-low sound; not on 12 V; ten times the current, which the chain batteries were not sized for; indoors only; weight not found'}
   - {line: S-29, fits: partly, part: 'Potter LFH-24W, 520 Hz', values: '16 to 33 V DC, 72 to 157 mA, 78 to 83 dBA at 10 ft, 0 to 49 °C, 156 x 140 x 41 mm', price: not found, link: 'https://www.pottersignal.com/product/datasheet/8830068_LFH.pdf', but: 'as the System Sensor: one tone, 24 V only, high current; weight not found'}
+  - {line: S-21, fits: partly, part: 'Moflash SD40IS, steady green', values: '16.2 to 26.4 V DC through a barrier, 22 mA, 21 cd, for hydrogen by European papers', kg: 0.15, price: not found, link: 'https://docs.rs-online.com/2558/A700000014080344.pdf', but: 'no battery inside, does not light a way to 10 lux, no North American gas paper read. Nearest'}
+  - {line: S-21, fits: partly, part: 'Boss I-Link', values: '12 V, own battery 10 h, 734 lm, Class I Division 1 groups B to D', kg: 1.8, price: not found, link: 'https://bossltr.com/product/12v-led-intrinsically-safe-hazardous-proof-i-link-portable-battery-light/', but: 'how it is charged and whether it comes on by itself is not stated; ten weigh 18 kg'}
+  - {line: S-21, fits: miss, part: 'Exit Light Co. EL-C1D2', values: 'own battery 90 minutes, 176 lm a head, Class I Division 2', kg: 6.8, price: $540, link: 'https://www.exitlightco.com/product/EL-C1D2.html', but: 'charges from 120 or 277 V only; ten weigh 68 kg'}
+  - {line: S-29, fits: partly, part: 'E2S IS-A105N', values: '16 to 28 V DC through a barrier, 25 mA, 105 dB in 1 m, Class I Division 1, -40 °C', kg: 0.75, price: £237, link: 'https://lgmproducts.com/wp-content/uploads/2023/07/1-12-020-is-a105n_datasheet.pdf', but: 'the alarm batteries give about 12.8 V; the price page names another certificate'}

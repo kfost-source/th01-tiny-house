@@ -82,7 +82,7 @@ Middle amounts, from [results.md](results.md):
 | Building work, if it is paid at $60 an hour | $159,900 |
 | **Everybody is paid** | **$598,600** (432,600 to 815,400) |
 
-**Not in it:** most of the 39 real tests, $36,000 to 113,000 in [the test plan](../reports/gate-4/physical-tests.md) (only $3,000 is counted here), the ball in the truck bed, the truck, a stronger neck joint, backup heat.
+**Not in it:** most of the 45 real tests, $43,000 to 126,000 without the two burn tests, in [the test plan](../reports/gate-4/physical-tests.md) (only $3,000 is counted here), the ball in the truck bed, the truck, a stronger neck joint, backup heat.
 
 The first total is the one quoted everywhere: it never contained the owners' own hours. With a hall of their own, two owners come to about $388,300. "Licensed trades" follows this plan, not only the law: some states may let an owner do part of it.
 

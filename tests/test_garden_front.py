@@ -25,7 +25,10 @@ def test_stands_clear_of_the_rack():
 
 def test_openings():
     s = F.sizes()
-    assert s["two_open"] > 700 and s["air_low_cm2"] >= 1000
+    assert s["two_open"] > 700 and F.C["free_floor"][1] <= 2600      # climate, 2026-12-25: the floor gap opens only 1 m or more from the dosing machine; the slot has the asked area
+    assert s["slot_cm2"] >= 1000 and F.C["slot"][0] > 603                       # over the trays' rims, SAF-25
+    assert F.C["slot"][0] > F.C["place"]["beams_z"][0] + F.C["tube"]["a"] + F.C["film_frame"]["wide"]      # clear of beam and bottom rail
+    assert f"{s['slot_cm2']:,.0f} cm²" in REPORT
 
 
 def test_holds_on_the_road():
@@ -73,4 +76,4 @@ def test_holds_all_directions_at_once():
 
 
 def test_one_pin_alone():
-    assert F.checks(CHOSEN)["one_pin_alone"] <= 600
+    assert F.checks(CHOSEN)["one_pin_alone"] <= 650

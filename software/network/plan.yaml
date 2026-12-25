@@ -1,0 +1,25 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The network plan of the house. firewall.py turns this one file into the rules of the router and of the home server.
+# Anything not listed under `allow` is dropped. Addresses are private example ranges: change them freely, they are nobody's real ones.
+zones:            # every zone is its own cable port or its own Wi-Fi name, and its own address range
+  home:    {n: 10, internet: any,  who: "phones and computers of the people who live here"}
+  guest:   {n: 20, internet: any,  who: "visitors. Internet only, and visitors cannot see each other"}
+  things:  {n: 30, internet: none, who: "cameras, extra sensors, wall screens. Never the internet"}
+  server:  {n: 40, internet: web,  who: "the home server, alone in its zone. Outgoing HTTPS only"}
+  tunnel:  {n: 50, internet: none, who: "a phone away from home, through the encrypted tunnel, only while the switch is on"}
+  service: {n: 60, internet: none, who: "a socket beside the router, normally empty: the only place from which the router can be set up"}
+v4: "10.41.{n}.0/24"
+outside: [wan-sat, wan-cell]     # Starlink in bypass mode, and the phone network
+router:                          # what the router itself answers, by zone
+  home:    {udp: [53, 67, 123], tcp: [53], ping: true}
+  guest:   {udp: [67], tcp: [], ping: true}          # names come from a public resolver, so that guests learn no names of our devices
+  things:  {udp: [67, 123], tcp: [], ping: true}     # no name service: names asked of the outside can carry data out. Things find the server by its address
+  server:  {udp: [53, 67, 123], tcp: [53], ping: true}
+  tunnel:  {udp: [], tcp: [], ping: false}
+  service: {udp: [67], tcp: [22, 443], ping: true}
+allow:                           # from, to, TCP port, why. New connections only; answers always pass
+  - {from: home,   to: server, tcp: 443,  why: "screens of the house"}
+  - {from: tunnel, to: server, tcp: 8080, why: "a page that can only be looked at, made by look.py. Never the screens, where the owner may switch"}
+  - {from: things, to: server, tcp: 8883, why: "sensors and wall screens speak to the message broker, encrypted"}
+  - {from: server, to: things, tcp: 554,  why: "the server fetches camera pictures; a camera can never start a connection"}
+control: "The six controllers have no address at all. They sit on the CAN bus. One serial gateway joins it to the home server and passes three words."
