@@ -4,6 +4,7 @@ import math, subprocess, sys
 from pathlib import Path
 
 FIRE = Path(__file__).resolve().parents[1] / "sim/fire"; sys.path.insert(0, str(FIRE))
+import battery_spec as S  # noqa: E402
 import on_board as B  # noqa: E402
 
 
@@ -25,6 +26,12 @@ def test_poison_from_grams_and_by_the_script():
 
 def test_saved_text_is_the_script_s_own():
     assert (FIRE / "on_board.txt").read_text(encoding="utf-8") == B.report()
+
+
+def test_what_a_battery_may_let_out():
+    assert (FIRE / "battery_spec.txt").read_text(encoding="utf-8") == S.report()
+    assert round(S.grams(2.5, S.mark(95, 30), 30), 1) == 1.0 and round(S.grams(5.3, S.mark(95, 30), 30), 1) == 4.5
+    assert abs(S.grams(5.3, B.O.hf_ppm(5.3, 16), 300) - 64) < 1      # the way back gives the 64 g of four cells of 1 kWh
 
 
 def test_side_door():

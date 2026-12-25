@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- What a battery in the side notch may let out in a fire, and a table to search products with (`reports/gate-3/battery-spec-fire.md`, `sim/fire/battery_spec.py`): small cells that do not spread, or a tight pack with its own gas pipe. None found that shows it.
 - Batteries always on board, five places ranked (`reports/gate-3/battery-on-board.md`, `sim/fire/on_board.py`, `side_door.py`): a notch in each long side behind the wheels is the least bad; none is shown to let everybody out, poison decides.
 - Powerwall-style batteries: no place on or near the house is shown to let everybody out; how likely a battery fire is, next to cooking and driving (`reports/gate-3/wall-battery-places.md`).
 - The bed fan's hole shuts with the bed door, idea only (`reports/gate-3/bed-fan-hole.md`); covers for the bare roof edges compared for a burn test (`reports/gate-3/roof-cover.md`); a table at the front end counted (`sim/fire/table_place.py`).
