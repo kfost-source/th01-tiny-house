@@ -1,0 +1,207 @@
+{
+ "faults": [],
+ "sections": {
+  "basin tail": {
+   "litres": 0.03,
+   "pushed_out_by_vessel": 0,
+   "top_m": 1.0,
+   "bottom_m": 0.64,
+   "drain": "QV-4",
+   "air": [],
+   "metres": 0.45,
+   "minutes": 0.0
+  },
+  "coil": {
+   "litres": 0.52,
+   "pushed_out_by_vessel": 0,
+   "top_m": 0.6,
+   "bottom_m": 0.04,
+   "drain": "DV-107",
+   "air": [
+    "VB-M"
+   ],
+   "metres": 4.54,
+   "minutes": 0.1
+  },
+  "cold": {
+   "litres": 1.21,
+   "pushed_out_by_vessel": 0,
+   "top_m": 1.14,
+   "bottom_m": 0.04,
+   "drain": "DV-102",
+   "air": [
+    "VB-102",
+    "VB-B",
+    "VB-BC",
+    "VB-K",
+    "VB-T"
+   ],
+   "metres": 13.1,
+   "minutes": 0.2
+  },
+  "heater": {
+   "litres": 15.07,
+   "pushed_out_by_vessel": 2.0,
+   "top_m": 0.55,
+   "bottom_m": 0.04,
+   "drain": "DV-103",
+   "air": [
+    "VB-103"
+   ],
+   "metres": 0.65,
+   "minutes": 3.9
+  },
+  "hot": {
+   "litres": 0.71,
+   "pushed_out_by_vessel": 0,
+   "top_m": 1.14,
+   "bottom_m": 0.04,
+   "drain": "DV-105",
+   "air": [
+    "VB-BH",
+    "VB-HB",
+    "VB-HK",
+    "VB-HX"
+   ],
+   "metres": 11.47,
+   "minutes": 0.1
+  },
+  "kitchen tail": {
+   "litres": 0.04,
+   "pushed_out_by_vessel": 0,
+   "top_m": 1.1,
+   "bottom_m": 0.57,
+   "drain": "QV-1",
+   "air": [],
+   "metres": 0.6,
+   "minutes": 0.0
+  },
+  "pump": {
+   "litres": 0.71,
+   "pushed_out_by_vessel": 1.6,
+   "top_m": 0.45,
+   "bottom_m": 0.04,
+   "drain": "DV-104",
+   "air": [
+    "VB-104"
+   ],
+   "metres": 1.0,
+   "minutes": 0.6
+  },
+  "shower tail": {
+   "litres": 0.07,
+   "pushed_out_by_vessel": 0,
+   "top_m": 2.05,
+   "bottom_m": 1.05,
+   "drain": "QV-3",
+   "air": [],
+   "metres": 1.05,
+   "minutes": 0.0
+  },
+  "suction": {
+   "litres": 0.16,
+   "pushed_out_by_vessel": 0,
+   "top_m": 0.17,
+   "bottom_m": 0.04,
+   "drain": "DV-106",
+   "air": [],
+   "metres": 0.7,
+   "minutes": 0.1
+  }
+ },
+ "tank_minutes": 5.9,
+ "steps": {
+  "hands_done_min": 8.2,
+  "last_section_empty_min": 7.2,
+  "hands_only_min": 6.8,
+  "each": {
+   "tank": 7.2,
+   "suction": 1.4,
+   "pump": 1.9,
+   "cold": 1.4,
+   "hot": 1.4,
+   "heater": 5.7,
+   "coil": 1.9
+  }
+ },
+ "tank_minutes_frost_valve": 49,
+ "litres_behind_central_mixer": {
+  "KIT": 1.1,
+  "BAS": 0.74,
+  "SH-1": 0.74
+ },
+ "taps_hot": {
+  "KIT": {
+   "l_min": 5.5,
+   "wanted": 4.0,
+   "pump_bar": 2.2
+  },
+  "BAS": {
+   "l_min": 4.3,
+   "wanted": 2.0,
+   "pump_bar": 2.84
+  },
+  "SH-1": {
+   "l_min": 5.9,
+   "wanted": 5.0,
+   "pump_bar": 1.86
+  }
+ },
+ "taps_cold": {
+  "KIT": {
+   "l_min": 5.9,
+   "wanted": 4.0,
+   "pump_bar": 1.91
+  },
+  "BAS": {
+   "l_min": 4.4,
+   "wanted": 2.0,
+   "pump_bar": 2.79
+  },
+  "SH-1": {
+   "l_min": 6.2,
+   "wanted": 5.0,
+   "pump_bar": 1.62
+  }
+ },
+ "pipe_m": {
+  "q": 0.8,
+  "h": 13.9,
+  "t": 19.0
+ },
+ "pipe_kg": 2.67,
+ "pockets_l": 0.51,
+ "smallest_bore_mm_that_empties": 5.1,
+ "frost": {
+  "Truma FrostControl": {
+   "opens_c": 3.0,
+   "pipe_may_be_colder_by_k": 3.0
+  },
+  "ThermOmegaTech HAT/FP": {
+   "opens_c": 1.7,
+   "pipe_may_be_colder_by_k": 1.7
+  },
+  "Caleffi 108": {
+   "opens_c": 3.0,
+   "pipe_may_be_colder_by_k": 3.0
+  },
+  "hours_to_freeze_a_bare_9_mm_pipe_hard": {
+   "-1 C": 18.0,
+   "-2 C": 9.0,
+   "-5 C": 3.6,
+   "-10 C": 1.8
+  },
+  "heater_cools_65_to_C_in_h": {
+   "room 3 C": {
+    "49": 6,
+    "20": 25,
+    "4.4": 74
+   },
+   "room 1.7 C": {
+    "49": 6,
+    "20": 24,
+    "4.4": 61
+   }
+  }
+ }
+}
