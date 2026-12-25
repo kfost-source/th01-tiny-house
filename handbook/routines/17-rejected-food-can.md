@@ -2,7 +2,7 @@
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 
-**The small closed can under the dosing machine may hold acid.** Acid in old dirty water makes a deadly gas. **So never into sink, toilet or shower, and into the dirty tank only by this page.*** <!-- dosing, water, SAF-15 -->
+**The small closed can under the dosing machine may hold acid.** Acid in old dirty water makes a deadly gas. **So never into a drain, and into the dirty tank only by this page.*** <!-- dosing, water, SAF-15 -->
 
 **No soda in the house: no feeding. No can: no acid aboard.*** <!-- dosing -->
 
@@ -11,12 +11,12 @@
 Also before the machine restarts after three idle days, and before every new bottle of acid. <!-- dosing -->
 
 1. **Look at the screen first.** An alarm: write it down. **Acid alarm: [page 14](14-plant-food.md) first.** Not idle: wait. Lamp "Can full" on: next part. <!-- dosing -->
-2. **Machine off.** Goggles, gloves. Window open or fan on. Pull the can out, lid open, face not over it. Wait until nothing foams. <!-- dosing -->
+2. **Climate unit above off, gas sensor quiet. Machine off.** Goggles, gloves. Window open or fan on. Pull the can out, lid open, face not over it. Wait until nothing foams. <!-- dosing -->
 3. **Stir first,** then dip a clear cup and test it with a strip for pH 5 to 9. After an alarm or a reset also with the garden's hand meter: **both must show 7 or more.** <!-- dosing -->
 4. **Under 7:** dissolve 4 oz (120 g) of baking soda in 1 pint (½ L) of water, pour it in slowly. Lid open, stir and test again after an hour. **Then still 6 to 7: no more soda, only stir and wait.** Never reaches 7: do not empty, machine stays off, call the maker. <!-- dosing, NO RULE -->
 5. **7 or more:** has the rear dirty tank room? Over 2 gal (8 L) in the can: take the rest out with a jug first. Pour slowly through the funnel behind the machine, then close its cap.* <!-- dosing, water -->
 
-- [ ] **FRESH SODA IN: 4 oz (120 g) in 1 pint (½ L) of water. Tick this before every OK.** Forgotten, and the test skipped too: acid gets through.* <!-- dosing -->
+- [ ] **FRESH SODA IN: 4 oz (120 g) in 1 pint (½ L) of water. Tick this before every OK.** Forgotten, and no test: acid gets through.* <!-- dosing -->
 
 6. Lid on, can back until the switch clicks, machine on. **Only now press OK.** It drains about 1 L and is ready. <!-- dosing -->
 
@@ -34,10 +34,10 @@ Also before the machine restarts after three idle days, and before every new bot
 
 ## Cleaning the machine, or telling it that the water is new
 
-**Up to 11 gal (40 L) at one go: into a 16 gal (60 L) tub, not the can. Somebody stays beside it all the time.** The tub has no place yet.* <!-- dosing -->
+**Up to 11 gal (40 L) at one go: into a 16 gal (60 L) tub, not the can. Somebody always stays beside it.** Tub and fittings do not exist yet.* <!-- dosing -->
 
 - [ ] **Empty the rear dirty tank first:** 12 gal (45 L) must be free. <!-- dosing, water -->
-- [ ] **Hose and both floats over to the tub** (fittings not designed), 4 oz (120 g) of dissolved soda in. <!-- dosing -->
+- [ ] **Hose and both floats over to the tub**, 4 oz (120 g) of dissolved soda in. <!-- dosing -->
 - [ ] **Cleaning:** acid bottle out before the soda. After an acid alarm only when an ordinary drain into the can tested 7 or more. <!-- dosing -->
 - [ ] **New water:** the acid bottle stays in, so nobody leaves the room. <!-- dosing -->
 - [ ] Afterwards stir and test with the **hand meter,** cleaner bleaches strips. 7 or more: jug by jug through the funnel. <!-- dosing, water -->

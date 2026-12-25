@@ -4,7 +4,7 @@
 
 **This page is no permission. With today's battery under the floor nobody sleeps aboard, naps included, until a fire engineer has judged it and its gas path is proven. Nor in the raised bed until its door closes itself at an alarm and has been tried. Never shut that door by hand while somebody is in bed: bad air.*** <!-- SAF-01, electrical -->
 
-**Arrived in the dark or in rain, or too tired for line 1? Do not unhitch. Nobody sleeps in the house. Sleep elsewhere.** <!-- SAF-17, SAF-40 -->
+**Dark, rain, or too tired for line 1? Do not unhitch. Nobody sleeps in the house. Sleep elsewhere.** <!-- SAF-17, SAF-40 -->
 
 **All of you, aloud, before dark. One "no" or "I don't know": nobody sleeps here tonight.**
 
@@ -12,7 +12,7 @@
 2. **Not one line** of [May we sleep here tonight?](../guides/1-quick-start.md) is true tonight. Read the forecast now. **Cold under your line on card 4, or a dry lawn: no.*** <!-- SAF-17, SAF-21, climate -->
 3. **Each of you has climbed down the checked window ladder alone, by day.** No child in the bed over the truck.* <!-- SAF-40, windows -->
 4. **Each of you touches it and says it:** lift the flap, push the bar. Stuck: three small red pulls, push again. Still stuck, or smoke there: the other window. Down backwards. Steps stand outside the front door, nothing in the way.† <!-- SAF-40, M-53 -->
-5. **Every alarm was tested and heard in the bed, and you can tell the air alarm (carbon dioxide) from the carbon monoxide alarm. All fans run,** the bed fan too.* <!-- SAF-41, SAF-14 -->
+5. **Every alarm was tested and heard in the bed, both alarm boxes show green, and you can tell the air alarm (carbon dioxide) from the carbon monoxide alarm. All fans run.*** <!-- SAF-41, SAF-14 -->
 6. Shoes, warm coat, lamp, phone and keys at the bed. Address: on [card 0](0-which-card.md). We meet at: ____________ <!-- NO RULE, SAF-01 -->
 7. **Alarm, smoke, smell, hissing, dizzy or sick: wake all, out at once, touch no switch.** In bed: by the bed window away from the fire, never through the bed door. Away from the house, sideways out of any smoke, 130 ft (40 m). Call. Never go back in. <!-- SAF-10, SAF-23, SAF-40 -->
 8. **Exceptions, only if all are well and there is no fire, smoke, smell or other alarm. Not sure: line 7.** Air alarm, or all dark: bed window wide open, mind the drop, stay awake, card 9 or 5; line 9 comes first. Strap or wind alarm: leave by a door with steps, not a window, card 8. **House moved, or a tingle, also with a strap alarm: stay inside, touch no outside metal, climb out of no window, call for help.** Fire, gas or strong wind come first: out, card 13.*† <!-- SAF-14, SAF-17, anchors, M-45 -->

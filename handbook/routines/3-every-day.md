@@ -18,6 +18,7 @@
 
 **Garden**
 
+- [ ] **Before you go to the dosing machine: climate unit above it OFF, gas sensor healthy and quiet.** Taller than 6 ft 4 in (1.95 m): stoop. Afterwards unit on again.* <!-- climate, SAF-25 -->
 - [ ] **[Empty the can under the dosing machine](17-rejected-food-can.md), fresh soda in.*** <!-- dosing -->
 - [ ] Dosing machine: light on top, page Overview, no puddle. <!-- dosing -->
 - [ ] Water moving in every loop? Leaves can wilt within 1 to 4 hours without it.* <!-- controls -->
@@ -30,6 +31,8 @@
 
 - [ ] Both ways out from the bed clear, both ladders hanging. **Open both bed windows once, then pull them shut until the light says fully shut.**† <!-- SAF-40, M-53 -->
 - [ ] Six anchors on, every night, on firm ground. Soaked, soft, steep, ice, packed snow, slick mud, or a thunderstorm coming: nobody sleeps here.*† <!-- SAF-17, M-45 -->
+- [ ] **Cooking: both climate units off,** then on again. Under 23 °F (-5 °C) outside 15 minutes at most, lid on.* <!-- climate, SAF-25 -->
+- [ ] **Both alarm boxes (planned), at the pillow and by the front door, show green. Else nobody sleeps here.*** <!-- climate, SAF-41 -->
 - [ ] Nobody sits under a climate unit or within 5 ft (1.5 m) in its air stream.* <!-- SAF-25, climate -->
 - [ ] The bed door stays open all night, never shut by hand. **Bed fan dead: nobody sleeps in that bed.*** <!-- SAF-14, windows -->
 - [ ] Wipe up any wet floor, and find out why. <!-- NO RULE -->

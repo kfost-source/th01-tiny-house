@@ -56,7 +56,7 @@ These do not exist yet: **stop, nobody can tow or sleep by this page.**
 | The bed fan is dead, a wheel's heat sensor is silent, or no wind meter whose alarm wakes you* | Sleep elsewhere |
 | Battery gas pipe blocked or folded, or any battery sensor silent* | Nobody stays aboard, also awake |
 | Less than an hour after a drive, or one hub hotter than the rest* | Sleep elsewhere |
-| Low under 50 °F (10 °C) on battery, a 20 or 15 A outlet, or with the garden unit only or none. On a 30 A post: 23 °F (-5 °C), room unit alone 36 °F (2 °C)* | Sleep elsewhere |
+| Low under 50 °F (10 °C) on battery, a 20 or 15 A outlet, or with the garden unit only or none. On a 30 A post: 32 °F (0 °C), room unit alone 41 °F (5 °C)* | Sleep elsewhere |
 | The raised bed's door does not yet close itself at an alarm* | Sleep elsewhere |
 | High over 95 °F (35 °C) or low under 23 °F (-5 °C), any day or the day before* | Do not stay |
 | No tested wake-up alarm for lost heat, in frost; a dry lawn* | Sleep elsewhere |

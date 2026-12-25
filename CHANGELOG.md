@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Handbook: climate's newest rules: on a 30 A post forecast low at least 0 °C with both climate units, 5 °C with one, until a test has passed; climate unit off at the dosing machine and while cooking; the first refrigerant warning counts like the alarm; two alarm boxes green or nobody sleeps.
 - Handbook: nobody stays in the house when the forecast low is under -5 °C (was -10): the climate units hold to a real -10 °C, and a forecast may be 5 °C wrong.
 - Handbook: new page for the small can under the dosing machine, emptied every day (DEC-057's report); a wheel fire on the door side means the bed window on the other side; after leaving, sideways out of the smoke; sprouts and shoots always cooked; no raw food from a loop before three clean water tests.
 - Handbook: nobody sleeps in the raised bed, at any temperature, until its smoke door closes itself and has been tried (carbon dioxide behind a shut door, climate); after that, forecast low at least -5 °C with both climate units, 2 °C with one.

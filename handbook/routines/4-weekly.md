@@ -12,7 +12,7 @@
 **Every month, and after every move**
 
 - [ ] Test button of every smoke, carbon monoxide, carbon dioxide and heat alarm, and every ground-fault breaker.*† <!-- SAF-41, M-49 -->
-- [ ] Dosing machine ([Plant food](14-plant-food.md)): calibrate, safety test, clean. **Goggles, face shield, gloves.** Peroxide cleaner, never chlorine. Keep half a day and an empty waste tank for it.† <!-- dosing, M-12, M-16 -->
+- [ ] Dosing machine ([Plant food](14-plant-food.md)): calibrate, safety test, clean. **Goggles, face shield, gloves.** Peroxide cleaner, never chlorine. Keep half a day and an empty waste tank for it.† **Climate unit above it off, the gas fans at the unit seen running, gas sensor quiet, glass door open, machine unplugged from outside the gas area. No flame, no power tool. No gas fans fitted: no monthly work.*** <!-- dosing, M-12, M-16 -->
 
 - [ ] Hot water guards: both probes with their test plug; two taps open, the limiter holds; the tank's lever SHUT, cold taps open: nothing may run.*† <!-- water, SAF-18, M-49 -->
 
@@ -20,6 +20,7 @@
 
 **Every year**
 
+- [ ] Take power and battery from one alarm box: the other must chirp.* <!-- climate, SAF-41 -->
 - [ ] Go through the list of protections: test each one, replace what is past its date.† <!-- SAF-41, M-49 -->
 - [ ] Bolts between house and frame: mark still in line? <!-- SAF-37 -->
 - [ ] Relief valves. The air in both water pressure tanks: **twice a year.*** <!-- SAF-34 -->
