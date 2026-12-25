@@ -97,24 +97,20 @@ FP-26,Hood,Interior,door,3831,2146,1610,0.38,wall,120x120,5,2.4,set
 FP-26,Hood,Interior,door,3831,2146,1810,0.38,wall,120x120,5,2.4,set
 FP-26,Hood,Interior,door,4021,2146,1610,0.38,wall,120x120,5,2.4,set
 FP-26,Hood,Interior,door,4021,2146,1810,0.38,wall,120x120,5,2.4,set
-FP-27,"Drinking tank, feet of the beams under its tray",Plumbing,floor,2170,262,0,3.2,floor 160,160x160,8,5.3,set
-FP-27,"Drinking tank, feet of the beams under its tray",Plumbing,floor,2170,760,0,3.2,floor 160,160x160,8,5.3,set
-FP-27,"Drinking tank, feet of the beams under its tray",Plumbing,floor,2705,262,0,3.2,floor 160,160x160,8,5.3,set
-FP-27,"Drinking tank, feet of the beams under its tray",Plumbing,floor,2705,760,0,3.2,floor 160,160x160,8,5.3,set
-FP-27,"Drinking tank, feet of the beams under its tray",Plumbing,floor,3240,262,0,3.2,floor 160,160x160,8,5.3,set
-FP-27,"Drinking tank, feet of the beams under its tray",Plumbing,floor,3240,760,0,3.2,floor 160,160x160,8,5.3,set
-FP-28,"Drinking tank, end stops",Plumbing,floor,2105,340,0,2.6,floor,120x120,5,3.6,drawn
-FP-28,"Drinking tank, end stops",Plumbing,floor,2105,580,0,2.6,floor,120x120,5,3.6,drawn
-FP-28,"Drinking tank, end stops",Plumbing,floor,3345,340,0,2.6,floor,120x120,5,3.6,drawn
-FP-28,"Drinking tank, end stops",Plumbing,floor,3345,580,0,2.6,floor,120x120,5,3.6,drawn
+FP-27,"Drinking tank, three cross ties on the floor",Plumbing,floor,2170,360,0,3.5,floor 160,160x160,8,5.3,drawn
+FP-27,"Drinking tank, three cross ties on the floor",Plumbing,floor,2170,640,0,3.5,floor 160,160x160,8,5.3,drawn
+FP-27,"Drinking tank, three cross ties on the floor",Plumbing,floor,2725,360,0,3.5,floor 160,160x160,8,5.3,drawn
+FP-27,"Drinking tank, three cross ties on the floor",Plumbing,floor,2725,640,0,3.5,floor 160,160x160,8,5.3,drawn
+FP-27,"Drinking tank, three cross ties on the floor",Plumbing,floor,3230,360,0,3.5,floor 160,160x160,8,5.3,drawn
+FP-27,"Drinking tank, three cross ties on the floor",Plumbing,floor,3230,640,0,3.5,floor 160,160x160,8,5.3,drawn
 FP-29,"Garden tanks, straps",Plumbing,any,,,,2.9,"wall, if it is one",120x120,5,2.4,open
 FP-29,"Garden tanks, straps",Plumbing,any,,,,2.9,"wall, if it is one",120x120,5,2.4,open
 FP-29,"Garden tanks, straps",Plumbing,any,,,,2.9,"wall, if it is one",120x120,5,2.4,open
 FP-29,"Garden tanks, straps",Plumbing,any,,,,2.9,"wall, if it is one",120x120,5,2.4,open
-FP-30,Water treatment vessels,Plumbing,floor,3414,320,0,3.08,floor 160,160x160,8,5.3,set
-FP-30,Water treatment vessels,Plumbing,floor,3414,700,0,3.08,floor 160,160x160,8,5.3,set
-FP-31,"Water treatment vessels, back",Plumbing,sun,3310,0,370,3.08,wall 200,200x200,8,5.1,set
-FP-31,"Water treatment vessels, back",Plumbing,sun,3550,0,370,3.08,wall 200,200x200,8,5.1,set
+FP-30,Water treatment vessels,Plumbing,floor,3414,340,0,2.99,floor 160,160x160,8,5.3,drawn
+FP-30,Water treatment vessels,Plumbing,floor,3414,700,0,2.99,floor 160,160x160,8,5.3,drawn
+FP-31,"Water treatment vessels, back",Plumbing,sun,3310,0,370,2.99,wall 200,200x200,8,5.1,drawn
+FP-31,"Water treatment vessels, back",Plumbing,sun,3550,0,370,2.99,wall 200,200x200,8,5.1,drawn
 FP-32,Water heater under the stairs,Plumbing,floor,160,1750,0,0.7,floor,120x120,5,3.6,set
 FP-32,Water heater under the stairs,Plumbing,floor,160,2080,0,0.7,floor,120x120,5,3.6,set
 FP-32,Water heater under the stairs,Plumbing,floor,625,1750,0,0.7,floor,120x120,5,3.6,set

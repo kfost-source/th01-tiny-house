@@ -91,12 +91,11 @@ Program and drawing; the rules exist.
 | Layout | Air | Plan 4 must confirm the preheater over the bath, box x 20 to 312, y 1,160 to 1,452: 13 mm free above it and 0.3 m to the next bend are not shown | ICD-09 |
 | Climate | Air, Interior | A second bed fan: place and weight, if there is one. Air has one | ICD-09 |
 | Garden | Shell, Plumbing | **The dosing machine's front rail laid out again:** 3.0 kN a bolt, but plates 10 mm apart hold only 1.55 each; its bolt at x 4,340 sits on the drain at y 590. First bolt and glass front's post share one plate of 250 x 350 | ICD-09 |
-| Garden, Plumbing, Layout | Shell | **One drawing of the floor at x 2,100 to 3,600, y 250 to 830:** tray feet, tank feet, end stops, vessels and post plate stand on each other, partly on the wheel cover. Garden tanks 40 mm narrower, so that their rings fit | ICD-09 |
+| Garden, Plumbing, Layout | Shell | **One drawing of the floor at x 2,100 to 3,600, y 250 to 830:** tray feet, tank ties, vessels and post plate stand close or on each other. Garden tanks 40 mm narrower, so that their rings fit | ICD-09 |
 | Controls | Network, Layout | A place for the control cabinet, proposed next to the power bay, and another for the alarm panel by the entrance door | ICD-07 |
 | Shell | Electrical, Interior | A value for one continuous plate behind power bay, kitchen, hob, fridge and food drawers | ICD-09 |
 | Layout | Pack, Plumbing | Plan 4 still draws the two older battery halves, the greywater tank ahead of the axles with drains at x 2,345 to 2,405, the battery cable at x 3,820, and the gas pipes at x 4,840 to 4,920, y 110 to 320. DEC-055 has one place, the rear dirty tank from x 3,775, no drain between 2,540 and 3,760, and pipes at x 4,960 and 5,095 | ICD-14 |
 | Layout, Interior | Shell | The rooms' climate unit hangs on the bath wall above its top at 2,100; the eye rinse, 27 kg, hangs in front of the window with nothing behind it | ICD-09 |
-| Plumbing | Interior, Garden | Water vessels: front hold at x 3,414, two wall plates of 200 x 200 at x 3,310 and 3,550 instead of three points; what the tank beams' feet at y 262 stand on, since the wheel cover starts at y 252 | ICD-09 |
 | Shell | Anchors | Bed ladder: 2.4 kN on a lower bolt if the foot slides, 1.6 allowed. The standard plate behind the outer skin holds 2.6, but does not fit between sill and deck angle | ICD-09 |
 | Shell | Anchors | The bath ladder's bar at 760 mm | ICD-09 |
 | Electrical | Cooling, Controls | When only charging is forbidden (hot or cold battery), may the sun go on feeding the house? Does the inverter pass shore power on with the battery off? Users say it may not | N-53 |
