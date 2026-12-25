@@ -238,6 +238,21 @@ Both indoor units hold a gas that burns and is heavier than air. The example uni
 
 - **In a closed bed space** it would be 21% mixed and 100% in the layer on the floor. That is why no unit hangs there.
 - **A slot in the garden front from 612 to 674 mm, about 1,120 cm², instead of the opening at the floor** (`garden_leak.py`, formula of two openings): 19% of the limit, 23 with a warm garden, 30 if all leaks within a minute, the same as before, **for gas that mixes above the trays.** It does not help gas that gets under them: about 1.1 m³ lies below the slot, and half of the charge there would be 74% of the limit, all of it 147%. So: the smaller gap at the floor stays open too; no joint, valve or refrigerant pipe below the slot; pumps, switches and plugs there that cannot light gas; a second sensor at the floor under the trays. Not met as SAF-25, a test decides.
+- **Gas falling from a trough thins out slowly** (`leak_plume.py`, textbook formula, coefficient from memory; along a wall [newer measurements](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/comparison-of-entrainment-in-turbulent-line-plumes-adjacent-to-and-distant-from-a-vertical-wall/E6AB1C72E8E9C42A76DD9F317B1F6E3C) make it up to a fifth worse). One metre below, as share of the burnable limit:
+
+| The whole charge comes down over | in 4 minutes, free | in 4 minutes, along a wall | in 1 minute, free | in 1 minute, along a wall |
+| --- | --- | --- | --- | --- |
+| 100 mm | 60% | 114% | 141% | 252% |
+| 300 mm | 30% | 58% | 72% | 136% |
+| 3 m, evenly | 7% | 13% | 16% | 32% |
+
+  Spread through the whole house it is 5%. The [limit for people is 25%](https://codes.ohio.gov/assets/laws/administrative-code/rules/4101/2/4101$2-11-01_eff_10_15_25.pdf). So:
+  - **Garden trough: ends at x 3,600, not before the dosing machine.** It must slope or have a closed end so that nothing runs on. A gas sensor near the floor under the trays; the machine's power is cut from outside, at the lowest level the sensor gives, by a relay that is not in the machine. Cutting can itself spark, so the switch sits outside the garden and away from both troughs.
+  - **From the slot to the machine:** the 19 to 30% in the garden is an average of well mixed gas. A richer layer can lie on the trays and leave through the slot, and gas from under the trays leaves the gap at the floor at up to 147% and runs along the floor in seconds. **So distance does not protect the machine.** What does: its side wall gas-tight and closed to the glass front, air for its fan from the kitchen side, and its power cut from outside. The gap at the floor lies at the front door's end.
+  - **Folding table and people under the troughs: no,** until a test has passed. If the charge comes down within a minute over 3 m, it is 40% of the burnable limit at 0.8 m below and over 100% at 0.3 m; from one end of the trough 136 to 252%. That is above the 25% for people, and phones, laptops and chargers would lie in it. Nobody sits and nothing stands under a trough.
+  - **A table 36 mm above the slot** would not collect gas under it, but it stands under the trough, so it goes.
+  - **The wall heater at x 2,080 is out** (2026-12-25).
+  - **The slot stays at 612 to 674 mm.** SAF-25 stays not met.
 - **The room unit holds 0.53 kg, not 0.49** (maker's data found on 2026-12-25). Its figures above rise by about 8%: trough 24 to 28% instead of 22 to 26, own fan 27% at the outlet instead of 25.
 - Never more than 0.55 kg in one unit. **On a leak the doorway fan must not start,** and the alarm means "gas, get out".
 - **SAF-25 is not met until the trough is tested and a refrigeration technician has judged it.**
