@@ -1,7 +1,7 @@
 # Concept water system
 
 **Question (brief 4.5, SYS-006, SYS-009):** how does water get in, get warm, get used, get out and stay safe, and what would bigger tanks buy?
-**Answer:** a small 12 or 24 V pressure system, a 15 L electric heater held at 60 °C, plain holding tanks, and **an open drop through air wherever drinking water meets anything else**. The parts count is 163 kg, against 156 in the shared line and 7 in small rows beside it. A shower that reuses its own water for one person is planned as a module, but **it stays locked off until germ tests pass**; the short shower works from day one on the same water. **Keep 200 L of drinking water, 2.8 days, with a waste tank in a 120 L outline.** The next size, 300 L, gives 4.2 days for 28 kg on the road and 128 kg parked. The toilet is a plain gravity one, fed from an open cup. **Hot water needs about 2.2 kWh/day, not the 0.9 budgeted.** SIMULATED and CALCULATED from many ASSUMED inputs. Nothing is built, bought or measured, and a plumber and a water specialist must review it. Decision: [DEC-023](../../decisions/DEC-023.md).
+**Answer:** a small 12 or 24 V pressure system, a 15 L electric heater held at 60 °C, plain holding tanks, and **an open drop through air wherever drinking water meets anything else**. The parts count is 165 kg, against 156 in the shared line and 7 in small rows beside it. A shower that reuses its own water for one person is planned as a module, but **it stays locked off until germ tests pass**; the short shower works from day one on the same water. **Keep 200 L of drinking water, 2.8 days, with a waste tank in a 120 L outline.** The next size, 300 L, gives 4.2 days for 28 kg on the road and 128 kg parked. The toilet is a plain gravity one, fed from an open cup. **Hot water needs about 2.2 kWh/day, not the 0.9 budgeted.** SIMULATED and CALCULATED from many ASSUMED inputs. Nothing is built, bought or measured, and a plumber and a water specialist must review it. Decision: [DEC-023](../../decisions/DEC-023.md).
 
 **Three things the brief asks are not met or not shown yet:** draining the whole house in one action, flushing every tap by itself, and finding any leak within 60 seconds.
 
@@ -161,9 +161,9 @@ A small drain cock at the low point of each filter, lamp and pump costs about 0.
 | Leak | Found by | Shut after, if found | Water spilled |
 | --- | --- | --- | --- |
 | 0.5 L/min, all taps shut | Meter shows flow while no tap switch is open | 30 s; 55 s if the quick valve sticks, 90 in hard frost | 0.3 L, plus what drains from the pipes |
-| Burst pipe, all taps shut | The same, 5 s | 5 s | about 1.0 L, plus the same |
+| Burst pipe, all taps shut | The same, 5 s | 5 s | about 3 L, plus the same |
 | The same, quick valve stuck open | The same | 30 s, 65 in hard frost | 8 L, 16 in hard frost |
-| The same, main valve stuck open | The same | 5 s | 1.0 L |
+| The same, main valve stuck open | The same | 5 s | 3 L |
 | The same, both stuck | A person | until the hand valve is shut | 13 L a minute |
 | Burst between pump and quick valve | The same | 30 s | 8 L |
 | Wet floor sensor | Relay without software | under 1 s after it gets wet | depends on the place |
@@ -221,7 +221,7 @@ No single fault in this list puts other water into drinking water, **as long as 
 
 ## Added after the reviews
 
-**Hot water and germs.** One rule for heater, shower lamp and controls. A valve at the heater's outlet, shut without power, stops every hot tap. Two probes watch the tank, one low and one at the outlet. When the colder one stays below 55 °C for more than 2 hours, the valve shuts, and it opens again only after both have shown 60 °C for 60 minutes (SAF-12). With the heater off that happens after about 2.7 hours, so the saver mode has to do it every day. A normal second shower does not. The probes must agree within 5 °C. While the tank is above 50 °C and the heater is off, both must fall by at least half of what was measured when the house was first set up, so that a stuck probe is noticed. The 2 hours and 60 minutes are for a water specialist to confirm.
+**Hot water and germs.** One rule for heater, shower lamp and controls. A valve at the heater's outlet, shut without power, stops every hot tap. Two probes watch the tank, one low and one at the outlet. When the colder one stays below 55 °C for more than 2 hours, the valve shuts, and it opens again only after both have shown 60 °C for 60 minutes (SAF-12). With the heater off, 55 °C comes after about 2.7 hours and the valve shuts 2 hours later, so the saver mode has to do it every day. **The heater must be able to go above 60:** at a setting of 60 the colder probe may never show 60 for an hour, and nobody would get hot water. Set 65, in a heater that reaches 70. The Isotemp's own limit still has to be read. A normal second shower does not. The probes must agree within 5 °C. While the tank is above 50 °C and the heater is off, both must fall by at least half of what was measured when the house was first set up, so that a stuck probe is noticed. The 2 hours and 60 minutes are for a water specialist to confirm.
 
 **The heater must not burn dry or burst.**
 
@@ -254,7 +254,7 @@ The safety study [tap-temperature.md](../gate-3/tap-temperature.md) found that t
 | Hand-reset cut-out at 80 °C | 80 °C | Needed anyway, solves only the worst case |
 | **Water over 49 °C never leaves the heater** | **49 °C** | No hot water for about 8 hours each night. SAF-12 must change |
 
-**Recommended, not adopted: the last one.**
+**In the design for now, provisional: the first one,** with the cut-out, a check valve at the heater's cold inlet and tap mixers at 43 °C. SAF-18 stays **not met**. **Question for a water specialist: the last one.**
 
 - **By day the heater works at 46 °C.** The hot valve XV-105 is spring-shut. A thermal switch on the heater's outlet, without software, lets it open only below 49 °C, its own error included. So whatever sticks behind it, no hotter water is there.
 - **Once a night, 60 °C for 60 minutes with the valve shut.** Heating takes 17 minutes, the hour, then 6 to 8 hours to cool below 49 °C. All together 7 to 9 hours (`sim/water/scald.py`, CALCULATED). Taps give only cold water then.
@@ -268,7 +268,7 @@ The safety study [tap-temperature.md](../gate-3/tap-temperature.md) found that t
 | Hot valve or switch stuck open, at night | 60 °C reaches sound mixers: 45 °C. A warm pipe behind a shut valve gives a message |
 | Check valve at the heater leaks | Up to 49 °C by day. **At night, together with a lost cold supply, 60 °C: two faults** |
 
-**The open question is germs.** 46 °C is close to the temperatures they grow at, and SAF-12 shuts hot water when the tank is below 55 °C for 2 hours. The nightly hour is meant to make up for that. **Only a water specialist can accept it.** We found no source that does. If the answer is no, the first way in the table is the fallback, and SAF-18 stays unproven. No loop shower heater in either case.
+**The open question is germs.** 46 °C is close to the temperatures they grow at, and SAF-12 shuts hot water when the tank is below 55 °C for 2 hours. The nightly hour is meant to make up for that. **Only a water specialist can accept it.** We found no source that does. Both rules, SAF-12 and SAF-18, stay as they are until then. No loop shower heater in either case.
 
 ## A broken growing loop (up to 41 L)
 
@@ -276,6 +276,21 @@ The safety study [tap-temperature.md](../gate-3/tap-temperature.md) found that t
 - **One floor drain with a hand valve, normally shut, and a dry trap** leads to the waste tank. A person opens it after looking at the level. The tank stops at 99 L and holds 104, so when it is nearly full only 5 L go in; the rest is pumped out at a sewer point. Nothing goes to the ground by itself.
 - **Overflow pipes of the loops end in the open above this tray,** not in the waste tank. Then no tank gas can come back through them, and no waste can rise into a growing loop. One trap instead of three.
 - **A wet strip in the tray cuts P-501 and the refill valve of the 25 L feed tank** by the same relay. That valve shuts without power.
+
+## Acid eye rinse with a full waste tank
+
+One rinse is 22.5 L and is never cut off. Above 90% the waste tank has about 10 L of room.
+
+| Way | Works with a full tank, no power, in frost | What speaks against it |
+| --- | --- | --- |
+| Stop everything else at 81 L, so that a rinse always fits | Yes, if the sensor is right | Tank full after 2.4 days, not 3 |
+| Overflow to the ground outside | Freezes; needs a heated flap | Waste on the ground. Only as a last resort |
+| **Rinse runs into the garden tray, not into the waste tank** | **Yes** | 22.5 kg of water on the floor until someone opens the drain |
+
+- **Chosen, provisional: the tray.** The rinse stands above it. 22.5 L alone is 13 mm deep, 19 at 1° of tilt. Together with a broken loop, 63.5 L, 32 mm at 1°: still under the 35 mm rim (CALCULATED).
+- **Standing in it:** on a raised grate, 40 mm high and not slippery, so feet stay above the water. A splash of 5 mL of 30% acid in 22.5 L gives about pH 2.8, like fruit juice. A broken bottle is another matter: the locked bay has its own tray, and nobody steps into that one.
+- **Batches:** the dosing machine starts one only if all of it fits below the 90% stop.
+- **Nothing may come up in the shower or toilet:** the waste tank's vent and overflow lie below the toilet and kitchen drain. The shower goes to the grey tank and has no link to it. The height is to be shown in the drawing of the house.
 
 ## Cleaning agent and the garden's acid (SAF-15)
 
@@ -289,7 +304,7 @@ The safety study [tap-temperature.md](../gate-3/tap-temperature.md) found that t
 
 | For | Proposal |
 | --- | --- |
-| Shared numbers | `hot_water` 0.9 to 2.2 kWh/day, 1.7 until the loop shower is used. Loop heater 1.7 kW peak, never with the tank heater. New: old nutrient water 20 L a week. `toilet` 3 to 8 L/day. Waste tank 80 to 120 L in outline, 104 usable. Water parts counted 163 kg, plus 11 for forgotten parts: 174 |
+| Shared numbers | `hot_water` 0.9 to 2.2 kWh/day, 1.7 until the loop shower is used. Loop heater 1.7 kW peak, never with the tank heater. New: old nutrient water 20 L a week. `toilet` 3 to 8 L/day. Waste tank 80 to 120 L in outline, 104 usable. Water parts counted 165 kg, plus 11 for forgotten parts: 176 |
 | Requirements | SYS-009 can be met only for pipes under pressure with taps shut. That needs tap switches. Say so, and ask for drip pans with sensors elsewhere |
 | Floor plan | Room for 300 L of drinking water. Heater within 5 m of pipe to each outlet, better 3 m. Fall of 1 in 50 to one low point. The feed tank rim and the fill inlet must be visible. Hand levers within reach |
 | Chassis | Frame and jacks for every tank full |
@@ -298,7 +313,8 @@ The safety study [tap-temperature.md](../gate-3/tap-temperature.md) found that t
 
 ## Checked and not checked
 
-- A separate reviewer found 13 faults, none of them a path for other water into drinking water. The worst: a hot cleaning run that could scald, frost drains without air inlets and above the heater, a leak rule that could not tell a leak from a tap, and no room for heated water to expand. All were fixed in the design or are stated here. A second reviewer checked the toilet and the waste tank: the tank was too small, the vacuum breaker was drawn as an open drop, and the flush pump could not do the job. All three are changed. A third one looked at the whole again: hot pipes that could not drain in frost, a hot water rule weaker than SAF-12, and a drinking tank too warm in summer. The first two are changed, the third is open.
+- A separate reviewer found 13 faults, none of them a path for other water into drinking water. The worst: a hot cleaning run that could scald, frost drains without air inlets and above the heater, a leak rule that could not tell a leak from a tap, and no room for heated water to expand. All were fixed in the design or are stated here. A second reviewer checked the toilet and the waste tank: the tank was too small, the vacuum breaker was drawn as an open drop, and the flush pump could not do the job. All three are changed. A third one looked at the whole again: hot pipes that could not drain in frost, a hot water rule weaker than SAF-12, and a drinking tank too warm in summer. The first two are changed, the third is open. A fourth look found that the frost check passed pipes without a drain or air inlet, no drain between tank and pump, and 2 L forgotten in the burst sum. Changed.
+- **New and open:** the heater drain now has to open by itself in frost. The Truma valve is made for 2.8 bar and cold water; the heater reaches 3.0 bar and 65 °C. Another valve is needed. Heights, filters and lamps are still not looked at by the frost check.
 - **Unproven, most important first:** cleanness of the shower loop, whether everything empties before frost, 12 L being enough, the heat drop in the shower, tank heat loss, pump and meter approvals, all pipe lengths, all weights but the heater, pump and LED units.
 - NFPA 1192, the plumbing codes themselves and NSF 350 are UNREAD. The linked summaries were read, not the standards.
 

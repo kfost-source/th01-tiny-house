@@ -72,10 +72,10 @@ def leak():
 
 
 def burst():
-    """Litres out of a torn pipe behind both valves with all taps shut: 5 s to notice at the pump's full flow, then the pump stops and both valves are told to shut. The pressure tank empties through whatever is open; the drinking tank runs on by its height alone."""
+    """Litres out of a torn pipe behind both valves with all taps shut: 5 s to notice at the pump's full flow, then the pump stops and both valves are told to shut. The pressure tank's store is counted in every case, because it runs out during the 5 s; the drinking tank runs on by its height alone."""
     a, l = I["pressure_tank"], I["leak"]; store = a["volume_l"] * (a["precharge_bar"] + 1.013) * (1 / (a["precharge_bar"] + 1.013) - 1 / (a["cut_out_bar"] + 1.013)); run = l["burst_l_min"] / 60 * 5
     slow = .6 * math.pi * (I["pipe_id_mm"]["trunk"] / 1000) ** 2 / 4 * math.sqrt(2 * 9.81 * .45) * 1000      # L/s by height, no pipe loss, so the high side
-    return dict(both_valves_work=run + l["burst_l_min"] / 60 * l["valve_s"], quick_valve_stuck_open=run + store + slow * l["main_valve_s"], quick_valve_stuck_in_frost=run + store + slow * l["main_valve_frost_s"], main_valve_stuck_open=run + l["burst_l_min"] / 60 * l["valve_s"], both_stuck_l_per_minute=slow * 60,
+    return dict(both_valves_work=run + store + l["burst_l_min"] / 60 * l["valve_s"], quick_valve_stuck_open=run + store + slow * l["main_valve_s"], quick_valve_stuck_in_frost=run + store + slow * l["main_valve_frost_s"], main_valve_stuck_open=run + store + l["burst_l_min"] / 60 * l["valve_s"], both_stuck_l_per_minute=slow * 60,
                 before_the_quick_valve=run + store + slow * l["main_valve_s"], before_it_main_valve_stuck_l_per_minute=slow * 60)
 
 

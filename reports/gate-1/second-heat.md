@@ -2,9 +2,9 @@
 
 **Question:** below about -25 °C the climate units stop and one diesel heater is the only heat. What happens when it fails, and may people sleep there?
 
-**Answer:** set a limit instead of carrying a second burner. **Nobody sleeps in the house when the forecast low is under -20 °C**, unless it is on shore power with two electric heaters that together give 2.5 kW, tried that evening. That costs about 4 kg and roughly 12 nights a year in Minneapolis, 1 in Denver, none in Seattle, Phoenix or Atlanta. Down to -20 °C the climate units are the second source.
+**Answer:** set a limit instead of carrying a second burner. **Nobody sleeps in the house when the forecast low is under -20 °C**, unless it is on shore power with two electric heaters that together give 2.25 kW, tried that evening, **and the forecast low is not under -25 °C.** That costs about 4 kg and roughly 12 nights a year in Minneapolis, 1 in Denver, none in Seattle, Phoenix or Atlanta. Down to -20 °C the climate units are the second source.
 
-SIMULATED on the old bumper-pull body from ASSUMED inputs (`sim/moisture/second_heat.py`). Not reviewed yet. Nothing is measured, and nothing here calls any state safe.
+SIMULATED on the old bumper-pull body from ASSUMED inputs (`sim/moisture/second_heat.py`). One separate review; its points on the battery are written in. Nothing is measured, and nothing here calls any state safe.
 
 ## How fast the rooms cool
 
@@ -17,7 +17,7 @@ House at 18 °C, no sun, two people. Hours until the rooms pass 10 °C / 5 °C /
 | -30 °C | 3.1 / 7.0 / 12 | 7.3 / 17 / 31 | 18 / 57 / never |
 | -34 °C | 2.7 / 6.0 / 10 | 5.7 / 13 / 23 | 12 / 29 / never |
 
-With 3 kW the rooms stay at 18 °C even at -34 °C. "Never" means within three days.
+With 3 kW the rooms stay at 18 °C even at -34 °C. **With 2.25 kW** (1,000 W at the bed, 1,250 in the rooms: all that a 30 A connection carries) they hold 18 °C down to -30 °C. At -34 °C they fall to 16 °C after a day and 15 after three. So the limit on shore power is a forecast low of -25 °C, which leaves 5 K for a wrong forecast. By the weather files, Minneapolis has about 3 nights a year colder than that. "Never" means within three days.
 
 ## When to leave
 
@@ -26,7 +26,7 @@ With 3 kW the rooms stay at 18 °C even at -34 °C. "Never" means within three d
 | **Both out:** no diesel heater, no house power | **Leave now, out within 2 hours.** At -30 °C the rooms are at 10 °C after 3 hours |
 | **Diesel heater out, house power on, under -20 °C outside** | 1 kW heater on in the open rooms, **out within 2 hours too.** The heater only gives spare time: at -30 °C the rooms are at 10 °C after 7 hours instead of 3 |
 | **Shore power lost, diesel heater runs** | An alarm with its own battery wakes people at once, and again when a room passes 15 °C. One stays awake, all pack, and leave at first light or within 6 hours |
-| Diesel heater out, house power on, -20 °C or warmer | Stay with the climate units while the battery is above 50%; leave or plug in before it falls below |
+| Diesel heater out, house power on, -20 °C or warmer | Run one unit on one battery half. When that half reaches 20%, or a unit fails, leave or plug in; the other half with the other unit covers the packing |
 
 The 1 kW heater is not the second source, because it empties the battery. It is not used in the shut bed space: with the fans as designed the air there goes stale or too cold.
 
@@ -38,7 +38,7 @@ The 1 kW heater is not the second source, because it empties the battery. It is 
 
 | | Weight | Power | Space | Fire and carbon monoxide | Works at -34 °C, alone |
 | --- | --- | --- | --- | --- | --- |
-| **1. Limit of -20 °C, shore heaters below it** | **about 4 kg** (ASSUMED) | 2.5 kW, 21 A of the 30 A inlet | two heaters, fixed | Hot surface, no fumes. Own circuits, 0.9 m from bedding, never loose | Yes, only where there is shore power |
+| **1. Limit of -20 °C, shore heaters below it** | **about 4 kg** (ASSUMED) | 2.25 kW, 19 A of the 30 A inlet | two heaters, fixed | Hot surface, no fumes. Own circuits, 0.9 m from bedding, never loose | Yes, only where there is shore power |
 | 2. Limit only | 0 | none | none | None added | Nobody is there |
 | 3. Second small diesel heater, class [Autoterm Air 2D](https://www.caravanrvcamping.com.au/product/autoterm-12v-2kw-diesel-heater-with-rotary-controller), 0.8 to 2 kW | about 23 kg with its own tank, 12 V battery, housing and exhaust (ASSUMED from the first one's list) | 10 to 29 W | a second box under the floor | **A second burner and exhaust.** Snow or waxed fuel can stop both. The gas alarm must stop both | Rooms at about 8 °C after three days with 2 kW (between our 1.5 and 3 kW runs) |
 | 4. Propane heater, vented | about 35 kg with a cylinder | a few W | a gas locker outdoors | Gas in a house without gas; the one read burns indoors | **Doubtful:** at -34 °C the cylinder gives about [8 psi](https://www.regoproducts.com/content/dam/pes/pdfs/L-545_Servicemans_Manual.pdf) against 28 at -18 °C |
@@ -56,7 +56,7 @@ The 1 kW heater is not the second source, because it empties the battery. It is 
 
 ## Why -20 °C
 
-- **One** climate unit gives about 1.65 kW at -20 °C and holds the rooms near 17 °C, on about 1.0 kW of electricity. That is 17 hours from an aged full battery, so **a night needs about half of it.** At -25 °C one unit leaves 9 °C after three days, and the maker's range ends there.
+- **One** climate unit gives about 1.65 kW at -20 °C and holds the rooms near 17 °C, on about 1.0 kW of electricity. **The battery is two halves that run apart, one unit on each** (DEC-024). One aged full half runs its unit for 8 hours, 12 when new; with frost heaters and other loads about 6 when aged (CALCULATED). **So a night at -20 °C takes one whole half and part of the other, and both units must work.** At -25 °C one unit leaves 9 °C after three days, and the maker's range ends there.
 - The maker publishes 1.82 kW and a COP of 2.07 at -15 °C ([sheet](https://hvacdirect.com/media/pdf/Infinity-DIYC-STDSZ-Sub-09W-HP115B-09Z-HP115B-072325.pdf)). **Colder values are our own straight line** (ASSUMED).
 - The 5 K between -20 and -25 °C are for a wrong forecast.
 
@@ -67,6 +67,6 @@ The 1 kW heater is not the second source, because it empties the battery. It is 
 
 Weather of 2023 to 2025. Seattle and Atlanta had none under -15 °C.
 
-**Rule for the evening, down to -20 °C:** diesel heater running, at least one climate unit tried in heating, battery above 50%. If one of the three is missing, do not sleep there that night when frost under -10 °C is forecast.
+**Rule for the evening, down to -20 °C:** diesel heater running, **both** climate units tried in heating, **each** battery half at 90% or more. If one of the three is missing, do not sleep there that night when frost under -10 °C is forecast.
 
-**Unproven:** the units' heat below -15 °C and with iced coils, the heat loss of the real shell, whether cords and outlets carry 21 A for days, the bed space over the truck, which loses more than this body.
+**Unproven:** the units' heat below -15 °C and with iced coils, the heat loss of the real shell, the 19 A beside the water heater (6 A) and any battery charging on a 30 A inlet, which needs a lock, the bed space over the truck, which loses more than this body.

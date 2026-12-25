@@ -96,10 +96,10 @@ Leaving is not enough for people who sleep, are ill or have no car. SAF-21 asks 
 | Behind a curtain, fan without water, 60 L/s | 49.5 / 25.1 °C | 41.0 / 27.2 °C |
 | Whole house, fan and wet pad, 300 L/s | 33.0 / 24.8 °C, 195 L of water a day | 31.4 / 26.4 °C, 107 L |
 
-A curtain is enough, because the fan pushes air out through its gaps, so none of the hot room air comes in. At 50 °C outside and a wet bulb of 24 °C it is about 34.5 °C behind the curtain.
+A curtain is enough, because the fan pushes air out through its gaps, so none of the hot room air comes in. At 50 °C outside and a wet bulb of 24 °C it is about 34.5 °C behind the curtain **only if all goes well.** The reviewer's sums: 36 °C if 15 L/s of room air leak in, 37 °C with a pad that reaches 65% instead of 75%. **So SAF-21 at 50 °C is not shown.**
 
-- **Chosen, provisional: a fan that blows 100 L/s of outdoor air through a wet pad to the bed,** with one window open there for the air to leave. About 6 kg, 25 W (ASSUMED). The diesel heater's own 0.64 kWh battery is idle in summer and runs it for about a day.
-- **Water:** up to 65 L a day in Phoenix, 36 in Atlanta. Fresh drinking water, once through, never stored, because of germs.
+- **Chosen, provisional: a fan that blows 100 L/s of outdoor air through a wet pad to the bed,** the window at the bed **shut**, and a window open in the living room. So the air can leave only through the curtain, and no hot room air gets in. About 6 kg, 25 W (ASSUMED). The diesel heater's own 0.64 kWh battery is idle in summer and runs it for about 20 hours, **not the 24 that SAF-21 asks for.** Slower at night, or a charge from the house, must cover the rest.
+- **Water:** up to 65 L a day in Phoenix, 36 in Atlanta. Without house power the pump stands still, so somebody carries it from the tank's hand valve, 2 to 3 L an hour. Fresh drinking water, once through, never stored, because of germs.
 - **Other ways:** sitting in the truck with its cooling on, outside the house's air, if the truck is there. Ice for one day would weigh about 65 kg. The second climate unit helps only while there is power.
 - **Limits:** it stops in outdoor smoke. In damp Atlanta heat the wet bulb is over 26 °C in a few hours. **Leaving stays the first answer** until this is tested; heat harms ill people below 35 °C too.
 
@@ -168,9 +168,10 @@ Diesel heater holding 18 °C, winter crops without lamps (`three_days.py`):
 | 10 L/s, real sun | 12.1 | 18.2 |
 | 15 L/s, real sun | 13.7 | 20.6 |
 | 15 L/s, no sun at all | 16.6 | 24.9 |
+| Low down to -25 °C, for a forecast 5 K wrong, 15 L/s, no sun | 18.3 | 27.5 |
 | Any cold, 15 L/s, no sun at all | 20.7 | 31.1 |
 
-- **25 L are carried: met with real weather, not shown for three days without sun.** The reviewer's own model reads 10 to 16% higher, which makes the third row 27 to 29. At a steady -37 °C it is about 27 L before the reserve: not met.
+- **25 L are carried: met with real weather, not shown for three days without sun.** Two reviewers' own sums read 7 to 16% higher, which makes the third row 27 to 29. At a steady -37 °C it is about 27 L before the reserve: not met.
 - The exchanger we looked at shuts its fresh-air damper below -25 °C.
 - **Frost heaters** for battery box and tanks: 1.4 kWh/day in the middle stretch, **5.2 in the worst**. If they are cut, tanks and pipes must be drained and the battery not charged.
 - **The heater's own battery** holds 0.64 kWh; three days need 1.4 to 2.9. The house has to charge it with up to 60 W.
@@ -181,7 +182,7 @@ Diesel heater holding 18 °C, winter crops without lamps (`three_days.py`):
 | Case | Out within |
 | --- | --- |
 | Diesel heater runs, forecast low -20 °C or warmer | Stay. Leave while one unopened 10 L can is left |
-| Diesel heater out, -20 °C or warmer | Stay on the climate units while the battery is above 50% |
+| Diesel heater out, -20 °C or warmer | Stay on one climate unit while the first battery half lasts (about 6 to 8 hours aged). Leave when it reaches 20% or a unit fails |
 | Diesel heater out, colder | 2 hours |
 | Diesel heater and house power out | 2 hours. At -30 °C the rooms are at 10 °C after 3 hours |
 | Carbon monoxide alarm | At once |
@@ -197,7 +198,7 @@ Both indoor units hold a gas that burns and is heavier than air. The example uni
 - **Neither unit hangs in the garden or in a closed bed space.** Both hang in boxes on the room side, at least 1.5 m above the floor, with short ducts.
 - **The garden gets two openings of 1,000 cm² that nobody can shut.** The return air is taken high up, not at the garden's floor.
 
-**All of the gas leaks out within one minute, fans off.** Highest value where it lands on the room floor (`gas_fixes.py`):
+**All of the gas leaks out within one minute, fans off.** Highest value where it lands on the room floor (`gas_fixes.py`). Averages across the falling gas; its middle is richer. All rows but the trough leave out that gas already on the floor is drawn in again; with it the first row is 54 to 60%:
 
 | | Floor | Weak point |
 | --- | --- | --- |
@@ -206,10 +207,12 @@ Both indoor units hold a gas that burns and is heavier than air. The example uni
 | Valve in the liquid line, shut after 15 s | 44% until then | changes a finished unit |
 | Fan that always runs, 110 L/s | 25% | 44% when the fan stops |
 | No gas indoors, water loop | 0% | 30 kg or more; the smallest found weighs 79 kg |
-| **Level trough 3 m long under the box** | **15%** | 24% if half of it spills, 37% if a quarter does |
+| **Level trough 3 m long under the box** | **22 to 26%** | 33% or so if half of it spills, 45 to 50% if a quarter does |
 | All mixed in the rooms | 6% | |
 
-- **Chosen, provisional: the trough.** 150 mm deep, evenly spaced holes, about 2 kg each (ASSUMED). The gas falls as a wide curtain and takes in more air. The published entrainment of a free line plume is [0.11 ± 15%](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/what-is-the-entrainment-coefficient-of-a-pure-turbulent-line-plume/C67202107351BAD3AB502216A2A5531B); we used 0.10, and 0.07 along a wall. Measurements with a falling heavy gas were not found.
+- **Chosen, provisional: the trough. It is the best simple way found, but it does not reach the aim of 25% with any margin.** An earlier version of this report said 15%; that holds only for the first second, before gas lies on the floor. 150 mm deep, evenly spaced holes, about 2 kg each (ASSUMED).
+- **Where:** level under the whole box, whose floor opens into it, at least 1.5 m above the floor. The 3 m run along the wall and are longer than the unit (0.73 m), so the trough sticks out on both sides. Open at the top, holes all along the bottom, nothing under it down to the floor. The gas falls into the room as a curtain; it is not led outdoors. All numbers are for 0.49 kg out within one minute.
+- **The holes are not solved.** The gas may arrive pure or mixed with the air in the box. 55 cm² of holes spread pure gas well, with 9 cm of it standing in the trough, but a one-to-one mix would need 52 cm and runs over the rim. 200 cm² pass the mix at 4 cm, but pure gas is then only 7 mm deep, so a slight tilt sends it to one end. The gas falls as a wide curtain and takes in more air. The published entrainment of a free line plume is [0.11 ± 15%](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/what-is-the-entrainment-coefficient-of-a-pure-turbulent-line-plume/C67202107351BAD3AB502216A2A5531B); we used 0.10, and 0.07 along a wall. Measurements with a falling heavy gas were not found.
 - **No pipe joint indoors outside the box,** or it is 44% again. Joints and coil sit above the trough; the pipe leaves through a sleeve open to the outside.
 - **Water** from a blocked condensate drain drips through the holes: a drain at one end and a drip sensor. Whether the maker allows a box and ducts is not known.
 - **Test:** the same volume of carbon dioxide in an empty, aired house, nobody inside, with a meter read from outdoors.

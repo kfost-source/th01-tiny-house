@@ -37,6 +37,9 @@ def test_heating_the_tank_stays_under_the_relief_and_frost_valves():
 
 def test_every_drinking_pipe_empties_without_power():
     d = C.load(); assert C.undrained(d)[0] == []; d["nodes"]["DV-105"]["drain"] = False; assert C.undrained(d)[0]
+    d = C.load(); d["nodes"]["DV-106"]["drain"] = False; assert C.undrained(d)[0]
+    for gone in ("DV-103", "VB-101", "DV-104"):       # take one drain or air inlet away: the check must see it
+        d = C.load(); d["links"] = [l for l in d["links"] if gone not in l[:2]]; assert C.undrained(d)[0], gone
 
 
 def test_a_vacuum_breaker_never_guards_drinking_water():

@@ -9,7 +9,7 @@ PUBLISHED = [[-15.0, -8.3, 8.3], [1.82, 2.05, 2.93]]      # C, kW of heat of one
 def unit_kw(t): return 1.82 + (t + 15) * (2.05 - 1.82) / 6.7
 def unit_cop(t): return 2.07 + (t + 15) * .035             # our own slope, ASSUMED
 USABLE = {"new, both halves": 25.0, "aged, both halves": 17.0}      # kWh; about 12 to 13 from a full half (electrical), aged ASSUMED from 1 kW for 15 h with 100 W beside it
-CASES = {"both out, vent open a hand's width, 5 L/s": (0., 5.), "diesel out, 1 kW": (1000., 10.), "diesel out, 1.5 kW": (1500., 10.), "diesel out, 3 kW": (3000., 10.)}
+CASES = {"both out, vent open a hand's width, 5 L/s": (0., 5.), "diesel out, 1 kW": (1000., 10.), "diesel out, 1.5 kW": (1500., 10.), "diesel out, 2.25 kW": (2250., 10.), "diesel out, 3 kW": (3000., 10.)}
 
 
 def falls(t_out, watts, fresh, extra=1.0):

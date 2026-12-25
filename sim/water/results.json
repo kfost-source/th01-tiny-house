@@ -252,10 +252,10 @@
   "isolated_quick_valve_stuck_in_frost_s": 90,
   "spilled_l": 0.251,
   "burst": {
-   "both_valves_work": 0.97,
+   "both_valves_work": 2.99,
    "quick_valve_stuck_open": 8.258,
    "quick_valve_stuck_in_frost": 15.672,
-   "main_valve_stuck_open": 0.97,
+   "main_valve_stuck_open": 2.99,
    "both_stuck_l_per_minute": 12.71,
    "before_the_quick_valve": 8.258,
    "before_it_main_valve_stuck_l_per_minute": 12.71

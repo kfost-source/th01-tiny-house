@@ -11,6 +11,11 @@ no refrigerant indoors,0.0,water or air loop to a unit outdoors
 "trough 3 m long, 1.9 m up, along a wall",12.0,"half of it spills: 19, a quarter: 30, free of the wall: 6"
 "trough 4 m long, 1.5 m up, along a wall",13.0,"half of it spills: 20, a quarter: 31, free of the wall: 6"
 "trough 4 m long, 1.9 m up, along a wall",10.0,"half of it spills: 16, a quarter: 25, free of the wall: 5"
+"trough 3 m long, 1.5 m up, still rooms of 10.0 m2, gas on the floor drawn in again",25.0,"half of it spills: 34, a quarter: 47"
+"trough 3 m long, 1.5 m up, still rooms of 13.8 m2, gas on the floor drawn in again",22.0,"half of it spills: 31, a quarter: 44"
+"trough 3 m long, 1.5 m up, still rooms of 16.2 m2, gas on the floor drawn in again",21.0,"half of it spills: 30, a quarter: 43"
+holes of 55 cm2 in all,,"depth in the trough: pure gas 8.9 cm, mixed one to one with air in the box 52 cm"
+holes of 200 cm2 in all,,"depth in the trough: pure gas 0.7 cm, mixed one to one with air in the box 4 cm"
 all of it mixed in the rooms,6.0,
 "garden, fan on, sensor dead, 0 L/s of the return air from the rooms, garden 0 K warmer",29.0,0 = through the two openings only
 "garden, fan on, sensor dead, 80 L/s of the return air from the rooms, garden 0 K warmer",24.0,0 = through the two openings only
