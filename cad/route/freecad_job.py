@@ -19,7 +19,7 @@ def measure(sh):
     b = sh.optimalBoundingBox(False, False); corners, centers = [], []; seam = []
     for e in sh.Edges:
         (seam if e.isClosed() else corners).extend(vec(v.Point) for v in e.Vertexes)
-        if isinstance(e.Curve, Part.Circle): centers.append(vec(e.Curve.Center))
+        if not e.Degenerated and isinstance(e.Curve, Part.Circle): centers.append(vec(e.Curve.Center))
     uniq = lambda q: [list(t) for t in sorted({tuple(round(c, 6) for c in v) for v in q})]
     return dict(volume=sh.Volume, cg=vec(sh.CenterOfMass), box=[b.XMin, b.YMin, b.ZMin, b.XMax, b.YMax, b.ZMax], solids=len(sh.Solids), shells=len(sh.Shells), closed=bool(sh.isValid() and all(s.isClosed() for s in sh.Shells)), corners=uniq(corners), centers=uniq(centers), seam=uniq(seam))
 

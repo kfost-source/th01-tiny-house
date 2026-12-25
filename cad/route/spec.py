@@ -50,6 +50,11 @@ class Model:
     materials: dict = dataclasses.field(default_factory=dict)  # test parts only: materials that params does not have yet
 
 
+def corner(shape):
+    """A real corner of the part for its interface point: the first one by x, y, z."""
+    return min(tuple(round(c, 6) for c in v) for e in shape.edges() if e.geom_type.name == "LINE" for v in e.vertices())
+
+
 def swing(start, point, axis, degrees, steps=12):
     """Places of a hinged part on its way from start: a turn about a line through point (house axes)."""
     from build123d import Axis, Pos, Rotation, Location
