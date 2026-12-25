@@ -51,7 +51,7 @@ python tools/rebuild.py
 
 It checks the parameters, runs the tests, adds up the mass, repeats the budgets, rebuilds the CAD test parts, equipment and joints, compares the CAD copies, and exports the requirements. `--quick` runs only the first five steps and needs neither FreeCAD, Blender nor weather.
 
-The budgets need three years of hourly weather for five cities. [data/weather](data/weather/README.md) says where it comes from. What a rebuild on a clean machine really showed is in [the clean rebuild report](reports/gate-4/clean-rebuild.md).
+The budgets need three years of hourly weather for five cities. The files are in [data/weather](data/weather/README.md), with their source. What a rebuild on a clean machine really showed is in [the clean rebuild report](reports/gate-4/clean-rebuild.md).
 
 ## Evidence labels
 
