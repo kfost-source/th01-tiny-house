@@ -20,13 +20,13 @@ steps:      # clock: the first moment that waits for it. needs: earlier steps. w
   - {id: S06, clock: enter, needs: [S21]}
   - {id: S07, clock: enter, needs: [S06]}
   - {id: S08, clock: enter, needs: [S06], name: "Test buttons of alarms and breakers"}
-  # The owner's weight plan of 2026-12-25: 120 kg of belongings, table, benches and cords ride in the truck, all water is filled on arrival, the garden is drained for each move
+  # The owner's weight plan of 2026-12-25: 120 kg of belongings, table, benches and cords ride in the truck, the house water is filled on arrival. The garden keeps its water on the road (owner, 02:21 UTC the same day)
   - {id: S23, clock: home, needs: [ENTER], name: "Table, benches and cords from the truck, set up", today: [3, 6, 11], rule: "weight plan"}
   - {id: S12, clock: home, needs: [ENTER, S23]}
-  - {id: S09, clock: home, needs: [ENTER], wait: 36, name: "Hose on: 200 L for the tank and 155 L for the garden at 10 L a minute, somebody there", today: [1, 2, 3.5]}
+  - {id: S09, clock: home, needs: [ENTER], wait: 20, name: "Hose on: 200 L at 10 L a minute, somebody there", today: [1, 2, 3.5]}
   - {id: S10, clock: home, needs: ["S09+3"], name: "Knob to Arrival with somebody at the sinks: two-minute leak test, air out of the taps"}
   - {id: S13, clock: home, needs: [ENTER]}
-  - {id: S16, clock: home, needs: [S10], wait: 31, name: "Garden: open the top-up, 155 L at 5 L a minute; dosing machine out of parking"}
+  - {id: S16, clock: home, needs: [S10], name: "Garden: look at the level, top up what was lost; dosing machine out of parking"}
   - {id: S19, clock: home, needs: ["S09+0", S10, S12, S13, S16], name: "Knob to Home, look at the screen: air, heat, lamps, battery", today: [0.5, 1, 2], rule: "SYS-002"}
   - {id: S22, clock: night, needs: [S09], name: "Hose off, look at the tank", today: [1, 2, 3.5], rule: "SAF-11"}
   - {id: S24, clock: night, needs: [S04, CALM], name: "Screw prop under the neck, when somebody sleeps over the pin", today: [2, 4, 7], rule: "SAF-16, frame study"}

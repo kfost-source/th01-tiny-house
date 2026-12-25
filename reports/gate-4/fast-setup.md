@@ -9,17 +9,16 @@
 | Minutes, middle (8 out of 10) | **Today** | With F2, F4, F6, F7 (not adopted) | All changes (not adopted) |
 | --- | --- | --- | --- |
 | **One person, people may go in** | **42 (35 to 51)** | 37 (31 to 44) | 31 (26 to 36) |
-| **One person, Home mode** | **107 (93 to 123)** | 92 (81 to 105) | 86 (76 to 98) |
+| **One person, Home mode** | **76 (62 to 92)** | 61 (50 to 74) | 55 (45 to 67) |
 | Two people, people may go in | **41 (34 to 49)** | 36 (30 to 43) | 30 (25 to 35) |
-| Two people, Home mode | **95 (83 to 108)** | 83 (73 to 93) | 76 (69 to 86) |
+| Two people, Home mode | **64 (52 to 77)** | 52 (42 to 62) | 45 (38 to 55) |
 
-- **The weight plan the owner chose on 2026-12-25 adds nothing before people may go in, and about 40 minutes before Home mode:**
+- **The weight plan the owner chose on 2026-12-25** (belongings ride in the truck, house water is filled on arrival, the garden keeps its water) adds nothing before people may go in, and about 7 minutes before Home mode:
 
 | From the weight plan | When | Minutes, one person (ASSUMED) |
 | --- | --- | --- |
 | Table, benches and cords out of the truck | before Home mode | 6 (3 to 11) |
-| Garden filled again, 155 L at the 5 L a minute the pump gives | before Home mode | 31, no hands |
-| Drinking tank and garden by hose, 355 L at 10 L a minute | hose off later the same day | 36, somebody there |
+| House water by hose, 200 L at 10 L a minute | hose off later the same day | 20, somebody there |
 | 120 kg of belongings out of the truck, about eight trips | later the same day | 16 (9 to 28) |
 
 - **Why not 20: a safety rule was missing from every earlier list.** After the truck engine has run at the house, it must be aired for 10 minutes and the carbon monoxide meter read before anyone goes in (SAF-23). With all changes the truck is away after about 11 minutes, so nobody sets foot inside before about 22. A second person cannot shorten that wait. **The older figures of 35 minutes today and 23 with fixes were too low.**
@@ -37,7 +36,7 @@ SAF-17 lets the house stand without anchors only on dry, firm, level ground with
 | Full set first, dry daylight | 236 | 136 |
 | Full set first, **rain after dark** (the brief's own scenario) | 354 | 204 |
 
-On a calm day the anchors come after Home mode, but before bed: the whole list, belongings and all, then takes about 5.7 hours alone and 3.6 for two today. People arriving late will be tempted to skip them. **Until something faster is found: arrive by day, or sleep elsewhere that night.** Anchor points left in the ground at places the house returns to, each pulled again on arrival, could save more than every change below; the shell study decides.
+On a calm day the anchors come after Home mode, but before bed: the whole list, belongings and all, then takes about 5.2 hours alone and 3.1 for two today. People arriving late will be tempted to skip them. **Until something faster is found: arrive by day, or sleep elsewhere that night.** Anchor points left in the ground at places the house returns to, each pulled again on arrival, could save more than every change below; the shell study decides.
 
 ## What "Home mode" means
 
@@ -45,11 +44,10 @@ The brief: Arrival is "level, stabilize, deploy, check for leaks, connect, warm 
 
 | Before people may go in | Before Home mode | Before the night | Not needed for Home |
 | --- | --- | --- | --- |
-| Forecast gust, level on ramps, chocks, front legs locked, truck 10 m clear, fans on and **10 minutes of airing**, rear jacks, steps, meter below 9 ppm, every way out with its ladder, vents clear, alarms and breakers tested. **Anchors too, when ground or gust asks for them** | Table, benches and cords from the truck, hose on, leak test with somebody at the sinks, shore power if there is any, cupboards, drinking water in, garden filled and dosing machine running | Anchors, neck prop if somebody sleeps over the pin, tank full and hose off, belongings from the truck, phone check, plan for heat or cold, emergency cards | Eight ground panels, outside screens |
+| Forecast gust, level on ramps, chocks, front legs locked, truck 10 m clear, fans on and **10 minutes of airing**, rear jacks, steps, meter below 9 ppm, every way out with its ladder, vents clear, alarms and breakers tested. **Anchors too, when ground or gust asks for them** | Table, benches and cords from the truck, hose on, leak test with somebody at the sinks, shore power if there is any, cupboards, drinking water in, garden topped up and dosing machine running | Anchors, neck prop if somebody sleeps over the pin, tank full and hose off, belongings from the truck, phone check, plan for heat or cold, emergency cards | Eight ground panels, outside screens |
 
-- **"Growing" starts with plain water.** The dosing machine mixes at most 57 L in about 35 minutes, so full plant food for 155 L comes hours later.
-- **No water source near by, no Home mode:** the house now arrives dry.
-- **The clock counts people's work, not the machines' own time, except for filling the garden.** Hot water comes about 60 to 90 minutes after the heater starts. A cold house takes longer to warm; not studied here.
+- **No water source near by, no Home mode:** the house arrives without house water, except for the 12 L of sealed drinking water.
+- **The clock counts people's work, not the machines' own time.** Hot water comes about 60 to 90 minutes after the heater starts. A cold house takes longer to warm; not studied here.
 - **Leaving the ground panels for the next day needs a full battery on arrival.** The electrical study must confirm that for winter.
 - The newest frame study leaves the house at road height with most of its weight on the tyres. So levelling is done with ramps or pads under the wheels, and the light rear jacks only steady it (SIMULATED there, not yet reviewed).
 
@@ -69,7 +67,7 @@ Minutes saved for one person, until people may go in / until Home.
 
 **Together: about 20 kg and $1,600** (12 to 36 kg, $880 to $3,100). Nearly all ASSUMED.
 
-**Not adopted (coordinator, 2026-12-25):** five minutes until people may go in do not justify 20 kg while the house is over its weight limit. They stay an option for later. Kept is only what weighs nothing: the breakers together in one panel, every alarm button within reach. **So the times that hold are those in the first column: 42 and 107 minutes alone.**
+**Not adopted (coordinator, 2026-12-25):** five minutes until people may go in do not justify 20 kg while the house is over its weight limit. They stay an option for later. Kept is only what weighs nothing: the breakers together in one panel, every alarm button within reach. **So the times that hold are those in the first column: 42 and 76 minutes alone.**
 
 **Dropped:** automatic levelling with six legs (saves the ramps, about 3 minutes, but it lifts the wheels, which the frame does not allow, and the kit found is too weak); wide feet instead of anchors; testing alarms less often; going in before the airing is over.
 
@@ -77,7 +75,7 @@ Minutes saved for one person, until people may go in / until Home.
 
 ## What to do with SYS-002
 
-It stays **not met**, by our own wording and by the brief's. The 20 minutes come from the owner's brief, so only the owner can change them. Proposed to the requirements role, not applied: add the 10 minutes of airing and the meter reading to its list, and always report both clocks. A limit that three runs out of three would likely keep lies near the slow end: about 50 minutes until people may go in and 125 until Home.
+It stays **not met**, by our own wording and by the brief's. The 20 minutes come from the owner's brief, so only the owner can change them. Proposed to the requirements role, not applied: add the 10 minutes of airing and the meter reading to its list, and always report both clocks. A limit that three runs out of three would likely keep lies near the slow end: about 50 minutes until people may go in and 90 until Home.
 
 ## Checked, and what this does not cover
 
