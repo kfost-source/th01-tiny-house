@@ -25,7 +25,7 @@
 - **Off the grid** means the smallest garden, six roof panels, average of five cities, and a hookup on the 121 to 197 days a year when the house itself cannot do without (SIMULATED by the house twin). Plant work and seed are counted only for food that really grows. The eight ground panels would give more, but may not be used yet.
 - **There the garden is hardly worth its work:** machine, tests and laboratory cost nearly the same for 3 kg as for 46. **So for long stays off the grid there is a mode: shoots only,** loops and dosing machine at rest. By the house twin (SIMULATED, not reviewed) it gives about as much food as the garden above, for a quarter of the work and a twentieth of the money. The garden stays the one with eleven crops, at a post.
 - **The acid of the full garden:** one bottle lasts 28 days in hard water, not 16 as this page said before. Plan with that. Water from the dryers could make it about 80, only after a laboratory test for copper ([garden chemicals](../reports/gate-3/garden-chemicals.md)).
-- **Every three days, 10 minutes: empty the dosing machine's can,** only when a strip shows pH 7 or more, then put in 120 g of dissolved baking soda ([how](../reports/gate-3/dosing-rejects.md)).
+- **Every day, 5 minutes, not yet in the 59 minutes of the full garden: empty the dosing machine's can,** only when a strip shows pH 7 or more, then put in 120 g of dissolved baking soda ([how](../reports/gate-3/dosing-rejects.md)).
 
 **The two gardens at a post, side by side** (a year, CALCULATED):
 
