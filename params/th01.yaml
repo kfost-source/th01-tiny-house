@@ -6,7 +6,9 @@
 # Revision 10 changes to the gooseneck with a bed area over the truck, at concept level (DEC-020), the hot water of the water study (DEC-023), the shell joints (DEC-027) and a density for every material that will be drawn (DEC-026). The old bumper-pull's numbers are frozen in reports/gate-1/params-bumper-pull.yaml, and the studies made with it read that file. Revision 9 raises the weight limit from 10,000 to 12,500 lb and keeps what the drawn frame was checked for as its own number (DEC-019). Revision 8 puts in the redesigned axle mount, stronger axle tube and tyres (DEC-018). Revision 7 adds the backup heater and the kitchen duct (DEC-017) and the electricity of the rerun on floor plan B (DEC-007). Revision 6 applies the weight study (DEC-016). Revision 5 put in the sized chassis (DEC-015). Revision 4 added the floor plan (DEC-013). Revision 3 combined the five Gate 1 studies. The first baseline is frozen in reports/gate-0/params-gate0.yaml.
 # To rerun a study on it, set the environment variable TH01_PARAMS to that file.
 
-# Revision 14, 2026-12-25: finished floor 845 mm above the road (the drawn floor is 145 thick, 137 was counted), raised floor with it; lowest point is now the axle tubes, 238; the battery's measures by its maker's drawing (gate2/floor-pack b4895dac); 22 W for climate machines on standby. The axle place waits for frame version 1.
+# Revision 15, 2026-12-25: floor plan 5 as frozen (gate2/interior-short fffbbb7e; PLAN now means that version for the numbers that name it), frame version 1 (gate1/neck-frame ca3e7963, its last repairs still being checked), battery as frozen (gate2/floor-pack afbea51a), drinking tank 165 L (gate2/quick-drain), weights and hitch from the weight study run again with them. Not redone with it: energy, moisture, food, sway.
+
+# Revision 14, 2026-12-25: finished floor 845 mm above the road (the drawn floor is 145 thick, 137 was counted), raised floor with it; lowest point is now the axle tubes, 238; the battery's measures by its maker's drawing (gate2/floor-pack b4895dac); 22 W for climate machines on standby.
 
 # Revision 13, 2026-12-25: the battery of DEC-055, two finished MG RS230 low in the floor: energy, weight, sizes and places (battery_pack). Its frame, joints and pipes stay in sim/floor-pack/dec-055.yaml; where both name a number, this file counts. Weights, hitch load and skylight follow the weight study (ec00d00e) and floor plan 5; the axle place is not redone.
 
@@ -14,20 +16,20 @@
 # reports/gate-1/params-gooseneck-8600.yaml. PROVISIONAL, may still move: battery place, number and size, skylight, rear end and overall length, axles, hitch load, height of the neck, frame, windows and doors, every weight.
 
 # Revision 11, 2026-12-24: top towing speed 88 km/h (55 mph), decided by the owner (DEC-030); climate line for two units (DEC-029); lowest hitch share 18%; toilet 8 L/day and waste tank 120 L (DEC-023).
-meta: {project: TH-01, revision: 14, units: mm_kg_s, stage: Concept, date: 2026-12-24}
+meta: {project: TH-01, revision: 15, units: mm_kg_s, stage: Concept, date: 2026-12-24}
 
 limits:
   loaded_mass:      {value: 5670, unit: kg, max: 5670, owner: chief, label: SOURCED, basis: "owner decision of 2026-12-24, 12500 lb with everything aboard, DEC-019; was 10000 lb. The pound figure rules"}
   target_mass:      {value: 5103, unit: kg, max: 5103, owner: chief, label: CALCULATED, basis: "10% under the limit, 11250 lb, DEC-019; lighter tows farther and fits more trucks"}
   travel_width:     {value: 2438, unit: mm, max: 2438, owner: compliance, label: SOURCED, basis: "DEC-004; 96 in limit kept by some states, e.g. NY VTL 385; includes fenders and lamps"}
   travel_height:    {value: 4110, unit: mm, max: 4110, owner: compliance, label: SOURCED, basis: most US states}
-  overall_length:   {value: 7805, unit: mm, max: 8600, owner: chassis, label: CALCULATED, basis: "PROVISIONAL, rear end still open; front trim to rear guard, PLAN ends -2,600 and 5,205. The owner accepted 8,600 at most, DEC-012"}
+  overall_length:   {value: 7792, unit: mm, max: 8600, owner: chassis, label: CALCULATED, basis: "PROVISIONAL; front trim to rear guard and outdoor units, ends -2,587 and 5,205, floor plan 5, frozen (gate2/interior-short fffbbb7e). The owner accepted 8,600 at most, DEC-012"}
   tow_speed:        {value: 88, unit: km/h, max: 88, owner: chief, label: SOURCED, basis: "owner decision of 2026-12-24, 55 mph at most, DEC-030; was 105 km/h in the brief"}
-  tongue_fraction_min: {value: 0.18, shown_min: 0.188, unit: "-", owner: chassis, label: SIMULATED, basis: "sway study of the shorter gooseneck, reviewed: axles 5.67 m behind the pin, 88 km/h at most. A scale must SHOW 18.8% or more. Weigh on level ground, one degree shifts about 20 kg"}
+  tongue_fraction_min: {value: 0.18, shown_min: 0.188, unit: "-", owner: chassis, label: SIMULATED, basis: "sway study of the shorter gooseneck, reviewed: axles 5.67 m behind the pin, 88 km/h at most; no run at 5.63 is known here. A scale must SHOW 18.8% or more. Weigh on level ground, one degree shifts about 20 kg"}
   mass_margin_pdr:  {value: 0.10, unit: "-", owner: chief, label: SOURCED, basis: owner brief}
 
 chassis:
-  axle_tube_low_z:  {value: 238, unit: mm, owner: chassis, label: CALCULATED, basis: "underside of the axle tubes over the road, tubes z 238 to 390, lowest point of the house without the wheels; was 284, where they overlapped the rails (trailer thread, 2026-12-25)"}
+  axle_tube_low_z:  {value: 230, unit: mm, owner: chassis, label: CALCULATED, basis: "underside of the axle tubes over the road, tubes z 230 to 382, lowest point of the house without the wheels, tolerance 5; chassis/frame-v1.yaml"}
   design_mass:      {value: 4536, unit: kg, max: 4536, owner: chassis, label: CALCULATED, basis: "weight at which a frame was last analysed in detail: the old bumper-pull, DEC-015 and DEC-018. Not a rating and not the project limit. The gooseneck frame is only sized at concept level; raise this when it has been checked in detail"}
 
 shell:
@@ -35,15 +37,15 @@ shell:
   body_width:       {value: 2420, unit: mm, max: 2420, owner: structures, label: SOURCED, basis: "owner decision DEC-004, 2026-12-24; largest finished width over cladding, under the 8 ft federal size test"}
   wall_height:      {value: 2700, unit: mm, owner: structures, label: ASSUMED}
   body_front_x:     {value: 2300, unit: mm, owner: chassis, label: CALCULATED, basis: "pin to the front wall of the lower body, outside; PLAN, pin at -2,437"}
-  raised_front_x:   {value: -150, unit: mm, owner: structures, label: CALCULATED, basis: "front wall of the raised part, outside, ahead of the pin; PLAN, deck starts at -2,450 inside. Trim reaches -163"}
-  raised_floor:     {value: 1908, unit: mm, owner: structures, label: CALCULATED, basis: "raised floor above the road; 845 and the 1,063 of PLAN, stairs unchanged. The neck has to follow by 8 mm: trailer to confirm"}
-  raised_headroom:  {value: 1377, unit: mm, owner: structures, label: CALCULATED, basis: "sit up, not stand; PLAN, 2,440 less 1,063"}
+  raised_front_x:   {value: -150, unit: mm, owner: structures, label: CALCULATED, basis: "front wall of the raised part, outside, ahead of the pin; PLAN, deck starts at -2,450 inside. Outside with trim -150, as in floor plan 5"}
+  raised_floor:     {value: 1994, unit: mm, owner: structures, label: CALCULATED, basis: "raised floor above the road; 845 and 1,149, floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
+  raised_headroom:  {value: 1291, unit: mm, owner: structures, label: CALCULATED, basis: "sit up, not stand; 2,440 less 1,149, floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
   raised_area:      {value: 5.3, unit: m2, owner: industrial_design, label: CALCULATED, basis: "PLAN, 2,450 by 2,146 inside"}
   wall_core:        {value: 135, unit: mm, owner: building_physics, label: CALCULATED, basis: "walls and floor, two bonded boards; DEC-005"}
   roof_core:        {value: 120, unit: mm, owner: building_physics, label: CALCULATED, basis: DEC-005}
   wall_skin_outside: {value: 1.2, unit: mm, owner: structures, label: CALCULATED, basis: DEC-005}
   wall_skin_inside: {value: 0.8, unit: mm, owner: structures, label: CALCULATED, basis: DEC-005}
-  opaque_area:      {value: 74, unit: m2, owner: building_physics, label: CALCULATED, basis: "hand sum on the outer faces: floor 12, deck underside 6, roof 18, sides 35, ends 13, less windows, skylight and door 10; PLAN"}
+  opaque_area:      {value: 75, unit: m2, owner: building_physics, label: CALCULATED, basis: "hand sum on the outer faces: floor 12, deck underside 6, roof 18, sides 36, ends 13, less windows, skylight and door 10; 1 more since the garden window is shorter, floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
   floor_area:       {value: 10.0, unit: m2, owner: industrial_design, label: CALCULATED, basis: "PLAN, 4,676 by 2,146 inside, stairs not taken off"}
   u_opaque:         {value: 0.30, unit: W/m2K, max: 0.30, owner: building_physics, label: ASSUMED, basis: target}
   joint_mass:       {value: 73, unit: kg, owner: structures, label: CALCULATED, basis: "glass-fibre angles and glue at the panel edges, INSIDE the shell line of the mass budget, which holds about 68 for them; DEC-027, reports/gate-1/shell-joints.md, concept level"}
@@ -56,33 +58,33 @@ shell:
   furniture_gap:    {value: 20, unit: mm, owner: structures, label: ASSUMED, basis: "air gap behind furniture over wheel covers and in outer corners; DEC-027, reports/gate-1/shell-joints.md, concept level"}
   joint_allowance:  {value: 0.20, unit: "-", owner: building_physics, label: ASSUMED}
 
-layout:                           # PLAN = cad/route/plans/gooseneck-7400.yaml, first version
-  axle_x:           {value: 5670, unit: mm, owner: chassis, label: SIMULATED, basis: "PROVISIONAL; axle centre behind the pin, PLAN and the sway study of the shorter gooseneck; set it after weighing"}
-  tongue_load:      {value: 1160, unit: kg, max: 1250, shown_max: 1225, owner: chassis, label: CALCULATED, basis: "PROVISIONAL, 1,150 to 1,175 kg, about 21%, by the weight study with the battery of DEC-055 (ec00d00e, PR 100). True load at most 1,250 kg by a frame that is still being repaired; a scale must SHOW 1,225 kg (2,700 lb) or less. Sway sets no upper share"}
+layout:                           # PLAN = cad/route/plans/gooseneck-7400.yaml; numbers taken from the frozen fifth version say "floor plan 5"
+  axle_x:           {value: 5610, unit: mm, owner: chassis, label: CALCULATED, basis: "PROVISIONAL; planned middle of the two axles behind the pin (project lead, 2026-12-25), 20 ahead of the 5,630 in chassis/frame-v1.yaml, which is all the battery ring allows; it keeps the hitch load down. Drilled only after weighing the bare house. Sway not run there"}
+  tongue_load:      {value: 1217, unit: kg, max: 1250, shown_max: 1225, owner: chassis, label: CALCULATED, basis: "PROVISIONAL, no room to spare: a scale may show 1,225 kg (2,700 lb). 21.4% of the middle weight of 5,675 kg, rough range 1,140 to 1,300, sim/weight/chosen/balance.py with floor plan 5 and the axles at 5,610; at 5,630 it would be about 1,233. True load at most 1,250 kg by a frame that is not proven. Sway sets no upper share"}
   floor_above_road: {value: 845, unit: mm, owner: chassis, label: CALCULATED, basis: "finished floor: top of the rails 699.5 and a drawn floor of 145; was 837 with 137 (trailer thread, 2026-12-25). Ride height ASSUMED"}
-  bath_length:      {value: 1140, unit: mm, owner: water, label: CALCULATED, basis: "clear, at the front; PLAN, to the bath wall"}
+  bath_length:      {value: 1180, unit: mm, owner: water, label: CALCULATED, basis: "clear, at the front, to the bath wall at x 1,180; floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
   bed_length_x:     {value: 2030, unit: mm, owner: industrial_design, label: CALCULATED, basis: "the bed on the raised part, lengthwise; PLAN"}
   door_x:           {value: 1040, unit: mm, owner: structures, label: CALCULATED, basis: "front edge of the door opening from the inside of the front wall, curb side; PLAN"}
-  door_opening:     {value: 760, unit: mm, owner: structures, label: CALCULATED, basis: "finished hole; PLAN"}
-  skylight_y:       {value: 92, unit: mm, owner: structures, label: CALCULATED, basis: "PROVISIONAL; nearest edge of the skylight hole from the sun-side inner wall; PLAN"}
-  machine_x:        {value: 3616, unit: mm, owner: garden, label: CALCULATED, basis: "front edge of the dosing machine, now on the sun side; PLAN"}
+  door_opening:     {value: 906, unit: mm, owner: structures, label: CALCULATED, basis: "finished hole, DEC-049, 813 clear; floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
+  skylight_y:       {value: 89, unit: mm, owner: structures, label: CALCULATED, basis: "PROVISIONAL; nearest edge of the skylight hole from the sun-side inner wall; floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
+  machine_x:        {value: 3206, unit: mm, owner: garden, label: CALCULATED, basis: "front edge of the dosing machine, sun side, to 4,203; floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
 
-battery_pack:                     # DEC-055, sim/floor-pack/dec-055.yaml at b4895dac. x from the inside of the front wall to the rear (add 2,437 for the distance behind the pin), y from the inside of the sun-side wall, z over the road
+battery_pack:                     # DEC-055, sim/floor-pack/dec-055.yaml at afbea51a. x from the inside of the front wall to the rear (add 2,437 for the distance behind the pin), y from the inside of the sun-side wall, z over the road
   count:            {value: 2, unit: "-", owner: electrical, label: SOURCED, basis: "DEC-055"}
   energy_each:      {value: 11.8, unit: kWh, owner: electrical, label: SOURCED, basis: "maker's data sheet, DEC-055"}
   mass_each:        {value: 95, unit: kg, owner: electrical, label: SOURCED, basis: "maker's data sheet, DEC-055"}
   length_x:         {value: 658, unit: mm, owner: electrical, label: SOURCED, basis: "maker's drawing MG2000151A rev. A as read by the pack study: box 549, sockets 71 ahead of it, gas outlet 38 behind it; the data sheet's 653 leaves out the outlet. Power plugs reach about 61 further forward"}
   width_y:          {value: 389, unit: mm, owner: electrical, label: SOURCED, basis: "maker's data sheet, DEC-055"}
   height_z:         {value: 288, unit: mm, owner: electrical, label: SOURCED, basis: "maker's data sheet, DEC-055"}
-  front_x:          {value: 2741, unit: mm, owner: electrical, label: CALCULATED, basis: "both batteries, tips of the front sockets; the steel boxes run from 2,812 to 3,361, gas outlets end at 3,399"}
+  front_x:          {value: 2763, unit: mm, owner: electrical, label: CALCULATED, basis: "both batteries, tips of the front sockets; the steel boxes run from 2,834 to 3,383, gas outlets end at 3,421"}
   battery_1_y:      {value: 634.5, unit: mm, owner: electrical, label: CALCULATED, basis: "sun-side face of the battery nearer the sun side"}
   battery_2_y:      {value: 1122.5, unit: mm, owner: electrical, label: CALCULATED, basis: "sun-side face of the other one; the 99 between them stay empty"}
   underside_z:      {value: 354.5, unit: mm, owner: electrical, label: CALCULATED, basis: "both batteries"}
   bay_front_x:      {value: 2584, unit: mm, owner: electrical, label: CALCULATED, basis: "front of the front cross tube"}
   bay_rear_x:       {value: 3732, unit: mm, owner: electrical, label: CALCULATED, basis: "rear of the rear cross tube"}
   fire_floor_top_z: {value: 689.5, unit: mm, owner: electrical, label: CALCULATED, basis: "41 thick, 10 of air to the floor of the house"}
-  guard_low_z:      {value: 283.5, unit: mm, owner: electrical, label: CALCULATED, basis: "lowest point under the battery; the axle tubes hang 45 lower since they moved"}
-  middle_x:         {value: 3070, unit: mm, owner: electrical, label: CALCULATED, basis: "centre of mass of the whole 515 kg"}
+  guard_low_z:      {value: 283.5, unit: mm, owner: electrical, label: CALCULATED, basis: "lowest point under the battery; the axle tubes hang 53 lower"}
+  middle_x:         {value: 3090, unit: mm, owner: electrical, label: CALCULATED, basis: "centre of mass of the whole 528 kg"}
 
 materials:
   skin:
@@ -128,9 +130,9 @@ materials:
     density:        {value: 840, unit: kg/m3, owner: materials, label: ASSUMED, basis: "from memory"}
 
 sun:
-  south_glass:      {value: 4.3, unit: m2, owner: building_physics, label: CALCULATED, basis: "sun side, holes of garden 2.78, bath 0.77 and bed 0.76; PLAN"}
+  south_glass:      {value: 3.68, unit: m2, owner: building_physics, label: CALCULATED, basis: "sun side, holes of garden 2.15, bath 0.77 and bed 0.76; floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
   skylight:         {value: 1.72, unit: m2, owner: building_physics, label: CALCULATED, basis: "PROVISIONAL; floor plan 5, was 1.88; DEC-006 asks for 2.00"}
-  other_glass:      {value: 2.45, unit: m2, owner: building_physics, label: CALCULATED, basis: "holes of rear 1.18, kitchen 0.50 and bed 0.76; PLAN"}
+  other_glass:      {value: 2.23, unit: m2, owner: building_physics, label: CALCULATED, basis: "holes of rear glass door 1.47 and bed 0.76; floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
   u_window:         {value: 0.9, unit: W/m2K, max: 0.9, owner: building_physics, label: ASSUMED}
   shgc_south:       {value: 0.50, unit: "-", min: 0.50, owner: building_physics, label: ASSUMED}
 
@@ -138,7 +140,7 @@ air:
   fresh_air:        {value: 15, unit: L/s, owner: climate, label: ASSUMED}
   heat_recovery:    {value: 0.75, unit: "-", owner: climate, label: ASSUMED}
   leakage:          {value: 0.2, unit: 1/h, owner: climate, label: ASSUMED}
-  volume:           {value: 31.7, unit: m3, owner: climate, label: CALCULATED, basis: "inside, furniture not taken off, raised part 7.2; PLAN"}
+  volume:           {value: 31.3, unit: m3, owner: climate, label: CALCULATED, basis: "inside, furniture not taken off, raised part 6.8; floor plan 5, frozen (gate2/interior-short fffbbb7e)"}
 
 moisture:
   plant_vapor:      {value: 19.0, unit: L/day, owner: crop, label: ASSUMED}
@@ -186,22 +188,22 @@ garden:
       yield_high:   {value: 160, unit: g/day, owner: crop, label: ASSUMED}
 
 mass_budget:
-  chassis:          {value: 1597, unit: kg, owner: chassis, label: CALCULATED, basis: "frame 1,580 likely after its review, 1,450 to 1,760; the mean of the three is taken; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
-  shell:            {value: 921, unit: kg, owner: structures, label: CALCULATED, basis: "skins and foam 640, edge angles 66, frames of openings 63, glue 37, hard points 42, corner patches and rear bars 41, finish 20, roof anchors 12; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
+  chassis:          {value: 1625, unit: kg, owner: chassis, label: CALCULATED, basis: "frame 1,610 likely, 1,475 to 1,790, trailer study, final file still to come; the mean of the three is taken; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
+  shell:            {value: 957, unit: kg, owner: structures, label: CALCULATED, basis: "skins and foam 645, edge angles 66, frames of openings 63, glue 37, hard points 42, corner patches and rear bars 41, garden floor plates 31, finish 20, roof anchors 12; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
   raised_part:      {value: 57, unit: kg, owner: structures, label: ASSUMED, basis: "ladders, handrail, vent and duct 37, deck lining, wiring and heating 20; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
-  windows_doors:    {value: 361, unit: kg, owner: building_physics, label: ASSUMED, basis: "windows and rear glass door 220, skylight glass 58, front door 33, screens, blind, curtain, bars and hinges 50; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
-  battery:          {value: 515, unit: kg, owner: electrical, label: CALCULATED, basis: "at least; two batteries 190, the rest frame, guard, fire floor, shields, gas pipes, cables; DEC-055, sim/floor-pack/dec-055.yaml at 8b3dbcbd, hand sums, PROVISIONAL. Some fire and power parts may also stand in other lines; the weight study settles that"}
+  windows_doors:    {value: 345, unit: kg, owner: building_physics, label: ASSUMED, basis: "windows and rear glass door 204, skylight glass 58, front door 33, screens, blind, curtain, bars and hinges 50; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
+  battery:          {value: 528, unit: kg, owner: electrical, label: CALCULATED, basis: "two batteries 190, the rest frame, cradles, guard, fire floor, shields, gas pipes, cables; DEC-055, sim/floor-pack/dec-055.yaml at afbea51a, hand sums, PROVISIONAL"}
   solar:            {value: 197, unit: kg, owner: electrical, label: CALCULATED, basis: "six roof and eight ground panels with mounts; anchors are in small_items; sim/weight/chosen/items.yaml of 2026-12-25 less the owner's plan, PROVISIONAL"}
   power_wiring:     {value: 177, unit: kg, owner: electrical, label: ASSUMED, basis: "cables, fuses and rack 139, inverters 50, capacitors 12, less 16 for shorter routes and 8 for cords in the truck; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
-  climate:          {value: 184, unit: kg, owner: climate, label: ASSUMED, basis: "two units and dehumidifier 91, ducts, fans and exchanger 87, gas sensors and mixing fans 6; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
-  water_system:     {value: 184, unit: kg, owner: water, label: ASSUMED, basis: "tanks, pumps, pipes, filters, heater 176, rear dirty tank moved and spare pump 8; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
+  climate:          {value: 194, unit: kg, owner: climate, label: ASSUMED, basis: "two units and dryer 96, ducts, fans and exchanger 87, gas sensors, gas fans, garden fan, ceiling fans and alarm boxes 11; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
+  water_system:     {value: 189, unit: kg, owner: water, label: ASSUMED, basis: "tanks, pumps, pipes, filters, heater 181, rear dirty tank moved and spare pump 8; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
   bathroom:         {value: 60, unit: kg, owner: water, label: ASSUMED, basis: "shower, basin, toilet, fan; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
-  garden_doser:     {value: 378, unit: kg, owner: crop, label: CALCULATED, basis: "dosing machine 162.5 empty, its base and side walls 44, trays and lamps 114, garden panes 46, chemicals run low 12; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
+  garden_doser:     {value: 377, unit: kg, owner: crop, label: CALCULATED, basis: "dosing machine 162.5 empty, its base, side walls and can 47, trays and lamps 101, garden front closed up to the ceiling 55, chemicals run low 12; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
   interior:         {value: 408, unit: kg, owner: industrial_design, label: ASSUMED, basis: "furniture 196, bed 36, kitchen 88, floor covering 23, entry and rear steps, fire board and drawers 50, unlisted 20, frame under the power bay 12, less 17 for table and stools in the truck; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
   automation:       {value: 42, unit: kg, owner: software, label: ASSUMED, basis: "controls and network 35, level unit 7; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
   safety:           {value: 65, unit: kg, owner: safety, label: ASSUMED, basis: "linked alarms, bedding, hob cut-off and bed door 39, alarms and extinguishers 25, eye rinse 2; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
   rear_guard_tape:  {value: 35, unit: kg, owner: chassis, label: ASSUMED, basis: "rear guard and reflective tape; sim/weight/chosen/items.yaml of 2026-12-25 less the owner's plan, PROVISIONAL"}
-  small_items:      {value: 162, unit: kg, owner: chief, label: ASSUMED, basis: "plants, wet root media and water in full channels 86, heated covers, outside doors, wheel covers and small parts 69, half of the panel anchors 7; sim/weight/chosen/items.yaml at ec00d00e (PR 100) less the owner's plan, PROVISIONAL"}
+  small_items:      {value: 153, unit: kg, owner: chief, label: ASSUMED, basis: "plants, wet root media and water in full channels 77, heated covers, outside doors, wheel covers and small parts 69, half of the panel anchors 7; sim/weight/chosen/items.yaml with floor plan 5, less the owner's plan, PROVISIONAL"}
 load_budget:
   travel_water:     {value: 27, unit: kg, owner: water, label: ASSUMED, basis: "garden tanks 25 L and 2 that stay in the drinking tank; channels are counted with the plants in small_items. Drinking tank and both waste tanks empty on the road, DEC-040"}
   cargo:            {value: 150, unit: kg, owner: chief, label: ASSUMED, basis: "270 for two, of which 120 rides in the truck on every move, DEC-040"}
@@ -240,7 +242,7 @@ water:
   toilet:           {value: 8, unit: L/day, owner: water, label: ASSUMED, basis: "gravity toilet, likely 6 to 14; tanks are sized for 12; checked by a separate reviewer, DEC-023"}
   cleaning:         {value: 2, unit: L/day, owner: water, label: ASSUMED}
   vapor_recovered:  {value: 18.1, unit: L/day, owner: climate, label: SIMULATED, basis: "OLD bumper-pull body, not rerun for this house. DEC-007 with the damper shut, average of five cities"}
-  tank_fresh:       {value: 200, unit: L, owner: water, label: ASSUMED}
+  tank_fresh:       {value: 165, unit: L, owner: water, label: ASSUMED, basis: "floor plan 5 and gate2/quick-drain; was 200. About 2.3 days of everyday use, 2.7 with two carried canisters of 15 L (plumbing, CALCULATED)"}
   tank_grey:        {value: 120, unit: L, owner: water, label: ASSUMED, basis: "see gaps C-06 and C-07"}
   tank_waste:       {value: 120, unit: L, owner: water, label: ASSUMED, basis: "sized for 12 L/day of flush water, checked by a separate reviewer, DEC-023; was 80. Empty on the road (SAF-05)"}
   tank_catch:       {value: 25, unit: L, owner: water, label: ASSUMED, basis: "water caught from the air, DEC-007"}

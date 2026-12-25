@@ -1,17 +1,17 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Share on the hitch and weight ahead of the neck riser, by hand positions. Likely weights after the owner's plan. CALCULATED from ASSUMED places: read it to one point either way.
-Places: middle of each item in mm from the inside of the front wall (layout version 3); the pin is 2,437 mm ahead of it. Frame in its own places, frame.py.
+Places: middle of each item in mm from the inside of the front wall (floor plan 5, gate2/interior-short fffbbb7e); the pin is 2,437 mm ahead of it. Frame in its own places, frame.py.
 Run:  python sim/weight/chosen/balance.py"""
 import weights as W, frame as F
 
-PIN, AXLE, LINE = 2437, 5.63, 1.92
+PIN, AXLE, LINE = 2437, 5.61, 1.92
 SHELL = 1430                                                  # 74% lower shell at 2,338, 26% deck shell at -1,225
-X = {"skins": SHELL, "battery system": 3100, "belongings": 2623, "windows": 1911, "other furniture": 2300, "tanks, pumps": 3060, "dosing machine\0": 4138, "cables": 2720, "trays, shelves": 2800, "ground panels with": 2590,
-     "climate units": 1877, "roof panels": 800, "plants": 3000, "heated covers": 3000, "ducts": 1200, "edge angles": SHELL, "frames round": 2000, "bathroom": 565, "skylight": 2638, "glue": SHELL, "inverters": 2775, "water on": 2200,
-     "hard points": SHELL, "garden panes": 2590, "corner patches": SHELL, "dosing machine base": 4138, "bed\0": -1405, "rear guard": 4776, "worktop": 4000, "controls": 2038, "kitchen board": 4100, "front door": 1493, "fridge": 3628,
-     "fire steps": 0, "alarms": 2038, "floor covering": 2000, "ladders": 600, "sun screens": 2590, "outside finish": SHELL, "deck lining": -1300, "interior parts": 2038, "chemicals": 370, "ground panel anchors": 2590, "two roof anchors": 1000,
-     "frame under": 2775, "garden blind": 2590, "eye rinse": 2000, "level unit": 2000, "hinges": 1000, "wool": 0, "reflecting": 2590, "entry steps": 1493, "fire board": 3500, "capacitors": 2775, "bars, flap": -1450, "gas sensors": 2000, "rear dirty": 3500}
-OUT = {"120 of": 2037, "shorter": 2720, "table": 1700, "drinking": 2725, "shore": 2500, "anchors": 2590, "garden chem": 370}   # what leaves the house, and from where; 150 kg of belongings stay as in the loading plan
+X = {"skins": SHELL, "battery system": 3090, "belongings": 2181, "windows": 1766, "other furniture": 1900, "tanks, pumps": 3230, "dosing machine\0": 3704, "cables": 2230, "trays, shelves": 2607, "ground panels with": 2365,
+     "climate units": 3980, "roof panels": 800, "plants": 2720, "heated covers": 3000, "ducts": 1200, "edge angles": SHELL, "frames round": 2000, "bathroom": 565, "skylight": 2626, "glue": SHELL, "inverters": 2775, "water on": 2200,
+     "hard points": SHELL, "garden panes": 2366, "corner patches": SHELL, "dosing machine base": 3704, "bed\0": -1405, "rear guard": 4971, "worktop": 4000, "controls": 1540, "kitchen board": 4100, "front door": 1493, "fridge": 3628,
+     "fire steps": 0, "alarms": 2038, "floor covering": 2000, "ladders": 600, "sun screens": 2590, "outside finish": SHELL, "deck lining": -1300, "interior parts": 2038, "chemicals": 370, "ground panel anchors": 2365, "two roof anchors": 1000,
+     "frame under": 2775, "garden blind": 2590, "eye rinse": 2000, "level unit": 2000, "hinges": 1000, "wool": 0, "reflecting": 2590, "entry steps": 1493, "fire board": 3500, "capacitors": 2775, "bars, flap": -1450, "gas sensors": 3500, "garden floor": 2486, "patches at": 610, "rear dirty": 3500}
+OUT = {"120 of": 2037, "shorter": 2230, "table": 1700, "drinking": 2725, "shore": 2500, "anchors": 2365, "garden chem": 370}   # what leaves the house, and from where; 150 kg of belongings stay, middle at 2,297 as in floor plan 5; the loading plan has them near 2,700, about 10 kg less on the hitch
 
 
 def find(table, name): hit = [x for k, x in table.items() if (name + "\0").startswith(k)]; assert len(hit) == 1, (name, hit); return (hit[0] + PIN) / 1000
@@ -33,5 +33,5 @@ def ahead():
 
 if __name__ == "__main__":
     r = house(); m = sum(q[0] for q in r); s = share(r); a = ahead()
-    print(f"likely {m:.0f} kg, share on the hitch {s:.1%}, {s * m:.0f} kg; steadier in a range: all house parts 100 mm further back {share([(q, x + .1) for q, x in r[:len(W.I) - 1]] + r[len(W.I) - 1:]):.1%}, 100 mm forward {share([(q, x - .1) for q, x in r[:len(W.I) - 1]] + r[len(W.I) - 1:]):.1%}")
+    mid = W.judge(W.draws([[], False]))["middle"]; print(f"likely {m:.0f} kg, share on the hitch {s:.1%}, {s * m:.0f} kg; at the middle weight of {mid:.0f} kg {s * mid:.0f} kg; steadier in a range: all house parts 100 mm further back {share([(q, x + .1) for q, x in r[:len(W.I) - 1]] + r[len(W.I) - 1:]):.1%}, 100 mm forward {share([(q, x - .1) for q, x in r[:len(W.I) - 1]] + r[len(W.I) - 1:]):.1%}")
     print("ahead of the riser line 1.92 m behind the pin: " + ", ".join(f"{k} {v:.0f}" for k, v in a.items()) + f", together {sum(a.values()):.0f} kg")

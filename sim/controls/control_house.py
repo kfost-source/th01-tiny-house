@@ -21,7 +21,7 @@ LAST = .05                                                    # a voltage relay 
 FUEL_KWH = 40.0                                               # heat in the 5 L on board: 5.9 L gave 48 kWh in DEC-017
 VOLTS = [(0, 44.8), (.05, 48.5), (.1, 50.2), (.2, 51.2), (.5, 52.4), (.9, 53.2), (1, 53.6)]      # 16 cells in series, lightly loaded; shape ASSUMED
 TANK, CAP = L.TANKS, P["limits"]["loaded_mass"]["value"]
-EMPTY_KG = sum(v["value"] for v in P["mass_budget"].values()) + P["load_budget"]["cargo"]["value"]       # house with belongings and empty tanks, from the shared numbers
+EMPTY_KG = .90 * CAP                                          # house with cargo and no water, a share of the cap so that it follows the shared number
 LOOP = ("jacks_up", "panels_in", "shore_off")
 
 

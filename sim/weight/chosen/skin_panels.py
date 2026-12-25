@@ -1,13 +1,13 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Skins and foam of the chosen gooseneck, summed panel by panel. Sizes: plan file of the layout, second version (gate2/interior-short af72790), kitchen window closed.
+"""Skins and foam of the chosen gooseneck, summed panel by panel. Sizes: plan file of the layout, fifth version, frozen (gate2/interior-short fffbbb7e), kitchen window closed.
 Areas are taken at the middle of each panel's thickness: for butted panels that times the thickness is exactly the material. Glued angles, edge frames, patches and skin glue have their own lines in items.yaml.
 Build: DEC-005, floor with 20 mm of firmer foam under a 3.0 mm skin (reports/gate-1/weight-savings.md) and sim/deck-shell/house.yaml (gate2/deck-shell). Run: python sim/weight/chosen/skin_panels.py"""
 import numpy as np
 W, L, H, DECK, DROP = 2.146, 4.676, 2.440, 2.450, 1.149                       # inside width, lower length, height; deck length, deck floor above lower floor, m
 XPS, PVC, SKIN, MID = 33, 48, 1900, .35                                       # kg/m3 SOURCED, SOURCED, ASSUMED (a G10/FR4 sheet at a dealer: 0.069 lb/in3 = 1,910, SOURCED); glue between two boards kg/m2, ASSUMED
 B = {"wall": (.135, XPS, 2.0, MID), "roof": (.120, PVC, 2.0, 0), "floor": (.135, (115 * XPS + 20 * PVC) / 135, 4.2, 2 * MID), "deck floor": (.065, PVC, 2.4, 0), "wheel cover": (.040, PVC, 2.0, 0)}      # core m, density, both skins mm, middle glue
-OPEN = {"garden window": (1.85, 1.5), "bath window": (.66, 1.18), "bed window sun": (.95, .8), "bed window door side": (.95, .8), "rear glass door": (.76, 1.93), "front door": (.906, 2.05), "bay hatch": (.8, .9)}
-SKY = 1.848 * .941; WHEEL = (1.8, .252, .172)                                 # wheel box: length, inward, height, m
+OPEN = {"garden window": (1.435, 1.5), "bath window": (.66, 1.18), "bed window sun": (.95, .8), "bed window door side": (.95, .8), "rear glass door": (.76, 1.93), "front door": (.906, 2.05), "bay hatch": (.8, .9)}
+SKY = 1.824 * .941; WHEEL = (1.8, .252, .172)                                 # wheel box: length, inward, height, m
 
 
 def thick(z): return B[z][0] + B[z][2] / 1000
