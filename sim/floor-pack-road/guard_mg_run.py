@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Slow push on the whole guard under the two MG batteries, plastic, large movements, CalculiX. NEVER RUN when written (2026-12-25): only mesh, loads and the reading of a made-up result were checked.
+"""Slow push on the whole guard under the two MG batteries, plastic, large movements, CalculiX. Run on the project's computer 2026-12-25: 22 of 26 pass (rerun/guard_mg.txt). Version 3: guard_mg3_run.py.
   python sim/floor-pack-road/guard_mg_run.py            all runs of both thicknesses, two at a time, writes rerun/guard_mg.txt
   python sim/floor-pack-road/guard_mg_run.py 2.5        only the guard of that sheet: 2.5 (chosen) or 2
   python sim/floor-pack-road/guard_mg_run.py write      only writes the input files to rerun/guard_mg/, no solver
@@ -32,8 +32,8 @@ def cases(w):
             "jack, painted middle, both inner rear sleeves lost": (352, 463, 80, 45, 0, (5, 6), False, False), "jack at the worst place, sleeve 1 lost": (390, r, 50, 45, 0, (1,), False, False)}
 
 
-def cells(cuts, h):
-    v = []
+def cells(cuts, h, extra=()):
+    cuts = sorted(cuts); cuts = cuts + [q for q in extra if cuts[0] < q < cuts[-1] and min(abs(q - c) for c in cuts) > 1.]; v = []
     for q in sorted(cuts):
         if not v or q - v[-1] > .6: v.append(q)
     return np.array([v[0], *[q for a, b in zip(v, v[1:]) for q in np.linspace(a, b, max(1, int(np.ceil((b - a) / h - .01))) + 1)[1:]]])
@@ -44,11 +44,12 @@ def hold_at(i, lost):
     return x, y + (s * 23 if i in lost else 0)
 
 
-def deck(w, case, h=14.):
-    px, py, side, kN, along, lost, held, soft = cases(w)[case]; t, f = w["t"], w["foot"]; gap = w["pitch"] - f; sx, sy, every = w["slot"]; ys = [463 + (i - (w["n"] - 1) / 2) * w["pitch"] for i in range(w["n"])]
-    pads = [hold_at(i, lost) for i in range(8)]; slots = [(a, a + sx) for a in np.arange(65, 655, every)]; mids = [(a + b) / 2 for a, b in zip(ys, ys[1:])]
-    X = cells({0, LONG, px - side / 2, px + side / 2} | {q for s in FLATS + slots for q in s} | {x + s * 9 for x, _ in SLEEVES for s in (-1, 1)}, h)
-    Y = cells({0, 4, WIDE - 4, WIDE, py - side / 2, py + side / 2} | {c + s * q for c in ys for s in (-1, 1) for q in (f / 2, f / 2 - t)} | {c + s * sy / 2 for c in mids for s in (-1, 1)} | {y + s * 9 for _, y in pads for s in (-1, 1)}, h)
+def deck(w, case, h=14., C=None, sup=None, off=(), fine=False):
+    """C: other cases than cases(w). sup: other supports, each (x from, to, y from, to, kN/mm). off: supports that have let go. fine: cells of 3.5 mm round the push."""
+    px, py, side, kN, along, lost, held, soft = (C or cases(w))[case]; t, f = w["t"], w["foot"]; gap = w["pitch"] - f; sx, sy, every = w["slot"]; ys = [463 + (i - (w["n"] - 1) / 2) * w["pitch"] for i in range(w["n"])]
+    pads = [hold_at(i, lost) for i in range(8)]; spring = [q[4] for q in sup] if sup else SPRING; area = [q[:4] for q in sup] if sup else [(x - 9, x + 9, y - 9, y + 9) for x, y in pads]; near_x, near_y = ({v for v in np.arange(px - 35, px + 35.1, 3.5)}, {v for v in np.arange(py - 24.5, py + 24.6, 3.5)}) if fine else (set(), set()); slots = [(a, a + sx) for a in np.arange(65, 655, every)]; mids = [(a + b) / 2 for a, b in zip(ys, ys[1:])]
+    X = cells({0, LONG, px - side / 2, px + side / 2} | {q for s in FLATS + slots for q in s} | {x + s * 9 for x, _ in SLEEVES for s in (-1, 1)} | {q for a in area for q in a[:2]}, h, near_x)
+    Y = cells({0, 4, WIDE - 4, WIDE, py - side / 2, py + side / 2} | {c + s * q for c in ys for s in (-1, 1) for q in (f / 2, f / 2 - t)} | {c + s * sy / 2 for c in mids for s in (-1, 1)} | {q for a in area for q in a[2:]}, h, near_y)
     Z = np.array([0, t / 2, t, *np.linspace(t, HIGH - t, 5)[1:], HIGH - t / 2, HIGH]); nx, ny, nz = len(X), len(Y), len(Z); num = lambda i, j, k: 1 + i + nx * (j + ny * k); el, push, weak = [], [], []
     for k in range(nz - 1):
         zc = (Z[k] + Z[k + 1]) / 2; top, low = zc > HIGH - t, zc < t
@@ -65,18 +66,20 @@ def deck(w, case, h=14.):
                 if soft and (top or low) and -t - .1 < d - f / 2 < 8: weak.append(len(el))
                 if abs(xc - px) < side / 2 and abs(yc - py) < side / 2 and ((k == 0) or (top and Z[k] < HIGH - t + 1e-6 and d > f / 2 and side <= gap and not along)): push.append((len(el), (X[i + 1] - X[i]) * (Y[j + 1] - Y[j])))
     used = sorted({q for e in el for q in e}); at = lambda q: (X[(q - 1) % nx], Y[((q - 1) // nx) % ny], Z[(q - 1) // (nx * ny)]); load = kN * 1000.; p = load / sum(a for _, a in push); top = [q for q in used if abs(at(q)[2] - HIGH) < 1e-6]
-    hold = [[q for q in top if abs(at(q)[0] - x) < 9.1 and abs(at(q)[1] - y) < 9.1] for x, y in pads]; st = lambda n, v: [f"*NSET,NSET={n}"] + [f"{q}," for q in v]; hit = sorted({q for n, _ in push for q in el[n - 1][:4]})
+    hold = [[q for q in top if a - .1 < at(q)[0] < b + .1 and c - .1 < at(q)[1] < d + .1] for a, b, c, d in area]; st = lambda n, v: [f"*NSET,NSET={n}"] + [f"{q}," for q in v]; hit = sorted({q for n, _ in push for q in el[n - 1][:4]})
     s = ["*NODE,NSET=ALL"] + ["%d,%.4f,%.4f,%.4f" % (q, *at(q)) for q in used] + ["*ELEMENT,TYPE=C3D8I,ELSET=E"] + ["%d,%s" % (i + 1, ",".join(map(str, e))) for i, e in enumerate(el)] + st("TOPF", top) + [q for i, v in enumerate(hold) for q in st(f"P{i}", v)]
     s += [q for name, part, f_ in (("M", sorted(set(range(1, len(el) + 1)) - set(weak)), 1.), ("W", weak, WELD)) if part for q in [f"*ELSET,ELSET={name}"] + [f"{e}," for e in part] + [f"*MATERIAL,NAME={name}", "*ELASTIC", "210000,.3", "*PLASTIC"] + ["%g,%g" % (c * f_, e) for c, e in CURVE] + [f"*SOLID SECTION,ELSET={name},MATERIAL={name}"]]
     n = len(el)
-    for i, v in enumerate(hold): s += [f"*ELEMENT,TYPE=SPRING1,ELSET=S{i}"] + [f"{n + j + 1},{q}" for j, q in enumerate(v)] + [f"*SPRING,ELSET=S{i}", "3", f"{SPRING[i] * 1000 / len(v):.3f}"]; n += len(v)
+    for i, v in enumerate(hold):
+        if i in off: continue
+        s += [f"*ELEMENT,TYPE=SPRING1,ELSET=S{i}"] + [f"{n + j + 1},{q}" for j, q in enumerate(v)] + [f"*SPRING,ELSET=S{i}", "3", f"{spring[i] * 1000 / len(v):.3f}"]; n += len(v)
     s += ["*BOUNDARY"] + ([f"P{i},1,2" for i in range(8)] if held else ["P0,1,2", "P3,1,1"])
     s += ["*STEP,NLGEOM,INC=300", "*STATIC", ".1,1.,1e-5,.2", "*DLOAD"] + ["%d,P1,%.5f" % (n, p) for n, _ in push] + (["*CLOAD"] + ["%d,1,%.4f" % (q, along * load / len(hit)) for q in hit] if along else [])
     s += ["*NODE PRINT,NSET=TOPF,FREQUENCY=1", "U"] + [q for i in range(8) for q in (f"*NODE PRINT,NSET=P{i},TOTALS=ONLY,FREQUENCY=1", "RF")] + ["*EL PRINT,ELSET=E,FREQUENCY=1", "PEEQ", "*END STEP"]
     return "\n".join(s), dict(at={q: at(q) for q in used}, elements=el, push=push, pressure=p, hold=hold, top=top)
 
 
-def read(text, at, hold):
+def read(text, at, hold, spring=SPRING):
     """Per step time: highest movement under a bearer, near the rear plates, anywhere; largest strain; push of the sleeves up in kN (minus: the bolt pulls), from the springs; hold across."""
     part = re.split(r"\n\s*(displacements|equivalent plastic strain|total force)[^\n]*?(?:set (\w+) and )?time\s+([\dE+.\-]+)\s*\n", text); H = {}
     for kind, name, tm, body in zip(part[1::4], part[2::4], part[3::4], part[4::4]):
@@ -84,7 +87,7 @@ def read(text, at, hold):
         if kind[0] == "t": q["across " + name] = float(np.hypot(*r[0][:2])) / 1000
         elif kind[0] == "e": q["strain"] = r[:, 2].max()
         else:
-            z = dict(zip(r[:, 0].astype(int), r[:, 3])); q |= {f"P{i}": SPRING[i] * float(np.mean([z[v] for v in part])) for i, part in enumerate(hold)}
+            z = dict(zip(r[:, 0].astype(int), r[:, 3])); q |= {f"P{i}": spring[i] * float(np.mean([z[v] for v in part])) for i, part in enumerate(hold)}
             xy = [at[int(v)] for v in r[:, 0]]; low = [u for u, p in zip(r[:, 3], xy) if 135 <= p[0] <= 645 and any(a <= p[1] <= b for a, b in UNDER)]; back = [u for u, p in zip(r[:, 3], xy) if p[0] > 645]
             q |= {"bearer": max(low, default=0.), "rear": max(back, default=0.), "up": r[:, 3].max()}
     return dict(sorted(H.items()))

@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Battery guard version 3 (`reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg3*.py`): fewer, shorter slots and four shoes under the rear strips, after 4 of 26 runs of version 2 failed. Hand sums set on the simulated tears; 22 runs prepared.
 - Wording rule of the owner (DEC-060, `CONTRIBUTING.md`): pages say what a thing is, does and what comes next. Status, front page, handbook, build guide, order sheets, picture captions and about 500 reports reworded; failures, limits and prohibitions keep their strength.
 - Whole house, draft 7 (`reports/gate-2/house-draft-v7.md`): frame 1.1, hanging steps at both doors, ways out, battery guard version 2, start buttons, reset box, leak trays, no dryer; `build.py` can draw it set up at home. The guard's 26 simulations: 22 pass, 4 fail.
 - Stronger guard under the floor battery (`reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg*.py`): twelve closer runners of 2.5 mm steel, 38 kg; by hand sums, simulations prepared and not run. The pipe guard's post moves for frame 1.1.
