@@ -14,6 +14,9 @@
 - **Licenses confirmed by the owner, with two additions (DEC-051):** build plan and build guide also under the hardware license; programs that draw parts under either license. `REUSE.toml`, `THIRD-PARTY.md` and `tools/license_check.py` are new; 36 notices corrected.
 - Which license covers what, eight open conflicts and what may not be passed on (`reports/gate-4/release-licenses.md`).
 - Draft: the alarm that wakes people on a cold night (`interfaces/ICD-13-cold-night-alarm.md`); three new disagreements, N-47 to N-49. On paper only, third version, not reviewed.
+- Draft: the alarm that wakes people on a cold night (`interfaces/ICD-13-cold-night-alarm.md`), sixth version with climate's stricter rule; questions for a designer of safety circuits (`safety/reviews/wake-alarm.md`). On paper only.
+- All open disagreements sorted into settled, one owner, really open (`interfaces/disagreements-to-close.md`), with a ready sentence each; N-47 to N-49 new.
+- Lead battery box: a lock does not replace distance to the diesel heater (`reports/gate-3/lead-box-hydrogen.md` section 6).
 - Study: hydrogen from a box of sealed lead batteries for a house at a hookup (`reports/gate-3/lead-box-hydrogen.md`, `sim/fire/lead_box.py`): normal charging holds, stuck chargers at 20 A a string do not. Hand sums, no test.
 - Network, security and update design (DEC-033): firewall rules written from one plan, tried in a simulated network (VT-18), signed updates with a way back, threat model and recovery list. `software/network/`, `software/update/`, `safety/threat-model.md`, `sim/network/`.
 - Home server (DEC-045): screens for the two residents, reminders, history, encrypted backups, installer and helper for updates, all without internet. Tried with the real Home Assistant beside the simulated house, killed, hung and lying; the house never noticed. `software/server/`, `sim/server/`, `reports/gate-5/home-server.md`. Never run on a real server.

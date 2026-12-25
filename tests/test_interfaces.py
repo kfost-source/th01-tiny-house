@@ -108,10 +108,23 @@ def test_cart_study_adds_up_and_names_real_dangers_and_rules():
 def test_cold_night_alarm_shows_its_sums():
     import importlib.util as U
     spec = U.spec_from_file_location("cold_night", ROOT / "sim/interfaces/cold_night.py"); N = U.module_from_spec(spec); spec.loader.exec_module(N)
-    text = (ROOT / "interfaces/ICD-13-cold-night-alarm.md").read_text(encoding="utf-8")
-    for t in (-10, -15):
-        row = next(r for r in text.splitlines() if r.startswith(f"| {t} °C, ")); want = [k * N.hours(t, 40, 20, h, f) for k, f in ((1, 1), (N.AGED, 1), (N.AGED, 1.5)) for h in (2, 1)]
-        assert [float(x) for x in re.findall(r"([\d.]+) h", row)] == [round(w, 1) for w in want]
+    text = (ROOT / "interfaces/ICD-13-cold-night-alarm.md").read_text(encoding="utf-8"); numbers = lambda row, unit: [float(x) for x in re.findall(r"([\d.]+)\*?\*? " + unit, row)]
+    for high in (80, 50):
+        want = [N.hours(-15, high, 35), N.AGED * N.hours(-15, high, 35), N.AGED * N.hours(-15, high, 35, 2, 1.5)]
+        assert numbers(next(r for r in text.splitlines() if r.startswith(f"| From {high}%")), "h") == [round(w, 1) for w in want]
+    more = [round(N.hours(-15, h, 35, more=N.UNLOCKED), 1) for h in (50, 80)]; assert f"lasts {more[0]} hours from 50% and {more[1]} hours from 80%" in text
+    assert f"still gives {N.AGED * N.hours(-15, 80, 35, 2, 1.5, N.UNLOCKED):.1f} hours from 80%" in text
+    rows = text.split("| House | Alarm after")[1].splitlines()[2:6]
+    for row, k in zip(rows, N.HOUSES.values()):
+        t = N.cooling(**k); m = N.alarm_minute(t)
+        assert [m] + [round(x, 1) for x in (t[m - 1], t[m + 19], t[m + 119])] == numbers(row, "min") + numbers(row, "°C")[-3:], row
+    assert f"after {', '.join(str(N.alarm_minute(N.cooling(**k), 2)) for k in list(N.HOUSES.values())[:3])} and 26 minutes" in text
     need = [round(N.battery(c)[0]) for c in N.CHAINS.values()]; assert need == [187, 49] and "needs 187 Wh of the 197" in text and "needs 49 of 49" in text
     marks = "".join(p.read_text(encoding="utf-8") for p in (ROOT / "requirements").glob("*.sdoc"))
     assert all(m in marks for m in re.findall(r"SAF-\d\d|SYS-\d{3}", text))
+
+
+def test_every_open_point_is_sorted_once_into_the_closing_lists():
+    text = (ROOT / "interfaces/disagreements-to-close.md").read_text(encoding="utf-8"); found = set(re.findall(r"\b[MN]-\d\d\b", text))
+    register = yaml.safe_load((ROOT / "interfaces/mismatches.yaml").read_text(encoding="utf-8"))
+    assert found == {k for k, m in register.items() if m["status"] == "open"} | {f"N-{i:02d}" for i in range(1, 50)}

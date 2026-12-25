@@ -29,7 +29,7 @@ CALCULATED. The battery page finds 1.8% at 20 A and 3.1% at 35 with the common r
 - **Air inlets: keep the 3 m of SAF-14.** If the house drew in all the gas of the 20 A case with 15 L/s of fresh air it would hold about 0.7% hydrogen, and 1.3% at 35 A. The poisonous hydrogen sulfide of an overheated lead battery has no figure yet.
 - **Ways out: 1 m, as in SAF-01, is not shown for a fire that vents at the slots.** Put the mouths as far from both doors as the house allows.
 - **A single row across, 0.45 x 1.6 m, does not change the distances; it changes where they start.** They count from the mouth of the duct. The row ends about 0.4 m from the outside edge, so the ducts get short, which is good, but the mouths come nearer to wheels, spray, windows and inlets. At the short ends a slot of 0.45 m must be about 90 mm high for 200 cm² half free. The cover should rise from the middle to both ends.
-- **The diesel heater ahead of the wheels is right for this version.** My advice to put it back behind the wheels was for the carts only, where that bay is empty. The heater, its air inlet and its exhaust stay 3 m from the slots until someone shows less will do.
+- **No diesel heater in the lead version; see section 6.** If one is kept after all, it, its air inlet and its exhaust stay 3 m from the slots until someone shows less will do. My advice to put it behind the wheels was for the carts only, where that bay is empty.
 
 ## 3. Cut-off and sensor
 
@@ -57,8 +57,30 @@ Proposals; the requirements thread decides.
 | **SAF-10** | Nothing | The battery box stays one of the fires people must escape from | Dense smoke from burning cases instead of a gas jet |
 | **SAF-14** | Nothing | 3 m from battery vent to every air inlet; fans stop on battery gas and everybody leaves | A dead sensor alone does not stop the fans |
 
+## 6. Can a lock replace the distance to the diesel heater?
+
+Asked for the newest plan (af72790): box behind the wheels, x 3,857 to 4,467; heater at x 1,950 to 2,600, exhaust on the sun side at x 2,100. Along the house that is 1.3 m from heater to box and about 1.8 m from exhaust to box.
+
+**No. The lock is needed as well, but it does not replace the distance.** "Not while charging, nor for an hour after" leaves these open:
+
+- **Shut openings keep the gas.** One hour is from memory and holds only if the box airs out. It is the hydrogen reading that must allow the heater, not the clock.
+- **The sun, the truck lead and a generator charge too.** The lock must watch the current into each string, not the hookup. And a contact that is welded shut both charges and hides it.
+- **It works in one direction only.** A burner fire or a hot exhaust can still heat the battery cases, and smoke from a battery fire is still drawn into the burner.
+
+**What the lock would have to be:** the heater's start line is open while current flows into either string, until an hour after, at 0.4% hydrogen or more, and with a dead sensor. By wire, no software. A lit heater that is stopped still has a hot chamber and runs on to cool down, so a lock is not instant. **It must work both ways: no charging while the heater runs or is still hot.** And it would hold the heater off for an hour after shore power fails, just when people want it.
+
+**Distances for gas count from the mouths of the ducts,** if box, ducts and glands are gas-tight. **Distances for heat and fire count from the wall of the box and are not set yet;** 1.3 m is not shown to be enough. For gas keep 3 m from each mouth to the heater's air inlet and exhaust, and 3 m to every window that opens and every air inlet (SAF-14).
+
+**On which side should the ducts end?**
+
+- **Both on the sun side: no.** One snow bank or one wall next door then shuts everything, and the sums of section 1 count on the second side. The mouth 1.1 m from the rear glass door is also near a way out.
+- **One under the kitchen window: only if that window never opens.** Hydrogen rises along the wall into it. A window that "should stay shut" is not enough.
+- **Low inlets on both sides and one closed duct up the outside wall to above the roof edge** is the only path worth a sketch: its outlet is far from windows and above snow. The inlets can still be buried, and one duct is one place to block: buried or iced means no charging. Its size, wind that pushes back, ice in the mouth, road width and the smoke of a burning box have not been worked out.
+
+**Answer to "only without a diesel heater?": yes, that is the clean version, and my advice.** This version lives at a hookup, and the newest cold rule no longer counts on the heater: when shore power fails on a cold night people leave at once. It would also free weight and the bay ahead of the wheels. What is lost: heat for the two hours of packing, and for pipes and plants in an empty house; those need the drains and a neighbor instead. **With a heater in the plan as drawn, the lead version is not acceptable on paper.** Without it the question of the kitchen window and the rear door remains.
+
 ## What would prove it
 
 A trial with a copy of the box and helium, at 18, 101 and 403 L an hour, still air, one side shut, then both, measured under the cover and in the frame bays. Then the cut-off with each part made to fail. A fire engineer must judge the whole. **Unknown:** the makers' gas figures, hydrogen sulfide, the true air space, real snow, wind that pushes gas back.
 
-**Checks:** one separate review by a Claude helper: 10 findings, worked in. The worst: the first current limit just touched its own mark, vent areas forgot the side shut by snow, and the cut-off missed a battery that heats at normal voltage. The corrections and the change to the newer battery page were not reviewed again.
+**Checks:** one separate review by a Claude helper: 10 findings, worked in. The worst: the first current limit just touched its own mark, vent areas forgot the side shut by snow, and the cut-off missed a battery that heats at normal voltage. The corrections, the change to the newer battery page and section 6 were not reviewed again; section 6 had a review of its own, four findings, worked in.
