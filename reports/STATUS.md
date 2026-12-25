@@ -2,6 +2,13 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Which nights need ground anchors, SAF-17 (2026-12-25)
+
+- **Proposal only, SAF-17 is unchanged:** hitched and level, no anchors up to a forecast gust of 7 m/s, 11 on asphalt or gravel that stays dry; six on a firm lawn up to 15; above that, on soaked ground, ice or with thunderstorms nobody sleeps in the house. Own places keep their anchors in the ground.
+- **Found on the way:** SAF-17's 22 m/s is a forecast and also what the anchors hold. Nothing is left for a wrong forecast; 15 is proposed.
+- **Files:** `reports/gate-4/anchors-or-not.md`, `sim/night-wind/`, `tests/test_night_wind.py`. One separate review, 7 findings; corrections not reviewed again.
+- **Next:** shell (six points listed there), a count of nights from wind files, requirements.
+
 ## Testing a ground anchor without the house, SAF-17 (2026-12-25)
 
 - **On paper only:** one line from the anchor on the other side, round a block, up to a hand hoist under a tripod. About 57 kg with six side plates, $1,100, 13 minutes for each anchor, six 138 in all. Nothing ready-made fits.
