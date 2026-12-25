@@ -12,7 +12,7 @@ Who does what, which signals exist, and what each part does in every mode and ev
 | --- | --- | --- | --- |
 | **1. Hard-wired** | Alarms, relays, thermostats, series loops, the battery's own management. No software | Always wins. It can stop things; nothing above can overrule it | Each part fails to its safe side where that is possible |
 | **2. Six small controllers** | One job each, on a wired CAN bus, each with a separate watchdog relay | Runs the house without the server or the internet | After 2 s without a sign of life its relays drop to the hard-wired default |
-| **3. Home server** | Screens, history, remote access | Shows everything. Can ask for four modes: Home, Away, Energy saver, Winter | Nobody notices, except that the screens are dark |
+| **3. Home server** | Screens, history, remote access | Shows everything. Can ask for three modes: Home, Energy saver, Winter. **Never Away,** because Away silences the wake-ups; only the knob does that | Nobody notices, except that the screens are dark |
 
 | Controller | Job | Outputs when it is dead |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ Who does what, which signals exist, and what each part does in every mode and ev
 
 **Bus:** CAN, so the controllers talk to each other without a server in the middle. RV-C, the open RV standard on CAN at 250 kbit/s, is the first choice of language. Signals are repeated every second; after 10 s of silence a signal counts as missing. A controller whose watchdog trips three times in 10 minutes stays off until a person presses the alarm reset, because one that keeps restarting forgets what it was measuring.
 
-**Network:** guest, home and control networks are separate. The server is the only thing on both the home network and the bus, through a gateway that passes four messages and drops all others. No remote command can open a valve, reset an alarm, close the battery switch or light the READY lamp.
+**Network:** guest, home and control networks are separate. The server is the only thing on both the home network and the bus, through a gateway that passes three modes and three weather figures and drops all others. No remote command can open a valve, reset an alarm, close the battery switch or light the READY lamp.
 
 ## Hard-wired layer
 
@@ -34,13 +34,13 @@ Who does what, which signals exist, and what each part does in every mode and ev
 | Device | Acts on | Does, with no software | Tried |
 | --- | --- | --- | --- |
 | Smoke, heat and CO alarms, linked, own batteries | People | Siren | yes |
-| CO alarm relay and two low-level meters, one in the supply air of the bed: 10 ppm for an hour, 9 ppm averaged over 8 hours, or 35 ppm for 30 s | People, both fans | Siren; both fans at full unless there is smoke | yes |
-| Smoke: three smoke sensors and a 57 °C heat sensor at the hob in the rooms, two smoke sensors at the bed. **Pairs of stop relays,** each pair driven by two contacts. No alarm made for vehicles that also has a relay has been found: **alarm open** | Fans 1 and 2, bed fan, hood, shower, mushroom, doorway and wet-pad fan, dehumidifier; both climate units; hob; bed door | All off, bed door shuts. Only a person starts the fans. The climate units return after 30 quiet minutes only if a single room sensor of three had alarmed. **A fire engineer must agree** | yes |
+| CO alarm at the pillow, sounds by itself, with a relay; two low-level meters, one in the supply air of the bed: 10 ppm for an hour, 9 ppm averaged over 8 hours, or 35 ppm for 30 s | People, every fan, both climate units, hob | Siren, **everybody out, all fans off.** The bed door stays as it is. Only a person starts the fans, after airing, with both meters healthy and under 9 ppm | yes |
+| Smoke: three smoke sensors and a 57 °C heat sensor at the hob in the rooms, two smoke sensors at the bed. **Pairs of stop relays,** each pair driven by two contacts. No alarm made for vehicles that also has a relay has been found: **alarm open** | Fans 1 and 2, bed fan, hood, shower, mushroom, doorway and wet-pad fan, dehumidifier; both climate units; hob; bed door | One sensor is enough: all off, bed door shuts. **Nothing comes back before a person at the house presses the reset** (SAF-22, project decision of 2026-12-25). The relays need power to stay closed, so after a complete power cut they come back stopped, and people asleep are woken by the carbon dioxide alarm at the bed | yes |
 | Hob relay, **holds itself in** | Hob | Has power only while the hood really moves air and the hob is latched in its cooking place. Any alarm, a power cut or a hood that stops drops it; only a hand on its button closes it | yes |
 | Button SMOKE OUTSIDE | Every fan | Off, the garden vent shuts. 60 minutes at most, then everybody leaves | yes |
 | Floor strips in six places: kitchen, toilet, bath, garden, dosing tray, pan under the drinking tank and pump; latching relay | Main valve, supply pump, and the other pumps in that zone | Shut and off until a person presses the water reset | yes |
 | **Heat alarm**: a separate bought unit with its own thermometer, battery and phone link | People at home and people who are out | Siren and message at 28 °C, a second, louder sound at 30 °C, and a message when the house loses power, and when the panel or the climate controller opens its contact or dies | yes; no unit chosen, **no message without phone coverage** |
-| **Carbon dioxide alarm**, separate, own battery | People | At the bed, loud enough to wake people. Sounds at 2,000 ppm there, and when neither fan gives air for 60 s: open the bed window | yes |
+| **Carbon dioxide alarm**, separate, own battery | People | At the bed, loud enough to wake people. Sounds at 2,000 ppm there, and when neither fan gives air for 60 s. Cause unknown: go outside, do not stop to air | yes |
 | Main valve, **after the pump and the pressure tank** and before the main meter | Water | Held open by power, shut by a spring. Many small "auto return" valves use a capacitor that needs about a minute to charge, so they do not qualify | yes |
 | Shore water | Drinking tank only, through an air gap and a fill valve that shuts at full and without power | It never feeds the pipes, so stopping the pump is a second way to stop water. The floor relay shuts the fill valve too. A meter on the fill | yes |
 | Fan 2 relay on the airflow sensors of both air streams of the exchanger, other feed than fan 1 | Fresh air | Starts when fan 1 gives no air for 60 s. If only one stream moves, the exchanger stops until a person resets it. **A stop for smoke or gas beats it:** stopped air does not count as missing air | yes |
@@ -53,7 +53,8 @@ Who does what, which signals exist, and what each part does in every mode and ev
 | Relay at about 5% charge, one for each battery half | That half's contactor | Opens it. Only a person starts the half again, with a guarded button and shore or truck power (DEC-024) | yes |
 | Current relay on the hob | Garden machines | Pause while it runs (DEC-024) | no |
 | Refrigerant leak sensors, two for each climate unit, own battery (SAF-14) | Both climate units, hob, heaters, lamps, every fan | All off until a technician has confirmed the table with fans on (ICD-07); one setting switches it | yes |
-| Gas detector in the battery bay, two contacts; a broken wire on both counts as gas | Every fan that moves room air, both climate units, hob; bay fan | All off, **the bay's own fan on**, siren | yes |
+| Gas detector at the battery, two closed contacts; **an open wire on either one counts as gas** | Every fan that moves room air, both climate units, hob, inverters, sockets, lamps, pumps, dosing machine, warmers | All off by a pair of relays, **nothing switches on, also no room lamp and no fan at the battery,** siren, everybody out. Exit lights have their own cells | yes |
+| Water in a battery case; a battery half that drops out by itself | People | Siren, everybody out; the text says which half | yes |
 | Red switch outdoors | Both battery contactors | Opens them. Everything without its own battery goes dark, so alarms and exit lights have their own | no |
 | Battery management | Battery | Disconnects by itself | no |
 | Lid switches | Ultraviolet lamps | Off when any cover opens | no |
@@ -66,9 +67,11 @@ Who does what, which signals exist, and what each part does in every mode and ev
 | Contact in the water heater | Heater | Off until it is full | no |
 | Frost valves near 3 °C, air inlets | Pipes and heater | Open and drain | no, see the water design |
 
+**What nobody notices when it dies.** A pair of relays protects only if the first broken one is found. The daily run finds a dead spare fan, the hob refuses to start with a welded relay, and the airflow at the bed is watched. Everything else shows only in the **monthly test,** which the panel asks for: each alarm, each stop relay, both gas contacts, floor strips, charge thermostats, the charger of the bed door's battery. Until then a hidden fault can be up to a month old.
+
 ## The eight modes
 
-The knob by the door sets the mode. On AUTO the server may ask for one of four. A person's setting on the knob always wins.
+The knob by the door sets the mode. On AUTO the server may ask for one of three. A person's setting on the knob always wins.
 
 | Mode | Heat to / cool above | Fresh air | Garden lamps | Water | Dosing | Hood | Backup heater |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -79,10 +82,10 @@ The knob by the door sets the mode. On AUTO the server may ask for one of four. 
 | Energy saver | 17 / 27 °C | 15 L/s | off | on | off | allowed | not fitted |
 | Winter | 19 / 26 °C | 15 L/s | a quarter | on | allowed | allowed | not fitted |
 | Maintenance | 18 / 26 °C | 15 L/s | half | on | off | allowed | not fitted |
-| Emergency | 17 / 27 °C | 15 L/s, both fans at full for carbon monoxide; none after smoke until a person resets | off | off | off | off | off |
+| Emergency | 17 / 27 °C; off after smoke, gas or carbon monoxide | 15 L/s; none after smoke, gas or carbon monoxide | off | off | off | off | off |
 
 - **Maintenance:** the part being worked on is locked out by hand with its own isolating switch or valve and a padlock. Software lockout does not count.
-- **Emergency** starts by itself on smoke, CO, battery gas or the red button. It ends only when the alarm is quiet and a person presses reset. Heat stays at 17 °C, or 12 if the knob stood at Away, because a false alarm in an empty house in winter must not freeze it.
+- **Emergency** starts by itself on smoke, carbon monoxide, battery gas, refrigerant, a battery fault or the red button. It ends only when the alarm is quiet and a person presses reset. After smoke, gas or carbon monoxide there is **no heat** either: people come before pipes. The panel and the message say how many hours are left until 5 °C and whether the water is drained. Frost valves let it out by themselves. Climate, power and garden controller each remember the alarm, so a silent panel starts nothing.
 - **A leak is not Emergency.** Water goes off, heat and air stay on.
 - Settings for people at home are starting points, ASSUMED.
 
@@ -105,11 +108,11 @@ What stays to the end takes 113 W: 46 on half A, 67 on half B with the refrigera
 
 A battery that will not carry the coming hot hours is told ahead. The rule counts the load that is coming (1.2 kW from 9 to 22 h, electrical design, not final), not the small load of a cool morning, less the sun of the last day and hour. In the simulated hottest day the warning came at least 2 hours before the cooling stopped.
 
-**Smoke and carbon monoxide act differently.** Smoke stops all fans, both climate units and the hob. Carbon monoxide runs both fans at full, by relay too; with smoke at the same time smoke wins. The fans wait for a person, and the alarm at the bed sounds until then. A broken alarm wire is told, here and by message, but starts no Emergency.
+**Smoke and carbon monoxide** now act alike on the machines: every fan, both climate units and the hob go off, and only a person starts them. Only smoke shuts the bed door. While an alarm stands, the panel gives no other advice, such as opening a window. A broken alarm wire is told, here and by message, but starts no Emergency; battery gas is the exception.
 
 **No heat.** Below 9 °C in the rooms the alarm says "no heat, someone must come". The separate alarm does the same at 8 °C without software. There is no second source of heat: with both climate units dead in deep frost the house freezes, and the water parts must drain by themselves (SAF-22).
 
-**Sleeping in the cold.** All limits sit in one table in [settings.yaml](settings.yaml) (climate, CALCULATED, provisional). On battery nobody sleeps here with a forecast low under 10 °C, until a wired night lock keeps lamps, dehumidifier and water heater off (then 2 °C with both units, 5 °C with the room unit alone). On shore power not under -15 °C, or -5 with the room unit alone, and only with both halves full at bedtime. Gusts over 18 m/s or a missing forecast count as no. The panel gives the reasons from 15 to 22 h and **never says that sleeping is all right**. At night it wakes people at 40% on battery, at 80% on shore power in frost, when a unit stops, at 15 °C at the bed for 20 minutes or 13 °C at once, and in gusts over 18 m/s. At 20% everybody goes. On battery lamps, dehumidifier and water heater stop as soon as people sleep.
+**Sleeping in the cold.** All limits sit in one table in [settings.yaml](settings.yaml) (climate, CALCULATED, provisional). On battery nobody sleeps here with a forecast low under 10 °C, until a wired night lock keeps lamps, dehumidifier and water heater off (then 2 °C with both units, 5 °C with the room unit alone). On shore power not under -15 °C, or -5 with the room unit alone, and only with both halves at 90% at bedtime. Gusts over 15 m/s or a missing forecast count as no. The panel gives the reasons from 15 to 22 h and **never says that sleeping is all right**. At night it wakes people at 40% on battery, at 80% on shore power in frost, when a unit stops, at 15 °C at the bed for 20 minutes or 13 °C at once, and in gusts over 15 m/s. At 20% everybody goes. On battery lamps, dehumidifier and water heater stop as soon as people sleep.
 
 **Hot water.** After a day below 50 °C the green lamp at the shower stays dark until the tank has had enough heat to kill Legionella: about 10 minutes at 60 °C or an hour at 55 °C; time below 50 °C counts against it (kill rates from memory, the water design must check them).
 
@@ -185,7 +188,7 @@ The lamp needs three things at once: the travel controller, the panel's own run 
 
 | Failure | The house |
 | --- | --- |
-| No internet | Nothing changes. Only remote viewing and weather are lost |
+| No internet | Remote viewing is lost, and so is the forecast. On a mild evening a lamp asks people to look it up; on a cold one the panel says not to sleep here |
 | No home server | Nothing changes. Knob on AUTO keeps the last mode |
 | One controller unplugged or frozen | Table above, within 2 s, and the panel names it |
 | One controller alive but wrong | The hard-wired layer limits the harm. For hidden leaks, full tanks and departure, the panel checks a second time |

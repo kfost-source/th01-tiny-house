@@ -34,9 +34,12 @@ def controller_faults():
 
 
 def hardware_faults():
-    for k in ("feed_A", "feed_B", "half_a", "half_b", "inverter_a", "inverter_b", "fan1", "fan2", "heatpump", "backup", "relay_wet", "relay_co", "relay_air", "relay_gas", "gas_contact_1", "gas_contact_2", "co_meter_rooms", "co_meter_bed", "refr_rooms_1", "refr_rooms_2", "refr_garden_1", "refr_garden_2", "garden_unit", "door_charger", "dehum", "bed_fan", "garden_pump", "heat_alarm", "co2_alarm", "screens", "frost", "alarm_1", "thermostat_wall"): yield k, "dead", {k: "dead"}
+    for k in ("feed_A", "feed_B", "half_a", "half_b", "inverter_a", "inverter_b", "fan1", "fan2", "heatpump", "backup", "relay_wet", "relay_co", "relay_air", "gas_contact_1", "gas_contact_2", "co_meter_rooms", "co_meter_bed", "refr_rooms_1", "refr_rooms_2", "refr_garden_1", "refr_garden_2", "garden_unit", "door_charger", "dehum", "bed_fan", "garden_pump", "heat_alarm", "co2_alarm", "screens", "frost", "alarm_1", "thermostat_wall"): yield k, "dead", {k: "dead"}
     yield "refr_rooms_1", "dead inside", {"refr_rooms_1": "dead inside"}
-    yield "relay_hob", "stuck closed", {"relay_hob": "stuck closed"}
+    for k in ("relay_hob", "relay_hob_2"): yield k, "stuck closed", {k: "stuck closed"}
+    yield "hood_motor", "dead", {"hood_motor": "dead"}
+    for i in (1, 2): yield f"gas_contact_{i}", "wire broken", {f"gas_contact_{i}": "wire broken"}
+    yield "alarm reset", "jammed", {"jam_alarm": True}
     for k in ("stream_in", "stream_out"): yield k, "blocked", {k: "blocked"}
     for i in (1, 2): yield f"key_{i}", "stuck closed", {f"key_{i}": "stuck closed"}
     yield "key_1", "wire broken", {"key_1": "wire broken"}
@@ -57,7 +60,7 @@ def hardware_faults():
     for g in ("f1", "f2", "b", "ru", "gu"):
         for i in (1, 2):
             for v in ("stuck open", "stuck closed"): yield f"relay_stop_{g}{i}", v, {f"relay_stop_{g}{i}": v}
-    yield "timer_return", "never ends", {"timer_return": "never ends"}
+    yield "frost_valve", "dead", {"frost_valve": "dead"}
     for v in ("stuck on", "dead inside", "wire broken"): yield "smoke_1", v, {"smoke_1": v}
 
 
@@ -271,7 +274,7 @@ STORIES = ["30 days, no internet and no home server", "the same 30 days with the
 
 
 def attack(n=20000, seed=1):
-    """Random and hostile messages at the gateway: only the four harmless mode requests from the server's own link may pass."""
+    """Random and hostile messages at the gateway: only the three harmless mode requests from the server's own link may pass."""
     r = random.Random(seed); words = list(L.CFG["modes"]) + ["", None, 7, "reset", "open", ["HOME"], {"a": 1}]; keys = ["server_ask", "mode", "shed", "main_valve", "btn_reset", "ready", "levels", "leak"]; got = set(); wrong = 0
     for _ in range(n):
         m = {r.choice(keys): r.choice(words) for _ in range(r.randint(0, 3))}; link = r.choice(["server", "guest", "home", "internet", ""])
