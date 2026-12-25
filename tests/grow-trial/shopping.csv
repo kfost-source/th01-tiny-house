@@ -1,0 +1,33 @@
+stage,item,qty,unit_usd,label,source
+1,"Wire rack 1.22 x 0.46 x 1.83 m, 5 shelves",1,145.00,SOURCED,"Home Depot page, HDX HD184872-5ICPS, copy of 2026-12-14"
+1,"LED board 100 W, 249 umol/s, 2.5 umol/J, dimmable, for the leaf shelf",1,69.99,SOURCED,"Spider Farmer SF1000 page, 2026-12-24. No safety listing (UL or ETL) seen on the part of the page read: check before buying"
+1,"LED bars, about 40 W, for the shoots",1,45.00,ASSUMED,not looked up
+1,"Light sensor for plants, USB, 5%",1,469.00,SOURCED,"Apogee SQ-520 page, 2026-12-25. Used again later for the light test of the house (VT-15)"
+1,"pH and salt strength meter",1,224.99,SOURCED,"Hanna HI98129, price of 2026-11-20 quoted by indoorfoodgrower.com"
+1,"Test liquids for the meter",1,25.00,ASSUMED,not looked up
+1,"Kitchen scale 3 kg x 0.1 g and hanging scale 20 kg",1,45.00,ASSUMED,not looked up
+1,"Timers and plug-in energy meters",1,50.00,ASSUMED,not looked up
+1,"Outlet with earth-fault protection, drip tray under the rack, water alarm",1,70.00,ASSUMED,not looked up
+1,"Two loggers for temperature and humidity, small fan",1,55.00,ASSUMED,not looked up
+1,"Food-grade tub 40 L with lid, air pump, net pots, plugs",1,60.00,ASSUMED,not looked up
+1,"Seed trays 10 x 20 in",2,14.69,SOURCED,"True Leaf Market, 'from' price, pack size not shown"
+1,"Plant food kit 2.5 lb: Masterblend, Epsom salt, calcium nitrate",1,19.99,SOURCED,"powergrowsystems.com, sold out there on the day read"
+1,"pH down and up, goggles, gloves, eyewash bottle",1,45.00,ASSUMED,not looked up
+1,"Pea seed for shoots, 5 lb",1,19.60,SOURCED,True Leaf Market
+1,"Radish seed for shoots, 1 lb",1,14.60,SOURCED,"True Leaf Market, quoted by microgreensguru.com"
+1,"Seed of lettuce, chard, basil",1,15.00,ASSUMED,not looked up
+2,"LED board 200 W, 608 umol/s, 2.7 umol/J, dimmable, for the vines",1,145.99,SOURCED,"Spider Farmer SF2000 page, 2026-12-24. Same listing check"
+2,"LED board 100 W for the potatoes",1,69.99,SOURCED,as above
+2,"Frame and white curtain for the vine bay and the potato tray",1,70.00,ASSUMED,not looked up
+2,"Two food-grade tubs, two pumps, hose, film tray for potatoes",1,95.00,ASSUMED,not looked up
+2,"Fired clay 25 L, trellis, clips",1,35.00,ASSUMED,not looked up
+2,"Second plant food kit",1,19.99,SOURCED,as above
+2,"Mini cucumber seed, 30 seeds",1,24.25,SOURCED,"Johnny's Selected Seeds, Picolino F1"
+2,"Dwarf tomato seed, certified seed potatoes",1,20.00,ASSUMED,not looked up
+2,"Second 5 lb of pea seed",1,19.60,SOURCED,True Leaf Market
+M,"Oyster mushroom spawn 5 lb",1,24.99,SOURCED,midwestgrowkits.com
+M,"Straw, bags, closed box, filter and fan to outdoors, fitted N95 masks",1,140.00,ASSUMED,not looked up
+T,"Laboratory: two batches of shoots, the same tests, before eating them raw",2,72.00,SOURCED,Medallion Labs catalog 2026
+T,"Cooled shipping to the laboratory",2,60.00,ASSUMED,not looked up
+S,"Laboratory: five sprout batches, Salmonella 25 g (36), E. coli (26), handling (10)",5,72.00,SOURCED,Medallion Labs catalog 2026
+S,"Cooled shipping to the laboratory",5,60.00,ASSUMED,not looked up

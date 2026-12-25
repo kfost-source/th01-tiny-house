@@ -1,0 +1,99 @@
+# 6. Inside
+
+>!! **DO NOT BUILD FROM THIS.** This house exists only on paper. No drawing is released, no licensed person has read it, and nothing here has been built or tested.
+
+Linings, kitchen, bath and furniture. Leave the gaps that the shell needs to stay dry.
+
+{{BOM}}
+
+## I1. Close linings and lay the floor covering {pagestep}
+
+**Time:** 90 person-hours (50 to 150), a guess. **People:** 2. **Skill:** experienced hobby builder.
+
+**First finish:** W4, E1, C1, K2, K3.
+
+>! **Licensed person:** state or label inspector. See [who must do what](licensed.md).
+
+>!! Closing a wall before it was seen.
+
+* [Linings, floor covering, fire lining]{Qty: Some}
+* [Common hand tools]{Qty: 1, Cat: tool}
+* [Router with track, or a CNC cutting service, and a vacuum on the cutter]{Qty: 1, Cat: tool}
+* [P100 mask, sleeves and goggles for cutting glass fibre]{Qty: 1, Cat: tool}
+
+1. **Stop: are all witness points signed?** Pipes, cables, ducts, sensors.
+2. Fit the fire lining round the hob, battery and power bay first.
+3. Fix linings to inserts, never with screws into foam.
+4. Keep covers over valves, traps and joints that open without tools.
+
+**Witness point:** Signed open-wall visit. **Limit:** Every earlier witness point has a name and a date. (Source: P2)
+
+## I2. Kitchen and storage {pagestep}
+
+**Time:** 110 person-hours (60 to 190), a guess. **People:** 2. **Skill:** experienced hobby builder.
+
+**First finish:** I1.
+
+>!! Cupboard comes loose on the road. Pan fire.
+
+* [Cupboards, worktop, latches, hob, refrigerator]{Qty: Some}
+* [Common hand tools]{Qty: 1, Cat: tool}
+* [Router with track, or a CNC cutting service, and a vacuum on the cutter]{Qty: 1, Cat: tool}
+
+1. Fix each cupboard to inserts at two or more places.
+2. Leave 20 mm of vented gap at outer corners and over the wheel covers.
+3. Fit two latches to every door and drawer.
+4. Set the hob with its fire lining.
+
+>i **The two trailers differ.** Gooseneck: storage stairs and a table that folds away. Bumper-pull: base under the bed and two fixed benches.
+
+**Record point:** Fixings, gaps and latches. **Limit:** Every item over 2 kg holds with one fixing open. 20 mm of gap. (Source: SAF-08, DEC-027)
+
+## I3. Bed, guards, rails and ladders {pagestep}
+
+**Time:** 55 person-hours (30 to 95), a guess. **People:** 2. **Skill:** experienced hobby builder.
+
+**First finish:** I1.
+
+>!! Fall at night. No way out from the bed.
+
+* [Bed, guard, rail, escape ladders, exit lights]{Qty: Some}
+* [Common hand tools]{Qty: 1, Cat: tool}
+* [Light meter]{Qty: 1, Cat: tool}
+
+1. Fit the bed base and mattress, reading light, rail and curtain.
+2. Hang one escape ladder at each window that needs it and climb down each one.
+3. Fit the lights on the way out, with their own battery.
+
+>i **The two trailers differ.** Gooseneck: stairs, handrail and guard at the raised bed. Bumper-pull: no stairs, but a low bed that must leave 600 mm of way.
+
+**Hold point:** Getting out in the dark. **Limit:** Each person on the ground within 60 s from the bed. Guard holds 0.9 kN. The present study says the second person needs 68 to 71 s. (Source: SYS-011, SAF-36, fire-and-escape.md)
+
+## I4. Labels, alarms and handbook {pagestep}
+
+**Time:** 14 person-hours (8 to 25), a guess. **People:** 1. **Skill:** careful beginner.
+
+**First finish:** I2, I3, K2.
+
+>!! An alarm nobody understands.
+
+* [Alarms, extinguishers, labels, emergency cards]{Qty: Some}
+* [Common hand tools]{Qty: 1, Cat: tool}
+* [Carbon monoxide and carbon dioxide meters with a log]{Qty: 1, Cat: tool}
+
+1. Hang smoke, heat, carbon monoxide and carbon dioxide alarms where the plan shows them.
+2. Hang the emergency cards by the door and the extinguishers on the way out.
+3. Sound each alarm and ask everyone what it means.
+
+**Hold point:** Alarm at the pillow. **Limit:** 75 dBA or more, power off. 10 of 10 calls understood. (Source: SAF-10, SAF-44)
+
+
+[Linings, floor covering, fire lining]: Parts.yaml#linings
+[Common hand tools]: Tools.yaml#hand
+[Router with track, or a CNC cutting service, and a vacuum on the cutter]: Tools.yaml#router
+[P100 mask, sleeves and goggles for cutting glass fibre]: Tools.yaml#ppe_dust
+[Cupboards, worktop, latches, hob, refrigerator]: Parts.yaml#kitchen
+[Bed, guard, rail, escape ladders, exit lights]: Parts.yaml#bedparts
+[Light meter]: Tools.yaml#lux
+[Alarms, extinguishers, labels, emergency cards]: Parts.yaml#alarms
+[Carbon monoxide and carbon dioxide meters with a log]: Tools.yaml#co

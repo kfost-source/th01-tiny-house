@@ -1,0 +1,175 @@
+SAF-18: temperature at each tap after each event. Output of tap_temperature.py. CALCULATED from published limits and ASSUMED inputs; nothing measured.
+PASS: never over 49 °C, or not later than 5 s after the cold water is lost. FAIL: over 49 °C although each part does what its paper says.
+NOT SHOWN: outside what a maker promises, so full hot water is counted. TRICKLE: over 49 °C but under 1 L/min.
+'!' behind PASS: over 49 °C inside the 5 s. Burn within 5 s: a = adult, c = child, deep burn. 's' = an adult who does not move away.
+
+1. SECONDS UNTIL A BURN
+  °C   adult deep  adult first  child deep
+  45         10800           -        2700
+  49           614         176         154
+  50           300          60          75
+  52           119          22          30
+  55            30         5.0         7.5
+  57            15         3.5         3.3
+  60           5.0         2.0         1.0
+  65           2.0         1.0         1.0
+  70           1.0         1.0         1.0
+  80           1.0         1.0         1.0
+  88           1.0         1.0         1.0
+
+2. MAY THE MIXER BE TRUSTED TO SHUT? hot water minus mixed water, K, against what the maker asks
+  hot 55 °C: set 49: 6 K, Caleffi NO, Rada NO; set 45: 10 K, Caleffi yes, Rada NO; set 43: 12 K, Caleffi yes, Rada yes
+  hot 57 °C: set 49: 8 K, Caleffi NO, Rada NO; set 45: 12 K, Caleffi yes, Rada yes; set 43: 14 K, Caleffi yes, Rada yes
+  hot 59 °C: set 49: 10 K, Caleffi yes, Rada NO; set 45: 14 K, Caleffi yes, Rada yes; set 43: 16 K, Caleffi yes, Rada yes
+  hot 60 °C: set 49: 11 K, Caleffi yes, Rada NO; set 45: 15 K, Caleffi yes, Rada yes; set 43: 17 K, Caleffi yes, Rada yes
+  hot 63 °C: set 49: 14 K, Caleffi yes, Rada yes; set 45: 18 K, Caleffi yes, Rada yes; set 43: 20 K, Caleffi yes, Rada yes
+
+3. HOT WATER THAT STILL COMES when the cold is gone: heater's 3 L vessel gives 1.22 L = 15 s of shower at 5 L/min.
+   Pump's 5 L tank gives 2.03 L before that, to both sides.
+   Through a mixer that shuts in a straight line in 2 s: 83 mL, in 5 s: 208 mL (5 L/min).
+   Thermostat stuck: 60 to 88 °C takes 39 min at 750 W / 20 min at 1440 W, without losses or draws.
+
+4. DESIGN A today
+   W as drawn: HV-1 not chosen, sinks Caleffi 521342A, all at 49 °C
+                                                                  shower                      basin                    kitchen
+                                                peak   s>49  result        peak   s>49  result        peak   s>49  result     
+   normal use at every setting                  51.0   all  FAIL           51.0   all  FAIL           51.0   all  FAIL
+   first water after a long pause               60.0   all  NOT SHOWN acs   52.0   all  FAIL           52.0   all  FAIL
+   another tap opened                           60.0   all  NOT SHOWN acs   52.0   all  FAIL           52.0   all  FAIL
+   top-up valve stuck open, kitchen on          60.0   all  NOT SHOWN acs   60.0   all  NOT SHOWN acs   52.0   all  FAIL
+   thin stream                                  60.0   all  NOT SHOWN acs   60.0   all  NOT SHOWN acs   60.0   all  NOT SHOWN acs
+   cool setting, 30 °C                          60.0   all  NOT SHOWN acs   33.0     0  PASS           33.0     0  PASS
+   hot water lost                               18.0     0  PASS           18.0     0  PASS           18.0     0  PASS
+   leak alarm shuts main valve and XV-102       60.0    15  NOT SHOWN acs   60.0    36  FAIL cs        60.0    18  FAIL cs
+   frost valve opens                            60.0    15  NOT SHOWN acs   60.0    36  FAIL cs        60.0    18  FAIL cs
+   pump stops, pressure tank runs out           60.0    15  NOT SHOWN acs   60.0    36  FAIL cs        60.0    18  FAIL cs
+   cool setting, then the main valve shuts      60.0    15  NOT SHOWN acs   60.0    27  FAIL acs       60.0    13  FAIL acs
+   drinking tank empty                          60.0   all  NOT SHOWN acs   48.9     0  PASS           48.9     0  PASS
+   cold zone valve of this tap shuts            60.0   all  NOT SHOWN acs   48.9     0  PASS           48.9     0  PASS
+   this tap's mixer stuck on hot                60.0   all  FAIL acs       60.0   all  FAIL acs       60.0   all  FAIL acs
+   this tap's limit stop moved up               52.0   all  FAIL s         52.0   all  FAIL s         52.0   all  FAIL s
+   this tap's check valve leaks                 60.0   all  FAIL acs       60.0   all  FAIL acs       60.0   all  FAIL acs
+   tank thermostat stuck on                     88.0   all  NOT SHOWN acs   88.0   all  NOT SHOWN acs   88.0   all  NOT SHOWN acs
+   heater cut-out dead                          51.0   all  FAIL           51.0   all  FAIL           51.0   all  FAIL
+   shower: single 17 of 18 do not pass; pairs, hidden fault first, 65 of 70 do not pass
+   basin: single 14 of 18 do not pass; pairs, hidden fault first, 60 of 70 do not pass
+   kitchen: single 14 of 18 do not pass; pairs, hidden fault first, 60 of 70 do not pass
+
+4. DESIGN B 43 degrees and a known shower valve
+   A, but every mixer at 43 °C and a shower valve with published low-pressure limits
+                                                                  shower                      basin                    kitchen
+                                                peak   s>49  result        peak   s>49  result        peak   s>49  result     
+   normal use at every setting                  45.0     0  PASS           45.0     0  PASS           45.0     0  PASS
+   first water after a long pause               46.0     0  PASS           46.0     0  PASS           46.0     0  PASS
+   another tap opened                           46.0     0  PASS           46.0     0  PASS           46.0     0  PASS
+   top-up valve stuck open, kitchen on          60.0   all  NOT SHOWN acs   60.0   all  NOT SHOWN acs   46.0     0  PASS
+   thin stream                                  60.0   all  NOT SHOWN acs   60.0   all  NOT SHOWN acs   60.0   all  NOT SHOWN acs
+   cool setting, 30 °C                          33.0     0  PASS           33.0     0  PASS           33.0     0  PASS
+   hot water lost                               18.0     0  PASS           18.0     0  PASS           18.0     0  PASS
+   leak alarm shuts main valve and XV-102       60.0     9  FAIL acs       60.0    27  FAIL acs       60.0    13  FAIL acs
+   frost valve opens                            60.0     9  FAIL acs       60.0    27  FAIL acs       60.0    13  FAIL acs
+   pump stops, pressure tank runs out           60.0     9  FAIL acs       60.0    27  FAIL acs       60.0    13  FAIL acs
+   cool setting, then the main valve shuts      60.0     9  FAIL acs       60.0    27  FAIL acs       60.0    13  FAIL acs
+   drinking tank empty                          60.0     2  PASS! c        48.9     0  PASS           48.9     0  PASS
+   cold zone valve of this tap shuts            60.0     2  PASS! c        48.9     0  PASS           48.9     0  PASS
+   this tap's mixer stuck on hot                60.0   all  FAIL acs       60.0   all  FAIL acs       60.0   all  FAIL acs
+   this tap's limit stop moved up               52.0   all  FAIL s         52.0   all  FAIL s         52.0   all  FAIL s
+   this tap's check valve leaks                 60.0    15  FAIL acs       60.0    36  FAIL acs       60.0    18  FAIL acs
+   tank thermostat stuck on                     88.0   all  NOT SHOWN acs   88.0   all  NOT SHOWN acs   88.0   all  NOT SHOWN acs
+   heater cut-out dead                          45.0     0  PASS           45.0     0  PASS           45.0     0  PASS
+   shower: single 10 of 18 do not pass; pairs, hidden fault first, 60 of 70 do not pass
+   basin: single 10 of 18 do not pass; pairs, hidden fault first, 58 of 70 do not pass
+   kitchen: single 9 of 18 do not pass; pairs, hidden fault first, 57 of 70 do not pass
+
+4. DESIGN C B plus a limiter at each tap
+   B, plus an ASSE 1062 limiter behind each mixer, check valve at the heater, cut-out at 80 °C
+                                                                  shower                      basin                    kitchen
+                                                peak   s>49  result        peak   s>49  result        peak   s>49  result     
+   normal use at every setting                  45.0     0  PASS           45.0     0  PASS           45.0     0  PASS
+   first water after a long pause               46.0     0  PASS           46.0     0  PASS           46.0     0  PASS
+   another tap opened                           46.0     0  PASS           46.0     0  PASS           46.0     0  PASS
+   top-up valve stuck open, kitchen on          46.0     0  PASS           46.0     0  PASS           46.0     0  PASS
+   thin stream                                  46.0     0  PASS           46.0     0  PASS           46.0     0  PASS
+   cool setting, 30 °C                          33.0     0  PASS           33.0     0  PASS           33.0     0  PASS
+   hot water lost                               18.0     0  PASS           18.0     0  PASS           18.0     0  PASS
+   leak alarm shuts main valve and XV-102       60.0     2  PASS! c        48.9     0  PASS           48.9     0  PASS
+   frost valve opens                            60.0     2  PASS! c        48.9     0  PASS           48.9     0  PASS
+   pump stops, pressure tank runs out           60.0     2  PASS! c        48.9     0  PASS           48.9     0  PASS
+   cool setting, then the main valve shuts      60.0     2  PASS! c        48.9     0  PASS           48.9     0  PASS
+   drinking tank empty                          60.0     2  PASS! c        48.9     0  PASS           48.9     0  PASS
+   cold zone valve of this tap shuts            60.0     2  PASS! c        48.9     0  PASS           48.9     0  PASS
+   this tap's mixer stuck on hot                60.0   all  TRICKLE acs    60.0   all  TRICKLE acs    60.0   all  TRICKLE acs
+   this tap's limit stop moved up               52.0   all  TRICKLE s      52.0   all  TRICKLE s      52.0   all  TRICKLE s
+   this tap's check valve leaks                 60.0    56  TRICKLE acs    60.0    69  TRICKLE acs    60.0    61  TRICKLE acs
+   tank thermostat stuck on                     45.0     0  PASS           45.0     0  PASS           45.0     0  PASS
+   heater cut-out dead                          45.0     0  PASS           45.0     0  PASS           45.0     0  PASS
+   heater inlet check valve leaks               45.0     0  PASS           45.0     0  PASS           45.0     0  PASS
+   limiter dead                                 45.0     0  PASS           45.0     0  PASS           45.0     0  PASS
+   shower: single 3 of 20 do not pass; pairs, hidden fault first, 53 of 105 do not pass
+   basin: single 3 of 20 do not pass; pairs, hidden fault first, 47 of 105 do not pass
+   kitchen: single 3 of 20 do not pass; pairs, hidden fault first, 47 of 105 do not pass
+
+4. DESIGN D B plus one mixer for the whole hot side
+   B, plus a second Caleffi 521342A at 45 °C right behind XV-105, check valves, cut-out at 80 °C, open-or-shut taps, slow top-up
+                                                                  shower                      basin                    kitchen
+                                                peak   s>49  result        peak   s>49  result        peak   s>49  result     
+   normal use at every setting                  45.0     0  PASS           45.0     0  PASS           45.0     0  PASS
+   first water after a long pause               46.0     0  PASS           46.0     0  PASS           46.0     0  PASS
+   another tap opened                           46.0     0  PASS           46.0     0  PASS           46.0     0  PASS
+   top-up valve stuck open, kitchen on          46.0     0  PASS           46.0     0  PASS           46.0     0  PASS
+   thin stream                                  46.0     0  PASS           46.0     0  PASS           46.0     0  PASS
+   cool setting, 30 °C                          33.0     0  PASS           33.0     0  PASS           33.0     0  PASS
+   hot water lost                               18.0     0  PASS           18.0     0  PASS           18.0     0  PASS
+   leak alarm shuts main valve and XV-102       48.9     0  PASS           48.9     0  PASS           48.9     0  PASS
+   frost valve opens                            48.9     0  PASS           48.9     0  PASS           48.9     0  PASS
+   pump stops, pressure tank runs out           48.9     0  PASS           48.9     0  PASS           48.9     0  PASS
+   cool setting, then the main valve shuts      48.9     0  PASS           48.9     0  PASS           48.9     0  PASS
+   drinking tank empty                          48.9     0  PASS           48.9     0  PASS           48.9     0  PASS
+   cold zone valve of this tap shuts            48.0     0  PASS           48.0     0  PASS           48.0     0  PASS
+   this tap's mixer stuck on hot                48.0     0  PASS           48.0     0  PASS           48.0     0  PASS
+   this tap's limit stop moved up               48.0     0  PASS           48.0     0  PASS           48.0     0  PASS
+   this tap's check valve leaks                 48.0     0  PASS           48.0     0  PASS           48.0     0  PASS
+   tank thermostat stuck on                     45.0     0  PASS           45.0     0  PASS           45.0     0  PASS
+   heater cut-out dead                          45.0     0  PASS           45.0     0  PASS           45.0     0  PASS
+   heater inlet check valve leaks               45.0     0  PASS           45.0     0  PASS           45.0     0  PASS
+   central mixer stuck on hot                   45.0     0  PASS           45.0     0  PASS           45.0     0  PASS
+   central mixer set too high                   45.0     0  PASS           45.0     0  PASS           45.0     0  PASS
+   shower: single 0 of 21 do not pass; pairs, hidden fault first, 12 of 124 do not pass
+   basin: single 0 of 21 do not pass; pairs, hidden fault first, 15 of 124 do not pass
+   kitchen: single 0 of 21 do not pass; pairs, hidden fault first, 15 of 124 do not pass
+   Pairs at the shower that do not pass:
+     heater inlet check valve leaks + leak alarm shuts main valve and XV-102: 60 °C, FAIL
+     heater inlet check valve leaks + frost valve opens: 60 °C, FAIL
+     heater inlet check valve leaks + pump stops, pressure tank runs out: 60 °C, FAIL
+     heater inlet check valve leaks + cool setting, then the main valve shuts: 60 °C, FAIL
+     central mixer set too high + cold zone valve of this tap shuts: 53 °C, NOT SHOWN
+     this tap's mixer stuck on hot + central mixer stuck on hot: 60 °C, FAIL
+     this tap's mixer stuck on hot + central mixer set too high: 53 °C, FAIL
+     this tap's limit stop moved up + central mixer stuck on hot: 52 °C, FAIL
+     this tap's limit stop moved up + central mixer set too high: 52 °C, FAIL
+     this tap's check valve leaks + central mixer stuck on hot: 60 °C, FAIL
+     this tap's check valve leaks + central mixer set too high: 53 °C, FAIL
+     tank thermostat stuck on + heater cut-out dead: 99 °C, NOT SHOWN
+   Pairs at the shower that pass, but with water over 49 °C inside the 5 s: 6
+
+5. LOOP SHOWER HEATER, 1.7 kW. Its size, stored heat and switch delays are ASSUMED; no product is chosen. PROPOSED: 1.5 L heater with its own 42 °C thermostat.
+   One pass warms the water by 3.0 K at 8 L/min, 4.9 K at 5 L/min, 6.1 K at 4 L/min, 12.2 K at 2 L/min, 24.4 K at 1 L/min
+                                                        peak   s>49  what stopped it
+   steady 8 L/min                                       40.5      0  nothing
+   steady, water cools only 2 K on its way              45.1      0  cut-out, 254 s
+   screen clogs to 4.1 L/min                            45.1      0  cut-out, 166 s
+   screen clogs to 2 L/min                              42.4      0  flow switch, 61 s
+   pump stops for a minute, then runs                   47.6      0  flow switch, 61 s
+   flow switch stuck, steady                            40.5      0  nothing
+   cut-out stuck, steady                                40.5      0  nothing
+   hot cleaning run asked for, cut-out sound            45.3      0  cut-out, 54 s
+   PAIR flow switch stuck, clogs to 2 L/min             46.5      0  cut-out, 77 s
+   flow switch stuck, pump stops, then runs             54.7      2  cut-out, 71 s   <- over 49 °C
+   PAIR cut-out stuck, clogs to 2 L/min                 42.4      0  flow switch, 61 s
+   cut-out stuck, water cools only 2 K                  50.7    106  nothing   <- over 49 °C
+   PAIR cut-out stuck, hot cleaning run                 71.3    467  nothing   <- over 49 °C
+   PAIR both stuck, clogs to 2 L/min                    67.5    499  nothing   <- over 49 °C
+   PROPOSED flow switch stuck, pump stops, then runs    45.6      0  cut-out, 90 s
+   PROPOSED cut-out stuck, water cools only 2 K         42.2      0  nothing
+   PROPOSED cut-out stuck, pump stops, then runs        42.8      0  flow switch, 61 s
+   Flow switch stuck and pump stopped: stays at 49 °C or less only if the heater holds 1.4 L or more (with the ASSUMED lag).
