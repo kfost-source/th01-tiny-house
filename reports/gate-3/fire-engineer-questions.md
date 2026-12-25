@@ -7,7 +7,7 @@
 ## Questions, most important first
 
 1. **Can people sleep over such a battery at all,** and on what conditions?
-2. **What failure must we design for:** one cell, several, or the whole module after a crash or water?
+2. **What failure must we design for:** one cell, several, or the whole module after a crash or water? Our cell study cannot rule out that a whole module fails, nor show that the second one stays whole (`battery-spread.md`, branch `gate3/battery-spread`).
 3. **Which danger marks count** for people climbing out in about 53 to 99 seconds? We used 95 ppm of hydrogen fluoride, 1,400 ppm of carbon monoxide and a quarter of the burnable limit.
 4. **Is a duct to a raised pipe a sound idea,** or does it add dangers (blast in duct or module, flame at the mouth, a pipe left down)?
 5. **How should the spread of the gas round the house be shown:** by simulation, by a test, or both? Our sums rest on one assumed factor and do not cover calm air.

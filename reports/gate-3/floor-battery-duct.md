@@ -5,6 +5,7 @@
 | Part | Proposal | Label |
 | --- | --- | --- |
 | Tube | One for each half, never joined. 80 mm inside, **1.0 mm stainless steel, 316 grade** | ASSUMED. Pressure asks for almost nothing (0.4 N/mm² at 10 kPa); stones, salt and shaking set the wall |
+| Start of the duct | RoyPow: on the module's own valves. **EPT and Expion360 have no known gas outlet: there the duct starts at the tray,** so the tray itself has to be gas-tight and take the pressure. The lid sums are the pack thread's; not shown by any test | Makers' papers, read by the pack and cell threads |
 | Joints | Welded or clamped flanges with flat seals. No push-fit, no flexible hose except one short metal bellows between module and frame | ASSUMED |
 | Bends | Four at most, radius 120 mm or more, no T-piece except the tray's branch | ASSUMED |
 | Slope | Falls 20 mm a metre **away from the module** to the foot of the rear wall: 46 mm over 2.3 m | CALCULATED |

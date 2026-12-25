@@ -15,7 +15,7 @@
 
 **The point that carries everything is one assumed factor** for wind across the house. If it is 10 instead of 3, one 100 Ah cell already gives 167 ppm without a filter. Only a flow simulation or a test can settle it: [below](#the-flow-simulation-that-would-settle-it). **The factor has no source:** the interfaces thread, which set it, calls it a guess.
 
-**The worst case is not one cell.** The cell thread cannot rule out that all 16 cells of a module fail one after another, for example when two fail at once. Nothing on this page covers that.
+**The worst case is not one cell.** The cell thread cannot rule out that all 16 cells of a module fail one after another, for example when two fail at once. The second module is not shown to stay whole either, so both count. Even the mild case is two cells, since a neighbour may open its valve. **This page sums one cell only and covers none of that.** Figures: `battery-spread.md`, branch `gate3/battery-spread`, 98d5598.
 
 **Why an electric car does not answer this:** it lets its gas out under the floor, and people step out at once. Here two people sleep and need 53 to 99 seconds.
 
