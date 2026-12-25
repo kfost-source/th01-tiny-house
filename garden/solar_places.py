@@ -12,7 +12,7 @@ from harvest_target import PLAN, RESTART
 from spare_weight import H
 
 LOST = dict(Denver=.14, Minneapolis=.79, Seattle=.95, Phoenix=.06, Atlanta=.86)
-CASES = {"ground, every day": (8, 0, 0, 0), "ground, dry only": (None, 0, 0, 0), "a. six on the roof": (0, 0, 0, 0)}                       # ground panels, panels in the tray, in_share, share of the skylight that is dark
+CASES = {"ground, every day": (8, 0, 0, 0), "ground, dry only": (-8, 0, 0, 0), "a. six on the roof": (0, 0, 0, 0)}                       # ground panels (negative: only on dry ground), panels in the tray, in_share, share of the skylight that is dark
 for x in (0, .25, .5): CASES[f"b. and a tray of six, in for {x:.0%}"] = (0, 6, x, x)
 for x in (0, .25, .5): CASES[f"c. and a tray of four, in for {x:.0%}"] = (0, 4, x, 0)
 SIX_ROOF = PLAN["roof"]; real_run = W.run; dark = 0.0
@@ -37,12 +37,13 @@ def sky_free(site, d, base):                                # the room loses its
     sky = (d.sun_garden - base.sun_garden) / H.A["stay_sky"]; return d.sun_room - dark * (1 - H.A["stay_sky"]) * sky
 
 
-def months(job, skip=()):
-    """D.one, with winter mode in the months of skip."""
+def months(job, skip=(), keep=None):
+    """D.one, with winter mode in the months of skip. keep: for each month the share of the ground panels' sun that is left."""
     at, inside = [0], [False]
     def run(*a, **k):
         if inside[0]: return real_run(*a, **k)
         at[0] += 1; inside[0] = True
+        if keep: a = (*a[:3], a[3] * keep[at[0]], *a[4:])
         try: return None if at[0] in skip else real_run(*a, **k)
         finally: inside[0] = False
     W.run = run
@@ -50,10 +51,13 @@ def months(job, skip=()):
     finally: W.run = real_run
 
 
+def on_ground(n, site): return n if n >= 0 else -n * (1 - LOST[site])
+
+
 def one(a):
     global dark
     name, site = a; ground, tray, x, dark = CASES[name]; H.crop_sun, H.forcing = crop_sun, forcing
-    job = (name, D.case(**(PLAN | dict(roof=SIX_ROOF + tray * (1 - x))), panels=8 * (1 - LOST[site]) if ground is None else ground), site, "damper in use"); full = months(job); winter = months(job, range(1, 13)); assert not any(r["runs"] for r in winter)
+    job = (name, D.case(**(PLAN | dict(roof=SIX_ROOF + tray * (1 - x))), panels=on_ground(ground, site)), site, "damper in use"); full = months(job); winter = months(job, range(1, 13)); assert not any(r["runs"] for r in winter)
     return [f if f["runs"] and f["grams"] >= w["grams"] else w for f, w in zip(full, winter)]
 
 
