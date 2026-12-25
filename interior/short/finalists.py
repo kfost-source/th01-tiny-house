@@ -73,5 +73,7 @@ if __name__ == "__main__":
     if WHAT == "daylight":
         import daylight as D
         if WHO == "bumper": D.F0 = 0; D.X0 = 0; D.ZD = 0
+        if WHO == "short":       # the skylight that fits beside six panels, and the one the owner asked for; its place among the panels is not solved
+            big = K.copy.deepcopy(c); s = big["skylight"]; s[3] = round(s[2] + 2e6 / (s[1] - s[0])); K.C["concepts"] = {"1.74 m2 skylight": c, "2.00 m2 skylight": big}
         o = HERE / ("daylight " + WHO); o.mkdir(exist_ok=True); D.main(o)
     else: dict(check=check, pictures=pictures)[WHAT]()

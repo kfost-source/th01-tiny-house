@@ -33,7 +33,7 @@ def build(name):
     for k, x in c["boxes"].items():
         if x["box"][5] <= 0 or x.get("outside") or "inside" in x or x.get("later") or x["kind"] in ("bath", "rail") or k in ("garden tanks", "drinking water", "water treatment", "catch tank"): continue
         q = m3(x["box"])
-        if k == "shelf over the bath": q[5] = q[4] + .15                                     # low baskets, light passes over them
+        if k == "shelf over the bath" and x.get("store"): q[5] = q[4] + .15                                     # low baskets, light passes over them
         if k == "root trays, vines above": r += Y.box("soil", "crop", *q[:4], q[4], .95) + Y.quad("pane", "gfront", [(q[0], q[3], .72), (q[0], q[3], H), (q[1], q[3], H), (q[1], q[3], .72)]); boxes[k] = q; continue
         r += Y.box("wall" if x["kind"] == "wall" else "cabinet", "b" + "".join(z for z in k if z.isalnum()), *q); boxes[k] = q
     b = m3([*c["bath_door"], 0, 2100]); r += Y.box("wall", "bathdoor", *b); v = c["vines"]; vx = [(z - F0) / 1000 for z in v[:2]]; y, z0, z1 = [z / 1000 for z in v[2:]]
@@ -67,7 +67,7 @@ def trace(pool, tag, g, P, opt):
 def main(out=HERE):
     t0 = time.time(); names = list(K.C["concepts"]); S = {n: build(n) for n in names}; pool = ThreadPoolExecutor(8); print({n[0]: len(S[n][0]) for n in names}, "sensors")
     J = {(n, g): trace(pool, n[0], g, S[n][0], OPT) for n in names for g in G}; DC = {k: np.vstack([f.result() for f in v]) for k, v in J.items()}; print("traced in", round(time.time() - t0), "s")
-    n = names[0]; pk = np.arange(0, len(S[n][0]), 12); sky = np.r_[.2, np.ones(2305)] / np.pi; f = sum(np.vstack([x.result() for x in trace(pool, "A", g, S[n][0][pk], FINE)]) for g in G) @ sky; o = sum(DC[n, g][pk] for g in G) @ sky; print(f"three times the rays: mean {f.mean() / o.mean() - 1:+.1%}, worst point {abs(f / o - 1).max():.1%}")
+    n = names[0]; pk = np.arange(0, len(S[n][0]), 12); sky = np.r_[.2, np.ones(2305)] / np.pi; f = sum(np.vstack([x.result() for x in trace(pool, n[0], g, S[n][0][pk], FINE)]) for g in G) @ sky; o = sum(DC[n, g][pk] for g in G) @ sky; print(f"three times the rays: mean {f.mean() / o.mean() - 1:+.1%}, worst point {abs(f / o - 1).max():.1%}")
     rows, maps = [], {}
     for site in SITES:
         d = Y.weather(site); shade = ((d.temp_air > 18) & (d.south > 200)).values; mon = d.local.dt.month.values; days = len(set(d.local.dt.date))

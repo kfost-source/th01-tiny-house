@@ -72,7 +72,7 @@ C["spread"]["escape ladder at the bath window"] = dict(line="trailer_extras", kg
 del C["spread"]["second way out, beyond its ladder"]      # both deck windows are weighed as windows already
 C["spread"]["screens closed by hand"]["kg"] = SCREENS      # PR 59
 C["over_budget"] = C["over_budget"] | {"trailer_extras": C["over_budget"].get("trailer_extras", 0) - 11 + 4 + 2 + 15 + SCREENS - 10, "solar": 14 * (PANELS - 5), "water_system": 6, "garden_doser": 10}      # the 10 is the third mushroom box
-C["small_items"] = {k: {"sun bench": "kitchen", "far bench": "kitchen", "backup heater": "power bay", "heater fuel": "power bay", "winter fuel can": "power bay", "side wall 2": "side wall 1"}.get(v, v) for k, v in C["small_items"].items()}
+C["small_items"] = {k: {"third mushroom box": "low shelves", "sun bench": "kitchen", "far bench": "kitchen", "backup heater": "power bay", "heater fuel": "power bay", "winter fuel can": "power bay", "side wall 2": "side wall 1"}.get(v, v) for k, v in C["small_items"].items()}
 # air exchanger with two silencers over the bath (exchanger thread, sketch level): no storage there any more
 put("shelf over the bath", store=0); put("air exchanger", [565, 1136, 250, 853, 2150, 2391], kind="climate", inside="shelf over the bath", kg={"climate": 14.5}); put("silencer to the bed", [5, 327, 170, 1150, 2105, 2427], kind="climate", inside="shelf over the bath", kg={"climate": 9}); put("silencer for used air", [333, 562, 530, 1578, 2105, 2334], kind="climate", inside="shelf over the bath", kg={"climate": 6}); del LABEL["shelf over the bath"]
 del c["holes"]["bath fan outlet"]; c["holes"]["exchanger outlet"] = ["sun", 860, 1010, 2200, 2350]
@@ -81,15 +81,56 @@ C["dropped"] = [*C["dropped"], "Backup diesel"]; C["travel_water"] = {**C["trave
 MORE = {"battery": (59, "battery box"), "shell": (8, "roof"), "water_system": (8, "drinking water"), "power_wiring": (48, "power bay"), "garden_doser": (33, "root trays, vines above"), "automation": (7, "roof"), "safety": (9, "roof"), "interior": (24, "roof")}
 for k, (kg, x) in MORE.items(): C["spread"][f"rest of the weight list, {k}"] = dict(line=k, kg=kg, x=x); C["over_budget"][k] = C["over_budget"].get(k, 0) + kg
 for k, kg in dict(windows_doors=-46, bathroom=-19, climate=20).items(): C["over_budget"][k] = C["over_budget"].get(k, 0) + kg
+# ---- fourth version, 2026-12-25 ----
+# no mushrooms in the first build: entrance cupboard with a closed steel front, metal pull-out for pots, pans and dishes only
+put("cleaning, mushrooms", store=0.75, kg={"interior": 14}); b["cleaning, mushrooms"]["kg"] = {"interior": 14}; b.pop("third mushroom box", None); put("pots pull-out", [2216, 2616, 1590, 2140, 175, 975], store=0.75, kg={"interior": 14}); del c["holes"]["mushroom outlet"]; b["stairs"]["store"] = 0.175; C["over_budget"]["garden_doser"] -= 25.5
+b.pop("wall heater", None); C["over_budget"]["climate"] -= 3
+# kitchen: one worktop 630 deep, 20 mm of fire wall beside the fridge, board up to the ceiling, hood 610 wide
+for n_ in ("worktop over the fridge", "worktop at the hob"): b.pop(n_)
+put("worktop, one piece", [3366, 4081, 1516, 2146, 832, 900], kg={"interior": 13}); put("fridge", [3369, 3864, 1556, 2146, 182, 822]); put("fire wall beside the fridge", [3864, 3884, 1586, 2146, 0, 832], kind="wall", kg={"interior": 4}); put("hob block", [3884, 4246, 1586, 2146, 0, 832])
+put("fire board behind the hob", [3366, 4346, 2136, 2146, 900, 2440]); put("hood", [3621, 4231, 1656, 2136, 1560, 1660]); put("fire blanket", [3250, 3330, 1506, 1536, 1000, 1250], kg={"interior": 1})
+# dosing machine rolls out with 18 mm to the garden front's post; two high shelves stay, a 200 mm step is enough
+put("side wall 1", [3623, 3653, 0, 620, 0, 1250]); put("side wall 1, removable end", [3623, 3653, 620, 806, 0, 1250], kind="wall", soft=True, kg={"garden_doser": 1}); put("dosing machine", [3656, 4653, 5, 615, 175, 1255]); put("stacked shelves", [3656, 4653, 0, 600, 1300, 2060], tiers=2, kg={"garden_doser": 14}); C["over_budget"]["garden_doser"] -= 15
+put("eye and skin rinse", [3240, 3560, 250, 550, 1700, 2100], kind="living", soft=True, inside="root trays, vines above", kg={"interior": 5})      # over the tray, 27 kg full, on two fixings, empty on the road
+# climate: no troughs and no boxes, bare units 729 x 200 x 292 (maker's sheet) with 150 free above and 120 at each side. PROVISIONAL, best places found, see the misses
+for n_ in ("trough, room unit", "trough, garden unit", "shelf over the rear window"): b.pop(n_)
+C["over_budget"]["climate"] -= 4; put("cleaning, mushrooms", [1215, 1595, 0, 600, 0, 1990]); put("climate units", [1215, 1415, 120, 849, 1998, 2290], soft=True); put("climate units 2", [4476, 4676, 1297, 2026, 1998, 2290], soft=True)
+# table and two seats over a corner, by the entrance, free from floor to ceiling. Loose; folded, all three hang on the dosing machine's cover (interior thread, gate2/plan-2-check). NOT TO BE USED until a gas test has passed
+for n_ in ("table flap", "sun bench", "far bench"): b.pop(n_)
+put("table", [1680, 2180, 880, 1280, 710, 750], soft=True, mode="meal", kg={"interior": 6}); put("seat 1", [1250, 1610, 900, 1260, 0, 450], soft=True, mode="meal", kg={"interior": 4}); put("seat 2", [1520, 1880, 1330, 1690, 0, 450], soft=True, mode="meal", kg={"interior": 4}); c["life"]["eat"] = [2150, 1300]; c["sit"]["seat at the table"] = [1430, 1080, 1180]; c["sit"].pop("seat at the rear window")
+# fresh air over the bath: preheater with straight duct, two soft silencers, exchanger off the bed wall; a flat duct over the stairs
+for n_ in ("silencer to the bed", "silencer for used air"): b.pop(n_)
+IN = dict(kind="climate", inside="shelf over the bath"); put("preheater", [5, 297, 1300, 1592, 2120, 2323], kg={"climate": 4.5}, **IN); put("straight duct", [76, 226, 1002, 1300, 2145, 2295], kg={"climate": 1}, **IN); put("silencer to the bed", [5, 185, 0, 1000, 2110, 2290], kg={"climate": 1}, **IN); put("silencer for used air", [375, 555, 250, 1250, 2110, 2290], kg={"climate": 1}, **IN)
+put("flat duct over the stairs", [120, 340, 1612, 2146, 2330, 2440], kind="climate", kg={"climate": 1}); c["holes"]["bed air intake"] = ["far", 120, 340, 2355, 2410]; C["over_budget"]["climate"] -= 6.5
+# hood air: no duct fits under the stairs, because the front door's threshold lies in the way. Flap in the door-side wall over the stairs, 3 m from the hood's outlet
+c["holes"]["hood air flap"] = ["far", 200, 700, 1650, 1780]
+# switches, phones, coats. The main switch is 1.27 m from the front threshold, and stands 80 mm in front of the entrance cupboard's front corner: that cupboard needs a rolling or folding front, no swinging door
+put("inside main switch", [1210, 1300, 680, 880, 1200, 1450], soft=True, kg={"interior": 2}); put("phone shelf, steel", [1210, 1310, 680, 890, 1520, 1540], soft=True, kg={"interior": 1}); put("grab bar at the bath window", [1110, 1140, 150, 180, 960, 1460], kind="bath", kg={"interior": 1}); put("coat hooks", [620, 1160, 1450, 1608, 1000, 1850], soft=True, kg={"interior": 1})
+# under the floor. PROVISIONAL: frame parts still cross both battery trays and the tank
+q_ = b["battery box"]; q_["kg"] = {}; put("floor battery, front half", [2698, 3207, 649, 1497, -400, -140], kind="power", mode="new battery", kg={"battery": 158}); put("floor battery, rear half", [3745, 4254, 348, 1196, -400, -140], kind="power", mode="new battery", kg={"battery": 158})
+put("battery gas pipes", [4840, 4920, 110, 320, -140, 2640], kind="power", outside="rear", kg={"battery": 6}); C["over_budget"]["battery"] += 6      # the upper part, to 1.5 m over the panels, folds down for the road and is not drawn
+put("treated greywater", [2126, 2460, 423, 1723, -290, -140], liters=48, mode="ahead of the axles"); put("waste tank", [120, 760, 383, 1763, -370, -140], liters=122); c["holes"]["kitchen drain"] = ["floor", 2345, 2405, 1650, 1710]; c["holes"]["garden drain"] = ["floor", 2340, 2400, 450, 510]
+put("rear guard bar", [4848, 4920, -60, 2206, -317, -217])
+# tail lamps with reflectors at one height on brackets from the guard bar, as far back as the climate unit
+put("tail lamp, sun side", [4920, 5193, -60, 90, -317, -217], outside="rear"); put("tail lamp, door side", [4920, 5193, 2056, 2206, -317, -217], outside="rear")
+for g_ in c["glass"]:
+    if g_[:2] == ["south", 500]: g_[4] = 2020
+LABEL.update({"cleaning, mushrooms": 50, "pots pull-out": 30})
+g_ = next((k for k in c["cargo"] if k.startswith("shelf over the rear")), None)      # its load goes to the entrance cupboard
+if g_: h_ = next((k for k in c["cargo"] if k.startswith("cleaning")), "cleaning, mushrooms"); c["cargo"][h_] = c["cargo"].get(h_, 0) + c["cargo"].pop(g_)
+LABEL.pop("shelf over the rear window", None)
 C["concepts"][A] = c
 
 
 def run():
     E["axle"].update(planned=3233, range=[3173, 3293])      # 5.67 m behind the pin, from the sway work with the battery behind the wheels; 60 mm of play
     r = K.check(A); q = K.copy.deepcopy(c)                   # low shelves and mushroom box are light and unhook, then the dosing machine rolls out under the power bay
-    q["boxes"]["power bay"]["soft"] = True; r["machine_can_leave"] = dict(as_it_stands=r["machine_can_leave"]); q = K.copy.deepcopy(c)
+    q["boxes"]["power bay"]["soft"] = True; del q["boxes"]["side wall 1, removable end"]; r["machine_can_leave"] = dict(as_it_stands=r["machine_can_leave"]); q = K.copy.deepcopy(c)
     for e in (1150, 1130, 1110, 1090, 1070, 1050, 1000): q["boxes"]["stair wall"]["box"][1] = e; r["machine_can_leave"][f"stair wall ends at {e}"] = K.machine_out(q)
     if any(r["machine_can_leave"].values()): r["misses"] = [m for m in r["misses"] if "dosing machine cannot" not in m]
+    r["misses"] += ["climate units: room unit 249 mm wider than the cupboard below it, main switch and phone shelf 0.5 m under it",
+                    "climate units: garden unit reaches 163 mm over the glass door's way out and 289 mm beyond the sink, hood 0.42 m away, not in the garden",
+                    "climate units: seats less than 1.5 m beside both air streams, no place in the room has that"]
     s = b["low shelves"]["box"]; r["growing_m2"]["low shelves"] = round(3 * (s[1] - s[0]) * (s[3] - s[2] - 40) / 1e6, 2)
     if r["growing_m2"]["shelves"] + r["growing_m2"]["low shelves"] >= 2: r["misses"] = [m for m in r["misses"] if not m.startswith("shelves only")]
     return r

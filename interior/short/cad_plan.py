@@ -10,13 +10,13 @@ import plan as P  # noqa: E402
 
 OUT = Path(__file__).resolve().parents[2] / "cad/route/plans/gooseneck-7400.yaml"
 FL, W, H, D = P.E["floor"], P.K.W, P.K.H, P.K.D; COVER = (252, 175); LABEL = "ASSUMED"
-CODE = P.C["cad_names"] | {"bed door, open": "INT-LIN", "deck guard": "INT-LIN", "garden glass front": "GRW-SUN", "hob block": "INT-KIT", "worktop over the fridge": "INT-KIT", "worktop at the hob": "INT-KIT", "worktop beside the sink": "INT-KIT", "fire board behind the hob": "INT-KIT", "hood": "INT-KIT", "food drawers": "INT-STR", "extinguisher": "INT-STR", "table flap": "INT-STR", "rear steps": "INT-STR", "rear guard bar": "CHA-GRD", "air exchanger": "CLI-HPM", "silencer to the bed": "CLI-HPM", "silencer for used air": "CLI-HPM", "bay panel 1": "INT-LIN", "bay panel 2": "INT-LIN", "low shelves": "GRW-SHV", "third mushroom box": "GRW-MSH", "wall heater": "CLI-HTR", "outdoor unit, rear": "CLI-HPM",
+CODE = P.C["cad_names"] | {"bed door, open": "INT-LIN", "deck guard": "INT-LIN", "garden glass front": "GRW-SUN", "hob block": "INT-KIT", "worktop over the fridge": "INT-KIT", "worktop at the hob": "INT-KIT", "worktop beside the sink": "INT-KIT", "fire board behind the hob": "INT-KIT", "hood": "INT-KIT", "food drawers": "INT-STR", "extinguisher": "INT-STR", "table flap": "INT-STR", "rear steps": "INT-STR", "rear guard bar": "CHA-GRD", "worktop, one piece": "INT-KIT", "fire wall beside the fridge": "INT-KIT", "fire blanket": "INT-KIT", "pots pull-out": "INT-STR", "cleaning, mushrooms": "INT-STR", "side wall 1, removable end": "GRW-DOS", "eye and skin rinse": "INT-STR", "seat 1": "INT-LNG", "seat 2": "INT-LNG", "preheater": "CLI-HPM", "straight duct": "CLI-HPM", "flat duct over the stairs": "CLI-HPM", "climate units 2": "CLI-HPM", "inside main switch": "INT-STR", "phone shelf, steel": "INT-STR", "coat hooks": "INT-STR", "grab bar at the bath window": "INT-STR", "floor battery, front half": "PWR-BAT", "floor battery, rear half": "PWR-BAT", "battery gas pipes": "PWR-BAT", "tail lamp, sun side": "CHA-GRD", "tail lamp, door side": "CHA-GRD", "air exchanger": "CLI-HPM", "silencer to the bed": "CLI-HPM", "silencer for used air": "CLI-HPM", "bay panel 1": "INT-LIN", "bay panel 2": "INT-LIN", "low shelves": "GRW-SHV", "third mushroom box": "GRW-MSH", "wall heater": "CLI-HTR", "outdoor unit, rear": "CLI-HPM",
                            "trough, room unit": "CLI-HPM", "trough, garden unit": "CLI-HPM", "shelf over the rear window": "INT-STR", "fridge": "INT-KIT", "garden tanks": "WAT-FRS", "garden tanks 2": "WAT-FRS"}
-NAME = {"deck guard": "bed wall", "bed door, open": "bed door"}
+NAME = {"cleaning, mushrooms": "entrance cupboard", "climate units": "climate unit, room", "climate units 2": "climate unit, garden", "deck guard": "bed wall", "bed door, open": "bed door"}
 # budget line of the interior's own "extras", as the drawing scripts know them
 LINE = {"rear guard": "rear_guard_tape", "lining": "raised_part", "stiffer": "shell", "second ladder": "raised_part", "ladder at": "raised_part", "handrail": "raised_part", "screens": "windows_doors", "air duct": "climate", "hand vent": "windows_doors", "frame under": "interior", "patches": "shell", "escape ladder": "raised_part", "box for": "small_items"}
 # weight that the list keeps in one sum and the drawing needs per block: {block: {line: kg}}, and the row it is taken from
-MOVE = {"rear guard bar": ({"rear_guard_tape": 30}, "rear guard and"), "side wall 1": ({"garden_doser": 8}, "Side walls of"), "breaker panel": ({"power_wiring": 8}, "wiring"), "garden glass front": ({"garden_doser": 30}, "Garden front")}
+MOVE = {"tail lamp, sun side": ({"rear_guard_tape": 2}, "rear guard and"), "tail lamp, door side": ({"rear_guard_tape": 2}, "rear guard and"), "rear guard bar": ({"rear_guard_tape": 30}, "rear guard and"), "side wall 1": ({"garden_doser": 8}, "Side walls of"), "breaker panel": ({"power_wiring": 8}, "wiring"), "garden glass front": ({"garden_doser": 30}, "Garden front")}
 KG = {"wall heater": {"small_items": 3}, "stairs": {"raised_part": 26}, "chemical box": {"garden_doser": 17}, "garden tanks": {"water_system": 18.6}, "garden tanks 2": {"water_system": 6.4}, "water heater": {"water_system": 8}, "kitchen": {"interior": 22, "water_system": 32}}
 
 
@@ -41,7 +41,7 @@ def make():
         if o["kind"] == "space": o["label"] = LABEL
         if isinstance(q.get("inside"), str): o["inside"] = [q["inside"]]
         if k == "table": x = q["box"]; o["boxes"] = [[*x[:4], 0, x[5] - x[4]]]; o["home"] = [0, 0, x[4]]
-        if k == "rear steps": o["home"] = [2430, -110, -330]
+        if k == "rear steps": o["home"] = [2460, -110, -330]
         # lies on the floor on the road
         blocks.append(o)
     CODE["roof panel"] = "PWR-SOL"; l, w = P.C["roof"]["panel"]
@@ -76,6 +76,6 @@ def clashes(plan):
 
 if __name__ == "__main__":
     plan, total = make(); print("clashes", clashes(plan)); print("kg", round(sum(plan["list_kg"].values()), 1), "own list", round(total, 1)); assert abs(sum(plan["list_kg"].values()) - total) < 9, "weight lost between the lists"
-    f = lambda v: yaml.safe_dump(v, default_flow_style=True, sort_keys=False, width=10000).strip(); t = ["# SPDX-License-Identifier: CERN-OHL-S-2.0", "# The shorter gooseneck, 7.4 m body. Written by interior/short/cad_plan.py from interior/short/plan.py: change it there, not here.", "# THIRD VERSION, without the diesel heater. BATTERY PLACE OPEN: only its weight is in, among the undrawn for the fire study. Provisional: pipe holes, diesel heater, weights. Six roof panels."]
+    f = lambda v: yaml.safe_dump(v, default_flow_style=True, sort_keys=False, width=10000).strip(); t = ["# SPDX-License-Identifier: CERN-OHL-S-2.0", "# The shorter gooseneck, 7.4 m body. Written by interior/short/cad_plan.py from interior/short/plan.py: change it there, not here.", "# FOURTH VERSION. PROVISIONAL: battery halves and rear tank under the floor (frame parts cross them), climate units, seats, pipe holes, weights. Six roof panels."]
     for k, v in plan.items(): t += [f"{k}:", *("  - " + f(x) for x in v)] if isinstance(v, list) else [f"{k}: " + f(v).removesuffix("\n...")]
     OUT.parent.mkdir(parents=True, exist_ok=True); OUT.write_text("\n".join(t) + "\n", encoding="utf-8", newline="\n"); print("written")
