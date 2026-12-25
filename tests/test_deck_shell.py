@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 import pytest
 ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT / "sim/deck-shell"))
-import house as H  # noqa: E402
+import shell_house as H  # noqa: E402
 import shell as S  # noqa: E402
 SIDE = ("0.5 g sideways",)
 
@@ -42,7 +42,7 @@ def test_anchors_give_one_and_a_half_at_22_metres_a_second():
 def test_house_stays_on_its_frame_without_glue():
     code = """
 import sys; sys.path.insert(0, 'sim/deck-shell')
-import house as H
+import shell_house as H
 H.use('short'); out, info = H.study(150, '', which=('0.5 g sideways', '3 g on the road'), say=lambda *a: None, fail=H.ALL_GLUE, slots=True, **H.lean())
 m = H.build(150, **H.lean(), slots=True); f, l = H.cases(m)[0]['1 g']; held = m.reactions(m.solve(f, l), l); pin = sum(q[2][2] for q in held if q[0] == 'pin') / 9.81 / H.C['mass']['total']
 print(abs(info['side']['shift']), min(v[0] for (a, b), v in out.items() if b == 'kN each'), pin, H.C['road']['hitch_share'][1])"""

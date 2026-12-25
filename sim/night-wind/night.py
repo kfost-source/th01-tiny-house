@@ -5,7 +5,7 @@ CALCULATED, a check beside the shell study, not instead of it. Nothing is measur
 import csv, math, sys
 from pathlib import Path
 HERE = Path(__file__).resolve().parent; G = 9.81; AIR = 1.225; SAFE = 1.5          # 1.5 on the wind's force, SAF-17
-CD, CL = 2.0, 1.3                                             # side push and roof lift, the severe pair of sim/deck-shell/house.py, from memory of the wind codes, UNREAD
+CD, CL = 2.0, 1.3                                             # side push and roof lift, the severe pair of sim/deck-shell/shell_house.py, from memory of the wind codes, UNREAD
 LOW = dict(x=(2.30, 7.25), z=(0.70, 3.40)); NECK = dict(x=(-0.15, 2.30), z=(1.62, 3.40)); WIDE = 2.42      # body behind the hitch pin; shorter gooseneck, rounded
 WHEEL = dict(x=5.67, y=1.01); LEG = dict(x=2.35, y=0.75); HITCH = 0.19                                    # middle of the axles, landing legs, share of the weight in front
 KG = dict(people=5200.0, empty=4500.0)                        # two people asleep, water low, 120 kg of belongings inside; lightest, as in the shell study. ASSUMED

@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Shell model of the whole gooseneck body with its openings, standing on the steel neck and aluminium rails through glue lines and bolts.
 
-Run:  python sim/deck-shell/house.py [first | full] [mesh in mm]
+Run:  python sim/deck-shell/shell_house.py [first | full] [mesh in mm]
 Inputs: house.yaml. Solver and its checks: shell.py. Interior walls, glass and window frames give no help.
 """
 import json, sys, time

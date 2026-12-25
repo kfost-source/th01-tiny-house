@@ -3,7 +3,7 @@
 Run: python sim/deck-shell/places.py
 x and room_x: middle, behind the pin or ball, and from the inside of the lower front wall. y from the centre line, minus on the sun side. z above the road. size_1 lies along the house, or across it on the end walls; size_2 is upright (fore and aft on the floor)."""
 import copy, csv
-import house as H
+import shell_house as H
 import roof_anchor as RA
 
 START = copy.deepcopy(H.C)

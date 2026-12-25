@@ -3,7 +3,7 @@
 Run: python sim/deck-shell/roof_anchor.py [short | bumper] [mesh in mm]"""
 import sys
 import numpy as np
-import house as H
+import shell_house as H
 
 PULL, LONG, WIDE, HIGH = 22200., 600, 160, 60       # break load asked; plate; height of the eye above the roof's middle: panel half 61 and little more, ASSUMED
 PLACES = {"short": (900, 3500), "bumper": (4940, 9240)}      # between the two rows of panels, clear of skylight and crosswise panels

@@ -2,7 +2,7 @@
 """A glass door down to the floor in the rear wall instead of the rear window, shorter gooseneck: twist stiffness of the bare shell, stress under the trailer study's twists, and all road and parked cases. SIMULATED.
 Run: python sim/deck-shell/rear_door.py [mesh in mm]"""
 import sys
-import house as H
+import shell_house as H
 h = float(next((a for a in sys.argv[1:] if a.isdigit()), 90)); H.use("short"); O, Q = H.C["openings"], H.C["patches"]; win = O["rear window"]
 # a door's lower corners are the floor's edge: only the two top corners are inside the wall. The feet of the rails keep their patches.
 DOOR = ["rear", 690, 1450, 0, 1930]

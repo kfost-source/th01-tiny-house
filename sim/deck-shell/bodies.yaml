@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-# The two trailers still open on 2026-12-24, as changes to house.yaml. mm behind the pin or ball. Run: python sim/deck-shell/house.py short lean 60, or bumper lean 60.
+# The two trailers still open on 2026-12-24, as changes to house.yaml. mm behind the pin or ball. Run: python sim/deck-shell/shell_house.py short lean 60, or bumper lean 60.
 # Openings: interior study, branch gate2/interior-short, commit c6f245f. Frames: branch gate1/neck-frame a8d97be with the trailer thread's unfinished newer places of the same evening; axles at 5.67 and 7.74 m with the battery behind the wheels, being checked there. PROVISIONAL. Everything ASSUMED unless a line says otherwise.
 short:                                      # gooseneck, 1.0 m shorter: lower room 4,676, 7.4 m of body
   planes: {rear: 7181.5}

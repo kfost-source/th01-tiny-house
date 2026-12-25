@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-# Shell and frame of the gooseneck house for sim/deck-shell/house.py. mm, kg. x behind the hitch pin, y from the centre line (minus: sun side), z above the road.
+# Shell and frame of the gooseneck house for sim/deck-shell/shell_house.py. mm, kg. x behind the hitch pin, y from the centre line (minus: sun side), z above the road.
 # Provisional copies on 2026-12-24 from work in review: steel neck and frame from the trailer study (sim/gooseneck/neck.yaml, branch gate1/neck-frame),
 # openings and places from the interior study, plan A (interior/concepts.yaml, branch gate2/interior-gooseneck). ASSUMED unless a line says otherwise.
 planes: {nose: -81.5, front: 2368.5, rear: 8181.5, side: 1141.5, floor: 767.4, deck: 1865, roof: 3338, wall_foot: 1624, step_x: 2300}     # middle of each panel; wall_foot: lower edge of the side walls beside the deck; step_x: outer face of the lower front wall

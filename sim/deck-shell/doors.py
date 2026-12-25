@@ -3,7 +3,7 @@
 Run: python sim/deck-shell/doors.py [mesh in mm]"""
 import sys
 import numpy as np
-import house as H
+import shell_house as H
 h = float(next((a for a in sys.argv[1:] if a.isdigit()), 90)); H.use("short"); O, Q, P = H.C["openings"], H.C["patches"], H.P
 for q in ("deck", "wall_foot"): P[q] += 86
 H.F["neck"]["z"] += 86; H.F["riser"]["z"] = [H.F["riser"]["z"][0], H.F["riser"]["z"][1] + 86]; H.C["ball_z"] += 86      # neck and raised floor 86 mm higher, 2026-12-25

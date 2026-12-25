@@ -6,7 +6,7 @@ import csv, importlib.util, math, sys
 from pathlib import Path
 HERE = Path(__file__).resolve().parent; G = 9.81
 spec = importlib.util.spec_from_file_location("night_wind", HERE.parent / "night-wind/night.py"); N = importlib.util.module_from_spec(spec); spec.loader.exec_module(N)
-GUST = 22.0; UNEVEN = 1.6                                     # SAF-17; hardest strap against the mean, sim/deck-shell/house.py
+GUST = 22.0; UNEVEN = 1.6                                     # SAF-17; hardest strap against the mean, sim/deck-shell/shell_house.py
 OUT = 1.507; RAIL = 0.725                                     # anchor and rail from the house's middle line, sim/strap-bracket/bracket.py
 TEST = 7000.0; FAIL = 10500.0                                 # straight pull on the spot, and what nothing may break at: proposed here
 ARM = dict(h=100.0, b=50.0, t=6.0, long=1.55, fy=240.0)       # aluminium box 6061-T6, mm; no welds

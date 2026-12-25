@@ -101,4 +101,4 @@ Two plates of 600 x 160 x 8 mm aluminium with one eye each and 10 M8 inserts, on
 6. Test a group of four at the real spacing too, and one whole bar with its bolts.
 7. Pull the elastic glue strip in the same way, new and aged: 2.5 N/mm² or more is assumed.
 
-Files: `sim/deck-shell/` (`shell.py`, `house.py`, `house.yaml`, `bodies.yaml`, `places.py`, `places.csv`, `roof_anchor.py`, `results-gooseneck.txt`; long gooseneck `results.txt`, `results-other.txt`; bumper-pull `results-bumper-pull.txt`), `tests/test_deck_shell.py`. Run `python sim/deck-shell/house.py short lean 60`; the second word may also be `side`, `storm`, `rebound`, `tip`, `edges`, `gone`.
+Files: `sim/deck-shell/` (`shell.py`, `shell_house.py`, `house.yaml`, `bodies.yaml`, `places.py`, `places.csv`, `roof_anchor.py`, `results-gooseneck.txt`; long gooseneck `results.txt`, `results-other.txt`; bumper-pull `results-bumper-pull.txt`), `tests/test_deck_shell.py`. Run `python sim/deck-shell/shell_house.py short lean 60`; the second word may also be `side`, `storm`, `rebound`, `tip`, `edges`, `gone`.

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Ground panels on wet grass, compared by what a person can touch. Hand sums, CALCULATED from wet.yaml.   python3 electronics/ground-panels/wet.py   (writes wet.md)"""
 from pathlib import Path
 import yaml

@@ -3,7 +3,7 @@
 Run: python sim/deck-shell/roof_load.py [mesh in mm]"""
 import sys
 import numpy as np
-import house as H
+import shell_house as H
 P = H.P; SNOW, SPAN = 1.9e-3, 2 * P["side"]
 LIFT = {"45 m/s, wind factor 1.7": .5 * 1.225 * 45 ** 2 * 1.7e-6, "45 m/s, wind factor 2.5": .5 * 1.225 * 45 ** 2 * 2.5e-6}
 
