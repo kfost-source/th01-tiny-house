@@ -20,7 +20,7 @@ A design on paper: both bed windows, bath window, the other ways out.* <!-- wind
 | Under 72 °F (22 °C) | Open | Open by day. Blinds shut from sunset to sunrise |
 | Over 72 °F (22 °C) in the warm season* | **Open while the cooling works** | **Outside screens down before it gets that warm** |
 | Over 72 °F (22 °C) outside the warm season | Open | Open. Lower the screens yourself when the rooms pass 77 °F (25 °C)* |
-| Cooling lost, any hour | **Screen down** | **Screens down.** Then card 3 |
+| Cooling lost, any hour | **Card 3 first** | Children, old and ill people out, then screens. **A room at 82 °F (28 °C): leave, no screens** |
 | Wind over 22 mph (10 m/s)*† | Screen in | Screens in | <!-- controls, M-44 -->
 
 - **Warm season:** from the first day over 77 °F (25 °C) until a week has passed without one.* <!-- controls -->

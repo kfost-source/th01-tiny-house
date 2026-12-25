@@ -25,7 +25,7 @@ Six roof panels, 27 kWh of battery, every planned saving built. **Simulated, rou
 
 **It starts when one battery half falls under 50%, and ends when both are over 65%.*** <!-- climate -->
 
-- [ ] Rooms 63 to 82 °F (17 to 28 °C). <!-- climate -->
+- [ ] Rooms 63 to 79 °F (17 to 26 °C).* <!-- climate -->
 - [ ] Hot water once a day, around noon. One hot meal. <!-- climate -->
 - [ ] Save water: a full tank lasts 2.8 days, with care 3 to 3½.* <!-- climate -->
 - [ ] Less light, garden lamps off, internet part of the day. <!-- climate -->
@@ -35,7 +35,7 @@ Six roof panels, 27 kWh of battery, every planned saving built. **Simulated, rou
 
 - **Fresh air and alarms stay on.** <!-- SAF-14, SAF-23 -->
 - **On battery nobody sleeps here when the forecast low is under 50 °F (10 °C),** however full it is, a limit still being worked on: [card 4](../cards/4-heating-lost.md).* <!-- climate, M-36 -->
-- **Battery at bedtime, above empty, rooms' half and other half:** low of 61 to 75 °F (16 to 24 °C) 6 and 6 kWh; 50 to 59 °F (10 to 15 °C) 6.5 and 6; warmer than 75 °F 10 and 6. Less: plug in or sleep elsewhere.* <!-- climate -->
+- **Battery at bedtime, above empty, rooms' half and other half (each holds 13.5 kWh when full):** low of 61 to 75 °F (16 to 24 °C) 6 and 6 kWh; 50 to 59 °F (10 to 15 °C) 6.5 and 6; warmer than 75 °F 10 and 6. Less: plug in or sleep elsewhere.* <!-- climate -->
 - **86 °F (30 °C) or more:** saving is no reason to stay hot. [Card 3](../cards/3-cooling-lost.md). <!-- SAF-43, SYS-006 -->
 - Know the next post before you need it: [Shore power](../routines/12-shore-power.md). <!-- NO RULE -->
 

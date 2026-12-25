@@ -4,7 +4,7 @@
 
 **Nobody has climbed these ladders. Without a ladder at both bed windows nobody sleeps here.***† <!-- SAF-40, M-53 -->
 
-**Two people, by daylight, on arrival, after the house is level. Again after every move.** The first drop is about 7½ ft (2.2 m). <!-- SAF-40 -->
+**Two people, by daylight, on arrival, after the house is level. Again after every move.** The first drop is about 7 ft (2.2 m). <!-- SAF-40 -->
 
 ## Bed windows, each one
 
@@ -13,15 +13,16 @@
 
 | Tape says | Ladder's feet |
 | --- | --- |
-| 81¼ to 88 in (2.06 to 2.24 m) | **Both in** |
-| 88¼ to 96 in (2.24 to 2.44 m). On a lawn that is or may get wet only to 94 in (2.39 m) | **Both out,** both pins through |
-| Anything else | **Nobody sleeps here.** No loose blocks under it |
+| 82 to 88 in (2.08 to 2.24 m) | **Both in** |
+| 88¼ to 94 in (2.24 to 2.39 m) | **Both out,** both pins through |
+| Anything else | **Nobody sleeps here.** Dig, or find another place |
 
 - [ ] **Never one foot in and one out.** Both show the same color. <!-- SAF-40 -->
 - [ ] Hang the ladder. Two latches click, pins in, **pull up hard at both rails:** nothing lifts.* <!-- SAF-40 -->
 - [ ] Middle of the foot plate **28 to 47 in (0.70 to 1.20 m) from the wall.** Nearer or farther: wrong setting, do not use it.* <!-- SAF-40 -->
-- [ ] Foot plate level from side to side.* <!-- SAF-40 -->
+- [ ] **On a lawn: a board 2 by 2 ft (0.6 x 0.6 m) under the foot plate.** Level from side to side.* <!-- SAF-40 -->
 - [ ] Window opens fully over the ladder. Posts to hold on to in their sockets.† <!-- SAF-40, M-53 -->
+- [ ] Two people on the lowest rung, bounce. It sinks more than ¼ in (5 mm): dig, or nobody sleeps here.* <!-- SAF-40 -->
 - [ ] Climb it once, somebody beside it, never under it. <!-- SAF-40, SYS-011 -->
 - [ ] **Hang a tag with the tape's figure and the date at the window. No tag: nobody sleeps here.*** <!-- SAF-40 -->
 
@@ -34,7 +35,7 @@
 ## Remember
 
 - Wet rungs are slippery. One hand always on ladder or post. <!-- SAF-40, NO RULE -->
-- **The house has slid, or the meter shows a voltage: how to come down is not settled, at the bath window neither.** Fire: out all the same.† <!-- electrical, anchors, M-45 -->
+- **Fire: out by the nearest way without smoke, whatever a meter says. No fire, but a voltage or the house has slid: not by a window.** How to step out is not settled.*† <!-- electrical, anchors, M-45 -->
 - When the house moves, tag and ladders come off. <!-- SAF-40 -->
 
 ---

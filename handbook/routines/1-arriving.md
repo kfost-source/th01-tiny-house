@@ -22,8 +22,10 @@
 - [ ] **One hour after the drive:** a hand near each hub, never on it. One hotter than the rest: nobody sleeps here.* <!-- SAF-31 -->
 - [ ] [Anchors](16-anchors.md): all six passed, straps tight? Else nobody sleeps here.*† <!-- SAF-17, anchors, M-45 -->
 - [ ] **Prop under the neck** (not chosen yet) every time someone sleeps there.* From the side, legs locked, never go under. Else nobody sleeps here. <!-- SAF-16, guides -->
-- [ ] [Shore power](12-shore-power.md): which outlet, test, plug in. **Then, before anybody else touches the house from the ground: volts, frame to stake,** as on [Anchors](16-anchors.md). Over its limit: stop, electrician.*† <!-- FM-P25, M-46, electrical -->
-- [ ] Knob to Arrival. Fill the drinking tank through the open funnel. <!-- controls, SAF-11 -->
+- [ ] **Battery gas pipes (planned): raise both, lock, look at each, blow test. Not done: nobody stays aboard.*** <!-- SAF-01 -->
+- [ ] **All outside work first:** drinking tank filled through the open funnel, hose away, ground dry. <!-- controls, SAF-11, electrical -->
+- [ ] [Shore power](12-shore-power.md): which outlet, test, plug in, read the volts **inside. From then on nobody outside touches the house.** Over the limit: its step 4.*† <!-- FM-P25, M-46, electrical -->
+- [ ] Knob to Arrival. <!-- controls -->
 - [ ] Taps shut: 2-minute leak test, look under sinks. Let the air out. <!-- controls, water -->
 - [ ] [Garden](9-garden-on-the-road.md): clean water in, moving in every loop, no puddle? **Today:** leaves can wilt within 1 to 4 hours.* <!-- controls -->
 - [ ] [Filling again](11-water.md). **[Tap water after a move](15-water-after-a-move.md): bottled water only, no shower,** until a laboratory has found it clean.* Water heater's breaker on only when its tank is full. No hot water until the green lamp is lit.† <!-- SAF-12, SAF-34, M-48 -->

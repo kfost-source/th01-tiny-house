@@ -6,7 +6,7 @@
 
 **Before the first hard frost**
 
-- [ ] A battery that is flat **and** frozen: **never charge it below 37 °F (3 °C) in its cells.** Warm it first, then shore power, or the truck as on card 5.† <!-- SAF-02, M-37, guides -->
+- [ ] A battery that is flat **and** frozen: **never charge it below 37 °F (3 °C) in its cells.** Do not warm it yourself: call an electrician.† <!-- SAF-02, M-37, guides -->
 - [ ] Try both bed windows, screens shut. <!-- SAF-40 -->
 - [ ] Practise draining the water once, in daylight. **After it: bottled water only,** [page 15](15-water-after-a-move.md).† <!-- SAF-22, NO RULE, M-52 -->
 - [ ] Knob to Winter: a quarter of the lamps, less food.* <!-- controls -->
@@ -20,7 +20,7 @@
 - [ ] A climate unit stops at night, even one of the two: everybody up, dress, leave at once, card 4. **No working wake-up alarm: nobody sleeps here in frost.*** <!-- climate, M-36 -->
 - [ ] Air alarm: open a bed window. Shut it again when the alarm is quiet **and a fan runs.**† <!-- SAF-14, M-40 -->
 - [ ] **Forecast low under your line on [card 4](../cards/4-heating-lost.md): nobody sleeps here. Both battery halves full at bedtime.** A warm vehicle at hand. **Post fails on such a night: everybody up at once, into the vehicle, leave.** [Shore power](12-shore-power.md).* <!-- climate, electrical, M-36, SAF-43 -->
-- [ ] Colder than 14 °F (-10 °C) outside: bed door and curtain stay open at night.* <!-- climate -->
+- [ ] **Forecast under 14 °F (-10 °C): nobody stays here.*** <!-- climate, electrical -->
 - [ ] Nobody who cannot leave alone, and no pet, stays alone.* <!-- SYS-006 -->
 
 **After snow**

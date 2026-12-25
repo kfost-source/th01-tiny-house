@@ -20,7 +20,7 @@
 - [ ] Dosing machine: light on top, page Overview, no puddle. <!-- dosing -->
 - [ ] Water moving in every loop? Leaves can wilt within 1 to 4 hours without it.* <!-- controls -->
 - [ ] Pick, tie, clear dead leaves. Wash your hands first. <!-- NO RULE -->
-- [ ] **Do not eat sprouts yet:** five clean laboratory tests in a row come first. Never eat potato or tomato **plants.** <!-- SAF-19 -->
+- [ ] **Do not eat sprouts yet:** five clean laboratory tests in a row come first. Shoots: always cooked.* Never eat potato or tomato **plants.** <!-- SAF-19 -->
 
 - [ ] Any tap or shower unused for 3 days: run 2 L (½ gal) of hot and 1 L of cold water.*† <!-- SAF-12, water, M-49 -->
 
@@ -28,6 +28,7 @@
 
 - [ ] Both ways out from the bed clear, both ladders hanging. **Open both bed windows once, then pull them shut until the light says fully shut.**† <!-- SAF-40, M-53 -->
 - [ ] Six anchors on, every night, on firm ground. Soaked, soft, steep, icy, or a thunderstorm coming: nobody sleeps here.*† <!-- SAF-17, M-45 -->
+- [ ] Nobody sits under a climate unit or within 5 ft (1.5 m) in its air stream.* <!-- SAF-25, climate -->
 - [ ] The gap at the bed curtain stays open. **Bed fan dead: nobody sleeps in that bed.*** <!-- SAF-14, windows -->
 - [ ] Wipe up any wet floor, and find out why. <!-- NO RULE -->
 

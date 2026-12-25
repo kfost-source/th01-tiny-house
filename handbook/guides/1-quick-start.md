@@ -11,19 +11,18 @@ These do not exist yet: **stop, nobody can tow or sleep by this page.**
 | Missing | So |
 | --- | --- |
 | Coupler, chains, breakaway switch, legs, jacks | **Do not tow** |
-| The force for the pull test of an anchor | **Nobody sleeps here** |
+| Anchor places on the frame, chosen anchors | **Nobody sleeps here** |
 | Ladders at the windows; a proven path for battery gas | **Nobody sleeps here** |
 | A way to clean the pipes after draining | Bottled water only, no shower |
 | An alarm that wakes you when the heat stops | **Nobody sleeps here in frost** |
-| A safe way to connect the loose ground panels | Leave them packed, always |
 
 ## The week before
 
 1. Print the [cards](../README.md) and routines, one set for the front door, one for the bed. <!-- NO RULE -->
 2. Everyone sleeping there reads cards 0 to 9 and 11 aloud, every driver card 10. <!-- NO RULE -->
 3. Find red switch, main water valve, extinguisher, mode knob, alarm buttons.† <!-- SAF-41, M-39, M-53 -->
-4. Do the [practice weekend](6-first-weekend.md), above all the [ways out](3-glass-and-shades.md): front door, bath window, both bed windows. No ladder: do not climb.† <!-- SAF-16, SAF-40, M-53 -->
-5. Choose [where to park](2-where-to-park.md), and a second place. It needs drinking water. <!-- guides -->
+4. Do the [practice weekend](6-first-weekend.md), above all the [ways out](3-glass-and-shades.md).† <!-- SAF-16, SAF-40, M-53 -->
+5. Choose [where to park](2-where-to-park.md), and a second place. <!-- guides -->
 6. Check the forecast for the road and every night against the table below. <!-- SAF-43, SAF-30 -->
 
 ## The day
@@ -38,7 +37,7 @@ These do not exist yet: **stop, nobody can tow or sleep by this page.**
 
 12. Do the evening part of [Every day](../routines/3-every-day.md). <!-- guides -->
 13. Shoes, lamp and phone at the bed. Agree where you meet outside. <!-- NO RULE -->
-14. Water: a full tank lasts two people **a little under 3 days.*** Refill and empty the waste every second day. <!-- guides -->
+14. Water lasts under 3 days.* Refill and empty the waste every second day. <!-- guides -->
 
 ## The next morning
 
@@ -51,12 +50,14 @@ These do not exist yet: **stop, nobody can tow or sleep by this page.**
 
 | Forecast or fact | Do |
 | --- | --- |
-| Gusts until 9 in the morning over 29 mph (13 m/s), on wet, dewy or unknown ground over 25 mph (11 m/s)* | Sleep elsewhere |
-| Not all six straps on, or a bed window without its ladder; thunderstorm; soaked, soft or icy ground* | Sleep elsewhere |
-| Gusts of 40 mph (18 m/s), or a storm watch* | Everybody leaves early for a solid building. Card 8 |
+| Gusts forecast over 29 mph (13 m/s), on wet or unknown ground 25 mph (11 m/s)* | Sleep elsewhere. Card 8 |
+| Not all six straps on, or a bed window without its ladder; thunderstorm; soaked, soft, steep or icy ground* | Sleep elsewhere |
+| A real gust of 34 mph (15 m/s), or a storm watch* | Everybody leaves now. Card 8 |
 | The bed fan is dead, or a heat sensor at wheels or battery is silent* | Sleep elsewhere |
 | Less than an hour after a drive, or one hub hotter than the rest* | Sleep elsewhere |
 | Low under 50 °F (10 °C) on battery, a 20 or 15 A outlet, or with the garden unit only or none. On a 30 A post: 14 °F (-10 °C); room unit only, 23 °F (-5 °C)* | Sleep elsewhere |
+| High over 95 °F (35 °C) or low under 14 °F (-10 °C), any day or the day before* | Do not stay |
+| Frost, and not both battery halves full* | Sleep elsewhere |
 | 77 °F (25 °C) or more | No child, helpless person or pet alone here. Card 3 |
 
 ---

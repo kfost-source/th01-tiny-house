@@ -1,4 +1,4 @@
-# 4. HEATING LOST IN DEEP FROST
+# 4. HEATING LOST
 
 > **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
 

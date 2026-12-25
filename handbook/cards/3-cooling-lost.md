@@ -20,6 +20,16 @@ In strong sun that can take only 15 minutes.* <!-- SAF-21, climate -->
 
 **Do not wait inside until night, and do not shelter at the bed.** In hot places the rooms can pass 40 °C (104 °F).* No room in this house is cooled another way.† <!-- climate, M-31 -->
 
+## Hot battery
+
+| Hottest cell* | Do |
+| --- | --- |
+| 108 °F (42 °C), alarm | Garden, hot water and hob off |
+| 113 °F (45 °C) | Leave today |
+| **127 °F (53 °C)** | **Everybody out now,** to a cool place |
+
+A little hotter, and the battery may switch off cooling, fans and lights. The second half gets as hot; a post may not help.* <!-- electrical, SAF-02 -->
+
 **Going back in:** when the cause is fixed, the rooms are cool again and the alarms are silent.* <!-- M-41 -->
 
 **Forecast 77 °F (25 °C) or more: no child, no helpless person and no pet alone in the house.** One false smoke alarm stops the cooling until somebody comes.* <!-- SAF-21, climate -->
