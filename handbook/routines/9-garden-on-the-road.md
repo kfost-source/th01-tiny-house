@@ -27,7 +27,7 @@
 **On arrival, after [Arriving](1-arriving.md) part 1**
 
 - [ ] Plugs out of the overflow pipes first. <!-- food -->
-- [ ] 5 L (1.3 gal) of clean, unsalted water into each tank. **Never from the sealed drinking water:** no tap, wait for the house tank. <!-- food, SAF-43 -->
+- [ ] 5 L (1.3 gal) of clean, unsalted water into each tank. **Never from the sealed drinking water:** no tap, wait for the house tank, at the latest until the next morning, before feeding.* <!-- food, SAF-43 -->
 - [ ] Lamps stay off, pumps stay on. <!-- food -->
 
 **The next morning**
