@@ -1,0 +1,1576 @@
+case,site,month,runs,crop,m2,mol,g_low,g_exp,g_high
+plan,Denver,1,True,lettuce,0.1,1.0,4.68,7.27,10.39
+plan,Denver,1,True,chard,0.1,1.2,4.1,6.37,9.09
+plan,Denver,1,True,spinach,0.1,1.0,2.93,4.55,6.5
+plan,Denver,1,True,basil,0.1,1.2,3.51,5.46,7.8
+plan,Denver,1,True,parsley,0.1,1.0,1.75,2.73,3.89
+plan,Denver,1,True,green_onion,0.1,1.2,2.92,4.55,6.5
+plan,Denver,1,True,radish,0.1,1.2,3.27,5.46,8.73
+plan,Denver,1,True,tomato,0.1,1.5,3.63,5.46,7.02
+plan,Denver,1,True,pepper,0.1,1.5,2.42,3.64,4.67
+plan,Denver,1,True,cucumber,0.99,14.8,39.49,59.11,84.5
+plan,Denver,1,True,climbing_bean,0.1,1.5,1.14,1.82,2.5
+plan,Denver,1,True,strawberry,0.1,1.2,0.96,1.82,2.66
+plan,Denver,1,True,pea_shoot,0.4,4.0,50.92,65.47,80.02
+plan,Denver,1,True,radish_microgreen,0.1,1.0,12.73,16.37,20.01
+plan,Denver,1,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Denver,2,True,lettuce,1.2,20.4,90.43,140.69,200.87
+plan,Denver,2,True,kale,0.1,1.4,3.47,5.41,7.74
+plan,Denver,2,True,chard,0.57,9.7,29.59,45.99,65.7
+plan,Denver,2,True,basil,0.1,1.4,4.06,6.31,9.02
+plan,Denver,2,True,green_onion,0.1,1.4,3.47,5.41,7.73
+plan,Denver,2,True,radish,0.1,1.7,4.32,7.21,11.54
+plan,Denver,2,True,tomato,0.58,17.5,33.63,50.5,65.01
+plan,Denver,2,True,pepper,0.1,2.6,3.61,5.41,6.95
+plan,Denver,2,True,cucumber,1.16,32.6,74.12,110.93,158.58
+plan,Denver,2,True,climbing_bean,0.1,1.9,1.69,2.71,3.72
+plan,Denver,2,True,potato,0.1,2.4,2.4,3.61,4.81
+plan,Denver,2,True,sweet_potato,0.1,3.2,2.72,4.51,6.01
+plan,Denver,2,True,pea_shoot,0.4,4.8,55.41,71.25,87.08
+plan,Denver,2,True,radish_microgreen,0.1,1.2,14.03,18.04,22.05
+plan,Denver,2,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Denver,3,True,lettuce,1.2,20.4,90.33,140.53,200.63
+plan,Denver,3,True,kale,0.1,1.4,3.47,5.4,7.73
+plan,Denver,3,True,chard,0.67,12.1,35.93,55.85,79.77
+plan,Denver,3,True,basil,0.1,1.4,4.05,6.31,9.01
+plan,Denver,3,True,green_onion,0.1,1.4,3.47,5.4,7.72
+plan,Denver,3,True,beet,0.1,1.9,4.04,6.31,8.25
+plan,Denver,3,True,tomato,0.52,15.5,29.99,45.04,57.98
+plan,Denver,3,True,pepper,0.1,2.9,4.2,6.31,8.1
+plan,Denver,3,True,cucumber,1.16,32.6,74.03,110.8,158.39
+plan,Denver,3,True,climbing_bean,0.1,2.4,2.25,3.6,4.96
+plan,Denver,3,True,potato,0.68,17.0,16.21,24.32,32.43
+plan,Denver,3,True,sweet_potato,0.1,3.4,3.26,5.4,7.21
+plan,Denver,3,True,pea_shoot,0.33,3.9,45.54,58.55,71.56
+plan,Denver,3,True,radish_microgreen,0.1,1.2,14.01,18.02,22.02
+plan,Denver,3,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Denver,4,True,lettuce,1.2,20.4,91.92,143.0,204.16
+plan,Denver,4,True,kale,0.1,2.0,4.12,6.42,9.17
+plan,Denver,4,True,chard,0.9,16.2,48.36,75.17,107.36
+plan,Denver,4,True,basil,0.1,1.8,4.71,7.33,10.48
+plan,Denver,4,True,green_onion,0.1,1.8,4.12,6.42,9.17
+plan,Denver,4,True,beet,0.1,2.0,4.11,6.42,8.39
+plan,Denver,4,True,tomato,0.19,5.8,11.6,17.42,22.42
+plan,Denver,4,True,pepper,0.1,3.0,4.28,6.42,8.25
+plan,Denver,4,True,cucumber,1.2,33.6,77.79,116.42,166.42
+plan,Denver,4,True,climbing_bean,0.1,2.5,2.29,3.67,5.04
+plan,Denver,4,True,potato,0.81,28.2,23.22,34.83,46.44
+plan,Denver,4,True,sweet_potato,0.19,6.8,6.08,10.08,13.44
+plan,Denver,4,True,pea_shoot,0.37,4.4,52.05,66.92,81.79
+plan,Denver,4,True,radish_microgreen,0.1,1.2,14.26,18.33,22.41
+plan,Denver,4,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Denver,5,True,lettuce,1.2,20.4,91.98,143.1,204.3
+plan,Denver,5,True,kale,0.1,2.0,4.12,6.42,9.18
+plan,Denver,5,True,chard,0.9,16.2,48.39,75.22,107.44
+plan,Denver,5,True,basil,0.1,1.8,4.72,7.34,10.49
+plan,Denver,5,True,green_onion,0.1,1.8,4.12,6.42,9.17
+plan,Denver,5,True,beet,0.1,2.0,4.12,6.42,8.4
+plan,Denver,5,True,tomato,0.19,5.8,11.6,17.43,22.43
+plan,Denver,5,True,pepper,0.1,3.0,4.28,6.42,8.25
+plan,Denver,5,True,cucumber,1.2,33.6,77.84,116.5,166.54
+plan,Denver,5,True,climbing_bean,0.1,2.5,2.29,3.67,5.05
+plan,Denver,5,True,potato,0.81,28.2,23.24,34.86,46.48
+plan,Denver,5,True,sweet_potato,0.19,6.8,6.09,10.09,13.45
+plan,Denver,5,True,pea_shoot,0.37,4.4,52.08,66.96,81.84
+plan,Denver,5,True,radish_microgreen,0.1,1.2,14.27,18.35,22.42
+plan,Denver,5,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Denver,6,True,lettuce,1.2,20.4,94.63,147.22,210.19
+plan,Denver,6,True,kale,0.1,2.0,4.24,6.61,9.44
+plan,Denver,6,True,chard,0.9,16.2,49.79,77.38,110.53
+plan,Denver,6,True,basil,0.1,1.8,4.85,7.55,10.79
+plan,Denver,6,True,green_onion,0.1,1.8,4.24,6.61,9.44
+plan,Denver,6,True,beet,0.1,2.0,4.24,6.61,8.64
+plan,Denver,6,True,tomato,0.2,6.1,12.57,18.87,24.3
+plan,Denver,6,True,pepper,0.1,3.0,4.4,6.61,8.49
+plan,Denver,6,True,cucumber,1.2,33.6,80.08,119.85,171.33
+plan,Denver,6,True,climbing_bean,0.1,2.5,2.36,3.77,5.19
+plan,Denver,6,True,potato,0.82,28.6,24.54,36.8,49.07
+plan,Denver,6,True,sweet_potato,0.18,6.4,5.69,9.44,12.58
+plan,Denver,6,True,pea_shoot,0.37,4.4,53.58,68.89,84.2
+plan,Denver,6,True,radish_microgreen,0.1,1.2,14.68,18.87,23.07
+plan,Denver,6,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Denver,7,True,lettuce,1.2,20.4,98.4,153.08,218.56
+plan,Denver,7,True,kale,0.1,2.0,4.41,6.87,9.82
+plan,Denver,7,True,chard,0.9,16.2,51.77,80.47,114.93
+plan,Denver,7,True,basil,0.1,1.8,5.05,7.85,11.22
+plan,Denver,7,True,green_onion,0.1,1.8,4.41,6.87,9.81
+plan,Denver,7,True,beet,0.1,2.0,4.4,6.87,8.98
+plan,Denver,7,True,tomato,0.19,5.8,12.41,18.64,24.0
+plan,Denver,7,True,pepper,0.1,3.0,4.58,6.87,8.83
+plan,Denver,7,True,cucumber,1.2,33.6,83.27,124.62,178.16
+plan,Denver,7,True,climbing_bean,0.1,2.5,2.45,3.93,5.4
+plan,Denver,7,True,potato,0.81,28.2,24.86,37.29,49.72
+plan,Denver,7,True,sweet_potato,0.19,6.8,6.51,10.79,14.39
+plan,Denver,7,True,pea_shoot,0.37,4.4,55.72,71.63,87.55
+plan,Denver,7,True,radish_microgreen,0.1,1.2,15.26,19.63,23.99
+plan,Denver,7,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Denver,8,True,lettuce,1.2,20.4,94.12,146.42,209.05
+plan,Denver,8,True,kale,0.1,1.4,3.62,5.63,8.05
+plan,Denver,8,True,chard,0.8,14.4,44.08,68.52,97.87
+plan,Denver,8,True,basil,0.1,1.4,4.22,6.57,9.39
+plan,Denver,8,True,green_onion,0.1,1.4,3.61,5.63,8.05
+plan,Denver,8,True,beet,0.1,1.9,4.21,6.57,8.59
+plan,Denver,8,True,tomato,0.36,10.9,21.87,32.85,42.29
+plan,Denver,8,True,pepper,0.1,2.9,4.38,6.57,8.44
+plan,Denver,8,True,cucumber,1.16,32.6,77.14,115.45,165.04
+plan,Denver,8,True,climbing_bean,0.1,2.4,2.34,3.75,5.17
+plan,Denver,8,True,potato,0.9,30.6,26.28,39.42,52.56
+plan,Denver,8,True,sweet_potato,0.1,3.1,2.83,4.69,6.26
+plan,Denver,8,True,pea_shoot,0.34,4.0,48.91,62.89,76.86
+plan,Denver,8,True,radish_microgreen,0.1,1.2,14.6,18.77,22.94
+plan,Denver,8,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Denver,9,True,lettuce,1.2,20.4,97.43,151.58,216.41
+plan,Denver,9,True,kale,0.1,2.0,4.37,6.8,9.72
+plan,Denver,9,True,chard,0.9,16.2,51.26,79.67,113.8
+plan,Denver,9,True,basil,0.1,1.8,5.0,7.77,11.11
+plan,Denver,9,True,green_onion,0.1,1.8,4.36,6.8,9.72
+plan,Denver,9,True,beet,0.1,2.0,4.36,6.8,8.9
+plan,Denver,9,True,tomato,0.19,5.8,12.29,18.46,23.76
+plan,Denver,9,True,pepper,0.1,3.0,4.53,6.8,8.74
+plan,Denver,9,True,cucumber,1.2,33.6,82.45,123.4,176.4
+plan,Denver,9,True,climbing_bean,0.1,2.5,2.43,3.89,5.35
+plan,Denver,9,True,potato,0.81,28.2,24.62,36.92,49.23
+plan,Denver,9,True,sweet_potato,0.19,6.8,6.45,10.69,14.25
+plan,Denver,9,True,pea_shoot,0.37,4.4,55.17,70.93,86.69
+plan,Denver,9,True,radish_microgreen,0.1,1.2,15.11,19.43,23.75
+plan,Denver,9,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Denver,10,True,lettuce,1.2,20.4,92.86,144.46,206.25
+plan,Denver,10,True,kale,0.1,2.0,4.16,6.48,9.27
+plan,Denver,10,True,chard,0.9,16.2,48.85,75.94,108.46
+plan,Denver,10,True,basil,0.1,1.8,4.76,7.41,10.59
+plan,Denver,10,True,green_onion,0.1,1.8,4.16,6.48,9.26
+plan,Denver,10,True,beet,0.1,2.0,4.16,6.48,8.48
+plan,Denver,10,True,tomato,0.3,9.1,17.88,26.86,34.57
+plan,Denver,10,True,pepper,0.1,3.0,4.32,6.48,8.33
+plan,Denver,10,True,cucumber,1.2,33.6,78.58,117.61,168.13
+plan,Denver,10,True,climbing_bean,0.1,2.5,2.31,3.7,5.1
+plan,Denver,10,True,potato,0.9,31.5,26.55,39.82,53.09
+plan,Denver,10,True,sweet_potato,0.1,3.5,3.35,5.56,7.41
+plan,Denver,10,True,pea_shoot,0.32,3.9,46.1,59.27,72.44
+plan,Denver,10,True,radish_microgreen,0.1,1.2,14.41,18.52,22.64
+plan,Denver,10,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Denver,11,True,lettuce,1.2,19.8,87.2,135.67,193.69
+plan,Denver,11,True,chard,0.47,6.6,21.68,33.69,48.13
+plan,Denver,11,True,spinach,0.1,1.4,3.99,6.21,8.88
+plan,Denver,11,True,basil,0.1,1.4,3.99,6.21,8.87
+plan,Denver,11,True,green_onion,0.1,1.2,2.84,4.43,6.33
+plan,Denver,11,True,radish,0.1,1.4,3.72,6.21,9.93
+plan,Denver,11,True,tomato,0.58,11.6,26.57,39.9,51.36
+plan,Denver,11,True,pepper,0.1,1.5,2.36,3.55,4.56
+plan,Denver,11,True,cucumber,1.2,24.0,62.8,93.99,134.36
+plan,Denver,11,True,climbing_bean,0.1,1.5,1.11,1.77,2.44
+plan,Denver,11,True,potato,0.1,1.8,1.77,2.66,3.55
+plan,Denver,11,True,sweet_potato,0.1,1.8,1.6,2.66,3.55
+plan,Denver,11,True,pea_shoot,0.4,4.8,54.48,70.05,85.62
+plan,Denver,11,True,radish_microgreen,0.1,1.2,13.79,17.73,21.68
+plan,Denver,11,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Denver,12,True,lettuce,0.82,11.5,54.61,84.97,121.31
+plan,Denver,12,True,chard,0.1,1.2,3.94,6.13,8.76
+plan,Denver,12,True,spinach,0.1,1.0,2.82,4.38,6.26
+plan,Denver,12,True,basil,0.1,1.2,3.38,5.26,7.51
+plan,Denver,12,True,parsley,0.1,1.0,1.69,2.63,3.75
+plan,Denver,12,True,green_onion,0.1,1.2,2.81,4.38,6.26
+plan,Denver,12,True,radish,0.1,1.2,3.15,5.26,8.41
+plan,Denver,12,True,tomato,0.5,7.5,16.91,25.4,32.7
+plan,Denver,12,True,pepper,0.1,1.5,2.34,3.5,4.5
+plan,Denver,12,True,cucumber,1.2,18.0,46.24,69.2,98.92
+plan,Denver,12,True,climbing_bean,0.1,1.5,1.09,1.75,2.41
+plan,Denver,12,True,strawberry,0.1,1.2,0.93,1.75,2.56
+plan,Denver,12,True,pea_shoot,0.4,4.8,53.82,69.2,84.58
+plan,Denver,12,True,radish_microgreen,0.1,1.2,13.63,17.52,21.41
+plan,Denver,12,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Minneapolis,1,False,lettuce,1.0,14.0,68.35,106.33,151.81
+plan,Minneapolis,1,False,pea_shoot,0.25,2.5,31.76,40.83,49.91
+plan,Minneapolis,1,False,radish_microgreen,0.25,2.5,31.76,40.83,49.91
+plan,Minneapolis,1,False,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Minneapolis,2,False,lettuce,1.0,14.0,68.35,106.33,151.81
+plan,Minneapolis,2,False,pea_shoot,0.25,2.5,31.76,40.83,49.91
+plan,Minneapolis,2,False,radish_microgreen,0.25,2.5,31.76,40.83,49.91
+plan,Minneapolis,2,False,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Minneapolis,3,True,lettuce,1.2,18.7,82.52,128.38,183.28
+plan,Minneapolis,3,True,chard,0.57,8.0,25.5,39.63,56.61
+plan,Minneapolis,3,True,spinach,0.1,1.4,3.88,6.03,8.63
+plan,Minneapolis,3,True,basil,0.1,1.4,3.88,6.03,8.62
+plan,Minneapolis,3,True,green_onion,0.1,1.2,2.76,4.31,6.15
+plan,Minneapolis,3,True,radish,0.1,1.4,3.61,6.03,9.65
+plan,Minneapolis,3,True,tomato,0.57,11.3,24.67,37.05,47.69
+plan,Minneapolis,3,True,pepper,0.1,1.5,2.3,3.45,4.43
+plan,Minneapolis,3,True,cucumber,1.16,23.3,58.72,87.88,125.63
+plan,Minneapolis,3,True,climbing_bean,0.1,1.5,1.08,1.72,2.37
+plan,Minneapolis,3,True,potato,0.1,1.8,1.72,2.58,3.45
+plan,Minneapolis,3,True,sweet_potato,0.1,1.8,1.56,2.58,3.45
+plan,Minneapolis,3,True,pea_shoot,0.4,4.8,52.94,68.06,83.19
+plan,Minneapolis,3,True,radish_microgreen,0.1,1.2,13.4,17.23,21.06
+plan,Minneapolis,3,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Minneapolis,4,True,lettuce,1.2,20.4,84.45,131.38,187.57
+plan,Minneapolis,4,True,chard,0.61,8.6,26.55,41.27,58.94
+plan,Minneapolis,4,True,spinach,0.1,1.4,3.79,5.9,8.43
+plan,Minneapolis,4,True,basil,0.1,1.4,3.79,5.9,8.42
+plan,Minneapolis,4,True,green_onion,0.1,1.4,3.24,5.05,7.22
+plan,Minneapolis,4,True,radish,0.1,1.7,4.04,6.74,10.77
+plan,Minneapolis,4,True,tomato,0.51,11.6,23.55,35.37,45.53
+plan,Minneapolis,4,True,pepper,0.1,1.9,2.81,4.21,5.41
+plan,Minneapolis,4,True,cucumber,1.2,25.4,61.34,91.8,131.23
+plan,Minneapolis,4,True,climbing_bean,0.1,1.5,1.05,1.68,2.32
+plan,Minneapolis,4,True,potato,0.1,1.8,1.68,2.53,3.37
+plan,Minneapolis,4,True,sweet_potato,0.1,2.3,2.03,3.37,4.49
+plan,Minneapolis,4,True,pea_shoot,0.4,4.8,51.75,66.53,81.32
+plan,Minneapolis,4,True,radish_microgreen,0.1,1.2,13.1,16.84,20.59
+plan,Minneapolis,4,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Minneapolis,5,True,lettuce,1.2,20.4,86.67,134.84,192.52
+plan,Minneapolis,5,True,kale,0.1,1.4,3.33,5.19,7.41
+plan,Minneapolis,5,True,chard,0.61,10.9,30.59,47.54,67.9
+plan,Minneapolis,5,True,basil,0.1,1.4,3.89,6.05,8.65
+plan,Minneapolis,5,True,green_onion,0.1,1.4,3.33,5.19,7.41
+plan,Minneapolis,5,True,beet,0.1,1.4,3.33,5.19,6.78
+plan,Minneapolis,5,True,tomato,0.58,17.5,32.23,48.4,62.31
+plan,Minneapolis,5,True,pepper,0.1,2.9,4.03,6.05,7.78
+plan,Minneapolis,5,True,cucumber,1.16,32.6,71.04,106.32,151.99
+plan,Minneapolis,5,True,climbing_bean,0.1,2.4,2.16,3.46,4.76
+plan,Minneapolis,5,True,potato,0.26,6.4,5.76,8.64,11.52
+plan,Minneapolis,5,True,sweet_potato,0.1,3.4,3.13,5.19,6.91
+plan,Minneapolis,5,True,pea_shoot,0.38,4.6,51.09,65.69,80.29
+plan,Minneapolis,5,True,radish_microgreen,0.1,1.2,13.45,17.29,21.13
+plan,Minneapolis,5,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Minneapolis,6,True,lettuce,1.2,19.2,85.28,132.67,189.42
+plan,Minneapolis,6,True,kale,0.1,1.2,2.82,4.39,6.28
+plan,Minneapolis,6,True,chard,0.51,7.1,23.18,36.02,51.45
+plan,Minneapolis,6,True,spinach,0.1,1.4,3.96,6.15,8.8
+plan,Minneapolis,6,True,basil,0.1,1.4,3.95,6.15,8.79
+plan,Minneapolis,6,True,green_onion,0.1,1.2,2.82,4.39,6.28
+plan,Minneapolis,6,True,radish,0.1,1.4,3.69,6.15,9.84
+plan,Minneapolis,6,True,tomato,0.58,11.6,26.32,39.54,50.89
+plan,Minneapolis,6,True,pepper,0.1,1.5,2.34,3.51,4.52
+plan,Minneapolis,6,True,cucumber,1.16,23.3,59.88,89.62,128.11
+plan,Minneapolis,6,True,climbing_bean,0.1,1.5,1.1,1.76,2.42
+plan,Minneapolis,6,True,sweet_potato,0.1,1.8,1.59,2.64,3.51
+plan,Minneapolis,6,True,pea_shoot,0.4,4.8,53.99,69.41,84.83
+plan,Minneapolis,6,True,radish_microgreen,0.1,1.2,13.67,17.57,21.48
+plan,Minneapolis,6,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Minneapolis,7,True,lettuce,1.2,20.4,93.63,145.66,207.97
+plan,Minneapolis,7,True,chard,0.62,8.7,30.04,46.69,66.68
+plan,Minneapolis,7,True,spinach,0.1,1.4,4.21,6.54,9.35
+plan,Minneapolis,7,True,basil,0.1,1.4,4.2,6.54,9.34
+plan,Minneapolis,7,True,green_onion,0.1,1.4,3.59,5.6,8.0
+plan,Minneapolis,7,True,radish,0.1,1.7,4.48,7.47,11.95
+plan,Minneapolis,7,True,tomato,0.51,11.6,26.11,39.22,50.48
+plan,Minneapolis,7,True,pepper,0.1,1.9,3.11,4.67,6.0
+plan,Minneapolis,7,True,cucumber,1.2,24.0,65.51,98.04,140.16
+plan,Minneapolis,7,True,climbing_bean,0.1,1.5,1.17,1.87,2.57
+plan,Minneapolis,7,True,potato,0.1,1.8,1.87,2.8,3.73
+plan,Minneapolis,7,True,sweet_potato,0.1,2.3,2.25,3.73,4.98
+plan,Minneapolis,7,True,pea_shoot,0.4,4.8,57.37,73.77,90.16
+plan,Minneapolis,7,True,radish_microgreen,0.1,1.2,14.52,18.67,22.82
+plan,Minneapolis,7,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Minneapolis,8,True,lettuce,1.2,16.8,79.54,123.75,176.67
+plan,Minneapolis,8,True,kale,0.1,1.2,2.82,4.39,6.27
+plan,Minneapolis,8,True,chard,0.53,7.4,24.28,37.74,53.9
+plan,Minneapolis,8,True,spinach,0.1,1.4,3.95,6.14,8.79
+plan,Minneapolis,8,True,basil,0.1,1.4,3.95,6.14,8.78
+plan,Minneapolis,8,True,green_onion,0.1,1.2,2.82,4.39,6.27
+plan,Minneapolis,8,True,radish,0.1,1.4,3.68,6.14,9.82
+plan,Minneapolis,8,True,beet,0.1,1.4,3.38,5.27,6.89
+plan,Minneapolis,8,True,tomato,0.53,8.8,19.87,29.84,38.41
+plan,Minneapolis,8,True,pepper,0.1,1.5,2.34,3.51,4.51
+plan,Minneapolis,8,True,cucumber,1.2,23.3,59.81,89.52,127.97
+plan,Minneapolis,8,True,climbing_bean,0.1,1.5,1.1,1.76,2.41
+plan,Minneapolis,8,True,pea_shoot,0.4,4.8,53.93,69.33,84.74
+plan,Minneapolis,8,True,radish_microgreen,0.1,1.2,13.65,17.55,21.45
+plan,Minneapolis,8,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Minneapolis,9,True,lettuce,1.2,16.8,79.27,123.32,176.07
+plan,Minneapolis,9,True,kale,0.1,1.2,2.81,4.37,6.25
+plan,Minneapolis,9,True,chard,0.61,8.5,27.57,42.86,61.21
+plan,Minneapolis,9,True,spinach,0.1,1.4,3.94,6.12,8.76
+plan,Minneapolis,9,True,basil,0.1,1.4,3.94,6.12,8.75
+plan,Minneapolis,9,True,green_onion,0.1,1.2,2.81,4.37,6.25
+plan,Minneapolis,9,True,radish,0.1,1.4,3.67,6.12,9.79
+plan,Minneapolis,9,True,tomato,0.5,9.0,20.38,30.61,39.4
+plan,Minneapolis,9,True,pepper,0.1,1.5,2.33,3.5,4.5
+plan,Minneapolis,9,True,cucumber,1.2,23.3,59.61,89.21,127.53
+plan,Minneapolis,9,True,climbing_bean,0.1,1.5,1.09,1.75,2.41
+plan,Minneapolis,9,True,sweet_potato,0.1,1.8,1.58,2.62,3.5
+plan,Minneapolis,9,True,pea_shoot,0.4,4.8,53.74,69.1,84.45
+plan,Minneapolis,9,True,radish_microgreen,0.1,1.2,13.61,17.49,21.38
+plan,Minneapolis,9,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Minneapolis,10,True,lettuce,1.2,16.8,76.82,119.51,170.62
+plan,Minneapolis,10,True,kale,0.1,1.2,2.72,4.24,6.06
+plan,Minneapolis,10,True,chard,0.34,4.8,14.72,22.88,32.69
+plan,Minneapolis,10,True,spinach,0.1,1.0,2.73,4.24,6.06
+plan,Minneapolis,10,True,basil,0.1,1.2,3.27,5.09,7.27
+plan,Minneapolis,10,True,green_onion,0.1,1.2,2.72,4.24,6.05
+plan,Minneapolis,10,True,radish,0.1,1.4,3.56,5.93,9.49
+plan,Minneapolis,10,True,tomato,0.5,7.5,16.36,24.58,31.64
+plan,Minneapolis,10,True,pepper,0.1,1.5,2.26,3.39,4.36
+plan,Minneapolis,10,True,cucumber,1.2,18.0,44.74,66.96,95.72
+plan,Minneapolis,10,True,climbing_bean,0.1,1.5,1.06,1.7,2.33
+plan,Minneapolis,10,True,strawberry,0.1,1.2,0.9,1.7,2.48
+plan,Minneapolis,10,True,pea_shoot,0.4,4.8,52.08,66.96,81.84
+plan,Minneapolis,10,True,radish_microgreen,0.1,1.2,13.18,16.95,20.72
+plan,Minneapolis,10,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Minneapolis,11,False,lettuce,1.0,14.0,68.35,106.33,151.81
+plan,Minneapolis,11,False,pea_shoot,0.25,2.5,31.76,40.83,49.91
+plan,Minneapolis,11,False,radish_microgreen,0.25,2.5,31.76,40.83,49.91
+plan,Minneapolis,11,False,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Minneapolis,12,False,lettuce,1.0,14.0,68.35,106.33,151.81
+plan,Minneapolis,12,False,pea_shoot,0.25,2.5,31.76,40.83,49.91
+plan,Minneapolis,12,False,radish_microgreen,0.25,2.5,31.76,40.83,49.91
+plan,Minneapolis,12,False,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Seattle,1,False,lettuce,1.0,14.0,68.35,106.33,151.81
+plan,Seattle,1,False,pea_shoot,0.25,2.5,31.76,40.83,49.91
+plan,Seattle,1,False,radish_microgreen,0.25,2.5,31.76,40.83,49.91
+plan,Seattle,1,False,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Seattle,2,False,lettuce,1.0,14.0,68.35,106.33,151.81
+plan,Seattle,2,False,pea_shoot,0.25,2.5,31.76,40.83,49.91
+plan,Seattle,2,False,radish_microgreen,0.25,2.5,31.76,40.83,49.91
+plan,Seattle,2,False,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Seattle,3,True,lettuce,1.19,16.6,70.53,109.73,156.66
+plan,Seattle,3,True,chard,0.1,1.2,3.56,5.53,7.89
+plan,Seattle,3,True,spinach,0.1,1.0,2.54,3.95,5.65
+plan,Seattle,3,True,basil,0.1,1.2,3.04,4.74,6.77
+plan,Seattle,3,True,parsley,0.1,1.0,1.52,2.37,3.38
+plan,Seattle,3,True,green_onion,0.1,1.2,2.53,3.95,5.64
+plan,Seattle,3,True,radish,0.1,1.2,2.84,4.74,7.57
+plan,Seattle,3,True,tomato,0.1,1.5,3.15,4.74,6.1
+plan,Seattle,3,True,pepper,0.1,1.5,2.11,3.16,4.06
+plan,Seattle,3,True,cucumber,0.1,1.5,3.69,5.53,7.9
+plan,Seattle,3,True,climbing_bean,0.1,1.5,0.99,1.58,2.17
+plan,Seattle,3,True,strawberry,0.1,1.2,0.84,1.58,2.31
+plan,Seattle,3,True,pea_shoot,0.4,4.8,48.5,62.36,76.22
+plan,Seattle,3,True,radish_microgreen,0.1,1.2,12.28,15.79,19.3
+plan,Seattle,3,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Seattle,4,True,lettuce,1.2,20.4,83.48,129.88,185.43
+plan,Seattle,4,True,chard,0.62,8.6,26.25,40.8,58.27
+plan,Seattle,4,True,spinach,0.1,1.4,3.75,5.83,8.34
+plan,Seattle,4,True,basil,0.1,1.4,3.75,5.83,8.33
+plan,Seattle,4,True,green_onion,0.1,1.4,3.21,5.0,7.14
+plan,Seattle,4,True,radish,0.1,1.7,3.99,6.66,10.65
+plan,Seattle,4,True,tomato,0.51,11.6,23.28,34.97,45.01
+plan,Seattle,4,True,pepper,0.1,1.9,2.78,4.16,5.35
+plan,Seattle,4,True,cucumber,1.2,26.1,61.19,91.58,130.92
+plan,Seattle,4,True,climbing_bean,0.1,1.5,1.04,1.67,2.29
+plan,Seattle,4,True,potato,0.1,1.8,1.67,2.5,3.33
+plan,Seattle,4,True,sweet_potato,0.1,2.3,2.01,3.33,4.44
+plan,Seattle,4,True,pea_shoot,0.4,4.8,51.16,65.77,80.39
+plan,Seattle,4,True,radish_microgreen,0.1,1.2,12.95,16.65,20.35
+plan,Seattle,4,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Seattle,5,True,lettuce,1.2,20.4,87.2,135.67,193.69
+plan,Seattle,5,True,kale,0.1,1.4,3.35,5.22,7.46
+plan,Seattle,5,True,chard,0.6,10.8,30.77,47.83,68.32
+plan,Seattle,5,True,basil,0.1,1.4,3.91,6.09,8.7
+plan,Seattle,5,True,green_onion,0.1,1.4,3.35,5.22,7.45
+plan,Seattle,5,True,beet,0.1,1.4,3.35,5.22,6.82
+plan,Seattle,5,True,tomato,0.58,17.5,32.42,48.7,62.69
+plan,Seattle,5,True,pepper,0.1,2.9,4.06,6.09,7.82
+plan,Seattle,5,True,cucumber,1.16,32.6,71.47,106.97,152.91
+plan,Seattle,5,True,climbing_bean,0.1,2.4,2.17,3.48,4.79
+plan,Seattle,5,True,potato,0.25,6.2,5.8,8.7,11.6
+plan,Seattle,5,True,sweet_potato,0.1,3.4,3.15,5.22,6.96
+plan,Seattle,5,True,pea_shoot,0.39,4.6,51.41,66.09,80.78
+plan,Seattle,5,True,radish_microgreen,0.1,1.2,13.53,17.39,21.26
+plan,Seattle,5,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Seattle,6,True,lettuce,1.2,20.4,87.13,135.55,193.53
+plan,Seattle,6,True,kale,0.1,1.4,3.35,5.21,7.45
+plan,Seattle,6,True,chard,0.63,11.3,32.42,50.4,71.98
+plan,Seattle,6,True,basil,0.1,1.4,3.91,6.08,8.69
+plan,Seattle,6,True,green_onion,0.1,1.4,3.35,5.21,7.45
+plan,Seattle,6,True,beet,0.1,1.9,3.9,6.08,7.96
+plan,Seattle,6,True,tomato,0.58,17.5,32.4,48.66,62.63
+plan,Seattle,6,True,pepper,0.1,2.9,4.05,6.08,7.82
+plan,Seattle,6,True,cucumber,1.16,32.6,71.41,106.88,152.78
+plan,Seattle,6,True,climbing_bean,0.1,2.4,2.17,3.48,4.78
+plan,Seattle,6,True,potato,0.37,9.3,8.69,13.03,17.38
+plan,Seattle,6,True,sweet_potato,0.1,3.4,3.14,5.21,6.95
+plan,Seattle,6,True,pea_shoot,0.36,4.3,47.98,61.69,75.4
+plan,Seattle,6,True,radish_microgreen,0.1,1.2,13.52,17.38,21.24
+plan,Seattle,6,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Seattle,7,True,lettuce,1.2,20.4,93.27,145.11,207.18
+plan,Seattle,7,True,kale,0.1,1.4,3.58,5.58,7.98
+plan,Seattle,7,True,chard,0.68,12.2,37.1,57.67,82.37
+plan,Seattle,7,True,basil,0.1,1.4,4.18,6.51,9.31
+plan,Seattle,7,True,green_onion,0.1,1.4,3.58,5.58,7.97
+plan,Seattle,7,True,beet,0.1,1.9,4.18,6.51,8.52
+plan,Seattle,7,True,tomato,0.43,12.9,25.39,38.14,49.09
+plan,Seattle,7,True,pepper,0.1,2.9,4.34,6.51,8.37
+plan,Seattle,7,True,cucumber,1.16,32.6,76.45,114.41,163.56
+plan,Seattle,7,True,climbing_bean,0.1,2.4,2.32,3.72,5.12
+plan,Seattle,7,True,potato,0.9,26.2,24.18,36.28,48.37
+plan,Seattle,7,True,sweet_potato,0.1,3.4,3.37,5.58,7.44
+plan,Seattle,7,True,pea_shoot,0.33,4.0,47.75,61.39,75.04
+plan,Seattle,7,True,radish_microgreen,0.1,1.2,14.47,18.6,22.74
+plan,Seattle,7,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Seattle,8,True,lettuce,1.2,20.4,86.04,133.85,191.1
+plan,Seattle,8,True,chard,0.61,8.6,27.05,42.04,60.05
+plan,Seattle,8,True,spinach,0.1,1.4,3.86,6.01,8.59
+plan,Seattle,8,True,basil,0.1,1.4,3.86,6.01,8.58
+plan,Seattle,8,True,green_onion,0.1,1.4,3.3,5.15,7.35
+plan,Seattle,8,True,radish,0.1,1.7,4.11,6.86,10.98
+plan,Seattle,8,True,tomato,0.53,11.6,23.99,36.04,46.39
+plan,Seattle,8,True,pepper,0.1,1.9,2.86,4.29,5.51
+plan,Seattle,8,True,cucumber,1.18,23.7,59.63,89.23,127.57
+plan,Seattle,8,True,climbing_bean,0.1,1.5,1.07,1.72,2.36
+plan,Seattle,8,True,potato,0.1,1.8,1.72,2.57,3.43
+plan,Seattle,8,True,sweet_potato,0.1,2.3,2.07,3.43,4.58
+plan,Seattle,8,True,pea_shoot,0.4,4.8,52.72,67.78,82.85
+plan,Seattle,8,True,radish_microgreen,0.1,1.2,13.35,17.16,20.97
+plan,Seattle,8,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Seattle,9,True,lettuce,1.2,16.8,78.76,122.53,174.94
+plan,Seattle,9,True,kale,0.1,1.2,2.79,4.35,6.21
+plan,Seattle,9,True,chard,0.52,7.3,23.48,36.5,52.13
+plan,Seattle,9,True,spinach,0.1,1.4,3.91,6.08,8.7
+plan,Seattle,9,True,basil,0.1,1.4,3.91,6.08,8.69
+plan,Seattle,9,True,green_onion,0.1,1.2,2.79,4.35,6.21
+plan,Seattle,9,True,radish,0.1,1.4,3.65,6.08,9.73
+plan,Seattle,9,True,beet,0.1,1.4,3.34,5.21,6.82
+plan,Seattle,9,True,tomato,0.54,8.7,19.09,28.68,36.91
+plan,Seattle,9,True,pepper,0.1,1.5,2.32,3.48,4.47
+plan,Seattle,9,True,cucumber,1.2,23.3,59.23,88.64,126.71
+plan,Seattle,9,True,climbing_bean,0.1,1.5,1.08,1.74,2.39
+plan,Seattle,9,True,pea_shoot,0.4,4.8,53.4,68.65,83.91
+plan,Seattle,9,True,radish_microgreen,0.1,1.2,13.52,17.38,21.24
+plan,Seattle,9,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Seattle,10,True,lettuce,0.91,12.7,54.02,84.04,119.98
+plan,Seattle,10,True,chard,0.1,1.2,3.54,5.5,7.85
+plan,Seattle,10,True,spinach,0.1,1.0,2.53,3.93,5.62
+plan,Seattle,10,True,basil,0.1,1.2,3.03,4.71,6.73
+plan,Seattle,10,True,parsley,0.1,1.0,1.52,2.36,3.36
+plan,Seattle,10,True,green_onion,0.1,1.2,2.52,3.93,5.61
+plan,Seattle,10,True,radish,0.1,1.2,2.82,4.71,7.54
+plan,Seattle,10,True,tomato,0.1,1.5,3.14,4.71,6.07
+plan,Seattle,10,True,pepper,0.1,1.5,2.09,3.14,4.04
+plan,Seattle,10,True,cucumber,0.1,1.5,3.67,5.5,7.86
+plan,Seattle,10,True,climbing_bean,0.1,1.5,0.98,1.57,2.16
+plan,Seattle,10,True,strawberry,0.1,1.2,0.83,1.57,2.3
+plan,Seattle,10,True,pea_shoot,0.4,4.8,48.26,62.05,75.84
+plan,Seattle,10,True,radish_microgreen,0.1,1.2,12.22,15.71,19.2
+plan,Seattle,10,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Seattle,11,False,lettuce,1.0,14.0,68.35,106.33,151.81
+plan,Seattle,11,False,pea_shoot,0.25,2.5,31.76,40.83,49.91
+plan,Seattle,11,False,radish_microgreen,0.25,2.5,31.76,40.83,49.91
+plan,Seattle,11,False,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Seattle,12,False,lettuce,1.0,14.0,68.35,106.33,151.81
+plan,Seattle,12,False,pea_shoot,0.25,2.5,31.76,40.83,49.91
+plan,Seattle,12,False,radish_microgreen,0.25,2.5,31.76,40.83,49.91
+plan,Seattle,12,False,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Phoenix,1,True,lettuce,1.2,20.4,87.64,136.34,194.66
+plan,Phoenix,1,True,kale,0.1,1.4,3.37,5.24,7.5
+plan,Phoenix,1,True,chard,0.6,10.8,30.93,48.07,68.66
+plan,Phoenix,1,True,basil,0.1,1.4,3.93,6.12,8.74
+plan,Phoenix,1,True,green_onion,0.1,1.4,3.36,5.24,7.49
+plan,Phoenix,1,True,beet,0.1,1.9,3.92,6.12,8.0
+plan,Phoenix,1,True,tomato,0.58,17.5,32.59,48.94,63.0
+plan,Phoenix,1,True,pepper,0.1,2.9,4.08,6.12,7.86
+plan,Phoenix,1,True,cucumber,1.16,32.6,71.83,107.5,153.68
+plan,Phoenix,1,True,climbing_bean,0.1,2.4,2.18,3.5,4.81
+plan,Phoenix,1,True,potato,0.35,8.6,8.16,12.24,16.31
+plan,Phoenix,1,True,sweet_potato,0.1,3.4,3.16,5.24,6.99
+plan,Phoenix,1,True,pea_shoot,0.37,4.4,49.62,63.8,77.98
+plan,Phoenix,1,True,radish_microgreen,0.1,1.2,13.6,17.48,21.36
+plan,Phoenix,1,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Phoenix,2,True,lettuce,1.2,20.4,93.12,144.87,206.84
+plan,Phoenix,2,True,kale,0.1,2.0,4.17,6.5,9.29
+plan,Phoenix,2,True,chard,0.9,16.2,48.99,76.15,108.77
+plan,Phoenix,2,True,basil,0.1,1.8,4.78,7.43,10.62
+plan,Phoenix,2,True,green_onion,0.1,1.8,4.17,6.5,9.29
+plan,Phoenix,2,True,beet,0.1,2.0,4.17,6.5,8.5
+plan,Phoenix,2,True,tomato,0.28,8.4,16.69,25.07,32.28
+plan,Phoenix,2,True,pepper,0.1,3.0,4.33,6.5,8.35
+plan,Phoenix,2,True,cucumber,1.2,33.6,78.81,117.94,168.6
+plan,Phoenix,2,True,climbing_bean,0.1,2.5,2.32,3.71,5.11
+plan,Phoenix,2,True,potato,0.9,31.5,26.62,39.93,53.24
+plan,Phoenix,2,True,sweet_potato,0.1,3.5,3.36,5.57,7.43
+plan,Phoenix,2,True,pea_shoot,0.33,4.0,47.67,61.29,74.91
+plan,Phoenix,2,True,radish_microgreen,0.1,1.2,14.45,18.57,22.7
+plan,Phoenix,2,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Phoenix,3,True,lettuce,1.2,20.4,95.02,147.83,211.07
+plan,Phoenix,3,True,kale,0.1,2.0,4.26,6.63,9.48
+plan,Phoenix,3,True,chard,0.9,16.2,49.99,77.71,110.99
+plan,Phoenix,3,True,basil,0.1,1.8,4.87,7.58,10.83
+plan,Phoenix,3,True,green_onion,0.1,1.8,4.26,6.63,9.48
+plan,Phoenix,3,True,beet,0.1,2.0,4.25,6.63,8.68
+plan,Phoenix,3,True,tomato,0.19,5.8,11.99,18.01,23.18
+plan,Phoenix,3,True,pepper,0.1,3.0,4.42,6.63,8.53
+plan,Phoenix,3,True,cucumber,1.2,33.6,80.42,120.35,172.05
+plan,Phoenix,3,True,climbing_bean,0.1,2.5,2.37,3.79,5.21
+plan,Phoenix,3,True,potato,0.81,28.2,24.01,36.01,48.01
+plan,Phoenix,3,True,sweet_potato,0.19,6.8,6.29,10.42,13.9
+plan,Phoenix,3,True,pea_shoot,0.37,4.4,53.81,69.18,84.55
+plan,Phoenix,3,True,radish_microgreen,0.1,1.2,14.74,18.95,23.16
+plan,Phoenix,3,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Phoenix,4,True,lettuce,1.2,20.4,100.0,155.57,222.11
+plan,Phoenix,4,True,kale,0.1,2.0,4.48,6.98,9.98
+plan,Phoenix,4,True,chard,0.9,16.2,52.61,81.77,116.8
+plan,Phoenix,4,True,basil,0.1,1.8,5.13,7.98,11.4
+plan,Phoenix,4,True,green_onion,0.1,1.8,4.48,6.98,9.97
+plan,Phoenix,4,True,beet,0.1,2.0,4.48,6.98,9.13
+plan,Phoenix,4,True,tomato,0.19,5.8,12.62,18.95,24.39
+plan,Phoenix,4,True,pepper,0.1,3.0,4.65,6.98,8.97
+plan,Phoenix,4,True,cucumber,1.2,33.6,84.63,126.65,181.05
+plan,Phoenix,4,True,climbing_bean,0.1,2.5,2.49,3.99,5.49
+plan,Phoenix,4,True,potato,0.81,28.2,25.26,37.9,50.53
+plan,Phoenix,4,True,sweet_potato,0.19,6.8,6.62,10.97,14.63
+plan,Phoenix,4,True,pea_shoot,0.37,4.4,56.62,72.8,88.98
+plan,Phoenix,4,True,radish_microgreen,0.1,1.2,15.51,19.94,24.38
+plan,Phoenix,4,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Phoenix,5,True,lettuce,1.2,20.4,99.54,154.87,221.11
+plan,Phoenix,5,True,kale,0.1,2.0,4.46,6.95,9.93
+plan,Phoenix,5,True,chard,0.9,16.2,52.37,81.4,116.27
+plan,Phoenix,5,True,basil,0.1,1.8,5.1,7.94,11.35
+plan,Phoenix,5,True,green_onion,0.1,1.8,4.46,6.95,9.93
+plan,Phoenix,5,True,beet,0.1,2.0,4.46,6.95,9.09
+plan,Phoenix,5,True,tomato,0.19,5.8,12.56,18.86,24.28
+plan,Phoenix,5,True,pepper,0.1,3.0,4.63,6.95,8.93
+plan,Phoenix,5,True,cucumber,1.2,33.6,84.24,126.08,180.23
+plan,Phoenix,5,True,climbing_bean,0.1,2.5,2.48,3.97,5.46
+plan,Phoenix,5,True,potato,0.81,28.2,25.15,37.72,50.3
+plan,Phoenix,5,True,sweet_potato,0.19,6.8,6.59,10.92,14.56
+plan,Phoenix,5,True,pea_shoot,0.37,4.4,56.37,72.47,88.57
+plan,Phoenix,5,True,radish_microgreen,0.1,1.2,15.44,19.85,24.27
+plan,Phoenix,5,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Phoenix,6,True,lettuce,1.2,20.4,93.7,145.77,208.12
+plan,Phoenix,6,True,kale,0.1,2.0,4.2,6.54,9.35
+plan,Phoenix,6,True,chard,0.9,16.2,49.3,76.62,109.44
+plan,Phoenix,6,True,basil,0.1,1.8,4.8,7.48,10.68
+plan,Phoenix,6,True,green_onion,0.1,1.8,4.2,6.54,9.34
+plan,Phoenix,6,True,beet,0.1,2.0,4.19,6.54,8.56
+plan,Phoenix,6,True,tomato,0.3,9.1,18.04,27.1,34.88
+plan,Phoenix,6,True,pepper,0.1,3.0,4.36,6.54,8.41
+plan,Phoenix,6,True,cucumber,1.2,33.6,79.3,118.67,169.65
+plan,Phoenix,6,True,climbing_bean,0.1,2.5,2.33,3.74,5.14
+plan,Phoenix,6,True,potato,0.9,31.5,26.79,40.18,53.57
+plan,Phoenix,6,True,sweet_potato,0.1,3.5,3.38,5.61,7.48
+plan,Phoenix,6,True,pea_shoot,0.32,3.9,46.51,59.8,73.09
+plan,Phoenix,6,True,radish_microgreen,0.1,1.2,14.54,18.69,22.84
+plan,Phoenix,6,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Phoenix,7,True,lettuce,1.2,20.4,96.14,149.57,213.54
+plan,Phoenix,7,True,chard,0.64,8.9,31.46,48.9,69.84
+plan,Phoenix,7,True,spinach,0.1,1.4,4.32,6.71,9.6
+plan,Phoenix,7,True,basil,0.1,1.4,4.31,6.71,9.59
+plan,Phoenix,7,True,green_onion,0.1,1.4,3.69,5.75,8.22
+plan,Phoenix,7,True,radish,0.1,1.7,4.6,7.67,12.27
+plan,Phoenix,7,True,tomato,0.5,11.6,26.17,39.31,50.6
+plan,Phoenix,7,True,pepper,0.1,1.9,3.2,4.79,6.16
+plan,Phoenix,7,True,cucumber,1.2,28.7,74.31,111.22,158.99
+plan,Phoenix,7,True,climbing_bean,0.1,1.5,1.2,1.92,2.64
+plan,Phoenix,7,True,potato,0.1,1.8,1.92,2.88,3.84
+plan,Phoenix,7,True,sweet_potato,0.1,1.8,1.73,2.88,3.84
+plan,Phoenix,7,True,pea_shoot,0.4,4.8,58.91,75.74,92.58
+plan,Phoenix,7,True,radish_microgreen,0.1,1.2,14.91,19.18,23.44
+plan,Phoenix,7,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Phoenix,8,True,lettuce,1.2,18.6,89.81,139.73,199.49
+plan,Phoenix,8,True,kale,0.1,1.2,3.03,4.72,6.75
+plan,Phoenix,8,True,chard,0.52,7.2,24.9,38.71,55.29
+plan,Phoenix,8,True,spinach,0.1,1.4,4.25,6.61,9.45
+plan,Phoenix,8,True,basil,0.1,1.4,4.25,6.61,9.44
+plan,Phoenix,8,True,green_onion,0.1,1.2,3.03,4.72,6.74
+plan,Phoenix,8,True,radish,0.1,1.4,3.96,6.61,10.57
+plan,Phoenix,8,True,tomato,0.58,11.5,27.66,41.54,53.47
+plan,Phoenix,8,True,pepper,0.1,1.5,2.52,3.78,4.85
+plan,Phoenix,8,True,cucumber,1.16,23.3,64.35,96.3,137.66
+plan,Phoenix,8,True,climbing_bean,0.1,1.5,1.18,1.89,2.6
+plan,Phoenix,8,True,sweet_potato,0.1,1.8,1.71,2.83,3.78
+plan,Phoenix,8,True,pea_shoot,0.4,4.8,58.01,74.58,91.16
+plan,Phoenix,8,True,radish_microgreen,0.1,1.2,14.69,18.88,23.08
+plan,Phoenix,8,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Phoenix,9,True,lettuce,1.2,20.4,92.26,143.53,204.92
+plan,Phoenix,9,True,kale,0.1,1.4,3.54,5.52,7.89
+plan,Phoenix,9,True,chard,0.57,10.0,30.78,47.84,68.34
+plan,Phoenix,9,True,basil,0.1,1.4,4.14,6.44,9.2
+plan,Phoenix,9,True,green_onion,0.1,1.4,3.54,5.52,7.89
+plan,Phoenix,9,True,radish,0.1,1.7,4.41,7.36,11.77
+plan,Phoenix,9,True,tomato,0.58,17.5,34.3,51.52,66.32
+plan,Phoenix,9,True,pepper,0.1,2.1,3.68,5.52,7.09
+plan,Phoenix,9,True,cucumber,1.16,32.6,75.62,113.17,161.78
+plan,Phoenix,9,True,climbing_bean,0.1,1.9,1.72,2.76,3.8
+plan,Phoenix,9,True,potato,0.1,2.4,2.45,3.68,4.91
+plan,Phoenix,9,True,sweet_potato,0.1,3.2,2.77,4.6,6.13
+plan,Phoenix,9,True,pea_shoot,0.4,4.8,56.53,72.69,88.84
+plan,Phoenix,9,True,radish_microgreen,0.1,1.2,14.31,18.4,22.49
+plan,Phoenix,9,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Phoenix,10,True,lettuce,1.2,20.4,96.62,150.32,214.62
+plan,Phoenix,10,True,kale,0.1,2.0,4.33,6.75,9.64
+plan,Phoenix,10,True,chard,0.9,16.2,50.84,79.02,112.86
+plan,Phoenix,10,True,basil,0.1,1.8,4.95,7.71,11.02
+plan,Phoenix,10,True,green_onion,0.1,1.8,4.33,6.75,9.64
+plan,Phoenix,10,True,beet,0.1,2.0,4.33,6.75,8.82
+plan,Phoenix,10,True,tomato,0.2,6.0,12.19,18.31,23.57
+plan,Phoenix,10,True,pepper,0.1,3.0,4.5,6.75,8.67
+plan,Phoenix,10,True,cucumber,1.2,33.6,81.77,122.38,174.94
+plan,Phoenix,10,True,climbing_bean,0.1,2.5,2.41,3.85,5.3
+plan,Phoenix,10,True,potato,0.81,28.4,25.05,37.58,50.11
+plan,Phoenix,10,True,sweet_potato,0.19,6.6,6.39,10.6,14.13
+plan,Phoenix,10,True,pea_shoot,0.37,4.4,54.71,70.34,85.97
+plan,Phoenix,10,True,radish_microgreen,0.1,1.2,14.99,19.27,23.55
+plan,Phoenix,10,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Phoenix,11,True,lettuce,1.2,20.4,91.17,141.83,202.5
+plan,Phoenix,11,True,kale,0.1,1.4,3.5,5.46,7.8
+plan,Phoenix,11,True,chard,0.64,11.6,34.51,53.64,76.62
+plan,Phoenix,11,True,basil,0.1,1.4,4.09,6.36,9.1
+plan,Phoenix,11,True,green_onion,0.1,1.4,3.5,5.46,7.79
+plan,Phoenix,11,True,beet,0.1,1.9,4.08,6.36,8.32
+plan,Phoenix,11,True,tomato,0.41,12.3,23.61,35.46,45.64
+plan,Phoenix,11,True,pepper,0.1,2.9,4.24,6.36,8.18
+plan,Phoenix,11,True,cucumber,1.16,32.6,74.72,111.83,159.87
+plan,Phoenix,11,True,climbing_bean,0.1,2.4,2.27,3.64,5.0
+plan,Phoenix,11,True,potato,0.9,28.1,24.24,36.37,48.49
+plan,Phoenix,11,True,sweet_potato,0.1,3.4,3.29,5.46,7.27
+plan,Phoenix,11,True,pea_shoot,0.35,4.2,49.5,63.64,77.79
+plan,Phoenix,11,True,radish_microgreen,0.1,1.2,14.14,18.18,22.22
+plan,Phoenix,11,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Phoenix,12,True,lettuce,1.2,20.4,91.51,142.38,203.27
+plan,Phoenix,12,True,kale,0.1,1.4,3.52,5.48,7.83
+plan,Phoenix,12,True,chard,0.6,10.8,32.29,50.2,71.7
+plan,Phoenix,12,True,basil,0.1,1.4,4.11,6.39,9.13
+plan,Phoenix,12,True,green_onion,0.1,1.4,3.51,5.48,7.82
+plan,Phoenix,12,True,beet,0.1,1.9,4.1,6.39,8.36
+plan,Phoenix,12,True,tomato,0.58,17.5,34.03,51.11,65.79
+plan,Phoenix,12,True,pepper,0.1,2.9,4.26,6.39,8.21
+plan,Phoenix,12,True,cucumber,1.16,32.6,75.01,112.26,160.48
+plan,Phoenix,12,True,climbing_bean,0.1,2.4,2.28,3.65,5.02
+plan,Phoenix,12,True,potato,0.35,8.6,8.52,12.78,17.04
+plan,Phoenix,12,True,sweet_potato,0.1,3.4,3.3,5.48,7.3
+plan,Phoenix,12,True,pea_shoot,0.37,4.4,51.82,66.62,81.43
+plan,Phoenix,12,True,radish_microgreen,0.1,1.2,14.2,18.25,22.31
+plan,Phoenix,12,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Atlanta,1,True,lettuce,1.2,16.8,76.61,119.18,170.16
+plan,Atlanta,1,True,kale,0.1,1.2,2.71,4.23,6.04
+plan,Atlanta,1,True,chard,0.1,1.3,4.35,6.76,9.66
+plan,Atlanta,1,True,spinach,0.1,1.0,2.72,4.23,6.04
+plan,Atlanta,1,True,basil,0.1,1.2,3.26,5.07,7.25
+plan,Atlanta,1,True,green_onion,0.1,1.2,2.71,4.23,6.04
+plan,Atlanta,1,True,radish,0.1,1.2,3.04,5.07,8.11
+plan,Atlanta,1,True,tomato,0.5,7.5,16.32,24.51,31.55
+plan,Atlanta,1,True,pepper,0.1,1.5,2.25,3.38,4.35
+plan,Atlanta,1,True,cucumber,1.2,18.0,44.62,66.78,95.46
+plan,Atlanta,1,True,climbing_bean,0.1,1.5,1.06,1.69,2.33
+plan,Atlanta,1,True,strawberry,0.1,1.2,0.9,1.69,2.47
+plan,Atlanta,1,True,pea_shoot,0.4,4.8,51.94,66.78,81.61
+plan,Atlanta,1,True,radish_microgreen,0.1,1.2,13.15,16.91,20.66
+plan,Atlanta,1,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Atlanta,2,True,lettuce,1.2,16.8,71.47,111.19,158.75
+plan,Atlanta,2,True,kale,0.1,1.2,2.53,3.94,5.64
+plan,Atlanta,2,True,chard,0.39,5.5,15.73,24.45,34.92
+plan,Atlanta,2,True,spinach,0.1,1.0,2.54,3.94,5.64
+plan,Atlanta,2,True,basil,0.1,1.2,3.04,4.73,6.76
+plan,Atlanta,2,True,green_onion,0.1,1.2,2.53,3.94,5.63
+plan,Atlanta,2,True,radish,0.1,1.4,3.31,5.52,8.83
+plan,Atlanta,2,True,tomato,0.5,7.5,15.23,22.87,29.44
+plan,Atlanta,2,True,pepper,0.1,1.5,2.1,3.15,4.05
+plan,Atlanta,2,True,cucumber,1.2,18.8,43.73,65.45,93.57
+plan,Atlanta,2,True,climbing_bean,0.1,1.5,0.98,1.58,2.17
+plan,Atlanta,2,True,strawberry,0.1,1.2,0.84,1.58,2.31
+plan,Atlanta,2,True,pea_shoot,0.4,4.8,48.45,62.3,76.14
+plan,Atlanta,2,True,radish_microgreen,0.1,1.2,12.27,15.77,19.28
+plan,Atlanta,2,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Atlanta,3,True,lettuce,1.2,20.4,83.28,129.57,184.98
+plan,Atlanta,3,True,chard,0.61,8.6,26.18,40.7,58.13
+plan,Atlanta,3,True,spinach,0.1,1.4,3.74,5.81,8.32
+plan,Atlanta,3,True,basil,0.1,1.4,3.74,5.81,8.31
+plan,Atlanta,3,True,green_onion,0.1,1.4,3.2,4.98,7.12
+plan,Atlanta,3,True,radish,0.1,1.7,3.98,6.64,10.63
+plan,Atlanta,3,True,tomato,0.51,11.6,23.23,34.88,44.9
+plan,Atlanta,3,True,pepper,0.1,1.9,2.77,4.15,5.34
+plan,Atlanta,3,True,cucumber,1.2,27.0,62.16,93.02,132.98
+plan,Atlanta,3,True,climbing_bean,0.1,1.5,1.04,1.66,2.29
+plan,Atlanta,3,True,potato,0.1,1.8,1.66,2.49,3.32
+plan,Atlanta,3,True,sweet_potato,0.1,2.3,2.0,3.32,4.43
+plan,Atlanta,3,True,pea_shoot,0.4,4.8,51.03,65.61,80.19
+plan,Atlanta,3,True,radish_microgreen,0.1,1.2,12.92,16.61,20.3
+plan,Atlanta,3,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Atlanta,4,True,lettuce,1.2,20.4,82.91,128.99,184.16
+plan,Atlanta,4,True,chard,0.63,8.8,26.6,41.34,59.05
+plan,Atlanta,4,True,spinach,0.1,1.4,3.72,5.79,8.28
+plan,Atlanta,4,True,basil,0.1,1.4,3.72,5.79,8.27
+plan,Atlanta,4,True,green_onion,0.1,1.4,3.18,4.96,7.09
+plan,Atlanta,4,True,radish,0.1,1.7,3.96,6.61,10.58
+plan,Atlanta,4,True,tomato,0.5,11.6,22.57,33.9,43.64
+plan,Atlanta,4,True,pepper,0.1,1.9,2.76,4.13,5.31
+plan,Atlanta,4,True,cucumber,1.2,28.3,63.54,95.09,135.93
+plan,Atlanta,4,True,climbing_bean,0.1,1.5,1.03,1.65,2.28
+plan,Atlanta,4,True,potato,0.1,1.8,1.65,2.48,3.31
+plan,Atlanta,4,True,sweet_potato,0.1,2.3,1.99,3.31,4.41
+plan,Atlanta,4,True,pea_shoot,0.4,4.8,50.81,65.32,79.84
+plan,Atlanta,4,True,radish_microgreen,0.1,1.2,12.86,16.54,20.21
+plan,Atlanta,4,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Atlanta,5,True,lettuce,1.2,16.8,77.49,120.55,172.12
+plan,Atlanta,5,True,kale,0.1,1.2,2.74,4.27,6.11
+plan,Atlanta,5,True,chard,0.4,5.6,17.6,27.36,39.08
+plan,Atlanta,5,True,spinach,0.1,1.0,2.75,4.27,6.11
+plan,Atlanta,5,True,basil,0.1,1.2,3.3,5.13,7.33
+plan,Atlanta,5,True,green_onion,0.1,1.2,2.74,4.27,6.11
+plan,Atlanta,5,True,radish,0.1,1.4,3.59,5.98,9.57
+plan,Atlanta,5,True,tomato,0.48,7.3,15.94,23.94,30.82
+plan,Atlanta,5,True,pepper,0.1,1.5,2.28,3.42,4.4
+plan,Atlanta,5,True,cucumber,1.2,19.8,49.7,74.38,106.34
+plan,Atlanta,5,True,climbing_bean,0.1,1.5,1.07,1.71,2.35
+plan,Atlanta,5,True,strawberry,0.1,1.2,0.91,1.71,2.5
+plan,Atlanta,5,True,pea_shoot,0.4,4.8,52.53,67.54,82.55
+plan,Atlanta,5,True,radish_microgreen,0.1,1.2,13.3,17.1,20.9
+plan,Atlanta,5,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Atlanta,6,True,lettuce,1.2,16.8,81.74,127.17,181.56
+plan,Atlanta,6,True,kale,0.1,1.2,2.9,4.51,6.45
+plan,Atlanta,6,True,chard,0.41,5.7,19.15,29.76,42.51
+plan,Atlanta,6,True,spinach,0.1,1.0,2.9,4.51,6.45
+plan,Atlanta,6,True,basil,0.1,1.2,3.48,5.41,7.73
+plan,Atlanta,6,True,green_onion,0.1,1.2,2.89,4.51,6.44
+plan,Atlanta,6,True,radish,0.1,1.4,3.78,6.31,10.1
+plan,Atlanta,6,True,tomato,0.48,7.3,16.81,25.25,32.51
+plan,Atlanta,6,True,pepper,0.1,1.5,2.41,3.61,4.64
+plan,Atlanta,6,True,cucumber,1.2,22.3,59.06,88.39,126.35
+plan,Atlanta,6,True,climbing_bean,0.1,1.5,1.13,1.8,2.48
+plan,Atlanta,6,True,strawberry,0.1,1.2,0.96,1.8,2.64
+plan,Atlanta,6,True,pea_shoot,0.4,4.8,55.42,71.25,87.08
+plan,Atlanta,6,True,radish_microgreen,0.1,1.2,14.03,18.04,22.05
+plan,Atlanta,6,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Atlanta,7,True,lettuce,1.2,16.8,83.72,130.24,185.95
+plan,Atlanta,7,True,kale,0.1,1.2,2.96,4.62,6.6
+plan,Atlanta,7,True,chard,0.22,3.1,10.7,16.63,23.75
+plan,Atlanta,7,True,spinach,0.1,1.0,2.97,4.62,6.61
+plan,Atlanta,7,True,basil,0.1,1.2,3.56,5.54,7.92
+plan,Atlanta,7,True,green_onion,0.1,1.2,2.96,4.62,6.6
+plan,Atlanta,7,True,radish,0.1,1.3,3.87,6.47,10.34
+plan,Atlanta,7,True,beet,0.1,1.4,3.55,5.54,7.25
+plan,Atlanta,7,True,tomato,0.1,1.5,3.69,5.54,7.13
+plan,Atlanta,7,True,pepper,0.1,1.5,2.46,3.69,4.75
+plan,Atlanta,7,True,cucumber,1.2,18.0,48.76,72.97,104.32
+plan,Atlanta,7,True,climbing_bean,0.1,1.5,1.15,1.85,2.54
+plan,Atlanta,7,True,pea_shoot,0.4,4.8,56.76,72.97,89.19
+plan,Atlanta,7,True,radish_microgreen,0.1,1.2,14.37,18.47,22.58
+plan,Atlanta,7,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Atlanta,8,True,lettuce,1.2,16.8,78.66,122.38,174.72
+plan,Atlanta,8,True,kale,0.1,1.2,2.79,4.34,6.2
+plan,Atlanta,8,True,chard,0.33,4.6,14.52,22.57,32.23
+plan,Atlanta,8,True,spinach,0.1,1.0,2.79,4.34,6.21
+plan,Atlanta,8,True,basil,0.1,1.2,3.35,5.21,7.44
+plan,Atlanta,8,True,green_onion,0.1,1.2,2.78,4.34,6.2
+plan,Atlanta,8,True,radish,0.1,1.4,3.64,6.08,9.72
+plan,Atlanta,8,True,tomato,0.35,5.2,11.56,17.36,22.34
+plan,Atlanta,8,True,pepper,0.1,1.5,2.31,3.47,4.46
+plan,Atlanta,8,True,cucumber,1.2,18.0,45.81,68.57,98.02
+plan,Atlanta,8,True,climbing_bean,0.1,1.5,1.08,1.74,2.39
+plan,Atlanta,8,True,strawberry,0.1,1.2,0.92,1.74,2.54
+plan,Atlanta,8,True,pea_shoot,0.4,4.8,53.33,68.57,83.8
+plan,Atlanta,8,True,radish_microgreen,0.1,1.2,13.5,17.36,21.22
+plan,Atlanta,8,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Atlanta,9,True,lettuce,1.2,16.8,79.64,123.89,176.89
+plan,Atlanta,9,True,kale,0.1,1.2,2.82,4.39,6.28
+plan,Atlanta,9,True,chard,0.34,4.8,15.26,23.72,33.89
+plan,Atlanta,9,True,spinach,0.1,1.0,2.83,4.39,6.28
+plan,Atlanta,9,True,basil,0.1,1.2,3.39,5.27,7.53
+plan,Atlanta,9,True,green_onion,0.1,1.2,2.82,4.39,6.28
+plan,Atlanta,9,True,radish,0.1,1.4,3.69,6.15,9.84
+plan,Atlanta,9,True,tomato,0.48,7.3,16.38,24.6,31.67
+plan,Atlanta,9,True,pepper,0.1,1.5,2.34,3.51,4.52
+plan,Atlanta,9,True,cucumber,1.2,18.0,46.38,69.42,99.23
+plan,Atlanta,9,True,climbing_bean,0.1,1.5,1.1,1.76,2.42
+plan,Atlanta,9,True,strawberry,0.1,1.2,0.93,1.76,2.57
+plan,Atlanta,9,True,pea_shoot,0.4,4.8,53.99,69.42,84.84
+plan,Atlanta,9,True,radish_microgreen,0.1,1.2,13.67,17.57,21.48
+plan,Atlanta,9,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Atlanta,10,True,lettuce,1.2,20.4,86.74,134.95,192.67
+plan,Atlanta,10,True,chard,0.62,8.7,27.83,43.25,61.78
+plan,Atlanta,10,True,spinach,0.1,1.4,3.9,6.06,8.66
+plan,Atlanta,10,True,basil,0.1,1.4,3.89,6.06,8.65
+plan,Atlanta,10,True,green_onion,0.1,1.4,3.33,5.19,7.41
+plan,Atlanta,10,True,radish,0.1,1.7,4.15,6.92,11.07
+plan,Atlanta,10,True,tomato,0.51,11.6,24.19,36.33,46.77
+plan,Atlanta,10,True,pepper,0.1,1.9,2.88,4.33,5.56
+plan,Atlanta,10,True,cucumber,1.2,32.5,71.67,107.26,153.34
+plan,Atlanta,10,True,climbing_bean,0.1,1.5,1.08,1.73,2.38
+plan,Atlanta,10,True,potato,0.1,1.8,1.73,2.6,3.46
+plan,Atlanta,10,True,sweet_potato,0.1,2.3,2.09,3.46,4.61
+plan,Atlanta,10,True,pea_shoot,0.4,4.8,53.15,68.34,83.52
+plan,Atlanta,10,True,radish_microgreen,0.1,1.2,13.46,17.3,21.15
+plan,Atlanta,10,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Atlanta,11,True,lettuce,1.2,16.8,75.61,117.63,167.94
+plan,Atlanta,11,True,kale,0.1,1.2,2.68,4.17,5.96
+plan,Atlanta,11,True,chard,0.55,7.7,23.62,36.71,52.43
+plan,Atlanta,11,True,spinach,0.1,1.4,3.76,5.84,8.35
+plan,Atlanta,11,True,basil,0.1,1.4,3.75,5.84,8.35
+plan,Atlanta,11,True,green_onion,0.1,1.2,2.68,4.17,5.96
+plan,Atlanta,11,True,radish,0.1,1.4,3.5,5.84,9.34
+plan,Atlanta,11,True,tomato,0.47,7.3,15.55,23.36,30.07
+plan,Atlanta,11,True,pepper,0.1,1.5,2.22,3.34,4.29
+plan,Atlanta,11,True,cucumber,1.2,23.3,56.86,85.09,121.65
+plan,Atlanta,11,True,climbing_bean,0.1,1.5,1.04,1.67,2.3
+plan,Atlanta,11,True,strawberry,0.1,1.2,0.88,1.67,2.44
+plan,Atlanta,11,True,pea_shoot,0.4,4.8,51.26,65.91,80.55
+plan,Atlanta,11,True,radish_microgreen,0.1,1.2,12.98,16.69,20.39
+plan,Atlanta,11,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+plan,Atlanta,12,True,lettuce,1.11,15.5,65.76,102.31,146.07
+plan,Atlanta,12,True,chard,0.1,1.2,3.54,5.51,7.87
+plan,Atlanta,12,True,spinach,0.1,1.0,2.53,3.93,5.63
+plan,Atlanta,12,True,basil,0.1,1.2,3.03,4.72,6.75
+plan,Atlanta,12,True,parsley,0.1,1.0,1.52,2.36,3.37
+plan,Atlanta,12,True,green_onion,0.1,1.2,2.52,3.93,5.62
+plan,Atlanta,12,True,radish,0.1,1.2,2.83,4.72,7.55
+plan,Atlanta,12,True,tomato,0.1,1.5,3.14,4.72,6.08
+plan,Atlanta,12,True,pepper,0.1,1.5,2.1,3.15,4.05
+plan,Atlanta,12,True,cucumber,1.2,18.0,41.54,62.17,88.88
+plan,Atlanta,12,True,climbing_bean,0.1,1.5,0.98,1.57,2.17
+plan,Atlanta,12,True,strawberry,0.1,1.2,0.83,1.57,2.3
+plan,Atlanta,12,True,pea_shoot,0.4,4.8,48.36,62.17,75.99
+plan,Atlanta,12,True,radish_microgreen,0.1,1.2,12.24,15.74,19.24
+plan,Atlanta,12,True,oyster_mushroom,0.0,0.0,160.0,220.0,320.0
+"plan, no mushrooms",Denver,1,True,lettuce,0.1,1.0,4.63,7.21,10.29
+"plan, no mushrooms",Denver,1,True,chard,0.1,1.2,4.06,6.31,9.01
+"plan, no mushrooms",Denver,1,True,spinach,0.1,1.0,2.9,4.5,6.44
+"plan, no mushrooms",Denver,1,True,basil,0.1,1.2,3.47,5.41,7.72
+"plan, no mushrooms",Denver,1,True,parsley,0.1,1.0,1.74,2.7,3.86
+"plan, no mushrooms",Denver,1,True,green_onion,0.1,1.2,2.89,4.5,6.43
+"plan, no mushrooms",Denver,1,True,radish,0.1,1.2,3.24,5.41,8.64
+"plan, no mushrooms",Denver,1,True,tomato,0.5,7.5,17.39,26.12,33.63
+"plan, no mushrooms",Denver,1,True,pepper,0.1,1.5,2.4,3.6,4.63
+"plan, no mushrooms",Denver,1,True,cucumber,1.2,18.0,47.55,71.17,101.74
+"plan, no mushrooms",Denver,1,True,climbing_bean,0.1,1.5,1.12,1.8,2.48
+"plan, no mushrooms",Denver,1,True,strawberry,0.1,1.2,0.96,1.8,2.64
+"plan, no mushrooms",Denver,1,True,pea_shoot,0.4,4.1,51.15,65.76,80.38
+"plan, no mushrooms",Denver,1,True,radish_microgreen,0.1,1.0,12.61,16.22,19.82
+"plan, no mushrooms",Denver,2,True,lettuce,1.2,20.4,89.87,139.82,199.62
+"plan, no mushrooms",Denver,2,True,kale,0.1,1.4,3.45,5.38,7.69
+"plan, no mushrooms",Denver,2,True,chard,0.58,10.4,30.56,47.5,67.85
+"plan, no mushrooms",Denver,2,True,basil,0.1,1.4,4.03,6.27,8.97
+"plan, no mushrooms",Denver,2,True,green_onion,0.1,1.4,3.45,5.38,7.68
+"plan, no mushrooms",Denver,2,True,beet,0.1,1.4,3.45,5.38,7.03
+"plan, no mushrooms",Denver,2,True,tomato,0.58,17.5,33.42,50.19,64.6
+"plan, no mushrooms",Denver,2,True,pepper,0.1,2.9,4.18,6.27,8.06
+"plan, no mushrooms",Denver,2,True,cucumber,1.16,32.6,73.66,110.24,157.59
+"plan, no mushrooms",Denver,2,True,climbing_bean,0.1,1.9,1.68,2.69,3.7
+"plan, no mushrooms",Denver,2,True,potato,0.24,6.0,5.98,8.96,11.95
+"plan, no mushrooms",Denver,2,True,sweet_potato,0.1,2.6,2.7,4.48,5.98
+"plan, no mushrooms",Denver,2,True,pea_shoot,0.39,4.7,54.37,69.91,85.44
+"plan, no mushrooms",Denver,2,True,radish_microgreen,0.1,1.2,13.94,17.93,21.91
+"plan, no mushrooms",Denver,3,True,lettuce,1.2,20.4,90.55,140.87,201.13
+"plan, no mushrooms",Denver,3,True,kale,0.1,1.4,3.48,5.42,7.75
+"plan, no mushrooms",Denver,3,True,chard,0.7,12.6,37.18,57.79,82.55
+"plan, no mushrooms",Denver,3,True,basil,0.1,1.4,4.06,6.32,9.03
+"plan, no mushrooms",Denver,3,True,green_onion,0.1,1.4,3.48,5.42,7.74
+"plan, no mushrooms",Denver,3,True,beet,0.1,1.9,4.05,6.32,8.27
+"plan, no mushrooms",Denver,3,True,tomato,0.48,14.4,27.66,41.54,53.47
+"plan, no mushrooms",Denver,3,True,pepper,0.1,2.9,4.21,6.32,8.12
+"plan, no mushrooms",Denver,3,True,cucumber,1.16,32.6,74.22,111.07,158.78
+"plan, no mushrooms",Denver,3,True,climbing_bean,0.1,2.4,2.25,3.61,4.97
+"plan, no mushrooms",Denver,3,True,potato,0.84,21.0,19.87,29.8,39.73
+"plan, no mushrooms",Denver,3,True,sweet_potato,0.1,3.4,3.27,5.42,7.22
+"plan, no mushrooms",Denver,3,True,pea_shoot,0.31,3.8,43.55,55.99,68.43
+"plan, no mushrooms",Denver,3,True,radish_microgreen,0.1,1.2,14.05,18.06,22.07
+"plan, no mushrooms",Denver,4,True,lettuce,1.2,20.4,92.29,143.59,205.0
+"plan, no mushrooms",Denver,4,True,kale,0.1,2.0,4.14,6.44,9.21
+"plan, no mushrooms",Denver,4,True,chard,0.9,16.2,48.56,75.47,107.8
+"plan, no mushrooms",Denver,4,True,basil,0.1,1.8,4.73,7.36,10.52
+"plan, no mushrooms",Denver,4,True,green_onion,0.1,1.8,4.13,6.44,9.2
+"plan, no mushrooms",Denver,4,True,beet,0.1,2.0,4.13,6.44,8.43
+"plan, no mushrooms",Denver,4,True,tomato,0.19,5.8,11.64,17.49,22.51
+"plan, no mushrooms",Denver,4,True,pepper,0.1,3.0,4.3,6.44,8.28
+"plan, no mushrooms",Denver,4,True,cucumber,1.2,33.6,78.11,116.89,167.11
+"plan, no mushrooms",Denver,4,True,climbing_bean,0.1,2.5,2.3,3.68,5.07
+"plan, no mushrooms",Denver,4,True,potato,0.81,28.2,23.32,34.98,46.63
+"plan, no mushrooms",Denver,4,True,sweet_potato,0.19,6.8,6.11,10.12,13.5
+"plan, no mushrooms",Denver,4,True,pea_shoot,0.37,4.4,52.26,67.19,82.12
+"plan, no mushrooms",Denver,4,True,radish_microgreen,0.1,1.2,14.32,18.41,22.5
+"plan, no mushrooms",Denver,5,True,lettuce,1.2,20.4,92.4,143.76,205.25
+"plan, no mushrooms",Denver,5,True,kale,0.1,2.0,4.14,6.45,9.22
+"plan, no mushrooms",Denver,5,True,chard,0.9,16.2,48.62,75.57,107.93
+"plan, no mushrooms",Denver,5,True,basil,0.1,1.8,4.74,7.37,10.54
+"plan, no mushrooms",Denver,5,True,green_onion,0.1,1.8,4.14,6.45,9.22
+"plan, no mushrooms",Denver,5,True,beet,0.1,2.0,4.14,6.45,8.44
+"plan, no mushrooms",Denver,5,True,tomato,0.19,5.8,11.66,17.51,22.54
+"plan, no mushrooms",Denver,5,True,pepper,0.1,3.0,4.3,6.45,8.29
+"plan, no mushrooms",Denver,5,True,cucumber,1.2,33.6,78.2,117.03,167.31
+"plan, no mushrooms",Denver,5,True,climbing_bean,0.1,2.5,2.3,3.69,5.07
+"plan, no mushrooms",Denver,5,True,potato,0.81,28.2,23.35,35.02,46.69
+"plan, no mushrooms",Denver,5,True,sweet_potato,0.19,6.8,6.11,10.14,13.52
+"plan, no mushrooms",Denver,5,True,pea_shoot,0.37,4.4,52.32,67.27,82.22
+"plan, no mushrooms",Denver,5,True,radish_microgreen,0.1,1.2,14.33,18.43,22.53
+"plan, no mushrooms",Denver,6,True,lettuce,1.2,20.4,95.24,148.17,211.54
+"plan, no mushrooms",Denver,6,True,kale,0.1,2.0,4.27,6.65,9.51
+"plan, no mushrooms",Denver,6,True,chard,0.9,16.2,50.11,77.88,111.24
+"plan, no mushrooms",Denver,6,True,basil,0.1,1.8,4.88,7.6,10.86
+"plan, no mushrooms",Denver,6,True,green_onion,0.1,1.8,4.27,6.65,9.5
+"plan, no mushrooms",Denver,6,True,beet,0.1,2.0,4.26,6.65,8.7
+"plan, no mushrooms",Denver,6,True,tomato,0.19,5.8,12.02,18.05,23.23
+"plan, no mushrooms",Denver,6,True,pepper,0.1,3.0,4.43,6.65,8.54
+"plan, no mushrooms",Denver,6,True,cucumber,1.2,33.6,80.6,120.63,172.44
+"plan, no mushrooms",Denver,6,True,climbing_bean,0.1,2.5,2.37,3.8,5.23
+"plan, no mushrooms",Denver,6,True,potato,0.81,28.2,24.06,36.09,48.12
+"plan, no mushrooms",Denver,6,True,sweet_potato,0.19,6.8,6.3,10.45,13.93
+"plan, no mushrooms",Denver,6,True,pea_shoot,0.37,4.4,53.93,69.34,84.74
+"plan, no mushrooms",Denver,6,True,radish_microgreen,0.1,1.2,14.77,19.0,23.22
+"plan, no mushrooms",Denver,7,True,lettuce,1.2,20.4,98.99,154.0,219.87
+"plan, no mushrooms",Denver,7,True,kale,0.1,2.0,4.44,6.91,9.88
+"plan, no mushrooms",Denver,7,True,chard,0.9,16.2,52.08,80.95,115.62
+"plan, no mushrooms",Denver,7,True,basil,0.1,1.8,5.08,7.9,11.29
+"plan, no mushrooms",Denver,7,True,green_onion,0.1,1.8,4.43,6.91,9.87
+"plan, no mushrooms",Denver,7,True,beet,0.1,2.0,4.43,6.91,9.04
+"plan, no mushrooms",Denver,7,True,tomato,0.19,5.8,12.49,18.76,24.14
+"plan, no mushrooms",Denver,7,True,pepper,0.1,3.0,4.61,6.91,8.88
+"plan, no mushrooms",Denver,7,True,cucumber,1.2,33.6,83.77,125.37,179.22
+"plan, no mushrooms",Denver,7,True,climbing_bean,0.1,2.5,2.46,3.95,5.43
+"plan, no mushrooms",Denver,7,True,potato,0.81,28.2,25.01,37.51,50.02
+"plan, no mushrooms",Denver,7,True,sweet_potato,0.19,6.8,6.55,10.86,14.48
+"plan, no mushrooms",Denver,7,True,pea_shoot,0.37,4.4,56.05,72.06,88.08
+"plan, no mushrooms",Denver,7,True,radish_microgreen,0.1,1.2,15.36,19.74,24.13
+"plan, no mushrooms",Denver,8,True,lettuce,1.2,20.4,94.24,146.62,209.32
+"plan, no mushrooms",Denver,8,True,kale,0.1,1.7,3.62,5.64,8.06
+"plan, no mushrooms",Denver,8,True,chard,0.9,16.2,49.58,77.07,110.08
+"plan, no mushrooms",Denver,8,True,basil,0.1,1.8,4.83,7.52,10.75
+"plan, no mushrooms",Denver,8,True,green_onion,0.1,1.8,4.22,6.58,9.4
+"plan, no mushrooms",Denver,8,True,beet,0.1,1.9,4.22,6.58,8.6
+"plan, no mushrooms",Denver,8,True,tomato,0.33,10.0,20.02,30.07,38.71
+"plan, no mushrooms",Denver,8,True,pepper,0.1,2.9,4.39,6.58,8.46
+"plan, no mushrooms",Denver,8,True,cucumber,1.16,32.6,77.24,115.6,165.26
+"plan, no mushrooms",Denver,8,True,climbing_bean,0.1,2.4,2.35,3.76,5.17
+"plan, no mushrooms",Denver,8,True,potato,0.89,31.2,26.32,39.47,52.63
+"plan, no mushrooms",Denver,8,True,sweet_potato,0.1,2.9,2.83,4.7,6.27
+"plan, no mushrooms",Denver,8,True,pea_shoot,0.33,3.9,47.51,61.09,74.67
+"plan, no mushrooms",Denver,8,True,radish_microgreen,0.1,1.2,14.62,18.8,22.97
+"plan, no mushrooms",Denver,9,True,lettuce,1.2,20.4,97.7,152.0,217.02
+"plan, no mushrooms",Denver,9,True,kale,0.1,2.0,4.38,6.82,9.75
+"plan, no mushrooms",Denver,9,True,chard,0.9,16.2,51.4,79.9,114.12
+"plan, no mushrooms",Denver,9,True,basil,0.1,1.8,5.01,7.8,11.14
+"plan, no mushrooms",Denver,9,True,green_onion,0.1,1.8,4.38,6.82,9.74
+"plan, no mushrooms",Denver,9,True,beet,0.1,2.0,4.37,6.82,8.92
+"plan, no mushrooms",Denver,9,True,tomato,0.19,5.8,12.33,18.51,23.83
+"plan, no mushrooms",Denver,9,True,pepper,0.1,3.0,4.55,6.82,8.77
+"plan, no mushrooms",Denver,9,True,cucumber,1.2,33.6,82.69,123.75,176.9
+"plan, no mushrooms",Denver,9,True,climbing_bean,0.1,2.5,2.43,3.9,5.36
+"plan, no mushrooms",Denver,9,True,potato,0.81,28.2,24.68,37.03,49.37
+"plan, no mushrooms",Denver,9,True,sweet_potato,0.19,6.8,6.46,10.72,14.29
+"plan, no mushrooms",Denver,9,True,pea_shoot,0.37,4.4,55.32,71.13,86.94
+"plan, no mushrooms",Denver,9,True,radish_microgreen,0.1,1.2,15.16,19.49,23.82
+"plan, no mushrooms",Denver,10,True,lettuce,1.2,20.4,93.69,145.76,208.11
+"plan, no mushrooms",Denver,10,True,kale,0.1,2.0,4.2,6.54,9.35
+"plan, no mushrooms",Denver,10,True,chard,0.9,16.2,49.29,76.62,109.44
+"plan, no mushrooms",Denver,10,True,basil,0.1,1.8,4.8,7.48,10.68
+"plan, no mushrooms",Denver,10,True,green_onion,0.1,1.8,4.2,6.54,9.34
+"plan, no mushrooms",Denver,10,True,beet,0.1,2.0,4.19,6.54,8.55
+"plan, no mushrooms",Denver,10,True,tomato,0.26,7.7,14.93,22.43,28.87
+"plan, no mushrooms",Denver,10,True,pepper,0.1,3.0,4.36,6.54,8.41
+"plan, no mushrooms",Denver,10,True,cucumber,1.2,33.6,79.29,118.67,169.64
+"plan, no mushrooms",Denver,10,True,climbing_bean,0.1,2.5,2.33,3.74,5.14
+"plan, no mushrooms",Denver,10,True,potato,0.88,30.7,26.16,39.24,52.33
+"plan, no mushrooms",Denver,10,True,sweet_potato,0.12,4.3,3.95,6.54,8.72
+"plan, no mushrooms",Denver,10,True,pea_shoot,0.35,4.1,49.42,63.54,77.66
+"plan, no mushrooms",Denver,10,True,radish_microgreen,0.1,1.2,14.53,18.69,22.84
+"plan, no mushrooms",Denver,11,True,lettuce,1.2,20.4,89.26,138.86,198.26
+"plan, no mushrooms",Denver,11,True,kale,0.1,1.4,3.43,5.34,7.64
+"plan, no mushrooms",Denver,11,True,chard,0.58,8.2,26.92,41.84,59.76
+"plan, no mushrooms",Denver,11,True,basil,0.1,1.4,4.0,6.23,8.9
+"plan, no mushrooms",Denver,11,True,green_onion,0.1,1.4,3.43,5.34,7.63
+"plan, no mushrooms",Denver,11,True,radish,0.1,1.7,4.27,7.12,11.39
+"plan, no mushrooms",Denver,11,True,tomato,0.58,11.6,26.08,39.17,50.42
+"plan, no mushrooms",Denver,11,True,pepper,0.1,1.9,2.97,4.45,5.72
+"plan, no mushrooms",Denver,11,True,cucumber,1.16,23.3,60.67,90.79,129.8
+"plan, no mushrooms",Denver,11,True,climbing_bean,0.1,1.5,1.11,1.78,2.45
+"plan, no mushrooms",Denver,11,True,potato,0.1,1.8,1.78,2.67,3.56
+"plan, no mushrooms",Denver,11,True,sweet_potato,0.1,1.8,1.61,2.67,3.56
+"plan, no mushrooms",Denver,11,True,pea_shoot,0.4,4.8,54.69,70.32,85.95
+"plan, no mushrooms",Denver,11,True,radish_microgreen,0.1,1.2,13.85,17.8,21.76
+"plan, no mushrooms",Denver,12,True,lettuce,1.07,14.9,70.25,109.29,156.04
+"plan, no mushrooms",Denver,12,True,chard,0.1,1.2,3.94,6.12,8.74
+"plan, no mushrooms",Denver,12,True,spinach,0.1,1.0,2.81,4.37,6.25
+"plan, no mushrooms",Denver,12,True,basil,0.1,1.2,3.37,5.25,7.5
+"plan, no mushrooms",Denver,12,True,parsley,0.1,1.0,1.69,2.62,3.74
+"plan, no mushrooms",Denver,12,True,green_onion,0.1,1.2,2.81,4.37,6.25
+"plan, no mushrooms",Denver,12,True,radish,0.1,1.2,3.14,5.25,8.39
+"plan, no mushrooms",Denver,12,True,tomato,0.5,7.5,16.88,25.36,32.64
+"plan, no mushrooms",Denver,12,True,pepper,0.1,1.5,2.33,3.5,4.49
+"plan, no mushrooms",Denver,12,True,cucumber,1.2,18.0,46.15,69.07,98.74
+"plan, no mushrooms",Denver,12,True,climbing_bean,0.1,1.5,1.09,1.75,2.41
+"plan, no mushrooms",Denver,12,True,strawberry,0.1,1.2,0.93,1.75,2.56
+"plan, no mushrooms",Denver,12,True,pea_shoot,0.4,4.8,53.72,69.07,84.42
+"plan, no mushrooms",Denver,12,True,radish_microgreen,0.1,1.2,13.6,17.49,21.37
+"plan, no mushrooms",Minneapolis,1,False,lettuce,1.0,14.0,68.35,106.33,151.81
+"plan, no mushrooms",Minneapolis,1,False,pea_shoot,0.25,2.5,31.76,40.83,49.91
+"plan, no mushrooms",Minneapolis,1,False,radish_microgreen,0.25,2.5,31.76,40.83,49.91
+"plan, no mushrooms",Minneapolis,2,True,lettuce,0.1,1.0,4.52,7.03,10.04
+"plan, no mushrooms",Minneapolis,2,True,chard,0.1,1.2,3.96,6.15,8.78
+"plan, no mushrooms",Minneapolis,2,True,spinach,0.1,1.0,2.83,4.39,6.28
+"plan, no mushrooms",Minneapolis,2,True,basil,0.1,1.2,3.39,5.27,7.53
+"plan, no mushrooms",Minneapolis,2,True,parsley,0.1,1.0,1.7,2.64,3.76
+"plan, no mushrooms",Minneapolis,2,True,green_onion,0.1,1.2,2.82,4.39,6.28
+"plan, no mushrooms",Minneapolis,2,True,radish,0.1,1.2,3.16,5.27,8.43
+"plan, no mushrooms",Minneapolis,2,True,tomato,0.1,1.5,3.51,5.27,6.79
+"plan, no mushrooms",Minneapolis,2,True,pepper,0.1,1.5,2.34,3.51,4.52
+"plan, no mushrooms",Minneapolis,2,True,cucumber,0.1,1.5,4.11,6.15,8.79
+"plan, no mushrooms",Minneapolis,2,True,climbing_bean,0.1,1.5,1.1,1.76,2.42
+"plan, no mushrooms",Minneapolis,2,True,strawberry,0.1,1.2,0.93,1.76,2.57
+"plan, no mushrooms",Minneapolis,2,True,pea_shoot,0.17,1.7,20.5,26.36,32.22
+"plan, no mushrooms",Minneapolis,2,True,radish_microgreen,0.1,0.6,7.52,9.67,11.81
+"plan, no mushrooms",Minneapolis,3,True,lettuce,1.2,20.4,86.37,134.36,191.83
+"plan, no mushrooms",Minneapolis,3,True,chard,0.57,8.0,25.49,39.62,56.59
+"plan, no mushrooms",Minneapolis,3,True,spinach,0.1,1.4,3.88,6.03,8.62
+"plan, no mushrooms",Minneapolis,3,True,basil,0.1,1.4,3.88,6.03,8.62
+"plan, no mushrooms",Minneapolis,3,True,green_onion,0.1,1.4,3.32,5.17,7.38
+"plan, no mushrooms",Minneapolis,3,True,radish,0.1,1.4,3.61,6.03,9.64
+"plan, no mushrooms",Minneapolis,3,True,tomato,0.57,11.6,25.23,37.9,48.78
+"plan, no mushrooms",Minneapolis,3,True,pepper,0.1,1.9,2.87,4.31,5.53
+"plan, no mushrooms",Minneapolis,3,True,cucumber,1.16,23.3,58.7,87.85,125.59
+"plan, no mushrooms",Minneapolis,3,True,climbing_bean,0.1,1.5,1.08,1.72,2.37
+"plan, no mushrooms",Minneapolis,3,True,potato,0.1,1.8,1.72,2.58,3.45
+"plan, no mushrooms",Minneapolis,3,True,sweet_potato,0.1,1.8,1.56,2.58,3.45
+"plan, no mushrooms",Minneapolis,3,True,pea_shoot,0.4,4.8,52.92,68.04,83.16
+"plan, no mushrooms",Minneapolis,3,True,radish_microgreen,0.1,1.2,13.4,17.23,21.05
+"plan, no mushrooms",Minneapolis,4,True,lettuce,1.2,20.4,84.62,131.66,187.97
+"plan, no mushrooms",Minneapolis,4,True,chard,0.62,8.6,26.6,41.35,59.07
+"plan, no mushrooms",Minneapolis,4,True,spinach,0.1,1.4,3.8,5.91,8.45
+"plan, no mushrooms",Minneapolis,4,True,basil,0.1,1.4,3.8,5.91,8.44
+"plan, no mushrooms",Minneapolis,4,True,green_onion,0.1,1.4,3.25,5.06,7.23
+"plan, no mushrooms",Minneapolis,4,True,radish,0.1,1.7,4.05,6.75,10.8
+"plan, no mushrooms",Minneapolis,4,True,tomato,0.51,11.6,23.6,35.45,45.63
+"plan, no mushrooms",Minneapolis,4,True,pepper,0.1,1.9,2.81,4.22,5.42
+"plan, no mushrooms",Minneapolis,4,True,cucumber,1.2,27.9,64.29,96.21,137.54
+"plan, no mushrooms",Minneapolis,4,True,climbing_bean,0.1,1.5,1.05,1.69,2.32
+"plan, no mushrooms",Minneapolis,4,True,potato,0.1,1.8,1.69,2.53,3.38
+"plan, no mushrooms",Minneapolis,4,True,sweet_potato,0.1,2.3,2.04,3.38,4.5
+"plan, no mushrooms",Minneapolis,4,True,pea_shoot,0.4,4.8,51.86,66.67,81.49
+"plan, no mushrooms",Minneapolis,4,True,radish_microgreen,0.1,1.2,13.13,16.88,20.63
+"plan, no mushrooms",Minneapolis,5,True,lettuce,1.2,20.4,86.6,134.72,192.35
+"plan, no mushrooms",Minneapolis,5,True,kale,0.1,1.4,3.33,5.18,7.41
+"plan, no mushrooms",Minneapolis,5,True,chard,0.62,11.1,31.11,48.36,69.08
+"plan, no mushrooms",Minneapolis,5,True,basil,0.1,1.4,3.89,6.05,8.64
+"plan, no mushrooms",Minneapolis,5,True,green_onion,0.1,1.4,3.32,5.18,7.4
+"plan, no mushrooms",Minneapolis,5,True,beet,0.1,1.9,3.88,6.05,7.91
+"plan, no mushrooms",Minneapolis,5,True,tomato,0.58,17.5,32.2,48.36,62.25
+"plan, no mushrooms",Minneapolis,5,True,pepper,0.1,2.9,4.03,6.05,7.77
+"plan, no mushrooms",Minneapolis,5,True,cucumber,1.16,32.6,70.98,106.23,151.85
+"plan, no mushrooms",Minneapolis,5,True,climbing_bean,0.1,2.4,2.16,3.45,4.75
+"plan, no mushrooms",Minneapolis,5,True,potato,0.35,8.7,8.06,12.09,16.12
+"plan, no mushrooms",Minneapolis,5,True,sweet_potato,0.1,3.4,3.13,5.18,6.91
+"plan, no mushrooms",Minneapolis,5,True,pea_shoot,0.37,4.4,48.36,62.18,76.0
+"plan, no mushrooms",Minneapolis,5,True,radish_microgreen,0.1,1.2,13.43,17.27,21.11
+"plan, no mushrooms",Minneapolis,6,True,lettuce,1.2,20.4,88.2,137.22,195.91
+"plan, no mushrooms",Minneapolis,6,True,chard,0.55,7.8,24.9,38.7,55.28
+"plan, no mushrooms",Minneapolis,6,True,spinach,0.1,1.4,3.96,6.16,8.81
+"plan, no mushrooms",Minneapolis,6,True,basil,0.1,1.4,3.96,6.16,8.8
+"plan, no mushrooms",Minneapolis,6,True,green_onion,0.1,1.4,3.39,5.28,7.54
+"plan, no mushrooms",Minneapolis,6,True,radish,0.1,1.4,3.69,6.16,9.85
+"plan, no mushrooms",Minneapolis,6,True,tomato,0.58,11.6,25.77,38.7,49.82
+"plan, no mushrooms",Minneapolis,6,True,pepper,0.1,1.5,2.35,3.52,4.52
+"plan, no mushrooms",Minneapolis,6,True,cucumber,1.16,23.3,59.95,89.72,128.26
+"plan, no mushrooms",Minneapolis,6,True,climbing_bean,0.1,1.5,1.1,1.76,2.42
+"plan, no mushrooms",Minneapolis,6,True,potato,0.1,1.8,1.76,2.64,3.52
+"plan, no mushrooms",Minneapolis,6,True,sweet_potato,0.1,1.8,1.59,2.64,3.52
+"plan, no mushrooms",Minneapolis,6,True,pea_shoot,0.4,4.8,54.05,69.49,84.93
+"plan, no mushrooms",Minneapolis,6,True,radish_microgreen,0.1,1.2,13.68,17.59,21.5
+"plan, no mushrooms",Minneapolis,7,True,lettuce,1.2,20.4,93.57,145.58,207.85
+"plan, no mushrooms",Minneapolis,7,True,chard,0.62,8.7,30.02,46.66,66.65
+"plan, no mushrooms",Minneapolis,7,True,spinach,0.1,1.4,4.2,6.53,9.34
+"plan, no mushrooms",Minneapolis,7,True,basil,0.1,1.4,4.2,6.53,9.34
+"plan, no mushrooms",Minneapolis,7,True,green_onion,0.1,1.4,3.59,5.6,8.0
+"plan, no mushrooms",Minneapolis,7,True,radish,0.1,1.7,4.47,7.47,11.94
+"plan, no mushrooms",Minneapolis,7,True,tomato,0.5,11.6,26.1,39.19,50.45
+"plan, no mushrooms",Minneapolis,7,True,pepper,0.1,1.9,3.11,4.67,6.0
+"plan, no mushrooms",Minneapolis,7,True,cucumber,1.2,26.3,69.21,103.59,148.08
+"plan, no mushrooms",Minneapolis,7,True,climbing_bean,0.1,1.5,1.17,1.87,2.57
+"plan, no mushrooms",Minneapolis,7,True,potato,0.1,1.8,1.87,2.8,3.73
+"plan, no mushrooms",Minneapolis,7,True,sweet_potato,0.1,2.3,2.25,3.73,4.98
+"plan, no mushrooms",Minneapolis,7,True,pea_shoot,0.4,4.8,57.34,73.72,90.11
+"plan, no mushrooms",Minneapolis,7,True,radish_microgreen,0.1,1.2,14.52,18.66,22.81
+"plan, no mushrooms",Minneapolis,8,True,lettuce,1.2,16.8,79.73,124.05,177.1
+"plan, no mushrooms",Minneapolis,8,True,kale,0.1,1.2,2.82,4.4,6.29
+"plan, no mushrooms",Minneapolis,8,True,chard,0.62,8.7,28.3,43.99,62.83
+"plan, no mushrooms",Minneapolis,8,True,spinach,0.1,1.4,3.96,6.16,8.81
+"plan, no mushrooms",Minneapolis,8,True,basil,0.1,1.4,3.96,6.16,8.8
+"plan, no mushrooms",Minneapolis,8,True,green_onion,0.1,1.2,2.82,4.4,6.28
+"plan, no mushrooms",Minneapolis,8,True,radish,0.1,1.4,3.69,6.16,9.85
+"plan, no mushrooms",Minneapolis,8,True,tomato,0.53,9.6,21.67,32.55,41.9
+"plan, no mushrooms",Minneapolis,8,True,pepper,0.1,1.5,2.35,3.52,4.52
+"plan, no mushrooms",Minneapolis,8,True,cucumber,1.16,23.3,59.96,89.74,128.28
+"plan, no mushrooms",Minneapolis,8,True,climbing_bean,0.1,1.5,1.1,1.76,2.42
+"plan, no mushrooms",Minneapolis,8,True,sweet_potato,0.1,1.8,1.59,2.64,3.52
+"plan, no mushrooms",Minneapolis,8,True,pea_shoot,0.4,4.8,54.06,69.5,84.95
+"plan, no mushrooms",Minneapolis,8,True,radish_microgreen,0.1,1.2,13.69,17.6,21.51
+"plan, no mushrooms",Minneapolis,9,True,lettuce,1.2,18.1,82.51,128.37,183.27
+"plan, no mushrooms",Minneapolis,9,True,kale,0.1,1.2,2.82,4.4,6.28
+"plan, no mushrooms",Minneapolis,9,True,chard,0.54,7.5,24.32,37.81,54.0
+"plan, no mushrooms",Minneapolis,9,True,spinach,0.1,1.4,3.96,6.15,8.8
+"plan, no mushrooms",Minneapolis,9,True,basil,0.1,1.4,3.96,6.15,8.8
+"plan, no mushrooms",Minneapolis,9,True,green_onion,0.1,1.2,2.82,4.4,6.28
+"plan, no mushrooms",Minneapolis,9,True,radish,0.1,1.4,3.69,6.15,9.84
+"plan, no mushrooms",Minneapolis,9,True,tomato,0.57,11.3,25.17,37.81,48.67
+"plan, no mushrooms",Minneapolis,9,True,pepper,0.1,1.5,2.34,3.52,4.52
+"plan, no mushrooms",Minneapolis,9,True,cucumber,1.16,23.3,59.92,89.68,128.2
+"plan, no mushrooms",Minneapolis,9,True,climbing_bean,0.1,1.5,1.1,1.76,2.42
+"plan, no mushrooms",Minneapolis,9,True,sweet_potato,0.1,1.8,1.59,2.64,3.52
+"plan, no mushrooms",Minneapolis,9,True,pea_shoot,0.4,4.8,54.02,69.46,84.89
+"plan, no mushrooms",Minneapolis,9,True,radish_microgreen,0.1,1.2,13.68,17.58,21.49
+"plan, no mushrooms",Minneapolis,10,True,lettuce,1.2,16.8,77.17,120.06,171.42
+"plan, no mushrooms",Minneapolis,10,True,kale,0.1,1.2,2.73,4.26,6.09
+"plan, no mushrooms",Minneapolis,10,True,chard,0.39,5.4,16.98,26.4,37.7
+"plan, no mushrooms",Minneapolis,10,True,spinach,0.1,1.0,2.74,4.26,6.09
+"plan, no mushrooms",Minneapolis,10,True,basil,0.1,1.2,3.28,5.11,7.3
+"plan, no mushrooms",Minneapolis,10,True,green_onion,0.1,1.2,2.73,4.26,6.08
+"plan, no mushrooms",Minneapolis,10,True,radish,0.1,1.4,3.57,5.96,9.53
+"plan, no mushrooms",Minneapolis,10,True,tomato,0.5,7.5,16.44,24.69,31.79
+"plan, no mushrooms",Minneapolis,10,True,pepper,0.1,1.5,2.27,3.41,4.38
+"plan, no mushrooms",Minneapolis,10,True,cucumber,1.2,19.9,49.5,74.08,105.9
+"plan, no mushrooms",Minneapolis,10,True,climbing_bean,0.1,1.5,1.06,1.7,2.34
+"plan, no mushrooms",Minneapolis,10,True,strawberry,0.1,1.2,0.9,1.7,2.49
+"plan, no mushrooms",Minneapolis,10,True,pea_shoot,0.4,4.8,52.32,67.27,82.22
+"plan, no mushrooms",Minneapolis,10,True,radish_microgreen,0.1,1.2,13.25,17.03,20.81
+"plan, no mushrooms",Minneapolis,11,False,lettuce,1.0,14.0,68.35,106.33,151.81
+"plan, no mushrooms",Minneapolis,11,False,pea_shoot,0.25,2.5,31.76,40.83,49.91
+"plan, no mushrooms",Minneapolis,11,False,radish_microgreen,0.25,2.5,31.76,40.83,49.91
+"plan, no mushrooms",Minneapolis,12,False,lettuce,1.0,14.0,68.35,106.33,151.81
+"plan, no mushrooms",Minneapolis,12,False,pea_shoot,0.25,2.5,31.76,40.83,49.91
+"plan, no mushrooms",Minneapolis,12,False,radish_microgreen,0.25,2.5,31.76,40.83,49.91
+"plan, no mushrooms",Seattle,1,False,lettuce,1.0,14.0,68.35,106.33,151.81
+"plan, no mushrooms",Seattle,1,False,pea_shoot,0.25,2.5,31.76,40.83,49.91
+"plan, no mushrooms",Seattle,1,False,radish_microgreen,0.25,2.5,31.76,40.83,49.91
+"plan, no mushrooms",Seattle,2,False,lettuce,1.0,14.0,68.35,106.33,151.81
+"plan, no mushrooms",Seattle,2,False,pea_shoot,0.25,2.5,31.76,40.83,49.91
+"plan, no mushrooms",Seattle,2,False,radish_microgreen,0.25,2.5,31.76,40.83,49.91
+"plan, no mushrooms",Seattle,3,True,lettuce,1.2,16.8,71.95,111.94,159.82
+"plan, no mushrooms",Seattle,3,True,kale,0.1,1.2,2.55,3.97,5.68
+"plan, no mushrooms",Seattle,3,True,chard,0.1,1.2,3.58,5.56,7.94
+"plan, no mushrooms",Seattle,3,True,spinach,0.1,1.0,2.55,3.97,5.68
+"plan, no mushrooms",Seattle,3,True,basil,0.1,1.2,3.06,4.76,6.81
+"plan, no mushrooms",Seattle,3,True,green_onion,0.1,1.2,2.55,3.97,5.67
+"plan, no mushrooms",Seattle,3,True,radish,0.1,1.2,2.85,4.76,7.62
+"plan, no mushrooms",Seattle,3,True,tomato,0.1,1.5,3.17,4.76,6.13
+"plan, no mushrooms",Seattle,3,True,pepper,0.1,1.5,2.12,3.18,4.08
+"plan, no mushrooms",Seattle,3,True,cucumber,0.33,5.0,11.67,17.47,24.97
+"plan, no mushrooms",Seattle,3,True,climbing_bean,0.1,1.5,0.99,1.59,2.18
+"plan, no mushrooms",Seattle,3,True,strawberry,0.1,1.2,0.84,1.59,2.32
+"plan, no mushrooms",Seattle,3,True,pea_shoot,0.4,4.8,48.78,62.72,76.66
+"plan, no mushrooms",Seattle,3,True,radish_microgreen,0.1,1.2,12.35,15.88,19.41
+"plan, no mushrooms",Seattle,4,True,lettuce,1.2,20.4,83.34,129.66,185.12
+"plan, no mushrooms",Seattle,4,True,chard,0.62,8.6,26.2,40.73,58.17
+"plan, no mushrooms",Seattle,4,True,spinach,0.1,1.4,3.74,5.82,8.32
+"plan, no mushrooms",Seattle,4,True,basil,0.1,1.4,3.74,5.82,8.31
+"plan, no mushrooms",Seattle,4,True,green_onion,0.1,1.4,3.2,4.99,7.12
+"plan, no mushrooms",Seattle,4,True,radish,0.1,1.7,3.98,6.65,10.63
+"plan, no mushrooms",Seattle,4,True,tomato,0.51,11.6,23.24,34.91,44.94
+"plan, no mushrooms",Seattle,4,True,pepper,0.1,1.9,2.77,4.16,5.34
+"plan, no mushrooms",Seattle,4,True,cucumber,1.2,28.6,64.42,96.42,137.83
+"plan, no mushrooms",Seattle,4,True,climbing_bean,0.1,1.5,1.04,1.66,2.29
+"plan, no mushrooms",Seattle,4,True,potato,0.1,1.8,1.66,2.49,3.32
+"plan, no mushrooms",Seattle,4,True,sweet_potato,0.1,2.3,2.01,3.32,4.43
+"plan, no mushrooms",Seattle,4,True,pea_shoot,0.4,4.8,51.07,65.66,80.26
+"plan, no mushrooms",Seattle,4,True,radish_microgreen,0.1,1.2,12.93,16.62,20.32
+"plan, no mushrooms",Seattle,5,True,lettuce,1.2,20.4,87.03,135.41,193.32
+"plan, no mushrooms",Seattle,5,True,kale,0.1,1.4,3.34,5.21,7.45
+"plan, no mushrooms",Seattle,5,True,chard,0.61,11.0,31.27,48.61,69.43
+"plan, no mushrooms",Seattle,5,True,basil,0.1,1.4,3.91,6.08,8.68
+"plan, no mushrooms",Seattle,5,True,green_onion,0.1,1.4,3.34,5.21,7.44
+"plan, no mushrooms",Seattle,5,True,beet,0.1,1.9,3.9,6.08,7.95
+"plan, no mushrooms",Seattle,5,True,tomato,0.58,17.5,32.36,48.61,62.57
+"plan, no mushrooms",Seattle,5,True,pepper,0.1,2.9,4.05,6.08,7.81
+"plan, no mushrooms",Seattle,5,True,cucumber,1.16,32.6,71.34,106.76,152.62
+"plan, no mushrooms",Seattle,5,True,climbing_bean,0.1,2.4,2.17,3.47,4.78
+"plan, no mushrooms",Seattle,5,True,potato,0.34,8.5,8.1,12.15,16.2
+"plan, no mushrooms",Seattle,5,True,sweet_potato,0.1,3.4,3.14,5.21,6.94
+"plan, no mushrooms",Seattle,5,True,pea_shoot,0.37,4.4,49.28,63.36,77.44
+"plan, no mushrooms",Seattle,5,True,radish_microgreen,0.1,1.2,13.5,17.36,21.22
+"plan, no mushrooms",Seattle,6,True,lettuce,1.2,20.4,87.31,135.84,193.94
+"plan, no mushrooms",Seattle,6,True,kale,0.1,1.4,3.35,5.22,7.47
+"plan, no mushrooms",Seattle,6,True,chard,0.66,11.9,33.61,52.25,74.62
+"plan, no mushrooms",Seattle,6,True,basil,0.1,1.4,3.92,6.1,8.71
+"plan, no mushrooms",Seattle,6,True,green_onion,0.1,1.4,3.35,5.22,7.46
+"plan, no mushrooms",Seattle,6,True,beet,0.1,1.9,3.91,6.1,7.97
+"plan, no mushrooms",Seattle,6,True,tomato,0.56,16.8,31.31,47.02,60.53
+"plan, no mushrooms",Seattle,6,True,pepper,0.1,2.9,4.06,6.1,7.83
+"plan, no mushrooms",Seattle,6,True,cucumber,1.16,32.6,71.57,107.11,153.11
+"plan, no mushrooms",Seattle,6,True,climbing_bean,0.1,2.4,2.17,3.48,4.79
+"plan, no mushrooms",Seattle,6,True,potato,0.5,12.5,11.61,17.42,23.22
+"plan, no mushrooms",Seattle,6,True,sweet_potato,0.1,3.4,3.15,5.22,6.97
+"plan, no mushrooms",Seattle,6,True,pea_shoot,0.34,4.1,45.38,58.34,71.31
+"plan, no mushrooms",Seattle,6,True,radish_microgreen,0.1,1.2,13.55,17.42,21.29
+"plan, no mushrooms",Seattle,7,True,lettuce,1.2,20.4,93.33,145.2,207.31
+"plan, no mushrooms",Seattle,7,True,kale,0.1,1.4,3.59,5.58,7.98
+"plan, no mushrooms",Seattle,7,True,chard,0.64,11.6,35.33,54.92,78.44
+"plan, no mushrooms",Seattle,7,True,basil,0.1,1.4,4.19,6.52,9.31
+"plan, no mushrooms",Seattle,7,True,green_onion,0.1,1.4,3.58,5.58,7.98
+"plan, no mushrooms",Seattle,7,True,beet,0.1,1.9,4.18,6.52,8.52
+"plan, no mushrooms",Seattle,7,True,tomato,0.39,11.8,23.55,35.37,45.53
+"plan, no mushrooms",Seattle,7,True,pepper,0.1,2.9,4.34,6.52,8.37
+"plan, no mushrooms",Seattle,7,True,cucumber,1.16,32.6,76.5,114.49,163.66
+"plan, no mushrooms",Seattle,7,True,climbing_bean,0.1,2.4,2.32,3.72,5.12
+"plan, no mushrooms",Seattle,7,True,potato,0.9,29.8,26.06,39.09,52.12
+"plan, no mushrooms",Seattle,7,True,sweet_potato,0.1,3.4,3.37,5.58,7.45
+"plan, no mushrooms",Seattle,7,True,pea_shoot,0.36,4.3,51.4,66.09,80.77
+"plan, no mushrooms",Seattle,7,True,radish_microgreen,0.1,1.2,14.48,18.62,22.75
+"plan, no mushrooms",Seattle,8,True,lettuce,1.2,20.4,85.8,133.49,190.58
+"plan, no mushrooms",Seattle,8,True,chard,0.62,8.7,27.53,42.78,61.11
+"plan, no mushrooms",Seattle,8,True,spinach,0.1,1.4,3.85,5.99,8.57
+"plan, no mushrooms",Seattle,8,True,basil,0.1,1.4,3.85,5.99,8.56
+"plan, no mushrooms",Seattle,8,True,green_onion,0.1,1.4,3.29,5.13,7.33
+"plan, no mushrooms",Seattle,8,True,radish,0.1,1.7,4.1,6.85,10.95
+"plan, no mushrooms",Seattle,8,True,tomato,0.51,11.6,23.93,35.94,46.26
+"plan, no mushrooms",Seattle,8,True,pepper,0.1,1.9,2.85,4.28,5.5
+"plan, no mushrooms",Seattle,8,True,cucumber,1.2,26.0,62.89,94.12,134.56
+"plan, no mushrooms",Seattle,8,True,climbing_bean,0.1,1.5,1.07,1.71,2.35
+"plan, no mushrooms",Seattle,8,True,potato,0.1,1.8,1.71,2.57,3.42
+"plan, no mushrooms",Seattle,8,True,sweet_potato,0.1,2.3,2.06,3.42,4.56
+"plan, no mushrooms",Seattle,8,True,pea_shoot,0.4,4.8,52.58,67.6,82.62
+"plan, no mushrooms",Seattle,8,True,radish_microgreen,0.1,1.2,13.31,17.11,20.92
+"plan, no mushrooms",Seattle,9,True,lettuce,1.2,16.8,78.86,122.68,175.16
+"plan, no mushrooms",Seattle,9,True,kale,0.1,1.2,2.79,4.35,6.22
+"plan, no mushrooms",Seattle,9,True,chard,0.61,8.5,27.43,42.63,60.9
+"plan, no mushrooms",Seattle,9,True,spinach,0.1,1.4,3.92,6.09,8.71
+"plan, no mushrooms",Seattle,9,True,basil,0.1,1.4,3.91,6.09,8.7
+"plan, no mushrooms",Seattle,9,True,green_onion,0.1,1.2,2.79,4.35,6.21
+"plan, no mushrooms",Seattle,9,True,radish,0.1,1.4,3.65,6.09,9.74
+"plan, no mushrooms",Seattle,9,True,tomato,0.53,9.6,21.43,32.19,41.44
+"plan, no mushrooms",Seattle,9,True,pepper,0.1,1.5,2.32,3.48,4.47
+"plan, no mushrooms",Seattle,9,True,cucumber,1.16,23.3,59.3,88.75,126.87
+"plan, no mushrooms",Seattle,9,True,climbing_bean,0.1,1.5,1.09,1.74,2.39
+"plan, no mushrooms",Seattle,9,True,sweet_potato,0.1,1.8,1.57,2.61,3.48
+"plan, no mushrooms",Seattle,9,True,pea_shoot,0.4,4.8,53.46,68.74,84.01
+"plan, no mushrooms",Seattle,9,True,radish_microgreen,0.1,1.2,13.53,17.4,21.27
+"plan, no mushrooms",Seattle,10,True,lettuce,1.09,15.2,64.93,101.01,144.22
+"plan, no mushrooms",Seattle,10,True,chard,0.1,1.2,3.55,5.52,7.89
+"plan, no mushrooms",Seattle,10,True,spinach,0.1,1.0,2.54,3.95,5.64
+"plan, no mushrooms",Seattle,10,True,basil,0.1,1.2,3.04,4.73,6.77
+"plan, no mushrooms",Seattle,10,True,parsley,0.1,1.0,1.52,2.37,3.38
+"plan, no mushrooms",Seattle,10,True,green_onion,0.1,1.2,2.53,3.95,5.64
+"plan, no mushrooms",Seattle,10,True,radish,0.1,1.2,2.84,4.73,7.57
+"plan, no mushrooms",Seattle,10,True,tomato,0.1,1.5,3.15,4.73,6.09
+"plan, no mushrooms",Seattle,10,True,pepper,0.1,1.5,2.1,3.16,4.06
+"plan, no mushrooms",Seattle,10,True,cucumber,0.1,1.5,3.69,5.52,7.9
+"plan, no mushrooms",Seattle,10,True,climbing_bean,0.1,1.5,0.99,1.58,2.17
+"plan, no mushrooms",Seattle,10,True,strawberry,0.1,1.2,0.84,1.58,2.31
+"plan, no mushrooms",Seattle,10,True,pea_shoot,0.4,4.8,48.49,62.34,76.2
+"plan, no mushrooms",Seattle,10,True,radish_microgreen,0.1,1.2,12.28,15.78,19.29
+"plan, no mushrooms",Seattle,11,False,lettuce,1.0,14.0,68.35,106.33,151.81
+"plan, no mushrooms",Seattle,11,False,pea_shoot,0.25,2.5,31.76,40.83,49.91
+"plan, no mushrooms",Seattle,11,False,radish_microgreen,0.25,2.5,31.76,40.83,49.91
+"plan, no mushrooms",Seattle,12,False,lettuce,1.0,14.0,68.35,106.33,151.81
+"plan, no mushrooms",Seattle,12,False,pea_shoot,0.25,2.5,31.76,40.83,49.91
+"plan, no mushrooms",Seattle,12,False,radish_microgreen,0.25,2.5,31.76,40.83,49.91
+"plan, no mushrooms",Phoenix,1,True,lettuce,1.2,20.4,87.63,136.33,194.64
+"plan, no mushrooms",Phoenix,1,True,kale,0.1,1.4,3.37,5.24,7.5
+"plan, no mushrooms",Phoenix,1,True,chard,0.64,11.5,33.17,51.56,73.64
+"plan, no mushrooms",Phoenix,1,True,basil,0.1,1.4,3.93,6.12,8.74
+"plan, no mushrooms",Phoenix,1,True,green_onion,0.1,1.4,3.36,5.24,7.49
+"plan, no mushrooms",Phoenix,1,True,beet,0.1,1.9,3.92,6.12,8.0
+"plan, no mushrooms",Phoenix,1,True,tomato,0.57,17.0,31.42,47.19,60.74
+"plan, no mushrooms",Phoenix,1,True,pepper,0.1,2.9,4.08,6.12,7.86
+"plan, no mushrooms",Phoenix,1,True,cucumber,1.16,32.6,71.82,107.49,153.66
+"plan, no mushrooms",Phoenix,1,True,climbing_bean,0.1,2.4,2.18,3.5,4.81
+"plan, no mushrooms",Phoenix,1,True,potato,0.47,11.7,11.07,16.6,22.14
+"plan, no mushrooms",Phoenix,1,True,sweet_potato,0.1,3.4,3.16,5.24,6.99
+"plan, no mushrooms",Phoenix,1,True,pea_shoot,0.35,4.2,46.9,60.3,73.7
+"plan, no mushrooms",Phoenix,1,True,radish_microgreen,0.1,1.2,13.59,17.48,21.36
+"plan, no mushrooms",Phoenix,2,True,lettuce,1.2,20.4,93.78,145.91,208.31
+"plan, no mushrooms",Phoenix,2,True,kale,0.1,2.0,4.2,6.55,9.36
+"plan, no mushrooms",Phoenix,2,True,chard,0.9,16.2,49.34,76.69,109.54
+"plan, no mushrooms",Phoenix,2,True,basil,0.1,1.8,4.81,7.48,10.69
+"plan, no mushrooms",Phoenix,2,True,green_onion,0.1,1.8,4.2,6.55,9.35
+"plan, no mushrooms",Phoenix,2,True,beet,0.1,2.0,4.2,6.55,8.56
+"plan, no mushrooms",Phoenix,2,True,tomato,0.23,6.8,13.7,20.58,26.49
+"plan, no mushrooms",Phoenix,2,True,pepper,0.1,3.0,4.36,6.55,8.41
+"plan, no mushrooms",Phoenix,2,True,cucumber,1.2,33.6,79.37,118.78,169.81
+"plan, no mushrooms",Phoenix,2,True,climbing_bean,0.1,2.5,2.34,3.74,5.15
+"plan, no mushrooms",Phoenix,2,True,potato,0.84,29.5,24.94,37.41,49.88
+"plan, no mushrooms",Phoenix,2,True,sweet_potato,0.16,5.5,5.08,8.42,11.22
+"plan, no mushrooms",Phoenix,2,True,pea_shoot,0.36,4.3,51.65,66.41,81.16
+"plan, no mushrooms",Phoenix,2,True,radish_microgreen,0.1,1.2,14.55,18.71,22.86
+"plan, no mushrooms",Phoenix,3,True,lettuce,1.2,20.4,95.45,148.49,212.01
+"plan, no mushrooms",Phoenix,3,True,kale,0.1,2.0,4.28,6.66,9.53
+"plan, no mushrooms",Phoenix,3,True,chard,0.9,16.2,50.22,78.05,111.49
+"plan, no mushrooms",Phoenix,3,True,basil,0.1,1.8,4.89,7.61,10.88
+"plan, no mushrooms",Phoenix,3,True,green_onion,0.1,1.8,4.28,6.66,9.52
+"plan, no mushrooms",Phoenix,3,True,beet,0.1,2.0,4.27,6.66,8.71
+"plan, no mushrooms",Phoenix,3,True,tomato,0.19,5.8,12.04,18.09,23.28
+"plan, no mushrooms",Phoenix,3,True,pepper,0.1,3.0,4.44,6.66,8.56
+"plan, no mushrooms",Phoenix,3,True,cucumber,1.2,33.6,80.78,120.89,172.81
+"plan, no mushrooms",Phoenix,3,True,climbing_bean,0.1,2.5,2.38,3.81,5.24
+"plan, no mushrooms",Phoenix,3,True,potato,0.81,28.2,24.11,36.17,48.23
+"plan, no mushrooms",Phoenix,3,True,sweet_potato,0.19,6.8,6.32,10.47,13.96
+"plan, no mushrooms",Phoenix,3,True,pea_shoot,0.37,4.4,54.05,69.49,84.93
+"plan, no mushrooms",Phoenix,3,True,radish_microgreen,0.1,1.2,14.81,19.04,23.27
+"plan, no mushrooms",Phoenix,4,True,lettuce,1.2,20.4,100.02,155.61,222.17
+"plan, no mushrooms",Phoenix,4,True,kale,0.1,2.0,4.48,6.98,9.98
+"plan, no mushrooms",Phoenix,4,True,chard,0.9,16.2,52.62,81.8,116.83
+"plan, no mushrooms",Phoenix,4,True,basil,0.1,1.8,5.13,7.98,11.4
+"plan, no mushrooms",Phoenix,4,True,green_onion,0.1,1.8,4.48,6.98,9.98
+"plan, no mushrooms",Phoenix,4,True,beet,0.1,2.0,4.48,6.98,9.13
+"plan, no mushrooms",Phoenix,4,True,tomato,0.19,5.8,12.62,18.95,24.4
+"plan, no mushrooms",Phoenix,4,True,pepper,0.1,3.0,4.66,6.98,8.97
+"plan, no mushrooms",Phoenix,4,True,cucumber,1.2,33.6,84.65,126.69,181.1
+"plan, no mushrooms",Phoenix,4,True,climbing_bean,0.1,2.5,2.49,3.99,5.49
+"plan, no mushrooms",Phoenix,4,True,potato,0.81,28.2,25.27,37.91,50.54
+"plan, no mushrooms",Phoenix,4,True,sweet_potato,0.19,6.8,6.62,10.97,14.63
+"plan, no mushrooms",Phoenix,4,True,pea_shoot,0.37,4.4,56.64,72.82,89.0
+"plan, no mushrooms",Phoenix,4,True,radish_microgreen,0.1,1.2,15.52,19.95,24.38
+"plan, no mushrooms",Phoenix,5,True,lettuce,1.2,20.4,99.7,155.11,221.45
+"plan, no mushrooms",Phoenix,5,True,kale,0.1,2.0,4.47,6.96,9.95
+"plan, no mushrooms",Phoenix,5,True,chard,0.9,16.2,52.45,81.53,116.45
+"plan, no mushrooms",Phoenix,5,True,basil,0.1,1.8,5.11,7.95,11.37
+"plan, no mushrooms",Phoenix,5,True,green_onion,0.1,1.8,4.47,6.96,9.94
+"plan, no mushrooms",Phoenix,5,True,beet,0.1,2.0,4.46,6.96,9.1
+"plan, no mushrooms",Phoenix,5,True,tomato,0.19,5.8,12.58,18.89,24.32
+"plan, no mushrooms",Phoenix,5,True,pepper,0.1,3.0,4.64,6.96,8.94
+"plan, no mushrooms",Phoenix,5,True,cucumber,1.2,33.6,84.37,126.27,180.51
+"plan, no mushrooms",Phoenix,5,True,climbing_bean,0.1,2.5,2.48,3.98,5.47
+"plan, no mushrooms",Phoenix,5,True,potato,0.81,28.2,25.19,37.78,50.38
+"plan, no mushrooms",Phoenix,5,True,sweet_potato,0.19,6.8,6.6,10.94,14.58
+"plan, no mushrooms",Phoenix,5,True,pea_shoot,0.37,4.4,56.45,72.58,88.71
+"plan, no mushrooms",Phoenix,5,True,radish_microgreen,0.1,1.2,15.47,19.89,24.3
+"plan, no mushrooms",Phoenix,6,True,lettuce,1.2,20.4,94.06,146.34,208.94
+"plan, no mushrooms",Phoenix,6,True,kale,0.1,2.0,4.22,6.57,9.39
+"plan, no mushrooms",Phoenix,6,True,chard,0.9,16.2,49.49,76.92,109.87
+"plan, no mushrooms",Phoenix,6,True,basil,0.1,1.8,4.82,7.5,10.73
+"plan, no mushrooms",Phoenix,6,True,green_onion,0.1,1.8,4.21,6.57,9.38
+"plan, no mushrooms",Phoenix,6,True,beet,0.1,2.0,4.21,6.57,8.59
+"plan, no mushrooms",Phoenix,6,True,tomato,0.24,7.2,14.37,21.58,27.77
+"plan, no mushrooms",Phoenix,6,True,pepper,0.1,3.0,4.38,6.57,8.44
+"plan, no mushrooms",Phoenix,6,True,cucumber,1.2,33.6,79.61,119.14,170.31
+"plan, no mushrooms",Phoenix,6,True,climbing_bean,0.1,2.5,2.34,3.75,5.16
+"plan, no mushrooms",Phoenix,6,True,potato,0.86,30.0,25.64,38.46,51.28
+"plan, no mushrooms",Phoenix,6,True,sweet_potato,0.14,5.0,4.53,7.5,10.01
+"plan, no mushrooms",Phoenix,6,True,pea_shoot,0.35,4.2,51.07,65.67,80.26
+"plan, no mushrooms",Phoenix,6,True,radish_microgreen,0.1,1.2,14.59,18.76,22.93
+"plan, no mushrooms",Phoenix,7,True,lettuce,1.2,20.4,96.56,150.22,214.47
+"plan, no mushrooms",Phoenix,7,True,chard,0.64,9.0,31.6,49.11,70.14
+"plan, no mushrooms",Phoenix,7,True,spinach,0.1,1.4,4.34,6.74,9.64
+"plan, no mushrooms",Phoenix,7,True,basil,0.1,1.4,4.33,6.74,9.63
+"plan, no mushrooms",Phoenix,7,True,green_onion,0.1,1.4,3.71,5.78,8.25
+"plan, no mushrooms",Phoenix,7,True,radish,0.1,1.7,4.62,7.7,12.32
+"plan, no mushrooms",Phoenix,7,True,tomato,0.5,11.6,26.29,39.48,50.82
+"plan, no mushrooms",Phoenix,7,True,pepper,0.1,1.9,3.21,4.81,6.19
+"plan, no mushrooms",Phoenix,7,True,cucumber,1.2,31.1,77.85,116.52,166.56
+"plan, no mushrooms",Phoenix,7,True,climbing_bean,0.1,1.5,1.2,1.93,2.65
+"plan, no mushrooms",Phoenix,7,True,potato,0.1,1.8,1.93,2.89,3.85
+"plan, no mushrooms",Phoenix,7,True,sweet_potato,0.1,1.8,1.74,2.89,3.85
+"plan, no mushrooms",Phoenix,7,True,pea_shoot,0.4,4.8,59.17,76.07,92.98
+"plan, no mushrooms",Phoenix,7,True,radish_microgreen,0.1,1.2,14.98,19.26,23.54
+"plan, no mushrooms",Phoenix,8,True,lettuce,1.2,20.2,94.04,146.31,208.89
+"plan, no mushrooms",Phoenix,8,True,chard,0.54,7.6,26.11,40.59,57.97
+"plan, no mushrooms",Phoenix,8,True,spinach,0.1,1.4,4.25,6.61,9.45
+"plan, no mushrooms",Phoenix,8,True,basil,0.1,1.4,4.25,6.61,9.44
+"plan, no mushrooms",Phoenix,8,True,green_onion,0.1,1.2,3.03,4.72,6.74
+"plan, no mushrooms",Phoenix,8,True,radish,0.1,1.4,3.96,6.61,10.57
+"plan, no mushrooms",Phoenix,8,True,tomato,0.58,11.6,28.28,42.48,54.68
+"plan, no mushrooms",Phoenix,8,True,pepper,0.1,1.5,2.52,3.78,4.85
+"plan, no mushrooms",Phoenix,8,True,cucumber,1.16,23.3,64.33,96.28,137.64
+"plan, no mushrooms",Phoenix,8,True,climbing_bean,0.1,1.5,1.18,1.89,2.6
+"plan, no mushrooms",Phoenix,8,True,potato,0.1,1.8,1.89,2.83,3.78
+"plan, no mushrooms",Phoenix,8,True,sweet_potato,0.1,1.8,1.71,2.83,3.78
+"plan, no mushrooms",Phoenix,8,True,pea_shoot,0.4,4.8,58.0,74.57,91.14
+"plan, no mushrooms",Phoenix,8,True,radish_microgreen,0.1,1.2,14.68,18.88,23.07
+"plan, no mushrooms",Phoenix,9,True,lettuce,1.2,20.4,92.26,143.53,204.93
+"plan, no mushrooms",Phoenix,9,True,kale,0.1,1.4,3.54,5.52,7.89
+"plan, no mushrooms",Phoenix,9,True,chard,0.57,10.3,30.78,47.84,68.34
+"plan, no mushrooms",Phoenix,9,True,basil,0.1,1.4,4.14,6.44,9.2
+"plan, no mushrooms",Phoenix,9,True,green_onion,0.1,1.4,3.54,5.52,7.89
+"plan, no mushrooms",Phoenix,9,True,radish,0.1,1.7,4.41,7.36,11.77
+"plan, no mushrooms",Phoenix,9,True,tomato,0.58,17.5,34.31,51.52,66.32
+"plan, no mushrooms",Phoenix,9,True,pepper,0.1,2.9,4.29,6.44,8.28
+"plan, no mushrooms",Phoenix,9,True,cucumber,1.16,32.6,75.62,113.17,161.78
+"plan, no mushrooms",Phoenix,9,True,climbing_bean,0.1,2.1,1.72,2.76,3.8
+"plan, no mushrooms",Phoenix,9,True,potato,0.14,3.6,3.68,5.52,7.36
+"plan, no mushrooms",Phoenix,9,True,sweet_potato,0.1,3.4,3.33,5.52,7.36
+"plan, no mushrooms",Phoenix,9,True,pea_shoot,0.39,4.7,55.82,71.77,87.71
+"plan, no mushrooms",Phoenix,9,True,radish_microgreen,0.1,1.2,14.31,18.4,22.49
+"plan, no mushrooms",Phoenix,10,True,lettuce,1.2,20.4,97.07,151.02,215.61
+"plan, no mushrooms",Phoenix,10,True,kale,0.1,2.0,4.35,6.78,9.69
+"plan, no mushrooms",Phoenix,10,True,chard,0.9,16.2,51.07,79.38,113.38
+"plan, no mushrooms",Phoenix,10,True,basil,0.1,1.8,4.98,7.74,11.07
+"plan, no mushrooms",Phoenix,10,True,green_onion,0.1,1.8,4.35,6.78,9.68
+"plan, no mushrooms",Phoenix,10,True,beet,0.1,2.0,4.35,6.78,8.86
+"plan, no mushrooms",Phoenix,10,True,tomato,0.19,5.8,12.25,18.39,23.68
+"plan, no mushrooms",Phoenix,10,True,pepper,0.1,3.0,4.52,6.78,8.71
+"plan, no mushrooms",Phoenix,10,True,cucumber,1.2,33.6,82.15,122.94,175.75
+"plan, no mushrooms",Phoenix,10,True,climbing_bean,0.1,2.5,2.42,3.87,5.33
+"plan, no mushrooms",Phoenix,10,True,potato,0.81,28.2,24.52,36.79,49.05
+"plan, no mushrooms",Phoenix,10,True,sweet_potato,0.19,6.8,6.42,10.65,14.2
+"plan, no mushrooms",Phoenix,10,True,pea_shoot,0.37,4.4,54.96,70.67,86.37
+"plan, no mushrooms",Phoenix,10,True,radish_microgreen,0.1,1.2,15.06,19.36,23.66
+"plan, no mushrooms",Phoenix,11,True,lettuce,1.2,20.4,91.52,142.39,203.29
+"plan, no mushrooms",Phoenix,11,True,kale,0.1,1.4,3.52,5.48,7.83
+"plan, no mushrooms",Phoenix,11,True,chard,0.68,12.3,36.41,56.59,80.83
+"plan, no mushrooms",Phoenix,11,True,basil,0.1,1.4,4.11,6.39,9.13
+"plan, no mushrooms",Phoenix,11,True,green_onion,0.1,1.4,3.51,5.48,7.82
+"plan, no mushrooms",Phoenix,11,True,beet,0.1,1.9,4.1,6.39,8.36
+"plan, no mushrooms",Phoenix,11,True,tomato,0.38,11.3,21.88,32.86,42.3
+"plan, no mushrooms",Phoenix,11,True,pepper,0.1,2.9,4.26,6.39,8.21
+"plan, no mushrooms",Phoenix,11,True,cucumber,1.16,32.6,75.02,112.27,160.49
+"plan, no mushrooms",Phoenix,11,True,climbing_bean,0.1,2.4,2.28,3.65,5.02
+"plan, no mushrooms",Phoenix,11,True,potato,0.9,30.5,25.56,38.34,51.11
+"plan, no mushrooms",Phoenix,11,True,sweet_potato,0.1,3.3,2.75,4.56,6.08
+"plan, no mushrooms",Phoenix,11,True,pea_shoot,0.36,4.3,50.4,64.8,79.21
+"plan, no mushrooms",Phoenix,11,True,radish_microgreen,0.1,1.2,14.2,18.25,22.31
+"plan, no mushrooms",Phoenix,12,True,lettuce,1.2,20.4,91.64,142.57,203.54
+"plan, no mushrooms",Phoenix,12,True,kale,0.1,1.4,3.52,5.48,7.84
+"plan, no mushrooms",Phoenix,12,True,chard,0.64,11.4,34.1,53.01,75.71
+"plan, no mushrooms",Phoenix,12,True,basil,0.1,1.4,4.11,6.4,9.14
+"plan, no mushrooms",Phoenix,12,True,green_onion,0.1,1.4,3.52,5.48,7.83
+"plan, no mushrooms",Phoenix,12,True,beet,0.1,1.9,4.1,6.4,8.37
+"plan, no mushrooms",Phoenix,12,True,tomato,0.57,17.2,33.47,50.26,64.7
+"plan, no mushrooms",Phoenix,12,True,pepper,0.1,2.9,4.26,6.4,8.22
+"plan, no mushrooms",Phoenix,12,True,cucumber,1.16,32.6,75.11,112.41,160.69
+"plan, no mushrooms",Phoenix,12,True,climbing_bean,0.1,2.4,2.28,3.66,5.03
+"plan, no mushrooms",Phoenix,12,True,potato,0.45,11.3,10.97,16.45,21.93
+"plan, no mushrooms",Phoenix,12,True,sweet_potato,0.1,3.4,3.31,5.48,7.31
+"plan, no mushrooms",Phoenix,12,True,pea_shoot,0.35,4.2,49.05,63.06,77.07
+"plan, no mushrooms",Phoenix,12,True,radish_microgreen,0.1,1.2,14.22,18.28,22.34
+"plan, no mushrooms",Atlanta,1,True,lettuce,1.2,16.8,76.73,119.38,170.44
+"plan, no mushrooms",Atlanta,1,True,kale,0.1,1.2,2.72,4.23,6.05
+"plan, no mushrooms",Atlanta,1,True,chard,0.28,3.9,11.98,18.63,26.6
+"plan, no mushrooms",Atlanta,1,True,spinach,0.1,1.0,2.72,4.23,6.05
+"plan, no mushrooms",Atlanta,1,True,basil,0.1,1.2,3.26,5.08,7.26
+"plan, no mushrooms",Atlanta,1,True,green_onion,0.1,1.2,2.72,4.23,6.05
+"plan, no mushrooms",Atlanta,1,True,radish,0.1,1.2,3.04,5.08,8.12
+"plan, no mushrooms",Atlanta,1,True,tomato,0.5,7.5,16.35,24.55,31.6
+"plan, no mushrooms",Atlanta,1,True,pepper,0.1,1.5,2.26,3.39,4.35
+"plan, no mushrooms",Atlanta,1,True,cucumber,1.2,18.0,44.69,66.89,95.62
+"plan, no mushrooms",Atlanta,1,True,climbing_bean,0.1,1.5,1.06,1.69,2.33
+"plan, no mushrooms",Atlanta,1,True,strawberry,0.1,1.2,0.9,1.69,2.48
+"plan, no mushrooms",Atlanta,1,True,pea_shoot,0.4,4.8,52.02,66.89,81.75
+"plan, no mushrooms",Atlanta,1,True,radish_microgreen,0.1,1.2,13.17,16.93,20.7
+"plan, no mushrooms",Atlanta,2,True,lettuce,1.2,16.8,71.63,111.43,159.1
+"plan, no mushrooms",Atlanta,2,True,kale,0.1,1.2,2.54,3.95,5.65
+"plan, no mushrooms",Atlanta,2,True,chard,0.39,5.5,15.76,24.5,34.99
+"plan, no mushrooms",Atlanta,2,True,spinach,0.1,1.0,2.54,3.95,5.65
+"plan, no mushrooms",Atlanta,2,True,basil,0.1,1.2,3.05,4.74,6.78
+"plan, no mushrooms",Atlanta,2,True,green_onion,0.1,1.2,2.54,3.95,5.65
+"plan, no mushrooms",Atlanta,2,True,radish,0.1,1.4,3.32,5.53,8.85
+"plan, no mushrooms",Atlanta,2,True,tomato,0.5,7.5,15.26,22.92,29.5
+"plan, no mushrooms",Atlanta,2,True,pepper,0.1,1.5,2.11,3.16,4.06
+"plan, no mushrooms",Atlanta,2,True,cucumber,1.2,21.3,49.64,74.29,106.2
+"plan, no mushrooms",Atlanta,2,True,climbing_bean,0.1,1.5,0.99,1.58,2.17
+"plan, no mushrooms",Atlanta,2,True,strawberry,0.1,1.2,0.84,1.58,2.31
+"plan, no mushrooms",Atlanta,2,True,pea_shoot,0.4,4.8,48.56,62.43,76.31
+"plan, no mushrooms",Atlanta,2,True,radish_microgreen,0.1,1.2,12.29,15.81,19.32
+"plan, no mushrooms",Atlanta,3,True,lettuce,1.2,20.4,83.17,129.39,184.73
+"plan, no mushrooms",Atlanta,3,True,chard,0.62,8.7,26.68,41.47,59.23
+"plan, no mushrooms",Atlanta,3,True,spinach,0.1,1.4,3.74,5.81,8.3
+"plan, no mushrooms",Atlanta,3,True,basil,0.1,1.4,3.73,5.81,8.3
+"plan, no mushrooms",Atlanta,3,True,green_onion,0.1,1.4,3.19,4.98,7.11
+"plan, no mushrooms",Atlanta,3,True,radish,0.1,1.7,3.98,6.64,10.61
+"plan, no mushrooms",Atlanta,3,True,tomato,0.51,11.6,23.19,34.83,44.84
+"plan, no mushrooms",Atlanta,3,True,pepper,0.1,1.9,2.76,4.15,5.33
+"plan, no mushrooms",Atlanta,3,True,cucumber,1.2,29.4,64.84,97.04,138.72
+"plan, no mushrooms",Atlanta,3,True,climbing_bean,0.1,1.5,1.04,1.66,2.28
+"plan, no mushrooms",Atlanta,3,True,potato,0.1,1.8,1.66,2.49,3.32
+"plan, no mushrooms",Atlanta,3,True,sweet_potato,0.1,2.3,2.0,3.32,4.42
+"plan, no mushrooms",Atlanta,3,True,pea_shoot,0.4,4.8,50.96,65.52,80.08
+"plan, no mushrooms",Atlanta,3,True,radish_microgreen,0.1,1.2,12.9,16.59,20.27
+"plan, no mushrooms",Atlanta,4,True,lettuce,1.2,20.4,82.69,128.65,183.67
+"plan, no mushrooms",Atlanta,4,True,chard,0.63,8.9,27.06,42.06,60.07
+"plan, no mushrooms",Atlanta,4,True,spinach,0.1,1.4,3.71,5.77,8.26
+"plan, no mushrooms",Atlanta,4,True,basil,0.1,1.4,3.71,5.77,8.25
+"plan, no mushrooms",Atlanta,4,True,green_onion,0.1,1.4,3.17,4.95,7.07
+"plan, no mushrooms",Atlanta,4,True,radish,0.1,1.7,3.95,6.6,10.55
+"plan, no mushrooms",Atlanta,4,True,tomato,0.5,11.6,22.51,33.81,43.52
+"plan, no mushrooms",Atlanta,4,True,pepper,0.1,1.9,2.75,4.12,5.3
+"plan, no mushrooms",Atlanta,4,True,cucumber,1.2,30.7,66.12,98.96,141.47
+"plan, no mushrooms",Atlanta,4,True,climbing_bean,0.1,1.5,1.03,1.65,2.27
+"plan, no mushrooms",Atlanta,4,True,potato,0.1,1.8,1.65,2.47,3.3
+"plan, no mushrooms",Atlanta,4,True,sweet_potato,0.1,2.3,1.99,3.3,4.4
+"plan, no mushrooms",Atlanta,4,True,pea_shoot,0.4,4.8,50.67,65.15,79.63
+"plan, no mushrooms",Atlanta,4,True,radish_microgreen,0.1,1.2,12.83,16.49,20.16
+"plan, no mushrooms",Atlanta,5,True,lettuce,1.2,16.8,77.81,121.05,172.83
+"plan, no mushrooms",Atlanta,5,True,kale,0.1,1.2,2.76,4.29,6.14
+"plan, no mushrooms",Atlanta,5,True,chard,0.41,5.7,17.67,27.47,39.24
+"plan, no mushrooms",Atlanta,5,True,spinach,0.1,1.0,2.76,4.29,6.14
+"plan, no mushrooms",Atlanta,5,True,basil,0.1,1.2,3.31,5.15,7.36
+"plan, no mushrooms",Atlanta,5,True,green_onion,0.1,1.2,2.75,4.29,6.13
+"plan, no mushrooms",Atlanta,5,True,radish,0.1,1.4,3.6,6.01,9.61
+"plan, no mushrooms",Atlanta,5,True,tomato,0.48,7.3,16.0,24.04,30.94
+"plan, no mushrooms",Atlanta,5,True,pepper,0.1,1.5,2.29,3.43,4.41
+"plan, no mushrooms",Atlanta,5,True,cucumber,1.2,22.1,55.64,83.28,119.05
+"plan, no mushrooms",Atlanta,5,True,climbing_bean,0.1,1.5,1.07,1.72,2.36
+"plan, no mushrooms",Atlanta,5,True,strawberry,0.1,1.2,0.91,1.72,2.51
+"plan, no mushrooms",Atlanta,5,True,pea_shoot,0.4,4.8,52.75,67.82,82.89
+"plan, no mushrooms",Atlanta,5,True,radish_microgreen,0.1,1.2,13.35,17.17,20.99
+"plan, no mushrooms",Atlanta,6,True,lettuce,1.2,16.8,81.73,127.15,181.53
+"plan, no mushrooms",Atlanta,6,True,kale,0.1,1.2,2.89,4.51,6.45
+"plan, no mushrooms",Atlanta,6,True,chard,0.51,7.1,23.79,36.97,52.81
+"plan, no mushrooms",Atlanta,6,True,spinach,0.1,1.0,2.9,4.51,6.45
+"plan, no mushrooms",Atlanta,6,True,basil,0.1,1.2,3.48,5.41,7.73
+"plan, no mushrooms",Atlanta,6,True,green_onion,0.1,1.2,2.89,4.51,6.44
+"plan, no mushrooms",Atlanta,6,True,radish,0.1,1.4,3.78,6.31,10.09
+"plan, no mushrooms",Atlanta,6,True,tomato,0.48,7.3,16.81,25.25,32.5
+"plan, no mushrooms",Atlanta,6,True,pepper,0.1,1.5,2.4,3.61,4.64
+"plan, no mushrooms",Atlanta,6,True,cucumber,1.2,23.3,61.46,91.98,131.49
+"plan, no mushrooms",Atlanta,6,True,climbing_bean,0.1,1.5,1.13,1.8,2.48
+"plan, no mushrooms",Atlanta,6,True,strawberry,0.1,1.2,0.96,1.8,2.64
+"plan, no mushrooms",Atlanta,6,True,pea_shoot,0.4,4.8,55.41,71.24,87.07
+"plan, no mushrooms",Atlanta,6,True,radish_microgreen,0.1,1.2,14.03,18.04,22.04
+"plan, no mushrooms",Atlanta,7,True,lettuce,1.2,16.8,83.79,130.36,186.11
+"plan, no mushrooms",Atlanta,7,True,kale,0.1,1.2,2.97,4.62,6.61
+"plan, no mushrooms",Atlanta,7,True,chard,0.32,4.5,15.46,24.04,34.33
+"plan, no mushrooms",Atlanta,7,True,spinach,0.1,1.0,2.97,4.62,6.61
+"plan, no mushrooms",Atlanta,7,True,basil,0.1,1.2,3.57,5.55,7.93
+"plan, no mushrooms",Atlanta,7,True,green_onion,0.1,1.2,2.97,4.62,6.6
+"plan, no mushrooms",Atlanta,7,True,radish,0.1,1.4,3.88,6.47,10.35
+"plan, no mushrooms",Atlanta,7,True,tomato,0.22,3.3,8.0,12.02,15.47
+"plan, no mushrooms",Atlanta,7,True,pepper,0.1,1.5,2.47,3.7,4.75
+"plan, no mushrooms",Atlanta,7,True,cucumber,1.2,18.0,48.8,73.04,104.41
+"plan, no mushrooms",Atlanta,7,True,climbing_bean,0.1,1.5,1.15,1.85,2.54
+"plan, no mushrooms",Atlanta,7,True,strawberry,0.1,1.2,0.98,1.85,2.71
+"plan, no mushrooms",Atlanta,7,True,pea_shoot,0.4,4.8,56.81,73.04,89.27
+"plan, no mushrooms",Atlanta,7,True,radish_microgreen,0.1,1.2,14.38,18.49,22.6
+"plan, no mushrooms",Atlanta,8,True,lettuce,1.2,16.8,78.43,122.02,174.21
+"plan, no mushrooms",Atlanta,8,True,kale,0.1,1.2,2.78,4.33,6.19
+"plan, no mushrooms",Atlanta,8,True,chard,0.39,5.4,17.26,26.83,38.32
+"plan, no mushrooms",Atlanta,8,True,spinach,0.1,1.0,2.78,4.33,6.19
+"plan, no mushrooms",Atlanta,8,True,basil,0.1,1.2,3.34,5.19,7.42
+"plan, no mushrooms",Atlanta,8,True,green_onion,0.1,1.2,2.78,4.33,6.18
+"plan, no mushrooms",Atlanta,8,True,radish,0.1,1.4,3.63,6.06,9.69
+"plan, no mushrooms",Atlanta,8,True,tomato,0.48,7.3,16.13,24.23,31.19
+"plan, no mushrooms",Atlanta,8,True,pepper,0.1,1.5,2.31,3.46,4.45
+"plan, no mushrooms",Atlanta,8,True,cucumber,1.2,18.0,45.68,68.37,97.73
+"plan, no mushrooms",Atlanta,8,True,climbing_bean,0.1,1.5,1.08,1.73,2.38
+"plan, no mushrooms",Atlanta,8,True,strawberry,0.1,1.2,0.92,1.73,2.53
+"plan, no mushrooms",Atlanta,8,True,pea_shoot,0.4,4.8,53.17,68.37,83.56
+"plan, no mushrooms",Atlanta,8,True,radish_microgreen,0.1,1.2,13.46,17.31,21.15
+"plan, no mushrooms",Atlanta,9,True,lettuce,1.2,16.8,79.6,123.84,176.8
+"plan, no mushrooms",Atlanta,9,True,kale,0.1,1.2,2.82,4.39,6.28
+"plan, no mushrooms",Atlanta,9,True,chard,0.4,5.6,18.08,28.1,40.14
+"plan, no mushrooms",Atlanta,9,True,spinach,0.1,1.0,2.83,4.39,6.28
+"plan, no mushrooms",Atlanta,9,True,basil,0.1,1.2,3.39,5.27,7.53
+"plan, no mushrooms",Atlanta,9,True,green_onion,0.1,1.2,2.82,4.39,6.27
+"plan, no mushrooms",Atlanta,9,True,radish,0.1,1.4,3.68,6.15,9.83
+"plan, no mushrooms",Atlanta,9,True,tomato,0.48,7.3,16.37,24.59,31.65
+"plan, no mushrooms",Atlanta,9,True,pepper,0.1,1.5,2.34,3.51,4.51
+"plan, no mushrooms",Atlanta,9,True,cucumber,1.2,19.5,50.47,75.53,107.98
+"plan, no mushrooms",Atlanta,9,True,climbing_bean,0.1,1.5,1.1,1.76,2.42
+"plan, no mushrooms",Atlanta,9,True,strawberry,0.1,1.2,0.93,1.76,2.57
+"plan, no mushrooms",Atlanta,9,True,pea_shoot,0.4,4.8,53.96,69.38,84.8
+"plan, no mushrooms",Atlanta,9,True,radish_microgreen,0.1,1.2,13.66,17.57,21.47
+"plan, no mushrooms",Atlanta,10,True,lettuce,1.2,20.4,86.71,134.89,192.59
+"plan, no mushrooms",Atlanta,10,True,chard,0.64,9.0,28.37,44.1,62.99
+"plan, no mushrooms",Atlanta,10,True,spinach,0.1,1.4,3.89,6.05,8.66
+"plan, no mushrooms",Atlanta,10,True,basil,0.1,1.4,3.89,6.05,8.65
+"plan, no mushrooms",Atlanta,10,True,green_onion,0.1,1.4,3.33,5.19,7.41
+"plan, no mushrooms",Atlanta,10,True,radish,0.1,1.7,4.15,6.92,11.06
+"plan, no mushrooms",Atlanta,10,True,tomato,0.5,13.6,25.91,38.91,50.09
+"plan, no mushrooms",Atlanta,10,True,pepper,0.1,1.9,2.88,4.32,5.56
+"plan, no mushrooms",Atlanta,10,True,cucumber,1.2,32.6,72.22,108.09,154.52
+"plan, no mushrooms",Atlanta,10,True,climbing_bean,0.1,1.5,1.08,1.73,2.38
+"plan, no mushrooms",Atlanta,10,True,potato,0.1,1.8,1.73,2.59,3.46
+"plan, no mushrooms",Atlanta,10,True,sweet_potato,0.1,2.3,2.09,3.46,4.61
+"plan, no mushrooms",Atlanta,10,True,pea_shoot,0.4,4.8,53.13,68.31,83.49
+"plan, no mushrooms",Atlanta,10,True,radish_microgreen,0.1,1.2,13.45,17.29,21.14
+"plan, no mushrooms",Atlanta,11,True,lettuce,1.2,16.8,75.85,118.01,168.49
+"plan, no mushrooms",Atlanta,11,True,kale,0.1,1.2,2.69,4.18,5.98
+"plan, no mushrooms",Atlanta,11,True,chard,0.58,8.1,24.77,38.5,54.99
+"plan, no mushrooms",Atlanta,11,True,spinach,0.1,1.4,3.77,5.86,8.38
+"plan, no mushrooms",Atlanta,11,True,basil,0.1,1.4,3.77,5.86,8.37
+"plan, no mushrooms",Atlanta,11,True,green_onion,0.1,1.2,2.69,4.18,5.98
+"plan, no mushrooms",Atlanta,11,True,radish,0.1,1.4,3.51,5.86,9.37
+"plan, no mushrooms",Atlanta,11,True,tomato,0.55,8.7,18.39,27.62,35.55
+"plan, no mushrooms",Atlanta,11,True,pepper,0.1,1.5,2.23,3.35,4.3
+"plan, no mushrooms",Atlanta,11,True,cucumber,1.16,23.3,57.04,85.37,122.04
+"plan, no mushrooms",Atlanta,11,True,climbing_bean,0.1,1.5,1.04,1.67,2.3
+"plan, no mushrooms",Atlanta,11,True,sweet_potato,0.1,1.8,1.51,2.51,3.35
+"plan, no mushrooms",Atlanta,11,True,pea_shoot,0.4,4.8,51.43,66.12,80.81
+"plan, no mushrooms",Atlanta,11,True,radish_microgreen,0.1,1.2,13.02,16.74,20.46
+"plan, no mushrooms",Atlanta,12,True,lettuce,1.2,16.8,71.15,110.7,158.04
+"plan, no mushrooms",Atlanta,12,True,chard,0.1,1.2,3.54,5.5,7.85
+"plan, no mushrooms",Atlanta,12,True,spinach,0.1,1.0,2.53,3.93,5.61
+"plan, no mushrooms",Atlanta,12,True,basil,0.1,1.2,3.03,4.71,6.73
+"plan, no mushrooms",Atlanta,12,True,parsley,0.1,1.0,1.52,2.36,3.36
+"plan, no mushrooms",Atlanta,12,True,green_onion,0.1,1.2,2.52,3.93,5.61
+"plan, no mushrooms",Atlanta,12,True,radish,0.1,1.2,2.82,4.71,7.53
+"plan, no mushrooms",Atlanta,12,True,tomato,0.28,4.2,8.36,12.56,16.17
+"plan, no mushrooms",Atlanta,12,True,pepper,0.1,1.5,2.09,3.14,4.04
+"plan, no mushrooms",Atlanta,12,True,cucumber,1.2,18.0,41.44,62.02,88.66
+"plan, no mushrooms",Atlanta,12,True,climbing_bean,0.1,1.5,0.98,1.57,2.16
+"plan, no mushrooms",Atlanta,12,True,strawberry,0.1,1.2,0.83,1.57,2.3
+"plan, no mushrooms",Atlanta,12,True,pea_shoot,0.4,4.8,48.24,62.02,75.8
+"plan, no mushrooms",Atlanta,12,True,radish_microgreen,0.1,1.2,12.21,15.7,19.19

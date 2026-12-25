@@ -61,7 +61,7 @@ def one(a):
     for m in R:
         r = R[m]; k = lambda c_: float(g[c_].sum()[m] / days[m]); share = k("lost") * H.MOLKWH / k("mol"); caps = 110 * (1 + mush); base = r["grams"] if r else W.FLOOR + 110 * mush
         rows.append(dict(case=name, kg=kilos(c), garden=keep, site=s, month=m, season=C.SEAS.get(m, "spring_fall"), runs=r is not None, grams_month_average=base, mushrooms_g=caps, grams=caps + (base - caps) * (1 - share), lamp_kwh=k("lamp") / 1000, lamp_lost_kwh=k("lost"), outside_kwh=k("out"), dark_days_a_year=dark.mean() * 365, longest_dark_run=int(run_), sun_wasted_kwh=k("spill"),
-            climate_gap_kwh=(k("dry_w") + k("cool_w") + k("heat_w") + k("fan_w")) / 1000 - r["climate_kwh"] if r else np.nan, **{x: mm[x][m] for x in ("plant_vapor_l", "caught_l", "plant_fill_l", "fresh_l", "days_on_200l", "room_rh_ok_pct", "over26_pct")}, total_kwh=mm["total_kwh"][m] + (hot - W.HOT_H + .2 * mush) * (1 + LF), care_min=r["care_min"] if r else np.nan, full=r["full"] if r else "winter mode", mix=json.dumps({q: (x["m2"], x["g"]) for q, x in r["mix"].items()}) if r else ""))
+            climate_gap_kwh=(k("dry_w") + k("cool_w") + k("heat_w") + k("fan_w")) / 1000 - r["climate_kwh"] if r else np.nan, **{x: mm[x][m] for x in ("plant_vapor_l", "caught_l", "plant_fill_l", "fresh_l", "days_on_200l", "room_rh_ok_pct", "over26_pct")}, total_kwh=mm["total_kwh"][m] + (hot - W.HOT_H + .2 * mush) * (1 + LF), care_min=r["care_min"] if r else np.nan, full=r["full"] if r else "winter mode", mix=json.dumps({q: (x["m2"], x["g"], x["mol"]) for q, x in r["mix"].items()}) if r else ""))
     return rows
 
 
