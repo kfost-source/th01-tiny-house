@@ -36,7 +36,7 @@ A night without anchors would take 108 minutes alone and 89 for two. **That is n
 
 SAF-17 asks for anchors every night, because a wrong forecast finds people asleep. It asks for them before anyone goes in on wet, icy or sloping ground, or with a forecast gust of 15 m/s or more. The number that counts is ten. The shell study is having six reviewed; six are shown only for the case that the review confirms them.
 
-An anchor takes about 20 minutes alone and 10 for two (ASSUMED in the shell study). Added here, ASSUMED: about 8 minutes alone for each pull test (14 kN for a minute, two opposite anchors against each other) and 6 minutes to fetch and stow the tools. Ten anchors are then 286 minutes of work for one person; older pages said 200, without a proper test.
+An anchor takes about 20 minutes alone and 10 for two (ASSUMED in the shell study). Added here, ASSUMED: about 8 minutes alone for each pull test (14 kN for a minute, along the strap line) and 6 minutes to fetch and stow the tools. Ten anchors are then 286 minutes of work for one person; older pages said 200, without a proper test.
 
 | Minutes, middle, today's steps | People may go in | Home mode | Ready for the night | With six anchors, **if the review confirms it** |
 | --- | --- | --- | --- | --- |
@@ -47,7 +47,9 @@ An anchor takes about 20 minutes alone and 10 for two (ASSUMED in the shell stud
 | **Windy, rain after dark, anchors first** (the brief's own scenario): one person | 505 | 556 | 603 | 330 / 380 / 427 |
 | two people | 283 | 317 | 344 | 195 / 229 / 256 |
 
-People arriving late will be tempted to skip them. **Until something faster is found: arrive by day, or sleep elsewhere that night.** Faster ways are compared in a study of their own.
+**Buried gas, power and water lines must be marked before any anchor goes in,** which in the US means a call 2 to 3 business days ahead. That is not in any time here.
+
+People arriving late will be tempted to skip them. **Until something faster is found: arrive by day, or sleep elsewhere that night.** Faster ways: [their own study](faster-anchors.md).
 
 ## What "Home mode" means
 
