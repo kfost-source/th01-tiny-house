@@ -32,3 +32,13 @@ def test_days_without_the_hob_are_in_the_table():
     page = (ROOT / "interfaces/disagreements-status.md").read_text(encoding="utf-8")
     for c in D.ZONES:
         row = next(r for r in page.splitlines() if r.startswith(f"| {c} |")); assert [float(x) for x in row.split("|")[2:-1]] == pytest.approx(D.days(c), abs=.51), c
+
+
+def test_wall_units_show_their_sums():
+    import math, open_unit as O
+    page = (ROOT / "reports/gate-3/wall-units.md").read_text(encoding="utf-8"); whole = O.burnable() + O.G["co2"]; cell = whole / 4 * .52      # L, carbon dioxide included
+    for x in (3, 3.7, 6, 10):
+        row = next(r for r in page.splitlines() if r.startswith(f"| {x} m |")); got = [100 * cell * n / 1000 / s / (math.pi * .08 * .06 * x * x) for n, s in ((2, 30), (2, 300), (4, 30))]
+        assert [float(n) for n in re.findall(r"([\d.]+)%", row)] == [round(p, 1) for p in got]
+        assert [float(n.replace(",", "")) for n in re.findall(r"([\d,]+) ppm", row)] == pytest.approx([p * 1e4 * O.G["co"] / whole for p in got], abs=5.1)
+    for n in (2, 4, 8): assert f"{cell * n:.0f} L | {max(O.distances(cell * n, 30)):.1f} m" in page
