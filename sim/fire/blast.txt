@@ -1,0 +1,10 @@
+Blast in the battery box. HAND SUM by rules made for larger, emptier rooms. CALCULATED from SOURCED and ASSUMED inputs. No test, no proof.
+place | free air L | burnable after L of gas | clear opening m2 | pressure in bar with the packs in the way, slow gas / fast gas
+A locker, whole outer wall, nothing before it (not possible with packs) | 90 | 5.3 | 0.52 | 0.05 / 0.45
+A, packs three high and two wide before the opening | 90 | 5.3 | 0.11 | 2.06 / 3.89
+A, half of the opening clear | 90 | 5.3 | 0.26 | 0.26 / 2.42
+B under the floor, duct 200 x 500 mm, duct's own loss left out | 30 | 1.8 | 0.10 | 2.04 / 3.87
+C under the garden, whole bottom, nothing before it (not possible with packs) | 24 | 1.4 | 0.70 | 0.03 / 0.25
+C, packs flat over the opening, two layers of three | 24 | 1.4 | 0.06 | 3.09 / 4.89
+clear opening for 0.1 bar in A, slow / fast gas: 0.42 / 1.26 m2, of 0.52 there
+always open vent, Pa in the box: 1 cells: 80 cm2 114, 200 cm2 18, 400 cm2 5; 2 cells: 80 cm2 454, 200 cm2 73, 400 cm2 18; 4 cells: 80 cm2 1817, 200 cm2 291, 400 cm2 73

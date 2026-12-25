@@ -1,0 +1,37 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Sliding trays above the roof: weight, load on the hitch, wind, hours. A = ASSUMED, S = read in a source named in reports/gate-2/panels-on-the-house.md. Panels, body and wind factors come from on_house.yaml.
+rail:
+  held: 0.6                    # A  m still inside when out
+  share: {4: 0.35, 3: 0.625}   # A  worst rail of 4 or 3; three rails at the ends and the middle: 5/8 on the middle one
+  strong_mpa: 143              # A  6005A-T5 aluminium, 215 at yield, divided by 1.5
+  tubes: [[40, 30, 2], [50, 40, 2.5], [60, 40, 3], [80, 40, 3], [100, 40, 3], [100, 50, 4], [120, 50, 4]]    # height, width, wall, mm
+  track_kg_m: 1.0              # A  fixed track
+kg: {purlin_m: 0.65, lock: 0.6, bracket: 0.5, brackets_per_rail: 3, drive: 5, chain: 3, small: 10, shutdown: 0.49}      # A but the last S; drive, chain and small parts for each tray; small: rollers, second stops, crank, sensor, back-up supply, guards, sealing
+unsure: [0.8, 1.6]             # A  low and high on all gear
+stuck_gust: 22                 # rails are sized to hold a tray that is stuck out in this gust
+gust: 1.5                      # A  strongest gust against the hour's wind reading; 1.7 is tried as well
+start_in: 10                   # measured gust at which the tray starts to come in
+limit: 15
+trays:       # over: overhang m; along: row length m; x: first and last place; panels
+  D6:  {panels: 6, over: 2.054, x: [-1.745, 4.813], rails: 4, side: 1}
+  D4:  {panels: 4, over: 2.054, x: [-2.587, 1.785], rails: 4, side: 1}     # reaches 0.11 m over the skylight (from 1.675) and 0.23 m over the fixed panel at 2.579
+  L3:  {panels: 3, over: 1.093, x: [-1.369, 4.813], rails: 4, side: 1}
+  L2:  {panels: 2, over: 1.093, x: [-2.587, 1.531], rails: 3, side: 1}
+  R2:  {panels: 2, over: 1.093, x: [0.695, 4.813], rails: 3, side: 1}
+  S2:  {panels: 2, over: 1.093, x: [-2.587, 1.531], rails: 3, side: -1}
+versions:    # fixed: panels fixed on the roof beside today's four, at these x; out, in: panels that work; dark: share of the skylight covered when in
+  R6:  {name: "six fixed on the roof, nothing moves", trays: [], fixed: [2.579, 4.256], out: 6, in: 6, dark: 0}
+  S6:  {name: "tray of six across, plus two fixed", trays: [D6], fixed: [2.579, 4.256], out: 12, in: 6, dark: 0.82}
+  S4:  {name: "tray of four across, plus two fixed", trays: [D4], fixed: [2.579, 4.256], out: 10, in: 5, dark: 0.05}
+  T5:  {name: "short trays, three and two lengthwise, plus two fixed", trays: [L3, S2], fixed: [2.579, 4.256], out: 11, in: 5, dark: 0}
+  T4:  {name: "short trays, two and two lengthwise, plus two fixed", trays: [L2, S2], fixed: [2.579, 4.256], out: 10, in: 6, dark: 0}
+  T2:  {name: "one short tray of two lengthwise, sun side, plus two fixed", trays: [S2], fixed: [2.579, 4.256], out: 8, in: 6, dark: 0}
+  T2r: {name: "one short tray of two lengthwise, door side, far back, plus two fixed", trays: [R2], fixed: [2.579, 4.256], out: 8, in: 5, dark: 0}
+  T4r: {name: "short trays, two lengthwise at the truck end on the sun side and two at the rear on the door side, plus two fixed", trays: [S2, R2], fixed: [2.579, 4.256], out: 10, in: 5, dark: 0}
+away:        # hours of the day away from home, ASSUMED patterns
+  home: {days: [], hours: [0, 0]}
+  errands: {days: [0, 2, 4], hours: [10, 14]}
+  work: {days: [0, 1, 2, 3, 4], hours: [8, 17]}
+weather:     # typical year (TMY3) of the airports, U.S. Department of Energy's EnergyPlus files; hourly wind readings, no gusts
+  base: "https://energyplus-weather.s3.amazonaws.com/north_and_central_america_wmo_region_4/USA"
+  files: {Denver: CO/USA_CO_Denver.Intl.AP.725650_TMY3, Minneapolis: MN/USA_MN_Minneapolis-St.Paul.Intl.AP.726580_TMY3, Seattle: WA/USA_WA_Seattle-Tacoma.Intl.AP.727930_TMY3, Phoenix: AZ/USA_AZ_Phoenix-Sky.Harbor.Intl.AP.722780_TMY3, Atlanta: GA/USA_GA_Atlanta-Hartsfield-Jackson.Intl.AP.722190_TMY3}

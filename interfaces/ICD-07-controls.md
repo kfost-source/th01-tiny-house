@@ -20,12 +20,12 @@
 | One draw at most 25 L or 5 min | | Controls (C) | Leak hidden behind a tap. "Allow long draws", 30 minutes, for the first filling | Agreed, M-11 |
 | Salt behind the filter | µS/cm | Water to controls | Nutrients in drinking water | Main valve shuts |
 | Lamp fault UV-101 | on/off | Water to controls | Untreated water | Main valve shuts |
-| Tank levels, 80% alarm, 95% stop | 0 to 100% | Water to controls | Grey: shower, basin. Waste: kitchen, toilet, **dosing drains** | Waste and grey count as full (C). Drinking and feed tank: counted as nothing yet, only a message |
+| Tank levels, 80% alarm, 90% stop of the waste tank (was 95%), **never of the acid rinse** | 0 to 100% | Water to controls | Grey: shower, basin. Waste: kitchen, toilet, **dosing drains** | Waste and grey count as full (C). Drinking and feed tank: counted as nothing yet, only a message |
 | Fill meter on the shore water | L | Water to controls | Filling stops at the tank's size (C) | Filling by eye |
 | Hot tank thermometer | °C | Water to controls | 60 °C kept, Legionella (C, M-20) | Counts as too cold: message |
 | Pipe temperature | °C | Water to controls | Frost: warn and drain (C) | Counts as frost; the frost valves need no signal |
 | Feeding permit `feed_permit` | dry contact, closed = may feed (C) | Controls to the level unit, which shows the machine full loops without it | 8 to 20 h, 33 L free in the waste tank (C) | **No feeding,** with an alarm. See "The level unit" |
-| Emergency stop of the feed `doser` | on/off (C) | Controls, and a waste level switch by wire, to feed pump P-501 | Waste tank at 95% | Pump off. The machine then waits for a person |
+| Emergency stop of the feed `doser` | on/off (C) | Controls, and a waste level switch by wire, to feed pump P-501 | Waste tank at 90% (was 95%) | Pump off, **eye rinse stays on**. The machine then waits for a person |
 | Dosing state and alarms | text | Dosing machine to controls | Show and pass on | Only `GET /state` on its own computer. Alarm if silent |
 | Loop level, litres arrived, pH, salt, temperature | %, L, 0 to 14, mS/cm, °C | Garden to the level unit and controls | When to feed; the machine checks that what it sent arrived | Unit shows full: no feeding, alarm. Sensors not chosen, **M-04, M-18** |
 | Nutrient loop flow | on/off | Garden to controls | Loud alarm at once (C) | Counts as stopped |
@@ -37,12 +37,39 @@
 | Outside screens, position; wind | up/down, m/s | Climate to controls | Down before the heat, in for wind and travel (C) | Message; by hand |
 | Carbon dioxide at the bed | ppm | Climate to controls | "Open the hand vent"; also sounds when fan 1 stops (C) | Own battery alarm (C) |
 | Fresh-air fan turning | on/off, each fan | Climate to controls | Wakes people when it stops (C) | Counts as stopped |
-| Refrigerant in the garden | % of limit | Climate to relays outside the garden; which design builds them is open | Garden unit and both lamp banks off; air fans, bed fan, sensor and alarm stay on; doorway fan starts (climate's answer, not reviewed) | **M-02** |
+| Refrigerant in the garden | % of limit | Climate to relays outside the garden; which design builds them is open | See "Refrigerant leak" below. **Prepared, not switched on** | Counts as a fault: message, garden doors stay shut, doorway fan stays off (SAF-25). **M-02** |
 | Backup heater running | on/off | Climate to hood and shower fan | Fans blocked | **M-01** |
 | Carbon monoxide | alarm contact | Own device to backup heater and both air fans | Heater off within 60 s (SAF-23), both fans to full, by relay too (C), **unless there is smoke** (M-28). Blind to slow leaks: **M-29** | Own battery alarm |
 | Smoke | alarm contact | Own device to controls | Both air fans off **until a person resets them** (was 30 minutes); room unit off; it may return after 30 quiet minutes if both smoke alarms are silent and neither has failed. The bed supply fan stops too. Smoke wins over carbon monoxide; both alarms sound, everybody leaves. PROVISIONAL, **M-28** | Own battery alarm |
 | Gas | alarm contact | Battery box detector to bay fan and alarm, wired | Bay fan on | Alarm |
 | Load cells, departure contacts | kg, on/off | House to controls | Departure check (C) | Not ready to leave |
+
+## Refrigerant leak
+
+From climate's review, 2026-12-25. **Prepared, but not switched on until the maker or a refrigeration technician confirms it.** Until then a leak sounds "gas, get out" and people leave; that part does not wait. No part of the chain has been built or tested, and SAF-25 stays not met with it.
+
+| Part | On a leak | Why |
+| --- | --- | --- |
+| People | **Out at once, entrance door left open;** by a bed window if the way past the garden is doubtful. No switch, plug or flame on the way | First line of defence |
+| Both compressors | Off | May slow the leak. It does not stop it: the pressure stays in the pipes |
+| Room unit's own fan | **On,** whichever unit leaks | Mixes the gas, so none lies on the floor |
+| Garden unit's own fan | Off when the garden unit leaks | It would blow the gas out of the garden |
+| Fresh-air fans 1 and 2 | On | Thin the gas |
+| Bed fan, doorway fan | Off | They would carry the gas to the bed and between garden and rooms |
+| Hob, electric heaters, water heater, diesel heater, both lamp banks | Off, by relays outside the gas area | Could light it |
+| Leak sensor and alarm | On | |
+
+**Order with other alarms** (provisional): smoke or battery gas wins, then every fan that moves room air stops; **the battery bay's own fan runs on battery gas** and is stopped only as its own row says. An unknown gas counts as battery gas for now. That also stops the fans that would thin out a real refrigerant leak: a question for the technician. After a leak nothing returns by itself, also not after a power cut: a person resets it once SAF-45 is met.
+
+**Not settled, for climate, electrical and the technician:**
+
+- **The control design says otherwise in one point:** its list (`reports/gate-1/controls-next.md`, 3.4) never cuts the bed fan on a leak. It follows climate's older answer and has to change if this table is confirmed.
+- **Garden unit's fan when the room unit leaks:** climate has not said. If it may be off then too, one rule serves both leaks and the controls need not know which unit leaks.
+- **The room unit has no leak sensor** in any design; the only one planned hangs in the garden.
+- **Diesel heater:** it needs 240 s of run-on after a stop, from its own battery ([ICD-05](ICD-05-electrical-climate.md)). A relay that cuts its supply would stop that. The relay should give the normal stop signal; whether its flame may burn on for those minutes is a question for the maker.
+- **Not in climate's list:** dehumidifier (a compressor with its own refrigerant), garden fans, hood, shower fan, UV lamps, pumps, dosing machine, sockets. Lamps come from the earlier answer to M-02 and are kept here.
+- **In frost** everything that heats is off. People need the warm vehicle of SAF-43, and the water parts must drain by themselves (SAF-22).
+- **The red switch stops the fans** too, so it is not for a leak (M-39).
 
 ## The level unit
 

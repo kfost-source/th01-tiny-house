@@ -1,0 +1,182 @@
+{
+ "posts with 1/16 in walls, as in the third version": {
+  "post": {
+   "value": 69.3,
+   "case": "corner 1e+10, angle 1e+03, foot in, gone None, +x -y +z -lean x -lean y -heat -foot"
+  },
+  "beam": {
+   "value": 41.9,
+   "case": "corner 1e+00, angle 1e+03, foot out, gone None, +x +y +z +lean x +lean y +heat +foot"
+  },
+  "bolt_n": {
+   "value": 1094.6,
+   "case": "corner 1e+10, angle 1e+03, foot out, gone None, +x -y +z -lean x -lean y -heat +foot"
+  },
+  "floor_bolt_pull_n": {
+   "value": 1321.5,
+   "case": "corner 1e+10, angle 2e+04, foot out, gone None, -x +y +z -lean x +lean y +heat +foot"
+  },
+  "floor_sideways_n": {
+   "value": 308.0,
+   "case": "corner 1e+10, angle 2e+04, foot out, gone None, +x +y +z +lean x +lean y +heat +foot"
+  },
+  "ceiling_sideways_n": {
+   "value": 261.2,
+   "case": "corner 1e+10, angle 1e+03, foot in, gone None, +x -y +z -lean x +lean y -heat -foot"
+  },
+  "middle_foot_n": {
+   "value": 408.3,
+   "case": "corner 1e+10, angle 2e+04, foot in, gone None, +x +y +z -lean x +lean y -heat -foot"
+  },
+  "moves_mm": {
+   "value": 10.0,
+   "case": "corner 1e+00, angle 1e+03, foot out, gone None, +x +y -z +lean x +lean y -heat +foot"
+  },
+  "gap_closes_mm": {
+   "value": 11.0,
+   "case": "corner 1e+00, angle 1e+03, foot in, gone None, +x +y -z +lean x +lean y -heat +foot"
+  },
+  "reserve": {
+   "post": 1.59,
+   "beam": 2.62,
+   "tube wall at a bolt": 1.53,
+   "foot angle": 2.33
+  },
+  "slowest_swing_hz": 5.5
+ },
+ "posts with 1/8 in walls": {
+  "post": {
+   "value": 44.0,
+   "case": "corner 1e+10, angle 1e+03, foot in, gone None, +x -y +z -lean x -lean y -heat -foot"
+  },
+  "beam": {
+   "value": 42.0,
+   "case": "corner 1e+00, angle 1e+03, foot out, gone None, +x +y +z +lean x -lean y +heat +foot"
+  },
+  "bolt_n": {
+   "value": 1134.1,
+   "case": "corner 1e+10, angle 1e+03, foot out, gone None, +x -y +z -lean x -lean y -heat +foot"
+  },
+  "floor_bolt_pull_n": {
+   "value": 1634.7,
+   "case": "corner 1e+10, angle 2e+04, foot out, gone None, -x +y +z -lean x +lean y +heat +foot"
+  },
+  "floor_sideways_n": {
+   "value": 369.5,
+   "case": "corner 1e+10, angle 2e+04, foot out, gone None, +x +y +z +lean x -lean y +heat +foot"
+  },
+  "ceiling_sideways_n": {
+   "value": 296.4,
+   "case": "corner 1e+10, angle 1e+03, foot in, gone None, +x -y +z -lean x -lean y -heat -foot"
+  },
+  "middle_foot_n": {
+   "value": 433.3,
+   "case": "corner 1e+10, angle 2e+04, foot in, gone None, +x +y +z -lean x +lean y -heat -foot"
+  },
+  "moves_mm": {
+   "value": 10.0,
+   "case": "corner 1e+00, angle 1e+03, foot out, gone None, +x +y -z +lean x +lean y -heat +foot"
+  },
+  "gap_closes_mm": {
+   "value": 11.0,
+   "case": "corner 1e+00, angle 1e+03, foot in, gone None, +x +y -z +lean x +lean y -heat +foot"
+  },
+  "reserve": {
+   "post": 2.5,
+   "beam": 2.62,
+   "tube wall at a bolt": 2.96,
+   "foot angle": 1.88
+  },
+  "slowest_swing_hz": 6.6
+ },
+ "as chosen, one floor bolt gone": {
+  "post": {
+   "value": 45.0,
+   "case": "corner 1e+10, angle 2e+04, foot in, gone ('bolt', 1, -1), +x -y +z -lean x -lean y -heat -foot"
+  },
+  "beam": {
+   "value": 42.0,
+   "case": "corner 1e+00, angle 2e+04, foot out, gone ('bolt', 0, -1), +x +y +z +lean x -lean y +heat +foot"
+  },
+  "bolt_n": {
+   "value": 1169.9,
+   "case": "corner 1e+10, angle 1e+03, foot out, gone ('bolt', 0, -1), +x -y +z -lean x -lean y -heat +foot"
+  },
+  "floor_bolt_pull_n": {
+   "value": 1771.9,
+   "case": "corner 1e+00, angle 2e+04, foot out, gone ('bolt', 0, 1), -x +y +z -lean x +lean y +heat +foot"
+  },
+  "floor_sideways_n": {
+   "value": 392.2,
+   "case": "corner 1e+10, angle 2e+04, foot out, gone ('bolt', 1, -1), +x +y +z +lean x -lean y +heat +foot"
+  },
+  "ceiling_sideways_n": {
+   "value": 304.2,
+   "case": "corner 1e+10, angle 2e+04, foot in, gone ('bolt', 1, -1), +x -y +z -lean x -lean y -heat -foot"
+  },
+  "middle_foot_n": {
+   "value": 461.1,
+   "case": "corner 1e+10, angle 1e+03, foot in, gone ('bolt', 1, 1), +x +y -z +lean x +lean y +heat +foot"
+  },
+  "moves_mm": {
+   "value": 10.5,
+   "case": "corner 1e+00, angle 1e+03, foot out, gone ('bolt', 1, 1), +x +y -z +lean x +lean y -heat +foot"
+  },
+  "gap_closes_mm": {
+   "value": 11.4,
+   "case": "corner 1e+00, angle 1e+03, foot in, gone ('bolt', 1, 1), +x +y -z +lean x +lean y -heat +foot"
+  },
+  "reserve": {
+   "post": 2.44,
+   "beam": 2.62,
+   "tube wall at a bolt": 2.87,
+   "foot angle": 1.74
+  },
+  "slowest_swing_hz": 6.6
+ },
+ "as chosen, one post head without hold": {
+  "post": {
+   "value": 47.9,
+   "case": "corner 1e+10, angle 1e+03, foot in, gone ('ceiling', 0), +x -y +z -lean x +lean y -heat -foot"
+  },
+  "beam": {
+   "value": 51.1,
+   "case": "corner 1e+10, angle 1e+03, foot out, gone ('ceiling', 1), +x +y -z -lean x +lean y +heat +foot"
+  },
+  "bolt_n": {
+   "value": 1865.2,
+   "case": "corner 1e+10, angle 1e+03, foot out, gone ('ceiling', 1), +x +y -z -lean x +lean y +heat +foot"
+  },
+  "floor_bolt_pull_n": {
+   "value": 1675.8,
+   "case": "corner 1e+10, angle 2e+04, foot out, gone ('ceiling', 0), -x +y +z -lean x +lean y +heat +foot"
+  },
+  "floor_sideways_n": {
+   "value": 422.2,
+   "case": "corner 1e+10, angle 2e+04, foot in, gone ('ceiling', 1), +x +y +z +lean x -lean y -heat -foot"
+  },
+  "ceiling_sideways_n": {
+   "value": 288.2,
+   "case": "corner 1e+10, angle 1e+03, foot in, gone ('ceiling', 1), +x +y -z -lean x +lean y +heat +foot"
+  },
+  "middle_foot_n": {
+   "value": 426.8,
+   "case": "corner 1e+10, angle 2e+04, foot in, gone ('ceiling', 0), +x +y +z -lean x +lean y -heat -foot"
+  },
+  "moves_mm": {
+   "value": 144.3,
+   "case": "corner 1e+00, angle 1e+03, foot out, gone ('ceiling', 1), +x -y +z +lean x -lean y +heat +foot"
+  },
+  "gap_closes_mm": {
+   "value": 11.0,
+   "case": "corner 1e+00, angle 1e+03, foot in, gone ('ceiling', 1), -x +y -z +lean x +lean y -heat +foot"
+  },
+  "reserve": {
+   "post": 2.3,
+   "beam": 2.15,
+   "tube wall at a bolt": 1.8,
+   "foot angle": 1.84
+  },
+  "slowest_swing_hz": 1.3
+ }
+}

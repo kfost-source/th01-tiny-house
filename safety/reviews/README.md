@@ -6,7 +6,7 @@
 
 | Order | Sheet | Who | When it can go out | Hours, guess | US dollars, guess |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [Fire](fire.md) | Licensed fire protection engineer | After the trailer choice and the fire model (VT-14) | 10 to 25 | 1,500 to 5,000 |
+| 1 | [Fire](fire.md) | Licensed fire protection engineer | After the final plan and the fire model (VT-14) | 10 to 25 | 1,500 to 5,000 |
 | 2 | [Trailer](trailer.md) | Engineer who designs trailers, licensed | After the frame, brakes and hitch are committed | 15 to 40 | 2,000 to 7,000 |
 | 3 | [Structure](structure.md) | Licensed structural engineer who knows bonded panels | With 2: they share the joint between house and frame | 15 to 30 | 1,700 to 4,500 |
 | 4 | [Electrical](electrical.md) | Licensed electrician with solar and battery work, and an electrical engineer for the 48 V part | After parts are chosen and the frost lock is redrawn | 10 to 25 | 1,200 to 3,800 |

@@ -1,0 +1,29 @@
+== aluminium honeycomb: 132.4 kg for blocks that have 118.5 kg in the plan; 18.9 m2, cupboards 5.95 and walls 5.2 kg/m2, boards and finish burn 216 MJ
+   overhead cupboard   11.7 kg, board part 8.8 on 1.53 m2 = 5.78 kg/m2 | panel 6.47, edges 1.21, joints 0.65, fixings 0.38, finish 0.13, fittings 2.87, drawer boxes 0 | burns 15 MJ | board $315 | 3.1 h
+   hob cupboard        19.0 kg, board part 8.8 on 1.43 m2 = 6.14 kg/m2 | panel 6.16, edges 1.27, joints 0.44, fixings 0.56, finish 0.35, fittings 5.95, drawer boxes 4.28 | burns 91 MJ | board $360 | 2.9 h
+   road, one fixing open: {'mass': 40.7, 'down': 1198, 'side': 200, 'forward': 319, 'bolt_pull': 194, 'bolt_shear': 177, 'door_kg': 1.39, 'hinge_screw_pull': 187, 'hinge_reserve': 4.3, 'door_latch': 34, 'drawer_latch': 62, 'slide_screw': 139}
+== foam core, poplar faces: 129.0 kg for blocks that have 118.5 kg in the plan; 18.9 m2, cupboards 5.95 and walls 4.59 kg/m2, boards and finish burn 1645 MJ
+   overhead cupboard   11.7 kg, board part 8.8 on 1.53 m2 = 5.76 kg/m2 | panel 5.31, edges 1.51, joints 0.5, fixings 0.8, finish 0.7, fittings 2.87, drawer boxes 0 | burns 143 MJ | board $107 | 2.3 h
+   hob cupboard        19.1 kg, board part 8.8 on 1.43 m2 = 6.17 kg/m2 | panel 4.97, edges 1.59, joints 0.34, fixings 1.18, finish 0.75, fittings 5.95, drawer boxes 4.28 | burns 208 MJ | board $151 | 2.1 h
+   road, one fixing open: {'mass': 40.7, 'down': 1198, 'side': 200, 'forward': 319, 'bolt_pull': 194, 'bolt_shear': 177, 'door_kg': 1.27, 'hinge_screw_pull': 171, 'hinge_reserve': 0.9, 'door_latch': 34, 'drawer_latch': 62, 'slide_screw': 139}
+== thin birch on ribs: 144.9 kg for blocks that have 118.5 kg in the plan; 18.9 m2, cupboards 6.59 and walls 5.92 kg/m2, boards and finish burn 1815 MJ
+   overhead cupboard   12.7 kg, board part 9.9 on 1.53 m2 = 6.44 kg/m2 | panel 6.74, edges 2.42, joints 0.0, fixings 0.0, finish 0.7, fittings 2.87, drawer boxes 0 | burns 157 MJ | board $58 | 1.8 h
+   hob cupboard        19.8 kg, board part 9.6 on 1.43 m2 = 6.71 kg/m2 | panel 6.3, edges 2.55, joints 0.0, fixings 0.0, finish 0.75, fittings 5.95, drawer boxes 4.28 | burns 226 MJ | board $102 | 1.7 h
+   road, one fixing open: {'mass': 41.7, 'down': 1227, 'side': 205, 'forward': 327, 'bolt_pull': 199, 'bolt_shear': 181, 'door_kg': 1.59, 'hinge_screw_pull': 215, 'hinge_reserve': 2.2, 'door_latch': 35, 'drawer_latch': 62, 'slide_screw': 139}
+== foam core, coated outside only: 124.0 kg for blocks that have 118.5 kg in the plan; 18.9 m2, cupboards 5.57 and walls 4.59 kg/m2, boards and finish burn 1645 MJ
+== birch 4 mm on ribs: 115.7 kg for blocks that have 118.5 kg in the plan; 18.9 m2, cupboards 5.1 and walls 4.22 kg/m2, boards and finish burn 1267 MJ
+== poplar plywood 12 mm, fire-retardant: 146.1 kg for blocks that have 118.5 kg in the plan; 18.9 m2, cupboards 6.39 and walls 6.56 kg/m2, boards and finish burn 1906 MJ
+
+block by block, aluminium honeycomb: plan, here, saved by sharing a neighbour's wall
+   linen cabinet              9   6.4   2.7
+   cleaning, mushrooms        8  15.9   7.5
+   clothes cupboard           3  15.1   0.0
+   overhead cupboard          9  11.7   0.0
+   hob cupboard            26.0  19.0   0.0
+   kitchen                 23.5  19.3   2.7
+   two seats                 10  14.6   0.0
+   bath wall                 10   9.8   0.0
+   stair wall                12  12.8   0.0
+   two bay panels             8   7.8   0.0
+shower: {'kg': 33.3, 'plan': 53, 'saves': 19.7, 'usd': 1355, 'with_coat': 22.4}
+less furniture saves 19.3 kg: 113.1 kg against 118.5 in the plan

@@ -1,0 +1,49 @@
+# GLASS AND SHADES: WHEN TO OPEN AND CLOSE
+
+> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+
+**Outside screens stop heat. Inside blinds stop glare and looks. There are no night shutters in the present plan.*** <!-- interior --> All of it has to work by hand, without power.
+
+## Every day, by the thermometer
+
+| Outdoors | Garden window | All other glass and the skylight |
+| --- | --- | --- |
+| Under 72 °F (22 °C) | Open | Open by day. Blinds shut from sunset to sunrise |
+| Over 72 °F (22 °C) in the warm season* | **Open while the cooling works** | **Outside screens down before it gets that warm** |
+| Over 72 °F (22 °C) outside the warm season | Open | Open. Lower the screens yourself when the rooms pass 77 °F (25 °C)* |
+| Cooling lost, any hour | **Screen down** | **Screens down.** Then card 3 |
+| Wind over 22 mph (10 m/s)*† | Screen in | Screens in | <!-- controls, M-44 -->
+
+- **Warm season:** from the first day over 77 °F (25 °C) until a week has passed without one.* <!-- controls -->
+- **Hot and windy: the glass is bare and the rooms heat fastest.** Nobody has solved this. Be ready to leave.† <!-- SAF-21, M-44 -->
+- Hot nights: the screens may stay down. <!-- controls -->
+- **A bed window must open with its screen down.** Try it every time you lower one.† <!-- SAF-40, M-53 -->
+- Glass behind a shut blind gets wet in frost. Leave a gap, wipe in the morning. <!-- guides -->
+- Leaving the house: decide by the forecast, screens down for heat, in for wind.† <!-- M-44 -->
+- Before driving: every screen in and locked. <!-- SAF-05 -->
+
+## By month
+
+Days on which the screens go down, and the usual hours. Standard time: add one hour while your clocks are on summer time. No wind in these figures.*
+
+| | Hardly ever | Some days | Most days | Usual hours in July |
+| --- | --- | --- | --- | --- |
+| Seattle | Oct to Apr | May, June, Sept | July, Aug | 10 to 19 |
+| Minneapolis | Nov to Apr | May, Oct | June to Sept | 8 to 19 |
+| Denver | Nov to Apr | May, Oct | June to Sept | 7 to 19 |
+| Atlanta | Dec to Mar | Nov | Apr to Oct | 5 to 18 |
+| Phoenix | Jan | Feb, Mar | Apr to Dec | 6 to 19, and most nights |
+
+Outside Phoenix the hours in April, May, September and October are shorter, mostly 9 to 17. "Some days" is 10 to 49 of 100. Somewhere else? Take the city whose weather is most like yours.
+
+## The plants
+
+- Screens on the skylight dim the root trays. The lamps make up for it while there is power. <!-- guides -->
+- The garden window gets its screen only when the cooling fails. Rest the plants then: people first. <!-- SAF-21, controls -->
+
+## Glare
+
+- Low winter sun reaches deep into the room. Blind at the table, not the outside screen: the warmth is welcome. <!-- interior, guides -->
+
+---
+\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-44 and M-53 in the [list](../../interfaces/mismatches.md).
