@@ -24,6 +24,7 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 | [Quick start: your first trip and first night](guides/1-quick-start.md). **Start here** |
 | [Where to park](guides/2-where-to-park.md) |
 | [Glass and shades: when to open and close](guides/3-glass-and-shades.md) |
+| [Living without a hookup](guides/5-without-a-hookup.md) |
 | [End of life: taking the house apart](guides/4-end-of-life.md) |
 
 ## Words on these pages

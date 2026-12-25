@@ -38,10 +38,7 @@
 ## 3. Straps on
 
 - [ ] Hook all six straps, tighten until the painted loop is straight; after the last test tighten every one again.* <!-- anchors, SAF-17 -->
-- [ ] **Switching on again. Not settled: a meter and a main switch inside are missing, so do not do it yet.***† Planned: <!-- anchors, electrical, FM-P25, M-46 -->
-  1. Straps on, entry steps up, carbon monoxide meter read at the open door.* <!-- electrical, SAF-23 -->
-  2. Post tester good, plug in, one person inside. Then the post breaker on. **From now on nobody outside touches house or truck.*** <!-- electrical -->
-  3. Inside: post, roof solar, battery, one after the other. Read the meter after each. **Over 12 V: off, wait a minute, read again, step out, electrician.*** <!-- electrical, FM-P25 -->
+- [ ] **Do not switch the house on from the door while a strap is on.** Order: [Shore power](12-shore-power.md). Not settled, so not yet.*† <!-- anchors, electrical, M-46 -->
 - [ ] After wind, rain and every morning: look at straps and ground, touch nothing that moves.* <!-- SAF-17, NO RULE -->
 
 **Straps come off before hitching, the power off first.*** <!-- anchors, SAF-09, SAF-17 -->

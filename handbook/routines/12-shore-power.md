@@ -13,13 +13,19 @@
 
 <!-- climate, electrical -->
 
-## Plugging in
+## Plugging in and switching on
 
-- [ ] Straps on first, everything still unplugged: [Anchors](16-anchors.md).* <!-- anchors, SAF-17 -->
-- [ ] Post breaker off. Look at the outlet: burnt, loose or wet? Do not use it. <!-- NO RULE -->
-- [ ] Post tester in, breaker on, read it. Any fault: do not plug in.† <!-- FM-P25, M-46 -->
-- [ ] Breaker off, cord in, through the surge guard. Cord off the ground where water stands, nobody trips over it. Breaker on. <!-- electrical, NO RULE -->
-- [ ] **Before anybody touches the house from the ground:** volts from frame to stake, as on [Anchors](16-anchors.md). Over 12 V: stop, touch nothing, electrician. Less is no proof.* <!-- anchors, electrical -->
+**Not settled, electrical has not checked it: the main switch and the meter inside are missing. Do not do it yet.***† <!-- electrical, FM-P25, M-46 -->
+
+- [ ] Anchor straps on first, everything off and unplugged: [Anchors](16-anchors.md).* <!-- anchors, SAF-17 -->
+- [ ] Post breaker off. Outlet burnt, loose or wet? Do not use it. <!-- NO RULE -->
+- [ ] Post tester in, breaker on, read it, breaker off. Any fault: do not plug in.† <!-- FM-P25, M-46 -->
+
+1. **While a strap is on, nobody switches the house on from the door.** Entry steps up, door open, air for 10 minutes with everything off. Carbon monoxide meter under 9 at the door.* <!-- electrical, SAF-23 -->
+2. Cord in, through the surge guard, off wet ground. One person goes inside. Then the post breaker on. **From now on nobody outside touches house or truck.*** <!-- electrical -->
+3. Inside: post, roof solar, battery, one after the other, meter after each. **Over 12 V: switch off, also at the post, wait a minute, read again. Still over: stay inside, electrician.** Fire or smoke: jump clear, both feet together, never touching house and ground at once.* <!-- electrical, FM-P25 -->
+4. The very first time: only with the electrician.* <!-- electrical -->
+
 - [ ] Tell the panel which outlet it is: 30, 20 or 15 A. How is not designed yet.* <!-- electrical, NO RULE -->
 
 ## On a 30 A post
