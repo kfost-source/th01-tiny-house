@@ -119,18 +119,18 @@ By day the blind is up and gives the long view. In the evening it is down. If th
 
 ## Windows and doors in this scheme
 
-Proposal to the window study (DEC-049), which chooses the products. Colors a maker offers without extra cost were not found on public pages; that is a question for the makers.
+**Agreed with the window study (DEC-049) on 2026-12-25;** it chooses the products. Colors a maker offers without extra cost were not found on public pages; that is a question for the makers.
 
 | Part | Quiet oak | Why |
 | --- | --- | --- |
 | Frames inside, all windows and both doors | the maker's plain matte or satin white, all from one white | pale frames throw light in; a slightly different white from the wall looks intended, three whites do not |
 | Frames outside | the same white, or one pale grey if white is not offered; **no black or dark bronze** | dark glass-fibre frames get hotter in the sun and move more. The outside color of the house is not decided |
 | Reveals | the wall's own skin and coat, 10 mm rounded edge, **no wooden trims** | no weight, nothing to rot; oak stays where a hand goes |
-| Sills | folded 1 mm aluminium, white, with a 5 mm raised front edge and a sealed joint at the frame | condensation stays on metal and is wiped off. About 2 kg for 5.1 m of sill, 150 mm deep (CALCULATED); bath sill belongs to the shower's sheet |
+| Sills | garden and kitchen window sit flush inside and need none. The two bed windows get a folded 1 mm white aluminium sill on their 37 mm ledge, with a raised front edge and a sealed joint | condensation stays on metal and is wiped off. About 0.3 kg for both (CALCULATED), counted here; the bath sill belongs to the shower's sheet |
 | Handles and hinges | dark green grey like the other handles, or plain steel | one metal tone |
 | **Release bars on ways out** | keep the maker's or the safety color, with a mark that glows in the dark. **Nothing else in the house in that color** | it must be found in smoke by feel and sight; style comes second |
-| Rear glass door | white frame, clear glass, two rows of small pale marks at about 900 and 1,500 mm, no curtain across it. Glare and privacy from a blind fixed to the leaf itself, so that it swings away with the door | a loose curtain hangs in the way out |
-| Front door, 813 x 1,981 mm clear | flat leaf, white inside; outside in the house's later color. The band of cupboards starts beside it, not above it | the taller door ends near the line of the upper cupboards; the layout's drawing must show whether a head trim still fits |
+| Rear glass door | white frame, clear glass, two rows of small pale marks at about 900 and 1,500 mm, no curtain across it. The outside screen on the leaf handles the sun. **No blind inside for now;** if one is wanted for privacy, thin ones fixed to the leaf above and below the push bar | a loose curtain hangs in the way out, and the bar stands 65 to 95 mm into the room |
+| Front door, 813 x 1,981 mm clear | own flat leaf, 60 mm thick, in a hole of about 900 x 2,045 mm (the first floor plan has 760 x 2,000); white inside; outside in the house's later color. The band of cupboards starts beside it, not above it | the taller door ends near the line of the upper cupboards; the layout's drawing must show whether a head trim still fits |
 | Both thresholds | 20 mm or less, pale edge strip, linoleum welded to an aluminium edge, a loose washable mat only outside | nothing to trip on in a way out |
 
 Nothing hangs on or in front of the two doors and the escape windows: no hook, shelf or picture.
