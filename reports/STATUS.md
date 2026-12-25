@@ -314,6 +314,14 @@
 - **Files:** `reports/gate-4/service-access.md`, `sim/service/access.yaml`, `access.py`, `access.md`, `tests/test_service_access.py`. Separate reviewer twice, 10 and 8 findings, acted on; the last corrections were tested, not reviewed again.
 - **Next:** list of places to layout, water and climate; a mock-up.
 
+## Parts that may disappear, and a lead battery (2026-12-25)
+
+- **22 named products are gone, going, without a US seller or only for builders; for 8 no second one was found.** Those that would change the design most: the EG4 battery pack, the small controllers (Edge101), the light Sunman roof panels, the Truma frost valve, the Dexter anti-lock brakes. Look again before every order.
+- **Sealed lead battery:** products exist for most of it. No fitting voltage guard and no direct-current warmer found; 5 A a string is below what two makers advise; about $6,100 before box, meters and warmers, against $3,100 planned.
+- **Drinking water pump:** still none that meets every point. It now stands where refrigerant can collect, so no brushes and no sparking switch, or a tight vented box.
+- **Files:** `bom/at-risk.md`, `bom/lead-battery.md`, `bom/candidates.md`, `bom/whole-house.md`. Separate reviewer, 10 findings, worked in, not reviewed again. Pages read on 2026-12-25, nobody asked.
+- **Next:** each owner takes the second choice into the drawing; questions to makers wait for the owner's yes.
+
 ## Quicker ground anchors (2026-12-25)
 
 - **CORRECTION, safety: anchors are not tested by pulling against the house.** That could push it sideways off its legs or make it slide. Each is pulled with a stand: a line under the house from the anchor on the other side, round a block, up to a hoist under a tripod. It always takes two people.

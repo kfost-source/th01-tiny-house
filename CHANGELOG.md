@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Named products that may be gone when the house is ordered, each with a second choice or "none" and what the design must change (`bom/at-risk.md`); products for a sealed lead battery at 48 V (`bom/lead-battery.md`); owners' answers worked into `bom/whole-house.md`, home server after DEC-045.
 - **Correction, safety:** ground anchors are tested with a stand and never by pulling against the house; only six places can exist on the shorter house, so nobody sleeps in it on wet, soft or steep ground; the electricity is switched off and measured around it. New minutes in `reports/gate-4/faster-anchors.md`, `fast-setup.md` and step R10. Front legs planned at 52 kN; the leash's roof anchor is pulled to 22 kN and never replaces the rail.
 - Handbook: on battery nobody sleeps in the house when frost is forecast; the battery limits of -10 and 0 °C are withdrawn. Card 10 says when not to set off.
 - Handbook read as a whole and corrected; new card 10 for the cab, swaying house and burst tyre; battery alarm at 30% on card 4; word list; ground panels stay packed. What would make one person enough on moving day (`reports/gate-4/one-person.md`). Loading plan with the newest window ladders.
