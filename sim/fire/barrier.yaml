@@ -1,0 +1,65 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inputs of barrier.py. SI units, C. Layers from the fire side up.
+start: 35                 # ASSUMED, summer
+floor_limit: 70           # ASSUMED: the floor foam's own limit is about 75 C (XPS, sim/wall-core/README.md)
+exposures:                # what the fire side sees
+  tested:   {label: "pack case 250 C for an hour", kind: flat, t: 250, h: 10, source: "ASSUMED from S1: hottest module case 247 C, no flame outside"}
+  furnace:  {label: "furnace curve, 843 C after 30 min", kind: e119, h: 25, source: "ASTM E119 / ISO 834 curve from memory, taken as the severe case: gas burns in the box"}
+  jet:      {label: "1,000 C at once", kind: flat, t: 1000, h: 80, source: "ASSUMED from S2: gas 969 C at 0.42 m above a burning cell, 9 to 27 m/s, some tens of seconds a cell"}
+  shell:    {label: "800 C at once, the shell thread's case", kind: flat, t: 800, h: 25, source: "their figure"}
+emissivity: 0.8           # ASSUMED
+back_h: 8                 # ASSUMED, W/m2K, a 20 mm open air gap above the barrier with 40 C air
+back_air: 40
+layers:                   # mm, kg/m3, J/kgK, conductivity W/mK at C. price per m2, currency
+  steel 0.95:   {mm: 0.95, rho: 7900, c: 500, k: [[0, 16], [1000, 27]], price: 214, cur: USD, source: "304, 4 x 8 ft at $636.99, P1. Properties from memory"}
+  steel 0.5:    {mm: 0.5,  rho: 7850, c: 500, k: [[0, 50], [1000, 30]], price: null, cur: USD, source: "galvanised, ASSUMED, price not found"}
+  wool 25:      {mm: 25,   rho: 128,  c: 1050, k: [[20, 0.035], [260, 0.06], [538, 0.11], [816, 0.18], [982, 0.25]], price: 49.5, cur: USD, source: "ceramic blanket 8 lb, $229.99 for 50 sq ft, P2; conductivity of Superwool Plus, P3 (20 C and c ASSUMED)"}
+  aerogel 10:   {mm: 10,   rho: 200,  c: 1000, k: [[0, 0.020], [600, 0.089]], price: 459, cur: USD, source: "Pyrogel XTE, $42.67 per sq ft for small amounts, P4, P5; up to 650 C only; c ASSUMED"}
+  micro 20:     {mm: 20,   rho: 280,  c: 950, k: [[20, 0.021], [200, 0.023], [400, 0.026], [600, 0.030], [800, 0.036]], price: 255, cur: EUR, source: "Promalight 1000X, 155.29 euros for 0.61 m2, tax in, P6, P7; not in stock that day"}
+  board 20:     {mm: 20,   rho: 880,  c: 920, k: [[0, 0.22], [1000, 0.22]], price: 163, cur: GBP, source: "calcium silicate Promatect-MST, before tax, P8; c ASSUMED, water in it not counted"}
+  gypsum 12.5:  {mm: 12.5, rho: 745, c: [[0, 950], [100, 950], [120, 23450], [140, 950]], k: [[0, 0.25], [120, 0.25], [160, 0.12], [1000, 0.25]], price: null, cur: USD, source: "fire-rated gypsum board; weight from the shell thread's 16.5 kg/m2; heat values and 450 kJ/kg to drive the water out ASSUMED, from memory"}
+  stainless 0.5: {mm: 0.5, rho: 7900, c: 500, k: [[0, 16], [1000, 27]], price: null, cur: USD, source: "price not found"}
+builds:
+  A steel, 25 mm blanket, steel:                  [steel 0.95, wool 25, steel 0.5]
+  B steel, 50 mm blanket, steel:                  [steel 0.95, wool 25, wool 25, steel 0.5]
+  C steel, 25 mm blanket, 10 mm aerogel, steel:   [steel 0.95, wool 25, aerogel 10, steel 0.5]
+  D steel, 20 mm microporous, steel:              [steel 0.95, micro 20, steel 0.5]
+  E steel, 2 x 20 mm microporous, steel:          [steel 0.95, micro 20, micro 20, steel 0.5]
+  G steel, 25 mm blanket, 20 mm microporous, steel: [steel 0.95, wool 25, micro 20, steel 0.5]
+  H steel, 25 mm blanket, 12.5 mm gypsum board: [stainless 0.5, wool 25, gypsum 12.5]   # the shell thread's proposal
+  F 2 x 20 mm calcium silicate, steel:            [board 20, board 20, steel 0.5]
+gas:                      # vented gas
+  module_volume_free: 55  # m3. SOURCED M1: room the maker asks for without ventilation, under 25% of the lower limit
+  lel: 0.0595             # SOURCED S1, a 100 Ah iron phosphate cell of another maker, at venting temperature
+  packs: 6
+  inside: [0.544, 1.330, 0.316]   # m, CALCULATED: 0.62 x 1.406 x 0.392 m less 38 mm walls
+  pack: [0.483, 0.442, 0.155]     # m, SOURCED, bom/parts.csv E-01, the packs fill most of it
+  kwh: 5.12               # one pack, SOURCED
+  l_kwh: [126, 368]       # SOURCED S5, in air and without air
+  hf_g_kwh: 200           # SOURCED S6: iron phosphate cells burnt over a flame, 12 to 198 g/kWh by type; the careful end. S5's average is 50, S1 and S3 measured far less
+  hf_limit: 3             # ppm, SAF-01
+  release_s: 3600         # ASSUMED from S3: 16 cells in one hour. The first cells come in bursts
+  vent_speed: 5           # m/s, ASSUMED
+  cell_l: 100             # ASSUMED: one cell gives this, cold, in cell_s seconds. S5's 126 to 368 L/kWh make 40 to 118 L of a 0.32 kWh cell
+  cell_s: 10
+  hot: 900                # C, ASSUMED from S2
+  co_share: [0.12, 0.23]  # SOURCED S5 (average, in air) and S4 (hydrogen left out)
+  room_m3: 40             # ASSUMED, air of the house
+  co_limit: 50            # ppm, SAF-01
+cover_m2: 1.9             # the shell thread's area, 2026-12-25; the box top alone is 0.87 m2
+sources:
+  M1: "EG4 quick start guide 8.2. https://eg4electronics.com/wp-content/uploads/2024/06/EG4-LifePower4-Quick-Start-Guide.pdf"
+  S1: "Unit test UL 9540A, 100 Ah cells in 8 modules. https://www.solar-electric.com/lib/wind-sun/HV48100_UL9540A.pdf"
+  S2: "305 Ah iron phosphate cells, open air, ignited. https://www.sciencedirect.com/science/article/pii/S0950423026002500"
+  S3: "Module test UL 9540A, all 16 cells. https://www.pytesusa.com/public/upload/20250410/bfc622105209e65c71cdc39491876257.pdf"
+  S4: "280 Ah iron phosphate cell. https://www.mecc-xpower.com/news/experimental-study-on-gas-production-and-flame-82985093.html"
+  S5: "Review of many cell tests. https://eprints.whiterose.ac.uk/id/eprint/227052/8/1-s2.0-S2352152X24008739-main.pdf"
+  S6: "Larsson and others, 2017, table 2, read through a page summary. https://pmc.ncbi.nlm.nih.gov/articles/PMC5577247"
+  P1: "https://www.zoro.com/zoro-select-stainless-sheet-ssh3040382-48x96/i/G715770462/"
+  P2: "https://brickwoodovens.com/products/ceramic-fiber-insulation-blanket-8lb-50sf-1in-x24in-x25ft-for-kilns-ovens-pizza-ovens-furnaces-forges-stoves"
+  P3: "https://bayinsulationsupply.com/wp-content/uploads/2023/04/Morgan_Superwool_Blankets_Thermal_Ceramics_US_1114-105_350.pdf"
+  P4: "https://www.buyaerogel.com/product/pyrogel-xte-blanket-cut-to-size-10-mm-thickness/"
+  P5: "https://www.aerogel.com/wp-content/uploads/2021/06/Pyrogel-XTE-Datasheet-English-v4.2.pdf"
+  P6: "https://propec.cz/en-promalight"
+  P7: "https://www.promat.com/siteassets/industry/downloads/technical-data-sheets-tds/microporous/usa/promat-promalight-product-data-sheet-usa.pdf"
+  P8: "https://www.insulationshop.co/20mm_promat_promatect-mst_fire_protection_board.html"

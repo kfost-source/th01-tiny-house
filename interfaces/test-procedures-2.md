@@ -24,7 +24,7 @@
 2. **Read the concentration limit in ASHRAE 34** for the chosen unit's gas. Nobody has read it yet.
 3. Model with layers: the whole charge in 1, 4 and 10 minutes and in 10 hours; openings free, half covered by leaves, and one fully covered; garden 0 to 10 K warmer than the rooms; fans off.
 4. The other unit: the same into the rooms, the bed place and the bathroom with its door shut. Its charge is not stated; today's sum takes 0.49 kg.
-5. The chain, once drawn: sensor, garden unit, both lamp banks, doorway fan; each part dead or stuck, one at a time, and the sensor's supply lost.
+5. The chain of ICD-07, "Refrigerant leak", once drawn: sensor, both compressors, the units' own fans, bed fan, doorway fan, hob, heaters, both lamp banks; each part dead or stuck, one at a time, and the sensor's supply lost.
 
 **Planted fault,** RAN: shut both openings. The test must fail, and does: 38%.
 
