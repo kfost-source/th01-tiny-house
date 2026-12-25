@@ -105,7 +105,7 @@ If the air is already at 2,000 ppm, the tight door reaches 2,500 after 10 minute
 
 | Machine | Half, supply | Watts | Switched by | Refrigerant leak | Power lost | Must never happen |
 | --- | --- | --- | --- | --- | --- | --- |
-| Main valve XV-101 | A, 24 V | 10 | leak sensor, wired | stays | shuts by itself; 4 L by hand from the tank | open with a leak alarm |
+| Main valve XV-101 | A, 24 V | 10 | leak sensor, wired | stays | shuts by itself; 4 L by hand from the 15 L canister | open with a leak alarm |
 | Drinking pump P-101 | B, 24 V | 57 | pressure | off | off | dry running |
 | Lamps UV-101 | with the pump, B | 28 | flow | off | off, valve behind it shuts | water past a dead lamp |
 | Water heater E-101 | A, 120 V | 750 | thermostat; not at night on battery | off | off | heating while empty |
