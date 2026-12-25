@@ -1,5 +1,38 @@
 # Floor plan 5: rules check and separate reading
 
+## The frozen plan, read again
+
+**2026-12-25, `gate2/interior-short` at fffbbb7e.** Only what changed, the first seven points below, and dangers to people. Same limits as below: hand sums and reading, nobody has checked this in turn. **Nothing here says that the house is safe.**
+
+**Result: good enough to draw. Not good enough to fill a climate unit, to use the glass door as a way out in the dark, or to tow.** Five points, by weight:
+
+1. **Biggest: the rear wall gathers leaked gas, sparks and a standing person in one place.** With the machine forward, one must stand at its screen (x 4,203 to 4,676) right under the rooms' climate unit.
+   - The climate study (`plan-5-air-gas-heat.md`, `gate2/cold-nights`) counts nearly pure gas below a unit in a fast leak without gas fans. It counted onto a shelf top that has moved away. Now the gas falls on the person and on the new water cabinet (top at z 1,000), which holds a pump and a lamp.
+   - The plan draws the gas fans but not the rules that go with them: unit off while somebody stands there, hob only with both units off and the fans seen running.
+   - **Do:** write those rules on the plan; sum the leak again for the new place; pump, lamp and machine lose power together at the 3% warning; **no unit is filled before the fans have passed the smoke and gas tests.**
+2. **"Always on" contradicts our own gas rule.** The plan and the climate study want the gas fans never to stop. The same study's machine list, and our standing rule, say that at smoke, battery gas, unknown gas or carbon monoxide all fans go off. As written, the wiring cannot do both. **Proposal:** they run on at refrigerant and go off at the other four; then the climate units and the hob are off too. Climate and fire must agree before anything is wired.
+3. **The dryer brings a machine that runs for hours beside the main way out.** About 580 W, shut in at the bottom of the entrance cupboard among stored things, near front door, bath door and stairs. **The control cabinet with the alarms stands right above it.** A fire there would take the front door and the alarms together. We found no word from the fire study on it. **Do:** fire reads it before the cupboard is drawn in detail; at least a closed steel compartment, nothing stored in it, a smoke alarm there that cuts its power, a fire-tight floor under the control cabinet. If that fails, another place.
+4. **The glass door's first step is now a trap.** The steps moved back with the guard bar: they start at x 5,035, the wall ends at 4,813. In these 222 there is an open slot of 122, then the bare bar, 72 deep and 185 below the floor. Somebody who leaves in the dark steps into the slot or onto the bar. **Do:** a top plate that reaches from the sill over the bar to the steps, hooked in on arrival, before anybody sleeps or cooks. The bar's lower edge is back at exactly 560, the most the law allows. The pipes now rise in front of it, so it can go 20 to 30 lower: do that too.
+5. **Nothing calculated holds the garden's glass front at its rear post.** The skylight's hole is above it; the rail to the ceiling behind is drawn, not summed. About 36 kg of glass, frames and top panels stand beside the only walkway. **Do:** the shell study sums it for the road loads and for a person falling against it, before anyone tows or lives with it. The coupling at x 3,750, which stands 40 into the same walkway at ankle height, needs a smooth cover.
+
+**The first seven points below**
+
+| | Now |
+| --- | --- |
+| 1. Gas pipes and guard bar | **Solved on paper.** 10 between pipe and bar, 76 between pipe and dirty tank |
+| 2. Outdoor units at the glass door | **Better:** 100 from the hole, trays, 150 apart. Where the trays drain is not drawn. One knock can still take both |
+| 3. Stairs beside the open bed door | **Solved on paper:** 453, then 466 beside the rail; 432 asked by house rules |
+| 4. Stools before two doors | **Not solved,** 456 and 348. They stay shut away until the gas test |
+| 5. Balance | **Solved on paper:** 19.4%, and still over 18.8 with the axles 20 forward |
+| 6. Hood air behind the bed door | **Part:** 140 of 500 still covered. The wall and its 11 kg are in |
+| 7. Steps on arrival | **Solved:** the front steps ride in the truck |
+
+**Sleeping place:** nothing new makes it better or worse, and nobody sleeps aboard yet. Known and coming, not counted here: skylight 35 narrower, extinguisher beside the front door.
+
+---
+
+**The first reading, of the state before (dcef1246):**
+
 **2026-12-25. Reads `gate2/interior-short` at dcef1246.** By reading and hand sums; the plan's own program was run once with six panels. Nothing is built or shown to an inspector, and nothing here says that the house is safe, certified or road legal. The dosing machine's place was left out on request. Sizes in mm, from the inside faces: x to the rear, y from the sun side, z from the floor.
 
 **Result: not ready to freeze. The biggest mistake is at the rear: the battery's gas pipes run into the guard bar.** The plan's clash check passes only because the drawn pipes stop 8 before the bar and start again above it. Three more points touch ways out.
@@ -12,7 +45,7 @@ Kinds: **law** on the road; **label** = RV or tiny-house inspection; **house** =
    - Between the bar's top (620 above the road) and the house's underside (697) are 77. A pipe is 82.
    - Under the bar it does not work either: the battery decision (branch `gate2/floor-pack`, not merged here yet; its sizes: [list](https://github.com/kfost-source/th01-tiny-house/blob/gate2/floor-pack/sim/floor-pack/dec-055.yaml)) has the pipe's middle at 505 there, so its top is at 546. The bar begins at 520.
    - **Cure:** the battery decision's own proposal, bar at x 4,935 to 5,007 and both pipes rising between bar and wall. By our sum it fits the law better: 186 instead of 273 ahead of the units' rear face, 305 allowed. The steps of the glass door, drawn from x 4,950, then move back too.
-   - **The same pipes are drawn too high under the dirty tank:** 6 of air. the battery decision has them lower, with 50 and a steel shield.
+   - **The same pipes are drawn too high under the dirty tank:** 6 of air. The battery decision has them lower, with 50 and a steel shield.
 2. **Both outdoor units beside the second way out (own).** The length is fine, see below. But:
    - **One knock at the rear can take both heat pumps at once,** the only heating. Our rule then is: leave.
    - **They stand 40 beside the glass door's hole and 90 beside its steps.** In winter they drip meltwater there: ice on a way out. Leaking gas that burns can reach the same place.
