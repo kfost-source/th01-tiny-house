@@ -10,11 +10,12 @@
 
 | What you see, hear, smell or feel | Do this first | Card |
 | --- | --- | --- |
-| **Smoke, fire, or the heat alarm** | Out. In bed: by your bed window | 1 |
+| **Smoke, fire, or the heat alarm** | Out. In bed: by the bed window away from the fire | 1 |
 | **Dizzy, sick, headache, or the carbon monoxide alarm** | Out. In bed: by your bed window, bed door shut | 2 |
 | **Battery gas alarm, hissing or a strange smell, no smoke** | Out. In bed: by your bed window. Touch no switch, not even the red one | 6 |
 | **Somebody hurt** | Look: is the danger still there? | 11 |
 | Air alarm at the bed, everybody well, no smoke | Bed window wide open | 9 |
+| The bed door has fallen shut, no other alarm | Wake all. Bed window open first, look for smoke, then the door | 9 |
 | Everything dark, no smoke, no smell | Bed window wide open | 5 |
 | Getting cold, or shore power gone, on a night under 50 °F (10 °C) | Wake everybody. Go somewhere warm | 4 |
 | Getting hot | Children, old and ill people out first | 3 |

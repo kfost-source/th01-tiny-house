@@ -18,17 +18,18 @@
 
 **Garden**
 
+- [ ] **[Empty the can under the dosing machine](17-rejected-food-can.md), fresh soda in.*** <!-- dosing -->
 - [ ] Dosing machine: light on top, page Overview, no puddle. <!-- dosing -->
 - [ ] Water moving in every loop? Leaves can wilt within 1 to 4 hours without it.* <!-- controls -->
 - [ ] Pick, tie, clear dead leaves. Wash your hands first. <!-- NO RULE -->
-- [ ] **Do not eat sprouts yet:** five clean laboratory tests in a row come first. Shoots: always cooked.* Never eat potato or tomato **plants.** <!-- SAF-19 -->
+- [ ] **Do not eat sprouts yet:** five clean laboratory tests in a row come first, again for each new lot of seed. **Sprouts and shoots: always cooked, also then. Everything else from a loop: cooked until that loop has three clean monthly water tests in a row;** raw lettuce also needs a clean test of a head.* Never eat potato or tomato **plants.** <!-- SAF-19 -->
 
 - [ ] Any tap or shower unused for 3 days: run 2 L (½ gal) of hot and 1 L of cold water.*† <!-- SAF-12, water, M-49 -->
 
 **Evening**
 
 - [ ] Both ways out from the bed clear, both ladders hanging. **Open both bed windows once, then pull them shut until the light says fully shut.**† <!-- SAF-40, M-53 -->
-- [ ] Six anchors on, every night, on firm ground. Soaked, soft, steep, slick, icy, or a thunderstorm coming: nobody sleeps here.*† <!-- SAF-17, M-45 -->
+- [ ] Six anchors on, every night, on firm ground. Soaked, soft, steep, ice, packed snow, slick mud, or a thunderstorm coming: nobody sleeps here.*† <!-- SAF-17, M-45 -->
 - [ ] Nobody sits under a climate unit or within 5 ft (1.5 m) in its air stream.* <!-- SAF-25, climate -->
 - [ ] The bed door stays open all night, never shut by hand. **Bed fan dead: nobody sleeps in that bed.*** <!-- SAF-14, windows -->
 - [ ] Wipe up any wet floor, and find out why. <!-- NO RULE -->

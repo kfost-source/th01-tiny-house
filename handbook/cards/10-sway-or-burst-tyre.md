@@ -18,9 +18,9 @@
 | Up to 26 mph (12 m/s), already on the road, to the next shelter | 30 mph (48 km/h) | 10 mph (16 km/h) | 5 mph (8 km/h) |
 | **Over 26 mph** | **Do not tow, stop at the first safe place** | | |
 
-**Bends, also without wind:** at least 10 mph under the yellow sign, at a 15 mph sign 5; no sign: 10 mph under the legal limit; never over the table. **The lowest speed counts:** wind, wet road, bend or sign. <!-- sway -->
+**Bends, also without wind:** at least 10 mph under the yellow sign, at a 15 mph sign 5; no sign: at least 10 mph under the legal limit; never over the table. **The lowest speed counts:** wind, bend, sign, or **wet road: 35 mph (56 km/h), 30 mph (48 km/h) in every bend.** <!-- sway -->
 
-- **Slow down before the bend.** Tight and no sign: slower still.* <!-- sway -->
+- **Slow down before the bend,** tight ones more.* <!-- sway -->
 - **Bridges, high banks, passes:** drive by the next stricter line of the table.* <!-- sway -->
 - **Keep off steep side slopes and soft shoulders.** On a side slope of 1 in 4 the house is close to tipping even in a gentle bend.* <!-- sway -->
 - **Strong wind: let trucks pass a full lane away.** Close to one the pull on the big garden window doubles.* <!-- windows -->

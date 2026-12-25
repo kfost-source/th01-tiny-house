@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Handbook: new page for the small can under the dosing machine, emptied every day (DEC-057's report); a wheel fire on the door side means the bed window on the other side; after leaving, sideways out of the smoke; sprouts and shoots always cooked; no raw food from a loop before three clean water tests.
 - Handbook: nobody sleeps in the raised bed, at any temperature, until its smoke door closes itself and has been tried (carbon dioxide behind a shut door, climate); after that, forecast low at least -5 °C with both climate units, 2 °C with one.
 - Handbook: slower bends and street corners in wind (sway study, PR 46), nobody sleeps on ice, packed snow or slick mud even with straps, an anchor may move 30 mm at most in its pull test.
 - Handbook: no frost nights until the bed door closes itself at an alarm and has been tried; new card 14, acid in a drain or the dirty tank; window ladders are for fire, not for wind above 10 m/s; the garden's water goes out before the waste tanks are emptied for a drive.

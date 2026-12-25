@@ -5,7 +5,7 @@ start: "07:00"
 evening:    # the evening before, by daylight; two people share it. The day's own work gets shorter by it
   - {id: boxes, min: [40, 60, 100], text: "Belongings weighed and boxed; table, boxes A, B and F in the truck, two straps each"}
   - {id: panels, min: [14, 24, 40], src: "sim/service S15", text: "Ground panels in while they are DRY: in the morning there is dew"}
-  - {id: machine, min: [10, 20, 40], text: "Dosing machine emptied, acid locked away"}
+  - {id: machine, min: [20, 35, 60], text: "Dosing machine and its can emptied, no acid left aboard; its two legs and diagonal on (eight bolts, 15 minutes)"}
   - {id: crop, min: [10, 20, 40], text: "Ripe things picked, vines tied, mushrooms harvested or cooled"}
   - {id: latches, min: [10, 15, 30], text: "House packed by the loading plan, latches shut"}
   - {id: tanks, min: [8, 13, 20], src: "sim/service J05", text: "Waste tanks empty; after the last shower the water heater's breaker off, so that it cools"}

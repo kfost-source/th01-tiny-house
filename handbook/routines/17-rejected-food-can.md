@@ -1,0 +1,51 @@
+# THE CAN FOR REJECTED PLANT FOOD
+
+> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+
+**The small closed can under the dosing machine may hold acid.** Acid in old dirty water makes a deadly gas. **So never into sink, toilet or shower, and into the dirty tank only by this page.*** <!-- dosing, water, SAF-15 -->
+
+**No soda in the house: no feeding. No can: no acid aboard.*** <!-- dosing -->
+
+## Every day, five minutes; at the latest every second*
+
+Also before the machine runs again after three idle days, and before every new bottle of acid. <!-- dosing -->
+
+1. **Look at the screen first.** An alarm: write it down. **Acid alarm: [page 14](14-plant-food.md) first.** Not idle: wait. Lamp "Can full" on: the part below, not this one. <!-- dosing -->
+2. **Machine off.** Goggles, gloves. Window open or fan on. Pull the can out, lid open, face not over it. Wait until nothing foams. <!-- dosing -->
+3. **Stir first,** then dip a clear cup and test it with a strip for pH 5 to 9. After an alarm or a reset also with the garden's hand meter: **both must show 7 or more.** <!-- dosing -->
+4. **Under 7:** dissolve 4 oz (120 g) of baking soda in 1 pint (½ L) of water, pour it in slowly. Lid open, stir and test again after an hour. **Then still 6 to 7: no more soda, only stir and wait.** Never reaches 7: do not empty, machine stays off, call the maker. <!-- dosing, NO RULE -->
+5. **7 or more:** has the rear dirty tank room? Over 2 gal (8 L) in the can: take the rest out with a jug first. Pour slowly through the funnel beside it, then shut its valve and cap.* <!-- dosing, water -->
+
+- [ ] **FRESH SODA IN: 4 oz (120 g) in 1 pint (½ L) of water. Tick this before every OK.** Forgotten, and the test skipped too: acid gets through.* <!-- dosing -->
+
+6. Lid on, can back until the switch clicks, machine on. **Only now press OK.** It drains about 1 L and is ready. <!-- dosing -->
+
+## The lamp "Can full" is on
+
+**Always treat it as a stuck acid pump.** The machine forgets its alarms.* <!-- dosing -->
+
+1. **From the door, look: floor or drain wet, or you cannot see it: out,** [card 14](../cards/14-acid-in-a-drain.md). All dry: goggles, face shield, gloves. **Acid bottle out first,** shut. <!-- dosing, SAF-15 -->
+2. Empty the can by steps 2 to 5 above, strip **and** hand meter. Fresh soda in, can back. **Do not press OK yet.** <!-- dosing -->
+3. Reset. Bottle still out: watch both acid pumps for two minutes while the screen shows idle. **One turns: machine off, no acid until it is repaired.** <!-- dosing -->
+4. Press OK, let it drain into the can. Test and empty once more, fresh soda in: acid may have waited inside. <!-- dosing -->
+5. Both pumps stood still and the can showed 7 or more: only now the bottle goes back. <!-- dosing -->
+
+**After a power cut in a batch** three cans may come. Fresh soda before each.* <!-- dosing -->
+
+## Cleaning the machine, or telling it that the water is new
+
+**It throws away up to 11 gal (40 L) at one go: into a 16 gal (60 L) tub, not the can. Somebody stays beside it all the time.** The tub has no place in the house yet.* <!-- dosing -->
+
+- [ ] **Hose and both floats over to the tub** (fittings not designed), 4 oz (120 g) of dissolved soda in. <!-- dosing -->
+- [ ] **Cleaning:** acid bottle out before anything else. After an acid alarm only when an ordinary drain has gone into the can and tested 7 or more. 12 gal (45 L) free in the rear dirty tank. <!-- dosing, water -->
+- [ ] **New water:** the acid bottle stays in, so nobody leaves the room. <!-- dosing -->
+- [ ] Afterwards stir and test with the **hand meter,** cleaner bleaches strips. 7 or more: jug by jug through the funnel. <!-- dosing, water -->
+
+## Before a drive
+
+- [ ] Can empty. **The machine's two legs and the diagonal tube back on: eight bolts, about 15 minutes.*** <!-- dosing, SAF-08 -->
+
+**Every month:** rinse the can with water, never with chlorine. Lift both floats: does the machine stop?* <!-- dosing -->
+
+---
+\* provisional, may still change. No chemist has read it. Source: branch `gate3/garden-safe-food`.

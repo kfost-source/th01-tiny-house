@@ -22,30 +22,18 @@
 
 ## Acid, once it may come aboard
 
-- [ ] **Never more than 1 L aboard.*** Goggles, face shield, gloves. Eye rinse filled and tried before any box opens.† <!-- dosing, SAF-15, M-55 -->
+- [ ] **Only acid marked 1 N, never more than 1 L aboard:** stronger, and the soda is not enough.* Goggles, face shield, gloves. Eye rinse filled and tried before any box opens.† <!-- dosing, SAF-15, M-55 -->
 - [ ] **Never chlorine or bleach aboard:** with acid it makes a poison gas.† <!-- SAF-15, M-16 -->
 
 **Alarm "Acid is leaving the bottle"** (the power cut that goes with it is not built)*
 
 1. **Everybody else out of the house.** <!-- SAF-15 -->
 2. From the door of the room, look: **the drain is wet, or you cannot see it? Out at once, [card 14](../cards/14-acid-in-a-drain.md).** <!-- water, SAF-15 -->
-3. Tray wet, or the can for rejected food has no room for 33 L (9 gal): out too, call the maker or a chemist.* <!-- dosing, NO RULE -->
+3. The tray under the can is wet: out too, call the maker or a chemist.* <!-- dosing, NO RULE -->
 4. All dry: goggles, face shield, gloves. Dosing machine off at its breaker, from dry floor. <!-- dosing, NO RULE -->
-5. Close the acid, take the bottle out. **Only then** the power back on. Then test and empty the can, below.* <!-- dosing -->
+5. Close the acid, take the bottle out. **Only then** the power back on. Go on as if the lamp "Can full" were on: [the can](17-rejected-food-can.md).* <!-- dosing -->
 
-## The can for rejected plant food (planned)
-
-**It may hold acid. It never goes straight into the dirty tank.** No baking soda in the house: the dosing machine stays off.* <!-- water, dosing -->
-
-Every three days, after any acid alarm, before every new bottle of acid; 10 minutes:*
-
-1. **Machine off.** Goggles, gloves. Window open or fan on, lid open, face not over it. Wait until nothing foams. <!-- dosing -->
-2. **Stir,** dip a clear cup, test it with a strip for pH 5 to 9. <!-- dosing -->
-3. **Under 7:** stir 4 oz (120 g) of baking soda into a quart (1 L) of lukewarm water, pour it in slowly; it foams, stop and wait. Lid open, stir and test again after an hour. **Then still 6 to 7: no more soda, only stir and wait.** Never reaches 7: do not empty, machine stays off, call the maker. <!-- dosing, water -->
-4. **7 or more:** dirty tank has room? Hold the valve open until the can is empty, let go. <!-- dosing, water -->
-5. Fresh 4 oz (120 g) in a quart (1 L), lid shut, machine on, write down the date. **Not before a move.** <!-- dosing -->
-
-One dose is enough for one bottle of acid only. The feed stops at 15 L (4 gal) in the can: empty it, go on. Rinse it monthly.* <!-- dosing -->
+**What the machine throws away** may hold acid. It goes into its own can, emptied every day: [the can](17-rejected-food-can.md).* <!-- dosing, SAF-15 -->
 
 ## Acid and a move
 

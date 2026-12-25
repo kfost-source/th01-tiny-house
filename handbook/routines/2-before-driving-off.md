@@ -16,7 +16,7 @@
 - [ ] Climate units and hob off. <!-- controls -->
 - [ ] **Garden first:** [its own page](9-garden-on-the-road.md). Tanks pumped down to 25 L (7 gal), **never the water at the roots.*** <!-- controls, guides -->
 - [ ] Knob to Travel. **Water heater's breaker off the evening before; its water still scalds next morning. House water, not the garden's: mild all the way, [page 15](15-water-after-a-move.md); frost possible, [page 11](11-water.md).** **Drinking tank and both waste tanks: waste tanks rinsed, house level to 1° (5/8 in, 17 mm, in a metre), valve open at least 3 minutes and until one minute after the last run, then shut.** Write down the minutes. **Slower than before? A blocked hole: clear it, or do not drive,** also when the gauge shows zero.* <!-- SAF-34, SAF-05, SAF-22, controls, guides -->
-- [ ] Dosing machine and can empty, no acid aboard, tray dry. Refrigerator stays on. <!-- dosing, SAF-15, controls -->
+- [ ] Dosing machine and can empty, its two legs and diagonal on, no acid aboard, tray dry. Refrigerator stays on. <!-- dosing, SAF-15, controls -->
 - [ ] Every latch, vent, skylight, **every window and both doors shut:** one left open to the wind nearly doubles the pull on the garden glass.* <!-- SAF-05, windows -->
 - [ ] Garden window fogged **between** its panes? Its seal has failed: no drive in strong wind or frost until it is replaced.* <!-- windows -->
 
@@ -39,7 +39,7 @@
 **Go**
 
 - [ ] Walk round. Nobody inside, no animal. Every window's light says fully shut, red flaps down.* <!-- SAF-28, windows -->
-- [ ] **55 mph (88 km/h) at most. Bends, ramps: 10 mph under the yellow sign; none: 10 under the legal limit; never over 40 mph (64 km/h). Street corner 10 mph (16 km/h). Wind: slower, card 10. Wet road: 35 mph (56 km/h), 30 mph (48 km/h) in every bend.*** <!-- SAF-03, SAF-30, guides -->
+- [ ] **55 mph (88 km/h) at most. Bends, ramps: 10 mph under the yellow sign; none: at least 10 under the legal limit; never over 40 mph (64 km/h). Street corner 10 mph (16 km/h). Wind: slower, card 10. Wet road: 35 mph (56 km/h), 30 mph (48 km/h) in every bend.*** <!-- SAF-03, SAF-30, guides -->
 - [ ] **Wind: the table on [card 10](../cards/10-sway-or-burst-tyre.md),** forecast and measured, now and every hour on the road.*† <!-- SAF-30, M-45, sway -->
 - [ ] **Something in the road: brake, don't swerve:** it tips without warning.* Read [card 10](../cards/10-sway-or-burst-tyre.md) now. <!-- SAF-30, guides -->
 - [ ] **Anti-lock lamp on: brake gently,** then stop. <!-- SAF-04, NO RULE -->
