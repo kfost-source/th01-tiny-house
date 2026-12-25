@@ -62,6 +62,15 @@
 - **Files:** `cad/route/README.md`, `cad/parity/test-rig/`, `decisions/DEC-026.md`, `tests/test_cad_route.py`.
 - **Checked:** by a separate reviewer, 12 findings, most fixed, the rest listed in DEC-026. The fixes were tested, not reviewed again.
 
+## House drawn from a plan file (2026-12-25)
+
+- **Result:** scripts draw floor, walls, roof, openings, joints and placed parts from one plan file, for a gooseneck or a one-level trailer. Files: `cad/route/plans/README.md`, `cad/route/models/house.py`, `reports/gate-2/house-scripts.md`.
+- **Proven:** on two small made-up bodies, matching in FreeCAD, STEP and Blender without clashes. A reviewer found nine faults in the checks; fixed and tested.
+- **Added:** 24 loose parts with published sizes, `cad/route/devices.yaml`, guesses marked. None is a chosen product.
+- **Unproven:** the real house; Onshape.
+- **Open:** a wall heater that is not sunk into the foam, and its weight (6.4 kg for the example pair, 4 counted); battery packs 483 mm wide, 470 in the plan; the 8,600 mm length limit, now that the shorter gooseneck is chosen.
+- **Next:** a trial of the chosen shorter gooseneck from the layout's plan file.
+
 ## Loose CAD parts (2026-12-24)
 
 - **Result:** 38 equipment and 86 joint part numbers drawn as separate parts, not placed. They match in FreeCAD, STEP and Blender, no clashes. Most equipment is an outline that reserves space, not a design.
