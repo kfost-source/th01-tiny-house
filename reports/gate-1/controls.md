@@ -23,7 +23,7 @@ Description, modes, hand controls and departure list: [software/control/README.m
 
 ## How it was tested
 
-The control logic (`software/control/logic.py`) is run step by step against a simulated house (`sim/controls/house.py`) with rooms, air, two battery halves, tanks, meters that lag 2 seconds, a pressure tank and the hard-wired parts, which can be broken too. 24 rules are checked against the true state of the house, never against its sensors. A test breaks the house once for each rule, to show that the rule can fire.
+The control logic (`software/control/logic.py`) is run step by step against a simulated house (`sim/controls/control_house.py`) with rooms, air, two battery halves, tanks, meters that lag 2 seconds, a pressure tank and the hard-wired parts, which can be broken too. 24 rules are checked against the true state of the house, never against its sensors. A test breaks the house once for each rule, to show that the rule can fire.
 
 **Result: 30,552 cases, 56 break a rule, 3 of them silently** (`sim/controls/run.log`, `matrix.csv`). With no fault, nothing breaks.
 
@@ -193,7 +193,7 @@ As rules with tests, in order of danger: [controls-next.md](controls-next.md).
 
 ## Files
 
-`software/control/`, `sim/controls/` (`run_all.py`, `leaks.py`, results as CSV and logs), `tests/test_controls.py`.
+`software/control/`, `sim/controls/` (`control_faults.py`, `control_leaks.py`, results as CSV and logs), `tests/test_controls.py`.
 
 ## Annex: all 56 cases
 

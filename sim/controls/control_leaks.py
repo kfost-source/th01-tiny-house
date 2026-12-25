@@ -5,7 +5,7 @@ import sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-import run_all as R  # noqa: E402
+import control_faults as R  # noqa: E402
 H, L = R.H, R.L
 RATES = (.05, .1, .2, .3, .5, 1.0, 2.0, 5.0)                                       # L/min; SYS-009 asks for 0.5 and more, shut in 60 s
 PLACES = {"kitchen": "kitchen", "toilet": "toilet", "bath": "bath", "garden": "garden", "between the meters": "tanks", "the drinking tank itself": "tank"}

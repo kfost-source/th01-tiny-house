@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Runs the control logic against the simulated house: every controller dead, frozen or lying, every sensor false, every supply lost.
-python sim/controls/run_all.py [--no-second-opinion]     writes matrix.csv, stories.csv, results.json"""
+python sim/controls/control_faults.py [--no-second-opinion]     writes matrix.csv, stories.csv, results.json"""
 import csv, json, math, random, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 HERE = Path(__file__).parent; sys.path.insert(0, str(HERE))
-import house as H  # noqa: E402
+import control_house as H  # noqa: E402
 L = H.L
 
 ON = {"PWR": {"danger": False, "room_unit": True, "comfort_a": True, "comfort_b": True, "inverter_a": True, "inverter_b": True, "server": True, "fridge": True, "charge": True, "hot_water": True, "hot_clean": True, "hob_ok": True, "starlink": True}, "WTR": {"danger": False, "main_valve": True, "pump": True, **{f"zone_{z}": True for z in L.ZONES}},

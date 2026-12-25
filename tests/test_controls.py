@@ -4,7 +4,7 @@ import copy, csv, sys
 from pathlib import Path
 import pytest
 ROOT = Path(__file__).resolve().parents[1]; sys.path[:0] = [str(ROOT / "sim/controls"), str(ROOT / "software/control")]
-import house as H, run_all as R  # noqa: E402
+import control_house as H, control_faults as R  # noqa: E402
 L = H.L
 def pwr(**k):
     d = {**dict(soc_bms=.9, soc_shunt=.9, frost_amps=0, cap_kwh=15, load_w=150, charge_w=0, volts=53.0), **k}; return {"batt_t_own": 10, "batt_t_ours": 10, "btn_strict": False, "shore_ok": False, "heater_full": True, "hot_tank_t": 61.0, "unit_on_b": False, "ac_on": False, **{f"{n}_{h}": v for n, v in d.items() for h in "ab"}}
@@ -43,8 +43,8 @@ def test_known_gap_leak_while_the_same_tap_is_open():
 
 
 def test_leaks_with_taps_shut_or_open_elsewhere_stop_in_a_minute():
-    """SYS-009, a part of the sweep in sim/controls/leaks.py."""
-    import leaks as K
+    """SYS-009, a part of the sweep in sim/controls/control_leaks.py."""
+    import control_leaks as K
     for state in list(K.STATES)[:4]:                       # blind meters are the last one: a known gap, shown in the sweep
         for place in K.PLACES:
             for taps in K.TAPS[:2]:

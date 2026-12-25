@@ -95,8 +95,8 @@ The fault run must save its results as it goes, so that a stopped run can contin
 
 | # | Rule | Test |
 | --- | --- | --- |
-| 8.1 | Permit only with 23 L in the feed tank and room in the waste tank for the batch and 10%. As built: 104 L usable, stop at 99, a 29 L batch below 66 | Tank at 65 and 67 L |
-| 8.2 | A 95% switch in the waste tank stops P-501 by itself | Water controller dead |
+| 8.1 | Permit only with 23 L in the feed tank and room in the waste tank for the batch and 10%. As built: 104 L usable. The stop is now at 90% full (ICD-07, M-05), before 99 L; the start limit for a batch must be worked out again from it | Just under and just over the new limit |
+| 8.2 | A switch in the waste tank stops P-501 by itself at 90% full, before 95%. It never cuts off the acid rinse | Water controller dead |
 | 8.3 | `alive` from the watchdog relay. `busy` opens: no permit for at least 60 s, read the tank, then decide | Each contact stuck both ways |
 | 8.4 | `busy` closed well past 30 minutes, or water flowing while it is open: alarm. The unit's own alarm is passed on | Same |
 | 8.5 | One delivery per loop a day, kept by the garden's own unit. The backstop relay, 110 L or 22 minutes a day, has cut P-501: tell it, no pump fault. Needs a contact that shows it. Replaces 14 minutes; not final | Relay cut and dead pump, side by side; first day with 90 L |
@@ -112,5 +112,6 @@ The fault run must save its results as it goes, so that a stopped run can contin
 - **2.3 against 3.4 and 1.2:** carbon monoxide and a gas leak want the fans on, smoke wants them off. Here smoke wins every time. Fire engineer.
 - **1.5 in a real fire:** the room unit only moves room air, but it moves smoke. Fire engineer.
 - **The 7 deep-cold cases** should mostly vanish when nobody sleeps there below -20 °C. That is a guess until they are run again: four of them have a pet at home and no person.
+- **8.2, open, overflow with acid:** above 90% there is room for about 10 L. One emergency rinse is about 22.5 L (15 minutes at 1.5 L/min), and a batch of up to 20 L may still be draining. The rinse is never cut off, so where that water goes must be settled by climate, who own the tank.
 - **7.5:** the forecast comes over the internet, which must never be needed. It may only add charge, never spend it.
 - **6.1:** kill times come from the water design and must be checked there.

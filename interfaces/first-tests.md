@@ -6,19 +6,19 @@ Made by `python interfaces/first_tests.py --write`; do not edit. CALCULATED as t
 
 Before anybody touches a switch. The charge rows take **both** halves as equally low; in the house each half sheds by its own charge. Heating counts the backup heater too: with it alone, its battery lasts 16 to 30 hours. **?** = a load it needs has no half or step yet (`loads.yaml`). "Works" says only that every load on the list has power.
 
-| | tap water | plants watered | nutrient feed | fresh air | refrigerator | escape lights | alarms | hot water | cooling | drying | heating | remote messages | plants lit | flush | cooking | frost | garden cooling |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| half A lost | **lost** | works | ? | works | works | works | works | **lost** | **lost** | works | works | **lost** | works | ? | works | works | works |
-| half B lost | **lost** | **lost** | **lost** | works | **lost** | works | works | **lost** | works | **lost** | works | works | works | **lost** | **lost** | works | **lost** |
-| 24 V supply A lost | **lost** | works | ? | works | works | works | works | **lost** | works | works | works | **lost** | works | ? | works | works | works |
-| 24 V supply B lost | **lost** | **lost** | **lost** | works | **lost** | works | works | **lost** | works | works | works | works | works | **lost** | works | works | works |
-| inverter A lost | works | works | ? | works | works | works | works | **lost** | **lost** | works | works | works | works | works | works | works | works |
-| inverter B lost | works | works | ? | works | works | works | works | works | works | **lost** | works | works | works | works | **lost** | works | **lost** |
-| all house power lost | **lost** | **lost** | **lost** | **lost** | **lost** | works | works | **lost** | **lost** | **lost** | works | **lost** | **lost** | **lost** | **lost** | **lost** | **lost** |
-| charge below 45% | ? | works | ? | works | works | works | works | ? | works | works | works | works | works | ? | works | works | works |
-| charge below 35% | **lost** | **lost** | **lost** | works | works | works | works | **lost** | works | **lost** | works | works | **lost** | **lost** | works | works | **lost** |
-| charge below 25% | **lost** | **lost** | **lost** | works | works | works | works | **lost** | **lost** | **lost** | works | works | **lost** | **lost** | **lost** | works | **lost** |
-| charge below 12% | **lost** | **lost** | **lost** | works | works | works | works | **lost** | **lost** | **lost** | works | **lost** | **lost** | **lost** | **lost** | works | **lost** |
+| | tap water | plants watered | nutrient feed | fresh air | air at the bed | refrigerator | escape lights | alarms | hot water | cooling | drying | heating | remote messages | plants lit | flush | cooking | frost | garden cooling |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| half A lost | **lost** | works | ? | works | ? | works | works | works | **lost** | **lost** | works | works | **lost** | works | ? | works | works | works |
+| half B lost | **lost** | **lost** | **lost** | works | ? | **lost** | works | works | **lost** | works | **lost** | works | works | works | **lost** | **lost** | works | **lost** |
+| 24 V supply A lost | **lost** | works | ? | works | ? | works | works | works | **lost** | works | works | works | **lost** | works | ? | works | works | works |
+| 24 V supply B lost | **lost** | **lost** | **lost** | works | ? | **lost** | works | works | **lost** | works | works | works | works | works | **lost** | works | works | works |
+| inverter A lost | works | works | ? | works | ? | works | works | works | **lost** | **lost** | works | works | works | works | works | works | works | works |
+| inverter B lost | works | works | ? | works | ? | works | works | works | works | works | **lost** | works | works | works | works | **lost** | works | **lost** |
+| all house power lost | **lost** | **lost** | **lost** | **lost** | **lost** | **lost** | works | works | **lost** | **lost** | **lost** | works | **lost** | **lost** | **lost** | **lost** | **lost** | **lost** |
+| charge below 45% | ? | works | ? | works | works | works | works | works | ? | works | works | works | works | works | ? | works | works | works |
+| charge below 35% | **lost** | **lost** | **lost** | works | works | works | works | works | **lost** | works | **lost** | works | works | **lost** | **lost** | works | works | **lost** |
+| charge below 25% | **lost** | **lost** | **lost** | works | works | works | works | works | **lost** | **lost** | **lost** | works | works | **lost** | **lost** | **lost** | works | **lost** |
+| charge below 12% | **lost** | **lost** | **lost** | works | works | works | works | works | **lost** | **lost** | **lost** | works | **lost** | **lost** | **lost** | **lost** | works | **lost** |
 
 **Not in this table:** the hand switches (panel to the other inverter, plug-in links), lights in lux, opening the exits, and the eight modes.
 
@@ -44,7 +44,7 @@ First the drops that guard drinking water, then the others. **Floods only if** t
 
 ## M-13: the load list
 
-53 loads, **43 with a gap**; 27 without watts, 24 without a half.
+54 loads, **44 with a gap**; 28 without watts, 25 without a half.
 
 The 21 loads with watts and hours add up to 26.8 kWh/day at full run. That is a ceiling for these, not a day's use: lamps rarely run at their full figure, and the dosing machine's 36 W is an average for a garden of 40 m².
 
@@ -56,6 +56,7 @@ The 21 loads with watts and hours add up to 26.8 kWh/day at full run. That is a 
 | climate | Dehumidifier | real start current |
 | climate | Fresh-air fan 1 | W at 15 and at 7.5 L/s (M-03); Travel |
 | climate | Fresh-air fan 2 | as fan 1 |
+| climate | Bed supply fan, 10 L/s | everything; which half, so that it is not on the same one as a lost air fan |
 | climate | Kitchen hood 95 L/s | watts; lock with the backup heater (M-01) |
 | climate | Shower fan 25 L/s | everything; lock with the backup heater (M-01) |
 | climate | Doorway fan 150 L/s | watts, half; must survive a lost inverter |
