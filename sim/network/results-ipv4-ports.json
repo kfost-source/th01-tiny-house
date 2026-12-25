@@ -1,0 +1,55 @@
+{
+ "files tested": {
+  "router.nft": "96132386a345d8b8",
+  "server.nft": "d207075ef7340471",
+  "start.sh": "bd64efabc2806ad8",
+  "broker.acl": "a94ea83c3976c590",
+  "broker.conf": "3407710968f2692d"
+ },
+ "IPv6 tried": false,
+ "tools": {
+  "kernel": "6.18.44-fc-v5705",
+  "nftables": "nftables v1.0.9 (Old Doc Yak #3)",
+  "nmap": "Nmap version 7.94SVN ( https://nmap.org )",
+  "wireguard-go": "wireguard-go v0.0.20230223",
+  "mosquitto": "mosquitto version 2.0.18"
+ },
+ "all ports": {
+  "guest1 to 10.41.40.2": [],
+  "guest1 to 10.41.20.1": [],
+  "guest1 to 10.41.40.1": [],
+  "guest1 to 10.41.30.11": [],
+  "guest1 to 10.41.10.11": [],
+  "guest1 to 10.41.20.12": [],
+  "camera to 10.41.40.2": [
+   8883
+  ],
+  "camera to 203.0.113.10": [],
+  "server to 10.41.10.11": [],
+  "far to 10.41.40.2": [
+   443
+  ],
+  "far to 10.41.10.11": [],
+  "internet to 100.64.7.2": [],
+  "internet to 100.65.7.2": [],
+  "internet to 10.41.40.2": [],
+  "home1 to 10.41.10.12": [
+   22,
+   53,
+   80,
+   443,
+   554,
+   1883,
+   1884,
+   3389,
+   5353,
+   8080,
+   8123,
+   8883,
+   9000,
+   47808,
+   "and it refused the rest"
+  ]
+ },
+ "verdict": "pass"
+}
