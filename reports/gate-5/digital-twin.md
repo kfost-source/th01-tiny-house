@@ -18,18 +18,21 @@
 | Hookup days when older (10% less sun, battery at 80%) | 134 | 205 | 209 | 181 | 205 |
 | **And eight ground panels, new boards of 2.3 kW** | 278 / 50 / 37 | 220 / 42 / 103 | 216 / 52 / 98 | 359 / 7 / 0 | 309 / 43 / 13 |
 | Hookup days when older | 52 | 117 | 113 | 1 | 26 |
-| **Six and four ground boards,** hookup days (`boards.csv`) | 54 | 122 | 129 | 3 | 27 |
+| **Six and four ground boards,** hookup days (`boards.csv`) | 54 | 122 | 129 | 2 | 27 |
 | 40 kWh instead of 27, six panels: hookup days | 111 | 160 | 177 | 105 | 135 |
 | One battery of 15 kWh, six panels: hookup days | 119 | 185 | 188 | 128 | 169 |
-| **Nights allowed without a hookup,** six panels | 174 | 146 | 153 | 199 | 178 |
-| The same with the ground boards | 213 | 200 | 223 | 360 | 304 |
-| Six panels, older | 122 | 99 | 111 | 132 | 103 |
-| Six panels, 40 kWh | 197 | 172 | 171 | 238 | 210 |
-| Six panels, one battery of 15 kWh | 133 | 85 | 107 | 123 | 72 |
+| **Nights allowed without a hookup,** six panels | 165 | 116 | 134 | 153 | 124 |
+| The same with the ground boards | 201 | 192 | 212 | 356 | 285 |
+| Six panels, older | 81 | 39 | 73 | 70 | 26 |
+| Six panels, 40 kWh | 194 | 164 | 164 | 209 | 187 |
+| Six panels, two modules of 14.3 kWh; older | 172; 96 | 125; 49 | 140; 79 | 164; 79 | 136; 34 |
+| Six panels, one pack of 24.6 kWh; older | 151; 61 | 98; 29 | 119; 59 | 130; 56 | 92; 17 |
+| Six panels, one battery of 15 kWh | 0 | 0 | 0 | 0 | 0 |
 
-- **The ground boards exist on paper only** (`gate2/ground-panels-wet`) and may not be used yet. Strong wind is not counted. Off under 0 °C costs four boards 0 to 3 days. Six boards: 44, 111, 109, 1, 17; two: 75, 140, 151, 21, 53.
-- **Nights use a draft rule** of the climate study that is still being checked: in the half with the rooms' unit 4.5 kWh at 10 °C or warmer, 8 at 7 °C, 9.1 at 5 °C, 10.8 at 2 °C, 12 at 0 °C and 7 above 24 °C; 4.5 to 5 in the other; none in frost. The last 20% is inside these numbers. An aged half holds a tenth less in the cold and has no promise under 7 °C. Near 0 °C the battery is full enough on 0 to 11% of nights with six panels, 12 to 73% with eight boards (Phoenix 97%). Today's rule, in force, allows only 10 °C and warmer: 99, 115, 94, 155 and 147 of those nights have enough on six panels.
-- **Garden:** the smallest one (1.1 kWh of lamps, 1.4 with pumps, a day) gives 0 to 23 g a day on six panels and 38 to 88 g with the ground boards. The plants keep starting over.
+- **The ground boards exist on paper only** (`gate2/ground-panels-wet`) and may not be used yet. Strong wind is not counted. Off under 0 °C costs four boards 0 to 3 days. Six boards: 44, 111, 109, 1, 17; two: 75, 140, 151, 10, 53.
+- **Nights use a draft rule** of the climate study, its table of 25 December, 05:10. Usable kWh above empty in the half with the rooms' unit: 6 at +16 °C or warmer, 6.5 at +10 to +15, 8 at +7, 9 at +5, 11 at +2, 12 at 0, 10 above +24; 6 in the other half; 0.8 more in each, because the battery stops at 20%. None in frost, and none under +7 °C with an aged battery, which also holds a tenth less in the cold. Near 0 °C the battery is full enough on 0 to 3% of nights with six panels. Today's rule, in force, allows only 10 °C and warmer; 98, 89, 83, 116 and 100 of those nights have enough on six panels.
+- **Shoots only** (0.5 kWh a day): 0 to 25 g a day on six panels, 27 to 59 g with the boards, 0 to 3 more hookup days.
+- **Garden:** the smallest one with leaves (1.1 kWh of lamps, 1.4 with pumps, a day) gives 0 to 23 g a day on six panels and 38 to 88 g with the ground boards. The plants keep starting over.
 - **How long a full battery lasts without sun in January,** saving mode, until the first half is at 20%, median: 30, 20, 45, 55 and 51 hours. So 72 hours (SYS-003) is not met.
 - **All heating is on half A here.** Split evenly between the halves, the hookup days with the ground boards fall from 37 to 20 in Denver and 103 to 90 in Minneapolis; with six panels they change by 3 at most.
 
@@ -48,7 +51,9 @@
 
 With the ground boards the order changes from city to city; turning them by hand wins 0 to 7 normal days.
 
-**A pack of 24.6 kWh instead of two modules of 14.3 kWh,** six panels, Denver, Minneapolis, Seattle, Phoenix, Atlanta: 3, 5, 2, 5 and 7 more hookup days a year and 14, 12, 9, 20 and 20 fewer nights. Aged: 5, 8, 3, 4 and 7 days, 7, 13, 15, 19 and 20 nights.
+**A pack of 24.6 kWh instead of two modules of 14.3 kWh,** six panels, Denver, Minneapolis, Seattle, Phoenix, Atlanta: 3, 5, 2, 5 and 7 more hookup days a year and 21, 27, 21, 34 and 44 fewer nights. Aged: 5, 8, 3, 4 and 7 days, 35, 20, 20, 23 and 17 nights.
+
+**Hot water in the saving mode.** The table heats 1.1 kWh of water once a day at noon. The germ rule does not allow that until its six conditions are met. With the water kept hot all day, the panel study (PR 92, its own copy of this model, not rerun here) counts on average 170 hookup days a year over the five cities on six panels, not 148. Its reviewer also found the rooms above 60% humidity for longer than SYS-004 allows on saving days in Minneapolis, Seattle and Atlanta.
 
 ## A year with a post, everybody served
 
@@ -109,22 +114,37 @@ Proposal for the panel and the owner's cards, not in any code. No heater but the
 
 Today's code first warns of cold at 9 °C, which is too late.
 
+## A false smoke alarm in Minneapolis's frost
+
+Nobody home, plugged in at 1,500 W, no diesel heater. After smoke both climate units and all fans stay off until a person at the house resets them. The alarm comes at 20 h. Every one of the 81 days in 2023 to 2025 with an outdoor low under -18 °C ahead was run (`smoke_cold.py`).
+
+| | Shortest time to 5 °C | Nights under 5 °C within 12 h, in three years | Within 24 h | Under 0 °C within 24 h |
+|---|---|---|---|---|
+| Alarm, garden lamps stay on | 6.9 h | 6 | 6 | 0 |
+| Alarm, no garden | 3.6 h | 47 | at least 50 | 4 |
+| **No alarm at all** | **5.0 h** | 6 | 6 | 4 |
+
+- The 9 hours of the controls study are of the right size, but not the shortest: 7 to 9.5 h with a garden, under 4 h without one when the rooms are already cold.
+- With a garden it matters on about two nights a year, none in 2024 and four in 2025. Without one, on about 17 nights a year; days with a low above -18 °C were not run for this, so it can be more.
+- **The deep frost itself is as bad as the alarm.** Under -25 °C the climate units stop by themselves, and the fans go on blowing cold air in. All six nights had a low of -28.6 °C or colder. A quicker reset does not cure that. An empty house needs a heat source that works below -25 °C, or its water drained, or to be elsewhere.
+
 ## Phoenix with the cooling lost
 
-Both climate units dead, battery full, garden lamps off at once, two people at home (`cooling_lost.py`). Rooms start at 24.8 to 27.3 °C. Range over the hottest day, the warmest night and a middle July day of 2023 to 2025.
+Both climate units dead, garden lamps off at once, two people still inside (`cooling_lost.py`). Range over the hottest day and a middle July day of 2023 to 2025, lost at 9, 12 or 15 h; at 22 h also the warmest night. Sun on walls and roof is left out, so the times are a little kind.
 
-| Lost at | What people do | 30 °C after | 32 °C after | Highest in 24 h |
-|---|---|---|---|---|
-| Noon | Shades down, windows shut | 1.3 to 1.8 h | 2.8 to 3.9 h | 38 to 42 °C |
-| Noon | Glass bare, windows shut | 0.8 to 1.2 h | 1.8 to 2.7 h | 42 to 45 °C |
-| Noon | Shades down, windows wide open | 0.4 to 0.5 h | 0.6 to 0.9 h | 39 to 43 °C |
-| 22 h | Shades down, windows shut | 6 to 10 h | 10 to 12 h | 39 to 42 °C, next evening |
-| 22 h | Shades down, windows wide open | 1.4 to 9 h | 7 to 10 h | 41 to 45 °C |
+| Lost | Glass and windows | From 28 °C to 30 °C | From 28 °C to 32 °C | As the working house has it (25 to 27 °C) to 30 °C | Highest in 24 h |
+|---|---|---|---|---|---|
+| By day | Really bare glass, windows shut | **16 to 23 min** | 34 to 56 min | 0.6 to 1.3 h | 43 to 50 °C |
+| By day | Outside screens, windows shut | 31 to 47 min | 1.2 to 2.1 h | 1.3 to 3.5 h | 37 to 42 °C |
+| By day | Outside screens, windows wide open | 11 to 20 min | 25 to 50 min | 0.4 to 0.9 h | 39 to 43 °C |
+| 18 h, dinner being cooked | Outside screens, windows shut | 34 min | 46 to 50 min | 0.8 to 8 h | 40 to 41 °C, next day |
+| 22 h | Outside screens, windows shut | **1.8 to 3.7 h** | 8 to 10 h | 6 to 10 h | 39 to 43 °C, next day |
 
-- **Open windows make it worse until it is cooler outside than inside.** On the hottest nights it never falls under 30 to 32 °C outside. Opened only when it helps, with a fan of 300 L/s, the first night still has 29 to 36 °C inside.
-- **Bed:** as hot as the rooms. Outdoor air from a fan alone brings it to 44 to 49 °C by day. Through a wet pad it stays at 28 to 32 °C and a wet bulb under 24 °C. The pad is a study, not a part of the house.
-- **Leave** after 30 minutes without cooling, or at 30 °C, whichever is first: today's rule holds. A house that is already warm at noon passed 30 °C after 6 minutes. At 22 h there is time, but sleepers must be woken, and the day after is not bearable.
-- **The bedtime charge above 24 °C (7 and 4.5 kWh) covers a hot night with working units, not a dead unit.** From that charge the rooms stay at or under 27.3 °C until 7 h and the half with the rooms' unit ends at 21 to 28%. There is no margin.
+- **Leave:** 30 minutes after the first alarm, or at 30 °C, whichever is first. From a warm house with bare glass the 30 °C comes first. Children, older, ill or pregnant people and pets leave at the first alarm. When the house is at 28 °C or more as the cooling fails, leave now.
+- **Sleepers must be woken when the cooling stops,** not at 30 °C. Nobody shelters at the bed in the heat: it is as hot as the rooms.
+- **The newest control rules fit** (`gate3/controls-2`, f1f3ec2, read, not run here): the first alarm sounds at once when the unit reports a fault, and 200 seconds late when it is silent; the second one sounds without any wait when both room thermometers are over 30 °C. If only one of them is, people leave after the 30 minutes.
+- **Windows:** shut while it is hotter outside, wide open once it is cooler. When the fans are off and the air is stale, open one anyway. On the hottest nights it stays at 30 to 32 °C outside, so open windows do not make the house bearable.
+- **The bedtime charge covers a hot night with working units, not a dead unit.** From 10.8 and 6.8 kWh the rooms stay at or under 27.3 °C until 7 h and the halves end at 38 to 57% (`hot_night.csv`).
 
 ## 72 hours without sun (SYS-003)
 
@@ -148,7 +168,7 @@ Half-minute steps, 5 to 10 seconds around events: the real control code (`softwa
 | Against the older house model | `compare.csv`: electricity within 2.5% in Atlanta, Denver and Seattle, 10% lower in Phoenix, where cooling is split over two machines |
 | Energy balance | Within 1% where no half was cut off. Up to 25% off in runs where a half stands flat for weeks, because each start by hand gives the model energy. Do not use those runs for energy |
 | A measured case | **Not done** |
-| Separate reviews | Seven: first version, year table, water and switch rules, lead battery, off-grid table, levers with garden, night count with the last inputs. The last one matched days and nights exactly with its own code. Findings worked in or stated. **Not reviewed:** the corrections after it, the count with fewer boards, and the sections of this text outside "A year off the grid" |
+| Separate reviews | Eight: first version, year table, water and switch rules, lead battery, off-grid table, levers with garden, night count with the last inputs, lost cooling. The last found the row "glass bare" too kind: the inside blinds were still down. The one on nights matched days and nights exactly with its own code. Findings worked in or stated. **Not reviewed:** the corrections after it, the count with fewer boards, and the sections of this text outside "A year off the grid" |
 
 ## Left out, and which way it errs
 

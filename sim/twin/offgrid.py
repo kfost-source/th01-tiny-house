@@ -51,14 +51,14 @@ def loads(H, A, saving, plants, use=None):
     return lines, hourly, rooms
 
 
-SHELF = {"smallest with food": dict(leaves=1, shoots=1, pumps=.06, climate=.28), "small": dict(leaves=2, shoots=2, pumps=.10, climate=.56)}      # garden/smallest-garden.md (branch gate3/garden-lamps): 54 W a lit shelf at the battery, leaves 12.3 h, shoots 7.4 h, 33 and 60 g on a lit day; extra climate work a winter average
+SHELF = {"shoots only": dict(leaves=0, shoots=1, pumps=.02, climate=.10), "smallest with food": dict(leaves=1, shoots=1, pumps=.06, climate=.28), "small": dict(leaves=2, shoots=2, pumps=.10, climate=.56)}      # garden/smallest-garden.md (branch gate3/garden-lamps): 54 W a lit shelf at the battery, leaves 12.3 h, shoots 7.4 h, 33 and 60 g on a lit day; extra climate work a winter average
 ALIVE_W = .02 * 1000 / 24 + (.22 + .06) * 1000 / 24      # leaves kept alive, pumps in pulses, spread evenly
 
 
 def shelves(hr, g):
     """W for a lit day on the two halves together, hour by hour, lamps round noon."""
     lit = lambda h: np.clip(1 - np.maximum(0, np.abs(hr + .5 - 12.5) - h / 2 + .5), 0, 1); a, b = lit(12.3), lit(7.4)
-    return 54 * (g["leaves"] * a + g["shoots"] * b) + g["pumps"] * 1000 / 24 + g["climate"] * 1000 / 12.3 * a
+    return 54 * (g["leaves"] * a + g["shoots"] * b) + g["pumps"] * 1000 / 24 + g["climate"] * 1000 / (12.3 if g["leaves"] else 7.4) * (a if g["leaves"] else b)
 
 
 def food(state, g, dim, hardy=4):
@@ -77,19 +77,19 @@ def food(state, g, dim, hardy=4):
     return total / len(state)
 
 
-NEED = ([0, 2, 5, 7, 10], [12., 10.8, 9.1, 8., 4.5], [5., 5., 4.5, 4.5, 4.5])      # forecast low, C, and kWh that the half with the rooms' unit and the other one must hold at bedtime, the last 20% INCLUDED; climate study, 2026-12-25 04:51, PROVISIONAL, being checked. Between the steps a straight line; below 0 C nobody sleeps without a hookup
-PROVEN = ([0, 2, 5, 10], [9., 8.5, 7., 4.5], [9., 8.5, 7., 4.5])      # the same if a test shows that the garden unit's heat reaches the bed; 7 at +5 C from the climate study's draft
+NEED = ([0, 2, 5, 7, 10, 15, 16], [12., 11., 9., 8., 6.5, 6.5, 6.], [6.] * 7)      # forecast low, C, and usable kWh above empty that the half with the rooms' unit and the other one must hold at bedtime; climate study, 2026-12-25 05:10, PROVISIONAL. Between the steps a straight line; below 0 C nobody sleeps without a hookup
+HOT_A, STOP = 10., .8      # the same for the rooms' half when the low is over 24 C; and what comes on top in each half because the battery stops at 20% of its label
 AGED = dict(cold=.9, limit=7)      # an aged half holds 10.3 of its 11.4 kWh in the cold; no promise for it under +7 C (climate study)
 
 
 def nights(w, bed, out, joined=False, aged=False):
-    """Nights a year without outside power: enough in both halves at 22 h (over 24 C 7 kWh in the half with the rooms' unit) and no outside power from 22 to 7 h. One joined battery needs the sum. The low is what came, not a forecast."""
+    """Nights a year without outside power: enough in both halves at 22 h (more in heat) and no outside power from 22 to 7 h. One joined battery needs the sum. The low is what came, not a forecast."""
     t = w.temp_air.values; i = np.flatnonzero(w.hour.values == 22); i = i[(i > 0) & (i + 9 < len(t))]; low = np.array([t[k:k + 10].min() for k in i]); own = np.array([not out[k:k + 9].any() for k in i]); y = len(t) / 8766; m = w.month.values[i]; n = lambda q: round(q.sum() / y); near = np.abs(low) <= 2
     c = bed[i - 1] * np.where(aged & (low < 10), AGED["cold"], 1.)[:, None]; least = AGED["limit"] if aged else 0
     def fits(rule):
-        a = np.where(low > 24, 7., np.interp(low, rule[0], rule[1])); b = np.interp(low, rule[0], rule[2]); return own & ((c.sum(axis=1) >= a + b) if joined else (c[:, 0] >= a) & (c[:, 1] >= b))
+        a = np.where(low > 24, HOT_A, np.interp(low, rule[0], rule[1])) + STOP; b = np.interp(low, rule[0], rule[2]) + STOP; return own & ((c.sum(axis=1) >= a + b) if joined else (c[:, 0] >= a) & (c[:, 1] >= b))
     o = fits(NEED); share = lambda q: round(100 * q[near].mean()) if near.any() else ""
-    return dict(nights_off_grid=n(o & (low >= least)), nights_at_10_or_warmer=n(o & (low >= 10)), nights_if_garden_heat_proven=n(fits(PROVEN) & (low >= least)), nights_0_or_warmer=n(low >= 0), nights_7_or_warmer=n(low >= 7), nights_10_or_warmer=n(low >= 10), nights_near_0=n(near), near_0_enough_pct=share(o), near_0_enough_if_proven_pct=share(fits(PROVEN)), january_nights_empty_pct=round(100 * (~own)[m == 1].mean()))
+    return dict(nights_off_grid=n(o & (low >= least)), nights_at_10_or_warmer=n(o & (low >= 10)), nights_0_or_warmer=n(low >= 0), nights_7_or_warmer=n(low >= 7), nights_10_or_warmer=n(low >= 10), nights_near_0=n(near), near_0_enough_pct=share(o), january_nights_empty_pct=round(100 * (~own)[m == 1].mean()))
 
 
 def bridge(load, w, full, joined=False, reserve=RESERVE):
@@ -169,7 +169,7 @@ if __name__ == "__main__":
                 if plants is None and case in ("six roof panels", "and eight boards of 2.3 kW that may stay on in the wet", "and eight on the ground, 30 degrees", "and eight on the ground, 30 degrees, dry days only"):
                     for size, g in SHELF.items():
                         for dim in (False, True):
-                            watts = shelves(hr, g) / 1000 / .98; still = ALIVE_W * g["leaves"] / 1000 / .98; part = np.array([.4, .6]); a = hn[s] + part[:, None] * watts; off = hs[s] + part[:, None] * still; b = hs[s] + part[:, None] * watts if dim else off
+                            watts = shelves(hr, g) / 1000 / .98; still = (ALIVE_W * g["leaves"] if g["leaves"] else g["pumps"] * 1000 / 24) / 1000 / .98; part = np.array([.4, .6]); a = hn[s] + part[:, None] * watts; off = hs[s] + part[:, None] * still; b = hs[s] + part[:, None] * watts if dim else off
                             o, lived, bed2, out2 = year(roof * sun, more * sun, hr, day, a, b, dark=off if dim else None, **k); rows.append(dict(garden=f"{size} garden, lit " + ("until the battery is nearly empty" if dim else "while living normally"), city=s, case=case, **o, **nights(w, bed2, out2), food_g_day=round(food(lived, g, dim)), food_low_g_day=round(food(lived, g, dim, 1))))
                 if case in ("six roof panels", "and eight boards of 2.3 kW that may stay on in the wet", "and eight on the ground, 30 degrees"):
                     for q in range(1, 13): months.append(dict(garden=name, panels=case, city=s, month=q, **{t: round((state[mon == q] == v).sum() / (mon == q).sum() * 100) for v, t in enumerate(("normal_pct", "saving_pct", "hookup_pct"))}))
