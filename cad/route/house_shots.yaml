@@ -11,4 +11,7 @@ shots:
   A evening at the bed: {eye: [-180, 1350, 1900], target: [-2300, 900, 1450], lens: 16, light: evening, exposure: 3.7, words: "Nobody sleeps here until a fire engineer has judged the battery."}
   I outside door side: {eye: [-5200, 9000, 1500], target: [1300, 1073, 700], lens: 34, light: day, exposure: 0.0}
   J outside sun side: {eye: [8200, -7200, 1700], target: [1300, 1073, 700], lens: 34, light: day, exposure: 0.0}
+  L entrance and stairs: {eye: [2160, 1330, 1560], target: [700, 1330, 1250], lens: 17, light: day}
+  M rear end: {eye: [9300, 3900, 1900], target: [4700, 1250, 500], lens: 40, light: day, exposure: 0.0}
+  N roof from the rear: {eye: [7600, -3200, 5200], target: [1500, 1073, 2400], lens: 32, light: day, exposure: 0.0}
   K from above without roof: {eye: [1160, 1072, 14500], target: [1160, 1073, 0], lens: 46, light: day, exposure: 0.3, without: [Roof, roof panel, Skylight, TH01-SHL-ROF, TH01-SHL-SKY, "Outside angle 60 x 60 x 1.5, roof", "Inside angle 40 x 40 x 2, roof", shelf over the bath, air exchanger, preheater, straight duct, silencer, flat duct]}

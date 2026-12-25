@@ -8,11 +8,12 @@ import os
 import yaml
 from spec import HERE, Model
 from build123d import Location
-from models import bath, bed, dosing_hold, dosing_machine, floor_battery, garden, garden_fittings, garden_pipes, house, kitchen, ladder_parts, living, openings, stairs, trailer
+from models import bath, bed, dosing_hold, dosing_machine, fixtures, floor_battery, garden, garden_fittings, garden_pipes, house, kitchen, ladder_parts, living, openings, outside, stairs, trailer
 TAKES = ("root trays, vines above", "stacked shelves", "low shelves", "garden glass front", "dosing machine", "machine mount bars", "rear guard bar", "garden tanks", "garden tanks 2", "can for rejected batches")
-LIBRARY = (kitchen, garden_fittings, living, bed, bath, stairs)            # realistic groups; TH01_PLAIN=1 leaves their blocks as they are
+LIBRARY = (kitchen, garden_fittings, living, bed, bath, stairs, fixtures, outside)      # realistic groups; TH01_PLAIN=1 leaves their blocks as they are
 BAY = 45                                   # mm from the outside of the power bay to the block of its equipment
 LESS = ("TH01-GRW-LED-3301-A", "TH01-GRW-SUN-3411-A", "TH01-GRW-SUN-3412-A")      # the rack's outline of the lamps, which garden_fittings draws, and its two plain pipes, which garden_pipes draws
+LESS += outside.LESS      # outlines of the wheels and of the garden window's frame
 
 
 def changed(plan):
@@ -64,6 +65,7 @@ def model(p):
         if q.description == "entrance cupboard": q.shape = house.minus(q.shape, [behind])
     for q in more:
         q.at = [None if a is None else b.home * a for a in q.at]; q.states = {k: [None if a is None else b.home * a for a in v] for k, v in q.states.items() if k in states}
+    if not os.environ.get("TH01_PLAIN"): frame = [q for q in frame if q.number not in LESS]
     road = b.home * Location((0, 0, -plan["body"]["floor_above_road"]))
     for q in under: q.at = [road * a for a in q.at]
     print("\n".join(f"note: {n}" for n in b.notes)); return Model(os.environ.get("TH01_NAME") or "house_detail", keep + more + under + frame, states, getattr(b, "rules", []))

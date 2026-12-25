@@ -1,0 +1,53 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# What one sees from outside: roof panels with their mounts, rear steps, outdoor units, wheels, rear lamps, number plate, frame of the garden window. mm, plan axes. Read by models/outside.py.
+# Outer sizes are the plan's blocks (floor plan 5). Every size without a source word is ASSUMED. Bought things are our own simplified drawings. Nothing here is shown to be strong, tight or legal.
+plan: gooseneck-7400
+blocks:              # last read from floor plan 5, 5844de14; the plan file wins when it is there
+  roof panel far 1: [-2516, -462, 1143, 2235, 2600, 2635]
+  roof panel far 2: [-452, 1602, 1143, 2235, 2600, 2635]
+  roof panel sun 1: [-2516, -462, -64, 1028, 2600, 2635]
+  roof panel sun 2: [-452, 1602, -64, 1028, 2600, 2635]
+  roof panel far 3: [1612, 3666, 1143, 2235, 2600, 2635]
+  "roof panel rear, crosswise": [3675, 4767, 46, 2100, 2600, 2635]
+  rear steps: [2490, 3240, 860, 1520, 0, 110]
+  top plate at the glass door: [2490, 2740, 860, 1520, 562, 582]
+  "drip tray, lower unit": [4823, 5193, 1560, 2280, -30, -5]
+  "drip tray, upper unit": [4823, 5193, 1560, 2280, 600, 630]
+  "outdoor unit, rear": [4823, 5193, 1560, 2280, 0, 495]
+  "outdoor unit, rear, upper": [4823, 5193, 1560, 2280, 645, 1140]
+  "tail lamp, sun side": [5010, 5193, -60, 90, -285, -185]
+  "tail lamp, door side": [5010, 5193, 2056, 2206, -285, -185]
+  number plate and lamp: [5008, 5020, 920, 1226, -345, -190]
+  rear marker lamps: [4816, 4841, -120, 2266, 2415, 2440]
+roof:                # sim/roof-mounts/mounts.py and roof-panel-mounts.md of gate2/roof-mounts-test-load 2f64bfac, DEC-044: 15 hat strips of glass fibre 1 mm, 25 high, 20 top, 20 feet; first lines 40 and 110 from each end; glue 4 or more, 10 wide; 12 stainless wires of 2.5 across, one in each wide space; low side strips 40 x 2
+  kg: 7.3            # SOURCED there, thin flexible panel of 430 W with 12 x 12 half cells
+  t: 3               # ASSUMED
+  over: 2.3          # hats start above the leg of the roof's edge angle (1.5) and the foot of the skylight's curb (2), a bed of filler under them; chosen here
+  hat: {top: 20, high: 25, foot: 20, t: 1, ends: [40, 110], n: 15}
+  glue: {t: 5, wide: 10}
+  side: {wide: 40, t: 2, beside: 3}
+  wire: {d: 2.5, out: 34}
+  box: [110, 60, 14]                 # junction box
+  no_wires: ["roof panel rear, crosswise"]        # OPEN: only 9 mm lie between it and panel far 3, a wire's end needs 45
+steps: {treads: 3, tread: 30, leg: 22, home: [2545, -110], plate_home: [2326, -110, -590], top: -228, kg: {tread: 2.2, side: 1.2, plate: 3}}      # packet 750 x 660 x 110 and top plate 250 x 660 x 20, 8 below the floor: floor plan 5. Three treads, folding legs: chosen here
+unit: {deep: 270, kg: 24.8, fan: 210, sheet: 1.2, foot: [30, 4], arm: [40, 30, 3], plate: 100, tray: 1.5}      # 720 x 270 x 495 and 24.8 kg SOURCED (reports/gate-1/climate-units.md, an example type). Fan, grille, wall arms, blocks under the feet ASSUMED
+wheel: {rim_wide: 178, sheet: 8, groove: [9, 9], lugs: 8, circle: 165, hub: 124}      # tyre and rim size: cad/route/trailer.yaml. 8 bolts on 165 mm (6.5 in) are usual for this axle class, ASSUMED
+lamp: {housing: 45, lens: 14}
+plate: {t: 1.5, lamp: [70, 9, 24]}
+marker: {n: 5, size: [22, 95, 22]}
+window: {bead: 18}
+wall: {proud: 2.2}     # the shell's outside angles stand up to 2 proud of the skin
+hatch: {gap: 4, t: 40, seal: 12, latch: [90, 34, 3], kg: 4.5}      # bay hatch, hinged at the top; how it opens and seals is not designed
+grille: {border: 22, t: 10, step: 18, slot: 10, names: [exchanger outlet, hood air flap, hood outlet, bed air intake]}      # weather grilles over the plan's holes in the walls; free area and rain not checked
+openings:            # last read from floor plan 5; the plan file wins when it is there
+  bay hatch: {side: far, u: [2246, 3046], v: [1450, 2350]}
+  exchanger outlet: {side: sun, u: [860, 1010], v: [2200, 2350]}
+  hood air flap: {side: far, u: [360, 860], v: [2075, 2295]}
+  hood outlet: {side: far, u: [3866, 3986], v: [2270, 2390]}
+  bed air intake: {side: far, u: [120, 340], v: [2350, 2400]}
+body: {length: 4676, width: 2146}
+not_drawn:
+  - ["Two lengthwise wires of each roof panel, all wires of the crosswise one, wire screws, panel cables", "their ends have no agreed place"]
+  - ["Amber front and side marker lamps, reflectors, tape", "asked for by law on a trailer this wide, no place in the plan yet"]
+  - ["Handrail of the rear steps, latches, feet", "not designed"]
+  - ["Pipes and drains of the outdoor units", "no way agreed"]
