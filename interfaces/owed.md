@@ -14,7 +14,7 @@ Sizes only from [ICD-14](ICD-14-floor-battery.md), section 1.
 | Cells | Gas, Pack | Its figures for the MG read by a second person (one battery 2,800 to 5,500 L) | N-09 |
 | Pack, Gas, Fire | Guides | **HZ-72, duct blocked at night:** the open frame with the duct on the battery's own valves drawn, second mouth and repeated blow test tried. With a blocked low run no way out can be shown. Until then nobody sleeps aboard with this pack | ICD-14 |
 | Cells, Pack | Shell, Fire | A heat run for the 41 mm fire floor with both batteries burning and 10 mm of air over it instead of 20; a tire fire of 60 minutes | ICD-14 |
-| Electrical, Pack | Shell, Build | **Where the battery leads come up:** x 2,250 to 2,480 under the power bay, or ahead of x 2,144, outside the 0.6 m round the battery, with longer live leads. Not over the fire floor, x 2,584 to 3,732. Two leads a battery, each in a gas-tight steel sleeve | ICD-14 |
+| Electrical, Pack | Shell, Build | **Yes or no to the leads' holes of plan 5:** x 2,258 to 2,482, y 1,678 to 1,767, inside the 0.6 m round the battery; the power bay's front foot at x 2,205 has to move off the first. Each lead in a gas-tight steel sleeve | ICD-14 |
 | Plumbing | Pack, Fire | A tray under the drinking tank, which stands above the battery; the rear dirty tank from x 3,775 where the gas pipes pass | ICD-14 |
 | Pack, Electrical | Controls | **A new place for the wired gas sensor:** the open frame holds no gas for it and the battery tells its faults by data only | N-53 |
 | Gas | Fire, Pack | Its sums for both batteries as one fire: twice 2,800 to 5,500 L and twice 190 to 420 g of hydrogen fluoride; the bay's openings counted again for one place | ICD-14 |
@@ -88,15 +88,19 @@ Program and drawing; the rules exist.
 | Requirements, Controls, Guides | Anchors | The newest wind limits, forecast and real gust as two numbers ([list](wind-limits.md)) | M-45 |
 | Garden, Interior, Plumbing, Electrical, Anchors, Layout, Controls, Climate, Air | Shell, Build, Weight | Yes or a correction to each of their lines in the [fixing points](fixing-points.md): places set for them, the things without a place, plates that meet a hole or each other. Before the panels are ordered | ICD-09 |
 | Shell | Windows | What the side rails of the sun rollers at garden window and skylight are screwed to: a solid glass-fibre strip in the hole's side edges (Windows' proposal) or the window's frame. Until then not out above 10 m/s | ICD-09 |
-| Layout | Air | Plan 4 must confirm the preheater over the bath, box x 20 to 312, y 1,160 to 1,452: 13 mm free above it and 0.3 m to the next bend are not shown | ICD-09 |
+| Layout | Air | The plan must confirm the preheater over the bath, box x 20 to 312, y 1,160 to 1,452: 13 mm free above it and 0.3 m to the next bend are not shown | ICD-09 |
 | Climate | Air, Interior | A second bed fan: place and weight, if there is one. Air has one | ICD-09 |
-| Shell | Garden, Plumbing | **One or two long floor plates of 6 mm in place of Garden's A to H:** about 5.3 kN a bolt if it sits 100 mm from the edge and 250 from the next. Garden's bolts stand 50 to 80 mm apart in places, so they have to be counted as groups; loads along the floor | ICD-09 |
+| Shell | Garden, Plumbing | **The two long floor plates run once** (6 mm, 27 kg, or 8 mm, 36): four spots near or over 5.3 kN; do middles of bolt groups or nearest bolts count; loads along the floor | ICD-09 |
 | Garden | Interior, Layout | Dosing machine: diagonal tube for the road and corner joint of three pins drawn; y 600 to 680 free at its feet, where bench, table and can stand on the road | ICD-01 |
-| Controls, Electrical | Garden | **DEC-057:** the 33 L check and the wired level switch move to the machine's can; a second float and a valve switch cut its 24 V | ICD-07 |
-| Plumbing, Garden | Shell | How the two long garden tanks are held down at the wall side; stops at both ends of the narrow one | ICD-09 |
-| Controls | Network, Layout | A place for the control cabinet, proposed next to the power bay, and another for the alarm panel by the entrance door | ICD-07 |
+| Controls, Electrical | Garden | **DEC-057:** the 33 L check goes, 45 L free in the waste tank before cleaning comes in; float at 9 L stops P-501; float at 13 L and a switch under the can shut the hose's valve and cut the 24 V, with hand reset and lamp. The relay is on no wiring plan, no valve is chosen | ICD-07 |
+| Plumbing | Garden, Shell | Yes or no to the new places: tank ties x 2,270, 2,725, 3,055, long tanks' rings x 1,700 and 1,900, vessels y 355 and 680. How the long tanks are held at the wall side; stops of the narrow one | ICD-09 |
+| Weight | Garden, Shell | The long floor plates, 27 or 36 kg, are in no weight list | ICD-09 |
+| Controls | Network, Layout | Yes or no to the control cabinet's place in plan 5, over the cleaning cupboard, z 1,995 to 2,440; a place for the alarm panel by the entrance door | ICD-07 |
 | Shell | Electrical, Interior | A value for one continuous plate behind power bay, kitchen, hob, fridge and food drawers | ICD-09 |
-| Layout | Pack, Plumbing | Plan 4 still draws the two older battery halves, the greywater tank ahead of the axles with drains at x 2,345 to 2,405, the battery cable at x 3,820, and the gas pipes at x 4,840 to 4,920, y 110 to 320. DEC-055 has one place, the rear dirty tank from x 3,775, no drain between 2,540 and 3,760, and pipes at x 4,960 and 5,095 | ICD-14 |
+| Layout | Pack, Gas | Plan 5 draws the gas pipes at x 4,840 to 4,920, y 110 to 320; DEC-055 has them at x 4,960 and 5,095 | ICD-14 |
+| Garden | Plumbing, Shell, Layout | **Long floor plate 2 lies over the rear tank's drain at x 3,800, y 400;** plate 1's step must move from x 2,273 to 2,233, because plan 5 moved the wheels 40 mm forward | ICD-09 |
+| Layout | Garden, Shell | **The front load ring at x 2,455, y 880 lies in the gap between both long floor plates** and touches both: move it to y 1,010 or more, or bolt it to one of them | ICD-09 |
+| Layout, Garden | Plumbing | Garden tray's floor hole: plan 5 has x 4,250, Garden asks for about 4,200; the can x 4,300 to 4,640 against 4,250 to 4,590 | ICD-01 |
 | Layout, Interior | Shell | The eye rinse, 27 kg, hangs in front of the window with nothing behind it | ICD-09 |
 | Shell | Anchors | Bed ladder: 2.4 kN on a lower bolt if the foot slides, 1.9 allowed; the plate of 240 x 250 being run. Is shear in the bath's 1.55 kN | ICD-09 |
 | Anchors | Shell, Fire | Bath ladder drawn with rows 0.60 m apart, lower row z 225, hooks at 200 mm; bed bolts at 125 and 375 mm or 100 and 350, one of them | ICD-09 |

@@ -36,6 +36,6 @@ def test_a_plate_is_worth_less_near_a_hole_or_another_plate():
 
 
 def test_what_stands_on_a_shared_plate_names_one_that_exists():
-    names = {i["n"][13] for i in D["items"] if i["n"].startswith("Shared plate ")}; assert names == set("ABCDEFGH")
+    names = {i["n"].split()[3].strip(",") for i in D["items"] if i["n"].startswith("Long floor plate ")}; assert names == {"1", "2"}
     for i in D["items"]:
-        if "stands" in i: assert set(str(i["stands"]).replace(" and ", "").replace(" to ", "")) <= names, i["n"]
+        if "stands" in i: assert set(str(i["stands"]).split(" and ")) <= names, i["n"]
