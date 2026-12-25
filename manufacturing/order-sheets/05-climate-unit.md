@@ -14,7 +14,7 @@ One wall-mounted heat pump, 9,000 Btu/h, 115 V, outdoor and indoor part, with un
 | | Value | How firm |
 | --- | --- | --- |
 | Kind | 9,000 Btu/h, 115 V, heats down to -25 °C | Decided at concept level, DEC-029. One shop page says that the Gree stops at -20 |
-| Model | climate's list has the Gree Livo LIV09HP115V1R32A for the rooms (R-32; outdoors 555 x 732 x 330 mm, 34 kg); the floor plan draws an ACiQ EZ-09Z (R-454B) in both places. **The sizes below are the ACiQ's.** Both refrigerants burn a little | **OPEN** |
+| Model | ACiQ EZ-09Z, R-454B, a refrigerant that burns a little | Chosen (DEC-029), climate still confirms. The parts list also has a Gree Livo for the rooms; the sizes below are the ACiQ's |
 | Outdoor part | about 495 x 720 x 270 mm; 330 mm deep as drawn at the front with air behind it | SOURCED, dealer |
 | Indoor part | about 292 x 729 x 200 mm | SOURCED, dealer |
 | Set | about 36 kg by the maker's sheet, 46 kg packed | SOURCED |

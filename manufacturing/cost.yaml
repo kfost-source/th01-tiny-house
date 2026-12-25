@@ -31,7 +31,7 @@ lines:
   - {name: "Battery frame and shield, power bay", module: house, usd: [1800, 3500, 7000], label: ASSUMED, basis: "judgment; fire parts may grow"}
   - {name: "Air ducts, fans, dampers, line sets", module: house, usd: [1000, 2000, 4000], label: ASSUMED, basis: "judgment"}
   - {name: "Kitchen, bath, furniture, linings, bed", module: house, usd: [8000, 15000, 30000], label: ASSUMED, basis: "judgment; light boards cost more than plywood"}
-  - {name: "Extinguishers, more alarms, anchors, straps, panel store", module: house, usd: [1200, 2500, 5000], label: ASSUMED, basis: "judgment; anchors are not designed"}
+  - {name: "Extinguishers, more alarms, anchors, straps, panel store", module: house, usd: [1200, 2500, 5000], label: ASSUMED, basis: "judgment; anchors are not designed. Holds one set of six anchors; every further place where the house stays needs its own, about $300, ASSUMED"}
   - {name: "Racks, trays, pumps, garden front, mushroom boxes", module: garden, usd: [3500, 6500, 13000], label: ASSUMED, basis: "judgment"}
   - {name: "Nutrient Dosing Machine", module: dosing, usd: [13000, 18450, 26000], label: SOURCED, basis: "its own project estimates about $18,450 for one prototype, work included, https://github.com/kfost-source/nutrient-dosing-machine"}
   - {name: "Dosing bay, tray, mounts, level unit, first chemicals", module: dosing, usd: [500, 1100, 2500], label: ASSUMED, basis: "judgment"}

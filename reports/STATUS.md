@@ -418,6 +418,7 @@
 - **Ground anchors and electricity:** everything off, measure, then switch on and measure from inside. **It cannot be done with today's drawing: red switch and start button are outside.** The first time is a test with the electrician (step R11, before anyone sleeps in the house), and after anchors the house is aired through the open door without power. Electrical's judgement, read by its reviewer: 12 V direct, 5 V alternating; low is no proof. Needs a main switch in reach from inside and a fixed meter.
 - **Refrigerator:** Dometic NRX 80E, niche 590 mm deep.
 - **Order sheets:** ten, in `manufacturing/order-sheets/`, none to be sent. No shop could quote fully from any of them yet. Largest gaps: track width, the neck's foot, a hub, rim and tyre for a burst neighbour. Read by a separate reviewer, 12 findings, worked in, not read again.
+- **Products for empty lines:** 72 more read in `bom/candidates.md`, weights that differ in `bom/weights-found.md`. Owners pick; nothing is chosen. The deciding values of eight were read a second time (one was wrong: a hot-water valve bears only 65 °C on direct current), the rest once. None found: a bed-side carbon dioxide alarm, linked alarms for vehicles, a fast hot-water trip at 46 °C, a battery driver with a stated torque.
 - **Next:** battery low in the floor replaces the two wall units in steps and bill once it has figures; still to be copied to the owner's computer.
 
 ## Parts that may disappear, and a lead battery (2026-12-25)
