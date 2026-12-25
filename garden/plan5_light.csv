@@ -1,0 +1,721 @@
+case,site,month,glass,vines_mol,trays_mol
+"plan 5, skylight 1.65, door edge in",Denver,1,south,11.276,6.565
+"plan 5, skylight 1.65, door edge in",Denver,2,south,13.396,8.829
+"plan 5, skylight 1.65, door edge in",Denver,3,south,11.133,7.652
+"plan 5, skylight 1.65, door edge in",Denver,4,south,7.891,6.529
+"plan 5, skylight 1.65, door edge in",Denver,5,south,6.077,4.281
+"plan 5, skylight 1.65, door edge in",Denver,6,south,5.533,3.27
+"plan 5, skylight 1.65, door edge in",Denver,7,south,5.761,3.65
+"plan 5, skylight 1.65, door edge in",Denver,8,south,6.964,5.887
+"plan 5, skylight 1.65, door edge in",Denver,9,south,10.477,7.823
+"plan 5, skylight 1.65, door edge in",Denver,10,south,12.915,9.221
+"plan 5, skylight 1.65, door edge in",Denver,11,south,12.418,7.64
+"plan 5, skylight 1.65, door edge in",Denver,12,south,11.744,6.488
+"plan 5, skylight 1.65, door edge in",Denver,1,sky,0.161,0.883
+"plan 5, skylight 1.65, door edge in",Denver,2,sky,0.205,1.086
+"plan 5, skylight 1.65, door edge in",Denver,3,sky,0.259,1.622
+"plan 5, skylight 1.65, door edge in",Denver,4,sky,0.337,2.868
+"plan 5, skylight 1.65, door edge in",Denver,5,sky,0.468,4.979
+"plan 5, skylight 1.65, door edge in",Denver,6,sky,0.671,7.057
+"plan 5, skylight 1.65, door edge in",Denver,7,sky,0.586,6.562
+"plan 5, skylight 1.65, door edge in",Denver,8,sky,0.359,3.585
+"plan 5, skylight 1.65, door edge in",Denver,9,sky,0.26,1.896
+"plan 5, skylight 1.65, door edge in",Denver,10,sky,0.187,1.032
+"plan 5, skylight 1.65, door edge in",Denver,11,sky,0.153,0.825
+"plan 5, skylight 1.65, door edge in",Denver,12,sky,0.144,0.674
+"plan 5, skylight 1.65, door edge in",Denver,1,other,0.01,0.055
+"plan 5, skylight 1.65, door edge in",Denver,2,other,0.016,0.082
+"plan 5, skylight 1.65, door edge in",Denver,3,other,0.018,0.095
+"plan 5, skylight 1.65, door edge in",Denver,4,other,0.022,0.138
+"plan 5, skylight 1.65, door edge in",Denver,5,other,0.021,0.223
+"plan 5, skylight 1.65, door edge in",Denver,6,other,0.021,0.226
+"plan 5, skylight 1.65, door edge in",Denver,7,other,0.021,0.235
+"plan 5, skylight 1.65, door edge in",Denver,8,other,0.025,0.178
+"plan 5, skylight 1.65, door edge in",Denver,9,other,0.02,0.112
+"plan 5, skylight 1.65, door edge in",Denver,10,other,0.016,0.087
+"plan 5, skylight 1.65, door edge in",Denver,11,other,0.012,0.06
+"plan 5, skylight 1.65, door edge in",Denver,12,other,0.009,0.046
+"plan 5, skylight 1.65, sun edge in",Denver,1,south,11.297,6.569
+"plan 5, skylight 1.65, sun edge in",Denver,2,south,13.294,8.76
+"plan 5, skylight 1.65, sun edge in",Denver,3,south,11.177,7.691
+"plan 5, skylight 1.65, sun edge in",Denver,4,south,7.972,6.526
+"plan 5, skylight 1.65, sun edge in",Denver,5,south,6.119,4.328
+"plan 5, skylight 1.65, sun edge in",Denver,6,south,5.56,3.219
+"plan 5, skylight 1.65, sun edge in",Denver,7,south,5.785,3.678
+"plan 5, skylight 1.65, sun edge in",Denver,8,south,6.982,5.834
+"plan 5, skylight 1.65, sun edge in",Denver,9,south,10.526,7.82
+"plan 5, skylight 1.65, sun edge in",Denver,10,south,13.003,9.23
+"plan 5, skylight 1.65, sun edge in",Denver,11,south,12.429,7.663
+"plan 5, skylight 1.65, sun edge in",Denver,12,south,11.816,6.45
+"plan 5, skylight 1.65, sun edge in",Denver,1,sky,0.126,0.88
+"plan 5, skylight 1.65, sun edge in",Denver,2,sky,0.152,1.085
+"plan 5, skylight 1.65, sun edge in",Denver,3,sky,0.204,1.594
+"plan 5, skylight 1.65, sun edge in",Denver,4,sky,0.25,2.808
+"plan 5, skylight 1.65, sun edge in",Denver,5,sky,0.308,4.755
+"plan 5, skylight 1.65, sun edge in",Denver,6,sky,0.378,7.0
+"plan 5, skylight 1.65, sun edge in",Denver,7,sky,0.373,6.337
+"plan 5, skylight 1.65, sun edge in",Denver,8,sky,0.251,3.453
+"plan 5, skylight 1.65, sun edge in",Denver,9,sky,0.223,1.817
+"plan 5, skylight 1.65, sun edge in",Denver,10,sky,0.16,1.048
+"plan 5, skylight 1.65, sun edge in",Denver,11,sky,0.127,0.818
+"plan 5, skylight 1.65, sun edge in",Denver,12,sky,0.109,0.664
+"plan 5, skylight 1.65, sun edge in",Denver,1,other,0.009,0.056
+"plan 5, skylight 1.65, sun edge in",Denver,2,other,0.011,0.078
+"plan 5, skylight 1.65, sun edge in",Denver,3,other,0.014,0.095
+"plan 5, skylight 1.65, sun edge in",Denver,4,other,0.022,0.131
+"plan 5, skylight 1.65, sun edge in",Denver,5,other,0.02,0.214
+"plan 5, skylight 1.65, sun edge in",Denver,6,other,0.021,0.222
+"plan 5, skylight 1.65, sun edge in",Denver,7,other,0.021,0.237
+"plan 5, skylight 1.65, sun edge in",Denver,8,other,0.021,0.165
+"plan 5, skylight 1.65, sun edge in",Denver,9,other,0.018,0.113
+"plan 5, skylight 1.65, sun edge in",Denver,10,other,0.013,0.091
+"plan 5, skylight 1.65, sun edge in",Denver,11,other,0.011,0.054
+"plan 5, skylight 1.65, sun edge in",Denver,12,other,0.009,0.044
+"plan 5, skylight 1.72",Denver,1,south,11.167,6.523
+"plan 5, skylight 1.72",Denver,2,south,13.383,8.761
+"plan 5, skylight 1.72",Denver,3,south,11.244,7.689
+"plan 5, skylight 1.72",Denver,4,south,7.994,6.596
+"plan 5, skylight 1.72",Denver,5,south,6.129,4.33
+"plan 5, skylight 1.72",Denver,6,south,5.556,3.284
+"plan 5, skylight 1.72",Denver,7,south,5.763,3.687
+"plan 5, skylight 1.72",Denver,8,south,6.981,5.924
+"plan 5, skylight 1.72",Denver,9,south,10.528,7.856
+"plan 5, skylight 1.72",Denver,10,south,13.071,9.199
+"plan 5, skylight 1.72",Denver,11,south,12.487,7.615
+"plan 5, skylight 1.72",Denver,12,south,11.787,6.535
+"plan 5, skylight 1.72",Denver,1,sky,0.157,0.932
+"plan 5, skylight 1.72",Denver,2,sky,0.192,1.114
+"plan 5, skylight 1.72",Denver,3,sky,0.241,1.661
+"plan 5, skylight 1.72",Denver,4,sky,0.303,2.867
+"plan 5, skylight 1.72",Denver,5,sky,0.464,5.098
+"plan 5, skylight 1.72",Denver,6,sky,0.64,7.197
+"plan 5, skylight 1.72",Denver,7,sky,0.542,6.673
+"plan 5, skylight 1.72",Denver,8,sky,0.352,3.655
+"plan 5, skylight 1.72",Denver,9,sky,0.253,1.905
+"plan 5, skylight 1.72",Denver,10,sky,0.189,1.064
+"plan 5, skylight 1.72",Denver,11,sky,0.142,0.844
+"plan 5, skylight 1.72",Denver,12,sky,0.124,0.722
+"plan 5, skylight 1.72",Denver,1,other,0.012,0.056
+"plan 5, skylight 1.72",Denver,2,other,0.013,0.074
+"plan 5, skylight 1.72",Denver,3,other,0.022,0.099
+"plan 5, skylight 1.72",Denver,4,other,0.02,0.154
+"plan 5, skylight 1.72",Denver,5,other,0.029,0.221
+"plan 5, skylight 1.72",Denver,6,other,0.027,0.235
+"plan 5, skylight 1.72",Denver,7,other,0.029,0.243
+"plan 5, skylight 1.72",Denver,8,other,0.023,0.195
+"plan 5, skylight 1.72",Denver,9,other,0.018,0.117
+"plan 5, skylight 1.72",Denver,10,other,0.015,0.093
+"plan 5, skylight 1.72",Denver,11,other,0.01,0.06
+"plan 5, skylight 1.72",Denver,12,other,0.012,0.049
+"plan 5, skylight 1.65, window 2.78",Denver,1,south,11.991,7.052
+"plan 5, skylight 1.65, window 2.78",Denver,2,south,14.273,9.565
+"plan 5, skylight 1.65, window 2.78",Denver,3,south,11.853,8.498
+"plan 5, skylight 1.65, window 2.78",Denver,4,south,8.361,7.282
+"plan 5, skylight 1.65, window 2.78",Denver,5,south,6.492,4.698
+"plan 5, skylight 1.65, window 2.78",Denver,6,south,5.905,3.622
+"plan 5, skylight 1.65, window 2.78",Denver,7,south,6.142,4.034
+"plan 5, skylight 1.65, window 2.78",Denver,8,south,7.431,6.522
+"plan 5, skylight 1.65, window 2.78",Denver,9,south,11.304,8.652
+"plan 5, skylight 1.65, window 2.78",Denver,10,south,14.088,10.209
+"plan 5, skylight 1.65, window 2.78",Denver,11,south,13.092,8.331
+"plan 5, skylight 1.65, window 2.78",Denver,12,south,12.487,6.842
+"plan 5, skylight 1.65, window 2.78",Denver,1,sky,0.141,0.88
+"plan 5, skylight 1.65, window 2.78",Denver,2,sky,0.17,1.073
+"plan 5, skylight 1.65, window 2.78",Denver,3,sky,0.216,1.6
+"plan 5, skylight 1.65, window 2.78",Denver,4,sky,0.26,2.861
+"plan 5, skylight 1.65, window 2.78",Denver,5,sky,0.43,5.001
+"plan 5, skylight 1.65, window 2.78",Denver,6,sky,0.506,7.04
+"plan 5, skylight 1.65, window 2.78",Denver,7,sky,0.493,6.499
+"plan 5, skylight 1.65, window 2.78",Denver,8,sky,0.302,3.606
+"plan 5, skylight 1.65, window 2.78",Denver,9,sky,0.234,1.859
+"plan 5, skylight 1.65, window 2.78",Denver,10,sky,0.178,1.037
+"plan 5, skylight 1.65, window 2.78",Denver,11,sky,0.14,0.85
+"plan 5, skylight 1.65, window 2.78",Denver,12,sky,0.119,0.694
+"plan 5, skylight 1.65, window 2.78",Denver,1,other,0.006,0.054
+"plan 5, skylight 1.65, window 2.78",Denver,2,other,0.012,0.086
+"plan 5, skylight 1.65, window 2.78",Denver,3,other,0.013,0.097
+"plan 5, skylight 1.65, window 2.78",Denver,4,other,0.019,0.138
+"plan 5, skylight 1.65, window 2.78",Denver,5,other,0.018,0.212
+"plan 5, skylight 1.65, window 2.78",Denver,6,other,0.017,0.257
+"plan 5, skylight 1.65, window 2.78",Denver,7,other,0.017,0.284
+"plan 5, skylight 1.65, window 2.78",Denver,8,other,0.016,0.161
+"plan 5, skylight 1.65, window 2.78",Denver,9,other,0.016,0.114
+"plan 5, skylight 1.65, window 2.78",Denver,10,other,0.013,0.084
+"plan 5, skylight 1.65, window 2.78",Denver,11,other,0.007,0.053
+"plan 5, skylight 1.65, window 2.78",Denver,12,other,0.006,0.043
+"plan 5, skylight 1.65, door edge in",Minneapolis,1,south,8.553,4.069
+"plan 5, skylight 1.65, door edge in",Minneapolis,2,south,10.876,6.638
+"plan 5, skylight 1.65, door edge in",Minneapolis,3,south,10.453,7.092
+"plan 5, skylight 1.65, door edge in",Minneapolis,4,south,7.772,5.678
+"plan 5, skylight 1.65, door edge in",Minneapolis,5,south,6.699,5.38
+"plan 5, skylight 1.65, door edge in",Minneapolis,6,south,6.019,4.037
+"plan 5, skylight 1.65, door edge in",Minneapolis,7,south,6.595,4.873
+"plan 5, skylight 1.65, door edge in",Minneapolis,8,south,7.417,5.784
+"plan 5, skylight 1.65, door edge in",Minneapolis,9,south,9.976,6.809
+"plan 5, skylight 1.65, door edge in",Minneapolis,10,south,10.215,6.618
+"plan 5, skylight 1.65, door edge in",Minneapolis,11,south,9.108,4.692
+"plan 5, skylight 1.65, door edge in",Minneapolis,12,south,6.732,2.745
+"plan 5, skylight 1.65, door edge in",Minneapolis,1,sky,0.108,0.546
+"plan 5, skylight 1.65, door edge in",Minneapolis,2,sky,0.167,0.927
+"plan 5, skylight 1.65, door edge in",Minneapolis,3,sky,0.237,1.418
+"plan 5, skylight 1.65, door edge in",Minneapolis,4,sky,0.282,1.98
+"plan 5, skylight 1.65, door edge in",Minneapolis,5,sky,0.364,3.428
+"plan 5, skylight 1.65, door edge in",Minneapolis,6,sky,0.457,4.147
+"plan 5, skylight 1.65, door edge in",Minneapolis,7,sky,0.434,3.983
+"plan 5, skylight 1.65, door edge in",Minneapolis,8,sky,0.317,2.617
+"plan 5, skylight 1.65, door edge in",Minneapolis,9,sky,0.244,1.476
+"plan 5, skylight 1.65, door edge in",Minneapolis,10,sky,0.155,0.88
+"plan 5, skylight 1.65, door edge in",Minneapolis,11,sky,0.114,0.54
+"plan 5, skylight 1.65, door edge in",Minneapolis,12,sky,0.082,0.389
+"plan 5, skylight 1.65, door edge in",Minneapolis,1,other,0.007,0.036
+"plan 5, skylight 1.65, door edge in",Minneapolis,2,other,0.012,0.062
+"plan 5, skylight 1.65, door edge in",Minneapolis,3,other,0.016,0.083
+"plan 5, skylight 1.65, door edge in",Minneapolis,4,other,0.015,0.106
+"plan 5, skylight 1.65, door edge in",Minneapolis,5,other,0.023,0.191
+"plan 5, skylight 1.65, door edge in",Minneapolis,6,other,0.018,0.156
+"plan 5, skylight 1.65, door edge in",Minneapolis,7,other,0.021,0.17
+"plan 5, skylight 1.65, door edge in",Minneapolis,8,other,0.018,0.13
+"plan 5, skylight 1.65, door edge in",Minneapolis,9,other,0.015,0.09
+"plan 5, skylight 1.65, door edge in",Minneapolis,10,other,0.01,0.066
+"plan 5, skylight 1.65, door edge in",Minneapolis,11,other,0.009,0.04
+"plan 5, skylight 1.65, door edge in",Minneapolis,12,other,0.005,0.026
+"plan 5, skylight 1.65, sun edge in",Minneapolis,1,south,8.578,4.109
+"plan 5, skylight 1.65, sun edge in",Minneapolis,2,south,10.886,6.598
+"plan 5, skylight 1.65, sun edge in",Minneapolis,3,south,10.485,7.11
+"plan 5, skylight 1.65, sun edge in",Minneapolis,4,south,7.846,5.64
+"plan 5, skylight 1.65, sun edge in",Minneapolis,5,south,6.698,5.319
+"plan 5, skylight 1.65, sun edge in",Minneapolis,6,south,6.037,4.004
+"plan 5, skylight 1.65, sun edge in",Minneapolis,7,south,6.613,4.861
+"plan 5, skylight 1.65, sun edge in",Minneapolis,8,south,7.439,5.731
+"plan 5, skylight 1.65, sun edge in",Minneapolis,9,south,10.025,6.855
+"plan 5, skylight 1.65, sun edge in",Minneapolis,10,south,10.229,6.501
+"plan 5, skylight 1.65, sun edge in",Minneapolis,11,south,9.17,4.704
+"plan 5, skylight 1.65, sun edge in",Minneapolis,12,south,6.753,2.771
+"plan 5, skylight 1.65, sun edge in",Minneapolis,1,sky,0.089,0.537
+"plan 5, skylight 1.65, sun edge in",Minneapolis,2,sky,0.133,0.907
+"plan 5, skylight 1.65, sun edge in",Minneapolis,3,sky,0.181,1.381
+"plan 5, skylight 1.65, sun edge in",Minneapolis,4,sky,0.216,1.945
+"plan 5, skylight 1.65, sun edge in",Minneapolis,5,sky,0.257,3.33
+"plan 5, skylight 1.65, sun edge in",Minneapolis,6,sky,0.3,3.894
+"plan 5, skylight 1.65, sun edge in",Minneapolis,7,sky,0.277,3.82
+"plan 5, skylight 1.65, sun edge in",Minneapolis,8,sky,0.243,2.538
+"plan 5, skylight 1.65, sun edge in",Minneapolis,9,sky,0.193,1.473
+"plan 5, skylight 1.65, sun edge in",Minneapolis,10,sky,0.12,0.862
+"plan 5, skylight 1.65, sun edge in",Minneapolis,11,sky,0.089,0.544
+"plan 5, skylight 1.65, sun edge in",Minneapolis,12,sky,0.069,0.394
+"plan 5, skylight 1.65, sun edge in",Minneapolis,1,other,0.007,0.039
+"plan 5, skylight 1.65, sun edge in",Minneapolis,2,other,0.008,0.061
+"plan 5, skylight 1.65, sun edge in",Minneapolis,3,other,0.012,0.079
+"plan 5, skylight 1.65, sun edge in",Minneapolis,4,other,0.014,0.107
+"plan 5, skylight 1.65, sun edge in",Minneapolis,5,other,0.02,0.176
+"plan 5, skylight 1.65, sun edge in",Minneapolis,6,other,0.016,0.155
+"plan 5, skylight 1.65, sun edge in",Minneapolis,7,other,0.019,0.175
+"plan 5, skylight 1.65, sun edge in",Minneapolis,8,other,0.017,0.126
+"plan 5, skylight 1.65, sun edge in",Minneapolis,9,other,0.013,0.091
+"plan 5, skylight 1.65, sun edge in",Minneapolis,10,other,0.01,0.065
+"plan 5, skylight 1.65, sun edge in",Minneapolis,11,other,0.007,0.039
+"plan 5, skylight 1.65, sun edge in",Minneapolis,12,other,0.004,0.028
+"plan 5, skylight 1.72",Minneapolis,1,south,8.582,4.059
+"plan 5, skylight 1.72",Minneapolis,2,south,10.86,6.585
+"plan 5, skylight 1.72",Minneapolis,3,south,10.447,7.105
+"plan 5, skylight 1.72",Minneapolis,4,south,7.906,5.677
+"plan 5, skylight 1.72",Minneapolis,5,south,6.702,5.349
+"plan 5, skylight 1.72",Minneapolis,6,south,5.985,3.981
+"plan 5, skylight 1.72",Minneapolis,7,south,6.572,4.768
+"plan 5, skylight 1.72",Minneapolis,8,south,7.485,5.792
+"plan 5, skylight 1.72",Minneapolis,9,south,10.042,6.815
+"plan 5, skylight 1.72",Minneapolis,10,south,10.255,6.652
+"plan 5, skylight 1.72",Minneapolis,11,south,9.108,4.771
+"plan 5, skylight 1.72",Minneapolis,12,south,6.796,2.749
+"plan 5, skylight 1.72",Minneapolis,1,sky,0.106,0.56
+"plan 5, skylight 1.72",Minneapolis,2,sky,0.16,0.946
+"plan 5, skylight 1.72",Minneapolis,3,sky,0.231,1.43
+"plan 5, skylight 1.72",Minneapolis,4,sky,0.262,2.007
+"plan 5, skylight 1.72",Minneapolis,5,sky,0.378,3.503
+"plan 5, skylight 1.72",Minneapolis,6,sky,0.435,4.165
+"plan 5, skylight 1.72",Minneapolis,7,sky,0.446,4.043
+"plan 5, skylight 1.72",Minneapolis,8,sky,0.315,2.634
+"plan 5, skylight 1.72",Minneapolis,9,sky,0.226,1.518
+"plan 5, skylight 1.72",Minneapolis,10,sky,0.163,0.889
+"plan 5, skylight 1.72",Minneapolis,11,sky,0.102,0.58
+"plan 5, skylight 1.72",Minneapolis,12,sky,0.077,0.406
+"plan 5, skylight 1.72",Minneapolis,1,other,0.006,0.038
+"plan 5, skylight 1.72",Minneapolis,2,other,0.012,0.062
+"plan 5, skylight 1.72",Minneapolis,3,other,0.018,0.082
+"plan 5, skylight 1.72",Minneapolis,4,other,0.017,0.107
+"plan 5, skylight 1.72",Minneapolis,5,other,0.025,0.198
+"plan 5, skylight 1.72",Minneapolis,6,other,0.022,0.164
+"plan 5, skylight 1.72",Minneapolis,7,other,0.025,0.183
+"plan 5, skylight 1.72",Minneapolis,8,other,0.02,0.13
+"plan 5, skylight 1.72",Minneapolis,9,other,0.02,0.096
+"plan 5, skylight 1.72",Minneapolis,10,other,0.01,0.068
+"plan 5, skylight 1.72",Minneapolis,11,other,0.009,0.041
+"plan 5, skylight 1.72",Minneapolis,12,other,0.005,0.03
+"plan 5, skylight 1.65, window 2.78",Minneapolis,1,south,9.112,4.417
+"plan 5, skylight 1.65, window 2.78",Minneapolis,2,south,11.603,7.189
+"plan 5, skylight 1.65, window 2.78",Minneapolis,3,south,11.091,7.868
+"plan 5, skylight 1.65, window 2.78",Minneapolis,4,south,8.304,6.253
+"plan 5, skylight 1.65, window 2.78",Minneapolis,5,south,7.134,5.933
+"plan 5, skylight 1.65, window 2.78",Minneapolis,6,south,6.389,4.414
+"plan 5, skylight 1.65, window 2.78",Minneapolis,7,south,7.017,5.343
+"plan 5, skylight 1.65, window 2.78",Minneapolis,8,south,7.882,6.35
+"plan 5, skylight 1.65, window 2.78",Minneapolis,9,south,10.585,7.51
+"plan 5, skylight 1.65, window 2.78",Minneapolis,10,south,10.924,7.147
+"plan 5, skylight 1.65, window 2.78",Minneapolis,11,south,9.677,4.999
+"plan 5, skylight 1.65, window 2.78",Minneapolis,12,south,7.152,2.981
+"plan 5, skylight 1.65, window 2.78",Minneapolis,1,sky,0.094,0.533
+"plan 5, skylight 1.65, window 2.78",Minneapolis,2,sky,0.153,0.911
+"plan 5, skylight 1.65, window 2.78",Minneapolis,3,sky,0.196,1.385
+"plan 5, skylight 1.65, window 2.78",Minneapolis,4,sky,0.223,1.948
+"plan 5, skylight 1.65, window 2.78",Minneapolis,5,sky,0.337,3.452
+"plan 5, skylight 1.65, window 2.78",Minneapolis,6,sky,0.402,4.128
+"plan 5, skylight 1.65, window 2.78",Minneapolis,7,sky,0.392,3.994
+"plan 5, skylight 1.65, window 2.78",Minneapolis,8,sky,0.265,2.595
+"plan 5, skylight 1.65, window 2.78",Minneapolis,9,sky,0.203,1.461
+"plan 5, skylight 1.65, window 2.78",Minneapolis,10,sky,0.138,0.872
+"plan 5, skylight 1.65, window 2.78",Minneapolis,11,sky,0.097,0.551
+"plan 5, skylight 1.65, window 2.78",Minneapolis,12,sky,0.066,0.39
+"plan 5, skylight 1.65, window 2.78",Minneapolis,1,other,0.005,0.034
+"plan 5, skylight 1.65, window 2.78",Minneapolis,2,other,0.009,0.061
+"plan 5, skylight 1.65, window 2.78",Minneapolis,3,other,0.012,0.083
+"plan 5, skylight 1.65, window 2.78",Minneapolis,4,other,0.012,0.104
+"plan 5, skylight 1.65, window 2.78",Minneapolis,5,other,0.014,0.182
+"plan 5, skylight 1.65, window 2.78",Minneapolis,6,other,0.013,0.173
+"plan 5, skylight 1.65, window 2.78",Minneapolis,7,other,0.014,0.191
+"plan 5, skylight 1.65, window 2.78",Minneapolis,8,other,0.013,0.122
+"plan 5, skylight 1.65, window 2.78",Minneapolis,9,other,0.011,0.095
+"plan 5, skylight 1.65, window 2.78",Minneapolis,10,other,0.009,0.065
+"plan 5, skylight 1.65, window 2.78",Minneapolis,11,other,0.005,0.037
+"plan 5, skylight 1.65, window 2.78",Minneapolis,12,other,0.004,0.026
+"plan 5, skylight 1.65, door edge in",Seattle,1,south,6.948,2.856
+"plan 5, skylight 1.65, door edge in",Seattle,2,south,7.021,3.912
+"plan 5, skylight 1.65, door edge in",Seattle,3,south,7.858,4.98
+"plan 5, skylight 1.65, door edge in",Seattle,4,south,8.22,5.644
+"plan 5, skylight 1.65, door edge in",Seattle,5,south,7.078,5.58
+"plan 5, skylight 1.65, door edge in",Seattle,6,south,6.701,5.116
+"plan 5, skylight 1.65, door edge in",Seattle,7,south,7.068,6.221
+"plan 5, skylight 1.65, door edge in",Seattle,8,south,7.87,6.148
+"plan 5, skylight 1.65, door edge in",Seattle,9,south,9.992,6.66
+"plan 5, skylight 1.65, door edge in",Seattle,10,south,8.905,5.468
+"plan 5, skylight 1.65, door edge in",Seattle,11,south,6.918,3.136
+"plan 5, skylight 1.65, door edge in",Seattle,12,south,5.561,2.034
+"plan 5, skylight 1.65, door edge in",Seattle,1,sky,0.084,0.409
+"plan 5, skylight 1.65, door edge in",Seattle,2,sky,0.119,0.666
+"plan 5, skylight 1.65, door edge in",Seattle,3,sky,0.199,1.207
+"plan 5, skylight 1.65, door edge in",Seattle,4,sky,0.281,1.887
+"plan 5, skylight 1.65, door edge in",Seattle,5,sky,0.368,3.058
+"plan 5, skylight 1.65, door edge in",Seattle,6,sky,0.434,3.869
+"plan 5, skylight 1.65, door edge in",Seattle,7,sky,0.399,3.714
+"plan 5, skylight 1.65, door edge in",Seattle,8,sky,0.308,2.231
+"plan 5, skylight 1.65, door edge in",Seattle,9,sky,0.219,1.269
+"plan 5, skylight 1.65, door edge in",Seattle,10,sky,0.137,0.77
+"plan 5, skylight 1.65, door edge in",Seattle,11,sky,0.089,0.455
+"plan 5, skylight 1.65, door edge in",Seattle,12,sky,0.06,0.311
+"plan 5, skylight 1.65, door edge in",Seattle,1,other,0.005,0.027
+"plan 5, skylight 1.65, door edge in",Seattle,2,other,0.007,0.041
+"plan 5, skylight 1.65, door edge in",Seattle,3,other,0.013,0.065
+"plan 5, skylight 1.65, door edge in",Seattle,4,other,0.014,0.103
+"plan 5, skylight 1.65, door edge in",Seattle,5,other,0.023,0.194
+"plan 5, skylight 1.65, door edge in",Seattle,6,other,0.022,0.19
+"plan 5, skylight 1.65, door edge in",Seattle,7,other,0.027,0.245
+"plan 5, skylight 1.65, door edge in",Seattle,8,other,0.019,0.142
+"plan 5, skylight 1.65, door edge in",Seattle,9,other,0.015,0.086
+"plan 5, skylight 1.65, door edge in",Seattle,10,other,0.009,0.056
+"plan 5, skylight 1.65, door edge in",Seattle,11,other,0.006,0.03
+"plan 5, skylight 1.65, door edge in",Seattle,12,other,0.004,0.021
+"plan 5, skylight 1.65, sun edge in",Seattle,1,south,6.921,2.87
+"plan 5, skylight 1.65, sun edge in",Seattle,2,south,7.019,3.89
+"plan 5, skylight 1.65, sun edge in",Seattle,3,south,7.854,5.018
+"plan 5, skylight 1.65, sun edge in",Seattle,4,south,8.302,5.651
+"plan 5, skylight 1.65, sun edge in",Seattle,5,south,7.056,5.561
+"plan 5, skylight 1.65, sun edge in",Seattle,6,south,6.722,4.996
+"plan 5, skylight 1.65, sun edge in",Seattle,7,south,7.127,6.15
+"plan 5, skylight 1.65, sun edge in",Seattle,8,south,7.913,6.063
+"plan 5, skylight 1.65, sun edge in",Seattle,9,south,9.997,6.717
+"plan 5, skylight 1.65, sun edge in",Seattle,10,south,8.956,5.417
+"plan 5, skylight 1.65, sun edge in",Seattle,11,south,6.945,3.102
+"plan 5, skylight 1.65, sun edge in",Seattle,12,south,5.472,2.051
+"plan 5, skylight 1.65, sun edge in",Seattle,1,sky,0.07,0.407
+"plan 5, skylight 1.65, sun edge in",Seattle,2,sky,0.094,0.652
+"plan 5, skylight 1.65, sun edge in",Seattle,3,sky,0.149,1.185
+"plan 5, skylight 1.65, sun edge in",Seattle,4,sky,0.217,1.862
+"plan 5, skylight 1.65, sun edge in",Seattle,5,sky,0.259,2.992
+"plan 5, skylight 1.65, sun edge in",Seattle,6,sky,0.297,3.747
+"plan 5, skylight 1.65, sun edge in",Seattle,7,sky,0.271,3.624
+"plan 5, skylight 1.65, sun edge in",Seattle,8,sky,0.235,2.181
+"plan 5, skylight 1.65, sun edge in",Seattle,9,sky,0.176,1.262
+"plan 5, skylight 1.65, sun edge in",Seattle,10,sky,0.106,0.757
+"plan 5, skylight 1.65, sun edge in",Seattle,11,sky,0.074,0.452
+"plan 5, skylight 1.65, sun edge in",Seattle,12,sky,0.051,0.314
+"plan 5, skylight 1.65, sun edge in",Seattle,1,other,0.005,0.028
+"plan 5, skylight 1.65, sun edge in",Seattle,2,other,0.006,0.042
+"plan 5, skylight 1.65, sun edge in",Seattle,3,other,0.009,0.063
+"plan 5, skylight 1.65, sun edge in",Seattle,4,other,0.014,0.103
+"plan 5, skylight 1.65, sun edge in",Seattle,5,other,0.023,0.178
+"plan 5, skylight 1.65, sun edge in",Seattle,6,other,0.02,0.186
+"plan 5, skylight 1.65, sun edge in",Seattle,7,other,0.024,0.231
+"plan 5, skylight 1.65, sun edge in",Seattle,8,other,0.017,0.138
+"plan 5, skylight 1.65, sun edge in",Seattle,9,other,0.013,0.085
+"plan 5, skylight 1.65, sun edge in",Seattle,10,other,0.009,0.055
+"plan 5, skylight 1.65, sun edge in",Seattle,11,other,0.005,0.03
+"plan 5, skylight 1.65, sun edge in",Seattle,12,other,0.003,0.021
+"plan 5, skylight 1.72",Seattle,1,south,6.961,2.853
+"plan 5, skylight 1.72",Seattle,2,south,7.005,3.875
+"plan 5, skylight 1.72",Seattle,3,south,7.858,4.994
+"plan 5, skylight 1.72",Seattle,4,south,8.365,5.656
+"plan 5, skylight 1.72",Seattle,5,south,7.116,5.614
+"plan 5, skylight 1.72",Seattle,6,south,6.668,5.029
+"plan 5, skylight 1.72",Seattle,7,south,7.088,6.091
+"plan 5, skylight 1.72",Seattle,8,south,7.98,6.14
+"plan 5, skylight 1.72",Seattle,9,south,10.023,6.679
+"plan 5, skylight 1.72",Seattle,10,south,8.96,5.539
+"plan 5, skylight 1.72",Seattle,11,south,6.961,3.174
+"plan 5, skylight 1.72",Seattle,12,south,5.493,2.031
+"plan 5, skylight 1.72",Seattle,1,sky,0.08,0.417
+"plan 5, skylight 1.72",Seattle,2,sky,0.117,0.682
+"plan 5, skylight 1.72",Seattle,3,sky,0.191,1.22
+"plan 5, skylight 1.72",Seattle,4,sky,0.264,1.918
+"plan 5, skylight 1.72",Seattle,5,sky,0.364,3.097
+"plan 5, skylight 1.72",Seattle,6,sky,0.438,3.997
+"plan 5, skylight 1.72",Seattle,7,sky,0.415,3.831
+"plan 5, skylight 1.72",Seattle,8,sky,0.287,2.25
+"plan 5, skylight 1.72",Seattle,9,sky,0.207,1.307
+"plan 5, skylight 1.72",Seattle,10,sky,0.141,0.783
+"plan 5, skylight 1.72",Seattle,11,sky,0.085,0.474
+"plan 5, skylight 1.72",Seattle,12,sky,0.062,0.321
+"plan 5, skylight 1.72",Seattle,1,other,0.004,0.028
+"plan 5, skylight 1.72",Seattle,2,other,0.007,0.041
+"plan 5, skylight 1.72",Seattle,3,other,0.014,0.065
+"plan 5, skylight 1.72",Seattle,4,other,0.017,0.108
+"plan 5, skylight 1.72",Seattle,5,other,0.025,0.197
+"plan 5, skylight 1.72",Seattle,6,other,0.03,0.197
+"plan 5, skylight 1.72",Seattle,7,other,0.036,0.253
+"plan 5, skylight 1.72",Seattle,8,other,0.02,0.145
+"plan 5, skylight 1.72",Seattle,9,other,0.018,0.091
+"plan 5, skylight 1.72",Seattle,10,other,0.009,0.057
+"plan 5, skylight 1.72",Seattle,11,other,0.007,0.034
+"plan 5, skylight 1.72",Seattle,12,other,0.004,0.023
+"plan 5, skylight 1.65, window 2.78",Seattle,1,south,7.322,3.117
+"plan 5, skylight 1.65, window 2.78",Seattle,2,south,7.451,4.217
+"plan 5, skylight 1.65, window 2.78",Seattle,3,south,8.342,5.502
+"plan 5, skylight 1.65, window 2.78",Seattle,4,south,8.744,6.236
+"plan 5, skylight 1.65, window 2.78",Seattle,5,south,7.529,6.18
+"plan 5, skylight 1.65, window 2.78",Seattle,6,south,7.113,5.554
+"plan 5, skylight 1.65, window 2.78",Seattle,7,south,7.517,6.791
+"plan 5, skylight 1.65, window 2.78",Seattle,8,south,8.363,6.707
+"plan 5, skylight 1.65, window 2.78",Seattle,9,south,10.542,7.306
+"plan 5, skylight 1.65, window 2.78",Seattle,10,south,9.525,5.913
+"plan 5, skylight 1.65, window 2.78",Seattle,11,south,7.371,3.309
+"plan 5, skylight 1.65, window 2.78",Seattle,12,south,5.807,2.219
+"plan 5, skylight 1.65, window 2.78",Seattle,1,sky,0.068,0.408
+"plan 5, skylight 1.65, window 2.78",Seattle,2,sky,0.107,0.652
+"plan 5, skylight 1.65, window 2.78",Seattle,3,sky,0.165,1.186
+"plan 5, skylight 1.65, window 2.78",Seattle,4,sky,0.231,1.856
+"plan 5, skylight 1.65, window 2.78",Seattle,5,sky,0.326,3.077
+"plan 5, skylight 1.65, window 2.78",Seattle,6,sky,0.437,3.907
+"plan 5, skylight 1.65, window 2.78",Seattle,7,sky,0.392,3.755
+"plan 5, skylight 1.65, window 2.78",Seattle,8,sky,0.248,2.212
+"plan 5, skylight 1.65, window 2.78",Seattle,9,sky,0.192,1.257
+"plan 5, skylight 1.65, window 2.78",Seattle,10,sky,0.124,0.768
+"plan 5, skylight 1.65, window 2.78",Seattle,11,sky,0.076,0.457
+"plan 5, skylight 1.65, window 2.78",Seattle,12,sky,0.053,0.312
+"plan 5, skylight 1.65, window 2.78",Seattle,1,other,0.003,0.026
+"plan 5, skylight 1.65, window 2.78",Seattle,2,other,0.005,0.039
+"plan 5, skylight 1.65, window 2.78",Seattle,3,other,0.009,0.065
+"plan 5, skylight 1.65, window 2.78",Seattle,4,other,0.012,0.106
+"plan 5, skylight 1.65, window 2.78",Seattle,5,other,0.018,0.176
+"plan 5, skylight 1.65, window 2.78",Seattle,6,other,0.017,0.181
+"plan 5, skylight 1.65, window 2.78",Seattle,7,other,0.016,0.255
+"plan 5, skylight 1.65, window 2.78",Seattle,8,other,0.013,0.132
+"plan 5, skylight 1.65, window 2.78",Seattle,9,other,0.011,0.09
+"plan 5, skylight 1.65, window 2.78",Seattle,10,other,0.007,0.054
+"plan 5, skylight 1.65, window 2.78",Seattle,11,other,0.004,0.029
+"plan 5, skylight 1.65, window 2.78",Seattle,12,other,0.003,0.021
+"plan 5, skylight 1.65, door edge in",Phoenix,1,south,13.253,8.588
+"plan 5, skylight 1.65, door edge in",Phoenix,2,south,13.032,9.416
+"plan 5, skylight 1.65, door edge in",Phoenix,3,south,10.126,7.644
+"plan 5, skylight 1.65, door edge in",Phoenix,4,south,6.801,6.158
+"plan 5, skylight 1.65, door edge in",Phoenix,5,south,5.262,2.95
+"plan 5, skylight 1.65, door edge in",Phoenix,6,south,5.108,1.646
+"plan 5, skylight 1.65, door edge in",Phoenix,7,south,5.242,2.256
+"plan 5, skylight 1.65, door edge in",Phoenix,8,south,5.792,4.3
+"plan 5, skylight 1.65, door edge in",Phoenix,9,south,8.526,7.645
+"plan 5, skylight 1.65, door edge in",Phoenix,10,south,13.514,9.763
+"plan 5, skylight 1.65, door edge in",Phoenix,11,south,14.04,9.432
+"plan 5, skylight 1.65, door edge in",Phoenix,12,south,13.774,8.68
+"plan 5, skylight 1.65, door edge in",Phoenix,1,sky,0.162,0.88
+"plan 5, skylight 1.65, door edge in",Phoenix,2,sky,0.207,1.21
+"plan 5, skylight 1.65, door edge in",Phoenix,3,sky,0.26,2.061
+"plan 5, skylight 1.65, door edge in",Phoenix,4,sky,0.316,4.382
+"plan 5, skylight 1.65, door edge in",Phoenix,5,sky,0.864,8.644
+"plan 5, skylight 1.65, door edge in",Phoenix,6,sky,1.404,11.378
+"plan 5, skylight 1.65, door edge in",Phoenix,7,sky,1.147,9.489
+"plan 5, skylight 1.65, door edge in",Phoenix,8,sky,0.384,5.508
+"plan 5, skylight 1.65, door edge in",Phoenix,9,sky,0.257,2.536
+"plan 5, skylight 1.65, door edge in",Phoenix,10,sky,0.234,1.181
+"plan 5, skylight 1.65, door edge in",Phoenix,11,sky,0.191,0.932
+"plan 5, skylight 1.65, door edge in",Phoenix,12,sky,0.162,0.842
+"plan 5, skylight 1.65, door edge in",Phoenix,1,other,0.014,0.066
+"plan 5, skylight 1.65, door edge in",Phoenix,2,other,0.016,0.09
+"plan 5, skylight 1.65, door edge in",Phoenix,3,other,0.02,0.103
+"plan 5, skylight 1.65, door edge in",Phoenix,4,other,0.023,0.189
+"plan 5, skylight 1.65, door edge in",Phoenix,5,other,0.025,0.201
+"plan 5, skylight 1.65, door edge in",Phoenix,6,other,0.028,0.206
+"plan 5, skylight 1.65, door edge in",Phoenix,7,other,0.023,0.192
+"plan 5, skylight 1.65, door edge in",Phoenix,8,other,0.019,0.169
+"plan 5, skylight 1.65, door edge in",Phoenix,9,other,0.021,0.119
+"plan 5, skylight 1.65, door edge in",Phoenix,10,other,0.018,0.095
+"plan 5, skylight 1.65, door edge in",Phoenix,11,other,0.016,0.079
+"plan 5, skylight 1.65, door edge in",Phoenix,12,other,0.011,0.07
+"plan 5, skylight 1.65, sun edge in",Phoenix,1,south,13.525,8.657
+"plan 5, skylight 1.65, sun edge in",Phoenix,2,south,12.951,9.419
+"plan 5, skylight 1.65, sun edge in",Phoenix,3,south,10.109,7.615
+"plan 5, skylight 1.65, sun edge in",Phoenix,4,south,6.758,6.221
+"plan 5, skylight 1.65, sun edge in",Phoenix,5,south,5.269,2.937
+"plan 5, skylight 1.65, sun edge in",Phoenix,6,south,5.127,1.674
+"plan 5, skylight 1.65, sun edge in",Phoenix,7,south,5.263,2.273
+"plan 5, skylight 1.65, sun edge in",Phoenix,8,south,5.736,4.278
+"plan 5, skylight 1.65, sun edge in",Phoenix,9,south,8.467,7.587
+"plan 5, skylight 1.65, sun edge in",Phoenix,10,south,13.755,9.851
+"plan 5, skylight 1.65, sun edge in",Phoenix,11,south,13.826,9.34
+"plan 5, skylight 1.65, sun edge in",Phoenix,12,south,13.705,8.704
+"plan 5, skylight 1.65, sun edge in",Phoenix,1,sky,0.147,0.895
+"plan 5, skylight 1.65, sun edge in",Phoenix,2,sky,0.17,1.201
+"plan 5, skylight 1.65, sun edge in",Phoenix,3,sky,0.216,1.984
+"plan 5, skylight 1.65, sun edge in",Phoenix,4,sky,0.263,4.139
+"plan 5, skylight 1.65, sun edge in",Phoenix,5,sky,0.321,8.344
+"plan 5, skylight 1.65, sun edge in",Phoenix,6,sky,0.434,10.853
+"plan 5, skylight 1.65, sun edge in",Phoenix,7,sky,0.351,9.135
+"plan 5, skylight 1.65, sun edge in",Phoenix,8,sky,0.274,5.331
+"plan 5, skylight 1.65, sun edge in",Phoenix,9,sky,0.22,2.411
+"plan 5, skylight 1.65, sun edge in",Phoenix,10,sky,0.186,1.131
+"plan 5, skylight 1.65, sun edge in",Phoenix,11,sky,0.139,0.93
+"plan 5, skylight 1.65, sun edge in",Phoenix,12,sky,0.133,0.822
+"plan 5, skylight 1.65, sun edge in",Phoenix,1,other,0.009,0.069
+"plan 5, skylight 1.65, sun edge in",Phoenix,2,other,0.013,0.088
+"plan 5, skylight 1.65, sun edge in",Phoenix,3,other,0.015,0.105
+"plan 5, skylight 1.65, sun edge in",Phoenix,4,other,0.02,0.161
+"plan 5, skylight 1.65, sun edge in",Phoenix,5,other,0.025,0.203
+"plan 5, skylight 1.65, sun edge in",Phoenix,6,other,0.022,0.185
+"plan 5, skylight 1.65, sun edge in",Phoenix,7,other,0.023,0.187
+"plan 5, skylight 1.65, sun edge in",Phoenix,8,other,0.02,0.159
+"plan 5, skylight 1.65, sun edge in",Phoenix,9,other,0.015,0.116
+"plan 5, skylight 1.65, sun edge in",Phoenix,10,other,0.013,0.094
+"plan 5, skylight 1.65, sun edge in",Phoenix,11,other,0.012,0.075
+"plan 5, skylight 1.65, sun edge in",Phoenix,12,other,0.011,0.066
+"plan 5, skylight 1.72",Phoenix,1,south,13.591,8.581
+"plan 5, skylight 1.72",Phoenix,2,south,12.942,9.314
+"plan 5, skylight 1.72",Phoenix,3,south,10.036,7.573
+"plan 5, skylight 1.72",Phoenix,4,south,6.842,6.233
+"plan 5, skylight 1.72",Phoenix,5,south,5.3,2.967
+"plan 5, skylight 1.72",Phoenix,6,south,5.163,1.657
+"plan 5, skylight 1.72",Phoenix,7,south,5.295,2.292
+"plan 5, skylight 1.72",Phoenix,8,south,5.767,4.301
+"plan 5, skylight 1.72",Phoenix,9,south,8.58,7.7
+"plan 5, skylight 1.72",Phoenix,10,south,13.701,9.888
+"plan 5, skylight 1.72",Phoenix,11,south,13.93,9.31
+"plan 5, skylight 1.72",Phoenix,12,south,13.702,8.713
+"plan 5, skylight 1.72",Phoenix,1,sky,0.158,0.938
+"plan 5, skylight 1.72",Phoenix,2,sky,0.215,1.214
+"plan 5, skylight 1.72",Phoenix,3,sky,0.268,2.069
+"plan 5, skylight 1.72",Phoenix,4,sky,0.37,4.405
+"plan 5, skylight 1.72",Phoenix,5,sky,0.866,8.556
+"plan 5, skylight 1.72",Phoenix,6,sky,1.284,11.042
+"plan 5, skylight 1.72",Phoenix,7,sky,1.024,9.335
+"plan 5, skylight 1.72",Phoenix,8,sky,0.451,5.595
+"plan 5, skylight 1.72",Phoenix,9,sky,0.247,2.55
+"plan 5, skylight 1.72",Phoenix,10,sky,0.204,1.198
+"plan 5, skylight 1.72",Phoenix,11,sky,0.176,0.945
+"plan 5, skylight 1.72",Phoenix,12,sky,0.145,0.854
+"plan 5, skylight 1.72",Phoenix,1,other,0.013,0.067
+"plan 5, skylight 1.72",Phoenix,2,other,0.016,0.085
+"plan 5, skylight 1.72",Phoenix,3,other,0.018,0.109
+"plan 5, skylight 1.72",Phoenix,4,other,0.026,0.155
+"plan 5, skylight 1.72",Phoenix,5,other,0.027,0.212
+"plan 5, skylight 1.72",Phoenix,6,other,0.028,0.199
+"plan 5, skylight 1.72",Phoenix,7,other,0.025,0.188
+"plan 5, skylight 1.72",Phoenix,8,other,0.022,0.158
+"plan 5, skylight 1.72",Phoenix,9,other,0.021,0.108
+"plan 5, skylight 1.72",Phoenix,10,other,0.024,0.099
+"plan 5, skylight 1.72",Phoenix,11,other,0.011,0.073
+"plan 5, skylight 1.72",Phoenix,12,other,0.013,0.066
+"plan 5, skylight 1.65, window 2.78",Phoenix,1,south,14.281,9.374
+"plan 5, skylight 1.65, window 2.78",Phoenix,2,south,14.101,10.326
+"plan 5, skylight 1.65, window 2.78",Phoenix,3,south,10.888,8.398
+"plan 5, skylight 1.65, window 2.78",Phoenix,4,south,7.148,6.896
+"plan 5, skylight 1.65, window 2.78",Phoenix,5,south,5.648,3.255
+"plan 5, skylight 1.65, window 2.78",Phoenix,6,south,5.492,1.811
+"plan 5, skylight 1.65, window 2.78",Phoenix,7,south,5.628,2.46
+"plan 5, skylight 1.65, window 2.78",Phoenix,8,south,6.137,4.675
+"plan 5, skylight 1.65, window 2.78",Phoenix,9,south,9.134,8.4
+"plan 5, skylight 1.65, window 2.78",Phoenix,10,south,14.437,10.967
+"plan 5, skylight 1.65, window 2.78",Phoenix,11,south,14.864,10.21
+"plan 5, skylight 1.65, window 2.78",Phoenix,12,south,14.885,9.263
+"plan 5, skylight 1.65, window 2.78",Phoenix,1,sky,0.145,0.92
+"plan 5, skylight 1.65, window 2.78",Phoenix,2,sky,0.188,1.201
+"plan 5, skylight 1.65, window 2.78",Phoenix,3,sky,0.234,1.992
+"plan 5, skylight 1.65, window 2.78",Phoenix,4,sky,0.313,4.376
+"plan 5, skylight 1.65, window 2.78",Phoenix,5,sky,0.827,8.565
+"plan 5, skylight 1.65, window 2.78",Phoenix,6,sky,1.302,11.045
+"plan 5, skylight 1.65, window 2.78",Phoenix,7,sky,1.073,9.145
+"plan 5, skylight 1.65, window 2.78",Phoenix,8,sky,0.425,5.551
+"plan 5, skylight 1.65, window 2.78",Phoenix,9,sky,0.218,2.538
+"plan 5, skylight 1.65, window 2.78",Phoenix,10,sky,0.163,1.134
+"plan 5, skylight 1.65, window 2.78",Phoenix,11,sky,0.153,0.913
+"plan 5, skylight 1.65, window 2.78",Phoenix,12,sky,0.154,0.822
+"plan 5, skylight 1.65, window 2.78",Phoenix,1,other,0.008,0.062
+"plan 5, skylight 1.65, window 2.78",Phoenix,2,other,0.014,0.083
+"plan 5, skylight 1.65, window 2.78",Phoenix,3,other,0.015,0.107
+"plan 5, skylight 1.65, window 2.78",Phoenix,4,other,0.017,0.173
+"plan 5, skylight 1.65, window 2.78",Phoenix,5,other,0.019,0.231
+"plan 5, skylight 1.65, window 2.78",Phoenix,6,other,0.019,0.208
+"plan 5, skylight 1.65, window 2.78",Phoenix,7,other,0.017,0.195
+"plan 5, skylight 1.65, window 2.78",Phoenix,8,other,0.016,0.159
+"plan 5, skylight 1.65, window 2.78",Phoenix,9,other,0.016,0.118
+"plan 5, skylight 1.65, window 2.78",Phoenix,10,other,0.013,0.095
+"plan 5, skylight 1.65, window 2.78",Phoenix,11,other,0.012,0.084
+"plan 5, skylight 1.65, window 2.78",Phoenix,12,other,0.006,0.065
+"plan 5, skylight 1.65, door edge in",Atlanta,1,south,10.822,6.907
+"plan 5, skylight 1.65, door edge in",Atlanta,2,south,9.583,6.579
+"plan 5, skylight 1.65, door edge in",Atlanta,3,south,8.532,6.291
+"plan 5, skylight 1.65, door edge in",Atlanta,4,south,6.191,5.037
+"plan 5, skylight 1.65, door edge in",Atlanta,5,south,5.054,2.837
+"plan 5, skylight 1.65, door edge in",Atlanta,6,south,5.372,2.339
+"plan 5, skylight 1.65, door edge in",Atlanta,7,south,5.359,2.622
+"plan 5, skylight 1.65, door edge in",Atlanta,8,south,5.736,4.049
+"plan 5, skylight 1.65, door edge in",Atlanta,9,south,7.274,5.719
+"plan 5, skylight 1.65, door edge in",Atlanta,10,south,11.225,7.974
+"plan 5, skylight 1.65, door edge in",Atlanta,11,south,11.576,7.507
+"plan 5, skylight 1.65, door edge in",Atlanta,12,south,10.742,6.706
+"plan 5, skylight 1.65, door edge in",Atlanta,1,sky,0.137,0.796
+"plan 5, skylight 1.65, door edge in",Atlanta,2,sky,0.184,1.113
+"plan 5, skylight 1.65, door edge in",Atlanta,3,sky,0.233,1.823
+"plan 5, skylight 1.65, door edge in",Atlanta,4,sky,0.311,3.409
+"plan 5, skylight 1.65, door edge in",Atlanta,5,sky,0.546,5.394
+"plan 5, skylight 1.65, door edge in",Atlanta,6,sky,0.933,7.297
+"plan 5, skylight 1.65, door edge in",Atlanta,7,sky,0.802,6.941
+"plan 5, skylight 1.65, door edge in",Atlanta,8,sky,0.371,4.383
+"plan 5, skylight 1.65, door edge in",Atlanta,9,sky,0.265,2.364
+"plan 5, skylight 1.65, door edge in",Atlanta,10,sky,0.216,1.221
+"plan 5, skylight 1.65, door edge in",Atlanta,11,sky,0.168,0.852
+"plan 5, skylight 1.65, door edge in",Atlanta,12,sky,0.135,0.75
+"plan 5, skylight 1.65, door edge in",Atlanta,1,other,0.012,0.059
+"plan 5, skylight 1.65, door edge in",Atlanta,2,other,0.012,0.069
+"plan 5, skylight 1.65, door edge in",Atlanta,3,other,0.017,0.087
+"plan 5, skylight 1.65, door edge in",Atlanta,4,other,0.015,0.125
+"plan 5, skylight 1.65, door edge in",Atlanta,5,other,0.016,0.125
+"plan 5, skylight 1.65, door edge in",Atlanta,6,other,0.018,0.15
+"plan 5, skylight 1.65, door edge in",Atlanta,7,other,0.017,0.149
+"plan 5, skylight 1.65, door edge in",Atlanta,8,other,0.015,0.145
+"plan 5, skylight 1.65, door edge in",Atlanta,9,other,0.016,0.096
+"plan 5, skylight 1.65, door edge in",Atlanta,10,other,0.015,0.086
+"plan 5, skylight 1.65, door edge in",Atlanta,11,other,0.015,0.065
+"plan 5, skylight 1.65, door edge in",Atlanta,12,other,0.008,0.053
+"plan 5, skylight 1.65, sun edge in",Atlanta,1,south,11.054,6.941
+"plan 5, skylight 1.65, sun edge in",Atlanta,2,south,9.655,6.546
+"plan 5, skylight 1.65, sun edge in",Atlanta,3,south,8.575,6.328
+"plan 5, skylight 1.65, sun edge in",Atlanta,4,south,6.11,5.02
+"plan 5, skylight 1.65, sun edge in",Atlanta,5,south,5.067,2.83
+"plan 5, skylight 1.65, sun edge in",Atlanta,6,south,5.383,2.338
+"plan 5, skylight 1.65, sun edge in",Atlanta,7,south,5.364,2.634
+"plan 5, skylight 1.65, sun edge in",Atlanta,8,south,5.696,4.026
+"plan 5, skylight 1.65, sun edge in",Atlanta,9,south,7.24,5.69
+"plan 5, skylight 1.65, sun edge in",Atlanta,10,south,11.28,7.945
+"plan 5, skylight 1.65, sun edge in",Atlanta,11,south,11.412,7.576
+"plan 5, skylight 1.65, sun edge in",Atlanta,12,south,10.735,6.694
+"plan 5, skylight 1.65, sun edge in",Atlanta,1,sky,0.119,0.801
+"plan 5, skylight 1.65, sun edge in",Atlanta,2,sky,0.145,1.111
+"plan 5, skylight 1.65, sun edge in",Atlanta,3,sky,0.202,1.736
+"plan 5, skylight 1.65, sun edge in",Atlanta,4,sky,0.24,3.345
+"plan 5, skylight 1.65, sun edge in",Atlanta,5,sky,0.275,5.26
+"plan 5, skylight 1.65, sun edge in",Atlanta,6,sky,0.38,7.103
+"plan 5, skylight 1.65, sun edge in",Atlanta,7,sky,0.339,6.773
+"plan 5, skylight 1.65, sun edge in",Atlanta,8,sky,0.258,4.241
+"plan 5, skylight 1.65, sun edge in",Atlanta,9,sky,0.208,2.293
+"plan 5, skylight 1.65, sun edge in",Atlanta,10,sky,0.171,1.178
+"plan 5, skylight 1.65, sun edge in",Atlanta,11,sky,0.129,0.85
+"plan 5, skylight 1.65, sun edge in",Atlanta,12,sky,0.118,0.725
+"plan 5, skylight 1.65, sun edge in",Atlanta,1,other,0.008,0.056
+"plan 5, skylight 1.65, sun edge in",Atlanta,2,other,0.011,0.069
+"plan 5, skylight 1.65, sun edge in",Atlanta,3,other,0.013,0.086
+"plan 5, skylight 1.65, sun edge in",Atlanta,4,other,0.018,0.111
+"plan 5, skylight 1.65, sun edge in",Atlanta,5,other,0.016,0.124
+"plan 5, skylight 1.65, sun edge in",Atlanta,6,other,0.019,0.143
+"plan 5, skylight 1.65, sun edge in",Atlanta,7,other,0.019,0.144
+"plan 5, skylight 1.65, sun edge in",Atlanta,8,other,0.017,0.134
+"plan 5, skylight 1.65, sun edge in",Atlanta,9,other,0.013,0.093
+"plan 5, skylight 1.65, sun edge in",Atlanta,10,other,0.012,0.085
+"plan 5, skylight 1.65, sun edge in",Atlanta,11,other,0.008,0.062
+"plan 5, skylight 1.65, sun edge in",Atlanta,12,other,0.008,0.052
+"plan 5, skylight 1.72",Atlanta,1,south,11.081,6.936
+"plan 5, skylight 1.72",Atlanta,2,south,9.631,6.526
+"plan 5, skylight 1.72",Atlanta,3,south,8.469,6.324
+"plan 5, skylight 1.72",Atlanta,4,south,6.141,4.973
+"plan 5, skylight 1.72",Atlanta,5,south,5.079,2.856
+"plan 5, skylight 1.72",Atlanta,6,south,5.399,2.356
+"plan 5, skylight 1.72",Atlanta,7,south,5.374,2.641
+"plan 5, skylight 1.72",Atlanta,8,south,5.694,4.017
+"plan 5, skylight 1.72",Atlanta,9,south,7.293,5.689
+"plan 5, skylight 1.72",Atlanta,10,south,11.231,7.9
+"plan 5, skylight 1.72",Atlanta,11,south,11.506,7.467
+"plan 5, skylight 1.72",Atlanta,12,south,10.762,6.603
+"plan 5, skylight 1.72",Atlanta,1,sky,0.14,0.834
+"plan 5, skylight 1.72",Atlanta,2,sky,0.182,1.133
+"plan 5, skylight 1.72",Atlanta,3,sky,0.237,1.833
+"plan 5, skylight 1.72",Atlanta,4,sky,0.326,3.46
+"plan 5, skylight 1.72",Atlanta,5,sky,0.539,5.441
+"plan 5, skylight 1.72",Atlanta,6,sky,0.838,7.171
+"plan 5, skylight 1.72",Atlanta,7,sky,0.718,6.871
+"plan 5, skylight 1.72",Atlanta,8,sky,0.398,4.418
+"plan 5, skylight 1.72",Atlanta,9,sky,0.265,2.391
+"plan 5, skylight 1.72",Atlanta,10,sky,0.207,1.211
+"plan 5, skylight 1.72",Atlanta,11,sky,0.154,0.873
+"plan 5, skylight 1.72",Atlanta,12,sky,0.123,0.758
+"plan 5, skylight 1.72",Atlanta,1,other,0.01,0.06
+"plan 5, skylight 1.72",Atlanta,2,other,0.012,0.071
+"plan 5, skylight 1.72",Atlanta,3,other,0.015,0.091
+"plan 5, skylight 1.72",Atlanta,4,other,0.018,0.119
+"plan 5, skylight 1.72",Atlanta,5,other,0.018,0.124
+"plan 5, skylight 1.72",Atlanta,6,other,0.022,0.15
+"plan 5, skylight 1.72",Atlanta,7,other,0.021,0.149
+"plan 5, skylight 1.72",Atlanta,8,other,0.02,0.14
+"plan 5, skylight 1.72",Atlanta,9,other,0.016,0.093
+"plan 5, skylight 1.72",Atlanta,10,other,0.019,0.087
+"plan 5, skylight 1.72",Atlanta,11,other,0.01,0.06
+"plan 5, skylight 1.72",Atlanta,12,other,0.011,0.053
+"plan 5, skylight 1.65, window 2.78",Atlanta,1,south,11.643,7.62
+"plan 5, skylight 1.65, window 2.78",Atlanta,2,south,10.367,7.257
+"plan 5, skylight 1.65, window 2.78",Atlanta,3,south,9.235,6.936
+"plan 5, skylight 1.65, window 2.78",Atlanta,4,south,6.474,5.462
+"plan 5, skylight 1.65, window 2.78",Atlanta,5,south,5.397,3.075
+"plan 5, skylight 1.65, window 2.78",Atlanta,6,south,5.731,2.569
+"plan 5, skylight 1.65, window 2.78",Atlanta,7,south,5.718,2.886
+"plan 5, skylight 1.65, window 2.78",Atlanta,8,south,6.051,4.381
+"plan 5, skylight 1.65, window 2.78",Atlanta,9,south,7.712,6.281
+"plan 5, skylight 1.65, window 2.78",Atlanta,10,south,11.949,8.773
+"plan 5, skylight 1.65, window 2.78",Atlanta,11,south,12.275,8.269
+"plan 5, skylight 1.65, window 2.78",Atlanta,12,south,11.363,7.109
+"plan 5, skylight 1.65, window 2.78",Atlanta,1,sky,0.133,0.82
+"plan 5, skylight 1.65, window 2.78",Atlanta,2,sky,0.171,1.098
+"plan 5, skylight 1.65, window 2.78",Atlanta,3,sky,0.216,1.756
+"plan 5, skylight 1.65, window 2.78",Atlanta,4,sky,0.276,3.402
+"plan 5, skylight 1.65, window 2.78",Atlanta,5,sky,0.528,5.348
+"plan 5, skylight 1.65, window 2.78",Atlanta,6,sky,0.829,7.016
+"plan 5, skylight 1.65, window 2.78",Atlanta,7,sky,0.735,6.737
+"plan 5, skylight 1.65, window 2.78",Atlanta,8,sky,0.364,4.366
+"plan 5, skylight 1.65, window 2.78",Atlanta,9,sky,0.227,2.346
+"plan 5, skylight 1.65, window 2.78",Atlanta,10,sky,0.16,1.174
+"plan 5, skylight 1.65, window 2.78",Atlanta,11,sky,0.143,0.827
+"plan 5, skylight 1.65, window 2.78",Atlanta,12,sky,0.132,0.751
+"plan 5, skylight 1.65, window 2.78",Atlanta,1,other,0.007,0.052
+"plan 5, skylight 1.65, window 2.78",Atlanta,2,other,0.009,0.066
+"plan 5, skylight 1.65, window 2.78",Atlanta,3,other,0.014,0.085
+"plan 5, skylight 1.65, window 2.78",Atlanta,4,other,0.014,0.124
+"plan 5, skylight 1.65, window 2.78",Atlanta,5,other,0.012,0.125
+"plan 5, skylight 1.65, window 2.78",Atlanta,6,other,0.013,0.138
+"plan 5, skylight 1.65, window 2.78",Atlanta,7,other,0.013,0.138
+"plan 5, skylight 1.65, window 2.78",Atlanta,8,other,0.014,0.139
+"plan 5, skylight 1.65, window 2.78",Atlanta,9,other,0.011,0.101
+"plan 5, skylight 1.65, window 2.78",Atlanta,10,other,0.012,0.086
+"plan 5, skylight 1.65, window 2.78",Atlanta,11,other,0.01,0.071
+"plan 5, skylight 1.65, window 2.78",Atlanta,12,other,0.006,0.047
