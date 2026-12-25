@@ -60,7 +60,7 @@ It stays off until reset by hand and sounds an alarm that needs no house power. 
 | Escape lights | main battery in the load list; **must move to the alarm battery** | then about 29 h, 9 with sirens sounding, half of that in cold; 90 minutes are asked |
 | Fans, low | main battery | 10 to 16; 35 to 57 without any heating |
 | Backup heater | main battery, 30 W; electrical asks for its own | 10 to 16 |
-| Bed door | meant to shut without power (DEC-046), **not checked** | must open by hand from both sides and keep the air gap of SAF-14 |
+| Bed door | meant to shut without power, **not checked** | must open by hand from both sides and keep the air gap of SAF-14 |
 
 **So in frost without power nobody sleeps in the house, and everybody leaves the same day. If the heater stops too: out within 2 hours.** Drain the water (about 38 minutes) only if time allows. The climate thread's sleeping rules hold as well.
 
