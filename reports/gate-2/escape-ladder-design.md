@@ -152,7 +152,7 @@ A film of water of 0.1 mm all round the tubes, with about 6 g of salt a litre; b
 **No window is shown as a way out while the frame is live.** At the beds the plates sit 2.05 to 2.20 m up, and a middle-sized man reaches 2.11 m. At the bath sill, window, post and the pads of the legs, 0.79 m up, are all within reach of somebody who already stands on the ground. The window's frame is planned in glass fibre (DEC-049), its latches, hinges and spring are metal. The wall pads and sockets must have no metal through to the frame. Telling people where to hold is no protection.
 
 <a id="what-would-have-to-fail"></a>
-**What would have to fail** (from [electrical-safety.md](../gate-3/electrical-safety.md), section 9; our reading, electrical has to confirm it):
+**What would have to fail** (from [electrical-safety.md](../gate-3/electrical-safety.md), section 9; our reading of the sources):
 
 | Source | At night, in a fire |
 | --- | --- |
@@ -160,15 +160,17 @@ A film of water of 0.1 mm all round the tubes, with about 6 g of salt a litre; b
 | **Battery, 48 V** | tied to the frame at its minus side. A burnt wire is a short and blows its fuse. We see no way back through the soil without a shore cord |
 | **Shore power, 120 V** | **the real case.** Either the site's earth wire is broken or wrongly wired, and nobody measured it, **and** a live wire touches the frame. **A fire can cause that second fault itself,** by burning a cable. Or the site's earth wire is itself live: then one fault is enough, and no switch in the house cuts it |
 
-**So not every night, but fire and live frame are not independent on shore power.** What makes it unlikely: the earth of the site measured on arrival, frame to stake at most 5 V alternating and 12 V direct; the meter at the door watched all the time; **no sleeping on a site that fails this.** Asked of electrical: may a smoke alarm switch shore power off in the house? It would stop the second fault, not a live earth wire.
+**So not every night, but fire and live frame are not independent on shore power.** What makes it unlikely: the earth of the site measured on arrival, frame to stake at most 5 V alternating and 12 V direct; the meter at the door watched all the time; **no sleeping on a site that fails this.** A smoke alarm cuts shore power in the house (electrical, 2026-12-25): right, but it stops only the second fault, not a live earth wire, **so it does not replace the caps.**
 
-**Rule for people: in a fire out, by the nearest way without smoke, whatever the meter says.** Smoke kills in minutes; the shock takes two faults or a bad site. Without a fire and with a high meter: the insulated steps, not a window.
+**Decided by electrical's reader (2026-12-25, passed on by the coordinator): against a live frame no window counts as a way out without the insulated ladder AND the caps, whatever the post does. Both are a must at the two beds and the bath.** As the caps are not drawn, no window counts today; with them, only once the wet test is passed.
+
+**Rule for people: in a fire out, by the nearest way without smoke, whatever the meter says.** Smoke kills in minutes; the shock takes two faults or a bad site. **Without a fire and with a live frame** (over 5 V alternating or 12 V direct from frame to ground): the board opens shore power by itself. If the frame is still live, **everybody stays inside and calls the site's operator.** Nobody who lives there pulls the plug, and nobody climbs out of a window. (Electrical's rule; it replaces our earlier "insulated steps".) The fire sentence above is ours.
 
 **So the material alone is not enough.** Therefore:
 
 1. **Rails, feet, post, and at the bath arms and legs: glass fibre.** The bed's arms stay steel, in glass-fibre sleeves. Rungs may be metal: each stands alone, with 0.29 m of glass fibre to the next. The foot plate and pegs touch only the ground.
 2. **Rubber skirts,** 40 mm wide, on each arm and leg, and on each rail below the arms, so that a dry ring stays under them. **Not tried; at the bath and the door steps everything rests on them.**
-3. **All metal in the wall counts as live:** plates, sockets, pads, hooks, latches. The bed plates sit 6 mm from the deck's angle. No tie of metal to the frame; if shell needs one for strength, glass fibre. **A glass-fibre cap over each plate, hook, socket and pad,** closed at the top and sides, drip edge below; the ladder's arms pass through a slot. Not drawn. Windows notes plastic caps on hinges and spring; the latches' strikers must stay bare.
+3. **All metal in the wall counts as live:** plates, sockets, pads, hooks, latches. The bed plates sit 6 mm from the deck's angle. No tie of metal to the frame; if shell needs one for strength, glass fibre. **A must: a glass-fibre cap over each plate, hook, socket and pad,** closed at the top and sides, drip edge below; the ladder's arms pass through a slot. Not drawn. Windows notes plastic caps on hinges and spring; the latches' strikers must stay bare.
 4. **Wash with clean water after salted roads,** wax twice a year. No grit tape or glowing strip with metal in it.
 
 **Test, unpowered house, ladders in place:** wet everything with water that holds 6 g of salt a litre (a level teaspoon) and road dirt. **Join all metal in the wall under that window with one wire,** latches and hinges too. Measure from it to wet cloths round both rails together 1.5 m above the ground, and laid on every cap, on sill and post, then to a metal plate under the feet. **24,000 ohm or more for the whole, not for each part,** else the ladder does not count as a way out with a live frame. The meter must read well near 24,000 ohm; many insulation testers do not. Electrical has to confirm voltage, meter and salt.
