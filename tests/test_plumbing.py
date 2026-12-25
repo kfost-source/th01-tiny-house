@@ -96,4 +96,21 @@ def test_peroxide_dose():
 def test_quick_drain():
     import drain_time as X; r = X.main(); w = r["linked handles, heater drain 12.07 mm"]; assert w == [4.8, 8.7, 11.6] and r["linked handles, heater drain 6 mm"][1] > 10      # the report's numbers
     assert X.job(2, 6, False, 1) > sum(s[2] for s in X.STEPS) + X.LOOK      # the look waits for the slowest outlet
+def test_tanks_run_dry():
+    import run_dry as X; r = X.main(); assert max(v["1 deg"] for v in r["stays_l"].values()) < 2 and max(v["2 deg"] for v in r["stays_l"].values()) < 5      # the departure check trusts "empty" under 5 L
+    f = {(i, j): 0. for i in range(100) for j in range(50)}; assert X.left(f, set(), set(), (0, 25), .01, 3.14159) == pytest.approx(.5 * .01 * 1 * 1 * .5 * 1000 + 1.1, abs=.15)      # flat floor 1 x 0.5 m, 1% away from the drain: a wedge, plus lip and film
+    assert X.stepped_hz(100, 266, 754) == pytest.approx(X.hz(.488, .1495), rel=.03) and all(sum(c) > 1100 for v in r["cells_mm"].values() for c in [list(v.values())[0]] if len(c) == 3)      # over the level part of the floor the step does not matter
+    assert sum("EVERY cell" in s for s in D["level_reading"]) == 1 and r["behind_a_blocked_hole_l"]["front, grey, far side"] > 30      # a probe at the lowest point alone would call this empty
+    assert X.hz(.69, .075) == pytest.approx((9.81 * .075) ** .5 / 2 / .69, rel=.03)      # shallow water: a wave there and back
+    assert D["water_tanks"]["drinking"]["fall"] == .02 and [q["into"] for q in D["used"] if q["id"] == "D8"] == ["front, grey"]
+def test_water_off_grid():
+    import offgrid_water as X; r = X.main(); w = r["ways"]; assert w["today"]["lasts"] == 2.8 == w["rain, dew or shower water for the toilet only"]["lasts"]      # the shower side is full when the drinking tank is empty
+    assert r["week"]["today"]["dirty_l"] == pytest.approx(7 * r["carried_away_for_one_more_day_l"], abs=1) and r["week"]["today"]["one_bag_is_enough"]; assert w["shorter showers, less at the taps"]["ends_first"] == "toilet" and w["the same, shorter flushes, 6 L"]["lasts"] == 3.5 and all(sum(X.USE[k] for k in X.INTO if X.INTO[k] == c) == pytest.approx(D["used_l_day"][n], abs=.15) for c, n in (("grey", "front, grey"), ("kitchen", "rear, kitchen")))
+def test_frost_water_ends_away_from_the_ways_out():
+    def away(p):
+        o = []
+        for (a, b), (c, e) in D["ways_out"].values(): t = max(0, min(1, ((p[0] - a) * (c - a) + (p[1] - b) * (e - b)) / ((c - a) ** 2 + (e - b) ** 2))); o.append(math.hypot(p[0] - a - t * (c - a), p[1] - b - t * (e - b)))
+        return min(o)
+    under = max(away((x, y)) for x in range(0, 4800, 50) for y in range(-137, 2284, 50)); assert 1850 < under < 2000 and away(D["collected_outlet"]["under_the_house"]) == pytest.approx(under, abs=5)      # no place under the house is 2 m from every way out
+    assert away(D["collected_outlet"]["hose_end"]) >= 2000
 def test_smaller_tanks(): import tank_sizes as X; r = X.main(); assert r["today"]["litres"]["drinking"] == 200 and 12 < r["all about two days"]["saves_kg"] < 15 and r["one day"]["saves_kg"] > 25

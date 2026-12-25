@@ -80,15 +80,16 @@
   "D3": 0.46,
   "D5": 0.52,
   "D6": 0.52,
+  "D8": 0.2,
   "D7": 0.52,
   "three vents, two and two joined at the ceiling, two through the roof": 1.12,
-  "six dry traps": 1.2,
-  "backwater valve and hand valve": 0.6,
+  "seven dry traps": 1.4,
+  "backwater valve and two hand valves": 0.8,
   "hose to pump the garden low": 0.3,
   "fittings": 0.8,
   "caps and hose ends": 0.5
  },
- "drains_kg": 8.1,
+ "drains_kg": 8.7,
  "drains_kg_before": 11,
  "first_drawing_pipe_kg": 7.3,
  "tanks_kg": {
@@ -98,5 +99,5 @@
   "rear_before": 8.4,
   "second_dump_valve": 0.8
  },
- "net_kg": 12.4
+ "net_kg": 13.0
 }

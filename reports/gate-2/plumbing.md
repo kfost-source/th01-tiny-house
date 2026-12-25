@@ -45,6 +45,20 @@ Checked against layout's second version (`gate2/interior-short`, af72790, not re
 - **Open: two new frost drains empty under the sink, beside the glass door.** SAF-22 wants outlets 2 m from steps and exits, so each needs a hose under the floor, past the rear tank, to a safe point.
 - **Does the pipe over the door drain and stay warm?** On paper it falls both ways from its air inlet, 2.9%, each side to its own drain, and the test now fails if that slope is lost (CALCULATED). The air inlets stand at y under 620, behind the shelves, where there is room for them, with a drip edge. The pipes run on the room side of the door's frame, never behind the leaf's edge, open to the room, with the third frost sensor at that spot. How cold it gets there is not shown; the cold test must measure it.
 - **For the garden:** the tray's outlet at its rear end, about x 3,560, y 600.
+- **Battery notches: SUPERSEDED by the [floor battery](under-the-floor.md), kept as a record.**  x 4,133 to 4,823 in both long sides, taken as 400 mm deep from the outer wall and from 445 mm under the floor to 550 above it, plus 41 mm of fire wall.** That is y under about 304 and over about 1,842 inside (hand sum from `sim/battery-box/on_board.py`, df263a9, side walls of 137 mm). What of the plumbing is there:
+
+| Part | In the way? | Change |
+| --- | --- | --- |
+| Rear dirty tank, y 500 to 1,723 | No. About 120 mm to the kitchen side's notch, 200 to the other | None |
+| **Kitchen sink's trap and pipe, x 4,456, y 1,866** | **Yes** | Trap above 591 mm or in front of y 1,842; only about 256 mm of cupboard depth is left low down |
+| **Frost drains DV-108, 109 with their linked handle, purge valve QV-1, tap valves** | **Yes, if they stay at the back of the cupboard** | In front of y 1,842 |
+| Kitchen pipes, low run and riser behind the dosing machine | Only if they run at y under 304 | Keep them at y 310 to 600 |
+| Garden tray and dosing machine drains, y 590 to 600 | No | None |
+| **Rear tank's outlet hose** | **Yes, to either side** | Dump connection at the rear edge beside the glass door, or ahead of the notch behind the wheels; not drawn. It must not lie on the way out |
+| **Hoses of DV-108, 109** | **Yes, to either side** | Under the middle of the house toward the axles, 1.7 m falling 2.5%, so the water ends 2 m from the glass door and never beside a battery. Freezing shut is not shown |
+| Drinking tank, front tank, heater, garden tanks | No | None |
+
+  **Also:** the notch's roof stands under sink and pipes, so it must be watertight and needs its own leak sensor. The floor hole of the kitchen drain (x 4,340, y 1,635) is about 200 mm from the notch and must be sealed gas-tight, or battery gas comes in there. No relief valve or frost drain may end near a battery.
 - **Review of this change:** one separate reviewer, 10 points. The worst: the check had become too easy and passed a missing valve or a level pipe; corrected, with tests that fail on both. These corrections were not reviewed again.
 - **Not checked:** whether a cross beam of the frame lies where the rear tank grows.
 
@@ -191,7 +205,7 @@ The first drawing sent the sink 3.9 m under the floor into the toilet's tank. Se
 | Rear | Kitchen, dosing machine, old plant water, tray | 65 | 3.1 |
 
 - **Full walls part toilet and shower water,** each side with its own dump valve, vent and level stop. The front tank's two vents join at the ceiling, far above the highest water. If a wall cracks, sewage could reach the shower pan. The dry trap and the 90% stop stand between; the walls must be welded in and tested with water on one side.
-- **They must empty below 5 L (SAF-05):** floors fall 2% across and 1% along the house's width to a low point at each valve. With the house 1° out of level at most about 2 L stay (CALCULATED); with level floors it was about 7.
+- **They must empty below 5 L (SAF-05):** floors fall 2% across and 1% along the house's width to a low point at each valve. With the house 1° out of level at most about 2 L stay, at 2° up to 5 (CALCULATED, [tanks run dry](tanks-run-dry.md)); with level floors it was about 7.
 - **The emergency rinse (SAF-46) gets its own 25 L container.** This tank has no 25 L to keep free: it would then last 2 days instead of 2.8.
 - **Drain places corrected (fifth review):** the kitchen pipe met the rear tank's wall, and four others left no room for a flange, because the test looked only at the middle of each pipe. Every pipe now has 25 mm round it: kitchen x 4,340 y 1,635, basin x 670 y 870, shower y 470, garden tray and dosing machine together x 4,340 y 590, relief funnel y 1,680 (places of the new floor plan). The front tank's two walls moved 20 mm for the toilet's flange.
 - **Runs above the floor,** at 2%: kitchen sink 0.35 m, basin 0.5 m between shower and toilet, dosing machine 0.55 m and garden tray 0.8 m, both under the machine (outlets ASSUMED), relief funnel 0.4 m. All fit under 175 mm. Holes in cabinets and walls are for layout.
@@ -200,7 +214,7 @@ The first drawing sent the sink 3.9 m under the floor into the toilet's tank. Se
   - **Rear:** walls at y 860 and 1,290, widths about 322, 426 and 395 mm, each with a 40 mm hole at the floor and one at the top.
   - **Weight:** about 0.5 kg for each front wall and 0.3 for each rear one, counted.
   - **Cleaning still works, with two demands:** each of the six cells needs its own rinse nozzle from above, and the sink a strainer, or food blocks the lower hole. The toilet chamber has no holes at all, only a tube along one side that must not trap paper. To be tried with clean water.
-- **Empty before driving, a reading to trust:** the departure check believes "empty" only when three things agree: pressure at the lowest point, a sensor strip outside the wall, and the count of litres that went in since the dump valve last stood open for 3 minutes. A dirty or dead sensor then reads "not empty", never the other way.
+- **Empty before driving, a reading to trust:** the departure check believes "empty" only when these agree: pressure at the lowest point, a sensor strip on **every** part between two inner walls, a tilt of 1° or less while draining, and the count of litres that went in since the dump valve last stood open for 3 minutes. A dead sensor counts as "not empty". **A blocked hole in an inner wall can hide up to 40 L** from the probe and the count ([tanks run dry](tanks-run-dry.md)); only the strips see that. They are not drawn or tested.
 - **The garden tray** has its own hand valve, dry trap and backwater valve, then joins the dosing machine's drain to one hole in the floor. The worst that could come up is kitchen water, not sewage. Its rim must be 50 mm, not 35 (sway study).
 - **Changes for others:** front tank 640 x 1,380 x 230 instead of 620 x 1,200 x 205 mm, rear tank 675 instead of 900 mm long. Rinse water of the dosing machine now goes to the rear tank, and its level stop with it: one full emptying of 33 L fits only below 36 L.
 
