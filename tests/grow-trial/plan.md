@@ -61,7 +61,7 @@ From `garden/crops.csv` unchanged, so the trial tests the same numbers the food 
 - **Earth-fault protected outlet,** drip loops in every cable, lamps and plugs above the water, a tray and a water alarm below. All lamps together draw under 450 W. Buy only lamps with a UL or ETL listing: none was seen on the pages read for the lamps in the list, so check first or take another make.
 - **Goggles and gloves** for pH liquids and salts, out of reach of children and pets, never near bleach. Handle them only where a tap or shower for 15 minutes of rinsing is within 10 seconds' walk. The bottle in the list is only for the way there.
 - **[Food-safety plan](../../garden/food-safety.md) applies.** Labels on potato and tomato plants. Sprouts are not part of the trial.
-- **Eating the harvest:** cook all shoots until two batches in a row have come back clean from the laboratory (264 USD, optional, not in the price above), or do not eat them. Weigh first, eat later.
+- **Eating the harvest:** cook the leaves, and all shoots until two batches in a row have come back clean from the laboratory (264 USD, optional, not in the price above), or do not eat them. Weigh first, eat later.
 - **Mushrooms are not in stages 1 and 2.** They are 35% of the planned harvest, but no safe spore level is known. If the owner wants them tested, do it only in a shed or garage that nobody lives in, with the box vented outdoors and a fitted N95 mask: about 185 USD, 8 weeks, two bags of 1 kg of dry straw, expected 580 to 1,140 g a bag (the brief's range).
 
 ## Steps
