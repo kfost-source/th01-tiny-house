@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Battery under the floor by DEC-055, copied from sim/floor-pack/dec-055.yaml (gate2/floor-pack d205927); that file counts. mm: x from the inside of the front wall, y from the sun-side inner wall, z over the road.
+rails_y: [352, 1794]
+battery: {x: [2744, 3397], y: [[634.5, 1023.5], [1122.5, 1511.5]], z: [354.5, 642.5], kg: 95}      # MG Energy Systems RS230, two; our own outline from the maker's sheet
+cross_tubes: {x: [2584, 3652], size: 80, z: 558, wall: 4}
+side_beams: {x: [2664, 3652], y: [573, 1533], wide: 40, z: [558, 638], wall: 4}
+crossbars: {x: [2668, 3405], wide: 68, y: [613, 1533], z: [596, 646], wall: 4}
+end_plates: {x: [2736, 3397], t: 8, y: [610, 1536], z: [350.5, 646], plugs_z: [545, 596], outlet: 124}      # size of the openings chosen here; ribs not drawn
+fire_floor: {x: [2584, 3732], z: [648.5, 689.5], kg: 34}      # weight of the list, with its hangers
+guard: {x: [2700, 3405], y: [610, 1536], z: [283.5, 320.5], kg: 37}
+rail_angles: {long: 100, leg: 50, t: 8, tall: 80}      # legs' directions chosen here: the long one along the tube
+pipes: {od: 82, wall: 1.0, y: [829, 1317], x_z: [[3397, 527], [3544, 500], [3775, 431], [4450, 427], [4890, 505]], turn: [4480, 4600], under_bar_y: [410, 510]}      # both turn squarely toward the sun side behind 4,435, one after the other: straight slanting runs from 4,450 would touch each other. Chosen here; riser stays the plan's block

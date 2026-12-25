@@ -1,0 +1,7 @@
+case,down on one tongue N,down on each support N,bar N/mm2,tongue plate N/mm2,machine's tube N/mm2,leg N/mm2,pull on the foot's bolts N
+"bump, 3 g net",1310,1965,68,15,97,0,0
+"bump, 3 g and gravity",1747,2620,90,20,129,0,0
+forward 0.8 g,437,655,158,5,32,18,0
+rearward 0.5 g,437,655,107,5,32,11,0
+sideways 0.5 g,437,655,23,25,71,43,914
+"together, 60%",1223,1834,144,26,114,37,549
