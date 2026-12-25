@@ -1,6 +1,6 @@
 # Moving day: does it fit into one day? (2026-12-25)
 
-**Result: on paper, two people can move about 100 miles in one day, also to new ground: ready to sleep at about 17:30, or 21:30 if every step is slow, on a dry, calm, light day at normal road speed. 200 miles work only on a good day. One person alone cannot do it: the window ladders and the pull tests need two.** Every minute is ASSUMED; nobody has done any step.
+**Result: on paper, two people can move about 100 miles in one day, also to new ground: ready to sleep at about 17:30, or 21:30 if every step is slow, on a dry, calm day with sunset after 18:30, at normal road speed. 200 miles work only on a good day. One person alone cannot do it: the window ladders and the pull tests need two.** Every minute is ASSUMED; nobody has done any step.
 
 | Start 07:00, ready to sleep at (all steps slow) | Two people | One, with a helper for those steps |
 | --- | --- | --- |
@@ -11,7 +11,7 @@
 
 [Every step and every sum](../../sim/moving/results.md). Owners' page: [Moving day on a clock](../../handbook/routines/10-moving-day-sheet.md). Rebuild: `python sim/moving/day.py`.
 
-- **The slow day is what counts for safety.** So the page names the latest moment to stop driving, taken from the slow arrival. After it, nobody sleeps in the house. It holds only dry, calm and by daylight: rain after dark means nobody sleeps there. So the older rule, 5 hours before sunset, comes first.
+- **The slow day is what counts for safety.** So the page names the latest moment to stop driving, taken from the slow arrival. After it, nobody sleeps in the house. It holds only dry, calm and by daylight: rain after dark means nobody sleeps there. So the rule in hours before sunset comes first: 5½ for two, 6½ for one with a helper (slow arrival 306 and 382 minutes).
 - **What makes the day long:** leaving takes two people about 4 hours, of it one hour for anchors, ladders and prop, which must stay until everybody is up. Arriving takes about 4 hours, mostly anchors.
 - **What was moved to the evening before:** boxes, dosing machine, harvest, waste tanks, water heater off. Ground panels too: in the morning they are wet with dew and may not be touched.
 - **Six anchors, only on firm, dry ground up to 4 degrees; on wet, soft, steeper or icy ground nobody sleeps there,** because the ten asked for there have no places on this house (strap bracket study and coordinator, 2026-12-25, provisional). A storm of 45 m/s is not shown to be held. The truck carries six. So have a second place in mind: the ground may turn out wet.

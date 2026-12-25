@@ -46,7 +46,7 @@ The brief wants one person to manage. Three ways:
 | B. The same with new anchors at each place | The tests take as long; setting the anchors makes the day too long. Two days, with a night elsewhere | the same |
 | C. Truly one person | Needs the remote pull, trials that prove it and the ladders, an engineer's yes, and an answer for the climb | 18 to 28 kg, about $3,300 to 4,500 |
 
-C would eat 15 to 25 kg of the 19 kg that a 4,300 lb truck has left with two people aboard, so it does not fit there; one person travelling alone frees about 75, and part of the 57 kg of test gear counted today may drop out.
+C would eat 15 to 25 kg of the 27 kg that a 4,300 lb truck has left with two people aboard, so it does not fit there; one person travelling alone frees about 75, and part of the 57 kg of test gear counted today may drop out.
 
 ## Checked, and not known
 

@@ -59,11 +59,11 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 | Bedding, seats to the truck | 5 | 10 | 18 | our guess |
 | Post breaker off, shore lead in; screens in | 6 | 12 | 20 | our guess |
 | Garden lids, plugs, pump pulses; sink washed | 3 | 6 | 12 | our guess |
-| Knob to Travel. House water, drinking tank out: hot | 20 | 38 | 60 | service study: whole drain about 38 minutes |
+| Knob to Travel. Drinking tank empty until nothing runs: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md) | 20 | 38 | 60 | service study: whole drain about 38 minutes |
 | Both waste tanks empty | 8 | 13 | 20 | sim/service J05 |
-| Heaters, hob off; latches, windows; 12 L water to cab. **All out for good** | 6 | 10 | 20 | our guess |
+| Climate units, hob off; latches, windows; 12 L water to cab. **All out for good** | 6 | 10 | 20 | our guess |
 | Window ladders onto the rack, tied | 8 | 15 | 25 | our guess |
-| Roof solar off, one minute, measure volts; house straps off. Somebody stays here now | 5 | 10 | 20 | our guess |
+| Inverters, house power, roof solar off, one minute, measure volts; house straps off. Somebody stays here now | 5 | 10 | 20 | our guess |
 | Six anchors out (staying: caps on, 6 minutes) | 18 | 36 | 60 | our guess |
 | Steps in, neck prop out, rear jacks up | 3 | 6 | 12 | our guess |
 | Rest of packing part 1, strapped | 10 | 20 | 35 | our guess |
@@ -71,4 +71,4 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 | Tyres, wheel nuts | 6 | 10 | 16 | sim/service J14 |
 | Packing part 2 | 10 | 15 | 25 | our guess |
 | Walk round, nobody inside. Go | 3 | 5 | 10 | our guess |
-| Scale: 12,250 lb at most, hitch 18.8% to 2,700 lb. Else do not drive | 15 | 30 | 60 | our guess |
+| Scale: 12,250 lb at most, hitch 18.8% to 2,700 lb, truck and its rear axle under the door label. Else do not drive | 15 | 30 | 60 | our guess |

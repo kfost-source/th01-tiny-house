@@ -6,6 +6,8 @@
 
 One person, about 8 minutes, no power needed. There is **no single handle.** Labels and colours are only proposed.*† <!-- water, SAF-22, M-52 -->
 
+**A move, mild all the way? Not this list:** [Tap water after a move](15-water-after-a-move.md). **Never empty the tank in a heat warning, or before new water is at hand.** <!-- water, SAF-12 -->
+
 1. **Everybody 2 m (7 ft) away from the outlets, also those beside the rear glass door: up to 149 °F (65 °C), it burns in seconds. You too: stand to the side.** Also the morning after you switched the heater off.* <!-- water, SAF-34 -->
 2. Before any knob or tap: breakers of water heater and water off. An empty heater burns. <!-- SAF-34, M-23 -->
 3. Water bay: the tank's lever marked DRAIN, then four knobs half a turn.* <!-- water -->

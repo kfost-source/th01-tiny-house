@@ -14,7 +14,7 @@
 - [ ] No dead tree or dead branch that could reach the house. No bare ridge. <!-- NO RULE -->
 - [ ] No steep dip or hump on the way in: the raised part comes close to the truck.* <!-- SAF-28 -->
 - [ ] No engine or generator within 10 m (33 ft), your neighbours' too.* <!-- SAF-23 -->
-- [ ] **Name a solid building within 15 minutes, open day and night.** None? Do not stay when gusts over 40 mph (18 m/s) are forecast.* <!-- SAF-43, NO RULE -->
+- [ ] **Name a solid building within 15 minutes, open day and night.** None? Do not stay when gusts over 34 mph (15 m/s) are forecast.* <!-- SAF-43, NO RULE -->
 - [ ] Heat, frost or storm forecast: shelter or a fuelled vehicle in reach, see [Arriving](../routines/1-arriving.md).* <!-- SAF-43 -->
 
 ## 2. Room

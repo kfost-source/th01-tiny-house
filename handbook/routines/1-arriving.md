@@ -8,11 +8,11 @@
 
 - [ ] [Unhitching](6-unhitching.md), all of it: ramps, chocks, legs locked, rear jacks down. <!-- SAF-27, SAF-16 -->
 - [ ] **Staying the night, or nobody awake stays there: [anchors](16-anchors.md) first,** before steps, hose and cables. **Wet, soft, steep or icy ground, or an anchor fails: nobody sleeps here.** Ice, dark, rain or 34 mph (15 m/s) forecast: do not even unhitch.*† <!-- anchors, SAF-17, M-45 -->
-- [ ] Power on from the battery, shore lead still unplugged. Fresh-air fans run. <!-- SYS-002 -->
+- [ ] A stop by day: power on from the battery, shore lead still unplugged. Fresh-air fans run. **Before anybody outside touches the house: volts, frame to stake,** as on [Anchors](16-anchors.md).*† <!-- SYS-002, electrical, M-46 -->
 - [ ] Truck engine ran here? **Air for 10 minutes. Carbon monoxide meter under 9.*** <!-- SAF-23, guides -->
 - [ ] Open and shut every way out once; all are clear.† <!-- SAF-40, M-53 -->
 - [ ] Test button of every alarm and ground-fault breaker.* Water heater's breaker stays off. <!-- SAF-41, SAF-34 -->
-- [ ] **Last:** heater exhaust, air intakes and vents clear, no engine within 10 m (33 ft).* <!-- diesel, SAF-14, SAF-23, guides -->
+- [ ] **Last:** air intakes and vents clear, no engine within 10 m (33 ft).* <!-- SAF-14, SAF-23, guides -->
 
 ## 2. Before anyone sleeps
 

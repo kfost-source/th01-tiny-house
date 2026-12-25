@@ -1,6 +1,6 @@
 # Loading plan for moving day (2026-12-25)
 
-**Result: on paper everything has a place, the house's spare wheel and six anchors included, with nothing hard behind people and no kilogram more in the house, if the two window ladders ride on a rack over the truck's cab.** Hard things lie in the bed of an 8 ft truck, under a limit of 43 cm. In the cab, bench in, ride six soft bags of 7 kg and 12 L of sealed water in soft pouches. Only two people travel. Nothing was tried; most sizes are ASSUMED.
+**Result: on paper nearly everything has a place, the spare wheel included. NOT the house anchors: 48 or 60 inch ones are 1.22 or 1.52 m long, their place is 0.85 m. The push pole and the driver's bar of the pull test have none either. The rest fits, with nothing hard behind people and no kilogram more in the house, if the two window ladders ride on a rack over the truck's cab.** Hard things lie in the bed of an 8 ft truck, under a limit of 43 cm. In the cab, bench in, ride six soft bags of 7 kg and 12 L of sealed water in soft pouches. Only two people travel. Nothing was tried; most sizes are ASSUMED.
 
 **What stops a real moving day:**
 
@@ -11,7 +11,7 @@
 
 Script and numbers: `sim/loading/` (`plan.yaml`, `loading.py`, `results.txt`). Owners' page: [Packing for moving day](../../handbook/routines/8-packing-the-truck.md).
 
-## In the truck: 496 kg (1,094 lb)
+## In the truck: 488 kg (1,077 lb)
 
 | What | kg | Label |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ Script and numbers: `sim/loading/` (`plan.yaml`, `loading.py`, `results.txt`). O
 | **Window ladders:** two for the bed 23.1, one short one for the bath 7.3 | 30.4 | CALCULATED in the ladder design (branch `gate2/escape-times`), partly ASSUMED. The dealer read sells this ladder to fire departments only; the fallback is 2.7 kg heavier each |
 | **Four chocks** | 16.4 | SOURCED: [9 lb each](https://www.webstaurantstore.com/wheel-chock-8x8x12-9lb/829WC689B.html), shipping weight |
 | **Neck prop** | 10.9 | SOURCED: [Ultra-Fab tripod, 24 lb](https://www.etrailer.com/p-UF19-950400.html) |
-| Empty diesel cans, ground panel anchors | 8 + 8 | ASSUMED, DEC-028 |
+| Ground panel anchors | 8 | ASSUMED, DEC-028. The diesel cans are gone with the heater |
 | Shore cord and surge guard | 7.5 | ASSUMED, electrical list |
 | **Four pads,** 305 x 305 x 19 mm of polyethylene | 6.7 | CALCULATED |
 | Two ramps | 6 | ASSUMED, set-up study |
@@ -49,28 +49,28 @@ All CALCULATED from ASSUMED sizes; `sim/loading/` has the turn sums.
 **Still open for the rack:** a 2.50 m ladder on bars 0.7 m apart reaches over the windscreen, and wind lifts it there; its load must end 20 cm ahead of the cab's back wall, because house and cab come close when both tilt; the truck maker's limit for the roof was not found; lifting ladders of 11.6 kg to 2.1 m needs two people and a step; the ladders need two fixings each (SAF-08) that hold in wind at 55 mph.
 
 - **Chocks, pads and prop: 34 kg, not the 20 guessed.**
-- **Example on published figures, not a purchase tip:** Ford F-350 of 2025, single rear wheels, crew cab, 8 ft bed, 4x4, 7.3 l gas, basic trim, all-terrain tyres. Rating 11,900 lb, sticker 4,796 lb before options (SOURCED in `truck-and-licence.md`, pull request 50). With this load, two people 150 kg and hitch kit 60, that leaves 1,486 kg for the hitch load; our least sticker, now 4,300 lb, leaves 1,244 (CALCULATED). At the highest hitch load the pages allow, 1,225 kg, the need is about 4,260 lb, **so only 19 kg are left at 4,300. Two people of 100 kg need about 4,370 lb, more than that sticker. We propose 4,500 lb as the least.** The rear axle has its own part below. **We have seen no real label. Read the label and weigh the empty rear axle.**
-- **Tying down in the bed: not solved.** The load pulls with 2.9 kN at 0.8 g forward, 1.8 at 0.5 g sideways and **10.8 at 3 g upward;** with SAF-08's 1.5 that is 16.3 kN, held with any one fixing open (CALCULATED). Boxes B and C and the wheel would be bolted through the bed floor into its cross members, with rails on them for the rest; where that is allowed is a question for the truck's maker. The only cleat figures found are for a [Ford F-150](https://www.manualslib.com/manual/1236711/Ford-F-150.html?page=251): 275 lb between cleats straight across, 600 lb between cleats on a slant. Four cleats cannot hold it.
+- **Example on published figures, not a purchase tip:** Ford F-350 of 2025, single rear wheels, crew cab, 8 ft bed, 4x4, 7.3 l gas, basic trim, all-terrain tyres. Rating 11,900 lb, sticker 4,796 lb before options (SOURCED in `truck-and-licence.md`, pull request 50). With this load, two people 150 kg and hitch kit 60, that leaves 1,477 kg for the hitch load; our least sticker, now 4,300 lb, leaves 1,252 (CALCULATED). At the highest hitch load the pages allow, 1,225 kg, the need is about 4,240 lb, **so only 27 kg are left at 4,300. Two people of 100 kg need about 4,350 lb, more than that sticker. We propose 4,500 lb as the least.** The rear axle has its own part below. **We have seen no real label. Read the label and weigh the empty rear axle.**
+- **Tying down in the bed: not solved.** The load pulls with 3.0 kN at 0.8 g forward, 1.8 at 0.5 g sideways and **11.1 at 3 g upward;** with SAF-08's 1.5 that is 16.6 kN, held with any one fixing open (CALCULATED). Boxes B and C and the wheel would be bolted through the bed floor into its cross members, with rails on them for the rest; where that is allowed is a question for the truck's maker. The only cleat figures found are for a [Ford F-150](https://www.manualslib.com/manual/1236711/Ford-F-150.html?page=251): 275 lb between cleats straight across, 600 lb between cleats on a slant. Four cleats cannot hold it.
 - **How dense:** boxes A, B, D, E and F hold about 215 L inside beside the water can, so 78 kg must average 0.36 kg a litre (CALCULATED). Books and tins do, plates and pans do not (ASSUMED).
 - **Frost:** the 12 L reserve rides in the heated cab, as SAF-43 asks. The 8 L in the bed would freeze within half a day (ASSUMED): in frost leave that can empty.
 
 ## Does the rear axle stay within its rating?
 
-**Yes on paper for a bare truck, not shown for any real one. Single wheels: 1,225 kg on the ball, this load, two people and a full tank leave 204 to 547 lb. The diesel Ram is the tightest, and falls 22 lb short if its published empty weight leaves out the fuel. Nothing here was weighed.** The load adds 3,803 lb to the empty axle with each thing in its place; 4,024 if all of it counted there (CALCULATED, `sim/loading/`).
+**Yes on paper for a bare truck, not shown for any real one. Single wheels: 1,225 kg on the ball, this load, two people and a full tank leave 223 to 566 lb. The diesel Ram is the tightest, and falls 4 lb short if its published empty weight leaves out the fuel. Nothing here was weighed.** The load adds 3,784 lb to the empty axle with each thing in its place; 4,007 if all of it counted there (CALCULATED, `sim/loading/`).
 
 | Bare truck, crew cab, 8 ft bed, 4x4 | Rating less empty axle, lb | Left, lb | Left if the published weight leaves out the fuel |
 | --- | --- | --- | --- |
-| Ford F-350 2025, gas, larger tyres | 4,350 | 547 | 353 |
-| The same, diesel. Empty axle is a guess | 4,180 | 377 | 151 |
-| Chevrolet 3500 HD 2025, gas | 4,332 | 529 | 335 |
-| Ram 3500, gas | 4,094 | 291 | 97 |
-| Ram 3500, diesel | 4,007 | 204 | **-22** |
+| Ford F-350 2025, gas, larger tyres | 4,350 | 566 | 371 |
+| The same, diesel. Empty axle is a guess | 4,180 | 396 | 169 |
+| Chevrolet 3500 HD 2025, gas | 4,332 | 548 | 353 |
+| Ram 3500, gas | 4,094 | 310 | 115 |
+| Ram 3500, diesel | 4,007 | 223 | **-4** |
 
 - **Fuel:** US rules count [a full tank in the curb weight](https://www.govinfo.gov/content/pkg/CFR-2022-title49-vol6/pdf/CFR-2022-title49-vol6-sec571-3.pdf). That the published axle weights follow this is not shown, so the last column takes a full 48 gallons off again.
 - **Not in the sums:** options (a bed liner, a toolbox, a richer trim), the push of a hard stop, a load that is not even left and right. Any 200 lb over the axle use up most of the Ram's reserve.
 - **Rating and empty weights** are SOURCED in `truck-and-licence.md` (pull request 50), partly from car listing sites. Ford's small tyres fail there.
-- **Rule for buying:** rating less the weighed empty rear axle, full tank, all options on: at least 3,900 lb. With this load the careful sum needs 4,024, so **the 4,000 of the legal study is no longer enough; we propose 4,100.** The gas Ram (4,094) then drops out too, unless the scale says otherwise; the diesel Ram is out. The scale decides.
-- **People** are counted with 75 kg each. Two of 100 kg add only 42 lb to the axle, but then the whole load is about 4,370 lb, more than the 4,300 of the legal study: see above. Use your real weights.
+- **Rule for buying:** rating less the weighed empty rear axle, full tank, all options on. With this load the careful sum needs 4,007, so **the 4,000 of the legal study is no longer enough; we propose 4,100.** The gas Ram (4,094) then drops out too, unless the scale says otherwise; the diesel Ram is out. The scale decides.
+- **People** are counted with 75 kg each. Two of 100 kg add only 42 lb to the axle, but then the whole load is about 4,350 lb, more than the 4,300 of the legal study: see above. Use your real weights.
 
 ## In the cab: 54 kg, soft only
 
@@ -80,7 +80,7 @@ All CALCULATED from ASSUMED sizes; `sim/loading/` has the turn sums.
 - **Looked at and dropped:** 101 kg on a cargo plate in place of the bench, with table, seats and water. It fitted a plate made for a Ram, but no page gives a load for plate or tie points, and it would have pulled 20 kN.
 - **Swapped with the house, changed 2026-12-25:** books, tools, tins, pots and food ride in the truck's boxes; sport things and laptops in the house's two aisle crates (`reports/gate-2/storage.md`, branch `gate2/storage`, all weights ASSUMED). In frost tins and jars change places with the sport things. By that list the boxes reach 69 of 78 kg and the bags 41 of 42: **110 kg in the truck, because room runs out first; 120 stays the most.** The house then carries 104.5 of its 150 kg. The sums here keep the upper figures. The table of places below follows once the new layout is merged.
 
-**Never in the cab with people:** diesel cans, also empty ones; acid, nutrient salts, cleaning acid; gas bottles; loose batteries; anchors, chocks, tools, prop, tins, hard water cans, table, seats; anything loose or higher than the front seats' backs; anything in the front footwells.
+**Never in the cab with people:** acid, nutrient salts, cleaning acid; gas bottles; loose batteries; anchors, chocks, tools, prop, tins, hard water cans, table, seats; anything loose or higher than the front seats' backs; anything in the front footwells.
 
 ## Order of loading
 

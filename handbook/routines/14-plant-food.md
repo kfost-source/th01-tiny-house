@@ -13,7 +13,7 @@
 
 ## At every fill of the house tank
 
-- [ ] Strip for hardness (alkalinity) into the water: **up to 2.5 meq/L, about 125 mg/L as calcium carbonate.** More: mix with softer water. At 3.0 the machine delivers nothing.* <!-- dosing -->
+- [ ] Strip for **alkalinity** (not "hardness", that is another test) into the water: **up to 2.5 meq/L, about 125 mg/L as calcium carbonate.** More: mix with softer water. At 3.0 the machine delivers nothing.* <!-- dosing -->
 
 ## Every week, and after each calibration
 
@@ -27,9 +27,11 @@
 
 **Alarm "Acid is leaving the bottle"** (the power cut that goes with it is not built)*
 
-1. Look, touch nothing: drain and tray both dry? Waste tank has room for 33 L (9 gal)? If not: leave the power off, everybody out of that room, call the maker or a chemist. <!-- dosing, NO RULE -->
-2. Goggles and gloves on. Close the acid, take the bottle out.* <!-- dosing -->
-3. **Only then** the power back on.* <!-- dosing -->
+1. Goggles, face shield, gloves on. <!-- dosing -->
+2. Switch the dosing machine off at its breaker, from dry floor. <!-- NO RULE -->
+3. Look: drain and tray both dry? Waste tank has room for 33 L (9 gal)? If not: leave it off, everybody out of that room, call the maker or a chemist.* <!-- dosing, NO RULE -->
+4. Close the acid, take the bottle out.* <!-- dosing -->
+5. **Only then** the power back on.* <!-- dosing -->
 
 **Acid on somebody:** [card 11](../cards/11-somebody-hurt.md). <!-- aid, dosing -->
 

@@ -14,11 +14,13 @@
 
 <!-- water -->
 
+**Never empty the tank in a heat warning, or before new water is at hand.** <!-- SAF-12 -->
+
 ## Mild move: before driving off
 
 1. Water heater's breaker off, then the water breaker. **Open no tap.*** <!-- water, SAF-34 -->
 2. **Everybody 7 ft (2 m) away from the outlets: up to 149 °F (65 °C),** also hours later.* <!-- water, SAF-34 -->
-3. Tank's lever to DRAIN. Run out? Back to SHUT. The pipes stay full.* <!-- water -->
+3. Tank's lever to DRAIN until nothing runs: a part-full tank swings the house most. Then back to SHUT. The pipes stay full.* <!-- water -->
 4. Hand valve before the water heater shut, then its drain knob open. Empty? Shut.* <!-- water -->
 
 ## Mild move: on arrival
@@ -32,11 +34,11 @@
 
 **Not yet by owners.** It needs RINSE ALL, two valves that are only drawn, a sewer whose owner agrees, and a laboratory.*† <!-- water, M-52 -->
 
-- [ ] Drain knobs shut, tank clean. Water heater's breaker off until the end. **Acid locked away, dosing machine off, garden's hand valve shut.** 25 L (7 gal) of clean water beside you.* <!-- water, SAF-15 -->
+- [ ] Dirty tanks empty, the rear one rinsed. Drain knobs shut, tank clean. **Water heater's breaker off. Valve before the water heater AND garden's hand valve shut, tagged. Acid locked away, dosing machine off.** 25 L (7 gal) of clean water beside you.* <!-- water, SAF-15 -->
 - [ ] Filter out. Gloves, goggles. **2 L of 3% peroxide, never stronger,** into the empty tank, fill to 200 L (53 gal). Through every pipe, strip at each tap: 250 mg/L or more.* <!-- water -->
 - [ ] Water breaker off, tags on every tap, **24 hours. Nobody uses this water.*** <!-- water -->
-- [ ] Next day: strip 150 or more left? Drain into the sewer, rinse, new filter, fill, rinse until the strip shows nothing. Less than 150: start again.* <!-- water -->
-- [ ] Vent the heater, breaker on. Garden valve and acid last. **Sample to the laboratory.*** <!-- water -->
+- [ ] Next day, water breaker on: strip 150 or more left? Drain into the sewer, rinse, new filter, fill, rinse until the strip shows nothing. Less than 150: start again; less a second time: a specialist.* <!-- water -->
+- [ ] **Only when the strip shows nothing:** valve before the heater open, vent it, breaker on. Garden valve and acid last. **Sample to the laboratory.*** <!-- water -->
 
 **Never heat peroxide water. Never near the acid. Never onto plants or into a stream.*** <!-- water, SAF-15 -->
 

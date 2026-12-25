@@ -8,11 +8,11 @@
 
 | Forecast gusts | Who goes |
 | --- | --- |
-| **Over 40 mph (18 m/s)*** | **Nobody sleeps here:** the bed windows may no longer open with a normal push |
+| **Over 34 mph (15 m/s)*** | **Nobody sleeps here:** the bed windows may no longer open with a normal push |
 | **50 mph (22 m/s) or more*** | **Everybody leaves, awake or not** |
 
 1. **Leave early for a solid building:** by the table, at a **watch** for a severe thunderstorm, tornado or hurricane, or at an order to go. A warning may come too late. This house is no shelter.* <!-- M-45 -->
-2. **Leaving? Go, and fit nothing extra.** Staying awake: all six anchors, painted loops straight, before the wind comes. Tighten only with the post breaker off, unplugged, roof solar off for a minute, never in a thunderstorm. No set of anchors is shown to hold a hurricane.† One anchor does not hold, or the ground takes none: **nobody sleeps here.*** <!-- SAF-17, M-45 -->
+2. **Leaving? Go, and fit nothing extra.** Staying awake: all six anchors, painted loops straight, before the wind comes. Tighten only with post unplugged, inverters and house power off, roof solar off, one minute; never in a thunderstorm. No set of anchors is shown to hold a hurricane.† One anchor does not hold, or the ground takes none: **nobody sleeps here.*** <!-- SAF-17, M-45 -->
 3. Ground panels should be packed. If any are out: **only while they and the ground are dry: switch off from inside, then unplug,** stow outdoors.† **Wet, also from dew: do not touch panels or leads, keep away, call an electrician.** Nobody has solved this yet.† <!-- SAF-09, M-43 -->
 4. Keep both ways out clear. Nothing stands in the aisle.† <!-- SAF-40, M-43 -->
 5. **Shut every window, the skylight and all doors:** one left open can raise the push on the garden glass by almost half.* Leave the fresh-air fans on. <!-- SAF-14, NO RULE -->

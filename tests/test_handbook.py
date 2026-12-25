@@ -5,12 +5,12 @@ from pathlib import Path
 import pytest
 ROOT = Path(__file__).resolve().parent.parent; BOOK = ROOT / "handbook"; PAGES = sorted(BOOK.glob("*/*.md")); read = lambda p: p.read_text(encoding="utf-8")
 RULES = {*re.findall(r"UID: (S\w\w-\d+)", read(ROOT / "requirements/safety-and-legal.sdoc") + read(ROOT / "requirements/system.sdoc")), *re.findall(r"^\| \*\*(M-\d\d)\*\*", read(ROOT / "interfaces/mismatches.md"), re.M), *(l.split(",")[0] for l in read(ROOT / "safety/fmea.csv").splitlines())}
-WORDS = {"NO RULE", "brief", "controls", "water", "heater", "interior", "electrical", "climate", "dosing", "food", "shell", "guides", "makers", "sway", "windows", "anchors", "aid", "diesel"}
+WORDS = {"NO RULE", "brief", "controls", "water", "heater", "interior", "electrical", "climate", "dosing", "food", "shell", "guides", "makers", "sway", "windows", "anchors", "aid"}
 STEP = re.compile(r"^(\d+\.|- ) ?")
 visible = lambda t: re.sub(r"<!--.*?-->", "", t)
 
 
-def test_all_pages_are_there(): assert len(PAGES) == 32 and all(f"({p.relative_to(BOOK).as_posix()})" in read(BOOK / "README.md") for p in PAGES)
+def test_all_pages_are_there(): assert len(PAGES) == 31 and all(f"({p.relative_to(BOOK).as_posix()})" in read(BOOK / "README.md") for p in PAGES)
 
 
 @pytest.mark.parametrize("page", PAGES, ids=lambda p: p.stem)
@@ -33,13 +33,11 @@ def test_towing_wind_stands_in_one_place():
     assert not [p.stem for p in PAGES if re.search(r"\b(27|31) mph", visible(read(p))) and p.stem != "10-sway-or-burst-tyre"]
 
 
-def test_diesel_heater_can_drop_out():
-    """Whoever takes the diesel heater out finds every line by its mark."""
-    for p in PAGES:
-        for l in read(p).splitlines():
-            if re.search(r"diesel|backup heater", visible(l), re.I) and not l.startswith(("#", "|")): assert re.search(r"<!--[^>]*\bdiesel\b", l), (p.stem, l)
+def test_no_page_counts_on_the_diesel_heater():
+    """It dropped out of the plan on 2026-12-25; a page that still trusts it would leave people in the cold."""
+    for p in PAGES: assert not re.search(r"diesel|backup heater|house empty", read(p), re.I), p.stem
 
 
 def test_a_page_never_hides_an_open_point():
     """Each point found with the handbook is named on a page."""
-    named = {m for p in PAGES for m in re.findall(r"M-\d\d", read(p))}; assert {f"M-{n}" for n in range(33, 56)} <= named
+    named = {m for p in PAGES for m in re.findall(r"M-\d\d", read(p))}; assert {f"M-{n}" for n in range(33, 56)} - {"M-38", "M-54"} <= named      # those two are about the diesel heater's fuel and exhaust; the heater dropped out on 2026-12-25
