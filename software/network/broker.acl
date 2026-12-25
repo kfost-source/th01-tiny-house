@@ -1,0 +1,18 @@
+# Who may say what on the message broker of the home server. Everything not listed is refused.
+# th01/# is what the controllers report: only the gateway program writes it. ask/mode is the one thing the house can be asked.
+user gateway
+topic write th01/#
+topic read ask/mode
+
+# the home automation program: sees all, and may write one thing, the request for one of four modes
+user app
+topic read th01/#
+topic read things/#
+topic write ask/mode
+
+# wall screens only show
+user screen
+topic read th01/#
+
+# an extra sensor writes under its own name and reads nothing
+pattern write things/%u/#

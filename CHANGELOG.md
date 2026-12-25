@@ -14,6 +14,7 @@
 - Which license covers what, eight open conflicts and what may not be passed on (`reports/gate-4/release-licenses.md`).
 - Draft: the alarm that wakes people on a cold night (`interfaces/ICD-13-cold-night-alarm.md`); three new disagreements, N-47 to N-49. On paper only, third version, not reviewed.
 - Study: hydrogen from a box of sealed lead batteries for a house at a hookup (`reports/gate-3/lead-box-hydrogen.md`, `sim/fire/lead_box.py`): normal charging holds, stuck chargers at 20 A a string do not. Hand sums, no test.
+- Network, security and update design (DEC-033): firewall rules written from one plan, tried in a simulated network (VT-18), signed updates with a way back, threat model and recovery list. `software/network/`, `software/update/`, `safety/threat-model.md`, `sim/network/`.
 - Moving day on a clock, for two people and for one with a helper (`handbook/routines/10-moving-day-sheet.md`, `reports/gate-4/moving-day.md`, `sim/moving/`); the truck's rear axle checked with the whole load (`reports/gate-4/loading-plan.md`); what the hooks of the bed ladders must do (`escape-ladders.md`). On paper only.
 - Loading plan: spare wheel ways compared, ten anchors, window ladders on a rack over the cab. The bed ladder must end under the sill, or the window cannot open (`reports/gate-4/loading-plan.md`, `escape-ladders.md`).
 - Battery place on one page (`reports/gate-2/battery-choice.md`): no way is shown to let everybody out; carts come closest, under the neck and the cage behind the wheels are out.
