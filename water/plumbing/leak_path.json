@@ -8,9 +8,9 @@
  "leak_l_s": 0.74,
  "water_over_the_tray_floor_while_it_runs_mm": 21,
  "outlet_blocked": {
-  "level_mm": 270,
-  "at_3_degrees_mm": 323,
-  "under_the_edge_mm": 22
+  "level_mm": 276,
+  "at_3_degrees_mm": 329,
+  "under_the_edge_mm": 16
  },
  "kg": {
   "pocket": 1.0,

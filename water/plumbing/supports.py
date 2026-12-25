@@ -22,7 +22,7 @@ def tray(load_kg_m2, span_m, g=1.0):
 SKINS = 3.2                                                                  # kg/m2, two skins of 0.5 mm and glue, CALCULATED; the foam is counted with the heated covers
 FOAM_G, FOAM_SHEAR = 8e6, .20                                                # Pa, MPa: shear stiffness and strength of XPS of 300 kPa, ASSUMED from memory
 EDGE = angle(30)
-def wedge(x, y): return x * y * (.02 * x / 2 + .01 * y / 4) * 35                 # kg of foam that fills the slope under a floor falling 2% and 1%, so that all of it is carried
+def wedge(x, y): return x * y * (.04 * x / 2 + .02 * y / 4) * 35                 # kg of foam that fills the slope under a floor falling 4% and 2%, so that all of it is carried
 
 
 def slung(kg, box, wall, litres):

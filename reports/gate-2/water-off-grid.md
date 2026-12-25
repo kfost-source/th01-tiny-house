@@ -6,7 +6,7 @@
 
 - **Today: 2.8 days** as an average of five cities with the garden closed. With its damper open in Denver or Phoenix only 2.4.
 - **All four tanks end nearly together:** drinking and shower side 2.8 days, toilet side 3.0, kitchen side 3.1. **So more fresh water alone adds nothing.**
-- **Using less gives 3.0 days, and 3.5 if the toilet also gets by with 6 L of flush water instead of 8.** No weight, no parts, only habits. If the toilet needs 12 L, its side is full after 2.2 days whatever else is saved.
+- **Using less gives 3.0 days, and 3.4 if the toilet also gets by with 6 L of flush water instead of 8.** No weight, no parts, only habits. If the toilet needs 12 L, its side is full after 2.2 days whatever else is saved.
 - **Rain, dew and shower water are not worth building now.** With all savings together the toilet side still ends it.
 - **Longer than that** needs somebody to bring about 72 L of fresh water **and** take away about 64 L of dirty water for each more day at today's use, or a drive to a dump station.
 
@@ -15,7 +15,7 @@
 | Way | Litres a day | The house then lasts | Needs | Danger |
 | --- | --- | --- | --- | --- |
 | **Shower 8 L instead of 12, basin 6 instead of 8, dishes 9 instead of 12** | **13 saved** | **3.0 days** | Habit: water shut while soaping, plates wiped first. 0 kg | None new. Hot water still has to flow through every pipe weekly |
-| **The same, and 6 L a day of flush water** | **15 saved** | **3.5 days** | Short flushes; a trial with the real toilet | Solids stay in the bowl or on the tank floor |
+| **The same, and 6 L a day of flush water** | **15 saved** | **3.4 days** | Short flushes; a trial with the real toilet | Solids stay in the bowl or on the tank floor |
 | **Old plant water changed every two weeks, not weekly** | 1.5 saved | 2.8 | The garden's yes. 0 kg | Salts and root disease build up |
 | **Garden rests, shelves only** | 7.3 saved, 5.4 in Denver | 2.8 | A dark week | Hardly any food |
 | **Plants drink less** | About 0 | – | – | **Nothing to win:** with the garden closed their water is caught and goes back to them. With the damper open 5.5 L a day more are lost on average, about 9 in Denver and 10 in Phoenix. **Off-grid, keep it shut when water is short and power is not** |
@@ -50,7 +50,7 @@
 These are examples, nothing is chosen or bought. The cheap folding bags at $90 do not say that they suit drinking water.
 
 - **The dirty water is the hard part.** The water in a full tote weighs [132 kg, and it may be towed at 5 mph at most](https://www.thetford.com/us/thetford-support/titan-4-wheel-35-gallon/). That works on a campground. With the tote about 145 kg. **Nobody lifts it into a truck:** elsewhere it has to stand in the truck bed and be filled there by pump, or a pump-out truck comes.
-- **Every tank must still be emptied about every 2.8 to 3 days** (3.5 with the habits). The week needs work on at least two of its days.
+- **Every tank must still be emptied about every 2.8 to 3 days** (3.4 with the habits). The week needs work on at least two of its days.
 - **The bag stands on the ground, in the shade, never on or in the house,** and only in mild weather: it freezes. A pump of its own lifts the water to the fill port. It goes through the house's fill port, filter and lamp. A clean hose for this alone.
 - **Dirty and drinking gear never share a box, a hose or a pump.** Spilled tote water is sewage: gloves, and never on the ground.
 - 300 L in the truck bed on the way back is 300 kg: only with the house unhitched.

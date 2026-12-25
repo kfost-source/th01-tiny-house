@@ -1,10 +1,5 @@
 {
  "hole_l_s": 0.74,
- "drinking_tub": {
-  "highest_water_mm": 337,
-  "under_the_edge_mm": 8,
-  "kg": 7.8
- },
  "garden_tanks_l": {
   "by the wall": 57,
   "second": 57,
