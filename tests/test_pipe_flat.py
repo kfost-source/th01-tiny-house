@@ -32,4 +32,4 @@ def test_saved_text_is_the_script_s_own():
 
 
 def test_settled_place_by_hand():
-    a, u, f = P.settled(); assert u == 17 and abs(f - 27 / .255) < 1e-6 and abs(a - (527 - 27 * 147 / 255 - 41 - 441)) < 1e-9
+    a, u, t, f = P.settled(); assert t == 41 and abs(f - 62 / .378) < 1e-6 and abs(a - (527 - 62 * 147 / 378 - 41 - 441)) < 1e-9 and abs(u - (558 - 41 - 527 + 62 * 255 / 378)) < 1e-9
