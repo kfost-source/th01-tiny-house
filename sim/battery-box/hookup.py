@@ -60,5 +60,6 @@ if __name__ == "__main__":
     print("eight batteries, unheated in -20 C from 5 C: " + ", ".join(f"{h} h {cools_to(h):.0f} C, in the full air flow {cools_to(h, W_K + WASH):.0f}" for h in (12, 24, 48)) + f"; to hold 5 C {25 * W_K:.0f} or {25 * (W_K + WASH):.0f} W")
     for n in (4, 8): print(f"{n} at -20 C: " + "; ".join(f"{k} " + " to ".join(f"{cold_kwh(n, q) * 1000 / w:.0f}" for q in (True, False)) + " h" for k, w in (("safety only", SAFE), ("with frost heaters and heater fan", SAFE + FROST))))
     print(f"safety loads {SAFE:.0f} W; alarm battery: alarms {ALARM_WH / ALARM_W:.0f} h, with escape lights and radio {ALARM_WH / (ALARM_W + ESCAPE_W):.0f} h, sirens sounding too {ALARM_WH / (ALARM_W + ESCAPE_W + SIRENS):.0f} h, half of that at -20 C")
+    print(f"carts, 32 kWh, 90% used, -20 C, loads with refrigerator, frost heaters and 110 W for both jackets: {32 * 900 / (KEEP['with it'] + FROST + 110):.0f} h")
     if "--energy" in sys.argv:
         for name, x in from_hookup().items(): print(name, x)
