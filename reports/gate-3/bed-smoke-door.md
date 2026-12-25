@@ -1,6 +1,6 @@
 # The bed's smoke door
 
-2026-12-25. Asked by the project lead: the door that SAF-14 allows, DEC-046 chose and nobody had designed. Hand sums (`sim/bed-door/door.py`, `door.md`) and reading. **Adopted provisionally as DEC-056, for floor plan 5, with 453 mm of stair width beside the top steps. Nothing was built or tried, and nothing here is safe.**
+2026-12-25. Asked by the project lead: the door that SAF-14 allows, DEC-046 chose and nobody had designed. Hand sums (`sim/bed-door/door.py`, `door.md`) and reading. **Adopted provisionally as DEC-056, for floor plan 5, with 453 mm of stair width beside the top steps. Everything is still to be built and tried, and nothing here is safe.**
 
 **What this door does not show: that people get out in time in thick smoke, in wind, or when somebody needs help.** It does not show it for the slowest sleepers in middling smoke either. It buys seconds; the early siren and leaving at once count more.
 
@@ -8,7 +8,7 @@
 
 **No seal on sale was found that is as soft as first wished.** So the springs are strong, but only over the last 25 mm, and the handle is a lever that pries the leaf off its seal. That keeps the 22 N at the handle. **What gives way is the 22 N for something in the way:** over those last 25 mm the leaf pushes with about 60 N.
 
-**Count with 43 cm² of cracks, not 10.** 10 is what the new door must show, and every year again. 43 is the fire options study's figure for this kind, worn and hot.
+**Count with 43 cm² of cracks instead of 10.** 10 is what the new door must show, and every year again. 43 is the fire options study's figure for this kind, worn and hot.
 
 - **Weight:** 17.1 kg with springs, battery and frame, and 16 for the fixed wall beside it: 33 kg against 22 in the plan, **11 more.** A thirstier magnet needs a bigger battery, up to 3.5 kg more.
 - **Costs room:** the doorway gets 448 mm wide instead of 508 and 1,141 high (432 is the least we ask of a way out). The open leaf takes about 55 mm of the stairs' width beside the top steps: **about 453 are left, before the handrail, and the plan's own check asks 508.** The stairs can't get wider, because the toilet beside them has exactly its 381 mm. So 453 mm beside the top steps only is accepted for now (project lead, 2026-12-25), until somebody has climbed a full-size cardboard model.
@@ -42,7 +42,7 @@ Then: open a bed window, look through the pane, and only without smoke open the 
 | B. Hinged, on the bed side | the same | Bedding, clothes, a foot on the deck | Pushes it open: up to 7.1 Nm, all the springs have to spare and more | Its sweep on the deck | No |
 | C. Sliding on the bed side, as in the plan | 16 new, 92 worn and hot | Track dirt, bedding, a leaf that tilts | Lifts it off the seals | None lost | Rubbing seals eat the 22 N (`bed-fan-hole.md`) |
 | D. Sliding, dropping onto its seals at the end, as cold rooms do | Better than C, no figure found | As C, and the last drop must happen | As C | A sloping track, more height | Second choice; more parts, heavier |
-| E. Smoke curtain that rolls down | Not found for this size | Anything under it, side rails | Bulges it | Least | A person has to lift it; nothing to see through |
+| E. Smoke curtain that rolls down | Still to be found for this size | Anything under it, side rails | Bulges it | Least | A person has to lift it; nothing to see through |
 | F. Ready-made | | | | | See below |
 
 **Ready-made, none fits:** ship doors of fire class B-15 [start at 600 x 2,200 mm](https://www.nauticexpo.com/prod/bimar/product-4597482-613746.html), 30 mm thick, weight not given. RV entrance doors start near [610 x 1,730](https://www.campingworld.com/right-hinge-rv-square-entry-door-with-screen-door---24-x-68-polar-white-151955.html). Pocket and closet doors have no seals. Ours is 485 x 1,311. A small maker could build it; nobody was asked.
@@ -71,7 +71,7 @@ from above, shut                               from above, open
 
 ## How long it holds smoke
 
-The bed fire study's times behind the shut door (`wheel-fire-sleepers.md`, hand sum, not reviewed), carried over to our leak: they go with one over the crack area.
+The bed fire study's times behind the shut door (`wheel-fire-sleepers.md`, hand sum, review still due), carried over to our leak: they go with one over the crack area.
 
 | Cracks | Thin smoke | Middle | Thick |
 | --- | --- | --- | --- |
@@ -80,7 +80,7 @@ The bed fire study's times behind the shut door (`wheel-fire-sleepers.md`, hand 
 | 43 cm², wind of 6 m/s blowing in by the garden window and out by the bed window (reader's sum) | 59 | 28 | 13 |
 | 108 cm²: seal stands off by 3 mm all round | 45 | 21 | 10 |
 
-Needed after the garden window has gone (60 s of glass counted): 28 to 49 s in the middle case, 93 for the slowest 1 in 100, 120 with somebody who needs help. **So with 43 cm² and calm air the slowest are out in thin smoke only. In middling smoke those who wake quickly are out, and of those who wake slowly about half. In thick smoke, in wind, or with somebody who needs help it is not shown.** The door helps; it does not settle it. What helps most is an earlier siren.
+Needed after the garden window has gone (60 s of glass counted): 28 to 49 s in the middle case, 93 for the slowest 1 in 100, 120 with somebody who needs help. **So with 43 cm² and calm air the slowest are out in thin smoke only. In middling smoke those who wake quickly are out, and of those who wake slowly about half. In thick smoke, in wind, or with somebody who needs help it is still to be shown.** The door helps; it does not settle it. What helps most is an earlier siren.
 
 ## Three fires, three pressures
 
@@ -107,7 +107,7 @@ DEC-046 has weighed that: most fires start elsewhere. This door doesn't change i
 
 ## The seal and the forces
 
-**Seal with a published figure:** [Schlegel QL 3078](https://www.sintefcertification.no/Product/Download/11329), foam 9 mm high squeezed to 5: over 20 to 50 N per metre, the softest of eleven in that approval; the others need 50 to 200. It is meant for up to 55 °C, so it shows the force, not the material. **For the door: a hollow silicone tube of the same size in the same force class, 20 to 50, 30 taken as the middle. ASSUMED:** no maker's force for one was found. The first wish, 5 N per metre, was not found anywhere.
+**Seal with a published figure:** [Schlegel QL 3078](https://www.sintefcertification.no/Product/Download/11329), foam 9 mm high squeezed to 5: over 20 to 50 N per metre, the softest of eleven in that approval; the others need 50 to 200. It is meant for up to 55 °C, so it shows the force, not the material. **For the door: a hollow silicone tube of the same size in the same force class, 20 to 50, 30 taken as the middle. ASSUMED:** no maker's force for one was found. The first wish, 5 N per metre, is still to be found anywhere.
 
 | Seal needs | 20 N per metre | 30 | 50 |
 | --- | --- | --- | --- |
@@ -155,7 +155,7 @@ No instrument for air flow is needed, only a fan, a gauge for pressure (about $6
 
 **Then once more with the fan blowing in, at 10 Pa:** 25 would lift the leaf by itself (3.9 Nm against 2.6 to spare). Sucking alone flatters the door. **The fixed wall's joints count in the same 10 cm²:** tape them in step 2 and free them in step 3 as well. The flow is about 4 L/s, so the rest of the bed space must be fairly tight, or the gauge shows nothing. Also after every spring change, and the door dropped every month and after every move.
 
-## Not shown
+## Still to be shown
 
 - 10 cm² after a year, after shaking, and hot. That is why 43 counts.
 - That a silicone tube presses with only 30 N per metre.
@@ -164,7 +164,7 @@ No instrument for air flow is needed, only a fan, a gauge for pressure (about $6
 - Four minutes at 300 °C: steel and wool last, but whether the hanging sheet keeps the leaf flat only a trial shows.
 - How much smoke the fixed wall, the deck and the bed's own fan duct let through.
 - Room: stairs with the leaf, handrail and heads that duck there; the layout study decides. Whether the far wall carries the post.
-- Where SAF-14 is not met or not shown on paper: 10 cm² hot, 22 N for an obstacle over the last 25 mm, the fan's few seconds.
+- Where SAF-14 is unmet or not shown on paper: 10 cm² hot, 22 N for an obstacle over the last 25 mm, the fan's few seconds.
 - In a bed fire a shut door does harm (DEC-046). This door doesn't change that.
 
 ## What next, after the holidays and with the owner's yes
@@ -175,4 +175,4 @@ No instrument for air flow is needed, only a fan, a gauge for pressure (about $6
 
 Together about $300 (ASSUMED).
 
-**Reviewed** by a separate reader (another Claude): right kind of door, 9 findings, worked in. The worst: the first version hit the stair wall, trusted the magnet across a gap, and forgot the wind through an open bed window. These corrections, the real seal, the stronger springs and the lever were looked at once more, for fire, by another separate reader: 10 findings, worked in, nothing against the hinged leaf for now. The worst: the wheel fire siren did not release the door at all. The last corrections were not reviewed again. Neither reader is a fire engineer.
+**Reviewed** by a separate reader (another Claude): right kind of door, 9 findings, worked in. The worst: the first version hit the stair wall, trusted the magnet across a gap, and forgot the wind through an open bed window. These corrections, the real seal, the stronger springs and the lever were looked at once more, for fire, by another separate reader: 10 findings, worked in, nothing against the hinged leaf for now. The worst: the wheel fire siren did not release the door at all. The last corrections still need a second review. Neither reader is a fire engineer.

@@ -1,6 +1,6 @@
 # The smallest garden that still gives food
 
-2026-12-25. For a house that lives off the grid. `python garden/smallest_garden.py`. CALCULATED from ASSUMED yields (`crops.csv`); nothing has been grown. Checked by a separate reviewer; the corrections were not reviewed again.
+2026-12-25. For a house that lives off the grid. `python garden/smallest_garden.py`. CALCULATED from ASSUMED yields (`crops.csv`); nothing has been grown. Checked by a separate reviewer; the corrections still need a second review.
 
 **Result: 1.1 kWh a day for lamps gives about 84 g of fresh food on a fully lit day for two people** (72 to 110), from one high shelf of lettuce and chard and one low shelf of pea shoots. With pumps and the climate machine's extra work about 1.4 kWh. Everything else in the garden is dark.
 

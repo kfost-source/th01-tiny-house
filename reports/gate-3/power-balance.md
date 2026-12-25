@@ -1,6 +1,6 @@
 # Does the house power itself? Six roof panels against what two people use
 
-2026-12-25. SIMULATED hour by hour over three weather years, six battery packs in two halves. Runs: `python electronics/power/no_garden.py`, then `python electronics/power/roof_only.py`. **Checked:** a separate reviewer rebuilt Denver and Phoenix with a loop of their own and got the same; five smaller findings are worked in, and those last changes were not reviewed again. The wall and swing-out runs were not reviewed.
+2026-12-25. SIMULATED hour by hour over three weather years, six battery packs in two halves. Runs: `python electronics/power/no_garden.py`, then `python electronics/power/roof_only.py`. **Checked:** a separate reviewer rebuilt Denver and Phoenix with a loop of their own and got the same; five smaller findings are worked in, and those last changes still need a second review. The wall and swing-out runs still need a review.
 
 **Answer: no. Six roof panels do not carry two people all year in any of the five cities, not even without a garden and with every saving found so far.** With the savings, summer about works in Denver and Seattle, winter does not. Phoenix is short in high summer, when it cools, and a little in winter.
 
@@ -104,7 +104,7 @@ Electrical counts the full garden with every lamp on all year; the food page sto
 | Six roof panels in December | 4.7 | 2.3 | 1.7 | 6.5 | 5.1 |
 | Six roof panels in January | 5.3 | 3.3 | 2.4 | 7.0 | 5.6 |
 
-**In December the wall brings about as much as the whole roof with little more than half the panels.** Without a garden it cuts the outside power by about two thirds in Denver and Phoenix and by about 40% in Minneapolis and Seattle. Snow slides off, nothing moves, no wind rule. **Not looked at:** whether 1.5 kW fits between windows and doors, shade from trees and neighbours, a house parked facing another way, heat behind the panels, weight, and **the shock rule: a wall panel is within reach.** A cracked one is the same danger as a bared lead, so it needs a sheet in front or a low voltage, and the 30 mA sensor.
+**In December the wall brings about as much as the whole roof with little more than half the panels.** Without a garden it cuts the outside power by about two thirds in Denver and Phoenix and by about 40% in Minneapolis and Seattle. Snow slides off, nothing moves, no wind rule. **Still to be looked at:** whether 1.5 kW fits between windows and doors, shade from trees and neighbours, a house parked facing another way, heat behind the panels, weight, and **the shock rule: a wall panel is within reach.** A cracked one is the same danger as a bared lead, so it needs a sheet in front or a low voltage, and the 30 mA sensor.
 
 ## Splitting six roof panels between two halves
 
@@ -115,13 +115,13 @@ Electrical counts the full garden with every lamp on all year; the food page sto
 
 ## Two small circuits for the fire study
 
-**Hob.** At most 1,800 W on 120 V, 15 A, on its 20 A circuit. **A hob over 1,800 W does not fit** the pauses worked out for inverter B. Contactor: two-pole, 25 A, 120 V coil, for example [Eaton C25BNB225A](https://www.rexelusa.com/usr/Brand/Eaton/Eaton-C25BNB225A-25A%2C-2P%2C-Definite-Purpose-Contactor/p/541231), 0.27 kg by a search summary; its heating-load rating was not read. It holds itself in after a press of a "cooking" button, through the rest contacts of the smoke relays. **Smoke, a dead relay or a power cut drops it, and it stays off until somebody presses again.** So it draws its 7 to 10 VA only while cooking. If it welds, the hob's own pan sensor is the second guard.
+**Hob.** At most 1,800 W on 120 V, 15 A, on its 20 A circuit. **A hob over 1,800 W does not fit** the pauses worked out for inverter B. Contactor: two-pole, 25 A, 120 V coil, for example [Eaton C25BNB225A](https://www.rexelusa.com/usr/Brand/Eaton/Eaton-C25BNB225A-25A%2C-2P%2C-Definite-Purpose-Contactor/p/541231), 0.27 kg by a search summary; its heating-load rating is still to be read. It holds itself in after a press of a "cooking" button, through the rest contacts of the smoke relays. **Smoke, a dead relay or a power cut drops it, and it stays off until somebody presses again.** So it draws its 7 to 10 VA only while cooking. If it welds, the hob's own pan sensor is the second guard.
 
 **Bed door.** A 24 V magnet that lets go without current, for example the [ESDR24](https://www.tlc-direct.co.uk/Technical/DataSheets/ESP_Fireline_21/ESDR24_Datasheet.pdf): 200 N, 50 mA, 0.36 kg by a search summary, so 1.2 W. Its own battery, 25.6 V and 7 Ah lithium iron phosphate: 179 Wh, 115 when aged and not run flat, against 86 for 72 hours, or 108 if the magnet needs 1.5 W. About 1.9 kg (ASSUMED). Charged from both halves through a fuse and a diode each and two frost switches. **The smoke relays' contacts lie in a row in the magnet's own wire:** any alarm, a broken wire, a dead relay or an empty battery shuts the door. A buzzer sounds with a quarter left. No 120 V part and no program lies in that line. Test it with the house power off.
 
 ## How wrong this can be
 
 - If sun and use are each off by 10%, the six-panel figures move by 25 to 45% (reviewer). **Round them when passing them on.**
-- The house model still has the old bumper-pull body and lamps of 2.8 instead of 3.2 µmol/J. So the "full garden plan" is the older one, not the 620 g/day plan of DEC-021.
+- The house model still has the old bumper-pull body and lamps of 2.8 instead of 3.2 µmol/J. So the "full garden plan" is the older one instead of the 620 g/day plan of DEC-021.
 - Too kind: no snow, dirt, or shade on the roof, no extra loss at low sun (about 5% a year, 10% in winter).
 - Too harsh for the garden: with six panels the model uses the winter plan all year, without vines or root trays. The sun through the glass alone could give these about a fifth of full light (reviewer).

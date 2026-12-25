@@ -25,10 +25,10 @@
 | Stamp: sandwich walls, floor, roof, step, with the values from the broken test pieces (P4) | Structural engineer | Glue values assumed |
 | **Stamp: house to frame.** NOAH's guide asks for anchors at most 10 ft (3 m) apart or 1/2 in bolts 4 ft (1.2 m) on centre. Our glued strip with slotted bolts differs and must be accepted as it is | Structural engineer, inspector | Not asked |
 | Stamp: battery tray, mounts and guard; ground anchors | Structural engineer | First hand sums |
-| Signed: ways out, gas-tight floor, gas pipe, alarms | Fire engineer | Not met on paper |
+| Signed: ways out, gas-tight floor, gas pipe, alarms | Fire engineer | Unmet on paper |
 | Signed: one-line diagram and wire schedule | Electrician | Concept |
 | **Serial number:** who gives it, and is the frame a complete trailer | Frame shop, state | [Open](inspection-papers.md) |
-| Fire class of outer and inner skin, foam and linings | Panel maker | Not known |
+| Fire class of outer and inner skin, foam and linings | Panel maker | Still unknown |
 | **Does the label wait for the scale ticket (R7)?** Does he want a look before the first night (R11)? | Inspector | Not asked |
 
 The plan's P6 names five signatures. This table is longer: **P6 should ask for all of it.** With each bought item, at order and again at delivery: listing mark, serial number, manual.
@@ -91,12 +91,12 @@ The build plan thread enters these in its own files, with a field for the inspec
 
 ## Cost of getting it wrong
 
-A sandwich wall cannot be opened and closed like a wooden one, and a leak in the floor above a battery cannot be reached once tanks and pack hang there. **So every STOP is worth waiting for, even for weeks.** The price with extra visits is not known ([about $1,800 to 2,500](places-that-allow-it.md) for the whole program).
+A sandwich wall cannot be opened and closed like a wooden one, and a leak in the floor above a battery cannot be reached once tanks and pack hang there. **So every STOP is worth waiting for, even for weeks.** The price with extra visits is still unknown ([about $1,800 to 2,500](places-that-allow-it.md) for the whole program).
 
 ## Where this is weak
 
 - NFPA 1192 and the electrical code are unread, and NOAH's guide is written for wooden houses. No inspector has seen our plans.
-- A separate reviewer read this page; its findings are worked in, the corrections were not reviewed again.
+- A separate reviewer read this page; its findings are worked in, the corrections still need a second review.
 - The battery's rows follow a first sketch and will change with it.
 - Another inspector works with photos and videos section by section; that list is not public.
 - Washington's rule is used only as a model of a cover visit and a final visit.

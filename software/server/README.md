@@ -20,7 +20,7 @@
 | `backup.py` | Nightly, encrypted, opened again before it counts. Keeps 7 days, 5 weeks, 12 months, and the one from before the last update |
 | `setup_ha.py` | Makes the accounts without clicking, and switches off what would call companies outside |
 | `ha/blind.js` | Covers a screen that has lost the server, so that nobody believes old numbers |
-| `install.sh`, `system/` | Puts all of it on a Debian 13 computer. **Never run on a real one yet** |
+| `install.sh`, `system/` | Puts all of it on a Debian 13 computer. **Still to be run on a real one yet** |
 
 **What the automations do, all of them:** send the house's fixed messages to phones, show danger on every screen, say when the knob did not allow a mode, a morning and an evening line and a weekly reminder (off as delivered), and ask for Energy saver when the battery lasts under 60 hours (off as delivered). None of them can open, close or switch anything.
 

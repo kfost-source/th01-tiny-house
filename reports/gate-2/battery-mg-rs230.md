@@ -1,6 +1,6 @@
 # MG RS230 under the floor: heat, frost, damp, and what it does by itself
 
-2026-12-25. **DRAFT on paper: the maker's manual 1.2 and data sheet read as text, the rest simulated from assumed inputs. Nothing measured, no maker asked. Nothing here is called safe.** One battery a half, bare in the open frame of the pack thread, 6 mm under the fire floor.
+2026-12-25. **DRAFT on paper: the maker's manual 1.2 and data sheet read as text, the rest simulated from assumed inputs. Everything is still to be measured, no maker asked. Nothing here is called safe.** One battery a half, bare in the open frame of the pack thread, 6 mm under the fire floor.
 
 ## Answer
 
@@ -23,7 +23,7 @@ SOURCED, [manual 1.2](https://s3.us-east-1.amazonaws.com/medusajs.cloud-data-pro
 | 53 °C | Warns for giving power |
 | **55 °C** for 20 s | **"Over temperature" for giving power,** free again below 53 |
 | **60 °C** for 60 s | **Fail-safe:** the contactor opens |
-| 65 °C | Safety lock; how it is undone is not said |
+| 65 °C | Safety lock; how it is undone is unstated |
 | 0 °C / -5 °C and still being charged | No charging / fail-safe |
 | -19 / **-20** / -25 °C | Warns / no more power / fail-safe while giving power |
 
@@ -73,7 +73,7 @@ SIMULATED hour by hour with sun and load, weather of 2023 to 2025, `sim/battery-
 | Alarm, our switch stops the chargers | 42 °C | 42 °C |
 | "Leave today" | 45 °C, MG also stops charging itself | 45 °C, our own limit for battery life; its paper allows charging to 55 |
 | Everybody out | 53 °C, MG warns too | 53 °C, by the same 55 °C limit |
-| **Cuts power in heat?** | **Yes, at 55 °C;** contactor at 60 | **Expect it at about 55 °C, not shown.** Its [ship approval](https://approvalfinder.dnv.com/api/approval/document?id=TAE0000523) gives "Charge: 0… 55 °C, Discharge: -20… 55 °C", its [brochure](https://www.roypow.com/uploads/ROYPOW-High-Volt-Marine-Battery-System-Brochure-Ver.-May-20-2025.pdf) a "Fail Safe for Over Temperature on Single Cell". At which value it switches, and how it comes back, is in neither |
+| **Cuts power in heat?** | **Yes, at 55 °C;** contactor at 60 | **Expect it at about 55 °C, still to be shown.** Its [ship approval](https://approvalfinder.dnv.com/api/approval/document?id=TAE0000523) gives "Charge: 0… 55 °C, Discharge: -20… 55 °C", its [brochure](https://www.roypow.com/uploads/ROYPOW-High-Volt-Marine-Battery-System-Brochure-Ver.-May-20-2025.pdf) a "Fail Safe for Over Temperature on Single Cell". At which value it switches, and how it comes back, is in neither |
 
 RoyPow's real switching values are a question for the maker. If one cell stops the whole battery, it can go off while the average is still below 53, so **our alarm has to use the hottest cell, not the average.** The same holds for MG. For RoyPow the table below is an assumption from 55 °C on.
 
@@ -97,7 +97,7 @@ The battery's own water path makes the loop simple: no plates, no board, two hos
 
 CALCULATED from air temperature and humidity of the same weather files: days a year on which the case can be colder than the dew point and get wet. Air under the house as in the weather file / 3 K warmer: Minneapolis 15 / 1, Atlanta 5 / 1, Seattle, Denver and Phoenix none. With less own heat (5 W) it was 33 in Minneapolis and 25 in Atlanta, by our reviewer. Cooling towards the night sky and wet ground would add days. Spray, rain, washing and salt come on top. The case is IP65 and has its own humidity and leak sensors, but the plugs, the relief and the wording of the manual (8.3.1) stay open. **This and the closed test report are the first questions to the maker, once contact is allowed.** Pads that hold the case above the dew point would need outside power.
 
-## Not shown
+## Still to be shown
 
 - The air under a parked house, the air speed there, and everything inside the battery.
 - How the control box, our switches and the inverters act together. No wiring guide of the maker could be read.
@@ -106,6 +106,6 @@ CALCULATED from air temperature and humidity of the same weather files: days a y
 
 ## Checks
 
-`tests/test_battery_floor.py`; the model gives the maker's own heat figures at 115 and 230 A. One separate review, 8 findings, worked in: own use raised from 5 to 12 W, our 42 °C switch simulated, the maker's graph for a worn battery, a 10 K case, damp counted at the case. The corrections were not reviewed again. The reviewer could not open the two Victron pages; what they say rests on the author's reading.
+`tests/test_battery_floor.py`; the model gives the maker's own heat figures at 115 and 230 A. One separate review, 8 findings, worked in: own use raised from 5 to 12 W, our 42 °C switch simulated, the maker's graph for a worn battery, a 10 K case, damp counted at the case. The corrections still need a second review. The reviewer could not open the two Victron pages; what they say rests on the author's reading.
 
 Hours from stored power: half of 23.6 kWh, less a reserve of 12%, 9 kWh; two climate units and the house 1.8 kW, with losses 1.8 to 2.1 kW.

@@ -1,6 +1,6 @@
 # Fixing points: the interior's answer
 
-**2026-12-25, to `interfaces/fixing-points.md` (gate3/battery-carts d9353257), floor plan version 3.** Places by hand from the drawn boxes, loads of that list unless said. **Not reviewed; version 4 may move things.** mm; x from the front wall, y from the sun wall, z from the house floor.
+**2026-12-25, to `interfaces/fixing-points.md` (gate3/battery-carts d9353257), floor plan version 3.** Places by hand from the drawn boxes, loads of that list unless said. **Review still due; version 4 may move things.** mm; x from the front wall, y from the sun wall, z from the house floor.
 
 ## Things that had no place
 
@@ -19,7 +19,7 @@
 | | Thing | Change |
 | --- | --- | --- |
 | FP-10 | Garden front, rear post head | both bolts behind the post: **x 3,650, y 775 and 875.** Plates 48 clear of the skylight's hole. The arm of 31 to the post adds about 14 Nm; the head carries sideways load only. Front head stays |
-| FP-09 | Garden front, rear foot | post's plate, dosing machine's front leg (3,660/660) and post lie too close. **One joint plate, about x 3,519 to 3,719, y 600 to 975,** for both loads at once: the post 2.5 kN up at one of its bolts and about 1.3 down at the other, 1.2 up as a whole (corrected, not 5.2; `garden-front.md`), and the machine 3.93 kN. Shell must count it. Water vessels' front hold to x 3,450 if plumbing agrees |
+| FP-09 | Garden front, rear foot | post's plate, dosing machine's front leg (3,660/660) and post lie too close. **One joint plate, about x 3,519 to 3,719, y 600 to 975,** for both loads at once: the post 2.5 kN up at one of its bolts and about 1.3 down at the other, 1.2 up as a whole (corrected instead of 5.2; `garden-front.md`), and the machine 3.93 kN. Shell must count it. Water vessels' front hold to x 3,450 if plumbing agrees |
 | FP-09 | Garden front, front foot | stays. Garden tank strap from x 1,660 to 1,765, if plumbing agrees; then 24 clear |
 | FP-37 | Linen cabinet, the step | **floor instead of wall:** x 935 and 1,115, y 90 and 410. A person's weight goes straight down through its two ends; the plates only stop it tipping and jumping. Clear of both ladder plates |
 | FP-65 | Bed wall, head | four points: y 120, 590, 1,060, 1,520. The door's hinge side needs one close by: tell us if bed fire hangs it elsewhere |

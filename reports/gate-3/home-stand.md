@@ -1,8 +1,8 @@
 # Home stand: the big batteries beside the house, not on it
 
-> **Closed 2026-12-25, a record only.** Kurt decided that the batteries stay on board at all times. The design is [two wall batteries aboard](wall-batteries.md). This page was never reviewed.
+> **Closed 2026-12-25, a record only.** Kurt decided that the batteries stay on board at all times. The design is [two wall batteries aboard](wall-batteries.md). This page is still to be reviewed.
 
-2026-12-25. **First sketch, hand sums on ASSUMED values unless marked. Not reviewed, not drawn, no part chosen, nothing shown to be safe.** It makes sense only if the house mostly stays in one place; Kurt has not answered that yet.
+2026-12-25. **First sketch, hand sums on ASSUMED values unless marked. Review still due, still to be drawn, no part chosen, nothing shown to be safe.** It makes sense only if the house mostly stays in one place; Kurt has not answered that yet.
 
 **The idea.** The two wall batteries, both inverters and the eight ground panels stand fixed on the ground, 10 m or more from the house. **The house gets 120 V over two cords, like from two campsite posts.** The big lithium batteries are away from the beds, and their 48 V never touches the house.
 
@@ -23,7 +23,7 @@
 1. **Neutral and earth are joined once for each inverter, at the stand, nowhere in the house.** Each inverter does this with its own relay when it makes its own power and opens it when it passes a hookup through. Both joints sit on the same earth bar of the stand.
 2. **The neutrals of the two cords never meet in the house.** Two panels, two neutral bars. The own/other switch changes the neutral along with the live wire, as designed today.
 3. **The earth wires of both cords do meet, on the house frame.** So one broken earth wire leaves the other.
-4. **Both earth wires broken, and a live wire on the frame:** the frame stands at 120 V. Therefore: a relay that watches the earth wire through each cord and opens it, and a fast earth-fault switch at the stand end. 30 mA is the class thought of for a whole cord; 5 mA switches stay on the single circuits. Whether US rules accept that split is not checked.
+4. **Both earth wires broken, and a live wire on the frame:** the frame stands at 120 V. Therefore: a relay that watches the earth wire through each cord and opens it, and a fast earth-fault switch at the stand end. 30 mA is the class thought of for a whole cord; 5 mA switches stay on the single circuits. Whether US rules accept that split is still to be checked.
 5. **The battery side:** 48 V minus is bonded to the stand's earth, once. A solar fault there lifts the stand's metal, not the house, but **the earth wires of the cords carry that voltage over to the house frame.** So the watched earth links and the 30 mA sensors move to the stand; they do not disappear.
 6. **Anyone at the stand stands on grass.** All metal there is bonded, the panels' plugs are out of reach, a fence or cover keeps children and animals out.
 
@@ -58,4 +58,4 @@ About 300 kg lighter than with both wall units aboard. All but the inverters and
 - **Someone drives off with the cords in.** A tag on the steering wheel, and plugs that pull out with a control pin that opens first.
 - **Winter at the stand:** the batteries take no charge below 0 °C. Their own heaters are 224 W each, and they need shade in summer.
 - **Three power sources now** (two cords, the inverter aboard). None may ever feed another: each circuit hangs on one source through switches that lock each other out.
-- **A stand is a building site:** foundation, wind on the panels, local rules, a permit. Not looked at.
+- **A stand is a building site:** foundation, wind on the panels, local rules, a permit. Still to be looked at.

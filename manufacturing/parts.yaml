@@ -17,7 +17,7 @@ roofpanel: {name: "Roof panel", qty: 1}
 deckpanels: {name: "Panels of the raised part"}
 patches: {name: "Glass-fibre corner patches, 2 mm", note: "About 14 kg with the firmer foam at the garden window"}
 inserts: {name: "Blind threaded inserts"}
-epoxy: {name: "Structural glue", note: "Not chosen. Follow its safety sheet"}
+epoxy: {name: "Structural glue", note: "Still to be chosen. Follow its safety sheet"}
 elastic: {name: "Elastic frame glue and primer", note: "Strip 50 x 5 mm along each rail. Not chosen"}
 angles_gf: {name: "Glass-fibre angles", note: "About 58 to 73 kg with glue"}
 doublers: {name: "Step doublers, 2 mm glass fibre", qty: 2}
@@ -28,7 +28,7 @@ bigparts: {name: "Shower tray and walls, drinking tank, long furniture parts"}
 windows: {name: "Windows with vacuum glass", note: "Order first: 8 to 20 weeks were read"}
 skylight: {name: "Skylight, 1.72 m²", qty: 1}
 door: {name: "Front door, 760 mm opening", qty: 1}
-screens: {name: "Light outside screens for all glass", note: "Not designed. Must open together with an escape window"}
+screens: {name: "Light outside screens for all glass", note: "Still to be designed. Must open together with an escape window"}
 tanks: {name: "Tanks made to size", qty: 3, note: "Drinking 165 L, front dirty tank 122 L, rear 63 L; the dirty ones with four inner walls, level strips and rinse pipe"}
 pans: {name: "Pans with drain and sensor"}
 drainparts: {name: "Drain pipes, vents, dry traps"}
@@ -45,7 +45,7 @@ batteryguard: {name: "Slotted steel guard, water contacts, heat sensors", qty: 1
 powerbay: {name: "Inverters, controllers, fuses, breakers, switches"}
 solar: {name: "Roof solar panels and shutdown units", qty: 6}
 batteries: {name: "MG Energy Systems RS230, 48 V", qty: 2, note: "Working design, nothing bought. 11.8 kWh and 95 kg each. No public price. Not before its maker allows a towed house and this place in writing"}
-eyerinse: {name: "Eye and skin rinse, 15 minutes without power", qty: 1, note: "Not chosen. Read: Bradley S19-921, 26.5 L, 1.6 kg empty, 27 full, line S-17 of the parts list."}
+eyerinse: {name: "Eye and skin rinse, 15 minutes without power", qty: 1, note: "Still to be chosen. Read: Bradley S19-921, 26.5 L, 1.6 kg empty, 27 full, line S-17 of the parts list."}
 ducts: {name: "Ducts, exchanger, dryer, fans, damper, hood", note: "Six gas fans of 200 mm with airflow contacts, garden fan with gas-tight flap. No product chosen"}
 climateunits: {name: "Climate units, 115 V, 9,000 Btu/h", qty: 2, note: "Both on the rear wall, bare, over the plant shelf and over the sink"}
 linings: {name: "Linings, floor covering, fire lining"}
@@ -53,7 +53,7 @@ kitchen: {name: "Cupboards, worktop, latches, hob, refrigerator"}
 bedparts: {name: "Bed, guard, rail, exit lights"}
 ladders: {name: "Glass-fibre escape ladders", qty: 3, note: "Two of 2.31 m, one of 1.4 m, about 47 kg together, carried in the truck. No maker found"}
 ladderpoints: {name: "Ladder points: flush plates, solid inlays, post sockets, grab bars", note: "Six plates, two under each bed window and the bath window, about 7 kg in the house"}
-entrysteps: {name: "Glass-fibre entry steps with rail and light", qty: 2, note: "Not drawn. About 16 kg a door, ASSUMED"}
+entrysteps: {name: "Glass-fibre entry steps with rail and light", qty: 2, note: "Still to be drawn. About 16 kg a door, ASSUMED"}
 alarms: {name: "Alarms, extinguishers, labels, emergency cards"}
 racks: {name: "Shelf rack, root-tray rack, trays"}
 loops: {name: "Garden tanks, pumps, filters, pipes", qty: 3}
@@ -76,7 +76,7 @@ wheels: {name: "Wheels and tyres, one spare", qty: 5}
 batteryring: {name: "Welded steel frame for the two batteries", qty: 1, note: "Side beams 80 x 40 x 4 and rear crossbar 68 x 50 x 5, strength 700; four front legs 75 x 75 x 4, rear strips 8 mm, corner plates 4 mm. The front cross tube is welded to it"}
 plugsocket: {name: "One power plug and a loose socket of the battery's type", qty: 1, note: "Early, only to measure. Type from the maker's drawing"}
 dummies: {name: "Wooden dummies of the batteries on copies of their cradles", qty: 2, note: "With ears, sockets, plugs, hanging cable and gas flange"}
-cradles: {name: "Steel cradles that carry one battery each: four plates of 6 mm, two bearers, two cross pieces, four blocks, four threaded sleeves", qty: 2, note: "One welded piece, 14.7 kg each. Not drawn"}
+cradles: {name: "Steel cradles that carry one battery each: four plates of 6 mm, two bearers, two cross pieces, four blocks, four threaded sleeves", qty: 2, note: "One welded piece, 14.7 kg each. Still to be drawn"}
 railshields: {name: "Fire boards for the frame rails", qty: 2, note: "25 mm outside with a skirt, 10 mm inside, 2.0 m long, about 19 kg together"}
 smokedoor: {name: "Smoke door of the bed: leaf, fixed wall, seal, hinges, springs, magnet, battery", qty: 1, note: "485 x 1,311 mm, about 33 kg with the fixed wall. No part chosen"}
 rearjacks: {name: "Rear jacks", qty: 2, note: "28 kN (6,300 lb) each, 130 mm of lift; their place is ASSUMED. They only steady the house; crank that slips near 5 kN. Not chosen"}

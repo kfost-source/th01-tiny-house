@@ -15,7 +15,7 @@
 - **"Again and again"** is the weekly rhythm: lettuce, shoots and small radishes are sown so often that a list would only confuse.
 - **"Crops alive"** counts plant crops in the garden beds. Mushrooms, if chosen, are one more.
 - **Plants, not grams, are the unit of work.** Numbers behind a crop are plants. Lettuce is taken whole, chard, kale, basil and parsley leaf by leaf.
-- **Mushrooms are always the last step of a table,** because the owner has not decided on them. The other columns do not change without them.
+- **Mushrooms are always the last step of a table,** because the owner still has to decide on them. The other columns do not change without them.
 
 ## The year in five cities
 
@@ -32,7 +32,7 @@
 
 - **Where the garden rests in winter, early spring stays lean.** Winter mode ends on 1 March, but the new beds give nothing for four to eight weeks. Without mushrooms February is the leanest month in Minneapolis and March in Seattle; elsewhere it is January. Sow the fruiting crops in the nursery from mid January.
 - **A new house starts almost empty.** Planted on 1 March it gives 48 to 76 g/day in the first four weeks (shoots only), 400 to 530 in weeks 5 to 8 with mushrooms, and its full harvest from week 9. **This counts on seedlings raised somewhere else for up to 45 days before.** Without them everything but shoots, roots and mushrooms comes two to six weeks later.
-- **A move costs more mushrooms than the food study assumed.** The straw travels dry, so new bags start on arrival. On straw alone the first flush came after 40 days (SOURCED, [trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC7253906), table 2) and the full harvest comes after seven weeks. That is 6.4 lost weeks, not four: **about 513 g/day over the year with four moves, not 552.**
+- **A move costs more mushrooms than the food study assumed.** The straw travels dry, so new bags start on arrival. On straw alone the first flush came after 40 days (SOURCED, [trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC7253906), table 2) and the full harvest comes after seven weeks. That is 6.4 lost weeks, not four: **about 513 g/day over the year with four moves instead of 552.**
 - **Many crops are one or two plants:** pepper, kale, parsley, strawberry, sweet potato. One dead plant loses the crop and with it SYS-013. Keep one spare seedling of each.
 - **SYS-013 cannot be met without mushrooms as it is worded,** because it names them as one of the six groups. With them it is met in all 35 weekly counts from March to October in Denver, Phoenix and Atlanta, and in 34 of 35 in Minneapolis and Seattle, where the beds empty for winter in the last days of October. Most weeks have 17 or 18 plant crops.
 
@@ -56,7 +56,7 @@ The food study counts 33 minutes a day in all, 25 without mushrooms. The round a
 3. **Mushrooms:** fill no new bags in the last 40 days, they would give nothing in time. Keep picking until the day before, throw all bags away closed, carry only dry straw. Then the time before the move costs no harvest.
 4. **Water:** last feeding the evening before the last full day. On the morning the tanks are let out to 12, 8 and 5 L; roots stay wet, lamps off, pumps on. Step by step: [moving day](moving-day.md).
 5. **On arrival:** lamps off; 5 L of plain water into each tank once there is a tap. **Next morning:** feed all three loops, then the lamps; sow shoots, fill the first straw bags.
-6. **Open, Kurt's choice:** take dark straw bags along instead of step 3's empty boxes. Each weighs 3 kg and gives back up to 0.77 kg of mushrooms; not tried.
+6. **Open, Kurt's choice:** take dark straw bags along instead of step 3's empty boxes. Each weighs 3 kg and gives back up to 0.77 kg of mushrooms; still to be tried.
 
 ## Seed, straw and salts to carry for a month
 
@@ -69,7 +69,7 @@ The food study counts 33 minutes a day in all, 25 without mushrooms. The round a
 
 **The pea seed was not in any weight list we found.** About 43 g of dry seed a day becomes 76 g of shoots at best, so pea shoots are mostly stored food.
 
-## What is not solved
+## What is still to be solved
 
 - **No place for seedlings.** About 60 seedlings stand in the nursery at the busiest time and need 0.2 m² (cells of 5 and 10 cm, ASSUMED). No drawing has it.
 - **Straw must be heated before use,** 60 to 65 °C for 8 hours in the trial above, given there for a straw mix. Two kilograms of dry straw a week take up about 6 L of water. No design has the vessel, the 0.4 kWh or the water.

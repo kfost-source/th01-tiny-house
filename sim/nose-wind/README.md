@@ -2,7 +2,7 @@
 
 **Question:** how hard does the air pull on the roof panels, the skylight and the walls beside the nose, on the road and when parked? DEC-044 stands on a building's 1.7; nobody has measured a trailer like this.
 
-**State: ready to run, not run.** In the cloud only a trial was made: OpenFOAM 2412, 132,000 cells, 20 steps, to see that every step starts and that the result can be read. **Its numbers mean nothing.**
+**State: ready to run, still to be run.** In the cloud only a trial was made: OpenFOAM 2412, 132,000 cells, 20 steps, to see that every step starts and that the result can be read. **Its numbers mean nothing.**
 
 ## Run it on the project's computer
 
@@ -30,7 +30,7 @@ Write the case anew before meshing again: old fields no longer fit.
 | `gust-from-side` | 55 mph with 20 m/s across | 4 |
 | `ahead-round` | nose with an added 300 mm rounded cap | 5 |
 
-Size: `ahead` has 3.6 million cells; meshing took 10 minutes on one core here, and the mesh check ended with "Mesh OK" and no failed check. The solving time is not known: plan with several hours on 8 cores (ASSUMED).
+Size: `ahead` has 3.6 million cells; meshing took 10 minutes on one core here, and the mesh check ended with "Mesh OK" and no failed check. The solving time is still unknown: plan with several hours on 8 cores (ASSUMED).
 
 ## Hand estimate, to be compared
 

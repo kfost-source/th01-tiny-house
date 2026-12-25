@@ -1,12 +1,12 @@
 # 4. HEATING LOST
 
-> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
 
 **Nobody sleeps here, naps included, while a battery is under the floor, until its gas path is proven. Only then do the lines on cold and wind count.*** <!-- SAF-01, electrical -->
 
 **Alarm: too cold, or the house says "no heat, someone must come".***
 
-**Guest, or not sure? Wake everybody, warm clothes on, go to a warm place now.** <!-- NO RULE, climate -->
+**Guest, or unsure? Wake everybody, warm clothes on, go to a warm place now.** <!-- NO RULE, climate -->
 
 **Without a working wake-up alarm nobody sleeps here in frost.** None is designed yet.* <!-- climate -->
 
@@ -15,15 +15,15 @@
 3. **Under 50 °F (10 °C), and no climate unit heats: the same, also by day.** The house has no other heat.* <!-- climate, SAF-22, M-36 -->
 4. **By day, one unit still heats:** go before dark if the night falls below your line.* <!-- climate, M-36 -->
 5. **Snowstorm forecast: leave before it comes.** Road closed already: call for help. Walk only all together, to a building you can see.* <!-- climate, SAF-43, NO RULE -->
-6. Never heat with the hob or any flame. <!-- NO RULE, SAF-23 -->
+6. Heating with the hob or any flame is forbidden. <!-- NO RULE, SAF-23 -->
 
 **Forecast low under your line: nobody sleeps here.*** No pet or helpless person alone. <!-- climate, SYS-006, M-36 -->
 
 - **On battery, on a 20 or 15 A outlet, or with only the garden unit or none: nobody sleeps here when the forecast low is under 50 °F (10 °C). On battery both halves at 90% at bedtime.*** <!-- climate, M-36 -->
-- **No night in the raised bed at all until the door that closes itself at an alarm is fitted and has been tried.** Never shut it by hand while somebody is in bed: bad air.* <!-- climate, SAF-10 -->
+- **No night in the raised bed at all until the door that closes itself at an alarm is fitted and has been tried.** While somebody is in bed it stays open; shutting it by hand is forbidden: bad air.* <!-- climate, SAF-10 -->
 - **Only then, on a 30 A post, forecast low at least:** both climate units work: 32 °F (0 °C). Only the room unit: 41 °F (5 °C). **Both battery halves full at bedtime, bed door open, bed fan and mixing fans running, units on high all night, a thermometer at the bed.*** <!-- climate, M-36 -->
 
-**On battery the alarm at 40% means: get up and look. Not enough until morning: leave.*** <!-- climate, electrical, M-36 -->
+**On battery the alarm at 40% means: get up and look. Too little until morning: leave.*** <!-- climate, electrical, M-36 -->
 
 **Alarm: a unit stops, at the bed 59 °F (15 °C) for 20 minutes or 55 °F (13 °C) at once, or on shore power battery at 80%: dress, go to the vehicle, then pack.*** <!-- climate, M-36 -->
 
@@ -41,4 +41,4 @@
 **Going back in:** when the cause is fixed, the rooms are warm and the alarms are silent.* After a carbon monoxide alarm: card 2. The water heater's breaker stays off until its tank is full.† <!-- M-41, M-23 -->
 
 ---
-\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-23, M-36 and M-52 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-23, M-36 and M-52 in the [list](../../interfaces/mismatches.md).

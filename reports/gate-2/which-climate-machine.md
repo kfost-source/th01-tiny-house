@@ -2,7 +2,7 @@
 
 **Recommendation: stay with two wall units with R-454B, with the house's own gas sensors and small always-running fans.** R-410A, which does not burn, is an exception: only if the gas test fails and two units provably made before 2025 are in hand.
 
-A first version recommended R-410A. **A separate reviewer found five mistakes in it, the worst being the amount of gas: 1.12 kg in each unit, not 0.70 to 0.81.** Corrected here, not checked again. Published data; what is a guess says so. Nothing bought, nobody asked, nothing tested.
+A first version recommended R-410A. **A separate reviewer found five mistakes in it, the worst being the amount of gas: 1.12 kg in each unit instead of 0.70 to 0.81.** Corrected here, second check still due. Published data; what is a guess says so. Nothing bought, nobody asked, nothing tested.
 
 | | 1. As now, ACiQ EZ-09Z | 2. Gas outdoors, water inside, Chiltrix CX35 | 3. R-410A, Cooper & Hunter Olivia 115 V |
 | --- | --- | --- | --- |

@@ -13,7 +13,7 @@
 5. **The refrigerator stands 30 mm out from under its own worktop** (front y 1,556, top 1,586). Burning oil would run onto its door. **Cure:** one worktop 630 deep, front at y 1,516, without a joint from x 3,366 to 4,081, with a drip edge.
 6. **The dosing machine has 1 mm to the garden front's post and 3 mm to its side wall** (machine from x 3,639, post to 3,638, wall to 3,636). The check says it rolls out; 162 kg on wheels does not with that. **Cure:** machine 17 mm to the rear, x 3,656 to 4,653. Then 18 mm in front and 23 to the rear wall, less a washable lining. The front wheels then also pass the post's foot angle, which reaches x 3,689, by about 8 mm; today they hit it (garden thread).
 7. **The battery has no drawn place in the floor.** The plan books its weight at x 4,167, where the treated greywater tank fills x 3,760 to 4,435, y 500 to 1,723, z -290 to -140. The battery threads' draft of today puts it at x 1,690 to 2,538 instead, right under the only good seats and near the front door (told by the fire thread, which has asked for it farther back). **Cure:** agree the pack's space first, then move the tank.
-8. **The hood still has no fresh air, so nobody may cook.** Its underside is 556 mm above the hob's glass (z 1,560 against 1,004); what the hob's maker asks for has not been read. The fire board ends at z 2,100, the wall has to go to the ceiling at 2,440.
+8. **The hood still has no fresh air, so nobody may cook.** Its underside is 556 mm above the hob's glass (z 1,560 against 1,004); what the hob's maker asks for is still to be read. The fire board ends at z 2,100, the wall has to go to the ceiling at 2,440.
 9. **The rear guard bar has nothing to spare.** Its lower edge is exactly 560 mm above the road, the most the law allows, and its rear face 303 mm ahead of the climate unit, where 305 are allowed. **Cure:** 40 mm lower, 30 mm to the rear, then new clearance to the rear steps (they begin 30 behind the bar now).
 
 **Smaller**
@@ -32,7 +32,7 @@
 | 3. Air for the hood | **no** |
 | 4. No window behind the hob, board | yes, board 340 too low |
 | 5. Garden front's real posts | yes, 1 mm short of rolling out |
-| 6. Four steps kept | yes; rails, padded edge and light are not drawn |
+| 6. Four steps kept | yes; rails, padded edge and light are still to be drawn |
 | 7. Food drawers | yes |
 | 8. Bath cabinet as a step | yes, see point 3 |
 | 9. Closed clothes cupboard | yes, 15 kg |
@@ -81,7 +81,7 @@ No change since the second plan, and still no good cure (`plan-2-check.md`). One
 
 **The house works for sleeping, washing, growing and storing. It does not yet work for eating, sitting and cooking,** and all three hang on two answers from climate: troughs and air for the hood.
 
-## Not shown
+## Still to be shown
 
 - Any of the cures in a drawing, their weights, and what they do to the balance.
 - Real litres, elbows, noise. Tape on a floor and cardboard come first.

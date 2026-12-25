@@ -12,7 +12,7 @@
 | 2 | **Hardware.** On B, the hob has no power. The hob's lock reads its own contact on the switch, not the one the software uses | 2,200 W for each inverter |
 | 3 | **By hand:** a knob A, off, B, automatic. By hand wins over rules 4 to 8, never over 1 and 2 | SYS-007 |
 | 4 | **Alarm** for smoke, gas, refrigerant or carbon monoxide, or the controller is dead: the switch stays where it is. What stops the unit itself works in every position | |
-| 5 | **A half without voltage at its inverter output is left at once and never chosen,** whatever its charge reading says and however short ago the last change was. Both without voltage: stay | not after 30 minutes, but at once |
+| 5 | **A half without voltage at its inverter output is left at once and still to be chosen,** whatever its charge reading says and however short ago the last change was. Both without voltage: stay | not after 30 minutes, but at once |
 | 6 | **Somebody wants to cook** (a button at the hob, or the meal hour) and the unit is on B: it goes to A at once, if A gives power and is above **25%**. The hob is released when the switch has left B. While someone cooks, nothing moves to B | |
 | 7 | Going home: B at **40%** or less and A fuller: to A | 5 points under rule 8 |
 | 8 | Fuller half: to the half that is at least **20 points** fuller **and** above **45%** | |

@@ -1,6 +1,6 @@
 # Kitchen fire with two people at the table
 
-**First floor plan. For the second one use `new-plan-fires.md`: 77%, not 89, and other rules.**
+**First floor plan. For the second one use `new-plan-fires.md`: 77% instead of 89, and other rules.**
 
 **Result: a glass door down to the floor in the rear wall is the best way out we compared.** By our sum two people who are awake need 18 s through it. Both are out in time in 89% of the mixes if they go bent low, 63% if they walk upright. By the rear window as drawn they need 45 s: 34%.
 
@@ -10,7 +10,7 @@
 - **The front door past the hob is not advised.** It works for a small fire that stays in the pan (100%), badly for a big one (20%), and not at all once fire is in the aisle.
 - **The glass door is no answer** to a battery fire under that aisle or to a fire at the diesel heater near the rear wall.
 
-Hand sum, 2,000 random mixes, `sim/fire/kitchen_fire.py`; inputs and sources in `sim/fire/kitchen_fire.yaml` (K1 to K7). No fire program, no test. **Shares are shares of our guesses, not chances of survival. Nothing here says a way out is safe; a fire engineer must judge.** SAF-10 asks 180 s and stays not met. Places from the draft plan of `gate2/interior-short`; the place of the glass door is ASSUMED. Choice: DEC-047.
+Hand sum, 2,000 random mixes, `sim/fire/kitchen_fire.py`; inputs and sources in `sim/fire/kitchen_fire.yaml` (K1 to K7). No fire program, no test. **Shares are shares of our guesses, not chances of survival. Nothing here says a way out is safe; a fire engineer must judge.** SAF-10 asks 180 s and stays unmet. Places from the draft plan of `gate2/interior-short`; the place of the glass door is ASSUMED. Choice: DEC-047.
 
 ## The glass door, about 760 x 1,930 mm
 
@@ -65,12 +65,12 @@ Two kinds of fire need two lists.
 | | **A. Hob with a sensor under the glass and a set limit** | **B. Smoke alarm opens the hob's circuit** | C. Heat sensor over the hob, own relay |
 | --- | --- | --- | --- |
 | How | Keeps the pan's bottom under 250 °C. Oil lit at 386 °C or more; 340 °C for the pan and 300 °C for the oil catch 99%, or 315 to 330 °C when the hob stays hot (K7) | A relay module on the alarm line drops a contactor in the hob's feeder. By wire, no software | Looks at the pan from the hood, cuts the feeder |
-| On sale for 120 V | Yes: [one unit](https://www.webstaurantstore.com/polyscience-cmc850-control-freak-countertop-induction-range-120v-1800w/981CMC850.html), 1,800 W, 30 to 250 °C | Yes: [relay module](https://www.supplyhouse.com/BRK-RM4-Smart-Relay-120V-RM4), 15 A contact, for its maker's alarms. Contactor not chosen. A [plug-in box](https://fireavert.com/products/small-appliance-shutoff) that listens for the alarm, $250, was sold out | Only for 230 V as far as we found |
+| On sale for 120 V | Yes: [one unit](https://www.webstaurantstore.com/polyscience-cmc850-control-freak-countertop-induction-range-120v-1800w/981CMC850.html), 1,800 W, 30 to 250 °C | Yes: [relay module](https://www.supplyhouse.com/BRK-RM4-Smart-Relay-120V-RM4), 15 A contact, for its maker's alarms. Contactor still to be chosen. A [plug-in box](https://fireavert.com/products/small-appliance-shutoff) that listens for the alarm, $250, was sold out | Only for 230 V as far as we found |
 | Misses | Bent pan, dirt, a tray under the pan. The maker does not claim that it prevents fires | Smoke carried off by the hood; dead alarm or module; any fire that starts at once | Steam, a lid, something in its view (K4) |
 | Weight, price | about 5 kg more than a plain hob, ASSUMED (11 kg in its box); $1,500 | about 0.5 kg, under $100, both ASSUMED; module $21 | about 1 kg, no price |
 | **Verdict** | **First line** | **Second line, also stops the hob in any other fire** | **Do not build: we would be inventing a safety device** |
 
-- **No plain hob.** Without a proven pan limit nobody fries unattended, and B alone is not enough while the hood runs.
+- **No plain hob.** Without a proven pan limit nobody fries unattended, and B alone falls short while the hood runs.
 - **B must fail to "off".** A dead module looks like "no smoke". So module, contactor coil and hob hang on one breaker, the alarm line is watched, and the monthly alarm test must really turn the hob off. A contactor that welds shut is found only by that test.
 - **To prove, by a laboratory:** 100 g of oil on our hob at full power, three pans, one of them bent, hood on and off, ten runs each. Pass: no flame.
 
@@ -81,14 +81,14 @@ Of 100 such fires, in how many is not everybody out in time, by the glass door w
 | Rank | Measure | Awake | Half asleep | Twice as slow | Weight | Price |
 | --- | --- | --- | --- | --- | --- | --- |
 | | As planned, with a fast sensor in the rooms | 11 | 42 | 42 | | |
-| **1** | **That fast (ionization) sensor.** With only a light-scatter one | **62** | **80** | **82** | 0.4 kg | not found |
+| **1** | **That fast (ionization) sensor.** With only a light-scatter one | **62** | **80** | **82** | 0.4 kg | still to be found |
 | **2** | **Nothing above or beside the hob that can burn,** a third of a litre of oil at most | 0 to 7 | 25 to 38 | 23 to 39 | lining already planned, 18.5 kg in all; less without wall cupboards over the hob | board about 26 pounds sterling a sheet |
-| 3 | Best automatic extinguisher, as tested | 11 | 41 | 42 | not found | about $1,900 ([example](https://www.firesafetyplus.com/GuardianIII-ModelG300-A-AutomaticFireSuppressionSystemw/ElectricSh.aspx)) |
+| 3 | Best automatic extinguisher, as tested | 11 | 41 | 42 | still to be found | about $1,900 ([example](https://www.firesafetyplus.com/GuardianIII-ModelG300-A-AutomaticFireSuppressionSystemw/ElectricSh.aspx)) |
 | | Not on sale as far as we know: one that always works 30 s after the first flame | 4 | 6 | 5 | | |
 | | **Hob cut-off: no gain here.** The fire no longer needs the hob | 11 | 42 | 42 | | |
 
 - **0 or 7** depends on whether the fire grows as fast as a big one or as oil alone.
-- **A fire with little smoke, as spirit,** is worse: 22, 56 and 61. A heat sensor in the rooms would help; not worked out. No spirit burner, no flambé.
+- **A fire with little smoke, as spirit,** is worse: 22, 56 and 61. A heat sensor in the rooms would help; still to be worked out. No spirit burner, no flambé.
 
 ## An alarm nobody switches off
 
@@ -121,7 +121,7 @@ The hob is about 2.3 m from either end of the ceiling. Share of cookings that se
 6. **Sealed batteries and a watched line:** a removed alarm chirps at the panel.
 7. **Try it with 30 real meals before the first night.** More than one false alarm in two weeks after that: move the sensors, never remove one.
 
-**Not solved**
+**Still to be solved**
 
 - House alarms on sale cannot do point 4 as far as we know. It needs a small listed fire panel. **Until then: no hush, air the room and wait.**
 - **The control concept says danger cannot be silenced while its cause lasts.** Point 4 bends that rule. Controls and a fire engineer decide.
@@ -170,9 +170,9 @@ It shuts 10 s after the alarm and the rooms then fill faster: 42% by the window 
 
 ## Weak points
 
-- **Boiling over and spitting oil** came within 100 s in tests (K1) and are not counted. Nor is the draught of an opened door, burning clothes or panic.
+- **Boiling over and spitting oil** came within 100 s in tests (K1) and are left out of the count. Nor is the draught of an opened door, burning clothes or panic.
 - Fires grow to 1,000 kW at most here (ASSUMED). In the tests the biggest reached 472 kW and was stopped for safety (K2). One smooth layer of smoke; real smoke near the fire is worse.
-- Outside screens at the bed windows are another matter: escape with a screen down is not shown. The shades thread works on it.
+- Outside screens at the bed windows are another matter: escape with a screen down is still to be shown. The shades thread works on it.
 - **For the owner's computer, after the bed door cases:** oil fire of 111 and 472 kW on the hob, bed door shutting 10 s after the alarm; heat and sight along the aisle and at the rear at 1.1 and 1.6 m; once with the glass door opened after 15 s.
 - The bath's ceiling counts as part of the room. With its door shut the reviewer gets 82% instead of 89.
-- **Reviewed** twice by separate reviewers. The first overturned "past the hob to the front door". The second kept the glass door, and overturned the hush button, the smoke alarm as first line of the cut-off, and one ranking for all fires. **The corrections after the second were not reviewed.**
+- **Reviewed** twice by separate reviewers. The first overturned "past the hob to the front door". The second kept the glass door, and overturned the hush button, the smoke alarm as first line of the cut-off, and one ranking for all fires. **The corrections after the second still need a review.**

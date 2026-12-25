@@ -8,7 +8,7 @@
 
 | Source | Cell | Result | Worth |
 | --- | --- | --- | --- |
-| [Batteries 2016, 2(1), 5](https://www.mdpi.com/2313-0105/2/1/5) | One 40 Ah pouch cell, **NMC,** gas unburnt | 1,640 ppm without, 3 ppm behind 18 L charcoal, 9 L permanganate, 9 L activated alumina | A first trial, one run each, the barrel leaked up to 15%. Which layer did the work is not shown |
+| [Batteries 2016, 2(1), 5](https://www.mdpi.com/2313-0105/2/1/5) | One 40 Ah pouch cell, **NMC,** gas unburnt | 1,640 ppm without, 3 ppm behind 18 L charcoal, 9 L permanganate, 9 L activated alumina | A first trial, one run each, the barrel leaked up to 15%. Which layer did the work is still to be shown |
 | [Cerium oxide on metal foam](https://journal.hep.com.cn/fie/EN/10.1007/s11708-025-1014-4) | 5 Ah, **iron phosphate** | 82 to 86% of the peak | **The article has been retracted.** Not used |
 | Iron phosphate, large cell, full burst | | None found | This is the gap |
 
@@ -33,7 +33,7 @@
 
 - **Pressure:** about 0.7 kPa for one 280 Ah cell at the peak, 2.2 for two. Soot and tar add to that by an unknown amount. **A second membrane opens past the filter** at 5 kPa, still to the pipe.
 - **Heat:** gas of one 280 Ah cell at 326 °C, 1 kg at the most (ASSUMED), warms 11 kg of grains by about 45 °C. Harmless for them. The cooling is also a drawback: solvent vapour condenses in the grains, clogs them and can burn later. Cooler gas rises less from the pipe.
-- **Flame:** fine grains can stop a flame, not shown for this gas.
+- **Flame:** fine grains can stop a flame, still to be shown for this gas.
 
 ## Life in a damp duct
 

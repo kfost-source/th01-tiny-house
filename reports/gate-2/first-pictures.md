@@ -56,6 +56,6 @@ mm: x from the front of the lower floor, y from the sun side, z from the floor. 
 - B and C: **"Seats not to be used until a gas test has passed."**
 - A: **"A place to sit in the evening. Nobody sleeps here until a fire engineer has judged the battery."**
 - No people, nothing on the floor of a way out, no plant larger than a grown one.
-- What is not decided is drawn plainly, not left out: climate units, gas pipes, hood.
+- What is still to be decided is drawn plainly, not left out: climate units, gas pipes, hood.
 
-**Not reviewed by a second person.** The longer list of 13 pictures stays in `picture-list.md`.
+**Review by a second person still due.** The longer list of 13 pictures stays in `picture-list.md`.

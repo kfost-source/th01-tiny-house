@@ -1,6 +1,6 @@
 # Owner's handbook, first draft
 
-> **DRAFT. This house is not built and nothing in this handbook has been tested. Do not rely on it.** No fire engineer, electrician, doctor, water specialist or trailer engineer has read it.
+> **DRAFT, for reading only. House still to be built, every step in this handbook still to be tested.** No fire engineer, electrician, doctor, water specialist or trailer engineer has read it.
 
 Short pages for a tired person. Print the cards, hang them by the front door and one set at the bed.
 
@@ -30,7 +30,7 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 | **Water: draining, a leak, no hot water** | [Water](routines/11-water.md) |
 | **Taking the house apart** | [End of life](guides/4-end-of-life.md) |
 
-**Marks:** \* provisional, may still change. † rests on something nobody has designed yet.
+**Marks:** \* provisional, may still change. † rests on something still to be designed.
 
 ## Words on these pages
 

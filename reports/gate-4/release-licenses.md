@@ -38,7 +38,7 @@ Prices from Onshape's [page](https://www.onshape.com/en/pricing), terms from its
 | Risk | the brief's third model is missing | the plan is for non-commercial work; once others have contributed, we may not give their work away like that | after cancelling, Onshape may delete the content; what falls back to free may become public under its terms: unclear |
 | What strangers get | FreeCAD, STEP and Blender files; FreeCAD is free to install | also a model to turn in the browser | the same as B |
 
-**What is lost without Onshape:** a model that anyone can turn in the browser, moving doors and folding parts there, and one independent check: whether our solids survive in a CAD program with another geometry core. Reading our STEP file a second time does not replace it (DEC-026). SYS-012 asks for three equal models, so its Onshape part would stay **not shown**.
+**What is lost without Onshape:** a model that anyone can turn in the browser, moving doors and folding parts there, and one independent check: whether our solids survive in a CAD program with another geometry core. Reading our STEP file a second time does not replace it (DEC-026). SYS-012 asks for three equal models, so its Onshape part would are **still to be shown**.
 
 **Decided by the owner on 2026-12-25: B, but only when version 1.0.0 is released.** Nothing goes up before, not even a test part.
 
@@ -52,10 +52,10 @@ Terms read on 2026-12-25 from a stored copy of the day before, dated 2020-07-15,
 | What do readers get there? | Worldwide, free, "without restriction": copy, change, publish, sell, pass on. No duty to share changes. No duty to name us was found. A LICENSE tab does not limit it for free accounts | Read |
 | Does that weaken the copy here? | **In effect yes, for everything in it:** the right covers the design contained in the document, so somebody may take a part there and owe us nothing. The owner accepts that | Our reading |
 | Can it be taken back? | **Plan as no.** The terms name no end and no way to withdraw. Deleting the document does not reach copies already taken. **The other way round the copy can vanish:** Onshape may remove public content (1(g)(ii)) and delete everything after an account ends (11). GitHub stays the source | Silence of the terms, our reading |
-| Does the free plan fit? | **Not settled; plausible as long as the owner earns nothing with it.** It is meant for creating and editing for "non-commercial purposes" (4(c)); the [price page](https://www.onshape.com/en/pricing) says personal projects, hobbyists and learners, commercial use only in paid plans. **The word is not explained, and open source is not mentioned.** Our license invites others to sell. A written question to Onshape before the account is opened would settle it; that needs the owner's yes. Bringing files in and out is allowed for any purpose, and our model is drawn in FreeCAD and only brought in | Read; the verdict is ours |
+| Does the free plan fit? | **Still to be settled; plausible as long as the owner earns nothing with it.** It is meant for creating and editing for "non-commercial purposes" (4(c)); the [price page](https://www.onshape.com/en/pricing) says personal projects, hobbyists and learners, commercial use only in paid plans. **The word is not explained, and open source is not mentioned.** Our license invites others to sell. A written question to Onshape before the account is opened would settle it; that needs the owner's yes. Bringing files in and out is allowed for any purpose, and our model is drawn in FreeCAD and only brought in | Read; the verdict is ours |
 | When does it not fit? | If the owner sells houses, kits, plans or paid work built on it. Then the paid plan, $1,500 a year. That strangers may sell it is their use, not ours | Our reading |
 | Does the owner take on a risk? | Yes: the user stands for the content and covers Onshape's losses from claims about it (8). It may break no patent, brand name or copyright (1(g)) and hold no data under export control (1(i)) | Read |
-| May our script upload? | **Not settled.** The terms bar "automated means" and send users of the programming interface to an agreement of its own, **which we have not read.** The owner reads and accepts it when making the key, or uploads the STEP file by hand | Read |
+| May our script upload? | **Still to be settled.** The terms bar "automated means" and send users of the programming interface to an agreement of its own, **which we still have to read.** The owner reads and accepts it when making the key, or uploads the STEP file by hand | Read |
 
 **The aim is one design, the same in all three programs** (owner, 06:15 UTC). So nothing may be in one copy and missing in another. **What cannot go to Onshape does not go into the CAD model at all; we draw it ourselves.**
 
@@ -70,7 +70,7 @@ Terms read on 2026-12-25 from a stored copy of the day before, dated 2020-07-15,
 
 **The Nutrient Dosing Machine may go along if the owner confirms two things.**
 
-- **What we know** (its public [repository](https://github.com/kfost-source/nutrient-dosing-machine), read 2026-12-25): its license page names the owner alone as copyright holder; all its 33 saved versions carry the owner's name, with an AI program named as helper. Its design is under CERN-OHL-P 2.0 or MIT, which already lets anyone use it without sharing changes, so Onshape's terms take away little. It says that no maker's CAD is included, that 57 parts of version 1 are its own stand-ins, which replaced makers' shapes, and that many bought parts of version 3 follow published sizes, others assumed ones. The files themselves were not compared with makers' models.
+- **What we know** (its public [repository](https://github.com/kfost-source/nutrient-dosing-machine), read 2026-12-25): its license page names the owner alone as copyright holder; all its 33 saved versions carry the owner's name, with an AI program named as helper. Its design is under CERN-OHL-P 2.0 or MIT, which already lets anyone use it without sharing changes, so Onshape's terms take away little. It says that no maker's CAD is included, that 57 parts of version 1 are its own stand-ins, which replaced makers' shapes, and that many bought parts of version 3 follow published sizes, others assumed ones. The files themselves are still to be compared with makers' models.
 - **What the owner would confirm:** (1) that the drawings are the owner's own work and no employer, client, school or other person has a claim to them; (2) that none was copied or traced from a maker's model or drawing, also not the parts that once replaced makers' shapes.
 - **Better left out:** the detailed circuit boards. They use shapes from KiCad's library; its exception covers finished designs, not a collection of its parts, and whether Onshape's wide terms fit is not clear. Draw the boards plain, in all three programs.
 - Until the confirmation a plain block with its outer sizes stands for it, in all three.
@@ -122,9 +122,9 @@ A license that forbids selling was not considered: it is not open source.
 
 | Material | In the repository? | Rule for us |
 | --- | --- | --- |
-| Makers' drawings, 3D models, photos | None found. File names, the diagrams' text and the three Blender files were searched. **The pictures were not looked at,** and most are stored apart from this copy | Link. Draw our own simple stand-in from published sizes |
+| Makers' drawings, 3D models, photos | None found. File names, the diagrams' text and the three Blender files were searched. **The pictures are still to be looked at,** and most are stored apart from this copy | Link. Draw our own simple stand-in from published sizes |
 | Data sheets and manuals | None. About 200 links to PDF files | Link and write down single values with the source. Copy no page, table or picture |
-| Standards of UL, NFPA, ICC, ANSI, SAE | None found by a word search, only clause numbers and short summaries. Not compared with the originals, which we do not have | Link and clause number. **UL's standards body goes further:** its [policy](https://ulse.org/wp-content/uploads/2026/07/ULSE-External-Copyright-Policy-Jul-2026.pdf) of July 2026 asks for written permission before any part is reproduced **or put into an AI tool.** How far that binds is a legal question; we keep to it |
+| Standards of UL, NFPA, ICC, ANSI, SAE | None found by a word search, only clause numbers and short summaries. Still to be compared with the originals, which we do not have | Link and clause number. **UL's standards body goes further:** its [policy](https://ulse.org/wp-content/uploads/2026/07/ULSE-External-Copyright-Policy-Jul-2026.pdf) of July 2026 asks for written permission before any part is reproduced **or put into an AI tool.** How far that binds is a legal question; we keep to it |
 | NOAH's and trade groups' pages | Short quotes and our summaries | Keep quotes to a few words, with the link |
 | Federal rules (CFR) and federal reports | Summaries | Free to use in the US. States' texts: check each before copying |
 | Weather | Five NASA files | Allowed with credit; NASA asks to be told, which needs the owner's yes |
@@ -146,7 +146,7 @@ A license that forbids selling was not considered: it is not open source.
 
 ## Weak points
 
-- License texts were read as summaries. Patents, trademarks, product liability and building plans as a protected work were not studied. **A license with "no warranty" does not remove the duty to warn.**
-- The open branches were searched by file name and key words, not read.
+- License texts were read as summaries. Patents, trademarks, product liability and building plans as a protected work are still to be studied. **A license with "no warranty" does not remove the duty to warn.**
+- The open branches were searched by file name and key words, still to be read.
 - That the free Onshape plan still has these terms must be read on the page itself before any upload.
 - **Reviewed separately,** 12 findings, worked in and not reviewed again. The worst: the first draft read as if the licenses were still to be given, while the public repository already gives them; and the freedom for part programs did not reach the helpers they cannot run without.

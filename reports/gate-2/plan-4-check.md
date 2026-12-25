@@ -42,7 +42,7 @@ Phones: every wall that is 1 m from the units lies beside a way out, on the bay 
 - **434 L instead of 340 by the plan's own factor, 94 more.** About 5 kg more (ASSUMED), with a pull-out, because nobody reaches 849 deep. Label stays at 50 kg.
 - If the unit moves (point 1), this is still the best place for more storage.
 
-**5. The stairs become the most used thing in the house, and their rails are not drawn.** Every evening and every night trip goes over them, with 1,521 over the top step. Draw the rail on both sides, going on over the raised floor, a padded edge at z 2,440, a light on every step that comes on by movement. Places for the rail's plates: `fixing-answers.md`. About 3 kg (ASSUMED), 6 are booked with blinds and curtain.
+**5. The stairs become the most used thing in the house, and their rails are still to be drawn.** Every evening and every night trip goes over them, with 1,521 over the top step. Draw the rail on both sides, going on over the raised floor, a padded edge at z 2,440, a light on every step that comes on by movement. Places for the rail's plates: `fixing-answers.md`. About 3 kg (ASSUMED), 6 are booked with blinds and curtain.
 
 ## Storage: 0.99 m³ is enough
 
@@ -65,14 +65,14 @@ About 790 are needed at home (ASSUMED, `plan-3-check.md`). **So the shelf over t
 | **Good** | Cooking has its air and one long worktop. Plants, warm light and the blind down. Coats have hooks in the bath. A meal for two at the garden, once the gas test has passed |
 | **Not good** | Hob on: about 5 °C air comes in over the stairs, at x 200 to 700, and flows through the whole room to the hood. Best to cook with the bed door shut |
 | **Not good** | Whoever wants to the bath makes the first person get up |
-| **Not known** | Noise of two units, exchanger and garden pump together; warmth on the bed |
+| **Still unknown** | Noise of two units, exchanger and garden pump together; warmth on the bed |
 
 ## Already overtaken
 
 - **The battery:** drawn as two halves; frozen since as one place, x 2,744 to 3,397 (decision file on branch gate2/floor-pack). The rear dirty tank and the drains follow it. The plan books 381 kg for the battery, the frozen design at least 502: **about 120 kg to be added to the plan's 5,610.**
-- Of the nine points on version 3, the bath's curtains (point 3) are not written on the part yet, and the guard bar's margin was not checked again. The refrigerator, worktop, dosing machine, fire board, hood air, coats and top shelf are in.
+- Of the nine points on version 3, the bath's curtains (point 3) are not written on the part yet, and the guard bar's margin still needs a second check. The refrigerator, worktop, dosing machine, fire board, hood air, coats and top shelf are in.
 
-## Not shown
+## Still to be shown
 
 - Any of the five changes in a drawing, their weights in the balance, and fire's and climate's yes to points 3 and 4.
 - Elbows, knees, a head at 1,091. Tape and cardboard come first.

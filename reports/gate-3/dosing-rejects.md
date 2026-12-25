@@ -29,7 +29,7 @@ The machine's simulator forgets acid that is pumped while nothing flows. We let 
 - **Both floats in the middle of the can,** because on a floor 3% off level one at the end is wrong by about 1 L. Tried once a month with a finger.
 - **A switch under the can:** can not in its place, valve shut and machine off.
 - **The hose:** from the machine's drain, a push fitting for 12.7 mm tube at x 3,247, y 247, z 667, only 44 mm from side wall 1, through a tight elbow, leaning toward the walkway, down to z 242, then over the platform, falling all the way, to x 3,750, y 680 and **into the can's walkway face at z 115** ([outlet-hoses.md](outlet-hoses.md), agreed with plumbing). About 1 m, falling all the way, ending above the water at 13 L (z 98, on a floor 3% off level about 103), so no acid stands in it. **The coupling closes both ends by itself,** in sight, behind a guard against feet, with a drip cup under it. Uncouple before the can slides out. Hose, clamps and valve for 6 bar; the pumps reach about 3.
-- **120 g of baking soda, dissolved in half a litre of water, after every emptying.** The whole bottle needs 84 g. Up to about 44 kg a year if it is emptied every day; money not priced.
+- **120 g of baking soda, dissolved in half a litre of water, after every emptying.** The whole bottle needs 84 g. Up to about 44 kg a year if it is emptied every day; money still to be priced.
 - **Air:** a small screened hole in the lid, plugged for carrying. The whole bottle gives off up to 24 L of carbon dioxide, under 0.1% of the air in the house (CALCULATED for 35 m³), so no pipe outside is needed.
 - All of polyethylene, nothing of metal. A shallow tray with a leak sensor under it. On the road it is empty.
 - **The funnel:** straight down into the rear dirty tank at x 4,352, y 590, in the free space behind the machine, with a trap and a gas-tight cap flush with the floor, so that nobody trips over it. Plumbing draws it.
@@ -83,7 +83,7 @@ At the latest every second day, and always before the machine runs again after t
 | In the entrance cupboard with a hose of 2.5 m | Acid at pH 1.4 would run through the house, and some would stay in the hose |
 | Straight into the dirty tank with soda there | Nobody can tell how much is left, and the gas is made in that very tank |
 
-## Not shown
+## Still to be shown
 
 - That a person really tests each time.
 - **The tub for cleaning** has no place in the plan, and its floats and fittings are only words.
@@ -91,4 +91,4 @@ At the latest every second day, and always before the machine runs again after t
 - A plastic valve that is shut without power, stands 5% acid and 6 bar: none chosen yet. The 24 V relay with its hand reset is on no wiring plan.
 - The platform, the machine's 18 L leak tray, the kitchen pipes and the hose's way above the can: not drawn together.
 - That soda and a sudden stream of acid mix well without stirring.
-- **Checked:** the acid counts with an earlier, larger can by one separate reader, this small can by two more, all findings worked in; the last corrections (reset, tub, idle) were not read again.
+- **Checked:** the acid counts with an earlier, larger can by one separate reader, this small can by two more, all findings worked in; the last corrections (reset, tub, idle) still need a second reading.

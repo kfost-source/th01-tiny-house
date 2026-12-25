@@ -1,6 +1,6 @@
 # Cabinets, inner walls, kitchen and shower: what they really weigh
 
-**2026-12-25. Shorter gooseneck. Part of DEC-043, provisional.** Two cupboards are drawn and counted part by part. Nothing was built, weighed or tested.
+**2026-12-25. Shorter gooseneck. Part of DEC-043, provisional.** Two cupboards are drawn and counted part by part. Everything is still to be built, weighed and tested.
 
 **Newer, `light-board.md`:** where the board comes from; **every door needs three hinges, every corner eight rivets,** and the blocks count 115 kg with less furniture.
 
@@ -19,11 +19,11 @@
 
 | | Ten blocks | Cupboards, all in | Heat | Remark |
 | --- | --- | --- | --- | --- |
-| **Aluminium honeycomb 15 mm** | **132.4 kg** | 5.95 kg/m² | **216 MJ** | $206 per m²; class for this very board not shown |
+| **Aluminium honeycomb 15 mm** | **132.4 kg** | 5.95 kg/m² | **216 MJ** | $206 per m²; class for this very board still to be shown |
 | Foam core, poplar faces, coated both sides | 129.0 kg | 5.95 | 1,645 MJ | about $70 (ASSUMED); no fire class found, the foam melts |
 | Foam core, coated outside only | 124.0 kg | 5.57 | 1,645 MJ | bare wood inside the cupboards |
 | Thin birch 6.5 mm on ribs, coated | 144.9 kg | 6.59 | 1,815 MJ | $38; bare birch has flame spread 110 to 165, Class C |
-| Birch 4 mm on ribs, coated | 115.7 kg | 5.10 | 1,267 MJ | too soft for ends and walls without more ribs; stiffness not checked |
+| Birch 4 mm on ribs, coated | 115.7 kg | 5.10 | 1,267 MJ | too soft for ends and walls without more ribs; stiffness still to be checked |
 | Fire-retardant poplar plywood 12 mm | 146.1 kg | 6.39 | 1,906 MJ | the only one with a full US Class A paper, bare |
 
 Heat is ASSUMED per m² of board. Glue and epoxy in the aluminium board's joints are left out; they may add some tens of MJ.
@@ -84,7 +84,7 @@ Loads: 3 g up and down, 0.8 g along the house, 0.5 g across, one fixing open. Wi
 
 Its place may still move because of the kitchen fire study. Width, depth and height are inputs; cut list and weight follow. A full drawer pulls 62 N on one latch when the other is open, so the latch needs a load rating. The board may not get hotter than 60 °C unless ordered for more, so the heater needs its maker's air gap and may need more room than the 125 mm drawn.
 
-**Not solved:** whether the panels can carry the power bay (about 3.4 kN at 3 g). They are not counted for it, so the 12 kg frame under the bay stays.
+**Still to be solved:** whether the panels can carry the power bay (about 3.4 kN at 3 g). They are left out of the count for it, so the 12 kg frame under the bay stays.
 
 ## Kitchen as one block: nothing booked
 
@@ -92,7 +92,7 @@ Its place may still move because of the kitchen fire study. Width, depth and hei
 - **1,200 mm does not fit the present plan either.** Bay start 2,580 + power bay 1,185 + kitchen 1,200 is 4,965 mm, and the room ends at 4,676: **289 mm too long.** The bay must shrink or move, or the house must grow.
 - **Make it 1,300 mm long with a loose single hob; 630 mm deep before worktop and hob, 560 at the sink.** From the power bay's end: panel 15, free worktop 390, hob 310, worktop 170, sink with lid 400, panel 15. So the pan's middle is 560 mm from the power bay, whose inverters stand behind that wall (asked for by the fire study), and food is prepared on 390 mm in one piece plus the sink's lid. **1,230 mm is the smallest that works,** with 100 mm between hob and sink. 1,200 mm is 30 too short.
 - **Hob: [Breville Control Freak Home, BMC800](https://www.breville.com/en-us/product/BMC800),** 310 mm wide, 429 deep, 104 high, holds a set temperature between 25 and 250 °C, $1,500 (SOURCED). Its page does not print watts or weight.
-- **It stands on the worktop and is not built in.** Its [manual](https://assets.breville.com/BMC800/BMC800_US_IB_H23_LR.pdf) asks for 200 mm to walls and curtains, 100 mm free all round, and a circuit of its own.
+- **It stands on the worktop and is still to be built in.** Its [manual](https://assets.breville.com/BMC800/BMC800_US_IB_H23_LR.pdf) asks for 200 mm to walls and curtains, 100 mm free all round, and a circuit of its own.
   - **The worktop is 630 mm deep at the hob for good,** because the hob needs 200 mm to the back wall. A sliding tray was refused by the fire study: hot oil would stand on something that moves. The aisle there is then about 720 mm, corners rounded, nothing else narrowing it. Nobody should have to pass the hob to get out.
   - **From the pan's middle to the front edge are about 260 mm** (coil ASSUMED 170 mm from the back). The fire study accepts that with a fixed rail 50 mm high, closed at both sides too, and pan handles turned inward.
   - The glass is then at 1,004 mm. **No cupboard above it.** Nothing up to the ceiling may burn, except that the metal hood stays.
@@ -126,7 +126,7 @@ The first version (26 kg: epoxy coat in the house, fixed partition, roller door)
 
 Most weights are ASSUMED; **plan with 35 kg** and do not add the valve again.
 
-**The idea holds, the drawing does not exist yet.** A second review found these points; each must be settled before anything is frozen:
+**The idea holds, the drawing is still to come.** A second review found these points; each must be settled before anything is frozen:
 
 | Point | What to do | Who |
 | --- | --- | --- |
@@ -144,13 +144,13 @@ Most weights are ASSUMED; **plan with 35 kg** and do not add the valve again.
 
 **The three questions**
 
-1. **Does a coat hold on the road?** On the flat skin probably: the skin stretches about 0.42% at a safety of 2 (150 MPa over 18 GPa, both ASSUMED, one slow pull and not many), unfilled epoxy 3.4 to 4.5% (SOURCED; the barrier coat's own figure was not found). Across a joint no: 0.1 mm of movement over a 0.25 mm film is 40%. So the sheets run past the step line in one piece, only bonded corners are taped, and the tray's rim stands up behind the sheet with an elastic joint of at least 8 mm. Tray and wall move about 3 mm against each other from cold to hot.
+1. **Does a coat hold on the road?** On the flat skin probably: the skin stretches about 0.42% at a safety of 2 (150 MPa over 18 GPa, both ASSUMED, one slow pull and not many), unfilled epoxy 3.4 to 4.5% (SOURCED; the barrier coat's own figure is still to be found). Across a joint no: 0.1 mm of movement over a 0.25 mm film is 40%. So the sheets run past the step line in one piece, only bonded corners are taped, and the tray's rim stands up behind the sheet with an elastic joint of at least 8 mm. Tray and wall move about 3 mm against each other from cold to hot.
 2. **Does water get behind it?** It can, at rim, drain and screws, and it would not be seen or dry, because both wall skins are tight. So: no wood in the tray bed, a drained bed with sensor and hatch, solid sealed inserts at every hole, a 24 hour flood test, and again after a road test.
 3. **What does a coat give off?** Barrier coat and two top coats hold about 1.3 kg of solvent. If 5% of it leaves over four weeks, xylene stands near 0.6 mg/m³, about four times [Health Canada's long-term limit of 0.15](https://www.canada.ca/en/health-canada/services/publications/healthy-living/residential-indoor-air-quality-guidelines-xylenes.html); at 1% just under it. This is a rough estimate: a third of the solvent as xylene and 15 L/s of fresh air are ASSUMED. **No solvent coat inside the house.** The [sheets](https://www.buildsite.com/pdf/cranecomposites/Glasbord-Smooth-Panels-FSFM-Product-Data-1876012.pdf) are Class A and tested for low emissions; their glue must be solvent-free too. Air is measured before anyone sleeps there.
 
 - **Lighter later:** solvent-free epoxy, put on and cured in the workshop before the walls are joined, would save about another 11 kg (22 in all). Only after a test piece has been flexed and wetted.
 - **Not cheap to the eye:** two smooth satin walls without panel joints, pale like the room, and a heavy floor-long curtain in the room's cloth color.
-- **Open:** the curtain needs NFPA 701; water on the bath floor beside it; a wet barefoot rating for the tray, whose page claims only grooves; scald protection (SAF-18) is untested; the grab bar should hold 1,112 N and its insert is not designed.
+- **Open:** the curtain needs NFPA 701; water on the bath floor beside it; a wet barefoot rating for the tray, whose page claims only grooves; scald protection (SAF-18) is untested; the grab bar should hold 1,112 N and its insert is still to be designed.
 
 ## Garden rack: does the aluminium board help?
 
@@ -174,7 +174,7 @@ Bay panel 2 would take the shelves' end on four inserts. The garden study asks 8
 
 ## Damp and air between garden and rooms
 
-- **The strip over the garden glass now lets air through:** two strips that overlap by 150 mm, 55 mm apart, black between them, 1,089 cm² free. The light has to turn twice. How much still leaks is not calculated. The lower opening of 1,000 cm² belongs in the garden's base, not behind the blind.
+- **The strip over the garden glass now lets air through:** two strips that overlap by 150 mm, 55 mm apart, black between them, 1,089 cm² free. The light has to turn twice. How much still leaks is still to be calculated. The lower opening of 1,000 cm² belongs in the garden's base, not behind the blind.
 - **More moisture storage, best two** (ASSUMED from typical fibre and clay values):
 
 | | Weight | Water for each 1% of humidity | Burns |
@@ -196,5 +196,5 @@ The wool would lift the rooms' storage from about 4 to about 5 times their air, 
 - **SOURCED:** bare board weights, foam-core screw value, birch price and flame spread, latch weight, slide rating.
 - **ASSUMED:** eight blocks from two drawn ones, all savings by leaving furniture out, weight of edges, joints, nuts, slides and hinges, foam-core price, all hours, heat of edge parts, screw values of two boards.
 - **CALCULATED:** cut lists, sums, road loads by hand. No stress model, no fatigue, no vibration.
-- **Checked** by a separate reviewer: 10 findings. They changed the weight sum, the drawers, the hood duct, the hinge check and the board variants. The corrections were tested, not reviewed again; kitchen and shower had their own review with ten findings, the worst being the blocked escape window; the reworked shower had a second one with eleven, which are in its table and not yet drawn.
+- **Checked** by a separate reviewer: 10 findings. They changed the weight sum, the drawers, the hood duct, the hinge check and the board variants. The corrections were tested, second review still due; kitchen and shower had their own review with ten findings, the worst being the blocked escape window; the reworked shower had a second one with eleven, which are in its table and not yet drawn.
 - **Files:** `interior/cabinets/` (`cabinets.yaml` inputs, `cabinets.py`, `cutlist.csv`, `results.txt`, `draw.py`), `tests/test_cabinets.py`.

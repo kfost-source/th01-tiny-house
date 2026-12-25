@@ -71,7 +71,7 @@ Every city, season and crop with low, expected and high: `garden/year/vt21_crops
 | Fewest plant crops on a count day, March to October | 18 | 17 | 18 | 10 | 11 |
 
 - **A year of real plants gives the same total as the crop model,** within 2%. Only its timing differs.
-- **Moves cost more than DEC-021 planned.** New bags on straw alone give nothing for 40 days and their full harvest after 49, which is 6.4 lost weeks a move. With four moves a year the plan gives **about 513 g/day, not 552.** By hand: 4 x 44.5 days x 220 g / 365 = 107 g/day less than 620.
+- **Moves cost more than DEC-021 planned.** New bags on straw alone give nothing for 40 days and their full harvest after 49, which is 6.4 lost weeks a move. With four moves a year the plan gives **about 513 g/day instead of 552.** By hand: 4 x 44.5 days x 220 g / 365 = 107 g/day less than 620.
 - **Counting crops by the day is generous:** five of them are one or two plants.
 
 ## Proposals
@@ -86,7 +86,7 @@ Every city, season and crop with low, expected and high: `garden/year/vt21_crops
 2. Its view on the loops in `garden/recipes.md`: one crop to one loop, 1.5 and 2.0 mS/cm.
 3. A place and light for 0.2 m² of seedlings, and a third lamp channel or timer for the root trays (with layout and electrical).
 4. How straw is heated, and where 8 L a week of wet straw is handled.
-5. Whether the pea seed, 1.3 kg a month, is in the weight list. It was not found.
+5. Whether the pea seed, 1.3 kg a month, is in the weight list. It is still to be found.
 6. Whether to give a little harvest for vitamins: the menu misses vitamin A, vitamin C and calcium (`garden/menu.md`). Pea shoots are counted as pea pods; as sprouted peas the vitamin C of the plan falls by a third.
 7. Germs in the 43 L of the loops: nothing treats them after the dosing machine (with water and dosing).
 
@@ -97,9 +97,9 @@ Mixes from the unchanged `spare_weight.run()` on the climate tables stored in th
 - **Mixes against the food study's month averages:** -2.9 to +2.3% in 60 city-months. Crop by crop over the full-garden months within 0.6 g/day, except chard and cucumber at 1.2 and 1.1.
 - **Hand check:** lettuce in Denver in July is 156 g/day on 1.2 m², 130 g/m² a day, before dark spells. At 14 mol plus 3 mol that count half, times 8.37 g per mole, it is 130. After dark spells 147 are left over the summer.
 - **Tests:** `tests/test_garden_year.py`, 8 checks: totals, zone areas, no crop picked early, no two crops in a plot, menu within the harvest, recipe and trial table by hand.
-- **Not run:** the hourly house model. Its weather source is blocked in the cloud.
+- **Still to be run:** the hourly house model. Its weather source is blocked in the cloud.
 
-- **Separate reviewer:** 18 findings, 3 serious, all in the food-safety plan (fan at the mushroom box, slow lung disease, cooked rice). All corrected or stated as open. The corrections were tested, not reviewed again.
+- **Separate reviewer:** 18 findings, 3 serious, all in the food-safety plan (fan at the mushroom box, slow lung disease, cooked rice). All corrected or stated as open. The corrections were tested, second review still due.
 
 ## What this does not cover
 

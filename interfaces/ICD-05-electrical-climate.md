@@ -25,7 +25,7 @@ Sources: `electronics/power/system.yaml`, `reports/gate-1/electrical.md`, `repor
 | --- | --- | --- |
 | Inverter A alone lost, its battery half alive | Until someone switches: garden doors open, doorway fan on, **only while the leak sensor is healthy and quiet** (SAF-25). After that the room unit runs again and the garden follows it | Panel A moved to inverter B by hand. The garden unit, dehumidifier and hob then stay off, **M-15** |
 | Inverter B alone lost, its battery half alive | Room unit follows on, garden doors open (same condition), lamps down; no drying | Panel B moved to A by hand |
-| **One battery half dark, or both, cause not known** | Cooling, heat and one or both fans lost. **Everybody out at once** (N-52); it may be a failing cell | Sirens on their two batteries, exit lights on a battery in each lamp (table in [ICD-14](ICD-14-floor-battery.md), section 4). **Nobody goes in to change over until the cause is known** |
+| **One battery half dark, or both, cause still unknown** | Cooling, heat and one or both fans lost. **Everybody out at once** (N-52); it may be a failing cell | Sirens on their two batteries, exit lights on a battery in each lamp (table in [ICD-14](ICD-14-floor-battery.md), section 4). **Nobody goes in to change over until the cause is known** |
 | Red switch pressed by a person | Both halves dark. People are leaving for the reason they pressed it | The same. Started again by **one start button, inside** (project lead, 05:02 UTC) |
-| Fan supply lost | One fan left. 7.5 L/s is accepted (SAF-14); the watts for it are not stated, **M-03** | The other 24 V supply carries on |
+| Fan supply lost | One fan left. 7.5 L/s is accepted (SAF-14); the watts for it are unstated, **M-03** | The other 24 V supply carries on |
 | Climate unit draws too much | none | Breaker or inverter opens; half's 120 V loads are lost |

@@ -1,6 +1,6 @@
 # Parts that may disappear
 
-Made by `python bom/whole_house.py` from `at-risk.yaml`. Read on public pages on 2026-12-25, some of them stored copies. Nobody was asked, nothing is bought.
+Made by `python bom/whole_house.py` from `at-risk.yaml`. Read on public pages on 2026-12-25, some of them stored copies. Nobody was asked, everything is still to be bought.
 
 **The house will not be ordered for a long time. 22 named products are gone, going, hard to get in the US or sold only to builders. For 8 of them no second product was found.**
 

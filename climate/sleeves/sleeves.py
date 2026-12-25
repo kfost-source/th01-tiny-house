@@ -88,7 +88,7 @@ def house():
 
 def page():
     s = sleeve(); kg, usd, tr = house(); t = D["trough"]; pct = lambda x: f"{100 * x:.0f}%"; mm = lambda x: f"{1000 * x:.0f}" if x < 3 else "over 3,000"
-    o = ["# Sleeve and trough sums", "", "> **DO NOT BUILD FROM THIS.** Made by `python climate/sleeves/sleeves.py`. CALCULATED from the numbers in `sleeves.yaml`, many of them ASSUMED.", "", "| What | Value | Limit |", "| --- | --- | --- |",
+    o = ["# Sleeve and trough sums", "", "> **DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** Made by `python climate/sleeves/sleeves.py`. CALCULATED from the numbers in `sleeves.yaml`, many of them ASSUMED.", "", "| What | Value | Limit |", "| --- | --- | --- |",
          f"| Nut of the line set, corner to corner | {s['nut']:.0f} mm | through {S['hole'][0]} mm, {s['nut_gap']:.0f} mm to spare |", f"| Free opening of the sleeve beside the wrapped gas pipe | {s['clear']:.0f} mm² | {L['clear_mm2']} mm² or more |",
          f"| Tube length, hole in the panel | {s['long']:.0f} mm, {s['hole']:.0f} mm wide | |", f"| Fall to the outside | {s['drop']:.0f} mm | |", f"| Weight of one sleeve | {s['kg']:.2f} kg | |",
          f"| Bending in the pipe on the road, {D['shake']['move']} mm movement, {D['shake']['free']} mm free | gas pipe {shake(U['gas_od']):.0f} MPa, liquid pipe {shake(U['liquid_od']):.0f} MPa | {D['shake']['fatigue_mpa']} MPa |", f"| The same with 500 mm free | {shake(U['gas_od'], 500):.0f} MPa | {D['shake']['fatigue_mpa']} MPa |",

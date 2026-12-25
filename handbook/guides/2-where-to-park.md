@@ -1,6 +1,6 @@
 # WHERE TO PARK
 
-> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
 
 **Ground, wind and ways out come first. Sun comes last:** the house has to work in any direction. <!-- SYS-017 -->
 
@@ -8,20 +8,20 @@
 
 - [ ] Allowed to stay overnight, phones work. <!-- NO RULE -->
 - [ ] Firm and dry, slope 3% or less: 3 cm in a metre, 3/8 inch in a foot. To sleep there half of that, 1 degree.* One front leg may have to carry 2.7 t (5,900 lb).* <!-- SYS-002, SAF-16, guides -->
-- [ ] **Buried lines marked, land owner agrees to anchors.** US: call 811 three business days ahead. Not marked: no night there. A set of six anchors waits there.* <!-- SAF-17, guides -->
+- [ ] **Buried lines marked, land owner agrees to anchors.** US: call 811 three business days ahead. Lines unmarked: no night there. A set of six anchors waits there.* <!-- SAF-17, guides -->
 - [ ] Firm, dry ground: ground anchors go in and hold. Soaked, soft, ice, packed snow, rock, asphalt, sand, mud: nobody sleeps there.*† <!-- SAF-17, M-45 -->
 - [ ] No hollow, ravine or shore that can flood. <!-- NO RULE -->
 - [ ] No dead tree or branch in reach. No bare ridge. <!-- NO RULE -->
-- [ ] **Driveway, ramp, dip, hump: the slope changes by 1 inch in a foot (8 cm in a metre) at most. Steeper: do not drive in.** Walking pace; a second person watches the gap above the truck and the low guard behind the rear wheels, driver's side. Stop before either touches.* <!-- SAF-28, SAF-01 -->
+- [ ] **Driveway, ramp, dip, hump: the slope changes by 1 inch in a foot (8 cm in a metre) at most. Steeper: stay out.** Walking pace; a second person watches the gap above the truck and the low guard behind the rear wheels, driver's side. Stop before either touches.* <!-- SAF-28, SAF-01 -->
 - [ ] No engine or generator within 10 m (33 ft), your neighbours' too.* <!-- SAF-23 -->
-- [ ] **Name a solid building within 15 minutes, open day and night.** None? Do not stay when gusts over 18 mph (8 m/s) are forecast.* <!-- SAF-43, NO RULE -->
+- [ ] **Name a solid building within 15 minutes, open day and night.** None? Stay elsewhere when gusts over 18 mph (8 m/s) are forecast.* <!-- SAF-43, NO RULE -->
 - [ ] **No stay with a high over 95 °F (35 °C), or a low under 23 °F (-5 °C) on any day of it or the day before:** the battery.* <!-- electrical -->
 - [ ] Heat, frost or storm forecast: shelter or a fuelled vehicle in reach, see [Arriving](../routines/1-arriving.md).* <!-- SAF-43 -->
 
 ## 2. Room
 
 - [ ] The house reaches about 7.8 m (26 ft) back from the hitch.* <!-- guides -->
-- [ ] Clear, firm ground under both bed windows, the bath window, the rear window and the front door. At the bed windows within 6 in (15 cm) of the height at the wheels, and a heel must not dent it: ladders.*† <!-- SAF-40, M-53 -->
+- [ ] Clear, firm ground under both bed windows, the bath window, the rear window and the front door. At the bed windows within 6 in (15 cm) of the height at the wheels, and firm under a heel: ladders.*† <!-- SAF-40, M-53 -->
 - [ ] **Under the house and 5 ft (1.5 m) round it: bare ground, gravel, or short green lawn.** No dry grass, leaves, mulch, wood, nothing stored, no skirt, no cloth wheel covers. Lawn dry: nobody sleeps there.* <!-- SAF-31, SAF-10 -->
 
 ## 3. Which way round
@@ -49,8 +49,8 @@ Hold a fist at arm's length: it covers about 10° of sky. Count fists from the h
 
 - **Summer:** heat first. <!-- SAF-21 -->
 - **Spring and autumn:** open sky to the south, shelter from wind. <!-- guides -->
-- **Winter:** open sky and **a 30 A post;** on 20 or 15 A nobody sleeps under 50 °F (10 °C).* **Frost: only beside a cleared road, a warm building in walking distance.*** In the north the sun does not cover the house.* <!-- guides -->
+- **Winter:** open sky and **a 30 A post;** on 20 or 15 A nobody sleeps under 50 °F (10 °C).* **Frost: only beside a cleared road, a warm building in walking distance.*** In the north the sun falls short of the house's need.* <!-- guides -->
 - **Always:** drinking water, and a place to empty the waste tank, within two days.* <!-- guides -->
 
 ---
-\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-45 and M-53 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-45 and M-53 in the [list](../../interfaces/mismatches.md).

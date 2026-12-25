@@ -62,7 +62,7 @@ So a dead bed fan means nobody sleeps there. The gap is good for people who are 
 
 ## Both bed fans stopped at night: when must the alarm wake the sleepers
 
-**After 2 minutes without air, by the airflow contact and not by carbon dioxide; 10 minutes at the very latest.** The reason why the fans stopped is not known, and it may be smoke. Carbon dioxide and cold are slower. CALCULATED, two sleepers, 7.8 m³, start at 1,380 ppm, 18 °C inside, -15 °C outside, no heat and no power; heat stored in the bed space ASSUMED:
+**After 2 minutes without air, by the airflow contact and not by carbon dioxide; 10 minutes at the very latest.** The reason why the fans stopped is still unknown, and it may be smoke. Carbon dioxide and cold are slower. CALCULATED, two sleepers, 7.8 m³, start at 1,380 ppm, 18 °C inside, -15 °C outside, no heat and no power; heat stored in the bed space ASSUMED:
 
 | | Curtain | Door with 100 cm² gap | Tight door |
 | --- | --- | --- | --- |

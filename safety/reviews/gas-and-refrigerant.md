@@ -9,7 +9,7 @@
 | Item | Now | Must be ready first |
 | --- | --- | --- |
 | Climate units, charge, clearances | DEC-029, `reports/gate-1/climate-units.md` | Exact models and manuals |
-| Leak sum for rooms and garden | In the climate work, not merged | Sum with the chosen gas |
+| Leak sum for rooms and garden | In the climate work, still to be merged | Sum with the chosen gas |
 | Diesel heater, exhaust, air inlet, tank and cans | DEC-017, `reports/gate-1/backup-heat-extraction.md` | Drawing on the chosen plan, heater resized |
 | Fans, ducts, what stops when | ICD-03, ICD-07 | Fan curves, duct drawing |
 
@@ -18,7 +18,7 @@
 - **A full leak in one minute leaves about 46% of the burnable limit on the room floor; our rule allows 25%.** A trough under each unit is reported to bring it to 15% on paper; no file yet, no test.
 - The leak sensor found is made for R-32; the garden unit read uses R-454B.
 - No lock between heater and extraction fans has been chosen.
-- The place of the second diesel can is not drawn.
+- The place of the second diesel can is still to be drawn.
 
 ## Questions
 

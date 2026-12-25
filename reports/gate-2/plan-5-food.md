@@ -25,10 +25,10 @@
 | Hours with 40 to 60% humidity, by city (95% asked) | 94 to 100% | 78 to 94% | 56 to 93% |
 | Power from outside in A, kWh a year | 4,490 (3,980 to 4,900) | 5,160 (2,630 in Denver to 7,320 in Seattle) | 6,550 |
 | Weight | 24 kg | 0 | 0 |
-| Fire | no safe place found for it | no dryer that can burn. **The climate units' burnable gas stays, and SAF-25 is not met** (`reports/gate-3/gas-leak-fix.md`) | the same |
+| Fire | no safe place found for it | no dryer that can burn. **The climate units' burnable gas stays, and SAF-25 is unmet** (`reports/gate-3/gas-leak-fix.md`) | the same |
 | Coldest hour in the rooms | 20 °C | 15.5 °C in Minneapolis, because one unit has to dry | the same |
 
-**The loss is mostly a matter of damp, not of light:** with full lamps only 15 g are lost, but Seattle, Atlanta and Minneapolis get wet (56 to 63% of the hours in the band). Mould and plant disease were not studied. Without a dryer the garden also needs both climate units working.
+**The loss is mostly a matter of damp, not of light:** with full lamps only 15 g are lost, but Seattle, Atlanta and Minneapolis get wet (56 to 63% of the hours in the band). Mould and plant disease are still to be studied. Without a dryer the garden also needs both climate units working.
 
 **My advice: stay without a dryer until a safe place or a safe kind is found.** It takes one fire risk and 24 kg off the house. It does not settle the refrigerant question. Use the ways below.
 
@@ -61,9 +61,9 @@ With a dryer, 0.4 m² more shoots bring +27 in A and +45 in B; 2 kWh a day more 
 ## Limits
 
 - The food model still uses the older house for heat and air; only the garden's beds, size, window and skylight are plan 5's. The dryer's absence comes from the climate study's house for plan 5, as extra power for each amount of plant light. Its vine area is smaller (1.09 m² against 1.55), its shelf larger; in all they are alike (4.1 m²).
-- The screens' losses are those of the older window. The eye rinse's shade is not counted. No crop over 20% of the smaller garden would cost about 5 g in A.
+- The screens' losses are those of the older window. The eye rinse's shade is left out of the count. No crop over 20% of the smaller garden would cost about 5 g in A.
 - The work limit of 34 minutes a day never binds here (22 to 24 are used). It is not the garden study's 59 minutes.
-- Whether the wiring carries the extra climate power was not checked. The worst month averages up to 29 kWh a day from outside in Seattle.
+- Whether the wiring carries the extra climate power was still to be checked. The worst month averages up to 29 kWh a day from outside in Seattle.
 
 ## Number changes for the shared list (not made here)
 
@@ -76,6 +76,6 @@ With a dryer, 0.4 m² more shoots bring +27 in A and +45 in B; 2 kWh a day more 
 | Power from outside, A | about 4,740 kWh a year | about 4,490 with a dryer, 5,160 without |
 | The same, no garden power (C) | about 1,020 | about 980 with a dryer, 1,190 without |
 
-**Read twice by a separate reader.** The first count held; the hand sum was wrong. In the count without a dryer 277 held; the reader found the drying setting, the plants' missing light in C and 9% of electrical loss, all worked in and run again. That last run and this wording were not read again.
+**Read twice by a separate reader.** The first count held; the hand sum was wrong. In the count without a dryer 277 held; the reader found the drying setting, the plants' missing light in C and 9% of electrical loss, all worked in and run again. That last run and this wording still need a second reading.
 
-Files: `garden/plan5_food.py` and `.csv`, `garden/plan5_light.py` and `.csv`, `garden/no_dryer_climate.py` and `.csv`, `garden/no_dryer_vent.py` and `.csv`. The light script has not been run from its place in `garden/`, only as a copy beside the plan. Three times the rays change the light by 0.04% on average, 1.6% at the worst point.
+Files: `garden/plan5_food.py` and `.csv`, `garden/plan5_light.py` and `.csv`, `garden/no_dryer_climate.py` and `.csv`, `garden/no_dryer_vent.py` and `.csv`. The light script is still to be run from its place in `garden/`, only as a copy beside the plan. Three times the rays change the light by 0.04% on average, 1.6% at the worst point.

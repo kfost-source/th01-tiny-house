@@ -1,6 +1,6 @@
 # 9. Controls module
 
->!! **DO NOT BUILD FROM THIS.** This house exists only on paper. No drawing is released, no licensed person has read it, and nothing here has been built or tested.
+>!! **DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** This house exists only on paper. Released drawings, a reading by licensed people, building and testing are all still to come.
 
 **You can build this without the house,** on a test board. It has a hard-wired layer that works with every computer off, six small controllers and a home server.
 
@@ -21,7 +21,7 @@
 * [Controls test board]{Qty: 1, Cat: tool}
 
 1. Mount the six controllers, their watchdog relays and the 24 V supplies in one box each.
-2. Load the released program. **It does not exist yet;** today there is only a model in Python.
+2. Load the released program. **It is still to be written;** today there is only a model in Python.
 3. Make each signal go missing, stick, come late and lie.
 
 **Hold point:** Fault table on the board. **Limit:** Same result as the simulated house in every row. No rule broken. (Source: ICD-07; the model still breaks a rule in 56 of 30,552 cases)
@@ -58,7 +58,7 @@
 
 **First finish:** S10.
 
->!! Sensor behind a lining that cannot be replaced.
+>!! Sensor behind a lining, out of reach for a replacement.
 
 * [Sensors and bus cable, three refrigerant sensors among them]{Qty: Some}
 * [Crimp tools matched to the lugs, with dies]{Qty: 1, Cat: tool}

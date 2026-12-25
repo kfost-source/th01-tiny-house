@@ -1,6 +1,6 @@
 # Threat model: who could reach the house through a wire, a radio or an update
 
-**Concept. Nobody qualified in security has looked at it, and nothing is built.** Design: [software/network/README.md](../software/network/README.md). Updates and recovery: [software/update/README.md](../software/update/README.md). Tests: [network-security.md](../reports/gate-3/network-security.md). Decision: DEC-033.
+**Concept. Nobody qualified in security has looked at it, and everything is still to be built.** Design: [software/network/README.md](../software/network/README.md). Updates and recovery: [software/update/README.md](../software/update/README.md). Tests: [network-security.md](../reports/gate-3/network-security.md). Decision: DEC-033.
 
 ## What must hold, whatever happens
 

@@ -1,6 +1,6 @@
 # Tables of the build plan
 
-Made by `python manufacturing/plan.py` from `plan.yaml` and `cost.yaml`. Do not edit by hand. **DO NOT BUILD FROM THIS.** For the shorter gooseneck. Hours ASSUMED, sums CALCULATED.
+Made by `python manufacturing/plan.py` from `plan.yaml` and `cost.yaml`. Edit those two only. **DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** For the shorter gooseneck. Hours ASSUMED, sums CALCULATED.
 
 ## Hours and calendar
 
@@ -82,10 +82,10 @@ Likely (low to high), before shipping and tax.
 | Cables, breakers, switches, ducts | house | $7,000 ($4,000 to $12,000) | ASSUMED | judgment, 63 kg of wiring |
 | Battery ring, cross tubes, fire floor, guard, gas pipes, control boxes | house | $8,000 ($4,500 to $15,000) | ASSUMED | rough sum, no quote: about 170 kg of worked steel at $18 a kg $3,100, two stainless gas pipes with folding tops $2,000, fire floor $900, two control boxes at $849 (SOURCED, https://bluemarine.com/products/mg-master-lv-24-48v) $1,700, contactors and small parts $300. Rail shields, jackets, splash cover and pads (about 32 kg) are not in it; cables and the bay's breakers are in the cable line |
 | Smoke door of the bed with fixed wall | house | $1,100 ($500 to $2,500) | ASSUMED | judgment: leaf and wall of light board, soft seal, hinges, springs, holding magnet with its own battery. No part chosen |
-| Climate units over fixed furniture: brackets, gas fans, contacts, sensors | house | $800 ($300 to $2,000) | ASSUMED | judgment, kept from the closed boxes that were turned down on 2026-12-25; nothing is drawn. Six quiet fans of 200 mm take the place of the covers |
+| Climate units over fixed furniture: brackets, gas fans, contacts, sensors | house | $800 ($300 to $2,000) | ASSUMED | judgment, kept from the closed boxes that were turned down on 2026-12-25; everything is still to be drawn. Six quiet fans of 200 mm take the place of the covers |
 | Air ducts, fans, dampers, line sets | house | $2,000 ($1,000 to $4,000) | ASSUMED | judgment |
 | Kitchen, bath, furniture, linings, bed | house | $15,000 ($8,000 to $30,000) | ASSUMED | judgment; light boards cost more than plywood |
-| Extinguishers, more alarms, anchors, straps, panel store | house | $2,500 ($1,200 to $5,000) | ASSUMED | judgment; anchors are not designed. Holds one set of six anchors; every further place where the house stays needs its own, about $300, ASSUMED |
+| Extinguishers, more alarms, anchors, straps, panel store | house | $2,500 ($1,200 to $5,000) | ASSUMED | judgment; anchors are still to be designed. Holds one set of six anchors; every further place where the house stays needs its own, about $300, ASSUMED |
 | Racks, trays, pumps, garden front, mushroom boxes | garden | $6,500 ($3,500 to $13,000) | ASSUMED | judgment |
 | Nutrient Dosing Machine | dosing | $18,400 ($13,000 to $26,000) | SOURCED | its own project estimates about $18,450 for one prototype, work included, https://github.com/kfost-source/nutrient-dosing-machine |
 | Dosing bay, tray, mounts, level unit, first chemicals | dosing | $1,100 ($500 to $2,500) | ASSUMED | judgment |
@@ -114,11 +114,11 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | P1 | hold | A name for each field, and the agreed list of test pieces | Frame, brakes and hitch; body; fire; electricity; water: all five named | SAFETY.md; brief 1.6 |
 | P2 | hold | Visits agreed before anything is closed | At least: bare frame, shell, power bay lining, open pipes and wires with both high-voltage tests, battery, lamps and rear bar, first night, finished house | reports/gate-1/legal-path.md; requirements/compliance-matrix.csv |
 | P3 | record | Jig sizes, hoist test and floor | As in the jig table | this plan, ASSUMED |
-| P4 | hold | Glue, inserts, slip and cold corners against the values used in the models | Glue breaks in the foam, not at the skin. Insert 3.0 kN with the engineer's reserve. Friction 0.25 or more. Coldest surface above 11.6 °C at 21 °C and 55% inside | deck-shell.md, chassis.md, shell-joints.md, SYS-005 |
+| P4 | hold | Glue, inserts, slip and cold corners against the values used in the models | Glue breaks in the foam, the skin's face holds. Insert 3.0 kN with the engineer's reserve. Friction 0.25 or more. Coldest surface above 11.6 °C at 21 °C and 55% inside | deck-shell.md, chassis.md, shell-joints.md, SYS-005 |
 | P6 | hold | Written acceptance for frame, brakes and hitch; body; fire; electricity; water | All five signed, and every line of that table. One missing means no build | SAFETY.md; brief 1.6 |
 | P5 | hold | Running weight list | If the sum is more than 1% over the plan, stop and solve it before the next page | SYS-001; 1% is ASSUMED |
-| T1 | record | Length, hole size and hole places | Within 1 mm, holes within 0.3 mm (ASSUMED until there are drawings) | chassis.md; chassis/frame-v1.yaml and DEC-055, not released |
-| T2G | hold | Trial corner; every weld seen, butt joints by ultrasound and magnetic powder, dye on the rest | No crack, no undercut beyond the engineer's welding plan. Pin within 3 mm of the middle line | chassis/frame-v1.yaml; welding plan does not exist yet |
+| T1 | record | Length, hole size and hole places | Within 1 mm, holes within 0.3 mm (ASSUMED until there are drawings) | chassis.md; chassis/frame-v1.yaml and DEC-055, still to be released |
+| T2G | hold | Trial corner; every weld seen, butt joints by ultrasound and magnetic powder, dye on the rest | No crack, no undercut beyond the engineer's welding plan. Pin within 3 mm of the middle line | chassis/frame-v1.yaml; welding plan is still to be written |
 | F4 | hold | The real plug measured; every weld seen bare, dye test of corners and legs, the broken sample | Plug 140 mm or less ahead of the box, by plug, loose socket and the maker's drawing, written down before the first weld. No crack. Sizes as the released drawing; it is open. The welder confirms in writing that the seams are as strong as the wall | sim/floor-pack/dec-055.yaml, reports/gate-3/floor-pack.md |
 | T3 | hold | Square, straight, torque, isolation; battery frame and cross tubes | Shim tight at each tube end, no gap. Rear M10 bolts marked. Battery frame level within 2 mm (ASSUMED). Diagonals within 3 mm. Every bolt marked by a second person. Neck joint made and inspected to its released drawing; its limits are open. More than 1 megohm between steel and aluminium before the bonding strap goes on (ASSUMED) | chassis/frame-v1.yaml, chassis.md; sim/floor-pack/dec-055.yaml, reports/gate-3/floor-pack.md |
 | T4 | witness | Bare frame, each wire and the earth | 0.1 ohm or less from any metal part to the earth point | SAF-09 |
@@ -129,12 +129,12 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | S4 | hold | Upright, square, angles | 2 mm over the height, diagonals within 4 mm (ASSUMED). No gap in any glue line | DEC-027 |
 | S5 | record | List of parts that can no longer be taken out | None, or a written reason | brief 9.1, replaceable |
 | S8 | hold | Step corner | Doublers without a dull place. No opening within 500 mm | DEC-027, deck-shell.md |
-| S6 | hold | Glue lines, sag, anchor | No gap. Roof back within 1 mm after sandbags of 200 kg on boards, laid from the scaffold (ASSUMED). Nobody walks on it. Anchor pulled on this roof to 22 kN from the scaffold, with the structural engineer's yes, no movement. Label beside it: leash only, one person, everyday ground straps on | shell study; SAF-29. SAF-26 asks for a railed platform for every roof task and for 22 kN at the leash's anchor. Whether plate and roof carry 22 kN is not calculated; without the pull the leash is not used |
+| S6 | hold | Glue lines, sag, anchor | No gap. Roof back within 1 mm after sandbags of 200 kg on boards, laid from the scaffold (ASSUMED). Nobody walks on it. Anchor pulled on this roof to 22 kN from the scaffold, with the structural engineer's yes, no movement. Label beside it: leash only, one person, everyday ground straps on | shell study; SAF-29. SAF-26 asks for a railed platform for every roof task and for 22 kN at the leash's anchor. Whether plate and roof carry 22 kN is still to be calculated; without the pull the leash stays unused |
 | S12 | hold | Bars and bolts | 8 bolts a bar, 10 for the severest storm. Torque marked by a second person | deck-shell.md, DEC-031 |
 | S7 | hold | Foam thickness, the cut skins, the bay's fire lining | 40 mm at the wheels, 50 plus 25 mm at the bay | shell-joints.md |
 | S9 | hold | Ways out | Each opens in 10 s with 89 N or less, passes an oval of 610 x 432 mm, screen included | SYS-011, SAF-40 |
 | S10 | hold | Dry and tight before pipes and wires | No drop inside. Leakage written down; the climate model counts 0.2 house volumes an hour in use | params/th01.yaml, air.leakage |
-| W1 | hold | Fixings, fill height, and a broken tank tried with a hose before any tank is filled | Holds with any one fixing open. 200 L poured into the pan as through a 25 mm hole all runs outdoors. Not a drop below the garden floor after a day | SAF-08, SAF-35 |
+| W1 | hold | Fixings, fill height, and a broken tank tried with a hose before any tank is filled | Holds with any one fixing open. 200 L poured into the pan as through a 25 mm hole all runs outdoors. Dry below the garden floor after a day | SAF-08, SAF-35 |
 | W2 | witness | Test of the drains before anything covers them | Kind of test, height and time: ask the inspector first, this step waits for the answer | reports/gate-2/under-the-floor.md; code UNREAD. The NOAH guide names a 10 ft column of water, which may be a misprint for 10 inches |
 | W3 | witness | Open drops and labels, against the water diagram | 25 mm or more and twice the pipe bore. `python water/check_system.py` passes for the pipes as built | SAF-11, DEC-023 |
 | W4 | witness | Water pressure | 100 psi (6.9 bar) on the bare pipes, as the label scheme asks. No drop, no wet joint | NOAH inspection guide, stage 3; code UNREAD |
@@ -142,26 +142,26 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | W6 | record | Each fitting run for 10 minutes | No drop. Every drain empties | SYS-009 |
 | W7 | hold | Laboratory report | No coliform bacteria in 100 mL. Legionella under 1 colony per mL after 14 idle days. No chlorine left in the drains, no chlorine product aboard | SAF-11, SAF-12, SAF-15 |
 | E1 | witness | Open cables | As the wire schedule. Insulation 1 megohm or more, tested before devices are connected | DEC-024; electronics/power/; code UNREAD |
-| E2 | hold | Frost lock, heat lock, brackets on the cradle | No charging below 3 °C or from 44 °C on, with any one part stuck and no computer. Voltage peak 3 V or more below the lowest rating. The design does not pass all of this yet | SAF-02, reports/gate-3/charge-faults.md, reports/gate-3/floor-pack.md |
+| E2 | hold | Frost lock, heat lock, brackets on the cradle | No charging below 3 °C or from 44 °C on, with any one part stuck and no computer. Voltage peak 3 V or more below the lowest rating. The design still fails part of this | SAF-02, reports/gate-3/charge-faults.md, reports/gate-3/floor-pack.md |
 | E3 | hold | Torque marks, clearances, one-line diagram as built | All marked by a second person. The electrician signs the diagram | DEC-024 |
-| F1 | hold | Layers, joints, air gap, water test, before the house floor hides them | Two boards, no joint over a joint, 10 mm of air within 2 mm to the house floor's drawn underside (ASSUMED), no hole over a battery. Not a drop below it | sim/floor-pack/dec-055.yaml, reports/gate-3/floor-pack.md, reports/gate-3/before-the-build.md |
+| F1 | hold | Layers, joints, air gap, water test, before the house floor hides them | Two boards, no joint over a joint, 10 mm of air within 2 mm to the house floor's drawn underside (ASSUMED), no hole over a battery. Dry below it | sim/floor-pack/dec-055.yaml, reports/gate-3/floor-pack.md, reports/gate-3/before-the-build.md |
 | E11 | witness | Earth, insulation and high-voltage test before the linings | 0.1 ohm or less to earth, 1 megohm or more, no breakdown | SAF-09; model 24 CFR 3280.810; code UNREAD |
 | E8 | hold | Earth and breaker of each circuit before it gets power | 0.1 ohm or less to earth, breaker trips at 6 mA or less | SAF-09; code UNREAD |
 | E12 | witness | Cable entries through the roof | Not one drop inside | SAF-09; rain test as in step S10 |
 | E4 | hold | Polarity, joints and tightness of the wires. The shutdown itself is tried in the sun, step E10 | Every string with the right polarity and near its drawn voltage under a lamp or in daylight | SAF-09, SAF-26 |
-| E5 | witness | Electrical test report | 0.1 ohm or less. No breakdown. Ground-fault breakers trip at 6 mA or less. Solar earth fault found and cut off | SAF-09. The solar device is not chosen yet |
+| E5 | witness | Electrical test report | 0.1 ohm or less. No breakdown. Ground-fault breakers trip at 6 mA or less. Solar earth fault found and cut off | SAF-09. The solar device is still to be chosen |
 | E6 | hold | Each half alone; frame, gas joint and locks | Frame on stands, house empty. Temporary leads gone, circuits measured dead before the first fuse. Cradle bolts and stops at torque. Pipe with its joint passes as in step F2. No bubble at any of the four lead pipes. The gap between the batteries is empty, both ends of the bay are open. Frost lock and heat lock each stop charging from a bench supply with limited current. No lug more than 30 °C above the air (ASSUMED). The red switch opens both halves | DEC-024, SAF-02, reports/gate-3/floor-pack.md |
 | F3 | hold | Guard, open sides, contacts | Slots and ends free. Each contact and each cut wire sounds both sirens, each heat sensor the bedroom siren within 30 s, and the bed's smoke door falls shut. Height above the road is measured in step R4 | reports/gate-3/floor-pack.md, reports/gate-3/floor-pack-road.md |
 | E9 | hold | Shore inlet, earth links, miswired post, red switch | 12 V direct or less and 5 V alternating or less between frame and stake, read first, before anybody touches the house from the ground. The house takes no power from a miswired post. One earth link at a time. The red switch opens the shore contactor. No charge current with cold sensors | electrical.md, SAF-09, SAF-02 |
 | E10 | hold | Shutdown, frost lock and peak voltage with real sun | 12 V direct or less and 5 V alternating or less between frame and stake, read first, before anybody touches the house from the ground. 30 s after the red switch: 30 V or less inside, 80 V or less at the panels. No charge current with cold sensors. Peak 3 V or more below the lowest rating on that half. No charging from 44 °C on | SAF-09, SAF-26, SAF-02 |
 | C1 | hold | Distances, slopes and sleeves, before the linings | 3 m or more. 110 L/s at each group of gas fans, measured. No low point without a drain. No bubble at any sleeve | SAF-14, SAF-23, SAF-25 |
 | C6 | witness | Every pipe joint in sight, nitrogen test, vacuum | As the unit's maker asks | SAF-25, DEC-035 |
-| C2 | hold | Leak test, vacuum report, places of the indoor units | As the unit's maker asks. Gas valves shut and tagged. Smoke is drawn into the fans at every place under both units. Nothing loose and no seat within 1.5 m. The released drawing is open | SAF-25 is NOT met, DEC-029, DEC-035 |
+| C2 | hold | Leak test, vacuum report, places of the indoor units | As the unit's maker asks. Gas valves shut and tagged. Smoke is drawn into the fans at every place under both units. Nothing loose and no seat within 1.5 m. The released drawing is open | SAF-25 is UNMET, DEC-029, DEC-035 |
 | C5 | hold | Gas fans, alarm, joints with gas in | 110 L/s at each unit. Alarm 10 of 10 times, garden fan off, flap shut. No air: compressors off, 10 of 10. No leak found | SAF-25, SAF-44 |
 | C4 | hold | Fresh air at the bed | 10 L/s or more of room air at the bed (20 with a bed door), 1,500 ppm or less over 8 h; with one fan stopped 7.5 L/s of outdoor air into the house and 1,800 ppm or less | SAF-14 |
 | I1 | witness | Signed open-wall visit | Every earlier witness point has a name and a date | P2 |
 | I2 | record | Fixings, gaps and latches | Every item over 2 kg holds with one fixing open. 20 mm of gap | SAF-08, DEC-027 |
-| I3 | hold | Getting out in the dark | Bed windows 24,000 ohm or more, wet and dirty. Bath window: about 1,900 by calculation, so it is not counted as a way out while the frame may be live. No point moves under 300 kg. Each person on the ground within 60 s from the bed. Guard holds 0.9 kN. The present study says the second person needs 68 to 71 s | SYS-011, SAF-36, fire-and-escape.md, reports/gate-2/escape-ladder-design.md |
+| I3 | hold | Getting out in the dark | Bed windows 24,000 ohm or more, wet and dirty. Bath window: about 1,900 by calculation, so it is left out as a way out while the frame may be live. No point moves under 300 kg. Each person on the ground within 60 s from the bed. Guard holds 0.9 kN. The present study says the second person needs 68 to 71 s | SYS-011, SAF-36, fire-and-escape.md, reports/gate-2/escape-ladder-design.md |
 | I5 | hold | Shutting, forces, cracks | Shut within 10 s, 10 of 10 times for each contact, also 2 degrees out of level. 22 N or less at the handle from both sides. Cracks 10 cm² or less when new. About 60 N push over the last 25 mm is accepted and guarded | SAF-14, reports/gate-3/bed-smoke-door.md |
 | I4 | hold | Alarm at the pillow | 75 dBA or more, power off. 10 of 10 calls understood | SAF-10, SAF-44 |
 | G1 | record | Rack under load | Twice the wet weight for 24 h, no lasting bend (ASSUMED) | SAF-08 |
@@ -185,16 +185,16 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | R2 | hold | Axles square to the hitch, bolts, wheel nuts | Axles 900 mm apart. Left and right distance from hitch to axle within 3 mm (ASSUMED). Torque marked by a second person. Anti-lock ring and sensor on every wheel. Every wheel holds the engineer's torque for 15 minutes after the breakaway pull | DEC-018, SAF-04 |
 | R3 | hold | Hanger bolts before they are hidden; boards; both dummies up and down | Every paint mark photographed. Each dummy passes without touching anything, with shims of about 3 mm at each end | chassis.md, what others must know, point 5; sim/floor-pack/dec-055.yaml |
 | F2 | hold | Both pipes, joints, slope, mouths, plug test and blow test | Air taken at 0.3 kPa under the released figure; it is open. No bubble at any joint. 72 mm of air over the axle tube as drawn, 65 with the axles 20 mm back; 50 between jacket and dirty tank less its heat shield; more than 18 in the direction the pipe slides, 9 under the rail (ASSUMED). Falls 5 mm a metre or more all the way. 20 L/s at about 50 Pa (CALCULATED). Each blocked, folded or broken state gives the alarm | reports/gate-3/floor-pack.md, reports/gate-3/gas-pipe-decision.md |
-| R4 | hold | Chocks, level, legs, jacks, neck prop, second latch, chains | Battery guard 280 mm or more above the road, 284 drawn (300 was asked, not met). Chocks in before the first stand is lowered. Never more than 1 degree out of level (ASSUMED). Rated 2.0 times the worst calculated load, full tanks and four guests, not what the scale read in step R1. Open until reviewed: front legs 52 kN (11,700 lb) each, rear jacks 28 kN (6,300 lb) each, tyres carry 54% or more | SAF-16, SAF-32, chassis/frame-v1.yaml |
+| R4 | hold | Chocks, level, legs, jacks, neck prop, second latch, chains | Battery guard 280 mm or more above the road, 284 drawn (300 was asked, UNMET). Chocks in before the first stand is lowered. At most 1 degree out of level (ASSUMED). Rated 2.0 times the worst calculated load, full tanks and four guests; the scale's reading in step R1 is lower. Open until reviewed: front legs 52 kN (11,700 lb) each, rear jacks 28 kN (6,300 lb) each, tyres carry 54% or more | SAF-16, SAF-32, chassis/frame-v1.yaml |
 | R12 | hold | Steps and meter | 24,000 ohm or more from house to lowest step and rail, wet and dirty. Test button and broken wire both seen | reports/gate-3/night-and-touch.md, HZ-59, SAF-40 |
 | R9 | hold | Moving list, then level, chocks and legs | Every line signed before the wheels turn. Afterwards as in step R4 | SAF-16, SAF-27, SAF-28, SAF-32 |
 | R10 | hold | Every anchor and strap | 14 kN along the strap for a minute (the scale shows 11.3 to 12.7), head moves 30 mm at most along the strap; open until the shell study is reviewed. Every strap opens by hand, with two actions, without whipping | SAF-17, SAF-40, reports/gate-4/faster-anchors.md |
 | R13 | hold | The practice, both doors | Each person out by both doors in the dark, 3 times, without touching house and ground at once. Both out and clear within 3 minutes in all five night trials (numbers ASSUMED) | reports/gate-3/night-and-touch.md, HZ-59, SAF-40 |
 | R11 | hold | Voltage frame to stake with post, sun and battery on, one after the other | 12 V direct or less and 5 V alternating or less, each time; the 30 mA sensor trips on its test button. Limits are electrical's judgement, read by its reviewer | HZ-59, SAF-17, reports/gate-4/faster-anchors.md |
 | R5 | witness | Lamps and rear bar | All lamps of FMVSS 108. Lower edge of the bar 560 mm or less above the road | LEG-03, SAF-07 |
-| R6 | hold | Test list | Every rule of `interfaces/safety-coverage.md` has a passed test on real parts. Today 29 of 51 have not even a written one | interfaces/test-plan.md, SAF-41 |
+| R6 | hold | Test list | Every rule of `interfaces/safety-coverage.md` has a passed test on real parts. Today 29 of 51 lack even a written one | interfaces/test-plan.md, SAF-41 |
 | R7 | hold | Scale ticket | 12,500 lb or less with the scale's error. Hitch share inside the limits the sway study sets. No tyre, axle or truck rating passed | SYS-001, SAF-05, SAF-38, LEG-01 |
-| R8 | hold | Brakes, turn, bolts | Stops from 32 km/h in 12.2 m. No paint mark has moved. The mark between body and frame has not moved | SAF-04, SAF-27, SAF-31, SAF-37 |
+| R8 | hold | Brakes, turn, bolts | Stops from 32 km/h in 12.2 m. No paint mark has moved. The mark between body and frame is where it was | SAF-04, SAF-27, SAF-31, SAF-37 |
 
 ## What must be seen before it is covered
 
@@ -242,42 +242,42 @@ From the [list before the build](../reports/gate-3/before-the-build.md). The cho
 | R5 | **STOP 3b**, state or label inspector | Lamps, tape, rear bar, labels | R9 |
 | R6 | **STOP 4**, state or label inspector | Final visit: everything working | R7 |
 
-## Steps whose drawing does not exist yet
+## Steps whose drawing is still to come
 
 No drawing of the whole house is released, so no step may be built. In these steps something has not even been drawn, or only in a study's sketch.
 
 | Step | Title | What is missing |
 | --- | --- | --- |
 | F4 | Weld the steel frame that holds the two batteries | A sketch and a list of positions exist. No released drawing, no welding plan |
-| T3 | Put the frame together | Neck joint, cross tubes, shoes and battery frame have sizes and positions on paper, no released drawing. Lowering the frame between the rails was not tried in CAD |
-| S1 | Get the flat panels | The plate list is a first one, on paper. Its values are calculated, not reviewed, and no plate was ever pulled |
-| S2 | Cut openings and set patches and inserts | The ladder points have a study's sketch with sizes, no released drawing. That the wall's edge holds them is not shown. Not drawn at all: the plate for the cupboards, fixings for gas pipes and entry steps. Nor the size of the lead holes with their sleeves |
+| T3 | Put the frame together | Neck joint, cross tubes, shoes and battery frame have sizes and positions on paper, no released drawing. Lowering the frame between the rails is still to be tried in CAD |
+| S1 | Get the flat panels | The plate list is a first one, on paper. Its values are calculated, review still due, and the first pull on a plate is still to come |
+| S2 | Cut openings and set patches and inserts | The ladder points have a study's sketch with sizes, no released drawing. That the wall's edge holds them is still to be shown. Drawing missing completely: the plate for the cupboards, fixings for gas pipes and entry steps. Nor the size of the lead holes with their sleeves |
 | S3 | Glue and bolt the floor to the frame | Floor bolts on brackets at the rails' webs instead of through the flanges |
 | S11 | Lay the raised floor over the truck | Bolts of the raised floor on brackets at the neck's webs |
-| S9 | Fit windows, skylight and door | Outside screens and the skylight's frame are not drawn. Ladder points: a study's sketch only |
+| S9 | Fit windows, skylight and door | Outside screens and the skylight's frame are still to be drawn. Ladder points: a study's sketch only |
 | W1 | Hang and strap the tanks | Tanks made to size, their brackets, and the heat shield under the rear tank |
 | W2 | Drains and vents | The heater's drain has no place. The vent of the rear tank neither |
 | E1 | Run cables before the linings | Sleeves and seals of the lead holes |
-| E2 | Prepare the two batteries on the bench | **The cradle.** Plug covers, fuse case, and how a hand reaches the fuse past the guard. The control box's own manual could not be read |
+| E2 | Prepare the two batteries on the bench | **The cradle.** Plug covers, fuse case, and how a hand reaches the fuse past the guard. The control box's own manual was closed to us |
 | E3 | Fit out the power bay | Contactor box, inside main switch with its two start buttons, and the meter between frame and stake |
-| F1 | Fire floor over the battery's place | A layer sketch exists. Not drawn: the loose edge strips, hangers, hold-downs, the watertight sheet with its edges, the swelling strip (no product chosen) |
-| E6 | Battery in, first power | The splash cover, and the flange joint: its size is not known. Whether the battery's own valve stands test air from outside is not asked |
-| F3 | Guard under the battery, water and heat sensors | The opening for a hand at the fuse, sensor holders. The guard as drawn now was never simulated |
-| C1 | Air ducts, exchanger, hood and fans | Gas fans, their contacts and grilles: places in floor plan 5, no drawing, no product. The fire study has not read the dryer under the control cabinet |
-| C2 | Set and connect the climate units | Brackets, drip trays and pipes: places in floor plan 5 only. Person, water pump and lamp stand close under the rooms' unit; not solved |
+| F1 | Fire floor over the battery's place | A layer sketch exists. Still to be drawn: the loose edge strips, hangers, hold-downs, the watertight sheet with its edges, the swelling strip (no product chosen) |
+| E6 | Battery in, first power | The splash cover, and the flange joint: its size is still unknown. Whether the battery's own valve stands test air from outside is still to be asked |
+| F3 | Guard under the battery, water and heat sensors | The opening for a hand at the fuse, sensor holders. The guard as drawn now still has to be simulated |
+| C1 | Air ducts, exchanger, hood and fans | Gas fans, their contacts and grilles: places in floor plan 5, no drawing, no product. The fire study still has to read the dryer under the control cabinet |
+| C2 | Set and connect the climate units | Brackets, drip trays and pipes: places in floor plan 5 only. Person, water pump and lamp stand close under the rooms' unit; still to be solved |
 | I2 | Kitchen and storage | The plates behind kitchen, hob, fridge, food drawers and power bay carry less than is asked; one long plate is proposed, without a value. Cupboards themselves only as a layout plan |
 | I3 | Bed, guards, rails and ladders | Ladders and points: a study's sketch, no maker found, no label. No window is shown as a way out while the frame is live |
-| I5 | Smoke door of the bed | Sketch only. Seal, lever, springs and magnet are not chosen; stairs and leaf not yet tried in cardboard |
-| G5 | Put the garden into the house | The rear post of the garden front stands under the skylight's hole: what holds it there is not calculated. Film frames are a study's idea |
+| I5 | Smoke door of the bed | Sketch only. Seal, lever, springs and magnet are still to be chosen; stairs and leaf still to be tried in cardboard |
+| G5 | Put the garden into the house | The rear post of the garden front stands under the skylight's hole: what holds it there is still to be calculated. Film frames are a study's idea |
 | D2 | Bay, tray, lock and road mounts | The machine's mounting points for the road |
 | D5 | Eye and skin rinse, before any acid | Its fixing. No product chosen |
-| R2 | Drill the webs and hang the axles | The clamp between axle tube and hanger: not settled, and a clamp on one face only could use twice the hanger's life. The axle maker's chart is missing |
+| R2 | Drill the webs and hang the axles | The clamp between axle tube and hanger: still to be settled, and a clamp on one face only could use twice the hanger's life. The axle maker's chart is missing |
 | R3 | Fire boards on the rails, and the batteries' way up | Fixing of the boards |
-| F2 | Gas pipes of the battery, with their leak test | Route and heights are in a study. How much air a tight pipe may take is not set. Not drawn: folding joint, wall fixing, membranes, blow fan, cover at the rear steps, and a free place for the tail lamp |
+| F2 | Gas pipes of the battery, with their leak test | Route and heights are in a study. How much air a tight pipe may take is still to be set. Still to be drawn: folding joint, wall fixing, membranes, blow fan, cover at the rear steps, and a free place for the tail lamp |
 | R4 | Hitch, legs, jacks and chains | Ratings and drawings of legs, rear jacks and neck prop |
 | R12 | Entry steps that carry no current, and the meter to the ground stake | Entry steps for both doors, covers for door edge and handle (about 16 kg a door, ASSUMED, in no weight list) |
 | R10 | Set and pull-test the ground anchors | Anchor kind, number and the frame's places for the straps |
-| R5 | Lights, tape, rear guard and labels | The arms of the rear bar were not calculated on this frame. The lamps have to move behind or beside the bar; no place is drawn |
+| R5 | Lights, tape, rear guard and labels | The arms of the rear bar are still to be calculated on this frame. The lamps have to move behind or beside the bar; no place is drawn |
 
 ## Every step
 
@@ -301,7 +301,7 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | S3 | Glue and bolt the floor to the frame | T4, F1, S2 | 4 | 3 | 45 | 4 | Licensed structural engineer |
 | S11 | Lay the raised floor over the truck | S3 | 4 | 3 | 30 | 4 | Licensed structural engineer |
 | S4 | Stand up the walls | S3, S11 | 4 | 2 | 70 | 0 | no |
-| S5 | Bring in what will not fit later | S4 | 2 | 1 | 18 | 0 | no |
+| S5 | Bring in what will be too big later | S4 | 2 | 1 | 18 | 0 | no |
 | S8 | Join and strengthen the step | S4 | 3 | 3 | 40 | 4 | Licensed structural engineer |
 | S6 | Set the roof and the skylight curb | S5, S8 | 4 | 3 | 60 | 4 | Licensed structural engineer |
 | S12 | Rear hold-down bars | S6 | 2 | 2 | 12 | 0 | no |
@@ -377,7 +377,7 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | J1. Level build stands | Six steel stands under the rails carry the house until the axles go on, with a load cell in each. Two more stands hold the neck under the risers until its own two front legs take over in step S11, with a cell under each | Tops level within 2 mm over the whole length. Each stand and cell rated for the worst uneven load the engineer finds, 2,500 kg or more |
 | J2. Frame squaring fixture | Stops on the floor or on two straight beams hold the rails parallel while bolts are set | Diagonals within 3 mm, rails straight within 2 mm |
 | J3. Neck weld fixture | Holds neck beams, risers and pin plate while they are welded, with room to turn them | Pin centre within 3 mm of the frame's middle line |
-| J4. Flat glue table with vacuum bag | Presses skins and foam together. Needed only if the panels are made at home | Flat within 1 mm in any 2 m. At least 2.6 x 8.2 m, or panels are made in halves with a joint that is not designed yet |
+| J4. Flat glue table with vacuum bag | Presses skins and foam together. Needed only if the panels are made at home | Flat within 1 mm in any 2 m. At least 2.6 x 8.2 m, or panels are made in halves with a joint that is still to be designed |
 | J5. Cutting templates for windows and door | One rounded template for each opening, made from the released drawing | Within 1 mm. Corner radius as drawn |
 | J6. Insert drilling block | Sets depth and angle of every blind insert, so that none reaches the outer skin | Depth stop within 0.5 mm. Try it on scrap first |
 | J7. Wall props and corner clamps | Hold walls upright while the angles cure | Upright within 2 mm over the height. At least two props a wall |

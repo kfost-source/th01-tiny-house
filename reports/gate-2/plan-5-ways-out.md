@@ -1,16 +1,16 @@
 # Floor plan 5: ways out and reach
 
-**2026-12-25. Closes gaps the drawings found (`reports/gate-2/parts-library.md` on `gate2/parts-library-2`). No wall and no big block moves.** Places only: strengths are hand sums from ASSUMED sections, nothing is built, tried or approved. Sizes in mm, plan axes; "road" means above the road.
+**2026-12-25. Closes gaps the drawings found (`reports/gate-2/parts-library.md` on `gate2/parts-library-2`). No wall and no big block moves.** Places only: strengths are hand sums from ASSUMED sections, everything is still to be built, tried or approved. Sizes in mm, plan axes; "road" means above the road.
 
-**Result: on paper the rear way out has steps in one piece that hang on the house. It is not a usable way out yet:** the parts have no final sizes, nobody has built or stepped on them, and the trailer study has not confirmed the bar.
+**Result: on paper the rear way out has steps in one piece that hang on the house. It is not a usable way out yet:** the parts have no final sizes, nobody has built or stepped on them, and the trailer study still has to confirm the bar.
 
-**One separate reader, 10 findings, worked in or listed as open here. The corrections were not read again.**
+**One separate reader, 10 findings, worked in or listed as open here. The corrections still need a second reading.**
 
 ## 1. Rear glass door
 
 | Way to carry the plate | For | Against |
 | --- | --- | --- |
-| **A. Holder over the rear guard bar (chosen)** | moves with the house; no hole in bar or rail; all comes off for the road | bar has not been calculated for it by the trailer study |
+| **A. Holder over the rear guard bar (chosen)** | moves with the house; no hole in bar or rail; all comes off for the road | bar is still to be calculated for it by the trailer study |
 | B. Brackets on the rear wall | short | about 1.1 kN pull on a foam wall that already carries the outdoor units |
 | C. A stand on the ground | nothing on the house | stays behind when the house slides: ruled out by `leaving-a-live-house.md` |
 
@@ -44,7 +44,7 @@
 **Rules that come with it**
 
 - **2.8 m free behind the rear wall,** y 50 to 2,110 on the ground: steps, tail, a slide of 0.4 m, 0.6 to step off. The 1 m written for the outdoor units is not enough.
-- **Arriving:** front steps out of the truck, one person inside. Plate, holders, table and stools go to the entrance end first, because the packet fills 660 of the aisle's 692. Then two people pass the steps out by the glass door (760 for 660). They weigh up to about 20 kg (ASSUMED). One person alone: not shown.
+- **Arriving:** front steps out of the truck, one person inside. Plate, holders, table and stools go to the entrance end first, because the packet fills 660 of the aisle's 692. Then two people pass the steps out by the glass door (760 for 660). They weigh up to about 20 kg (ASSUMED). One person alone: still to be shown.
 - **Nobody sleeps in the house before both sets of steps are hung, locked and stepped on.** On the road nothing may hang on the bar.
 - To test: insulation wet and dirty; 2 kN on tread, plate edge and rail, also with the lower end in the air; hanging them up in the dark; snow on the plate.
 
@@ -78,7 +78,7 @@ That belongs on the emergency card. The red switch outside stays for these cases
 
 ## 4. Grip and lamps
 
-- **Grip at the top stairs:** upright tube, 30 round, on the deck side of the bed wall, x -100 to -70 with feet to the wall at -30, y 1,565 to 1,595, z 1,250 to 1,750. 40 free behind it for the hand, 43 from the wall's edge, so that the bed door does not close on fingers. It takes nothing from the 453 beside the open door. Bolted through the wall with a plate; not calculated. To be tried on the cardboard model.
+- **Grip at the top stairs:** upright tube, 30 round, on the deck side of the bed wall, x -100 to -70 with feet to the wall at -30, y 1,565 to 1,595, z 1,250 to 1,750. 40 free behind it for the hand, 43 from the wall's edge, so that the bed door does not close on fingers. It takes nothing from the 453 beside the open door. Bolted through the wall with a plate; still to be calculated. To be tried on the cardboard model.
 - **Lamps on the sides,** flat type, 6 proud, 95 long, the same on both sides:
 
 | | x | z | Road |

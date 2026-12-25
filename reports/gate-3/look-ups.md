@@ -1,6 +1,6 @@
 # One hour at the screen: 25 look-ups in the unread standards
 
-2026-12-25. For the owner, or someone they trust. **Not started: it waits for a yes to the reader accounts and to buying one paper** ([why these papers](standards-to-read.md)). Nothing here says the house meets a rule.
+2026-12-25. For the owner, or someone they trust. **Still to be started: it waits for a yes to the reader accounts and to buying one paper** ([why these papers](standards-to-read.md)). Nothing here says the house meets a rule.
 
 > **First, read each site's terms. If they bar passing notes on to others or to an AI program, stop: do not start the hour, and tell us.** One publisher, of the building and fire codes, bars AI programs and robots from its pages. We stopped there, and those texts stay unread by us.
 >
@@ -8,7 +8,7 @@
 
 ## How to do it
 
-1. **Before the hour:** open the accounts and read each site's terms. We have not seen them. If they bar passing notes to an AI program, stop and tell us before you start.
+1. **Before the hour:** open the accounts and read each site's terms. We still have to see them. If they bar passing notes to an AI program, stop and tell us before you start.
 2. Open the newest edition and use its contents list. **The clause numbers are only where we expect the answer.** Those for NFPA 1192 come from a 2021 draft.
 3. Write three things: clause number, the answer, and a few words of your own. No copied sentences and no screenshots; the repository is public.
 4. **Write "no" only if you read the whole section and it says no or is silent. Otherwise write "not found".** Neither is a permission, and "not found" leaves the line unknown.

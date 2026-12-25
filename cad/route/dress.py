@@ -37,7 +37,7 @@ def stamp(folder, shots):
     """The words that must stand on every picture."""
     from PIL import Image, ImageDraw, ImageFont
     for k, s in shots.items():
-        f = folder / f"{k.split()[0]}.png"; im = Image.open(f).convert("RGB"); h = max(18, im.height // 42); bar = Image.new("RGB", (im.width, im.height + h * 2), (246, 244, 238)); bar.paste(im, (0, 0)); font = ImageFont.load_default(size=int(h * .85)); ImageDraw.Draw(bar).text((h // 2, im.height + h // 2), f"Design draft. Impression, not evidence. Not built. Lens {s['lens']} mm. {s.get('words', '')}".strip(), fill=(50, 60, 55), font=font); bar.save(f)
+        f = folder / f"{k.split()[0]}.png"; im = Image.open(f).convert("RGB"); h = max(18, im.height // 42); bar = Image.new("RGB", (im.width, im.height + h * 2), (246, 244, 238)); bar.paste(im, (0, 0)); font = ImageFont.load_default(size=int(h * .85)); ImageDraw.Draw(bar).text((h // 2, im.height + h // 2), f"Design draft, still to be built. Impression for looking only. Lens {s['lens']} mm. {s.get('words', '')}".strip(), fill=(50, 60, 55), font=font); bar.save(f)
 
 
 def scrub(f):

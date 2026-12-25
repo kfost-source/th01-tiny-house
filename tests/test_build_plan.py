@@ -51,7 +51,7 @@ def test_only_the_chosen_trailer_is_left():
 
 def test_open_work_is_not_dressed_up_as_an_instruction():
     """The neck joint, the legs, the hitch share and the battery box are still being designed."""
-    N = plan.STEPS; assert "No engineer has read it" in N["T3"]["note"] and "cannot be signed" in N["T3"]["note"] and "open" in N["R1"]["note"] and "open" in N["R4"]["note"].lower()
+    N = plan.STEPS; assert "engineer still has to read it" in N["T3"]["note"] and "are forbidden until the joint is released" in N["T3"]["note"] and "open" in N["R1"]["note"] and "open" in N["R4"]["note"].lower()
     assert all("open" in N[i]["check"]["limit"].lower() for i in ("S11", "R4", "T3")) and any("neck and its joint to the aluminium rail" in b[0] for b in plan.P["blockers"])
 
 def test_raised_floor_before_walls():
@@ -91,7 +91,7 @@ def test_service_verdicts():
 
 def test_pages_say_do_not_build():
     for f in list((ROOT / "docs/build-guide").glob("*.md")) + [plan.HERE / "README.md"]:
-        assert "DO NOT BUILD FROM THIS" in "\n".join(f.read_text(encoding="utf-8").splitlines()[:6]), f.name
+        assert "BUILDING FROM THIS IS FORBIDDEN" in "\n".join(f.read_text(encoding="utf-8").splitlines()[:6]), f.name
 
 def test_files_are_up_to_date():
     R = plan.results(); assert json.loads((plan.HERE / "results.json").read_text(encoding="utf-8")) == json.loads(json.dumps(R))
@@ -116,7 +116,7 @@ def test_chocks_go_in_before_the_stands_go():
 
 def test_front_legs_stand_before_the_raised_floor():
     assert "frontlegs" in plan.STEPS["S11"]["parts"] and "holdbars" in plan.STEPS["S12"]["parts"]
-    assert "never catches a fall" in " ".join(plan.STEPS["S6"]["do"]) and "harness on the anchor" not in " ".join(plan.STEPS["E4"]["do"])
+    assert "too weak to catch a fall" in " ".join(plan.STEPS["S6"]["do"]) and "harness on the anchor" not in " ".join(plan.STEPS["E4"]["do"])
 
 def test_gas_and_sun_come_last():
     N = plan.STEPS; assert {"K2", "G5"} <= set(N["C5"]["needs"]) and "R9" in N["E10"]["needs"]
@@ -130,13 +130,13 @@ def test_battery_in_the_floor_in_the_right_order():
     """Both batteries in one ring between the axles: ring and fire floor from above before the house floor, boards after the axles, pipes proven before the battery, guard last."""
     for a, b in [("F1", "W1"), ("F1", "R3"), ("F4", "T3"), ("T3", "F1"), ("F1", "S3"), ("R2", "R3"), ("R3", "F2"), ("F2", "E6"), ("E6", "F3"), ("F3", "R4"), ("F1", "E1"), ("F4", "E2"), ("F4", "R3"), ("I5", "I4"), ("I5", "E5"), ("K2", "I5"), ("R12", "E9"), ("R10", "R13"), ("R13", "R11"), ("R13", "C4")]: assert before(a, b), (a, b)
     text = str(plan.P).lower(); assert "wall unit" not in text and "leak-tested as its drawing asks" not in text
-    assert "fire engineer has allowed sleeping" in " ".join(plan.STEPS["C4"]["do"]) and "gas outlet does not go in" in " ".join(plan.STEPS["E6"]["do"])
+    assert "fire engineer has allowed sleeping" in " ".join(plan.STEPS["C4"]["do"]) and "gas outlet stays out" in " ".join(plan.STEPS["E6"]["do"])
     for old in ["half a alone", "two battery bays", "1 kpa", "open steel frames"]: assert old not in text, old
     assert "blind" in plan.STEPS["F1"]["note"] and "2,540 and 3,760" in " ".join(plan.STEPS["W2"]["do"])
 
 def test_steps_without_a_drawing_are_marked():
     U = {s["id"] for s in plan.steps() if s.get("undrawn")}; assert {"F1", "F2", "F3", "R3", "E2", "E3", "E6", "C2", "S2", "I3", "R12", "T3", "W1"} <= U
-    R = plan.tables(plan.results()); G = "".join(plan.guide().values()); assert "## Steps whose drawing does not exist yet" in R and G.count("NOT DRAWN YET") == len(U)
+    R = plan.tables(plan.results()); G = "".join(plan.guide().values()); assert "## Steps whose drawing is still to come" in R and G.count("STILL TO BE DRAWN") == len(U)
 
 def test_why_page_has_today_s_total():
     t = (plan.HERE / "why-it-costs.md").read_text(encoding="utf-8"); mid = plan.cost()["all bills"][1]
@@ -149,7 +149,7 @@ def test_ground_panels_are_never_wired():
 def test_order_sheets_say_do_not_send():
     d = ROOT / "manufacturing/order-sheets"; F = sorted(d.glob("[01][0-9]-*.md")); assert len(F) == 10
     for f in d.glob("*.md"):                                              # the detail sheets 07a to 07e too
-        t = f.read_text(encoding="utf-8"); assert "**DO NOT SEND." in t[:400], f.name
+        t = f.read_text(encoding="utf-8"); assert "**KEEP UNSENT." in t[:400], f.name
         for x in re.findall(r"\]\(([^)#]+)\)", t): assert x.startswith("http") or (f.parent / x).exists(), (f.name, x)
     for f in F:
         t = f.read_text(encoding="utf-8")

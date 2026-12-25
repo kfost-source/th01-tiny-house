@@ -1,6 +1,6 @@
 # Food: how much garden, and on whose power?
 
-**Status, 2026-12-25:** a draft for the owner's decision, now for floor plan 5. A separate reader checked the count with a dryer and the first count without one; their corrections are in, the last run without a dryer was not read again. Figures from other studies were taken over, not checked again.
+**Status, 2026-12-25:** a draft for the owner's decision, now for floor plan 5. A separate reader checked the count with a dryer and the first count without one; their corrections are in, the last run without a dryer still needs a second reading. Figures from other studies were taken over, second check still due.
 
 **The question for the owner:** should the garden run on a hookup, on a little of it, or only on the house's own sun? The brief asks for 800 g of fresh food a day. No choice reaches that.
 
@@ -46,7 +46,7 @@
 
 - **15% of leaves, herbs and shoots are counted as lost** (trimmed, wilted, spoiled; ASSUMED, the same in the garden study). Before that, A is 392 g with a dryer, 229 of it leafy. The leaves of sweet potato escape this loss, 2 to 3 g a day.
 - **Growing area:** 1.29 m² of leaf shelves and 0.50 of shoots, within reach; 1.55 of sun wall and 0.77 of root trays besides. The older plan had 5.28 m² and gave 412, 208 and 31 g.
-- **An ordinary 15 A plug carries A,** with a dryer and a working battery and inverters. The worst month averages up to 16 kWh a day; without a dryer up to 29, which was not checked; single days reached 30 in an earlier run with a slightly larger garden.
+- **An ordinary 15 A plug carries A,** with a dryer and a working battery and inverters. The worst month averages up to 16 kWh a day; without a dryer up to 29, which was still to be checked; single days reached 30 in an earlier run with a slightly larger garden.
 - **The electrical study needs 6,800 to 9,300 kWh a year.** That is a different garden, not a contradiction: there every lamp burns all year; here the garden stops at 12 kWh a day beyond the sun (older plan: 46 to 75% of that light).
 - **Moves cost the plants little** (about 1.4 kg in two moves); they keep their water on the road.
 
@@ -56,7 +56,7 @@ CALCULATED from ASSUMED yields, hour by hour over three years of weather in five
 
 - **In C the battery comes first,** and the lamps get only what is left: 3 to 9% of full lamp light in the older plan. The electrical study says 4 to 8%. An earlier version of this page gave the lamps all spare sun, which was too kind.
 - **Plants die in long dark spells, and C counts that:** a bed is dead after more than four dark days in a row and starts again from seed (rule of the whole-house simulation, ASSUMED). It takes C from 53 g to 34 (`garden/dark_spells.py`). A and B lose nothing, because their lamps never stop as long as the hookup works. In C most of the food comes from February to July. With other rules for when a bed dies C gave 31 to 37 in the older plan; the cities differ far more, 6 to 72 now.
-- The inverters' own use when idle, 100 to 170 kWh a year, is not counted.
+- The inverters' own use when idle, 100 to 170 kWh a year, is left out of the count.
 - These sums count 34 minutes of garden work a day as the limit, not the garden study's 59.
 - The lowest yields for leaves already hold 35% loss, so the low end of the range may count some of it twice.
-- Each month is chosen by itself; the time plants need to grow in is not counted.
+- Each month is chosen by itself; the time plants need to grow in is left out of the count.

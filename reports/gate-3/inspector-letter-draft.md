@@ -14,7 +14,7 @@
 
 Dear inspection team,
 
-We are designing a one-off tiny house on wheels and would like your label for NFPA 1192, in the edition you now apply. Nothing is built or ordered. We would rather change the design now than after the build.
+We are designing a one-off tiny house on wheels and would like your label for NFPA 1192, in the edition you now apply. Everything is still to be built and ordered. We would rather change the design now than after the build.
 
 **What we are planning**
 
@@ -68,7 +68,7 @@ With kind regards,
 | Battery manual and certificate | Only if asked | Manual read, certificate not seen |
 | Panel build-up with test values | Only if asked | Test pieces not made |
 | One-line diagram | Only if asked | Concept |
-| Weight sheet | Only if asked | Calculated, not weighed |
+| Weight sheet | Only if asked | Calculated, still to be weighed |
 | [20 drawings](inspection-papers.md) | For the plan review, later | None ready |
 
 **Fill the places marked "open" before sending,** once product and place are chosen. **Update the paragraph "What is unsolved" on the day of sending.** It is there on purpose: we tell what fails before they find it.

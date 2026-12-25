@@ -1,6 +1,6 @@
 # A maker's fire test report has arrived: may we count one cell instead of a module?
 
-2026-12-25. **Working rules of this project, not a standard; no fire engineer has seen them. Passing them does not make a battery safe or approved.** Limits without a source are our choice (ASSUMED). Why we plan for a whole module: [the report on spread](battery-spread.md).
+2026-12-25. **Working rules of this project, not a standard; a fire engineer still has to see them. Passing them does not make a battery safe or approved.** Limits without a source are our choice (ASSUMED). Why we plan for a whole module: [the report on spread](battery-spread.md).
 
 **One rule:** all 14 lines must pass **and** a fire engineer must agree in writing. One "not enough" or one "stop": count a whole module. "Not enough" means ask the maker; "stop" means this report can't help.
 
@@ -16,12 +16,12 @@
 | **2. Laboratory** | Independent, accredited for this test; full report, number, date; the laboratory confirms it | Maker's own test, extract, or certificate only | Names another product, or the laboratory does not know it |
 | **3. Level** | Whole closed module, as sold | Open module, or part of one | Single cell only |
 | **4. Charge and warmth** | Full charge; start as warm as our warmest, 45 °C | Full, but at room temperature | Less than full |
-| **5. Which cell, how** | The started cell surely ran away: its temperature and voltage show it. End **and** middle of the row tried, since an end cell has one neighbour only | One place only, or not said | The started cell never ran away, so nothing was tested |
-| **6. Cells lost** | **Exactly 1 in every run,** shown by voltage and temperature of all cells and by opening the module | "No propagation" without a count; neighbours not measured | 2 or more in any run |
+| **5. Which cell, how** | The started cell surely ran away: its temperature and voltage show it. End **and** middle of the row tried, since an end cell has one neighbour only | One place only, or unstated | The started cell never ran away, so nothing was tested |
+| **6. Cells lost** | **Exactly 1 in every run,** shown by voltage and temperature of all cells and by opening the module | "No propagation" without a count; neighbours still to be measured | 2 or more in any run |
 | **7. Neighbour cells** | Valves shut; hottest face at least 20 degrees below the heat at which this cell opens in its own cell test | Below it by less than 20 degrees | A neighbour opened its valve or lost its voltage |
 | **8. How long watched** | Until every cell is falling and under 60 °C, 24 hours at least | Stopped sooner | Heated up again, or smoke or flame later |
 | **9. Repeats** | Three runs or more at the worst place, and one or more elsewhere, all with one cell lost | Fewer | Runs that differ in cells lost |
-| **10. Gas** | Litres of all gas, carbon dioxide and hydrogen included, and **hydrogen fluoride in grams, with the way it was measured** | Fluoride not measured, or only parts per million without air flow | More for one cell than our gas path is built for |
+| **10. Gas** | Litres of all gas, carbon dioxide and hydrogen included, and **hydrogen fluoride in grams, with the way it was measured** | Fluoride still to be measured, or only parts per million without air flow | More for one cell than our gas path is built for |
 | **11. Speed** | Gas over time, so the strongest ten seconds can be read | Only a total | Faster than our gas path is built for |
 | **12. Case and flame** | Temperatures on top, bottom and sides over time; where the gas came out; whether it burned or was kept from burning | One point; or nothing on burning (unburnt gas leaves a much cooler lid) | Flame outside, burst case or flying parts |
 | **13. Gas outlet** | Tested with an outlet and pipe like ours, or longer and with more bends | Tested open where we add a pipe; or no outlet at all | Our pipe or lid would block the outlet the test relied on |

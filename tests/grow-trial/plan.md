@@ -21,7 +21,7 @@
 
 **Recommendation: stage 1 if the budget allows, else the smallest version below.** Stage 1 comes before stage 2 in any case. It answers most for the least, and shows whether the routine works before the vines are added. The older note guessed 400 to 900 USD; real prices are higher, mainly for the light sensor (469 USD) and the pH meter (225 USD). Without the sensor grams per mole cannot be measured, only guessed to about 25% from the lamp's data sheet (ASSUMED). It is used again in the house for VT-15. Borrowing one saves the money.
 
-Prices line by line, SOURCED or ASSUMED: [shopping.csv](shopping.csv). About half of the lines were not looked up; expect the total to be off by 20%.
+Prices line by line, SOURCED or ASSUMED: [shopping.csv](shopping.csv). About half of the lines are still to be looked up; expect the total to be off by 20%.
 
 ## The smallest useful version, about 480 USD
 

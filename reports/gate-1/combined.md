@@ -26,7 +26,7 @@
 | Battery | 290 | 316 | Real pack weights |
 | Solar | 240 | 200 | 13 light panels. Ground anchors not included |
 | Garden and dosing | 260 | 318 | Current dosing machine |
-| Eight other lines | 1,320 | 1,320 | Not studied yet |
+| Eight other lines | 1,320 | 1,320 | Still to be studied |
 | Travel water and cargo | 370 | 370 | |
 | **Ready to tow** | **4,030** | **4,110 (9,061 lb)** | |
 | **Margin under 4,536 kg** | 11.2% | **9.4%, 28 kg short of the rule** | |
@@ -69,7 +69,7 @@ Grams a day, averaged over twelve months, expected yields. A month that cannot r
 5. **Winter power:** Minneapolis and Seattle need outside power for part of the winter, up to 9 kWh/day. If the mini-split fails in deep cold, the house freezes: a backup heater is needed.
 6. **Tie-downs:** by hand sum the empty parked house could tip in a side wind near 30 m/s.
 7. **Summer failure of cooling:** rooms could reach about 41 °C in Atlanta and 49 °C in Phoenix.
-8. **Space:** nobody has shown yet that the garden, dosing machine, tanks and people fit in 13.8 m². The machine and the tanks both want the place over the axles.
+8. **Space:** it is still to be shown that the garden, dosing machine, tanks and people fit in 13.8 m². The machine and the tanks both want the place over the axles.
 9. **Legal and fire:** NFPA 1192 is unread, and no fire engineer has judged the foam walls.
 
 ## Rerun

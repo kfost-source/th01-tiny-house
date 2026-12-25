@@ -1,6 +1,6 @@
 # What a fault in the dosing machine can do (VT-17)
 
-2026-12-25, corrected after two separate reviews. SIMULATED with the dosing machine's own program and simulator, both unchanged (version 3.11.0), and with our level unit and its valves. That machine was never built and nothing here is measured. Code: `sim/interfaces/dosing_faults.cpp`, results: `sim/interfaces/dosing_faults.csv` and, for harder water, `dosing_faults_hard.csv`.
+2026-12-25, corrected after two separate reviews. SIMULATED with the dosing machine's own program and simulator, both unchanged (version 3.11.0), and with our level unit and its valves. That machine is still to be built and nothing here is measured. Code: `sim/interfaces/dosing_faults.cpp`, results: `sim/interfaces/dosing_faults.csv` and, for harder water, `dosing_faults_hard.csv`.
 
 **Result: VT-17 is not passed.** On paper the plants come to little harm in three days from any of the 57 single faults tried, in water up to 1.5 meq/L of alkalinity (a measure of how much acid it takes), as long as nobody keeps pressing OK. At most 0.3 L of too sour water reached a loop of 21 to 43 L, no loop moved more than 0.6 in pH, and strength rose by 9% at most (13% if both salt probes read wrong as well). **In harder water 14 to 16 L of slightly too sour water (pH 4.90) get through when all pH probes, or the outlet probe alone, read 0.3 too high,** and at 3.0 meq/L the machine delivers nothing at all.
 
@@ -11,7 +11,7 @@
 | # | Reason | Fix |
 | --- | --- | --- |
 | 1 | No hardware limit on acid for each dose or each day, as SAF-15 asks; the pump timer allows twelve doses in one run, the day relay limits water only | A measuring cup for each liquid inside the machine: a wish to that project, not possible from outside. Until then 1 L is all that is aboard |
-| 2 | **The main acid pump with a shorted driver empties the whole 1 L in about 17 minutes, with nobody near.** The machine calls out at once but cannot stop it | The house cuts the machine's power on the alarm "Acid is leaving the bottle" **and keeps it off until somebody has closed the acid and taken the bottle out.** The signal for it does not exist yet (interface sheet ICD-01) |
+| 2 | **The main acid pump with a shorted driver empties the whole 1 L in about 17 minutes, with nobody near.** The machine calls out at once but cannot stop it | The house cuts the machine's power on the alarm "Acid is leaving the bottle" **and keeps it off until somebody has closed the acid and taken the bottle out.** The signal for it is still to come (interface sheet ICD-01) |
 | 3 | **The same pack in tank A and tank C: no alarm,** wrong salts, plants fail over weeks | Letter and shape on pack and filler, one tank refilled at a time; fillers tried in real |
 | 4 | pH probes set or aged wrong: sour water in harder water, late alarm or only a warning | Look at all three in two test liquids of a second make, see below |
 | 5 | Hard water stops the garden, two times in three without the machine's own alarm | Test strip at each outside fill; above 2.5 meq/L mix with rain or coil water (2.5 is chosen; nothing between 2.5 and 3.0 was run) |
@@ -32,19 +32,19 @@
 | All stocks 1.1 times too strong | Often not seen | 6 of 9 | At most 5% too strong |
 | All stocks 1.2 times too strong, both salt probes 15% low | Mostly not seen | **2 of 9** | 13% too strong |
 | **Stuck on:** a main pump, its order wrong | Timer cuts it after 160 to 217 s | 9 of 9 | Nothing; EC pump 9% too strong |
-| **Main acid pump, driver shorted** | **The timer cannot help. 1 L is gone in 17 minutes** | 9 of 9 | Nothing in these runs; **where the acid goes is not simulated** |
+| **Main acid pump, driver shorted** | **The timer cannot help. 1 L is gone in 17 minutes** | 9 of 9 | Nothing in these runs; **where the acid goes is still to be simulated** |
 | Fine acid pump, driver shorted | Outlet stop shuts; no timer on this pump | 9 of 9 | 0.25 L of sour water |
 | pH up pump at its fastest | Nothing | **0 of 9** | Loop climbs from 5.8 to 6.4 in three days |
-| **Pump does not run:** stock or main acid pump | Stops | 9 of 9 | Nothing |
-| pH up pump does not run | Outlet stop shuts, in soft water | 6 of 9 | 0.31 L of sour water |
-| EC pump or fine acid pump does not run | Nothing | **0 of 9** | Nothing harmful |
+| **Pump does still to be run:** stock or main acid pump | Stops | 9 of 9 | Nothing |
+| pH up pump does still to be run | Outlet stop shuts, in soft water | 6 of 9 | 0.31 L of sour water |
+| EC pump or fine acid pump does still to be run | Nothing | **0 of 9** | Nothing harmful |
 | **Swapped:** pack B for A or C, or the reverse | Calls it out at the next batch | 9 of 9 | Nothing |
 | **Same pack in tanks A and C** | Nothing | **0 of 9** | **Same strength, wrong salts, plants fail over weeks** |
 | Packs A and C each in the other tank | Nothing | 0 of 9 | No harm seen: equal amounts of both are dosed, so the mix stays the same |
 | Acid in the pH up bottle | Outlet stop shuts, then alarm | 9 of 9 | 0.3 L. **With an OK presser a loop falls by 1.8, to about pH 4** |
 | Acid of 2 N for 1 N | Often puts it right with less | 4 of 9 | Nothing harmful |
 | pH up of double strength | Nothing | 0 of 9 | Loop up by 0.3 |
-| **Empty bottle** | Stops and says so. The two 1 L bottles are only counted, not weighed | 9 of 9 | If somebody confirms a full pH up bottle that is empty: 0.3 L of sour water |
+| **Empty bottle** | Stops and says so. The two 1 L bottles are only counted, still to be weighed | 9 of 9 | If somebody confirms a full pH up bottle that is empty: 0.3 L of sour water |
 | **All pH probes 0.3 too high** | Doses too much acid | 6 of 9 | Up to 1.5 meq/L nothing below 4.95; harder water: see below |
 | All pH probes 0.3 too low | Stops at the first batch or delivery | see table | Nothing; the loops run dry in 1 to 3 days if nobody comes |
 
@@ -111,7 +111,7 @@ The simulation cuts by litres, not minutes, and assumes that somebody empties th
 ## Does drinking water stay separate?
 
 - **Plant food through the pipes: yes on paper.** Seven things must fail together (open drop at the machine, its overflow and inlet valve, feed line, the feed tank's overflow, valve XV-104 or its switch, and lost pressure). No dosing fault brings that closer.
-- **Caught water from feed tank T-501: only three.** Its overflow is blocked, XV-104 or its level switch sticks, and the drinking line loses its pressure (open point M-27, failure FM-W18). That water has no plant food in it, but it is not tested for drinking.
+- **Caught water from feed tank T-501: only three.** Its overflow is blocked, XV-104 or its level switch sticks, and the drinking line loses its pressure (open point M-27, failure FM-W18). That water has no plant food in it, but it is still to be tested for drinking.
 - **By hand: one.** One jug filled at the machine's wand, or one hose on the wrong thread. See the [failure analysis](garden-failure-analysis.md).
 
 ## What has to sit outside the machine
@@ -124,7 +124,7 @@ The simulation cuts by litres, not minutes, and assumes that somebody empties th
 | **Two makes of pH test liquid, look after each calibration and weekly** | Probes that read wrong | **New** |
 | **pH and salt probe in each loop, with its own alarm** | pH up pump, blocked outlet cell, acid in the wrong bottle | **New** |
 | **No feeding permit after the second stop in 24 hours,** until somebody has named the cause | The OK presser | **New,** for controls |
-| Shaped filler openings tried in real, one tank refilled at a time, a letter on each pack | The same pack in tanks A and C | **New,** never built |
+| Shaped filler openings tried in real, one tank refilled at a time, a letter on each pack | The same pack in tanks A and C | **New,** still to be built |
 | Alkalinity strip at each outside fill | Hard water | **New** |
 | Different couplings on nutrient and drinking hoses | Mix-up by hand | **New,** for water |
 | "No chlorine" label at the toilet too | Acid in the waste tank | **New** |

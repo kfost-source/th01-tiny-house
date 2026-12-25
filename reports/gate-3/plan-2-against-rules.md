@@ -1,6 +1,6 @@
 # The second floor plan against the rules
 
-**2026-12-25. Checks `gate2/interior-short` at af72790.** Only what changed since the [last check](compliance-status.md). Sizes in mm, x from the front of the lower floor to the rear, z from its floor (837 above the road). Sums CALCULATED from the plan; nothing is built, tried or shown to an authority. **Nothing here says that the house is safe, certified or road legal.**
+**2026-12-25. Checks `gate2/interior-short` at af72790.** Only what changed since the [last check](compliance-status.md). Sizes in mm, x from the front of the lower floor to the rear, z from its floor (837 above the road). Sums CALCULATED from the plan; everything is still to be built, tried or shown to an authority. **Nothing here says that the house is safe, certified or road legal.**
 
 **Result:** no rule found forbids the shape. But as drawn the rear guard may break federal law, and the stairs miss a house code. The front door is now large enough for NOAH, the way past the table is wider, and the bed windows are still large enough. Worse: the stairs' headroom, and the rear wall, where bar, steps, lamps and climate unit want one place. **Eight things must be settled before version 3 is final.**
 
@@ -16,7 +16,7 @@ Kinds: **Law** = binding on the road. **Standard** = private paper; counts only 
    - Tail and stop lamps go 381 to 1,829 above the road, one at each side. **The unit covers the door-side one.** It must sit on the bar, or above about 1,430, because it must also be seen from 15 degrees below (angle from memory). A covered lamp needs a second one, and added parts may not impair a lamp. The three red middle lamps go above the glass door.
    - The guard rule exempts trailers for *temporary* living. A home should not count on that.
 2. **Bath window: hole from 860 (standard).** Drawn at 920, 870 asked for since. The RV draft allows a sill 914 above the floor or a firm surface. As drawn the way out starts at 964. With the hole at 870 it starts at exactly 914, nothing to spare. The cabinet as a step helps only if it carries a person and can be reached. The width, 484 of 432 asked, is enough.
-3. **Stairs: a landing would have to sit at 700 to 710, not 692 (guidance).** Dropped since: its last step is higher than our own 230 allows. So 1,521 stays a stated miss for now. The tiny-house appendix, read in Georgia's version, knows it: 457 to 559 deep, 406 to 457 below the bed's floor. At 692 the step is 457, nothing to spare; at 705 it is 444, and the three rises below are 235.
+3. **Stairs: a landing would have to sit at 700 to 710 instead of 692 (guidance).** Dropped since: its last step is higher than our own 230 allows. So 1,521 stays a stated miss for now. The tiny-house appendix, read in Georgia's version, knows it: 457 to 559 deep, 406 to 457 below the bed's floor. At 692 the step is 457, nothing to spare; at 705 it is 444, and the three rises below are 235.
    - **The headroom still misses:** 1,880 asked, 1,521 drawn, about 1,735 with the landing at 705.
    - Oregon's new text (from 2026) asks a landing 610 deep. Not possible here without longer stairs.
    - Two handrails: 508 clear below them, 432 at and above them. So they may take 76 together, and the 508 between the walls has nothing to spare.
@@ -33,7 +33,7 @@ Kinds: **Law** = binding on the road. **Standard** = private paper; counts only 
 | Line | Before | Now | Rule, and its kind | Better or worse |
 | --- | --- | --- | --- | --- |
 | Front door, CM-53 | 813 x 1,981 | **818 x 1,986 clear** in a hole of 906 x 2,050 | 812.8 x 1,981.2, NOAH, standard | **Better:** 5 to spare each way, only if the leaf opens past 90 degrees. Keep the railing of the steps out of its swing |
-| Rear glass door, CM-28 | not drawn | hole 760 x 1,930; steps not drawn | Second way out in another place; oval 610 x 432; RV draft, standard | **Better,** with steps and no seat in front |
+| Rear glass door, CM-28 | still to be drawn | hole 760 x 1,930; steps still to be drawn | Second way out in another place; oval 610 x 432; RV draft, standard | **Better,** with steps and no seat in front |
 | Way past the table, CM-28 | 346 | 466; 396 at the hob's deeper worktop; 606 with the flap table asked for | 330, RV draft, standard; 600, own | **Better** |
 | Bed windows, CM-40 | 810 x 660 | 774 x 712, 0.55 m² | Oval, RV draft; 0.465 m² and 610 each way, NOAH; standards | **Still fits,** 36 narrower. 60 s with one window jammed still missed (own) |
 | Bath window, CM-28 | assumed good | sill 964 | 914, RV draft, standard | **Worse,** see 2 |
@@ -54,4 +54,4 @@ Kinds: **Law** = binding on the road. **Standard** = private paper; counts only 
 - The appendix was read through a page reader in the versions of [Georgia](https://dca.georgia.gov/document/public-notices/tinyhousespdf/download) (2020), [Seattle](https://seattle.gov/documents/Departments/SDCI/Codes/SeattleResidentialCode/2021SRCAppendixQ.pdf), where stairs and lofts are struck out and other sections count, and [Oregon](https://www.oregon.gov/bcd/codes-stand/Documents/23orsc-sleepinglofts-ladders-amend.pdf) (sleeping lofts). Other states differ. No state is chosen.
 - Federal texts: [guard, 49 CFR 571.224](https://www.ecfr.gov/current/title-49/section-571.224); [lamps, 571.108](https://www.ecfr.gov/current/title-49/section-571.108), S6.2.2 on covered lamps; lamp heights from [a state's copy](https://www.law.cornell.edu/regulations/hawaii/Haw-Code-R-SS-Exhibit-A). Federal wording was read through a page reader; the letters too. Nobody was asked about the climate unit.
 - The plan's own program was run here with six panels. Window sizes come from the windows study, anchor places from `gate4/strap-bracket`; both frame and plan are being redrawn.
-- **Checked** by one separate reviewer: 13 findings, all acted on. The largest: the bar's place in the weight list, the troughs under the climate units, the battery beside the glass door. The corrections were not reviewed again.
+- **Checked** by one separate reviewer: 13 findings, all acted on. The largest: the bar's place in the weight list, the troughs under the climate units, the battery beside the glass door. The corrections still need a second review.

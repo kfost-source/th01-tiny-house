@@ -1,6 +1,6 @@
 # The eight loose solar panels: a lead cut in sunshine, lighter panels, and how dry is dry
 
-2026-12-25. For HZ-50, HZ-71, DEC-037. A desk study. Nothing was built, tested, bought or asked. Numbers are CALCULATED by `electronics/ground-panels/cut_lead.py`; all tables in `cut_lead.md` there. Body 500 ohm, bare feet, coldest morning (-34 °C), so currents are worst cases.
+2026-12-25. For HZ-50, HZ-71, DEC-037. A desk study. Everything is still to be built, tested, bought or asked. Numbers are CALCULATED by `electronics/ground-panels/cut_lead.py`; all tables in `cut_lead.md` there. Body 500 ohm, bare feet, coldest morning (-34 °C), so currents are worst cases.
 
 ## Answer
 
@@ -49,7 +49,7 @@ Person barefoot on wet topsoil or moist soil (10 and 100 ohm-metre). mA through 
 
 - "Next to nothing" needs every other leak to earth above about 98 kilo-ohm for F and 24 for G (2 mA). Wet panels and long wet leads can fall below that, so each floating circuit needs its own insulation tester.
 - The charge stored in wet panels gives a jolt at most (reviewer: about 0.01 J).
-- Over 40 mA is the project's "cannot let go" band, over 240 "electrocution". How a very short direct-current shock acts was not found in a source we could read.
+- Over 40 mA is the project's "cannot let go" band, over 240 "electrocution". How a very short direct-current shock acts is still to be found in a source we could read.
 - At 29 V (DEC-037's route 6b) a lead cut through still gives about 45 mA on wet topsoil and 15 on moist soil. The cut lead was missed there as well.
 
 ## The candidates and what blocks them
@@ -59,7 +59,7 @@ Person barefoot on wet topsoil or moist soil (10 and 100 ohm-metre). mA through 
 - **Blocker: the maker allows 3 m of lead from the panel** ([quick guide](https://www.solar-electric.com/lib/wind-sun/APsystems_EZ1-LV_Quick_Installation_Guide.pdf), read by the reviewer). The design needs 15.
 - **Blocker: made for the public grid.** Its papers say nothing of battery inverters. It holds only 58.8 to 61.2 Hz, at most two units together. [Victron's method](https://www.victronenergy.com/live/ac_coupling:start) slows such units by raising the frequency, but not with factory settings.
 - It needs an open-by-default contactor on each half for frost, over-voltage, shore power and the red switch. All four units on one inverter would be 3,200 W against its 2,400. They cannot restart a dead house.
-- What its earth-fault circuit joins to earth is not stated, so "floats" is not shown.
+- What its earth-fault circuit joins to earth is unstated, so "floats" is still to be shown.
 - **97 mA across both wires misses the project's 30 V aim.**
 
 **F. [Victron SmartSolar MPPT RS 450/100](https://www.victronenergy.com/upload/documents/Datasheet-SmartSolar-MPPT-RS-EN-.pdf), an isolated solar controller.** 7.9 kg, [$1,219](https://www.solar-electric.com/victron-smartsolar-mppt-rs-450-100-mc4-charge-controller.html), about -14 kg (-15 to +7) with folding panels. It is the cleanest electrically and the lightest.
@@ -69,7 +69,7 @@ Person barefoot on wet topsoil or moist soil (10 and 100 ohm-metre). mA through 
 
 **E. Today's wiring with sensor, contactors and pilot wire.** About -17 kg with folding panels, +3 with today's. **Blocker: a cut lead stays live, and the sensor is slower than the rule.**
 
-**Not studied, found by the reviewer:** ordinary controllers into a small floating 24 V battery, then isolated 24 to 48 V units. All direct current, one 24 V-type lead for each panel, no grid unit. Perhaps 30 kg. It could be the missing piece for DEC-037's 29 V route.
+**Still to be studied, found by the reviewer:** ordinary controllers into a small floating 24 V battery, then isolated 24 to 48 V units. All direct current, one 24 V-type lead for each panel, no grid unit. Perhaps 30 kg. It could be the missing piece for DEC-037's 29 V route.
 
 **The lead decides in every case.** Plus and minus in two separate jackets, laid apart, so that one cut bares one wire only; or a steel-wire jacket with an earthed screen. Off the grass along the wall, never where a mower goes. Plugs at the house 1 m up in a box that opens only with the switch off; panel plugs raised in a closed cover; no plug that fits another panel's plug. No ready set was found.
 
@@ -77,16 +77,16 @@ Person barefoot on wet topsoil or moist soil (10 and 100 ohm-metre). mA through 
 
 | | Weight each | Eight against today's 110 kg | One / two in a row, cold | Price | How it stands | Weak point |
 |---|---|---|---|---|---|---|
-| Today: Sunman 430 W on honeycomb backs | 13.75 kg | 0 | 61 / 122 V | not read | Separate stands and anchors | Too much voltage for G |
+| Today: Sunman 430 W on honeycomb backs | 13.75 kg | 0 | 61 / 122 V | still to be read | Separate stands and anchors | Too much voltage for G |
 | Sunman 430 W tied to a glass-fibre tube frame | about 11.9 (ASSUMED) | -15 (-20 to -6) | 61 / 122 | | The same | Soft panel may flutter; nobody makes it |
 | Sunman 430 W on 6 mm board, [glass-fibre skins](https://plascore.com/composite-panels/base-panels/) | about 13.6 | -1 | 61 / 122 | | The same | Today's back is already nearly that light |
 | **[Renogy 400 W folding](https://www.renogy.com/products/400w-lightweight-portable-solar-suitcase)** | **11.2 (older version 13.7)** | **-20 (-20 to 0)** | **48 / 97** | [$517](https://store.solarcellzusa.com/products/renogy-400w-lightweight-portable-solar-suitcase), older version | Built-in legs, flat or about 45° | 7% less power; **aluminium frame and legs, against the project's "no metal" condition**; no UL listing seen; **wind blows it over** |
-| [EcoFlow 400 W folding](https://www.rei.com/product/215419/ecoflow-400w-portable-solar-panel) | 16 | +18 | not read | not read | Its case | Heavier |
+| [EcoFlow 400 W folding](https://www.rei.com/product/215419/ecoflow-400w-portable-solar-panel) | 16 | +18 | still to be read | still to be read | Its case | Heavier |
 
 - **The target of 18 kg is met only if the 11.2 kg version is what a shop delivers.** Two shops still show 13.7 kg, which saves nothing. Weigh one before counting on it.
 - The folding panel has a fibre-glass back and a plastic film; whether any glass is used is not stated clearly.
 - Folded it is about 0.71 x 0.82 m. Eight make a stack about 0.6 m high instead of filling the aisle.
-- **Wind:** [a user review by the maker](https://www.renogy.com/blogs/user-story/400w-lightweight-portable-panel-review) says gusts from behind can blow it over. Today's 15 kg of anchors stay counted, and the project's rules stay: in before 15 m/s. Not calculated for its thin legs.
+- **Wind:** [a user review by the maker](https://www.renogy.com/blogs/user-story/400w-lightweight-portable-panel-review) says gusts from behind can blow it over. Today's 15 kg of anchors stay counted, and the project's rules stay: in before 15 m/s. Still to be calculated for its thin legs.
 - Its warranty is 3 years, so expect to replace them. About $4,100 for eight at the shop price.
 - Six loose panels instead of eight would save a quarter of the weight and of the sun: Kurt's option, not our plan.
 
@@ -113,10 +113,10 @@ Soil figures are averages [listed from IEEE 80](https://elek.com/articles/typica
 
 **Damp mornings that dry by noon.** Counting the hours after the grass dries would raise the usable share of the ground sun from 17 to 34 to 51% in Minneapolis, from 13 to 33 to 61% in Atlanta and from 3 to 16 to 46% in Seattle (earlier hour-by-hour sum). **We advise against it:** the soil is still moist, and one failure still drives far more than a hand can let go. If a floating low-voltage set with a guarded lead is ever proven, dew matters little and most of the sun comes back in every city.
 
-## Not proven
+## Still to be proven
 
 1. That any of the candidates can be bought, joined and accepted. Three blockers above.
-2. The guarded lead and its plugs: not designed.
+2. The guarded lead and its plugs: still to be designed.
 3. The folding panel in wind, and that shops deliver the 11.2 kg version.
 4. A cut wet lead, tried with a test resistor in place of a person.
 5. Which voltage across both wires is acceptable. A licensed electrician decides.
@@ -130,7 +130,7 @@ Soil figures are averages [listed from IEEE 80](https://elek.com/articles/typica
 
 ## What was checked
 
-- **Review:** one separate electrical reviewer, 10 findings. The first draft recommended G. The reviewer showed that a cut lead defeats floating, that G breaks its maker's 3 m limit, and that a hand on the house needs no soil. The answer was turned round. These corrections were tested, not reviewed again.
+- **Review:** one separate electrical reviewer, 10 findings. The first draft recommended G. The reviewer showed that a cut lead defeats floating, that G breaks its maker's 3 m limit, and that a hand on the house needs no soil. The answer was turned round. These corrections were tested, second review still due.
 - **Hand sums:** `tests/test_cut_lead.py`, 6 tests.
 - **Sources** were read through a tool that sums pages up. Check each figure on the sheet before use.
-- **Not run:** CAD, mass roll-up, power tests. No shared number was changed.
+- **Still to be run:** CAD, mass roll-up, power tests. No shared number was changed.

@@ -4,7 +4,7 @@
 
 The papers were read through a reader program that gives text, not pictures. Photos, graphs and the first five pages of the main report were **not** seen. A person should open that report before money is spent.
 
-> **Corrected 2026-12-25, later.** A unit fixed to the house needs a heavier heat shield than the 26 kg below: 69 to 91 kg, so **397 to 419 kg in all, not 354.** Layout's place falls out: bath window and bed inlet lie right above it. The test report, read in full on Kurt's computer: units upright on a wall, 25 mm apart; the wall distance behind is not given, probably about 25 mm; where the gas leaves is not stated. Which way to carry the batteries: [six ways](battery-ways.md).
+> **Corrected 2026-12-25, later.** A unit fixed to the house needs a heavier heat shield than the 26 kg below: 69 to 91 kg, so **397 to 419 kg in all instead of 354.** Layout's place falls out: bath window and bed inlet lie right above it. The test report, read in full on Kurt's computer: units upright on a wall, 25 mm apart; the wall distance behind is not given, probably about 25 mm; where the gas leaves is unstated. Which way to carry the batteries: [six ways](battery-ways.md).
 
 ## Answer
 
@@ -20,8 +20,8 @@ The papers were read through a reader program that gives text, not pictures. Pho
 | | Energy, weight | Price | Weather and heat | Fire paper | Vehicles | Missing |
 | --- | --- | --- | --- | --- | --- | --- |
 | **1. Two [Discover DLM-16000-48V](https://www.solar-electric.com/discover-dlm-16000-48v-16kwh-48v-314ah-battery.html)** | 32.2 kWh, 272 kg; 900 x 465 x 247 mm each | $8,547 | IP65; heater 250 W; [air 4 to 40 °C](https://discoverbattery.com/s4x_files/resources/dlm-16000-48v.pdf) | [Whole-unit report](https://discoverenergysys.com/s4x_files/resources/830-0106-helios-ul9540a-3batt-testreport.pdf) of the house version | **Listed as places: trailers, RVs;** nothing on being towed | Shake test; a paper that both versions are the same inside |
-| **2. Pytes V10α,** three or four | 9.98 kWh and 98 kg each; [640 x 260 x 520 mm](https://manuals.plus/m/7bf9e2b07b1ec03f764224fdb0739f8efcd3eb14f235f1cfc48e681190c44651) | not found | IP66; heater 240 W; charges 0 to 55 °C | [Whole-unit report](https://cdn.currentconnected.com/2025/10/24162136/Pytes-V10-V10-Battery-UL-9540A-Certification.pdf): made with the larger V12α: no flame or explosion, **but all 16 cells, 5,620 L;** neighbour 138 °C, wall 119 °C | Not named | Price; three units do not split into two halves, four weigh 394 kg |
-| **3. Two [EG4 WallMount 314 Ah](https://eg4electronics.com/wp-content/uploads/2025/04/EG4-Outdoor-314Ah-WallMount-Battery-Spec-Sheet.pdf)** | about 32 kWh, 280 kg; 880 x 550 x 235 mm | not found; the 280 Ah model $3,125 each | IP67; heater 448 W; charges 0 to 50 °C | Tested, [results not published](https://eg4electronics.com/wp-content/uploads/2026/01/EG4-WallMount-314Ah-All-Weather-Battery-UL-9540A-VOC.pdf) | Not named | The results |
+| **2. Pytes V10α,** three or four | 9.98 kWh and 98 kg each; [640 x 260 x 520 mm](https://manuals.plus/m/7bf9e2b07b1ec03f764224fdb0739f8efcd3eb14f235f1cfc48e681190c44651) | still to be found | IP66; heater 240 W; charges 0 to 55 °C | [Whole-unit report](https://cdn.currentconnected.com/2025/10/24162136/Pytes-V10-V10-Battery-UL-9540A-Certification.pdf): made with the larger V12α: no flame or explosion, **but all 16 cells, 5,620 L;** neighbour 138 °C, wall 119 °C | Not named | Price; three units do not split into two halves, four weigh 394 kg |
+| **3. Two [EG4 WallMount 314 Ah](https://eg4electronics.com/wp-content/uploads/2025/04/EG4-Outdoor-314Ah-WallMount-Battery-Spec-Sheet.pdf)** | about 32 kWh, 280 kg; 880 x 550 x 235 mm | still to be found; the 280 Ah model $3,125 each | IP67; heater 448 W; charges 0 to 50 °C | Tested, [results not published](https://eg4electronics.com/wp-content/uploads/2026/01/EG4-WallMount-314Ah-All-Weather-Battery-UL-9540A-VOC.pdf) | Not named | The results |
 | **4. Six [Epoch V2 Elite](https://www.epochbatteries.com/products/48v-100ah-v2-elite-lifepo4-battery)** | 30.7 kWh, 264 kg; 530 x 220 x 306 mm | $14,394 | IP67; heater; charges in air from -30 °C | **Cells only,** no paper on the pack | **Named: RVs.** Warranty 5 years free | Any fire test of the pack |
 | **5. Six EG4 LifePower4 V2, today's** | 30.7 kWh, 278 kg by [this sheet](https://eg4electronics.com/wp-content/uploads/2024/04/EG4-LifePower4-48V-Spec-Sheet.pdf), 271 in our lists | $8,826 | **IP21: needs a box;** no heater; charges 0 to 50 °C | [Certificate](https://eg4electronics.com/wp-content/uploads/2024/08/EG4-LifePower4-48V-v2-UL9540A-Test-Verification-of-Conformity.pdf), one pack: a second cell followed, a third vented | [Warranty](https://eg4electronics.com/wp-content/uploads/2024/09/EG4-LifePower4-v2-Battery-Warranty-Document.pdf) does not name them, excludes uses the maker did not intend | Test of a whole unit; temperatures |
 
@@ -65,7 +65,7 @@ Whole-unit report CN2540H0 002, TÜV Rheinland, tested 25 to 27 September 2025: 
 | Same in the papers | Different or unclear |
 | --- | --- |
 | Size, 136 kg, 314 Ah, IP65, heater range | **The whole-unit report names only the house model.** The vehicle manual cites only the report on a single unit, in its first version, CN248DTM 001 |
-| [Warranty](https://discoverbattery.com/s4x_files/resources/db-lithium-mobile-warranty-policy.pdf) lists "52-48-16000 / DLM-16000-48" on one line | Later version 002 changed display, button, bottom mat and a screw hole; the lab saw no need to test again. Which case the vehicle version has: not said |
+| [Warranty](https://discoverbattery.com/s4x_files/resources/db-lithium-mobile-warranty-policy.pdf) lists "52-48-16000 / DLM-16000-48" on one line | Later version 002 changed display, button, bottom mat and a screw hole; the lab saw no need to test again. Which case the vehicle version has: unstated |
 | Both manuals cite the same system report, CN2549VH 001 | Its data sheet calls that listing "pending", the maker's web page says it has it |
 | The seller says they share one platform | Warranty 5 years, house version 10 |
 
@@ -149,7 +149,7 @@ Not in the sum: stronger frame for 10.7 kN per unit, protection against salt, ha
 | Cradles, guards, shield, jackets / box and barrier (ASSUMED) | 900 | 1,000 |
 | **Sum** | **about 10,100** | **about 10,400** |
 
-The difference is smaller than the guesses in it. This unit ships by freight truck only, at a price not read. The warranty also ends at 46.5 MWh, or if more than 9,300 kWh go through in a year; half this house uses far less, about 13 kWh a day at most.
+The difference is smaller than the guesses in it. This unit ships by freight truck only, at a price still to be read. The warranty also ends at 46.5 MWh, or if more than 9,300 kWh go through in a year; half this house uses far less, about 13 kWh a day at most.
 
 ## Layout's place: on edge, sun side, ahead of the wheels
 
@@ -172,9 +172,9 @@ Two units, 900 long, 465 high, 247 deep, bottom about 227 mm above the road.
 3. **Fire thread:** judge the report, the distance to wall and way out, and the 684 L beside the house.
 4. **Electrical:** one unit per half, hand switch, lower voltage relay.
 
-**Reserve: Pytes V10α.** The case of its larger sister held too, but all 16 cells ran away, about eight times the gas came out, and it got hotter around it. The two gas figures are not counted quite alike.
+**Reserve: Pytes V10α.** The case of its larger sister held too, but all 16 cells ran away, about eight times the gas came out, and it got hotter around it. The two gas figures are left out of the count quite alike.
 
 ## Checks
 
 - By hand: 28 °C over 15.1 W/K is 423 W; times 72 h is 30 kWh. Six tests: `tests/test_battery_packs.py`.
-- **Reviewed once by a separate reviewer,** a Claude helper and not a person, who opened the main papers again: figures held, 12 findings, all worked in. The worst: a jacket left on in heat was called harmless, own heat only at its lowest, the fire test's position and wall distance not up front. **The corrections were not reviewed again.** The smaller rows (EG4 WallMount, Epoch, Fortress, SOK, HV48100) were not checked a second time.
+- **Reviewed once by a separate reviewer,** a Claude helper and not a person, who opened the main papers again: figures held, 12 findings, all worked in. The worst: a jacket left on in heat was called harmless, own heat only at its lowest, the fire test's position and wall distance not up front. **The corrections still need a second review.** The smaller rows (EG4 WallMount, Epoch, Fortress, SOK, HV48100) were not checked a second time.

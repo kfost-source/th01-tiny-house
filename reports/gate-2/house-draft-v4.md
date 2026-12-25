@@ -1,6 +1,6 @@
 # The whole house, first draft in FreeCAD, STEP and Blender
 
-**Draft from floor plan version 4 (gate2/interior-short 0f121d72), 2026-12-25. Not released, not reviewed by a second person, nothing here is shown to be safe.** Renewed whenever a larger part is added.
+**Draft from floor plan version 4 (gate2/interior-short 0f121d72), 2026-12-25. Still to be released, review by a second person still due, nothing here is shown to be safe.** Renewed whenever a larger part is added.
 
 Files: `cad/freecad/th01-house-draft-v4.FCStd`, `cad/step/th01-house-draft-v4.step`, `cad/blender/th01-house-draft-v4.blend`. FreeCAD and STEP carry no colors yet; Blender has those of `interior/scheme/surfaces.yaml`, chosen by eye. Pictures: `reports/gate-2/house-draft-v4/`.
 
@@ -37,17 +37,17 @@ Volume of the largest one, cm3 (SIMULATED geometry). "both" is driving and parke
 | Cross-member between the rails | Outside angle 60 x 60 x 2, floor, end | 192.6 | both |
 | Cross-member between the rails | Floor outside skin | 183.6 | both |
 | Cross-member between the rails | Floor foam | 153.0 | both |
-| shower | Grab bar inside, brackets not drawn | 101.8 | both |
+| shower | Grab bar inside, brackets still to be drawn | 101.8 | both |
 | Cross-member between the rails | Outside angle 60 x 60 x 2, floor, end | 93.0 | both |
 | Frame rail | Wheel cover far side, outside skin | 67.0 | both |
 | Frame rail | Wheel cover sun side, outside skin | 67.0 | both |
-| bath wall | Grab bar inside, brackets not drawn | 63.2 | both |
+| bath wall | Grab bar inside, brackets still to be drawn | 63.2 | both |
 | dosing machine | Leg in front of the machine | 41.6 | both |
-| Axle tube, hangers and arms not drawn | Frame rail | 34.2 | both |
+| Axle tube, hangers and arms still to be drawn | Frame rail | 34.2 | both |
 | Upright on the wall, high shelves | Inside angle 40 x 40 x 2, wall corner | 30.4 | both |
 | Frame rail | Wheel cover far side, firm foam | 27.2 | both |
 | Frame rail | Wheel cover sun side, firm foam | 27.2 | both |
-| entrance cupboard | Grab bar inside, brackets not drawn | 23.8 | both |
+| entrance cupboard | Grab bar inside, brackets still to be drawn | 23.8 | both |
 | dosing machine | Shoe on the wall, front end | 18.5 | both |
 | dosing machine | Shoe on the wall, rear end | 18.5 | both |
 | dosing machine | Brace from leg to rail | 15.6 | both |
@@ -79,7 +79,7 @@ Volume of the largest one, cm3 (SIMULATED geometry). "both" is driving and parke
 | --- | --- | --- | --- |
 | Rails and cross-members in the floor | 8 | The frame study has the rails' top at 699.5 over the road, the plan the floor's underside at 692: 7.5 mm (cross-members 8) | trailer, with floor plan |
 | Rails and wheel covers | 6 | The covers' inner sides reach into the rails' flange | trailer, with shell |
-| Axle tubes and rails | 1 | Tube's top at 411, rail's lower edge at 394.5: 16.5 mm. Real arms and height are not drawn | trailer |
+| Axle tubes and rails | 1 | Tube's top at 411, rail's lower edge at 394.5: 16.5 mm. Real arms and height are still to be drawn | trailer |
 | Grab bars at the bath window | 3 | In shower, bath wall, entrance cupboard | floor plan 5 |
 | Dosing machine and its holder | 7 | The machine is a block that contains the holder's space | goes with the real machine, dosing machine thread |
 | Pads on the wall shoes, on the road | 2 | The pads run into the shoes by a corner | this thread |
@@ -102,7 +102,7 @@ python cad/route/caption.py cad/route/house_captions.yaml PICTURES CAPTIONED
 
 ## Battery by its final measures, and how it goes in (2026-12-25)
 
-`cad/route/models/floor_battery.py` now draws DEC-055 from `sim/floor-pack/dec-055.yaml` (gate2/floor-pack 214dd61d). It is **not yet in the draft files above.** No part of it overlaps another. `python cad/route/battery_way.py` moves the drawn parts and measures the gaps; no play of the lift, no dirt, no welds. CALCULATED from the drawing, not reviewed.
+`cad/route/models/floor_battery.py` now draws DEC-055 from `sim/floor-pack/dec-055.yaml` (gate2/floor-pack 214dd61d). It is **not yet in the draft files above.** No part of it overlaps another. `python cad/route/battery_way.py` moves the drawn parts and measures the gaps; no play of the lift, no dirt, no welds. CALCULATED from the drawing, review still due.
 
 | Question | Answer |
 | --- | --- |

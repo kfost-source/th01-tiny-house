@@ -3,7 +3,7 @@
 > 2026-12-24, after this report: the backup heater and kitchen duct (DEC-017) added 29 kg and the new axle mount and tyres (DEC-018) 59 kg. The likely weight is now 4,368 kg, 286 kg short, with 1,041 lb on the hitch. The tables below are from before.
 
 **Question:** where can about 350 kg come from, so that the house keeps 10% under its 4,536 kg cap (SYS-001)?
-**Answer: only about 238 kg was found, and the need grew.** The sized chassis (DEC-015) is 86 kg heavier than its budget, so the house stood at 4,518 kg. With the savings it is **4,280 kg (9,436 lb), a margin of 5.6%, 198 kg short**. The likely weight stays under the 10,000 lb cap, but the odds of keeping 10% are only 0 to 11%. The one big step left is to let the truck carry the ground panels, and that needs the owner's yes. CALCULATED from mostly ASSUMED weights; nothing has been weighed. The numbers are in `params/th01.yaml`, revision 6.
+**Answer: only about 238 kg was found, and the need grew.** The sized chassis (DEC-015) is 86 kg heavier than its budget, so the house stood at 4,518 kg. With the savings it is **4,280 kg (9,436 lb), a margin of 5.6%, 198 kg short**. The likely weight stays under the 10,000 lb cap, but the odds of keeping 10% are only 0 to 11%. The one big step left is to let the truck carry the ground panels, and that needs the owner's yes. CALCULATED from mostly ASSUMED weights; everything is still to be weighed. The numbers are in `params/th01.yaml`, revision 6.
 
 ## Where the weight comes from
 
@@ -60,7 +60,7 @@ Starting from 4,280 kg, 198 kg short:
 | That, a dry separating toilet, and 1 m² less glass on the far side and rear | 182 kg | 4,098 kg, 9.7% | 10 to 33% | Also a daily habit, some light and view. NFPA 1192 is UNREAD |
 | Six ground panels, dry toilet, 1 m² less glass, walls 100 mm lower | 99 kg | 4,181 kg, 7.8% | 1 to 21% | 15% of the solar power, so less food; light; headroom |
 
-**The owner's settled choices were not touched.** For the record, the small dosing machine that was not chosen in DEC-002 would save about 128 kg.
+**The owner's settled choices were not touched.** For the record, the small dosing machine that is still to be chosen in DEC-002 would save about 128 kg.
 
 **Recommendation:** let the truck carry the ground panels, if the owner agrees: it is the only big step that costs no food, light or safety equipment. The last 65 kg would then still be missing. An earlier version hoped for 50 kg from the chassis. That is not there: its spare wheel is already in the truck, and no lighter axle or jack was found. The 10% is owed at the preliminary design gate, not today.
 
@@ -131,16 +131,16 @@ Same models and limits as the layout study: 5% of the swing left at most, worst 
 
 `params/th01.yaml` revision 6 carries every "then" figure of the first table, the planned tongue load, and a new line of 272 kg for the 21 small items of `layout/uncounted.csv`. `layout/layouts.yaml` gives each mass its place and splits the travel water. The checks stop if the files and this study disagree.
 
-The frame was checked again with the moved axles: no clash at the front, planned and rear place of the mount; lowest safety factor in the beam model 1.72 against 1.5. In the shell model the web plate, away from joints, carries 125 N/mm² with even axles and 143 with 60% on the front axle, against 160 allowed. With an axle tube half as stiff it **fails** at 177. At joint edges it reaches 159 to 193 and is not shown to pass. That is the same picture as in `reports/gate-1/chassis.md`.
+The frame was checked again with the moved axles: no clash at the front, planned and rear place of the mount; lowest safety factor in the beam model 1.72 against 1.5. In the shell model the web plate, away from joints, carries 125 N/mm² with even axles and 143 with 60% on the front axle, against 160 allowed. With an axle tube half as stiff it **fails** at 177. At joint edges it reaches 159 to 193 and is still to be shown to pass. That is the same picture as in `reports/gate-1/chassis.md`.
 
 ## Checks
 
 - Parts lists must add up to their line, and the "then" figures must equal the shared files, or the script stops. `tests/test_weight.py` also checks that the stored results belong to the present inputs.
 - **A separate reviewer** made 12 findings on the first draft, which claimed 386 kg. The largest: the glass was counted without its safety pane (+56 kg), tie-downs were cut while the text said they were not, thin trays need water on the road, and the outdoor cooling unit was too small. All are corrected or stated here.
-- **A second review**, of the numbers as applied, made 10 findings. It confirmed the sum and the balance arithmetic. It found the misplaced window weight, the full garden tank that overloads the hitch, an unsupported claim about the frame, and tests that did not check the hitch limits. All are corrected or stated here. Its own estimate of the axle place, 5.62 m, matches the corrected file. The corrections were tested, not reviewed again.
+- **A second review**, of the numbers as applied, made 10 findings. It confirmed the sum and the balance arithmetic. It found the misplaced window weight, the full garden tank that overloads the hitch, an unsupported claim about the frame, and tests that did not check the hitch limits. All are corrected or stated here. Its own estimate of the axle place, 5.62 m, matches the corrected file. The corrections were tested, second review still due.
 
 ## What this does not cover
 
-The parts lists are one engineer's count. Not studied: 155 kg of garden hardware, the 45 kg battery box, roof mounts, alarms. Greywater treatment can be added later but weighs about 25 kg. The 30 L in a 200 L tank must not slosh freely: 3 kg is counted for a baffle, not designed. The grow trial must show the thin trays before their 50 kg counts as won.
+The parts lists are one engineer's count. Still to be studied: 155 kg of garden hardware, the 45 kg battery box, roof mounts, alarms. Greywater treatment can be added later but weighs about 25 kg. The 30 L in a 200 L tank must not slosh freely: 3 kg is counted for a baffle, still to be designed. The grow trial must show the thin trays before their 50 kg counts as won.
 
 To repeat: load the toolset, then `python sim/weight/floor_fe.py` and `python sim/weight/weigh.py`.

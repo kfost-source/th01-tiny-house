@@ -1,6 +1,6 @@
 # 2. The body
 
->!! **DO NOT BUILD FROM THIS.** This house exists only on paper. No drawing is released, no licensed person has read it, and nothing here has been built or tested.
+>!! **DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** This house exists only on paper. Released drawings, a reading by licensed people, building and testing are all still to come.
 
 Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. Walls stand on the floor, the roof lies on the walls, and the long walls run through at the corners (DEC-027).
 
@@ -28,7 +28,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 7. Break the test strip that came from the same batch.
 8. Wait until the windows and the door are in your hands. The 42 days are a guess for glass that comes 12 weeks after the order; it can be 20.
 
->! **NOT DRAWN YET:** The plate list is a first one, on paper. Its values are calculated, not reviewed, and no plate was ever pulled.
+>! **STILL TO BE DRAWN:** The plate list is a first one, on paper. Its values are calculated, review still due, and the first pull on a plate is still to come.
 
 **Hold point:** Size, weight, sound and test strip. **Limit:** Every plate of the list within 5 mm (ASSUMED). No dull place larger than a hand (ASSUMED). The strip breaks in the foam. Weight within 5%. (Source: wall-core study, DEC-005; interfaces/fixing-points.md)
 
@@ -59,11 +59,11 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 3. Glue 2 mm patches at the corners of the big openings, inside and outside.
 4. Set the blind inserts in glue with the drilling block. **No bolt may go right through a panel.**
 5. **Check what the maker glued in (step S1), nothing of it can be set now:** the inlays for the six ladder points (two under each bed window, two under the bath window), for the grab bars inside the three windows and the pads at the bath. No metal of a point may reach the frame or go through to the other skin.
-6. Check in the same way: ladder post sockets, wall fixings of the two gas pipes and their folding tops, hooks and rail of the entry steps at both doors. **One missing: the panel goes back.** Cut the floor holes by the plumbing list for floor plan 5; the list, not this page, counts. **No hole, bolt or screw goes through the floor over the battery, x 2,540 to 3,760 mm;** the plates there are glued in from above and stay blind. The four battery leads go through the floor under the power bay at y 1,690 mm, x 2,270, 2,335, 2,405 and 2,470, signal cables at y 1,758, x 2,300 and 2,437, 24 mm or more from the rail's web.
+6. Check in the same way: ladder post sockets, wall fixings of the two gas pipes and their folding tops, hooks and rail of the entry steps at both doors. **One missing: the panel goes back.** Cut the floor holes by the plumbing list for floor plan 5; the list counts, this page is only a copy. **No hole, bolt or screw goes through the floor over the battery, x 2,540 to 3,760 mm;** the plates there are glued in from above and stay blind. The four battery leads go through the floor under the power bay at y 1,690 mm, x 2,270, 2,335, 2,405 and 2,470, signal cables at y 1,758, x 2,300 and 2,437, 24 mm or more from the rail's web.
 7. Garden window 1,440 x 1,500 mm, skylight opening for 1.72 m², air hole of the hood high in the wall (x 360 to 860, z 2,075 to 2,295 mm), pipes of both climate units out through the rear wall behind each indoor unit.
 8. Leave at least 300 mm of wall between two openings. **The hood's air hole is only 180 mm from the front door's: the shell study has to say yes first.**
 
->! **NOT DRAWN YET:** The ladder points have a study's sketch with sizes, no released drawing. That the wall's edge holds them is not shown. Not drawn at all: the plate for the cupboards, fixings for gas pipes and entry steps. Nor the size of the lead holes with their sleeves.
+>! **STILL TO BE DRAWN:** The ladder points have a study's sketch with sizes, no released drawing. That the wall's edge holds them is still to be shown. Drawing missing completely: the plate for the cupboards, fixings for gas pipes and entry steps. Nor the size of the lead holes with their sleeves.
 
 **Hold point:** Openings, wall strips, inserts. **Limit:** Within 2 mm. Strips 300 mm or more, and no opening within 500 mm of the step. Pull one insert in twenty to the test load the engineer gives. (Source: DEC-027, DEC-031, reports/gate-2/escape-ladder-design.md)
 
@@ -93,10 +93,10 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 2. Do a dry run with the hoist and a clock first.
 3. Lay the elastic strip 50 mm wide with the 5 mm spacers. Lower the floor in one go, **without touching the fire floor.** Look through the 10 mm gap from both ends.
 4. Put in the fixed bolts at the one fixed place, as the released drawing of the neck joint shows it, then the back-up bolts in their lengthwise slots, only finger tight plus the lock nut's own drag.
-5. Do not load the floor until the glue has cured.
-6. **No bolt through any flange of neck, corner pieces or riser, nor of the rail from 2,300 to 5,000 mm behind the pin** (frame file). The older bolt pattern of DEC-031 breaks this. Until brackets on the webs are drawn, this step cannot start.
+5. Keep all load off the floor until the glue has cured.
+6. **No bolt through any flange of neck, corner pieces or riser, nor of the rail from 2,300 to 5,000 mm behind the pin** (frame file). The older bolt pattern of DEC-031 breaks this. This step has to wait until brackets on the webs are drawn.
 
->! **NOT DRAWN YET:** Floor bolts on brackets at the rails' webs instead of through the flanges.
+>! **STILL TO BE DRAWN:** Floor bolts on brackets at the rails' webs instead of through the flanges.
 
 >i The fixed place is where the neck meets the rail, so number and place of its bolts wait for the new neck joint (eight a side in the old study). The raised floor is a second panel (steps S11 and S8).
 
@@ -127,9 +127,9 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 1. Fit the two front legs at the foot of the neck, 2,350 mm behind the pin, and lock them before anything heavy lies on the neck. Take the two stands under the risers away only then.
 2. Glue the raised floor to the neck beams with the same elastic strip and bolts as the lower floor.
 3. Check its height and slope against the lower floor: the walls will stand on both.
-4. **No bolt through any flange of neck, corner pieces or riser, nor of the rail from 2,300 to 5,000 mm behind the pin** (frame file). The older bolt pattern of DEC-031 breaks this. Until brackets on the webs are drawn, this step cannot start.
+4. **No bolt through any flange of neck, corner pieces or riser, nor of the rail from 2,300 to 5,000 mm behind the pin** (frame file). The older bolt pattern of DEC-031 breaks this. This step has to wait until brackets on the webs are drawn.
 
->! **NOT DRAWN YET:** Bolts of the raised floor on brackets at the neck's webs.
+>! **STILL TO BE DRAWN:** Bolts of the raised floor on brackets at the neck's webs.
 
 **Hold point:** Strip, bolts, height, front legs. **Limit:** Strip 5 mm within 0.5. Height within 2 mm (ASSUMED). Front legs locked. Their rating is open: 52 kN (11,700 lb) each by the frame study, which no engineer has read. (Source: DEC-027, SAF-16, chassis/frame-v1.yaml)
 
@@ -161,7 +161,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 
 **Before it is covered:** Our own photograph or film. Inside angles and floor edge. Hidden by S5.
 
-## S5. Bring in what will not fit later {pagestep}
+## S5. Bring in what will be too big later {pagestep}
 
 **Time:** 18 person-hours (10 to 35), a guess. **People:** 2. **Skill:** careful beginner.
 
@@ -174,7 +174,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 * [Common hand tools]{Qty: 1, Cat: tool}
 
 1. Before the roof goes on, lift in the shower tray and walls, the drinking tank and the long furniture parts.
-2. Measure first whether each one can also leave again through the door, a window or the hatch. If it cannot, write that down as a design fault.
+2. Measure first whether each one can also leave again through the door, a window or the hatch. If it fails, write that down as a design fault.
 3. Cover everything.
 
 **Record point:** List of parts that can no longer be taken out. **Limit:** None, or a written reason. (Source: brief 9.1, replaceable)
@@ -197,7 +197,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 
 1. Join the lower front wall and the raised floor foam to foam.
 2. Glue the 2 mm doublers over the rounded step corner on both side walls.
-3. Make no hole within 500 mm of that corner, not even for a lamp.
+3. Keep every hole at least 500 mm from that corner, even one for a lamp.
 
 **Hold point:** Step corner. **Limit:** Doublers without a dull place. No opening within 500 mm. (Source: DEC-027, deck-shell.md)
 
@@ -223,10 +223,10 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 1. Clear the house. Nobody stands inside while the roof hangs.
 2. Lower the roof onto the walls in wet glue. Fit the angles outside, then inside.
 3. Glue the 100 mm firm foam curb round the skylight opening.
-4. Fit the roof anchor: an aluminium plate of 600 x 160 x 8 mm with one eye and ten M8 inserts, about 12 kg in all. **It is a leash for one person that stops them before the edge. It never catches a fall.**
-5. Work from a scaffold with a rail, not from the roof.
+4. Fit the roof anchor: an aluminium plate of 600 x 160 x 8 mm with one eye and ten M8 inserts, about 12 kg in all. **It is a leash for one person that stops them before the edge. It is too weak to catch a fall.**
+5. Work from a scaffold with a rail and stay off the roof.
 
-**Hold point:** Glue lines, sag, anchor. **Limit:** No gap. Roof back within 1 mm after sandbags of 200 kg on boards, laid from the scaffold (ASSUMED). Nobody walks on it. Anchor pulled on this roof to 22 kN from the scaffold, with the structural engineer's yes, no movement. Label beside it: leash only, one person, everyday ground straps on. (Source: shell study; SAF-29. SAF-26 asks for a railed platform for every roof task and for 22 kN at the leash's anchor. Whether plate and roof carry 22 kN is not calculated; without the pull the leash is not used)
+**Hold point:** Glue lines, sag, anchor. **Limit:** No gap. Roof back within 1 mm after sandbags of 200 kg on boards, laid from the scaffold (ASSUMED). Nobody walks on it. Anchor pulled on this roof to 22 kN from the scaffold, with the structural engineer's yes, no movement. Label beside it: leash only, one person, everyday ground straps on. (Source: shell study; SAF-29. SAF-26 asks for a railed platform for every roof task and for 22 kN at the leash's anchor. Whether plate and roof carry 22 kN is still to be calculated; without the pull the leash stays unused)
 
 ## S12. Rear hold-down bars {pagestep}
 
@@ -280,7 +280,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 
 **First finish:** S7.
 
->!! Large glass. A window that will not open in a fire.
+>!! Large glass. A window that stays shut in a fire.
 
 * [Windows with vacuum glass]{Qty: Some}
 * [Skylight, 1.72 m²]{Qty: 1}
@@ -293,12 +293,12 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 * [Gantry or two chain hoists, 1,000 kg, with a rated spreader beam]{Qty: 1, Cat: tool}
 
 1. Dry-fit every frame. Skylight: the glass sits 30 mm deep in its frame, vacuum pane outside. Windows and doors: thin triple glass, laminated side inside at garden and beds (window study).
-2. Bed the frame in glue, never metal to metal through the wall.
+2. Bed the frame in glue, metal kept apart from metal through the whole wall.
 3. Fit the outside screens, so that a screen over an escape window opens together with it.
 4. Bolt the two flush plates under each of the three windows, then post sockets and grab bars. Test every blind insert first. Photograph them before the trim.
 5. Open every escape window in the dark, from the bed, without power.
 
->! **NOT DRAWN YET:** Outside screens and the skylight's frame are not drawn. Ladder points: a study's sketch only.
+>! **STILL TO BE DRAWN:** Outside screens and the skylight's frame are still to be drawn. Ladder points: a study's sketch only.
 
 **Hold point:** Ways out. **Limit:** Each opens in 10 s with 89 N or less, passes an oval of 610 x 432 mm, screen included. (Source: SYS-011, SAF-40)
 

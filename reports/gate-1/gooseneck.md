@@ -24,7 +24,7 @@ House with everything it carries now, plus a rear guard and reflective tape. Fra
 | Planned load on the hitch | 13%, 1,304 lb | 13%, 1,356 lb | 19%, 2,063 lb | **19%, 2,162 lb** | 19%, 2,206 lb |
 | Swing left at 105 km/h, planned / a tenth of the cargo at the rear (limit 5%) | 0.7 / 0.9% | 1.3 / 1.8% | 0.0 / 0.1% | **0.6 / 0.7%** | 0.7 / 0.9% |
 | Guessed input sets that pass at 105 / 88 km/h | 92 / 100% | 79 / 100% | 100 / 100% | **99 / 100%** | 99 / 100% |
-| Tightest gap to the cab, 8 ft bed, level ground | not checked | not checked | 1,177 mm | **117 mm** | 117 mm |
+| Tightest gap to the cab, 8 ft bed, level ground | still to be checked | still to be checked | 1,177 mm | **117 mm** | 117 mm |
 
 **Scores,** 0 to 10, by judgement: safety 35%, space for people and food 25%, mass 25%, effort 15%.
 
@@ -36,7 +36,7 @@ House with everything it carries now, plus a rear guard and reflective tape. Fra
 | **C** | 8 | 7 | 4 | 4 | **6.2** |
 | D | 7 | 8 | 2 | 4 | 5.6 |
 
-**On these scores the bumper-pulls win, because of weight and effort.** C is chosen all the same: the owner pointed the project at a gooseneck, the bed gets its own place and the length stays. **It is not shown to be steadier:** the finished sway study found no gain from the shape itself, and the bumper-pulls were not run through that tougher test. Until they are, the choice is open. **Switch to E if** about 150 kg cannot be cut, if the raised part cannot get a second way out, if standing floor matters more than a separate bed area, or if no suitable truck is wanted. Switching costs little until the CAD is drawn.
+**On these scores the bumper-pulls win, because of weight and effort.** C is chosen all the same: the owner pointed the project at a gooseneck, the bed gets its own place and the length stays. **It is still to be shown to be steadier:** the finished sway study found no gain from the shape itself, and the bumper-pulls were not run through that tougher test. Until they are, the choice is open. **Switch to E if** about 150 kg cannot be cut, if the raised part cannot get a second way out, if standing floor matters more than a separate bed area, or if no suitable truck is wanted. Switching costs little until the CAD is drawn.
 
 ## The chosen trailer
 
@@ -56,7 +56,7 @@ House with everything it carries now, plus a rear guard and reflective tape. Fra
 **The 15% that makers allow is not enough here:** 5.5% of the swing is left at 105 km/h, over the limit.
 **Clearance on uneven ground:** the 117 mm to the cab is gone when truck and house tilt about 7 degrees toward each other, and the neck meets the tailgate at about 6 degrees. These angles need a warning, and a check on ramps.
 **In a tight turn** the truck's rear corner passes 590 mm from the lower front wall, about 240 mm from a climate unit 350 mm deep.
-**Parked:** by the reviewer's sum the house does not tip forward with 400 kg of people over the pin; the front legs then carry about 2,190 kg. The legs' rating, side stability and wind are not checked. **Nobody may use the raised part before the legs are down.**
+**Parked:** by the reviewer's sum the house does not tip forward with 400 kg of people over the pin; the front legs then carry about 2,190 kg. The legs' rating, side stability and wind are still to be checked. **Nobody may use the raised part before the legs are down.**
 
 ## What the truck must have
 
@@ -74,7 +74,7 @@ House with everything it carries now, plus a rear guard and reflective tape. Fra
 
 **One example that fits on paper:** a 2025 Ford F-350 with single rear wheels, crew cab, 4x4, 8 ft box and diesel. Ford lists 20,900 lb or more for a gooseneck, a gross rating of 11,499 to 12,400 lb and a largest payload of 2,954 to 3,807 lb depending on the tyres (SOURCED, Ford 2025 RV and Trailer Towing Guide). Options lower the payload, so read the door sticker. **Many F-250s fall short:** their gross rating in the same tables is mostly 10,000 to 11,400 lb.
 
-**Electric pickups.** The owner has said this no longer limits the design (project chat, 2026-12-24). What was found: Ford writes that fifth-wheel towing "is not recommended for Raptor or Lightning models" (SOURCED, same guide). Rivian's 2025 owner's guide rates only trailers on a hitch, up to 11,000 lb, and never mentions a gooseneck (SOURCED). No gooseneck rating was found for a Silverado EV, Sierra EV or Cybertruck, but their makers' pages could not be opened. **None of this changes the rule that the truck must be rated for the load.** The brief's range targets with an electric truck are not met by this choice.
+**Electric pickups.** The owner has said this no longer limits the design (project chat, 2026-12-24). What was found: Ford writes that fifth-wheel towing "is not recommended for Raptor or Lightning models" (SOURCED, same guide). Rivian's 2025 owner's guide rates only trailers on a hitch, up to 11,000 lb, and never mentions a gooseneck (SOURCED). No gooseneck rating was found for a Silverado EV, Sierra EV or Cybertruck, but their makers' pages could not be opened. **None of this changes the rule that the truck must be rated for the load.** The brief's range targets with an electric truck are unmet by this choice.
 
 ## What it means for the floor plan
 
@@ -141,6 +141,6 @@ The separate sway study adds wind gusts, a passing truck and a short-bed truck. 
 
 ## What this does not cover
 
-The corner between neck and lower frame, in detail; it is the most loaded joint and is only a weight allowance here. **Twist and side bending of the neck:** by hand, 0.5 g sideways at the pin bends it by about 11 to 13 kNm. The push of the house in braking. The hanger, bolts and axle tube at the new load. Braking in a turn, wind, slopes and bumps between truck and neck. The unloaded house standing on its landing jacks, with the raised part hanging free. How the shell bends at the step. The truck's own frame. Moisture, heat and food in the new shape. The battery box of floor plan C, which sits over the front axle's travel. No licensed engineer has seen this, and nothing was built or measured.
+The corner between neck and lower frame, in detail; it is the most loaded joint and is only a weight allowance here. **Twist and side bending of the neck:** by hand, 0.5 g sideways at the pin bends it by about 11 to 13 kNm. The push of the house in braking. The hanger, bolts and axle tube at the new load. Braking in a turn, wind, slopes and bumps between truck and neck. The unloaded house standing on its landing jacks, with the raised part hanging free. How the shell bends at the step. The truck's own frame. Moisture, heat and food in the new shape. The battery box of floor plan C, which sits over the front axle's travel. A licensed engineer still has to see this, and everything is still to be built and measured.
 
 **Next:** cut about 170 kg, the interior layout on this shape, the sway study, then a 3D frame model of the neck corner and new CAD.

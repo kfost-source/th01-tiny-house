@@ -8,7 +8,7 @@
 
 Hello,
 
-We are designing a one-off tiny house on a road trailer, in which two people sleep. We are considering [number] of your [battery], in two halves of 48 V, each lying in a closed tray under the floor. A steel pipe for each tray would lead gas above the roof if a cell fails. Nothing has been bought. Before we choose, a fire engineer will need answers to these questions. "We don't know" and "we don't allow this" are useful answers.
+We are designing a one-off tiny house on a road trailer, in which two people sleep. We are considering [number] of your [battery], in two halves of 48 V, each lying in a closed tray under the floor. A steel pipe for each tray would lead gas above the roof if a cell fails. Everything is still to be bought. Before we choose, a fire engineer will need answers to these questions. "We don't know" and "we don't allow this" are useful answers.
 
 **Fire test**
 

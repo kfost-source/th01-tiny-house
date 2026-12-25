@@ -24,7 +24,7 @@ CALCULATED by `sim/legal-sizes/sizes.py` from `params/th01.yaml`. The truck is A
 | Body width | 2,420 mm, 7.94 ft | same | same |
 | Roof above the road, without roof equipment | 3.40 m, 11.2 ft | same | same |
 | Outside area, deck counted | 20.8 m², 224 ft² | 18.4 m², 198 ft² | 19.4 m², 208 ft² |
-| Sleeping place | deck, 1,377 mm high | same | main floor, not drawn yet |
+| Sleeping place | deck, 1,377 mm high | same | main floor, still to be drawn |
 
 ## Side by side
 
@@ -74,7 +74,7 @@ The bumper hitch load, 1,625 to 1,875 lb at 12,500 lb, is under the 2,500 lb of 
 - **Federal:** the commercial licence starts at 26,001 lb combined with a trailer over 10,000 lb, and only in commerce. Private trips are outside it unless a state extends it. See [legal-path.md](legal-path.md#above-10000-lb-and-as-a-gooseneck).
 - **California today:** a police bulletin of 2020-07-10 puts bumper-pulls and goosenecks over 10,000 lb under a non-commercial Class A licence. A gooseneck is **not** a "fifth-wheel travel trailer", because that needs a kingpin. Visitors: the bulletin accepts a home licence up to 26,000 lb combined, but other police papers differ, see [truck and licence](truck-and-licence.md#licence-by-state).
 - **California later:** [SB 287](https://legiscan.com/CA/text/SB287/id/2436320) lets a Class C driver with an extra written test tow a trailer of 10,001 to 15,000 lb on a bed-mounted gooseneck or a kingpin, unpaid and used **exclusively for recreation**. A bumper-pull is not included. [SB 128 of 2025](https://legiscan.com/CA/text/SB128/id/3259904) moved the start from 2027 to 2029.
-- **California from 2027-01-01:** a new section 12804.12 ([SB 287, section 4](https://legiscan.com/CA/text/SB287/id/2436320)) allows the restricted Class A for any trailer over 10,000 lb, whatever the hitch, if it is unpaid and "used exclusively for recreational purposes". Carrying property or people's living space is allowed. We found no later change to it, and we have not seen the state's own code page.
+- **California from 2027-01-01:** a new section 12804.12 ([SB 287, section 4](https://legiscan.com/CA/text/SB287/id/2436320)) allows the restricted Class A for any trailer over 10,000 lb, whatever the hitch, if it is unpaid and "used exclusively for recreational purposes". Carrying property or people's living space is allowed. We found no later change to it, and we still have to see the state's own code page.
 - **Others, by a trade table of 2017:** North Carolina has its own rule above 10,000 lb, and Nevada wants an endorsement. Most others start near 26,000 lb.
 
 **What follows:** a house used as a permanent home may not count as used exclusively for recreation. That touches all three trailers from 2027. An ordinary Class A may then be the only way, which is our inference. Ask the licence office before driving there.
@@ -96,7 +96,7 @@ The bumper hitch load, 1,625 to 1,875 lb at 12,500 lb, is under the 2,500 lb of 
 - **Area:** all three stay under 40 ft and 320 ft² (federal) and 400 ft² (Maine, Idaho fifth-wheels), with the deck counted in full.
 - **RV papers:** we found no least headroom. Sleeping-only places such as fifth-wheel upper decks are left out of their "loft" definition. So use the deck only for sleeping.
 - **House rules:** a room to live in needs 2,032 mm in the tiny-house appendix. The deck can only be a sleeping loft and never adds to the living area.
-- **One readable set of loft rules,** [Washington's](https://lawfilesext.leg.wa.gov/Law/WACArchive/2021/htm/WAC%20%2051%20%20TITLE/WAC%20%2051%20-%2051%20%20CHAPTER/WAC%20%2051%20-%2051%20-0327.htm), 2021 archive: 35 to 70 ft², at least 5 ft each way, 3 ft of height along the way in and out, a guard of 36 in or half the clear height, and an escape window in the roof with its edge at most 44 in above the loft floor. Our deck has 5.4 m², 58 ft², and enough height. The guard would be about 690 mm. The roof window is not drawn.
+- **One readable set of loft rules,** [Washington's](https://lawfilesext.leg.wa.gov/Law/WACArchive/2021/htm/WAC%20%2051%20%20TITLE/WAC%20%2051%20-%2051%20%20CHAPTER/WAC%20%2051%20-%2051%20-0327.htm), 2021 archive: 35 to 70 ft², at least 5 ft each way, 3 ft of height along the way in and out, a guard of 36 in or half the clear height, and an escape window in the roof with its edge at most 44 in above the loft floor. Our deck has 5.4 m², 58 ft², and enough height. The guard would be about 690 mm. The roof window is still to be drawn.
 - **Bumper-pull:** all floor has full height, so none of this applies.
 
 ## Ways out of the deck
@@ -132,7 +132,7 @@ Nobody should ride in any of the three. Rules for passengers differ by state and
 
 One-off trailers need receipts, photos, usually an inspection and a state number. [Texas](https://prod-origin.txdmv.gov:443/sites/default/files/body-files/Assembled_Trailers_Information_Sheet.pdf) wants an inspection report above 7,500 lb. Connecticut decides case by case from 10,000 lb. Maine wants a certificate of origin for a tiny home. None of the pages named a gooseneck. A bought chassis with its own papers is simpler for all three.
 
-## Not read, or read only in part
+## Still to be read, or read only in part
 
 - NFPA 1192 as published, including chapter 7 on tanks and toilets. RVIA's own rules.
 - California's own code pages, and what its licence office will accept from 2027. How Louisiana treats house trailers.
@@ -146,5 +146,5 @@ Most pages were read through a tool that returns summaries and short quotes, som
 ## Checks
 
 - `python3 sim/legal-sizes/sizes.py` gives the sizes above, saved in `sim/legal-sizes/results.txt`.
-- **Separate review, 2026-12-24:** seven findings, all acted on. It corrected Louisiana (the tongue is not counted), found California's 2027 rule, softened the claim about the RV draft, and widened the drag figure. The author opened the Louisiana definition, the rule book and SB 287 again before changing them. The reviewer could not confirm the oval, the 89 N, the coupler or the chain passages. It did not check other states, titles, heater, tank, anchors or loft rules. The corrections were not reviewed again.
+- **Separate review, 2026-12-24:** seven findings, all acted on. It corrected Louisiana (the tongue is left out of the count), found California's 2027 rule, softened the claim about the RV draft, and widened the drag figure. The author opened the Louisiana definition, the rule book and SB 287 again before changing them. The reviewer could not confirm the oval, the 89 N, the coupler or the chain passages. It did not check other states, titles, heater, tank, anchors or loft rules. The corrections still need a second review.
 - Two letters of the federal agency count the tongue in the 30 ft for side lamps: [1994](https://www.nhtsa.gov/node/60181) and [1993](https://www.nhtsa.gov/node/87296), as read by the reviewer.

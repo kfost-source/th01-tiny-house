@@ -1,6 +1,6 @@
 # Network of the house
 
-**Concept. Nothing is bought or built.** The plan is one file, [plan.yaml](plan.yaml). [firewall.py](firewall.py) turns it into the rules of the router ([router.nft](router.nft)) and of the home server ([server.nft](server.nft)). Who might attack and how: [threat-model.md](../../safety/threat-model.md). Results: [network-security.md](../../reports/gate-3/network-security.md).
+**Concept. Everything is still to be bought and built.** The plan is one file, [plan.yaml](plan.yaml). [firewall.py](firewall.py) turns it into the rules of the router ([router.nft](router.nft)) and of the home server ([server.nft](server.nft)). Who might attack and how: [threat-model.md](../../safety/threat-model.md). Results: [network-security.md](../../reports/gate-3/network-security.md).
 
 ## Picture
 
@@ -95,7 +95,7 @@ For 30 days without help:
 | OpenWrt One | yes, board too | needs a USB-C converter | no, extra box | 2, needs a switch | second start chip, cannot be spoilt by an update | 3.5 |
 | Teltonika RUT241 | partly | straight, 9 to 30 V | yes | 2 | maker's file | 2.9 |
 
-RUTX11: 456 g, 115 x 95 x 44 mm ([datasheet](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8871/rutx11-datasheet.pdf)), 3.5 W idle to about 12 W ([maker's table](https://wiki.teltonika-networks.com/view/RUTX11_Power_Consumption)), $366 at [one shop](https://gridconnect.com/products/teltonika-rutx11-cat6-industrial-cellular-router-with-dual-sim-and-wi-fi) SOURCED. The [OpenWrt One](https://www.cnx-software.com/2024/10/02/buy-openwrt-one-wifi-6-router-filogic-820-soc/) was $89 at launch SOURCED. Scores ASSUMED: rules 30%, few boxes 25%, way back 20%, open 15%, cost 10%. **Not bought, and these rules have never run on either.** Whether RutOS takes an nftables file as it is, is UNKNOWN: if it does not, take the OpenWrt One with a switch and a phone modem.
+RUTX11: 456 g, 115 x 95 x 44 mm ([datasheet](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8871/rutx11-datasheet.pdf)), 3.5 W idle to about 12 W ([maker's table](https://wiki.teltonika-networks.com/view/RUTX11_Power_Consumption)), $366 at [one shop](https://gridconnect.com/products/teltonika-rutx11-cat6-industrial-cellular-router-with-dual-sim-and-wi-fi) SOURCED. The [OpenWrt One](https://www.cnx-software.com/2024/10/02/buy-openwrt-one-wifi-6-router-filogic-820-soc/) was $89 at launch SOURCED. Scores ASSUMED: rules 30%, few boxes 25%, way back 20%, open 15%, cost 10%. **Still to be bought, and these rules still have to run on either.** Whether RutOS takes an nftables file as it is, is UNKNOWN: if it does not, take the OpenWrt One with a switch and a phone modem.
 
 **Power (SOURCED parts, CALCULATED sum):** server 1.7 to 3 W ([datasheet](https://green.home-assistant.io/resources/Green_v1.1_Datasheet.pdf)), router 3.5 to 12, Starlink Mini 25 to 40 ([sheet](https://starlink.com/public-files/specification_sheet_mini.pdf)): 30 to 55 W. The electrical design counts 45 W for server and Starlink. **The router was missing there.** Switching Starlink off from 23 to 6 h saves about 0.23 kWh a day (7 h at 32 W); the phone network carries the messages meanwhile. The newer Mini 2 is given as 19 W on average ([sheet](https://starlink.com/public-files/specification_sheet_mini2.pdf)) SOURCED.
 

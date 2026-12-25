@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 # Weights found that differ from the list
 
-Read on public product pages on 2026-12-25 for [candidates.md](candidates.md). kg. Nothing is chosen, so **nothing here is booked.** For the weight study to judge.
+Read on public product pages on 2026-12-25 for [candidates.md](candidates.md). kg. Everything is still to be chosen, so **nothing here is booked.** For the weight study to judge.
 
 | Line | Product read | Found | List counts | Difference if taken |
 | --- | --- | --- | --- | --- |

@@ -1,10 +1,10 @@
 # Electrical safety: frost charging, earth faults, lamp and heater locks
 
-2026-12-25, reviewed once by someone other than the author: 10 findings, acted on; the corrections were not reviewed again. Written by the electrical side in answer to the fault study of charging (`charge-faults.md`, safety coverage branch) and to two reviews of [DEC-024](../../decisions/DEC-024.md). **Paper only: logic, hand sums and makers' sheets. Nothing is bought, built or tested, and no electrical code was read.** A licensed electrician must review all of it.
+2026-12-25, reviewed once by someone other than the author: 10 findings, acted on; the corrections still need a second review. Written by the electrical side in answer to the fault study of charging (`charge-faults.md`, safety coverage branch) and to two reviews of [DEC-024](../../decisions/DEC-024.md). **Paper only: logic, hand sums and makers' sheets. Everything is still to be bought, built and tested, and no electrical code was read.** A licensed electrician must review all of it.
 
 **Result**
 
-- **SAF-02 (no charging of a frozen battery) can be met on paper by a simpler arrangement than the 17 extra parts.** It is not met until three bench tests are done.
+- **SAF-02 (no charging of a frozen battery) can be met on paper by a simpler arrangement than the 17 extra parts.** It is unmet until three bench tests are done.
 - **SAF-09 (no electric shock):** every circuit now has an answer or is marked open. **Six are open.**
 - **Garden lamps on 120 V and the emergency heater fit the inverters only with the locks below.**
 
@@ -63,9 +63,9 @@ Troubleshooting guide of the LifePower4, SOURCED: charge 0 to 50 °C, discharge 
 
 ### Charging a battery that is too hot
 
-**Open, added 2026-12-25:** the battery locker was later found to reach 43.6 °C, not 36.9 to 40.0. The hot switches at 40 to 42 °C would then stop the battery on such a day.
+**Open, added 2026-12-25:** the battery locker was later found to reach 43.6 °C instead of 36.9 to 40.0. The hot switches at 40 to 42 °C would then stop the battery on such a day.
 
-Added 2026-12-25, reviewed once; the corrections are not reviewed. Until now **nothing without software stopped charging at 45 °C.** The pack stops itself only above **70 °C** (again below 60) and stops discharging above 75 °C (troubleshooting guide, protection table, SOURCED). The controls' program allowed 50 °C.
+Added 2026-12-25, reviewed once; the corrections still need a review. Until now **nothing without software stopped charging at 45 °C.** The pack stops itself only above **70 °C** (again below 60) and stops discharging above 75 °C (troubleshooting guide, protection table, SOURCED). The controls' program allowed 50 °C.
 
 - **Two hot switches per half, of different kinds:** H1 electronic, with a probe on every pack, the hottest counts; H2 a bimetal switch **on every pack, all in a row**. **H1 sits in loop 1, H2 in loop 2,** in line with the frost switches. So each opens a different stop at every charger: solar, inverter/charger, truck. The two loops run in separate cables with separate plugs, so one crushed cable cannot bridge both.
 - **Nothing opens above 42 °C:** 45, less 2 for a cell's core and 1 for the place of the probe. **And nothing should open below 38.7 °C,** which the cooled box reaches in the hard case with 45 mm of foam at the sides and 30 below; 36.9 in a heat-wave week, 40.0 if the rooms stand at 30 °C (battery cooling study, third review, CALCULATED). We did not read the makers' sheets again:
@@ -139,7 +139,7 @@ How the house is earthed: one bar on the frame; battery minus joined to it once;
 | **Alarm battery, diesel heater's battery, 12 V** | Short | under 1 V | Overcurrent | fuse time | Own fuse at each battery | Yes |
 
 - **The bond is the most important part.** If it breaks, nothing on 120 V trips until somebody touches the metal; then the 5 mA breakers are the only guard, and on the solar side there is none. **Test before each season: under 0.1 ohm from every metal case to the bar.**
-- **Not worked out:** two faults at once, lightning, and corrosion of the frame through the shore earth.
+- **Still to be worked out:** two faults at once, lightning, and corrosion of the frame through the shore earth.
 
 ## 3. Garden lamps on 120 V
 
@@ -196,13 +196,13 @@ How the house is earthed: one bar on the frame; battery minus joined to it once;
 | Free in front: bedding, curtains, furniture | 0.9 m | 0.9 m, so straight down |
 | To the ceiling | A clearance of 254 mm is stated | Mounted on it, 70 mm deep |
 | To a wall | "Away from the sides", no figure | 305 mm |
-| Power | 1,000 W at 120 V not confirmed in the manual read | 1,250 W, 10.7 A at 120 V, own circuit of 15 A or more |
-| Weight | not stated | 1.7 kg |
-| Bedrooms, trailers | not stated | not stated. **"Supplemental heat", not a main heat source** |
+| Power | 1,000 W at 120 V still to be confirmed in the manual read | 1,250 W, 10.7 A at 120 V, own circuit of 15 A or more |
+| Weight | unstated | 1.7 kg |
+| Bedrooms, trailers | unstated | unstated. **"Supplemental heat", not a main heat source** |
 
 - **Under the ceiling at 2.17 m with 40 mm above, blowing forward into the bed space: not allowed for either.** The wall type needs more room above it. The ceiling type must sit on the ceiling and blows down.
 - **What works there: the ceiling type, screwed to a level ceiling in front of the bed space,** 305 mm from any wall or panel, with nothing that burns within 0.9 m below it and the curtain well to the side. It does not blow at the bed. **The climate study must say if that still warms the sleepers.**
-- **On the rear wall over the window: the wall type, only with its top 254 mm under the ceiling** and no blind, curtain or cable near its sides or within 0.9 m in front. **A blind in the window just below is not shown to be allowed: use a shade outside or between the panes there.**
+- **On the rear wall over the window: the wall type, only with its top 254 mm under the ceiling** and no blind, curtain or cable near its sides or within 0.9 m in front. **A blind in the window just below is still to be shown to be allowed: use a shade outside or between the panes there.**
 - **Both makers' texts leave sleeping next to it, and trailers, unanswered.** An electrician must accept it.
 
 **Weight:** heaters about 5 kg, wiring, breakers, contactor, relays and alarm about 4 kg, ASSUMED. The 1.5 kg plug-in heater goes. **Net about 7.5 kg.**
@@ -230,7 +230,7 @@ The full report is not public. The tester's two-page [summary](https://eg4electr
 
 Added 2026-12-25, reviewed once, corrected since. The lead and mount are now worked on as a task of their own; this is what we have. 116 V direct current through a wet body can kill. **What our panel's sheet says (SOURCED, [Sunman SMF430F](https://www.vvsg.be/system/files/2025-02/SMF430F-12X12UW.pdf)):** frameless, 2 mm thick, application class A, junction box IP68. Class A in the panel standard goes with double insulation (class II; found by search, the standard is unread). **So there is no frame to earth. The weak spots are the lead, the plugs, a cut panel, and a metal backing if we give it one.** The earlier wording "116 V on the panel's frame" was wrong for this panel.
 
-**Which voltage is safe when wet?** A [summary of the international limits](https://www.ieee802.org/3/ad_hoc/PDCC/public/2021/ES1_LPS_SELV_1_0821.pdf) gives 60 V direct current in dry places without large contact and **15 V everywhere else.** For US rules 30 V when wet is quoted. **Not settled: neither was read in the original.** We use 15 V until then.
+**Which voltage is safe when wet?** A [summary of the international limits](https://www.ieee802.org/3/ad_hoc/PDCC/public/2021/ES1_LPS_SELV_1_0821.pdf) gives 60 V direct current in dry places without large contact and **15 V everywhere else.** For US rules 30 V when wet is quoted. **Still to be settled: neither was read in the original.** We use 15 V until then.
 
 | Fix | Does it work? | Cost |
 | --- | --- | --- |
@@ -244,7 +244,7 @@ Added 2026-12-25, reviewed once, corrected since. The lead and mount are now wor
 
 **The earth-fault trip must also stop the signal of the shutdown units,** or the panels stay live behind the open contactors. **And no ground panels are connected while the house is on shore power,** until the guard against a miswired post is chosen.
 
-**Parts found by search, sheets not read in full:** a [two-wire 6 mm² cable, 600/1000 V, with an aluminium foil screen and a drain wire](https://www.hugheselectronics.co.uk/images/gallery/Power/21-DC-2x06MM-S-LSZH%20rev5.pdf); sunlight and burial are not stated, and foil is weaker than a braid. Plugs whose check contact opens first exist in [industrial ranges](https://bals.com/en/news-and-knowledge/lexicon/pilot-contact); that maker says the common 16 and 32 A type may not have one. No complete set was found.
+**Parts found by search, sheets not read in full:** a [two-wire 6 mm² cable, 600/1000 V, with an aluminium foil screen and a drain wire](https://www.hugheselectronics.co.uk/images/gallery/Power/21-DC-2x06MM-S-LSZH%20rev5.pdf); sunlight and burial are unstated, and foil is weaker than a braid. Plugs whose check contact opens first exist in [industrial ranges](https://bals.com/en/news-and-knowledge/lexicon/pilot-contact); that maker says the common 16 and 32 A type may not have one. No complete set was found.
 
 **Before the rule can be lifted:** the maker's word that the panel may lie on wet ground and is class II; a screened lead of the right type found; a trial in which a wet, cut lead never shows more than 15 V to earth; an electrician's acceptance.
 
@@ -252,7 +252,7 @@ Added 2026-12-25, reviewed once, corrected since. The lead and mount are now wor
 
 ## 8. The voltage peak
 
-Added 2026-12-25. A review rejected the first fix; **the new one below is not reviewed.** CALCULATED; the bus capacitance of 5 to 50 mF and the controllers' speed are ASSUMED.
+Added 2026-12-25. A review rejected the first fix; **the new one below still needs a review.** CALCULATED; the bus capacitance of 5 to 50 mF and the controllers' speed are ASSUMED.
 
 **When:** a half's main fuse, contactor or a main joint opens while solar gives 60 A and shore 30 A, 90 A in all, and little is switched on. A fuse that blows on a short is the milder case, because the short holds the bus down.
 
@@ -270,9 +270,9 @@ Added 2026-12-25. A review rejected the first fix; **the new one below is not re
 | Contactor coil, 48 V: plain type / type with electronics | **64 V** / 95 V (SOURCED, Gigavac sheet) |
 | Inverter/charger, both functions | 66 V (SOURCED) |
 | 48 to 24 V converter | 70 V (from the fault study) |
-| Truck charger | Set at 60 V at most; what its output may see is not stated |
-| Solar controller, battery side | **Not found** in its manual |
-| Lamps, warmers, gas detector, relays | Not chosen |
+| Truck charger | Set at 60 V at most; what its output may see is unstated |
+| Solar controller, battery side | **Still to be found** in its manual |
+| Lamps, warmers, gas detector, relays | Still to be chosen |
 
 **So one peak can take a half's inverter, 24 V supply and lamps together.** The other half is not joined and lives on.
 
@@ -289,7 +289,7 @@ Added 2026-12-25. A review rejected the first fix; **the new one below is not re
 | Ordinary surge diodes | no | no | A type that rests at 60 V lets well over 66 V through |
 | **Clamp on the bus: a fast switch that puts a resistor across it** | **about 63 V** | **about 63 V** | **Recommended.** Needs no battery and is no way into one. About 1.5 kg per half, ASSUMED |
 
-**The clamp, CALCULATED on ASSUMED values, reviewed once; the corrections below are not reviewed.** It closes at 60.5 V ± 0.5, above the 58.5 V relay and the packs' own 60.0. 0.5 ohm takes 121 A at that voltage, more than the 90 A that can come. With 0.05 ms to act and 5 mF on the bus the voltage climbs 0.9 V more, and 1 V is allowed for the wiring: **62.9 V at most, 3.1 V under the limit.** At 0.2 ms it would be 65.6 V, too much, so **the speed must be proven.** It works for about a tenth of a second, until the chargers have stopped.
+**The clamp, CALCULATED on ASSUMED values, reviewed once; the corrections below still need a review.** It closes at 60.5 V ± 0.5, above the 58.5 V relay and the packs' own 60.0. 0.5 ohm takes 121 A at that voltage, more than the 90 A that can come. With 0.05 ms to act and 5 mF on the bus the voltage climbs 0.9 V more, and 1 V is allowed for the wiring: **62.9 V at most, 3.1 V under the limit.** At 0.2 ms it would be 65.6 V, too much, so **the speed must be proven.** It works for about a tenth of a second, until the chargers have stopped.
 
 - **Its first closing latches all chargers off** until a person resets it, with a relay that falls without power and stays fallen, so a collapsing bus cannot clear it. Without that, the clamp pulls the bus down, the 58.5 V relay sees "normal" and lets the chargers back.
 - **It opens again at 57 V,** and the second clamp closes 0.5 V above the first. Else they chatter thousands of times a second, or pull the bus to 22 V together. With the higher one alone the peak is 63.4 V, 2.6 under the limit, **a little less than the 3 V we want.**
@@ -309,7 +309,7 @@ Added 2026-12-25. A review rejected the first fix; **the new one below is not re
 
 ## 9. Shock from the house itself (HZ-59)
 
-Added 2026-12-25, **reviewed once by a separate reviewer; the corrections since are not reviewed.** CALCULATED on ASSUMED resistances (0.05 ohm for one earth link, 1,000 ohm for a dry body, 500 for a wet one): `electronics/power/bond.py`. An electrician must judge.
+Added 2026-12-25, **reviewed once by a separate reviewer; the corrections since still need a review.** CALCULATED on ASSUMED resistances (0.05 ohm for one earth link, 1,000 ohm for a dry body, 500 for a wet one): `electronics/power/bond.py`. An electrician must judge.
 
 **Is the 122 V right? Yes, and there are five different cases.**
 
@@ -345,7 +345,7 @@ Added 2026-12-25, **reviewed once by a separate reviewer; the corrections since 
 6. **For case D: no solar lead within reach has only its own insulation.** Roof leads come down inside the wall or in **closed metal pipe joined to the frame,** down to the box of the contactors, with no plug on the way. **The pipe is joined to the frame at both ends,** because a chafed wire in a pipe whose joint has failed would make the pipe itself live. Lining at every cut edge. Whatever cuts into them meets earthed metal first, so the fault becomes the short of the table below and the 0.3 A device sees it. Shutdown units on the roof stay.
 7. **An insulation test each morning, before the contactors close.** Then the panels are not yet joined to the battery, so a leak from either wire to the frame can be measured. Under a set limit the contactors stay open. It finds a lead that was damaged the day before or is lying in the wet; **it does not see one that is cut while the sun shines,** because with battery minus earthed no insulation tester can work then. Many grid inverters do such a test at start (from memory, unread). **No separate device for our contactors was looked for yet: OPEN.**
 8. **A second, much finer earth-fault sensor round each half's pair of solar wires, about 30 mA,** acting on both solar contactors. With the link whole, the current through a person comes back through the link and not through the solar minus wire, so the pair is out of balance by 100 to 244 mA. **Opening the contactors then breaks that loop at once, also in cases D and E.** This is the only part here that protects a person who already touches the wire. It does not help someone who holds plus and minus together, or a lead with both wires cut in a puddle. **OPEN: no product chosen; its speed and false trips from the panels' own leakage in rain must be proven.** The 30 mA is from memory, unread.
-9. **The solar contactors of the roof rows move up to where the roof leads enter the house.** They open both wires at once after a trip (time ASSUMED, not read). Only the short piece on the roof then stays live for the up to 30 s of the shutdown units. **The ground rows join behind that place, so they need a pair of their own for each half:** four more contactors, about 1.7 kg. Faster shutdown units alone would not do, because one that fails leaves its panel's 61 V.
+9. **The solar contactors of the roof rows move up to where the roof leads enter the house.** They open both wires at once after a trip (time ASSUMED, still to be read). Only the short piece on the roof then stays live for the up to 30 s of the shutdown units. **The ground rows join behind that place, so they need a pair of their own for each half:** four more contactors, about 1.7 kg. Faster shutdown units alone would not do, because one that fails leaves its panel's 61 V.
 10. **Rule for work at the roof, snow clearing too:** solar off, wait one minute, look at every lead before touching metal, no work at a damaged one. Clear snow from the ground or a dry ladder with a tool that does not conduct.
 
 **Shown with one fault and one failed protection**
@@ -383,11 +383,11 @@ Drawing: `python electronics/power/alarm_supply.py`. Concept, no part chosen.
 - **Test before every night on shore power:** heaters on, open the house's main shore breaker, both sirens must sound.
 - **Energy, CALCULATED on ASSUMED values:** alarm battery 168 Wh for 72 hours with 4 hours of siren, 197 Wh there when aged with 24 Ah. Bed alarm 34 of 49 Wh.
 - **Both batteries are lithium iron phosphate, indoors, with two frost switches in a row in each charging lead.**
-- **Not solved:** siren loudness at the bed through a closed door; a failed half B stops the refrigerant sensor and so sounds siren 2, and how that is silenced without hiding real gas; the relays' listing for 120 V.
+- **Still to be solved:** siren loudness at the bed through a closed door; a failed half B stops the refrigerant sensor and so sounds siren 2, and how that is silenced without hiding real gas; the relays' listing for 120 V.
 
 ## 11. A switch that lets the room unit follow the fuller half
 
-The whole-house simulation (provisional, not reviewed) finds that in a Phoenix heat wave half A falls to 11% while B stays above 73%, and that both stay above about 41% if the room unit follows the fuller half. **Judgement: yes, it can be built, for the room unit alone, not for the garden machines.**
+The whole-house simulation (provisional, review still due) finds that in a Phoenix heat wave half A falls to 11% while B stays above 73%, and that both stay above about 41% if the room unit follows the fuller half. **Judgement: yes, it can be built, for the room unit alone, not for the garden machines.**
 
 - **Parts:** two two-pole contactors with a mechanical lock between them, live and neutral switched together, one fed from each inverter. While one is closed or welded the other cannot close. This is a common arrangement for reversing motors and for transfer switches; **no type is chosen and no sheet was read.** The small 30 A change-over relays we looked at state neither a lock nor a motor rating.
 - **Never under load:** the unit is stopped first, then change over, then at least 10 minutes of rest for its compressor. The simulation (its review still running) uses 20 points of difference, above 45% and 30 minutes apart. In the Phoenix week it holds the rooms at 27.3 instead of 30.0 °C and the lower half at 41 instead of 11%.

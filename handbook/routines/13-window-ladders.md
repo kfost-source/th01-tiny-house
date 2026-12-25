@@ -1,6 +1,6 @@
 # WINDOW LADDERS
 
-> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
 
 **Nobody has climbed these ladders. Without a ladder at both bed windows nobody sleeps here.***† <!-- SAF-40, M-53 -->
 
@@ -17,13 +17,13 @@
 | 88¼ to 94 in (2.24 to 2.39 m) | **Both out,** both pins through |
 | Anything else | **Nobody sleeps here.** Dig, or find another place |
 
-- [ ] **Never one foot in and one out.** Both show the same color. <!-- SAF-40 -->
+- [ ] **Both feet in, or both feet out.** Both show the same color. <!-- SAF-40 -->
 - [ ] Hang the ladder. Two latches click, pins in, **pull up hard at both rails:** nothing lifts.* <!-- SAF-40 -->
-- [ ] Middle of the foot plate **28 to 47 in (0.70 to 1.20 m) from the wall.** Nearer or farther: wrong setting, do not use it.* <!-- SAF-40 -->
+- [ ] Middle of the foot plate **28 to 47 in (0.70 to 1.20 m) from the wall.** Nearer or farther: wrong setting, using it is forbidden.* <!-- SAF-40 -->
 - [ ] **On a lawn, short and green only: a board 2 by 2 ft (0.6 x 0.6 m) under each foot plate.** Dry grass: nobody sleeps here. Level from side to side.* <!-- SAF-40 -->
 - [ ] Window opens fully over the ladder. Posts to hold on to in their sockets.† <!-- SAF-40, M-53 -->
 - [ ] Two people on the lowest rung, bounce. It sinks more than ¼ in (5 mm): dig, or nobody sleeps here.* <!-- SAF-40 -->
-- [ ] Everybody who will sleep here climbs down it once, somebody beside it, never under it. <!-- SAF-40, SYS-011 -->
+- [ ] Everybody who will sleep here climbs down it once, somebody beside it, always clear of the space below it. <!-- SAF-40, SYS-011 -->
 - [ ] **Hang a tag with the tape's figure and the date at the window. No tag: nobody sleeps here.*** <!-- SAF-40 -->
 
 **Nobody touches the feet at night or on the way out.** <!-- SAF-40 -->
@@ -36,8 +36,8 @@
 
 - Wet rungs are slippery. One hand always on ladder or post. <!-- SAF-40, NO RULE -->
 - **Fire, smoke, gas or carbon monoxide: out by the nearest way without smoke, whatever a meter says. None of these, but a voltage, or the house has slid: no window is a way out,** [card 13](../cards/13-voltage-or-moved.md).*† <!-- electrical, anchors, M-45 -->
-- **The ladders are for fire, not for wind above 22 mph (10 m/s):** in wind leave early, by the doors.* <!-- anchors, SAF-40 -->
+- **The ladders are for fire only; in wind above 22 mph (10 m/s) keep off them:** in wind leave early, by the doors.* <!-- anchors, SAF-40 -->
 - When the house moves, tag and ladders come off. <!-- SAF-40 -->
 
 ---
-\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-45 and M-53 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-45 and M-53 in the [list](../../interfaces/mismatches.md).

@@ -2,9 +2,9 @@
 
 **Outcome, 2026-12-25, 03:51 UTC: almost nothing, because the runs that could count are not coming.** The owner said no to the six small runs at 2.5 cm, and the bed fires at 5 cm are left out too. Only two bed fires at 10 cm run, and by the rule below they decide nothing, whatever they show.
 
-- **The escape times at the bed stay hand calculations.** Bed door, emergency card and the 60 seconds stay **not shown**. SYS-011 and SAF-10 stay not met.
+- **The escape times at the bed stay hand calculations.** Bed door, emergency card and the 60 seconds are **still to be shown**. SYS-011 and SAF-10 stay unmet.
 - **What would show it, proposed for the list of real tests:**
-  1. **Burn test of the bed space** at a fire laboratory: a full-size box of 2.45 x 2.146 x 1.377 m with our wall lining, bed door, fan openings and the bedding we buy, with 0.6 m or more of the lower room. Fire on the bedding. Once with the door shutting 10 s after the alarm, once open, better twice each. Measured at 0.3, 0.6 and 0.8 m at both windows: sight, °C, carbon monoxide, heat, and when each alarm rings. It passes if both windows stay usable for longer than the slowest person of the trials needs. Price not found, nobody asked.
+  1. **Burn test of the bed space** at a fire laboratory: a full-size box of 2.45 x 2.146 x 1.377 m with our wall lining, bed door, fan openings and the bedding we buy, with 0.6 m or more of the lower room. Fire on the bedding. Once with the door shutting 10 s after the alarm, once open, better twice each. Measured at 0.3, 0.6 and 0.8 m at both windows: sight, °C, carbon monoxide, heat, and when each alarm rings. It passes if both windows stay usable for longer than the slowest person of the trials needs. Price still to be found, nobody asked.
   2. **Escape trials** in the dark, from lying down to the road (PT-06, PT-30), with somebody weak and with one window blocked. They give the seconds people need, the burn gives the seconds they have. Neither is enough alone.
   3. A fire engineer judges both.
 
@@ -35,7 +35,7 @@ Carbon monoxide passes 1,400 ppm at the sun-side pillow after 214 s at 0.6 and 0
 | Stay low | With: 39 to 49 s more at 0.3 than at 0.8 m at both windows and in the doorway, 55 at the far pillow, only 16 at the sun-side pillow. So: low, **and out at once;** low is no place to wait |
 | Each by the own window (line 8) | Both windows go within 5 s of each other at 0.6 and 0.8 m, within 10 at 0.3 m; line 8 asks for 15 |
 | Out by the bed door (line 9) | Doorway 59 s, windows 54; line 9 asks for windows lost before 42 |
-| SAF-10, 180 s | Not met, here either |
+| SAF-10, 180 s | Unmet, here either |
 
 A sleeper on the sun side who sits up has about half a minute after the alarm in this run, and our people take 8 to 50 s to get moving. A coarse grid may have it wrong either way.
 
@@ -43,7 +43,7 @@ A sleeper on the sun side who sits up has about half a minute after the alarm in
 
 Everything below is kept as it was written, for whoever takes the simulations up again.
 
-Written 2026-12-25, **before any result was seen,** so that nobody fits the judgment to the outcome. Cases: `bed-fire.md`, section on FDS. Forecast: `sim/fire/fds_forecast.py`, CALCULATED. Not reviewed.
+Written 2026-12-25, **before any result was seen,** so that nobody fits the judgment to the outcome. Cases: `bed-fire.md`, section on FDS. Forecast: `sim/fire/fds_forecast.py`, CALCULATED. Review still due.
 
 **The yardstick:** two people need 28 s (quick), 42 (middle) or 58 (slow) after the alarm until both heads are out of the bed windows (`bed-fire.md`, line 8). At the window their heads are 0.6 to 0.8 m above the bed space's floor. "Lost" is the first of: sight under 3 m, 60 °C, 1,400 ppm of carbon monoxide.
 
@@ -58,7 +58,7 @@ Written 2026-12-25, **before any result was seen,** so that nobody fits the judg
 
 **What each result changes,** at 0.6 m unless named:
 
-1. **Case 1 between 35 and 55 s:** the hand sum holds. Nothing changes, and SAF-10 (180 s) stays not met.
+1. **Case 1 between 35 and 55 s:** the hand sum holds. Nothing changes, and SAF-10 (180 s) stays unmet.
 2. **Case 1 under 35 s:** the sum is too hopeful. The 80 and 90% are withdrawn and counted again with the simulated smoke.
 3. **Case 1 under 28 s:** even quick people are too late by the window with the door shut. The card's bed line and the self-shutting door both go back to a decision.
 4. **Case 1 over 70 s:** the sum is too gloomy. Nothing is loosened before the 2.5 cm run agrees within 10 s (small model below).
@@ -92,7 +92,7 @@ Carbon monoxide stays under 1,400 ppm at every place for the whole 300 s, but th
 - **At both windows and in the doorway the shut door is worse,** by 4 to 11 seconds at head height and by 30 to 47 seconds lying down. The smoke stays in the bed space, which is what the hand sums said.
 - **Only the pillow on the fire's side is better** with the door shut, 45 against 31 seconds, because the fire draws less air.
 - **Both runs agree on the thing that matters most:** at head height both bed windows are lost before the slow person's 58 seconds, with the door shut by 10 to 15 seconds. And at 0.3 m the shut door still leaves 56 to 67 seconds, so lying low buys time only until one has to stand up at the window.
-- The forecast for this case, 43 seconds at 0.6 m, is met at 48 and 52. **By line 1 of the yardstick that is "between 35 and 55 seconds: the hand sum holds."** Nothing is loosened; SAF-10 (180 s) and SYS-011 stay not met.
+- The forecast for this case, 43 seconds at 0.6 m, is met at 48 and 52. **By line 1 of the yardstick that is "between 35 and 55 seconds: the hand sum holds."** Nothing is loosened; SAF-10 (180 s) and SYS-011 stay unmet.
 - Lines 3, 6, 7, 8, 9 and 10 are not triggered: the windows go within 7 seconds of each other, the doorway is no better than the windows, smoke is late at 0.3 m, the alarm came at 29 seconds.
 
 **So the door's rule does not change.** DEC-046 keeps it: the door shuts at every smoke alarm, because a fire in the bed is the one case where that costs, and most fires start elsewhere. What this run sharpens is the message on the card: **out at once, low on the way, nobody waits by a shut door.**
@@ -100,11 +100,11 @@ Carbon monoxide stays under 1,400 ppm at every place for the whole 300 s, but th
 - **One line for controls:** in the model the door shut at 34 s because the switch answered one short peak. A real switch should want the smoke for a second or two; shutting early is good in every other fire and bad only here, so this is a note, not a change.
 - **One line for the windows:** with the door shut the sun-side window is lost first at head height (43 s). The window light must be able to send both people to the far side. No change to the window itself.
 
-**Still not shown:** all of it. Ten centimetre cells blur the thin smoke layer, two coarse runs can agree and both be wrong, there are no people in the model, nobody opens a window and the fire is guessed. The burn test and the escape trials above stay the only things that would show it. Not reviewed.
+**Still still to be shown:** all of it. Ten centimetre cells blur the thin smoke layer, two coarse runs can agree and both be wrong, there are no people in the model, nobody opens a window and the fire is guessed. The burn test and the escape trials above stay the only things that would show it. Review still due.
 
 ## How fine is fine enough: added 2026-12-25, 03:50 UTC
 
-**Known at that moment:** the first bed fire (door open, 10 cm) had been running since 03:37 UTC, no result was out and none was seen here. The prepared cases have cells of 10 and 5 cm only. Hand sum: `sim/fire/fds_cells.py`. Not reviewed.
+**Known at that moment:** the first bed fire (door open, 10 cm) had been running since 03:37 UTC, no result was out and none was seen here. The prepared cases have cells of 10 and 5 cm only. Hand sum: `sim/fire/fds_cells.py`. Review still due.
 
 **Bed fires at 10 cm decide nothing, not even as a hint.** In the seconds that matter the fire is small: 8 to 19 kW in cases 1 and 2. It is then only 1.4 to 2.0 cells of 10 cm wide, 2.7 to 4.0 of 5 cm, 5.5 to 7.9 of 2.5 cm (its characteristic width D*, CALCULATED). About 4 is counted as coarse and 16 as fine (from memory of a US regulator's study, NUREG-1824, UNREAD). A pan fire of 300 kW is 5.9 cells wide at 10 cm: usable there.
 

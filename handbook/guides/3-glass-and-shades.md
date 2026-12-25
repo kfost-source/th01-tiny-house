@@ -1,6 +1,6 @@
 # GLASS AND SHADES: WHEN TO OPEN AND CLOSE
 
-> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
 
 **Outside screens stop heat. Inside blinds stop glare and looks. There are no night shutters in the present plan.*** <!-- interior --> All of it has to work by hand, without power.
 
@@ -9,8 +9,8 @@
 A design on paper: both bed windows, bath window, the other ways out.* <!-- windows -->
 
 - **Out:** lift the red flap, push the bar; it swings open. Nothing? Draw the three small red pulls one after the other, then push. Still stuck: the other window. <!-- windows, SAF-40 -->
-- **Shut:** push drawn pulls back in, pull the handle hard **until the light says fully shut,** flap down. It can look shut and not be: only the light counts. <!-- windows, SAF-28 -->
-- **Never** hang a curtain or anything else over flap, pulls or bar. No child sleeps or plays in that bed, guests included. No tape, board or lock on its windows.* <!-- windows, SAF-40 -->
+- **Shut:** push drawn pulls back in, pull the handle hard **until the light says fully shut,** flap down. It can look shut and still be open: only the light counts. <!-- windows, SAF-28 -->
+- **Keep** curtains and everything else off flap, pulls and bar. No child sleeps or plays in that bed, guests included. No tape, board or lock on its windows.* <!-- windows, SAF-40 -->
 - The garden window is made for places up to 2,600 m (8,500 ft).* <!-- windows -->
 
 ## Every day, by the thermometer
@@ -24,7 +24,7 @@ A design on paper: both bed windows, bath window, the other ways out.* <!-- wind
 | Wind over 22 mph (10 m/s)*† | Screen in | Screens in | <!-- controls, M-44 -->
 
 - **Warm season:** from the first day over 77 °F (25 °C) until a week has passed without one.* <!-- controls -->
-- **Hot and windy: the glass is bare and the rooms heat fastest.** Nobody has solved this. Be ready to leave.† <!-- SAF-21, M-44 -->
+- **Hot and windy: the glass is bare and the rooms heat fastest.** This is still to be solved. Be ready to leave.† <!-- SAF-21, M-44 -->
 - Hot nights: the screens may stay down. <!-- controls -->
 - **A bed window must open with its screen down.** Try it every time you lower one.† <!-- SAF-40, M-53 -->
 - Glass behind a shut blind gets wet in frost. Leave a gap, wipe in the morning. <!-- guides -->
@@ -52,7 +52,7 @@ Outside Phoenix the hours in April, May, September and October are shorter, most
 
 ## Glare
 
-- Low winter sun reaches deep into the room. Blind at the table, not the outside screen: the warmth is welcome. <!-- interior, guides -->
+- Low winter sun reaches deep into the room. Use the blind at the table and leave the outside screen up: the warmth is welcome. <!-- interior, guides -->
 
 ---
-\* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-44 and M-53 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-44 and M-53 in the [list](../../interfaces/mismatches.md).

@@ -15,7 +15,7 @@
 - **One floor bolt must hold 3.0 kN, 3.3 if a head has let go,** factor included. That is over the 3.0 kN ASSUMED for the house's inserts until now, because the feet are counted stiffer than before. **Ask for 3.5 kN.** The garden's 8 mm floor plates may give it (7 kN by the shell's hand rule); nobody has tested either.
 - **MUST: the closed garden has its own smoke alarm.** The garden is not lit or run without it.
 - **The floor gap is closed now.** Climate's rule leaves no room for it in the shorter garden; climate has to agree (below).
-- **Not ready to build:** nobody has seen this film beside plants, and the inserts, the rail's sleeve and the film's life are not tested.
+- **Not ready to build:** nobody has seen this film beside plants, and the inserts, the rail's sleeve and the film's life are still to be tested.
 
 ![Garden front](../../interior/front/front.svg)
 
@@ -43,7 +43,7 @@
 
 - **The rail:** the same tube as posts and beams, 1 1/2 x 1/8 in, z 2,372 to 2,410, y 806 to 844, x 1,600 to 3,640. The rear post ends below it. **At the front post the corner plates' two bolts sit below the ceiling's sleeve,** at z about 2,290 and 2,390, and that sleeve is only 25 mm long: centred on the rail, the upper bolt would be above the ceiling. The frame model has them centred.
 - **Its far end sits in a sleeve** on a 5 mm plate with four bolts at x 3,560 to 3,640. **It may slide 4 mm along the house and up and down.** If it were bolted tight, heat alone would push with some 30 kN on paper and bend the front. So the front post's head alone holds the front along the house; if that lets go, the sleeve's end stop does.
-- **For the shell: ceiling at x 3,560 to 3,640, y 765 to 885, and at x 1,530 to 1,630** must each hold 0.7 kN sideways, factor included. The rear one stands 22 mm behind the skylight's hole: whether its curb leaves that room is not checked.
+- **For the shell: ceiling at x 3,560 to 3,640, y 765 to 885, and at x 1,530 to 1,630** must each hold 0.7 kN sideways, factor included. The rear one stands 22 mm behind the skylight's hole: whether its curb leaves that room is still to be checked.
 - **For layout and CAD:** plan 5 draws the piece from x 3,190 to 3,640 at y 815 to 835, z 2,400 to 2,440. The rail needs the box above instead.
 
 ## Panes compared, same frame and same openings
@@ -109,8 +109,8 @@ Heat per kilogram, most prices and small parts are ASSUMED. Beams, posts and sma
 - **The slot, 612 to 674 mm above the floor,** 9 mm over the trays' rims (603), open for good: 898 cm². No flap, slider, cloth or blind. A strip behind it stays free of plants, clay and cross bars.
   - Climate once asked for 1,000 cm², so that gas from a unit **inside** the garden could get out. No unit is there now. The garden fan's 30 L/s pass the slot at about 0.3 m/s (CALCULATED).
 - **The gap at the floor is closed.** Climate allowed it only 1 m or more from the dosing machine, and only where no tank stands on the floor. With the machine at x 3,206 that is x 2,170 to 2,206: nothing. A leak now starts in the rooms, and gas got into the garden through this gap, so closing it should help. **What it costs: less air by itself when the garden fan stands still,** and gas that does get in has no low way out. **Climate must say yes.** The sensor at the garden's floor stays.
-- **SAF-25 is not met,** as before.
-- **The blind stops at 680 mm.** So garden light leaves through the slot in the evening. For the longer front the measure was about 9, high case 26, against a limit of 10 (CALCULATED, rough). Slot and lamps shrink about alike and the floor gap is gone, so it should be a little lower; **not calculated again. The limit is not shown.** Measure in the dark at the seats and at the pillow, dim only if needed.
+- **SAF-25 is unmet,** as before.
+- **The blind stops at 680 mm.** So garden light leaves through the slot in the evening. For the longer front the measure was about 9, high case 26, against a limit of 10 (CALCULATED, rough). Slot and lamps shrink about alike and the floor gap is gone, so it should be a little lower; **not calculated again. The limit is still to be shown.** Measure in the dark at the seats and at the pillow, dim only if needed.
 - **The blind's cloth hangs at y 854,** off the back of its tube, between the posts: 8 mm before the leaves. Drawn at 879 before, it would have rubbed on the table's edge at 880.
 
 ## Closed up to the ceiling
@@ -199,10 +199,10 @@ A harder fall bends the leaf, and it can leave its track; behind it are the tray
 4. **Fire:** the film; kind and place of the garden's smoke alarm.
 5. **Layout and CAD:** the rail's box, the high shelf's frame, blind cloth at y 854.
 
-## Not shown
+## Still to be shown
 
 - Real pull of the inserts in floor and ceiling, the sleeves, corner plates and bolts themselves, shaking over years.
 - How long the film stays taut and clear; how it cleans (soft wet cloth, leaves lifted out); drops from its inside.
 - Tracks and latches as real products; a shop's price.
-- **Checked:** earlier versions by six separate reviewers, whose findings are worked in. One more reader ran this version again: rail and head sleeve overlapped, the rail's play and stiffer feet were not counted, the shelf's frame hung on nothing, a gap at the ceiling was open. Corrected, not read again.
+- **Checked:** earlier versions by six separate reviewers, whose findings are worked in. One more reader ran this version again: rail and head sleeve overlapped, the rail's play and stiffer feet were not counted, the shelf's frame hung on nothing, a gap at the ceiling was open. Corrected, second reading still due.
 - **Files:** `interior/front/` (`front.yaml` and `upper.yaml` inputs, `front.py`, `upper.py`, `combined.py`, `draw.py`, `parts.csv`, `results.txt`), `tests/test_garden_front.py`. Earlier versions are in the history of this file.

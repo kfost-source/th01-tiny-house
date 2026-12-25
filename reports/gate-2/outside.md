@@ -24,7 +24,7 @@ The foam in the walls may reach [74 °C](https://cdn.shopify.com/s/files/1/0211/
 
 1. **Wherever foam lies behind, only paint that sends back at least 0.70 of the sun when new,** as its maker tested it. Dirt takes about 0.11 (ASSUMED), and a dirty wall needs 0.55 to keep its foam under 74 °C in nearly still air.
 2. **That includes everything below the floor.** Tanks have foam round them and the battery now goes low into the floor, so no slate and no dark paint there. A battery bears far less heat than foam; its thread has to check the sun on its sides and the heat off the road.
-3. **The roof is white.** Dirty and in still air it reaches about 78 °C. Its foam (Divinycell H45) is given for [70 °C all the time, and up to 85 on the outer skin of an outdoor panel](https://www.boatbuildercentral.com/MSDS/Diab-Divinycell-H-June-2020-rev19-SI.pdf) (SOURCED, read as a summary). So it fits with 7 K to spare. Under the solar panels nothing was calculated.
+3. **The roof is white.** Dirty and in still air it reaches about 78 °C. Its foam (Divinycell H45) is given for [70 °C all the time, and up to 85 on the outer skin of an outdoor panel](https://www.boatbuildercentral.com/MSDS/Diab-Divinycell-H-June-2020-rev19-SI.pdf) (SOURCED, read as a summary). So it fits with 7 K to spare. Under the solar panels everything is still to be calculated.
 
 **Left out:** a dark house (too hot); wood or cement boards (about 9 kg/m², some 400 kg by the study of places); a printed or painted board pattern (looks false from near, and see the next point).
 
@@ -41,7 +41,7 @@ The foam in the walls may reach [74 °C](https://cdn.shopify.com/s/files/1/0211/
 - **Upper rear corners:** two white strips of 300 mm each, one lying, one standing, marked DOT-C2, C3 or C4. White is what the rule asks for; no rule on contrast with a white wall was found.
 - **Climate units:** left in their maker's white. Nothing in front of them, no box around them.
 - **Battery: nothing to see.** It goes low into the floor. Only its warning sign, its cut-off and its gas outlet show, **and those are never hidden:** the fire service has to find them.
-- **Four small wall outlets** (bed air, bath fan, hood, garden) are not drawn. Plain grilles in the wall's color.
+- **Four small wall outlets** (bed air, bath fan, hood, garden) are still to be drawn. Plain grilles in the wall's color.
 - **Hatches and boxes** take the color behind them. **Never painted over or toned down:** red handles at the bed windows, cut-off switches, gas and water signs, vents.
 - **Steps:** pale grey, not slippery, each with a dark front edge to be seen by. **They are a way out for bare feet:** dark ones could reach 80 to 100 °C in full sun, and even pale ones over 60. So shade over them or a tread that conducts little, and a touch test in the sun before anyone relies on them.
 - **Width:** the body is 2,420 mm and 2,438 is the limit, so 9 mm are left on each side. Door handles, lamps and signs on the long sides must be flush.
@@ -53,10 +53,10 @@ The foam in the walls may reach [74 °C](https://cdn.shopify.com/s/files/1/0211/
 - **Off while driving, but an alarm always wins:** people may sleep with the truck still coupled. Extra lamps may not weaken the road lamps. No red, amber or blinking light for decoration.
 - The garden shines through its window until 22:00. The outside screen dims it if neighbors mind.
 
-## Not shown
+## Still to be shown
 
 - Any color on a real sample in the sun, the skin's heat with a sensor, paint on our laminate after frost and stones.
 - What a hot skin does to glue and joints; the sums leave out bending.
 - Glare of a white wall for neighbors and drivers.
-- **Next, with the owner's yes:** two painted pieces of the real wall in the sun for a week with a thermometer. Price not looked up.
-- **Checked** by a separate reviewer: 8 findings, all acted on. The worst: the first sage door broke our own rule, and slate below the floor had foam behind it. The corrected page was not reviewed again.
+- **Next, with the owner's yes:** two painted pieces of the real wall in the sun for a week with a thermometer. Price still to be looked up.
+- **Checked** by a separate reviewer: 8 findings, all acted on. The worst: the first sage door broke our own rule, and slate below the floor had foam behind it. The corrected page still needs a second review.

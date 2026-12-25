@@ -75,7 +75,7 @@ SIMULATED, EPT, highest °C, milder / hard:
 
 - **Without fire board the best open way gives 41 / 47,** over our 45 °C. This limit is for the battery's life and the charging stops, **not a pass mark for fire:** in the cell thread's model several cells can go in still air from any start temperature, so a whole battery lost is planned for everywhere.
 - **The board helps heat and hurts fire,** so way 6 is out. **The lid plate is out too:** it would sit in the gas and could block outlets.
-- **Chilled liquid** holds 42 in the hard case, but needs a small cooling machine of its own, 10 kg or more, not studied.
+- **Chilled liquid** holds 42 in the hard case, but needs a small cooling machine of its own, 10 kg or more, still to be studied.
 - **Weight of way 5:** about 16 kg for both halves instead of the 13 listed (ASSUMED: plates 2.3, pads 0.5, liquid 1.5, pump and valves 0.8, radiator and fan 1.5, heater, clips and pipes 1.3 for one half), four tube holes through the floor.
 - Pump at frost: 50% glycol needs about 50 kPa at 0 °C and 130 at -10 through 20 m of 8 mm tube (viscosity 17.5 and 45 mPa·s from one [table](https://ingener.by/hvac-fundamentals/material-properties/secondary-coolant-properties/glycol-solutions/propylene-glycol/)), so wider tubes would be needed. The mix starts to freeze near -34 °C.
 
@@ -90,7 +90,7 @@ SIMULATED, EPT, highest °C, milder / hard:
 
 On [its own page](battery-mg-rs230.md), with its own heat and what it does when too hot.
 
-## Not shown
+## Still to be shown
 
 - Anything by measurement. **First to measure: the air under a parked trailer in summer sun, day and night.**
 - Air to case: 5 W/m²K assumed. In wind the battery follows the air faster, which is worse in frost and in hot wind.
@@ -99,4 +99,4 @@ On [its own page](battery-mg-rs230.md), with its own heat and what it does when 
 
 ## Checks
 
-`python sim/battery-box/floor_loop.py` writes `floor_loop.csv` and `floor_months.csv`; `tests/test_battery_floor.py`, 25 passed. EPT's limits from its [page](https://eptechnologies.dk/lv-solid-state/), Epoch's from its [manual](https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_BB51150A-Kit-1_User_Manual_Letter.pdf). Two separate reviews, 18 findings, worked in: days counted in local time, the pads' wind margin, the case's 5 °C, the hard case beside the forecast limit. The corrections were not reviewed again.
+`python sim/battery-box/floor_loop.py` writes `floor_loop.csv` and `floor_months.csv`; `tests/test_battery_floor.py`, 25 passed. EPT's limits from its [page](https://eptechnologies.dk/lv-solid-state/), Epoch's from its [manual](https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_BB51150A-Kit-1_User_Manual_Letter.pdf). Two separate reviews, 18 findings, worked in: days counted in local time, the pads' wind margin, the case's 5 °C, the hard case beside the forecast limit. The corrections still need a second review.

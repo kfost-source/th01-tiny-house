@@ -1,6 +1,6 @@
 # A stronger guard under the floor battery
 
-2026-12-25. For the two MG RS230 of DEC-055 and trailer frame 1.1. **CALCULATED by hand and with a small grid of beams. The simulations are prepared but have not been run. Provisional.** Sums: `sim/floor-pack-road/guard_mg.py`, result `guard_mg.txt`. For CAD: `guard_mg.yaml`.
+2026-12-25. For the two MG RS230 of DEC-055 and trailer frame 1.1. **CALCULATED by hand and with a small grid of beams. The simulations are prepared but are still to be run. Provisional.** Sums: `sim/floor-pack-road/guard_mg.py`, result `guard_mg.txt`. For CAD: `guard_mg.yaml`.
 
 **Recommendation: twelve runners closer together instead of nine, 2.5 mm steel, stiffer ends and eight spare blocks.** By hand it carries a stray jack and a lost sleeve, and just carries the 30 mm stone. Its height over the road stays 284 mm. It weighs about 38 kg; the battery's list has 37 for the guard, and the guard as drawn weighs about 24.
 
@@ -10,7 +10,7 @@ A separate reader found nine things in the first version. They are mended below,
 
 - **The gaps.** Between two runners 60 mm of thin sheet lay open, with slots across it. A jack's head of 50 mm or a stone reached that sheet and pulled it through (shell study, SIMULATED).
 - **The sleeves.** The old guard partly hung like a hammock and pulled on its sleeves sideways, by up to 63 kN. An M10 stands about 28 in shear alone, and its sleeve bends at about 11. So nothing here counts on that pull.
-- **The free height is less than we said.** Under the cradles' bearers only 14 mm are free, not 28 or 34. The old guard rose 10 to 21 mm in the shell study's runs, so it could have pressed on a cradle.
+- **The free height is less than we said.** Under the cradles' bearers only 14 mm are free instead of 28 or 34. The old guard rose 10 to 21 mm in the shell study's runs, so it could have pressed on a cradle.
 - **"One sleeve missing" was really two:** the shell study's model was half a guard, mirrored, so both inner rear sleeves were gone. The new guard is checked for that too.
 
 ## Ways compared
@@ -36,7 +36,7 @@ Load a jack can put on it, from bending alone. Needed: 45 kN anywhere, 31 at the
 ## The chosen guard
 
 - Runners 42 wide with 34 mm between them. A 50 mm jack head always meets a runner. A 30 mm stone sits almost against the webs: 0.65 of the strength between runners, **0.96 on a runner, so with nothing to spare.** The simulation decides.
-- Slots of 14 x 22 mm, so no rod of 15 gets through. They end before the bending lines beside the webs. Together 0.068 m² instead of 0.096. The bay's underside stays 49% open instead of 51. **The fire study has not seen that.**
+- Slots of 14 x 22 mm, so no rod of 15 gets through. They end before the bending lines beside the webs. Together 0.068 m² instead of 0.096. The bay's underside stays 49% open instead of 51. **The fire study still has to see that.**
 - It rises about 3 mm under a jack in the middle and 4 at the worst place (elastic, stiff supports), of 14 free.
 - Closed runners hold water, so each gets a drain hole at both ends.
 
@@ -46,7 +46,7 @@ Load a jack can put on it, from bending alone. Needed: 45 kN anywhere, 31 at the
 
 - **A jack toward the rear is still wrong.** One rear strip of the battery's frame carries 29 kN. With 45 kN under the guard the hardest strip gets 22 at the middle, 29 at 480 mm from the front end and 41 near the rear end. That takes the strips as stiff; softer ones share better. **By this sum the rear strips are now the weak part, not the guard.** The battery study has to stiffen them or accept it. Until then: jack only on the painted place, never behind house x 3,200.
 - **The plug cables hang down to the guard's top.** They need at least 15 mm of air, or the guard rises into them.
-- Stones thinner than 30 mm, a hit at speed, and the softer steel beside welds (0.9 ASSUMED) are not shown.
+- Stones thinner than 30 mm, a hit at speed, and the softer steel beside welds (0.9 ASSUMED) are still to be shown.
 
 ## The gas pipes' guard
 
@@ -54,11 +54,11 @@ The three flat bars of 8 x 40 mm stay as the battery study drew them: underside 
 
 **One change for frame 1.1:** the rear bar's post moves inward, from y 400 to 440 to **y 470 to 510.** The angles that hold the frame's last cross-member reach to y 466, and the post's steel band would have hit them. The bar gets 70 mm longer, 0.2 kg. By hand with 10 kN upward: bar 48%, post 20%, its cap 58%. The weakest part is still the rail's flange under a hook, 85% (battery study).
 
-**For CAD to check:** the second gas pipe must be bare there; with its 25 mm jacket it would touch the post. The two guards don't touch each other. Not solved: the bare pipes between this guard and the riser.
+**For CAD to check:** the second gas pipe must be bare there; with its 25 mm jacket it would touch the post. The two guards don't touch each other. Still to be solved: the bare pipes between this guard and the riser.
 
 ## Simulations to run on the project's computer
 
-**Not run.** Only mesh, loads and the reading of a made-up result were checked. With CalculiX as for `guard.py`:
+**Still to be run.** Only mesh, loads and the reading of a made-up result were checked. With CalculiX as for `guard.py`:
 
 `python sim/floor-pack-road/guard_mg_run.py`
 

@@ -1,12 +1,12 @@
 # House wiring plans, sheets E1 to E9
 
-2026-12-25, electrical. **CONCEPT, NOT FOR CONSTRUCTION. Nothing is bought, built or tested, and nobody sleeps aboard with this battery (DEC-055).** Labels: S = SOURCED, A = ASSUMED, the rest CALCULATED or SIMULATED as said.
+2026-12-25, electrical. **CONCEPT, NOT FOR CONSTRUCTION. Everything is still to be bought, built and tested, and nobody sleeps aboard with this battery (DEC-055).** Labels: S = SOURCED, A = ASSUMED, the rest CALCULATED or SIMULATED as said.
 
 **Result**
 
 - The missing circuits are drawn, nine sheets. A small program tries every sheet: each wire broken, each contact stuck, each relay stuck, against 15 events in three states of the household. **No single one of these keeps a danger running,** except the hand switch for the garden lamps, where one stuck contact leaves half the lamps on.
 - **One whole sensor or switch that always says "well" is not caught** for refrigerant, wet floor, the truck plug's socket, and the main or red switch itself. Smoke, carbon monoxide, battery gas, wheels and frame watch have two devices each.
-- **That checks the plan on paper, not a house.** Not tried: two faults at once, shorts between wires, wrong wiring, timing, fire in the bay.
+- **That checks the plan on paper, not a house.** Still to be tried: two faults at once, shorts between wires, wrong wiring, timing, fire in the bay.
 - **72 hours without sun is not reachable where the house needs heat.** Aged battery, everything off that may go off: about 61 h with no heating at all, 23 h in a Minneapolis January.
 - Weight of the power equipment: 158 kg, was 154. The old packs' cables are out, 143 relays and contactors are in.
 - The relays need more power than planned: 49 W off the grid instead of 12.
@@ -64,7 +64,7 @@ Data `electronics/power/wiring.yaml`, program `wiring.py`, all faults and the re
 
 If the box does not run 10 minutes after START, everything lets go by itself.
 
-**After a trip nobody switched, the flashes say who may start.** They last 10 minutes only, and people must be outside then. **So the alarm board has to write the code down and show it later; that is not built or programmed. Until it is: code unknown means no start.**
+**After a trip nobody switched, the flashes say who may start.** They last 10 minutes only, and people must be outside then. **So the alarm board has to write the code down and show it later; that is still to be built or programmed. Until it is: code unknown means no start.**
 
 - Out first. **Back in only when nothing is seen, smelled or heard for an hour (A; a fire engineer has to set it)** and no gas, smoke, heat or water alarm sounds.
 - **One try. The same half trips again within a day: leave it off,** its service plug is pulled by a professional.
@@ -72,7 +72,7 @@ If the box does not run 10 minutes after START, everything lets go by itself.
 | Flashes | Meaning (S) | Then |
 | --- | --- | --- |
 | 8 | Stop line open: main or red switch, service plug, heat in the bay, gas | Cause known and gone: start |
-| 5 | Filling not finished | Start once more |
+| 5 | Filling still to be finished | Start once more |
 | 4 | Too hot or too cold | No start. The rules for 42, 45 and 53 °C count |
 | 3 | Voltage too low or too high | No start. Professional: the box's contactor is open, so nothing can charge the battery until the maker says how |
 | 2, 6, 7, 9 to 13, or unknown | Fault in battery or box, blown fuse | No start. Professional, by the outside hatch |
@@ -89,7 +89,7 @@ If the box does not run 10 minutes after START, everything lets go by itself.
 
 **Before the panels come off** (professional only): red switch off, post unplugged, both service plugs pulled, dark or covered roof, 45 minutes, then measure. The leads from the batteries are live until the service plugs are out. A sign on each panel says so.
 
-**Not known, ask or measure:** whether the outside lamp shows the same flashes as the box; what "allowed" contacts do while the box is off; how long the box waits for the voltage; the buzzer stays in the bay; whether a stuck BOX button makes the box toggle; whether the box starts with our cut-off in its minus. The button's wires are joined to the battery's minus, so A's and B's never share a cable or a switch block.
+**Still unknown, ask or measure:** whether the outside lamp shows the same flashes as the box; what "allowed" contacts do while the box is off; how long the box waits for the voltage; the buzzer stays in the bay; whether a stuck BOX button makes the box toggle; whether the box starts with our cut-off in its minus. The button's wires are joined to the battery's minus, so A's and B's never share a cable or a switch block.
 
 **What people must reach, and where**
 
@@ -106,7 +106,7 @@ If the box does not run 10 minutes after START, everything lets go by itself.
 
 **Rule, parked: no plug and no main switch on until insulated steps hang at both doors.** Straps may go on first, with nothing plugged in and the main switch off; the roof panels are then cut off as well. No danger seen in that order.
 
-**On the road it cannot hold:** refrigerator and garden pumps run while driving, and then the truck's plug is in. **The order, a proposal, not tried:**
+**On the road it cannot hold:** refrigerator and garden pumps run while driving, and then the truck's plug is in. **The order, a proposal, still to be tried:**
 
 - **Leaving:** read the frame's voltage while everything is still on, then post breaker off, shore plug out. Everybody and everything out over the steps, somebody looks through the house. **Red switch outside off,** steps up, straps off, truck plug in. Then red switch on, START and BOX beside it for each half, about 5 minutes. **That person touches only the plastic box and its buttons;** truck braked, wheels chocked, nobody in the driver's seat, nobody aboard. They stand under the neck, so nothing may move.
 - **Arriving:** **red switch outside off before anybody touches the house.** Truck plug out and into its parking socket, straps, both steps, red switch on, start from inside, shore plug last.
@@ -114,7 +114,7 @@ If the box does not run 10 minutes after START, everything lets go by itself.
 - **The frame reading counts before the plug is pulled and before anybody steps down.** With plug and red switch off a low reading says nothing about the post. A high one still means: do not touch.
 - The handbook's page for moving day must say the same. Its routine 2 asks for "all hands off" and "press both start buttons", without READY and BOX.
 
-Left over: battery leads and roof leads stay live inside the house, behind their covers. The old metal entry steps (12 kg) go. The steps are not designed, and must pass a wet test first (card 13).
+Left over: battery leads and roof leads stay live inside the house, behind their covers. The old metal entry steps (12 kg) go. The steps are still to be designed, and must pass a wet test first (card 13).
 
 **No bed window counts as a way out while the frame is live.** The ladders have glass-fibre side rails (`gate2/ladders-lower-sills`). By hand, wet, salty and with the house's metal at 122 V, 9 mA flow through a person, against 122 mA with bare metal. Insulating caps over the wall's metal and a wet test are missing. In a fire with no other way the window stays the last resort.
 
@@ -124,7 +124,7 @@ Left over: battery leads and roof leads stay live inside the house, behind their
 
 Nothing is ordered. Prices are not quotes.
 
-| Place | Product | What matters | Not known |
+| Place | Product | What matters | Still unknown |
 | --- | --- | --- | --- |
 | Earth-fault switch | [Blue Sea 3106100](https://www.bluesea.com/products/3106100), 30 A, two poles | Trips at 30 mA, breaks 5 kA, 0.39 kg (S) | Trip time; whether the inverter's change from post to battery trips it. Needs a trial |
 | Inlet guard | Progressive Industries EMS-HW30C, about $210 | Cuts on open earth, swapped wires, 104 / 132 V (S). Returns by itself after 15 or 136 s | Weight, outdoor rating. **Its bypass switch may not be fitted** |
@@ -145,10 +145,10 @@ Nothing is ordered. Prices are not quotes.
 | **Together** | **51 W** | **49 W** | Reset and quiet moving day add 7 W: 0.9 kWh a day more than the 12 W of the yearly runs, CALCULATED |
 
 - **All of them still fall open without power.** No latching relay: what carries no safety takes under 2 W, and a relay that stays put without power could stay put when it must not.
-- **A saving resistor for each small relay was worked out and dropped.** It would save about another 8 W. The separate reader showed that a hot relay would hold with no reserve, and after a blink of a quarter second would stay off for ever, with false alarms. An electronic holding circuit for each relay may save about 15 W without that (A, not designed).
+- **A saving resistor for each small relay was worked out and dropped.** It would save about another 8 W. The separate reader showed that a hot relay would hold with no reserve, and after a blink of a quarter second would stay off for ever, with false alarms. An electronic holding circuit for each relay may save about 15 W without that (A, still to be designed).
 - **The supply of the 24 V relays must stay above 22 V,** because a coil at 70 °C needs 21.5 V to pull in. How the 48 V kind bears 57 V, and whether it is sold, must be asked.
 - The contactors take 12 W each for a moment: start them one after another.
-- **A welded solar cut-off is not found by itself,** because nothing reads its own contact yet.
+- **A welded solar cut-off is still to be found by itself,** because nothing reads its own contact yet.
 
 ## The battery's own control box (Master LV)
 
@@ -157,10 +157,10 @@ From the [manual, version 2.0](https://manuals.plus/_mg/master-lv-battery-manage
 | Manual says | What we do |
 | --- | --- |
 | Fills at most 2 farad before closing. Our capacitor row has about 25 | Our own small converter fills it first, sheet E1 |
-| After a fault it waits 10 minutes, then goes to standby. **Whether it then closes by itself is not said** | Our second cut-off stays open until a person presses START, then BOX |
+| After a fault it waits 10 minutes, then goes to standby. **Whether it then closes by itself is unstated** | Our second cut-off stays open until a person presses START, then BOX |
 | Outputs of plug A are tied to battery minus | Only the free contacts of plug B are used, 60 V 0.8 A |
-| Which way these contacts rest without power is not said | **Ask or measure.** If they rest closed, "allowed" lies when the box is dead |
-| Its fuses are of the MEGA type, 58 V. What short circuit they break was not found | The large fuse at the battery must break it: 3 to 7 kA |
+| Which way these contacts rest without power is unstated | **Ask or measure.** If they rest closed, "allowed" lies when the box is dead |
+| Its fuses are of the MEGA type, 58 V. What short circuit they break is still to be found | The large fuse at the battery must break it: 3 to 7 kA |
 | Dry place, IP22, upright | Power bay |
 
 ## Weight
@@ -209,10 +209,10 @@ Checked against `gate2/interior-short` 3e8c066, by its numbers, not in CAD.
 
 - **Openings, not a gap** (roof thread, `roof-panel-mounts.md` section 7 on `gate2/roof-mounts-test-load`): each hollow glass-fibre strip under the three far panels keeps its top and all its glue. Only its two sides get an opening 40 mm wide and 18 high, at y 1,800 to 1,840, with a rubber sleeve. My earlier 40 mm gap took 4% of the glue; with one line open the panel then held less than the wind pulls. Sketch: [roof-leads.svg](../../electronics/power/roof-leads.svg).
 - **Room:** the sleeve (1.5 mm, A) leaves 37 x 15 mm: four leads of 8 mm side by side need 32. **Plugs do not pass** (about 19 mm thick, A), so they are put on after threading. The leads go in before the panel is glued.
-- **Strength of a strip's top over the opening,** by hand, SAF-08 with the upper wind: 22 N/mm² in 1 mm of glass fibre, against about 150 (A). The sides and the glue line next to the opening are not calculated; the roof thread adds one such strip to its pull test.
+- **Strength of a strip's top over the opening,** by hand, SAF-08 with the upper wind: 22 N/mm² in 1 mm of glass fibre, against about 150 (A). The sides and the glue line next to the opening are still to be calculated; the roof thread adds one such strip to its pull test.
 - Sun-side panels: leads run across the house between two strips and join the others at the openings. Crosswise panel: straight forward through the openings.
 - **Out:** between two strips to the door side at x about 3,200, over the roof's edge, a drop loop, then level through the wall at z about 2,380 into the bay. A small cover in a 30 mm pocket, so the house gets no wider. It can be seen from a ladder. Metal pipe or box from there to the cut-offs.
-- **Not solved: the roof's edge.** A bend of 64 mm does not fit into a pocket 30 mm deep, and nothing may stick out (9 mm to the road limit a side). Either the pocket is about 70 deep at the top, or the leads go down through the edge at a slant. Shell has to draw that section to scale.
+- **Still to be solved: the roof's edge.** A bend of 64 mm does not fit into a pocket 30 mm deep, and nothing may stick out (9 mm to the road limit a side). Either the pocket is about 70 deep at the top, or the leads go down through the edge at a slant. Shell has to draw that section to scale.
 - **Bend radius 64 mm or more** (8 times an 8 mm lead, A). Between two strips 113 mm or more are free. **Edges:** a sleeve in every opening, a rounded sill 15 mm at the roof's edge. The strips carry the leads every 153 mm, so no clips under the panels. Nothing touching the panel's back.
 - **Usual solar wire is not enough here.** Under the panels it gets 71 to 87 °C, plus its own warmth. A 90 °C wire may carry 41% at 80 °C and 29% at 85 °C ([table](https://www.elliottelectric.com/StaticPages/ElectricalReferences/ElectricalTables/ambient-temperature-correction-factors.aspx), S), nothing above. 8 AWG then gives 16 A at 85 °C, and a string asks for 16.8 with the code's margins. **So 8 AWG of a kind for 105 °C or more, wet and in the sun, plugs too; none is chosen.** Wire table and weight now count 8 AWG.
 - **Open:** the shutdown units. They are 23 mm thick, fit in the 25 mm gap with 2 mm to spare, and are rated to 75 °C at full current ([sheet](https://ressupply.com/documents/tigo/TS4-A-F_Data_Sheet.pdf), S). It gets hotter there. Free, airy place: the sun side beside the skylight, 124 mm wide.
@@ -263,18 +263,18 @@ Half A carries the room unit. Flat out with the few loads that stay: 1.31 kW. Th
 - **Not on the sheets:** the double earth link with its watch relay (`electrical-safety.md`, section 9), exit lights, chargers of the alarm batteries, minus wires.
 - **A battery so empty that its own protection has opened cannot be started here.** Less empty, it charges from sun or post (section "Reset"). With both halves off, on the post alone, the room unit and fresh air run, but a short failure of the post stops them until somebody presses reset.
 - "Battery cells too hot" reaches us only through the maker's box; a second sensor at the cells would be better.
-- A broken wire in the alarm chain stops all fresh air: 21 places. "Fresh air stopped" must wake people; its sensor is not chosen.
+- A broken wire in the alarm chain stops all fresh air: 21 places. "Fresh air stopped" must wake people; its sensor is still to be chosen.
 - The program stops the fresh air in a refrigerant leak until a technician confirms the opposite (ICD-07). The relays alone let it run.
 - The gas fans (4 kg, both sets) and their battery (0.5 kg), both A from the climate study, are not in the power equipment's weight. Neither is the garden fan.
 - After everybody is out the sirens may be silenced by hand; no such button is drawn.
-- Refrigerant trips at 3% standing for one minute, or at 10% at once. That delay sits in the sensor's own unit, not chosen.
+- Refrigerant trips at 3% standing for one minute, or at 10% at once. That delay sits in the sensor's own unit, still to be chosen.
 
 - Whether the contacts of the control box rest open. How the climate units report a fault. Whether anything may switch at all in battery gas: a fire engineer's question.
-- The bedtime mark is still read by eye. Exit lights have no product. Which bed window lights up is not drawn.
-- Steps, rail and frame rod are not designed. The acid rinse and the 90% waste switch disagree (SAF-46).
+- The bedtime mark is still read by eye. Exit lights have no product. Which bed window lights up is still to be drawn.
+- Steps, rail and frame rod are still to be designed. The acid rinse and the 90% waste switch disagree (SAF-46).
 - The yearly runs still count 12 W for relays. 49 W is about 0.9 kWh a day more; off-grid days shrink a little.
 - The parts list needs the products above; its owner adds them.
 
-**Review:** a fifth separate reader (Claude, not a person) went through reset, outside start, red switch, roof leads, pump and lamp: 12 findings, all worked in or listed as open. The worst: pressing BOX too early locked a half in a state where the sun charged a bus without a battery; the fault code was gone before anybody could read it; moving day set off both sirens. **The corrections after that reading were tried by the program, but nobody has read them.**
+**Review:** a fifth separate reader (Claude, not a person) went through reset, outside start, red switch, roof leads, pump and lamp: 12 findings, all worked in or listed as open. The worst: pressing BOX too early locked a half in a state where the sun charged a bus without a battery; the fault code was gone before anybody could read it; moving day set off both sirens. **The corrections after that reading were tried by the program, but they are still to be read.**
 
 **Review:** four separate readers (Claude, not people), 12, 7, 5 and 3 findings, worked in; the third read only the relay saving, the fourth only the bedtime charge. **Nobody has read the last corrections.** The worst of the first: the small converter that fills the capacitors led past both battery cut-offs, so one stuck relay kept half the house live after "off". The worst of the second: with a live frame at night the siren sent people out while the other sounder told them to stay. The first reader also read handbook cards 11 and 13: card 13's order agrees with these papers. **Card 11 must say that a person who had a shock is first pulled at least 3 m clear by dry clothes, before anybody touches them for heart massage.** A first-aid professional must confirm.

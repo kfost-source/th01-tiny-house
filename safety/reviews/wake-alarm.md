@@ -2,7 +2,7 @@
 
 **For:** a person who designs safety circuits for a living, such as an engineer for burner or machine safety controls. **Rules:** SAF-22, 41, 44, SYS-006.
 
-**Status: Concept. Not ready to send: no circuit is drawn.** Designed on paper, not shown to work. Nobody has been contacted.
+**Status: Concept. Not ready to send: no circuit is drawn.** Designed on paper, still to be shown to work. Nobody has been contacted.
 
 ## What you receive
 

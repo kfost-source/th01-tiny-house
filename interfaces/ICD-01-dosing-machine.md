@@ -8,7 +8,7 @@ Read 2026-12-24 from the public repository `kfost-source/nutrient-dosing-machine
 | Mass | 162.5 kg empty, 221.9 kg full. Leaves out a filter fan, closed top tubes and a ramp chosen in December 2026 |
 | Mount | Four 125 mm locking casters. No fixed mounting points found |
 | Orientation | Stands upright; tips past 19.9 degrees at worst |
-| Vibration and road shock | No road load case found. Its own requirement MEC-09, rolling over a 20 mm step, is **not met** without ramps (frame factor 1.5 to 2.8 against 3). Its shipping test SRV-12 is still open |
+| Vibration and road shock | No road load case found. Its own requirement MEC-09, rolling over a 20 mm step, is **unmet** without ramps (frame factor 1.5 to 2.8 against 3). Its shipping test SRV-12 is still open |
 | Outlets | 8 crop zones, 6 in use, plus a drain |
 | Flow | 7.5 L/min blended, one zone at a time, through 13 mm hose |
 | Batch | 4 to 19 L mixed at three times strength; up to 57 L delivered in about 35 minutes |
@@ -25,7 +25,7 @@ Read 2026-12-24 from the public repository `kfost-source/nutrient-dosing-machine
 | Calibration | At least every 30 days; safety test every 30 days |
 | Power | 24 V DC, 21 to 30 V in. 36 W on a peak day at 40 m², 237 W peak |
 | Climate limits | 5 to 40 °C. No new batch below 3 °C water or above 50 °C in the control box |
-| Noise | Target 55 dBA, not measured |
+| Noise | Target 55 dBA, still to be measured |
 | Data | USB serial to a screen computer; its web page answers only on the same computer (`GET /state`, text commands by `POST`). **No MQTT, Modbus or house network interface** |
 | Alarms | 47 messages in the user guide |
 | Power loss | Valves close, everything off within 1 s (simulated); waits for a person before restarting |

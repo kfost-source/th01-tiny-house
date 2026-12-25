@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 # 8. Flat body panels, glued and cut to size
 
-> **DO NOT SEND. NOT AN ORDER, NOT A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. No licensed person has read it. Sending it, or asking any shop, needs the owner's yes first.
+> **KEEP UNSENT. THIS IS NEITHER AN ORDER NOR A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. A licensed person still has to read it. Sending it, or asking any shop, needs the owner's yes first.
 
 **Not before:** real sizes of tanks, climate unit, windows and doors are in hand; cut pieces and glued joints were pulled apart cold and hot (PT-02, PT-03); the plywood bed trial has passed; the structural engineer has signed.
 

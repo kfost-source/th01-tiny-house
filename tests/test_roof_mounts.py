@@ -27,7 +27,7 @@ def test_the_choice_against_the_rule():
     s = M.closed(M.LINES)
     for q in (Q, UP): assert M.panel_holds_pa(s) / q >= 2 and M.glue_factor(q, s) >= 2 and M.panel_holds_pa(2 * s) > q and M.end_line(M.LINES, q) > 1.5
     assert M.panel_holds_pa(2 * M.closed(12)) < UP and "**0.79**" in TEXT      # why not 12
-    assert "SAF-08 stays **not shown**" in (ROOT / "decisions/DEC-044.md").read_text(encoding="utf-8")
+    assert "SAF-08 is **still to be shown**" in (ROOT / "decisions/DEC-044.md").read_text(encoding="utf-8")
 
 
 def test_counting_figures_and_room_beside_the_skylight():

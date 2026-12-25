@@ -22,7 +22,7 @@ TEXT = dict(
     heater_w=1440,            # reports/gate-1/water-system.md, hot water table, SOURCED
     unit_max_w=1100,          # reports/gate-1/climate-units.md, "up to about 1,100 W", SOURCED
     uv_pair_w=28,             # reports/gate-1/water-system.md, two lamps of up to 14 W, SOURCED
-    flush_pump_w=157,         # 11.4 L/min at 2.07 bar and 25% efficiency, CALCULATED here; the pump is not chosen, ASSUMED
+    flush_pump_w=157,         # 11.4 L/min at 2.07 bar and 25% efficiency, CALCULATED here; the pump is still to be chosen, ASSUMED
     dosing_supply_w=338,      # dosing machine requirement ELE-04, v3_requirements.csv, SOURCED
     feed_tank_l=25,           # reports/gate-1/water-system.md, DEC-023
     rinse_l_day=1.0,          # sim/moisture/house.py, dosing rinse in the waste sum, ASSUMED
@@ -33,7 +33,7 @@ TEXT = dict(
 def figures():
     """The numbers behind the list. A figure whose row is missing from the load list becomes None."""
     try: return _figures()
-    except KeyError as e: print("load list changed, row not found:", e, file=sys.stderr); return collections.defaultdict(lambda: None)
+    except KeyError as e: print("load list changed, row still to be found:", e, file=sys.stderr); return collections.defaultdict(lambda: None)
 
 
 def _figures():

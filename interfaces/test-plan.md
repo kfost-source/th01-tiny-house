@@ -122,8 +122,8 @@ The most useful single input is the **full load list** (M-13): IT-16, IT-18, IT-
 ## What this plan cannot prove
 
 - Laboratory tests of water, a real gas leak, a real cut of power in a batch, and noise in the real house stay open for the test gate.
-- The dosing machine's simulator is that project's own model of itself, never compared with a real machine.
+- The dosing machine's simulator is that project's own model of itself, still to be compared with a real machine.
 - The final word on fire, refrigerant, chemicals, water germs and electricity belongs to a specialist in each.
 - **Which safety rule has no test here:** [safety-coverage.md](safety-coverage.md).
 - Limits of IT-02, IT-05, IT-06, IT-13, IT-16 and IT-25 were brought up to the safety rules on 2026-12-25 (SAF-12, 14, 21, 22, 23, 34, SYS-006); nothing has been run against them, and no second person has checked them.
-- **Checked** by a separate reviewer: 14 findings on the plan and on `check.py`, all acted on. The corrections were not reviewed again.
+- **Checked** by a separate reviewer: 14 findings on the plan and on `check.py`, all acted on. The corrections still need a second review.

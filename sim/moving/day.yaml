@@ -28,7 +28,7 @@ leave:
   - {id: tyres, min: [6, 10, 16], needs: [hitch], src: "sim/service J14", text: "**Both battery gas pipes folded, caught.** Tyres, wheel nuts"}
   - {id: part2, min: [10, 15, 25], needs: [hitch], text: "Packing part 2"}
   - {id: round, min: [3, 5, 10], needs: [tyres, part2], text: "**Every box of [Before driving off](2-before-driving-off.md) ticked?** Nobody inside. Go, to the scale"}
-  - {id: scale, min: [15, 30, 60], needs: [round], text: "Scale: every limit on that page met. Else do not drive"}
+  - {id: scale, min: [15, 30, 60], needs: [round], text: "Scale: every limit on that page met. Else stay parked"}
 road:       # ASSUMED: average speed with a limit of 55 mph; stop every 2 hours, 10 minutes with the garden pumps on (garden study) and 10 more for chocks and a look; wheel nuts after the first 50 miles
   mph: 45
   stop_every: 120

@@ -38,7 +38,7 @@ Overlap checks cannot see gaps, blocked exits or missing supports; the reader fo
 
 - **Fixed here:** worktop, sink cupboard, refrigerator and food drawers had nothing carrying them; the wide sink door covered 290 of the 760 mm of the rear exit (now two leaves); birch drawer and plastic lamp covers close to the pan (now steel and glass); names that sounded as if a fireproof board had been chosen; square worktop corners; plinth across the drain hole; the drain pipe follows `water/plumbing/plumbing.yaml` of 95dab130; hood 606 mm over the hob glass; wall behind the hob to x 4,410; power bay with two smaller doors, a fixed strip for main switch and fire blanket, a rounded corner and a fixed rail under the ceiling fans.
 - **Still open:** an open power bay door of about 435 mm leaves about 260 mm of the aisle; the 606 mm over the hob is from memory, no source looked up; the mineral core of the worktop near the hob is counted at 870 kg/m3 from general knowledge, no board chosen; hem and rear corner of the worktop; how worktop and wall panels are fixed; straps for table and stools on the road.
-- The corrections were not reviewed again. Bed, bath, table and stairs were read in the second round, below.
+- The corrections still need a second review. Bed, bath, table and stairs were read in the second round, below.
 
 ## Second round: garden, fixtures, outside, on house draft v5
 
@@ -48,10 +48,10 @@ Drawn: the garden's beds, trays, lamps and strings as the garden study has them;
 
 ### Separate reader, 12 findings on all groups but the kitchen
 
-An overlap check sees none of these. The corrections were not reviewed again.
+An overlap check sees none of these. The corrections still need a second review.
 
 - **Corrected:** handrail rose at 66 degrees over stairs of 43, now parallel; open slot of 15 mm behind three treads closed, treads now have a nose; extinguisher hung beside the wall, now on its end; first and last roof wire 3 mm, glue 6 mm; air under control cabinet and beside breaker panel closed; doors of the clothes cupboard now clear the bed; first real rear step no higher than the others; stair wall's weight halved to the plan's 12 kg; vines and onions no longer grow into ceiling and lamp; warnings about bed, stools and rear way out under the pictures that show them; two wrong source notes.
-- **Not corrected, because nobody has designed it:** see the next list.
+- **Not corrected, because it is still to be designed:** see the next list.
 
 ### Open, with the thread that owns it
 
@@ -60,12 +60,12 @@ An overlap check sees none of these. The corrections were not reviewed again.
 | **Rear way out:** nothing carries the plate at the glass door, nothing joins the three steps or keeps them from tipping. Not a usable way out as drawn | layout, trailer |
 | **Inside main switch:** the plan leaves 6 mm of depth, no hand can grip that | electrical, layout |
 | **Upright grip at the two top stairs:** asked for by the rules check, no place in the plan | layout |
-| **Extinguisher:** the plan's place cannot be screwed on. Drawn 39 mm further toward the bath: 483 of 508 mm stay free at the stairs instead of 434, but it stands 25 mm out on the bath's side. Weighs about 1.9 kg, not 1 (ASSUMED) | layout to decide |
+| **Extinguisher:** the plan's place cannot be screwed on. Drawn 39 mm further toward the bath: 483 of 508 mm stay free at the stairs instead of 434, but it stands 25 mm out on the bath's side. Weighs about 1.9 kg instead of 1 (ASSUMED) | layout to decide |
 | **Wall arms of the outdoor units:** about 1.1 kN of pull per arm at 3 g (CALCULATED by the reader, rough) on a foam wall | shell |
 | Fixings of the control cabinet (35 kg at head height) and breaker panel | shell, electrical |
 | Return pipe GRW-DOS-3532 through the machine's holder, about 40 mm to move | garden |
 | Upper three lamp bars stand at y 565 to 745, the garden wants 500 at most; the eye rinse is in the way, 15 mm from a 120 V lamp bar | garden, layout, electrical |
-| Crosswise roof panel: 9 mm to its neighbour, a wire's end needs 45; its wires are not drawn | roof, layout |
+| Crosswise roof panel: 9 mm to its neighbour, a wire's end needs 45; its wires are still to be drawn | roof, layout |
 | Roof panels' underside about z 2,595, the plan says 2,600 | layout |
 | Amber front and side marker lamps and reflectors: asked for by law, no place | trailer, layout |
 | Open shower curtain hangs in front of part of the bath window, a second way out | layout |

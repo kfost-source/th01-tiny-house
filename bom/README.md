@@ -2,7 +2,7 @@
 
 **For the whole house, with what is missing: [whole-house.md](whole-house.md)** (2026-12-25). It joins the 44 lines below with the products named in later reports. To change a state, price or weight, edit `whole-house.yaml` and run `python bom/whole_house.py`.
 
-Example parts for everything already chosen by type: `parts.csv`, 44 lines. **Research only.** Nobody was contacted, nothing was bought, and no part is chosen by being on this list. Prices were read on public pages on 2026-12-24 unless the line gives another date; "stored copy" means that an older copy of the page was read.
+Example parts for everything already chosen by type: `parts.csv`, 44 lines. **Research only.** Nobody was contacted, everything is still to be bought, and no part is chosen by being on this list. Prices were read on public pages on 2026-12-24 unless the line gives another date; "stored copy" means that an older copy of the page was read.
 
 ## Where the published figures differ from the design
 
@@ -37,7 +37,7 @@ A plus means heavier than the design counts. Weights are for all pieces of that 
 | Small controllers (A-01) | Take 26 V at most, so a 24 V supply that can rise above that needs a converter |
 | Phone alarm (A-04) | Own battery lasts 24 to 48 hours |
 | Kitchen hood (C-06) | 190 cfm at most instead of 200, and no longer made |
-| Eyewash (S-05) | Under 1 L, not 15 minutes of rinsing (M-55) |
+| Eyewash (S-05) | Under 1 L instead of 15 minutes of rinsing (M-55) |
 | Frost valve (W-04) | Opens at about 4 °C, the design says 3 °C |
 
 What could replace them: [replacements.md](replacements.md).
@@ -52,15 +52,15 @@ What could replace them: [replacements.md](replacements.md).
 
 ## Not filled in yet
 
-The brief also asks for revision, detail level, spare parts and replacement times for every part, and a cheaper substitute for every special part. Those columns are missing or patchy here. Not looked up: breakers, transfer switches, surge guard, flow, level and salt sensors, load cells, plant channels, accumulators, shower valve, ground anchors, battery gas detector. No price was found for the fuse, water lamp (UV), spring valve, refrigerator, hob and ladder.
+The brief also asks for revision, detail level, spare parts and replacement times for every part, and a cheaper substitute for every special part. Those columns are missing or patchy here. Still to be looked up: breakers, transfer switches, surge guard, flow, level and salt sensors, load cells, plant channels, accumulators, shower valve, ground anchors, battery gas detector. No price was found for the fuse, water lamp (UV), spring valve, refrigerator, hob and ladder.
 
 ## Review
 
-One separate reviewer opened 19 links and had 16 findings; all were acted on. The corrections were tested, not reviewed again. Links not opened a second time include battery, inverters, solar panels, climate units, toilet and alarms.
+One separate reviewer opened 19 links and had 16 findings; all were acted on. The corrections were tested, second review still due. Links not opened a second time include battery, inverters, solar panels, climate units, toilet and alarms.
 
 ## Labels
 
-- `price_label`, `mass_label`: SOURCED means that the page behind the link, or a page named in the same line, showed the figure. Nothing was weighed.
+- `price_label`, `mass_label`: SOURCED means that the page behind the link, or a page named in the same line, showed the figure. Everything is still to be weighed.
 - `mass_basis`: `net`, `shipping`, or `not stated`. Only `net` can be compared with a design weight without doubt.
 - `size_mm` is converted from inches where the page gave inches.
 - `python -m pytest tests/test_bom.py` checks the form and the sums, not whether a price is still true.

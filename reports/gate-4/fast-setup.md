@@ -1,6 +1,6 @@
 # From parked to Home mode in 20 minutes
 
-> **On paper only. DO NOT BUILD FROM THIS.** Every minute here is ASSUMED. Nobody has done any step, and nothing is drawn. SYS-002 needs three timed trials by a real person. For the shorter gooseneck, which the owner chose on 2026-12-25.
+> **On paper only. DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** Every minute here is ASSUMED. Nobody has done any step, and everything is still to be drawn. SYS-002 needs three timed trials by a real person. For the shorter gooseneck, which the owner chose on 2026-12-25.
 
 **Question:** the brief wants one person to go from parked to Home mode in 20 minutes or less. Can the design be changed so that it works?
 
@@ -63,7 +63,7 @@ The brief: Arrival is "level, stabilize, deploy, check for leaks, connect, warm 
 - **No water source near by, no Home mode:** the house arrives without house water, except for the 12 L of sealed drinking water.
 - **The clock counts people's work, not the machines' own time.** Hot water comes about 60 to 90 minutes after the heater starts. A cold house takes longer to warm; not studied here.
 - **Leaving the ground panels for the next day needs a full battery on arrival.** The electrical study must confirm that for winter.
-- The newest frame study leaves the house at road height with most of its weight on the tyres. So levelling is done with ramps or pads under the wheels, and the light rear jacks only steady it (SIMULATED there, not yet reviewed).
+- The newest frame study leaves the house at road height with most of its weight on the tyres. So levelling is done with ramps or pads under the wheels, and the light rear jacks only steady it (SIMULATED there, review still due).
 
 ## The changes
 
@@ -89,16 +89,16 @@ Minutes saved for one person, until people may go in / until Home.
 
 ## What to do with SYS-002
 
-It stays **not met**, by our own wording and by the brief's. The 20 minutes come from the owner's brief, so only the owner can change them. Proposed to the requirements role, not applied: add the 10 minutes of airing and the meter reading to its list, and always report both clocks. A limit that three runs out of three would likely keep lies near the slow end: about 50 minutes until people may go in and 90 until Home.
+It stays **unmet**, by our own wording and by the brief's. The 20 minutes come from the owner's brief, so only the owner can change them. Proposed to the requirements role, not applied: add the 10 minutes of airing and the meter reading to its list, and always report both clocks. A limit that three runs out of three would likely keep lies near the slow end: about 50 minutes until people may go in and 90 until Home.
 
 ## Checked, and what this does not cover
 
 - **By hand:** the likely hands-on minutes before going in add up to 27.3 with the recommended changes. One person can use only part of the 10 minutes of airing and waits 7 to 8, which gives 33 to 35 against 37 from the draws. The draws are higher because a slow step loses more than a quick one wins.
 - **Against camping owners' own reports:** most say 10 to 30 minutes for the basics ([one thread](https://community.goodsam.com/t5/travel-trailer-group/how-long-is-your-tear-down-setup-time/m-p/2323248), [another](https://www.forestriverforums.com/threads/set-up-time.145552/)). They are self-reported and do not mention our airing, tests or escape ladders.
-- **A separate reviewer had 12 findings,** all acted on. The worst: the missing airing. Others: somebody was sent inside before the anchors were set in bad weather, the truck moved while someone worked at the house, a self-starting leak test with nobody watching, and changes counted that were not recommended. The corrected version, the weight plan's steps and the anchor numbers were tested, not reviewed again.
+- **A separate reviewer had 12 findings,** all acted on. The worst: the missing airing. Others: somebody was sent inside before the anchors were set in bad weather, the truck moved while someone worked at the house, a self-starting leak test with nobody watching, and changes counted that were not recommended. The corrected version, the weight plan's steps and the anchor numbers were tested, second review still due.
 - `tests/test_fast_setup.py` checks the order: airing, meter, legs, steps and (when needed) anchors before the first foot inside.
 - **The handbook's arrival page has no line for the airing or the meter.** That must be added there.
 - The raised bed has no second way out yet, so its ladder time is a placeholder.
-- Not looked at: snow, children, pets, a person with less strength, a first-time user.
+- Still to be looked at: snow, children, pets, a person with less strength, a first-time user.
 
 **Next:** faster anchors, and the review of the number in the shell study. A timed trial of the outside steps on a rented trailer would replace the largest guesses (costs money, needs the owner's yes).

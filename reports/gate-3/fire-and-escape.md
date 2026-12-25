@@ -26,7 +26,7 @@ Seconds after the alarm. "Left": until the first SAF-10 limit breaks where the h
 - **SYS-011 asks for feet on the ground within 60 s.** The first person makes it, the second is down after 71 s (gooseneck) or 68 s (bumper-pull). The rule does not say whether it means one person or both.
 - **Bathroom,** one person, awake: 40 to 95 seconds left, 18 to 30 needed. It meets the bare need but not the 3 minutes.
 - **Helping a child or an injured person** takes about 93 (gooseneck) or 89 seconds (bumper-pull), or at least 50 by the front door (too kind: it counts normal crawling speed). That is too long for all six fires in the gooseneck and for four of six in the bumper-pull.
-- **Which limit falls first: sight.** Always sight, or all three together when the smoke arrives late. 60 °C follows within about half a minute. 1,400 ppm carbon monoxide comes last, 85 to 190 seconds after the start. We are fairly sure of this order for flaming fires. For a smouldering bed carbon monoxide may come first; not calculated.
+- **Which limit falls first: sight.** Always sight, or all three together when the smoke arrives late. 60 °C follows within about half a minute. 1,400 ppm carbon monoxide comes last, 85 to 190 seconds after the start. We are fairly sure of this order for flaming fires. For a smouldering bed carbon monoxide may come first; still to be calculated.
 - **A fire in the bed itself is the worst case in the plan.** Both windows are within 1 m of it. The only other way passes beside the bed, through a lane 0.6 m wide.
 
 ## Which ways out are left
@@ -72,10 +72,10 @@ Seconds gained for two people in bed, CALCULATED. Gains do not simply add up.
 | Ladder that must be fetched, 30 s | −25 | −25 | So it must hang ready |
 | Roof hatch that opens at the alarm | not trusted | not trusted | The sum says smoke stays up for minutes. Too good to believe without a fire model, but worth one |
 
-- **The door is easier in the bumper-pull.** The bed wall already reaches the ceiling; only a lane of 0.62 m is open. In the gooseneck the whole edge of the bed deck and the stairs are open. A curtain is not a smoke door; its gain is not calculated.
+- **The door is easier in the bumper-pull.** The bed wall already reaches the ceiling; only a lane of 0.62 m is open. In the gooseneck the whole edge of the bed deck and the stairs are open. A curtain is not a smoke door; its gain is still to be calculated.
 - **Bed fire:** with slow bedding and a fast alarm the sum gives 100 s (gooseneck) and 184 s (bumper-pull) against 180 asked. But the way out leads past the burning bed and is lost by our 1 m rule, so neither house passes.
 - **Bedding counts too.** NIST burned bedclothes on a better mattress: 508 to 525 kW for a queen bed (SOURCED). US law allows a mattress alone 200 kW.
-- **Not calculated:** a small sprinkler, a non-burning wall between hob and bay, moving the hob away from the door. The sum says nothing against them. A pan alone (111 kW at most, SOURCED) already fills the bed space with smoke, so the last two save the door, not the air.
+- **Still to be calculated:** a small sprinkler, a non-burning wall between hob and bay, moving the hob away from the door. The sum says nothing against them. A pan alone (111 kW at most, SOURCED) already fills the bed space with smoke, so the last two save the door, not the air.
 
 ## How far this can be trusted
 
@@ -99,11 +99,11 @@ Seconds gained for two people in bed, CALCULATED. Gains do not simply add up.
 
 ## Biggest weaknesses
 
-- **Escape times are guesses.** We found no measured time for climbing through such a window; HUD's 30 s goal for leaving a room is a judgement. Dressing is not counted.
-- **Growth of battery, power bay, entrance and diesel fires is ASSUMED** (medium). No test of these boxes exists. Battery gas can also explode; not calculated.
+- **Escape times are guesses.** We found no measured time for climbing through such a window; HUD's 30 s goal for leaving a room is a judgement. Dressing is left out of the count.
+- **Growth of battery, power bay, entrance and diesel fires is ASSUMED** (medium). No test of these boxes exists. Battery gas can also explode; still to be calculated.
 - **One battery pack's gas, without flames,** spread through the whole house, gives about 720 to 8,900 ppm of carbon monoxide, depending on the test used. SAF-01 must keep it outdoors.
 - **Smoke is taken to spread at once** along the whole ceiling. The bumper-pull's bed wall would slow it, so its lead may be larger. People at the table were not timed.
-- **An open window** was given no credit. In the sum it can hold the smoke up for minutes in the bumper-pull, but the climber's head is in that smoke. Hydrogen cyanide, hydrogen fluoride, wind and panic are not counted.
+- **An open window** was given no credit. In the sum it can hold the smoke up for minutes in the bumper-pull, but the climber's head is in that smoke. Hydrogen cyanide, hydrogen fluoride, wind and panic are left out of the count.
 
 ## Conflicts found
 
@@ -122,4 +122,4 @@ Seconds gained for two people in bed, CALCULATED. Gains do not simply add up.
 - **Alarms and real homes:** [NIST smoke alarm tests](https://corpora.tika.apache.org/base/docs/govdocs1/293/293295.pdf). **Waking:** [150 adults](https://link.springer.com/10.1186/s40621-020-00279-6). **Crawling:** [posture study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10935319/).
 - Sources were read through a page reader that summarises; some tables came out garbled. Check them against the originals. Every input, its label and all 18 sources: `sim/fire/inputs.yaml`.
 
-**Checked** by one separate reviewer: 5 findings, all acted on (the lead was overstated, the bed fire has no way out, the comparison with the tests was wrong). The corrections were not reviewed again.
+**Checked** by one separate reviewer: 5 findings, all acted on (the lead was overstated, the bed fire has no way out, the comparison with the tests was wrong). The corrections still need a second review.

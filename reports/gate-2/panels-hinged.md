@@ -1,6 +1,6 @@
 # Solar panels hinged to the house
 
-2026-12-25. For HZ-71 and DEC-039. The loose ground panels may not be connected with today's wiring (`loose-panels.md`), and six roof panels alone leave the house on outside power most days. So: can more panels hang on the house, with leads that never come off? Nothing was built, tested, bought or asked. CALCULATED by `electronics/ground-panels/hinged.py`; inputs in `hinged.yaml`, many ASSUMED. Full tables: `hinged.md`.
+2026-12-25. For HZ-71 and DEC-039. The loose ground panels may not be connected with today's wiring (`loose-panels.md`), and six roof panels alone leave the house on outside power most days. So: can more panels hang on the house, with leads that never come off? Everything is still to be built, tested, bought or asked. CALCULATED by `electronics/ground-panels/hinged.py`; inputs in `hinged.yaml`, many ASSUMED. Full tables: `hinged.md`.
 
 ## Answer
 
@@ -64,7 +64,7 @@ Places: sun 2, far 2, far 3 and rear. None over a bed window, almost none over t
 - **Time:** one after another takes about four minutes. A squall can rise from 10 to over 20 m/s in that time, so all four must be able to move together, or the rule starts lower.
 - **If one sticks out:** the worst arm of W4 carries about 3 kN at 22 m/s and up to 4.5 to 5 in harder wind, if both ends are locked. Locked at one end only: 4.6 and 7.1. One M8 insert holds 3.0 kN (ASSUMED, untested), so each foot needs several. Stuck and over 15 m/s forecast means leave.
 - **Drive:** its own supply and a hand crank reached from the ground. Bringing a panel in at 22 m/s takes about 0.6 to 0.9 kNm; 6 kg for the drive is ASSUMED.
-- **Not shown:** the raised second layer at road speed and in a 45 m/s storm (about 14 kN of lift on the locks of all four, reviewer, by hand). The mounts study finds even one layer not shown to hold (SAF-08), and counts 5.7 to 8.3 kN of pull on one panel at 49.2 m/s, held twice, on a stiff back with a support at least every 205 mm. That thread now sizes arms and locks. The feet must go into the roof frame, never into a panel.
+- **Still to be shown:** the raised second layer at road speed and in a 45 m/s storm (about 14 kN of lift on the locks of all four, reviewer, by hand). The mounts study finds even one layer still to be shown to hold (SAF-08), and counts 5.7 to 8.3 kN of pull on one panel at 49.2 m/s, held twice, on a stiff back with a support at least every 205 mm. That thread now sizes arms and locks. The feet must go into the roof frame, never into a panel.
 
 ## What could still shock someone
 
@@ -85,14 +85,14 @@ Electrical's two watched bonds, insulation test before start and no work on the 
 
 ## A portable power station, stopped half way
 
-Asked for first, then replaced by this study. Short finding, not reviewed: a 1 kWh station (10.6 kg) with one 200 W, 22 V folding panel (6.5 kg) brings very roughly 0.5 kWh a day, against the 26 to 30 the full garden needs. At 28 V a wet hand on each wire still gives up to about 57 mA, over the 40 at which a hand may lock on, but far under 240. It also puts a second lithium battery in the house. Not recommended.
+Asked for first, then replaced by this study. Short finding, review still due: a 1 kWh station (10.6 kg) with one 200 W, 22 V folding panel (6.5 kg) brings very roughly 0.5 kWh a day, against the 26 to 30 the full garden needs. At 28 V a wet hand on each wire still gives up to about 57 mA, over the 40 at which a hand may lock on, but far under 240. It also puts a second lithium battery in the house. Not recommended.
 
 ## What was checked
 
-- **Two separate reviews.** The first (12 findings) threw out our first choice, L4. We answered with W4. The second (10 findings) looked only at W4: the idea works, but it is about 45 kg heavier than we said, does not fit on the door side as drawn, shades the roof, covers the front door, and is not shown to be better than the trays. All acted on; the corrections were not reviewed again.
+- **Two separate reviews.** The first (12 findings) threw out our first choice, L4. We answered with W4. The second (10 findings) looked only at W4: the idea works, but it is about 45 kg heavier than we said, does not fit on the door side as drawn, shades the roof, covers the front door, and is still to be shown to be better than the trays. All acted on; the corrections still need a second review.
 - **Confirmed by the reviewer:** tipping, weights as entered, energy, places, and that way 1 is too wide.
 - **Hand sums:** `tests/test_hinged.py`, 7 tests.
-- **Not run:** CAD, clash check, road loads, mass roll-up, power tests. No shared number was changed.
+- **Still to be run:** CAD, clash check, road loads, mass roll-up, power tests. No shared number was changed.
 
 ## Next
 

@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 # 7. Windows, glass, doors and skylight: overview
 
-> **DO NOT SEND. NOT AN ORDER, NOT A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. No licensed person has read it. Sending it, or asking any shop, needs the owner's yes first.
+> **KEEP UNSENT. THIS IS NEITHER AN ORDER NOR A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. A licensed person still has to read it. Sending it, or asking any shop, needs the owner's yes first.
 
 **Not before:** one bed window has been built as a sample and opened with one push in the dark, the plywood bed trial (PT-06) has passed, and the wind factors at garden and rear wall have been simulated.
 
@@ -18,7 +18,7 @@ One fixed garden window ready made; glass panes for our own frames in both bed w
 | Bath window | hole 660 x 1,160 mm, 25 kg, tempered | DEC-049, provisional |
 | Rear glass door | hole 760 x 1,930 mm, 44 kg, tempered, hinges on the sun side | DEC-049, provisional |
 | Front door | own leaf of 60 mm foam, hole 906 x 2,050 mm, clear 818 x 1,986 mm, 33 kg | DEC-049, provisional |
-| Skylight | finished **hole** 1,848 x 941 mm (1.74 m²) in the drawn plan, not the pane. The pane follows from the curb, which is not worked out. The owner chose 2.00 m² | **OPEN** |
+| Skylight | finished **hole** 1,848 x 941 mm (1.74 m²) in the drawn plan, not the pane. The pane follows from the curb, which is still to be worked out. The owner chose 2.00 m² | **OPEN** |
 | Way out | an oval of 610 x 432 mm, 89 N (20 lb) or less, within 10 s, no key | Requirement |
 | Wind on the road, outward | garden 2.3 kPa, beds and bath 2.5, rear door 2.1, front door 2.5; inward 1.8. **Each to be held 2.0 times** | CALCULATED, confirmed by the window study; all but the garden's rest on ASSUMED wind factors |
 | Skylight glass and hold | vacuum pane toughened, laminated pane heat-strengthened, plain glass is not enough; structural silicone and a screwed metal frame; pull 6.1 kN, 8.9 in the upper case | DEC-048, provisional |

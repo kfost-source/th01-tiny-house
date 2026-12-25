@@ -171,7 +171,7 @@ def test_two_gardens_side_by_side():
 def test_dosing_machine_holds_with_one_bolt_open():
     sys.path.insert(0, str(ROOT / "garden")); import dosing_base as B, rack; text = (ROOT / "reports/gate-3/garden-dosing-base.md").read_text(encoding="utf-8")
     F = {k: (B.wall_bolt(k), B.feet(k)[1]) for k in B.CASES}; alone, both, net, old = F.values(); row = lambda n: next(x for x in text.splitlines() if x.startswith("|") and n in x)
-    assert max(alone[0], both[0], net[0]) < 2.4 and max(alone[1], both[1], net[1]) < 3.6 < old[1] and "not shown to meet SAF-08" in text              # shell's plates: wall 2.4, floor 3.6 kN, the long one 8.1
+    assert max(alone[0], both[0], net[0]) < 2.4 and max(alone[1], both[1], net[1]) < 3.6 < old[1] and "still to be shown to meet SAF-08" in text              # shell's plates: wall 2.4, floor 3.6 kN, the long one 8.1
     for n, v in (("Each direction alone", alone), ("All together at 60%", both), ("without gravity's help", net), ("first careful count", old)): assert f"{v[0]:.1f}" in row(n) and f"{v[1]:.1f}" in row(n), (n, v)
     assert B.supports((0, 0, 3), False)[:, 2].sum() == pytest.approx(181 * 9.81 * 4.5 / 1000) and next(x[3] for x in rack.checks()[0] if "Top rail" in x[0]) > 1.5
 

@@ -1,8 +1,8 @@
 # PACKING FOR MOVING DAY
 
-> **DRAFT. This house is not built and nothing on this page has been tested. Do not rely on it.**
+> **DRAFT, for reading only. House still to be built, every step on this page still to be tested.**
 >
-> **NOBODY CAN TOW BY THIS PAGE YET.** Coupler, chains, legs and the tie points in the bed are not settled.
+> **NOBODY CAN TOW BY THIS PAGE YET.** Coupler, chains, legs and the tie points in the bed are still to be settled.
 
 **All weights are provisional.*** Only two people ride. **A rack over the cab (open) carries the window ladders.**
 
@@ -18,7 +18,7 @@
 **Part 1: everybody up and out for good, BEFORE the truck backs under the house**
 
 - [ ] Spare wheel stays bolted at the front, driver's side. Table on it, box A on top. **Lifting the wheel, 97 lb (44 kg), takes two.** <!-- guides -->
-- [ ] Seats in box C, box D on it. 8 L water can in box B, not in frost. **Lids locked.** <!-- SAF-43, guides -->
+- [ ] Seats in box C, box D on it. 8 L water can in box B, in frost-free weather only. **Lids locked.** <!-- SAF-43, guides -->
 - [ ] Neck prop and shore cord, places 7 and 8, when they are off the house; box E on them, the tripod's pads flat on E. Box G (hoist, scale, test tools) beside box C. Panel anchors, place 11. Test blankets, head plate and chain in a bag by the tailgate, curb side. **Push pole and the driver's bar have no place yet.**† The house anchors stay at their place. <!-- SAF-16, guides, M-45 -->
 - [ ] **The window ladders,** two long, one short, onto the cab rack with the tripod's tubes, two people, step. Two ties each. Nothing behind the cab's back wall. <!-- SAF-40, SAF-28, SAF-08, guides -->
 - [ ] Rain covers low over the load, the curb side's front part after part 2. <!-- guides -->
@@ -26,7 +26,7 @@
 - [ ] **Two straps on every piece in the bed,** now. Shake each one. <!-- SAF-08 -->
 - [ ] Cab: three bags on the rear bench, each under a buckled belt, three on the floor behind the front seats, with 12 L of sealed water in soft pouches. Nothing above the front seats' backs. <!-- SAF-08, guides -->
 
-**Never in the cab with people:** anything hard or heavy, hard water cans, table, seats, anchors, tools; acid, garden salts, gas, loose batteries. <!-- SAF-08, guides -->
+**Forbidden in the cab with people:** anything hard or heavy, hard water cans, table, seats, anchors, tools; acid, garden salts, gas, loose batteries. <!-- SAF-08, guides -->
 
 **Part 2: hitched, standing beside the front of the bed, curb side**
 
@@ -49,9 +49,9 @@
 | **Over the truck, on bed or shelf** | **nothing** |
 
 - [ ] Every latch shut. Nothing loose. <!-- SAF-05, SAF-08 -->
-- [ ] Never more than 295 lb (134 kg) in the last metre at the rear wall, however little rides elsewhere.* <!-- SAF-38, guides -->
+- [ ] At most 295 lb (134 kg) in the last metre at the rear wall, however little rides elsewhere.* <!-- SAF-38, guides -->
 
-**On arrival** the drinking water goes indoors, then boxes B and E: pots, food. Never leave it in a freezing truck. <!-- SAF-43 -->
+**On arrival** the drinking water goes indoors, then boxes B and E: pots, food. Leaving it in a freezing truck is forbidden. <!-- SAF-43 -->
 
 ---
 \* provisional, may still change. † M-45 in the [list](../../interfaces/mismatches.md). Sums and sizes: [loading plan](../../reports/gate-4/loading-plan.md).

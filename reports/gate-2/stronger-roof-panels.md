@@ -28,7 +28,7 @@
 | More clamps on a framed panel | Shorter frame spans, less load on each clamp | **Counts only up to the maker's own highest load from behind.** It says nothing about the glass leaving its frame. The light and strong framed panels stop at 2,400 Pa: factor 0.95 |
 | A rail under the middle | Only with clamps on it. A rail the panel just lies on pushes up; it does not hold down | Only REC publishes three rails with six clamps: 6,000 Pa, by its own unlisted test. Factor **1.59** with the test margin taken off. 470 W, 1,205 mm wide, 75 kg more |
 | A stiffer frame | Trina's 35 mm frame: 5,400 Pa | Factor 2.15, or 1.43 if that is a test load. 445 W only, for 71 kg more. Not worth it |
-| A second hold | Must share no clamp, rail or joint with the first and carry everything alone | Second bolts in the same rail do not count. Wires over the panel could; **not shown for any panel, today's included** |
+| A second hold | Must share no clamp, rail or joint with the first and carry everything alone | Second bolts in the same rail do not count. Wires over the panel could; **still to be shown for any panel, today's included** |
 | **Glued strips close together, no frame** | Short spans, load spread over long lines of glue | **The only way that reaches 2.0 at 480 W and more, and only at the wind factor 1.7** |
 
 ## The panels
@@ -38,13 +38,13 @@ SAF-08 pulls with 2,517 Pa at the measured wind factor 1.7, 3,702 at the upper 2
 | Panel | Size, mm | kg | From behind, Pa | Factor, margin off | On the test load | Volts open, amperes shorted | Price | Six, kg more | Days won / saved | Stops at |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Today: Sunman 430 W, 15 strips | 2,054 x 1,093 | 7.3 | 2,400 | 2.05 (1.40) | 3.08 (2.09) | 49.8 / 10.7 | in the plan | 0 | 0 / 0 | second hold open |
-| [LONGi 540 W](https://static.longi.com/LR_7_60_HVHL_535_560_W_EN_8582051c27.pdf), light glass, frame | 1,990 x 1,134 | 16.3 | 2,400 | 0.64 (0.43) | 0.95 (0.65) | 44.9 / 15.3 | not found | 36 | 77 / 69 | **wind** |
+| [LONGi 540 W](https://static.longi.com/LR_7_60_HVHL_535_560_W_EN_8582051c27.pdf), light glass, frame | 1,990 x 1,134 | 16.3 | 2,400 | 0.64 (0.43) | 0.95 (0.65) | 44.9 / 15.3 | still to be found | 36 | 77 / 69 | **wind** |
 | [AIKO 500 W](https://aikosolar.com/wp-content/uploads/2025/07/Neostar-3P54-Mono-Glass-475-500W.pdf), glass, frame | 1,762 x 1,134 | 20.6 | 2,400 | 0.64 (0.43) | 0.95 (0.65) | 41.3 / 15.0 | [A$320](https://growenergy.com.au/products/aiko-neostar-3p54) | 62 | 53 / 52 | **wind,** weight |
-| **ZKFN SolarPegaL-S 505 W,** 19 strips | 1,957 x 1,130 | 11.7 | 2,400 | **2.05 (1.39)** | 3.07 (2.09) | 39.9 / 15.4 | not found | 35 | 52 / 51 | **no room for wires,** upper wind, current, weight, skylight |
-| [ZKFN SolarPega-S 515 W](https://www.zkfnsolar.com/assets/doc/spec/SolarPega-S_TDS_202605_V5.1.2_EN.pdf), 19 strips | 1,957 x 1,130 | 15.2 | 2,400 | 2.05 (1.39) | 3.07 (2.09) | 39.6 / 15.8 | not found | 56 | 58 / 57 | the same, heavier |
-| [DAS Solar 475 W](https://www.das-solar.com/en/site/series_details/1450), no frame, 15 strips | 2,148 x 1,134 | 10.2 | 2,400 | 2.05 (1.39) | 3.07 (2.09) | not given | not found | 19 | not run | **350 mm too long** |
-| [ZKFN SolarVela MAX 555 W](https://www.zkfnsolar.com/assets/doc/spec/SolarVela-MAX_TDS_202605_V1.3.1_EN.pdf), flexible, 15 strips | 2,250 x 1,200 | 7.6 | 2,400 | 2.04 (1.39) | 3.06 (2.08) | 53.0 / 12.9 | not found | 5 | 83 / 73 | **750 mm too long, too wide** |
-| [Sunman 520 W](https://sunmanafrica.co.za/wp-content/uploads/2024/12/SUNMAN-520-CI-SERIES.pdf), flexible, 15 strips | 2,246 x 1,197 | 7.7 | 2,400 | 2.04 (1.39) | 3.06 (2.08) | 49.5 / 13.6 | not found | 6 | 60 / 59 | **the same** |
+| **ZKFN SolarPegaL-S 505 W,** 19 strips | 1,957 x 1,130 | 11.7 | 2,400 | **2.05 (1.39)** | 3.07 (2.09) | 39.9 / 15.4 | still to be found | 35 | 52 / 51 | **no room for wires,** upper wind, current, weight, skylight |
+| [ZKFN SolarPega-S 515 W](https://www.zkfnsolar.com/assets/doc/spec/SolarPega-S_TDS_202605_V5.1.2_EN.pdf), 19 strips | 1,957 x 1,130 | 15.2 | 2,400 | 2.05 (1.39) | 3.07 (2.09) | 39.6 / 15.8 | still to be found | 56 | 58 / 57 | the same, heavier |
+| [DAS Solar 475 W](https://www.das-solar.com/en/site/series_details/1450), no frame, 15 strips | 2,148 x 1,134 | 10.2 | 2,400 | 2.05 (1.39) | 3.07 (2.09) | not given | still to be found | 19 | still to be run | **350 mm too long** |
+| [ZKFN SolarVela MAX 555 W](https://www.zkfnsolar.com/assets/doc/spec/SolarVela-MAX_TDS_202605_V1.3.1_EN.pdf), flexible, 15 strips | 2,250 x 1,200 | 7.6 | 2,400 | 2.04 (1.39) | 3.06 (2.08) | 53.0 / 12.9 | still to be found | 5 | 83 / 73 | **750 mm too long, too wide** |
+| [Sunman 520 W](https://sunmanafrica.co.za/wp-content/uploads/2024/12/SUNMAN-520-CI-SERIES.pdf), flexible, 15 strips | 2,246 x 1,197 | 7.7 | 2,400 | 2.04 (1.39) | 3.06 (2.08) | 49.5 / 13.6 | still to be found | 6 | 60 / 59 | **the same** |
 | [REC 470 W](https://www.recgroup.com/sites/default/files/2025-04/Web_DS_REC%20Alpha%20Pure-RX_EN%20US_042025.pdf), glass, three rails | 1,728 x 1,205 | 22.7 | 6,000 | 1.59 (1.08) | 2.38 (1.62) | 65.7 / 9.0 | [$371](https://store.solarcellzusa.com/products/rec-alpha-pure-rx-series-470w) | 75 | 34 / 34 | **wind, width, weight;** a pair makes 150 V in frost, the controller's limit |
 | [Trina 445 W](https://www-cdn.trinasolar.com/wwwstorage/sites/17/DT-M-0130-NA-EN-A-Datasheet_Vertex-S_NEG9RH.25_2026_A.pdf), glass, stiff frame | 1,762 x 1,134 | 22.0 | 5,400 | 1.43 (0.97) | 2.15 (1.46) | 35.7 / 15.8 | not looked for | 71 | 15 / 14 | **weight** for almost no gain |
 
@@ -76,7 +76,7 @@ Version 3 of the layout: three lengthwise on the far side, two lengthwise ahead 
 ## Kilos and height
 
 - Six of the best one weigh **121 kg with mounts instead of 85.** They lie 3.4 m above the road and lift the mass centre of a 5,480 kg house by about 12 mm (centre at 1.5 m, ASSUMED).
-- **The 35 kg are not free:** the 10% reserve is not met now. Frame, hitch and sway must be run with them.
+- **The 35 kg are not free:** the 10% reserve is unmet now. Frame, hitch and sway must be run with them.
 - Rails and clamps for framed panels are ASSUMED at 4 kg a panel, on the light side.
 
 ## Wiring
@@ -96,4 +96,4 @@ Version 3 of the layout: three lengthwise on the far side, two lengthwise ahead 
 
 `electronics/normal-days/panels.py` with `panels.csv` (sheets) and `panel-results.csv`; wind, glue, strips and wires from `sim/roof-mounts/mounts.py`. CALCULATED. Days SIMULATED with the twin's loads, mean of five cities, water kept hot all day ([more normal days](more-normal-days.md)). Sheets were read as text through a service, not as drawings.
 
-**Checked:** one separate review, 12 findings, worked in. It turned the test load from an "if" into the counting number, found the 350 mm in the guide, the glass sum that speaks against the stretch and the missing room for the wires. The answer went from "one comes close" to "no". This version was not reviewed again; the room beside the skylight was corrected by the roof mounts study.
+**Checked:** one separate review, 12 findings, worked in. It turned the test load from an "if" into the counting number, found the 350 mm in the guide, the glass sum that speaks against the stretch and the missing room for the wires. The answer went from "one comes close" to "no". This version still needs a second review; the room beside the skylight was corrected by the roof mounts study.

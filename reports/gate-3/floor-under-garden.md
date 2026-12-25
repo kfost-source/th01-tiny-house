@@ -58,7 +58,7 @@ They come on top of the pulls and are in no number above. With factor 1.5, CALCU
 
 ## Not in it
 
-- One separate reader looked at this version, six findings, worked in, not read again.
+- One separate reader looked at this version, six findings, worked in, second reading still due.
 - How the long garden tanks' back edge is held down.
 - Tolerances in gluing, and how such large plates are glued without air under them.
 - Whether each pull is spread over its bolts evenly.

@@ -3,7 +3,7 @@
 > 2026-12-24, after this report: the weight study (DEC-016) changed the masses to 4,280 kg, the axle place to 5.62 m and the planned tongue load to 1,060 lb, and moved the battery box and axle mount 50 mm forward. Weights, axle places and sway figures below are the ones before that. See `weight-savings.md`.
 
 **Question:** do the garden, the full-size dosing machine, the tanks and two people fit in 13.8 m², with two ways out and a house that tows well?
-**Answer:** it fits, on paper. Plan B passes every space check, keeps the 6 m² garden and has walkways about 0.72 m wide. In simulation it settles at 88 km/h in every loading the departure check would let through. At 105 km/h it passes only as planned; 10% of the cargo at the rear wall already puts it a hair over the limit. **The weight is the bad news: with items nobody had counted, the likely margin is about 2%, not 9.4%.** The battery now sits beside the way out instead of all across it, and a fire engineer must still judge both ways out. CALCULATED and SIMULATED from ASSUMED places and masses.
+**Answer:** it fits, on paper. Plan B passes every space check, keeps the 6 m² garden and has walkways about 0.72 m wide. In simulation it settles at 88 km/h in every loading the departure check would let through. At 105 km/h it passes only as planned; 10% of the cargo at the rear wall already puts it a hair over the limit. **The weight is the bad news: with items nobody had counted, the likely margin is about 2% instead of 9.4%.** The battery now sits beside the way out instead of all across it, and a fire engineer must still judge both ways out. CALCULATED and SIMULATED from ASSUMED places and masses.
 
 ![The three plans](../../layout/plans.png)
 
@@ -76,7 +76,7 @@ The 4,110 kg is the budget. These items are in no budget line. All are ASSUMED, 
 | Average expected, because surprises are mostly upward | 4,459 kg | 1.7% | 376 kg |
 | All items at the high end | 4,710 kg | **over the 10,000 lb cap** | 628 kg |
 
-If the items vary on their own, the sum is good to about ±80 kg. Nine budget lines are first guesses too, and that is not in this range. The largest of them is the 382 kg for frame, tongue, coupler and jacks: the reviewer thinks it looks light, and nobody has sized it. **The chassis should be drawn for the full 4,536 kg.**
+If the items vary on their own, the sum is good to about ±80 kg. Nine budget lines are first guesses too, and that is not in this range. The largest of them is the 382 kg for frame, tongue, coupler and jacks: the reviewer thinks it looks light, and it is still to be sized. **The chassis should be drawn for the full 4,536 kg.**
 
 ## Safety points that are open
 
@@ -111,7 +111,7 @@ At the real weight the 1,100 lb limit leaves less room. With the axles set for 1
 | Full 4,536 kg, 5.63 m: swing at 105 km/h | 4.9% | **6.2%, fails** | 3.5% | **7.2%, fails** |
 | tongue load | 1,090 lb, 10.9% | 1,066 lb, 10.7% | **1,129 lb, over** | 1,051 lb, 10.3% |
 
-At 88 km/h all of these stay at or under 1.4%. At 4,536 kg, 11% of the weight is exactly 1,100 lb, so the brief's 11 to 12% band has no room left there. The brief's wish to be steady at 105 km/h with 10% of the load in the wrong place is **not met**.
+At 88 km/h all of these stay at or under 1.4%. At 4,536 kg, 11% of the weight is exactly 1,100 lb, so the brief's 11 to 12% band has no room left there. The brief's wish to be steady at 105 km/h with 10% of the load in the wrong place is **unmet**.
 
 With the uncertain truck, tyre and wind values varied, 70% of combinations pass the turn at 105 km/h as planned, 63% with 10% of the cargo at the rear. At 88 km/h it is 98% and 96%. So the 88 km/h design speed stays. **The departure check must block towing below 10% tongue load and above 1,100 lb.** The combined study's 2.5% used rough places; the real ones give 3.8%.
 
@@ -120,7 +120,7 @@ Side to side, the boxes put the balance point 7 mm toward the curb on the road.
 ## What the plan costs
 
 - **A little sun for the crops.** Garden glass, furniture and deep window openings leave the vines 6.5 instead of 7.9 mol/m²/day and the trays 3.7 instead of 4.4, year average with shades in use. Lamps need about 0.4 kWh/day more. The crop plan has been rerun with this; the best month still gives about 660 g/day.
-- **The bed is made up every evening.** The brief's 60 seconds with one hand is not shown.
+- **The bed is made up every evening.** The brief's 60 seconds with one hand is still to be shown.
 - **Pumped waste.** The waste tank sits behind the axles to keep the hitch load down, about 4 m from the toilet. It needs a vacuum toilet or a pump.
 - **Reach.** The trays are 0.8 m deep and the vines hang above them. A small person may need the trays to slide.
 
@@ -135,12 +135,12 @@ Side to side, the boxes put the balance point 7 mm toward the curb on the road.
 - Daylight: with all windows closed the model reads zero light. Three times more rays change the average by 0.1% and any one spot by up to 2.2%. Direct light by hand sum, nothing in the way: 0.037, 0.044 and 0.063 for skylight, far and rear windows, and sun side, against 0.033, 0.044 and 0.039 traced. The sun side is lower because the plants stand in front of it.
 - STEP file: 32 blocks written, 32 read back, same volume.
 - **A separate reviewer** made 12 findings on the first draft and rebuilt its masses and tongue load. The largest changed the plan: the inverter left its place under the bed, the waste tank moved back because filling it overloaded the hitch (1,143 lb), the acid machine got walls, the battery box became narrower, and the garden got room for its front. 
-- **A second separate review** of the corrected plan made 12 findings. It confirmed masses, balance and axle place with its own sums. The box under the floor was too small for six packs with insulation and plugs, and it stood where the axle tube goes when the axles move forward. Both are fixed: a larger box, more air over the axles, 100 mm of forward travel instead of 200. Wheel covers, water heater, treatment and catch tank now have blocks. Two more battery places were compared (DEC-014). The weight list grew by 76 kg, mostly wet root media. The reviewer then checked the fixes and found the wheel covers too short for the promised axle range; they now cover all of it. That last change was tested, not reviewed.
+- **A second separate review** of the corrected plan made 12 findings. It confirmed masses, balance and axle place with its own sums. The box under the floor was too small for six packs with insulation and plugs, and it stood where the axle tube goes when the axles move forward. Both are fixed: a larger box, more air over the axles, 100 mm of forward travel instead of 200. Wheel covers, water heater, treatment and catch tank now have blocks. Two more battery places were compared (DEC-014). The weight list grew by 76 kg, mostly wet root media. The reviewer then checked the fixes and found the wheel covers too short for the promised axle range; they now cover all of it. That last change was tested, review still due.
 - A fault found on the way: `sim/towing/dosing_machine.py` could not run on the live numbers, because the check that guards the baseline study stopped it. Fixed.
 
 ## What this does not cover
 
-No part is designed; these are blocks that reserve space. Frame rails, axle tubes, axle travel and brackets are ASSUMED (`under_floor` in `layout/layouts.yaml`). Kitchen, fridge cupboard and both side walls are cut around the wheel covers, 230 mm deep and 100 mm high, long enough for every axle place. Not checked: body sizes beyond walkways, noise at the pillow, summer heat with the garden under the skylight (SYS-016), pipes and ducts, frost protection of the tanks under the floor, chassis cross-members and springs against the boxes under the floor, wall strength with 4.5 m² of glass in one side wall, and road shock on the dosing machine (ICD-01). Escape sizes come from judgment, because NFPA 1192 is UNREAD. The plan has not been called safe by anyone qualified.
+No part is designed; these are blocks that reserve space. Frame rails, axle tubes, axle travel and brackets are ASSUMED (`under_floor` in `layout/layouts.yaml`). Kitchen, fridge cupboard and both side walls are cut around the wheel covers, 230 mm deep and 100 mm high, long enough for every axle place. Still to be checked: body sizes beyond walkways, noise at the pillow, summer heat with the garden under the skylight (SYS-016), pipes and ducts, frost protection of the tanks under the floor, chassis cross-members and springs against the boxes under the floor, wall strength with 4.5 m² of glass in one side wall, and road shock on the dosing machine (ICD-01). Escape sizes come from judgment, because NFPA 1192 is UNREAD. The plan has not been called safe by anyone qualified.
 
 ## What the chassis must respect
 

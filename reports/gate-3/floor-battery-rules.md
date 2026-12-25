@@ -2,7 +2,7 @@
 
 **2026-12-25. By reading only; nobody was contacted.** Pages were read through a reader that summarises. The pack is the one being studied on branch `gate2/floor-pack`: two halves of 48 V, about 28 kWh, in sealed trays between the rails ahead of the axles, gas led above the roof. **Nothing here says that a pack is safe, approved or road legal,** and a rule we did not find is not a permission.
 
-> **Newest, 05:06 UTC:** product and place are open again. Working product is now two EPT 48 V modules (a boat battery), one half between the axle tubes and one behind the wheels, about 1.1 m from the front door instead of 0.6 (floor pack study, `floor-pack.md`, not merged). **No UL listing was found for them.** **Only that missing listing carries over from the ship module below:** the maker's DNV approval is for its ship version and does not name this product, so neither the range nor the "no propagation" result may be used for it. Where the page below says 0.6 m, both halves ahead of the axles or RoyPow, it describes the older sketch. [Can an unlisted battery get the label?](#can-an-unlisted-battery-get-the-label)
+> **Newest, 05:06 UTC:** product and place are open again. Working product is now two EPT 48 V modules (a boat battery), one half between the axle tubes and one behind the wheels, about 1.1 m from the front door instead of 0.6 (floor pack study, `floor-pack.md`, still to be merged). **No UL listing was found for them.** **Only that missing listing carries over from the ship module below:** the maker's DNV approval is for its ship version and does not name this product, so neither the range nor the "no propagation" result may be used for it. Where the page below says 0.6 m, both halves ahead of the axles or RoyPow, it describes the older sketch. [Can an unlisted battery get the label?](#can-an-unlisted-battery-get-the-label)
 
 **Answer**
 
@@ -23,7 +23,7 @@
 | Ground clearance | Law | No federal figure for trailers found | Lowest point drawn at 309 mm, level with the axle tubes. A question of damage, not of a rule found |
 | [49 CFR 393.30](https://codes.findlaw.com/cfr/title-49-transportation/cfr-sect-49-393-30/), battery installation | Law for business trucks | Covered, vented, drained | A private owner's unpaid moves are [exempt](https://www.law.cornell.edu/cfr/text/49/390.3). **The hired carrier of step R7 is not covered by that: ask** |
 | **ANSI/RVIA,** the RV battery standard, 2025 edition, [as Lithionics reports it](https://lithionics.com/2026-rvia-standards-rv-oems/), up to 60 V, enforced from 2026-09-01 | Label | Lithium battery listed by a recognised laboratory, UL 1973 or UL 2054, and the listing should cover the whole battery with case and electronics | **Missing** for an own pack. It [binds the member makers, not self-builders](https://www.batterytrail.com/posts/nfpa-1192-lithium-battery-installation-rv/); we expect an inspector to use it. **The paper itself is unread** and may name places, cases or gas: the first thing to read |
-| The [2020 edition](battery-rules.md) of the same, replaced | Shows what to expect | Follow listing **and the maker's instructions.** A compartment made for vented batteries may hold lithium only if it "will not impede the safe exit" | **Way out not shown:** the front door is about 0.6 m from the pack. Whether the new edition keeps these words is not known |
+| The [2020 edition](battery-rules.md) of the same, replaced | Shows what to expect | Follow listing **and the maker's instructions.** A compartment made for vented batteries may hold lithium only if it "will not impede the safe exit" | **Way out still to be shown:** the front door is about 0.6 m from the pack. Whether the new edition keeps these words is still unknown |
 | [NOAH](https://noahcertified.org/noah-standard/dwelling/), chapter 14 | Label, another program | A management system, and protection from heat, shaking and gas; electrical code | Names no place and no listing. The electrical code may ask for one; unread |
 | [Washington's rule](https://apps.leg.wa.gov/wac/default.aspx?cite=296-150V-1303) for vendor and medical units | Guidance | Securely attached, tight toward the inside, vented straight outdoors, 2 in² (13 cm²) open at top and at bottom, no spark in it | Tight floor and duct match the aim. **A sealed tray has no two openings.** They were written for ordinary batteries; let the inspector say which he wants |
 | Doors and windows | Guidance (house rules) | 3 ft (914 mm) | **Missed at the front door,** about 0.6 m. The duct's mouth must keep it too, from the skylight and every window |
@@ -55,7 +55,7 @@ NFPA 1192 itself and the electrical code are unread.
 Both RV standards carry a clause for other ways:
 
 - **NFPA 1192, section 1.5,** in a [committee paper](https://docinfofiles.nfpa.org/files/AboutTheCodes/1192/1192_A2025_REC_AAA_PIResponses.pdf): materials and methods not named in it are allowed if acceptable to the authority, which may ask for evidence of safety. The same paper defines "approved" as acceptable to the authority.
-- **The RV battery standard of 2020, section 1-3,** [read here](https://ia601909.us.archive.org/9/items/ansi-rvia-lv-standard-for-low-voltage-systems-in-conversion-and-recreational-vechicles/): the same in other words. **But section 2-3 says lithium batteries "shall be listed".** An inspector can read the clause as not reaching a point that is so plainly prescribed. Whether the edition of 2025 keeps it is not known.
+- **The RV battery standard of 2020, section 1-3,** [read here](https://ia601909.us.archive.org/9/items/ansi-rvia-lv-standard-for-low-voltage-systems-in-conversion-and-recreational-vechicles/): the same in other words. **But section 2-3 says lithium batteries "shall be listed".** An inspector can read the clause as not reaching a point that is so plainly prescribed. Whether the edition of 2025 keeps it is still unknown.
 
 So it is the inspector's decision, not a right. Nothing found says that an engineer's letter alone is enough.
 
@@ -103,6 +103,6 @@ Lines 1 to 4 need the owner's yes, because they mean contact or money.
 ## Where this is weak
 
 - The RV rule is known only through battery sellers. The paper itself has to be bought.
-- A separate reviewer read this page; its findings are worked in, the corrections were not reviewed again.
+- A separate reviewer read this page; its findings are worked in, the corrections still need a second review.
 - Pack sizes, weights and distances are first hand sums of the floor pack study and will change.
 - "Not a listing" for ship approvals is our reading of OSHA's list; an inspector may still accept them.

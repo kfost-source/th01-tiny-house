@@ -1,8 +1,8 @@
 # Everything that protects people, and how to find a dead one
 
-**DRAFT for a house that is not built. No test here has been tried, no time measured.** Made from [protections.csv](protections.csv) by `python safety/protections.py --write`; change the CSV, not this page.
+**DRAFT for a house that is still to be built. No test here has been tried, no time measured.** Made from [protections.csv](protections.csv) by `python safety/protections.py --write`; change the CSV, not this page.
 
-**In short:** {total} protections that can fail without anybody noticing. **For {none} of them no part is chosen or designed,** so today nothing could be tested. {monthly} belong in the monthly round, together about {minutes} minutes if each takes what we ASSUME. {nobody} cannot be tested at all, or are not built.
+**In short:** {total} protections that can fail without anybody noticing. **For {none} of them no part is chosen or designed,** so today nothing could be tested. {monthly} belong in the monthly round, together about {minutes} minutes if each takes what we ASSUME. {nobody} cannot be tested at all, or are still to be built.
 
 - **What to look for first:** [the protections without a part, most dangerous first](missing-parts.md), with examples and prices for ten.
 - **Why:** SAF-41 asks for a list with a test, an interval and an end date for each. A smoke alarm chirps when its battery is empty; most of the others say nothing.

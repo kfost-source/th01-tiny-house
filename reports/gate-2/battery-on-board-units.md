@@ -2,7 +2,7 @@
 
 > **On hold since 04:39 UTC:** the owner asked for a battery in the floor, built like an electric car's. Kept as a record.
 
-2026-12-25. **DRAFT for the owner's page. Makers' papers read as text, hand sums, ASSUMED parts. Nothing built, burnt, shaken or measured; nobody contacted. Nothing here is called safe.** The owner decided: the batteries always stay on board, and may hang on the outside. The bed fire thread judges the places for getting out (`reports/gate-3/wall-battery-places.md`, then `battery-on-board.md`). This page gives product, fixing, fire wall and weight.
+2026-12-25. **DRAFT for the owner's page. Makers' papers read as text, hand sums, ASSUMED parts. Everything is still to be built, burnt, shaken or measured; nobody contacted. Nothing here is called safe.** The owner decided: the batteries always stay on board, and may hang on the outside. The bed fire thread judges the places for getting out (`reports/gate-3/wall-battery-places.md`, then `battery-on-board.md`). This page gives product, fixing, fire wall and weight.
 
 ## Answer
 
@@ -18,8 +18,8 @@
 | --- | --- | --- | --- |
 | Weight | 272 kg | 280 | **246** |
 | Cells that ran away, whole unit | 4 of 16 (house version) | **not published** | **no test of a whole pack found** |
-| Burnable gas | 684 L | not published | not known |
-| Next unit caught? | No, 25 mm apart, upright | "no propagation between units", 152 mm apart | not known |
+| Burnable gas | 684 L | not published | still unknown |
+| Next unit caught? | No, 25 mm apart, upright | "no propagation between units", 152 mm apart | still unknown |
 | Position | **On its back advised,** never back up | "Always" upright | Upright or on its long side |
 | Vehicles | RVs and "mobile construction trailers" listed as places; nothing on being towed | Nothing | Brackets for vehicles supplied; "sensitive to mechanical shock" |
 | Forbidden outside | Direct sun, **salt spray,** condensation, flooding, "excessive vibrations" | Direct sun, direct rain, standing water | Direct sun, heavy rain |
@@ -35,10 +35,10 @@ Sources and all other units: [the page on wall batteries](battery-wall-units.md)
 
 | Load | What we propose | State |
 | --- | --- | --- |
-| Weight | A steel platform on the trailer's frame. The units stand on it; **the house wall carries nothing** | EG4 asks for feet that carry the weight; frame not calculated |
+| Weight | A steel platform on the trailer's frame. The units stand on it; **the house wall carries nothing** | EG4 asks for feet that carry the weight; frame still to be calculated |
 | Brakes, bumps | Cradle and two straps for each unit. Our load rule SAF-08 (3 g upward, factor 1.5, one fixing open) gives **6.2 kN** for 140 kg; 8 g sideways about 11; **the 20 g along the road that [battery-place](../gate-3/battery-place.md) asks: 27 kN** | CALCULATED, no drawing |
 | Shaking | Rubber feet between platform and cradle | **No maker gives a number.** This needs a shake test or the maker's word |
-| **Crash from behind** | 300 mm free of hard things behind the unit, and a guard tied to both frame rails (350 kN, 20 kJ asked). Fuses at the units, cables leaving forward, a cut-off that can be reached with the rear crushed | **Not calculated; 40 kg is a placeholder.** Without the 300 mm a car at 13 to 27 km/h could already reach the battery. Short circuit, gas and fire can come hours later |
+| **Crash from behind** | 300 mm free of hard things behind the unit, and a guard tied to both frame rails (350 kN, 20 kJ asked). Fuses at the units, cables leaving forward, a cut-off that can be reached with the rear crushed | **Still to be calculated; 40 kg is a placeholder.** Without the 300 mm a car at 13 to 27 km/h could already reach the battery. Short circuit, gas and fire can come hours later |
 | **Salt, stones, rain** | Closed plate below and toward the wheels, open at sides and top; rinse after salted roads | The tires throw spray 0.7 m ahead of the rear wall, and the air behind a house on the road pulls it in. **Discover: salt spray and condensation are ruled out, so no.** EG4: no direct rain or standing water, salt not mentioned. Victron: no heavy rain. A plate lessens it; it does not make the place allowed |
 | Sun | Shade 30 to 50 mm off the unit, open top and bottom | Both makers forbid direct sun |
 | Heat | Shade and air only. Phoenix: cells about 46 to 53 °C at worst (SIMULATED) against our own limit of 45 | Over our limit; Discover wants air up to 40 °C |
@@ -63,7 +63,7 @@ CALCULATED, `sim/battery-box/units_on_board.py`. Units, fixing, fire wall, stron
 | Rear wall, fire wall over all of it | 529 / 537 | 5,625 | 45 | **18.0%** |
 | One niche in each side, behind the wheels, first count | 490 / does not fit | 5,586 | 84 | 19.3% |
 
-Today's battery stands at 412 kg in the weight list. A guard that really works, the new door and the moved heat pump, hood outlet and window are **not** in the sums. **So it is not shown that the house stays under its limit.** Moving the rear heat pump forward helps the hitch a little. Belongings at the front wall add up to about 170 kg on the hitch, so the share changes with packing.
+Today's battery stands at 412 kg in the weight list. A guard that really works, the new door and the moved heat pump, hood outlet and window are **not** in the sums. **So it is still to be shown that the house stays under its limit.** Moving the rear heat pump forward helps the hitch a little. Belongings at the front wall add up to about 170 kg on the hitch, so the share changes with packing.
 
 - **Outer width on the road, 2,438 mm at most.** The body has 2,420. Nothing 250 mm deep can hang on a long side without a niche.
 - **Niche:** 690 mm are free between wheels and rear end, about 585 between two fire walls and the plate at the wheel. Discover needs 515 with the maker's gaps. **EG4 does not fit:** 566 wide and 152 free at each side make 870. Two units side by side do not fit either. About 0.4 m of depth goes from the room.
@@ -73,16 +73,16 @@ Today's battery stands at 412 kg in the weight list. A guard that really works, 
 
 ## 5. The niche, line by line
 
-> **Overtaken:** a separate review (eight findings) and the fire and trailer threads changed this count. The crash guard was missing, the sheet above the niche stops flame but not heat, 0.40 m of depth is not there, and the shield would hang only 287 mm above the road. **Count now with [the page on vehicle packs](battery-vehicle-packs.md): 560 to 633 kg, not 466.** Kept as a record of where the weight comes from.
+> **Overtaken:** a separate review (eight findings) and the fire and trailer threads changed this count. The crash guard was missing, the sheet above the niche stops flame but not heat, 0.40 m of depth is not there, and the shield would hang only 287 mm above the road. **Count now with [the page on vehicle packs](battery-vehicle-packs.md): 560 to 633 kg instead of 466.** Kept as a record of where the weight comes from.
 
-The idea: **hang the units low.** They start 445 mm under the floor, as today's side boxes ahead of the wheels do, and reach only about 0.55 m above it. Then the hole in the room is 0.69 x 0.40 x 0.55 m, not 1.1 m high. Whether the frame leaves 0.40 m of depth there, and enough room above the road, is for trailer and layout.
+The idea: **hang the units low.** They start 445 mm under the floor, as today's side boxes ahead of the wheels do, and reach only about 0.55 m above it. Then the hole in the room is 0.69 x 0.40 x 0.55 m instead of 1.1 m high. Whether the frame leaves 0.40 m of depth there, and enough room above the road, is for trailer and layout.
 
 | kg, both niches | First count | Lean | Why it is there, what can go |
 | --- | --- | --- | --- |
 | Fire wall, build-up E | 99 | 77 | **Because of the room and the way out, not the bedroom.** Smaller hole, no floor under the unit: only open air there. Back and the end at the wheel reach 0.1 m past the unit's underside. Its two steel skins are the notch's wall |
 | Sheet up the outer wall above | 0 | 11 | Added: flame and hot gas rise along the outer wall |
-| Platforms, cradles, straps | 50 | 35 | One welded cradle per unit instead of platform and cradle. **Must still hold 27 kN;** not calculated |
-| Framing round the hole | 25 | 15 | The fire wall's skins carry part of it. Not calculated |
+| Platforms, cradles, straps | 50 | 35 | One welded cradle per unit instead of platform and cradle. **Must still hold 27 kN;** still to be calculated |
+| Framing round the hole | 25 | 15 | The fire wall's skins carry part of it. Still to be calculated |
 | Steel plate at the wheel, 3 mm | 0 | 21 | Added: burst tire, stones |
 | Stone, sun and spray guards | 12 | 8 | The units' IP65 case makes a rain cover needless. **It does not replace stone plate, shade and spray plate** |
 | Cables to the inverters | 12 | 12 | 3.0 and 5.5 m, 1.4 kg a metre (electrical) |
@@ -94,7 +94,7 @@ The idea: **hang the units low.** They start 445 mm under the floor, as today's 
 
 **What hanging low costs:**
 
-- **Burst tire.** A strip of tread of 2 kg thrown at 55 mph carries about 600 J; a plate that gives way 50 mm feels about 12 kN, with 5 kg about 30 kN (CALCULATED, strip ASSUMED). A plate of 3 mm with 20 mm of room behind it is a guess to start from, **not shown to hold.** With the 20 mm there are it is about 30 kN for 2 kg and 76 for 5. A wheel that comes off is not covered.
+- **Burst tire.** A strip of tread of 2 kg thrown at 55 mph carries about 600 J; a plate that gives way 50 mm feels about 12 kN, with 5 kg about 30 kN (CALCULATED, strip ASSUMED). A plate of 3 mm with 20 mm of room behind it is a guess to start from, **still to be shown to hold.** With the 20 mm there are it is about 30 kN for 2 kg and 76 for 5. A wheel that comes off is not covered.
 - **A burning tire or a glowing brake** stands beside the unit. The fire wall at that end must work from the wheel's side too.
 - **Water.** The underside hangs about 392 mm above the road. The makers rule out flooding. So: do not drive into water of unknown depth, do not park where water can stand, and after water at the unit nobody sleeps in the house until it is checked. IP65 is not proof against being under water.
 - **Spray and salt** hit it all the way. Discover rules out salt spray, guard or not.
@@ -119,7 +119,7 @@ The idea: **hang the units low.** They start 445 mm under the floor, as today's 
 | Fire test of the whole battery | **None found,** so nobody can say how much gas or whether one lights the next, 10 mm apart | 4 of 16 cells, 684 L, house version |
 | Gas outlet | Threaded, 3/4 inch. A pipe for each pack could lead gas a little way, down or out. **Not over the roof as a promise:** a fast burst may be too much for it, about 75 kPa or more in 1 m of pipe | None described |
 | Frost | No charging below 0 °C; own heater, power for our type not clear in the text. In one setting it lives on the charger, in the other on the battery until that is low: **the same lock-up in long frost** | The same, below half charge |
-| Outside | IP65, but not in direct sun or heavy rain; salt not found | Salt spray and condensation ruled out |
+| Outside | IP65, but not in direct sun or heavy rain; salt still to be found | Salt spray and condensation ruled out |
 | Life | 2,500 cycles at 80% use | 46.5 MWh warranted |
 | Signals by wire | One, at low charge | Data link through a box |
 

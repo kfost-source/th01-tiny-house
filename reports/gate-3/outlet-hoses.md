@@ -29,7 +29,7 @@ All CALCULATED. The elbows' sizes are ASSUMED, because the maker's pages read gi
 
 A hand does not reach bolts at the floor there (87 mm wide, 515 deep, machine thread). So nothing is screwed at the bottom. CALCULATED by hand, not read by a separate reader.
 
-- **Two fixed heads in the floor, x 3,184, y 355 and 450:** M8 of stainless steel, blind in the 8 mm plate, head 14 across. The underside of the head stands 10 above the floor. x 3,184, not 3,188: only so 9 mm of closed seal stay between hook and sheet.
+- **Two fixed heads in the floor, x 3,184, y 355 and 450:** M8 of stainless steel, blind in the 8 mm plate, head 14 across. The underside of the head stands 10 above the floor. x 3,184 instead of 3,188: only so 9 mm of closed seal stay between hook and sheet.
 - **Two keyholes in the bottom fold:** round hole 16, slot 8.5 wide and 20 long. **The round hole is at the slot's sun wall end,** because the piece moves toward the sun wall and the head stays. An aluminium angle 30 x 30 x 4, 60 long, is riveted into the fold at each, with the same keyhole.
 - **How it goes in:** set down 20 mm nearer the walkway, so that the heads come up through the round holes; then push it 20 mm toward the sun wall. The same push closes the seals at the sun wall and at the wheel cover's side and brings the notch round its pipes.
 - **How it stays:** the removable end piece at y 620 and the screws along the top stop it from sliding back.
@@ -42,7 +42,7 @@ A hand does not reach bolts at the floor there (87 mm wide, 515 deep, machine th
 
 - **Against rattling:** a soft hollow rubber seal under the fold, 9 wide at x 3,194 to 3,203, 5 high, squeezed to 3; and a rubber disc of 1.5 on the angle under each head. 3 seal + 1.5 fold + 4 angle + 1.5 disc = 10, the height of the head. **The entry of each slot is bevelled,** so that the push squeezes the seal.
 - **The bottom seal still closes:** it runs in one length behind the keyholes, on the machine's side of them, and no hole goes through the sheet itself.
-- **Two pipes of plumbing cross the wall at the floor,** the garden tray's drain and the pump's suction pipe, y 255 to 305, up to about z 145 (81e31f4d). So the piece has a corner cut out, y 252 to 312, z 0 to 150. A block of rubber, split round both pipes, fills it and stays there: pressed in, in a small angle frame glued to the floor on both faces, so that the road cannot shake it out, and not screwed to the wheel cover. Not drawn yet. Without the block the opening is 90 cm². The push toward the sun wall presses the piece's edge on it. With 20 mm of travel the edge stands at y 332 and clears the pipes.
+- **Two pipes of plumbing cross the wall at the floor,** the garden tray's drain and the pump's suction pipe, y 255 to 305, up to about z 145 (81e31f4d). So the piece has a corner cut out, y 252 to 312, z 0 to 150. A block of rubber, split round both pipes, fills it and stays there: pressed in, in a small angle frame glued to the floor on both faces, so that the road cannot shake it out, and not screwed to the wheel cover. Still to be drawn. Without the block the opening is 90 cm². The push toward the sun wall presses the piece's edge on it. With 20 mm of travel the edge stands at y 332 and clears the pipes.
 - **Top screws:** two M6 on brackets of about 43 mm to the rack's rear end frame, y 500 and 590, z 500, on the walkway side of the hoses. Nearer to the sun wall the hoses run at z 480 to 547, so there the upper piece holds the joint: three M5 through the overlap at y 100, 230 and 330, from the garden side.
 - **Nothing goes through the wheel cover.** There the piece only rests on its seal.
 
@@ -53,7 +53,7 @@ A hand does not reach bolts at the floor there (87 mm wide, 515 deep, machine th
 - **The shut-off valve and its cable** sit on the platform, where about 150 mm are free. **No low spot in the hose:** what stays there runs out at the coupling.
 - **The coupling closes both ends by itself,** stands in sight with a small guard and a drip cup, and reaches to about y 700, 40 mm past the machine. The legs' places (x up to 3,311 and from 4,117) stay clear.
 - **It never passes the wall.** A soft clamp keeps the elbow from turning and lets the machine move.
-- **It can carry acid at about 3 bar behind a closed wall.** So elbow, its seal and the tube must be rated for 6 bar and for 1 N sulfuric acid by their maker (not looked up), and a leak sensor lies on the floor below it.
+- **It can carry acid at about 3 bar behind a closed wall.** So elbow, its seal and the tube must be rated for 6 bar and for 1 N sulfuric acid by their maker (still to be looked up), and a leak sensor lies on the floor below it.
 - Elbow and tube stay reachable only with the wall out. Every monthly look is from the walkway end with a lamp.
 
 ## The machine's own leak tray
@@ -71,10 +71,10 @@ Limit from the climate thread (`gate2/cold-nights` 7456eca, provisional, CALCULA
 
 ## Open
 
-- **Gas-tight is not shown,** and there are now seven places to seal: three discs, the joint at z 515, the notch, and the block round two pipes at the floor; besides the edges at floor, wheel cover and sun wall. The disc has to be tried with smoke or bubbles, and its rubber has to stand the burnable gas and the plant food.
+- **Gas-tight is still to be shown,** and there are now seven places to seal: three discs, the joint at z 515, the notch, and the block round two pipes at the floor; besides the edges at floor, wheel cover and sun wall. The disc has to be tried with smoke or bubbles, and its rubber has to stand the burnable gas and the plant food.
 - The rubber has to be tried for wear from the drive.
 - Real elbows, and the three tubes in the 43 mm, need a drawing: 3 mm free is little.
-- **Checked:** one separate reader recomputed it, six findings, worked in, not read again.
+- **Checked:** one separate reader recomputed it, six findings, worked in, second reading still due.
 - Where a dripping elbow is noticed: a leak sensor on the floor behind the trays is proposed to plumbing.
 - Cables X20 and SV-S leave at the machine's rear and go round the wall's end or through a fourth seal: interfaces.
 - The machine-in-house thread has drawn hose, elbows and stubs against c114e0d4: they fit, the hose falls 45 on 580 and clears the platform by 16. Provisional until its reader is done.

@@ -15,7 +15,7 @@
 
 **The point that carries everything is one assumed factor** for wind across the house. If it is 10 instead of 3, one 100 Ah cell already gives 167 ppm without a filter. Only a flow simulation or a test can settle it: [below](#the-flow-simulation-that-would-settle-it). **The factor has no source:** the interfaces thread, which set it, calls it a guess.
 
-**The worst case is not one cell.** The cell thread cannot rule out that all 16 cells of a module fail one after another, for example when two fail at once. The second module is not shown to stay whole either, so both count. Even the mild case is two cells, since a neighbour may open its valve. **This page sums one cell only and covers none of that.** Figures: `battery-spread.md`, branch `gate3/battery-spread`, 98d5598.
+**The worst case is not one cell.** The cell thread cannot rule out that all 16 cells of a module fail one after another, for example when two fail at once. The second module is still to be shown to stay whole either, so both count. Even the mild case is two cells, since a neighbour may open its valve. **This page sums one cell only and covers none of that.** Figures: `battery-spread.md`, branch `gate3/battery-spread`, 98d5598.
 
 **Why an electric car does not answer this:** it lets its gas out under the floor, and people step out at once. Here two people sleep and need 53 to 99 seconds.
 
@@ -55,7 +55,7 @@ One cell in 30 seconds, hydrogen fluoride in ppm at front door / nearer bed wind
 | From the rear | Gas passes over the windows; less than in a crosswind |
 | From either side | Part is pulled down behind the house. This gives the 50 ppm (100 Ah) and rests on one ASSUMED factor: 17 ppm at factor 1, 50 at 3, **167** at 10. For 280 Ah: 47, **141**, **469** |
 | From the front | Gas leaves behind the house |
-| **Calm: not shown** | Dry gas is lighter than air (18 against 29 g a mole, about 25 with electrolyte vapour), so it should rise. **Cooled mist may sink.** If all of one cell sank and mixed into the air within 1 m of the house, that would be **112 ppm** for 100 Ah and **313** for 280. That is a mean; peaks may be several times higher |
+| **Calm: still to be shown** | Dry gas is lighter than air (18 against 29 g a mole, about 25 with electrolyte vapour), so it should rise. **Cooled mist may sink.** If all of one cell sank and mixed into the air within 1 m of the house, that would be **112 ppm** for 100 Ah and **313** for 280. That is a mean; peaks may be several times higher |
 
 **So without a filter no case has a margin.** A filter that holds 90% would cut every figure to a tenth, still without margin: factor 10 and half the wind together give 94 ppm for 280 Ah over 30 seconds, and more in a faster burst. **It counts as zero until tested:** [floor-battery-filter.md](floor-battery-filter.md).
 
@@ -87,7 +87,7 @@ Peak flow from 110 g/s and 326 °C [reported for a 280 Ah cell](https://www.mecc
 
 - **80 mm does for one cell,** one duct for each half, never joined, each with its own pipe. A joint one would push hot gas into the good half.
 - **Duct straight on the module's own valve: yes.** The tray is the second skin. It is filled, and gets its own small membrane (2 kPa) **into the same half's duct,** not under the floor.
-- **How far the module's valve lets the pressure rise is not known.** It must stand the 2.5 kPa of the duct behind it. A question for the maker.
+- **How far the module's valve lets the pressure rise is still unknown.** It must stand the 2.5 kPa of the duct behind it. A question for the maker.
 - **Valves of about this size exist for cars:** [over 190 L/s at 30 kPa, opening at 5 to 20 kPa](https://chargedevs.com/newswire/freudenbergs-new-diavent-maxflow-vents-over-190-liters-per-second-in-ev-battery-thermal-runaway-events/). For us 5 kPa is late; a thin membrane at 2 kPa is better.
 - **No second way out under the floor or at the rear edge.** An earlier draft had a burst disc there; it is taken out, because nothing may open under the floor. **The price: if the duct is blocked, nothing relieves the pressure** and the lid can lift. So a blocked duct means that nobody sleeps aboard, and the evening blow test carries more weight. The lid must still hold 10 kPa: 4.3 kN a tray.
 - **Leaks:** 1 cm² of gaps lets out 2 to 3% of the burst at 1.4 to 2.5 kPa. Even with the front door 2.5 m away only 0.2 g (flat mark) might leak in 30 seconds. **The trays are about 0.55 m from that door's wall, where our wind rule no longer holds. So: any leak low counts as the front door lost.** Two skins, both leading to the duct, and a pressure test at each service.
@@ -99,7 +99,7 @@ Peak flow from 110 g/s and 326 °C [reported for a 280 Ah cell](https://www.mecc
 - **What does it: filling the tray with solid that does not burn,** mineral board and ceramic paper cut to fit. It cannot leak away, and anyone can check it by opening the lid after two years. Less than 2 L of free air in all is our aim (ASSUMED). It must leave the module's valves and cooling free: pack thread.
 - **Nitrogen is second choice.** This gas does not burn under 6.7% of oxygen ([calculated in a study](https://www.e3s-conferences.org/articles/e3sconf/pdf/2021/14/e3sconf_100res2021_09001.pdf)). 43 L fill a tray once, but it breathes about 2 L a day, needs a bottle, and an oxygen sensor that itself ages. After two years nobody would know without testing it. Poured resin is out: it blocks valves and repair.
 - **Inside a bought module we can change nothing.** Its air and its strength are the maker's; only the maker's test speaks for it.
-- **Duct:** at 80 mm it holds about 35 L of air, and gas mixes with it. A short burning in an open pipe is likely if there is a spark; how hard it pushes is not summed. The membrane sits at the module, so nothing mixes before the burst. **Fine grains may stop a flame** like a flame arrester; not shown for this gas. After the burst the pack cools and sucks air back: a flap behind the filter must shut.
+- **Duct:** at 80 mm it holds about 35 L of air, and gas mixes with it. A short burning in an open pipe is likely if there is a spark; how hard it pushes is not summed. The membrane sits at the module, so nothing mixes before the burst. **Fine grains may stop a flame** like a flame arrester; still to be shown for this gas. After the burst the pack cools and sucks air back: a flap behind the filter must shut.
 - **The pipe's mouth may burn.** One 1 kWh cell in 30 seconds gives a flame of about 1.6 m. Nothing over the mouth, no awning, no tree.
 
 ## Blocked, frozen, forgotten
@@ -125,22 +125,22 @@ Peak flow from 110 g/s and 326 °C [reported for a 280 Ah cell](https://www.mecc
 
 **If either fails: nobody sleeps aboard.** Loud alarm, screen and light at the bed. Clear it or raise it, or sleep elsewhere. The alarm works without the home server. People can ignore it; that weakness stays. Switching the battery off does not replace it: a full cell can fail when switched off.
 
-**Wind on 1.5 m of pipe:** 57 N in a 22 m/s gust, 241 N at 45 m/s, 43 and 180 Nm at the joint, two pipes twice that. A steel tube carries that; joint, roof fixing and shaking are not calculated.
+**Wind on 1.5 m of pipe:** 57 N in a 22 m/s gust, 241 N at 45 m/s, 43 and 180 Nm at the joint, two pipes twice that. A steel tube carries that; joint, roof fixing and shaking are still to be calculated.
 
 **On the road** the pipe is down (4.9 m up against 4.11 allowed). The people are in the truck: stop, get out, go crosswise to the wind.
 
 ## What it costs
 
-About 42 kg for both halves without filters: [floor-battery-duct.md](floor-battery-duct.md#weight). Not in the weight list. Price not looked up.
+About 42 kg for both halves without filters: [floor-battery-duct.md](floor-battery-duct.md#weight). Not in the weight list. Price still to be looked up.
 
 ## What decides
 
-1. **Cell to cell:** a published module test with one cell in runaway. The pack thread names a paper for its module that says so; this thread has not read it.
+1. **Cell to cell:** a published module test with one cell in runaway. The pack thread names a paper for its module that says so; this thread still has to read it.
 2. **Hydrogen fluoride of that cell, unburnt,** in grams, and how fast.
 3. **A test of the whole chain:** pack, membrane, filter, duct, pipe, one cell heated; gas measured at the mouth, under the floor and above the lid.
-4. **Air flow round the house,** four winds and calm, simulated on the owner's computer: it replaces the one assumed factor. Not started.
+4. **Air flow round the house,** four winds and calm, simulated on the owner's computer: it replaces the one assumed factor. Still to be started.
 
-## Not shown
+## Still to be shown
 
 All of it by test. The wind rules are made for larger buildings or longer distances. The gas and poison are from other cells than ours. Tray and outlet are the pack thread's first version.
 

@@ -6,7 +6,7 @@ The house is rated 12,500 lb. The driver's home state is not assumed; states are
 
 ## The answer
 
-1. **Take a truck with single rear wheels, rated 13,500 lb or less.** With the house it stays at 26,000 lb or below. That is the ordinary licence class in seven of the nine states read. **This holds only if the truck's federal certification label prints no combined rating.** We have not seen a real label, so check it before paying.
+1. **Take a truck with single rear wheels, rated 13,500 lb or less.** With the house it stays at 26,000 lb or below. That is the ordinary licence class in seven of the nine states read. **This holds only if the truck's federal certification label prints no combined rating.** We still have to see a real label, so check it before paying.
 2. **Every double-wheel pickup found, 2025 and newer, is rated 14,000 lb.** With the house that is 26,500 lb. Texas, Pennsylvania, North Carolina and Nevada then want a Class A licence, and New York wants more than its ordinary one. Three states exempt recreational vehicles in private use, but a house lived in all year may not count as one.
 3. **Driving lighter does not help.** The higher of rating and real weight counts.
 4. **The door sticker is the tightest point: at least 4,500 lb** (newest load, 2026-12-25). [Which trucks still pass](#newest-load-which-trucks-still-pass). On paper only Ford's F-350 with its largest tyres does. See [Payload](#payload-the-tight-point).
@@ -49,7 +49,7 @@ Footnote: Ram's [2026 chassis cab](https://www.stellantisfleet.com/content/dam/f
 | Chevrolet 3500 HD 2026, gas (dealer's figure) | 4,472 | **-28** | 4,332 | 232 | Out by 28 lb at the sticker |
 | Ram 3500 Tradesman, gas, 4.10 axle (preliminary sheet) | 4,440 | **-60** | 4,094 | **-6** | Out on both |
 | Ford gas, 18 in all-season tyres | 4,201 to 4,418 | -299 to -82 | about 3,900 to 4,080 | -200 to -20 | Out |
-| Chevrolet diesel | 4,309 | -191 | not found | - | Out |
+| Chevrolet diesel | 4,309 | -191 | still to be found | - | Out |
 | Ram diesel | 4,310 | -190 | 4,007 | -93 | Out |
 
 - **Every option lowers the sticker.** 296 lb is about what a rich trim eats. A real label and a scale decide.
@@ -60,7 +60,7 @@ Footnote: Ram's [2026 chassis cab](https://www.stellantisfleet.com/content/dam/f
 
 > **Limits in this section and the next are older: 4,300 and 4,000 lb. In force are 4,500 and 4,100,** [above](#newest-load-which-trucks-still-pass). The measured and published truck figures still hold.
 
-> **2026-12-25, latest: the final loading plan.** 429 kg of things, 150 kg of people (75 each), 60 kg of hitch hardware and at most 1,225 kg on the hitch make 1,864 kg, about **4,110 lb** instead of 3,933. With two people of 100 kg it is 4,220 lb. **So the least sticker is 4,300 lb, not 4,200.** On the rear axle the load adds 3,679 lb with each thing in its place, 3,877 if all of it counted there. **So the axle needs 4,000 lb, not 3,900:** rating minus the weighed empty rear axle, full tank, all options on. Left on bare trucks: gas Ford 671 lb, diesel Ford 501 (empty axle guessed), gas Chevrolet 653, gas Ram 415, diesel Ram 328. If the published empty weights leave out the fuel, a full tank takes about 195 lb (gas) or 226 (diesel) more. **The diesel Ram drops out,** and the gas Ram and the diesel Ford count only after weighing: with that fuel they have about 3,900 and 3,950, under the 4,000. **The hitch limit is still open. 4,300 and 4,000 hold only at 1,225 kg or less:** at 1,276 kg the load is 4,222 lb, and 4,332 with two people of 100 kg, over the 4,300. The tables below keep the older load unless a row says otherwise. CALCULATED and reviewed by the owner's guides thread (the newest `loading-plan.md` on the branch `gate4/moving-day`; the one merged so far is older and lighter).
+> **2026-12-25, latest: the final loading plan.** 429 kg of things, 150 kg of people (75 each), 60 kg of hitch hardware and at most 1,225 kg on the hitch make 1,864 kg, about **4,110 lb** instead of 3,933. With two people of 100 kg it is 4,220 lb. **So the least sticker is 4,300 lb instead of 4,200.** On the rear axle the load adds 3,679 lb with each thing in its place, 3,877 if all of it counted there. **So the axle needs 4,000 lb instead of 3,900:** rating minus the weighed empty rear axle, full tank, all options on. Left on bare trucks: gas Ford 671 lb, diesel Ford 501 (empty axle guessed), gas Chevrolet 653, gas Ram 415, diesel Ram 328. If the published empty weights leave out the fuel, a full tank takes about 195 lb (gas) or 226 (diesel) more. **The diesel Ram drops out,** and the gas Ram and the diesel Ford count only after weighing: with that fuel they have about 3,900 and 3,950, under the 4,000. **The hitch limit is still open. 4,300 and 4,000 hold only at 1,225 kg or less:** at 1,276 kg the load is 4,222 lb, and 4,332 with two people of 100 kg, over the 4,300. The tables below keep the older load unless a row says otherwise. CALCULATED and reviewed by the owner's guides thread (the newest `loading-plan.md` on the branch `gate4/moving-day`; the one merged so far is older and lighter).
 
 **What must be carried:** 3,933 lb by the project's weight study, not checked here and likely to grow. It counts the hitch at its limit (1,276 kg), two people (150 kg), 20 L of water, the hitch itself, a spare wheel, anchors and what moves into the truck. So compare it with a figure that has **not** yet taken off the people.
 
@@ -135,14 +135,14 @@ The 358 kg is what is left of the 3,933 lb above after the hitch load and the pe
 
 ## Two exact setups that pass on paper, only when lightly equipped
 
-**By the newest load only A passes. B is out:** 60 lb short at the sticker and 6 at the rear axle. It stays here as a record. **A is not shown to pass with a rich trim or many options,** and no real label was seen that does. So the truck must be a plain one.
+**By the newest load only A passes. B is out:** 60 lb short at the sticker and 6 at the rear axle. It stays here as a record. **A is still to be shown to pass with a rich trim or many options,** and no real label was seen that does. So the truck must be a plain one.
 
 Both: single rear wheels, crew cab, 8 ft bed, four-wheel drive. Loads as in the sections above, hitch at its limit. No real truck, label or scale ticket was seen. **This is an example to check a truck against, not purchase advice.**
 
 | | **A. Ford F-350, 2025, 7.3 l gas** | **B. Ram 3500 Tradesman, 2027 preliminary, 6.4 l gas** |
 | --- | --- | --- |
-| Trim and tyres | Basic trim with LT275/70R18 or LT275/65R20 all-terrain. Ford's guide lists the 18 in for the XL in the STX package (17S); with this engine not confirmed | LT275/70R18, to be confirmed on the label |
-| Axle ratio | 3.73 (seen for sale) or 4.30 (rated by Ford, ordering not confirmed) | **4.10**, not 3.73; ordering not confirmed |
+| Trim and tyres | Basic trim with LT275/70R18 or LT275/65R20 all-terrain. Ford's guide lists the 18 in for the XL in the STX package (17S); with this engine still to be confirmed | LT275/70R18, to be confirmed on the label |
+| Axle ratio | 3.73 (seen for sale) or 4.30 (rated by Ford, ordering still to be confirmed) | **4.10** instead of 3.73; ordering still to be confirmed |
 | Hitch package | Factory gooseneck preparation, order code 53W | Factory gooseneck preparation group |
 | Truck rating (13,500 at most) | 11,900 | 11,440 |
 | Door sticker before options (4,500 at least) | 4,796 | 4,440 |
@@ -158,16 +158,16 @@ Both: single rear wheels, crew cab, 8 ft bed, four-wheel drive. Loads as in the 
 All in lb. Sums CALCULATED; loaded pair = truck + 4,240 + 12,500 - the hitch load (2,701), which is counted once.
 
 - **A has the most room.** The sticker, trailer and combined figures are Ford's ([specifications](https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Ford-Super-Duty-Technical-Specs.pdf)). 4,796 is "with minimum equipment" and means an empty truck of 7,104 lb, used here for the whole truck.
-- **Do not take a Platinum or Lariat on trust.** The axle weights come from listings of a [Platinum](https://www.shopicar.com/en-ca/cars-guide/ford/super-duty/ford-super-duty-2025-4wd-crew-cab-8-box-platinum-465250) and a [Lariat](https://specs2.auto123.com/en/specs/ford/super-duty/ford-super-duty-2025-lariat-4wd-crew-cab-8-box-465248), but both are just 63 lb above Ford's basic weight. So their trim is very likely not counted, and a real one may miss 4,500. The reviewer found one owner's report of a King Ranch with 4,019 on its sticker (cab and bed not stated).
+- **Do not take a Platinum or Lariat on trust.** The axle weights come from listings of a [Platinum](https://www.shopicar.com/en-ca/cars-guide/ford/super-duty/ford-super-duty-2025-4wd-crew-cab-8-box-platinum-465250) and a [Lariat](https://specs2.auto123.com/en/specs/ford/super-duty/ford-super-duty-2025-lariat-4wd-crew-cab-8-box-465248), but both are just 63 lb above Ford's basic weight. So their trim is very likely not counted, and a real one may miss 4,500. The reviewer found one owner's report of a King Ranch with 4,019 on its sticker (cab and bed unstated).
 - **Rear axle rating of A:** 7,230 on both listings, with the 18 and the 20 in tyres. The Lariat's front rating is lower, 4,800; the front sum still fits.
 - **Can A be bought?** A [dealer's page](https://www.comvoy.com/work-truck/fond-du-lac-wi/new-2025-ford-f-350-lariat-crew-cab-17920544) shows a crew cab with this engine, 3.73, the 18 in tyres and package 53W, but as a Lariat and with the bed length unclear (read by the reviewer). 53W does not go with the drop-in bedliner or bed mat, and Ford's guide names the hitch kits that fit it.
 - **Not the 6.8 l Ford with the 3.73 axle:** its trailer rating is only about 13,500 lb and its combined rating 21,000, only some 200 above the loaded pair, by a rough update of the older 600.
 - **B no longer passes.** Ram's sheet lists exactly this truck; its tyres were found only for the short bed. The diesel Ram drops out: it misses the sticker by 190 lb and the rear axle by 93.
-- **The diesel Ford is not named,** because its rear and front axle weights were not found.
+- **The diesel Ford is not named,** because its rear and front axle weights are still to be found.
 - **Wheel rims: open.** The federal [tyre and rim rule](https://www.law.cornell.edu/cfr/text/49/571.120) wants the tyres to carry the axle rating, but sets no such figure for rims. One [seller's page](https://www.ebay.com/itm/267550808157) gives 3,640 lb for Ram's own 18 in steel wheel, 7,280 a pair, which holds. Nothing was found for Ford. Need: at least 3,615 lb each on the Ford and 3,500 on the Ram, half the axle rating. The figure is usually stamped on the back of the wheel.
-- **Wind:** our front counted from the road up is 89 to 92 ft², more than the 75 ft² of the test trailers behind these tow ratings. See [the front area](legal-three-trailers.md#front-area-and-the-trucks-maker). Both trucks have trailer rating to spare; how much of it the wind takes was not worked out for them.
+- **Wind:** our front counted from the road up is 89 to 92 ft², more than the 75 ft² of the test trailers behind these tow ratings. See [the front area](legal-three-trailers.md#front-area-and-the-trucks-maker). Both trucks have trailer rating to spare; how much of it the wind takes is still to be worked out for them.
 - **Height of the bed: not cleared for either truck.** The trailer study wants bed sides at most 1,490 mm (58.6 in) above the ground, unloaded. Ford's [2025 guide](https://content.fordpro.com/content/dam/fordpro/us/en-us/pdf/towing-guides/2025FordRVandTrailerTowingGuide_fnl-Nov12.pdf) gives **57.9 to 59.7 in, 1,471 to 1,516 mm,** to the lip of the closed tailgate for the F-350 4x4 with single wheels, at curb weight, changing with equipment and tyres. The top end is 26 mm too high. No maker's figure for the bed sides was found. For the Ram only owners' words were found: about [59 in at the rails](https://www.forestriverforums.com/threads/unlifted-ram-3500-4x4-too-tall-for-5th-wheel.301141/) (2019, 20 in tyres) and [59 at the tailgate](https://www.irv2.com/threads/truck-bed-rail-height.1991001/), 1,499 mm. **Measure the exact truck, or give the neck more room.**
-- **Upward load on the factory hitch sockets: not found.** Ford's guide gives trailer weights only.
+- **Upward load on the factory hitch sockets: still to be found.** Ford's guide gives trailer weights only.
 
 ## What counts as the combined rating
 
@@ -175,7 +175,7 @@ All in lb. Sums CALCULATED; loaded pair = truck + 4,240 + 12,500 - the hitch loa
 - **Why it matters:** makers' combined ratings for these trucks run from about 22,000 to over 40,000 lb. Printed on that label, such a figure would pass the line even with single wheels.
 - **The label need not show it.** [49 CFR 567.4(g)](https://www.ecfr.gov/current/title-49/section-567.4) asks for the truck's own rating and the axle ratings, not a combined one. In the [2014 rule](https://www.federalregister.gov/documents/2014/03/19/2014-05502/gross-combination-weight-rating-definition) commenters said few makers print it there.
 - **Brochures and manuals** are not named in the federal text.
-- **New York** counts only the sum of the two ratings (VTL 501-a, read by the reviewer). How Texas defines it was not found.
+- **New York** counts only the sum of the two ratings (VTL 501-a, read by the reviewer). How Texas defines it is still to be found.
 
 | Maker | What we found about the label | What it means |
 | --- | --- | --- |
@@ -206,7 +206,7 @@ For residents, private and unpaid trips.
 - **Driving through other states:** Texas, Pennsylvania, Nevada and Washington accept a visitor's valid home licence, Pennsylvania and Nevada for the kinds of vehicle it covers. Texas has conditions for Class A and B. **California is not cleared:** a [police chart](https://www.chp.ca.gov/CommercialVehicleSectionSite/Documents/Driver%20License%20Flowcharts.pdf) asks private visitors for the class their home state requires. An older bulletin speaks of 26,000 lb combined, and a [police manual](https://www.chp.ca.gov/siteassets/policy/hpm/hpm-82.6/hpm-82.6-ch-7.pdf) says California has not adopted that rule for ordinary licences. Ask before driving there. **So the driver's home state matters most.**
 - **"Recreational" is the weak word.** A house lived in all year may fall outside these exemptions. Staying at or under 26,000 lb avoids that question in every state above but California. Nevada's J endorsement is still needed.
 
-## Not read, or read only in part
+## Still to be read, or read only in part
 
 - The certification label of any real truck. The full manuals of Ford, Ram and GM.
 - GM's own crew cab table. Ram's rows are printed so that our tool could not match them to the cab by itself.
@@ -215,8 +215,8 @@ For residents, private and unpaid trips.
 
 ## Checks
 
-- **Separate review, 2026-12-25:** nine findings, all acted on. The core held: 13,500 plus 12,500 lb and the ordinary class. It corrected the payload claim, California's rule for visitors, Washington, New York and Nevada, and put the label condition into the answer. The author opened the California chart, the New York rule and the Nevada page again. The reviewer and the author both first read Ford's camper table as if it were the door sticker. The author corrected that afterwards from its footnote. Most corrections were not reviewed again. Not checked by the reviewer: the Ford recall, the chassis cab footnote, the order guides, Washington's rule for visitors.
-- **Second separate review, 2026-12-25,** of the payload conversion and the rear axle only: seven findings, acted on. It confirmed that Ford's camper table leaves out the people and that the axle sums are right. It found that Ford's small tyres lower the axle rating, that the diesel on 18 in all-season tyres misses 4,200, and better Ram figures. The author opened the Ram sheet, the 18 in Ford page and the tyre page again. The corrections were not reviewed again.
-- **Fourth separate review, 2026-12-25,** of the newest load only: sums of the sticker held; the Ram was called passing too soon and the axle load was about 25 lb low. Acted on, not reviewed again.
-- **Third separate review, 2026-12-25,** of the two setups only: all sums and the Ram figures held. It found that the Platinum's weight is a basic truck's, so "passes clearly" was withdrawn, and that options over the rear axle bite first. Acted on, not reviewed again.
+- **Separate review, 2026-12-25:** nine findings, all acted on. The core held: 13,500 plus 12,500 lb and the ordinary class. It corrected the payload claim, California's rule for visitors, Washington, New York and Nevada, and put the label condition into the answer. The author opened the California chart, the New York rule and the Nevada page again. The reviewer and the author both first read Ford's camper table as if it were the door sticker. The author corrected that afterwards from its footnote. Most corrections still need a second review. Not checked by the reviewer: the Ford recall, the chassis cab footnote, the order guides, Washington's rule for visitors.
+- **Second separate review, 2026-12-25,** of the payload conversion and the rear axle only: seven findings, acted on. It confirmed that Ford's camper table leaves out the people and that the axle sums are right. It found that Ford's small tyres lower the axle rating, that the diesel on 18 in all-season tyres misses 4,200, and better Ram figures. The author opened the Ram sheet, the 18 in Ford page and the tyre page again. The corrections still need a second review.
+- **Fourth separate review, 2026-12-25,** of the newest load only: sums of the sticker held; the Ram was called passing too soon and the axle load was about 25 lb low. Acted on, second review still due.
+- **Third separate review, 2026-12-25,** of the two setups only: all sums and the Ram figures held. It found that the Platinum's weight is a basic truck's, so "passes clearly" was withdrawn, and that options over the rear axle bite first. Acted on, second review still due.
 - Sums checked by hand: each rating plus 12,500 lb.

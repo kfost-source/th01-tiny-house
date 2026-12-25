@@ -3,7 +3,7 @@
 **Question:** if the gooseneck loses 1.0 m (7.4 m of body, lower room 4,676 mm), can two people still eat, work and get out?
 **Answer:** yes, by putting up a table and a stool for each meal. **Recommended: variant 1, the table at the rear window.** Likely weight **5,136 kg (11,323 lb), 9.4% under the limit, at least 33 kg over the 10% rule** with four roof panels; 5,164 kg (8.9%) with six. The newer chassis weight adds 118 kg to both. Plan A at 8.6 m counts 5,260 kg, without the heavier screens and chemicals counted here.
 
-Places ASSUMED. Fits, weights and balance CALCULATED by `interior/short/plan.py` with plan A's own checks and part weights; variant 2 and the bumper-pull are sketches (`interior/short/sketch.py`). Not done: strength, sway, daylight, noise. A separate reviewer looked three times, with 15, 7 and 8 findings. The last eight are written in below, **not yet drawn**; the reviewer sees no reason to stop it as a concept.
+Places ASSUMED. Fits, weights and balance CALCULATED by `interior/short/plan.py` with plan A's own checks and part weights; variant 2 and the bumper-pull are sketches (`interior/short/sketch.py`). Not done: strength, sway, daylight, noise. A separate reviewer looked three times, with 15, 7 and 8 findings. The last eight are written in below, **still to be drawn**; the reviewer sees no reason to stop it as a concept.
 
 | | Variant 1: table at the rear window | Variant 2: table over the truck by day |
 | --- | --- | --- |
@@ -52,14 +52,14 @@ Places ASSUMED. Fits, weights and balance CALCULATED by `interior/short/plan.py`
 - **The hob stands against the bay.** A pan fire would play on the panel that carries it. That side needs a lining that does not burn, and a metal core or a strap to the roof so the bay stays up. The breaker panel needs a heat shield and a backing plate for its lowest 150 mm.
 - **Hood outlet** goes through the roof, because the hatch is 0.4 m from the hob. With six panels one lies over it, so six need another outlet.
 - **The bath window is a must for every plan:** without it a battery fire can trap someone. Only a curtain may hang at the shower's side there. Grab bar, and a cabinet one can stand on.
-- Two windows just reach 0.53 m². Nothing has been tried.
+- Two windows just reach 0.53 m². Everything is still to be tried.
 
 ## Places asked for by others
 
 - **Solar controllers:** no cooling plate on the bay's front toward the aisle, because it would break the fire lining where people sit and walk. Use the outside wall or the hatch.
 - **Garden openings that nobody can shut, 1,000 cm² each:** 1,110 x 90 mm under the drinking tank at the floor, 1,000 x 100 mm at the top of the garden glass.
 - **Deck over the truck:** sealed, with no wire or duct through its floor. All of them come up behind the stairs, inside the house.
-- **Insulated panel at the bed:** only the open edge at x 0, 1,638 mm wide, can take it. Push-open from inside. Not weighed.
+- **Insulated panel at the bed:** only the open edge at x 0, 1,638 mm wide, can take it. Push-open from inside. Still to be weighed.
 - **Third mushroom box** 400 x 550 x 800 mm under the bay, plant shelves on three levels beside it, 10 kg on the road. It needs its own extraction and a drain under the floor.
 - **Waste tank 120 L** straight under the toilet, 3 kg more. Next cross-member 3,265 mm behind the pin on both goosenecks, 3,985 mm behind the ball on the bumper-pull (trailer thread).
 
@@ -72,7 +72,7 @@ Places ASSUMED. Fits, weights and balance CALCULATED by `interior/short/plan.py`
 
 ## Parts list of the bumper-pull, 8.0 m body
 
-`interior/short/bumper.py` puts the same parts where this plan has them and counts the same things: six panels, screens 36 kg, chemicals 15 kg, third mushroom box, bath window, 120 L tank, diesel box. CALCULATED from ASSUMED weights and places. Not reviewed. No check of ways, heights or daylight as for the gooseneck.
+`interior/short/bumper.py` puts the same parts where this plan has them and counts the same things: six panels, screens 36 kg, chemicals 15 kg, third mushroom box, bath window, 120 L tank, diesel box. CALCULATED from ASSUMED weights and places. Review still due. No check of ways, heights or daylight as for the gooseneck.
 
 | Six panels | Kilograms | Under the limit | Axles behind the inside of the front wall | On the hitch |
 | --- | --- | --- | --- | --- |
@@ -86,6 +86,6 @@ Places ASSUMED. Fits, weights and balance CALCULATED by `interior/short/plan.py`
 - **Battery** at x 3,960 to 4,570, 25 mm behind the front door and clear of the bed and the bath. The front axle tube leaves it 9 mm with the short tongue and 67 mm with the longer one, so this plan wants the longer tongue.
 - The low power box, chemical box and outdoor units stay at the front, and the greywater tank goes under the bed. The backup heater stands at the rear.
 
-## Not known
+## Still unknown
 
 Sway; weight of the bay's lining, heat shields, duct parts, ramp, extraction and bed panel, so the total can only rise; stowed places for table and seat; whether two landing legs and the tongue leave room for the front boxes of the bumper-pull. Its way past the bath is 594 mm, 6 under our own rule. In plan A none of these faults is fixed, and its machine gets out with only 10 mm to spare on each side.

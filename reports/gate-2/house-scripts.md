@@ -39,7 +39,7 @@ A separate reviewer tried bodies of real size, 4.7 m with deck and 7.7 m flat. *
 | Typing errors in weights, places and names passed | Refused in words |
 | An angle could cut through a block | Refused |
 
-The fixes were tested, not reviewed again.
+The fixes were tested, second review still due.
 
 ## Loose parts added
 
@@ -47,11 +47,11 @@ The fixes were tested, not reviewed again.
 
 Found on the way:
 
-- **Wall heaters:** no size was agreed. The example weighs 3.2 kg, two make 6.4, not the 4 counted. The usual type is sunk 102 mm into the wall, which would cut nearly through our 135 mm of foam, so it must hang on the wall or go into furniture. The power has since been settled by others at 1,000 W at the bed and 1,250 W in the rooms, 19 A together; the example drawn is 1,500 W and stands for the size only.
+- **Wall heaters:** no size was agreed. The example weighs 3.2 kg, two make 6.4 instead of the 4 counted. The usual type is sunk 102 mm into the wall, which would cut nearly through our 135 mm of foam, so it must hang on the wall or go into furniture. The power has since been settled by others at 1,000 W at the bed and 1,250 W in the rooms, 19 A together; the example drawn is 1,500 W and stands for the size only.
 - **Battery packs** are 483 mm wide on the seller's page, the plan counts 470. They still fit the box as drawn before it moved.
-- **Refrigerant trough:** only length, depth and rough weight are agreed. Width and holes are guesses to show the place, not sized for the gas.
+- **Refrigerant trough:** only length, depth and rough weight are agreed. Width and holes are guesses to show the place, still to be sized for the gas.
 
-## Not drawn, because nobody has settled it
+## Still to be drawn, because it is still to be settled
 
 Frame, neck and axles; glue strips on the frame; doublers at the step; frames, hinges and locks of door and hatch; leaf of the hatch; seals without a thickness; power bay (kept empty); strap brackets for the anchors.
 
@@ -60,7 +60,7 @@ Frame, neck and axles; glue strips on the frame; doublers at the step; frames, h
 The layout's plan file `gooseneck-7400` (branch `gate2/interior-short`, 374a64e, status trial) was drawn on 2026-12-25: 197 part numbers, 202 pieces, 3,015 of 3,015 checks in STEP and 3,621 of 3,621 in Blender, no unplanned clash on the road or at home. Files not kept, because the plan is not final. Pictures: `python cad/route/pictures.py gooseneck-7400`.
 
 - **Weight:** 5,353 of 5,670 kg, 5.6% spare, 10% wanted (CALCULATED from the list and the drawn parts).
-- **On the hitch:** 19.4% empty, 19.0% loaded, inside 18 to 21%. A first run said 17.99%: it left out 280 kg of shell that is on the list and not drawn, probably mostly glue, inserts, paint and trim (the wall study assumes about 229 kg of these; not proven). Such weight now rides in the middle of what is drawn of its line.
+- **On the hitch:** 19.4% empty, 19.0% loaded, inside 18 to 21%. A first run said 17.99%: it left out 280 kg of shell that is on the list and not drawn, probably mostly glue, inserts, paint and trim (the wall study assumes about 229 kg of these; still to be proven). Such weight now rides in the middle of what is drawn of its line.
 - **Still to change:** place of the battery, skylight, window frames, rear end. Two blocks, outdoor units and dosing machine, are drawn as the plan's box although a better size exists.
 
 ## Limits

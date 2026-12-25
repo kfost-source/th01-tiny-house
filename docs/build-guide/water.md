@@ -1,8 +1,8 @@
 # 3. Water
 
->!! **DO NOT BUILD FROM THIS.** This house exists only on paper. No drawing is released, no licensed person has read it, and nothing here has been built or tested.
+>!! **DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** This house exists only on paper. Released drawings, a reading by licensed people, building and testing are all still to come.
 
-Four kinds of water that must never meet. Every pipe is tested before anything covers it.
+Four kinds of water that must stay apart. Every pipe is tested before anything covers it.
 
 {{BOM}}
 
@@ -25,15 +25,15 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 3. Front dirty tank at x 120 to 760 mm, rear one at x 3,775 to 4,435, y 465 to 1,723, 63 L, behind the rear axle. **Nothing hangs in the battery's place, x 2,584 to 3,732.** A steel heat shield goes under the rear tank: the battery's gas pipes pass below it, 50 mm of air over their jackets. **Four inner walls in each dirty tank,** with level strips and a rinse pipe, or the water sways too hard on the road.
 4. Drinking tank: 165 L, x 2,170 to 3,115 mm, with two upright ribs inside its front wall and a hollow for the valves, in a tray with sides of 350 mm whose sump lies ahead of the battery. Straps at x 2,330 and 2,430, 2,840 and 2,940, ties at 2,270, 2,590 and 2,890; **every strap bolt sized for 5 kN.**
 5. The tank under the stairs on two posts, 28.7 L, drain at x 440. It rides empty.
-6. **The three garden tanks are not joined below water:** one leak must not empty all.
+6. **The three garden tanks stay separate below water:** so that one leak empties only one.
 7. Set the pan with its drain under the drinking tank.
 8. Insulate and heat the tanks that hang outside.
 
->! **NOT DRAWN YET:** Tanks made to size, their brackets, and the heat shield under the rear tank.
+>! **STILL TO BE DRAWN:** Tanks made to size, their brackets, and the heat shield under the rear tank.
 
->i **SAF-35 (a broken tank) is not met before there is room for the tray and the trial has passed.** Places by the plumbing study (under-the-floor.md). 165 L last about 2.3 ordinary days, 2.7 with two canisters of 15 L.
+>i **SAF-35 (a broken tank) is unmet until there is room for the tray and the trial has passed.** Places by the plumbing study (under-the-floor.md). 165 L last about 2.3 ordinary days, 2.7 with two canisters of 15 L.
 
-**Hold point:** Fixings, fill height, and a broken tank tried with a hose before any tank is filled. **Limit:** Holds with any one fixing open. 200 L poured into the pan as through a 25 mm hole all runs outdoors. Not a drop below the garden floor after a day. (Source: SAF-08, SAF-35)
+**Hold point:** Fixings, fill height, and a broken tank tried with a hose before any tank is filled. **Limit:** Holds with any one fixing open. 200 L poured into the pan as through a 25 mm hole all runs outdoors. Dry below the garden floor after a day. (Source: SAF-08, SAF-35)
 
 **Before it is covered:** Our own photograph or film. Tank straps, one opened; nothing in the battery's place. Hidden by W4.
 
@@ -59,9 +59,9 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 6. Dry trap at every inlet except the toilet.
 7. Close the ends and do the test the inspector has named in writing.
 
->! **NOT DRAWN YET:** The heater's drain has no place. The vent of the rear tank neither.
+>! **STILL TO BE DRAWN:** The heater's drain has no place. The vent of the rear tank neither.
 
->i **SAF-22 (draining before frost) is not met:** drains end too near the ways out, and ten frost valves must all open.
+>i **SAF-22 (draining before frost) is unmet:** drains end too near the ways out, and ten frost valves must all open.
 
 **Witness point:** Test of the drains before anything covers them. **Limit:** Kind of test, height and time: ask the inspector first, this step waits for the answer. (Source: reports/gate-2/under-the-floor.md; code UNREAD. The NOAH guide names a 10 ft column of water, which may be a misprint for 10 inches)
 
@@ -95,12 +95,12 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 
 >! **Licensed person:** licensed plumber. See [who must do what](licensed.md).
 
->!! Never test water pipes with compressed air: a break throws parts.
+>!! Testing water pipes with compressed air is forbidden: a break throws parts.
 
 * [Water pressure pump with gauge]{Qty: 1, Cat: tool}
 * [Common hand tools]{Qty: 1, Cat: tool}
 
-1. Fill with water, let the air out, and raise the pressure with the parts that cannot take it left out.
+1. Fill with water, let the air out, and raise the pressure with the weaker parts left out.
 2. Look at every joint with a dry paper towel.
 3. Take photographs of all pipes with a ruler in the picture.
 
@@ -128,7 +128,7 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 3. Fit the tap mixers and the shower valve.
 4. Pump, filter and ultraviolet lamp stand in the rear corner on the sun side, x 4,390 to 4,653 mm, up to 1,000 high. Leaked refrigerant can gather there: **no switch, relay or brush that sparks.** Hang nothing on their side.
 5. **A contact on the zone valve cuts the heater when the valve shuts:** try it.
-6. Fit the lid switch of the ultraviolet lamp and try it with a paper card, never by eye.
+6. Fit the lid switch of the ultraviolet lamp and try it with a paper card; looking with your eyes is forbidden.
 
 **Hold point:** Heater locks, both valves and tap heat. **Limit:** No power with the tank empty or half full, 10 of 10 times. First valve opens at 4 bar, cut-out acts at 90 °C or less, second valve opens at 99 °C or less. 49 °C or less at every tap. Try the valves on a bench, outdoors, as the plumber decides. (Source: SAF-34, SAF-18, SAF-24)
 
@@ -161,7 +161,7 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 
 * [Common hand tools]{Qty: 1, Cat: tool}
 
-1. Clean tank and pipes by the method the water specialist chose. It is not chosen yet.
+1. Clean tank and pipes by the method the water specialist chose. It is still to be chosen.
 2. Flush until a test strip shows no chlorine in tank, pipes and drains. **Take every chlorine product out of the house for good.** Only then may acid come in, step D4.
 3. Let the house stand for 14 days with no tap opened, then take the samples in the laboratory's own bottles.
 4. Nobody drinks from the taps until the results are back.

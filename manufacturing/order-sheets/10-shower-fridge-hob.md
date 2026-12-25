@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 # 10. Shower tray, refrigerator and hob
 
-> **DO NOT SEND. NOT AN ORDER, NOT A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. No licensed person has read it. Sending it, or asking any shop, needs the owner's yes first.
+> **KEEP UNSENT. THIS IS NEITHER AN ORDER NOR A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. A licensed person still has to read it. Sending it, or asking any shop, needs the owner's yes first.
 
 **Not before:** the sizes below are checked against a released drawing of floor plan 5: these three set a drain hole and the depth of the kitchen.
 
@@ -17,7 +17,7 @@ One shower tray, one 12/24 V compressor refrigerator, one small induction hob wi
 | Tray weight | part of 53 kg for the whole shower | ASSUMED |
 | Refrigerator | Dometic NRX 80E, 9620017088, 625 x 475 x 537 mm, 18 kg, about $940 | Agreed between two studies |
 | Its niche | 495 wide, 590 deep, 640 high: 50 mm of air behind it | From its manual |
-| Hob | about 300 mm wide, 120 V, sensor under the pan. Nearest: Breville Control Freak Home BMC800, 310 x 429 x 104 mm, about $1,500 | Fire study's planning choice, not proven |
+| Hob | about 300 mm wide, 120 V, sensor under the pan. Nearest: Breville Control Freak Home BMC800, 310 x 429 x 104 mm, about $1,500 | Fire study's planning choice, still to be proven |
 | Worktop | row 560 mm deep, 630 only at the hob; refrigerator 30 mm proud | Plan 3, drawn |
 | Road | doors and hob held at 0.8 g lengthwise and 3 g up | Ours |
 

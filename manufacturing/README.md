@@ -1,6 +1,6 @@
 # First build plan
 
-> **DO NOT BUILD FROM THIS.** The house exists only on paper. No drawing is released, no licensed person has read the design, and nothing here has been built or tested. Nothing on this page is called safe, certified or road legal.
+> **DRAFT, FOR READING ONLY. BUILDING FROM THIS IS FORBIDDEN.** The house exists only on paper. No drawing is released, no licensed person has read the design, and nothing here has been built or tested. Nothing on this page is called safe, certified or road legal.
 
 **Question:** in what order would the house be built, with which jigs, tools, skills and hours, who must be licensed, where does somebody else look, and what might it cost?
 
@@ -49,11 +49,11 @@ These are still being designed, so the steps name them but give no bolts, places
 | Legs, jacks and the prop under the neck | 52 kN a front leg, 28 kN a rear jack, 130 mm of lift to roll a battery in; no real part chosen | S11, R4 |
 | Share of the weight on the hitch, and so the axle place | 19.4% with floor plan 5, by calculation; the rules allow 21% at most, the frame 1,225 kg | R1, R2 |
 | Ground anchors | Kind, number, test load and the frame for the pull are in review | R10 |
-| Battery in the floor, two MG RS230 in one place | Working design with positions, no released drawing, no maker's yes, the way in from above between the rails not tried in CAD, guard on a jack not shown | F4, T3, F1, E2, E1, R3, F2, E6, F3 |
+| Battery in the floor, two MG RS230 in one place | Working design with positions, no released drawing, no maker's yes, the way in from above between the rails not tried in CAD, guard on a jack still to be shown | F4, T3, F1, E2, E1, R3, F2, E6, F3 |
 | Plates for bolts inside the panels | A list of 253 points, about 81 kg; 18 things ask too much, 20 plates collide, 9 things without a place. **No panel is ordered before that is empty** | S1, S2, I2 |
-| Smoke door of the bed | Sketch; 453 mm of stairs left beside it, not tried | I5 |
+| Smoke door of the bed | Sketch; 453 mm of stairs left beside it, still to be tried | I5 |
 | Indoor climate units | Troughs and closed boxes are both given up; the units hang bare on the rear wall with gas fans under them; gas test and the maker's yes to stacking open | C2, C5 |
-| Ladder points, glass-fibre ladders, insulated entry steps | Sketches or nothing; no maker found; strength of the wall not shown | S2, S9, I3, R12 |
+| Ladder points, glass-fibre ladders, insulated entry steps | Sketches or nothing; no maker found; strength of the wall still to be shown | S2, S9, I3, R12 |
 
 **Every step with something not drawn yet carries a red mark in the guide;** the list is in [results.md](results.md). No drawing of the house is released, so that mark is only the worst case of a general rule.
 
@@ -112,7 +112,7 @@ At the likely values bought panels cost $31,600 against $28,300 plus 260 hours a
 
 See [the list](../docs/build-guide/blockers.md). The heaviest: the neck joint is too weak and being redesigned, no drawings, weight margin too small, no professional has read anything, people need longer to get out of a fire than they have, a stuck part can let a frozen battery charge.
 
-## Not known
+## Still unknown
 
 - Every hour. None comes from doing the work.
 - Panels at $38, frame metal: guesses that carry more than a quarter of the parts cost.
@@ -121,10 +121,10 @@ See [the list](../docs/build-guide/blockers.md). The heaviest: the neck joint is
 - Repairs, mistakes and a second try. The 15% for forgotten things does not cover a ruined wall.
 - The calendar has two builders at full time and no holidays, sickness or late parts beyond the waits named in the steps. Winter nights and hot days are counted as 60 days of waiting; the seasons can make it half a year.
 - Rear hold-down bars and roof anchor now have sizes from the shell study (about 7 and 12 kg). The anchor is only a leash; SAF-26 asks for 22 kN when a harness is used, so all roof work is from a scaffold or platform.
-- Gas-tight sleeves for the refrigerant pipes: drawn on paper (DEC-035), never tried.
+- Gas-tight sleeves for the refrigerant pipes: drawn on paper (DEC-035), still to be tried.
 
-**Checked:** by a separate reviewer, 12 findings, all acted on: order of floor and walls on the gooseneck, legs before sleeping, chlorine before acid, second safety valve of the heater, roof anchor, temporary supply, load cells under every support, hold-down bars, release in two parts, helpers and seasons, wind before entering. The corrected version was tested, not reviewed again. `tests/test_build_plan.py`.
+**Checked:** by a separate reviewer, 12 findings, all acted on: order of floor and walls on the gooseneck, legs before sleeping, chlorine before acid, second safety valve of the heater, roof anchor, temporary supply, load cells under every support, hold-down bars, release in two parts, helpers and seasons, wind before entering. The corrected version was tested, second review still due. `tests/test_build_plan.py`.
 
-**Checked again on 2026-12-25** after the inspector's list went in: by a separate reviewer, 12 findings, all acted on: two supplies that could meet, burnable gas before the voltage test, people on the house during it, power on while it moves, acid aboard on the road. The corrections were tested, not reviewed again.
+**Checked again on 2026-12-25** after the inspector's list went in: by a separate reviewer, 12 findings, all acted on: two supplies that could meet, burnable gas before the voltage test, people on the house during it, power on while it moves, acid aboard on the road. The corrections were tested, second review still due.
 
 **Rebuild:** `python manufacturing/plan.py`, then `gitbuilding build-html` in `docs/build-guide`. `--check` says whether the pages are up to date.

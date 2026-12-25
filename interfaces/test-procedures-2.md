@@ -1,6 +1,6 @@
 # Test procedures, part 2: refrigerant, empty heater, hot water
 
-**DRAFT,** 2026-12-24. Rules, evidence folder and places to run are those of [part 1](test-procedures.md). Nothing here is tested on real parts, and a pass never means "safe". Limits come from `main`; rows marked **in review** come from branch `gate3/safety-review`, not merged. Most of those are stricter. **The one for hot water is softer,** so H shows both.
+**DRAFT,** 2026-12-24. Rules, evidence folder and places to run are those of [part 1](test-procedures.md). Nothing here is tested on real parts, and a pass never means "safe". Limits come from `main`; rows marked **in review** come from branch `gate3/safety-review`, still to be merged. Most of those are stricter. **The one for hot water is softer,** so H shows both.
 
 | | Test | Can start now | Must wait | First answer |
 | --- | --- | --- | --- | --- |
@@ -21,9 +21,9 @@
 **Run**
 
 1. `python sim/interfaces/gas_and_heater.py --write` renews `gas_and_heater.csv`; then `python -m pytest tests/test_gas_and_heater.py`.
-2. **Read the concentration limit in ASHRAE 34** for the chosen unit's gas. Nobody has read it yet.
+2. **Read the concentration limit in ASHRAE 34** for the chosen unit's gas. It is still to be read.
 3. Model with layers: the whole charge in 1, 4 and 10 minutes and in 10 hours; openings free, half covered by leaves, and one fully covered; garden 0 to 10 K warmer than the rooms; fans off.
-4. The other unit: the same into the rooms, the bed place and the bathroom with its door shut. Its charge is not stated; today's sum takes 0.49 kg.
+4. The other unit: the same into the rooms, the bed place and the bathroom with its door shut. Its charge is unstated; today's sum takes 0.49 kg.
 5. The chain of ICD-07, "Refrigerant leak", once drawn: sensor, both compressors, the units' own fans, bed fan, doorway fan, hob, heaters, both lamp banks; each part dead or stuck, one at a time, and the sensor's supply lost.
 
 **Planted fault,** RAN: shut both openings. The test must fail, and does: 38%.
@@ -41,7 +41,7 @@
 | --- | --- | --- | --- |
 | 1 minute | **29%** | **32%** | **30%** |
 | 4 minutes | 17% | 23% | 19 to 25% |
-| 4 minutes, garden 6 K warmer than the rooms | 24% | **28%** | not said |
+| 4 minutes, garden 6 K warmer than the rooms | 24% | **28%** | unstated |
 | 10 minutes | 10% | 15% | |
 
 | No openings, or another space | Share | Oxygen, limit 19.5% |
@@ -148,7 +148,7 @@
 
 1. **On `main` even Home fails:** the coldest point drops to about 20 °C at every shower, so nobody could shower second, or wash hands in between. The rule in review repairs that. Whether 2 hours is acceptable is for a water specialist.
 2. **"Heater once a day" works only with showers right after heating:** within 2 hours of the first hot water drawn after the heater stops. Later the rule blocks them. By then the second shower can also turn cool.
-3. **Sinks can hold the block.** Each litre lets cold water in and starts the 60 minutes again. Used at least hourly through all four hours of heating, the tank is never released; used at meals it is. Shutting the hot side during the hold ends this, but **not with the heater's zone valve** (M-32): block the hot outlet behind the tank.
+3. **Sinks can hold the block.** Each litre lets cold water in and starts the 60 minutes again. Used at least hourly through all four hours of heating, the tank is still to be released; used at meals it is. Shutting the hot side during the hold ends this, but **not with the heater's zone valve** (M-32): block the hot outlet behind the tank.
 4. **The hold needs its own heating command.** With the thermostat alone and a tank losing 20% more, 10 to 14 of 14 showers are refused in Energy saver.
 5. **70 °C is not possible with the example heater:** its top setting is 63 °C (SOURCED in the water report). Set to exactly 60 °C it may never have **all** water at 60; set it to about 62.
 6. The thermostat must feel the bottom of the tank, where water stays cold longest.
