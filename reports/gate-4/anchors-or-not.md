@@ -54,7 +54,7 @@ Shell: with one anchor gone, and anchors that give 75 mm, the house moves up to 
 | --- | --- | --- |
 | Water hose, waste hose | tight ones pull off or crack their fitting | **a loose loop of 30 cm at the house,** no rigid pipe between ground and house. The spring valve shuts the water |
 | Shore cord | pulls at the inlet, plug half out under load | the same loop; the cord held at the house, so that the post's plug comes out first, never a bare end |
-| Steps at the front and rear door | a gap of 9 cm, or pushed over | hung on the house, feet free to slide; not staked to the ground. **The way out must still work after the house has moved,** in the dark: open. If the steps are gone, sit on the sill and climb down |
+| Steps at the front and rear door | a gap of 9 cm, or pushed over | hung on the house, feet free to slide; not staked to the ground. The step up from the grass insulated (electrical). **The way out must still work after the house has moved,** in the dark: open. If the steps are gone, sit on the sill and climb down |
 | Bed window ladders | hang on the house, foot plate drags | the plate must not be pinned; try it |
 | **Neck prop** | leans about 5 degrees and can fall | **not to be counted as a support after a gust** |
 | Front legs, rear jacks | slide with the house | look at them before anyone goes back in, nobody under the house |
