@@ -14,7 +14,7 @@ Made by `python interfaces/coverage.py --write` from [safety-coverage.yaml](safe
 
 ## What to do first
 
-1. **Write the list of protections (SAF-41).** Many rules rely on alarms and cut-outs, and some of those can be dead for months without a sign. Needs no trailer.
+1. **Protections that can be dead unnoticed (SAF-41).** The [list](../safety/protections.md) is made. For more than half of it no part is chosen. Draw first what feeds the hard-wired relays and where they fall without power.
 2. **Electric shock (SAF-09):** a table of single earth faults with the voltage a person can touch. No device that fits has been found.
 3. **Battery (SAF-01, SAF-02):** read the fire test of the example pack. The [fault table](../reports/gate-3/charge-faults.md) for charging in frost is made: both drafts fail.
 4. **Heat without cooling (SAF-21):** known to fail, 41 to 49 °C in the model. Find a second means or change the rule.

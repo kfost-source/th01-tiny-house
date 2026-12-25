@@ -14,7 +14,7 @@ Made by `python interfaces/coverage.py --write` from [safety-coverage.yaml](safe
 
 ## What to do first
 
-1. **Write the list of protections (SAF-41).** Many rules rely on alarms and cut-outs, and some of those can be dead for months without a sign. Needs no trailer.
+1. **Protections that can be dead unnoticed (SAF-41).** The [list](../safety/protections.md) is made. For more than half of it no part is chosen. Draw first what feeds the hard-wired relays and where they fall without power.
 2. **Electric shock (SAF-09):** a table of single earth faults with the voltage a person can touch. No device that fits has been found.
 3. **Battery (SAF-01, SAF-02):** read the fire test of the example pack. The [fault table](../reports/gate-3/charge-faults.md) for charging in frost is made: both drafts fail.
 4. **Heat without cooling (SAF-21):** known to fail, 41 to 49 °C in the model. Find a second means or change the rule.
@@ -40,7 +40,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 
 | Rule | Harm | Test | Part | What is missing | First step | Owner |
 | --- | --- | --- | --- | --- | --- | --- |
-| **SAF-41** Protections are tested | 5 | words only (IT-26) | **none** | The list of protections does not exist, so nothing says how a dead one is found. All other rules lean on it | Write the list from the failure analysis, with test, interval and end date | Safety |
+| **SAF-41** Protections are tested | 5 | words only (IT-26) | **none** | The list exists now, but for more than half of it no part is chosen, so nothing can be tested; no trial with dead protections, no paper copy, no reminder. The monthly round would take about an hour | Drawing of the supply and rest position of every hard-wired relay | Safety |
 | **SAF-09** No electric shock | 5 | words only (IT-26) | incomplete | No earth-fault device, no 55 °C rating and no arc listing found; bonding, surge protection and wrong shore wiring are in no test | Table of single earth faults with the voltage a person can touch in each | Electrical power |
 | **SAF-02** Battery protects itself | 5 | **none** | incomplete | **Fails on paper in both drafts:** one stuck part lets a frozen battery charge down to -5 °C unnoticed, nothing holds the first voltage peak, and a stuck warmer brings the box to 69 °C. No thermostat, relay, clamp or warmer is chosen | Electrical decides on a second frost loop; bench test of the inverter's stop input | Electrical power |
 | **SAF-01** Battery fire stays in its box | 5 | words only (IT-26) | incomplete | Fire test report of the pack not read; no box, barrier, vent or gas detector chosen; no model of gas or flame | Read the maker's UL 9540A report for the example pack; if there is none, choose another pack | Electrical power |
@@ -140,7 +140,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | SAF-38 | HZ-25, HZ-48 | IT-26 | words only | Hitch sums of trailer and weight threads | **none** |
 | SAF-39 | HZ-49 | IT-01 | a piece | none found | needs none |
 | SAF-40 | HZ-05, HZ-33, HZ-66 | IT-26 | words only | reports/gate-3/fire-and-escape.md and fire-options.md | incomplete |
-| SAF-41 | HZ-55, HZ-58 | IT-26 | words only | Hard-wired table of the control thread and the failure analysis are a ready start; some protections can be dead for months | **none** |
+| SAF-41 | HZ-55, HZ-58 | IT-26 | words only | safety/protections.md | **none** |
 | SAF-42 | HZ-63 | IT-26 | words only | none found | incomplete |
 | SAF-43 | HZ-65 | IT-26 | words only | none found | needs none |
 | SAF-44 | HZ-67 | IT-26 | words only | At least eight kinds of alarm are asked for | **none** |

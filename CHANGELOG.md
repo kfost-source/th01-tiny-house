@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- List of 57 protections that can fail unnoticed, each with test, interval and end date (`safety/protections.md`, SAF-41). For 33 no part is chosen.
 - What could give more time in a fire (`reports/gate-3/fire-options.md`) and how hot the taps can get when a part fails (`reports/gate-3/tap-temperature.md`). No design changed.
 - First sums on charging a frozen battery with one stuck part, and on fire against escape time for both trailers.
 - Emergency cards: gone within 2 hours when the heater is out in frost.
