@@ -38,7 +38,7 @@
 
 **Go**
 
-- [ ] Nobody inside, no animal. Every window's light: fully shut, red flaps down.* **All hands off: red switch on, press both start buttons beside it** (planned),* pump lamps in the cab lit? <!-- SAF-28, windows -->
+- [ ] Nobody inside, no animal. Every window's light: fully shut, red flaps down.* **All hands off: red switch on, press both start buttons under it** (planned),* pump lamps in the cab lit? <!-- SAF-28, windows -->
 - [ ] **55 mph (88 km/h) at most. Bends, ramps: 10 mph under the yellow sign; none: at least 10 under the legal limit; never over 40 mph (64 km/h). Street corner 10 mph (16 km/h). Wind: slower, card 10. Wet road: 35 mph (56 km/h), 30 mph (48 km/h) in every bend.*** <!-- SAF-03, SAF-30, guides -->
 - [ ] **Wind: the table on [card 10](../cards/10-sway-or-burst-tyre.md),** forecast and measured, now and hourly.*† <!-- SAF-30, M-45, sway -->
 - [ ] **Something in the road: brake, don't swerve:** it tips without warning.* Read card 10 now. <!-- SAF-30, guides -->
