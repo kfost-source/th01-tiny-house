@@ -6,9 +6,10 @@
 
 - **Diesel heater left out, provisionally.** Once the electricity is gone there is no heat. In frost only on a cleared road with a warm building within walking distance. SAF-22 stays not met until the owner accepts a weaker promise.
 - **Sleeping on battery stays forbidden under a forecast low of +10 °C.** With 27 kWh, once built and tested, one night down to 0 °C can be reached; the rule counts kWh above empty, not percent.
-- **Nobody sits and nothing stands under a refrigerant trough.** SAF-25 stays not met.
+- **Climate units hang bare, with nobody seated below or in front of them.** The drained box was rejected by a separate reviewer. The seats drawn wait for a gas test. SAF-25 stays not met.
 - **Hood: 75 L/s, with an air flap of its own.** Until then nobody cooks with the house shut.
-- **Checked** by two separate reviewers, 6 and 8 findings, all acted on. Not checked again: the kWh table, 75 L/s, the machine list.
+- **On an aged battery the limit is a forecast low of +7 °C,** counted in kWh above empty.
+- **Checked** by four separate reviewers: the diesel page, the nights, the kWh table, the boxes; all acted on. Not checked: 75 L/s, the machine list, the emergency air at the bed.
 - **Files:** `reports/gate-2/without-diesel-heater.md`, `nights-on-27-kwh.md`, `hood-air.md`, `machines.md`. **Next:** test that the garden unit's heat reaches the bed; place of the flap; how often the sun fills the battery in winter.
 
 ## What holds the roof panels (2026-12-25)

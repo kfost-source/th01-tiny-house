@@ -7,7 +7,7 @@ What each machine does, who switches it, and what it does when something goes wr
 - **Wired:** works without the server and without any program.
 - **Smoke, battery gas or an unknown gas:** everything in this list off, dampers and flaps shut, locked until a person resets it. People go out.
 - **Smoke, battery gas:** the climate units outdoors stop as well, so that no fan pulls battery gas along the wall to a door.
-- **Carbon monoxide: everybody out, and all fans off.** Changed: with the diesel heater gone nothing burns indoors, so it comes from an engine outside or from a battery fire, and fresh-air fans would pull in more. **Needs a yes from requirements and fire;** the older rule is all fans full.
+- **Carbon monoxide: everybody out, and all fans off.** Changed: with the diesel heater gone nothing burns indoors, so it comes from an engine outside or from a battery fire, and fresh-air fans would pull in more. Fire agrees on three conditions: the alarm sits at the pillow and works without the home server; carbon monoxide alone never shuts the bed door; only a person resets the fans. The climate units stop too: nobody stays, and still air keeps the gas from the bed.
 - **Refrigerant:** as in the column. Prepared, but **not switched on until the maker or a technician has confirmed it.**
 
 ## Air and heat
@@ -44,6 +44,45 @@ What each machine does, who switches it, and what it does when something goes wr
 | Smoke, battery gas: every fan off, dampers shut, reset by a person | **Yes** |
 | Power short in deep cold: exchanger stays on | **Yes:** 16 W against about 100 W for warming F2's cold air |
 | Exchanger frozen, only F2 left | **Get up and leave,** or open the vent |
+
+## Bed window with a locked gap of 100 mm
+
+**Not enough for two sleepers in still, mild air.** CALCULATED, one opening, no wind (0.6 x area / 3 x root of 9.81 x height x difference / temperature); 7.5 L/s are the least, 10 wanted.
+
+| Colder outdoors by | Slot 600 wide, 100 high | Slot 100 wide, 600 high |
+| --- | --- | --- |
+| 5 K | 1.6 L/s | 3.9 |
+| 10 K | 2.2 | 5.5 |
+| 20 K | 3.1 | 7.7 |
+
+So a dead bed fan means nobody sleeps there. The gap is good for people who are awake. An earlier figure of 10 L/s took the slot as 500 mm high and was wrong.
+
+## Both bed fans stopped at night: when must the alarm wake the sleepers
+
+**After 2 minutes without air, by the airflow contact and not by carbon dioxide; 10 minutes at the very latest.** The reason why the fans stopped is not known, and it may be smoke. Carbon dioxide and cold are slower. CALCULATED, two sleepers, 7.8 m³, start at 1,380 ppm, 18 °C inside, -15 °C outside, no heat and no power; heat stored in the bed space ASSUMED:
+
+| | Curtain | Door with 100 cm² gap | Tight door |
+| --- | --- | --- | --- |
+| 2,500 ppm after | 76 min | 33 min | 22 min |
+| 5,000 ppm after | 6 h | 4.5 h | 84 min |
+| Bed after 10 min | 17 °C | | 17 °C |
+| after 30 min | 16 | | 15 |
+| after 1 hour | 14.5 | | 13 |
+| after 2 hours | 12.5 | | 10 |
+
+If the air is already at 2,000 ppm, the tight door reaches 2,500 after 10 minutes. The alarm needs its own battery.
+
+## Flap in the wall over the bed instead of the window
+
+**As a mere hole, no: in calm, mild weather nothing drives the air.** CALCULATED, no wind:
+
+| Colder outdoors by | One flap 300 x 300 | Two flaps, 450 cm² each, one 0.8 m above the other |
+| --- | --- | --- |
+| 0 K | 0 L/s | 0 |
+| 5 K | 4.0 | 9.9 |
+| 20 K | 8.1 | 19.8 |
+
+**With a small fan of its own and its own battery, perhaps:** 10 L/s in any weather, about 3 W, 30 Wh a night (ASSUMED). That is a third bed fan. Until it is chosen, tested and has an airflow alarm, a dead bed fan still means nobody sleeps there. Never with smoke outdoors, 3 m from every outlet.
 
 ## Water
 
