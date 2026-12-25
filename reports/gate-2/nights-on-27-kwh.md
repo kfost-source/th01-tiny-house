@@ -1,8 +1,27 @@
-# Sleeping on battery in frost, with about 27 kWh
+# Sleeping on battery in frost, with about 24 to 27 kWh
 
 **Result: one night down to a forecast low of 0 °C can be reached. -5 °C only with a new, full battery, not promised. -10 °C not.** Until everything listed below is built and tested, the present rule stays: **on battery nobody sleeps when the forecast low is under +10 °C.**
 
 CALCULATED (`sim/moisture/battery_nights.py`). Two halves, 14.3 kWh on the label each. Counted 5 K colder than the forecast, thick frost on the climate units, new air exchanger, lamps, dehumidifier and water heater locked off, 12 hours and 2 spare, the last 20% untouched. "Aged and cold" holds 72% of the label (ASSUMED). Checked by a separate reviewer; a second one checked the kWh table.
+
+## With the battery that was chosen: 11.8 kWh in each half (DEC-055)
+
+**This table replaces the one below, which was made for 14.3 kWh in each half.** Needed above empty at bedtime in the half with the rooms' unit. The other half needs 5.7 kWh in every row, 6.4 if new.
+
+| Forecast low | Aged and cold, holds 8.5 kWh | New, holds 11.8 kWh |
+| --- | --- | --- |
+| +16 to +24 °C, no heating needed | 5.7 kWh, 67% | 6.4 kWh, 54% |
+| +10 to +15 °C | 6.3 kWh, 74% | 7.0 kWh, 59% |
+| +7 °C | 7.8 kWh, 92% | 8.5 kWh, 72% |
+| +5 °C | 8.8, **does not fit** | 9.5 kWh, 81% |
+| +2 °C | 10.8, **does not fit** | 11.5 kWh, 97% |
+| 0 °C | 11.8, **does not fit** | 12.5, **does not fit** |
+| hot, above +24 °C (hand sum) | 9.7, **does not fit** | 10.4 kWh, 88% |
+
+- **Aged battery: +7 °C is not a promise. The limit is +10 °C,** the rule in force. On paper 0.7 kWh are left at +7, but that rests on rounded inputs and an assumed 72%; the garden's stirring fans (0.3 to 0.4 kWh) and the cooler bed may not be in it.
+- **Nights above +24 °C do not fit an aged battery.** Then hookup, or sleep elsewhere. That row is only a hand sum; a proper one could change it.
+- **New battery: +5 °C.** +2 fits only on paper, with 0.3 kWh left. 0 °C is out.
+- How it was made: the net need of the checked table, plus 0.1 kWh for the gas sensors, fans and waiting units and 0.1 for heating from the far end of the house, plus 20% of what the battery holds that stays untouched. Whether this maker's battery holds 72% when old and cold is ASSUMED. **Checked by a separate reviewer:** the sums agree with the older table; +7 °C was struck as a promise. The 0.1 kWh for sensors, fans and waiting units should be 0.2.
 
 ## The rule in kWh, not in percent
 
@@ -23,7 +42,7 @@ If a test shows that the garden unit's heat reaches the bed, 8.5 kWh in each hal
 
 **The figures contain the untouched 20%** of what an aged, cold half holds, 2.1 kWh. They are compared with all it holds, 10.3 kWh. If the pack stops at 20% of its label, add 0.8.
 
-**The limit for an aged battery is a forecast low of +7 °C.** At +5 only 1.3 kWh are left, 86 W through the night: one battery heater of 224 W or an exchanger without heat recovery breaks it. So +5 needs heat recovery proven in frost, and battery heaters off or in an insulated box.
+**The limit for an aged battery was a forecast low of +7 °C, before the smaller battery was chosen; now +10.** At +5 only 1.3 kWh are left, 86 W through the night: one battery heater of 224 W or an exchanger without heat recovery breaks it. So +5 needs heat recovery proven in frost, and battery heaters off or in an insulated box.
 
 **Checked by a second separate reviewer.** They confirmed the frost figures of the rooms' half and corrected the mild and hot rows and the hours after a failure. The 6 kWh of the other half were set after that check.
 
