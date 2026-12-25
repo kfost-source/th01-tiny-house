@@ -468,7 +468,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 ## Licenses for the release (2026-12-25)
 
 - **Result:** the three licenses fit and can stay, with two additions: build guide and build plan also under the hardware license; programs that draw parts, with their helpers, under either license. **The owner said yes on 2026-12-25 (DEC-051); table, notices in programs and lists are changed.**
-- **Upload nothing of the house to a free Onshape account until the owner has decided that question on its own.** Its terms give every reader wider rights than our license.
+- **The first release goes without Onshape** (coordinator, under the owner's standing word; the owner can change it). Upload nothing of the house to a free account: its terms give every reader wider rights than our license. SYS-012 stays not shown there, and the release page must say so.
 - **Still to do:** FreeCAD files say "All rights reserved" (CAD thread). Texts carry no line of their own; `REUSE.toml` covers them until the open branches are joined.
 - **Unproven:** no lawyer was asked, license texts were read as summaries, pictures were not looked at one by one.
 - **Files:** `LICENSES/README.md`, `REUSE.toml`, `THIRD-PARTY.md`, `tools/license_check.py`, `reports/gate-4/release-licenses.md`.
@@ -476,7 +476,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 ## Papers for registration and inspection (2026-12-25)
 
 - **Result:** none of the ten gaps closes on paper alone; parts of six go forward. Drafted: label texts with blanks, build record, photo list, list of 20 drawings, three ways to a serial number. No drawing is ready to hand in.
-- **Decide before the frame is ordered:** who gives the serial number. Advised: the shop that builds the frame. The front door is planned at 813 x 1,981 mm clear, 0.2 mm too low for NOAH's 32 x 78 in.
+- **Decide before the frame is ordered:** who gives the serial number. Advised: the shop that builds the frame. The front door is now planned at 818 x 1,986 mm clear, enough for NOAH's 32 x 78 in.
 - **Unproven:** nothing is weighed, signed or shown to an authority. State papers are examples.
 - **Files:** `reports/gate-3/inspection-papers.md`.
 
@@ -497,7 +497,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 - **Result:** of 57 rules, 9 are met on paper, 6 not met, 34 unknown, 8 do not apply. No rule was found that forbids the house, but it cannot be registered, insured or inspected yet.
 - **First gaps:** no home state, no inspector for a self-built full-time home, frame and weight not proven, no accepted battery place. All ten with who can close them are in the report.
-- **Before the shell is drawn:** give the front door at least 5 mm more than the planned 813 x 1,981 mm clear; lamps, guard, glass door and rear climate unit want the same room.
+- **Second floor plan checked** (`reports/gate-3/plan-2-against-rules.md`): front door and way past the table better; stair headroom worse. Before version 3 is final: draw rear guard, steps, lamps and climate unit together; bath window hole from 860 mm; stair landing at 700 to 710 mm; settle the weight, 5,459 or 5,543 kg.
 - **Unproven:** the RV standard is unread, most states too. Checked by one reviewer; the corrections were not reviewed again.
 - **Files:** `reports/gate-3/compliance-status.md`, `requirements/compliance-matrix.csv` (columns result and result_reason).
 

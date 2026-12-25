@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Second floor plan of the shorter gooseneck checked against the rules (`reports/gate-3/plan-2-against-rules.md`): ten lines of the compliance matrix changed, eight points for version 3. The first release goes without an Onshape model.
 - **Licenses confirmed by the owner, with two additions (DEC-051):** build plan and build guide also under the hardware license; programs that draw parts under either license. `REUSE.toml`, `THIRD-PARTY.md` and `tools/license_check.py` are new; 36 notices corrected.
 - Which license covers what, eight open conflicts and what may not be passed on (`reports/gate-4/release-licenses.md`).
 - Handbook: on battery nobody sleeps in the house when frost is forecast; the battery limits of -10 and 0 °C are withdrawn. Card 10 says when not to set off.

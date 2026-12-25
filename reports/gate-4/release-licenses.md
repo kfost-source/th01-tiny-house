@@ -40,7 +40,7 @@ Prices from Onshape's [page](https://www.onshape.com/en/pricing), terms from its
 
 **What is lost without Onshape:** a model that anyone can turn in the browser, moving doors and folding parts there, and one independent check: whether our solids survive in a CAD program with another geometry core. Reading our STEP file a second time does not replace it (DEC-026). SYS-012 asks for three equal models, so its Onshape part would stay **not shown**.
 
-**We recommend A.** Nothing is burned: B or C can follow any day, while B cannot be taken back. If that one check is wanted sooner, a plain test part that says nothing about the house can go to the free plan.
+**Decided on 2026-12-25: A.** The coordinator chose it under the owner's standing word to go with what is recommended; the owner can change it. The release page must say openly that the Onshape model is missing. Nothing is burned: B or C can follow any day, while B cannot be taken back. If that one check is wanted sooner, a plain test part that says nothing about the house can go to the free plan.
 
 ## Which license for which kind
 
