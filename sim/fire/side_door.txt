@@ -1,0 +1,6 @@
+Side way out instead of the rear glass door. HAND SUM, CALCULATED from ASSUMED inputs. Shares of our guesses, NOT chances of survival, awake, bent low. The door's own hatch and the step over the wheel box count as the rear door's. Written by sim/fire/side_door.py.
+  way out | hob fire | power bay fire at x 2.30 m | 2.77 m | 3.20 m
+  no side way out, both front door | 67% | 7% | 16% | 17%
+  sun side, x 2.83 to 3.59 m, kitchen as drawn | 68% | 89% | 75% | 62%
+  kitchen at the rear wall, both front door | 25% | 7% | 9% | 0%
+  far side, x 3.4 to 4.1 m, kitchen at the rear wall | 25% | 88% | 69% | 0%

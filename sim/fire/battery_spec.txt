@@ -1,0 +1,50 @@
+What may come out of a battery in the side notch. HAND SUM, light wind of 1 m/s straight at the opening, CALCULATED from ASSUMED and SOURCED inputs. No distance and no battery here is safe. Written by sim/fire/battery_spec.py.
+Marks for hydrogen fluoride, ppm, lasting harm / danger to life: strict, as for 10 minutes 95 / 170; scaled to 30 s 425 / 760, 300 s 134 / 240
+
+1 THE MOST THAT MAY COME OUT: hydrogen fluoride to the mark for lasting harm, strict / scaled, g | all gas to a quarter of the burnable limit, L
+  front door, 2.5 m, in 30 s | 0.22 / 1.0 g | 41 L
+  front door, 2.5 m, in 300 s | 2.24 / 3.2 g | 410 L
+  nearer bed window, 5.3 m, in 30 s | 1.01 / 4.5 g | 184 L
+  nearer bed window, 5.3 m, in 300 s | 10.06 / 14.2 g | 1842 L
+  calm night: 7 times less, by the rough factor of 2.7 in distance
+
+2 WHAT ONE CELL GIVES, and how many times too much that is, low outlet, all in 30 s, against the scaled mark for lasting harm: front door | bed window. Then the same through the pipe, ppm and times the scaled mark
+  small cylinder 3.3 Ah, 11 Wh | 0.2 to 0.4 g, 2 L | 0.2 to 0.4 | 0.0 to 0.1 | pipe 1 to 2 ppm, 0.00 to 0.00
+  cylinder 6 Ah, 19 Wh | 0.3 to 0.7 g, 4 L | 0.3 to 0.7 | 0.1 to 0.2 | pipe 1 to 3 ppm, 0.00 to 0.01
+  50 Ah, 160 Wh | 2.6 to 5.8 g, 35 L | 2.6 to 5.8 | 0.6 to 1.3 | pipe 11 to 25 ppm, 0.03 to 0.06
+  100 Ah, 320 Wh | 5.1 to 11.5 g, 70 L | 5.1 to 11.5 | 1.1 to 2.6 | pipe 22 to 50 ppm, 0.05 to 0.12
+  280 Ah, 896 Wh | 14.3 to 32.3 g, 197 L | 14.3 to 32.2 | 3.2 to 7.2 | pipe 63 to 141 ppm, 0.15 to 0.33
+  314 Ah, 1005 Wh | 16.1 to 36.2 g, 221 L | 16.1 to 36.1 | 3.6 to 8.0 | pipe 70 to 158 ppm, 0.17 to 0.37
+
+3 LARGEST CELL that may fail alone, low outlet, 30 s, Ah at 36 / 16 g a kWh
+  front door, 2.5 m | strict 2 / 4 | scaled 9 / 20
+  nearer bed window, 5.3 m | strict 9 / 20 | scaled 39 / 88
+
+4 WITH THE PIPE: the share that may still leak low at the case, one cell of 100 Ah, 30 s, front door, 36 / 16 g a kWh
+  strict 1.9% / 4.4% | scaled 9% / 20%
+
+5 BURST THROUGH A PIPE of 6 m, all gas of one cell in 10 s (ASSUMED), at 300 C: speed, pressure in the pack above the outside
+  100 Ah, 19 mm | 49 m/s | 6.48 kPa
+  100 Ah, 25 mm | 28 m/s | 1.71 kPa
+  100 Ah, 50 mm | 7 m/s | 0.06 kPa
+  100 Ah, 80 mm | 3 m/s | 0.01 kPa
+  280 Ah, 19 mm | 136 m/s | 50.83 kPa
+  280 Ah, 25 mm | 79 m/s | 13.44 kPa
+  280 Ah, 50 mm | 20 m/s | 0.49 kPa
+  280 Ah, 80 mm | 8 m/s | 0.06 kPa
+
+6 PACK IN THE FLOOR WITH A DUCT, by where the duct ends: the most that may come out in 30 s / 300 s without passing the mark for lasting harm, g, scaled (unscaled), and litres in 30 s to a quarter of the burnable limit
+  rear edge, middle | front door 3.1 m | 1.6 (0.3) / 4.9 (3.5) | 64 L
+  rear edge, middle | bath window 3.9 m | 2.4 (0.5) / 7.5 (5.3) | 98 L
+  rear edge, middle | bed window door side 5.8 m | 5.4 (1.2) / 17.0 (12.1) | 221 L
+  rear edge, middle | bed window sun side 6.0 m | 5.9 (1.3) / 18.5 (13.1) | 240 L
+  side edge, behind the wheels | front door 2.5 m | 1.0 (0.2) / 3.3 (2.3) | 42 L
+  side edge, behind the wheels | bath window 4.1 m | 2.7 (0.6) / 8.5 (6.0) | 111 L
+  side edge, behind the wheels | bed window door side 5.3 m | 4.6 (1.0) / 14.4 (10.2) | 186 L
+  side edge, behind the wheels | bed window sun side 6.1 m | 5.9 (1.3) / 18.7 (13.2) | 243 L
+  side edge, right at the rear corner | front door 2.8 m | 1.2 (0.3) / 3.9 (2.8) | 50 L
+  side edge, right at the rear corner | bath window 4.3 m | 3.0 (0.7) / 9.4 (6.6) | 121 L
+  side edge, right at the rear corner | bed window door side 5.6 m | 5.0 (1.1) / 15.7 (11.1) | 203 L
+  side edge, right at the rear corner | bed window sun side 6.3 m | 6.4 (1.4) / 20.1 (14.2) | 260 L
+  1.5 m above the panels, every opening, 30 s, up to 95 ppm | 22 g | gas to a quarter of the burnable limit 3985 L
+  1.5 m above the panels, every opening, 30 s, up to 425 ppm | 97 g | gas to a quarter of the burnable limit 3985 L

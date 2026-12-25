@@ -1,0 +1,8 @@
+Forecast of the hand sum for the first FDS cases. CALCULATED, windows shut the whole time, nobody opens anything. Written by sim/fire/fds_forecast.py.
+Seconds AFTER THE ALARM until sight falls under 3 m / until 60 C; '-' is never within 300 s. In brackets: smoke 0.2 m lower.
+
+  case | alarm, s after ignition | 0.3 m above the floor | 0.6 m above the floor | 0.8 m above the floor
+  1 door shuts 10 s after the alarm | 23 | 82 / 82 (54 / 66) | 43 / 66 (43 / 66) | 43 / 66 (43 / 66)
+  2 door stays open | 23 | - / - (- / -) | - / - (- / -) | - / - (43 / 73)
+  4 hard start, door shuts | 17 | 56 / 56 (39 / 39) | 32 / 38 (22 / 38) | 22 / 38 (22 / 38)
+  4a hard start, door open | 17 | - / - (- / -) | - / - (189 / 189) | 189 / 189 (22 / 38)

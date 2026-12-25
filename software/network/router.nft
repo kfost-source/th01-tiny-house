@@ -1,0 +1,69 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Written by firewall.py from plan.yaml. Do not edit by hand.
+# Loaded in one step: either all of it is in force or none of it. start.sh keeps everything shut before that.
+table inet th01
+delete table inet th01
+table inet th01 {
+  chain first {
+    type filter hook prerouting priority raw; policy accept;
+    iifname { "wan-sat", "wan-cell" } ip daddr 10.41.0.0/16 counter drop comment "someone on the provider's side aims at an inside address"
+    iifname { "wan-sat", "wan-cell" } ip saddr 10.41.0.0/16 counter drop
+    iifname "home" ip saddr != { 10.41.10.0/24, 0.0.0.0 } counter drop comment "borrowed address"
+    iifname "guest" ip saddr != { 10.41.20.0/24, 0.0.0.0 } counter drop comment "borrowed address"
+    iifname "things" ip saddr != { 10.41.30.0/24, 0.0.0.0 } counter drop comment "borrowed address"
+    iifname "server" ip saddr != { 10.41.40.0/24, 0.0.0.0 } counter drop comment "borrowed address"
+    iifname "tunnel" ip saddr != { 10.41.50.0/24, 0.0.0.0 } counter drop comment "borrowed address"
+    iifname "service" ip saddr != { 10.41.60.0/24, 0.0.0.0 } counter drop comment "borrowed address"
+    iifname != { "wan-sat", "wan-cell" } meta nfproto ipv6 ip6 saddr != { fe80::/10, :: } fib saddr . iif oif missing counter drop
+  }
+  chain input {
+    type filter hook input priority filter; policy drop;
+    iifname "lo" accept
+    ct state invalid drop
+    ct state established,related accept
+    icmpv6 type { nd-neighbor-solicit, nd-neighbor-advert, nd-router-solicit, nd-router-advert } ip6 hoplimit 255 accept
+    iifname { "wan-sat", "wan-cell" } udp sport 67 udp dport 68 accept
+    iifname { "wan-sat", "wan-cell" } ip6 saddr fe80::/10 udp sport 547 udp dport 546 accept
+    iifname "home" udp dport { 53, 67, 123 } accept
+    iifname "home" tcp dport { 53 } accept
+    iifname "home" icmp type echo-request limit rate 10/second accept
+    iifname "home" icmpv6 type echo-request limit rate 10/second accept
+    iifname "guest" udp dport { 67 } accept
+    iifname "guest" icmp type echo-request limit rate 10/second accept
+    iifname "guest" icmpv6 type echo-request limit rate 10/second accept
+    iifname "things" udp dport { 67, 123 } accept
+    iifname "things" icmp type echo-request limit rate 10/second accept
+    iifname "things" icmpv6 type echo-request limit rate 10/second accept
+    iifname "server" udp dport { 53, 67, 123 } accept
+    iifname "server" tcp dport { 53 } accept
+    iifname "server" icmp type echo-request limit rate 10/second accept
+    iifname "server" icmpv6 type echo-request limit rate 10/second accept
+    iifname "service" udp dport { 67 } accept
+    iifname "service" tcp dport { 22, 443 } accept
+    iifname "service" icmp type echo-request limit rate 10/second accept
+    iifname "service" icmpv6 type echo-request limit rate 10/second accept
+    limit rate 6/minute log prefix "th01 router: "
+    counter
+  }
+  chain forward {
+    type filter hook forward priority filter; policy drop;
+    ct state invalid drop
+    ct state established,related accept
+    iifname "home" oifname "server" tcp dport 443 accept comment "screens of the house"
+    iifname "tunnel" oifname "server" tcp dport 8080 accept comment "a page that can only be looked at, made by look.py. Never the screens, where the owner may switch"
+    iifname "things" oifname "server" tcp dport 8883 accept comment "sensors and wall screens speak to the message broker, encrypted"
+    iifname "server" oifname "things" tcp dport 554 accept comment "the server fetches camera pictures; a camera can never start a connection"
+    iifname "home" oifname { "wan-sat", "wan-cell" } ip daddr != { 0.0.0.0/8, 10.0.0.0/8, 100.64.0.0/10, 127.0.0.0/8, 169.254.0.0/16, 172.16.0.0/12, 192.168.0.0/16, 224.0.0.0/3 } accept
+    iifname "home" oifname { "wan-sat", "wan-cell" } ip6 daddr 2000::/3 accept
+    iifname "guest" oifname { "wan-sat", "wan-cell" } ip daddr != { 0.0.0.0/8, 10.0.0.0/8, 100.64.0.0/10, 127.0.0.0/8, 169.254.0.0/16, 172.16.0.0/12, 192.168.0.0/16, 224.0.0.0/3 } accept
+    iifname "guest" oifname { "wan-sat", "wan-cell" } ip6 daddr 2000::/3 accept
+    iifname "server" oifname { "wan-sat", "wan-cell" } ip daddr != { 0.0.0.0/8, 10.0.0.0/8, 100.64.0.0/10, 127.0.0.0/8, 169.254.0.0/16, 172.16.0.0/12, 192.168.0.0/16, 224.0.0.0/3 } tcp dport 443 accept
+    iifname "server" oifname { "wan-sat", "wan-cell" } ip6 daddr 2000::/3 tcp dport 443 accept
+    limit rate 6/minute log prefix "th01 forward: "
+    counter
+  }
+  chain nat {
+    type nat hook postrouting priority srcnat; policy accept;
+    oifname { "wan-sat", "wan-cell" } meta nfproto ipv4 masquerade
+  }
+}

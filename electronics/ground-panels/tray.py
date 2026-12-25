@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Sliding solar trays: weight, hitch, wind while out, hours they must stay in. CALCULATED from tray.yaml and on_house.yaml.
 Run: python3 electronics/ground-panels/tray.py   (writes tray.md; fetches five public weather files into _scratch/ the first time)"""
 import csv, datetime as dt, math, pathlib, urllib.request

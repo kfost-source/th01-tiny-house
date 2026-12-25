@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """How a part is described, and the checks it must pass before any CAD program sees it.
 
 A model file in cad/route/models holds  model(p, **options) -> Model,  where p is params/th01.yaml.

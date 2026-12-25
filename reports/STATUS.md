@@ -7,6 +7,99 @@
 - **Result, SIMULATED:** four habits and settings (less warm sink water and shorter showers, dish 5 hours a day, in saving mode a shower every second day, empty garden corner 12 to 30 °C) win 25 normal days a year and save 21 hookup days, mean of five cities. Panels of 540 W on the same six roof places would win about 75 more, but **fail our wind rule as sold.**
 - **Unproven:** hot water once a day in the saving mode (germ rule), damp on saving days, a way to hold stronger panels, halves that share evenly. Nothing measured.
 - **Files:** `reports/gate-2/more-normal-days.md`, `electronics/normal-days/`, `tests/test_more_normal_days.py`. Made in the cloud: still to be copied to the owner's computer. **Next:** roof mounts look for a way to hold 500 W or more a place.
+## Which nights need ground anchors, SAF-17 (2026-12-25)
+
+- **Proposal only, SAF-17 is unchanged:** on its legs and level, not hitched (fire: a burning truck under the bed takes both windows), no anchors up to a forecast gust of 9 m/s on dry asphalt, or on a firm lawn with ribbed pads under the front legs, 5 on wet asphalt; six on a firm lawn up to 15; above that, on soaked ground, ice or with thunderstorms nobody sleeps in the house. Own places keep their anchors in the ground.
+- **Found on the way:** SAF-17's 22 m/s is a forecast and also what the anchors hold. Nothing is left for a wrong forecast; 15 is proposed.
+- **Files:** `reports/gate-4/anchors-or-not.md`, `sim/night-wind/`, `tests/test_night_wind.py`. One separate review, 7 findings; corrections not reviewed again.
+- **Next:** shell (six points listed there), a count of nights from wind files, requirements.
+- **Pads for the front legs (`reports/gate-4/front-hold.md`, `sim/front-hold/`):** ribs one side, rubber the other, 10 minutes. Needs front legs that bear about 4.3 kN m sideways, not shown. Measured friction on wet grass is 0.17 to 0.24, not 0.3.
+- **Newest, 2026-12-25:** the table now holds the shell study's first sums, waiting for their review: none up to 8 m/s of forecast on firm dry ground, six straps up to 15, on wet ground to 13 at 2 degrees; 7 to 11 when one strap is lost, and then the alarm comes too late. A pull test of 9 kN may be enough, with little reserve. Rear off its wheels: no. Anchors do not ride in the truck, each place gets its own set.
+- **On hold: batteries in notches behind the wheels (`reports/gate-4/battery-and-straps.md`):** the straps at 7,100 and 6,815 would run through them. Proposed: rear pair at 4,560 ahead of the wheels, 5.7 kN at 22 m/s. Needs trailer, layout and shell. The low notch was not reviewed.
+- **Home spot (`reports/gate-4/home-spot.md`, `sim/home-spot/`), first page:** gravel with six fixed eyes, held by set anchors ($1,500 to 2,900) or two concrete strips ($2,900 to 5,600, preferred). About 35 minutes at arrival instead of 146, if SAF-17 accepts eyes tested once and every spring. Same wind limit. **With a front strap lost the next one is over 14 kN from 19.6 m/s.** One review, 8 findings; corrections not reviewed again. Still to be copied to the owner's computer.
+- **Anchors for reuse (`reports/gate-4/reusable-anchors.md`, `sim/reusable-anchors/`):** pulled straight up by an arm under the floor the shaft stays straight, 110 minutes for six instead of 138. **Not recommended yet:** heavier, the front still slides, and the test overloads the front leg on small pads.
+
+## Testing a ground anchor without the house, SAF-17 (2026-12-25)
+
+- **On paper only:** one line from the anchor on the other side, round a block, up to a hand hoist under a tripod. About 57 kg with six side plates, $1,100, 13 minutes for each anchor, six 138 in all. Nothing ready-made fits.
+- **New weak link:** the anchor's shaft. By our sum it bends in the test and in a storm even with a side plate; listed pairs hold by pull tests, but nobody tested them for being used again. No joint chosen between block and anchor head.
+- **Files:** `reports/gate-4/anchor-stand.md`, `sim/anchor-stand/`, `tests/test_anchor_stand.py`. Two separate reviews, 15 findings; last corrections not reviewed again.
+- **Next:** build plan thread (minutes), a listed anchor and plate for travelling use, a way to test at the strap's own angle that the engineer accepts.
+
+## Bracket between frame and ground anchor, SAF-17 (2026-12-25)
+
+- **On paper only:** two aluminium ears with a steel bar on the bolts that join a cross-member to the rail; turnbuckle, short chain, a spring that shows the tension. Six places: about 20 kg on the house, 23 in the truck, $1,900. Weakest part at 21 kN is the frame's own angle, 1.1 to yield.
+- **Only the two middle places work on today's frame.** Rear: cross-member 100 mm further forward. Front: a steel ear on the neck's foot, not drawn. **There are no ten places on this house,** so on wet or soft ground nobody sleeps in it until that is solved.
+- **Not met:** letting go takes one person 3 to 4 minutes, 2 allowed. **Not shown safe:** pulling anchors against the house; use a stand.
+- **Files:** `reports/gate-4/strap-bracket.md`, `sim/strap-bracket/`, `tests/test_strap_bracket.py`. Two separate reviews, 20 findings, worked in; last corrections not reviewed again.
+- **Next:** trailer thread (rear joint, front ears, thicker angles), shell thread (its anchor sum with these places), stand for the pull test.
+## Hot water with less power (2026-12-25)
+
+- **Result, on paper:** today's design needs 1.7 to 2.1 kWh a day. A mineral wool jacket round the heater (4.7 kg; foam is ruled out under the stairs) brings it to about 1.6. The goal of 0.9 is not reached; saver mode, heated once a day, needs about 1.1 and gives warm water only from about 13:00 to 17:30. It is allowed on paper only under six conditions (report).
+- **Rejected:** heat from the shower drain (0.14 to 0.21 kWh for 6 to 10 kg), heat pump tank (48 kg, the smallest found).
+- **Not shown:** the heater's real loss; its maker names none. Jacket not in the design or the shared numbers yet.
+- **Real tests:** `reports/gate-2/water-tests.md` says for each water test which result changes the design, and where the owner's pages differ from it.
+- **Files:** `reports/gate-2/hot-water-power.md`, `water/hotwater/`, `tests/test_hot_water.py`. Two separate reviews, 8 findings and 11 together with the plumbing (a kitchen drain that missed its tank, a germ guard not specified, a flow limiter that alone could scald), acted on; the last corrections not reviewed again.
+- **Next:** electrical takes the figure; layout checks a box of 680 x 500 x 330 mm under the stairs; a 120 V heater of 9 to 11 kg that drains from below would be better still.
+
+## Plumbing drawn for the shorter gooseneck (2026-12-25)
+
+- **On paper only.** Every drinking pipe has a height, a fall, a drain and an air inlet, and empties without power (CALCULATED). About 0.5 L stays in six parts.
+- **Hot taps:** one mixer at 43 °C and two wired trips hold it under 49 °C, also when the cold water fails with one part already dead (45 of 45, CALCULATED, provisional, DEC-041). SAF-18 stays not met until tried with real parts.
+- **Floor plan 2 (af72790):** kitchen pipes climb over the rear glass door, two more frost drains under the sink, rear dirty tank y 500 to 1,723, 65 L. Their outlets lie beside the way out: open.
+- **Tap water after a move (`reports/gate-2/water-after-a-move.md`):** mild weather: empty tank and heater only, pipes stay full, 48 hours at most, if samples agree. After a frost drain: 3% peroxide, 24 hours. Needs a RINSE ALL button from controls. No germ test made; SAF-12 stays not met.
+- **Frost drain in gloves (`reports/gate-2/quick-frost-drain.md`):** today's 8 minutes become about 14; linked handles and a wider heater drain bring about 9, 12 with slow hands. All water 38, or 69 in gloves. Dirty tanks, feed tank and dosing machine unsolved. New SAF-22 wording waits for the owner.
+- **Tanks stay at 200, 122 and 65 L** (`reports/gate-2/smaller-tanks.md`).
+- **Germs:** 1.8 L stands at 43 °C, flushed after a day without use. A water specialist must decide.
+- **Heater drain:** Truma frost valve on the cold side. The ThermOmegaTech valve shuts again in warm water and is out.
+- **Used water:** no sewage stands in a pipe. Every fixture drains into the tank under it, nothing under the floor; front tank in two chambers, two walls in each tank. It lasts 2.8 days, like the drinking water; rear tank 3.1.
+- **Not shown:** the drinking water drains in about 8 minutes on guessed hand times. All water takes about 38, so SAF-22 is missed; new wording proposed, not applied. Dirty tanks reach 0 °C within 6 hours without heat, so they must survive freezing solid: untested, and no maker shows it. A freezer test of one tank cell is described, about $600 to $1,200 (ASSUMED), not ordered.
+- **Weight:** about 20 kg more than the water study, about 11 kg more once the shower that reuses its water (9.6 kg) is left out. An earlier 7 kg was wrong: the drinking tank's stand did not fit over the wheel cover and tank floors were not carried. It is prepared for, not fitted; the brief's wish is not met until then.
+- **Files:** `reports/gate-2/plumbing.md`, `water/plumbing/`, `tests/test_plumbing.py`, `decisions/DEC-041.md`.
+- **Checked:** five separate reviews, 60 findings, acted on; the last corrections tested, not reviewed again.
+- **Next:** bench trial of mixer, probes and valves; layout takes the pipe chases; climate study takes over the changed parts.
+
+## Windows, rear glass door and front door (2026-12-25)
+
+- **Chosen, provisional (DEC-049):** garden and kitchen window bought, fixed, thin triple glass (Alpen); bath and bed windows, rear glass door and front door in our own frames of glass-fibre sheet and foam around bought glass. No public page confirms a window that is side hinged, meets the escape rule and stays dry. A bought rear door (Cascadia) is only a reserve: 14 kg heavier and rated below the road wind.
+- **Weight:** 217 kg (204 to 236) for windows, rear door and an air flap for the hood in the third version of the plan, without the kitchen window; 230 with it. That is 19 over the weight list for the same openings; front door 33, 5 over. Weights of bought frames are ASSUMED.
+- **Heat:** 0.95 W/m²K on average against 0.9 asked: missed. Coldest spot of our frame 15.5 °C, dry (SIMULATED).
+- **Glass:** laminated at beds, garden and kitchen, tempered at bath and rear door. On paper every pane has at least 2.5 times the road wind, 2 asked, with wind factors ASSUMED, the garden's from published pressures. That one was too low beside an overtaking truck, so its outer pane is now 3.9 mm (4 kg more). A truck within 0.8 m in strong head wind and frost still leaves 1.7 to 1.9 times instead of 2; a wind simulation is wanted before the glass is ordered.
+- **Mountain passes:** the kitchen window needs a breathing tube; garden and bed glass should be sealed at about 1,600 m. Above 2,800 m the garden window holds the road wind, but not twice.
+- **Sun on hot drives:** reflecting mats inside halve it (1.3 kg); 7% needs rollers that stand the road wind, untried.
+- **Bed windows and doors:** one agreed design on paper: three latches of 6.7 kN with own cables, three hinges, flap; no catch, no lock outside. Nothing built, push at the bar not measured. A red handle frees a jammed bed window; second person outside after about 62 s, 60 asked. **SYS-011 stays not met:** planned ways out, not shown ones.
+- **Checked:** by four separate reviewers, 12, 8, 7 and 7 findings acted on, the glass calculated anew by the second; carbon strips and front door latches came after that.
+- **Next:** shell calculates the front door's hole, 906 x 2,050 mm; the wind simulation gives factors for garden and rear wall; with the owner's yes, questions to the makers and one bed window as a sample.
+- **Files:** `reports/gate-2/windows-and-doors.md`, `sim/windows/`, `decisions/DEC-049.md`, `tests/test_windows.py`.
+- **Next:** trailer thread (rear joint, front ears, thicker angles), shell thread (its anchor sum with these places).
+## Ground panels on wet grass, a new way on paper (2026-12-25)
+
+- **Way to work out:** two 24 V panels side by side on each board, own lead, small isolated converters (Hoymiles HMS-500) in a box at the house. 29 V outdoors after any one failure, inside SAF-09. About 64% of today's power into the battery, 16 to 52 kg more, about $6,000 to 8,000 with panels.
+- **The rule stays: no ground panels connected outdoors.** Open first: the 48 V side when the battery drops out in full sun, the converter behind our inverters, an earth-fault device for both directions.
+- **Out or second:** 120 V leads over the grass, today's string with sensors, a portable power station.
+- **Checked:** one separate electrical review, 12 findings, it changed the choice; corrections not reviewed again. Nothing tested. **Next:** electrical judges, the twin reruns the hookup days.
+- **Files:** `reports/gate-2/ground-panels-wet.md`, `electronics/ground-panels/wet.py`, `tests/test_ground_panels_wet.py`.
+
+## Fresh air: quiet, light, no heater over the stairs (2026-12-25)
+
+- **Provisional:** preheater of another make in the shelf over the bath, set to -7 °C; two soft silencers of about 1 kg; all fresh air into the rooms, a bed fan of 20 L/s; a way out for the spare fan's air; same setting off the grid as on it. About 33 kg instead of 43.
+- **Not met or not shown:** 28.3 dBA at the pillow (23 to 29 by how far the sheets are believed); SAF-14 behind a shut bed door with the bed fan stopped; that it all fits in the shelf; the bare core below -7 °C. A real frost test is written, not run.
+- **One list of every part that moves air:** 64 kg; what is in the 80 kg line. The four water valves save 0.24 kWh a day, not 0.56, until a maker answers.
+- **Checked:** two separate reviews, 22 findings, worked in; the last version not reviewed again. **Next:** climate settles the differences with its sequence, layout draws it, a sound mock-up.
+- **Files:** `reports/gate-2/quiet-air.md`, `sim/air-exchanger/quiet.py`, `air-parts.csv`, `tests/test_quiet_air.py`.
+
+## Solar panels on the sun wall, looked at again (2026-12-25)
+
+- **1.5 kW does not fit; 400 W find room.** Behind the sheet they need they save about 150 to 240 kWh a year from outside, at least 32 kg. No city closes with them.
+- **Proposal: DEC-039 stays.** No mounting drawn stays inside 2,438 mm, three panels would hang right over the diesel cans, a cracked panel gives up to 117 V, no wall fire test exists.
+- **Checked:** one separate review, 10 findings, worked in; corrections not reviewed again. Nothing measured.
+- **Files:** `reports/gate-2/wall-panels-again.md`, `electronics/ground-panels/wall_fit.py`, `wall_year.py`, `wall_year.csv`, `tests/test_wall_fit.py`.
+## Batteries always on board: fire (2026-12-25)
+
+- **No place on board is shown to let everybody out of a battery fire.** Least bad: one unit low in a notch in each long side behind the wheels. Then the rear wall, the open bay under the floor, the sun side ahead of the wheels, front and rear.
+- **What decides:** hydrogen fluoride at the bed windows in wind from the rear, 2.5 to 6 times the danger mark scaled to five minutes. CALCULATED with a rough rule, yields SOURCED. Two things could change it: an alarm some three minutes before the first gas, or a pack whose own gas outlet is piped above the roof. Neither is shown for any unit.
+- **No product fits yet:** too wide, or salt spray forbidden. A battery fire in two standing units: about 1 in 10,000 a year or more.
+- **Files:** `reports/gate-3/battery-on-board.md`, `wall-battery-places.md`, `sim/fire/on_board.py`, `side_door.py`, `tests/test_battery_on_board.py`. **Next:** one mock-up test with gas and poison measured at the ways out; the full test reports from makers, once contact is allowed.
 
 ## Escape ladders at the bed windows and the bath window (2026-12-25)
 
@@ -17,7 +110,7 @@
 
 ## Escape window latches, and moving solar panels (2026-12-25)
 
-- **Windows, proposal for `gate2/shades-shutters`:** hinge at the front edge, three car-type latches, one bar, no bolt outside. One latch alone holds 4.9 times the pull on the road, 3.7 in the upper case. With one open the loose corner moves 3 to 11 mm. The rear glass door needs glass strips on its leaf (1.1 kg an upright). Release in frost or under load not shown. Seals must be softer.
+- **Windows, proposal for `gate2/shades-shutters`:** hinge at the front edge, three car-type latches, one bar, no bolt outside. One latch alone holds 4.9 times the pull on the road, 3.7 in the upper case. With one open the loose corner moves 3 to 11 mm. The rear glass door needs carbon strips on its leaf (about 0.7 kg). Release in frost or under load not shown. Seals must be softer.
 - **Moving panels, proposal for `gate2/loose-panels`:** keep six fixed, draw none now. Four moving ones cost 155 to 177 kg, not 137. If one is drawn: trays with four rails. In from 10 m/s gusts, all in by 14, and in when nobody is home.
 - **SAF-08, SAF-17 stay not shown.** One separate reviewer, 12 findings, acted on; corrections not reviewed again.
 - **Files:** `reports/gate-2/latches-and-hinges.md`, `sim/holds/`, `tests/test_holds.py`.
@@ -35,7 +128,9 @@
 - **Unproven:** any distance, handling, room to carry the carts, the lock against forgetting them, towing, salt, winter jacket. SAF-01 and SAF-10 not met.
 - **Files:** `reports/gate-2/battery-choice.md`, `battery-house-changed.md`, `sim/battery-box/arms.py`, `neck_gas.py`, `tests/test_battery_neck.py`. On branch `gate2/battery-box`, still to be copied to Kurt's computer.
 - **Less gas:** no pack found whose test shows one failed cell only. Lead and titanate too heavy, sodium not shown better in a fire. Small packs may help; makers would have to be asked.
-- **The cart on paper** (`reports/gate-2/battery-cart.md`, `sim/battery-box/cart.py`): two of 160 kg, 410 kg in all, both ahead of the wheels on the middle line, so the backup heater can stay. Hitch 23.6%, 5 to 59 mm of play under the frame, a jacket from October to May in the north. Weakest point: it depends on a person at every stop.
+- **The cart on paper** (`reports/gate-2/battery-cart.md`, `sim/battery-box/cart.py`): two of 160 kg, 410 kg in all, both ahead of the wheels on the middle line. The diesel heater stands there too in the newest plan; the fire thread wants it back behind the wheels. **Only with a new earthing design,** says electrical: a plain cable could give a shock on the lawn. With 410 kg the axles go to 5.44 m. Hitch 23.6%, 5 to 59 mm of play under the frame, a jacket from October to May in the north. Weakest point: it depends on a person at every stop.
+- **Hookup version** (`battery-if-no-carts.md`, `battery-hookup-box.md`): eight sealed lead batteries, 310 kg, axles as drawn, 10 to 16 hours at -20 °C, only about 5 A of charging a string because of hydrogen. **In layout's plan it fits behind the wheels only if the grey water tank moves; the carts fit only without a diesel heater.** Both wait for climate, layout, plumbing and fire.
+- **No house battery** (`battery-none-yet.md`): not possible with today's power system, small lead battery needed anyway. **Decision page for Kurt: `battery-decision.md`, not ready yet.**
 - **Next:** trailer, layout, climate and electrical answer; then Kurt's word on rolling units out at every stop, then the cart design.
 
 ## Six ways to carry the batteries, draft for Kurt's decision (2026-12-25)
@@ -65,27 +160,6 @@
 - **Checked:** by a separate reviewer, 10 findings, worked in; the corrections not reviewed.
 - **Next:** layout redraws; the fire thread judges; then the locker in detail.
 
-## Hot water with less power (2026-12-25)
-
-- **Result, on paper:** today's design needs 1.7 to 2.1 kWh a day. A mineral wool jacket round the heater (4.7 kg; foam is ruled out under the stairs) brings it to about 1.6. The goal of 0.9 is not reached; saver mode, heated once a day, needs about 1.1 and gives warm water only from about 13:00 to 17:30. It is allowed on paper only under six conditions (report).
-- **Rejected:** heat from the shower drain (0.14 to 0.21 kWh for 6 to 10 kg), heat pump tank (48 kg, the smallest found).
-- **Not shown:** the heater's real loss; its maker names none. Jacket not in the design or the shared numbers yet.
-- **Real tests:** `reports/gate-2/water-tests.md` says for each water test which result changes the design, and where the owner's pages differ from it.
-- **Files:** `reports/gate-2/hot-water-power.md`, `water/hotwater/`, `tests/test_hot_water.py`. Two separate reviews, 8 findings and 11 together with the plumbing (a kitchen drain that missed its tank, a germ guard not specified, a flow limiter that alone could scald), acted on; the last corrections not reviewed again.
-- **Next:** electrical takes the figure; layout checks a box of 680 x 550 x 330 mm under the stairs; a 120 V heater of 9 to 11 kg that drains from below would be better still.
-
-## Plumbing drawn for the shorter gooseneck (2026-12-25)
-
-- **On paper only.** Every drinking pipe has a height, a fall, a drain and an air inlet, and empties without power (CALCULATED). About 0.5 L stays in six parts.
-- **Hot taps:** one mixer at 43 °C and two wired trips hold it under 49 °C, also when the cold water fails with one part already dead (45 of 45, CALCULATED, provisional, DEC-041). SAF-18 stays not met until tried with real parts.
-- **Germs:** 1.5 L stands at 43 °C, flushed after a day without use. A water specialist must decide.
-- **Heater drain:** Truma frost valve on the cold side. The ThermOmegaTech valve shuts again in warm water and is out.
-- **Used water:** no sewage stands in a pipe. Every fixture drains into the tank under it, nothing under the floor; front tank in two chambers, two walls in each tank. It lasts 2.8 days, like the drinking water; rear tank shorter.
-- **Not shown:** the drinking water drains in about 8 minutes on guessed hand times. All water takes about 38, so SAF-22 is missed; new wording proposed, not applied. Dirty tanks reach 0 °C within 6 hours without heat, so they must survive freezing solid: untested, and no maker shows it. A freezer test of one tank cell is described, about $600 to $1,200 (ASSUMED), not ordered.
-- **Weight:** about 20 kg more than the water study, about 11 kg more once the shower that reuses its water (9.6 kg) is left out. An earlier 7 kg was wrong: the drinking tank's stand did not fit over the wheel cover and tank floors were not carried. It is prepared for, not fitted; the brief's wish is not met until then.
-- **Files:** `reports/gate-2/plumbing.md`, `water/plumbing/`, `tests/test_plumbing.py`, `decisions/DEC-041.md`.
-- **Checked:** five separate reviews, 60 findings, acted on; the last corrections tested, not reviewed again.
-- **Next:** bench trial of mixer, probes and valves; layout takes the pipe chases; climate study takes over the changed parts.
 ## Trailer chosen, and the rules after it (2026-12-24)
 
 - **The owner chose the shorter gooseneck, 7.4 m body (DEC-036).** The bumper-pull was recommended, for its weight and living space. Both sides are written down.
@@ -146,12 +220,13 @@
 
 ## Loading plan for moving day (2026-12-25)
 
-- **Result:** the truck load is about 441 kg (973 lb), spare wheel and **ten** anchors included: 335 kg in the 8 ft bed under a limit of 43 cm, six closed boxes among it; in the crew cab, bench in, 42 kg of soft bags and 12 L of water in soft pouches, **nothing hard behind people**; both window ladders on a rack over the cab. CALCULATED from mostly ASSUMED sizes, tried by nobody.
+- **Result:** the truck load is about 488 kg (1,077 lb), spare wheel, **six** anchors, 23 kg of strap gear and 57 kg of test gear and the battery driver included: 376 kg in the 8 ft bed under a limit of 43 cm, six closed boxes among it; in the crew cab, bench in, 42 kg of soft bags and 12 L of water in soft pouches, **nothing hard behind people**; both window ladders on a rack over the cab. CALCULATED from mostly ASSUMED sizes, tried by nobody.
 - **Spare wheel compared:** upright in the bed the house hits it at about 52 degrees of turn; left at home two people can be stranded; without the rack 50 to 65 kg of things stay home. No weight is added to the house.
-- **Least door sticker now 4,300 lb** (was 4,200): leaves 74 kg at the highest hitch load.
-- **Rear axle: yes on paper for bare trucks, not shown for a real one:** 319 to 662 lb left with a full tank, diesel Ram the tightest. Buying rule raised from 3,900 to 4,000 lb.
+- **No place in the bed for the house anchors:** 1.22 or 1.52 m long, 0.85 m of room; nor for pole and driver's bar of the pull test. Found by a separate reviewer.
+- **Least door sticker 4,300 lb leaves only 27 kg** at the highest hitch load and is too little for two people of 100 kg: 4,500 proposed, to be decided with the legal thread.
+- **Rear axle: yes on paper for bare trucks, not shown for a real one:** 223 to 566 lb left with a full tank, diesel Ram the tightest. Buying rule 4,000 lb, 4,100 proposed.
 - **Moving day** (`reports/gate-4/moving-day.md`, `sim/moving/`): two people can do about 100 miles in a dry day; one alone cannot. What would change that: `reports/gate-4/one-person.md`; the pull test of the anchors and the climb out of the windows keep two people. All minutes ASSUMED.
-- **Handbook read as a whole** on 2026-12-25: 24 pages; ground panels now stay packed on dry ground too; new card 10 for a swaying house and a burst tyre; a word list in its README. SAF-40 and SYS-011 stay not met.
+- **Handbook read as a whole** on 2026-12-25: 32 pages now, the diesel heater gone from all of them, with shore power, plant food, tap water after a move, and ground anchors on pages of their own; ground panels now stay packed on dry ground too; new card 10 for a swaying house and a burst tyre; a word list in its README. Then every emergency card was read by a stranger to the house, twice, and the corrections checked by a third reader: 36 points, acted on, the last 15 not checked again. New: card 0 "Which card?", card 11 "Somebody is hurt" (from published first-aid pages, no doctor has checked it), the water page. Nobody sleeps there at forecast gusts over 18 m/s (provisional). Open: no alarm wakes people when the heat stops; the ways to clean the water after a move are on paper only, so bottled water only at every new place; which switch cuts all power. SAF-40 and SYS-011 stay not met.
 - **Tying down is not solved:** no known tie points in the bed hold SAF-08's 3 g.
 - **Example truck:** Ford F-350 2025, gas, single wheels, crew cab, all-terrain tyres (pull request 50). `reports/gate-1/gooseneck.md` still names payload figures that leave the people out; its owner has to correct that.
 - **The chains cannot be reached by hand** from the side of the bed as drawn. Nobody can hitch until trailer solves it.
@@ -240,8 +315,11 @@
 - **Biggest risk:** 60 kg or more if the board only comes with 1.0 mm skins.
 - **Cabinets drawn (`reports/gate-2/cabinets.md`):** ten furniture blocks weigh about 132 kg in aluminium honeycomb, not the 118.5 in the plan. Possible, not booked: less furniture 19 kg, a sheet-lined shower with a curtain about 18. One kitchen block of 1,200 mm does not fit the present plan (289 mm too long). Overhead cupboard 11.7 kg, hob cupboard 19.0.
 - **Affects others:** the room stores about 4 times its air's moisture, not 6 (3.0 to 5.8), so the moisture study should run 3 and 4. The garden's lamps need a blind in four parts, 9.9 kg, with a fixed strip up to the skylight that lets air through. The blind has no line in the weight list.
-- **Low second bed (2026-12-25), question for version 2:** does not fit at the rear now. A sofa bed under the power bay would fit if the kitchen slides 310 mm back and the fire study accepts the inverters above it. Until then nobody sleeps aboard who needs help to get out. `reports/gate-2/low-bed.md`, `interior/lowbed/`.
-- **Garden front (2026-12-25), proposal:** own posts and beams, sliding leaves with clear film, about 45 kg against 30 in the list. Holds all road loads at once on paper; each floor bolt must take 2.7 kN. Open: that hold (shell), room in the floor plan, both air openings (climate), a film sample. `reports/gate-2/garden-front.md`, `interior/front/`.
+- **Low second bed (2026-12-25):** does not fit at the rear now; under the power bay the fire study refuses it. Only with a new place for the power bay. Until then nobody sleeps aboard who needs help to get out. `reports/gate-2/low-bed.md`, `interior/lowbed/`.
+- **Storage (2026-12-25), proposal:** two people's things are about 215 kg of 270 allowed and just fit; room is the limit, not weight. Missing: a food pull-out (14 kg) near the front door, 25 instead of 10 kg on the parked clothes cupboard's label, a place for the compost unit. The stairs hold about 110 L, not 243. On the road 110 kg ride in the truck (120 chosen; room runs out first) and 104.5 in the house (150 booked). `reports/gate-2/storage.md`, `interior/storage/`.
+- **A day inside (2026-12-25), proposal:** five moments that annoy most, with cures: hob on means table folded, short drying rack, silencer, back cushions. Open: the hood needs an opening and this plan has no desk window. `reports/gate-2/a-day-inside.md`.
+- **Second floor plan checked (2026-12-25):** ten changes for version 3. First: steps at the rear glass door, a table that leaves 600 mm, air for the hood, no window behind the hob, dosing machine 30 mm to the rear. `reports/gate-2/plan-2-check.md`. **Nobody may sit under a refrigerant trough (climate), so the table near the front door is out;** fire refuses a bar at the rear, so **the lower room has no accepted seat for two at present**: `reports/gate-2/table-place.md`. Better: 1.0 m without troughs near the front door, asked of climate. **Outside of the house:** warm white over pale grey recommended, no dark paint near foam or battery, no known fire class, not reviewed again after its corrections: `reports/gate-2/outside.md`. **Compost unit: proposed to drop it** for a sealed 7 L pail, a departure from the brief: `reports/gate-2/compost.md`.
+- **Garden front (2026-12-25), proposal:** own posts and beams, sliding leaves with clear film, about 46 kg against 30 in the list, now with an open air slot at 612 to 674 mm. Holds all road loads at once on paper; each floor bolt must take 2.7 kN. Open: that hold (shell), room in the floor plan, SAF-25 (not met by calculation, climate judges the slot), more garden light in the evening than allowed is possible, a film sample. `reports/gate-2/garden-front.md`, `interior/front/`.
 - **Files:** `reports/gate-2/interior-scheme.md`, `interior/scheme/`, `interior/cabinets/`, `decisions/DEC-043.md`, `tests/test_interior_scheme.py`, `tests/test_cabinets.py`.
 - **Checked:** by two separate reviewers, 12 and 10 findings, acted on or stated; the corrections were not reviewed again.
 - **Unproven:** every built-up piece in a fire, damp or on the road; the board's fire class; all light figures (hand sums); board areas. Pictures are impressions.
@@ -280,13 +358,15 @@
 
 ## Real tests, expert reviews and clean rebuild (2026-12-25)
 
+- **Dosing faults (VT-17, `reports/gate-3/vt-17-dosing-faults.md`):** run on paper, corrected after review, **not passed;** seven reasons with a fix each. In water up to 1.5 meq/L no single fault tried brings more than 0.3 L of too sour water into a loop in three days, unless somebody keeps pressing OK. In harder water 14 to 16 L of pH 4.90 pass when all pH probes, or the outlet probe alone, read 0.3 too high; chosen check: all three in two test liquids of a second make, after each calibration and weekly. A shorted main acid pump empties its litre in 17 minutes with nobody near. At 3.0 meq/L the machine delivers nothing. SIMULATED. Next: house cuts the machine's power on the acid alarm and keeps it off, the pH rule in the routines, dye test PT-09.
+- **Failure analysis of garden and dosing machine (`reports/gate-3/garden-failure-analysis.md`, `safety/fmea-garden.csv`):** 42 failures, 14 can hurt alone. Worst: germs in raw food, then acid in an eye while no 15-minute rinse is shown.
 - **All gates on one page:** `reports/gates-1-to-5.md`, what the brief asks, where it is, what is missing. No gate is closed.
 - **Virtual tests:** none of the 25 has passed in full: 8 miss their limit, 13 are run in part, 4 are not started. Each of the 21 has one next step and an owner. Most must be repeated on the chosen house. Three of our limits are softer than the brief's and need the owner's word: small leaks with a tap open, what the 20 minutes of set-up cover, and two service jobs.
 - **Real tests:** 39 planned in six stages, about 36,000 to 113,000 dollars, mostly ASSUMED. Twelve can start now, before the plan is final. Stage 1 of the grow trial should be bought first. Nothing is started, bought or booked.
 - **Reviews:** six question sheets (fire, trailer, structure, electrical, gas and refrigerant, water), about 7,500 to 24,000 dollars, ASSUMED. None is ready to send; nobody was contacted.
 - **Ten largest risks** ranked again. New at the top: weight. Today, before the weight plan, the chosen gooseneck is 1.2% over 12,500 lb in the middle estimate (frame not final, not reviewed). Then protections that fail together or die unseen, and heat or cold with the machines dead.
 - **Clean rebuild (VT-25):** the README's package list was too short. Now `requirements.txt` and stored weather; 25 of 25 steps and 343 other tests pass on GitHub's clean Linux machine. On GitHub's Windows machine three CAD steps fail because Blender crashes there, probably for lack of a graphics driver. Not tried by an outsider, so SYS-018 is not met.
-- **Concept 0.1:** not ready. First the owner's yes to the license table, a house on the chosen trailer, and merging the finished branches.
+- **Concept 0.1:** not ready. The owner confirmed the license table (DEC-051). First a house on the chosen trailer, and merging the finished branches.
 - **Checked:** by a separate reviewer, 19 findings. The worst were about the order and the stop rules of the real tests: house without anchors, sleeping before the escape trial, gas tests with people near. All were acted on; the corrections were not reviewed again. Web prices were not checked by the reviewer. Three tests added later (acid bay on the road, latches, storm straps) and the list of next steps had their own review, 12 findings, acted on and not reviewed again.
 - **Next:** the missing virtual tests go to their threads; a yes for the first real tests; rank the risks again at the next gate.
 - **Files:** `reports/gate-4/`, `safety/reviews/`, `safety/risk-register.md`, `tests/physical/`, `data/weather/`, `requirements.txt`, `.github/workflows/clean-rebuild.yml`.
@@ -316,7 +396,7 @@
 
 ## First build plan, service jobs and set-up time (2026-12-25)
 
-- **On paper only. Do not build from it.** 73 steps with jigs, tools, hours, licensed work and a check after each, for the shorter gooseneck. The house is built on stands, weighed, and only then gets its axles. **Left open in the steps:** neck joint, legs and jacks, hitch share, battery box.
+- **On paper only. Do not build from it.** 73 steps (the newest figures are in the section on the order to buy in) with jigs, tools, hours, licensed work and a check after each, for the shorter gooseneck. The house is built on stands, weighed, and only then gets its axles. **Left open in the steps:** neck joint, legs and jacks, hitch share, place of the battery units.
 - **Size of the job:** about 3,100 hours, 670 of them by professionals; 19 months for two people at full time (14 to 28). **All bills about $443,000, range $335,000 to $579,000,** without the builders' own time or a truck. Nearly every figure is ASSUMED, no quote exists.
 - **Provisional (DEC-034):** body panels bought cut to size.
 - **Prices looked up (`manufacturing/savings.md`):** only about $32,000 of the parts rest on a published price of the very part. Two changes that lose little save about $23,700 together, mostly a farm shop instead of a hall. Checked by a separate reviewer, 10 findings, corrected.
@@ -333,6 +413,23 @@
 - **Four cannot:** the whole frost drain (about 38 minutes; SAF-22 asks for 10), the dosing machine's monthly routine, the roof panels, filling plant food and acid in one go. For frost, SAF-22 allows tanks that survive freezing or stay warm for 24 hours: to be tried first.
 - **Files:** `reports/gate-4/service-access.md`, `sim/service/access.yaml`, `access.py`, `access.md`, `tests/test_service_access.py`. Separate reviewer twice, 10 and 8 findings, acted on; the last corrections were tested, not reviewed again.
 - **Next:** list of places to layout, water and climate; a mock-up.
+
+## Order to buy in, and the plan after the battery decision (2026-12-25)
+
+- **Buy nothing big today.** First samples and their tests, then signed drawings, then ten things the frame and body are built around (about $98,000 before shipping and tax). Wall batteries, body panels in number, axles, dosing machine, garden climate unit, escape windows, anchors and made tanks never before their test: `manufacturing/buying-order.md`.
+- **Out of steps, prices and parts list:** diesel heater, kitchen window; six battery packs replaced by two lithium wall units, product open. 73 steps, about 19 months, bills about $440,000 (331,000 to 579,000), was $443,000. Most of the real tests, $36,000 to 113,000, are not in it.
+- **Ground anchors and electricity:** everything off, measure, then switch on and measure from inside. **It cannot be done with today's drawing: red switch and start button are outside.** The first time is a test with the electrician (step R11, before anyone sleeps in the house), and after anchors the house is aired through the open door without power. Electrical's judgement, read by its reviewer: 12 V direct, 5 V alternating; low is no proof. Needs a main switch in reach from inside and a fixed meter.
+- **Refrigerator:** Dometic NRX 80E, niche 590 mm deep.
+- **Order sheets:** ten, in `manufacturing/order-sheets/`, none to be sent. No shop could quote fully from any of them yet. Largest gaps: track width, the neck's foot, a hub, rim and tyre for a burst neighbour. Read by a separate reviewer, 12 findings, worked in, not read again.
+- **Next:** battery low in the floor replaces the two wall units in steps and bill once it has figures; still to be copied to the owner's computer.
+
+## Parts that may disappear, and a lead battery (2026-12-25)
+
+- **22 named products are gone, going, without a US seller or only for builders; for 8 no second one was found.** Those that would change the design most: the small controllers (Edge101), the light Sunman roof panels, the Truma frost valve, the Dexter anti-lock brakes. Look again before every order.
+- **Sealed lead battery, a record only since the owner chose lithium:** products exist for most of it. No fitting voltage guard and no direct-current warmer found; 5 A a string is below what two makers advise; about $6,100 before box, meters and warmers, against $3,100 planned.
+- **Drinking water pump:** still none that meets every point. It now stands where refrigerant can collect, so no brushes and no sparking switch, or a tight vented box.
+- **Files:** `bom/at-risk.md`, `bom/lead-battery.md`, `bom/candidates.md`, `bom/whole-house.md`. Separate reviewer, 10 findings, worked in, not reviewed again. Pages read on 2026-12-25, nobody asked.
+- **Next:** each owner takes the second choice into the drawing; questions to makers wait for the owner's yes.
 
 ## Quicker ground anchors (2026-12-25)
 
@@ -362,6 +459,15 @@
 - **Next:** cut weight, interior layout, sway study, 3D frame model of the neck, then CAD. `params/th01.yaml` revision 10 holds the gooseneck's weights and outer places, at concept level. The places inside still wait for DEC-022. The studies below describe the 10,000 lb bumper-pull; its numbers are frozen in `reports/gate-1/params-bumper-pull.yaml`, which `load_bumper_pull()` reads.
 - **Files:** `reports/gate-1/gooseneck.md`, `decisions/DEC-020.md`, `sim/gooseneck/`, `tests/test_gooseneck.py`.
 
+## Network, security and updates (Gate 3 work, 2026-12-25)
+
+- **Result (DEC-033):** six small networks with everything shut except four openings. The six controllers have no address and no radio; one serial gateway passes a few words in. Messages go one way. Looking in from far away is off by default and ends at a page that can only show. Updates by cable, signed, one controller at a time, with a way back by itself.
+- **Proven in simulation (VT-18):** no opening beyond the plan from guests, things, both outside lines, IPv4 and IPv6; 30 days without internet and server with no safety rule broken, as long as the server's last word was not Away; power cut after every write of an update still leaves a working program.
+- **Found:** a hijacked server could ask the controls draft for Away around sleeping people: 10 °C in frost, no water. The server should lose that word, and the gateway needs a limit. The router's 4 to 12 W are missing in the load list. The first candidate controller can hold only one signing key.
+- **Unproven:** a real router, the server's own software, Bluetooth and Wi-Fi of bought machines, Tailscale and the messages. No security specialist has looked.
+- **Next:** controls take over the list in the report; the requirements thread takes HZ-70 and SAF-47; choose the router, then repeat the scan on it.
+- **Files:** `reports/gate-3/network-security.md`, `software/network/`, `software/update/`, `safety/threat-model.md`, `sim/network/`, `tests/test_network.py`, `tests/test_update.py`.
+- **Review:** two separate reviewers, 4 and 3 serious mistakes, all corrected and tested; the last corrections had no third review.
 ## Garden and dosing machine joined (2026-12-24)
 
 - **Harvest with the screens outside the glass:** the plan gives **629 g/day, 521 with four moves a year,** not 620 and 552. Mushrooms now lose 6.4 weeks after each move, not 4. Weakest city March to October 617 / 509. Recommended limit instead of 800: 450, and 300 in winter; four roof panels would miss the 450 (428). The owner decides after the trailer (`reports/gate-1/harvest-target.md`).
@@ -449,7 +555,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Open conditions
 
-1. Owner confirms the license table before the first tagged release.
+1. Done 2026-12-25: the owner confirmed the license table (DEC-051).
 2. Read NFPA 1192. The owner decided on 2026-12-24: design and test in simulation first, contact nobody unless it is absolutely necessary. A licensed review is still needed before anything is built or towed.
 
 ## Next
@@ -493,8 +599,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## First failure analysis (Gate 3 work, 2026-12-24)
 
-- **Result:** SYS-006 is not met. 117 failures in water, power, climate and controls: at least 73 can alone hurt somebody or stop something people need, 8 could not be judged. Worst patterns: house power goes off at night, the air stops and nobody is woken; and below about -25 °C one diesel heater is the only heat. **Nobody sleeps there when the forecast low is under -15 °C, or higher when a climate unit or shore power is missing: see the handbook's card 4 (2026-12-25, provisional; replaces -20).**
-- **Result:** SYS-006 is not met. 116 failures in water, power, climate and controls: at least 72 can alone hurt somebody or stop something people need, 8 could not be judged. Worst patterns: house power goes off at night, the air stops and nobody is woken; and below about -25 °C one diesel heater is the only heat. **Nobody sleeps there when the forecast low is under -15 °C, higher when a climate unit is missing, and under 10 °C on battery: see the handbook's card 4 (2026-12-25, provisional; replaces -20).**
+- **Result:** SYS-006 is not met. 116 failures in water, power, climate and controls: at least 72 can alone hurt somebody or stop something people need, 8 could not be judged. Worst patterns: house power goes off at night, the air stops and nobody is woken; and below about -25 °C one diesel heater is the only heat. **Nobody sleeps there when the forecast low is under -15 °C, higher when a climate unit is missing, and on battery not under 10 °C: see the handbook's card 4 (2026-12-25, provisional; replaces -20).**
 - **Files:** `reports/gate-3/failure-analysis.md`, `safety/fmea.csv`, `tests/test_fmea.py`.
 - **Reviewed three times** by someone else (14, 16 and 12 findings), as were the newer safety rules (27 findings, 8 critical); the last corrections and the leaving times in deep cold were not reviewed again. The burner must never restart by itself after a carbon monoxide alarm.
 - **Next:** each thread takes the dangers without a fix, listed at the top of the report.
@@ -511,16 +616,31 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Licenses for the release (2026-12-25)
 
-- **Result:** the three licenses fit and can stay, with two additions: build guide and build plan also under the hardware license; programs that draw parts, with their helpers, under either license. **No license file was changed;** the owner's yes is needed.
-- **Until then: upload nothing of the house to a free Onshape account.** Its terms give every reader wider rights than our license.
-- **To correct after the yes:** FreeCAD files say "All rights reserved", 446 of 653 files name no license, six programs carry the wrong tag.
+- **Result:** the three licenses fit and can stay, with two additions: build guide and build plan also under the hardware license; programs that draw parts, with their helpers, under either license. **The owner said yes on 2026-12-25 (DEC-051); table, notices in programs and lists are changed.**
+- **The first release goes without Onshape** (coordinator, under the owner's standing word; the owner can change it). Upload nothing of the house to a free account: its terms give every reader wider rights than our license. SYS-012 stays not shown there, and the release page must say so.
+- **Still to do:** FreeCAD files say "All rights reserved" (CAD thread). Texts carry no line of their own; `REUSE.toml` covers them until the open branches are joined.
 - **Unproven:** no lawyer was asked, license texts were read as summaries, pictures were not looked at one by one.
-- **Files:** `reports/gate-4/release-licenses.md`.
+- **Files:** `LICENSES/README.md`, `REUSE.toml`, `THIRD-PARTY.md`, `tools/license_check.py`, `reports/gate-4/release-licenses.md`.
+
+## Places that allow a self-built house on wheels (2026-12-25)
+
+- **Result:** eight places with a rule were read, none fits today's design without changes or an answer from the office. Placer County, California, is the most promising. **An outside inspector's label for NFPA 1192 is the paper to go for** (five of eight); the park model label (seven of eight) is probably closed to a house this small and narrow.
+- **Off the grid is possible for power, not for water and sewer.** Fire zones can ask for a fire-resisting outer skin and sprinklers, which we do not have.
+- **Next:** when contact is allowed, ask Pacific West and NOAH first, about the battery above all.
+- **Unproven:** read as summaries; nobody was asked; the standards are unread.
+- **Files:** `reports/gate-3/places-that-allow-it.md`.
+
+## Places to stand, and home wall batteries (2026-12-25)
+
+- **Result:** no place is confirmed to take this house; many parks want a seal that a self-built house cannot get. Seattle, Atlanta and Denver do not allow living in it on a house lot, by the texts read; Phoenix and Minneapolis are not established.
+- **Tesla says the Powerwall 3 is "not designed nor warrantied for non-stationary applications."** None of four makers of home wall units read allows towing. A closed unit whose maker names RVs comes closest, and needs that leave in writing.
+- **Unproven:** read as summaries, parks are examples, nobody was asked.
+- **Files:** `reports/gate-3/hookup-places.md`, `reports/gate-1/truck-and-licence.md` (newest load).
 
 ## Papers for registration and inspection (2026-12-25)
 
 - **Result:** none of the ten gaps closes on paper alone; parts of six go forward. Drafted: label texts with blanks, build record, photo list, list of 20 drawings, three ways to a serial number. No drawing is ready to hand in.
-- **Decide before the frame is ordered:** who gives the serial number. Advised: the shop that builds the frame. The front door is planned at 813 x 1,981 mm clear, 0.2 mm too low for NOAH's 32 x 78 in.
+- **Decide before the frame is ordered:** who gives the serial number. Advised: the shop that builds the frame. The front door is now planned at 818 x 1,986 mm clear, enough for NOAH's 32 x 78 in.
 - **Unproven:** nothing is weighed, signed or shown to an authority. State papers are examples.
 - **Files:** `reports/gate-3/inspection-papers.md`.
 
@@ -541,14 +661,14 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 - **Result:** of 57 rules, 9 are met on paper, 6 not met, 34 unknown, 8 do not apply. No rule was found that forbids the house, but it cannot be registered, insured or inspected yet.
 - **First gaps:** no home state, no inspector for a self-built full-time home, frame and weight not proven, no accepted battery place. All ten with who can close them are in the report.
-- **Before the shell is drawn:** give the front door at least 5 mm more than the planned 813 x 1,981 mm clear; lamps, guard, glass door and rear climate unit want the same room.
+- **Second floor plan checked** (`reports/gate-3/plan-2-against-rules.md`): front door and way past the table better; stair headroom worse. Before version 3 is final: draw rear guard, steps, lamps and climate unit together, with the unit counted as the rearmost point; bath window hole from 860 mm; settle the weight, 5,459 or 5,543 kg.
 - **Unproven:** the RV standard is unread, most states too. Checked by one reviewer; the corrections were not reviewed again.
 - **Files:** `reports/gate-3/compliance-status.md`, `requirements/compliance-matrix.csv` (columns result and result_reason).
 
 ## Truck and driver licence (2026-12-25)
 
 - **Result:** a truck with single rear wheels rated 13,500 lb or less keeps the pair at 26,000 lb, the ordinary licence class in seven of nine states read. Double-wheel pickups are rated 14,000 lb and pass the line.
-- **Tight points:** a door sticker of at least 4,300 lb (the load is about 4,110, or 4,220 with two people of 100 kg); and a rear axle rating at least 4,000 lb above the weighed empty rear axle, tank full. On paper Ford's F-350 passes with its largest tyres, not with 17 in ones, and the diesel not with 18 in all-season. Options lower every figure. Two exact setups pass on paper, only as basic trucks: Ford F-350 2025 with the 7.3 l gas engine and all-terrain tyres, and, narrowly, Ram 3500 Tradesman gas with the 4.10 axle.
+- **Tight points, newest load:** a door sticker of at least 4,270 lb, 4,330 if the rear steps ride along; then 4,060 at the rear axle. Only the gas Ford F-350 passes with room; the gas Chevrolet on a dealer's figures, the gas Ram and diesel Ford only after weighing; diesel Ram and Chevrolet are out. Before that: 4,300 lb (load about 4,110, or 4,220 with two people of 100 kg); and a rear axle rating at least 4,000 lb above the weighed empty rear axle, tank full. On paper Ford's F-350 passes with its largest tyres, not with 17 in ones, and the diesel not with 18 in all-season. Options lower every figure. Two exact setups pass on paper, only as basic trucks: Ford F-350 2025 with the 7.3 l gas engine and all-terrain tyres, and, narrowly, Ram 3500 Tradesman gas with the 4.10 axle.
 - **Unproven:** no real door label was seen; a combined rating printed on it could undo the answer. Chevrolet and GMC figures are not from GM directly. Most states unread.
 - **Checked:** by three separate reviews, acted on; the last corrections were not reviewed again.
 - **Files:** `reports/gate-1/truck-and-licence.md`.
@@ -707,6 +827,17 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Checked:** by a separate reviewer, 10 findings, acted on or stated. The corrections were tested, not reviewed again.
 - **Files:** `reports/gate-1/shell-joints.md`, `decisions/DEC-027.md`, `sim/shell-joints/`, `tests/test_shell_joints.py`.
 
+## Shell with deck and step (2026-12-24, DEC-031)
+
+- **Result, shorter gooseneck:** the glued body carries side load and twist with its real openings and wheel cut-outs. With 128 extra bolts it stays on its frame with all glue gone, also at 3 g: 16 mm, lowest 1.6 on the road, 1.3 in a 45 m/s storm. SIMULATED.
+- **Extra in the shell:** about 41 kg (patches 20, bolts 15, rear bars 6) and 12 kg for two roof anchor plates. This replaces the 25 kg "stiffer shell at the step". Places as data: `sim/deck-shell/places.csv`.
+- **Parked:** anchors wherever people sleep, each pull-tested to 14 kN: six on firm dry ground, ten on wet, soft or sloping ground, none sleep there on ice. That keeps 1.5 at a 22 m/s gust with all straps holding, not with one lost. About 69 kg in the truck. People leave at 22 m/s (50 mph) or a severe storm watch. **SAF-17's 1.5 at 45 m/s is not shown.**
+- **For the frame:** do not count on the shell; open rails need web brackets or a closed section; a plate at the front leg and strap; strap brackets of 21 kN. A changed frame needs a new run.
+- **Rear glass door, snow at the skylight, neck 60 mm higher:** all possible, see the report.
+- **Unproven:** 3.0 kN per bolt (pull test written down), glue and skin strengths, wind factors, grip and anchors in soil, side strength of the legs, knocking in the slots, fatigue.
+- **Checked:** by four separate reviewers in turn; findings acted on, the last changes not reviewed again.
+- **Files:** `reports/gate-2/deck-shell.md`, `reports/gate-2/ground-anchors.md`, `decisions/DEC-031.md`, `sim/deck-shell/`, `sim/ground-anchors/`, `tests/test_deck_shell.py`.
+
 ## Control system (2026-12-24, DEC-025)
 
 - **Not fit for use.** A concept that runs in a simulation, with known dangerous gaps.
@@ -768,7 +899,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Emergency cards stricter in frost (2026-12-25)
 
-- **Changed:** heater out in frost means gone within 2 hours, not 8; on battery nobody sleeps there under a forecast low of 10 °C (the limits -10 and 0 °C are withdrawn: the battery switches the climate units off at 35% and 25%, not 20%); on shore power not below a forecast low of -15 °C with both climate units, -5 with the room unit alone, not in frost with the garden unit alone; wake people when the post fails, at 40% battery, when a unit stops and at 16 °C at the bed, alarms not designed (climate, 2026-12-25, CALCULATED, last figures being checked; replaces -20); stale-air alarm at 2,000 ppm; hot water 60 minutes at 60 °C every time. From climate after its review; the new times are not reviewed again, nothing is tested.
+- **Changed:** heater out in frost means gone within 2 hours, not 8; on battery nobody sleeps there under a forecast low of 10 °C (the limits -10 and 0 °C are withdrawn: lamps, dehumidifier and water heater can empty the battery at night); on shore power only with both battery halves full at bedtime, and not below a forecast low of -15 °C with both climate units, -5 with the room unit alone, not in frost with the garden unit alone; wake people when the post fails, at 80% battery, when a unit stops and at 16 °C at the bed, alarms not designed (climate, 2026-12-25, CALCULATED, last figures being checked; replaces -20); stale-air alarm at 2,000 ppm; hot water 60 minutes at 60 °C every time. From climate after its review; the new times are not reviewed again, nothing is tested.
 - **SAF-25 is not met:** 46% of the burnable limit on the room floor after a leak in one minute.
 - **Changed:** heater out in frost means gone within 2 hours, not 8; nobody sleeps there below -20 °C forecast, with one exception on shore power; stale-air alarm at 2,000 ppm; hot water 60 minutes at 60 °C every time. From climate after its review; the new times are not reviewed again, nothing is tested.
 - **SAF-25 is not met:** 44% or more of the burnable limit on the room floor after a leak in one minute.
@@ -793,6 +924,11 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Battery places and blast, `reports/gate-3/blast-vent.md`:** six packs block the panel so far that a published rule gives 2 to 4 bar. Advice: no own closed box; look for a cabinet for outdoors with a published test of the complete unit. The locker on the sun side is the least bad for study, unproven. One review.
 - **Closed battery units in open air, `reports/gate-3/open-unit.md`:** the published test of the house version (one cell heated, four ran away, no flame outside) is a clear step forward. No place is shown to work yet: ahead of the wheels the units lie under the floor's edge and gas can reach the front door; under the neck is out; carts away from the house are best in a fire, if somebody rolls them out every time. A shield weighs 69 to 116 kg. Our 3 m to every window asks more than published rules (0.91 m), which are no safe distance either: SAF-01 must say which way out it means.
 - **2026-12-25, units that swing or slide out:** 1 m of air is not enough, 2 m only the least worth studying; gas still reaches the front door. Second to carts. Distances for another product: `open_unit.py --litres --seconds`. By hand, reviewed once.
+- **2026-12-25, study of the battery on carts:** `interfaces/ICD-12-battery-carts.md`, `safety/battery-place-hazards.md`. Carts close no danger and save no weight (410 to 418 kg against 362 in the lists, about 392 to 419 for the worked-out box with cooling). Open first: may the metal case be joined to the frame, and a cut cable on wet ground. Reviewed once by a helper, corrections not.
+- **2026-12-25, cold night alarm, draft:** `interfaces/ICD-13-cold-night-alarm.md`. Five watches, two chains, test each evening; nobody sleeps there under 10 °C without two green lamps, shore power and 90% in both halves. Designed, not shown. Next: electrical draws it, a person who designs safety circuits judges it (`safety/reviews/wake-alarm.md`, nobody contacted). Nothing tested.
+- **2026-12-25, battery gas in wind, study:** `reports/gate-3/gas-in-wind.md`. The batteries stay on board (owner). An outlet flush with the roof is worse than low at the rear; a raised pipe may lower the burning danger, not the poison. Hand sums, nothing shown safe. The bed fire thread leads the search for a place. `wall-units.md` and ICD-12 are records.
+- **2026-12-25, open disagreements:** `interfaces/disagreements-to-close.md` sorts them into three lists. Next: owners take their sentences; 13 questions stay open between two designs.
+- **2026-12-25, study of a lead battery box:** `reports/gate-3/lead-box-hydrogen.md`. Slots hold hydrogen in normal charging, not with chargers stuck at 20 A a string; advice 5 A a string, cut-off first, then vents and sensor. Hand sums, no test. Next: makers' charging range, then a trial with helium.
 - **New failure FM-C31:** bed door shut and bed fan stopped at night: cold and stale air together. Alarm asked of controls.
 - **New mismatches M-56 to M-58:** hitch parts not chosen, wet ground panels cannot be made dead first, battery box without a way out for vent and blast.
 - **Refrigerant leak, `interfaces/ICD-07-controls.md`:** one table of what stops and what runs, from climate's review. Prepared, **not switched on** until the maker or a technician confirms it. The room unit has no leak sensor; the diesel heater's run-on disagrees with cutting it off.
@@ -807,7 +943,13 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Grow trial: planned, not started, nothing bought.** Stage 1 about 1,570 USD and 9 weeks, both stages about 2,130 USD and 18 weeks. Starts only on the owner's word.
 - **Smallest trial, about 480 USD, 9 weeks:** lettuce, chard and pea shoots. Shows whether the routine works and whether a crop fails badly; with a light sensor borrowed for a day also whether yields are nearer low or expected.
 - **Winter without mushrooms (`garden/spore-free-winter.md`):** lighting all 2.5 m² of shelves gives about 324 g/day (221 to 453) in Minneapolis and Seattle for 2.9 kWh/day more outside power, 6.7 in all. Needs DEC-021's leaf trays and up to 1.0 m² of one crop; with the brief's 0.5 it is 297, a miss. Checked by a separate reviewer, 8 findings, corrected.
-- **Garden rack (`reports/gate-3/garden-rack.md`):** a rack on paper for trays, shelves, lamps, gutters and vines: **about 134 kg for everything the list's 155 kg hold** (118 to 150), about 4,300 USD with lamps, reviewed twice. Aluminium tube and folded pans that carry themselves, plastic liners that lift out. A start for CAD; SAF-08 not shown. Growing area about 2.65 m² instead of 3.0. Not shown: what an insert in the house wall holds, own-built 48 V lamps, wear from years of shaking, CAD.
+- **Garden lamps (`reports/gate-3/garden-lamps.md`, first version reviewed):** 2.8 µmol per joule from the battery for the whole garden: coated 480 mm strips on the shelves 2.7, finished 1.2 m bars over root trays and vines 2.9. The food plan counts on 3.2 and has to be run again. The strips have no wet-place rating; they get a separated 28 V supply with a cut-off at 30 V. Next: food plan, damp test.
+- **Base for the dosing machine (`reports/gate-3/garden-dosing-base.md`):** no lighter base is shown, keep 20 kg; about 8 kg less at the side walls. Way to hold the unchanged machine on the road: steel tongues in the open ends of its base tubes; legs and tube wall are open; it waits for floor plan 4. Next: section in CAD, model of the tube's end.
+- **Garden pumps without power (`garden/pump-backup.md`):** wet mat and one spare pump, 2 kg; pumps are the last load dropped. Hours are assumed.
+- **One mushroom box (`garden/mushroom-box.md`):** 51 to 86 g/day parked, half with four moves a year, 0.18 kWh a day and 0.5 more in frost. Not ready: place (the cupboard is under the fresh-air machines), frozen outlet, spore-free strain, tub for straw.
+- **Smallest garden with food (`garden/smallest-garden.md`):** 1.1 kWh of lamps a day, about 93 g on a lit day, two thirds of it pea shoots. With many crops 88 g for 1.4 kWh, 136 for about 3. Yields are assumed.
+- **Gas at the dosing machine is open:** the garden unit's trough hangs in front of it (`reports/gate-3/garden-rack.md`). Climate decides.
+- **Garden rack (`reports/gate-3/garden-rack.md`):** a rack on paper for trays, shelves, lamps, gutters and vines: **about 136 kg for everything the list's 155 kg hold** (119 to 152), about 5,400 USD with lamps, reviewed twice. Aluminium tube and folded pans that carry themselves, plastic liners that lift out. A start for CAD; SAF-08 not shown. Growing area about 2.8 m² instead of 3.0. Not shown: what an insert in the house wall holds, own-built 48 V lamps, wear from years of shaking, CAD.
 - **Moving day (`garden/moving-day.md`):** on paper 25 L in the garden tanks last one day's drive with the lamps off, if split 12, 8 and 5 L if every shelf drains at both ends and the pumps run in short pulses; the real tanks in the newest plan still have to be fitted; fallback: pumps only at stops every 2 hours; 30 L if they hold twice what is assumed. About 45 L are let out before leaving, up to 75. Lamps stay off until the feeding next morning, which needs 130 to 160 L of water. Pumps run in short pulses with a flow alarm in the cab. A move costs about 10.6 kg of food, 9.9 of it mushrooms. CALCULATED and reviewed; pumps, tanks and garden air while driving not tried.
 - **Germs in the nutrient loops (`garden/loop-hygiene.md`):** no method compared makes a loop free of germs. Proposed: keep germs out, empty and scrub one loop every two weeks, cook all food from the loops until three monthly tests are clean; an LED lamp only as a trial. A loop is changed just before its refill: 66 L free in the 120 L waste tank before the start, refill over two days. Peroxide in the loop and a sand filter are out. Reviewed, 10 findings, corrected; untested, and no food-safety specialist has seen it.
 - **Food-safety plan: a draft that no specialist has reviewed.** Open: germs already in the loops, chlorine for the drinking tank (M-16), the mushroom fan against the backup heater (M-01), tests of shoots (SAF-19).
@@ -828,12 +970,12 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 ## A fire that starts in the bed (Gate 3, 2026-12-25, DEC-038)
 
 - **Result:** SAF-10 is not met. For the shorter gooseneck, two people get out by their own windows in 80% of random mixes as adopted, 90% with 3.4 kg of simple steps. If any touch of the flames counts as lost, about 3 in 10. These are shares of guesses, not chances.
-- **Bed door:** shutting itself harms in a bed fire (80 against 96%), but it still wins over all fires: see DEC-046 below. First case for FDS. If smoke hangs 0.2 m lower, 80% falls to 53.
+- **Bed door:** shutting itself harms in a bed fire (80 against 96%), but it still wins over all fires: see DEC-046 below. Not shown, and no fine simulation is coming. If smoke hangs 0.2 m lower, 80% falls to 53.
 - **Chosen, provisional:** no battery, charger, outlet or heater at the bed; two alarms of different kinds and a carbon monoxide alarm over it; wool and cotton bedding; push-open windows. No gas extinguisher. Water spray only as a test project.
 - **Unproven:** all of it. No fire program, no trial. One separate review, 10 findings, acted on; corrections not reviewed again.
 - **Unsolved:** the person on whom the fire starts, helpless people, a hard start.
 - **Files:** `reports/gate-3/bed-fire.md`, `decisions/DEC-038.md`, `sim/fire/bed_fire.py`, `.yaml`, `.txt`, `tests/test_bed_fire.py`. `params/th01.yaml` was not touched.
-- **Next:** six FDS cases on the owner's computer, listed in the report; door force and escape trials.
+- **Next:** a burn test of the bed space (`fire-simulation-yardstick.md`), door force and escape trials. The fine fire simulations were skipped by the owner on 2026-12-25: bed times stay hand calculations.
 
 ## Bed door and kitchen fire (Gate 3, 2026-12-25, DEC-046 and DEC-047)
 
@@ -842,5 +984,36 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Kitchen fire with two at the table (`reports/gate-3/kitchen-fire.md`):** 34% out in time by the rear window as drawn; by layout's glass door with fixed steps 89% bent low, 63% upright, 73% if the steps are missing, 58% half asleep, 74% if smoke hangs 0.2 m lower. Past the hob to the front door: withdrawn as advice after review.
 - **Before anybody runs:** against a forgotten pan a hob that limits the pan to 250 °C, then the smoke alarm cutting the hob's circuit. Against a fire that starts at once a fast smoke sensor in the rooms (62 of 100 not out in time without it, 11 with it), then nothing burnable round the hob. An automatic extinguisher comes too late for the people. No hush button that makes a sensor deaf; about 7 false alarms a month are expected and not solved.
 - **Unproven:** all of it. Hand sums, no fire program, no trial. Two separate reviews; the last corrections were not reviewed again. SAF-10 stays not met.
-- **Next:** FDS bed door shut against open, then an oil fire on the hob; cut-off tried on our induction hob by a laboratory; escape trials in the dark.
+- **Next:** cut-off tried on our induction hob by a laboratory; escape trials in the dark.
 - **Files:** also `decisions/DEC-046.md`, `DEC-047.md`, `sim/fire/bed_door.*`, `sim/fire/kitchen_fire.*`, `tests/test_bed_door.py`, `tests/test_kitchen_fire.py`.
+## Home server (Gate 5, 2026-12-25)
+
+- **Ready to install, never installed:** `software/server/` holds screens (energy, water, garden, air, alarms, lists, what to do now), automations, history, nightly backup, installer and update helper. DEC-045: a small computer with Debian, model open.
+- **SIMULATED with the real Home Assistant 2026.12.3:** killed 12 times at random moments, hung, off, or sending nonsense, it changed nothing in the house. Everything works without internet. A restored backup had accounts, screens and history.
+- **Safety stays in the controllers.** The server asks for Home, Energy saver or Winter only, and only with the knob on AUTO.
+- **Unproven:** a real Debian computer, the ready-made container, phones, wall screens, months of running. Corrections after the review were tested, not reviewed again.
+- **Needs from controls:** the knob's place and the readings marked `sensor: true` in `signals.yaml` on the bus; AWAY out of the server's words; an old wish that runs out.
+- **Next:** rerun `sim/server/rig.py` when the second version of the controls is merged; then a trial on a spare computer.
+- Report: `reports/gate-5/home-server.md`. Tests: `tests/test_server.py`.
+
+## False alarms and extinguishers (Gate 3, 2026-12-25, added to DEC-047)
+
+- **Result:** one false alarm a month is not shown. 1 to 4 with the hood running at every cooking, 5 to 8 without. The hood delays the real alarm: 76 instead of 89% out in time bent low, old plan. Going as soon as somebody sees the fire makes up for it.
+- **Open:** no alarm found that is meant for vehicles and can also cut the hob; what the hood does on smoke; the new plan's ways out.
+- **Unproven:** all of it. Hand sum, one review with 10 findings, corrections not reviewed again.
+- **Files:** `reports/gate-3/alarms-and-extinguishers.md`, `sim/fire/alarm_choice.*`, `tests/test_alarm_choice.py`.
+
+## Fire on the roof (Gate 3, 2026-12-25)
+
+- **Result:** not solved. Panels of the lowest fire class lie 30 mm above a roof that burns, right over the bed windows and 0.1 m from the skylight. Rare, but nobody would notice it. In a fast bed fire flames may leave the window before both people are down.
+- **Proposed, about 7 kg:** heat cable under the panels, collar round the skylight, drip strip. They delay only. The card stays "out by your window".
+- **Next:** burn test of a piece of real roof with a real panel, by a laboratory; mounts, electrical and windows threads take their parts.
+- **Unproven:** all of it. Hand sum, one review with 8 findings, corrections not reviewed again.
+- **Files:** `reports/gate-3/roof-fire.md`, `sim/fire/roof_fire.*`, `tests/test_roof_fire.py`.
+
+## Fires on the second floor plan (Gate 3, 2026-12-25, `reports/gate-3/new-plan-fires.md`)
+
+- **Changed:** kitchen, power bay and bed fires counted on plan af72790. Two seated people, each by the door on their side of a hob fire: 77% (first plan 89). Cook between table and hob: 29%. In a power bay fire the front stool goes to the glass door instead. Three smoke sensors and a heat sensor in the rooms.
+- **Decided:** no window behind the hob, hob only with the table folded away, no door assigned to a seat, tins and jars only under the power bay.
+- **Unproven:** all of it, hand sums. Fine fire simulations were skipped by the owner. Non-burning board at the hob, bay end and ceiling is not calculated. No steps at the glass door in the plan yet.
+- **Next:** a plan whose table does not stand in front of the hob; burn test; trials in the dark.
