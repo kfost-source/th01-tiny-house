@@ -9,6 +9,12 @@
 - **Unproven:** snow, wind days and absence are not counted; prices partly assumed; the twin's run was not reviewed separately.
 - **Files:** `reports/gate-2/ground-panels-worth.md`, `electronics/ground-panels/worth.py`, `twin_boards.csv`, `tests/test_ground_panels_worth.py`. Made in the cloud: still to be copied to the owner's computer. **Next:** bench test only, if the owner wants it.
 - **Wet limit:** 30 V holds in the US pool rule for smooth direct current, 15 V in the international rules. Under 15 the wet grass way fails, and smooth current after a converter fault is not shown. Electrical accepts it for a bench test, not for connecting (`ground-panels-wet.md`).
+## What runs around the clock off the grid (2026-12-25)
+
+- **Result, on paper:** about 203 W run day and night, 5.4 kWh a day out of the battery; two fifths protects people and stays on. Three loads were forgotten (climate units waiting, bed door holder, earth-leak sensors), two counted too high: with the five habits 125 normal and 153 hookup days, not 130 and 149. Two MG battery boxes would make it 118 and 162.
+- **Decided by the coordinator, provisional: about 12 normal days a year won (SIMULATED), 138 normal and 141 hookup:** inverters in economy setting after a test, travel and garden controllers asleep, relay coils at lower holding current, a frugal board for the home server. Taps shut at night would make it 143 and 134; plumbing is asked. Frugal boards for the safety controllers: not now. One inverter instead of two at night was already in the plan.
+- **Unproven:** most watts are ASSUMED; the climate units' draw while waiting and the battery box's own use are not known. **Next:** owners answer; every fuse measured on the bench.
+- **Files:** `reports/gate-2/standing-loads.md`, `electronics/standing-loads/`, `tests/test_standing_loads.py`. Made in the cloud: still to be copied to the owner's computer.
 
 ## More normal days off the grid (2026-12-25)
 
