@@ -1,0 +1,36 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Ways to get light furniture that hardly burns. Read by light_board.py. S sourced, C calculated, A assumed.
+# Each way is a change to one board of cabinets.yaml, on the same cut lists.
+area_4x8_m2: 2.973
+nucomb:                       # S, "about 23 lb" and "under 38 lb", 0.020 in skins, https://www.nudo.com/products/wall-panels/nucomb-a/
+  quarter_inch: {lb: 23, m2: 2.973, mm: 6.35}
+  one_inch: {lb: 38, m2: 3.716, mm: 25.4}
+  skins_mm: .508
+ways:
+  as planned, 15 mm, 0.5 mm skins:      {of: aluminium honeycomb}
+  "NuComb-A, 12.7 mm, walls 19 mm":     {of: aluminium honeycomb, nucomb: [12.7, 19.05], finish: .15, t: 12.7, usd: null}      # comes with a primer; no price printed
+  "Ayrlite 2022, 15 mm":                {of: aluminium honeycomb, panel: 3.65, shelf: 3.4, usd: null}      # S 3.4 at 10 mm and 3.9 at 20 mm, C between: https://www.nauticexpo.com/prod/ayres-composite-panels/product-28043-189246.html
+  "stock board, 12.7 mm, 0.8 mm skins": {of: aluminium honeycomb, panel: 5.8, shelf: 5.8, t: 12.7}
+  "glued by ourselves, 16 mm":          {of: aluminium honeycomb, panel: 4.59, shelf: 4.17, usd: 245, hours_m2: 4.0}       # two 0.508 mm sheets 2.74, 15 mm core at 83 kg/m3 1.25 (10 mm: .83), glue 2 x .3 (A, inside S 150 to 400 g/m2 a side); $297 a 4x8 sheet twice, core about $45 per m2 (A)
+  "half-inch tube frame, 0.76 mm sheet":  {of: aluminium honeycomb, t: 13.5, panel: 2.59, shelf: 2.59, second_wall_face: 2.06, edge_kg_m: .19, joint_kg_m: .22, fixing_g: 4, finish: .05, usd: 45, tube_usd_m: 5.6, hours_m2: 5.0, heat: 3}
+  "3/4 inch tube frame, 0.76 mm sheet":   {of: aluminium honeycomb, t: 20, panel: 2.59, shelf: 2.59, second_wall_face: 2.06, edge_kg_m: .30, joint_kg_m: .33, fixing_g: 4, finish: .05, usd: 45, tube_usd_m: 5.6, hours_m2: 5.0, heat: 3}
+#   sheet 0.76 mm 2.06, $134 a 49 x 96 in sheet when four are bought, S: https://centrevilletrailer.com/product-category/enclosed-trailer/aluminum-sheets/ ; tube $10.32 for 6 ft, S: https://www.speedymetals.com/p-4675-34-sq-wall-sq-tube-6063-t52-aluminum.aspx ; stiffening strips .33 (one folded 0.8 mm hat per 0.4 m, A) and damping patches .2 (A); edge: 3/4 x 3/4 x 1/16 in tube, .30 kg/m C from its section (one shop prints .24 lb/ft, .36 kg/m); 1/2 in tube .19 C, at the same price A; a tube at every glued joint too; walls get a sheet on both faces; the sheet comes painted white, 0.05 for touching up
+fixings:                      # insert or nut pulled straight out
+  factor: 1.5
+  plug_radius_mm: 7.5         # A, 15 mm hole
+  core_shear_mpa: {28.8: .41, 83: 1.45}        # weaker direction, S: easycomposites.co.uk/19mm-aluminium-honeycomb and .eu/6mm-aluminium-honeycomb
+  tested: {n: 3750, skin_mm: .5, core_mm: 19, core_kg_m3: 83, plug_depth_mm: 7.3}     # S: https://eprints.soton.ac.uk/65075/1/CEAS_manuscript-414v2.pdf
+  nut_in_tube_n: 4500         # S, one laboratory value, M5 in 1.57 mm aluminium: https://www.eugenefast.com/home/page/resources/rivet-nut-engineering-reference
+cupboards_loaded:             # kg inside when towed, A except the overhead one; W along the house, all mm
+  overhead cupboard: {inside: 29, W: 595, D: 320, H: 750, wall_bolts: 8}
+  hob cupboard:      {inside: 19, W: 595, D: 560, H: 900, wall_bolts: 6}
+  clothes cupboard:  {inside: 30, W: 900, D: 400, H: 1000, wall_bolts: 8}
+  kitchen:           {inside: 52, W: 900, D: 560, H: 900, wall_bolts: 8}       # refrigerator 20, food or pans 25, worktop, sink and tap 6.5
+  "cleaning, mushrooms": {inside: 40, W: 380, D: 600, H: 2050, wall_bolts: 8}   # tins, jars, steel tool box
+rivets: {per_joint: 8, per_rail_end: 5, shear_n: 400, d_mm: 3.2, skin_mm: .5, bearing_mpa: 250}      # A; the skin gives way before the rivet does
+glue: {leg_mm: 25, design_mpa: 1.0}      # A, far under a data sheet because the skins are only rubbed and wiped
+sag: {skin_mpa: 69000, skin_mm: .508, shelf: {W: 900, D: 400, kg: 15}, wall: {high: 2050, wide: 800, push_n: 500}}      # A loads: a full shelf at 3 g, a person who falls against the middle of a wall held at floor and ceiling only
+doors:                        # worst doors, hinges at both ends 100 mm in; the hinge plate's two screws are 32 mm apart
+  overhead cupboard: {w: 294, h: 744}
+  clothes cupboard:  {w: 446, h: 964}
+hinge_extra_kg: 1.0           # a third hinge on about six doors, A

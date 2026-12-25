@@ -16,6 +16,7 @@
 - **0.5 mm skins exist only as a special order,** with a minimum amount the maker does not print.
 - **With the stock board the furniture gets about 28 to 33 kg heavier** (19 to 22 m² at 1.5 kg). The house has 11 kg left.
 - **At the same bare weight, poplar costs less than half and has the US fire paper.** But its wood holds about 1,900 MJ against 216 (`cabinets.md`), so it feeds a fire that has grown.
+- **Newer, `light-board.md`:** more makers offer 0.5 mm skins to order, a US one first, and there is a way with stock tube and sheet.
 - **Recommendation:** keep the plan with 0.5 mm skins, but do not count on it before the maker has confirmed skins, weight, amount and fire class in writing. If the answer is no: poplar for the furniture away from pan and bed, painted steel on board that cannot burn near them, and fewer cupboards. **Asking the maker needs the owner's yes.**
 
 ## The board
