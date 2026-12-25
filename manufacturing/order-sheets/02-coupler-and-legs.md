@@ -19,6 +19,7 @@ One gooseneck coupler for a 2-5/16 in ball with a second latch, two safety chain
 | Coupler | 25,000 lb or more, 1,420 kg or more downward by the maker's own word, 2-5/16 in ball; **made to SAE J2638, with a second latch that locks** | Frame study; requirement SAF-28 |
 | Sleeve in the neck | 127 mm (5 in) square, 12.7 mm wall, as drawn; the coupler with a published downward rating found has a round 4.5 in tube | **OPEN** |
 | Chains | two, **breaking strength** 12,500 lb or more each, and fixings that hold as much. A tag may show a much lower working load | Requirement SAF-32. **They break in the jerk unless short or softened** |
+| Breakaway battery | holds all four brakes on for at least 15 minutes, at the current those four brakes draw; size of the battery not worked out | US rule 49 CFR 393.43 as remembered, **text not opened: check it first** |
 | Front legs | rated to hold 52 kN (11,700 lb) each. By our interface notes this is 2.0 times a worst load of 26 kN with one leg 20 mm low; **no further factor on top** | CALCULATED, not reviewed. Older pages say 40 and 44 |
 | Front legs, lifting | own drive: crank by hand. Lifting force not fixed | OPEN |
 | Rear jacks | 20 kN (4,500 lb) each | CALCULATED |

@@ -51,10 +51,10 @@ Products found since then, for the owner to judge: [candidates.md](candidates.md
 | S-21 | exit lights | 4 | P-28. Not on 120 V: 12 or 24 V from the alarm battery, or a lamp with its own battery that charges from there | 3 | Electrical design |
 | S-22 | small relays: watchdogs, voltage and 5% charge, heater against hood, room unit's smoke stop | 1 | P-20, P-30, P-51, P-63, P-65 | 4 | Controls |
 | F-14 | bed door that shuts at every smoke alarm | 1 | Door, seals, holder with its own battery | 5 | Fire and way out |
-| B-11 | triple glass for the two bed windows, bath window and rear glass door, in our own frames | 4 | Frames are made here: 28, 28, 24 and 45 kg. No glass maker named for the panes. All windows and doors about $10,600, rough. Reserve for the rear door: Cascadia Universal |  | Sun screens, windows and doors |
+| B-11 | triple glass for the two bed windows, bath window and rear glass door, in our own frames | 4 | With frames 31, 31, 25 and 44 kg, CALCULATED; a glass-fibre shop makes the frames (order sheet 07e). No glass maker named for the panes. All windows and doors about $10,600, rough. Reserve for the rear door: Cascadia Universal |  | Sun screens, windows and doors |
 | B-13 | air flap for the hood, hole 500 x 200 mm | 1 | About 3 kg, ASSUMED. Place to be settled |  | Sun screens, windows and doors |
 | B-12 | skylight pane | 1 | Toughened vacuum glass with a laminated pane; Fineo and LandVac read as examples only |  | Shell |
-| B-02 | front door, 818 x 1,986 mm clear | 1 | Made here: flat 60 mm foam leaf, 31 kg, with a bought push bar that is not named |  | Sun screens, windows and doors |
+| B-02 | front door, 818 x 1,986 mm clear | 1 | Made here: flat 60 mm foam leaf, 33 kg, with a bought push bar that is not named |  | Sun screens, windows and doors |
 | B-03 | latches and push bar of the rear glass door | 1 | Three car-type latches in two stages, not named here | 3 | Sun screens, windows and doors |
 | B-04 | escape windows: offset hinges, push bar, gas spring 320 N | 3 | About 5 kg and $700 for three, ASSUMED, not in the weight list | 3 | Sun screens, windows and doors |
 | B-08 | side rail, latches and flat reel of the rollers | 2 | Rail and reel are own shop work; a latch worked from indoors is not designed | 2 | Sun screens, windows and doors |
@@ -123,8 +123,8 @@ Weights against the weight list of 2026-12-24, 19:07 (branch `gate1/weight-goose
 | B-09 | Pipe sleeves and troughs | at least 13 kg | 13 (4 and 9) | +0 | agrees; drains and cable tubes are missing in both | Build plan and service |
 | S-28 | Powder extinguisher at the rear glass door | 1.8 kg | not listed | open | not final | Fire and way out |
 | G-03 | Garden front: posts, sliding leaves, film | 44.8 kg | 30 for panes | +15 | add | Interior materials and lighting |
-| B-01, B-03 | Windows and rear glass door | 222 kg (208 to 242) | 215 kg | +7 | add (DEC-049) | Sun screens, windows and doors |
-| B-02 | Front door | 31 kg | 28 kg | +3 | add (DEC-049) | Sun screens, windows and doors |
+| B-01, B-03 | Windows and rear glass door | 220 kg (207 to 239), air flap included | 215 kg | +5 | add (DEC-049) | Sun screens, windows and doors |
+| B-02 | Front door | 33 kg | 28 kg | +5 | add (DEC-049) | Sun screens, windows and doors |
 | W-12 | Toilet | 10.9 kg | 12.3 kg | -1.4 | small | Water study |
 
 The settled rows add up to +12 kg (CALCULATED). **This is not a change to the house's weight.** The weight study has taken most of these changes in since that version; it finds about +2 kg left where this list first had -20. With six packs under the floor, barrier and cooling alone bring 56 to 86 kg back; with two outdoor units the battery brings 35 to 57.
@@ -326,11 +326,11 @@ The settled rows add up to +12 kg (CALCULATED). **This is not a change to the ho
 
 | Line | For | Maker and model | Pieces | Weight, kg | Counted, kg | Price each | State | Owner | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| B-01 | garden window, fixed | [Alpen Zenith ZR-6, thin triple glass, laminated inside](https://www.thinkalpen.com/zenith-residential-windows), made to size | 1 | 80 ASSUMED | 247 | not found | chosen | Sun screens, windows and doors | The kitchen window, 16 kg and 0.50 m², is out: it stood right behind the hob. 247 counts all windows and the skylight (gate2/windows-door, DEC-049) |
-| B-11 | triple glass for the two bed windows, bath window and rear glass door, in our own frames | none | 4 |  |  |  | no product found | Sun screens, windows and doors | Frames are made here: 28, 28, 24 and 45 kg. No glass maker named for the panes. All windows and doors about $10,600, rough. Reserve for the rear door: Cascadia Universal (gate2/windows-door, DEC-049) |
+| B-01 | garden window, fixed | [Alpen Zenith ZR-6, thin triple glass, laminated inside](https://www.thinkalpen.com/zenith-residential-windows), made to size | 1 | 86 CALCULATED | 247 | not found | chosen | Sun screens, windows and doors | The kitchen window, 16 kg and 0.50 m², is out: it stood right behind the hob. 247 counts all windows and the skylight (gate2/windows-door, DEC-049) |
+| B-11 | triple glass for the two bed windows, bath window and rear glass door, in our own frames | none | 4 |  |  |  | no product found | Sun screens, windows and doors | With frames 31, 31, 25 and 44 kg, CALCULATED; a glass-fibre shop makes the frames (order sheet 07e). No glass maker named for the panes. All windows and doors about $10,600, rough. Reserve for the rear door: Cascadia Universal (gate2/windows-door, DEC-049) |
 | B-13 | air flap for the hood, hole 500 x 200 mm | none | 1 |  |  |  | no product found | Sun screens, windows and doors | About 3 kg, ASSUMED. Place to be settled (gate2/wind-on-glass, sim/windows/version-3.csv) |
 | B-12 | skylight pane | none | 1 |  |  |  | no product found | Shell | Toughened vacuum glass with a laminated pane; Fineo and LandVac read as examples only (gate2/outside-parts, DEC-048) |
-| B-02 | front door, 818 x 1,986 mm clear | none | 1 |  | 28 |  | no product found | Sun screens, windows and doors | Made here: flat 60 mm foam leaf, 31 kg, with a bought push bar that is not named (gate2/windows-door, DEC-049) |
+| B-02 | front door, 818 x 1,986 mm clear | none | 1 |  | 28 |  | no product found | Sun screens, windows and doors | Made here: flat 60 mm foam leaf, 33 kg, with a bought push bar that is not named (gate2/windows-door, DEC-049) |
 | B-03 | latches and push bar of the rear glass door | none | 1 |  |  |  | no product found | Sun screens, windows and doors | Three car-type latches in two stages, not named here (gate2/windows-door, DEC-049) |
 | B-04 | escape windows: offset hinges, push bar, gas spring 320 N | none | 3 |  |  |  | no product found | Sun screens, windows and doors | About 5 kg and $700 for three, ASSUMED, not in the weight list (gate2/shades-shutters, sim/covers/parts.csv) |
 | B-05 | framed sun screens: bath, two bed windows, kitchen, rear door | Phifer SunTex 90 in a 7/16 x 1 in frame, made to size by Metro Screenworks or Quality Window Screen | 5 | 1.42 CALCULATED |  | [$75 ASSUMED](https://www.metroscreenworks.com/solar-screens-for-windows/) | chosen | Sun screens, windows and doors | From $48.84 and $72.95 for a base size; extra for large sizes not read (gate2/shades-shutters, DEC-042) |

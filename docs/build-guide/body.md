@@ -257,7 +257,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 * [Glue roller, notched spreader, scales and a timer]{Qty: 1, Cat: tool}
 * [Gantry or two chain hoists, 1,000 kg, with a rated spreader beam]{Qty: 1, Cat: tool}
 
-1. Dry-fit every frame. The glass sits 30 mm deep in the frame, vacuum pane outside.
+1. Dry-fit every frame. Skylight: the glass sits 30 mm deep in its frame, vacuum pane outside. Windows and doors: thin triple glass, laminated side inside at garden and beds (DEC-049).
 2. Bed the frame in glue, never metal to metal through the wall.
 3. Fit the outside screens, so that a screen over an escape window opens together with it.
 4. Open every escape window in the dark, from the bed, without power.

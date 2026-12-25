@@ -20,6 +20,7 @@ One wall-mounted heat pump, 9,000 Btu/h, 115 V, outdoor and indoor part, with un
 | Set | about 36 kg by the maker's sheet, 46 kg packed | SOURCED |
 | Place outdoors | on the neck's risers in front of the lower front wall, not on the wall itself | Provisional |
 | Hole for the pipes | 80 x 80 mm through a wall 137 mm thick, sleeve sealed indoors, open outdoors | Drawn, DEC-035 |
+| Length of the pipes | not measured yet: they are ordered uncut, so the shop needs it | **OPEN** |
 | Pipe seals | four of Roxtec RS 43 or equal, one a pipe, for both units together; hole 43 to 45 mm, pipes 4 to 23 mm | Sleeve study |
 | Road | 3 g up and down, 0.8 g lengthwise; no maker read speaks of a moving house | Ours |
 
@@ -29,7 +30,8 @@ One wall-mounted heat pump, 9,000 Btu/h, 115 V, outdoor and indoor part, with un
 
 | Open | Who settles it |
 | --- | --- |
-| Which model for the rooms | climate |
+| Climate confirms the ACiQ | climate |
+| Drawing of the sleeve: four round seals of 43 mm do not fit one 80 x 80 mm hole as written | climate, structures |
 | Refrigerant leak limit for a small house, not met for the garden (SAF-25) | climate |
 | Does the leak trough fit the real indoor part | climate, batteries' cooling loop |
 | Room at the front once legs and neck are redrawn | trailer, layout |

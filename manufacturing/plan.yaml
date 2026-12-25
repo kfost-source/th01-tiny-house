@@ -161,7 +161,7 @@ steps:
    check: {kind: record, what: "Foam thickness and the cut skins", limit: "40 mm at the wheels, 50 plus 25 mm at the bay", source: "shell-joints.md"}}
 - {id: S9, page: body, title: "Fit windows, skylight and door", needs: [S7], hours: [45, 80, 140], people: 3, skill: 2, wait: 3,
    tools: [hand, laser, roller, hoist], parts: [windows, skylight, door, screens], hazards: ["Large glass", "A window that will not open in a fire"],
-   do: ["Dry-fit every frame. The glass sits 30 mm deep in the frame, vacuum pane outside.", "Bed the frame in glue, never metal to metal through the wall.", "Fit the outside screens, so that a screen over an escape window opens together with it.", "Open every escape window in the dark, from the bed, without power."],
+   do: ["Dry-fit every frame. Skylight: the glass sits 30 mm deep in its frame, vacuum pane outside. Windows and doors: thin triple glass, laminated side inside at garden and beds (DEC-049).", "Bed the frame in glue, never metal to metal through the wall.", "Fit the outside screens, so that a screen over an escape window opens together with it.", "Open every escape window in the dark, from the bed, without power."],
    check: {kind: hold, what: "Ways out", limit: "Each opens in 10 s with 89 N or less, passes an oval of 610 x 432 mm, screen included", source: "SYS-011, SAF-40"}}
 - {id: S10, page: body, title: "Rain and air test", needs: [S9], hours: [10, 20, 40], people: 2, skill: 2, wait: 2,
    tools: [blower, irocam, hand], hazards: ["Water trapped in a wall"],

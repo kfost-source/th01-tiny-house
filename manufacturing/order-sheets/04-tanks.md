@@ -7,18 +7,19 @@
 
 ## What
 
-Five welded plastic tanks for a towed house, with walls inside, sockets, inspection opening and vent. The three with drinking or plant water in a plastic approved for it.
+Six welded plastic tanks for a towed house, with walls inside, sockets, inspection opening and vent. The three with drinking or plant water in a plastic approved for it.
 
 ## Sizes and loads we have
 
 | | Value | How firm |
 | --- | --- | --- |
-| Drinking water | 200 L, box 1,110 x 700 x 325 mm, inside the house | Plan 2, drawn |
-| Garden, two parts | 116 L, 360 x 790 x 490 mm; 40 L, 192 x 545 x 490 mm | Plan 2, drawn |
+| Drinking water | 200 L, box 1,110 x 700 x 325 mm, inside the house | Plan 3, drawn |
+| Garden, two parts | 116 L, 360 x 790 x 490 mm; 40 L, 192 x 545 x 490 mm | Plan 3, drawn |
 | Front dirty tank | 640 x 1,380 x 230 mm. **Two** full welded walls make three chambers of about 530, 355 and 430 mm: toilet in the middle (33 L to its stop), shower on both sides (89 L), joined by two welded 40 mm tubes. A vent and a dump valve for each side | Plumbing study |
 | Rear dirty tank | 675 x 1,223 x 150 mm, two walls with 40 mm holes, into parts of 322, 426 and 395 mm; 65 L to its stop | Plumbing study |
-| Caught rain and condensate | 25 L, 480 x 490 x 170 mm | Plan 2, drawn |
-| Full weight | front 139 kg, rear 75, drinking 219, garden 180 | CALCULATED |
+| Caught rain and condensate | 25 L, 480 x 490 x 170 mm | Plan 3, drawn |
+| Full weight | filled to the stop: front 139 kg, rear 75, drinking 219, garden 180. **If the stop fails and they fill to the brim: front about 217, rear about 136** (outside boxes of 203 and 124 L, less for the plastic) | CALCULATED. The engineer chooses which one the fixing carries |
+| Room under the drinking tank | 3 mm above the wheel cover as drawn. **A full tank bulges and would sit on it:** give the bulge, and it needs a support | Plan 3 |
 | Fixing | for the FULL weight at 3 g up, 0.8 g lengthwise, 0.5 g sideways, though they travel nearly empty | Interface sheet |
 | Moving water | no free surface wider than 600 mm across the house. **The drinking tank (700) and the larger garden tank (790) break this** unless a wall with holes low and high runs lengthwise | Decided, DEC-012 |
 | On the road | 25 L in the garden tanks, all others empty | Fixed (owner), DEC-040. Older pages say 55 L |
@@ -31,7 +32,8 @@ Five welded plastic tanks for a towed house, with walls inside, sockets, inspect
 
 | Open | Who settles it |
 | --- | --- |
-| Sizes of all tanks in version 3 of the floor plan; stock tanks do not fit | layout, plumbing |
+| Front dirty tank: 230 mm high here, 205 drawn in plan 3 | layout, plumbing |
+| Whether these sizes stay in version 4 of the floor plan; stock tanks do not fit | layout, plumbing |
 | Whether the drinking tank's wall is drawn lengthwise | plumbing |
 | Wheel covers and cross-members, if the track grows | trailer, layout |
 | Smaller dirty tanks, being compared | plumbing |

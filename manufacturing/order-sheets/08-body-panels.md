@@ -13,12 +13,13 @@ Sandwich panels with glass-fibre skins and foam core, no metal and no wood insid
 
 | | Value | How firm |
 | --- | --- | --- |
-| Whole body, outside | 7,400 mm long (4,950 low part), 2,420 wide, about 2,700 high | Width fixed (owner); rest plan 2 |
+| Whole body, outside | 7,400 mm long (4,950 low part), 2,420 wide, about 2,700 high | Width fixed (owner); rest plan 3 |
 | Floor | 4,950 x 2,420 mm; core 135 XPS in two bonded boards; skins 1.2 outside, 4.2 inside | DEC-005; size CALCULATED |
 | Walls | core 135 XPS; skins 1.2 outside, 0.8 inside; 137 thick | DEC-005 |
 | Two side walls | 7,400 x 2,700 over all, L-shaped. In one piece or joined: open | CALCULATED |
 | Rear wall | 2,420 x 2,700 | CALCULATED |
 | Two front walls and raised floor | 2,420 wide; low wall about 1,290 high, raised floor about 2,450 long. The step's detail is open | CALCULATED, rough |
+| Cut-outs for the wheel covers | both long edges of the floor, 2,333 to 4,133 mm from the front inside, about 389 mm in from the outside; they rise 172 mm up the side walls. **Floor and side walls are no plain rectangles** | Plan 3; moves if the track grows |
 | Roof | 7,400 x 2,420 mm; core 120 PVC foam (Divinycell H45 or equal); skins 1.2 and 0.8; carries a kneeling person | DEC-005 |
 | Skins | glass fibre in epoxy | DEC-005 |
 | Foam | XPS 33 kg/m³, 0.24 N/mm²; PVC roof foam 48 kg/m³, 0.50 N/mm² against 0.41 under a knee: work only on boards | SOURCED, CALCULATED |
@@ -32,7 +33,7 @@ Sandwich panels with glass-fibre skins and foam core, no metal and no wood insid
 
 | Open | Who settles it |
 | --- | --- |
-| Version 3 of the floor plan, and with it every opening | layout |
+| Version 4 of the floor plan, and with it every opening | layout |
 | Firmer foam and 2 mm patches round skylight and big openings are **needed;** by the shop or by us | structures |
 | Flame rating of both foams; no US rating found | fire, legal |
 | Glass-fibre strips under the roof panels: laminated in the shop or later | roof panels |
