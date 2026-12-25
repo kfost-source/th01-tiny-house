@@ -35,7 +35,7 @@ Found by searching the branches named here. Sheets on the owner's computer that 
 | `reports/gate-4/faster-anchors.md`, `home-spot.md`, `reusable-anchors.md` | Leave at 22; a lower pull asked for | Anchors |
 | `reports/gate-4/owner-guides.md` | Leave at 22 | Guides |
 | `reports/gate-4/before-people.md`, `physical-tests.md` | Straps hold to 22; tests stop at 22 | Tests |
-| `reports/gate-2/outside-parts-in-wind.md`, `shades-and-shutters.md` | Dish and screens in "before 22, when people leave" | Windows |
+| `reports/gate-2/outside-parts-in-wind.md` | Dish and screens in "before 22, when people leave" (`shades-and-shutters.md` is corrected to 18, gate2/wind-on-glass 3633372) | Anchors |
 | `safety/risk-register.md`, risk 8 | Tips at 22; sliding on wet ground comes first | Structures |
 | `interfaces/mismatches.yaml`, M-45 | Decision with the older figures | This thread, done |
 
