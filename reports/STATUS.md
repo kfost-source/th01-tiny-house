@@ -525,8 +525,9 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Result, build:** all signatures come before step P6. The linings close too early in the plan, the second high-voltage test belongs before the battery goes in, and the battery's gas-tight floor needs its own steps.
 - **Truck:** sticker at least 4,500 lb, rear axle 4,100 lb. On paper only a plain gas Ford F-350 passes, and it must be weighed. May ease if anchors stay at the places.
 - **Unproven:** RV battery standard, NFPA 1192 and electrical code unread; no inspector, maker or laboratory asked.
-- **Next:** ask the inspector whether an unlisted pack is acceptable, once the owner allows contact.
-- **Files:** `reports/gate-3/floor-battery-rules.md`, `reports/gate-3/before-the-build.md`, `reports/gate-1/truck-and-licence.md`.
+- **Drafted, not sent:** a first letter to an inspector, and one page with everybody who has to sign, in order, with likely cost. The battery's fire test, $25,000 to 60,000 for a whole unit by one seller's page, is in no budget. No stamp can be ordered before the state is chosen.
+- **Next:** the owner says yes or no to sending the letter.
+- **Files:** `reports/gate-3/floor-battery-rules.md`, `reports/gate-3/before-the-build.md`, `reports/gate-3/inspector-letter-draft.md`, `reports/gate-3/signatures.md`, `reports/gate-1/truck-and-licence.md`.
 
 ## Places to stand, and home wall batteries (2026-12-25)
 

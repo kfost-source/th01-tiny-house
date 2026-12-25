@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Draft of a first letter to an outside inspector, not sent (`reports/gate-3/inspector-letter-draft.md`), and everything that needs a signature, in order, with likely cost (`reports/gate-3/signatures.md`).
 - Rules for a battery in the floor (`reports/gate-3/floor-battery-rules.md`): no road rule read forbids it, the RV label wants a listed battery. What must be signed and seen open before and during the build (`reports/gate-3/before-the-build.md`). Truck limits raised to 4,500 lb at the sticker and 4,100 at the rear axle; only a plain gas Ford F-350 passes on paper.
 - Eight US places whose rules allow living in a house on wheels, and which inspection opens the most (`reports/gate-3/places-that-allow-it.md`): an outside label for NFPA 1192, our design basis. Power may be our own, water and sewer not.
 - Where the house can stand, and which rules reach home wall batteries in a towed house (`reports/gate-3/hookup-places.md`): Tesla does not make the Powerwall for it. Truck: sticker 4,270 lb, 4,330 with the rear steps (`reports/gate-1/truck-and-licence.md`).
