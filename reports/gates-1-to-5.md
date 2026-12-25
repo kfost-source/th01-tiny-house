@@ -2,24 +2,24 @@
 
 2026-12-25, 02:00 UTC, `main` at 17aa5fd. For handing out the remaining work.
 
-**No gate is closed. Gates 1 and 2 wait for the weight and the trailer. In gates 3 to 5 most papers exist as first drafts, but there is no house in CAD, and so no drawings, no final weight and no finished visuals.**
+**No gate is closed. The owner chose the shorter gooseneck on 2026-12-25; gates 1 and 2 now wait for the weight. In gates 3 to 5 most papers exist as first drafts, but there is no house in CAD, and so no drawings, no final weight and no finished visuals.**
 
 **Exists** = a file was opened and holds what is asked, at concept level. **Part** = opened, but incomplete. **None** = no file found on any of the branches at GitHub. Nothing here means reviewed or correct. Work that is only on a thread's own disk is not seen.
 
 | Gate 1, requirements | State | Where | Missing |
 | --- | --- | --- | --- |
 | Requirement set, each testable | Exists | main, `requirements/` | 67 with pass limits, all still "Draft". Update in `gate3/rules-next`, not at GitHub yet |
-| Traceability matrix | Part | main | Requirement to proof is there. **No table requirement → design item → virtual test → real test** |
+| Traceability matrix | Exists | `gate3/traceability` | 7 requirements have no test of any kind, 37 nothing designed or no file that names it |
 | Legal path | Exists | main, `reports/gate-1/legal-path.md` | NFPA 1192 and the electrical code unread; list of trucks by rating |
-| Budgets close, 10% weight margin | **Not met** | main; newest in `gate1/weight-gooseneck` | Middle margin 2.9% bumper-pull, 1.4% gooseneck. Power closes only with a smaller harvest |
+| Budgets close, 10% weight margin | **Not met** | main; newest in `gate1/weight-gooseneck` | The chosen gooseneck is 1.2% over the limit in the middle estimate (frame not final, not reviewed). Power closes only with a smaller harvest |
 | Hazard list | Exists | main, `safety/hazard-list.md` | All open |
 
 | Gate 2, concept | State | Where | Missing |
 | --- | --- | --- | --- |
-| Three different layouts, scored | Exists | main, `layout/` and `interior/` | Both sets are for dropped trailers |
+| Three different layouts, scored | Exists | main, `layout/` and `interior/` | Both sets are for older trailers |
 | For each: section, outside view, food, daylight, energy, water, range, set-up time, sun path | Part | main; finalists in `gate2/interior-short` | Section and pictures for one layout only. **No sun path for any**; range is in `gate2/towing-range` |
 | Models: food, daylight, energy, water, weight, towing | Exists | main; sway `gate2/sway-105`, frame `gate1/neck-frame` | Damp, heat and dark days still on the old floor plan (`gate1/dark-days`) |
-| One layout chosen by the owner | **None** | – | **The owner's trailer choice** |
+| One layout chosen by the owner | Part | trailer chosen 2026-12-25; plan in `gate2/interior-short` | The final floor plan |
 
 | Gate 3, preliminary design | State | Where | Missing |
 | --- | --- | --- | --- |
@@ -55,19 +55,19 @@
 | Solar home package | Part | main, `gate1/dark-days` | Daylight maps and overheating exist. **No parking guide by season and latitude, no glass and shade schedule** |
 | Public release | Part | main | No tag or release; [gaps](gate-4/concept-0.1-gaps.md) |
 
-## What can be handed out now, without the trailer
+## What can be handed out now, before the final plan
 
 Most useful first (my judgement):
 
 1. **Finish the control report and merge the controls branch.** The twin and several tests stand on it.
-2. **Traceability table.** Shows every requirement with no design or test behind it.
+2. ~~Traceability table~~: made, `requirements/traceability.md`.
 3. **Failure analysis for garden and dosing,** then fault trees for fire, carbon monoxide and charging in frost.
-4. **Interface sheet garden and sleeping place;** drafts of the other three with what both trailers share.
+4. **Interface sheet garden and sleeping place;** then the other three for the chosen trailer.
 5. **Drinking water sampling plan;** panel schedule; control sequences for climate written out.
 6. **Update and recovery procedure,** then the program for real controllers.
 7. **Quick start, end-of-life plan, parking guide, glass and shade schedule.**
 
-**Waits for the trailer:** house CAD, frame drawings, final weight, sway and climate reruns, duct, harness and pipe drawings, film. **Waits for the owner:** trailer, license table, Onshape key (reported saved, never used), any contact with professionals.
+**Waits for the final plan and frame:** house CAD, frame drawings, final weight, sway and climate reruns, duct, harness and pipe drawings, film. **Waits for the owner:** what comes out of the house for weight, license table, Onshape key (reported saved, never used), any contact with professionals.
 
 ## How this was checked
 
