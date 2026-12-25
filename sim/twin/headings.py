@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""VT-23, SYS-017: three years in five cities with the garden glass turned to eight compass headings, both finalists. Whole years need a fast model, so this uses the house model itself (sim/moisture/house.py, ideal controls, power never runs out)
+"""VT-23, SYS-017: three years in five cities with the garden glass turned to eight compass headings. Whole years need a fast model, so this uses the house model itself (sim/moisture/house.py, ideal controls, power never runs out)
 with the twin's bodies and turned sun. The twin runs single days of the same question in stories.py. Ground panels always face south. Full crops all year, and again with few crops in winter. Half a minute.    python sim/twin/headings.py"""
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -21,6 +21,6 @@ def one(job):
 
 
 if __name__ == "__main__":
-    with ProcessPoolExecutor(4) as pool: d = pd.DataFrame([x for r in pool.map(one, [(b, s) for b in ("gooseneck-short", "bumper-pull") for s in H.SITES]) for x in r])
+    with ProcessPoolExecutor(4) as pool: d = pd.DataFrame([x for r in pool.map(one, [(b, s) for b in ("gooseneck-short",) for s in H.SITES]) for x in r])
     real = d[d.glass_faces != "south, glass covered"]; best = real.groupby(["trailer", "city", "crops"]).kwh_day.min(); d["more_than_best_kwh_day"] = [r.kwh_day - best[r.trailer, r.city, r.crops] for r in d.itertuples()]
     d.round(2).to_csv(HERE / "headings.csv", index=False); pd.set_option("display.width", 250, "display.max_columns", 30); print(d.round(2).to_string())

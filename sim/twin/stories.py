@@ -9,7 +9,7 @@ import numpy as np, pandas as pd
 import twin as T
 import physics as X
 H, L, I, S = X.H, T.L, X.S.I, X.S
-HERE = Path(__file__).resolve().parent; SHORT, BUMPER = "gooseneck-short", "bumper-pull"; BOTH = (SHORT, BUMPER)
+HERE = Path(__file__).resolve().parent; SHORT = "gooseneck-short"; BOTH = (SHORT,)      # the owner chose the shorter gooseneck on 2026-12-25; add a body here to compare another
 COOK = I["cooking_kwh"]; STEAM = I["people"]["steam_kg"]
 LIMITS = {  # name of the figure: (lowest, highest, rule)
     "room_low_c": (18, None, "SAF-22, 18 C on the burner; 16 C in Energy saver, SYS-003"), "room_high_c": (None, 28, "SAF-21 first alarm"), "rh_ok_pct": (95, None, "SYS-004"), "bed_co2_ppm": (None, 1500, "SAF-14"), "rooms_co2_ppm": (None, 2000, "SAF-14 alarm"),
@@ -20,15 +20,16 @@ LIMITS = {  # name of the figure: (lowest, highest, rule)
 # ---- people
 def household(c):
     """What two people working from home do, clock hours. c may hold: people, guests (from, to, number), away (from, to) in hours since the start, shower and dinner times, service: hours at which tanks are filled and emptied, do: [(hour since the start, function)]."""
-    todo = sorted(c.get("do", []), key=lambda x: x[0]); shower = c.get("shower", (7.25, 21.0)); dinner = c.get("dinner", 18.5); state = dict(meal=None)
+    todo = sorted(c.get("do", []), key=lambda x: x[0]); showers = c.get("shower", (7.25, 21.0)); minutes = c.get("shower_min", 3); flush = c.get("flush_min", .5); dinner = c.get("dinner", 18.5); state = dict(meal=None)
 
     def go(h, t):
         while todo and t >= todo[0][0]: todo.pop(0)[1](h)
-        hod = (h.base_hour + t) % 24; at = lambda a, minutes: a <= hod < a + minutes / 60; gone = h.knob in ("AWAY", "TRAVEL") or any(a <= t < b for a, b in c.get("away", ())); n = 0 if gone else c.get("people", 2)
+        hod = (h.base_hour + t) % 24; shower = showers if int((h.base_hour + t) // 24) % c.get("shower_every", 1) == 0 else (); at = lambda a, minutes: a <= hod < a + minutes / 60; gone = h.knob in ("AWAY", "TRAVEL") or any(a <= t < b for a, b in c.get("away", ())); n = 0 if gone else c.get("people", 2)
         for a, b, k in c.get("guests", ()): n = k if a <= t < b else n
+        h.btn["start"] = bool(n and 7 <= hod < 23 and hod % 1 < 1 / 60 and not all(h.on.values()))      # somebody at home tries once an hour to start a flat half again; it needs sun
         h.people = n; h.awake = 7 <= hod < 23; strict = h.bus.get(h.now, "strict") is True;
         if not n:
-            h.cooking = h.steam = 0.0; h.shower_fan = False; h.btn.pop("hood", None); h.win["desk"] = False; h.tap.update(bath=False, kitchen=False, toilet=False); return
+            h.cooking = h.steam = h.steam_cook = 0.0; h.shower_fan = False; h.btn.pop("hood", None); h.win["desk"] = False; h.tap.update(bath=False, kitchen=False, toilet=False); return
         big = n / 2; meals = [("dinner", dinner, COOK["dinner"] * big)] if strict else [("breakfast", 7.75, COOK["breakfast"]), ("lunch", 12.5, COOK["lunch"]), ("dinner", dinner, COOK["dinner"] * big)]
         h.cooking = 0.0
         for name, a, kwh in meals:
@@ -39,8 +40,8 @@ def household(c):
         long = max(30, COOK["dinner"] * big / I["hob_w"] * 60); cook = at(dinner, long) and h.cooked; h.cooked = h.cooking > 0 or (h.cooked and at(dinner, long + 10))
         for key in ("hood",): h.btn[key] = at(dinner, long + 10) and not c.get("no_hood")
         h.win["desk"] = h.btn["hood"]; washing = not strict and h.t_hot > 45
-        wet = [a for a in shower if at(a, 15) and washing]; h.steam = (STEAM["shower"] * 4 if wet else 0) + (STEAM["dinner"] * big / (long / 60) if cook else 0); h.shower_fan = any(at(a, 30) for a in shower) and washing
-        h.tap["bath"] = any(at(a, 3) for a in shower) and washing or at(7.5, 1) or at(21.75, 1); h.tap["kitchen"] = at(8.25, 1) or at(13.0, 1.5) or at(dinner + .75, 3 * big); h.tap["toilet"] = any(at(a, .5) for a in (7.05, 12.05, 17.05, 22.5)) or (big > 1 and any(at(dinner + k, .5) for k in (.5, 1, 1.5, 2, 3, 4)))
+        wet = [a for a in shower if at(a, 15) and washing]; h.steam_cook = STEAM["dinner"] * c.get("lid", 1.0) * big / (long / 60) if cook else 0.0; h.steam = (STEAM["shower"] * 4 * minutes / 3 if wet else 0) + h.steam_cook; h.shower_fan = any(at(a, 30) for a in shower) and washing
+        h.tap["bath"] = any(at(a, minutes) for a in shower) and washing or at(7.5, 1) or at(21.75, 1); h.tap["kitchen"] = at(8.25, 1) or at(13.0, 1.5) or at(dinner + .75, 3 * big); h.tap["toilet"] = any(at(a, flush) for a in (7.05, 12.05, 17.05, 22.5)) or (big > 1 and any(at(dinner + k, flush) for k in (.5, 1, 1.5, 2, 3, 4)))
         if c.get("ration"): h.tap.update(bath=at(21.75, .5), kitchen=at(8.25, 1) or at(19.25, 1), toilet=at(22.5, .5))      # 8 L to drink and cook, 2 L to wash, one flush
         if h.awake and h.fuel < .35 and h.cans > 0: x = min(h.cans, (1 - h.fuel) * I["diesel"]["tank_l"]); h.cans -= x; h.fuel += x / I["diesel"]["tank_l"]
         if any(at(9.0, 1) and int(t // 24) == d for d in c.get("service", ())): h.level.update(fresh=.95, grey=.03, waste=.03)
@@ -99,7 +100,7 @@ NIGHTS = {"Minneapolis, -19 C": dict(site="Minneapolis", start="2024-01-17", pla
 for night, k in NIGHTS.items():
     for who, names in KILL.items(): case("3am", f"{who} fails at 3 a.m., {night}", SHORT, **k, days=.5, c=dict(soc=.8, do=[(3, kill(names))]), fine=(2.9, 7, 5), series=who == "all seven")
     case("3am", f"nothing fails, {night}", SHORT, **k, days=.5, c=dict(soc=.8), fine=(2.9, 7, 5))
-case("3am", "all seven hang instead of losing power, Minneapolis, -19 C", SHORT, **NIGHTS["Minneapolis, -19 C"], days=.5, c=dict(soc=.8, do=[(3, kill(KILL["all seven"], "frozen"))]), fine=(2.9, 7, 5)); case("3am", "all seven fails at 3 a.m., Phoenix, 32 C, bumper-pull", BUMPER, **NIGHTS["Phoenix, 32 C"], days=.5, c=dict(soc=.8, do=[(3, kill(KILL["all seven"]))]), fine=(2.9, 7, 5))
+case("3am", "all seven hang instead of losing power, Minneapolis, -19 C", SHORT, **NIGHTS["Minneapolis, -19 C"], days=.5, c=dict(soc=.8, do=[(3, kill(KILL["all seven"], "frozen"))]), fine=(2.9, 7, 5))
 
 for night, k in NIGHTS.items(): case("3am", f"all seven fails at 3 a.m., battery as the day before left it, {night}", SHORT, **k, days=.5, c=dict(do=[(3, kill(KILL["all seven"]))]), fine=(2.9, 7, 5))
 
@@ -119,10 +120,11 @@ HOT = dict(site="Phoenix", start="2023-07-15", days=7, knob="AWAY", people=0); e
 for b in BOTH: case("heatwave", "heat wave, nobody home, everything works", b, **HOT, c=empty, series=b == SHORT)
 case("heatwave", "heat wave, room unit dies on day 3 at noon", SHORT, **HOT, c={**empty, "do": [(60, fault(heatpump="dead"))]}, series=True); case("heatwave", "heat wave, battery aged to 80%", SHORT, **HOT, health=.8, c=empty); case("heatwave", "heat wave, ground panels put away", SHORT, **HOT, ground=False, c=empty); case("heatwave", "heat wave, half A lost on day 3 at noon", SHORT, **HOT, c={**empty, "do": [(60, fault(half_a="dead"))]}); case("heatwave", "heat wave, room unit switched to half B before leaving", SHORT, **HOT, c={**empty, "do": [(-24, lambda h: setattr(h, "room_unit_on_b", True))]}); case("heatwave", "heat wave, if both halves were one battery", SHORT, **HOT, c={**empty, "do": [(-24, one_battery)]}); case("heatwave", "heat wave, battery box kept at 40 C or less", SHORT, **HOT, c={**empty, "do": [(-24, lambda h: setattr(h, "box_cap", 40.0))]}); case("heatwave", "heat wave, packs make no heat", SHORT, **HOT, c={**empty, "do": [(-24, lambda h: setattr(h, "own_w", 0.0))]}); case("heatwave", "heat wave, packs make 60 W", SHORT, **HOT, c={**empty, "do": [(-24, lambda h: setattr(h, "own_w", 60.0))]}); case("heatwave", "heat wave, garden at rest", SHORT, **HOT, plan="rest", c=empty)
 
-def pack(h): h.ground = False; h.win.update(desk=False, lounge=False, rear=False); h.level.update(fresh=.15, grey=0.0, waste=0.0, garden=25 / L.TANKS["garden"]); h.knob = "TRAVEL"; h.confirm = L.BY_HAND; h.truck = True
+# the garden travels full, decided by the owner on 2026-12-25
+def pack(h): h.ground = False; h.win.update(desk=False, lounge=False, rear=False); h.level.update(fresh=.15, grey=0.0, waste=0.0); h.knob = "TRAVEL"; h.confirm = L.BY_HAND; h.truck = True
 def drive(v): return lambda h: setattr(h, "km_h", v)
 def arrive(h): h.km_h = 0; h.confirm = (); h.knob = "ARRIVAL"
-def fill(h): h.level.update(fresh=.95, garden=.8)
+def fill(h): h.level.update(fresh=.95)
 MOVE = [(13, pack), (13.1, drive(75)), (15.1, drive(0)), (15.85, drive(75)), (17.85, arrive), (18.35, fill), (18.85, lambda h: setattr(h, "knob", "HOME")), (33, lambda h: setattr(h, "ground", True))]
 AW = [(13, 17.85)]
 for b in BOTH: case("move", "300 km, one charging stop, set-up in the dark at 6 C", b, site="Atlanta", start="2024-12-15", days=1.5, c=dict(do=MOVE, away=AW, dinner=19.5), fine=(12.9, 20, 10), series=True)
@@ -131,7 +133,7 @@ case("move", "300 km in Denver's cold week", SHORT, site="Denver", start="2024-0
 STEAMY = dict(shower=(18.0, 18.25), dinner=18.5); FRESH = (17, charged)      # the battery is full at 17 h, so that this tests the air and not the battery
 for name, k in {"22 C and rain": WET, "6 C and rain": dict(site="Atlanta", start="2024-12-15", days=1.0)}.items():
     vt = lambda label, b, c={}, do=(), **more: case("vt10", f"two showers, then dinner, {name}{label}", b, **k, c={**STEAMY, **c, "do": [FRESH, *do]}, vents=False, fine=(16.9, 21, 10), **more)
-    vt("", SHORT, series=True); vt("", BUMPER); vt(", hood and shower fan off", SHORT, dict(no_hood=True), steam=False); vt(", shower fan only", SHORT, dict(no_hood=True)); vt(", hood only", SHORT, steam=False); vt(", dryer and garden unit broken", SHORT, do=[(17, lambda h: (setattr(h, "no_units", True), setattr(h, "no_dryer", True)))])
+    vt("", SHORT, series=True); vt(", hood and shower fan off", SHORT, dict(no_hood=True), steam=False); vt(", shower fan only", SHORT, dict(no_hood=True)); vt(", hood only", SHORT, steam=False); vt(", dryer and garden unit broken", SHORT, do=[(17, lambda h: (setattr(h, "no_units", True), setattr(h, "no_dryer", True)))])
     vt(", plants drink 20% more", SHORT, vapor=1.2); vt(", nobody showers or cooks", SHORT, dict(shower=(), dinner=99)); case("vt10", f"two showers, then dinner, {name}, battery as the day left it", SHORT, **k, c=STEAMY, vents=False, fine=(16.9, 21, 10))
 
 DRY = dict(site="Atlanta", start="2024-04-15", days=14, before=1.0)

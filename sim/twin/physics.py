@@ -6,6 +6,7 @@ does one step, and uses only the machines that are switched on. Every line that 
 import re
 import numpy as np
 import sources as S  # noqa: F401
+import ground as G
 import house as H
 import unit_lost as U
 
@@ -56,6 +57,7 @@ def make_body(b):
     if up:
         L, W, Z = up["length_m"], up["width_m"], up["height_m"]; A = H.A
         r["ua"] += L * W * (A["u_floor"] + A["u_roof"]) + 2 * L * Z * A["u_wall"]; r["vol"] += L * W * Z      # its front wall replaces the piece of lower front wall that is open to the rooms
+    r["under"]["battery box"] = (S.I["box"]["out_w_k"], S.I["box"]["rooms_w_k"])
     return r
 
 
@@ -64,10 +66,14 @@ def sun_and_plants(site, plan, a):
     open_ = H.forcing(site, plan, H.A | dict(shade_pass=1.0)); d = H.forcing(site, plan); w = H.weather(site)
     d["shade"] = np.where((w.temp_air > H.A["shade_t"]) & (w.south > H.A["shade_sun"]), H.A["shade_pass"], 1.0)
     d["g_room"], d["g_garden"] = open_.sun_room, open_.sun_garden; d["other"] = H.val("sun", "shgc_south") * H.A["glass_angle_dirt"] * (w.east * H.glass("rear") + w.north * H.glass("far"))     # other glass has no inside shade
-    d["sun_mol"] = d.mol - d.lamp * H.MOLKWH / 1000; return d
+    d["sun_mol"] = d.mol - d.lamp * H.MOLKWH / 1000; d["dry_day"], d["dry_hour"] = dry_ground(site); return d
 
 
-_true = {}
+_true = {}; _dry = {}      # _dry: hours in which the ground panels may be used, by site
+def dry_ground(site):
+    """Hours with usable ground panels, from the measured weather, whatever weather_as() put in front of it."""
+    if site not in _dry: w = _true[site][0] if site in _true else H.weather(site); _dry[site] = tuple(G.usable(w, how) for how in ("day", "hour"))
+    return _dry[site]
 def weather_as(site, turn=0, clear=None, hold=None):
     """Puts one weather frame in front of the house model. turn: degrees clockwise that the garden glass is turned away from south, the panels on the ground stay south.
     clear: latitude of a cloudless year instead of the measured sun. hold: (temperature, relative humidity) outdoors, the same all year."""

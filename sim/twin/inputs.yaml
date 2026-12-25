@@ -9,9 +9,33 @@ solar:
   roof_panels: {a: 2, b: 4}   # six on the roof (settled provisionally) and eight on the ground, by half as in reports/gate-1/solar-safety.md
   ground_panels: {a: 4, b: 4}
   charge_set_a: {a: 50, b: 60}      # solar-safety report
+box:                          # gas-tight battery locker inside the body's outline, sun side at the rear, opened from outdoors: battery cooling thread, 2026-12-25, ASSUMED or worked out by hand, not reviewed
+  out_w_k: 1.05               # to outdoor air: outer wall 0.45, its own floor 0.3, vent, joints and posts 0.3; 1.35 in the hard case
+  rooms_w_k: 1.2              # to the rooms through the fire barrier; 1.9 if joints and posts leak more
+  kj_k: 250                   # packs only, 230 to 300
+  loop_w_k: 1.5               # small liquid loop to room air, never while the rooms are warmer than the box
+  loop_on_c: 34
+  loop_off_c: 32
+  loop_w: 9
+  warmer_w: 90
+  hold_c: 10                  # plain thermostat of the warmer
+  stop_c: 41                  # hardware stop of all charging at a hot pack; switches picked to open between 40 and 42. Discharging goes on
+  again_c: 38                 # and charging again below this
+  own_w: 14                   # standby of six packs, contactor coils and gas detector; the rest is worked out from the current
+  half_ohm: 0.0067            # one half, three packs side by side of 20 mOhm each, ASSUMED
+  charge_min_c: 4             # charging off below this; replaces charge_min_t in the control settings
+  warmer_w: 120               # the 220 W of water/loads-water-climate.csv, 74126c1
+shore:                        # 30 A at 120 V, 80% of it for hours on end
+  most_w: 2880
+  heaters_w: [1250, 1000]     # rooms, then bed; fixed, own circuits. No hot water while both run
+wet_ground: day               # ground panels off: "day" on every day with wet ground in a sunny hour, "hour" only until it is dry, "never" as in the first version. sim/twin/ground.py
+helpers:                      # small machines on paper only, ASSUMED unless noted
+  door_fan_l_s: 150
+  door_fan_w: 35              # loads-water-climate.csv
+  wet_pad_l_s: 100            # sim/moisture/second_cooling.py on gate1/dark-days
+  tank_air_w: 10              # fan that blows warm room air round the water tanks
 battery:
   each_way: 0.98              # inside the battery and its cables, electronics/power/size.py
-  heat_kj_k: 300              # 271 kg of packs, about 1.1 kJ/kg K; the control thread's value
   aged: 0.80                  # share of the capacity left in an old battery
 climate:                      # DEC-029, two units; the first four from sim/moisture/unit_lost.py
   cool_w: 2300
