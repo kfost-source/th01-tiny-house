@@ -36,7 +36,7 @@ def shelf(lamp, umol_s):
     return umol_s / battery(lamp)
 
 
-def garden(strips=12, bars=6):
+def garden(strips=10, bars=6):
     """The whole garden: strips on the six shelves, 1.2 m bars over root trays and vines. Light in umol/s, watts from the battery, light per joule."""
     a, b = LAMPS[0], next(x for x in LAMPS if x[0].startswith("Philips")); light = strips * a[2] * a[3][0] * WARM + bars * b[2] * b[3][0]; watts = strips * a[2] / DRIVER / CABLE + bars * b[2] / INVERTER; return light, watts, light / watts
 

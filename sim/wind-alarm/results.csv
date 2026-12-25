@@ -1,0 +1,33 @@
+part,number,value
+"no straps, wet, alarm 8, limit 10","slow rise, out in 3 minutes: over the limit too early",1%
+"no straps, wet, alarm 8, limit 10","slow rise, out in 7 minutes: over the limit too early",3%
+"no straps, wet, alarm 8, limit 10","front, out in 3 minutes: over the limit too early",8%
+"no straps, wet, alarm 8, limit 10","front, out in 7 minutes: over the limit too early",19%
+"no straps, wet, alarm 8, limit 10","sharp front, out in 3 minutes: over the limit too early",27%
+"no straps, wet, alarm 8, limit 10","sharp front, out in 7 minutes: over the limit too early",70%
+"no straps, dry, alarm 11, limit 13.5","slow rise, out in 3 minutes: over the limit too early",2%
+"no straps, dry, alarm 11, limit 13.5","slow rise, out in 7 minutes: over the limit too early",3%
+"no straps, dry, alarm 11, limit 13.5","front, out in 3 minutes: over the limit too early",8%
+"no straps, dry, alarm 11, limit 13.5","front, out in 7 minutes: over the limit too early",18%
+"no straps, dry, alarm 11, limit 13.5","sharp front, out in 3 minutes: over the limit too early",21%
+"no straps, dry, alarm 11, limit 13.5","sharp front, out in 7 minutes: over the limit too early",59%
+"six straps, alarm 12, limit 15","slow rise, out in 3 minutes: over the limit too early",1%
+"six straps, alarm 12, limit 15","slow rise, out in 7 minutes: over the limit too early",2%
+"six straps, alarm 12, limit 15","front, out in 3 minutes: over the limit too early",3%
+"six straps, alarm 12, limit 15","front, out in 7 minutes: over the limit too early",9%
+"six straps, alarm 12, limit 15","sharp front, out in 3 minutes: over the limit too early",16%
+"six straps, alarm 12, limit 15","sharp front, out in 7 minutes: over the limit too early",50%
+alarm fails people on 100% of bad nights,"margin / forecast limits wet, dry, six straps","7.0 / 3.0, 6.5, 8.0"
+alarm fails people on 50% of bad nights,"margin / forecast limits wet, dry, six straps","5.9 / 4.1, 7.6, 9.1"
+alarm fails people on 30% of bad nights,"margin / forecast limits wet, dry, six straps","5.0 / 5.0, 8.5, 10.0"
+alarm fails people on 20% of bad nights,"margin / forecast limits wet, dry, six straps","4.2 / 5.8, 9.3, 10.8"
+alarm fails people on 10% of bad nights,"margin / forecast limits wet, dry, six straps","2.6 / 7.4, 10.9, 12.4"
+"the same, forecast error 5 instead of 3.5",alarm fails on 100%: margin,10.0
+"the same, forecast error 5 instead of 3.5",alarm fails on 30%: margin,7.2
+"forecast 3, alarm 8",alarm sounds on this share of nights,8%
+"forecast 5, alarm 8",alarm sounds on this share of nights,20%
+"forecast 6, alarm 8",alarm sounds on this share of nights,28%
+"forecast 6, alarm 11",alarm sounds on this share of nights,8%
+"forecast 8, alarm 11",alarm sounds on this share of nights,20%
+"forecast 8, alarm 12",alarm sounds on this share of nights,13%
+"forecast 10, alarm 12",alarm sounds on this share of nights,28%

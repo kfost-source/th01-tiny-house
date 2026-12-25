@@ -1,0 +1,14 @@
+what,hand,twin,unit,apart_pct,how
+"Full crops, a post for the garden first, Atlanta: electricity a day",29.87,28.8,kWh,-4,"all lines of energy_full, 9% losses"
+Weekday: sun caught a day,12.05,12.05,kWh,0,"6 panels of 430 W lying flat, weather file"
+Weekday: water a day,64.5,62.59,L,-3,"lines of water; run at a post, 5 s steps. Without outside power showers are skipped and it is 43 L"
+Weekday: carbon dioxide in the rooms,1011.72,1011.72,ppm,0,"two people, 5 mL/s each, 15 L/s and leaks; same inputs, so it checks bookkeeping only"
+"Coldest week, snow: hours until half A is flat",31.28,27.8,h,-11,"room unit gives 1607 W at 1.74 W per W until 25%, then 130 W to 5%"
+"3 a.m., everything dead: rooms at 7 a.m.",18.0,18.0,C,0,the room unit's own thermostat keeps 18. Circular: both read the same setting; compared as warmer than outdoors
+Six at dinner: carbon dioxide,1360.44,1394.93,ppm,3,"six people, both fans at full 30 L/s from 1,000 ppm on"
+Heat wave: room unit a day,6.78,7.61,kWh,12,"run at a post; 19 kWh of heat a day, 2.5 of it sun past the screens, 2.8 W per W"
+300 km: rooms on arrival,16.71,16.35,C,-4,cools from 18.9 (from the run) towards 7.0 with a time constant of 24 h; compared as warmer than outdoors
+"VT-10, warm rain: minutes until 60%",59.78,60.83,min,2,"0.37 kg too much in air and furniture, dried at 0.37 kg/h after people and damp fresh air; peak and coil rate read from the run"
+VT-12: days on one filling,2.85,2.81,days,-2,"190 L aboard, 6 L cannot be pumped, 64.5 L a day"
+VT-12: days on 12 L a day,12.28,11.34,days,-8,"keeping the reserve of 12 L, and 2.5 L a day for the garden"
+"VT-23, clear 15 C day: rooms at midday",26.54,24.93,C,-14,"1665 W from people, loads, lamps and shaded sun against open windows of 80 L/s, steady: walls and furniture store some of it, so the twin stays cooler; compared as warmer than outdoors"

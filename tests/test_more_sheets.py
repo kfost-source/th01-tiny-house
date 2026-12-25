@@ -47,7 +47,7 @@ def test_marks():
 
 def test_links_exist():
     for name, t in {**TEXT, "list": LIST}.items():
-        for link in re.findall(r"\]\(([^)#]+)\)", t): assert (I / link).exists(), (name, link)
+        for link in re.findall(r"\]\((?!https?:)([^)#]+)\)", t): assert (I / link).exists(), (name, link)
 
 
 def test_every_situation_has_what_if_it_fails():

@@ -1,0 +1,227 @@
+{
+ "ways": {
+  "as planned, 15 mm, 0.5 mm skins": {
+   "bare": 4.3,
+   "all_in": 5.95,
+   "walls": 5.2,
+   "ten_blocks": 132.4,
+   "less_furniture": 113.1,
+   "m2_less": 15.7,
+   "plan": 118.5,
+   "usd": 3243,
+   "hours": 31,
+   "hinge_pull": 187
+  },
+  "NuComb-A, 12.7 mm, walls 19 mm": {
+   "bare": 3.89,
+   "all_in": 5.57,
+   "walls": 5.17,
+   "ten_blocks": 127.3,
+   "less_furniture": 109.2,
+   "m2_less": 15.7,
+   "plan": 118.5,
+   "usd": null,
+   "hours": 31,
+   "hinge_pull": 175
+  },
+  "Ayrlite 2022, 15 mm": {
+   "bare": 3.65,
+   "all_in": 5.34,
+   "walls": 4.55,
+   "ten_blocks": 120.4,
+   "less_furniture": 103.1,
+   "m2_less": 15.7,
+   "plan": 118.5,
+   "usd": null,
+   "hours": 31,
+   "hinge_pull": 168
+  },
+  "stock board, 12.7 mm, 0.8 mm skins": {
+   "bare": 5.8,
+   "all_in": 7.5,
+   "walls": 6.7,
+   "ten_blocks": 161.3,
+   "less_furniture": 137.2,
+   "m2_less": 15.7,
+   "plan": 118.5,
+   "usd": 3243,
+   "hours": 31,
+   "hinge_pull": 231
+  },
+  "glued by ourselves, 16 mm": {
+   "bare": 4.59,
+   "all_in": 6.22,
+   "walls": 5.49,
+   "ten_blocks": 137.6,
+   "less_furniture": 117.5,
+   "m2_less": 15.7,
+   "plan": 118.5,
+   "usd": 3858,
+   "hours": 63,
+   "hinge_pull": 196
+  },
+  "half-inch tube frame, 0.76 mm sheet": {
+   "bare": 2.59,
+   "all_in": 5.3,
+   "walls": 5.69,
+   "ten_blocks": 126.8,
+   "less_furniture": 109.5,
+   "m2_less": 15.7,
+   "plan": 118.5,
+   "usd": 1853,
+   "hours": 79,
+   "hinge_pull": 165
+  },
+  "3/4 inch tube frame, 0.76 mm sheet": {
+   "bare": 2.59,
+   "all_in": 6.66,
+   "walls": 6.18,
+   "ten_blocks": 147.4,
+   "less_furniture": 125.9,
+   "m2_less": 15.7,
+   "plan": 118.5,
+   "usd": 1853,
+   "hours": 79,
+   "hinge_pull": 196
+  }
+ },
+ "hinges": {
+  "overhead cupboard": {
+   "kg": 1.4,
+   "two": 282,
+   "three": 38
+  },
+  "clothes cupboard": {
+   "kg": 2.4,
+   "two": 735,
+   "three": 70
+  }
+ },
+ "insert": {
+  "as planned, 15 mm": {
+   "holds": 637,
+   "two_hinges": 0.9,
+   "three_hinges": 9.1
+  },
+  "NuComb-A, 12.7 mm": {
+   "holds": 532,
+   "two_hinges": 0.7,
+   "three_hinges": 7.6
+  },
+  "NuComb-A, 12.7 mm, coarse core": {
+   "holds": 182,
+   "two_hinges": 0.2,
+   "three_hinges": 2.6
+  },
+  "glued, 15 mm fine core": {
+   "holds": 1025,
+   "two_hinges": 1.4,
+   "three_hinges": 14.6
+  },
+  "glued, 20 mm coarse core": {
+   "holds": 386,
+   "two_hinges": 0.5,
+   "three_hinges": 5.5
+  }
+ },
+ "tested_against_formula": [
+  3750,
+  499
+ ],
+ "joints": {
+  "overhead cupboard": {
+   "mass": 40.7,
+   "along": 479,
+   "down": 1797,
+   "end_push": 341,
+   "floor_joint": 914,
+   "floor_rivet": 131,
+   "floor_glue_holds": 8000,
+   "rail_joint": 683,
+   "rail_rivet": 114,
+   "rail_glue_holds": 2250,
+   "rivet_reserve": 3.1,
+   "bolt_shear": 266,
+   "bolt_pull": 449
+  },
+  "hob cupboard": {
+   "mass": 78.0,
+   "along": 918,
+   "down": 3443,
+   "end_push": 695,
+   "floor_joint": 1756,
+   "floor_rivet": 251,
+   "floor_glue_holds": 14000,
+   "rail_joint": 1577,
+   "rail_rivet": 263,
+   "rail_glue_holds": 2250,
+   "rivet_reserve": 1.5,
+   "bolt_shear": 509,
+   "bolt_pull": 1265
+  },
+  "clothes cupboard": {
+   "mass": 45.1,
+   "along": 332,
+   "down": 1991,
+   "end_push": 221,
+   "floor_joint": 1002,
+   "floor_rivet": 143,
+   "floor_glue_holds": 8000,
+   "rail_joint": 754,
+   "rail_rivet": 126,
+   "rail_glue_holds": 2250,
+   "rivet_reserve": 2.8,
+   "bolt_shear": 288,
+   "bolt_pull": 414
+  },
+  "kitchen": {
+   "mass": 71.3,
+   "along": 839,
+   "down": 3148,
+   "end_push": 612,
+   "floor_joint": 1603,
+   "floor_rivet": 229,
+   "floor_glue_holds": 14000,
+   "rail_joint": 1364,
+   "rail_rivet": 227,
+   "rail_glue_holds": 2250,
+   "rivet_reserve": 1.7,
+   "bolt_shear": 465,
+   "bolt_pull": 965
+  },
+  "cleaning, mushrooms": {
+   "mass": 55.9,
+   "along": 658,
+   "down": 2468,
+   "end_push": 471,
+   "floor_joint": 1256,
+   "floor_rivet": 179,
+   "floor_glue_holds": 15000,
+   "rail_joint": 1046,
+   "rail_rivet": 174,
+   "rail_glue_holds": 2250,
+   "rivet_reserve": 2.2,
+   "bolt_shear": 365,
+   "bolt_pull": 1037
+  }
+ },
+ "to_count": 115.1,
+ "sag": {
+  "10": {
+   "shelf": 6.6,
+   "wall": 71
+  },
+  "12.7": {
+   "shelf": 4.0,
+   "wall": 43
+  },
+  "15": {
+   "shelf": 2.8,
+   "wall": 30
+  },
+  "19.05": {
+   "shelf": 1.7,
+   "wall": 19
+  }
+ }
+}

@@ -1,0 +1,97 @@
+House at 5,670 kg, driver who steers back to the circle driven before braking; worst of three drivers (and loads). m from that circle, + outside; room 0.56 m each way. Truck with anti-lock, rear axle braked for its weaker side
+no loose water|dry|72 km/h|0.15 g|all brakes work                                                                             hitch -0.20, rear +0.15 before, +0.17 most, angle 1 deg, 37 m; in the lane
+no loose water|dry|72 km/h|0.15 g|one inner wheel failed                                                                      hitch -0.32, rear +0.15 before, -0.23 most, angle 2 deg, 43 m; in the lane
+no loose water|dry|72 km/h|0.15 g|all house brakes failed                                                                     hitch -0.52, rear +0.15 before, -0.44 most, angle 1 deg, 80 m; in the lane
+no loose water|dry|88 km/h|0.18 g|all brakes work                                                                             hitch -0.39, rear +0.20 before, -0.25 most, angle 1 deg, 57 m; in the lane
+no loose water|dry|88 km/h|0.18 g|one inner wheel failed                                                                      hitch -0.63, rear +0.20 before, -0.46 most, angle 2 deg, 65 m; OUT
+no loose water|dry|88 km/h|0.18 g|all house brakes failed                                                                     hitch -1.17, rear +0.20 before, -0.98 most, angle 1 deg, 121 m; OUT
+no loose water|wet|56 km/h|0.137 g|all brakes work                                                                            hitch -0.26, rear +0.12 before, -0.21 most, angle 2 deg, 39 m; in the lane
+no loose water|wet|56 km/h|0.137 g|one inner wheel failed                                                                     hitch -0.46, rear +0.12 before, -0.36 most, angle 2 deg, 44 m; in the lane
+no loose water|wet|56 km/h|0.137 g|all house brakes failed                                                                    hitch -0.68, rear +0.12 before, -0.60 most, angle 2 deg, 80 m; OUT
+no loose water|wet|48 km/h|0.137 g|all brakes work                                                                            hitch -0.20, rear +0.09 before, -0.17 most, angle 2 deg, 28 m; in the lane
+no loose water|wet|48 km/h|0.137 g|one inner wheel failed                                                                     hitch -0.31, rear +0.09 before, -0.25 most, angle 3 deg, 32 m; in the lane
+no loose water|wet|48 km/h|0.137 g|all house brakes failed                                                                    hitch -0.49, rear +0.09 before, -0.43 most, angle 3 deg, 58 m; in the lane
+garden 33 kg (storage tanks lowered to 25 L)|dry|72 km/h|0.15 g|all brakes work                                               hitch -0.20, rear +0.15 before, +0.17 most, angle 1 deg, 37 m; in the lane
+garden 33 kg (storage tanks lowered to 25 L)|dry|72 km/h|0.15 g|one inner wheel failed                                        hitch -0.32, rear +0.15 before, -0.23 most, angle 2 deg, 43 m; in the lane
+garden 33 kg (storage tanks lowered to 25 L)|dry|72 km/h|0.15 g|all house brakes failed                                       hitch -0.52, rear +0.15 before, -0.44 most, angle 1 deg, 80 m; in the lane
+garden 33 kg (storage tanks lowered to 25 L)|dry|88 km/h|0.18 g|all brakes work                                               hitch -0.39, rear +0.20 before, -0.25 most, angle 1 deg, 57 m; in the lane
+garden 33 kg (storage tanks lowered to 25 L)|dry|88 km/h|0.18 g|one inner wheel failed                                        hitch -0.63, rear +0.20 before, -0.46 most, angle 2 deg, 65 m; OUT
+garden 33 kg (storage tanks lowered to 25 L)|dry|88 km/h|0.18 g|all house brakes failed                                       hitch -1.17, rear +0.20 before, -0.98 most, angle 1 deg, 121 m; OUT
+garden 33 kg (storage tanks lowered to 25 L)|wet|56 km/h|0.137 g|all brakes work                                              hitch -0.26, rear +0.12 before, -0.21 most, angle 2 deg, 39 m; in the lane
+garden 33 kg (storage tanks lowered to 25 L)|wet|56 km/h|0.137 g|one inner wheel failed                                       hitch -0.46, rear +0.12 before, -0.36 most, angle 2 deg, 44 m; in the lane
+garden 33 kg (storage tanks lowered to 25 L)|wet|56 km/h|0.137 g|all house brakes failed                                      hitch -0.68, rear +0.12 before, -0.59 most, angle 2 deg, 80 m; OUT
+garden 33 kg (storage tanks lowered to 25 L)|wet|48 km/h|0.137 g|all brakes work                                              hitch -0.19, rear +0.09 before, -0.17 most, angle 2 deg, 28 m; in the lane
+garden 33 kg (storage tanks lowered to 25 L)|wet|48 km/h|0.137 g|one inner wheel failed                                       hitch -0.31, rear +0.09 before, -0.25 most, angle 3 deg, 32 m; in the lane
+garden 33 kg (storage tanks lowered to 25 L)|wet|48 km/h|0.137 g|all house brakes failed                                      hitch -0.49, rear +0.09 before, -0.43 most, angle 3 deg, 58 m; in the lane
+garden 129 kg, as in normal use|dry|72 km/h|0.15 g|all brakes work                                                            hitch -0.20, rear +0.15 before, +0.17 most, angle 1 deg, 37 m; in the lane
+garden 129 kg, as in normal use|dry|72 km/h|0.15 g|one inner wheel failed                                                     hitch -0.32, rear +0.15 before, -0.23 most, angle 2 deg, 43 m; in the lane
+garden 129 kg, as in normal use|dry|72 km/h|0.15 g|all house brakes failed                                                    hitch -0.52, rear +0.15 before, -0.44 most, angle 1 deg, 80 m; in the lane
+garden 129 kg, as in normal use|dry|88 km/h|0.18 g|all brakes work                                                            hitch -0.38, rear +0.20 before, -0.25 most, angle 1 deg, 57 m; in the lane
+garden 129 kg, as in normal use|dry|88 km/h|0.18 g|one inner wheel failed                                                     hitch -0.63, rear +0.20 before, -0.46 most, angle 2 deg, 65 m; OUT
+garden 129 kg, as in normal use|dry|88 km/h|0.18 g|all house brakes failed                                                    hitch -1.16, rear +0.20 before, -0.97 most, angle 1 deg, 121 m; OUT
+garden 129 kg, as in normal use|wet|56 km/h|0.137 g|all brakes work                                                           hitch -0.26, rear +0.12 before, -0.21 most, angle 2 deg, 39 m; in the lane
+garden 129 kg, as in normal use|wet|56 km/h|0.137 g|one inner wheel failed                                                    hitch -0.46, rear +0.12 before, -0.36 most, angle 2 deg, 44 m; in the lane
+garden 129 kg, as in normal use|wet|56 km/h|0.137 g|all house brakes failed                                                   hitch -0.68, rear +0.12 before, -0.59 most, angle 2 deg, 80 m; OUT
+garden 129 kg, as in normal use|wet|48 km/h|0.137 g|all brakes work                                                           hitch -0.19, rear +0.09 before, -0.17 most, angle 2 deg, 28 m; in the lane
+garden 129 kg, as in normal use|wet|48 km/h|0.137 g|one inner wheel failed                                                    hitch -0.31, rear +0.09 before, -0.25 most, angle 3 deg, 32 m; in the lane
+garden 129 kg, as in normal use|wet|48 km/h|0.137 g|all house brakes failed                                                   hitch -0.49, rear +0.09 before, -0.43 most, angle 3 deg, 58 m; in the lane
+garden 33 kg and 30 kg in the drinking tank|dry|72 km/h|0.15 g|all brakes work                                                hitch -0.20, rear +0.15 before, +0.17 most, angle 1 deg, 38 m; in the lane
+garden 33 kg and 30 kg in the drinking tank|dry|72 km/h|0.15 g|one inner wheel failed                                         hitch -0.32, rear +0.15 before, -0.23 most, angle 2 deg, 43 m; in the lane
+garden 33 kg and 30 kg in the drinking tank|dry|72 km/h|0.15 g|all house brakes failed                                        hitch -0.53, rear +0.15 before, -0.44 most, angle 1 deg, 80 m; in the lane
+garden 33 kg and 30 kg in the drinking tank|dry|88 km/h|0.18 g|all brakes work                                                hitch -0.39, rear +0.20 before, -0.26 most, angle 1 deg, 57 m; in the lane
+garden 33 kg and 30 kg in the drinking tank|dry|88 km/h|0.18 g|one inner wheel failed                                         hitch -0.64, rear +0.20 before, -0.46 most, angle 2 deg, 65 m; OUT
+garden 33 kg and 30 kg in the drinking tank|dry|88 km/h|0.18 g|all house brakes failed                                        hitch -1.18, rear +0.20 before, -0.99 most, angle 1 deg, 121 m; OUT
+garden 33 kg and 30 kg in the drinking tank|wet|56 km/h|0.137 g|all brakes work                                               hitch -0.26, rear +0.12 before, -0.21 most, angle 2 deg, 39 m; in the lane
+garden 33 kg and 30 kg in the drinking tank|wet|56 km/h|0.137 g|one inner wheel failed                                        hitch -0.46, rear +0.12 before, -0.36 most, angle 2 deg, 44 m; in the lane
+garden 33 kg and 30 kg in the drinking tank|wet|56 km/h|0.137 g|all house brakes failed                                       hitch -0.68, rear +0.12 before, -0.60 most, angle 2 deg, 80 m; OUT
+garden 33 kg and 30 kg in the drinking tank|wet|48 km/h|0.137 g|all brakes work                                               hitch -0.20, rear +0.09 before, -0.17 most, angle 2 deg, 28 m; in the lane
+garden 33 kg and 30 kg in the drinking tank|wet|48 km/h|0.137 g|one inner wheel failed                                        hitch -0.31, rear +0.09 before, -0.25 most, angle 3 deg, 32 m; in the lane
+garden 33 kg and 30 kg in the drinking tank|wet|48 km/h|0.137 g|all house brakes failed                                       hitch -0.49, rear +0.09 before, -0.43 most, angle 3 deg, 58 m; in the lane
+waste tank as first drawn, 120 L|dry|72 km/h|0.15 g|all brakes work                                                           hitch -0.20, rear +0.15 before, +0.17 most, angle 1 deg, 38 m; in the lane
+waste tank as first drawn, 120 L|dry|72 km/h|0.15 g|one inner wheel failed                                                    hitch -0.31, rear +0.15 before, -0.22 most, angle 2 deg, 43 m; in the lane
+waste tank as first drawn, 120 L|dry|72 km/h|0.15 g|all house brakes failed                                                   hitch -0.50, rear +0.15 before, -0.42 most, angle 1 deg, 80 m; in the lane
+waste tank as first drawn, 120 L|dry|88 km/h|0.18 g|all brakes work                                                           hitch -0.38, rear +0.20 before, -0.25 most, angle 1 deg, 57 m; in the lane
+waste tank as first drawn, 120 L|dry|88 km/h|0.18 g|one inner wheel failed                                                    hitch -0.61, rear +0.20 before, -0.45 most, angle 2 deg, 65 m; OUT
+waste tank as first drawn, 120 L|dry|88 km/h|0.18 g|all house brakes failed                                                   hitch -1.11, rear +0.20 before, -0.93 most, angle 1 deg, 120 m; OUT
+waste tank as first drawn, 120 L|wet|56 km/h|0.137 g|all brakes work                                                          hitch -0.25, rear +0.12 before, -0.20 most, angle 2 deg, 39 m; in the lane
+waste tank as first drawn, 120 L|wet|56 km/h|0.137 g|one inner wheel failed                                                   hitch -0.45, rear +0.12 before, -0.35 most, angle 2 deg, 44 m; in the lane
+waste tank as first drawn, 120 L|wet|56 km/h|0.137 g|all house brakes failed                                                  hitch -0.66, rear +0.12 before, -0.57 most, angle 2 deg, 80 m; OUT
+waste tank as first drawn, 120 L|wet|48 km/h|0.137 g|all brakes work                                                          hitch -0.19, rear +0.09 before, -0.16 most, angle 2 deg, 28 m; in the lane
+waste tank as first drawn, 120 L|wet|48 km/h|0.137 g|one inner wheel failed                                                   hitch -0.30, rear +0.09 before, -0.25 most, angle 3 deg, 32 m; in the lane
+waste tank as first drawn, 120 L|wet|48 km/h|0.137 g|all house brakes failed                                                  hitch -0.47, rear +0.09 before, -0.41 most, angle 3 deg, 58 m; in the lane
+waste tank as first drawn, 120 L, a wall in the middle|dry|72 km/h|0.15 g|all brakes work                                     hitch -0.20, rear +0.15 before, +0.17 most, angle 1 deg, 38 m; in the lane
+waste tank as first drawn, 120 L, a wall in the middle|dry|72 km/h|0.15 g|one inner wheel failed                              hitch -0.31, rear +0.15 before, -0.23 most, angle 2 deg, 43 m; in the lane
+waste tank as first drawn, 120 L, a wall in the middle|dry|72 km/h|0.15 g|all house brakes failed                             hitch -0.51, rear +0.15 before, -0.43 most, angle 1 deg, 80 m; in the lane
+waste tank as first drawn, 120 L, a wall in the middle|dry|88 km/h|0.18 g|all brakes work                                     hitch -0.38, rear +0.20 before, -0.25 most, angle 1 deg, 57 m; in the lane
+waste tank as first drawn, 120 L, a wall in the middle|dry|88 km/h|0.18 g|one inner wheel failed                              hitch -0.62, rear +0.20 before, -0.45 most, angle 2 deg, 65 m; OUT
+waste tank as first drawn, 120 L, a wall in the middle|dry|88 km/h|0.18 g|all house brakes failed                             hitch -1.13, rear +0.20 before, -0.94 most, angle 1 deg, 120 m; OUT
+waste tank as first drawn, 120 L, a wall in the middle|wet|56 km/h|0.137 g|all brakes work                                    hitch -0.26, rear +0.12 before, -0.20 most, angle 2 deg, 39 m; in the lane
+waste tank as first drawn, 120 L, a wall in the middle|wet|56 km/h|0.137 g|one inner wheel failed                             hitch -0.46, rear +0.12 before, -0.35 most, angle 2 deg, 44 m; in the lane
+waste tank as first drawn, 120 L, a wall in the middle|wet|56 km/h|0.137 g|all house brakes failed                            hitch -0.67, rear +0.12 before, -0.58 most, angle 2 deg, 80 m; OUT
+waste tank as first drawn, 120 L, a wall in the middle|wet|48 km/h|0.137 g|all brakes work                                    hitch -0.19, rear +0.09 before, -0.17 most, angle 2 deg, 28 m; in the lane
+waste tank as first drawn, 120 L, a wall in the middle|wet|48 km/h|0.137 g|one inner wheel failed                             hitch -0.30, rear +0.09 before, -0.25 most, angle 3 deg, 32 m; in the lane
+waste tank as first drawn, 120 L, a wall in the middle|wet|48 km/h|0.137 g|all house brakes failed                            hitch -0.48, rear +0.09 before, -0.42 most, angle 3 deg, 58 m; in the lane
+all belongings at the front wall|dry|72 km/h|0.15 g|all brakes work                                                           hitch -0.19, rear +0.15 before, +0.17 most, angle 1 deg, 38 m; in the lane
+all belongings at the front wall|dry|72 km/h|0.15 g|one inner wheel failed                                                    hitch -0.28, rear +0.15 before, -0.21 most, angle 2 deg, 43 m; in the lane
+all belongings at the front wall|dry|72 km/h|0.15 g|all house brakes failed                                                   hitch -0.46, rear +0.15 before, -0.37 most, angle 1 deg, 77 m; in the lane
+all belongings at the front wall|dry|88 km/h|0.18 g|all brakes work                                                           hitch -0.36, rear +0.20 before, +0.24 most, angle 1 deg, 57 m; in the lane
+all belongings at the front wall|dry|88 km/h|0.18 g|one inner wheel failed                                                    hitch -0.54, rear +0.20 before, -0.40 most, angle 2 deg, 64 m; in the lane
+all belongings at the front wall|dry|88 km/h|0.18 g|all house brakes failed                                                   hitch -0.96, rear +0.20 before, -0.77 most, angle 1 deg, 115 m; OUT
+all belongings at the front wall|wet|56 km/h|0.137 g|all brakes work                                                          hitch -0.25, rear +0.12 before, -0.20 most, angle 2 deg, 39 m; in the lane
+all belongings at the front wall|wet|56 km/h|0.137 g|one inner wheel failed                                                   hitch -0.43, rear +0.12 before, -0.34 most, angle 2 deg, 44 m; in the lane
+all belongings at the front wall|wet|56 km/h|0.137 g|all house brakes failed                                                  hitch -0.61, rear +0.12 before, -0.52 most, angle 2 deg, 77 m; OUT
+all belongings at the front wall|wet|48 km/h|0.137 g|all brakes work                                                          hitch -0.19, rear +0.09 before, -0.16 most, angle 2 deg, 28 m; in the lane
+all belongings at the front wall|wet|48 km/h|0.137 g|one inner wheel failed                                                   hitch -0.29, rear +0.09 before, -0.24 most, angle 3 deg, 32 m; in the lane
+all belongings at the front wall|wet|48 km/h|0.137 g|all house brakes failed                                                  hitch -0.44, rear +0.09 before, -0.38 most, angle 3 deg, 56 m; in the lane
+truck with 358 kg more at the back|dry|72 km/h|0.15 g|all brakes work                                                         hitch -0.20, rear +0.15 before, +0.17 most, angle 1 deg, 38 m; in the lane
+truck with 358 kg more at the back|dry|72 km/h|0.15 g|one inner wheel failed                                                  hitch -0.29, rear +0.15 before, -0.22 most, angle 2 deg, 43 m; in the lane
+truck with 358 kg more at the back|dry|72 km/h|0.15 g|all house brakes failed                                                 hitch -0.49, rear +0.15 before, -0.40 most, angle 1 deg, 77 m; in the lane
+truck with 358 kg more at the back|dry|88 km/h|0.18 g|all brakes work                                                         hitch -0.39, rear +0.20 before, -0.25 most, angle 1 deg, 57 m; in the lane
+truck with 358 kg more at the back|dry|88 km/h|0.18 g|one inner wheel failed                                                  hitch -0.56, rear +0.20 before, -0.43 most, angle 2 deg, 64 m; OUT
+truck with 358 kg more at the back|dry|88 km/h|0.18 g|all house brakes failed                                                 hitch -1.07, rear +0.20 before, -0.88 most, angle 1 deg, 116 m; OUT
+truck with 358 kg more at the back|wet|56 km/h|0.137 g|all brakes work                                                        hitch -0.26, rear +0.12 before, -0.20 most, angle 2 deg, 39 m; in the lane
+truck with 358 kg more at the back|wet|56 km/h|0.137 g|one inner wheel failed                                                 hitch -0.43, rear +0.12 before, -0.34 most, angle 2 deg, 44 m; in the lane
+truck with 358 kg more at the back|wet|56 km/h|0.137 g|all house brakes failed                                                hitch -0.63, rear +0.12 before, -0.55 most, angle 2 deg, 77 m; OUT
+truck with 358 kg more at the back|wet|48 km/h|0.137 g|all brakes work                                                        hitch -0.19, rear +0.09 before, -0.16 most, angle 2 deg, 28 m; in the lane
+truck with 358 kg more at the back|wet|48 km/h|0.137 g|one inner wheel failed                                                 hitch -0.29, rear +0.09 before, -0.24 most, angle 3 deg, 32 m; in the lane
+truck with 358 kg more at the back|wet|48 km/h|0.137 g|all house brakes failed                                                hitch -0.44, rear +0.09 before, -0.39 most, angle 3 deg, 56 m; in the lane

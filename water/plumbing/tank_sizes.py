@@ -10,13 +10,16 @@ WARMERS = 12.0                                   # kg, heated covers of both dir
 DRINK_TRAY = 11.0                                # kg, tray, legs and straps of the drinking tank at 1,110 mm (supports.json); a third does not shrink. ASSUMED
 
 
+TODAY_FULL = T.drinking()["litres"]      # what today's tank could hold to its air gap; it is stopped at 200 L
+
+
 def one(drink=1110, front=640, rear=675, drink_wall=6):
     d = copy.deepcopy(D); w = d["water_tanks"]["drinking"]; w["x"][1] = w["x"][0] + drink; w["wall_mm"] = drink_wall
     for n, l in (("front", front), ("rear", rear)): d["used_tanks"][n]["box"][1] = d["used_tanks"][n]["box"][0] + l
     c = d["used_tanks"]["front"]["toilet_chamber"]; c["x"][1] = d["used_tanks"]["front"]["box"][1] - 35; keep = T.W, T.D; T.W, T.D = d["water_tanks"], d
     try: big = T.drinking()
     finally: T.W, T.D = keep
-    l = C.used_litres(d); full = big["litres"] / 223 * 200; share = lambda now, was, fixed: fixed + (1 - fixed) * now / was
+    l = C.used_litres(d); full = big["litres"] / TODAY_FULL * 200; share = lambda now, was, fixed: fixed + (1 - fixed) * now / was
     kf, kr = P.shell_kg(d["used_tanks"]["front"]), P.shell_kg(d["used_tanks"]["rear"]); tf = P.slung(kf, d["used_tanks"]["front"]["box"], 5, l["front, toilet"] + l["front, grey"])["kg"]; tr = P.slung(kr, d["used_tanks"]["rear"]["box"], 4, l["rear, kitchen"])["kg"]
     area, area0 = front * 1380 + rear * 1223, 640 * 1380 + 675 * 1223
     kg = dict(drinking=big["kg"], drinking_tray=round(DRINK_TRAY * share(drink, 1110, 1 / 3), 1), front=kf, front_tray=tf, rear=kr, rear_tray=tr, warmers=round(WARMERS * share(area, area0, .5), 1))

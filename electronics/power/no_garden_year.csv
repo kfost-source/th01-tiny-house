@@ -1,0 +1,31 @@
+design,roof,city,roof_kwh_day,load_kwh_day,outside_kwh_year,outside_days_year,thrown_away_kwh_day
+today's design,even split,Denver,9.9,13.5,1714,356,0.6
+today's design,even split,Minneapolis,7.7,14.9,2809,361,0.1
+today's design,even split,Seattle,7.3,12.4,2130,345,0.4
+today's design,even split,Phoenix,11.8,15.9,1799,364,0.3
+today's design,even split,Atlanta,9.1,14.3,2089,362,0.0
+today's design,third pair to the emptier half,Denver,9.9,13.5,1509,278,0.1
+today's design,third pair to the emptier half,Minneapolis,7.7,14.9,2763,332,0.0
+today's design,third pair to the emptier half,Seattle,7.3,12.4,2034,280,0.1
+today's design,third pair to the emptier half,Phoenix,11.8,15.9,1690,315,0.0
+today's design,third pair to the emptier half,Atlanta,9.1,14.3,2073,340,0.0
+with the savings,even split,Denver,9.9,11.0,1064,259,1.4
+with the savings,even split,Minneapolis,7.7,12.5,2041,313,0.4
+with the savings,even split,Seattle,7.3,10.0,1409,259,0.8
+with the savings,even split,Phoenix,11.8,13.0,922,300,0.8
+with the savings,even split,Atlanta,9.1,11.7,1190,324,0.2
+with the savings,third pair to the emptier half,Denver,9.9,11.0,879,157,0.9
+with the savings,third pair to the emptier half,Minneapolis,7.7,12.5,1935,256,0.2
+with the savings,third pair to the emptier half,Seattle,7.3,10.0,1367,226,0.7
+with the savings,third pair to the emptier half,Phoenix,11.8,13.0,823,244,0.5
+with the savings,third pair to the emptier half,Atlanta,9.1,11.7,1141,273,0.1
+off-grid mode,even split,Denver,9.9,9.8,764,166,1.8
+off-grid mode,even split,Minneapolis,7.7,11.3,1656,226,0.6
+off-grid mode,even split,Seattle,7.3,8.8,1103,209,1.2
+off-grid mode,even split,Phoenix,11.8,11.6,501,236,1.1
+off-grid mode,even split,Atlanta,9.1,10.4,743,230,0.3
+off-grid mode,third pair to the emptier half,Denver,9.9,9.8,692,137,1.6
+off-grid mode,third pair to the emptier half,Minneapolis,7.7,11.3,1603,196,0.5
+off-grid mode,third pair to the emptier half,Seattle,7.3,8.8,1097,201,1.1
+off-grid mode,third pair to the emptier half,Phoenix,11.8,11.6,453,180,1.0
+off-grid mode,third pair to the emptier half,Atlanta,9.1,10.4,723,210,0.3

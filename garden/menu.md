@@ -37,13 +37,13 @@ Breakfast every day: oats with sunflower seed, and bought milk or soy drink and 
 | Tue | Chickpea and cucumber bowl | Chard and lentil stew, rice | Chard and lentil stew, rice |
 | Wed | Oat flatbread, mushroom spread, salad | Fried rice with greens | Oat flatbread with mushroom spread; fried rice with shoots |
 | Thu | Tomato, basil and chickpea salad | Mushroom and lentil bake with potato | Mushroom and chickpea bake with basil |
-| Fri | Lettuce rolls with shoots and cucumber | Chickpea curry with chard | Lettuce rolls with chickpeas; chickpea curry with chard |
+| Fri | Lettuce rolls with cooked shoots and cucumber | Chickpea curry with chard | Lettuce rolls with chickpeas; chickpea curry with chard |
 | Sat | Cucumber and sunflower seed salad | Mushroom steaks, rice, cooked beans | Mushroom steaks, rice, shoots |
 | Sun | Oat pancakes with greens and tomato | Mushroom soup with lentils | Oat pancakes with salad; mushroom soup with lentils |
 
 **214 g of mushrooms a day for two is a lot.** Seven of the fourteen meals are built on them, and seven on lettuce.
 
-**Raw lettuce in seven meals counts on clean tests of the leaf loop.** Until then, and always for pregnant women, small children, older people and anyone with a weak immune system, all leaves are cooked.
+**Shoots are always cooked.** **Raw lettuce in seven meals, and raw cucumber and tomato, count on clean tests of their loop.** Until then, and always for pregnant women, small children, older people and anyone with a weak immune system, all leaves are cooked.
 
 **Radish, beet and the white of green onions stand in nutrient water, so they are cooked,** also where the table says salad ([loop hygiene](loop-hygiene.md)).
 

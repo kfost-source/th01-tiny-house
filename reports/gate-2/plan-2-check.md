@@ -33,9 +33,9 @@ It stays a bed to crawl into. **Somebody with a bad knee or back should try it a
 
 ## Skylight: 1.74 instead of 2.00 m²
 
-**For Kurt in one sentence:** you would hardly see the difference indoors, about 5% less daylight on a grey day, while the plants right under it lose up to 13% of what comes from above.
+**Corrected 2026-12-25, my first figure of about 5% was too low.** Layout's hours for both sizes (66 and 73%) are withdrawn, because its model drew the garden front as a wall; a new run is coming. The interior's own runs give about 6% less light at the darkest places and about 10% on average (`room-light.md`). The plants right under it lose up to 13% of what comes from above.
 
-A rough sum: a square metre of roof glass counted 1.0 and of wall glass 0.4 on a grey day (ASSUMED), all windows as drawn. The daylight simulation was not run again, and the kitchen window's loss (point 4), about as much again, comes on top. More panels or weight for 0.26 m² are not worth it.
+The first, rough sum: a square metre of roof glass counted 1.0 and of wall glass 0.4 on a grey day (ASSUMED), all windows as drawn. The daylight simulation was not run again, and the kitchen window's loss (point 4), about as much again, comes on top. More panels or weight for 0.26 m² are not worth it.
 
 ## If the shelf over the bath goes
 

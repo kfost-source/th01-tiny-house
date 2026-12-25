@@ -30,6 +30,12 @@ def test_the_choice_against_the_rule():
     assert "SAF-08 stays **not shown**" in (ROOT / "decisions/DEC-044.md").read_text(encoding="utf-8")
 
 
+def test_counting_figures_and_room_beside_the_skylight():
+    s = M.closed(M.LINES); n = M.panel_holds_pa(s) / 1.5; one = M.panel_holds_pa(2 * s) / 1.5
+    assert n / Q == pytest.approx(2.05, abs=0.01) and n / UP == pytest.approx(1.39, abs=0.01) and "**Count with 2.05 at the measured wind factor and 1.39" in TEXT and f"counting figures are {one / Q:.2f} and {one / UP:.2f}" in TEXT
+    free = 2420 - 1267; need = M.P["width"] * 1000 + 2 * 45; assert free == 1153 and need - free == pytest.approx(30, abs=1) and "**30 mm are missing;**" in TEXT
+
+
 def test_report_quotes_the_script():
     s = M.closed(M.LINES); kg = 6 * (M.mount_kg() + M.P["kg"]); f, t, w = M.wire(Q, M.WIRE["every"])
     for x in (f"**{M.panel_holds_pa(s) / Q:.2f}**", f"**{M.panel_holds_pa(s) / UP:.2f}**", f"{s * 1000:.0f} mm", f"**{kg:.0f} kg with their mounts", f"{t:.1f} kN of pull, {w:.1f} on", "**{:.0f} °C** | **{:.0f} °C**".format(*M.temps())): assert x in TEXT, x

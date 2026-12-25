@@ -1,6 +1,6 @@
 # Loading plan for moving day (2026-12-25)
 
-**Result: on paper nearly everything has a place, the spare wheel included. NOT the house anchors: 48 or 60 inch ones are 1.22 or 1.52 m long, their place is 0.85 m. The push pole and the driver's bar of the pull test have none either. The rest fits, with nothing hard behind people and no kilogram more in the house, if the two window ladders ride on a rack over the truck's cab.** Hard things lie in the bed of an 8 ft truck, under a limit of 43 cm. In the cab, bench in, ride six soft bags of 7 kg and 12 L of sealed water in soft pouches. Only two people travel. Nothing was tried; most sizes are ASSUMED.
+**Result: on paper nearly everything has a place, the spare wheel included. The push pole and the driver's bar of the pull test have no place yet. **The house anchors do not ride along** (coordinator, 2026-12-25, provisional): they are 1.22 or 1.52 m long and fit nowhere, so each place keeps its own set with its side plates. The rest fits, with nothing hard behind people and no kilogram more in the house, if the two window ladders ride on a rack over the truck's cab.** Hard things lie in the bed of an 8 ft truck, under a limit of 43 cm. In the cab, bench in, ride six soft bags of 7 kg and 12 L of sealed water in soft pouches. Only two people travel. Nothing was tried; most sizes are ASSUMED.
 
 **What stops a real moving day:**
 
@@ -11,13 +11,13 @@
 
 Script and numbers: `sim/loading/` (`plan.yaml`, `loading.py`, `results.txt`). Owners' page: [Packing for moving day](../../handbook/routines/8-packing-the-truck.md).
 
-## In the truck: 488 kg (1,077 lb)
+## In the truck: 436 kg (962 lb)
 
 | What | kg | Label |
 | --- | --- | --- |
 | Belongings: 78 hard in the bed, 42 soft in the cab | 120 | the owner's choice; the split ASSUMED |
-| **Six** house anchors 34, battery driver with its bar 20, strap gear 23 | 77 | ASSUMED, build plan (`sim/service/anchors.yaml`, branch `gate4/anchor-stand-in-plan`). No model chosen |
-| **Test gear for the anchors:** six side plates 18, tripod 18, hoist, scale and tools 21 | 57 | ASSUMED, `reports/gate-4/anchor-stand.md`, branch `gate4/anchor-stand`. Nothing tried |
+| Battery driver with its bar 20, strap gear 23 | 43 | ASSUMED, build plan (`sim/service/anchors.yaml`, branch `gate4/anchor-stand-in-plan`). No model chosen |
+| **Test gear for the anchors:** tripod 18, hoist, scale and tools 21 | 39 | ASSUMED, `reports/gate-4/anchor-stand.md`, branch `gate4/anchor-stand`. Nothing tried |
 | Spare wheel of the house with its carrier | 44 | ASSUMED, DEC-015 |
 | Six closed boxes, 9 mm plywood | 31.5 | ASSUMED |
 | Table 11, two seats 10 | 21 | ASSUMED, interior list |
@@ -49,28 +49,28 @@ All CALCULATED from ASSUMED sizes; `sim/loading/` has the turn sums.
 **Still open for the rack:** a 2.50 m ladder on bars 0.7 m apart reaches over the windscreen, and wind lifts it there; its load must end 20 cm ahead of the cab's back wall, because house and cab come close when both tilt; the truck maker's limit for the roof was not found; lifting ladders of 11.6 kg to 2.1 m needs two people and a step; the ladders need two fixings each (SAF-08) that hold in wind at 55 mph.
 
 - **Chocks, pads and prop: 34 kg, not the 20 guessed.**
-- **Example on published figures, not a purchase tip:** Ford F-350 of 2025, single rear wheels, crew cab, 8 ft bed, 4x4, 7.3 l gas, basic trim, all-terrain tyres. Rating 11,900 lb, sticker 4,796 lb before options (SOURCED in `truck-and-licence.md`, pull request 50). With this load, two people 150 kg and hitch kit 60, that leaves 1,477 kg for the hitch load; our least sticker, now 4,300 lb, leaves 1,252 (CALCULATED). At the highest hitch load the pages allow, 1,225 kg, the need is about 4,240 lb, **so only 27 kg are left at 4,300. Two people of 100 kg need about 4,350 lb, more than that sticker. We propose 4,500 lb as the least.** The rear axle has its own part below. **We have seen no real label. Read the label and weigh the empty rear axle.**
-- **Tying down in the bed: not solved.** The load pulls with 3.0 kN at 0.8 g forward, 1.8 at 0.5 g sideways and **11.1 at 3 g upward;** with SAF-08's 1.5 that is 16.6 kN, held with any one fixing open (CALCULATED). Boxes B and C and the wheel would be bolted through the bed floor into its cross members, with rails on them for the rest; where that is allowed is a question for the truck's maker. The only cleat figures found are for a [Ford F-150](https://www.manualslib.com/manual/1236711/Ford-F-150.html?page=251): 275 lb between cleats straight across, 600 lb between cleats on a slant. Four cleats cannot hold it.
+- **Example on published figures, not a purchase tip:** Ford F-350 of 2025, single rear wheels, crew cab, 8 ft bed, 4x4, 7.3 l gas, basic trim, all-terrain tyres. Rating 11,900 lb, sticker 4,796 lb before options (SOURCED in `truck-and-licence.md`, pull request 50). With this load, two people 150 kg and hitch kit 60, that leaves 1,529 kg for the hitch load; our least sticker, now 4,300 lb, leaves 1,304 (CALCULATED). At the highest hitch load the pages allow, 1,225 kg, the need is about 4,125 lb, or 4,235 with two people of 100 kg. **4,500 lb is the least (coordinator, 2026-12-25).** It was set when anchors rode along; it now leaves about 170 kg to spare. The rear axle has its own part below. **We have seen no real label. Read the label and weigh the empty rear axle.**
+- **Tying down in the bed: not solved.** The load pulls with 2.5 kN at 0.8 g forward, 1.6 at 0.5 g sideways and **9.5 at 3 g upward;** with SAF-08's 1.5 that is 14.3 kN, held with any one fixing open (CALCULATED). Boxes B and C and the wheel would be bolted through the bed floor into its cross members, with rails on them for the rest; where that is allowed is a question for the truck's maker. The only cleat figures found are for a [Ford F-150](https://www.manualslib.com/manual/1236711/Ford-F-150.html?page=251): 275 lb between cleats straight across, 600 lb between cleats on a slant. Four cleats cannot hold it.
 - **How dense:** boxes A, B, D, E and F hold about 215 L inside beside the water can, so 78 kg must average 0.36 kg a litre (CALCULATED). Books and tins do, plates and pans do not (ASSUMED).
 - **Frost:** the 12 L reserve rides in the heated cab, as SAF-43 asks. The 8 L in the bed would freeze within half a day (ASSUMED): in frost leave that can empty.
 
 ## Does the rear axle stay within its rating?
 
-**Yes on paper for a bare truck, not shown for any real one. Single wheels: 1,225 kg on the ball, this load, two people and a full tank leave 223 to 566 lb. The diesel Ram is the tightest, and falls 4 lb short if its published empty weight leaves out the fuel. Nothing here was weighed.** The load adds 3,784 lb to the empty axle with each thing in its place; 4,007 if all of it counted there (CALCULATED, `sim/loading/`).
+**Yes on paper for a bare truck, not shown for any real one. Single wheels: 1,225 kg on the ball, this load, two people and a full tank leave 318 to 661 lb. The diesel Ram is the tightest: 91 lb if its published empty weight leaves out the fuel. Nothing here was weighed.** The load adds 3,689 lb to the empty axle with each thing in its place; 3,892 if all of it counted there (CALCULATED, `sim/loading/`).
 
 | Bare truck, crew cab, 8 ft bed, 4x4 | Rating less empty axle, lb | Left, lb | Left if the published weight leaves out the fuel |
 | --- | --- | --- | --- |
-| Ford F-350 2025, gas, larger tyres | 4,350 | 566 | 371 |
-| The same, diesel. Empty axle is a guess | 4,180 | 396 | 169 |
-| Chevrolet 3500 HD 2025, gas | 4,332 | 548 | 353 |
-| Ram 3500, gas | 4,094 | 310 | 115 |
-| Ram 3500, diesel | 4,007 | 223 | **-4** |
+| Ford F-350 2025, gas, larger tyres | 4,350 | 661 | 466 |
+| The same, diesel. Empty axle is a guess | 4,180 | 491 | 264 |
+| Chevrolet 3500 HD 2025, gas | 4,332 | 643 | 448 |
+| Ram 3500, gas | 4,094 | 405 | 210 |
+| Ram 3500, diesel | 4,007 | 318 | 91 |
 
 - **Fuel:** US rules count [a full tank in the curb weight](https://www.govinfo.gov/content/pkg/CFR-2022-title49-vol6/pdf/CFR-2022-title49-vol6-sec571-3.pdf). That the published axle weights follow this is not shown, so the last column takes a full 48 gallons off again.
 - **Not in the sums:** options (a bed liner, a toolbox, a richer trim), the push of a hard stop, a load that is not even left and right. Any 200 lb over the axle use up most of the Ram's reserve.
 - **Rating and empty weights** are SOURCED in `truck-and-licence.md` (pull request 50), partly from car listing sites. Ford's small tyres fail there.
-- **Rule for buying:** rating less the weighed empty rear axle, full tank, all options on. With this load the careful sum needs 4,007, so **the 4,000 of the legal study is no longer enough; we propose 4,100.** The gas Ram (4,094) then drops out too, unless the scale says otherwise; the diesel Ram is out. The scale decides.
-- **People** are counted with 75 kg each. Two of 100 kg add only 42 lb to the axle, but then the whole load is about 4,350 lb, more than the 4,300 of the legal study: see above. Use your real weights.
+- **Rule for buying:** rating less the weighed empty rear axle, full tank, all options on. With this load the careful sum needs 3,892; **4,100 is the rule (coordinator, 2026-12-25),** set when anchors rode along. By it the gas Ram (4,094) and the diesel Ram drop out, unless the scale says otherwise. The scale decides.
+- **People** are counted with 75 kg each. Two of 100 kg add only 42 lb to the axle, but then the whole load is about 4,235 lb. Use your real weights.
 
 ## In the cab: 54 kg, soft only
 
@@ -147,6 +147,6 @@ In the last case a socket pulls 6.0 kN out of the wall and the legs push 2.2 kN 
 4. **Rack over the cab:** the truck maker's roof limit; clearance to the house when both tilt. Trailer.
 5. **Tie points:** boxes bolted through the bed floor, and rated rails.
 6. **The cab:** try six bags in a real one.
-7. **Anchors:** six carried, because the house has places for only six (strap bracket study, branch `gate4/strap-bracket`; coordinator, 2026-12-25). Only two of the six work on today's frame. On wet, soft or steep ground nobody sleeps there. **Test gear for the pull test (57 kg) has a place on paper:** side plates on edge behind the anchors, the tripod's pads flat on box E with 17 mm to spare under the neck, hoist and tools in a new box G beside box C, the three tubes with the ladders on the rack. All sizes are guesses. It costs 47 kg of what the truck could carry.
+7. **Anchors:** none carried; six stay at each place, because the house has places for only six (strap bracket study, branch `gate4/strap-bracket`; coordinator, 2026-12-25). Only two of the six work on today's frame. On wet, soft or steep ground nobody sleeps there. **Test gear for the pull test (39 kg) has a place on paper:** the tripod's pads flat on box E with 17 mm to spare under the neck, hoist and tools in a new box G beside box C, the three tubes with the ladders on the rack. All sizes are guesses. It costs 47 kg of what the truck could carry.
 
 **Checked** by separate reviewers, twice. First: 10 findings, worst: a ladder sum that forgot the climbers' overhang, anchors nobody could take out. Second, of the corrected plan and the cab: 15 findings, worst: the prop packed while people still slept over it, the tie-down sum, hard things right behind the driver, chocks out of reach, sleeping after a broken-off hitching without ladders. All acted on. Third, of this newest layout: 12 findings, worst: the water reserve in a bed that can freeze, straps only after the neck covers the load, ladders tied before the prop was in. All acted on. Fourth, of the wheel comparison, the rack and the leaning ladder: 11 findings, worst: the ladder step tested only the foot, the table lay in the way of the wheel's bolt, no jack aboard. All acted on. **These last corrections were not reviewed again.**

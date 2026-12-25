@@ -4,12 +4,11 @@ Made by `python water/plumbing/tanks.py` from `plumbing.yaml`; do not edit here.
 
 | Tank | Outside | Litres to the stop | Of these | Water stands, mm | Stop | Lengthwise walls | Floor falls | Drain | Stays with 1° of lean, L | Empty tank, kg |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Front dirty tank | 640 x 1380 x 230 | **122** | toilet 33, grey 89 | 163 | 90% | 2, at y 945 and 1,300 | 2% across, 1% along | 3 in from the toilet, 1 1/2 in from the grey side | 1.4 | 16.7 |
-| Rear dirty tank | 675 x 1223 x 150 | **65** | kitchen 65 | 93 | 90% | 2, at y 860 and 1,290 | 2% across, 1% along | 1 1/2 in | 0.9 | 9.6 |
-| Drinking tank | 1110 x 498 x 350, and 1110 x 202 x 292 over the wheel cover | **223** | 200 wanted | 287 | 200 L | none counted | 1% to the drain corner | 38 mm, HV-101 and DV-101 | 2.3 | 16.9 |
+| Front dirty tank | 640 x 1380 x 240 | **122** | toilet 33, grey 89 | 163 | 90% | 4, at y 690, 945, 1,300, 1,510 | 4% across, 2% along | 3 in from the toilet, 1 1/2 in from the grey side | 0 | 18.1 |
+| Rear dirty tank | 660 x 1223 x 150 | **61** | kitchen 61 | 89 | 90% | 4, at y 741, 960, 1,189, 1,443 | 3% across, 1.5% along | 1 1/2 in | 0.3 | 10.0 |
+| Drinking tank | 1110 x 498 x 350, and 1110 x 202 x 292 over the wheel cover | **206** | 200 wanted | 309 | 200 L | 1, at y 264 | 3% both ways to the drain corner | 38 mm, HV-101 and DV-101 | 0.2 | 18.2 |
 
-- Two lengthwise walls in the drinking tank would weigh 2.8 kg; not counted, sway has not asked for them.
-- Dirty tanks, days: front, toilet 2.8, front, grey 2.8, rear, kitchen 3.1. The drinking water lasts 2.8.
+- Dirty tanks, days: front, toilet 2.8, front, grey 2.8, rear, kitchen 2.9. The drinking water lasts 2.8.
 
 ## Garden tanks: shapes open
 

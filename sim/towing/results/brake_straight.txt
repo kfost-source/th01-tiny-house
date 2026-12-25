@@ -1,0 +1,337 @@
+Straight wet road, 5,670 kg, truck tyres with a quarter more grip than the house's, truck with anti-lock, steering move of 0.01 rad as the brakes come on. Worst of 2 loads, 3 drivers and both weak sides: most that hitch and rear of the house leave the line, m (room 0.56), largest angle to the truck, longest stop, folded runs
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock works, 0.5 g                                hitch 0.40, rear 0.48, 2 deg, 74 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock works, 0.5 g                                hitch 0.29, rear 0.30, 1 deg, 49 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock works, 0.5 g                                hitch 0.18, rear 0.15, 1 deg, 29 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.5 g                               hitch 0.38, rear 0.21, 5 deg, 71 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.5 g                               hitch 0.27, rear 0.09, 3 deg, 47 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.5 g                               hitch 0.17, rear 0.06, 2 deg, 28 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.3 g                               hitch 0.39, rear 0.53, 3 deg, 77 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.3 g                               hitch 0.28, rear 0.31, 1 deg, 51 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.3 g                               hitch 0.18, rear 0.16, 1 deg, 30 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.2 g                               hitch 0.43, rear 0.54, 2 deg, 90 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.2 g                               hitch 0.31, rear 0.35, 1 deg, 60 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.2 g                               hitch 0.19, rear 0.18, 1 deg, 35 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.15 g                              hitch 0.44, rear 0.57, 2 deg, 99 m, folded 0 of 6
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.15 g                              hitch 0.32, rear 0.37, 2 deg, 65 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.15 g                              hitch 0.20, rear 0.19, 1 deg, 39 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.1 g                               hitch 0.46, rear 0.59, 2 deg, 109 m, folded 0 of 6
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.1 g                               hitch 0.34, rear 0.39, 2 deg, 72 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.1 g                               hitch 0.21, rear 0.21, 1 deg, 43 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|88|house brakes off                                      hitch 0.51, rear 0.66, 3 deg, 138 m, folded 0 of 6
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|72|house brakes off                                      hitch 0.37, rear 0.44, 2 deg, 91 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|same grip 0.4|56|house brakes off                                      hitch 0.23, rear 0.24, 1 deg, 54 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock works, 0.5 g                             hitch 1.27, rear 1.24, 3 deg, 110 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock works, 0.5 g                             hitch 0.93, rear 0.84, 2 deg, 73 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock works, 0.5 g                             hitch 0.62, rear 0.52, 1 deg, 44 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.5 g                            hitch 0.81, rear 1.76, 19 deg, 105 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.5 g                            hitch 0.67, rear 1.95, 21 deg, 70 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.5 g                            hitch 0.52, rear 1.37, 14 deg, 42 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.3 g                            hitch 1.31, rear 1.36, 6 deg, 111 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.3 g                            hitch 1.02, rear 0.91, 4 deg, 74 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.3 g                            hitch 0.68, rear 0.55, 2 deg, 44 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.2 g                            hitch 2.04, rear 2.05, 4 deg, 123 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.2 g                            hitch 1.55, rear 1.45, 2 deg, 82 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.2 g                            hitch 0.97, rear 0.83, 1 deg, 49 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.15 g                           hitch 2.33, rear 2.34, 4 deg, 136 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.15 g                           hitch 1.72, rear 1.69, 2 deg, 91 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.15 g                           hitch 1.12, rear 0.99, 1 deg, 54 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.1 g                            hitch 2.65, rear 2.67, 3 deg, 155 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.1 g                            hitch 1.86, rear 1.85, 2 deg, 103 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.1 g                            hitch 1.25, rear 1.15, 1 deg, 62 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|house brakes off                                   hitch 4.31, rear 4.35, 4 deg, 216 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|house brakes off                                   hitch 2.27, rear 2.29, 2 deg, 144 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|house brakes off                                   hitch 1.63, rear 1.61, 2 deg, 86 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock works, 0.5 g                      hitch 0.42, rear 0.57, 2 deg, 195 m, folded 0 of 6
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock works, 0.5 g                      hitch 0.33, rear 0.40, 1 deg, 130 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock works, 0.5 g                      hitch 0.22, rear 0.25, 1 deg, 77 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.5 g                     hitch 0.42, rear 0.57, 2 deg, 195 m, folded 0 of 6
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.5 g                     hitch 0.33, rear 0.40, 1 deg, 130 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.5 g                     hitch 0.22, rear 0.25, 1 deg, 77 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.3 g                     hitch 0.44, rear 0.60, 3 deg, 247 m, folded 0 of 6
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.3 g                     hitch 0.34, rear 0.42, 2 deg, 164 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.3 g                     hitch 0.23, rear 0.26, 1 deg, 98 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.2 g                     hitch 0.45, rear 0.61, 3 deg, 284 m, folded 0 of 6
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.2 g                     hitch 0.35, rear 0.44, 2 deg, 189 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.2 g                     hitch 0.24, rear 0.27, 1 deg, 113 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.15 g                    hitch 0.45, rear 0.62, 3 deg, 308 m, folded 0 of 6
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.15 g                    hitch 0.35, rear 0.44, 2 deg, 205 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.15 g                    hitch 0.24, rear 0.27, 1 deg, 122 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.1 g                     hitch 0.46, rear 0.62, 3 deg, 335 m, folded 0 of 6
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.1 g                     hitch 0.35, rear 0.45, 2 deg, 223 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.1 g                     hitch 0.25, rear 0.28, 1 deg, 133 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|house brakes off                            hitch 0.47, rear 0.64, 3 deg, 406 m, folded 0 of 6
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|house brakes off                            hitch 0.36, rear 0.46, 2 deg, 272 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|house brakes off                            hitch 0.25, rear 0.29, 1 deg, 162 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock works, 0.5 g                   hitch 0.42, rear 0.59, 3 deg, 195 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock works, 0.5 g                   hitch 0.32, rear 0.41, 2 deg, 130 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock works, 0.5 g                   hitch 0.22, rear 0.25, 1 deg, 77 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.5 g                  hitch 0.42, rear 0.61, 4 deg, 195 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.5 g                  hitch 0.32, rear 0.41, 2 deg, 130 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.5 g                  hitch 0.22, rear 0.25, 1 deg, 77 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.3 g                  hitch 0.44, rear 0.60, 3 deg, 247 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.3 g                  hitch 0.34, rear 0.43, 2 deg, 164 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.3 g                  hitch 0.23, rear 0.26, 1 deg, 98 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.2 g                  hitch 0.45, rear 0.62, 3 deg, 284 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.2 g                  hitch 0.35, rear 0.44, 2 deg, 189 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.2 g                  hitch 0.24, rear 0.27, 1 deg, 113 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.15 g                 hitch 0.45, rear 0.62, 3 deg, 308 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.15 g                 hitch 0.35, rear 0.44, 2 deg, 205 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.15 g                 hitch 0.24, rear 0.27, 1 deg, 122 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.1 g                  hitch 0.46, rear 0.64, 3 deg, 335 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.1 g                  hitch 0.35, rear 0.45, 2 deg, 223 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.1 g                  hitch 0.25, rear 0.28, 1 deg, 133 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|house brakes off                         hitch 0.47, rear 0.69, 3 deg, 406 m, folded 0 of 12
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|house brakes off                         hitch 0.36, rear 0.46, 2 deg, 272 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|house brakes off                         hitch 0.25, rear 0.29, 1 deg, 162 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|88|anti-lock works, 0.5 g                                               hitch 0.32, rear 0.38, 1 deg, 73 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|72|anti-lock works, 0.5 g                                               hitch 0.24, rear 0.25, 1 deg, 49 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|56|anti-lock works, 0.5 g                                               hitch 0.16, rear 0.14, 1 deg, 29 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.5 g                                              hitch 0.31, rear 0.15, 4 deg, 70 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.5 g                                              hitch 0.23, rear 0.08, 3 deg, 47 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.5 g                                              hitch 0.15, rear 0.05, 2 deg, 28 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.3 g                                              hitch 0.32, rear 0.41, 2 deg, 76 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.3 g                                              hitch 0.24, rear 0.26, 1 deg, 50 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.3 g                                              hitch 0.16, rear 0.14, 1 deg, 30 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.2 g                                              hitch 0.34, rear 0.43, 1 deg, 89 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.2 g                                              hitch 0.26, rear 0.29, 1 deg, 59 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.2 g                                              hitch 0.17, rear 0.16, 1 deg, 35 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.15 g                                             hitch 0.35, rear 0.45, 2 deg, 97 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.15 g                                             hitch 0.27, rear 0.30, 1 deg, 64 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.15 g                                             hitch 0.18, rear 0.17, 1 deg, 38 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.1 g                                              hitch 0.36, rear 0.47, 2 deg, 107 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.1 g                                              hitch 0.28, rear 0.32, 1 deg, 71 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.1 g                                              hitch 0.19, rear 0.18, 1 deg, 42 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|88|house brakes off                                                     hitch 0.39, rear 0.51, 2 deg, 134 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|72|house brakes off                                                     hitch 0.30, rear 0.35, 1 deg, 89 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|same grip 0.4|56|house brakes off                                                     hitch 0.20, rear 0.21, 1 deg, 53 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock works, 0.5 g                                            hitch 6.06, rear 3.86, 40 deg, 99 m, folded 2 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock works, 0.5 g                                            hitch 2.90, rear 2.61, 3 deg, 66 m, folded 0 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock works, 0.5 g                                            hitch 1.41, rear 1.02, 1 deg, 39 m, folded 0 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.5 g                                           hitch 2.98, rear 2.45, 40 deg, 93 m, folded 4 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.5 g                                           hitch 2.19, rear 2.56, 40 deg, 62 m, folded 1 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.5 g                                           hitch 1.22, rear 1.62, 20 deg, 37 m, folded 0 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.3 g                                           hitch 6.59, rear 1.87, 40 deg, 98 m, folded 1 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.3 g                                           hitch 2.84, rear 1.89, 25 deg, 65 m, folded 0 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.3 g                                           hitch 1.43, rear 0.96, 3 deg, 39 m, folded 0 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.2 g                                           hitch 3.69, rear 2.85, 40 deg, 109 m, folded 8 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.2 g                                           hitch 4.39, rear 3.95, 40 deg, 72 m, folded 3 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.2 g                                           hitch 2.10, rear 1.61, 2 deg, 43 m, folded 0 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.15 g                                          hitch 2.93, rear 3.09, 41 deg, 120 m, folded 8 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.15 g                                          hitch 5.63, rear 5.13, 41 deg, 80 m, folded 4 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.15 g                                          hitch 2.71, rear 2.18, 3 deg, 48 m, folded 0 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.1 g                                           hitch 5.28, rear 5.30, 41 deg, 135 m, folded 8 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.1 g                                           hitch 3.41, rear 2.56, 41 deg, 90 m, folded 6 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.1 g                                           hitch 3.94, rear 3.33, 3 deg, 54 m, folded 0 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|88|house brakes off                                                  hitch 2.56, rear 2.07, 41 deg, 180 m, folded 10 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|72|house brakes off                                                  hitch 3.02, rear 3.03, 41 deg, 120 m, folded 8 of 12
+gooseneck 1 m shorter|each wheel on its own|full pedal|grip 0.2 and 0.4|56|house brakes off                                                  hitch 3.87, rear 3.58, 41 deg, 72 m, folded 2 of 12
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock works, 0.5 g                                     hitch 0.42, rear 0.57, 2 deg, 195 m, folded 0 of 6
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock works, 0.5 g                                     hitch 0.33, rear 0.40, 1 deg, 130 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock works, 0.5 g                                     hitch 0.22, rear 0.25, 1 deg, 77 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.5 g                                    hitch 0.42, rear 0.57, 2 deg, 195 m, folded 0 of 6
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.5 g                                    hitch 0.33, rear 0.40, 1 deg, 130 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.5 g                                    hitch 0.22, rear 0.25, 1 deg, 77 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.3 g                                    hitch 0.44, rear 0.60, 3 deg, 247 m, folded 0 of 6
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.3 g                                    hitch 0.34, rear 0.42, 2 deg, 164 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.3 g                                    hitch 0.23, rear 0.26, 1 deg, 98 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.2 g                                    hitch 0.45, rear 0.61, 3 deg, 284 m, folded 0 of 6
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.2 g                                    hitch 0.35, rear 0.44, 2 deg, 189 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.2 g                                    hitch 0.24, rear 0.27, 1 deg, 113 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.15 g                                   hitch 0.45, rear 0.62, 3 deg, 308 m, folded 0 of 6
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.15 g                                   hitch 0.35, rear 0.44, 2 deg, 205 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.15 g                                   hitch 0.24, rear 0.27, 1 deg, 122 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.1 g                                    hitch 0.46, rear 0.62, 3 deg, 335 m, folded 0 of 6
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.1 g                                    hitch 0.35, rear 0.45, 2 deg, 223 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.1 g                                    hitch 0.25, rear 0.28, 1 deg, 133 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|house brakes off                                           hitch 0.47, rear 0.64, 3 deg, 406 m, folded 0 of 6
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|house brakes off                                           hitch 0.36, rear 0.46, 2 deg, 272 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|house brakes off                                           hitch 0.25, rear 0.29, 1 deg, 162 m, folded 0 of 6; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock works, 0.5 g                                  hitch 0.42, rear 0.59, 3 deg, 195 m, folded 0 of 12
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock works, 0.5 g                                  hitch 0.32, rear 0.41, 2 deg, 130 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock works, 0.5 g                                  hitch 0.22, rear 0.25, 1 deg, 77 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.5 g                                 hitch 0.42, rear 0.61, 4 deg, 195 m, folded 0 of 12
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.5 g                                 hitch 0.32, rear 0.41, 2 deg, 130 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.5 g                                 hitch 0.22, rear 0.25, 1 deg, 77 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.3 g                                 hitch 0.44, rear 0.60, 3 deg, 247 m, folded 0 of 12
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.3 g                                 hitch 0.34, rear 0.43, 2 deg, 164 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.3 g                                 hitch 0.23, rear 0.26, 1 deg, 98 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.2 g                                 hitch 0.45, rear 0.62, 3 deg, 284 m, folded 0 of 12
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.2 g                                 hitch 0.35, rear 0.44, 2 deg, 189 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.2 g                                 hitch 0.24, rear 0.27, 1 deg, 113 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.15 g                                hitch 0.45, rear 0.62, 3 deg, 308 m, folded 0 of 12
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.15 g                                hitch 0.35, rear 0.44, 2 deg, 205 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.15 g                                hitch 0.24, rear 0.27, 1 deg, 122 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.1 g                                 hitch 0.46, rear 0.64, 3 deg, 335 m, folded 0 of 12
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.1 g                                 hitch 0.35, rear 0.45, 2 deg, 223 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.1 g                                 hitch 0.25, rear 0.28, 1 deg, 133 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|house brakes off                                        hitch 0.47, rear 0.69, 3 deg, 406 m, folded 0 of 12
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|house brakes off                                        hitch 0.36, rear 0.46, 2 deg, 272 m, folded 0 of 12; kept lane
+gooseneck 1 m shorter|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|house brakes off                                        hitch 0.25, rear 0.29, 1 deg, 162 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock works, 0.5 g                     hitch 0.38, rear 0.42, 2 deg, 75 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock works, 0.5 g                     hitch 0.27, rear 0.26, 1 deg, 50 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock works, 0.5 g                     hitch 0.17, rear 0.12, 1 deg, 30 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.5 g                    hitch 0.36, rear 0.22, 3 deg, 71 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.5 g                    hitch 0.26, rear 0.09, 2 deg, 47 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.5 g                    hitch 0.16, rear 0.06, 1 deg, 28 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.3 g                    hitch 0.37, rear 0.43, 2 deg, 79 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.3 g                    hitch 0.27, rear 0.27, 2 deg, 52 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.3 g                    hitch 0.17, rear 0.13, 1 deg, 31 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.2 g                    hitch 0.41, rear 0.49, 2 deg, 94 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.2 g                    hitch 0.30, rear 0.31, 2 deg, 62 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.2 g                    hitch 0.19, rear 0.16, 1 deg, 37 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.15 g                   hitch 0.43, rear 0.52, 2 deg, 105 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.15 g                   hitch 0.32, rear 0.33, 2 deg, 69 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.15 g                   hitch 0.20, rear 0.18, 1 deg, 41 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|88|anti-lock failed, 0.1 g                    hitch 0.46, rear 0.56, 3 deg, 117 m, folded 0 of 6
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|72|anti-lock failed, 0.1 g                    hitch 0.34, rear 0.36, 2 deg, 77 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|56|anti-lock failed, 0.1 g                    hitch 0.22, rear 0.19, 1 deg, 46 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|88|house brakes off                           hitch 0.54, rear 0.75, 4 deg, 155 m, folded 0 of 6
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|72|house brakes off                           hitch 0.38, rear 0.42, 2 deg, 102 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|same grip 0.4|56|house brakes off                           hitch 0.24, rear 0.23, 2 deg, 60 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock works, 0.5 g                  hitch 0.50, rear 0.56, 2 deg, 111 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock works, 0.5 g                  hitch 0.38, rear 0.37, 2 deg, 74 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock works, 0.5 g                  hitch 0.26, rear 0.22, 1 deg, 44 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.5 g                 hitch 0.56, rear 1.75, 10 deg, 105 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.5 g                 hitch 0.32, rear 1.52, 9 deg, 70 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.5 g                 hitch 0.22, rear 1.00, 6 deg, 42 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.3 g                 hitch 0.76, rear 0.80, 3 deg, 113 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.3 g                 hitch 0.55, rear 0.54, 2 deg, 75 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.3 g                 hitch 0.40, rear 0.32, 2 deg, 45 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.2 g                 hitch 1.81, rear 1.83, 3 deg, 127 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.2 g                 hitch 1.43, rear 1.28, 2 deg, 84 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.2 g                 hitch 0.89, rear 0.70, 1 deg, 50 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.15 g                hitch 2.07, rear 2.08, 3 deg, 143 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.15 g                hitch 1.62, rear 1.57, 2 deg, 95 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.15 g                hitch 1.06, rear 0.88, 2 deg, 57 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.1 g                 hitch 2.31, rear 2.33, 3 deg, 167 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.1 g                 hitch 1.76, rear 1.74, 2 deg, 111 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.1 g                 hitch 1.24, rear 1.08, 2 deg, 66 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|88|house brakes off                        hitch 3.16, rear 3.27, 6 deg, 248 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|72|house brakes off                        hitch 2.17, rear 2.18, 2 deg, 165 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|full pedal|grip 0.2 and 0.4|56|house brakes off                        hitch 1.61, rear 1.58, 2 deg, 99 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock works, 0.5 g           hitch 0.42, rear 0.55, 2 deg, 196 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock works, 0.5 g           hitch 0.33, rear 0.38, 2 deg, 130 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock works, 0.5 g           hitch 0.22, rear 0.22, 1 deg, 78 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.5 g          hitch 0.42, rear 0.55, 2 deg, 196 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.5 g          hitch 0.33, rear 0.38, 2 deg, 130 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.5 g          hitch 0.22, rear 0.22, 1 deg, 78 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.3 g          hitch 0.45, rear 0.58, 3 deg, 255 m, folded 0 of 6
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.3 g          hitch 0.34, rear 0.41, 2 deg, 169 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.3 g          hitch 0.24, rear 0.24, 1 deg, 101 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.2 g          hitch 0.46, rear 0.62, 3 deg, 300 m, folded 0 of 6
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.2 g          hitch 0.35, rear 0.42, 2 deg, 199 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.2 g          hitch 0.24, rear 0.25, 1 deg, 119 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.15 g         hitch 0.47, rear 0.66, 3 deg, 329 m, folded 0 of 6
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.15 g         hitch 0.36, rear 0.43, 2 deg, 219 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.15 g         hitch 0.25, rear 0.26, 1 deg, 130 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.1 g          hitch 0.47, rear 0.69, 3 deg, 364 m, folded 0 of 6
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.1 g          hitch 0.36, rear 0.44, 2 deg, 242 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.1 g          hitch 0.25, rear 0.27, 2 deg, 144 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|88|house brakes off                 hitch 0.49, rear 0.76, 3 deg, 441 m, folded 0 of 6
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|72|house brakes off                 hitch 0.37, rear 0.46, 2 deg, 308 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|same grip 0.4|56|house brakes off                 hitch 0.26, rear 0.28, 2 deg, 184 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock works, 0.5 g        hitch 0.42, rear 0.56, 3 deg, 196 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock works, 0.5 g        hitch 0.32, rear 0.38, 2 deg, 130 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock works, 0.5 g        hitch 0.22, rear 0.22, 1 deg, 78 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.5 g       hitch 0.42, rear 0.56, 3 deg, 196 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.5 g       hitch 0.32, rear 0.38, 2 deg, 130 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.5 g       hitch 0.22, rear 0.22, 1 deg, 78 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.3 g       hitch 0.45, rear 0.60, 3 deg, 255 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.3 g       hitch 0.34, rear 0.41, 2 deg, 169 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.3 g       hitch 0.24, rear 0.24, 1 deg, 101 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.2 g       hitch 0.46, rear 0.67, 3 deg, 300 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.2 g       hitch 0.35, rear 0.42, 2 deg, 199 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.2 g       hitch 0.24, rear 0.25, 1 deg, 119 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.15 g      hitch 0.47, rear 0.71, 3 deg, 329 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.15 g      hitch 0.36, rear 0.43, 2 deg, 219 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.15 g      hitch 0.25, rear 0.26, 1 deg, 130 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.1 g       hitch 0.47, rear 0.75, 3 deg, 364 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.1 g       hitch 0.36, rear 0.44, 2 deg, 242 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.1 g       hitch 0.25, rear 0.27, 1 deg, 144 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|house brakes off              hitch 0.50, rear 0.85, 4 deg, 441 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|house brakes off              hitch 0.37, rear 0.46, 2 deg, 308 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|rear axle braked for its weaker side|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|house brakes off              hitch 0.26, rear 0.28, 2 deg, 184 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|88|anti-lock works, 0.5 g                                    hitch 0.32, rear 0.35, 1 deg, 75 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|72|anti-lock works, 0.5 g                                    hitch 0.24, rear 0.22, 1 deg, 50 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|56|anti-lock works, 0.5 g                                    hitch 0.15, rear 0.11, 1 deg, 30 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.5 g                                   hitch 0.30, rear 0.17, 3 deg, 71 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.5 g                                   hitch 0.23, rear 0.08, 2 deg, 47 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.5 g                                   hitch 0.15, rear 0.05, 1 deg, 28 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.3 g                                   hitch 0.31, rear 0.36, 2 deg, 78 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.3 g                                   hitch 0.24, rear 0.23, 1 deg, 52 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.3 g                                   hitch 0.16, rear 0.12, 1 deg, 31 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.2 g                                   hitch 0.34, rear 0.40, 2 deg, 93 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.2 g                                   hitch 0.26, rear 0.26, 1 deg, 62 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.2 g                                   hitch 0.17, rear 0.15, 1 deg, 37 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.15 g                                  hitch 0.35, rear 0.43, 2 deg, 103 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.15 g                                  hitch 0.27, rear 0.28, 1 deg, 68 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.15 g                                  hitch 0.18, rear 0.16, 1 deg, 41 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|88|anti-lock failed, 0.1 g                                   hitch 0.37, rear 0.45, 2 deg, 115 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|72|anti-lock failed, 0.1 g                                   hitch 0.28, rear 0.30, 2 deg, 77 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|56|anti-lock failed, 0.1 g                                   hitch 0.19, rear 0.17, 1 deg, 46 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|88|house brakes off                                          hitch 0.41, rear 0.51, 2 deg, 151 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|72|house brakes off                                          hitch 0.31, rear 0.35, 2 deg, 100 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|same grip 0.4|56|house brakes off                                          hitch 0.21, rear 0.20, 1 deg, 60 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock works, 0.5 g                                 hitch 2.78, rear 2.59, 3 deg, 100 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock works, 0.5 g                                 hitch 1.99, rear 1.66, 2 deg, 67 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock works, 0.5 g                                 hitch 1.06, rear 0.63, 2 deg, 40 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.5 g                                hitch 1.63, rear 1.26, 17 deg, 94 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.5 g                                hitch 1.40, rear 1.65, 16 deg, 63 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.5 g                                hitch 0.86, rear 1.16, 10 deg, 38 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.3 g                                hitch 2.92, rear 2.90, 9 deg, 101 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.3 g                                hitch 2.21, rear 1.85, 3 deg, 67 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.3 g                                hitch 1.20, rear 0.68, 2 deg, 40 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.2 g                                hitch 8.68, rear 8.24, 40 deg, 113 m, folded 5 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.2 g                                hitch 9.04, rear 6.33, 40 deg, 75 m, folded 1 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.2 g                                hitch 2.03, rear 1.32, 3 deg, 45 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.15 g                               hitch 3.47, rear 3.40, 40 deg, 126 m, folded 7 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.15 g                               hitch 4.88, rear 4.33, 41 deg, 84 m, folded 3 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.15 g                               hitch 2.68, rear 1.90, 4 deg, 50 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|88|anti-lock failed, 0.1 g                                hitch 4.02, rear 4.07, 40 deg, 144 m, folded 8 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|72|anti-lock failed, 0.1 g                                hitch 9.97, rear 7.71, 40 deg, 96 m, folded 6 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|56|anti-lock failed, 0.1 g                                hitch 3.78, rear 2.94, 4 deg, 57 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|88|house brakes off                                       hitch 2.65, rear 2.17, 41 deg, 202 m, folded 10 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|72|house brakes off                                       hitch 3.90, rear 3.92, 40 deg, 135 m, folded 7 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|full pedal|grip 0.2 and 0.4|56|house brakes off                                       hitch 5.84, rear 5.31, 41 deg, 81 m, folded 2 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock works, 0.5 g                          hitch 0.42, rear 0.55, 2 deg, 196 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock works, 0.5 g                          hitch 0.33, rear 0.38, 2 deg, 130 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock works, 0.5 g                          hitch 0.22, rear 0.22, 1 deg, 78 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.5 g                         hitch 0.42, rear 0.55, 2 deg, 196 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.5 g                         hitch 0.33, rear 0.38, 2 deg, 130 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.5 g                         hitch 0.22, rear 0.22, 1 deg, 78 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.3 g                         hitch 0.45, rear 0.58, 3 deg, 255 m, folded 0 of 6
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.3 g                         hitch 0.34, rear 0.41, 2 deg, 169 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.3 g                         hitch 0.24, rear 0.24, 1 deg, 101 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.2 g                         hitch 0.46, rear 0.62, 3 deg, 300 m, folded 0 of 6
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.2 g                         hitch 0.35, rear 0.42, 2 deg, 199 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.2 g                         hitch 0.24, rear 0.25, 1 deg, 119 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.15 g                        hitch 0.47, rear 0.66, 3 deg, 329 m, folded 0 of 6
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.15 g                        hitch 0.36, rear 0.43, 2 deg, 219 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.15 g                        hitch 0.25, rear 0.26, 1 deg, 130 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|anti-lock failed, 0.1 g                         hitch 0.47, rear 0.69, 3 deg, 364 m, folded 0 of 6
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|anti-lock failed, 0.1 g                         hitch 0.36, rear 0.44, 2 deg, 242 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|anti-lock failed, 0.1 g                         hitch 0.25, rear 0.27, 2 deg, 144 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|88|house brakes off                                hitch 0.49, rear 0.76, 3 deg, 441 m, folded 0 of 6
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|72|house brakes off                                hitch 0.37, rear 0.46, 2 deg, 308 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|same grip 0.4|56|house brakes off                                hitch 0.26, rear 0.28, 2 deg, 184 m, folded 0 of 6; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock works, 0.5 g                       hitch 0.42, rear 0.56, 3 deg, 196 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock works, 0.5 g                       hitch 0.32, rear 0.38, 2 deg, 130 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock works, 0.5 g                       hitch 0.22, rear 0.22, 1 deg, 78 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.5 g                      hitch 0.42, rear 0.56, 3 deg, 196 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.5 g                      hitch 0.32, rear 0.38, 2 deg, 130 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.5 g                      hitch 0.22, rear 0.22, 1 deg, 78 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.3 g                      hitch 0.45, rear 0.60, 3 deg, 255 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.3 g                      hitch 0.34, rear 0.41, 2 deg, 169 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.3 g                      hitch 0.24, rear 0.24, 1 deg, 101 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.2 g                      hitch 0.46, rear 0.67, 3 deg, 300 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.2 g                      hitch 0.35, rear 0.42, 2 deg, 199 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.2 g                      hitch 0.24, rear 0.25, 1 deg, 119 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.15 g                     hitch 0.47, rear 0.71, 3 deg, 329 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.15 g                     hitch 0.36, rear 0.43, 2 deg, 219 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.15 g                     hitch 0.25, rear 0.26, 1 deg, 130 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|anti-lock failed, 0.1 g                      hitch 0.47, rear 0.75, 3 deg, 364 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|anti-lock failed, 0.1 g                      hitch 0.36, rear 0.44, 2 deg, 242 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|anti-lock failed, 0.1 g                      hitch 0.25, rear 0.27, 1 deg, 144 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|88|house brakes off                             hitch 0.50, rear 0.85, 4 deg, 441 m, folded 0 of 12
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|72|house brakes off                             hitch 0.37, rear 0.46, 2 deg, 308 m, folded 0 of 12; kept lane
+bumper-pull, tongue 0.5 m longer|each wheel on its own|gentle pedal, 0.15 g|grip 0.2 and 0.4|56|house brakes off                             hitch 0.26, rear 0.28, 2 deg, 184 m, folded 0 of 12; kept lane

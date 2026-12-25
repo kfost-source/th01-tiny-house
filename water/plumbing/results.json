@@ -175,16 +175,16 @@
  "used_tanks_l": {
   "front, toilet": 33,
   "front, grey": 89,
-  "rear, kitchen": 65
+  "rear, kitchen": 61
  },
  "used_tanks_days": {
   "front, toilet": 2.8,
   "front, grey": 2.8,
-  "rear, kitchen": 3.1
+  "rear, kitchen": 2.9
  },
  "used_tanks_held_back_l_one_degree": {
-  "front": 1.4,
-  "rear": 0.9
+  "front": 0,
+  "rear": 0.3
  },
  "pockets_l": 0.5,
  "smallest_bore_mm_that_empties": 5.1,

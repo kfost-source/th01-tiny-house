@@ -50,6 +50,9 @@ dcclamp:
 crimper:
     Name: "Crimp tools matched to the lugs, with dies"
     Description: "Common shop tool. Any good make."
+insulated:
+    Name: "Insulated tools rated 1,000 V"
+    Description: "Common shop tool. Any good make."
 gfci:
     Name: "Outlet and ground-fault tester"
     Description: "Common shop tool. Any good make."
