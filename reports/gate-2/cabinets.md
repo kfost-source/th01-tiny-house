@@ -8,8 +8,8 @@
 - **Use aluminium honeycomb, 15 mm with 0.5 mm skins.** Its boards hold 216 MJ against 1,645 for foam core (both soft figures), and a hinge screw in foam core fails when the other hinge is open.
 - **The plan is too light here.** Ten blocks have 118.5 kg in the plan; drawn and counted they come to about 132 kg. **Plan 14 kg more** unless furniture goes.
 - **Less furniture does what no board can:** cloth fronts, folding stools and crates save about 19 kg. The ten blocks then weigh about 113 kg, **5 kg under the plan.** That is the recommendation.
-- **Shower: about 26 kg instead of 53,** with a coat on the walls that are there anyway, an ABS tray and a roller door.
-- **Kitchen in one block of 1,200 mm: about 15 kg less,** not 30. An 80 L fridge saves 10 kg more.
+- **Shower: about 33 kg instead of 53,** with glass-fibre sheets on the walls that are there anyway, an ABS tray and a curtain that leaves the escape window free. Plan with 35.
+- **Kitchen in one block: book no saving.** 1,200 mm is 289 mm too long for the present plan. An 80 L fridge saves 10 kg.
 - Nothing of this is booked.
 - **Overhead cupboard: 11.7 kg.** Hob cupboard: 19.0 kg without worktop and hob.
 
@@ -27,6 +27,8 @@
 Heat is ASSUMED per m² of board. Glue and epoxy in the aluminium board's joints are left out; they may add some tens of MJ.
 
 **At home:** birch and foam core need normal wood tools. Aluminium needs a fine carbide blade, glue, rivets and epoxy nuts, and is slower: about 6 hours for the boards of both cupboards against 3.5 to 4.4 (ASSUMED).
+
+**Why still aluminium, although it is over the plan:** on the same cupboards it is 12.5 kg lighter than thin birch and only 3.4 kg heavier than foam core, has about an eighth of their heat, and keeps its hinges. It costs about $3,900 for 18.9 m² of board against $720 and $1,320, without waste. Birch 4 mm is lighter still, but too soft, and it burns. Weight alone would not justify the price; clothes beside the bed and a hob under a cupboard do.
 
 **Way back:** fire-retardant poplar plywood, 14 kg heavier. Foam core only if a maker shows a fire class for the whole board, and with hardwood under every hinge.
 
@@ -82,33 +84,45 @@ Its place may still move because of the kitchen fire study. Width, depth and hei
 
 **Not solved:** whether the panels can carry the power bay (about 3.4 kN at 3 g). They are not counted for it, so the 12 kg frame under the bay stays.
 
-## Kitchen as one block
+## Kitchen as one block: nothing booked
 
-- **Not in the present 876 mm.** Sink 400 and hob 300 leave 176 mm to prepare food, and the hob would sit beside the rear way out. It would save about 21 kg.
-- **Better: at least 1,200 mm in a row:** sink with a lid, 450 mm of worktop, hob at the end away from both ways out. About 15 kg less than two cupboards (CALCULATED from the drawn cupboard, by hand).
-- **Fridge:** the present 110 L one (593 x 558 x 772 mm, 30 kg) does not fit a 500 mm deep kitchen. An 80 L one is 475 x 528 x 640 mm and 20 kg (both SOURCED, Dometic). It needs 560 mm of depth or stands 30 mm proud.
-- **Goes with the hob:** hood, duct, overhead cupboard, steel sheet. **Loses its place:** the wall heater. **Stays:** the bay panel. About 10 kg of drawer space is lost.
+- **Not in the present 876 mm.** Sink 400 and hob 300 leave 176 mm to prepare food, and the hob would sit beside the rear way out.
+- **1,200 mm does not fit the present plan either.** Bay start 2,580 + power bay 1,185 + kitchen 1,200 is 4,965 mm, and the room ends at 4,676: **289 mm too long.** The bay must shrink or move, or the house must grow.
+- **It should be 1,300 mm.** Sink 400, worktop 450 and hob 300 are 1,150, without end panels. One small induction hob, the [Dometic CI 21](https://www.manualslib.com/manual/2011877/Dometic-Ci-21.html?page=6), asks for 120 mm free at its sides and back.
+- **The 15 kg were mostly lost drawers.** Drawer boxes, slides and latches are 8.3 kg of it. With the same storage the saving is about 7 kg. **Book none** until the row has a place and a cut list. Do not add it to the crates' 4 kg in the table above.
+- **Fridge:** the present 110 L one (593 x 558 x 772 mm, 30 kg) does not fit a 500 mm deep kitchen. An 80 L one is 475 x 528 x 640 mm and 20 kg (both SOURCED, Dometic; the reviewer could not confirm them). It needs 560 mm of depth.
+- The wall heater loses its place with the hob cupboard. Distance to the ways out can only be judged on a drawn plan.
 
-## Shower, about 26 kg instead of 53
+## Shower, about 33 kg instead of 53
 
-Two of its sides are the house wall and the step. Their glass-fibre skin is waterproof already, so panels on top of it are weight without use.
+The first version (26 kg: epoxy coat in the house, fixed partition, roller door) **failed its review.** The fixed partition cut across the bath window, which is a way out. The 914 mm roller door may not be cut to the 820 mm opening. The coat's solvent could have stayed above a health limit for weeks.
 
 | Part | kg | About $ |
 | --- | --- | --- |
-| Epoxy coat 0.25 mm and two thin top coats on 4.1 m² of wall and ceiling | 2.1 | 120 |
-| Partition to the basin, 15 mm aluminium honeycomb, same coat | 9.9 | 410 |
+| Smooth glass-fibre sheets 1.9 mm, glued on two walls and the ceiling, 4.1 m² | 12.9 | 200 |
+| Heavy curtain on the two open sides | 1.2 | 120 |
+| Ceiling rail, magnets, strap for the road | 1.3 | 120 |
 | [ABS tray 800 x 800 x 70, 4 mm](https://reimo.com/en/camping-shop/motorhome-caravan-sanitary-water-system-toilets/plastic-sinks-shower-trays/14011/shower-tray-800-x-800-mm-white) | 3.7 | 175 |
-| Foam and board bed under the whole tray | 1.5 | 30 |
-| [Roller door 36 x 67 in, 6 lb](https://recpro.com/rv-retractable-rolling-shower-door/) | 2.7 | 215 |
-| Side posts and sill | 1.2 | 60 |
-| Glass tape in the corners, sealant | 0.6 | 40 |
-| Tap, hose, drain, plate for a grab bar | 4.5 | 250 |
-| **Sum** | **26.2** | **1,300** |
+| Drained tray bed without wood | 2.0 | 60 |
+| Cover over the pipes at two walls | 3.0 | 80 |
+| Window reveal and edge trims | 1.2 | 80 |
+| Mixer with scald protection, hose, drain | 5.0 | 1,200 |
+| Grab bar on a bonded solid insert | 1.5 | 90 |
+| Hatch and leak sensor | 0.6 | 60 |
+| Elastic joints and tape | 0.8 | 90 |
+| **Sum** | **33.2** | **2,275** |
 
-- **Not cheap to the eye:** one seamless satin surface without panel joints, pale like the room, dark tap and drain. The roller door leaves the whole opening free.
-- **Waterproof on the road:** no joint relies on sealant alone. Glass tape is laid into the corners before the coat, the walls lap over the tray's rim, and the tray rests on foam over its full area so that it cannot flex and crack. The door is strapped for driving.
-- **If the coat fails its test:** 1.9 mm glass-fibre sheets with a US Class A paper on top, about 40 kg in all, still 13 kg less than planned.
-- **Open:** the coat has a high solvent content (340 g/L), so it needs weeks to air before anyone sleeps there. Its flame spread on our skin, standing hot water, scratches, and the tray's own weight (calculated) are not shown. The maker allows the top coat above the waterline only, so standing water must drain.
+Most weights are ASSUMED; **plan with 35 kg.** The curtain keeps the bath window free from both sides and gives back the room a partition takes: with the pipes at two walls 800 x 806 mm are left, so the 800 mm tray fits with only millimetres to spare. It must be drawn first.
+
+**The three questions**
+
+1. **Does a coat hold on the road?** On the flat skin yes: the skin stretches 0.42% at most, unfilled epoxy 3.4 to 4.5% (CALCULATED and SOURCED; the barrier coat's own figure was not found). Across a joint no: 0.1 mm of movement over a 0.25 mm film is 40%. So the sheets run past the step line in one piece, only bonded corners are taped, and the tray's rim stands up behind the sheet with an elastic joint of at least 5 mm. Tray and wall move about 3 mm against each other from cold to hot.
+2. **Does water get behind it?** It can, at rim, drain and screws, and it would not be seen or dry, because both wall skins are tight. So: no wood in the tray bed, a drained bed with sensor and hatch, solid sealed inserts at every hole, a 24 hour flood test, and again after a road test.
+3. **What does a coat give off?** Barrier coat and two top coats hold about 1.3 kg of solvent. If 5% of it leaves over four weeks, xylene stands near 0.6 mg/m³, about four times [Health Canada's long-term limit of 0.15](https://www.canada.ca/en/health-canada/services/publications/healthy-living/residential-indoor-air-quality-guidelines-xylenes.html); at 1% just under it (CALCULATED on ASSUMED shares). **No solvent coat inside the house.** The [sheets](https://www.buildsite.com/pdf/cranecomposites/Glasbord-Smooth-Panels-FSFM-Product-Data-1876012.pdf) are Class A and tested for low emissions; their glue must be solvent-free too. Air is measured before anyone sleeps there.
+
+- **Lighter later:** solvent-free epoxy, put on and cured in the workshop before the walls are joined, would save about another 11 kg (22 in all). Only after a test piece has been flexed and wetted.
+- **Not cheap to the eye:** two smooth satin walls without panel joints, pale like the room, and a heavy floor-long curtain in the room's cloth color.
+- **Open:** the curtain needs NFPA 701; water on the bath floor beside it; a wet barefoot rating for the tray, whose page claims only grooves; scald protection (SAF-18) is untested; the grab bar should hold 1,112 N and its insert is not designed.
 
 ## Rear glass door instead of the window
 
@@ -141,5 +155,5 @@ The wool would lift the rooms' storage from about 4 to about 5 times their air, 
 - **SOURCED:** bare board weights, foam-core screw value, birch price and flame spread, latch weight, slide rating.
 - **ASSUMED:** eight blocks from two drawn ones, all savings by leaving furniture out, weight of edges, joints, nuts, slides and hinges, foam-core price, all hours, heat of edge parts, screw values of two boards.
 - **CALCULATED:** cut lists, sums, road loads by hand. No stress model, no fatigue, no vibration.
-- **Checked** by a separate reviewer: 10 findings. They changed the weight sum, the drawers, the hood duct, the hinge check and the board variants. The corrections were tested, not reviewed again; kitchen and shower came later and are not reviewed.
+- **Checked** by a separate reviewer: 10 findings. They changed the weight sum, the drawers, the hood duct, the hinge check and the board variants. The corrections were tested, not reviewed again; kitchen and shower had their own review with ten findings, the worst being the blocked escape window; the reworked shower is not reviewed again.
 - **Files:** `interior/cabinets/` (`cabinets.yaml` inputs, `cabinets.py`, `cutlist.csv`, `results.txt`, `draw.py`), `tests/test_cabinets.py`.

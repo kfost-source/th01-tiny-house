@@ -71,7 +71,7 @@ def main():
         for n in C["cupboards"]: z = out[b][n]; P(f"   {n:18} {z['total']:5.1f} kg, board part {z['board_kg']} on {z['area']} m2 = {z['per_m2']} kg/m2 | " + ", ".join(f"{i} {v}" for i, v in z["kg"].items()) + f" | burns {z['heat_mj']} MJ | board ${z['board_usd']} | {z['hours']} h")
         P(f"   road, one fixing open: {out[b]['road']}")
     P("\nblock by block, aluminium honeycomb: plan, here, saved by sharing a neighbour's wall"); [P(f"   {n:22} {x['plan']:5} {x['kg']:5} {x['shared_saves']:5}") for n, x in out["aluminium honeycomb"]["house"]["rows"].items()]
-    s = C["shower"]; k, u = (sum(x[i] for x in s["parts"].values()) for i in (0, 1)); out["shower"] = dict(kg=round(k, 1), plan=s["plan"], saves=round(s["plan"] - k, 1), usd=u, with_sheets=round(k + 5.15 * s["sheets_instead_of_coat"], 1)); P(f"shower: {out['shower']}")
+    s = C["shower"]; k, u = (sum(x[i] for x in s["parts"].values()) for i in (0, 1)); out["shower"] = dict(kg=round(k, 1), plan=s["plan"], saves=round(s["plan"] - k, 1), usd=u, with_coat=round(k - 4.1 * s["coat_instead_of_sheets"], 1)); P(f"shower: {out['shower']}")
     lean = sum(C["lean"].values()); a = out["aluminium honeycomb"]["house"]; a["lean_saves"] = round(lean, 1); a["lean_kg"] = round(a["kg"] - lean, 1); P(f"less furniture saves {lean:.1f} kg: {a['lean_kg']} kg against {a['plan']} in the plan")
     (HERE / "results.json").write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8"); (HERE / "results.txt").write_text("\n".join(L) + "\n", encoding="utf-8"); print("\n".join(L))
     with open(HERE / "cutlist.csv", "w", newline="", encoding="utf-8") as f:

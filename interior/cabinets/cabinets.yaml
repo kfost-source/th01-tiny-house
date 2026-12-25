@@ -122,15 +122,18 @@ lean:                        # less furniture instead of lighter board, kg saved
   cloth front instead of the door, linen cabinet: 1.7
   two folding stools instead of two fixed seats: 8.6            # 14.6 to about 6
   lift-out crates instead of three drawers at the sink: 4.0
-shower:                      # 820 x 846 x 2,050; two sides are the house wall and the step, one is a partition, one is the door
+shower:                      # 820 x 846 x 2,050; two sides are house wall and step, the other two a curtain: the bath window is a way out
   plan: 53                   # 33 walls and pan at 4 kg/m2 on 8.3 m2, 20 frame, door, tap, drain: sim/weight/savings.yaml
   parts:                     # [kg, usd, how known]
-    waterproof coat on house walls and ceiling, 4.1 m2 at .5: [2.1, 120, "C from A: epoxy barrier 0.25 mm and two thin top coats; https://totalboat.com/cdn/shop/files/totalboat-totalprotect-tds-102224.pdf"]
-    partition, 1.73 m2 of 15 mm aluminium honeycomb, same coat: [9.9, 410, "C, 5.2 and .5 kg/m2"]
+    glass-fibre sheet 1.9 mm, glued, 4.1 m2 of wall and ceiling: [12.9, 200, "C at 1,500 kg/m3 (A) and .3 glue; https://www.buildsite.com/pdf/cranecomposites/Glasbord-Smooth-Panels-FSFM-Product-Data-1876012.pdf"]
+    curtain on two sides, 4 m2 of heavy cloth: [1.2, 120, A]
+    ceiling rail, magnets, strap: [1.3, 120, A]
     tray 800 x 800 x 70 of 4 mm ABS: [3.7, 175, "size, thickness and 149 EUR S, weight C at 1,040 kg/m3; https://reimo.com/en/camping-shop/motorhome-caravan-sanitary-water-system-toilets/plastic-sinks-shower-trays/14011/shower-tray-800-x-800-mm-white"]
-    foam and board bed under the tray: [1.5, 30, A]
-    roller door 36 x 67 in: [2.7, 215, "S, 6 lb and 214.95 USD; https://recpro.com/rv-retractable-rolling-shower-door/"]
-    side posts and sill: [1.2, 60, A]
-    glass tape in corners, sealant: [.6, 40, A]
-    tap, hose, hand shower, drain, plate for a grab bar: [4.5, 250, A]
-  sheets_instead_of_coat: 2.6      # kg/m2 more on 5.15 m2 with 1.9 mm FRP sheet and glue, A at 1,500 kg/m3
+    drained tray bed without wood: [2.0, 60, A]
+    cover over the pipes at two walls: [3.0, 80, A]
+    window reveal and edge trims: [1.2, 80, A]
+    mixer, hose, hand shower, drain: [5.0, 1200, "A; the valve alone about 770 GBP in the plumbing study"]
+    grab bar on a bonded solid insert: [1.5, 90, A]
+    hatch and leak sensor: [.6, 60, A]
+    elastic joints and tape: [.8, 90, A]
+  coat_instead_of_sheets: 2.65     # kg/m2 less on 4.1 m2: solvent-free epoxy at .5, only if applied and cured before assembly
