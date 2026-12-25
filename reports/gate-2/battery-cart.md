@@ -117,9 +117,9 @@ With the unit's case tied to the house frame, the cart on the lawn stands at the
 - A closed, insulating cover; plugs that cannot be touched or pulled under load; a Class T fuse at the battery.
 - A watch on the insulation that opens both poles at both ends.
 
-**The one way electrical finds worth drawing:** the whole 48 V side loses its tie to the frame and is watched; the first fault opens both poles at both ends. Its parts: about 22 kg a cart without the battery, $1,000 to 1,500 (guess). Three things can end it: the maker's rule about the case, the solar controllers, US rules.
+**The one way electrical finds worth drawing:** the whole 48 V side loses its tie to the frame and is watched; the first fault opens both poles at both ends. Its parts: about 22 kg and $1,000 to 1,500 a cart without the battery (guess), so with the rest about $14,000 to 16,000 in all. Three things can end it: the maker's rule about the case, the solar controllers, US rules.
 
-**Our sum, a guess, close to that:** cable about 13 kg a cart (electrical) instead of our 7, so 12 kg more; covers, rods and watch perhaps 5 kg and $1,000 to 2,000. **About 427 kg in all.** With isolating converters perhaps 25 kg and $3,000 to 6,000 more, and a few percent of all energy. None of it is in the 410 kg, the money or the hitch above.
+**Our sum, a guess, close to that:** cable about 13 kg a cart (electrical) instead of our 7, so 12 kg more; covers, rods and watch perhaps 5 kg. **About 427 kg in all.** With isolating converters perhaps 25 kg and $3,000 to 6,000 more, and a few percent of all energy. None of it is in the 410 kg, the money or the hitch above.
 
 ### Cold
 

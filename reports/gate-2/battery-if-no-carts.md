@@ -8,7 +8,7 @@
 | --- | --- | --- | --- | --- |
 | Battery | 32 kWh lithium | 4 AGM, 5.3 kWh, 4.2 usable | 8 AGM, 10.6 kWh, 8.4 usable | outdoor pack whose test shows one or two failed cells and little gas |
 | Weight; axles for the hitch (at most 1,225 kg, at least 18.8%) | 410 kg, 427 with earthing; about 5.38 m behind the pin | about 155 kg; not worked out | about 300 kg; about 5.55 m | unknown |
-| Money | $11,700 to 13,200 | [$1,183](https://invertersrus.com/product/victron-energy-12v-110ah-agm-deep-cycle-battery/), about $1,700 with box | $2,366, about $3,100 with box | nothing now |
+| Money | about $14,000 to 16,000 with the earthing parts (guess) | [$1,183](https://invertersrus.com/product/victron-energy-12v-110ah-agm-deep-cycle-battery/), about $1,700 with box | $2,366, about $3,100 with box | nothing now |
 | Work at a stop | 12 to 15 minutes each way | plug in | plug in | none |
 | Nights away from a hookup | yes, with 5 to 10 m of room | **no** | **no** | no, until then |
 | Outage: alarms, low fans, lights, pumps, controls | 72 h in strict saving | **39 h; 31 when aged; 30 with refrigerator** | **77 h; 62; 59** | none |
