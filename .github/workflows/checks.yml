@@ -10,5 +10,9 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with: {python-version: "3.12"}
-      - run: pip install pyyaml pytest
+      - run: pip install -r requirements.txt
       - run: python tools/rebuild.py --quick
+      - name: Weather unpacked, so that no test is skipped for lack of it
+        run: python reports/gate-0/budget_check.py > /dev/null
+      - name: Every test in one go, because some faults show only when the tests share one Python
+        run: python -m pytest -q -p no:cacheprovider -rs tests
