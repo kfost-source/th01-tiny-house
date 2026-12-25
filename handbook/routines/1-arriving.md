@@ -19,7 +19,7 @@
 
 - [ ] Knob to Arrival. Fill the drinking tank through the open funnel. <!-- controls, SAF-11 -->
 - [ ] Taps shut: 2-minute leak test. Look under sinks. <!-- controls, water -->
-- [ ] Then let the air out of the taps, and shut them. <!-- controls -->
+- [ ] Then let the air out of the taps. <!-- controls -->
 - [ ] No shower and no hot water until the green lamp is lit. 60 minutes at 60 °C (140 °F).† <!-- SAF-12, climate, M-48 -->
 
 **People**
