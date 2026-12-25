@@ -19,6 +19,7 @@
 | Storm warning, or gusts over 18 mph (8 m/s) forecast | To a solid building | 8 |
 | Strap or wind alarm, the house has moved, a tingle | Not by a window unless there is fire. Touch no metal | 8 |
 | Hot battery alarm | Garden, hot water, hob off. Louder alarm: out | 3 |
+| Acid in a drain or the dirty tank | Out, doors left open. Nobody goes back in, not even for somebody who collapsed | [Plant food](../routines/14-plant-food.md) |
 | Water on the floor | Keep away from anything electric | [Water page](../routines/11-water.md) |
 | Water smells, tastes or looks wrong | No tap | 7 |
 | On the road: the house sways, a tyre bursts | Grip the wheel firmly, small slow movements, foot slowly off the pedal | 10, read it before |
