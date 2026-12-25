@@ -15,4 +15,4 @@ def nights(city, limit):
 
 
 if __name__ == "__main__":
-    for c in ZONE: print(c, {t: nights(c, t) for t in (0, 10)})
+    for c in ZONE: print(c, {t: nights(c, t) for t in (0, 2, 10)})

@@ -2,7 +2,7 @@
 
 2026-12-25. **DRAFT on paper; nothing built, tested or shown to be safe.** Belongs to [the decision page](battery-decision.md). Sums: `sim/battery-box/hookup.py`, CALCULATED from ASSUMED loads.
 
-**Answer: not possible with the power system as designed today.** Every fan, pump, valve, lamp and controller hangs on the battery side. The two inverter/chargers and the solar controllers are built around a battery; as far as we know the maker does not allow them to run without one (from memory, **the manuals must still be read**). **It would take a different power system, and even that needs a small battery for people's safety.** So way 3 is really a smaller way 2, not a way of its own.
+**Answer: not possible with the power system as designed today.** Every fan, pump, valve, lamp and controller hangs on the battery side. The two inverter/chargers and the solar controllers are built around a battery. **No maker's rule was found that settles it.** In the maker's user forum the inverter is called ["not designed to run without a battery"](https://communityarchive.victronenergy.com/questions/102003/can-a-multiplus-ii-be-started-without-battery-conn.html); a [reply passed on there](https://community.victronenergy.com/t/running-multiplus-2-with-no-batteries/47818.md) says it may pass the post's power through, while others warn of voltage peaks when fans and pumps hang on the battery side. For the solar controllers users say the [same, with a risk of damage](https://community.victronenergy.com/t/can-mppt-function-without-a-battery/19948). The manuals are still to be read; electrical is looking. **It would take a different power system, and even that needs a small battery for people's safety.** So way 3 is really a smaller way 2, not a way of its own.
 
 ## What stops the moment the post fails
 
@@ -52,6 +52,6 @@ Otherwise a later battery means opening floor and walls:
 
 ## What this means for the choice
 
-**We advise treating it as two ways, not three: big batteries on carts, or a hookup with a lead battery.** Way 3 is not ruled out by physics; it is not designed, and it hangs on a maker's rule we have not read yet. It saves about $2,100 of batteries and 265 kg. It costs a second power design, more bought power and an empty solar roof, and it still needs a lead battery. **If way 2 fails its tests, this page is the way back.**
+**We advise treating it as two ways, not three: big batteries on carts, or a hookup with a lead battery.** Way 3 is not ruled out by physics; it is not designed, and the maker's own rule is still unread. It saves about $2,100 of batteries and 265 kg. It costs a second power design, more bought power and an empty solar roof, and it still needs a lead battery. **If way 2 fails its tests, this page is the way back.**
 
 **Checks:** one separate review, six findings, worked in: the small battery's loads were too low, the post is overloaded even without the hob, the frost drain exists only on paper. The corrections were not reviewed again. Electrical has not judged this page.
