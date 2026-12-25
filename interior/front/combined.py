@@ -73,7 +73,7 @@ class Front:
             for i, v in enumerate(self.spring):
                 m, n = 6 * a + i, 6 * b + i
                 self.k[m, m] += v; self.k[n, n] += v; self.k[m, n] -= v; self.k[n, m] -= v
-        self.fixed, self.moves = [], np.zeros((len(CASES), N)); self.bolts = []
+        self.fixed, self.moves = [], np.zeros((len(CASES), N)); self.bolts, self.bolt_post = [], []
         for i, n in enumerate(self.posts):
             self.fixed += [6 * n[0] + d for d in (0, 1, 5)]
             if lost != ("ceiling", i): self.fixed += [6 * n[-1] + d for d in (0, 1)]
@@ -82,7 +82,7 @@ class Front:
             for side in (-1, 1):      # an angle on each side of the post holds it down; its bolt line lies along the house, so the foot can tilt across it
                 if lost == ("bolt", i, side): continue
                 arm = np.zeros(N); arm[6 * n[0] + 2], arm[6 * n[0] + 4] = 1, -side * K["floor_bolt"]      # how far the post's foot rises at the bolt
-                self.k += angle * np.outer(arm, arm); self.bolts.append(angle * arm)
+                self.k += angle * np.outer(arm, arm); self.bolts.append(angle * arm); self.bolt_post.append(i)
         if foot: self.fixed.append(6 * self.beams[0][PARTS // 2] + 2); self.moves[CASES.index("foot"), self.fixed[-1]] = K["foot_moves"]
         self.free = [i for i in range(N) if i not in set(self.fixed)]
         self.inv = np.linalg.inv(self.k[np.ix_(self.free, self.free)])
@@ -136,6 +136,7 @@ class Front:
         fx, fy, fz, mx, my, mz = np.moveaxis(q, 2, 0)      # two plates, two bolts in each member; the plates take the other turns as a pair
         out["bolt_n"] = (np.hypot(fx / 4 + mz / wide / 2, fz / 4 + my / K["bolts_apart"] / 2 + mx / wide / 2) + fy / 4).max(axis=0)
         out["floor_bolt_pull_n"] = np.max([u @ b for b in self.bolts], axis=0)
+        for i, n in enumerate(("front", "rear")): out[f"{n}_post_pull_n"] = sum(u @ b for b, a in zip(self.bolts, self.bolt_post) if a == i)      # both bolts of a post at the same moment, up less down
         side = lambda n: np.hypot(r[:, 6 * n], r[:, 6 * n + 1])
         out["floor_sideways_n"], out["ceiling_sideways_n"] = (np.max([side(n[i]) for n in self.posts], axis=0) for i in (0, -1))
         if self.foot: out["middle_foot_n"] = np.abs(r[:, 6 * self.beams[0][PARTS // 2] + 2])

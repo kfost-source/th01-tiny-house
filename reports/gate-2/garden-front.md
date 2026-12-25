@@ -1,6 +1,6 @@
 # The garden's front: what holds the panes
 
-**2026-12-25. Shorter gooseneck, first floor plan. Proposal, part of DEC-043.** Sixth version: the leaves have an open air slot, asked for by the climate and garden threads; before that thicker posts, new feet and all road loads at once. Three separate reviews had 13, 13 and 12 findings. Hand sums only. Nothing was drawn in CAD, built or tested.
+**2026-12-25. Shorter gooseneck, first floor plan. Proposal, part of DEC-043.** Eighth version: closed up to the ceiling. Earlier: an open air slot in the leaves, asked for by the climate and garden threads; before that thicker posts, new feet and all road loads at once. Three separate reviews had 13, 13 and 12 findings. Hand sums only. Nothing was drawn in CAD, built or tested.
 
 ## Result
 
@@ -10,7 +10,8 @@
 - **Possible savings, not booked, about 4.5 kg:** the garden rack's own end frames carry the two leaves of the high shelves (3.0), and cloth instead of aluminium before the tanks (1.5, ASSUMED).
 - **On paper the frame holds all road loads at the same moment** with at least 1.8 times to yield where 1.5 is needed, 1.7 with one floor bolt gone and about the same with one post's head loose. The lowest part is the angle at a post's foot.
 - **Each floor bolt must hold 2.5 kN, 2.7 when its neighbour is gone,** factor included. The house's floor inserts are planned with an ASSUMED 3.0 kN that nobody has tested. No bolt goes through the floor (DEC-027).
-- **Not ready to build:** the floor plan has to make room (five points below), the opening above still needs climate's judgment, and nobody has seen this film beside plants.
+- **New: closed up to the ceiling** with three clear lift-out panels, a clear strip in the skylight's shaft and white sheets at both ends, 14.1 kg. The film needs fire's yes, because it gives off a poisonous gas when it burns.
+- **Not ready to build:** the floor plan has to make room (five points below), and nobody has seen this film beside plants.
 
 ![Garden front](../../interior/front/front.svg)
 
@@ -70,9 +71,61 @@ Heat per kilogram, most prices and small parts are ASSUMED. Beams, posts and sma
   - **A black shelf behind the slot is out.** It would have cut the measure to about 4, high case 18, but climate refuses it (2026-12-25): it would stand in the way of leaking gas. A light shield may come back only if a measurement in the dark asks for it, and only if 1,120 cm² stay free all along the gas's way.
   - **What is left: measure first, dim only if needed.** In the dark, with blind and strip in place, at the seats and at the pillow. If it comes out at the likely 9, nothing has to be done. In the high case of 26 the sun wall and shelf lamps would have to go down to about 35% from 19:00, floor gap counted, which costs about 12% of the day's lamp light, and the garden's lamps have no reserve to give it back (garden thread). Root tray lamps stop at 20:00 already.
 - **The rear end below the lower beam** (y 620 to 801) is to be closed gas-tight too, as the garden thread asks: about 0.3 kg of sheet, not in the parts list.
-- **Above: 1,141 cm²** between x 1,970 and 3,600: two sheets 70 mm apart, 70 mm free over the trough's back rim, which ends 228 mm above its underside, and 70 under the ceiling, overlapping by 115. The climate units' box shuts the rest.
-- **For the climate study to judge:** the upper opening lies above the trough, so leaking gas could turn back into the garden. And the blind's tube hangs under the trough, though behind its front edge where the slots pour. Its rule says nothing may be under the trough down to the floor.
-- **Light in the evening** would also pass through the skylight's well, which reaches 214 mm over the room side. The inner sheet runs up to the skylight's glass there, and the end pieces go to the ceiling. The leak was not calculated.
+- **Above: closed up to the ceiling** since 2026-12-25, because climate now needs it (told by the coordinator). The opening of 1,141 cm² with its two sheets is out. **That takes away the upper of the two openings on which the older leak sums rest;** climate has to run them again with slot and floor gap alone.
+
+## Closed up to the ceiling
+
+**Choice: three clear lift-out panels of the same film above the three leaves, two white metal sheets at the rear end and one over the entrance cupboard, 14.1 kg** (CALCULATED from partly ASSUMED parts, one tenth spare, `upper.py`). The old narrow pieces at both ends go (2.2 and 1.0), and so do the two sheets of the old opening (2.2, other line), so the house gains **about 9 kg. Floor plan 5 (f9ed123d) books 3:** film and frames alone, without rail, channels, strip in the shaft, locks and spare.
+
+| | A. Film in frames, 0.1 mm | B. Tempered glass 3 mm | C. Polycarbonate 2 mm |
+| --- | --- | --- | --- |
+| One panel | **1.1 kg** | 2.4 kg | 1.4 kg |
+| Fuel, panels and strip | 2 MJ | none if the strip is glass too | 72 MJ |
+| Near a fire | shrinks from about 150 °C, melts at about 260, **gives off hydrogen fluoride when it burns** | breaks and falls in crumbs | burns with smoke |
+| On a head | light | heavy, crumbs | light |
+| Verdict | **choice, if fire agrees** | **way back,** 3.9 kg more, strip not counted | no |
+
+- **How the film burns:** Class A in the US test, as its seller prints it. A [2026 study](https://mdpi-res.com/d_attachment/applsci/applsci-16-06582/article_deploy/applsci-16-06582-v2.pdf?version=1783655464) gives softening and shrinking from 150 to 200 °C, melting at 260 to 280, little smoke, and says that burning ETFE sets hydrogen fluoride free, without an amount (SOURCED, read as a summary).
+- **The amount matters, and it was missing on this page until now.** The new film weighs 169 g, 57 of them in the skylight's shaft. If 2% of it burned up completely, the gas would reach 95 ppm in the rooms' 24 m³, a level that disables within ten minutes (CALCULATED, worst case: all fluorine turns into gas, no air change). **The three leaves below hold a little more than twice as much.** Hot smoke gathers first at the ceiling, where the new panels are. Against it: film that shrinks out of the heat burns little, and people should be out before the ceiling is that hot. **Nobody has shown that. Fire has to say yes to film or ask for glass, above and below.**
+- **Film good enough, or a thin rigid sheet?** Film is good enough for weight, light, tightness and the road. Rigid plastic gains nothing and burns. **Only fire can turn it, and then to glass, not to plastic.**
+- **Both ends: no film,** 1 mm aluminium with folded edges, warm white. It gives no fuel and is no fire barrier. **It does not take the film away from the hob:** the last panel is as near to the pan as the rear end, about 1.0 to 1.1 m. If fire wants only a part changed, the rear panel and the rear leaf come first.
+
+### How it looks and works
+
+| Part | Detail |
+| --- | --- |
+| Three panels | 661 x 399 mm, frame as the leaves, **their uprights in line with the leaves below.** So it reads as one tall window with a line at 1,955 mm |
+| Rail | square tube 1 x 1/16 in between the posts, z 2,372 to 2,397, under the sleeves at their heads. It moves with the front, not with the ceiling. 6.9 times to yield on the road, sags 2 mm |
+| Upper channel | hangs under the rail, 31 deep and 23 wide inside. It holds the panel by 15 mm, 16 stay free above |
+| Lower channel | 10 mm deep, on the upper beam; holes let drops run back into the garden. Soft strips in both stop the rattle |
+| **Taking one out** | blind up, pull two pins, lift 12 mm, swing the foot toward you (needs 20 of the 23 mm), lower. Grip at 1.97 m, so most people need the 200 mm step. A short cord on each side holds the panel until it is unhooked. **Only a mock-up shows whether it goes easily** |
+| **On the road** | panels stay in. A jump pushes one up with 50 N, factor included; two spring pins as on the leaves (650 N each) hold it. Six pins more on the departure list, and a look at twelve turn catches |
+| **Skylight's shaft** | **the panel itself does not reach up into it, a fixed strip does:** clear film from the rail to the skylight's glass, z 2,397 to 2,562, x 1,714 to 3,538, clamped to a light bar at the skylight's frame, with a loose fold of 15 mm. Reason: the front moves on the road and the roof does not go with it; a rigid piece would need a gap there. It never has to come out for the vines. The bar needs the skylight thread's yes. Beside the shaft a brush closes the last 43 mm |
+| Rear end | two sheets one above the other, x 3,605 to 3,620, y 0 to 804, z 1,250 to 1,955 and 1,955 to 2,440, joint in line with the front's. Foot in a channel, four captive turn catches each, no lifting needed. Hoses and cables pass below z 1,250. The frame before the high shelves (x 3,613 on) has to start behind them, at x 3,656 |
+| Entrance end | one sheet over the cupboard, x 1,562 to 1,574, y 0 to 804, z 1,990 to 2,440, the same way |
+| Blind | tube on brackets at the posts' heads, z 2,375 to 2,435; covers panels and leaves. About 0.5 kg more cloth |
+
+**The front's frame still holds all road loads at once** with panels, rail and the higher blind on it: 1.8 times to yield, 1.7 with one floor bolt gone, 1.8 with one post's head loose (1.5 needed). The floor bolts pull 2.5 and 2.7 kN as before. With a loose head the front moves up to 169 mm, and the panels can fall out: those bolts stay on the check list. The tables below are for the front without the panels.
+
+### What it costs in light
+
+**About 13% less light in the room where it is darkest, 16% in the middle,** against an open top (SIMULATED like `room-light.md`, floor plan 4 with our white paints, climate units in the rear). Of the skylight's opening 78% lies over the garden, and its light has to pass the panels to reach the aisle.
+
+| | Darkest places | Middle |
+| --- | --- | --- |
+| Clear strip in the shaft, white rear end | **-13%** | -16% |
+| Clear strip, clear rear end | -12% | -17% |
+| White strip in the shaft | -22% | -29% |
+
+So the strip has to be clear, and a clear rear end gains nothing. **This eats most of the 18% that the three paints give.** Layout's sum of bright hours has to include the panels.
+
+### For others to decide
+
+1. **Fire: film or glass,** above and below, see the amount above.
+2. **Fire: smoke alarm and heat sensor inside the garden.** The open top used to let smoke from lamps and pumps out into the room. Closed, the room's alarm hears of it late.
+3. **Climate: slot and floor gap are now the only openings.** No climate unit hangs in the garden in floor plan 5; if one comes back, it has neither its free space (120 mm at each side) nor an upper way out for a leak.
+4. **Garden: the high shelves behind the rear end** no longer share the garden's air.
+5. **Evening light:** the blind covers the panels, not the strip in the skylight's well, about 0.33 m². The limit of 10 was not shown before and is less likely now. Measure; in reserve a flap of blind cloth, 0.2 kg.
 
 ## On the road
 
@@ -103,9 +156,12 @@ Loads of SAF-08: 3 g up and down, 0.8 g along the house, 0.5 g sideways. First e
 | What the house must hold, factor 1.5 included | All bolts in | One bolt gone |
 | --- | --- | --- |
 | One floor bolt, pulled up | 2.5 kN | 2.7 kN |
+| **Whole post, both bolts together, pulled up:** front / rear | 1.1 / 1.2 kN | 1.1 / 1.2 kN |
 | Floor at a post, sideways | 0.57 kN | 0.60 kN |
 | Ceiling at a post, sideways | 0.45 kN | 0.46 kN |
 | Middle foot, up or down | 0.67 kN | 0.71 kN |
+
+**2.5 kN is the worst single bolt, not half of a pair, and the two never add up to 5.** The post wants to tip along the house: one bolt is pulled up by 2.5 kN while the other side presses down on the floor by about 1.3. What is left for the whole rear post is 780 N x 1.5 = **1.2 kN** (CALCULATED, `combined.py`, all bolts in; 1,658 N x 1.5 = 2.5 kN for the bolt). So a plate under both bolts has to hold 2.5 kN at either bolt with 1.3 down at the other, 2.7 at one if its neighbour is gone, and 1.2 up as a whole. Not read again by a reviewer.
 
 The simple sum without turning gave only 873 N up, with 197 N and 268 N sideways at floor and ceiling.
 
@@ -133,4 +189,5 @@ A harder fall bends the leaf, and it can leave its track; behind it are the tray
 - Tracks and latches as real products; a shop's price.
 - **Changed 2026-12-25 after climate's and the garden's answers:** floor gap, trough's end, no shelf, high leaves. A fourth reviewer read these changes; the leaves' width and three figures were corrected after that and not read again.
 - **Checked** by three separate reviewers. The first changed the posts, beams, pane, trough's place and air openings; the second the locks, film thickness, leaf frames, joints and weight; the third looked only at all road loads at once, found the frame's sums right and its feet, single pin and leaf gap wrong. The new feet were tested, not reviewed again. A fourth reviewer looked at the slot alone: area and leaf hold, but the gas and light sums were put too mildly; corrected.
-- **Files:** `interior/front/` (`front.yaml` inputs, `front.py`, `combined.py`, `draw.py`, `parts.csv`, `results.txt`), `tests/test_garden_front.py`.
+- **The top** (`upper.py`) was read by a fifth reviewer: panel and rail stood in the same place, the channel was too shallow, the rear sheets cut into the shelf frame, the loose head was not counted, metal at the rear was praised too much. Corrected, not read again.
+- **Files:** `interior/front/` (`front.yaml` inputs, `front.py`, `upper.py`, `combined.py`, `draw.py`, `parts.csv`, `results.txt`), `tests/test_garden_front.py`.
