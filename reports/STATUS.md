@@ -23,6 +23,16 @@
 - **Checked:** by a separate reviewer, 19 findings. The worst were about the order and the stop rules of the real tests: house without anchors, sleeping before the escape trial, gas tests with people near. All were acted on; the corrections were not reviewed again. Web prices were not checked by the reviewer. Three tests added later (acid bay on the road, latches, storm straps) and the list of next steps had their own review, 12 findings, acted on and not reviewed again.
 - **Next:** the missing virtual tests go to their threads; a yes for the first real tests; rank the risks again at the next gate.
 - **Files:** `reports/gate-4/`, `safety/reviews/`, `safety/risk-register.md`, `tests/physical/`, `data/weather/`, `requirements.txt`, `.github/workflows/clean-rebuild.yml`.
+## One parts list for the whole house (2026-12-25)
+
+- **148 lines from main and all open branches: 9 chosen, 82 candidates, 40 without a product, 17 ruled out.** All provisional; nothing bought, nobody asked for a quote. The list chooses nothing.
+- **Largest gaps:** smoke and carbon monoxide alarms allowed in a towable house, windows and doors, tanks, axles, coupler and legs, several solar protections, about 70 sensors.
+- **No longer sold or doubtful:** EG4 LifePower4 V2 battery, Dometic CRX 110E refrigerator, Broan hood, the hob cut-off, one frost switch.
+- **Weights:** settled differences -20 kg, but the open ones mostly go up, first the fire barrier (30 counted, 80 to 110 planned by its study).
+- **Files:** `bom/whole-house.md`, `bom/whole-house.csv`, `bom/whole-house.yaml`, `bom/whole_house.py`, `tests/test_whole_house_parts.py`.
+- **Checked:** by a separate reviewer, 15 findings, acted on; the corrections were tested, not reviewed again. Links and prices were not all read again.
+- **Next:** the owners fill the gaps; the list is made again after the open branches are merged. Still to be copied to the owner's computer.
+
 ## First build plan, service jobs and set-up time (2026-12-25)
 
 - **On paper only. Do not build from it.** 69 steps with jigs, tools, hours, licensed work and a check after each. The house is built on stands, weighed, and only then gets its axles. The trailer is not chosen: steps that differ are marked.
