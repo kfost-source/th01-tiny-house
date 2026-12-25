@@ -77,7 +77,7 @@ Weights CALCULATED from ASSUMED sizes, prices ASSUMED unless a source stands the
 | Does it fall without power? | Yes, if a magnet holds it: dead battery or cut cable drops it. **But a controller stuck at "on" or a missed sensor stops siren and curtain together** | A link that melts in the holding line, without electronics |
 | Does it fall when it should not? | Yes: power cut, red switch, bumps. Then the garden is dark and the glass cold; nobody is hurt | Own small battery, pin for the road on the departure list |
 | Does tray or plant stop it? | **It can.** At the start only the bar pulls, about 20 N; a drag of little more than 1 N on one end can tilt and jam it. Half-way means open | Bar of 3 to 4 kg with guides at least 150 mm long, loose rails, a "fully down" contact, a drop once a month with wet leaves |
-| Does the glass stop it? | The inner glass, about 36 kg, may slump onto the cloth in one sheet | Bars that hold it back; a test |
+| Does the glass stop it? | The inner glass, about 29 kg, may slump onto the cloth in one sheet | Bars that hold it back; a test |
 | What does it do to a person? | With its brake a nudge. With a failed brake 5.4 m/s, about 59 J: it can hurt a head or a hand of somebody bent over the trays. Nobody climbs out there: the window is fixed glass | A limiter that can't fail open, at most 0.15 m/s, rounded bar, covered rails, sign "not a way out" |
 | Food | Glass-fibre dust irritates skin and eyes, and every trial sheds some over the plants | Coated on both sides, sewn edges, closed cover, wipe test |
 

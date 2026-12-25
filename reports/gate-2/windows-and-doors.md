@@ -17,7 +17,7 @@
 
 **Windows and rear door together 214 kg (201 to 233), 16 kg over the weight list** (CALCULATED; frame weights of bought products are ASSUMED, no maker publishes them). **Average heat loss 0.97 with the breathing tube, over the 0.9 asked:** our own frames cost warmth. With the bought rear door it would be about 0.92 and 14 kg more.
 
-**One more lighter way:** a tempered instead of laminated inside pane at the garden window saves 19 kg. If it breaks: the pieces are small and dull but fall on whoever sits or works beside it, and into the plants, whose food must then be thrown away; the thin middle pane may leave sharp pieces. For people on the road nothing changes, because the outside pane is tempered either way and drops small pieces when a stone breaks it. My advice: keep laminated unless the last 19 kg are needed.
+**One more lighter way:** a tempered instead of laminated inside pane at the garden window saves 19 kg. If it breaks: the pieces are small and dull but fall on whoever sits or works beside it, and into the plants, whose food must then be thrown away; the thin middle pane may leave sharp pieces. For people on the road nothing changes, because the outside pane is tempered either way and drops small pieces when a stone breaks it. It is weaker too: with its 3.2 mm outer pane it reaches 2.2 times the road wind, against 3.3. My advice: keep laminated unless the last 19 kg are needed.
 
 **The bed windows now have one agreed design on paper, latches and flap included.** Whether they count as ways out is for the fire and safety studies to say. No sample is built, and the push at the bar is not measured.
 
@@ -118,7 +118,7 @@ Checked by reading and by a plan-view sum (`sim/windows/clash.md`, CALCULATED): 
 | Middle hinge | as the other two | Free, if all three pins are in one line; otherwise the leaf jams |
 | Leaf and the ladder's post | 71 mm | Free |
 | Leaf and ladder below the sill | about 95 mm at the bath, 125 at the beds | Free: rails end 60 and 90 mm below the sill, the leaf starts 36 above it |
-| Latch pulls and the grab bar on that side | 6 mm at the bath | **A hand does not fit.** **Settled for floor plan 5:** a fixed bar sunk into the bath wall, see [the grip](#the-grip-beside-the-bath-window) |
+| Latch pulls and the grab bar on that side | 6 mm at the bath | **A hand does not fit.** **Chosen, not drawn yet:** a fixed bar sunk into the bath wall, see [the grip](#the-grip-beside-the-bath-window) |
 | Rollers | only at garden window and skylight, which do not open | Free |
 | Bed curtain or blind | none drawn at these windows | If one is added, it may not hang over flap, pulls or latches |
 
@@ -132,26 +132,31 @@ Left out: soft seals, screw heads, cables, ice, the open leaf against ground pan
 | --- | --- | --- | --- |
 | Bar on the wall, x 1,110 to 1,140 | in front of the last 50 of the hole's 660, 20 beside the clear opening, which ends at 1,090 | simple | hip, coat or a helper's arm catches on it; a hand does not fit past the latch pulls |
 | Fold-flat bar | none while flat | full grip | must be found and turned in the dark, may hang loose or freeze up with lime; left open it stands in the way |
-| **Bar sunk into the wall** | **none** | **always there, full grip, no moving part** | a slot in a wall of 30, a box behind it, 45 less in the cupboard there |
+| **Bar sunk into the wall** | **none** | **always there, full grip, no moving part** | **70 further from the opening (90 instead of 20), so harder to find for somebody already outside who reaches back;** a slot in a wall of 30, a box behind it, about 43 less in the cupboard there |
 | Level bar only | none | lightest | nothing to hold while stepping up onto the cabinet, 450 high, with wet feet |
 
 - **Sizes, mm in the plan's measure:** upright bar of 30, x 1,180 to 1,210, middle at y 165, grip from z 960 to 1,460. Closed box behind it, x 1,180 to 1,255, y 105 to 225, z 930 to 1,490. That leaves 45 for the fingers behind the bar and at both sides.
-- **Cupboard behind:** it loses 40 x 120 x 560 at its front end, well above the dryer (up to z 610).
+- **Not drawn yet:** floor plan and ladder page still show the bar on the wall.
+- **Cupboard behind:** it loses about 43 x 126 x 566 with a box wall of 3, at its front end, well above the dryer (up to z 610).
 - **Clear opening:** stays 484 x 1,072, or 457 with the lifted flap, 432 asked (CALCULATED).
-- **Must have:** both ends fixed to solid inlays above and below the slot, which also carry the wall's cut edge; 0.9 kN at each end as the ladder study asks. The box is watertight and its floor slopes to the bath. Bar white or glowing on a dark box, so that it is seen in the dark. No metal through to the frame.
+- **Must have:** both ends fixed to solid inlays above and below the slot, which also carry the wall's cut edge; 0.9 kN at each end, times 1.5 (ASSUMED here; the ladder study asks 0.9 at the wall's upper and lower fixing). The box is watertight and its floor slopes to the bath. Bar white or glowing on a dark box, so that it is seen in the dark. No metal through to the frame.
 - **Weight:** about 1 kg more than a bar on the wall (ASSUMED).
-- **Not shown:** the cut wall is not calculated, and nobody has tried the grip. It belongs in the ladder's trial, wet and in the dark. If a hand can't find or hold it there, the fold-flat bar comes next. **It does not make the bath window a shown way out.**
+- **Not shown:** the cut wall is not calculated, and nobody has tried the grip. It belongs in the ladder's trial, wet and in the dark. If a hand can't find or hold it there, also reaching back in from the ladder, the fold-flat bar comes next. **It does not make the bath window a shown way out.**
 
 ## Is the garden's wind factor high enough?
 
-**Yes, with the shorter window and an outer pane of 3.9 mm.** 1.3 outwards was too low beside a truck, so 1.6 is counted (1.55 for the longer window; a smaller one sees slightly stronger gusts). The pane went from 3.2 to 3.9 mm for the longer window and stays: it costs 3 kg, and 3.2 mm would again fall short in frost with a very close truck or a window left open. That the maker offers it is ASSUMED. Sums: `sim/windows/side-wind.md`, CALCULATED; a separate reviewer checked the first version, found that the worst cases had not been added up. A second one calculated the new pane anew with a different method: the limits hold within 2%; the 7 findings are worked in.
+**Yes for the road and for a truck beside it, with everything shut, the shorter window and an outer pane of 3.9 mm. Not for every case:** a very close truck with a window left open as well, in frost, is not covered.
+
+The order sheet asks for 1.6 out and 1.2 in, not for the worst rows below (1.83 out, 1.47 in). Our own pane sum covers those two, but the maker's proof would not. **To be settled before the sheet goes out.**
+
+ 1.3 outwards was too low beside a truck, so 1.6 is counted (1.55 for the longer window; a smaller one sees slightly stronger gusts). The pane went from 3.2 to 3.9 mm for the longer window and stays: it costs 3 kg, and 3.2 mm would again fall short in frost with a very close truck or a window left open. That the maker offers it is ASSUMED. Sums: `sim/windows/side-wind.md`, CALCULATED; a separate reviewer checked the first version, found that the worst cases had not been added up. A second one calculated the new pane anew with a different method: the limits hold within 2%; the 7 findings are worked in.
 
 | Case, as a share of the rule's wind pressure | Pull or push | Twice the strength holds up to: new pane | old pane |
 | --- | --- | --- | --- |
 | Road, 105 km/h and 20 m/s head wind | pull 1.0 to 1.2 | 1.9 to 2.8 | 1.8 to 2.5 |
 | A truck overtakes a lane apart in that wind | pull **1.5** | the same: enough | the same: enough |
 | A truck overtakes within 0.8 m in that wind | pull **1.8** | enough, 2.1 times at -30 °C | a hair short at -30 °C and high up in the sun, 1.95 to 1.99 times |
-| A window or door left open towards the wind while driving | pull **1.7**, with a truck close by about 2.35 | enough alone; **with the truck not enough in frost,** 1.6 to 1.9 times | enough alone; with the truck 1.5 to 1.7 times in frost |
+| A window or door left open towards the wind while driving | pull **1.7**, with a truck close by about 2.4 | enough alone; **with the truck not enough in frost,** 1.6 to 1.9 times | enough alone; with the truck 1.5 to 1.7 times in frost |
 | Parked, 45 m/s straight on the window | push 1.0 | 1.4 to 3.6 | 1.1 to 3.2 |
 | The same with a window left open on the far side | push 1.5 | a hair short at -30 °C, 1.97 times | not enough in frost, 1.5 to 1.8 times |
 
@@ -159,7 +164,7 @@ In none of these cases does the sum say that the two strong panes break, as long
 
 **Two weak spots a second reviewer found, now calculated by two methods each** (`sim/windows/thin-pane.md`, sums of shapes and a grid of points, up to 19% apart at the highest loads; not reviewed separately):
 
-1. **The thin middle pane, 1.1 mm.** If both halves of the gap are closed for themselves, it sees 8 MPa at the road wind, 11 with a truck a lane apart, 13 with one very close. Plain glass takes about 23 in a short gust (from memory). So it holds each wind once and the road wind twice (17 to 19), but **not twice with a truck beside it at sea level** (23 to 35). It never touches its neighbours (3.9 mm left at least). If it breaks, the pieces stay between two whole panes: warmth is lost, nobody is hit. **Two cures without weight, to ask the maker:** the thin pane strengthened, or a small opening that joins both halves, then it carries almost nothing.
+1. **The thin middle pane, 1.1 mm.** If both halves of the gap are closed for themselves, it sees 8 MPa at the road wind, 11 with a truck a lane apart, 13 with one very close. Plain glass takes about 23 in a short gust (from memory). So it holds each wind once and the road wind twice (17 to 19), but **not twice at sea level with a truck beside it** (23 to 35) or in a parked storm with a window open (25 to 32). It never touches its neighbours (3.9 mm left at least). If it breaks, the pieces stay between two whole panes: warmth is lost, nobody is hit. **Two cures without weight, to ask the maker:** the thin pane strengthened, or a small opening that joins both halves, then it carries almost nothing.
 2. **A failed seal.** The worst leak goes to the room, then the outer pane carries the wind alone: 2.0 to 2.4 times at the road wind, 1.3 to 1.6 beside a very close truck. If the leak goes outdoors, the inner pair has 2.7 to 3.4 and 1.8 to 2.2 times. By these sums it holds, but beside a truck not with the double strength of SAF-08. **So: a garden window that fogs between the panes is replaced before the next long tow; until then never in strong wind or frost.**
 
 **For the towing guide and the storm card (their owners decide):** in strong wind let trucks pass at a full lane's distance; all windows and doors shut before a storm and before every drive.
@@ -288,7 +293,7 @@ Also old in the plan: 36 kg of screens closed by hand (now 20), a ladder at the 
 
 | Climb allowed, m | Parked | With the road wind | With twice the road wind |
 | --- | --- | --- | --- |
-| Garden | over 4,900 | 4,250 | **1,250** |
+| Garden | over 4,900 | 4,050 | **1,950** |
 | Kitchen, if it had no tube | 2,750 | 2,500 | 2,200 |
 | Beds | 3,050 | 2,600 | 2,150 |
 | Bath | 4,450 | 3,800 | 3,100 |

@@ -2,7 +2,7 @@
 
 **Question:** what covers the glass against the sun by day and the cold at night, for how much weight? (brief 4.13; SAF-21, SAF-40, SYS-005, SYS-011, SYS-016)
 
-**Floor plan 5 (2026-12-25):** garden window 1,435 x 1,500 mm; skylight 1,824 x 906, 35 narrower than drawn, exact size still to come (ASSUMED). The sums below follow these sizes unless a line says otherwise.
+**Floor plan 5 (2026-12-25):** garden window 1,435 x 1,500 mm; skylight 1,824 x 906 (plan c9a4e168). The sums below follow these sizes unless a line says otherwise.
 
 **Answer, provisional: about 18 kg (16 to 22) in place of the 68 kg in the weight list** (CALCULATED from partly ASSUMED parts), in two kinds:
 
