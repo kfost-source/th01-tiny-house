@@ -20,3 +20,5 @@ shots:
   Q main switch and buttons: {eye: [2150, 1230, 1600], target: [1250, 850, 1570], lens: 60, light: day, words: "Shapes of switch and buttons are ours; the maker is still to be chosen."}
   R power bay, reset box, extinguisher: {eye: [1050, 1040, 1560], target: [2350, 1720, 1350], lens: 24, light: day, words: "Place of the reset box is a proposal."}
   S leak tray under the garden's climate unit: {eye: [3300, 1080, 1500], target: [4560, 1700, 2000], lens: 24, light: day, words: "Provisional. Whether it catches leaking gas is unproven: smoke and gas tests to come."}
+  T drying duct over the entrance: {eye: [1420, 2020, 1650], target: [1330, 640, 2200], lens: 26, light: day, words: "Provisional. Open: a branch for the rooms' air, room for the cabinet door behind."}
+  U shoes of the battery guard: {eye: [4150, -250, -330], target: [3400, 860, -480], lens: 50, light: day, exposure: 1.0, words: "Guard version 3, provisional. Fixings and the shims on the shoes still to be drawn.", without: [Tyre, Steel wheel, Hub cap, Wheel nut, Axle, Gas pipe, Frame rail, Plate on, Loose strip, Cross-member, Crossbar behind, Gusset]}
