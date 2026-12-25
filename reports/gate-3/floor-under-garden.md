@@ -2,7 +2,7 @@
 
 2026-12-25, third version, for the dosing machine 450 mm further forward. `python garden/floor_points.py` checks and draws. CALCULATED; places from plumbing, interfaces, interior and the garden.
 
-**Result: three aluminium plates of 8 mm, 31 kg, carry every pull; one spot is 2% over our own careful limit.** A computer check by the shell thread follows.
+**Result: three aluminium plates of 8 mm, 31 kg, carry every pull; one spot is 4% over our own careful limit.** A computer check by the shell thread follows.
 
 ![Three plates from above](floor-under-garden.svg)
 
@@ -16,7 +16,7 @@ Plate 2 does not run on to plate 3: nothing pulls between them, and that saves a
 
 **The rule** (shell, by hand): 7 kN hold on 8 mm if the bolt is 100 mm from the plate's edge and 250 from the next pull; at 165 mm they fail. We measure from bolt to bolt. **Our limits for what stands nearer (ASSUMED):** two pulls together 5.3 kN, a pull with all its near neighbours 8.
 
-- **The one over:** the glass front's front post and the long garden tanks' first ring, 86 mm apart, **5.4 kN** of 5.3. Shell's run decides. A second spot, at the garden tray's front foot, is under the limit since plumbing's newer pulls for the smaller drinking tank (df3da6da: 1.1 to 2.9 kN a place).
+- **The one over:** the glass front's front post and the long garden tanks' first ring, 86 mm apart, **5.5 kN** of 5.3 (the front pulls 2.6 since its top is heavier, [garden-front-head.md](garden-front-head.md)). Shell's run decides. A second spot, at the garden tray's front foot, is under the limit since plumbing's newer pulls for the smaller drinking tank (df3da6da: 1.1 to 2.9 kN a place).
 - **The drinking tank's two rows** now stand 250 mm apart, so they count singly.
 - **No bolt is nearer than 100 mm to an edge.**
 
