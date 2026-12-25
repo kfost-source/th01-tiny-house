@@ -1,0 +1,77 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Neck, risers and lower frame of the chosen gooseneck. mm. Everything ASSUMED unless a line says otherwise.
+# x behind the pin, y from the centre line, z above the road. The house's masses come from study.py at the 5,670 kg limit.
+neck: {sec: neck, y: 733, x: [-120, 1920], z: 1814, light: neck light, light_to: 800}         # beam centre; underside 1,710, 86 mm more than before for room to the truck bed (SAF-28)
+riser: {sec: riser, x: 1920, z: [547, 1814]}                 # strong way fore and aft, its web in one plane with the web of the overlap. Foot and overlap are one piece of plate, open, bent round a curve of 150 mm, foot.py
+corner: {reach: 300, neck: 725, lap: 370, factor: 1.45, lap_factor: 1.0, lap_J: 2.7e+6, plate_kg: [80, 53], rolled: [1067, 1315]}      # both corners are bent pieces of plate, foot.py: the lower one from z 1,067 to the end of the overlap, the upper one from z 1,315 to 725 mm ahead of the riser; kg a side. factor: how much stiffer the upper piece is than the neck. No cover plates. lap_J: twist stiffness of the lower piece, mm4 of aluminium, from the reviewer's plate model
+lap: {sec: lap, y: 748, x: [1920, 3045], bolts: [2350, 2490, 2860, 3000], rows: 4, stiff: 223000}      # steel channel welded to the riser's foot, bolted to the rail web. It lies inside the rail with the webs flat on each other, so its middle is 748 mm from the centre line, not under the riser. Bolt columns may turn about the axis across the house. Plates of 9 mm on its flanges reach 600 mm back
+rail: {sec: C12, y: 750, x: [2300, 8230], z: 547}           # aluminium
+cross:                                                      # aluminium 5 in channels between the rails
+  {front: 2675, lap end: 3265, ahead of the axles: 5250, behind the axles: 6410, behind the waste tank: 7350, rear: 8200}
+neck_cross: {pin beam: [0, pin], neck middle: [1100, light], neck end: [1920, light, 1640]}
+diagonals: {sec: flat, from: [60, 0], to: [1700, 1]}        # two crossed braces in the plane of the neck
+foot_brace: {sec: foot tube, x: 2200, z: 500, on: true, plate: [2092, 2298, 475, 565]}                  # between the risers, low enough to stay under the power locker, whose underside is at 544
+ear: [2200, 690, 410]                                       # hole of the front strap's ear, x, y, z: a plate under the end of the foot tube. On the foot's own flange its weld used 1.08 to 1.20 of the life
+sections:                                                   # handbook sizes from memory
+  neck:  {mat: steel, kind: beam, d: 207, b: 133, tf: 8.4, tw: 5.8}          # 8 in, 18 lb/ft
+  neck light: {mat: steel, kind: beam, d: 203, b: 102, tf: 6.5, tw: 5.8}     # 8 in, 13 lb/ft, from the front end to 800 mm behind the pin, then spliced by plates
+  riser: {mat: steel, kind: beam, d: 259, b: 146, tf: 9.1, tw: 6.1}          # 10 in, 22 lb/ft: 1.5 times the 8 in beam for 6 kg a metre more
+  pin:   {mat: steel, kind: tube, d: 203, b: 152, t: 4.8}                   # closed tube 8x6x3/16 in, with 10 mm plates at the hitch: the push of the house at the coupler twists it
+  light: {mat: steel, kind: channel, d: 102, b: 40, tf: 7.5, tw: 4.7}        # 4 in, 5.4 lb/ft
+  lap:   {mat: steel, kind: channel, d: 254, b: 88, tf: 18, tw: 14}           # welded from plate, one piece with the riser's foot
+  battery tube: {mat: steel, kind: tube, d: 80, b: 80, t: 4}              # battery's third tube, in the battery's list, of steel with 700 yield, counted as 345; stands in for a cross-member behind the axles
+  foot tube: {mat: steel, kind: tube, d: 76, b: 102, t: 4.8}                # 4x3x3/16 in, lying flat, welded to the webs of the lower corner pieces; stays under the outdoor unit. The 4 in channel falls to 1.29 at 0.5 g sideways with braking since no cross-member stands at the rails' front
+  flat:  {mat: steel, kind: bar, d: 8, b: 50}                                # lies flat, held up by the deck floor
+  arm:   {mat: steel, kind: bar, d: 300, b: 100}                             # not a part: ties the shell's twist to the beams
+  C12:   {mat: aluminium, kind: channel, d: 305, b: 102, tf: 11.9, tw: 7.4}
+  C5:    {mat: aluminium, kind: tube, d: 127, b: 102, t: 4.8}               # closed tube 5x4x3/16 in, was a 5 in channel: carries side loads without help of the shell
+shell: {gt: 1900, z: 1900, step: 600, raised: 0.25}        # help of the shell against twist only: shear stiffness times thickness of its skins, N/mm, already cut to a quarter for openings; the raised part is counted at a quarter of that again. ASSUMED
+walls: {raised: 0.5, lower: 0.25, y: 1175, E: 17000, t: 2.0}   # only for the question what the side walls would take: glass-fibre skins 1.2 + 0.8 mm (DEC-005), stiffness ASSUMED, cut for openings
+ball_z: 1050
+legs: {x: 2350, y: 750, rear: 7900, people: 400, people_x: 0, tanks: 210, tanks_x: 5200}     # landing legs under the riser feet, two jacks at the rear; four adults over the pin
+axle: {y: 715, top: 578, foot: 366, tube_z: 306, plate: [450, 12], side: 102, tall: 152, wall: 6.35, arm: 124, kg: 420}     # tube top at 382 passes 12.5 under the rails' lower edge, 394.5; at 436 it ran through them. arm: the level part of a 150 mm arm whose hub stands 84 above the tube's middle. Hanger plates and axle tubes 152 tall and 102 wide (6 x 4 in), yield 345. 102 mm was strong enough but wore out before 80,000 km, with the plates. Plates of 700 steel, bolted, never welded at the tube. The drawn 89 mm tube gave 1.4 to 1.5 at 3 g with 60% on one axle and the twist of the trailing arm. A round tube has to be sized again; the wheel trails its bracket by "arm"; kg of axles and wheels
+axle_brace: {sec: flat, z: 525}                              # two crossed flats between the cross-members before and behind the axles: they take half the bending off those bolted ends
+joint: {angle: [102, 76, 12.7], bolt: 12, rows: [-91, 91], out: 45, tube_rows: [-40, 40], tube_cols: [42], first: 40, grip_kN: 11.8}   # full-height angle on both sides of every cross-member end, to the rail web and to the tube
+wheel: {rate: 180, y: 1010, z: 390, side: 40}               # N/mm for each wheel, about 2 Hz
+uneven: 1.10                                                # one side carries this much more than half
+cases:                                                      # g. Same set as brief VT-02, plus push in braking and one leg sinking
+  shock 3 g: {up: 3}
+  braking 0.8 g, all wheels: {up: 1, brake: 0.8}
+  house brakes dead, truck stops both at 0.5 g: {up: 1, brake: 0.5, push: true}
+  side 0.5 g: {up: 1, side: 0.5}
+  side 0.5 g and braking 0.4 g: {up: 1, side: 0.5, brake: 0.4}
+  one wheel 100 mm up: {up: 1, lift: 100}
+  parked, four people over the pin: {up: 1, legs: true}
+  "parked, people, one front leg 20 mm low": {up: 1, legs: true, sink: 20}
+  "parked, storm strap 21 kN at 30 degrees": {up: 1, legs: true, strap: [18.2, 10.5]}       # kN down and sideways at a steel ear on the riser foot. Strap angle counted from the upright, one ear at a time
+  "parked, storm strap 21 kN at 60 degrees": {up: 1, legs: true, strap: [10.5, 18.2]}
+mass:                                                       # kg: low, likely, high for each part of the chassis. Weights of rolled parts from their sections; the rest ASSUMED
+  neck beams and risers: [71, L, 75]      # rolled beam of drawn length, mill tolerance 2.5% and offcuts
+  lower corner pieces with the overlaps: [154, L, 170]      # bent from plate, foot.py; plate tolerance and weld metal
+  upper corner pieces: [102, L, 113]      # the same
+  pin beam: [37, L, 41]
+  light cross-members, foot brace, diagonals: [58, L, 67]
+  cover plates, gussets, stiffeners, bolts: [30, 49, 75]      # no cover plates any more, 37 less; splice of the light front of the neck, 16 bolts M16 in each overlap
+  lower rails: [143, R, 178]                                # high: 12 in, 8.3 lb/ft over the length plus web doublers
+  aluminium cross-members, outriggers: [50, 55, 63]      # four 5 x 4 x 3/16 in tubes of 8.2 kg each, 33 kg, and 22 kg for outriggers, ASSUMED. Six of them before, 71
+  joints of the aluminium frame: [12, 18, 26]      # four members with an angle on each side of both ends instead of six
+  coating of the steel: [6, 12, 20]
+  edge beams and outriggers of the raised part: [0, 15, 35]
+  tank cradles and battery packers: [5, 9, 15]
+  web plates, clip angles, packers: [49, 60, 76]            # 12 more: 12.7 mm instead of 8 beside the axles, 8 left 1.34 on yield at 0.5 g sideways. 5 more: plates long enough for axles from 5.30 to 5.70 m; 2 more: angles of 16 mm at the strap points. 12.7 mm only behind the overlap, 8 mm elsewhere, none at 3,890 mm: 21 less. Before that 9 more: longer plates behind the front hangers and the overlap, rail_local.py
+  axle hangers and mounts for more load: [70, 87, 112]     # 17 more: 12 mm instead of 8, because the plate stands on the web's inner face, y 709 to 721, 30 mm further in than the model had it; 8 mm would wear out at 1.55 of its life there (reviewer). 7 more: plates of 8 mm instead of 6, four of about 400 by 290 mm
+  gooseneck coupler: [22, 27, 38]                          # Bulldog 25,000 lb, 21.2 kg (Zoro G6094015); its bolts and collar ASSUMED
+  chains and breakaway: [5, 6, 8]
+  hitch beam - 10 mm plates 300 long over and under, coupler sleeve 127 square with 12.7 wall, 6 bolts a side in the overlap: [8, 12, 17]      # savings.py: without the plates the wall fails when the truck pushes and brakes alone
+  sixteen strap points for storms, 21 kN each: [18, 26, 40]           # shell study 2026-12-24, not designed, ASSUMED
+  extra for two rear jacks of 28 kN, beyond the drawn light ones: [10, 16, 23]
+  brackets inside the rails every 600 mm: [5, 9, 14]
+  two landing legs, 52 kN each: [54, 70, 92]               # 26 more than for 44 kN, kept until the smaller load is reviewed. Before: rated 10,000 lb: the tyres stay on the ground and carry their share, legs.py.               # 10,000 lb jacks: 14.5 kg fixed (truckspring 180455), 30 kg with drop leg (etrailer 3370091415H); mounts 5 to 7 each ASSUMED
+  rear jacks, lights, tie-down lugs, shelf: [20, 28, 45]     # 41 before: the front pair was counted twice with the landing legs
+  two 7000 lb axles with brakes, 6 x 4 in tubes: [266, 291, 328]          # a 5,200 lb torsion axle is listed at 104 kg (Northern Tool), a 7,000 lb leaf-spring axle with 12 in brakes at 76 kg (dexterindex.com/product/14640 and its neighbours, package weight), an axle-less 7,000 lb pair at 67 kg plus drums of 18 kg each (etrailer). No 7,000 lb torsion axle weight was found; 125 each plus 16 for 6 x 4 in tubes ASSUMED
+  doubled angles at the axles: [3, 5, 8]                     # the crossed flats are gone: the battery stands there and the frame holds without them
+  clamps for the battery guard, jacking points for 28 kN: [3, 5, 9]
+  small metal not listed, 5% of the frame: [12, 24, 38]
+  four 16 in wheels with tyres: [152, 160, 184]            # load range G tyre 25.4 kg by its maker (connect.carlstargroup.com/6h08101), 27 by a dealer; steel wheel 14.5 kg (Overtons 20751), another 20
+  small parts and brakes that cannot lock: [6, 10, 16]
+corner_checks: {fatigue_class: 50, bolt_kN: 88, friction: 0.25, bolts_each_end: 8}    # M16 8.8 preload; class of a gusset weld. ASSUMED
