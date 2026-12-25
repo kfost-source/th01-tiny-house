@@ -7,7 +7,7 @@
 - **New and important: the bed door that shuts itself harms in a bed fire.** It keeps the smoke in with the sleepers: 80% against 96% if it stayed open. In every other fire it is worth about 76 s. This needs a fire model before the door is fixed.
 - **Unsolved:** the person on whom the fire starts, anybody who cannot move alone, and a fire that starts hard. A water spray over the bed may help them. It must be tested first.
 
-This serves SAF-10, SAF-40 and SYS-011 for the shorter gooseneck, the trailer the owner chose on 2026-12-25. It is a hand sum: no fire program and no test was run. **Nothing here says that the bed is safe. A fire engineer must judge.** Times are CALCULATED by `sim/fire/bed_fire.py` from SOURCED and ASSUMED inputs in `sim/fire/bed_fire.yaml`, which lists every source by number (B1 to B20). Choice: DEC-035.
+This serves SAF-10, SAF-40 and SYS-011 for the shorter gooseneck, the trailer the owner chose on 2026-12-25. It is a hand sum: no fire program and no test was run. **Nothing here says that the bed is safe. A fire engineer must judge.** Times are CALCULATED by `sim/fire/bed_fire.py` from SOURCED and ASSUMED inputs in `sim/fire/bed_fire.yaml`, which lists every source by number (B1 to B20). Choice: DEC-038.
 
 ## Time left and time needed
 
@@ -104,7 +104,7 @@ A to D weigh about 3.4 kg; with F 10.4 kg. **Order: A and B now, C when the bed 
 
 ## Conflicts with the other designs
 
-- **A 1 kW heater inside the bed space** (`reports/gate-2/finalists.md` on `gate2/interior-short`): none belongs there. Keep it outside the bed door and bring the warmth in as air.
+- **A 1 kW shore heater inside the bed space** (planned for nights under -20 °C) starts fires where we want none, but keeps sleepers warm. Our advice: outside the bed door, warmth brought in as air. If that is too cold, nobody sleeps there on such nights. Climate and safety must settle this.
 - **SAF-14 and the self-closing bed door:** right for fires elsewhere, wrong for a bed fire. The door work must know this.
 - **SAF-40** asks for two ways that share nothing. For a bed fire all ways share the bed space.
 - **The sliding door** lies on the bed side. A fire there presses it to its guides, which makes it harder to move.
