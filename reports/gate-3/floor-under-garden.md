@@ -2,7 +2,7 @@
 
 2026-12-25, third version, for the dosing machine 450 mm further forward. `python garden/floor_points.py` checks and draws. CALCULATED; places from plumbing, interfaces, interior and the garden.
 
-**Result: three aluminium plates of 8 mm, 31 kg, carry every pull; two spots are 1 and 2% over our own careful limits.** A computer check by the shell thread follows.
+**Result: three aluminium plates of 8 mm, 31 kg, carry every pull; one spot is 2% over our own careful limit.** A computer check by the shell thread follows.
 
 ![Three plates from above](floor-under-garden.svg)
 
@@ -16,13 +16,13 @@ Plate 2 does not run on to plate 3: nothing pulls between them, and that saves a
 
 **The rule** (shell, by hand): 7 kN hold on 8 mm if the bolt is 100 mm from the plate's edge and 250 from the next pull; at 165 mm they fail. We measure from bolt to bolt. **Our limits for what stands nearer (ASSUMED):** two pulls together 5.3 kN, a pull with all its near neighbours 8.
 
-- **The two over:** the glass front's front post and the long garden tanks' first ring, 86 mm apart, **5.4 kN** of 5.3. And the garden tray's front foot with narrow tank's rings, long tanks' second ring and drinking tank, **8.1 kN** of 8. Shell's run decides.
+- **The one over:** the glass front's front post and the long garden tanks' first ring, 86 mm apart, **5.4 kN** of 5.3. Shell's run decides. A second spot, at the garden tray's front foot, is under the limit since plumbing's newer pulls for the smaller drinking tank (df3da6da: 1.1 to 2.9 kN a place).
 - **The drinking tank's two rows** now stand 250 mm apart, so they count singly.
 - **No bolt is nearer than 100 mm to an edge.**
 
 ## Load ring and drains
 
-- **The front load ring of floor plan 5, x 2,455, y 880, has to move to y 1,090 or more.** A wider or shifted gap does not help: the ring pulls up to 4.6 kN (interfaces) and stands 205 mm from the drinking tank's rear row, 7.6 together against 5.3. The gap stays where the tank's two pipes come up, x 2,440.
+- **The front load ring of floor plan 5, x 2,455, y 880, has to move to y 1,090 or more.** A wider or shifted gap does not help: the ring pulls up to 4.6 kN (interfaces) and stands 205 mm from the drinking tank's rear row, 6.0 together against 5.3. The gap stays where the tank's two pipes come up, x 2,440.
 - **The old hole at x 3,800, y 400 goes** (plumbing). The garden tray's drain comes down through plate 3 at x 4,192, y 546, with 100 mm of plate to the next bolt; so shell must run plate 3 with that hole. The funnel's hole is at x 4,352, y 590, beside the plate.
 
 ## Places
@@ -33,11 +33,11 @@ Plate 2 does not run on to plate 3: nothing pulls between them, and that saves a
 | Garden tray's front feet | 2,114 and 2,254; **2,850 and 2,990** | 780 |
 | Glass front | 1,532 and 1,630; 2,600; **3,120 and 3,218** | 825 |
 | Dosing machine's feet | 3,231 and 3,291; 4,137 and 4,197 | 670 and 710 |
-| Side wall 1 | 3,171 | 355 and 450 |
+| Side wall 1 | 3,188 | 355 and 450 |
 | Long garden tanks' front rings | 1,700 and 1,900 | 775 |
 | Narrow garden tank's rings | 2,020 and 2,062 | 235 and 775 |
 
-**The drinking tank reaches 225 mm past its last points;** plumbing is summing it.
+**The drinking tank reaches 225 mm past its last points;** 77 MPa of 160 in its beams, fine (plumbing).
 
 **Battery below x 2,540 to 3,760:** blind bolts only there. The treatment vessels have left this floor.
 

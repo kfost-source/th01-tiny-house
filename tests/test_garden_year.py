@@ -186,8 +186,8 @@ def test_acid_in_frost():
 def test_rejected_water_and_its_can():
     sys.path.insert(0, str(ROOT / "garden/acid")); import reject_can as R; text = (ROOT / "reports/gate-3/dosing-rejects.md").read_text(encoding="utf-8"); w = R.worst()
     assert 900 < w.loc["acid pump", "worst_go_net_acid_meq"] <= w.all_sour_water_meq.max() <= 1000 * R.BOTTLE and w.longest_go_l.max() < 33 and w.loc["no fault", "all_sour_water_meq"] == 0
-    assert R.DOSE > 1.3 * R.BOTTLE * R.SODA and R.FEED + R.RINSE < R.DEAD < R.CAN < .33 * .475 * .12 * 1000 and 2 < R.days() < 2.1 and R.ph_after()[0] > 6 and R.ph_after()[1] >= 7
-    assert all(k in text for k in ("120 g", "At 9 L", "At 13 L", "no fixed pipe at all", "Stir first", "x 3,690 to 4,165, y 310 to 640, z 10 to 130"))
+    assert R.DOSE > 1.3 * R.BOTTLE * R.SODA and R.FEED + R.RINSE < R.DEAD < R.CAN < .33 * .525 * .12 * 1000 and 2 < R.days() < 2.1 and R.ph_after()[0] > 6 and R.ph_after()[1] >= 7
+    assert all(k in text for k in ("120 g", "At 9 L", "At 13 L", "no fixed pipe at all", "Stir first", "x 3,640 to 4,165, y 310 to 640, z 10 to 130"))
 
 
 def test_food_safety_plan_agrees_with_itself():
@@ -198,6 +198,15 @@ def test_food_safety_plan_agrees_with_itself():
 
 def test_floor_under_the_garden():
     sys.path.insert(0, str(ROOT / "garden")); import floor_points as F, dosing_base as B; text = (ROOT / "reports/gate-3/floor-under-garden.md").read_text(encoding="utf-8"); edge, both, more = F.misses()
-    assert not edge and [x[3] for x in both] == [5.4] and {x[2] for x in more} == {8.11} and "**5.4 kN**" in text and "**8.1 kN**" in text and f"{F.kg():.0f} kg" in text
+    assert not edge and [x[3] for x in both] == [5.4] and not more and "**5.4 kN**" in text and f"{F.kg():.0f} kg" in text
     feet = [g for g in F.G if "dosing" in g[0]]; assert [g[2] for g in feet] == [[(x, y) for x in X for y in B.FOOT_Y] for X in B.FOOT_X] and feet[0][1] == pytest.approx(max(B.feet(k)[1] for k in list(B.CASES)[:3]), abs=.06)
     assert F.draw() == F.OUT.read_text(encoding="utf-8")
+
+
+def test_outlet_hoses():
+    """A bent hose does not fit in the 42 mm behind side wall 1; stubs through a sheet on the machine's side do."""
+    import importlib.util
+    q = importlib.util.spec_from_file_location("outlet_hoses", ROOT / "garden/outlet_hoses.py"); H = importlib.util.module_from_spec(q); q.loader.exec_module(H)
+    gap = H.FACE - H.WALL[1]; c = H.crop()
+    assert gap == 42 and H.straight_bend() > gap and c["to tray"] == 19 and H.crop(H.WALL[0])["to tray"] < 0 and c["stub"] == 98
+    assert H.corner(c["axis"])[1] > 5 and H.past_next_elbow() > 3 and round(H.reject()["to sheet"]) == 10 and H.reject()["to next outlet, middle to middle"] > 40
