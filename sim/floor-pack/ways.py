@@ -4,7 +4,7 @@
 import math
 import pack as K
 B, F = K.B, K.F; L = "one between, one behind"; Q = B["arms"]; D = B["duct"]
-ONE = {"room": [2584, 3732], "battery": [2744, 3397], "gap": 100}      # both MG with the long side along the road, side by side, between the axle tubes; 80 ahead for the plugs. Rear cross tube in the place of the frame's cross-member at 3,703, behind the axle tube, so that the gas pipes can fall under it (DEC-055)
+ONE = {"room": [2584, 3732], "battery": [2741, 3394], "gap": 100}      # both MG with the long side along the road, side by side, between the axle tubes; 80 ahead for the plugs. Rear cross tube in the place of the frame's cross-member at 3,703, behind the axle tube, so that the gas pipes can fall under it (DEC-055)
 # Road thread, "High or low", 9f4d846, hand sums, not reviewed. Low tubes carry RoyPow, the MG only fits under high ones: kg for two halves
 LOW = {"hanging": 53.4 + 16.6 + 5.5 + 24 + 4 + 13, "guard": 34.2}; NO_PADS = -19. + 16.6; MEMBER = 11.      # road thread fa28179: 13 for two struts at the rails' top, 16.6 for a second steel angle at each end of high tubes (680c82a). 5.5: angles 8 instead of 6 thick (anchor thread's review). Steel angles fitted tight in place of pads; the frame's own cross-member at 3,703, needed unless a high tube of the rear half replaces it
 TUBE_WIDE = 80                                                        # cross tubes 80 x 80 x 4 in the one place, for 30 Hz (anchor thread's reading of 2f59110)
@@ -67,7 +67,7 @@ def one_place_tubes():
     return {"kg": kg, "bar alone": w["batteries"] * K.G * B["loads"]["along_g"] / 2 * c * 34 / BAR_I, "along": share * W / 2 * B["loads"]["along_g"] * a * b / 2 / iw + pitch * a * h / 2 / iu, "hertz along": math.sqrt(1000 * K.G / (tubes + bars)) / 2 / math.pi}
 
 
-PIPE = [(3397, 527), (3544, 500), (3775, 431), (4450, 427), (4890, 505)]      # middle of both gas pipes, room x and z (gas thread fdaaee7c)
+PIPE = [(3399, 528), (3544, 500), (3775, 431), (4450, 427), (4890, 505)]      # middle of both gas pipes, room x and z (gas thread fdaaee7c)
 
 
 def pipe_z(x):
@@ -75,9 +75,9 @@ def pipe_z(x):
 
 
 def pipe_heights():
-    """MG's gas outlet and power plugs, from figures 11 and 12 of its manual at 300 dpi (389 mm = 912 dots; about 3 mm of reading error, ASSUMED to be drawn to scale), mm over the road, and the pipe's room."""
-    top = F["rail_z"][1] - 10 - 41 - 6; low = top - 288; out = low + 172.5; half = 41
-    return {"battery": [low, top], "outlet": out, "outlet flange": [out - 55, out + 55], "plugs": [low + 194, low + 238], "over axle tube": pipe_z(3544) - half - 436, "under rear tube": Q["z"] - Q["high"] / 2 - (pipe_z(3652) + half)}
+    """MG's gas outlet and power sockets, mm over the road, by the maker's drawing MG2000151A rev. A as read by the sway thread, and the pipe's room. Socket housings 44 high: from the manual's picture."""
+    top = F["rail_z"][1] - 10 - 41 - 6; low = top - 288; out = low + 173.5; half = 41
+    return {"battery": [low, top], "outlet": out, "outlet flange": [out - 55, out + 55], "plugs": [low + 195, low + 239], "over axle tube": pipe_z(3544) - half - 436, "under rear tube": Q["z"] - Q["high"] / 2 - (pipe_z(3652) + half)}
 
 
 def report():
