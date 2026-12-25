@@ -1,6 +1,6 @@
 # NOT SENT
 
-*Draft of 2026-12-25 to the makers of the three batteries compared in `floor-pack.md`. Nobody has received it. It may go out only after the owner's yes. Fill in the brackets by hand; keep the filled copy out of the public repository.*
+*Draft of 2026-12-25 to the makers of the batteries compared in `floor-pack.md`. Nobody has received it. It may go out only after the owner's yes. Fill in the brackets by hand; keep the filled copy out of the public repository.*
 
 ---
 
@@ -28,7 +28,7 @@ We are designing a one-off tiny house on a road trailer, in which two people sle
 **Electrical**
 
 10. May one battery run alone at 48 V, and with which extra parts, of what size, weight and price? What current may it give for hours?
-11. Is a switch built in that cuts the battery off, on one pole or both, and can an outside wire open it?
+11. Is a switch built in that cuts the battery off, on one pole or both, and can an outside wire open it? Do you offer a sealed contactor inside the battery, and what does it do in gas that can burn?
 12. What fuse does it have or need: size, and the largest short-circuit current it can break? What short-circuit current can the battery give?
 13. Is precharge for the inverters built in, or must we add it, and for how much capacitance?
 14. Can we read each cell's voltage and temperature, over which connection, and is its description open to customers?
@@ -41,6 +41,7 @@ We are designing a one-off tiny house on a road trailer, in which two people sle
 - *EPTechnologies:* Is the 48 V version the same inside as the ship version with the DNV approval, and does that fire test cover it?
 - *RoyPow:* Is the lasting current of one MBmax14.3H 100 or 140 A? Your papers give both.
 - *Expion360:* Does every cell have its own fuse, and was one cell forced to fail in a full battery?
+- *MG Energy Systems, RS230:* May we have the report of the spread test under IEC 62619, 7.3.3? What are size, weight and price of the Master LV for two batteries that each work on their own? Your manual asks for a moisture-free place: is an open steel frame under a towed house allowed, with IP65? What is the state of the Lloyd's approval?
 
 The design will be published as open source. Please mark anything that we may read but not publish.
 
