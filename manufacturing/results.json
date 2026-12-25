@@ -107,6 +107,67 @@
     247400
    ]
   },
+  "share": {
+   "owners": {
+    "parts and materials": 182000,
+    "chassis": 31300,
+    "tools and jigs": 14300,
+    "tests and reviews": 32500,
+    "licensed trades": 62700,
+    "hall rent": 48100,
+    "shipping and tax": 25800,
+    "reserve": 38400,
+    "builders": 0
+   },
+   "paid": {
+    "parts and materials": 182200,
+    "chassis": 31400,
+    "tools and jigs": 14300,
+    "tests and reviews": 32700,
+    "licensed trades": 62900,
+    "hall rent": 48100,
+    "shipping and tax": 25700,
+    "reserve": 38600,
+    "builders": 159100
+   },
+   "owners_total": [
+    329500,
+    435200,
+    568400
+   ],
+   "paid_total": [
+    433300,
+    594800,
+    805400
+   ],
+   "no_hall": [
+    292100,
+    386900,
+    507000
+   ],
+   "guesses": [
+    [
+     "Things forgotten so far",
+     44000
+    ],
+    [
+     "Paid: electrician",
+     32300
+    ],
+    [
+     "Hall rent",
+     28900
+    ],
+    [
+     "Paid: trailer engineer",
+     26400
+    ],
+    [
+     "Shipping and tax",
+     23300
+    ]
+   ]
+  },
   "panel_area_m2": 77.3,
   "panels": [
    [
@@ -499,6 +560,67 @@
     93100,
     154200,
     242800
+   ]
+  },
+  "share": {
+   "owners": {
+    "parts and materials": 187400,
+    "chassis": 27000,
+    "tools and jigs": 14300,
+    "tests and reviews": 31000,
+    "licensed trades": 55700,
+    "hall rent": 46300,
+    "shipping and tax": 25800,
+    "reserve": 38600,
+    "builders": 0
+   },
+   "paid": {
+    "parts and materials": 187800,
+    "chassis": 26900,
+    "tools and jigs": 14400,
+    "tests and reviews": 31000,
+    "licensed trades": 55800,
+    "hall rent": 46500,
+    "shipping and tax": 25800,
+    "reserve": 38800,
+    "builders": 155700
+   },
+   "owners_total": [
+    323600,
+    425900,
+    555700
+   ],
+   "paid_total": [
+    424800,
+    582700,
+    787300
+   ],
+   "no_hall": [
+    287400,
+    379700,
+    496900
+   ],
+   "guesses": [
+    [
+     "Things forgotten so far",
+     44200
+    ],
+    [
+     "Paid: electrician",
+     32300
+    ],
+    [
+     "Hall rent",
+     28300
+    ],
+    [
+     "Paid: trailer engineer",
+     24900
+    ],
+    [
+     "Shipping and tax",
+     23400
+    ]
    ]
   },
   "panel_area_m2": 88.3,

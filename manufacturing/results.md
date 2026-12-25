@@ -18,6 +18,26 @@ Made by `python manufacturing/plan.py` from `plan.yaml` and `cost.yaml`. Do not 
 | dosing | 101 (56 to 181) | 101 (56 to 181) |
 | controls | 250 (136 to 460) | 250 (136 to 460) |
 
+## Where the money goes, US dollars
+
+Each amount is the average over the draws near the middle total, so the columns add up.
+
+| | Gooseneck, two owners do all work that needs no licence | Gooseneck, everybody is paid | Bumper-pull, two owners | Bumper-pull, everybody is paid |
+| --- | --- | --- | --- | --- |
+| parts and materials | $182,000 | $182,200 | $187,400 | $187,800 |
+| chassis | $31,300 | $31,400 | $27,000 | $26,900 |
+| tools and jigs | $14,300 | $14,300 | $14,300 | $14,400 |
+| tests, inspections and engineers' reviews | $32,500 | $32,700 | $31,000 | $31,000 |
+| licensed trades | $62,700 | $62,900 | $55,700 | $55,800 |
+| hall rent | $48,100 | $48,100 | $46,300 | $46,500 |
+| shipping and tax | $25,800 | $25,700 | $25,800 | $25,800 |
+| reserve for forgotten things | $38,400 | $38,600 | $38,600 | $38,800 |
+| building work without a licence | $0 | $159,100 | $0 | $155,700 |
+| **total, middle and range** | $435,200 ($329,500 to $568,400) | $594,800 ($433,300 to $805,400) | $425,900 ($323,600 to $555,700) | $582,700 ($424,800 to $787,300) |
+| two owners with a hall of their own | $386,900 ($292,100 to $507,000) |  | $379,700 ($287,400 to $496,900) |  |
+
+Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): Things forgotten so far $44,200; Paid: electrician $32,300; Hall rent $28,300; Paid: trailer engineer $24,900; Shipping and tax $23,400 (bumper-pull).
+
 ## Cost, US dollars
 
 Middle value, and the range that holds 8 of 10 draws.

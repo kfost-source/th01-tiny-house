@@ -125,19 +125,34 @@ def triangle(u, v):
     c = (m - lo) / (hi - lo)
     return np.where(u < c, lo + np.sqrt(u * (hi - lo) * (m - lo)), hi - np.sqrt((1 - u) * (hi - lo) * (hi - m)))
 
-def cost(trailer, n=40000, seed=7, rho=0.5, only=None):
-    """Seeded draw. rho ties all lines together: whoever guessed one price too low probably guessed them all too low (ASSUMED)."""
-    r = np.random.default_rng(seed); common = r.standard_normal(n)
-    cdf = lambda z: 0.5 * (1 + np.vectorize(math.erf)(z / math.sqrt(2)))
+def draws(trailer, n=40000, seed=7, rho=0.5, only=None):
+    """Seeded draws of every bill, as (group, name) -> dollars. rho ties all lines together: whoever guessed one price too low probably guessed them all too low (ASSUMED)."""
+    r = np.random.default_rng(seed); common = r.standard_normal(n); cdf = lambda z: 0.5 * (1 + np.vectorize(math.erf)(z / math.sqrt(2)))
     draw = lambda v: triangle(cdf(math.sqrt(rho) * common + math.sqrt(1 - rho) * r.standard_normal(n)), v)
-    L = [l for l in lines(trailer) if only is None or l[1] == only]
-    parts = sum(draw(l[2]) for l in L); extra = parts * (draw(C["shipping_tax"]["value"]) + draw(C["forgotten"]["value"]))
-    out = {"parts": parts, "shipping, tax, forgotten things": extra}; own = total(trailer, only)[0]
+    group = {l["name"]: l.get("group", "parts and materials") for l in C["lines"]}
+    D = {(group[l[0]], l[0]): draw(l[2]) for l in lines(trailer) if only is None or l[1] == only}; parts = sum(D.values())
+    D["shipping and tax", "Shipping and tax"] = parts * draw(C["shipping_tax"]["value"]); D["reserve", "Things forgotten so far"] = parts * draw(C["forgotten"]["value"])
     if only is None:
-        w = C["workshop"]; out["paid professionals"] = sum(draw(h) * draw(C["rates"][k]["rate"]) for k, h in paid(trailer).items())
-        out["workshop rent"] = draw([hall(calendar(trailer, i)) / 12 * w["area_ft2"] for i in range(3)]) * draw(w["per_ft2_year"])
-    out["all bills"] = sum(out.values()); out["builders' own hours, if they were paid"] = draw(own) * draw(C["rates"]["own"]["rate"])
+        for k, h in paid(trailer).items(): D["licensed trades" if k != "trailer_engineer" else "tests and reviews", f"Paid: {k.replace('_', ' ')}"] = draw(h) * draw(C["rates"][k]["rate"])
+        w = C["workshop"]; D["hall rent", "Hall rent"] = draw([hall(calendar(trailer, i)) / 12 * w["area_ft2"] for i in range(3)]) * draw(w["per_ft2_year"])
+    D["builders", "Builders' own hours, if paid"] = draw(total(trailer, only)[0]) * draw(C["rates"]["own"]["rate"])
+    return D
+
+def cost(trailer, only=None, **k):
+    D = draws(trailer, only=only, **k); has = lambda *g: sum((v for (a, _), v in D.items() if a in g), 0.0)
+    out = {"parts": sum(v for (a, b), v in D.items() if b in {l["name"] for l in C["lines"]}), "shipping, tax, forgotten things": has("shipping and tax", "reserve")}
+    if only is None: out |= {"paid professionals": sum(v for (_, b), v in D.items() if b.startswith("Paid: ")), "workshop rent": has("hall rent")}
+    out["all bills"] = sum(out.values()); out["builders' own hours, if they were paid"] = has("builders")
     return {k: [int(round(x, -2)) for x in np.percentile(v, [10, 50, 90])] for k, v in out.items()}
+
+GROUPS = ["parts and materials", "chassis", "tools and jigs", "tests and reviews", "licensed trades", "hall rent", "shipping and tax", "reserve", "builders"]
+def share(trailer):
+    """The total taken apart. Middles of parts do not add up to the middle of the sum, so each amount is the average over the draws whose total lies in the middle tenth."""
+    D = draws(trailer); G = {g: sum(v for (a, _), v in D.items() if a == g) for g in GROUPS}; own = sum(v for g, v in G.items() if g != "builders"); full = own + G["builders"]
+    near = lambda t: (t > np.percentile(t, 45)) & (t < np.percentile(t, 55)); p = lambda v: [int(round(x, -2)) for x in np.percentile(v, [10, 50, 90])]
+    amount = lambda t: {g: int(round(float(G[g][near(t)].mean()), -2)) for g in GROUPS}
+    swing = sorted(((b, int(round(float(np.percentile(v, 90) - np.percentile(v, 10)), -2))) for (g, b), v in D.items() if g != "builders"), key=lambda x: -x[1])[:5]
+    return dict(owners=amount(own) | {"builders": 0}, paid=amount(full), owners_total=p(own), paid_total=p(full), no_hall=p(own - G["hall rent"]), guesses=swing)
 
 def home_panels(trailer):
     """Buying flat panels against gluing them at home, likely values and ranges."""
@@ -151,7 +166,7 @@ def results():
     for t in TRAILERS:
         own, pro = total(t); cal = [calendar(t, i) for i in range(3)]
         R[t] = dict(helpers=helpers(t), own_hours=own, paid_hours=pro, working_days=[round(c[0]) for c in cal], months=[round(months(c[0]), 1) for c in cal], longest_chain_days=round(cal[1][2]),
-                    modules={m: dict(own=total(t, m)[0], paid=total(t, m)[1]) for m in ("house", "garden", "dosing", "controls")}, cost=cost(t), panel_area_m2=round(area(t), 1),
+                    modules={m: dict(own=total(t, m)[0], paid=total(t, m)[1]) for m in ("house", "garden", "dosing", "controls")}, cost=cost(t), share=share(t), panel_area_m2=round(area(t), 1),
                     panels=[[int(round(x, -2)) for x in v] for v in home_panels(t)[:2]],
                     lines=[[l[0], l[1], [int(round(x, -2)) for x in l[2]], l[3]] for l in lines(t)])
     R["alone"] = {m: cost("bumper", only=m) for m in ("garden", "dosing", "controls")}
@@ -168,6 +183,11 @@ def tables(R):
          f"| Calendar, two builders, five days a week, months | {g['months'][1]} ({g['months'][0]} to {g['months'][2]}) | {b['months'][1]} ({b['months'][0]} to {b['months'][2]}) |", "",
          "| Module, builders' own hours | Shorter gooseneck | 8.0 m bumper-pull |", "| --- | --- | --- |"]
     o += [f"| {m} | {hrs(g['modules'][m]['own'])} | {hrs(b['modules'][m]['own'])} |" for m in g["modules"]]
+    label = {"builders": "building work without a licence", "tests and reviews": "tests, inspections and engineers' reviews", "reserve": "reserve for forgotten things"}
+    o += ["", "## Where the money goes, US dollars", "", "Each amount is the average over the draws near the middle total, so the columns add up.", "", "| | Gooseneck, two owners do all work that needs no licence | Gooseneck, everybody is paid | Bumper-pull, two owners | Bumper-pull, everybody is paid |", "| --- | --- | --- | --- | --- |"]
+    o += [f"| {label.get(k, k)} | " + " | ".join(money(x["share"][c][k]) for x in (g, b) for c in ("owners", "paid")) + " |" for k in GROUPS]
+    o += ["| **total, middle and range** | " + " | ".join(span(x["share"][c]) for x in (g, b) for c in ("owners_total", "paid_total")) + " |", "| two owners with a hall of their own | " + " |  | ".join(span(x["share"]["no_hall"]) for x in (g, b)) + " |  |", "",
+          "Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): " + "; ".join(f"{a} {money(v)}" for a, v in b["share"]["guesses"]) + " (bumper-pull)."]
     o += ["", "## Cost, US dollars", "", "Middle value, and the range that holds 8 of 10 draws.", "", "| | Shorter gooseneck | 8.0 m bumper-pull |", "| --- | --- | --- |"]
     o += [f"| {k if k != 'all bills' else '**All bills**'} | {span(g['cost'][k])} | {span(b['cost'][k])} |" for k in g["cost"]]
     o += ["", "| One module alone, parts with shipping and forgotten things | |", "| --- | --- |"] + [f"| {m} | {span(v['all bills'])} |" for m, v in R["alone"].items()]

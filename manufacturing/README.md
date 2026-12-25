@@ -57,6 +57,28 @@ The published figure for a first tiny house is [507 hours](https://thetinylife.c
 
 ## What drives the cost
 
+Middle amounts, from [results.md](results.md):
+
+| | Shorter gooseneck | 8.0 m bumper-pull |
+| --- | --- | --- |
+| Parts and materials | $182,000 | $187,400 |
+| Chassis: frame, axles, brakes, coupler, legs | $31,300 | $27,000 |
+| Licensed trades | $62,700 | $55,700 |
+| Tests, inspections, engineers' reviews | $32,500 | $31,000 |
+| Tools and jigs | $14,300 | $14,300 |
+| Hall rent, about 17 months | $48,100 | $46,300 |
+| Shipping and tax | $25,800 | $25,800 |
+| Reserve for forgotten things | $38,400 | $38,600 |
+| **Two owners do all work that needs no licence** | **$435,200** (329,500 to 568,400) | **$425,900** (323,600 to 555,700) |
+| Building work, if it is paid at $60 an hour | $159,100 | $155,700 |
+| **Everybody is paid** | **$594,800** (433,300 to 805,400) | **$582,700** (424,800 to 787,300) |
+
+The first total is the one quoted everywhere: it never contained the owners' own hours. With a hall of their own, two owners come to about $387,000 or $380,000. "Licensed trades" follows this plan, not only the law: some states may let an owner do part of it.
+
+**Why so much more than the parts list:** that list prices 33 of 44 lines, about $26,600, and has no body panels, windows, frame, furniture, wiring, tanks or dosing machine.
+
+**The five largest guesses,** by how far each alone moves the bills (8 of 10 draws, bumper-pull): forgotten things $44,200, the electrician's hours and rate $32,300, hall rent $28,300, the engineers' hours and rate $24,900, shipping and tax $23,400.
+
 Likely values for the bumper-pull, before shipping and tax: body panels $36,100, parts with a shop price $22,600, vacuum glass $22,300, dosing machine $18,450, frame metal $15,000, kitchen and furniture $15,000. On top come shipping, tax and forgotten things ($64,100), professionals ($80,400), and a rented hall ($45,900).
 
 **One module alone:** garden $11,800 (8,400 to 16,500), dosing bay with its machine $26,000 (20,300 to 32,700), controls $9,100 (6,400 to 12,700). Without hall or professionals.

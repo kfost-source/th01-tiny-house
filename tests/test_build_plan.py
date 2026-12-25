@@ -59,6 +59,13 @@ def test_cost_draw():
     assert lo < mid < hi and c["parts"][0] < likely < c["parts"][2]
     assert plan.cost("bumper", n=4000) == c, "same seed, same answer"
 
+@pytest.mark.parametrize("t", plan.TRAILERS)
+def test_cost_split_adds_up(t):
+    x = plan.share(t); c = plan.cost(t)
+    assert x["owners_total"] == c["all bills"] and x["owners"]["builders"] == 0
+    for k in ("owners", "paid"): assert abs(sum(x[k].values()) - x[k + "_total"][1]) < 1500
+    assert x["paid_total"][1] > x["owners_total"][1] > x["no_hall"][1] and len(x["guesses"]) == 5
+
 def test_service_verdicts():
     J = {j["id"]: j for j in service.D["jobs"]}
     assert len(J) == 20 and all(j["a_year"] >= service.D["jobs"][-1]["a_year"] for j in J.values())
