@@ -4,11 +4,14 @@
 
 ## Loading plan for moving day (2026-12-25)
 
-- **Result:** the truck load is about 350 kg (772 lb). On paper the 8 ft bed holds its share, both window ladders included, under a limit of 43 cm. Half of the belongings, the table and seats, 108 kg, go into the cab, **which nobody has checked.** CALCULATED from mostly ASSUMED sizes, tried by nobody. Reviewed once, 10 findings acted on, corrections not reviewed again.
+- **Result:** the truck load is about 351 kg (774 lb) and has a place on paper: 242 kg in the 8 ft bed, both window ladders included, under a limit of 43 cm; 101 kg in the crew cab, soft bags, table, seats and water, **with the rear bench out.** The only published floor is for a Ram. CALCULATED from mostly ASSUMED sizes, tried by nobody. Reviewed twice, 25 findings acted on, the last corrections not reviewed again.
+- **Tying down is not solved:** no known tie points in the bed hold SAF-08's 3 g, and nobody shows that the cab's load holds in a crash.
+- **Example truck:** Ford F-350 2025, gas, single wheels, crew cab, all-terrain tyres (pull request 50). `reports/gate-1/gooseneck.md` still names payload figures that leave the people out; its owner has to correct that.
 - **The chains cannot be reached by hand** from the side of the bed as drawn. Nobody can hitch until trailer solves it.
 - **House:** 150 kg by cupboard, 55 kg in the last metre at the rear wall (130 before, 134 allowed), nothing over the truck.
 - **Found on the way:** the neck prop on sale only steadies, it cannot carry the hitch load; pads of 19 mm are not calculated for the legs; the spare wheel takes a quarter of the bed.
-- **Ladder hook:** a hook alone is too weak when the ladder hangs free (1.4 times to yield). Recommended to draw: an arm that drops into a flush socket, plus stand-off legs on the wall 650 mm lower (2.2 times). Socket, latch and wall not shown.
+- **Ladder hook:** hanging free it bends in side wind (0.9 times to yield). Recommended to draw: an arm that drops into a deep flush socket, stand-off legs on the wall 650 mm lower, foot always tied (3.0 times). Socket, latch and wall not shown.
+- **New page:** the garden on the road, from the garden study's plan on paper.
 - **Next:** trailer: chains, prop, pads, spare wheel's place. Structures: the hook. Garden: do pumps draw from tanks at 25 L. Layout: crates and ground panels both stand in the aisle.
 - **Files:** `reports/gate-4/loading-plan.md`, `sim/loading/`, `handbook/routines/8-packing-the-truck.md`, `tests/test_loading.py`. Cloud work: still to be copied to the owner's computer.
 

@@ -22,13 +22,26 @@ def test_house():
     h = L.house(); assert h["kg"] == 150 and h["rear"] <= L.P["house"]["rear_limit"] and all(v["x"] > 0 for v in L.P["house"]["stay"].values())      # nothing over the truck
 
 
-def test_belongings(): assert sum(v["kg"] for k, v in L.P["truck_items"].items() if k.startswith("belongings")) == 120
+def test_belongings(): assert sum(v["kg"] for k, v in L.P["truck_items"].items() if k.startswith(("belongings", "soft bag"))) == 120
+
+
+def test_cab():
+    b = L.boxes("cab"); assert L.cab_faults(b) == []
+    assert L.cab_faults(b | {"too high": [[0, 100], [630, 700], [540, 700]]}) and L.cab_faults(b | {"clash": [[0, 100], [0, 100], [0, 50]]})
+    assert not any(w in k for k in b for w in ("diesel", "anchor", "chock", "belongings box"))      # nothing hard and heavy, no fuel, with people
 
 
 def test_arm_by_hand():
-    """0.7 x 3,336 N x 530 mm over 12 x 60 x 60 / 6 mm3 = 172 N/mm2 hanging free, x 180 mm = 58 resting on the wall."""
-    assert L.hook()["free"] == pytest.approx(171.9, abs=0.2) and L.hook()["rest"] == pytest.approx(58.4, abs=0.2)
+    """0.7 x 3,336 N x 530 mm over 15 x 60 x 60 / 6 mm3 = 137.5 N/mm2 hanging free, x 180 mm = 46.7 on the wall; wind 0.8 kN x 1,100 / 483 mm more on one arm."""
+    k = L.hook(); assert k["free"] == pytest.approx(137.5, abs=0.2) and k["rest"] == pytest.approx(46.7, abs=0.2) and k["windy"] - k["one"] == pytest.approx(1822, abs=1)
+
+
+def test_needed_first_lies_free():
+    """What arrival needs while still hitched lies ahead of the house, within 0.75 m of the bed's outer side, with only the first of them on top."""
+    b = L.boxes(); f = {k: q for k, q in b.items() if k.startswith(("four chocks", "two levelling", "four pads", "house anchors"))}; assert len(f) == 4
+    for k, q in f.items(): assert q[0][1] <= -350 and 1016 - sum(q[1]) / 2 < 750, k
+    assert {o for k, q in f.items() for o, z in b.items() if o != k and z[2][0] >= q[2][1] and L.meet(q[:2], z[:2])} <= set(f)
 
 
 def test_results_are_current():
-    for n, t in {"results.txt": L.report(), "truck.svg": L.draw_truck(), "house.svg": L.draw_house()}.items(): assert (ROOT / "sim/loading" / n).read_text(encoding="utf-8") == t, n
+    for n, t in {"results.txt": L.report(), "truck.svg": L.draw_truck(), "house.svg": L.draw_house(), "cab.svg": L.draw_cab()}.items(): assert (ROOT / "sim/loading" / n).read_text(encoding="utf-8") == t, n

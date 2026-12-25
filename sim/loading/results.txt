@@ -2,24 +2,27 @@ Made by loading.py from plan.yaml. CALCULATED from ASSUMED and SOURCED sizes.
 
 TRUCK
 faults in the plan: none
-  two bed window ladders, flat, arms folded: 17.5 kg, top 390 of 427 mm allowed, 37 spare
+  two bed window ladders, flat, arms folded: 18.4 kg, top 390 of 427 mm allowed, 37 spare
   spare wheel of the house and its carrier: 44 kg, top 235 of 427 mm allowed, 192 spare
-  belongings box 1a, 400 x 300 x 300: 10 kg, top 300 of 494 mm allowed, 194 spare
+  belongings box 1a, 400 x 230 x 350: 10 kg, top 350 of 463 mm allowed, 113 spare
   belongings box 1b, 400 x 250 x 300: 10 kg, top 300 of 446 mm allowed, 146 spare
   belongings box 2, 600 x 400 x 235: 20 kg, top 235 of 440 mm allowed, 205 spare
   belongings box 3a, 400 x 300 x 235: 10 kg, top 235 of 511 mm allowed, 276 spare
   belongings box 3b, 400 x 300 x 235: 10 kg, top 235 of 513 mm allowed, 278 spare
-  ground panel anchors: 8 kg, top 150 of 471 mm allowed, 321 spare
-  house anchors, straps, drive machine, test tools: 56 kg, top 220 of 438 mm allowed, 218 spare
-  neck prop, folded: 10.9 kg, top 200 of 427 mm allowed, 227 spare
-  four chocks, two and two: 16.4 kg, top 310 of 452 mm allowed, 142 spare
-  two levelling ramps, on the chocks: 6 kg, top 420 of 453 mm allowed, 33 spare
+  ground panel anchors: 8 kg, top 150 of 450 mm allowed, 300 spare
+  house anchors, straps, drive machine, test tools: 56 kg, top 250 of 439 mm allowed, 189 spare
+  neck prop, folded: 10.9 kg, top 200 of 453 mm allowed, 253 spare
+  four chocks, two and two: 16.4 kg, top 310 of 427 mm allowed, 117 spare
+  two levelling ramps, on the chocks: 6 kg, top 410 of 429 mm allowed, 19 spare
   empty diesel cans in their box: 8 kg, top 350 of 462 mm allowed, 112 spare
-  four pads, on edge: 6.7 kg, top 305 of 450 mm allowed, 145 spare
+  four pads, on the anchors: 6.7 kg, top 330 of 440 mm allowed, 110 spare
+  shore cord and surge guard, on the wheel: 7.5 kg, top 385 of 451 mm allowed, 66 spare
 lowest limit anywhere in the bed: 426 mm above its floor
-in the bed 233.5 kg, in the cab 108.5 kg, covers and straps 8.0 kg, together 350 kg = 772 lb
-with people and hitch kit 560 kg; a door sticker of 1905 kg then leaves 1345 kg = 2965 lb for the hitch load
-to hold the bed's load at 0.8 g forward: 1.8 kN in all, 0.5 g sideways 1.1, 3 g upward 6.9 kN
+in the bed 241.9 kg, in the cab 101.0 kg, covers and straps 8.0 kg, together 351 kg = 774 lb
+with people and hitch kit 561 kg; a door sticker of 1905 kg then leaves 1344 kg = 2963 lb for the hitch load
+to hold the bed's load at 0.8 g forward: 1.9 kN in all, 0.5 g sideways 1.2, 3 g upward 7.1 kN
+to hold it by SAF-08, 1.5 on yield at 3 g with one fixing open: 10.7 kN upward
+cab: faults none; to hold it at 0.8 g 0.8 kN, in a crash of 20 g 20 kN in all, one bag 2.9
 
 HOUSE
 stays: 150 kg, of it within a metre of the rear wall 55 (was 130, limit 134), above 0.9 m 5, over the truck 0
@@ -28,7 +31,10 @@ its part of the hitch load +13 kg; the older plan of 270 kg +17
 garden water 33 kg on board, not in these sums, +9 kg on the hitch
 
 LADDER ARM
-worse side 2335 N, arm of 12 x 60 mm, aluminium 1.9 kg a pair, steel 5.4
-hanging free: 172 N/mm2, aluminium 1.4 times to yield; the socket pulls 6.2 kN out of the wall
-resting on the wall 650 mm lower: 58 N/mm2, with side wind 108, aluminium 2.2 times; pushes 1.3 kN on the wall there, the socket pulls 3.4 kN out
-in a 40 mm hook at least 10.5 kN of local force; pin 41 N/mm2, 2.9 times
+worse side 2335 N, arm of 15 x 60 mm, aluminium 2.3 kg a pair, steel 6.8
+hanging free: 138 N/mm2, aluminium 1.7 times to yield
+hanging free in side wind: 277 N/mm2, aluminium 0.9 times to yield
+resting on the wall 650 mm lower: 47 N/mm2, aluminium 5.1 times to yield
+the same in side wind, foot tied: 79 N/mm2, aluminium 3.0 times to yield
+the same in side wind, foot not tied: 115 N/mm2, aluminium 2.1 times to yield
+worst case at rest on the wall: 4157 N on one arm, pushes 2.2 kN on the wall, the socket pulls 6.0 kN out; in a 40 mm hook at least 19 kN of local force; pin 74 N/mm2, 1.6 times

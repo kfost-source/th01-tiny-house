@@ -10,6 +10,7 @@
 
 - [ ] By day, dry, gusts forecast below 34 mph (15 m/s), everybody out. Chocks tight, both sides, front and behind. <!-- makers, SAF-17, SAF-27 -->
 - [ ] **Anchor straps off now,** by hand, or the legs pull against them.* From here on stay with the house. <!-- SAF-17, guides -->
+- [ ] Then unscrew the anchors with the drive machine; lift them one by one. <!-- SAF-17, guides -->
 - [ ] Prop under the neck out, from the side, then both rear jacks up, **before the front legs move.** <!-- guides, SAF-16 -->
 - [ ] [Packing part 1](8-packing-the-truck.md) done. <!-- guides -->
 - [ ] Ball tight, not cracked, its size the one on the coupler (open). Coupler clean, greased, open. <!-- makers -->
@@ -38,7 +39,7 @@
 - [ ] Below 5 mph (8 km/h), house brakes only: do you feel them? <!-- makers -->
 - [ ] [Packing part 2](8-packing-the-truck.md). <!-- SAF-05 -->
 
-**Stopping halfway?** Coupler fully latched, or truck driven clear, never in between. Chocks in, legs and rear jacks down and locked, anchors on again. No anchors: an adult stays there awake, only by day, dry, below 34 mph (15 m/s).* Otherwise everybody keeps clear. <!-- SAF-17 -->
+**Stopping halfway?** Coupler fully latched, or truck driven clear, never in between. Chocks in, legs and rear jacks down and locked, anchors on again. No anchors: an adult stays there awake, only by day, dry, below 34 mph (15 m/s).* Otherwise everybody keeps clear. **Nobody sleeps in a hitched house, or before ladders and prop are back.** <!-- SAF-17, SAF-40, SAF-16 -->
 
 Back to [Before driving off](2-before-driving-off.md).
 

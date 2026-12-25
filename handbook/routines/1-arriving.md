@@ -17,13 +17,13 @@
 
 ## 2. Before anyone sleeps
 
-- [ ] **NEVER SKIP: hang both window ladders from the truck at the bed windows and lock them. Lift each: it must stay. Open both windows. No ladder: nobody sleeps here.†** <!-- SAF-40, M-53, guides -->
+- [ ] **NEVER SKIP, two people: hang both window ladders at the bed windows.** Ground cleared below. Both latches in, both legs on the wall, foot tied. Then one person's full weight on the lowest rung. Open both windows. No ladder: nobody sleeps here.† <!-- SAF-40, M-53, guides -->
 - [ ] Three anchors a side, each pull-tested. No force is set yet: **nobody sleeps here until it is.**† <!-- SAF-17, M-45, M-46 -->
 - [ ] **Prop under the neck** (not chosen yet) every time someone sleeps there.* Set it from the side, legs locked, chocks tight, never go under. Not possible: nobody sleeps here. <!-- SAF-16, guides -->
 - [ ] Shore power: test the post, then plug in.† <!-- FM-P25, M-46 -->
 - [ ] Knob to Arrival. Fill the drinking tank through the open funnel. <!-- controls, SAF-11 -->
 - [ ] Taps shut: 2-minute leak test, look under sinks. Then let the air out. <!-- controls, water -->
-- [ ] Garden: fill its tanks again, water moving in every loop, no puddle? **Today,** leaves can wilt within 1 to 4 hours without it.* <!-- controls -->
+- [ ] [Garden](9-garden-on-the-road.md): clean water in, moving in every loop, no puddle? **Today,** leaves can wilt within 1 to 4 hours without it.* <!-- controls -->
 - [ ] Water heater's breaker on only when its tank is full. No shower or hot water until the green lamp is lit.† <!-- SAF-12, SAF-34, M-48 -->
 - [ ] Drinking water from the truck inside.† <!-- M-42 -->
 - [ ] Phone works? If not, leave no pet alone.* <!-- controls -->
