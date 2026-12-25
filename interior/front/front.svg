@@ -1,100 +1,115 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 780" font-family="Helvetica, Arial, sans-serif"><rect width="1160" height="780" fill="#fbfaf6"/><text x="24.0" y="34.0" font-size="21" fill="#26302b" text-anchor="start" font-weight="bold">Garden front: two posts, two beams, sliding panes</text>
-<text x="24.0" y="56.0" font-size="13" fill="#6b746e" text-anchor="start" font-weight="normal">Seventh version: slot open at 612 to 674, floor gap open to x 2,600. Heights in mm: lower beam 545, upper beam 1,917, ceiling 2,440. Nothing is carried by the garden rack.</text>
-<rect x="34.3" y="611.7" width="539.9" height="112.1" fill="#dedbcf" stroke="#26302b" stroke-width="1" />
-<rect x="293.5" y="611.7" width="10.3" height="147.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<line x1="214.3" y1="611.7" x2="214.3" y2="723.7" stroke="#6b746e" stroke-width="1" stroke-dasharray=""/>
-<line x1="394.3" y1="611.7" x2="394.3" y2="723.7" stroke="#6b746e" stroke-width="1" stroke-dasharray=""/>
-<rect x="34.3" y="241.2" width="183.6" height="360.2" fill="#dcebee" stroke="#26302b" stroke-width="1" fill-opacity=".8"/>
-<rect x="34.3" y="241.2" width="6.8" height="360.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="211.1" y="241.2" width="6.8" height="360.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="34.3" y="483.7" width="183.6" height="5.1" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="34.3" y="594.6" width="183.6" height="6.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="41.0" y="576.8" width="170.1" height="16.7" fill="#26302b" stroke="#26302b" stroke-width="1" />
-<rect x="34.3" y="570.1" width="183.6" height="6.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="109.9" y="472.6" width="32.4" height="5.4" fill="#26302b" stroke="#26302b" stroke-width="1" />
-<rect x="390.7" y="241.2" width="183.6" height="360.2" fill="#dcebee" stroke="#26302b" stroke-width="1" fill-opacity=".8"/>
-<rect x="390.7" y="241.2" width="6.8" height="360.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="567.5" y="241.2" width="6.8" height="360.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="390.7" y="483.7" width="183.6" height="5.1" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="390.7" y="594.6" width="183.6" height="6.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="397.4" y="576.8" width="170.1" height="16.7" fill="#26302b" stroke="#26302b" stroke-width="1" />
-<rect x="390.7" y="570.1" width="183.6" height="6.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="466.2" y="472.6" width="32.4" height="5.4" fill="#26302b" stroke="#26302b" stroke-width="1" />
-<rect x="212.5" y="241.2" width="183.6" height="360.2" fill="#dcebee" stroke="#26302b" stroke-width="1" fill-opacity=".8"/>
-<rect x="212.5" y="241.2" width="6.8" height="360.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="389.3" y="241.2" width="6.8" height="360.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="212.5" y="483.7" width="183.6" height="5.1" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="212.5" y="594.6" width="183.6" height="6.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="219.2" y="576.8" width="170.1" height="16.7" fill="#26302b" stroke="#26302b" stroke-width="1" />
-<rect x="212.5" y="570.1" width="183.6" height="6.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="288.1" y="472.6" width="32.4" height="5.4" fill="#26302b" stroke="#26302b" stroke-width="1" />
-<rect x="58.0" y="594.3" width="6.5" height="10.8" fill="#b4382a" stroke="#26302b" stroke-width="1" />
-<rect x="187.6" y="594.3" width="6.5" height="10.8" fill="#b4382a" stroke="#26302b" stroke-width="1" />
-<rect x="236.2" y="594.3" width="6.5" height="10.8" fill="#b4382a" stroke="#26302b" stroke-width="1" />
-<rect x="365.8" y="594.3" width="6.5" height="10.8" fill="#b4382a" stroke="#26302b" stroke-width="1" />
-<rect x="414.4" y="594.3" width="6.5" height="10.8" fill="#b4382a" stroke="#26302b" stroke-width="1" />
-<rect x="544.0" y="594.3" width="6.5" height="10.8" fill="#b4382a" stroke="#26302b" stroke-width="1" />
-<text x="301.6" y="589.8" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="normal">slot, always open: 1,145 cm²</text>
-<rect x="34.3" y="601.4" width="539.9" height="10.3" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="34.3" y="230.9" width="539.9" height="10.3" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="24.0" y="100.0" width="10.3" height="658.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="574.2" y="100.0" width="10.3" height="658.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="34.3" y="100.0" width="539.9" height="89.9" fill="#f4f1e8" stroke="#26302b" stroke-width="1" />
-<rect x="34.3" y="190.4" width="540.0" height="40.0" fill="#c9d3cd" stroke="#26302b" stroke-width="1" />
-<rect x="304.3" y="724.2" width="270.0" height="34.0" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="588.1" y="114.3" width="127.4" height="283.2" fill="#dcebee" stroke="#26302b" stroke-width="1" fill-opacity=".8"/>
-<rect x="588.1" y="114.3" width="6.8" height="283.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="708.7" y="114.3" width="6.8" height="283.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="710.1" y="114.3" width="127.4" height="283.2" fill="#dcebee" stroke="#26302b" stroke-width="1" fill-opacity=".8"/>
-<rect x="710.1" y="114.3" width="6.8" height="283.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="830.7" y="114.3" width="6.8" height="283.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="577.8" y="397.5" width="270.0" height="10.3" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="577.8" y="100.0" width="270.0" height="10.3" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="577.8" y="100.0" width="10.3" height="307.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="837.5" y="100.0" width="10.3" height="307.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="577.8" y="420.0" width="270.0" height="291.6" fill="#eceae2" stroke="#26302b" stroke-width="1" />
-<text x="712.8" y="569.8" font-size="12" fill="#6b746e" text-anchor="middle" font-weight="normal">dosing machine</text>
-<text x="644.5" y="326.8" font-size="12" fill="#6b746e" text-anchor="middle" font-weight="normal">high shelves</text>
-<text x="780.8" y="326.8" font-size="12" fill="#6b746e" text-anchor="middle" font-weight="normal">two leaves</text>
-<text x="301.6" y="148.6" font-size="12" fill="#6b746e" text-anchor="middle" font-weight="normal">light strip, two overlapping sheets: air passes</text>
-<text x="301.6" y="216.1" font-size="12" fill="#26302b" text-anchor="middle" font-weight="normal">refrigerant spill trough, on brackets</text>
-<text x="301.6" y="421.3" font-size="13" fill="#26302b" text-anchor="middle" font-weight="normal">three leaves, two tracks</text>
-<text x="301.6" y="440.2" font-size="12" fill="#6b746e" text-anchor="middle" font-weight="normal">680 x 1319 mm each, lift out</text>
-<text x="165.2" y="548.2" font-size="11" fill="#b4382a" text-anchor="middle" font-weight="normal">red: two locking pins a leaf</text>
-<text x="165.2" y="677.8" font-size="12" fill="#6b746e" text-anchor="middle" font-weight="normal">covers lift off, foot unbolts</text>
-<text x="163.9" y="746.7" font-size="12" fill="#26302b" text-anchor="middle" font-weight="normal">130 mm open to x 2,600: 510 cm²</text>
-<line x1="24.0" y1="758.8" x2="855.1" y2="758.8" stroke="#26302b" stroke-width="1" stroke-dasharray=""/>
-<line x1="24.0" y1="100.0" x2="855.1" y2="100.0" stroke="#26302b" stroke-width="1" stroke-dasharray=""/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 810" font-family="Helvetica, Arial, sans-serif"><rect width="1160" height="810" fill="#fbfaf6"/><text x="24.0" y="34.0" font-size="21" fill="#26302b" text-anchor="start" font-weight="bold">Garden front: two posts, two beams, sliding panes</text>
+<text x="24.0" y="56.0" font-size="13" fill="#6b746e" text-anchor="start" font-weight="normal">Eighth version: closed up to the ceiling; slot open at 612 to 674, floor gap open to x 2,600. Heights in mm: lower beam 545, upper beam 1,917, ceiling 2,440. Nothing is carried by the garden rack.</text>
+<rect x="34.3" y="641.7" width="539.9" height="112.1" fill="#dedbcf" stroke="#26302b" stroke-width="1" />
+<rect x="293.5" y="641.7" width="10.3" height="147.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<line x1="214.3" y1="641.7" x2="214.3" y2="753.7" stroke="#6b746e" stroke-width="1" stroke-dasharray=""/>
+<line x1="394.3" y1="641.7" x2="394.3" y2="753.7" stroke="#6b746e" stroke-width="1" stroke-dasharray=""/>
+<rect x="34.3" y="271.2" width="183.6" height="360.2" fill="#dcebee" stroke="#26302b" stroke-width="1" fill-opacity=".8"/>
+<rect x="34.3" y="271.2" width="6.8" height="360.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="211.1" y="271.2" width="6.8" height="360.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="34.3" y="513.7" width="183.6" height="5.1" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="34.3" y="624.6" width="183.6" height="6.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="41.0" y="606.8" width="170.1" height="16.7" fill="#26302b" stroke="#26302b" stroke-width="1" />
+<rect x="34.3" y="600.1" width="183.6" height="6.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="109.9" y="502.6" width="32.4" height="5.4" fill="#26302b" stroke="#26302b" stroke-width="1" />
+<rect x="390.7" y="271.2" width="183.6" height="360.2" fill="#dcebee" stroke="#26302b" stroke-width="1" fill-opacity=".8"/>
+<rect x="390.7" y="271.2" width="6.8" height="360.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="567.5" y="271.2" width="6.8" height="360.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="390.7" y="513.7" width="183.6" height="5.1" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="390.7" y="624.6" width="183.6" height="6.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="397.4" y="606.8" width="170.1" height="16.7" fill="#26302b" stroke="#26302b" stroke-width="1" />
+<rect x="390.7" y="600.1" width="183.6" height="6.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="466.2" y="502.6" width="32.4" height="5.4" fill="#26302b" stroke="#26302b" stroke-width="1" />
+<rect x="212.5" y="271.2" width="183.6" height="360.2" fill="#dcebee" stroke="#26302b" stroke-width="1" fill-opacity=".8"/>
+<rect x="212.5" y="271.2" width="6.8" height="360.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="389.3" y="271.2" width="6.8" height="360.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="212.5" y="513.7" width="183.6" height="5.1" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="212.5" y="624.6" width="183.6" height="6.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="219.2" y="606.8" width="170.1" height="16.7" fill="#26302b" stroke="#26302b" stroke-width="1" />
+<rect x="212.5" y="600.1" width="183.6" height="6.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="288.1" y="502.6" width="32.4" height="5.4" fill="#26302b" stroke="#26302b" stroke-width="1" />
+<rect x="58.0" y="624.3" width="6.5" height="10.8" fill="#b4382a" stroke="#26302b" stroke-width="1" />
+<rect x="187.6" y="624.3" width="6.5" height="10.8" fill="#b4382a" stroke="#26302b" stroke-width="1" />
+<rect x="236.2" y="624.3" width="6.5" height="10.8" fill="#b4382a" stroke="#26302b" stroke-width="1" />
+<rect x="365.8" y="624.3" width="6.5" height="10.8" fill="#b4382a" stroke="#26302b" stroke-width="1" />
+<rect x="414.4" y="624.3" width="6.5" height="10.8" fill="#b4382a" stroke="#26302b" stroke-width="1" />
+<rect x="544.0" y="624.3" width="6.5" height="10.8" fill="#b4382a" stroke="#26302b" stroke-width="1" />
+<text x="301.6" y="619.8" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="normal">slot, always open: 1,145 cm²</text>
+<rect x="34.3" y="631.4" width="539.9" height="10.3" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="34.3" y="260.9" width="539.9" height="10.3" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="24.0" y="130.0" width="10.3" height="658.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="574.2" y="130.0" width="10.3" height="658.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="35.4" y="152.7" width="178.5" height="108.2" fill="#dcebee" stroke="#26302b" stroke-width="1" fill-opacity=".8"/>
+<rect x="35.4" y="152.7" width="6.8" height="108.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="207.2" y="152.7" width="6.8" height="108.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="35.4" y="254.2" width="178.5" height="6.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="59.7" y="251.7" width="5.4" height="8.6" fill="#b4382a" stroke="#26302b" stroke-width="1" />
+<rect x="184.2" y="251.7" width="5.4" height="8.6" fill="#b4382a" stroke="#26302b" stroke-width="1" />
+<rect x="215.0" y="152.7" width="178.5" height="108.2" fill="#dcebee" stroke="#26302b" stroke-width="1" fill-opacity=".8"/>
+<rect x="215.0" y="152.7" width="6.8" height="108.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="386.8" y="152.7" width="6.8" height="108.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="215.0" y="254.2" width="178.5" height="6.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="239.3" y="251.7" width="5.4" height="8.6" fill="#b4382a" stroke="#26302b" stroke-width="1" />
+<rect x="363.8" y="251.7" width="5.4" height="8.6" fill="#b4382a" stroke="#26302b" stroke-width="1" />
+<rect x="394.6" y="152.7" width="178.5" height="108.2" fill="#dcebee" stroke="#26302b" stroke-width="1" fill-opacity=".8"/>
+<rect x="394.6" y="152.7" width="6.8" height="108.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="566.4" y="152.7" width="6.8" height="108.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="394.6" y="254.2" width="178.5" height="6.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="418.9" y="251.7" width="5.4" height="8.6" fill="#b4382a" stroke="#26302b" stroke-width="1" />
+<rect x="543.5" y="251.7" width="5.4" height="8.6" fill="#b4382a" stroke="#26302b" stroke-width="1" />
+<rect x="34.3" y="141.6" width="539.9" height="15.1" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="65.0" y="97.1" width="492.5" height="44.6" fill="#dcebee" stroke="#26302b" stroke-width="1" />
+<rect x="304.3" y="754.2" width="270.0" height="34.0" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="588.1" y="144.3" width="127.4" height="283.2" fill="#dcebee" stroke="#26302b" stroke-width="1" fill-opacity=".8"/>
+<rect x="588.1" y="144.3" width="6.8" height="283.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="708.7" y="144.3" width="6.8" height="283.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="710.1" y="144.3" width="127.4" height="283.2" fill="#dcebee" stroke="#26302b" stroke-width="1" fill-opacity=".8"/>
+<rect x="710.1" y="144.3" width="6.8" height="283.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="830.7" y="144.3" width="6.8" height="283.2" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="577.8" y="427.5" width="270.0" height="10.3" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="577.8" y="130.0" width="270.0" height="10.3" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="577.8" y="130.0" width="10.3" height="307.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="837.5" y="130.0" width="10.3" height="307.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="577.8" y="450.0" width="270.0" height="291.6" fill="#eceae2" stroke="#26302b" stroke-width="1" />
+<text x="712.8" y="599.8" font-size="12" fill="#6b746e" text-anchor="middle" font-weight="normal">dosing machine</text>
+<text x="644.5" y="356.8" font-size="12" fill="#6b746e" text-anchor="middle" font-weight="normal">high shelves</text>
+<text x="780.8" y="356.8" font-size="12" fill="#6b746e" text-anchor="middle" font-weight="normal">two leaves</text>
+<text x="301.6" y="208.3" font-size="12" fill="#26302b" text-anchor="middle" font-weight="normal">three panels, 661 x 399 mm each, lift out</text>
+<text x="315.1" y="86.8" font-size="11" fill="#6b746e" text-anchor="middle" font-weight="normal">clear strip up into the skylight</text>
+<text x="301.6" y="451.3" font-size="13" fill="#26302b" text-anchor="middle" font-weight="normal">three leaves, two tracks</text>
+<text x="301.6" y="470.2" font-size="12" fill="#6b746e" text-anchor="middle" font-weight="normal">680 x 1319 mm each, lift out</text>
+<text x="165.2" y="578.2" font-size="11" fill="#b4382a" text-anchor="middle" font-weight="normal">red: two locking pins a leaf</text>
+<text x="165.2" y="707.8" font-size="12" fill="#6b746e" text-anchor="middle" font-weight="normal">covers lift off, foot unbolts</text>
+<text x="163.9" y="776.7" font-size="12" fill="#26302b" text-anchor="middle" font-weight="normal">130 mm open to x 2,600: 510 cm²</text>
+<line x1="24.0" y1="788.8" x2="855.1" y2="788.8" stroke="#26302b" stroke-width="1" stroke-dasharray=""/>
+<line x1="24.0" y1="130.0" x2="855.1" y2="130.0" stroke="#26302b" stroke-width="1" stroke-dasharray=""/>
 <text x="24.0" y="86.0" font-size="15" fill="#26302b" text-anchor="start" font-weight="bold">Seen from the passage</text>
-<rect x="890.0" y="612.2" width="102.6" height="10.3" fill="#9db68c" stroke="#26302b" stroke-width="1" />
-<rect x="890.0" y="594.1" width="99.9" height="18.1" fill="#9db68c" stroke="#26302b" stroke-width="1" />
-<text x="938.6" y="586.0" font-size="12" fill="#6b746e" text-anchor="middle" font-weight="normal">tray</text>
-<rect x="890.0" y="626.5" width="97.2" height="116.1" fill="#d5e0e6" stroke="#26302b" stroke-width="1" />
-<text x="938.6" y="688.6" font-size="12" fill="#6b746e" text-anchor="middle" font-weight="normal">tank</text>
-<rect x="994.2" y="601.4" width="10.3" height="10.3" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="994.2" y="230.9" width="10.3" height="10.3" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="993.7" y="594.1" width="5.1" height="7.3" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="993.7" y="570.1" width="5.1" height="6.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="993.7" y="241.2" width="5.1" height="328.9" fill="#dcebee" stroke="#26302b" stroke-width="1" />
-<rect x="999.9" y="594.1" width="5.1" height="7.3" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="999.9" y="570.1" width="5.1" height="6.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
-<rect x="999.9" y="241.2" width="5.1" height="328.9" fill="#dcebee" stroke="#26302b" stroke-width="1" />
-<text x="1027.7" y="588.2" font-size="12" fill="#26302b" text-anchor="start" font-weight="normal">slot, open</text>
-<rect x="998.3" y="611.7" width="1.9" height="112.1" fill="#dedbcf" stroke="#26302b" stroke-width="1" />
-<rect x="1006.1" y="190.4" width="40.5" height="40.0" fill="#c9d3cd" stroke="#26302b" stroke-width="1" />
-<rect x="1006.1" y="168.9" width="0.8" height="21.6" fill="#c9d3cd" stroke="#26302b" stroke-width="1" />
-<rect x="1006.1" y="168.0" width="8.9" height="0.8" fill="#c9d3cd" stroke="#26302b" stroke-width="1" />
-<rect x="1005.6" y="233.7" width="16.7" height="16.2" fill="#fbfaf6" stroke="#26302b" stroke-width="1" />
-<line x1="1013.9" y1="249.9" x2="1013.9" y2="572.5" stroke="#6b746e" stroke-width="1" stroke-dasharray="4 3"/>
-<rect x="994.8" y="100.0" width="1.1" height="50.0" fill="#f4f1e8" stroke="#26302b" stroke-width="1" />
-<rect x="1014.7" y="118.9" width="1.1" height="50.0" fill="#f4f1e8" stroke="#26302b" stroke-width="1" />
-<text x="1050.7" y="148.6" font-size="12" fill="#26302b" text-anchor="start" font-weight="normal">light strip</text>
-<text x="1050.7" y="213.4" font-size="12" fill="#26302b" text-anchor="start" font-weight="normal">trough</text>
-<text x="1027.7" y="247.2" font-size="12" fill="#26302b" text-anchor="start" font-weight="normal">blind</text>
-<text x="1027.7" y="434.8" font-size="12" fill="#26302b" text-anchor="start" font-weight="normal">panes</text>
-<line x1="1003.4" y1="430.8" x2="1026.3" y2="430.8" stroke="#6b746e" stroke-width="1" stroke-dasharray=""/>
-<text x="1027.7" y="609.0" font-size="12" fill="#26302b" text-anchor="start" font-weight="normal">lower beam, clear</text>
-<text x="1027.7" y="625.2" font-size="12" fill="#26302b" text-anchor="start" font-weight="normal">of the rack's rail</text>
-<line x1="890.0" y1="758.8" x2="1127.6" y2="758.8" stroke="#26302b" stroke-width="1" stroke-dasharray=""/>
-<line x1="890.0" y1="100.0" x2="1127.6" y2="100.0" stroke="#26302b" stroke-width="1" stroke-dasharray=""/>
+<rect x="890.0" y="642.2" width="102.6" height="10.3" fill="#9db68c" stroke="#26302b" stroke-width="1" />
+<rect x="890.0" y="624.1" width="99.9" height="18.1" fill="#9db68c" stroke="#26302b" stroke-width="1" />
+<text x="938.6" y="616.0" font-size="12" fill="#6b746e" text-anchor="middle" font-weight="normal">tray</text>
+<rect x="890.0" y="656.5" width="97.2" height="116.1" fill="#d5e0e6" stroke="#26302b" stroke-width="1" />
+<text x="938.6" y="718.6" font-size="12" fill="#6b746e" text-anchor="middle" font-weight="normal">tank</text>
+<rect x="994.2" y="631.4" width="10.3" height="10.3" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="994.2" y="260.9" width="10.3" height="10.3" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="993.7" y="624.1" width="5.1" height="7.3" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="993.7" y="600.1" width="5.1" height="6.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="993.7" y="271.2" width="5.1" height="328.9" fill="#dcebee" stroke="#26302b" stroke-width="1" />
+<rect x="999.9" y="624.1" width="5.1" height="7.3" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="999.9" y="600.1" width="5.1" height="6.8" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="999.9" y="271.2" width="5.1" height="328.9" fill="#dcebee" stroke="#26302b" stroke-width="1" />
+<text x="1027.7" y="618.2" font-size="12" fill="#26302b" text-anchor="start" font-weight="normal">slot, open</text>
+<rect x="998.3" y="641.7" width="1.9" height="112.1" fill="#dedbcf" stroke="#26302b" stroke-width="1" />
+<rect x="996.9" y="152.7" width="5.1" height="108.2" fill="#dcebee" stroke="#26302b" stroke-width="1" />
+<rect x="995.8" y="141.6" width="7.0" height="15.1" fill="#8b958f" stroke="#26302b" stroke-width="1" />
+<rect x="998.8" y="97.1" width="1.1" height="44.6" fill="#dcebee" stroke="#26302b" stroke-width="1" />
+<rect x="1006.1" y="131.3" width="16.2" height="16.2" fill="#fbfaf6" stroke="#26302b" stroke-width="1" />
+<line x1="1013.9" y1="147.6" x2="1013.9" y2="602.5" stroke="#6b746e" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="1027.7" y="208.3" font-size="12" fill="#26302b" text-anchor="start" font-weight="normal">lift-out panel</text>
+<text x="1027.7" y="144.8" font-size="12" fill="#26302b" text-anchor="start" font-weight="normal">blind's tube</text>
+<text x="1027.7" y="464.8" font-size="12" fill="#26302b" text-anchor="start" font-weight="normal">panes</text>
+<line x1="1003.4" y1="460.8" x2="1026.3" y2="460.8" stroke="#6b746e" stroke-width="1" stroke-dasharray=""/>
+<text x="1027.7" y="639.0" font-size="12" fill="#26302b" text-anchor="start" font-weight="normal">lower beam, clear</text>
+<text x="1027.7" y="655.2" font-size="12" fill="#26302b" text-anchor="start" font-weight="normal">of the rack's rail</text>
+<line x1="890.0" y1="788.8" x2="1127.6" y2="788.8" stroke="#26302b" stroke-width="1" stroke-dasharray=""/>
+<line x1="890.0" y1="130.0" x2="1127.6" y2="130.0" stroke="#26302b" stroke-width="1" stroke-dasharray=""/>
 <text x="890.0" y="86.0" font-size="15" fill="#26302b" text-anchor="start" font-weight="bold">Cut, room on the right</text></svg>
