@@ -4,7 +4,8 @@
 
 ## Battery box cooling, draft (2026-12-25)
 
-- **For the box under the floor only.** That place is on hold because of the blast of battery gas (fire barrier study). The heat model and the hot switch findings stay in use.
+- **For the box under the floor only.** That place is on hold because of the blast of battery gas (fire barrier study). The hot switch findings stay in use.
+- **Withdrawn: "the loop holds it below 40 °C".** The packs' own heat was counted too low (14 W). With 1% of the energy lost in the packs each way the box reaches 41 °C in the week, 42.5 in the hard case. All its temperatures are too low.
 - **Result, on paper, six packs:** without cooling the box behind the wheels reaches 46.5 °C in a Phoenix heat wave and cannot charge all week. **A small liquid loop to the rooms, with tubes under the packs' metal floor, and lower tray ribs** hold it at 37 °C, 39 in the hard case, with 45 mm of foam on the sides and 30 below. About 13.5 kg (the earlier 9 was too low) and $600, all ASSUMED.
 - **Lower ribs with foam over them** are the cheapest step: 1.2 °C for 0.3 kg. 60 mm of foam gives 2.9 °C for 6.6 kg and does not fit as drawn.
 - **Open conditions:** hot switches: no sheet read promises a mechanical switch exact enough; none may open above 42 °C; rooms at 30 °C or less; a fire engineer's yes to two tubes through the fire barrier; packs that touch the cold floor. SAF-02 is not met when the loop or the room unit dies.

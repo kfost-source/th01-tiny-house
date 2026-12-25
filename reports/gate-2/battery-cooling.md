@@ -2,6 +2,17 @@
 
 2026-12-25, for the shorter gooseneck, the owner's choice, with six packs. Desk study for [SAF-02](../../requirements/safety-and-legal.sdoc): no cell above 45 °C and no half switched off at 50 °C outdoors. **DRAFT. SIMULATED and CALCULATED from ASSUMED inputs. Nothing was bought, built or measured, and nothing here says the battery is safe.**
 
+> **Correction, 2026-12-25: the packs give off more heat than this study counts, so its "holds below 40 °C" is withdrawn.** It takes 14 W: standby, coils and resistance. The review of the digital twin points out that at small currents most of a cell's loss is not resistance. With 1% of the energy lost in the packs each way (ASSUMED, no maker's figure) that adds about 26 W in the Phoenix week, 52 W at 2%.
+>
+> | Adopted loop, extra heat | Week, rooms 28 °C | Hard case, rooms 28 °C |
+> | --- | --- | --- |
+> | none, as below | 36.9 | 38.5 to 38.7 |
+> | 13 W | 39.2 | 40.9 |
+> | **26 W** | **41.2** | **42.5** |
+> | 52 W | 45.8 | 47.1 |
+>
+> **So the loop as drawn does not keep the limit;** it would need to be stronger, about in step with the heat. All temperatures below are too low in the same way. The comparison between the ways, the leaks and the hot switch findings still help. The box under the floor is on hold anyway: gas from a failing pack could explode in it. This correction was not reviewed.
+
 ## Answer
 
 **No design here is ready to build. The one that holds best in the model for its weight is a closed water-glycol loop that carries the box's heat into the rooms,** which the climate unit already cools. Third version, after three reviews:
