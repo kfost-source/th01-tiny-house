@@ -22,6 +22,22 @@ Sums: speed through the hole times 0.45 for grille and flap. The old limit of 5 
 - Not at the bed, not behind the hob, not where anybody sits: at -15 °C it blows icy air.
 - First to look at: the far wall or the rear wall low down behind the kitchen row, or through the floor under it. Through the floor is dry and 2.5 m below the outlet, but road dirt and the battery vents under the house speak against it. **Layout chooses.** With batteries outdoors at the rear corners it belongs ahead of about x 1,800, and shuts on battery gas.
 
+## Numbers for the drawing
+
+**First choice: the front wall under the gooseneck, low, and a flat duct under the stairs to the kitchen side.** Dry, out of the wind, 3 m from the hood's outlet, and the gooseneck keeps snow off. If the duct does not fit there: far wall behind the kitchen row, ahead of x 1,800.
+
+| Part | Number |
+| --- | --- |
+| Hole in the wall | 520 x 220 mm, edges framed and sealed; outside edge at least 600 mm above the ground |
+| Flap | 500 x 200 mm, spring shut, insulated, two contacts (open, shut), at least 260 cm² of effective opening |
+| Outside | Rain hood, insect screen with a free area of 600 cm² or more, a lid locked shut for the road |
+| Duct, if any | **500 x 150 mm** or more inside, at most 2 m, two bends; 1 m/s, about 2 Pa. The flap then needs 350 cm² effective, together 4.9 Pa (hand sum). 500 x 100 mm takes 4.7 Pa alone and is too flat |
+| Outlet in the room | Low, 500 x 100 mm, upward along a cupboard side, not at feet; 1.5 m from the hob |
+| Distances | 3 m to the hood's outlet, mushroom outlet, battery gas and parked vehicles; 0.5 m to cables that can be touched by ice water |
+| Weight | Flap and frame 1.5 kg, duct 2 to 3 kg (ASSUMED) |
+
+A truck hitched up stands in front of this opening: no cooking while an engine runs.
+
 ## Order of switching, by wire
 
 1. The hood's switch opens the flap. A contact proves it open.
