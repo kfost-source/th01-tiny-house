@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Handbook: no frost nights until the bed door closes itself at an alarm and has been tried; new card 14, acid in a drain or the dirty tank; window ladders are for fire, not for wind above 10 m/s; the garden's water goes out before the waste tanks are emptied for a drive.
 - Handbook, live house frame: people stay inside, touch no outside metal, use no window and call the site's operator; fire, gas and the wind alarm come first. New card 13, not valid before steps and rail have passed a test in the wet.
 - Handbook: rejected plant food goes into its own can and is emptied only at pH 7 or more; no acid travels; what to do when acid reaches a drain (provisional).
 - Handbook, cold, provisional: on a 30 A post nobody sleeps under a forecast low of -10 °C with both climate units, 0 °C with one, and only with the bed's door or curtain open, the bed fan running and a thermometer at the bed.

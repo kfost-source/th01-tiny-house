@@ -4,7 +4,7 @@
 
 **Emergency number: 911 in the US. Here: ____________ You are at: ____________ We meet at: ____________** <!-- NO RULE -->
 
-**Any alarm you do not know: shout, everybody out, touch no switch. In bed: out by your bed window, keep the bed door shut. Read the cards outside.** <!-- NO RULE, SAF-10, SAF-23 -->
+**Any alarm you do not know: shout, everybody out, touch no switch. In bed: out by your bed window, bed door shut if you can reach it. Read the cards outside.** <!-- NO RULE, SAF-10, SAF-23 -->
 
 | What you see, hear, smell or feel | Do this first | Card |
 | --- | --- | --- |
@@ -18,9 +18,9 @@
 | Getting hot | Children, old and ill people out first | 3 |
 | Storm warning, or gusts over 18 mph (8 m/s) forecast | To a solid building | 8 |
 | Strap or wind alarm | Out by a door with steps, not by a window | 8 |
-| A tingle, or the house has moved | Fire, gas: out. Else touch no outside metal, use no window | 13 |
+| A tingle, or the house has moved, also with a strap alarm | Fire, gas: out. Else touch no outside metal | 13 |
 | Hot battery alarm | Garden, hot water, hob off. Louder alarm: out | 3 |
-| Acid in a drain or the dirty tank | Out, doors left open. Nobody goes back in, not even for somebody who collapsed | [Plant food](../routines/14-plant-food.md) |
+| Acid in a drain or the dirty tank | Out, doors left open. Nobody goes back in | 14 |
 | Water on the floor | Keep away from anything electric | [Water page](../routines/11-water.md) |
 | Water smells, tastes or looks wrong | No tap | 7 |
 | On the road: the house sways, a tyre bursts | Grip the wheel firmly, small slow movements, foot slowly off the pedal | 10, read it before |
