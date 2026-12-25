@@ -3,7 +3,7 @@
 allparts: {name: "All bought parts", note: "See the parts list, bom/parts.csv, and its page on parts that do not fit the need"}
 testkit: {name: "Foam, skin, glue, insert and coated-metal pieces", note: "From the same batches as the real parts"}
 rails: {name: "Frame rails, 6061-T6 channel", qty: 2, note: "12 in x 8.3 lb/ft"}
-crossmembers: {name: "Cross-members, 6061-T6", note: "Six on the old frame, the front one doubled"}
+crossmembers: {name: "Cross-members, 6061-T6", note: "Number and sizes wait for the released frame drawing"}
 angles: {name: "Aluminium angles for the frame", note: "Full height at four cross-members, short pairs beside the axles"}
 necksteel: {name: "Steel neck beams, risers, cover plates", note: "8 in beams of 18 lb/ft, the overlap with the rails is being redesigned"}
 coupler: {name: "Coupler", note: "One. Rated above the hitch and pulling load. Not chosen"}
@@ -69,6 +69,7 @@ brakes: {name: "Electric brakes with anti-lock", qty: 4}
 wheels: {name: "Wheels and tyres, one spare", qty: 5}
 tray: {name: "Battery tray", qty: 1}
 rearjacks: {name: "Rear jacks", qty: 2, note: "Rating open, 20 kN each in the newest sum. They only steady the house; crank that slips near 5 kN. Not chosen"}
+groundanchors: {name: "Ground anchors with straps and test gear", qty: 10, note: "Auger anchors made for manufactured homes, 48 or 60 inches by soil. Number, kind and test in review. Not chosen"}
 neckprop: {name: "Screw prop under the neck", qty: 1, note: "Stands there whenever somebody sleeps over the pin. Not designed"}
 chains: {name: "Safety chains and breakaway switch", qty: 2}
 roadkit: {name: "Lamps, reflectors, tape, rear bar, tyre and hub sensors, labels"}

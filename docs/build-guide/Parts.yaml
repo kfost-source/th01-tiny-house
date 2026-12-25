@@ -10,7 +10,7 @@ rails:
     Description: "12 in x 8.3 lb/ft"
 crossmembers:
     Name: "Cross-members, 6061-T6"
-    Description: "Six on the old frame, the front one doubled"
+    Description: "Number and sizes wait for the released frame drawing"
 angles:
     Name: "Aluminium angles for the frame"
     Description: "Full height at four cross-members, short pairs beside the axles"
@@ -206,6 +206,9 @@ tray:
 rearjacks:
     Name: "Rear jacks"
     Description: "Rating open, 20 kN each in the newest sum. They only steady the house; crank that slips near 5 kN. Not chosen"
+groundanchors:
+    Name: "Ground anchors with straps and test gear"
+    Description: "Auger anchors made for manufactured homes, 48 or 60 inches by soil. Number, kind and test in review. Not chosen"
 neckprop:
     Name: "Screw prop under the neck"
     Description: "Stands there whenever somebody sleeps over the pin. Not designed"

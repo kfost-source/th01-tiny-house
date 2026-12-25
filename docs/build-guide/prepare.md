@@ -63,7 +63,7 @@ Nothing is cut here. This page decides whether the rest may start at all.
 * [Glue strip spacers]{Qty: 1, Cat: tool}
 
 1. Find a hall about 15 x 9 m with a flat floor, a door at least 3.0 m wide and 4.3 m high, and a room temperature that can be held between 18 and 25 °C.
-2. Check that the floor carries the stands: about 2,000 kg on each.
+2. Check that the floor carries the stands: 2,500 kg or more on each.
 3. Build and measure the jigs. Test the hoist with 1.25 times the heaviest panel.
 
 **Record point:** Jig sizes, hoist test and floor. **Limit:** As in the jig table. (Source: this plan, ASSUMED)

@@ -4,37 +4,37 @@
   15
  ],
  "own_hours": [
-  1321,
-  2385,
-  4198
+  1337,
+  2417,
+  4258
  ],
  "paid_hours": [
-  348,
-  662,
-  1240
+  351,
+  669,
+  1254
  ],
  "working_days": [
-  305,
-  414,
-  609
+  307,
+  421,
+  615
  ],
  "months": [
-  14.1,
-  19.1,
-  28.1
+  14.2,
+  19.4,
+  28.4
  ],
  "longest_chain_days": 353,
  "modules": {
   "house": {
    "own": [
-    1017,
-    1830,
-    3202
+    1033,
+    1862,
+    3262
    ],
    "paid": [
-    337,
-    638,
-    1194
+    340,
+    645,
+    1208
    ]
   },
   "garden": {
@@ -86,24 +86,24 @@
    101000
   ],
   "paid professionals": [
-   60900,
-   93500,
-   137600
+   61700,
+   94900,
+   139500
   ],
   "workshop rent": [
-   35200,
-   47800,
-   64100
+   35600,
+   48400,
+   64800
   ],
   "all bills": [
-   333900,
-   441100,
-   576300
+   335100,
+   443000,
+   578800
   ],
   "builders' own hours, if they were paid": [
-   95200,
-   158000,
-   248000
+   96500,
+   160100,
+   251500
   ]
  },
  "share": {
@@ -111,9 +111,9 @@
    "parts and materials": 181900,
    "chassis": 31500,
    "tools and jigs": 14300,
-   "tests and reviews": 35000,
+   "tests and reviews": 36300,
    "licensed trades": 66000,
-   "hall rent": 48400,
+   "hall rent": 49000,
    "shipping and tax": 25700,
    "reserve": 38400,
    "builders": 0
@@ -122,27 +122,27 @@
    "parts and materials": 182200,
    "chassis": 31500,
    "tools and jigs": 14300,
-   "tests and reviews": 35000,
+   "tests and reviews": 36300,
    "licensed trades": 65900,
-   "hall rent": 48400,
+   "hall rent": 49000,
    "shipping and tax": 25800,
-   "reserve": 38900,
-   "builders": 159200
+   "reserve": 38800,
+   "builders": 161500
   },
   "owners_total": [
-   333900,
-   441100,
-   576300
+   335100,
+   443000,
+   578800
   ],
   "paid_total": [
-   437200,
-   601400,
-   812400
+   439800,
+   605500,
+   818200
   ],
   "no_hall": [
-   296100,
-   393200,
-   515600
+   296900,
+   394500,
+   517500
   ],
   "guesses": [
    [
@@ -154,12 +154,12 @@
     34000
    ],
    [
-    "Hall rent",
-    28900
+    "Paid: trailer engineer",
+    29300
    ],
    [
-    "Paid: trailer engineer",
-    28000
+    "Hall rent",
+    29200
    ],
    [
     "Shipping and tax",

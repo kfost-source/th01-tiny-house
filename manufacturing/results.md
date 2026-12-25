@@ -6,14 +6,14 @@ Made by `python manufacturing/plan.py` from `plan.yaml` and `cost.yaml`. Do not 
 
 | | Likely (low to high) |
 | --- | --- |
-| Builders' own hours | 2,385 (1,321 to 4,198) |
+| Builders' own hours | 2,417 (1,337 to 4,258) |
 | Of these, hours of a third and fourth person, likely | 142 on about 15 days |
-| Paid professionals' hours | 662 (348 to 1,240) |
-| Calendar, two builders, five days a week, months | 19.1 (14.1 to 28.1) |
+| Paid professionals' hours | 669 (351 to 1,254) |
+| Calendar, two builders, five days a week, months | 19.4 (14.2 to 28.4) |
 
 | Module, builders' own hours | Likely (low to high) |
 | --- | --- |
-| house | 1,830 (1,017 to 3,202) |
+| house | 1,862 (1,033 to 3,262) |
 | garden | 204 (112 to 355) |
 | dosing | 101 (56 to 181) |
 | controls | 250 (136 to 460) |
@@ -27,16 +27,16 @@ Each amount is the average over the draws near the middle total, so the columns 
 | parts and materials | $181,900 | $182,200 |
 | chassis | $31,500 | $31,500 |
 | tools and jigs | $14,300 | $14,300 |
-| tests, inspections and engineers' reviews | $35,000 | $35,000 |
+| tests, inspections and engineers' reviews | $36,300 | $36,300 |
 | licensed trades | $66,000 | $65,900 |
-| hall rent | $48,400 | $48,400 |
+| hall rent | $49,000 | $49,000 |
 | shipping and tax | $25,700 | $25,800 |
-| reserve for forgotten things | $38,400 | $38,900 |
-| building work without a licence | $0 | $159,200 |
-| **total, middle and range** | $441,100 ($333,900 to $576,300) | $601,400 ($437,200 to $812,400) |
-| two owners with a hall of their own | $393,200 ($296,100 to $515,600) |  |
+| reserve for forgotten things | $38,400 | $38,800 |
+| building work without a licence | $0 | $161,500 |
+| **total, middle and range** | $443,000 ($335,100 to $578,800) | $605,500 ($439,800 to $818,200) |
+| two owners with a hall of their own | $394,500 ($296,900 to $517,500) |  |
 
-Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): Things forgotten so far $44,200; Paid: electrician $34,000; Hall rent $28,900; Paid: trailer engineer $28,000; Shipping and tax $23,300.
+Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): Things forgotten so far $44,200; Paid: electrician $34,000; Paid: trailer engineer $29,300; Hall rent $29,200; Shipping and tax $23,300.
 
 ## Cost, US dollars
 
@@ -46,10 +46,10 @@ Middle value, and the range that holds 8 of 10 draws.
 | --- | --- |
 | parts | $234,700 ($193,400 to $282,300) |
 | shipping, tax, forgotten things | $64,200 ($37,600 to $101,000) |
-| paid professionals | $93,500 ($60,900 to $137,600) |
-| workshop rent | $47,800 ($35,200 to $64,100) |
-| **All bills** | $441,100 ($333,900 to $576,300) |
-| builders' own hours, if they were paid | $158,000 ($95,200 to $248,000) |
+| paid professionals | $94,900 ($61,700 to $139,500) |
+| workshop rent | $48,400 ($35,600 to $64,800) |
+| **All bills** | $443,000 ($335,100 to $578,800) |
+| builders' own hours, if they were paid | $160,100 ($96,500 to $251,500) |
 
 | One module alone, parts with shipping and forgotten things | |
 | --- | --- |
@@ -115,7 +115,7 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | P5 | hold | Running weight list | If the sum is more than 1% over the plan, stop and solve it before the next page | SYS-001; 1% is ASSUMED |
 | T1 | record | Length, hole size and hole places | Within 1 mm, holes within 0.3 mm (ASSUMED until there are drawings) | chassis.md |
 | T2G | hold | Every weld seen, and dye test of the corner, gussets and pin | No crack, no undercut beyond the engineer's welding plan. Pin within 3 mm of the middle line | neck-frame.md; welding plan does not exist yet |
-| T3 | hold | Square, straight, torque, isolation | Diagonals within 3 mm. Every bolt marked by a second person. Limits for the neck joint: open. More than 1 megohm between steel and aluminium before the bonding strap goes on (ASSUMED) | chassis.md, neck-frame.md |
+| T3 | hold | Square, straight, torque, isolation | Diagonals within 3 mm. Every bolt marked by a second person. Neck joint made and inspected to its released drawing; its limits are open. More than 1 megohm between steel and aluminium before the bonding strap goes on (ASSUMED) | chassis.md, neck-frame.md |
 | T4 | record | Each wire and the earth | 0.1 ohm or less from any metal part to the earth point | SAF-09 |
 | S1 | hold | Size, weight, sound and test strip | No dull place larger than a hand (ASSUMED). The strip breaks in the foam. Weight within 5% | wall-core study, DEC-005 |
 | S2 | hold | Openings, wall strips, inserts | Within 2 mm. Strips 300 mm or more, and no opening within 500 mm of the step. Pull one insert in twenty to the test load the engineer gives | DEC-027, DEC-031 |
@@ -173,7 +173,9 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | R1 | hold | Weight, middle, and axle place | The two readings agree within 0.5%, which leaves the hitch load about 15 to 30 kg unsure. Total with axles, garden water and cargo 5,670 kg or less, with 3% to spare. The trailer engineer signs the axle place | SYS-001, chassis.md |
 | R2 | hold | Axles square to the hitch, bolts, wheel nuts | Left and right distance from hitch to axle within 3 mm (ASSUMED). Torque marked by a second person. Anti-lock ring and sensor on every wheel. Every wheel holds the engineer's torque for 15 minutes after the breakaway pull | DEC-018, SAF-04 |
 | R3 | hold | Hanger bolts before the tray hides them | Every paint mark photographed. Tray bolts at torque | chassis.md, what others must know, point 5 |
-| R4 | hold | Legs, jacks, neck prop, chains | Rated 2.0 times the worst calculated load, full tanks and four guests, not what the scale read in step R1. Open until reviewed: front legs 44 kN (10,000 lb) each, rear jacks 20 kN each, tyres carry 54% or more | SAF-16, SAF-32 |
+| R4 | hold | Chocks, level, legs, jacks, neck prop, second latch, chains | Chocks in before the first stand is lowered. Never more than 1 degree out of level (ASSUMED). Rated 2.0 times the worst calculated load, full tanks and four guests, not what the scale read in step R1. Open until reviewed: front legs 44 kN (10,000 lb) each, rear jacks 20 kN each, tyres carry 54% or more | SAF-16, SAF-32 |
+| R9 | hold | Moving list, then level, chocks and legs | Every line signed before the wheels turn. Afterwards as in step R4 | SAF-16, SAF-27, SAF-28, SAF-32 |
+| R10 | hold | Every anchor and strap | 14 kN for a minute, head moves 50 mm at most; open until the shell study is reviewed. Every strap opens by hand, with two actions, without whipping | SAF-17, SAF-40, reports/gate-4/faster-anchors.md |
 | R5 | witness | Lamps and rear bar | All lamps of FMVSS 108. Lower edge of the bar 560 mm or less above the road | LEG-03, SAF-07 |
 | R6 | hold | Test list | Every rule of `interfaces/safety-coverage.md` has a passed test on real parts. Today 31 of 49 have not even a written one | interfaces/test-plan.md, SAF-41 |
 | R7 | hold | Scale ticket | 12,500 lb or less with the scale's error. Hitch share inside the limits the sway study sets. No tyre, axle or truck rating passed | SYS-001, SAF-05, SAF-38, LEG-01 |
@@ -222,13 +224,13 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | E5 | Earth, breakers and insulation test | E8, E4 | 1 | 3 | 0 | 14 | Licensed electrician |
 | E6 | Battery in, first power | E5, E2, R3 | 2 | 3 | 0 | 22 | Licensed electrician |
 | E9 | First shore power | E6 | 2 | 3 | 0 | 8 | Licensed electrician |
-| E10 | First sun on the battery | E6, R4 | 2 | 3 | 0 | 9 | Licensed electrician |
+| E10 | First sun on the battery | E6, R9 | 2 | 3 | 0 | 9 | Licensed electrician |
 | E7 | Ground panels, leads and sockets | E10 | 1 | 2 | 16 | 8 | Licensed electrician |
 | C1 | Air ducts, exchanger, hood and fans | S10 | 1 | 2 | 53 | 2 | Technician with EPA 608 certificate |
 | C2 | Set and connect the climate units | C1, E3 | 2 | 3 | 8 | 20 | Technician with EPA 608 certificate, Licensed electrician |
 | C5 | Let the refrigerant in | C2, K2, G5 | 2 | 3 | 3 | 4 | Technician with EPA 608 certificate |
 | C3 | Diesel backup heater | R3, E3 | 1 | 3 | 14 | 12 | Technician trained on the diesel heater |
-| C4 | Measure the air | C2, C3, E6, I3, K4, I4, R4 | 1 | 2 | 18 | 0 | no |
+| C4 | Measure the air | C2, C3, E6, I3, K4, I4, R4, R10 | 1 | 2 | 18 | 0 | no |
 | I1 | Close linings and lay the floor covering | W4, E1, C1, K2, K3 | 2 | 2 | 90 | 4 | State or label inspector |
 | I2 | Kitchen and storage | I1 | 2 | 2 | 110 | 0 | no |
 | I3 | Bed, guards, rails and ladders | I1 | 2 | 2 | 55 | 0 | no |
@@ -252,16 +254,18 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | R2 | Drill the webs and hang the axles | R1 | 2 | 3 | 70 | 6 | Licensed engineer for trailers |
 | R3 | Hang the battery tray and box | R2, E2 | 2 | 2 | 18 | 0 | no |
 | R4 | Hitch, legs, jacks and chains | R2, R3 | 2 | 2 | 26 | 4 | Licensed engineer for trailers |
+| R9 | Move the house out of the hall and set it up again | R4, R5 | 2 | 2 | 16 | 3 | Licensed engineer for trailers |
+| R10 | Set and pull-test the ground anchors | R9 | 2 | 2 | 16 | 4 | Licensed structural engineer |
 | R5 | Lights, tape, rear guard and labels | R2 | 1 | 2 | 26 | 0 | no |
-| R6 | Try every protection and every mode | C4, E7, E9, K5, D4, W7, I4, R4, R5 | 2 | 3 | 90 | 20 | Licensed electrician, Licensed plumber |
-| R7 | Certified scale | R4, R5, R6 | 2 | 1 | 10 | 0 | no |
+| R6 | Try every protection and every mode | C4, E7, E9, K5, D4, W7, I4, R4, R5, R10 | 2 | 3 | 90 | 20 | Licensed electrician, Licensed plumber |
+| R7 | Certified scale | R4, R5, R6, G6 | 2 | 1 | 10 | 0 | no |
 | R8 | Papers, and the first tow | R7 | 2 | 3 | 30 | 16 | Licensed engineer for trailers, State or label inspector |
 
 ## Jigs
 
 | Jig | What it does | How good it must be |
 | --- | --- | --- |
-| J1. Level build stands | Six steel stands under the rails carry the house until the axles go on, with a load cell in each. The house also stands on its own two front legs under the risers, with a cell under each | Tops level within 2 mm over the whole length. Each stand and cell rated for the worst uneven load the engineer finds, 2,500 kg or more |
+| J1. Level build stands | Six steel stands under the rails carry the house until the axles go on, with a load cell in each. Two more stands hold the neck under the risers until its own two front legs take over in step S11, with a cell under each | Tops level within 2 mm over the whole length. Each stand and cell rated for the worst uneven load the engineer finds, 2,500 kg or more |
 | J2. Frame squaring fixture | Stops on the floor or on two straight beams hold the rails parallel while bolts are set | Diagonals within 3 mm, rails straight within 2 mm |
 | J3. Neck weld fixture | Holds neck beams, risers and pin plate while they are welded, with room to turn them | Pin centre within 3 mm of the frame's middle line |
 | J4. Flat glue table with vacuum bag | Presses skins and foam together. Needed only if the panels are made at home | Flat within 1 mm in any 2 m. At least 2.6 x 8.2 m, or panels are made in halves with a joint that is not designed yet |

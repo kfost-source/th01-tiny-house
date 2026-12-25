@@ -95,7 +95,7 @@ Two small climate units, fresh air, steam extraction and a diesel backup heater.
 
 **Time:** 18 person-hours (10 to 35), a guess. **People:** 1. **Skill:** experienced hobby builder.
 
-**First finish:** C2, C3, E6, I3, K4, I4, R4.
+**First finish:** C2, C3, E6, I3, K4, I4, R4, R10.
 
 >!! Stale air while asleep.
 
@@ -105,7 +105,7 @@ Two small climate units, fresh air, steam extraction and a diesel backup heater.
 
 1. Measure the air at every grille and set the dampers.
 2. Stop each fan in turn.
-3. **Only after the legs are locked, the alarms are tried and the heater is released.** Let two people sleep a night with a second person awake and a logging meter at the pillow.
+3. **Only after the legs are locked, the prop stands under the neck, the anchors are in, the alarms are tried and the heater is released.** Let two people sleep a night with a second person awake and a logging meter at the pillow.
 
 **Hold point:** Fresh air at the bed. **Limit:** 10 L/s or more at the bed, 1,500 ppm or less over 8 h, 7.5 L/s with one fan stopped. (Source: SAF-14)
 

@@ -50,6 +50,8 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 2. Try the warmer with its thermostat bridged.
 3. Weigh the box and, apart from it, the packs.
 
+>i **Open: size, place, barrier and vent of the box.** Battery gas could explode in a box under a seat, so it moves to a sealed place that opens only to the outside. Do not order or build it before that drawing is released.
+
 **Hold point:** Frost lock and warmer. **Limit:** No charging below 3 °C or from 44 °C on, with any one part stuck and no computer. Voltage peak 3 V or more below the lowest rating. The design does not pass all of this yet. (Source: SAF-02, reports/gate-3/charge-faults.md)
 
 ## E3. Fit out the power bay {pagestep}
@@ -184,7 +186,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 
 **Time:** 9 person-hours (5 to 16), a guess. **People:** 2. **Skill:** trade level.
 
-**First finish:** E6, R4.
+**First finish:** E6, R9.
 
 >! **Licensed person:** licensed electrician. See [who must do what](licensed.md).
 
@@ -193,7 +195,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 
-1. The house stands outdoors now, in full sun. **The clamp against voltage peaks must have passed on the bench in step E2.**
+1. The house stands outdoors since step R9, in full sun. **The clamp against voltage peaks must have passed on the bench in step E2.**
 2. Close one string at a time, one half at a time.
 3. Put the frost sensors in ice water and watch the charge current for ten minutes.
 4. Press the red switch and read the voltages before it and 30 s after it.

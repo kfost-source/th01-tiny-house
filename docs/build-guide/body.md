@@ -77,10 +77,10 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 1. Clean and prime both faces as the glue maker says. Write down time, temperature and batch.
 2. Do a dry run with the hoist and a clock first.
 3. Lay the elastic strip 50 mm wide with the 5 mm spacers. Lower the floor in one go.
-4. Put in the eight fixed bolts a side at the one fixed place, then the back-up bolts in their lengthwise slots, only finger tight plus the lock nut's own drag.
+4. Put in the fixed bolts at the one fixed place, as the released drawing of the neck joint shows it, then the back-up bolts in their lengthwise slots, only finger tight plus the lock nut's own drag.
 5. Do not load the floor until the glue has cured.
 
->i The fixed place is where the neck meets the rail, so it waits for the new neck joint. The raised floor is a second panel (steps S11 and S8).
+>i The fixed place is where the neck meets the rail, so number and place of its bolts wait for the new neck joint (eight a side in the old study). The raised floor is a second panel (steps S11 and S8).
 
 **Hold point:** Strip width and thickness, bolts, place of the panel. **Limit:** Strip 5 mm within 0.5 and at least 50 mm wide all along, seen from the side. Panel within 2 mm of its marks. Every bolt can be seen from below. (Source: DEC-027, DEC-031, SAF-37)
 
@@ -104,7 +104,7 @@ Glued panels: glass-fibre skins on foam. No metal runs from inside to outside. W
 * [Level build stands]{Qty: 1, Cat: tool}
 * [Glue strip spacers]{Qty: 1, Cat: tool}
 
-1. Fit the two front legs under the risers and lock them before anything heavy lies on the neck. No other prop is needed (shell study).
+1. Fit the two front legs under the risers and lock them before anything heavy lies on the neck. Take the two stands under the risers away only then.
 2. Glue the raised floor to the neck beams with the same elastic strip and bolts as the lower floor.
 3. Check its height and slope against the lower floor: the walls will stand on both.
 

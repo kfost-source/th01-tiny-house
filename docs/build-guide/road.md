@@ -21,7 +21,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 * [Line laser, long tape, and a string line]{Qty: 1, Cat: tool}
 * [Level build stands]{Qty: 1, Cat: tool}
 
-1. Empty the house tanks. **The garden stands as on the road: storage tanks at 25 L, roots wet** (owner, 2026-12-25). Put sandbags in place of the cargo that rides in the house, the packs, the ground panels, garden water that is not in yet and every part that is still missing, each at its drawn place. The 120 kg of belongings that ride in the truck stay out.
+1. Empty the house tanks. **The garden stands as on the road: 25 L left in all its storage tanks together, roots wet** (owner, 2026-12-25). Put sandbags in place of the cargo that rides in the house, the packs, the ground panels, garden water that is not in yet and every part that is still missing, each at its drawn place. The 120 kg of belongings that ride in the truck stay out.
 2. Lift one stand at a time by a few millimetres and slide in a load cell. **Every support that touches the house needs one,** the two front legs too: a stand without a cell hides its load and gives a wrong axle place.
 3. Read all cells, turn them round by one place and read again.
 4. Work out the weight and its middle, along and across. Work out the axle place for the planned hitch load.
@@ -94,16 +94,62 @@ Now the house is weighed, the axles get their place, and every protection is tri
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 * [Four bottle jacks, 5 t each, and a trolley jack]{Qty: 1, Cat: tool}
 
-1. Fit the two rear jacks and two chains.
-2. Level from side to side with ramps or pads under the wheels, never with the jacks.
-3. Lower the house from the stands onto its wheels and legs, a few centimetres at a time, both ends watched.
-4. Turn the rear jacks down until they touch and hold. They only steady the house; their crank should slip near 5 kN. The tyres keep carrying at least 54% of the weight.
-5. Try the screw prop under the neck. It stands there whenever somebody sleeps over the pin.
-6. Chock the wheels. **Never pull at a house that stands on its legs.**
+1. Fit the two rear jacks, the second latch of the coupler and two chains.
+2. Put ramps or pads under the wheels so that the house will stand level from side to side. Never level with the jacks.
+3. **Chock the wheels first, while the stands still carry the house.**
+4. Lower front legs and rear stands together, a few millimetres at a time and in turn, a person at each end and one who watches the level. The house must never lean onto its front legs alone.
+5. Take the stands away only when the tyres carry what the engineer wrote down.
+6. Turn the rear jacks down until they touch and hold. They only steady the house; their crank should slip near 5 kN.
+7. Lock the front legs. Fit the screw prop under the neck. It stands there whenever somebody sleeps over the pin.
+8. **Never pull at a house that stands on its legs.**
 
 >i The two front legs have stood there since step S11. Nobody in the raised part unless they are locked. Two storm props for the side away from the wind are kept with the ground anchors; they are not towed and not designed yet. **All ratings of legs, jacks and prop are open:** new sums, not reviewed.
 
-**Hold point:** Legs, jacks, neck prop, chains. **Limit:** Rated 2.0 times the worst calculated load, full tanks and four guests, not what the scale read in step R1. Open until reviewed: front legs 44 kN (10,000 lb) each, rear jacks 20 kN each, tyres carry 54% or more. (Source: SAF-16, SAF-32)
+**Hold point:** Chocks, level, legs, jacks, neck prop, second latch, chains. **Limit:** Chocks in before the first stand is lowered. Never more than 1 degree out of level (ASSUMED). Rated 2.0 times the worst calculated load, full tanks and four guests, not what the scale read in step R1. Open until reviewed: front legs 44 kN (10,000 lb) each, rear jacks 20 kN each, tyres carry 54% or more. (Source: SAF-16, SAF-32)
+
+## R9. Move the house out of the hall and set it up again {pagestep}
+
+**Time:** 16 person-hours (8 to 30), a guess. **People:** 2. **Skill:** experienced hobby builder.
+
+**First finish:** R4, R5.
+
+>! **Licensed person:** licensed engineer for trailers. See [who must do what](licensed.md).
+
+>!! House rolls away. House pulled while it stands on its legs. Person crushed between house and door.
+
+* [Four bottle jacks, 5 t each, and a trolley jack]{Qty: 1, Cat: tool}
+* [Line laser, long tape, and a string line]{Qty: 1, Cat: tool}
+
+1. On private, firm, nearly level ground only, at walking speed, with a vehicle rated for the load. This is not a tow on a road.
+2. Before moving: nobody inside, coupler and second latch shut and tried with a pull, two chains and the breakaway cable on, brakes tried, prop and jacks away, front legs up and pinned. **Chocks out last.** One person walks along on each side.
+3. Set it up as in step R4: ramps, chocks, front legs locked, uncouple, rear jacks, prop.
+
+>i The moving list of the owner's handbook does not cover this first move with a house that is not finished. The trailer engineer writes down what still has to be tied or taken out.
+
+**Hold point:** Moving list, then level, chocks and legs. **Limit:** Every line signed before the wheels turn. Afterwards as in step R4. (Source: SAF-16, SAF-27, SAF-28, SAF-32)
+
+## R10. Set and pull-test the ground anchors {pagestep}
+
+**Time:** 16 person-hours (8 to 30), a guess. **People:** 2. **Skill:** experienced hobby builder.
+
+**First finish:** R9.
+
+>! **Licensed person:** licensed structural engineer. See [who must do what](licensed.md).
+
+>!! Buried gas, power or water line. A line at 14 kN breaks or lets go.
+
+* [Ground anchors with straps and test gear]{Qty: 10}
+* [Four bottle jacks, 5 t each, and a trolley jack]{Qty: 1, Cat: tool}
+* [Pull tester for inserts and glue]{Qty: 1, Cat: tool}
+
+1. **Days before: have the buried lines marked, and get the land owner's yes.** Without marks nothing goes into the ground.
+2. Set ten anchors at the places and angles the engineer draws, with side plates if the listing asks for them.
+3. Pull each one along its strap line. One pulls, a second person may say stop, both stand off the line, nobody is in or under the house.
+4. Fit the straps. Open every strap by hand once while it is tight, in 2 minutes or less for all of them.
+
+>i **Open:** kind, number, places and test load belong to the shell study. Ten, every night, is the rule today. The frame for the pull is not designed.
+
+**Hold point:** Every anchor and strap. **Limit:** 14 kN for a minute, head moves 50 mm at most; open until the shell study is reviewed. Every strap opens by hand, with two actions, without whipping. (Source: SAF-17, SAF-40, reports/gate-4/faster-anchors.md)
 
 ## R5. Lights, tape, rear guard and labels {pagestep}
 
@@ -128,7 +174,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 **Time:** 110 person-hours (60 to 200), a guess. **People:** 2. **Skill:** trade level. **Then wait** 60 days.
 
-**First finish:** C4, E7, E9, K5, D4, W7, I4, R4, R5.
+**First finish:** C4, E7, E9, K5, D4, W7, I4, R4, R5, R10.
 
 >! **Licensed person:** licensed electrician; licensed plumber. See [who must do what](licensed.md).
 
@@ -150,15 +196,16 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 **Time:** 10 person-hours (6 to 18), a guess. **People:** 2. **Skill:** careful beginner. **Then wait** 1 days.
 
-**First finish:** R4, R5, R6.
+**First finish:** R4, R5, R6, G6.
 
 >!! The first metres on the road.
 
 * [Common hand tools]{Qty: 1, Cat: tool}
 
-1. Load the house as for a real trip: garden storage tanks at 25 L with the roots wet, house tanks empty, 120 kg of belongings in the truck.
-2. A carrier with a permit takes it to the scale, or the scale comes to the house. **It is not towed yet by you.**
-3. Weigh hitch, each axle and each side.
+1. Load the house as for a real trip: garden planted, its roots wet and 25 L left in all its storage tanks together, house tanks empty, 120 kg of belongings in the truck.
+2. Go through the moving list of step R9: straps off, prop and jacks stowed, legs up and pinned, coupler, second latch and chains tried, chocks out last.
+3. A carrier with a permit takes it to the scale, or the scale comes to the house. **It is not towed yet by you.**
+4. Weigh hitch, each axle and each side.
 
 **Hold point:** Scale ticket. **Limit:** 12,500 lb or less with the scale's error. Hitch share inside the limits the sway study sets. No tyre, axle or truck rating passed. (Source: SYS-001, SAF-05, SAF-38, LEG-01)
 
@@ -197,6 +244,8 @@ Now the house is weighed, the axles get their place, and every protection is tri
 [Rear jacks]: Parts.yaml#rearjacks
 [Screw prop under the neck]: Parts.yaml#neckprop
 [Safety chains and breakaway switch]: Parts.yaml#chains
+[Ground anchors with straps and test gear]: Parts.yaml#groundanchors
+[Pull tester for inserts and glue]: Tools.yaml#pullgauge
 [Lamps, reflectors, tape, rear bar, tyre and hub sensors, labels]: Parts.yaml#roadkit
 [Common hand tools]: Tools.yaml#hand
 [Multimeter, insulation tester and earth resistance meter]: Tools.yaml#meter
