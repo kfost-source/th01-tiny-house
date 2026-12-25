@@ -138,14 +138,14 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | W6 | record | Each fitting run for 10 minutes | No drop. Every drain empties | SYS-009 |
 | W7 | hold | Laboratory report | No coliform bacteria in 100 mL. Legionella under 1 colony per mL after 14 idle days. No chlorine left in the drains, no chlorine product aboard | SAF-11, SAF-12, SAF-15 |
 | E1 | witness | Open cables | As the wire schedule. Insulation 1 megohm or more, tested before devices are connected | DEC-024; electronics/power/; code UNREAD |
-| E2 | hold | Frost lock and warmer | No charging below 3 °C with any one part stuck. Today's drafts do not pass this | SAF-02, reports/gate-3/charge-faults.md |
+| E2 | hold | Frost lock and warmer | No charging below 3 °C or from 44 °C on, with any one part stuck and no computer. Voltage peak 3 V or more below the lowest rating. The design does not pass all of this yet | SAF-02, reports/gate-3/charge-faults.md |
 | E3 | hold | Torque marks, clearances, one-line diagram as built | All marked by a second person. The electrician signs the diagram | DEC-024 |
 | E8 | hold | Earth, insulation, high-voltage test and breaker of each circuit before it gets power | 0.1 ohm or less to earth, 1 megohm or more, breaker trips at 6 mA or less | SAF-09; code UNREAD |
 | E4 | hold | Polarity, joints and tightness of the wires. The shutdown itself is tried in the sun, step E10 | Every string with the right polarity and near its drawn voltage under a lamp or in daylight. No drop at a cable entry | SAF-09, SAF-26 |
 | E5 | witness | Electrical test report | 0.1 ohm or less. Ground-fault breakers trip at 6 mA or less. Solar earth fault found and cut off | SAF-09. The solar device is not chosen yet |
 | E6 | hold | Each half alone | No lug more than 30 °C above the air (ASSUMED). The red switch opens both halves | DEC-024, SAF-02 |
 | E9 | hold | Shore inlet, earth links, miswired post, red switch | The house takes no power from a miswired post. One earth link at a time. The red switch opens the shore contactor. No charge current with cold sensors | electrical.md, SAF-09, SAF-02 |
-| E10 | hold | Shutdown, frost lock and peak voltage with real sun | 30 s after the red switch: 30 V or less inside, 80 V or less at the panels. No charge current with cold sensors. No peak above what the inverter bears | SAF-09, SAF-26, SAF-02 |
+| E10 | hold | Shutdown, frost lock and peak voltage with real sun | 30 s after the red switch: 30 V or less inside, 80 V or less at the panels. No charge current with cold sensors. Peak 3 V or more below the lowest rating on that half. No charging from 44 °C on | SAF-09, SAF-26, SAF-02 |
 | E7 | hold | A wet, damaged lead | The protection cuts it off. Tried by the electrician with a test resistor, never with a person | HZ-50, SAF-09 |
 | C1 | hold | Distances, slopes and sleeves, before the linings | 3 m or more. No low point without a drain. No bubble at any sleeve | SAF-14, SAF-23, SAF-25 |
 | C2 | hold | Leak test and vacuum report | As the unit's maker asks. Gas valves shut and tagged | SAF-25 is NOT met, DEC-029 |

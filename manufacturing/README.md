@@ -104,7 +104,7 @@ See [the list](../docs/build-guide/blockers.md). The heaviest: no trailer chosen
 - Repairs, mistakes and a second try. The 15% for forgotten things does not cover a ruined wall.
 - The calendar has two builders at full time and no holidays, sickness or late parts beyond the waits named in the steps. Winter nights and hot days are counted as 60 days of waiting; the seasons can make it half a year.
 - Rear hold-down bars and roof anchor now have sizes from the shell study (about 7 and 12 kg). The anchor is only a leash; SAF-26 asks for 22 kN when a harness is used, so all roof work is from a scaffold or platform.
-- Gas-tight sleeves for the refrigerant pipes: needed, not designed.
+- Gas-tight sleeves for the refrigerant pipes: drawn on paper on a separate branch (DEC-035), never tried.
 
 **Checked:** by a separate reviewer, 12 findings, all acted on: order of floor and walls on the gooseneck, legs before sleeping, chlorine before acid, second safety valve of the heater, roof anchor, temporary supply, load cells under every support, hold-down bars, release in two parts, helpers and seasons, wind before entering. The corrected version was tested, not reviewed again. `tests/test_build_plan.py`, 14 tests.
 

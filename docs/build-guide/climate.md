@@ -26,7 +26,7 @@ Two small climate units, fresh air, steam extraction and a diesel backup heater.
 2. Lead hood and shower fan straight outdoors.
 3. Keep the fresh-air intake 3 m or more from the heater exhaust and the battery vent.
 4. Insulate every cold duct and slope it to a drain.
-5. Lay the pipes, not yet joined, with a gas-tight sleeve wherever a refrigerant pipe passes a wall, floor or the garden's edge, sealed indoors and open outdoors only. No pipe joint inside a wall or a sleeve. **The sleeves are not designed yet.**
+5. Lay the pipes, not yet joined, with a gas-tight sleeve wherever a refrigerant pipe passes a wall, floor or the garden's edge, sealed indoors and open outdoors only. No pipe joint inside a wall or a sleeve. **The sleeves are drawn on paper only (DEC-035).**
 
 **Hold point:** Distances, slopes and sleeves, before the linings. **Limit:** 3 m or more. No low point without a drain. No bubble at any sleeve. (Source: SAF-14, SAF-23, SAF-25)
 

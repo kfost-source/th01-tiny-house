@@ -50,7 +50,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 2. Try the warmer with its thermostat bridged.
 3. Weigh the box and, apart from it, the packs.
 
-**Hold point:** Frost lock and warmer. **Limit:** No charging below 3 °C with any one part stuck. Today's drafts do not pass this. (Source: SAF-02, reports/gate-3/charge-faults.md)
+**Hold point:** Frost lock and warmer. **Limit:** No charging below 3 °C or from 44 °C on, with any one part stuck and no computer. Voltage peak 3 V or more below the lowest rating. The design does not pass all of this yet. (Source: SAF-02, reports/gate-3/charge-faults.md)
 
 ## E3. Fit out the power bay {pagestep}
 
@@ -198,7 +198,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 3. Put the frost sensors in ice water and watch the charge current for ten minutes.
 4. Press the red switch and read the voltages before it and 30 s after it.
 
-**Hold point:** Shutdown, frost lock and peak voltage with real sun. **Limit:** 30 s after the red switch: 30 V or less inside, 80 V or less at the panels. No charge current with cold sensors. No peak above what the inverter bears. (Source: SAF-09, SAF-26, SAF-02)
+**Hold point:** Shutdown, frost lock and peak voltage with real sun. **Limit:** 30 s after the red switch: 30 V or less inside, 80 V or less at the panels. No charge current with cold sensors. Peak 3 V or more below the lowest rating on that half. No charging from 44 °C on. (Source: SAF-09, SAF-26, SAF-02)
 
 ## E7. Ground panels, leads and sockets {pagestep}
 

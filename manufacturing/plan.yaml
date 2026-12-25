@@ -211,7 +211,7 @@ steps:
 - {id: E2, page: power, title: "Build the battery box on the bench", needs: [P5], hours: [25, 45, 80], people: 1, skill: 3, licensed: [electrician, fire_engineer], pro: [8, 16, 30],
    tools: [hand, torque, bench24, meter], parts: [batterybox], hazards: ["Short circuit of a battery: burns and flying metal", "46 kg packs"],
    do: ["Build box, barrier, vent, warmer, two thermostats and gas sensor **without the packs**.", "Try the warmer with its thermostat bridged.", "Weigh the box and, apart from it, the packs."],
-   check: {kind: hold, what: "Frost lock and warmer", limit: "No charging below 3 °C with any one part stuck. Today's drafts do not pass this", source: "SAF-02, reports/gate-3/charge-faults.md"}}
+   check: {kind: hold, what: "Frost lock and warmer", limit: "No charging below 3 °C or from 44 °C on, with any one part stuck and no computer. Voltage peak 3 V or more below the lowest rating. The design does not pass all of this yet", source: "SAF-02, reports/gate-3/charge-faults.md"}}
 - {id: E3, page: power, title: "Fit out the power bay", needs: [E1, S7], hours: [40, 70, 120], people: 1, skill: 3, licensed: [electrician], pro: [40, 70, 120],
    tools: [torque, crimper, meter], parts: [powerbay], hazards: ["Fire in the bay", "Loose lug gets hot"],
    do: ["Mount inverters, fuses, breakers, transfer switches and controllers as drawn, with the makers' clearances.", "Tighten every lug to the maker's torque and mark it.", "Fit the outside hatch, vent, smoke sensor and red switch."],
@@ -239,7 +239,7 @@ steps:
 - {id: E10, page: power, title: "First sun on the battery", needs: [E6, R4], hours: [5, 9, 16], people: 2, skill: 3, licensed: [electrician], pro: [5, 9, 16],
    tools: [meter, torque], hazards: ["Voltage peak when the battery opens while the sun charges", "Roof wires stay live in daylight"],
    do: ["The house stands outdoors now, in full sun. **The clamp against voltage peaks must have passed on the bench in step E2.**", "Close one string at a time, one half at a time.", "Put the frost sensors in ice water and watch the charge current for ten minutes.", "Press the red switch and read the voltages before it and 30 s after it."],
-   check: {kind: hold, what: "Shutdown, frost lock and peak voltage with real sun", limit: "30 s after the red switch: 30 V or less inside, 80 V or less at the panels. No charge current with cold sensors. No peak above what the inverter bears", source: "SAF-09, SAF-26, SAF-02"}}
+   check: {kind: hold, what: "Shutdown, frost lock and peak voltage with real sun", limit: "30 s after the red switch: 30 V or less inside, 80 V or less at the panels. No charge current with cold sensors. Peak 3 V or more below the lowest rating on that half. No charging from 44 °C on", source: "SAF-09, SAF-26, SAF-02"}}
 - {id: E7, page: power, title: "Ground panels, leads and sockets", needs: [E10], hours: [14, 24, 45], people: 1, skill: 2, licensed: [electrician], pro: [4, 8, 16],
    tools: [meter, hand], parts: [groundpanels], hazards: ["About 122 V on wet grass can kill"],
    do: ["Fit the locked inlet box, whose cover opens the switch.", "Make the leads and put the warning on both ends.", "Practise: switch off, then plug. Pack and strap the stack for the road."],
@@ -247,7 +247,7 @@ steps:
 # ---------------------------------------------------------------- climate
 - {id: C1, page: climate, title: "Air ducts, exchanger, hood and fans", needs: [S10], hours: [30, 55, 95], people: 1, skill: 2, licensed: [refrigeration], pro: [1, 2, 4],
    tools: [hand, router, ppe_dust], parts: [ducts, sleeves], hazards: ["Ducts carry smoke to the bed"],
-   do: ["Fit the exchanger, the bed's own supply fan and the smoke damper.", "Lead hood and shower fan straight outdoors.", "Keep the fresh-air intake 3 m or more from the heater exhaust and the battery vent.", "Insulate every cold duct and slope it to a drain.", "Lay the pipes, not yet joined, with a gas-tight sleeve wherever a refrigerant pipe passes a wall, floor or the garden's edge, sealed indoors and open outdoors only. No pipe joint inside a wall or a sleeve. **The sleeves are not designed yet.**"],
+   do: ["Fit the exchanger, the bed's own supply fan and the smoke damper.", "Lead hood and shower fan straight outdoors.", "Keep the fresh-air intake 3 m or more from the heater exhaust and the battery vent.", "Insulate every cold duct and slope it to a drain.", "Lay the pipes, not yet joined, with a gas-tight sleeve wherever a refrigerant pipe passes a wall, floor or the garden's edge, sealed indoors and open outdoors only. No pipe joint inside a wall or a sleeve. **The sleeves are drawn on paper only (DEC-035).**"],
    check: {kind: hold, what: "Distances, slopes and sleeves, before the linings", limit: "3 m or more. No low point without a drain. No bubble at any sleeve", source: "SAF-14, SAF-23, SAF-25"}}
 - {id: C2, page: climate, title: "Set and connect the climate units", needs: [C1, E3], hours: [16, 28, 50], people: 2, skill: 3, licensed: [refrigeration, electrician], pro: [12, 20, 36],
    tools: [hand, torque], parts: [climateunits], hazards: ["Refrigerant that can burn", "50 kg outside units"],
