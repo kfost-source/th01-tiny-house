@@ -104,6 +104,8 @@ On a wet lawn feet in end at 2.24, so the table holds there too.
 
 **If the ground does not allow it: hang the bed ladder upright as well?** Then no ground is needed. But the wall under the bed sill is only 0.52 m high, so each hook would pull with 2.9 kN and each leg push with as much, more than twice today's load, 40 mm from the edge of the hole. Only if shell can tie it to the deck floor. In reserve.
 
+- **Ladders hang at BOTH bed windows whenever somebody sleeps in the house** (coordinator, provisional). Looked at every evening; one missing means nobody sleeps there. If a wheel burns beside the parked house, both people need the window away from it, and nobody knows beforehand which that is.
+- **The ladder on the fire's side is the last resort.** Beside two burning tyres its wall warms by about 20 to 37 K before the last person is down (bed fire study, not reviewed). On a hot evening that passes the 66 °C at which the resin weakens. The first person goes at once, nobody waits. A flame on it: count it as lost, polyester burns.
 - **Soft ground is the main danger.** The foot comes in by 0.15 m if it sinks 50 mm, by 0.38 at 100. **From about 12 to 13 cm the ladder hangs** and holds by its hooks alone. The plate presses with up to 24 kPa; wet clay holds perhaps 50 to 100 (ASSUMED). Only on ground that a heel does not dent.
 - **Ground that slopes along the wall:** 5% is 24 mm across the ladder. One rail then carries everything, and the rail's factor falls to 2.4 to breaking. So pack the plate level across, within 5 mm.
 - **Sliding in:** on level ground the foot would have to go down to come nearer. That starts where the ground falls towards the house by more than 20°, 14 when the ladder stands steepest.
