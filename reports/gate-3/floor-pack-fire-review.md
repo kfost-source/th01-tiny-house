@@ -25,11 +25,7 @@ Read: pack page and sheet at 32eeccb, road page at e4ab36d. Sums: `sim/fire/unde
 
 **2. Would the board have given sleepers time?** In a grass fire of a minute, no: the battery as a whole warms from 35 to about 51 °C. In a tire or car fire, yes for the battery: without it the whole battery is near 130 °C after about 10 minutes (road study: outer cells after 14). But flames also come up the side strips and the ends, and **people must be gone in the first two minutes with or without it.** What gives them time is a siren, not a board.
 
-**3. A burning wheel beside the parked house, people asleep.** After the alarm two people need 53 to 99 s to the ground by the bed windows with ladders, about 70 if both use one window, about 80 with a person who needs help. The battery joins in after 5 to 15 minutes. **So on paper there is time, but only if the siren starts with the fire.** The smoke alarms indoors do not see a fire outside until windows break, and nobody knows how soon that is. Without a heat sensor at every wheel, wired to the bed siren: **not shown.** With it: possible on paper, not tried. Conditions:
-   - Out by the window **away from** the fire, both by the same one if needed; front door only if the wheel on its side is not the one that burns. Ladders at both bed windows.
-   - The siren and its sensors have their own battery and live when the house is off. It says "fire outside", because the reflex is to look out or to go for the door.
-   - Bare ground 1.5 m round, one hour's wait after a drive, no skirt, no cloth covers, no car, barbecue or bin beside the wheels: all four of the road study's proposals, yes.
-   - The garden window over the sun-side wheels is the first way in. That is for layout and shell: not answered here.
+**3. A burning wheel beside the parked house, people asleep: can't be shown.** Own page: `wheel-fire-sleepers.md`. Both leave by the bed window away from the fire. The battery leaves them time on paper; how soon the window over the wheels breaks is not known, and that decides. Without heat sensors at every wheel and a siren there is no time.
 
 **4. Which fire part buys people the least for its weight?**
 
@@ -77,6 +73,17 @@ Only one thing could help in the "nobody" lines: being outside and away before t
 5. **Tires on both sides of both halves.** The shield has a weight (31 kg) but no minutes. We asked for 60, as a tire fire burns long. In a tray without a floor the shield is also the only thing between flame and case, so it has to be counted again with finding 1.
 6. **The electrics box "open to outdoors" has no place.** It sparks. Not beside the pipe, its drain cap, or above or beside the tray's open edges.
 7. **Pipe folded: nobody sleeps aboard,** as with a blocked one. A switch on the raised pipe, seen at the bed, is worth its weight.
+
+## A third product with an outlet: MG RS230
+
+By the pack thread's reading of its manual, which we have not opened: two units, 23.6 kWh, 16 cells of 230 Ah each, runs at 48 V with the maker's box, outlet for an 80 mm pipe with its own relief, "no thermal runaway propagation between cells" by IEC 62619 7.3.3, no numbers, no report seen.
+
+- **For fire it goes level with RoyPow, and ahead once two questions are answered.** For it: made for a pipe, with written rules for one; smaller cells, 12 to 26 g of hydrogen fluoride a cell against 14 to 32. Open: **where does its own relief open if the pipe is blocked?** If under the floor, it breaks the house's rule. And how many cells were set off, and what counted as passed?
+- **Lines in the table above:** the same as RoyPow. Blocked at the top: second mouth, sun-side bed window about 2 to 5 times over the mark. Low run blocked: **under the floor, nobody,** bed windows about 3 to 12 times over. Plan for all 16 cells.
+- **The flooding system counts as nothing** until the maker shows a test with it. The air nozzle must not become a second opening for gas under the floor: ask what it is for.
+- It has to fit: the pack page gave its height as too great for 300 mm above the road.
+
+**The two power leads** go past the edge of the fire floor, not through it, on the door side, away from gas pipe and openings. Where they enter the house: a steel sleeve, gas-tight, with a seal that swells in heat. Plastic pipes up to the power bay would otherwise be a chimney into the rooms.
 
 ## The pipe blocks at night: our half of the joint answer
 
