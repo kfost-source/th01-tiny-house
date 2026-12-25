@@ -101,7 +101,7 @@ The first row is from the reviewed shell study, the second is CALCULATED there t
 ## How each anchor is tested
 
 - **The pull must go along the strap, mostly upward.** The wind pulls the worst strap up with 9 to 28 kN and sideways with only 2 to 6 (earlier shell study, on its own branch). **Pulling two opposite anchors against each other under the house is quick but does not meet SAF-17:** that pull is almost level, so an anchor could pass and still lift out.
-- **So:** one anchor at a time, along its own strap, 14 kN for one minute, pulled against the house while the opposite strap is tight. The head may move 50 mm at most. The 4 minutes are a guess, and the pulling tool with its gauge is not chosen.
+- **So:** one anchor at a time, along its own strap, 14 kN for one minute, pulled against the house while the opposite strap is tight. The head may move 30 mm at most along the strap (shell, 2026-12-25; 50 before). The 4 minutes are a guess, and the pulling tool with its gauge is not chosen.
 - **After the last test every strap is tightened once more.** 10 mm of slack costs about a third of the hold (shell study).
 - **14 kN shows the working load, with nothing to spare.** Whether the test should go higher is for the structural engineer.
 - **The person stands outside, off the line, and nobody is under the house.** A tight line at 14 kN can kill. Our own test plan asks for a second person who can say stop. Whether one person may do this alone is open. **If not, one person cannot anchor the house at all, however quick the driver.**
