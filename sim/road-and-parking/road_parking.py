@@ -41,18 +41,25 @@ def roll_away(angle=None):
     return out
 
 
+def on_legs(ground="wet road"):
+    """The same with all legs screwed down hard: what the chocks still hold, if the feet hold nothing."""
+    f = supports([(H["mass"], H["cg_x"], 0)])[0]; w = sum(v for k, v in f.items() if k.startswith("wheel")) / sum(f.values())
+    return w, chock_holds(D["slope"]["ground"][ground], min(D["slope"]["tyre_on_chock"]), D["slope"]["chock"]["angle"]) * w / D["slope"]["grade"]
+
+
 # ---------------------------------------------------------------- IT-46
 def chain_pull(slack, k, brakes=0.0):
-    """Truck slows, house runs on through the slack, then the chains stretch until the house has the truck's speed: energy."""
-    f = H["mass"] * (D["chains"]["brake_g"] - brakes) * G; return f + math.sqrt(f * f + 2 * k * f * slack)
+    """Truck slows, house runs on through the slack, then the chains stretch until both have one speed. The truck is dragged along, so the two masses count as one smaller one."""
+    m = H["mass"] * D["chains"]["truck"] / (H["mass"] + D["chains"]["truck"]); f = m * (D["chains"]["brake_g"] - brakes) * G
+    return f + math.sqrt(f * f + 2 * k * f * slack)
 
 
 def chains():
     c = D["chains"]; both = 2 * c["strength"]; out = {}
     for b in c["house_brakes_g"]:
-        f = H["mass"] * (c["brake_g"] - b) * G; rows = [(s, k, chain_pull(s, k, b), s + chain_pull(s, k, b) / k) for s, k in product(c["slack"], c["stiffness"])]
+        f = chain_pull(0, 1, b) / 2; rows = [(s, k, chain_pull(s, k, b), s + chain_pull(s, k, b) / k) for s, k in product(c["slack"], c["stiffness"])]
         out[b] = dict(steady=f, rows=rows, free={k: max(0, ((both - f) ** 2 - f * f) / (2 * k * f)) for k in c["stiffness"]})      # slack at which both chains reach their strength
-    return both, out
+    return both, out, min(gaps(y, 0, 0)[0] for y in range(0, c["bend"] + 1, 5)) / 1000
 
 
 # ---------------------------------------------------------------- IT-47
@@ -66,13 +73,13 @@ def lean(gust=None, speed=None):
     w, b, r = D["wind"], H["body"], H["raised"]; u, v = w["gust"] if gust is None else gust, speed or w["speed"]; q = w["air"] / 2 * (u * u + v * v) * min(1, math.sin(math.atan2(u, v)) / math.sin(math.radians(w["full_at"])))
     parts = [(b["length"] * (b["roof"] - b["floor"]), b["from"] + b["length"] / 2, (b["roof"] + b["floor"]) / 2), (r["length"] * (b["roof"] - r["floor"]), r["from"] + r["length"] / 2, (b["roof"] + r["floor"]) / 2)]
     plan = [(b["length"] * 2 * r["half"], b["from"] + b["length"] / 2), (r["length"] * 2 * r["half"], r["from"] + r["length"] / 2)]
-    side = {z: abs(about_line((H["cg_x"], 0, z), (0, 0, -1)) / about_line((H["cg_x"], 0, z), (0, -1, 0))) for z in H["cg_z"]}
+    side = {z: abs(about_line((H["cg_x"], 0, z), (0, 0, -1)) / about_line((H["cg_x"], 0, z), (0, -1, 0))) for z in H["cg_z"]}; loss = w["spring_loss"]
     use = {}
     for (name, m), i in product((("full", H["mass"]), ("lightest", H["light"])), range(3)):
         hold = abs(about_line((H["cg_x"], 0, H["cg_z"][i]), (0, 0, -m * G)))
         push = sum(abs(about_line((x, 0, z), (0, -q * w["side"][i] * a, 0))) for a, x, z in parts) + sum(abs(about_line((x, 0, b["roof"]), (0, 0, q * w["roof"][i] * a))) for a, x in plan)
-        use[name, ("mild", "middle", "severe")[i]] = push * w["gust_kick"][i] / (hold * w["spring_loss"])
-    return dict(q=q, area=sum(p[0] for p in parts), side={z: g * w["spring_loss"] for z, g in side.items()}, rigid=side, use=use)
+        use[name, ("mild", "middle", "severe")[i]] = push * w["gust_kick"][i] / (hold * loss[i])
+    return dict(q=q, area=sum(p[0] for p in parts), side={z: (g * loss[2], g * loss[0]) for z, g in side.items()}, rigid=side, use=use)
 
 
 def wind_limit(speed, share=1.0):
@@ -117,8 +124,11 @@ def roof():
     def judge(M, V, sag, press=0.0):
         x = dict(glue=r["glue"] / (V / d), foam=r["core_tau"] / (V / d), skin=r["skin_pull"] / (M / (d * min(a, b))), sag=L / sag)
         return x | ({"foam crushed": r["core_press"] / press} if press else {})
-    q = r["snow"]; edge = r["spread"] * r["beside_skylight"]; more = q * r["skylight"] / 2 / edge      # the skylight's snow, on half the span of the strip beside it
-    snow = lambda n: judge(q * L * L / 8 + n * L * L / 16, q * L / 2 + n * L * 3 / 8, (q + n / 2) * (5 * L ** 4 / 384 / EI + L * L / 8 / S)); out["snow"] = snow(0); out["snow beside the skylight"] = snow(more)
+    q, (long, wide) = r["snow"], r["skylight"]; edge = r["spread"] * r["beside_skylight"]
+    def snow(strip=None):
+        n = q * long / 2 / strip if strip else 0; P = q * (L - wide) / 2 * long / 2 / strip if strip else 0      # the skylight's own snow over half the span; half of the cut roof's snow in the middle
+        return judge(q * L * L / 8 + n * L * L / 16 + P * L / 4, q * L / 2 + n * L * 3 / 8 + P / 2, (q + n / 2) * (5 * L ** 4 / 384 / EI + L * L / 8 / S) + P * L ** 3 / 48 / EI + P * L / 4 / S)
+    out["snow"] = snow(); out[f"snow beside the skylight, {edge:.0f} mm strip helping"] = snow(edge); out[f"the same, {r['spread']} mm"] = snow(r["spread"])
     for name, w in (("person in the middle", r["spread"]), ("person beside the skylight", edge)):
         P = r["person"] / w; out[name] = judge(P * (L / 4 - 300 / 8), P, P * L ** 3 / 48 / EI + P * L / 4 / S, r["person"] / 300 ** 2)      # shear: person close to the wall
     return out
@@ -163,19 +173,22 @@ def report():
     say.append(f"IT-45 rolling away, 10% slope, 5,670 kg unhitched, {need} times the pull needed, legs not counted. Worst of nose up and down, dry and wet chock")
     for place, n in product(D["slope"]["ground"], (1, 2)):
         v = min(x[4] for x in r if x[1] == place and x[3] == n); say.append(f"  {place}, chocks at {'one axle' if n == 1 else 'both axles'}: {v:.2f}  {word(v >= need)}{'' if v >= 1 else ', it slides'}")
+    w, h = on_legs(); say.append(f"  all legs screwed down hard on a wet road: only {w:.0%} of the weight is left on the wheels and the chocks hold {h:.2f} times the pull  {word(h >= need)}. The figures above need the wheels to keep their load")
     say.append("  steepest chock face that holds, both axles: " + "; ".join(f"{g}, {t} {steepest(g, t, need) or 'none'}" for g in D["slope"]["ground"] for t in ("dry chock", "wet chock")) + f" degrees; run with {D['slope']['chock']['angle']}")
-    both, c = chains(); say.append(f"IT-46 chains, truck stops at 0.8 g; two chains of the label's strength break together at {both/1000:.0f} kN")
+    both, c, cab = chains(); say.append(f"IT-46 chains, truck stops at 0.8 g; two chains of the label's strength break together at {both/1000:.0f} kN; {cab*1000:.0f} mm to the cab with up to {D['chains']['bend']} degrees between truck and house")
     for b, v in c.items():
         say.append(f"  house brakes {'dead' if not b else f'working at {b} g'}: steady pull {v['steady']/1000:.0f} kN")
-        for s in D["chains"]["slack"]: r_ = [x for x in v["rows"] if x[0] == s]; say.append(f"    {s*1000:.0f} mm slack: {min(x[2] for x in r_)/1000:.0f} to {max(x[2] for x in r_)/1000:.0f} kN, hitch end runs {min(x[3] for x in r_)*1000:.0f} to {max(x[3] for x in r_)*1000:.0f} mm; load {word(all(x[2] <= both for x in r_))}, cab {word(all(x[3] < D['chains']['cab_gap'] for x in r_))}, tailgate {word(all(x[3] < D['chains']['to_tailgate'] for x in r_))}")
+        for s in D["chains"]["slack"]: r_ = [x for x in v["rows"] if x[0] == s]; say.append(f"    {s*1000:.0f} mm slack: {min(x[2] for x in r_)/1000:.0f} to {max(x[2] for x in r_)/1000:.0f} kN, hitch end runs {min(x[3] for x in r_)*1000:.0f} to {max(x[3] for x in r_)*1000:.0f} mm; load {word(all(x[2] <= both for x in r_))}, cab {word(all(x[3] < cab for x in r_))}, tailgate, if the truck pulls away instead, {word(all(x[3] < D['chains']['to_tailgate'] for x in r_))}")
         say.append("    slack at which both chains just hold: " + ", ".join(f"{q*1000:.0f} mm at {k/1e6:.0f} kN/mm" for k, q in v["free"].items()))
-    l = lean(); say.append("IT-47 rolling over. Steady side pull that lifts a wheel, on springs: " + ", ".join(f"{g:.2f} g with the balance point at {z:.2f} m {word(g >= LIM['IT-47']['side_g'])}" for z, g in l["side"].items()))
+    l = lean(); say.append("IT-47 rolling over. Steady side pull that lifts a wheel, on springs: " + ", ".join(f"{a:.2f} to {b:.2f} g with the balance point at {z:.2f} m {word(a >= LIM['IT-47']['side_g'])}" for z, (a, b) in l["side"].items()) + ". The sway study's 3D model: 0.57 g in one turn, 0.49 g with 3% of the wheel's load left in a swerve")
     say.append(f"  20 m/s gust at 88 km/h, {l['area']:.1f} m2 of side. Share of the resistance used, 1.00 lifts a wheel: " + "; ".join(f"{n}, {k} {v:.2f} {word(v < 1)}" for (n, k), v in l["use"].items()))
     say.append("  highest gust without a lifted wheel, lightest house, middle case: " + ", ".join(f"{wind_limit(v / 3.6) or 0:.1f} m/s at {v} km/h ({wind_limit(v / 3.6, 2 / 3) or 0:.1f} with 1.5 in reserve)" for v in (88, 72, 56)))
     g = legs(); say.append("IT-48 legs, full tanks and four people over the hitch end or at the rear wall")
     say.append(f"  least distance of the balance point inside its feet: all legs {min(x[2] for x in g if not x[1])*1000:.0f} mm; " + ", ".join(f"without {n} {min(x[2] for x in g if x[1] == n)*1000:.0f}" for n in sorted({x[1] for x in g if x[1]})) + f"  {word(min(x[2] for x in g) > 0)}")
-    for whole in (True, False):
-        w = leg_worst(g, whole); say.append(f"  rating over load, {'all legs' if whole else 'one leg gone'}: front {w['front']:.2f}, rear {w['rear']:.2f}  {word(min(w.values()) >= LIM['IT-48']['jack_factor'])}{'' if whole else ' (the rule asks 2.0 only with all legs)'}")
+    l = D["legs"]; w, one = leg_worst(g, True), leg_worst(g, False); need = LIM["IT-48"]["jack_factor"]; more = l["rear_planned"] / l["rating"]["rear"]; low = l["rating"]["front"] / l["low_leg"]
+    say.append(f"  rating over load, all legs: front legs {w['front']:.2f} {word(w['front'] >= need)}; rear jacks as drawn {w['rear']:.2f} {word(w['rear'] >= need)}; rear legs of 40 kN, already in the weight list, {w['rear'] * more:.2f} {word(w['rear'] * more >= need)}")
+    say.append(f"  front legs with one of them 20 mm low, load from the trailer study: {low:.2f}  {word(low >= need)}")
+    say.append(f"  with one leg gone: front {one['front']:.2f}, rear as drawn {one['rear']:.2f}, planned {one['rear'] * more:.2f} (the rule asks 2.0 only with all legs)")
     say.append("IT-49 roof, reserve in glue, foam and skin, 2.0 wanted; sag as a part of the span, 180 wanted")
     for n, v in roof().items(): say.append(f"  {n}: " + ", ".join(f"{k} {'1/' if k == 'sag' else ''}{x:.0f}" if x >= 10 else f"{k} {x:.1f}" for k, x in v.items()) + f"  {word(min(x for k, x in v.items() if k != 'sag') >= LIM['IT-49']['factor'] and v['sag'] >= LIM['IT-49']['sag'])}")
     t, free = turning(); say.append("IT-50 room to turn, mm, least over all angles to 90 degrees; 75 wanted; minus: they meet")

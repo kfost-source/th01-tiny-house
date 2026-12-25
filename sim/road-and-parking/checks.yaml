@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-# Inputs and pass limits of road_parking.py: tests IT-45 to IT-50. Limits were committed before the first run; see the git history. SI units, x behind the hitch pin, z above the road.
+# Inputs and pass limits of road_parking.py: tests IT-45 to IT-50. Limits were committed before the first run; see the git history, commit 5066a83. No limit was changed since; inputs marked ADDED or CORRECTED came later, most after the review. SI units, x behind the hitch pin, z above the road.
 # Provisional copies on 2026-12-25 from work in review: gate1/neck-frame cbc1202 (N), gate2/sway-105 cc9fbbd (S), gate2/deck-shell 3149782 (D), gate1/gooseneck (G). ASSUMED unless a line says otherwise.
 limits:
   IT-45: {rule: SAF-27, factor: 1.5}                                   # SAF-27 says: no movement. The factor is PROPOSED, for a hand sum
@@ -28,7 +28,8 @@ chains:                      # IT-46
   strength: 55600            # N, each: the label weight of 12,500 lb, least that SAF-32 allows
   brake_g: 0.8
   house_brakes_g: [0.0, 0.5]  # dead, as the test says; working at 0.5 g. ADDED after the first run
-  cab_gap: 0.117             # main, SAF-28: room to the cab on level ground with an 8 ft bed
+  truck: 3700                # kg, S: the truck is pulled along, so the jerk is smaller than against a wall. ADDED
+  bend: 20                   # degrees between truck and house on the road. ADDED. The 117 mm first used here is the room in a right-angle turn, not on the road: CORRECTED
   to_tailgate: 1.276         # G: overhang 1,326 less 50
   slack: [0.05, 0.10, 0.20, 0.30]      # way the house can run before the chains are tight
   stiffness: [1.0e+6, 3.0e+6, 10.0e+6] # N/m, two chains with their anchors, bed and frame
@@ -40,11 +41,13 @@ wind:                        # IT-47
   roof: [0.0, 0.3, 0.6]      # lift over the same pressure and the plan area
   full_at: 40                # degrees between wind and house from which these figures count in full; less in proportion before. ADDED after the first run
   gust_kick: [1.0, 1.3, 1.6] # how much further it leans because the gust comes suddenly
-  spring_loss: 0.80          # share of the rigid resistance that is left on springs and tyres; S: 0.57 g on springs against 0.62 to 0.66 rigid
+  spring_loss: [0.92, 0.89, 0.86]      # share of the rigid resistance left on springs and tyres; S: 0.57 g against 0.62 to 0.66 rigid. Was 0.80, which did not follow from that: CORRECTED
 legs:                        # IT-48
   front: [2.35, 0.75]        # N
   rear: [7.90, 0.75]
-  rating: {front: 40000, rear: 22000}       # N each. Front N, least asked there; rear: 5,000 lb jacks
+  rating: {front: 40000, rear: 22000}       # N each. Front N, least asked there; rear: 5,000 lb jacks as drawn
+  rear_planned: 40000        # N, neck.yaml: extra for two rear legs. ADDED
+  low_leg: 26000             # N on the worst front leg with one leg 20 mm low, neck-frame report. ADDED
   wheel_rate: 180000         # N/m each, N
   leg_rate: 3000000
   tanks: {kg: 210, x: 5.20}  # N
@@ -64,7 +67,7 @@ roof:                        # IT-49, D and DEC-005
   person: 1000               # N on 300 x 300
   spread: 800                # mm of roof that helps to carry one person
   beside_skylight: 0.5       # share of that at the edge of the skylight
-  skylight: 1870             # mm long, D. Half of its snow hangs on each edge, over half the span. ADDED after the first run
+  skylight: [1870, 1070]     # mm long and wide, D. Its snow hangs on the strips at its two ends, and so does half the snow of the cut roof beside it. ADDED after the first run, second half after the review
 turn:                        # IT-50
   cab: 1.377                 # G: long bed 1,427 less 50
   cab_half: 1.00

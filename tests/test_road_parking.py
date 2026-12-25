@@ -16,11 +16,16 @@ def test_chock():
     assert all(v[4] <= mu / 0.0995 * 1.01 for v in rp.roll_away() for mu in [rp.D["slope"]["ground"][v[1]]])      # never more than the grip of the whole weight
 
 
+def test_legs_take_the_wheels_load():
+    w, h = rp.on_legs(); assert w < 0.1 and h < 1
+
+
 def test_chain_energy():
-    m, a, s, k = 5670, 0.8 * 9.81, 0.1, 3e6; f = rp.chain_pull(s, k); x = f / k
+    m, a, s, k = 5670 * 3700 / 9370, 0.8 * 9.81, 0.1, 3e6; f = rp.chain_pull(s, k); x = f / k
     assert abs(m * a * (s + x) - k * x * x / 2) < 1                          # work over slack and stretch = work stored
     assert abs(rp.chain_pull(0, k) - 2 * m * a) < 1                          # no slack: twice the steady pull, the known answer for a sudden load
     assert abs(rp.chain_pull(rp.chains()[1][0.0]["free"][k], k) - 2 * rp.D["chains"]["strength"]) < 1
+    assert rp.chains()[2] > 0.8                                              # room to the cab on the road, not in a right-angle turn
 
 
 def test_lean_against_the_sway_study():
@@ -39,7 +44,7 @@ def test_legs_balance_and_tip():
 def test_roof_by_hand():
     r = rp.D["roof"]; snow = rp.roof()["snow"]; V = 0.0019 * 2283 / 2
     assert abs(snow["glue"] - 0.8 / (V / 121)) < 0.01 and abs(snow["skin"] - 150 / (0.0019 * 2283 ** 2 / 8 / (121 * 0.8))) < 0.05
-    assert rp.roof()["snow beside the skylight"]["sag"] < snow["sag"]
+    near = [v["sag"] for k, v in rp.roof().items() if "400 mm" in k or "800 mm" in k]; assert near[0] < near[1] < snow["sag"]
 
 
 def test_turning_by_hand():
