@@ -2,6 +2,8 @@
 
 2026-12-25. For the house without a diesel or other spare heater. `python garden/mushroom_box.py`. CALCULATED by hand from ASSUMED inputs; nothing built or grown. Rules of DEC-032 stay: optional, never on or beside the bed deck, nobody with asthma or a mold allergy. **No safe level of mushroom spores is known for a home.**
 
+**Decided (coordinator, 2026-12-25): an option for stays of more than two months, not part of the first build, and counted in no main food figure.** This page stays for later.
+
 **Result: one box may work and is cheap in power, but it gives less than we counted and is not ready to build.** About **51 to 86 g a day** while parked, not 110, with the spore-free strain. For 0.13 kWh a day, 0.05 for heating the straw, and in frost about 0.5 more for heat. **With four moves a year 26 to 44 g a day on average.** A side dish.
 
 - **Why less:** the strain's patent gives 150 to 250 g for each kilogram of wet straw, and that for fermented straw in big blocks. Our calendar throws a bag away nine days after its first flush, so perhaps only that flush counts, the lower figure.
