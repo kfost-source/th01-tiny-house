@@ -6,9 +6,11 @@ G, X0, X1 = 9.81, 2624, 3692                                            # cross 
 BARS, HALF, RAIL = (2702, 3439), 480, 750                              # crossbars' middles; side beams' and rail webs' distance from the middle
 M10, M12 = (22.3, 33.4), (32.4, 48.6)                                  # kN shear, tension of one bolt 8.8, factor 1.25
 WEB = 27.7                                                             # kN one M12 against the edge of its hole in the 7.4 mm aluminium web, 260 N/mm2, no weld near
+WELD = 510 / .9 / 1.25                                                 # N/mm2 for the combined stress in a weld by Eurocode 3's direction method, strength 510 of the weaker 355 steel; formula from memory, ASSUMED
 STEEL, TUBE = 355, 700                                                 # crossbars like the cross tubes in the strong steel
 # g down, along, across, all with gravity in "down" where it adds. SAF-08 times 1.5; crash values are ultimate and stand alone
 CASES = {"bump 3 g": (1.5 * 4, 0, 0), "forward 0.8 g": (1.5, 1.2, 0), "sideways 0.5 g": (1.5, 0, .75), "rearward 0.5 g": (1.5, .75, 0), "all at 60%": (1.5 * 2.8, 1.5 * .48, 1.5 * .3), "crash along 20 g": (1, 20, 0), "crash across 8 g": (1, 0, 8), "crash upward 4.5 g": (4.5, 0, 0)}
+# rail angle: 340 N/mm2 at 6 mm for 25 kN, 150 mm of its height working, from the anchor thread's reading of 472c301
 
 
 def second(b, h, t): return (b * h ** 3 - (b - 2 * t) * (h - 2 * t) ** 3) / 12
@@ -23,10 +25,10 @@ def used(case):
     rib = (389 - 120) * 8 ** 3 / 12 + 2152 * 5.5 ** 2 + 2 * 8 * 40 ** 3 / 12 + 640 * 18.5 ** 2                                     # plate 8 with a hole of 120 and two ribs 40 x 8 a battery, mm4
     end = {"shear": ((max(up / 2, 0)) ** 2 + (a * front / 2) ** 2) ** .5, "pull": s / 2 / 1 + a * front / 2 * 50 / 140}                 # one tube end on the web, kN; across: one side pulls, two tubes share
     three = lambda shear, pull, bolt, hole: shear / 3 / min(bolt[0], hole) + pull / 3 / 1.4 / bolt[1]                               # four bolts, one missing
-    return {"cross tube": (one_tube(up) + a * front / 2 * 1000 * arm * 40 / tube) / TUBE, "side beam": (right * (X1 - BARS[1]) * 40 / beam * 1000 + twist * 1000 * 40 / beam * .76 + s / 4 * 1000 * 200 * 20 / second(80, 40, 4)) / STEEL,
+    return {"cross tube": (one_tube(up) + a * front / 2 * 1000 * arm * 40 / tube) / TUBE, "side beam": (right * (X1 - BARS[1]) * 40 / beam * 1000 + twist * 1000 * 40 / beam * .93 + s / 4 * 1000 * 200 * 20 / second(80, 40, 4)) / STEEL,
             "crossbar": (pf * 1000 * bend * 25 / bar_v + ab / 2 * 1000 * bend * 34 / bar_h + 3 ** .5 * twist * 1000 / (2 * 64 * 46 * 4)) / TUBE, "end plate with ribs": 190 * G / 1000 * along / 2 * 1e3 * (596 - 498) * 38.5 / rib / STEEL,
-            "bar to side beam, 4 M12": three((pf ** 2 + (ab / 2) ** 2) ** .5, s / 2, M12, 99) + twist / 3 / 51 / M12[0], "side beam to tube, 4 M10": three((max(left, right) ** 2 + (s / 4) ** 2) ** .5, a / 2, M10, 99),
-            "tube to angles, 2 M12, one missing": (end["shear"] ** 2 + (s / 2) ** 2) ** .5 / (2 * M12[0]), "angles to rail web, 4 M12": three(end["shear"], end["pull"], M12, WEB)}
+            "weld of bar to side beam, 4 mm all round": ((3 ** .5 * (twist * 1000 / (2 * 64 * 46 * 4) + ((pf ** 2 + (ab / 2) ** 2) ** .5) * 1000 / (2 * 50 * 4))) ** 2) ** .5 / WELD, "side beam to tube, 4 M10": three((max(left, right) ** 2 + (s / 4) ** 2) ** .5, a / 2, M10, 99),
+            "tube to angles, 2 M12, one missing": (end["shear"] ** 2 + (s / 2) ** 2) ** .5 / (2 * M12[0]), "rail angle 100 x 50 x 8": (((up / 2) ** 2 + (a * front / 2) ** 2) ** .5 / 25) * 340 * (6 / 8) ** 2 / STEEL, "angles to rail web, 4 M12": three(end["shear"], end["pull"], M12, WEB)}
 
 
 def report():
