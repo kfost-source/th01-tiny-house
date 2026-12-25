@@ -278,3 +278,13 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Checked** in three rounds by separate reviewers, 13, 14 and 10 findings, acted on; corrections tested, not reviewed again.
 - **Next:** each owner settles the mismatches; check ICD-07 against the control report when it is merged; add trailer, body and positions after the trailer choice.
 - **Tests skipped, not passed:** the six in `tests/test_dosing_unit.py` need `NDM` set to `v3/controls` of the dosing machine's repository, and nine in `test_moisture.py` and `test_spare_weight.py` need weather files (`reports/gate-0/budget_check.py`). A full run without them says nothing about those.
+
+## Digital twin, first version (Gate 5, 2026-12-25)
+
+- **Result, PROVISIONAL and SIMULATED from assumed inputs:** the house does not yet work as a whole. Carbon dioxide holds while there is power. Fail: humidity on a plain weekday (83% of the time in the band, 95% asked), the coldest week with snow on the panels (no power after 47 h), a Phoenix heat wave with nobody home (31 °C), VT-10 in warm rain (94 minutes instead of 60), VT-12 (2.8 days of water in normal use). Hold: everything dead at 3 a.m. from a well-filled battery; SYS-016 at eight headings.
+- **Main causes:** the two battery halves empty unevenly; lamps go on when the dryer stops; a hot battery box stops charging, which hangs on an assumed 30 W; the diesel heater starts at 12 °C.
+- **Files:** `reports/gate-5/digital-twin.md`, `sim/twin/`, `tests/test_twin.py`. `params/th01.yaml` was not touched.
+- **Needs:** branches `gate1/controls` and `gate1/dark-days`, read from checkouts until they are on main (`sim/twin/README.md`). Without them, numba or the weather files, eight of the eleven tests are skipped, not passed.
+- **Checked** by a separate reviewer, 9 points, acted on; corrections tested, not reviewed again. No measured case was available.
+- **Unproven:** every input that is assumed, places of glass in both finalists, and what `Left out` in the report names. SYS-003's 72 hours, SYS-005 and wet-bulb heat were not run.
+- **Next:** electrical balances the halves; controls ties lamps to the dryer; shell and electrical settle the battery box; then rerun with the chosen trailer. Still has to be copied to the owner's computer.

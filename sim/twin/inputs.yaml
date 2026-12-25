@@ -1,0 +1,48 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# What the twin needs and no other file holds. Shared numbers stay in params/th01.yaml, control settings in software/control/settings.yaml, climate inputs in sim/moisture/house.py,
+# electrical inputs in electronics/power/system.yaml. Everything here is ASSUMED unless its note says otherwise.
+sources:                      # models still on their own branch are read from _scratch/open/<name> until they are on main. See README.md
+  controls: {branch: gate1/controls, needs: software/control/logic.py}
+  dark-days: {branch: gate1/dark-days, needs: water/loads-water-climate.csv}
+
+solar:
+  roof_panels: {a: 2, b: 4}   # six on the roof (settled provisionally) and eight on the ground, by half as in reports/gate-1/solar-safety.md
+  ground_panels: {a: 4, b: 4}
+  charge_set_a: {a: 50, b: 60}      # solar-safety report
+battery:
+  each_way: 0.98              # inside the battery and its cables, electronics/power/size.py
+  heat_kj_k: 300              # 271 kg of packs, about 1.1 kJ/kg K; the control thread's value
+  aged: 0.80                  # share of the capacity left in an old battery
+climate:                      # DEC-029, two units; the first four from sim/moisture/unit_lost.py
+  cool_w: 2300
+  room_heat_w: 1900
+  garden_heat_w: 1750
+  unit_stop_c: -25
+  dryer_w: 900                # heat the dehumidifier can take out as water: 580 W at about 2.3 L/kWh
+  burner_w: 3000
+  burner_own_w: 30            # fan and pump, charged back into its own battery from half A
+  set_band: 0.5               # the units throttle down over about 1 K around the setting
+  screen_pass: 0.15           # outside screens, closed fabric, sim/moisture/garden_screens.py
+  hood_l_s: 95                # DEC-017
+  shower_fan_l_s: 25
+  steam_caught: 0.70          # share of the steam that hood and shower fan catch, as in the moisture study
+  road_leak_times: 3          # air leakage on the road against parked
+people:
+  heat_w: 65                  # each, home all day; the moisture study uses 41 on average and 65 for outages
+  shower_l: 12                # th01.yaml: 24 L a day for two
+  steam_kg: {shower: 0.375, dinner: 0.75}        # 1.5 L a day in th01.yaml, split as in sim/moisture/house.py
+water:
+  shower_rise_k: 22           # 40 C from 18 C, sim/water
+  basin_rise_k: 12            # 60% of basin water warm at 38 C
+  kitchen_rise_k: 6.5         # the same for 12 of the 22 L, the rest is cold
+  cold_c: 18
+  heater_w: 750
+  heater_c: [57, 60]
+  garden_target: 0.80         # share of the loops the machine refills to
+  drained_l_day: 4.2          # rinses of the dosing machine, into the waste tank
+  tank_w_k: 12                # drinking tank to room air, 200 L indoors, bare plastic
+  evaporated_l_day: 4.0       # drunk or cooked, leaves as breath and steam: never reaches the waste tank
+cooking_kwh: {breakfast: 0.25, lunch: 0.25, dinner: 0.70}     # 1.2 kWh a day in th01.yaml
+hob_w: 1800
+snow: {roof: 0.0, ground: 0.0}       # share of sun that passes when snow lies on the panels and nobody clears them
+diesel: {tank_l: 5, cans_l: 20, kwh_per_l: 8.16}     # 0.49 L/h at 4 kW, maker's sheet through sim/moisture/three_days.py

@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Digital twin, first version: `sim/twin/`, `reports/gate-5/digital-twin.md`, `tests/test_twin.py`. The real control code runs one house with power, climate, water and garden together, for both trailer finalists. Six stories, VT-10, VT-12 and VT-23. Power, humidity, cooling and water do not hold yet; the two battery halves empty unevenly. No shared number and no design changed.
 - Interface tests IT-02, 05, 06, 13, 16 and 25 brought up to the present safety rules. Not run against them.
 - Second review of the safety rules: nobody sleeps in the house when the forecast low is under -20 °C, except on shore power with two fixed heaters tried that evening; truck engine and generators 10 m away; anchors every night and before 15 m/s; SAF-45 on going back in after an alarm, HZ-68, a reserve of 12 L of water. `safety/fmea.csv` now has 116 failures. The refrigerant leak in the garden is not solved.
 - Interface sheets ICD-02 to ICD-07 between water, garden, dosing machine, climate, electrical and controls, and 25 places where two designs disagree (`interfaces/mismatches.md`, `interfaces/check.py`, `sim/interfaces/`), a running list of them, now 28 (`interfaces/status.md`), a first load list, a draft test plan and its first results. No design and no shared number changed.
