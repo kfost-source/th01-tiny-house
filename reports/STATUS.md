@@ -5,14 +5,14 @@
 ## Plumbing drawn for the shorter gooseneck (2026-12-25)
 
 - **On paper only.** Every drinking pipe has a height, a fall, a drain and an air inlet, and empties without power (CALCULATED). About 0.5 L stays in six parts.
-- **Hot taps:** one mixer at 43 °C and two wired trips hold 48 °C, also when the cold water fails with one part already dead (30 of 30, CALCULATED, provisional, DEC-041). SAF-18 stays not met until tried with real parts.
+- **Hot taps:** one mixer at 43 °C and two wired trips hold 48 °C, also when the cold water fails with one part already dead (42 of 42, CALCULATED, provisional, DEC-041). SAF-18 stays not met until tried with real parts.
 - **Germs:** 1.3 L stands at 43 °C, flushed after a day without use. A water specialist must decide.
 - **Heater drain:** Truma frost valve on the cold side. The ThermOmegaTech valve shuts again in warm water and is out.
-- **Used water:** no sewage stands in a pipe. Every fixture drops into the tank right under it; front tank in two chambers, longer; rear tank shorter.
-- **Not shown:** the drinking water drains in about 8 minutes on guessed hand times. All water takes about 38, so SAF-22 is missed; new wording proposed, not applied. Dirty tanks reach 0 °C within 6 hours without heat, so they must survive freezing solid: untested.
-- **Weight:** about 7 kg more than the water study. The hoped-for saving in straps and drains is only 1.7 kg, and the front tank grows.
+- **Used water:** no sewage stands in a pipe. Every fixture drains into the tank under it, nothing under the floor; front tank in two chambers, two walls in each tank. It holds 2.3 days of shower water, the drinking tank 2.8 days; rear tank shorter.
+- **Not shown:** the drinking water drains in about 8 minutes on guessed hand times. All water takes about 38, so SAF-22 is missed; new wording proposed, not applied. Dirty tanks reach 0 °C within 6 hours without heat, so they must survive freezing solid: untested, and no maker shows it.
+- **Weight:** about 17 kg more than the water study, about 8 kg more once the shower that reuses its water (9.6 kg) is left out. An earlier 7 kg was wrong: the drinking tank's stand did not fit over the wheel cover and tank floors were not carried. It is prepared for, not fitted; the brief's wish is not met until then.
 - **Files:** `reports/gate-2/plumbing.md`, `water/plumbing/`, `tests/test_plumbing.py`, `decisions/DEC-041.md`.
-- **Checked:** three separate reviewers, 37 findings; the serious ones were acted on, the last changes tested, not reviewed again.
+- **Checked:** four separate reviews, 49 findings; the serious ones were acted on, the newest changes (by-pass checks, reset, trays, stepped drinking tank) tested, not reviewed again.
 - **Next:** bench trial of mixer, probes and valves; layout takes the pipe chases; climate study takes over the changed parts.
 ## Which test and design stand behind each rule (2026-12-25)
 

@@ -12,7 +12,7 @@ XV-102,house valve,GC Valves NS711 1/2 in 24 V,1,0.78,SOURCED,140.00,USD,SOURCED
 "XV-103, XV-104",top-up valves,small valve like QV,2,0.3,ASSUMED,170.99,USD,ASSUMED,,,"counted by the water study, not chosen"
 "QV-1, QV-2, QV-3",purge valves,ASCO 8262H020LF 1/4 in 24 V,3,0.3,ASSUMED,170.99,USD,SOURCED,https://www.zoro.com/asco-solenoid-valve-2-way-2-position-normally-closed-14-in-pipe-size-24v-dc-high-flow-brass-nbr-8262h020lf-24dc/i/G7718448,"from 0 bar; Cv 0.21, so about 3 L/min at 1 bar; 82 °C; 10.6 W","NSF 61; a hand lever, which a drain without power needs"
 CV-101,"two separate checks in a row, each with a test port","not chosen; price and weight of a Watts LF7, which has both in one body",1,0.4,ASSUMED,94.61,USD,SOURCED,https://www.supplyhouse.com/Watts-0072203-1-2-LF7U2-2-Dual-Check-Valve-Lead-Free,"82 °C, 10 bar",a pair of separate ones; loss at 3 L/min
-CV-102,"check in the cold feed of TMV-4, before the mixer's own",single check 1/2 in,1,0.1,ASSUMED,,,,,,not chosen
+"CV-102, CV-103","checks in the cold feed of TMV-4, before the mixer's own, and in the by-pass",single check 1/2 in,2,0.1,ASSUMED,,,,,,not chosen
 HV-102,"cold by-pass round TMV-4, held open by hand, spring shuts it",push valve 3/8 in,1,0.15,ASSUMED,,,,,,not chosen
 HV-103,hand vent at the heater's top,,1,0.05,ASSUMED,,,,,,not chosen
 FL-101,flow limiter 10 L/min in the hot main,,1,0.05,ASSUMED,,,,,,"not chosen; its loss at 6 L/min, 0.36 bar ASSUMED"
@@ -20,8 +20,8 @@ FL-101,flow limiter 10 L/min in the hot main,,1,0.05,ASSUMED,,,,,,"not chosen; i
 "TS-105, TS-106",two wired trips,Dwyer 16L limit controller,2,0.227,SOURCED,510.10,USD,SOURCED,https://www.dwyeromega.com/en-us/fm-approved-limit-control-for-gas-heaters-universal-input-set-points/p/Series-16L,FM approved; reset button; 24 V version is an option,"TS-106 should be another make, not chosen; price of the 24 V version, response time"
 probes of both trips,feel the water within 1 s,"two bare probes of different types in the stream, two relays, two fuses",2,0.2,ASSUMED,,,,,,not chosen; the 1 s must be measured
 AC-101,"pressure tank, flow-through type",5 L,1,1.7,ASSUMED,,,,,,flow-through type not found yet
-AC-102,"heater vessel, flow-through type",3 L; 2.0 L would do by calculation,1,1.3,ASSUMED,,,,,,the same
-heater guards,"level, low pressure, three 5 °C frost sensors, 55 °C lock, cut-out at 80 °C with hand reset",,1,0.8,ASSUMED,,,,,,"the maker's own cut-out opens at 95 °C, too hot for the mixers"
+AC-102,"heater vessel, flow-through type",5 L; its air must stay away from the heater's warmth,1,1.7,ASSUMED,,,,,,the same
+heater guards,"level, dry-element guard, low pressure, three 5 °C frost sensors, coil probe, switch on DV-107, 55 °C lock, cut-out at 80 °C with hand reset",,1,1.0,ASSUMED,,,,,,"the maker's own cut-out opens at 95 °C, too hot for the mixers"
 hand valves,"tank, and hot and cold at each tap",,7,0.09,ASSUMED,,,,,,
 pipe,PEX-A 3/4 1/2 3/8 in,Uponor AquaPEX,1,2.8,CALCULATED,,,,https://www.uponor.com/en-us/getsubmittalpdf/22430/metric/Uponor%C2%A0Submittal%C2%A0%7C%20Uponor%20AquaPEX%20white%20coils,for hot tap water not over 60 °C at 5.5 bar,the first 0.1 m at 65 °C is metal hose
 "fittings, foam, clips, drain hoses, blow-out port",,,1,2.6,ASSUMED,,,,,,

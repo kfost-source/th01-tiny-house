@@ -1,30 +1,30 @@
 1 One mixer at each tap, 49 C (first concept): 0 of 5 stay at 49 C or less
     nothing fails                                   51.0 C   60.0 s   6.00 L over 49
     tap mixer stuck on hot                          65.0 C   60.0 s   6.00 L over 49
-    cold water lost                                 65.0 C   12.1 s   1.20 L over 49
+    cold water lost                                 65.0 C   20.1 s   2.00 L over 49
     thermostat stuck on                             51.0 C   60.0 s   6.00 L over 49
     one check valve at the heater leaks             65.0 C   60.0 s   6.00 L over 49
 2 One mixer at each tap, 43 C: 2 of 5 stay at 49 C or less
     nothing fails                                   45.0 C    0.0 s   0.00 L over 49
     tap mixer stuck on hot                          65.0 C   60.0 s   6.00 L over 49
-    cold water lost                                 65.0 C   12.1 s   1.20 L over 49
+    cold water lost                                 65.0 C   20.1 s   2.00 L over 49
     thermostat stuck on                             45.0 C    0.0 s   0.00 L over 49
-    one check valve at the heater leaks             65.0 C   12.1 s   1.20 L over 49
+    one check valve at the heater leaks             65.0 C   20.1 s   2.00 L over 49
 3 Mixer 43 C and a self-shutting limiter behind it: 2 of 5 stay at 49 C or less
     nothing fails                                   45.0 C    0.0 s   0.00 L over 49
     tap mixer stuck on hot                          65.0 C   60.0 s   1.21 L over 49
-    cold water lost                                 65.0 C   59.6 s   1.20 L over 49
+    cold water lost                                 65.0 C   60.0 s   1.21 L over 49
     thermostat stuck on                             45.0 C    0.0 s   0.00 L over 49
-    one check valve at the heater leaks             65.0 C   59.6 s   1.20 L over 49
+    one check valve at the heater leaks             65.0 C   60.0 s   1.21 L over 49
 4 Two mixers in a row, 45 and 43 C: 4 of 7 stay at 49 C or less
     nothing fails                                   45.0 C    0.0 s   0.00 L over 49
     tap mixer stuck on hot                          47.0 C    0.0 s   0.00 L over 49
     central mixer stuck on hot                      45.0 C    0.0 s   0.00 L over 49
-    cold water lost                                 65.0 C    3.6 s   0.37 L over 49
+    cold water lost                                 65.0 C   11.7 s   1.16 L over 49
     cold half lost, mixture slowly hotter           65.0 C   51.6 s   5.16 L over 49
     thermostat stuck on                             45.0 C    0.0 s   0.00 L over 49
-    one check valve at the heater leaks             65.0 C   12.1 s   1.20 L over 49
-5 One central mixer at 43 C and two wired trips: 12 of 12 stay at 49 C or less
+    one check valve at the heater leaks             65.0 C   20.1 s   2.00 L over 49
+5 One central mixer at 43 C and two wired trips: 16 of 16 stay at 49 C or less
     nothing fails                                   45.0 C    0.0 s   0.00 L over 49
     tap mixer stuck on hot                          45.0 C    0.0 s   0.00 L over 49
     central mixer stuck on hot                      45.0 C    0.0 s   0.00 L over 49
@@ -37,6 +37,10 @@
     second hot valve XV-106 stuck open              45.0 C    0.0 s   0.00 L over 49
     house valve XV-102 stuck open                   45.0 C    0.0 s   0.00 L over 49
     one check valve at the heater leaks             45.0 C    0.0 s   0.00 L over 49
+    cold by-pass HV-102 stuck open                  45.0 C    0.0 s   0.00 L over 49
+    by-pass check CV-103 leaks                      45.0 C    0.0 s   0.00 L over 49
+    mixer feed check CV-102 leaks                   45.0 C    0.0 s   0.00 L over 49
+    mixer's own check leaks                         45.0 C    0.0 s   0.00 L over 49
 6 Tank at 46 C by day, one hour at 60 C at night behind a shut valve: 6 of 6 stay at 49 C or less
     nothing fails                                   45.0 C    0.0 s   0.00 L over 49
     tap mixer stuck on hot                          46.0 C    0.0 s   0.00 L over 49
@@ -49,8 +53,8 @@
     tap mixer stuck on hot                          46.0 C    0.0 s   0.00 L over 49
     cold water lost                                  0.0 C    0.0 s   0.00 L over 49
     thermostat stuck on                             45.0 C    0.0 s   0.00 L over 49
-any ordinary state with one dead part, cold or warm start, 6 or 10 L/min, 5 One central mixer at 43 C and two wired trips: 30 of 30 at 49 C or less, highest 48.0
+any ordinary state with one dead part, cold or warm start, 6 or 10 L/min, 5 One central mixer at 43 C and two wired trips: 42 of 42 at 49 C or less, highest 48.0
 litres past the second probe with a 1 s probe, by seconds of relay and valve together: {1: 0.61, 2: 0.78, 2.5: 0.86, 3: 0.94}
-pairs of dead parts over 49 C, 5 One central mixer at 43 C and two wired trips: [('trip A dead', 'trip B dead', 65.0), ('trip A dead', 'second hot valve XV-106 stuck open', 65.0), ('trip B dead', 'hot valve XV-105 stuck open', 65.0), ('trip B dead', 'house valve XV-102 stuck open', 65.0), ('hot valve XV-105 stuck open', 'second hot valve XV-106 stuck open', 65.0), ('second hot valve XV-106 stuck open', 'house valve XV-102 stuck open', 65.0)]
+pairs of dead parts over 49 C, 5 One central mixer at 43 C and two wired trips: [('trip A dead', 'trip B dead', 65.0), ('trip A dead', 'second hot valve XV-106 stuck open', 65.0), ('trip B dead', 'hot valve XV-105 stuck open', 65.0), ('trip B dead', 'house valve XV-102 stuck open', 65.0), ('hot valve XV-105 stuck open', 'second hot valve XV-106 stuck open', 65.0), ('second hot valve XV-106 stuck open', 'house valve XV-102 stuck open', 65.0), ('mixer feed check CV-102 leaks', "mixer's own check leaks", 65.0)]
 litres past the probe before the valve is shut: {'probe 0.5 s': 0.55, 'probe 1 s': 0.78, 'probe 1.5 s': 1.0, 'probe 2 s': 1.22, 'probe 3 s': 1.66}; room to the nearest tap 0.84 L
 separate store: {'cold water 18 C': 1.5, 'cold water 8 C': 1.4, 'exchanger_kw_at_5_l_min': 7.7, 'saves_standby_kwh_day': 0.37}

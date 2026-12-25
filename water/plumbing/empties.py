@@ -55,7 +55,7 @@ def empties(d):
                 ways.append((z(n) - z(path[low]), sum(s.edges[a, b]["m"] for a, b in zip(path[:low], path[1:low + 1]))))
             if not any(h <= R["stub_max_m"] + 1e-9 and m <= R["stub_max_pipe_m"] for h, m in ways): bad.append((tag, f"no air at the top {n}: {min(ways)[0]:.2f} m of water, {min(ways)[1]:.1f} m of pipe under it"))
         litres = sum(area(d["bores_mm"][e["bore"]]) * e["m"] * 1000 for _, _, e in s.edges(data=True) if e["bore"] != "vessel") + sum(f(n, "litres") or 0 for n in s) + (0.6 if tag == "pump" else 0)     # filter bowl 0.6 L ASSUMED
-        litres_v = sum({"AC-101": 1.6, "AC-102": 2.0}.get(n, 0) for n in s)       # water the vessels hold and push out themselves
+        litres_v = sum({"AC-101": 1.6, "AC-102": 3.3}.get(n, 0) for n in s)       # water the vessels hold and push out themselves
         top = max(z(n) for n in s); info[tag] = dict(litres=round(litres, 2), pushed_out_by_vessel=litres_v, top_m=top, bottom_m=z(dr[0]), drain=dr[0].split("|")[0], air=sorted(n.split("|")[0] for n in s if f(n, "air")), metres=round(sum(e["m"] for *_, e in s.edges(data=True)), 2))
     return bad, info
 
@@ -69,17 +69,27 @@ def drain_minutes(d, litres, top, bottom, bore=None, area_m2=None, tail=None):
 
 def tank_minutes(d, bore=None):
     """200 L through valve and hose: falling level, losses of entry, valve, bends, exit and hose wall."""
-    D = d["drain"]; h = D["tank_hose"]; b = (bore or D["tank_bore_mm"]) / 1000; k = h["k"] + h["f"] * h["m"] / b; top = .19 + .2 / D["tank_area_m2"]; n = 200
-    return sum(.2 / n / (area(b * 1000) * math.sqrt(2 * G * (.19 + (top - .19) * (1 - (i + .5) / n) - h["outlet_z"]) / k)) for i in range(n)) / 60
+    D = d["drain"]; h = D["tank_hose"]; b = (bore or D["tank_bore_mm"]) / 1000; k = h["k"] + h["f"] * h["m"] / b; z0 = d["nodes"]["T-101"]["z"]; top = z0 + .2 / D["tank_area_m2"]; n = 200
+    return sum(.2 / n / (area(b * 1000) * math.sqrt(2 * G * (z0 + (top - z0) * (1 - (i + .5) / n) - h["outlet_z"]) / k)) for i in range(n)) / 60
 
 
 def used_litres(d, stop=.90):
-    """Litres of each chamber up to its stop: foam 30 mm on sides and floor inside the outline, floor falling 2% across the shorter side."""
+    """Litres of each chamber up to its stop: foam 30 mm on sides and floor inside the outline, floor falling 2% across and 1% along to a low point in the middle of the long side."""
     o = {}
     for n, t in d["used_tanks"].items():
-        x0, x1, y0, y1, z0, z1 = t["box"]; w = t["wall_mm"]; X, Y = x1 - x0 - 60 - 2 * w, y1 - y0 - 60 - 2 * w; deep = z1 - z0 - 30 - 2 * w - .02 * X / 2; full = X * Y * deep * stop / 1e6
+        x0, x1, y0, y1, z0, z1 = t["box"]; w = t["wall_mm"]; X, Y = x1 - x0 - 60 - 2 * w, y1 - y0 - 60 - 2 * w; deep = z1 - z0 - 30 - 2 * w - .02 * X / 2 - .01 * Y / 4; full = X * Y * deep * stop / 1e6
         c = t.get("toilet_chamber"); toilet = (c["x"][1] - c["x"][0]) * (c["y"][1] - c["y"][0]) * deep * stop / 1e6 if c else 0
         o |= {f"{n}, toilet": round(toilet), f"{n}, grey": round(full - toilet)} if c else {f"{n}, kitchen": round(full)}
+    return o
+
+
+def held_back(d, lean=.0175):
+    """Most litres that stay in each tank when the house leans one degree along the tank, against its 1% fall. The cell at one end empties toward the low point, the other holds a wedge, plus what stands before it reaches the hole or tube."""
+    o = {}
+    for n, t in d["used_tanks"].items():
+        x0, x1, y0, y1, *_ = t["box"]; a, b = t["walls_y"]; w = (x1 - x0 - 60) / 1000; low = {"front": a, "rear": (a + b) / 2}[n] / 1000; worst = 0
+        for end in ((y0 + 30) / 1000, (y1 - 30) / 1000): L = abs(end - low); worst = max(worst, .5 * (lean - .01) * L * L * w * 1000)
+        o[n] = round(worst, 1)
     return o
 
 
@@ -118,7 +128,7 @@ def at_tap(d, tap, hot=True):
         s = sum(AT8.values()) * (q / 8) ** 2 + kv(q, 3.7) + loss(q, 1.5, 12.07, 12)                 # wet bay, XV-102 Cv 4.3
         if hot: s += sum(loss(q, e["m"], d["bores_mm"][e["bore"]], 1.0) for e in cold) + kv(q * .57, 1.5) + 0.05 * (q * .57 / 8) ** 2 + kv(q, 1.73) + 0.02 + kv(q, 1.5) + LIMITER * (q / 6) ** 2      # XV-105 only partly open at low pressure: Kv 1.5 of 3.6 ASSUMED; XV-106 the same; mixer Cv 2 SOURCED; check valve 0.02
         s += sum(loss(q, e["m"], d["bores_mm"][e["bore"]], 1.5) for e in es) + kv(q, 1.73)
-        return s + (d["nodes"][tap]["z"] - .19) * 0.0981 + K0 * (q / W) ** 2
+        return s + (d["nodes"][tap]["z"] - d["nodes"]["T-101"]["z"]) * 0.0981 + K0 * (q / W) ** 2
     lo, hi = .1, 11.3
     for _ in range(60): m = (lo + hi) / 2; lo, hi = (m, hi) if pump_bar(m) > need(m) else (lo, m)
     return dict(l_min=round(lo, 1), wanted=W, pump_bar=round(pump_bar(lo), 2))
@@ -145,8 +155,8 @@ def main():
     d = load(); bad, info = empties(d); D = d["drain"]
     for i in info.values(): i["minutes"] = round(drain_minutes(d, i["litres"] + i["pushed_out_by_vessel"], i["top_m"], i["bottom_m"]), 1)
     ps = pipes(d); tank = tank_minutes(d)
-    r = dict(faults=bad, sections=info, tank_minutes=round(tank, 1), steps=timeline(d, info | {"tank": {"minutes": tank}}), tank_minutes_frost_valve=round(drain_minutes(d, 200, .19 + .2 / D["tank_area_m2"], .11, tail=D["tail_below_floor_m"])), litres_behind_central_mixer=behind_mixer(d), taps_hot={t: at_tap(d, t) for t in OUT}, taps_cold={t: at_tap(d, t, False) for t in OUT},
-             pipe_m={b: round(sum(q["m"] for q in ps if q["bore"] == b), 1) for b in "qht"}, pipe_kg=round(sum(q["m"] * d["kg_m"].get(q["bore"], 0) for q in ps), 2), used_tanks_l=used_litres(d), used_tanks_days={k: round(v / d["used_l_day"][k], 1) for k, v in used_litres(d).items()}, pockets_l=round(sum(x["litres"] for x in d["pockets"]), 2), smallest_bore_mm_that_empties=round(bond_bore_mm(), 1), frost=frost())
+    r = dict(faults=bad, sections=info, tank_minutes=round(tank, 1), steps=timeline(d, info | {"tank": {"minutes": tank}}), tank_minutes_frost_valve=round(drain_minutes(d, 200, d["nodes"]["T-101"]["z"] + .2 / D["tank_area_m2"], .08, tail=D["tail_below_floor_m"])), litres_behind_central_mixer=behind_mixer(d), taps_hot={t: at_tap(d, t) for t in OUT}, taps_cold={t: at_tap(d, t, False) for t in OUT},
+             pipe_m={b: round(sum(q["m"] for q in ps if q["bore"] == b), 1) for b in "qht"}, pipe_kg=round(sum(q["m"] * d["kg_m"].get(q["bore"], 0) for q in ps), 2), used_tanks_l=used_litres(d), used_tanks_days={k: round(v / d["used_l_day"][k], 1) for k, v in used_litres(d).items()}, used_tanks_held_back_l_one_degree=held_back(d), pockets_l=round(sum(x["litres"] for x in d["pockets"]), 2), smallest_bore_mm_that_empties=round(bond_bore_mm(), 1), frost=frost())
     (HERE / "results.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8")
     o = [f"every section empties: {'FAIL ' + str(bad) if bad else 'pass'}, {len(info)} sections"]
     o += [f"  {t:13} {i['litres'] + i['pushed_out_by_vessel']:5.2f} L, {i['minutes']:4.1f} min through {i['drain']}, air at {', '.join(i['air']) or ('the open tap' if t.endswith('tail') else 'none, bubbles')}" for t, i in info.items()]

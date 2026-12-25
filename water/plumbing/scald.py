@@ -7,7 +7,7 @@ from pathlib import Path
 import empties as C
 HERE = Path(__file__).parent; D = C.load(); DT = .05
 HOT, COLD, LIMIT, Q = 65.0, 18.0, 49.0, 0.10           # C, C, C (SAF-18), L/s = 6 L/min
-VESSEL = 1.2                                           # L that the heater's vessel still pushes out when the cold water is gone, CALCULATED in reports/gate-3/tap-temperature.md
+VESSEL = 2.0                                           # L that the heater's 5 L vessel still pushes out when the cold water is gone: 1.2 L with 3 L (reports/gate-3/tap-temperature.md), in proportion
 COIL = C.behind_mixer(D, "TS-106")["BAS"]              # litres from the second probe to the nearest tap
 TRIP = dict(at=46.0, low=1.0, tau=1.0, relay=1.0, valve=1.0)      # set point; a probe may read 1 K too low; thin bare probe; relay and spring-shut valve together 2 s: ASSUMED, demands on the parts
 
@@ -24,9 +24,18 @@ WAYS = {
 EVENTS = {
  "nothing fails": {}, "tap mixer stuck on hot": dict(tap_stuck=1), "central mixer stuck on hot": dict(central_stuck=1), "cold water lost": dict(cold_lost=1),
  "cold half lost, mixture slowly hotter": dict(creep=1), "thermostat stuck on": dict(thermostat=1), "trip A dead": dict(a_dead=1), "trip B dead": dict(b_dead=1), "hot valve XV-105 stuck open": dict(valve_dead=1), "second hot valve XV-106 stuck open": dict(b_valve=1), "house valve XV-102 stuck open": dict(house=1), "one check valve at the heater leaks": dict(check_leaks=1),
+ "cold by-pass HV-102 stuck open": dict(bypass=1), "by-pass check CV-103 leaks": dict(cv103=1), "mixer feed check CV-102 leaks": dict(cv102=1), "mixer's own check leaks": dict(own=1),
 }
 # Ordinary states, not faults: each is combined with every dead part. Cold water goes away at every power cut, leak alarm, empty tank or pump stop
 LOSS = {"cold there": {}, "cold gone": dict(cold_lost=1), "cold weak": dict(creep=1)}; STARTS = ((None, .10), (20.0, .10), (None, 1 / 6), (20.0, 1 / 6))      # pipe warm or cooled to 20 C; 6 L/min, and 10, the most the flow limiter lets through
+
+
+def cold_tap(e):
+    """Hot water that runs BACKWARDS out of the hot main to an open COLD tap when the cold water is gone. Two ways: through the by-pass, or through the mixer's cold port. Every barrier on a way must fail."""
+    if not e.get("cold_lost"): return COLD
+    by_pass = e.get("bypass") and e.get("cv103") and e.get("cv102"); mixer = e.get("own") and e.get("cv102")
+    if e.get("no_by_pass_checks"): by_pass = e.get("bypass")                # as drawn before the fourth review
+    return HOT if (by_pass or mixer) and VESSEL > .42 else COLD             # .42 L of pipe to the nearest cold tap
 
 
 def run(w, e, mix=None, start=None, Q=Q):
@@ -65,6 +74,7 @@ def run(w, e, mix=None, start=None, Q=Q):
         peak = max(peak, out)
         if out > LIMIT + 1e-9: sec += DT; lit += q * DT
         left -= q * DT; flow_out += q * DT; t += DT
+    if w.get("trip"): peak = max(peak, cold_tap(e))
     return dict(peak_c=round(peak, 1), seconds_over_49=round(sec, 1), litres_over_49=round(lit, 2))
 
 
@@ -74,7 +84,7 @@ def table():
         out[w] = {}
         for e, b in EVENTS.items():
             if ("central" in e or "creep" in b) and not a.get("central"): continue
-            if ("trip" in e or "XV-106" in e or "XV-102" in e) and not a.get("trip"): continue
+            if ("trip" in e or "XV-106" in e or "HV-102" in e or "CV-10" in e or "own" in e or "XV-102" in e) and not a.get("trip"): continue
             if "XV-105" in e and not (a.get("trip") or a.get("night")): continue
             if "check" in e and a.get("apart"): continue
             out[w][e] = max((run(a, b, m) for m in range(46, 66)), key=lambda r: (r["peak_c"], r["seconds_over_49"])) if "creep" in b else run(a, b)
@@ -89,13 +99,13 @@ def worst(a, e):
 
 def hidden(way):
     """Every ordinary state together with every single dead part."""
-    a = WAYS[way]; dead = {k: v for k, v in EVENTS.items() if "cold" not in k}
+    a = WAYS[way]; dead = {k: v for k, v in EVENTS.items() if not v.keys() & {"cold_lost", "creep"}}
     return {f"{n}, {l}": worst(a, e | x) for n, e in dead.items() for l, x in LOSS.items()}
 
 
 def pairs(way):
     """Two dead parts at once, together with the worst ordinary state."""
-    a = WAYS[way]; dead = {k: v for k, v in EVENTS.items() if v and "cold" not in k}; bad = []
+    a = WAYS[way]; dead = {k: v for k, v in EVENTS.items() if v and not v.keys() & {"cold_lost", "creep"}}; bad = []
     for (n1, e1), (n2, e2) in itertools.combinations(dead.items(), 2):
         p = max(worst(a, e1 | e2 | x) for x in LOSS.values())
         if p > LIMIT: bad.append((n1, n2, p))

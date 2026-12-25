@@ -73,7 +73,7 @@ The trailer is the shorter gooseneck, chosen by the owner on 2026-12-25. Most li
 | **SAF-02** Battery protects itself | Not studied | [charge-faults](../reports/gate-3/charge-faults.md); steps E2, E6 | VT-16 (misses) | PT-07, PT-17, PT-18 | HZ-01, HZ-51, HZ-52, HZ-57 | Electrical power |
 | **SAF-03** Stable on the road | Partly met | **nothing designed**; [DEC-030](../decisions/DEC-030.md), [gooseneck-sway](../reports/gate-1/gooseneck-sway.md) (by coverage) | VT-05 (part) | PT-13, PT-24 | HZ-02 | Chassis and towing |
 | **SAF-04** Brakes | Not met | **nothing designed**; [DEC-030](../decisions/DEC-030.md); steps R2, R4, R8 | also VT-05 (part) | PT-12, PT-13, PT-24 | HZ-02, HZ-37, HZ-69 | Chassis and towing |
-| **SAF-05** Departure check | Not designed | **none**; steps R7 | VT-01 (misses), VT-16 (misses), VT-20 (misses), IT-22 (not run); plan checks only a piece | PT-26, PT-23 | HZ-15, HZ-25, HZ-29, HZ-64 | Chassis and towing |
+| **SAF-05** Departure check | Not designed | **nothing designed**; [plumbing](../reports/gate-2/plumbing.md); steps R7 | VT-01 (misses), VT-16 (misses), VT-20 (misses), IT-22 (not run); plan checks only a piece | PT-26, PT-23 | HZ-15, HZ-25, HZ-29, HZ-64 | Chassis and towing |
 | **SAF-06** Everything is rated for the load | Not met yet | [plumbing](../reports/gate-2/plumbing.md), [chassis](../reports/gate-1/chassis.md) (by coverage), [gooseneck](../reports/gate-1/gooseneck.md) (by coverage) | VT-02 (part, already misses), VT-03 (part, already misses), VT-04 (not started) | PT-02, PT-03, PT-11 | HZ-02, HZ-29 | Chassis and towing |
 | **SAF-07** Rear end seen and safe to hit | Not designed | **none**; steps R5 | **none** | **none** | HZ-30 | Chassis and towing |
 | **SAF-08** Nothing comes loose | Not studied | **nothing designed**; [DEC-030](../decisions/DEC-030.md), [equipment-cad](../reports/gate-2/equipment-cad.md) (by coverage); steps W1, I2, G1, G5 | VT-07 (part), VT-24 (not started) | PT-03, PT-32, PT-33, PT-31 | HZ-03, HZ-24 | Structures |
@@ -103,7 +103,7 @@ The trailer is the shorter gooseneck, chosen by the owner on 2026-12-25. Most li
 | **SAF-32** Stays attached if the coupler fails | Not designed | **none**; steps R4 | **none** | PT-12 | HZ-37 | Chassis and towing |
 | **SAF-33** Loop shower is clean | Not designed beyond the concept | **nothing designed**; [DEC-023](../decisions/DEC-023.md) | **none** | PT-10 | HZ-39, failures: HZ-38, HZ-40 | Water |
 | **SAF-34** Water heater cannot burst or burn dry | Not designed beyond the concept | **nothing designed**; [DEC-023](../decisions/DEC-023.md), [tap-temperature](../reports/gate-3/tap-temperature.md); steps W5 | IT-06 (not run); plan checks only a piece | PT-08 | HZ-41, HZ-42, failures: HZ-11, HZ-55 | Water |
-| **SAF-35** Cracked tank | Not designed | **nothing designed**; [DEC-023](../decisions/DEC-023.md); steps W1 | IT-17 (not run); plan checks only a piece | PT-29 | HZ-43, HZ-23 | Water |
+| **SAF-35** Cracked tank | Not designed | **nothing designed**; [DEC-023](../decisions/DEC-023.md), [DEC-041](../decisions/DEC-041.md), [plumbing](../reports/gate-2/plumbing.md); steps W1 | IT-17 (not run); plan checks only a piece | PT-29 | HZ-43, HZ-23 | Water |
 | **SAF-36** No falls from the raised bed | Not met | **nothing designed**; [interior](../reports/gate-2/interior.md) (by coverage); steps I3 | **none** | PT-06, PT-16, PT-30 | HZ-45 | Industrial design |
 | **SAF-37** House stays on its frame | Not met | **nothing designed**; [shell-joints](../reports/gate-1/shell-joints.md) (by coverage); steps S3, R8 | VT-02 (part, already misses) | PT-03 | HZ-46 | Chassis and towing |
 | **SAF-38** Hitch load measured before every trip | Not met | **nothing designed**; [DEC-020](../decisions/DEC-020.md), [DEC-030](../decisions/DEC-030.md); steps R7 | VT-01 (misses) | PT-23 | HZ-25, HZ-48 | Chassis and towing |
@@ -114,7 +114,7 @@ The trailer is the shorter gooseneck, chosen by the owner on 2026-12-25. Most li
 | **SAF-43** Somewhere to go | Not designed | **nothing designed**; [plumbing](../reports/gate-2/plumbing.md) | **none** | PT-30 | HZ-65 | Safety |
 | **SAF-44** Alarms are told apart | Not designed | **nothing designed**; [fire-options](../reports/gate-3/fire-options.md); steps I4 | **none** | PT-06, PT-30 | HZ-67, failures: HZ-08, HZ-53 | Software and controls |
 | **SAF-45** Going back in | Not designed | **none** | **none** | PT-30 | HZ-68 | Safety |
-| **SAF-46** Sewage stays out of the rooms | Not designed | **nothing designed**; [DEC-023](../decisions/DEC-023.md) | **none** | **none** | HZ-58 | Water |
+| **SAF-46** Sewage stays out of the rooms | Not designed | **nothing designed**; [DEC-023](../decisions/DEC-023.md), [plumbing](../reports/gate-2/plumbing.md) | **none** | **none** | HZ-58 | Water |
 
 ## Law
 

@@ -24,7 +24,7 @@
    "minutes": 0.2
   },
   "cold": {
-   "litres": 1.23,
+   "litres": 1.21,
    "pushed_out_by_vessel": 0,
    "top_m": 1.14,
    "bottom_m": 0.04,
@@ -36,12 +36,12 @@
     "VB-K",
     "VB-T"
    ],
-   "metres": 13.38,
+   "metres": 13.08,
    "minutes": 0.2
   },
   "heater": {
    "litres": 15.07,
-   "pushed_out_by_vessel": 2.0,
+   "pushed_out_by_vessel": 3.3,
    "top_m": 0.55,
    "bottom_m": 0.04,
    "drain": "DV-103",
@@ -49,7 +49,7 @@
     "VB-103"
    ],
    "metres": 0.65,
-   "minutes": 3.9
+   "minutes": 4.2
   },
   "hot": {
    "litres": 0.72,
@@ -101,7 +101,7 @@
   "suction": {
    "litres": 0.16,
    "pushed_out_by_vessel": 0,
-   "top_m": 0.17,
+   "top_m": 0.13,
    "bottom_m": 0.04,
    "drain": "DV-106",
    "air": [],
@@ -109,10 +109,10 @@
    "minutes": 0.1
   }
  },
- "tank_minutes": 2.0,
+ "tank_minutes": 2.1,
  "steps": {
   "hands_done_min": 7.5,
-  "last_section_empty_min": 5.7,
+  "last_section_empty_min": 6.0,
   "hands_only_min": 7.5,
   "each": {
    "tank": 3.3,
@@ -120,11 +120,11 @@
    "pump": 1.9,
    "cold": 1.4,
    "hot": 1.4,
-   "heater": 5.7,
+   "heater": 6.0,
    "coil": 1.9
   }
  },
- "tank_minutes_frost_valve": 49,
+ "tank_minutes_frost_valve": 48,
  "litres_behind_central_mixer": {
   "KIT": 1.27,
   "BAS": 0.92,
@@ -159,28 +159,32 @@
    "pump_bar": 2.79
   },
   "SH-1": {
-   "l_min": 6.2,
+   "l_min": 6.1,
    "wanted": 5.0,
-   "pump_bar": 1.62
+   "pump_bar": 1.63
   }
  },
  "pipe_m": {
   "q": 0.8,
   "h": 15.4,
-  "t": 19.2
+  "t": 19.0
  },
- "pipe_kg": 2.82,
+ "pipe_kg": 2.8,
  "used_tanks_l": {
-  "front, toilet": 33,
-  "front, grey": 86,
-  "rear, kitchen": 71
+  "front, toilet": 30,
+  "front, grey": 75,
+  "rear, kitchen": 69
  },
  "used_tanks_days": {
-  "front, toilet": 2.8,
-  "front, grey": 2.7,
-  "rear, kitchen": 3.4
+  "front, toilet": 2.5,
+  "front, grey": 2.3,
+  "rear, kitchen": 3.3
  },
- "pockets_l": 0.49,
+ "used_tanks_held_back_l_one_degree": {
+  "front": 1.5,
+  "rear": 0.9
+ },
+ "pockets_l": 0.5,
  "smallest_bore_mm_that_empties": 5.1,
  "frost": {
   "Truma FrostControl": {
