@@ -86,7 +86,7 @@ together:
 # a = design current: worked out by size.py where null. awg -1 to -3 mean 1/0 to 3/0. fuse in A
 circuits:
   - {id: W01, n: "Each battery pack to its half (6 off)",      v: 51.2, a: pack,  m: 0.8, awg: 2,  fuse: 125, dev: "Class T fuse at the pack", src: battery}
-  - {id: W02, n: "Battery half to its bus (2 off)",            v: 51.2, a: half,  m: 2.5, awg: -1, fuse: 150, dev: "Class T fuse and contactor in the battery box", src: battery}
+  - {id: W02, n: "Battery half to its bus (2 off)",            v: 51.2, a: half,  m: 4.0, awg: -2, fuse: 150, dev: "Class T fuse and contactor in the battery box", src: battery}
   - {id: W03, n: "Tie between the two buses, normally OPEN",   v: 51.2, a: half,  m: 0.5, awg: 2,  fuse: 100, dev: "Class T fuse at each end; hand switch with a key lock, see the tie", src: battery}
   - {id: W04, n: "Bus to inverter (2 off)",                    v: 51.2, a: inv,   m: 0.8, awg: -1, fuse: 125, dev: Class T fuse, src: battery, maker: [125, 125]}
   - {id: W05, n: "Roof 3 controller to bus",                   v: 51.2, a: roof3, m: 0.8, awg: 4,  fuse: 70,  dev: "DC breaker", src: battery, maker: [70, 80]}

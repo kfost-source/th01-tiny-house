@@ -2,7 +2,7 @@
 
 **Question (brief 4.4, SYS-003, SYS-006):** what electrical system carries the house, and what still works when a part fails?
 **Answer:** two equal halves that **run apart**. Each has three battery packs, a 3 kVA inverter/charger, two solar controllers and a 24 V supply. With the present 30.7 kWh battery and 5.59 kW of solar **every string, wire, charging setting and normal load combination checked passes**. Losing one inverter, one battery half, one controller or one 24 V supply leaves lights, alarms and a fresh-air fan working, and the water shut off or still controlled. **After a battery fire or the red switch, only what has its own battery works; fresh air then means opening a window.**
-**Not met as drawn:** 72 hours without sun (SYS-003) always fails in ordinary Energy saver mode. In the strict mode with the diesel heater, warm ducts under the floor would make it pass in all five cities (proposed, not designed). **The locker drawn under the bed is too small;** see below. **Solar arc protection is still an open hazard;** an earth-fault device is chosen on paper. The equipment weighs about 196 kg, **80 kg over its budget**.
+**Not met as drawn:** 72 hours without sun (SYS-003) always fails in ordinary Energy saver mode. In the strict mode with the diesel heater and room air round the tanks (proposed) a new battery holds; **an aged one fails in deep cold.** Winter figures are preliminary. **The locker drawn under the bed is too small;** see below. **Solar arc protection is still an open hazard;** an earth-fault device is chosen on paper. The equipment weighs about 207 kg, **91 kg over its budget**. **Newest safety design: [frost charging, earth faults, locks, heaters](../gate-3/electrical-safety.md). Where it differs from this report, it wins.**
 CALCULATED from datasheets and ASSUMED loads. Nothing is built, bought or measured, and no electrical code was read. Decision: [DEC-024](../../decisions/DEC-024.md).
 
 ![One-line diagram](../../electronics/power/one-line.svg)
@@ -13,8 +13,8 @@ CALCULATED from datasheets and ASSUMED loads. Nothing is built, bought or measur
 | --- | --- | --- | --- |
 | **Solar arc or earth fault starts a fire.** | Occupants | Preferred now ([solar safety](solar-safety.md)): one arc-detecting controller and one earth-fault device for each half, which cuts plus and minus at 0.3 A; contactors in both wires; shutdown units at the panels | **A written listing for the arc detection, and the maker's word that controller and earth-fault device work together.** The US code is understood to ask for arc detection from 80 V on a building (from memory, UNREAD); two panels in a row work at 84 V. The wire schedule below still lists the older four controllers |
 | Shock from ground panels on wet grass, about 116 V, enough to kill | Occupants, visitors | Two-pole switch off first, then the plug; plugs that cannot be touched live; the inlet cover opens the switch; a warning at each plug | A test that a wet, damaged lead trips the device |
-| Charging frozen cells, which can cause a later battery fire | Occupants | A thermostat for each half, not part of the battery, stops solar, truck and shore charging below 3 °C without software | The maker's papers disagree: charge from 0 °C, but the pack refuses only below -5 °C |
-| Bus voltage climbs when packs switch themselves off in full sun | Occupants, all 48 V equipment | A voltage relay for each half stops its controllers, the truck charger and the shore charger | A bench test: is it fast enough? |
+| Charging frozen cells, which can cause a later battery fire | Occupants | Two frost switches per half, each with its own stop for every charger, no software; the box is held at 7 °C ([section 1](../gate-3/electrical-safety.md)) | The maker's papers disagree: charge from 0 °C, but the pack refuses only below -5 °C |
+| Bus voltage climbs when packs switch themselves off in full sun | Occupants, all 48 V equipment | A voltage relay for each half stops all chargers before the packs do; chargers always open before the battery | A bench test. If a main fuse opens in full sun nothing holds the peak |
 | Fire in the power locker under the bed | Sleepers | See the locker section | Fire rating, a fire engineer's review, the place itself |
 
 ## What must be settled before this can be built
@@ -31,11 +31,11 @@ Full list with every assumption: `electronics/power/system.yaml`.
 
 | Supply | Loads | Shed at battery level |
 | --- | --- | --- |
-| 48 V direct | Garden lamps, 760 W: 40% on half A, 60% on half B, to match each half's sun | half at 45%, off at 35% |
+| 48 V direct; **120 V proposed**, with locks | Garden lamps, 760 W: 40% on half A, 60% on half B, to match each half's sun. At 120 V 335 and 503 W | half at 45%, off at 35% |
 | 120 V, inverter B | Garden mini-split 900 W, dehumidifier 580 W | 35% |
 | 24 V, half B | Dosing machine, on a supply of its own | 35%, but only after it has finished its batch |
 | 24 V, half B | Garden pumps 55 W. Below 35% they run 5 minutes in every 20, with wet mats. **The film pump, 18 W, goes on at 5 minutes an hour below 12%,** 36 Wh a day (food study), and stops only in the people-only step | 12% |
-| 120 V, inverter A | Room mini-split 1,100 W, water heater 750 W, sockets | 25%; in the strict modes the room unit, or the plug-in heater, runs to 20% |
+| 120 V, inverter A | Room mini-split 1,100 W, water heater 750 W, sockets | 25%; in the strict modes the room unit, or fixed heater 1, runs to 20% |
 | 120 V, inverter B | Hob 1,800 W, kitchen sockets and hood | 25% |
 | 24 V | Server and Starlink 45 W, room lights 30 W. Both inverters are switched off too | 12% |
 | 24 V and 48 V, kept to the end | Bed-space fan 5 W on half B, controllers, water and refrigerant sensors, drinking-water pump, escape lights, gas and battery monitors, contactors, standby, refrigerator: **128 W, 52 on half A and 76 on half B** | never |
@@ -72,7 +72,7 @@ All are wired and work without software. Relay types are not chosen; weights ASS
 | Waste tank overflows (M-05); too much acid or nutrient | A level switch at 95% cuts the garden feed pump P-501 directly. **A timer relay lets P-501 run 14 minutes a day at most** (food study) | 0.2 |
 | Leak | Floor sensors at every pan drop both main valves, XV-101 and XV-102, by relay. Both shut without power | 0.3 |
 | Dosing machine and other 24 V loads overload one supply | The machine gets a second 380 W supply on half B, enough for the 338 W it asks for. The toilet's flush pump, about 157 W and not chosen, gets a small one of its own on half A, because a batch takes about 28 minutes and a toilet cannot wait | 3.1 |
-| Lamps only were dropped by the voltage relay | At 49.6 V for several minutes each half's relay also drops the lesser 120 V loads through a contactor: **garden mini-split, dehumidifier, water heater, hob, kitchen sockets with the hood.** Back at 53.0 V. **Never dropped by it: room mini-split and room sockets,** which may feed the plug-in heater. A panel turned to the other inverter follows the relay of the half that feeds it. The delay is needed because a heavy load pulls the voltage down for a moment; it must be set by a discharge test | 1.0 |
+| Lamps only were dropped by the voltage relay | At 49.6 V for several minutes each half's relay also drops the lesser 120 V loads through a contactor: **garden mini-split, dehumidifier, water heater, hob, kitchen sockets with the hood.** Back at 53.0 V. **Never dropped by it: the room mini-split and fixed heater 1.** The room sockets now drop too. A panel turned to the other inverter follows the relay of the half that feeds it. The delay is needed because a heavy load pulls the voltage down for a moment; it must be set by a discharge test | 1.0 |
 | Room unit empties half A and takes its fan and lights with it | **A second voltage relay for the room unit alone, at 48.8 V for two minutes,** back at 53.0 V. See below | 0.4 |
 | Refrigerant leak in the garden (climate study's list, not reviewed) | A healthy sensor holds relays in. On a leak, a dead sensor or a cut wire they switch off **the garden mini-split, indoor and outdoor part, and both garden lamp banks.** The doorway fan must not start (climate study). Never cut: fresh-air fans, bed-space fan, the sensor and its alarm. All relays sit outside the garden, and nothing else may switch inside it | 1.0 |
 
@@ -84,7 +84,7 @@ All are wired and work without software. Relay types are not chosen; weights ASS
 | **48.8 V** | **8 to 9%** | **about 25 minutes** | **about 4 hours** |
 | Never, as before | 5% | none | none: half A goes dark at once |
 
-**48.8 V is recommended.** In extreme heat every minute of cooling counts, but 25 minutes do not save anyone, and four hours with fresh air and light can. Inverter A stays on for the exchanger. The drop sounds the heat alarm, because the rooms can pass 32 °C within the hour. Moving the room unit to the other half gives far more time than either setting. The room sockets stay on, so the plug-in heater can still empty its half: its user must be told.
+**48.8 V is recommended.** In extreme heat every minute of cooling counts, but 25 minutes do not save anyone, and four hours with fresh air and light can. Inverter A stays on for the exchanger. The drop sounds the heat alarm, because the rooms can pass 32 °C within the hour. Moving the room unit to the other half gives far more time than either setting. Fixed heater 1 can still empty its half: its user must be told.
 
 **The loop heater of 1,700 W** does not fit an inverter beside anything else. It is refused on battery and allowed only on a 30 A post with the water heater off. **Ultraviolet lamps, small valves, coil pumps, garden fans, damper, and refrigerant sensor** are not in the load list until their owners send watts and hours.
 
@@ -123,82 +123,58 @@ Three years of hourly weather, 2023 to 2025, each half counted on its own. Each 
 
 ## 72 hours without sun (SYS-003): not met as written
 
-Share of all 72-hour stretches in three years that a **full, new** battery survives with no sun at all, down to 20%. Each half has 12.0 kWh usable and runs apart. SIMULATED, ranges over the five cities.
+**Preliminary.** SIMULATED, loads ASSUMED; the climate study's corrected load file is still to come. **All earlier winter figures are withdrawn.** They moved cooking to the other half by hand, which our own lock forbids, and took too little frost heat on ordinary January days.
 
-| | Average January need in 72 h | Halves left alone | 120 V loads moved to the fuller half by hand | The same, battery aged to 80% | The same, eight packs, +105 kg |
+From a full battery, no sun at all, down to 20%, **each half by itself.** Full garden lamps off. New battery / aged to 80%.
+
+**Energy saver mode: never,** in any city, with either heater. Worst 8 to 28 hours new, 7 to 22 aged.
+
+**Strict mode, January, share of 72-hour stretches that hold:**
+
+| | Heat from the mini-split | Diesel heater, electric warmers | **Diesel heater, room air round the tanks (proposed)** | The same, if cold takes 10% of the capacity (ASSUMED) | Worst stretch of the winter, proposed |
 | --- | --- | --- | --- | --- | --- |
-| Energy saver, heat from the mini-split | 36 to 56 kWh | 0% | 0% | 0% | 0% |
-| Energy saver, heat from the backup heater | 34 to 40 kWh | 0% | 0% | 0% | 0% |
-| Strict, heat from the mini-split | 19 to 47 kWh | 57 to 100% | 64 to 100% | 51 to 73% | 80 to 100% |
-| Strict, heat from the backup heater | 15 to 22 kWh | 89 to 100% | 95 to 100% | 85 to 100% | 100% |
-| **The same, with warm ducts under the floor (proposed)** | 15 to 18 kWh | **100%** | **100%** | **100%** | 100% |
+| **Minneapolis** | 0 / 0% | 64 / 13% | **100 / 18%** | 74 / 0% | 73 / 58 h |
+| Denver | 1 / 0% | 95 / 37% | 100 / 42% | 99 / 0% | 80 / 64 h |
+| Seattle | 17 / 5% | 100 / 95% | 100 / 96% | 100 / 0% | 86 / 68 h |
+| Atlanta | 41 / 13% | 100 / 90% | 100 / 95% | 100 / 0% | 87 / 69 h |
+| Phoenix | 99 / 66% | 100 / 100% | 100 / 100% | 100 / 0% | 85 / 68 h |
 
-**Those shares count summer days too. January alone, strict mode, heat from the backup heater:**
-
-| | Halves left alone | Loads moved by hand | Moved, battery aged | Worst stretch of the whole winter, loads moved, new / aged |
-| --- | --- | --- | --- | --- |
-| **Minneapolis** | **43%** | **68%** | **28%** | **53 / 42 h** |
-| Denver | 88% | 97% | 69% | 69 / 54 h |
-| Seattle | 100% | 100% | 97% | 72 / 65 h |
-| Phoenix, Atlanta | 100% | 100% | 100% | 72 / 72 h |
-| **All five, with warm ducts** | **100%** | **100%** | **100%** | **72 / 72 h** |
-
-**Where the winter energy went, and what helps** (Minneapolis, 72 hours, SIMULATED, not reviewed):
-
-| Change | January, loads moved: new / aged | kg |
-| --- | --- | --- |
-| Exchanger on an inverter all day, both inverters idling at 22 W | 23% / 0% | |
-| **Exchanger and inverters off, a 5 W fan on 24 V brings the air** (climate study), controllers at 16 W (controls study), a diesel-battery charger on each half. Used in the tables above | 68% / 28% | 0.5 |
-| **And warm ducts: the diesel heater, not the battery, keeps tanks and battery box from freezing** | **100% / 100%** | about 3 |
-
-- **Frost heat is the largest single load in the worst cold,** up to 5 kWh a day of about 10. A 10 W fan blows room air through a jacket around the tanks and **around, never into, the sealed battery box,** and back. About 15 L/s at 18 °C carries the 210 W needed (hand sum). It costs about 0.6 L of diesel a day more. The electric warmers stay as the second way.
-- **The margin is thin:** in the worst stretch an aged battery lasts 75 hours, from full, with every load ASSUMED. The model counts 5% of the frost heat as still electric.
-- **Not designed:** ducts, their place, drains for damp, fire seals where they pass the floor, noise. If the diesel heater fails, this heat fails with it. For climate, layout and the fire engineer.
-- **The inverters are switched off by hand** and used about 3 hours a day for cooking and charging. If they stay on, 22 W are lost all day.
-
-**Last step in deep cold: only what keeps people alive.** Diesel heater, fresh-air and bed-space fans, controllers, escape lights, radio, monitors, alarm battery, gas sensor and contactors: 142 W. The exchanger is off with the inverters; the small fans bring air. The diesel heater's own battery takes 1.4 to 2.9 kWh in 72 hours and holds 0.64 (climate study), so its charger must run all along; the high figure is counted, 47 W. Frost heat for the battery box: 100 W. Inverters, server, refrigerator, water valve and pump are off. From full to 20%, coldest three Minneapolis days (`hot.py`, CALCULATED, loads ASSUMED). The halves are not joined, so the one that charges the diesel heater's battery (B) ends first, and its hours count:
-
-| | W | New | Aged |
-| --- | --- | --- | --- |
-| Tanks kept warm too | 350 | 61 h | **49 h** |
-| **Tanks drained, only the battery box kept warm** | 242 | 84 h | **67 h** |
-| **The same, with a charger for the diesel heater on each half** | 242 | 99 h | **79 h** |
-
-- **As drawn it does not hold 72 hours with an aged battery.** Half B alone feeds the diesel heater and runs out first. **So a second small charger on half A is now part of the design,** about 0.5 kg, so that both share it. Then it holds, but only with the tanks drained and only if it starts at 92% charge or more. From 60% an aged battery lasts about 39 hours. Drinking water comes from cans kept inside.
+- **A new battery holds in all five cities. An aged one mostly fails in Minneapolis and Denver, even with the change, and if it also loses a tenth in the cold it misses 72 hours everywhere,** in January by a few hours. How much this maker's pack loses in the cold is not published, and it decides the aged result. A reviewer's own model gave the same shares. The diesel heater's battery is counted at its worst-cold draw, 47 W, in every city, on the safe side.
+- **The change:** a small fan blows room air round the two tanks only, about 15 L/s through a 100 mm duct and a jacket. The battery box has no duct near it and keeps its own small warmer. The electric tank warmers stay as the second way. Needed: the fan in the smoke-alarm chain, dampers in the floor that shut without power or a closed loop (fire engineer), a drain for condensation, an airflow alarm. Not designed.
+- **The battery box** gets 30 mm of foam and is held at **7 °C**, 78 W in the worst three days in Minneapolis. At 1 °C an aged battery would hold more often there, but then charging must wait 5 to 10 hours for warmth (reviewer's sum) and a short winter day is lost. A vacuum panel, about 9 kg, is the noted next step.
+- **Charge the battery to full before a sunless spell.** Every figure starts at 100%.
+- **Cooking:** in this mode on a small plug-in cooker at a panel A socket, because half B carries more.
+- **The inverters are switched off by hand** and used about 3 hours a day. If they stay on, 22 W are lost all day. A 5 W fan at the bed then brings the air. **Alone it would be a single point of failure while people sleep: so it is fed from both halves through two fuses and diodes, and a second equal fan stands beside it.** About 0.3 kg.
 - **Diesel:** 5 L runs 18 to 24 hours in the worst cold, so 72 hours need 15 to 20 L.
-- **If the diesel heater does not light at -30 °C,** the room unit is off as well. A plug-in heater of **1 kW at the bed, behind an insulated door,** runs **about 8 hours on one battery half when aged, 10 when new. On both halves, one after the other, about 15 aged and 19 new.** In between a person must turn panel A's own/other switch to inverter B; no plug is moved. Fans, alarms, controllers and the battery box's heat are counted, both halves start full and stop at 20%. An alarm must wake people before the first stop. The climate study says 1 kW is right there and 500 W too little, and that holding all rooms at 10 °C takes 1.75 to 2.2 kW, which the battery cannot give for a night. Other rooms freeze after about 9 hours: drain the pipes and the water heater first. **It buys one night to get help, not three days.** It needs a thermostat and a tip-over switch; not chosen. Neither door nor heater is in the design yet.
-- **Frost heaters** are counted at 5.0 kWh a day in the coldest three Minneapolis days, the climate study's newer figure, and scaled up by the same share, 24%, in the other cities. Minneapolis sets the low end of every row with the backup heater in strict mode.
-- **Energy saver:** garden lamps off, plants kept nearly dry, short showers with 1.7 kWh/day of hot water (DEC-023), one full meal a day; 10.4 kWh/day before the climate machines.
-- **Strict** adds: no hot water, one simple hot meal, an hour or two of internet, dehumidifier and cooling off; about 4.5 kWh/day with the diesel heater, plus 1.1 for that heater's own battery. **How damp or hot the house gets for those three days is not checked.** In summer heat that can be dangerous (HZ-14).
-- The backup heater's fuel must last, too: 5 L runs 18 to 24 hours in the worst cold (DEC-017).
-- Moving loads means turning the own/other switch once or twice a day.
-- **Recommendation:** design the warm ducts, then reword SYS-003 to name the strict mode and the diesel heater. On paper the house then meets 72 hours in all five cities, from a full battery. Without the ducts two more packs would do it too, for 105 kg.
+- **If the diesel heater fails in deep cold,** fixed heater 1 (1 kW, [section 4](../gate-3/electrical-safety.md)) runs from one half and, after a person turns panel A's own/other switch, from the other: **about 15 hours in all when aged, 19 when new,** of which 8 and 10 before the switch must be turned. Both halves start full, all running at full power. An alarm must wake people before the first stop. Other rooms freeze after about 9 hours: drain the pipes and the water heater first. **It buys one night to get help, not three days.** Below a forecast low of -20 °C the climate study lets people sleep there only on shore power.
+- **Strict** means: no hot water, one simple hot meal, an hour or two of internet, dehumidifier and cooling off. How damp the house gets is not checked here.
+- **Recommendation:** reword SYS-003 to name the strict mode, the diesel heater, a full start and the battery's age. Two more packs, 105 kg, would hold in every city when new; aged was not computed.
 
 ## Strict saver mode in a heat wave
 
 Without cooling the rooms reach 44 to 48 °C in a Phoenix July (climate study, SIMULATED). So the strict mode gets a hot-weather version: **one room unit on above 27 °C, fresh-air fans always on.** 27, because the first heat alarm is at 28. No battery is added. Size it on the hard case.
 
-**These hours are SIMULATED and not reviewed.** Cooling comes from the climate study's frozen files of 2026-12-24 (`cooling_hours.py`), rooms at 27 °C, people and appliances on the hard side. Those files are not reviewed either. Two reviews found our earlier, longer figures wrong.
+**These hours are SIMULATED. A reviewer rebuilt them independently and got the same, apart from two missing loads, now added:** the fresh-air exchanger, which moves to half B with the room unit, and the heat of the solar controllers' box (4% loss, ASSUMED). Cooling comes from the climate study's frozen files of 2026-12-24 (`cooling_hours.py`), rooms at 27 °C, people and appliances on the hard side. Two reviews found our earlier, longer figures wrong.
 
 Method (`electronics/power/hot.py`): from a **full** battery, starting at every hour of April to October in three years, until the half that feeds the room unit is at 20%. Every pair is new battery / aged to 80%. "Typical" and the shares count starts in June to August only, because mild months would flatter them.
 
 | | Cooling, worst 3 days, kWh a day | No sun: worst start | No sun: typical start | No sun, unit moved to B by hand, worst | From half full, worst | Warning before the stop, worst | All solar, nobody switching, on A: share of starts that hold 72 h | **All solar, moved to B** | Ground panels packed, on B |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Phoenix, outside screens | 11.0 | 16 / 11 | 23 / 19 | 30 / 25 | 4 / 3 | 3 / 2 | 99%, worst 51 h / 93%, worst 35 h | 99%, worst 54 h / 98%, worst 40 h | 30%, worst 30 h / 23%, worst 25 h |
-| Phoenix, no shades | 14.6 | 10 / 8 | 18 / 14 | 26 / 19 | 3 / 3 | 2 / 2 | 48%, worst 32 h / 33%, worst 27 h | 82%, worst 35 h / 65%, worst 29 h | 3%, worst 23 h / 1%, worst 17 h |
-| Atlanta, outside screens | 7.3 | 25 / 17 | 35 / 28 | 38 / 31 | 5 / 4 | 3 / 3 | all / all | all / all | 78%, worst 50 h / 54%, worst 37 h |
-| Atlanta, no shades | 10.7 | 13 / 9 | 25 / 20 | 29 / 25 | 3 / 3 | 2 / 2 | 97%, worst 56 h / 88%, worst 40 h | all / 98%, worst 57 h | 18%, worst 30 h / 9%, worst 26 h |
+| Phoenix, outside screens | 11.0 | 16 / 11 | 23 / 19 | 30 / 25 | 4 / 3 | 3 / 2 | 98%, worst 50 h / 90%, worst 35 h | **98%, worst 49 h / 96%, worst 35 h** | 23%, worst 28 h / 15%, worst 24 h |
+| Phoenix, no shades | 14.6 | 10 / 8 | 18 / 14 | 26 / 19 | 3 / 3 | 2 / 2 | 42%, worst 31 h / 28%, worst 26 h | 62%, worst 32 h / 42%, worst 27 h | 0%, worst 21 h / 0%, worst 16 h |
+| Atlanta, outside screens | 7.3 | 25 / 17 | 35 / 28 | 37 / 30 | 5 / 4 | 3 / 3 | all / all | all / all | 53%, worst 41 h / 39%, worst 32 h |
+| Atlanta, no shades | 10.7 | 13 / 9 | 25 / 20 | 29 / 25 | 3 / 3 | 2 / 2 | 96%, worst 54 h / 81%, worst 39 h | 98%, worst 57 h / 89%, worst 38 h | 9%, worst 28 h / 1%, worst 23 h |
 
 - **No sun and nobody switching, aged battery: at least 11 hours of cooling in Phoenix and 17 in Atlanta with screens; 8 and 9 without shades.** The climate study's rule stands above this: once cooling is lost, rooms can pass 32 °C within an hour.
-- **With sun and screens, three days hold in Atlanta always. In Phoenix, aged, they hold in 98 of 100 starts with the unit on half B, and in 93 if it stays on half A,** which has one roof panel less. Worst cases 40 and 35 hours. So the room unit belongs on B in a heat wave. **Without shades Phoenix fails in one start in three, aged, on B. There the unit is also too small: rooms reach 31.5 °C while it runs flat out.** So outside screens are needed, not a comfort.
-- **The ground panels decide it.** With screens and an aged battery, packing them away cuts Phoenix from 98% to 23%, and the worst case from 40 to 25 hours.
+- **With sun and screens, three days hold in Atlanta always. In Phoenix, aged, they hold in 96 of 100 starts with the unit on half B, and in 90 if it stays on half A,** which has one roof panel less. Worst case 35 hours on either. So the room unit belongs on B in a heat wave. **Without shades Phoenix fails in more than half of the starts, aged, on B. There the unit is also too small: rooms reach 31.5 °C while it runs flat out.** So outside screens are needed, not a comfort.
+- **The ground panels decide it.** With screens and an aged battery, packing them away cuts Phoenix from 96% to 15%, and the worst case from 35 to 24 hours.
 - **Cooling only the bed space** is not counted. It needs an insulated door and a unit that blows into it, and neither is in the design (climate study).
-- **These solar hours need controllers that keep working:** see the cooled box in [solar safety](solar-safety.md). If they stop, the "no sun" columns apply. At a solar efficiency of 0.70 instead of 0.78, Phoenix with screens falls to 96% and 36 hours, aged, on B.
-- **A sixth roof panel** lifts Phoenix without shades from 65% to 93% of starts, aged, and the worst case with screens from 40 to 52 hours.
+- **These solar hours need controllers that keep working:** see the cooled box in [solar safety](solar-safety.md). If they stop, the "no sun" columns apply. At a solar efficiency of 0.70 instead of 0.78, Phoenix with screens falls to 84% and 33 hours, aged, on B.
+- **A sixth roof panel** lifts Phoenix without shades from 42% to 77% of starts, aged, and the worst case with screens from 35 to 37 hours.
 - **The battery plan never stops the room unit silently.** At 40% in the half that cools, the screen and a sound say "cooling will stop" and ask for the switch to the other half. **With an aged battery that is only about 2 hours before the stop in Phoenix.** At 30% the heat alarm sounds. The unit is switched off only at 20%, and the alarm then counts it as cooling lost.
 - **Hob:** none while the room unit runs on half B; the lock above enforces it.
-- **Both units at once,** when one cannot hold the rooms: one on each half, both at the no-shades figure. Without sun 8 hours aged in Phoenix, with all solar 27 at worst. Then one unit.
-- 72 hours is the longest time simulated, and every run starts full. Over a whole summer the battery is not always full. Bay fans and the controllers' own fans are counted, 15 W for each half, and 15 W for the room unit's ducts. The batteries' own heat limit is not checked.
+- **Both units at once,** when one cannot hold the rooms: one on each half, both at the no-shades figure. Without sun 8 hours aged in Phoenix, with all solar 26 at worst. Then one unit.
+- 72 hours is the longest time simulated, and every run in the table starts full. **Run through June to August without a break instead, aged, unit on B: Phoenix with screens is without cooling about 46 hours a summer, on 7 days; without shades 468 hours, on 59 days. Atlanta 3 and 231 hours.** On half A Phoenix with screens has 153 hours. The unit is taken to come back when 12.5% of the usable charge is there again (ASSUMED). Bay fans and the controllers' own fans are counted, 15 W for each half, and 15 W for the room unit's ducts. The batteries' own heat limit is not checked.
 - Hand sum, aged: half A holds 9.6 kWh. Other loads draw about 130 W. Phoenix without shades peaks at about 1.0 kW of cooling, 1.1 kW from the battery, so not under 7.8 hours. The model gives 8.3.
 
 **Backup supply for the house alarms** (the bed alarm has its own, see the weak points). A small battery, 12.8 V and 20 Ah, about 2.6 kg, all ASSUMED:
@@ -241,7 +217,7 @@ Coldest hour -34 °C, 5% tolerance on the panels.
 | Leaking battery gas | A gas detector in the battery box, wired straight to **the box's own outdoor vent fan** and an alarm, no software between. Not the power bay's fans: they would not clear the box. Detector and a fan that cannot spark are not chosen |
 | Any emergency | Red switch on the outside wall |
 
-**The red switch** runs in two separate loops, one per half, fed from the battery side. It opens both battery contactors, the shore contactor and the breakers of the ground panels, and stops both inverters, the roof panels, the truck charger and all controllers. The shore contactor stays closed while either loop is alive. A broken wire in one loop takes out one half, not the house. **The leads from the ground panels to the house stay live in daylight,** and if a controller ignored its stop signal only the panel switches would keep the bus dead.
+**The red switch** runs in two separate loops, one per half, fed from the battery side. It opens both battery contactors, the shore contactor and the breakers of the ground panels, and stops both inverters, the roof panels, the truck charger and all controllers. The shore contactor stays closed while either loop is alive. A broken wire in one loop takes out one half, not the house. **The leads from the ground panels to the house stay live in daylight unless the proposed shutdown units on those panels are fitted;** then they drop to a few volts. And if a controller ignored its stop signal only the panel switches would keep the bus dead.
 
 **Short-circuit current, kA**
 
@@ -270,7 +246,7 @@ Lengths are for floor plan B and **must be redone for the gooseneck**. Wire capa
 | No. | Circuit | Design A | Wire | Wire carries A | Fuse or breaker A | Length one way m | Drop % | Protection |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | W01 | Each battery pack to its half (6 off) | 100.0 | 2 AWG | 130 | 125 | 0.8 | 0.2 | Class T fuse at the pack |
-| W02 | Battery half to its bus (2 off) | 79.4 | 1/0 AWG | 170 | 150 | 2.5 | 0.3 | Class T fuse and contactor in the battery box |
+| W02 | Battery half to its bus (2 off) | 79.4 | 2/0 AWG | 195 | 150 | 4.0 | 0.4 | Class T fuse and contactor in the battery box |
 | W03 | Tie between the two buses, normally OPEN | 79.4 | 2 AWG | 130 | 100 | 0.5 | 0.1 | Class T fuse at each end; hand switch with a key lock, see the tie |
 | W04 | Bus to inverter (2 off) | 57.6 | 1/0 AWG | 170 | 125 | 0.8 | 0.1 | Class T fuse |
 | W05 | Roof 3 controller to bus | 26.0 | 4 AWG | 85 | 70 | 0.8 | 0.1 | DC breaker |
@@ -310,7 +286,7 @@ The new layout (DEC-022, in review) offers 611 x 330 x 1,080 mm on the outside o
 - **Place:** 1,466 mm of wall is free between the neck's risers. Power needs about 1,200, the two outdoor climate units 840. **Not both.** Recommended: power takes 1,200 mm and the outdoor units go to another outside wall. It is near the battery and opens only from outside. Way back: a bay inside the house, 600 mm wide, 450 deep and 1.6 m high or more, opened from outside, as in DEC-014.
 - **Heat:** the hottest hour in Phoenix in three years was 48 °C. With 380 W of heat, 71 L/s of outdoor air keeps the locker 5 °C above that. An inverter then gives about 1,940 W, less than the 2,050 W of half A's worst case, so **the water heater must pause while the room mini-split runs hard**. The outdoor units' warm air must not reach the intake: at 15 °C over outdoors only 1,740 W is left. The door needs shade.
 - **Dry:** the inverter is IP21, no spray protection, and this wall faces the truck's rear wheels. It needs a gasketed door and vents with baffles and a drain, shut for driving with all inverters off. A hose test must prove it.
-- **Fire:** no battery, fuel or stored things inside. Metal box lined with mineral board, an air gap to the house wall and the deck, sealed cable holes, and a barrier meant to hold 30 minutes on the deck underside and the wall toward the stairs (ASSUMED, a fire engineer must set it). Warm air leaves low and sideways, never under a bed window. **A smoke and heat sensor inside opens both red-switch loops and sounds the alarm at the bed,** without software. A second switch-off inside, at the bed. If the fire engineer refuses this place, use the inside bay.
+- **Fire:** no battery, fuel or stored things inside. Metal box lined with mineral board, an air gap to the house wall and the deck, sealed cable holes, and a barrier meant to hold 30 minutes on the deck underside and the wall toward the stairs (ASSUMED, a fire engineer must set it). Warm air leaves low and sideways, never under a bed window. **Smoke sounds the alarm at the bed and after 30 seconds stops that half's inverter and solar; only heat opens the battery contactor,** without software (see the measures). A second switch-off inside, at the bed. If the fire engineer refuses this place, use the inside bay.
 - **Not checked:** fan noise at the pillow, cable bends, room to work, vibration.
 
 ## What still works when something fails
@@ -325,7 +301,7 @@ The new layout (DEC-022, in review) offers 611 x 330 x 1,080 mm on the outside o
 | One 24 V supply | That feed | The other feed: fan, lights, monitors | Move the plug-in links |
 | Voltage relay stuck off / stuck on | One lamp bank / the last-step protection for it | Everything else | Repair |
 | Charging thermostat stuck off | Charging of one half | The other half | No bypass; warm the box, repair |
-| Charging thermostat stuck on | Cold protection of one half | The battery's own cut at -5 °C, too late | A second thermostat in line removes this |
+| One frost switch stuck on | One of two stops of that half | The other frost switch stops every charger | Found by the yearly ice-water test |
 | Half A or B dead while nobody is home | The room unit, if its half is dead | The other half | Proposed: an automatic changeover for the room unit alone, see below |
 | One red-switch loop broken | That half | The other half | Repair |
 | Solar earth-fault device of one half trips | That half's solar | The other half's solar, the battery and all loads | Find the fault first, then reset |
@@ -335,7 +311,7 @@ The new layout (DEC-022, in review) offers 611 x 330 x 1,080 mm on the outside o
 | Common minus bar loose | **Both halves** | Only items with their own battery | Leave; two separate bolted joints and a yearly check |
 | **Battery fire, or red switch** | **All house power** | Smoke, heat and carbon monoxide alarms, two escape lights and the backup heater, on their own batteries. Water valve closed, both exits open by hand | Leave the house. Open a window for air if staying after a switch-off |
 
-**SYS-006 is met on paper for every single electrical part except two:** the common minus bar and a battery-wide loss. In those cases powered ventilation stops. The ground-fault device can also stop all solar at once. The alarms and escape lights must therefore have their own batteries. This is a desk study, not a fault test.
+**SYS-006 is met on paper for every single electrical part except two:** the common minus bar and a battery-wide loss. In the strict winter mode it holds only with the second bed fan and its double feed. In those cases powered ventilation stops. The ground-fault device can also stop all solar at once. The alarms and escape lights must therefore have their own batteries. This is a desk study, not a fault test.
 
 ## Weak points found by the failure analysis
 
@@ -363,8 +339,8 @@ The new layout (DEC-022, in review) offers 611 x 330 x 1,080 mm on the outside o
 
 | | Two that must agree | **One per half** |
 | --- | --- | --- |
-| One false trip | Nothing goes dark | One half goes dark, the other carries on |
-| One dead sensor | **No shutdown at all in a fire** | Its half goes dark at once, if its contact opens on loss of power |
+| One false trip | Nothing stops | One half loses inverter and solar, the other carries on |
+| One dead sensor | **No shutdown at all in a fire** | Its half's inverter and solar stop, if its contact opens on loss of power |
 | Real fire | Waits for the slower sensor in both halves | Each half stops at its own sensor. The first one also sounds the alarm, and the red switch cuts everything |
 
 **Chosen: one per half.** Both sit in the outgoing air, side by side. The bay holds about 0.5 m³ and the fans change its air every 7 seconds, so both should see a real fire within seconds of each other (CALCULATED air change, no test). As a second way, a heat fuse link in each loop opens it at a bay temperature well above 65 °C; type not chosen. A sensor gone blind is not noticed, so both are tested twice a year.
@@ -392,8 +368,8 @@ Rows of `safety/fmea.csv`. **All are proposals on paper: products not chosen, li
 | Row | Measure | kg |
 | --- | --- | --- |
 | **Battery fire** (P01) | See below | barrier is in the layout's budget |
-| **Warmer stuck on** (P18) | Every warmer (battery box, tanks, pipes) gets three things in a row: its thermostat; a second cut-out of another make that a person resets, at 25 °C in the battery box and 40 °C on tanks and pipes; and a one-shot heat fuse at the mat, about 70 °C. Warmers that limit themselves are preferred. A summer switch cuts them all | 0.6 |
-| **Charging while frozen** (P17) | A second thermostat in line with the first, of another make, both open below 3 °C. **Adopted.** Yearly test of each with ice water | 0.1 |
+| **Warmer stuck on** (P18) | Every warmer (battery box, tanks, pipes) gets three things in a row: its thermostat; a second cut-out of another make that a person resets, at 40 °C; and a one-shot heat fuse at the mat, about 70 °C. Warmers that limit themselves are preferred. A summer switch cuts them all | 0.6 |
+| **Charging while frozen** (P17) | A second thermostat in line with the first, of another make, both open below 3 °C. **Replaced by a fuller arrangement,** [section 1](../gate-3/electrical-safety.md) | 0.1 |
 | **120 V shock** | Dead breaker: only self-testing ground-fault breakers, test button once a month, **and a 30 mA one at the inlet behind which every circuit's own 5 mA one sits.** Lost earth or miswired post: the inlet guard must refuse to connect without a good earth and right polarity, and drop out if the earth is lost later. On battery: a yearly earth test from every metal part to the bar, under 0.1 ohm | 0.5 |
 | **Damaged wet ground lead** (P16) | **A shutdown unit on the ground panels too, one for each two panels,** as on the roof. Red switch, unplugging or an earth fault then drops the lead to a few volts at the panel. Earth wire in the lead, a cover over its route, touch-proof plugs. The 0.3 A trip is a fire guard, not a shock guard. Open: the units' signal may upset arc detection | 2.5 |
 | **Water in the power bay** (P11) | A splash wall between the halves, a drip roof over each inverter, cables that enter from below with a loop, a drain, and a wet sensor in each half that warns. Hose test | 0.6 |
@@ -432,13 +408,13 @@ Rows of `safety/fmea.csv`. **All are proposals on paper: products not chosen, li
 | Everything else | 51 kg | 49 kg |
 | **Sum** | **116 kg** | **147 kg** |
 
-**Since then about 49 kg more,** listed with what could come out in [solar safety](solar-safety.md). The new sum is about **196 kg**, 80 over the budget. The gooseneck house was already 57 kg short of the 10% rule (DEC-020); with this it is about **137 kg short**, before any extra solar. One inverter and a small spare would save about 12 kg, but then one failure leaves 1,000 W and neither shore charging nor a sure way to cool the house.
+**Since then about 60 kg more: 49** listed with what could come out in [solar safety](solar-safety.md). **and 11 for frost locks and two fixed heaters** ([electrical safety](../gate-3/electrical-safety.md)). The new sum is about **207 kg**, 91 over the budget. The gooseneck house was already 57 kg short of the 10% rule (DEC-020); see DEC-028 for the present shortfall with the newest weights. One inverter and a small spare would save about 12 kg, but then one failure leaves 1,000 W and neither shore charging nor a sure way to cool the house.
 
 ## Proposed shared values, for the requirements thread
 
 | Entry | Now | Proposed | Label |
 | --- | --- | --- | --- |
-| `mass_budget.power_wiring` | 116 kg | 196 kg, about 173 after the savings listed in solar-safety.md | ASSUMED, inverters and controllers SOURCED |
+| `mass_budget.power_wiring` | 116 kg | 207 kg, about 184 after the savings listed in solar-safety.md | ASSUMED, inverters and controllers SOURCED |
 | `power.battery_nominal` | 30.0 kWh | 30.7 kWh (six packs of 5.12) | SOURCED |
 | `power.battery_usable` | 25.6 kWh | 24.1 kWh (to 20%, the maker's advice) | CALCULATED |
 | new `power.inverter_continuous` | | 2 x 2,200 W at 40 °C | SOURCED |
@@ -447,7 +423,7 @@ Rows of `safety/fmea.csv`. **All are proposals on paper: products not chosen, li
 ## What other work must know
 
 - **Climate:** mini-splits with two indoor coils seem to come only for 208/230 V ([one maker says so](https://help.pioneerminisplit.com/en-US/difference-115v-230v-systems-1352126)). Plan two small 115 V units, one on each inverter.
-- **Chassis and layout:** the packs have no water protection (IP20), so the box must be dry inside, above 3 °C when charging and below 45 °C.
+- **Chassis and layout:** the packs have no water protection (IP20), so the box must be dry inside, held at 7 °C, never charged below 4 °C, and below 45 °C.
 - **Control system:** the tie is normally open and each half sheds by its own charge level. A strict saver mode is needed. Battery temperature comes from a sensor that is not the battery's own.
 - **Hazard list:** the open hazards above need their own numbers there.
 
@@ -457,7 +433,7 @@ Read in the maker's own sheet or manual unless marked: [battery sheet 1.1.2](htt
 
 ## Checks
 
-- `size.py` refuses a string over its controller's limits, a wire thinner than its fuse allows, a fuse outside the maker's range and shore settings that overload the outlet. `tests/test_power.py` breaks each on purpose. 22 tests pass.
+- `size.py` refuses a string over its controller's limits, a wire thinner than its fuse allows, a fuse outside the maker's range and shore settings that overload the outlet. `tests/test_power.py` breaks each on purpose. 25 tests pass.
 - Hand sums: two panels at -34 °C, 2 x 49.8 x (1 + 0.0028 x 59) = 116 V. Inverter, 2,400 / 0.93 / 44.8 = 58 A. Usable battery, 30.72 x 0.8 x 0.98 = 24.1 kWh.
 - **Reviewed by someone other than the author: 12 findings, acted on or stated.** The biggest: with the halves joined, one short could have switched off all six packs and blacked out the house.
 - **The changed design was reviewed again: 8 findings, acted on or stated.** The biggest: a flat battery locked out its own charging, and each half alone does worse than one shared battery. The locker study was not reviewed.

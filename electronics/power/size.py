@@ -112,33 +112,45 @@ def energy(packs, ground, shelves=0.0, cities=None):
     return out
 
 
-FROST_3DAY = 5.0      # kWh/day in the coldest three Minneapolis days, both halves; climate thread after its second review, SIMULATED. The model here gives less, so its frost is scaled up in every city
+FROST_3DAY = 5.0      # kWh/day in the coldest three Minneapolis days, both halves; climate study, SIMULATED. Only for the people-only step in hot.py
 DIESEL_W = 2900 / 72 / .85      # the diesel heater's battery takes 1.4 to 2.9 kWh in 72 h (climate study, SIMULATED); the high end, over 0.85 for its charger, ASSUMED. Its own 0.64 kWh is not counted
 EXCHANGER_W = 30 / .93     # fresh-air exchanger on an inverter; off in strict mode with the diesel heater, where the small 24 V fan brings the air (climate study, not reviewed)
 IDLE_W = 2 * INV["zero_w"]    # both inverters on. In strict mode with the diesel heater they are off but for about 3 h of cooking and charging a day
-DUCT_FAN_W = 10 / .89     # PROPOSED: blows warm room air round the tanks and the battery box, so that the diesel heater gives the frost heat. ASSUMED
 # controllers_asleep: 21 W to 16 (controls study, ASSUMED). valves_fans: main valves, hot valve, doorway-to-bed fan, garden fans, from water/loads-water-climate.csv
 SAVER_W = {"saver": dict(cooking=1.2, hot_water=C["hot_water_kwh"], pumps=0.3, server_and_radio=1.08, lights_devices=0.5, valves_fans=0.8, controllers_asleep=0.0),     # kWh/day at the load, ASSUMED: garden lamps off, short showers
     "strict": dict(cooking=0.5, hot_water=0.0, pumps=0.3, server_and_radio=0.2, lights_devices=0.3, valves_fans=0.15, controllers_asleep=-.125)}             # also: no hot shower, one simple hot meal, internet an hour or two a day, dehumidifier and cooling off, windows and fans instead; how damp or hot it gets is not checked
+BOX = dict(foam=30.0, ribs=1.15, own_w=8.0)      # battery box: 30 mm of foam as the chassis study draws it, 15% more loss through the ribs (ASSUMED), heat of the packs' own electronics (under 25 mA each, maker's manual)
+CASES = {"mini-split": dict(hold=7.0), "backup heater": dict(hold=7.0), "backup heater, warm tanks": dict(hold=7.0, tanks=.05, duct_w=8 / .89)}      # PROPOSED: room air warms the tanks, a small fan does it, 5% stays electric; the battery box is always held at 7 C, so charging never has to wait
+
+
+def frost_w(t_out, hold=5.0, tanks=1.0, box=1.0):
+    """W for the battery box and the two tanks, rooms at 18 C. Same sum as the climate study's frozen file, but for the box's 30 mm of foam and its electronics' heat."""
+    import numpy as np, pandas as pd
+    H, _ = house(); t = pd.Series(np.asarray(t_out)).rolling(24, min_periods=1).mean().values; g = H.geometry(H.A)["under"]; out = 0.
+    for n, (ua, top) in g.items():
+        if n == "battery box": out = out + box * np.maximum(0, ua / H.foam(H.A["box_foam"]) * H.foam(BOX["foam"]) * BOX["ribs"] * (hold - t) - top * (18 - hold) - BOX["own_w"])
+        else: h = H.A["tank_hold"]; out = out + tanks * np.maximum(0, ua * (h - t) - top * (18 - h))
+    return out
+
+
 def saver(level="saver"):
-    """72 hours without sun in Energy saver mode, every start hour of three years. Garden lamps off, plants nearly dry. Heat from the mini-split, or from the backup heater (DIESEL_W for its fan and pump)."""
+    """72 hours without sun, every start hour of three years, each battery half by itself. Garden lamps off, plants nearly dry.
+    No load can be moved in the modes with the diesel heater: turning a panel over locks the hob. With the mini-split "moved" means panel A on inverter B, cooking stopped.
+    In strict mode with the diesel heater a small cooker on a panel A socket replaces the hob, because half B carries more."""
     import numpy as np
-    H, _ = house(); ess = autonomy(6)["essential_w"]; base = ess + 1000 / 24 * (sum(SAVER_W[level].values())) / .93 + IDLE_W + EXCHANGER_W; out = dict(base_w=base, base_kwh_day=base * .024); half = B["packs"] / 2 * B["pack_kwh"] * .98; k = {a: 1000 / 24 / .93 * v for a, v in SAVER_W[level].items()}; e2 = ess_half()
-    def run(s):
-        d = H.forcing(s, "winter"); d["lamp"] = 0.; d["vapor_kg"] = d.vapor_kg * .15
-        return H.simulate(s, "winter", "G as F plus an exhaust damper", d=d, base_w=base)
-    runs = {s: run(s) for s in H.SITES}; z = np.concatenate([[0], np.cumsum(runs["Minneapolis"].frost_w.values)]); up = FROST_3DAY * 3000 / (z[72:] - z[:-72]).max(); out["frost_scale"] = up
+    H, _ = house(); k = {a: 1000 / 24 / .93 * v for a, v in SAVER_W[level].items()}; e = ess_half(); on = level == "saver"; half = B["packs"] / 2 * B["pack_kwh"] * 980; out = {}
+    base = sum(e.values()) + sum(k.values()) + IDLE_W + EXCHANGER_W; out.update(base_w=base, base_kwh_day=base * .024)
+    total = lambda y: (lambda z: z[72:] - z[:-72])(np.concatenate([[0], np.cumsum(y)]))
+    def lasts(y, wh):
+        z = np.concatenate([[0], np.cumsum(y)]); i = np.arange(len(y) - 240); j = np.searchsorted(z, z[i] + wh) - 1; return float((j - i + (z[i] + wh - z[j]) / np.maximum(z[j + 1] - z[j], 1)).min())
     for s in H.SITES:
-        r = runs[s].copy(); r["frost_w"] = r.frost_w * up; clim = (r.dry_w + r.cool_w) * (level == "saver") + r.heat_w + r.fan_w + r.frost_w; on = level == "saver"; both = (r.fan_w + r.frost_w) / 2
-        lasts = lambda y, kwh: (lambda z: (lambda i, j: float((j - i + (z[i] + kwh * 1000 - z[j]) / np.maximum(z[np.minimum(j + 1, len(z) - 1)] - z[j], 1)).min()))(np.arange(len(y) - 240), np.searchsorted(z, z[:len(y) - 240] + kwh * 1000) - 1))(np.concatenate([[0], np.cumsum(y)])); c = lambda x: (lambda z: z[72:] - z[:-72])(np.concatenate([[0], np.cumsum(np.broadcast_to(np.asarray(x, float), len(r)))])) / 1000; o = {}
-        for lab in ("mini-split", "backup heater", "backup heater, warm ducts"):
-            heat = r.heat_w if lab == "mini-split" else 0 * r.heat_w; own = 0 * r.heat_w if lab == "mini-split" else DIESEL_W * (r.heat_w > 0); lean = level == "strict" and lab != "mini-split"; idle = IDLE_W * 3 / 24 if lean else IDLE_W; air = 0. if lean else EXCHANGER_W; duct = DUCT_FAN_W if "ducts" in lab else 0.; both = r.fan_w / 2 + r.frost_w / 2 * (.05 if duct else 1) + duct / 2 + own / 2 + k["controllers_asleep"] / 2      # each half has a charger for the diesel heater's battery
-            dc = {"A": c(e2["A"] + k["server_and_radio"] + k["valves_fans"] + k["lights_devices"] / 2 + both), "B": c(e2["B"] + k["pumps"] + k["lights_devices"] / 2 + both)}                                # fixed to a half
-            ac = {"A": c(k["hot_water"] + idle / 2 + air + heat + on * r.cool_w / 2), "B": c(k["cooking"] + idle / 2 + on * (r.dry_w + r.cool_w / 2))}                                  # can be moved with the own/other switch
-            x = dc["A"] + dc["B"] + ac["A"] + ac["B"]; jan = r.month.values[:len(x)] == 1; okay = lambda u, mv=True: ((dc["A"] <= half * u) & (dc["B"] <= half * u) & (x <= 2 * half * u)) if mv else ((dc["A"] + ac["A"] <= half * u) & (dc["B"] + ac["B"] <= half * u)); apart = lambda u: 100 * ((dc["A"] + ac["A"] <= half * u) & (dc["B"] + ac["B"] <= half * u)).mean(); moved = lambda u, n=1: 100 * ((dc["A"] <= half * u * n) & (dc["B"] <= half * u * n) & (x <= 2 * half * u * n)).mean()
-            w = 0. * r.fan_w.values + ess + k["server_and_radio"] + k["valves_fans"] + k["lights_devices"] + k["pumps"] + k["hot_water"] + k["cooking"] + idle + air + 2 * both.values + heat.values + on * (r.cool_w + r.dry_w).values      # both halves, W
-            o[lab] = dict(january_kwh=x[jan].mean(), worst_kwh=x.max(), pass_apart=apart(.8), pass_moved=moved(.8), pass_moved_to_10=moved(.9), pass_moved_aged=moved(.64), pass_moved_8_packs=moved(.8, 8 / B["packs"]), **{"jan_" + n: 100 * ok[jan].mean() for n, ok in (("apart", okay(.8, False)), ("moved", okay(.8)), ("moved_aged", okay(.64)))}, **{"worst_h_" + n: lasts(w, 2 * half * u) for n, u in (("new", .8), ("aged", .64))})
-        out[s] = o
+        d = H.forcing(s, "winter"); d["lamp"] = 0.; d["vapor_kg"] = d.vapor_kg * .15; r = H.simulate(s, "winter", "G as F plus an exhaust damper", d=d, base_w=base); o = out[s] = {}; one = np.ones(len(r)); jan = r.month.values[:len(r) - 71] == 1; win = np.isin(r.month.values[:len(r) - 71], (11, 12, 1, 2, 3))
+        for lab, c in CASES.items():
+            diesel = lab != "mini-split"; lean = diesel and not on; idle = IDLE_W * (3 / 24 if lean else 1); both = (r.fan_w.values + frost_w(r.temp_air.values, c["hold"], c.get("tanks", 1.)) + c.get("duct_w", 0.) + diesel * DIESEL_W + k["controllers_asleep"] + k["lights_devices"] + idle) / 2
+            a = both + e["A"] + k["server_and_radio"] + k["valves_fans"] + k["hot_water"] + (0 if lean else EXCHANGER_W) + (0 if diesel else r.heat_w.values) + on * r.cool_w.values / 2 + lean * k["cooking"]; b = both + e["B"] + k["pumps"] + on * (r.dry_w.values + r.cool_w.values / 2) + (not lean) * k["cooking"]; A, Bh = total(a * one), total(b * one)
+            hold = lambda u, n=1: (A <= half * u * n) & (Bh <= half * u * n); joined = lambda u: A + Bh <= 2 * half * u; pc = lambda x: 100 * float(np.mean(x))
+            o[lab] = dict(january_kwh=float((A + Bh)[jan].mean() / 1000), worst_kwh=float((A + Bh).max() / 1000), hold_new=pc(hold(.8)[win]), hold_aged=pc(hold(.64)[win]), hold_8_packs=pc(hold(.8, 8 / B["packs"])[win]), jan_new=pc(hold(.8)[jan]), jan_aged=pc(hold(.64)[jan]), jan_new_cold=pc(hold(.72)[jan]), jan_aged_cold=pc(hold(.576)[jan]), jan_new_if_all_could_be_moved=pc(joined(.8)[jan]),
+                worst_h_new=min(lasts(a * one, half * .8), lasts(b * one, half * .8)), worst_h_aged=min(lasts(a * one, half * .64), lasts(b * one, half * .64)), start_charge_new=100 * (.2 + float(max(A.max(), Bh.max())) / half), start_charge_aged=100 * (.2 + float(max(A.max(), Bh.max())) / half / .8))
     return out
 
 
@@ -203,9 +215,9 @@ if __name__ == "__main__":
     if not a.quick:
         R["saver"] = {}
         for lv, name in (("saver", "Energy saver mode"), ("strict", "Strict saver: no hot shower, no drying or cooling machine, little internet")):
-            S72 = R["saver"][lv] = saver(lv); T.append(f"\n## 72 hours without sun, from full. {name}\n\nBase load {S72['base_kwh_day']:.1f} kWh/day before the climate machines and frost.\n"); head("City", "Heat from", "Average January kWh in 72 h", "Worst", "Halves left alone", "120 V loads moved to the fuller half", "Moved, to 10%", "Moved, battery aged to 80%", "Moved, eight packs", "January: halves alone", "January: moved", "January: moved, aged")
+            S72 = R["saver"][lv] = saver(lv); T.append(f"\n## 72 hours without sun, from full. {name}\n\nBase load {S72['base_kwh_day']:.1f} kWh/day before the climate machines and frost.\n"); head("City", "Heat from", "Average January kWh in 72 h", "Worst", "November to March, each half alone: new", "aged to 80%", "eight packs", "January: new", "January: aged", "January: new, 10% lost to cold", "January: aged, 10% lost to cold", "Worst hours new", "Worst hours aged")
             for s, o in S72.items():
-                if isinstance(o, dict): [row(s, lab, f"{x['january_kwh']:.0f}", f"{x['worst_kwh']:.0f}", *(f"{v:.0f}%" for k, v in x.items() if k.startswith(("pass", "jan_")))) for lab, x in o.items()]
+                if isinstance(o, dict): [row(s, lab, f"{x['january_kwh']:.0f}", f"{x['worst_kwh']:.0f}", *(f"{x[q]:.0f}%" for q in ("hold_new", "hold_aged", "hold_8_packs", "jan_new", "jan_aged", "jan_new_cold", "jan_aged_cold")), f"{x['worst_h_new']:.0f}", f"{x['worst_h_aged']:.0f}") for lab, x in o.items()]
         cases = [(a.packs, a.ground, a.shelves)] + ([(5, 8, 0), (8, 8, 0), (6, 12, 0), (8, 12, 0), (6, 16, 0), (6, 12, 2), (8, 16, 2)] if a.sweep else []); R["energy"] = {}
         T.append("\n## Three years of weather\n"); head("Battery / ground panels / extra shelves", "Added kg, shelves not counted", "City", "Months full, half, rest, winter", "Solar / load kWh/day", "Crop light delivered, % of full growing", "Lamp hours cut", "Outside power kWh/year (days)", "Solar thrown away kWh/day")
         for p, g, sh in cases:

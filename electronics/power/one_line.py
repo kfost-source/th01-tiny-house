@@ -12,12 +12,12 @@ def wire(pts, c, lw=1.8, ls="-"): ax.plot(*zip(*pts), color=COL[c], lw=lw, ls=ls
 def tag(x, y, t, c="#222", ha="left", fs=8.3): ax.text(x, y, t, fontsize=fs, color=c, ha=ha, va="center", zorder=5, bbox=dict(fc="white", ec="none", pad=.8))
 def fuse(x, y, c): ax.add_patch(plt.Rectangle((x - .8, y - 1.6), 1.6, 3.2, fc="white", ec=COL[c], lw=1.4, zorder=3)); ax.plot([x, x], [y - 1.6, y + 1.6], color=COL[c], lw=1.2, zorder=4)
 ax.text(2, 147, "TH-01 one-line diagram, concept (DEC-024)", fontsize=17, weight="bold", va="center")
-ax.text(2, 143.4, "Not for construction. An electrician must review it. Each line stands for all wires of a circuit. Numbers W.. are the wire schedule. The solar side is the two-controller version; the wire schedule still lists four.", fontsize=10.5, va="center")
+ax.text(2, 143.4, "Not for construction. An electrician must review it. Each line stands for all wires of a circuit. Numbers W.. are the wire schedule. Proposed 2026-12-25, not drawn: lamps on 120 V, two fixed heaters, two shore contactors per half (electrical-safety.md). The solar side is the two-controller version; the wire schedule still lists four.", fontsize=10.5, va="center")
 for i, (k, t) in enumerate([("dc48", "48 V battery"), ("dc24", "24 V"), ("ac", "120 V"), ("pv", "solar, up to 122 V"), ("pe", "earth / frame")]):
     ax.plot([108 + 23 * i, 112 + 23 * i], [147, 147], color=COL[k], lw=3); ax.text(113 + 23 * i, 147, t, fontsize=9.5, va="center")
 # battery box
 ax.add_patch(plt.Rectangle((22, 107), 178, 33, fc="#fdf3f2", ec=COL["dc48"], lw=1.2, ls="--", zorder=0)); ax.text(111, 138, "Battery box under the floor: sealed, vented outdoors", fontsize=10, ha="center", va="center")
-ax.text(111, 131, "Each half has two thermostats in line:\nno charging below 3 °C.\nA relay stops all charging if the bus voltage\nclimbs too high, another opens the\ncontactor at about 5% charge.", fontsize=8.6, ha="center", va="center")
+ax.text(111, 131, "Each half has two frost switches of two kinds,\neach with its own stop for every charger, 4 °C.\nBox held at 7 °C. A relay stops charging if\nthe bus voltage climbs, another opens the\ncontactor at about 5% charge.", fontsize=8.6, ha="center", va="center")
 for h, x0, mx in (("A", 50, 66), ("B", 172, 156)):
     s = 1 if h == "A" else -1
     for j in range(3):
@@ -53,8 +53,8 @@ box(110.5, 57, 17, 6, "main breaker 30 A\nsurge, miswiring guard", COL["ac"], fs
 wire([(110.5, 54), (110.5, 16)], "ac", 1.8); box(110.5, 13, 38, 7, "ONE 30 A, 120 V INLET (W16)\nshore, or the truck's own outlet: never both,\nbecause there is only one plug", COL["ac"], "#eef3fc", 8.6)
 # truck
 wire([(42.6, 96), (42.6, 22)], "dc48"); fuse(42.6, 91.5, "dc48"); tag(43, 45, "15 A", ha="center", fs=7.8); box(43, 36, 17, 6, "isolated 12 to 48 V\ncharger, 360 W", COL["dc48"], fs=8.5); box(44.5, 21, 26, 7, "truck 12 V lead, W15, 60 A\nfuses at both ends; off with\nthe truck's ignition", COL["dc48"], fs=8.3)
-box(15, 34, 26, 11, "BACKUP HEATER\nits own 12 V battery, 640 Wh,\nno link to the house battery\nexcept its own charger", "#222", fs=8.3)
-box(15, 18.6, 30, 17, "ALARMS\n2 linked smoke alarms, own batteries:\ntwo relays in a row stop all air fans\ncarbon monoxide: own battery\nheat, house air: 20 Ah alarm battery\nbed alarm: own battery, own sensor,\nown contact at the airflow switch", "#222", fs=7.2)
+box(15, 34, 26, 11, "BACKUP HEATER\nits own 12 V battery, 640 Wh,\nno link to the house battery\nexcept a charger on each half", "#222", fs=8.3)
+box(15, 18.6, 30, 17, "ALARMS\nlinked smoke alarms, own batteries;\ntwo 12 V smoke relays stop all air fans\ncarbon monoxide: own battery\nheat, house air: 20 Ah alarm battery\nbed alarm: own battery, own sensor,\nown contact at the airflow switch", "#222", fs=7.2)
 box(73, 14.5, 32, 8, "GAS DETECTOR\nin the battery box, wired to its own\nvent fan and an alarm, no software", "#222", fs=8)
 # earth
 wire([(8, 6), (212, 6)], "pe", 4); ax.text(8, 8.4, "Earth bar, bolted to the frame at ONE place. All metal parts join here. The frame never carries working current.", fontsize=10, color=COL["pe"], va="center")

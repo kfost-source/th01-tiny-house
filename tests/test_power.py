@@ -102,17 +102,32 @@ def test_a_dark_august_in_phoenix_fails_and_the_ground_panels_matter():
 
 
 def test_people_only_step_in_deep_cold():
-    """Half B: half of 98 W, 47 W for the diesel heater's battery and half of 100 W for the battery box, 146 W at most. 9.63 kWh over that is about 67 h; shared evenly, 123 W, 78 h."""
+    """Half B, tanks drained: half of 95 W, half of 47 W, half of the box's frost heat, and 6 W for the bed fan. Aged half 9.63 kWh."""
     import hot as W
     if not (S.ROOT / "_scratch/weather").exists(): pytest.skip("weather files missing")
-    x = W.people_only(); assert x["tanks_drained"]["aged"] == pytest.approx(67, abs=2) and x["tanks_drained_heater_fed_by_both_halves"]["aged"] == pytest.approx(78, abs=2) and x["no_diesel_1000W"]["aged"]["until_switch_h"] < 9
+    x = W.people_only(); d = x["tanks_drained_box_7C"]; assert d["aged"] == pytest.approx(9633 / ((x["loads_w"] - 5.6 + d["frost_w"]) / 2 + 5.6), abs=1) and x["all_electric_tanks_too"]["aged"] < d["aged"] and x["no_diesel_1000W"]["aged"]["until_switch_h"] < 9
+
+
+def test_frost_heat_matches_the_climate_study(monkeypatch):
+    """The climate study's frozen Minneapolis file, its assumptions: mean 52.3 W from November to March, 201 W in the worst three days."""
+    import numpy as np
+    if not (S.ROOT / "_scratch/weather").exists(): pytest.skip("weather files missing")
+    monkeypatch.setattr(S, "BOX", dict(foam=20.0, ribs=1.0, own_w=0.0)); H, _ = S.house(); w = H.weather("Minneapolis"); f = S.frost_w(w.temp_air.values); m = w.month.isin((11, 12, 1, 2, 3)).values
+    z = np.cumsum(f); assert f[m].mean() == pytest.approx(52.3, abs=1.5) and (z[72:] - z[:-72]).max() / 72 == pytest.approx(201, abs=3)
+
+
+def test_box_foam_and_lower_hold_save_heat():
+    if not (S.ROOT / "_scratch/weather").exists(): pytest.skip("weather files missing")
+    import numpy as np
+    t = np.full(100, -25.); a = S.frost_w(t, tanks=0.)[-1]; b = S.frost_w(t, tanks=0., hold=1.)[-1]
+    assert a == pytest.approx(2.665 / (.17 + .03 / .034) * 1.15 * 30 - .27 * 13 - 8, abs=2) and b < a       # hand sum: 2.67 m2, 30 mm of foam, 30 K
 
 
 def test_winter_strict_mode_by_hand():
-    """Minneapolis, diesel heater, warm ducts: 128 W essentials, 53 W small loads, 47 W for the heater, 11 W duct fan, 5 W frost, 3 W idle: about 247 W, 17.8 kWh in 72 h; aged halves hold 19.3."""
+    """Minneapolis, warm tanks: 128 W essentials, 38 W small loads and cooking, 47 heater, 9 duct fan, 3 idle, 5 W saved, about 80 W of box warmer and 20 of fans in the worst three days: about 325 W, 23.4 kWh. Two aged halves hold 19.3, new ones 24.1."""
     if not (S.ROOT / "_scratch/weather").exists(): pytest.skip("weather files missing")
-    x = json.loads((S.ROOT / "electronics/power/results.json").read_text(encoding="utf-8"))["saver"]["strict"]["Minneapolis"]
-    assert x["backup heater, warm ducts"]["january_kwh"] == pytest.approx(17.8, abs=.6) and x["backup heater, warm ducts"]["jan_moved_aged"] == 100 and x["backup heater"]["jan_moved"] < 90
+    x = json.loads((S.ROOT / "electronics/power/results.json").read_text(encoding="utf-8"))["saver"]["strict"]["Minneapolis"]; w = x["backup heater, warm tanks"]
+    assert w["worst_kwh"] == pytest.approx(23.4, abs=.8) and w["jan_new"] == 100 and w["jan_aged"] < 40 and w["jan_aged_cold"] < w["jan_aged"] and x["backup heater"]["jan_new"] < 100
 
 
 def test_solar_panels_per_half_match_the_system_file():

@@ -84,6 +84,8 @@ Sources: Morningstar's [data sheet](https://www.morningstarcorp.com/wp-content/u
 - **The contactors' coils** hang on that half's stop loop and on its cold thermostat and high-voltage relay, so any of them cuts the solar. Current direction matters: in the plus wire the panels go to the terminal the maker marks A1, in the minus wire the controller does. It opens at up to 43 A; the maker's life curve starts at 50 A.
 - **No extra diode across the coil:** the maker forbids it, it slows the opening.
 - **The earth-fault device does not stop truck charging.** DEC-024 asked for that. It is dropped: the truck charger is isolated and not part of the solar fault.
+- **Order, one version for text and drawing: row fuses, hand switches, contactors, earth-fault device, controller.**
+- **Open: wire size at the earth-fault device.** Its terminals take 6 AWG at most (SOURCED). Half B may need 67 A by the usual rule, and 6 AWG carries 65 A at 75 °C, less in a warm box. Either half B's rows are split over two devices or an electrician settles the rule.
 - **After a red switch, smoke or 5% stop the solar stays off until a person presses "solar on".** The reason: a controller that lost both solar and battery for 15 seconds forgets an arc trip and could start again onto a damaged wire. The thermostat and the high-voltage relay do reset by themselves.
 - **One device for each half,** so one earth fault stops only that half's solar.
 - A welded contactor is not noticed unless its extra contact is wired to the controls: do that for all four.
@@ -126,8 +128,11 @@ The manual gives -40 to 40 °C and 80 A from 40 °C up. We need 50 and 60 A, so 
 **Recommendation: the closed box.** It is the only one of the three that keeps arc detection and stays inside the maker's temperature.
 
 - The box stays on the bay side. Only heat crosses, by a finned plate with a small fan on each side; **no air or smoke passes to the rooms and no solar wire enters them.**
-- **18 W/K is a target, not a product.** Aim for 24, which gives 37 °C.
-- **It works only while the rooms are cool.** If cooling is lost, a thermostat in the box warns and opens the solar contactors at 45 °C. Solar then stops in the same event that stopped the cooling, so the "no sun" hours apply.
+- **18 W/K is a target, not a product.** Aim for 24, which gives 37 °C with rooms at 27.
+- **One box for both controllers was a fault common to both halves. So it is two boxes, one per half,** each with its own plate, two fans and thermostat, 9 to 12 W/K each. About 1 kg more, ASSUMED.
+- **The controllers are 378 x 152 mm (maker's size), not 186 x 130 as first drawn.** The bay is now 120 mm longer in both plans. The two boxes are not drawn yet.
+- **Without outside shades the rooms reach 31.5 °C, and then the box passes 40 °C and solar stops on the hottest afternoons.** One more reason for shades.
+- **It works only while the rooms are cool.** If cooling is lost, a thermostat in the box warns at 38 °C and opens the solar contactors at 40 °C, the maker's limit. Solar then stops in the same event that stopped the cooling, so the "no sun" hours apply.
 - **The plate pierces the fire barrier** between bay and rooms. A fire engineer must accept it, or it needs a shutter that a heat fuse link closes.
 - Sun on that side, dust on the fins and the box's place are not studied. The interior thread must find the wall area.
 
@@ -169,10 +174,11 @@ The manual gives -40 to 40 °C and 80 A from 40 °C up. We need 50 and 60 A, so 
 | Relays for a refrigerant leak, ASSUMED | +1.0 |
 | Measures for the harmful failures (electrical.md): shutdown units on the ground panels 2.5, cooling with a dead half or dark house 1.5, exit lights 0.9, bed alarm battery 0.8, warmers 0.7, bay 0.9, inlet breaker 0.5, smoke alarms with relays 0.6, water heater 0.6, room unit's relay 0.4, second charger for the diesel heater's battery 0.5, hot valve, waste, feed pump and leak relays 0.8, lamps that show what is dead 0.3, ASSUMED | +11.0 |
 | Warm ducts and fan round the tanks and battery box, proposed, ASSUMED | +3.0 |
-| **New sum** | **196**, 80 over the 116 budgeted |
+| Frost locks 3.5 and two fixed heaters 7.5 net, [electrical safety](../gate-3/electrical-safety.md), ASSUMED | +11.0 |
+| **New sum** | **207**, 91 over the 116 budgeted |
 | Sixth roof panel, counted with the solar panels | about +8 |
 
-The gooseneck house is then about 137 kg short of the 10% rule by the figures of DEC-020, before the sixth panel. The all-in-one, with the alarm battery, would come to about 21 kg less.
+For what the gooseneck house is then short of the 10% rule, see the newest weight study. The all-in-one, with the alarm battery, would come to about 21 kg less.
 
 ### What could come out without touching safety
 
@@ -191,7 +197,7 @@ Largest first. CALCULATED from the wire schedule where it says so, otherwise ASS
 
 **Not to be touched:** earth-fault device, contactors, alarm battery, locks, second fan, fuses. A single inverter would save 19 kg, but one fault then ends cooling.
 
-**Assumed weights that matter most:** fuses, breakers and contactors 19 kg; house wiring 18; sockets, boxes and bonding 10; rack 8; shore cord 7.5; panels and switches 6. Together 71 of the 196 kg. The first two should be weighed or taken from parts lists first.
+**Assumed weights that matter most:** fuses, breakers and contactors 19 kg; house wiring 18; sockets, boxes and bonding 10; rack 8; shore cord 7.5; panels and switches 6. Together 68.5 of the 207 kg. The first two should be weighed or taken from parts lists first.
 
 ## What would change the choice
 
