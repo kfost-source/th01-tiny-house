@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Shared numbers, revision 18: garden rack 98 kg, catch tray 1 kg, full marks of the garden's tanks, lamps over trays and vines on 28 V. House weighed again: 5,726 kg in the middle, 56 over the limit; hitch 1,213 kg at 5,670.
 - Garden's open points (`reports/gate-3/garden-open-points.md`, `garden/open_points.py`, `garden/open_points_fit.py`): new way for the return pipe over the dosing machine's holder, one tilted root tray, leaf tank safe against overfilling and a torn seal, all garden lamps on 28 V away from the eye rinse, rack list and drawing for floor plan 5 (98 kg), garden's top weighed on paper, care and food pages at 343 / 205 / 32 g a day.
 - Shared numbers, revision 17 (`params/th01.yaml`): no separate dryer (DEC-061), garden areas and food of floor plan 5, gas fans with trays, relays 49 W, battery 530 kg with guard version 3 (runs still to come). House weighed again: 5,729 kg in the middle, 59 over the limit; hitch 1,212 kg at 5,670. Rules: window ladders in wind above 10 m/s (SAF-40), an air contact for each gas fan (SAF-25). The wiring plans and SAF-45 now forbid a battery restart after heat or gas, as the owner's page does.
 - Battery guard version 3 (`reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg3*.py`): fewer, shorter slots and four shoes under the rear strips, after 4 of 26 runs of version 2 failed. Hand sums set on the simulated tears; 22 runs prepared.

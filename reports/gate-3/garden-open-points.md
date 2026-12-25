@@ -181,12 +181,12 @@ From `interior/front/upper.json` (its own parts list for plan 5, CALCULATED with
 | Garden front, upper panels | Two of 769 x 399 |
 | Rack's rear end frame | Wall bolts at x 3,145, z 700 and 2,370; one plate with rail B |
 
-## 8. Number changes for the shared list (the requirements thread enters them)
+## 8. Number changes for the shared list (entered on 2026-12-25, revision 18)
 
 | | From | To |
 | --- | --- | --- |
 | Garden rack, dry | about 114 kg | 98 kg (85 to 110) |
-| Garden's top | 14 in the front's list, 6.4 on the beam | 13.7 kg, 7.3 on the beam |
+| Garden's top | 14 in the front's list, 6.4 on the beam | 13.7 kg, 7.3 on the beam. **In the weight list the line stays 48.4 for front and top:** the rail of 1.85 is counted there with the front (`interior/front/front.yaml`), so adding 13.7 would count it twice |
 | Garden tanks, full mark, pump at rest | 41 / 38.5 / 31.5 L | 40 / 38.9 / 30.5 L (sun wall / leaves / roots) |
 | Lamps over trays and vines | six bars, 420 W | twenty strips at 28 V, 400 W |
 | Catch tray under the eye rinse | – | about 1 kg |

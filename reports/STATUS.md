@@ -2,7 +2,20 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
-## Shared numbers, revision 17, and the house weighed again (2026-12-25, night)
+## Shared numbers, revision 18: garden's open points; two branches held back (2026-12-25, late evening)
+
+- **On paper the house is still over its limit: 5,726 kg in the middle, 56 over 5,670.** 9 of 10 draws lie between 5,451 and 6,007; really under with 37% odds, through the departure check with 17%. Empty about 5,549 (5,274 to 5,830). Hitch 1,213 kg at 5,670 and 1,225 at the middle weight; the scale may show 1,070 to 1,225. CALCULATED from mostly ASSUMED weights.
+- **Entered:** garden rack 98 kg (85 to 110) for 101, catch tray under the eye rinse 1, full marks of the garden's tanks 40 / 38.9 / 30.5 L with the pump at rest, lamps over trays and vines 400 W on 28 V. The garden's top stays in the weight list as it was: the new 13.7 kg contain a rail that the front already counts.
+- **Held back after a second reading by a separate reader:**
+  - `gate3/wiring-plans`, the battery's start lock: ways past it exist on paper. A box that refuses and is switched off within 60 s stays unlocked; in the 6 hours after frost a refusing box never locks, and a tripped half can be started again until its drop-out is reported; three single faults do the same. **Until it is mended the rule rests on people** (SAF-45, handbook page 18).
+  - `gate2/door-steps`: the handrail's knee reaches 1.31 to yield where 1.5 are asked and does not fit into its post as drawn; a crossbar comes to 2.44 to 2.53 of 2.5.
+  - Their numbers wait with them: relays 56 W, power equipment 159.6 kg, 58 h without sun, steps 46.8 and 57.9 kg, the new limits for SAF-40 and HZ-75, the dryer in `interfaces/loads.yaml`.
+- **Open from the garden, for others:** the front post with the tank ring pulls 5.6 of 5.3 kN (shell); the kitchen's drinking water pipes have no room behind the garden (plumbing); the leak sensor must stop pumps and valves by wire before any loop runs; no acid aboard before a 25 L catch for rinse water has its place.
+- **Next free numbers:** DEC-063 for the lock, DEC-062 for the steps, both reserved; then DEC-064, HZ-76, SAF-51, P-72, FM-P30, FM-C33.
+
+## Revision 17, and the house weighed before (2026-12-25, night)
+
+**Its weights are overtaken by revision 18, above.**
 
 - **On paper the house is still over its limit: 5,729 kg in the middle, 59 over 5,670.** 9 of 10 draws lie between 5,454 and 6,010; really under with 36% odds, through the departure check with 16%. Empty, without water and belongings, about 5,552 (5,277 to 5,833). 18 kg lighter than before: dryer 24 out, garden duct and flap 3, trays 1 and battery guard 2 in. CALCULATED from mostly ASSUMED weights.
 - **Hitch 21.4%:** 1,212 kg at 5,670 kg, 1,225 at the middle weight, exactly the most the scale may show. Range 1,070 to 1,225, house level.
@@ -12,7 +25,6 @@
 - **Fails today:** SYS-001, SYS-003 (61 h aged without heating, 72 asked), SYS-010 (31 to 33 dBA on damp nights, 30 allowed), SAF-25 (58% of the burnable limit in the stream, 25 allowed; 141 at the drinking pump with every fan dead, where the tray makes it worse than the 115 without; the garden's gas fans give 106 L/s, 110 asked), SYS-004 in Minneapolis (92.5%, 95 asked).
 - **Checked:** one separate reader rebuilt the weight and hitch with own draws and got the same; gaps found in the gas figures, the gas fans' parts and the battery restart are worked in, second reading still due.
 - **Open:** electrical draws an air switch for each gas fan (the sheets have two a unit); energy, moisture and towing studies still run on older numbers; `interfaces/loads.yaml`, parts list and cost still carry the dryer; watts of the garden fan at 60 L/s; duct and flap still to be drawn; rear dirty tank 63 L.
-- **Next free numbers:** DEC-062, HZ-76, SAF-51, P-72, FM-P30, FM-C33.
 
 ## Food in floor plan 5, with the shared drying (2026-12-25)
 
