@@ -2,6 +2,28 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Escape ladders at the bed windows and the bath window (2026-12-25)
+
+- **Proposed:** a bought 8 ft fire ladder that leans out from two pivots under the sill, foot on a plate, a post beside the window to hold. 11.6 kg each in the truck, 6 ft at the bath 10.2; 1.8 kg a window in the wall.
+- **SAF-40 and SYS-011 are missed on paper:** 54 s with a window each, but 69 to 71 with one jammed window and about 80 for a person who needs help; 60 allowed.
+- **Not shown:** the ladder at our angle, soft or sloping ground, wall inserts, that anyone gets down. One separate reviewer, 12 findings, acted on; corrections not reviewed again.
+- **Files:** `reports/gate-2/escape-ladder-design.md`, `sim/ladders/`, `tests/test_ladders.py`. **Next:** shell answers what the wall can hold; one mock-up.
+
+## Escape window latches, and moving solar panels (2026-12-25)
+
+- **Windows, proposal for `gate2/shades-shutters`:** hinge at the front edge, three car-type latches, one bar, no bolt outside. One latch alone holds 4.9 times the pull on the road, 3.7 in the upper case. With one open the loose corner moves 3 to 11 mm. **The rear glass door is too soft** in the same frame. Release in frost or under load not shown. Seals must be softer.
+- **Moving panels, proposal for `gate2/loose-panels`:** keep six fixed, draw none now. Four moving ones cost 155 to 177 kg, not 137. If one is drawn: trays with four rails. In from 10 m/s gusts, all in by 14, and in when nobody is home.
+- **SAF-08, SAF-17 stay not shown.** One separate reviewer, 12 findings, acted on; corrections not reviewed again.
+- **Files:** `reports/gate-2/latches-and-hinges.md`, `sim/holds/`, `tests/test_holds.py`.
+## Skylight, dish, screens and stored panels in wind (2026-12-25)
+
+- **Result (DEC-048, provisional):** the first hold of each part is strong enough on paper. A second hold is worked out only for the skylight's glass and the ground panels on the road. SAF-08 and SAF-17 stay not shown.
+- **Changes:** dish travels inside; skylight glued and under a removable metal frame, toughened glass, 2 to 11 kg more; latches on the two roller screens, the five framed ones off for the drive; four straps on the stack of eight; 8 kg of rack go.
+- **Open:** the skylight's curb on the roof, the rollers' latch, ground anchors tested to 3.6 kN for parked panels, the maker's word on the vacuum pane.
+- **Nose simulation: input ready, not run.** Tried on a coarse grid only. Our hand estimate says the front panels may need the upper wind factor.
+- **Checked:** one separate reviewer, 12 findings, acted on; corrections not reviewed again.
+- **Files:** `reports/gate-2/outside-parts-in-wind.md`, `sim/outside-parts/`, `sim/nose-wind/`. **Next:** run `ahead` on the project's computer; shell redraws the skylight edge.
+
 ## What holds the roof panels (2026-12-25)
 
 - **On paper only, SAF-08 stays not shown.** Fixed as the maker asks, a roof panel holds 0.95 times the wind of our rule; 2.0 is asked. The old wind factor of 1.4 was a guess and too low: 1.7 measured on a house model, up to 2.5 by the US code.
