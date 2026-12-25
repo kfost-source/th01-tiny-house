@@ -24,7 +24,7 @@ Sums: speed through the hole times 0.45 for grille and flap. The old limit of 5 
 
 ## Numbers for the drawing
 
-**Place in floor plan 5: far wall over the stairs, x 360 to 860, z 2,100 to 2,320, no duct.** The low front wall would be better, but its duct does not fit under the stairs. 3.0 m from the hood's outlet. What misses: high instead of low, 180 mm to the front door's hole (the plan's rule is 300), 20 mm to the bed's air intake, cold air over the stairs while cooking, and wind along the wall can bring steam back. A reviewer refused x 520 to 1,020; this place came after and is not checked.
+**Place in floor plan 5: far wall over the stairs, x 360 to 860, z 2,075 to 2,295, no duct.** The low front wall would be better, but its duct does not fit under the stairs. 3.0 m from the hood's outlet. What misses: high instead of low, 180 mm to the front door's hole (the plan's rule is 300), 20 mm to the bed's air intake, cold air over the stairs while cooking, and wind along the wall can bring steam back. A reviewer refused x 520 to 1,020; this place came after and is not checked.
 
 | Part | Number |
 | --- | --- |
