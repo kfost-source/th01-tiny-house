@@ -103,8 +103,9 @@ When the commit is in main the point can be closed, unless the last column names
 | **N-27** | Guides | Routines 1 and 5 still allow sleeping on battery at 14 °F (-10 °C) and 32 °F. "On battery nobody sleeps here with a forecast low under 50 °F (10 °C). On shore power 5 °F (-15 °C) with both units, 23 °F (-5 °C) with the room unit alone, and only with 90% in both halves at bedtime." |
 | **N-49** | Guides | Card 4: "At the bed too cold: dress, go to the warm vehicle, then pack in turns. Its engine runs only with everybody out of the house, or unhitched and 10 m away." The marks 15 °C for 20 minutes and 13 °C at once are climate's, taken over by the project lead, provisional |
 | **N-28** | Guides | Card 4, line 9: "Leave while one unopened 10 L can is left." |
-| **M-52** | Plumbing | The proposed wording of SAF-22 (8 minutes for the drinking side, dirty tanks survive freezing) goes to requirements |
-| **M-12, M-21** | Plumbing | "The waste sum counts the dosing machine's rinse water." "The house has ... water zones": one number, in every text |
+| **M-52** | Kurt, plumbing | Plumbing has a sentence ready: all drinking water out in 10 minutes by one person without power, 7.8 minutes on assumed hand times; dirty tanks must survive freezing, none was frozen. It waits: plumbing is still finding out how near 10 minutes **all** water can come, and Kurt decides on the wording |
+| **M-12** | Plumbing | Agreed: "The waste sum counts the dosing machine's rinse water, 4.2 L a day into the rear tank" |
+| **M-21** | Requirements, controls | Plumbing: **no zones any more.** "One house valve, XV-102, shuts all taps, and each tap has its hand stop." DEC-023 (four) and `water/` (five) are the old design; whoever keeps them changes them |
 | **N-03** | Garden | "The mushroom boxes are opened only while their fan runs, and an alarm says when it stands still." Agreed by the garden |
 | **N-04** | Garden, electrical | "A second clock or a hand switch at the bed cuts all garden lamps, dark from 22:00 to 6:00. Pumps never hang on it." Agreed by the garden; electrical draws it |
 
@@ -117,7 +118,7 @@ When the commit is in main the point can be closed, unless the last column names
 | **N-37, M-31** cool sleeping place | SAF-21 asks 24 hours without the climate units. Climate reaches about 20, with the bed window shut for cooling and open for air | The rule says "leave" for hot nights without cooling; the wet pad only gives time to go. Climate and requirements |
 | **M-39** red switch | Electrical: it makes both halves dark. Air: the fans that clear a gas stop with it | Label and card: "Only for smoke or fire you see, or when somebody can't let go of a live part. Never for a smell, hissing or a gas alarm." Sleepers never depend on it. Electrical, layout |
 | **N-07** frame and shell | Each counts on the other for twist | One joint run with the repaired neck, frame alone first; until then neither counts the other. Trailer, shell |
-| **N-15** moving water | Drinking tank 0.7 m wide, limit 0.6 | The tank travels empty and READY blocks the drive with water in it. A forgotten half-full tank is run once by sway; walls (2.8 kg) only if it fails. Sway, plumbing |
+| **N-15** moving water | Drinking tank 0.7 m wide, limit 0.6 | The tank travels empty. About 2.3 L stay after draining. READY blocks above 5 L, because the probe cannot tell less from empty (ASSUMED), and asks for the tank lever's switch to be shut after draining; a broken probe counts as full (agreed by plumbing). A forgotten half-full tank is run once by sway; walls (2.8 kg) only if it fails. Sway, plumbing |
 | **M-61** garden front | Interior has a frame of its own (cae3096), 2.5 to 2.7 kN on a floor bolt; that the inserts hold 3.0 is ASSUMED | Shell shows by a pull test that they hold 2.7 kN, factor included, or draws a plate |
 | **N-12** roof panels | Mount on paper (DEC-044), rule not shown | Stays open until pull tests; no panel on the road before |
 | **M-38** diesel cans | SAF-42: outdoors, 3 m from ways out, never full in the house. No place drawn | One closed box on the truck, one marked place at the stop. Loading plan and layout |
