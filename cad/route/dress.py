@@ -7,7 +7,7 @@ JOBFOLDER: _scratch/cad/<model> after build.py. HOUSEDRAFT: job folder of a buil
 import json, math, os, random, subprocess, sys
 from pathlib import Path
 # blocks of the house draft that our groups replace, by part number without TH01- and revision
-REPLACED = {"kitchen": ["INT-KIT-20", "INT-STR-2005", "INT-STR-2008", "PWR-INV-2001"], "garden_fittings": ["GRW-LED-3301", "GRW-SHV-3", "GRW-SUN-3"], "living": ["INT-LNG-20"], "bed": ["INT-BED-2001", "INT-STR-2004"], "bath": ["BTH-", "INT-STR-2001", "INT-LIN-2001"]}
+REPLACED = {"kitchen": ["INT-KIT-20", "INT-STR-2005", "INT-STR-2008", "PWR-INV-2001"], "garden_fittings": ["GRW-LED-3301", "GRW-SHV-3", "GRW-SUN-3"], "living": ["INT-LNG-20"], "bed": ["INT-BED-2001", "INT-STR-2004"], "bath": ["BTH-", "INT-STR-2001", "INT-LIN-2001"], "stairs": ["INT-STP-2001"]}
 REPLACED["kitchen_garden"] = REPLACED["kitchen"] + REPLACED["garden_fittings"]
 
 

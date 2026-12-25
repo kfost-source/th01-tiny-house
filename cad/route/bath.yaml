@@ -13,7 +13,7 @@ wall_angle: 40
 tray: {high: 60, t: 4, rim: 34, corner: 40, d: 92}
 sheet: 3
 curtain: {t: 2, wave: 18, pitch: 62, waves: 5, from_floor: 72, rail: 18}
-mixer: {z: 1050, x: 230, body: [260, 34]}
+mixer: {z: 1050, x: 150, body: [260, 34]}
 shower_head: {z: 1880, d: 90}
 basin: {wall: 3, bowl: 70}
 mirror: {size: [360, 560, 4], z: 1210}

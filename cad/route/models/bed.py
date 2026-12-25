@@ -2,7 +2,7 @@
 """Bed with slats, mattress, pillows, back cushions, headboard, ledge, two hooded lamps and the clothes cupboard, in the plan's axes. Sizes: cad/route/bed.yaml. Not checked for load or fire."""
 from build123d import Location
 from spec import Model
-from models.shapes import Group, at_y, at_z, box, front, group, places, rod, rounded, soft
+from models.shapes import Group, at_y, at_z, box, front, group, pebble, places, rod, rounded, soft
 D = group("bed")
 
 
@@ -16,9 +16,9 @@ def model(p):
     for i in range(1, q["panels"]): hb -= box(gd + 1, gw, hh + 2, (ht - gd, hw * i / q["panels"] - gw / 2, -1))
     hb = soft(hb, 1.5, lambda e: abs((e @ .5).X - ht) < 1e-4 and e.length > 50); hy = y0 + (W - hw) / 2; add("BED-4011", "Headboard, painted board in three panels", hb, [(hx, hy, hz)], "FIN-QO-PALE", kg=kg(hb, ht)); k = D["ledge"]
     s = soft(rounded(k["deep"], hw, k["t"], 8), 2, at_z(k["t"])); add("BED-4012", "Ledge over the headboard", s, [(hx, hy, hz + hh)], "FIN-QO-PALE", kg=kg(s, k["t"]))
-    def puff(a, c, e, r): return soft(rounded(a, c, e, r), e * .42, lambda q: at_z(0)(q) or at_z(e)(q))
+    def puff(a, c, e, r): return pebble(a, c, e, r, e * .42)
     v = D["pillow"]; a, c, e = v["size"]; gap = (W - v["n"] * c) / (v["n"] + 1); pill = [(x0 + 175, y0 + gap + i * (c + gap), z1 + .2) for i in range(v["n"])]; add("BED-4021", "Pillow", puff(a, c, e, 60), pill, "FIN-QO-LINEN", "cushion_foam")
-    v = D["cushion"]; a, c, e = v["size"]; back = puff(e, c, a, 60); gap = (W - v["n"] * c) / (v["n"] + 1); lean = [Location((x0 + 158, y0 + gap + i * (c + gap), z1 + .3)) * Location((0, 0, 0), (0, -90, 0)) for i in range(v["n"])]; add("BED-4022", "Back cushion, moss green wool", back, lean, "FIN-QO-MOSS", "cushion_foam")
+    v = D["cushion"]; a, c, e = v["size"]; back = puff(e, c, a, 75); gap = (W - v["n"] * c) / (v["n"] + 1); lean = [Location((x0 + 158, y0 + gap + i * (c + gap), z1 + .3)) * Location((0, 0, 0), (0, -90, 0)) for i in range(v["n"])]; add("BED-4022", "Back cushion, moss green wool", back, lean, "FIN-QO-MOSS", "cushion_foam")
     v = D["lamp"]; pd, ph, pt = v["plate"][0], v["plate"][1], v["plate"][2]; hr, hl = v["hood"][0] / 2, v["hood"][1]; arm = v["arm"]
     lamp = soft(box(pt, pd, ph, (0, -pd / 2, 0)), 2, lambda e: abs((e @ .5).X - pt) < 1e-4) + rod(6, arm, (pt - 1, 0, ph / 2), "x") + (rod(hr, hl, (pt + arm, 0, ph / 2 - 55)) - rod(hr - 2, hl - 4, (pt + arm, 0, ph / 2 - 56)))
     at = [(hx, y0 - 60 + y, v["z"] + D["ledge"]["t"] + 130) for y in v["y"]]; add("BED-4031", "Hooded lamp at the bed", lamp, at, "FIN-QO-DARK", kg=.4, label="ASSUMED"); add("BED-4032", "Light of the bed lamp", soft(rod(hr - 4, 8), 1.5, at_z(0)), [(x + pt + arm, y, z + ph / 2 - 30) for x, y, z in at], "FIN-QO-LAMPWARM", "polycarbonate", points={"middle": (0, 0, 8)})

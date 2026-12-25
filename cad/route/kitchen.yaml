@@ -34,7 +34,7 @@ hood: {edge: 40, sheet: 1.0, filter: [250, 330, 9], slots: 9, kg: 5}
 drawer: {t: 6.5, floor: 4, side: 130, clear: 13, kg_m2: 4.4}      # birch boxes of interior/cabinets/cabinets.yaml
 slide: [12, 45]
 hinge: {cup: [35, 11.5], arm: [58, 14, 12], kg: 0.11}
-door_open: 95        # degrees
+door_open: 88        # degrees; more would reach the rear wall
 not_drawn:           # [what, why]
   - ["Lid on the sink", "its place at home is not agreed; it would hide the sink"]
   - ["Hot and cold water pipes, hood's fan, wiring, screws, wall bolts, hinge plates, drawer latches", "no agreed size or place"]
