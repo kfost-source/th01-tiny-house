@@ -408,10 +408,10 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Bed door and kitchen fire (Gate 3, 2026-12-25, DEC-046 and DEC-047)
 
-- **Bed door (`reports/gate-3/bed-door.md`):** it shuts at every smoke alarm. Out in time in a bed fire / elsewhere: 90 / 89%, against 95 / 85% for a door that decides by itself. Close call if more than 15 to 19% of fires start in the bed and burn fast. Conditions: two kinds of smoke sensor in the rooms too, holder with its own battery, door sounder, carbon dioxide alarm.
+- **Bed door (`reports/gate-3/bed-door.md`):** it shuts at every smoke alarm. Out in time in a bed fire / elsewhere: 90 / 89%, against 95 / 85% for a door that decides by itself. Close call if more than 14 to 19% of fires start in the bed and burn fast. Conditions: two kinds of smoke sensor in the rooms too, holder with its own battery, door sounder, carbon dioxide alarm.
 - **SAF-14 forbids a tight bed door** and must be changed first (requirements thread).
-- **Kitchen fire with two at the table (`reports/gate-3/kitchen-fire.md`):** 34% out in time by the rear window as drawn, 89% by layout's glass door with fixed steps, 73% if the steps are missing, 58% half asleep. Past the hob to the front door: withdrawn as advice after review.
-- **Before anybody runs:** a fast smoke sensor near the kitchen matters most (62 of 100 not out in time without it, 11 with it), then a hob that cuts itself off, then nothing burnable round the hob. An automatic extinguisher comes too late for the people.
-- **Unproven:** all of it. Hand sums, no fire program, no trial. One separate review; corrections, glass door and the ranking were not reviewed again. SAF-10 stays not met.
+- **Kitchen fire with two at the table (`reports/gate-3/kitchen-fire.md`):** 34% out in time by the rear window as drawn; by layout's glass door with fixed steps 89% bent low, 63% upright, 73% if the steps are missing, 58% half asleep, 74% if smoke hangs 0.2 m lower. Past the hob to the front door: withdrawn as advice after review.
+- **Before anybody runs:** against a forgotten pan a hob that limits the pan to 250 °C, then the smoke alarm cutting the hob's circuit. Against a fire that starts at once a fast smoke sensor in the rooms (62 of 100 not out in time without it, 11 with it), then nothing burnable round the hob. An automatic extinguisher comes too late for the people. No hush button that makes a sensor deaf; about 7 false alarms a month are expected and not solved.
+- **Unproven:** all of it. Hand sums, no fire program, no trial. Two separate reviews; the last corrections were not reviewed again. SAF-10 stays not met.
 - **Next:** FDS bed door shut against open, then an oil fire on the hob; cut-off tried on our induction hob by a laboratory; escape trials in the dark.
 - **Files:** also `decisions/DEC-046.md`, `DEC-047.md`, `sim/fire/bed_door.*`, `sim/fire/kitchen_fire.*`, `tests/test_bed_door.py`, `tests/test_kitchen_fire.py`.

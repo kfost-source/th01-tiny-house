@@ -3,7 +3,7 @@
 **Result: let it shut at every smoke alarm, as adopted.** A door that decides for itself would help in a bed fire, but it loses more in all other fires, and those are far more common. At our middle guess of 12% bed fires the simple door is better in every case we ran. With today's bedding and a fast fire it gets close.
 
 - **By our sum** the simple door gets both sleepers out in time in 90% of the mixes in a bed fire and 89% in a fire elsewhere. The deciding door: 95% and 85%.
-- **The deciding door wins only if more than about half of all fires (47%) start in the bed.** In US homes that share is 2 to 27%, depending on how it is counted. In the worst cases for the simple door the limit falls to 15 to 19%.
+- **The deciding door wins only if more than about half of all fires (47%) start in the bed.** In US homes that share is 2 to 27%, depending on how it is counted. In the worst cases for the simple door the limit falls to 14 to 19%.
 - **What helps more than electronics:** a door that really shuts, and a fast sensor in the rooms. With only a light-scatter sensor out there the simple door falls from 89 to 65%.
 - **A curtain or an open doorway is worse:** 81 and 55% in a fire elsewhere.
 - **"Out in time" is not "unhurt".** In a bed fire the flames touch a sleeper in most mixes: out in time and never touched is 35% with the simple door, 37 with the deciding one, 38 with none.
@@ -55,12 +55,16 @@ We take 12% as the middle (ASSUMED): what counts here is a fire while people sle
 | Bedding and windows as now, all fires twice as fast | 74 / 74% | 92 / 70% | 18% |
 | Windows as now, hard start | 68 / 87% | 91 / 83% | 16% |
 | Bedding and windows as now, nothing ever fails | 81 / 96% | 95 / 94% | 15% |
+| **Smoke hangs 0.2 m lower,** as chosen | 76 / 89% | 84 / 85% | 33% |
+| The same, hard start | 29 / 89% | 53 / 85% | 14% |
+| The same, bedding and windows as now | 55 / 87% | 71 / 83% | 21% |
 
-**So the choice is firm at 2 to 12% bed fires and open at 27%.** Good bedding and a bed without batteries make it firmer. Decide again after the FDS cases.
+**So the choice holds at 2 to 12% bed fires, in a hard start with low smoke only just, and is open at 27%.** Good bedding and a bed without batteries make it firmer. Decide again after the FDS cases.
 
 ## What to build
 
 1. **One simple rule:** any smoke alarm lets the door go. No deciding electronics. **The holder has its own battery,** for the time the house power is off. It warns when that battery runs low, long before it lets go. Only when it is empty does the door shut.
+   **The release must work without house power.** A relay on 120 V is dead when the inverter trips, and a door held by its own battery then stays open: 55 instead of 89%. So the release line hangs on the holder's battery and is watched: a broken wire or a dead relay shuts the door and warns. Test it with the house power off.
 2. **Two sensors in the rooms as well,** one of each kind, as over the bed. This is new and worth more than any door logic.
 3. **A door that shuts:** full travel tried every month with the alarm test, nothing in its track. Published doors failed to shut in 3 to 20% of cases (D2); ours has to be tried.
 4. **It must open by hand from the bed side.** It is the second way out.

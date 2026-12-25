@@ -39,7 +39,7 @@ def door_shut(kind, bed, rooms, d, sticks, wrong, shuts_in):
     return np.where((d["sticks"] < sticks) | (first >= NEVER), NEVER, shut)
 
 
-def rooms_fire(d, alarm=None, shut=None, leak=None, end=END, push=True, trace=False):
+def rooms_fire(d, alarm=None, shut=None, leak=None, end=END, push=True, trace=False, lower=0.):
     """A fire in the lower room. Until the door shuts, one layer lies under the ceiling of the whole house. Then the smoke that is in the bed space is stirred there and more leaks in.
     Without alarm: only when smoke at the ceiling is thick enough for a sensor. With it: is each sleeper out by the own window in time?"""
     n = d["n"]; free = F.FREE; far = np.full(n, NEVER); probe = alarm is None; shut = far if shut is None else shut; V = np.full(n, 1e-6); m = V * E.RHO; s = np.zeros(n); co = np.zeros(n); ring = np.full(n, NEVER)
@@ -58,7 +58,7 @@ def rooms_fire(d, alarm=None, shut=None, leak=None, end=END, push=True, trace=Fa
             deep = np.maximum(TOP - np.maximum(z, DECK), 0); share = np.minimum(deep / (TOP - DECK), 1); q = .65 * leak * np.sqrt(2 * E.G * np.maximum(T - E.TA, 0) / E.TA * deep) * np.where(t >= opened, share, np.minimum(share, .5)) + Q * (1 - d["loss"]) / (E.PER * E.CP) * leak / (leak + .02) * (deep > 0)
             x = np.where(was, np.minimum(q * DT / vb, 1), 0); bk, bc, bT = bk + x * (K - bk), bc + x * (ppm - bc), bT + x * (T - bT)
             for j in (0, 1):
-                head = np.where(t < go[j], h["mattress"] + .3, mid); bad = np.where(was, (bk >= 1) | (bT - 273 >= 60) | (bc >= E.LIM["co_ppm"]), ((z < head) & ((K >= 1) | (T - 273 >= 60) | (ppm >= E.LIM["co_ppm"]))) | (T - 273 >= 185)) & (t >= alarm); lost[j] = np.where((lost[j] >= NEVER) & bad, t, lost[j])
+                head = np.where(t < go[j], h["mattress"] + .3, mid); bad = np.where(was, (bk >= 1) | (bT - 273 >= 60) | (bc >= E.LIM["co_ppm"]), ((z - lower < head) & ((K >= 1) | (T - 273 >= 60) | (ppm >= E.LIM["co_ppm"]))) | (T - 273 >= 185)) & (t >= alarm); lost[j] = np.where((lost[j] >= NEVER) & bad, t, lost[j])
         if trace: rows.append((t, z.copy(), K.copy(), T.copy(), bk.copy()))
         me = F.PL * np.cbrt(Q) * np.maximum(z - d["height"], 0) ** (5 / 3); dV = Q * (1 - d["loss"]) / (E.PER * E.CP); vo = np.minimum(np.where(z > .05, 0, dV), .5 * V / DT); f = vo / V; b = Q / F.HC
         V = np.clip(V + DT * (me / E.RHO + dV - vo), 1e-6, free * (A_LOW * TOP + zone * (TOP - DECK))); m = np.maximum(m + DT * (me - f * m), 1e-9); s = s + DT * (d["soot"] * b - f * s); co = co + DT * (.018 * b - f * co)
@@ -78,13 +78,13 @@ def ring_at_bed(d, bedding, drape, grow=1.):
     return _ring[key]
 
 
-def compare(kind, d, bedding="legal, wool", push=True, fails=None, sticks=None, wrong=None, rooms="both", leak=None, grow=1., travel=1., shuts_in=None, mix=False):
+def compare(kind, d, bedding="legal, wool", push=True, fails=None, sticks=None, wrong=None, rooms="both", leak=None, grow=1., travel=1., shuts_in=None, mix=False, lower=0.):
     """Share out in time in a bed fire and in a fire elsewhere, and how often the door did the wrong thing."""
     fails = I["detectors"]["fails"] if fails is None else fails; sticks = I["door"]["sticks"] if sticks is None else sticks; wrong = I["door"]["smart_wrong"] if wrong is None else wrong; shuts_in = I["door"]["shuts_in"] if shuts_in is None else shuts_in; cloth = kind == "C"; d2 = d | dict(travel=d["travel"] * travel, growth=d["growth"] * grow); drape = d["cloth"] / DOORWAY if cloth else None
     bed, rm = sensors(ring_at_bed(d, bedding, drape, grow), d2, "bed", cloth, fails, rooms); al = np.minimum(bed, rm); shut = door_shut(kind, bed, rm, d, sticks, wrong, shuts_in); a = np.minimum(al, F.END); heard = al < NEVER
-    r = F.simulate(H, bedding=bedding, push=push, d=d | (dict(drape=drape) if cloth else {}), alarm_at=a, shut_at=shut, grow=grow, mix=mix); in_bed = r["safe"] & heard; shut_bed = (shut < NEVER).mean()
+    r = F.simulate(H, bedding=bedding, push=push, d=d | (dict(drape=drape) if cloth else {}), alarm_at=a, shut_at=shut, grow=grow, mix=mix, drop=lower); in_bed = r["safe"] & heard; shut_bed = (shut < NEVER).mean()
     ring = rooms_fire(d2, end=150); bed, rm = sensors(ring, d2, "rooms", cloth, fails, rooms); al = np.minimum(bed, rm); shut = np.zeros(d["n"]) if cloth else door_shut(kind, bed, rm, d, sticks, wrong, shuts_in)
-    q = rooms_fire(d2, al, shut, d["cloth"] if cloth else d["leak"] if leak is None else np.full(d["n"], leak), push=push); return dict(bed=in_bed.mean(), untouched=(in_bed & ~r["touched"]).mean(), rooms=q["safe"].mean(), left_bed=np.median(r["left"][heard]), left_rooms=np.median(q["left"][al < NEVER]), shut_bed=shut_bed, open_rooms=(shut >= NEVER).mean())
+    q = rooms_fire(d2, al, shut, d["cloth"] if cloth else d["leak"] if leak is None else np.full(d["n"], leak), push=push, lower=lower); return dict(bed=in_bed.mean(), untouched=(in_bed & ~r["touched"]).mean(), rooms=q["safe"].mean(), left_bed=np.median(r["left"][heard]), left_rooms=np.median(q["left"][al < NEVER]), shut_bed=shut_bed, open_rooms=(shut >= NEVER).mean())
 
 
 def both(r, w): return w * r["bed"] + (1 - w) * r["rooms"]
@@ -115,7 +115,7 @@ def report():
     table("2 NOTHING FAILS", fails=0, sticks=0, wrong=0); table("3 WITH FAILURES as in the input file")
     W(f"4 ONE THING CHANGED: bed fire / elsewhere / together at {w:.0%} bed fires"); W("  change | " + " | ".join(KINDS.values()) + " | D is better than A above this share of bed fires")
     rows = (("as in 3", {}), ("sensors fail in 19%, as battery alarms", dict(fails=.19)), ("door sticks in 3%", dict(sticks=.03)), ("door sticks in 30%", dict(sticks=.3)), ("electronics wrong in 20%", dict(wrong=.2)), ("rooms have only a light-scatter sensor", dict(rooms="scatter")), ("rooms have only an ionization sensor", dict(rooms="ion")),
-                 ("smoke reaches the other side in half the time", dict(travel=.5)), ("door leaks 30 cm2", dict(leak=.003)), ("door leaks 200 cm2, no seals", dict(leak=.02)), ("ordinary bedding, windows as now", dict(bedding="legal, ordinary", push=False)), ("door needs 20 s to shut", dict(shuts_in=20)), ("hard start in the bed", dict(bedding="hard start")), ("all fires grow twice as fast", dict(grow=2.)), ("today's bedding and windows, all fires twice as fast", dict(bedding="legal, ordinary", push=False, grow=2.)), ("today's windows, hard start", dict(bedding="hard start", push=False)), ("today's bedding and windows, nothing fails", dict(bedding="legal, ordinary", push=False, fails=0, sticks=0, wrong=0)), ("smoke of a bed fire is stirred at once", dict(mix=True)), ("the same with today's bedding and windows", dict(mix=True, bedding="legal, ordinary", push=False)))
+                 ("smoke reaches the other side in half the time", dict(travel=.5)), ("door leaks 30 cm2", dict(leak=.003)), ("door leaks 200 cm2, no seals", dict(leak=.02)), ("ordinary bedding, windows as now", dict(bedding="legal, ordinary", push=False)), ("door needs 20 s to shut", dict(shuts_in=20)), ("hard start in the bed", dict(bedding="hard start")), ("all fires grow twice as fast", dict(grow=2.)), ("today's bedding and windows, all fires twice as fast", dict(bedding="legal, ordinary", push=False, grow=2.)), ("today's windows, hard start", dict(bedding="hard start", push=False)), ("today's bedding and windows, nothing fails", dict(bedding="legal, ordinary", push=False, fails=0, sticks=0, wrong=0)), ("smoke of a bed fire is stirred at once", dict(mix=True)), ("smoke hangs 0.2 m lower", dict(lower=.2)), ("0.2 m lower, hard start in the bed", dict(lower=.2, bedding="hard start")), ("0.2 m lower, today's bedding and windows", dict(lower=.2, bedding="legal, ordinary", push=False)), ("stirred, with today's bedding and windows", dict(mix=True, bedding="legal, ordinary", push=False)))
     res = runs(d, [(c, k) for _, k in rows for c in KINDS.values()])
     for j, (n, _) in enumerate(rows):
         r = res[5 * j:5 * j + 5]; e = even(r[0], r[3]); W(f"  {n} | " + " | ".join(f"{pc(q['bed'])} / {pc(q['rooms'])} / {both(q, w):.1%}" for q in r) + " | " + ("-" if e is None else pc(e)))

@@ -1,13 +1,14 @@
 # Kitchen fire with two people at the table
 
-**Result: a glass door down to the floor in the rear wall is the best way out we found. By our sum two people need 18 s through it and are out in time in 89% of the mixes. By the rear window as drawn they need 45 s and make it in 34%.** It counts only with fixed steps outside and a clear way inside.
+**Result: a glass door down to the floor in the rear wall is the best way out we compared.** By our sum two people who are awake need 18 s through it. Both are out in time in 89% of the mixes if they go bent low, 63% if they walk upright. By the rear window as drawn they need 45 s: 34%.
 
-- **First of all, the fire should not start:** a hob that cuts itself off before oil lights. How well that works on our induction hob is unknown and must be tested.
-- **The front door past the hob is not decided and not advised.** It works for a small fire that stays in the pan (100%), badly for a big one (20%), and not at all once fire is in the aisle.
+- **These numbers are soft.** If the smoke hangs 0.2 m lower than our sum says, 74 and 40%. If the alarm comes 10 s later, for example because the hood draws the smoke away, 76 and 42%. The order of the ways out stays the same.
+- **It counts only with fixed steps outside and a clear way inside.** Steps missing: 73%. Half asleep or twice as slow: 58%.
+- **Better still, no fire:** a hob that keeps the pan under 250 °C, with the smoke alarm cutting its circuit as the second line. Neither is proven on our hob.
+- **The front door past the hob is not advised.** It works for a small fire that stays in the pan (100%), badly for a big one (20%), and not at all once fire is in the aisle.
 - **The glass door is no answer** to a battery fire under that aisle or to a fire at the diesel heater near the rear wall.
-- **Steps missing, half asleep or slow:** 27 to 48 s instead of 18. All three together: nearly nobody gets out in time.
 
-Hand sum, 2,000 random mixes, `sim/fire/kitchen_fire.py`; inputs and sources in `sim/fire/kitchen_fire.yaml` (K1 to K6). No fire program, no test. **Shares are shares of our guesses, not chances of survival. Nothing here says a way out is safe; a fire engineer must judge.** SAF-10 asks 180 s and stays not met. Places from the draft plan of `gate2/interior-short`; the place of the glass door is ASSUMED. Choice: DEC-047.
+Hand sum, 2,000 random mixes, `sim/fire/kitchen_fire.py`; inputs and sources in `sim/fire/kitchen_fire.yaml` (K1 to K7). No fire program, no test. **Shares are shares of our guesses, not chances of survival. Nothing here says a way out is safe; a fire engineer must judge.** SAF-10 asks 180 s and stays not met. Places from the draft plan of `gate2/interior-short`; the place of the glass door is ASSUMED. Choice: DEC-047.
 
 ## The glass door, about 760 x 1,930 mm
 
@@ -20,9 +21,16 @@ Seconds after the alarm: middle, in brackets the range that holds 8 of 10 mixes.
 | Steps missing, 0.84 m down | 40 (18 to 79) | 27 (22 to 32) | 73% | 98% | 49% |
 | Handle takes 10 s longer | 40 (18 to 79) | 27 (24 to 32) | 72% | 98% | 46% |
 | Half asleep | 40 (18 to 79) | 35 (23 to 51) | 58% | 87% | 31% |
-| Twice as slow, as an older person | 40 (18 to 79) | 31 (24 to 39) | 65% | 95% | 37% |
-| Twice as slow, steps missing | 40 (18 to 79) | 48 (39 to 59) | 38% | 69% | 9% |
-| Half asleep, twice as slow, steps missing, upright | 22 (10 to 47) | 83 (58 to 116) | 1% | 3% | 0% |
+| Twice as slow in everything, as an older person | 40 (18 to 79) | 36 (28 to 44) | 58% | 90% | 28% |
+| Twice as slow, steps missing | 40 (18 to 79) | 53 (44 to 64) | 32% | 60% | 5% |
+| Half asleep, twice as slow, steps missing, upright | 22 (10 to 47) | 86 (62 to 116) | 1% | 2% | 0% |
+| **Alarm 10 s later,** as with the hood running | 33 (11 to 71) | 18 (14 to 22) | 76% | 99% | 53% |
+| The same, upright | 15 (0 to 38) | 18 (14 to 22) | 42% | 80% | 5% |
+| **Smoke hangs 0.2 m lower** | 28 (12 to 57) | 18 (14 to 22) | 74% | 98% | 52% |
+| The same, upright | 14 (3 to 47) | 18 (14 to 22) | 40% | 77% | 4% |
+| The same, half asleep | 28 (12 to 57) | 35 (23 to 51) | 38% | 65% | 12% |
+| Fire at its peak in half the time | 31 (12 to 66) | 18 (14 to 22) | 76% | 99% | 55% |
+| 5 s lost getting past the seat | 40 (18 to 79) | 22 (19 to 27) | 80% | 100% | 61% |
 
 **Are layout's step times right?**
 
@@ -43,25 +51,79 @@ Seconds after the alarm: middle, in brackets the range that holds 8 of 10 mixes.
 
 ## What helps before anybody has to run
 
-Of 100 pans that burn, in how many is not everybody out in time, with the glass door and steps in place:
+Two kinds of fire need two lists.
+
+### The forgotten pan: oil heats until it lights by itself
+
+**Rank 1 is a hob that cannot make a pan that hot, rank 2 the smoke alarm that cuts the hob's circuit.** No share is given, because nobody has tested either on our hob.
+
+- **There is a warning first.** In 41 NIST tests ionization alarms rang before the oil lit in 38, mostly many minutes before (K2). The three late ones had the range fan running and came 24 to 90 s after the flame. In older tests light-scatter alarms outside the hood missed the time before the fire in 10 of 14 with a fan on (K7).
+- **On induction it is short:** oil lit after 218 s on average (K4). A timer of several minutes is no protection.
+
+| | **A. Hob with a sensor under the glass and a set limit** | **B. Smoke alarm opens the hob's circuit** | C. Heat sensor over the hob, own relay |
+| --- | --- | --- | --- |
+| How | Keeps the pan's bottom under 250 °C. Oil lit at 386 °C or more; 340 °C for the pan and 300 °C for the oil catch 99%, or 315 to 330 °C when the hob stays hot (K7) | A relay module on the alarm line drops a contactor in the hob's feeder. By wire, no software | Looks at the pan from the hood, cuts the feeder |
+| On sale for 120 V | Yes: [one unit](https://www.webstaurantstore.com/polyscience-cmc850-control-freak-countertop-induction-range-120v-1800w/981CMC850.html), 1,800 W, 30 to 250 °C | Yes: [relay module](https://www.supplyhouse.com/BRK-RM4-Smart-Relay-120V-RM4), 15 A contact, for its maker's alarms. Contactor not chosen. A [plug-in box](https://fireavert.com/products/small-appliance-shutoff) that listens for the alarm, $250, was sold out | Only for 230 V as far as we found |
+| Misses | Bent pan, dirt, a tray under the pan. The maker does not claim that it prevents fires | Smoke carried off by the hood; dead alarm or module; any fire that starts at once | Steam, a lid, something in its view (K4) |
+| Weight, price | about 5 kg more than a plain hob, ASSUMED (11 kg in its box); $1,500 | about 0.5 kg, under $100, both ASSUMED; module $21 | about 1 kg, no price |
+| **Verdict** | **First line** | **Second line, also stops the hob in any other fire** | **Do not build: we would be inventing a safety device** |
+
+- **No plain hob.** Without a proven pan limit nobody fries unattended, and B alone is not enough while the hood runs.
+- **B must fail to "off".** A dead module looks like "no smoke". So module, contactor coil and hob hang on one breaker, the alarm line is watched, and the monthly alarm test must really turn the hob off. A contactor that welds shut is found only by that test.
+- **To prove, by a laboratory:** 100 g of oil on our hob at full power, three pans, one of them bent, hood on and off, ten runs each. Pass: no flame.
+
+### The fire that starts at once: a towel, a splash, oil already burning
+
+Of 100 such fires, in how many is not everybody out in time, by the glass door with steps, bent low:
 
 | Rank | Measure | Awake | Half asleep | Twice as slow | Weight | Price |
 | --- | --- | --- | --- | --- | --- | --- |
-| | Nothing more | 11 | 42 | 35 | | |
-| **1** | **A fast smoke sensor near the kitchen, not only a light-scatter one.** We already count on it. Without it: | **62** | **80** | **78** | 0.4 kg | not found |
-| **2** | **Hob that cuts itself off by the pan's heat.** If it stops half of the fires | 5 | 21 | 17 | about 0.8 kg | not found |
-| | If it stops 80% | 2 | 8 | 7 | | |
-| **3** | **Nothing above or beside the hob that can burn,** and a small bottle of oil: the fire stays at 111 kW | 7 | 38 | 31 | lining already planned, 18.5 kg in all; less if the wall cupboards over the hob go | board about 26 pounds sterling a sheet |
-| 4 | Best automatic extinguisher, as tested | 11 | 41 | 35 | not found | about $1,900 |
+| | As planned, with a fast sensor in the rooms | 11 | 42 | 42 | | |
+| **1** | **That fast (ionization) sensor.** With only a light-scatter one | **62** | **80** | **82** | 0.4 kg | not found |
+| **2** | **Nothing above or beside the hob that can burn,** a third of a litre of oil at most | 0 to 7 | 25 to 38 | 23 to 39 | lining already planned, 18.5 kg in all; less without wall cupboards over the hob | board about 26 pounds sterling a sheet |
+| 3 | Best automatic extinguisher, as tested | 11 | 41 | 42 | not found | about $1,900 ([example](https://www.firesafetyplus.com/GuardianIII-ModelG300-A-AutomaticFireSuppressionSystemw/ElectricSh.aspx)) |
 | | Not on sale as far as we know: one that always works 30 s after the first flame | 4 | 6 | 5 | | |
+| | **Hob cut-off: no gain here.** The fire no longer needs the hob | 11 | 42 | 42 | | |
 
-All CALCULATED; the shares of fires stopped by the cut-off are ASSUMED.
+- **0 or 7** depends on whether the fire grows as fast as a big one or as oil alone.
+- **A fire with little smoke, as spirit,** is worse: 22, 56 and 61. A heat sensor in the rooms would help; not worked out. No spirit burner, no flambé.
 
-- **1. The sensor saves the most, about 50 of 100.** In flaming fires the light-scatter kind rang 41 s later than the ionization kind (B5 of `bed_fire.yaml`). A fast sensor near a hob also rings for toast, and alarms that ring too often get switched off. In nine homes smoke alarms 1.5 to 3 m from the stove rang often from cooking, at 6 m rarely ([CPSC](https://www.cpsc.gov/s3fs-public/pdfs/smokealarm.pdf)); **our lower room allows only about 2.3 m.** So: at one end of the ceiling, a hush button for a few minutes, and trials with real cooking. It has to be one of the two kinds that DEC-046 asks for in the rooms.
-- **2. The cut-off is the only one that stops the fire itself.** One retrofit kit weighs 0.76 kg packed, reads the heat over the hob and cuts its power, but it is for 230 to 400 V and no longer sold ([page](https://www.safelincs.co.uk/product/firechief-kitchen-stove-guard)). Nothing for our 120 V induction unit was found. A hob with a sensor under the glass is the other way. Either must be tried with 100 g of oil by a laboratory, never at home.
-- **3. Nothing burnable** also protects the house after everybody is out. No towels, no oil bottle, no shelf over the hob.
-- **4. The extinguisher** costs most and comes too late for the people ([example, $1,904](https://www.firesafetyplus.com/GuardianIII-ModelG300-A-AutomaticFireSuppressionSystemw/ElectricSh.aspx)). It needs a normal hood 0.46 to 0.76 m over the hob. A small magnet can with powder is of the kind that failed every time in the tests.
-- **1, 2 and 3 together** leave about 1 to 8 of 100 burning-pan nights, if the cut-off stops 80% (awake 1, half asleep 8, slow 6). **That number stands on a guess.**
+## An alarm nobody switches off
+
+The hob is about 2.3 m from either end of the ceiling. Share of cookings that set off an alarm in nine homes ([CPSC](https://www.cpsc.gov/s3fs-public/pdfs/smokealarm.pdf)):
+
+| Distance from the stove | Ionization | Light scatter | Both in one unit |
+| --- | --- | --- | --- |
+| 1.5 m | 8.7% | 3.0% | 11.3% |
+| 3 m | 4.9% | 6.0% | 8.7% |
+| 6 m | 1.1% | 0.9% | 1.1% |
+
+**With two cookings a day that means about 7 false alarms a month from a pair at our distance (CALCULATED, if they ring separately).** That is too many: people will take the battery out. Alarms to the newest US standard were not clearly quieter while cooking ([NIST](https://www.nist.gov/node/1861751)). Here each one also stops the fans and shuts the bed door.
+
+| Way | Not out of 100 in a fire that starts at once, awake / half asleep | Verdict |
+| --- | --- | --- |
+| Full alarm waits 15 s, or 30 s | 30 / 59, or 49 / 73 | **No** |
+| Rings only when both kinds agree, or light scatter alone | about 62 / 80 | **No** |
+| Hush button that makes the rooms' sensors deaf for 10 minutes | not counted; see below | **No** |
+| **Button that only turns the sound down in the rooms, for 2 minutes, with every sensor still working** | 11 / 42 | **Yes, once it can be built** |
+
+**Why no ordinary hush.** I had proposed one. The reviewer showed the trap: the false alarm shuts the bed door, the sensors in the rooms are deaf, and the pair at the bed gets its smoke only after about 78 s. Sleepers were then out in time in 58% of the mixes instead of 99.
+
+**Proposal**
+
+1. **Fewer causes first.** The pan limit keeps oil from smoking hard. The sensors sit at the ends of the ceiling, out of the air of hood and fans. Toast at the far end or outside.
+2. **No delay, any sensor rings everywhere at once.**
+3. **The first smoke signal opens the hob's circuit. Nothing but clean air and a person's reset at the hob closes it again;** the quiet button never does.
+4. **The quiet button turns the sound down in the rooms only,** for 2 minutes, to a chirp that goes on. The bed keeps its full sound. More smoke, a second sensor or heat brings the full sound back at once.
+5. **Then the bed door is opened and latched by hand,** after a look for smoke.
+6. **Sealed batteries and a watched line:** a removed alarm chirps at the panel.
+7. **Try it with 30 real meals before the first night.** More than one false alarm in two weeks after that: move the sensors, never remove one.
+
+**Not solved**
+
+- House alarms on sale cannot do point 4 as far as we know. It needs a small listed fire panel. **Until then: no hush, air the room and wait.**
+- **The control concept says danger cannot be silenced while its cause lasts.** Point 4 bends that rule. Controls and a fire engineer decide.
+- **The hood runs only with the desk window open and the backup heater off.** In deep cold people would cook without it, with more false alarms. To settle with controls.
 
 ## The other fixes
 
@@ -80,8 +142,8 @@ All CALCULATED; the shares of fires stopped by the cut-off are ASSUMED.
 
 **Check:** the older study has 34 s left and 46 needed at the rear window; ours 36 and 45.
 
-- **Hob that cuts itself off:** first in rank, share not counted. Two electric hobs with a sensor let no oil light, with 4 pans each; two gas ones let all light (K3). On induction oil lit in 13 of 35 tests, after 218 s on average. Guards warned before that in almost all tests, but nobody tested whether they prevent it (K4). A plain timer is not enough.
-- **Automatic extinguisher:** too late to save the way out. It acted 47 to 181 s after the first flame; the alarm comes after 10 to 22 s and people have about 36 more. The best kind put out 7 of 7; the powder one failed every time and made the air worse (K2). It may save the house.
+- **Hob that cuts itself off:** see above. In tests two electric hobs with a sensor let no oil light, with 4 pans each; two gas ones let all light (K3). On induction oil lit in 13 of 35 tests, after 218 s on average. Guards warned before that in almost all tests, but nobody tested whether they prevent it (K4).
+- **Automatic extinguisher:** too late to save the way out. It acted 47 to 181 s after the first flame; the alarm comes 10 to 22 s after the flame and people have about 40 more. The best kind put out 7 of 7; the powder one failed every time and made the air worse (K2). It may save the house.
 - **Lid within reach:** yes. **Only if you stand there already and the fire is in the pan.** Trying and failing costs about 15 s (line 4b). Fire blankets: no count of how often they work was found, and whoever holds one stands in the heat.
 - **Nobody carries a burning pan, no water on it.** That is how oil gets into the aisle.
 
@@ -110,4 +172,5 @@ It shuts 10 s after the alarm and the rooms then fill faster: 42% by the window 
 - Fires grow to 1,000 kW at most here (ASSUMED). In the tests the biggest reached 472 kW and was stopped for safety (K2). One smooth layer of smoke; real smoke near the fire is worse.
 - Outside screens at the bed windows are another matter: escape with a screen down is not shown. The shades thread works on it.
 - **For the owner's computer, after the bed door cases:** oil fire of 111 and 472 kW on the hob, bed door shutting 10 s after the alarm; heat and sight along the aisle and at the rear at 1.1 and 1.6 m; once with the glass door opened after 15 s.
-- **Reviewed** by one separate reviewer before the glass door was added. Body width, place of the fire, size of the fire, shut bed door, heat at the hob and the cut-off claim are corrected because of it. **The corrections and the glass door were not reviewed.**
+- The bath's ceiling counts as part of the room. With its door shut the reviewer gets 82% instead of 89.
+- **Reviewed** twice by separate reviewers. The first overturned "past the hob to the front door". The second kept the glass door, and overturned the hush button, the smoke alarm as first line of the cut-off, and one ranking for all fires. **The corrections after the second were not reviewed.**
