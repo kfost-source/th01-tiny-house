@@ -42,8 +42,8 @@ The rule asks for a way out within 10 s, at 89 N or less, without a key, for an 
 - **Section:** leaf 34 x 70 mm and fixed frame 30 x 70 mm, each of 3.2 mm glass-fibre sheet glued round a foam bar. The side that opens is slanted by 10 mm, so it cannot jam. Three hollow rubber seals.
 - **Dry in frost:** coldest spot inside 15.5 °C at -10 °C outside, dew point 11.6 (SIMULATED as a flat cut, same grid as the shell study, finer grid agrees). In the corners about 14.2 by the shell study's ratio, still dry. The rear door uses the same section; the bought frames and the front door have no such sum yet. The thin triple glass is 1.2 K warmer at the edge than the vacuum glass planned before.
 - **Way out:** beds 774 x 712 mm, bath 484 x 1,072 mm (CALCULATED; 32 mm less than at first, because the latches' brackets stand into the way).
-- **Glass, agreed with the bed fire study (judgment, not a test):** laminated at the beds, two tempered sheets glued together, so that it still holds a sleeper back over a drop of 2.3 m after it breaks. Tempered at bath and rear door, with a small glass hammer beside each as a last resort. **Breaking glass counts nowhere as a way out:** SYS-011 allows no tools.
-  - No hammer at the beds, and on the emergency card: "This glass does not break. If the window is stuck, use the other one."
+- **Glass, agreed with the bed fire study (judgment, not a test):** laminated at the beds, two tempered sheets glued together, meant to hold a sleeper back over a drop of 2.3 m after it breaks. **Not shown:** with both sheets broken two tempered sheets on a soft plastic can sag out of the frame (the build plan study's judgment, not looked up). The order asks for a stiffer plastic or one heat-strengthened sheet, and a test; the garden window's inner side has the same gap. Tempered at bath and rear door, with a small glass hammer beside each as a last resort. **Breaking glass counts nowhere as a way out:** SYS-011 allows no tools.
+  - No hammer at the beds, and on the emergency card: "Breaking this glass does not let you out. If the window is stuck, use the other one."
   - So latches and the second bed window carry the whole load. For a jammed latch there is the red handle, below.
   - Rescuers cannot quickly break in through the bed windows. Mark on the outside which glass is tempered. A fire engineer should judge this.
 - **Three car-type latches in two stages on each opening,** at the corners and in the middle, agreed with the latch study (`reports/gate-2/latches-and-hinges.md`, on its own branch). The latch side pulls with 1.4 kN at the windows and 2.1 at the rear door; with an end one open, the middle one carries all of it. **So each latch must hold at least 6.7 kN,** as the latch study assumed: then one latch alone has 3.2 times at the rear door and 3.6 at the windows in the upper case. The bracket it hooks on holds less, 2.0 and 2.4 times (below). The Southco R4-10 named here before breaks at 3.6 kN and is out.
@@ -330,7 +330,7 @@ About $10,600 ($6,400 to 16,500) for the six openings with freight, without the 
 
 ## Order sheets
 
-Five sheets a shop could quote from, all marked "do not send": `manufacturing/order-sheets/07a` to `07e`, written by `sim/windows/order_sheets.py`. A separate reviewer had 14 findings on the first version, worked in; the new form was not reviewed again.
+Five sheets a shop could quote from, all marked "do not send": `manufacturing/order-sheets/07a` to `07e`, written by `sim/windows/order_sheets.py`. A separate reviewer had 14 findings on the first version, worked in; the build plan study read the new form against version 3 of the floor plan and had 11 more, worked in on 2026-12-25: broken laminated glass that sags, rounded frame corners (a square one would clear the hole by 0.1 mm), wall thickness, safety marks, psf, the hand vent in the front door. **Not in any sheet: skylight pane and power bay hatch.**
 
 ## Questions for the makers, when Kurt allows contact
 

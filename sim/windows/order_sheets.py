@@ -12,14 +12,14 @@ NAME = {"garden": "Garden window", "bed, sun": "Bed windows, each", "bath": "Bat
 GLUE = 3      # mm of glue round our own frames, each side; taken from the outer edge of the fixed frame, so glass and clear way stay. ASSUMED
 lst = lambda v: [f"- {x}" for x in v]
 mm = lambda v: " x ".join(f"{x:,.0f}" for x in v) + " mm"
-pa = lambda f: f"{round(W.wind_pa(None, f), -1):,.0f}"
+pa = lambda f: f"{round(W.wind_pa(None, f), -1):,.0f} Pa ({W.wind_pa(None, f) / 47.88:.0f} psf)"
 
 
 def rows(n, s):
     """Lines of the table: what, value, how firm."""
-    real = n in W.PICK; w = W.C["wind"]; out = w["out"][n] if real else s["factor"]; o = []
+    real = n in W.PICK; w = W.C["wind"]; out = w["out"][n] if real else s["factor"]; o = [("pieces", s["pieces"][n], "counted")]
     if not s.get("only_glass"):
-        h = W.HOLE[n] if real else s["size"]; kg = [sum(W.kg(W.PICK[n], i)) for i in range(3)] if real else s["kg"]; o.append(("finished hole", mm(h) + ", ± 2", "plan, not released"))
+        h = W.HOLE[n] if real else s["size"]; kg = [sum(W.kg(W.PICK[n], i)) for i in range(3)] if real else s["kg"]; o.append(("finished hole", mm(h) + ", ± 2", "proposal, not in the plan yet" if n == "air flap" else "plan, not released"))
         if s.get("frame"): o.append(("frame, outside", mm([v - 2 * GLUE for v in h]) + ", ± 1", f"ASSUMED, {GLUE} mm of glue all round"))
         elif real: o += [("frame, outside", mm(W.outer(W.PICK[n])) + ", + 0 / - 3", "ASSUMED, 5 mm gap all round"), ("heat loss, whole window", f"at most {W.u(W.PICK[n]) + .02:.2f} W/m²K", "asked")]
         o.append(("weight, complete", f"{kg[1]:.0f} kg ({kg[0]:.0f} to {kg[2]:.0f}); most we accept {s['most'][n]}", "CALCULATED, parts of it ASSUMED" if real or n == "front door" else "ASSUMED"))
@@ -27,8 +27,7 @@ def rows(n, s):
         p = W.PICK[n]; g = W.C["glass"][p[2]]; two = len(g["inner"]) == 2; kg = W.kg(p)[0]
         o += [("glass unit", mm(W.pane(p)) + ", ± 2", "CALCULATED"), ("panes, outside to inside", f"{g['outer'][0]} toughened; {g['thin']} thin; " + (f"{g['inner'][0]} + {g['inner'][1]} toughened, laminated" if two else f"{g['inner'][0]} toughened") + " mm", "CALCULATED for the wind"), ("thickness of the unit", f"about {sum(g['outer']) + g['thin'] + sum(g['inner']) + g['gap'] + (W.C['interlayer']['mm'] if two else 0):.0f} mm", "CALCULATED"),
               ("weight of the unit", f"{kg:.0f} kg; most we accept {1.05 * kg:.0f}", "CALCULATED"), ("middle of the glass", f"heat loss at most {g['u'] + .01:.2f} W/m²K, sun let in at least {g['shgc'] - .03:.2f}", "a maker's published glass")]
-    o += [("pull outwards", f"{pa(out)} Pa without harm, {pa(2 * out)} without breaking" + ("" if s.get("only_glass") else " or opening" if s.get("frame") else ""), f"factor {out}, " + ("from published pressures" if n == "garden" else "ASSUMED")), ("push inwards", f"{pa(w['in'])} Pa without harm, {pa(2 * w['in'])} without breaking", f"factor {w['in']}, ASSUMED")]
-    if n in w["out_high"]: o.append(("pull, upper case, once", f"{pa(w['out_high'][n])} Pa without breaking", f"factor {w['out_high'][n]}, ASSUMED"))
+    o += [("pull outwards", f"{pa(out)} without harm, {pa(2 * out)} without breaking" + ("" if s.get("only_glass") else " or opening" if s.get("frame") else ""), f"factor {out}, " + ("from published pressures" if n == "garden" else "ASSUMED")), ("push inwards", f"{pa(w['in'])} without harm, {pa(2 * w['in'])} without breaking", f"factor {w['in']}, ASSUMED")]
     return [f"| {NAME[n]}: {a} | {b} | {c} |" for a, b, c in o]
 
 
