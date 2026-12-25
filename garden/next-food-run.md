@@ -1,10 +1,12 @@
 # The next food run, for floor plan 5
 
-2026-12-25, for the food study, when floor plan 5 is out. Adopted by the coordinator. **Newest: the climate unit has left the garden, so the vines reach z 1,300 to 2,360 again; the dosing machine moved 450 mm forward, so trays and vines end at x 3,130. Expected: about 380 g a day instead of 412 on a hookup (likely 365 to 385).** A hand sum from the food study's ASSUMED yields, not a result.
+2026-12-25, for the food study. **Floor plan 5 is frozen: `gate2/interior-short` fffbbb7e, `cad/route/plans/gooseneck-7400.yaml`.** Adopted by the coordinator. **Newest: the climate unit has left the garden, so the vines reach z 1,300 to 2,360 again; the dosing machine moved 450 mm forward, so trays and vines end at x 3,130. Expected: about 380 g a day instead of 412 on a hookup (likely 365 to 385).** A hand sum from the food study's ASSUMED yields, not a result.
 
 | | Run of 412 g | Floor plan 5 |
 | --- | --- | --- |
 | Leaf shelves | 1.78 m² | **1.29 m²,** one high shelf fewer, and the leaf tray 0.35 in place of 0.40 for the vine gutter's drain (1 to 2 g a day) |
+| Garden window | x 1,665 to 3,515, z 800 to 2,300, 2.78 m² | **x 1,665 to 3,100, same height, 2.15 m²** |
+| Skylight | as run | **1.72 m² in the plan (x 1,714 to 3,538, y 89 to 1,030); it gets 35 mm narrower still, about 1.65 m²** |
 | Shoots | 0.50 m² | 0.50 m² |
 | Vines on the sun wall | 2.00 m², tops at 2,400 mm | **1.55 m²,** tops at 2,360 mm |
 | Root trays | 1.00 m² | **0.77 m²** |
@@ -18,6 +20,8 @@
 - **Together:** 412 − 14 − 20 = about 380.
 
 **The high shelf's two pans:** two rows of lettuce in one, two of chard in the other, about 220 mm apart.
+
+**The hand sum does not hold the shorter window or the narrower skylight.** The vines (x 1,600 to 3,130) still stand before glass almost over their whole length; what is lost is slanting light from beyond their end and light for the shelf over the dosing machine. The run has to show how much.
 
 **The run has to show:** choices B and C too. In C nothing of the shelf comes back.
 
