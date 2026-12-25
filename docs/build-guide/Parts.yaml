@@ -219,10 +219,13 @@ wheels:
     Name: "Wheels and tyres, one spare"
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 batteryring:
-    Name: "Welded steel ring for the two batteries, with end plates"
-    Description: "Side beams 80 x 40 x 4, crossbars 68 x 50 x 4, strength 700; end plates 8 mm"
+    Name: "Welded steel frame for the two batteries"
+    Description: "Side beams 80 x 40 x 4 and rear crossbar 68 x 50 x 4, strength 700; four front legs 75 x 75 x 4, rear strips 8 mm, corner plates 4 mm. The front cross tube is welded to it"
+dummies:
+    Name: "Wooden dummies of the batteries on copies of their cradles"
+    Description: "With ears, sockets, plugs, hanging cable and gas flange"
 cradles:
-    Name: "Steel cradles that carry one battery each: two end angles, two bearers"
+    Name: "Steel cradles that carry one battery each: four plates of 6 mm, two bearers, four blocks, four threaded sleeves"
     Description: "Not drawn"
 railshields:
     Name: "Fire boards for the frame rails"

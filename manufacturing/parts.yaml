@@ -73,8 +73,9 @@ axles: {name: "Torsion axles", qty: 2, note: "101 mm (4 in) square tube asked fo
 hangers: {name: "Axle hangers and web plates", qty: 4}
 brakes: {name: "Electric brakes with anti-lock", qty: 4}
 wheels: {name: "Wheels and tyres, one spare", qty: 5}
-batteryring: {name: "Welded steel ring for the two batteries, with end plates", qty: 1, note: "Side beams 80 x 40 x 4, crossbars 68 x 50 x 4, strength 700; end plates 8 mm"}
-cradles: {name: "Steel cradles that carry one battery each: two end angles, two bearers", qty: 2, note: "Not drawn"}
+batteryring: {name: "Welded steel frame for the two batteries", qty: 1, note: "Side beams 80 x 40 x 4 and rear crossbar 68 x 50 x 4, strength 700; four front legs 75 x 75 x 4, rear strips 8 mm, corner plates 4 mm. The front cross tube is welded to it"}
+dummies: {name: "Wooden dummies of the batteries on copies of their cradles", qty: 2, note: "With ears, sockets, plugs, hanging cable and gas flange"}
+cradles: {name: "Steel cradles that carry one battery each: four plates of 6 mm, two bearers, four blocks, four threaded sleeves", qty: 2, note: "Not drawn"}
 railshields: {name: "Fire boards for the frame rails", qty: 2, note: "25 mm outside with a skirt, 10 mm inside, 2.0 m long, about 19 kg together"}
 smokedoor: {name: "Smoke door of the bed: leaf, fixed wall, seal, hinges, springs, magnet, battery", qty: 1, note: "485 x 1,311 mm, about 33 kg with the fixed wall. No part chosen"}
 rearjacks: {name: "Rear jacks", qty: 2, note: "Rating open, 20 kN each in the newest sum. They only steady the house; crank that slips near 5 kN. Not chosen"}

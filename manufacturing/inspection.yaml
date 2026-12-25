@@ -138,7 +138,7 @@ rest:
   K2: ["Bench supply with limited current, meter", "Every contact and relay, all computers unplugged", electrician, "The lining waits"]
   K6: ["Bench supply, test gas, heat source, stopwatch", "Each protection 10 times, all computers unplugged", electrician, "The equipment behind it stays off by its breaker"]
   R1: ["Eight load cells checked with a known weight, tape", "Twice, cells moved round by one place", trailer_engineer, "Do not drill. Weigh again; too heavy: take out before going on"]
-  F4: ["Strong light, magnifier, dye kit, tape measure, press for the sample", "Every weld before paint, all four corners with dye, one sample corner broken", second, "The ring is not used. Nothing is ground flat and painted over"]
+  F4: ["Real plug and battery, ruler, strong light, magnifier, dye kit, tape measure, press for the sample", "The plug before the first weld; every weld before paint, corners and legs with dye, one sample corner broken", second, "The frame is not used. Plug too long: nothing is welded, the drawing changes. Nothing is ground flat and painted over"]
   R3: ["Camera, feeler gauge, wooden dummies, lift", "Every hanger bolt, every board, each dummy up and down once", second, "Boards off again until every bolt is seen. A dummy that touches: stop, the battery stays out"]
   F1: ["Camera, ruler, feeler gauge", "Every joint, air gap, edges; a bucket of water on top", fire_engineer, "Take it out and lay it again. No house floor goes over it"]
   F3: ["Ruler, cup of water, heat gun, meter", "Every contact, sensor and wire, whole guard; the bed door with the wheel fire siren", electrician, "Fuses out again. The house does not come down onto its wheels"]
