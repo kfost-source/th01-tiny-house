@@ -66,11 +66,22 @@ SIMULATED hour by hour with sun and load, weather of 2023 to 2025, `sim/battery-
 
 ## What people lose, and when
 
+**Three steps, decided by the coordinator, provisional: alarm at 42 °C, "leave today" at 45, everybody out at 53.** The first two are our own, the third stands 2 °C before the battery stops giving power.
+
+| | MG RS230 | RoyPow MBmax14.3H, the working design again |
+| --- | --- | --- |
+| Alarm, our switch stops the chargers | 42 °C | 42 °C |
+| "Leave today" | 45 °C, MG also stops charging itself | 45 °C, our own limit for battery life; its paper allows charging to 55 |
+| Everybody out | 53 °C, MG warns too | 53 °C, by the same 55 °C limit |
+| **Cuts power in heat?** | **Yes, at 55 °C;** contactor at 60 | **Expect it at about 55 °C, not shown.** Its [ship approval](https://approvalfinder.dnv.com/api/approval/document?id=TAE0000523) gives "Charge: 0… 55 °C, Discharge: -20… 55 °C", its [brochure](https://www.roypow.com/uploads/ROYPOW-High-Volt-Marine-Battery-System-Brochure-Ver.-May-20-2025.pdf) a "Fail Safe for Over Temperature on Single Cell". At which value it switches, and how it comes back, is in neither |
+
+RoyPow's real switching values are a question for the maker. If one cell stops the whole battery, it can go off while the average is still below 53, so **our alarm has to use the hottest cell, not the average.** The same holds for MG. For RoyPow the table below is an assumption from 55 °C on.
+
 | Cells | Battery | House off-grid | What must happen |
 | --- | --- | --- | --- |
 | 42 °C | Our own switch stops the chargers | Lives on what is stored, unless the sun may go on feeding the house | Alarm in plain words: garden, hot water and hob off |
 | 45 °C | MG says: no charging | The same | **Plan to leave today** |
-| 53 °C | Warns | The same | **Everybody out into shade or a cool place, before the cooling stops** |
+| 53 °C | Warns | The same | **Everybody out, into shade or a cool place, before the cooling stops** |
 | 55 °C | No more power | **Climate units, air fans, lights, network go off.** Don't count on the other half | Alarms and exit lights on their own batteries have to go on |
 
 - By Victron's [handbook](https://www.victronenergy.com/media/pg/Cerbo_GX/en/dvcc---distributed-voltage-and-current-control.html), off-grid the inverters "will shut down if the maximum discharge current is set to zero".

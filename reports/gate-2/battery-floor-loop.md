@@ -53,7 +53,7 @@ Heating pads on the bare case, both halves together, CALCULATED hour by hour fro
 | Highest forecast without a loop, provisional | **35 °C** | the same |
 
 - **Why the day before counts:** the cells lag about 6 hours, so after a hard night they can still be a little colder than the coldest air of the new day (0.7 K in three years of weather). They never got colder than the coldest air of the last day, because they make a little heat themselves.
-- **35 °C keeps the milder case under 41 °C, but does not protect the hard one:** there the cells reach 45 to 46 in Atlanta and Minneapolis on such days, 48 in Phoenix. In that case Atlanta would pass 42 °C on 65 days a year and lose about 330 sunny hours of charging. **So the thermometer on the battery decides, not the forecast.** At 42 °C charging stops, at 45 people get an alarm: less load, plan to leave. No switch opens the battery.
+- **35 °C keeps the milder case under 41 °C, but does not protect the hard one:** there the cells reach 45 to 46 in Atlanta and Minneapolis on such days, 48 in Phoenix. In that case Atlanta would pass 42 °C on 65 days a year and lose about 330 sunny hours of charging. **So the thermometer on the battery decides, not the forecast.** At 42 °C charging stops, at 45 people get an alarm: less load, plan to leave. At 53 everybody is out. No switch of ours opens the battery, but the battery itself may stop giving power at about 55 ([steps for MG and RoyPow](battery-mg-rs230.md)).
 - **Winter cover:** only on a parked house with nobody in it, as the pack thread proposed. It must come off before anybody goes in.
 - These are the battery's limits. Climate's rules for sleeping are much stricter and stay in force.
 
