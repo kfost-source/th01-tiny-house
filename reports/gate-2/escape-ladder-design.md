@@ -2,14 +2,14 @@
 
 **Question (SAF-40, SYS-011):** how do two people get from a bed window, 2.23 m above the road, to the ground: half asleep, in the dark, wet, one hand free? And what must the wall hold?
 
-**Answer, on paper only (DEC-050), second version of 2026-12-25 for the sills as drawn in plan 3** (2,227 and 1,697 mm above the road). The first version's bed ladder does not fit there: it would lean at 58°, and its plates would sit on the deck's glued angle.
+**Answer, on paper only (DEC-050), fourth version of 2026-12-25 for the sills as drawn in plan 3** (2,227 and 1,697 mm above the road). The first version's bed ladder does not fit there: it would lean at 58°, and its plates would sit on the deck's glued angle.
 
 - **Beds: a ladder made to measure, 2.31 m, with rails of glass-fibre tube,** on pivots 0.10 m under the sill, with feet that pull out by 15 cm for lower ground. One fixed length cannot do ground 15 cm higher and lower. The foot stands on a plate 0.7 to 1.2 m from the wall; a post beside the window to hold on to.
 - **Bath: a short ladder, 1.4 m, that hangs upright on the wall.** The wall is long enough there, so it needs no foot and no firm ground. **One ladder cannot do both places:** the bed's is too long for the bath, the bath's has no foot. They are marked and their hooks do not fit each other's plates.
 - **SAF-40 and SYS-011 are not met.** With a window each, both are down after about 53 s of 60. With one window jammed it takes 70, or 63 if both may be on the ladder at once. With a person who needs help it takes 83 to 98. **Nobody has climbed it.**
 - **Cheapest step against that: open both bed windows every evening.** A jam is then found while everybody is awake.
-- **Weight:** 18.3 kg for each bed ladder and 10.2 for the bath, **46.8 kg in the truck,** 15 more than the metal ones; 11.9 kg in the house with strips and plates in the walls, about what its list has for ladders at these windows.
-- **They must insulate, because the house frame may be live** ([below](#no-metal-from-the-house-to-the-ground)). 24,000 ohm are asked. **Beds:** enough on paper in rain and just enough in dirty, slightly salty water, not in strong road brine. **Bath: 1,900 in salty water, and the live parts there are within reach from the ground. So with a live frame the bath window is not shown as a way out.** Nothing is measured.
+- **Weight:** 21.7 kg for each bed ladder with its lawn board and 10.2 for the bath, **53.6 kg in the truck,** 22 more than the metal ones; 20.5 kg in the house with strips and plates in the walls, 8.5 more than its list has for ladders at these windows. Partly ASSUMED: wall plates and arms are not drawn.
+- **They must insulate, because the house frame may be live** ([below](#no-metal-from-the-house-to-the-ground)). 24,000 ohm are asked. **In rain the sums allow it, in dirty salty water they do not: about 12,000 at the beds for a hand 1.5 m up, 1,900 at the bath.** At all three windows a grown person on the ground can also reach metal in the wall. **So with a live frame no window is shown as a way out.** The first protection is therefore that nothing makes the frame live: [what would have to fail](#what-would-have-to-fail). **In a fire people go out all the same.**
 - **The holds in the wall work on paper only with the bolts spread out,** a plate glued in and a solid strip in the hole's edge; at the bath with nothing to spare. Simulated by shell, not reviewed, never pulled.
 - **There is no load label.** Cutting, drilling or adding feet to a bought ladder also ends its label unless the maker agrees in writing (rules study's reading, `reports/gate-3/changes-against-rules.md` on branch `compliance/floor-battery-rules`). **Condition before buying: one maker delivers it finished, with holes and feet, and states its load in writing.** Else only our own load test speaks for it.
 - **A maker is to be found.** Makers of glass-fibre fixed ladders sell such tubes and made-to-measure widths ([one](https://www.strongwell.com/wp-content/uploads/2013/04/SAFRAIL-Ladder-and-Cage-Systems-Brochure.pdf), [another](https://www.creativecompositesgroup.com/products/standard-structural-products/ladder)); nobody was asked. Fallback below. The metal ladder of the earlier versions is out.
@@ -26,11 +26,11 @@ CALCULATED by `sim/ladders/ladders.py` unless marked. It builds on `reports/gate
 | Ready when the window opens | yes, set up on arrival | steps must be folded out, from above, in the dark | only if hung out on arrival; thrown out it costs about 25 s (fire study) |
 | Under a person | stands still | stands still, upright, no rail | **swings in under you; needs both hands** |
 | Holds | no label: load test needed | 500 lb a step (227 kg); wall not shown | 750 lb a rung (340 kg) |
-| Weight, one window | 18.3 kg truck, 2.3 house | about 5 kg, all in the house (ASSUMED) | 4.0 kg |
+| Weight, one window | 21.7 kg truck, 2.3 house | about 5 kg, all in the house (ASSUMED) | 4.0 kg |
 | Can be forgotten | **yes** | no | yes |
 | Road width | nothing outside | 9 mm a side are free: needs pockets in the wall | nothing outside |
 
-**The rope ladder is 14 kg lighter and loses for one reason: it swings.** In a test 40 young adults could pull down on a rung with [63% of their body weight on average](https://pmc.ncbi.nlm.nih.gov/articles/PMC8829586), in another study [74%](https://pmc.ncbi.nlm.nih.gov/articles/PMC6380680) (SOURCED). So a hand alone does not hold a person whose feet slip away.
+**The rope ladder is about 18 kg lighter and loses for one reason: it swings.** In a test 40 young adults could pull down on a rung with [63% of their body weight on average](https://pmc.ncbi.nlm.nih.gov/articles/PMC8829586), in another study [74%](https://pmc.ncbi.nlm.nih.gov/articles/PMC6380680) (SOURCED). So a hand alone does not hold a person whose feet slip away.
 
 **Fold-out steps plus one ground step, checked too.** (Summed for the older, higher sill; not better now.) At the beds the lowest wall step can sit at 1.75 m. One ground step half way, 0.87 m high, leaves two steps of 0.88 m each, more than twice a stair, in the dark, with the hands at the sill. Three ground steps would do, but that is a free-standing stair of about 6 kg (ASSUMED) that must stand level and in the right place, plus wall steps, pockets and holds: lighter than the insulating ladder by now, but in two pieces that can part. **At the bath the idea is right,** and the short hanging ladder is its simplest form: rungs on the wall, lowest rung 0.22 m above the ground, no pockets.
 
@@ -51,11 +51,12 @@ The rails end below the sill, because the window swings over it. So on the first
 | Part | What | kg |
 | --- | --- | --- |
 | Ladder, beds | made to measure, 2.31 m: rails of glass-fibre tube 60 x 60 x 4.8 mm (a [standard ladder rail](https://www.strongwell.com/wp-content/uploads/2013/04/SAFRAIL-Ladder-and-Cage-Systems-Brochure.pdf), SOURCED), seven aluminium rungs 32 x 4 mm, 0.32 m apart, the first 0.06 m below the pivots so that rung and pin share no hole, each one alone in the rails; rails 0.45 m apart, middle to middle | 11.9 |
-| Two arms, beds | stainless 50 x 5 mm, on edge, with a pin each, 0.05 m below the top of the rails and 0.10 m off the wall, **in glass-fibre sleeves, no bare metal** | 0.9 |
+| Two arms, beds | stainless 50 x 5 mm, on edge, with a pin each, 0.05 m below the top of the rails and 0.10 m off the wall, **in glass-fibre sleeves, no bare metal.** NOT SIZED: a sideways push of 0.9 kN on one arm bends 5 mm steel at about 420 MPa (reviewer), so nearer 10 mm | 1.8 |
 | Holds against lifting | a spring latch **and** a pin through each hook | 0.4 |
 | Foot | hinged plate 300 x 600 x 4 mm | 2.2 |
 | **Pull-out feet** | glass-fibre tube 44 x 44 x 6.4 mm, 0.25 m long, at least 0.10 m of it always in the rail (longer would hit the lowest rung when pushed in); steel pin of 10 mm on a cord, two holes, **an end stop so that a tube without its pin cannot slide in further than "in", or fall out.** With feet out and a pin missing the ladder still drops by 15 cm: so a second pin above it. 17 MPa in the tube, 32 at the pin, 6.4 times to breaking. **That leaves out the rail's mouth,** where 3 to 4 kN press sideways on a thin wall that is three times weaker crosswise: 50 to 125 MPa by the reviewer's estimate, 69 at breaking. **So a bonded glass-fibre collar round each rail end, not sized, to be tested** **One foot out and one in tilts the ladder by 19°: never** | 1.3 |
 | Pegs | two, through the plate | 0.5 |
+| Board under the foot plate | 0.6 x 0.6 m, halves the pressure on a lawn to about 12 kPa | 2.5 |
 | Post, beds | glass-fibre tube 38 x 6.4 mm, see above | 1.1 |
 | **Bath, all in one** | the same tubes, 1.4 m, five rungs, 0.18 m off the wall, two hooks, **arms and two legs of glass fibre with a rubber skirt each,** legs rest on the wall 0.75 m lower (0.85 would miss the wall's lower edge), two holds against lifting, post | 10.2 |
 | In the wall | two flush plates with slots, inserts, stiffening 1.1; two grab bars 0.7; two sockets for the post 0.5 | 2.3 |
@@ -70,12 +71,12 @@ Weights of our own parts ASSUMED from sizes.
 
 | Tape says | Do |
 | --- | --- |
-| less than **2.06 m** | too flat. Dig, or do not sleep there |
-| **2.06 to 2.24 m** (level ground is 2.23) | both feet **in** |
-| **2.24 to 2.44 m,** on a lawn that is wet or may get wet **2.39** | both feet **out,** both pins through |
+| less than **2.08 m** | too flat. Dig, or do not sleep there |
+| **2.08 to 2.24 m** (level ground is 2.23) | both feet **in** |
+| **2.24 to 2.39 m** | both feet **out,** both pins through |
 | more | too steep. Do not sleep there; no loose blocks under it |
 
-On a wet lawn feet in end at 2.24, so the table holds there too.
+These limits leave 5 cm for a foot that sinks. **On any lawn the foot plate lies on a board, 0.6 x 0.6 m.**
 
 **Then check what stands there, because a wrong setting can look right.** The middle of the foot plate must be **0.70 to 1.20 m from the wall.** Nearer or farther: wrong setting, do not use. Feet in at 2.35 m would stand at 85°, almost upright; feet out at 2.10 m would lie at 56°. **Both feet show the same color,** green for in, yellow for out. **The feet are set once, by daylight on arrival, as part of this check, and pinned. Nobody touches them at night or on the way out.** Set and checked, a tag with the tape's figure and the date hangs at the inside of each bed window; no tag, nobody sleeps there. When the house moves, the tag comes off with the ladder.
 
@@ -106,7 +107,7 @@ On a wet lawn feet in end at 2.24, so the table holds there too.
 
 - **Ladders hang at BOTH bed windows whenever somebody sleeps in the house** (coordinator, provisional). Looked at every evening; one missing means nobody sleeps there. If a wheel burns beside the parked house, both people need the window away from it, and nobody knows beforehand which that is.
 - **The ladder on the fire's side is the last resort.** Beside two burning tyres its wall warms by about 20 to 37 K before the last person is down (bed fire study, not reviewed). On a hot evening that passes the 66 °C at which the resin weakens. The first person goes at once, nobody waits. A flame on it: count it as lost, polyester burns.
-- **Soft ground is the main danger.** The foot comes in by 0.15 m if it sinks 50 mm, by 0.38 at 100. **From about 12 to 13 cm the ladder hangs** and holds by its hooks alone. The plate presses with up to 24 kPa; wet clay holds perhaps 50 to 100 (ASSUMED). Only on ground that a heel does not dent.
+- **Soft ground is the main danger.** The foot comes in by 0.15 m if it sinks 50 mm, by 0.38 at 100. **From about 12 to 13 cm the ladder hangs, and that is a failure, not a reserve:** it swings against the wall's lower edge, and the harder bolt gets 2.1 to 2.4 kN where 1.6 is allowed (reviewer). At the very end of the range it takes less sinking. So the load must stay on the foot: the board, and a test on arrival. **Two people stand on the lowest rung and bounce; if the foot goes down by more than 5 mm, dig or do not sleep there.** The plate presses with up to 24 kPa; wet clay holds perhaps 50 to 100 (ASSUMED). Only on ground that a heel does not dent.
 - **Ground that slopes along the wall:** 5% is 24 mm across the ladder. One rail then carries everything, and the rail's factor falls to 2.4 to breaking. So pack the plate level across, within 5 mm.
 - **Sliding in:** on level ground the foot would have to go down to come nearer. That starts where the ground falls towards the house by more than 20°, 14 when the ladder stands steepest.
 
@@ -117,14 +118,16 @@ Load: 150 kg, doubled for a hard step or a caught slip (ASSUMED): 2.9 kN, 70% on
 | Case | Load | Holds |
 | --- | --- | --- |
 | One wall plate, person on the top rung | 2.1 kN down, 0.6 kN out or in | |
-| Its upper pair of M8 bolts, 120 mm above the lower | 1.2 kN pull and 0.5 kN shear each | 1.8 times, if an insert holds 3.0 kN (**ASSUMED**) far from any edge. **At the edge: 1.14 inside shell's allowed pull, bolts 250 mm apart** |
+| Its upper pair of M8 bolts, 120 mm above the lower | 1.4 kN pull on the harder one and 0.5 kN shear | 1.6 times, if an insert holds 3.0 kN (**ASSUMED**) far from any edge. **At the edge: 1.14 inside shell's allowed pull, bolts 250 mm apart. Shear is not in that figure** |
+| **Bed wall plate** between those bolts | flat steel of 5 mm: 420 MPa | **fails.** 8 mm: 164, 1.25 times to yield; or folded edges. NOT SIZED |
+| Bath, upper bar 50 x 16 mm glass fibre | 54 MPa | 3.8 times to breaking |
 | Hook tongue | 2.3 kN | 2.3 times to yield. **Pin, arm and slot not sized** |
 | Rail, person on the worst rung, 60° | 60 MPa | 3.5 times **to breaking,** 2.5 asked (ASSUMED). All on one rail: 2.4 |
 | Rung, one foot in the middle | 116 MPa | 1.9 times to yield |
 | Sag under 150 kg standing still | 31 mm | springy; the metal one was stiffer |
 | Foot plate | 103 MPa | about 2 times. Metal, but only on the ground |
 | **Person on the lowest rung** | **lifts a pivot with 0.7 kN,** 1.0 when steepest | the two holds against lifting |
-| The same person pushes along the wall, foot loose | 2.0 kN more on one pivot | the same: **3.0 kN together** |
+| The same person pushes along the wall, foot loose | 3.7 kN more on one pivot (the push acts 1.9 m below it) | the same: **4.7 kN together. Holds for 5 kN.** The harder bolt of the lower row then gets 2.4 kN: **asked of shell.** The pegs in the foot plate are there so that this never happens |
 | **Bath,** one plate | 2.1 kN down, 1.5 out; each leg pushes 1.5 kN in | 1.6 times far from any edge, both rows 0.50 m apart. **At the edge just: 1.03 inside shell's allowed pull** |
 | Empty, 45 m/s along the wall, foot loose | 1.9 kN up, 0.7 out, 0.8 sideways | the same; people are gone by then |
 
@@ -140,35 +143,47 @@ Load: 150 kg, doubled for a hard step or a caught slip (ASSUMED): 2.9 kN, 70% on
 | From the house to | Dirty, salty water | Rain | Through a person at 122 V, salty / rain |
 | --- | --- | --- | --- |
 | Bed ladder, to the ground | 39,000 ohm | 3.9 million | 3.1 / 0.0 mA |
-| Bed ladder, to a hand 0.9 m up | 25,000 | 2.5 million | 4.7 / 0.0 |
+| **Bed ladder, to a hand 1.5 m up** | **12,000** | 1.2 million | 9.1 / 0.1 |
 | **Bath ladder, to a hand on the rail, over arms and legs** | **1,900** | 190,000 | **42.6** / 0.7 |
 | **Door steps, to a hand on the rail, 0.5 m of side piece between** | **10,000** | 1.0 million | 10.7 / 0.1 |
 
-A film of water of 0.1 mm all round the tubes, with about 6 g of salt a litre; both ASSUMED. **Sea water or strong road brine conducts about five times better: then even the bed ladder fails.** 1,000 ohm for the body. The rungs' width is taken off; water inside the tubes is not counted, so every tube end is capped and sealed. A ladder maker writes that [dirt gives current a path along the surface](https://punchout.acklandsgrainger.com/ec/pdf/Werner-Fiberglass-Ladder-Tech-Manual.pdf) and that moisture lowers the resistance.
+A film of water of 0.1 mm all round the tubes, with about 6 g of salt a litre; both ASSUMED. **Sea water or strong road brine conducts about five times better: then the bed ladder fails down to the ground as well.** 1,000 ohm for the body. The rungs' width is taken off; water inside the tubes is not counted, so every tube end is capped and sealed. A ladder maker writes that [dirt gives current a path along the surface](https://punchout.acklandsgrainger.com/ec/pdf/Werner-Fiberglass-Ladder-Tech-Manual.pdf) and that moisture lowers the resistance.
 
-**The bath is not shown as a way out while the frame is live, whatever the ladder is made of.** Sill, window, post and the pads of the legs, 0.79 m up, are all within reach of somebody who already stands on the ground. The window's frame is planned in glass fibre (DEC-049), its latches, hinges and spring are metal. The wall pads and sockets must have no metal through to the frame. Telling people where to hold is no protection.
+**No window is shown as a way out while the frame is live.** At the beds the plates sit 2.05 to 2.20 m up, and a middle-sized man reaches 2.11 m. At the bath sill, window, post and the pads of the legs, 0.79 m up, are all within reach of somebody who already stands on the ground. The window's frame is planned in glass fibre (DEC-049), its latches, hinges and spring are metal. The wall pads and sockets must have no metal through to the frame. Telling people where to hold is no protection.
+
+<a id="what-would-have-to-fail"></a>
+**What would have to fail** (from [electrical-safety.md](../gate-3/electrical-safety.md), section 9; our reading, electrical has to confirm it):
+
+| Source | At night, in a fire |
+| --- | --- |
+| **Solar, up to 122 V** | none: panels are dark. By day it takes a bared roof wire, or both earth links and the watch relay gone, **and** a way back through the soil |
+| **Battery, 48 V** | tied to the frame at its minus side. A burnt wire is a short and blows its fuse. We see no way back through the soil without a shore cord |
+| **Shore power, 120 V** | **the real case.** Either the site's earth wire is broken or wrongly wired, and nobody measured it, **and** a live wire touches the frame. **A fire can cause that second fault itself,** by burning a cable. Or the site's earth wire is itself live: then one fault is enough, and no switch in the house cuts it |
+
+**So not every night, but fire and live frame are not independent on shore power.** What makes it unlikely: the earth of the site measured on arrival, frame to stake at most 5 V alternating and 12 V direct; the meter at the door watched all the time; **no sleeping on a site that fails this.** Asked of electrical: may a smoke alarm switch shore power off in the house? It would stop the second fault, not a live earth wire.
+
+**Rule for people: in a fire out, by the nearest way without smoke, whatever the meter says.** Smoke kills in minutes; the shock takes two faults or a bad site. Without a fire and with a high meter: the insulated steps, not a window.
 
 **So the material alone is not enough.** Therefore:
 
 1. **Rails, feet, post, and at the bath arms and legs: glass fibre.** The bed's arms stay steel, in glass-fibre sleeves. Rungs may be metal: each stands alone, with 0.29 m of glass fibre to the next. The foot plate and pegs touch only the ground.
 2. **Rubber skirts,** 40 mm wide, on each arm and leg, and on each rail below the arms, so that a dry ring stays under them. **Not tried; at the bath and the door steps everything rests on them.**
-3. **All metal in the wall counts as live:** plates, sockets, pads, hooks, latches. The bed plates sit 6 mm from the deck's angle. No tie of metal to the frame; if shell needs one for strength, glass fibre. Covers over what a hand can reach.
-4. **Hands at the beds:** down with both hands on the rails, below the yellow band 0.9 m above the ground, then let go. A help, not a protection.
-5. **Wash with clean water after salted roads,** wax twice a year. No grit tape or glowing strip with metal in it.
+3. **All metal in the wall counts as live:** plates, sockets, pads, hooks, latches. The bed plates sit 6 mm from the deck's angle. No tie of metal to the frame; if shell needs one for strength, glass fibre. **A glass-fibre cap over each plate, hook, socket and pad,** closed at the top and sides, drip edge below; the ladder's arms pass through a slot. Not drawn. Windows notes plastic caps on hinges and spring; the latches' strikers must stay bare.
+4. **Wash with clean water after salted roads,** wax twice a year. No grit tape or glowing strip with metal in it.
 
-**Test, unpowered house, ladders in place:** wet everything with water that holds 6 g of salt a litre (a level teaspoon) and road dirt. **Join all metal in the wall under that window with one wire,** latches and hinges too. Measure from it to wet cloths round both rails together at the yellow band (bath: also at sill, post and pads), then to a metal plate under the feet. **24,000 ohm or more for the whole, not for each part,** else the ladder does not count as a way out with a live frame. The meter must read well near 24,000 ohm; many insulation testers do not. Electrical has to confirm voltage, meter and salt.
+**Test, unpowered house, ladders in place:** wet everything with water that holds 6 g of salt a litre (a level teaspoon) and road dirt. **Join all metal in the wall under that window with one wire,** latches and hinges too. Measure from it to wet cloths round both rails together 1.5 m above the ground, and laid on every cap, on sill and post, then to a metal plate under the feet. **24,000 ohm or more for the whole, not for each part,** else the ladder does not count as a way out with a live frame. The meter must read well near 24,000 ohm; many insulation testers do not. Electrical has to confirm voltage, meter and salt.
 
 **Lower part of the door steps, for whoever draws them:** side pieces and handrail of the same tubes, at least 0.5 m longer than level ground needs, treads of glass-fibre grating, metal only at the hooks on the house. **The rail is fastened to the lower half of the side pieces only,** at least 0.5 m of glass fibre from the hooks, not to the door frame. Skirts under the hooks. The same test. About 16 kg a door (ASSUMED), in no list yet.
 
 ### What the wall must give (shell)
 
-1. **For both windows the hole's edge is the open question:** the inserts' figures below do not count that they sit 35 to 40 mm from it. Under each window two flush plates, 0.45 m apart, **centre 0.10 m under the sill at the beds: 1,290 in room measure, rows at 1,230 and 1,350** (bath 0.16), four M8 each, 250 mm apart sideways, 120 mm between the rows (bath: see below). The bed plate's lower edge clears the deck's angle by **6 mm only**, and its upper row sits 40 mm from the edge of the hole. **Shell's answer, SIMULATED, not reviewed, never pulled: both places hold on paper, once the bolts are spread:**
+1. **For both windows the hole's edge is the open question:** the bolts sit 35 to 40 mm from it. Under each window two flush plates, 0.45 m apart, **centre 0.10 m under the sill at the beds: 1,290 in room measure, rows at 1,230 and 1,350** (bath 0.16), at the beds four M8 each, 250 mm apart sideways, 120 mm between the rows; for the bath see below. The bed plate's lower edge clears the deck's angle by **6 mm only**, and its upper row sits 40 mm from the edge of the hole. **Shell's answer, SIMULATED, not reviewed, never pulled, passed on by the coordinator; its report was not read here.** It covers only the pull on the upper row, not shear or the lower row. With the bolts spread:
    - **Beds:** the two upper bolts of a side stand 250 mm apart, at 125 and 375 mm from the window's middle, 40 mm from the edge. Behind the outer skin two glued aluminium plates of 80 x 250 x 5 mm a side. With the hook at 225 the harder bolt gets 1.4 kN: 1.14 times inside the 1.6 allowed, 1.36 with the strip below.
-   - **Bath:** **one stiff glass-fibre bar over both hooks** in the upper row and one in the lower, 0.50 m further down, four bolts each, at 100 and 300 mm from the middle, the upper row 35 mm from the edge. The hardest bolt gets **1.55 kN of 1.6:** nothing to spare beyond shell's own factor. **To be confirmed:** shell counted one plate of 70 x 600 x 5 mm and 1.2 kN a bolt; this needs about 760 mm.
+   - **Bath:** **one frame of glass fibre:** an upper bar and a lower one 0.50 m further down, each 50 x 16 x 700 mm, **joined by two uprights that carry the hooks,** four bolts in each bar, at 100 and 300 mm from the middle, the upper row 35 mm from the edge. The hardest bolt gets **1.55 kN of 1.6:** nothing to spare beyond shell's own factor. **To be confirmed:** shell counted one plate of 70 x 600 x 5 mm and 1.2 kN a bolt; this needs about 760 mm, and the whole frame has to be run once, pull and shear together.
    - **A solid glass-fibre strip, 5 mm, in the lower edge of all three holes, glued to both skins.** It is needed at the bath and helps at the beds; the window's screws bite in it too.
    - **No bolt goes right through:** water would get in, and it would be a metal path to the inside.
    - All this is built into the panels, so the places are fixed before panels are ordered. **Test: each place with its strip and all its bolts at once, three samples, to twice the asked pull:** 2.8 kN a bolt at the beds, 3.1 at the bath.
-2. Each plate: 2.1 kN down with 0.6 out (bath 1.5); **3.2 kN up** (3.0 worked out); 0.7 out and 0.8 along the wall in a storm. Solid inlay or a tie to the frame under the sill, not foam.
+2. Each plate: 2.1 kN down with 0.6 out (bath 2.1); **5 kN up** (4.7 worked out); 0.7 out and 0.8 along the wall in a storm. Solid inlay or a tie to the frame under the sill, not foam.
 3. Two grab bars inside at each bed window, one on the bath wall (solid inlay, 0.9 kN at that wall's upper and lower fixing), and two sockets for the post outside, behind the window's rear edge at sill height and 0.8 m higher: 1.5 kN each in any direction (ASSUMED). At the bath two pads, 0.75 m lower, for 1.5 kN of push each.
 4. **Electrics:** the ladder joins hand, wall and ground, and the house frame may stand at up to 122 V after one fault (HZ-59). So no metal path from the frame to a hand or the ground, see above; the plates must not touch the metal frame.
 
@@ -215,17 +230,18 @@ In smoke the second column counts; for SYS-011 the third. **The last column coun
 ## Setting up and carrying
 
 - **Before the first night, beds:** measure (above), set the feet, lay the plate, lift the ladder into the slots, hear two latches, put in two pins, **pull up hard at both rails,** pack the plate level, peg it. Climb it once by day. About 5 minutes a window (ASSUMED). The bath ladder: hooks, latches, pins, pull.
-- **Truck:** 36.6 kg for the two bed ladders, where the loading plan has 18.4. With the bath ladder **28 kg more.** That one is only 1.4 m long and may ride indoors or in the bed, not checked. With a 4,200 lb door sticker only 41 kg are free.
-- **House:** the interior list has 4 kg at each of these three windows, 12 in all. The ladders ride in the truck; plates, bars, sockets, strips and glued plates take 11.9.
+- **Truck:** 43.4 kg for the two bed ladders with their boards, where the loading plan has 18.4. With the bath ladder **35 kg more.** That one is only 1.4 m long and may ride indoors or in the bed, not checked. With a 4,200 lb door sticker only 41 kg are free.
+- **House:** the interior list has 4 kg at each of these three windows, 12 in all. The ladders ride in the truck; plates, bars, sockets, strips, stiffer plates and the bath's frame take 20.5.
 
-**The bath window counts as a way out** (coordinator, DEC-050): for somebody in the bath while the entrance or the battery burns. It is not one of the bed's two ways. The bed fire study looks again once the new plan is drawn.
+**The bath window counts as a way out in a fire** (coordinator, DEC-050): for somebody in the bath while the entrance or the battery burns. **It does not count while the meter shows a live frame** ([why](#what-would-have-to-fail)). It is not one of the bed's two ways. The bed fire study looks again once the new plan is drawn.
 
 **One person alone (wish, not tried).** To lift are about 13 kg: ladder and arms. Foot on its plate, walk it up rung by rung until it leans on the wall, then the pins drop into the plates from above at about 2.2 m. That asks for funnel mouths about 60 mm wide, and holds against lifting that snap shut by themselves and show a color from the ground. Until a trial shows it: two people.
 
 ## Checks
 
-- **This second version had its own reader, 7 findings,** worked in. The worst: a wrong setting can look right, so the foot's distance is checked too; one foot out and one in; the bath plate's upper bolts lacked a load (1.3 times instead of 1.5), now six bolts; the ladder hangs after 12 cm of sinking, not 20. They recomputed angles, tape limits, plates and times and found them right. **These corrections were not read again.**
+- **This second version had its own reader, 7 findings,** worked in. The worst: a wrong setting can look right, so the foot's distance is checked too; one foot out and one in; the bath plate's upper bolts lacked a load (1.3 times instead of 1.5), then six bolts, now eight on one frame; the ladder hangs after 12 cm of sinking, not 20. They recomputed angles, tape limits, plates and times and found them right. **These corrections were not read again.**
 - **Third version, insulating ladders, had a separate reader:** 8 findings, worked in. The worst: at the bath live parts stay within reach from the ground; the test asked for saltier water than the sums and measured each part alone; rung and pivot pin shared a place; the rail's mouth at the pull-out feet was not summed; a load test at today's load shows no reserve. They recomputed rails, rungs, post, leak and spacing and found them right. **The corrections were not read again.**
+- **A fresh reader of the whole page had 10 findings,** worked in. The worst: the beds were called "just enough" by letting the hand sit at hip height, with the plates in reach; a hanging ladder overloads the bolts; the push along the wall was taken too high up; the bath's two bars were not joined; the spread bolts bend a flat plate. They recomputed angles, tape limits, rails, rungs, post, bolt pulls, leak and times and found them right. **These corrections were not read again.**
 - **Leaf of the bed window:** the rails' upper corner ends about 39 mm under the sill, their depth counted. The open leaf's lower edge stays 33 mm above the hole's edge, sag counted (window study, by drawing sizes, `gate2/wind-on-glass` 19cbf4b), so about 70 mm are free. **New there:** four flat bars on the leaf's room side; the way out is 758 mm wide instead of 774. They swing with the leaf and are nothing to hold on to: the post is, and it must be the brightest thing there.
 
 - Sums: `sim/ladders/results.csv`, `tests/test_ladders.py`.

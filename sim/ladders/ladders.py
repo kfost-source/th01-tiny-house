@@ -29,13 +29,13 @@ FOOTTUBE = dict(high=44.45, t=6.35, pin=10.0, edge=40.0)      # pull-out foot, s
 WET = dict(film=1e-4, salt=1.0, rain=0.01, volts=122.0, ask=24000.0)      # m; S/m of dirty salty water, about 6 g of salt a litre, and of rain; sea water has about 5; film and both ASSUMED; ask: electrical
 BREAKS = dict(bearing=207.0, shear=31.0)                      # MPa, pultruded, from memory, ASSUMED
 PLATE = dict(rows=0.120, bolts=4, insert=3000.0, edge=0.015)              # wall plate: distance between its two rows of M8, four in all; one insert in the shell, N, ASSUMED and untested
-EDGE_KG = {"glued plates and solid strips, three windows": 3.0, "two bars under the bath window": 2.0}      # shell study; bars of glass fibre 700 x 80 x 10, ASSUMED
+EDGE_KG = {"glued plates and solid strips, three windows": 3.0, "frame of two bars and two uprights at the bath": 3.2, "stiffer wall plates at two bed windows": 7.4}      # shell study; bath frame of glass fibre 50 x 16; bed plates 300 x 160 x 5 steel with folded edges instead of flat ones; ASSUMED
 SHELL = dict(bed=1600.0, bed_strip=1900.0, bath=1600.0)       # N a bolt, allowed pull 40 and 35 mm from the edge, SIMULATED by the shell study, not reviewed: beds bolts 250 mm apart, plates 80 x 250 x 5, the higher figure with a solid strip in the hole's lower edge; bath 200 mm apart, plate and strip
 TONGUE = dict(wide=50.0, t=5.0, arm=8.0, limit=205.0)         # stainless hook tongue behind the plate, mm, MPa
 WIND = dict(area=0.44, drag=1.5)                              # gate4/loading-plan, for 8 ft
 FOOT = (0.30, 0.60, 0.004)                                    # m, aluminium plate under both rails (0.51 wide), and its thickness
 POST = dict(od=38.0, wall=6.4, pull=1100.0, span=0.80)        # mm; two wall sockets this far apart, m; a hand that catches 150 kg pulls with up to 74% of body weight, SOURCED for a rung
-KG = {"arms with pivots, steel in glass-fibre sleeves": 0.9, "two holds against lifting on each arm": 0.4, "foot plate, hinged": 2.2, "two pull-out feet with pins, collars on the rails": 1.3, "two pegs": 0.5, "post": 1.1}; WALL_KG = {"two wall plates, inserts, stiffening": 1.1, "two grab bars inside": 0.7, "two sockets for the post": 0.5}      # ASSUMED from sizes
+KG = {"arms with pivots, steel in glass-fibre sleeves": 1.8, "two holds against lifting on each arm": 0.4, "foot plate, hinged": 2.2, "two pull-out feet with pins, collars on the rails": 1.3, "two pegs": 0.5, "post": 1.1, "board under the foot plate": 2.5}; WALL_KG = {"two wall plates, inserts, stiffening": 1.1, "two grab bars inside": 0.7, "two sockets for the post": 0.5}      # ASSUMED from sizes
 
 
 def reach(way, long=False): return WAY[way]["length"] - TOP + (LONG if long else 0.0)      # pivot to foot, m
@@ -82,6 +82,21 @@ def pivots(way):
     """One wall plate, N. Person on the top rung, worse side: all weight on the pivots, none on the foot. Bolts: two rows; the upper row takes the pull of the weight's lever and the pull outward."""
     load = PERSON * G * HARD; v = load * WORSE; h = load * PULL * WORSE; row = v * OFF / PLATE["rows"] + h; pull = row / 2; shear = v / PLATE["bolts"]
     z = TONGUE["wide"] * TONGUE["t"] ** 2 / 6; return dict(load_n=round(load), down_n=round(v), out_or_in_n=round(h), upper_row_n=round(row), pull_per_bolt_n=round(pull), shear_per_bolt_n=round(shear), insert_factor=round(PLATE["insert"] / (pull + shear), 2), tongue_factor=round(TONGUE["limit"] / (row * TONGUE["arm"] / z), 1))
+
+
+def bed_plate(t=5.0, high=80.0):
+    """Upper half of a flat bed plate between its two bolts 250 mm apart, hook 100 mm from one: bending, MPa."""
+    return round(pivots("bed")["upper_row_n"] * 100 * 150 / 250 / (high * t * t / 6))
+
+
+def bath_bar(t=16.0, high=50.0):
+    """Upper bar of the bath frame, simply on its outer bolts' side: largest bending under a hook between the bolts at 100 and 300 mm, MPa and times to breaking."""
+    r, b = bath(), BATH; m = r["pull_per_bolt_n"] * (max(b["upper"]) - b["hook"]) * 1000; s = m / (high * t * t / 6); return round(s), round(RAIL["limit"] / s, 1)
+
+
+def lower_row():
+    """Beds: the holds pull a plate up when somebody on the lowest rung pushes along the wall and the foot slides: that uplift, and the pull on the harder bolt of the lower row, N."""
+    up = lowest_rung("bed", ANGLE[1])[0] + shove(); return up, round(up * OFF / PLATE["rows"] * 0.6)
 
 
 def edge():
@@ -138,8 +153,8 @@ def lowest_rung(way, angle=None, long=False):
 
 
 def shove(way="bed", wide=0.45):
-    """The same person pushes along the wall, 1 m below the pivots, foot not held: one pivot up, one down, N."""
-    return round(PERSON * G * HARD * PULL * 1.0 / wide)
+    """The same person pushes along the wall, 1.9 m below the pivots, on the lowest rung, foot not held: one pivot up, one down, N."""
+    return round(PERSON * G * HARD * PULL * 1.9 / wide)
 
 
 def plate_mpa():
@@ -188,7 +203,7 @@ def slide_slope(way): return round(90 - lean(way)[0], 1)       # degrees: the fo
 
 
 # length of glass fibre in between, m, metal rungs taken off; tubes side by side
-PLACES = (("bed ladder, hooks to the ground", 1.88, 2), ("bed ladder, hooks to a hand 0.9 m up", 1.20, 2), ("bath ladder, wall to a hand on the rail, over two arms and two legs", 0.18, 4), ("door steps, hook to a hand on the rail, over 0.5 m of two side pieces", 0.50, 2))
+PLACES = (("bed ladder, hooks to the ground", 1.88, 2), ("bed ladder, hooks to a hand 1.5 m up", 0.60, 2), ("bath ladder, wall to a hand on the rail, over two arms and two legs", 0.18, 4), ("door steps, hook to a hand on the rail, over 0.5 m of two side pieces", 0.50, 2))
 
 
 def rows():
@@ -196,7 +211,7 @@ def rows():
     r += [(f"bed, feet {'out' if l else 'in'}", "sill to ground, least / most / most on a wet lawn, m", " / ".join(f"{x:.2f}" for x in (*tape("bed", l), tape("bed", l, 0.05)[1]))) for l in (False, True)]
     r += [(f"bed, ground {g:+.2f} m, feet {'out' if l else 'in'}", "angle / foot from the pivot / last step, m", " / ".join(map(str, (*lean("bed", g, l), last_step("bed", g, l))))) for g, l in ((0.15, False), (0.0, False), (-0.15, True), (-0.20, True))]
     r += [("bed", "foot from the wall, right in both settings, m", " / ".join(f"{x:.2f}" for x in foot_range())), ("bed", "foot sinks until the ladder hangs: feet in on level ground / feet out at the wet limit, m", f"{reach('bed') - 2.127:.2f} / {reach('bed', True) - tape('bed', True, 0.05)[1] + 0.10:.2f}"), ("bed", "one foot out, one in: tilt sideways, degrees", round(math.degrees(math.asin(LONG / 0.45))))]
-    r += [("inserts at the hole's edge", k, x) for k, x in edge().items()]
+    r += [("inserts at the hole's edge", k, x) for k, x in edge().items()] + [("bed plate, flat, 5 / 8 / 10 mm", "bending, MPa", " / ".join(str(bed_plate(t)) for t in (5., 8., 10.))), ("bath frame, upper bar", "bending, MPa / times to breaking", " / ".join(map(str, bath_bar()))), ("bed, foot slides", "plate pulled up / harder bolt of the lower row, N", " / ".join(map(str, lower_row())))]
     r += [("rung", "bending, MPa / times to yield", " / ".join(map(str, rung())))] + [(f"{n}", "ohm in dirty salty water / in rain; mA through a person at 122 V", f"{leak(l, k):,.0f} / {leak(l, k, 'rain'):,.0f}; {shock(l, k)} / {shock(l, k, 'rain')}") for n, l, k in PLACES]
     r += [("pull-out foot", "bending / pin bearing, MPa / times to breaking", " / ".join(map(str, pull_out()))), ("beds, upright instead", "each hook pulls, each leg pushes, N", upright_bed()), ("bed, wall plate", "lower edge above the deck's angle, m", round(WAY["bed"]["sill"] - WAY["bed"]["below"] - PLATE["rows"] / 2 - PLATE["edge"] - DECK, 3))]
     r += [(f"person of {p} kg", "worse plate down / worst rail at 60 degrees, N and MPa", f"{pivots('bed')['down_n'] * p / PERSON:.0f} / {bend('bed', ANGLE[0])['rail_mpa'] * p / PERSON:.0f}") for p in (45, 150)]
