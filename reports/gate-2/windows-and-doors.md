@@ -6,14 +6,14 @@
 
 | Opening | Choice | Inside pane | Weight | Against the weight list | Heat loss, W/m²K |
 | --- | --- | --- | --- | --- | --- |
-| Garden window, fixed | bought: [Alpen Zenith ZR-6](https://www.thinkalpen.com/zenith-residential-windows), glass fibre, thin triple glass | laminated | 80 kg | +1 | 0.78 |
+| Garden window, fixed | bought: [Alpen Zenith ZR-6](https://www.thinkalpen.com/zenith-residential-windows), glass fibre, thin triple glass, outer pane 3.9 mm | laminated | 84 kg | +5 | 0.78 |
 | Kitchen window, fixed | the same maker, with a breathing tube | laminated | 16 kg | -1 | 0.88 |
 | Both bed windows | **our own frame**, bought triple glass, side hinged, one push | laminated | 30 kg each | +6 each | 1.09 |
 | Bath window | the same frame | tempered | 25 kg | 0 | 1.10 |
 | Rear glass door | **our own frame**, bought triple glass, push bar, three latches | tempered | 44 kg | 0 | 1.02 |
 | Front door | **our own**, a flat foam leaf with push bar, three latches | none | 33 kg | +5 | not calculated |
 
-**Windows and rear door together 226 kg (212 to 245), 11 kg over the weight list** (CALCULATED; frame weights of bought products are ASSUMED, no maker publishes them). **Average heat loss 0.95 with the breathing tube, over the 0.9 asked:** our own frames cost warmth. With the bought rear door it would be about 0.90 and 14 kg more.
+**Windows and rear door together 230 kg (216 to 250), 15 kg over the weight list** (CALCULATED; frame weights of bought products are ASSUMED, no maker publishes them). **Average heat loss 0.95 with the breathing tube, over the 0.9 asked:** our own frames cost warmth. With the bought rear door it would be about 0.90 and 14 kg more.
 
 **One more lighter way:** a tempered instead of laminated inside pane at the garden window saves 18 kg. If it breaks: the pieces are small and dull but fall on whoever sits or works beside it, and into the plants, whose food must then be thrown away; the thin middle pane may leave sharp pieces. For people on the road nothing changes, because the outside pane is tempered either way and drops small pieces when a stone breaks it. My advice: keep laminated unless the last 18 kg are needed.
 
@@ -119,23 +119,36 @@ Checked by reading and by a plan-view sum (`sim/windows/clash.md`, CALCULATED): 
 
 Left out: soft seals, screw heads, cables, ice, the open leaf against ground panels, straps, truck and steps. Latch sizes are ASSUMED. A sample must show it.
 
-## Are the garden's two wind factors on the safe side?
+## Is the garden's wind factor high enough?
 
-**Yes for our window, with one exception.** The likely pull is 0.9 to 1.25 of the rule's wind (we took 1.3), the likely push 1.0 (we took 1.2). Only a truck that overtakes almost within reach, in a full head wind, gives more: about 1.5. Then the glass still holds twice that in cold or thin air (limits 1.60 to 1.70 with the real weight of the air), but with nothing to spare. **So no cure is needed now.** Sums: `sim/windows/side-wind.md`, CALCULATED.
+**No, 1.3 outwards was too low beside a truck. The outer pane becomes 3.9 instead of 3.2 mm: 4 kg more, 84 kg.** That the maker offers it is ASSUMED. Sums: `sim/windows/side-wind.md`, CALCULATED; a separate reviewer checked the first version, found that the worst cases had not been added up, and is answered below. The version with the new pane was not reviewed again.
+
+| Case, as a share of the rule's wind pressure | Pull or push | Twice the strength holds up to: new pane | old pane |
+| --- | --- | --- | --- |
+| Road, 105 km/h and 20 m/s head wind | pull 0.9 to 1.2 | 1.5 to 2.2 | 1.4 to 1.9 |
+| A truck overtakes a lane apart in that wind | pull **1.5** | the same: enough, at -30 °C just | **not enough** at -20 °C and colder, nor at 3,300 m |
+| A truck overtakes within 0.8 m in that wind | pull **1.8** | **not enough below about 0 °C**, there 1.7 to 1.9 times | not enough, 1.6 to 1.9 times |
+| Parked, 45 m/s straight on the window | push 1.0 | 1.2 to 2.7 | 0.9 to 2.5 |
+| The same with a window left open on the far side | push 1.45 | not enough in frost, 1.7 to 1.9 times | not enough, 1.3 to 1.5 times |
+
+In no case here does the sum say that the glass breaks. What is lost is part of the double strength that SAF-08 asks.
+
+**For the towing guide and the storm card (their owners decide):** in strong wind let trucks pass at a full lane's distance; all windows shut before a storm.
 
 | Source | Shape, and how far it is ours | What it says (share of the wind's pressure) |
 | --- | --- | --- |
 | [Building code EN 1991-1-4](https://structuraldynamics.ulb.be/DOS/en.1991.1.4.2005.pdf), table 7.1 | Sharp-edged boxes on the ground, any wind up to 45° from the wall. Like the house when parked; no gap below, no truck ahead | Pull 1.2 (small parts 1.4) on the first 0.5 m behind the edge, 0.8 (1.1) up to 2.4 m, 0.5 behind that. Push 0.8 (1.0) |
-| [Test house at Silsoe](https://eprints.soton.ac.uk/493315/1/06-Four_page_paper_for_WES2024_-_CorrectTemplate.pdf), 6 m cube, real size, MEASURED | Sharp box, one side wall, one-hour mean at one place, wind along the wall. Shorter than ours, on the ground | Pull 0.70, 0.84 or 0.98, depending on which still pressure one counts from |
-| [Lorry box, model 1:6](https://eprints.soton.ac.uk/461214/1/347729.pdf), MEASURED | Sharp box behind a cab, no side wind. **The nearest to ours in front, but seen on the roof, not the side** | The torn-off air lies down again 0.15 to 0.23 m behind the edge, 0.9 to 1.4 m at real size. Our glass begins at 1.67 m |
-| [Trains that meet](https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/3982/DOT-FRA-ORD-99-11.pdf), side windows, partly MEASURED | Long box, 0.76 to 1.0 m apart, closer than two road lanes | Swing 0.4 to 0.8 at the windows; 0.3 from a blunt nose at 1.0 m |
+| [Test house at Silsoe](https://eprints.soton.ac.uk/493315/1/06-Four_page_paper_for_WES2024_-_CorrectTemplate.pdf), 6 m cube, real size, MEASURED | Sharp box, one place on the side wall, one-hour mean. Shorter than ours, on the ground | Pull 0.70, 0.84 or 0.98, depending on which still pressure one counts from |
+| [Lorry box, model 1:6](https://eprints.soton.ac.uk/461214/1/347729.pdf), MEASURED | Sharp box behind a cab, no side wind. **Nearest to ours in front, but seen on the roof, not the side** | The torn-off air lies down again 0.9 to 1.4 m behind the edge at real size. Our glass begins at 1.67 m |
+| [Trains that meet](https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/3982/DOT-FRA-ORD-99-11.pdf), partly MEASURED | Long box, 0.76 m apart, closer than two road lanes | Swing 0.4 to 0.8 at the windows; two thirds of it pull, as the report assumes. 0.3 from a blunt nose, given for people 1.0 m beside the track |
 | [Car beside a truck](https://www.sciencedirect.com/science/article/pii/S2950601826000102), model 1:16, MEASURED | A car, not a box; wind straight from the side | The side towards the truck goes from 0.06 push to 0.83 pull |
 
-Five more papers on lorries, containers and trains show the sides only as pictures, which could not be read here. **No source has our shape:** the step of the neck, the bed box 2.4 m ahead, the open space below.
+Five more papers on lorries, containers and trains show the sides only as pictures, which could not be read here. **No source has our shape:** the step of the neck, the bed box 2.4 m ahead, the open space below. A wind simulation of our own shape is still wanted before the glass is ordered.
 
-- **Counted on top:** pressure inside the house, 0.2 out and 0.3 in, from memory of the same code, only with all windows shut. A window left open at a bad place changes this; the contacts must say so.
-- **Air:** cold air at the sea is 9% heavier than the older sum took, thin air at 2,600 m 23 to 29% lighter. Inwards, in hard frost at the sea, the limit is therefore 1.12, not 1.22: still above the 1.01 of a 45 m/s storm.
-- **If the wind simulation finds more than 1.6:** first a line in the towing guide (keep a lane from trucks in strong wind); then an outer pane of 3.9 instead of 3.2 mm, about 5 kg, not worked out. A bar in the middle costs light and a new frame.
+- **Cures compared:** outer pane 3.9 mm, 4 kg: chosen. Outer pane 4.8 mm, 9 kg: holds 1.8 down to -20 °C. Both inner sheets thicker too, 12 kg: holds 1.8 everywhere, the way to go if the simulation finds more. A bar in the middle costs light and a new frame, not worked out.
+- **Counted on top:** pressure inside the house, 0.2 out and 0.3 in, with windows shut.
+- **Air:** the older sum took the same air everywhere. Cold air at the sea is 9 to 18% heavier, thin air at 2,600 m 23 to 26% lighter.
+- **Not settled:** SAF-08 does not say whether its 20 m/s is a gust or a mean wind. Taken as a gust here. If it is a mean, everything on the road grows by about a third, and this glass is too thin for the truck cases.
 
 ## The windows in the newest plan
 
@@ -172,22 +185,22 @@ Also old in the plan: 36 kg of screens closed by hand (now 20), a ladder at the 
 | Bath | 4,450 | 3,800 | 3,100 |
 | Rear door | over 4,900 | 4,800 | 3,500 |
 
-- **So order the garden and bed glass sealed at about 1,600 m.** The likely maker works near that height (ASSUMED, to be asked). Then twice the wind holds up to 2,600 m above the sea in the garden and 3,700 at the beds, and still at sea level in frost, where the garden is just at the limit (64 of 65 MPa). **Above 2,600 m the garden window has less than SAF-08 asks,** but more than the wind itself. The first version of this report gave higher limits, because it took the glued sheets as loose; stiff glue pushes more onto the outer pane.
+- **So order the garden and bed glass sealed at about 1,600 m.** The likely maker works near that height (ASSUMED, to be asked). Then twice the wind holds up to 2,800 m above the sea in the garden and 3,700 at the beds, and still at sea level in frost (54 of 65 MPa in the garden). **Above 2,800 m the garden window has less than SAF-08 asks,** but more than the wind itself. The first version of this report gave higher limits, because it took the glued sheets as loose; stiff glue pushes more onto the outer pane.
 - **Breathing tubes** let the pressure even out, but the argon leaves and air takes its place: the glass goes from 0.69 to 0.92 W/m²K. In all six openings that costs 38 W at -10 °C and lifts the average to 1.11; in the kitchen window alone 2 W. **So: a tube in the kitchen window only,** the others sealed. **No tube in the garden window:** in steady wind the gas would follow and the outer pane would carry nearly all, 1.1 times the road wind. For a home high in the mountains have the glass sealed up there instead. The kitchen's outer pane has 3.6 times alone. Whether a thin tube breathes fast enough for a quick climb is a question for the maker, and so is damp getting in over the years.
 - **Conditions of the order:** all strong panes tempered, the laminated ones too.
 - **Wind on the road** (49 m/s): SAF-08 asks for twice the strength, and glass counts as a panel (coordinator, 2026-12-25). **On paper every pane has it:**
 
 | | Wind factor outwards | Times stronger than the road wind | Factor at which 2 is reached |
 | --- | --- | --- | --- |
-| Garden | 1.3 | **3.0** | 1.95 |
+| Garden | 1.55 | **2.8** | 2.20 |
 | Rear door | 1.4 | **2.5** | 1.85 |
 | Bath | 1.7, upper 2.5 | 3.3, upper 2.5 | 3.55 |
 | Beds | 1.7, upper 2.5 | 5.1, upper 4.0 | 5.45 |
 | Kitchen | 1.3 | 7.3 | 5.80 |
 
-  The wind factors come from the latch study, from memory of a building code: ASSUMED. Inwards it is 1.2. **The garden window is just enough on paper, with an assumed wind factor:** sealed at 1,600 m, anywhere between the sea in frost and 2,600 m, twice the strength is used up at a factor of 1.30 outwards and 1.22 inwards. The factors have since been held against published pressures, see "Are the garden's two wind factors on the safe side?"; **a wind simulation of our own shape is still wanted before the glass is ordered.** The rear door has 1.85. The stress comes from a whole-plate sum that also sees corners and edges; it replaces a one-term formula that gave the garden 4.9. The garden pane bulges about 16 mm. Not covered: how the maker's frame holds its glass, a gas seal that fails (then the garden's outer pane has 1.1 times, the rear door's 1.6), and whether the thin middle pane moves freely, which the maker must say.
+  The wind factors come from the latch study, from memory of a building code: ASSUMED. Inwards it is 1.2. **The garden's factor outwards is now 1.55, from published pressures, with a thicker outer pane;** see "Is the garden's wind factor high enough?". Sealed at 1,600 m, anywhere between the sea in frost and 2,600 m, twice the strength is used up at 1.63 outwards and 1.54 inwards. The rear door has 1.85. The stress comes from a whole-plate sum that also sees corners and edges; it replaces a one-term formula that gave the garden 4.9. The garden pane bulges about 16 mm. Not covered: how the maker's frame holds its glass, a gas seal that fails (then the garden's outer pane has 1.3 times, the rear door's 1.6), and whether the thin middle pane moves freely, which the maker must say.
 - **Shaking:** no maker publishes anything for a house on wheels. VT-24 is still needed.
-- **Sun:** 0.49 of the sun gets through the whole garden window, close to the 0.50 of the brief; 0.41 at beds and bath, 0.44 at the rear door.
+- **Sun:** 0.48 of the sun gets through the whole garden window, close to the 0.50 of the brief; 0.41 at beds and bath, 0.44 at the rear door.
 - **Rear door lock:** it must open by its bar without a tool, since it is the way out in a kitchen fire. A [30 in push bar](https://www.zoro.com/adams-rite-narrow-stile-rim-exit-device-for-aluminum-applications-30-in-dark-bronze-anodized-aluminum-8802-30/i/G216469452/) costs $391 but latches at one point and is made for aluminium doors. So: the same bar, flap and three latches as the escape windows. The summer screen is screwed to the leaf and opens with it.
 - **Way through the rear door:** about 560 x 1,780 mm, 493 at the height of the bar.
 - **Reserve:** the bought [Cascadia Universal outswing door](https://www.phius.org/products/d-100212), 58 kg, 0.82 W/m²K. Its rating of 1,915 Pa is **less than the road wind,** 0.92 times, so it is a reserve only with the maker's word for more.

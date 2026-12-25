@@ -5,10 +5,10 @@
 ## Windows, rear glass door and front door (2026-12-25)
 
 - **Chosen, provisional (DEC-049):** garden and kitchen window bought, fixed, thin triple glass (Alpen); bath and bed windows, rear glass door and front door in our own frames of glass-fibre sheet and foam around bought glass. No public page confirms a window that is side hinged, meets the escape rule and stays dry. A bought rear door (Cascadia) is only a reserve: 14 kg heavier and rated below the road wind.
-- **Weight:** 226 kg (212 to 245) for windows and rear door, 11 over the weight list; front door 33, 5 over. Weights of bought frames are ASSUMED.
+- **Weight:** 230 kg (216 to 250) for windows and rear door, 15 over the weight list; front door 33, 5 over. Weights of bought frames are ASSUMED.
 - **Heat:** 0.95 W/m²K on average against 0.9 asked: missed. Coldest spot of our frame 15.5 °C, dry (SIMULATED).
-- **Glass:** laminated at beds, garden and kitchen, tempered at bath and rear door. On paper every pane has at least 2.5 times the road wind, 2 asked, with ASSUMED wind factors. The garden glass is just enough on paper, wind factor assumed: between sea level and 2,600 m twice the strength is used up at a factor of 1.30 outwards, 1.22 inwards.
-- **Mountain passes:** the kitchen window needs a breathing tube; garden and bed glass should be sealed at about 1,600 m. Above 2,600 m the garden window holds the road wind, but not twice.
+- **Glass:** laminated at beds, garden and kitchen, tempered at bath and rear door. On paper every pane has at least 2.5 times the road wind, 2 asked, with wind factors ASSUMED, the garden's from published pressures. That one was too low beside an overtaking truck, so its outer pane is now 3.9 mm (4 kg more). A truck within 0.8 m in strong head wind and frost still leaves 1.7 to 1.9 times instead of 2; a wind simulation is wanted before the glass is ordered.
+- **Mountain passes:** the kitchen window needs a breathing tube; garden and bed glass should be sealed at about 1,600 m. Above 2,800 m the garden window holds the road wind, but not twice.
 - **Sun on hot drives:** reflecting mats inside halve it (1.3 kg); 7% needs rollers that stand the road wind, untried.
 - **Bed windows and doors:** one agreed design on paper: three latches of 6.7 kN with own cables, three hinges, flap; no catch, no lock outside. Nothing built, push at the bar not measured. A red handle frees a jammed bed window; second person outside after about 62 s, 60 asked. **SYS-011 stays not met:** planned ways out, not shown ones.
 - **Checked:** by four separate reviewers, 12, 8, 7 and 7 findings acted on, the glass calculated anew by the second; carbon strips and front door latches came after that.

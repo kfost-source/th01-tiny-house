@@ -7,20 +7,21 @@ CALCULATED from `windows.yaml`; labels of the inputs stand there. Heat through o
 
 | Opening | Hole, mm | Glass seen, mm | Frame | Glass | Glass, kg | Frame, kg | Hardware, kg | All, kg | Weight list, kg | Change, kg | U, whole | Sun let in, whole |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| garden | 1,850 x 1,500 | 1,696 x 1,346 | bought fixed | triple laminated | 63 | 17 | 0.0 | 80 (75 to 86) | 79 | +1 | 0.78 | 0.49 |
+| garden | 1,850 x 1,500 | 1,696 x 1,346 | bought fixed | triple laminated 3.9 | 67 | 17 | 0.0 | 84 (79 to 90) | 79 | +5 | 0.78 | 0.48 |
 | kitchen | 586 x 860 | 432 x 706 | bought fixed | triple laminated | 9 | 7 | 0.0 | 16 (14 to 19) | 17 | -1 | 0.88 | 0.37 |
 | bath | 660 x 1,160 | 520 x 1,020 | own frame | triple tempered | 11 | 10 | 3.9 | 25 (23 to 27) | 25 | -0 | 1.10 | 0.41 |
 | bed, sun | 950 x 800 | 810 x 660 | own frame | triple laminated | 16 | 9 | 5.3 | 30 (29 to 33) | 25 | +6 | 1.09 | 0.41 |
 | bed, door | 950 x 800 | 810 x 660 | own frame | triple laminated | 16 | 9 | 5.3 | 30 (29 to 33) | 25 | +6 | 1.09 | 0.41 |
 | rear door | 760 x 1,930 | 620 x 1,790 | own door | triple tempered | 22 | 15 | 6.6 | 44 (42 to 47) | 45 | -0 | 1.02 | 0.44 |
-| **all six** |  | 5.30 m² |  |  | 137 | 68 | 21 | **226** (212 to 245) | 215 | **+11** (-3 to +31) | **0.94** |  |
+| **all six** |  | 5.30 m² |  |  | 141 | 68 | 21 | **230** (216 to 250) | 215 | **+15** (+1 to +35) | **0.94** |  |
 
 Not chosen:
 
 | Option | Frame | Glass | All, kg | Weight list, kg | Change, kg | U, whole | Sun let in, whole |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | garden, tempered instead of laminated | bought fixed | triple tempered | 61 (56 to 67) | 79 | -18 | 0.78 | 0.49 |
-| garden, own frame | own fixed | triple laminated | 80 (79 to 81) | 79 | +1 | 0.84 | 0.49 |
+| garden, own frame | own fixed | triple laminated 3.9 | 84 (83 to 85) | 79 | +5 | 0.84 | 0.49 |
+| garden, thinner outer pane, 3.2 mm | bought fixed | triple laminated | 80 (75 to 86) | 79 | +1 | 0.78 | 0.49 |
 | bed, tempered instead of laminated | own frame | triple tempered | 26 (24 to 28) | 25 | +1 | 1.09 | 0.41 |
 | bath, laminated inside | own frame | triple laminated | 29 (28 to 32) | 25 | +4 | 1.10 | 0.41 |
 | bed, vacuum glass alone in our frame | own frame | vacuum | 26 (25 to 29) | 25 | +2 | 0.99 | 0.35 |
@@ -55,7 +56,7 @@ Rear door with the push bar in the way, door at 90°: 493 mm at the bar's height
 
 | Opening | Factor outwards | Pull, Pa | Outer / inner pane, MPa | Times stronger | 2 times (SAF-08) | Factor at which 2 is reached | Times stronger in the upper case |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| garden | 1.3 | 1,927 | 22 / 20 | 3.0 | yes | 1.95 |  |
+| garden | 1.55 | 2,298 | 23 / 20 | 2.8 | yes | 2.20 |  |
 | kitchen | 1.3 | 1,927 | 9 / 5 | 7.3 | yes | 5.80 |  |
 | bath | 1.7 | 2,520 | 20 / 18 | 3.3 | yes | 3.55 | 2.5 at 2.5 |
 | bed, sun | 1.7 | 2,520 | 13 / 11 | 5.1 | yes | 5.45 | 4.0 at 2.5 |
@@ -64,9 +65,9 @@ Rear door with the push bar in the way, door at 90°: 493 mm at the bar's height
 
 Reserve rear door, bought: rating 1,915 Pa, 0.92 times the wind.
 
-The outer pane alone, if a seal leaks or a tube lets the gas follow the wind: garden 1.1, kitchen 3.6, bath 2.2, bed, sun 2.7, bed, door 2.7, rear door 1.6 times.
+The outer pane alone, if a seal leaks or a tube lets the gas follow the wind: garden 1.3, kitchen 3.6, bath 2.2, bed, sun 2.7, bed, door 2.7, rear door 1.6 times.
 
-Glass sealed at 1,600 m, anywhere from sea level (gas 30 K colder) to 2,600 m (20 K warmer): the wind factor that uses up twice the strength, outwards / inwards: garden 1.30 / 1.22, kitchen 4.55 / 3.15, bath 3.26 / 3.07, bed, sun 3.12 / 2.87, bed, door 3.12 / 2.87, rear door 2.22 / 2.13.
+Glass sealed at 1,600 m, anywhere from sea level (gas 30 K colder) to 2,600 m (20 K warmer): the wind factor that uses up twice the strength, outwards / inwards: garden 1.63 / 1.54, kitchen 4.55 / 3.15, bath 3.26 / 3.07, bed, sun 3.12 / 2.87, bed, door 3.12 / 2.87, rear door 2.22 / 2.13.
 
 ## Leaf with a latch or hinge open
 
@@ -85,7 +86,7 @@ The gas between sealed panes pushes them apart when the house climbs. Highest cl
 
 | Opening | Parked, calm | With the road wind | With twice the road wind | Sealed at 1,600 m: height above sea with twice the road wind | the same glass at sea level, 30 K colder, calm / twice the wind, MPa |
 | --- | --- | --- | --- | --- | --- |
-| garden | 4,950 (4,950) | 4,250 (3,750) | 1,600 (1,050) | 3,100 (2,600) | 9 / 64 |
+| garden | 4,950 (4,950) | 4,750 (4,250) | 1,800 (1,250) | 3,300 (2,800) | 9 / 54 |
 | kitchen | 3,350 (2,750) | 3,100 (2,500) | 2,800 (2,200) | 4,550 (3,950) | 47 / 52 |
 | bath | 4,950 (4,450) | 4,400 (3,800) | 3,650 (3,100) | 5,200 (4,700) | 25 / 43 |
 | bed, sun | 3,600 (3,050) | 3,150 (2,600) | 2,650 (2,150) | 4,250 (3,700) | 31 / 43 |
@@ -100,10 +101,10 @@ With air in place of argon the triple glass goes from 0.69 to 0.92 W/m²K. Tubes
 
 | Garden window and skylight | Sun let in at noon, W | Share | Weight, kg |
 | --- | --- | --- | --- |
-| nothing | 1,301 | 100% | 0.0 |
-| reflecting mats inside | 669 | 51% | 1.3 |
+| nothing | 1,294 | 100% | 0.0 |
+| reflecting mats inside | 669 | 52% | 1.3 |
 | panels outside the garden, mat inside the skylight | 439 | 34% | 8.6 |
-| our outside rollers down | 182 | 14% | 0.3 |
+| our outside rollers down | 181 | 14% | 0.3 |
 | rollers down and mats inside | 94 | 7% | 1.6 |
 
 ## Price, USD

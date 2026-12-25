@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Garden window: outer pane 3.9 instead of 3.2 mm, because published pressures beside an overtaking truck are above the assumed ones (`sim/windows/side_wind.py`); windows checked against the newest plan of the shorter gooseneck.
 - Windows and doors chosen on paper (DEC-049, provisional): garden and kitchen window bought, three escape windows and both doors in our own frames, with weights against the list, whole-plate glass sums, one agreed latch design, a check of what collides when a window opens, drawing, parts list and questions for the makers (`reports/gate-2/windows-and-doors.md`, `sim/windows/`). No shared number changed.
 - Handbook: on battery nobody sleeps in the house when frost is forecast; the battery limits of -10 and 0 °C are withdrawn. Card 10 says when not to set off.
 - Handbook read as a whole and corrected; new card 10 for the cab, swaying house and burst tyre; battery alarm at 30% on card 4; word list; ground panels stay packed. What would make one person enough on moving day (`reports/gate-4/one-person.md`). Loading plan with the newest window ladders.

@@ -60,7 +60,7 @@ class Plate:
 
 def table():
     import windows as W
-    want = sorted({(*W.pane(p), t) for p in W.PICK.values() for _, t in W.builds(p, 0) + W.builds(p, 1)})
+    want = sorted({(*W.pane(p), t) for p in (*W.PICK.values(), ("garden", *W.C["others"]["garden, thinner outer pane, 3.2 mm"][1:])) for _, t in W.builds(p, 0) + W.builds(p, 1)})
     for a, b, t in want:
         p = Plate(a / 1e3, b / 1e3, t / 1e3)
         for q in PRESSURES:
