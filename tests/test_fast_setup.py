@@ -9,16 +9,17 @@ SAFETY = {"S00", "S01", "S02", "S03", "S04", "S05", "S06", "S07", "S08", "S18", 
 likely = lambda c=fast.ALL: {i: fast.minutes(i, c)[1] for i in fast.STEPS}
 
 @pytest.mark.parametrize("people", [1, 2])
-@pytest.mark.parametrize("anchors", [0, 4, 6])
+@pytest.mark.parametrize("windy", [False, True])
 @pytest.mark.parametrize("changes", [(), fast.BEST, fast.ALL])
-def test_safety_comes_before_going_in(people, anchors, changes):
-    out = fast.schedule(likely(changes), people, anchors); inside = fast.clocks(out)["enter"]; assert ("S11" in out) == (anchors > 0)
-    assert all(out[i][1] <= inside for i in SAFETY | ({"S11"} if anchors else set()))
+def test_safety_comes_before_going_in(people, windy, changes):
+    out = fast.schedule(likely(changes), people, windy); inside = fast.clocks(out, windy)["enter"]
+    assert fast.F["anchors"]["number"] == 10 and out["S11"][1] <= fast.clocks(out, windy)["night"], "SAF-17: ten anchors, every night"
+    assert all(out[i][1] <= inside for i in SAFETY | ({"S11"} if windy else set()))
     assert all(out[i][0] >= inside for i in ("S09", "S10", "S12", "S13", "S16", "S14", "S23", "S25", "S26"))
     first = min(out[i][0] for i in fast.INSIDE)
     assert first >= out["S18"][1] + 10, "SAF-23: ten minutes of airing after the engine"
     assert first >= max(out[i][1] for i in ("S03", "S04", "S05", "S21")), "legs, steps and meter before the first foot inside"
-    if anchors: assert first >= out["S11"][1], "anchors before the first foot inside"
+    if windy: assert first >= out["S11"][1], "anchors before the first foot inside"
     for i in ("S02", "S18"): assert not [k for k, (a, b, _) in out.items() if k != i and a < out[i][1] - 1e-9 and b > out[i][0] + 1e-9], "nobody works at the house while it or the truck moves"
     assert out["S07"][0] >= max(out[i][1] for i in ("S18", "S05", "S06")), "vents are looked at last"
     assert out["S26"][0] >= max(out["S19"][1], out["S09"][1] + 20) and out["S22"][0] >= out["S26"][1] + 19, "garden refilled after Home mode, from a full tank, before the hose goes"
