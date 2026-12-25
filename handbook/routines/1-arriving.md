@@ -27,7 +27,7 @@
 - [ ] Water heater's breaker on only when its tank is full. No shower or hot water until the green lamp is lit.† <!-- SAF-12, SAF-34, M-48 -->
 - [ ] Drinking water from the truck inside.† <!-- M-42 -->
 - [ ] Phone works? If not, leave no pet alone.* <!-- controls -->
-- [ ] 86 °F (30 °C) or more forecast: fuelled vehicle or shelter within 10 minutes on foot, a gallon (4 L) of water each, a way to call. **-4 °F (-20 °C) or less: sleep elsewhere.*** <!-- SAF-43, climate, SYS-006 -->
+- [ ] 86 °F (30 °C) or more forecast: fuelled vehicle or shelter within 10 minutes on foot, a gallon (4 L) of water each, a way to call. **Frost: sleep only above your line on [card 4](../cards/4-heating-lost.md): both climate units and shore power 5 °F (-15 °C), on battery 14 °F (-10 °C).*** <!-- SAF-43, climate, SYS-006 -->
 - [ ] Read the emergency cards aloud. Knob to Home. <!-- NO RULE, controls -->
 
 ## 3. Next day
