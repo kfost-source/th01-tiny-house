@@ -112,4 +112,4 @@ def test_smallest_garden():
 def test_mushroom_box():
     sys.path.insert(0, str(ROOT / "garden")); import mushroom_box as m, smallest_garden as g; text = (ROOT / "garden/mushroom-box.md").read_text(encoding="utf-8"); f = m.food()
     assert f"{f['low']:.0f} to {f['high']:.0f} g a day" in text and f"{f['low_moves']:.0f} to {f['high_moves']:.0f} g a day on average" in text and g.BOX["exp"] == round(f["mid"])
-    a = m.air(); assert f"{a['whole_door']:.0f} L/s" in text and m.fan_w(a["fan"]) < 5
+    a = m.air(); assert f"{a['whole_door']:.0f} L/s" in text and f"fan for {a['fan']:.1f} L/s" in text and f"Fan {m.fan_w(a['fan']):.0f} W" in text

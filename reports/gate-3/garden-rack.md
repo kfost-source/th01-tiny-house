@@ -127,6 +127,8 @@ Hand sums; twist and loads in two directions at once are not checked. A rung joi
 | Wall, vine gutter | 155 N |
 | Wall, top rail of the vines | 166 N |
 
+**The two leaves in front of the high shelves may hang on the shelves' end frames** (question of the interior thread; 472 x 1,049 mm each, about 5 kg with their frame). By hand, not reviewed: wall pull 890 to about 1,080 N, up or down 564 to about 675; the weakest joint keeps a margin of over 4. That uses up the targets below: 1.1 and 0.7 kN. **Limits:** 5 kg in all, frame plates bolted to the front uprights near the rungs, leaves latched on the road, nobody leans on an open leaf. The frame needs a foot rail across. The front's large leaves, 30 kg, stay off the rack.
+
 Nobody has shown that wall or floor hold this. **First targets for the shell study, rounded up: 1.5 kN pull in the floor; 1.1 kN pull and 0.7 kN sideways together in the wall.** The strip between window and high shelves gets two pulls at once; its plates must be staggered or narrower, because 100 mm reaches the window hole. Potted inserts with a 100 x 100 x 2 mm plate behind the skin, and a pull test.
 
 ## What is not shown

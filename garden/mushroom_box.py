@@ -5,7 +5,7 @@ import math
 STRAW = 1.0                                                                    # kg of dry straw a week, about 3 kg wet in one bag (food study)
 SPORELESS = (.150, .250)                                                       # kg of mushrooms for each kg of wet substrate, strain 'Spoppo', SOURCED: patent USPP18037
 BAGS, KG_BAG = 7, 3.0                                                          # in the box at once: 3 that bear, 4 that grow through (loop_loads.py)
-LEAK_CM2, SUCTION = 10.0, 5.0                                                  # open gaps of the whole box, ASSUMED; Pa below the room, SAF-20
+LEAK_CM2, SUCTION = 10.0, 8.0                                                  # open gaps of the whole box, ASSUMED; Pa below the room: 5 are asked (SAF-20) and must be proved before the hood runs, 3 to spare
 RECOVERY, COP = .75, 2.5                                                       # of the house's fresh-air machine, params/th01.yaml; of the climate unit in frost, ASSUMED
 CO2_L_H = 1.67                                                                 # of all bags (loop_loads.py): a third of the straw burnt away over its life
 FREE_L = 110.0; ROOM_PPM, BOX_PPM = 1000.0, 1600.0                             # air in the box; room air going in and what the box may reach, ASSUMED
@@ -26,7 +26,7 @@ def air():
     return dict(fungus=need, gaps=leak, fan=max(need, leak) * 1.15, whole_door=.35 * .80 * .3 * 1000, hatch=.35 * .15 * .3 * 1000)
 
 
-def fan_w(flow, pascal=200.0, efficiency=.10): return flow / 1000 * pascal / efficiency                   # filter 100, duct 50, wind 50 Pa
+def fan_w(flow, pascal=212.0, efficiency=.10): return flow / 1000 * pascal / efficiency                   # filter 100, duct 50, wind 50, hood 12 Pa
 
 
 def water(flow): sat = lambda t: 216.7 * 6.112 * math.exp(17.62 * t / (243.12 + t)) / (273.15 + t); return (.90 * sat(18) - .50 * sat(21)) * flow * 86.4 / 1000        # L a day that leave with the air and have to be misted in

@@ -2,7 +2,7 @@
 
 2026-12-25. For the house without a diesel or other spare heater. `python garden/mushroom_box.py`. CALCULATED by hand from ASSUMED inputs; nothing built or grown. Rules of DEC-032 stay: optional, never on or beside the bed deck, nobody with asthma or a mold allergy. **No safe level of mushroom spores is known for a home.**
 
-**Result: one box may work and is cheap in power, but it gives less than we counted and is not ready to build.** About **51 to 86 g a day** while parked, not 110, with the spore-free strain. For 0.10 kWh a day, 0.05 for heating the straw, and in frost about 0.4 more for heat. **With four moves a year 26 to 44 g a day on average.** A side dish.
+**Result: one box may work and is cheap in power, but it gives less than we counted and is not ready to build.** About **51 to 86 g a day** while parked, not 110, with the spore-free strain. For 0.13 kWh a day, 0.05 for heating the straw, and in frost about 0.5 more for heat. **With four moves a year 26 to 44 g a day on average.** A side dish.
 
 - **Why less:** the strain's patent gives 150 to 250 g for each kilogram of wet straw, and that for fermented straw in big blocks. Our calendar throws a bag away nine days after its first flush, so perhaps only that flush counts, the lower figure.
 - **What decides it:** a strain that has no spores and keeps it so; a place that climate accepts; an outlet that does not freeze shut.
@@ -25,19 +25,20 @@
 | | |
 | --- | --- |
 | Strain | One without spores: patent of ['Spoppo'](https://patents.google.com/patent/USPP18037): "Spores: none present", 150 to 250 kg from a tonne of wet straw. A [seller](https://www.out-grow.com/products/sporeless-oyster-mushroom) offers a spore-free oyster for $12.73, now out of stock, without proof. **If spores show, a dark dust on the shelf, the bags go out the same day** |
-| Air in | One inlet with a filter and a flap that falls shut, all other gaps sealed. **From outdoors, as DEC-032 says,** until climate decides. Room air would be drier and warmer but does not come free: it leaves past the heat recovery. Either way about 0.9 kWh of heat a day at 0 °C, about 0.4 of electricity |
-| Suction | 5 Pa under the room. The fungus needs 0.8 L/s; 10 cm² of inlet and gaps let 1.7 in: fan for 2 L/s. **The tighter the box, the smaller the fan** |
-| Way out | Fine filter at the box, 5 m of insulated duct sloping outward, a flap that shuts by itself, outlet at the rear far corner. Fan 4 W against 200 Pa (filter 100, duct 50, wind 50) |
+| Air in | One inlet with a filter and a flap that falls shut, all other gaps sealed. **From outdoors, as DEC-032 says,** until climate decides. Room air would be drier and warmer but does not come free: it leaves past the heat recovery. Either way about 1.1 kWh of heat a day at 0 °C, about 0.5 of electricity |
+| Suction | At least 5 Pa under the room, **8 as the working value.** The fungus needs 0.8 L/s; 10 cm² of inlet and gaps let 2.2 in: fan for 2.5 L/s. **The tighter the box, the smaller the fan** |
+| Kitchen hood | It pulls the room 7 to 12 Pa down (climate) and could draw air out of the box. **The hood starts only while the box proves its 5 Pa under the room, and stops when they are lost.** A box that is empty and wiped is switched to "empty" and does not block the hood |
+| Way out | Fine filter at the box, 5 m of insulated duct sloping outward, a flap that shuts by itself, outlet at the rear far corner. Fan 5 W against 212 Pa (filter 100, duct 50, wind 50, hood 12) |
 | Opening | A whole door would need 84 L/s to hold the air in. So hatches of 350 x 150 mm, one open at a time, and 16 L/s for the few minutes: about 30 W **if filter and duct are sized for that flow,** much more if not. An open hatch does not keep the 5 Pa of SAF-20; the safety thread has to give a rule for it. A smoke test shows whether it holds |
 | People | A fitted N95 mask for picking and changing bags, bags changed outdoors |
 
 ## Water
 
-- About 0.8 L a day leave as damp air, so about as much has to be misted in, with boiled or drinking water. **It goes outdoors, not into the rooms.**
-- **In frost that water freezes at the outlet flap.** The box then loses its suction. A pressure switch at 3 Pa gives the alarm "mushroom box: do not open"; it is quiet for ten minutes while somebody picks. How to keep the flap free is not solved: a warm flap on the inner side of the wall is the first idea.
+- About 1.0 L a day leave as damp air, so about as much has to be misted in, with boiled or drinking water. **It goes outdoors, not into the rooms.**
+- **In frost that water freezes at the outlet flap.** The box then loses its suction. A pressure switch at 5 Pa stops the hood at once and after a minute gives the alarm "mushroom box: do not open". While somebody picks, the alarm is quiet for ten minutes; the hood stays off. How to keep the flap free is not solved: a warm flap on the inner side of the wall is the first idea.
 - Wipe the box with hot soapy water between bags, walls of plastic or coated metal.
 
-## When all fans stop: battery gas, smoke, no power
+## When all fans stop: battery gas, unknown gas, smoke, no power
 
 1. The box's fan stops with all others; it hangs on the same relays. Inlet and outlet flaps fall shut. **Nobody opens the box.**
 2. **The suction is gone, so the box counts as not tight.** Little gets out through sealed gaps, but the strain is unproven and straw can carry mold. After an hour without the fan: a person with a mask carries the bags out closed, once it is allowed to be in the house.

@@ -41,16 +41,16 @@ Lamps only; with the climate machine's extra work every figure falls by a tenth 
 
 **No crop makes this a meal.** Lettuce, carrots and potatoes all give about 10 kcal for each kWh of lamp light, because light becomes about the same amount of dry matter in all of them; potatoes only carry less water. Calories come from the store cupboard. **So the lamps should buy taste, vitamins and variety.**
 
-- **One mushroom box gives much for little power:** about 51 to 86 g a day with a spore-free strain, for 0.15 kWh, in frost about 0.4 more. With four moves a year about half. **Not ready:** its place, outlet and strain are open, see [mushroom-box.md](mushroom-box.md).
+- **One mushroom box gives much for little power:** about 51 to 86 g a day with a spore-free strain, for 0.18 kWh, in frost about 0.5 more. With four moves a year about half. **Not ready:** its place, outlet and strain are open, see [mushroom-box.md](mushroom-box.md).
 - **Vines are the best way to more than leaves,** because the garden window gives them a good third of their light for nothing. Cucumber then equals lettuce. They need two months before the first fruit and cannot rest through a dark month.
 - **Potatoes and sweet potatoes last:** four times less food for each kWh than lettuce, no more calories.
 
 | Garden with many crops | Lit | Extra, kWh/day | Crops | Food on a lit day, g |
 | --- | --- | --- | --- | --- |
 | **1.4 kWh** | high shelf: lettuce, chard, basil, green onion; low shelf: pea and radish shoots | 1.4 | 6 | 88 (68 to 113) |
-| with one mushroom box | | 1.6, in frost 2.0 | 7 | 139 to 174 |
+| with one mushroom box | | 1.6, in frost 2.1 | 7 | 139 to 174 |
 | **2.8 kWh** | the same, a low shelf of radish, small carrots and beet, 0.35 m² of cucumber and tomato | 2.9 | 11 | 136 (99 to 180) |
-| with one mushroom box | | 3.1, in frost 3.5 | 12 | 187 to 222 |
+| with one mushroom box | | 3.1, in frost 3.6 | 12 | 187 to 222 |
 
 **Recommendation: the garden with many crops, and later one mushroom box where the house stands for more than two months, once its open points are closed.** **Variety costs almost no food won from light:** about 28 g against 33 at 1.4 kWh, and 75 against 67 at 2.8. The simple 2.8 kWh garden shows 187 g only because it has a second shelf of shoots, that is, stored seed.
 
