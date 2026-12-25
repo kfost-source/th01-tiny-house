@@ -119,7 +119,7 @@ By day the blind is up and gives the long view. In the evening it is down. If th
 
 ## Windows and doors in this scheme
 
-**Agreed with the window study (DEC-049) on 2026-12-25;** it chooses the products. Colors a maker offers without extra cost were not found on public pages; that is a question for the makers.
+**Agreed with the window study on 2026-12-25;** it chooses the products. Colors a maker offers without extra cost were not found on public pages; that is a question for the makers.
 
 | Part | Quiet oak | Why |
 | --- | --- | --- |
