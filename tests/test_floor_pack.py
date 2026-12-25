@@ -31,7 +31,7 @@ def test_expion_leaves_room_for_the_pipe():
 
 
 def test_weight_and_hitch_by_moments():
-    w = K.weight(EPT, SPLIT); kg = sum(w.values()); assert w["batteries"] == 204 and w["fire floor over both bays"] == pytest.approx(1.44 * 1.408 * 19.1)
+    w = K.weight(EPT, SPLIT); kg = sum(w.values()); assert w["batteries"] == 204 and w["fire floor over both bays"] == pytest.approx(1.44 * 1.408 * 19.1 + 2)
     xs = K.middles(EPT, SPLIT); m, h, _ = K.balance(kg, xs); assert K.balance(kg, [K.centre(EPT, SPLIT)])[1] < h; assert m == pytest.approx(5659 - 403 + kg)
     lever = (5659 * 2175 - 403 * 4167 + kg / 2 * sum(xs)) / m; assert h == pytest.approx((5670 - 2437 - lever) / 5670)
     assert K.balance(kg, K.middles(EPT, AHEAD))[1] > h > .188

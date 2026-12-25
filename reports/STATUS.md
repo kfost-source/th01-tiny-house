@@ -5,8 +5,8 @@
 ## Battery in the floor: one open frame for either of two finished batteries (2026-12-25)
 
 - **Result, on paper:** no finished battery meets both musts, running alone at 48 V and an outlet for a gas pipe. RoyPow MBmax14.3H is first for fire, EPT 48 V first for wiring. None is chosen. **Nobody sleeps aboard with this battery** until a fire engineer says otherwise.
-- **Drawn:** one half between the axle tubes, one behind the wheels, in open steel frames without a gas-tight tray; fire floor, fire board on the rails, guard, pipes at the sun-side rear corner. Hitch 18.7%, 18.8 asked, lowest point 312 to 315 mm.
-- **Weight:** at least 525 kg (RoyPow) or 505 (EPT); the house with everything aboard is then 111 or 91 kg over 5,670, with the owner's weight plan about 5,640 or 5,620.
+- **Drawn:** one half between the axle tubes, one behind the wheels, in open steel frames without a gas-tight tray; fire floor, fire board on the rails, guard, pipes at the sun-side rear corner. Hitch 18.6 to 18.7%, 18.8 asked, lowest point 312 to 315 mm.
+- **Weight:** at least 527 kg (RoyPow) or 507 (EPT), 400 is the target and not reachable with these two; the house with everything aboard is then 113 or 93 kg over 5,670, with the owner's weight plan about 5,640 or 5,620.
 - **Unproven:** spread, leaks under the open frame, ways out at the rear, an hour of tire fire (rails hold 21 to 35 minutes), frost and heat without insulation, place of the fuse box, valves and plugs.
 - **Checked:** 18 tests; two separate reviews (12 and 10 findings) and the fire study (7), acted on. The cross tubes that came out of the second have not been reviewed.
 - **Files:** `reports/gate-3/floor-pack.md`, `floor-pack-sheet.svg`, `sim/floor-pack/`, `tests/test_floor_pack.py`, branch `gate2/floor-pack`, still to be copied to the project's computer. **Next:** cooling, road and gas count the open frame again; questions to makers wait for the owner's yes.

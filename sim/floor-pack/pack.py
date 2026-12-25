@@ -116,7 +116,7 @@ def closed(name, layout):
     mid = middles(name, layout); q = B["lid"]
     return {"batteries": packs(name) * p["kg"], "trays: stainless steel, 1.2 mm": (plate + side) * B["tray_steel"]["t"] * B["tray_steel"]["rho"] / 1000, "steel lids, 1 mm": plate * 7.85 * 1.1, "ribs on the lids": 2 * round(long / q["rib_pitch"]) * short / 1000 * q["rib_kg_m"],
             "contactors, pre-charge, main fuse, own box": 12., "second mouths with membranes, flanges, seals": 4., "cross tubes from rail to rail": arms(name, 1)["kg both halves"], "angles on the rail webs": B["rail_angles"], "ribs under the tray floors": B["tray_ribs"]["kg"],
-            "fire floor over both bays": f["wide"] * sum(f["bays"]) * 1e-6 * f["kg_m2"], "gas pipes to above the roof": ducts([m + along / 2 + B["air"] for m in mid])["kg"],
+            "fire floor over both bays": f["wide"] * sum(f["bays"]) * 1e-6 * f["kg_m2"] + f["edges"]["kg"], "gas pipes to above the roof": ducts([m + along / 2 + B["air"] for m in mid])["kg"],
             "gas filters": B["filter_kg"], "jackets on the gas pipes": ducts([0, 0])["jacket_kg"], "cables by the fuse box to the inverters": cable_kg(), "cooling loop (cooling thread)": 13.} | B["road"]["kg"]
 
 

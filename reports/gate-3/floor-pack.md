@@ -15,8 +15,8 @@
 | Fire does not spread to the next cell | Approval says so, **no numbers** | **Missing.** The maker's ship version passed; no paper names this one |
 | Listing an RV inspector expects (UL 1973 or 2054) | **Missing.** For the RV label the inspector would have to agree beforehand; no published case found (`floor-battery-rules.md`) | **Missing.** The same |
 | Energy | 28.7 kWh | 28.6 kWh |
-| Bare / with everything known so far | 224 / **525 kg** | 204 / **505 kg** |
-| House against 5,670 kg, everything aboard | +111 | +91 |
+| Bare / with everything known so far | 224 / **527 kg** | 204 / **507 kg** |
+| House against 5,670 kg, everything aboard | +113 | +93 |
 | House on the road, belongings partly in the truck (weight study's basis, being renewed) | about 5,640 | about 5,620 |
 | Case, frost | IP67, use from -20 °C | Stainless steel, IP65, from -10 °C |
 | Public price | None found | None found |
@@ -52,7 +52,7 @@ Both lie across the house. x from the inside of the front wall, mm. CALCULATED; 
 
 | | Both ahead of the wheels | **Split (adopted, provisional)** |
 | --- | --- | --- |
-| Hitch share, at least 18.8% asked | 20.5% | **18.7%, just under what is asked** |
+| Hitch share, at least 18.8% asked | 20.5% | **18.6 to 18.7%, just under what is asked** |
 | Bed window from a leak below | 2.6 m | **3.7 and 4.9 m** |
 | Front door | 0.7 m | About 1.1 m from the front half |
 | Hit from the rear | Far away | From the battery to the body 514 mm, to the back of the guard bar 591 (EPT 534 and 611). **580 asked to the bar** |
@@ -60,7 +60,7 @@ Both lie across the house. x from the inside of the front wall, mm. CALCULATED; 
 | Burning tire | One tire near a corner | **Tires on both sides of both halves: its weak point** |
 
 - **Half A,** with its cross tubes: x 2,743 to 3,368, battery 2,823 to 3,288. Plumbing keeps x 3,370 to 3,650 for drains. **The trailer study asked for 2,803 to 3,363, so it has to agree to the front tube. Half B:** 3,754 to 4,379, battery 3,834 to 4,299 (EPT 4,279). The crash zone in the coordinator's note starts at 4,213, so both reach into it. Turning the batteries does not help: the short side already lies along the road. **The crash check must show that guard bar and rails stop the blow within 514 mm,** before the body reaches the battery.
-- **Hitch:** the split was chosen at 19.4%. The gas pipes, box and cables at the rear bring it to 18.7. Moving the box into the power bay gives back about 0.1; the tank that moves ahead is not summed. **The weight study has to make the real sum.**
+- **Hitch:** the split was chosen at 19.4%. The gas pipes, box and cables at the rear bring it to about 18.7. Moving the box into the power bay gives back about 0.1; the tank that moves ahead is not summed. **The weight study has to make the real sum.**
 - **The frame gives way (trailer study, simulated, not reviewed):** no crossed flats any more, cross-members at x 2,533 and 3,703. The rear dirty tank moves to x 1,860 to 2,460, its drains run indoors.
 
 ## All batteries read
@@ -95,7 +95,8 @@ From the house floor down, mm: open air 20, fire floor 41, straps 6, battery 247
   - Stones and jacks: a guard of 2.5 mm strong steel, 20 mm below the frame (road study). The front one hangs between the axle tubes, the rear one between the rear axle tube and half B's rear cross tube. A 45 kN jack at that rear edge: 393 of 460 N/mm² in the tube, 8 mm of bending. **Road and trailer have to agree.**
   - Tire fire: board on the frame, not on the battery: 25 mm outside both rails with a skirt, 10 inside, 20 on the guard. **Open ahead of and behind each battery and 292 mm wide from below on each side. The gas needs that opening; a tire's flames can use it too. The road study does not reach the 60 minutes asked:** the rail holds 21 to 35 with fire gas inside.
   - Drips from above: the fire floor covers both bays, but its joints and a slope for water are not drawn. Low trays under the house's pumps failed the plumbing review.
-- **Fire floor:** steel, two microporous boards of 20 with staggered joints, steel, rail to rail over both bays, hung on the rails, no screw over the battery. **The 20 mm of open air lie above it, towards the house floor** (fire and spread studies: 76 instead of 156 °C at the house floor after 60 minutes at 800 °C, SIMULATED, not tested). The gap is closed towards the front door, with steel mesh and a strip that swells shut in heat at the long sides.
+- **Guard as a grating or a plate?** The coordinator wants a grating so that gas gets out below. The road study's jack and stone sums are for a plate, and its 20 mm of fire board on top would close a grating again. Even with the plate each half stays open from below by two strips of 292 x 770 mm, about 0.45 m². **Road and fire have to choose: a plate with open strips, or a grating without the board, which leaves the underside bare to a tire's flames.**
+- **Fire floor:** steel, two microporous boards of 20 with staggered joints, steel, rail to rail over both bays, hung on the rails, no screw over the battery. **The 20 mm of open air lie above it, towards the house floor** (fire and spread studies: 76 instead of 156 °C at the house floor after 60 minutes at 800 °C, SIMULATED, not tested). The gap is closed towards the front door, by a steel angle. Its long sides have steel mesh and a strip of 30 x 4 mm that must swell to at least 5 times its thickness to shut the 20 mm (ASSUMED; no product chosen, none tested).
 - **Air or board round the battery?** Settled for spread: **free air at the battery, board only on the frame.** Board wrapped round it turns one failed cell into a whole battery in the spread study's model. **The price is frost:** bare, a half follows the weather within about 4 hours (112 kg at about 1 kJ/kg K against a rough 8 W/K, ASSUMED). So proposed until the cooling study has run it: discharge only above the maker's limit, -10 °C for EPT and -20 for RoyPow; charging only above 0 °C at the cells; a removable winter cover only for a parked house with nobody in it, because it closes the openings.
 - **Mounts:** two steel tubes 80 x 60 x 3 a half, bolted from rail to rail, one ahead of the battery and one behind it; the frame's end plates join them. With one end loose at 20 g along the road 358 of 460 N/mm², lowest frequency 36 Hz, 30 asked. One end gives the rail up to 14 kN along and 11 across. **A push from the side now goes through the tubes from rail to rail, past the battery, so nothing has to fold.** The short arms drawn before are given up: the reviewer showed that the frame could not hold them.
 - **Along the road** steel stops hold the battery, 22 kN at 20 g, not the straps. Whether a maker allows stops at the case and carrying it at both ends is a question to them. Frame, bolts and angles are not checked, and the rails stay aluminium.
@@ -115,7 +116,7 @@ CALCULATED; everything but the batteries ASSUMED or from sister studies.
 | Second mouths with membranes, flanges, seals | 4 | 4 |
 | Cross tubes from rail to rail | 43 | 43 |
 | Angles on the rail webs | 14 | 14 |
-| Fire floor over both bays | 39 | 39 |
+| Fire floor over both bays, with the edges of its gap | 41 | 41 |
 | Gas pipes to above the roof | 30 | 30 |
 | Jackets on the gas pipes | 6 | 6 |
 | Cables by the fuse box to the inverters | 16 | 16 |
@@ -128,11 +129,12 @@ CALCULATED; everything but the batteries ASSUMED or from sister studies.
 | Warning in the cab | 2 | 2 |
 | Rear hangers of the rear guard | 3 | 3 |
 | Open steel frames | 40 | 40 |
-| **Together, at least** | **525** | **505** |
+| **Together, at least** | **527** | **507** |
 
 - **Not in it:** RoyPow's switch boxes, a heater for EPT, covers for plugs and low pipes, sensors, the pump for the blow test, the frame's new cross-members.
-- **The open frame saves nothing** against the closed tray (EPT 505 against 500 kg), once cross tubes, stops and end plates are counted.
-- **Against the plan:** version 3 with all 270 kg of belongings aboard is 5,659 kg, about 403 of them for the battery in several lines (375 battery, 12 heating and stone guard, and by assumption half of 33 for fire barrier and doors). With this battery it is 5,781 or 5,761 kg against 5,670, **over.** With the owner's plan of carrying 209 kg elsewhere the weight study gets 5,571 kg for a battery of 455 kg, so about 5,640 or 5,620 here. That figure is being renewed; no margin is promised.
+- **The open frame saves nothing** against the closed tray (EPT 507 against 502 kg), once cross tubes, stops and end plates are counted.
+- **Against the plan:** version 3 with all 270 kg of belongings aboard is 5,659 kg, about 403 of them for the battery in several lines (375 battery, 12 heating and stone guard, and by assumption half of 33 for fire barrier and doors). With this battery it is 5,783 or 5,763 kg against 5,670, **over.** With the owner's plan of carrying 209 kg elsewhere the weight study gets 5,571 kg for a battery of 455 kg, so about 5,640 or 5,620 here. That figure is being renewed; no margin is promised.
+- **Target 400 kg (coordinator): not reachable with two of these batteries.** What could go: cooling loop 13, if moving air turns out to be enough; the trailer's cross-member in place of one tube, about 11; shorter cables with the box in the power bay, about 8; a narrower guard, about 5. That leaves about 490 or 470. Without any fire boards on rails and guard it is about 460 or 440, which the road study does not recommend. Under that only a smaller battery helps.
 - Earlier figures from 347 to 475 kg were too low: gas pipes, the real fire floor, shields, angles, cables and the strong guard were missing.
 
 ## Ways out in a battery fire (fire study)
