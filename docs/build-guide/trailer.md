@@ -29,6 +29,8 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 
 **Record point:** Length, hole size and hole places. **Limit:** Within 1 mm, holes within 0.3 mm (ASSUMED until there are drawings). (Source: chassis.md)
 
+**Before it is covered:** Our own photograph or film. Metal marks and mill papers, before paint. Hidden by T3.
+
 ## T2G. Weld the steel neck {pagestep}
 
 **Time:** 70 person-hours (40 to 120), a guess. **People:** 1. **Skill:** trade level.
@@ -49,11 +51,13 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 1. Tack the beams, risers, cover plates and corner stiffeners in the fixture.
 2. Weld in the order the welding plan gives, so that the neck stays straight.
 3. Look at every weld, then test the corner, gusset and pin welds with dye.
-4. Coat the steel after the test, not before.
+4. **Stop: the trailer engineer sees the bare welds.** Coat the steel after that, not before.
 
 >i **Open: do not start before the new neck joint and the leg mounts are released.** The part that overlaps the rails and the mounts for the legs are welded here, and nothing may be added after the coating.
 
 **Hold point:** Every weld seen, and dye test of the corner, gussets and pin. **Limit:** No crack, no undercut beyond the engineer's welding plan. Pin within 3 mm of the middle line. (Source: neck-frame.md; welding plan does not exist yet)
+
+**Before it is covered:** **STOP 1a**, licensed engineer for trailers. Each weld of the neck bare, dye test, sizes. Hidden by T3.
 
 ## T3. Put the frame together {pagestep}
 
@@ -76,10 +80,13 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 3. Make the frame square, then tighten in three rounds from the middle outward.
 4. Mark each tight bolt with a paint line across nut and metal.
 5. Fit the web brackets that stop the open rail from rolling (DEC-031).
+6. **Stop: the trailer engineer sees the neck joint before its last plate closes it.**
 
 >i **Open: the joint between steel neck and aluminium rail.** The first one, four M16 at each end of the overlap, came out too weak and is being redesigned. Its bolts, holes, order of work and inspection are left out here on purpose. Drill and bolt nothing at the overlap. **This step cannot be signed, and no floor goes on, before the released joint is made and inspected.**
 
 **Hold point:** Square, straight, torque, isolation. **Limit:** Diagonals within 3 mm. Every bolt marked by a second person. Neck joint made and inspected to its released drawing; its limits are open. More than 1 megohm between steel and aluminium before the bonding strap goes on (ASSUMED). (Source: chassis.md, neck-frame.md)
+
+**Before it is covered:** **STOP 1b**, licensed engineer for trailers. Neck joint before its last plate: faces, isolation, bolts marked. Hidden by T4.
 
 ## T4. Lay brake wire, light wire and earth points {pagestep}
 
@@ -98,8 +105,11 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 1. Run brake, breakaway and light wires in sleeves, clipped every 300 mm, with no part near where the axles may go.
 2. Fit the common earth point on bare, protected metal.
 3. Leave spare length at the axles.
+4. **Stop: the inspector sees the bare frame with its wires and number, before the floor covers it.**
 
-**Record point:** Each wire and the earth. **Limit:** 0.1 ohm or less from any metal part to the earth point. (Source: SAF-09)
+**Witness point:** Bare frame, each wire and the earth. **Limit:** 0.1 ohm or less from any metal part to the earth point. (Source: SAF-09)
+
+**Before it is covered:** **STOP 1c**, state or label inspector. Bare frame: number, cross-members, papers of axles, coupler and brakes, brake and light wires, clips, earth point; battery cross beams if they are part of it. Hidden by S3.
 
 
 [Frame rails, 6061-T6 channel]: Parts.yaml#rails

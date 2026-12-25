@@ -37,9 +37,10 @@ Nothing is cut here. This page decides whether the rest may start at all.
 
 1. Choose the legal category for the place where the house will stand.
 2. Send the plans to the inspecting body and ask at which stages it wants to come.
-3. Ask the vehicle office what a one-off trailer needs. Keep every receipt from now on.
+3. **Ask in writing:** what counts instead of an open wall, since our panels arrive closed; whether the battery may be unlisted and on which papers; whether the glued joint between house and frame is accepted; who gives the serial number; what a failed visit costs.
+4. Ask the vehicle office what a one-off trailer needs. Keep every receipt from now on.
 
-**Hold point:** Visits agreed before anything is closed. **Limit:** At least: frame, open pipes and wires, finished house. (Source: reports/gate-1/legal-path.md; requirements/compliance-matrix.csv)
+**Hold point:** Visits agreed before anything is closed. **Limit:** At least: bare frame, shell, power bay lining, open pipes and wires with both high-voltage tests, battery, lamps and rear bar, first night, finished house. (Source: reports/gate-1/legal-path.md; requirements/compliance-matrix.csv)
 
 ## P3. Set up the workshop {pagestep}
 
@@ -91,6 +92,7 @@ Nothing is cut here. This page decides whether the rest may start at all.
 2. Pull the blocks and inserts until they break. Write down the force and where they broke.
 3. Bolt coated steel to isolated aluminium and find at what pull it slips.
 4. Put the three corners in a cold box at -10 °C and measure the coldest inside place.
+5. **The battery's fire test** needs its modules and a test tray before anything else is ordered. They are the one exception, bought only with the owner's yes to the cost. It has no price here yet.
 
 **Hold point:** Glue, inserts, slip and cold corners against the values used in the models. **Limit:** Glue breaks in the foam, not at the skin. Insert 3.0 kN with the engineer's reserve. Friction 0.25 or more. Coldest surface above 11.6 °C at 21 °C and 55% inside. (Source: deck-shell.md, chassis.md, shell-joints.md, SYS-005)
 
@@ -109,8 +111,9 @@ Nothing is cut here. This page decides whether the rest may start at all.
 1. Put the measured strengths from step P4 into the calculations and run them again.
 2. Close every line of *What stops a build today* that must be closed before step P5.
 3. Write down what each professional accepts, changes or refuses.
+4. Go through the whole table "Signed before P6" of `reports/gate-3/before-the-build.md`: plans approved by the inspector, proof for closed panels, battery papers and fire test, the zone kept free round the axles, house to frame, tray, anchors, ways out, wiring, serial number, fire class of skins and foam.
 
-**Hold point:** Written acceptance for frame, brakes and hitch; body; fire; electricity; water. **Limit:** All five signed. One missing means no build. (Source: SAFETY.md; brief 1.6)
+**Hold point:** Written acceptance for frame, brakes and hitch; body; fire; electricity; water. **Limit:** All five signed, and every line of that table. One missing means no build. (Source: SAFETY.md; brief 1.6)
 
 ## P5. Order, receive and weigh the parts {pagestep}
 

@@ -30,6 +30,8 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 
 **Witness point:** Open cables. **Limit:** As the wire schedule. Insulation 1 megohm or more, tested before devices are connected. (Source: DEC-024; electronics/power/; code UNREAD)
 
+**Before it is covered:** **STOP 3**, state or label inspector. Every cable, support, bend, passage and label. Hidden by I1.
+
 ## E2. Prepare the two battery units on the bench {pagestep}
 
 **Time:** 45 person-hours (25 to 80), a guess. **People:** 1. **Skill:** trade level.
@@ -75,11 +77,35 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 
 **Hold point:** Torque marks, clearances, one-line diagram as built. **Limit:** All marked by a second person. The electrician signs the diagram. (Source: DEC-024)
 
+**Before it is covered:** **STOP 3**, state or label inspector. Power bay with covers off: lugs marked, clearances, fuses, the diagram beside it. Hidden by I1.
+
+## E11. First high-voltage test, no supply on {pagestep}
+
+**Time:** 6 person-hours (3 to 12), a guess. **People:** 1. **Skill:** trade level.
+
+**First finish:** E3, E12, K2, K3, W4, C1, C6.
+
+>! **Licensed person:** licensed electrician. See [who must do what](licensed.md).
+
+>!! Test voltage kills: nobody in, on, under or touching the house; a barrier and one named watcher.
+
+* [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
+
+1. **Before it: every hole cut since step S10 (vents, ducts, sleeves, roof cables) has had its rain test and is dry; water is off and drained from pipes near wires; alarm batteries and the bench supply are out.** Nothing is cut or drilled near a cable afterwards.
+2. **No supply of any kind is connected.** Inverters, climate units, controls, electronics, surge guards and the neutral-to-earth links are taken off by a written list.
+3. Earth, then insulation, then the high-voltage test on the bare circuits. The electrician sets voltage and time.
+4. Put everything back by the same list and check each earth link.
+5. **The linings close only after this.** A fault found later means opening them. The test is done again in step E5.
+
+**Witness point:** Earth, insulation and high-voltage test before the linings. **Limit:** 0.1 ohm or less to earth, 1 megohm or more, no breakdown. (Source: SAF-09; model 24 CFR 3280.810; code UNREAD)
+
+**Before it is covered:** **STOP 3**, state or label inspector. First high-voltage test. Hidden by I1, E8.
+
 ## E8. Temporary supply for tests {pagestep}
 
-**Time:** 8 person-hours (4 to 16), a guess. **People:** 1. **Skill:** trade level.
+**Time:** 4 person-hours (2 to 8), a guess. **People:** 1. **Skill:** trade level.
 
-**First finish:** E3.
+**First finish:** E11, I1.
 
 >! **Licensed person:** licensed electrician. See [who must do what](licensed.md).
 
@@ -89,18 +115,40 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 * [Outlet and ground-fault tester]{Qty: 1, Cat: tool}
 * [24 V bench supply with current limit]{Qty: 1, Cat: tool}
 
-1. **First, with no supply at all:** earth, insulation, then the high-voltage test, everything sensitive and the neutral-to-earth links taken off, then put back and checked.
+1. Only after step E11 has passed.
 2. Feed the 120 V side from the workshop through a ground-fault breaker, and the 24 V side from a bench supply. **No house battery yet.**
 3. One person holds the key of the switch. Lock and tag it whenever someone works on a wire.
 4. Switch on only the circuit that is being tried.
+5. The climate units stay locked off. No lead ever runs into a wet garden except through the ground-fault breaker.
 
-**Hold point:** Earth, insulation, high-voltage test and breaker of each circuit before it gets power. **Limit:** 0.1 ohm or less to earth, 1 megohm or more, breaker trips at 6 mA or less. (Source: SAF-09; code UNREAD)
+**Hold point:** Earth and breaker of each circuit before it gets power. **Limit:** 0.1 ohm or less to earth, breaker trips at 6 mA or less. (Source: SAF-09; code UNREAD)
+
+## E12. Roof cable entries {pagestep}
+
+**Time:** 6 person-hours (4 to 10), a guess. **People:** 2. **Skill:** trade level.
+
+**First finish:** S6, E1.
+
+>! **Licensed person:** licensed electrician. See [who must do what](licensed.md).
+
+>!! Fall from the roof.
+
+* [Cables, ducts and labels]{Qty: Some}
+* [Common hand tools]{Qty: 1, Cat: tool}
+
+1. Work from a scaffold or platform with a rail on every open side, as in step E4.
+2. Bring the solar cables and the empty entry for the internet dish through the roof, seal every entry and spray it for 15 minutes with someone inside.
+3. Photograph each entry from both sides. Panels and linings hide it.
+
+**Witness point:** Cable entries through the roof. **Limit:** Not one drop inside. (Source: SAF-09; rain test as in step S10)
+
+**Before it is covered:** **STOP 3**, state or label inspector. Roof cable entries, tried with water. Hidden by E4, I1.
 
 ## E4. Roof panels and roof shutdown {pagestep}
 
-**Time:** 36 person-hours (20 to 60), a guess. **People:** 2. **Skill:** trade level.
+**Time:** 30 person-hours (16 to 50), a guess. **People:** 2. **Skill:** trade level.
 
-**First finish:** S6, E1, E3.
+**First finish:** E12, E3, E11.
 
 >! **Licensed person:** licensed electrician. See [who must do what](licensed.md).
 
@@ -113,58 +161,74 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 
 1. Work from a scaffold or platform with a rail on every open side, on firm ground; nobody stands on the roof without that rail. **The roof anchor is only a leash and never catches a fall.** Cover the panels while you connect them.
 2. Bond the panel backing as its maker allows and keep the air gap below it.
-3. Seal every cable entry and test it with water.
+3. Photograph brackets and shutdown units before the panels lie on them.
 
-**Hold point:** Polarity, joints and tightness of the wires. The shutdown itself is tried in the sun, step E10. **Limit:** Every string with the right polarity and near its drawn voltage under a lamp or in daylight. No drop at a cable entry. (Source: SAF-09, SAF-26)
+**Hold point:** Polarity, joints and tightness of the wires. The shutdown itself is tried in the sun, step E10. **Limit:** Every string with the right polarity and near its drawn voltage under a lamp or in daylight. (Source: SAF-09, SAF-26)
+
+**Before it is covered:** Our own photograph or film. Brackets and shutdown units before the panels lie. Hidden by E5.
 
 ## E5. Earth, breakers and insulation test {pagestep}
 
-**Time:** 14 person-hours (8 to 25), a guess. **People:** 1. **Skill:** trade level.
+**Time:** 20 person-hours (11 to 36), a guess. **People:** 1. **Skill:** trade level.
 
-**First finish:** E8, E4.
+**First finish:** E8, E4, I2, I3, W5, W6, G5, D2, C2, R2, R5.
 
 >! **Licensed person:** licensed electrician. See [who must do what](licensed.md).
 
->!! Shock from metal that should be earthed.
+>!! Shock from metal that should be earthed. Test voltage kills: nobody in, on, under or touching the house; a barrier and one named watcher.
 
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 * [Outlet and ground-fault tester]{Qty: 1, Cat: tool}
 
-1. Measure from every metal part to the earth point.
-2. Test insulation and breakers with everything sensitive unplugged.
-3. Test the solar earth-fault device with a real fault through a test resistor.
+1. **All solar strings open at the roof end, covered and measured dead; shutdown units off the circuit.** The panels make up to about 122 V in daylight.
+2. Linings, cupboards and fixed appliances are in; battery, sun and shore power are not. The temporary supply is off and its lead is away.
+3. Measure from every metal part to the earth point.
+4. Test insulation with inverters, climate units, controls, heater, pump, lamps, hob, refrigerator and electronics off the circuit. **Then the high-voltage test a second time,** as in step E11, everybody else out. Put everything back by the list.
+5. Only then connect the temporary supply again and test the breakers.
+6. Test the solar earth-fault device with a real fault through a test resistor.
 
-**Witness point:** Electrical test report. **Limit:** 0.1 ohm or less. Ground-fault breakers trip at 6 mA or less. Solar earth fault found and cut off. (Source: SAF-09. The solar device is not chosen yet)
+**Witness point:** Electrical test report. **Limit:** 0.1 ohm or less. No breakdown. Ground-fault breakers trip at 6 mA or less. Solar earth fault found and cut off. (Source: SAF-09. The solar device is not chosen yet)
+
+**Before it is covered:** **STOP 3**, state or label inspector. Second high-voltage test, earth, breakers. Hidden by E6.
 
 ## E6. Battery in, first power {pagestep}
 
 **Time:** 22 person-hours (12 to 40), a guess. **People:** 2. **Skill:** trade level.
 
-**First finish:** E5, E2, R3.
+**First finish:** E5, E2, R3, K6.
 
 >! **Licensed person:** licensed electrician. See [who must do what](licensed.md).
 
->!! Arc flash. Back injury.
+>!! Arc flash. Unit of 130 to 140 kg falls.
 
 * [Lithium wall units, about 13.5 kWh each]{Qty: 2}
+* [Four bottle jacks, 5 t each, and a trolley jack]{Qty: 1, Cat: tool}
+* [Gantry or two chain hoists, 1,000 kg, with a rated spreader beam]{Qty: 1, Cat: tool}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 * [DC clamp meter]{Qty: 1, Cat: tool}
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 * [Infrared camera]{Qty: 1, Cat: tool}
+* [Insulated tools rated 1,000 V]{Qty: 1, Cat: tool}
+* [24 V bench supply with current limit]{Qty: 1, Cat: tool}
 
-1. Remove rings and watches. Insulated tools only. A second person stands by the red switch.
-2. One unit for each half. Connect them with the fuses out.
-3. Keep every solar string open: the sun comes in step E10.
-4. Start half A alone, then half B alone. They are never joined.
-5. Load each half for an hour and look at every lug with the camera.
+1. **Temporary 120 V and 24 V leads unplugged, removed and locked away for good. Measure that every circuit is dead.** Climate units stay locked off at their breakers until step C5 has passed.
+2. Remove rings and watches. Insulated tools only. A second person stands by the red switch.
+3. The house still stands on its signed stands. **Nobody lowers it while the battery is being lifted;** step R4 comes after this one.
+4. Lift each unit with the jack or hoist. **Nobody is under a raised unit.**
+5. One unit for each half. Connect them with the fuses out.
+6. Keep every solar string open: the sun comes in step E10.
+7. Start half A alone, then half B alone. They are never joined.
+8. Load each half for an hour and look at every lug with the camera.
 
-**Hold point:** Each half alone. **Limit:** No lug more than 30 °C above the air (ASSUMED). The red switch opens both halves. (Source: DEC-024, SAF-02)
+**Hold point:** Each half alone; tray and locks. **Limit:** Temporary leads gone, circuits measured dead before the first fuse. Tray closed and leak-tested as its drawing asks. Frost lock and heat lock each stop charging from a bench supply with limited current. No lug more than 30 °C above the air (ASSUMED). The red switch opens both halves. (Source: DEC-024, SAF-02)
+
+**Before it is covered:** **STOP 3b**, state or label inspector. Empty tray, module papers and numbers, joint to the gas pipe, tray closed and leak-tested, cut-off, frost and heat lock. Hidden by R4.
 
 ## E9. First shore power {pagestep}
 
 **Time:** 8 person-hours (4 to 14), a guess. **People:** 2. **Skill:** trade level.
 
-**First finish:** E6.
+**First finish:** E6, R4.
 
 >! **Licensed person:** licensed electrician. See [who must do what](licensed.md).
 
@@ -186,7 +250,7 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 
 **Time:** 9 person-hours (5 to 16), a guess. **People:** 2. **Skill:** trade level.
 
-**First finish:** E6, R9.
+**First finish:** E6, R9, E9.
 
 >! **Licensed person:** licensed electrician. See [who must do what](licensed.md).
 
@@ -202,26 +266,6 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 
 **Hold point:** Shutdown, frost lock and peak voltage with real sun. **Limit:** 30 s after the red switch: 30 V or less inside, 80 V or less at the panels. No charge current with cold sensors. Peak 3 V or more below the lowest rating on that half. No charging from 44 °C on. (Source: SAF-09, SAF-26, SAF-02)
 
-## E7. Ground panels, leads and sockets {pagestep}
-
-**Time:** 24 person-hours (14 to 45), a guess. **People:** 1. **Skill:** experienced hobby builder.
-
-**First finish:** E10.
-
->! **Licensed person:** licensed electrician. See [who must do what](licensed.md).
-
->!! About 122 V on wet grass can kill.
-
-* [Ground solar panels with leads]{Qty: 8}
-* [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
-* [Common hand tools]{Qty: 1, Cat: tool}
-
-1. **On hold: these panels may not be connected on any ground for now.** The inlet stays locked and the house goes on without them; if they are ever allowed, step R6 is repeated for them. Fit the locked inlet box, whose cover opens the switch.
-2. Make the leads and put the warning on both ends.
-3. Practise: switch off, then plug. Pack and strap the stack for the road.
-
-**Hold point:** A wet, damaged lead. **Limit:** The protection cuts it off. Tried by the electrician with a test resistor, never with a person. (Source: HZ-50, SAF-09)
-
 
 [Cables, ducts and labels]: Parts.yaml#cables
 [Crimp tools matched to the lugs, with dies]: Tools.yaml#crimper
@@ -234,6 +278,8 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 [Outlet and ground-fault tester]: Tools.yaml#gfci
 [Roof solar panels and shutdown units]: Parts.yaml#solar
 [Lithium wall units, about 13.5 kWh each]: Parts.yaml#batteries
+[Four bottle jacks, 5 t each, and a trolley jack]: Tools.yaml#jacks
+[Gantry or two chain hoists, 1,000 kg, with a rated spreader beam]: Tools.yaml#hoist
 [DC clamp meter]: Tools.yaml#dcclamp
 [Infrared camera]: Tools.yaml#irocam
-[Ground solar panels with leads]: Parts.yaml#groundpanels
+[Insulated tools rated 1,000 V]: Tools.yaml#insulated

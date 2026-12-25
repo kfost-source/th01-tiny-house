@@ -19,8 +19,11 @@ Every line needs a written answer first.
 | Ground anchors, straps, legs, jacks and neck prop are not designed | DEC-031, SAF-16, SAF-17 | structures | P6 |
 | The two lithium wall units have no place that is shown to let everybody out, and no maker read allows them in a towed house | reports/STATUS.md | electrical | P6 |
 | After the ground anchors are on, the power can only be started by a hand on the house from outside | reports/gate-4/faster-anchors.md | electrical | R11 |
+| The battery in the floor has no steps yet: gas-tight floor before S3 or W1, gas pipe with leak test before W1 and I1, tray closed and tested in E6 | reports/gate-3/before-the-build.md | battery | P6 |
+| No inspector has been asked, and closed panels need another proof than an open wall | reports/gate-3/before-the-build.md | legal | P6 |
 | Stock tanks do not fit, and tanks made to size are not drawn | bom/README.md | water | P5 |
 | The dosing machine has no road mounts and has never been built | ICD-01 | dosing | D2 |
+| The eye and skin rinse has no drawn place | SAF-15, M-55 | layout and water | D5 |
 | The controllers' program is not written | ICD-07 | controls | K1 |
 | The published RV standard and the electrical code are UNREAD | legal-path.md | compliance | P6 |
 | The cleaning method for the drinking water is not chosen | SAF-15, IT-04 | water | W7 |

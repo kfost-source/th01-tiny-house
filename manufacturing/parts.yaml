@@ -41,7 +41,7 @@ batterybox: {name: "Frame, shield, warmer and sensors for the battery units"}
 powerbay: {name: "Inverters, controllers, fuses, breakers, switches"}
 solar: {name: "Roof solar panels and shutdown units", qty: 6}
 batteries: {name: "Lithium wall units, about 13.5 kWh each", qty: 2, note: "Product open. Not before its maker allows a towed house in writing"}
-groundpanels: {name: "Ground solar panels with leads", qty: 8}
+eyerinse: {name: "Eye and skin rinse, 15 minutes without power", qty: 1, note: "Not chosen. Read: Bradley S19-921, 26.5 L, 1.6 kg empty, 27 full, line S-17 of the parts list."}
 ducts: {name: "Ducts, exchanger, fans, damper, hood"}
 climateunits: {name: "Climate units, 115 V, 9,000 Btu/h", qty: 2, note: "One for the rooms, one for the garden"}
 linings: {name: "Linings, floor covering, fire lining"}

@@ -29,7 +29,11 @@ def test_loops_and_typing_mistakes_are_found(monkeypatch):
 def test_order_of_the_studies():
     for a, b, why in [("P4", "S3", "test pieces before glue"), ("R1", "R2", "weigh before the axles"), ("R2", "R3", "hanger bolts before the tray"), ("R3", "E6", "tray before the packs"), ("E5", "E6", "tests before first power"),
                       ("W4", "I1", "pressure test before closing"), ("E1", "I1", "wires seen before closing"), ("C1", "I1", "ducts seen before closing"), ("K3", "I1", "sensors before closing"), ("E2", "E6", "battery box first"),
-                      ("K4", "D4", "protections before chemicals"), ("W7", "D4", "chlorine out before acid in"), ("R4", "C4", "legs before sleeping"), ("R4", "K4", "legs before living in it"), ("I4", "C4", "alarms before sleeping"), ("E8", "W5", "a supply before the heater test"), ("E3", "E4", "red switch before its test"), ("K2", "I1", "protection wires before closing"), ("P4", "P6", "test pieces before the release"), ("P6", "P5", "release before ordering"), ("S12", "S7", "hold-down bars"), ("W7", "G6", "clean water before planting"), ("R6", "R7", "trials before the scale"), ("R7", "R8", "scale before towing"), ("I4", "R6", "alarms before trials"), ("R4", "R9", "legs and chocks before moving out"), ("R9", "E10", "outdoors before the sun"), ("R9", "R10", "outdoors before anchors"), ("R10", "C4", "anchors before sleeping"), ("G6", "R7", "plants aboard on the scale")]:
+                      ("K4", "D4", "protections before chemicals"), ("W7", "D4", "chlorine out before acid in"), ("R4", "C4", "legs before sleeping"), ("R4", "K4", "legs before living in it"), ("I4", "C4", "alarms before sleeping"), ("E8", "W5", "a supply before the heater test"), ("E3", "E4", "red switch before its test"), ("K2", "I1", "protection wires before closing"), ("P4", "P6", "test pieces before the release"), ("P6", "P5", "release before ordering"), ("S12", "S7", "hold-down bars"), ("W7", "G6", "clean water before planting"), ("R6", "R7", "trials before the scale"), ("R7", "R8", "scale before towing"), ("I4", "R6", "alarms before trials"), ("R4", "R9", "legs and chocks before moving out"), ("R9", "E10", "outdoors before the sun"), ("R9", "R10", "outdoors before anchors"), ("R10", "C4", "anchors before sleeping"), ("G6", "R7", "plants aboard on the scale"),
+                      ("E11", "I1", "high-voltage test before the linings"), ("C6", "I1", "refrigerant pipes tested before the linings"), ("E12", "I1", "roof entries before the linings"), ("E3", "I1", "power bay seen before the linings"), ("E11", "E8", "tested before any supply"),
+                      *[(x, "E5", "fixed before the second high-voltage test") for x in ("I2", "I3", "W5", "W6", "G5", "D2", "C2")], ("E6", "R4", "battery up before the house comes down"), ("D5", "D4", "eye rinse before acid"),
+                      ("R5", "E5", "nobody works on the lamps during the test"), ("E5", "C5", "high voltage before burnable gas"), ("K6", "C5", "alarms tried before burnable gas"), ("K6", "E6", "protections before the battery"),
+                      ("R4", "E9", "house down before shore power"), ("E9", "R9", "shore power before the move"), ("E9", "E10", "shore before sun"), ("E11", "E4", "no panel on the roof in the first test"), ("W4", "E11", "water test before the voltage test"), ("I1", "E8", "no supply while linings are drilled")]:
         assert before(a, b), why
 
 def test_calendar_keeps_order_and_crew():
@@ -56,7 +60,7 @@ def test_raised_floor_before_walls():
 def test_licensed_work_is_marked():
     lic = lambda i: set(plan.STEPS[i].get("licensed") or [])
     assert "refrigeration" in lic("C2") and "welder" in lic("T2G") and "trailer_engineer" in lic("R1") & lic("R2") & lic("R8")
-    assert all("electrician" in lic(i) for i in ("E1", "E2", "E3", "E4", "E5", "E6", "E7", "K2"))
+    assert all("electrician" in lic(i) for i in ("E1", "E2", "E3", "E4", "E5", "E6", "E8", "E11", "E12", "K2"))
 
 def test_cost_draw():
     c = plan.cost(n=4000); lo, mid, hi = c["all bills"]; likely = sum(l[2][1] for l in plan.lines())
@@ -115,8 +119,16 @@ def test_front_legs_stand_before_the_raised_floor():
     assert "never catches a fall" in " ".join(plan.STEPS["S6"]["do"]) and "harness on the anchor" not in " ".join(plan.STEPS["E4"]["do"])
 
 def test_gas_and_sun_come_last():
-    N = plan.STEPS; assert {"K2", "G5"} <= set(N["C5"]["needs"]) and "R9" in N["E10"]["needs"] and N["E7"]["needs"] == ["E10"]
+    N = plan.STEPS; assert {"K2", "G5"} <= set(N["C5"]["needs"]) and "R9" in N["E10"]["needs"]
     assert N["W1"]["check"]["kind"] == "hold" and "frontlegs" in N["S11"]["parts"] and "60 upright slots" in " ".join(N["C2"]["do"])
+
+def test_nothing_hides_a_point_before_the_inspector_saw_it(monkeypatch):
+    stops = {v[0] for v in plan.P["inspector"].values()}; assert {"1a", "1b", "1c", "2", "2b", "3", "3b", "3c", "4"} <= stops
+    monkeypatch.setitem(plan.STEPS["S3"], "needs", ["S2"]); assert any("inspector T4: S3 can hide it" in x for x in plan.check())
+
+def test_ground_panels_are_never_wired():
+    """DEC-039: they may ride along as cargo, no step connects them."""
+    assert "E7" not in plan.STEPS and "groundpanels" not in plan.PARTS and "nothing in this plan connects them" in " ".join(plan.STEPS["R7"]["do"])
 
 def test_order_sheets_say_do_not_send():
     d = ROOT / "manufacturing/order-sheets"; F = sorted(d.glob("[01][0-9]-*.md")); assert len(F) == 10

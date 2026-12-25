@@ -10,7 +10,7 @@ Linings, kitchen, bath and furniture. Leave the gaps that the shell needs to sta
 
 **Time:** 90 person-hours (50 to 150), a guess. **People:** 2. **Skill:** experienced hobby builder.
 
-**First finish:** W4, E1, C1, K2, K3.
+**First finish:** W4, E1, C1, C6, E11, E12, K2, K3.
 
 >! **Licensed person:** state or label inspector. See [who must do what](licensed.md).
 
@@ -21,12 +21,14 @@ Linings, kitchen, bath and furniture. Leave the gaps that the shell needs to sta
 * [Router with track, or a CNC cutting service, and a vacuum on the cutter]{Qty: 1, Cat: tool}
 * [P100 mask, sleeves and goggles for cutting glass fibre]{Qty: 1, Cat: tool}
 
-1. **Stop: are all witness points signed?** Pipes, cables, ducts, sensors.
-2. Fit the fire lining round the hob, battery and power bay first.
+1. **Stop: are all papers of stops 1 to 3 signed?** Pipes, cables, power bay, high-voltage test, roof entries, ducts, refrigerant pipes, sensors.
+2. Fit the fire lining round the hob, battery and power bay first. Photograph it before the next layer.
 3. Fix linings to inserts, never with screws into foam.
 4. Keep covers over valves, traps and joints that open without tools.
 
 **Witness point:** Signed open-wall visit. **Limit:** Every earlier witness point has a name and a date. (Source: P2)
+
+**Before it is covered:** Our own photograph or film. Fire lining before the next layer. Hidden by I2.
 
 ## I2. Kitchen and storage {pagestep}
 

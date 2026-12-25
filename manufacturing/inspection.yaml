@@ -41,8 +41,12 @@ groups:
     intro: "Every row needs the licensed electrician on site. The order matters: earth, insulation, high-voltage test, then a temporary supply, battery, shore power, sun last."
     rows:
       - [T4, "Earth from metal parts to the common point", "Low-resistance meter", "Every metal part a person can touch", "0.1 ohm or less", "SAF-09", electrician, "Clean, fit again, measure again. No power until it passes"]
-      - [E8, "Insulation of each circuit, equipment unplugged", "Insulation tester", "Each circuit", "1 megohm or more", "ASSUMED, usual practice; code UNREAD", electrician, "Find the damaged cable. If a wall is already closed, open it"]
-      - [E8, "High-voltage test of the 120 V wiring", "Test set of the electrician, everybody out of the house", "Before any supply. Inverters, surge guards, ground-fault breakers and electronics taken off, earth links lifted. Live and neutral together against the house metal; neutral alone against it", "900 V for 1 minute, no breakdown", "SOURCED for factory-built homes, [24 CFR 3280.810](https://www.law.cornell.edu/cfr/text/24/3280.810): 900 to 1,079 V. The RV code's own figure is UNREAD; the electrician decides", electrician, "No power. Find the place, repair, repeat the insulation test first. After a pass: put back and check every link"]
+      - [E11, "Insulation of each circuit, equipment unplugged", "Insulation tester", "Each circuit", "1 megohm or more", "ASSUMED, usual practice; code UNREAD", electrician, "Find the damaged cable. If a wall is already closed, open it"]
+      - [E11, "High-voltage test of the 120 V wiring", "Test set of the electrician, everybody out of the house", "Before any supply. Inverters, surge guards, ground-fault breakers and electronics taken off, earth links lifted. Live and neutral together against the house metal; neutral alone against it", "900 V for 1 minute, no breakdown", "SOURCED for factory-built homes, [24 CFR 3280.810](https://www.law.cornell.edu/cfr/text/24/3280.810): 900 to 1,079 V. The RV code's own figure is UNREAD; the electrician decides", electrician, "No power. Find the place, repair, repeat the insulation test first. After a pass: put back and check every link"]
+      - [E11, "Earth", "Earth resistance meter", "Every metal part to the earth point", "0.1 ohm or less", "SAF-09", electrician, "No high-voltage test before it passes"]
+      - [E5, "Earth and insulation again", "Earth resistance meter, insulation tester", "Every metal part, every circuit; inverters, climate units, controls, heater, pump, lamps, hob, refrigerator off the circuit; strings open at the roof end", "0.1 ohm or less; 1 megohm or more", "SAF-09; as in step E11", electrician, "No high-voltage test before both pass"]
+      - [E6, "Temporary supply gone", "Meter", "Every circuit, before the first fuse", "Dead; both temporary leads locked away", "ASSUMED, two supplies must never meet", electrician, "No battery is connected"]
+      - [E5, "High-voltage test, second time", "As in step E11", "Linings, cupboards and fixed appliances in; no battery, sun or shore power, temporary lead away", "As in step E11, no breakdown", "As above", electrician, "No battery goes in. Find the place, repair, repeat both tests"]
       - [E5, "Ground-fault breakers", "Outlet tester that measures the current", "Every outlet", "Trips at 6 mA or less", "SAF-09", electrician, "Replace the breaker. Never fit one without the protection"]
       - [E5, "Solar earth-fault device", "Test resistor of the electrician, bench supply with limited current", "Each string, 3 times", "Fault found and both poles cut off; stays off until reset by hand", "SAF-09; device not chosen, its figure not known", electrician, "Strings stay open and covered"]
       - [E2, "Frost lock, frame without the units", "Ice water, cold spray, bench supply, meter", "Each sensor and each contact stuck, one at a time, 10 times", "No charge below 3 °C in any case; the second cut-out acts alone", "SAF-02. **Today's design fails this**", electrician, "No units in the house. Back to the electrical design"]
@@ -66,7 +70,6 @@ groups:
       - [E9, "Red switch with shore power on", "Voltmeter", "10 presses", "Shore contactor opens every time", "electrical.md", electrician, "The shore inlet stays locked"]
       - [E9, "Frost lock with shore power", "Sensors in ice water, DC clamp meter", "Each half, 10 minutes: the inverter may try again every 10 s", "No charge current at all", "SAF-02, charge-faults.md: today shore power can charge a frozen battery with nothing broken", electrician, "The shore inlet stays locked"]
       - [E9, "Hot battery with shore power", "Sensors in a warm water bath, DC clamp meter, computers unplugged", "Each half, 3 times", "No charge current from 44 °C on", "As in step E2, SAF-02", electrician, "The shore inlet stays locked"]
-      - [E7, "Damaged wet solar lead", "Test resistor of the electrician, never a person", "Each lead, 3 times", "Cut off within the time the electrician sets in writing; stays off until reset", "SAF-09, HZ-50. The device is not chosen", electrician, "Ground panels are not used"]
   - title: "Water tightness"
     intro: "Rain from outside, pipes inside, and what happens when a tank breaks."
     rows:
@@ -91,12 +94,18 @@ groups:
       - [C1, "Fresh-air intake and duct slopes", "Tape, level, a cup of water", "Whole length", "3 m or more from exhaust and battery vent. No low point without a drain", "SAF-14, SAF-23", second, "Move it before the lining"]
       - [C1, "Sleeves, tube and seal", "Bung with a tyre valve, hand pump, gauge that shows 0.1 kPa, small bottle, thermometer", "Every sleeve with its pipe through it, a day after the seal is tightened; twice", "10 kPa, at most 100 cm³ an hour: less than 2.8 kPa lost in 10 minutes with a space of 0.5 L. Then the outer end is opened again", "SOURCED for gas tanks in cars, borrowed: [UN Regulation 67](https://documents.un.org/doc/undoc/gen/g06/218/02/pdf/g0621802.pdf), 17.6.5.5. Design: DEC-035, refrigerant-sleeves.md", refrigeration, "Open, clean, close, wait a day. Second failure: glue again"]
       - [C1, "Sleeves, glue outside the tube", "Cup pressed over each plate, same pump and gauge", "Both plates, before the seal goes in", "The same limit", "ASSUMED; refrigerant-sleeves.md", refrigeration, "Grind the plate off, new plate"]
-      - [C2, "Pipes under nitrogen", "Dry nitrogen with a regulator, gauge, soap water. **Never oxygen or air**", "All joints made on site", "Example of one maker: the lower of the two rated pressures, there 725 psi (50 bar), one hour, no fall. Ours: the chosen unit's manual", "SOURCED as an example, [RunTru manual](https://iwae.com/media/manuals/runtru/m5mhwun-m5ths-installation.pdf)", refrigeration, "Let the nitrogen out, cut the flare, make a new one, test again"]
-      - [C2, "Vacuum", "Vacuum pump, micron gauge", "Both units", "Example of the same maker: 500 microns or below, then 5 minutes with a rise of 0.005 MPa or less", "SOURCED as an example, same manual", refrigeration, "Back to nitrogen. The valves stay shut"]
+      - [C6, "Pipes under nitrogen", "Dry nitrogen with a regulator, gauge, soap water. **Never oxygen or air**", "All joints made on site", "Example of one maker: the lower of the two rated pressures, there 725 psi (50 bar), one hour, no fall. Ours: the chosen unit's manual", "SOURCED as an example, [RunTru manual](https://iwae.com/media/manuals/runtru/m5mhwun-m5ths-installation.pdf)", refrigeration, "Let the nitrogen out, cut the flare, make a new one, test again"]
+      - [C6, "Vacuum", "Vacuum pump, micron gauge", "Both units", "Example of the same maker: 500 microns or below, then 5 minutes with a rise of 0.005 MPa or less", "SOURCED as an example, same manual", refrigeration, "Back to nitrogen. The valves stay shut"]
+      - [C2, "New joints at the units", "As in step C6", "Every joint made or opened since, nitrogen first, then vacuum", "As in step C6", "As above", refrigeration, "Back to nitrogen. The valves stay shut"]
       - [C5, "Joints with gas in", "Leak finder made for that gas", "Every joint, inside and out, both sleeve ends; again after the first 80 km (step R8)", "Nothing found at the finder's finest setting", "Project rule, ASSUMED", refrigeration, "Technician takes the gas out. Doors open, nobody sleeps there"]
       - [C5, "The two garden openings and the alarm", "Tape; test gas of the sensor's maker", "Openings now, and again with plants in after step G6; alarm 10 times", "1,000 cm² each, free. The 'gas, get out' alarm sounds and the doorway fan stays off", "SAF-25, SAF-44", refrigeration, "Garden unit stays off by its breaker"]
 # the other hold and witness points: [tool, how many, who signs, if it fails]. What and limit come from plan.yaml
 rest:
+  T4: ["Insulation tester, camera, papers", "Every wire; the whole bare frame", second, "The floor waits"]
+  S7: ["Ruler, camera", "Every layer of the lining, both wheel covers", second, "Take the layer off and do it again. No device goes into the bay"]
+  K3: ["Laptop, signal list", "Every signal", second, "The lining waits"]
+  E8: ["Earth tester, outlet tester", "Every circuit that gets power", electrician, "The circuit stays off and tagged"]
+  E12: ["Hose, watch, camera", "Every entry, 15 minutes", second, "Seal, dry, spray again. No panel over it"]
   R9: ["Moving list on paper, level, pull at the coupler", "Before the wheels turn, and again when it stands", trailer_engineer, "It does not move, or nobody goes in until it stands right"]
   P1: ["Paper", "Once", owner, "Nothing is ordered, not even test pieces"]
   P2: ["Paper", "Once", inspector, "No wall is closed until the visits are agreed"]
@@ -118,9 +127,11 @@ rest:
   D1: ["The machine's own test tools", "Its own list", owner, "It stays out of the house"]
   D2: ["Measuring jug, tape, trial roll-out", "Tray filled once; machine out once", second, "No chemicals in the house"]
   D3: ["Dye, white cups, clock", "Every tap, 24 hours, pressure lost", plumber, "Drinking water shut, pipes parted, air gap drawn again"]
+  D5: ["Stopwatch, measuring jug, thermometer", "Once full length with all power off; short trial each time before acid is opened", second, "No acid aboard"]
   D4: ["Stopwatch, hand meters checked with test liquid", "3 power cuts in mid-batch", second, "Bottles out and locked away, loops fed by hand"]
   K1: ["Test board, laptop", "Every signal lost, stuck, late and false", second, "The program is not loaded into the house"]
-  K2: ["Bench supply, test gas, heat source, stopwatch", "Each protection 10 times, all computers unplugged", electrician, "The equipment behind it stays off by its breaker"]
+  K2: ["Bench supply with limited current, meter", "Every contact and relay, all computers unplugged", electrician, "The lining waits"]
+  K6: ["Bench supply, test gas, heat source, stopwatch", "Each protection 10 times, all computers unplugged", electrician, "The equipment behind it stays off by its breaker"]
   R1: ["Eight load cells checked with a known weight, tape", "Twice, cells moved round by one place", trailer_engineer, "Do not drill. Weigh again; too heavy: take out before going on"]
   R3: ["Camera, torque wrench", "Every bolt", second, "Tray off again. It hides the hanger bolts"]
   R5: ["Eyes, tape, second person at the truck", "Every lamp", second, "Not on a road"]

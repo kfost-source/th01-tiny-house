@@ -7,7 +7,7 @@
 
 ## What
 
-Two rubber torsion axles for a gooseneck house trailer, cut to our width, with electric drum brakes, hubs, anti-lock that works with these hubs, four wheels, five tyres and one spare wheel. **All from one maker's system: brakes and hubs of different makers do not mix.**
+Two rubber torsion axles for a gooseneck house trailer, cut to our width, with electric drum brakes, hubs, anti-lock that works with these hubs, and five complete wheels with tyres: four to run on and one spare. **All from one maker's system: brakes and hubs of different makers do not mix.**
 
 ## Sizes and loads we have
 
@@ -20,6 +20,7 @@ Two rubber torsion axles for a gooseneck house trailer, cut to our width, with e
 | Worst single wheel | 3,424 lb (1,553 kg), all four tyres whole | CALCULATED for the older, 8.6 m house; must run again |
 | Distance between axles | 900 mm (35.4 in) | ASSUMED |
 | Track, middle to middle of tyre | 2,020 mm (79.5 in) as drawn, or 2,185 mm (86 in). With 235 mm tyres 2,185 leaves no room for bulge and covers; 2,159 (85 in) is the widest that reads as fitting | **OPEN**, see below |
+| Rim width and offset | not chosen. **Track is hub face to hub face only with zero-offset rims:** the shop must cut to the hub face, so rim and offset come first | **OPEN** |
 | Whole width | 2,438 mm (96 in) at most, tyres and covers inside | Rule in our numbers |
 | Mount | side bracket for a plate on the inner face of each rail, plates 1,494 mm (58.8 in) apart; axle centre 5.3 to 5.7 m behind the pin | Project notes, provisional |
 | Load just outside the mount, 3 g, 60% on one axle, least hitch load | about 10.8 kNm bending with 6.2 twist at 2,020 mm track; 14.2 with 6.2 at 2,185. **The tube must take 1.5 times both without yielding** | CALCULATED by hand by the reviewer of these sheets, to be renewed |
