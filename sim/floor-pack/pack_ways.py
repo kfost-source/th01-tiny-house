@@ -66,10 +66,17 @@ def one_place_tubes():
     return {"kg": kg, "bar alone": w["batteries"] * K.G * B["loads"]["along_g"] / 2 * c * 34 / BAR_I, "along": share * W / 2 * B["loads"]["along_g"] * a * b / 2 / iw + pitch * a * h / 2 / iu, "hertz along": math.sqrt(1000 * K.G / (tubes + bars)) / 2 / math.pi}
 
 
+PIPE = [(3397, 527), (3544, 500), (3775, 431), (4450, 427), (4890, 505)]      # middle of both gas pipes, room x and z (gas thread fdaaee7c)
+
+
+def pipe_z(x):
+    a, b = next((p, q) for p, q in zip(PIPE, PIPE[1:]) if p[0] <= x <= q[0]); return a[1] + (b[1] - a[1]) * (x - a[0]) / (b[0] - a[0])
+
+
 def pipe_heights():
     """MG's gas outlet and power plugs, from figures 11 and 12 of its manual at 300 dpi (389 mm = 912 dots; about 3 mm of reading error, ASSUMED to be drawn to scale), mm over the road, and the pipe's room."""
-    top = F["rail_z"][1] - 10 - 41 - 6; low = top - 288; out = low + 172.5; at = lambda x: out + (500 - out) * (x - 3397) / (3652 - 3397); half = 41
-    return {"battery": [low, top], "outlet": out, "outlet flange": [out - 55, out + 55], "plugs": [low + 194, low + 238], "over axle tube": at(3544) - half - 436, "under rear tube": Q["z"] - Q["high"] / 2 - (500 + half)}
+    top = F["rail_z"][1] - 10 - 41 - 6; low = top - 288; out = low + 172.5; half = 41
+    return {"battery": [low, top], "outlet": out, "outlet flange": [out - 55, out + 55], "plugs": [low + 194, low + 238], "over axle tube": pipe_z(3544) - half - 436, "under rear tube": Q["z"] - Q["high"] / 2 - (pipe_z(3652) + half)}
 
 
 def report():
