@@ -3,7 +3,7 @@
 
 > **DO NOT SEND. NOT AN ORDER, NOT A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. No licensed person has read it. Sending it, or asking any shop, needs the owner's yes first.
 
-**Not before:** the new neck joint is released, the leg load is reviewed, and your own truck's bed and ball have been measured.
+**Not before:** an engineer has released the new neck, the leg load is reviewed, and your own truck's bed and ball have been measured.
 
 ## What
 
@@ -17,12 +17,13 @@ One gooseneck coupler for a 2-5/16 in ball with a second latch, two safety chain
 | Load down on the ball | at most 1,225 kg (2,700 lb) shown on the scale | Planning figure (project lead, 2026-12-25). **The frame is not proven for 1,250 kg yet.** Older pages say 1,125, 1,191 and 1,256 |
 | The same, for choosing the coupler | 1,420 kg (3,130 lb) or more | Provisional |
 | Coupler | 25,000 lb or more, 1,420 kg or more downward by the maker's own word, 2-5/16 in ball; **made to SAE J2638, with a second latch that locks** | Frame study; requirement SAF-28 |
-| Sleeve in the neck | 127 mm (5 in) square, 12.7 mm wall, as drawn; the coupler with a published downward rating found has a round 4.5 in tube | **OPEN** |
+| Sleeve in the neck | 127 mm (5 in) square, 12.7 mm wall, through a tube 8 x 6 x 3/16 in with 10 mm plates; the coupler with a published downward rating found has a round 4.5 in tube | **OPEN** |
 | Chains | two, **breaking strength** 12,500 lb or more each, and fixings that hold as much. A tag may show a much lower working load | Requirement SAF-32. **They break in the jerk unless short or softened** |
 | Breakaway battery | holds all four brakes on for at least 15 minutes, at the current those four brakes draw; size of the battery not worked out | US rule 49 CFR 393.43 as remembered, **text not opened: check it first** |
 | Front legs | rated to hold 52 kN (11,700 lb) each. By our interface notes this is 2.0 times a worst load of 26 kN with one leg 20 mm low; **no further factor on top** | CALCULATED, not reviewed. Older pages say 40 and 44 |
 | Front legs, lifting | own drive: crank by hand. Lifting force not fixed | OPEN |
-| Rear jacks | 20 kN (4,500 lb) each | CALCULATED |
+| Rear jacks | 28 kN (6,300 lb) each, 6,900 mm behind the pin | Load CALCULATED, place ASSUMED |
+| Lift | legs and jacks raise the empty house 130 mm over its road height, to roll a battery in | Frame file. **Nobody under it; it then rests on stands** |
 | Weight counted | coupler 22 to 38 kg, both front legs 34 to 66 kg | ASSUMED |
 
 **None of these is released.** "Fixed" means decided by the owner; everything else is a study's figure and may move.
@@ -31,7 +32,8 @@ One gooseneck coupler for a 2-5/16 in ball with a second latch, two safety chain
 
 | Open | Who settles it |
 | --- | --- |
-| Neck joint and pin beam: a closed box round a curve, riser 190 mm further forward. Round or square sleeve follows from it | trailer |
+| Round or square sleeve, once a coupler is chosen | trailer |
+| Legs and jacks as real parts | trailer |
 | Side load on the legs: wind, slope, sliding on wet grass | trailer, anchors |
 | Travel of the legs, foot plate, and ground clearance with the leg up | trailer, guides |
 | How the chains hang so that a hand reaches them; as drawn nobody can hitch | trailer |

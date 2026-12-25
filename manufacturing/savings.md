@@ -5,7 +5,7 @@
 ## Answers
 
 - **Only about $19,100 of the $165,600 for parts rests on a published price of the very part.** The 20 dearest lines make up $154,000: $10,500 with such a price, $55,000 with the price of something like it, $88,600 pure guess. Looking the prices up did not move the total. (The cost page shows more for parts, $182,200: that is the average near the middle of the draws, and guesses run over more often than under. This page adds up the likely values.) "Published" is not the same as right: it includes solar panels at an exchange rate from memory, and a hood, a pressure tank and lamps that do not fully do what the design needs.
-- **Ways that lose little save about $34,500,** from about $457,200 to $422,700. Those you will notice save up to $23,300 more. The rest cost warmth, weight, an unsolved safety question or the machine the owner chose; they are not recommended as things stand.
+- **Ways that lose little save about $34,500,** from about $457,300 to $422,800. Those you will notice save up to $23,300 more. The rest cost warmth, weight, an unsolved safety question or the machine the owner chose; they are not recommended as things stand.
 - None is meant to weaken a safety rule, but all except those on hall and tools need a new check or a new signature first. Several add weight, and the house has none to spare.
 
 ## The 20 dearest parts lines
@@ -51,7 +51,7 @@ Ranked by what is lost, then by dollars. Each taken alone. Less for parts also m
 | 8 | Skylight from the house-building trade | **$4,900** | much | unknown, the shop gives none. Weigh it first | Vacuum glass: more heat lost. Our skylight corner clears the dew point by only 0.9 °C as it is, so plain double glass will probably fail SYS-005 (wet corner, mold). Not made for road shaking. A flashing kit comes on top | Dew-point check first. The inside pane must be laminated, which the shop does not say. Shake test. If one fails, this way is closed | $802 against $4,736 ([The Skylight Guys](https://theskylightguys.com/store/fixed-skylights/fcm-series/fcm-4672/)) |
 | 9 | Wall panels from an overseas maker of truck bodies | **$3,900** | much | about +16 kg if the inside skin can only be 1.0 mm instead of 0.8 | Only the walls, 42 of 77 m²: the maker lists XPS, and our roof needs firmer foam (DEC-005), our floor a 4.2 mm skin. You pay for 100 m². At most 100 mm in the list, not 135: about a third more heat lost through the walls in a house that is already short of winter power. New climate, dew-point and strength sums, not counted. No visit, months of waiting. Asking needs your yes | Nothing is used before test strips of the same batch have broken in the foam. The structural engineer must accept the maker | $34 per m² ([Hengyi](https://hycomposite.en.made-in-china.com/product/MEtYvWelsapI/China-XPS-PU-Foam-Refrigerated-Truck-Insulated-FRP-XPS-Sandwich-Panel.html)); 40 ft container $5,900 to 8,300 in December ([Linktrans](https://us.link-trans.com/resources/freight-market-insights/weekly-update-2026-12-15)); duty 4.2 + 12.5 + 25%, class not confirmed ([TariffsTool](https://www.tariffstool.com/hts/other-plastic-plates-3921)); inland $3,000 ASSUMED |
 
-**Own hall instead of a rented one:** saves the whole rent, about $49,400.
+**Own hall instead of a rented one:** saves the whole rent, about $49,500.
 
 ## Looked at, not among the nine
 

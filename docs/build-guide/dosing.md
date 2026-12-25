@@ -37,9 +37,10 @@
 * [Glue roller, notched spreader, scales and a timer]{Qty: 1, Cat: tool}
 
 1. Build the side walls, the locked door and the vent to outdoors.
-2. Set the tray, then roll the machine in over the ramp.
-3. Bolt the road mounts. **The machine has no mounting points yet,** so this step cannot be finished today.
-4. Roll it out again once, to prove that it can leave.
+2. The machine stands at x 3,206 to 4,203 mm; screen, stop and main switch are on its rear end and stay in reach. The can for rejected batches gets a drawer beside it, x 3,640 to 4,165.
+3. Set the tray, then roll the machine in over the ramp.
+4. Bolt the road mounts. **The machine has no mounting points yet,** so this step cannot be finished today.
+5. Roll it out again once, to prove that it can leave.
 
 >! **NOT DRAWN YET:** The machine's mounting points for the road.
 
@@ -77,15 +78,16 @@
 * [Eye and skin rinse, 15 minutes without power]{Qty: 1}
 * [Common hand tools]{Qty: 1, Cat: tool}
 
-1. Hang the rinse that works without power, about 27 kg full, on two fixings at the garden end next to the machine, over the garden tray, with the raised grate below it. It gets its own clean water and joins no pipe of the house.
-2. Fill it. Water of 16 to 38 °C, changed as its maker asks.
-3. Start it with one hand and let it run for 15 minutes with all power off. The water goes to the tray, never to the waste tank.
-4. Walk to it from the machine with eyes shut.
-5. For every drive: acid locked away first, then empty the rinse. At the new place fill and try it first, then open the acid.
+1. Its place by floor plan 5: in front of the garden glass, 27 kg when full, empty on the road.
+2. Its place by floor plan 5 is in front of the garden's glass. Hang the rinse that works without power, about 27 kg full, on two fixings at the garden end next to the machine, over the garden tray, with the raised grate below it. It gets its own clean water and joins no pipe of the house.
+3. Fill it. Water of 16 to 38 °C, changed as its maker asks.
+4. Start it with one hand and let it run for 15 minutes with all power off. The water goes to the tray, never to the waste tank.
+5. Walk to it from the machine with eyes shut.
+6. For every drive: acid locked away first, then empty the rinse. At the new place fill and try it first, then open the acid.
 
->! **NOT DRAWN YET:** The place of the rinse.
+>! **NOT DRAWN YET:** Its fixing. No product chosen.
 
->i **Open: the place.** The water study put it over the garden tray (provisional). Floor plan version 3 and the storage list do not show it. Until layout has drawn it and this step has passed, **no acid container is opened or brought aboard.** The bottle station of under 1 L does not count.
+>i **Open: how it hangs there and whether the way to it is free;** floor plan 5 gives only the place. Until this step has passed, **no acid container is opened or brought aboard.** The bottle station of under 1 L does not count.
 
 **Hold point:** The rinse itself, with water, no power. **Limit:** 15 minutes at 1.5 L/min or more, both eyes, hands free after one movement; reached from the machine in 10 s with eyes shut (ASSUMED); nothing in the way. (Source: SAF-15, M-55, PT-09)
 

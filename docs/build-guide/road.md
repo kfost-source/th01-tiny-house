@@ -25,9 +25,9 @@ Now the house is weighed, the axles get their place, and every protection is tri
 2. Lift one stand at a time by a few millimetres and slide in a load cell. **Every support that touches the house needs one,** the two front legs too: a stand without a cell hides its load and gives a wrong axle place.
 3. Read all cells, turn them round by one place and read again.
 4. Work out the weight and its middle, along and across. Work out the axle place for the planned hitch load.
-5. Compare it with the drawn place. **The axles may stand at most 20 mm to either side of it.** More than that, stop: the battery's place, the rear dirty tank, the gas pipes and closed linings would all have to move.
+5. Compare it with the drawn place, the middle between the axles 5,630 mm behind the pin. **The axles may stand at most 20 mm to either side of it.** More than that, stop: the battery's place, the rear dirty tank, the gas pipes and closed linings would all have to move.
 
->i **The planned share on the hitch is open.** Older sums used 19%, newer ones come out at 21 to 23%, and the rules here allow 21% at most. The sway study settles it first. The mount must reach the place that comes out.
+>i **The planned share on the hitch is open.** Floor plan 5 comes out at 19.4%, by calculation; the rules here allow 21% at most, and no more than 1,225 kg. The mount must reach the place that comes out.
 
 **Hold point:** Weight, middle, and axle place. **Limit:** The two readings agree within 0.5%, which leaves the hitch load about 15 to 30 kg unsure. Total with axles, garden water and cargo 5,670 kg or less, with 3% to spare. The trailer engineer signs the axle place. (Source: SYS-001, chassis.md)
 
@@ -55,10 +55,13 @@ Now the house is weighed, the axles get their place, and every protection is tri
 1. Keep the house on all six stands. Never on jacks alone.
 2. Clamp the template. A second person measures it from the hitch and from the other side before the first hole.
 3. Drill and ream. Catch the chips.
-4. Bolt hangers and web plates with isolation, bolts from inside, nuts outside. Then the axles, the brakes with anti-lock, and the wheels.
-5. Fit the breakaway switch with its own battery. With the wheels clear of the floor, pull it and try each wheel with a torque bar.
+4. **At the four places the hanger shares with the battery's cross tubes the holes exist already.** Take the 8 mm packer out and put the hanger in its place, **one tube end at a time, the frame resting on its stands,** the other three ends bolted tight. The hanger is drilled to suit; the shared holes never move.
+5. Bolt hangers and web plates with isolation, M16, bolts from inside, nuts outside. The axle tube lies in the hanger's notch and is clamped; **no weld on an axle tube.** Then the axles, the brakes with anti-lock, and the wheels.
+6. Fit the breakaway switch with its own battery. With the wheels clear of the floor, pull it and try each wheel with a torque bar.
 
-**Hold point:** Axles square to the hitch, bolts, wheel nuts. **Limit:** Left and right distance from hitch to axle within 3 mm (ASSUMED). Torque marked by a second person. Anti-lock ring and sensor on every wheel. Every wheel holds the engineer's torque for 15 minutes after the breakaway pull. (Source: DEC-018, SAF-04)
+>! **NOT DRAWN YET:** The clamp between axle tube and hanger: not settled, and a clamp on one face only could use twice the hanger's life. The axle maker's chart is missing.
+
+**Hold point:** Axles square to the hitch, bolts, wheel nuts. **Limit:** Axles 900 mm apart. Left and right distance from hitch to axle within 3 mm (ASSUMED). Torque marked by a second person. Anti-lock ring and sensor on every wheel. Every wheel holds the engineer's torque for 15 minutes after the breakaway pull. (Source: DEC-018, SAF-04)
 
 **Before it is covered:** Our own photograph or film. Axle holes, hangers, torque marks, breakaway test. Hidden by R3.
 
@@ -82,9 +85,9 @@ Now the house is weighed, the axles get their place, and every protection is tri
 2. **Lift the wooden dummy of each battery on the copy of its cradle up into the battery frame and take it down again between the axle tubes,** one at a time. Measure the gaps at both ends.
 3. Look at battery frame, tubes and catching shelves once more from below.
 
->! **NOT DRAWN YET:** Fixing of the boards; the cradle.
+>! **NOT DRAWN YET:** Fixing of the boards.
 
->i The axles may stand at most 20 mm from their drawn place; then about 13 mm stay free behind the rear strips and 16 ahead of the plugs. **To be checked in CAD first: each battery drops out between the axle tubes.**
+>i The axles may stand at most 20 mm from their drawn place; drawn in CAD, each battery drops out between the axle tubes, also with the axles moved by 20. **The same three conditions as in step E6 hold for the dummies:** house empty, frame on stands, nobody under it while something is lifted.
 
 **Hold point:** Hanger bolts before they are hidden; boards; both dummies up and down. **Limit:** Every paint mark photographed. Each dummy passes without touching anything, with shims of about 3 mm at each end. (Source: chassis.md, what others must know, point 5; sim/floor-pack/dec-055.yaml)
 
@@ -109,8 +112,8 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 1. One pipe of stainless steel, 80 mm **inside**, for each battery. **The two are never joined.** In this order from the battery: the maker's flange, air nozzle, a clamp on the battery's frame, a metal bellows of 100 mm, then clamps every 0.5 m on the trailer's frame that let the pipe slide 18 mm. **Never a clamp on an axle,** no bellows between axle tube and cross tube, no push-fit.
 2. **Leave the front piece off for now: flange, air nozzle, clamp on the battery's frame and bellows go on in step E6, after the battery is up.** Fitted now, they stand in the battery's way. The test plug closes the open front end.
-3. Fit a small sloped guard of slotted 2 mm steel under the pipes' lowest point, underside at 300 to 310 mm, on the frame, with a flap below the drain cap. No jack ever stands there.
-4. Lead them over the rear axle tube, under the rear cross tube, under the rear dirty tank and up the sun-side rear corner **between the wall and the rear guard bar,** 25 mm of jacket on the wall's side and 10 mm of air to the bar; no opening is cut in the bar, with a fall to a screw cap at the lowest point. No turn to the sun side before x 4,435 mm, because of the drain at x 3,800. Clear of the glass door, the lamps and the legal width; a jacket where hands reach.
+3. Fit the guard under the pipes: three flat steel bars 8 x 40 mm on edge, undersides at 290 mm, held by clamps only. **No hole and no weld on the trailer.** The drain cap points sideways. No jack ever stands there.
+4. Lead them over the rear axle tube, under the rear cross tube and the rear dirty tank, from x 4,450 mm bare under the sun-side rail (9 mm of air, no jacket there), their lowest point, and up the sun-side rear corner **between the wall and the rear guard bar,** 25 mm of jacket on the wall's side and 10 mm of air to the bar; no opening is cut in the bar, with a fall to a screw cap at the lowest point. No turn to the sun side before x 4,450 mm. Clear of the glass door, the lamps and the legal width; a jacket where hands reach.
 5. **From a scaffold or platform with a rail on every open side:** fit the folding top, to 1.5 m above the panels, its lever switch with a lamp at the bed, and the second mouth at 3.6 m behind its membrane.
 6. **Plug both ends and the second mouth, hold 0.3 kPa and measure the air it takes.** Watching the pressure alone shows nothing: one degree of warming changes it as much. Then take the plugs out by their red flags and blow clean air through: 20 L/s for one minute.
 7. Block the pipe with a rag, fold the top down, pull off a wire: each time the alarm says that nobody sleeps aboard.
@@ -119,7 +122,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 >i If the hall is too low, the raised top is tried in step R9 and the plug test is done with it folded. Step E6 joins the pipes to the batteries and tests that joint again. **A blocked run under the floor has no other way out:** then nobody stays in the house. The pipe ends about 5 m above the road when it is up; lightning is open.
 
-**Hold point:** Both pipes, joints, slope, mouths, plug test and blow test. **Limit:** Air taken at 0.3 kPa under the released figure; it is open. No bubble at any joint. 18 mm of air over the axle tube as drawn, less if the axles stand further back (20 at most); 50 between jacket and dirty tank less its heat shield; more than 18 to every part of the frame (ASSUMED, the pipe slides 18). Falls 5 mm a metre or more all the way. 20 L/s at about 50 Pa (CALCULATED). Each blocked, folded or broken state gives the alarm. (Source: reports/gate-3/floor-pack.md, reports/gate-3/gas-pipe-decision.md)
+**Hold point:** Both pipes, joints, slope, mouths, plug test and blow test. **Limit:** Air taken at 0.3 kPa under the released figure; it is open. No bubble at any joint. 72 mm of air over the axle tube as drawn, 65 with the axles 20 mm back; 50 between jacket and dirty tank less its heat shield; more than 18 in the direction the pipe slides, 9 under the rail (ASSUMED). Falls 5 mm a metre or more all the way. 20 L/s at about 50 Pa (CALCULATED). Each blocked, folded or broken state gives the alarm. (Source: reports/gate-3/floor-pack.md, reports/gate-3/gas-pipe-decision.md)
 
 **Before it is covered:** **STOP 3a**, state or label inspector. Gas pipe of each battery: joints, slope, mouths above the roof, plug test. Hidden by E6.
 
@@ -152,9 +155,9 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 >! **NOT DRAWN YET:** Ratings and drawings of legs, rear jacks and neck prop.
 
->i The two front legs have stood there since step S11. Nobody in the raised part unless they are locked. Two storm props for the side away from the wind are kept with the ground anchors; they are not towed and not designed yet. **All ratings of legs, jacks and prop are open:** new sums, not reviewed.
+>i The two front legs have stood there since step S11. Nobody in the raised part unless they are locked. Two storm props for the side away from the wind are kept with the ground anchors; they are not towed and not designed yet. **Ratings of legs, jacks and prop are open: no engineer has read them.** The place of the rear jacks, 6,900 mm behind the pin, is ASSUMED. Front legs and jacks need 130 mm of lift for the battery.
 
-**Hold point:** Chocks, level, legs, jacks, neck prop, second latch, chains. **Limit:** Battery guard 280 mm or more above the road, 284 drawn (300 was asked, not met). Chocks in before the first stand is lowered. Never more than 1 degree out of level (ASSUMED). Rated 2.0 times the worst calculated load, full tanks and four guests, not what the scale read in step R1. Open until reviewed: front legs 52 kN (11,700 lb) each, rear jacks 20 kN each, tyres carry 54% or more. (Source: SAF-16, SAF-32)
+**Hold point:** Chocks, level, legs, jacks, neck prop, second latch, chains. **Limit:** Battery guard 280 mm or more above the road, 284 drawn (300 was asked, not met). Chocks in before the first stand is lowered. Never more than 1 degree out of level (ASSUMED). Rated 2.0 times the worst calculated load, full tanks and four guests, not what the scale read in step R1. Open until reviewed: front legs 52 kN (11,700 lb) each, rear jacks 28 kN (6,300 lb) each, tyres carry 54% or more. (Source: SAF-16, SAF-32, chassis/frame-v1.yaml)
 
 ## R12. Entry steps that carry no current, and the meter to the ground stake {pagestep}
 
@@ -228,18 +231,19 @@ Now the house is weighed, the axles get their place, and every protection is tri
 3. Set the six anchors at the places and angles the engineer draws, each with its listed side plate.
 4. **Pull each one with the test stand, never against the house:** one line round a block, from the anchor on the other side to a hoist under a tripod. **The scale shows only the upward part. Stop at 11.3 kN for the rear anchors, 11.5 middle, 11.8 front sun side, 12.7 front door side, never at 14.**
 5. Shield or long lever at the hoist, blankets over the line on both sides. Stand beside the wall on the side of the tripod towards the far anchor, never behind the anchor or over the block. A second person keeps the other side clear, nobody is in or under the house. Look at each shaft: a bent one is not used again.
-6. Fit the straps. **Everything stays off in this step:** post, sun and battery each had their first trial, without straps, in E9 and E10. The first switching on with straps on is step R11.
-7. Open every strap by hand once while it is tight, and time it. Before straps come off: still everything off, and measured again.
+6. Hang the two wind gauges, apart from each other. **Try both every evening the house is slept in.**
+7. Fit the straps. **Everything stays off in this step:** post, sun and battery each had their first trial, without straps, in E9 and E10. The first switching on with straps on is step R11.
+8. Open every strap by hand once while it is tight, and time it. Before straps come off: still everything off, and measured again.
 
 >! **NOT DRAWN YET:** Anchor kind, number and the frame's places for the straps.
 
->i **Open:** kind, number, places and test load belong to the shell study. For nights: six on firm dry ground, provisional. Wet, soft or steeper ground asks for ten, and this house has no ten places: nobody sleeps in it there. Two of the six places fit today's frame; the others need a change of it. Opening six straps is counted at 3 to 4 minutes for one person, so the 2 minutes are not met on paper.
+>i **Open:** kind, number, places and test load belong to the shell study. For nights: six on firm dry ground, provisional, and only up to a forecast gust of 8 m/s; alarm at 12, everybody out before 15. Never on ice, packed snow, mud or slick ground. The forecast is compared with the own gauge over 50 nights before any limit is raised. Wet, soft or steeper ground asks for ten, and this house has no ten places: nobody sleeps in it there. Two of the six places fit today's frame; the others need a change of it. Opening six straps is counted at 3 to 4 minutes for one person, so the 2 minutes are not met on paper.
 
-**Hold point:** Every anchor and strap. **Limit:** 14 kN along the strap for a minute (the scale shows 11.3 to 12.7), head moves 50 mm at most; open until the shell study is reviewed. Every strap opens by hand, with two actions, without whipping. (Source: SAF-17, SAF-40, reports/gate-4/faster-anchors.md)
+**Hold point:** Every anchor and strap. **Limit:** 14 kN along the strap for a minute (the scale shows 11.3 to 12.7), head moves 30 mm at most along the strap; open until the shell study is reviewed. Every strap opens by hand, with two actions, without whipping. (Source: SAF-17, SAF-40, reports/gate-4/faster-anchors.md)
 
 ## R13. Practise leaving a live house {pagestep}
 
-**Time:** 8 person-hours (4 to 14), a guess. **People:** 2. **Skill:** careful beginner.
+**Time:** 13 person-hours (7 to 24), a guess. **People:** 2. **Skill:** careful beginner.
 
 **First finish:** R10, R12, I3, I4.
 
@@ -250,11 +254,12 @@ Now the house is weighed, the axles get their place, and every protection is tri
 1. **Everything stays off, and the post is unplugged.** Straps on, dry ground, first by day, then in the dark.
 2. Main switch off on the way. With gas or refrigerant touch no switch.
 3. The slower person first, helped while both are still on the house. Hand on the steps' rail only, no jump, short steps for the first 3 m, no hand on strap, chain or leg. Nobody goes back.
-4. **Residents do not pull the plug:** the post may be live too. Practise the call: "the house may be live".
+4. **Then five unannounced trials at night,** in the dark, from the bed: both people out and clear of the house. Straps on, everything off. Write each time down.
+5. **Residents do not pull the plug:** the post may be live too. Practise the call: "the house may be live".
 
 >i The house is not for people who cannot climb down such steps in the dark. After fire or smoke alone: out at once, normally. The voltage alarm may switch off by itself; the strap alarm only sounds.
 
-**Hold point:** The practice, both doors. **Limit:** Each person out by both doors in the dark, 3 times, without touching house and ground at once (number ASSUMED). (Source: reports/gate-3/night-and-touch.md, HZ-59, SAF-40)
+**Hold point:** The practice, both doors. **Limit:** Each person out by both doors in the dark, 3 times, without touching house and ground at once. Both out and clear within 3 minutes in all five night trials (numbers ASSUMED). (Source: reports/gate-3/night-and-touch.md, HZ-59, SAF-40)
 
 ## R11. First switching on with ground straps on {pagestep}
 
@@ -296,11 +301,11 @@ Now the house is weighed, the axles get their place, and every protection is tri
 
 1. Both tail lamps at one height and as far back as the gas pipes allow; the pipes of step F2 come after them.
 2. Fit lamps, reflectors, reflective tape, plate and rear bar.
-3. Rear bar at x 4,935 to 5,007 mm, about 120 mm further back than first drawn, so that the gas pipes rise in front of it. **A proposal; the trailer study has not agreed yet.**
+3. Rear bar at x 4,935 to 5,007 mm, about 120 mm further back than first drawn, so that the gas pipes rise in front of it. Its two arms are 12 mm steel plates on the inner faces of the rails.
 4. Fit tyre pressure and hub heat sensors.
 5. Fit the labels: rated weight, tyre pressure, 55 mph, nobody rides inside.
 
->! **NOT DRAWN YET:** Place of the rear bar and its longer holders.
+>! **NOT DRAWN YET:** The arms of the rear bar were not calculated on this frame. The lamps have to move behind or beside the bar; no place is drawn.
 
 **Witness point:** Lamps and rear bar. **Limit:** All lamps of FMVSS 108. Lower edge of the bar 560 mm or less above the road. (Source: LEG-03, SAF-07)
 
