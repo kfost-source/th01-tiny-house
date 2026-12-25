@@ -30,7 +30,7 @@
 - [ ] Nothing joins house and truck? <!-- NO RULE -->
 - [ ] Anchors, straps and drive machine out of the open front of the bed. <!-- SAF-17, guides -->
 - [ ] Drive forward slowly, straight. Stop after 3 ft (1 m), look. Park 10 m (33 ft) away, engine off. <!-- makers, SAF-23 -->
-- [ ] Level the house with the front legs. Then rear jacks (open, 20 kN each or more*) down and firm, on pads. <!-- SAF-16, guides -->
+- [ ] Level the house with the front legs. Then rear jacks (open, 20 kN each or more*) firm on pads. <!-- SAF-16, guides -->
 - [ ] Look at both leg locks and all chocks again. **Until then nobody goes in.** <!-- SAF-16, SAF-27 -->
 
 Then [Arriving](1-arriving.md).

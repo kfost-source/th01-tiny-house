@@ -17,7 +17,7 @@
 
 **Couple**
 
-- [ ] Back up slowly, straight, until the ball is under the coupler. Head and body never under. <!-- makers -->
+- [ ] Back up slowly until the ball is under the coupler. Never under it. <!-- makers -->
 - [ ] Park, parking brake on, engine off. <!-- NO RULE, SAF-23 -->
 - [ ] Lower both legs evenly until the house sits on the ball. Close the coupler, **lock the second latch** (open). <!-- makers, SAF-28 -->
 - [ ] **Lift test:** truck in Park, engine off, nobody in or near it. With the legs, raise the truck's rear 1 inch (25 mm), no more. The coupler must hold. <!-- makers -->
