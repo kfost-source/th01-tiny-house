@@ -86,6 +86,8 @@ Program and drawing; the rules exist.
 | Shell | Windows | What the side rails of the sun rollers at garden window and skylight are screwed to: a solid glass-fibre strip in the hole's side edges (Windows' proposal) or the window's frame. Until then not out above 10 m/s | ICD-09 |
 | Layout | Air | Plan 4 must confirm the preheater over the bath, box x 20 to 312, y 1,160 to 1,452: 13 mm free above it and 0.3 m to the next bend are not shown | ICD-09 |
 | Climate | Air, Interior | A second bed fan: place and weight, if there is one. Air has one | ICD-09 |
+| Shell | Interior, Garden | One joint plate under the garden front's rear post and the dosing machine's leg, x 3,519 to 3,719, y 600 to 975, 5.2 and 3.93 kN at once | ICD-09 |
+| Plumbing | Interior | Garden tank strap to x 1,765 and the water vessels' front hold to x 3,457: yes or no | ICD-09 |
 | Shell | Anchors | Bed ladder: 2.4 kN on a lower bolt if the foot slides, 1.6 allowed; plate length for bolts 250 mm apart. Bath ladder: the joined frame run as a whole | ICD-09 |
 | Shell | Anchors, Garden | The bath ladder's bar at 760 mm; two holds a bar for the dosing machine (3.9 kN each if one is open); a value for the outer skin | ICD-09 |
 | Electrical | Cooling, Controls | When only charging is forbidden (hot or cold battery), may the sun go on feeding the house? Does the inverter pass shore power on with the battery off? Users say it may not | N-53 |

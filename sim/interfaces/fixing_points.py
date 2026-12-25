@@ -32,6 +32,7 @@ def load(i, D):
 
 def points(i):
     if i["wall"] == "any" or i["place"] == "open": return []
+    if "pts" in i: return [tuple(p) for p in i["pts"]]
     a, b = AXES[i["wall"]]; return list(itertools.product(i[a], i[b]))
 
 
@@ -62,7 +63,7 @@ def clashes(D):
         if w == "floor" and q[1] > H["wheel_x"][0] and q[0] < H["wheel_x"][1] and (q[2] < H["wheel_y"][0] or q[3] > H["wheel_y"][1]): say("plate lies in the wheel cover, not in the floor")
         if w in ("sun", "door") and q[1] > H["wheel_x"][0] and q[0] < H["wheel_x"][1] and q[2] < H["wheel_z"]: say("behind the wheel cover")
     for (i, p, q), (j, r, s) in itertools.combinations(all_, 2):
-        if i["wall"] == j["wall"] and gap(q, s) < 0 and not (i is j and "ladder" in i["n"]): out.append((i["n"], i["wall"], p, f"plate meets that of: {j['n']}" if i is not j else "its own plates meet: one longer plate"))
+        if i["wall"] == j["wall"] and gap(q, s) < 0 and i.get("shares") != j["n"] and j.get("shares") != i["n"] and not (i is j and "ladder" in i["n"]): out.append((i["n"], i["wall"], p, f"plate meets that of: {j['n']}" if i is not j else "its own plates meet: one longer plate"))
     return list(dict.fromkeys(out))
 
 
@@ -90,12 +91,12 @@ def text(D):
     o += [f"| {a} | {w}, {' and '.join('/'.join(f'{x:,}' for x in p) for p in ps)} | {t} |" for (a, w, t), ps in seen.items()] + [""]
     o += ["## The whole list", "", "| | Thing | Owner | In | x | y | z | Points | Load | Plate, allowed | Place | From |", "|" + " --- |" * 12]
     for r in R:
-        i = r["item"]; v = lambda a: cr(i[a]) if a in i and i["place"] != "open" else {"sun": {"y": "0"}, "door": {"y": "2,146"}, "rear": {"x": "4,676"}, "floor": {"z": "0"}, "deck": {"z": "1,149"}, "ceiling": {"z": "2,440"}}.get(i["wall"], {}).get(a, "?")
+        i = dict(r["item"]); i.update(zip(AXES.get(i["wall"], ()), zip(*i.get("pts", [])))); v = lambda a: cr(i[a]) if a in i and i["place"] != "open" else {"sun": {"y": "0"}, "door": {"y": "2,146"}, "rear": {"x": "4,676"}, "floor": {"z": "0"}, "deck": {"z": "1,149"}, "ceiling": {"z": "2,440"}}.get(i["wall"], {}).get(a, "?")
         o.append(f"| {r['id']} | {i['n']} | {i['by']} | {'open' if i['wall'] == 'any' else i['wall']} | {v('x')} | {v('y')} | {v('z')} | {r['n']} | {f(r['f'])} | {r['plate']}, {r['limit']} | {i['place']} | {i['why']} |")
     o += ["", "## Outside: no plate and no value yet", "", "Shell's plates sit behind the inner skin. **For the outer skin nobody has a value.**", "", "| Thing | Owner | Where |", "| --- | --- | --- |"] + [f"| {a} | {b} | {c} |" for a, b, c in D["outside"]]
     o += ["", "## Holes that are known to be missing here", ""] + [f"- {s}." for s in D["floor_later"]]
     o += ["", "## Small things, a nut without a plate", ""] + [f"- {s}." for s in D["small"]]
-    o += ["", "## How it was counted, and what is not in it", "", "- A stiff body on equal springs, 3 g up or down, 0.8 along and 0.5 across at once, times 1.5, each point open in turn. Real things bend and rest on the floor or wall, which mostly helps. **Things without a place are counted as an even share: a lower bound.** Loads taken from owners' pages follow their rules.", "- The weight list has no line of its own for the plates; small screw nuts, glue and the panels' foam that falls away are not counted.",
+    o += ["", "## How it was counted, and what is not in it", "", "- A stiff body on equal springs, 3 g up or down, 0.8 along and 0.5 across at once, times 1.5, each point open in turn. Real things bend and rest on the floor or wall, which mostly helps. **Things without a place are counted as an even share: a lower bound.** Loads taken from owners' pages follow their rules.", "- The weight list has no line of its own for the plates; a cupboard's plate takes two nuts 50 mm apart; small screw nuts, glue and the panels' foam that falls away are not counted.",
           "- **Not in it:** windows and doors (own frames), glue and bolts between house and frame (ICD-09), tanks and battery under the floor (on the frame), wall cupboards that plan 3 no longer has, " + "; ".join(D["left_out"]) + ", the outdoor unit and boxes hung on the neck.", "- Every plate is aluminium in a glass-fibre wall. **Whether one that joins hand and frame counts as live metal is for electrical** (the ladder plates do)."]
     return "\n".join(o) + "\n"
 

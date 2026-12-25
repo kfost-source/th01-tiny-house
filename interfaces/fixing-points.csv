@@ -36,20 +36,16 @@ FP-07,"Low shelves, wall",Garden,door,3266,2146,1200,0.87,wall,120x120,5,2.4,set
 FP-08,"Low shelves, front feet",Garden,floor,2632,1560,0,0.87,floor,120x120,5,3.6,set
 FP-08,"Low shelves, front feet",Garden,floor,3200,1560,0,0.87,floor,120x120,5,3.6,set
 FP-09,"Garden glass front, two posts, two bolts each",Interior,floor,1581,825,0,5.2,post,200x300,8,8.0,drawn
-FP-09,"Garden glass front, two posts, two bolts each",Interior,floor,3619,825,0,5.2,post,200x300,8,8.0,drawn
-FP-10,"Garden glass front, post heads",Interior,ceiling,1541,825,2440,0.46,roof,80x80,4,1.3,set
-FP-10,"Garden glass front, post heads",Interior,ceiling,1621,825,2440,0.46,roof,80x80,4,1.3,set
-FP-10,"Garden glass front, post heads",Interior,ceiling,3579,825,2440,0.46,roof,80x80,4,1.3,set
-FP-10,"Garden glass front, post heads",Interior,ceiling,3659,825,2440,0.46,roof,80x80,4,1.3,set
+FP-10,"Garden glass front, front post head",Interior,ceiling,1541,825,2440,0.46,roof,80x80,4,1.3,set
+FP-10,"Garden glass front, front post head",Interior,ceiling,1621,825,2440,0.46,roof,80x80,4,1.3,set
 FP-11,"Garden glass front, middle foot that unbolts",Interior,floor,2600,825,0,0.71,floor,120x120,5,3.6,set
-FP-12,"Dosing machine, two front legs",Garden,floor,3660,660,0,3.93,floor,120x120,5,3.6,set
-FP-12,"Dosing machine, two front legs",Garden,floor,4600,660,0,3.93,floor,120x120,5,3.6,set
+FP-12,"Dosing machine, rear one of its two front legs",Garden,floor,4600,660,0,3.93,floor,120x120,5,3.6,set
 FP-13,"Dosing machine, two wall shoes",Garden,sun,3660,0,363,3.93,wall,120x120,5,2.4,set
 FP-13,"Dosing machine, two wall shoes",Garden,sun,4600,0,363,3.93,wall,120x120,5,2.4,set
-FP-14,Cleaning cupboard,Interior,sun,1275,0,300,0.88,wall,120x120,5,2.4,set
-FP-14,Cleaning cupboard,Interior,sun,1275,0,1950,0.88,wall,120x120,5,2.4,set
-FP-14,Cleaning cupboard,Interior,sun,1470,0,300,0.88,wall,120x120,5,2.4,set
-FP-14,Cleaning cupboard,Interior,sun,1470,0,1950,0.88,wall,120x120,5,2.4,set
+FP-14,Cleaning cupboard,Interior,sun,1275,0,300,1.77,wall,120x120,5,2.4,set
+FP-14,Cleaning cupboard,Interior,sun,1275,0,1950,1.77,wall,120x120,5,2.4,set
+FP-14,Cleaning cupboard,Interior,sun,1470,0,300,1.77,wall,120x120,5,2.4,set
+FP-14,Cleaning cupboard,Interior,sun,1470,0,1950,1.77,wall,120x120,5,2.4,set
 FP-15,"Power bay, wall",Electrical,door,3145,2146,1400,1.86,wall,120x120,5,2.4,set
 FP-15,"Power bay, wall",Electrical,door,3145,2146,2360,1.86,wall,120x120,5,2.4,set
 FP-15,"Power bay, wall",Electrical,door,3290,2146,1400,1.86,wall,120x120,5,2.4,set
@@ -115,14 +111,14 @@ FP-28,"Drinking tank, end stops",Plumbing,floor,2105,310,0,2.58,floor,120x120,5,
 FP-28,"Drinking tank, end stops",Plumbing,floor,2105,580,0,2.58,floor,120x120,5,3.6,set
 FP-28,"Drinking tank, end stops",Plumbing,floor,3345,310,0,2.58,floor,120x120,5,3.6,set
 FP-28,"Drinking tank, end stops",Plumbing,floor,3345,580,0,2.58,floor,120x120,5,3.6,set
-FP-29,"Garden tanks, straps",Plumbing,floor,1660,90,0,1.32,floor,120x120,5,3.6,set
-FP-29,"Garden tanks, straps",Plumbing,floor,1660,790,0,1.32,floor,120x120,5,3.6,set
+FP-29,"Garden tanks, straps",Plumbing,floor,1765,90,0,1.32,floor,120x120,5,3.6,set
+FP-29,"Garden tanks, straps",Plumbing,floor,1765,790,0,1.32,floor,120x120,5,3.6,set
 FP-29,"Garden tanks, straps",Plumbing,floor,1920,90,0,1.32,floor,120x120,5,3.6,set
 FP-29,"Garden tanks, straps",Plumbing,floor,1920,790,0,1.32,floor,120x120,5,3.6,set
-FP-30,Water treatment vessels,Plumbing,floor,3500,320,0,2.78,floor,120x120,5,3.6,set
-FP-30,Water treatment vessels,Plumbing,floor,3500,700,0,2.78,floor,120x120,5,3.6,set
-FP-31,"Water treatment vessels, back",Plumbing,sun,3340,0,400,2.78,wall,120x120,5,2.4,set
-FP-31,"Water treatment vessels, back",Plumbing,sun,3490,0,400,2.78,wall,120x120,5,2.4,set
+FP-30,Water treatment vessels,Plumbing,floor,3457,320,0,2.35,floor,120x120,5,3.6,set
+FP-30,Water treatment vessels,Plumbing,floor,3457,700,0,2.35,floor,120x120,5,3.6,set
+FP-31,"Water treatment vessels, back",Plumbing,sun,3340,0,400,2.35,wall,120x120,5,2.4,set
+FP-31,"Water treatment vessels, back",Plumbing,sun,3490,0,400,2.35,wall,120x120,5,2.4,set
 FP-32,Water heater under the stairs,Plumbing,floor,160,1750,0,0.64,floor,120x120,5,3.6,set
 FP-32,Water heater under the stairs,Plumbing,floor,160,2080,0,0.64,floor,120x120,5,3.6,set
 FP-32,Water heater under the stairs,Plumbing,floor,625,1750,0,0.64,floor,120x120,5,3.6,set
@@ -135,33 +131,25 @@ FP-34,Toilet,Plumbing,floor,140,1070,0,1.5,floor,120x120,5,3.6,set
 FP-34,Toilet,Plumbing,floor,140,1390,0,1.5,floor,120x120,5,3.6,set
 FP-34,Toilet,Plumbing,floor,460,1070,0,1.5,floor,120x120,5,3.6,set
 FP-34,Toilet,Plumbing,floor,460,1390,0,1.5,floor,120x120,5,3.6,set
-FP-35,Grab bar in the shower,Interior,any,,,,1.67,"wall, if it is one",120x120,5,2.4,open
-FP-35,Grab bar in the shower,Interior,any,,,,1.67,"wall, if it is one",120x120,5,2.4,open
+FP-35,Grab bar in the shower,Interior,sun,80,0,950,1.67,wall,120x120,5,2.4,set
+FP-35,Grab bar in the shower,Interior,sun,380,0,950,1.67,wall,120x120,5,2.4,set
 FP-36,Level grab bar under the bath window,Anchors,sun,880,0,700,1.35,wall,120x120,5,2.4,drawn
 FP-36,Level grab bar under the bath window,Anchors,sun,1080,0,700,1.35,wall,120x120,5,2.4,drawn
-FP-37,"Linen cabinet, the step to the bath window",Interior,sun,935,0,200,1.5,wall,120x120,5,2.4,set
-FP-37,"Linen cabinet, the step to the bath window",Interior,sun,935,0,460,1.5,wall,120x120,5,2.4,set
-FP-37,"Linen cabinet, the step to the bath window",Interior,sun,1115,0,200,1.5,wall,120x120,5,2.4,set
-FP-37,"Linen cabinet, the step to the bath window",Interior,sun,1115,0,460,1.5,wall,120x120,5,2.4,set
-FP-38,"Shower tray, curtain rail and hatch",Interior,any,,,,0.3,"wall, if it is one",120x120,5,2.4,open
-FP-38,"Shower tray, curtain rail and hatch",Interior,any,,,,0.3,"wall, if it is one",120x120,5,2.4,open
-FP-38,"Shower tray, curtain rail and hatch",Interior,any,,,,0.3,"wall, if it is one",120x120,5,2.4,open
-FP-38,"Shower tray, curtain rail and hatch",Interior,any,,,,0.3,"wall, if it is one",120x120,5,2.4,open
-FP-38,"Shower tray, curtain rail and hatch",Interior,any,,,,0.3,"wall, if it is one",120x120,5,2.4,open
-FP-38,"Shower tray, curtain rail and hatch",Interior,any,,,,0.3,"wall, if it is one",120x120,5,2.4,open
-FP-39,Bay panels 1 and 2,Interior,floor,2199,1790,0,0.12,floor,120x120,5,3.6,set
-FP-39,Bay panels 1 and 2,Interior,floor,3351,1790,0,0.12,floor,120x120,5,3.6,set
-FP-40,"Bay panels 1 and 2, back",Interior,door,2199,2146,300,0.12,wall,120x120,5,2.4,set
-FP-40,"Bay panels 1 and 2, back",Interior,door,2199,2146,850,0.12,wall,120x120,5,2.4,set
-FP-40,"Bay panels 1 and 2, back",Interior,door,3351,2146,300,0.12,wall,120x120,5,2.4,set
-FP-40,"Bay panels 1 and 2, back",Interior,door,3351,2146,850,0.12,wall,120x120,5,2.4,set
+FP-37,"Linen cabinet, the step to the bath window",Interior,floor,935,90,0,1.5,floor,120x120,5,3.6,set
+FP-37,"Linen cabinet, the step to the bath window",Interior,floor,935,410,0,1.5,floor,120x120,5,3.6,set
+FP-37,"Linen cabinet, the step to the bath window",Interior,floor,1115,90,0,1.5,floor,120x120,5,3.6,set
+FP-37,"Linen cabinet, the step to the bath window",Interior,floor,1115,410,0,1.5,floor,120x120,5,3.6,set
+FP-39,Bay panels 1 and 2,Interior,floor,2199,1790,0,0.16,floor,120x120,5,3.6,set
+FP-39,Bay panels 1 and 2,Interior,floor,3351,1790,0,0.16,floor,120x120,5,3.6,set
+FP-40,"Bay panel 1, back",Interior,door,2199,2146,300,0.16,wall,120x120,5,2.4,set
+FP-40,"Bay panel 1, back",Interior,door,2199,2146,850,0.16,wall,120x120,5,2.4,set
 FP-41,Side wall 1 beside the dosing machine,Garden,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
 FP-41,Side wall 1 beside the dosing machine,Garden,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
 FP-41,Side wall 1 beside the dosing machine,Garden,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
 FP-41,Side wall 1 beside the dosing machine,Garden,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
-FP-42,Bath wall,Interior,floor,1195,120,0,0.9,floor,120x120,5,3.6,set
+FP-42,Bath wall,Interior,floor,1195,250,0,0.9,floor,120x120,5,3.6,set
 FP-42,Bath wall,Interior,floor,1195,780,0,0.9,floor,120x120,5,3.6,set
-FP-43,"Bath wall, head",Interior,ceiling,1195,120,2440,0.9,roof,80x80,4,1.3,set
+FP-43,"Bath wall, head",Interior,ceiling,1195,250,2440,0.9,roof,80x80,4,1.3,set
 FP-43,"Bath wall, head",Interior,ceiling,1195,780,2440,0.9,roof,80x80,4,1.3,set
 FP-44,Stair wall,Interior,floor,100,1623,0,0.9,floor,120x120,5,3.6,set
 FP-44,Stair wall,Interior,floor,1100,1623,0,0.9,floor,120x120,5,3.6,set
@@ -171,19 +159,19 @@ FP-45,Stairs with drawers,Interior,floor,940,1720,0,1.29,floor,120x120,5,3.6,set
 FP-45,Stairs with drawers,Interior,floor,940,2070,0,1.29,floor,120x120,5,3.6,set
 FP-46,"Stairs, top",Interior,front,0,1720,950,1.29,wall,120x120,5,2.4,set
 FP-46,"Stairs, top",Interior,front,0,2070,950,1.29,wall,120x120,5,2.4,set
-FP-47,Handrail at the stairs,Interior,any,,,,1.35,"wall, if it is one",120x120,5,2.4,open
-FP-47,Handrail at the stairs,Interior,any,,,,1.35,"wall, if it is one",120x120,5,2.4,open
-FP-47,Handrail at the stairs,Interior,any,,,,1.35,"wall, if it is one",120x120,5,2.4,open
+FP-47,Handrail at the stairs,Interior,door,930,2146,1194,1.35,wall,120x120,5,2.4,set
+FP-47,Handrail at the stairs,Interior,door,550,2146,1544,1.35,wall,120x120,5,2.4,set
+FP-47,Handrail at the stairs,Interior,door,150,2146,1912,1.35,wall,120x120,5,2.4,set
 FP-48,"Kitchen block, wall",Interior,door,4320,2146,300,1.6,wall,120x120,5,2.4,set
 FP-48,"Kitchen block, wall",Interior,door,4320,2146,800,1.6,wall,120x120,5,2.4,set
 FP-48,"Kitchen block, wall",Interior,door,4590,2146,300,1.6,wall,120x120,5,2.4,set
 FP-48,"Kitchen block, wall",Interior,door,4590,2146,800,1.6,wall,120x120,5,2.4,set
 FP-49,"Kitchen block, floor",Interior,floor,4470,1650,0,1.6,floor,120x120,5,3.6,set
 FP-49,"Kitchen block, floor",Interior,floor,4610,1650,0,1.6,floor,120x120,5,3.6,set
-FP-50,"Hob block and worktops, wall",Interior,door,3941,2146,770,1.85,wall,120x120,5,2.4,set
-FP-50,"Hob block and worktops, wall",Interior,door,4186,2146,770,1.85,wall,120x120,5,2.4,set
-FP-51,"Hob block and worktops, floor",Interior,floor,3950,1650,0,1.85,floor,120x120,5,3.6,set
-FP-51,"Hob block and worktops, floor",Interior,floor,4180,1650,0,1.85,floor,120x120,5,3.6,set
+FP-50,"Hob block and worktops, wall",Interior,door,3955,2146,770,1.88,wall,120x120,5,2.4,set
+FP-50,"Hob block and worktops, wall",Interior,door,4186,2146,770,1.88,wall,120x120,5,2.4,set
+FP-51,"Hob block and worktops, floor",Interior,floor,3955,1650,0,1.88,floor,120x120,5,3.6,set
+FP-51,"Hob block and worktops, floor",Interior,floor,4180,1650,0,1.88,floor,120x120,5,3.6,set
 FP-52,Fridge,Interior,door,3441,2146,300,1.36,wall,120x120,5,2.4,set
 FP-52,Fridge,Interior,door,3441,2146,750,1.36,wall,120x120,5,2.4,set
 FP-52,Fridge,Interior,door,3816,2146,300,1.36,wall,120x120,5,2.4,set
@@ -204,38 +192,31 @@ FP-56,Shelf over the rear window,Interior,rear,4676,1035,2150,0.18,wall,120x120,
 FP-56,Shelf over the rear window,Interior,rear,4676,1035,2350,0.18,wall,120x120,5,2.4,set
 FP-56,Shelf over the rear window,Interior,rear,4676,1380,2150,0.18,wall,120x120,5,2.4,set
 FP-56,Shelf over the rear window,Interior,rear,4676,1380,2350,0.18,wall,120x120,5,2.4,set
-FP-57,Table,Interior,any,,,,1.5,"wall, if it is one",120x120,5,2.4,open
-FP-57,Table,Interior,any,,,,1.5,"wall, if it is one",120x120,5,2.4,open
-FP-57,Table,Interior,any,,,,1.5,"wall, if it is one",120x120,5,2.4,open
-FP-57,Table,Interior,any,,,,1.5,"wall, if it is one",120x120,5,2.4,open
-FP-58,Two stools hung up for the road,Interior,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
-FP-58,Two stools hung up for the road,Interior,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
-FP-58,Two stools hung up for the road,Interior,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
-FP-58,Two stools hung up for the road,Interior,any,,,,0.09,"wall, if it is one",120x120,5,2.4,open
-FP-59,Load rings in the aisle for the road,Layout,floor,1700,1060,0,2.8,floor,120x120,5,3.6,set
-FP-59,Load rings in the aisle for the road,Layout,floor,1700,1400,0,2.8,floor,120x120,5,3.6,set
-FP-59,Load rings in the aisle for the road,Layout,floor,2590,1060,0,2.8,floor,120x120,5,3.6,set
-FP-59,Load rings in the aisle for the road,Layout,floor,2590,1400,0,2.8,floor,120x120,5,3.6,set
-FP-59,Load rings in the aisle for the road,Layout,floor,3480,1060,0,2.8,floor,120x120,5,3.6,set
-FP-59,Load rings in the aisle for the road,Layout,floor,3480,1400,0,2.8,floor,120x120,5,3.6,set
+FP-59,Load rings in the aisle for the road,Layout,floor,1700,1060,0,2.95,floor,120x120,5,3.6,set
+FP-59,Load rings in the aisle for the road,Layout,floor,1700,1400,0,2.95,floor,120x120,5,3.6,set
+FP-59,Load rings in the aisle for the road,Layout,floor,2590,1060,0,2.95,floor,120x120,5,3.6,set
+FP-59,Load rings in the aisle for the road,Layout,floor,2590,1400,0,2.95,floor,120x120,5,3.6,set
+FP-59,Load rings in the aisle for the road,Layout,floor,3480,1060,0,2.95,floor,120x120,5,3.6,set
+FP-59,Load rings in the aisle for the road,Layout,floor,3480,1400,0,2.95,floor,120x120,5,3.6,set
 FP-61,Bed base,Interior,deck,-2330,130,1149,0.86,floor,120x120,5,3.6,set
 FP-61,Bed base,Interior,deck,-2330,1520,1149,0.86,floor,120x120,5,3.6,set
 FP-61,Bed base,Interior,deck,-1405,130,1149,0.86,floor,120x120,5,3.6,set
 FP-61,Bed base,Interior,deck,-1405,1520,1149,0.86,floor,120x120,5,3.6,set
 FP-61,Bed base,Interior,deck,-480,130,1149,0.86,floor,120x120,5,3.6,set
 FP-61,Bed base,Interior,deck,-480,1520,1149,0.86,floor,120x120,5,3.6,set
-FP-62,Clothes shelf,Interior,sun,-300,0,1300,0.71,wall,120x120,5,2.4,set
-FP-62,Clothes shelf,Interior,sun,-300,0,1950,0.71,wall,120x120,5,2.4,set
-FP-62,Clothes shelf,Interior,sun,-100,0,1300,0.71,wall,120x120,5,2.4,set
-FP-62,Clothes shelf,Interior,sun,-100,0,1950,0.71,wall,120x120,5,2.4,set
-FP-63,"Clothes shelf, foot at its free end",Interior,deck,-310,900,1149,0.71,floor,120x120,5,3.6,set
-FP-63,"Clothes shelf, foot at its free end",Interior,deck,-185,900,1149,0.71,floor,120x120,5,3.6,set
+FP-62,Clothes shelf,Interior,sun,-300,0,1300,0.8,wall,120x120,5,2.4,set
+FP-62,Clothes shelf,Interior,sun,-300,0,1950,0.8,wall,120x120,5,2.4,set
+FP-62,Clothes shelf,Interior,sun,-100,0,1300,0.8,wall,120x120,5,2.4,set
+FP-62,Clothes shelf,Interior,sun,-100,0,1950,0.8,wall,120x120,5,2.4,set
+FP-63,"Clothes shelf, foot at its free end",Interior,deck,-310,900,1149,0.8,floor,120x120,5,3.6,set
+FP-63,"Clothes shelf, foot at its free end",Interior,deck,-185,900,1149,0.8,floor,120x120,5,3.6,set
 FP-64,"Bed wall and door, foot",Interior,deck,-60,120,1149,1.35,floor,120x120,5,3.6,set
 FP-64,"Bed wall and door, foot",Interior,deck,-60,820,1149,1.35,floor,120x120,5,3.6,set
 FP-64,"Bed wall and door, foot",Interior,deck,-60,1520,1149,1.35,floor,120x120,5,3.6,set
-FP-65,"Bed wall and door, head",Interior,ceiling,-60,120,2440,1.35,roof,80x80,4,1.3,set
-FP-65,"Bed wall and door, head",Interior,ceiling,-60,820,2440,1.35,roof,80x80,4,1.3,set
-FP-65,"Bed wall and door, head",Interior,ceiling,-60,1520,2440,1.35,roof,80x80,4,1.3,set
+FP-65,"Bed wall and door, head",Interior,ceiling,-60,120,2440,1.05,roof,80x80,4,1.3,set
+FP-65,"Bed wall and door, head",Interior,ceiling,-60,590,2440,1.05,roof,80x80,4,1.3,set
+FP-65,"Bed wall and door, head",Interior,ceiling,-60,1060,2440,1.05,roof,80x80,4,1.3,set
+FP-65,"Bed wall and door, head",Interior,ceiling,-60,1520,2440,1.05,roof,80x80,4,1.3,set
 FP-66,"Bed ladder door side, plates of two bolts",Anchors,door,-1550,2146,1230,2.4,bed ladder,330x80,5,1.6,drawn
 FP-66,"Bed ladder door side, plates of two bolts",Anchors,door,-1550,2146,1350,2.4,bed ladder,330x80,5,1.6,drawn
 FP-66,"Bed ladder door side, plates of two bolts",Anchors,door,-1100,2146,1230,2.4,bed ladder,330x80,5,1.6,drawn
@@ -262,3 +243,10 @@ FP-72,"Grab bars at the bed window, sun side",Anchors,sun,-2150,0,1490,1.35,wall
 FP-72,"Grab bars at the bed window, sun side",Anchors,sun,-2150,0,1890,1.35,wall,120x120,5,2.4,drawn
 FP-72,"Grab bars at the bed window, sun side",Anchors,sun,-1000,0,1490,1.35,wall,120x120,5,2.4,drawn
 FP-72,"Grab bars at the bed window, sun side",Anchors,sun,-1000,0,1890,1.35,wall,120x120,5,2.4,drawn
+FP-73,"Garden glass front, rear post, and the dosing machine's leg: one joint plate","Interior, Garden, Shell",floor,3619,787,0,9.13,joint,200x375,8,8.0,set
+FP-74,"Garden glass front, rear post head",Interior,ceiling,3650,775,2440,0.46,roof,80x80,4,1.3,set
+FP-74,"Garden glass front, rear post head",Interior,ceiling,3650,875,2440,0.46,roof,80x80,4,1.3,set
+FP-75,"Bay panel 2, back",Interior,door,3351,2146,300,0.16,wall,120x120,5,2.4,set
+FP-75,"Bay panel 2, back",Interior,door,3351,2146,950,0.16,wall,120x120,5,2.4,set
+FP-76,"Stair wall, head",Interior,ceiling,100,1623,2440,0.9,roof,80x80,4,1.3,set
+FP-76,"Stair wall, head",Interior,ceiling,1100,1623,2440,0.9,roof,80x80,4,1.3,set
