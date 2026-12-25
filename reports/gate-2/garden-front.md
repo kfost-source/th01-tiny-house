@@ -1,16 +1,16 @@
 # The garden's front: what holds the panes
 
-**2026-12-25. Shorter gooseneck, first floor plan. Proposal, part of DEC-043.** Fifth version: posts twice as thick, new feet, all road loads counted at once. Three separate reviews had 13, 13 and 12 findings. Hand sums only. Nothing was drawn in CAD, built or tested.
+**2026-12-25. Shorter gooseneck, first floor plan. Proposal, part of DEC-043.** Sixth version: the leaves have an open air slot, asked for by the climate and garden threads; before that thicker posts, new feet and all road loads at once. Three separate reviews had 13, 13 and 12 findings. Hand sums only. Nothing was drawn in CAD, built or tested.
 
 ## Result
 
 - **The front gets a frame of its own:** two posts from floor to ceiling, two beams between them, three sliding leaves. The garden rack carries none of it.
-- **Panes of stretched clear film (ETFE, 0.1 mm) in thin aluminium frames.** It weighs least and is hardly any fuel: 10 MJ against 321 for clear plastic sheet. This matters because the front stands beside the way to the front door.
-- **About 45 kg against 30 in the weight list** (CALCULATED from partly ASSUMED parts). The thicker posts add 3 kg to the third version. The second said 32: it had left out the film's clamps, a frame at the high shelves, stronger joints and locks. Blind, light strip and spill trough hang on it and have their own lines (of the blind's 9.3 kg, 6.5 hang here; the rest is at the other shelves).
+- **Panes of stretched clear film (ETFE, 0.1 mm) in thin aluminium frames.** It weighs least and is hardly any fuel: 9 MJ against 302 for clear plastic sheet. This matters because the front stands beside the way to the front door.
+- **About 45 kg against 30 in the weight list** (CALCULATED from partly ASSUMED parts). The thicker posts add 3 kg to the third version, the slot 0.8. The second said 32: it had left out the film's clamps, a frame at the high shelves, stronger joints and locks. Blind, light strip and spill trough hang on it and have their own lines (of the blind's 9.3 kg, 6.5 hang here; the rest is at the other shelves).
 - **Possible savings, not booked, about 4.5 kg:** the garden rack's own end frames carry the two leaves of the high shelves (3.0), and cloth instead of aluminium before the tanks (1.5, ASSUMED).
-- **On paper the frame holds all road loads at the same moment** with at least 1.9 times to yield where 1.5 is needed, 1.7 with one floor bolt gone and 1.8 with one post's head loose. The lowest part is the angle at a post's foot.
+- **On paper the frame holds all road loads at the same moment** with at least 1.8 times to yield where 1.5 is needed, 1.7 with one floor bolt gone and about the same with one post's head loose. The lowest part is the angle at a post's foot.
 - **Each floor bolt must hold 2.5 kN, 2.7 when its neighbour is gone,** factor included. The house's floor inserts are planned with an ASSUMED 3.0 kN that nobody has tested. No bolt goes through the floor (DEC-027).
-- **Not ready to build:** the floor plan has to make room (five points below), the climate study has to judge both air openings, and nobody has seen this film beside plants.
+- **Not ready to build:** the floor plan has to make room (five points below), the opening above still needs climate's judgment, and nobody has seen this film beside plants.
 
 ![Garden front](../../interior/front/front.svg)
 
@@ -18,11 +18,11 @@
 
 | Pane | Whole front | One leaf | Heat | About $ | Remark |
 | --- | --- | --- | --- | --- | --- |
-| Tempered glass 4 mm | 77.1 kg | 9.0 kg | 0 MJ | 1,790 | stays clear for ever; bursts into crumbs over food when hit |
-| Tempered glass 3 mm | 72.8 kg | 7.9 kg | 0 MJ | 1,980 | with a frame on four sides |
-| Polycarbonate 3 mm | 54.3 kg | 4.4 kg | 481 MJ | 2,040 | |
-| Polycarbonate 2 mm | 48.6 kg | 3.4 kg | 321 MJ | 1,930 | does not break; scratches. **Way back,** if the bed fire study accepts the fuel |
-| **ETFE film 0.1 mm in frames** | **44.8 kg** | **2.5 kg** | **10 MJ** | **1,690** | a bar across the view at 1,000 mm |
+| Tempered glass 4 mm | 74.4 kg | 9.0 kg | 0 MJ | 1,740 | stays clear for ever; bursts into crumbs over food when hit |
+| Tempered glass 3 mm | 70.5 kg | 7.9 kg | 0 MJ | 1,930 | with a frame on four sides |
+| Polycarbonate 3 mm | 53.1 kg | 4.4 kg | 453 MJ | 1,990 | |
+| Polycarbonate 2 mm | 47.8 kg | 3.4 kg | 302 MJ | 1,880 | does not break; scratches. **Way back,** if the bed fire study accepts the fuel |
+| **ETFE film 0.1 mm in frames** | **45.2 kg** | **2.7 kg** | **9 MJ** | **1,680** | a bar across the view at 1,000 mm |
 
 Heat per kilogram, most prices and small parts are ASSUMED. Beams, posts and small parts are alike in all five.
 
@@ -52,16 +52,24 @@ Heat per kilogram, most prices and small parts are ASSUMED. Beams, posts and sma
 | Leaves | three, 680 x 1,319 mm, tube 1 x 3/4 in, on two tracks, riveted corners, felt strips where they pass. One slid open: just under 640 mm free, enough for daily care but not for a liner of 640 x 780. With one lifted out it is about 1,320, and the liner comes out. Handles lie flush, because the leaves pass 4 mm apart |
 | Film's edge | clamped with an elastic cord, fitted at 35 °C, and can be tightened again |
 | Bar at 1,000 mm | keeps the frame from bending under the film's pull, and meets a hip that leans on it |
-| **Locks for the road** | **two captive 6 mm spring pins in each leaf's bottom rail,** 100 mm from its corners, into blocks on the lower beam. With both in, each carries about 95 N. **If one is open, the leaf levers on the other with 563 N** (371 from the jump alone), factor included, so pins and blocks are sized for 600 N. A red shank shows until the pin is home. The ten pins go on the departure list; the blind is up while driving |
+| **Locks for the road** | **two captive 6 mm spring pins in each leaf's bottom rail,** 100 mm from its corners, into blocks on the lower beam. With both in, each carries about 105 N. **If one is open, the leaf levers on the other with 618 N** (407 from the jump alone), factor included, so pins and blocks are sized for 650 N. A red shank shows until the pin is home. The ten pins go on the departure list; the blind is up while driving |
 | Top channel | 37 mm deep. The leaf stands 22 mm in it with 15 mm free above, because the two beams come up to 11.4 mm closer on the road. It guides the leaf and does not hold it down |
-| Upper beam | underside at 1,917 mm. The trough stands on brackets in front of the posts, from y 850, with a hanger at its free end near x 4,500. It is levelled with everything hung on; the beam sags 2.7 mm |
+| Upper beam | underside at 1,917 mm. The trough stands on brackets in front of the posts, from y 850, and **ends at x 3,600** (climate, 2026-12-25), so its hanger near x 4,500 goes. It is levelled with everything hung on; the beam sags 2.7 mm |
 | Covers | 1 mm aluminium, four turn catches each; painted black inside |
-| High shelves | two leaves of their own, 510 x 1,100 mm, in a light frame between the side walls and the ceiling, with the same pins |
+| High shelves | two leaves of their own, **472 x 1,049 mm,** in a light frame z 1,300 to 2,440 under the ceiling, 924 x 1,064 clear between its uprights and rails, 15 mm of play, with the same pins. **The frame stands at y 604 to 642,** because the shelves now reach y 600; at 540, as drawn before, it cut into them. **Proposal for what holds it:** the end frames of the high shelves, which the garden thread allows on paper for 5 kg in all (joint margin over 4, not reviewed). Then the two leaves and their tracks, 4.7 kg, bolt to the rack's front uprights and to a foot rail between them, and this light frame of 2.7 kg goes. Not booked until the wall inserts are shown to hold 1.1 kN; whether the uprights stand 924 or about 945 apart has to be fitted |
 
 ## Air and light
 
-- **Below: the way from the floor does not work.** The front leaves 1,344 cm² open under the covers, but the garden study says the trays and its rail let less than 670 cm² through, where 1,000 are asked.
-- **Better, if climate agrees:** cold gas in the garden collects on the trays, so the opening belongs just above their rims (603 mm). Each leaf gets a second bar near its foot and no film below it: a slot from 612 to 674 mm, about 1,120 cm² over the three leaves, 0.7 kg more. **Not in the drawing or the weight yet.** At night it lets lamp light out near the floor.
+- **Below, two openings, both open for good.** Neither may ever get a flap, slider, cloth or blind (condition of the garden thread, which reports climate's agreement, 2026-12-25).
+  - **The slot, 612 to 674 mm above the floor,** 9 mm over the trays' rims (603): at least 1,145 cm² in every position of the leaves, where 1,000 are asked. All leaves have it at the same height. A second bar stands above it; the film begins there. 0.8 kg, $20. Only 3 mm lie between the leaf's bottom rail and the slot, so the lower track must be thin or sunk into the beam, and the locking pins end below 612.
+  - **A strip behind it stays free of plants, clay and cross bars.** Table, bar and hung-up stools do not stand before it.
+  - **The gap at the floor,** 130 mm high, **open only from x 2,600 toward the front door,** at least 1 m from the dosing machine. From there to the machine it gets a tight cover, 0.35 kg, because leaking gas there can reach 147% of what can burn (climate, 2026-12-25, still in review). The front then leaves 510 cm², the trays and their rail about half of it. Gas that falls past the trays has only this way.
+- **SAF-25 is not met, by calculation, also with the slot.** Climate's sums take two openings 1.8 m apart; here they are about 1.6. By the reviewer's use of climate's formula, well-mixed gas then reaches 19% of what can burn after a leak of four minutes and about 30% after one minute, against 25 allowed. **Gas that lies unmixed on the trays comes to 72 and 182%.** Climate has to judge the height of 612 mm; a test comes after that.
+- **The blind stops at 680 mm,** a fixed stop, not at 520 as the interior scheme first had it. So garden light leaves through the slot in the evening. By area (about 4% of the front) the evening measure rises from the likely 3 to **about 9, and in the high case to about 26, against a limit of 10** (CALCULATED, rough; the light goes down to the floor). **The limit is not shown.** 
+  - **Not in these numbers: the gap at the floor.** The blind stops above it too, and up to about 250 cm² stay open past the trays. If as much light came through each square centimetre as through the slot, it would add about 1, high case 3. The trays shade it, so it should be less; not calculated.
+  - **A black shelf behind the slot is out.** It would have cut the measure to about 4, high case 18, but climate refuses it (2026-12-25): it would stand in the way of leaking gas. A light shield may come back only if a measurement in the dark asks for it, and only if 1,120 cm² stay free all along the gas's way.
+  - **What is left: measure first, dim only if needed.** In the dark, with blind and strip in place, at the seats and at the pillow. If it comes out at the likely 9, nothing has to be done. In the high case of 26 the sun wall and shelf lamps would have to go down to about 35% from 19:00, floor gap counted, which costs about 12% of the day's lamp light, and the garden's lamps have no reserve to give it back (garden thread). Root tray lamps stop at 20:00 already.
+- **The rear end below the lower beam** (y 620 to 801) is to be closed gas-tight too, as the garden thread asks: about 0.3 kg of sheet, not in the parts list.
 - **Above: 1,141 cm²** between x 1,970 and 3,600: two sheets 70 mm apart, 70 mm free over the trough's back rim, which ends 228 mm above its underside, and 70 under the ceiling, overlapping by 115. The climate units' box shuts the rest.
 - **For the climate study to judge:** the upper opening lies above the trough, so leaking gas could turn back into the garden. And the blind's tube hangs under the trough, though behind its front edge where the slots pour. Its rule says nothing may be under the trough down to the floor.
 - **Light in the evening** would also pass through the skylight's well, which reaches 214 mm over the room side. The inner sheet runs up to the skylight's glass there, and the end pieces go to the ceiling. The leak was not calculated.
@@ -75,31 +83,31 @@ Loads of SAF-08: 3 g up and down, 0.8 g along the house, 0.5 g sideways. First e
 | Someone of 1,000 N steps on the lower beam, foot in | 52 N/mm² | 2.1 |
 | One post alone, 0.8 g along the house | 25 N/mm² | 4.4 |
 | Upper beam, 3 g | 26 N/mm² | 4.2 |
-| Lower beam, 3 g, middle foot missing | 20 N/mm² | 5.6 |
-| Post, 0.5 g sideways | 8 N/mm² | 14.1 |
+| Lower beam, 3 g, middle foot missing | 21 N/mm² | 5.3 |
+| Post, 0.5 g sideways | 8 N/mm² | 13.9 |
 
 **All directions at once** (`combined.py`, a small space frame, CALCULATED; the reviewer's own model gave the same numbers for the version before). It tries every mix of up or down, front or back, left or right; loose to rigid corners; soft to stiff foot angles; middle foot in or out; trough and blind hanging 100 mm off the beam; bolt holes taken off. Added to that: the ceiling shifted 5 mm both ways, the posts pushed 2 mm apart by heat, the middle foot 1 mm too high or low (all ASSUMED).
 
 | Times to yield (1.5 needed) | Posts | Beams | Tube wall at a corner bolt | Foot angle |
 | --- | --- | --- | --- | --- |
-| Posts of the third version | 1.59 | 2.62 | 1.53 | 2.33 |
-| **Now** | **2.50** | **2.62** | **2.96** | **1.88** |
-| Now, one floor bolt gone | 2.44 | 2.62 | 2.87 | 1.74 |
-| Now, one post's head without hold | 2.30 | 2.15 | 1.80 | 1.84 |
+| Posts of the third version | 1.59 | 2.62 | 1.53 | 2.29 |
+| **Now** | **2.50** | **2.61** | **2.95** | **1.86** |
+| Now, one floor bolt gone | 2.45 | 2.61 | 2.86 | 1.71 |
+| Now, one post's head without hold | 2.29 | 2.14 | 1.78 | 1.81 |
 
-- **If a post loses its hold at the ceiling, the frame does not break but moves up to 144 mm.** Leaves could then jump out. So its two bolts are on the check list before a move.
+- **If a post loses its hold at the ceiling, the frame does not break but moves up to 148 mm.** Leaves could then jump out. So its two bolts are on the check list before a move.
 - **If a foot lets go altogether,** the reviewer's sum for the version before was at or over yield. Both bolts of a foot must never be missing.
 - **The middle foot belongs in on the road** and is shimmed to 1 mm.
-- **The slowest swing is about 6.6 Hz,** room to garden, not 11 as thought before. A rough road can excite it, and then the loads grow. Only a shaking test settles that.
+- **The slowest swing is about 6.5 Hz,** room to garden, not 11 as thought before. A rough road can excite it, and then the loads grow. Only a shaking test settles that.
 
 | What the house must hold, factor 1.5 included | All bolts in | One bolt gone |
 | --- | --- | --- |
 | One floor bolt, pulled up | 2.5 kN | 2.7 kN |
-| Floor at a post, sideways | 0.55 kN | 0.59 kN |
-| Ceiling at a post, sideways | 0.44 kN | 0.46 kN |
-| Middle foot, up or down | 0.65 kN | 0.69 kN |
+| Floor at a post, sideways | 0.57 kN | 0.60 kN |
+| Ceiling at a post, sideways | 0.45 kN | 0.46 kN |
+| Middle foot, up or down | 0.67 kN | 0.71 kN |
 
-The simple sum without turning gave only 859 N up, with 190 N and 268 N sideways at floor and ceiling.
+The simple sum without turning gave only 873 N up, with 197 N and 268 N sideways at floor and ceiling.
 
 **The film pulls harder when it is cold.** It shrinks more than aluminium: 0.1 N/mm when fitted at 35 °C, 0.47 at 5 °C, 0.77 at -20 °C (CALCULATED). At 0.2 mm thickness it would be twice as much, so the thinner film is the better one here.
 
@@ -123,5 +131,6 @@ A harder fall bends the leaf, and it can leave its track; behind it are the tray
 - Real pull of the inserts in floor and ceiling, the sleeve, corner plates and bolts themselves, shaking over years.
 - How long the film stays taut; the elastic edge; how it cleans (soft wet cloth, leaves lifted out); drops from its inside, whose way back to the garden is not drawn.
 - Tracks and latches as real products; a shop's price.
-- **Checked** by three separate reviewers. The first changed the posts, beams, pane, trough's place and air openings; the second the locks, film thickness, leaf frames, joints and weight; the third looked only at all road loads at once, found the frame's sums right and its feet, single pin and leaf gap wrong. The new feet were tested, not reviewed again.
+- **Changed 2026-12-25 after climate's and the garden's answers:** floor gap, trough's end, no shelf, high leaves. A fourth reviewer read these changes; the leaves' width and three figures were corrected after that and not read again.
+- **Checked** by three separate reviewers. The first changed the posts, beams, pane, trough's place and air openings; the second the locks, film thickness, leaf frames, joints and weight; the third looked only at all road loads at once, found the frame's sums right and its feet, single pin and leaf gap wrong. The new feet were tested, not reviewed again. A fourth reviewer looked at the slot alone: area and leaf hold, but the gas and light sums were put too mildly; corrected.
 - **Files:** `interior/front/` (`front.yaml` inputs, `front.py`, `combined.py`, `draw.py`, `parts.csv`, `results.txt`), `tests/test_garden_front.py`.

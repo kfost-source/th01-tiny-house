@@ -38,7 +38,7 @@ def rows():
 def report():
     end = lambda p, k, q=False: max(e for _, e, _ in leave(p, k, q).values()); o = ["# Moving day on a clock", "", "Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every minute ASSUMED, sums CALCULATED. Quick and slow: every step quick, every step slow.", "", "## Until the scale is done, from the first look at the forecast", "", "| | Quick | Likely | Slow |", "| --- | --- | --- | --- |"]
     for p, n in ((2, "Two people"), (1, "One, with a helper for the ladders")):
-        for q, w in ((False, "ten anchors come along"), (True, "anchors stay in the ground")): o.append(f"| {n}, {w} | " + " | ".join(hours(end(p, k, q)) for k in range(3)) + " |")
+        for q, w in ((False, "six anchors come along"), (True, "anchors stay in the ground")): o.append(f"| {n}, {w} | " + " | ".join(hours(end(p, k, q)) for k in range(3)) + " |")
     for miles in (50, 100, 200):
         o += ["", f"## {miles} miles, {hours(road(miles))} on the road with stops. Start at {D['start']}: ready for the night at", "", "| Anchors at the new place | Two people: likely (all slow) | One, with a helper for ladders and pull tests |", "| --- | --- | --- |"]
         for c in CASES: o.append(f"| {c} | " + " | ".join(f"{stamp(day(p, miles, c))} ({stamp(day(p, miles, c, 2))})" for p in (2, 1)) + " |")

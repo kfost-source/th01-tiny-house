@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Sound sums against hand sums, stale air against a steady balance, spare fan."""
 import importlib.util, math, pathlib
 

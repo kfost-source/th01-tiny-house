@@ -7,7 +7,7 @@
 **Answer:**
 
 - **The 1.7 was about right.** Today's design needs **1.7 to 2.1 kWh a day,** depending on how much heat the tank loses, which its maker does not say.
-- **A jacket of 75 mm mineral wool round the heater brings it to about 1.6** (1.5 to 1.9): 4.7 kg, about $40 to $80 (ASSUMED). **This is what I recommend. Not foam:** it would burn under the stairs, the way down from the bed.
+- **A jacket of 75 mm mineral wool round the heater brings it to about 1.6** (1.5 to 1.9): 4.2 kg, about $40 to $80 (ASSUMED). **This is what I recommend. Not foam:** it would burn under the stairs, the way down from the bed.
 - **1.4 if you also halve the warm water at the sinks,** 1.2 with slightly shorter showers. Those are habits, so the power balance should not count on them.
 - **0.9 every day is not reached** by anything that fits.
 - **About 1.1 in saver mode** for low-power days: heat once a day with spare sun. Then there is warm water only from about 13:00 to 17:30. **For germs it is acceptable on paper only under six conditions** ([below](#saver-mode-and-the-germ-rule)).
@@ -33,7 +33,7 @@
 
 | Way | Saves, kWh a day (alone, against 2.1) | Weight | Price | Space | Frost | Verdict |
 | --- | --- | --- | --- | --- | --- | --- |
-| **75 mm of mineral wool round the heater** | **0.2 to 0.4** | 4.7 kg | $40 to $80, ASSUMED | Box grows to about 680 x 550 x 330 mm | Slows cooling, drain stays free | **Yes, if it stays dry** |
+| **75 mm of mineral wool round the heater** | **0.2 to 0.4** | 4.2 kg | $40 to $80, ASSUMED | Box grows to about 680 x 500 x 330 mm: 50 mm of wool on the two long sides, because only 508 mm are free under the stairs; that costs 0.02 kWh a day | Slows cooling, drain stays free | **Yes, if it stays dry** |
 | 50 mm of PIR foam | 0.2 to 0.5 | 2.2 kg | $60 to $100, ASSUMED | 630 x 500 x 280 mm | The same | **No,** ruled out by the fire study: burns, poisonous smoke, beside the way out |
 | **Half the warm sink water,** hands washed cold, dishes in a bowl | **0.25** | 0 | 0 | 0 | None | **Yes,** a habit, not a part |
 | Showers of 10 L at 39 °C instead of 12 at 40 | 0.12 | 0 | 0 | 0 | None | The owner's choice: half a minute less |
@@ -78,7 +78,7 @@
 
 **Six conditions. Until all are met, saver mode stays switched off:**
 
-1. Each day when the valve opens, QV-1 and QV-3 first run 3.4 L out of coil and pipes into the drains, before any tap gets water. Counted above: 0.1 kWh. The grey tanks fill 3.4 L a day faster.
+1. Each day when the valve opens, QV-1 and QV-3 first run 3.7 L out of coil and pipes into the drains, before any tap gets water. Counted above: 0.1 kWh. The grey tanks fill 3.7 L a day faster.
 2. The two-probe germ guard TS-108 of the [plumbing](plumbing.md) is built, and a bench test shows the water under the element also reaches 60 °C.
 3. Not while the drinking water is above 20 °C (our limit, ASSUMED). That rules out most of a hot summer, when sun is plentiful anyway.
 4. The heater's pressure vessel is one that water flows through. The ordinary kind holds 2 L that are never heated and gives some back every day. A candidate is found (Reflex Refix DD, 8 L, 70 °C); how much water really passes through it is not shown.

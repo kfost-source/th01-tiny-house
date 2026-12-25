@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The four panels on the sun wall: inside the wall, clear of everything, far enough from the ways out; volts and weight by hand."""
 import csv, importlib.util, itertools, pathlib
 

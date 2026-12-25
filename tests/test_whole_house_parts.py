@@ -44,3 +44,10 @@ def test_files_are_up_to_date():
     assert (wh.HERE / "whole-house.md").read_text(encoding="utf-8") == wh.page()
     assert (wh.HERE / "candidates.md").read_text(encoding="utf-8") == wh.offers()
     assert (wh.HERE / "whole-house.csv").read_text(encoding="utf-8") == wh.table()
+
+
+def test_parts_at_risk_have_a_second_choice_or_say_none():
+    ids = {r["id"] for r in ROWS}
+    for x in wh.RISK["rows"]:
+        assert (not x["line"] or x["line"] in ids) and x["risk"] in wh.RISKS and x["hurts"] in wh.HURTS and x["second"] and x["change"], x["part"]
+    assert {"N-01", "T-02", "E-07", "W-04"} <= {x["line"] for x in wh.RISK["rows"]}

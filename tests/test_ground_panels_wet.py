@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Ground panels on wet grass: volts, currents, trip time and power against hand sums."""
 import importlib.util, pathlib
 

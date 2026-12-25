@@ -36,21 +36,24 @@ def elevation(ox, oy):
     for i in (0, 2, 1):
         a = x0 + A + i * (w - F.C["leaves"]["overlap"]); r(a, a + w, z0 + A, z1, PANE, 'fill-opacity=".8"')
         for e in (a, a + w - 25): r(e, e + 25, z0 + A, z1, METAL)
-        r(a, a + w, 1000, 1019, METAL)
-        r(a + w / 2 - 60, a + w / 2 + 60, z0 + A + 20, z0 + A + 40, INK)
+        r(a, a + w, 1000, 1019, METAL); r(a, a + w, z0 + A, z0 + A + 25, METAL); r(a + 25, a + w - 25, *F.C["slot"], INK); r(a, a + w, F.C["slot"][1], F.C["slot"][1] + 25, METAL)
+        r(a + w / 2 - 60, a + w / 2 + 60, 1040, 1060, INK)
     for i in range(3):
         a = x0 + A + i * (w - F.C["leaves"]["overlap"])
-        for e in (a + 100, a + w - 100): r(e - 12, e + 12, z0 + A - 14, z0 + A + 34, "#b4382a")
+        for e in (a + 100, a + w - 100): r(e - 12, e + 12, z0 + A - 14, z0 + A + 26, "#b4382a")
+    text(X(2590), Z(626), f"slot, always open: {S['slot_cm2']:,.0f} cm²", 11, "#ffffff", "middle")
     for z in (z0, z1): r(x0 + A, x1 - A, z, z + A, METAL)
     for x in (x0, x1 - A): r(x, x + A, 0, P["ceiling"], METAL)
-    r(x0 + A, x1 - A, 2107, P["ceiling"], "#f4f1e8"); r(1600, 4600, 1957, 2105, "#c9d3cd"); r(4520, 4530, 2105, P["ceiling"], INK)
+    r(x0 + A, x1 - A, 2107, P["ceiling"], "#f4f1e8"); r(1600, 3600, 1957, 2105, "#c9d3cd"); r(F.C["free_floor"][1], x1 - A, 2, 128, METAL)
     w2, h2 = S["small"]
     for i in (0, 1):
-        a = hi["x"][0] + i * (w2 - F.C["leaves"]["overlap"]); r(a, a + w2, hi["z"][0] + 20, 1955, PANE, 'fill-opacity=".8"'); r(a, a + 25, hi["z"][0] + 20, 1955, METAL); r(a + w2 - 25, a + w2, hi["z"][0] + 20, 1955, METAL)
+        a = hi["x"][0] + A + i * (w2 - F.C["leaves"]["overlap"]); lo2 = hi["z"][0] + A; r(a, a + w2, lo2, lo2 + h2, PANE, 'fill-opacity=".8"'); r(a, a + 25, lo2, lo2 + h2, METAL); r(a + w2 - 25, a + w2, lo2, lo2 + h2, METAL)
+    for z in (hi["z"][0], hi["z"][1] - A): r(*hi["x"], z, z + A, METAL)
+    for x in (hi["x"][0], hi["x"][1] - A): r(x, x + A, *hi["z"], METAL)
     r(hi["x"][0], hi["x"][1], 175, 1255, "#eceae2"); text(X(4113), Z(700), "dosing machine", 12, SOFT, "middle"); text(X(3860), Z(1600), "high shelves", 12, SOFT, "middle"); text(X(4365), Z(1600), "two leaves", 12, SOFT, "middle")
-    text(X(2590), Z(2260), "light strip, two overlapping sheets: air passes", 12, SOFT, "middle"); text(X(3100), Z(2010), "refrigerant spill trough, on brackets", 12, INK, "middle")
+    text(X(2590), Z(2260), "light strip, two overlapping sheets: air passes", 12, SOFT, "middle"); text(X(2590), Z(2010), "refrigerant spill trough, on brackets", 12, INK, "middle")
     text(X(2590), Z(1250), "three leaves, two tracks", 13, INK, "middle"); text(X(2590), Z(1180), f"{w:.0f} x {h:.0f} mm each, lift out", 12, SOFT, "middle")
-    text(X(2085), Z(690), "red: two locking pins a leaf", 11, "#b4382a", "middle"); text(X(2085), Z(300), "covers lift off, foot unbolts", 12, SOFT, "middle"); text(X(3090), Z(45), f"130 mm always open: {S['air_low_cm2']:,.0f} cm²", 12, INK, "middle")
+    text(X(2085), Z(780), "red: two locking pins a leaf", 11, "#b4382a", "middle"); text(X(2085), Z(300), "covers lift off, foot unbolts", 12, SOFT, "middle"); text(X(2080), Z(45), f"130 mm open to x 2,600: {S['air_low_cm2']:,.0f} cm²", 12, INK, "middle")
     line(X(1562), Z(0), X(4640), Z(0), INK); line(X(1562), Z(P["ceiling"]), X(4640), Z(P["ceiling"]), INK)
     text(ox, oy - 14, "Seen from the passage", 15, weight="bold")
 
@@ -61,15 +64,15 @@ def section(ox, oy):
     y0, y1 = P["y"]; z0, z1 = P["beams_z"]
     r(420, 800, 505, 543, GREEN); r(420, 790, 543, 610, GREEN); text(Y(600), Z(640), "tray", 12, SOFT, "middle"); r(420, 780, 60, 490, "#d5e0e6"); text(Y(600), Z(260), "tank", 12, SOFT, "middle")
     for z in (z0, z1): r(y0, y1, z, z + A, METAL)
-    r(y0 - 2, y0 + 17, z0 + A, z1, PANE); r(y0 + 21, y0 + 40, z0 + A, z1, PANE); r(y0 + 15, y0 + 22, 130, z0, SKIRT)
-    r(850, 1000, 1957, 2105, "#c9d3cd"); r(850, 853, 2105, 2185, "#c9d3cd"); r(850, 883, 2185, 2188, "#c9d3cd"); r(848, 910, 1885, 1945, "#fbfaf6"); line(Y(879), Z(1885), Y(879), Z(560), SOFT, "4 3"); r(y0 + 2, y0 + 6, 2255, P["ceiling"], "#f4f1e8"); r(y0 + 76, y0 + 80, 2185, 2370, "#f4f1e8"); text(Y(1015), Z(2260), "light strip", 12)
+    lo, up = F.C["slot"]; [r(a, a + 19, u, v, c) for a in (y0 - 2, y0 + 21) for u, v, c in ((z0 + A, lo - 2, METAL), (up, up + 25, METAL), (up + 25, z1, PANE))]; text(Y(930), Z(632), "slot, open", 12); r(y0 + 15, y0 + 22, 130, z0, SKIRT)
+    r(850, 1000, 1957, 2105, "#c9d3cd"); r(850, 853, 2105, 2185, "#c9d3cd"); r(850, 883, 2185, 2188, "#c9d3cd"); r(848, 910, 1885, 1945, "#fbfaf6"); line(Y(879), Z(1885), Y(879), Z(690), SOFT, "4 3"); r(y0 + 2, y0 + 6, 2255, P["ceiling"], "#f4f1e8"); r(y0 + 76, y0 + 80, 2185, 2370, "#f4f1e8"); text(Y(1015), Z(2260), "light strip", 12)
     text(Y(1015), Z(2020), "trough", 12); text(Y(930), Z(1895), "blind", 12); text(Y(930), Z(1200), "panes", 12); line(Y(840), Z(1215), Y(925), Z(1215)); text(Y(930), Z(555), "lower beam, clear", 12); text(Y(930), Z(495), "of the rack's rail", 12)
     line(Y(420), Z(0), Y(1300), Z(0), INK); line(Y(420), Z(P["ceiling"]), Y(1300), Z(P["ceiling"]), INK); text(ox, oy - 14, "Cut, room on the right", 15, weight="bold")
 
 
 def main():
     text(24, 34, "Garden front: two posts, two beams, sliding panes", 21, weight="bold")
-    text(24, 56, "Fifth version, after three reviews. Heights in mm: lower beam 545, upper beam 1,917, ceiling 2,440. Nothing is carried by the garden rack.", 13, SOFT)
+    text(24, 56, "Seventh version: slot open at 612 to 674, floor gap open to x 2,600. Heights in mm: lower beam 545, upper beam 1,917, ceiling 2,440. Nothing is carried by the garden rack.", 13, SOFT)
     elevation(24, 100); section(890, 100)
     (HERE / "front.svg").write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 780" font-family="Helvetica, Arial, sans-serif"><rect width="1160" height="780" fill="#fbfaf6"/>' + "\n".join(OUT) + "</svg>\n", encoding="utf-8")
 

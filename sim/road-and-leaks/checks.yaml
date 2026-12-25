@@ -34,11 +34,11 @@ burst:                      # IT-52
   side: {area: 20.4, centre: 4.38, full: 1.2, full_at: 40, air: 1.225}      # m2, m behind the pin, side force figure and the angle from which it counts in full: middle case of sim/road-and-parking. ADDED after the review
   rating_kg: {load range F: 1449, load range G: 1851}          # one tyre, sim/gooseneck/inputs.yaml
 flood:                      # IT-53
-  tank: {litres: 200, block: drinking water, area: 0.62}       # place from the plan; m2 inside, plumbing.yaml on gate2/plumbing. CORRECTED after the review: the outside size was used
+  tank: {litres: 200, block: drinking water, area: 0.65, high: 0.35, long: 1.11}       # m2 inside, m outside. SECOND RUN 2026-12-25: stepped tank of water/plumbing/plumbing.yaml, c495836. The first run had 0.62 and no height
   hole: 0.025
   cd: 0.62
-  pan: {rim: 0.10, beyond: 0.03, area: 0.63}                   # m, m2; the pan is nowhere drawn. The area is what the wheel cover leaves free under the tank: CORRECTED after the review
-  drain: [0.025, 0.032, 0.040, 0.050]                          # m, inside
+  pan: {rim: 0.345, beyond: 0.01, area: 0.034}                 # m, m2. SECOND RUN: the tray has the tank's stepped shape and sides as high as the tank, so the water stands only in the gap round it, 10 mm wide (ASSUMED; the plumbing gives no gap). The first run had a pan of 100 mm, reaching 30 mm past
+  drain: [0.0, 0.025, 0.040]                                   # m, inside. 40 mm is drawn, 0 is a drain blocked by dirt or ice
   drain_cd: 0.5             # entry and short pipe
   tilt: 0.03                # house off level
   sensor: 0.005             # m of water that wets the sensor
@@ -58,8 +58,8 @@ heater:                     # IT-54
   limit_cutout: 90          # C, SAF-34
   stops:                    # ADDED. What takes the heat away, each with its own relay: which trouble does it see?
     too hot: {probe at 65 C: 65, own cut-out: 80, maker's cut-out: 95, temperature valve: 99}
-    empty, house valve open: {no water at the top (LS-103): 1, pressure low for 20 s (PS-101): 1}
-    empty, house valve shut: {no water at the top (LS-103): 1}     # PS-101 sits before that valve and still sees pressure. CORRECTED after the review
+    empty, house valve open: {no water at the top (LS-103): 1, dry or too hot at the element (LS-104): 1, pressure low for 20 s (PS-101): 1}
+    empty, house valve shut: {no water at the top (LS-103): 1, dry or too hot at the element (LS-104): 1}     # PS-101 sits before that valve and still sees pressure. SECOND RUN: LS-104 is new, on the metal, with its own contact
   vessel_air: [8, 35, 65]   # C, the air in the vessel at the end: it hangs 0.1 m from the heater. ADDED after the review
   lost_charge: 0.0          # bar, a vessel nobody pumped up again. ADDED after the review
   valve_watts: 3000         # W that a small temperature and pressure valve can carry away; to be read from a data sheet

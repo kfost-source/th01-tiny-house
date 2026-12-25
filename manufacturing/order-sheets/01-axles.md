@@ -1,0 +1,68 @@
+<!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
+# 1. Axles, brakes, wheels, tyres and anti-lock, as one set
+
+> **DO NOT SEND. NOT AN ORDER, NOT A REQUEST.** Draft of 2026-12-25 for a towable house that exists only on paper. No licensed person has read it. Sending it, or asking any shop, needs the owner's yes first.
+
+**Not before:** a trailer engineer has signed track, loads and one burst tyre; the wall, glue and plywood bed tests (PT-02, PT-03, PT-06) have passed.
+
+## What
+
+Two rubber torsion axles for a gooseneck house trailer, cut to our width, with electric drum brakes, hubs, anti-lock that works with these hubs, four wheels, five tyres and one spare wheel. **All from one maker's system: brakes and hubs of different makers do not mix.**
+
+## Sizes and loads we have
+
+| | Value | How firm |
+| --- | --- | --- |
+| Weight of the house, everything aboard | 5,670 kg (12,500 lb) at most | Fixed (owner) |
+| Top speed | 88 km/h (55 mph) | Fixed (owner) |
+| Weight on both axles together | about 4,450 kg (9,800 lb) with 1,225 kg on the hitch; 4,650 kg (10,250 lb) with the least hitch share of 18% allowed | CALCULATED |
+| Rating | 7,000 lb (3,175 kg) an axle or more | CALCULATED. 8,000 lb gives stronger hubs |
+| Worst single wheel | 3,424 lb (1,553 kg), all four tyres whole | CALCULATED for the older, 8.6 m house; must run again |
+| Distance between axles | 900 mm (35.4 in) | ASSUMED |
+| Track, middle to middle of tyre | 2,020 mm (79.5 in) as drawn, or 2,185 mm (86 in). With 235 mm tyres 2,185 leaves no room for bulge and covers; 2,159 (85 in) is the widest that reads as fitting | **OPEN**, see below |
+| Whole width | 2,438 mm (96 in) at most, tyres and covers inside | Rule in our numbers |
+| Mount | side bracket for a plate on the inner face of each rail, plates 1,494 mm (58.8 in) apart; axle centre 5.3 to 5.7 m behind the pin | Project notes, provisional |
+| Load just outside the mount, 3 g, 60% on one axle, least hitch load | about 10.8 kNm bending with 6.2 twist at 2,020 mm track; 14.2 with 6.2 at 2,185. **The tube must take 1.5 times both without yielding** | CALCULATED by hand by the reviewer of these sheets, to be renewed |
+| One wheel, hub, rim and tyre after the neighbour bursts | 2,170 to 2,780 kg (4,780 to 6,130 lb) for a moment. **No rating found covers it** | CALCULATED |
+| Tube | 4 in (102 mm) square, 6.35 mm wall, yield 345 N/mm² or more | CALCULATED: 2.2 times at 2,020 mm track and 25% on the hitch, about 2.0 with the least hitch load; at 2,185 mm only 1.6, and 1.5 with one side heavier |
+| Tyres | 16 in, load range G, 4,400 lb or more; ST235/85R16 is about 9.3 in wide | SOURCED, dealer's page |
+| Bolt circle | 8 on 6.5 in; stud size must fit the rim | SOURCED |
+| Brake torque | 3,250 Nm (2,400 lb-ft) a wheel at 0.6 g | CALCULATED |
+
+**None of these is released.** "Fixed" means decided by the owner; everything else is a study's figure and may move.
+
+## Still open: no price is worth much before these
+
+| Open | Who settles it |
+| --- | --- |
+| Track 165 mm wider or not. It decides hub face, wheel covers and garden tank | trailer, sway, layout |
+| Which hub, rim and tyre still carry the load after the neighbour tyre bursts. **None found does** | trailer, sway |
+| Who sells the anti-lock control unit to a private builder. Dexter's goes to trailer builders only; for Lippert's no axle in our width was found | sway |
+| Load on the hitch, and with it on the axles | trailer, weight |
+| Ride height and start angle of the arms: floor 837 mm above the road as drawn | trailer |
+| Axle place: drilled only after the house has been weighed | after step R1 |
+
+## Ask the shop
+
+- Bending and twist the tube takes for good, and for 80,000 km. Longest overhang from mount to wheel.
+- Can the side bracket be welded on by you, for six M16 bolts? Drawing before you start.
+- Load of one hub, its bearings and studs, one rim and one tyre at 55 mph, with the rim's own pressure rating, **and the short overload each may take.**
+- Does the anti-lock work when the trailer breaks away from the truck? In the papers read, Dexter's does not.
+- Weight of every part. Time to deliver: 3 to 4 weeks was read, no return.
+- Return terms in writing, what cannot be returned, freight, and how long the price holds.
+
+## Papers to ask for
+
+- Rating plate and certificate for axles and brakes, naming the trailer's use for a house that is towed.
+- Which federal brake, tyre and rim rules the parts are made to, in writing.
+- Wiring plan and service manual of the anti-lock.
+
+## When it arrives, before anything is cut
+
+- Rating plates against the order; same maker on brakes, hubs, control unit.
+- Hub face to hub face, tube wall, bracket holes, within 2 mm (ASSUMED).
+- Tyres: size, load range G, date code no older than a year (ASSUMED). Rim fits stud and hub.
+- Weigh it and write it in the weight list beside our figure. We count 250 to 312 kg for the axles, 152 to 184 for four wheels.
+- Spin each hub, switch each brake on the bench with a 12 V supply.
+
+Sources: `reports/gate-1/gooseneck.md`, `chassis.md`, branch `gate1/neck-frame`, `bom/candidates.md` (T-01, T-02), project notes for track and axle place.

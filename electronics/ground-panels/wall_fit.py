@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Which thin panels fit on the sun wall of layout's second plan (gate2/interior-short af72790)? Room, distances, weight, volts, width. CALCULATED; S = SOURCED, A = ASSUMED.
 Run: python3 electronics/ground-panels/wall_fit.py   (prints; numbers are used in reports/gate-2/wall-panels-again.md)"""
 FLOOR = .837                                                                                    # S  m above the road; x from the truck-end wall of the lower room

@@ -1,0 +1,449 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Written by make.py from signals.yaml. Do not edit by hand.
+mqtt:
+  sensor:
+  - name: Battery A, by the shunt
+    unique_id: th01_soc_shunt_a
+    state_topic: th01/energy/soc_shunt_a
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: &id001
+      identifiers:
+      - th01_house
+      name: House
+      manufacturer: TH-01
+    default_entity_id: sensor.th01_soc_shunt_a
+    unit_of_measurement: '%'
+    state_class: measurement
+  - name: Battery B, by the shunt
+    unique_id: th01_soc_shunt_b
+    state_topic: th01/energy/soc_shunt_b
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_soc_shunt_b
+    unit_of_measurement: '%'
+    state_class: measurement
+  - name: Battery A, by itself
+    unique_id: th01_soc_bms_a
+    state_topic: th01/energy/soc_bms_a
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_soc_bms_a
+    unit_of_measurement: '%'
+    state_class: measurement
+  - name: Battery B, by itself
+    unique_id: th01_soc_bms_b
+    state_topic: th01/energy/soc_bms_b
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_soc_bms_b
+    unit_of_measurement: '%'
+    state_class: measurement
+  - name: Use on half A
+    unique_id: th01_load_w_a
+    state_topic: th01/energy/load_w_a
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_load_w_a
+    unit_of_measurement: W
+    state_class: measurement
+    device_class: power
+  - name: Use on half B
+    unique_id: th01_load_w_b
+    state_topic: th01/energy/load_w_b
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_load_w_b
+    unit_of_measurement: W
+    state_class: measurement
+    device_class: power
+  - name: Charging half A
+    unique_id: th01_charge_w_a
+    state_topic: th01/energy/charge_w_a
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_charge_w_a
+    unit_of_measurement: W
+    state_class: measurement
+    device_class: power
+  - name: Charging half B
+    unique_id: th01_charge_w_b
+    state_topic: th01/energy/charge_w_b
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_charge_w_b
+    unit_of_measurement: W
+    state_class: measurement
+    device_class: power
+  - name: Lasts at today's use
+    unique_id: th01_hours_left
+    state_topic: th01/energy/hours_left
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_hours_left
+    unit_of_measurement: h
+    state_class: measurement
+  - name: Saving step, half A
+    unique_id: th01_shed_a
+    state_topic: th01/energy/shed_a
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_shed_a
+    state_class: measurement
+  - name: Saving step, half B
+    unique_id: th01_shed_b
+    state_topic: th01/energy/shed_b
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_shed_b
+    state_class: measurement
+  - name: Heater fuel
+    unique_id: th01_lvl_fuel
+    state_topic: th01/energy/lvl_fuel
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_lvl_fuel
+    unit_of_measurement: '%'
+    state_class: measurement
+  - name: Drinking tank
+    unique_id: th01_level_fresh
+    state_topic: th01/water/level_fresh
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_level_fresh
+    unit_of_measurement: '%'
+    state_class: measurement
+  - name: Grey tank
+    unique_id: th01_level_grey
+    state_topic: th01/water/level_grey
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_level_grey
+    unit_of_measurement: '%'
+    state_class: measurement
+  - name: Waste tank
+    unique_id: th01_level_waste
+    state_topic: th01/water/level_waste
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_level_waste
+    unit_of_measurement: '%'
+    state_class: measurement
+  - name: Garden tank
+    unique_id: th01_level_garden
+    state_topic: th01/garden/level_garden
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_level_garden
+    unit_of_measurement: '%'
+    state_class: measurement
+  - name: Water running
+    unique_id: th01_flow_main
+    state_topic: th01/water/flow_main
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_flow_main
+    unit_of_measurement: L/min
+    state_class: measurement
+    device_class: volume_flow_rate
+  - name: Hot tank
+    unique_id: th01_hot_tank_t
+    state_topic: th01/water/hot_tank_t
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_hot_tank_t
+    unit_of_measurement: °C
+    state_class: measurement
+    device_class: temperature
+  - name: Coldest pipe
+    unique_id: th01_pipe_t
+    state_topic: th01/water/pipe_t
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_pipe_t
+    unit_of_measurement: °C
+    state_class: measurement
+    device_class: temperature
+  - name: Garden
+    unique_id: th01_t_garden
+    state_topic: th01/garden/t_garden
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_t_garden
+    unit_of_measurement: °C
+    state_class: measurement
+    device_class: temperature
+  - name: Garden humidity
+    unique_id: th01_rh_garden
+    state_topic: th01/garden/rh_garden
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_rh_garden
+    unit_of_measurement: '%'
+    state_class: measurement
+    device_class: humidity
+  - name: Rooms
+    unique_id: th01_t_room
+    state_topic: th01/air/t_room
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_t_room
+    unit_of_measurement: °C
+    state_class: measurement
+    device_class: temperature
+  - name: Bed
+    unique_id: th01_t_room2
+    state_topic: th01/air/t_room2
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_t_room2
+    unit_of_measurement: °C
+    state_class: measurement
+    device_class: temperature
+  - name: Outdoors
+    unique_id: th01_t_out
+    state_topic: th01/air/t_out
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_t_out
+    unit_of_measurement: °C
+    state_class: measurement
+    device_class: temperature
+  - name: Room humidity
+    unique_id: th01_rh_room
+    state_topic: th01/air/rh_room
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_rh_room
+    unit_of_measurement: '%'
+    state_class: measurement
+    device_class: humidity
+  - name: Carbon dioxide at the bed
+    unique_id: th01_co2_a
+    state_topic: th01/air/co2_a
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_co2_a
+    unit_of_measurement: ppm
+    state_class: measurement
+    device_class: carbon_dioxide
+  - name: Carbon dioxide, living
+    unique_id: th01_co2_b
+    state_topic: th01/air/co2_b
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_co2_b
+    unit_of_measurement: ppm
+    state_class: measurement
+    device_class: carbon_dioxide
+  - name: Fresh air, fan 1
+    unique_id: th01_airflow1
+    state_topic: th01/air/airflow1
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_airflow1
+    unit_of_measurement: L/s
+    state_class: measurement
+    device_class: volume_flow_rate
+  - name: Fresh air, fan 2
+    unique_id: th01_airflow2
+    state_topic: th01/air/airflow2
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_airflow2
+    unit_of_measurement: L/s
+    state_class: measurement
+    device_class: volume_flow_rate
+  - name: Wind on the roof
+    unique_id: th01_wind
+    state_topic: th01/air/wind
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_wind
+    unit_of_measurement: m/s
+    state_class: measurement
+    device_class: wind_speed
+  - name: Mode
+    unique_id: th01_mode
+    state_topic: th01/house/mode
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_mode
+  - name: Knob
+    unique_id: th01_knob
+    state_topic: th01/house/knob
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_knob
+  - name: Leak
+    unique_id: th01_leak
+    state_topic: th01/water/leak
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_leak
+  - name: Alarms
+    unique_id: th01_alarms
+    state_topic: th01/house/alarms
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_alarms
+    json_attributes_topic: th01/house/alarms/words
+  - name: Emergency
+    unique_id: th01_emergency
+    state_topic: th01/house/emergency
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_emergency
+    json_attributes_topic: th01/house/emergency/words
+  - name: Not ready to leave
+    unique_id: th01_missing
+    state_topic: th01/house/missing
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: sensor.th01_missing
+    json_attributes_topic: th01/house/missing/words
+  - name: What to do now
+    unique_id: th01_todo
+    state_topic: th01/house/todo
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    value_template: '{{ value_json.level }}'
+    json_attributes_topic: th01/house/todo
+    default_entity_id: sensor.th01_todo
+  binary_sensor:
+  - name: Strict saver
+    unique_id: th01_strict
+    state_topic: th01/energy/strict
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: binary_sensor.th01_strict
+  - name: Outside power
+    unique_id: th01_shore_ok
+    state_topic: th01/energy/shore_ok
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: binary_sensor.th01_shore_ok
+  - name: Water allowed
+    unique_id: th01_water_on
+    state_topic: th01/water/water_on
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: binary_sensor.th01_water_on
+  - name: Waste tank full
+    unique_id: th01_waste_full
+    state_topic: th01/water/waste_full
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: binary_sensor.th01_waste_full
+  - name: Plants without water
+    unique_id: th01_plants_dry
+    state_topic: th01/garden/plants_dry
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: binary_sensor.th01_plants_dry
+  - name: Water moving in the garden
+    unique_id: th01_garden_flow
+    state_topic: th01/garden/garden_flow
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: binary_sensor.th01_garden_flow
+  - name: Too warm, or cooling lost
+    unique_id: th01_heat_risk
+    state_topic: th01/air/heat_risk
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: binary_sensor.th01_heat_risk
+  - name: Not enough power to cool
+    unique_id: th01_no_power_for_cooling
+    state_topic: th01/energy/no_power_for_cooling
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: binary_sensor.th01_no_power_for_cooling
+  - name: Outside screens down
+    unique_id: th01_screens_down
+    state_topic: th01/air/screens_down
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: binary_sensor.th01_screens_down
+  - name: Server hears the house
+    unique_id: th01_hears
+    state_topic: th01/house/hears
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: binary_sensor.th01_hears
+  button:
+  - name: Ask for Home
+    unique_id: th01_ask_home
+    default_entity_id: button.th01_ask_home
+    command_topic: ask/mode
+    payload_press: HOME
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+  - name: Ask for Energy saver
+    unique_id: th01_ask_saver
+    default_entity_id: button.th01_ask_saver
+    command_topic: ask/mode
+    payload_press: SAVER
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+  - name: Ask for Winter
+    unique_id: th01_ask_winter
+    default_entity_id: button.th01_ask_winter
+    command_topic: ask/mode
+    payload_press: WINTER
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+  notify:
+  - name: Say to the bridge
+    unique_id: th01_say
+    default_entity_id: notify.th01_say
+    command_topic: ask/mode

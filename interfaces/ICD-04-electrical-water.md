@@ -11,7 +11,7 @@ Sources: `electronics/power/system.yaml`, `reports/gate-1/electrical.md` (DEC-02
 | Lamps UV-101 | Up to 28 W while water flows, SOURCED | Not listed | none | **M-13** |
 | Flush pump P-402 | About 157 W by hand sum at 25% efficiency, not chosen | Inside the same 60 W row | B, 35% | **M-08** |
 | Garden feed P-501, UV-501 | 5 L/min, not chosen | Same row, not named | B, 35% | **M-13** |
-| Top-up and zone valves | Zones open, top-ups shut without power | Not listed | none | **M-13** |
+| House valve XV-102 and top-up valves (no zones any more, plumbing, c948da8) | Top-ups shut without power; XV-102 as in plumbing's report | Not listed | none | **M-13** |
 | Water heater E-101 | **1,440 W**, 15 L, SOURCED | **750 W**, ASSUMED | A, 25% | **M-09** |
 | Loop pump and loop heater (locked off) | 70 W and 1,700 W, CALCULATED | Not listed | none | **M-13** |
 | Frost heaters | See ICD-03 | 190 W, both halves, 48 V | never | Energy under review |
