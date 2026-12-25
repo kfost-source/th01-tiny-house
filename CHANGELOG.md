@@ -4,6 +4,8 @@
 
 - **Correction, safety:** nobody sleeps in the house when the forecast low is under -20 °C, also not on shore power. The exception named in an earlier entry below was wrong and is withdrawn after climate's review.
 - Battery box cooling compared (`reports/gate-2/battery-cooling.md`, `sim/battery-cooling/`): a small liquid loop to the rooms with a cold floor under the packs, about 13.5 kg, on open conditions. Corrected: with the packs' real losses it does not hold 40 °C as drawn. Lower tray ribs cut the heat leaks (drawing). Hot switch sheets read. Nothing in the shared numbers changed.
+- Six virtual tests for trailer and roof rules run for the first time (`sim/road-and-parking/`), none passes its whole limit; all virtual tests sorted by what they wait for (`reports/gate-4/which-tests-can-run.md`).
+- Tests for the rules that had none: IT-41 to IT-44 and PT-35 to PT-39 for rear bar, diesel cans, ultraviolet lamp and waste tank, with first sums (`sim/safety/first_limits.py`). No rule and no shared number changed.
 - Tests for the rules that had none: IT-41 to IT-44 and PT-35 to PT-39 for rear bar, diesel cans, ultraviolet lamp and waste tank, with first sums (`sim/safety/first_limits.py`). No rule and no shared number changed.
 - Control system concept (DEC-025): `software/control/`, `sim/controls/`, `reports/gate-1/controls.md`. Hard-wired safety, six small controllers, server on top; tested against a simulated house with single faults. New hazards HZ-60 and HZ-61. SYS-003 and SYS-009 are not fully met.
 - What holds the roof panels (DEC-044, provisional): wind factor 1.7 instead of a guessed 1.4, 15 glass-fibre strips under each panel, glue and a net of wires (`reports/gate-2/roof-panel-mounts.md`, `sim/roof-mounts/`). SAF-08 stays not shown.

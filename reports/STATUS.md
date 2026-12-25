@@ -22,6 +22,16 @@
 - **Checked:** three rounds by separate reviewers, 34 findings, worked in. Corrections after the third were not reviewed.
 - **Next:** electrical picks switches; layout decides the foam; trailer checks the tray between the rails; digital twin with the new loop; bench test.
 
+## Which virtual tests can run today, and six runs (2026-12-25)
+
+- **Six safety tests ran for the first time, none passes its whole limit** (hand sums, many inputs ASSUMED). On a 10% slope plain chocks slide on wet grass and ice, and hold on a road only while the wheels keep their weight. Safety chains break in the jerk unless they are short or give way softly. Front legs are too weak if one stands 20 mm low. At 6 degrees of tilt the raised part meets the truck's bed. The roof sags too much beside the skylight. Rolling over in a 20 m/s side gust at 88 km/h is not ruled out.
+- **What passes:** no tipping with a leg gone, room to the cab if the coupler opens, snow and a person on the roof away from the skylight, room to turn on level ground.
+- **All virtual tests sorted:** already run by their thread, can run today, waits for a design, only on the real house.
+- **Weakest input:** the wind figures; the gust uses 0.5 to 1.7 times the resistance of the full house within our own guesses.
+- **Checked:** by a separate reviewer who recomputed all six, 12 findings, acted on; the corrections were tested, not reviewed again.
+- **Next:** trailer thread for chocks, chains, legs and room to turn; sway thread for the gust in its 3D model; shell thread for the skylight's edge.
+- **Files:** `reports/gate-4/which-tests-can-run.md`, `sim/road-and-parking/`, `tests/test_road_parking.py`.
+
 ## Tests for the seven rules that had none (2026-12-25)
 
 - **Written, not run:** four virtual tests (IT-41 to IT-44) and five real ones (PT-35 to PT-39) for the rear bar, the diesel cans, the ultraviolet lamp and the waste tank. Width (LEG-02), label (LEG-03) and model parity (SYS-012) need no numbered virtual test; the reasons are in `requirements/traceability.md`.
@@ -34,7 +44,7 @@
 
 ## Which test and design stand behind each rule (2026-12-25)
 
-- **Result:** 0 of 68 requirements have passed their virtual test, and no real test has started. 22 have at least a design, a numbered virtual test and a planned real test; for 14 of these the virtual test already misses its limit. 19 rules have no numbered virtual test, 5 no planned real test, 37 nothing designed or no file that names them. The page lists them, worst first.
+- **Result:** 0 of 68 requirements have passed their virtual test, and no real test has started. 22 have at least a design, a numbered virtual test and a planned real test; for 14 of these the virtual test already misses its limit. 13 rules have no numbered virtual test, 5 no planned real test, 37 nothing designed or no file that names them. The page lists them, worst first.
 - **A check** in the test run stops a merge when a test, rule, hazard or decision number leads nowhere, or when a new gap is not listed. Listed does not mean accepted.
 - **Limits:** a link says that a file names the rule, not that the design or the test is good enough.
 - **Checked:** by a separate reviewer, 10 findings, acted on; the changes were tested, not reviewed again.
