@@ -120,5 +120,6 @@ A separate reviewer followed the quick start as a first-time owner and recompute
 | 7 water | Can leave the bedside set and go to the water pages |
 | 10 towing | Belongs in the truck, not at the bed |
 | 0, 11, 12 | Keep |
+| 13 live or moved house, new since | Keep, split off from 8 |
 
-So ten cards would hang at the bed instead of twelve, and no safety rule is lost. **Not merged yet:** the home server and the tests read these pages by name. Judgment of the author and one separate reader; no real stranger has tried it.
+So eleven cards would hang at the bed instead of thirteen, and no safety rule is lost. **Not merged yet:** the home server and the tests read these pages by name. Judgment of the author and one separate reader; no real stranger has tried it.

@@ -35,7 +35,7 @@
 
 **A strap alarm sounds (planned), or a strap lets go: with more than 11 mph (5 m/s) forecast everybody leaves at once, by a door with steps, not by a window.** Less: look by day.*† <!-- anchors, M-45 -->
 
-**The meter shows a voltage, or you feel a tingle: stay inside, touch no outside metal, use no window, call the site's operator.** Fire or the wind alarm come first: out.* **The house has slid: HOW TO STEP OUT IS NOT SETTLED,** its frame may be live.† <!-- anchors, electrical, M-45 -->
+**The house has slid, or you feel a tingle:** its metal may be live, [card 13](13-voltage-or-moved.md) first.† <!-- anchors, electrical, M-45 -->
 
 ---
 \* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-43, M-44 and M-45 in the [list](../../interfaces/mismatches.md).
