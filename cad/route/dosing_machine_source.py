@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Compare the light model with the machine's own parts data and write its weights.
 
 python cad/route/dosing_machine_source.py FOLDER          FOLDER is the machine's repository. It is only read. Writes dosing_machine_weights.csv
