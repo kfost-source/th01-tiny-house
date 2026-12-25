@@ -10,6 +10,10 @@ C = yaml.safe_load((A.HERE / "compare_cases.yaml").read_text(encoding="utf-8"));
 
 def state(d, a, load="planned"):
     """House numbers with the axles at a. rear, front: all belongings 0.4 m from that wall. low: load slid from the middle of the lower floor to the rear wall until the hitch share is two points lower."""
+    if d.get("house"):
+        A.use(d["house"]); A.BATTERY = a + d["battery"] if "battery" in d else None
+        if load != "low": return A.props(A.load(5670, cargo_rear=float(load == "rear"), cargo_front=float(load == "front")), a)
+        p = A.props(A.load(5670), a); d = {**d, "kg": p["m"], "cg_x": p["x"], "cg_z": p["z"], "iz": p["iz"]}
     m, x, f, r = d["kg"], d["cg_x"], d["front"], d["rear"]; iz = d["iz"]; k, b, c = 0, x, x
     if load in ("rear", "front"): k, c, b = C["cargo"], f + d["place"] * (r - f), r - .4 if load == "rear" else f + .4
     if load == "low": c, b = (f + r) / 2, r - .4; k = m * .02 * a / (b - c)
@@ -53,6 +57,7 @@ def main():
     o = R.chrono(js); X = qmc.scale(qmc.Sobol(8, seed=1).random(512), A.LO, A.HI); say("88 km/h, 5,670 kg. Swing left (limit 5%): long bed / short bed / short bed with soft springs; varied: 512 input sets that pass, with the body-roll loss of normal / soft springs")
     for k, d, t, a, w, ov in info:
         setup(d); v = A.show(o, k)["88"]; r = res[k] = dict(kg=t["m"], axle=a, share=t["frac"], hitch_kg=t["tongue"], left=v); line = f"{k:42} {t['frac']:.1%} = {t['tongue']:.0f} kg{' OVER ' + str(d['hitch_max']) if t['tongue'] > d.get('hitch_max', 1e9) + 1 else ''}: " + " / ".join("UNREAD" if x != x else f"{x:.1%}" for x in v)
+        r["widest_deg"] = {q: max(float(np.degrees(np.abs(np.array(o[f"{k}|{tn}|{q}|88"]["hist"])[:, 1]).max())) for tn in A.TR) for q in A.KINDS}; line += "; widest angle to the truck, deg: " + ", ".join(f"{q} {x:.1f}" for q, x in r["widest_deg"].items())
         if w in ("rear", "low"):
             z = []; gap = [L.sway(Q.rig(t, a, A.TR[tn][0], tk=dict(overhang=ov)), V)[0] - R.decay(o[f"{k}|{tn}|nudge88"], 3.2)["zeta"] for tn in A.HARD]
             for x in X: Q.T["aero_x"] = d["nose"] + x[6] * (d["rear"] - d["nose"]); z.append(L.sway(Q.rig(t, a, tk=dict(overhang=ov + x[3], wheelbase=x[4], mass=x[5], stiff=(x[1], x[7])), tyre=x[0], iz=x[2]), V)[0])
@@ -70,7 +75,7 @@ def main():
 def direct(n=64):
     """64 varied input sets in the 3D model itself, all belongings at the rear wall, lane change only."""
     out, js, info, res = [], [], [], {}; say = lambda s: (print(s), out.append(s)); X = qmc.scale(qmc.Sobol(8, seed=1).random(n), A.LO, A.HI)
-    for k, a in (("gooseneck now", 5.85), ("gooseneck 1 m shorter, high", 5.35), ("bumper-pull 8.0 m, high", 6.66), ("bumper-pull 8.0 m, high", 6.75), ("bumper-pull, tongue 0.5 m longer, high", 7.24)):
+    for k, a in (("gooseneck, battery behind the wheels", 5.67), ("bumper-pull, battery behind the wheels", 7.74)):
         d = C["trailers"][k]; ov, zh = setup(d); t = state(d, a, "rear"); info.append(f"{k}|{a}")
         for i, x in enumerate(X):
             Q.T["aero_x"] = d["nose"] + x[6] * (d["rear"] - d["nose"]); g = Q.rig(t, a, tk=dict(overhang=ov + x[3], wheelbase=x[4], mass=x[5], stiff=(x[1], x[7])), tyre=x[0], iz=x[2])

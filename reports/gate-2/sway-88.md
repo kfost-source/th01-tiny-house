@@ -1,127 +1,164 @@
-# Sway, tipping and ride of the gooseneck house at 88 km/h (SYS-001, VT-01, VT-05, supports DEC-020)
+# Sway, balance, braking and ride of the shorter gooseneck at 88 km/h (SYS-001, SAF-04, VT-01, VT-05, supports DEC-020)
 
-2026-12-24. SIMULATED or CALCULATED from ASSUMED tyres, springs, trucks and places. Nothing is measured, and nothing here is a safety approval. The owner set 88 km/h (55 mph) as the limit on 2026-12-24. Models, trucks, disturbances and the 5% limit are those of `../gate-1/gooseneck-sway.md`.
+2026-12-24. SIMULATED or CALCULATED from ASSUMED tyres, springs, brakes, trucks, drivers and places. Nothing is measured, and nothing here is a safety approval. The owner set 88 km/h (55 mph) as the limit and chose the gooseneck that is 1 m shorter. The 8.0 m bumper-pull with a 0.5 m longer tongue ran the same tests and is kept here only as the comparison behind that choice. Models, trucks, disturbances and the 5% limit are those of `../gate-1/gooseneck-sway.md`.
 
-House: the merged layout ("A Rear window" of `interior/masses.csv`) with the trailer study's heavier chassis of 1,330 kg: 5,340 kg, centre of mass 4.66 m behind the pin and 1.59 m above the road. How the extra 80 kg of chassis is split between neck and lower frame is our guess.
+**Weights:** the interior's parts lists (aa778ef) with their chassis rows replaced by the parts of the trailer study (cbc1202), each at its own place (`make_lists.py`): 5,404 kg, filled to 5,670 kg (12,500 lb), 270 kg of belongings in it. **The battery box and what goes with it (361 kg) stand behind the wheels,** clear of the front door. The chassis is expected to gain about another 100 kg.
 
 ## Answers
 
-1. **At 88 km/h the house passes, with 20% planned on the hitch and 18% as the lowest share.** This raises the lowest share from 17%.
-2. **Axles 5.85 m behind the pin** give 20.3% at 5,340 kg and 19.7% at 12,500 lb. The planned range of 5.70 to 6.03 m is enough. If the centre of mass lies 8 cm further back, as in the trailer study's list, the same place gives only 18.3%: weigh the house before the axles are fixed.
-3. **Loading rule:** at most 100 kg (220 lb) more than planned at the front of the lower floor, or 60 kg (130 lb) more over the truck, not both. At 12,500 lb at most 250 of the 270 kg of belongings at the rear wall. Weigh the hitch after every loading change: at least 18%, never over 1,191 kg.
-4. **A house wheel lifts at about 0.56 g of side pull in a tightening turn,** 0.51 g with softer springs. A height 40 mm lower changes that by only 0.02 g.
-5. **0.20 g rms is a fair guess for the frame's life with springs of 2.0 Hz**, with little to spare, at the neck and the overlap. The rail over the front axle sees 0.32 g, but on a smaller moment at rest. With 2.5 Hz the overlap of neck and rail is at its limit.
-6. **The one number to get is the trailer tyre's side stiffness.** Nothing published was found for this size.
+1. **The gooseneck passes every sway case at 88 km/h.** The worst leaves 1.8% of the swing; the limit is 5%.
+2. **Axles 5.66 to 5.67 m behind the pin.** Fix them only after weighing.
+3. **The balance is tight.** The hitch must carry at least 18% and never more than 1,276 kg. With at most half the belongings at one end wall, the centre of mass may move 8 cm forward or 7 cm back.
+4. **30 to 35 mph on a wet road is a rule people must follow, not something the trailer guarantees.** 35 mph on straights, 30 mph in bends.
+5. **SAF-04 is not fully met, dry or wet.** At 88 km/h in the 0.18 g bend on a dry road the pair stays in its lane with all brakes working, and barely with one axle failed. It leaves the lane if one inner wheel's brake or all house brakes fail, and on a wet road even with all brakes.
+6. **House brakes need anti-lock on every wheel.** Wheels that lock on a wet road swing the house out.
+7. **A house wheel lifts at 0.57 g of side pull** in a tightening turn.
+8. **Open clash:** the battery box behind the wheels stands where the parts list has the diesel heater. Moving the heater to the battery's old place shifts the centre of mass about 1 cm forward.
 
-## Sway at 88 km/h
+## Rules
 
-Swing left after three cycles, limit 5%, worst of lane change, gust and passing truck. Long-bed truck / short-bed truck / short-bed truck with softer trailer springs (1.5 instead of 2.0 Hz).
+**For the driver**
 
-| Case | 5,340 kg | 12,500 lb, spare weight on the lower floor |
+- At most 88 km/h (55 mph).
+- **Dry bends:** where a yellow sign shows a speed, drive 10 mph under it, and never over 72 km/h (45 mph).
+- **Wet roads:** 56 km/h (35 mph), and 48 km/h (30 mph) in every bend, or 10 mph under the yellow sign if that is less. Slower still in very tight bends: nothing under a 130 m radius was run.
+- At most half the belongings (135 kg) at the front wall, and at most half at the rear wall. Travel with the planned water only.
+- Weigh the hitch after every loading change: at least 18% of the house, never over 1,276 kg.
+- If the house's anti-lock fails: house brakes set to 0.2 g, wet-road speeds, brake gently.
+
+**For whoever takes weight out or moves it** (`balance_rule.py`, CALCULATED, axles at 5.67 m, 5,670 kg)
+
+| Belongings | Centre of mass as planned may lie, behind the pin | Room forward / back |
 | --- | --- | --- |
-| Axles at 5.85 m, loaded as planned | 0.2 / 0.2 / 0.6% | 0.2 / 0.2 / 0.6% |
-| Same, all belongings (270 kg) at the rear wall | 0.7 / 0.8 / 1.7% | 0.7 / 0.8 / 1.7% |
-| Planned 20%, load slid back to 18% | 0.9 / 1.0 / 2.2% | 0.7 / 0.7 / 1.6% |
-| Planned 19%, load slid back to 17% | 1.8 / 2.1 / 4.1% | 1.4 / 1.6 / 3.2% |
+| Anywhere, also all at one end wall | 4.53 to 4.58 m | 2 / 4 cm |
+| **At most half at one end wall** | **4.46 to 4.61 m** | **8 / 7 cm** |
+| In their planned places | 4.39 to 4.65 m | 15 / 10 cm |
 
-Varied inputs: tyres, truck, yaw inertia, wind place and hitch place varied together. The share of sets that passes, normal / soft springs, 5,340 kg:
+The plan has it at 4.545 m, with 1,125 kg (19.8%) on the hitch. For the middle row:
 
-| Lowest share | Flat model, 1,024 sets | 3D model itself, 64 sets, lane change |
+- **A part taken out ahead of 4.65 m** (2.21 m in room coordinates) uses room to the back: its kg times its distance to that point. All together at most 400 kg m.
+- **A part taken out behind the axles** (5.67 m, 3.23 m in room coordinates) uses room to the front: its kg times its distance to the axles. All together at most 480 kg m.
+- **Between the two** it harms neither. Adding a part does the opposite.
+- Water: with the waste and greywater tanks forgotten full the share stays 20.0%. All fresh and garden water puts the house over 5,670 kg.
+
+The 1,276 kg comes from the trailer study's sum of the frame's life and was not checked here.
+
+## Sway
+
+Swing left after three cycles, worst of lane change, gust and passing truck, and of three truck and spring pairs. Varied: tyres, truck, yaw inertia, wind place and hitch place together; the share of sets that passes with normal / soft trailer springs (2.0 / 1.5 Hz). These shares are not chances: they say how much of our own guessed ranges passes.
+
+| Battery behind the wheels, 5,670 kg | **Gooseneck, axles 5.67 m** | Bumper-pull, 7.74 m, for comparison |
 | --- | --- | --- |
-| 17% | 91 / 76% | 91 / 67% |
-| **18%** | **96 / 87%** | **95 / 88%** |
-| 19% | 100 / 93% | 100 / 97% |
+| Hitch as planned | 1,125 kg, 19.8% | 714 kg, 12.6% |
+| Hitch, all belongings at the front wall | 1,256 kg | 875 kg, 15.4% |
+| Swing left, as planned | 0.6% | under 0.1% |
+| Swing left, all belongings at the rear wall | 1.1% | 0.2% |
+| Swing left, hitch share two points lower | 1.8% | 0.3% |
+| Varied, flat model, 512 sets, two points lower | 98 / 89% | 100 / 100% |
+| Varied, 3D model, 64 sets, belongings at the rear | 100 / 97% | 100 / 100% |
+| Widest angle to the truck | 3.8 degrees | 3.6 degrees |
+| Wheel lifts, tightening turn | 0.57 g | 0.61 g |
 
-The 17% that the first report proposed rested on a body-roll loss taken at 105 km/h and on a 3D model that left out the weight that shifts when the house leans. At 88 km/h the loss is 0.05 to 0.09 of damping.
-
-These shares are not chances. They say how much of our own guessed ranges passes.
-
-**What the failing sets share:** soft trailer tyres together with a high yaw inertia. Truck size and hitch place hardly matter. With 18% on the hitch and soft springs, 52% pass where the tyre is 10 to 21% softer than assumed, 76% up to 10% softer, 96% up to 13% stiffer and all above that. Trailer springs under 2.0 Hz should be avoided.
-
-**Weight over the truck:** with the axles set again for 20% and the load slid to 18%, each 50 kg more over the truck costs 2 to 8 points of the varied sets.
+- **Both pass, the bumper-pull with more margin.** The battery's new place adds 1,600 kg m² of turning inertia to the gooseneck and brings no slow, wide swings.
+- **Why 18%:** at 17.0% (axles 5.60 m) 3.2% of the swing is left and 94 / 80% of the sets pass. The 5% limit is reached near 16% (`weight_error.py`).
+- **Weight over the truck:** each 50 kg more costs up to 6 points of the varied sets with soft springs.
+- **What the failing sets share:** soft trailer tyres together with a high yaw inertia. Trailer springs under 2.0 Hz should be avoided.
+- **100 kg more chassis** (CALCULATED): all of it in the neck adds about 47 kg to the hitch, all of it at the rear moves the centre of mass back 4 cm. Each fits the middle row above. The final hitch load must be checked again.
 
 ## Tyre data
 
 - Our assumption: 0.0995 per degree (side stiffness over load), varied from 0.079 to 0.139.
 - SOURCED: table 1.4 of Wong, *Theory of Ground Vehicles*, chapter 1, read at [this course page](https://isy.gitlab-pages.liu.se/fs/en/courses/TSFS02/Lectures/WongChapter1.pdf). Radial truck tyres at rated load: 0.112 to 0.186. Bias-ply, the rows that were read: 0.096 to 0.104. The same chapter shows the figure falling with load and with low pressure.
-- If our tyre behaved like the lowest of those radials, all sets would pass at 88 km/h. Truck tyres are not trailer tyres, so this is a hint and not evidence.
+- Truck tyres are not trailer tyres, so this is a hint and not evidence. Nothing published was found for this size.
 
-## Hitch load
+## Braking
 
-The truck's limit is 1,191 kg. What may be added at the front of the lower floor, 0.4 m behind its front wall, or over the truck, before the hitch passes that:
+`brake_turn.py`, 5,670 kg, short-bed truck with anti-lock whose rear axle is braked for its weaker side. Each house wheel is held short of locking by itself, unless the anti-lock has failed. A driver steers back to the line; three drivers were tried (slow, middle, quick, all ASSUMED) and the worst counts. Lane 3.66 m, house 2.55 m wide: hitch and rear of the house may each leave the line by 0.55 m. Grip of the house tyres 0.8 dry and 0.4 wet, of the truck's 0.9 and 0.5. All belongings at the rear wall. **Bold: out of the lane.**
 
-| Axles behind the pin | 5,340 kg: planned, room at the front, room over the truck | 12,500 lb: the same |
+**Dry, stop from 88 km/h, 0.5 g wanted.** Furthest from the line:
+
+| House brakes | Bend of 0.18 g | Bend of 0.30 g |
 | --- | --- | --- |
-| 5.75 m | 1,018 kg, 326 kg, 208 kg | 1,045 kg, 274 kg, 176 kg |
-| 5.85 m | 1,085 kg, 197 kg, 128 kg | 1,117 kg, 137 kg, 88 kg |
-| 5.96 m | 1,156 kg, 65 kg, 42 kg | 1,194 kg, over, over |
+| All work | 0.39 m | **0.79 m** |
+| One axle failed | 0.54 m | **1.11 m** |
+| One outer wheel failed | 0.38 m | **0.82 m** |
+| One inner wheel failed | **0.63 m** | **1.32 m** |
+| All failed | **1.17 m** | **2.33 m** |
 
-At 12,500 lb this is weight put there instead of at the middle of the lower floor or elsewhere, so the table errs a little. One centimetre in the place of the centre of mass is worth 10 kg, so the loading rule allows less than the table. Moving all the belongings to the front puts 1,218 to 1,251 kg on the hitch at 5.85 m: over the limit.
+**Dry bends, slower** (`brake_turn.py dry`). Furthest from the line, m, with all brakes / one inner wheel failed / all house brakes failed:
+
+| Speed | Side pull 0.10 g | 0.15 g | 0.20 g | 0.25 g |
+| --- | --- | --- | --- | --- |
+| 88 km/h (55 mph) | 0.20 / 0.51 / **0.61** | 0.31 / **0.58 / 0.96** | 0.44 / **0.69 / 1.32** | **0.60 / 0.96 / 1.76** |
+| 80 km/h (50 mph) | 0.16 / 0.38 / 0.46 | 0.25 / 0.43 / **0.72** | 0.35 / 0.53 / **1.00** | 0.48 / **0.75 / 1.37** |
+| 72 km/h (45 mph) | 0.13 / 0.28 / 0.34 | 0.20 / 0.32 / 0.52 | 0.28 / 0.41 / **0.73** | 0.39 / **0.58 / 1.07** |
+| 56 km/h (35 mph) | 0.08 / 0.13 / 0.19 | 0.13 / 0.17 / 0.30 | 0.19 / 0.23 / 0.42 | 0.26 / 0.33 / **0.64** |
+
+- **What the yellow signs mean:** the posted speed is set so that a ball-bank gauge shows at most 12 degrees at 35 mph and over, and 14 degrees at 25 and 30 mph (SOURCED, [Arizona's guide](https://azdot.gov/sites/default/files/2025-11/TGP-321-horizontal-alignment-warning-signs.pdf), read as a search summary; other states' guides agree). That is a side pull of about 0.21 and 0.25 g at the posted speed, or a little less because the car leans (CALCULATED).
+- **10 mph under the sign** then gives at most about 0.14 g at up to 45 mph (CALCULATED), where the pair stays in its lane even with all house brakes failed.
+- **Bends without a sign, at 55 mph:** in the lane with all brakes working up to 0.20 g. With one inner wheel failed only up to about 0.13 g. Slow down for any bend that pulls loose things sideways.
+
+**Wet, 0.3 g wanted,** house grip 0.4 / 0.35:
+
+| House brakes | 56 km/h, 340 m radius | 56 km/h, 180 m | 48 km/h, 180 m | 48 km/h, 130 m |
+| --- | --- | --- | --- | --- |
+| All work | 0.13 / 0.14 m | 0.26 / 0.28 m | 0.14 / 0.15 m | 0.20 / 0.22 m |
+| One axle failed | 0.17 / 0.19 m | 0.35 / 0.40 m | 0.18 / 0.19 m | 0.26 / 0.30 m |
+| One inner wheel failed | 0.32 / 0.36 m | 0.46 / **0.56 m** | 0.25 / 0.27 m | 0.31 / 0.37 m |
+| All failed | 0.34 / 0.34 m | **0.68 / 0.71 m** | 0.35 / 0.35 m | 0.50 / 0.54 m |
+| Anti-lock failed, 0.2 g, truck braking fully | 0.19 / 0.21 m | 0.31 / 0.32 m | 0.17 / 0.18 m | 0.21 / 0.22 m |
+
+- **An inner wheel is the worst single failure:** the missing drag turns the house, and the house turns the truck further into the bend.
+- **Why 30 mph in all wet bends:** the reviewer found 35 mph just out of the lane at 250 m (0.59 m) with all house brakes failed and the truck braking fully, and asked for 30 mph in bends tighter than about 300 m. A driver cannot measure that.
+- **At 64 km/h (40 mph) with all brakes working** it stays in the lane down to 180 m, at 0.35 grip by a hair (0.54 m).
+- **What would allow more than 35 mph:** knowing that all four house brakes work. A check of each wheel's braking before every trip and a warning in the cab would do that. The current to each brake shows a broken wire or coil, but not worn or oily linings; braking force or drum heat at each wheel would show those. No figure was found for how often a single brake fails unnoticed on light trailers. With three others still working it may well go unnoticed (our judgement).
+
+**Without anti-lock** the lightest wheel locks, going straight, from about 0.34 g wet and 0.58 g dry with even wheel loads. With 40% of the load on one axle and one side 10% light it is about 0.25 and 0.42 g (reviewer's run and hand scaling). So 0.2 g is the highest safe setting we can support. In a 0.3 g wet bend wheels lock from 0.15 g.
+
+**Stop from 20 mph on a dry road** (12.2 m allowed): 6.2 m with house brakes at 0.4 g, 9.9 m without house brakes. Both assume full force at once. That leaves 0.67 and 0.26 s for the brakes to build up, so the second is not shown to be met.
+
+**Straight wet road, grip 0.2 under one side and 0.4 under the other** (older run: axles 5.50 m, battery in its old place): full braking takes the pair out of its lane even at 56 km/h with everything working (0.63 m). Gentle braking (0.15 g) keeps it in at 72 km/h and below, in 130 m or more from 72 km/h. How weak house brakes behave there depends on how the truck's anti-lock treats its front wheels, so no rule rests on it.
+
+Not covered: brakes that fade or build up slowly, downhill, bumps, a truck with stability control, drivers outside the three tried. `brake_turn`, `brake_margins`, `brake_straight` and `brake_wet` are older runs with the axles at 5.50 m, the battery in its old place and, except `brake_wet_low`, slightly older lists.
 
 ## Tipping
 
-Short-bed truck, dry road, 88 km/h, centre of mass at 1.59 m. A swerve is one sine of steering at 0.5 Hz.
+Short-bed truck, dry road, 88 km/h, 5,404 kg, centre of mass at 1.57 m. A swerve is one sine of steering at 0.5 Hz.
 
 | Steering | Side pull on the house | Lightest house wheel keeps |
 | --- | --- | --- |
-| 0.03 rad | 0.33 g | 33% of its load |
-| 0.04 rad | 0.41 g | 18% |
-| 0.05 rad | 0.48 g | 5% |
-| 0.06 rad | 0.55 g | lifted; leans 8 degrees |
+| 0.03 rad | 0.33 g | 32% of its load |
+| 0.04 rad | 0.42 g | 17% |
+| 0.05 rad | 0.49 g | 3% |
+| 0.06 rad | 0.56 g | lifted; leans 12 degrees |
 | 0.08 rad | over | the house rolls over in the model |
 
-In a slowly tightening turn a wheel lifts at 0.56 g, 0.51 g with softer and 0.59 g with stiffer springs. With the power bay on the floor it is 0.58 g. The reviewer's hand sum for a stiff house gives 0.587 g, and their model without side air 0.53 g. The model takes the roll centre at the road, which fits trailing-arm axles. Tyre side give and kerbs are left out, so the real figure is lower.
+The model takes the roll centre at the road, which fits trailing-arm axles. Tyre side give and kerbs are left out, so the real figures are lower.
 
-## Ride at the frame
+## Ride at the gooseneck's frame
 
-The chassis study counts fatigue as stress at 1 g times a ride in g rms. The matching number is the changing bending moment over the moment at rest. It was worked out with the house as a bending beam behind a truck, on a mix of good, fair and poor roads (57, 35 and 8% of travel), and converted to the 2.5 waves per second that study assumes. 88 km/h:
+The chassis study counts fatigue as stress at 1 g times a ride in g rms. The matching number is the changing bending moment over the moment at rest. It was worked out with the house as a bending beam behind a truck, on a mix of good, fair and poor roads (57, 35 and 8% of travel), and converted to the 2.5 waves per second that study assumes. 88 km/h, own weight / 5,670 kg:
 
 | Place | 2.0 Hz springs | 2.5 Hz springs |
 | --- | --- | --- |
-| Neck corner | 0.17 g | 0.20 g |
-| Overlap of neck and rail | 0.17 to 0.19 g | 0.21 to 0.23 g |
-| Rail over the front axle | 0.32 g (8.0 kNm at rest) | 0.30 g (10.3 kNm at rest) |
+| Neck corner | 0.14 / 0.14 g | 0.16 / 0.16 g |
+| Overlap of neck and rail | 0.14 to 0.15 g | 0.17 to 0.18 g |
+| Rail over the front axle | 0.44 / 0.42 g (4.5 / 4.9 kNm at rest) | 0.35 / 0.34 g (6.5 / 7.1 kNm at rest) |
 
-The overlap reaches its life limit at about 0.22 g. Not covered: potholes, shocks, rough local roads, and left and right wheels on different bumps. The road limits and travel shares come from search summaries of FHWA and BTS pages; the roughness inside each band is ASSUMED.
-
-## The three trailers
-
-`compare_cases.py`, 88 km/h, all at 5,670 kg, each with 270 kg of belongings. The two new trailers use the trailer study's item list. That list and the layout's list disagree about the present gooseneck: the layout's has the centre of mass 9 cm higher and 11% more yaw inertia, a third of it from the upper front wall. The present gooseneck runs with the layout's list, so the table gives the others with 9 cm and a matching inertia added. With their own lists they do better; see `results/compare_cases.txt`. The reviewer finds that this favours no type clearly, but the 9 cm is a guess for the bumper-pull.
-
-Swing left is the worst of all trucks and four loading cases: as planned, all belongings at the rear wall, all at the front wall, and the hitch share two points lower. Varied, flat: 512 sets, worst loading case. Varied, 3D: 64 sets, belongings at the rear wall, lane change. Both with normal / soft springs.
-
-| | Gooseneck now | 1 m shorter | Bumper-pull 8.0 m | Bumper-pull, tongue 0.5 m longer |
-| --- | --- | --- | --- | --- |
-| Axles, planned share | 5.85 m, 19.7% | 5.35 m, 19.1% | 6.66 m, 14% | 7.24 m, 14% |
-| Swing left | 2.0% | 1.6% | 3.0% | 0.4% |
-| Varied, flat model | 96 / 86% | 99 / 90% | 79 / 84% | 99 / 99% |
-| Varied, 3D model | 95 / 88% | 100 / 94% | 72 / 67% | 97 / 97% |
-| Wheel lifts, tightening turn | 0.57 g | 0.58 g | 0.60 g | 0.59 g |
-| Hitch as planned, limit | 1,118, 1,191 kg | 1,083, 1,191 kg | 792, 907 kg | 791, 907 kg |
-| Hitch, all belongings at the front wall | 1,251 kg | 1,202 kg | 973 kg | 957 kg |
-| Belongings that may move there | 148 kg | 246 kg | 172 kg | 188 kg |
-
-- All pass on sway. None may carry all its belongings at the front wall.
-- The bumper-pull as drawn is the least forgiving. At 13% on the hitch it fails (7.8% left). At 15% it leaves 1.1%, and 93 / 96% of the flat model's sets pass.
-- **A 0.5 m longer tongue makes the bumper-pull as steady as the goosenecks** (`bumper_ways.py`). It makes the trailer 10.4 m long overall. Its strength, weight and turning are not worked out; with a guessed 30 kg more the reviewer got 0.7% left and 97% passing. Axles 0.3 m further apart do little.
-- **Spring bars** of a weight-distributing hitch are modelled as a steady couple without friction. If they give back half of the load taken off the truck's front axle, 14% leaves 1.9% instead of 2.9% with the belongings at the rear wall, and 85 / 92% pass. The table leaves them out.
-- The 907 kg is a retailer's figure for such a hitch, not the maker's. The trailer study's list has the shorter gooseneck's upper front wall 2.45 m too far back; corrected here, it adds 23 kg to the hitch.
-- An earlier comparison in `bumper_or_gooseneck.py` used DEC-020's weights. This one replaces it.
-
-## 105 km/h
-
-Dropped. With at least 19% on the hitch only 73 to 84% of the varied sets pass, and at 18% the worst case leaves 8.2%.
+The study's 0.20 g covers the neck and overlap. The rail over the front axle sees more, on a smaller moment at rest. The beam uses the stiffness of the long gooseneck's sections. Not covered: potholes, shocks, rough local roads, left and right wheels on different bumps. The road limits and travel shares come from search summaries of FHWA and BTS pages; the roughness inside each band is ASSUMED.
 
 ## Review and corrections
 
-1. The first version called 105 km/h reachable. A separate reviewer found that the deck had been shortened twice and that the neck, deck shell and upper front wall sat too far back, so too little weight was over the truck.
-2. A second reviewer checked the 88 km/h version. They found that the 3D model kept the tyres under the leaning body, which left out the weight that shifts: wheels lift at 0.56 g, not 0.63. They also found spring bars switched on in rows without them, the shorter gooseneck's front wall in the wrong place, and unread runs of the bumper-pull that hid failures.
-
-Everything above is corrected and rerun. The reruns after the second review have not been reviewed again. They match the figures the reviewer got with their own correction where both exist (2.1 to 2.2% at 18%, 4.1% at 17%, 0.56 g).
+1. The first version called 105 km/h reachable. A separate reviewer found that the deck had been shortened twice and that the neck, deck shell and upper front wall sat too far back. 105 km/h is dropped.
+2. A second reviewer found that the 3D model kept the tyres under the leaning body, which left out the weight that shifts. They also found spring bars switched on in rows without them, a front wall in the wrong place, and unread runs that hid failures. All fixed.
+3. They found that braking had been measured from the truck's own path and called the lane. It was done again with a driver and a fixed line.
+4. They then confirmed the lane measure and found the two grips swapped in one run, turning inertia left out of the weight error, a setting of 0.3 g too close to locking, and wet speeds that did not cover an inner wheel. All changed.
+5. They checked the battery runs: weight moved once and with its inertia. They found the clash with the heater and widened the slow-bend rule. **Not reviewed: the balance rule's kg m figures, the dry-bend rule and this text.**
 
 ## Limits
 
-- Weights are listed, not weighed.
-- Body roll, tyres and springs are simple models. Brakes in a turn were not rerun and still need their own study.
+- Weights are listed, not weighed, and the chassis will still change.
+- Body roll, tyres, springs, brakes and drivers are simple models.
+- Nothing published was found for the side stiffness of a trailer tyre of this size. It is the guess most likely to change the sway result.
 
-Files: `sim/towing/layout_final.py`, `layout_c.csv`, `ride.py`, `compare_cases.py`, `compare_cases.yaml`, `bumper_ways.py`, `results/layout_final_*`, `results/ride.*`, `tests/test_sway_88.py`.
+Files: `sim/towing/make_lists.py`, `layout_short.csv`, `layout_ball.csv`, `layout_final.py`, `compare_cases.py`, `compare_cases.yaml`, `balance_rule.py`, `brake_turn.py`, `weight_error.py`, `ride.py`, `results/layout_short_*`, `results/compare_*`, `results/balance_rule.*`, `results/brake_*`, `results/weight_error.*`, `results/ride.*`, `tests/test_sway_88.py`.

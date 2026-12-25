@@ -1,22 +1,10 @@
 {
- "gooseneck now|5.85": [
-  0.953125,
-  0.875
- ],
- "gooseneck 1 m shorter, high|5.35": [
+ "gooseneck, battery behind the wheels|5.67": [
   1.0,
-  0.9375
- ],
- "bumper-pull 8.0 m, high|6.66": [
-  0.71875,
-  0.671875
- ],
- "bumper-pull 8.0 m, high|6.75": [
-  0.921875,
-  0.921875
- ],
- "bumper-pull, tongue 0.5 m longer, high|7.24": [
-  0.96875,
   0.96875
+ ],
+ "bumper-pull, battery behind the wheels|7.74": [
+  1.0,
+  1.0
  ]
 }

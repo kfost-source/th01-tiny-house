@@ -2,16 +2,16 @@
 """How hard the road shakes the gooseneck frame: truck and house in side view, the house as a bending beam, on random roads. CALCULATED from ASSUMED springs, tyres and sections.
 The chassis study counts fatigue as stress at 1 g times a ride in g rms. The same number here: rms of the changing bending moment over the moment at rest, at each place.
 Run with the toolset loaded:  python sim/towing/ride.py     writes results/ride.{txt,json}"""
-import csv, json, math, os
+import json, math, os
 os.environ.setdefault("OPENBLAS_NUM_THREADS", "1"); os.environ.setdefault("MKL_NUM_THREADS", "1")
 from pathlib import Path
 import numpy as np
-HERE = Path(__file__).resolve().parent; G = 9.81; PIN = 2.437; NOSE, REAR = -.15, 8.25; HZ_LIFE, SLOPE = 2.5, 3      # cycles per second counted by chassis.yaml, and the slope of the weld life line
-CENTRE = {"neck": 1.15 - PIN, "deck shell": 1.075 - PIN}               # the list's rough centres of these two put right, as in layout_final.py
-ROWS = [(float(r["kg"]), r["room_x_mm"] if r["item"] not in CENTRE else 1e3 * CENTRE[r["item"]], float(r["length_mm"]) / 1e3) for r in csv.DictReader(open(HERE / "layout_c.csv", encoding="utf-8"))]
-ROWS += [(50, 1e3 * (NOSE - PIN), .1), (-50, 1e3 * (2.3 - PIN), .1)]      # upper front wall stands at the nose
+import layout_final as A
+HERE = Path(__file__).resolve().parent; G = 9.81; NOSE, REAR, PIN = A.NOSE, A.REAR, A.PIN; HZ_LIFE, SLOPE = 2.5, 3      # cycles per second counted by chassis.yaml, and the slope of the weld life line
+SHELL = {("shell", "lower shell"): A.REAR - A.F, ("shell", "deck shell"): A.F - NOSE}      # real lengths; loads() stretches them to get the yaw inertia of panels
+ROWS = [(b[2], "axle" if b[3] == "axle" else 1e3 * (A.place(b[0], b[1], float(b[3]) / 1e3 + PIN, 0)[0] - PIN), SHELL.get(b[:2], b[5])) for b in A.B] + [(kg, 1e3 * (x - PIN), ln) for kg, x, _, ln in A.FRONT]      # the shorter gooseneck, places in mm of the interior list
 TRUCK = dict(mass=3700, wheelbase=4.38, front=.57, ahead=.05, iy=14500, un=(250, 350), hz=1.5, zeta=.30, kt=(620e3, 720e3))      # un, kt: both wheels of one axle
-AXLE = dict(x=5.85, gap=.90, un=190, kt=1300e3)              # one axle: 190 kg moving with the wheels, 650 N/mm per tyre at full pressure
+AXLE = dict(x=A.AX, gap=.90, un=190, kt=1300e3)              # one axle: 190 kg moving with the wheels, 650 N/mm per tyre at full pressure
 PLACES = {"neck corner": 2.19, "overlap on the rail, front end": 2.3, "overlap, rear end": 3.0, "rail over the front axle": AXLE["x"] - .45}
 f = np.arange(.3, 40, .1); w = 2 * math.pi * f
 
@@ -68,7 +68,7 @@ CASES = {"2.0 Hz springs": (2.0, .25, 2.0), "2.5 Hz springs": (2.5, .25, 2.0), "
 
 def main():
     out, res = [], {}; say = lambda s: (print(s), out.append(s)); say("ride = rms of the changing bending moment / moment at rest. life = the mix of roads by damage (cube), and corrected from 2.5 waves per second, as the chassis study counts, to the waves found")
-    for wn, tot in (("5,340 kg", None), ("5,670 kg", 5670)):
+    for wn, tot in (("own weight", None), ("5,670 kg", 5670)):
         for c, (hz, ze, st) in CASES.items():
             if tot and "Hz springs" not in c: continue
             q = model(hz, ze, st, tot); ev = np.linalg.eigvals(np.linalg.solve(q["M"], q["K"].real)).real; mid = (q["x"][:-1] + q["x"][1:]) / 2

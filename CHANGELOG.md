@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Sway, balance and braking of the shorter gooseneck at 88 km/h: `reports/gate-2/sway-88.md`, `sim/towing/`. Every sway case passes with the battery behind the wheels. Balance rule for layout and weight, lowest hitch share 18%, speed rules for bends and wet roads. SAF-04 is not met.
 - First failure analysis of water, power, climate and controls: `safety/fmea.csv`, `reports/gate-3/failure-analysis.md`. SYS-006 and SYS-007 are not met. New hazards HZ-53 to HZ-58, new requirement SAF-41.
 - Top towing speed 55 mph (88 km/h), decided by the owner (DEC-030), was 105 km/h. `params/th01.yaml` revision 11 has it, and 15 kg for the second climate unit (DEC-029), a toilet of 8 L/day and a 120 L waste tank (DEC-023). The shared numbers add up to 5,175 kg; the newest likely weight is 5,368 kg (DEC-028). New: hitch load measured before every trip, no chemicals at the power bay, two ways out of every sleeping area, harder rules for lost cooling and stale air, `safety/labels-and-manual.md`.
 - Garden plan for the new limit (DEC-021): better lamps, half a square metre of root trays to leaves, second mushrooms, sixth roof panel. 475 to 620 g/day for a net 14 kg, 552 with four moves a year; the 800 g/day of SYS-014 is missed. Harvests are now followed hour by hour with the water study's hot water; older figures were about 11% too high. `params/th01.yaml` is not changed.

@@ -61,6 +61,10 @@ def simulate(j):
         F = (mt * G - tong + bars / dm) / 2 / len(d); mc = F / G; w = 2 * math.pi * j["hz2"]
         for y in (-1, 1): wh[1].append(Wheel(h - x, y * j["track2"] / 2, C / 2, F, mc * w * w, 2 * j["zeta2"] * mc * w, r["sig2"], j["mu2"], False, ("t", y)))
 
+    for n, w in enumerate(wh[1]): w.n = n
+    if j.get("side"):                                               # uneven grip: share of the grip under the right and the left wheels
+        for w in wh[0] + wh[1]: w.mu *= j["side"][w.y > 0]
+    late = [0.0] * max(1, round(0.2 / dt)); dv = j.get("driver"); arc = None     # driver who steers back to the line: rad per m of the offset seen dv["ahead"] m in front, 0.2 s late
     st, gu, pa = j.get("steer"), j.get("gust"), j.get("pass"); T0 = 1.0; hold, br = j.get("hold"), j.get("brake")      # hold: steady turn; brake: from a set time, in g
     hist = []; low = 9e9; use = 0.0; t = 0.0; n = 0
     head = lambda b: (lambda q: math.atan2(q.y, q.x))(b.TransformDirectionLocalToParent(V3(1, 0, 0)))
@@ -68,6 +72,14 @@ def simulate(j):
         s = t - T0
         dl = st["amp"] * math.sin(2 * math.pi * st["hz"] * s) if st and 0 < s < 1 / st["hz"] else 0.0
         if hold: dl += hold["amp"] * min(1.0, max(0.0, s / hold["ramp"]))
+        if dv:
+            p_ = t1.GetPos(); off, ang = p_.y, head(t1)
+            if hold:                                                 # in a turn the line is the circle driven when the brakes come on
+                if arc is None and br and t >= br["start"] - dt:
+                    u_ = t1.GetPosDt(); R_ = math.hypot(u_.x, u_.y) / t1.GetAngVelLocal().z; c_ = math.atan2(u_.y, u_.x); arc = (p_.x - R_ * math.sin(c_), p_.y + R_ * math.cos(c_), R_, ang - c_)
+                off, ang = (arc[2] - math.copysign(math.hypot(p_.x - arc[0], p_.y - arc[1]), arc[2]), 0.0) if arc else (0.0, 0.0)
+                if arc: ang = math.remainder(head(t1) - math.atan2(math.copysign(1, arc[2]) * (p_.x - arc[0]), -math.copysign(1, arc[2]) * (p_.y - arc[1])) - arc[3], 2 * math.pi)
+            late.append(max(-.12, min(.12, -dv["gain"] * (off + dv["ahead"] * math.sin(ang))))); dl += late.pop(0)
         stop = br and t >= br["start"]
         wind = gu["wind"] / 2 * (1 - math.cos(2 * math.pi * s / gu["time"])) if gu and 0 < s < gu["time"] else 0.0
         push = pa["force"] * math.sin(2 * math.pi * pa["hz"] * s) if pa and 0 < s < 1 / pa["hz"] else 0.0
@@ -81,13 +93,18 @@ def simulate(j):
             for ws in g.values():
                 f = max(0.0, sum(w.Fz for w in ws) / len(ws))
                 for w in ws: w.Fz = f
+            weak = min(w.mu * w.Fz for w in wh[0] if not w.front) if stop and br.get("low") else None      # truck's rear axle braked for its weaker side ("select low"), as pickups' anti-lock systems do
             for w in wh[i]:
                 de = dl if w.front else 0.0; cw, sw = math.cos(psi[i] + de), math.sin(psi[i] + de)
                 vx, vy = w.r.x * cw + w.r.y * sw, -w.r.x * sw + w.r.y * cw
                 ss = -math.atan2(vy, abs(vx))
                 w.a = w.a + (ss - w.a) * min(1.0, dt * abs(vx) / w.sig) if w.sig else ss
                 u = w.Fz / w.F0; C = w.C0 if flat else w.C0 * u * (1.3 - 0.3 * u)
-                bk = min((br["truck"] if i == 0 else br["trailer"]) if stop else 0.0, w.mu)       # braking uses up grip (friction circle)
+                bk = 0.0                                                 # braking uses up grip (friction circle)
+                if stop:
+                    bk = br["truck"] if i == 0 else br["trailer"][w.n] if isinstance(br["trailer"], list) else br["trailer"]      # a list: one value per house wheel, front right, front left, rear right, rear left
+                    if br.get("set") and i: bk = bk * w.F0 / max(w.Fz, 1.0)      # the brake is set for the load at rest, so a lightly loaded wheel is braked harder than its load
+                    bk = min(bk, w.mu * br.get("cap", 1.0) if i or not br.get("cap") else .9 * (w.mu if weak is None or w.front else weak / max(w.Fz, 1.0)))      # cap: share of the grip at which an anti-lock system holds the wheel. 1.0: the wheel may lock
                 Fy = fiala(max(C, 0.0), w.a, math.sqrt(w.mu ** 2 - bk ** 2) * w.Fz); Fb = -bk * w.Fz
                 if stop and bk >= w.mu:                                  # locked wheel: friction points against the sliding direction
                     vv = math.hypot(vx, vy) or 1.0; Fb, Fy = -w.mu * w.Fz * vx / vv, -w.mu * w.Fz * vy / vv
@@ -111,7 +128,7 @@ def simulate(j):
         if n % max(1, round(0.01 / dt)) == 0:
             th = psi[1] - psi[0]; tail = t2.TransformPointLocalToParent(V3(h - 8.2, 0, 0))
             ac = t2.GetPosDt2(); side = -ac.x * math.sin(psi[1]) + ac.y * math.cos(psi[1]); up = t2.TransformDirectionLocalToParent(V3(0, 1, 0)).z      # house: sideways g, lean, lightest wheel over its load at rest
-            hist.append([round(t, 4), th, t1.GetPos().y, tail.y, t1.GetAngVelLocal().z, side / G, math.asin(max(-1.0, min(1.0, up))), min(w.Fz / w.F0 for w in wh[1])])
+            hist.append([round(t, 4), th, t1.GetPos().y, tail.y, t1.GetAngVelLocal().z, side / G, math.asin(max(-1.0, min(1.0, up))), min(w.Fz / w.F0 for w in wh[1])] + ([*(lambda q: (q.x, q.y))(t2.TransformPointLocalToParent(V3(h, 0, 0))), psi[1], v.x * cp + v.y * sp] if br else []))      # with brakes also: hitch place, house heading, truck speed
             if stop and v.x * cp + v.y * sp < 3.0: break
             if abs(th) > 0.7: break                                  # folded up
         sys_.DoStepDynamics(dt); t += dt; n += 1

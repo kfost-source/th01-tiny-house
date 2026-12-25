@@ -1,0 +1,19 @@
+House braking (force over the load at rest) at which the lightest house wheel has no grip left: grip x load, less what the side pull uses. Truck braking as hard as the house
+gooseneck, battery behind the wheels       dry, side pull 0.0 g: locks from 0.6 g (tried in steps of 0.05)
+gooseneck, battery behind the wheels       dry, side pull 0.3 g: locks from 0.3 g (tried in steps of 0.05)
+gooseneck, battery behind the wheels       wet, side pull 0.0 g: locks from 0.35 g (tried in steps of 0.05)
+gooseneck, battery behind the wheels       wet, side pull 0.3 g: locks from 0.15 g (tried in steps of 0.05)
+gooseneck, battery behind the wheels       stop from 20 mph, dry, house brakes 0.3 g: 6.8 m, 0.60 g once the brakes hold; 12.2 m leaves 0.60 s for the brakes to build up
+gooseneck, battery behind the wheels       stop from 20 mph, dry, house brakes 0.4 g: 6.2 m, 0.66 g once the brakes hold; 12.2 m leaves 0.67 s for the brakes to build up
+gooseneck, battery behind the wheels       stop from 20 mph, dry, house brakes 0.45 g: 5.9 m, 0.69 g once the brakes hold; 12.2 m leaves 0.70 s for the brakes to build up
+gooseneck, battery behind the wheels       stop from 20 mph, dry, house brakes 0.5 g: 5.7 m, 0.72 g once the brakes hold; 12.2 m leaves 0.73 s for the brakes to build up
+gooseneck, battery behind the wheels       stop from 20 mph, dry, house brakes 0 g: 9.9 m, 0.41 g once the brakes hold; 12.2 m leaves 0.26 s for the brakes to build up
+bumper-pull, battery behind the wheels     dry, side pull 0.0 g: locks from 0.65 g (tried in steps of 0.05)
+bumper-pull, battery behind the wheels     dry, side pull 0.3 g: locks from 0.35 g (tried in steps of 0.05)
+bumper-pull, battery behind the wheels     wet, side pull 0.0 g: locks from 0.4 g (tried in steps of 0.05)
+bumper-pull, battery behind the wheels     wet, side pull 0.3 g: locks from 0.15 g (tried in steps of 0.05)
+bumper-pull, battery behind the wheels     stop from 20 mph, dry, house brakes 0.3 g: 7.1 m, 0.57 g once the brakes hold; 12.2 m leaves 0.57 s for the brakes to build up
+bumper-pull, battery behind the wheels     stop from 20 mph, dry, house brakes 0.4 g: 6.4 m, 0.63 g once the brakes hold; 12.2 m leaves 0.64 s for the brakes to build up
+bumper-pull, battery behind the wheels     stop from 20 mph, dry, house brakes 0.45 g: 6.1 m, 0.66 g once the brakes hold; 12.2 m leaves 0.68 s for the brakes to build up
+bumper-pull, battery behind the wheels     stop from 20 mph, dry, house brakes 0.5 g: 5.9 m, 0.70 g once the brakes hold; 12.2 m leaves 0.71 s for the brakes to build up
+bumper-pull, battery behind the wheels     stop from 20 mph, dry, house brakes 0 g: 10.7 m, 0.38 g once the brakes hold; 12.2 m leaves 0.17 s for the brakes to build up

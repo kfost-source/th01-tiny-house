@@ -1,0 +1,26 @@
+Shorter gooseneck, battery behind the wheels. Limits: at least 18% on the hitch, never over 1,276 kg on it (life of the frame), at most 5,670 kg in all. Axles 5.67 m behind the pin
+own weight, as planned                                 5404 kg, 20.0% = 1083 kg
+own weight, all belongings at the rear wall            5404 kg, 18.8% = 1017 kg
+own weight, all belongings at the front wall           5404 kg, 22.5% = 1214 kg
+filled to 5,670 kg, as planned                         5670 kg, 19.8% = 1125 kg
+filled to 5,670 kg, all belongings at the rear wall    5670 kg, 18.7% = 1059 kg
+filled to 5,670 kg, all belongings at the front wall   5670 kg, 22.2% = 1256 kg
+no belongings, no water                                5079 kg, 20.9% = 1064 kg
+no belongings                                          5134 kg, 20.9% = 1073 kg
+no water                                               5349 kg, 20.1% = 1074 kg
+fresh and garden tanks full                            5679 kg, 19.8% = 1125 kg  TOO HEAVY
+waste and grey tanks forgotten full                    5604 kg, 20.0% = 1120 kg
+no water, belongings at the rear wall                  5349 kg, 18.8% = 1008 kg
+fresh and garden full, belongings at the rear wall     5679 kg, 18.6% = 1059 kg  TOO HEAVY
+waste and grey full, belongings at the front wall      5604 kg, 22.3% = 1251 kg
+Where the centre of mass of the house as planned may lie, m behind the pin, and how far it is from the two ends, cm forward / back
+axles 5.60 m, own weight  19.3% = 1040 kg, centre 4.522 m; belongings in their places: 4.278 to 4.592, room +24.4 / +7.0 cm = +1320 / +378 kg m; at most half the belongings at one end wall: 4.347 to 4.557, room +17.5 / +3.5 cm = +948 / +190 kg m; belongings anywhere: 4.415 to 4.522, room +10.7 / +0.0 cm = +577 / +2 kg m
+axles 5.60 m, 5,670 kg    19.0% = 1080 kg, centre 4.534 m; belongings in their places: 4.340 to 4.592, room +19.4 / +5.8 cm = +1100 / +330 kg m; at most half the belongings at one end wall: 4.405 to 4.559, room +12.9 / +2.5 cm = +729 / +142 kg m; belongings anywhere: 4.471 to 4.526, room +6.3 / -0.8 cm = +357 / -47 kg m
+axles 5.64 m, own weight  19.7% = 1065 kg, centre 4.529 m; belongings in their places: 4.308 to 4.625, room +22.0 / +9.6 cm = +1190 / +520 kg m; at most half the belongings at one end wall: 4.377 to 4.590, room +15.1 / +6.1 cm = +819 / +332 kg m; belongings anywhere: 4.446 to 4.555, room +8.3 / +2.7 cm = +447 / +143 kg m
+axles 5.64 m, 5,670 kg    19.5% = 1106 kg, centre 4.540 m; belongings in their places: 4.371 to 4.625, room +16.9 / +8.5 cm = +960 / +480 kg m; at most half the belongings at one end wall: 4.436 to 4.592, room +10.4 / +5.2 cm = +588 / +292 kg m; belongings anywhere: 4.502 to 4.558, room +3.8 / +1.8 cm = +217 / +104 kg m
+axles 5.66 m, own weight  19.9% = 1077 kg, centre 4.532 m; belongings in their places: 4.324 to 4.641, room +20.8 / +10.9 cm = +1125 / +591 kg m; at most half the belongings at one end wall: 4.392 to 4.606, room +13.9 / +7.4 cm = +754 / +403 kg m; belongings anywhere: 4.461 to 4.571, room +7.1 / +4.0 cm = +382 / +214 kg m
+axles 5.66 m, 5,670 kg    19.7% = 1119 kg, centre 4.543 m; belongings in their places: 4.386 to 4.641, room +15.7 / +9.8 cm = +890 / +556 kg m; at most half the belongings at one end wall: 4.452 to 4.608, room +9.1 / +6.5 cm = +518 / +367 kg m; belongings anywhere: 4.517 to 4.575, room +2.6 / +3.2 cm = +147 / +179 kg m
+axles 5.67 m, own weight  20.0% = 1083 kg, centre 4.533 m; belongings in their places: 4.331 to 4.649, room +20.2 / +11.6 cm = +1093 / +626 kg m; at most half the belongings at one end wall: 4.400 to 4.615, room +13.3 / +8.1 cm = +721 / +438 kg m; belongings anywhere: 4.469 to 4.580, room +6.5 / +4.6 cm = +350 / +250 kg m
+axles 5.67 m, 5,670 kg    19.8% = 1125 kg, centre 4.545 m; belongings in their places: 4.394 to 4.649, room +15.1 / +10.5 cm = +855 / +593 kg m; at most half the belongings at one end wall: 4.460 to 4.616, room +8.5 / +7.1 cm = +483 / +405 kg m; belongings anywhere: 4.525 to 4.583, room +2.0 / +3.8 cm = +112 / +217 kg m
+axles 5.70 m, own weight  20.4% = 1101 kg, centre 4.538 m; belongings in their places: 4.354 to 4.674, room +18.4 / +13.6 cm = +996 / +733 kg m; at most half the belongings at one end wall: 4.423 to 4.639, room +11.5 / +10.1 cm = +624 / +544 kg m; belongings anywhere: 4.492 to 4.604, room +4.7 / +6.6 cm = +253 / +356 kg m
+axles 5.70 m, 5,670 kg    20.2% = 1144 kg, centre 4.549 m; belongings in their places: 4.417 to 4.674, room +13.2 / +12.5 cm = +750 / +706 kg m; at most half the belongings at one end wall: 4.483 to 4.641, room +6.7 / +9.1 cm = +378 / +518 kg m; belongings anywhere: 4.548 to 4.608, room +0.1 / +5.8 cm = +6 / +329 kg m

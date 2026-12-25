@@ -238,15 +238,19 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** tyre stiffness, trailer springs, truck and places are assumed. Locked wheels in a turn swing the house out or fold the pair, so brakes need their own study.
 - **Next:** repeat with the real layout and CAD masses. `params/th01.yaml` was not touched.
 
-## Sway, tipping and ride at 88 km/h (2026-12-24, supports DEC-020)
+## Sway, balance and braking of the shorter gooseneck at 88 km/h (2026-12-24, supports DEC-020)
 
-- **Owner's decision:** 88 km/h (55 mph) is the limit. 105 km/h is dropped.
-- **Result:** the gooseneck with the merged layout and the 1,330 kg chassis passes with 20% planned on the hitch and 18% as the lowest share (was 17%). Axles 5.85 m behind the pin, to be set after weighing. The hitch may never pass 1,191 kg: at most 100 kg extra at the front of the lower floor, or 60 kg over the truck. A house wheel lifts at about 0.56 g in a tightening turn. 0.20 g rms is a fair guess for the frame's life with 2.0 Hz springs.
-- **Three trailers at 5,670 kg:** all pass on sway at their chosen axle places (gooseneck 5.85 m, 1 m shorter 5.35 m, bumper-pull 6.66 m with 14% on the hitch). The shorter gooseneck is the most forgiving as drawn, the bumper-pull the least; a 0.5 m longer tongue would cure that. None may carry all belongings at the front wall.
-- **Files:** `reports/gate-2/sway-88.md`, `sim/towing/layout_final.py`, `ride.py`, `compare_cases.py`, `bumper_ways.py`, `tests/test_sway_88.py`.
-- **Checked:** two separate reviews; findings fixed and rerun. The last reruns are not reviewed again.
-- **Unproven:** trailer tyre side stiffness (no data found for this size), springs, trucks, places, the bumper-pull's 907 kg hitch limit, brakes in a turn.
-- **Next:** `params/th01.yaml` and DEC-020 still say 17%; their owner must change them. Rerun if the trailer choice changes the weights.
+- **Owner's decisions:** the gooseneck that is 1 m shorter; 88 km/h (55 mph) at most.
+- **Result:** it passes every sway case at 5,670 kg with the battery box behind the wheels, axles 5.66 to 5.67 m behind the pin. Worst case 1.8% of the swing left, limit 5%.
+- **Balance rule:** at least 18% on the hitch, never over 1,276 kg. At most half the belongings at one end wall. Then the centre of mass may move 8 cm forward or 7 cm back from the plan (4.545 m behind the pin). Parts taken out ahead of 4.65 m: at most 400 kg m together.
+- **Bends on a dry road:** 10 mph under the yellow speed sign, never over 72 km/h (45 mph) there. **Wet roads:** 56 km/h (35 mph), 48 km/h (30 mph) in bends. Rules people must follow, not properties of the trailer.
+- **Not met:** SAF-04. Dry, at 88 km/h in a 0.18 g bend, the pair leaves its lane if one inner wheel's brake or all house brakes fail; wet, even with all brakes.
+- **Brakes:** anti-lock on every house wheel, a brake check before each trip and a cab warning. If the anti-lock fails: 0.2 g and wet-road speeds.
+- **Open clash:** battery box and diesel heater want the same place behind the wheels.
+- **Files:** `reports/gate-2/sway-88.md`, `sim/towing/make_lists.py`, `layout_final.py`, `compare_cases.py`, `balance_rule.py`, `brake_turn.py`, `weight_error.py`, `ride.py`, `tests/test_sway_88.py`.
+- **Checked:** by separate reviewers in five rounds, findings acted on. The kg m figures of the balance rule and the dry-bend rule are not reviewed.
+- **Unproven:** trailer tyre side stiffness (no data found for this size), springs, trucks, drivers, grip, brake build-up time, places.
+- **Next:** check the hitch load again with the final chassis (about 100 kg heavier). DEC-020 still says 17% as the lowest hitch share; its owner must change it to 18%.
 
 ## Shell joints (2026-12-24, DEC-027)
 
