@@ -1,0 +1,109 @@
+{
+ "rows": [
+  {
+   "line": "chassis",
+   "drawn_kg": 0,
+   "budget_kg": 1242,
+   "labels": ""
+  },
+  {
+   "line": "shell",
+   "drawn_kg": 0,
+   "budget_kg": 1112,
+   "labels": ""
+  },
+  {
+   "line": "raised_part",
+   "drawn_kg": 0,
+   "budget_kg": 93,
+   "labels": ""
+  },
+  {
+   "line": "windows_doors",
+   "drawn_kg": 0,
+   "budget_kg": 356,
+   "labels": ""
+  },
+  {
+   "line": "battery",
+   "drawn_kg": 304.364,
+   "budget_kg": 316,
+   "labels": "CALCULATED 27.164 ASSUMED 6.000 SOURCED 271.200"
+  },
+  {
+   "line": "solar",
+   "drawn_kg": 0,
+   "budget_kg": 180,
+   "labels": ""
+  },
+  {
+   "line": "power_wiring",
+   "drawn_kg": 0,
+   "budget_kg": 116,
+   "labels": ""
+  },
+  {
+   "line": "climate",
+   "drawn_kg": 53.2,
+   "budget_kg": 147,
+   "labels": "SOURCED 49.200 ASSUMED 4.000"
+  },
+  {
+   "line": "water_system",
+   "drawn_kg": 17.6,
+   "budget_kg": 156,
+   "labels": "SOURCED 15.000 ASSUMED 2.600"
+  },
+  {
+   "line": "bathroom",
+   "drawn_kg": 10.9,
+   "budget_kg": 92,
+   "labels": "SOURCED 10.900"
+  },
+  {
+   "line": "garden_doser",
+   "drawn_kg": 8.8,
+   "budget_kg": 318,
+   "labels": "SOURCED 8.800"
+  },
+  {
+   "line": "interior",
+   "drawn_kg": 36.4,
+   "budget_kg": 326,
+   "labels": "SOURCED 36.400"
+  },
+  {
+   "line": "automation",
+   "drawn_kg": 3.88,
+   "budget_kg": 35,
+   "labels": "SOURCED 3.880"
+  },
+  {
+   "line": "safety",
+   "drawn_kg": 0.43,
+   "budget_kg": 25,
+   "labels": "SOURCED 0.430"
+  },
+  {
+   "line": "rear_guard_tape",
+   "drawn_kg": 0,
+   "budget_kg": 35,
+   "labels": ""
+  },
+  {
+   "line": "small_items",
+   "drawn_kg": 30.2,
+   "budget_kg": 301,
+   "labels": "SOURCED 30.200"
+  }
+ ],
+ "drawn": 465.77430136,
+ "center": [
+  1823.5767745501107,
+  1920.7004455602796,
+  204.60915945756176
+ ],
+ "house": 5175,
+ "cap": 5670,
+ "ok": true
+}

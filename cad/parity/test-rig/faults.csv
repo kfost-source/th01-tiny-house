@@ -20,5 +20,9 @@ Blender: wrong units,FAIL,"overall box, mm: whole model 3.9, limit 0.5",yes
 "bl: same, with the old-file mark forged",FAIL,"surface points both ways, mm (own check): TH01-CHA-FRM-9001-A 1, limit 0.5",yes
 clash: brackets sunk 0.5 mm into the wall,FAIL,"clash, mm3: TH01-SHL-WLL-9003-A / TH01-CHA-FRM-9001-A in travel 2267, limit 1",yes
 clash: box in the way of the flap only while it opens,FAIL,"clash, mm3: TH01-SHL-WIN-9001-A / TH01-PWR-INV-9001-A in flap opening 6/9 2.644e+04, limit 1",yes
+plan file: INT-LNG-9001 overlaps SHL-WHL,FAIL,"clash, mm3: TH01-SHL-WHL-9001-A / TH01-INT-LNG-9001-A in travel 1.861e+06, limit 1",yes
+plan file: INT-LNG-9001 overlaps WAT-HOT-9001,FAIL,"clash, mm3: TH01-INT-LNG-9001-A / TH01-WAT-HOT-9001-A in travel 2.7e+07, limit 1",yes
+plan file: INT-LNG-9002 overlaps INT-KIT-9001,FAIL,"clash, mm3: TH01-INT-KIT-9001-A / TH01-INT-LNG-9002-A in home 1.2e+06, limit 1",yes
+plan file: WAT-FRS-9001 overlaps SHL-WIN,FAIL,"clash, mm3: TH01-WAT-FRS-9001-A / TH01-SHL-WIN-9001-A in travel 1.085e+05, limit 1",yes
 part left out of the script,FAIL,"parts list: TH01-PWR-INV-9001-A: not in the model any more 1, limit 0",yes
 planned screw misses the foam (edited result),FAIL,"planned overlaps that are there: TH01-SHL-WLL-9002-A / TH01-SHL-WLL-9004-A 1, limit 2",yes

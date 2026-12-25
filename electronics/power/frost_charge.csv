@@ -1,0 +1,181 @@
+city,battery,frame,case,outside_kwh_year,outside_days_year,warmer_kwh_year,sun_hours_too_cold_pct,sun_hours_too_hot_pct,days_too_hot_year,longest_stop_h
+Denver,"MG RS230, stop at 42","open, wind",cold: no cold limit,700,138,0,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 42","open, wind",cold: no warmer,961,146,0,11.2,0.0,0.0,0
+Denver,"MG RS230, stop at 42","open, wind",cold: warmed to 3 C when the sun is up,755,139,58,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 42","open, wind",cold: warmed to 12 C when the sun is up,906,149,240,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 42","open, wind",cold: 3 C all the time,819,141,125,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 42","open, wind",cold: 10 C all the time,1047,154,382,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 42",screened,cold: no cold limit,700,138,0,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 42",screened,cold: no warmer,880,143,0,8.0,0.0,0.0,0
+Denver,"MG RS230, stop at 42",screened,cold: warmed to 3 C when the sun is up,723,138,23,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 42",screened,cold: warmed to 12 C when the sun is up,807,142,121,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 42",screened,cold: 3 C all the time,734,138,36,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 42",screened,cold: 10 C all the time,827,142,139,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 42","open, wind","heat: 0 C above the air by day, all chargers stop",755,139,58,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 42","open, wind","heat: 0 C above the air by day, sun still carries the loads",754,139,58,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 42","open, wind","heat: 3 C above the air by day, all chargers stop",746,139,48,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 42","open, wind","heat: 3 C above the air by day, sun still carries the loads",745,139,48,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 42","open, wind","heat: 8 C above the air by day, all chargers stop",738,139,40,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 42","open, wind","heat: 8 C above the air by day, sun still carries the loads",737,139,40,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 45","open, wind",cold: no cold limit,700,138,0,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 45","open, wind",cold: no warmer,961,146,0,11.2,0.0,0.0,0
+Denver,"MG RS230, stop at 45","open, wind",cold: warmed to 3 C when the sun is up,755,139,58,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 45","open, wind",cold: warmed to 12 C when the sun is up,906,149,240,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 45","open, wind",cold: 3 C all the time,819,141,125,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 45","open, wind",cold: 10 C all the time,1047,154,382,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 45",screened,cold: no cold limit,700,138,0,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 45",screened,cold: no warmer,880,143,0,8.0,0.0,0.0,0
+Denver,"MG RS230, stop at 45",screened,cold: warmed to 3 C when the sun is up,723,138,23,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 45",screened,cold: warmed to 12 C when the sun is up,807,142,121,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 45",screened,cold: 3 C all the time,734,138,36,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 45",screened,cold: 10 C all the time,827,142,139,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 45","open, wind","heat: 0 C above the air by day, all chargers stop",755,139,58,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 45","open, wind","heat: 0 C above the air by day, sun still carries the loads",754,139,58,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 45","open, wind","heat: 3 C above the air by day, all chargers stop",746,139,48,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 45","open, wind","heat: 3 C above the air by day, sun still carries the loads",745,139,48,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 45","open, wind","heat: 8 C above the air by day, all chargers stop",738,139,40,0.0,0.0,0.0,0
+Denver,"MG RS230, stop at 45","open, wind","heat: 8 C above the air by day, sun still carries the loads",737,139,40,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 42","open, wind",cold: no cold limit,1620,206,0,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 42","open, wind",cold: no warmer,2017,216,0,18.4,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 42","open, wind",cold: warmed to 3 C when the sun is up,1751,207,127,0.1,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 42","open, wind",cold: warmed to 12 C when the sun is up,1947,216,333,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 42","open, wind",cold: 3 C all the time,1870,209,247,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 42","open, wind",cold: 10 C all the time,2148,218,532,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 42",screened,cold: no cold limit,1620,206,0,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 42",screened,cold: no warmer,1942,210,0,15.1,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 42",screened,cold: warmed to 3 C when the sun is up,1680,206,58,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 42",screened,cold: warmed to 12 C when the sun is up,1788,211,170,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 42",screened,cold: 3 C all the time,1705,207,84,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 42",screened,cold: 10 C all the time,1823,211,204,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 42","open, wind","heat: 0 C above the air by day, all chargers stop",1751,207,127,0.1,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 42","open, wind","heat: 0 C above the air by day, sun still carries the loads",1749,207,128,0.1,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 42","open, wind","heat: 3 C above the air by day, all chargers stop",1733,207,109,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 42","open, wind","heat: 3 C above the air by day, sun still carries the loads",1730,207,109,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 42","open, wind","heat: 8 C above the air by day, all chargers stop",1714,207,88,0.0,0.1,2.7,6
+Minneapolis,"MG RS230, stop at 42","open, wind","heat: 8 C above the air by day, sun still carries the loads",1710,207,88,0.0,0.1,2.7,6
+Minneapolis,"MG RS230, stop at 45","open, wind",cold: no cold limit,1620,206,0,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 45","open, wind",cold: no warmer,2017,216,0,18.4,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 45","open, wind",cold: warmed to 3 C when the sun is up,1751,207,127,0.1,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 45","open, wind",cold: warmed to 12 C when the sun is up,1947,216,333,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 45","open, wind",cold: 3 C all the time,1870,209,247,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 45","open, wind",cold: 10 C all the time,2148,218,532,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 45",screened,cold: no cold limit,1620,206,0,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 45",screened,cold: no warmer,1942,210,0,15.1,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 45",screened,cold: warmed to 3 C when the sun is up,1680,206,58,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 45",screened,cold: warmed to 12 C when the sun is up,1788,211,170,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 45",screened,cold: 3 C all the time,1705,207,84,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 45",screened,cold: 10 C all the time,1823,211,204,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 45","open, wind","heat: 0 C above the air by day, all chargers stop",1751,207,127,0.1,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 45","open, wind","heat: 0 C above the air by day, sun still carries the loads",1749,207,128,0.1,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 45","open, wind","heat: 3 C above the air by day, all chargers stop",1733,207,109,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 45","open, wind","heat: 3 C above the air by day, sun still carries the loads",1730,207,109,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 45","open, wind","heat: 8 C above the air by day, all chargers stop",1711,207,88,0.0,0.0,0.0,0
+Minneapolis,"MG RS230, stop at 45","open, wind","heat: 8 C above the air by day, sun still carries the loads",1709,207,88,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 42","open, wind",cold: no cold limit,1105,208,0,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 42","open, wind",cold: no warmer,1117,208,0,0.7,0.0,0.0,0
+Seattle,"MG RS230, stop at 42","open, wind",cold: warmed to 3 C when the sun is up,1110,208,5,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 42","open, wind",cold: warmed to 12 C when the sun is up,1240,211,145,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 42","open, wind",cold: 3 C all the time,1116,208,11,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 42","open, wind",cold: 10 C all the time,1286,210,185,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 42",screened,cold: no cold limit,1105,208,0,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 42",screened,cold: no warmer,1112,208,0,0.4,0.0,0.0,0
+Seattle,"MG RS230, stop at 42",screened,cold: warmed to 3 C when the sun is up,1106,208,2,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 42",screened,cold: warmed to 12 C when the sun is up,1170,209,68,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 42",screened,cold: 3 C all the time,1107,208,3,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 42",screened,cold: 10 C all the time,1164,208,59,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 42","open, wind","heat: 0 C above the air by day, all chargers stop",1110,208,5,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 42","open, wind","heat: 0 C above the air by day, sun still carries the loads",1110,208,5,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 42","open, wind","heat: 3 C above the air by day, all chargers stop",1109,208,4,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 42","open, wind","heat: 3 C above the air by day, sun still carries the loads",1109,208,4,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 42","open, wind","heat: 8 C above the air by day, all chargers stop",1108,208,3,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 42","open, wind","heat: 8 C above the air by day, sun still carries the loads",1108,208,3,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 45","open, wind",cold: no cold limit,1105,208,0,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 45","open, wind",cold: no warmer,1117,208,0,0.7,0.0,0.0,0
+Seattle,"MG RS230, stop at 45","open, wind",cold: warmed to 3 C when the sun is up,1110,208,5,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 45","open, wind",cold: warmed to 12 C when the sun is up,1240,211,145,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 45","open, wind",cold: 3 C all the time,1116,208,11,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 45","open, wind",cold: 10 C all the time,1286,210,185,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 45",screened,cold: no cold limit,1105,208,0,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 45",screened,cold: no warmer,1112,208,0,0.4,0.0,0.0,0
+Seattle,"MG RS230, stop at 45",screened,cold: warmed to 3 C when the sun is up,1106,208,2,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 45",screened,cold: warmed to 12 C when the sun is up,1170,209,68,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 45",screened,cold: 3 C all the time,1107,208,3,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 45",screened,cold: 10 C all the time,1164,208,59,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 45","open, wind","heat: 0 C above the air by day, all chargers stop",1110,208,5,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 45","open, wind","heat: 0 C above the air by day, sun still carries the loads",1110,208,5,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 45","open, wind","heat: 3 C above the air by day, all chargers stop",1109,208,4,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 45","open, wind","heat: 3 C above the air by day, sun still carries the loads",1109,208,4,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 45","open, wind","heat: 8 C above the air by day, all chargers stop",1108,208,3,0.0,0.0,0.0,0
+Seattle,"MG RS230, stop at 45","open, wind","heat: 8 C above the air by day, sun still carries the loads",1108,208,3,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 42","open, wind",cold: no cold limit,464,172,0,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 42","open, wind",cold: no warmer,464,172,0,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 42","open, wind",cold: warmed to 3 C when the sun is up,464,172,0,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 42","open, wind",cold: warmed to 12 C when the sun is up,477,177,20,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 42","open, wind",cold: 3 C all the time,464,172,0,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 42","open, wind",cold: 10 C all the time,478,175,19,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 42",screened,cold: no cold limit,464,172,0,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 42",screened,cold: no warmer,464,172,0,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 42",screened,cold: warmed to 3 C when the sun is up,464,172,0,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 42",screened,cold: warmed to 12 C when the sun is up,469,173,7,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 42",screened,cold: 3 C all the time,464,172,0,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 42",screened,cold: 10 C all the time,467,172,4,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 42","open, wind","heat: 0 C above the air by day, all chargers stop",596,179,0,0.0,3.1,50.7,15
+Phoenix,"MG RS230, stop at 42","open, wind","heat: 0 C above the air by day, sun still carries the loads",495,174,0,0.0,3.1,50.7,15
+Phoenix,"MG RS230, stop at 42","open, wind","heat: 3 C above the air by day, all chargers stop",853,187,0,0.0,8.8,90.3,17
+Phoenix,"MG RS230, stop at 42","open, wind","heat: 3 C above the air by day, sun still carries the loads",571,179,0,0.0,8.7,90.0,16
+Phoenix,"MG RS230, stop at 42","open, wind","heat: 8 C above the air by day, all chargers stop",1334,207,0,0.0,19.1,143.0,20
+Phoenix,"MG RS230, stop at 42","open, wind","heat: 8 C above the air by day, sun still carries the loads",743,193,0,0.0,18.9,139.3,19
+Phoenix,"MG RS230, stop at 45","open, wind",cold: no cold limit,464,172,0,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 45","open, wind",cold: no warmer,464,172,0,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 45","open, wind",cold: warmed to 3 C when the sun is up,464,172,0,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 45","open, wind",cold: warmed to 12 C when the sun is up,477,177,20,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 45","open, wind",cold: 3 C all the time,464,172,0,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 45","open, wind",cold: 10 C all the time,478,175,19,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 45",screened,cold: no cold limit,464,172,0,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 45",screened,cold: no warmer,464,172,0,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 45",screened,cold: warmed to 3 C when the sun is up,464,172,0,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 45",screened,cold: warmed to 12 C when the sun is up,469,173,7,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 45",screened,cold: 3 C all the time,464,172,0,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 45",screened,cold: 10 C all the time,467,172,4,0.0,0.0,0.0,0
+Phoenix,"MG RS230, stop at 45","open, wind","heat: 0 C above the air by day, all chargers stop",474,172,0,0.0,0.2,8.0,8
+Phoenix,"MG RS230, stop at 45","open, wind","heat: 0 C above the air by day, sun still carries the loads",466,172,0,0.0,0.3,8.3,7
+Phoenix,"MG RS230, stop at 45","open, wind","heat: 3 C above the air by day, all chargers stop",573,179,0,0.0,2.6,47.0,11
+Phoenix,"MG RS230, stop at 45","open, wind","heat: 3 C above the air by day, sun still carries the loads",487,174,0,0.0,2.6,46.7,9
+Phoenix,"MG RS230, stop at 45","open, wind","heat: 8 C above the air by day, all chargers stop",973,192,0,0.0,11.6,107.0,13
+Phoenix,"MG RS230, stop at 45","open, wind","heat: 8 C above the air by day, sun still carries the loads",609,183,0,0.0,11.5,106.3,13
+Atlanta,"MG RS230, stop at 42","open, wind",cold: no cold limit,744,219,0,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 42","open, wind",cold: no warmer,791,220,0,2.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 42","open, wind",cold: warmed to 3 C when the sun is up,753,219,9,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 42","open, wind",cold: warmed to 12 C when the sun is up,816,224,79,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 42","open, wind",cold: 3 C all the time,762,219,18,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 42","open, wind",cold: 10 C all the time,848,224,110,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 42",screened,cold: no cold limit,744,219,0,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 42",screened,cold: no warmer,763,219,0,0.8,0.0,0.0,0
+Atlanta,"MG RS230, stop at 42",screened,cold: warmed to 3 C when the sun is up,747,219,3,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 42",screened,cold: warmed to 12 C when the sun is up,778,223,36,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 42",screened,cold: 3 C all the time,748,219,4,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 42",screened,cold: 10 C all the time,778,221,35,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 42","open, wind","heat: 0 C above the air by day, all chargers stop",753,219,9,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 42","open, wind","heat: 0 C above the air by day, sun still carries the loads",753,219,9,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 42","open, wind","heat: 3 C above the air by day, all chargers stop",751,219,7,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 42","open, wind","heat: 3 C above the air by day, sun still carries the loads",751,219,7,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 42","open, wind","heat: 8 C above the air by day, all chargers stop",789,222,6,0.0,1.2,26.3,9
+Atlanta,"MG RS230, stop at 42","open, wind","heat: 8 C above the air by day, sun still carries the loads",760,220,6,0.0,1.2,26.7,9
+Atlanta,"MG RS230, stop at 45","open, wind",cold: no cold limit,744,219,0,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 45","open, wind",cold: no warmer,791,220,0,2.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 45","open, wind",cold: warmed to 3 C when the sun is up,753,219,9,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 45","open, wind",cold: warmed to 12 C when the sun is up,816,224,79,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 45","open, wind",cold: 3 C all the time,762,219,18,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 45","open, wind",cold: 10 C all the time,848,224,110,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 45",screened,cold: no cold limit,744,219,0,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 45",screened,cold: no warmer,763,219,0,0.8,0.0,0.0,0
+Atlanta,"MG RS230, stop at 45",screened,cold: warmed to 3 C when the sun is up,747,219,3,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 45",screened,cold: warmed to 12 C when the sun is up,778,223,36,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 45",screened,cold: 3 C all the time,748,219,4,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 45",screened,cold: 10 C all the time,778,221,35,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 45","open, wind","heat: 0 C above the air by day, all chargers stop",753,219,9,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 45","open, wind","heat: 0 C above the air by day, sun still carries the loads",753,219,9,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 45","open, wind","heat: 3 C above the air by day, all chargers stop",751,219,7,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 45","open, wind","heat: 3 C above the air by day, sun still carries the loads",751,219,7,0.0,0.0,0.0,0
+Atlanta,"MG RS230, stop at 45","open, wind","heat: 8 C above the air by day, all chargers stop",751,219,6,0.0,0.0,1.3,4
+Atlanta,"MG RS230, stop at 45","open, wind","heat: 8 C above the air by day, sun still carries the loads",750,219,6,0.0,0.0,0.7,3

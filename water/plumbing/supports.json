@@ -19,53 +19,66 @@
    "kg": 6.5
   },
   "rear tank": {
-   "full_kg": 71,
+   "full_kg": 73,
    "rest": {
     "skin_mpa": 3.1,
     "foam_shear_mpa": 0.009,
     "sag_mm": 0.3
    },
    "at_3g": {
-    "skin_mpa": 9.2,
+    "skin_mpa": 9.3,
     "foam_shear_mpa": 0.028,
     "sag_mm": 1.0
    },
-   "edge_mpa": 15,
-   "hanger_n": 261,
-   "stop_n": 557,
-   "side_n": 348,
-   "kg": 6.1
+   "edge_mpa": 16,
+   "hanger_n": 269,
+   "stop_n": 574,
+   "side_n": 359,
+   "kg": 6.2
   },
   "drinking tank": {
-   "full_kg": 219,
+   "full_kg": 182,
    "rest": {
-    "skin_mpa": 6.2,
-    "foam_shear_mpa": 0.025,
+    "skin_mpa": 5.7,
+    "foam_shear_mpa": 0.024,
     "sag_mm": 0.5
    },
    "at_3g": {
-    "skin_mpa": 18.5,
-    "foam_shear_mpa": 0.074,
-    "sag_mm": 1.6
+    "skin_mpa": 17.2,
+    "foam_shear_mpa": 0.072,
+    "sag_mm": 1.5
    },
-   "row_n": 4215,
-   "edge_mpa": 118,
-   "arm_mpa": 38,
-   "tie_mpa": 61,
-   "tie_bolts_n": [
-    2949,
-    3451
-   ],
+   "row_n": 3536,
+   "edge_mpa": 39,
+   "arm_mpa": 33,
+   "tie_mpa": 46,
+   "tie_bolts_n": {
+    "x 2,270": {
+     "y_385": 1985,
+     "y_695": 1279
+    },
+    "x 2,590": {
+     "y_385": 1628,
+     "y_695": 1050
+    },
+    "x 2,890": {
+     "y_385": 2850,
+     "y_695": 1837
+    }
+   },
+   "beam_past_the_last_tie_mpa": 75,
+   "beam_under_the_last_strap_mpa": 81,
    "bolts_a_place": 2,
    "bolt_with_its_partner_lost_n": 5000,
-   "leg_mpa": 19,
+   "leg_mpa": 16,
    "webs": 4,
-   "up_n": 4297,
-   "strap_end_n": 2417,
-   "web_share": 0.78,
-   "one_end_stop_left_n": 2578,
-   "one_side_stop_left_n": 1611,
-   "kg": 15.0
+   "up_n": 3571,
+   "strap_end_n": 2009,
+   "web_share": 0.65,
+   "one_end_stop_left_n": 2143,
+   "one_side_stop_left_n": 1339,
+   "one_side_stop_left_mpa": 107,
+   "kg": 16.3
   },
   "garden tanks": {
    "full_kg": 180,
@@ -75,39 +88,54 @@
    "web_share": 0.93,
    "stop_n": 1413,
    "side_n": 883,
-   "kg": 3.1
+   "kg": 4.0,
+   "narrow_tank_stop_mpa": 47,
+   "narrow_tank_along_n": 600,
+   "narrow_tank_across_n": 375
   },
   "vessels, feed tank, flush cup": {
-   "kg": 0.8
+   "kg": 0.8,
+   "treatment_kg": 48,
+   "treatment_along_n": 565,
+   "treatment_across_n": 353
+  },
+  "catch tank under the stairs": {
+   "full_kg": 34,
+   "largest_on_one_point_n": 749,
+   "along_n": 400,
+   "across_n": 250,
+   "post_foot_mpa": 1.7,
+   "kg": 1.4
   }
  },
- "straps_kg": 31.5,
+ "straps_kg": 35.2,
  "straps_kg_before": 15,
  "drains": {
   "D1": 0.23,
   "D2": 0.66,
   "D4": 0.62,
   "D3": 0.46,
-  "D5": 0.52,
-  "D6": 0.52,
+  "D5": 1.11,
+  "D9": 0.13,
   "D8": 0.2,
   "D7": 0.52,
   "three vents, two and two joined at the ceiling, two through the roof": 1.12,
-  "seven dry traps": 1.4,
+  "six dry traps": 1.2,
+  "capped funnel": 0.2,
   "backwater valve and two hand valves": 0.8,
   "hose to pump the garden low": 0.3,
   "fittings": 0.8,
   "caps and hose ends": 0.5
  },
- "drains_kg": 8.7,
+ "drains_kg": 8.8,
  "drains_kg_before": 11,
  "first_drawing_pipe_kg": 7.3,
  "tanks_kg": {
   "front": 18.1,
   "front_before": 14,
-  "rear": 10.0,
+  "rear": 10.2,
   "rear_before": 8.4,
   "second_dump_valve": 0.8
  },
- "net_kg": 20.7
+ "net_kg": 24.7
 }

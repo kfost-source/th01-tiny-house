@@ -1,0 +1,4 @@
+skin 18 GPa, 1.2 kN away from the hole with 2.4 out: share of the allowed pull 0.94 in an endless row, 0.75 alone, 0.80 with one neighbour at 1.1 kN
+skin 18 GPa, 1.2 kN toward the hole with 2.4 out: share of the allowed pull 1.00 in an endless row, 0.79 alone, 0.84 with one neighbour at 1.1 kN
+skin 11 GPa, 1.2 kN away from the hole with 2.4 out: share of the allowed pull 0.97 in an endless row, 0.79 alone, 0.83 with one neighbour at 1.1 kN
+skin 11 GPa, 1.2 kN toward the hole with 2.4 out: share of the allowed pull 1.04 in an endless row, 0.83 alone, 0.88 with one neighbour at 1.1 kN

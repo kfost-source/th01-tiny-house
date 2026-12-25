@@ -73,7 +73,9 @@ if __name__ == "__main__":
     if WHAT == "daylight":
         import daylight as D
         if WHO == "bumper": D.F0 = 0; D.X0 = 0; D.ZD = 0
-        if WHO == "short":       # the skylight that fits beside six panels, and the one the owner asked for; its place among the panels is not solved
-            big = K.copy.deepcopy(c); s = big["skylight"]; s[3] = round(s[2] + 2e6 / (s[1] - s[0])); K.C["concepts"] = {"1.74 m2 skylight": c, "2.00 m2 skylight": big}
+        if WHO == "short":       # skylight that fits beside six panels, and the one the owner asked for (its place among the panels is not solved); the same plan without the new paints; the plan the owner compared
+            big = K.copy.deepcopy(c); s = big["skylight"]; s[3] = round(s[2] + 2e6 / (s[1] - s[0])); old = json.loads((HERE / "daylight short" / "compared plan 83a4a1b.json").read_text())
+            pale = dict(wall=.78, ceiling=.85, floor=.48) | {q: .82 for q, x in c["boxes"].items() if x["kind"] not in ("wall", "bath")} | {"table": .35, "stairs": .35, "stacked shelves": .2, "low shelves": .2, "garden glass front": .82, "side wall 1": .82, "fire board behind the hob": .80, "bay panel 2": .80, "worktop, one piece": .62, "hood": .62}      # warm whites of interior/scheme/surfaces.yaml (gate2/plan-2-check ff4472a0), ASSUMED
+            K.C["concepts"] = {"1 now, 1.74 m2 skylight": c | dict(paint=pale), "2 now, 2.00 m2 skylight": big | dict(paint=pale), "3 now, 1.74 m2, without the new paints": c, "4 plan compared at first, 83a4a1b": old}
         o = HERE / ("daylight " + WHO); o.mkdir(exist_ok=True); D.main(o)
     else: dict(check=check, pictures=pictures)[WHAT]()

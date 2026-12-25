@@ -1,5 +1,7 @@
 # Digital twin, second version
 
+> **Which controls:** every result here was made with version 1 of the control program. Version 2 is in the repository since 2026-12-25 and is not joined to the twin yet, so nothing here says how it behaves ([why](../../sim/twin/controls-1/README.md)).
+
 **Status: PROVISIONAL. Everything here is SIMULATED from ASSUMED inputs. Nothing is measured, and nothing here says the house is safe.** Run 25 December 2026 for the shorter gooseneck (DEC-036), six fixed roof panels, two battery halves and weather of 2023 to 2025. `sim/twin/`. This replaces the first version of the same day.
 
 ## Question and answer

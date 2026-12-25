@@ -87,7 +87,7 @@ together:
 circuits:
   - {id: W01, n: "Each battery pack to its half (6 off)",      v: 51.2, a: pack,  m: 0.8, awg: 2,  fuse: 125, dev: "Class T fuse at the pack", src: battery}
   - {id: W02, n: "Battery half to its bus (2 off)",            v: 51.2, a: half,  m: 4.0, awg: -2, fuse: 150, dev: "Class T fuse and contactor in the battery box", src: battery}
-  - {id: W03, n: "Tie between the two buses, normally OPEN",   v: 51.2, a: half,  m: 0.5, awg: 2,  fuse: 100, dev: "Class T fuse at each end; hand switch with a key lock, see the tie", src: battery}
+  - {id: W03, n: "Tie between the two buses, normally OPEN",   v: 51.2, a: half,  m: 0.5, awg: 2,  fuse: 100, dev: "NOT BUILT: DEC-055, the two halves are never joined. Kept for the fault sums only", src: battery}
   - {id: W04, n: "Bus to inverter (2 off)",                    v: 51.2, a: inv,   m: 0.8, awg: -1, fuse: 125, dev: Class T fuse, src: battery, maker: [125, 125]}
   - {id: W05, n: "Roof 3 controller to bus",                   v: 51.2, a: roof3, m: 0.8, awg: 4,  fuse: 70,  dev: "DC breaker", src: battery, maker: [70, 80]}
   - {id: W06, n: "150/35 controllers to bus (3 off)",          v: 51.2, a: m35,   m: 0.8, awg: 6,  fuse: 45,  dev: DC breaker, src: battery, maker: [40, 45]}
@@ -120,13 +120,16 @@ locker:
   heat_w: 380                   # both inverters near full load, controllers at full sun
   outdoor_c: 48                 # Phoenix, see check in the report
 
+# With the floor battery of DEC-055. ITS list (515 kg, 37 of them electrical) holds: both maker's boxes, the second cut-off in minus, the fuse at each battery with holder, the service plugs and the leads up to the power bay. None of that is here. So W01, W02 and W03 are not counted: old pack cables, the leads, and the tie that DEC-055 forbids. W08 is still counted although loose panels may not be connected: the leads may come back.
 mass_kg:                       # now: budget of DEC-016. new: this design. S where marked, all others A
   "Two inverter/chargers, 19 kg each (S)": {now: 32, new: 38}
   "Four solar controllers (S)":            {now: 0, new: 6.75}
   "Truck charger (S)":                     {now: 5, new: 1.8}
-  "Fuses, breakers, buses, contactors, solar shutdown": {now: 14, new: 19}
+  "Fuses, breakers, buses, solar shutdown": {now: 14, new: 15}      # was 19 with contactors; 2 kg of fuses and cut-offs went to the battery's list, 2 kg of contactors to the next line
+  "Relays and contactors of sheets E1 to E9": {now: 0, new: relays}  # counted by wiring.py, without the two cut-offs of the battery
+  "Four charge meters with shunts, earth-fault switch": {now: 0, new: 2.4}  # 4 x 0.5 (A) and 0.39 (S)
   "Two house panels and own/other switches": {now: 5, new: 6}
-  "Battery, bus and truck cables, from the schedule": {now: 6, new: cables}
+  "Bus and truck cables, from the schedule": {now: 6, new: cables}
   "Two 48 to 24 V converters (S), one 24 to 12 V": {now: 4, new: 3.7}
   "Solar cables, from the schedule":       {now: 8, new: solar}
   "House wiring":                          {now: 18, new: 18}

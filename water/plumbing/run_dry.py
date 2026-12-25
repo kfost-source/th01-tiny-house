@@ -46,7 +46,7 @@ def cells(ends, walls, thick):
     v = [ends[0]] + [w + s * thick / 2 for w in walls for s in (-1, 1)] + [ends[1]]; return [round(v[i + 1] - v[i]) for i in range(0, len(v), 2)]
 
 
-def stepped_hz(litres, y0, y1, step=262.0, high=60.0, x=1.098, whole=(66.0, 754.0)):
+def stepped_hz(litres, y0, y1, step=262.0, high=60.0, x=1.098, whole=(66.0, 734.0)):
     """Slowest swing across a part of the drinking tank from y0 to y1 mm, shallow water, floor `high` mm higher below y = step. The level is the same everywhere before it swings. None: hardly any water."""
     lo, hi = 0.0, 400.0
     for _ in range(50):
@@ -64,7 +64,7 @@ def main():
     front = lambda one, two: cells((ef[0], p - tw / 2), one, tw) + cells((q + tw / 2, ef[1]), two, tw)
     wide = {"rear dirty": {"two walls, before": cells(er, [860, 1290], 4), "three walls": cells(er, [741, 960, 1290], 4), "four walls, taken": cells(er, b["walls_y"], 4)}, "front, grey": {"today": front([], []), "one more wall": front([690], []), "two more walls, taken": front([690], [1510])}}
     r["cells_mm"] = wide; r["swings_a_second"] = {n: {k: {f"{int(s * 100)}% full": [round(hz(c / 1000, deep[n] * s), 2) for c in v] for s in (.1, .25, .5)} for k, v in w.items()} for n, w in wide.items()}
-    parts = {"no wall, today": [(66, 754)], "one wall at y 440": [(66, 438), (442, 754)], "one wall at the step, y 264": [(66, 262), (266, 754)], "walls at the step and y 510": [(66, 262), (266, 508), (512, 754)]}
+    parts = {"no wall, today": [(66, 734)], "one wall at y 440": [(66, 438), (442, 734)], "one wall at the step, y 264": [(66, 262), (266, 734)], "walls at the step and y 510": [(66, 262), (266, 508), (512, 734)]}
     r["swings_a_second"]["drinking"] = {k: {f"{l} L": [stepped_hz(l, *c) for c in v] for l in (5, 20, 50, 100)} for k, v in parts.items()}
     full = [c * .57 * .163 for c in front([], [])]; r["behind_a_blocked_hole_l"] = {"front, grey, far side": round(full[1]), "rear, end cells": [round(sum(c) / 1000 * .592 * .092 * 1000) for c in (wide["rear dirty"]["four walls, taken"][:2], wide["rear dirty"]["four walls, taken"][3:])]}
     r["kg_per_wall"] = {"rear dirty": round(.607 * .112 * 4 * .95, 2), "front, grey": round(.57 * .19 * 5 * .95, 2), "drinking": round(1.098 * .30 * 4 * .95, 2)}

@@ -16,7 +16,7 @@ Blender's Base Color takes the linear numbers in `surfaces.yaml`, not the screen
 | Table, stair fronts, stool frames | oiled oak. **Nowhere else:** not at the hob, not at the bed | #bc9e79 |
 | Handles, rails, lamp bodies, shelf edges | dark green grey | #3c4a44 |
 | Cushions, bed cover; bedding | moss green wool; natural linen | #596f59; #dfdacd |
-| Garden front and glass | clear, 94% straight through, 6% mirror | |
+| Garden front and glass | clear, 90% straight through, the rest mirror | |
 | Climate units | the maker's plain white, nothing round them | #ecece8 |
 | Release bars, extinguisher, fire blanket, main switch | red | #cb3830 |
 | Outside: body, front door, frames | warm white | #eceae2 |

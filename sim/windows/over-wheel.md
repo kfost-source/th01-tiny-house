@@ -24,5 +24,5 @@ CALCULATED by hand sums on published tests of other windows. Glass only, in a so
 | as big as on the bus, ledge that takes off 60%: heat / second pane | 51 kW/m2 / 175 / 203 s |
 | as big as on the bus: passed on by a steel sheet outside, bare / with wool behind | 41 / 10 kW/m2 |
 | Needed at the beds, from full flames: siren and people, middle / slow waking / slowest | 96 / 117 / 161 s |
-| Weight: ledge / steel shutter / steel shutter with wool / falling curtain | 16 / 19 / 25 / 17 kg |
+| Weight: ledge / steel shutter / steel shutter with wool / falling curtain | 16 / 17 / 21 / 16 kg |
 | Roll of the curtain, tight / with loose turns | 54 / 64 mm |

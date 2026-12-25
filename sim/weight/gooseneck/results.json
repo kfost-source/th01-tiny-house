@@ -1,0 +1,325 @@
+{
+ "goal": 5103.0,
+ "list_kg": 5259.7,
+ "list_sha256": "dd9f3e605f194ab98ca480576d51d01ea5c7a47e665b35246d9f8fc601803571",
+ "changes": {
+  "power_wiring, up to 178 kg": {
+   "kg": 20.0,
+   "x": 5.65,
+   "hitch_points": -0.06,
+   "take": "add"
+  },
+  "chassis, up to 1330 kg": {
+   "kg": 80.0,
+   "x": 4.08,
+   "hitch_points": 0.15,
+   "take": "add"
+  },
+  "firmer weight, shell": {
+   "kg": -23,
+   "x": 4.35,
+   "hitch_points": -0.03,
+   "take": "add"
+  },
+  "firmer weight, windows and door": {
+   "kg": 32.5,
+   "x": 4.97,
+   "hitch_points": -0.03,
+   "take": "add"
+  },
+  "firmer weight, interior parts": {
+   "kg": 7,
+   "x": 4.71,
+   "hitch_points": -0.0,
+   "take": "add"
+  },
+  "angles and glue at the panel edges": {
+   "kg": 6,
+   "x": 4.0,
+   "hitch_points": 0.01,
+   "take": "add"
+  },
+  "thicker wheel covers, 42 mm": {
+   "kg": 4,
+   "x": 5.83,
+   "hitch_points": -0.01,
+   "take": "add"
+  },
+  "doublers at the step and skylight curb": {
+   "kg": 4,
+   "x": 3.3,
+   "hitch_points": 0.02,
+   "take": "add"
+  },
+  "waste tank 120 instead of 100 L": {
+   "kg": 3,
+   "x": 2.87,
+   "hitch_points": 0.02,
+   "take": "add"
+  },
+  "two empty 10 L diesel cans and their box": {
+   "kg": 5,
+   "x": 7.8,
+   "hitch_points": -0.05,
+   "take": "add"
+  },
+  "outside screens as real products": {
+   "kg": 26,
+   "x": 5.03,
+   "hitch_points": -0.03,
+   "take": "add"
+  },
+  "corner patches and back-up bolts": {
+   "kg": 18,
+   "x": 4.4,
+   "hitch_points": 0.02,
+   "take": "add"
+  },
+  "way-out window in the bath": {
+   "kg": 24,
+   "x": 3.2,
+   "hitch_points": 0.11,
+   "take": "add"
+  },
+  "chemicals in their box": {
+   "kg": 15,
+   "x": 2.1,
+   "hitch_points": 0.12,
+   "take": "add"
+  },
+  "second deck window counted twice": {
+   "kg": -11,
+   "x": 1.0,
+   "hitch_points": -0.13,
+   "take": "add"
+  },
+  "third mushroom box": {
+   "kg": 10,
+   "x": 4.94,
+   "hitch_points": -0.01,
+   "take": "add"
+  },
+  "carbon dioxide alarm": {
+   "kg": 0.3,
+   "x": 2.5,
+   "hitch_points": 0.0,
+   "take": "add"
+  },
+  "wet straw of two mushroom batches": {
+   "kg": 32,
+   "x": 3.83,
+   "hitch_points": 0.09,
+   "take": "food"
+  },
+  "second mushrooms, rack, fan, dry straw": {
+   "kg": 10,
+   "x": 3.83,
+   "hitch_points": 0.03,
+   "take": "food"
+  },
+  "0.5 m2 of root trays becomes leaf trays": {
+   "kg": -10,
+   "x": 5.03,
+   "hitch_points": 0.01,
+   "take": "food"
+  },
+  "water parts, newer count": {
+   "kg": -14,
+   "x": 5.2,
+   "hitch_points": 0.02,
+   "take": "now"
+  },
+  "outside screens, no inside shades": {
+   "kg": -14,
+   "x": 5.0,
+   "hitch_points": 0.01,
+   "take": "now"
+  },
+  "drinking water for the road, 20 L": {
+   "kg": -10,
+   "x": 5.16,
+   "hitch_points": 0.01,
+   "take": "now"
+  },
+  "thinner floor covering": {
+   "kg": -6,
+   "x": 5.3,
+   "hitch_points": 0.01,
+   "take": "never"
+  },
+  "coating instead of lining, shower sun side": {
+   "kg": -5,
+   "x": 2.85,
+   "hitch_points": -0.03,
+   "take": "now"
+  },
+  "mushroom straw dry on the road": {
+   "kg": -32,
+   "x": 3.83,
+   "hitch_points": -0.09,
+   "take": "now"
+  },
+  "neck beams lighter ahead of the corner": {
+   "kg": -13,
+   "x": 0.53,
+   "hitch_points": -0.17,
+   "take": "next"
+  },
+  "garden water for the road, 15 L": {
+   "kg": -10,
+   "x": 4.31,
+   "hitch_points": -0.01,
+   "take": "never"
+  },
+  "second mushrooms after weighing": {
+   "kg": -10,
+   "x": 3.83,
+   "hitch_points": -0.03,
+   "take": "next"
+  },
+  "four instead of six roof panels": {
+   "kg": -28,
+   "x": 1.7,
+   "hitch_points": -0.26,
+   "take": "next"
+  },
+  "no dehumidifier, two climate units dry": {
+   "kg": -25,
+   "x": 2.12,
+   "hitch_points": -0.2,
+   "take": "next"
+  },
+  "1 m2 less glass, far side and rear": {
+   "kg": -30,
+   "x": 6.5,
+   "hitch_points": 0.17,
+   "take": "next"
+  },
+  "30 kg fewer belongings": {
+   "kg": -30,
+   "x": 5.8,
+   "hitch_points": 0.1,
+   "take": "next"
+  },
+  "no outside storage for the ground panels": {
+   "kg": -6,
+   "x": 5.03,
+   "hitch_points": 0.01,
+   "take": "never"
+  },
+  "one climate unit instead of two": {
+   "kg": -28,
+   "x": 2.12,
+   "hitch_points": -0.23,
+   "take": "never"
+  },
+  "plain instead of laminated glass": {
+   "kg": -72,
+   "x": 5.0,
+   "hitch_points": 0.07,
+   "take": "never"
+  }
+ },
+ "steps": {
+  "the interior's list": 5259.7,
+  "with newer figures of other threads": 5480.5,
+  "and the food plan": 5512.5,
+  "CHOSEN: with the savings taken now": 5437.5,
+  "then also: neck beams lighter ahead of the corner": 5424.5,
+  "then also: second mushrooms after weighing": 5414.5,
+  "then also: four instead of six roof panels": 5386.5,
+  "then also: no dehumidifier, two climate units dry": 5361.5,
+  "then also: 1 m2 less glass, far side and rear": 5331.5,
+  "then also: 30 kg fewer belongings": 5301.5
+ },
+ "odds": {
+  "nothing taken out | old range, trailer study": {
+   "likely": 5512.5,
+   "p10": 5286.635490692572,
+   "p50": 5544.528127409203,
+   "p90": 5805.88118122606,
+   "rule": 0.013435,
+   "next": 0.08853,
+   "limit": 0.73138
+  },
+  "nothing taken out | reworked frame, before its second review": {
+   "likely": 5512.5,
+   "p10": 5382.178268304367,
+   "p50": 5620.3783594599045,
+   "p90": 5859.6802600592,
+   "rule": 0.00254,
+   "next": 0.030505,
+   "limit": 0.605055
+  },
+  "chosen | old range, trailer study": {
+   "likely": 5437.5,
+   "p10": 5216.014956592738,
+   "p50": 5471.826970890801,
+   "p90": 5731.481305514931,
+   "rule": 0.03136,
+   "next": 0.160025,
+   "limit": 0.83653
+  },
+  "chosen | reworked frame, before its second review": {
+   "likely": 5437.5,
+   "p10": 5312.9224483141625,
+   "p50": 5547.882872690789,
+   "p90": 5784.4939811758495,
+   "rule": 0.00744,
+   "next": 0.06712,
+   "limit": 0.746425
+  },
+  "chosen and all candidates | old range, trailer study": {
+   "likely": 5301.5,
+   "p10": 5085.31741335896,
+   "p50": 5337.091063431397,
+   "p90": 5592.298400547953,
+   "rule": 0.117575,
+   "next": 0.372755,
+   "limit": 0.952665
+  },
+  "chosen and all candidates | reworked frame, before its second review": {
+   "likely": 5301.5,
+   "p10": 5182.136759214886,
+   "p50": 5413.295918598264,
+   "p90": 5645.670219534292,
+   "rule": 0.042755,
+   "next": 0.21837,
+   "limit": 0.921535
+  }
+ },
+ "states": {
+  "ready to tow": {
+   "kg": 5437.5,
+   "share": 0.19000000000000003,
+   "sway": 2.5480542465967893
+  },
+  "drinking and garden water used up": {
+   "kg": 5392.5,
+   "share": 0.1899746217318491,
+   "sway": 2.5290317260964508
+  },
+  "a tenth of the cargo at the rear wall": {
+   "kg": 5437.5,
+   "share": 0.1875649466988505,
+   "sway": 2.4963385413824075
+  },
+  "NOT ALLOWED drinking tank full": {
+   "kg": 5617.5,
+   "share": 0.18749384293479046,
+   "sway": 2.5948740846715377
+  },
+  "NOT ALLOWED waste tank full": {
+   "kg": 5537.5,
+   "share": 0.19571886540830152,
+   "sway": 2.6202186754972825
+  },
+  "NOT ALLOWED all tanks and two diesel cans full": {
+   "kg": 6029.3,
+   "share": 0.19147202229970753,
+   "sway": 2.737588298652803
+  }
+ },
+ "axle_19": 5.81166914549662,
+ "share_planned": 0.1919303094452317
+}

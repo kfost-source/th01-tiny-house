@@ -6,6 +6,7 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+RETIRED = {31, 32, 58, 59}      # protections of the diesel heater, which left the design (DEC-058); a number is never given out again
 ROUNDS = [("Before every trip", "every trip"), ("On every arrival", "every arrival"), ("Every month, and after every move", "month"), ("Every season", "each season"),
           ("Before winter", "before winter"), ("Before summer", "before summer"), ("Twice a year", "6 months"), ("Once a year", "12 months"), ("No test possible, or not built", "")]
 

@@ -10,7 +10,7 @@
 | 2 | [Trailer](trailer.md) | Engineer who designs trailers, licensed | After the frame, brakes and hitch are committed | 15 to 40 | 2,000 to 7,000 |
 | 3 | [Structure](structure.md) | Licensed structural engineer who knows bonded panels | With 2: they share the joint between house and frame | 15 to 30 | 1,700 to 4,500 |
 | 4 | [Electrical](electrical.md) | Licensed electrician with solar and battery work, and an electrical engineer for the 48 V part | After parts are chosen and the frost lock is redrawn | 10 to 25 | 1,200 to 3,800 |
-| 5 | [Gas, heat and refrigerant](gas-and-refrigerant.md) | Certified refrigeration technician; licensed heating technician for the diesel heater | After the climate units are chosen | 4 to 10 | 400 to 1,500 |
+| 5 | [Gas, heat and refrigerant](gas-and-refrigerant.md) | Certified refrigeration technician; for fresh air and carbon monoxide a heating and ventilation technician (no diesel heater any more, DEC-058) | After the climate units are chosen | 4 to 10 | 400 to 1,500 |
 | 6 | [Water](water.md) | Licensed plumber, and a water hygiene specialist | After pipe routes are drawn | 6 to 15 | 700 to 2,300 |
 | 7 | [Alarm for a cold night](wake-alarm.md) | Designer of safety circuits, such as burner or machine safety controls | After the circuit is drawn and its single faults are run | Not estimated | Not estimated |
 

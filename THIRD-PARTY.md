@@ -14,3 +14,7 @@ The project's own [licenses](LICENSES/README.md) do not cover what is listed her
 **Brand and product names** in the parts list and the reports belong to their owners. Naming them does not mean that they know or support this project. Prices and sizes are single facts, with a link to the source.
 
 **Not in here on purpose:** makers' drawings, 3D models, photos and data sheets, and the texts of standards. We link to them. If you find something that should not be here, please open an issue.
+
+## The Onshape copy
+
+From version 1.0.0 on there will be a public copy of the CAD model in a free Onshape account ([DEC-051](decisions/DEC-051.md)). Its [terms](https://www.onshape.com/legal/terms-of-use) give every reader wider rights than our license. The model is the same in FreeCAD, Blender and Onshape, so what may not go there is in none of them: makers' models, library parts, work of contributors who have not said yes, and, until the owner has confirmed whose they are, the detailed parts of the Nutrient Dosing Machine. Our own simplified drawings stand for bought parts. See [NOTICE.md](NOTICE.md) and the [list](reports/gate-4/release-licenses.md#the-onshape-copy-for-version-100). **There is no Onshape copy before that version.**

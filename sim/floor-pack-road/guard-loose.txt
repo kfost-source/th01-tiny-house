@@ -1,0 +1,15 @@
+mesh 14 mm
+550 span 25 deep, one end free to slide  steel 700, 2 mm            jack between two runners         45.0 kN  moves up  13.3 mm  strain   2.7%  work   268 J  at 25 kN 8.2 mm    5920 elements
+550 span 25 deep, one end free to slide  steel 700, 2 mm            jack on a runner                 45.0 kN  moves up  12.4 mm  strain   6.0%  work   282 J  at 25 kN 7.1 mm    5760 elements
+550 span 40 deep, one end free to slide  steel 700, 2 mm            jack between two runners         45.0 kN  moves up   9.8 mm  strain   2.5%  work   181 J  at 25 kN 6.5 mm    5920 elements
+550 span 40 deep, one end free to slide  steel 700, 2 mm            jack on a runner                 45.0 kN  moves up   8.4 mm  strain   5.8%  work   234 J  at 25 kN 2.7 mm    5760 elements
+550 span 25 deep, one end free to slide  steel 500, 2.5 mm          jack between two runners         45.0 kN  moves up  13.5 mm  strain   3.7%  work   313 J  at 25 kN 7.2 mm    5920 elements
+550 span 25 deep, one end free to slide  steel 500, 2.5 mm          jack on a runner                 45.0 kN  moves up  11.3 mm  strain   5.6%  work   271 J  at 25 kN 5.8 mm    5760 elements
+steel 700, 1.5 mm, 25 deep: 18.9 kg/m2
+steel 700, 1.5 mm, 40 deep: 21.1 kg/m2
+steel 700, 2 mm, 25 deep: 25.1 kg/m2
+steel 700, 2 mm, 40 deep: 28.1 kg/m2
+steel 500, 2.5 mm, 25 deep: 31.3 kg/m2
+steel 500, 2.5 mm, 40 deep: 35.0 kg/m2
+aluminium planks, 5 mm, 25 deep: 21.1 kg/m2
+aluminium planks, 5 mm, 40 deep: 23.6 kg/m2

@@ -143,8 +143,12 @@ Proposal for the guides, not a card yet:
 3. **Nobody jumps unless the steps are missing.** Only then: let go of everything, feet together, small shuffling steps.
 4. **Whoever is slower goes first,** helped from behind while both are still on the house. Never hand each other down from the ground, never reach back. Nobody goes back.
 5. **After a slide a low reading on the meter proves nothing:** go as if the frame were live, and do not sit down on the step with a foot on the ground.
-6. **Fire without a voltage alarm: leave at once, as usual.** In a fire neither meter nor jump counts, only getting out.
+6. **Fire or gas: leave at once, whatever the meter says.** In a fire neither meter nor jump counts, only getting out.
 7. The first 3 m in short steps; touch no strap, chain or front leg. **Nobody who lives there pulls the plug:** the site's operator or the utility cuts it.
+
+**Order, confirmed by electrical (2026-12-25, passed on by the coordinator):** fire and gas first, out by the nearest way without smoke, whatever the meter says; wind alarm, out by the insulated steps; a live frame without any of these, stay inside and call the site's operator.
+
+**Card line, confirmed the same way:** "Never touch bare metal of the house and the ground at the same time. Down the insulated steps, hand on the insulated rail, onto the ground, then let go and don't reach back. Only if the steps are missing: let go of everything and jump, feet together. Then short steps for the first 3 m, and touch no strap, chain or leg." The soil round a live anchor carries voltage too. **It holds only if steps and rail insulate when wet, which is on paper only.**
 
 **Before a storm:** on soft or wet ground nothing is plugged in when strong wind is forecast; unplug while it is calm, solar off. If the night needs outside power for heat, nobody sleeps there. Until these steps are built and tested, the house is not for anybody who cannot jump, and never for people who cannot climb down such steps.
 

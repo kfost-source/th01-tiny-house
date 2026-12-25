@@ -4,37 +4,37 @@
   16
  ],
  "own_hours": [
-  1427,
-  2587,
-  4552
+  1434,
+  2598,
+  4572
  ],
  "paid_hours": [
-  383,
-  729,
-  1366
+  389,
+  739,
+  1384
  ],
  "working_days": [
-  321,
-  443,
-  663
+  320,
+  445,
+  668
  ],
  "months": [
   14.8,
-  20.5,
-  30.6
+  20.6,
+  30.8
  ],
- "longest_chain_days": 379,
+ "longest_chain_days": 377,
  "modules": {
   "house": {
    "own": [
-    1115,
-    2018,
-    3531
+    1122,
+    2029,
+    3551
    ],
    "paid": [
-    369,
-    699,
-    1308
+    375,
+    709,
+    1326
    ]
   },
   "garden": {
@@ -86,24 +86,24 @@
    102800
   ],
   "paid professionals": [
-   66600,
-   101800,
-   149900
+   67300,
+   102800,
+   151400
   ],
   "workshop rent": [
    37800,
-   51600,
-   69600
+   51800,
+   70000
   ],
   "all bills": [
-   341000,
-   455900,
-   601800
+   341900,
+   457300,
+   603700
   ],
   "builders' own hours, if they were paid": [
-   103900,
-   170800,
-   268600
+   104400,
+   171600,
+   269800
   ]
  },
  "share": {
@@ -112,8 +112,8 @@
    "chassis": 31500,
    "tools and jigs": 14400,
    "tests and reviews": 39200,
-   "licensed trades": 71700,
-   "hall rent": 52200,
+   "licensed trades": 72800,
+   "hall rent": 52400,
    "shipping and tax": 26100,
    "reserve": 38900,
    "builders": 0
@@ -123,26 +123,26 @@
    "chassis": 31500,
    "tools and jigs": 14400,
    "tests and reviews": 39500,
-   "licensed trades": 72200,
-   "hall rent": 52000,
+   "licensed trades": 73200,
+   "hall rent": 52200,
    "shipping and tax": 26000,
    "reserve": 39300,
-   "builders": 171400
+   "builders": 172200
   },
   "owners_total": [
-   341000,
-   455900,
-   601800
+   341900,
+   457300,
+   603700
   ],
   "paid_total": [
-   454300,
-   628500,
-   858200
+   455600,
+   630500,
+   861100
   ],
   "no_hall": [
-   300800,
-   403800,
-   535500
+   301600,
+   404800,
+   537100
   ],
   "guesses": [
    [
@@ -155,7 +155,7 @@
    ],
    [
     "Hall rent",
-    31800
+    32200
    ],
    [
     "Paid: trailer engineer",
@@ -372,7 +372,7 @@
    "ASSUMED"
   ],
   [
-   "Climate units over fixed furniture: brackets, covers, sensors",
+   "Climate units over fixed furniture: brackets, gas fans, contacts, sensors",
    "house",
    [
     300,

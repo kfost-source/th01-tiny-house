@@ -7,6 +7,7 @@
 - **Withdrawn: 66 and 73% of the hours.** Layout's program drew the garden's glass front as a solid wall up to 1,950 mm in those runs. The 88% are from an older plan without that front, so they can't be compared either. Layout runs it again with version 4 and our colors. **Wait for that before anybody decides about the skylight by hours.**
 - **The gain from the three paints is about 18%, was 19.** Our own model has the front as clear film with its posts, so it did not have that fault. It was run again with version 4: 18% more light where it is darkest and 22 in the middle, for no weight. **It is a gain in light, not in hours.**
 - **Do not expect much from the correction where it is darkest.** With the same solid front our model loses 15% on average, but almost nothing in the darkest quarter: a pale wall sends skylight back.
+- **Newer: the garden is now closed up to the ceiling, which costs about 13% again** (`garden-front.md`), counted for the longer garden of floor plan 4. It is not in the numbers below.
 - **With every surface paler it is 32%, with the 2.00 m² skylight as well 46%.**
 - **Opening or removing cupboards gives nothing one can measure.** Keep the storage closed. Only a frosted bath door shows, 7% in the middle.
 - **Version 4 is as bright as version 3 without the climate boxes.** The boxes had cost 15%.

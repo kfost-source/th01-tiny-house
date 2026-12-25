@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# What sim/floor-pack/dec-055.yaml (DEC-055) leaves open and the drawing needs, chosen here. Every box, the battery's measures and the pipes' way come from that file. mm, same axes: plan's x and y, z over the road.
+sockets: {power: 20, port: 20, port_out: 35}      # sockets as plain blocks this wide; the small ports as far out as DEC-055 allows, their real length is not known
+strap: {t: 4, rib: 6}                       # leg's straps by DEC-055; ribs' thickness chosen
+hanger_hole: 10                             # M10 sleeve
+weight_kg: {battery: 95, fire_floor: 34, guard: 37}
+pipe: {wall: 1.0, bend: 45, behind_outlet: 11, riser_y: [160, 270]}      # bend: radius of the middle line, tight, chosen here. 11 mm at the outlet are left for a bellows. From y 480 on both pipes lie at their lowest and cross under the sun-side rail. The riser itself stays the plan's block
+strip_kg_m3: 540                               # 34 kg of the whole fire floor over its volume

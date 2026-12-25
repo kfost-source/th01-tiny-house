@@ -1,0 +1,37 @@
+empty, wet 0.2, -20 C, 6 straps: 15.5
+empty, wet 0.2, -20 C, 8 straps: 17.5
+empty, wet 0.2, -5 C, 6 straps: 16.0
+empty, wet 0.2, -5 C, 8 straps: 18.0
+empty, wet grass 0.3, -20 C, 6 straps: 17.5
+empty, wet grass 0.3, -20 C, 8 straps: 19.0
+empty, wet grass 0.3, -5 C, 6 straps: 18.0
+empty, wet grass 0.3, -5 C, 8 straps: 19.5
+empty, dry 0.4, -20 C, 6 straps: 19.0
+empty, dry 0.4, -20 C, 8 straps: 20.5
+empty, dry 0.4, -5 C, 6 straps: 19.5
+empty, dry 0.4, -5 C, 8 straps: 21.0
+lived in, wet 0.2, -20 C, 6 straps: 16.0
+lived in, wet 0.2, -20 C, 8 straps: 17.5
+lived in, wet 0.2, -5 C, 6 straps: 16.5
+lived in, wet 0.2, -5 C, 8 straps: 18.0
+lived in, wet grass 0.3, -20 C, 6 straps: 18.0
+lived in, wet grass 0.3, -20 C, 8 straps: 19.5
+lived in, wet grass 0.3, -5 C, 6 straps: 18.5
+lived in, wet grass 0.3, -5 C, 8 straps: 20.0
+lived in, dry 0.4, -20 C, 6 straps: 19.5
+lived in, dry 0.4, -20 C, 8 straps: 21.0
+lived in, dry 0.4, -5 C, 6 straps: 20.0
+lived in, dry 0.4, -5 C, 8 straps: 21.5
+one thing better, others as the 'empty, wet, -20 C, 6': nothing: 15.5
+one thing better, others as the 'empty, wet, -20 C, 6': level: 16.0
+one thing better, others as the 'empty, wet, -20 C, 6': full house, 5,334 kg: 16.5
+one thing better, others as the 'empty, wet, -20 C, 6': no strap gone, 1.5 kept: 19.5
+one thing better, others as the 'empty, wet, -20 C, 6': stiffer anchors, 400 kN/m: 16.5
+one thing better, others as the 'empty, wet, -20 C, 6': side factor 1.5 for 2.0: 17.5
+one thing better, others as the 'empty, wet, -20 C, 6': air at 15 C: 16.5
+lived in, anchors shown to be stiffer (400 kN/m) by the test pull, wet 0.2, -5 C, 6 straps: 17.5
+lived in, anchors shown to be stiffer (400 kN/m) by the test pull, wet 0.2, -5 C, 8 straps: 22.0
+lived in, anchors shown to be stiffer (400 kN/m) by the test pull, wet grass 0.3, -5 C, 6 straps: 21.0
+lived in, anchors shown to be stiffer (400 kN/m) by the test pull, wet grass 0.3, -5 C, 8 straps: 24.0
+lived in, anchors shown to be stiffer (400 kN/m) by the test pull, dry 0.4, -5 C, 6 straps: 22.5
+lived in, anchors shown to be stiffer (400 kN/m) by the test pull, dry 0.4, -5 C, 8 straps: 25.5

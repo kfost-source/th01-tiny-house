@@ -14,7 +14,7 @@
 | Water for about 3 days | SIMULATED | Twin, VT-12: 184 usable litres at 64.5 a day, 2.8 days. Refilling every second day is our choice. Branch `gate5/digital-twin` |
 | On battery no sleeping under a forecast low of 10 °C. Both battery halves full at bedtime. On shore power not under a forecast low of -15 °C with both climate units, -5 with the room unit alone, 10 °C with the garden unit alone or none. Replaces the plain -20 °C, 2026-12-25 | CALCULATED by climate, **not reviewed, provisional** | through the coordinator; climate's report follows |
 | Ground panels only when dry | provisional | Coordinator, until electrical shows a fix for a broken earth wire at up to 116 V |
-| Everybody out before 18 m/s; sleeping up to a forecast of 13 m/s on firm dry ground, 11 on wet or unknown, six straps on | CALCULATED, provisional (`gate4/way-out-after-slide` b6c79ea) | SAF-17 |
+| Everybody out before 15 m/s, alarm at 12; sleeping up to a forecast of 8 m/s with six straps on; without straps awake by day, unhitching and practice only up to a forecast of 6 | CALCULATED, provisional (`gate4/way-out-after-slide` e7a8c49) | SAF-17 |
 | Slope 3%, 6° between truck and house, 26 kN on one front leg | ASSUMED, CALCULATED, SIMULATED | SYS-002; `reports/gate-1/gooseneck.md`; `neck-frame.md` on `gate1/neck-frame`, 20 mm out of level |
 | 7.8 m behind the hitch | CALCULATED from ASSUMED sizes | `reports/gate-2/finalists.md` on `gate2/interior-short`, climate unit at the rear counted |
 | Row of ground panels 17 x 2 m | CALCULATED | 8 x 2.054 m = 16.4 m and gaps; 2 m of depth ASSUMED |
@@ -120,5 +120,6 @@ A separate reviewer followed the quick start as a first-time owner and recompute
 | 7 water | Can leave the bedside set and go to the water pages |
 | 10 towing | Belongs in the truck, not at the bed |
 | 0, 11, 12 | Keep |
+| 13 live or moved house, 14 acid in a drain, new since | Keep |
 
-So ten cards would hang at the bed instead of twelve, and no safety rule is lost. **Not merged yet:** the home server and the tests read these pages by name. Judgment of the author and one separate reader; no real stranger has tried it.
+So twelve cards would hang at the bed instead of fourteen, and no safety rule is lost. **Not merged yet:** the home server and the tests read these pages by name. Judgment of the author and one separate reader; no real stranger has tried it.

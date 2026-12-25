@@ -45,6 +45,164 @@ views:
           - {type: button, entity: button.th01_ask_saver, name: Ask for Energy saver, icon: mdi:leaf, tap_action: {action: perform-action, perform_action: button.press, target: {entity_id: button.th01_ask_saver}, confirmation: {text: "The house changes only when the knob is on AUTO."}}}
           - {type: button, entity: button.th01_ask_winter, name: Ask for Winter, icon: mdi:snowflake, tap_action: {action: perform-action, perform_action: button.press, target: {entity_id: button.th01_ask_winter}, confirmation: {text: "The house changes only when the knob is on AUTO."}}}
           - {type: markdown, grid_options: {columns: full}, content: "Away, Travel and Emergency are set by hand at the door, never from a screen."}
+  - title: Sleep here?
+    path: sleep
+    icon: mdi:bed
+    type: sections
+    max_columns: 3
+    sections:
+      - cards:
+          - {type: heading, heading: "May we sleep here tonight?", icon: mdi:bed}
+          - type: markdown
+            grid_options: {columns: full}
+            content: |
+              {%- set e = 'sensor.th01_sleep' -%}
+              {%- if states(e) != 'No reason found against it' -%}
+              # 🔴 No
+              {% for x in state_attr(e, 'why') or [{'title': 'This server does not know the answer', 'do': 'Believe the panel by the door and the printed cards.', 'card': ''}] %}
+              - **{{ x.title }}.**{% if x.do %} {{ x.do }}{% endif %}{% if x.card %} [Card](/local/house/{{ x.card }}.html){% endif %}
+              {%- endfor %}
+              {%- else -%}
+              # ⚪ No reason found against it
+
+              **That is not a yes.** You decide. It has only looked at what stands on this page.
+              {% for x in state_attr(e, 'more') or [] %}
+              - {{ x }}
+              {%- endfor %}
+              {%- endif %}
+
+              {% for x in state_attr(e, 'facts') or [] %}{{ x }}. {% endfor %}
+      - cards:
+          - {type: heading, heading: Forecast until 9 in the morning, icon: mdi:weather-partly-cloudy}
+          - type: entities
+            grid_options: {columns: full}
+            entities:
+              - {entity: number.th01_s_low, name: Lowest temperature}
+              - {entity: number.th01_s_high, name: Highest today and tomorrow}
+              - {entity: number.th01_s_gust, name: Strongest gust}
+          - type: markdown
+            grid_options: {columns: full}
+            content: |
+              **No internet?** Any of these will do:
+              - a phone's own connection: the weather service's forecast for this spot, hour by hour
+              - a weather radio, 162.400 to 162.550 MHz in the US, day and night. An ordinary radio does not receive it
+              - somebody who can look: a neighbour, the camp office, a friend on the phone
+
+              **In mph.** Meters a second times 2.24, km/h times 0.62. **No gust is named?** Type one and a half times the strongest wind. **You find nothing?** Then the answer stays No.
+
+              It counts for 8 hours. To type the same number again, press Forget all answers first.
+      - cards:
+          - {type: heading, heading: Look yourself and tick, icon: mdi:clipboard-check}
+          - type: entities
+            grid_options: {columns: full}
+            show_header_toggle: false
+            entities:
+              - {type: section, label: "No thunderstorm, storm or snowstorm forecast, no watch; solid building within 15 minutes named; vehicle, water, phone ready"}
+              - {entity: switch.th01_s_storm, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Ground level, firm: not soaked, soft, slick, icy, snow, peat, loose fill or dry grass. Straps set: every painted loop straight"}
+              - {entity: switch.th01_s_ground, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Ground firm and dry: no dew on it, and no rain until 9 in the morning"}
+              - {entity: switch.th01_s_dry, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Six straps set, on anchors pull-tested here"}
+              - {entity: switch.th01_s_straps, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Unhitched, legs locked, prop under the neck, wheels chocked on both sides, frame under 12 V to the ground"}
+              - {entity: switch.th01_s_placed, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Both bed windows: ladder measured, tagged, each of us climbed it by day, window opened once. Ways out, air vents clear, no snow"}
+              - {entity: switch.th01_s_ways, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "An hour has passed since the drive, and no wheel hub is hotter than the rest"}
+              - {entity: switch.th01_s_hubs, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Both battery gas pipes raised, locked, looked at, blown through; no battery sensor silent"}
+              - {entity: switch.th01_s_gas, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Every alarm, the 30 mA sensor and the heat sensors at wheels and battery answered the test; the bed fan blows"}
+              - {entity: switch.th01_s_alarms, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Both alarm boxes, at the pillow and by the front door, show green; no climate unit has leaked gas since its last repair; the refrigerator runs on battery half B"}
+              - {entity: switch.th01_s_boxes, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "No flame, no diesel heater and no electric heater, all night. The bed door stands open by itself"}
+              - {entity: switch.th01_s_heater, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Cold night: plugged into a 30 A post, road cleared, a warm building in walking distance"}
+              - {entity: switch.th01_s_post, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Cold night: the room climate unit blows warm, on high all night; the bed fan and the mixing fans run"}
+              - {entity: switch.th01_s_room, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Cold night: the garden climate unit blows warm, on high all night"}
+              - {entity: switch.th01_s_garden, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Cold night: alarm tested this evening, I see both green lamps NIGHT OK lit"}
+              - {entity: switch.th01_s_lamps, name: I have looked, icon: mdi:eye-check-outline}
+          - {type: button, entity: button.th01_new_s, name: Forget all answers, icon: mdi:eraser, show_icon: false, tap_action: {action: perform-action, perform_action: button.press, target: {entity_id: button.th01_new_s}, confirmation: {text: "Empties every box and number of this page, on all screens."}}, grid_options: {columns: full, rows: 1}}
+          - {type: markdown, grid_options: {columns: full}, content: "An answer goes out by itself: after 8 hours, the green lamps after 14, the place and the alarm test after a week. All of them when the knob goes to or from Travel, when the house has not been heard for 5 minutes, or when this server restarts. **This page lights no lamp and silences no alarm. The green lamps at the bed and the printed cards count more than it does.**"}
+  - title: Tow today?
+    path: tow
+    icon: mdi:truck-trailer
+    type: sections
+    max_columns: 3
+    sections:
+      - cards:
+          - {type: heading, heading: "May we tow today?", icon: mdi:truck-trailer}
+          - type: markdown
+            grid_options: {columns: full}
+            content: |
+              {%- set e = 'sensor.th01_tow' -%}
+              {%- if states(e) != 'No reason found against it' -%}
+              # 🔴 No
+              {% for x in state_attr(e, 'why') or [{'title': 'This server does not know the answer', 'do': 'Believe the panel by the door and the printed cards.', 'card': ''}] %}
+              - **{{ x.title }}.**{% if x.do %} {{ x.do }}{% endif %}{% if x.card %} [Card](/local/house/{{ x.card }}.html){% endif %}
+              {%- endfor %}
+              {%- else -%}
+              # ⚪ No reason found against it
+
+              **That is not a yes.** You decide. It has only looked at what stands on this page.
+              {% for x in state_attr(e, 'more') or [] %}
+              - {{ x }}
+              {%- endfor %}
+              {%- endif %}
+
+              {% for x in state_attr(e, 'facts') or [] %}{{ x }}. {% endfor %}
+      - cards:
+          - {type: heading, heading: Forecast and scale, icon: mdi:weather-partly-cloudy}
+          - type: entities
+            grid_options: {columns: full}
+            entities:
+              - {entity: number.th01_t_gust, name: Strongest gust}
+              - {entity: number.th01_t_total, name: House on the scale}
+              - {entity: number.th01_t_hitch, name: Hitch weight}
+          - type: markdown
+            grid_options: {columns: full}
+            content: |
+              **No internet?** Any of these will do:
+              - a phone's own connection: the weather service's forecast for each stretch of the way, hour by hour
+              - a weather radio, 162.400 to 162.550 MHz in the US, day and night. An ordinary radio does not receive it
+              - somebody who can look: a neighbour, the camp office, a friend on the phone
+
+              **In mph.** Meters a second times 2.24, km/h times 0.62. **No gust is named?** Type one and a half times the strongest wind. **You find nothing?** Then the answer stays No.
+
+              The gust counts for 3 hours, the weights for a day.
+      - cards:
+          - {type: heading, heading: Look yourself and tick, icon: mdi:clipboard-check}
+          - type: entities
+            grid_options: {columns: full}
+            show_header_toggle: false
+            entities:
+              - {type: section, label: "No storm watch or warning on the whole way"}
+              - {entity: switch.th01_t_storm, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "No ice and no snow on the whole way"}
+              - {entity: switch.th01_t_ice, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Packed by the loading plan; garden and dosing machine done by the list, the machine's two legs and diagonal on"}
+              - {entity: switch.th01_t_packed, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Tanks rinsed and drained: house level to 1°, valves open 3 minutes and a minute after the last run, then shut"}
+              - {entity: switch.th01_t_tanks, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Both battery gas pipes folded down and caught, each one looked at"}
+              - {entity: switch.th01_t_pipes, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Truck and its rear axle weighed: not over the numbers on its door label"}
+              - {entity: switch.th01_t_truck, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Tyre pressure and wheel nuts checked"}
+              - {entity: switch.th01_t_wheels, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Hitched by day and dry, by the list to its end: lift test, pull test, brakes, lamps"}
+              - {entity: switch.th01_t_hitched, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Walked round: nobody and no animal inside, windows shut, I see the READY lamp lit"}
+              - {entity: switch.th01_t_walk, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Road dry, and no rain on the way"}
+              - {entity: switch.th01_t_dry, name: I have looked, icon: mdi:eye-check-outline}
+          - {type: button, entity: button.th01_new_t, name: Forget all answers, icon: mdi:eraser, show_icon: false, tap_action: {action: perform-action, perform_action: button.press, target: {entity_id: button.th01_new_t}, confirmation: {text: "Empties every box and number of this page, on all screens."}}, grid_options: {columns: full, rows: 1}}
+          - {type: markdown, grid_options: {columns: full}, content: "An answer goes out by itself: after 3 to 4 hours, wheels and packing after a day, all of them after the trip or when this server restarts. **This page is no READY lamp. Only the lamp by the door and the paper list count.**"}
   - title: Energy
     path: energy
     icon: mdi:lightning-bolt
@@ -159,6 +317,7 @@ views:
           - type: markdown
             grid_options: {columns: full}
             content: |
+              - [Which card?](/local/house/0-which-card.html)
               - [1. Smoke or fire](/local/house/1-smoke-or-fire.html)
               - [2. Carbon monoxide](/local/house/2-carbon-monoxide.html)
               - [3. Cooling lost](/local/house/3-cooling-lost.html)
@@ -168,6 +327,8 @@ views:
               - [7. Water that may be unsafe](/local/house/7-unsafe-water.html)
               - [8. Storm warning](/local/house/8-storm-warning.html)
               - [9. Stale-air alarm](/local/house/9-stale-air-alarm.html)
+              - [10. Sway or a burst tyre](/local/house/10-sway-or-burst-tyre.html)
+              - [11. Somebody is hurt](/local/house/11-somebody-hurt.html)
 
               **The printed cards count.** They work when this screen does not.
       - cards:

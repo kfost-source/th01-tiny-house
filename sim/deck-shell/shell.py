@@ -11,6 +11,7 @@ import scipy.sparse.linalg as sla
 
 AXES = {"xy": ((1, 0, 0), (0, 1, 0), (0, 0, 1)), "xz": ((1, 0, 0), (0, 0, 1), (0, -1, 0)), "yz": ((0, 1, 0), (0, 0, 1), (1, 0, 0))}      # local s, t and normal
 GP = 1 / 3 ** .5
+HOLD = .1          # how firmly neighbouring nodes' turning in the panel's own plane is held together, as a share of the skins' shear stiffness. It was 0.001 until 2026-12-25: the turnings swung to and fro from node to node, and strips of cells a few mm wide showed shear that was not there (up to 115 MPa)
 
 
 class Panel:
@@ -43,7 +44,7 @@ def rect(a, b, p):
             B, I, C, S = Bm(s, t), Bi(s, t), Bb(s, t), Bs(s, t); Kmm += B.T @ p.A @ B * J; Kc += B.T @ p.A @ I * J; Kaa += I.T @ p.A @ I * J; K += C.T @ p.D @ C * J + S.T @ S * p.S * J
     back = -np.linalg.solve(Kaa, Kc.T); K[np.ix_(m, m)] += Kmm + Kc @ back
     _, ds, dt = shape(0, 0); g = np.zeros(24); g[v] = ds * 2 / a / 2; g[u] = -dt * 2 / b / 2; g[rn] = -.25; al = p.A[2, 2]; K += np.outer(g, g) * al * a * b          # in-plane turning of the nodes follows the panel
-    h = np.zeros(24); h[rn] = [1, -1, 1, -1]; K += np.outer(h, h) * al * a * b * 1e-3
+    h = np.zeros(24); h[rn] = [1, -1, 1, -1]; K += np.outer(h, h) * al * a * b * HOLD
     B0 = np.zeros((3, 24)); B0[:, m] = Bm(0, 0); return K, B0, Bb(0, 0), Bs(0, 0)
 
 
@@ -93,7 +94,14 @@ class Model:
         for n1, n2, s, up, _ in self.bm: L, R = self.frame(n1, n2, up); T = turn(R, 4); add(dof([n1, n2]), T.T @ beam(L, s["EA"], s["EIs"], s["EIw"], s["GJ"]) @ T)
         for n1, r1, n2, r2, k, _ in self.sp: B = np.hstack([arm(r1), -arm(r2)]); add(dof([n1, n2]), B.T * k @ B)
         for n, r, k, _, _ in self.ground: B = arm(r); add(dof([n]), B.T * k @ B)
-        self.K = sp.csc_matrix((np.concatenate(V), (np.concatenate(I), np.concatenate(J))), (N, N)); self.lu = sla.splu(self.K, permc_spec="MMD_AT_PLUS_A", diag_pivot_thresh=0.0, options=dict(SymmetricMode=True)); return self
+        self.K = sp.csc_matrix((np.concatenate(V), (np.concatenate(I), np.concatenate(J))), (N, N)); return self.factor()
+    def factor(self): self.lu = sla.splu(self.K, permc_spec="MMD_AT_PLUS_A", diag_pivot_thresh=0.0, options=dict(SymmetricMode=True)); return self
+    def change(self, new):
+        """new: {number of a spring: its new stiffness in x, y, z}. The same matrix as a full assembly, without building all panels again."""
+        N = 6 * len(self.xyz); I, J, V = [np.zeros(0, int)], [np.zeros(0, int)], [np.zeros(0)]
+        for i, k in new.items():
+            n1, r1, n2, r2, old, _ = self.sp[i]; B = np.hstack([arm(r1), -arm(r2)]); d = np.r_[np.arange(6 * n1, 6 * n1 + 6), np.arange(6 * n2, 6 * n2 + 6)]; I.append(np.repeat(d, 12)); J.append(np.tile(d, 12)); V.append((B.T * (np.asarray(k, float) - old) @ B).ravel()); old[:] = k
+        self.K = (self.K + sp.csc_matrix((np.concatenate(V), (np.concatenate(I), np.concatenate(J))), (N, N))).tocsc(); return self.factor()
     def solve(self, f, lift=None):
         """lift: {name of a ground spring: movement of the ground}."""
         f = f.copy()

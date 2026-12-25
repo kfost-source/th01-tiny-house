@@ -11,7 +11,7 @@ spec.loader.exec_module(cov)
 
 def test_every_rule_is_judged_and_every_test_is_real():
     rs = cov.rules()
-    assert len([u for u in rs if u.startswith("SAF-")]) == 47
+    assert len([u for u in rs if u.startswith("SAF-")]) == 49
     for u, r in rs.items():
         assert r["test"] in cov.TEST and r["part"] in cov.PART and set(r["its"]) <= set(cov.plan()), u
         assert (r["test"] == "none") == (not r["its"]) and (r["test"] == "words") <= (r["its"] == ["IT-26"]), u

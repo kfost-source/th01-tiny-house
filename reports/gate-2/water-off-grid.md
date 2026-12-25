@@ -1,5 +1,7 @@
 # Making 200 L last longer off-grid
 
+> **Floor plan 5 changed this:** drinking tank 165 L, new places. [Plumbing in floor plan 5](plumbing-plan-5.md) counts where the two differ.
+
 **Status: concept, on paper.** Litres a day are for two people and mostly ASSUMED.
 
 ## Answer

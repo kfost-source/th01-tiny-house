@@ -8,8 +8,10 @@
 
 **Before**
 
-- [ ] Firm ground, slope 3% or less, gusts **forecast** below 22 mph (10 m/s). Truck and house in one straight line. <!-- SYS-002, SAF-17, makers -->
+- [ ] **Red switch outside off before anybody touches the house.*** <!-- electrical -->
+- [ ] Firm ground, slope 3% or less, gusts **forecast** below 13 mph (6 m/s). Truck and house in one straight line. <!-- SYS-002, SAF-17, makers -->
 - [ ] **Ice, dark or rain: do not unhitch here,** drive on or stay coupled and sleep elsewhere. **Wet ground:** set the anchors straight after this page, before anything else.* <!-- SAF-17 -->
+- [ ] **Something scraped under the house?** Look at the guard behind the rear wheels, blow test of the battery gas pipes. Not passed: nobody sleeps here. Never a jack under that guard.* <!-- SAF-01, guides -->
 - [ ] Nobody in the house. Head and body never under the raised part or the coupler. <!-- makers, SAF-16 -->
 - [ ] One side low? Find a better place. No ramps yet: nobody has worked out how to come off them (open). <!-- guides, SAF-27 -->
 - [ ] Truck in Park, parking brake on, engine **off.** <!-- NO RULE, SAF-23 -->
@@ -26,7 +28,7 @@
 
 **Only now untie**
 
-- [ ] Engine still off, key in your pocket. Chains, plug and cable are too far for an arm as drawn (open). **Do not climb under the raised part.** Plug out, breakaway cable off, its pin stays in, **both chains off last.** <!-- makers, SAF-32, NO RULE -->
+- [ ] Engine still off, key in your pocket. Chains, plug and cable are too far for an arm as drawn (open). **Do not climb under the raised part.** Plug out, into its parking socket, breakaway cable off, its pin stays in, **both chains off last.** <!-- makers, SAF-32, NO RULE -->
 - [ ] Nothing joins house and truck? <!-- NO RULE -->
 - [ ] Straps, test gear and drive machine out of the open front of the bed. <!-- SAF-17, guides -->
 - [ ] Drive forward slowly, straight. Stop after 3 ft (1 m), look. Park 10 m (33 ft) away, engine off. <!-- makers, SAF-23 -->

@@ -5,7 +5,7 @@ Report: reports/gate-1/legal-three-trailers.md"""
 import pathlib
 import yaml
 
-P = yaml.safe_load((pathlib.Path(__file__).parents[2] / "params/th01.yaml").read_text(encoding="utf-8"))
+P = yaml.safe_load((pathlib.Path(__file__).parents[2] / "reports/gate-1/params-gooseneck-8600.yaml").read_text(encoding="utf-8"))
 v = lambda g, k: P[g][k]["value"] / 1000  # mm to m
 FT, FT2 = 0.3048, 0.09290304
 W = v("shell", "body_width")

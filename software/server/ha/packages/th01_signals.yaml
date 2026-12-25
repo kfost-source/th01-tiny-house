@@ -346,6 +346,24 @@ mqtt:
     value_template: '{{ value_json.level }}'
     json_attributes_topic: th01/house/todo
     default_entity_id: sensor.th01_todo
+  - name: May we sleep here tonight
+    unique_id: th01_sleep
+    state_topic: th01/house/sleep
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    value_template: '{{ value_json.answer }}'
+    json_attributes_topic: th01/house/sleep
+    default_entity_id: sensor.th01_sleep
+  - name: May we tow today
+    unique_id: th01_tow
+    state_topic: th01/house/tow
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    value_template: '{{ value_json.answer }}'
+    json_attributes_topic: th01/house/tow
+    default_entity_id: sensor.th01_tow
   binary_sensor:
   - name: Strict saver
     unique_id: th01_strict
@@ -389,6 +407,13 @@ mqtt:
     availability_topic: th01/house/bridge
     device: *id001
     default_entity_id: binary_sensor.th01_garden_flow
+  - name: Diesel heater runs
+    unique_id: th01_burner_on
+    state_topic: th01/air/burner_on
+    expire_after: 40
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: binary_sensor.th01_burner_on
   - name: Too warm, or cooling lost
     unique_id: th01_heat_risk
     state_topic: th01/air/heat_risk
@@ -442,6 +467,411 @@ mqtt:
     retain: false
     availability_topic: th01/house/bridge
     device: *id001
+  - name: Forget all answers, sleeping
+    unique_id: th01_new_s
+    default_entity_id: button.th01_new_s
+    command_topic: ask/mode
+    payload_press: SAY s NEW
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+  - name: Forget all answers, towing
+    unique_id: th01_new_t
+    default_entity_id: button.th01_new_t
+    command_topic: ask/mode
+    payload_press: SAY t NEW
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+  switch:
+  - name: No thunderstorm, storm or snowstorm forecast, no watch; solid building within 15 minutes named; vehicle, water, phone ready
+    unique_id: th01_s_storm
+    state_topic: th01/house/said/s_storm
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_storm
+    payload_on: SAY s_storm ON
+    payload_off: SAY s_storm OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: 'Ground level, firm: not soaked, soft, slick, icy, snow, peat, loose fill or dry grass. Straps set: every painted loop straight'
+    unique_id: th01_s_ground
+    state_topic: th01/house/said/s_ground
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_ground
+    payload_on: SAY s_ground ON
+    payload_off: SAY s_ground OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: 'Ground firm and dry: no dew on it, and no rain until 9 in the morning'
+    unique_id: th01_s_dry
+    state_topic: th01/house/said/s_dry
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_dry
+    payload_on: SAY s_dry ON
+    payload_off: SAY s_dry OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: Six straps set, on anchors pull-tested here
+    unique_id: th01_s_straps
+    state_topic: th01/house/said/s_straps
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_straps
+    payload_on: SAY s_straps ON
+    payload_off: SAY s_straps OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: Unhitched, legs locked, prop under the neck, wheels chocked on both sides, frame under 12 V to the ground
+    unique_id: th01_s_placed
+    state_topic: th01/house/said/s_placed
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_placed
+    payload_on: SAY s_placed ON
+    payload_off: SAY s_placed OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: 'Both bed windows: ladder measured, tagged, each of us climbed it by day, window opened once. Ways out, air vents clear, no snow'
+    unique_id: th01_s_ways
+    state_topic: th01/house/said/s_ways
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_ways
+    payload_on: SAY s_ways ON
+    payload_off: SAY s_ways OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: An hour has passed since the drive, and no wheel hub is hotter than the rest
+    unique_id: th01_s_hubs
+    state_topic: th01/house/said/s_hubs
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_hubs
+    payload_on: SAY s_hubs ON
+    payload_off: SAY s_hubs OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: Both battery gas pipes raised, locked, looked at, blown through; no battery sensor silent
+    unique_id: th01_s_gas
+    state_topic: th01/house/said/s_gas
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_gas
+    payload_on: SAY s_gas ON
+    payload_off: SAY s_gas OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: Every alarm, the 30 mA sensor and the heat sensors at wheels and battery answered the test; the bed fan blows
+    unique_id: th01_s_alarms
+    state_topic: th01/house/said/s_alarms
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_alarms
+    payload_on: SAY s_alarms ON
+    payload_off: SAY s_alarms OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: Both alarm boxes, at the pillow and by the front door, show green; no climate unit has leaked gas since its last repair; the refrigerator runs on battery
+      half B
+    unique_id: th01_s_boxes
+    state_topic: th01/house/said/s_boxes
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_boxes
+    payload_on: SAY s_boxes ON
+    payload_off: SAY s_boxes OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: No flame, no diesel heater and no electric heater, all night. The bed door stands open by itself
+    unique_id: th01_s_heater
+    state_topic: th01/house/said/s_heater
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_heater
+    payload_on: SAY s_heater ON
+    payload_off: SAY s_heater OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: 'Cold night: plugged into a 30 A post, road cleared, a warm building in walking distance'
+    unique_id: th01_s_post
+    state_topic: th01/house/said/s_post
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_post
+    payload_on: SAY s_post ON
+    payload_off: SAY s_post OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: 'Cold night: the room climate unit blows warm, on high all night; the bed fan and the mixing fans run'
+    unique_id: th01_s_room
+    state_topic: th01/house/said/s_room
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_room
+    payload_on: SAY s_room ON
+    payload_off: SAY s_room OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: 'Cold night: the garden climate unit blows warm, on high all night'
+    unique_id: th01_s_garden
+    state_topic: th01/house/said/s_garden
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_garden
+    payload_on: SAY s_garden ON
+    payload_off: SAY s_garden OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: 'Cold night: alarm tested this evening, I see both green lamps NIGHT OK lit'
+    unique_id: th01_s_lamps
+    state_topic: th01/house/said/s_lamps
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_lamps
+    payload_on: SAY s_lamps ON
+    payload_off: SAY s_lamps OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: No storm watch or warning on the whole way
+    unique_id: th01_t_storm
+    state_topic: th01/house/said/t_storm
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_t_storm
+    payload_on: SAY t_storm ON
+    payload_off: SAY t_storm OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: No ice and no snow on the whole way
+    unique_id: th01_t_ice
+    state_topic: th01/house/said/t_ice
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_t_ice
+    payload_on: SAY t_ice ON
+    payload_off: SAY t_ice OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: Packed by the loading plan; garden and dosing machine done by the list, the machine's two legs and diagonal on
+    unique_id: th01_t_packed
+    state_topic: th01/house/said/t_packed
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_t_packed
+    payload_on: SAY t_packed ON
+    payload_off: SAY t_packed OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: 'Tanks rinsed and drained: house level to 1°, valves open 3 minutes and a minute after the last run, then shut'
+    unique_id: th01_t_tanks
+    state_topic: th01/house/said/t_tanks
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_t_tanks
+    payload_on: SAY t_tanks ON
+    payload_off: SAY t_tanks OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: Both battery gas pipes folded down and caught, each one looked at
+    unique_id: th01_t_pipes
+    state_topic: th01/house/said/t_pipes
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_t_pipes
+    payload_on: SAY t_pipes ON
+    payload_off: SAY t_pipes OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: 'Truck and its rear axle weighed: not over the numbers on its door label'
+    unique_id: th01_t_truck
+    state_topic: th01/house/said/t_truck
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_t_truck
+    payload_on: SAY t_truck ON
+    payload_off: SAY t_truck OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: Tyre pressure and wheel nuts checked
+    unique_id: th01_t_wheels
+    state_topic: th01/house/said/t_wheels
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_t_wheels
+    payload_on: SAY t_wheels ON
+    payload_off: SAY t_wheels OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: 'Hitched by day and dry, by the list to its end: lift test, pull test, brakes, lamps'
+    unique_id: th01_t_hitched
+    state_topic: th01/house/said/t_hitched
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_t_hitched
+    payload_on: SAY t_hitched ON
+    payload_off: SAY t_hitched OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: 'Walked round: nobody and no animal inside, windows shut, I see the READY lamp lit'
+    unique_id: th01_t_walk
+    state_topic: th01/house/said/t_walk
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_t_walk
+    payload_on: SAY t_walk ON
+    payload_off: SAY t_walk OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: Road dry, and no rain on the way
+    unique_id: th01_t_dry
+    state_topic: th01/house/said/t_dry
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_t_dry
+    payload_on: SAY t_dry ON
+    payload_off: SAY t_dry OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  number:
+  - name: Lowest temperature until 9 in the morning
+    unique_id: th01_s_low
+    state_topic: th01/house/said/s_low
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: number.th01_s_low
+    command_template: SAY s_low {{ value }}
+    min: -76
+    max: 122
+    step: 0.1
+    mode: box
+    unit_of_measurement: °F
+    device_class: temperature
+  - name: Highest temperature today and tomorrow
+    unique_id: th01_s_high
+    state_topic: th01/house/said/s_high
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: number.th01_s_high
+    command_template: SAY s_high {{ value }}
+    min: -76
+    max: 140
+    step: 0.1
+    mode: box
+    unit_of_measurement: °F
+    device_class: temperature
+  - name: Strongest gust until 9 in the morning, in mph
+    unique_id: th01_s_gust
+    state_topic: th01/house/said/s_gust
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: number.th01_s_gust
+    command_template: SAY s_gust {{ value }}
+    min: 0
+    max: 200
+    step: 1
+    mode: box
+    unit_of_measurement: mph
+  - name: Strongest gust on the whole way today, in mph
+    unique_id: th01_t_gust
+    state_topic: th01/house/said/t_gust
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: number.th01_t_gust
+    command_template: SAY t_gust {{ value }}
+    min: 0
+    max: 200
+    step: 1
+    mode: box
+    unit_of_measurement: mph
+  - name: House on the scale, in lb
+    unique_id: th01_t_total
+    state_topic: th01/house/said/t_total
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: number.th01_t_total
+    command_template: SAY t_total {{ value }}
+    min: 1000
+    max: 30000
+    step: 1
+    mode: box
+    unit_of_measurement: lb
+  - name: Hitch weight on the scale, in lb
+    unique_id: th01_t_hitch
+    state_topic: th01/house/said/t_hitch
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: number.th01_t_hitch
+    command_template: SAY t_hitch {{ value }}
+    min: 50
+    max: 10000
+    step: 1
+    mode: box
+    unit_of_measurement: lb
   notify:
   - name: Say to the bridge
     unique_id: th01_say
