@@ -41,7 +41,7 @@ We are designing a one-off tiny house on a road trailer, in which two people sle
 - *EPTechnologies:* Is the 48 V version the same inside as the ship version with the DNV approval, and does that fire test cover it?
 - *RoyPow:* Is the lasting current of one MBmax14.3H 100 or 140 A? Your papers give both.
 - *Expion360:* Does every cell have its own fuse, and was one cell forced to fail in a full battery?
-- *MG Energy Systems, RS230:* May we have the report of the spread test under IEC 62619, 7.3.3? What are size, weight and price of the Master LV for two batteries that each work on their own? Your manual asks for a moisture-free place: is an open steel frame under a towed house allowed, with IP65? What is the state of the Lloyd's approval?
+- *MG Energy Systems, RS230:* May we have the report of the spread test under IEC 62619, 7.3.3? What are size, weight and price of the Master LV for two batteries that each work on their own? Your manual asks for a moisture-free place: is an open steel frame under a towed house allowed, with IP65? What is the state of the Lloyd's approval? For the gas pipe: what length, bends and counter-pressure do you allow, at what pressure does the relief open, does it stand 1 kPa of test air from the pipe side, and what gas temperature do the seals of flange kit MG3000473 stand? May the kit be used outside a rack?
 
 The design will be published as open source. Please mark anything that we may read but not publish.
 
