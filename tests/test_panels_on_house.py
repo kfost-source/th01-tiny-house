@@ -1,10 +1,12 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Hand sums for electronics/ground-panels/on_house.py. They do not show that any design is safe."""
+"""Hand sums for electronics/ground-panels/on_house.py and dry_grass.py. They do not show that any design is safe."""
 import math, sys
 from pathlib import Path
 import pytest
 ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT / "electronics/ground-panels"))
+import dry_grass as D  # noqa: E402
 import on_house as H  # noqa: E402
+import numpy as np  # noqa: E402
 O = H.C["options"]
 
 
@@ -37,3 +39,22 @@ def test_sun_fit_gives_back_the_table():
 def test_weight_by_hand():
     """Six at 14.24 + 28 + two at 14.49 - 140 = 2.4 kg."""
     assert H.weight(O["B6"])[1][0] == pytest.approx(2.4, abs=.1)
+
+
+def test_slide_by_hand():
+    """Wind 2.23 kN, weight 1.05 kN: 0.35 x (2.23 x (1 + 1.12 x 1.712) + 1.05 x 2.712) = 3.27 down; 2.27 - 1.0 = 1.28 up."""
+    assert H.slide(O["S6"], 15) == pytest.approx((3.27, 1.28), abs=.04)
+
+
+def test_hourly_sun_agrees_with_the_climate_table():
+    """Flat sun of three years against the monthly table made by another script."""
+    W = D.load("Seattle"); table = [H.sun()["Seattle"][m][0] for m in range(1, 13)]
+    for m in (1, 6, 12): assert D.on(W, 0)[W["month"] == m].sum() / (sum(W["month"] == m) / 24) / 1e3 == pytest.approx(table[m - 1], rel=.05)
+
+
+def test_dry_rule():
+    """Every day of steady 200 W/m2 from hour 6 to 17: 500 Wh/m2 takes three hours, setting out one, and the last hour is for packing."""
+    n = 48; h = np.arange(n) % 24; W = dict(g=np.where((h >= 6) & (h < 18), 200., 0.), rh=np.full(n, 60.), T=np.full(n, 15.), day=np.arange(n) // 24)
+    assert list(np.where(D.hourly(W))[0]) == [*range(10, 17), *range(34, 41)]
+    W["rh"][12] = 82; assert list(np.where(D.hourly(W))[0]) == [10, 11, *range(34, 41)]        # packed for the day
+    W["T"][:] = -1; assert not D.hourly(W).any()

@@ -21,9 +21,14 @@ latitude: {Phoenix: 33.4, Atlanta: 33.7, Denver: 39.7, Minneapolis: 44.9, Seattl
 today: {kg: 140, x: 2.59, z: 1.437, minutes: [14, 24, 40], pack: [10, 18, 30]}      # S  ground panels, anchors, storage, leads
 roof_fixed: {kg: 14, x: [2.579, 4.256], unit_kg: 0.49}    # S  roof places 5 and 6; shutdown unit on each panel
 tilt_ground: 50
+rails: {count: 4, held: 0.6, share: 0.35}       # A  slides of the trays; held: length still inside when the tray is out; share: worst rail
 options:   # side: +1 door side (away from the sun), -1 sun side. hinge: height. up: outer edge above the hinge. x: extent. gear: kg of hinges, struts, latches, lift, cable (A)
   A6: {name: "awning, sun side, six",               n: 6, side: -1, hinge: 3.41, up: false, tilt: 20, x: [-1.745, 4.813], gear: [15, 25, 45], minutes: [3, 6, 12], fixed: 2}
   A3: {name: "awning, sun side, three, clear of the garden", n: 3, side: -1, hinge: 3.41, up: false, tilt: 20, x: [-2.587, 0.692], gear: [8, 14, 25], minutes: [2, 4, 8], fixed: 2}
   B6: {name: "wing, door side, six",                n: 6, side: 1,  hinge: 3.41, up: true,  tilt: 40, x: [-2.587, 3.971], gear: [15, 28, 50], minutes: [3, 6, 12], fixed: 2}
   B3: {name: "wing, door side, three",              n: 3, side: 1,  hinge: 3.41, up: true,  tilt: 40, x: [-2.587, 0.692], gear: [8, 15, 27], minutes: [2, 4, 8], fixed: 2}
   C3: {name: "skirt, sun side, three, below the sill", n: 3, side: -1, hinge: 1.60, up: false, tilt: 35, x: [0.0, 3.279], gear: [8, 14, 25], minutes: [4, 8, 15], fixed: 2}
+  AB: {name: "awning and wing at the truck end, three each", n: 6, both: [A3, B3], fixed: 2, x: [-2.587, 0.692], gear: [16, 29, 52], minutes: [4, 8, 15]}
+  S6: {name: "sliding tray, door side, six",        n: 6, side: 1,  hinge: 3.55, up: true,  tilt: 0,  slide: true, x: [-2.587, 3.971], gear: [30, 50, 90], minutes: [2, 4, 10], fixed: 2}
+  S4: {name: "sliding tray, door side, four, clear of the skylight", n: 4, side: 1, hinge: 3.55, up: true, tilt: 0, slide: true, x: [-2.587, 1.785], gear: [20, 34, 60], minutes: [2, 4, 10], fixed: 2}
+working_when_in: {A6: 0, A3: 2, B6: 0, B3: 2, C3: 6, AB: 2, S6: 6, S4: 5}     # A  counted by hand from the roof plan, of the 12 on roof and house (10 with S4): cells up and not covered; a partly covered panel counts as none
