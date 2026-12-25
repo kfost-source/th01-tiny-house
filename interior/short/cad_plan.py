@@ -72,6 +72,6 @@ def clashes(plan):
 
 if __name__ == "__main__":
     plan, total = make(); print("clashes", clashes(plan)); print("kg", round(sum(plan["list_kg"].values()), 1), "own list", round(total, 1)); assert abs(sum(plan["list_kg"].values()) - total) < 9, "weight lost between the lists"
-    f = lambda v: yaml.safe_dump(v, default_flow_style=True, sort_keys=False, width=10000).strip(); t = ["# SPDX-License-Identifier: CERN-OHL-S-2.0", "# The shorter gooseneck, 7.4 m body. Written by interior/short/cad_plan.py from interior/short/plan.py: change it there, not here."]
+    f = lambda v: yaml.safe_dump(v, default_flow_style=True, sort_keys=False, width=10000).strip(); t = ["# SPDX-License-Identifier: CERN-OHL-S-2.0", "# The shorter gooseneck, 7.4 m body. Written by interior/short/cad_plan.py from interior/short/plan.py: change it there, not here.", "# FIRST VERSION. BATTERY PLACE OPEN: the box behind the wheels is on hold for the fire study. Provisional: pipe holes, diesel heater, weights. Six roof panels."]
     for k, v in plan.items(): t += [f"{k}:", *("  - " + f(x) for x in v)] if isinstance(v, list) else [f"{k}: " + f(v).removesuffix("\n...")]
     OUT.parent.mkdir(parents=True, exist_ok=True); OUT.write_text("\n".join(t) + "\n", encoding="utf-8", newline="\n"); print("written")

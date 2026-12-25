@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
 # The shorter gooseneck, 7.4 m body. Written by interior/short/cad_plan.py from interior/short/plan.py: change it there, not here.
+# FIRST VERSION. BATTERY PLACE OPEN: the box behind the wheels is on hold for the fire study. Provisional: pipe holes, diesel heater, weights. Six roof panels.
 name: gooseneck-7400
 status: trial
 sizes_are: finished hole
