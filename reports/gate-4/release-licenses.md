@@ -57,15 +57,25 @@ Terms read on 2026-12-25 from a stored copy of the day before, dated 2020-07-15,
 | Does the owner take on a risk? | Yes: the user stands for the content and covers Onshape's losses from claims about it (8). It may break no patent, brand name or copyright (1(g)) and hold no data under export control (1(i)) | Read |
 | May our script upload? | **Not settled.** The terms bar "automated means" and send users of the programming interface to an agreement of its own, **which we have not read.** The owner reads and accepts it when making the key, or uploads the STEP file by hand | Read |
 
-**What goes in:** only parts we drew ourselves, as in the released STEP file. For bought things a plain block of our own with the outer sizes, named by its use ("refrigerator, space"), without brand or logo.
+**The aim is one design, the same in all three programs** (owner, 06:15 UTC). So nothing may be in one copy and missing in another. **What cannot go to Onshape does not go into the CAD model at all; we draw it ourselves.**
 
-**What stays out:**
+**What goes in, alike in all three:** our own parts, and for every bought part our own simplified drawing from published sizes, named by its use, without logo. Blender holds meshes, so round parts differ there by the small limits of SYS-012.
+
+**What stays out of the model:**
 
 - **Makers' models, drawings and pictures,** also those free to download. We may not give strangers wider rights to them.
-- **Bought parts taken from a library:** screws, fittings, connectors, circuit board parts. Their terms do not allow it as a rule; each needs a check.
-- **The parts of the Nutrient Dosing Machine.** It is a project of its own with its own licenses. A plain block with its outer sizes stands for it.
-- **Work of outside contributors without their clear yes** to Onshape's terms. If one part lacks it, that part is replaced by a block or drawn anew.
+- **Parts taken from a library:** screws, fittings, connectors, circuit board parts. Their terms do not allow it as a rule. Draw them.
+- **Work of outside contributors without their clear yes** to Onshape's terms. A part without it is drawn anew before version 1.0.0.
 - **Texts of standards, personal details, places, folder names of a computer.** STEP and FreeCAD files can carry names and folders in their header: look there.
+
+**The Nutrient Dosing Machine may go along if the owner confirms two things.**
+
+- **What we know** (its public [repository](https://github.com/kfost-source/nutrient-dosing-machine), read 2026-12-25): its license page names the owner alone as copyright holder; all its 33 saved versions carry the owner's name, with an AI program named as helper. Its design is under CERN-OHL-P 2.0 or MIT, which already lets anyone use it without sharing changes, so Onshape's terms take away little. It says that no maker's CAD is included, that 57 parts of version 1 are its own stand-ins, which replaced makers' shapes, and that many bought parts of version 3 follow published sizes, others assumed ones. The files themselves were not compared with makers' models.
+- **What the owner would confirm:** (1) that the drawings are the owner's own work and no employer, client, school or other person has a claim to them; (2) that none was copied or traced from a maker's model or drawing, also not the parts that once replaced makers' shapes.
+- **Better left out:** the detailed circuit boards. They use shapes from KiCad's library; its exception covers finished designs, not a collection of its parts, and whether Onshape's wide terms fit is not clear. Draw the boards plain, in all three programs.
+- Until the confirmation a plain block with its outer sizes stands for it, in all three.
+
+**The notice** that the owner asked for is [NOTICE.md](../../NOTICE.md), with a short form for each model's description. **What it does and does not do:** it tells people honestly why the copies have different terms, and the hardware license obliges everyone who passes our files on to keep copyright, source, license and warranty notices. The explanation about Onshape may not count as one of these. **It cannot take back the wider right that Onshape's terms give.** What protects us is that everything in the model is our own drawing.
 
 **On the day of version 1.0.0, in this order:**
 
@@ -73,7 +83,7 @@ Terms read on 2026-12-25 from a stored copy of the day before, dated 2020-07-15,
 2. The list of parts is compared with the two lists above; every contributor's yes is written down.
 3. Privacy check of the STEP file. **Read its header and the part names by eye:** the program finds only Windows user folders. Look for brand names too.
 4. The owner says yes to the upload.
-5. Upload the tagged version, by hand, or by the script once it writes the notes first: the document is public from its first second. The script refuses before version 1.0.0. Name and first line of the description: the version, "no warranty", the safety status of that release, and "This copy: Onshape's terms. Source with the full files: GitHub, CERN-OHL-S 2.0".
+5. Upload the tagged version, by hand, or by the script once it writes the notice first: the document is public from its first second. The script refuses before version 1.0.0. The description is the short form for Onshape in [NOTICE.md](../../NOTICE.md).
 6. Match check of SYS-012 against the released FreeCAD model. **It can fail only after the upload,** because nothing may go up earlier; the result is published either way. So 1.0.0 itself says: "The match with Onshape follows after the release." SYS-012 asks for the check at every release; the requirements thread words that.
 7. Freeze a version there with the same name as the tag.
 
@@ -132,7 +142,7 @@ A license that forbids selling was not considered: it is not open source.
 3. For GitHub to show a license, the main folder needs a full, unchanged license text; a short overview [is not recognised](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository), and several texts may show unclearly. An overview for people is enough; the promise to be recognised is not needed.
 4. `THIRD-PARTY.md`: weather, food values, brand names, packages.
 5. `CONTRIBUTING.md`: contributors confirm that the work is theirs and that they accept both additions, and say yes or no to the Onshape copy.
-6. A `NOTICE` with the address of the source, "no warranty", "concept, do not build".
+6. Done: [NOTICE.md](../../NOTICE.md). Still to do: the CAD route writes its short form into each model (CAD thread).
 
 ## Weak points
 

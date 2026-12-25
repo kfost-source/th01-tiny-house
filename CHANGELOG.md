@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Onshape: the owner decided on a free public copy with version 1.0.0 and nothing before (DEC-051). Licenses unchanged; the upload program refuses until then; what stays out of it is listed (`reports/gate-4/release-licenses.md`, `THIRD-PARTY.md`), and contributors are asked for a yes or no.
+- Onshape: the owner decided on a free public copy with version 1.0.0 and nothing before (DEC-051). Licenses unchanged; the upload program refuses until then; `NOTICE.md` explains the different terms; what stays out of it is listed (`reports/gate-4/release-licenses.md`, `THIRD-PARTY.md`), and contributors are asked for a yes or no.
 - Whether two wall units with the older refrigerant R-410A may still be installed (`reports/gate-3/refrigerant-r410a.md`): federally yes, if all main parts are from before 2025; New York no, Washington plan as no.
 - Newest design changes read against the rules (`reports/gate-3/changes-against-rules.md`): two clashes on paper, the unlisted battery and the gas pipes where a rear lamp belongs; the main fuse has moved to each battery since.
 - Seven states compared for title, number, inspection and fees of a home-built trailer (`reports/gate-3/home-state.md`); whether a battery without a listing can get the RV label (`reports/gate-3/floor-battery-rules.md`).
