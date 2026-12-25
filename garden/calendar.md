@@ -1,6 +1,6 @@
 # The garden's year: planting and harvest calendar
 
-**OVERTAKEN, 25 December 2026. Do not quote the totals on this page.** They come from the food study's older model, which gave the lamps the sun before the battery, counted panels on wet ground and no loss of leaves. **New, for 2.28 m², six roof panels, no mushrooms (CALCULATED, in review):** 412 g a day on a hookup, 208 with at most 4 kWh a day extra, 49 with no extra power for the garden; never plugged in 1 to 21. The weeks, crops and growing times on this page still stand.
+**OVERTAKEN, 25 December 2026. Do not quote the totals on this page.** They come from the food study's older model, which gave the lamps the sun before the battery, counted panels on wet ground and no loss of leaves. **New, for 2.28 m², six roof panels, no mushrooms (CALCULATED, in review):** 412 g a day on a hookup, 208 with at most 4 kWh a day extra, 31 (roughly 30 to 50) with no extra power for the garden, because beds die after more than four dark days in a row; never plugged in 1 to 21. The weeks, crops and growing times on this page still stand.
 
 **Question (brief 4.7, 8.3; SYS-013, SYS-014):** what is sown, planted and picked in each of the 52 weeks, and is something ready every day?
 **Answer:** yes, in all five study cities, at 366 to 949 g a day with mushrooms and 146 to 729 without. The plan is the one of DEC-021. CALCULATED from ASSUMED yields and growing times. Nothing has been grown.

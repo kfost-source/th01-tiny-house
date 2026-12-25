@@ -170,7 +170,7 @@ Room measure of floor plan 3. Plates by the shell thread, 120 x 120 mm.
 
 | Part | Place | Change |
 | --- | --- | --- |
-| End frames beside the window | sun wall, x **1,590 and 3,590,** z 1,000 and 1,950, plate **80 wide, 180 high** | The bolt sits on a tab 23 mm outside the frame, so 35 mm stay to the window's hole. About 1.4 kN with the vines' rail, perhaps 2.3 on the bolt because the tab pries (reviewer). **Shell has given no value for this plate** |
+| End frames beside the window | sun wall, x **1,585 and 3,595,** z 1,000 and 1,950, plate **80 wide, 180 high** | The bolt sits on a tab 23 mm outside the frame, so 35 mm stay to the window's hole. About 1.4 kN with the vines' rail, perhaps 2.3 on the bolt because the tab pries (reviewer). **Shell has given no value for this plate** |
 | **Top rail of the vines** | **No wall plates.** It hangs between the two end frames, 40 mm or more off the wall | **Two bolts at each end.** Free span 1.98 m, 1.7 times what the road asks (1.5 needed); it sags about 9 mm. The end frame's middle tie has no reserve left with it (1.5). Leaves room for a fire curtain's roll |
 | Vine gutter | sun wall, x 1,700, 2,300, 2,880, 3,480, z 705 | New; 35 mm under the window's hole |
 | Side wall 1 | sun wall x 3,621, z 800 and 1,180; floor x 3,621, y 330 and 500 | New. A soft seal all round; bolts sealed, because gas must not pass |

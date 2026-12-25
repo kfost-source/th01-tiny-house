@@ -69,7 +69,7 @@ In the newest floor plan (7.4 m body, first version) three shelves of 1.0 x 0.54
 | Pumps | In the pulses above, on battery half B: under 0.1 kWh in 10 hours. This replaces "only the shelf pump" of M-19 |
 | Lamps | Off. Outside screens shut if it is hot; they also cut what the plants drink |
 | Air | Garden at 25 °C or less. A closed glass garden in the sun gets hotter than that, so its cooling must run or its air must move. **Not shown for the road** |
-| Dosing machine | Off, outlets off, acid locked away ([chemicals before a move](../reports/gate-3/chemicals-on-the-road.md); [in frost](../reports/gate-3/acid-in-frost.md)) |
+| Dosing machine | Off, outlets off, its can empty, **no acid aboard** ([chemicals before a move](../reports/gate-3/chemicals-on-the-road.md); [why](../reports/gate-3/acid-in-frost.md)) |
 | Alarm in the cab | One flow switch for each loop and one level mark for each tank. Alarm when two pulses in a row bring no flow, or the water does not come back. **A stopped pump is the real danger, not the 25 L** |
 
 ### If the pumps stop
@@ -99,7 +99,7 @@ In the newest floor plan (7.4 m body, first version) three shelves of 1.0 x 0.54
 
 | When | What |
 | --- | --- |
-| 10 days before | No new plant food packs. Look at the acid: will less than half a litre be left? Then [order a new bottle for the new place](../reports/gate-3/acid-in-frost.md) |
+| 10 days before | No new plant food packs. [Order the acid for the new place, and find out when a collection point takes the rest](../reports/gate-3/acid-in-frost.md) |
 | **1 day before** | Last feeding the evening before this day, then none. Pick all that is ripe, tie the vines, cut the tall shoots |
 | **Morning of the move** | Lamps off. Measure strength and pH. **Let each tank out to 12, 8 and 5 L, pumps stopped and channels drained: about 45 L in all, up to 75 if the tanks were full, about 60 in winter.** At a sewer with its valve open: each loop's own pump lifts its water through a hose into the kitchen sink, one loop after the other, the hose rinsed between, its end below the rim, never in the drinking water (plumbing thread, PR 58). **Food is washed in that sink: first clear food and dishes away; afterwards wash sink, tap, drain rim, counter and hose with soap, rinse, keep wet with 3% peroxide for 10 minutes, rinse again.** 25 to 30 minutes. Only now switch the loops to "out of use"; until then their low-water alarm stays on |
 | Before driving | Lids, plugs, plates. Dosing machine emptied and locked. Pulses on, flows green in the cab |

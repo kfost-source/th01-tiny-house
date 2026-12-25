@@ -2,7 +2,9 @@
 
 2026-12-25. `python garden/acid/acid.py`. The dosing machine's own simulator, unchanged, SIMULATED; bottles and distances CALCULATED. Nothing was built, bought or weighed, and no chemical-safety expert has read this.
 
-**Result: one bottle of 1 L is enough aboard.** In hard water it lasts the full garden 28 days, not 16. With two parts of water from the air dryers to one part of tap water it lasts about 80 days. The garden with eleven crops needs 4 bottles a year, or 2 with soft water. **No weaker mix, no smaller bottles, no change to the machine.**
+**Result: one bottle of 1 L is enough aboard.** In hard water it lasts the full garden 28 days, not 16. **Plan with 28.** Two parts of water from the air dryers to one of tap water would make it about 80, but that water may go to the roots only after a laboratory has tested ours for copper ([plumbing's page](../gate-2/dryer-water-and-acid.md)), and never onto leaves, shoots or the harvest. The garden with eleven crops needs 4 bottles a year, or 2 with soft water. **No weaker mix, no smaller bottles, no change to the machine.**
+
+**What the machine rejects can hold acid.** It goes into [its own can with baking soda](dosing-rejects.md), never straight into the dirty tank.
 
 ## Why we had said 16 days
 
@@ -17,7 +19,7 @@ We had written that half of each litre is lost, because the machine wants 0.5 kg
 | **One part tap, two parts from the dryers** | **0.5** | **0.47** | **3.5 / 5 / 84** | **0.8 / 2** |
 | Nearly all from the dryers | 0.15 | 0.16 | 1.2 / 2 / 253 | 0.3 / 1 |
 
-These counts are for a house that stands still. With four moves a year count one bottle more. In very hard water, 2.5 meq/L, a bottle lasts the full garden about 17 days (22 a year).
+These counts are for a house that stands still. With four moves a year count up to four bottles more, because none travels. In very hard water, 2.5 meq/L, a bottle lasts the full garden about 17 days (22 a year).
 
 ## The ways compared
 
@@ -32,8 +34,8 @@ These counts are for a house that stands still. With four moves a year count one
 **The steady share.** The machine stops and asks for a person when the alkalinity moves by more than 15% and 0.1 meq/L. With tap water of 1.5 that allows one jump from 33% tap water to between 22 and 45%. It compares with the last batch, so a slow drift passes unseen. **The rule: for every litre of tap water added, two litres from the dryers, measured by what goes in, not by a mark in the tank.** A mark works only when the tank is nearly empty. After a move the tap water is new and has to be measured anyway.
 
 - **Enough dryer water?** The full garden is fed about 23 L a day and needs 15 of it soft. The house model catches about 15 to 21 L a day with the full garden (SIMULATED on an older floor plan). It is just enough, and not on every day.
-- **Not settled:** whether dryer water may go on food plants. It can carry metals and germs, and needs its filter, UV lamp and the 24-hour rule. Rain water has the same question. Until then count on 13 bottles, or 4 for eleven crops.
-- **The bought bottle must fit the machine's coupler.** Its own bottle holds 4.4 L. Nobody has shown a coupler for a bought 1 L bottle, and nothing may be poured from one to the other. To be solved before any acid is bought. **Nor is it settled who sells 1 N to a private person:** [one priced seller does not](acid-in-frost.md#the-weak-point-buying-it).
+- **Dryer water: not before a test.** Copper from the coil can harm plants and build up in the loops; filter and lamp do not take it out. Rain water has the same question. Until then count on 13 bottles, or 4 for eleven crops.
+- **The bought bottle must fit the machine's coupler.** Its own bottle holds 4.4 L. Caps with a coupler exist for two threads, GL45 and 38 mm SP 400, but no bought acid bottle is shown to have either, and nothing may be poured from one to the other. To be solved before any acid is bought. **Nor is it settled who sells 1 N to a private person:** [one priced seller does not](acid-in-frost.md#the-weak-point-buying-it).
 - **0.2 L stays in each bottle.** Closed, back to the shop or to a collection point for household chemicals; never down the drain. No reserve aboard: buy the next one when the machine says "Stock is low"; that leaves about seven days in hard water at full size. **At the change 1.2 L would be aboard, against the rule of 1 L.** So the old bottle leaves the house before the new one comes in, and the garden goes without a feeding for those hours.
 - **New pump tubes once a year:** do that when a full bottle has just gone in.
 
@@ -43,7 +45,7 @@ These counts are for a house that stands still. With four moves a year count one
 
 | Tub | Holds | Every day | On the road |
 | --- | --- | --- | --- |
-| 1. Acid | One 1 L bottle, upright; the tub holds all of it | **Empty.** A new bottle goes from the shop straight into the machine | The closed bottle, only when no frost is possible; else [see here](acid-in-frost.md) |
+| 1. Acid | One 1 L bottle, upright; the tub holds all of it | **Empty.** A new bottle goes from the shop straight into the machine | **Empty. No acid travels with the house** ([why](acid-in-frost.md)) |
 | 2. Salts | Dry salts, potassium nitrate, stock A and C | Dry salts only, about 1 kg | and what is left of A and C |
 | 3. The others | Stock B, bicarbonate | Bicarbonate | and what is left of B |
 | 4. Peroxide, 3% or less | 1 L, vented cap, on its own tray | **Cleaning cupboard, inside.** Mushroom straw, its old neighbour, is out of the first build. No cloths or salts beside it | The same |
@@ -63,7 +65,7 @@ Test liquids for the probes stay indoors, because they must not freeze. A wall s
 
 - **The front door is the weak point,** because the entry steps come close to the box. No other outside place is 500 mm from the battery bays, the gas pipe and the power box and still in reach. The lid opens away from the steps, and the lock is on the front end. Layout has the last word.
 - **The acid tub is opened outside only for a closed bottle.** The eye rinse hangs at the dosing machine, indoors, and does not reach the box. So nobody opens or fills a bottle out there.
-- **Frost:** 1 N acid freezes a few degrees under zero (from general knowledge), stocks earlier. In daily life nothing liquid but the bicarbonate stands outside; in frost it comes in. **For a move in frost the acid has its own page:** [none aboard, or the closed bottle inside the house](acid-in-frost.md). The liquid stocks and the bicarbonate have no place in frost yet; they too must come inside, away from the acid.
+- **Frost:** 1 N acid freezes a few degrees under zero (from general knowledge), stocks earlier. In daily life nothing liquid but the bicarbonate stands outside; in frost it comes in. **On a move no acid is aboard at all** ([why](acid-in-frost.md)). The liquid stocks and the bicarbonate have no place in frost yet; they must come inside, each in its own closed tub.
 
 ## A garden with less acid, or none
 

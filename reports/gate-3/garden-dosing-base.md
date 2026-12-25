@@ -4,7 +4,7 @@
 
 **How to hold it on the road without changing it: at the open ends of its four base tubes.** The best place found, **but not a finished way:** room for the legs and the tube's wall are open, and its place waits for floor plan 4. A separate reviewer checked it; the corrections were not reviewed again.
 
-**Result: no lighter base is shown. Not 20 kg, as the weight list has, but about 27 for base and road mounts (see [below](#holds-that-do-not-share-a-bolt)).** A separate reviewer found that the first version, 12.6 kg, does not reach the steel it should carry and runs into the wheel cover. **What can be saved is at the side walls: about 8 kg (19 lb).** Side wall 1 as one folded aluminium sheet weighs 3.6 kg instead of 6. Side wall 2 can go if the machine moves 30 mm to the rear, as the check of floor plan 2 asks: it would stand right against the house's rear wall. A washable lining there does its work; its weight is not counted.
+**Result: no lighter base is shown. About 21 kg for base and road mounts, near the 20 in the weight list (see [below](#holds-that-do-not-share-a-bolt)).** A separate reviewer found that the first version, 12.6 kg, does not reach the steel it should carry and runs into the wheel cover. **What can be saved is at the side walls: about 8 kg (19 lb).** Side wall 1 as one folded aluminium sheet weighs 3.6 kg instead of 6. Side wall 2 can go if the machine moves 30 mm to the rear, as the check of floor plan 2 asks: it would stand right against the house's rear wall. A washable lining there does its work; its weight is not counted.
 
 **No base makes the machine fit for the road.** Whether its own frame stands the ride is not shown. Its documents have no road load case, and rolling over a bare 20 mm step already falls short of its own rule.
 
@@ -53,23 +53,32 @@
 
 ## Holds that do not share a bolt
 
-SAF-08 wants the machine held with any one fixing open. One bolt at each support failed that: the other support of the bar would get 3.9 kN (interfaces thread, 2026-12-25). **Result: with four bolts at each wall shoe and six in the floor it holds on paper for one direction at a time. With bump, braking and bend all at once the wall still holds, the floor does not.** SAF-08 does not say which is meant; the list of fixing points counts all at once. **So the machine is not shown to meet SAF-08.**
+SAF-08 wants the machine held with any one fixing open. **Result: with four bolts at each of two wall shoes and at each of two feet, the plates in wall and floor hold on paper.** The joint between bar and leg, and the machine's own tubes, are not shown yet. **So the machine as a whole is not shown to meet SAF-08.**
 
-`python garden/dosing_base.py`, CALCULATED, with bars and legs, 181 kg. Worst of: either bar braking alone, a wall three times softer or stiffer than the floor, floor plates that give 2 to 10 kN/mm (nobody has measured one).
+The loads, settled for all threads on 2026-12-25: 3 g bump, 0.8 g forward, 0.5 g rearward, 0.5 g sideways, each alone at full value, and all together at 60% (ASSUMED). Gravity acts too. Factor 1.5, but not on gravity where it helps.
 
-| | Bolts | One direction at a time | All three at once | Plate allows (shell, SIMULATED) |
-| --- | --- | --- | --- | --- |
-| Wall, each shoe | **four:** x 3,671 and 3,801 / 4,447 and 4,577, z 238 and 488 | 1.1 kN | **2.0** | 2.4 |
-| Floor | **six under one rail,** x 3,790, 3,920, 4,050, 4,210, 4,340, 4,470, y 640 | 1.9 kN | **4.9, too much** | 3.6 |
+`python garden/dosing_base.py`, CALCULATED, with bars and legs, 181 kg. Worst of: either bar braking alone, a wall three times softer or stiffer than the floor.
 
-- **All these places move with the machine,** which floor plan 4 shifts 7 to 17 mm to the rear. Do not order plates by them.
+| kN | Hardest wall bolt, one open | One foot, pull and shear together |
+| --- | --- | --- |
+| Bolts | **four a shoe:** x 3,671 and 3,801 / 4,447 and 4,577, z 238 and 488 | **four a foot,** M8, around x 3,671 and x 4,577, y 640 |
+| Each direction alone | 1.5 | 1.6 |
+| **All together at 60%** | **1.5** | **2.0** |
+| If 3 g upward is meant without gravity's help | 1.2 | 2.5 |
+| Plate allows (shell, SIMULATED, never pulled) | 2.4 | 3.6 for a whole plate of 160 mm |
+| All together at 100%, the first careful count | 2.0 | 4.1, too much |
+
+- **The rail with six floor bolts is out.** Plates only 10 mm apart hold 1.55 kN each, not 3.6 (interfaces, 2026-12-25), and one of its bolts sat on a drain. Each leg now has its own foot.
+- **Front foot and the glass front's rear post share shell's one long plate,** 250 x 350 x 8 mm, x 3,520 to 3,770, y 570 to 920. It allows 8.1 kN in all. The post pulls 5.2, the foot 2.5: **7.7 at worst at the same moment.** Little reserve, and the two pull at different corners: shell should check that. Its place is above the battery, so its bolts are blind and nothing goes through the floor.
+- **Rear foot:** its own plate of 160 x 160 mm around x 4,577, y 640. The steel foot is only 80 mm wide, y 600 to 680.
+- **No play.** If one shoe or leg stands loose, the others get too much: 2.8 kN on a wall bolt of 2.4 allowed (a second reader's sum). So each shoe has a screw that clamps the bar, and each leg is set down on its foot by its own screw before the pins go in.
+- **All these places move with the machine** in floor plan 5. Do not order plates by them.
 - **The shoe** is a flat plate behind the machine's end, 5 mm thick with flush bolts, because only about 27 mm are free there. Nobody can check these bolts without rolling the machine out.
-- **The rail** (closed steel tube, 80 high, 50 wide, 4 mm) lies on the floor in front of the machine and is bolted down after it has rolled in. The front leg stands 119 mm past the last bolt, because the glass front's post has its plate there. **The cure is one larger plate for post and leg together,** for shell and the interior thread.
-- **The knee between bar and leg** carries all the pull away from the wall, about 0.3 kNm. **With one pin open it would be a hinge, so it needs three pins that are not in one line,** and a plate in the corner. This replaces the one pin of step 5. Or the shoes are given a hook that also holds pull. Drawn nowhere.
-- **The machine's own tubes may be weaker than the house wall.** With all directions at once a tongue gets about 1.7 kN, 3.5 with one out (reviewer's estimate), against 1.0 and 1.3 below.
-- **In the way on the road:** sun bench (y from 640) and stowed table (y from 620, on the floor) of floor plan 3. The rail needs y 615 to 665 free.
-- **About 27 kg in all, 7 more than the 20 in the weight list.**
-- **Checked** by a separate reviewer: eight findings on a first version that counted three bolts, a stiff rail and both bars braking; this is the recount, not reviewed again. Play in shoes and tubes, and shaking, are in no number here.
+- **The knee between bar and leg** carries all the pull away from the wall, about 0.3 kNm. **With one pin open it would be a hinge, so it needs three pins that are not in one line,** and a plate in the corner. This replaces the one pin of step 5. Drawn nowhere.
+- **The machine's own tubes may be weaker than the house wall.** All together at 60% a tongue gets about 1.0 kN, 2.1 with one out (scaled from a reviewer's estimate), against 1.0 and 1.3 below. By the wall formula below that is too much for a tongue that presses only the middle.
+- **In the way on the road:** sun bench (y from 640), stowed table (y from 620, on the floor) and the can for rejected water. The feet need y 600 to 680 free.
+- **About 21 kg in all,** near the 20 in the weight list; the 27 of the version before had the rail in it.
+- **Checked** by two separate readers, eight and six findings, worked in. The version without the rail was not read again. Not in the numbers: about 0.1 kN more from shear that is not shared evenly, how groups of bolts close together behave, shaking.
 
 ## Forces
 
@@ -88,7 +97,7 @@ Empty machine, 167.5 kg. 0.8 g braking, 0.5 g sideways, 3 g up and down (SAF-08)
 - Tipping while braking or in a bend is 718 and 730 N, a little less than the machine's own weight there. A bump at the same moment uses that up, so the tongues must hold it too.
 - **For the shell study, all with the factor:** 2.0 kN up or down at each of two places on the floor and two on the wall; at each of them 1.0 kN along the road and together 1.2 kN away from the wall. **Without a good brace the 1.0 kN bends the leg's foot with 355 Nm,** and two inserts 100 mm apart would then see 3.5 kN. The brace is not worked out.
 - **Whether the rest of the machine stays whole on the bars is a separate question,** and still open: pumps, probes, doors, scales. It drives empty.
-- Bars, legs and leak tray are about 13.5 kg on paper, the platform about 5.5 more: 19 kg. **The 20 kg in the list have no reserve,** and the holds above need about 27.
+- Bars, legs and leak tray are about 13.5 kg on paper, the platform about 5.5 more: 19 kg. **The 20 kg in the list have no reserve,** and the holds above need about 21.
 - A leak tray of 18 L under it holds the whole acid bottle (4.5 L), though at most 1 L is filled. HDPE stands 1 N sulfuric acid (general knowledge). Bleach never goes near it.
 
 ## Open
