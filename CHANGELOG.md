@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Latches for the escape windows and three ways to hold moving solar panels, compared on paper (`reports/gate-2/latches-and-hinges.md`, `sim/holds/`). Nothing built; six fixed panels stay.
 - Skylight, dish, sun screens and stored ground panels in wind (DEC-048, provisional), and an input file for a flow simulation of the nose, not run (`reports/gate-2/outside-parts-in-wind.md`, `sim/outside-parts/`, `sim/nose-wind/`).
 - What holds the roof panels (DEC-044, provisional): wind factor 1.7 instead of a guessed 1.4, 15 glass-fibre strips under each panel, glue and a net of wires (`reports/gate-2/roof-panel-mounts.md`, `sim/roof-mounts/`). SAF-08 stays not shown.
 - Control system concept (DEC-025): `software/control/`, `sim/controls/`, `reports/gate-1/controls.md`. Hard-wired safety, six small controllers, server on top; tested against a simulated house with single faults. New hazards HZ-60 and HZ-61. SYS-003 and SYS-009 are not fully met.

@@ -2,11 +2,18 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Escape window latches, and moving solar panels (2026-12-25)
+
+- **Windows, proposal for `gate2/shades-shutters`:** hinge at the front edge, two car-type latches, one bar, no bolt outside. One latch alone holds 4.9 times the pull on the road, 3.7 in the upper case. **Not shown:** that frame and glass stand one open latch (the loose corner opens 17 to 22 mm in a bare aluminium frame), and release in frost or under load. Seals must be softer.
+- **Moving panels, proposal for `gate2/loose-panels`:** keep six fixed, draw none now. Four moving ones cost 155 to 177 kg, not 137. If one is drawn: trays with four rails. In from 10 m/s gusts, all in by 14, and in when nobody is home.
+- **SAF-08, SAF-17 stay not shown.** One separate reviewer, 12 findings, acted on; corrections not reviewed again.
+- **Files:** `reports/gate-2/latches-and-hinges.md`, `sim/holds/`, `tests/test_holds.py`. **Next:** window owner asks for a leaf that stands the twist, or adds a third latch.
+
 ## Skylight, dish, screens and stored panels in wind (2026-12-25)
 
 - **Result (DEC-048, provisional):** the first hold of each part is strong enough on paper. A second hold is worked out only for the skylight's glass and the ground panels on the road. SAF-08 and SAF-17 stay not shown.
-- **Changes:** dish travels inside; skylight glued and under a removable metal frame, toughened glass, 2 to 11 kg more; latches on the screens; four straps on the stack of eight; 8 kg of rack go.
-- **Open:** the skylight's curb on the roof, the screens' latch, ground anchors tested to 3.6 kN for parked panels, the maker's word on the vacuum pane, latches of the bed windows.
+- **Changes:** dish travels inside; skylight glued and under a removable metal frame, toughened glass, 2 to 11 kg more; latches on the two roller screens, the five framed ones off for the drive; four straps on the stack of eight; 8 kg of rack go.
+- **Open:** the skylight's curb on the roof, the rollers' latch, ground anchors tested to 3.6 kN for parked panels, the maker's word on the vacuum pane.
 - **Nose simulation: input ready, not run.** Tried on a coarse grid only. Our hand estimate says the front panels may need the upper wind factor.
 - **Checked:** one separate reviewer, 12 findings, acted on; corrections not reviewed again.
 - **Files:** `reports/gate-2/outside-parts-in-wind.md`, `sim/outside-parts/`, `sim/nose-wind/`. **Next:** run `ahead` on the project's computer; shell redraws the skylight edge.

@@ -6,7 +6,7 @@
 
 - **The dish travels inside.** It costs nothing, and the full roof has no place for it anyway.
 - **The skylight gets structural glue and a removable metal frame** in place of the fixed lip in the drawing, and **toughened glass.** It gains 2 kg, perhaps 11.
-- **Every sun screen needs a latch** that holds it up on the road and works from indoors. It is not designed.
+- **The two roller screens, garden window and skylight, need a latch** that holds them up on the road and works from indoors. It is not designed. **The five framed screens come off for the drive** until a sample is tested.
 - **The ground panels** ride in the aisle under four straps and a belt. **When parked no place meets our rules yet;** the best one is flat under the raised nose.
 
 Nothing here is built or tested, so **SAF-08 and SAF-17 stay not shown.** CALCULATED by `sim/outside-parts/parts.py` unless marked. The wind is the rule's 49 m/s (105 km/h and 20 m/s head wind), harder than our 55 mph; 45 m/s when parked.
@@ -16,7 +16,8 @@ Nothing here is built or tested, so **SAF-08 and SAF-17 stay not shown.** CALCUL
 | Skylight, glass | 50 kg | glue all round, 25 mm wide: 2.2 | metal frame, screwed: 3.8 | 48 in the list; +2, or +11 with thicker inner glass |
 | Skylight, curb on the roof | in the shell | bonded to the roof, **not worked out** | **none;** both holds of the glass end in it | – |
 | Dish | 1.2 kg | padded slot and strap indoors | indoors; under SAF-08's 2 kg | 0 |
-| Sun screens, seven | 28 kg | spring and magnets: 1.9 | **latch, not designed** | about +0.4, ASSUMED |
+| Roller screens, two | 13 kg | spring and magnets: 1.9 | **latch, not designed** | about +0.2, ASSUMED |
+| Framed screens, five | 7 kg | eight screws each: 3.0 at the worst | seven screws: 2.6. **The fabric in its groove: not shown** | 0 |
 | Ground panels aboard, eight | 110 kg | four loops over the stack | with any one open the other three hold: 1.85 | within the 15 of the list |
 | The same, parked | 110 kg | four loops to eight ground anchors | the same, **if the anchors hold: not shown** | the 8 kg rack is no longer needed |
 
@@ -59,6 +60,10 @@ Nothing here is built or tested, so **SAF-08 and SAF-17 stay not shown.** CALCUL
 | A net or bars over the glass | Shade and dirt; the metal frame does the same |
 
 ## 3. Sun screens (design on branch `gate2/shades-shutters`, not merged)
+
+**Framed screens** on beds, bath, kitchen and rear glass door, screwed to the leaf. If the fabric let no air through, the largest, 688 x 1,858 mm, would pull with 3.2 kN at 1.7; eight M4 screws of 1,200 N (ASSUMED) hold 3.0 times that, seven 2.6 (by hand). The real pull should be far smaller, because air gets behind the fabric. **What is not shown is that the fabric stays in its groove at 55 mph.** So they come off for the drive until a sample has shown it.
+
+**Hand-cranked rollers** on garden window and skylight:
 
 - **Rolled up on the road they sit inside the wall.** Bumps and wind on the bottom bar can pull it down with about 74 N. The magnets hold 100, with the spring 1.9 times. **With a broken spring only 1.35, under the 1.5 asked.** So a latch at both ends of the bar is needed. **It must work from indoors or catch by itself:** the bars hang outside the glass, one of them on the roof. The departure check reads both ends. Not designed.
 - **The roll:** two end brackets; if one breaks, the front strip still cradles it. Its screws, one every 250 mm, hold 12 times.
@@ -111,7 +116,7 @@ Eight panels with backing, 110 kg, on edge in the aisle, 360 mm thick (thickness
 ## Not covered
 
 - **Height of the nose's underside,** 1.62 m, and the room there beside legs and neck: from the first version of the plan, not checked with the trailer.
-- **Bed windows:** their closed sashes sit 0.5 m behind the nose's edge, where the pull at the side is strongest, about 1.9 kN each at 1.7. Their latches are not designed. **This is the next weak spot.**
+- **Bed windows:** their closed sashes sit 0.5 m behind the nose's edge, where the pull at the side is strongest, about 1.9 kN each at 1.7. Latches: `latches-and-hinges.md`. **Whether their frame and glass stand one open latch is not shown.**
 - Front door, power bay hatch, outdoor units, fan openings, the box for diesel cans, tail lights.
 - Shaking over years, ageing glue, ice.
 
@@ -120,6 +125,6 @@ Eight panels with backing, 110 kg, on edge in the aisle, 360 mm thick (thickness
 1. **Shell:** skylight edge drawn anew with 25 mm of glue and a removable metal frame; the curb's bond to the roof; socket for the dish instead of a roof opening.
 2. **Layout:** eyes and floor stop in the aisle, room for the stack under the nose, a slot for the dish.
 3. **Trailer:** eight points on the frame for the floor eyes, 1.8 kN each.
-4. **Screens:** a latch worked from indoors; a middle bracket on the skylight.
-5. **Weight:** take out the 8 kg rack (the eight anchors must fit in the 15 kg listed, not checked), add 2 (up to 11) for the skylight and 0.4 for latches.
-6. **Owner guides, controls:** dish in, latches shut, stack strapped, on the departure list.
+4. **Screens:** a latch worked from indoors for the two rollers; a middle bracket on the skylight; a road test of one framed screen.
+5. **Weight:** take out the 8 kg rack (the eight anchors must fit in the 15 kg listed, not checked), add 2 (up to 11) for the skylight and 0.2 for latches.
+6. **Owner guides, controls:** dish in, framed screens off, latches shut, stack strapped, on the departure list.
