@@ -32,6 +32,8 @@
   - Mounts by the same hand sum as A: 444 of 700 N/mm² with one end loose, 33 Hz, 30 asked. The larger frame of 28 kg is ASSUMED.
 - **C. One battery.** Shown only as the price of the full size; it is about half of what the owner asked for. The digital twin gives 1 to 30 more hookup days a year, about a third less time without sun, and nothing in reserve for cold nights.
 
+**Heat and frost, every way** (cooling study, SIMULATED for MG, nothing measured): the hottest day brings the battery to 36 to 42 °C in Seattle, 40 to 48 in Denver, Minneapolis and Atlanta, and 51 to 56 in Phoenix. MG stops charging at 45 °C and stops giving power at 55, so Phoenix in high summer is out without cooling. Two batteries are no reserve in heat, because both hang in the same air. MG's case can also be colder than the dew point, on 1 to 33 days a year in Minneapolis, so a splash cover alone does not meet its "non-condensing" place.
+
 ## Where the kilograms are
 
 | kg | A: MG | A: RoyPow | **B: MG** | C: MG | C: RoyPow |
