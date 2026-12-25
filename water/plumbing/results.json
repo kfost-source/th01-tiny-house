@@ -115,7 +115,7 @@
   "last_section_empty_min": 6.0,
   "hands_only_min": 7.5,
   "each": {
-   "tank": 3.3,
+   "tank": 3.4,
    "suction": 1.4,
    "pump": 1.9,
    "cold": 1.4,
@@ -124,7 +124,7 @@
    "coil": 1.9
   }
  },
- "tank_minutes_frost_valve": 48,
+ "tank_minutes_frost_valve": 49,
  "litres_behind_central_mixer": {
   "KIT": 1.33,
   "BAS": 0.97,
@@ -171,17 +171,17 @@
  },
  "pipe_kg": 2.83,
  "used_tanks_l": {
-  "front, toilet": 30,
-  "front, grey": 75,
+  "front, toilet": 33,
+  "front, grey": 89,
   "rear, kitchen": 69
  },
  "used_tanks_days": {
-  "front, toilet": 2.5,
-  "front, grey": 2.3,
+  "front, toilet": 2.8,
+  "front, grey": 2.8,
   "rear, kitchen": 3.3
  },
  "used_tanks_held_back_l_one_degree": {
-  "front": 1.5,
+  "front": 1.4,
   "rear": 0.9
  },
  "pockets_l": 0.5,

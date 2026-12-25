@@ -22,9 +22,9 @@ def draw():
     f, a = plt.subplots(figsize=(13, 6.4)); now, later = "#222", "#c0281c"
     def box(x, y, w, h, t, c, ls="-"): a.add_patch(R((x, y), w, h, fc="white", ec=c, lw=2, ls=ls, zorder=3)); a.text(x + w / 2, y + h / 2, t, ha="center", va="center", fontsize=10, color=c, zorder=4)
     def pipe(p, c, ls="-"): a.plot(*zip(*p), color=c, lw=3, ls=ls, zorder=2)
-    pipe([(2.5, 5.6), (2.5, 4.9)], now); box(1.2, 5.6, 2.6, .5, "Fixed head, fresh water only", now); box(.6, 1.7, 3.8, .45, "Shower pan with sump", now); pipe([(2.5, 1.7), (2.5, .5)], now); box(1.2, 0, 2.6, .5, "Dry trap, front tank, grey side", now)
-    a.text(2.62, 1.42, "D1, 1 1/2 in", fontsize=9); a.plot(2.5, 1.0, "s", ms=13, color=now, zorder=5); a.text(2.3, 1.0, "Tee, later\ndump valve here", fontsize=9, ha="right", va="center")
-    pipe([(2.5, 1.0), (5.0, 1.0)], now); a.plot([5.0, 5.0], [.8, 1.2], color=now, lw=5); a.text(3.8, 1.12, "stub, rises, capped", fontsize=9, ha="center")
+    pipe([(2.5, 5.6), (2.5, 4.9)], now); box(1.2, 5.6, 2.6, .5, "Fixed head, fresh water only", now); box(.6, 1.7, 3.8, .45, "Shower pan with sump", now); pipe([(2.5, 1.7), (2.5, .5)], now); box(1.2, 0, 2.6, .5, "Front tank, grey side", now)
+    a.text(2.62, 1.42, "D1, 1 1/2 in", fontsize=9); a.plot(2.5, 1.0, "s", ms=13, color=now, zorder=5); a.text(2.3, 1.0, "Dry trap. Later a dump valve\nin the pan holds the water back", fontsize=9, ha="right", va="center")
+    pipe([(4.0, 1.7), (4.0, 1.0), (5.0, 1.0)], now); a.plot([5.0, 5.0], [.8, 1.2], color=now, lw=5); a.text(4.1, 1.32, "2nd outlet,\ncapped", fontsize=9, ha="left", va="center")
     box(5.7, .55, 7.0, 2.6, "", later, "--"); a.text(9.2, 2.92, "Space kept free, 400 x 250 x 400 mm, place to be agreed with layout", fontsize=10, color=later, ha="center")
     for x, t in ((5.95, "Hair screen,\npump\n2.5 kg"), (7.65, "Fine filter\n2.0 kg"), (9.35, "Two UV lamps\n0.6 kg"), (11.05, "Loop heater,\nflow switch,\n45 °C cut-out\n2.5 kg")): box(x, .8, 1.4, 1.3, t, later, "--")
     pipe([(5.0, 1.0), (5.95, 1.0)], later, "--"); [pipe([(x, 1.45), (x + .3, 1.45)], later, "--") for x in (7.35, 9.05, 10.75)]

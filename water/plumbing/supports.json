@@ -1,21 +1,21 @@
 {
  "loads": {
   "front tank": {
-   "full_kg": 121,
+   "full_kg": 139,
    "rest": {
-    "skin_mpa": 4.5,
-    "foam_shear_mpa": 0.014,
+    "skin_mpa": 5.2,
+    "foam_shear_mpa": 0.016,
     "sag_mm": 0.5
    },
    "at_3g": {
-    "skin_mpa": 13.5,
-    "foam_shear_mpa": 0.042,
-    "sag_mm": 1.4
+    "skin_mpa": 15.5,
+    "foam_shear_mpa": 0.048,
+    "sag_mm": 1.6
    },
-   "edge_mpa": 28,
-   "hanger_n": 445,
-   "stop_n": 950,
-   "side_n": 594,
+   "edge_mpa": 32,
+   "hanger_n": 510,
+   "stop_n": 1089,
+   "side_n": 680,
    "kg": 5.9
   },
   "rear tank": {
@@ -92,11 +92,11 @@
  "drains_kg_before": 11,
  "first_drawing_pipe_kg": 7.3,
  "tanks_kg": {
-  "front": 16.1,
+  "front": 16.7,
   "front_before": 14,
   "rear": 10.0,
   "rear_before": 8.4,
   "second_dump_valve": 0.8
  },
- "net_kg": 12.1
+ "net_kg": 12.7
 }

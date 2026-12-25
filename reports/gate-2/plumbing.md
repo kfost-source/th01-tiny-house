@@ -12,7 +12,7 @@
 - **Germs:** the tank stays at 65 °C. Behind the mixer stands at most 1.3 L at 43 °C, flushed by itself after a day without use. A German rule allows 3 L; the American advice is stricter, and 43 °C is worse than 45 for this. **A water specialist must decide.**
 - **Draining the drinking water takes one person about 8 minutes, tank and pump included and without power.** The minutes of hand work are ASSUMED. For **all** water aboard the service study counts about 38 minutes, so SAF-22 as written is not met. New wording [below](#the-10-minute-rule).
 - **No sewage stands in any pipe any more:** every fixture drains into the tank below it. Four of the seven drains first run up to 0.8 m above the floor, none under it.
-- **Weight: about 17 kg more than the water study counted,** and about 8 kg more once the shower that reuses its water is left out: 4.6 kg for pipes, valves and guards, 12.1 kg for tanks, trays and drains, less 9.6 for that shower, plus 0.6 to prepare for it. An earlier version said 7 and minus 2; **the fourth review showed that its tank stand did not fit over the wheel cover and that the tank floors were not carried.**
+- **Weight: about 17 kg more than the water study counted,** and about 8 kg more once the shower that reuses its water is left out: 4.6 kg for pipes, valves and guards, 12.7 kg for tanks, trays and drains, less 9.6 for that shower, plus 0.6 to prepare for it. An earlier version said 7 and minus 2; **the fourth review showed that its tank stand did not fit over the wheel cover and that the tank floors were not carried.**
 
 ![All pipes](../../water/plumbing/plumbing.svg)
 
@@ -159,26 +159,26 @@ The first drawing sent the sink 3.9 m under the floor into the toilet's tank. Se
 
 **Chosen:** the tank behind the wheels, until now for shower water, lies right under kitchen, dosing machine and garden. The tank in front lies right under toilet, shower and basin.
 
-**The front tank now fills before the drinking water is used up:** 2.3 days against 2.8. The frame leaves it no more room (trailer, 2026-12-25: at most 1,380 mm wide, end at x 760). Every 10 mm of depth more would give about 7 L; whether the trailer has 25 mm to spare is open.
+**The front tank now lasts as long as the drinking water,** 2.8 days, because it may go 25 mm deeper (trailer and coordinator, 2026-12-25). It is narrower than first drawn: 1,380 mm at most, ending at x 760.
 
 | Tank | Takes | Holds to its 90% stop, L | Lasts, days |
 | --- | --- | --- | --- |
-| Front, toilet chamber | Toilet only | 30 | 2.5 at 12 L/day, 3.8 at the likely 8 |
-| Front, grey side | Shower, basin, relief funnel, flushes of the hot main | 75 | **2.3** |
+| Front, toilet chamber | Toilet only | 33 | 2.8 at 12 L/day, 4.1 at the likely 8 |
+| Front, grey side | Shower, basin, relief funnel, flushes of the hot main | 89 | 2.8 |
 | Rear | Kitchen, dosing machine, old plant water, tray | 69 | 3.3 |
 
 - **Full walls part toilet and shower water,** each side with its own dump valve, vent and level stop. The front tank's two vents join at the ceiling, far above the highest water. If a wall cracks, sewage could reach the shower pan. The dry trap and the 90% stop stand between; the walls must be welded in and tested with water on one side.
 - **They must empty below 5 L (SAF-05):** floors fall 2% across and 1% along the house's width to a low point at each valve. With the house 1° out of level at most about 2 L stay (CALCULATED); with level floors it was about 7.
-- **The emergency rinse (SAF-46) gets its own 25 L container.** This tank has no 25 L to keep free: it would then last 1.6 days instead of 2.3.
+- **The emergency rinse (SAF-46) gets its own 25 L container.** This tank has no 25 L to keep free: it would then last 2 days instead of 2.8.
 - **Runs above the floor,** at 2%: kitchen sink 0.8 m under the low shelves, basin 0.5 m between shower and toilet, dosing machine 0.4 m (its outlet is ASSUMED), relief funnel 0.4 m. All fit under 175 mm. Holes in cabinets and walls are for layout.
 - **Two walls run lengthwise through each dirty tank,** for the day somebody drives off with water in it. The sway study found that with one wall a half full tank swings at the house's own rate (its runs with two are going, not reviewed). Rule stays: **empty before driving, the drinking tank too.**
-  - **Front:** full walls at y 905 and 1,280, toilet water between them, grey water on both sides. Widths 490, 375 and 450 mm. Two 40 mm tubes, welded through the toilet chamber at floor and top, join the grey sides, so two dump valves stay enough.
+  - **Front:** full walls at y 925 and 1,280, toilet water between them, grey water on both sides. Widths 510, 355 and 450 mm. Two 40 mm tubes, welded through the toilet chamber at floor and top, join the grey sides, so two dump valves stay enough.
   - **Rear:** walls at y 856 and 1,290, widths about 400, 430 and 400 mm, each with a 40 mm hole at the floor and one at the top.
   - **Weight:** about 0.5 kg for each front wall and 0.3 for each rear one, counted.
   - **Cleaning still works, with two demands:** each of the six cells needs its own rinse nozzle from above, and the sink a strainer, or food blocks the lower hole. The toilet chamber has no holes at all, only a tube along one side that must not trap paper. To be tried with clean water.
 - **Empty before driving, a reading to trust:** the departure check believes "empty" only when three things agree: pressure at the lowest point, a sensor strip outside the wall, and the count of litres that went in since the dump valve last stood open for 3 minutes. A dirty or dead sensor then reads "not empty", never the other way.
 - **The garden tray has its own line** into the rear tank: hand valve, dry trap, backwater valve. The worst that could come up is kitchen water, not sewage. Its rim must be 50 mm, not 35 (sway study).
-- **Changes for others:** front tank 640 x 1,380 instead of 620 x 1,200 mm, rear tank 675 instead of 900 mm long. Rinse water of the dosing machine now goes to the rear tank, and its level stop with it: one full emptying of 33 L fits only below 36 L.
+- **Changes for others:** front tank 640 x 1,380 x 230 instead of 620 x 1,200 x 205 mm, rear tank 675 instead of 900 mm long. Rinse water of the dosing machine now goes to the rear tank, and its level stop with it: one full emptying of 33 L fits only below 36 L.
 
 ## Trays, straps and drains
 
@@ -190,15 +190,15 @@ Every tank is taken **full**, although it travels empty: somebody will forget. L
 
 | | Full, kg | Held by | Worst stress or load (CALCULATED) | Weight, kg |
 | --- | --- | --- | --- | --- |
-| Front tank | 121 | Tray, hung by an edge angle and four hangers on each long side; corner stops | At 3 g: skins 14 MPa, foam 0.04 MPa of shear, edge 28 MPa. Sag at rest 0.5 mm | 5.9 |
+| Front tank | 139 | Tray, hung by an edge angle and four hangers on each long side; corner stops | At 3 g: skins 16 MPa, foam 0.05 MPa of shear, edge 32 MPa. Sag at rest 0.5 mm | 5.9 |
 | Rear tank | 79 | The same | 10, 0.03 and 17 MPa; 0.4 mm | 5.8 |
 | Drinking tank | 219 | Tray with sides as high as the tank, on two rows of legs; 3 [webbing straps](https://uline.com/Product/Detail/H-5565/Cargo-Control/LiftAll-Endless-Cam-Buckle-Style-Tie-Downs-1-x-15-1000-lb-Capacity) of 1.3 kN, end and side stops | 19 and 0.07 MPa, edge of the row beside the wheel cover 118 MPa, straps 54% | 10.9 |
 | Garden tanks | 180 | 4 webbing straps, floor rings, stops | Straps 33% | 1.7 |
 | Vessels, feed tank, flush cup | | Clips and one strap | | 0.8 |
 | **All of these** | | | | **25.1, was 15** |
 | **Drains, traps, vents** | | [Pipe by its sheet](https://www.westlakepipe.com/sites/default/files/PL-LC-001-US-EN-0522.1_D1785-D2665.pdf), vents in thin 32 mm pipe | | **8.5, was 11** |
-| **Dirty tanks** and a second dump valve | | 16.1 and 10.0 kg, by wall area | | **26.9, was 22.4** |
-| **Together** | | | | **+12.1** |
+| **Dirty tanks** and a second dump valve | | 16.7 and 10.0 kg, by wall area | | **27.5, was 22.4** |
+| **Together** | | | | **+12.7** |
 
 - **The drinking tank steps over the wheel cover.** The old stand would have stood inside it. Now 0.5 m of the tank's width goes down to 150 mm above the floor and 0.2 m lies over the cover with 5 mm of air. Top still at 500 mm, 200 L (corners ASSUMED). It is a tank made to order.
 - **Its tray is also the leak tray of SAF-35:** sides as high as the tank, so a hole in the side cannot spray past; a 40 mm drain through the floor; a sensor at each end that shuts the main valve. Sizes from the safety sums on `gate4/run-tests-2`, which must be run again for the stepped tray. Where the drain comes out is open: not over the battery.
@@ -214,7 +214,7 @@ SAF-22 asks one person to drain **all** water in 10 minutes. The service study c
 
 | Hours to 0 °C, then ice after 24 h | -20 °C outside | -37 °C outside |
 | --- | --- | --- |
-| Front tank, full / half / nearly empty, 30 mm foam | 5 / 3 / 1 h; 8 / 19 / 100% | 3 / 2 / 0.3 h; 18 / 38 / 100% |
+| Front tank, full / half / nearly empty, 30 mm foam | 6 / 3 / 1 h; 7 / 17 / 95% | 3 / 2 / 0.3 h; 16 / 34 / 100% |
 | Rear tank, the same | 4 / 2 / 0.4 h; 12 / 27 / 100% | 2 / 1 / 0.2 h; 24 / 51 / 100% |
 | Garden 155 L, bare tanks | 18 h; 8% | 13 h; 27% |
 | **Garden 155 L, 30 mm foam and lids** | **over 24 h** | **over 24 h** |
@@ -248,7 +248,26 @@ SAF-22 asks one person to drain **all** water in 10 minutes. The service study c
 - **No screwed fitting in the wet part.** Outlets are welded stubs; 80 mm of rubber hose, rated below -40 °C, sits between stub and dump valve, to give way when the stub freezes.
 - **Never drive with ice in a tank.**
 - A vent at the highest corner of each chamber that ice cannot shut first.
-- **The test, before any tank is built in:** a tank with valve in a freezer at -37 °C, at 90%, 50% and 10%, three times each, thawed, then 24 hours without a drop. Price and place unknown; it needs the owner's yes.
+- The test comes before any tank is ordered, [below](#the-smallest-test-that-shows-it).
+
+### The smallest test that shows it
+
+**One cell of our own tank, not a whole tank, in a chest freezer. About $600 to $1,200 and four to five weeks, mostly waiting.** Nothing is bought or ordered; it needs the owner's yes.
+
+| Way | Shows | Cost | Verdict |
+| --- | --- | --- | --- |
+| **A. Sample cell:** 300 x 400 mm, full height, 5 mm welded polyethylene, one inner wall with both holes, welded stub, rubber hose, real dump valve; about 20 L | Our plastic, our welds, our wall, our valve, the real depth of ice | Sample $250 to $500, valve and hose $60, small chest freezer $200 to $350, thermometers $50, dry ice $50 to $200. All ASSUMED but the [ice, $1 to $3 a pound](https://latestcost.com/dry-ice-cost-per-pound-u-s/) | **Recommended** |
+| B. A ready-made tank, [Ronco 15 gallons, 40 x 14 x 8 in](https://www.ntotank.com/15gallon-ronco-rv-holding-tank-x5887929), 1/4 in moulded polyethylene | A flat tank of this height, but without welds or inner walls | $360 and $80 for fittings, and a larger freezer | Only if we buy moulded tanks. Its page allows 54 °C at most |
+| C. A rented [climate chamber](https://www.transcat.com/rental-equipment/temperature-chamber-rental) down to -73 °C | The same as A, without dry ice | Price only on request; nobody was asked | If a laboratory does other tests anyway |
+
+1. Fill with dyed water to 90%. Freeze in the chest freezer to the core, about 2 to 3 days (CALCULATED: 20 L give off about 7 MJ), then about 5 kg of dry ice until the wall reads -37 °C for 6 hours. Thaw. Stand 24 hours on white paper.
+2. The same at 50% and at 10%, where stub and valve freeze solid. **Three times each, nine rounds.** Begin with 90% and stop at the first crack.
+3. Last: a 0.5 kg steel ball from 0.5 m on a wall at -37 °C, for the brittleness of the plastic.
+
+**Passes if** no drop is on the paper after any round, no weld shows a white line, and the valve opens and shuts by hand after each thaw. **It does not show** the whole tank's long floor, hundreds of frosts, or bumps on the road with ice inside; that last is forbidden anyway.
+**Danger:** dry ice gives off carbon dioxide and burns skin. Outdoors or in an open garage only, lid never sealed, gloves on.
+
+**If it fails:** drain the dirty tanks before every frost night at a sewer, or heat them with 160 W and leave the house when power runs short.
 
 ## The garden's water for a move
 
@@ -286,30 +305,33 @@ Kurt decided on 2026-12-25: storage tanks pumped down to 25 L, roots stay wet, p
 
 | | Litres a day, two people | 200 L of drinking water last | Grey side lasts |
 | --- | --- | --- | --- |
-| **Now: 12 L each, 2.4 to 3.4 minutes** | 24 | 2.8 days | 2.3 days |
-| With the loop: 12 L each, 8 minutes | 24 | 2.8 days | 2.3 days |
-| 8 minutes without the loop, 5 L/min | 80 | **1.6 days** | **0.9 days** |
+| **Now: 12 L each, 2.4 to 3.4 minutes** | 24 | 2.8 days | 2.8 days |
+| With the loop: 12 L each, 8 minutes | 24 | 2.8 days | 2.8 days |
+| 8 minutes without the loop, 5 L/min | 80 | **1.6 days** | **1.0 day** |
 
 - **What is lost is time under the water, not litres:** short showers use the same 12 L. Who showers 8 minutes anyway shortens the stay by more than a day.
-- **Built now, 0.6 kg (ASSUMED):** a capped tee in the pan's drain, a dry 1/2 in return pipe in the shower's wall with both ends capped, a capped port for the hand shower, an empty conduit and a free breaker place for 1.7 kW.
+- **Built now, 0.6 kg (ASSUMED):** a second, capped outlet in the pan, a dry 1/2 in return pipe in the shower's wall with both ends capped, a capped port for the hand shower, an empty conduit and a free breaker place for 1.7 kW.
+- **Under the shower tray:** about 70 mm between its underside and the floor. The dry trap stands upright, mostly inside the 140 mm floor (its length, about 190 mm, is ASSUMED: [the maker](https://cdn.shopify.com/s/files/1/0398/5411/2925/files/HepvO-US-RV-Plumbing-Applications-June-2021.pdf) allows it upright but prints no length). A tee above the trap would need about 160 mm.
 - **Kept free:** about 400 x 250 x 400 mm near the shower, outside the wet area (ASSUMED). Layout has to name the place.
 - **Fitting it later adds 9.6 kg** and about 2 L of water. The weight check must be repeated first, so the kilograms are only borrowed.
 - **Before it runs:** germ tests, and all burn and shock protections of the water study.
 
 ## Parts
 
-[parts.csv](../../water/plumbing/parts.csv) has each valve with link, price and limits. **25.6 kg, against about 21 kg for the same things in the water study.** Prices found: $3,444, €1,062 and £770, together roughly $5,700 at guessed exchange rates, without main valve, vessels, pipe, straps and shipping. Several kinds of valve show no American drinking water certificate.
+[tanks.md](../../water/plumbing/tanks.md) has every tank with litres, walls, slope, drain and weight; when layout's redraw is ready only the lengths in `plumbing.yaml` change. [parts.csv](../../water/plumbing/parts.csv) has each valve with link, price and limits. **25.6 kg, against about 21 kg for the same things in the water study.** Prices found: $3,444, €1,062 and £770, together roughly $5,700 at guessed exchange rates, without main valve, vessels, pipe, straps and shipping. Several kinds of valve show no American drinking water certificate.
 
 **A doubt to clear first:** the house valve XV-102 needs 0.55 bar "operating pressure". If that means a loss across the valve, the taps would go weak.
 
 ## What does not fit or is not settled
 
-1. **Tanks:** the front tank grows by 180 x 20 mm, the rear one shrinks by 225. Layout, trailer and sway must agree, also on where the trays hang. The toilet's outlet at x 300, y 1,227 is ASSUMED.
+1. **Tanks:** the front tank grows by 180 x 20 mm and 25 mm in depth, the rear one shrinks by 225. Layout, trailer and sway must agree, also on where the trays hang. The toilet's outlet at x 300, y 1,227 is ASSUMED.
 2. **Shower valve, riser and head sit on the front wall** (moved 2026-12-25): the sun wall there holds the bath window, a way out in a fire. Pipes on that wall stay below 360 mm. The shower's drain is at x 430, y 450, as in the floor plan, straight down into the tank. **Room behind the shower.** The pipes need 35 to 40 mm at the front wall and the sun wall. The shower then has 800 by 806 mm inside: exactly the least the brief allows, less wall thickness.
-   - **The battery may go outside the front wall, at y 710 to 1,680 (not decided).** Valve, riser and head stay at y 420, clear of it, and no pipe goes through that wall. But the two pipes from the heater to the shower must pass that strip on the room side: the floor is too cold and the entrance door blocks the other way. If the battery goes there: pipes in open clips glued to the wall, no screws into it, no joint in the strip except the toilet's tee and valve, or those moved past y 1,680. The battery box has to stand a leak on the other side of the wall.
+   - **The battery's place is open.** The place under the neck, outside the front wall, was ruled out by the fire review, so the two pipes may pass on the room side of that wall as drawn. No pipe goes through it.
 3. **The garden tank by the wall** (x 1,610 to 1,970) stands in the way: a notch of about 60 by 200 mm costs 4 L.
 4. **Under the dosing machine** there are 175 mm of height, and the wheel cover takes the wall side of it.
-5. Holes through the stair wall, two bay walls and the dosing machine's side walls.
+5. **The basin's tap** moves to the end away from the bath window (y about 800), because that window is a way out. Its two pipes then run slanting through the linen cabinet, 0.9 m each, under the 1 m of SAF-12, and still drain. The cabinet loses its low rear corner.
+6. **Garden tanks:** 30 mm of frost foam inside layout's two boxes would cut 162 L to 102. It has to go outside them.
+7. Holes through the stair wall, two bay walls and the dosing machine's side walls.
 
 ## For a specialist
 

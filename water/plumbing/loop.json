@@ -5,17 +5,17 @@
   "short shower, 12 L": {
    "l_day": 24,
    "drinking_days": 2.8,
-   "grey_days": 2.3
+   "grey_days": 2.8
   },
   "loop shower, 12 L, 8 min": {
    "l_day": 24,
    "drinking_days": 2.8,
-   "grey_days": 2.3
+   "grey_days": 2.8
   },
   "8 min without a loop, 5 L/min": {
    "l_day": 80,
    "drinking_days": 1.6,
-   "grey_days": 0.9
+   "grey_days": 1.0
   }
  }
 }

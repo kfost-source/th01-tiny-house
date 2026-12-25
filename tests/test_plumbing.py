@@ -10,6 +10,7 @@ import scald as S  # noqa: E402
 import freeze as F  # noqa: E402
 import supports as P  # noqa: E402
 import loop as LO  # noqa: E402
+import tanks as TK  # noqa: E402
 D = C.load(); BEST = next(w for w in S.WAYS if w.startswith("5"))
 
 
@@ -66,6 +67,8 @@ def test_straps_hold_full_tanks(): o = P.main()["loads"]; assert all(o[k]["edge_
 def test_no_dead_part_and_ordinary_loss_of_cold_water_scalds(): h = S.hidden(BEST); assert len(h) == 42 and max(h.values()) <= 49
 def test_the_second_trip_is_needed(): assert any({"trip A dead", "trip B dead"} == set(p[:2]) for p in S.pairs(BEST))
 def test_leaving_out_the_loop_costs_time_not_litres(): l = LO.lost(); a, b, c = l.values(); assert a == b and c["drinking_days"] < 2 and LO.main()["left_out_kg"] == 9.6
+def test_tank_table(): rows, a, f = TK.main(); assert rows["Drinking tank"]["litres"] >= 200 and sum(r["litres"] for r in a.values()) > 155 > sum(r["litres"] for r in f.values())
+def test_basin_pipes_fit_the_far_tap(): z = D["nodes"]; assert all(math.hypot(.8, z["TMV-2"]["z"] - z[t]["z"]) <= .9 < D["rules"]["dead_pipe_m"] for t in ("CB", "HB"))
 def test_drain_card_needs_no_power(): assert not any(w in s["what"] for s in D["steps"] for w in ("Press", "pump runs", "button"))
 
 

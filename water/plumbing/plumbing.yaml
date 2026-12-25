@@ -78,7 +78,7 @@ nodes:
   KIT:    {z: 1.10, tap: true}
   KC2:    {z: 0.60}
   QV-2:   {z: 0.60, cut: true}
-  BAS:    {z: 1.00, tap: true}
+  BAS:    {z: 1.00, tap: true}        # at y 800, the basin's far end from the bath window (a way out): both pipes run slanting through the linen cabinet, 0.89 and 0.87 m
   SM:     {z: 1.10}
   QV-3:   {z: 1.05, cut: true, purge: true}
   SH-1:   {z: 2.05, tap: true}
@@ -157,9 +157,12 @@ pipes:
   - [SH-1, SM, w, t, 0.95]
 # Used water: every fixture drops through the floor into the tank under it, no pipe lies under the floor. Places from interior/short/plan.py (83a4a1b), x from the front step wall, y from the sun wall, mm. ASSUMED, no route is in CAD
 used_tanks:                  # litres are worked out in empties.py from these walls. foam 30 mm on sides and floor inside the outline, between two aluminium skins: that is the tray they hang in. Floors fall 2% across and 1% along to one low point at each valve. Stop at 90%
-  front: {box: [120, 760, 383, 1763, -345, -140], wall_mm: 5, was: "waste tank 620 x 1200", toilet_chamber: {x: [155, 725], y: [905, 1280]}, walls_y: [905, 1280]}      # 1,380 wide between the rails and ending at x 760: trailer thread, 2026-12-25
+  front: {box: [120, 760, 383, 1763, -370, -140], wall_mm: 5, was: "waste tank 620 x 1200", toilet_chamber: {x: [155, 725], y: [925, 1280]}, walls_y: [925, 1280], drain: "3 in from the toilet, 1 1/2 in from the grey side"}      # 1,380 wide between the rails and ending at x 760: trailer thread; 25 mm deeper than before: coordinator, 2026-12-25
   # two full walls along the house, against water that swings at the house's own rate (sway study). Toilet water in the middle, grey on both sides; two 40 mm tubes welded through the toilet chamber, one at the floor and one at the top, join the grey sides, so one valve empties both
-  rear:  {box: [2900, 3575, 423, 1723, -290, -140], wall_mm: 4, was: "greywater tank 900 x 1300, 120 L nominal", walls_y: [856, 1290]}      # each wall with a 40 mm hole at the floor and one at the top
+  rear:  {box: [2900, 3575, 423, 1723, -290, -140], wall_mm: 4, was: "greywater tank 900 x 1300, 120 L nominal", walls_y: [856, 1290], drain: "1 1/2 in"}      # each wall with a 40 mm hole at the floor and one at the top
+water_tanks:                 # for tanks.py; only these lengths need to change when layout's redraw is ready
+  drinking: {x: [2170, 3280], y_low: [262, 760], y_step: 60, z: [150, 208, 500], wall_mm: 6, air_mm: 20}
+  garden: {wall_mm: 4, boxes: {"garden tanks": [1610, 1970, 5, 795, 0, 490], "garden tanks 2": [1970, 2162, 255, 800, 0, 490]}}
 level_reading:               # SAF-05: the departure check may trust "empty" only when all three say so
   - "pressure at the tank's lowest point, through a tube outside the waste"
   - "sensor strip on the outside of the wall; it reads through 4 or 5 mm of plastic. If the two differ by more than 5 L, or one is lost: not empty"
@@ -187,7 +190,7 @@ drain:
   tail_below_floor_m: 0.20   # drop of the outlet hose under the valve's inlet; it also opens the air inlets
   tank_bore_mm: 38
   tank_hose: {m: 2.5, outlet_z: -0.30, k: 4.4, f: 0.026}      # hose to a point 2 m from the steps; entry, valve, three bends and exit, wall friction. ASSUMED
-  tank_area_m2: 0.60         # stepped tank, mean over its height: low part 1,110 x 498 from z 0.155, 192 wide over the wheel cover from z 0.21, less walls and corners. 200 L stand 0.33 m high
+  tank_area_m2: 0.65         # stepped tank, mean over its height: low part 1,110 x 498 from z 0.155, 192 wide over the wheel cover from z 0.21, less walls and corners. 200 L stand about 0.31 m high
 steps:                       # one person, NO POWER needed. act: minutes of hands, ASSUMED. after: which steps must be done. run: minutes it drains alone, from empties.py. wait: not before all sections are empty
   - {id: 1, what: "Send everyone 2 m away from the outlets under the house: up to 65 °C. Heater breaker and water breaker off. Every spring valve shuts by itself", act: 0.5, after: []}
   - {id: 2, what: "Water bay: lever of the tank valve HV-101, then the four knobs DV-106, 104, 102, 105 half a turn", act: 0.75, after: [1], run: [tank, suction, pump, cold, hot]}
@@ -212,5 +215,5 @@ guards:                      # wired, without software, each with its own relay;
   - {id: TS-108, on: "heater", does: "Under 55 °C hot valves stay shut (SAF-12); own cut-out at 80 °C, reset by hand"}
 loop_shower:                 # left out of the first version (coordinator, 2026-12-25, provisional); parts from water/parts.yaml on gate1/dark-days
   parts_kg: {"screen and pump": 2.5, "fine filter": 2.0, "two UV lamps": 0.6, "loop heater": 2.5, "dump valve, sensors, pipes": 2.0}
-  now_kg: {"tee and stub in D1": 0.2, "return pipe 2 m, two caps": 0.25, "empty conduit": 0.15}      # ASSUMED
+  now_kg: {"second outlet of the pan, capped": 0.2, "return pipe 2 m, two caps": 0.25, "empty conduit": 0.15}      # ASSUMED
   drinking_l_day: 71         # 200 L last 2.8 days, water study

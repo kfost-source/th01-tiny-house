@@ -5677,8 +5677,8 @@ z
      <use xlink:href="#Inter-Regular-6eb" transform="translate(1109.5625 0)"/>
      <use xlink:href="#Inter-Regular-540" transform="translate(1137.6875 0)"/>
     </g>
-    <!-- toilet, 30 L -->
-    <g style="fill: #7a4a1e" transform="translate(459.168267 834.833297) scale(0.105 -0.105)">
+    <!-- toilet, 33 L -->
+    <g style="fill: #7a4a1e" transform="translate(459.237994 834.833297) scale(0.105 -0.105)">
      <use xlink:href="#Inter-Regular-37b"/>
      <use xlink:href="#Inter-Regular-318" transform="translate(31.75 0)"/>
      <use xlink:href="#Inter-Regular-2b2" transform="translate(91.71875 0)"/>
@@ -5688,14 +5688,14 @@ z
      <use xlink:href="#Inter-Regular-5df" transform="translate(231.171875 0)"/>
      <use xlink:href="#Inter-Regular-6eb" transform="translate(259.984375 0)"/>
      <use xlink:href="#Inter-Regular-543" transform="translate(288.109375 0)"/>
-     <use xlink:href="#Inter-Regular-53f" transform="translate(349.875 0)"/>
-     <use xlink:href="#Inter-Regular-6eb" transform="translate(412.96875 0)"/>
-     <use xlink:href="#Inter-Regular-11a" transform="translate(441.09375 0)"/>
+     <use xlink:href="#Inter-Regular-543" transform="translate(349.875 0)"/>
+     <use xlink:href="#Inter-Regular-6eb" transform="translate(411.640625 0)"/>
+     <use xlink:href="#Inter-Regular-11a" transform="translate(439.765625 0)"/>
     </g>
    </g>
    <g id="text_100">
-    <!-- FRONT TANK, chamber 2: grey, 75 L. Full wall between the chambers -->
-    <g style="fill: #6b6b6b" transform="translate(566.066766 828.481002) scale(0.105 -0.105)">
+    <!-- FRONT TANK, chamber 2: grey, 89 L. Full wall between the chambers -->
+    <g style="fill: #6b6b6b" transform="translate(565.675477 828.481002) scale(0.105 -0.105)">
      <defs>
       <path id="Inter-Regular-5e4" d="M 922 641 
 C 1156 641 1344 828 1344 1063 
@@ -5740,42 +5740,42 @@ z
      <use xlink:href="#Inter-Regular-3e8" transform="translate(1409.265625 0)"/>
      <use xlink:href="#Inter-Regular-5df" transform="translate(1461.078125 0)"/>
      <use xlink:href="#Inter-Regular-6eb" transform="translate(1489.890625 0)"/>
-     <use xlink:href="#Inter-Regular-548" transform="translate(1518.015625 0)"/>
-     <use xlink:href="#Inter-Regular-545" transform="translate(1573.640625 0)"/>
-     <use xlink:href="#Inter-Regular-6eb" transform="translate(1634.4375 0)"/>
-     <use xlink:href="#Inter-Regular-11a" transform="translate(1662.5625 0)"/>
-     <use xlink:href="#Inter-Regular-5e0" transform="translate(1719.109375 0)"/>
-     <use xlink:href="#Inter-Regular-6eb" transform="translate(1747.921875 0)"/>
-     <use xlink:href="#Inter-Regular-89" transform="translate(1776.046875 0)"/>
-     <use xlink:href="#Inter-Regular-395" transform="translate(1831.703125 0)"/>
-     <use xlink:href="#Inter-Regular-2e2" transform="translate(1890.828125 0)"/>
-     <use xlink:href="#Inter-Regular-2e2" transform="translate(1915.046875 0)"/>
-     <use xlink:href="#Inter-Regular-6eb" transform="translate(1939.265625 0)"/>
-     <use xlink:href="#Inter-Regular-3da" transform="translate(1967.390625 0)"/>
-     <use xlink:href="#Inter-Regular-1fc" transform="translate(2049.234375 0)"/>
-     <use xlink:href="#Inter-Regular-2e2" transform="translate(2105.390625 0)"/>
-     <use xlink:href="#Inter-Regular-2e2" transform="translate(2129.609375 0)"/>
-     <use xlink:href="#Inter-Regular-6eb" transform="translate(2153.828125 0)"/>
-     <use xlink:href="#Inter-Regular-243" transform="translate(2181.953125 0)"/>
-     <use xlink:href="#Inter-Regular-267" transform="translate(2243.1875 0)"/>
-     <use xlink:href="#Inter-Regular-37b" transform="translate(2301.484375 0)"/>
-     <use xlink:href="#Inter-Regular-3da" transform="translate(2335.671875 0)"/>
-     <use xlink:href="#Inter-Regular-267" transform="translate(2415.703125 0)"/>
-     <use xlink:href="#Inter-Regular-267" transform="translate(2474 0)"/>
-     <use xlink:href="#Inter-Regular-307" transform="translate(2532.296875 0)"/>
-     <use xlink:href="#Inter-Regular-6eb" transform="translate(2591.375 0)"/>
-     <use xlink:href="#Inter-Regular-37b" transform="translate(2619.5 0)"/>
-     <use xlink:href="#Inter-Regular-29f" transform="translate(2652.21875 0)"/>
-     <use xlink:href="#Inter-Regular-267" transform="translate(2711.34375 0)"/>
-     <use xlink:href="#Inter-Regular-6eb" transform="translate(2769.640625 0)"/>
-     <use xlink:href="#Inter-Regular-24b" transform="translate(2797.765625 0)"/>
-     <use xlink:href="#Inter-Regular-29f" transform="translate(2854.890625 0)"/>
-     <use xlink:href="#Inter-Regular-1fc" transform="translate(2914.015625 0)"/>
-     <use xlink:href="#Inter-Regular-300" transform="translate(2970.171875 0)"/>
-     <use xlink:href="#Inter-Regular-243" transform="translate(3057.765625 0)"/>
-     <use xlink:href="#Inter-Regular-267" transform="translate(3119 0)"/>
-     <use xlink:href="#Inter-Regular-356" transform="translate(3177.296875 0)"/>
-     <use xlink:href="#Inter-Regular-369" transform="translate(3214.9375 0)"/>
+     <use xlink:href="#Inter-Regular-549" transform="translate(1518.015625 0)"/>
+     <use xlink:href="#Inter-Regular-54a" transform="translate(1579.875 0)"/>
+     <use xlink:href="#Inter-Regular-6eb" transform="translate(1641.890625 0)"/>
+     <use xlink:href="#Inter-Regular-11a" transform="translate(1670.015625 0)"/>
+     <use xlink:href="#Inter-Regular-5e0" transform="translate(1726.5625 0)"/>
+     <use xlink:href="#Inter-Regular-6eb" transform="translate(1755.375 0)"/>
+     <use xlink:href="#Inter-Regular-89" transform="translate(1783.5 0)"/>
+     <use xlink:href="#Inter-Regular-395" transform="translate(1839.15625 0)"/>
+     <use xlink:href="#Inter-Regular-2e2" transform="translate(1898.28125 0)"/>
+     <use xlink:href="#Inter-Regular-2e2" transform="translate(1922.5 0)"/>
+     <use xlink:href="#Inter-Regular-6eb" transform="translate(1946.71875 0)"/>
+     <use xlink:href="#Inter-Regular-3da" transform="translate(1974.84375 0)"/>
+     <use xlink:href="#Inter-Regular-1fc" transform="translate(2056.6875 0)"/>
+     <use xlink:href="#Inter-Regular-2e2" transform="translate(2112.84375 0)"/>
+     <use xlink:href="#Inter-Regular-2e2" transform="translate(2137.0625 0)"/>
+     <use xlink:href="#Inter-Regular-6eb" transform="translate(2161.28125 0)"/>
+     <use xlink:href="#Inter-Regular-243" transform="translate(2189.40625 0)"/>
+     <use xlink:href="#Inter-Regular-267" transform="translate(2250.640625 0)"/>
+     <use xlink:href="#Inter-Regular-37b" transform="translate(2308.9375 0)"/>
+     <use xlink:href="#Inter-Regular-3da" transform="translate(2343.125 0)"/>
+     <use xlink:href="#Inter-Regular-267" transform="translate(2423.15625 0)"/>
+     <use xlink:href="#Inter-Regular-267" transform="translate(2481.453125 0)"/>
+     <use xlink:href="#Inter-Regular-307" transform="translate(2539.75 0)"/>
+     <use xlink:href="#Inter-Regular-6eb" transform="translate(2598.828125 0)"/>
+     <use xlink:href="#Inter-Regular-37b" transform="translate(2626.953125 0)"/>
+     <use xlink:href="#Inter-Regular-29f" transform="translate(2659.671875 0)"/>
+     <use xlink:href="#Inter-Regular-267" transform="translate(2718.796875 0)"/>
+     <use xlink:href="#Inter-Regular-6eb" transform="translate(2777.09375 0)"/>
+     <use xlink:href="#Inter-Regular-24b" transform="translate(2805.21875 0)"/>
+     <use xlink:href="#Inter-Regular-29f" transform="translate(2862.34375 0)"/>
+     <use xlink:href="#Inter-Regular-1fc" transform="translate(2921.46875 0)"/>
+     <use xlink:href="#Inter-Regular-300" transform="translate(2977.625 0)"/>
+     <use xlink:href="#Inter-Regular-243" transform="translate(3065.21875 0)"/>
+     <use xlink:href="#Inter-Regular-267" transform="translate(3126.453125 0)"/>
+     <use xlink:href="#Inter-Regular-356" transform="translate(3184.75 0)"/>
+     <use xlink:href="#Inter-Regular-369" transform="translate(3222.390625 0)"/>
     </g>
    </g>
    <g id="text_101">
