@@ -30,10 +30,10 @@ CALCULATED from plan views, shut to 105°, sizes from `windows.yaml` and `../cov
 | flap, lifted | wall | 63 at 20° | 75 at 14° | 69 at 18° |
 | flap, lifted | strikers | 8 at 10° | 18 at 7° | 12 at 9° |
 | flap, lifted | ladder's post | 111 at 29° | 121 at 20° | none there |
-| latch with its pull | seal strips | 6 at 3° | 8 at 2° | 7 at 2° |
-| latch with its pull | fixed frame | 20 at 4° | 22 at 2° | 21 at 3° |
-| latch with its pull | wall | 42 at 12° | 47 at 8° | 44 at 10° |
-| latch with its pull | ladder's post | 90 at 21° | 92 at 14° | none there |
+| latch with its pull | seal strips | 6 at 3° | 6 at 3° | 7 at 2° |
+| latch with its pull | fixed frame | 20 at 4° | 20 at 3° | 21 at 3° |
+| latch with its pull | wall | 42 at 12° | 45 at 9° | 44 at 10° |
+| latch with its pull | ladder's post | 90 at 21° | 90 at 15° | none there |
 
 ## Way left at 100°, strikers counted, mm
 

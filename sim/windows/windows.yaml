@@ -81,6 +81,21 @@ latch_place:                                    # for clash.py; places of our ow
   flap: 62                                      # height of the flap: what it stands out when lifted, if it does not fold flat
   door_bar_end: 100                             # rear door: bar from here to here, from each edge of the hole
   post: {beside: 40, out: 100, od: 38}          # ladder's post: beside the hole, its middle from the wall's face, diameter; ladder study
+release:                                        # bed windows: one red handle that lets all three latches go of the leaf when the bar, a cable or a latch is jammed; own design, sizes ASSUMED
+  hold_n: 6700                                  # what a slide must hold, as the latch
+  studs: {n: 2, neck: 8, head: 14}              # headed stainless studs on the latch's plate, through keyhole slots
+  slide: {thick: 4, stroke: 10, slot: 8.4, spring_n: 10, kg: 0.06}      # one for each latch, pushed shut by its own spring
+  pry: 1.25                                     # the striker pulls 5 mm beside the studs, plate leans on its far edge 20 mm away
+  yield_mpa: 205                                # stainless 304, book value
+  friction: [0.15, 0.30, 0.50]                  # greased, plain, dirty; two faces of the slide
+  handle: {ratio: 8, spring_n: 25, rod_kg: 0.4}
+  shake_g: 3                                    # along the slide
+  wind: 18                                      # m/s on that side when somebody must get out: nobody sleeps there above (coordinator, provisional)
+  spring_side_n: 43                             # what the gas spring adds at the latches, latch study
+  deeper: 12                                    # latch stands this much further into the room on its slide
+  seconds: {notice: 3, cover: 1, pull: 2, push again: 2}      # more than a normal opening, ASSUMED
+  normal: 54                                    # second person on the ground, a window for each; ladder study, ASSUMED times
+  kg: 1.1                                       # each window, over three small pulls; ASSUMED from sizes
 old:                                            # what the weight list has now, sim/weight/savings.yaml
   glass_kg_m2: 24.5
   frame_kg_m: 1.5

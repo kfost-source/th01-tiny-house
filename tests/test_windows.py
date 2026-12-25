@@ -69,3 +69,9 @@ def test_nothing_meets_when_a_leaf_opens():
     for n in X.OPENINGS:
         still, turns = X.scene(n); assert X.way(n, True) >= W.C["limits"]["oval"][1]
         for t in turns: assert all(X.room(n, t, k)[0] >= (1 if t == "leaf" else X.E["sag"] + 1) for k in still if (t, k) != ("latch with its pull", "strikers"))      # the leaf lies on its seal strips when shut
+
+
+def test_handle_for_a_jam():
+    s = importlib.util.spec_from_file_location("window_release", ROOT / "sim/windows/release.py"); X = importlib.util.module_from_spec(s); s.loader.exec_module(X); R = W.C["release"]
+    assert X.pull(R["wind"], max(R["friction"])) <= W.C["limits"]["force"] and all(n >= 2 for _, n in X.holds().values()) and min(X.shake()) >= 2 and X.way_left(True) >= W.C["limits"]["oval"][1]
+    assert abs(X.side_load(0) - (180 * 1.75 + 43)) < 1

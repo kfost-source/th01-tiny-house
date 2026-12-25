@@ -30,7 +30,7 @@ def box_kg_m(wide, deep):
 
 def kg(p, i=1):
     """Glass, frame, hardware."""
-    f = frame(p); g = area(pane(p)) * glass_kg_m2(p[2]); h = C["hardware_kg"].get(p[1], [0] * 3)[i]
+    f = frame(p); g = area(pane(p)) * glass_kg_m2(p[2]); h = C["hardware_kg"].get(p[1], [0] * 3)[i] + (C["release"]["kg"] if p[0].startswith("bed") else 0)
     if not own(p): return g, round_m(outer(p)) * f["kg_m"][i], h
     a, b = outer(p); s = 2 * (f["fixed"] + f["gap"])
     if p[1] == "own fixed": return g, round_m((a, b)) * (box_kg_m(f["sight"][0], f["deep"]) + f["extras_kg_m"][i]), h

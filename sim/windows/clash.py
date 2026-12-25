@@ -15,10 +15,10 @@ def box(x0, x1, y0, y1): return [(x0, y0), (x1, y0), (x1, y1), (x0, y1)]
 
 def scene(name):
     """What stands still and what turns; x from the hinge's edge of the hole, y outwards, 0 at the wall's outer face."""
-    w = OPENINGS[name][0]; still, turns = X.parts(w); strip = w - H["fixed_side"] - E["stop"]["over"]; b = E["bar"]["deep"]; near, far = (S["door_bar_end"],) * 2 if name == "rear door" else (w / 2, E["bar"]["far_end"]); edge = strip - S["free"]
-    turns["push bar and ribs"] = box(near, w - far, -T - b, -T); turns["flap, lifted"] = box(near, w - far, -T - b - S["flap"], -T); turns["latch with its pull"] = box(edge - S["wide"], edge, -T - S["deep"], -T)
+    w = OPENINGS[name][0]; still, turns = X.parts(w); strip = w - H["fixed_side"] - E["stop"]["over"]; b = E["bar"]["deep"]; near, far = (S["door_bar_end"],) * 2 if name == "rear door" else (w / 2, E["bar"]["far_end"]); deep = S["deep"] + (W.C["release"]["deeper"] if name == "bed" else 0); edge = strip - S["free"]
+    turns["push bar and ribs"] = box(near, w - far, -T - b, -T); turns["flap, lifted"] = box(near, w - far, -T - b - S["flap"], -T); turns["latch with its pull"] = box(edge - S["wide"], edge, -T - deep, -T)
     if name != "rear door": still["ladder's post"] = [(w + S["post"]["beside"] + r + r * np.cos(a), S["post"]["out"] + r * np.sin(a)) for r in [S["post"]["od"] / 2] for a in np.linspace(0, 2 * np.pi, 16, endpoint=False)]
-    still["strikers"] = box(strip - S["striker"], w - H["fixed_side"], -T - S["deep"], -T - E["stop"]["thick"]); return still, turns
+    still["strikers"] = box(strip - S["striker"], w - H["fixed_side"], -T - deep, -T - E["stop"]["thick"]); return still, turns
 
 
 def room(name, thing, other):
