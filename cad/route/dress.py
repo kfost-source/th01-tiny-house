@@ -8,7 +8,7 @@ import json, math, os, random, subprocess, sys
 from pathlib import Path
 SHORT = "TH-01 tiny house, draft. CONCEPT: do not build, live in or tow. No warranty. No Onshape copy exists yet. Bought parts are our own simplified drawings, not the makers' models; product names belong to their makers. License CERN-OHL-S 2.0. Source: https://github.com/kfost-source/th01-tiny-house"
 # blocks of the house draft that our groups replace, by part number without TH01- and revision
-REPLACED = {"kitchen": ["INT-KIT-20", "INT-STR-2005", "INT-STR-2008", "PWR-INV-2001"], "garden_fittings": ["GRW-LED-3301", "GRW-SHV-3", "GRW-SUN-3"], "living": ["INT-LNG-20"], "bed": ["INT-BED-2001", "INT-STR-2004"], "bath": ["BTH-", "INT-STR-2001", "INT-LIN-2001"]}
+REPLACED = {"kitchen": ["INT-KIT-20", "INT-STR-2005", "INT-STR-2008", "PWR-INV-2001"], "garden_fittings": ["GRW-LED-3301", "GRW-SHV-3", "GRW-SUN-3"], "living": ["INT-LNG-20"], "bed": ["INT-BED-2001", "INT-STR-2004"], "bath": ["BTH-", "INT-STR-2001", "INT-LIN-2001"], "stairs": ["INT-STP-2001"]}
 REPLACED["kitchen_garden"] = REPLACED["kitchen"] + REPLACED["garden_fittings"]
 
 
