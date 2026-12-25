@@ -14,7 +14,7 @@
 
 | Brief 8.8 asks | State | Missing |
 | --- | --- | --- |
-| Tagged source | No tag, no release | Tag `v0.1.0` after the points above; the Onshape version with the same name |
+| Tagged source | No tag, no release | Tag `v0.1.0` after the points above. **No Onshape copy before version 1.0.0** (owner, 2026-12-25); the release text says so, sentence in [release-licenses.md](release-licenses.md#the-onshape-copy-for-version-100) |
 | STEP files | Loose parts, joints, old frame, old layout | A house. Mark or leave out the old bumper-pull files |
 | PDF drawings | **None** | General arrangement, sections, one-line and pipe diagram as PDF |
 | Parts list | `bom/`, 33 of 44 lines with a price, about 26,600 dollars | The open lines; license and source of each |

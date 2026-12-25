@@ -770,7 +770,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 ## Licenses for the release (2026-12-25)
 
 - **Result:** the three licenses fit and can stay, with two additions: build guide and build plan also under the hardware license; programs that draw parts, with their helpers, under either license. **The owner said yes on 2026-12-25 (DEC-051); table, notices in programs and lists are changed.**
-- **The first release goes without Onshape** (coordinator, under the owner's standing word; the owner can change it). Upload nothing of the house to a free account: its terms give every reader wider rights than our license. SYS-012 stays not shown there, and the release page must say so.
+- **Onshape: a free public copy with version 1.0.0, nothing before, no test part either** (owner, 2026-12-25, DEC-051). Our licenses stay as they are; readers of that copy get wider rights. One design, the same in all three programs; every bought part is our own simplified drawing. `NOTICE.md` explains the different terms. Steps for the day: `reports/gate-4/release-licenses.md`. Open for the owner: two confirmations about the dosing machine's drawings. SYS-012 stays not shown for Onshape until then. Not settled: "non-commercial" is not explained in the terms, and the agreement for uploading by script is unread.
 - **Still to do:** FreeCAD files say "All rights reserved" (CAD thread). Texts carry no line of their own; `REUSE.toml` covers them until the open branches are joined.
 - **Unproven:** no lawyer was asked, license texts were read as summaries, pictures were not looked at one by one.
 - **Files:** `LICENSES/README.md`, `REUSE.toml`, `THIRD-PARTY.md`, `tools/license_check.py`, `reports/gate-4/release-licenses.md`.
@@ -794,6 +794,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Home state:** seven compared in `reports/gate-3/home-state.md`. None of the pages asks an engineer's stamp for a title. Colorado wants a bond of twice the value, Maine a maker's paper, Georgia gives no title.
 - **Next:** the owner says yes or no to sending the letter.
 - **Newest changes against the rules** (`reports/gate-3/changes-against-rules.md`): bed window bars doubtful; bare climate units at 1,998 mm miss the house rule for living spaces (2,032) by 34 mm, furniture below does not change that; guard bar fits with nothing to spare; clashes are the unlisted battery and the gas pipes where a rear lamp belongs. The main fuse now sits at each battery (457 mm allowed), but its place is not drawn and may be out of reach. Next: floor plan version 4 with the same list.
+- **R-410A wall units** (`reports/gate-3/refrigerant-r410a.md`, by reading, not reviewed): allowed federally if both halves were made or imported before 2025, no end date; New York no; Washington's texts disagree, plan as no; no ban found for California as an RV, Colorado and Oregon only secondhand.
 - **Files:** `reports/gate-3/floor-battery-rules.md`, `reports/gate-3/before-the-build.md`, `reports/gate-3/inspector-letter-draft.md`, `reports/gate-3/signatures.md`, `reports/gate-1/truck-and-licence.md`.
 
 ## Places to stand, and home wall batteries (2026-12-25)

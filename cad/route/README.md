@@ -6,7 +6,7 @@ Load the toolset, then:
 
 ```text
 python cad/route/build.py test_rig              build and check; about 1 to 2 minutes, most of it program start
-python cad/route/build.py test_rig --onshape    the same with the upload; needs an API key pair
+python cad/route/build.py test_rig --onshape    the same with the upload. Refuses before version 1.0.0
 python cad/route/prove.py                       plant faults in real files, show that each is caught
 python -m pytest tests/test_cad_route.py        the rules alone, seconds
 ```
@@ -38,5 +38,7 @@ A plain build writes only to `_scratch/cad/<model>/out` and checks the parts aga
 A budget line that is only partly drawn counts with its budget or its drawn mass, whichever is larger, so a half-finished model never looks light.
 
 ## Onshape
+
+**Nothing is uploaded before version 1.0.0, not even a test part** (owner, DEC-051). The program refuses unless the checkout is a release tag of 1.0.0 or later and `TH01_ONSHAPE_YES` holds that tag, set after the owner's yes. It does not yet write the safety status, the source and the license note into the document; do that before the first upload ([list for the day](../../reports/gate-4/release-licenses.md#the-onshape-copy-for-version-100)).
 
 Needs `ONSHAPE_ACCESS_KEY` and `ONSHAPE_SECRET_KEY` as environment variables. The owner makes the pair in an Onshape account (My account, API keys) with the rights to read and write documents. Never put keys in a file of this project. One run should cost about 13 of the 2,500 calls a year, however many parts there are (CALCULATED from the script, not run). **This part has never been run.** Interface points in Onshape are checked against real corners and hole centers, because loose points may not survive the import. Descriptions, materials and the other part properties are not carried to Onshape yet.
