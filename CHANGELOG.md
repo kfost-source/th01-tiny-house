@@ -2,6 +2,8 @@
 
 ## Unreleased, Concept stage
 
+- Tap water after a move (`reports/gate-2/water-after-a-move.md`): pipes stay full in mild weather, 3% peroxide for 24 hours after a frost drain. Paper only.
+- Plumbing on floor plan 2: kitchen pipes over the rear glass door with two more frost drains, rear dirty tank wider, heater jacket 500 mm wide, relief valve on the cold pipes (`reports/gate-2/plumbing.md`).
 - Handbook: on battery nobody sleeps in the house when frost is forecast; the battery limits of -10 and 0 °C are withdrawn. Card 10 says when not to set off.
 - Handbook read as a whole and corrected; new card 10 for the cab, swaying house and burst tyre; battery alarm at 30% on card 4; word list; ground panels stay packed. What would make one person enough on moving day (`reports/gate-4/one-person.md`). Loading plan with the newest window ladders.
 - Moving day on a clock, for two people and for one with a helper (`handbook/routines/10-moving-day-sheet.md`, `reports/gate-4/moving-day.md`, `sim/moving/`); the truck's rear axle checked with the whole load (`reports/gate-4/loading-plan.md`); what the hooks of the bed ladders must do (`escape-ladders.md`). On paper only.
