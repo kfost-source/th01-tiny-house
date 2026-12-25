@@ -1,0 +1,240 @@
+{
+ "sizes": {
+  "span": 1907,
+  "leaf": [
+   649,
+   1324
+  ],
+  "small": [
+   510,
+   1100
+  ],
+  "rear": [
+   263,
+   1410
+  ],
+  "entry": [
+   203,
+   1410
+  ],
+  "one_open": 609,
+  "two_open": 1258,
+  "skirt": [
+   1907,
+   455
+  ],
+  "low_opening_cm2": 1716
+ },
+ "panes": {
+  "tempered glass 4 mm": {
+   "kg": 62.3,
+   "usd": 1450.0,
+   "heat_mj": 0,
+   "leaf_kg": 8.591,
+   "checks": {
+    "mass": {
+     "on_lower_beam": 30.1,
+     "on_upper_beam": 15.1,
+     "all": 52.7
+    },
+    "stress": {
+     "lower beam, 3 g": 77.9,
+     "upper beam, 3 g": 39.1,
+     "post, 0.5 g sideways": 20.7,
+     "one post alone, 0.8 g along the house": 66.1
+    },
+    "sag_mm": {
+     "lower": 7.5,
+     "upper": 3.8
+    },
+    "reserve": {
+     "lower beam, 3 g": 1.4,
+     "upper beam, 3 g": 2.8,
+     "post, 0.5 g sideways": 5.3,
+     "one post alone, 0.8 g along the house": 1.7
+    },
+    "insert": {
+     "floor, pulled up, ceiling not helping": 1164.1,
+     "floor, along the house": 325.9,
+     "ceiling, along the house": 295.0,
+     "ceiling, sideways": 92.2
+    },
+    "latch_along_house": 101.1,
+    "lift_of_a_leaf": 379.2,
+    "push": {
+     "bow": 39.9,
+     "stile": 0,
+     "pane": 38.3
+    }
+   }
+  },
+  "tempered glass 3 mm": {
+   "kg": 55.2,
+   "usd": 1530.0,
+   "heat_mj": 0,
+   "leaf_kg": 7.238,
+   "checks": {
+    "mass": {
+     "on_lower_beam": 26.1,
+     "on_upper_beam": 15.1,
+     "all": 47.8
+    },
+    "stress": {
+     "lower beam, 3 g": 67.4,
+     "upper beam, 3 g": 39.1,
+     "post, 0.5 g sideways": 18.4,
+     "one post alone, 0.8 g along the house": 58.8
+    },
+    "sag_mm": {
+     "lower": 6.5,
+     "upper": 3.8
+    },
+    "reserve": {
+     "lower beam, 3 g": 1.6,
+     "upper beam, 3 g": 2.8,
+     "post, 0.5 g sideways": 6.0,
+     "one post alone, 0.8 g along the house": 1.9
+    },
+    "insert": {
+     "floor, pulled up, ceiling not helping": 1054.0,
+     "floor, along the house": 289.4,
+     "ceiling, along the house": 272.7,
+     "ceiling, sideways": 85.2
+    },
+    "latch_along_house": 85.2,
+    "lift_of_a_leaf": 319.5,
+    "push": {
+     "bow": 20.1,
+     "stile": 60.2,
+     "pane": 14.4
+    }
+   }
+  },
+  "polycarbonate 3 mm": {
+   "kg": 37.7,
+   "usd": 1590.0,
+   "heat_mj": 454,
+   "leaf_kg": 3.887,
+   "checks": {
+    "mass": {
+     "on_lower_beam": 16.0,
+     "on_upper_beam": 15.1,
+     "all": 36.3
+    },
+    "stress": {
+     "lower beam, 3 g": 41.4,
+     "upper beam, 3 g": 39.1,
+     "post, 0.5 g sideways": 13.3,
+     "one post alone, 0.8 g along the house": 42.7
+    },
+    "sag_mm": {
+     "lower": 4.0,
+     "upper": 3.8
+    },
+    "reserve": {
+     "lower beam, 3 g": 2.7,
+     "upper beam, 3 g": 2.8,
+     "post, 0.5 g sideways": 8.3,
+     "one post alone, 0.8 g along the house": 2.6
+    },
+    "insert": {
+     "floor, pulled up, ceiling not helping": 800.2,
+     "floor, along the house": 198.9,
+     "ceiling, along the house": 227.9,
+     "ceiling, sideways": 71.2
+    },
+    "latch_along_house": 45.8,
+    "lift_of_a_leaf": 171.6,
+    "push": {
+     "bow": 25.3,
+     "stile": 75.8,
+     "pane": 0.6
+    }
+   }
+  },
+  "polycarbonate 2 mm": {
+   "kg": 32.3,
+   "usd": 1480.0,
+   "heat_mj": 303,
+   "leaf_kg": 2.856,
+   "checks": {
+    "mass": {
+     "on_lower_beam": 12.9,
+     "on_upper_beam": 15.1,
+     "all": 32.7
+    },
+    "stress": {
+     "lower beam, 3 g": 33.4,
+     "upper beam, 3 g": 39.1,
+     "post, 0.5 g sideways": 11.8,
+     "one post alone, 0.8 g along the house": 37.7
+    },
+    "sag_mm": {
+     "lower": 3.2,
+     "upper": 3.8
+    },
+    "reserve": {
+     "lower beam, 3 g": 3.3,
+     "upper beam, 3 g": 2.8,
+     "post, 0.5 g sideways": 9.3,
+     "one post alone, 0.8 g along the house": 2.9
+    },
+    "insert": {
+     "floor, pulled up, ceiling not helping": 722.1,
+     "floor, along the house": 171.0,
+     "ceiling, along the house": 214.1,
+     "ceiling, sideways": 66.9
+    },
+    "latch_along_house": 33.6,
+    "lift_of_a_leaf": 126.1,
+    "push": {
+     "bow": 25.4,
+     "stile": 76.2,
+     "pane": 0.4
+    }
+   }
+  },
+  "ETFE film 0.2 mm in frames": {
+   "kg": 29.5,
+   "usd": 1250.0,
+   "heat_mj": 19,
+   "leaf_kg": 2.35,
+   "checks": {
+    "mass": {
+     "on_lower_beam": 11.4,
+     "on_upper_beam": 15.1,
+     "all": 30.4
+    },
+    "stress": {
+     "lower beam, 3 g": 29.5,
+     "upper beam, 3 g": 39.1,
+     "post, 0.5 g sideways": 10.6,
+     "one post alone, 0.8 g along the house": 34.0
+    },
+    "sag_mm": {
+     "lower": 2.8,
+     "upper": 3.8
+    },
+    "reserve": {
+     "lower beam, 3 g": 3.7,
+     "upper beam, 3 g": 2.8,
+     "post, 0.5 g sideways": 10.4,
+     "one post alone, 0.8 g along the house": 3.2
+    },
+    "insert": {
+     "floor, pulled up, ceiling not helping": 671.8,
+     "floor, along the house": 157.5,
+     "ceiling, along the house": 200.8,
+     "ceiling, sideways": 62.8
+    },
+    "latch_along_house": 27.7,
+    "lift_of_a_leaf": 103.7,
+    "film_pulls_frame": {
+     "stress": 38.5,
+     "bow": 2.4
+    }
+   }
+  }
+ },
+ "pane_m2": 4.07
+}

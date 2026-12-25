@@ -1,0 +1,16 @@
+{'span': 1907, 'leaf': [649, 1324], 'small': [510, 1100], 'rear': [263, 1410], 'entry': [203, 1410], 'one_open': 609, 'two_open': 1258, 'skirt': [1907, 455], 'low_opening_cm2': 1716}
+tempered glass 4 mm           62.3 kg, plan 30 | leaf 8.6 kg | burns 0 MJ | $1,450 | {'push': {'bow': 39.9, 'stile': 0, 'pane': 38.3}}
+tempered glass 3 mm           55.2 kg, plan 30 | leaf 7.2 kg | burns 0 MJ | $1,530 | {'push': {'bow': 20.1, 'stile': 60.2, 'pane': 14.4}}
+polycarbonate 3 mm            37.7 kg, plan 30 | leaf 3.9 kg | burns 454 MJ | $1,590 | {'push': {'bow': 25.3, 'stile': 75.8, 'pane': 0.6}}
+polycarbonate 2 mm            32.3 kg, plan 30 | leaf 2.9 kg | burns 303 MJ | $1,480 | {'push': {'bow': 25.4, 'stile': 76.2, 'pane': 0.4}}
+ETFE film 0.2 mm in frames    29.5 kg, plan 30 | leaf 2.4 kg | burns 19 MJ | $1,250 | {'film_pulls_frame': {'stress': 38.5, 'bow': 2.4}}
+
+chosen: polycarbonate 2 mm
+   mass: {'on_lower_beam': 12.9, 'on_upper_beam': 15.1, 'all': 32.7}
+   stress: {'lower beam, 3 g': 33.4, 'upper beam, 3 g': 39.1, 'post, 0.5 g sideways': 11.8, 'one post alone, 0.8 g along the house': 37.7}
+   sag_mm: {'lower': 3.2, 'upper': 3.8}
+   reserve: {'lower beam, 3 g': 3.3, 'upper beam, 3 g': 2.8, 'post, 0.5 g sideways': 9.3, 'one post alone, 0.8 g along the house': 2.9}
+   insert: {'floor, pulled up, ceiling not helping': 722.1, 'floor, along the house': 171.0, 'ceiling, along the house': 214.1, 'ceiling, sideways': 66.9}
+   latch_along_house: 33.6
+   lift_of_a_leaf: 126.1
+   push: {'bow': 25.4, 'stile': 76.2, 'pane': 0.4}
