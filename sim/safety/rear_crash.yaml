@@ -9,4 +9,4 @@ guard_j: 20000                # SOURCED G1: work it must take within the first 1
 wall_m: 0.137                 # CALCULATED by the reviewer from the plans: from the inside of the rear wall to the outer rear edge
 room_m: {"63 mm": 0.063, "200 mm": 0.200, "346 mm": 0.346, "1.14 m": 1.140}
 sources:
-  G1: "FMVSS 223 test procedure. https://www.nhtsa.gov/sites/nhtsa.gov/files/2023-12/TP-223-01.pdf"
+  G1: "49 CFR 571.223, S5.2.1(c) 350,000 N and S5.2.2(a)(1) 20,000 J, https://www.law.cornell.edu/cfr/text/49/571.223 ; test procedure https://www.nhtsa.gov/sites/nhtsa.gov/files/2023-12/TP-223-01.pdf"

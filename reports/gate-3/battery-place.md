@@ -29,6 +29,12 @@
 
 CALCULATED with layout's `battery_places.py` by the reviewer; the outer rear edge is 137 mm further. The newest chassis weights are not in it.
 
+**With a guard behind the rail ends** (trailer thread, 2026-12-25: about 250 mm, both trailers that much longer) the box is about **596 mm** from the outer edge in the gooseneck at 5.67 m and about **1.39 m** in the bumper-pull at 7.93 m. Both axle places hold for strength, says that thread; the frame's life is being worked out again.
+
+- **For the crash alone the gooseneck at 5.67 m is then acceptable to us on paper,** well past the 300 mm line, as long as the guard is really built. The 63 mm place would come to about 450 mm, but we still advise against it: once the guard's 125 mm are used up, almost nothing is left before the box.
+- **The proven speed does not change:** 25 and 20 km/h, because the guard's work is what the rule asks, not its length.
+- **What decides now is the fire barrier under table and aisle,** the same in both houses.
+
 **How much crash that takes** (`sim/safety/rear_crash.py`, CALCULATED; standing truck and house of 8.7 t, half the work goes into the striker's front, ASSUMED):
 
 - **A guard that just meets the truck trailer rule is used up at 25 km/h (car of 2 t), 20 (pickup, 3.5 t) or 12 km/h (truck, 36 t).** Beyond that nothing is proven.
@@ -42,7 +48,7 @@ CALCULATED with layout's `battery_places.py` by the reviewer; the outer rear edg
 No rule found is written for a house battery in a trailer. We borrow:
 
 - **300 mm:** the UN rule for electric cars lets a battery pass by a simple crush test only if it sits at least 300 mm ahead of the vehicle's outer rear edge and 420 mm behind the front; nearer to the rear, its maker must prove it separately ([UN R100](https://www.mlit.go.jp/jidosha/un/UN_R100.pdf), 6.4.2). For cars and vans, not trailers.
-- **Guard:** from a rated weight of 10,000 lb (4,536 kg) trailers need a rear guard. It must stand 50 kN at single points and 350 kN spread out, take up 20 kJ within 125 mm, and sit 560 mm or less above the road ([test procedure](https://www.nhtsa.gov/sites/nhtsa.gov/files/2023-12/TP-223-01.pdf)). "Temporary living quarters" are exempt ([rule](https://www.law.cornell.edu/cfr/text/49/571.224)). Whether this house counts as that: the legal thread's open point. **It guards people in cars from sliding under, not batteries.**
+- **Guard:** from a rated weight of 10,000 lb (4,536 kg) trailers need a rear guard. It must stand 50 kN at single points and 350 kN spread out, take up 20 kJ within 125 mm, and sit 560 mm or less above the road ([49 CFR 571.223](https://www.law.cornell.edu/cfr/text/49/571.223): forces in S5.2.1, the 20,000 J in S5.2.2(a)(1), the height in S5.2.2(a)(2); also in the [test procedure](https://www.nhtsa.gov/sites/nhtsa.gov/files/2023-12/TP-223-01.pdf)). A guard that stands more than 700 kN need not show the 20 kJ (S5.2.2(b)). "Temporary living quarters" are exempt ([rule](https://www.law.cornell.edu/cfr/text/49/571.224)). Whether this house counts as that: the legal thread's open point. **It guards people in cars from sliding under, not batteries.**
 - **After a crash test, electric vehicles up to 4,536 kg and heavy electric school buses must show no fire for one hour** ([US rule of 2024](https://www.govinfo.gov/content/pkg/FR-2024-12-20/pdf/2024-28707.pdf)). A fair target for our box.
 - **RV low-voltage standard:** batteries fastened and protected against damage; lithium systems listed. No crash test was found in it ([ANSI/RVIA LV, 2020, stored copy](https://ia801909.us.archive.org/9/items/ansi-rvia-lv-standard-for-low-voltage-systems-in-conversion-and-recreational-vechicles/ANSI%20RVIA%20LV%20-%20Standard%20for%20Low%20Voltage%20Systems%20in%20Conversion%20and%20Recreational%20Vechicles.pdf)).
 
