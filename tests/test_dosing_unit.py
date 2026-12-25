@@ -14,7 +14,7 @@ pytestmark = pytest.mark.skipif(not shutil.which("g++") or not (Path(NDM) / "sim
 @pytest.fixture(scope="module")
 def results(tmp_path_factory):
     exe = tmp_path_factory.mktemp("dosing") / "cases"
-    subprocess.run(["g++", "-std=c++11", "-O2", "-w", f"-I{NDM}/core", f"-I{NDM}/sim", str(ROOT / "sim/interfaces/dosing_cases.cpp"), "-o", str(exe), "-pthread"], check=True)
+    subprocess.run(["g++", "-std=c++11", "-D_USE_MATH_DEFINES", "-O2", "-w", f"-I{NDM}/core", f"-I{NDM}/sim", str(ROOT / "sim/interfaces/dosing_cases.cpp"), "-o", str(exe), "-pthread"], check=True)
     run = lambda k: subprocess.run([str(exe), str(k)], capture_output=True, text=True, check=True).stdout
     with ThreadPoolExecutor(4) as pool: text = "".join(pool.map(run, range(13, 21)))
     out = {}
