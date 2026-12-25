@@ -3,6 +3,7 @@
 ## Unreleased, Concept stage
 
 - **Correction, safety:** nobody sleeps in the house when the forecast low is under -20 °C, also not on shore power. The exception named in an earlier entry below was wrong and is withdrawn after climate's review.
+- Battery box cooling compared (`reports/gate-2/battery-cooling.md`, `sim/battery-cooling/`): a small liquid loop to the rooms with a cold floor under the packs, about 13.5 kg, on open conditions. Corrected: with the packs' real losses it does not hold 40 °C as drawn. Lower tray ribs cut the heat leaks (drawing). Hot switch sheets read. Nothing in the shared numbers changed.
 - Control system concept (DEC-025): `software/control/`, `sim/controls/`, `reports/gate-1/controls.md`. Hard-wired safety, six small controllers, server on top; tested against a simulated house with single faults. New hazards HZ-60 and HZ-61. SYS-003 and SYS-009 are not fully met.
 - What holds the roof panels (DEC-044, provisional): wind factor 1.7 instead of a guessed 1.4, 15 glass-fibre strips under each panel, glue and a net of wires (`reports/gate-2/roof-panel-mounts.md`, `sim/roof-mounts/`). SAF-08 stays not shown.
 - Towing range study (VT-06), corrected after a separate review: `sim/range/`, `reports/gate-2/towing-range.md`, `tests/test_towing_range.py`. On an ordinary day about 130 km with a 170 kWh electric pickup, 520 km with a diesel (examples). Weight does not separate the two trailers; drag might. Shared numbers unchanged.

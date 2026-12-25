@@ -9,6 +9,19 @@
 - **Open:** the wires as second fixing are an idea; heat growth and cell drawing of the panel; the maker's yes; pull tests to failure; the wind at the nose.
 - **Checked:** by a separate reviewer twice, 12 and 8 findings, the design changed both times; the last version was not reviewed again.
 - **Files:** `reports/gate-2/roof-panel-mounts.md`, `sim/roof-mounts/`, `tests/test_roof_mounts.py`. **Next:** a flow simulation of the nose; shell draws the strips; VT-07 for skylight, dish, screens and ground panels.
+## Battery box cooling, draft (2026-12-25)
+
+- **For the box under the floor only.** That place is on hold because of the blast of battery gas (fire barrier study). The hot switch findings stay in use.
+- **Withdrawn: "the loop holds it below 40 °C".** The packs' own heat was counted too low (14 W). With 1% of the energy lost in the packs each way the box reaches 41 °C in the week, 42.5 in the hard case. All its temperatures are too low.
+- **Result, on paper, six packs:** without cooling the box behind the wheels reaches 46.5 °C in a Phoenix heat wave and cannot charge all week. **A small liquid loop to the rooms, with tubes under the packs' metal floor, and lower tray ribs** hold it at 37 °C, 39 in the hard case, with 45 mm of foam on the sides and 30 below. About 13.5 kg (the earlier 9 was too low) and $600, all ASSUMED.
+- **Lower ribs with foam over them** are the cheapest step: 1.2 °C for 0.3 kg. 60 mm of foam gives 2.9 °C for 6.6 kg and does not fit as drawn.
+- **Open conditions:** hot switches: no sheet read promises a mechanical switch exact enough; none may open above 42 °C; rooms at 30 °C or less; a fire engineer's yes to two tubes through the fire barrier; packs that touch the cold floor. SAF-02 is not met when the loop or the room unit dies.
+- **Fallback:** compressor cooler, 13 to 20 kg, no longer clearly heavier.
+- **Files:** `reports/gate-2/battery-cooling.md`, `reports/gate-2/battery-box-leaks.svg`, `sim/battery-cooling/`, `tests/test_battery_cooling.py`.
+- **Unproven:** every heat path, weight and price; no part chosen. Not in `params/th01.yaml`; the weight list has 8 kg.
+- **Checked:** three rounds by separate reviewers, 34 findings, worked in. Corrections after the third were not reviewed.
+- **Next:** electrical picks switches; layout decides the foam; trailer checks the tray between the rails; digital twin with the new loop; bench test.
+
 ## Which test and design stand behind each rule (2026-12-25)
 
 - **Result:** 0 of 68 requirements have passed their virtual test, and no real test has started. 22 have at least a design, a numbered virtual test and a planned real test; for 14 of these the virtual test already misses its limit. 7 rules have no test of any kind, 12 no planned real test, 37 nothing designed or no file that names them. The page lists them, worst first.
@@ -46,6 +59,7 @@
 - **Dropped:** a pipe that leads the gas outdoors. Wind of 3 to 6 m/s, frost or thinned gas stop it.
 - **Unproven:** frost on the seal, shaking, fire, joints outdoors (the maker must confirm), drains and cable tubes. About 13 kg and $1,320, in no list yet.
 - **Files:** `reports/gate-2/refrigerant-sleeves.md`, `climate/sleeves/`, `decisions/DEC-035.md`, `tests/test_sleeves.py`. Reviewed once; the slots came later.
+
 
 
 ## First build plan, service jobs and set-up time (2026-12-25)
