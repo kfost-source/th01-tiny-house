@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Shared numbers, revision 12: the shorter gooseneck of 7.4 m, six roof panels, likely weight 5,369 kg, planned hitch load 1,080 kg (provisional). `limits.tongue_fraction_max` is gone: sway sets no upper share, `layout.tongue_load` has the highest load. The 8.6 m gooseneck is frozen in `reports/gate-1/params-gooseneck-8600.yaml`.
 - **New safety rule: nobody sleeps while the diesel heater runs** until a tracer gas test on the finished house has passed, because its exhaust can climb the wall into the bed's air intake (SYS-006, SAF-22, SAF-23, labels 8 and 13, DEC-017). At night the two climate units heat; if both fail in frost, people get up and leave.
 - The owner chose the shorter gooseneck (DEC-036) and the mild weight plan (DEC-040). New rule SAF-47 on network and updates. Safety rules after it: self-closing bed door, two different frost stops at the battery, no sleeping there under -20 °C, on shore power either, roof work from a railed platform, raw shoots, airing on arrival. SYS-013 recorded as not met. What counts as the test is written for seven rules that had none. Shared numbers unchanged.
 - **Correction, safety:** nobody sleeps in the house when the forecast low is under -20 °C, also not on shore power. The exception named in an earlier entry below was wrong and is withdrawn after climate's review.

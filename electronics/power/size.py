@@ -10,7 +10,7 @@ import argparse, json, math, os, sys
 from pathlib import Path
 import yaml
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parent.parent
-P = yaml.safe_load(open(os.environ.get("TH01_PARAMS", ROOT / "params/th01.yaml"), encoding="utf-8"))
+P = yaml.safe_load(open(os.environ.get("TH01_PARAMS", ROOT / "reports/gate-1/params-gooseneck-8600.yaml"), encoding="utf-8"))
 C = yaml.safe_load(open(HERE / "system.yaml", encoding="utf-8"))
 HOT = C["hot_water_kwh"] - P["energy_full"]["hot_water"]["value"]       # kWh/day the house model does not know yet; its small warming effect is left out
 for _e in ("energy_full", "energy_winter"): P[_e]["hot_water"]["value"] = C["hot_water_kwh"]

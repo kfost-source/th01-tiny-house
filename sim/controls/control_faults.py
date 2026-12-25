@@ -112,7 +112,8 @@ DEMANDS = {
 # one untrue condition for every line of the departure list
 UNTRUE = {f"{k} not so": (lambda h, k=k: h.is_so.__setitem__(k, False)) for k in (*L.LATCHES, *(x for x in L.STATES if x not in ("heater_cold", "water_shut")))}
 UNTRUE.update({"100 kg over the cap": lambda h: setattr(h, "cargo", H.CAP + 100 - h.mass()), "100 kg over, 150 kg loaded since the ticket": lambda h: (setattr(h, "cargo", H.CAP + 100 - h.mass()), setattr(h, "ticket", H.EMPTY_KG + h.cargo - 150)),
-                   "hitch too light": lambda h: setattr(h, "pin_share", .14), "hitch too heavy": lambda h: setattr(h, "pin_share", .26), "truck too weak": lambda h: setattr(h, "payload", 900.0), "burner still hot": lambda h: setattr(h, "hot", 1e5),
+                   "hitch too light": lambda h: setattr(h, "pin_share", .14), "hitch just too light": lambda h: setattr(h, "pin_share", .187), "hitch too heavy": lambda h: setattr(h, "pin_share", .26), "hitch just too heavy": lambda h: setattr(h, "pin_share", 1230 / h.mass()), "truck too weak": lambda h: setattr(h, "payload", 900.0), "truck too weak only with its load": lambda h: setattr(h, "payload", 1700.0),
+                   "27 L in the waste tank": lambda h: h.level.update(waste=27 / H.TANK["waste"], garden=0, fresh=0), "burner still hot": lambda h: setattr(h, "hot", 1e5),
                    **{f"{k} tank full": (lambda h, k=k: h.level.__setitem__(k, .95)) for k in L.TANKS}, UNTRUE_BY_HAND: lambda h: (setattr(h, "confirm", ()), h.nvm["TRV"].update(by_hand=[]), h.nvm["PNL"].update(by_hand=[]))})
 
 
@@ -137,7 +138,7 @@ def one(job):
 
 
 def trip(**k):
-    h = H.House(knob="TRAVEL", people=0, **k); h.level = {"fresh": .15, "grey": 0, "waste": 0, "garden": 25 / H.TANK["garden"]}; h.confirm = L.BY_HAND; return h
+    h = H.House(knob="TRAVEL", people=0, **k); h.level = {"fresh": .01, "grey": 0, "waste": 0, "garden": 25 / H.TANK["garden"]}; h.confirm = L.BY_HAND; return h
 
 
 def travel_signal(k): return k.endswith(("_yes", "_no")) or k.startswith(("load_l", "load_r", "load_p", "lvl_", "low_", "ticket", "truck", "km_h", "knob"))
@@ -190,7 +191,7 @@ def story(job):
         def tell(x):
             note(x)
             for a in x.bus.d.get("trv_alarm", ([], 0))[0]: said.append((x.now, a))
-        h.run(1800, 5, tell); h.knob = "TRAVEL"; h.level = {"fresh": .15, "grey": 0, "waste": 0, "garden": 25 / H.TANK["garden"]}; h.run(300, 5, tell); steps_ok = [not h.act["ready"]]     # nobody has confirmed yet
+        h.run(1800, 5, tell); h.knob = "TRAVEL"; h.level = {"fresh": .01, "grey": 0, "waste": 0, "garden": 25 / H.TANK["garden"]}; h.run(300, 5, tell); steps_ok = [not h.act["ready"]]     # nobody has confirmed yet
         h.confirm = L.BY_HAND; h.run(60, 5, tell); steps_ok.append(h.act["ready"]); h.km_h = 88; h.run(3600, 5, tell); steps_ok.append(not said); h.is_so["panel_rack_a"] = False; h.run(10, 5, tell); steps_ok.append(bool(said) and "panel rack a" in said[-1][1])
         h.km_h = 0; h.is_so["panel_rack_a"] = True; h.run(600, 5, tell); h.km_h = 88; h.run(3 * 3600, 5, tell); h.km_h = 0; h.confirm = (); h.level.update(fresh=.8, garden=.8); h.knob = "ARRIVAL"; h.people = 2; h.leak = {"bath": .2}; h.faults["hidden_leak"] = True; h.run(300, 5, tell); steps_ok.append(not h.act["water"])
         h.leak = {}; h.btn["water"] = True; h.run(10, 5, tell); h.btn = {}; h.run(1200, 5, tell); steps_ok.append(h.act["water"]); h.knob = "HOME"; h.run(7200, 5, tell); steps_ok.append(h.t_room > 18); seen.add(f"steps as expected: {sum(steps_ok)} of {len(steps_ok)}")

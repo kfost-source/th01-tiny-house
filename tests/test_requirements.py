@@ -58,7 +58,7 @@ def test_gaps_are_caught():
 
 def test_weight_limit_agrees_with_the_shared_numbers():
     p = load(); s = reqs()["SYS-001"]; assert f"{p['limits']['loaded_mass']['value']:,} kg (12,500 lb)" in s["STATEMENT"]
-    ready = sum(v["value"] for k in ("mass_budget", "load_budget") for v in p[k].values()); assert f"shared numbers still add up to {ready:,} kg" in s["STANDING"]
+    ready = sum(v["value"] for k in ("mass_budget", "load_budget") for v in p[k].values()); assert f"shared numbers add up to {ready:,} kg" in s["STANDING"]
     assert f"{p['chassis']['design_mass']['value']:,} kg" in reqs()["SAF-06"]["STANDING"]
 
 

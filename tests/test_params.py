@@ -38,10 +38,10 @@ def test_first_budget_matches_the_brief():
 
 
 def test_live_masses_add_up_and_stay_under_the_cap():
-    # chassis 1563, shell 1017, raised part 42, windows 383, battery 324, solar 194, wiring 178, climate 170, water 154, bathroom 74, garden 340,
-    # interior 352, automation 35, safety 52, rear guard 35, small items 283; then travel water 27 and cargo 150. The likely weight of the mild plan, DEC-040
+    # chassis 1549, shell 1017, raised part 48, windows 352, battery 362, solar 197, wiring 178, climate 164, water 162, bathroom 74, garden 340,
+    # interior 344, automation 42, safety 53, rear guard 35, small items 275; then travel water 27 and cargo 150. The likely weight of the mild plan, DEC-040
     p = load(); s = lambda k: sum(v["value"] for v in p[k].values())
-    assert s("mass_budget") == 5196 and s("mass_budget") + s("load_budget") == 5373 <= p["limits"]["loaded_mass"]["value"]
+    assert s("mass_budget") == 5192 and s("mass_budget") + s("load_budget") == 5369 <= p["limits"]["loaded_mass"]["value"]
 
 
 def test_weight_limit_is_12500_lb_and_the_drawn_frame_is_only_good_for_less():
@@ -74,3 +74,8 @@ def test_live_energy_and_water_match_the_moisture_and_water_studies():
     p = load(); w = p["water"]       # 28.4 in the moisture study, then hot water from 0.9 to 2.2 (DEC-023)
     assert round(sum(v["value"] for v in p["energy_full"].values()) * 1.09, 1) == 29.9 and round(sum(v["value"] for v in load_bumper_pull()["energy_full"].values()) * 1.09, 1) == 28.4
     assert sum(w[k]["value"] for k in ("shower", "sinks", "drinking", "plants_net", "toilet", "cleaning")) + 1 == 65.5     # 1 L rinse; 5 L more for the gravity toilet than the moisture study counted
+
+
+@pytest.mark.parametrize("change", [lambda p: p["limits"]["tongue_fraction_min"].update(shown_min=.17), lambda p: p["layout"]["tongue_load"].update(shown_max=1300)])
+def test_a_shown_limit_softer_than_the_true_one_is_caught(change):
+    p = copy.deepcopy(load()); change(p); assert any("softer" in e for e in check(p)[0])

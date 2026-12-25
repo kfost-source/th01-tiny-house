@@ -93,7 +93,7 @@ load_right_rear,sensor,load cell at that axle mount,TRV PNL,kg,0..2000,1,not rea
 ticket_kg,entry,last public scale ticket less tank water,TRV PNL,kg,,,not ready
 ticket_age_days,entry,age of that ticket,TRV PNL,days,,,not ready; also after 90 days
 truck_payload_kg,entry,payload on the door sticker of the truck,TRV PNL,kg,,,not ready
-truck_people_kg,entry,people and things in the truck,TRV PNL,kg,,,not ready
+truck_people_kg,entry,people in the truck and things beyond the loading plan; the plan's own 350 kg are taken off by the check,TRV PNL,kg,,,not ready
 {latch}_yes and {latch}_no,sensor,two-way contact on each of 12 latches; the READY loop has a contact of its own,TRV PNL,yes/no,,1,both the same: contact broken and not ready
 {state}_yes and {state}_no,sensor,"two-way contacts: jacks up, panels stowed, shore off, heater cold, dosing machine empty, water shut, breakaway battery, tyres; the loop has its own for the first three",TRV PNL,yes/no,,1,both the same: contact broken and not ready
 btn_water,button,water reset,WTR PNL relay,pressed,,1,only the moment of pressing counts
