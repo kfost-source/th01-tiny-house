@@ -9,7 +9,7 @@
 | Joints | Welded or clamped flanges with flat seals. No push-fit, no flexible hose except one short metal bellows between module and frame | ASSUMED |
 | Bends | Four at most, radius 120 mm or more, no T-piece except the tray's branch | ASSUMED |
 | Slope | Falls 20 mm a metre **away from the module** to the foot of the rear wall: 46 mm over 2.3 m | CALCULATED |
-| Second way out | **None.** Nothing opens under the floor. The tray's membrane leads into its own half's duct; a blocked duct has no relief, so nobody sleeps aboard until it is clear | Coordinator's rule |
+| Second way out | **None under the floor.** The pack thread has since drawn an emergency mouth on the riser at 3.6 m behind a 4 kPa membrane (`floor-pack.md`); by its own page that mouth is over the poison mark at a bed window. It helps only against a block above it. The tray's membrane leads into its own half's duct; a blocked duct has no relief, so nobody sleeps aboard until it is clear | Coordinator's rule |
 | Drain | At that lowest point, a **screw cap, no float valve:** it holds the duct's pressure and cannot stick open. Emptied monthly and before frost | ASSUMED. Replaces the float in the vent page |
 | Hold | Clamps every 0.5 m to the frame, none to the floor panel; 20 mm of air to foam, cables and tanks | ASSUMED; heat on neighbours not calculated |
 | Riser | Outside on the rear wall, one near each rear corner, clear of glass door, lamps and the legal width | Layout must confirm |
