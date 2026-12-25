@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
 """What holds the head of the garden front's rear post under the skylight's hole (floor plan 5)?   python garden/front_head.py
-Uses the space frame of interior/front/combined.py unchanged, with plan 5's places and one or two rails in place of the ceiling at the rear post.
+Uses the space frame of interior/front/combined.py as it was before its own rail (garden/front-before-rail), with plan 5's places and one or two rails in place of the ceiling at the rear post.
 "A" runs along the house to the ceiling behind the hole, "B" across to the sun wall. Hand model, nothing built. See reports/gate-3/garden-front-head.md. About a minute."""
 import itertools
 import sys
@@ -9,8 +9,8 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "interior/front"))
-import combined as M                                                            # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "garden/front-before-rail"))
+import combined_before_rail as M                                                       # noqa: E402
 
 C, K = M.C, M.K
 PLAN5 = ((C["place"], "x", [1562, 3188]),                                       # outer faces of the two posts, floor plan 5 fffbbb7e

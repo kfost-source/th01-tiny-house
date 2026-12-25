@@ -1,6 +1,6 @@
 # What holds the garden front's rear post under the skylight
 
-2026-12-25, for floor plan 5 (`gate2/interior-short` fffbbb7e). CALCULATED with the small space frame of `interior/front/combined.py` at the new places; `python garden/front_head.py`. Trial status, nothing built.
+2026-12-25, for floor plan 5 (`gate2/interior-short` fffbbb7e). CALCULATED with the small space frame of `interior/front/combined.py`, as it was before it got its own rail (kept in `garden/front-before-rail/`), at the new places; `python garden/front_head.py`. Trial status, nothing built.
 
 **Result: two light rails from the post's head. A runs along the house to the ceiling behind the skylight, as floor plan 5 draws it. B is new and runs across to the sun wall. Together they hold as well as a ceiling would, also with one floor bolt gone or the front post's head loose: at least 1.74 times to yield, where 1.5 is asked. A alone depends on its end plate not turning.**
 

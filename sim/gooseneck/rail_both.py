@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""The aluminium rail as thin plates of the shorter gooseneck, with the plates that compare.py puts in its weight. SIMULATED, sections ASSUMED.
+"""The aluminium rail as thin plates of the shorter gooseneck, with the plates that compare_necks.py puts in its weight. SIMULATED, sections ASSUMED.
 Run with the toolset loaded and ccx on the path:  python sim/gooseneck/rail_both.py     writes rail_both.txt"""
 from concurrent.futures import ThreadPoolExecutor
 import neck_frame as N, compare as K, rail_local as R

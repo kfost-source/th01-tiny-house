@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """The chosen gooseneck, the same one 1 m shorter, and the bumper-pull with the 8.0 m body: the same frame checks at 5,670 kg and the same way of counting chassis weight. SIMULATED from ASSUMED sections and weights.
-Run with the toolset loaded:  python sim/gooseneck/compare.py     writes compare.txt. House weights without chassis come from the weight study."""
+Run with the toolset loaded:  python sim/gooseneck/compare_necks.py     writes compare.txt. House weights without chassis come from the weight study."""
 import csv, copy, json, sys
 import numpy as np
 from scipy.stats import norm
