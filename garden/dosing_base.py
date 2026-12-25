@@ -54,7 +54,7 @@ def lift(rise=1 / 6, friction=.15, screw=.012):
 
 # Holds that do not share a bolt (SAF-08: one of them open). Room measure of floor plan 3, mm: x from the front wall, y from the sun wall, z from the floor. All of it moves with the machine
 BARS, SHOE_X, SHOE_Z, LEG_Y = (3671, 4577), ((3671, 3801), (4447, 4577)), (238, 488), 640
-PLATE, POST = dict(x=(3520, 3770), y=(570, 920), allows=8.1), dict(x=3619, y=825, pull=5.2)   # shell's 250 x 350 x 8 mm floor plate, SIMULATED there, kN; the glass front's rear post on it, kN (interfaces/fixing-points)
+PLATE, POST = dict(x=(3520, 3770), y=(570, 920), allows=8.1), dict(x=(3570, 3668), y=825, pull=2.5)   # shell's 250 x 350 x 8 mm floor plate, SIMULATED there, kN; the glass front's rear post on it, both bolts at once, kN (a reader's run of interior/front/combined.py)
 # g, SAF-08 as settled 2026-12-25: each alone at full value, and all together at 60%; gravity always acts
 ALONE = [(0, 0, 3.0), (0, 0, -3.0), (.8, 0, 0), (-.5, 0, 0), (0, .5, 0), (0, -.5, 0)]; TOGETHER = [(.6 * x, .6 * y, .6 * z) for x, y, z in product((.8, -.5), (.5, -.5), (3, -3))]
 WEIGHT = lambda C: [(x, y, z - g) for x, y, z in C for g in ((1,) if z < 0 else (1, 1 / SF))]      # gravity that helps is not multiplied by the factor 1.5
@@ -94,7 +94,7 @@ def wall_bolt(name, shoe_x=SHOE_X, shoe_z=SHOE_Z):
     return float(W)
 
 
-HOLD = [("Platform under the wheels, over the wheel cover, as in the first version", (2 * 1.0 + 3 * .6 + 3 * .13) * t), ("Two end bars of 0.60 m, steel 40 x 12 mm", 2 * .6 * .04 * .012 * 7850), ("Eight tongues 20 x 33 mm with a screw drive for each bar", 8 * .11 + .6), ("Two legs of 0.36 m with braces, tube 1 1/2 in", 2 * (.36 + .5) * t), ("Two foot plates of steel, 120 x 80 x 8 mm", 2 * .12 * .08 * .008 * 7850), ("Angle on the wall, 50 x 50 x 4 mm, 1.0 m", 1.04), ("Eight floor and wall inserts with plates", 8 * .09), ("Leak tray of 1.6 mm HDPE, rim 30 mm", (1.0 * .61 + 2 * 1.61 * .03) * rack.LINER)]
+HOLD = [("Platform under the wheels, over the wheel cover, as in the first version", (2 * 1.0 + 3 * .6 + 3 * .13) * t), ("Two end bars of 0.60 m, steel 40 x 12 mm", 2 * .6 * .04 * .012 * 7850), ("Eight tongues 20 x 33 mm with a screw drive for each bar", 8 * .11 + .6), ("Two legs of 0.36 m with braces, tube 1 1/2 in", 2 * (.36 + .5) * t), ("Diagonal between the two legs", 1.0 * t), ("Two foot plates of steel, 120 x 80 x 8 mm", 2 * .12 * .08 * .008 * 7850), ("Angle on the wall, 50 x 50 x 4 mm, 1.0 m", 1.04), ("Eight floor and wall inserts with plates", 8 * .09), ("Leak tray of 1.6 mm HDPE, rim 30 mm", (1.0 * .61 + 2 * 1.61 * .03) * rack.LINER)]
 
 
 def hold_kg(): return 1.12 * sum(k for _, k in HOLD)

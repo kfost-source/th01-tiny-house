@@ -1,8 +1,8 @@
 # One drawing of the floor plates under the garden
 
-2026-12-25. `python garden/floor_points.py` checks and draws. CALCULATED; places from plumbing (gate2/quick-drain 4ae34c8b and its corrections), interfaces and the garden. No separate reader yet.
+2026-12-25. `python garden/floor_points.py` checks and draws. CALCULATED; places from plumbing (gate2/quick-drain 4ae34c8b and its corrections), interfaces and the garden. One separate reader, six findings, worked in, not read again.
 
-**Result: single plates do not fit, seven shared ones do.** As single plates, those of drinking tank, treatment vessels and garden feet overlap or lie only millimetres apart, and plates 10 mm apart hold just 1.55 kN each. Shared, every bolt has 25 mm to its plate's edge, plates stand 40 mm apart or more, and no plate meets a pipe or the wheel cover.
+**Result: single plates do not fit, seven shared ones and one small one do.** As single plates, those of drinking tank, treatment vessels and garden feet overlap or lie only millimetres apart, and plates 10 mm apart hold just 1.55 kN each. Shared, every bolt has 25 mm to its plate's edge, plates stand 40 mm apart or more, and no plate meets a pipe or the wheel cover.
 
 ![Floor plates from above](floor-under-garden.svg)
 
@@ -12,18 +12,34 @@
 | B | 1,990 to 2,340, 555 to 805 | narrow garden tank, garden foot, drinking tank | 5.8 / 8.1 |
 | C | 2,625 to 2,825, 260 to 460 | drinking tank | 3.5 / 3.6 |
 | D | 2,570 to 2,820, 530 to 880 | drinking tank, glass front's middle foot | 4.2 / 8.1 |
-| E | 3,140 to 3,490, 255 to 505 | drinking tank, treatment vessels | 6.6 / 8.1 |
+| E | 3,140 to 3,490, 265 to 515 | drinking tank, treatment vessels | 6.6 / 8.1 |
 | F | 3,110 to 3,460, 555 to 805 | drinking tank, vessels, garden foot | **7.7 / 8.1** |
-| G | 3,520 to 3,770, 570 to 920 | dosing machine's front foot, glass front's rear post | **7.7 / 8.1** |
+| G | 3,520 to 3,770, 570 to 920 | dosing machine's front foot, glass front's rear post | 5.0 / 8.1 |
+| H | 3,561 to 3,681, 270 to 520 | side wall 1, two bolts | 0.3 / 3.6 |
 
 - **What moved:** only the narrow garden tank's rings, to x 2,020 and 2,062. At 2,110 one stood on the garden foot's bolt.
-- **C to G lie wholly or partly over the battery** (x 2,540 to 3,760): blind bolts only, nothing goes through the floor.
+- **Side wall 1:** its second floor bolt moves from y 500 to 460, or its plate would stand 10 mm from G.
+- **C to H lie wholly or partly over the battery** (x 2,540 to 3,760): blind bolts only, nothing goes through the floor.
 
 ## For shell to check
 
-- **8.1 kN is shell's value for one load on one long plate.** Here two or three loads pull at different places, some near an edge. F and G first.
+- **8.1 kN is shell's value for one load on one long plate.** Here two or three loads pull at different places, some near an edge. F first.
 - Whether 40 mm between plates is enough. Only 10 mm has a number.
 - C has 0.1 kN to spare. A long plate fits there too.
+
+## Loads along the floor
+
+They come on top of the pulls and are in no number of the table. With factor 1.5, CALCULATED:
+
+| | Along the road, kN | Across, kN |
+| --- | --- | --- |
+| Drinking tank, 219 kg, all six points together | 2.6 | 1.6 |
+| Narrow garden tank, 51 kg | 0.6 | 0.4 |
+| Dosing machine, front foot | 1.3 | 0.7 |
+| Glass front, rear post | 0.6 | not summed here |
+| Treatment vessels | not given | not given |
+
+**Straps across the narrow garden tank do not stop it sliding along the road.** It needs stops at both ends; plumbing draws them.
 
 ## Not in it
 

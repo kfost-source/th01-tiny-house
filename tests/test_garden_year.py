@@ -197,7 +197,7 @@ def test_food_safety_plan_agrees_with_itself():
 
 
 def test_floor_under_the_garden():
-    sys.path.insert(0, str(ROOT / "garden")); import floor_points as F, dosing_base as B; text = (ROOT / "reports/gate-3/floor-under-garden.md").read_text(encoding="utf-8")
-    assert not F.faults() and F.draw() == F.OUT.read_text(encoding="utf-8") and (F.P[-1][1:3], F.P[-1][3:5]) == (B.PLATE["x"], B.PLATE["y"])
-    assert next(f for w, f, _ in F.P[-1][5] if "dosing" in w) == pytest.approx(max(B.feet(k)[1] for k in list(B.CASES)[:3]), abs=.02)
+    sys.path.insert(0, str(ROOT / "garden")); import floor_points as F, dosing_base as B; G = next(p for p in F.P if p[0] == "G"); text = (ROOT / "reports/gate-3/floor-under-garden.md").read_text(encoding="utf-8")
+    assert not F.faults() and F.draw() == F.OUT.read_text(encoding="utf-8") and (G[1:3], G[3:5]) == (B.PLATE["x"], B.PLATE["y"])
+    assert next(f for w, f, _ in G[5] if "dosing" in w) == pytest.approx(max(B.feet(k)[1] for k in list(B.CASES)[:3]), abs=.02)
     for p in F.P: assert any(x.startswith(f"| {p[0]} |") and f"{F.load(p):.1f}" in x and f"{p[1]:,} to {p[2]:,}, {p[3]} to {p[4]}" in x for x in text.splitlines()), p[0]
