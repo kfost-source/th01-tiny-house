@@ -31,7 +31,7 @@ Made by `python bom/whole_house.py` from `candidates.yaml`. Read on public pages
 | E-10 | make the roof panels dead | [Tigo TS4-X-F, 509-340612-2501, newer and larger](https://sunwatts.com/rapid-shutdown-fire-safety-module-tigo-ts4-x-f/) | 80 V, 20 A, 800 W | 0.52 | $80 | out of stock | misses something | the same doubt about our controller |
 | E-06 | charge from the truck | [Victron Orion-Tr Smart 12/48-8, the same part](https://powerwerx.com/victron-energy-ori124838120-orion-tr-smart-1248-8a-380w-isolated-dc-charger) | isolated, 8 A, -20 to 55 °C | 1.8 | $219.30 | in stock at Powerwerx | meets what was read, a point open | not below -20 °C. The Orion XS ends at 35 V and is no substitute |
 
-## Heat, moisture and water study
+## Climate study
 
 | Line | Needed for | Product | What was read | Weight, kg | Price | Stock | Fits? | Doubt |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -97,7 +97,7 @@ Made by `python bom/whole_house.py` from `candidates.yaml`. Read on public pages
 | T-02 | anti-lock for the house brakes | [Lippert ABS kit 2021017577 with its brakes, hubs and sensors](https://hitchexpo.com/product/lippert-trailer-anti-lock-braking-system-abs-2021017577) | 1 to 3 axles, electric drum brakes, sold to anyone |  | $576.99, about $1,900 for two axles (CALCULATED) | in stock | misses something | made for Lippert axles; none found in our width. The shop page hardly says what is in the box. Weight not found |
 | T-02 | anti-lock for the house brakes | [Dexter Tow Assist, control unit K58-203 with harness K58-350](https://www.dextergroup.com/user_area/content_media/raw/pb438TowAssist.pdf) | 7,000 to 8,000 lb, electric brakes only |  | not found; brakes and hubs about $2,258 | not read | misses something | fits the axles that can be cut to our width, but the control unit goes to trailer builders only. No anti-lock when the trailer breaks away |
 
-## Heat, moisture and water study
+## Water study
 
 | Line | Needed for | Product | What was read | Weight, kg | Price | Stock | Fits? | Doubt |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

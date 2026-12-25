@@ -120,8 +120,8 @@ def page():
           "| Lines | What | Found | Weight list has | Difference, kg | What to do | Owner |", "| --- | --- | --- | --- | --- | --- | --- |"]
     o += [f"| {', '.join(x['ids'])} | {x['what']} | {x['found']} | {x['listed']} | {'open' if x['kg'] == 'null' else format(float(x['kg']), '+g')} | {x['todo']} | {names[x['owner']]} |"
           for x in d["weight"]]
-    o += ["", f"The settled rows add up to {sum(known):+.0f} kg (CALCULATED). **This is not a change to the house's weight:** "
-          "**The weight study has taken most of these changes in since that version; it finds about +2 kg left where this list first had -20.** With six packs under the floor, barrier and cooling alone bring 56 to 86 kg back; with two outdoor units the battery brings 35 to 57.", "",
+    o += ["", f"The settled rows add up to {sum(known):+.0f} kg (CALCULATED). **This is not a change to the house's weight.** "
+          "The weight study has taken most of these changes in since that version; it finds about +2 kg left where this list first had -20. With six packs under the floor, barrier and cooling alone bring 56 to 86 kg back; with two outdoor units the battery brings 35 to 57.", "",
           "| Lines | What | Found | Cost file has | What to do | Owner |", "| --- | --- | --- | --- | --- | --- |"]
     o += [f"| {', '.join(x['ids'])} | {x['what']} | {x['found']} | {x['listed']} | {x['todo']} | {names[x['owner']]} |" for x in d["price"]]
     o += ["", "## 4. The whole list", ""]

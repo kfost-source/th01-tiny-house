@@ -4,9 +4,9 @@
 # n: pieces. kg: each. counted: kg for the whole line in the newest weight list. gone: what the page read said about stock or sale. link: where the price was read, or the sheet when there is no price
 owners:
   electrical: Electrical design
-  climate: Heat, moisture and water study
+  climate: Climate study
   plumbing: Plumbing
-  water: Heat, moisture and water study
+  water: Water study
   interior: Interior materials and lighting
   layout: Layout
   shell: Shell
