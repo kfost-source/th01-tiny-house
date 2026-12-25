@@ -193,19 +193,20 @@ Not covered: brakes that fade or build up slowly, downhill, bumps, a truck with 
 
 **Rule for driving, provisional.** These are the steps of a second person who checked the runs. The author's looser table left no room for a gust stronger than the forecast.
 
-| Forecast gust | Straight, at most | Bends, at most* | Lightest wheel keeps: straight / bend |
-| --- | --- | --- | --- |
-| Up to 6 m/s (13 mph) | 55 mph | 40 mph | 26 / 8% |
-| 6 to 8 m/s (18 mph) | 50 mph | 30 mph | 8 / 8% |
-| 8 to 9 m/s (20 mph) | 45 mph | 25 mph | 8 / 8% |
-| 9 to 10 m/s (22 mph) | 40 mph | 25 mph and 15 mph under the sign (0.10 g) | 12 / 14% |
-| 10 to 12 m/s (27 mph), only to reach shelter | 30 mph | 15 mph** | 17% / 3% at 20 mph |
-| Over 12 m/s | do not tow | | |
+| Forecast gust | Straight, at most | Bends, at most* | Street corners | Lightest wheel keeps: straight / bend |
+| --- | --- | --- | --- | --- |
+| Up to 6 m/s (13 mph) | 55 mph | 40 mph | 10 mph | 26 / 8% |
+| 6 to 8 m/s (18 mph) | 50 mph | 30 mph | 10 mph | 8 / 8% |
+| 8 to 9 m/s (20 mph) | 45 mph | 25 mph | 10 mph | 8 / 8% |
+| 9 to 10 m/s (22 mph) | 40 mph | 25 mph and 15 mph under the sign (0.10 g) | 8 mph | 12 / 14% |
+| 10 to 12 m/s (27 mph), only to reach shelter | 30 mph | **10 mph** | **5 mph**, not run | 17% / not run at 10 mph; 4.5% at 15 mph and 0.10 g |
+| Over 12 m/s | do not tow | | | |
 
-The figures stack: several troubles at once, a gust 1.3 times the forecast, and a road that slopes 2% the wrong way (`wind_steps.py slope`). The slope was added after the second reading and made three rows slower in bends. \* Also always 10 mph under the yellow sign. \** Not run; 20 mph in a 0.10 g bend leaves 3%. The higher of forecast and measured gust counts. The factor 1.3 is ASSUMED and has no source yet.
+The figures stack: several troubles at once, a gust 1.3 times the forecast, and a road that slopes 2% the wrong way, on straights too (`wind_steps.py slope`; `wind_rule` holds the older, looser bends). About 3% more slope would use up the rows with 8%. \* Also always 10 mph under the yellow sign; at a sign of 15 mph drive 5. The higher of forecast and measured gust counts. The factor 1.3 is ASSUMED and has no source yet.
 
 - **Do not set off** when gusts over 10 m/s (22 mph) are forecast. **On bridges, high banks and passes** drive by the next stricter row.
-- **Bends without a sign, ramps and street corners** need their own low speed: 0.15 g is a radius of 275, 122 and 85 m at 45, 30 and 25 mph. A street corner of 15 m reaches it at about 10 mph.
+- **A bend without a sign: at least 10 mph under the legal limit, and never over the row's bend speed.** That speed alone is not enough in a tight bend: 40 mph at 0.21 g in the first row leaves nothing. 0.15 g is a radius of 217, 122 and 85 m at 40, 30 and 25 mph.
+- **Street corners tip the house in the last row at 10 mph:** 15 m of radius is 0.136 g, and with several troubles the model rolls over; at 8 mph 6% is left. In the 10 m/s row it is 9% at 10 mph and 23% at 8 (reviewer's runs).
 - **Not covered:** two full gusts in step, and a lorry passing at the same time.
 - **What helps** (`side_wind_aids`): weight in the middle and a wider track. The track 165 mm wider with centred weight is worth about 2 m/s. 100 kg moved lower, 100 kg of ballast or a full low tank bring half a metre per second at most.
 - **Lane:** a slow driver can leave the lane before a wheel lifts: 1.34 m off the line at 55 mph in 9 m/s, a middle one 0.49 m, with 0.55 m of room (reviewer's runs).
@@ -307,6 +308,7 @@ The study's 0.20 g covers the neck and overlap. The rail over the front axle see
 8. The same reviewer found the burst tyre's 20% too mild, the comparison of drivers in a sway unfair, and a better answer to a dead brake. All taken over.
 9. A second person checked the corrected wind runs with their own model, written before reading the results. Force, signs and the worst direction hold. **The author's wind table was too loose:** no allowance for a gust above the forecast. Their stricter steps became the rule.
 10. A third reading with hand sums (`reports/gate-2/sway-second-reading.md`) found the balance rule wrong for added parts, too little left in three wind rows once the road slopes, no reserve for leftover water, and lifting figures that held only for a centred house. All changed here.
+11. A separate reader ran the corrected wind table (120 runs). It holds up to 10 m/s, straight and in bends, and the added 0.02 g is a fair stand-in for the slope, within 0.6 points. The shelter row, street corners and bends without a sign were too fast and are slower now.
 **Not reviewed:** the balance rule's kg m figures, the packing sum, the battery study cases, the runs on leftover water, track and tyre, and this text.
 
 ## Limits
