@@ -95,10 +95,12 @@ The unit's underside is at 1,998 mm, 34 less than our own rule for walkways. **A
 | --- | --- |
 | Daily minute | **Climate unit off**, gas sensor healthy and quiet. Once gas fans at the unit are built, tested and seen running, the unit may stay on |
 | Monthly cleaning, hoses, anything with a cover open that needs no power | **Machine unplugged** from outside the gas area. Both climate units off, gas fans seen running, sensor quiet, glass door open. No flame, no power tool |
-| Monthly calibration, **with power** | Both climate units off, sensor quiet, **gas fans at the units seen running,** glass door open. Covers shut except where the probes come out; plugs stay in. The 3% warning cuts the machine's power from outside the gas area by itself, nobody switches it off by hand |
+| Monthly calibration and safety test, weekly look at the probes (15 minutes), **with power** | Both climate units off, sensor quiet, **gas fans at the units seen running,** glass door open. Covers shut except where the probes come out; plugs stay in. The 3% warning cuts the machine's power from outside the gas area by itself, nobody switches it off by hand |
 | No gas fans, or one that stands still | No calibration and no cleaning there. The climate units are not filled or used without them |
 | At the 3% warning | Out by the front door |
 | Always | No seat. Padded lower edge. People over about 1.95 m stoop |
+
+`garden-care.md` counts 90 minutes a month for calibration, safety test and cleaning together. Split it: in frost at most 15 minutes at a time, then the units warm the house again; in summer in the cool of the morning.
 
 **Why calibration may have power:** a unit that is off still holds its 0.49 kg. With 110 L/s drawn past it, a one-minute leak gives 24% of the burnable limit in the stream and about 32% with what is already in the room, perhaps 45% in its middle: under the limit where it can burn, though over the 25% of SAF-25 (CALCULATED, not tested; leaks faster than half a minute are not covered). Without the fans nearly pure gas falls from the shelf top toward the machine, and one spark would do.
 
