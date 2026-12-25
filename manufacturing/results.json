@@ -1,0 +1,533 @@
+{
+ "helpers": [
+  142,
+  15
+ ],
+ "own_hours": [
+  1337,
+  2417,
+  4258
+ ],
+ "paid_hours": [
+  351,
+  669,
+  1254
+ ],
+ "working_days": [
+  307,
+  421,
+  615
+ ],
+ "months": [
+  14.2,
+  19.4,
+  28.4
+ ],
+ "longest_chain_days": 353,
+ "modules": {
+  "house": {
+   "own": [
+    1033,
+    1862,
+    3262
+   ],
+   "paid": [
+    340,
+    645,
+    1208
+   ]
+  },
+  "garden": {
+   "own": [
+    112,
+    204,
+    355
+   ],
+   "paid": [
+    2,
+    5,
+    10
+   ]
+  },
+  "dosing": {
+   "own": [
+    56,
+    101,
+    181
+   ],
+   "paid": [
+    1,
+    3,
+    6
+   ]
+  },
+  "controls": {
+   "own": [
+    136,
+    250,
+    460
+   ],
+   "paid": [
+    8,
+    16,
+    30
+   ]
+  }
+ },
+ "cost": {
+  "parts": [
+   193400,
+   234700,
+   282300
+  ],
+  "shipping, tax, forgotten things": [
+   37600,
+   64200,
+   101000
+  ],
+  "paid professionals": [
+   61700,
+   94900,
+   139500
+  ],
+  "workshop rent": [
+   35600,
+   48400,
+   64800
+  ],
+  "all bills": [
+   335100,
+   443000,
+   578800
+  ],
+  "builders' own hours, if they were paid": [
+   96500,
+   160100,
+   251500
+  ]
+ },
+ "share": {
+  "owners": {
+   "parts and materials": 181900,
+   "chassis": 31500,
+   "tools and jigs": 14300,
+   "tests and reviews": 36300,
+   "licensed trades": 66000,
+   "hall rent": 49000,
+   "shipping and tax": 25700,
+   "reserve": 38400,
+   "builders": 0
+  },
+  "paid": {
+   "parts and materials": 182200,
+   "chassis": 31500,
+   "tools and jigs": 14300,
+   "tests and reviews": 36300,
+   "licensed trades": 65900,
+   "hall rent": 49000,
+   "shipping and tax": 25800,
+   "reserve": 38800,
+   "builders": 161500
+  },
+  "owners_total": [
+   335100,
+   443000,
+   578800
+  ],
+  "paid_total": [
+   439800,
+   605500,
+   818200
+  ],
+  "no_hall": [
+   296900,
+   394500,
+   517500
+  ],
+  "guesses": [
+   [
+    "Things forgotten so far",
+    44200
+   ],
+   [
+    "Paid: electrician",
+    34000
+   ],
+   [
+    "Paid: trailer engineer",
+    29300
+   ],
+   [
+    "Hall rent",
+    29200
+   ],
+   [
+    "Shipping and tax",
+    23300
+   ]
+  ]
+ },
+ "panel_area_m2": 77.3,
+ "panels": [
+  [
+   21600,
+   31600,
+   49900
+  ],
+  [
+   18300,
+   28300,
+   45800
+  ]
+ ],
+ "lines": [
+  [
+   "Parts already priced in the parts list, without lamps and controls",
+   "house",
+   [
+    20300,
+    22600,
+    29400
+   ],
+   "SOURCED"
+  ],
+  [
+   "Lamps already priced",
+   "garden",
+   [
+    1500,
+    1600,
+    2300
+   ],
+   "SOURCED"
+  ],
+  [
+   "Controllers, server, dish, already priced",
+   "controls",
+   [
+    1200,
+    1400,
+    1800
+   ],
+   "SOURCED"
+  ],
+  [
+   "14 solar panels",
+   "house",
+   [
+    4500,
+    6200,
+    9500
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Parts in the list without a price",
+   "house",
+   [
+    3500,
+    5800,
+    9000
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Frame metal, plates and bolts",
+   "house",
+   [
+    11000,
+    18000,
+    33000
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Axles, brakes, wheels, lamps",
+   "house",
+   [
+    3200,
+    6000,
+    10000
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Anti-lock for the brakes",
+   "house",
+   [
+    700,
+    1600,
+    3500
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Coupler, chains, legs, jacks, neck prop",
+   "house",
+   [
+    1300,
+    2500,
+    4600
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Flat body panels, bought cut to size",
+   "house",
+   [
+    21600,
+    31600,
+    49900
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Angles, patches, glue, inserts, wheel covers, curb",
+   "house",
+   [
+    3000,
+    5500,
+    10000
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Windows and skylight",
+   "house",
+   [
+    14000,
+    20600,
+    32700
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Door, outside screens, gutters",
+   "house",
+   [
+    3000,
+    5500,
+    11000
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Tanks made to size, pipes, fittings, sensors",
+   "house",
+   [
+    2500,
+    4500,
+    8000
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Cables, breakers, switches, ducts",
+   "house",
+   [
+    4000,
+    7000,
+    12000
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Battery box, power bay, fire barriers",
+   "house",
+   [
+    1800,
+    3500,
+    7000
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Air ducts, fans, dampers, line sets",
+   "house",
+   [
+    1000,
+    2000,
+    4000
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Kitchen, bath, furniture, linings, bed",
+   "house",
+   [
+    8000,
+    15000,
+    30000
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Extinguishers, more alarms, anchors, straps, panel store",
+   "house",
+   [
+    1200,
+    2500,
+    5000
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Racks, trays, pumps, garden front, mushroom boxes",
+   "garden",
+   [
+    3500,
+    6500,
+    13000
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Nutrient Dosing Machine",
+   "dosing",
+   [
+    13000,
+    18400,
+    26000
+   ],
+   "SOURCED"
+  ],
+  [
+   "Dosing bay, tray, mounts, level unit, first chemicals",
+   "dosing",
+   [
+    500,
+    1100,
+    2500
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Sensors, load cells, relays, boxes, test board",
+   "controls",
+   [
+    2500,
+    5000,
+    10000
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Jigs",
+   "house",
+   [
+    2500,
+    5000,
+    9000
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Tools bought or hired, glue and paint supplies",
+   "house",
+   [
+    4000,
+    8000,
+    15000
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Test pieces, cold box, laboratory",
+   "house",
+   [
+    1200,
+    3000,
+    7000
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Outside weld inspector with dye test",
+   "chassis",
+   [
+    300,
+    700,
+    1500
+   ],
+   "ASSUMED"
+  ],
+  [
+   "Inspection label, plate, title, carrier to the scale",
+   "house",
+   [
+    700,
+    1800,
+    5000
+   ],
+   "ASSUMED"
+  ]
+ ],
+ "alone": {
+  "garden": {
+   "parts": [
+    6900,
+    9200,
+    12400
+   ],
+   "shipping, tax, forgotten things": [
+    1400,
+    2500,
+    4200
+   ],
+   "all bills": [
+    8400,
+    11800,
+    16500
+   ],
+   "builders' own hours, if they were paid": [
+    8100,
+    13400,
+    20900
+   ]
+  },
+  "dosing": {
+   "parts": [
+    16700,
+    20400,
+    24500
+   ],
+   "shipping, tax, forgotten things": [
+    3400,
+    5600,
+    8600
+   ],
+   "all bills": [
+    20300,
+    26000,
+    32700
+   ],
+   "builders' own hours, if they were paid": [
+    4100,
+    6700,
+    10600
+   ]
+  },
+  "controls": {
+   "parts": [
+    5300,
+    7100,
+    9600
+   ],
+   "shipping, tax, forgotten things": [
+    1100,
+    1900,
+    3300
+   ],
+   "all bills": [
+    6400,
+    9100,
+    12700
+   ],
+   "builders' own hours, if they were paid": [
+    10000,
+    16900,
+    26800
+   ]
+  }
+ }
+}

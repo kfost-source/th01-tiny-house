@@ -1,0 +1,121 @@
+# Made by manufacturing/plan.py
+hand:
+    Name: "Common hand tools"
+    Description: "Common shop tool. Any good make."
+torque:
+    Name: "Torque wrenches, 5 to 300 N·m, with a calibration paper"
+    Description: "Common shop tool. Any good make."
+drill:
+    Name: "Drill, step drills, reamers and a clamp-on drill guide"
+    Description: "Common shop tool. Any good make."
+magdrill:
+    Name: "Mag drill or drill guide with clamps (aluminium is not magnetic: clamp it)"
+    Description: "Common shop tool. Any good make."
+saw:
+    Name: "Cold saw or band saw for metal"
+    Description: "Common shop tool. Any good make."
+router:
+    Name: "Router with track, or a CNC cutting service, and a vacuum on the cutter"
+    Description: "Common shop tool. Any good make."
+welding:
+    Name: "Welding set and dye penetrant kit"
+    Description: "Common shop tool. Any good make."
+hoist:
+    Name: "Gantry or two chain hoists, 1,000 kg, with a rated spreader beam"
+    Description: "Common shop tool. Any good make."
+jacks:
+    Name: "Four bottle jacks, 5 t each, and a trolley jack"
+    Description: "Common shop tool. Any good make."
+loadcells:
+    Name: "Eight load cells, 2,500 kg or more each, checked with a known weight"
+    Description: "Common shop tool. Any good make."
+vacuum:
+    Name: "Vacuum pump, bag film and gauge"
+    Description: "Common shop tool. Any good make."
+roller:
+    Name: "Glue roller, notched spreader, scales and a timer"
+    Description: "Common shop tool. Any good make."
+pullgauge:
+    Name: "Pull tester for inserts and glue"
+    Description: "Common shop tool. Any good make."
+laser:
+    Name: "Line laser, long tape, and a string line"
+    Description: "Common shop tool. Any good make."
+meter:
+    Name: "Multimeter, insulation tester and earth resistance meter"
+    Description: "Common shop tool. Any good make."
+dcclamp:
+    Name: "DC clamp meter"
+    Description: "Common shop tool. Any good make."
+crimper:
+    Name: "Crimp tools matched to the lugs, with dies"
+    Description: "Common shop tool. Any good make."
+gfci:
+    Name: "Outlet and ground-fault tester"
+    Description: "Common shop tool. Any good make."
+pressure:
+    Name: "Water pressure pump with gauge"
+    Description: "Common shop tool. Any good make."
+airgauge:
+    Name: "Low-pressure gauge and air pump for drains"
+    Description: "Common shop tool. Any good make."
+flowmeter:
+    Name: "Air flow hood or vane meter"
+    Description: "Common shop tool. Any good make."
+blower:
+    Name: "Blower door or a calibrated fan"
+    Description: "Common shop tool. Any good make."
+co:
+    Name: "Carbon monoxide and carbon dioxide meters with a log"
+    Description: "Common shop tool. Any good make."
+irocam:
+    Name: "Infrared camera"
+    Description: "Common shop tool. Any good make."
+lux:
+    Name: "Light meter"
+    Description: "Common shop tool. Any good make."
+ppe_glue:
+    Name: "Gloves, eye protection, and a breathing mask as the glue's safety sheet asks"
+    Description: "Common shop tool. Any good make."
+ppe_dust:
+    Name: "P100 mask, sleeves and goggles for cutting glass fibre"
+    Description: "Common shop tool. Any good make."
+bench24:
+    Name: "24 V bench supply with current limit"
+    Description: "Common shop tool. Any good make."
+laptop:
+    Name: "Laptop with the project's test programs"
+    Description: "Common shop tool. Any good make."
+J1:
+    Name: "Level build stands"
+    Description: "Six steel stands under the rails carry the house until the axles go on, with a load cell in each. Two more stands hold the neck under the risers until its own two front legs take over in step S11, with a cell under each. How good: Tops level within 2 mm over the whole length. Each stand and cell rated for the worst uneven load the engineer finds, 2,500 kg or more."
+J2:
+    Name: "Frame squaring fixture"
+    Description: "Stops on the floor or on two straight beams hold the rails parallel while bolts are set. How good: Diagonals within 3 mm, rails straight within 2 mm."
+J3:
+    Name: "Neck weld fixture"
+    Description: "Holds neck beams, risers and pin plate while they are welded, with room to turn them. How good: Pin centre within 3 mm of the frame's middle line."
+J4:
+    Name: "Flat glue table with vacuum bag"
+    Description: "Presses skins and foam together. Needed only if the panels are made at home. How good: Flat within 1 mm in any 2 m. At least 2.6 x 8.2 m, or panels are made in halves with a joint that is not designed yet."
+J5:
+    Name: "Cutting templates for windows and door"
+    Description: "One rounded template for each opening, made from the released drawing. How good: Within 1 mm. Corner radius as drawn."
+J6:
+    Name: "Insert drilling block"
+    Description: "Sets depth and angle of every blind insert, so that none reaches the outer skin. How good: Depth stop within 0.5 mm. Try it on scrap first."
+J7:
+    Name: "Wall props and corner clamps"
+    Description: "Hold walls upright while the angles cure. How good: Upright within 2 mm over the height. At least two props a wall."
+J8:
+    Name: "Axle hanger drill template"
+    Description: "Steel plate with hardened bushes, clamped on the rail web, one for left and right. How good: Hole places within 0.3 mm. Position is set after the weighing, never before."
+J9:
+    Name: "Glue strip spacers"
+    Description: "Hard rubber blocks that keep the elastic strip 5 mm thick. How good: 5.0 mm within 0.3 mm."
+J10:
+    Name: "Wet bench for the garden"
+    Description: "A frame with the garden's real outside size, a drain pan and lamps, to run the garden before the house exists. How good: Same bolt places as the house."
+J11:
+    Name: "Controls test board"
+    Description: "Switches, dials and lamps in place of the real sensors, valves and fans. How good: Every signal of ICD-07 can be made wrong by hand."

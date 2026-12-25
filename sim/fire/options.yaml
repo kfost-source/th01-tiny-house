@@ -1,0 +1,98 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inputs of sim/fire/options.py. Rooms, fires, limits and people come from inputs.yaml. Seconds, metres, kilograms, US dollars, watts.
+# Every group has a label and a source. Three levels: kind (the first study's own case), middle, harsh. The report headlines middle and harsh.
+levels:
+  kind:   {fire_height: 1.0, head: 0.0, faster: 0, soot: 0.038, pre: 20, climb: 10, exit_climb: 7.6, ladder: 0.3, crawl: 0.50, lag_now: 20, lag_new: 10, leak: 0.0010, flap: 5,  door_shuts: 5, house_leak: 0.02, bed_mix: 1.0, mist_on: 40}
+  middle: {fire_height: 0.5, head: 0.5, faster: 0, soot: 0.038, pre: 20, climb: 10, exit_climb: 7.6, ladder: 0.3, crawl: 0.50, lag_now: 20, lag_new: 10, leak: 0.0030, flap: 15, door_shuts: 10, house_leak: 0.02, bed_mix: 1.0, mist_on: 75}
+  harsh:  {fire_height: 0.0, head: 1.0, faster: 1, soot: 0.038, pre: 40, climb: 12.3, exit_climb: 10.6, ladder: 0.15, crawl: 0.46, lag_now: 50, lag_new: 20, leak: 0.0075, flap: 25, door_shuts: 20, house_leak: 0.01, bed_mix: 0.5, mist_on: 106}
+level_notes:
+  fire_height: "ASSUMED. Share of the height drawn in inputs.yaml; 0 = at the floor. A bed fire always stays at the mattress"
+  head: "ASSUMED. 0 = low, a third up the opening; 1 = sitting up in bed, 0.95 above the mattress (1.55 in the bumper-pull, 2.21 in the gooseneck)"
+  faster: "ASSUMED. Growth classes faster than inputs.yaml: medium becomes fast, fast becomes ultrafast"
+  pre: "s from alarm to moving. 20 ASSUMED as before; 35 s median SOURCED O6, plus 5 to rouse the partner"
+  climb: "s for each person through a window. 10 ASSUMED as before; 12.3 MEASURED by others in a dark bus, sill 1.83 m above the road, SOURCED O5 (whole test, one window)"
+  exit_climb: "s for each through an outward door at mattress height. 7.6 and 10.6 SOURCED O5 (window held open by another person, and not); that a small door does as well is ASSUMED"
+  lag_now: "s from smoke at the ceiling to the alarm. ASSUMED; 50 stands for an alarm that is not in the room of the fire: SOURCED O1, 24 to 45 s later for ionization, 18 to 39 for photoelectric"
+  lag_new: "ASSUMED, an alarm in every room and bay, all linked. No test of this exact set found"
+  leak: "m2 round the shut door. SOURCED O2 to O3, turned into an area by options.py: smoke seal and tight threshold about 5 cm2, a tested smoke door about 13, seals but an open threshold 53 to 74. A door that shook on the road for years: not found"
+  flap: "s from the alarm until the 100 cm2 flap is shut. SOURCED O4: spring return under 25 s, under 60 s at -30 C. 5 and 15 ASSUMED"
+  door_shuts: "s from the alarm until a door that stands open has swung shut. ASSUMED"
+  bed_mix: "ASSUMED. Share of the bed space that the leaked smoke fills; 0.5 = it stays in the upper half, where a sitting head is"
+  mist_on: "s after ignition. SOURCED O7 (detector 38 to 43), O8 (51 to 106)"
+sitting: 0.95            # ASSUMED, eyes above the mattress
+air_gap: 0.010           # m2, SAF-14
+flow: 0.65               # ASSUMED, flow through cracks
+door:                    # clear opening of the door that closes the bed space, m. CALCULATED from the drafts in inputs.yaml
+  gooseneck: {width: 0.508, height: 1.377, partition_m2: 2.25}
+  bumper:    {width: 0.600, height: 2.000, partition_m2: 0}          # its bed wall is already in the parts list, 18 kg
+door_lasts: 420          # s after ignition. SOURCED O9, a hollow door in a furnace test: 7 minutes. The sum counts nothing beyond it
+exit: {height: 0.81, width: 0.66}      # SOURCED O10, cut-out of a trailer door 26 x 32 inches. SYS-011 wants 610 x 432 mm
+slow_bed: {growth: slow, cap: 525}     # SOURCED S16 of inputs.yaml (cap); slow growth ASSUMED
+bed_box: {gooseneck: [2.450, 2.146, 2.03, 1.53], bumper: [2.130, 2.146, 2.03, 1.53]}     # bed space length, width; mattress length, width. Drafts
+air:                     # SAF-14 and sim/interfaces/safety_first.py
+  fan_pressure: 40       # Pa a small supply fan can hold. ASSUMED
+mist_acts: {kind: [kitchen, entrance], middle: [entrance], harsh: []}      # ASSUMED: where the mist stops the growth. Not inside boxes, not on lithium cells (O21); hood mist on oil put out 1 of 3 fires (O22)
+mist: {flow: 5.7, bar: 90, minutes: 10, efficiency: 0.65}      # SOURCED O8; O11 for 10 minutes; efficiency ASSUMED
+house_pump: {flow: 5.7, bar: 2, tank: 200}                     # design figures of the house, ASSUMED
+sprinkler: {flow: 38, minutes: 10, bar: 0.5}                   # SOURCED O12, mobile homes, 380 L. 0.5 bar: not used, not stated there
+tested_room: {area: 13.4, flow: 30.3}                          # SOURCED O7
+co2: {awake: 0.0104, asleep: 0.007}                            # L/s for two people, from safety_first.py
+
+door_kinds:              # crack area when new: m3/h per metre at 25 Pa round head and jambs / at the threshold; or cm2. Worn = twice that, ASSUMED: no test of a door shaken on the road found. hot = area at 200 C over area at room heat: 2.88 from O29, whose hot flow is printed as scfm, standard air; the same factor ASSUMED for the other sealed doors
+  hinged, seals all round:              {head_jambs: 3.0,  threshold: 3.0, hot: 2.88,  source: "limit asked of smoke doors, O27; a tested new one stayed under 0.7, O28"}
+  sliding, seals all round:             {head_jambs: 6.4,  threshold: 6.4, hot: 2.88, source: "one sealed wooden sliding door, 1.22 x 2.13 m, UL 1784 test, new: 43 m3/h at room heat, 98 standard m3/h at 200 C, O29. Divided by its 6.7 m edge, and that per metre used for our size, ASSUMED"}
+  swings both ways, 3 mm at the floor:  {head_jambs: 3.0,  gap_mm: 3.0,    hot: 2.88,  source: "head and jambs as the hinged one; at the floor the widest gap O27 allows. O27: head and floor are harder to seal because of the pivots. No tested figure found"}
+  sliding, no seals, 5 mm all round:    {gap_all_mm: 5.0,  hot: 1.0,  source: "ASSUMED, a plain barn door"}
+parts:   # name: kg for gooseneck and bumper, $ of the priced parts only, W while acting, W standing by. null = not found
+  alarms:      {kg: [2.0, 2.0],   usd: 486, w: 0,    idle: 0,   note: "five linked alarms at 0.39 kg (O13), $97.19 each (O14, a sister model). The 25 kg 'alarms' line of the parts list may already hold them"}
+  gas sensor:  {kg: [2.0, 2.0],   usd: null, w: 7.1, idle: 5.3, note: "air-sampling detector for battery box and bay (O15). Price not found. Fumes and frost there: not proven"}
+  door:        {kg: [21.5, 15.5], usd: null, w: 2,   idle: 1.3, note: "ASSUMED: leaf 10 kg/m2, gooseneck partition 4.85 kg/m2 (as the bumper-pull's bed wall), seals and hinges 2, flap 1.5 with a 0.6 kg drive (O4). Price not found"}
+  exits:       {kg: [20.0, 24.0], usd: 840, w: 0,    idle: 0,   note: "two outward doors 26 x 32 in at $420 (O10); 10 kg each ASSUMED, weight not found; bumper-pull one more ladder, 4 kg. No credit for the windows they replace"}
+  ladders:     {kg: [0, 4],       usd: null, w: 0,   idle: 0,   note: "a ready ladder at each of the two bed windows; the gooseneck parts list has two, the bumper-pull one (4 kg each)"}
+  closer:      {kg: [0.5, 0.5],   usd: null, w: 0,   idle: 1.7, note: "door holder and closer with its own battery in place of the flap and its drive: 0.5 kg more, ASSUMED; holder 3.0 W (125 mA at 24 V, O26)"}
+  bedding:     {kg: [2.0, 2.0],   usd: null, w: 0,   idle: 0,   note: "ASSUMED: barrier cover. Every mattress sold in the US must already pass 16 CFR 1633"}
+  linings:     {kg: [18.5, 18.5], usd: null, w: 0,   idle: 0,   note: "3 m2 of 6 mm calcium silicate at 6.2 kg/m2 behind hob and round the entrance (O16, about 26 pounds sterling a sheet before tax)"}
+  hob cut-off: {kg: [0.5, 0.5],   usd: null, w: 1,   idle: 1,   note: "ASSUMED weight and power; pan sensor that stops the hob (O17)"}
+  mist:        {kg: [11.6, 11.6], usd: null, w: null, idle: 3,  note: "pump 6.0 (O18), two heads at 1.3 (O19), pipe and valve 3 ASSUMED. Water from the house tank. Own bottle: 57 L more, about 62 kg"}
+sets:
+  0 as drawn: []
+  1 alarms and ladders: [alarms, gas sensor, ladders]
+  2 mist, no door: [alarms, gas sensor, ladders, mist]
+  3 bed door: [alarms, gas sensor, door, closer, ladders]
+  4 bed door and slow bedding: [alarms, gas sensor, door, closer, ladders, bedding, hob cut-off]
+  4b outward doors instead of windows: [alarms, gas sensor, door, closer, exits, bedding, hob cut-off]
+  5 all of it: [alarms, gas sensor, door, closer, ladders, bedding, hob cut-off, linings, mist]
+
+sources:
+  O27: "Smoke sealing guide, 3 m3/h per metre at 25 Pa, floor gap 3 mm at most, single and double action. https://www.falconpp.co.uk/media/1324/05_strebord_v91_section_5_smoke_sealing.pdf"
+  O28: "Air leakage of a single-acting door set. https://ironmongerydirect-assets.s3.amazonaws.com/product-documentation/dop/844447.pdf"
+  O29: "Serenity wood sliding door, UL 1784 test: 25.3 cfm at room heat, 57.5 at 200 C, 25 Pa; closing force 6 lbf (27 N). https://serenityslidingdoor.com/wp-content/uploads/2026/04/Wood-UL1784-Test.pdf"
+  O1: "NIST home smoke alarm tests, table 23, manufactured home. https://corpora.tika.apache.org/base/docs/govdocs1/293/293295.pdf"
+  O2: "NBSIR 81-2214, table 2, door leakage at 25 Pa: 1.3 to over 40 m3/h per metre. https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir81-2214.pdf"
+  O3: "BRANZ SR151, one smoke door at about 200 C and 25 Pa: about 20 m3/h. https://d39d3mj7qio96p.cloudfront.net/media/documents/SR151_Leakage_of_smoke_control_door_assemblies.pdf"
+  O4: "Belimo TFB24 spring-return drive. https://www.cochranesupply.com/media/assets/product/documents/Belimo/TFB24.pdf"
+  O5: "Motorcoach evacuation trials, US DOT. https://rosap.ntl.bts.gov/view/dot/39546/dot_39546_DS1.pdf"
+  O6: "NIST TN 1837, median time before moving 35 s, slower people 55 s. https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1837.pdf"
+  O7: "RISE report 2017:40, sprinklers and mist in a room of 3.66 x 3.66 m. https://www.brandskyddsforeningen.se/globalassets/brandforsk/pdf/ansokningar/rise-rapport-2017_40.pdf"
+  O8: "Maker's test report, wall mist nozzle of 5.7 L/min at 90 bar. https://plumis.co.uk/sites/default/files/2026-07/BS%20EN%2014972%20-17%20Test%20ReportTRBFL2525-1.pdf"
+  O9: "BRE on the Rosepark fire. https://files.bregroup.com/bre-co-uk-file-library-copy/filelibrary/events/Rose%20Park%20Investigation%20Conference/Full_scale_reconstructions_of_the_Rosepark_fire_-_Martin_Shipp.pdf"
+  O10: "Trailer door 26 x 32 in, offer. https://ebay.com/itm/173667004715"
+  O11: "Mist unit handbook: 67 L tank, 10 minutes, above 4 C. https://plumis.co.uk/sites/plumis-co-uk/files/2018-08/PPS_Handbook_v1.0.2.pdf"
+  O12: "Bill and Kung 1993, sprinklers for mobile homes. https://link.springer.com/article/10.1007/BF01152107"
+  O13: "Kidde 21033911: 0.86 lb, 40 to 100 F. https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Kidde_21033911_Brochure_Rev2026.pdf"
+  O14: "Kidde 21033915, offer. https://www.zoro.com/kidde-wireless-smoke-co-alarm-21033915/i/G824302202/"
+  O15: "VESDA VLF-250 data sheet. https://kidde.com/fire-safety/en/au/media/37197_00_Kidde_VESDA_VLF-250_TDS_A4_IE_lores_tcm516-183169.pdf"
+  O16: "Calcium silicate board, offer. https://sheetmaterialswholesale.co.uk/6mm-ramco-calcium-silicate-board-a1-non-combustible/"
+  O17: "NIST TN 1986, pan sensors. https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1986.pdf"
+  O18: "Mist pump, 6.0 kg. https://plumis.co.uk/small-discreet-sprinkler-pump"
+  O19: "Mist head handbook, 1.3 kg, 4 to 50 C. https://plumis.co.uk/sites/plumis-co-uk/files/2021-11/Smartscan%20Hydra%20Handbook%20v3.01.0_301121.pdf"
+  O20: "CSTB, mist in real-size tests: sight drops at once when the mist starts. https://iwma.net/fileadmin/user_upload/IWMC_2011/CSTB_Lechene_IWMC_2011_paper.pdf"
+  O21: "Mist on one 100 Ah LFP cell: prevents runaway if early, does not stop it once started. https://mdpi.com/2073-4352/13/9/1346"
+  O22: "NIST TN 1969, 40 tests of hob extinguishers. https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1969.pdf"
+  O23: "Fire Research Note 835, two caravans of 7.62 x 3.01 m, 1970. https://publications.iafss.org/publications/frn/835/-1/view/frn_835.pdf"
+  O24: "NIST TN 2292, two travel trailers lit from underneath. https://higherlogicdownload.s3.amazonaws.com/SFPE/c2f91981-c014-4bec-97f4-1225586937ac/UploadedImages/NIST_TN_2292.pdf"
+  O26: "Door holder that lets go when power is lost, 24 V, 125 mA. https://dormakaba-res.cloudinary.com/image/upload/v1745408962/dormakaba-prod/120000000254-dormakaba-dhw-1742-br-en-1800.pdf"
+  O27: "CPSC, fires that began in mattress or bedding, 2021 to 2023: 6,400 a year, 290 deaths. https://www.cpsc.gov/s3fs-public/2021-to-2023-Residential-Fire-Loss-Estimates-Annual-Fire-Loss-Report.pdf"
+  O29: "Waking people hard of hearing: 520 Hz 92%, usual tone about 57%, shaker about 80%, strobe 27%. https://hearingreview.com/inside-hearing/research/current-smoke-alarms-unable-to-wake-millions-of-hard-of-hearing"
+  O28: "NIST TN 2092, US mattress rule. https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2092.pdf"
+  O25: "USFA, US recreational vehicle fires 2018 to 2020. https://www.usfa.fema.gov/statistics/reports/where-fires-occur/snapshot-rv-fires.html"

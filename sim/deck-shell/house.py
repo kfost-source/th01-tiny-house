@@ -304,12 +304,15 @@ def stronger(add=2.0, reach=250, step=400, foam=300):
     return dict(extra=ex, core=cr)
 
 
+def tall(n, size): return (C.get("tall_patches") or {}).get(n, size)          # height of the strengthening at an opening's top corners, reaching further down beside it
+
+
 def patches(size=400.):
     """Every strengthened place, for the model and for the drawing: wall, middle s (along x, or y on the end walls), middle t (z), width and height in mm, 2 mm more glass fibre on both faces; foam: firmer PVC core there too. 'patches' in the inputs names the corners, front or rear and low or top; on the rear wall front means the sun side."""
     O = openings(); out = []
     for n, cs in C["patches"].items():
         w, a, b, c, d = O[n]
-        for q in (cs if cs != "all" else ["front low", "front top", "rear low", "rear top"]): out.append(dict(wall=w, s=a if "front" in q else b, t=c if "low" in q else d, width=size, height=size, foam=n == "garden window", why=f"{n}, {q}"))
+        for q in (cs if cs != "all" else ["front low", "front top", "rear low", "rear top"]): out.append(dict(wall=w, s=a if "front" in q else b, t=c if "low" in q else d - (tall(n, size) - size) / 2, width=size, height=tall(n, size) if "top" in q else size, foam=n in C.get("firm_foam", ["garden window"]), why=f"{n}, {q}"))
     if C.get("step_patch"): out += [dict(wall=w, s=P["step_x"], t=P["wall_foot"], width=C["step_patch"], height=C["step_patch"], foam=False, why="step over the truck") for w in ("sun", "far")]
     for w in ("front", "rear"):
         top = P["floor"] + C["feet"][w]; out += [dict(wall=w, s=sg * 770., t=(P["floor"] + top) / 2, width=340., height=top - P["floor"], foam=False, why="foot over the rail" + (" and riser" if w == "front" and RAISED() else "")) for sg in (-1, 1)]

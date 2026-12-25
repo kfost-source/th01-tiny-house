@@ -1,0 +1,32 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Every page of the owner's handbook warns, is short, and says where each step comes from. It cannot tell whether a step is right."""
+import re
+from pathlib import Path
+import pytest
+ROOT = Path(__file__).resolve().parent.parent; BOOK = ROOT / "handbook"; PAGES = sorted(BOOK.glob("*/*.md")); read = lambda p: p.read_text(encoding="utf-8")
+RULES = {*re.findall(r"UID: (S\w\w-\d+)", read(ROOT / "requirements/safety-and-legal.sdoc") + read(ROOT / "requirements/system.sdoc")), *re.findall(r"^\| \*\*(M-\d\d)\*\*", read(ROOT / "interfaces/mismatches.md"), re.M), *(l.split(",")[0] for l in read(ROOT / "safety/fmea.csv").splitlines())}
+WORDS = {"NO RULE", "brief", "controls", "water", "heater", "interior", "electrical", "climate", "dosing", "food", "shell", "guides", "makers"}
+STEP = re.compile(r"^(\d+\.|- ) ?")
+visible = lambda t: re.sub(r"<!--.*?-->", "", t)
+
+
+def test_all_pages_are_there(): assert len(PAGES) == 22 and all(f"({p.relative_to(BOOK).as_posix()})" in read(BOOK / "README.md") for p in PAGES)
+
+
+@pytest.mark.parametrize("page", PAGES, ids=lambda p: p.stem)
+def test_page(page):
+    t = read(page); assert "not built and nothing on this page has been tested" in t and len(visible(t).split()) <= {"guides": 720, "routines": 620, "cards": 420}[page.parent.name]      # cards and routines are read in a hurry, guides at home
+    body, foot = t.split("\n---\n")
+    for l in body.splitlines():
+        src = re.findall(r"<!-- (.*?) -->", l)
+        if STEP.match(l): assert src, l
+        for s in src:
+            for x in s.split(", "): assert x in RULES | WORDS, (x, l)
+        if "†" in visible(l): assert set(re.findall(r"M-\d\d", " ".join(src))) & set(re.findall(r"M-\d\d", foot)), l      # names the open point it rests on
+    assert not re.search(r"\b(certified|approved|road legal|is safe|guaranteed)\b", visible(t), re.I)
+    for link in re.findall(r"\]\(([^)]+)\)", t): assert (page.parent / link).exists(), link
+
+
+def test_a_page_never_hides_an_open_point():
+    """Each point found with the handbook is named on a page."""
+    named = {m for p in PAGES for m in re.findall(r"M-\d\d", read(p))}; assert {f"M-{n}" for n in range(33, 56)} <= named

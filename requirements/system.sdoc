@@ -50,7 +50,7 @@ STATEMENT: Ready-to-tow mass shall not exceed 5,670 kg (12,500 lb) with everythi
 PASS_LIMIT: Certified scale, axles plus hitch, with the travel water, the full cargo list and all loose parts aboard: 12,500 lb or less after adding the scale's own error. On paper before that: 10% margin until preliminary design closes, 7% until critical design closes, 3% until weighed.
 PROOF: VT-01 mass roll-up from CAD, then a certified scale.
 BASIS: SOURCED, owner's decision of 2026-12-24 (DEC-019), was 10,000 lb. Margins from the owner's brief.
-STANDING: Not met with its 10% margin. 5,160 kg likely on the gooseneck, a margin of 9.0%, 57 kg short (the figure of revision 10; it is being reworked, provisionally 5,223 kg or more); with the heavy end of the chassis 343 kg short (CALCULATED from ASSUMED parts, DEC-020). The food and electrical drafts would add about 113 kg.
+STANDING: Not met with its 10% margin on the present gooseneck: 5,368 kg likely, 5.3% (CALCULATED from ASSUMED parts, weight study DEC-028, sim/weight/gooseneck/trailers.txt). A gooseneck 1.0 m shorter: 5,161 kg, 9.0%. A bumper-pull with an 8.0 m body: 4,966 kg, 12.4%. Newer figures, in review with the chassis: 5,334 kg, 5.9%, for the shorter gooseneck and 5,285 kg, 6.8%, for the bumper-pull with a longer tongue, so none keeps the 10% today. The 8.6 m gooseneck is dropped for its weight. The owner has been asked which one. The shared numbers still add up to 5,175 kg and change with that choice.
 COMMENT: Only the old bumper-pull frame was checked in detail, at 4,536 kg, so nothing may be towed at the new weight before the gooseneck's frame is checked (SAF-06).
 
 [REQUIREMENT]
@@ -59,10 +59,10 @@ STATUS: Draft
 OWNER_ROLE: Industrial design
 TITLE: Set-up time
 STATEMENT: One person shall go from parked to Home mode in 20 minutes or less.
-PASS_LIMIT: One adult, alone, three runs on three days, each 20 minutes or less. The clock starts with the truck stopped and ends when every line of the Arrival checklist is ticked: levelled, on its jacks, eight ground panels out and held down, water and power on, leak check passed. Dry daylight, firm ground, slope 3% or less.
+PASS_LIMIT: One adult, alone, three runs on three days, each 20 minutes or less. The clock starts with the truck stopped and ends when people may go in: parked, supported and level, power on, fresh air running, alarms tested, ground panels out of every way out and fixed outdoors, and anchors set if SAF-17 asks for them. A second list is finished before anyone sleeps there: tanks filled, leak check, hot water safe, everyday anchors set and pull-tested, ground panels opened and held down, ladders, and every check left. No safety check is dropped to meet the 20 minutes; if it does not fit, this requirement is missed and we say so. Dry daylight, firm ground, slope 3% or less.
 PROOF: VT-20 walkthrough, then a timed trial.
 BASIS: SOURCED, owner's brief for the time. Site, runs and end point ASSUMED.
-STANDING: Not studied. Eight ground panels with anchors (DEC-006) are the hard part.
+STANDING: Not met whenever anchors must go on, which is every night: six anchors take two people about an hour (ASSUMED, shell study), and this rule gives one person 20 minutes. Without them people may go in only by day, below 15 m/s, on dry, level, firm ground. Alarm tests are not timed. The ground panels moved to the second list.
 
 [REQUIREMENT]
 UID: SYS-003
@@ -70,11 +70,11 @@ STATUS: Draft
 OWNER_ROLE: Electrical power
 TITLE: Days without sun
 STATEMENT: The house shall run 72 hours without sun in Energy saver mode.
-PASS_LIMIT: Six packs, 30 kWh when new, now aged to 80%. Full at the start, never below 20% charge. No sun, shore or truck power. Weather: the average day of every month in all five study cities, January in Minneapolis included. For 72 hours fridge, fresh air, water, alarms, lights and a room between 16 and 30 °C never stop. That allows 6.4 kWh/day.
+PASS_LIMIT: Six packs, 30 kWh when new, now aged to 80%. Full at the start, never below 20% charge. No sun, shore or truck power. Weather: the average day of every month in all five study cities, January in Minneapolis included. For 72 hours fridge, fresh air, water, alarms, lights and a room between 16 and 28 °C never stop. That allows 6.4 kWh/day.
 PROOF: VT-11 simulation, then a test.
 BASIS: SOURCED, owner's brief for the 72 hours. Battery age, lowest charge, weather and room limits ASSUMED. 30 x 0.8 x 0.8 / 3 = 6.4 kWh/day CALCULATED. The shared number for a new battery still allows 10% charge; the electrical study (DEC-024) settles which.
-STANDING: Not met. Energy saver uses about 7.0 kWh/day in mild weather and 9.1 in a Minneapolis January (CALCULATED by the electrical study from ASSUMED loads, not reviewed). A new battery gives 8.0 a day, an aged one 6.4. A later run of that study finds that ordinary Energy saver never reaches 72 hours on six packs. A stricter step does, in 97 to 100% of cases from a full new battery: diesel heater, no hot water, no drying or cooling, one simple hot meal, little internet. Not met in hot weather even then: in a Phoenix July the rooms reach 44 to 48 °C (SIMULATED, provisional, under review).
-COMMENT: Open for the owner: whether the 72 hours may be met by that stricter step. That is weaker than the brief, which asks for them in Energy saver mode, so the requirement is not changed here. It would also have to be shown that people can live safely in it: humidity is not checked, and heat needs a mode with cooling at 28 °C, which is being studied. The fresh-air fan stays on in every mode (SAF-14). In deep cold the diesel heater burns up to 9.2 L in 72 hours, so a 10 L can is needed (SAF-22).
+STANDING: Not met. Energy saver uses about 7.0 kWh/day in mild weather and 9.1 in a Minneapolis January (CALCULATED by the electrical study from ASSUMED loads, not reviewed). A new battery gives 8.0 a day, an aged one 6.4. A later run of that study finds that ordinary Energy saver never reaches 72 hours on six packs. A stricter step has the diesel heater, no hot water, no drying or cooling, one simple hot meal and little internet. Even that misses the 72 hours in part of a Minneapolis January; how often and for how long is being rerun. In hot weather it is not enough either: in a Phoenix July the rooms reach 44 to 48 °C (SIMULATED, provisional). How long the battery keeps cooling going is being rerun after a review found the figures too long: hours, not days, so people leave when the alarm says so.
+COMMENT: Open for the owner: whether the 72 hours may be met by that stricter step. That is weaker than the brief, which asks for them in Energy saver mode, so the requirement is not changed here. It would also have to be shown that people can live safely in it: humidity is not checked, and heat needs a mode with cooling at 28 °C, which is being studied. The fresh-air fan stays on in every mode (SAF-14). In deep cold the diesel heater burns about 14 L in the worst 72 hours without heat recovery (22 L is planned for), so 25 L must be aboard (SAF-22).
 
 [REQUIREMENT]
 UID: SYS-004
@@ -103,12 +103,13 @@ COMMENT: The inside of the closed garden runs wetter than this test and its fram
 UID: SYS-006
 STATUS: Draft
 OWNER_ROLE: Safety
+HAZARDS: HZ-56, HZ-61
 TITLE: Single failure
 STATEMENT: Any single failure shall leave the house safe, with lights, exit, alarms, water shutoff and ventilation working.
-PASS_LIMIT: For every row of the failure analysis, one fault at a time, and after 60 seconds: at least 10 lux on the floor of both ways out for 90 minutes, both exits open by hand, smoke and carbon monoxide alarms sound, the water shuts off, and at least 7.5 L/s of fresh air flows or can be let in by hand. No fault may need a second safety device to work.
+PASS_LIMIT: For every row of the failure analysis, one fault at a time, and after 60 seconds: at least 10 lux on the floor of both ways out for 90 minutes, both exits open by hand, smoke and carbon monoxide alarms sound, the water shuts off, and at least 7.5 L/s of fresh air flows or can be let in by hand. If the fresh air must be let in by hand, an alarm wakes sleepers first. If the taps stop, the reserve water of SAF-43 is there, and one person draws 4 L from the tank by hand, without power or tools, within 5 minutes. Heat of 16 °C or more in winter, and in summer the sleeping area within the limits of SAF-21, also stay without anyone's help, for 24 hours, since the house may be empty or hold a pet. Exception, for heat only: when the burner is locked out or dead below the climate units' limit, the house passes only if a warmed vehicle or shelter that meets SAF-43 has been reached in a trial at that temperature, rooms stay above 10 °C for 60 minutes so that people can dress and leave, a message is sent and confirmed, and the water behaves as in SAF-22. When the forecast low is under -20 °C, no child, helpless person or pet is left without an able adult, and nobody sleeps in the house. With both heat sources out, or the diesel heater out in such cold, everybody has left within 2 hours. The fault itself and the device that answers it count as one line of defence: the house stays safe when that device works, and its hidden failure is found by SAF-41.
 PROOF: Failure analysis, VT-16, then fault injection on the real house.
-BASIS: SOURCED, owner's brief. Times, light and air flow ASSUMED.
-STANDING: Not studied. The failure analysis is Gate 3 work.
+BASIS: SOURCED, owner's brief. Times, light, air flow, 16 °C and the 24 hours ASSUMED. The exception is there because electric heat for a day at -37 °C takes about 43 to 55 kWh by hand sum and a full, new battery gives about 24; heat is the project's own addition to the brief's list. The 60 minutes and 10 °C are judgement. The 2 hours is SIMULATED by the climate study, provisional and not reviewed below -20 °C.
+STANDING: Not met. Heater rows C07, C11, C12 and K22 cannot pass with one burner. In the failure analysis 72 of 116 failures in water, power, climate and controls can alone hurt somebody or stop heat, cooling, fresh air, water, light or an alarm; 8 of them only stop the tap water, and 8 more could not be judged (scores ASSUMED, drafts of the power and control designs). Trailer and shell are not covered.
 
 [REQUIREMENT]
 UID: SYS-007
@@ -116,10 +117,10 @@ STATUS: Draft
 OWNER_ROLE: Software and controls
 TITLE: Manual control
 STATEMENT: Every automated function shall have a manual control that works with the computer off.
-PASS_LIMIT: With the home server and all controllers without power, a person works every line of the list of automated functions by hand, without tools. 100% of the lines pass. Safety functions take 60 seconds or less from anywhere in the house.
+PASS_LIMIT: With the home server and all controllers without power, a person works every line of the list of automated functions by hand, without tools. 100% of the lines pass. Stopping the water, the burner, a fan, the solar wiring or the battery takes 60 seconds or less from anywhere in the house; straps, screens and draining have their own times.
 PROOF: VT-16, then inspection and demonstration.
 BASIS: SOURCED, owner's brief. The 60 seconds ASSUMED.
-STANDING: Not studied. The list of automated functions is still to be written.
+STANDING: Not met. A first list exists (reports/gate-3/failure-analysis.md). Missing are a fuel tap for the backup heater, switches for the water heater and warmers, a toilet flush without its pump, hand control of the small safety fans, drinking water with the ultraviolet lamp out, and a sign that a hand switch is not on automatic.
 
 [REQUIREMENT]
 UID: SYS-008
@@ -138,9 +139,9 @@ STATUS: Draft
 OWNER_ROLE: Water
 TITLE: Leaks
 STATEMENT: Any leak above 0.5 L/min shall be detected and isolated within 60 seconds.
-PASS_LIMIT: A leak of 0.5 L/min is opened at the farthest point of each pressurised pipe zone, ten times each: with all taps shut, with a tap running, with the server off and with power lost. Every time the flow has stopped 60 seconds later. Every tap has a switch, so that a leak is told from a tap in use. Every tank, heater, drain joint and nutrient loop stands over a pan with a sensor that shuts the valves and sounds within 60 seconds of 0.5 L reaching it.
+PASS_LIMIT: A leak of 0.5 L/min is opened at the farthest point of each pressurised pipe zone, ten times each: with all taps shut, with the server off and with power lost. Every time the flow has stopped 60 seconds later. Every tap has a switch, so that a leak is told from a tap in use. Every tank, heater, drain joint and nutrient loop stands over a pan with a sensor that shuts the valves and sounds within 60 seconds of 0.5 L reaching it. With a tap open, any leak of 0.5 to 15 L/min is stopped before 5 L are lost.
 PROOF: Test on the pipe mock-up, then in the house.
-BASIS: SOURCED, owner's brief. Number of runs ASSUMED.
+BASIS: SOURCED, owner's brief. Number of runs and the 5 L ASSUMED. At 0.5 L/min with a tap open the 5 L are 10 minutes, more than the brief's 60 seconds, because a leak that small cannot be told from use; the owner must be told.
 STANDING: Not met. With all taps shut 0.5 L/min is stopped in about 38 seconds by sum of timers (CALCULATED, DEC-023). While a tap runs the time is not known, and a leak at the drinking tank or before the main valve cannot be shut off by itself.
 
 [REQUIREMENT]
@@ -160,10 +161,10 @@ STATUS: Draft
 OWNER_ROLE: Safety
 TITLE: Escape
 STATEMENT: Two separate escape routes shall open without power or tools.
-PASS_LIMIT: Power off and dark, from the bed: a person of 5th-percentile strength opens each route in 10 seconds or less with 89 N or less and no key, and stands on the ground within 60 seconds. Each opening passes an oval of 610 x 432 mm, each way is 330 mm wide or more, the window sill is 914 mm or less above the mattress, and the two openings are on different walls.
+PASS_LIMIT: Power off and dark, from the bed: a person of 5th-percentile strength opens each route in 10 seconds or less with 89 N or less and no key, and the second of two people stands on the ground within 60 seconds of the alarm, 20 seconds for waking included. Each opening passes an oval of 610 x 432 mm, each way is 330 mm wide or more, the window sill is 914 mm or less above the mattress, and the two openings are on different walls.
 PROOF: Demonstration by five adults of different size, after VT-14.
 BASIS: Statement SOURCED, owner's brief. Force, opening, width, sill and walls SOURCED from NFPA 1192 committee papers (compliance matrix CM-28), not the published edition. Times ASSUMED.
-STANDING: Not met: no safe second way out of the raised bed has been found, its window is more than 1.9 m above the road. Floor plan B of the old trailer met it on paper.
+STANDING: Not met: by hand sum the second person is down after 71 seconds in the gooseneck and 68 in the bumper-pull (CALCULATED, fire study). No safe second way out of the raised bed has been found, its window is more than 1.9 m above the road. Floor plan B of the old trailer met it on paper.
 
 [REQUIREMENT]
 UID: SYS-012
@@ -185,7 +186,7 @@ STATEMENT: The garden shall grow at least 15 crops from at least six food groups
 PASS_LIMIT: A count once a week from March to October in each study city: 15 or more crops alive in the house on the same day, with at least one in each of the six groups.
 PROOF: VT-21 crop plan, then the grow trial.
 BASIS: SOURCED, owner's brief. Weekly count and months ASSUMED.
-STANDING: Partly met: the crop plan holds 15, but by the moisture study only Denver and Phoenix have months with sun enough for all of them. In Seattle, Minneapolis and Atlanta the fruiting and root crops rest.
+STANDING: Partly met: the crop plan holds 15, but by the moisture study only Denver and Phoenix have months with sun enough for all of them. In Seattle, Minneapolis and Atlanta the fruiting and root crops rest. Mushrooms are the 15th crop, so the count is met only while the house stays parked: it is missed for about four weeks after each move, and in winter mode (DEC-021, garden/spare_weight.py).
 
 [REQUIREMENT]
 UID: SYS-014
@@ -196,7 +197,7 @@ STATEMENT: Edible harvest shall average at least 800 g/day at full growing and 3
 PASS_LIMIT: Weight of the parts that are eaten, fresh and trimmed, mushrooms included and jar sprouts from the dry store left out. At expected yields, for each study city: 800 g/day averaged over March to October, 300 g/day averaged over November to February. A month in which crops rest for lack of sun still counts at its season's limit.
 PROOF: VT-21 crop model, then harvest weights logged for 12 months.
 BASIS: SOURCED, owner's brief. What counts and which months ASSUMED.
-STANDING: Not met: about 660 g/day at most in the best months, 298 g/day in winter mode. A new study with the raised weight limit is running.
+STANDING: Not met in any study city: 595 to 745 g/day on average from March to October with the plan of the food study, against 800. The winter 300 g/day is met everywhere (SIMULATED from ASSUMED yields, DEC-021).
 
 [REQUIREMENT]
 UID: SYS-015

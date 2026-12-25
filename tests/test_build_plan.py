@@ -1,0 +1,119 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""The build plan hangs together, keeps the order the studies ask for, and its pages are up to date. It cannot tell whether an hour or a price is right."""
+import importlib.util, json, re
+from pathlib import Path
+import pytest
+
+ROOT = Path(__file__).resolve().parent.parent
+
+def load(path):
+    spec = importlib.util.spec_from_file_location(path.replace("/", "_"), ROOT / path); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
+
+plan, service, savings = load("manufacturing/plan.py"), load("sim/service/service.py"), load("manufacturing/savings.py")
+
+def before(a, b):
+    """True when b can start only after a."""
+    ids = {s["id"]: s for s in plan.steps()}; seen, todo = set(), [b]
+    while todo:
+        for n in ids[todo.pop()]["needs"]:
+            if n in ids and n not in seen: seen.add(n); todo.append(n)
+    return a in seen
+
+def test_no_loose_ends():
+    assert plan.check() == []
+
+def test_loops_and_typing_mistakes_are_found(monkeypatch):
+    s = plan.STEPS["T1"]; monkeypatch.setitem(s, "needs", ["R8"]); assert any("wait for each other" in x for x in plan.check())
+    monkeypatch.setitem(s, "needs", ["P5", "XX"]); assert any("unknown needs XX" in x for x in plan.check())
+
+def test_order_of_the_studies():
+    for a, b, why in [("P4", "S3", "test pieces before glue"), ("R1", "R2", "weigh before the axles"), ("R2", "R3", "hanger bolts before the tray"), ("R3", "E6", "tray before the packs"), ("E5", "E6", "tests before first power"),
+                      ("W4", "I1", "pressure test before closing"), ("E1", "I1", "wires seen before closing"), ("C1", "I1", "ducts seen before closing"), ("K3", "I1", "sensors before closing"), ("E2", "E6", "battery box first"),
+                      ("K4", "D4", "protections before chemicals"), ("W7", "D4", "chlorine out before acid in"), ("R4", "C4", "legs before sleeping"), ("R4", "K4", "legs before living in it"), ("I4", "C4", "alarms before sleeping"), ("E8", "W5", "a supply before the heater test"), ("E3", "E4", "red switch before its test"), ("K2", "I1", "protection wires before closing"), ("P4", "P6", "test pieces before the release"), ("P6", "P5", "release before ordering"), ("S12", "S7", "hold-down bars"), ("W7", "G6", "clean water before planting"), ("R6", "R7", "trials before the scale"), ("R7", "R8", "scale before towing"), ("I4", "R6", "alarms before trials"), ("R4", "R9", "legs and chocks before moving out"), ("R9", "E10", "outdoors before the sun"), ("R9", "R10", "outdoors before anchors"), ("R10", "C4", "anchors before sleeping"), ("G6", "R7", "plants aboard on the scale")]:
+        assert before(a, b), why
+
+def test_calendar_keeps_order_and_crew():
+    days, rows, _ = plan.calendar(); S = {s["id"]: s for s in plan.steps()}
+    assert days == max(b for _, b in rows.values())
+    for i, (a, b) in rows.items():
+        for n in S[i]["needs"]:
+            if n in S: assert a >= rows[n][1] - 1e-9
+        assert sum(min(plan.CREW, S[j]["people"]) for j, (x, y) in rows.items() if x <= a + 1e-6 < y) <= plan.CREW
+
+def test_only_the_chosen_trailer_is_left():
+    assert {"T2G", "S8", "S11"} <= set(plan.STEPS) and "T2B" not in plan.STEPS
+    made = [plan.HERE / x for x in ("results.md", "savings.md", "inspection.md", "README.md", "plan.yaml", "cost.yaml", "parts.yaml")] + list((ROOT / "docs/build-guide").glob("*.*"))
+    for f in made: assert not re.search(r"bumper|tongue|two trailers|52 kN", f.read_text(encoding="utf-8"), re.I), f.name
+
+def test_open_work_is_not_dressed_up_as_an_instruction():
+    """The neck joint, the legs, the hitch share and the battery box are still being designed."""
+    N = plan.STEPS; assert "Drill and bolt nothing at the overlap" in N["T3"]["note"] and "open" in N["R1"]["note"] and "open" in N["R4"]["note"].lower()
+    assert all("open" in N[i]["check"]["limit"].lower() for i in ("S11", "R4", "T3")) and any("neck and aluminium" in b[0] for b in plan.P["blockers"])
+
+def test_raised_floor_before_walls():
+    assert before("S11", "S4") and before("S4", "S8") and before("S8", "S6")
+
+def test_licensed_work_is_marked():
+    lic = lambda i: set(plan.STEPS[i].get("licensed") or [])
+    assert "refrigeration" in lic("C2") and "welder" in lic("T2G") and "trailer_engineer" in lic("R1") & lic("R2") & lic("R8")
+    assert all("electrician" in lic(i) for i in ("E1", "E2", "E3", "E4", "E5", "E6", "E7", "K2"))
+
+def test_cost_draw():
+    c = plan.cost(n=4000); lo, mid, hi = c["all bills"]; likely = sum(l[2][1] for l in plan.lines())
+    assert lo < mid < hi and c["parts"][0] < likely < c["parts"][2]
+    assert plan.cost(n=4000) == c, "same seed, same answer"
+
+def test_cost_split_adds_up():
+    x = plan.share(); c = plan.cost()
+    assert x["owners_total"] == c["all bills"] and x["owners"]["builders"] == 0
+    for k in ("owners", "paid"): assert abs(sum(x[k].values()) - x[k + "_total"][1]) < 1500
+    assert x["paid_total"][1] > x["owners_total"][1] > x["no_hall"][1] and len(x["guesses"]) == 5
+
+def test_savings_page():
+    D = savings.D; top = D["top"]; whole = {l["name"] for l in plan.C["lines"]}
+    assert len(top) == 20 and len(D["ways"]) == 10 and all(x.get("line", x.get("of", "")) in whole | {""} for x in top)
+    assert all("](http" in x["found"] or "bom/parts.csv" in x["found"] for x in top if x["kind"] != "guess")
+    assert all(w["weight"] and w["safety"] and savings.saving(w) > 0 for w in D["ways"])
+    split = sum(x["likely"] for x in top if x.get("of") == "Door, outside screens, gutters"); assert split == savings.LINES["Door, outside screens, gutters"]
+    glass = sum(savings.likely(x) for x in top if "glass" in x); assert abs(glass - savings.LINES["Windows and skylight"]) < 1
+    assert sum(map(savings.likely, top)) < savings.parts_total()
+    assert (savings.HERE / "savings.md").read_text(encoding="utf-8") == savings.page()
+
+def test_service_verdicts():
+    J = {j["id"]: j for j in service.D["jobs"]}
+    assert len(J) == 20 and all(j["a_year"] >= service.D["jobs"][-1]["a_year"] for j in J.values())
+    assert all(j.get("why") and j.get("fix") for j in J.values() if service.verdict(j) == "fails")
+    assert service.verdict({"minutes": [1, 11, 12]}) == "fails" and service.verdict({"minutes": [1, 5, 11]}) == "not shown" and service.verdict({"minutes": [1, 5, 9]}) == "fits on paper"
+
+def test_pages_say_do_not_build():
+    for f in list((ROOT / "docs/build-guide").glob("*.md")) + [plan.HERE / "README.md"]:
+        assert "DO NOT BUILD FROM THIS" in "\n".join(f.read_text(encoding="utf-8").splitlines()[:6]), f.name
+
+def test_files_are_up_to_date():
+    R = plan.results(); assert json.loads((plan.HERE / "results.json").read_text(encoding="utf-8")) == json.loads(json.dumps(R))
+    assert (plan.HERE / "results.md").read_text(encoding="utf-8") == plan.tables(R)
+    for k, t in plan.guide().items(): assert (plan.GUIDE / k).read_text(encoding="utf-8") == t, k
+    assert (service.HERE / "results.md").read_text(encoding="utf-8") == service.tables()
+
+def test_links_in_the_guide_lead_somewhere():
+    for f in (ROOT / "docs/build-guide").glob("*.md"):
+        for x in re.findall(r"\]\(([^)#]+)\)", f.read_text(encoding="utf-8")):
+            if not x.startswith("http"): assert (f.parent / x).exists(), (f.name, x)
+
+def test_every_stop_has_an_inspection():
+    spec = importlib.util.spec_from_file_location("inspection", plan.HERE / "inspection.py"); I = importlib.util.module_from_spec(spec); spec.loader.exec_module(I)
+    assert I.check() == [] and (plan.HERE / "inspection.md").read_text(encoding="utf-8") == I.page()
+    gone = I.D["rest"].pop("I3"); assert any("I3" in b for b in I.check()), "a missing point must be caught"; I.D["rest"]["I3"] = gone
+    assert all(r[7] and ("SAF-" in r[5] or "SYS-" in r[5] or any(k in r[5] for k in (".md", "ASSUMED", "SOURCED", "DEC-", "maker", "Maker", "sheet", "LEG-", "engineer", "UNREAD", "As above"))) for r in I.rows)
+
+def test_chocks_go_in_before_the_stands_go():
+    d = plan.STEPS["R4"]["do"]; at = lambda x: next(i for i, y in enumerate(d) if x in y); assert at("Chock the wheels first") < at("Lower front legs and rear stands together") < at("Lock the front legs")
+    assert "Chocks out last" in " ".join(plan.STEPS["R9"]["do"]) and "buried lines marked" in plan.STEPS["R10"]["do"][0]
+
+def test_front_legs_stand_before_the_raised_floor():
+    assert "frontlegs" in plan.STEPS["S11"]["parts"] and "holdbars" in plan.STEPS["S12"]["parts"]
+    assert "never catches a fall" in " ".join(plan.STEPS["S6"]["do"]) and "harness on the anchor" not in " ".join(plan.STEPS["E4"]["do"])
+
+def test_gas_and_sun_come_last():
+    N = plan.STEPS; assert {"K2", "G5"} <= set(N["C5"]["needs"]) and "R9" in N["E10"]["needs"] and N["E7"]["needs"] == ["E10"]
+    assert N["W1"]["check"]["kind"] == "hold" and "frontlegs" in N["S11"]["parts"] and "60 upright slots" in " ".join(N["C2"]["do"])

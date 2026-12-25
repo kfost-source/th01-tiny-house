@@ -51,9 +51,11 @@ Two plates of 600 x 160 x 8 mm aluminium with one eye each and 10 M8 inserts, on
 
 | Question | Answer (SIMULATED, 90 to 100 mm mesh unless noted) |
 | --- | --- |
-| Glass door down to the floor in the rear wall, 760 x 1,930 mm | **Holds.** Twist stiffness unchanged. Its two top corners reach 1.1 plain and 1.7 with 2 mm more glass fibre on both faces; about 3 mm for 2.0. Edges about 2 kg lighter than round the rear window, door not counted. `rear_door.py` |
-| Twist stiffness (shear stiffness times thickness) with all openings | 2,250 N/mm in the lower house, 3,700 in the raised part; as a whole 32 and 22 MN·m². The trailer study's 1,900 is on the safe side |
-| 13 kNm of twist, all through the bare shell | Skins and window edges 6.7 or more, neck glue 14, **rail glue 1.1** without the bolts; 2.8 at 5 kNm |
+| Glass door down to the floor in the rear wall, 760 x 1,930 mm | **Holds.** Twist stiffness unchanged. Its two top corners reach 1.1 plain and 1.7 with 2 mm more glass fibre on 400 x 400 mm. More glass or firm foam there changes nothing, because the weak spot lies just below; **the same 2 mm made 1,000 mm high beside the door gives 2.2** and costs 1.6 kg more. Edges about 2 kg lighter than round the rear window, door not counted. `rear_door.py` |
+| Twist stiffness (shear stiffness times thickness) with all openings | 2,250 N/mm in the lower house, 3,700 in the raised part; 2,140 and 3,560 with a front door of 906 x 2,050 mm; as a whole 32 and 22 MN·m². The trailer study's 1,900 is on the safe side |
+| 13 kNm of twist, all through the bare shell | Skins and window edges 6.7 or more, neck glue 14, rail glue 1.1, if the frame feeds in the whole twist at the front end |
+| Rail glue in the whole house, 100 mm mesh | **2.7 or more in every road case, 4.2 in side load.** The shell then carries up to 10 kNm, but the twist enters along the whole rail. With one rail glue gone, or all of it, the bolts hold: see above. Nothing to add |
+| Front door 906 x 2,050 mm with its own rear top corner strengthened by 2 mm | Lowest 2.4 at 3 g. The hinge edge carries the door's 31 kg at 3 g: 0.9 kN down and 0.25 kN pull at the top hinge; rear door 43 kg: 1.3 and 0.3 kN (CALCULATED). Screws need a strip of solid glass fibre in the edge |
 | Neck and raised floor 60 or 86 mm higher | Nothing against it. Same roof: 4 to 5 kg lighter, all values within 0.1. Roof 60 mm higher too: 10 kg heavier, rail in the storm 1.40 instead of 1.46 |
 | Snow of 1.9 kPa beside a skylight of 1,943 x 966 mm (SAF-29) | Sag 11 mm or 1/207, 1/180 asked; lowest 3.4, with twice the snow 1.8. 70 mm mesh, `roof_load.py` |
 | Wind lifting the solar panels, 45 m/s, wind factor 2.5 (DEC-044) | Roof lowest 3.8. Under the feet of the 15 strips the foam sees about 0.01 MPa, CALCULATED |

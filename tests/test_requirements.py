@@ -47,7 +47,7 @@ def faults(q, hz):
 
 def test_every_requirement_can_be_tested_and_every_hazard_is_covered():
     q, hz = reqs(), hazards(); assert not faults(q, hz)
-    assert [f"SYS-{n:03}" for n in range(1, 19)] == [i for i in q if i.startswith("SYS-")] and len(hz) == 47
+    assert [f"SYS-{n:03}" for n in range(1, 19)] == [i for i in q if i.startswith("SYS-")] and len(hz) == 70
 
 
 def test_gaps_are_caught():
@@ -58,7 +58,7 @@ def test_gaps_are_caught():
 
 def test_weight_limit_agrees_with_the_shared_numbers():
     p = load(); s = reqs()["SYS-001"]; assert f"{p['limits']['loaded_mass']['value']:,} kg (12,500 lb)" in s["STATEMENT"]
-    ready = sum(v["value"] for k in ("mass_budget", "load_budget") for v in p[k].values()); assert f"{ready:,} kg likely" in s["STANDING"]
+    ready = sum(v["value"] for k in ("mass_budget", "load_budget") for v in p[k].values()); assert f"shared numbers still add up to {ready:,} kg" in s["STANDING"]
     assert f"{p['chassis']['design_mass']['value']:,} kg" in reqs()["SAF-06"]["STANDING"]
 
 

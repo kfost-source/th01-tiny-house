@@ -1,0 +1,86 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""The interface sheets name real files and real mismatches, and the check can tell an open mismatch from a closed one. A corrected design must not fail here."""
+import importlib.util, re, sys
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def own_name(name):
+    """Loads interfaces/<name>.py as interfaces_<name>, because cad/route and interior have a check.py too."""
+    spec = importlib.util.spec_from_file_location(f"interfaces_{name}", ROOT / f"interfaces/{name}.py"); m = importlib.util.module_from_spec(spec); sys.modules[spec.name] = m; spec.loader.exec_module(m); return m
+
+
+C = own_name("check")
+SHEETS = [s for s in sorted((ROOT / "interfaces").glob("ICD-*.md")) if s.name[:6] != "ICD-01"]
+FMEA = {l.split(",")[0] for l in (ROOT / "safety/fmea.csv").read_text(encoding="utf-8").splitlines()}
+LIST = (ROOT / "interfaces/mismatches.md").read_text(encoding="utf-8")
+
+
+def test_every_mark_in_a_sheet_is_in_the_list():
+    listed = set(re.findall(r"^\| \*\*(M-\d\d)\*\*", LIST, re.M)); used = {m for s in SHEETS for m in re.findall(r"M-\d\d", s.read_text(encoding="utf-8"))}
+    assert len(SHEETS) == 10 and used <= listed and set(C.status(C.figures())) <= listed
+
+
+def test_links_in_the_index_exist():
+    for link in re.findall(r"\]\(([^)]+)\)", (ROOT / "interfaces/README.md").read_text(encoding="utf-8")): assert (ROOT / "interfaces" / link).exists(), link
+
+
+def test_heater_by_hand():
+    """1,440 W in place of 750: room unit 1,000 + sockets 300 + 1,440 = 2,740 W."""
+    row = {l["n"]: l["run"] for l in C.E["loads"]}
+    assert C.figures()["half A with the water design's heater, W"] == row["Room mini-split"] + row["Room sockets"] + 1440
+
+
+def test_a_corrected_heater_and_pump_close_their_mismatches(monkeypatch):
+    monkeypatch.setitem(C.L["Water heater"], "run", 1440)
+    for l in C.L.values():
+        if "pump" in l["n"].lower(): monkeypatch.setitem(l, "half", C.L["Essential: water shutoff valve"]["half"]); monkeypatch.setitem(l, "shed", 0)
+    s = C.status(C.figures()); assert not (s["M-09"] or s["M-06"] or s["M-07"])
+
+
+def test_the_register_and_the_list_and_the_test_plan_agree():
+    reg = C.load("interfaces/mismatches.yaml"); listed = set(re.findall(r"^\| \*\*(M-\d\d)\*\*", LIST, re.M)); plan = (ROOT / "interfaces/test-plan.md").read_text(encoding="utf-8")
+    tests = {t: row for row in plan.splitlines() for t in re.findall(r"^\| \*\*(IT-\d\d)\*\*", row)}
+    assert set(reg) == listed and sum(m["safety"] for m in reg.values()) == 34
+    for n, m in reg.items():
+        assert m["status"] in ("open", "answered", "decided", "closed") and (m["status"] == "open") == (m["decision"] is None), n
+        assert all(f in FMEA for f in m.get("fmea", [])), n
+        assert m["proof"] and all(n in tests[t] for t in m["proof"]), n
+
+
+def test_every_sheet_has_a_test():
+    plan = (ROOT / "interfaces/test-plan.md").read_text(encoding="utf-8"); more = (ROOT / "interfaces/test-plan-2.md").read_text(encoding="utf-8")
+    for s in SHEETS: assert f"## {s.name[:6]}" in plan or f"| {s.name[:6]}: " in more, s.name
+
+
+def test_closed_but_still_there_is_reported(monkeypatch):
+    real = C.load; reg = real("interfaces/mismatches.yaml")
+    for m in reg.values(): m["status"] = "closed"
+    monkeypatch.setattr(C, "load", lambda p: reg if p.endswith("mismatches.yaml") else real(p)); found = C.status(C.figures())
+    assert {r[0] for r in C.table() if "CHECK BY HAND" in r[4]} == {n for n, o in found.items() if o}
+
+
+def test_split_and_renamed_rows(monkeypatch):
+    """Split as proposed in M-07: nothing left to say. Renamed without telling the check: it says so and does not guess."""
+    base = dict(C.L[C.ROWS["valve"]]); extra = {"Drinking pump": {**base, "n": "Drinking pump", "shed": 0}, "Nutrient pumps": {**base, "n": "Nutrient pumps", "half": "B", "shed": 0}, "Feed pump": {**base, "n": "Feed pump", "half": "B", "shed": 2}}
+    monkeypatch.setattr(C, "L", {**C.L, **extra}); monkeypatch.setattr(C, "ROWS", {**C.ROWS, "drink": "Drinking pump", "nutrient": "Nutrient pumps"})
+    s = C.status(C.figures()); assert s["M-06"] is False and s["M-07"] is False
+    monkeypatch.setattr(C, "ROWS", {**C.ROWS, "drink": "no such row", "heater": "no such row"}); s = C.status(C.figures())
+    assert s["M-06"] is None and s["M-09"] is None and any(r[4] == "cannot tell" for r in C.table())
+
+
+def test_first_tests_by_hand():
+    F = own_name("first_tests")
+    s = F.survive(); assert s["half A lost"]["tap water"] is False and s["half B lost"]["fresh air"] is True and s["all house power lost"]["alarms"] is True
+    assert (("overflow of T-501",), "T-501", ["drying coils"], "valve XV-104") in F.backflow()
+    assert any(set(f) == {"overflow of T-501", "level switch T-501"} and "nothing" in left for f, _, _, left in F.backflow()) and s["half B lost"]["hot water"] is False
+    fixed = {**F.VESSELS, "T-501": {**F.VESSELS["T-501"], "in": {k: v or ["coil drain valve"] for k, v in F.VESSELS["T-501"]["in"].items()}}}      # coils drained away when the tank is full
+    assert not any(len(f) == 1 and v == "T-501" for f, v, *_ in F.backflow(fixed))
+    same = [{**l, "half": "B", "shed": 0} if "tap water" in l["does"] else l for l in F.LOADS]; r = F.survive(same); assert r["half A lost"]["tap water"] and r["charge below 12%"]["tap water"]   # one half, never shed
+
+
+def test_load_list_is_complete_or_says_so():
+    F = own_name("first_tests")
+    assert len({l["id"] for l in F.LOADS}) == len(F.LOADS)
+    for l in F.LOADS: assert l["src"] and (l.get("gap") or None not in (l["run"], l["start"], l["h"], l["half"])), l["id"]
+    for d in {tuple(x) for v in F.VESSELS.values() for x in v["drops"]}: assert any(l[0] == d[0] and l[1] == d[1] and l[2]["gap"] for l in F.load("water/system.yaml")["links"] if len(l) > 2), d
