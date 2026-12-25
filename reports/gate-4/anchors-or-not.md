@@ -62,6 +62,14 @@ A thunderstorm's first gust is faster than all of these: there the alarm comes t
 - **The 7 itself may be too small.** It is twice a forecast error of 3.5 m/s, for a few hours. For a whole night an error of 5 is as likely (reviewer's judgment). Then the margin needed **with** an alarm that fails 30% of the time is 7.2 m/s: all the alarm gives is already used up.
 - **Nobody has tried how fast two sleepers get out.** Three minutes is a guess, seven is not absurd.
 - **It would sound often:** on 8% of nights with a forecast of 3, on 20% with 5. With a forecast of 8 on dry ground it needs its own setting, 11, or it sounds every second night; a wrong setting is then a new danger.
+- **How often, counted by the twin thread** (branch `gate5/digital-twin` d689912c, `sim/twin/night_gusts.csv`; typical-year airport wind, one reading an hour, gust 1.86 times that, forecast error of 3.5 m/s made up; not reviewed). Nights in a year, Denver / Minneapolis / Seattle / Phoenix / Atlanta:
+
+| | Allowed by today's rule | Of these, alarm would sound | Real gust still reaches 18 |
+| --- | --- | --- | --- |
+| Six straps | 214 / 191 / 228 / 309 / 238 | 6 / 5.5 / 2.4 / 1.1 / 3.3 | 0.3 / 0.4 / 0.2 / 0.1 / 0.3 |
+| No straps | 37 / 26 / 33 / 110 / 47 | 12 / 10 / 9 / 17 / 14 | not counted |
+
+  **So without straps about every third or fourth allowed night would end outside** (Phoenix every sixth). Nobody will trust such an alarm. Six straps are the way to sleep here. Airports are windier than a sheltered place; thunderstorms, soft ground and ice are not taken out.
 - **Coupling the truck instead of leaving is no way out.** It means working outside between house and truck in rising wind, takes longer than leaving, and the truck may not stand there while people sleep.
 
 **What would change it:** five night trials, dark and unannounced, both people outside and clear within 3 minutes; two separate wind gauges that are tested every evening; forecasts compared with the own gauge over 50 nights. **Then 5, 8, 13 and 15 could be proposed,** with the alarm at 8 on wet and 11 on dry ground.
