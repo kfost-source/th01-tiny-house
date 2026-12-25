@@ -178,7 +178,36 @@ Does one failed cell set off the next? Heat only. SIMULATED, sim/battery-spread/
   fire board, 45, high heat, aluminium 12 mm under all cells: stays, neighbour 149 mean, 163 at its face, MAY VENT, 4% of its heat used
   fire board, 45, high heat, aluminium 20 mm under all cells: stays, neighbour 134 mean, 148 at its face, MAY VENT, 2% of its heat used
 
-7. Round cells of 15 Ah, 6 mm of foam, six neighbours, no metal floor counted; hottest neighbour
+7. The open frame as drawn, 280 Ah, 3 mm, end cell, by warmth at the start; under the cells only the maker's thin steel case
+  still air, 25, high heat: 1 MORE RUN AWAY
+  still air, 30, high heat: 3 MORE RUN AWAY
+  still air, 35, high heat: 4 MORE RUN AWAY
+  still air, 40, high heat: 4 MORE RUN AWAY
+  still air, 45, high heat: 5 MORE RUN AWAY
+    usual heat, 45: stays, neighbour 134 mean, 144 at its face, MAY VENT, 4% of its heat used
+    high heat, 25, 5% of the hot gas on the neighbours: 3 MORE RUN AWAY
+    high heat, 25, one narrow side of the cells cooled instead of two: 3 MORE RUN AWAY
+    high heat, 45, if the maker has 6 mm of aluminium under all cells: 7 MORE RUN AWAY
+  moving air at the sides and below, 25, high heat: stays, neighbour 130 mean, 146 at its face, MAY VENT, 2% of its heat used
+  moving air at the sides and below, 30, high heat: stays, neighbour 136 mean, 152 at its face, MAY VENT, 3% of its heat used
+  moving air at the sides and below, 35, high heat: stays, neighbour 145 mean, 159 at its face, MAY VENT, 5% of its heat used
+  moving air at the sides and below, 40, high heat: stays, neighbour 158 mean, 170 at its face, MAY VENT, 13% of its heat used
+  moving air at the sides and below, 45, high heat: 4 MORE RUN AWAY
+    usual heat, 45: stays, neighbour 120 mean, 131 at its face
+    high heat, 25, 5% of the hot gas on the neighbours: stays, neighbour 133 mean, 149 at its face, MAY VENT, 3% of its heat used
+    high heat, 25, one narrow side of the cells cooled instead of two: stays, neighbour 151 mean, 164 at its face, MAY VENT, 9% of its heat used
+    high heat, 45, if the maker has 6 mm of aluminium under all cells: stays, neighbour 158 mean, 173 at its face, MAY VENT, 8% of its heat used
+  the same, 18 mm over the lid and air moving there too, 25, high heat: stays, neighbour 125 mean, 142 at its face, MAY VENT, 1% of its heat used
+  the same, 18 mm over the lid and air moving there too, 30, high heat: stays, neighbour 132 mean, 148 at its face, MAY VENT, 2% of its heat used
+  the same, 18 mm over the lid and air moving there too, 35, high heat: stays, neighbour 139 mean, 154 at its face, MAY VENT, 4% of its heat used
+  the same, 18 mm over the lid and air moving there too, 40, high heat: stays, neighbour 147 mean, 162 at its face, MAY VENT, 6% of its heat used
+  the same, 18 mm over the lid and air moving there too, 45, high heat: stays, neighbour 173 mean, 176 at its face, MAY VENT, 25% of its heat used
+    usual heat, 45: stays, neighbour 117 mean, 128 at its face
+    high heat, 25, 5% of the hot gas on the neighbours: stays, neighbour 128 mean, 145 at its face, MAY VENT, 2% of its heat used
+    high heat, 25, one narrow side of the cells cooled instead of two: stays, neighbour 141 mean, 156 at its face, MAY VENT, 4% of its heat used
+    high heat, 45, if the maker has 6 mm of aluminium under all cells: stays, neighbour 155 mean, 170 at its face, MAY VENT, 6% of its heat used
+
+8. Round cells of 15 Ah, 6 mm of foam, six neighbours, no metal floor counted; hottest neighbour
   usual: 75
   high heat, worn foam: 85
   the same, corner cell: 129

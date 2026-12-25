@@ -21,6 +21,10 @@ gas: {gone: 0.20, cp: 1.5, over: 500, kj_per_l: 12.7, lid: 0.30, burn_kj: 60}   
 tray: {kg: 12, cp: 900, gap_mm: 10, under_w_m2k: 10}      # aluminium tray 0.848 x 0.509, module on strips; moving air below. ASSUMED; size from the pack thread
 floor: {gap_mm: 40, board_mm: 25, board_k: 0.12, foam_mm: 80, foam_k: 0.025, room: 22}      # over the lid: air, fire board, then the house floor. ASSUMED
 other: {gap_mm: 40, area: 0.20}        # second module beside the long side, 40 mm between the trays (pack thread)
+open:                   # the open frame of gate2/floor-pack 32eeccb. "tray" is then frame and two cross tubes in one lump; over the lid the fire floor itself
+  tray: {kg: 41, cp: 480, gap_mm: 20, under_w_m2k: 10}      # 20 kg of frame and 21.5 of tubes a half, the pack lead's weights; losses ASSUMED
+  floor: {gap_mm: 6, board_mm: 40, board_k: 0.026, board_rho: 280, back: 8, room: 40}      # microporous boards with 20 mm of open air above
+  flame: {kw_m2: [25, 50, 100], k_near: 25}      # burning gas blown from one battery against the long side of the other: heat on it, ASSUMED
 start: 45
 outside: 35
 hours: 12
