@@ -130,18 +130,23 @@ Proposal for the guides, not a card yet:
 1. **Strap or wind alarm: get up, shoes on, take nothing.** Shoes and torch lie at the bed. **This alarm must sound different from fire and battery, best a voice: "Straps. Rear door."** In the older cards an unknown alarm sends people out of the bed window; in wind that is wrong.
 2. **Look at the voltage meter beside the door.** Over 12 V direct or 5 V alternating: or nobody knows: go on as [below](#if-the-frame-may-be-live), **not by point 4.** Main switch off in passing.
 3. **Always the rear door.** Nobody can judge wind and sliding side in the dark. The front door only if the rear one is blocked: its steps stand 20 cm from a strap, so turn away from the strap.
-4. **Only if the meter shows less: hold the insulated rail. Sit down at the last step and feel for the ground.** Then off, both feet, and no hand on the house any more.
+4. **Only if the meter shows less and the house has not moved: hold the insulated rail, step off,** both feet, and no hand on the house any more. Nobody sits down to feel for the ground.
 5. **Straight on, 10 m behind the house,** then to the solid building. Not across a strap, chain, cord or hose. Count who is there. Nobody goes back before daylight and calm.
 6. If the house is already sliding or tipping: **stay on the floor at the wall the wind comes from, away from hob and glass, and leave when it is still.**
 
 ### If the frame may be live
 
-**Electrical's answer after its review, passed on by the coordinator on 2026-12-25; the full list is with the guides thread and was not read here.** A judgment, no test. Not to be practised with power on.
+**Electrical's answer after its review, passed on by the coordinator on 2026-12-25; the points below came through the guides thread.** Judgment and hand sums, no test; the limits for the body still need a source. Not to be practised with power on.
 
 1. Shoes on, lamp, down the **insulated steps, a hand on the insulated rail.** Standing on the house is not the danger; touching bare metal of the house and the ground at once is. Shine down first, nobody feels for the ground with a foot.
 2. **One person at a time, off the lowest step onto the ground, then let go of the rail** and touch nothing of the house again. 10 m away, clear of straps and cord.
 3. **Nobody jumps unless the steps are missing.** Only then: let go of everything, feet together, small shuffling steps.
-4. Never hand each other down, never reach back. Nobody goes back.
+4. **Whoever is slower goes first,** helped from behind while both are still on the house. Never hand each other down from the ground, never reach back. Nobody goes back.
+5. **After a slide a low reading on the meter proves nothing:** go as if the frame were live, and do not sit down on the step with a foot on the ground.
+6. **Fire without a voltage alarm: leave at once, as usual.** In a fire neither meter nor jump counts, only getting out.
+7. The first 3 m in short steps; touch no strap, chain or front leg. **Nobody who lives there pulls the plug:** the site's operator or the utility cuts it.
+
+**Before a storm:** on soft or wet ground nothing is plugged in when strong wind is forecast; unplug while it is calm, solar off. If the night needs outside power for heat, nobody sleeps there. Until these steps are built and tested, the house is not for anybody who cannot jump, and never for people who cannot climb down such steps.
 
 So children and people who cannot jump have a way, **as long as the steps are there and pass a wet test of 24,000 ohm.** If they are gone, there is still no answer for them.
 
