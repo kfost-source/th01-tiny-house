@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Draft: what still lights the way out and sounds the alarm when battery gas switches the house off (`interfaces/ICD-14-floor-battery.md`, section 4). Carbon monoxide stops all fans; nothing restarts by itself after smoke; three finished batteries compared, none chosen; a battery duct that blocks at night is an open danger. On paper only; the corrections after one review were not reviewed again.
 - Draft: connection sheets and climate sequences follow the decided points: no diesel heater, no mushroom box, a dark battery half sends everybody out, everybody leaves below -20 °C outdoors, everything that sparks or heats goes off on battery gas. The floor battery sheet now holds for another product too. On paper only; the corrections after one review were not reviewed again.
 - Draft: how a flat battery pack under the floor joins the house (`interfaces/ICD-14-floor-battery.md`), one set of sizes for five threads; N-50 to N-54 new; what waits for the project lead listed in `interfaces/disagreements-status.md`. On paper only.
 - Draft: the alarm that wakes people on a cold night (`interfaces/ICD-13-cold-night-alarm.md`), sixth version with climate's stricter rule; questions for a designer of safety circuits (`safety/reviews/wake-alarm.md`). On paper only. Fitted to electrical's night switch: heaters at night stay forbidden, no bypass. Acid and refrigerant alarms cut the dosing machine's power (ICD-01, ICD-07).

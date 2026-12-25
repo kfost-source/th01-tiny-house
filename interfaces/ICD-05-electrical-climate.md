@@ -13,9 +13,9 @@ Sources: `electronics/power/system.yaml`, `reports/gate-1/electrical.md`, `repor
 | Hood | 95 L/s | In a 100 W kitchen row | B, 25% | Agreed |
 | Shower fan, garden fans, damper, coil pumps | Needed | Not listed | none | **M-13** |
 | Lamps off on a refrigerant leak | Needed at once | Two lamp banks, one on each half; relays act on voltage only | A and B | **M-02** |
-| Wet-pad fan at the bed | 100 L/s, by hand, when cooling is lost | **No supply:** it was to hang on the 12 V battery of the diesel heater, which is out | none | **Open, N-37** |
+| Wet-pad fan at the bed | none | **Out of the design** (climate, 05:04 UTC): nobody shelters at the bed in heat | none | N-37 |
 | Power bay | none | 71 L/s outdoor air, never from the rooms | | Agreed |
-| Battery pack | Held at 8 to 10 °C by a warmer of its own ([ICD-14](ICD-14-floor-battery.md)) | Charging stops at 4 °C, back at 6; stops at 40 to 42 °C | each half its own | **N-50, N-51** |
+| Battery pack | Held at 8 to 10 °C by a warmer of its own ([ICD-14](ICD-14-floor-battery.md)) | Charging stops at 4 °C, back at 6; stops at 40 to 42 °C. **These switches stop the chargers only, never the battery contactors** | each half its own | **N-50, N-51** |
 
 **The hob pauses the garden machines** through a relay (electrical). The climate model does not know this; minor for normal cooking.
 
@@ -25,7 +25,7 @@ Sources: `electronics/power/system.yaml`, `reports/gate-1/electrical.md`, `repor
 | --- | --- | --- |
 | Inverter A alone lost, its battery half alive | Until someone switches: garden doors open, doorway fan on, **only while the leak sensor is healthy and quiet** (SAF-25). After that the room unit runs again and the garden follows it | Panel A moved to inverter B by hand. The garden unit, dehumidifier and hob then stay off, **M-15** |
 | Inverter B alone lost, its battery half alive | Room unit follows on, garden doors open (same condition), lamps down; no drying | Panel B moved to A by hand |
-| **One battery half dark, or both, cause not known** | Cooling, heat and one or both fans lost. **Everybody out at once** (N-52); it may be a failing cell | Alarm battery stays on. **Nobody goes in to change over until the cause is known** |
-| Red switch pressed by a person | Both halves dark. People are leaving for the reason they pressed it | The same |
+| **One battery half dark, or both, cause not known** | Cooling, heat and one or both fans lost. **Everybody out at once** (N-52); it may be a failing cell | Sirens on their two batteries, exit lights on a battery in each lamp (table in [ICD-14](ICD-14-floor-battery.md), section 4). **Nobody goes in to change over until the cause is known** |
+| Red switch pressed by a person | Both halves dark. People are leaving for the reason they pressed it | The same. Started again by **one start button, inside** (project lead, 05:02 UTC) |
 | Fan supply lost | One fan left. 7.5 L/s is accepted (SAF-14); the watts for it are not stated, **M-03** | The other 24 V supply carries on |
 | Climate unit draws too much | none | Breaker or inverter opens; half's 120 V loads are lost |
