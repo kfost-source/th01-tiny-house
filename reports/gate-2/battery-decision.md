@@ -11,7 +11,7 @@
 | **Frost night, -20 °C, power fails** (nobody sleeps there in any of the three) | Alarms, fresh air and frost protection for about 2.5 days, if full | 10 to 16 hours. Leave the same day | Leave at once. Pipes can freeze |
 | **Money** | about $13,000 to 15,000; up to $21,000 if the cheaper cure for shock fails | about $3,100, extra cut-off not priced; power for the full garden 5,400 to 7,700 kWh a year, probably more: being summed again | the same power; a battery later |
 | **Weight; left under the limit of 5,670 kg** (211 kg today) | 427 kg; **146 left.** Up to 452; 121 left | 300 kg; **273 left** | 0 kg; 573 left, but a later battery needs its share |
-| **Not proven** | Any distance. Shock on wet grass. Room under the house. Whether one person can do it | Room under the house. The extra cut-off. Hydrogen: **OPEN**, the fire thread is judging | That a better battery will come |
+| **Not proven** | Any distance. Shock on wet grass. Room under the house. Whether one person can do it | Room under the house. The extra cut-off. That weak charging keeps the hydrogen low enough | That a better battery will come |
 | **Worst thing that can happen** | Somebody leaves a battery under the house and it burns while people sleep | The charger sticks, the cut-off fails too, and hydrogen explodes under the floor | A power cut stops the fresh air at night and nobody wakes |
 
 ## What we recommend
