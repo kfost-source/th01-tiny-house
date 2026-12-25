@@ -58,6 +58,8 @@ None is described as pulling at a slant. We found none for hire in the USA that 
 - **The scale does not see the sideways part.** We count 5% lost in the block (ASSUMED). At 10% it would be 10.2 kN instead of 10.7. Measure it once, with a second scale at the far end.
 - **Passed means:** the head moved 50 mm at most, up and sideways counted together, and stands still at the end of the minute. The [federal rule](https://www.law.cornell.edu/cfr/text/24/3285.402) allows 50 mm up and 75 sideways at this pull.
 
+**News from the trailer study (2026-12-25, not in our sums):** the front places may move about 38 cm forward, to x 1.97 m. If the landing legs stay, the front line can then run straight across too, about 38 cm from the legs' middle.
+
 ## The anchor itself
 
 - **Every anchor needs a plate beside its shaft,** 46 x 34 cm, 7.5 cm from the shaft on the side of the pull, top level with the grass ([rule](https://www.law.cornell.edu/cfr/text/24/3285.402), [Florida's list](https://www.flhsmv.gov/pdf/dealerservices/anchlist.pdf)). Without one the shaft bends right through at about 2 kN sideways. In the test series a bare one gave only about 5 kN at 40 degrees after moving 10 cm.
