@@ -49,7 +49,7 @@ Newest window design (branch `gate2/windows-door`): leaf 34 x 70 mm of glass fib
 | Middle one open: edge bows | 2 / 3 mm | 7 / 10 | **49** |
 
 - **Any two of the three hold with more than the factor of 2 that SAF-08 asks.** Twist and glass are left out; the glass helps.
-- **The rear door is too soft in this frame.** For 20 mm at most it needs about 12 kN m², three times as much, or a fourth latch.
+- **The rear door is too soft in this frame.** For 20 mm at most it needs about 12 kN m². **Answer: a stiffer leaf, not a fourth latch,** because every latch can jam. Strips of straight-fibre glass under the sheet, 20 x 8 mm outside and 27 x 5 inside (sizes from the window owner), give 13.6 kN m² (40 GPa, ASSUMED). The loose corner then opens 17 mm and the edge bows 14, for **1.1 kg an upright.** They do not cross the frame, so they carry no cold through it. The hinge upright gets the same, and three hinges, so that one open hinge is held too. Agreed with the window owner.
 
 **Two points from the window study's reviewer:**
 
@@ -166,7 +166,7 @@ The empty house without straps must keep the 1.5 of SAF-17 against tipping, pane
 ## Checks
 
 - Sums: `sim/holds/results.csv`, `tests/test_holds.py`. Forces out at 22 m/s use the panel study's own formula, so their agreement is no second proof.
-- **Review:** a separate reviewer found 12 faults, all acted on. The worst: an outside bolt that could lock people in; a frame check that left out twist (22 mm, not 7); the tray praised as lightest when it is not; the case "nobody home" missing from the power. They recomputed the wind, window and panel forces and found them right. The corrections, and all of "Three latches" and "Wind on each wall", were not reviewed again.
+- **Review:** a separate reviewer found 12 faults, all acted on. The worst: an outside bolt that could lock people in; a frame check that left out twist (22 mm, not 7); the tray praised as lightest when it is not; the case "nobody home" missing from the power. They recomputed the wind, window and panel forces and found them right. A second reviewer checked "Three latches" and "Wind on each wall" and found the sums right; the code values stay unread, and the new strips were not reviewed.
 
 ## Not covered
 

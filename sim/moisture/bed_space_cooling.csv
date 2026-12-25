@@ -1,0 +1,5 @@
+closure,fresh_l_s,recovery,load_mean_w,load_peak_w,whole_mean_w,whole_peak_w,share_of_cooling_pct,electric_mean_w,whole_electric_mean_w,rest_of_house_mean_c,rest_high_c
+insulated door or panel,10.0,0.8,448.8,600.9,1086.5,1683.7,41.3,217.0,438.2,41.1,47.1
+insulated door or panel,10.0,0.0,570.0,813.9,1086.5,1683.7,52.5,262.1,438.2,41.1,47.1
+curtain,10.0,0.8,816.8,1119.3,1086.5,1683.7,75.2,354.0,438.2,41.1,47.1
+curtain,10.0,0.0,938.0,1330.5,1086.5,1683.7,86.3,399.1,438.2,41.1,47.1

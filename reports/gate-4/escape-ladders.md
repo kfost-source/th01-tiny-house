@@ -39,6 +39,8 @@ The window study (pull request 59) found that the bed windows open outwards and 
 - **Grab handles** beside the window, clear of its wing at 100 degrees: nothing else is left to hold.
 - **The bath window** needs the same. The rear window is now planned as a glass door: layout.
 
+> **The ladders are now designed** by the roof panel thread: `reports/gate-2/escape-ladder-design.md` on branch `gate2/escape-ladders`, reviewed there once. It keeps the ladder chosen here and has its own numbers for wall, foot and ground. Where the two differ, that page counts. The list below was its starting point.
+
 ## What the hooks must do (for whoever draws them)
 
 For each bed window. Forces CALCULATED from ASSUMED people: two of 100 kg with half as much again for movement, 2.9 kN; the ladder's label is 3.3 kN.

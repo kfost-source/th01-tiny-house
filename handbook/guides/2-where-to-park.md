@@ -19,9 +19,9 @@
 ## 2. Room
 
 - [ ] The house reaches about 7.8 m (26 ft) back from the hitch.* Measure its height before the first trip. <!-- guides -->
-- [ ] Clear ground under both bed windows, the bath window, the rear window and the front door.*† <!-- SAF-40, M-53 -->
-- [ ] Free strip for eight ground panels: about 17 x 2 m (56 x 7 ft) in one row, in the sun, away from the ways out.* <!-- guides -->
-- [ ] Ground that gets wet or dewy, also at night: leave the panels packed.*† No page says yet how to switch them off once it is wet. The roof alone gives about a third to a half of the power. <!-- SAF-09, guides, M-43 -->
+- [ ] Clear, firm ground under both bed windows, the bath window, the rear window and the front door. At the bed windows within 4 in (10 cm) of the height at the wheels: ladders.*† <!-- SAF-40, M-53 -->
+- [ ] For later, ground panels: a free strip for eight, about 17 x 2 m (56 x 7 ft) in one row, in the sun, away from the ways out.* <!-- guides -->
+- [ ] Until then leave them packed, on dry ground too.*† The roof alone gives about a third to a half of the power. <!-- SAF-09, guides, M-43 -->
 
 ## 3. Which way round
 
