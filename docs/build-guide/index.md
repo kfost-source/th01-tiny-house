@@ -6,7 +6,7 @@ This is a first draft for strangers who may one day build the house, or only one
 
 **Can I do it?** You need two people, one or two helpers on about 15 days, a hall about 15 x 9 m, a hoist, and patience for about a year and a half of full-time work. Much of it suits an experienced hobby builder. Some of it does not: see [who must do what](licensed.md).
 
-**The trailer is not chosen yet.** Two are left: a shorter gooseneck with the bed over the truck, and an 8.0 m bumper-pull. Most of the work is the same. Steps for one of them say so, and boxes show where the two differ.
+**The trailer is chosen:** a shorter gooseneck with a body of 7.4 m and the bed over the truck. The joint between its steel neck and the aluminium rails is being redesigned, so the steps for it are left open.
 
 ## The whole house
 
