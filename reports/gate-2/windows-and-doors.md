@@ -119,6 +119,29 @@ Checked by reading and by a plan-view sum (`sim/windows/clash.md`, CALCULATED): 
 
 Left out: soft seals, screw heads, cables, ice, the open leaf against ground panels, straps, truck and steps. Latch sizes are ASSUMED. A sample must show it.
 
+## The windows in the newest plan
+
+Read from the second version of the plan, `cad/route/plans/gooseneck-7400.yaml` on branch `gate2/interior-short` (af72790, not reviewed), by hand. Lengths in mm; x from the front wall, y from the sun side, heights above the lower floor.
+
+| Opening | Hole in the plan | Ours | Fits? | What must change |
+| --- | --- | --- | --- | --- |
+| Front door | 906 x 2,050 | the same | **yes** | Hinge at the front edge, x 1,040. Hinged at the rear, the open leaf would cover the bay's hatch |
+| Rear glass door | 760 x 1,930 | the same | **only with two conditions** | Hinge on the sun side, y 700: hinged at y 1,460 the leaf hits the outdoor unit (y from 1,500, at 100° it needs 1,580). And the sun bench stands in front of 340 of the 760 while it is down, so the way is clear only when it has sprung up and the table is down |
+| Garden window | 1,850 x 1,500 | the same | **yes** | The roller's crank must come out where a hand reaches it past plants and garden glass |
+| Bed windows | 950 x 800 each | the same | **yes** | Hinges at the front edges, x -2,050 and -1,800. Lowest edge of the way 85 above the mattress: easy to climb, easy to fall out |
+| Bath window | 660 x **1,180**, from 920 | 660 x 1,160 | **no** | See below |
+| Kitchen window | 586 x 860, **drawn as opening** | the same, **fixed** | **size yes, kind no** | Draw it fixed. It cannot be opened for air, and it is 100 above the hob: with the fire study |
+| Skylight | 1,848 x 941 | sun cover made for 1,870 x 1,070 | smaller | Our roller and mat get smaller too, nothing else |
+
+**Bath window, four points:**
+
+1. **Too high.** The way begins 44 above the hole's edge: 964, of 914 allowed (limit as given by the ladder study). A hole from 870 to 2,030, 1,160 high, gives 914. Whether the cabinet of 450 counts as a step is a question for the rule's reader.
+2. **The basin stands in front of the cabinet** (y 505 to 865, the cabinet reaches to 500), in a gap of 320 between shower and wall. A person gets to the step only over the basin or through the shower. Swap basin and cabinet, or make the way through the shower on purpose.
+3. **The window lies behind the shower for 360 of its 660.** Only a curtain may hang there, no fixed glass. Latches, cables and flap get wet: stainless parts, and a drip edge over them.
+4. **No room for a grab bar beside the latches:** 20 to the bath wall. It must go on that wall or above.
+
+Also old in the plan: 36 kg of screens closed by hand (now 20), a ladder at the bench window.
+
 ## Things to know before ordering
 
 - **Height above sea.** Sealed glass bulges when the house climbs, and small windows take it worst. The climb counts from the place where the glass was sealed (CALCULATED, gas 20 K warmer too, limit 65 MPa):
