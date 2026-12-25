@@ -36,6 +36,8 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("BATTERY GAS, GET OUT", DANGER, "Everyone leaves now and stays far away. Touch no switch. A battery can burn again hours later.", FIRE),
     ("BATTERY FAULT, GET OUT", DANGER, "Everyone leaves now and stays far away. Call the fire service from outside.", FIRE),
     ("REFRIGERANT GAS, GET OUT", DANGER, "Everyone outside now. Entrance door stays open, garden doors shut. No switch, no flame.", GAS),
+    ("battery, somebody works on it", SOON, "Nobody sleeps here until it is repaired. Is nobody working on it now? Everyone out, and call for help from outside.", FIRE),
+    ("the wire that tells about the stop relays", SOON, "Have the wire repaired. The relays themselves still work.", None),
     ("Nobody goes back in before", DANGER, "Wait outside, far away. The reset button is no permission.", None),
     ("ONE ROOM IS OVER 30 C", DANGER, "Look at that room now. True? Everyone and all pets out, to a cool place.", HOT),
     ("NOBODY ALONE HERE", SOON, "Take pets and anybody who needs help with you.", HOT),

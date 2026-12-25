@@ -840,6 +840,9 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Control system (2026-12-24, DEC-025)
 
+- **Version 2, first step (2026-12-25):** rules for people's safety, attacked by two other readers, whose 69 tests pass. May be used as a simulation, not near people. Not run yet: the full fault run. What changed and what is open: `reports/gate-1/controls.md`, section Version 2. **Correction:** shore power counted as sunshine, so version 1's cold results on shore power are too good.
+- The lines below describe version 1.
+
 - **Not fit for use.** A concept that runs in a simulation, with known dangerous gaps.
 - **Result:** three layers: hard-wired safety, six small controllers, a home server that may only ask for four modes. The logic runs against a simulated house. 56 of 30,552 fault cases break a rule, 3 of them silently (SIMULATED). The largest group is a failed power controller: a battery half goes flat.
 - **Not met:** SYS-009 for a hidden leak behind a running tap (stopped at 25 litres or 5 minutes) and for the drinking tank itself; SYS-003 in deep cold on 5 L of diesel. Wrong truck figures can light READY.

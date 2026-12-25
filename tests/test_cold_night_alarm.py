@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """ICD-13 in the simulated house: every row of its section 7, and eight nights. All results SIMULATED."""
 import sys
 from pathlib import Path

@@ -84,6 +84,7 @@ The knob by the door sets the mode. On AUTO the server may ask for one of three.
 | Maintenance | 18 / 26 °C | 15 L/s | half | on | off | allowed | not fitted |
 | Emergency | 17 / 27 °C; off after smoke, gas or carbon monoxide | 15 L/s; none after smoke, gas or carbon monoxide | off | off | off | off | off |
 
+- **Maintenance:** no siren for water in a battery case or a half that dropped out, because somebody works there; the panel names it and buzzes. An alarm that already stood before the knob was turned stays until a person presses the reset.
 - **Maintenance:** the part being worked on is locked out by hand with its own isolating switch or valve and a padlock. Software lockout does not count.
 - **Emergency** starts by itself on smoke, carbon monoxide, battery gas, refrigerant, a battery fault or the red button. It ends only when the alarm is quiet and a person presses reset. After smoke, gas or carbon monoxide there is **no heat** either: people come before pipes. The panel and the message say how many hours are left until 5 °C and whether the water is drained. Frost valves let it out by themselves. Climate, power and garden controller each remember the alarm, so a silent panel starts nothing.
 - **A leak is not Emergency.** Water goes off, heat and air stay on.
