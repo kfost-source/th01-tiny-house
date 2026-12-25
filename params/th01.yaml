@@ -55,7 +55,7 @@ shell:
 
 layout:                           # PLAN = cad/route/plans/gooseneck-7400.yaml, first version
   axle_x:           {value: 5670, unit: mm, owner: chassis, label: SIMULATED, basis: "PROVISIONAL; axle centre behind the pin, PLAN and the sway study of the shorter gooseneck; set it after weighing"}
-  tongue_load:      {value: 1080, unit: kg, max: 1250, shown_max: 1225, owner: chassis, label: SIMULATED, basis: "PROVISIONAL planning figure, not proven; 19.8% of the 5,459 kg to plan with, 20.1% of the likely 5,369. True load at most 1,250 kg by a frame that is still being repaired; a scale must SHOW 1,225 kg (2,700 lb) or less. Sway sets no upper share, so the old 21% is gone"}
+  tongue_load:      {value: 1080, unit: kg, max: 1250, shown_max: 1225, owner: chassis, label: SIMULATED, basis: "PROVISIONAL planning figure, not proven; worked out before the battery of DEC-055 and not redone; 19.6% of the likely 5,522 kg, was 20.1% of 5,369. True load at most 1,250 kg by a frame that is still being repaired; a scale must SHOW 1,225 kg (2,700 lb) or less. Sway sets no upper share, so the old 21% is gone"}
   floor_above_road: {value: 837, unit: mm, owner: chassis, label: ASSUMED, basis: "finished floor; underside of the floor at 700 mm"}
   bath_length:      {value: 1140, unit: mm, owner: water, label: CALCULATED, basis: "clear, at the front; PLAN, to the bath wall"}
   bed_length_x:     {value: 2030, unit: mm, owner: industrial_design, label: CALCULATED, basis: "the bed on the raised part, lengthwise; PLAN"}

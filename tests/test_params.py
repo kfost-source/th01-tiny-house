@@ -52,7 +52,7 @@ def test_weight_limit_is_12500_lb_and_the_drawn_frame_is_only_good_for_less():
 
 def test_hitch_load_lies_between_its_limits():
     p = load(); s = sum(v["value"] for k in ("mass_budget", "load_budget") for v in p[k].values()); t = p["layout"]["tongue_load"]
-    assert round(t["value"] / s, 3) == .201 and p["limits"]["tongue_fraction_min"]["value"] * s <= t["value"] <= t["max"] == 1250
+    assert round(t["value"] / s, 3) == .196 and p["limits"]["tongue_fraction_min"]["value"] * s <= t["value"] <= t["max"] == 1250
 
 
 def test_body_fits_between_pin_and_rear():

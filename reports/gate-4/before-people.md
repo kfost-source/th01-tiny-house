@@ -1,24 +1,25 @@
 # What must be true before anyone sleeps in or tows this house
 
-2026-12-25. **Today nobody may sleep in it and nobody may tow it.** The house exists only on paper, and of the 57 lines below **28 fail on paper, 23 are not shown and 6 hold in part.** None is proven.
+2026-12-25. **Today nobody may sleep in it and nobody may tow it.** The house exists only on paper, and of the 58 lines below **28 fail on paper, 24 are not shown and 6 hold in part.** None is proven.
 
 **How to read it.** *Fails*: our own sums say it misses the limit. *Not shown*: no result, or parts not chosen or drawn. *Partly*: some of the limit holds on paper. Nothing was measured, so "holds" never means more than "on paper". Owner is the kind of work that must close the line; all full limits are in the [safety rules](../../requirements/safety-and-legal.sdoc). The state comes from the rules' own notes, their newest text on branch `gate2/shorter-gooseneck`, and the [virtual tests](which-tests-can-run.md).
 
 ## Before anyone sleeps in it
 
-**Even when every line is met:** nobody sleeps, naps included, while a battery is under the floor, until its gas path is proven (SAF-01), and **on battery nobody sleeps when the forecast low is under 10 °C (50 °F),** until garden lamps, dehumidifier and water heater are locked off at night by wire. After that the lines are +2 °C with both climate units and +5 °C with the room's alone. On shore power they are -15 °C (5 °F) and -5 °C (23 °F), with both battery halves at 90% at bedtime. With only the garden's unit, or none, the line is 10 °C too. People are woken at 80% battery on shore power in frost, at 40% on battery, and when shore power is lost: they get up at once, dress, go to the warm vehicle and leave. All provisional. Everybody leaves at a forecast gust of 18 m/s (40 mph), or when the bed or rooms reach 30 °C.
+**Even when every line is met:** nobody sleeps, naps included, while a battery is under the floor, until its gas path is proven (SAF-01), and **on battery nobody sleeps when the forecast low is under 10 °C (50 °F).** On shore power the lines are a forecast low of -5 °C (23 °F) with both climate units and +2 °C (36 °F) with the room's alone, with both battery halves at 90% at bedtime, the bed's door open and its fan running. With only the garden's unit, or none, the line is 10 °C too. People are woken at 80% battery on shore power in frost, at 40% on battery, and when shore power is lost: they get up at once, dress, start the vehicle with its exhaust clear and leave. All provisional. Nobody sleeps above a forecast gust of 11 m/s (25 mph) on wet or 13 m/s (29 mph) on dry ground, and everybody is out before 15 m/s (34 mph), or when the bed or rooms reach 30 °C.
 
 | What must be true | Rule | Today | Owner |
 | --- | --- | --- | --- |
 | **Fire and ways out** | | | |
 | After the smoke alarm everybody has 3 minutes or more to get out | SAF-10 | **Fails:** 30 to 55 seconds are left by the first sum. By a newer one about 114 (36 to 199) for a fire in the bed with today's bedding, and about 36 for two people at the table in a kitchen fire | Fire |
 | Two ways out of the bed, also when the bed itself burns | SAF-40 | **Fails** for a fire in the bed; no window chosen | Fire, layout |
+| A wheel fire under the house wakes sleepers in time | SAF-49 | **Not shown:** sensors, siren and lit window not drawn; the garden window over the wheels may break first | Fire, controls |
 | Both people are on the ground within 60 seconds | SYS-011 | **Fails:** 53 seconds with a window each, 71 with one jammed, 83 to 99 with a person who needs help; times guessed | Fire, layout |
 | Every alarm sounds different, wakes people and says what to do | SAF-44 | **Not shown:** no list of sounds, no sounder chosen; the alarm that wakes people when the house gets cold is designed on paper only | Controls |
 | Going back in after an alarm: who decides, with which meter | SAF-45 | **Not shown:** no meters or values chosen | Fire |
 | Every protection can be tested, and is | SAF-41 | **Not shown:** half of them have no part chosen | Controls |
 | **Battery and electricity** | | | |
-| A burning battery pack stays in its box, its gas stays out of the house | SAF-01 | **Fails:** no box of our own can be shown to hold a gas blast, and the gas reaches a way out. Closed units in open air are being studied | Battery, fire |
+| A burning battery pack stays in its box, its gas stays out of the house | SAF-01 | **Fails:** two finished batteries low in the floor are chosen (DEC-055), but no way out is shown when their gas pipe is blocked | Battery, fire |
 | The battery protects itself against frost, heat and overcharging | SAF-02 | **Fails** in the older drafts with one dead part; newer one on paper only | Electrical |
 | No single fault gives anybody a shock, solar panels included | SAF-09 | **Fails** on published data: no fitting earth-fault device found | Electrical |
 | Chemicals and fuel are kept away from the power bay | SAF-39 | **Fails** in the last merged plan: the acid machine is under the power bay. The newest plan parts them | Layout |
@@ -34,7 +35,7 @@
 | Heat and unfrozen water for 24 hours with the power lost at -37 °C | SAF-22 | **Fails:** fuel in the heater for about 15 hours. Draining takes 8 minutes for drinking water, 38 for all water; 10 allowed | Climate, plumbing |
 | Any one failure leaves light, air, alarms and water | SYS-006 | **Fails:** 72 of 116 single failures still hurt or stop something | Electrical, controls |
 | Everything important also works by hand, without the server | SYS-007 | **Fails:** missing are a fuel tap for the diesel heater, a switch for the water heater and others | Controls |
-| Straps on every night, and they hold the storm; each anchor pull-tested | SAF-17 | **Fails:** three straps a side hold on paper up to a gust of 22 m/s (49 mph), when people must already be gone. The 45 m/s storm is not shown, weak ground is too weak. Today's frame has anchor places for two of six; ten do not fit | Shell |
+| Straps on every night, and they hold the storm; each anchor pull-tested | SAF-17 | **Fails:** three straps a side hold by a careful sum up to a gust of 15 m/s (34 mph), when people must already be gone; being counted again. The 45 m/s storm is not shown, weak ground is too weak. Today's frame has anchor places for two of six; ten do not fit | Shell |
 | A car or a shelter within reach, and reserve water | SAF-43 | **Not shown:** the arriving page asks for it now; nobody has tried it in the cold | Owner's guides |
 | Snow, hail and a person on the roof | SAF-29 | **Fails** beside the skylight by sag; hail not studied | Shell |
 | Stands on legs that hold twice their load, never tips | SAF-16 | **Fails:** front legs 1.5 to 1.7 times on uneven ground; rear jacks need about 28 kN, the rule asks only 20. It does not tip | Trailer |

@@ -112,7 +112,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | SAF-11 | HZ-06 | IT-12, IT-26 | **main limits** | none found | incomplete |
 | SAF-12 | HZ-07 | IT-05, IT-24, IT-26 | **main limits** | none found | incomplete |
 | SAF-13 | HZ-21 | IT-11 | a piece | none found | incomplete |
-| SAF-14 | HZ-08, HZ-53, HZ-62, HZ-66 | IT-13, IT-16, IT-22, IT-26, IT-56 | **main limits** | Procedure B in test-procedures.md holds the newer limits | incomplete |
+| SAF-14 | HZ-08, HZ-53, HZ-62, HZ-66, HZ-74 | IT-13, IT-16, IT-22, IT-26, IT-56 | **main limits** | Procedure B in test-procedures.md holds the newer limits | incomplete |
 | SAF-15 | HZ-09 | IT-01, IT-04, IT-26 | a piece | none found | incomplete |
 | SAF-16 | HZ-10 | IT-26, IT-48 | a piece | Does not tip forward with 400 kg over the pin (hand sum); branch gate1/neck-frame: one leg 20 mm low puts 26 kN on the worst leg; reports/gate-4/which-tests-can-run.md | **none** |
 | SAF-17 | HZ-16, HZ-31 | IT-26 | words only | Tipping sums, branch gate2/deck-shell; new anchor rules in review | **none** |
