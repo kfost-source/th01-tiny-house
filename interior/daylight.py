@@ -19,7 +19,7 @@ m3 = lambda q: [(q[0] - F0) / 1000, (q[1] - F0) / 1000, *[c / 1000 for c in q[2:
 
 
 def build(name):
-    c = K.get(name); L = (c["length"] - F0) / 1000
+    c = K.get(name); L = (c["length"] - F0) / 1000; ZD = c.get("deck_floor", K.D["floor"]) / 1000; paint = c.get("paint", {})      # paint: share of light sent back, by box or surface name
     def plane(f, u0, u1, v0, v1):
         if f == "xL": return [(L, u0, v0), (L, u0, v1), (L, u1, v1), (L, u1, v0)]
         if f == "xs": return [(X0, u0, v0), (X0, u1, v0), (X0, u1, v1), (X0, u0, v1)]
@@ -33,11 +33,15 @@ def build(name):
     for k, x in c["boxes"].items():
         if x["box"][5] <= 0 or x.get("outside") or "inside" in x or x.get("later") or x["kind"] in ("bath", "rail") or k in ("garden tanks", "drinking water", "water treatment", "catch tank"): continue
         q = m3(x["box"])
+        if k.startswith(("garden top", "garden rear end")): continue      # clear film; the front one is part of the pane below, which runs to the ceiling
+        if k == "garden glass front":      # glass, already drawn as the pane at the trays' edge; here only its frames: 4 posts 60 wide, a rail at the top, sizes ASSUMED
+            f_ = "p_front" if k in paint else "cabinet"; n_ = [q[0] + (q[1] - q[0] - .06) * i / 3 for i in range(4)]
+            r += "".join(Y.box(f_, f"post{i}", a, a + .06, q[2], q[3], .72, H) for i, a in enumerate(n_)) + "".join(Y.box(f_, f"rail{i}", a + .06, n_[i + 1], q[2], q[3], q[5] - .04, q[5]) for i, a in enumerate(n_[:3])); continue
         if k == "shelf over the bath" and x.get("store"): q[5] = q[4] + .15                                     # low baskets, light passes over them
         if k == "root trays, vines above": r += Y.box("soil", "crop", *q[:4], q[4], .95) + Y.quad("pane", "gfront", [(q[0], q[3], .72), (q[0], q[3], H), (q[1], q[3], H), (q[1], q[3], .72)]); boxes[k] = q; continue
-        r += Y.box("wall" if x["kind"] == "wall" else "cabinet", "b" + "".join(z for z in k if z.isalnum()), *q); boxes[k] = q
+        r += Y.box("p_" + "".join(z for z in k if z.isalnum()) if k in paint else "wall" if x["kind"] == "wall" else "cabinet", "b" + "".join(z for z in k if z.isalnum()), *q); boxes[k] = q
     b = m3([*c["bath_door"], 0, 2100]); r += Y.box("wall", "bathdoor", *b); v = c["vines"]; vx = [(z - F0) / 1000 for z in v[:2]]; y, z0, z1 = [z / 1000 for z in v[2:]]
-    r += Y.quad("leaf", "vine", [(vx[0], y, z0), (vx[0], y, z1), (vx[1], y, z1), (vx[1], y, z0)]); mats = "".join(f"void plastic {n}\n0\n0\n5 {q} {q} {q} 0 0\n" for n, q in Y.REFL.items())
+    r += Y.quad("leaf", "vine", [(vx[0], y, z0), (vx[0], y, z1), (vx[1], y, z1), (vx[1], y, z0)]); mats = "".join(f"void plastic {n}\n0\n0\n5 {q} {q} {q} 0 0\n" for n, q in (Y.REFL | {m_: paint[m_] for m_ in Y.REFL if m_ in paint} | {"p_front": paint.get("garden glass front", .6)} | {"p_" + "".join(z for z in k_ if z.isalnum()): q_ for k_, q_ in paint.items()}).items())
     for n, tv in (("glazing", Y.TVIS), ("pane", PANE)): mats += f"void glass {n}\n0\n0\n3 " + " ".join([f"{tv * 1.0895:.4f}"] * 3) + "\n"
     col = Y.LEAF_REFL + Y.LEAF_THROUGH + Y.GAP; mats += f"void trans leaf\n0\n0\n7 {col} {col} {col} 0 0 {(Y.LEAF_THROUGH + Y.GAP) / col:.4f} {Y.GAP / (Y.GAP + Y.LEAF_THROUGH):.4f}\n"; tag = name[0]; (Y.W / f"{tag}.mat").write_text(mats); off = dict(y0=(0, -T, 0), yD=(0, T, 0), x0=(-T, 0, 0), xL=(T, 0, 0), zH=(0, 0, ROOF))
     for g in G:

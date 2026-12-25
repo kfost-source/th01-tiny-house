@@ -12,7 +12,8 @@ OUT = Path(__file__).resolve().parents[2] / "cad/route/plans/gooseneck-7400.yaml
 FL, W, H, D = P.E["floor"], P.K.W, P.K.H, P.K.D; COVER = (252, 175); LABEL = "ASSUMED"
 CODE = P.C["cad_names"] | {"bed door, open": "INT-LIN", "deck guard": "INT-LIN", "garden glass front": "GRW-SUN", "hob block": "INT-KIT", "worktop over the fridge": "INT-KIT", "worktop at the hob": "INT-KIT", "worktop beside the sink": "INT-KIT", "fire board behind the hob": "INT-KIT", "hood": "INT-KIT", "food drawers": "INT-STR", "extinguisher": "INT-STR", "table flap": "INT-STR", "rear steps": "INT-STR", "rear guard bar": "CHA-GRD", "worktop, one piece": "INT-KIT", "fire wall beside the fridge": "INT-KIT", "fire blanket": "INT-KIT", "pots pull-out": "INT-STR", "cleaning, mushrooms": "INT-STR", "side wall 1, removable end": "GRW-DOS", "eye and skin rinse": "INT-STR", "seat 1": "INT-LNG", "seat 2": "INT-LNG", "preheater": "CLI-HPM", "straight duct": "CLI-HPM", "flat duct over the stairs": "CLI-HPM", "climate units 2": "CLI-HPM", "inside main switch": "INT-STR", "phone shelf, steel": "INT-STR", "coat hooks": "INT-STR", "grab bar at the bath window": "INT-STR", "floor battery, front half": "PWR-BAT", "floor battery, rear half": "PWR-BAT", "battery gas pipes": "PWR-BAT", "tail lamp, sun side": "CHA-GRD", "tail lamp, door side": "CHA-GRD", "air exchanger": "CLI-HPM", "silencer to the bed": "CLI-HPM", "silencer for used air": "CLI-HPM", "bay panel 1": "INT-LIN", "bay panel 2": "INT-LIN", "low shelves": "GRW-SHV", "third mushroom box": "GRW-MSH", "wall heater": "CLI-HTR", "outdoor unit, rear": "CLI-HPM",
                            "trough, room unit": "CLI-HPM", "trough, garden unit": "CLI-HPM", "shelf over the rear window": "INT-STR", "fridge": "INT-KIT", "garden tanks": "WAT-FRS", "garden tanks 2": "WAT-FRS"}
-NAME = {"cleaning, mushrooms": "entrance cupboard", "climate units": "climate unit, room", "climate units 2": "climate unit, garden", "deck guard": "bed wall", "bed door, open": "bed door"}
+CODE |= {k: "PWR-BAT" for k in P.b if k.startswith(("floor battery", "battery gas"))} | {k: "INT-STR" for k in P.b if k.startswith("strap ring")} | {"mixing fans, place kept": "CLI-HPM", "garden top, front": "GRW-SUN", "garden top, entrance end": "GRW-SUN", "garden rear end, above the side wall": "GRW-SUN", "can for rejected batches": "GRW-DOS", "control cabinet": "AUT-CTL", "bed door post": "INT-LIN", "bed door strip with fan slot": "INT-LIN", "cushions, lamps, shelf, tray at the bed": "INT-LNG", "stair rail, room for it": "INT-STR", "padded edge over the stairs": "INT-LIN", "front steps": "INT-STR"}
+NAME = {"seat 1": "stool 1, NOT before a gas test", "seat 2": "stool 2, NOT before a gas test", "cleaning, mushrooms": "entrance cupboard", "climate units": "climate unit, room", "climate units 2": "climate unit, garden", "deck guard": "bed wall", "bed door, open": "bed door"}
 # budget line of the interior's own "extras", as the drawing scripts know them
 LINE = {"rear guard": "rear_guard_tape", "lining": "raised_part", "stiffer": "shell", "second ladder": "raised_part", "ladder at": "raised_part", "handrail": "raised_part", "screens": "windows_doors", "air duct": "climate", "hand vent": "windows_doors", "frame under": "interior", "patches": "shell", "escape ladder": "raised_part", "box for": "small_items"}
 # weight that the list keeps in one sum and the drawing needs per block: {block: {line: kg}}, and the row it is taken from
@@ -36,12 +37,13 @@ def make():
     num = lambda k: (count.__setitem__(CODE[k], count[CODE[k]] + 1), f"TH01-{CODE[k]}-{2000 + count[CODE[k]]}-A")[1]
     for k, q in b.items():
         if k == "battery box": continue      # its place is open: it stands among the weights without a part
-        kg = KG.get(k) or (MOVE[k][0] if k in MOVE else dict(q["kg"])); o = dict(name=NAME.get(k, k), kind="battery" if k == "battery box" else "space", number=num(k), boxes=round_wheels(q["box"], *wheels), kg=kg); drawn.add(k)
+        kg = KG.get(k) or (MOVE[k][0] if k in MOVE else dict(q.get("kg", {}))); o = dict(name=NAME.get(k, k), kind="battery" if k == "battery box" else "space", number=num(k), boxes=round_wheels(q["box"], *wheels), kg=kg); drawn.add(k)
         if k in MOVE: taken[MOVE[k][1]] += sum(kg.values())
         if o["kind"] == "space": o["label"] = LABEL
         if isinstance(q.get("inside"), str): o["inside"] = [q["inside"]]
         if k == "table": x = q["box"]; o["boxes"] = [[*x[:4], 0, x[5] - x[4]]]; o["home"] = [0, 0, x[4]]
         if k == "rear steps": o["home"] = [2460, -110, -330]
+        if k == "front steps": o["home"] = [-1372, 1430, -440]
         # lies on the floor on the road
         blocks.append(o)
     CODE["roof panel"] = "PWR-SOL"; l, w = P.C["roof"]["panel"]
@@ -49,7 +51,7 @@ def make():
         a, e = (w, l) if "crosswise" in k else (l, w); blocks.append(dict(name=f"roof panel {k}", kind="space", number=num("roof panel"), boxes=[[x - a // 2, x + a // 2, y - e // 2, y + e // 2, H + 160, H + 195]], kg={"solar": 14}, label=LABEL))
     un = []
     for line, item, kg, x, y, z, _ in P.K.masses(c):
-        if item == "battery box": item = "battery, place open, weight kept behind the wheels"
+        if item == "battery box": item = "battery, rest of its weight"
         if item in drawn or line == "windows_doors" or item.startswith("roof panel") or item.endswith("shell") and line == "shell": continue
         line = {"water": "travel_water"}.get(line) or (next(v for k, v in LINE.items() if item.startswith(k)) if line == "trailer_extras" else line)
         kg -= next((v for k, v in taken.items() if item.startswith(k)), 0)
@@ -76,6 +78,6 @@ def clashes(plan):
 
 if __name__ == "__main__":
     plan, total = make(); print("clashes", clashes(plan)); print("kg", round(sum(plan["list_kg"].values()), 1), "own list", round(total, 1)); assert abs(sum(plan["list_kg"].values()) - total) < 9, "weight lost between the lists"
-    f = lambda v: yaml.safe_dump(v, default_flow_style=True, sort_keys=False, width=10000).strip(); t = ["# SPDX-License-Identifier: CERN-OHL-S-2.0", "# The shorter gooseneck, 7.4 m body. Written by interior/short/cad_plan.py from interior/short/plan.py: change it there, not here.", "# FOURTH VERSION. PROVISIONAL: battery halves and rear tank under the floor (frame parts cross them), climate units, seats, pipe holes, weights. Six roof panels."]
+    f = lambda v: yaml.safe_dump(v, default_flow_style=True, sort_keys=False, width=10000).strip(); t = ["# SPDX-License-Identifier: CERN-OHL-S-2.0", "# The shorter gooseneck, 7.4 m body. Written by interior/short/cad_plan.py from interior/short/plan.py: change it there, not here.", "# FIFTH VERSION. Battery after DEC-055. PROVISIONAL: climate units, seats, pipe holes, front tank (a frame part crosses it), weights. 120 kg of belongings ride in the truck. Six roof panels.", "# Weight: the list here adds up to what plan.py says, 5,670 kg at most. The drawing tool shows more, because it takes for each budget line the largest of drawn, planned and OLD budget. Battery here 508 kg, newest list 515."]
     for k, v in plan.items(): t += [f"{k}:", *("  - " + f(x) for x in v)] if isinstance(v, list) else [f"{k}: " + f(v).removesuffix("\n...")]
     OUT.parent.mkdir(parents=True, exist_ok=True); OUT.write_text("\n".join(t) + "\n", encoding="utf-8", newline="\n"); print("written")
