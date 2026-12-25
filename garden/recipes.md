@@ -23,7 +23,7 @@
 - **Loop 2 is a compromise.** It is a little strong for peppers and at the weak end for tomatoes, and its pH is above the 5.0 to 5.5 that Oklahoma gives for cucumber. Cucumber gives most of its food, so 2.0 follows the cucumber. With an old, thirsty crop in July go down to 1.7.
 - **Potatoes:** 1.5 is ASSUMED. In NASA's film trial many tubers had damaged skin, perhaps from salt drying on them, so keep the clay moist.
 - **Water:** 18 to 22 °C (brief). Oklahoma calls 22 to 24 °C best, but warm water carries more root disease. Nothing in the house cools it yet (M-18).
-- **Change:** 20 L a week, one loop after the other, so each 43 L loop is renewed in about six weeks. Oklahoma advises every two weeks. The small change relies on measuring; a laboratory test of the solution now and then would show which salt runs short.
+- **Change:** proposed, one whole loop every two weeks, changed just before its refill, so each 43 L loop is new every six weeks and about 17 L a week goes to waste, rinsing included, in place of 20 ([loop hygiene](loop-hygiene.md)). Oklahoma advises every two weeks. The small change relies on measuring; a laboratory test of the solution now and then would show which salt runs short.
 - **Never:** stock A and B together undiluted, acid near chlorine, or a pH meter reading trusted without its monthly check.
 
 ## Light
