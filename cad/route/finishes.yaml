@@ -33,6 +33,7 @@ FIN-QO-MARK:     {material: glass, color: [0.420, 0.430, 0.430], roughness: 0.20
 FIN-QO-CERAMIC:  {material: none, color: [0.840, 0.840, 0.810], roughness: 0.15, metallic: 0.0, label: ASSUMED}
 FIN-QO-SAFETY:   {material: none, color: [0.600, 0.040, 0.030], roughness: 0.40, metallic: 0.0, label: ASSUMED}
 FIN-QO-LAMPWARM: {material: polycarbonate, color: [0.930, 0.900, 0.830], roughness: 0.60, metallic: 0.0, glow: warm, label: ASSUMED}
+FIN-QO-LAMPGLASS: {material: glass, color: [0.930, 0.900, 0.830], roughness: 0.50, metallic: 0.0, glow: warm, label: ASSUMED}
 FIN-QO-LAMPGROW: {material: polycarbonate, color: [0.930, 0.930, 0.900], roughness: 0.50, metallic: 0.0, glow: grow, label: ASSUMED}
 FIN-QO-BOARDRAW: {material: none, color: [0.700, 0.690, 0.660], roughness: 0.80, metallic: 0.0, label: ASSUMED}
 FIN-QO-ZINC:     {material: steel, color: [0.600, 0.610, 0.620], roughness: 0.40, metallic: 1.0, label: ASSUMED}

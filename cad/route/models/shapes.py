@@ -54,6 +54,12 @@ def rounded(x, y, z, r, edge=0):
     s = Pos(x / 2, y / 2, 0) * extrude(RectangleRounded(x, y, r), z); return soft(s, edge, at_z(z)) if edge else s
 
 
+def pebble(x, y, z, r, edge):
+    """Block rounded on every side in two steps. r must be larger than edge: with equal radii each corner gets an edge of zero length, which stops FreeCAD's measuring."""
+    if r <= edge: raise ValueError("the upright corners need the larger radius")
+    return soft(rounded(x, y, z, r), edge, lambda e: at_z(0)(e) or at_z(z)(e))
+
+
 def front(w, h, t, r=1.5, groove=None):
     """Cupboard front: x along, visible face at y = 0, inside at y = t, z up. groove = (height, depth): a slanted grip cut along the upper visible edge, so no knob is needed."""
     s = box(w, t, h)
