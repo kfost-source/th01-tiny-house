@@ -30,7 +30,7 @@ def test_order_of_the_studies():
     for a, b, why in [("P4", "S3", "test pieces before glue"), ("R1", "R2", "weigh before the axles"), ("R2", "R3", "hanger bolts before the tray"), ("R3", "E6", "tray before the packs"), ("E5", "E6", "tests before first power"),
                       ("W4", "I1", "pressure test before closing"), ("E1", "I1", "wires seen before closing"), ("C1", "I1", "ducts seen before closing"), ("K3", "I1", "sensors before closing"), ("E2", "E6", "battery box first"),
                       ("K4", "D4", "protections before chemicals"), ("W7", "D4", "chlorine out before acid in"), ("R4", "C4", "legs before sleeping"), ("R4", "K4", "legs before living in it"), ("I4", "C4", "alarms before sleeping"), ("E8", "W5", "a supply before the heater test"), ("E3", "E4", "red switch before its test"), ("K2", "I1", "protection wires before closing"), ("P4", "P6", "test pieces before the release"), ("P6", "P5", "release before ordering"), ("S12", "S7", "hold-down bars"), ("W7", "G6", "clean water before planting"), ("R6", "R7", "trials before the scale"), ("R7", "R8", "scale before towing"), ("I4", "R6", "alarms before trials")]:
-        assert before(t, a, b), why
+        assert before(a, b), why
 
 def test_calendar_keeps_order_and_crew():
     days, rows, _ = plan.calendar(); S = {s["id"]: s for s in plan.steps()}
