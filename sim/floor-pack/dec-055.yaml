@@ -11,11 +11,13 @@ boxes:
   battery_2: {x: [2741, 3394], y: [1122.5, 1511.5], z: [354.5, 642.5]}
   box_1: {x: [2812, 3361], y: [634.5, 1023.5], z: [354.5, 642.5]}      # the steel box alone; ears reach x 2779 and 3394 at the top
   box_2: {x: [2812, 3361], y: [1122.5, 1511.5], z: [354.5, 642.5]}
-  cross_tube_front: {x: [2584, 2664], y: rails, z: [558, 638], wall: 4, material: steel 700}
-  cross_tube_rear: {x: [3652, 3732], y: rails, z: [558, 638], wall: 4, material: steel 700}      # is the frame's cross-member too
+  cross_tube_front: {x: [2584, 2664], y: [363, 1783], z: [558, 638], wall: 4, material: steel 700}
+  cross_tube_rear: {x: [3652, 3732], y: [363, 1783], z: [558, 638], wall: 4, material: steel 700}      # is the frame's cross-member too
   side_beam_sun: {x: [2664, 3652], y: [573, 613], z: [558, 638], wall: 4, material: steel 700}
   side_beam_door: {x: [2664, 3652], y: [1533, 1573], z: [558, 638], wall: 4, material: steel 700}
-  fire_floor: {x: [2584, 3732], y: rails, z: [648.5, 689.5]}
+  fire_floor: {x: [2584, 3732], y: [383, 1763], z: [648.5, 689.5]}
+  fire_floor_edge_sun: {x: [2584, 3732], y: [352, 383], z: [648.5, 689.5]}      # loose strips of the same board, cut round hangers, angles and bolt heads, put in last
+  fire_floor_edge_door: {x: [2584, 3732], y: [1763, 1794], z: [648.5, 689.5]}
   crossbar_rear: {x: [3405, 3473], y: [613, 1533], z: [596, 646], wall: 5, material: steel 700}
   front_leg_1: {x: [2699, 2774], y: [634.5, 709.5], z: [354.5, 638], wall: 4, material: steel 355}
   front_block_1: {x: [2777, 2812], y: [634.5, 709.5], z: [474, 544], on: cradle}
@@ -65,14 +67,16 @@ boxes:
   keep_free_between: {x: [2741, 3378], y: [1023.5, 1122.5], z: [320.5, 642.5]}      # stays empty
   keep_free_plugs_1: {x: [2670, 2812], y: [709.5, 948.5], z: [320.5, 610]}      # power plugs reach x about 2680, their cables go down; fitted on the bench
   keep_free_plugs_2: {x: [2670, 2812], y: [1197.5, 1436.5], z: [320.5, 610]}
-gas_outlets: {x: 3399, y: [829, 1317], z: 528, pipe_outside: 82, pipe_middle_x_z: [[3399, 528], [3544, 500], [3775, 431], [4450, 427], [4890, 505]], jacket_top_under_tank_z: 497, turn_to_sun_side_behind_x: 4435, direction: rear}      # z by the maker's drawing
-joints: {crossbar_to_side_beam: 8 mm end plate welded all round with 4 mm throat, front_leg_to_cross_tube: two side gussets over the tube's full height z 558 to 638 and 4 mm straps lapped over its top and bottom face, all welded, side_beam_to_front_tube: welded all round with 4 mm throat plus the corner plates, side_beam_to_rear_tube: 4 x M10 through with sleeves, hangers: 8 threaded sleeves 28 high M10; each is the nut that holds the cradle plate and takes the guard's bolt from below, tube_end_to_angles: 2 x M12 through with sleeves, angles_to_rail_web: 4 x M12, class: 8.8}      # ASSUMED numbers, summed in joints.py
+gas_outlets: {x: 3399, y: [829, 1317], z: 528, pipe_outside: 82, pipe_middle_x_z: [[3399, 528], [3544, 500], [3775, 431], [4450, 427]], under_sun_rail: {y: 352, middle_z: 344, top_z: 385, underside_z: 303, jacket: none there}, turns_to_sun_at_x: [4480, 4600], riser_x: [4843, 4925], jacket_top_under_tank_z: 497, turn_to_sun_side_behind_x: 4435, direction: rear}      # z by the maker's drawing
+joints: {crossbar_to_side_beam: 8 mm end plate welded all round with 4 mm throat, front_leg_to_cross_tube: two side gussets over the tube's full height z 558 to 638 and 4 mm straps lapped over its top and bottom face, all welded, side_beam_to_front_tube: welded all round with 4 mm throat plus the corner plates, side_beam_to_rear_tube: 4 x M10 through with sleeves, hangers: 8 threaded sleeves 28 high M10; each is the nut that holds the cradle plate and takes the guard's bolt from below, tube_end_to_angles: 2 x M12 through with sleeves, angles_to_rail_web: 4 x M16 at each tube end. The two rows and the columns over a hanger are the hanger's own, class: 8.8}      # ASSUMED numbers, summed in joints.py
 rear_guard_bar: {openings: none, x: [4935, 5007], z: [560, 660], before: {x: [4818, 4890]}, pipes_rise_between_bar_and_wall: {x: [4843, 4925]}, status: agreed with the trailer study 2026-12-25}      # 25 jacket on the wall's side, 10 air to the bar
 axle_tubes: {x: [[2542, 2644], [3442, 3544]], z: [238, 390]}      # trailer study, 2026-12-25; the house's lowest points
 axles_may_move: 20      # mm either way with the batteries in place
 jack_place: middle of the guard only, painted
 cradle: {web_under_block_wide: 30, web_middle_y: outer side clear of the M8 foot bolt, halves_joined_by: cradle_cross pieces welded to the plates}
-gas_pipes_as_drawn: {length_m: [1.92, 2.31], bends_deg_each: [6, 16, 90, 90]}      # by CAD from 214dd61, under the floor; facts for the gas study, not reviewed
-pipe_low_point_guard: {x_middle: 4450, underside_z: [300, 310], cap_z_at_least: 330, sheet: 2, fixed_to: frame}
-rail_angles: {size: [100, 50, 8], each_tube_end: 2, shelf_under_each_tube_end: 1}
+gas_pipes_as_drawn: {length_m: [1.92, 2.31], bends_deg_each: [6, 16, 90, 90]}      # by CAD from 214dd61, before the way under the rail; facts for the gas study, not reviewed
+pipe_low_point: {place: just outside the sun-side rail, before the riser, cap: sideways out of the pipe's lower wall, not downward}
+pipe_low_point_guard: {x: [4420, 4660], y: [250, 500], underside_z: [290, 295], sheet: 2, fixed_to: frame}      # was at x 4450 with underside 300 to 310; the road study has not seen the new place
+rail_angles: {size: [100, 50, 8], z: [582, 690], x: [[2534, 2584], [2664, 2714], [3602, 3652], [3732, 3782]], bolt_x: [2556, 2692, 3624, 3760], bolt_z: [600, 662], shoe: 8 mm plate under the tube at z 550 to 558 welded to both angles and 3 mm off the hanger, shims_each_end: 3, packer_beyond_hanger: {thick: 8, x: [3742, 3782]}}      # 50 on the web, 100 along the tube; rows from the older hanger, frame-v1 counts
+axle_hangers: {inner_faces_y: [360, 1786], x: [[2368, 2818], [3268, 3718]], z: [366, 684], plate: 8, bolt_heads: low heads inside, nuts outside}      # trailer study, behind the pin 4805 to 5255 and 5705 to 6155
 weight_kg: {complete: 524, one_cradle: 14.7, middle_x: 3070}

@@ -94,12 +94,16 @@ def test_cad_file_matches_the_decision():
     for n in ("battery_1", "battery_2"): assert [b[n][a][1] - b[n][a][0] for a in "xyz"] == d["product"]["size"] and b[n]["x"] == W.ONE["battery"] and b[n]["z"] == h["battery"]
     assert [b["cross_tube_front"]["x"][0], b["cross_tube_rear"]["x"][1]] == W.ONE["room"] and d["gas_outlets"]["z"] == h["outlet"]
     assert round(sum(W.lines("MG RS230", "together").values())) == d["weight_kg"]["complete"]
+    web = d["axle_hangers"]["inner_faces_y"]
+    for n in ("front", "rear"): y = b[f"cross_tube_{n}"]["y"]; assert y[0] - web[0] == web[1] - y[1] == d["rail_angles"]["shims_each_end"]
+    under, z = d["gas_outlets"]["under_sun_rail"], [p[1] for p in d["gas_outlets"]["pipe_middle_x_z"]]; assert z == sorted(z, reverse=True) and under["middle_z"] < z[-1] and under["top_z"] == under["middle_z"] + 41 < 394      # water runs down to the low point
 
 
 def test_frame_and_joints_hold():
     import sys; sys.path.insert(0, str(ROOT / "sim/floor-pack")); import joints as J
     for c in J.CASES:
         for part, share in J.used(c).items(): assert 0 <= share < (1 if c.startswith("crash") else .35), (c, part)
+    assert max(J.shared().values()) < 1
 
 
 def test_forward_stop_clears_plugs_and_holds():
