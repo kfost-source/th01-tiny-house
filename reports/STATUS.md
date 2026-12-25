@@ -2,6 +2,12 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is not met yet.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Second reading of the sway study (2026-12-25)
+
+- **Three hitch shares for one house (18.2, 19.9, 20.7%):** plan version 3 puts 818 kg of frame in the middle of the floor; the trailer's parts list has 411 there and the rest ahead. With the parts in place about 20 to 21%. **Don't move the axles back because of the 18.2%:** the front case would pass 1,225 kg.
+- **Also found:** the balance rule fails for added parts, leftover water has no reserve, three wind rows have almost none in bends.
+- **Unproven:** hand sums, not checked by a second person; the trailer's present list was not available. **Next:** one shared weight list with the frame in parts. File: `reports/gate-2/sway-second-reading.md`.
+
 ## One failed battery cell in a bought floor module (2026-12-25)
 
 - **Result, on paper:** two modules have ship approval with a test for "no propagation between cells" (RoyPow 14.3 kWh; EPTechnologies' ship version, not its 48 V version). Our simulation gives 280 Ah cells no margin. Plan for a whole module lost, and do not count on the second one.
@@ -10,6 +16,7 @@
 - **The gap above the barrier** needs mesh and a strip that swells shut at the edges. The floor is not shown to stand a 60 minute tyre fire. **Open frame as drawn (gate2/floor-pack 32eeccb), read and run:** in still air one failed big cell takes others even from 25 °C in the hard case; no minutes can be promised for the house floor until rails and the gap between the halves are counted.
 - **A tray wrapped in fire board or foam loses the margin:** in the hard case one failed cell takes the row from 45 °C at the start (fire board) or 40 °C (thick foam).
 - **The day a maker's test report arrives:** `reports/gate-3/battery-test-report-check.md`, 14 points with pass, not enough, stop. Gas path, barrier and way out stay sized for a whole module even if all pass.
+- **MG RS230 (first candidate):** its test IEC 62619 7.3.3 passes on "no fire outside", not on cells lost, and a fluid may have helped. Plan for a whole module stays.
 - **Unproven:** everything by test. No test report of any module was read. Three separate reviews, 28 findings, acted on; the last corrections not reviewed again.
 - **Files:** `reports/gate-3/battery-spread.md`, `sim/battery-spread/`, `tests/test_battery_spread.py`, on branch `gate3/battery-spread`, still to be copied to the owner's computer. **Next:** the maker's test report, once contact is allowed.
 

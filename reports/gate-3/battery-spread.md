@@ -21,7 +21,23 @@
 | [Transfluid / Flash Battery](https://www.transfluid.eu/wp-content/uploads/2024/05/TAE00003SJ-DNV-TA-Battery-Systems-extension-2_watermark.pdf) 51.2 V 210 Ah | 10.7 kWh, 112 or [101 kg](https://www.transfluid.eu/wp-content/uploads/2024/10/BATTERIE-TF_GB_2405_LQ_.pdf) | 100, 105 or 200 Ah named | **"successful passed with no propagation between the cells"** | Certificate read ended in November 2024; two give only 21 kWh |
 | **[EPTechnologies Svenner](https://approvalfinder.dnv.com/api/approval/document?id=TAE000054J)**, ship version | 14.3 kWh, 110 to 112 kg | 16 x 280 Ah, semi-solid | **"Propagation test passed",** "no propagation between cells and without integrated off-gas duct"; valid to October 2030 | Report; **the 48 V version of 102 kg is not named in it;** no gas outlet; ship rules ask for an extraction fan |
 | [XTronica / EVE](https://approvalfinder.dnv.com/api/approval/document?id=TAE000055H) | 16.1 kWh, 125 kg | 18 x 280 Ah | Names the test, states no result | **Out:** 18 cells, up to 65.7 V, against our 16 |
-| [MG RS230](https://bis-electronics.com/images/PDFDaten/RS-230-data-sheet-EN.pdf) | 11.8 kWh, 95 kg | 16 x 230 Ah | "Patented cell-level propagation protection"; no result | Needs a cooling fluid under pressure, by the cooling thread |
+| **[MG RS230](https://s3.us-east-1.amazonaws.com/medusajs.cloud-data-prod-use1-20241127093450366600000001/ebc77ce6215f8f313ff%2Foffgridcentrum-6091628818836-mg-rs230-battery-51-2v-230ah-11-8-kwh-slp-handleiding-01KZ2SFKEY2J5ACW8B4D57CE2W.pdf)**, first candidate to draw with, not chosen | 11.8 kWh, 95 kg | 16 x 230 Ah in one row of wiring, iron phosphate | "No thermal runaway propagation between cells" by IEC 62619 test 7.3.3, page 23 | Report; **whether its fire fluid ran in that test;** number of cells lost; gas and poison figures. Has an outlet for an 80 mm pipe |
+
+### What MG's test 7.3.3 shows, and what it does not
+
+By reading only; the rule itself is not free to read. A [report of the EU's research centre](https://publications.jrc.ec.europa.eu/repository/bitstream/JRC135870/JRC135870_01.pdf) sums the test up: one cell is made to run away in a fully charged battery at about 25 °C, three times, watched for 8 hours. **It passes when no fire comes out of the battery system.** The same table seems to add that the case must not burst.
+
+| Our [14 points](battery-test-report-check.md) | From the manual alone |
+| --- | --- |
+| Outlet for a pipe (13) | Outlet for 80 mm; not said whether it was fitted in the test: not enough |
+| Charge and warmth (4), time watched (8) | By the rule 25 °C and 8 hours; we ask 45 °C and 24 hours: not enough |
+| Cells lost (6) | **Not enough.** The rule's pass mark is fire outside, not cells lost. MG's sentence says more than the rule asks, but names no count |
+| Help during the test (14) | **Open, and it can be a stop.** Page 30 says a fluid is released into the module by itself to prevent spreading after one cell fails. The pack lead reads the fluid as optional. If it ran in the test, the result does not hold for a battery without it |
+| All others | Nothing: not enough |
+
+- **So planning for a whole module stays right.** One MG module, 16 cells: about 190 to 420 g of hydrogen fluoride (610 at the review's middle value) and 2,800 to 5,500 L of gas, both scaled from other cells (CALCULATED). One cell: 12 to 26 g, 170 to 345 L.
+- **What speaks for MG:** an outlet, smaller cells than 280 Ah, and a test by a known rule. Our model was not run for 230 Ah; it lies between our 100 and 280 Ah cells, and those differ a lot.
+- **To ask MG:** the full report; did the fluid run, and is there a result without it; how many cells ran away in each of the runs; where the first one sat; was a pipe fitted; what the relief does when the pipe is blocked; grams and litres; may it be towed under a floor in an open frame.
 
 **Home batteries spread the failure.** One cell heated, cells that ran away, from the test reports:
 
@@ -177,6 +193,7 @@ Read: `floor-pack.md` and its sheet, branch `gate2/floor-pack` at 32eeccb. Batte
 | 1,000 °C at once | 52 / 60 | 91 / 207 |
 
 - **The table is for flame touching the underside,** so it covers burning gas in a gap below the barrier. The first figure needs air that really moves above it, which the drawn frame does not have. **Pressed against the floor, the second figure counts:** 52 to 60 °C after 30 minutes, but 156 to 207 after 60. So the open air belongs between barrier and floor; a gap below, over the tray, is welcome but does not replace it.
+- **10 instead of 20 mm of air above it is allowed,** because the figures without heat leaving already count that air as nothing. Both boards stay, and the barrier may not touch the floor anywhere, also when it sags or shakes.
 - **No blanket in the air gap.** Spacers only.
 - **The gap must let no flame in.** It lies between the rails; flame or gas entering at any edge meets the bare floor. So: steel mesh and a strip that swells shut in heat at the edges, and closed towards the front door. Once the strip has shut, the second figure counts. **The floor is not shown to stand a tyre fire of 60 minutes.** The strip is not chosen or tested.
 - **From rail to rail,** not only over the battery.
