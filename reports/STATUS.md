@@ -964,6 +964,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 ## Bed door and kitchen fire (Gate 3, 2026-12-25, DEC-046 and DEC-047)
 
+- **The door itself, first design (`reports/gate-3/bed-smoke-door.md`, proposal):** hinged on the room side over the stairs, one soft seal once round, two springs, magnet; about 32 kg with its wall, 10 more than planned. Hangs on a seal of at most 5 N per metre; 10 cm² not shown, least of all hot; stairs narrowed to about 453 mm. Next: seal samples, a mock-up dropped 99 times.
 - **Bed door (`reports/gate-3/bed-door.md`):** it shuts at every smoke alarm. Out in time in a bed fire / elsewhere: 90 / 89%, against 95 / 85% for a door that decides by itself. Close call if more than 14 to 19% of fires start in the bed and burn fast. Conditions: two kinds of smoke sensor in the rooms too, holder with its own battery, door sounder, carbon dioxide alarm.
 - **SAF-14 forbids a tight bed door** and must be changed first (requirements thread).
 - **Kitchen fire with two at the table (`reports/gate-3/kitchen-fire.md`):** 34% out in time by the rear window as drawn; by layout's glass door with fixed steps 89% bent low, 63% upright, 73% if the steps are missing, 58% half asleep, 74% if smoke hangs 0.2 m lower. Past the hob to the front door: withdrawn as advice after review.
