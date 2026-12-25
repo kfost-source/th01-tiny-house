@@ -54,7 +54,7 @@ def whole(p, i, D):
 
 
 def clashes(D):
-    H = D["house"]; out = []; all_ = [(i, p, box(p, D["plates"][plate(i, D)]["size"])) for i in D["items"] for p in points(i)]
+    H = D["house"]; out = []; all_ = [(i, p, box(p, D["plates"][plate(i, D)]["size"])) for i in D["items"] for p in points(i) if "stands" not in i]
     for i, p, q in all_:
         w = i["wall"]; say = lambda t: out.append((i["n"], w, p, t))
         for h in D["holes"]:
@@ -70,11 +70,11 @@ def clashes(D):
 
 
 def table(D):
-    rows = []; all_ = [(i, p, box(p, D["plates"][plate(i, D)]["size"])) for i in D["items"] for p in points(i)]; loads = {i["n"]: load(i, D) for i in D["items"] if i["place"] != "gone"}
+    rows = []; all_ = [(i, p, box(p, D["plates"][plate(i, D)]["size"])) for i in D["items"] for p in points(i) if "stands" not in i]; loads = {i["n"]: load(i, D) for i in D["items"] if i["place"] != "gone"}
     for k, i in enumerate(D["items"], 1):
         if i["place"] == "gone": continue      # keeps the other numbers where they are
-        P = D["plates"][plate(i, D)]; f = load(i, D); n = len(points(i)) or i["count"]; a = allowed(i, D, all_, loads)
-        rows.append(dict(id=f"FP-{k:02d}", item=i, n=n, plate=plate(i, D) if i["wall"] != "any" else "wall, if it is one", f=f, limit=a, kg=n * P["kg"], over=f is None or a is None or f > a + 1e-9))
+        P = D["plates"][plate(i, D)]; f = load(i, D); n = len(points(i)) or i["count"]; a = P["kn"] if "stands" in i else allowed(i, D, all_, loads)
+        rows.append(dict(id=f"FP-{k:02d}", item=i, n=n, plate=plate(i, D) if i["wall"] != "any" else "wall, if it is one", f=f, limit=a, kg=0 if "stands" in i else n * P["kg"], over="stands" not in i and (f is None or a is None or f > a + 1e-9)))
     return rows
 
 
@@ -104,7 +104,7 @@ def text(D):
          f"**{len(R)} things, {n} points, about {sum(r['kg'] for r in R):.0f} kg of plates. {len(opened)} things have no place at all, {len(over)} ask more than their plate may carry, {len(C)} plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.", "",
          "x runs from the inside of the front wall to the rear, y from the sun wall to the door wall, z up from the house floor, mm. Load: kN on one point, 1.5 counted in, one neighbour open. Allowed: shell's table with a factor of 2 inside, less near a hole, and less near another plate by how hard that one is pulled.", ""]
     o += ["## Asks more than the plate may carry", "", "| | Thing | Load | Plate | Allowed |", "| --- | --- | --- | --- | --- |"] + [f"| {r['id']} | {r['item']['n']} | {f(r['f'])} | {r['plate']} | {f(r['limit']) if r['limit'] else 'no value'} |" for r in over] + ["",
-          "**Three ways out, for the owners to choose:** a larger plate from shell's table; plates further apart; or, behind power bay, kitchen, hob, fridge and food drawers, **one continuous plate instead of single ones,** for which shell has no value yet. **The floor corner at x 2,100 to 3,600, y 250 to 830 is too crowded:** tray feet, tank ties, water vessels and the glass front's post stand close or on each other there. Garden, Plumbing and Layout need one drawing of it. **The ladders:** in normal use just inside their value (1.4 and 1.55 of 1.6 kN on the hardest bolt), with no further 1.5; if a bed ladder's foot slides, a lower bolt gets 2.4 and is over it.", ""]
+          "**Three ways out, for the owners to choose:** a larger plate from shell's table; plates further apart; or, behind power bay, kitchen, hob, fridge and food drawers, **one continuous plate instead of single ones,** for which shell has no value yet. The floor under the garden has Garden's shared plates A to H; **C, E, F and G are over by shell's own table: 40 mm between pulled plates leaves 65%.** Garden's drawing did not count that yet. Shell has to check them also because its 8.1 kN is for one load on one plate, and loads along the floor are not in these numbers. **The ladders:** in normal use just inside their value (1.4 and 1.55 of 1.6 kN on the hardest bolt), with no further 1.5; if a bed ladder's foot slides, a lower bolt gets 2.4 and is over it.", ""]
     o += ["## No place yet", "", "| | Thing | Owner | Points | Load | Why open |", "| --- | --- | --- | --- | --- | --- |"] + [f"| {r['id']} | {r['item']['n']} | {r['item']['by']} | {r['n']} | {f(r['f'])} | {r['item']['why']} |" for r in opened] + [""]
     o += ["## Plates that meet something", "", "Under 20 mm to a hole is listed: there a plate loses up to a fifth of its value, and in a hole it cannot be (shell, 06:04 UTC).", "", "| Thing | Where | What |", "| --- | --- | --- |"]; seen = {}
     for a, w, p, t in C: seen.setdefault((a, w, t), []).append(p)
@@ -112,12 +112,12 @@ def text(D):
     B = D["battery"]; over_b = {}
     for r in R:
         for p in points(r["item"]):
-            if r["item"]["wall"] == "floor" and gap(box(p, D["plates"][plate(r["item"], D)]["size"]), (*B["x"], *B["y"])) < 0: over_b.setdefault((r["id"], r["item"]["n"]), []).append("/".join(f"{c:,}" for c in p))
+            if r["item"]["wall"] == "floor" and "stands" not in r["item"] and gap(box(p, D["plates"][plate(r["item"], D)]["size"]), (*B["x"], *B["y"])) < 0: over_b.setdefault((r["id"], r["item"]["n"]), []).append("/".join(f"{c:,}" for c in p))
     o += ["## Above the battery", "", f"The battery's fire floor lies under x {B['x'][0]:,} to {B['x'][1]:,}, from rail to rail (DEC-055). **These {sum(map(len, over_b.values()))} plates are glued in from above and stay blind: no bolt, screw or drill goes through the panel here, nor within 0.6 m of it.** A bolt's length has to be fixed for it.", "", "| | Thing | x/y |", "| --- | --- | --- |"] + [f"| {a} | {b} | {', '.join(v)} |" for (a, b), v in over_b.items()] + [""]
     o += ["## The whole list", "", "| | Thing | Owner | In | x | y | z | Points | Load | Plate, allowed | Place | From |", "|" + " --- |" * 12]
     for r in R:
         i = dict(r["item"]); i.update(zip(AXES.get(i["wall"], ()), zip(*i.get("pts", [])))); v = lambda a: cr(i[a]) if a in i and i["place"] != "open" else {"sun": {"y": "0"}, "door": {"y": "2,146"}, "rear": {"x": "4,676"}, "floor": {"z": "0"}, "deck": {"z": "1,149"}, "ceiling": {"z": "2,440"}}.get(i["wall"], {}).get(a, "?")
-        o.append(f"| {r['id']} | {i['n']} | {i['by']} | {'open' if i['wall'] == 'any' else i['wall']} | {v('x')} | {v('y')} | {v('z')} | {r['n']} | {f(r['f'])} | {r['plate']}, {f(r['limit']) if r['limit'] else 'no value'} | {i['place']} | {i['why']} |")
+        o.append(f"| {r['id']} | {i['n']} | {i['by']} | {'open' if i['wall'] == 'any' else i['wall']} | {v('x')} | {v('y')} | {v('z')} | {r['n']} | {f(r['f'])} | {'shared ' + str(i['stands']) if 'stands' in i else r['plate'] + ', ' + (f(r['limit']) if r['limit'] else 'no value')} | {i['place']} | {i['why']} |")
     o += ["", "## Outside: no plate and no value yet", "", "**Shell, 06:04 UTC: the standard plate glued behind the outer skin holds 2.6 kN of straight pull,** 3 kN along the wall if it acts at most 30 mm off the skin. CALCULATED, not reviewed. Places below are still open.", "", "| Thing | Owner | Where |", "| --- | --- | --- |"] + [f"| {a} | {b} | {c} |" for a, b, c in D["outside"]]
     o += ["", "## Holes that are known to be missing here", ""] + [f"- {s}." for s in D["floor_later"]]
     o += ["", "## Small things, a nut without a plate", ""] + [f"- {s}." for s in D["small"]]
@@ -134,7 +134,8 @@ def main():
             w = csv.writer(h, lineterminator="\n"); w.writerow("id,thing,owner,in,x_mm,y_mm,z_mm,load_kn,plate,plate_mm,thick_mm,allowed_kn,place".split(","))
             for r in table(D):
                 i, P = r["item"], D["plates"][plate(r["item"], D)]; ps = [whole(p, i, D) for p in points(i)] or [("", "", "")] * r["n"]
-                w.writerows([r["id"], i["n"], i["by"], i["wall"], *p, "" if r["f"] is None else round(r["f"], 2), r["plate"], "x".join(map(str, P["size"])), P["thick"], P["kn"], i["place"]] for p in ps)
+                own = ["shared " + str(i["stands"]), "", "", ""] if "stands" in i else [r["plate"], "x".join(map(str, P["size"])), P["thick"], P["kn"]]
+                w.writerows([r["id"], i["n"], i["by"], i["wall"], *p, "" if r["f"] is None else round(r["f"], 2), *own, i["place"]] for p in ps)
     print("\n".join(t.split("\n")[2:60])); return D
 
 

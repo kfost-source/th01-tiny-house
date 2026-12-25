@@ -90,8 +90,10 @@ Program and drawing; the rules exist.
 | Shell | Windows | What the side rails of the sun rollers at garden window and skylight are screwed to: a solid glass-fibre strip in the hole's side edges (Windows' proposal) or the window's frame. Until then not out above 10 m/s | ICD-09 |
 | Layout | Air | Plan 4 must confirm the preheater over the bath, box x 20 to 312, y 1,160 to 1,452: 13 mm free above it and 0.3 m to the next bend are not shown | ICD-09 |
 | Climate | Air, Interior | A second bed fan: place and weight, if there is one. Air has one | ICD-09 |
-| Garden | Shell, Plumbing | **The dosing machine's front rail laid out again:** 3.0 kN a bolt, but plates 10 mm apart hold only 1.55 each; its bolt at x 4,340 sits on the drain at y 590. First bolt and glass front's post share one plate of 250 x 350 | ICD-09 |
-| Garden, Plumbing, Layout | Shell | **One drawing of the floor at x 2,100 to 3,600, y 250 to 830:** tray feet, tank ties, vessels and post plate stand close or on each other. Garden tanks 40 mm narrower (agreed); their hold at the wall side is not solved | ICD-09 |
+| Shell | Garden, Plumbing | **The shared floor plates A to H checked,** F and G first: 7.7 kN each on 8.1, **but 40 mm from the next pulled plate only 65% is left, about 5.7;** two or three loads on one plate at different places; loads along the floor | ICD-09 |
+| Garden | Interior, Layout | Dosing machine: diagonal tube for the road and corner joint of three pins drawn; y 600 to 680 free at its feet, where bench, table and can stand on the road | ICD-01 |
+| Controls, Electrical | Garden | **DEC-057:** the 33 L check and the wired level switch move to the machine's can; a second float and a valve switch cut its 24 V | ICD-07 |
+| Plumbing, Garden | Shell | How the two long garden tanks are held down at the wall side; stops at both ends of the narrow one | ICD-09 |
 | Controls | Network, Layout | A place for the control cabinet, proposed next to the power bay, and another for the alarm panel by the entrance door | ICD-07 |
 | Shell | Electrical, Interior | A value for one continuous plate behind power bay, kitchen, hob, fridge and food drawers | ICD-09 |
 | Layout | Pack, Plumbing | Plan 4 still draws the two older battery halves, the greywater tank ahead of the axles with drains at x 2,345 to 2,405, the battery cable at x 3,820, and the gas pipes at x 4,840 to 4,920, y 110 to 320. DEC-055 has one place, the rear dirty tank from x 3,775, no drain between 2,540 and 3,760, and pipes at x 4,960 and 5,095 | ICD-14 |
