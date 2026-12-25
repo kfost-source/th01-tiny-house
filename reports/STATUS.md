@@ -948,6 +948,24 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Unproven:** tyre stiffness, trailer springs, truck and places are assumed. Locked wheels in a turn swing the house out or fold the pair, so brakes need their own study.
 - **Next:** repeat with the real layout and CAD masses. `params/th01.yaml` was not touched.
 
+## Sway, balance and braking of the shorter gooseneck at 88 km/h (2026-12-24, supports DEC-020)
+
+- **Owner's decisions:** the gooseneck that is 1 m shorter; 88 km/h (55 mph) at most.
+- **Result:** it passes every sway case at 5,670 kg with the battery box behind the wheels, axles 5.66 to 5.67 m behind the pin. Worst case 1.8% of the swing left, limit 5%.
+- **Balance rule:** at least 18.8% on the scale (18% true) and at most 1,225 kg on the scale. **The 1,225 kg is a planning figure, not proven:** the riser's foot is being repaired. At most half the belongings at one end wall. Then the centre of mass may move 5 cm forward or 7 cm back from the plan (4.545 m behind the pin); there are two budgets, 400 kg m for the share and 330 for the load, with a table for parts taken out and added; not to be spent until all lists agree on the frame's weight.
+- **Tipping:** a wheel lifts at 0.48 to 0.50 g, 0.43 g in the bad case, and then the house tips. The older 0.57 g is withdrawn.
+- **Wind, provisional rule** (gust; straight / bends): to 6 m/s 55 / 40 mph; to 8 m/s 50 / 30; to 9 m/s 45 / 25; to 10 m/s 40 / 25 and 15 under the sign; to 12 m/s 30 / 15 only to reach shelter; above that no towing. Street corners about 10 mph. Do not set off above 10 m/s.
+- **Water:** waste and drinking tanks fully empty, garden storage at 25 L. A quarter-full tank is the worst case (up to 8.6% of the swing left, limit 5%). "Dry" is at most 4 L drinking, 3 L front, 2 L rear; 30 L in the drinking tank fails. More inner walls would bring every forgotten case under 5%.
+- **Battery low in the floor:** no gain against tipping, today's place is as low. Two trays between and behind the axles pass sway; axles then 5.59 to 5.67 m behind the pin.
+- **Bends on a dry road:** 10 mph under the yellow speed sign, never over 64 km/h (40 mph) there. **Wet roads:** 56 km/h (35 mph), 48 km/h (30 mph) in bends. Rules people must follow, not properties of the trailer.
+- **Not met:** SAF-30 (no wheel lifts in 20 m/s side wind at 88 km/h; it lifts at 14 to 17 m/s). SAF-31 (burst tyre) only if the burst wheel carries little or the driver brakes. SAF-04. Dry, at 88 km/h in a 0.18 g bend, the pair leaves its lane if one inner wheel's brake or all house brakes fail; wet, even with all brakes.
+- **Brakes:** anti-lock on every house wheel, a brake check before each trip and a cab warning. If the anti-lock fails: 0.2 g and wet-road speeds.
+- **Open clash:** battery box and diesel heater want the same place behind the wheels.
+- **Files:** `reports/gate-2/sway-88.md`, `sim/towing/make_lists.py`, `layout_final.py`, `compare_cases.py`, `balance_rule.py`, `brake_turn.py`, `weight_error.py`, `ride.py`, `tipping.py`, `side_wind.py`, `wind_steps.py`, `burst_tyre.py`, `sway_help.py`, `garden_water.py`, `packing.py`, `hitch_window.py`, `tests/test_sway_88.py`.
+- **Checked:** by separate reviewers in eight rounds and a check of the wind table, findings acted on. The balance rule's kg m, the packing sum and the battery study cases are not reviewed.
+- **Unproven:** trailer tyre side stiffness (no data found for this size), springs, trucks, drivers, grip, brake build-up time, places.
+- **Next:** check the hitch load again with the final chassis (about 100 kg heavier). DEC-020 still says 17% as the lowest hitch share; its owner must change it to 18%.
+
 ## Shell joints (2026-12-24, DEC-027)
 
 - **Result:** panels meet foam to foam with glued glass-fibre angles, no metal through the foam. Every chosen joint stays above the room's dew point at -10 °C outdoors in the model. Tightest: floor corner and inverter bay 0.7 °C, skylight corner 0.9 °C.

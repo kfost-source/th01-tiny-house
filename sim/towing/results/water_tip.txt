@@ -1,0 +1,27 @@
+Short-bed truck, dry road, 88 km/h, tyres that do not give sideways (0.06 to 0.08 g too mild, only for comparing tanks; see tipping.py): side pull at which the lightest house wheel lifts in a tightening turn; share of its load that it keeps in swerves of 0.03 to 0.08 rad
+no loose water: 0.57 g; 34% / 19% / 5% / 0% / 0%
+garden 33 kg (storage tanks lowered to 25 L): 0.57 g; 34% / 19% / 5% / 0% / 0%
+garden 129 kg, as in normal use: 0.57 g; 34% / 20% / 6% / 0% / 0%
+garden 129 kg, a wall in each tank: 0.58 g; 34% / 20% / 6% / 0% / 0%
+garden 102 kg, tanks half full: 0.57 g; 34% / 19% / 5% / 0% / 0%
+garden 179 kg, tanks brim full: 0.58 g; 34% / 20% / 6% / 0% / 0%
+garden 129 kg, ALL of it swinging at the house's own rate: 0.56 g; 34% / 19% / 4% / 0% / 0%
+garden 33 kg and 30 kg in the drinking tank: 0.57 g; 34% / 19% / 5% / 0% / 0%
+waste tank as first drawn, 60 L: 0.56 g; 34% / 20% / 5% / 0% / 0%
+waste tank as first drawn, 90 L: 0.57 g; 34% / 19% / 5% / 0% / 0%
+waste tank as first drawn, 120 L: 0.57 g; 34% / 19% / 5% / 0% / 0%
+waste tank as first drawn, 120 L, a wall in the middle: 0.57 g; 34% / 20% / 6% / 0% / 0%
+front waste tank, full, 122 L: 0.57 g; 35% / 20% / 6% / 0% / 0%
+front waste tank, half full, 61 L: 0.57 g; 34% / 20% / 6% / 0% / 0%
+front waste tank, a quarter full, 30 L: 0.57 g; 34% / 19% / 5% / 0% / 0%
+front waste tank, a sixth full, 20 L: 0.57 g; 34% / 19% / 5% / 0% / 0%
+rear waste tank, full, 65 L: 0.57 g; 33% / 18% / 4% / 0% / 0%
+rear waste tank, half full, 32 L: 0.57 g; 33% / 18% / 5% / 0% / 0%
+rear waste tank, a quarter full, 16 L: 0.57 g; 34% / 19% / 5% / 0% / 0%
+rear waste tank, a sixth full, 11 L: 0.57 g; 34% / 19% / 5% / 0% / 0%
+drinking tank, no inner walls, full, 200 L: 0.57 g; 33% / 18% / 5% / 0% / 0%
+drinking tank, no inner walls, half full, 100 L: 0.57 g; 33% / 18% / 4% / 0% / 0%
+drinking tank, no inner walls, a quarter full, 50 L: 0.57 g; 34% / 19% / 4% / 0% / 0%
+drinking tank, no inner walls, a sixth full, 33 L: 0.57 g; 34% / 19% / 5% / 0% / 0%
+front waste tank as in the earlier design, one wall, half full, 60 L: 0.57 g; 34% / 19% / 5% / 0% / 0%
+rear waste tank as in the earlier design, one wall, half full, 36 L: 0.57 g; 34% / 19% / 5% / 0% / 0%

@@ -1,0 +1,129 @@
+budget_line,item,kg,room_x_mm,y_mm,above_road_mm,length_mm
+power_wiring,low power box,10,600,38,542,1000
+interior,low power box,4,600,38,542,1000
+trailer_extras,chemical box,17,370,2108,542,540
+climate,outdoor units,50,-322,1103,794,330
+battery,battery box,316,4280,1073,501,620
+water_system,treated greywater,12,1550,1073,622,900
+water_system,waste tank,14,2480,1073,594,620
+bathroom,shower,53,2525,380,1862,770
+interior,linen cabinet,9,3095,200,1287,350
+bathroom,basin,14,3095,560,1662,350
+bathroom,toilet,12.3,2440,1141,1237,600
+interior,bath wall,10,3290,450,1887,30
+interior,shelf over the bath,6,2715,760,3107,1140
+water_system,catch tank,4,1700,800,1047,270
+garden_doser,"cleaning, mushrooms",15.5,3525,300,1887,400
+interior,"cleaning, mushrooms",8,3525,300,1887,400
+water_system,garden tanks,25,3925,400,1082,360
+water_system,drinking water,19,4860,410,1174,1110
+water_system,water treatment,48,5565,518,1082,280
+garden_doser,"root trays, vines above",90,4725,400,2307,1980
+garden_doser,stacked shelves,30,6248,270,2707,1000
+interior,kitchen,60,6343,1866,1287,876
+water_system,kitchen,40,6343,1866,1287,876
+interior,wall cupboards,9,4412,1986,2762,595
+interior,shelf over the window,3,6342,2036,2847,865
+garden_doser,dosing machine,162.5,6250,310,1552,997
+power_wiring,power bay,85,5308,1841,2717,1185
+interior,power bay,25,5308,1841,2717,1185
+interior,sun bench,15,7255,275,1062,941
+interior,far bench,15,7263,1871,1062,926
+interior,table,14,7270,1073,1567,820
+climate,climate units,41,3518,1073,3112,415
+climate,climate units 2,33,3920,1478,3112,370
+interior,bed,40,1055,765,1137,2030
+interior,clothes shelf,3,1055,765,1037,2030
+climate,wall heater,3,3250,1840,3122,100
+interior,hob cupboard,35,4412,1866,1287,595
+interior,bay panel 1,4,4730,1866,1504,30
+interior,bay panel 2,4,5885,1866,1504,30
+garden_doser,low shelves,20,5510,1846,1592,715
+garden_doser,third mushroom box,10,4947,1865,1412,400
+climate,wall heater 2,3,6761,1350,3002,100
+climate,"trough, room unit",2,4315,1455,2867,2000
+climate,"trough, garden unit",2,5235,890,2867,3000
+solar,ground panels,110,4725,1163,1437,2050
+power_wiring,wiring,63,3563,1073,2737,7726
+climate,ducts,27,3563,1073,2737,7726
+interior,"floor, wall and ceiling finishes, trim, lamps",81,3563,1073,2737,7726
+interior,entry steps,12,3475,1846,1037,700
+automation,controls,35,3563,1073,2737,7726
+safety,alarms,25,3563,1073,2737,7726
+trailer_extras,rear guard and tape,35,7826,1073,507,200
+trailer_extras,second ladder at the deck,4,875,0,1237,500
+trailer_extras,ladder at the bench window,4,7103,2146,507,200
+trailer_extras,"handrail, blinds, curtain",6,3563,1073,2037,7726
+trailer_extras,screens closed by hand,36,4725,400,2307,1980
+trailer_extras,air duct and grilles at the bed,3,1055,1500,3037,2000
+trailer_extras,hand vent in the front door,1,3475,1846,1037,700
+trailer_extras,frame under the power bay,12,5308,1841,2717,1185
+trailer_extras,patches at rear window and hatch,9,5308,1841,2717,1185
+trailer_extras,escape ladder at the bath window,4,2550,0,507,200
+trailer_extras,box for two diesel cans,3,6250,310,1552,997
+small_items,Wet root media left in the trays,35.0,4725,400,2307,1980
+small_items,Living plants,15.0,4725,400,2307,1980
+small_items,Water left in channels and pipes,8.0,6248,270,2707,1000
+small_items,Garden front and end panes with sliders,30.0,4725,400,2307,1980
+small_items,Fire barrier over the battery and around the power bay,25.0,4245,1073,501,620
+small_items,Battery box heating and stone guard,12.0,4245,1073,501,620
+small_items,Heated covers for the two tanks under the floor,12.0,1550,1073,622,900
+small_items,Dosing machine base and road mounts,20.0,6250,310,1552,997
+small_items,Side walls of the dosing machine bay,12.0,6250,310,1552,997
+small_items,Dosing machine parts chosen in December,5.0,6250,310,1552,997
+small_items,Ground panel anchors and road straps,15.0,4725,1163,1437,2050
+small_items,House tie-downs,20.0,4725,1163,1437,2050
+small_items,Outside storage for the ground panels,8.0,4725,1163,1437,2050
+small_items,Baffle in the drinking tank,3.0,4860,410,1174,1110
+small_items,Tank and pump for caught water,4.0,1700,800,1047,270
+small_items,Ladder at the bed window,4.0,875,1946,1237,500
+small_items,Wet media in the shelves and at the vines,10.0,6248,270,2707,1000
+small_items,Wheel covers and their frames,12.0,axle,1073,637,1800
+small_items,Outside doors for battery and inverter bay,8.0,4245,1073,501,620
+small_items,Drip barrier and pipe insulation under the floor,6.0,3925,400,1082,360
+small_items,"Backup diesel heater with housing, exhaust, own battery and 5 L of fuel",26.0,6425,523,567,650
+small_items,"Kitchen duct, wall caps and flaps for hood and shower fan",3.0,6343,1866,1287,876
+windows_doors,skylight,48,4745,575,3277,1870
+windows_doors,door,28,3475,2146,1837,760
+water,drinking water on the road,30,4860,410,1174,1110
+water,garden tanks on the road,25,3925,400,1082,360
+cargo,belongings in stairs,45,1055,765,1037,2030
+cargo,belongings in kitchen,130,6343,1866,1287,876
+cargo,belongings in aisle,95,4725,1163,1437,2050
+shell,lower shell,1081.6,3863,1073,2077,7726
+windows_doors,window sun 400,29.8,875,0,2137,950
+windows_doors,window far 400,29.8,875,2146,2137,950
+windows_doors,window sun 2230,30.1,2560,0,2357,660
+windows_doors,window sun 3800,109.0,4725,0,2387,1850
+windows_doors,window rear 480,45.2,7726,1055,2237,1150
+windows_doors,window far 5875,19.8,6168,2146,2267,585
+windows_doors,window far 6760,31.4,7093,2146,2137,666
+solar,"roof panel front, crosswise",14,420,1073,3427,1093
+solar,roof panel far 1,14,2004,1709,3427,2054
+solar,roof panel far 2,14,4068,1709,3427,2054
+solar,roof panel far 3,14,6132,1709,3427,2054
+solar,roof panel sun 1,14,2004,437,3427,2054
+solar,roof panel sun 2,14,6737,437,3427,2054
+interior,bed wall,18,2115,761,2057,30
+interior,bath side wall,12,2717,1537,1887,1175
+chassis,lower rails,195.0,3863,1073,550,7726
+chassis,"aluminium cross-members, outriggers, battery beam",117.0,3863,1073,600,7726
+chassis,joints of the aluminium frame,32.0,3863,1073,600,7726
+chassis,tank cradles and battery packers,9.0,1163,1073,500,1000
+chassis,"web plates, clip angles, packers",42.0,3863,1073,550,7726
+chassis,axle hangers and mounts for more load,63.0,axle,1073,500,1200
+chassis,chains and breakaway,6.0,-2437,1073,900,200
+chassis,"sixteen strap points for storms, 21 kN each",32.0,3863,1073,550,7726
+chassis,brackets inside the rails every 600 mm,12.0,3863,1073,550,7726
+chassis,"rear jacks, lights, tie-down lugs, shelf",41.0,7526,1073,500,400
+chassis,"two 7000 lb axles with brakes, 4 in tubes",275.0,axle,1073,397,900
+chassis,crossed flats at the axles and doubled angles,12.0,axle,1073,500,900
+chassis,"small metal not listed, 5% of the frame",13.0,3863,1073,550,7726
+chassis,four 16 in wheels with tyres,160.0,axle,1073,397,900
+chassis,small parts and brakes that cannot lock,10.0,axle,1073,397,900
+chassis,"extra for four legs of 40 kN, beyond the drawn jacks",61.0,3863,1073,550,7726
+chassis,"web plates behind the tongue legs and ahead of the axles, end plates of 6 mm in the rails' front ends",31.0,3863,1073,550,7726
+chassis,tongue legs,81.0,-487,1073,550,3250
+chassis,"plates and bolts, tongue to rails and nose",28.0,363,1073,600,800
+chassis,ball coupler and brackets for the spring bars,20.0,-2287,1073,550,300
+chassis,tongue jack,18.0,-1837,1073,700,200

@@ -1,0 +1,11 @@
+Lightest house, wind toward the heavy side: gust in m/s at which a wheel lifts, 88 km/h straight / 72 km/h in a 0.15 g bend
+battery on the sun side, 70 mm off centre: 4950 kg, centre 1.60 m high: 17.5 / 16.5
+dosing machine and power bay on the door side, 24 mm off: 4950 kg, centre 1.60 m high: 18.5 / 17.0
+exactly in the middle: 4950 kg, centre 1.60 m high: 18.5 / 17.5
+70 mm, 100 kg moved from 2.0 to 0.5 m high: 4950 kg, centre 1.57 m high: 18.0 / 16.5
+70 mm, 100 kg more at 0.5 m high: 5050 kg, centre 1.58 m high: 18.0 / 16.5
+70 mm, 120 kg of water in a full low tank: 5070 kg, centre 1.57 m high: 18.0 / 16.5
+70 mm, 100 mm wider track: 4950 kg, centre 1.60 m high: 18.5 / 17.5
+70 mm, 100 kg more, on the door side at 0.5 m, 0.9 m from the middle: 5050 kg, centre 1.58 m high: 18.5 / 17.0
+70 mm, gust comes up in 1.5 s instead of 0.5: 4950 kg, centre 1.60 m high: 18.5 / 17.0
+70 mm, stiffer springs, 2.5 Hz: 4950 kg, centre 1.60 m high: 18.5 / 17.0

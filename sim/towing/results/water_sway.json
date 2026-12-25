@@ -1,0 +1,596 @@
+{
+ "no loose water|as planned": {
+  "hitch_kg": 1125.2389417989416,
+  "share": 0.1984548398234465,
+  "left": [
+   0.0023,
+   0.0021,
+   0.0059
+  ],
+  "swinging_kg": 0,
+  "hz": 0
+ },
+ "no loose water|belongings at the rear wall": {
+  "hitch_kg": 1058.796261022928,
+  "share": 0.18673655397229771,
+  "left": [
+   0.0043,
+   0.0043,
+   0.0107
+  ],
+  "swinging_kg": 0,
+  "hz": 0
+ },
+ "garden 33 kg (storage tanks lowered to 25 L)|as planned": {
+  "hitch_kg": 1125.2389417989416,
+  "share": 0.1984548398234465,
+  "left": [
+   0.0183,
+   0.0211,
+   0.0244
+  ],
+  "swinging_kg": 19.71138213024102,
+  "hz": 0.5426944899301043
+ },
+ "garden 33 kg (storage tanks lowered to 25 L)|belongings at the rear wall": {
+  "hitch_kg": 1058.796261022928,
+  "share": 0.18673655397229771,
+  "left": [
+   0.0193,
+   0.0225,
+   0.0262
+  ],
+  "swinging_kg": 19.71138213024102,
+  "hz": 0.5426944899301043
+ },
+ "garden 129 kg, as in normal use|as planned": {
+  "hitch_kg": 1134.5003174603169,
+  "share": 0.20008823941099063,
+  "left": [
+   0.002,
+   0.002,
+   0.0052
+  ],
+  "swinging_kg": 58.52860133214622,
+  "hz": 0.9351492854783762
+ },
+ "garden 129 kg, as in normal use|belongings at the rear wall": {
+  "hitch_kg": 1068.057636684303,
+  "share": 0.1883699535598418,
+  "left": [
+   0.0038,
+   0.0037,
+   0.0095
+  ],
+  "swinging_kg": 58.52860133214622,
+  "hz": 0.9351492854783762
+ },
+ "garden 129 kg, a wall in each tank|as planned": {
+  "hitch_kg": 1134.5003174603169,
+  "share": 0.20008823941099063,
+  "left": [
+   0.002,
+   0.0018,
+   0.0052
+  ],
+  "swinging_kg": 34.31001028642283,
+  "hz": 1.4319811239667755
+ },
+ "garden 129 kg, a wall in each tank|belongings at the rear wall": {
+  "hitch_kg": 1068.057636684303,
+  "share": 0.1883699535598418,
+  "left": [
+   0.0038,
+   0.0037,
+   0.0095
+  ],
+  "swinging_kg": 34.31001028642283,
+  "hz": 1.4319811239667755
+ },
+ "garden 102 kg, tanks half full|as planned": {
+  "hitch_kg": 1131.8955555555556,
+  "share": 0.19962884577699394,
+  "left": [
+   0.0043,
+   0.002,
+   0.0073
+  ],
+  "swinging_kg": 50.15511116988428,
+  "hz": 0.8656741957331767
+ },
+ "garden 102 kg, tanks half full|belongings at the rear wall": {
+  "hitch_kg": 1065.4528747795407,
+  "share": 0.18791055992584493,
+  "left": [
+   0.0056,
+   0.0062,
+   0.0101
+  ],
+  "swinging_kg": 50.15511116988428,
+  "hz": 0.8656741957331767
+ },
+ "garden 179 kg, tanks brim full|as planned": {
+  "hitch_kg": 1139.3239506172838,
+  "share": 0.20093896836283665,
+  "left": [
+   0.0032,
+   0.002,
+   0.0063
+  ],
+  "swinging_kg": 65.982860598889,
+  "hz": 0.9929158498989185
+ },
+ "garden 179 kg, tanks brim full|belongings at the rear wall": {
+  "hitch_kg": 1072.8812698412696,
+  "share": 0.18922068251168775,
+  "left": [
+   0.0044,
+   0.0051,
+   0.0089
+  ],
+  "swinging_kg": 65.982860598889,
+  "hz": 0.9929158498989185
+ },
+ "garden 129 kg, ALL of it swinging at the house's own rate|as planned": {
+  "hitch_kg": 1134.5003174603169,
+  "share": 0.20008823941099063,
+  "left": [
+   0.1143,
+   0.1279,
+   0.1448
+  ],
+  "swinging_kg": 129,
+  "hz": 0.5
+ },
+ "garden 129 kg, ALL of it swinging at the house's own rate|belongings at the rear wall": {
+  "hitch_kg": 1068.057636684303,
+  "share": 0.1883699535598418,
+  "left": [
+   0.1182,
+   0.1366,
+   0.1517
+  ],
+  "swinging_kg": 129,
+  "hz": 0.5
+ },
+ "garden 33 kg and 30 kg in the drinking tank|as planned": {
+  "hitch_kg": 1125.2389417989416,
+  "share": 0.1984548398234465,
+  "left": [
+   0.0495,
+   0.0481,
+   0.0586
+  ],
+  "swinging_kg": 44,
+  "hz": 0.47
+ },
+ "garden 33 kg and 30 kg in the drinking tank|belongings at the rear wall": {
+  "hitch_kg": 1058.796261022928,
+  "share": 0.18673655397229771,
+  "left": [
+   0.0468,
+   0.0467,
+   0.0544
+  ],
+  "swinging_kg": 44,
+  "hz": 0.47
+ },
+ "waste tank as first drawn, 60 L|as planned": {
+  "hitch_kg": 1143.7371781305117,
+  "share": 0.20171731536693327,
+  "left": [
+   0.0452,
+   0.0528,
+   0.0494
+  ],
+  "swinging_kg": 47.92419742511583,
+  "hz": 0.3678909442737747
+ },
+ "waste tank as first drawn, 60 L|belongings at the rear wall": {
+  "hitch_kg": 1077.2944973544975,
+  "share": 0.1899990295157844,
+  "left": [
+   0.0461,
+   0.0537,
+   0.0538
+  ],
+  "swinging_kg": 47.92419742511583,
+  "hz": 0.3678909442737747
+ },
+ "waste tank as first drawn, 90 L|as planned": {
+  "hitch_kg": 1153.8271252204588,
+  "share": 0.2034968474815624,
+  "left": [
+   0.1103,
+   0.1278,
+   0.147
+  ],
+  "swinging_kg": 70.6064114288039,
+  "hz": 0.4465434700521765
+ },
+ "waste tank as first drawn, 90 L|belongings at the rear wall": {
+  "hitch_kg": 1087.3844444444453,
+  "share": 0.19177856163041362,
+  "left": [
+   0.1221,
+   0.1419,
+   0.1684
+  ],
+  "swinging_kg": 70.6064114288039,
+  "hz": 0.4465434700521765
+ },
+ "waste tank as first drawn, 120 L|as planned": {
+  "hitch_kg": 1163.917072310405,
+  "share": 0.20527637959619136,
+  "left": [
+   0.1712,
+   0.1979,
+   0.211
+  ],
+  "swinging_kg": 91.87187481257136,
+  "hz": 0.509369530701471
+ },
+ "waste tank as first drawn, 120 L|belongings at the rear wall": {
+  "hitch_kg": 1097.4743915343918,
+  "share": 0.19355809374504265,
+  "left": [
+   0.18,
+   0.2098,
+   0.2225
+  ],
+  "swinging_kg": 91.87187481257136,
+  "hz": 0.509369530701471
+ },
+ "waste tank as first drawn, 120 L, a wall in the middle|as planned": {
+  "hitch_kg": 1163.917072310405,
+  "share": 0.20527637959619136,
+  "left": [
+   0.0296,
+   0.0349,
+   0.0406
+  ],
+  "swinging_kg": 79.2637456723083,
+  "hz": 0.9462566939488004
+ },
+ "waste tank as first drawn, 120 L, a wall in the middle|belongings at the rear wall": {
+  "hitch_kg": 1097.4743915343918,
+  "share": 0.19355809374504265,
+  "left": [
+   0.0333,
+   0.0378,
+   0.0129
+  ],
+  "swinging_kg": 79.2637456723083,
+  "hz": 0.9462566939488004
+ },
+ "front waste tank, full, 122 L|as planned": {
+  "hitch_kg": 1166.056225749559,
+  "share": 0.20565365533501923,
+  "left": [
+   0.0303,
+   0.0358,
+   0.0414
+  ],
+  "swinging_kg": 83.01158436293959,
+  "hz": 0.9488834958454595
+ },
+ "front waste tank, full, 122 L|belongings at the rear wall": {
+  "hitch_kg": 1099.613544973545,
+  "share": 0.19393536948387038,
+  "left": [
+   0.034,
+   0.0386,
+   0.0132
+  ],
+  "swinging_kg": 83.01158436293959,
+  "hz": 0.9488834958454595
+ },
+ "front waste tank, half full, 61 L|as planned": {
+  "hitch_kg": 1145.647583774251,
+  "share": 0.202054247579233,
+  "left": [
+   0.0295,
+   0.0345,
+   0.0181
+  ],
+  "swinging_kg": 47.126101977748284,
+  "hz": 0.7149477451852865
+ },
+ "front waste tank, half full, 61 L|belongings at the rear wall": {
+  "hitch_kg": 1079.204902998236,
+  "share": 0.19033596172808398,
+  "left": [
+   0.024,
+   0.028,
+   0.0272
+  ],
+  "swinging_kg": 47.126101977748284,
+  "hz": 0.7149477451852865
+ },
+ "front waste tank, a quarter full, 30 L|as planned": {
+  "hitch_kg": 1135.4432627865965,
+  "share": 0.20025454370133977,
+  "left": [
+   0.0475,
+   0.0564,
+   0.0557
+  ],
+  "swinging_kg": 24.419780114239625,
+  "hz": 0.5146528901437325
+ },
+ "front waste tank, a quarter full, 30 L|belongings at the rear wall": {
+  "hitch_kg": 1069.0005820105819,
+  "share": 0.1885362578501908,
+  "left": [
+   0.0467,
+   0.056,
+   0.0527
+  ],
+  "swinging_kg": 24.419780114239625,
+  "hz": 0.5146528901437325
+ },
+ "front waste tank, a sixth full, 20 L|as planned": {
+  "hitch_kg": 1132.0418224573775,
+  "share": 0.19965464240870856,
+  "left": [
+   0.0259,
+   0.0306,
+   0.0372
+  ],
+  "swinging_kg": 16.39118590766383,
+  "hz": 0.421646723107841
+ },
+ "front waste tank, a sixth full, 20 L|belongings at the rear wall": {
+  "hitch_kg": 1065.599141681364,
+  "share": 0.1879363565575598,
+  "left": [
+   0.0297,
+   0.035,
+   0.0457
+  ],
+  "swinging_kg": 16.39118590766383,
+  "hz": 0.421646723107841
+ },
+ "rear waste tank, full, 65 L|as planned": {
+  "hitch_kg": 1105.0568430335097,
+  "share": 0.19489538677839677,
+  "left": [
+   0.0038,
+   0.0032,
+   0.0088
+  ],
+  "swinging_kg": 47.61637661049137,
+  "hz": 0.9647938983261499
+ },
+ "rear waste tank, full, 65 L|belongings at the rear wall": {
+  "hitch_kg": 1038.614162257495,
+  "share": 0.18317710092724782,
+  "left": [
+   0.0062,
+   0.0066,
+   0.0141
+  ],
+  "swinging_kg": 47.61637661049137,
+  "hz": 0.9647938983261499
+ },
+ "rear waste tank, half full, 32 L|as planned": {
+  "hitch_kg": 1115.147892416226,
+  "share": 0.19667511330092166,
+  "left": [
+   0.0318,
+   0.0362,
+   0.0315
+  ],
+  "swinging_kg": 25.649697312642132,
+  "hz": 0.7081047345060187
+ },
+ "rear waste tank, half full, 32 L|belongings at the rear wall": {
+  "hitch_kg": 1048.7052116402112,
+  "share": 0.1849568274497727,
+  "left": [
+   0.0282,
+   0.0316,
+   0.0311
+  ],
+  "swinging_kg": 25.649697312642132,
+  "hz": 0.7081047345060187
+ },
+ "rear waste tank, a quarter full, 16 L|as planned": {
+  "hitch_kg": 1120.1934171075836,
+  "share": 0.19756497656218405,
+  "left": [
+   0.0636,
+   0.0648,
+   0.0774
+  ],
+  "swinging_kg": 13.082922998562111,
+  "hz": 0.505718415540304
+ },
+ "rear waste tank, a quarter full, 16 L|belongings at the rear wall": {
+  "hitch_kg": 1053.7507363315697,
+  "share": 0.1858466907110352,
+  "left": [
+   0.0648,
+   0.0667,
+   0.081
+  ],
+  "swinging_kg": 13.082922998562111,
+  "hz": 0.505718415540304
+ },
+ "rear waste tank, a sixth full, 11 L|as planned": {
+  "hitch_kg": 1121.87525867137,
+  "share": 0.19786159764927158,
+  "left": [
+   0.0309,
+   0.0311,
+   0.037
+  ],
+  "swinging_kg": 8.754730135407575,
+  "hz": 0.41369260499168525
+ },
+ "rear waste tank, a sixth full, 11 L|belongings at the rear wall": {
+  "hitch_kg": 1055.4325778953564,
+  "share": 0.18614331179812282,
+  "left": [
+   0.0311,
+   0.031,
+   0.0371
+  ],
+  "swinging_kg": 8.754730135407575,
+  "hz": 0.41369260499168525
+ },
+ "drinking tank, no inner walls, full, 200 L|as planned": {
+  "hitch_kg": 1111.552874779542,
+  "share": 0.19604107138968993,
+  "left": [
+   0.003,
+   0.0027,
+   0.0081
+  ],
+  "swinging_kg": 114.99894535204598,
+  "hz": 0.9559777107933949
+ },
+ "drinking tank, no inner walls, full, 200 L|belongings at the rear wall": {
+  "hitch_kg": 1045.1101940035273,
+  "share": 0.18432278553854098,
+  "left": [
+   0.007,
+   0.0053,
+   0.0126
+  ],
+  "swinging_kg": 114.99894535204598,
+  "hz": 0.9559777107933949
+ },
+ "drinking tank, no inner walls, half full, 100 L|as planned": {
+  "hitch_kg": 1118.3959082892416,
+  "share": 0.1972479556065682,
+  "left": [
+   0.0104,
+   0.0101,
+   0.0075
+  ],
+  "swinging_kg": 73.10253737762145,
+  "hz": 0.7621966990227631
+ },
+ "drinking tank, no inner walls, half full, 100 L|belongings at the rear wall": {
+  "hitch_kg": 1051.953227513228,
+  "share": 0.1855296697554194,
+  "left": [
+   0.006,
+   0.0059,
+   0.0121
+  ],
+  "swinging_kg": 73.10253737762145,
+  "hz": 0.7621966990227631
+ },
+ "drinking tank, no inner walls, a quarter full, 50 L|as planned": {
+  "hitch_kg": 1121.8174250440918,
+  "share": 0.19785139771500737,
+  "left": [
+   0.0576,
+   0.0533,
+   0.0636
+  ],
+  "swinging_kg": 39.43805453121757,
+  "hz": 0.5598331089516126
+ },
+ "drinking tank, no inner walls, a quarter full, 50 L|belongings at the rear wall": {
+  "hitch_kg": 1055.3747442680772,
+  "share": 0.18613311186385842,
+  "left": [
+   0.0555,
+   0.052,
+   0.0638
+  ],
+  "swinging_kg": 39.43805453121757,
+  "hz": 0.5598331089516126
+ },
+ "drinking tank, no inner walls, a sixth full, 33 L|as planned": {
+  "hitch_kg": 1122.9579306290418,
+  "share": 0.19805254508448708,
+  "left": [
+   0.0455,
+   0.0432,
+   0.0511
+  ],
+  "swinging_kg": 26.689997697527847,
+  "hz": 0.4605482177281778
+ },
+ "drinking tank, no inner walls, a sixth full, 33 L|belongings at the rear wall": {
+  "hitch_kg": 1056.5152498530272,
+  "share": 0.18633425923333813,
+  "left": [
+   0.042,
+   0.0396,
+   0.0446
+  ],
+  "swinging_kg": 26.689997697527847,
+  "hz": 0.4605482177281778
+ },
+ "front waste tank as in the earlier design, one wall, half full, 60 L|as planned": {
+  "hitch_kg": 1145.1542857142856,
+  "share": 0.20196724615772232,
+  "left": [
+   0.0915,
+   0.1068,
+   0.1188
+  ],
+  "swinging_kg": 47.697935439263276,
+  "hz": 0.48298638010992867
+ },
+ "front waste tank as in the earlier design, one wall, half full, 60 L|belongings at the rear wall": {
+  "hitch_kg": 1078.711604938272,
+  "share": 0.19024896030657357,
+  "left": [
+   0.0978,
+   0.1149,
+   0.1284
+  ],
+  "swinging_kg": 47.697935439263276,
+  "hz": 0.48298638010992867
+ },
+ "rear waste tank as in the earlier design, one wall, half full, 36 L|as planned": {
+  "hitch_kg": 1119.521481481482,
+  "share": 0.19744646939708677,
+  "left": [
+   0.0776,
+   0.0757,
+   0.093
+  ],
+  "swinging_kg": 28.803988246475623,
+  "hz": 0.48484037730641905
+ },
+ "rear waste tank as in the earlier design, one wall, half full, 36 L|belongings at the rear wall": {
+  "hitch_kg": 1053.0788007054673,
+  "share": 0.18572818354593779,
+  "left": [
+   0.0781,
+   0.0766,
+   0.0949
+  ],
+  "swinging_kg": 28.803988246475623,
+  "hz": 0.48484037730641905
+ },
+ "truck with 358 kg more at the back|as planned": {
+  "hitch_kg": 1125.2389417989416,
+  "share": 0.1984548398234465,
+  "left": [
+   0.0026,
+   0.0024,
+   0.0073
+  ],
+  "swinging_kg": 0,
+  "hz": 0
+ },
+ "truck with 358 kg more at the back|belongings at the rear wall": {
+  "hitch_kg": 1058.796261022928,
+  "share": 0.18673655397229771,
+  "left": [
+   0.0045,
+   0.0044,
+   0.012
+  ],
+  "swinging_kg": 0,
+  "hz": 0
+ }
+}
