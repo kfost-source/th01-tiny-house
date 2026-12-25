@@ -14,14 +14,15 @@ likely = lambda c=fast.ALL: {i: fast.minutes(i, c)[1] for i in fast.STEPS}
 def test_safety_comes_before_going_in(people, windy, changes):
     out = fast.schedule(likely(changes), people, windy); inside = fast.clocks(out, windy)["enter"]
     assert all(out[i][1] <= inside for i in SAFETY | ({"S11"} if windy else set()))
-    assert all(out[i][0] >= inside for i in ("S09", "S10", "S12", "S13", "S16", "S14"))
+    assert all(out[i][0] >= inside for i in ("S09", "S10", "S12", "S13", "S16", "S14", "S23", "S25"))
     first = min(out[i][0] for i in fast.INSIDE)
     assert first >= out["S18"][1] + 10, "SAF-23: ten minutes of airing after the engine"
     assert first >= max(out[i][1] for i in ("S03", "S04", "S05", "S21")), "legs, steps and meter before the first foot inside"
     if windy: assert first >= out["S11"][1], "anchors before the first foot inside"
     for i in ("S02", "S18"): assert not [k for k, (a, b, _) in out.items() if k != i and a < out[i][1] - 1e-9 and b > out[i][0] + 1e-9], "nobody works at the house while it or the truck moves"
     assert out["S07"][0] >= max(out[i][1] for i in ("S18", "S05", "S06")), "vents are looked at last"
-    assert out["S22"][0] >= out["S09"][1] + 20, "hose off only when the tank is full"
+    assert out["S22"][0] >= out["S09"][1] + 36, "hose off only when tank and garden are full"
+    assert out["S19"][0] >= out["S16"][1] + 31 and out["S10"][0] >= out["S09"][1] + 3, "no Home mode with a dry garden, no leak test without water"
     for w in range(people):
         mine = sorted((a, b) for a, b, who in out.values() if w in who); assert all(x[1] <= y[0] + 1e-9 for x, y in zip(mine, mine[1:])), "one job at a time"
 

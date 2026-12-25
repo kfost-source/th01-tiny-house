@@ -11,13 +11,13 @@ Recommended: F2, F4, F6, F7. All: also F1 and F3 and F5.
 | | today | recommended changes | all changes |
 | --- | --- | --- | --- |
 | One person: people may go in | 42 (35 to 51) | 37 (31 to 44) | 31 (26 to 36) |
-| One person: Home mode | 69 (56 to 83) | 55 (45 to 66) | 48 (40 to 58) |
-| One person: ready for the night | 286 (226 to 347) | 270 (213 to 329) | 264 (208 to 323) |
+| One person: Home mode | 107 (93 to 123) | 92 (81 to 105) | 86 (76 to 98) |
+| One person: ready for the night | 341 (278 to 405) | 326 (267 to 387) | 319 (261 to 380) |
 | One person: people may go in within 20 minutes | 0% | 0% | 0% |
 | One person: Home mode within 20 minutes | 0% | 0% | 0% |
 | Two people: people may go in | 41 (34 to 49) | 36 (30 to 43) | 30 (25 to 35) |
-| Two people: Home mode | 57 (47 to 69) | 47 (39 to 57) | 41 (34 to 49) |
-| Two people: ready for the night | 168 (134 to 201) | 158 (126 to 190) | 152 (121 to 183) |
+| Two people: Home mode | 95 (83 to 108) | 83 (73 to 93) | 76 (69 to 86) |
+| Two people: ready for the night | 216 (180 to 253) | 203 (169 to 238) | 197 (165 to 230) |
 | Two people: people may go in within 20 minutes | 0% | 0% | 0% |
 | Two people: Home mode within 20 minutes | 0% | 0% | 0% |
 
@@ -27,10 +27,10 @@ Ready by themselves, no hands: hot water about 60 to 90 minutes after the heater
 
 | | today | recommended changes | all changes |
 | --- | --- | --- | --- |
-| One person, dry daylight: people may go in | 246 (192 to 304) | 240 (187 to 297) | 232 (181 to 288) |
-| One person, rain after dark: people may go in | 369 (288 to 456) | 360 (281 to 445) | 349 (271 to 432) |
-| Two people, dry daylight: people may go in | 140 (110 to 172) | 134 (105 to 164) | 127 (99 to 156) |
-| Two people, rain after dark: people may go in | 210 (165 to 258) | 201 (158 to 246) | 190 (149 to 234) |
+| One person, dry daylight: people may go in | 242 (191 to 298) | 236 (187 to 292) | 229 (180 to 283) |
+| One person, rain after dark: people may go in | 363 (287 to 447) | 354 (280 to 438) | 343 (271 to 425) |
+| Two people, dry daylight: people may go in | 142 (112 to 173) | 136 (107 to 166) | 128 (101 to 158) |
+| Two people, rain after dark: people may go in | 213 (168 to 259) | 204 (161 to 249) | 192 (152 to 236) |
 
 ## Every step
 
@@ -50,13 +50,16 @@ Likely minutes for one adult, quickest and slowest in brackets.
 | S06. Open every way out, fix the ladders | people may go in | 5 (3 to 9) | 2 (1 to 4) | SAF-40 |
 | S07. Exhaust, air intakes and vent clear | people may go in | 1 (0.5 to 2) | 1 (0.5 to 2) | SAF-14, SAF-23 |
 | S08. Test buttons of alarms and breakers | people may go in | 6 (3 to 11) | 2.5 (1.5 to 5) | SAF-41 |
+| S23. Table, benches and cords from the truck, set up | Home mode | 6 (3 to 11) | 6 (3 to 11) | weight plan |
 | S12. Shore power: test the post, plug in, if there is one | Home mode | 3 (1 to 5) | 1.5 (1 to 3) | SAF-09 |
-| S09. Hose on, tank filling 17 to 20 minutes with somebody there | Home mode | 2 (1 to 3.5) | 1 (0.5 to 2) | SAF-11 |
+| S09. Hose on: 200 L for the tank and 155 L for the garden at 10 L a minute, somebody there | Home mode | 2 (1 to 3.5) | 1 (0.5 to 2) | SAF-11 |
 | S10. Knob to Arrival with somebody at the sinks: two-minute leak test, air out of the taps | Home mode | 5 (3 to 9) | 5 (3 to 9) | SYS-009 |
 | S13. Unlatch, put up table, curtain gap, 12 L of sealed water in | Home mode | 7 (4 to 12) | 3.5 (2 to 7) | M-42 |
-| S16. Garden water, dosing machine out of parking | Home mode | 6 (3 to 12) | 3 (1.5 to 7) | ICD-01 |
+| S16. Garden: open the top-up, 155 L at 5 L a minute; dosing machine out of parking | Home mode | 6 (3 to 12) | 3 (1.5 to 7) | ICD-01 |
 | S19. Knob to Home, look at the screen: air, heat, lamps, battery | Home mode | 1 (0.5 to 2) | 1 (0.5 to 2) | SYS-002 |
 | S22. Hose off, look at the tank | ready for the night | 2 (1 to 3.5) | 1 (0.5 to 2) | SAF-11 |
+| S24. Screw prop under the neck, when somebody sleeps over the pin | ready for the night | 4 (2 to 7) | 4 (2 to 7) | SAF-16, frame study |
+| S25. Belongings from the truck, 120 kg in about eight trips, stowed clear of every way out | ready for the night | 16 (9 to 28) | 16 (9 to 28) | weight plan, SAF-40 |
 | S11. Full set of ground anchors, ten, each pull-tested | ready for the night | 200 (120 to 300) | 200 (120 to 300) | SAF-17: every night, and before anyone goes in on wet, icy or sloping ground or with a forecast gust of 15 m/s or more |
 | S14. Phone check, plan for heat or cold, read the cards aloud | ready for the night | 5 (3 to 8) | 5 (3 to 8) | SAF-43 |
 
@@ -66,7 +69,7 @@ S15 (eight ground panels) and S17 (outside screens) are not in Home mode here: n
 
 ## Who does what, recommended changes, likely minutes
 
-**One person.** In after 33.3, Home after 48.3 minutes if every step takes its likely time.
+**One person.** In after 33.3, Home after 85.3 minutes if every step takes its likely time.
 
 | From | To | Person | Step |
 | --- | --- | --- | --- |
@@ -82,14 +85,15 @@ S15 (eight ground panels) and S17 (outside screens) are not in Home mode here: n
 | 24.3 | 26.3 | A | S06. Open every way out, fix the ladders |
 | 26.3 | 27.3 | A | S07. Exhaust, air intakes and vent clear |
 | 27.3 | 33.3 | A | S08. Test buttons of alarms and breakers |
-| 33.3 | 34.8 | A | S12. Shore power: test the post, plug in, if there is one |
-| 34.8 | 35.8 | A | S09. Hose on, tank filling 17 to 20 minutes with somebody there |
-| 35.8 | 40.8 | A | S10. Knob to Arrival with somebody at the sinks: two-minute leak test, air out of the taps |
-| 40.8 | 44.3 | A | S13. Unlatch, put up table, curtain gap, 12 L of sealed water in |
-| 44.3 | 47.3 | A | S16. Garden water, dosing machine out of parking |
-| 47.3 | 48.3 | A | S19. Knob to Home, look at the screen: air, heat, lamps, battery |
+| 33.3 | 39.3 | A | S23. Table, benches and cords from the truck, set up |
+| 39.3 | 40.8 | A | S12. Shore power: test the post, plug in, if there is one |
+| 40.8 | 41.8 | A | S09. Hose on: 200 L for the tank and 155 L for the garden at 10 L a minute, somebody there |
+| 41.8 | 45.3 | A | S13. Unlatch, put up table, curtain gap, 12 L of sealed water in |
+| 45.3 | 50.3 | A | S10. Knob to Arrival with somebody at the sinks: two-minute leak test, air out of the taps |
+| 50.3 | 53.3 | A | S16. Garden: open the top-up, 155 L at 5 L a minute; dosing machine out of parking |
+| 84.3 | 85.3 | A | S19. Knob to Home, look at the screen: air, heat, lamps, battery |
 
-**Two people.** In after 32.3, Home after 42.3 minutes if every step takes its likely time.
+**Two people.** In after 32.3, Home after 76.8 minutes if every step takes its likely time.
 
 | From | To | Person | Step |
 | --- | --- | --- | --- |
@@ -105,12 +109,13 @@ S15 (eight ground panels) and S17 (outside screens) are not in Home mode here: n
 | 24.3 | 26.3 | B | S06. Open every way out, fix the ladders |
 | 26.3 | 27.3 | A | S07. Exhaust, air intakes and vent clear |
 | 26.3 | 32.3 | B | S08. Test buttons of alarms and breakers |
-| 32.3 | 33.3 | B | S09. Hose on, tank filling 17 to 20 minutes with somebody there |
-| 32.3 | 33.8 | A | S12. Shore power: test the post, plug in, if there is one |
-| 33.3 | 38.3 | B | S10. Knob to Arrival with somebody at the sinks: two-minute leak test, air out of the taps |
-| 33.8 | 37.3 | A | S13. Unlatch, put up table, curtain gap, 12 L of sealed water in |
-| 38.3 | 41.3 | A | S16. Garden water, dosing machine out of parking |
-| 41.3 | 42.3 | B | S19. Knob to Home, look at the screen: air, heat, lamps, battery |
+| 32.3 | 33.3 | B | S09. Hose on: 200 L for the tank and 155 L for the garden at 10 L a minute, somebody there |
+| 32.3 | 38.3 | A | S23. Table, benches and cords from the truck, set up |
+| 33.3 | 36.8 | B | S13. Unlatch, put up table, curtain gap, 12 L of sealed water in |
+| 36.8 | 41.8 | B | S10. Knob to Arrival with somebody at the sinks: two-minute leak test, air out of the taps |
+| 38.3 | 39.8 | A | S12. Shore power: test the post, plug in, if there is one |
+| 41.8 | 44.8 | A | S16. Garden: open the top-up, 155 L at 5 L a minute; dosing machine out of parking |
+| 75.8 | 76.8 | A | S19. Knob to Home, look at the screen: air, heat, lamps, battery |
 
 ## The changes
 
@@ -118,13 +123,13 @@ Minutes saved: the middle time with all changes, against all but this one.
 
 | Change | One person: in / Home | Two people: in / Home | Weight, kg | Price, $ |
 | --- | --- | --- | --- | --- |
-| F1. Front legs that lift by a button | 2.5 / 2.5 | 2.4 / 2.6 | 35 (15 to 70) | 3300 (2730 to 4500) |
-| F2. The arrival screen shows forecast, gust, slope and which wheel to raise, before the driver gets out | 2.4 / 2.3 | 2.4 / 2.4 | 6 (4 to 10) | 150 (80 to 300) |
+| F1. Front legs that lift by a button | 2.5 / 2.4 | 2.4 / 2.5 | 35 (15 to 70) | 3300 (2730 to 4500) |
+| F2. The arrival screen shows forecast, gust, slope and which wheel to raise, before the driver gets out | 2.4 / 2.4 | 2.4 / 2.4 | 6 (4 to 10) | 150 (80 to 300) |
 | F3. Rear jacks turned by a cordless driver | 0.0 / 0.0 | 0.0 / 0.0 | 4 (3 to 6) | 400 (250 to 600) |
-| F4. Ladders that live at their windows, screens that open with the window | 3.3 / 3.3 | 3.2 / 3.3 | 4 (2 to 8) | 300 (150 to 600) |
-| F5. One test panel inside the door | 3.7 / 3.9 | 3.6 / 3.8 | 2 (1 to 4) | 400 (200 to 900) |
-| F6. Hose that clicks on and off | 0.0 / 1.0 | 0.0 / 0.7 | 2 (1 to 4) | 300 (150 to 600) |
-| F7. Lead, latches and garden without unpacking | 0.0 / 7.9 | 0.0 / 3.3 | 8 (5 to 14) | 850 (500 to 1600) |
+| F4. Ladders that live at their windows, screens that open with the window | 3.3 / 3.2 | 3.2 / 3.3 | 4 (2 to 8) | 300 (150 to 600) |
+| F5. One test panel inside the door | 3.7 / 3.7 | 3.6 / 3.7 | 2 (1 to 4) | 400 (200 to 900) |
+| F6. Hose that clicks on and off | 0.0 / 1.0 | 0.0 / 0.9 | 2 (1 to 4) | 300 (150 to 600) |
+| F7. Lead, latches and garden without unpacking | 0.0 / 7.6 | 0.0 / 6.2 | 8 (5 to 14) | 850 (500 to 1600) |
 | **Recommended** | | | **20 (12 to 36)** | **1600 (880 to 3100)** |
 | **All** | | | **61 (31 to 116)** | **5700 (4060 to 9100)** |
 

@@ -27,12 +27,12 @@ def schedule(d, people, windy=False):
     """{step: (start, end of the hands, who)}. Whoever is free first takes the first step on the list that can start; earlier clocks go first."""
     clock = lambda i: "enter" if windy and i == "S11" else STEPS[i]["clock"]
     todo = sorted(STEPS, key=lambda i: ORDER.index(clock(i))); free = [0.0] * people; out = {}
-    ends = lambda i: out[i][1] + STEPS[i].get("wait", 0)
-    after = lambda i, n: out[n][1] if (i, n) == ("S19", "S09") else ends(n)        # Home does not wait for a full tank
+    def after(n):                                                               # when a needed step lets go; "S09+3" is three minutes after its hands
+        k, _, more = n.partition("+"); return out[k][1] + (float(more) if more else STEPS[k].get("wait", 0))
     while todo:
-        ready = [i for i in todo if all(n in out for n in needs(i, windy))]
+        ready = [i for i in todo if all(n.partition("+")[0] in out for n in needs(i, windy))]
         both = lambda i: i == "S11" and people == 2
-        begin = lambda i: max([max(free) if both(i) else min(free)] + [after(i, n) for n in needs(i, windy)])
+        begin = lambda i: max([max(free) if both(i) else min(free)] + [after(n) for n in needs(i, windy)])
         first = min(begin(i) for i in ready); i = next(k for k in ready if begin(k) == first); t = first + d[i] * (F["pair_anchor"] if both(i) else 1)
         who = list(range(people)) if both(i) else [free.index(min(free))]
         for w in who: free[w] = t
@@ -53,7 +53,7 @@ def draws(ids, changes, n, seed=5):
 
 @lru_cache(None)
 def result(people, changes=(), windy=False, slow=1.0, n=800):
-    """{clock: (10%, middle, 90%, share within the limit)}. The 10 minutes of airing do not get longer in the rain."""
+    """{clock: (10%, middle, 90%, share within the limit)}. Waits do not get longer in the rain."""
     d = draws(STEPS, changes, n); T = [clocks(schedule({i: slow * float(v[k]) for i, v in d.items()}, people, windy), windy) for k in range(n)]
     return {c: (*(float(x) for x in np.percentile([t[c] for t in T], [10, 50, 90])), float(np.mean([t[c] <= F["limit"] for t in T]))) for c in ORDER}
 
