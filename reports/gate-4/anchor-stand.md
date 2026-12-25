@@ -53,6 +53,7 @@ None is described as pulling at a slant. We found none for hire in the USA that 
 | Front sun side, from the middle door side | 11.8 kN, 1,200 kg | 11.2 | 16.3 kN | 17 degrees |
 | Front door side, from the middle sun side | 12.7 kN, 1,290 kg | 12.0 | 17.5 kN | 27 degrees |
 
+- **Never pull until the scale shows 14 kN.** That would put about 19 kN on the anchor. The numbers in the table go on a card at the hoist.
 - **Only the anchor under the tripod is tested.** The far one gets the level part only. The front ones are pulled from the middle ones, because the landing legs stand in the straight way. The line passes 21 cm from the nearest leg's middle, so perhaps 9 cm from its foot.
 - **This test is harder upward than the strap: 11.3 to 12.7 kN instead of 9.0.** So a good anchor may fail. At 17.5 kN only 1.2 is left to the 21 kN it must hold. A smaller number may be used if the engineer agrees.
 - **The scale does not see the sideways part.** We count 5% lost in the block (ASSUMED). At 10% it would be 10.2 kN instead of 10.7. Measure it once, with a second scale at the far end.
@@ -101,7 +102,7 @@ A tight line flies towards the end that still holds. If the far anchor pulls out
 | Test by a frame, as counted so far | 108 | 176 |
 | **This way, plates included** | **138** | **226** |
 
-Switching the power off and measuring it again afterwards comes on top, about 8 minutes (ASSUMED). Ten places do not exist on this house today, so **no sleeping on wet or soft ground.**
+Switching the power off and measuring it again afterwards comes on top, about 8 minutes (ASSUMED). The build plan counts 150 minutes for six with one working and one watching, 114 when two share the work, because it adds fetching and hooking the straps. Ten places do not exist on this house today, so **no sleeping on wet or soft ground.**
 
 ## Checks
 
