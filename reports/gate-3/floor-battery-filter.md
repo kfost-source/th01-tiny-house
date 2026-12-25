@@ -1,8 +1,8 @@
 # A filter for hydrogen fluoride in the battery's gas duct
 
-2026-12-25. **DRAFT, hand sums (`sim/fire/floor_vent.py`, part 6), NOT REVIEWED, no test.** Belongs to [floor-battery-vent.md](floor-battery-vent.md).
+2026-12-25. **DRAFT, hand sums (`sim/fire/floor_vent.py`, part 6), no independent review, no test.** Belongs to [floor-battery-vent.md](floor-battery-vent.md).
 
-**Result: worth a laboratory test, not to be counted on yet.** The poison is little and binds easily; time in the filter is short. At 90% held, one 280 Ah cell would stay under our mark in every wind case we summed. No published test comes near our conditions.
+**Result: worth a laboratory test, not to be counted on yet.** The poison is little and binds easily; time in the filter is short. **It counts as zero until tested.** Its gas could hold up to 196,000 ppm; the one usable trial had 1,640. No published test comes near our conditions.
 
 ## What is published
 

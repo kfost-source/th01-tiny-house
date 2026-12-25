@@ -2,10 +2,12 @@
 
 2026-12-25. **DRAFT. Hand sums (`sim/fire/floor_vent.py`), no simulation, no test.** The owner wants the battery low in the floor, built like an electric car's: about 27 kWh, always on board. This page follows the gas. The pack itself, and how fire spreads from cell to cell, belong to their own threads. Nothing here calls a pack, a place or a distance safe.
 
-**Result: not shown to let two sleepers out. One arrangement comes near on paper, and only if all six points hold:**
+**Corrected after review, 2026-12-25:** pressure was summed with a burst that ends in about 9 seconds, poison with 30. With 9 seconds for both, **neither cell size passes above the roof: about 167 ppm for 100 Ah and 470 for 280, against 95.** Where this page still says that 100 Ah passes, it holds only for a release of 30 seconds or longer.
+
+**Result: not shown to let two sleepers out. One arrangement is worth a test, with cells of 100 Ah or less, and only if all six points hold:**
 
 1. **The gas ends in a pipe 1.5 m above the roof panels, up whenever somebody sleeps.** No other outlet on the house passes with a cell of useful size.
-2. **Only one cell fails.** 100 Ah passes in the sums even as a 30 second burst, with no margin at half the wind. **280 Ah, the pack thread's working module, passes only if its gas takes 44 seconds or longer, or with a filter that works.**
+2. **Only one cell fails.** 100 Ah passes only if its gas takes about 16 seconds or longer in light wind, twice that at half the wind; **280 Ah, the pack thread's working module, only at 44 seconds or longer, 88 at half the wind.** The filter counts as zero until tested.
 3. **Practically nothing leaks low.** The planned trays end about 0.55 m from the front door's wall.
 4. **No burnable mix can build up in module, tray or duct.** Otherwise a spark can blow the lid off, and no vent saves it.
 5. **An air gap, open to the outside, between tray and house floor,** and no hole from the pack into the rooms.
@@ -27,7 +29,7 @@ Worked back from 95 ppm of hydrogen fluoride at the way out: lasting harm or tro
 | *One cell* | *50 Ah 0.16, 100 Ah 0.32, 314 Ah 1.00* | | |
 
 - **Half the wind halves these figures.** One 100 Ah cell in 30 seconds is then over the flat mark above the roof (0.32 kWh, allowed 0.30).
-- **A burst in 30 seconds is the careful case.** In [one test](https://www.mecc-xpower.com/news/experimental-study-on-gas-production-and-flame-82985093.html) a full 280 Ah cell took about 240 seconds. Spread evenly over that, the raised pipe gives about 18 ppm. A crushed cell, or one that fails from inside, may be faster.
+- **30 seconds is not the careful case;** 9 is, see the correction at the top. In [one test](https://www.mecc-xpower.com/news/experimental-study-on-gas-production-and-flame-82985093.html) a full 280 Ah cell took about 240 seconds. Spread evenly over that, the raised pipe gives about 18 ppm. A crushed cell, or one that fails from inside, may be faster.
 - **The yield is one study's higher reading** ([Sturk 2019](https://mdpi.com/2313-0105/5/3/61), 16 or 36 g, unburnt). A [review](https://eprints.whiterose.ac.uk/id/eprint/227052/8/1-s2.0-S2352152X24008739-main.pdf) has a median near 50 for iron phosphate at full charge, fires included: then 0.7 of each figure.
 - **Burnable gas is never the tighter limit** without a filter: 0.29 kWh in 30 s at the rear edge, 18 above the roof.
 
@@ -51,13 +53,13 @@ One cell in 30 seconds, hydrogen fluoride in ppm at front door / nearer bed wind
 | From the rear | Gas passes over the windows; less than in a crosswind |
 | From either side | Part is pulled down behind the house. This gives the 50 ppm (100 Ah) and rests on one ASSUMED factor: 17 ppm at factor 1, 50 at 3, **167** at 10. For 280 Ah: 47, **141**, **469** |
 | From the front | Gas leaves behind the house |
-| **Calm** | Dry gas is lighter than air (18 against 29 g a mole, about 25 with electrolyte vapour), so it should rise. **Cooled mist may sink.** If all of one cell sank and mixed into the air within 1 m of the house, that would be **112 ppm** on average for 100 Ah and **313** for 280 |
+| **Calm: not shown** | Dry gas is lighter than air (18 against 29 g a mole, about 25 with electrolyte vapour), so it should rise. **Cooled mist may sink.** If all of one cell sank and mixed into the air within 1 m of the house, that would be **112 ppm** for 100 Ah and **313** for 280. That is a mean; peaks may be several times higher |
 
-**So without a filter no case has a margin.** With one that holds 90%, a 280 Ah cell stays under 95 ppm in all of these: 14 above the roof, 47 with the factor at 10, 31 if it sinks in calm air. **That makes the filter worth more than any other part here, and it is unproven:** [floor-battery-filter.md](floor-battery-filter.md).
+**So without a filter no case has a margin.** A filter that holds 90% would cut every figure to a tenth, still without margin: factor 10 and half the wind together give 94 ppm for 280 Ah over 30 seconds, and more in a faster burst. **It counts as zero until tested:** [floor-battery-filter.md](floor-battery-filter.md).
 
 ### The flow simulation that would settle it
 
-FDS, open source. House as a block on flat ground in 40 x 30 x 15 m; cells of 0.1 m within 2 m of the house, 0.4 outside: about 0.5 to 1 million. Gas of one 280 Ah cell in 30 seconds from the mouth, 180 seconds counted. Read at every window, door and inlet, highest 10 second mean.
+FDS, open source. House as a block on flat ground in 40 x 30 x 15 m; cells of 0.1 m within 2 m of the house, 0.4 outside: about 0.5 to 1 million. Gas of one 280 Ah cell in 10 seconds from the mouth, finer cells there, 180 seconds counted. Read at every window, door and inlet, highest 10 second mean.
 
 | Runs | |
 | --- | --- |
@@ -85,7 +87,7 @@ Peak flow from 110 g/s and 326 °C [reported for a 280 Ah cell](https://www.mecc
 - **Duct straight on the module's own valve: yes.** The tray is the second skin. It is filled, and gets its own small membrane (2 kPa) **into the same half's duct,** not under the floor.
 - **How far the module's valve lets the pressure rise is not known.** It must stand the 2.5 kPa of the duct behind it. A question for the maker.
 - **Valves of about this size exist for cars:** [over 190 L/s at 30 kPa, opening at 5 to 20 kPa](https://chargedevs.com/newswire/freudenbergs-new-diavent-maxflow-vents-over-190-liters-per-second-in-ev-battery-thermal-runaway-events/). For us 5 kPa is late; a thin membrane at 2 kPa is better.
-- **Second way:** a burst disc at about 10 kPa to the rear edge, ahead of a blocked duct. It only saves the lid, which must hold 10 kPa: 4.3 kN a tray. Its gas is over every mark.
+- **Second way:** a burst disc at about 10 kPa to the rear edge, ahead of a blocked duct. **It fires only to save the lid, and its gas can take both the front door and the rear door;** the alarm must then say so. The lid must hold 10 kPa: 4.3 kN a tray. Its gas is over every mark.
 - **Leaks:** 1 cm² of gaps lets out 2 to 3% of the burst at 1.4 to 2.5 kPa. Even with the front door 2.5 m away only 0.2 g (flat mark) might leak in 30 seconds. **The trays are about 0.55 m from that door's wall, where our wind rule no longer holds. So: any leak low counts as the front door lost.** Two skins, both leading to the duct, and a pressure test at each service.
 - **Into the rooms** only 0.09 g for our own indoor limit of 3 ppm (SAF-01), 0.2% of one 314 Ah cell. A tight lid alone is too little: hence the open air gap above it, at least 20 mm (ASSUMED), open along the edges.
 
@@ -105,9 +107,13 @@ Peak flow from 110 g/s and 326 °C [reported for a 280 Ah cell](https://www.mecc
 | **Pipe not raised** | As flush with the roof: 1,538 ppm at the front door from one 100 Ah cell, 4,306 from 280 | See below |
 | Folding joint leaks | As flush with the roof | Pressure test at every set-up |
 | Ice, snow, wasps in the mouth | Pressure rises to the second disc, gas leaves low: over every mark | Light cap that lifts at 0.2 kPa, mesh below it, yearly look |
-| Water in the duct | Freezes at the lowest bend | Falls all the way to a drain that a float shuts |
-| Filter clogged | Pressure rises | Membrane past it at 5 kPa, still to the pipe |
+| Water in the duct | Freezes at the lowest bend | Falls all the way to a drain that a float shuts. **A failed float is a low leak:** the drain must hold the full pressure, and the blow test must cover it |
+| Filter clogged | Pressure rises | Membrane past it at 5 kPa, still to the pipe. **That means no filter** |
 | House fan or heat pump draws gas in | Poison in the rooms | All fans stop at the pack's first signal; no inlet within 3 m of the mouth |
+| Lightning | The pipe is the highest metal point and leads to the battery | **Open** |
+| Power lines, branches at 4.9 m | Shock, or a pipe that cannot go up | Look up before raising it; if it cannot go up, nobody sleeps aboard |
+| Neighbours downwind | Poison reaches them unwarned | **Open** |
+| Wind bends the flame at the mouth, up to 1.6 m | It can reach the panels 1.5 m below | **Open** |
 | Crash or water: many cells | Over every mark | Nothing here helps. Only distance and time |
 
 **How the house knows that the pipe is up and open.** Two signs, both needed:
@@ -138,4 +144,4 @@ All of it by test. The wind rules are made for larger buildings or longer distan
 
 ## Checks
 
-**The content is NOT REVIEWED.** A separate reviewer was started, and an automatic safety filter stopped it before it gave any finding on the physics. It reported one program fault, which is mended. Four small tests repeat our sums; they do not show that the method is right. **Do not choose a pack or an outlet with this page alone. Decides:** a fire engineer.
+Read by the bed fire thread, which wrote the limits used here, so **not an independent review.** Its findings are worked in at the places above; the script still counts 30 seconds. A first, separate reviewer was stopped by an automatic safety filter and judged none of the physics. Four small tests repeat our sums; they do not show that the method is right. **Do not choose a pack or an outlet with this page alone. Decides:** a fire engineer.
