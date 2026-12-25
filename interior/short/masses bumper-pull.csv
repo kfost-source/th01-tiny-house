@@ -1,7 +1,7 @@
 budget_line,item,kg,room_x_mm,y_mm,above_road_mm,length_mm
-power_wiring,low power box,10,600,38,542,1000
-interior,low power box,4,600,38,542,1000
-trailer_extras,chemical box,17,370,2108,542,540
+power_wiring,low power box,10,3900,38,542,1000
+interior,low power box,4,3900,38,542,1000
+trailer_extras,chemical box,17,2170,2108,542,540
 climate,outdoor units,50,-322,1103,794,330
 battery,battery box,316,4280,1073,501,620
 water_system,treated greywater,12,1550,1073,622,900

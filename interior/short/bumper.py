@@ -11,7 +11,8 @@ BATTERY = (3970, 4590)      # between the front door and the front axle tube: no
 GONE = ("outdoor unit, rear", "stair wall", "stairs", "deck guard", "lining, wiring, heating of deck", "stiffer shell at the step", "second way out, beyond its ladder", "deck shell", "neck")
 mid = L / 2 - 300
 AT = {  # item: (x, y, height above the lower floor, length)
-    "low power box": None, "chemical box": None, "outdoor units": None,                       # stay at the front
+    "low power box": (3900, 38, -295, 1000), "chemical box": (2170, 2108, -295, 540),      # beside the rails, clear of both bed windows and their ladders
+    "outdoor units": None,                       # stay at the front
     "treated greywater": (1550, 1073, -215, 900), "waste tank": (2480, 1073, -243, 620), "backup heater": (6425, 523, -270, 650),
     "shower": (2525, 380, 1025, 770), "linen cabinet": (3095, 200, 450, 350), "basin": (3095, 560, 825, 350), "toilet": (2440, 1141, 400, 600), "bath wall": (3290, 450, 1050, 30), "shelf over the bath": (2715, 760, 2270, 1140),
     "catch tank": (1700, 800, 210, 270), "bed": (1055, 765, 300, 2030), "clothes shelf": (1055, 765, 200, 2030), "sun bench": (7255, 275, 225, 941), "far bench": (7263, 1871, 225, 926), "table": (7270, 1073, 730, 820),
