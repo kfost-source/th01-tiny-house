@@ -2,6 +2,8 @@
 
 > 2026-12-25. Status: Concept. Decision: DEC-028, open until the trailer is chosen. Files: `sim/weight/finalists/`. Reviewed separately four times; the last corrections, up to 4 kg on the bigger changes, were not reviewed again. Nothing has been weighed.
 
+> **The figures below are out of date.** A review found both frames too light, and shell parts, roof anchors and electrical weight have grown. Current sums: sim/weight/finalists/table.txt, still with the old frames. Both houses will come out heavier.
+
 **Question:** how heavy is the house on each trailer, against 12,500 lb (5,670 kg) with everything aboard, and how does it get the margin back? (SYS-001)
 
 **Answer:** today **neither trailer meets the 10% rule, and neither is likely to meet the 7% asked for at the next gate.** The bumper-pull has a 1% chance of the 10% rule and 7% of the 7%, the shorter gooseneck under 1% and 3%. The bumper-pull is lighter by about 88 kg, in about 3 of 4 draws. The long gooseneck of 8.6 m was dropped: about an even chance of being over the limit.

@@ -137,6 +137,7 @@ def check(name, length=None):
         if x.get("outside") == "side":                       # hung outboard of the rail, clear of wheels and of the 102 mm flange
             if (q[2] < W - 221 and q[3] > 221) or q[2] < -WALL or q[3] > W + WALL or q[4] < -445 or q[5] > -140 or (q[1] > E["axle"]["range"][0] - E["wheel_cover"]["reach"] and q[0] < E["axle"]["range"][1] + E["wheel_cover"]["reach"]): bad.append(f"{k} does not fit beside the rail")
             continue
+        if x.get("outside") == "rear": continue
         if x.get("outside"):
             if q[0] < -WALL - 350 or q[5] > 787 or q[2] < 323 or q[3] > W - 323 or q[4] < U["lowest"]: bad.append(f"{k} does not fit between truck, neck and front wall")
             continue

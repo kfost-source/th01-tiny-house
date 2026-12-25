@@ -1,35 +1,35 @@
 rank,item,owner,low_kg,likely_kg,high_kg,how_known,what_settles_it,share_of_spread,narrows_range_kg
-1,chassis,trailer,1366,1465,1691,CALCULATED from sections and an ASSUMED parts list,"axle maker's sheet, then the frame in CAD with every weld and bolt",0.3475,82.0
-2,skins and foam,shell,641.4,721.4,831.4,CALCULATED: areas; foam SOURCED; skin density and thickness ASSUMED,maker's sheet for the skin; weigh 1 m2 of finished panel,0.0548,11.8
-3,"other furniture, inner walls, coatings, lamps, power bay box",interior,158.0,192.0,237.0,"ASSUMED, part by part","cut lists from CAD, then a maker's board weight",0.0095,2.0
+1,chassis,trailer,1366,1465,1691,CALCULATED from sections and an ASSUMED parts list,"axle maker's sheet, then the frame in CAD with every weld and bolt",0.3455,81.7
+2,skins and foam,shell,641.4,721.4,831.4,CALCULATED: areas; foam SOURCED; skin density and thickness ASSUMED,maker's sheet for the skin; weigh 1 m2 of finished panel,0.0545,11.8
+3,"other furniture, inner walls, coatings, lamps, power bay box",interior,158.0,192.0,237.0,"ASSUMED, part by part","cut lists from CAD, then a maker's board weight",0.0094,2.0
 4,"trays, shelves, lamps, second mushrooms",garden,124.5,155.5,201.5,ASSUMED,makers' sheets for lamps and shelves; draw the trays,0.009,1.9
 5,"plants, wet root media, water in channels",garden,43,68,102,ASSUMED,"plant one tray, let it drain and weigh it",0.0053,1.1
 6,glue and resin,shell,29,52,84,CALCULATED from 0.25 kg/m2,weigh the same test panel before and after gluing,0.0046,1.0
-7,"cables, fuses, boxes, rack, safety parts",electrical,121.0,146.0,176.0,"CALCULATED cable schedule, rest ASSUMED",cable routes from CAD; makers' sheets for fuses and boxes,0.0046,1.0
+7,"cables, fuses, boxes, rack, safety parts",electrical,126.0,151.0,181.0,"CALCULATED cable schedule, rest ASSUMED",cable routes from CAD; makers' sheets for fuses and boxes,0.0045,1.0
 8,frames round openings,shell,42,63,92,"ASSUMED, 1.7 kg/m",draw one window opening and its frame in CAD,0.0038,0.8
 9,"hard points, plates, sealant, trim",shell,24,42,71,ASSUMED,list every fixing point in CAD,0.0034,0.7
-10,interior parts nobody has listed,interior,0,20,45,ASSUMED,complete parts list from CAD,0.0031,0.7
+10,interior parts nobody has listed,interior,0,20,45,ASSUMED,complete parts list from CAD,0.003,0.7
 11,window glass,shell,167,191,211,"CALCULATED, 28 kg/m2 from a SOURCED build-up",maker's sheet with the weight of a laminated vacuum unit,0.0029,0.6
-12,fire barrier,electrical,10,25,50,"ASSUMED; board would be about 50 kg, a ceramic blanket 25",choose blanket or board against a battery fire,0.0025,0.5
+12,fire barrier,electrical,10,25,50,"ASSUMED; board would be about 50 kg, a ceramic blanket 25",choose blanket or board against a battery fire,0.0024,0.5
 13,"heated covers, stone guard, outside doors, panel storage, wheel covers, small parts",all,59.0,76.0,98.0,ASSUMED,draw them in CAD,0.0023,0.5
 14,"tanks, pumps, pipes, filters, heater",water,135.0,154.0,170.0,"part SOURCED, tanks and pipes ASSUMED",makers' sheets for tanks; try how much water stays after draining,0.0018,0.4
-15,"bathroom: shower, basin, toilet, fan",interior,60.3,74.3,94.3,"ASSUMED, by area",choose shower walls and pan,0.0018,0.4
+15,"bathroom: shower, basin, toilet, fan",interior,60.3,74.3,94.3,"ASSUMED, by area",choose shower walls and pan,0.0017,0.4
 16,rear guard,trailer,21,35,53,ASSUMED,"decide whether the rear cross-member can be the guard, then draw it",0.0015,0.3
-17,"corner patches, back-up bolts, rear bars",shell,25,35,55,"CALCULATED, provisional",the shell run for the chosen trailer,0.0014,0.3
-18,ground panels with backing,electrical,100,110,130,"panels SOURCED, backing ASSUMED",build and weigh one ground panel,0.0014,0.3
-19,"dosing machine base, side walls, new parts",garden,24,37,54,ASSUMED,"draw them in CAD, check road shock",0.0014,0.3
-20,"window frames, hinges, locks",shell,31.0,45.0,61.0,"ASSUMED, 1.5 kg/m",maker's sheet for one frame profile,0.0014,0.3
-21,battery box,electrical,30.0,45.0,60.0,ASSUMED,draw it in CAD,0.0014,0.3
-22,"ducts, fans, air exchanger, mounts",climate,43.0,56.0,72.0,ASSUMED,duct routes from CAD; maker's sheet for the exchanger,0.0013,0.3
-23,garden panes and rails,garden,18,30,45,"CALCULATED, 3 mm plastic",choose the sheet; draw the rails,0.0011,0.2
-24,edge angles and corner glue,shell,57,66,82,"ASSUMED laminate, 1.2 kg/m",weigh a 1 m corner sample,0.001,0.2
-25,controls and network,controls,25.0,35.0,50.0,ASSUMED,parts list with makers' sheets,0.001,0.2
+17,ground panels with backing,electrical,100,110,130,"panels SOURCED, backing ASSUMED",build and weigh one ground panel,0.0014,0.3
+18,"dosing machine base, side walls, new parts",garden,24,37,54,ASSUMED,"draw them in CAD, check road shock",0.0014,0.3
+19,"window frames, hinges, locks",shell,30.9,44.9,60.9,"ASSUMED, 1.5 kg/m",maker's sheet for one frame profile,0.0013,0.3
+20,battery box,electrical,30.0,45.0,60.0,ASSUMED,draw it in CAD,0.0013,0.3
+21,"ducts, fans, air exchanger, mounts",climate,53.0,66.0,82.0,ASSUMED,duct routes from CAD; maker's sheet for the exchanger,0.0013,0.3
+22,garden panes and rails,garden,18,30,45,"CALCULATED, 3 mm plastic",choose the sheet; draw the rails,0.0011,0.2
+23,edge angles and corner glue,shell,57,66,82,"ASSUMED laminate, 1.2 kg/m",weigh a 1 m corner sample,0.001,0.2
+24,"corner patches, back-up bolts, rear bars",shell,31,41,56,"CALCULATED from the shell runs, bolt weight ASSUMED",draw the places of places.csv,0.0009,0.2
+25,controls and network,controls,25.0,35.0,50.0,ASSUMED,parts list with makers' sheets,0.0009,0.2
 26,dosing machine,garden,154.5,162.5,178.5,"CALCULATED from its design files, never weighed; range ASSUMED",put the real machine on a scale,0.0009,0.2
 27,kitchen board,interior,23,33,47,"ASSUMED, between two SOURCED boards",choose a board with a fire class; cut list,0.0009,0.2
 28,ground panel anchors and straps,electrical,8,15,30,ASSUMED,"wind check, then makers' sheets",0.0008,0.2
 29,stiffer shell at the step,shell,15,25,37,ASSUMED before the shell model,the shell run for the shorter house,0.0007,0.2
 30,night shutters,climate,20,32,40,"ASSUMED, 3.5 kg/m2",choose a cover with a fire class; weigh a sample,0.0006,0.1
-31,"fire steps: linked alarms, bedding, hob cut-off, detector, bed door, ladder",safety,20.5,28.5,40.5,"alarms and detector SOURCED, the rest ASSUMED",design the bed door; it is most of the weight,0.0006,0.1
+31,"fire steps: linked alarms, bedding, hob cut-off, detector, bed door",safety,20.5,28.5,40.5,"alarms and detector SOURCED, the rest ASSUMED",design the bed door; it is most of the weight,0.0006,0.1
 32,roof panels and mounts,electrical,74.0,84.0,94.0,"panels SOURCED, mounts ASSUMED",choose the mount,0.0006,0.1
 33,climate units and dehumidifier,climate,88,95,107,part SOURCED: makers' sheets; shops list other models from 7 kg less to 8 kg more,choose the models,0.0006,0.1
 34,"deck lining, wiring, heating",interior,12,20,30,ASSUMED,draw them in CAD,0.0005,0.1
@@ -37,19 +37,20 @@ rank,item,owner,low_kg,likely_kg,high_kg,how_known,what_settles_it,share_of_spre
 36,outside finish,shell,11,20,29,"ASSUMED, 0.35 kg/m2",maker's sheet for gel coat or paint,0.0005,0.1
 37,screens on all windows,climate,27,36,45,"ASSUMED, a reviewer's 27 to 45",choose a real product,0.0005,0.1
 38,diesel heater with 5 L of fuel,climate,19,26,36,part SOURCED,makers' sheets,0.0004,0.1
-39,alarms and extinguishers,controls,20.3,25.3,35.3,ASSUMED,choose them,0.0004,0.1
+39,alarms and extinguishers,controls,20.3,25.3,35.3,ASSUMED,choose them,0.0003,0.1
 40,"worktop, sink, hob, hood, slides",interior,29,35,44,"ASSUMED, hob SOURCED","choose sink, worktop and hood",0.0003,0.1
-41,"leak troughs, shore power heaters, battery foam, wet pad fan, eye rinse",climate,10.5,17.5,25.5,"ASSUMED, not reviewed",choose the heaters; settle with electrical what is counted there,0.0003,0.1
-42,skylight glass,shell,48,56,62,"CALCULATED, the same glass",the same sheet,0.0003,0.1
-43,third mushroom box,garden,6,10,18,ASSUMED,build one and weigh it,0.0002,0.0
-44,front door,interior,22,28,34,SOURCED range,choose the door,0.0002,0.0
-45,frame under the power bay,interior,7,12,18,ASSUMED,strength of the cupboards' end panels at 3 g,0.0002,0.0
-46,bed,interior,24,28,34,"ASSUMED, mattresses SOURCED",choose the mattress; draw the base,0.0002,0.0
-47,chemicals and their box,garden,12,17,22,"ASSUMED, a reviewer's judgement",list the bottles; decide if they travel,0.0002,0.0
-48,floor covering,interior,21,23,26,"SOURCED 2.9 kg/m2, area ASSUMED",choose the floor,0.0,0.0
-49,"inverters, controllers, converters",electrical,48,50,53,SOURCED,nothing,0.0,0.0
-50,fridge,interior,29,30,31,"SOURCED net weight, Dometic CRX 110E","nothing, unless another model is chosen",0.0,0.0
-51,two empty diesel cans,climate,4.8,5.2,5.3,"SOURCED shipping weight, Eagle UI25SY",nothing,0.0,0.0
-52,battery packs,electrical,271,271,271,SOURCED,nothing,0.0,0.0
-53,water on the road,water,45.0,45.0,45.0,"a rule: 20 L to drink, 25 L for the garden",the departure check holds it,0.0,0.0
-54,belongings,Kurt,270.0,270.0,270.0,a rule: 270 kg for two,weigh what you would really take,0.0,0.0
+41,skylight glass,shell,48,56,62,"CALCULATED, the same glass",the same sheet,0.0003,0.1
+42,third mushroom box,garden,6,10,18,ASSUMED,build one and weigh it,0.0002,0.0
+43,front door,interior,22,28,34,SOURCED range,choose the door,0.0002,0.0
+44,frame under the power bay,interior,7,12,18,ASSUMED,strength of the cupboards' end panels at 3 g,0.0002,0.0
+45,bed,interior,24,28,34,"ASSUMED, mattresses SOURCED",choose the mattress; draw the base,0.0002,0.0
+46,chemicals and their box,garden,12,17,22,"ASSUMED, a reviewer's judgement",list the bottles; decide if they travel,0.0001,0.0
+47,"battery foam, wet pad fan, eye rinse",climate,4.5,8.5,13.5,"ASSUMED, not reviewed",makers' sheets,0.0001,0.0
+48,two roof anchors for a person,shell,9,12,17,"CALCULATED plates, rest ASSUMED",draw them; pull test,0.0001,0.0
+49,floor covering,interior,21,23,26,"SOURCED 2.9 kg/m2, area ASSUMED",choose the floor,0.0,0.0
+50,"inverters, controllers, converters",electrical,48,50,53,SOURCED,nothing,0.0,0.0
+51,fridge,interior,29,30,31,"SOURCED net weight, Dometic CRX 110E","nothing, unless another model is chosen",0.0,0.0
+52,two empty diesel cans,climate,4.8,5.2,5.3,"SOURCED shipping weight, Eagle UI25SY",nothing,0.0,0.0
+53,battery packs,electrical,271,271,271,SOURCED,nothing,0.0,0.0
+54,water on the road,water,45.0,45.0,45.0,"a rule: 20 L to drink, 25 L for the garden",the departure check holds it,0.0,0.0
+55,belongings,Kurt,270.0,270.0,270.0,a rule: 270 kg for two,weigh what you would really take,0.0,0.0

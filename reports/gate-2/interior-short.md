@@ -1,7 +1,7 @@
 # The gooseneck 1.0 m shorter: how two people would live in it
 
 **Question:** if the gooseneck loses 1.0 m (7.4 m of body, lower room 4,676 mm), can two people still eat, work and get out?
-**Answer:** yes, by putting up a table and a stool for each meal. **Recommended: variant 1, the table at the rear window.** Likely weight **5,124 kg (11,297 lb), 9.6% under the limit, at least 21 kg over the 10% rule** with four roof panels; 5,152 kg (9.1%) with six. The newer chassis weight adds 118 kg to both. Plan A at 8.6 m counts 5,260 kg, without the heavier screens and chemicals counted here.
+**Answer:** yes, by putting up a table and a stool for each meal. **Recommended: variant 1, the table at the rear window.** Likely weight **5,136 kg (11,323 lb), 9.4% under the limit, at least 33 kg over the 10% rule** with four roof panels; 5,164 kg (8.9%) with six. The newer chassis weight adds 118 kg to both. Plan A at 8.6 m counts 5,260 kg, without the heavier screens and chemicals counted here.
 
 Places ASSUMED. Fits, weights and balance CALCULATED by `interior/short/plan.py` with plan A's own checks and part weights; variant 2 and the bumper-pull are sketches (`interior/short/sketch.py`). Not done: strength, sway, daylight, noise. A separate reviewer looked three times, with 15, 7 and 8 findings. The last eight are written in below, **not yet drawn**; the reviewer sees no reason to stop it as a concept.
 
@@ -20,6 +20,8 @@ Places ASSUMED. Fits, weights and balance CALCULATED by `interior/short/plan.py`
 
 **Lost against 8.6 m:** both fixed benches, the table for four, storage 1.93 to 1.33 m³, 0.27 m² of sun glass. Bed, garden and bath keep their size. **The kitchen gets worse:** it is in two pieces, 1.1 m apart, with the bay between, and almost no place beside the hob for a hot pan. A fold-out shelf at the entrance end would help. **Still missed:** headroom over the top stair, 1,590 mm against 1,880, as in plan A.
 
+**Newer numbers and both finalists side by side: `finalists.md`.** Where the two differ, that file counts.
+
 ## What changed, those about people first
 
 | Problem | Answer now | Still open |
@@ -32,7 +34,7 @@ Places ASSUMED. Fits, weights and balance CALCULATED by `interior/short/plan.py`
 | Bed air duct can carry smoke | Intake high on the sun side at x 250, not at the front or under the deck where truck exhaust collects. Smoke sensor that stops the fan without software, damper that closes by spring | Not drawn or weighed |
 | Breaker panel with 338 mm in front | On the end of the hob's upper cupboard, facing the entrance, about 800 mm free | Beside the hob: needs a heat test |
 | Chemical box between the outdoor units | Beside the rail ahead of the wheels, door side, two sealed trays, emptied for the road. Contents 15 kg now counted (judgement) | Frost |
-| Fuel cans behind the rail | A box of 500 x 350 x 350 mm hung on the sun-side wall when parked, 1.0 m above the road, clear of most snow. Empty and in the truck on the road. 1.2 m round the corner from the rear way out | It hangs above the heater and needs a wall fixing for 25 kg. Heater exhaust must leave on the door side. On the bumper-pull it is only about 0.5 m from a way out: another place is needed there |
+| Fuel cans behind the rail | A box of 500 x 350 x 350 mm hung on the sun-side wall when parked, 1.0 m above the road, clear of most snow. Empty and in the truck on the road. 1.2 m round the corner from the rear way out | It hangs above the heater and needs a wall fixing for 25 kg. Heater exhaust now leaves on the sun side. On the bumper-pull it is only about 0.5 m from a way out: another place is needed there |
 | Screens too light | 36 kg counted, the middle of 27 to 45 (judgement) | **Must open with the escape windows by hand, without power** |
 
 ## Ways out
@@ -74,9 +76,9 @@ Places ASSUMED. Fits, weights and balance CALCULATED by `interior/short/plan.py`
 
 | Six panels | Kilograms | Under the limit | Axles behind the inside of the front wall | On the hitch |
 | --- | --- | --- | --- | --- |
-| Bumper-pull | 5,120 (11,287 lb) | 9.7% | 5,134 mm at 13% | 666 kg |
-| Tongue 0.5 m longer | 5,134 (11,318 lb) | 9.5% | 5,192 mm at 13% | 667 kg |
-| Shorter gooseneck | 5,152 with the chassis of our list, 1,225 kg; **5,270 with the newer likely 1,343 kg** | 9.1%; **7.1%** | 3,113 mm, 18.9% | 976 kg |
+| Bumper-pull | 5,137 (11,325 lb) | 9.4% | 5,136 mm at 13% | 668 kg |
+| Tongue 0.5 m longer | 5,151 (11,356 lb) | 9.2% | 5,194 mm at 13% | 670 kg |
+| Shorter gooseneck | 5,164 with the chassis of our list, 1,225 kg; **5,282 with the newer likely 1,343 kg** | 8.9%; **6.8%** | 3,113 mm, 18.3% | 947 kg |
 
 - **Corrected after the weight study compared the lists:** bumper-pull with its two inner walls (30 kg) and a bed base with storage (12 kg); gooseneck without the second way out counted twice (11 kg). Both have a ladder at the bath window (4 kg).
 - **Compare only with the same chassis source.** Chassis 1,087, 1,101 and 1,343 kg come from the four-trailer comparison; the split into 100 kg of tongue and the rest is ASSUMED.
