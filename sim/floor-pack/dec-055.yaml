@@ -8,8 +8,8 @@ boxes:
   battery_2: {x: [2744, 3397], y: [1122.5, 1511.5], z: [354.5, 642.5]}
   cross_tube_front: {x: [2584, 2664], y: rails, z: [558, 638], wall: 4, material: steel 700}
   cross_tube_rear: {x: [3652, 3732], y: rails, z: [558, 638], wall: 4, material: steel 700}      # is the frame's cross-member too
-  side_beam_sun: {x: [2664, 3652], y: [573, 613], z: [558, 638], wall: 4, material: steel}
-  side_beam_door: {x: [2664, 3652], y: [1533, 1573], z: [558, 638], wall: 4, material: steel}
+  side_beam_sun: {x: [2664, 3652], y: [573, 613], z: [558, 638], wall: 4, material: steel 700}
+  side_beam_door: {x: [2664, 3652], y: [1533, 1573], z: [558, 638], wall: 4, material: steel 700}
   fire_floor: {x: [2584, 3732], y: rails, z: [648.5, 689.5]}
   crossbar_front: {x: [2668, 2736], y: [613, 1533], z: [596, 646], wall: 4, material: steel 700}      # over the plugs, 3.5 to spare; 2.5 under the fire floor
   crossbar_rear: {x: [3405, 3473], y: [613, 1533], z: [596, 646], wall: 4, material: steel 700}
@@ -19,6 +19,6 @@ boxes:
   keep_free_between: {x: [2744, 3397], y: [1023.5, 1122.5], z: [320.5, 642.5]}      # stays empty
   keep_free_plugs: {x: [2664, 2744], y: [634.5, 1511.5], z: [354.5, 596]}
 gas_outlets: {x: 3397, y: [829, 1317], z: 527, pipe_outside: 82, middle_z_at_rear_tube: 500, direction: rear}      # z MEASURED in the manual's picture, about 3 mm of reading error, ASSUMED to scale
-joints: {crossbar_to_side_beam: welded all round 4 mm, shim_front_bar_to_tube: 4 mm steel, side_beam_end: 4 x M10 through with sleeves, tube_end_to_angles: 2 x M12 through with sleeves, angles_to_rail_web: 4 x M12, class: 8.8}      # ASSUMED numbers, summed in joints.py
+joints: {crossbar_to_side_beam: 8 mm end plate welded all round with 4 mm throat, shim_front_bar_to_tube: 4 mm steel, side_beam_end: 4 x M10 through with sleeves, tube_end_to_angles: 2 x M12 through with sleeves, angles_to_rail_web: 4 x M12, class: 8.8}      # ASSUMED numbers, summed in joints.py
 rail_angles: {size: [100, 50, 8], each_tube_end: 2, shelf_under_each_tube_end: 1}
 weight_kg: {complete: 508, middle_x: 3070}
