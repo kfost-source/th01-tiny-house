@@ -7,11 +7,19 @@
 - **Diesel heater left out, provisionally.** Once the electricity is gone there is no heat. In frost only on a cleared road with a warm building within walking distance. SAF-22 stays not met until the owner accepts a weaker promise.
 - **Sleeping on battery stays forbidden under a forecast low of +10 °C.** With 27 kWh, once built and tested, one night down to 0 °C can be reached; the rule counts kWh above empty, not percent.
 - **Climate units hang bare, with nobody seated below or in front of them.** The drained box was rejected by a separate reviewer. The seats drawn wait for a gas test. SAF-25 stays not met. The house needs its own gas sensor and two fans that always run (`own-gas-sensor.md`), which need about 6 W. Quiet night: 27 to 36 dBA at the pillow without them, 30 allowed (`night-noise.md`).
-- **R-454B stays**; R-410A only as an exception. **Both climate units on the rear wall, none in the closed garden** (39% of the burnable limit, SAF-25 allows 25). Limits for sleeping on hookup -10 °C, -3 with one unit, outdoors and not forecast, only with bed door open and bed fan on, NOT PROVEN; on battery +10. **With the bed door shut nobody can sleep there: no fresh air.** Open: pipe route to the front unit, garden end in front of the rooms' unit, alarms page not checked.
+- **R-454B stays**; R-410A only as an exception. **Both climate units on the rear wall, none in the closed garden** (39% of the burnable limit, SAF-25 allows 25). Limits for sleeping on hookup -10 °C, -3 with one unit, outdoors and not forecast, only with bed door open and bed fan on, NOT PROVEN; on battery +10. **With the bed door shut nobody can sleep there: no fresh air.** The next section closes the pipe route, the garden's end and the alarms page.
 - **Hood: 75 L/s, with an air flap of its own.** Until then nobody cooks with the house shut.
 - **On an aged battery the limit is a forecast low of +7 °C,** counted in kWh above empty.
 - **Checked** by four separate reviewers: the diesel page, the nights, the kWh table, the boxes; all acted on. Not checked: 75 L/s, the machine list, the emergency air at the bed.
 - **Files:** `reports/gate-2/without-diesel-heater.md`, `nights-on-27-kwh.md`, `hood-air.md`, `machines.md`. **Next:** test that the garden unit's heat reaches the bed; place of the flap; how often the sun fills the battery in winter.
+
+## Air, gas, heat and damp in floor plan 5 (2026-12-25)
+
+- **Both climate units and both outdoor units stay at the rear.** No added gas, 0.49 kg each. The limits of -10 and -3 °C count only after a test shows that at most a third of the warm air goes straight back into the unit; **until then -5 °C with both units, no frost with one.** The hob gets power only while **both** units are off.
+- **Changed:** 150 mm between the outdoor units instead of 50; a fan of 30 L/s between garden and rooms, or the closed garden passes 28 °C in 12 to 37% of the hours; the dryer must serve the rooms and has no place yet.
+- **Not met:** SAF-25. In a one-minute leak 34 to 54% of the burnable limit on the room floor, 71% on average and about 100% in the middle on the worktop under the garden's unit: it can burn; 25 allowed. **The always-running gas fans at each unit are not in plan 5,** so there is no protection against a fast leak yet. At the 3% warning everybody leaves. SYS-004 (humidity): 95 to 99.5% in four cities, 94.3 in Phoenix, and only with the assumed storage of damp and a dryer for garden and rooms. The raised bed was not simulated as a zone of its own.
+- **Alarms without software:** all hung on one box. Now two boxes, two batteries, two sounders, and other mistakes corrected. Weight about 1 kg more, no product chosen.
+- **Files:** `reports/gate-2/plan-5-air-gas-heat.md`, `alarms-without-software.md`, `climate-unit-places.md`, `sim/moisture/short_house.py`, `rooms_unit_air.py`, `rear_stack.py`. **Checked** by a separate reviewer, 10 findings worked in, not checked again. **Next:** layout places gas fans, dryer, garden fan and the wider stack; smoke and gas tests; the maker's yes to stacking.
 
 ## What holds the roof panels (2026-12-25)
 
