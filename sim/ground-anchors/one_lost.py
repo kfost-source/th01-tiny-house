@@ -3,7 +3,7 @@
 Run: python sim/ground-anchors/one_lost.py"""
 import math
 import numpy as np
-import six
+import six_anchors as six
 import stretch as S
 
 

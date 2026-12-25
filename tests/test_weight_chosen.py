@@ -39,6 +39,6 @@ def test_frame_list_and_balance():
 
 
 def test_panels_by_area():
-    import panels as Q
+    import skin_panels as Q
     assert 60 < sum(Q.areas().values()) < 72 and 600 < Q.total() < 650
     wall = Q.areas()["wall"]; assert abs(wall + sum(x * y for x, y in Q.OPEN.values()) - 43.3) < .5       # by hand: 24.7 + 5.9 + 6.8 + 3.2 + 2.7

@@ -49,7 +49,7 @@ if __name__ == "__main__":
         w = csv.writer(h, lineterminator="\n"); w.writerow(rows[0]); w.writerows([f"{v:.1f}" if isinstance(v, float) else v for v in r.values()] for r in rows)
     print(out.read_text(encoding="utf-8"))
     for n, line, want, drawn in blocks: print(f"block {n}, {line}: drawn {drawn:.1f} kg, plan {want:.1f} kg")
-    lo, hi = (p["limits"][f"tongue_fraction_{k}"]["value"] for k in ("min", "max"))
+    lo, hi = p["limits"]["tongue_fraction_min"]["value"], p["layout"]["tongue_load"]["max"] / p["limits"]["loaded_mass"]["value"]      # no upper share any more: the frame carries so many kg, taken at the weight cap, so strict for a lighter house
     for k in ("empty", "loaded"): x = t[k]; print(f"{k} on the road {x['kg']:.1f} kg, middle at x {x['cg'][0]:.0f}, y {x['cg'][1]:.0f}, z {x['cg'][2]:.0f} in the plan's axes; {x['hitch_kg']:.0f} kg on the hitch, {x['hitch_share']:.1%}, " + ("inside" if lo <= x["hitch_share"] <= hi else "LOOK, OUTSIDE") + f" {lo:.0%} to {hi:.0%} of the parameter file")
     if t["no_place_on_the_road"]: print(f"NOT IN THAT SUM: {t['no_place_on_the_road']:.1f} kg of parts that the plan places only at home; give them a place on the road")
     if b.plan.get("dummy"): print("a made-up body: these figures say nothing about TH-01")

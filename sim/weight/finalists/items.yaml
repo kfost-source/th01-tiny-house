@@ -1,9 +1,10 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
 # The two trailers still compared: corrections to their parts lists, every item with owner and range, and the savings plan. Read by finalist_weights.py. 2026-12-24, DEC-028.
 # Pairs are always [shorter gooseneck, bumper-pull with the 0.5 m longer tongue], kg. All ASSUMED unless a text says otherwise.
+# The two lists are the plan's of 2026-12-25, kept here, because this comparison is closed and the living plan moves on.
 trailers:
-  short:  {name: "gooseneck 1.0 m shorter",           list: "interior/short/masses six panels.csv",                    chassis: [1455, 1620, 1804], chassis_middle: 1620}
-  tongue: {name: "bumper-pull, tongue 0.5 m longer",  list: "interior/short/masses bumper-pull, longer tongue.csv",    chassis: [1286, 1423, 1581], chassis_middle: 1423}
+  short:  {name: "gooseneck 1.0 m shorter",           list: "sim/weight/finalists/plan masses six panels.csv",                    chassis: [1455, 1620, 1804], chassis_middle: 1620}
+  tongue: {name: "bumper-pull, tongue 0.5 m longer",  list: "sim/weight/finalists/plan masses bumper-pull, longer tongue.csv",    chassis: [1286, 1423, 1581], chassis_middle: 1423}
 # chassis: low, likely, high and middle as the trailer thread gave them on 2026-12-25 after its review, taken as 5, 50 and 95% points. NOT FINAL until its life run ends. Inside: legs, jacks, tyre shield 14, strap points, tank cradles, brakes that cannot lock, rail plates, 5 kg to hold the rear guard. Not inside: the rear guard itself, 35 kg below
 common_error: .03                # one error on everything but the chassis, whose own range already holds a shared error: every weight moves the same way, standard deviation, ASSUMED. A reviewer found .015 too small: the sums grew 2 to 4% within a day
 

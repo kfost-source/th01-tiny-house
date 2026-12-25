@@ -105,7 +105,7 @@ Plates: see the interfaces page. New here: three strips 2.4 kg, door corner 1.5.
 | --- | --- |
 | Plates | `sim/fixings/fixing.py`, `edge.py`, `sizes.py`, `strip.py` |
 | Softer skin, hood opening, rail glue | `sim/deck-shell/soft_skin.py`, `hood_opening.py`, `rail_glue.py` |
-| Straps | `sim/ground-anchors/six.py`, `one_lost.py`, `turned.py`, `lived_in.py` |
+| Straps | `sim/ground-anchors/six_anchors.py`, `one_lost.py`, `turned.py`, `lived_in.py` |
 | No straps, coupled | `sim/ground-anchors/legs.py`, `coupled.py` |
 
 **The separate reader** (not the author, 2026-12-25) found: the lever of loads along the wall turned the wrong way in `edge.py`, which made the bath plate look up to three times stronger; pull and shear judged apart; the strip as a single point of failure; the spacing rule only for one row; no hold on ice. All worked in. They reran the peeling glue, the straps and a finer mesh and agreed. **The hood opening, the door corner, the 240 mm ladder piece and the garden floor came after and were not read again.**

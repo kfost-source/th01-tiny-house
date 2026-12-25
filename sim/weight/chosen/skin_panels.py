@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Skins and foam of the chosen gooseneck, summed panel by panel. Sizes: plan file of the layout, second version (gate2/interior-short af72790), kitchen window closed.
 Areas are taken at the middle of each panel's thickness: for butted panels that times the thickness is exactly the material. Glued angles, edge frames, patches and skin glue have their own lines in items.yaml.
-Build: DEC-005, floor with 20 mm of firmer foam under a 3.0 mm skin (reports/gate-1/weight-savings.md) and sim/deck-shell/house.yaml (gate2/deck-shell). Run: python sim/weight/chosen/panels.py"""
+Build: DEC-005, floor with 20 mm of firmer foam under a 3.0 mm skin (reports/gate-1/weight-savings.md) and sim/deck-shell/house.yaml (gate2/deck-shell). Run: python sim/weight/chosen/skin_panels.py"""
 import numpy as np
 W, L, H, DECK, DROP = 2.146, 4.676, 2.440, 2.450, 1.149                       # inside width, lower length, height; deck length, deck floor above lower floor, m
 XPS, PVC, SKIN, MID = 33, 48, 1900, .35                                       # kg/m3 SOURCED, SOURCED, ASSUMED (a G10/FR4 sheet at a dealer: 0.069 lb/in3 = 1,910, SOURCED); glue between two boards kg/m2, ASSUMED

@@ -4,7 +4,7 @@ Run: python sim/ground-anchors/legs.py"""
 import math
 import numpy as np
 import coupled as C
-import six
+import six_anchors as six
 import stretch as S
 FRONT, REARJ = [((2.345, .75 * s, 0.), *C.LEG, "leg") for s in (-1, 1)], [((6.90, .75 * s, 0.), *C.LEG, "leg") for s in (-1, 1)]; WHEELS = [a for a in C.AT if a[3] == "tyre"]
 strap = lambda x, s, turn=0., ks=190.: (six.strap(x, s, turn)[0], ks, 0., "strap", six.strap(x, s, turn)[1])
