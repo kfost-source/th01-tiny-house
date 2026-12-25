@@ -83,14 +83,20 @@ The rule counts the whole year. **Single months are worse:** with extraction Den
 
 The interior plan's materials store 3 to 6 times the air's moisture, about 4; the study used 6. Share of all hours at 40 to 60% humidity, asked 95 (SIMULATED, old body, `sim/moisture/wall_storage.py`):
 
-| | Store 6 | Store 4 | Store 3 | Store 3, dries from 47% instead of 53 |
-| --- | --- | --- | --- | --- |
-| Full garden: Denver / Phoenix | 100 / 98 | 99 / 98 | 97 / 97 | 99 / 97 |
-| Full garden: Minneapolis / Seattle / Atlanta | 98 / 98 / 95 | 94 / 94 / **86** | 90 / 91 / **80** | 96 / 95 / 93 |
-| Small winter garden: Denver / Phoenix (too dry) | 94 / 92 | 90 / 89 | 86 / 87 | 87 / 88 |
-| Small winter garden: Minneapolis / Seattle / Atlanta | 93 / 95 / 92 | 87 / 91 / 85 | 83 / 87 / 78 | 88 / 93 / 89 |
+| | Store 6, as studied | Store 4 | Low case: 3, dries from 47% | **Middle case: 4, dries from 47%** | Store 5, dries from 47% |
+| --- | --- | --- | --- | --- | --- |
+| Full garden, Denver | 100 | 99 | 99 | 100 | 100 |
+| Full garden, Phoenix | 98 | 98 | 97 | 98 | 98 |
+| Full garden, Minneapolis | 98 | 94 | 96 | 98 | 99 |
+| Full garden, Seattle | 98 | 94 | 95 | 99 | 100 |
+| Full garden, Atlanta | 95 | 86 | 93 | 97 | 99 |
+| Small winter garden, Denver | 94 | 90 | 87 | 89 | 91 |
+| Small winter garden, Phoenix | 92 | 89 | 88 | 89 | 90 |
+| Small winter garden, Minneapolis | 93 | 87 | 88 | 92 | 94 |
+| Small winter garden, Seattle | 95 | 91 | 93 | 97 | 99 |
+| Small winter garden, Atlanta | 92 | 85 | 89 | 94 | 97 |
 
-**SYS-006 is not met with the small garden in any city, and not in Atlanta with the full one.** Above 70% it is for less than 1% of the hours. Drying from 47% costs 0.4 to 1.3 kWh/day and is proposed; it does nothing against air that is too dry.
+**In the middle case SYS-006 is met with the full garden in all five cities, and with the small winter garden only in Seattle.** Denver and Phoenix are then too dry, Minneapolis both, Atlanta too damp. In the low case Atlanta misses it with the full garden too. Above 70% it is for less than 1% of the hours. Drying starts at 47% instead of 53; that costs 0.2 to 1.3 kWh/day and is proposed. It does nothing against air that is too dry.
 
 ## The hardest month, Atlanta in July, full growing
 
