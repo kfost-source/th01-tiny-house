@@ -1,0 +1,647 @@
+{
+ "front_m2": 7.21038,
+ "drag_area_m2": [
+  3.244671,
+  4.3262279999999995,
+  5.7683040000000005
+ ],
+ "cases": {
+  "calm, flat | electric | gooseneck, 1.0 m shorter": {
+   "per100": 80.96241819349487,
+   "range_km": 178.47787062715256,
+   "p10": 155.97398591450832,
+   "p50": 173.0954088575148,
+   "p90": 192.50632963799856
+  },
+  "calm, flat | electric | bumper-pull, 8.0 m body, longer tongue": {
+   "per100": 80.65839057721581,
+   "range_km": 179.15061156801463,
+   "p10": 156.5375737489919,
+   "p50": 173.7675335902565,
+   "p90": 193.31538064402355
+  },
+  "calm, flat | diesel | gooseneck, 1.0 m shorter": {
+   "per100": 22.135875672874814,
+   "range_km": 698.8655081288181,
+   "p10": 594.8147876976474,
+   "p50": 683.7107912186254,
+   "p90": 786.9474838279442
+  },
+  "calm, flat | diesel | bumper-pull, 8.0 m body, longer tongue": {
+   "per100": 22.051297588590508,
+   "range_km": 701.5460173193745,
+   "p10": 597.1613438808201,
+   "p50": 686.4745141872825,
+   "p90": 790.3042964243924
+  },
+  "calm, flat | petrol | gooseneck, 1.0 m shorter": {
+   "per100": 28.474989560147186,
+   "range_km": 543.2837812748977,
+   "p10": 462.0439355286736,
+   "p50": 526.0741174608663,
+   "p90": 599.9020420154654
+  },
+  "calm, flat | petrol | bumper-pull, 8.0 m body, longer tongue": {
+   "per100": 28.36536115343859,
+   "range_km": 545.3835019521565,
+   "p10": 463.80814297623306,
+   "p50": 528.2073303141759,
+   "p90": 602.3898060325135
+  },
+  "headwind 20 km/h | electric | gooseneck, 1.0 m shorter": {
+   "per100": 106.40895498380009,
+   "range_km": 135.79684155529858,
+   "p10": 117.52986123983679,
+   "p50": 131.9698626119767,
+   "p90": 148.36517919782824
+  },
+  "headwind 20 km/h | electric | bumper-pull, 8.0 m body, longer tongue": {
+   "per100": 106.10492736752101,
+   "range_km": 136.18594685945925,
+   "p10": 117.8556968444849,
+   "p50": 132.36946377960336,
+   "p90": 148.85736867451814
+  },
+  "headwind 20 km/h | diesel | gooseneck, 1.0 m shorter": {
+   "per100": 29.21490145262007,
+   "range_km": 529.5242917416246,
+   "p10": 447.94433255370797,
+   "p50": 518.9116488580205,
+   "p90": 601.4580900192748
+  },
+  "headwind 20 km/h | diesel | bumper-pull, 8.0 m body, longer tongue": {
+   "per100": 29.13032336833577,
+   "range_km": 531.0617326279206,
+   "p10": 449.1829528809845,
+   "p50": 520.46120051776,
+   "p90": 603.3164479494906
+  },
+  "headwind 20 km/h | petrol | gooseneck, 1.0 m shorter": {
+   "per100": 37.65067997510001,
+   "range_km": 410.8823535253803,
+   "p10": 347.26304633338935,
+   "p50": 398.52474126037527,
+   "p90": 458.12480536310363
+  },
+  "headwind 20 km/h | petrol | bumper-pull, 8.0 m body, longer tongue": {
+   "per100": 37.541051568391424,
+   "range_km": 412.0822234245918,
+   "p10": 348.2288964931441,
+   "p50": 399.79724072175947,
+   "p90": 459.61503812294825
+  },
+  "hilly, 1,000 m up and down per 100 km | electric | gooseneck, 1.0 m shorter": {
+   "per100": 87.8494170925089,
+   "range_km": 164.48600888021352,
+   "p10": 145.13995255593278,
+   "p50": 159.11057704760094,
+   "p90": 174.77523691321463
+  },
+  "hilly, 1,000 m up and down per 100 km | electric | bumper-pull, 8.0 m body, longer tongue": {
+   "per100": 87.43818507167558,
+   "range_km": 165.25960583645374,
+   "p10": 145.812555120363,
+   "p50": 159.89508699202239,
+   "p90": 175.65221921609177
+  },
+  "hilly, 1,000 m up and down per 100 km | diesel | gooseneck, 1.0 m shorter": {
+   "per100": 26.727142872686308,
+   "range_km": 578.8123359721139,
+   "p10": 505.9624542554109,
+   "p50": 570.2586974191926,
+   "p90": 641.3377118040454
+  },
+  "hilly, 1,000 m up and down per 100 km | diesel | bumper-pull, 8.0 m body, longer tongue": {
+   "per100": 26.56763157337819,
+   "range_km": 582.2875086653017,
+   "p10": 509.03539406102107,
+   "p50": 573.7978769903231,
+   "p90": 645.3745987352872
+  },
+  "hilly, 1,000 m up and down per 100 km | petrol | gooseneck, 1.0 m shorter": {
+   "per100": 34.2337669497002,
+   "range_km": 451.893010276378,
+   "p10": 395.44422369548937,
+   "p50": 440.7516402597014,
+   "p90": 490.20971685525217
+  },
+  "hilly, 1,000 m up and down per 100 km | petrol | bumper-pull, 8.0 m body, longer tongue": {
+   "per100": 34.027011621258545,
+   "range_km": 454.6388079032788,
+   "p10": 397.8573256832871,
+   "p50": 443.4838610817009,
+   "p90": 493.3955866514512
+  },
+  "cold, -10 C | electric | gooseneck, 1.0 m shorter": {
+   "per100": 95.88846699817682,
+   "range_km": 135.62632094480423,
+   "p10": 119.23838102167072,
+   "p50": 131.63326069791498,
+   "p90": 145.63266070002513
+  },
+  "cold, -10 C | electric | bumper-pull, 8.0 m body, longer tongue": {
+   "per100": 95.52971441096753,
+   "range_km": 136.1356524531484,
+   "p10": 119.68730778357856,
+   "p50": 132.16023675214842,
+   "p90": 146.24037200691632
+  },
+  "cold, -10 C | diesel | gooseneck, 1.0 m shorter": {
+   "per100": 24.79833603517354,
+   "range_km": 623.8321788227087,
+   "p10": 530.602261806194,
+   "p50": 609.8981473393993,
+   "p90": 702.1603268953647
+  },
+  "cold, -10 C | diesel | bumper-pull, 8.0 m body, longer tongue": {
+   "per100": 24.698533895718057,
+   "range_km": 626.3529675614473,
+   "p10": 532.702108174193,
+   "p50": 612.545405856607,
+   "p90": 705.1246329069088
+  },
+  "cold, -10 C | petrol | gooseneck, 1.0 m shorter": {
+   "per100": 31.88694150191548,
+   "range_km": 485.1515783999133,
+   "p10": 412.2727994895233,
+   "p50": 469.50288475399174,
+   "p90": 535.6311414335697
+  },
+  "cold, -10 C | petrol | bumper-pull, 8.0 m body, longer tongue": {
+   "per100": 31.757579981999324,
+   "range_km": 487.12779779720717,
+   "p10": 413.9264010019753,
+   "p50": 471.43898634330156,
+   "p90": 538.0210624847509
+  },
+  "cold and headwind | electric | gooseneck, 1.0 m shorter": {
+   "per100": 124.23599601234353,
+   "range_km": 104.67980631561788,
+   "p10": 91.09281113249016,
+   "p50": 101.77168666773603,
+   "p90": 113.86233848076877
+  },
+  "cold and headwind | electric | bumper-pull, 8.0 m body, longer tongue": {
+   "per100": 123.87724342513427,
+   "range_km": 104.98296249108598,
+   "p10": 91.3426577081498,
+   "p50": 102.09440569965196,
+   "p90": 114.23627279418828
+  },
+  "cold and headwind | diesel | gooseneck, 1.0 m shorter": {
+   "per100": 32.684394964804255,
+   "range_km": 473.3145593381385,
+   "p10": 400.3899314043513,
+   "p50": 463.492719321614,
+   "p90": 537.4445012445041
+  },
+  "cold and headwind | diesel | bumper-pull, 8.0 m body, longer tongue": {
+   "per100": 32.58459282534878,
+   "range_km": 474.764256927136,
+   "p10": 401.50895362849826,
+   "p50": 465.05006807067895,
+   "p90": 539.1861324014635
+  },
+  "cold and headwind | petrol | gooseneck, 1.0 m shorter": {
+   "per100": 42.1086920059756,
+   "range_km": 367.3825821472837,
+   "p10": 310.18231120788886,
+   "p50": 356.21519097474726,
+   "p90": 409.4954397476591
+  },
+  "cold and headwind | petrol | bumper-pull, 8.0 m body, longer tongue": {
+   "per100": 41.97933048605946,
+   "range_km": 368.5146909414692,
+   "p10": 311.1359909942078,
+   "p50": 357.3119028991564,
+   "p90": 410.7956492828911
+  },
+  "ordinary day | electric | gooseneck, 1.0 m shorter": {
+   "per100": 91.25643593923883,
+   "range_km": 155.705912908187,
+   "p10": 112.27541440656093,
+   "p50": 131.58963419543815,
+   "p90": 153.20051205225326
+  },
+  "ordinary day | electric | bumper-pull, 8.0 m body, longer tongue": {
+   "per100": 90.91130767759203,
+   "range_km": 156.29702211586343,
+   "p10": 112.61302978119451,
+   "p50": 132.05631673801858,
+   "p90": 153.80109889378863
+  },
+  "ordinary day | diesel | gooseneck, 1.0 m shorter": {
+   "per100": 25.489633781278673,
+   "range_km": 606.913388114749,
+   "p10": 437.41544772249875,
+   "p50": 519.0746978607432,
+   "p90": 611.1057546282132
+  },
+  "ordinary day | diesel | bumper-pull, 8.0 m body, longer tongue": {
+   "per100": 25.380165257085128,
+   "range_km": 609.5310981350444,
+   "p10": 439.0430494005443,
+   "p50": 521.2229379613173,
+   "p90": 613.863054163974
+  },
+  "ordinary day | petrol | gooseneck, 1.0 m shorter": {
+   "per100": 32.758177055887536,
+   "range_km": 472.2485006905968,
+   "p10": 339.1930539260206,
+   "p50": 399.8357682777269,
+   "p90": 467.2199250005074
+  },
+  "ordinary day | petrol | bumper-pull, 8.0 m body, longer tongue": {
+   "per100": 32.616286163067834,
+   "range_km": 474.3029271529091,
+   "p10": 340.4651634221671,
+   "p50": 401.482165047256,
+   "p90": 469.3153010920906
+  }
+ },
+ "climb": {
+  "electric": {
+   "up": 26.40443949376809,
+   "flat": 8.096241819349487,
+   "down": -6.079756515660699,
+   "kW": 198.53879808883693
+  },
+  "diesel": {
+   "up": 7.148117174619676,
+   "flat": 2.2135875672874814,
+   "down": 0.03381827984218136,
+   "kW": 193.53896808883692
+  },
+  "petrol": {
+   "up": 9.106429773624782,
+   "flat": 2.847498956014719,
+   "down": 0.04383457213645893,
+   "kW": 190.2057480888369
+  }
+ },
+ "fit": {
+  "tall camper A": 0.3915139638889569,
+  "camper B, 24 ft": 0.410985756121538,
+  "camper C, 33 ft": 0.382508061204196,
+  "Electrek box, 57 mph": 0.4501693861440357,
+  "Electrek box, 67 mph": 0.47131469524634273,
+  "mean": 0.39500259373823027
+ },
+ "published": {
+  "first guess": {
+   "tall camper A": {
+    "predicted": 0.5643131425317363,
+    "measured": 0.9,
+    "unit": "mi/kWh",
+    "too_much": 0.5948591875110993,
+    "use": "fit"
+   },
+   "camper B, 24 ft": {
+    "predicted": 0.5893053995848548,
+    "measured": 0.9,
+    "unit": "mi/kWh",
+    "too_much": 0.5272217098876384,
+    "use": "fit"
+   },
+   "camper C, 33 ft": {
+    "predicted": 0.6681742353773741,
+    "measured": 1.05,
+    "unit": "mi/kWh",
+    "too_much": 0.5714464048542323,
+    "use": "fit"
+   },
+   "box trailer": {
+    "predicted": 6.9538364746435315,
+    "measured": 10.2,
+    "unit": "mpg",
+    "too_much": 0.4668162009839141,
+    "use": "check"
+   },
+   "Electrek box, 57 mph": {
+    "predicted": 0.7198990151633434,
+    "measured": 1.0,
+    "unit": "mi/kWh",
+    "too_much": 0.3890837172115069,
+    "use": "check"
+   },
+   "Electrek box, 67 mph": {
+    "predicted": 0.5719608936206477,
+    "measured": 0.8,
+    "unit": "mi/kWh",
+    "too_much": 0.39869702443432953,
+    "use": "check"
+   },
+   "tall camper A, diesel": {
+    "predicted": 7.821368001099115,
+    "measured": 10.2,
+    "unit": "mpg",
+    "too_much": 0.304119688341812,
+    "use": "check"
+   },
+   "fifth wheel E, diesel": {
+    "predicted": 7.29855927069264,
+    "measured": 11.6,
+    "unit": "mpg",
+    "too_much": 0.5893547712326996,
+    "use": "check"
+   },
+   "fifth wheel F, diesel": {
+    "predicted": 7.355707791892041,
+    "measured": 10.5,
+    "unit": "mpg",
+    "too_much": 0.42746290324009495,
+    "use": "check"
+   },
+   "fifth wheel G, diesel": {
+    "predicted": 7.38945761721104,
+    "measured": 10.0,
+    "unit": "mpg",
+    "too_much": 0.3532792957237696,
+    "use": "check"
+   },
+   "camper D, small diesel": {
+    "predicted": 10.908498477597691,
+    "measured": 11.0,
+    "unit": "mpg",
+    "too_much": 0.00838809507928362,
+    "use": "check"
+   },
+   "fifth wheel E, petrol": {
+    "predicted": 5.660238418431969,
+    "measured": 9.2,
+    "unit": "mpg",
+    "too_much": 0.625373229869818,
+    "use": "check"
+   }
+  },
+  "average of the three campers": {
+   "tall camper A": {
+    "predicted": 0.8948199674468027,
+    "measured": 0.9,
+    "unit": "mi/kWh",
+    "too_much": 0.005788910330172481,
+    "use": "fit"
+   },
+   "camper B, 24 ft": {
+    "predicted": 0.9229409808017401,
+    "measured": 0.9,
+    "unit": "mi/kWh",
+    "too_much": -0.024856389822252467,
+    "use": "fit"
+   },
+   "camper C, 33 ft": {
+    "predicted": 1.0299884804471735,
+    "measured": 1.05,
+    "unit": "mi/kWh",
+    "too_much": 0.01942887705320584,
+    "use": "fit"
+   },
+   "box trailer": {
+    "predicted": 11.331637249591148,
+    "measured": 10.2,
+    "unit": "mpg",
+    "too_much": -0.09986529083711881,
+    "use": "check"
+   },
+   "Electrek box, 57 mph": {
+    "predicted": 1.0771088851625368,
+    "measured": 1.0,
+    "unit": "mi/kWh",
+    "too_much": -0.07158875599740411,
+    "use": "check"
+   },
+   "Electrek box, 67 mph": {
+    "predicted": 0.8980437297297271,
+    "measured": 0.8,
+    "unit": "mi/kWh",
+    "too_much": -0.10917478345874543,
+    "use": "check"
+   },
+   "tall camper A, diesel": {
+    "predicted": 12.538613720873135,
+    "measured": 10.2,
+    "unit": "mpg",
+    "too_much": -0.18651294097847726,
+    "use": "check"
+   },
+   "fifth wheel E, diesel": {
+    "predicted": 11.149520979469992,
+    "measured": 11.6,
+    "unit": "mpg",
+    "too_much": 0.04040344166888343,
+    "use": "check"
+   },
+   "fifth wheel F, diesel": {
+    "predicted": 11.283439643590738,
+    "measured": 10.5,
+    "unit": "mpg",
+    "too_much": -0.06943269679611841,
+    "use": "check"
+   },
+   "fifth wheel G, diesel": {
+    "predicted": 11.524718418638992,
+    "measured": 10.0,
+    "unit": "mpg",
+    "too_much": -0.1322998413716604,
+    "use": "check"
+   },
+   "camper D, small diesel": {
+    "predicted": 16.22513510029493,
+    "measured": 11.0,
+    "unit": "mpg",
+    "too_much": -0.322039543461179,
+    "use": "check"
+   },
+   "fifth wheel E, petrol": {
+    "predicted": 8.670667146487402,
+    "measured": 9.2,
+    "unit": "mpg",
+    "too_much": 0.06104868801555097,
+    "use": "check"
+   }
+  },
+  "used for the house": {
+   "tall camper A": {
+    "predicted": 0.668670481445764,
+    "measured": 0.9,
+    "unit": "mi/kWh",
+    "too_much": 0.3459544349169825,
+    "use": "fit"
+   },
+   "camper B, 24 ft": {
+    "predicted": 0.695545956844814,
+    "measured": 0.9,
+    "unit": "mi/kWh",
+    "too_much": 0.29394756901850916,
+    "use": "fit"
+   },
+   "camper C, 33 ft": {
+    "predicted": 0.7846373342871515,
+    "measured": 1.05,
+    "unit": "mi/kWh",
+    "too_much": 0.33819785793640866,
+    "use": "fit"
+   },
+   "box trailer": {
+    "predicted": 8.310441816281656,
+    "measured": 10.2,
+    "unit": "mpg",
+    "too_much": 0.2273715676603809,
+    "use": "check"
+   },
+   "Electrek box, 57 mph": {
+    "predicted": 0.8372180570482188,
+    "measured": 1.0,
+    "unit": "mi/kWh",
+    "too_much": 0.19443195423388482,
+    "use": "check"
+   },
+   "Electrek box, 67 mph": {
+    "predicted": 0.6756176234078448,
+    "measured": 0.8,
+    "unit": "mi/kWh",
+    "too_much": 0.18410173489075832,
+    "use": "check"
+   },
+   "tall camper A, diesel": {
+    "predicted": 9.29970816111072,
+    "measured": 10.2,
+    "unit": "mpg",
+    "too_much": 0.09680861197925505,
+    "use": "check"
+   },
+   "fifth wheel E, diesel": {
+    "predicted": 8.545737828153134,
+    "measured": 11.6,
+    "unit": "mpg",
+    "too_much": 0.3574018105007719,
+    "use": "check"
+   },
+   "fifth wheel F, diesel": {
+    "predicted": 8.624191148378426,
+    "measured": 10.5,
+    "unit": "mpg",
+    "too_much": 0.21750548188791896,
+    "use": "check"
+   },
+   "fifth wheel G, diesel": {
+    "predicted": 8.710016025185487,
+    "measured": 10.0,
+    "unit": "mpg",
+    "too_much": 0.14810351336719174,
+    "use": "check"
+   },
+   "camper D, small diesel": {
+    "predicted": 12.850372708856385,
+    "measured": 11.0,
+    "unit": "mpg",
+    "too_much": -0.14399369969877385,
+    "use": "check"
+   },
+   "fifth wheel E, petrol": {
+    "predicted": 6.633381998881156,
+    "measured": 9.2,
+    "unit": "mpg",
+    "too_much": 0.3869244981747999,
+    "use": "check"
+   }
+  }
+ },
+ "engines": {
+  "0.40": {
+   "box trailer": 0.24303637147397772,
+   "tall camper A, diesel": 0.2521809882966721,
+   "fifth wheel E, diesel": 0.32252506691735355,
+   "fifth wheel F, diesel": 0.2884758639932032,
+   "fifth wheel G, diesel": 0.26898704917478533,
+   "camper D, small diesel": 0.21016774152703416,
+   "fifth wheel E, petrol": 0.2864831457641986
+  },
+  "0.50": {
+   "box trailer": 0.2882902892700667,
+   "tall camper A, diesel": 0.2971663805986408,
+   "fifth wheel E, diesel": 0.37285761603730794,
+   "fifth wheel F, diesel": 0.33403549897247165,
+   "fifth wheel G, diesel": 0.31350909412347006,
+   "camper D, small diesel": 0.23662056763954065,
+   "fifth wheel E, petrol": 0.33154884280209307
+  },
+  "0.60": {
+   "box trailer": 0.3313903232683026,
+   "tall camper A, diesel": 0.340010669713569,
+   "fifth wheel E, diesel": 0.4207945612552397,
+   "fifth wheel F, diesel": 0.3774266993852547,
+   "fifth wheel G, diesel": 0.3559120891438297,
+   "camper D, small diesel": 0.26536195309338007,
+   "fifth wheel E, petrol": 0.3744696145071963
+  }
+ },
+ "nose": [
+  {
+   "radius": 0,
+   "factor": 0.6,
+   "gain": 0.0,
+   "floor_m2": 0.0,
+   "bed_gooseneck": 0,
+   "bed_bumper": 0,
+   "ceiling": 0,
+   "gap_rounded_in": 117.39688790476544,
+   "gap_with_cap": 117.39688790476544
+  },
+  {
+   "radius": 100,
+   "factor": 0.5549999999999999,
+   "gain": 4.884228125961609,
+   "floor_m2": 0.0,
+   "bed_gooseneck": 0,
+   "bed_bumper": 0,
+   "ceiling": 0,
+   "gap_rounded_in": 139.1950958094792,
+   "gap_with_cap": 113.12715471147794
+  },
+  {
+   "radius": 200,
+   "factor": 0.51,
+   "gain": 10.270069894254274,
+   "floor_m2": 0.0017035093789510556,
+   "bed_gooseneck": 0,
+   "bed_bumper": 4.067130548428864,
+   "ceiling": 78,
+   "gap_rounded_in": 155.9221381304951,
+   "gap_with_cap": 108.0753066749744
+  },
+  {
+   "radius": 300,
+   "factor": 0.48,
+   "gain": 14.178818033063978,
+   "floor_m2": 0.011403512393386394,
+   "bed_gooseneck": 5.220093924596284,
+   "bed_bumper": 41.200881486833936,
+   "ceiling": 178,
+   "gap_rounded_in": 165.6274087948441,
+   "gap_with_cap": 102.01282059711161
+  },
+  {
+   "radius": 484,
+   "factor": 0.45,
+   "gain": 18.374856923069437,
+   "floor_m2": 0.0516799850869533,
+   "bed_gooseneck": 80.61898928836172,
+   "bed_bumper": 116.31198991608238,
+   "ceiling": 362,
+   "gap_rounded_in": 154.7371741716911,
+   "gap_with_cap": 87.03722170313586
+  }
+ ],
+ "savings": {
+  "80 km/h (50 mph) instead of 88": 11.813655256052202,
+  "72 km/h (45 mph) instead of 88": 25.090529863132204,
+  "if a rounded nose brought the drag factor from 0.60 to 0.45": 18.374856923069437,
+  "roof 0.40 m lower (bumper-pull only)": 9.093716970058985,
+  "no roof panels in the airflow": 3.0051679834427247,
+  "boxes and outdoor units not hanging below the floor": 3.016133064370563,
+  "house 500 kg lighter": 1.8942081122782062,
+  "tyres that roll 15% easier": 5.675443640839251,
+  "drag 10% lower, if the gooseneck's short gap gave that (not known)": 6.620084172317697
+ }
+}

@@ -177,7 +177,7 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | R9 | hold | Moving list, then level, chocks and legs | Every line signed before the wheels turn. Afterwards as in step R4 | SAF-16, SAF-27, SAF-28, SAF-32 |
 | R10 | hold | Every anchor and strap | 14 kN for a minute, head moves 50 mm at most; open until the shell study is reviewed. Every strap opens by hand, with two actions, without whipping | SAF-17, SAF-40, reports/gate-4/faster-anchors.md |
 | R5 | witness | Lamps and rear bar | All lamps of FMVSS 108. Lower edge of the bar 560 mm or less above the road | LEG-03, SAF-07 |
-| R6 | hold | Test list | Every rule of `interfaces/safety-coverage.md` has a passed test on real parts. Today 31 of 49 have not even a written one | interfaces/test-plan.md, SAF-41 |
+| R6 | hold | Test list | Every rule of `interfaces/safety-coverage.md` has a passed test on real parts. Today 29 of 51 have not even a written one | interfaces/test-plan.md, SAF-41 |
 | R7 | hold | Scale ticket | 12,500 lb or less with the scale's error. Hitch share inside the limits the sway study sets. No tyre, axle or truck rating passed | SYS-001, SAF-05, SAF-38, LEG-01 |
 | R8 | hold | Brakes, turn, bolts | Stops from 32 km/h in 12.2 m. No paint mark has moved. The mark between body and frame has not moved | SAF-04, SAF-27, SAF-31, SAF-37 |
 
