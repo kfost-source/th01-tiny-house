@@ -79,7 +79,7 @@ SOURCED = published, read through a summarizing page reader, not word for word. 
 
 ## What this decides for the battery choice
 1. A gas outlet stays a must-have. Among candidates that have one, smaller cells and a readable spread report come first.
-2. One place or two: both count as one fire, but the California sheet asks 914 mm between units, which only the two-place layout can keep. Either keep that gap or write down why a trailer is outside that rule. One place needs one frame and one fire floor.
+2. One place or two: both count as one fire, but the California sheet asks 914 mm between units. Neither layout keeps it: the two places were about 440 mm apart. [DEC-055](../../decisions/DEC-055.md) puts both side by side and departs from the 914 mm knowingly. One place needs one frame and one fire floor.
 3. No product we know removes the sleeping ban.
 
 **Not in this page:** gas amounts, limits and spread (questions 3 and 5). **Not solved:** a pipe blocked low down, a whole battery burning after a crash or water.

@@ -65,4 +65,4 @@
 | Fire engineer | $3,200 to 10,200 by the project's own estimate, needs the owner's yes |
 | Fire test of the whole arrangement | $25,000 to 60,000 for a comparable test ([source](https://sunlithenergy.com/ul-9540a-test-method-battery-energy-storage/)), in no budget |
 
-Sums: `python sim/floor-pack/ways.py`. Picture: `ways_sketch.py`.
+Sums: `python sim/floor-pack/pack_ways.py`. Picture: `ways_sketch.py`.

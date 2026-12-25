@@ -2,7 +2,7 @@
 """Drawing of DEC-055: both MG RS230 in one place, side view and plan. Writes reports/gate-3/floor-battery-dec-055.svg."""
 from pathlib import Path
 import pack as K
-import ways as W
+import pack_ways as W
 S, k, mid = [], .8, K.F["rail_mid_y"]; H = W.pipe_heights(); lo, hi = H["battery"]; (T0, T1), (x0, x1) = W.ONE["room"], W.ONE["battery"]; X = lambda x: 90 + (x - 2450) * k; Z = lambda z: 90 + (740 - z) * k; Y = lambda y: 560 + (y - 300) * k * .55
 def r(x, y, w, h, fill, line="#444", more=""): S.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{fill}" stroke="{line}" {more}/>')
 def t(x, y, s, size=13, a="middle"): S.append(f'<text x="{x:.0f}" y="{y:.0f}" font-size="{size}" text-anchor="{a}" fill="#222">{s}</text>')

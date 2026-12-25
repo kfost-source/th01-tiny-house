@@ -1,8 +1,8 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Three small plans, one under the other, of the ways in ways.py. Writes reports/gate-3/floor-battery-ways.svg."""
+"""Three small plans, one under the other, of the ways in pack_ways.py. Writes reports/gate-3/floor-battery-ways.svg."""
 from pathlib import Path
 import pack as K
-import ways as W
+import pack_ways as W
 S, k, mid, ax = [], .13, K.F["rail_mid_y"], K.F["axle"] - K.F["pin_to_room"]
 def r(o, x0, x1, y0, y1, fill, line="#555", more=""): S.append(f'<rect x="{40 + (x0 + 137) * k:.1f}" y="{o + (y0 + 137) * k:.1f}" width="{(x1 - x0) * k:.1f}" height="{(y1 - y0) * k:.1f}" fill="{fill}" stroke="{line}" {more}/>')
 def t(x, y, s, size=14, more=""): S.append(f'<text x="{x:.0f}" y="{y:.0f}" font-size="{size}" fill="#222" {more}>{s}</text>')

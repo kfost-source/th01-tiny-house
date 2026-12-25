@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Three ways to carry the floor battery: two halves apart, both MG RS230 in one place, one battery only. CALCULATED from pack.yaml by hand formulas.
-  python sim/floor-pack/ways.py"""
+  python sim/floor-pack/pack_ways.py"""
 import math
 import pack as K
 B, F = K.B, K.F; L = "one between, one behind"; Q = B["arms"]; D = B["duct"]
