@@ -8,10 +8,10 @@
 
 ## Every day, five minutes; at the latest every second*
 
-Also before the machine restarts after three idle days, and before every new bottle of acid. <!-- dosing -->
+Also before a restart after three idle days, and before every new bottle of acid. <!-- dosing -->
 
 1. **Look at the screen first.** An alarm: write it down. **Acid alarm: [page 14](14-plant-food.md) first.** Not idle: wait. Lamp "Can full" on: next part. <!-- dosing -->
-2. **Climate unit above off, gas sensor quiet. Machine off.** Goggles, gloves. Window open or fan on. Pull the can out, lid open, face not over it. Wait until nothing foams. <!-- dosing -->
+2. **Both climate units off, gas sensor quiet. Machine off.** Goggles, gloves. Window open or fan on. Pull the can out, lid open, face not over it. Wait until nothing foams. <!-- dosing -->
 3. **Stir first,** then dip a clear cup and test it with a strip for pH 5 to 9. After an alarm or a reset also with the garden's hand meter: **both must show 7 or more.** <!-- dosing -->
 4. **Under 7:** dissolve 4 oz (120 g) of baking soda in 1 pint (½ L) of water, pour it in slowly. Lid open, stir and test again after an hour. **Then still 6 to 7: no more soda, only stir and wait.** Never reaches 7: do not empty, machine stays off, call the maker. <!-- dosing, NO RULE -->
 5. **7 or more:** has the rear dirty tank room? Over 2 gal (8 L) in the can: take the rest out with a jug first. Pour slowly through the funnel behind the machine, then close its cap.* <!-- dosing, water -->
@@ -33,6 +33,8 @@ Also before the machine restarts after three idle days, and before every new bot
 **Power cut in a batch:** three cans may come. Fresh soda each time.* <!-- dosing -->
 
 ## Cleaning the machine, or telling it that the water is new
+
+**[Gas rules](14-plant-food.md) first.** <!-- climate, SAF-25 -->
 
 **Up to 11 gal (40 L) at one go: into a 16 gal (60 L) tub, not the can. Somebody always stays beside it.** Tub and fittings do not exist yet.* <!-- dosing -->
 

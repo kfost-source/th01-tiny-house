@@ -17,6 +17,8 @@
 
 ## Every week, and after each calibration
 
+**First the gas rules at the end of this page.*** <!-- climate, SAF-25 -->
+
 - [ ] All three pH probes into fresh test liquid pH 4, then pH 7, **from another maker** than the calibration liquid. <!-- dosing -->
 - [ ] All read within 0.1? Good. **If not: no feeding.** After eight days without this check the house stops feeding.* <!-- dosing -->
 
@@ -42,6 +44,17 @@
 - [ ] Four weeks before: no new bottle goes in.* <!-- dosing -->
 - [ ] Before moving day, as a trip of its own: the rest to a collection point for household chemicals. Bottle shut, upright in a closed tub, strapped in the truck's bed, above 37 °F (3 °C).* <!-- dosing, SAF-08 -->
 - [ ] **Never down a drain, never into the can.** None open in time: the move waits.* <!-- dosing, water, SAF-15 -->
+
+## Gas rules for weekly and monthly work at the machine
+
+A climate unit hangs above it, and its gas can burn. <!-- climate, SAF-25 -->
+
+- [ ] **Both climate units off. Gas sensor quiet. Gas fans at both units (planned) seen running. Glass door open. No flame, no power tool.*** <!-- climate, SAF-25 -->
+- [ ] **A gas fan is missing or stands still: no work here, and the climate units stay off.*** <!-- climate, SAF-25 -->
+- [ ] **Cleaning, hoses, a cover open:** unplug the machine first, at the plug outside the gas area.* <!-- climate -->
+- [ ] **Calibration, safety test, probes:** with power, covers shut except where the probes come out. Pull or push no plug there.* <!-- climate -->
+- [ ] **Gas warning: out by the front door, touch nothing,** [card 6](../cards/6-refrigerant-leak.md). The machine loses its power by itself (planned).* <!-- climate, SAF-25 -->
+- [ ] Finished: climate units on again. <!-- NO RULE -->
 
 **Acid on somebody:** [card 11](../cards/11-somebody-hurt.md). <!-- aid, dosing -->
 
