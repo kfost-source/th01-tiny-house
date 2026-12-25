@@ -16,16 +16,18 @@ hang:                             # third state: two steel cross beams beside ea
   guard_span: 565                 # between the middles of the two tubes: 465 frame, 20 air each side, 60 tube
   guard: {t: 2, deep: 25, pitch: 100, foot: 40, share: 3, yield: 700, size: [625, 870], slot: [20, 50, 50]}      # slots 20 x 50 mm between the runners, one every 50 mm. How many runners share one jack: ASSUMED
   rim: {deep: 50, t: 6}           # flat steel on edge along both free side edges
-  hung_kg: 160                    # one half with its beams and guard
+  hung_kg: 185                    # one half with tubes, frame and guard (separate reader; 160 before)
   bay: {A: 627, B: 636, battery: {either battery in the common frame: 465}, air: 20}      # pack.yaml of the pack thread
   hinge_travel: 50                # mm the aluminium rail bends before it cracks, separate reader's judgement
 kg:                               # both halves; m2, kg/m2 (or number, kg)
   new:
-    eight steel angles 100 x 50 x 6, 300 high, tube to rail web: [2.4, 6.9]      # m, kg/m
+    eight steel angles 100 x 50 x 8, 300 high, tube to rail web: [2.4, 9.2]      # m, kg/m
     two angles under the battery, straps, stops, packers, bolts: [2, 12]      # the pack thread's open frame without its end plates
     stiff rims on the guard's side edges: [2.5, 2.36]      # m, kg/m
     outer face of both rails, 25 mm, 0.5 mm skin, no skirt: [1.22, 10.5]
     inner face of both rails, 10 mm in foil: [1.22, 4.9]
+    two struts 50 x 50 x 3 at the rails' top: [2, 6.4]
+    second holds round the rail or to a cross-member, and the frame's own cross-member at 3,703: [1, 15]
     warning in the cab: [1, 2]
   pack_list:                      # lines of gate2/floor-pack db2d5bc that these parts replace; our second state is in there
     RoyPow: {total: 527, cross tubes: 43.5, angles: 13.6, open frames: 40, guard: 41.4, clamps: 7, board on the guard: 7.1, rail shield outside: 16.4, rail shield inside: 6, warning: 2, rear hangers: 3}

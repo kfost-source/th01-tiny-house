@@ -12,7 +12,7 @@
 2. **Open on purpose,** so that a failing battery's gas can leave: no closed tray, no board round the battery, no shield under it, no jacket.
 3. **What lets gas out lets flames in.** With fire gas of 650 °C under the whole battery its outer cells pass 80 °C after about 5 minutes and 130 °C after about 14. **60 minutes of tyre fire are not shown.** The rail lasts 21 to 35 minutes with a shield on both faces, a bare one about one.
 4. **A side crash is held to about 19 km/h by a car, not 30.** No speed is shown from behind.
-5. **Weight, with everything found so far: low tubes about 499 kg with EPT and 539 with RoyPow, high tubes about 527 and 567.** Not agreed yet. **400 kg is not reached,** see [High or low](#high-or-low-the-count-so-far).
+5. **Weight, with everything found so far: low tubes about 517 kg with EPT and 557 with RoyPow, high tubes about 535 and 575.** Low tubes are adopted provisionally. **400 kg is not reached,** see [High or low](#high-or-low-the-count-so-far).
 6. **After any crash, hard knock, flood or fire near it: nobody in the house, no charging, 40 m away, until a trained person has opened it.**
 
 ## Which rules look at this, and which don't
@@ -36,7 +36,7 @@ x behind the hitch pin, z above the road, mm. "Yes" means on paper.
 | What happens | Our limit | From | Met? |
 | --- | --- | --- | --- |
 | Shaking for years | First own frequency 30 Hz or more, above wheel hop at 10 to 15. No soft rubber | ASSUMED | The pack thread has 36 Hz with its high tubes. **Not counted for the low tubes;** fatigue not done |
-| Pulled along, across, up and down | 20 g, 8 g, 4.5 g with one bolt missing: 31, 13 and 7 kN for 160 kg | Older crash sheet and SAF-08; more than the UN's middle truck | Tubes along the road 205 of 700 N/mm². The angles they hang on, one of four missing: 196 N/mm² along and 314 across, by hand. Bolts and rail not counted |
+| Pulled along, across, up and down | 20 g, 8 g, 4.5 g with one bolt missing: 36, 15 and 8 kN for 185 kg | Older crash sheet and SAF-08; more than the UN's middle truck | Tubes along the road 237 of 700 N/mm². The angles they hang on, one of four missing: 170 along and 272 across of 355, by hand. Bolts and rail not counted |
 | Stone, bolt or rope from below | 150 J on a 30 mm ball, battery untouched | China's test; a snapped anchor test rope stores 134 J | **On the older guard yes:** 11 mm, 47 are there now. Stones under 20 mm fly through the slots, about 10 g and 3 J |
 | Jack in the wrong place | 45 kN on 50 x 50 mm, battery untouched. 44 lifts the whole house under its middle, 31 one side at the guard's edge | Separate reader's sum | **By hand yes:** guard 47 kN, edge with rim 34, tube holds 20.0 kNm and needs 15.9. Little to spare, not simulated |
 | Sliding over a kerb | 30 kN up with 15 along, on 150 x 150 mm | ASSUMED | Older guard yes, 7 mm over 550. The new one is shorter, but slotted |
@@ -63,7 +63,7 @@ x behind the hitch pin, z above the road, mm. "Yes" means on paper.
 ## One piece: tubes, guard and battery
 
 - **Two closed steel tubes for each half,** 80 mm high, 60 wide, 4 thick, strength 700, across the whole width, 565 apart, 336 to 416 mm above the road. The pack thread has the same tubes in the same places, but at 558 to 638 mm; there they carry only the battery, over end plates, and the guard needs holds of its own.
-- **They hang on eight steel angles** at the webs of the rails, 100 x 50 x 6. These replace the aluminium angles.
+- **They hang on eight steel angles** at the webs of the rails, 100 x 50 x 8. These replace the aluminium angles. With 6 mm and 185 kg they would be at 363 of 355 N/mm² (separate reader).
 - **Battery:** on two angles between the tubes, 20 mm of air all round, straps over it. **Guard:** bolted under both tubes, so both its ends are held, in front and at the rear; no clamps on the axle tubes. 47 mm of air up to the battery instead of 20, because no board lies on it any more. Lowest point about 309 mm.
 - **Room:** the front bay is 627 mm long and this needs 625. RoyPow and EPT fit the same frame.
 - **A jack of 44 kN right under a tube's middle** gives 673 of 700 N/mm² and springs it about 14 mm. The battery goes along; of the 20 mm of air above it 6 remain.
@@ -72,22 +72,22 @@ x behind the hitch pin, z above the road, mm. "Yes" means on paper.
 
 ### High or low: the count so far
 
-**Both pass 100 kN from the side by hand. Low needs no extra part; high needs steel angles fitted tight at the rail. Low is about 28 kg lighter.** Both counted the same way: a 600 mm wide plate pushes on the rail's outside, half on each flange; plastic, flange ends held fast, aluminium 240 N/mm² with no weld near. Nothing simulated.
+**By hand low tubes pass 100 kN from the side, but with nothing sure to spare; one light strut for each half gives the margin. High tubes fail as drawn and need more steel at the rail. Low is about 18 kg lighter.** Both counted the same way: a 600 mm wide plate pushes on the rail's outside, half on each flange; plastic, aluminium 240 N/mm² with no weld near. Nothing simulated.
 
 | | Low, 336 to 416 mm | High, 558 to 638 mm |
 | --- | --- | --- |
 | **What fails first** | The rail's upper flange: it bends between the cross-members, 1,100 mm apart | The rail's thin web: the tube pushes through it |
-| **At how much, as drawn** | **About 174 kN; first yield at 99.** Pushed at one point instead of over 600 mm: 108 | **About 70 kN** (51 kN a tube by a separate reader, one tube can get 73 of 100). Beside a weld about 33 |
+| **At how much, as drawn** | **100 to 174 kN:** 174 if the flange's ends are held fast, 100 if they can turn, and nobody has shown which. First yield at 99 | **About 70 kN** (51 kN a tube by a separate reader, one tube can get 73 of 100). Beside a weld about 33 |
 | Next weak place | The tube's end, only 21 mm high on the rail: 90 kN; it gets 50, or 72 if the push comes at 480 mm | The rail rolls, because the tube's middle is 51 mm over the rail's |
-| **Lightest cure** | None needed. For more: one strut of 50 x 50 x 3 for each half at the rails' top, 13 kg for both | **Steel angles 100 x 50 x 6 as high as the web, fitted tight between both flanges:** 300 of 355 N/mm², about 118 kN. 3 kg more than aluminium ones. The eight pad plates of 19 kg are then not needed |
-| Whole battery, EPT / RoyPow, on the pack thread's new list (546 / 586) | **about 499 / 539** | about 527 / 567 |
-| Open ends for gas | 0.35 m² | 0.27 m² |
+| **Lightest cure** | **One strut of 50 x 50 x 3 for each half at the rails' top, 13 kg for both: 135 kN even if the ends can turn. We take it** | Steel angles as high as the web, fitted tight between both flanges, **and an end plate of 10 mm on the tube that bears on them,** or an angle on each side of the tube. The tube's end alone presses beside the angle and bends the web (separate reader). Not summed again |
+| Whole battery, EPT / RoyPow, on the pack thread's list of 05:35 (546 / 586) | **about 517 / 557** | about 535 / 575 |
+| Open ends for gas | 0.35 m², 0.25 at the end with the strut | 0.27 m² |
 | Jack at the guard's edge | Straight into the tube | Over 20 posts |
 | MG RS230 | Doesn't fit: its tubes would sit under the rail | Fits with 30 mm of air over the guard |
 
 - **We recommend low for RoyPow and EPT.** The cars' speeds given elsewhere, 14 to 19 km/h, are for a hit at one point and are the worst case for low tubes.
 - **We don't count on the joint of floor and rail** to hold the rail's top. If it does, that is reserve.
-- **Low against high, kg:** tubes 53.4 against 55.3, angles 16.6 both, frame 24 against 40, guard 34.2 both, posts with heads 0 against 21, second holds 4 both, the frame's own cross-member at 3,703 11 against 0. **143 against 171.**
+- **Low against high, kg:** tubes 53.4 against 55.3, steel angles 22.1 against 16.6 and 7.5 for end plates, frame 24 against 40, guard 34.2 both, posts with heads 0 against 21, struts 12.8 against 0, second holds 4 both, the frame's own cross-member at 3,703 11 against 0. **161.5 against 179.**
 
 **Where the 100 kN come from, and what the rules ask:**
 
@@ -100,7 +100,7 @@ x behind the hitch pin, z above the road, mm. "Yes" means on paper.
 
 So **100 kN is our own choice,** a hundred times the published side guard for trailers, and far below what a car at 35 mph brings. It stands for "the battery isn't touched in a slow hit", no more. **Low tubes are adopted provisionally** for RoyPow and EPT (coordinator, 05:37 UTC).
 
-- **From the separate reading, taken in for both:** steel angles, never aluminium; a hook over the rail's lower flange at every tube end that alone carries the half at 4.5 g, 8 kN; slots of 12 x 50 mm every 30 mm instead of 20 every 50, so that no rod of 15 mm gets through (open area the same; the prepared simulation still has 20); 185 kg for one half instead of 160, so loads are 16% higher than in our table.
+- **From the separate reading, taken in for both:** steel angles, never aluminium; a second hold at every tube end that alone carries the half at 4.5 g, 8 kN. A hook inside doesn't work, because the rail's flanges point outward: a strap to a steel cross-member, or right round under the rail from outside, clear of tyre and shield; slots of 12 x 50 mm every 30 mm instead of 20 every 50, so that no rod of 15 mm gets through (open area the same; the prepared simulation still has 20); 185 kg for one half instead of 160.
 - **A jack springs the tube 14 mm, and 6 mm above the battery lies the fire floor.** Posts can't lead it to the tube's ends without another beam. So the battery hangs 10 mm lower: 16 mm above it, and 37 or 30 over the guard. After any jack mark: look at the fire floor.
 
 ### Tubes high: the pack thread's pick
@@ -296,33 +296,25 @@ CALCULATED, both halves together (`hand.txt`), every line once. Pack list: `gate
 | kg | Pack list | Now |
 | --- | --- | --- |
 | Cross tubes | 43.5 | 47.8, thicker wall |
-| Angles at the rails | 13.6 | 16.6, steel, longer |
+| Angles at the rails | 13.6 | 22.1, steel, longer, 8 mm |
 | Open frames | 40 | 24, their end plates are not needed |
 | Guard | 41.4 | 28.3 with slots, 5.9 for the rims |
 | Its clamps and rear hangers | 10 | 0, bolted to the tubes |
 | Fire board on the guard | 7.1 | 0, it would shut the frame |
 | Rail shield, outside | 16.4 | 12.8, no skirt |
 | Rail shield, inside | 6.0 | 6.0 |
+| Struts at the rails' top | 0 | 12.8 |
+| Second holds, frame's own cross-member at 3,703 | 0 | 15.0 |
 | Warning in the cab | 2.0 | 2.0 |
-| **Together** | **180.0** | **143.4** |
-| **Whole battery, EPT / RoyPow** | **507 / 527** | **470 / 490** |
+| **Together** | **180.0** | **176.7** |
+| **Whole battery, EPT / RoyPow** | **507 / 527** | **504 / 524;** with what the pack thread has added elsewhere since, **517 / 557** |
 
 - **Our 455 kg of the second state** held the rail's outer shield once and **not the angles, 13.6.** It also rested on a pack list without cross tubes; so it was too low.
 - **The house with everything aboard stays over its limit:** by the pack thread's sum about 5,726 kg with EPT and 5,746 with RoyPow against 5,670. On the road, with belongings in the truck, about 5,583 and 5,603 (weight thread's basis, being renewed).
 
-- **This table is for low tubes before the later findings.** The newest totals are under [High or low](#high-or-low-the-count-so-far).
+- **This table is for low tubes.** It compares with the older pack list.
 
-**Can it be 400 kg? No.** With EPT:
-
-| kg | |
-| --- | --- |
-| Batteries, box, cables, gas pipes with jackets, fire floor, cooling loop, second mouths | 327 |
-| Rail shield, both faces, and cab warning | 21 |
-| So left for tubes, angles, frame and guard | **52** |
-| They weigh now | 123 |
-| If simulations allow: guard of 1.5 mm (7 kg), tubes 3 mm thick (11 kg) | 105, together **about 452** |
-
-**What stands in the way:** even without any guard it would be about 436. The batteries alone are 204, fire floor and gas pipes 77. Cables 16 and cooling loop 13 are worth a look by their threads. The way to 400 is a smaller battery or a fire engineer's word that fire floor or pipes can be lighter; both are the owner's choice, neither is proposed here.
+**Can it be 400 kg? No.** With EPT, batteries, box, cables, gas pipes, fire floor and second mouths alone are well over 300, rail shields and cab warning 21, and the parts that hang and guard the battery about 150. Even without any guard it stays far above 400. The way there is fewer parts or a smaller battery: see the pack thread's `floor-battery-ways.md`. That is the owner's choice.
 
 ## Tests on the computer still to do, then for real
 
@@ -366,5 +358,5 @@ CALCULATED, both halves together (`hand.txt`), every line once. Pack list: `gate
 ## Checks
 
 - **First and second state were read separately** (ground anchor thread, hand sums, no run repeated), five findings each. The worst: a jack under one cross tube; fire gas inside the rail; 19 instead of 30 km/h; then no rear hold for the guard, a free edge that fails, a gap used up, clamps lower than the guard, a house over its limit. Guard and battery on common tubes are the answer to the four about the guard.
-- **The high tubes were read too, 8 findings** (`open-frame-hanging-review.md`), taken in above. **The comparison of high and low and the steel field have not been read by anyone but the author.** To look at first: the low tubes in a side crash, and the angles they hang on.
+- **The high tubes were read too, 8 findings** (`open-frame-hanging-review.md`), taken in above. **The side push was read once more** (`three-ways-hanging-review.md`): 100 instead of 174 kN if the flange can turn, stronger angles, no hook inside; all taken in. **The strut, the new weights and the parked house's package have not been read by anyone but the author.** To look at first: the low tubes in a side crash, and the angles they hang on.
 - `tests/test_floor_pack_road.py`: 5 passed.

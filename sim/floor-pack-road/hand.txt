@@ -37,11 +37,11 @@ HEAT AND FROST
   -20 C outside, 8 C inside, 4.6 m2: 125 W with 25 mm, 76 W with 45 mm
 BEAMS, THIRD STATE
   one beam 80 x 60 x 4: 12.0 kg; a jack of 44 kN right under its middle bends it with 15.9 kNm, it holds 20.0 (whole section), at the edge 673 of 700 N/mm2: springs 14 mm and the battery goes with it
-  20 g along the road, one beam alone sideways, no help from the guard sheet: 205 of 700 N/mm2
+  20 g along the road, one beam alone sideways, no help from the guard sheet: 237 of 700 N/mm2
   pushed end to end by the rail in a side crash it buckles at about 594 kN, toward or away from the battery
-  thinner beam, 3 mm: 9.1 kg, holds 15.5 kNm, 260 N/mm2 at 20 g: needs ends that help; saves 11 kg
+  thinner beam, 3 mm: 9.1 kg, holds 15.5 kNm, 301 N/mm2 at 20 g: needs ends that help; saves 11 kg
   bay 627 mm long: either battery in the common frame 465 + 2 x 20 air + 2 x 60 beam = 625, 2 mm left
-  tube ends hang on steel angles 100 x 50 x 6, 125 mm below the middle of their bolts, one of four missing: along 196, across 314 N/mm2
+  tube ends hang on steel angles 100 x 50 x 8, 125 mm below the middle of their bolts, one of four missing: along 170, across 272 N/mm2
 GUARD, bends for good at, loose ends
   2 mm, runners 25 deep, 3 share: 47 kN over 565, 34 kN over 770, 28 kN over 960 mm
   free side edge, 31 kN asked: one runner and the rim 34 kN, without rim 16
@@ -60,21 +60,24 @@ SIDE CRASH, the rail alone: 210 kN over 50 mm = 10.5 kJ: car at 19 km/h, pickup 
 SIDE PUSH BY HEIGHT OF THE TUBES, plastic, flanges only, ends fixed: one flange holds 105 kN between tubes 565 apart, 54 between cross-members 1100 apart
   low tubes hold only the lower flange: 100 kN in the middle puts 50 on the upper one, 54 is the most: whole rail 108 kN, car 14 km/h; tubes near half height hold both: 210 kN, 19 km/h
   the same with the push spread over a 600 mm plate as in the battery test: upper flange 74 kN and 13 through the bending web, whole rail 174 kN with low tubes; first yield at 99
+  if the flange's ends can turn: 37 and 13, whole rail 100 kN; with one strut a half, longest length 0.81 m: 135
   low tube's end, only its top 21 mm on the rail: 376 mm2, holds 90 kN at the aluminium's yield; asks 50 with the push at half height, 72 at 480 mm above the road
   high tube on the bare web: 51 kN a tube (separate reader), one tube gets up to 73: fails. With its steel angle 100 x 50 x 6 fitted tight between both flanges: 300 of 355 N/mm2, 118 kN in all
   low tubes and one strut 50 x 50 x 3 a half at the rails' top, 6.4 kg, buckles at 208 kN: longest free length 0.81 m, upper flange 73 kN, whole rail 147, car 16 km/h
 WEIGHT, both halves, kg
   four cross beams: 47.8
   guard with slots, two of 625 x 870 mm: 28.3
-  eight steel angles 100 x 50 x 6, 300 high, tube to rail web: 16.6
+  eight steel angles 100 x 50 x 8, 300 high, tube to rail web: 22.1
   two angles under the battery, straps, stops, packers, bolts: 24.0
   stiff rims on the guard's side edges: 5.9
   outer face of both rails, 25 mm, 0.5 mm skin, no skirt: 12.8
   inner face of both rails, 10 mm in foil: 6.0
+  two struts 50 x 50 x 3 at the rails' top: 12.8
+  second holds round the rail or to a cross-member, and the frame's own cross-member at 3,703: 15.0
   warning in the cab: 2.0
-  together 143.4
-  RoyPow: 180.0 out of the pack list, 527 becomes 490
-  EPT: 180.0 out of the pack list, 507 becomes 470
+  together 176.7
+  RoyPow: 180.0 out of the pack list, 527 becomes 524
+  EPT: 180.0 out of the pack list, 507 becomes 504
 A WHEEL BURNING BESIDE THE STANDING HOUSE (Heskestad's flame height)
   one tyre, half of the test with two, 450 kW: flame 1.9 m, its tip 1.5 m over the floor
   two tyres, 900 kW: flame 2.8 m, its tip 2.3 m over the floor

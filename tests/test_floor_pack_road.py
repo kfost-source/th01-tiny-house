@@ -31,8 +31,8 @@ def test_guard_table():
 
 
 def test_weight_table():
-    rows = "\n".join(H.rows()); assert "together 143.4" in rows and "507 becomes 470" in rows and "527 becomes 490" in rows and "car at 19 km/h, pickup 16" in rows
-    assert "| **143.4** |" in TEXT and "| **470 / 490** |" in TEXT
+    rows = "\n".join(H.rows()); assert "together 176.7" in rows and "507 becomes 504" in rows and "527 becomes 524" in rows and "car at 19 km/h, pickup 16" in rows
+    assert "| **176.7** |" in TEXT and "**504 / 524;**" in TEXT
 
 
 def test_new_guard_is_one_piece():
