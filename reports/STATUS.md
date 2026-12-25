@@ -85,6 +85,45 @@
 - **Checked:** by a separate reviewer who followed the quick start, 21 findings, acted on or flagged; corrections tested, not reviewed again.
 - **Next:** handbook thread corrects the older pages; electrical: safe way to switch off wet ground panels; trailer: unhitching steps, hitch figures; structures: anchor pull test.
 - **Files:** `handbook/guides/`, `reports/gate-4/owner-guides.md`, `sim/owner-guides/`, `tests/test_handbook.py`.
+## Solar panels hinged to the house or on its walls (2026-12-25)
+
+- **Closed (DEC-039): six fixed on the roof, none that move, none on the walls.**
+- **Moving:** four cost 155 to 177 kg (roof mounts thread) and must be in when nobody is home; 22% more power a year at best then. If ever drawn: sliding tray T4r with four rails.
+- **Walls:** two 175 W panels fit, 15 kg, 260 to 380 kWh a year. Every place is within 1 m of an escape window and no wall fire result was found.
+- **For the fire role:** the roof panels are roof class C at best by their maker's manual; nobody has checked them above the bed windows.
+- **Owner's page:** `reports/gate-2/eight-loose-panels.md`: keep or leave the eight loose ones. Open, the owner decides.
+- **Checked:** three separate reviews (12, 10 and 8 findings); last corrections not reviewed again. Nothing tested.
+- **Files:** `reports/gate-2/panels-hinged.md`, `panels-on-the-walls.md`, `electronics/ground-panels/hinged.py`, `walls.py`, their tests.
+
+## The eight loose panels: cut lead, lighter panels, dry ground (2026-12-25)
+
+- **Not solved. Proposed stricter rule: no loose panels connected anywhere outdoors with today's wiring, wet or dry.** A hand on a damaged lead and one on the house closes the circuit without any soil (244 mA). Dry grass still lets about 61 mA through a barefoot person. Not adopted yet.
+- **Floating panels help against one bared wire, not against a lead cut right through.** Three candidates, each with a blocker; no complete set of parts exists.
+- **Damp mornings that dry by noon: the ban should stay.** The tissue check is withdrawn as a permission.
+- **Lighter panels:** folding 400 W, 11.2 kg, about 20 kg less for eight (0 to 20), 97 V instead of 122 for two in a row. Worth it only once the panels may be used.
+- **Checked:** one separate electrical review, 10 findings, answer changed; corrections not reviewed again. Nothing tested.
+- **Next:** electrical judges the rule and the floating 24 V battery idea; power and food count these panels as not connected.
+- **Files:** `reports/gate-2/loose-panels.md`, `electronics/ground-panels/cut_lead.py`, `tests/test_cut_lead.py`.
+
+## Ground panels carried on the house (2026-12-25)
+
+- **They need not touch the ground, but no moving mount is worth its weight (DEC-039, adopted for the design, nothing released).** Six panels fixed on the roof work in any weather; all eight loose ones stay aboard for dry sites, 14 in all.
+- **Why no tray:** with wind and three outings a week it stays in for 25 to 45% of the sun (29 to 57% on a harder reading), adds 27 kg (11 to 76) for four panels or 60 for six, and could tip the house if stuck out in a 22 m/s gust.
+- **Damp places:** a site with a hookup gives the same energy in one to two hours. The dry-grass check by the hour helps in summer, almost not at all in Seattle and Minneapolis in winter. **The ban on wet and dewy ground stays.**
+- **Danger:** two watched bonds are not enough by themselves; a damaged lead in reach of someone on wet soil can still give 122 V after one failure when legs or straps earth the frame.
+- **Checked:** three separate reviews, findings acted on; the last corrections were not reviewed again. Nothing tested.
+- **Next:** layout puts the roof fan in a wall and draws six fixed panels; electrical redoes the strings.
+- **Files:** `reports/gate-2/panels-on-the-house.md`, `decisions/DEC-039.md`, `electronics/ground-panels/tray.py`, `on_house.py`, `dry_grass.py`, `tests/test_tray.py`, `tests/test_panels_on_house.py`.
+
+## Ground panels on wet grass (2026-12-25)
+
+- **Not solved. No ground panels on wet or dewy ground (DEC-037, proposed).** Screened leads, faster shutdown, stands, a raised mount and a converter at the panel each leave 61 to 122 V after one failure, alone or together.
+- **Direction to work out:** sixteen 24 V panels on the same eight boards, each on its own lead, with isolated converters at the house: about 29 V after a cut lead or panel and no path to earth. Costs about 29% of the ground panels' power, at least 26 kg and roughly $5,500.
+- **Missing:** an isolated converter that also works as a solar controller at 20 V; its frost stop; an insulation check; plugs that cannot join two panels in a row; the panel's temperature figure.
+- **Limit open:** 15 V internationally, 30 V in two US rules, all read as quotes only. The electrician decides.
+- **Checked:** by a separate reviewer, 12 findings, acted on; the corrections were not reviewed again. Nothing tested.
+- **Next:** electrical judges the direction; rerun crop light with wet days counted.
+- **Files:** `reports/gate-2/ground-panel-safety.md`, `decisions/DEC-037.md`, `electronics/ground-panels/`, `tests/test_ground_panels.py`.
 
 ## Which test and design stand behind each rule (2026-12-25)
 
