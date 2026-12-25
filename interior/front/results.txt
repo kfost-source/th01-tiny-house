@@ -1,17 +1,19 @@
-{'span': 2000, 'leaf': [680, 1324], 'small': [510, 1100], 'rear': [263, 1895], 'entry': [203, 1895], 'one_open': 640, 'two_open': 1320, 'air_low_cm2': 1344, 'skirt': [2000, 415]}
-tempered glass 4 mm           77.5 kg, plan 30 | leaf 9.0 kg | burns 0 MJ | $1,800 | {'push': {'bow': 38.1, 'stile': 0, 'pane': 36.5}}
-tempered glass 3 mm           73.2 kg, plan 30 | leaf 8.0 kg | burns 0 MJ | $2,000 | {'push': {'bow': 19.9, 'stile': 59.6, 'pane': 14.3}}
-polycarbonate 3 mm            54.6 kg, plan 30 | leaf 4.4 kg | burns 482 MJ | $2,060 | {'push': {'bow': 25.2, 'stile': 75.7, 'pane': 0.61}}
-polycarbonate 2 mm            48.9 kg, plan 30 | leaf 3.4 kg | burns 321 MJ | $1,940 | {'push': {'bow': 25.4, 'stile': 76.2, 'pane': 0.41}}
-ETFE film 0.1 mm in frames    45.1 kg, plan 30 | leaf 2.5 kg | burns 10 MJ | $1,710 | {'leaf': {'film alone, 5 C': 35.4, 'film alone, -20 C': 58.6, 'push alone': 37.7, 'push and film, 5 C': 73.0, 'bar alone, push': 44.8, 'bow under the push, mm': 7.2}, 'leaf_reserve': 1.51}
+{'span': 2000, 'leaf': [680, 1319], 'small': [510, 1100], 'rear': [263, 1895], 'entry': [203, 1895], 'one_open': 640, 'two_open': 1320, 'air_low_cm2': 1344, 'skirt': [2000, 415]}
+tempered glass 4 mm           77.1 kg, plan 30 | leaf 9.0 kg | burns 0 MJ | $1,790 | {'push': {'bow': 37.7, 'stile': 0, 'pane': 36.4}}
+tempered glass 3 mm           72.8 kg, plan 30 | leaf 7.9 kg | burns 0 MJ | $1,980 | {'push': {'bow': 19.6, 'stile': 59.4, 'pane': 14.2}}
+polycarbonate 3 mm            54.3 kg, plan 30 | leaf 4.4 kg | burns 481 MJ | $2,040 | {'push': {'bow': 25.0, 'stile': 75.4, 'pane': 0.6}}
+polycarbonate 2 mm            48.6 kg, plan 30 | leaf 3.4 kg | burns 321 MJ | $1,930 | {'push': {'bow': 25.1, 'stile': 75.9, 'pane': 0.41}}
+ETFE film 0.1 mm in frames    44.8 kg, plan 30 | leaf 2.5 kg | burns 10 MJ | $1,690 | {'leaf': {'film alone, 5 C': 35.0, 'film alone, -20 C': 57.9, 'push alone': 37.6, 'push and film, 5 C': 72.6, 'bar alone, push': 44.8, 'bow under the push, mm': 7.2}, 'leaf_reserve': 1.52}
 
 chosen: ETFE film 0.1 mm in frames
-   mass: {'on_lower_beam': 12.9, 'on_upper_beam': 16.9, 'all': 39.0}
+   mass: {'on_lower_beam': 12.8, 'on_upper_beam': 16.9, 'all': 38.9}
    stress: {'lower beam, 3 g, middle foot missing': 19.8, 'lower beam, someone steps on it': 52.4, 'upper beam, 3 g': 26.0, 'post, 0.5 g sideways': 7.8, 'one post alone, 0.8 g along the house': 24.9}
    sag_mm: {'lower': 2.1, 'upper': 2.7}
-   reserve: {'lower beam, 3 g, middle foot missing': 5.5, 'lower beam, someone steps on it': 2.1, 'upper beam, 3 g': 4.2, 'post, 0.5 g sideways': 14.1, 'one post alone, 0.8 g along the house': 4.4}
-   insert: {'floor, pulled up, ceiling not helping': 859.7, 'floor, along the house': 190.7, 'ceiling, along the house': 267.9, 'ceiling, sideways': 83.7}
-   one_pin: {'up': 109.4, 'along': 29.2, 'across': 18.2}
+   reserve: {'lower beam, 3 g, middle foot missing': 5.6, 'lower beam, someone steps on it': 2.1, 'upper beam, 3 g': 4.2, 'post, 0.5 g sideways': 14.1, 'one post alone, 0.8 g along the house': 4.4}
+   insert: {'floor, pulled up, ceiling not helping': 859.4, 'floor, along the house': 190.5, 'ceiling, along the house': 267.8, 'ceiling, sideways': 83.7}
+   one_pin: {'up': 109.2, 'along': 29.1, 'across': 18.2}
+   one_pin_alone: 563.4
+   one_pin_alone_up: 371.3
    film_n_mm: {'used': 0.47, 'parked': 0.77}
-   leaf: {'film alone, 5 C': 35.4, 'film alone, -20 C': 58.6, 'push alone': 37.7, 'push and film, 5 C': 73.0, 'bar alone, push': 44.8, 'bow under the push, mm': 7.2}
-   leaf_reserve: 1.51
+   leaf: {'film alone, 5 C': 35.0, 'film alone, -20 C': 57.9, 'push alone': 37.6, 'push and film, 5 C': 72.6, 'bar alone, push': 44.8, 'bow under the push, mm': 7.2}
+   leaf_reserve: 1.52

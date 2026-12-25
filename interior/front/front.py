@@ -89,6 +89,8 @@ def checks(pane):
     out["insert"] = {"floor, pulled up, ceiling not helping": k * g["up_down"] * G * share, "floor, along the house": k * 2 * foot(g["forward"]), "ceiling, along the house": k * 2 * top(g["forward"]), "ceiling, sideways": k * top(g["sideways"])}
     out["one_pin"] = {"up": k * g["up_down"] * G * one, "along": k * g["forward"] * G * one, "across": k * g["sideways"] * G * one}      # the other one open
     q, (w, h) = C["panes"][pane], s["leaf"]
+    lever = w / 2 / C["pin_from_corner"]      # one pin gone: the leaf turns about its near corner
+    out["one_pin_alone"] = k * G * one * ((g["up_down"] * w / 2 + g["forward"] * h / 2) / C["pin_from_corner"]); out["one_pin_alone_up"] = out["one_pin"]["up"] * lever
     if q.get("film"):
         f, n = C["film_frame"], C["film_pull"]; fi, fz = box(f["deep"], f["wide"], f["t"]); oi, oz = box(f["wide"], f["deep"], f["t"]); low_part = f["bar_z"] - p["beams_z"][0] - t["a"]; up = h - low_part
         pull = {k: film_pull(n[k], q["t"]) for k in ("used", "parked")}; bend = lambda x: x * up ** 2 / 12 / fz; push = C["push"] * low_part * up / h / 2 / oz

@@ -9,7 +9,7 @@ place:
   skylight: [1654, 3597, 92, 1058]
   high: {x: [3613, 4613], y: 540, z: [1300, 2440]}      # front of the high shelves
   ends: {rear: [540, 803], entry: [600, 803]}           # y of the two gaps at the sides, closed from the lower beam to the ceiling
-leaves: {n: 3, overlap: 20, tracks: 2, play: 10}
+leaves: {n: 3, overlap: 20, tracks: 2, play: 15}
 tube: {a: 38.1, t: 3.175, kg_m: 1.191, usd_m: 21.9, yield: 110, source: "posts: the same tube as the beams, since all directions at once are counted; until the third version 1/16 in"}
 beam: {a: 38.1, t: 3.175, kg_m: 1.191, usd_m: 21.9, yield: 110, source: "both beams: 1-1/2 x 1/8 in, https://speedymetals.com/p-4678-1-12-sq-wall-sq-tube-6063-t52-aluminum.aspx, S"}
 step: 1000                   # N, someone steps or sits on the lower beam, A; a middle foot that unbolts halves its span
@@ -32,16 +32,16 @@ film_pull:                   # N/mm. Aluminium and film shrink differently: 1,00
 chosen: ETFE film 0.1 mm in frames
 other:                       # [number, kg each, usd each, how known]
   double track, lower, 1.9 m: [1, .76, 40, "A, 0.4 kg/m"]
-  double track, upper, 32 mm deep: [1, 1.5, 55, "A; a leaf stands 22 mm in it with 10 mm free above, because the beam springs 8 mm at 3 g"]
+  double track, upper, 37 mm deep: [1, 1.5, 55, "A; a leaf stands 22 mm in it with 15 mm free above, because the two beams come up to 10 mm closer on the road"]
   frame at the high shelves, 4.3 m of post tube: [1, 2.7, 70, "C, two rails and two uprights"]
   tracks for the high shelves, 1.0 m: [2, .5, 30, A]
   corner plates on both faces, bolts 100 mm apart, sleeves: [8, .16, 9, A]
   end plates at the ceiling, 5 mm, two bolts: [2, .25, 15, "C, 100 x 180 mm"]
-  end plates at the floor, 8 mm, two bolts: [2, .39, 18, "C, 100 x 180 mm; 8 mm because the post stands beside its bolts"]
+  foot angles at the floor, 2 x 2 x 1/4 in, 45 wide: [4, .08, 6, "C, one on each side of a post, two M6 through the post"]
   middle foot that unbolts, with plate: [1, .55, 20, C]
   hanger for the trough's free end: [1, .35, 15, A]
   house inserts, potted, with plate: [16, .09, 9, "A, as in the rack"]
-  locking pins, two on each sliding leaf, with blocks: [10, .08, 12, A]
+  locking pins, two on each sliding leaf, with blocks: [10, .10, 12, A]
   flush handles: [5, .05, 6, A]
   turn catches of the covers: [12, .03, 4, A]
   trough brackets: [3, .12, 10, A]
@@ -52,6 +52,7 @@ hangs_on_upper_beam: {spill trough: 4.3, blind with tube: 6.5, light strip: 2.2}
 spare: .10
 load: {up_down: 3.0, forward: .8, sideways: .5}      # g, SAF-08
 factor: 1.5
+pin_from_corner: 100         # mm
 push: 200                    # N, a hand or hip against the middle of a leaf, A
 budget: 30                   # sim/weight/finalists/items.yaml, "garden panes and rails"
 combined:                    # all directions at the same moment, combined.py
@@ -64,6 +65,9 @@ combined:                    # all directions at the same moment, combined.py
   hole: 6.5                  # mm, bolt holes near the outer faces
   bolt: 6
   bolts_apart: 100
-  floor_bolts: [51, 131]     # mm from the post's middle, both on the same side, A
-  plate_half: 50             # mm from the bolts' line to the plate's edge
+  angle_stiffness: [1000, 2.0e+4]      # N/mm of a foot angle at its bolt, soft to a clamped leg, A
+  floor_bolt: 49             # mm from the post's middle, one on each side along the house
+  foot_angle: {wide: 45, t: 6.35, yield: 240}      # 6061-T6, 2 x 2 x 1/4 in, on washers so that it does not pry; yield from general tables, A
+  heat_moves: 2              # mm the posts are pushed apart or together, aluminium against the house at 40 K, C
+  foot_moves: 1              # mm the middle foot is too high or low after shimming, A
   bearing_yield: 176         # N/mm2, 1.6 x yield, A

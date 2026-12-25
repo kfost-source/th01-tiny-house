@@ -13,6 +13,7 @@ HERE = Path(__file__).resolve().parent
 C, K = F.C, F.C["combined"]
 G, E = F.G, F.E
 SHEAR = E / 2.66
+CASES = ("x", "y", "z", "lean x", "lean y", "heat", "foot")      # three road loads, then forced movements
 PARTS = 8      # pieces per beam and per stretch of post
 
 
@@ -38,9 +39,10 @@ def stiffness(p, q, s):
 
 
 class Front:
-    """The frame. joint: turning stiffness of the corners in Nmm per rad; ends: posts' ends 'hinged' or 'held'; foot: middle foot in place. lost: number of a post's end that no longer holds sideways."""
+    """The frame. joint: turning stiffness of the corners in Nmm per rad; angle: N per mm of a foot angle at its bolt; foot: middle foot in place.
+    lost: ("bolt", post, side) a floor bolt that is gone, ("ceiling", post) a post's head that no longer holds sideways."""
 
-    def __init__(self, post, joint, ends, foot, lost=None):
+    def __init__(self, post, joint, angle, foot, lost=None):
         p, hole = C["place"], K["hole"]
         self.post, self.beam = section(post, hole), section(C["beam"], hole)
         half = C["tube"]["a"] / 2
@@ -71,17 +73,20 @@ class Front:
             for i, v in enumerate(self.spring):
                 m, n = 6 * a + i, 6 * b + i
                 self.k[m, m] += v; self.k[n, n] += v; self.k[m, n] -= v; self.k[n, m] -= v
-        self.fixed, self.top = [], []
-        for n in self.posts:
-            self.fixed += [6 * n[0] + i for i in (0, 1, 2, 5)] + [6 * n[-1] + i for i in (0, 1)]
-            self.top += [6 * n[-1] + i for i in (0, 1)]
-            if ends == "held": self.fixed += [6 * m + i for m in (n[0], n[-1]) for i in (3, 4)]
-        if foot: self.fixed.append(6 * self.beams[0][PARTS // 2] + 2)
-        if lost is not None:
-            n = [n[i] for n in self.posts for i in (0, -1)][lost]; self.fixed = [i for i in self.fixed if i not in (6 * n, 6 * n + 1)]; self.top = [i for i in self.top if i not in (6 * n, 6 * n + 1)]
+        self.fixed, self.moves = [], np.zeros((len(CASES), N)); self.bolts = []
+        for i, n in enumerate(self.posts):
+            self.fixed += [6 * n[0] + d for d in (0, 1, 5)]
+            if lost != ("ceiling", i): self.fixed += [6 * n[-1] + d for d in (0, 1)]
+            for d, case in ((0, "lean x"), (1, "lean y")): self.moves[CASES.index(case), 6 * n[-1] + d] = K["house_leans"]
+            if i: self.moves[CASES.index("heat"), [6 * n[0], 6 * n[-1]]] = K["heat_moves"]
+            for side in (-1, 1):      # an angle on each side of the post holds it down; its bolt line lies along the house, so the foot can tilt across it
+                if lost == ("bolt", i, side): continue
+                arm = np.zeros(N); arm[6 * n[0] + 2], arm[6 * n[0] + 4] = 1, -side * K["floor_bolt"]      # how far the post's foot rises at the bolt
+                self.k += angle * np.outer(arm, arm); self.bolts.append(angle * arm)
+        if foot: self.fixed.append(6 * self.beams[0][PARTS // 2] + 2); self.moves[CASES.index("foot"), self.fixed[-1]] = K["foot_moves"]
         self.free = [i for i in range(N) if i not in set(self.fixed)]
         self.inv = np.linalg.inv(self.k[np.ix_(self.free, self.free)])
-        self.masses(post)
+        self.masses(post); self.foot = foot
 
     def masses(self, post):
         """List of (node, kg, how far its middle lies from the node in x, y, z)."""
@@ -94,7 +99,7 @@ class Front:
         self.leaf = (low, high, leaf * more, rise)
         spread(low, F.sizes()["span"] / 1000 * C["beam"]["kg_m"]); spread(high, F.sizes()["span"] / 1000 * C["beam"]["kg_m"])
         spread(low, o["covers before the tanks"] + o["turn catches of the covers"], (0, 0, -C["skirt"]["z"][1] / 2)); spread(low, o["double track, lower, 1.9 m"] + 6 * .08)
-        spread(high, o["double track, upper, 32 mm deep"] + o["trough brackets"])
+        spread(high, o["double track, upper, 37 mm deep"] + o["trough brackets"])
         for name, kg in C["hangs_on_upper_beam"].items(): spread(high, kg, K["offset"][name])
         for n, end in zip(self.posts, ("sheet at the entry end", "fixed pane at the rear end")):
             spread(n, C["place"]["ceiling"] / 1000 * post["kg_m"])
@@ -112,26 +117,31 @@ class Front:
             put(a, kg * v, np.array([0, 0, rise]), g * [1, 0, 1]); put(a, kg * v / 2, np.zeros(3), g * [0, 1, 0]); put(b, kg * v / 2, np.zeros(3), g * [0, 1, 0])
         return f
 
-    def solve(self, g, lean=(0, 0)):
-        f, u = self.loads(g), np.zeros(6 * len(self.at))
-        for d in self.top: u[d] = lean[d % 6]
-        u[self.free] = self.inv @ (f[self.free] - self.k[np.ix_(self.free, self.fixed)] @ u[self.fixed])
-        out = {"post": 0., "beam": 0.}
-        for (d, k, T, s), (i, j, _) in zip(self.el, self.members):
-            q = np.abs(k @ T @ u[d]).reshape(2, 6)
-            for n in q:
-                bend = n[0] / s["A"] + (n[4] + n[5]) / s["Z"]; twist = n[3] / (2 * s["enclosed"] * s["t"]) + 2 * np.hypot(n[1], n[2]) / s["A"]
-                name = "post" if s is self.post else "beam"; out[name] = max(out[name], float(np.hypot(bend, 3 ** .5 * twist)))
-        bolt = 0.
-        for a, b in self.corners:
-            fx, fy, fz, mx, my, mz = np.abs(self.spring * (u[6 * b:6 * b + 6] - u[6 * a:6 * a + 6]))
-            wide = C["tube"]["a"]      # two plates, two bolts in each member; the plates take the other turns as a pair
-            bolt = max(bolt, np.hypot(fx / 4 + mz / wide / 2, fz / 4 + my / K["bolts_apart"] / 2 + mx / wide / 2) + fy / 4)
-        r = self.k @ u - f; ends = [n[i] for n in self.posts for i in (0, -1)]
-        out.update(bolt_n=float(bolt), sideways_floor_n=float(max(np.hypot(r[6 * n], r[6 * n + 1]) for n in ends[::2])), sideways_ceiling_n=float(max(np.hypot(r[6 * n], r[6 * n + 1]) for n in ends[1::2])), up_n=float(max(abs(r[6 * n + 2]) for n in ends[::2])), turn_nm=float(max(np.hypot(r[6 * n + 3], r[6 * n + 4]) for n in ends) / 1000))
-        near, far = K["floor_bolts"]      # the post stands beside both bolts of its plate, so pulling up pries at the nearer one
-        out["floor_bolt_n"] = max(max(0., -float(r[6 * n + 2])) * far / (far - near) + abs(float(r[6 * n + 4])) / (far - near) + abs(float(r[6 * n + 3])) / K["plate_half"] / 2 for n in ends[::2])
-        out["moves_mm"] = float(np.abs(u.reshape(-1, 6)[:, :3]).max()); self.u, self.r, self.f = u, r, f
+    def answers(self):
+        """Movement and support force for each single case, one row a case."""
+        f = np.array([self.loads(np.eye(3)[c] * C["load"][n]) if c < 3 else np.zeros(len(self.k)) for c, n in enumerate(("forward", "sideways", "up_down", *CASES[3:]))])
+        u = np.zeros_like(f); u[:, self.fixed] = self.moves[:, self.fixed]
+        u[:, self.free] = (f[:, self.free] - u[:, self.fixed] @ self.k[np.ix_(self.fixed, self.free)]) @ self.inv
+        return u, u @ self.k - f, f
+
+    def solve(self, mix):
+        """Peaks for rows of signs, one column a case. Everything is linear, so single answers are added."""
+        mix = np.atleast_2d(mix); u, r, _ = self.answers(); u, r = mix @ u, mix @ r
+        out = {"post": 0, "beam": 0}
+        for d, k, T, s in self.el:
+            q = np.abs(u[:, d] @ (k @ T).T).reshape(len(u), 2, 6)
+            bend = q[..., 0] / s["A"] + (q[..., 4] + q[..., 5]) / s["Z"]; twist = q[..., 3] / (2 * s["enclosed"] * s["t"]) + 2 * np.hypot(q[..., 1], q[..., 2]) / s["A"]
+            name = "post" if s is self.post else "beam"; out[name] = np.maximum(out[name], np.hypot(bend, 3 ** .5 * twist).max(axis=1))
+        q = np.abs(np.array([(u[:, 6 * b:6 * b + 6] - u[:, 6 * a:6 * a + 6]) * self.spring for a, b in self.corners])); wide = C["tube"]["a"]
+        fx, fy, fz, mx, my, mz = np.moveaxis(q, 2, 0)      # two plates, two bolts in each member; the plates take the other turns as a pair
+        out["bolt_n"] = (np.hypot(fx / 4 + mz / wide / 2, fz / 4 + my / K["bolts_apart"] / 2 + mx / wide / 2) + fy / 4).max(axis=0)
+        out["floor_bolt_pull_n"] = np.max([u @ b for b in self.bolts], axis=0)
+        side = lambda n: np.hypot(r[:, 6 * n], r[:, 6 * n + 1])
+        out["floor_sideways_n"], out["ceiling_sideways_n"] = (np.max([side(n[i]) for n in self.posts], axis=0) for i in (0, -1))
+        if self.foot: out["middle_foot_n"] = np.abs(r[:, 6 * self.beams[0][PARTS // 2] + 2])
+        v = u.reshape(len(u), -1, 6)
+        out["moves_mm"] = np.abs(v[:, :, :3]).max(axis=(1, 2))
+        out["gap_closes_mm"] = (v[:, self.beams[0], 2] - v[:, self.beams[1], 2]).max(axis=1)
         return out
 
     def swings(self):
@@ -146,28 +156,27 @@ class Front:
         return [round(float(1 / (2 * np.pi * v ** .5)), 1) for v in sorted(w)[::-1][:3]]
 
 
-def worst(post, damaged=False):
-    """Highest value of every kind over all directions, corners, ends, the foot and the leaning house, each with its case.
-    damaged: one end of one post has lost its sideways hold. Loose corners would then let the frame fall over, so only firm ones are run."""
-    g, best, slow = C["load"], {}, 1e9
-    signs = list(itertools.product((1, -1), repeat=3)); d = K["house_leans"]
-    corners = [j for j in K["corner_stiffness"] if float(j) >= 1e8] if damaged else K["corner_stiffness"]
-    for joint, ends, foot, lost in itertools.product(corners, ("hinged", "held"), (True, False), range(4) if damaged else (None,)):
-        frame = Front(post, float(joint), ends, foot, lost); slow = min(slow, frame.swings()[0])
-        for (a, b, c), lean in itertools.product(signs, itertools.product((d, -d), repeat=2)):
-            case = f"corner {float(joint):.0e}, ends {ends}, foot {'in' if foot else 'out'}{'' if lost is None else f', end {lost} lost'}, x {a * g['forward']} y {b * g['sideways']} z {c * g['up_down']} g, house leans {lean}"
-            for n, v in frame.solve((a * g["forward"], b * g["sideways"], c * g["up_down"]), lean).items():
-                if v > best.get(n, (0,))[0]: best[n] = (v, case)
-    t = min(post["t"], C["beam"]["t"]); y = post["yield"]
+def worst(post, lost=(None,)):
+    """Highest value of every kind over all signs, corners, foot angles and the middle foot, each with its case."""
+    best, slow = {}, 1e9; signs = np.array(list(itertools.product((1, -1), repeat=len(CASES))))
+    for joint, angle, foot, gone in itertools.product(K["corner_stiffness"], K["angle_stiffness"], (True, False), lost):
+        frame = Front(post, float(joint), float(angle), foot, gone); slow = min(slow, frame.swings()[0])
+        for n, v in frame.solve(signs).items():
+            i = int(np.argmax(v))
+            if v[i] > best.get(n, (0,))[0]:
+                best[n] = (float(v[i]), f"corner {float(joint):.0e}, angle {float(angle):.0e}, foot {'in' if foot else 'out'}, gone {gone}, " + " ".join(("+" if x > 0 else "-") + c for x, c in zip(signs[i], CASES)))
+    t = min(post["t"], C["beam"]["t"]); y = post["yield"]; b = K["foot_angle"]
     res = {n: dict(value=round(v, 1), case=c) for n, (v, c) in best.items()}
-    res["reserve"] = {"post": round(y / best["post"][0], 2), "beam": round(y / best["beam"][0], 2), "tube wall at a bolt": round(K["bearing_yield"] / (best["bolt_n"][0] / K["bolt"] / t), 2)}
+    leg = best["floor_bolt_pull_n"][0] * (K["floor_bolt"] - C["tube"]["a"] / 2 - b["t"]) / (b["wide"] * b["t"] ** 2 / 6)
+    res["reserve"] = {"post": round(y / best["post"][0], 2), "beam": round(y / best["beam"][0], 2), "tube wall at a bolt": round(K["bearing_yield"] / (best["bolt_n"][0] / K["bolt"] / t), 2), "foot angle": round(b["yield"] / leg, 2)}
     res["slowest_swing_hz"] = slow
     return res
 
 
 def main():
     res = {n: worst(C["tube"] | q) for n, q in K["posts"].items()}
-    res["as chosen, one end of a post without hold"] = worst(C["tube"], damaged=True)
+    res["as chosen, one floor bolt gone"] = worst(C["tube"], [("bolt", p, side) for p in (0, 1) for side in (-1, 1)])
+    res["as chosen, one post head without hold"] = worst(C["tube"], [("ceiling", 0), ("ceiling", 1)])
     lines = []
     for n, r in res.items():
         lines += [n, f"   times to yield: {r['reserve']}, slowest swing {r['slowest_swing_hz']} Hz"] + [f"   {k}: {v['value']}   ({v['case']})" for k, v in r.items() if isinstance(v, dict) and "case" in v]
