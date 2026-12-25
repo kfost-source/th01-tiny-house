@@ -105,5 +105,5 @@ def test_tanks_run_dry():
     assert D["water_tanks"]["drinking"]["fall"] == .02 and [q["into"] for q in D["used"] if q["id"] == "D8"] == ["front, grey"]
 def test_water_off_grid():
     import offgrid_water as X; r = X.main(); w = r["ways"]; assert w["today"]["lasts"] == 2.8 == w["rain, dew or shower water for the toilet only"]["lasts"]      # the shower side is full when the drinking tank is empty
-    assert w["shorter showers, less at the taps"]["ends_first"] == "toilet" and w["the same, shorter flushes, 6 L"]["lasts"] == 3.5 and all(sum(X.USE[k] for k in X.INTO if X.INTO[k] == c) == pytest.approx(D["used_l_day"][n], abs=.15) for c, n in (("grey", "front, grey"), ("kitchen", "rear, kitchen")))
+    assert r["week"]["today"]["dirty_l"] == pytest.approx(7 * r["carried_away_for_one_more_day_l"], abs=1) and r["week"]["today"]["one_bag_is_enough"]; assert w["shorter showers, less at the taps"]["ends_first"] == "toilet" and w["the same, shorter flushes, 6 L"]["lasts"] == 3.5 and all(sum(X.USE[k] for k in X.INTO if X.INTO[k] == c) == pytest.approx(D["used_l_day"][n], abs=.15) for c, n in (("grey", "front, grey"), ("kitchen", "rear, kitchen")))
 def test_smaller_tanks(): import tank_sizes as X; r = X.main(); assert r["today"]["litres"]["drinking"] == 200 and 12 < r["all about two days"]["saves_kg"] < 15 and r["one day"]["saves_kg"] > 25

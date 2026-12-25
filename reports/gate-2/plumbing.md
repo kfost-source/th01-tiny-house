@@ -45,7 +45,7 @@ Checked against layout's second version (`gate2/interior-short`, af72790, not re
 - **Open: two new frost drains empty under the sink, beside the glass door.** SAF-22 wants outlets 2 m from steps and exits, so each needs a hose under the floor, past the rear tank, to a safe point.
 - **Does the pipe over the door drain and stay warm?** On paper it falls both ways from its air inlet, 2.9%, each side to its own drain, and the test now fails if that slope is lost (CALCULATED). The air inlets stand at y under 620, behind the shelves, where there is room for them, with a drip edge. The pipes run on the room side of the door's frame, never behind the leaf's edge, open to the room, with the third frost sensor at that spot. How cold it gets there is not shown; the cold test must measure it.
 - **For the garden:** the tray's outlet at its rear end, about x 3,560, y 600.
-- **Battery notches (working place, 2026-12-25): x 4,133 to 4,823 in both long sides, taken as 400 mm deep from the outer wall and from 445 mm under the floor to 550 above it, plus 41 mm of fire wall.** That is y under about 304 and over about 1,842 inside (hand sum from `sim/battery-box/on_board.py`, df263a9, side walls of 137 mm). What of the plumbing is there:
+- **Battery notches: SUPERSEDED by the [floor battery](under-the-floor.md), kept as a record.**  x 4,133 to 4,823 in both long sides, taken as 400 mm deep from the outer wall and from 445 mm under the floor to 550 above it, plus 41 mm of fire wall.** That is y under about 304 and over about 1,842 inside (hand sum from `sim/battery-box/on_board.py`, df263a9, side walls of 137 mm). What of the plumbing is there:
 
 | Part | In the way? | Change |
 | --- | --- | --- |

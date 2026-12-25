@@ -206,5 +206,23 @@
   "toilet": 3.0,
   "lasts": 3.0
  },
+ "week": {
+  "today": {
+   "fresh_l": 500,
+   "fresh_to_bring_l": 300,
+   "dirty_l": 449,
+   "dirty_while_parked_l": 262,
+   "tote_loads": 4,
+   "one_bag_is_enough": true
+  },
+  "saver habits, 6 L flush": {
+   "fresh_l": 396,
+   "fresh_to_bring_l": 196,
+   "dirty_l": 344,
+   "dirty_while_parked_l": 157,
+   "tote_loads": 3,
+   "one_bag_is_enough": true
+  }
+ },
  "carried_away_for_one_more_day_l": 64.1
 }
