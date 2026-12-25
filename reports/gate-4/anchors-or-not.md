@@ -4,7 +4,7 @@
 
 **Question:** setting and testing six anchors takes about 138 minutes. Can calm nights do without, and what makes the other nights quicker?
 
-**Answer, one rule by the strongest gust forecast until 9 in the morning. LOWERED on 2026-12-25 to the shell study's figures after its review ([below](#shells-reviewed-limits)); still a proposal, not a rule:**
+**Answer, one rule by the strongest gust forecast until 9 in the morning. LOWERED on 2026-12-25 to the shell study's figures after its review ([below](#shells-reviewed-limits)); adopted by the coordinator as provisional limits. SAF-17 itself is unchanged:**
 
 | Forecast gust | Firm, and dry **until morning:** no rain, no dew | Firm and wet, or dew or rain expected | Soaked, soft, slick or frozen |
 | --- | --- | --- | --- |
@@ -15,6 +15,8 @@
 | **above, or thunderstorm** | nobody sleeps | nobody sleeps | nobody sleeps |
 
 **Everybody is out before a real gust of 18 m/s, not 22** (coordinator, provisional). The wind alarm wakes people at a real 15 with six straps; **without straps it must sound at 8, no longer at 12,** because on wet ground the house is good for a real 10 only. The house stands level to 1 degree in both cases: shell's reviewed figures name no steeper ground. A lawn gets dew on most nights, so for a lawn take the wet column. On asphalt "six" means rated eyes. **With a strap lost nobody stays.** So all six loops are looked at before going to bed.
+
+**So in practice nobody sleeps without anchors.** A forecast gust of 3 m/s is an almost still night, and few nights stay that calm. Whoever wants to sleep in the house needs a place with six anchors.
 
 **On the way** (agreed by the coordinator on 2026-12-25, provisional): no anchors ride in the truck; each place where the house stays has its own set, which stays there ([reusable-anchors.md](reusable-anchors.md#where-do-the-anchors-ride-they-do-not)). **So at a stop in between people sleep aboard only up to the limits without straps, 3 or 6 m/s, otherwise in a motel or with friends.** That is few nights. Until SAF-17 is changed: always elsewhere.
 
@@ -35,7 +37,42 @@ CALCULATED by the shell study, reviewed there, passed on by the coordinator on 2
 - **Six straps straight out do not hold lengthwise.** Wind on the front or rear slides the whole house on wet ground from about 21 m/s, with 1.5 kept. Shell now tries eight, the end straps turned outward by 30 degrees.
 - **One strap lost, at a real 22:** the factor is 0.98 with stiff anchors and 0.75 with anchors that give 75 mm. Where 1.5 is asked that is a real 17.8 and 15.6 m/s, if the factor counts the wind's force (to be confirmed).
 - **The slide may be 50 mm at most.** 40 cm tears off pipes, cable and steps.
-- **The coordinator left the sleeping limit at 15. This page goes lower:** a forecast of 15 with an error of 7 is a real 22, over the 18 at which everybody must be out. With 15 the wind alarm alone would have to save people, on any night whose forecast is too low.
+- **The older sleeping limit of 15 is given up** (coordinator, provisional): a forecast of 15 with an error of 7 is a real 22, over the 18 at which everybody must be out. With 15 the wind alarm alone would have to save people, on any night whose forecast is too low.
+
+## Would an alarm allow more?
+
+**Not yet.** The 7 m/s cover a wrong forecast as if nobody noticed the wind. An alarm at 8 (15 with straps) does notice. But it helps only if people are out before the gusts pass the house's limit. SIMULATED with a plain gust model, inputs ASSUMED, not reviewed (`sim/wind-alarm/alarm.py`). Without straps on wet ground, alarm at 8, limit 10; nights on which the limit is passed while people are still leaving:
+
+| How the wind rises | Out in 3 minutes | Out in 7 minutes |
+| --- | --- | --- |
+| Slowly, 2 m/s more an hour | 1% | 3% |
+| Front, 6 an hour | 8% | 19% |
+| Sharp front, 15 an hour | 27% | 70% |
+
+A thunderstorm's first gust is faster than all of these: there the alarm comes too late. Add the nights when it is not heard, not believed or broken. If it fails people on so many of the bad nights, today's risk is kept with:
+
+| Alarm fails | Margin, m/s | Without straps, wet / dry | Six straps, wet / dry |
+| --- | --- | --- | --- |
+| always (today's rule) | 7.0 | 3 / 6 | 11 / 13 |
+| 30% | 5.0 | 5 / 8 | 13 / 15 |
+| 10% | 2.6 | 7 / 10 | 15 / 17 |
+
+**Why it stays at 3, 6, 11 and 13 for now:**
+
+- **The 7 itself may be too small.** It is twice a forecast error of 3.5 m/s, for a few hours. For a whole night an error of 5 is as likely (reviewer's judgment). Then the margin needed **with** an alarm that fails 30% of the time is 7.2 m/s: all the alarm gives is already used up.
+- **Nobody has tried how fast two sleepers get out.** Three minutes is a guess, seven is not absurd.
+- **It would sound often:** on 8% of nights with a forecast of 3, on 20% with 5. With a forecast of 8 on dry ground it needs its own setting, 11, or it sounds every second night; a wrong setting is then a new danger.
+- **How often, counted by the twin thread** (branch `gate5/digital-twin` d689912c, `sim/twin/night_gusts.csv`; typical-year airport wind, one reading an hour, gust 1.86 times that, forecast error of 3.5 m/s made up; not reviewed). Nights in a year, Denver / Minneapolis / Seattle / Phoenix / Atlanta:
+
+| | Allowed by today's rule | Of these, alarm would sound | Real gust still reaches 18 |
+| --- | --- | --- | --- |
+| Six straps | 214 / 191 / 228 / 309 / 238 | 6 / 5.5 / 2.4 / 1.1 / 3.3 | 0.3 / 0.4 / 0.2 / 0.1 / 0.3 |
+| No straps | 37 / 26 / 33 / 110 / 47 | 12 / 10 / 9 / 17 / 14 | not counted |
+
+  **So without straps about every third or fourth allowed night would end outside** (Phoenix every sixth). Nobody will trust such an alarm. Six straps are the way to sleep here. Airports are windier than a sheltered place; thunderstorms, soft ground and ice are not taken out.
+- **Coupling the truck instead of leaving is no way out.** It means working outside between house and truck in rising wind, takes longer than leaving, and the truck may not stand there while people sleep.
+
+**What would change it:** five night trials, dark and unannounced, both people outside and clear within 3 minutes; two separate wind gauges that are tested every evening; forecasts compared with the own gauge over 50 nights. **Then 5, 8, 13 and 15 could be proposed,** with the alarm at 8 on wet and 11 on dry ground.
 
 ## Shell's first sums, kept as a record, replaced by the limits above
 
