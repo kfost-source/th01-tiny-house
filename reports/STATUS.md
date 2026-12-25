@@ -2,6 +2,16 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Drying the garden's air (2026-12-25)
+
+- **Chosen, provisional: no separate dryer.** The two climate units and the house's fresh-air exchanger dry together, with a better control: drying starts firmly at 53%, damp rooms are warmed to 24 °C, the exchanger draws 30 L/s more from the garden by day, garden fan 60 L/s, garden lamps full. SIMULATED: 95.2 to 99.9% of the hours at 40 to 60% humidity in five cities (95 asked). About 3 kg, 0 to 6 kWh a day more than a dryer.
+- **Fails today:** noise. On damp nights about 31 to 33 dBA at the pillow, 30 allowed. With silent nights Atlanta falls to 78% and Minneapolis to 87.5.
+- **SAF-25 stays open and matters more:** the units' fans run for many more hours, and a leak in that stream reaches 58% of the burnable limit on paper. The gas test with the fan on comes first.
+- **Waits for proof:** litres of water a real unit catches, water in the exchanger's core, the bed as a room of its own, sweating windows. With one unit dead the house gets too damp: garden lamps down the same day.
+- **Read by a separate reader:** nine findings, worked in, everything run again; the second version waits for a reader.
+- **Changed too:** the climate unit's stream touches the leak tray's lip from 31° down, 39 was given before.
+- **Files:** `reports/gate-3/garden-dryer.md` with options and number changes, `sim/moisture/air_dryer.py` and `.csv`. **Next:** food counts again with full lamps; CAD draws duct and flap; controls and plumbing take the rules. Still to be copied to the owner's computer.
+
 ## Whole house, draft 7 in FreeCAD, STEP and Blender (2026-12-25)
 
 - **Done:** frame 1.1, steps at both doors, ways out, battery guard version 2, START and BOX buttons, reset box and leak trays are drawn; no dryer. All three programs match, on the road and set up at home (two sets of files). One conflict is left: garden pipe GRW-DOS-3532 in the dosing machine's holder, the garden thread's.
@@ -18,12 +28,13 @@
 - **New weak place:** one rear strip of the battery's frame takes 29 kN, a stray jack near the rear end brings up to 41. Jack only on the painted place.
 - **Pipe guard:** three bars 8 x 40 kept; one post moves to y 470 to 510 because of frame 1.1.
 - **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg.py`, `guard_mg_run.py`, `guard_mg.yaml` (for CAD). Still to be copied to the owner's computer. **Next:** the runs there, then the rear strips.
+
 ## Refrigerant leak above the dosing machine (2026-12-25)
 
 - **Chosen to test next, safety unproven:** a small sloping tray with fans under each climate unit, about 1.5 kg more in all. If the gas is caught and takes a minute to come out, it is at most 41% of the burnable limit in the middle of the stream, 56 with one fan dead. The rear wall has room for the unit only here; R-410A is sold out at the sellers read, 7 kg heavier and tied to old stock.
 - **SAF-25 stays unmet.** All fans dead: 101% at the pump, 141 in the middle, somewhat worse than without a tray. The unit's own slow fan: up to 96, so that step is forbidden until tested. No valve opens before the smoke and gas tests.
 - **Garden front's slot of 866 cm² is enough,** 430 must stay free; the floor gap stays closed; the garden's lamps go off at 30 °C.
-- **No dryer in the first build, provisionally.** Neither the garden nor a box under the floor works. Humidity then holds in 77 to 94% of the hours with garden lamps at 60%, 95 asked; less food, still to be counted; 24 kg less.
+- **Dryer: overtaken by the section above.** Neither the garden nor a box under the floor works. Humidity then holds in 77 to 94% of the hours with garden lamps at 60%, 95 asked; less food, still to be counted; 24 kg less.
 - **Still to prove:** everything; whether the tray catches the gas, whether the unit's louvre hits it, noise (29.5 dBA of 30), the breathing limit of R-454B. A separate reader found ten mistakes, worked in, second reading still due.
 - **Files:** `reports/gate-3/gas-leak-fix.md` with the number changes, `sim/moisture/leak_tray.py`, `short_house.py`. **Next:** food at 60% lamps, CAD draws the trays, the unit's own drawing, then a mock-up.
 
