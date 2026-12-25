@@ -90,7 +90,7 @@ Program and drawing; the rules exist.
 | Shell | Windows | What the side rails of the sun rollers at garden window and skylight are screwed to: a solid glass-fibre strip in the hole's side edges (Windows' proposal) or the window's frame. Until then not out above 10 m/s | ICD-09 |
 | Layout | Air | The plan must confirm the preheater over the bath, box x 20 to 312, y 1,160 to 1,452: 13 mm free above it and 0.3 m to the next bend are not shown | ICD-09 |
 | Climate | Air, Interior | A second bed fan: place and weight, if there is one. Air has one | ICD-09 |
-| Shell | Garden, Plumbing | **The two long floor plates run once** (6 mm, 27 kg, or 8 mm, 36): four spots near or over 5.3 kN; do middles of bolt groups or nearest bolts count; loads along the floor | ICD-09 |
+| Shell | Garden, Plumbing | **The two long floor plates run once** (6 mm, 27 kg, or 8 mm, 36): two spots over 5.3 kN; do middles of bolt groups or nearest bolts count (then seven groups pass 8.0, up to 10.2); loads along the floor | ICD-09 |
 | Garden | Interior, Layout | Dosing machine: diagonal tube for the road and corner joint of three pins drawn; y 600 to 680 free at its feet, where bench, table and can stand on the road | ICD-01 |
 | Controls, Electrical | Garden | **DEC-057:** the 33 L check goes, 45 L free in the waste tank before cleaning comes in; float at 9 L stops P-501; float at 13 L and a switch under the can shut the hose's valve and cut the 24 V, with hand reset and lamp. The relay is on no wiring plan, no valve is chosen | ICD-07 |
 | Plumbing | Garden, Shell | Yes or no to the new places: tank ties x 2,270, 2,725, 3,055, long tanks' rings x 1,700 and 1,900, vessels y 355 and 680. How the long tanks are held at the wall side; stops of the narrow one | ICD-09 |
@@ -98,8 +98,10 @@ Program and drawing; the rules exist.
 | Controls | Network, Layout | Yes or no to the control cabinet's place in plan 5, over the cleaning cupboard, z 1,995 to 2,440; a place for the alarm panel by the entrance door | ICD-07 |
 | Shell | Electrical, Interior | A value for one continuous plate behind power bay, kitchen, hob, fridge and food drawers | ICD-09 |
 | Layout | Pack, Gas | Plan 5 draws the gas pipes at x 4,840 to 4,920, y 110 to 320; DEC-055 has them at x 4,960 and 5,095 | ICD-14 |
-| Garden | Plumbing, Shell, Layout | **Long floor plate 2 lies over the rear tank's drain at x 3,800, y 400;** plate 1's step must move from x 2,273 to 2,233, because plan 5 moved the wheels 40 mm forward | ICD-09 |
-| Layout | Garden, Shell | **The front load ring at x 2,455, y 880 lies in the gap between both long floor plates** and touches both: move it to y 1,010 or more, or bolt it to one of them | ICD-09 |
+| Garden | Plumbing, Shell, Layout | **Long floor plate 2 lies over the rear tank's drain at x 3,800, y 400:** a hole or notch, not a shorter plate; plate 1's step must move from x 2,273 to 2,233, because plan 5 moved the wheels 40 mm forward | ICD-09 |
+| Layout | Garden, Shell | **The front load ring at x 2,455, y 880 lies in the gap between both long floor plates** and touches both: move it to y 1,090 or more. And draw the straps: slanted, a ring may get 3.3 to 4.6 kN | ICD-09 |
+| Plumbing, Layout | Shell | **The catch tank under the stairs needs a shelf or a foot at its free corner:** on two walls alone it asks 8.4 kN full; is it empty on the road? | ICD-09 |
+| Windows, Interior | Shell | Points for the bed door's post and hinges, y 2,106 to 2,146 | ICD-09 |
 | Layout, Garden | Plumbing | Garden tray's floor hole: plan 5 has x 4,250, Garden asks for about 4,200; the can x 4,300 to 4,640 against 4,250 to 4,590 | ICD-01 |
 | Layout, Interior | Shell | The eye rinse, 27 kg, hangs in front of the window with nothing behind it | ICD-09 |
 | Shell | Anchors | Bed ladder: 2.4 kN on a lower bolt if the foot slides, 1.9 allowed; the plate of 240 x 250 being run. Is shear in the bath's 1.55 kN | ICD-09 |
