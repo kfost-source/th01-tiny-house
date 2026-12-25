@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- One hour of look-ups in the unread standards, 25 questions with what we do for each answer (`reports/gate-3/look-ups.md`).
 - Which unread standards to read or buy, ranked, with prices and free readers (`reports/gate-3/standards-to-read.md`).
 - What published rules ask of a 30 kWh battery on a towable home, and our two places against them (`reports/gate-3/battery-rules.md`).
 - Compliance matrix: 14 new lines and a result for each of the 57 rules; the ten gaps before registration, insurance or inspection (`reports/gate-3/compliance-status.md`).

@@ -172,7 +172,8 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 
 - **Result:** NFPA 1192, the electrical code, NFPA 855 and the UL papers can be read free with a reader account, by public reports. Only the RV battery rule, ANSI/RVIA DC 2025, has to be bought; its price is not shown.
 - **Next:** the owner says yes or no to accounts and to that one paper. Nothing bought or opened.
-- **Files:** `reports/gate-3/standards-to-read.md`.
+- **Ready:** 25 look-ups for one hour at the screen, `reports/gate-3/look-ups.md`. The code council bars programs from its texts, so a person reads those.
+- **Files:** `reports/gate-3/standards-to-read.md`, `reports/gate-3/look-ups.md`.
 
 ## Rules for the battery's place (2026-12-25)
 

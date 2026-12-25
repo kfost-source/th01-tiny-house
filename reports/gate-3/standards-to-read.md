@@ -4,7 +4,7 @@
 
 ## Result
 
-**Almost everything we need can be read free, once a person opens free reader accounts.** NFPA and UL ask for an account; the building codes are reported to need none. Those texts can be read on screen, not printed or copied out. **One paper has to be bought: ANSI/RVIA DC 2025, the RV rule for our 48 V system.** Its price is only shown after signing in; its forerunner cost $45 in 2021 by a forum post.
+**Almost everything we need can be read free, once a person opens free reader accounts.** NFPA and UL ask for an account; the building codes are reported to need none, but only a person may read them there, not a program. Those texts can be read on screen, not printed or copied out. **One paper has to be bought: ANSI/RVIA DC 2025, the RV rule for our 48 V system.** Its price is only shown after signing in; its forerunner cost $45 in 2021 by a forum post.
 
 So the order is: read free first, buy one paper, then see what is left.
 
@@ -19,7 +19,7 @@ So the order is: read free first, buy one paper, then see what is left.
 | **1** | **NFPA 1192, 2026,** recreational vehicles | [$125](https://my.rvia.org/NC__Product?id=a1B41000003jdmGEAQ), RV association; [$165](https://www.fire-police-ems.com/NFPA1192-2026.shtml), shop | **Yes, with a free account** (below) | The most: ways out (CM-28, 40, 57), heater exhaust and its listing (CM-44, 45), alarms (CM-46), glass (CM-52), inside surface (CM-24), gooseneck coupler (CM-34), rows CM-05 and 06. Gap 5 | **1, legal path; 3** |
 | **2** | **NEC, NFPA 70, 2026:** articles 551, 690, 706 | [$170](https://shop.iccsafe.org/nfpa-70r-national-electrical-coder-necr-2026-edition.html), code council's shop | **Yes, with a free account** ([how](https://blog.heatspring.com/the-2026-national-electrical-code-is-now-available-online-for-free/)) | Whether a 48 V system falls under article 551, and whether 690 and 706 reach into an RV (CM-08, 09); solar shut-off, earth fault. Gap 10 | **3,** electrical |
 | **3** | **NFPA 855, 2026,** chapter 15, homes | [$217](https://store.accuristech.com/standards/nfpa-fire-855?product_id=3040506), shop | **Yes, with a free account** | Battery distances for homes, and whether movable systems count (CM-47). Guidance for us | 3, battery place |
-| **4** | **IRC R328 and IFC 1207, 2024,** homes and fire code | not needed | **Yes, reported without an account** ([list](https://www.thebuildingcodeforum.com/forum/threads/free-official-code-access-%E2%80%94-icc-nfpa-nec-ada-standards.39587/)) | Word for word: the 914 mm, the exception, the 3.05 m for carts; also the tiny house appendix (CM-11) and foam (CM-26). Our page reader could not open the site; a person's browser should | 3, battery place |
+| **4** | **IRC R328 and IFC 1207, 2024,** homes and fire code | not needed | **For a person, reported without an account** ([list](https://www.thebuildingcodeforum.com/forum/threads/free-official-code-access-%E2%80%94-icc-nfpa-nec-ada-standards.39587/)) | Word for word: the 914 mm, the exception, the 3.05 m for carts; also the tiny house appendix (CM-11) and foam (CM-26). The code council says its texts are [not for AI programs](https://codes.iccsafe.org/llms.txt), and its [terms](https://iccsafe.org/about/terms-of-use/) forbid robots. So we stopped there. States and cities that made it law publish parts of it | 3, battery place |
 | **5** | **UL 9540A, 9540 and 1973,** batteries | not shown | **Yes, with a free account** ([UL](https://ulse.org/wp-content/uploads/2025/05/UL_Standards__Engagement_Digital_View_Functionality_Overview.pdf)) | What the battery maker's fire test proves, for which position, and whether shaking is tested | 3, battery choice |
 | **6** | **ANSI/RVIA DC, 2025,** 48 V and lithium in RVs | **Not shown.** [Behind a sign-in](https://account.rvia.org/store?id=c7e428ad-5d7c-f111-9b47-6045bd7fab33). Forerunner [$45](https://www.escapeforum.org/forums/f38/dc-electrical-safety-standards-updates-19798.html) in 2021 | **No free way found** | Listing, place, enclosure and fuses of the battery (CM-10, 47). **Of the papers to be bought it is the most useful** | **3,** battery and electrical |
 | **7** | **UL 60335-2-40,** climate units, and **UL 307A,** oil heaters in RVs | not shown | **Yes, with a UL account** | Refrigerant limits (CM-56, gap 8); what the heater's RV listing covers (CM-45, gap 9) | 3, climate |
@@ -37,7 +37,7 @@ Washington State's plan check for RVs names exactly three papers: NFPA 1192 2026
 ## Limits of the free readers
 
 - On screen only: no print, download or copied text ([report](https://practicetestgeeks.com/nfpa/nfpa-org-free-access), a third party). So a person reads and we note the numbers in our own words. **We may not put the text in the open repository.**
-- A thread cannot sign in for Kurt. Someone has to sit at the screen. We would hand over a list of clauses to look up, so that it takes one sitting a paper.
+- A thread cannot sign in for Kurt. Someone has to sit at the screen. The list is ready: [25 look-ups for one hour](look-ups.md).
 - Each site's own terms must be read before an account is opened; we did not see them.
 - Reading a rule does not make the house meet it. An inspector still has to say so.
 
@@ -47,4 +47,4 @@ Washington State's plan check for RVs names exactly three papers: NFPA 1192 2026
 - The RV association's shop has moved; its two prices came from the old address and may have changed.
 - Whether these papers settle a question is known only after reading. NFPA 1192's committee gave no lithium rules in 2024, so number 1 may say little on the battery.
 - NSF/ANSI 350, the ASSE valve standards and NFPA 275 are left out: no open decision hangs on them now.
-- One author; not reviewed separately. It decides no safety, weight, power or water figure.
+- Checked by one separate reviewer together with the battery rules and the look-ups. The prices of $125, 170 and 217 were confirmed, the others not checked again.
