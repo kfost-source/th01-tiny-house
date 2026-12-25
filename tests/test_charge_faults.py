@@ -81,4 +81,4 @@ def test_text_and_report_are_up_to_date():
     for g, (n, bad, pairs, bad2) in rows.items():
         q = [cf.verdict(cf.frost(g, x)) for x in cf.pairs(g)]
         assert (int(n), int(bad), int(pairs), int(bad2)) == (len(cf.singles(g)), sum(cf.verdict(cf.frost(g, (f,))) != "PASS" for f in cf.singles(g)), len(q), sum(x != "PASS" for x in q)), g
-    assert len(REPORT.splitlines()) <= 115
+    assert len(REPORT.splitlines()) <= 120

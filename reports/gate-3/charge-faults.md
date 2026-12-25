@@ -1,8 +1,8 @@
 # SAF-02: what charges a frozen battery, what overheats it, and what happens when the packs switch off in the sun
 
-2026-12-25. Desk study by one author, not reviewed. Logic and hand sums; no part was bought, tested or measured.
+2026-12-25. Desk study; one separate review, 8 findings, acted on, corrections not reviewed again. Logic and hand sums; no part was bought, tested or measured.
 
-**Result: SAF-02 is not met by any design we have.** In both drafts one stuck part lets a frozen battery charge, down to -5 °C, and nobody notices. No design holds the bus voltage in the first milliseconds after the packs switch off, even with every part healthy. A warmer that sticks on takes the battery box past 45 °C, and the packs' own electronics act only at 70 °C. **A change with 17 more parts in the charging circuit passes every single fault on paper.** Three things stay open even then: both probes fooled together, packs of one half charging each other, and a voltage clamp that nobody has found as a product.
+**Result: SAF-02 is not met by any design we have.** In both drafts one stuck part lets a frozen battery charge, down to -5 °C, and nobody notices. No design holds the bus voltage in the first milliseconds after the packs switch off, even with every part healthy. A warmer that sticks on takes the battery box past 45 °C, and the packs' own electronics act only at 70 °C. **A change with 17 more parts passes every single fault in our list, on paper, if the probes follow the coldest cell and a fast enough voltage clamp exists.** Neither is shown. Packs of one half charging each other stays open, and the change can leave the house without power in frost.
 
 Run it: `python sim/safety/charge_faults.py`. Every row is in [charge_faults.txt](../../sim/safety/charge_faults.txt), every assumption in `charge_faults.yaml`. Facts come from **S** = `gate1/solar-safety` at fe89c14, **C** = `gate1/controls` at 4b0e56b, both unmerged drafts, and **M** = this branch at a7e6fe8.
 
@@ -11,13 +11,13 @@ Run it: `python sim/safety/charge_faults.py`. Every row is in [charge_faults.txt
 | Source | Half | Stop in frost and on over-voltage today (S) |
 | --- | --- | --- |
 | Solar controllers: roof and ground (S1) or one MidNite Classic (S2) | A, B | S1: their stop input. S2: stop input and a solar contactor, on the same loop |
-| Inverter-charger, from shore, generator or the truck's outlet; one inlet for all | A, B | Its remote input. **That switches off that half's 120 V too** (SOURCED, [forum](https://communityarchive.victronenergy.com/questions/22191/simple-mechanical-on-off-remote-switch-for-multipl.html); the manual chapter read does not say) |
+| Inverter-charger, from shore, generator or the truck's outlet; one inlet for all | A, B | Its remote input. **That switches off that half's 120 V too** (SOURCED, [forum](https://communityarchive.victronenergy.com/questions/22191/simple-mechanical-on-off-remote-switch-for-multipl.html); the manual chapter read does not say). **UNKNOWN:** on the same page two owners of 120 V units say that with all contacts open theirs starts again every 10 s and charges. Then S1 and S2 charge frozen cells from shore **with no fault at all**. Needs a bench test |
 | Truck lead, 12 to 48 V charger | A | Its stop input |
 | The other half's chargers, with the tie closed by hand | both | The thermostat of the **wrong** half |
 | Neighbour packs, when one comes back at another charge | both | Nothing of ours |
 | Power pushed back through the inverter from its 120 V side | both | Nothing of ours. Victron says surplus on that side [charges the battery](https://www.victronenergy.com/live/ac_coupling:start?do=export_pdf) (SOURCED) |
 
-**The sensors:** one thermostat per half opens below 3 °C, on a probe "not part of the battery". One voltage relay per half has no setting. Neither has a type, place or wiring drawing. We ASSUMED one loop relay per half that carries both signals to every machine. Behind them stands the pack: it refuses charge below **-5 °C** and allows it again above 0 (SOURCED, [EG4 guide](https://eg4electronics.com/wp-content/uploads/2024/06/EG4-LifePower4-Troubleshooting-Maintenance-Guide.pdf)), while the maker's [sheet](https://eg4electronics.com/wp-content/uploads/2024/06/EG4-LifePower4-Spec-Sheet.pdf) says charge from 0 to 45 °C.
+**The sensors:** one thermostat per half opens below 3 °C, on a probe "not part of the battery". One voltage relay per half has no setting. Neither has a type, place or wiring drawing. We ASSUMED one loop relay per half that carries both signals to every machine. Behind them stands the pack: it refuses charge below **-5 °C** and allows it again above 0 (SOURCED, [EG4 guide](https://eg4electronics.com/wp-content/uploads/2024/06/EG4-LifePower4-Troubleshooting-Maintenance-Guide.pdf)), while the same guide says 0 °C in another place; we use the worse figure. The maker's [sheet](https://eg4electronics.com/wp-content/uploads/2024/06/EG4-LifePower4-Spec-Sheet.pdf) says charge from 0 to 45 °C.
 
 ## Frost: every single fault, and every fault behind a hidden one
 
@@ -41,7 +41,8 @@ CALCULATED by the script. A probe in a wrong place reads 5 K too warm (ASSUMED).
 | Probe wire broken, contact stuck open, loop wire cut, machine dead | passes | passes | 3 °C | Charging stops | Yes, no charge |
 | Pack's cut-off does not act | passes | passes | 3 °C | Our thermostat | **Nobody; the next fault has no floor** |
 
-- **A cut wire means "on" for the Victron solar controllers:** input open is on, input tied to minus is off (SOURCED, [manual](https://www.victronenergy.com/media/pg/Manual_SmartSolar_MPPT_150-35__150-45/en/configuration-and-settings.html)). The Classic on Logic Input 2 rests when its wire is cut, on Logic Input 1 it charges (SOURCED, [manual](https://cdn.shopify.com/s/files/1/0079/6003/5417/files/classic_manual_Rev_1933E.pdf)). S is right about this.
+- **Our S1 and S2 counts trust the inverter's stop,** so they are too low if the owners' reports hold for the 48 V unit.
+- **A cut wire means "on" at the controller's own pin for the Victron solar controllers:** input open is on, input tied to minus is off (SOURCED, [manual](https://www.victronenergy.com/media/pg/Manual_SmartSolar_MPPT_150-35__150-45/en/configuration-and-settings.html)). The Classic on Logic Input 2 rests when its wire is cut, on Logic Input 1 it charges (SOURCED, [manual](https://cdn.shopify.com/s/files/1/0079/6003/5417/files/classic_manual_Rev_1933E.pdf)). S is right about this. Victron's own input cable is said to turn the charger off when its input side is cut; a cut between cable and controller still means on.
 - **With the tie closed, S1 and S2 fail with no fault at all** if the locked-off half reads 5 K warmer (ASSUMED), because its chargers listen to its own thermostat.
 - A **heat fuse** plays no part in frost: it opens when hot. SAF-02 names it as the second cut-out for frost charging too; that cannot work.
 - **The controls' simulated house proves nothing here.** It bridges the charge thermostat in 54 situations and reports no frozen charging, but it has one thermostat for both halves, no pack cut-off, and healthy software that also stops charging.
@@ -71,7 +72,7 @@ CALCULATED, one temperature for the whole box, 20 mm of foam. A spot under the w
 | Stuck on | Outdoors 5 °C | 20 °C | 38 °C, Phoenix July day | 50 °C for days |
 | --- | --- | --- | --- | --- |
 | Battery box, 90 W: end; time to 45 / 60 °C | 38 °C; never | 52 °C; 28 h / never | **69 °C; at once / 23 h** | 80 °C; already / 4 h |
-| Battery box, 480 W, all that the 10 A fuse of W14 lets through | 141 °C; 6 / 10 h | 155 °C; 3 / 6 h | 172 °C; at once / 3 h | 183 °C; already / 1 h |
+| Battery box, 480 W: 10 A at 48 V (568 W at 56.8 V: about 195 °C at 38 °C outdoors) | 141 °C; 6 / 10 h | 155 °C; 3 / 6 h | 172 °C; at once / 3 h | 183 °C; already / 1 h |
 | Grey tank, 50 W, full (empty) | 25 °C; never | 38 °C; never | 54 °C; 35 (2) h / never | 65 °C; already / 69 (3) h |
 | Pipe, 10 W/m (ASSUMED, no design) | 50 °C; 3 h / never | 65 °C; 1 / 3 h | 83 °C; 0.2 / 1 h | 95 °C; already / 0.3 h |
 
@@ -79,18 +80,20 @@ CALCULATED, one temperature for the whole box, 20 mm of foam. A spot under the w
 - **A heat fuse alone also fails for the battery.** The lowest one found opens at [66 °C](https://www.digikey.com/en/products/detail/cantherm/SDF-DF066S/1014752) (SOURCED). A hand-reset cut-out at about 40 °C is needed between the two.
 - **The box is near 45 °C in a Phoenix July with no warmer at all,** and at 56 °C if 50 °C lasted for days, from 30 W of its own heat (M). SAF-02's hot limit needs its own study.
 
-## The smallest change that passes every single fault (proposal, not adopted)
+## A change that passes every single fault in the list (proposal, not adopted)
 
 Per half, on top of S2. The script takes away each part of points 1 to 4 and the voltage relay in turn: other single faults then fail. Points 5 and 6 are not in that check.
 
 1. **A second thermostat of another kind,** with its own probe, relay and wires: loop 2. One could be electronic, the other a sealed bimetal or gas-filled switch. Set both at about 4 °C, so that a 1 K error still holds 3 °C, and the warmers higher, about 8 °C (ASSUMED).
 2. **Two different stops for each source.** Solar: loop 1 opens the solar contactor, loop 2 the controller's input. Inverter: two small two-pole contactors in its shore feed, one per loop, so the 120 V keeps running from the battery. Truck: loop 1 opens a relay in the 12 V lead, loop 2 the charger's input.
 3. **Two contacts on the key switch,** one per loop, so that a locked-off half's chargers are dead.
-4. **Two fast voltage clamps** on each bus: an electronic switch with a resistor, each with its fuse, no software. Set at 62 V, at most 0.69 ohm, faster than 0.5 ms, about 280 J (CALCULATED). **No product looked for or found.** An ordinary surge arrester is not expected to hold 60 V and also stop below 66 V (judgement).
+4. **Two fast voltage clamps** on each bus: an electronic switch with a resistor, each with its fuse, no software. Set at 62 V, at most 0.69 ohm, about 280 J (CALCULATED). **It must act within 0.2 ms:** from 62 to 66 V takes 0.22 ms at 5 mF and 90 A; at 0.5 ms the bus reaches 71 V. The script takes a working clamp for granted. One that sticks on burns 4.7 kW, so its fuse must blow at 82 A yet pass a 90 A pulse; not solved. **No product looked for or found.** An ordinary surge arrester is not expected to hold 60 V and also stop below 66 V (judgement).
 5. **Voltage relay at about 58.5 V** (ASSUMED): above 56.8, below the packs' 60.0. The red switch stops the chargers first and opens the battery a moment later.
 6. **Each warmer:** thermostat, hand-reset cut-out at about 40 °C on the pack side, heat fuse on the warmer itself, a summer switch, and a warmer so small that it cannot cook the box.
 
-**What stays open:** both probes too warm together, for example the case warms first while the core is frozen, gives charge at -2 °C. The rule wants a sensor on the coldest **cell**, but that means opening the pack; ours can sit only on the case. A long wait and a higher restart point, proven in a cold chamber, may close it. Packs of one half that differ in charge need a rule: in frost nobody switches one back on. A change-over switch that by its build cannot join both sides, and no generator on a socket, close the way back through the inverter.
+**New dangers of this change:** its two contactors cut shore power from the inverter in frost, so the house lives on the battery: about 5.4 h at half A's worst load of 2.2 kW (CALCULATED by the reviewer). Then it is flat, frozen, without warmers and cannot be charged. One thermostat stuck open does the same and still counts as a pass here. Switching the solar contactor off under load, up to 122 V direct current, is not worked out.
+
+**What stays open:** the case warms first while the core is frozen. That needs no broken part, only a warmer, and gives charge at -2 °C. The guarded button for starting from flat feeds the loops from shore or truck; it is not in the table. The rule wants a sensor on the coldest **cell**, but that means opening the pack; ours can sit only on the case. A long wait and a higher restart point, proven in a cold chamber, may close it. Packs of one half that differ in charge need a rule: in frost nobody switches one back on. A change-over switch that by its build cannot join both sides, and no generator on a socket, close the way back through the inverter.
 
 ## Testing each cut-out, one person, 5 minutes each (ASSUMED, never timed)
 

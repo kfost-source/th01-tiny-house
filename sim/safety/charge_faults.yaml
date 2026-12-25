@@ -48,7 +48,7 @@ kinds:
     stop wire cut:           {does: always, hidden: false, seen: "no power from it"}
     stop wire touches plus:  {does: never,  hidden: true,  seen: nobody}
     input set to Logic Input 1: {does: never, hidden: true, seen: "nobody; set wrong once, it charges when it should rest"}
-  input_inverter:            # remote contact open = whole machine off, the 120 V too (SOURCED, forum answer; the manual does not say it)
+  input_inverter:            # remote contact open = whole machine off, the 120 V too (forum answer; UNKNOWN for our 48 V unit: two owners of 120 V units report on the same page that it restarts and charges; needs a bench test)
     machine ignores its stop input: {does: lies, hidden: true, seen: nobody}
     machine dead:            {does: always, hidden: false, seen: "120 V of that half is gone"}
     stop wire cut:           {does: always, hidden: false, seen: "120 V of that half is gone"}
