@@ -23,7 +23,7 @@ Every line needs a written answer first.
 | Battery ring, cross tubes, guard, fire floor and gas pipes have a sheet and positions, no released drawing. Not shown: the guard under a jack, a side crash on the rail's web, heat round the fire floor through the rails | reports/gate-3/floor-pack.md | battery, road and trailer studies | P6 |
 | The axles may stand at most 30 mm from their drawn place. The weight estimate must be surer than that before the build starts | sim/floor-pack/dec-055.yaml | trailer engineer and weight | P6 |
 | Plates for bolts cannot be added to a finished panel. 18 things ask more than their plate carries, 22 plates meet something, 9 have no place, and gas pipes, entry steps and outdoor unit no plate | interfaces/fixing-points.md | all owners | P5 |
-| The four holes for the battery leads have no place | interfaces/ICD-14-floor-battery.md | electrical and shell | P6 |
+| To be checked in CAD: each battery on its cradle drops out between the axle tubes; the fire floor gets in from above past the rails' upper edges; 43 mm behind the rear cross tube are enough for the ring's bolts | manufacturing/plan.yaml, F1, T3 and R3 | CAD | P6 |
 | The bed's smoke door leaves 453 mm of stair width; nobody has climbed past it | reports/gate-3/bed-smoke-door.md | layout | P6 |
 | Wall fixings for gas pipes and entry steps are not drawn, and they cannot be added to a finished wall | manufacturing/plan.yaml, S2 | CAD and shell | P6 |
 | Indoor climate units: troughs and closed boxes are both given up; places over fixed furniture and a gas test are open | SAF-25 | climate and layout | P6 |

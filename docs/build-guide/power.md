@@ -24,10 +24,10 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 1. Run 48 V, 24 V, 120 V and signal cables in separate surface ducts. **Do not cut channels into the panels.**
 2. Keep the two halves of the system on different sides.
 3. Keep every cable out of the raised floor and 500 mm from the step corner.
-4. Plus and minus of each battery half go in two separate insulating pipes from the power bay down, never beside a gas pipe. **They pass the house floor outside the battery's place, never through the fire floor,** each in a gas-tight steel sleeve with a seal that swells in heat. Capped until step E6.
+4. Plus and minus of each battery half go in two separate insulating pipes from the power bay down, never beside a gas pipe. **They pass the house floor under the power bay, x 2,270 to 2,470 mm, ahead of the fire floor, never through the fire floor,** each in a gas-tight steel sleeve with a seal that swells in heat. Capped until step E6.
 5. Label both ends. Take photographs with a ruler.
 
->! **NOT DRAWN YET:** The place of the four lead holes; sleeves and seals.
+>! **NOT DRAWN YET:** Sleeves and seals of the lead holes.
 
 >i Everything for the bed comes up behind the stairs.
 
@@ -46,23 +46,24 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 >!! Short circuit of a battery: burns and flying metal. Batteries of 95 kg.
 
 * [Fuses, service plugs, control boxes Master LV, sensors and covers for the two batteries]{Qty: Some}
-* [Welded steel ring for the two batteries, with end plates]{Qty: 1}
+* [Steel cradles that carry one battery each: two end angles, two bearers]{Qty: 2}
 * [MG Energy Systems RS230, 48 V]{Qty: 2}
 * [Common hand tools]{Qty: 1, Cat: tool}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 * [24 V bench supply with current limit]{Qty: 1, Cat: tool}
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 
-1. Try the welded ring on the bench with a wooden dummy of each battery, 653 x 389 x 288 mm, **with its plugs and its gas flange,** because the end plates stand close against both ends: side by side, long side along the road, 100 mm apart. That gap stays empty. **No closed tray, no board or blanket round the battery.**
-2. At each battery's front end, where its plugs are: its own fuse in a tight case, able to break 10 kA at 58 V, a service plug and a cover for the plugs. The rear end belongs to the gas outlet.
-3. Join each battery on the bench to its control box, with a fused, limited supply. Try the frost and heat locks. The setting "performance" stays off.
-4. Weigh ring and batteries and compare with the weight list.
+1. Make a wooden dummy of each battery, 653 x 389 x 288 mm, **with its plugs and its gas flange,** for step R3.
+2. **Bolt each battery to its own cradle here on the bench,** two end angles and two bearers, at the maker's four brackets with M8 at 20 Nm. Under the house no tool reaches them. Whatever is fitted to the gas outlet now stands out 35 mm at most, or it hits the rear axle tube on the way up. **No closed tray, no board or blanket round the battery.**
+3. At each battery's front end, where its plugs are: its own fuse in a tight case, able to break 10 kA at 58 V, a service plug and a cover for the plugs. The rear end belongs to the gas outlet.
+4. Join each battery on the bench to its control box, with a fused, limited supply. Try the frost and heat locks. The setting "performance" stays off.
+5. Weigh cradles and batteries and compare with the weight list.
 
->! **NOT DRAWN YET:** Plug covers, fuse case, and how a hand reaches the fuse past the guard. The control box's own manual could not be read.
+>! **NOT DRAWN YET:** **The cradle.** Plug covers, fuse case, and how a hand reaches the fuse past the guard. The control box's own manual could not be read.
 
->i **Working design, nothing bought: two MG RS230 in one place, 23.6 kWh together, about 508 kg with everything.** Its manual asks for a dry place; we assume that a splash cover is enough, the maker has not said so. It has no US listing, and the two stand closer than the 3 ft that US home rules name. Both count as one fire. **Nobody sleeps aboard with this battery until a fire engineer has said so in writing. Order nothing before that, the maker's drawing, its written yes to a towed house, its fire report and a released drawing.**
+>i **Working design, nothing bought: two MG RS230 in one place, 23.6 kWh together, about 515 kg with everything.** Its manual asks for a dry place; we assume that a splash cover is enough, the maker has not said so. It has no US listing, and the two stand closer than the 3 ft that US home rules name. Both count as one fire. **Nobody sleeps aboard with this battery until a fire engineer has said so in writing. Order nothing before that, the maker's drawing, its written yes to a towed house, its fire report and a released drawing.**
 
-**Hold point:** Frost lock, heat lock, fit in the ring. **Limit:** No charging below 3 °C or from 44 °C on, with any one part stuck and no computer. Voltage peak 3 V or more below the lowest rating. The design does not pass all of this yet. (Source: SAF-02, reports/gate-3/charge-faults.md, reports/gate-3/floor-pack.md)
+**Hold point:** Frost lock, heat lock, brackets on the cradle. **Limit:** No charging below 3 °C or from 44 °C on, with any one part stuck and no computer. Voltage peak 3 V or more below the lowest rating. The design does not pass all of this yet. (Source: SAF-02, reports/gate-3/charge-faults.md, reports/gate-3/floor-pack.md)
 
 ## E3. Fit out the power bay {pagestep}
 
@@ -94,31 +95,32 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 
 **Time:** 26 person-hours (14 to 45), a guess. **People:** 2. **Skill:** experienced hobby builder.
 
-**First finish:** S10.
+**First finish:** T4.
 
 >! **Licensed person:** fire engineer. See [who must do what](licensed.md).
 
->!! Working under the house on stands. Sheet of over 20 kg falls. Dust of the boards.
+>!! Sheet of over 20 kg falls. Dust of the boards.
 
 * [Fire floor over the battery, also its roof]{Qty: 1}
 * [Common hand tools]{Qty: 1, Cat: tool}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
-* [Four bottle jacks, 5 t each, and a trolley jack]{Qty: 1, Cat: tool}
+* [Gantry or two chain hoists, 1,000 kg, with a rated spreader beam]{Qty: 1, Cat: tool}
 * [P100 mask, sleeves and goggles for cutting glass fibre]{Qty: 1, Cat: tool}
 
-1. Photograph every bolt of step S3 between floor and frame over x 2,584 to 3,732 mm, with its mark. **From now on they are blind: nobody sees or tightens them again.**
-2. Hang the fire floor on the rails from below, rail to rail and from cross tube to cross tube, in one piece: steel sheet, two boards of 20 mm with staggered joints, steel sheet. **10 mm of open air stay above it, and it touches the house floor nowhere, also when it shakes.** No screw goes through it.
-3. **It is also the battery's roof.** Its upper sheet has no joint and turned-down edges, so that water from a broken tank runs past the batteries and their plugs. **Try the finished sheet with water on trestles, before it is lifted:** above it there are only 10 mm once it hangs. After that run a hose into the open end and look from below.
+1. **From above, after the battery ring and before the house floor:** the two cross tubes and the ring close the way from below.
+2. Lay it from cross tube to cross tube and rail to rail, x 2,584 to 3,732 mm, in one piece: steel sheet, two boards of 20 mm with staggered joints, steel sheet. **10 mm of open air stay above it, and it touches the house floor nowhere, also when it shakes.** No hole and no screw goes through it over a battery.
+3. **It is also the battery's roof.** Its upper sheet has no joint and turned-down edges, so that water from a broken tank runs past the batteries and their plugs. **Pour water on it now, and look from below:** later nobody gets there.
 4. Hold it down as well: burning gas below can push it up.
 5. Close the gap towards the front door with a steel angle. Put mesh and a strip that swells in heat along the two long sides.
+6. Cover it until the house floor comes, and keep rain and glue off it.
 
->! **NOT DRAWN YET:** A layer sketch exists. Not drawn: hangers, hold-downs, the watertight sheet with its edges, the swelling strip (no product chosen).
+>! **NOT DRAWN YET:** A layer sketch exists. Not drawn: how the sheet gets past the rails' upper edges, hangers, hold-downs, the watertight sheet with its edges, the swelling strip (no product chosen).
 
->i 41 mm thick, about 34 kg. No cable or pipe passes it. By hand sum it holds 39 minutes at 800 °C, but in some cases its underside gets hotter than 1,000 °C, where the sum ends. **No minutes are promised.** **The aluminium rails end beside it and are a way round it for heat: not solved.** Nothing was burned.
+>i 41 mm thick, about 34 kg. No cable or pipe passes it. **The house floor's plates above it are blind from step S3 on: nobody sees or tightens anything there again.** By hand sum it holds 39 minutes at 800 °C, but in some cases its underside gets hotter than 1,000 °C, where the sum ends. **No minutes are promised.** The aluminium rails end beside it and are a way round it for heat: not solved. Nothing was burned.
 
-**Hold point:** Layers, joints, air gap, water test, before tanks and battery hide them. **Limit:** Two boards, no joint over a joint, 10 mm of air within 2 mm (ASSUMED), no hole at all. Not a drop below it. Every floor bolt photographed. (Source: sim/floor-pack/dec-055.yaml, reports/gate-3/floor-pack.md, reports/gate-3/before-the-build.md)
+**Hold point:** Layers, joints, air gap, water test, before the house floor hides them. **Limit:** Two boards, no joint over a joint, 10 mm of air within 2 mm to the house floor's drawn underside (ASSUMED), no hole over a battery. Not a drop below it. (Source: sim/floor-pack/dec-055.yaml, reports/gate-3/floor-pack.md, reports/gate-3/before-the-build.md)
 
-**Before it is covered:** **STOP 1d**, fire engineer. Fire floor over the battery: layers, joints, air gap, water test; the floor bolts above it by photograph. Hidden by W1, R3.
+**Before it is covered:** **STOP 1d**, fire engineer. Fire floor over the battery: layers, joints, air gap, water test from above. Hidden by S3.
 
 ## E11. First high-voltage test, no supply on {pagestep}
 
@@ -257,8 +259,8 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 2. Remove rings and watches. Insulated tools only. A second person stands by the red switch.
 3. **From here until the house is outdoors (step R9) a duct leads both gas pipes out of the hall.**
 4. The house still stands on its signed stands. **Nobody lowers it while the battery is being lifted;** step R4 comes after this one.
-5. Lift each battery upright into the ring between the axle tubes, plugs to the front, gas outlet to the rear, 100 mm between the two. **Nobody is under a raised battery.** Four brackets each, M8 at 20 Nm as the maker's manual says, tightened from the side. **The lift table and two blocks stay under it until the last one is tight.**
-6. Join each gas pipe to its own battery's flange. **Only with the battery maker's written yes** plug both mouths and test pipe and joint with air again, as in step F2, before any fuse goes in: the air pushes on the battery's own valve from outside. The seal on the battery's side stays unproven even then. A battery without a gas outlet does not go in.
+5. Lift each battery on its cradle upright between the axle tubes into the ring, plugs to the front, gas outlet to the rear, 100 mm between the two. **Nobody is under a battery that only the lift holds:** first two stands under the cradle as well, then bolt it from below to the feet of the end plates, with shims.
+6. Join each gas pipe to its own battery's flange, from behind the axle through the gap of 108 mm. **Only with the battery maker's written yes** plug both mouths and test pipe and joint with air again, as in step F2, before any fuse goes in: the air pushes on the battery's own valve from outside. The seal on the battery's side stays unproven even then. A battery without a gas outlet does not go in.
 7. Pull the leads and connect plus and minus with the fuses out; the contactors in the power bay are open. **Then seal both ends of all four lead pipes round the lead and try them with air and soapy water.** An open one leads battery gas straight into the house.
 8. Last of all fit the splash cover on four sides, open below.
 9. Keep every solar string open: the sun comes in step E10.
@@ -266,9 +268,9 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 11. Load each half for an hour and look at every lug with the camera.
 12. **Then both fuses out again.** They stay out until step E9.
 
->! **NOT DRAWN YET:** How a hand reaches the brackets from the side. The splash cover, and the flange joint: its size is not known. Whether the battery's own valve stands test air from outside is not asked.
+>! **NOT DRAWN YET:** The splash cover, and the flange joint: its size is not known. Whether the battery's own valve stands test air from outside is not asked.
 
-**Hold point:** Each half alone; frame, gas joint and locks. **Limit:** Temporary leads gone, circuits measured dead before the first fuse. Ring, stops and brackets at torque. Pipe with its joint passes as in step F2. No bubble at any of the four lead pipes. The gap between the batteries is empty, both ends of the bay are open. Frost lock and heat lock each stop charging from a bench supply with limited current. No lug more than 30 °C above the air (ASSUMED). The red switch opens both halves. (Source: DEC-024, SAF-02, reports/gate-3/floor-pack.md)
+**Hold point:** Each half alone; frame, gas joint and locks. **Limit:** Temporary leads gone, circuits measured dead before the first fuse. Cradle bolts and stops at torque. Pipe with its joint passes as in step F2. No bubble at any of the four lead pipes. The gap between the batteries is empty, both ends of the bay are open. Frost lock and heat lock each stop charging from a bench supply with limited current. No lug more than 30 °C above the air (ASSUMED). The red switch opens both halves. (Source: DEC-024, SAF-02, reports/gate-3/floor-pack.md)
 
 **Before it is covered:** **STOP 3b**, state or label inspector. Battery papers and numbers, ring, brackets and stops, joint to the gas pipe with its second air test, cut-off, frost and heat lock. Hidden by F3.
 
@@ -353,17 +355,17 @@ Two halves that run apart (DEC-024). The battery goes in last. **Open:** no sola
 [Common hand tools]: Tools.yaml#hand
 [Multimeter, insulation tester and earth resistance meter]: Tools.yaml#meter
 [Fuses, service plugs, control boxes Master LV, sensors and covers for the two batteries]: Parts.yaml#batterybox
-[Welded steel ring for the two batteries, with end plates]: Parts.yaml#batteryring
+[Steel cradles that carry one battery each: two end angles, two bearers]: Parts.yaml#cradles
 [MG Energy Systems RS230, 48 V]: Parts.yaml#batteries
 [Torque wrenches, 5 to 300 N·m, with a calibration paper]: Tools.yaml#torque
 [24 V bench supply with current limit]: Tools.yaml#bench24
 [Inverters, controllers, fuses, breakers, switches]: Parts.yaml#powerbay
 [Fire floor over the battery, also its roof]: Parts.yaml#firefloor
-[Four bottle jacks, 5 t each, and a trolley jack]: Tools.yaml#jacks
+[Gantry or two chain hoists, 1,000 kg, with a rated spreader beam]: Tools.yaml#hoist
 [P100 mask, sleeves and goggles for cutting glass fibre]: Tools.yaml#ppe_dust
 [Outlet and ground-fault tester]: Tools.yaml#gfci
 [Roof solar panels and shutdown units]: Parts.yaml#solar
-[Gantry or two chain hoists, 1,000 kg, with a rated spreader beam]: Tools.yaml#hoist
+[Four bottle jacks, 5 t each, and a trolley jack]: Tools.yaml#jacks
 [DC clamp meter]: Tools.yaml#dcclamp
 [Infrared camera]: Tools.yaml#irocam
 [Insulated tools rated 1,000 V]: Tools.yaml#insulated

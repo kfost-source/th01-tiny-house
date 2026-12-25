@@ -22,7 +22,7 @@ Four kinds of water that must never meet. Every pipe is tested before anything c
 
 1. **First, indoors, the floor under garden and drinking tank:** a sealed sheet with a rim of 140 mm, without a joint or bolt between x 2,540 and 3,760 mm, nothing electrical below the rim. Leave 150 mm of water behind a temporary edge for a day and look from below.
 2. Put the tanks made to size on their brackets, each with two separate fixings.
-3. Front dirty tank at x 120 to 760 mm, rear one at x 3,775 to 4,435, y 500 to 1,723, behind the rear axle. **Nothing hangs in the battery's place, x 2,584 to 3,732.** A steel heat shield goes under the rear tank: the battery's gas pipes pass 41 mm below it. **Four inner walls in each dirty tank,** with level strips and a rinse pipe, or the water sways too hard on the road.
+3. Front dirty tank at x 120 to 760 mm, rear one at x 3,775 to 4,435, y 500 to 1,723, behind the rear axle. **Nothing hangs in the battery's place, x 2,584 to 3,732.** A steel heat shield goes under the rear tank: the battery's gas pipes pass below it, 50 mm of air over their jackets. **Four inner walls in each dirty tank,** with level strips and a rinse pipe, or the water sways too hard on the road.
 4. Drinking tank: a tray with sides of 345 mm, its sump ahead of the battery at x 2,380 to 2,500, two straps side by side at each of two places.
 5. Set the pan with its drain under the drinking tank.
 6. Insulate and heat the tanks that hang outside.

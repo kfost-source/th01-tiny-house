@@ -76,48 +76,50 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 * [Line laser, long tape, and a string line]{Qty: 1, Cat: tool}
 
 1. Two side beams 80 x 40 x 4 mm and two crossbars 68 x 50 x 4, steel of strength 700. Each bar gets an 8 mm end plate, welded all round to the bar and then to the beam: 4 mm of throat, about 6 mm of leg.
-2. Two end plates of 8 mm with two ribs a battery and large holes that let gas pass.
+2. Two end plates of 8 mm with two ribs a battery and large holes that let gas pass. **The openings for plugs and gas flange are open at the bottom,** so that a battery can slide up past them, and the plates have feet for its cradle.
 3. **The welder first writes down how this strong steel is welded, and breaks one sample corner.** Beside a weld it loses strength.
 4. Try it on a wooden frame with two pieces of 80 mm tube at the drawn distance, before the last weld: it has to go in and fit without force.
 5. Look at every weld bare and test the corners with dye. Then coat.
 
 >! **NOT DRAWN YET:** How much play the ring needs between the tubes. A sketch and a list of positions exist. No released drawing, no welding plan.
 
->i By hand sum the crossbar uses 98% of its strength in the worst crash case, the weld 74%. **There is almost nothing in reserve.**
+>i The front plate with its slots has to be calculated again. By hand sum the crossbar uses 98% of its strength in the worst crash case, the weld 74%. **There is almost nothing in reserve.**
 
 **Hold point:** Every weld seen bare, dye test of the four corners, the broken sample. **Limit:** No crack. Sizes as the released drawing; it is open. Plugs and gas flange of the dummy battery pass the end plates. The welder confirms in writing that the seams are as strong as the wall. (Source: sim/floor-pack/dec-055.yaml, reports/gate-3/floor-pack.md)
 
-**Before it is covered:** Our own photograph or film. Every weld of the battery ring bare, dye test, the broken sample corner. Hidden by E2.
+**Before it is covered:** Our own photograph or film. Every weld of the battery ring bare, dye test, the broken sample corner. Hidden by T3.
 
 ## T3. Put the frame together {pagestep}
 
-**Time:** 70 person-hours (40 to 120), a guess. **People:** 2. **Skill:** experienced hobby builder.
+**Time:** 84 person-hours (48 to 144), a guess. **People:** 2. **Skill:** experienced hobby builder.
 
-**First finish:** T1, T2G.
+**First finish:** T1, T2G, F4.
 
 >!! Crushing. Steel touching aluminium rusts out unseen.
 
 * [Structural bolts, nuts and washers]{Qty: Some}
 * [Isolation sheet and coating]{Qty: Some}
-* [Steel cross tubes with angles, catching shelves and rail shields]{Qty: 2}
+* [Steel cross tubes with angles and catching shelves]{Qty: 2}
+* [Welded steel ring for the two batteries, with end plates]{Qty: 1}
 * [Torque wrenches, 5 to 300 N·m, with a calibration paper]{Qty: 1, Cat: tool}
 * [Line laser, long tape, and a string line]{Qty: 1, Cat: tool}
 * [Gantry or two chain hoists, 1,000 kg, with a rated spreader beam]{Qty: 1, Cat: tool}
 * [Level build stands]{Qty: 1, Cat: tool}
 * [Frame squaring fixture]{Qty: 1, Cat: tool}
 
-1. Set the rails on the stands. **Hold the neck up on two more stands under the risers** until the front legs take over in step S11. Fit cross-members and angles by hand. **The rear cross tube of the battery, steel 80 x 80 x 4 at x 3,652 to 3,732 mm, is one of these cross-members and goes in now;** its two steel angles and the catching shelf under each end too. **Set the bolts for the battery ring into it so that they stay there:** later the rear dirty tank leaves only 43 mm behind this tube.
-2. Put coating and isolation between every steel and aluminium face.
-3. Make the frame square, then tighten in three rounds from the middle outward.
-4. Mark each tight bolt with a paint line across nut and metal.
-5. Fit the web brackets that stop the open rail from rolling (DEC-031).
-6. **Stop: the trailer engineer sees the neck joint before its last plate closes it.**
+1. Set the rails on the stands. **Hold the neck up on two more stands under the risers** until the front legs take over in step S11. Fit cross-members and angles by hand. **The rear cross tube of the battery, steel 80 x 80 x 4 at x 3,652 to 3,732 mm, is one of these cross-members and goes in now;** its two steel angles and the catching shelf under each end too. At each tube end two steel angles 100 x 50 x 8 with four M12 into the rail's web and two M12 through the tube with sleeves.
+2. **Now the battery's welded ring, from above; later nothing gets it past the axles.** Hang it on the rear cross tube, then fit the front cross tube at x 2,584 to 2,664 the same way. Bolt the ring to these two tubes only, four M10 with sleeves at each end of a side beam, and fill the 4 mm between front crossbar and front tube with a steel shim. The bolts stay for good: a dirty tank leaves 43 mm behind the rear tube.
+3. Put coating and isolation between every steel and aluminium face.
+4. Make the frame square, then tighten in three rounds from the middle outward.
+5. Mark each tight bolt with a paint line across nut and metal.
+6. Fit the web brackets that stop the open rail from rolling (DEC-031).
+7. **Stop: the trailer engineer sees the neck joint before its last plate closes it.**
 
->! **NOT DRAWN YET:** The joint between steel neck and aluminium rail.
+>! **NOT DRAWN YET:** The joint between steel neck and aluminium rail. Cross tubes and battery ring have a sheet and positions, no released drawing; holes in the rails, catching shelves and the ring's play between the tubes are not drawn.
 
 >i **Open: the joint between steel neck and aluminium rail.** The first one, four M16 at each end of the overlap, came out too weak and is being redesigned. Its bolts, holes, order of work and inspection are left out here on purpose. Drill and bolt nothing at the overlap. **This step cannot be signed, and no floor goes on, before the released joint is made and inspected.**
 
-**Hold point:** Square, straight, torque, isolation. **Limit:** Diagonals within 3 mm. Every bolt marked by a second person. Neck joint made and inspected to its released drawing; its limits are open. More than 1 megohm between steel and aluminium before the bonding strap goes on (ASSUMED). (Source: chassis.md, neck-frame.md)
+**Hold point:** Square, straight, torque, isolation; battery ring and cross tubes. **Limit:** Tube ends touch the web, no gap. Ring level within 2 mm (ASSUMED). Diagonals within 3 mm. Every bolt marked by a second person. Neck joint made and inspected to its released drawing; its limits are open. More than 1 megohm between steel and aluminium before the bonding strap goes on (ASSUMED). (Source: chassis.md, neck-frame.md; sim/floor-pack/dec-055.yaml, reports/gate-3/floor-pack.md)
 
 **Before it is covered:** **STOP 1b**, licensed engineer for trailers. Neck joint before its last plate: faces, isolation, bolts marked. Hidden by T4.
 
@@ -142,7 +144,7 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 
 **Witness point:** Bare frame, each wire and the earth. **Limit:** 0.1 ohm or less from any metal part to the earth point. (Source: SAF-09)
 
-**Before it is covered:** **STOP 1c**, state or label inspector. Bare frame: number, cross-members, papers of axles, coupler and brakes, brake and light wires, clips, earth point; the cross-member at x 2,533 mm and the battery's rear cross tube at 3,652 to 3,732. Hidden by S3.
+**Before it is covered:** **STOP 1c**, state or label inspector. Bare frame: number, cross-members, papers of axles, coupler and brakes, brake and light wires, clips, earth point; the cross-member at x 2,533 mm and both cross tubes of the battery with their ring, 2,584 to 3,732. Hidden by S3.
 
 
 [Frame rails, 6061-T6 channel]: Parts.yaml#rails
@@ -160,7 +162,7 @@ The frame is bolted aluminium. **It gets no axles yet:** their place depends on 
 [Welded steel ring for the two batteries, with end plates]: Parts.yaml#batteryring
 [Structural bolts, nuts and washers]: Parts.yaml#bolts
 [Isolation sheet and coating]: Parts.yaml#isolation
-[Steel cross tubes with angles, catching shelves and rail shields]: Parts.yaml#crosstubes
+[Steel cross tubes with angles and catching shelves]: Parts.yaml#crosstubes
 [Gantry or two chain hoists, 1,000 kg, with a rated spreader beam]: Tools.yaml#hoist
 [Level build stands]: Tools.yaml#J1
 [Frame squaring fixture]: Tools.yaml#J2

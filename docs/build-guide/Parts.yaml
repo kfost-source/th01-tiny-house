@@ -117,11 +117,11 @@ firefloor:
     Name: "Fire floor over the battery, also its roof"
     Description: "Steel, two microporous boards of 20 mm, steel; upper sheet watertight. About 34 kg. No product chosen"
 crosstubes:
-    Name: "Steel cross tubes with angles, catching shelves and rail shields"
+    Name: "Steel cross tubes with angles and catching shelves"
     Description: "80 x 80 x 4 mm, strength 700. The rear one is also a cross-member of the frame"
 gaspipes:
     Name: "Gas pipes of the battery with folding tops"
-    Description: "80 mm inside, stainless steel 316, 1.0 mm in the low run, 0.6 on the riser. About 46 kg with second mouths, jackets 6 more"
+    Description: "80 mm inside, stainless steel 316, 1.0 mm in the low run, 0.6 on the riser. About 46 kg with second mouths, jackets 6 more, a small guard under their lowest point 4"
 batteryguard:
     Name: "Slotted steel guard, water contacts, heat sensors"
     Description: "About 37 kg with hangers, under both batteries"
@@ -221,6 +221,12 @@ wheels:
 batteryring:
     Name: "Welded steel ring for the two batteries, with end plates"
     Description: "Side beams 80 x 40 x 4, crossbars 68 x 50 x 4, strength 700; end plates 8 mm"
+cradles:
+    Name: "Steel cradles that carry one battery each: two end angles, two bearers"
+    Description: "Not drawn"
+railshields:
+    Name: "Fire boards for the frame rails"
+    Description: "25 mm outside with a skirt, 10 mm inside, 2.0 m long, about 19 kg together"
 smokedoor:
     Name: "Smoke door of the bed: leaf, fixed wall, seal, hinges, springs, magnet, battery"
     Description: "485 x 1,311 mm, about 33 kg with the fixed wall. No part chosen"

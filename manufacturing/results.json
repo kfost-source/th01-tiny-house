@@ -4,9 +4,9 @@
   16
  ],
  "own_hours": [
-  1427,
-  2587,
-  4552
+  1431,
+  2593,
+  4562
  ],
  "paid_hours": [
   383,
@@ -14,22 +14,22 @@
   1366
  ],
  "working_days": [
-  321,
-  443,
-  663
+  320,
+  442,
+  664
  ],
  "months": [
   14.8,
-  20.5,
+  20.4,
   30.6
  ],
- "longest_chain_days": 379,
+ "longest_chain_days": 377,
  "modules": {
   "house": {
    "own": [
-    1115,
-    2018,
-    3531
+    1119,
+    2024,
+    3541
    ],
    "paid": [
     369,
@@ -91,19 +91,19 @@
    149900
   ],
   "workshop rent": [
-   37800,
-   51600,
+   37600,
+   51500,
    69600
   ],
   "all bills": [
-   341000,
+   340900,
    455900,
    601800
   ],
   "builders' own hours, if they were paid": [
-   103900,
-   170800,
-   268600
+   104200,
+   171200,
+   269200
   ]
  },
  "share": {
@@ -113,7 +113,7 @@
    "tools and jigs": 14400,
    "tests and reviews": 39200,
    "licensed trades": 71700,
-   "hall rent": 52200,
+   "hall rent": 52100,
    "shipping and tax": 26100,
    "reserve": 38900,
    "builders": 0
@@ -124,20 +124,20 @@
    "tools and jigs": 14400,
    "tests and reviews": 39500,
    "licensed trades": 72200,
-   "hall rent": 52000,
+   "hall rent": 51900,
    "shipping and tax": 26000,
    "reserve": 39300,
-   "builders": 171400
+   "builders": 171800
   },
   "owners_total": [
-   341000,
+   340900,
    455900,
    601800
   ],
   "paid_total": [
-   454300,
-   628500,
-   858200
+   454400,
+   628800,
+   858700
   ],
   "no_hall": [
    300800,
@@ -155,7 +155,7 @@
    ],
    [
     "Hall rent",
-    31800
+    31900
    ],
    [
     "Paid: trailer engineer",
