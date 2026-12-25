@@ -9,7 +9,7 @@ The house is rated 12,500 lb. The driver's home state is not assumed; states are
 1. **Take a truck with single rear wheels, rated 13,500 lb or less.** With the house it stays at 26,000 lb or below. That is the ordinary licence class in seven of the nine states read. **This holds only if the truck's federal certification label prints no combined rating.** We have not seen a real label, so check it before paying.
 2. **Every double-wheel pickup found, 2025 and newer, is rated 14,000 lb.** With the house that is 26,500 lb. Texas, Pennsylvania, North Carolina and Nevada then want a Class A licence, and New York wants more than its ordinary one. Three states exempt recreational vehicles in private use, but a house lived in all year may not count as one.
 3. **Driving lighter does not help.** The higher of rating and real weight counts.
-4. **The door sticker is the tight point.** The working figure is at least 4,000 lb. Ford's own table shows no 2025 F-350 diesel of this kind reaching it. See [Payload](#payload-the-tight-point).
+4. **The door sticker is the tight point.** The working figure is at least 4,000 lb, and 4,200 is wiser. Ford's diesel passes with the largest tyres, is borderline with 18 in all-season tyres and falls short with 17 in tyres. See [Payload](#payload-the-tight-point).
 
 Two states ask for more whichever truck is used, because they look at the trailer's rating alone: **California** wants a restricted Class A from residents above 10,000 lb, and **Nevada** wants a J endorsement with an extra written and driving test.
 
@@ -38,16 +38,24 @@ Footnote: Ram's [2026 chassis cab](https://www.stellantisfleet.com/content/dam/f
 
 ## Payload, the tight point
 
-The 4,000 lb is the project's newest working figure for the shorter gooseneck with the hitch at its limit. Its sum belongs to the trailer study and is not checked here. The older figure in [gooseneck.md](gooseneck.md) is 3,100 lb plus anything carried in the truck.
+**What must be carried:** 3,933 lb by the project's weight study, not checked here and likely to grow. It counts the hitch at its limit (1,276 kg), two people (150 kg), 20 L of water, the hitch itself, a spare wheel, anchors and what moves into the truck. So compare it with a figure that has **not** yet taken off the people.
 
-| Single wheels, crew cab, 8 ft bed, 4x4 | Payload on paper, lb | Reaches 4,000? |
-| --- | --- | --- |
-| Ford F-350 2025 gas, by tyres | 3,073 to 4,184 | Only with the 18/20 in all-terrain or 20 in all-season tyres, 4,010 to 4,184, with almost nothing to spare |
-| Ford F-350 2025 diesel, by tyres | 2,954 to 3,807 | No |
-| Silverado 3500 HD 2026 gas, basic | 4,472 | Yes, before options |
-| Silverado 3500 HD 2026 diesel, basic | 4,309 | Yes, before options |
+**Ford's camper table is a different measure.** Its footnote 1 says the figures are "exclusive of the weight of the occupants", counted as 150 lb for every seat, and need the camper package. The federal [definition](https://www.ecfr.gov/current/title-49/section-575.103) says the same. A door sticker gives people and cargo together. A crew cab has five or six seats, so 750 to 900 lb must be added back.
 
-Ford's figures are from its slide-in camper table, the Chevrolet ones from the dealer. The trailer study has another set for all makers, about 3,740 to 5,010 lb. **The two sets must be compared before a truck is named.** Options lower the payload, and the sticker on the exact truck decides.
+| Ford F-350 2025, single wheels, crew cab, 8 ft bed, 4x4 | Camper table, lb | With the seats added back, lb (CALCULATED) | Reaches 4,200? |
+| --- | --- | --- | --- |
+| Gas, 17 in tyres | 3,073 to 3,216 | 3,823 to 4,116 | No |
+| Gas, 18 in all-season | 3,415 to 3,589 | 4,165 to 4,489 | Borderline |
+| Gas, 18/20 in all-terrain or 20 in all-season | 4,010 to 4,184 | 4,760 to 5,084 | Yes, before options |
+| Diesel, 17 in tyres | 2,954 to 2,969 | 3,704 to 3,869 | No |
+| Diesel, 18 in all-season | 3,397 to 3,412 | 4,147 to 4,312 | Borderline |
+| Diesel, 18/20 in all-terrain or 20 in all-season | 3,792 to 3,807 | 4,542 to 4,707 | Yes, before options |
+
+The converted range, about 3,700 to 5,080 lb, fits the trailer study's 3,740 to 5,010 lb for all makers. So the two sets very likely agree, and the gap was the people. The trailer study's sources still have to confirm it.
+
+- **Basic Silverados of 2026,** by the dealer: 4,472 lb gas, 4,309 diesel. The page does not say how people are counted.
+- **Options lower every figure.** The label of the exact truck decides. The people-and-cargo label is a federal duty only up to 10,000 lb of truck rating. Ford has fitted one to heavier F-350s, as the 2020 recall shows. If a truck has none, weigh it and subtract from its rating.
+- The rear axle and tyre ratings must hold as well. They were not checked here.
 
 ## What counts as the combined rating
 
@@ -95,5 +103,5 @@ For residents, private and unpaid trips.
 
 ## Checks
 
-- **Separate review, 2026-12-25:** nine findings, all acted on. The core held: 13,500 plus 12,500 lb and the ordinary class. It corrected the payload claim, California's rule for visitors, Washington, New York and Nevada, and put the label condition into the answer. The author opened the California chart, the New York rule and the Nevada page again. The corrections were not reviewed again. Not checked by the reviewer: the Ford recall, the chassis cab footnote, the order guides, Washington's rule for visitors.
+- **Separate review, 2026-12-25:** nine findings, all acted on. The core held: 13,500 plus 12,500 lb and the ordinary class. It corrected the payload claim, California's rule for visitors, Washington, New York and Nevada, and put the label condition into the answer. The author opened the California chart, the New York rule and the Nevada page again. The reviewer and the author both first read Ford's camper table as if it were the door sticker. The author corrected that afterwards from its footnote. The corrections were not reviewed again. Not checked by the reviewer: the Ford recall, the chassis cab footnote, the order guides, Washington's rule for visitors.
 - Sums checked by hand: each rating plus 12,500 lb.

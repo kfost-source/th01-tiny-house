@@ -161,7 +161,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 ## Truck and driver licence (2026-12-25)
 
 - **Result:** a truck with single rear wheels rated 13,500 lb or less keeps the pair at 26,000 lb, the ordinary licence class in seven of nine states read. Double-wheel pickups are rated 14,000 lb and pass the line.
-- **Tight point:** the working payload of 4,000 lb. Ford's own table shows no 2025 F-350 diesel of this kind reaching it. The two sets of payload figures must be compared before a truck is named.
+- **Tight point:** a door sticker of at least 4,000 lb, 4,200 is wiser. On paper Ford's F-350 passes with its largest tyres, not with 17 in ones. Options lower every figure.
 - **Unproven:** no real door label was seen; a combined rating printed on it could undo the answer. Chevrolet and GMC figures are not from GM directly. Most states unread.
 - **Checked:** by a separate reviewer, 9 findings, acted on; the corrections were not reviewed again.
 - **Files:** `reports/gate-1/truck-and-licence.md`.
