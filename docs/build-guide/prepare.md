@@ -40,7 +40,7 @@ Nothing is cut here. This page decides whether the rest may start at all.
 3. **Ask in writing:** what counts instead of an open wall, since our panels arrive closed; whether the battery may be unlisted and on which papers; whether the glued joint between house and frame is accepted; who gives the serial number; what a failed visit costs.
 4. Ask the vehicle office what a one-off trailer needs. Keep every receipt from now on.
 
-**Hold point:** Visits agreed before anything is closed. **Limit:** At least: frame, open pipes and wires, finished house. (Source: reports/gate-1/legal-path.md; requirements/compliance-matrix.csv)
+**Hold point:** Visits agreed before anything is closed. **Limit:** At least: bare frame, shell, power bay lining, open pipes and wires with both high-voltage tests, battery, lamps and rear bar, first night, finished house. (Source: reports/gate-1/legal-path.md; requirements/compliance-matrix.csv)
 
 ## P3. Set up the workshop {pagestep}
 

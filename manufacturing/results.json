@@ -4,26 +4,26 @@
   15
  ],
  "own_hours": [
-  1322,
-  2393,
-  4216
+  1327,
+  2401,
+  4229
  ],
  "paid_hours": [
-  347,
-  661,
-  1241
+  350,
+  667,
+  1253
  ],
  "working_days": [
   309,
-  420,
-  619
+  421,
+  622
  ],
  "months": [
-  14.2,
+  14.3,
   19.4,
-  28.6
+  28.7
  ],
- "longest_chain_days": 358,
+ "longest_chain_days": 367,
  "modules": {
   "house": {
    "own": [
@@ -63,14 +63,14 @@
   },
   "controls": {
    "own": [
-    136,
-    250,
-    460
+    141,
+    258,
+    473
    ],
    "paid": [
-    8,
-    16,
-    30
+    11,
+    22,
+    42
    ]
   }
  },
@@ -86,63 +86,63 @@
    101900
   ],
   "paid professionals": [
-   60800,
-   93600,
-   138100
+   61300,
+   94300,
+   139200
   ],
   "workshop rent": [
-   35600,
-   48600,
-   65100
+   35700,
+   48800,
+   65400
   ],
   "all bills": [
-   332700,
-   442800,
-   582900
+   333400,
+   443700,
+   584200
   ],
   "builders' own hours, if they were paid": [
-   95400,
-   158300,
-   248500
+   95800,
+   158800,
+   249300
   ]
  },
  "share": {
   "owners": {
-   "parts and materials": 180800,
+   "parts and materials": 180700,
    "chassis": 31500,
    "tools and jigs": 14300,
    "tests and reviews": 37900,
-   "licensed trades": 64700,
-   "hall rent": 49000,
+   "licensed trades": 65500,
+   "hall rent": 49200,
    "shipping and tax": 25800,
    "reserve": 38800,
    "builders": 0
   },
   "paid": {
-   "parts and materials": 180900,
+   "parts and materials": 180800,
    "chassis": 31600,
    "tools and jigs": 14300,
    "tests and reviews": 38000,
-   "licensed trades": 65000,
-   "hall rent": 49200,
+   "licensed trades": 65800,
+   "hall rent": 49400,
    "shipping and tax": 25900,
    "reserve": 38800,
-   "builders": 159700
+   "builders": 160200
   },
   "owners_total": [
-   332700,
-   442800,
-   582900
+   333400,
+   443700,
+   584200
   ],
   "paid_total": [
-   437400,
-   603400,
-   819000
+   438400,
+   604800,
+   821300
   ],
   "no_hall": [
-   294200,
-   393900,
-   520600
+   294700,
+   394600,
+   521700
   ],
   "guesses": [
    [
@@ -151,11 +151,11 @@
    ],
    [
     "Paid: electrician",
-    33700
+    34500
    ],
    [
     "Hall rent",
-    29600
+    29700
    ],
    [
     "Paid: trailer engineer",
@@ -534,9 +534,9 @@
     12700
    ],
    "builders' own hours, if they were paid": [
-    10000,
-    16900,
-    26800
+    10400,
+    17400,
+    27500
    ]
   }
  }

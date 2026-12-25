@@ -4,11 +4,11 @@
 
 **Question:** in what order would the house be built, with which jigs, tools, skills and hours, who must be licensed, where does somebody else look, and what might it cost?
 
-**Answer:** in 76 steps on 11 pages, for the shorter gooseneck the owner chose on 2026-12-25. About **3,100 hours of work**, of which 660 by paid professionals (builders alone about 2,400, range 1,300 to 4,200). With two people at full time and one or two helpers on about 15 days, **about 19 months** (14 to 28). **All bills together about $443,000** (8 of 10 draws between $333,000 and $583,000), without the builders' own time, a truck, land, or this design work. A build cannot start today.
+**Answer:** in 77 steps on 11 pages, for the shorter gooseneck the owner chose on 2026-12-25. About **3,100 hours of work**, of which 660 by paid professionals (builders alone about 2,400, range 1,300 to 4,200). With two people at full time and one or two helpers on about 15 days, **about 19 months** (14 to 28). **All bills together about $444,000** (8 of 10 draws between $333,000 and $584,000), without the builders' own time, a truck, land, or this design work. A build cannot start today.
 
 **Cost is a wide guess, not a quote.** The lines with a shop price behind them are a small part. This is one house, built once, with bought panels, vacuum glass, a dosing machine and paid engineers. A plain owner-built tiny house is reported at $25,000 to 45,000 for its shell materials and $60,000 to 95,000 finished ([Beancount, a bookkeeping blog](https://beancount.io/blog/2026/09/25/pricing-tiny-home-build-true-cogs-lumber-labor-guide.md)).
 
-**Changed on 2026-12-25,** likely values before shipping, tax and reserve: diesel heater and its cans out, -$3,700 and one step (another was added since, for switching on after the ground anchors); kitchen window out, -$1,200; two lithium wall units (about 27 kWh, product open) for six packs, +$700. More visits of an inspector and a second high-voltage test, +$3,000. The bills end where they began, at about $443,000. A lead battery was never in this sum. Later the same day the owner moved the battery low into the floor, sealed as in an electric car; steps and bill keep two wall units until that design has a figure. **No spare heater is counted.** What to do when both climate units stop in frost is with the owner.
+**Changed on 2026-12-25,** likely values before shipping, tax and reserve: diesel heater and its cans out, -$3,700 and one step (another was added since, for switching on after the ground anchors); kitchen window out, -$1,200; two lithium wall units (about 27 kWh, product open) for six packs, +$700. More visits of an inspector and a second high-voltage test, +$4,000. The bills end about where they began, at $444,000. A lead battery was never in this sum. Later the same day the owner moved the battery low into the floor, sealed as in an electric car; steps and bill keep two wall units until that design has a figure. **No spare heater is counted.** What to do when both climate units stop in frost is with the owner.
 
 **The eight ground panels are cargo only.** The sum still holds them, about $3,500, because the owner wants to keep them, but **no step wires them** (DEC-039). Connecting them is an option, forbidden until the electrical design and a licensed electrician agree in writing; then they get their own steps and step R6 is repeated.
 
@@ -30,8 +30,8 @@ Hours and most prices ASSUMED, sums CALCULATED, ranges SIMULATED with a fixed se
 5. **Garden, dosing machine and controls on their own benches meanwhile** (G1 to G4, D1, K1).
 6. **Inside, equipment, garden and bay go in.**
 7. **Weigh on the stands, then drill the rails and hang the axles** (R1, R2). Their place depends on the real weight.
-8. **Frame of the battery units after the axles** (R3), because it may hide the hanger bolts; product and place are open. **Then a second high-voltage test with everything fitted (E5), the battery (E6), and only after it the house comes down onto its wheels (R4), with nobody underneath. Then shore power (E9), the move out of the hall (R9) and the sun outdoors (E10);** until then tests run on a temporary supply that the electrician signs (E8).
-9. **Refrigerant gas goes in only when garden openings and wired alarm work** (C5).
+8. **Frame of the battery units after the axles** (R3), because it may hide the hanger bolts; product and place are open. **Then a second high-voltage test with everything fitted (E5), every protection tried on its real cause (K6), the battery (E6), and only after it the house comes down onto its wheels (R4), with nobody underneath. Then shore power (E9), the move out of the hall (R9) and the sun outdoors (E10);** until then tests run on a temporary supply that the electrician signs (E8).
+9. **Refrigerant gas goes in only when garden openings and wired alarm work, and never before the second high-voltage test** (C5).
 10. **Legs locked, neck prop in, ground anchors pulled and alarms tried before anyone sleeps in it** (R4, R10, R11, I4 before C4). **Chlorine out, samples taken, and an eye and skin rinse tried for 15 minutes without power before any acid is opened** (W7 and D5 before D4). The rinse has no drawn place yet.
 11. **Try every protection, weigh on a certified scale, papers, first tow** (R6 to R8).
 
@@ -60,7 +60,7 @@ Electrician, plumber, refrigeration technician, welder, trailer and structural e
 | | By hand, before | Sum of the steps | Why |
 | --- | --- | --- | --- |
 | All hours, professionals included | 1,700 | 3,060 | The hand sum left out most of the first page (390, professionals included) and the trials at the end (166, and since then the first move and the anchors). **It was more than 40% too low** |
-| All bills | $380,000 (made for the 8.0 m trailer) | $443,000 | Same prices added by hand; the draws lean to the high side, and the neck costs more |
+| All bills | $380,000 (made for the 8.0 m trailer) | $444,000 | Same prices added by hand; the draws lean to the high side, and the neck costs more |
 
 The published figure for a first tiny house is [507 hours](https://thetinylife.com/how-long-does-it-take-to-build-a-tiny-house/). One builder quoted 220 hours and needed 300. So steps guessed one by one are more likely too low than too high.
 
@@ -70,27 +70,27 @@ Middle amounts, from [results.md](results.md):
 
 | | |
 | --- | --- |
-| Parts and materials | $180,800 |
+| Parts and materials | $180,700 |
 | Chassis: frame, axles, brakes, coupler, legs | $31,500 |
-| Licensed trades | $64,700 |
+| Licensed trades | $65,500 |
 | Tests, inspections, engineers' reviews | $37,900 |
 | Tools and jigs | $14,300 |
-| Hall rent, 18 months | $49,000 |
+| Hall rent, 18 months | $49,200 |
 | Shipping and tax | $25,800 |
 | Reserve for forgotten things | $38,800 |
-| **Two owners do all work that needs no licence** | **$442,800** (332,700 to 582,900) |
-| Building work, if it is paid at $60 an hour | $159,700 |
-| **Everybody is paid** | **$603,400** (437,400 to 819,000) |
+| **Two owners do all work that needs no licence** | **$443,700** (333,400 to 584,200) |
+| Building work, if it is paid at $60 an hour | $160,200 |
+| **Everybody is paid** | **$604,800** (438,400 to 821,300) |
 
 **Not in it:** most of the 39 real tests, $36,000 to 113,000 in [the test plan](../reports/gate-4/physical-tests.md) (only $3,000 is counted here), the ball in the truck bed, the truck, a stronger neck joint, backup heat.
 
-The first total is the one quoted everywhere: it never contained the owners' own hours. With a hall of their own, two owners come to about $393,900. "Licensed trades" follows this plan, not only the law: some states may let an owner do part of it.
+The first total is the one quoted everywhere: it never contained the owners' own hours. With a hall of their own, two owners come to about $394,600. "Licensed trades" follows this plan, not only the law: some states may let an owner do part of it.
 
 **Why so much more than the parts list:** that list prices 33 of 44 lines, about $26,600, and has no body panels, windows, frame, furniture, wiring, tanks or dosing machine.
 
-**The five largest guesses,** by how far each alone moves the bills (8 of 10 draws): forgotten things $44,800, the electrician's hours and rate $33,700, hall rent $29,600, the engineers' hours and rate $29,500, shipping and tax $23,600.
+**The five largest guesses,** by how far each alone moves the bills (8 of 10 draws): forgotten things $44,800, the electrician's hours and rate $34,500, hall rent $29,700, the engineers' hours and rate $29,500, shipping and tax $23,800.
 
-Likely values before shipping and tax: body panels $31,600, vacuum glass $19,400, dosing machine $18,450, frame metal $18,000, kitchen and furniture $15,000, parts with a shop price $10,100, the two wall units $9,500. On top come shipping, tax and forgotten things ($64,200), professionals (about $93,600), and a rented hall ($48,600).
+Likely values before shipping and tax: body panels $31,600, vacuum glass $19,400, dosing machine $18,450, frame metal $18,000, kitchen and furniture $15,000, parts with a shop price $10,100, the two wall units $9,500. On top come shipping, tax and forgotten things ($64,200), professionals (about $94,300), and a rented hall ($48,800).
 
 **One module alone:** garden $11,800 (8,400 to 16,500), dosing bay with its machine $26,000 (20,300 to 32,700), controls $9,100 (6,400 to 12,700). Without hall or professionals.
 
@@ -116,5 +116,7 @@ See [the list](../docs/build-guide/blockers.md). The heaviest: the neck joint is
 - Gas-tight sleeves for the refrigerant pipes: drawn on paper (DEC-035), never tried.
 
 **Checked:** by a separate reviewer, 12 findings, all acted on: order of floor and walls on the gooseneck, legs before sleeping, chlorine before acid, second safety valve of the heater, roof anchor, temporary supply, load cells under every support, hold-down bars, release in two parts, helpers and seasons, wind before entering. The corrected version was tested, not reviewed again. `tests/test_build_plan.py`.
+
+**Checked again on 2026-12-25** after the inspector's list went in: by a separate reviewer, 12 findings, all acted on: two supplies that could meet, burnable gas before the voltage test, people on the house during it, power on while it moves, acid aboard on the road. The corrections were tested, not reviewed again.
 
 **Rebuild:** `python manufacturing/plan.py`, then `gitbuilding build-html` in `docs/build-guide`. `--check` says whether the pages are up to date.

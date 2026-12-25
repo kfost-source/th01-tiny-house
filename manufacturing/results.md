@@ -6,17 +6,17 @@ Made by `python manufacturing/plan.py` from `plan.yaml` and `cost.yaml`. Do not 
 
 | | Likely (low to high) |
 | --- | --- |
-| Builders' own hours | 2,393 (1,322 to 4,216) |
+| Builders' own hours | 2,401 (1,327 to 4,229) |
 | Of these, hours of a third and fourth person, likely | 142 on about 15 days |
-| Paid professionals' hours | 661 (347 to 1,241) |
-| Calendar, two builders, five days a week, months | 19.4 (14.2 to 28.6) |
+| Paid professionals' hours | 667 (350 to 1,253) |
+| Calendar, two builders, five days a week, months | 19.4 (14.3 to 28.7) |
 
 | Module, builders' own hours | Likely (low to high) |
 | --- | --- |
 | house | 1,832 (1,015 to 3,208) |
 | garden | 204 (112 to 355) |
 | dosing | 107 (59 to 193) |
-| controls | 250 (136 to 460) |
+| controls | 258 (141 to 473) |
 
 ## Where the money goes, US dollars
 
@@ -24,19 +24,19 @@ Each amount is the average over the draws near the middle total, so the columns 
 
 | | Two owners do all work that needs no licence | Everybody is paid |
 | --- | --- | --- |
-| parts and materials | $180,800 | $180,900 |
+| parts and materials | $180,700 | $180,800 |
 | chassis | $31,500 | $31,600 |
 | tools and jigs | $14,300 | $14,300 |
 | tests, inspections and engineers' reviews | $37,900 | $38,000 |
-| licensed trades | $64,700 | $65,000 |
-| hall rent | $49,000 | $49,200 |
+| licensed trades | $65,500 | $65,800 |
+| hall rent | $49,200 | $49,400 |
 | shipping and tax | $25,800 | $25,900 |
 | reserve for forgotten things | $38,800 | $38,800 |
-| building work without a licence | $0 | $159,700 |
-| **total, middle and range** | $442,800 ($332,700 to $582,900) | $603,400 ($437,400 to $819,000) |
-| two owners with a hall of their own | $393,900 ($294,200 to $520,600) |  |
+| building work without a licence | $0 | $160,200 |
+| **total, middle and range** | $443,700 ($333,400 to $584,200) | $604,800 ($438,400 to $821,300) |
+| two owners with a hall of their own | $394,600 ($294,700 to $521,700) |  |
 
-Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): Things forgotten so far $44,800; Paid: electrician $33,700; Hall rent $29,600; Paid: trailer engineer $29,500; Shipping and tax $23,800.
+Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): Things forgotten so far $44,800; Paid: electrician $34,500; Hall rent $29,700; Paid: trailer engineer $29,500; Shipping and tax $23,800.
 
 ## Cost, US dollars
 
@@ -46,10 +46,10 @@ Middle value, and the range that holds 8 of 10 draws.
 | --- | --- |
 | parts | $235,300 ($191,800 to $285,900) |
 | shipping, tax, forgotten things | $64,200 ($37,500 to $101,900) |
-| paid professionals | $93,600 ($60,800 to $138,100) |
-| workshop rent | $48,600 ($35,600 to $65,100) |
-| **All bills** | $442,800 ($332,700 to $582,900) |
-| builders' own hours, if they were paid | $158,300 ($95,400 to $248,500) |
+| paid professionals | $94,300 ($61,300 to $139,200) |
+| workshop rent | $48,800 ($35,700 to $65,400) |
+| **All bills** | $443,700 ($333,400 to $584,200) |
+| builders' own hours, if they were paid | $158,800 ($95,800 to $249,300) |
 
 | One module alone, parts with shipping and forgotten things | |
 | --- | --- |
@@ -109,7 +109,7 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | Step | Kind | What | Limit | Source |
 | --- | --- | --- | --- | --- |
 | P1 | hold | A name for each field, and the agreed list of test pieces | Frame, brakes and hitch; body; fire; electricity; water: all five named | SAFETY.md; brief 1.6 |
-| P2 | hold | Visits agreed before anything is closed | At least: frame, open pipes and wires, finished house | reports/gate-1/legal-path.md; requirements/compliance-matrix.csv |
+| P2 | hold | Visits agreed before anything is closed | At least: bare frame, shell, power bay lining, open pipes and wires with both high-voltage tests, battery, lamps and rear bar, first night, finished house | reports/gate-1/legal-path.md; requirements/compliance-matrix.csv |
 | P3 | record | Jig sizes, hoist test and floor | As in the jig table | this plan, ASSUMED |
 | P4 | hold | Glue, inserts, slip and cold corners against the values used in the models | Glue breaks in the foam, not at the skin. Insert 3.0 kN with the engineer's reserve. Friction 0.25 or more. Coldest surface above 11.6 °C at 21 °C and 55% inside | deck-shell.md, chassis.md, shell-joints.md, SYS-005 |
 | P6 | hold | Written acceptance for frame, brakes and hitch; body; fire; electricity; water | All five signed, and every line of that table. One missing means no build | SAFETY.md; brief 1.6 |
@@ -145,7 +145,7 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | E12 | witness | Cable entries through the roof | Not one drop inside | SAF-09; rain test as in step S10 |
 | E4 | hold | Polarity, joints and tightness of the wires. The shutdown itself is tried in the sun, step E10 | Every string with the right polarity and near its drawn voltage under a lamp or in daylight | SAF-09, SAF-26 |
 | E5 | witness | Electrical test report | 0.1 ohm or less. No breakdown. Ground-fault breakers trip at 6 mA or less. Solar earth fault found and cut off | SAF-09. The solar device is not chosen yet |
-| E6 | hold | Each half alone | No lug more than 30 °C above the air (ASSUMED). The red switch opens both halves | DEC-024, SAF-02 |
+| E6 | hold | Each half alone; tray and locks | Temporary leads gone, circuits measured dead before the first fuse. Tray closed and leak-tested as its drawing asks. Frost lock and heat lock each stop charging from a bench supply with limited current. No lug more than 30 °C above the air (ASSUMED). The red switch opens both halves | DEC-024, SAF-02 |
 | E9 | hold | Shore inlet, earth links, miswired post, red switch | The house takes no power from a miswired post. One earth link at a time. The red switch opens the shore contactor. No charge current with cold sensors | electrical.md, SAF-09, SAF-02 |
 | E10 | hold | Shutdown, frost lock and peak voltage with real sun | 30 s after the red switch: 30 V or less inside, 80 V or less at the panels. No charge current with cold sensors. Peak 3 V or more below the lowest rating on that half. No charging from 44 °C on | SAF-09, SAF-26, SAF-02 |
 | C1 | hold | Distances, slopes and sleeves, before the linings | 3 m or more. No low point without a drain. No bubble at any sleeve | SAF-14, SAF-23, SAF-25 |
@@ -169,8 +169,9 @@ Hold: work stops until someone other than the worker signs. Witness: an outside 
 | D5 | hold | The rinse itself, with water, no power | 15 minutes at 1.5 L/min or more, both eyes, hands free after one movement; reached from the machine in 10 s with eyes shut (ASSUMED); nothing in the way | SAF-15, M-55, PT-09 |
 | D4 | hold | Stop on fault and a second measurement | Everything off within 1 s of a power cut. Hand meter agrees within the machine's own limits | ICD-01 |
 | K1 | hold | Fault table on the board | Same result as the simulated house in every row. No rule broken | ICD-07; the model still breaks a rule in 56 of 30,552 cases |
-| K2 | hold | All of it with every controller unplugged | Each protection acts. The list has a test date for each | SAF-41, SYS-007 |
+| K2 | hold | Wiring and signals, every controller unplugged | Each contact moves its relay. The equipment itself is tried in step K6 | SAF-41, SYS-007 |
 | K3 | hold | Every signal seen on the laptop | All signals of the list, right name, right sense | ICD-07 |
+| K6 | hold | All of it with every controller unplugged | Each protection acts, 10 of 10 times. The list has a test date for each. What needs the battery or real sun follows in E9, E10 and R6 | SAF-41, SYS-007 |
 | K4 | hold | House without computers | Every line of the hand-control list works. Water stops within 60 s of a 0.5 L/min leak | SYS-006, SYS-007, SYS-009 |
 | K5 | record | Server and internet unplugged | Nothing essential changes. The 30-day test follows | SYS-008 |
 | R1 | hold | Weight, middle, and axle place | The two readings agree within 0.5%, which leaves the hitch load about 15 to 30 kg unsure. Total with axles, garden water and cargo 5,670 kg or less, with 3% to spare. The trailer engineer signs the axle place | SYS-001, chassis.md |
@@ -218,7 +219,9 @@ From the [list before the build](../reports/gate-3/before-the-build.md). The cho
 | I1 | Our own photograph or film | Fire lining before the next layer | I2 |
 | K2 | **STOP 3**, state or label inspector | Protection wires and contacts | I1 |
 | K3 | **STOP 3**, state or label inspector | Sensors and signal wires | I1 |
+| K6 | Our own photograph or film | Every protection acting, on film with the date | C5, E6 |
 | R2 | Our own photograph or film | Axle holes, hangers, torque marks, breakaway test | R3 |
+| R9 | Our own photograph or film | Glue strip, neck and doors before the first move and after it | E10 |
 | R11 | **STOP 3c**, state or label inspector | Before the first night: alarms and ways out tried | C4 |
 | R5 | **STOP 3b**, state or label inspector | Lamps, tape, rear bar, labels | R9 |
 | R6 | **STOP 4**, state or label inspector | Final visit: everything working | R7 |
@@ -261,18 +264,18 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | E1 | Run cables before the linings | S10 | 1 | 3 | 25 | 55 | Licensed electrician |
 | E2 | Prepare the two battery units on the bench | P5 | 1 | 3 | 29 | 16 | Licensed electrician, Fire engineer |
 | E3 | Fit out the power bay | E1, S7 | 1 | 3 | 0 | 70 | Licensed electrician |
-| E11 | First high-voltage test, no supply on | E3, E12, K2, K3 | 1 | 3 | 0 | 6 | Licensed electrician |
-| E8 | Temporary supply for tests | E11 | 1 | 3 | 0 | 4 | Licensed electrician |
+| E11 | First high-voltage test, no supply on | E3, E12, K2, K3, W4, C1, C6 | 1 | 3 | 0 | 6 | Licensed electrician |
+| E8 | Temporary supply for tests | E11, I1 | 1 | 3 | 0 | 4 | Licensed electrician |
 | E12 | Roof cable entries | S6, E1 | 2 | 3 | 2 | 4 | Licensed electrician |
-| E4 | Roof panels and roof shutdown | E12, E3 | 2 | 3 | 8 | 22 | Licensed electrician |
-| E5 | Earth, breakers and insulation test | E8, E4, I2, I3, W5, W6, G5, D2, C2 | 1 | 3 | 0 | 20 | Licensed electrician |
-| E6 | Battery in, first power | E5, E2, R3 | 2 | 3 | 0 | 22 | Licensed electrician |
-| E9 | First shore power | E6 | 2 | 3 | 0 | 8 | Licensed electrician |
-| E10 | First sun on the battery | E6, R9 | 2 | 3 | 0 | 9 | Licensed electrician |
+| E4 | Roof panels and roof shutdown | E12, E3, E11 | 2 | 3 | 8 | 22 | Licensed electrician |
+| E5 | Earth, breakers and insulation test | E8, E4, I2, I3, W5, W6, G5, D2, C2, R2, R5 | 1 | 3 | 0 | 20 | Licensed electrician |
+| E6 | Battery in, first power | E5, E2, R3, K6 | 2 | 3 | 0 | 22 | Licensed electrician |
+| E9 | First shore power | E6, R4 | 2 | 3 | 0 | 8 | Licensed electrician |
+| E10 | First sun on the battery | E6, R9, E9 | 2 | 3 | 0 | 9 | Licensed electrician |
 | C1 | Air ducts, exchanger, hood and fans | S10 | 1 | 2 | 53 | 2 | Technician with EPA 608 certificate |
 | C6 | Lay and test the refrigerant pipes | C1, S7 | 2 | 3 | 4 | 10 | Technician with EPA 608 certificate |
 | C2 | Set and connect the climate units | C6, E3, I1 | 2 | 3 | 4 | 10 | Technician with EPA 608 certificate, Licensed electrician |
-| C5 | Let the refrigerant in | C2, K2, G5 | 2 | 3 | 3 | 4 | Technician with EPA 608 certificate |
+| C5 | Let the refrigerant in | C2, K2, G5, E5, K6 | 2 | 3 | 3 | 4 | Technician with EPA 608 certificate |
 | C4 | Measure the air | C2, E6, I3, K4, I4, R4, R11 | 1 | 2 | 18 | 0 | no |
 | I1 | Close linings and lay the floor covering | W4, E1, C1, C6, E11, E12, K2, K3 | 2 | 2 | 90 | 4 | State or label inspector |
 | I2 | Kitchen and storage | I1 | 2 | 2 | 110 | 0 | no |
@@ -282,7 +285,7 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | G2 | Three water loops, leak-tested | G1 | 1 | 2 | 45 | 0 | no |
 | G3 | Lamps | G1 | 1 | 2 | 15 | 5 | Licensed electrician |
 | G4 | Mushroom boxes with suction | G1 | 1 | 2 | 26 | 0 | no |
-| G5 | Put the garden into the house | G2, G3, G4, I1 | 2 | 2 | 45 | 0 | no |
+| G5 | Put the garden into the house | G2, G3, G4, I1, E8 | 2 | 2 | 45 | 0 | no |
 | G6 | First planting | G5, D4, K4, W7 | 1 | 1 | 18 | 0 | no |
 | D1 | Get the dosing machine | P5 | 1 | 2 | 15 | 0 | no |
 | D2 | Bay, tray, lock and road mounts | I1, D1 | 2 | 2 | 45 | 0 | no |
@@ -292,13 +295,14 @@ Skill: 1 careful beginner, 2 experienced hobby builder, 3 trade level. Own and p
 | K1 | Six controllers on a test board | P5 | 1 | 3 | 75 | 0 | no |
 | K2 | Hard-wired protection | E1, S10 | 1 | 3 | 29 | 16 | Licensed electrician |
 | K3 | Sensors and signal wires | S10 | 1 | 2 | 45 | 0 | no |
-| K4 | Join controls and house | K1, K2, K3, E6, W6, C5, R4 | 2 | 3 | 75 | 0 | no |
+| K6 | Every protection acts | K2, E5, I4 | 2 | 3 | 8 | 6 | Licensed electrician |
+| K4 | Join controls and house | K1, K2, K3, E6, W6, C5, R4, E9 | 2 | 3 | 75 | 0 | no |
 | K5 | Server, network and Starlink | K4 | 1 | 2 | 26 | 0 | no |
 | R1 | Weigh the house on its stands | I2, I3, I4, W6, G5, D2, E4, C2, K3 | 2 | 2 | 16 | 6 | Licensed engineer for trailers |
 | R2 | Drill the webs and hang the axles | R1 | 2 | 3 | 70 | 6 | Licensed engineer for trailers |
 | R3 | Fix the frame of the battery units | R2, E2 | 2 | 2 | 18 | 0 | no |
 | R4 | Hitch, legs, jacks and chains | R2, R3, E6 | 2 | 2 | 26 | 4 | Licensed engineer for trailers |
-| R9 | Move the house out of the hall and set it up again | R4, R5 | 2 | 2 | 16 | 3 | Licensed engineer for trailers |
+| R9 | Move the house out of the hall and set it up again | R4, R5, E9 | 2 | 2 | 16 | 3 | Licensed engineer for trailers |
 | R10 | Set and pull-test the ground anchors | R9, E9, E10 | 2 | 2 | 16 | 4 | Licensed structural engineer |
 | R11 | First switching on with ground straps on | R10, I4 | 2 | 3 | 0 | 4 | Licensed electrician |
 | R5 | Lights, tape, rear guard and labels | R2 | 1 | 2 | 26 | 0 | no |

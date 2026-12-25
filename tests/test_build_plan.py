@@ -31,7 +31,9 @@ def test_order_of_the_studies():
                       ("W4", "I1", "pressure test before closing"), ("E1", "I1", "wires seen before closing"), ("C1", "I1", "ducts seen before closing"), ("K3", "I1", "sensors before closing"), ("E2", "E6", "battery box first"),
                       ("K4", "D4", "protections before chemicals"), ("W7", "D4", "chlorine out before acid in"), ("R4", "C4", "legs before sleeping"), ("R4", "K4", "legs before living in it"), ("I4", "C4", "alarms before sleeping"), ("E8", "W5", "a supply before the heater test"), ("E3", "E4", "red switch before its test"), ("K2", "I1", "protection wires before closing"), ("P4", "P6", "test pieces before the release"), ("P6", "P5", "release before ordering"), ("S12", "S7", "hold-down bars"), ("W7", "G6", "clean water before planting"), ("R6", "R7", "trials before the scale"), ("R7", "R8", "scale before towing"), ("I4", "R6", "alarms before trials"), ("R4", "R9", "legs and chocks before moving out"), ("R9", "E10", "outdoors before the sun"), ("R9", "R10", "outdoors before anchors"), ("R10", "C4", "anchors before sleeping"), ("G6", "R7", "plants aboard on the scale"),
                       ("E11", "I1", "high-voltage test before the linings"), ("C6", "I1", "refrigerant pipes tested before the linings"), ("E12", "I1", "roof entries before the linings"), ("E3", "I1", "power bay seen before the linings"), ("E11", "E8", "tested before any supply"),
-                      *[(x, "E5", "fixed before the second high-voltage test") for x in ("I2", "I3", "W5", "W6", "G5", "D2", "C2")], ("E6", "R4", "battery up before the house comes down"), ("D5", "D4", "eye rinse before acid")]:
+                      *[(x, "E5", "fixed before the second high-voltage test") for x in ("I2", "I3", "W5", "W6", "G5", "D2", "C2")], ("E6", "R4", "battery up before the house comes down"), ("D5", "D4", "eye rinse before acid"),
+                      ("R5", "E5", "nobody works on the lamps during the test"), ("E5", "C5", "high voltage before burnable gas"), ("K6", "C5", "alarms tried before burnable gas"), ("K6", "E6", "protections before the battery"),
+                      ("R4", "E9", "house down before shore power"), ("E9", "R9", "shore power before the move"), ("E9", "E10", "shore before sun"), ("E11", "E4", "no panel on the roof in the first test"), ("W4", "E11", "water test before the voltage test"), ("I1", "E8", "no supply while linings are drilled")]:
         assert before(a, b), why
 
 def test_calendar_keeps_order_and_crew():
@@ -122,7 +124,7 @@ def test_gas_and_sun_come_last():
 
 def test_nothing_hides_a_point_before_the_inspector_saw_it(monkeypatch):
     stops = {v[0] for v in plan.P["inspector"].values()}; assert {"1a", "1b", "1c", "2", "2b", "3", "3b", "3c", "4"} <= stops
-    monkeypatch.setitem(plan.STEPS["I1"], "needs", [n for n in plan.STEPS["I1"]["needs"] if n != "C6"]); assert any("inspector C6: I1 can hide it" in x for x in plan.check())
+    monkeypatch.setitem(plan.STEPS["S3"], "needs", ["S2"]); assert any("inspector T4: S3 can hide it" in x for x in plan.check())
 
 def test_ground_panels_are_never_wired():
     """DEC-039: they may ride along as cargo, no step connects them."""
