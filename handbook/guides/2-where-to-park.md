@@ -15,7 +15,7 @@
 - [ ] No steep dip or hump on the way in: the raised part comes close to the truck.* <!-- SAF-28 -->
 - [ ] No engine or generator within 10 m (33 ft), your neighbours' too.* <!-- SAF-23 -->
 - [ ] **Name a solid building within 15 minutes, open day and night.** None? Do not stay when gusts over 18 mph (8 m/s) are forecast.* <!-- SAF-43, NO RULE -->
-- [ ] **No stay with a high over 95 °F (35 °C), or a low under 14 °F (-10 °C) on any day of it or the day before:** the battery.* <!-- electrical -->
+- [ ] **No stay with a high over 95 °F (35 °C), or a low under 23 °F (-5 °C) on any day of it or the day before:** the battery.* <!-- electrical -->
 - [ ] Heat, frost or storm forecast: shelter or a fuelled vehicle in reach, see [Arriving](../routines/1-arriving.md).* <!-- SAF-43 -->
 
 ## 2. Room

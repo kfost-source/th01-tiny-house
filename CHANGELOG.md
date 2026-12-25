@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Handbook: nobody stays in the house when the forecast low is under -5 °C (was -10): the climate units hold to a real -10 °C, and a forecast may be 5 °C wrong.
 - Handbook: new page for the small can under the dosing machine, emptied every day (DEC-057's report); a wheel fire on the door side means the bed window on the other side; after leaving, sideways out of the smoke; sprouts and shoots always cooked; no raw food from a loop before three clean water tests.
 - Handbook: nobody sleeps in the raised bed, at any temperature, until its smoke door closes itself and has been tried (carbon dioxide behind a shut door, climate); after that, forecast low at least -5 °C with both climate units, 2 °C with one.
 - Handbook: slower bends and street corners in wind (sway study, PR 46), nobody sleeps on ice, packed snow or slick mud even with straps, an anchor may move 30 mm at most in its pull test.
