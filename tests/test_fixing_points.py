@@ -33,3 +33,9 @@ def test_a_line_that_is_gone_keeps_the_other_numbers():
 
 def test_a_plate_is_worth_less_near_a_hole_or_another_plate():
     n = D["near"]; assert F.left(n["plate"], 0) == .5 and F.left(n["plate"], 130) == .9 and F.left(n["plate"], 500) == 1 and F.left(n["hole"], 10) == .9
+
+
+def test_what_stands_on_a_shared_plate_names_one_that_exists():
+    names = {i["n"][13] for i in D["items"] if i["n"].startswith("Shared plate ")}; assert names == set("ABCDEFGH")
+    for i in D["items"]:
+        if "stands" in i: assert set(str(i["stands"]).replace(" and ", "").replace(" to ", "")) <= names, i["n"]

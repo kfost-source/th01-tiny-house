@@ -20,12 +20,12 @@
 | One draw at most 25 L or 5 min | | Controls (C) | Leak hidden behind a tap. "Allow long draws", 30 minutes, for the first filling | Agreed, M-11 |
 | Salt behind the filter | µS/cm | Water to controls | Nutrients in drinking water | Main valve shuts |
 | Lamp fault UV-101 | on/off | Water to controls | Untreated water | Main valve shuts |
-| Tank levels, 80% alarm, 90% stop of the waste tank (was 95%), **never of the acid rinse** | 0 to 100% | Water to controls | Grey: shower, basin. Waste: kitchen, toilet, **dosing drains** | Waste and grey count as full (C). Drinking and feed tank: counted as nothing yet, only a message |
+| Tank levels, 80% alarm, 90% stop of the waste tank (was 95%), **never of the acid rinse** | 0 to 100% | Water to controls | Grey: shower, basin. Waste: kitchen, toilet, dosing drains only by hand from the can, at pH 7 or more (DEC-057) | Waste and grey count as full (C). Drinking and feed tank: counted as nothing yet, only a message |
 | Fill meter on the shore water | L | Water to controls | Filling stops at the tank's size (C) | Filling by eye |
 | Hot tank thermometer | °C | Water to controls | 60 °C kept, Legionella (C, M-20) | Counts as too cold: message |
 | Pipe temperature | °C | Water to controls | Frost: warn and drain (C) | Counts as frost; the frost valves need no signal |
-| Feeding permit `feed_permit` | dry contact, closed = may feed (C) | Controls to the level unit, which shows the machine full loops without it | 8 to 20 h, 33 L free in the waste tank (C) | **No feeding,** with an alarm. See "The level unit" |
-| Emergency stop of the feed `doser` | on/off (C) | Controls, and a waste level switch by wire, to feed pump P-501 | Waste tank at 90% (was 95%) | Pump off, **eye rinse stays on**. The machine then waits for a person |
+| Feeding permit `feed_permit` | dry contact, closed = may feed (C) | Controls to the level unit, which shows the machine full loops without it | 8 to 20 h, 33 L free **in the dosing machine's own can, not in the waste tank any more** (DEC-057, C) | **No feeding,** with an alarm. See "The level unit" |
+| Emergency stop of the feed `doser` | on/off (C) | Controls, and by wire a float in the can at 15 L of 50 (DEC-057, was a switch in the waste tank), to feed pump P-501. **A second float at 46 L and the can's valve switch cut the machine's 24 V by wire;** the valve not shut = machine dead | Can at 15 L | Pump off, **eye rinse stays on**. The machine then waits for a person |
 | Dosing state and alarms | text | Dosing machine to controls | Show and pass on | Only `GET /state` on its own computer. Alarm if silent |
 | Loop level, litres arrived, pH, salt, temperature | %, L, 0 to 14, mS/cm, °C | Garden to the level unit and controls | When to feed; the machine checks that what it sent arrived | Unit shows full: no feeding, alarm. Sensors not chosen, **M-04, M-18** |
 | Nutrient loop flow | on/off | Garden to controls | Loud alarm at once (C) | Counts as stopped |
@@ -110,7 +110,7 @@ Decided on 2026-12-24 for M-04, M-05, M-11 and M-24: a small unit between our le
 | System | What it does alone |
 | --- | --- |
 | Water | Main valve shuts. It and each zone have a hand lever (SYS-007). The pump stops too (C): by hand only what the pressure tank holds, about 1.6 L, and the tank's own drain |
-| Dosing machine | No permit, so it finishes its batch and begins no other. The wired waste level switch still stops P-501 |
+| Dosing machine | No permit, so it finishes its batch and begins no other. The float in its can still stops P-501 |
 | Climate | Units hold their last set point by their own thermostat; fans stay on; damper shuts in frost |
 | Electrical | Converters, chargers and breakers work by themselves. The steps at 45, 35 and 25% do not happen; the voltage relay is the last step, **M-26** |
 | Alarms | Heat, smoke, carbon monoxide and carbon dioxide alarms work alone (C) |
