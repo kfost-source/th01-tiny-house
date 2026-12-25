@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """One command from params/th01.yaml to FreeCAD, STEP, Blender and (with keys) Onshape, then the match, mass and clash checks.
 
-Load the toolset, then:  python cad/route/build.py test_rig [--detail light|normal|full] [--onshape] [--release] [--out FOLDER] [--set hole_shift=1]
+Load the toolset, then:  python cad/route/build.py test_rig | house --plan FILE [--detail light|normal|full] [--onshape] [--release] [--out FOLDER] [--set hole_shift=1]
 Builds and checks in _scratch/cad/<model>/out and leaves the released files in cad/ alone, so it runs in any checkout. Ends with an error if anything does not match.
 --release then takes the Git LFS locks and copies the files to cad/freecad, cad/step, cad/blender and cad/parity/<model>, only after every check has passed.
 """
@@ -104,24 +104,31 @@ def alone(W):
 
 
 def main():
-    a = argparse.ArgumentParser(); a.add_argument("model"); a.add_argument("--detail", default="normal", choices=("light", "normal", "full")); a.add_argument("--onshape", action="store_true"); a.add_argument("--release", action="store_true", help="after a pass, lock and replace the files in cad/"); a.add_argument("--out", type=Path); a.add_argument("--set", nargs="*", default=[]); a.add_argument("--accept-list", action="store_true", help="with --release: make the present parts the released list"); a = a.parse_args()
+    a = argparse.ArgumentParser(); a.add_argument("model"); a.add_argument("--detail", default="normal", choices=("light", "normal", "full")); a.add_argument("--onshape", action="store_true"); a.add_argument("--release", action="store_true", help="after a pass, lock and replace the files in cad/"); a.add_argument("--out", type=Path); a.add_argument("--plan", help="for the house model: a file in cad/route/plans"); a.add_argument("--set", nargs="*", default=[]); a.add_argument("--accept-list", action="store_true", help="with --release: make the present parts the released list"); a = a.parse_args()
+    opts, trial, name = {}, False, a.model
+    if a.model == "house" or a.plan:
+        import plan as PL
+        if a.model != "house" or not a.plan: raise SystemExit("REFUSED: house needs --plan, other models take none")
+        pl = PL.load(a.plan); opts, name = dict(plan=pl), str(pl.get("name")); trial = not pl.get("dummy") and not PL.final(pl)
+        if trial and (a.release or a.onshape): raise SystemExit("REFUSED: this plan is not final. A house is only released or uploaded when its plan says final, with date and decision number")
     if a.set and (a.release or a.accept_list or not a.out): raise SystemExit("REFUSED: --set is for trials; give --out a scratch folder, without --release or --accept-list")
     if a.out and (a.release or (ROOT / "cad").resolve() in (a.out.resolve(), *a.out.resolve().parents)): raise SystemExit("REFUSED: files in cad/ are only replaced by --release, without --out")
     if a.accept_list and not a.release: raise SystemExit("REFUSED: --accept-list changes a released file; use it together with --release")
     if a.release and a.detail != "normal": raise SystemExit("REFUSED: released models use the normal mesh detail")
     from concurrent.futures import ThreadPoolExecutor
-    t0 = time.time(); W = ROOT / "_scratch/cad" / a.model; busy = alone(W); a.out = (a.out or W / "out").resolve(); R = a.out / "parity" / a.model.replace("_", "-"); R.mkdir(parents=True, exist_ok=True)
+    t0 = time.time(); W = ROOT / "_scratch/cad" / name; busy = alone(W); a.out = (a.out or W / "out").resolve(); R = a.out / "parity" / name.replace("_", "-"); R.mkdir(parents=True, exist_ok=True)
     for f in ("parity.csv", "mass.json", "overlay.png"): (R / f).unlink(missing_ok=True)
     (R / "summary.txt").write_text("RESULT: NOT FINISHED. The last build stopped before the checks.\n", encoding="utf-8", newline="\n")      # so an old PASS never stands beside new files
-    p, job, P = make(a.model, a.out, W, a.detail, **{k: float(v) for k, v in (s.split("=") for s in a.set)}); t1 = time.time()
+    p, job, P = make(a.model, a.out, W, a.detail, **{k: float(v) for k, v in (s.split("=") for s in a.set)}, **opts); t1 = time.time()
     with ThreadPoolExecutor(2) as ex: [f.result() for f in (ex.submit(blender, W, P["BL"]), ex.submit(step, W, P, job))]
     private(P); fc = read(W / "fc.json"); legs = {"STEP": (read(W / "step.json"), "cad"), "Blender": (read(W / "bl.json"), "mesh")}
     if a.onshape:
         import onshape; legs["Onshape"] = (onshape.run(job, P["STEP"], a.out / "onshape"), "cad")
     rows = [(f"FreeCAD to {n}", r) for n, (leg, kind) in legs.items() for r in check.compare(job, fc, leg, kind)] + [("FreeCAD", r) for r in check.clash_rows(job, fc) + check.road_rows(job, fc, p)]; m = check.rollup(job, fc, p)
-    L = ROOT / "cad/parts" / f"{job['model']}.csv"; N = a.out / "parts" / L.name; N.unlink(missing_ok=True); spec.save_list(job, N) if a.accept_list else None; rows += [("parts list", ("differs from the released list", d, 1, 0, False)) for d in spec.list_differences(job, N if a.accept_list else L)]; check.write_csv(R / "parity.csv", rows); (R / "mass.json").write_text(json.dumps(m, indent=1) + "\n", encoding="utf-8", newline="\n")
+    L = ROOT / "cad/parts" / f"{job['model']}.csv"; N = a.out / "parts" / L.name; N.unlink(missing_ok=True); spec.save_list(job, N) if a.accept_list else None; rows += [("parts list", ("differs from the released list", d, 1, 0, False)) for d in ([] if trial else spec.list_differences(job, N if a.accept_list else L))]; check.write_csv(R / "parity.csv", rows); (R / "mass.json").write_text(json.dumps(m, indent=1) + "\n", encoding="utf-8", newline="\n")
     import overlay; overlay.draw(W, R / "overlay.png", {n: leg for n, (leg, kind) in legs.items() if kind == "cad"}); bad = [x for x in rows if not x[1][4]]
     lines = [f"model {job['model']}, parameters revision {job['revision']}, job {job['id']}, {len(job['parts'])} part numbers, {len(spec.names(job))} placed parts, mesh detail {a.detail}" + (f", TRIAL with {' '.join(a.set)}" if a.set else ""), f"{fc['tool']}; STEP {legs['STEP'][0]['schema']}; {legs['Blender'][0]['tool']}"]
+    if trial: lines.append("TRIAL PLAN, not final: parts not compared with a released list, cannot be released")
     for n in legs:
         r = [x for k, x in rows if k == f"FreeCAD to {n}"]; lines.append(f"FreeCAD to {n:8} {'PASS' if all(x[4] for x in r) else 'FAIL'}   {sum(x[4] for x in r)} of {len(r)} checks")
         for c in ("volume, share", "box, mm", "interface point, mm", "center of gravity, mm"): v = max((x for x in r if x[0] == c), key=lambda x: x[2], default=None); lines.append(f"    worst {c}: {v[2]:.3g} (limit {v[3]:g})" if v else f"    {c}: nothing to compare")

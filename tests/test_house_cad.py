@@ -1,0 +1,127 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""The house script on two made-up bodies: with a floor over the truck and on one level. Clashes and the match between programs are checked by cad/route/build.py."""
+import copy, sys
+from pathlib import Path
+import pytest
+ROOT = Path(__file__).resolve().parent.parent; sys.path[:0] = [str(ROOT / "cad/route")]
+import house_weights, plan as PL, spec  # noqa: E402
+from models import house, joints  # noqa: E402
+P = spec.load(); PLANS = {n: PL.load(n) for n in ("dummy-step", "dummy-flat")}; D = {k: v["density"]["value"] for k, v in P["materials"].items() if "density" in v}
+
+
+def bare(name, **k):
+    """The body alone, without openings, furniture and things to weigh."""
+    q = copy.deepcopy(PLANS[name]); q["blocks"] = [b for b in q["blocks"] if b["name"] == "table"]; q["openings"] = []; q["body"].update(k); return q
+
+
+@pytest.fixture(scope="module", params=list(PLANS))
+def built(request): return house.assemble(P, PLANS[request.param])
+
+
+def test_both_bodies_are_accepted(built):
+    m = house.Model(built.plan["name"], built.parts, ("travel", "home"), getattr(built, "rules", [])); assert spec.problems(m, P) == []
+    assert all(q.number[-6] == "9" for q in built.parts if "-SHL-" in q.number)
+
+
+# where each joint of DEC-027 shows up in the dummy: from (x, y) of its section to the plan's axes
+B = PLANS["dummy-step"]["body"]; T = 137.0; F = joints.FB + 135 + joints.FT; R = 122.0; W, H, DF = B["width"], B["height"], B["deck"]["floor"]; X0 = B["deck"]["front"] - T
+CUTS = {"wall to floor": lambda x, y: (400, x - T, y - F), "wall to roof": lambda x, y: (400, x - T, H + R - y), "wall corner": lambda x, y: (X0 + x, y - T, 1500), "window edge": lambda x, y: (1900, x - T, 600 + y - 400), "skylight edge": lambda x, y: (900 + y - 400, 650, H + R - x),
+        "wheel cover": lambda x, y: (1300, x - T, y - F), "door sill": lambda x, y: (450, W + T - x, y - F), "step over the truck": lambda x, y: (x - T, 900, DF - F + y)}
+
+
+@pytest.fixture(scope="module")
+def step():
+    q = copy.deepcopy(PLANS["dummy-step"]); q["wheels"].update(inward=230, top=100); q["blocks"] = [b for b in q["blocks"] if b["name"] == "table"]      # the study's cover
+    from nanocct.BRepClass3d import BRepClass3d_SolidClassifier      # one per solid; making it anew for every point takes minutes
+    return [(q, house.bounds(q.shape), BRepClass3d_SolidClassifier(q.shape.solids()[0].wrapped)) for q in house.assemble(P, q).parts if "-SHL-" in q.number]
+
+
+def holds(solid, w):
+    from nanocct.gp import gp_Pnt
+    from nanocct.TopAbs import TopAbs_IN
+    solid.Perform(gp_Pnt(*w), 1e-4); return solid.State() == TopAbs_IN
+
+
+@pytest.mark.parametrize("name", CUTS)
+def test_cut_through_the_house_shows_the_joint(step, name):
+    """The middle of every cell of the joint's section, looked up in the solids of the house."""
+    rows = joints.sections(P)[name]; every = [b for *_, a, c in rows for b in (*a, *c)]; inside = lambda b, x, y: b[0] < x < b[1] and b[2] < y < b[3]
+    mid = lambda i: [(a + b) / 2 for a, b in zip(c, c[1:]) if b - a > .01] if (c := sorted({round(b[j], 6) for b in every for j in (i, i + 1)})) else []
+    wrong, tried = [], 0
+    for x in mid(0):
+        for y in mid(2):
+            if name == "door sill" and y < 0 < x: continue      # the floor angle's lower leg runs on under the door; the study left it out
+            want = next((m[0] for *_, m, a, c in rows if any(inside(b, x, y) for b in a) and not any(inside(b, x, y) for b in c)), None); w = CUTS[name](x, y)
+            got = [q.material for q, b, solid in step if all(b[2 * i] < w[i] < b[2 * i + 1] for i in range(3)) and holds(solid, w)]; tried += 1
+            if got != ([want] if want else []): wrong.append((round(x, 1), round(y, 1), want, got))
+    assert tried > 30 and not wrong, wrong[:8]
+
+
+@pytest.mark.parametrize("name", PLANS)
+def test_body_has_no_holes_and_no_double_walls(name):
+    """Without openings, floor + walls + roof + covers must fill exactly the space between the outside and the rooms. Hand sum, in liters."""
+    b = house.assemble(P, bare(name)); q = b.plan; L, W, H = (q["body"][k] for k in ("length", "width", "height")); d = q["body"]["deck"]; (x0, x1), y1, z1, o = q["wheels"]["x"], q["wheels"]["inward"], q["wheels"]["top"], 42.0; wide = W + 2 * T
+    out = (L + 2 * T) * wide * (H + F + R); room = L * W * H
+    if d: out += -d["front"] * wide * (H - d["floor"] + F + R); room += -d["front"] * W * (H - d["floor"])
+    want = out - room + 2 * (x1 - x0) * y1 * z1 - 2 * (x1 - x0 - 2 * o) * (y1 - o + T) * (z1 - o + F); got = sum(s.shape.volume for s in b.parts if "-SHL-" in s.number and "angle" not in s.description)
+    assert got / 1e6 == pytest.approx(want / 1e6, abs=.05)
+
+
+@pytest.mark.parametrize("key, more", [("length", 500), ("width", 300), ("height", 200)])
+def test_a_longer_body_gets_the_right_weight(key, more):
+    """Hand sum of the added floor, walls and roof per square meter. Angles left out."""
+    s = P["shell"]; sk, xps, pvc = D["skin"], D["core"], D["foam_pvc"]; v = lambda k: s[k]["value"]; od, id_, wc, rc = v("wall_skin_outside"), v("wall_skin_inside"), v("wall_core"), v("roof_core")
+    wall, roof, floor = (od + id_) * sk + wc * xps, (od + id_) * sk + rc * pvc, (joints.FB + joints.FT) * sk + (wc - joints.FF) * xps + joints.FF * pvc; b = PLANS["dummy-flat"]["body"]; W, L, H = b["width"], b["length"], b["height"]
+    want = {"length": (W + 2 * T) * (floor + roof) + 2 * H * wall, "width": (L + 2 * T) * (floor + roof) + 2 * H * wall, "height": 2 * ((L + 2 * T) + (W + 2 * T - 2 * od)) * od * sk + 2 * ((L + 2 * T - 2 * od) + (W + 2 * id_)) * wc * xps + 2 * (L + W + 2 * id_) * id_ * sk}[key] * more * 1e-9
+    kg = lambda q: sum(x.shape.volume * 1e-9 * D[x.material] for x in house.assemble(P, q).parts if "-SHL-" in x.number and "angle" not in x.description); assert kg(bare("dummy-flat", **{key: b[key] + more})) - kg(bare("dummy-flat")) == pytest.approx(want, rel=.002)
+
+
+def test_glass_is_as_much_smaller_as_the_readme_says(built):
+    pane = lambda n: max((house.bounds(q.shape) for q in built.parts if q.description == f"Laminated pane 4.4 mm ({n})"), key=lambda b: b[1] - b[0]); hole = {o["name"]: o for o in built.plan["openings"]}
+    for n, less in (("garden window", 70), ("skylight", 45)): b = pane(n); u = hole[n]["u"]; assert (b[0] + 30, b[1] - 30) == pytest.approx((u[0] + less, u[1] - less))      # 30 mm of the pane sit in the frame
+
+
+def test_loose_parts_are_the_real_ones_in_their_place(built):
+    q = {x.number: x for x in built.parts}; u = q["TH01-CLI-HPM-0003-A"]; b = house.bounds(u.shape.moved(built.home.inverse() * u.at[0])); assert b[::2] == pytest.approx([-450, 300, 0]) and u.mass == 24.8
+    box = next(x for x in built.parts if x.number == "TH01-PWR-BAT-9001-A"); o = house.bounds(box.shape.moved(box.at[0])); packs = q["TH01-PWR-BAT-0002-A"]; assert len(packs.at) == 6
+    for a in packs.at: i = house.bounds(packs.shape.moved(a)); assert all(i[k] >= o[k] + 38 - 1e-6 and i[k + 1] <= o[k + 1] - 38 + 1e-6 for k in (0, 2, 4))
+    t = next(x for x in built.parts if x.description == "table"); assert t.states["home"][0].position.Z - t.at[0].position.Z == pytest.approx(700); s = next(x for x in built.parts if x.description == "steps"); assert s.at == [None] and s.states["home"][0]
+
+
+def test_weights_and_hitch_load_agree_with_a_hand_sum():
+    b, rows, t, blocks = house_weights.weigh(P, PLANS["dummy-step"]); r = {x["line"]: x for x in rows}
+    assert r["interior"]["together"] == pytest.approx(71) and r["water_system"]["not_drawn"] == 12 and r["water_system"]["together"] == 30 and r["shell"]["note"] == "LOOK" and t["no_place_on_the_road"] == 12
+    assert t["kg"] == pytest.approx(sum(x["together"] for x in rows) - 12); a = PLANS["dummy-step"]["axle"]["x"]; c = PLANS["dummy-step"]["coupler_x"]; assert t["hitch_kg"] == pytest.approx(t["kg"] * (a - t["cg"][0]) / (a - c))
+
+
+def spoil(f, name="dummy-step"): q = copy.deepcopy(PLANS[name]); f(q); return q
+def block(q, n): return next(b for b in q["blocks"] if b["name"] == n)
+
+
+@pytest.mark.parametrize("f, words", [
+    (lambda q: q.pop("wheels"), "wheels"), (lambda q: q["body"].pop("deck"), "write null"), (lambda q: q.update(colour="red"), "unknown key colour"), (lambda q: q.update(sizes_are="glass"), "finished hole"), (lambda q: q.pop("undrawn"), "undrawn missing"),
+    (lambda q: q.update(status="final"), "a final plan needs"), (lambda q: q["openings"][0].update(v=[600, 1950]), "does not lie inside"), (lambda q: q["openings"][4].update(v=[20, 1700]), "a door starts at 0"), (lambda q: q["openings"][0].pop("opens"), "opens missing"),
+    (lambda q: q["openings"][1].update(v=[700, 1500]), "does not lie inside"), (lambda q: block(q, "bench").pop("label"), "label"), (lambda q: block(q, "bench").update(boxes=[[1, 2, 3, 4, 5]]), "needs boxes"), (lambda q: block(q, "bench").update(number="TH01-INT-LNG-9002-A"), "used twice"),
+    (lambda q: block(q, "bench").update(kg={"water_system": 3}), "needs kg there"), (lambda q: block(q, "steps").pop("home"), "needs home"), (lambda q: block(q, "heater in the bench").update(inside=["bed 2"]), "not in the plan"), (lambda q: q.pop("list_kg"), "list_kg")])
+def test_incomplete_plans_are_refused_in_words(f, words):
+    bad = PL.problems(spoil(f)); assert any(words in b for b in bad), bad
+    with pytest.raises(SystemExit, match="PLAN REFUSED"): house.assemble(P, spoil(f))
+
+
+@pytest.mark.parametrize("f, words", [
+    (lambda q: block(q, "battery").update(boxes=[[100, 600, 47, 1453, -532, -142]]), "do not fit"), (lambda q: block(q, "outdoor unit").update(boxes=[[-450, -200, 300, 1100, 0, 520]]), "does not fit in its box"), (lambda q: block(q, "outdoor unit").update(use=["TH01-CLI-HPM-0099-A"]), "not a loose part"),
+    (lambda q: block(q, "heater in the bench").update(boxes=[[1000, 1100, 800, 900, 0, 100]]), "is not inside")])
+def test_parts_that_do_not_fit_are_refused(f, words):
+    with pytest.raises(SystemExit, match=words): house.assemble(P, spoil(f))
+
+
+def test_turned_battery_box_still_holds_six_packs():
+    q = spoil(lambda q: block(q, "battery").update(boxes=[[100, 1660, 400, 920, -532, -142]])); b = house.assemble(P, q); assert len(next(x for x in b.parts if x.number == "TH01-PWR-BAT-0002-A").at) == 6
+
+
+@pytest.mark.parametrize("args", [["--release"], ["--onshape"], ["--release", "--accept-list"]])
+def test_a_house_that_is_not_final_cannot_leave_the_scratch_folder(monkeypatch, tmp_path, args):
+    import build, yaml
+    q = spoil(lambda q: q.pop("dummy")); f = tmp_path / "p.yaml"; f.write_text(yaml.safe_dump(q)); monkeypatch.setattr(sys, "argv", ["build.py", "house", "--plan", str(f), *args])
+    with pytest.raises(SystemExit, match="not final"): build.main()
+    q.update(status="final", final=dict(date="2026-12-24", decision="DEC-099")); assert PL.final(q) and not PL.final(PLANS["dummy-step"])

@@ -1,0 +1,51 @@
+# Plan files: one house, one file
+
+`models/house.py` draws a whole house from one of these files and `params/th01.yaml`. No length of a house stands in the script.
+
+```text
+python cad/route/plan.py cad/route/plans/dummy-step.yaml              what is missing or impossible in the file, in words
+python cad/route/build.py house --plan cad/route/plans/dummy-step.yaml   draw it, match check, clash check
+python cad/route/house_weights.py cad/route/plans/dummy-step.yaml     weights beside the plan's list, load on the hitch
+```
+
+`dummy-step.yaml` (with a floor over the truck) and `dummy-flat.yaml` (one level) are the examples to copy. They are made-up bodies, not TH-01.
+
+**A house that is not final cannot be released or uploaded.** It needs `status: final` and `final: {date: ..., decision: DEC-...}`. Until then `build.py` only writes to `_scratch`.
+
+## Axes
+
+Millimeters. x from the inside of the lower room's front wall to the rear, y from the inside of the sun-side wall to the far side, z from the finished lower floor up. The floor over the truck has negative x. These are the axes of `interior/concepts.yaml`.
+
+## Keys
+
+| Key | Meaning |
+| --- | --- |
+| `name`, `status`, `final`, `dummy` | Short name; `trial` or `final`; date and decision; `dummy: true` only for test bodies |
+| `sizes_are` | Always `finished hole`: the opening after its edge is closed. The visible glass is 70 mm smaller on every side of a window (frame 65, gap 5) and 45 mm at the skylight |
+| `coupler_x` | Hitch pin or ball |
+| `body` | Inside `length`, `width`, `height` of the lower room, `floor_above_road`, and `deck: {front, floor}` or `null` |
+| `wheels` | Finished covers in the room: `x` from and to, `inward` from the wall, `top` above the floor. Both sides the same |
+| `openings` | `name`, `kind`, `side`, `u`, `v`, `opens`. `u, v` are x, z on sides `sun` and `far`; y, z on `front`, `rear` and `step` (wall under the deck); x, y on `roof` and `floor`. Kinds: `window`, `skylight`, `door`, `hatch`, `hole` (ducts, vents, drains) |
+| `blocks` | Everything that stands in, under or on the house, see below |
+| `undrawn` | Every weight without a part: `line` (budget line), `item`, `kg`, `at: [x, y, z]` of its middle |
+| `list_kg` | The plan's own total per budget line, to compare with |
+| `axle` | `x` of the middle between the axles. Their own weight goes in `undrawn` at that x |
+
+## Blocks
+
+| Key | Meaning |
+| --- | --- |
+| `kind` | `space`: an outline from the plan. `parts`: real loose parts from `models/equipment.py`, named in `use`, stacked upward from the low corner of the box. `battery`: box with six packs, arranged by the script |
+| `boxes` | One or more `[x0, x1, y0, y1, z0, z1]`; several make one stepped part. `parts` and `battery` take one |
+| `number` | Part number, not for `parts` |
+| `kg` | `{budget line: kg}`. The line of the part number is drawn; shares of other lines are counted as not drawn, at the middle of the block |
+| `label` | Where the weight of a `space` comes from: ASSUMED, CALCULATED, SOURCED, SIMULATED or MEASURED |
+| `more_places` | Shifts `[x, y, z]` of further copies; `kg` is for all together |
+| `travel: false` | Not there on the road |
+| `home` | Shift `[x, y, z]` of its place at home, or `false` if it is not there. Without it, it stays where it is |
+| `inside` | Names of blocks that share its room on purpose. Every other overlap is a clash |
+| `turn` | 90, 180 or 270 degrees, for `parts` |
+
+Outlines that stand against a wall are notched for the 40 x 40 x 2 mm inside angles, and the build says which. Real parts are not: they must keep clear.
+The lower leg of the floor angle runs on under the front door; its upright leg stops there, because the skirt of the sill takes its place.
+Not drawn yet, because nothing is agreed: frame, glue strips on it, doublers at the step, frames of door and hatch, leaf of the hatch.

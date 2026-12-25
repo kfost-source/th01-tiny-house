@@ -1,0 +1,39 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# The same made-up body on one level, like a bumper-pull, to prove the scripts. NOT a house of TH-01: every length here is invented for the test.
+# Every key is explained in cad/route/plans/README.md. Check a plan with:  python cad/route/plan.py cad/route/plans/dummy-flat.yaml
+name: dummy-flat
+status: trial                       # trial or final. A house that is not final cannot be released
+dummy: true                         # part numbers from 9000, may be released as a test model
+sizes_are: finished hole            # openings are the hole in the wall with its edge closed, not the glass and not the frame
+coupler_x: -1300                    # ball
+body:
+  length: 2600                      # inside, lower room
+  width: 1500
+  height: 1900
+  floor_above_road: 837
+  deck: null
+wheels: {x: [900, 1700], inward: 252, top: 172}
+axle: {x: 1300}                      # middle between the axles
+openings:
+  - {name: garden window, kind: window, side: sun, u: [1100, 2200], v: [600, 1500], opens: fixed}
+  - {name: rear window, kind: window, side: rear, u: [400, 1100], v: [700, 1500], opens: out}
+  - {name: skylight, kind: skylight, side: roof, u: [900, 1900], v: [300, 1000], opens: fixed}
+  - {name: front door, kind: door, side: far, u: [150, 750], v: [0, 1700], opens: out}
+  - {name: bay hatch, kind: hatch, side: far, u: [1900, 2400], v: [900, 1400], opens: out}
+  - {name: drain, kind: hole, side: floor, u: [300, 360], v: [200, 260]}
+  - {name: air intake, kind: hole, side: front, u: [600, 760], v: [300, 460]}
+blocks:
+  - {name: battery, kind: battery, number: TH01-PWR-BAT-9001-A, boxes: [[100, 710, 47, 1453, -532, -142]], kg: {battery: 316}}
+  - {name: outdoor unit, kind: parts, use: [TH01-CLI-HPM-0003-A], boxes: [[-450, -160, 300, 1100, 0, 520]], kg: {climate: 25}}
+  - {name: bench, kind: space, number: TH01-INT-LNG-9001-A, boxes: [[1750, 2600, 0, 500, 0, 450]], kg: {interior: 15}, label: ASSUMED}
+  - {name: heater in the bench, kind: space, number: TH01-WAT-HOT-9001-A, boxes: [[1900, 2200, 100, 400, 100, 400]], inside: [bench], kg: {water_system: 8}, label: ASSUMED}
+  - {name: tank round the wheel, kind: space, number: TH01-WAT-FRS-9001-A, boxes: [[1000, 1600, 0, 500, 172, 500], [1000, 1600, 262, 500, 50, 172]], kg: {water_system: 10}, label: ASSUMED}
+  - {name: sink cabinet, kind: space, number: TH01-INT-KIT-9001-A, boxes: [[1750, 2500, 1000, 1500, 0, 850]], kg: {interior: 30, water_system: 12}, label: ASSUMED}
+  - {name: table, kind: space, number: TH01-INT-LNG-9002-A, boxes: [[1800, 2400, 550, 950, 0, 40]], home: [0, 0, 700], kg: {interior: 6}, label: ASSUMED}      # lies on the floor on the road
+  - {name: steps, kind: space, number: TH01-INT-STP-9001-A, boxes: [[150, 750, 700, 1000, 10, 210]], travel: false, home: [0, 950, -600], kg: {raised_part: 12}, label: ASSUMED}      # outside, only at home
+  - {name: roof panel, kind: space, number: TH01-PWR-SOL-9001-A, boxes: [[-50, 750, -80, 700, 2060, 2095]], more_places: [[0, 800, 0]], kg: {solar: 28}, label: ASSUMED}
+undrawn:                            # every weight without a part, with its middle, so that the hitch load can be calculated
+  - {line: chassis, item: frame, kg: 150, at: [800, 750, -250]}
+  - {line: chassis, item: axles and wheels, kg: 60, at: [1300, 750, -400]}
+  - {line: automation, item: controls, kg: 5, at: [500, 750, 1500]}
+list_kg: {chassis: 210, shell: 260, windows_doors: 115, battery: 316, climate: 25, water_system: 30, interior: 51, raised_part: 12, solar: 28, automation: 5}      # the plan's own weight list per budget line; made-up figures, off on purpose in two lines
