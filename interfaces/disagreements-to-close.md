@@ -4,7 +4,7 @@
 
 **Most dangerous first:** N-48 and N-27 (sleeping in the cold, now also off the grid), N-42 (battery gas), N-17 with N-18 (refrigerant), N-19 with N-20 (smoke), N-47 (silent siren).
 
-**Decided 2026-12-25, 04:15 UTC. Kurt: about 27 kWh of lithium in wall units of the Powerwall kind, no lead, and a life off the grid much like on a hookup, with less energy used. And later: "The batteries must stay on board the tiny house somewhere at all times."** The project lead's plan on top of that: no diesel heater. What this does here:
+**Decided 2026-12-25, 04:15 UTC. Kurt: about 27 kWh of lithium in wall units of the Powerwall kind (since 04:39 UTC: a flat pack under the floor), no lead, and a life off the grid much like on a hookup, with less energy used. And later: "The batteries must stay on board the tiny house somewhere at all times."** The project lead's plan on top of that: no diesel heater. What this does here:
 
 - **Decided, and struck once each design has the heater out,** marked †: N-20, N-30, N-31 (when it may start), N-22 (its lock on hood, shower and mushroom fan), N-34 (openings near its exhaust), N-28 and M-38 (its fuel), and the heater's part of N-09, N-26, M-29 and N-42. Until then its sentence stays valid for any text that still has a heater.
 - **The lead version is out.** No N or M point hung on it alone. Its page stays as a record. Its one softer rule, "a dead gas sensor does not stop the fans", goes with it: **with lithium a lost gas signal counts as gas.**
@@ -61,7 +61,7 @@ When the commit is in main the point can be closed, unless the last column names
 | Point | Ready sentence |
 | --- | --- |
 | **N-47, N-43** | "The cold night alarm is armed by the evening test or by a frost thermostat, not by the heater switch." See [ICD-13](ICD-13-cold-night-alarm.md) |
-| **N-22** † | "The lock against the diesel heater holds hood, shower and mushroom fan; the drawing list names all three." |
+| **N-22** † | "The hood runs only while the mushroom box proves 5 Pa under the room, or while a person has switched it to empty; if the suction is lost the hood stops at once." The switch must not be set by mistake: proposal, a contact that only an empty shelf closes |
 | **M-13** | "The load list takes over the garden's table (f2044a2) and the water's; none is left without watts." |
 
 ### Climate
@@ -103,7 +103,7 @@ When the commit is in main the point can be closed, unless the last column names
 | **M-52** | Kurt, plumbing | Plumbing has a sentence ready: all drinking water out in 10 minutes by one person without power, 7.8 minutes on assumed hand times; dirty tanks must survive freezing, none was frozen. It waits: plumbing is still finding out how near 10 minutes **all** water can come, and Kurt decides on the wording |
 | **M-12** | Plumbing | Agreed: "The waste sum counts the dosing machine's rinse water, 4.2 L a day into the rear tank" |
 | **M-21** | Requirements, controls | Plumbing: **no zones any more.** "One house valve, XV-102, shuts all taps, and each tap has its hand stop." DEC-023 (four) and `water/` (five) are the old design; whoever keeps them changes them |
-| **N-03** | Garden | "The mushroom boxes are opened only while their fan runs, and an alarm says when it stands still." Agreed by the garden |
+| **N-03** | Garden, requirements | "After a minute without suction: alarm, box stays shut. Its fan stops on smoke, battery gas and unknown gas like all others; both flaps fall shut by themselves." SAF-20 needs a sentence for the hatch: how long, with which air flow, with the hood off |
 | **N-04** | Garden, electrical | "A second clock or a hand switch at the bed cuts all garden lamps, dark from 22:00 to 6:00. Pumps never hang on it." Agreed by the garden; electrical draws it |
 
 ## C. Really open between two designs
@@ -111,7 +111,7 @@ When the commit is in main the point can be closed, unless the last column names
 | Point | The two sides | Proposal |
 | --- | --- | --- |
 | **N-27, N-48** cold nights off the grid | Kurt wants a life off the grid much like on a hookup. The rule of 04:00 UTC: nobody sleeps there on battery under 10 °C | **The energy is there for one night if the big loads are locked off by wire.** At -15 °C, from full to empty: 19.9 hours new, 15.9 aged, 8.0 aged with one of the two units dead. Without the lock 11.5, 9.2 and 4.6 hours. But such a night takes about 14 kWh, more than the roof brings on most winter days, so not many in a row. Proposal: electrical draws the lock, climate then sets a line for battery nights, and the alarm gets a third position whose green lamp needs the lock's own contact. **Until then the strict rule stays.** Climate, electrical |
-| **N-09, M-58** battery place † in part | Kind decided: two wall units of lithium. Fire: no place on the house is shown to let everybody out | **Kurt: they stay on board at all times.** Carts, truck and a fixed stand are out, and nothing in lists A to C hangs on them any more. The bed fire thread looks for the best place on board, plan changes allowed; gas in wind: [gas-in-wind.md](../reports/gate-3/gas-in-wind.md). No box of our own around them |
+| **N-09, M-58** battery place † in part | The owner: on board at all times, flat under the floor like in an electric car. Fire and gas: no outlet is shown to leave a way out clear; blast in a closed box is not solved; tanks hang in the same bays | [ICD-14](ICD-14-floor-battery.md) holds one set of sizes for the five threads. Nothing opens under the floor; gas-tight floor above; plumbing says which tanks can move. Pack, gas, cells, road, trailer |
 | **N-37, M-31** cool sleeping place | SAF-21 asks 24 hours without the climate units. Climate reaches about 20, with the bed window shut for cooling and open for air | The rule says "leave" for hot nights without cooling; the wet pad only gives time to go. Climate and requirements |
 | **M-39** red switch | Electrical: it makes both halves dark. Air: the fans that clear a gas stop with it | Label and card: "Only for smoke or fire you see, or when somebody can't let go of a live part. Never for a smell, hissing or a gas alarm." Sleepers never depend on it. Electrical, layout |
 | **N-07** frame and shell | Each counts on the other for twist | One joint run with the repaired neck, frame alone first; until then neither counts the other. Trailer, shell |
@@ -125,11 +125,11 @@ When the commit is in main the point can be closed, unless the last column names
 | **N-05** noise at the pillow | 30 dBA asked; exchanger 12 to 15 too loud without a silencer, pump and outdoor unit unknown | One sum of all night machines, by climate. Garden: no pump chosen; a typical one lists up to 40 dB at 1 m, which alone could break 30 dBA; it would run one minute in 30 at night and must be tried at the pillow |
 | **M-43** loose panels in a storm | Kurt has decided that the eight loose panels come along. DEC-039 connects none on any ground for now, and no place outdoors is drawn | Draw a place, in the house on the road and outdoors at the stop, that holds the storm of SAF-17. Until then nobody sleeps with the stack in the aisle. Whether they may ever be connected on the ground is for the project to solve. Layout, electrical |
 
-| **N-50** frost lock of the outside unit | Lock frees at 6 °C, the unit's heater stops at 5; the case can be warm and the core frozen | Our own warmer outside the unit holds 10 °C. Once under 4 °C: no charging until a cold chamber test has set the wait. Nobody lowers the lock. Battery, electrical |
-| **N-51** heat outside | 46 to 53 °C in Phoenix against 45 in SAF-02 | The rule stays; shade and air must be shown to hold it. Battery |
+| **N-50** frost lock | Lock frees at 6 °C, a pack's own heater stops at 5; the case can be warm and the core frozen | The warmer's switch-off lies above the lock's release, about 8 °C. After frost no charging until a cold chamber test has set the wait. Pack, electrical |
+| **N-51** heat of the pack | No sum for the floor pack; SAF-02 allows 45 °C | The rule stays; insulation, shade and cooling must be shown to hold it. Pack |
 | **N-52** a half goes dark by itself | Nobody is woken, and the voltage jumps | "One battery unit off without a known cause: alarm at the bed, everybody out, nobody sleeps there until the cause is known." A clamp for the peak. Electrical, controls |
-| **N-53** no fault by wire | The unit tells faults by data only | Two heat contacts of different kinds on each case, wired to the alarms. Electrical, battery |
-| **N-54** energy and weight | 30.7 kWh and 412 kg against 28.6 and 490 to 537 | "28.6 kWh, 22.9 usable, 537 kg until the place is drawn." Requirements, weight |
+| **N-53** no fault by wire | Wall units tell faults by data only | In a pack of our own: two sensors of different kinds in each half's case and heat contacts on the cells, wired to the alarms. Pack, electrical |
+| **N-54** energy and weight | 30.7 kWh and 412 kg in the lists; the owner wants about 27 | Until the pack has a weight: 27 kWh, 412 kg, marked as waiting. Pack, requirements, weight |
 
 **Closed already:** N-35. **Answered in main since:** the M-points on water hardness, nutrient water and days away (DEC-032).
 

@@ -1,6 +1,6 @@
 # Where two designs disagree, part 2
 
-2026-12-25, found while writing [ICD-08](ICD-08-garden-sleeping.md), [ICD-09](ICD-09-shell-chassis.md), [ICD-10](ICD-10-solar-roof.md), [ICD-11](ICD-11-towing-tanks.md), [ICD-13](ICD-13-cold-night-alarm.md), [ICD-14](ICD-14-outside-battery.md) and the [climate sequences](climate-sequences.md). For the shorter gooseneck. It continues [mismatches.md](mismatches.md); the numbers are separate so that nobody else's list changes.
+2026-12-25, found while writing [ICD-08](ICD-08-garden-sleeping.md), [ICD-09](ICD-09-shell-chassis.md), [ICD-10](ICD-10-solar-roof.md), [ICD-11](ICD-11-towing-tanks.md), [ICD-13](ICD-13-cold-night-alarm.md), [ICD-14](ICD-14-floor-battery.md) and the [climate sequences](climate-sequences.md). For the shorter gooseneck. It continues [mismatches.md](mismatches.md); the numbers are separate so that nobody else's list changes.
 
 **Nothing is settled here.** Each owner named in the last column decides. Many come from branches not merged yet and may be gone by the time they are. "Extends" or "same as" an M-number means: one decision closes both.
 
@@ -72,5 +72,5 @@
 | **N-38** | Controls: lamps follow their own battery half. Hood on when cooking | Twin: when half B's dryer stops, half A's lamps run on and the rooms reach 75%; the hood makes warm rain worse. Charging stops at 50 °C in the code, 45 °C in SAF-02, 44 °C in the newest advice | Damp, and a battery that charges too hot | Controls, electrical |
 | **N-39** | DEC-029: with the room unit lost, the garden unit can follow the rooms | No output to the garden unit exists | Cooling is lost although a unit works | Controls |
 | **N-05** | SYS-010 30 dBA; brief 25 for the garden | Pump runs 2 of every 15 minutes all night; outdoor unit 1.7 m from the pillow. No sound value for either | Nobody can say if the bed is quiet | Garden, climate |
-| **N-54** | Shared file and weight list: 30.7 kWh, 412 kg with box | Two outside units: 28.6 kWh, 490 to 537 kg complete | Weight, hitch and every sum of hours are off | Requirements, weight |
+| **N-54** | Shared file and weight list: 30.7 kWh, 412 kg with box | Two outside units: 28.6 kWh, 490 to 537 kg complete. Since 04:39 UTC a floor pack of about 27 kWh, weight not known | Weight, hitch and every sum of hours are off | Requirements, weight |
 | **N-11** | Shared numbers and DEC-006: five roof panels | Electrical and layout: six, or four. The sixth covers the hood outlet and pushes the fan into a wall | Odd number: one row is dead. Weight 14 kg each | Requirements, after the weight decision |

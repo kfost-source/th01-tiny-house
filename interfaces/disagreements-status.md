@@ -24,7 +24,7 @@
 | N-29 | Leaving point on battery | New SAF-22: first half at 20%, or the other half under 50%. Controls' plan and card 4 say 50% for the whole battery | Controls, handbook |
 | N-44 | Bed window for stale air | Open until under 1,500 ppm. Climate's report still says 5 minutes | Climate |
 | N-45 | Who leaves first in heat | Children, older, ill and pregnant people and pets, before the screens. Climate's list still has screens first | Climate |
-| N-22 | Mushroom fan and heater | One switch for all three fans in electrical's report; its drawing list names two **Falls away: no diesel heater (project lead, 04:15 UTC); struck when the design has it out** | Electrical |
+| N-22 | Mushroom fan and heater | **Falls away: no diesel and no spare heater (project lead); struck when the design has it out.** What comes instead: the hood runs only while the mushroom box proves 5 Pa under the room, or is switched to "empty" (climate, by the garden, waiting) | Controls, electrical |
 | N-12 | Roof panels in the wind | Strips and a wire net (DEC-044). **Not shown to hold** until pull tests | Roof mounts |
 | N-13 | Roof anchor | New SAF-26: platform with a rail; the anchor is only a leash, tested to 22 kN. The build plan tests it to a load nobody has named yet, and no platform is in the plan | Requirements, shell |
 | N-11 | Number of roof panels | Six (DEC-040). Shared file still five | Requirements |
@@ -50,20 +50,20 @@
 | N-02 | Air at the pillow | Fresh air into the rooms first is now in ICD-03. The newest air page (ad74573, waiting) follows it: all fresh air into the rooms, bed fan 20 L/s. **Climate's sequence still blows 10 of 15 L/s straight at the bed.** What plants breathe out at night is in no sum | Project lead, climate |
 | N-32 | When the 30 minutes count | SAF-21: from the alarm. Climate and controls: only above 26 °C or when warmer outside | Requirements |
 | N-34 | Windows near the exhaust | The heater's place moved again, so the list of windows is out of date **Falls away: no diesel heater (project lead, 04:15 UTC); struck when the design has it out** | Layout |
-| N-09 | Heater, battery, tank in one bay | **Kind decided by Kurt: two lithium wall units, about 27 kWh; no heater, no lead.** They stay on board. **Least bad place: a notch in each long side behind the wheels** (304446c, waiting); neither it nor any other is shown to let everybody out | Battery, fire, electrical |
+| N-09 | Heater, battery, tank in one bay | **Decided by the owner: about 27 kWh of lithium, on board, flat under the floor like in an electric car** (passed on 04:39 UTC). The heater is out. Now pack, waste tank and grey tank want the same bays, and no outlet for its gas is shown to leave a clear way out | Pack, gas, plumbing, layout |
 | N-01 | Bed door or curtain | Door chosen (DEC-046). It stands open for sleeping and shuts on smoke only (SAF-14 in the waiting batch). The air page agrees: shut, with the bed fan stopped, 2,700 ppm | Layout, climate |
-| N-03 | Mushroom box without its fan | The heater that stopped it falls away. The fan can still fail; the garden has agreed to an alarm. Mushrooms are optional since DEC-032 | Garden |
+| N-03 | Mushroom box without its fan | The heater that stopped it falls away. After a minute without suction: "mushroom box: do not open". **Open: a hatch opened for picking does not keep the 5 Pa of SAF-20;** a rule is missing. The box is optional and not ready to build (f0ceceb, waiting) | Garden, requirements |
 | N-04 | Light at the pillow | Blind chosen (DEC-043). A stuck lamp clock and a hand switch are open | Garden, electrical |
 | N-05 | Noise at the pillow | Exchanger with two soft silencers: 23 to 28 dBA (ad74573, CALCULATED). **28.3 are allowed for everything but the garden, so in the careful case nothing is left** for climate units, refrigerator, pump and bed fan. No figure for those | Garden, climate |
 | N-10 | Rating of the front legs | Project lead and build plan: 44 kN, from a newest sum that is not reviewed. The trailer study on file has 26 kN on the worst leg, so SAF-16 asks 52. **Until that sum is reviewed, plan with 52** | Trailer |
 | N-06 | Bolts without glue | Waits for the new neck joint. Life, 3 g and the mark are not worked out | Shell |
 | N-08 | House on its frame in a storm | Rear bolts and glue ends too weak in the last sum | Shell |
 | N-07 | Frame and shell lean on each other | Waits for the new neck joint | Trailer |
-| N-50 | Frost lock against the unit's own heater | Lock frees charging at 6 °C, the heater stops at 5. A core may still be frozen when the case is warm. [ICD-14](ICD-14-outside-battery.md), section 3 | Battery, electrical |
-| N-51 | Outside unit in Phoenix heat | 46 to 53 °C against the 45 of SAF-02 (SIMULATED) | Project lead, battery |
-| N-52 | One unit is a whole half | Half the house dark, a voltage peak, and nobody is woken | Project lead, electrical, controls |
-| N-53 | The unit tells no fault by wire | Only by its data cable; own heat contacts proposed. Electrical has not found a contact either | Electrical |
-| N-54 | Energy and weight of the two units | Shared file 30.7 kWh; units 28.6, and 22.9 if never under 20%. 490 to 537 kg against 412 | Project lead, requirements, weight |
+| N-50 | Frost lock against the pack's own heater | Lock frees charging at 6 °C, the heaters looked at stop at 5. Holds for the floor pack too: hold about 8 °C ([ICD-14](ICD-14-floor-battery.md), section 3) | Pack, electrical |
+| N-51 | Heat of the pack in Phoenix | SAF-02: no cell over 45 °C. The old box under the floor reached 41 to 42.5 even with a loop to the rooms (its other figures are withdrawn), wall units outside 46 to 53. The floor pack has no sum yet | Pack |
+| N-52 | One half switches itself off | Half the house dark, a voltage peak, no clamp chosen, and nobody is woken | Project lead, electrical, controls |
+| N-53 | The battery tells no fault by wire | Wall units: only by data. **In a pack of our own the wired sensors can be built in;** they are asked for in ICD-14, section 4 | Pack, electrical |
+| N-54 | Energy and weight of the battery | Shared file 30.7 kWh, 412 kg. The owner wants about 27 kWh; the floor pack has no weight yet | Pack, then requirements, weight |
 | N-15 | Moving water in the tanks | Both dirty tanks now have two lengthwise walls, cells under 0.5 m. The drinking tank is still about 0.7 m wide. Sway runs with the walls are not reviewed; drivers have no instruction for a swaying house | Sway, plumbing |
 
 ## What waits for the project lead
@@ -73,11 +73,11 @@ Everything else has an owner who can settle it alone, or a rule that already hol
 | Point | The question | Proposal |
 | --- | --- | --- |
 | **SAF-22** (N-28, N-29, M-52) | It asks a heater that holds 18 °C for 24 and 72 hours without people. The diesel heater is out, and nothing else does that | New promise: people leave within 2 hours, the house drains itself or is drained. It is weaker, so it is for Kurt |
-| **N-52** | One battery unit switches itself off at night | Wakes everybody, all go out, nobody sleeps there until the cause is known |
-| **N-51** | Does the 45 °C of SAF-02 hold for a unit outside? | Yes. Shade and air must be shown to hold it; where they do not, no charging above 40 to 42 °C |
+| **N-52** | One battery half switches itself off at night | Wakes everybody, all go out, nobody sleeps there until the cause is known |
+| **N-51** | Does the 45 °C of SAF-02 hold for a pack under the floor? | Yes. Where it is not held, no charging above 40 to 42 °C |
 | **N-19** | The hood on smoke: stop or run | Stop, until a fire engineer has answered |
 | **N-02, N-05, M-03** | Air page or climate's sequence | The air page: nothing blown at the bed, bed fan 20 L/s, exchanger keeps running when power is short, preheater never on battery. Then climate makes one sum of all night noise |
-| **N-54** | Which figures every sum uses | 28.6 kWh, 22.9 usable, 537 kg until the place is drawn |
+| **N-54** | Which figures every sum uses until the floor pack has its own | 27 kWh on the label, 412 kg as listed, marked "waits for the floor pack" |
 | **N-37, M-31** | SAF-21 asks a cool bed for 24 hours without climate units; 20 are reached on paper | Keep the aim as "not met"; the rule for people is: leave at the alarm |
 | **N-33, M-44** | Garden screen on a hot, windy day | It stays up, and the house counts as without shade |
 | **M-39** | Words on the red switch | "Only for smoke or fire you see, or when somebody can't let go of a live part. Never for a smell, hissing or a gas alarm" |
