@@ -44,7 +44,7 @@ Overlap checks cannot see gaps, blocked exits or missing supports; the reader fo
 
 Drawn: the garden's beds, trays, lamps and strings as the garden study has them; entrance cupboard, control cabinet, stair wall with coat hooks, breaker panel, place of the main switch, extinguisher, two indoor climate units; six roof panels on strips with wires, rear steps, two outdoor units, wheels, rear lamps, garden window frame, bay hatch, four weather grilles. They replace the plan's plain blocks in `models/house_detail.py`.
 
-**Whole house, last build (model th01-house-draft-v6, 631 part numbers, 1,361 placed parts):** FreeCAD to STEP 20,433 of 20,433, FreeCAD to Blender 24,516 of 24,516. Unplanned collisions: 3 lines of 2 pairs, all the known return pipe GRW-DOS-3532 at the dosing machine's holder. The build still ends with FAIL, for that pipe and because no parts list is released. Drawn mass 3,544 kg, **not** the house's weight. `tests/test_parts_library.py`: 9 passed.
+**Whole house, last build (model th01-house-draft-v6, 631 part numbers, 1,361 placed parts):** FreeCAD to STEP 20,433 of 20,433, FreeCAD to Blender 24,516 of 24,516. Unplanned collisions: 3 lines of 2 pairs, all the known return pipe GRW-DOS-3532 at the dosing machine's holder. The build still ends with FAIL, for that pipe and because no parts list is released. Drawn mass 3,544 kg, **not** the house's weight. `tests/test_parts_library.py`: 9 passed. Pictures: `parts-library/`, made by `dress.py` with `house_shots.yaml`.
 
 ### Separate reader, 12 findings on all groups but the kitchen
 
