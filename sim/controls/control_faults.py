@@ -146,6 +146,15 @@ DEMANDS = {
     "-10 C, smoke alarm stuck on, nobody home": (12 * 3600, 60, ev(smoke_at={1: True}), dict(t_out=-10, knob="AWAY", people=0, soc=1.0)),
     "coldest day in Minneapolis, false smoke alarm, plugged in, pet at home": (48 * 3600, 60, "brief smoke", dict(t_out=minneapolis, hour=20.0, knob="AWAY", people=0, shore=1500.0)),
     "strict saver for two days, -10 C": (48 * 3600, 60, ev(strict=True), dict(t_out=-10, knob="SAVER", soc=1.0)),
+    "carbon monoxide, two asleep": (3 * 3600, 5, ev(co=True), dict(hour=23.0)),
+    "low carbon monoxide, 12 ppm, two asleep": (3 * 3600, 5, ev(co_ppm=12.0), dict(hour=23.0)),
+    "one smoke sensor after three quiet hours, they stay": (4 * 3600, 20, "late smoke", dict(hour=20.0, t_out=0, obey=False)),
+    "water in the battery case, two asleep": (1800, 5, ev(batt_wet=True), dict(hour=23.0)),
+    "a battery half drops out, two asleep": (1800, 5, ev(faults={"half_a": "dead"}), dict(hour=23.0)),
+    "power gone for ten minutes, two asleep, they stay": (3 * 3600, 10, "blackout", dict(hour=23.0, obey=False)),
+    "climate unit dies at night, -5 C, server asks for Away, they stay": (6 * 3600, 30, ev(faults={"heatpump": "dead"}), dict(t_out=-5, hour=23.0, knob="AUTO", ask="AWAY", shore=1500.0, obey=False)),
+    "cold night, battery at a third, -5 C, they stay": (7 * 3600, 30, None, dict(t_out=-5, hour=23.0, soc=.36, obey=False)),
+    "cooling lost on a hot day, they stay": (4 * 3600, 20, ev(faults={"heatpump": "dead"}), dict(t_out=38, t_room=26.0, hour=11.0, soc=1.0, sun_w=noon, obey=False)),
     "five mild days": (5 * 86400, 120, None, dict(t_out=mild, sun_w=daily)),
 }
 # one untrue condition for every line of the departure list
@@ -166,10 +175,11 @@ def one(job):
     else:
         secs, dt, event, st = DEMANDS[demand]; start = st.get("hour", 0) * 3600
         if "hidden" in demand or "tank leaks" in demand: f["hidden_leak"] = True
-        st = dict(st); shore = st.pop("shore", 0); cooking = st.pop("cooking", False)
+        st = dict(st); shore = st.pop("shore", 0); cooking = st.pop("cooking", False); obey = st.pop("obey", True)
         if shore: st["sun_w"] = lambda now: shore
-        h = H.House(**st); h.shore = bool(shore); h.win["desk"] = cooking; h.btn.update(hood=cooking, hob=cooking); h.run(60 if dt < 60 else 120, dt); h.btn["hob"] = False; h.faults = f; h.run(240, dt); ready = 0
-        each = {"hands": lambda x: x.tap.update(kitchen=(x.now - x.start) % 90 < 15), "chatter": lambda x: x.smoke_at.__setitem__(1, (x.now - x.start) % 1500 > 60), "brief smoke": lambda x: x.smoke_at.__setitem__(1, x.now - x.start < 900)}.get(event) if isinstance(event, str) else None
+        h = H.House(**st); h.shore = bool(shore); h.obey = obey; h.win["desk"] = cooking; h.btn.update(hood=cooking, hob=cooking); h.run(60 if dt < 60 else 120, dt); h.btn["hob"] = False; h.faults = f; h.run(240, dt); ready = 0
+        each = {"hands": lambda x: x.tap.update(kitchen=(x.now - x.start) % 90 < 15), "chatter": lambda x: x.smoke_at.__setitem__(1, (x.now - x.start) % 1500 > 60), "brief smoke": lambda x: x.smoke_at.__setitem__(1, x.now - x.start < 900), "late smoke": lambda x: x.smoke_at.__setitem__(1, x.now - x.start > 10800),
+                "blackout": lambda x: (setattr(x, "cut", True), x.on.update(dict.fromkeys("ab", not 600 <= x.now - x.start < 1200))) if 600 <= x.now - x.start < 1300 else None}.get(event) if isinstance(event, str) else None
         if event and not each: event(h)
         h.run(secs - 300, dt, each)
     return dict(part=who, fault=how, demand=demand, broken_rule="; ".join(h.harm), at_s="; ".join(str(round(v - start)) for v in h.harm.values()), leaked_l=round(h.lost, 2), room_c=round(h.t_room, 1), co2=round(h.co2), battery=round(h.soc, 2), burner_starts=h.starts, ready=bool(ready), alarm=bool(h.act["buzzer"] or h.act["siren"]))
