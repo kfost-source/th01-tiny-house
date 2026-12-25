@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """A light rack for trays, shelves, lamps and gutters: parts, weight, price and strength (reports/gate-3/garden-rack.md).   python garden/rack.py
-Places: floor plan gooseneck-7400 (branch gate2/interior-short, first version). CALCULATED by hand formulas from SOURCED products and ASSUMED loads; no CAD, no FEM, nothing built."""
+Places: floor plan gooseneck-7400 (branch gate2/interior-short, second version, af72790). CALCULATED by hand formulas from SOURCED products and ASSUMED loads; no CAD, no FEM, nothing built."""
 import csv
 from math import pi, sqrt
 from pathlib import Path
@@ -11,10 +11,10 @@ YIELD = dict(tube=110.0, sheet=159.0, bolt=450.0)                              #
 SHEET, LINER = .6912 * LB / FT ** 2, 10.1 * LB / (32 * FT ** 2); T, LIP = 1.27, 15; E = 69000.0                          # kg/m2: 5052-H32 of 0.050 in (speedymetals.com 1938); HDPE of 1/16 in for food contact (usplastic.com 46010)
 USD = dict(sheet=12.10 / (2 * FT ** 2), liner=92.19 / (32 * FT ** 2))          # per m2; small cuts of sheet, a full sheet costs less
 LOAD = dict(up_down=3.0, forward=.8, sideways=.5); SF = 1.5                    # SAF-08, in g
-WET = dict(tray=26.0, high=9.0, low=8.0, vine_gutter=10.0, vines=15.0)         # kg on the road without the pan: root tray (17.5 kg wet clay and roots of the 35 kg list, plants, water), a shelf of wet mats and leaves with its lamps, the vines' gutter, vines with fruit. ASSUMED
+WET = dict(tray=26.0, high=10.0, low=8.0, vine_gutter=10.0, vines=15.0)         # kg on the road without the pan: root tray (17.5 kg wet clay and roots of the 35 kg list, plants, water), a shelf of wet mats and leaves with its lamps, the vines' gutter, vines with fruit. ASSUMED
 
 
-PANS = dict(trays=(780, 640, 60, 3, 3), high=(945, 540, 35, 3, 3), low=(660, 560, 35, 2, 3))      # mm: length, width, rim; ribs, number
+PANS = dict(trays=(780, 640, 60, 3, 3), high=(945, 600, 35, 3, 3), low=(660, 560, 35, 2, 3))      # mm: length, width, rim; ribs, number
 
 
 def pan(long, wide, rim, ribs):
@@ -32,9 +32,9 @@ def parts():
     add("trays", "Front rail", 1, *t("1.5", 1980), "CALCULATED", S15); add("trays", "Foot of the two front posts, floor to rail", 2, *t("1.5", 505), "CALCULATED", S15); add("trays", "Back rail on the wall", 1, *t("1", 1980), "CALCULATED", S1)
     add("trays", "End frame beside the window: front post, wall upright, 3 ties", 2, *t("1", 2 * 1900 + 3 * 720), "CALCULATED", S1); add("trays", "Lamp rail from end frame to end frame", 2, *t("1", 1930), "CALCULATED", S1)
     add("trays", "Vine gutter, folded sheet with liner, 330 mm developed", 1, 1.98 * .33 * (SHEET + LINER), 45, "CALCULATED", PAN); add("trays", "Top rail for the vines' strings", 1, *t("1", 1980), "CALCULATED", S1); add("trays", "Gutter with two 25 mm outlets and strainers", 6, .30, 18, "ASSUMED", LIN); add("trays", "Tie net and strings", 1, .3, 15, "ASSUMED", "any plastic trellis net")
-    add("high", "End frame: 2 uprights, 4 rungs", 2, *t("1", 2 * 1140 + 4 * 490), "CALCULATED", S1); add("high", "Gutter with two 25 mm outlets and strainers", 6, .25, 18, "ASSUMED", LIN); 
+    add("high", "End frame: 2 uprights, 4 rungs", 2, *t("1", 2 * 1125 + 4 * 550), "CALCULATED", S1); add("high", "Gutter with two 25 mm outlets and strainers", 6, .25, 18, "ASSUMED", LIN); 
     add("low", "End frame: 2 uprights, 4 rungs", 2, *t("1", 1160 + 1335 + 4 * 510), "CALCULATED", S1)
-    add("lamps", "Lamp, 0.48 m, 23 W: coated LED strip on an open aluminium rail, with a separated current driver under 30 V", 30, .35, 47, "ASSUMED", "strip Crescience FLUXstrip cSpec Enhanced, 0.04 kg, EUR 27.90, SOURCED (reports/gate-3/garden-lamps.md); rail, clips, driver, exchange rates ASSUMED"); add("lamps", "Clips, cables, dry box for the drivers", 1, 3.0, 200, "ASSUMED", "")
+    add("lamps", "Shelf lamp, 0.48 m, 23 W: coated LED strip on an open aluminium rail, with its small driver", 12, .35, 47, "ASSUMED", "strip Crescience FLUXstrip cSpec Enhanced, 0.04 kg, EUR 27.90, driver RECOM RCDE-48-1.05, SOURCED (reports/gate-3/garden-lamps.md); rail, clips, exchange rates ASSUMED"); add("lamps", "Bar over root trays and vines, 1.2 m, 70 W, 120 V, IP66", 6, 1.25, 205, "ASSUMED", "Philips production module 3.1, weight SOURCED; no price found, that of a Photontek bar taken"); add("lamps", "Clips, cables, two separated 28 V supplies, dry box", 1, 4.5, 350, "ASSUMED", "two Mean Well DDR-240C-24 of 0.76 kg, SOURCED")
     add("fixing", "Joint: corner plates, 3 mm, two bolts, sleeves", 56, .08, 5, "ASSUMED", "5052 plate, M6 A4-70"); add("fixing", "Cross bar over a pan, holds liner and plants down, two fixings each", 18, .13, 6, "ASSUMED", "5052 strip or thin tube"); add("fixing", "Ledge angle on a rung, carries a shelf pan", 12, .21, 6, "ASSUMED", "aluminium angle 25 x 25 x 3 mm"); add("fixing", "Second plate, two more bolts and metal spacers, end frames beside the window", 12, .25, 8, "ASSUMED", "lock nuts, stated torque"); add("fixing", "Floor fixing at a front foot of the low shelves", 2, .15, 9, "ASSUMED", ""); add("fixing", "Clip that holds a pan down, two bolts", 36, .04, 3, "ASSUMED", "5052 plate 4 mm, 60 mm wide, bent"); add("fixing", "Wall and floor insert with 100 x 100 x 2 mm plate behind the skin", 40, .09, 9, "ASSUMED", "potted M6 insert; to be chosen with the shell study"); add("fixing", "Bonding strap", 5, .08, 6, "ASSUMED", "SAF-09, 0.1 ohm")
     add("mushrooms", "First mushroom box, as listed", 1, 15.5, 0, "ASSUMED", "not designed here"); s = sum(p[2] * p[3] for p in P if p[0] != "mushrooms"); add("spare", "Not listed: 12%", 1, .12 * s, 0, "ASSUMED", "")
     return P
@@ -63,14 +63,14 @@ def checks():
     add("End frame, its joint: bolt pairs 60 mm apart on metal spacers, tube wall", mid / .06 / (6.35 * 3.175), 2 * YIELD["tube"])
     add("Top rail of the vines between bolts 400 mm apart, one bolt open", bend(WET["vines"] / 1.98 * three, .8) * 1000 / th["Z"], YIELD["tube"])
     for g, kg in (("trays", WET["tray"] + 5), ("high", WET["high"] + 5), ("low", WET["low"] + 4)): x, b = pan_check(*PANS[g][:3], kg); add(f"Pan, {g}, over its long way", x, min(b, YIELD["sheet"]))
-    high = 3 * WET["high"] + own("high"); v = high / 2 * three / 2; add("Rung of a high end frame, front half hangs on 3 of 4 rungs", v / 3 * 245 / th["Z"], YIELD["tube"])
+    high = 3 * WET["high"] + own("high"); v = high / 2 * three / 2; add("Rung of a high end frame, front half hangs on 3 of 4 rungs", v / 3 * 275 / th["Z"], YIELD["tube"])
     low = 3 * WET["low"] + own("low"); add("Uprights of a low end frame, 0.8 g along the road", low * G * LOAD["forward"] / 4 * 390 / 2 / th["Z"], YIELD["tube"])
     add("Upright of the high shelves, 0.8 g along the road, front pair alone", high * G * LOAD["forward"] / 4 * 330 / 2 / th["Z"], YIELD["tube"])
-    add("Lamp rail, 1,930 mm, eight lamps of 0.45 kg", bend(3.6 / 1.93 * three, 1.93) * 1000 / th["Z"], YIELD["tube"]); add("Front posts, lamps and posts at 0.8 g along the road", (3.2 * 2 + 6) * G * LOAD["forward"] * 1000 / 4 / th["Z"], YIELD["tube"])
+    add("Lamp rail, 1,930 mm, three bars", bend(3.75 / 1.93 * three, 1.93) * 1000 / th["Z"], YIELD["tube"]); add("Front posts, lamps and posts at 0.8 g along the road", (3.2 * 2 + 6) * G * LOAD["forward"] * 1000 / 4 / th["Z"], YIELD["tube"])
     add("One M6 bolt left at a foot, shear", foot / 20.1, YIELD["bolt"] * .577); fwd = trays / 2 * LOAD["forward"] * G                        # front half of the trays, carried to the wall by the pans as one stiff deck
-    m = v / 3 * .245 / .04; add("Rung joint: each of two bolts, 40 mm apart, pressing on the tube's wall", m / (6.35 * 3.175), 2 * YIELD["tube"]); add("Rung joint: bolt shear", m / 20.1, YIELD["bolt"] * .577); add("Rung joint: corner plate 3 x 50 mm", v / 3 * 245 / (3 * 50 ** 2 / 6), YIELD["sheet"])
+    m = v / 3 * .275 / .04; add("Rung joint: each of two bolts, 40 mm apart, pressing on the tube's wall", m / (6.35 * 3.175), 2 * YIELD["tube"]); add("Rung joint: bolt shear", m / 20.1, YIELD["bolt"] * .577); add("Rung joint: corner plate 3 x 50 mm", v / 3 * 275 / (3 * 50 ** 2 / 6), YIELD["sheet"])
     add("Rail end on its end frame, one bolt of two open, on the tube's wall", end / (6.35 * 3.175), 2 * YIELD["tube"]); add("Clip of a tray lifted by 3 g, two clips of four carry", (WET["tray"] + 5) * three / 2 * 20 / (60 * 4 ** 2 / 6), YIELD["sheet"]); add("Lamp rail's end, one bolt of two open, on the tube's wall", (6.4 + 1.5) / 2 * three / (6.35 * 3.175), 2 * YIELD["tube"])
-    forces = {"Floor, under a front foot, pulled up": foot, "Wall, back rail, up or down": line * 1.98 / 6 * 1.75, "Wall, back rail, pulled out when braking": fwd * .76 / 1.65, "Wall, high shelves, pulled out": v * 540 / 380, "Wall, high shelves, up or down": high / 2 * three / 2, "Low shelves, each of four nuts": low * three / 2, "Wall, end frame beside the window, pulled out": end * 760 / 950, "Wall, vine gutter": (WET["vine_gutter"] + 4) * three / 4, "Wall, top rail of the vines": WET["vines"] * three / 4}
+    forces = {"Floor, under a front foot, pulled up": foot, "Wall, back rail, up or down": line * 1.98 / 6 * 1.75, "Wall, back rail, pulled out when braking": fwd * .76 / 1.65, "Wall, high shelves, pulled out": v * 600 / 380, "Wall, high shelves, up or down": high / 2 * three / 2, "Low shelves, each of four nuts": low * three / 2, "Wall, end frame beside the window, pulled out": end * 760 / 950, "Wall, vine gutter": (WET["vine_gutter"] + 4) * three / 4, "Wall, top rail of the vines": WET["vines"] * three / 4}
     return R, {k: SF * f for k, f in forces.items()}, dict(trays=trays, high=high, low=low)
 
 

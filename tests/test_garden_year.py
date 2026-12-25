@@ -83,7 +83,7 @@ def test_moving_day_page_agrees_with_its_sums():
 def test_garden_rack_holds_and_its_list_is_current():
     import csv, rack
     text = (ROOT / "reports/gate-3/garden-rack.md").read_text(encoding="utf-8"); rows = list(csv.DictReader(open(ROOT / "garden/rack_parts.csv", encoding="utf-8")))
-    assert abs(sum(float(r["kg"]) for r in rows) - rack.total()) < .3 and rack.total() < 135 and f"{rack.total():.0f} kg" in text
+    assert abs(sum(float(r["kg"]) for r in rows) - rack.total()) < .3 and rack.total() < 137 and f"{rack.total():.0f} kg" in text
     R, F, _ = rack.checks(); assert min(k for *_, k in R) >= rack.SF
     for f in F.values(): assert f"{f:,.0f} N" in text
 
@@ -91,5 +91,10 @@ def test_garden_rack_holds_and_its_list_is_current():
 def test_lamp_choice_is_the_best_that_fits():
     spec = importlib.util.spec_from_file_location("garden_lamps_t", ROOT / "garden/lamps.py"); lamps = importlib.util.module_from_spec(spec); spec.loader.exec_module(lamps)
     fits = [x for x in lamps.LAMPS if x[1] <= lamps.LENGTH]; best = lamps.LAMPS[0]; need = sum(lamps.NEED) / 2 / lamps.LANDS; text = (ROOT / "reports/gate-3/garden-lamps.md").read_text(encoding="utf-8")
-    assert lamps.battery(best) > max(lamps.battery(x) for x in fits if x[0][:10] != best[0][:10]) and round(lamps.battery(best), 1) == 2.7 and "about 2.7 µmol" in text
-    assert 2 * 23.1 * 3.10 > need and f"{lamps.shelf(best, need):.0f} W" in text
+    assert lamps.battery(best) > max(lamps.battery(x) for x in fits if x[0][:10] != best[0][:10]) and round(lamps.battery(best), 1) == 2.7 and round(lamps.garden()[2], 1) == 2.8 and "2.8 µmol of light per joule" in text
+    assert 2 * 23.1 * 3.30 * lamps.WARM > need and f"{lamps.shelf(best, need):.0f} W" in text
+
+
+def test_dosing_base():
+    sys.path.insert(0, str(ROOT / "garden")); import dosing_base as b; text = (ROOT / "reports/gate-3/garden-dosing-base.md").read_text(encoding="utf-8")
+    assert f"Base {b.base():.1f} kg" in text and round(sum(b.OLD.values()) - b.base() - 2 * b.WALL) == 12 and round(b.forces()["pull up at one hook, 3 g bump"]) == 1232

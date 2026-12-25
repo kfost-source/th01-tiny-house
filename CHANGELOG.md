@@ -2,8 +2,9 @@
 
 ## Unreleased, Concept stage
 
-- Lamps for the garden shelves compared (`garden/lamps.py`, `reports/gate-3/garden-lamps.md`): a coated 480 mm strip on 48 V gives about 2.7 µmol/J from the battery against 3.2 in the food plan; short 120 V bars with published figures give 2.05 to 2.2 (CALCULATED from SOURCED pages).
-- A light garden rack on paper (`garden/rack.py`, `reports/gate-3/garden-rack.md`): about 131 kg in place of 155 in the weight list (CALCULATED), with gutters at both shelf ends.
+- Lamps for the garden shelves compared (`garden/lamps.py`, `reports/gate-3/garden-lamps.md`): coated 480 mm strips on the shelves and 1.2 m bars over the root trays give about 2.8 µmol/J from the battery against 3.2 in the food plan (CALCULATED from SOURCED pages).
+- A lighter base for the dosing machine on paper (`garden/dosing_base.py`, `reports/gate-3/garden-dosing-base.md`): about 12 kg less with its side walls (CALCULATED).
+- A light garden rack on paper (`garden/rack.py`, `reports/gate-3/garden-rack.md`): about 136 kg in place of 155 in the weight list (CALCULATED), with gutters at both shelf ends.
 - The garden on moving day (`garden/moving-day.md`): 25 L in the tanks, split 12, 8 and 5, last one day's drive with the lamps off if every shelf drains at both ends; fallback: pumps only at stops (CALCULATED). About 45 L are let out first. Nearly all food lost in a move is mushrooms, 9.9 of about 10.6 kg.
 - Towing range study (VT-06), corrected after a separate review: `sim/range/`, `reports/gate-2/towing-range.md`, `tests/test_towing_range.py`. On an ordinary day about 130 km with a 170 kWh electric pickup, 520 km with a diesel (examples). Weight does not separate the two trailers; drag might. Shared numbers unchanged.
 - `requirements/traceability.md`: each rule with its design, tests and hazards, made by `requirements/trace.py`. A broken link or a new gap fails the checks.
