@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Fire between roof panels, bed windows and skylight (`reports/gate-3/roof-fire.md`): not solved, three measures of about 7 kg delay it.
 - False alarms from cooking, sensors, fire panel and extinguishers compared (`reports/gate-3/alarms-and-extinguishers.md`, added to DEC-047): 1 to 4 a month with the hood running, goal of one not shown.
 - Bed door in a fire (DEC-046) and kitchen fire with two at the table (DEC-047): `reports/gate-3/bed-door.md`, `kitchen-fire.md`, `sim/fire/bed_door.py`, `kitchen_fire.py`. SAF-10 not met.
 - Fire that starts in the bed of the shorter gooseneck (`reports/gate-3/bed-fire.md`, DEC-038): time left against time needed for eight measures. SAF-10 stays not met; the self-closing bed door harms in this one fire.

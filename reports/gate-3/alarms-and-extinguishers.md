@@ -8,7 +8,7 @@ Shorter gooseneck, 2026-12-25. Follows `kitchen-fire.md`. **CALCULATED** by hand
 
 - **The hood has a price.** It carries fire smoke away too. If the alarm then comes 10 s later (ASSUMED), 76% are out bent low and 42% upright, instead of 89 and 63.
 - **What makes up for it costs nothing: whoever sees the fire shouts, and both leave before any alarm.** Hood running: 98% bent low, 86% upright. **Only if they are awake and see it within 2 to 20 s (ASSUMED).** Nobody may be looking when a pan is forgotten.
-- **We do not know whether the fast sensor can be bought.** These shares count on an ionization sensor. With a slow one, hood running and nobody looking, 30% bent low and 4% upright.
+- **The fast sensor is on sale today, but only as a lone battery alarm.** These shares count on an ionization sensor. First Alert sells one approved for recreational vehicles for [$25](https://www.firstalertstore.com/store/products/rv-approved-battery-operated-smoke-alarm-smi100rv-1046846.htm); the page names no edition of the standard, and no way to link it to other alarms or a relay. With a slow one, hood running and nobody looking, 30% bent low and 4% upright.
 - **Extinguisher:** a small one by hand, for the house, not for the people. The first rule stays: leave.
 
 ## Sensors compared
@@ -33,6 +33,8 @@ Two cookings a day. "False alarms" is the sum over all sensors, first with the C
 - **The heat sensor adds no time.** It rang 34 to 132 s after the flame, and only in 67% of the fires; in all above 111 kW. But cooking does not set it off.
 - **Distance does not delay the alarm in our sum,** because smoke fills the whole ceiling at once there. A sensor farther from the hob looks better here than it is. To be timed in the trial.
 - **The seconds between the two kinds (41) come from a bedroom fire,** not from oil. This is the weakest input.
+
+**Alarms for a house on wheels:** ionization as above; light scatter with carbon monoxide, [First Alert SC2-B01RV-T](https://www.lowes.com/pd/First-Alert-FA-BATT-PHOTO-COMBO-RV-10E/5019242401), sold for vehicles, price not shown. Neither page names a link or a relay output. **So today no alarm we found is both meant for vehicles and able to cut the hob or shut the bed door.** Two ways: ask the makers (needs the owner's yes), or a panel.
 
 ## Answers for controls
 
@@ -75,7 +77,7 @@ Both people start when one sees the fire, hood off, old plan:
 
 ## What stays open
 
-- Whether a new alarm, passed by today's standard, rings for burning oil within 10 to 22 s, and whether an ionization one can still be bought. One maker's new line seems to be light scatter only ([a forum](https://forums.thefirepanel.com/t/new-brk-sm6-sm6w-smoke-detectors/16004), weak evidence). **This decides whether our shares hold when people do not look.** Cheap to try outdoors with a small pan fire and three alarms, by a fire laboratory; needs the owner's yes.
+- Whether a new alarm, passed by today's standard, rings for burning oil within 10 to 22 s, and whether a linked ionization one for vehicles exists. **This decides whether our shares hold when people do not look.** Cheap to try outdoors with a small pan fire and three alarms, by a fire laboratory; needs the owner's yes.
 - **How long until somebody sees it:** 2 to 20 s is ASSUMED. With 20 to 90 s eyes gain nothing over the fast sensor (77%), but much over the slow one (55 instead of 30%).
 - False alarms with the pan limit at 250 °C: fewer, no figure found.
 - 30 trial meals with the real sensors before the first night. More than one false alarm in the two weeks after: move the sensors, never remove one.

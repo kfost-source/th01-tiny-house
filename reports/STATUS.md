@@ -419,6 +419,14 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 ## False alarms and extinguishers (Gate 3, 2026-12-25, added to DEC-047)
 
 - **Result:** one false alarm a month is not shown. 1 to 4 with the hood running at every cooking, 5 to 8 without. The hood delays the real alarm: 76 instead of 89% out in time bent low, old plan. Going as soon as somebody sees the fire makes up for it.
-- **Open:** whether the fast sensor can be bought; what the hood does on smoke; the new plan's ways out.
+- **Open:** no alarm found that is meant for vehicles and can also cut the hob; what the hood does on smoke; the new plan's ways out.
 - **Unproven:** all of it. Hand sum, one review with 10 findings, corrections not reviewed again.
 - **Files:** `reports/gate-3/alarms-and-extinguishers.md`, `sim/fire/alarm_choice.*`, `tests/test_alarm_choice.py`.
+
+## Fire on the roof (Gate 3, 2026-12-25)
+
+- **Result:** not solved. Panels of the lowest fire class lie 30 mm above a roof that burns, right over the bed windows and 0.1 m from the skylight. Rare, but nobody would notice it. In a fast bed fire flames may leave the window before both people are down.
+- **Proposed, about 7 kg:** heat cable under the panels, collar round the skylight, drip strip. They delay only. The card stays "out by your window".
+- **Next:** burn test of a piece of real roof with a real panel, by a laboratory; mounts, electrical and windows threads take their parts.
+- **Unproven:** all of it. Hand sum, one review with 8 findings, corrections not reviewed again.
+- **Files:** `reports/gate-3/roof-fire.md`, `sim/fire/roof_fire.*`, `tests/test_roof_fire.py`.
