@@ -1,8 +1,8 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""The digital twin of TH-01, first version: the real control code (software/control/logic.py) and its hard-wired layer run a house whose heat, air moisture, garden, water, hot water and
+"""The digital twin of TH-01, first version: version 1 of the control code (controls-1/, see its README; version 2 is not joined yet) and its hard-wired layer run a house whose heat, air moisture, garden, water, hot water and
 two battery halves act on each other. It joins existing models and holds no second copy of them:
 
-  controls, relays, taps, leaks, carbon dioxide, rules   sim/controls/control_house.py    rooms, garden, climate machines, sun   sim/moisture/house.py
+  controls, relays, taps, leaks, carbon dioxide, rules   sim/twin/controls-1/house_1.py   rooms, garden, climate machines, sun   sim/moisture/house.py
   loads of each half, efficiencies                       electronics/power/size.py        daily water and energy                 params/th01.yaml
 SIMULATED from ASSUMED inputs. Nothing is measured."""
 import importlib.util, sys
@@ -11,15 +11,14 @@ import sources as S
 import physics as X
 import size as E
 H = X.H; I = S.I
-sys.path.insert(0, str(S.CONTROLS / "software/control"))
-_spec = importlib.util.spec_from_file_location("control_house", S.CONTROLS / "sim/controls/control_house.py"); C = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(C); L = C.L
+_spec = importlib.util.spec_from_file_location("control_house", S.HERE / "controls-1/house_1.py"); C = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(C); L = C.L
 KWH = {k: v["value"] for k, v in H.P["energy_full"].items()}; LIT = {k: v["value"] for k, v in H.P["water"].items()}
 CLI, WAT, BAT, SOL, SHORE, AID, LOOP = I["climate"], I["water"], I["battery"], I["solar"], I["shore"], I["helpers"], I["loop"]; L.CFG["power"]["charge_min_t"] = -99      # each half has its own hardware limits here, see boxes()
 DC, AC = E.C["dcdc"]["eff"], E.INV["eff"]; ESS = E.ess_half()
 ESS_FANS, FRIDGE = (sum(l["run"] for l in E.C["loads"] if key in l["n"]) for key in ("fresh-air fans", "Refrigerator"))      # the first is 0 since the fresh-air exchanger has a row of its own that is not essential
 
 # ---- the seams: each line of the control thread's house that the twin replaces must be there exactly once
-_file = (S.CONTROLS / "sim/controls/control_house.py").read_text(encoding="utf-8"); _src = _file[_file.index("class House:"):]
+_file = (S.HERE / "controls-1/house_1.py").read_text(encoding="utf-8"); _src = _file[_file.index("class House:"):]
 def _cut(start, end): a = _src.index(start); assert _src.count(start) == 1, start; b = _src.index(end, a); return _src[a:b]
 SEAMS = [
     (_cut("        q = self.people * 90 + lamps", "        self.fuel = max(0"), "        self.climate(dt, dict(lamps=lamps, dehum=dehum, damper=damper, hood=hood, hp=hp, unit_b=comfort[self.garden_half] and not low[self.garden_half], opened=opened))\n"),

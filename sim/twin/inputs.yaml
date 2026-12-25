@@ -2,7 +2,7 @@
 # What the twin needs and no other file holds. Shared numbers stay in params/th01.yaml, control settings in software/control/settings.yaml, climate inputs in sim/moisture/house.py,
 # electrical inputs in electronics/power/system.yaml. Everything here is ASSUMED unless its note says otherwise.
 sources:                      # models still on their own branch are read from _scratch/open/<name> until they are on main. See README.md
-  controls: {branch: main, needs: software/control/logic.py}
+  controls: {branch: main, needs: sim/twin/controls-1/logic_1.py}
   dark-days: {branch: gate1/dark-days, needs: water/loads-water-climate.csv}
 
 solar:
