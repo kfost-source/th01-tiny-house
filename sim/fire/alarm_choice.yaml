@@ -10,9 +10,10 @@ hood:                               # share of the false alarms left with the ho
   photo: 0.75                       # 4 to 3%, so few that the ratio is hardly known
 photo_like_nist: 0.133             # light scatter against ionization, A2 without hood: 4 against 30%
 hood_late: 10                       # s later that smoke reaches the sensors while the hood runs, ASSUMED
-places: {near: 1.0, rooms: 2.4, bed: 5.0}       # m from the hob in the coordinator's outline of the new plan, ASSUMED until layout's file is here
+places: {near: 1.0, rooms: 2.4, far: 3.2, bed: 5.0}       # m from the hob in the coordinator's outline of the new plan, ASSUMED until layout's file is here. far: third sensor at the front end of the rooms, by the second plan (af72790), clear of the bath's steam
 late:                               # s after an ionization sensor in the rooms
   photo: 41                         # B5 of bed_fire.yaml, a bedroom fire, not oil
+  far:   5                          # smoke has to reach the front end of the rooms. ASSUMED
   bed:   {r: [10, 30]}              # smoke has to reach the bed first, bed door open. ASSUMED
 heat:                               # fixed 57 C heat sensor on the ceiling beside the hob
   at: 57

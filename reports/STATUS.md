@@ -786,3 +786,10 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Next:** burn test of a piece of real roof with a real panel, by a laboratory; mounts, electrical and windows threads take their parts.
 - **Unproven:** all of it. Hand sum, one review with 8 findings, corrections not reviewed again.
 - **Files:** `reports/gate-3/roof-fire.md`, `sim/fire/roof_fire.*`, `tests/test_roof_fire.py`.
+
+## Fires on the second floor plan (Gate 3, 2026-12-25, `reports/gate-3/new-plan-fires.md`)
+
+- **Changed:** kitchen, power bay and bed fires counted on plan af72790. Two seated people, each by the door on their side of a hob fire: 77% (first plan 89). Cook between table and hob: 29%. In a power bay fire the front stool goes to the glass door instead. Three smoke sensors and a heat sensor in the rooms.
+- **Decided:** no window behind the hob, hob only with the table folded away, no door assigned to a seat, tins and jars only under the power bay.
+- **Unproven:** all of it, hand sums. Fine fire simulations were skipped by the owner. Non-burning board at the hob, bay end and ceiling is not calculated. No steps at the glass door in the plan yet.
+- **Next:** a plan whose table does not stand in front of the hob; burn test; trials in the dark.

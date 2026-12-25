@@ -42,12 +42,15 @@ SETS = {
     "no sensor but the pair at the bed, bed door open": [("ion", "bed"), ("photo", "bed")],
     "both kinds in the rooms and at the bed, bed door open": [("ion", "rooms"), ("photo", "rooms"), ("ion", "bed"), ("photo", "bed")],
     "all: both kinds in the rooms, heat by the hob, pair at the bed": [("ion", "rooms"), ("photo", "rooms"), ("heat", "near"), ("ion", "bed"), ("photo", "bed")],
+    "chosen, third smoke sensor light-scatter at the far end: three in the rooms, heat by the hob, pair at the bed": [("ion", "rooms"), ("photo", "rooms"), ("photo", "far"), ("heat", "near"), ("ion", "bed"), ("photo", "bed")],
+    "the same, third one ionization": [("ion", "rooms"), ("photo", "rooms"), ("ion", "far"), ("heat", "near"), ("ion", "bed"), ("photo", "bed")],
+    "the same, but the sensor nearer to the hob is stuck or dead: ionization one": [("photo", "rooms"), ("ion", "far"), ("heat", "near"), ("ion", "bed"), ("photo", "bed")],
 }
 
 
 def later(sensors, d, base, hot, far):
     """Seconds between the ionization sensor in the rooms and the first of these."""
-    when = {("ion", "rooms"): base, ("photo", "rooms"): base + I["late"]["photo"], ("ion", "bed"): base + far, ("photo", "bed"): base + far + I["late"]["photo"], ("heat", "near"): hot}
+    when = {("ion", "rooms"): base, ("photo", "rooms"): base + I["late"]["photo"], ("ion", "far"): base + I["late"]["far"], ("photo", "far"): base + I["late"]["far"] + I["late"]["photo"], ("ion", "bed"): base + far, ("photo", "bed"): base + far + I["late"]["photo"], ("heat", "near"): hot}
     return np.minimum.reduce([when[s] for s in sensors]) - base
 
 

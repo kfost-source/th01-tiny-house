@@ -27,6 +27,12 @@ Fire: oil burns on the hob, two people at the table leave by the glass door with
   both kinds in the rooms and at the bed, bed door open | on | 3.6 | 1.2 | 20/24/32 | 76% | 42% | 46%
   all: both kinds in the rooms, heat by the hob, pair at the bed | off | 8.3 | 5.1 | 10/14/22 | 89% | 63% | 58%
   all: both kinds in the rooms, heat by the hob, pair at the bed | on | 3.6 | 1.2 | 20/24/32 | 76% | 42% | 46%
+  chosen, third smoke sensor light-scatter at the far end: three in the rooms, heat by the hob, pair at the bed | off | 11.4 | 5.5 | 10/14/22 | 89% | 63% | 58%
+  chosen, third smoke sensor light-scatter at the far end: three in the rooms, heat by the hob, pair at the bed | on | 5.9 | 1.5 | 20/24/32 | 76% | 42% | 46%
+  the same, third one ionization | off | 10.9 | 7.7 | 10/14/22 | 89% | 63% | 58%
+  the same, third one ionization | on | 4.0 | 1.6 | 20/24/32 | 76% | 42% | 46%
+  the same, but the sensor nearer to the hob is stuck or dead: ionization one | off | 7.4 | 4.2 | 15/19/27 | 83% | 52% | 52%
+  the same, but the sensor nearer to the hob is stuck or dead: ionization one | on | 3.4 | 1.0 | 25/29/37 | 70% | 32% | 41%
 
   heat sensor: rings in 67% of the fires, 100% of those above 111 kW; 34/67/132 s after the flame
 
