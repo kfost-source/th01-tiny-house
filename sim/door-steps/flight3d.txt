@@ -1,0 +1,155 @@
+CALCULATED by flight3d.py: beams, hinges at pivots and rail heads, feet that only press, slings that only pull. Glass fibre against breaking, metal against yield. Pivots: bent at the plug's face by the link's force and by the link's own bending sideways. Faults ask 1.5 of every part.
+
+ground_treads_1_2: loose: A +1, A -1
+  LINK: 38 of 207, 5.48 times, 2.5 asked, near u 622 v 320 z 381
+  BAR: 26 of 207, 8.03 times, 2.5 asked, near u 409 v 20 z 545
+  CHEEK: 14 of 105, 7.45 times, 1.5 asked, near u 229 v 183 z 545
+  KNEE: 5 of 345, 71.14 times, 1.5 asked, near u 352 v 265 z 545
+  POST: 1 of 207, 169.26 times, 2.5 asked, near u 352 v 530 z 829
+  RAIL: 0 of 207, 3675.80 times, 2.5 asked, near u 692 v 530 z 1227
+  PIVOT: 105 of 600, 5.70 times, 1.5 asked, near u 664 v 320 z 348
+  holders, rear and front crossbar: side -1 7 and 425, side +1 -841 and 2450
+  rail's upper end sideways 1, lowest tread higher at the rail's side by -0
+
+ground_treads_2_3: loose: A +1, A -1
+  LINK: 31 of 207, 6.65 times, 2.5 asked, near u 664 v 320 z 348
+  BAR: 26 of 207, 7.94 times, 2.5 asked, near u 664 v 165 z 348
+  CHEEK: 15 of 105, 6.91 times, 1.5 asked, near u 739 v 183 z 152
+  KNEE: 5 of 345, 69.78 times, 1.5 asked, near u 862 v 265 z 152
+  POST: 1 of 207, 166.03 times, 2.5 asked, near u 862 v 530 z 436
+  RAIL: 0 of 207, 3605.59 times, 2.5 asked, near u 777 v 530 z 1162
+  PIVOT: 133 of 600, 4.51 times, 1.5 asked, near u 919 v 320 z 152
+  holders, rear and front crossbar: side -1 13 and 141, side +1 -846 and 1373
+  rail's upper end sideways 2, lowest tread higher at the rail's side by -0
+
+air_treads_2_3: all feet or slings at work
+  LINK: 57 of 207, 3.62 times, 2.5 asked, near u 118 v 320 z 455
+  BAR: 37 of 207, 5.64 times, 2.5 asked, near u 118 v 237 z 455
+  CHEEK: 15 of 105, 6.99 times, 1.5 asked, near u 118 v 183 z 455
+  KNEE: 5 of 345, 68.43 times, 1.5 asked, near u 241 v 265 z 455
+  POST: 1 of 207, 210.10 times, 2.5 asked, near u 241 v 530 z 739
+  RAIL: 0 of 207, 2504.06 times, 2.5 asked, near u 422 v 530 z 1010
+  PIVOT: 163 of 600, 3.67 times, 1.5 asked, near u 118 v -320 z 455
+  holders, rear and front crossbar: side -1 -2215 and 3036, side +1 -5989 and 9167; slings -1 1904, +1 5600
+  rail's upper end sideways 5, lowest tread higher at the rail's side by -8
+
+ground_push_out: loose: A +1, A -1, B -1
+  LINK: 47 of 207, 4.36 times, 2.5 asked, near u 370 v 320 z 575
+  BAR: 29 of 207, 7.05 times, 2.5 asked, near u 409 v 276 z 545
+  CHEEK: 54 of 105, 1.94 times, 1.5 asked, near u 409 v 183 z 545
+  KNEE: 207 of 345, 1.67 times, 1.5 asked, near u 352 v 265 z 545
+  POST: 64 of 207, 3.24 times, 2.5 asked, near u 352 v 530 z 829
+  RAIL: 11 of 207, 18.42 times, 2.5 asked, near u 352 v 530 z 1489
+  PIVOT: 244 of 600, 2.46 times, 1.5 asked, near u 409 v 320 z 545
+  holders, rear and front crossbar: side -1 -812 and -130, side +1 535 and 1316
+  rail's upper end sideways 65, lowest tread higher at the rail's side by -31
+
+ground_push_in: loose: A +1, B +1
+  LINK: 30 of 207, 6.87 times, 2.5 asked, near u 409 v -320 z 545
+  BAR: 32 of 207, 6.42 times, 2.5 asked, near u 229 v 20 z 545
+  CHEEK: 53 of 105, 1.97 times, 1.5 asked, near u 229 v 183 z 545
+  KNEE: 203 of 345, 1.70 times, 1.5 asked, near u 352 v 265 z 545
+  POST: 62 of 207, 3.32 times, 2.5 asked, near u 352 v 530 z 829
+  RAIL: 11 of 207, 18.54 times, 2.5 asked, near u 352 v 530 z 1489
+  PIVOT: 223 of 600, 2.68 times, 1.5 asked, near u 409 v 320 z 545
+  holders, rear and front crossbar: side -1 548 and 516, side +1 -983 and 826
+  rail's upper end sideways -56, lowest tread higher at the rail's side by 5
+
+air_push_out: loose: sling -1
+  LINK: 35 of 207, 5.99 times, 2.5 asked, near u 276 v 320 z 501
+  BAR: 30 of 207, 6.98 times, 2.5 asked, near u 298 v 0 z 455
+  CHEEK: 49 of 105, 2.15 times, 1.5 asked, near u 298 v 183 z 455
+  KNEE: 219 of 345, 1.58 times, 1.5 asked, near u 241 v 265 z 455
+  POST: 72 of 207, 2.89 times, 2.5 asked, near u 241 v 530 z 739
+  RAIL: 21 of 207, 9.65 times, 2.5 asked, near u 241 v 530 z 1399
+  PIVOT: 240 of 600, 2.50 times, 1.5 asked, near u 298 v 320 z 455
+  holders, rear and front crossbar: side -1 -853 and -48, side +1 -2386 and 4622; slings +1 3015
+  rail's upper end sideways 55, lowest tread higher at the rail's side by -5
+
+air_push_in: all feet or slings at work
+  LINK: 36 of 207, 5.76 times, 2.5 asked, near u 276 v 320 z 501
+  BAR: 24 of 207, 8.73 times, 2.5 asked, near u 118 v 276 z 455
+  CHEEK: 52 of 105, 2.02 times, 1.5 asked, near u 118 v 183 z 455
+  KNEE: 218 of 345, 1.58 times, 1.5 asked, near u 241 v 265 z 455
+  POST: 71 of 207, 2.91 times, 2.5 asked, near u 241 v 530 z 739
+  RAIL: 21 of 207, 9.66 times, 2.5 asked, near u 241 v 530 z 1399
+  PIVOT: 148 of 600, 4.05 times, 1.5 asked, near u 118 v 320 z 455
+  holders, rear and front crossbar: side -1 -1033 and 2483, side +1 -2206 and 2091; slings -1 1783, +1 1232
+  rail's upper end sideways -50, lowest tread higher at the rail's side by -3
+
+ground_two_people_and_push_out: loose: A +1, A -1, B -1
+  LINK: 50 of 207, 4.12 times, 2.5 asked, near u 370 v 320 z 575
+  BAR: 25 of 207, 8.45 times, 2.5 asked, near u 409 v 280 z 545
+  CHEEK: 54 of 105, 1.96 times, 1.5 asked, near u 409 v 183 z 545
+  KNEE: 207 of 345, 1.67 times, 1.5 asked, near u 352 v 265 z 545
+  POST: 64 of 207, 3.24 times, 2.5 asked, near u 352 v 530 z 829
+  RAIL: 11 of 207, 18.42 times, 2.5 asked, near u 352 v 530 z 1489
+  PIVOT: 170 of 600, 3.52 times, 1.5 asked, near u 409 v 320 z 545
+  holders, rear and front crossbar: side -1 -628 and 23, side +1 73 and 1895
+  rail's upper end sideways 57, lowest tread higher at the rail's side by -7
+
+air_two_people_and_push_out: all feet or slings at work
+  LINK: 48 of 207, 4.30 times, 2.5 asked, near u 96 v 320 z 501
+  BAR: 33 of 207, 6.27 times, 2.5 asked, near u 298 v 0 z 455
+  CHEEK: 52 of 105, 2.02 times, 1.5 asked, near u 298 v 183 z 455
+  KNEE: 219 of 345, 1.57 times, 1.5 asked, near u 241 v 265 z 455
+  POST: 72 of 207, 2.87 times, 2.5 asked, near u 241 v 530 z 739
+  RAIL: 21 of 207, 9.63 times, 2.5 asked, near u 241 v 530 z 1399
+  PIVOT: 254 of 600, 2.37 times, 1.5 asked, near u 298 v 320 z 455
+  holders, rear and front crossbar: side -1 -1295 and 667, side +1 -4177 and 7473; slings -1 293, +1 4712
+  rail's upper end sideways 56, lowest tread higher at the rail's side by -6
+
+air_two_people_and_push_in: all feet or slings at work
+  LINK: 33 of 207, 6.21 times, 2.5 asked, near u 96 v -320 z 501
+  BAR: 31 of 207, 6.60 times, 2.5 asked, near u 118 v -280 z 455
+  CHEEK: 62 of 105, 1.70 times, 1.5 asked, near u 118 v 183 z 455
+  KNEE: 217 of 345, 1.59 times, 1.5 asked, near u 241 v 265 z 455
+  POST: 70 of 207, 2.95 times, 2.5 asked, near u 241 v 530 z 739
+  RAIL: 21 of 207, 9.70 times, 2.5 asked, near u 241 v 530 z 1399
+  PIVOT: 145 of 600, 4.14 times, 1.5 asked, near u 298 v 320 z 455
+  holders, rear and front crossbar: side -1 -3534 and 6830, side +1 -1937 and 1310; slings -1 4772, +1 232
+  rail's upper end sideways -49, lowest tread higher at the rail's side by 5
+
+fault_outer_sling_gone: all feet or slings at work
+  LINK: 58 of 207, 3.60 times, 1.5 asked, near u 118 v 320 z 455
+  BAR: 54 of 207, 3.82 times, 1.5 asked, near u 118 v 165 z 455
+  CHEEK: 27 of 105, 3.84 times, 1.5 asked, near u 118 v 183 z 455
+  KNEE: 9 of 345, 37.16 times, 1.5 asked, near u 241 v 265 z 455
+  POST: 2 of 207, 114.09 times, 1.5 asked, near u 241 v 530 z 739
+  RAIL: 0 of 207, 1359.78 times, 1.5 asked, near u 467 v 530 z 913
+  PIVOT: 244 of 600, 2.46 times, 1.5 asked, near u 118 v -320 z 455
+  holders, rear and front crossbar: side -1 -2558 and 3380, side +1 -5645 and 8824; slings -1 1891, +1 5613
+  rail's upper end sideways 10, lowest tread higher at the rail's side by -12
+
+fault_outer_sling_gone_push_out: all feet or slings at work
+  LINK: 47 of 207, 4.41 times, 1.5 asked, near u 276 v 320 z 501
+  BAR: 43 of 207, 4.85 times, 1.5 asked, near u 118 v 165 z 455
+  CHEEK: 60 of 105, 1.75 times, 1.5 asked, near u 298 v 183 z 455
+  KNEE: 220 of 345, 1.57 times, 1.5 asked, near u 241 v 265 z 455
+  POST: 73 of 207, 2.84 times, 1.5 asked, near u 241 v 530 z 739
+  RAIL: 22 of 207, 9.60 times, 1.5 asked, near u 241 v 530 z 1399
+  PIVOT: 309 of 600, 1.94 times, 1.5 asked, near u 298 v 320 z 455
+  holders, rear and front crossbar: side -1 -1668 and 1040, side +1 -3804 and 7100; slings -1 364, +1 4640
+  rail's upper end sideways 60, lowest tread higher at the rail's side by -10
+
+fault_hole_on_the_rails_side: loose: A +1, A -1
+  LINK: 27 of 207, 7.71 times, 1.5 asked, near u 442 v 320 z 381
+  BAR: 30 of 207, 6.79 times, 1.5 asked, near u 919 v 165 z 152
+  CHEEK: 17 of 105, 6.21 times, 1.5 asked, near u 739 v 183 z 152
+  KNEE: 5 of 345, 74.67 times, 1.5 asked, near u 862 v 265 z 152
+  POST: 1 of 207, 177.66 times, 1.5 asked, near u 862 v 530 z 436
+  RAIL: 0 of 207, 3858.19 times, 1.5 asked, near u 692 v 530 z 1227
+  PIVOT: 247 of 600, 2.43 times, 1.5 asked, near u 664 v -320 z 348
+  holders, rear and front crossbar: side -1 -533 and 182, side +1 -300 and 1332
+  rail's upper end sideways 23, lowest tread higher at the rail's side by -50
+
+fault_hole_on_the_other_side: loose: A +1, A -1
+  LINK: 26 of 207, 7.96 times, 1.5 asked, near u 442 v -320 z 381
+  BAR: 30 of 207, 6.96 times, 1.5 asked, near u 919 v -165 z 152
+  CHEEK: 20 of 105, 5.29 times, 1.5 asked, near u 739 v 183 z 152
+  KNEE: 2 of 345, 199.19 times, 1.5 asked, near u 352 v 265 z 545
+  POST: 0 of 207, 473.93 times, 1.5 asked, near u 862 v 530 z 436
+  RAIL: 0 of 207, 10291.98 times, 1.5 asked, near u 777 v 530 z 1162
+  PIVOT: 241 of 600, 2.49 times, 1.5 asked, near u 664 v 320 z 348
+  holders, rear and front crossbar: side -1 170 and 860, side +1 -1003 and 653
+  rail's upper end sideways -22, lowest tread higher at the rail's side by 50

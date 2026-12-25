@@ -14,7 +14,7 @@ SIDE = .5 + P["off_middle"] / (2 * LK["v"]); HOLD = .5 + P["off_middle"] / (2 * 
 def side(th, loads, ground):
     """One side as a plane frame. loads: tread number, N on this side, place from the rear crossbar. Gives bending, pivot forces, sling pull and what the plate's pivots push on the holders (outward, down)."""
     pos = {(k, i): np.array([ALONG[i] * cos(th) + (GAP if k == "B" else 0), -ALONG[i] * sin(th)]) for k in "AB" for i in range(N + 1)}; idx = {q: 3 * j for j, q in enumerate(pos)}; K = np.zeros((24, 24)); F = np.zeros(24)
-    a, inertia, E = area(20, 50, 4), tube(20, 50, 4) * 25, 17200.; beams = []
+    a, inertia, E = area(LK["wide"], 50, LK["wall"]), tube(LK["wide"], 50, LK["wall"]) * 25, 17200.; beams = []
     for k in "AB":
         for i in range(N):
             p, q = (k, i), (k, i + 1); d = pos[q] - pos[p]; l = np.hypot(*d); c, s = d / l; x, y = E * a / l, E * inertia / l ** 3
@@ -56,7 +56,7 @@ def packet():
         t = ptop if i == 0 else top; inner = plate["u"][0] - A0 if i == 0 else -OVER; outer = plate["u"][1] - A0 if i == 0 else GAP + OVER
         corner += [(off, x, z) for x in (inner, outer) for z in (t, t - D["grating"]["t"])] + [(off, x, -low) for x in (-low, low, GAP - low, GAP + low)]
         if i == 0: corner += [(off, plate["third_bar_u"] - A0 + d, ptop - D["grating"]["t"] - 20) for d in (-25, 25)]
-        if i in R["posts_on"]: corner += [(off, GAP / 2 + R["post_past_tread_middle"] + d, top - 155) for d in (-30, 30)]
+        if i in R["posts_on"]: corner += [(off, GAP / 2 + R["post_past_tread_middle"] + d, top - 155) for d in (-25, 25)] + [(off, x, top - 25 - R["cage"]["cheek"][1]) for x in (low, GAP - low)]
     past = D["link"]["past_pivot"]; along = [o + x * c - z * s for o, x, z in corner] + [-past, GAP * c + ALL + past]; across = [x * s + z * c for o, x, z in corner] + [-LK["high"] / 2, GAP * s + LK["high"] / 2]
     under = max(-min(across), LK["high"] / 2 + D["packet"]["tubes_under"]); return dict(angle=degrees(FOLD), length=max(along) - min(along), width=2 * LK["v"] + LK["wide"] + 2 * D["pivot"]["head"], height=max(across) + under)
 
@@ -76,13 +76,13 @@ def stretched():
 
 def door(which, th):
     """Air between an opening leaf's edge and the rail's upper end or the first post, along u; the leaf hinged on the side away from the rail."""
-    q = D["doors"][which]; v0, v1 = R["v"]["socket"], R["v"][which]; foot = D["doors"]["leaf_foot_z"] - T["first_top"] + FIRST * (sin(th) - sin(LEVEL)); post_v = v1 if foot > R["post"]["jog"][1] else v0; shift = FIRST * (cos(LEVEL) - cos(th)); reach = lambda v: q["wall_u"] + max(0, q["leaf"] ** 2 - (q["hinge_from_middle"] + v) ** 2) ** .5
-    post = A0 + GAP / 2 + R["post_past_tread_middle"] + FIRST * cos(LEVEL) - 25; return min(R["starts_u"] - shift - reach(v1 - 19), post - shift - reach(post_v - 25))
+    q = D["doors"][which]; v0, v1 = R["v"]["socket"], R["v"][which]; foot = D["doors"]["leaf_foot_z"] - T["first_top"] + FIRST * (sin(th) - sin(LEVEL)); low = foot <= R["post"]["jog"][1] + 15; k = R["post"]["knee_side"] / 2; shift = FIRST * (cos(LEVEL) - cos(th)); reach = lambda v: q["wall_u"] + max(0, q["leaf"] ** 2 - (q["hinge_from_middle"] + v) ** 2) ** .5
+    post = A0 + GAP / 2 + R["post_past_tread_middle"] + FIRST * cos(LEVEL) - shift; return min([R["starts_u"] - shift - reach(v1 - 19), post - 25 - reach(v1 - 25)] + ([post - k - reach(v0 - k)] if low else []))      # low: the leaf's foot reaches down to the knee
 
 
 def post_gap(th):
     """Air between the front link's upper edge and the post's level piece, which crosses above it. Below that piece the post stands beside the link."""
-    inner = GAP / 2 - R["post_past_tread_middle"] + R["post"]["side"] / 2; return R["post"]["jog"][0] + X["under_top"] - inner * tan(th) - LK["high"] / 2 / cos(th)
+    inner = GAP / 2 - R["post_past_tread_middle"] + R["post"]["knee_side"] / 2; return R["post"]["jog"][0] + X["under_top"] - inner * tan(th) - LK["high"] / 2 / cos(th)
 
 
 def moves():
@@ -99,8 +99,8 @@ def press(mu, weight, th=LEVEL):
 
 def weights():
     g = D["grating"]; w = T["free_between_links"]; gf = 1.9e-6; k = {}
-    k["plate and three gratings"] = w * (3 * T["deep"] + D["plate"]["u"][1] - D["plate"]["u"][0]) * 1e-6 * g["kg_m2"]; k["eight crossbars"] = 8 * area(38, 38, X["wall"]) * w * gf; k["third bar under the plate"] = area(20, 50, 4) * w * gf; k["four links"] = 4 * area(20, 50, 4) * (ALL + 2 * LK["past_pivot"]) * gf; k["16 pivots with plugs and bushings"] = 16 * (pi * 64 * 75 * 7.9e-6 + 28 * 28 * 60 * 2.7e-6 + .02)
-    k["foot panels with runners"] = 2 * D["foot"]["kg"]; k["rail, two posts"] = (2 * area(50, 50, 5) * R["post"]["long"] + pi * (19 ** 2 - 15 ** 2) * R["long"]) * gf; k["eight tie bars"] = 8 * .23 * .04 * .005 * 2700; k["two knees of the rail"] = 2 * R["post"]["knee_kg"]; k["two sockets, slings, clips, quick pins"] = 3.0
+    k["plate and three gratings"] = w * (3 * T["deep"] + D["plate"]["u"][1] - D["plate"]["u"][0]) * 1e-6 * g["kg_m2"]; k["eight crossbars"] = 8 * area(38, 38, X["wall"]) * w * gf; k["third bar under the plate"] = area(20, 50, 4) * w * gf; k["four links"] = 4 * area(LK["wide"], 50, LK["wall"]) * (ALL + 2 * LK["past_pivot"]) * gf; k["16 pivots with plugs and bushings"] = 16 * (pi * D["pivot"]["d"] ** 2 / 4 * 75 * 7.9e-6 + 25 * 25 * 60 * 2.7e-6 + .02)
+    k["foot panels with runners"] = 2 * D["foot"]["kg"]; k["rail, two posts"] = (2 * area(50, 50, R["post"]["wall"]) * R["post"]["long"] + pi * (19 ** 2 - 15 ** 2) * R["long"]) * gf; k["eight tie bars"] = 8 * .23 * .04 * .005 * 2700; q = R["post"]; b, h = R["cage"]["cheek"]; k["two steel knees of the rail"] = 2 * area(q["knee_side"], q["knee_side"], q["knee_wall"]) * (q["jog"][1] + 150 + q["into_post"] + (R["v"]["rear"] + R["v"]["front"]) / 2 - R["v"]["socket"]) * 7.85e-6; k["two sockets with cages"] = 2 * ((2 * (R["cage"]["cheek_v"][1] - R["cage"]["cheek_v"][0]) * b * h + 2 * 122 * 8 * 60 + area(50, 50, R["cage"]["socket_wall"]) * 150) * 2.7e-6 + 4 * 150 * 40 * 3 * 7.9e-6); k["four slings, clips, quick pins"] = 2.2
     k["one flight, all of it"] = sum(k.values()); a, b = H["arm"]; top = (.355 * a * b * 1e-6 + 5e-5) * 7850
     k["two rear holders with pins"] = 2 * ((2 * .236 * .05 + .072 * .087 * .75) * .008 * 7850 + top) + 1.6; k["two front arms with pins"] = 2 * (((60 ** 2 - 50 ** 2) * 672e-9 + 2 * .09 * .205 * .006) * 7850 + top) + 1.2; k["doubler on the rail"] = .3 * .28 * .01 * 2700
     k["front base plates 5 thicker"] = 2 * .16 * .27 * .005 * 7850; k["HOUSE, rear steps and what the frame gains, 30 counted so far"] = k["one flight, all of it"] + k["two rear holders with pins"] + k["doubler on the rail"] + k["front base plates 5 thicker"]; k["TRUCK, front steps, 41 counted so far"] = k["one flight, all of it"] + k["two front arms with pins"]; return k
@@ -112,22 +112,36 @@ def frame():
     row("rear: guard bar, twist, tube 100 x 72 x 6, all at one end", 3 ** .5 * m / (2 * 66 * 94 * 6)); end = m + 4000 * (7408 - 7230) + 1334 * (7453 + D["plate"]["u"][1] - 7230); row("rear: one arm 12 x 100 at the rail's end, 79% on it, a third person on the plate", HOLD * end / flat(12, 100)); row("rear: the same, all on one arm", end / flat(12, 100))
     pull = one / 66; row("rear holder: leg 50 x 8 beside the pin's hole of 26", pull / (24 * 8)); row("rear holder: pin of 25 under the bar, bent, lever 16", pull * 16 / (pi * 25 ** 3 / 32), 640.); row("rear holder: post of two flats 50 x 8", one / (80 * 50 * 8))
     top = max((c["top"] for c in cases(HOLD).values()), key=lambda t: -t["B"][1]); lift = max(0., max(v[1] for v in top.values())); push = max(-v[1] for v in top.values()) + HOLD * P["person"]; arm = flat(*H["arm"]); w_, t_ = H["lip"]
-    row("holder arm 12 x 72 under the front jaw, pressed, a third person on the plate's edge", push * (A0 + GAP) / arm); row("holder arm's inner end, 2 kN at the plate's inner edge", 2000 * (180 - 81) / arm); row("jaw's upper lip, lifted by the rear crossbar", lift * 20 / flat(w_, t_))
+    row("holder arm 12 x 72 under the front jaw, pressed, a third person on the plate's edge", push * (A0 + GAP) / arm); row("holder arm's inner end, 2 kN at the plate's inner edge", 2000 * (180 - 81) / arm); row("jaw's upper lip, lifted by the rear crossbar", lift * 20 / flat(w_, t_), 500.); row("jaw's upper lip with a sling gone, lift from flight3d.py", D["stop"]["fault_lift"] * 20 / flat(w_, t_), 500.)
     b, t = H["latch_bar"]; row("latch, 1 kN outward on one, lever 25", 25000 / flat(b, t)); row("wheel axle of 12, 1.3 kN, lever 30", 39000 / (pi * 12 ** 3 / 32), 450)
     y = D["front"]["outer_face_y"]; at = lambda q: turning(q - y)[1] + HOLD * (P["person"] * (y + D["plate"]["u"][1] - q) + P["own_weight"] * (y + 330 - q)); row("front, a third person on the plate and the own weight in all rows: arm 60 x 60 x 5 at the sleeve's mouth, y 960", at(960) / tube(60, 60, 5)); row("front: post, two plates 90 x 6", at(y - 45) / flat(12, 90)); row("front: sleeve 75 x 75 x 6 at the base plate", at(743) / tube(75, 75, 6))
     mm = at(725); pull = mm / 234; bp = D["front"]["base_plate_t"]; row(f"front: base plate 160 x {bp}", pull * 79.5 / flat(160, bp)); t2 = D["front"]["doubler_t"]; row("front: rail's web beside the bolts, over 240, with the 10 mm doubler", .8 * pull * 29.5 * 3.7 / (20 * (7.4 ** 3 + t2 ** 3)), A); row("front: the doubler itself", .8 * pull * 29.5 * t2 / 2 / (20 * (7.4 ** 3 + t2 ** 3)), A); a, b = 240, 345; row("front: rail's flanges bent by the twist, floor left out", mm / 293 * a * b / (a + b) / flat(11.9, 102), A)
     return out, dict(rear_kNm=m / 1e6, one_holder_kNm=one / 1e6, twist_in_rail_kNm=mm / 1e6, lift_kN=lift / 1000, push_kN=push / 1000)
 
 
+def rail():
+    """Handrail: 890 N sideways at its upper end, 900 over the tread. The cage turns the push into a pair of forces on each crossbar at its two straps; The front one, nearer the socket, gets the lever rule's share."""
+    fb, kb = D["ask"]["glass_bending"]; q, cage = R["post"], R["cage"]; post = A0 + GAP / 2 + R["post_past_tread_middle"] + FIRST * cos(LEVEL); force = 890 * (1 + max(0, post - R["starts_u"]) / (2 * T["go"])); top = R["over_edge"]; out = []
+    row = lambda n, s, lim, ask: out.append((n, s, lim, lim / s, ask)); knee = tube(q["knee_side"], q["knee_side"], q["knee_wall"])
+    row("rail post at the knee's end, 890 N sideways at the rail's upper end", force * (top - q["jog"][1]) / tube(50, 50, q["wall"]), fb, kb); row("knee, steel 38 x 38 x 3, at the weld, same push", force * (top - q["jog"][0]) / knee, 345., 1.5); row("knee at the socket's mouth", force * top / knee, 345., 1.5)
+    e = force * (top - q["jog"][1]); hold = q["into_post"]; row("knee's end pressing in the post's hollow", 6 * (e + force * hold / 2) / (38 * hold ** 2), D["ask"]["glass_bearing"][0], kb)
+    m = force * (top + X["under_top"]) * (GAP / 2 + R["post_past_tread_middle"]) / GAP; b, h = cage["cheek"]; row("cage's cheek, aluminium, beside a weld", m / flat(b, h), 105., 1.5); near, far = cage["straps_v"]; half = LK["v"]; w = P["person"] * EDGE / GAP
+    at = lambda v, p: w * (half - max(v, p)) * (half + min(v, p)) / (2 * half)                                  # bending at v from a person at p
+    push = lambda v: m * abs((half + v) / (2 * half) - max(0, v - near) / (far - near))
+    pair = m / (far - near); row("cage's stainless strap, both legs 40 x 3", pair / 240, 200., 1.5); row("rail head's bolt of 10, sheared once", force / (pi * 25), 270., 1.5); row("crossbar at the cage's inner strap, the push alone", push(near) / Zbar, fb, kb); row("crossbar, the push and a person of 1,334 N on the edge, worst place", max(push(v) + at(v, p) for v in range(-160, far + 1, 4) for p in range(-165, 166, 5)) / Zbar, fb, kb); return out
+
+
+def pivot_stress(force): return force * (LK["wide"] / 2 + D["pivot"]["tie"]) / (pi * D["pivot"]["d"] ** 3 / 32)
+
+
 def glass():
-    out = []; (fb, kb), (fp, kp) = D["ask"]["glass_bending"], D["ask"]["glass_bearing"]; sl = D["pivot"]["sleeve"]; net = tube(20, 50, 4) - 8 * sl ** 3 / 12 / 25
+    out = []; (fb, kb), (fp, kp) = D["ask"]["glass_bending"], D["ask"]["glass_bearing"]; sl = D["pivot"]["sleeve"]; net = tube(LK["wide"], 50, LK["wall"]) - 2 * LK["wall"] * sl ** 3 / 12 / 25
     for n, c in cases().items(): out.append((f"link, {n}", c["bend"] / net, fb, fb / (c["bend"] / net), kb))
-    worst = max(cases().values(), key=lambda c: c["pin"])["pin"]; b = worst / (2 * 4 * sl); out.append(("link's two walls against the pivot, worst case", b, fp, fp / b, kp)); s = worst * (10 + D["pivot"]["tie"]) / (pi * 16 ** 3 / 32); out.append(("pivot of 16, bent from plug to link", s, 450., 450 / s, 1.5))
+    worst = max(cases().values(), key=lambda c: c["pin"])["pin"]; b = worst / (2 * LK["wall"] * sl); out.append(("link's two walls against the pivot, worst case", b, fp, fp / b, kp)); s = pivot_stress(worst); out.append(("pivot of 18, bent from plug to link", s, 600., 600 / s, 1.5))
     z = Zbar; s = P["test"] * EDGE / GAP * T["free_between_links"] / 4 / z; out.append(("front crossbar, 2 kN in the middle of the edge", s, fb, fb / s, kb)); s = P["test"] * OVER / (3 * flat(6.35, 25)); out.append(("grating's edge, 2 kN on three bars", s, fb, fb / s, kb)); s = 2000 * 2 * H["v"] / 4 / (4 * flat(6.35, 25) + tube(50, 20, 4)); out.append(("plate's inner edge, 2 kN in the middle, third bar and four bars of the grating", s, fb, fb / s, kb))
-    span = T["go"] * 2; post = A0 + GAP / 2 + R["post_past_tread_middle"] + FIRST * cos(LEVEL); m = 890 * (1 + max(0, post - R["starts_u"]) / span) * (R["over_edge"] + 0); s = m / tube(50, 50, 5); out.append(("rail post, 890 N sideways at the rail's upper end", s, fb, fb / s, kb)); k = m / tube(50, 50, R["post"]["knee_wall"]); out.append(("rail post's welded aluminium knee, same push, against yield beside a weld", k, 105., 105 / k, 1.5)); s = m / 2 / z; out.append(("crossbar beside the rail's socket, the same push", s, fb, fb / s, kb))
-    half = T["free_between_links"] / 2; s = (m / 2 * half / (half + R["v"]["socket"]) + P["person"] * EDGE / GAP * half / 2) / z; out.append(("crossbar's middle, the same push and a person of 1,334 N on the tread's edge", s, fb, fb / s, kb))
+    out += rail()
     c = max(cases().values(), key=lambda c: c["sling"]); w = D["stop"]["working_kg"] * 9.81; v = D["stop"]["v"]; s = (c["at_rest"] * (LK["v"] - H["v"]) + c["sling"] * (H["v"] - v)) / z; out.append(("plate's front crossbar over the holder's jaw, link and sling added", s, fb, fb / s, kb)); s = c["sling"] * (LK["v"] - v) / z; out.append(("first tread's rear crossbar at the sling", s, fb, fb / s, kb))
-    out.append(("one sling, N against its working load", c["sling"], w, w / c["sling"], 1.0)); one = c["sling"] / SIDE; out.append(("the other sling gone, N against its working load", one, w, w / one, 1.0)); s = one * (LK["v"] - v) / z; out.append(("the other sling gone, first tread's rear crossbar", s, fb, fb / s, 1.5)); return out
+    out.append(("one sling doing a side's work alone, N against its working load", c["sling"], w, w / c["sling"], 1.0)); s = c["sling"] * (LK["v"] - D["stop"]["v_second"]) / z; out.append(("outer sling gone, the inner one alone: first tread's rear crossbar", s, fb, fb / s, D["ask"]["fault"])); return out
 
 
 def wet():

@@ -1,6 +1,23 @@
-# The next food run, for floor plan 5
+# The food run for floor plan 5: done
 
-2026-12-25, for the food study. **Floor plan 5 is frozen: `gate2/interior-short` fffbbb7e, `cad/route/plans/gooseneck-7400.yaml`.** Adopted by the coordinator. **Newest: the climate unit has left the garden, so the vines reach z 1,300 to 2,360 again; the dosing machine moved 450 mm forward, so trays and vines end at x 3,130. Expected: about 380 g a day instead of 412 on a hookup (likely 365 to 385).** A hand sum from the food study's ASSUMED yields, not a result.
+2026-12-25. **Result: 343 g a day on a hookup, 205 with at most 4 kWh a day extra, 32 with no extra power for the garden,** on 4.11 m² of growing area ([plan-5-food.md](../reports/gate-2/plan-5-food.md), CALCULATED from ASSUMED yields). The climate units and the fresh-air exchanger dry the garden together, and their power comes on top of the limit; inside the limit it is 316, 198 and 32.
+
+**The hand sum below said about 380 and was too high:**
+
+| Why | Hand sum | Run |
+| --- | --- | --- |
+| Leaf shelves 1.78 to 1.29 m² | 14 less | 27 less |
+| Vines and roots 23% shorter | 20 less | 22 less |
+| Both together | 34 less | 55 less: 357 with a dryer |
+| Shared drying in place of a dryer | left out | 14 less: 343 |
+
+**Lesson:** 3 g for each 0.1 m² holds when shelf is added. Taking shelf away costs about 5.5.
+
+**The next run is due when one of these changes:** the water a real climate unit catches for each kWh is weighed (the biggest open point); the first harvest gives real yields; the lamps change. New on 2026-12-25: all lamps over trays and vines are light strips at 28 V now, with the same light in sum (1,322 for 1,314 µmol/s) for about 7% more power, and the upper ones end 325 mm further forward ([open points](../reports/gate-3/garden-open-points.md)). The root trays are one tilted tray of 0.76 m². Neither calls for a run by itself.
+
+## The setup, as it was handed over
+
+**Floor plan 5 is frozen: `cad/route/plans/gooseneck-7400.yaml`.** The dosing machine stands 450 mm further forward, so trays and vines end at x 3,130; the vines reach z 1,300 to 2,360.
 
 | | Run of 412 g | Floor plan 5 |
 | --- | --- | --- |
@@ -13,7 +30,7 @@
 | Power beyond the sun | at most 12 kWh a day | the same; the lost shelf's 0.9 kWh goes to the shelves that stay |
 | Loss on leaves, herbs, shoots | 15% | 15% |
 
-**The hand sum, g a day:**
+**The hand sum, g a day (overtaken by the run):**
 
 - **Shelf:** 31 lost at first. The food study's own 3 g for each 0.1 m² gives about 14, because power is the limit and moves to the other shelves.
 - **Vines and roots:** 23% shorter, 38 lost at first, about 20 after their lamp power goes to the shelves (below). Leaves in place of two vine strings would give about as much food (27 g against 31), so there are none.
@@ -21,11 +38,9 @@
 
 **The high shelf's two pans:** two rows of lettuce in one, two of chard in the other, about 220 mm apart.
 
-**The hand sum does not hold the shorter window or the narrower skylight.** The vines (x 1,600 to 3,130) still stand before glass almost over their whole length; what is lost is slanting light from beyond their end and light for the shelf over the dosing machine. The run has to show how much.
+**The shorter window and the narrower skylight** were left out of the hand sum. The run found about 1 g for the window and nothing for the skylight.
 
-**The run has to show:** choices B and C too. In C nothing of the shelf comes back.
-
-## If the garden loses 450 mm at its rear end
+## The hand sum for 450 mm less garden
 
 Decided on 2026-12-25: the dosing machine moves forward. Hand sum: the 176 g of the 412 g run that are not leaves, split by crop like the older mix; 450 of 1,980 mm are 23%.
 

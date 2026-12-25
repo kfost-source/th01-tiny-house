@@ -17,7 +17,7 @@
 | **Off the grid,** living normally | 9 (1 to 21) | 3 | 20 / 17 | 1,840 | **35** (Denver 17) | **534** (Denver 245) |
 | **Off the grid,** lamps on until the battery is nearly empty | 30 (19 to 48) | 11 | 22 / 19 | 1,890 | **12** | **172** |
 | **At a post,** eleven crops | 127 | 46 | 38 / 35 | 2,220 | **5.1** | **51** |
-| **At a post,** full garden, 14 or more crops | 412 (354 to 467 by city) | 150 | 58 / 54 | 3,030 | **2.3** | **24** |
+| **At a post,** full garden, 14 or more crops | 343 (309 to 369 by city) | 125 | 58 / 54 | 3,030 | **2.8** | **30** |
 | At a post, trays of shoots only, no machine, no acid | 51 | 19 | 10 / – | 470 | **3.2** | **27** |
 | **Off the grid, shoots only,** cooked, no laboratory | 10 (2 to 21) | 4 | 4 / – | 60 | **7.3** | **17** |
 | **Off the grid, shoots only,** until the battery is nearly empty | 24 (18 to 32) | 9 | 6 / – | 110 | **4.3** | **13** |
@@ -31,17 +31,27 @@
 
 | | Eleven crops | Full garden |
 | --- | --- | --- |
-| Food | 127 g a day, 46 kg | 412 g a day, 150 kg |
+| Food | 127 g a day, 46 kg | 343 g a day, 125 kg |
 | Supplies and laboratory | $2,220 | $3,030 |
-| Bought power at $0.18 (ASSUMED) | 848 kWh, $150 | 3,500 kWh, $630 |
-| **All together** | **$2,370** | **$3,660** |
-| **For a kilogram** | **$51** | **$24** |
+| Bought power at $0.18 (ASSUMED) | 848 kWh, $150 | 4,060 kWh, $730 |
+| **All together** | **$2,370** | **$3,760** |
+| **For a kilogram** | **$51** | **$30** |
 
-**The full garden's 412 g** come from the food study (2026-12-25, CALCULATED, still in review): 2.28 m² of leaves and shoots, six roof panels, no mushrooms, 15% of leaves, herbs and shoots lost. With yields a third lower or 40% higher it is 275 to 577. The power for it is about 3,500 kWh a year. **With at most 4 kWh a day extra it is 208 g, with a hookup but no extra power for the garden 31 (roughly 30 to 50): beds die after more than four dark days in a row.** Never plugged in, the twin's figures above count.
+**The full garden's 343 g** are the newest count for [floor plan 5](../reports/gate-2/plan-5-food.md) (2026-12-25, CALCULATED from ASSUMED yields): 4.11 m² of growing area, of it leaves 1.29, shoots 0.50, vines 1.55 and root trays 0.77; six roof panels, no mushrooms, 15% of leaves, herbs and shoots lost, the garden's air dried by climate units and fresh-air exchanger together. With yields a third lower or 40% higher it is roughly 230 to 480 (scaled by hand from the older count).
 
-## Why 127 g here and over 400 in the full garden
+| Power beyond the sun | Food, g a day |
+| --- | --- |
+| Hookup, up to 12 kWh a day extra, the drying on top | **343** |
+| Hookup, up to 4 kWh a day extra | **205** |
+| Hookup, no extra power for the garden | **32** |
 
-`python garden/why_less.py`, CALCULATED, one step after the other. The full garden here is the food study's older mix, on more shelves than now and before losses:
+**With the drying inside the limit** it is 316, 198 and 32. The full garden buys about 4,060 kWh a year: house and garden together 5,040, less the 980 of the last row. **In that last row beds die after more than four dark days in a row.** For a house that is always off the grid, the twin's figures above count.
+
+- Minutes and supplies of the full garden were counted for 5.28 m². They stay as they are, so they are on the careful side.
+
+## Why 127 g here and 343 in the full garden
+
+`python garden/why_less.py`, CALCULATED, one step after the other. The full garden in this table is the food study's older mix, on more shelves than now and before losses; floor plan 5 gives 343 after losses:
 
 | Step | g a day |
 | --- | --- |
@@ -144,7 +154,7 @@ The house has no spare storage. **What leaves with the mushrooms makes the room:
 
 **The dosing machine is off and its tap shut whenever the house is empty for more than a day. The loop pumps and lamps have to go on, and that is not safe to leave alone yet.** First needed:
 
-1. **Water on the floor stops the loop pumps too.** Today the floor sensor stops only the feed. Both loops hold 86 L, the tray 45.
+1. **Water on the floor stops the loop pumps too.** Today the floor sensor stops only the feed. The three tanks of the full garden hold about 110 L, the tray 45. **No loop runs before that is wired and tested** ([wiring rule](../reports/gate-3/garden-open-points.md)).
 2. **A stopped pump switches the lamps off by itself.** Then leaves have about 24 hours and vines 12, in heat half; with lamps on less than half of that.
 3. **Alarms work with the dosing machine off and reach a phone,** and somebody nearby has a key. The shelf lamps, our own build, have passed their tests.
 

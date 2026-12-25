@@ -2,7 +2,7 @@
 
 > 2026-12-25. Status: Concept, for layout and CAD. Sizes: `sim/door-steps/steps.yaml`. Sums: `sim/door-steps/steps.py`, results in `results.txt`. CALCULATED by hand and with a small beam model; sections ASSUMED. Building, load test and trials with people are still ahead. **Until they are passed the rear door stays outside the count of ways out.** mm unless stated.
 
-**Result: one flight, the same at both doors, hinged like a ship's boarding ladder.** Its treads stay level while the lower end moves up and down. So a sinking house presses it flatter, a rising house makes it steeper, and it carries two people on paper, with the lower end in the air too. **It costs weight: 22 kg more in the house, 17 more in the truck.** A separate reader looked twice; the sizes here are the mended ones, and the reader's list with the answers is at the end.
+**Result: one flight, the same at both doors, hinged like a ship's boarding ladder.** Its treads stay level while the lower end moves up and down. So a sinking house presses it flatter, a rising house makes it steeper, and it carries two people on paper, with the lower end in the air too. **It costs weight: 32 kg more in the house, 26 more in the truck.** Separate readers' lists with the answers are at the end; **one detail is open, the straps that hold the handrail's socket.**
 
 ## Four ways compared
 
@@ -12,21 +12,22 @@
 | House rises or slides | Stays with the house, lowest tread about 0.65 m up | Stays, reaches 280 deeper | Bolted to the doorway, legs lift off | Stays behind: ruled out by the slide study |
 | Two people, lower end in the air | Up to 2.2 kNm by the reader of frame 1.1, joint missing | On paper 2.6 times to breaking or better, 1.5 to yield or better, at 2 kN each. **A maker's rating is what it lacks** | **Tested and rated by a maker,** standing on its legs | Outside its use |
 | Live frame | Glass fibre between house and ground | Same when dry; wet with salt it **fails today** too, see below | **Metal from house to ground: forbidden by the electric rule,** with no repair known | Free of the house |
-| Place on the road | Treads stand on edge, 255 deep: too big | 1,344 x 680 x 190 | Stands upright inside the doorway, needs about 8 in there; our sill and floor plan have no such place | Loose |
-| Weight a door | about 23 kg plus holders | 36 plus holders, 46 at the rear | 14 to 33, by shop pages | about 15, ASSUMED |
+| Place on the road | Treads stand on edge, 255 deep: too big | 1,344 x 685 x 191 | Stands upright inside the doorway, needs about 8 in there; our sill and floor plan have no such place | Loose |
+| Weight a door | about 23 kg plus holders | 45 plus holders, 56 at the rear | 14 to 33, by shop pages | about 15, ASSUMED |
 
 C was looked at closely: [MORryde StepAbove](https://www.rvupgradestore.com/MORryde-StepAbove-3-Step-RV-Entry-Steps-26-p/00-2791.htm) (500 lb, 8 in deep treads) and [Lippert Solid Step](https://www.lippert.com/lippert-solid-step-40-premium-rv-steps-with-lift-assist-triple-26in-2024056998-2024056998) (500 lb, 8 in rise, triple 73 lb as shipped); read as search summaries. A rating by a maker is worth a lot, and B has to earn its own by test. **B's principle is old and common:** treads that stay level at any angle are how [ships' accommodation ladders](https://en.wikipedia.org/wiki/Accommodation_ladder) work.
 
 ## The flight
 
-- **Three treads and the landing plate,** glass-fibre grating, 25 thick, 610 wide between the links. **Four equal rises of 196 (7¾ in), each tread 255 (10 in) deep and free over its whole depth.** Version 1 had five rises of 157. One tread less brings the folded length down; 196 is about the most US house stairs may have (from memory).
+- **Three treads and the landing plate,** glass-fibre grating, 25 thick, 605 wide between the links. **Four equal rises of 196 (7¾ in), each tread 255 (10 in) deep and free over its whole depth.** Version 1 had five rises of 157. One tread less brings the folded length down; 196 is about the most US house stairs may have (from memory).
 - **Plate and flight are one piece.** The plate is 372 deep, 60 under the floor, clipped to its two crossbars.
-- **Two crossbars under plate and each tread,** glass-fibre tube 38 x 38 x 5, 180 apart.
-- **Two links a side,** glass-fibre tube 50 x 20 x 4, one on the rear crossbars, one on the front ones. Pivots 16, stainless with flat heads, in aluminium plugs, with a sleeve of 24 in the link. Rubber pads keep the links 5 apart when folded.
+- **Two crossbars under plate and each tread,** glass-fibre tube 38 x 38 x 6.35, 180 apart.
+- **Two links a side,** glass-fibre tube 50 x 25 x 6, one on the rear crossbars, one on the front ones. Pivots 18, smooth stainless shafts with 600 yield and flat heads, in aluminium plugs, with a sleeve of 26 in the link. Rubber pads keep the links 5 apart when folded.
 - **Tie bars,** aluminium 40 x 5, join the two pivots of every level. The links pull the two crossbars apart with up to 2 kN a side, in everyday use too; the bars take it instead of the grating's clips.
-- **Slings:** one on each side, round the plate's front crossbar and the first tread's rear one, inside the holders. Slack on level ground, tight at 65 degrees.
+- **Slings:** two on each side, each strong enough alone, round the plate's front crossbar and the first tread's rear one, inside the holders. Slack on level ground, tight at 65 degrees.
 - **Foot:** two panels of 8 under the lowest tread, each on **two nylon wheels of 80 that turn outward,** on a board 1.2 x 0.8 m. If a wheel sticks, the panel's smooth lower edge slides.
-- **Handrail** with posts on treads 1 and 3, in sockets inside the links. Each post stands upright past the links, steps outward by an aluminium knee 210 above the tread, and goes on upright: 410 off the flight's middle at the rear door, 520 at the front one. **That leaves a gap of 80 or 190 between tread and post foot,** a point for the trial with small children in mind. Flights are the same at both doors, knees differ.
+- **Handrail** on treads 1 and 3. A steel knee, tube 38 x 38 x 3 in a plastic sleeve, stands upright in the socket and past the links, steps outward 221 to 259 above the tread and goes on 150 deep into the hollow glass-fibre post of 50. The rail's tube turns in clamp rings on the posts, so it swings with the links. It stands 410 off the flight's middle at the rear door, 530 at the front one. **That leaves a gap of 80 or 200 between tread and post foot,** a point for the trial with small children in mind. Flights are the same at both doors, knees differ.
+- **Socket** of 50 outside, in an aluminium cage between the two crossbars, held to them by steel straps. The crossbars stay without holes. Two sockets a flight, on the side away from the door's hinge.
 
 ## How it hangs on the house
 
@@ -46,18 +47,18 @@ Two people, 2 kN each (1.5 times 300 lb), on the front edges, both 165 to the sa
 
 | Part | Times | Asked |
 | --- | --- | --- |
-| Link, worst case | 3.1 to breaking | 2.5 |
-| Link at its pivot, pressed | 2.7 to breaking | 2.5 |
-| Crossbars: a person's edge; over the jaw with the sling's pull; at the sling | 3.6; 3.1; 2.8 to breaking | 2.5 |
-| Handrail post, 890 N sideways; crossbar with that push and a person on the tread | 2.8; 2.7 to breaking | 2.5 |
-| Post's welded knee, same push | 1.6 to yield | 1.5 |
+| Link, worst case | 3.6 to breaking | 2.5 |
+| Link at its pivot, pressed | 4.3 to breaking | 2.5 |
+| Crossbars: a person's edge; over the jaw with the sling's pull; at the sling | 4.1; 3.5; 3.2 to breaking | 2.5 |
+| Handrail post, 890 N sideways; **crossbar with that push and a person on the tread** | 2.9; **2.6** to breaking | 2.5 |
+| Post's steel knee, at the socket and at the weld; cage's cheek, same push | 1.57 and 2.4; 1.7 to yield | 1.5 |
 | Pivot | 1.9 to yield | 1.5 |
-| One sling gone: the other sling; the crossbar it hangs on | 1.3 times inside its working load; 2.1 to breaking | 1.0; 1.5 |
-| Rear: guard bar; arm alone; pin under the bar; jaw's lip | 4.8; 1.6; 1.8; 1.8 to yield | 1.5 |
+| One of a side's slings gone: the other sling; the crossbar it hangs on | 1.7 times inside its working load; 2.1 to breaking | 1.0; 1.5 |
+| Rear: guard bar; arm alone; pin under the bar; jaw's lip | 4.8; 1.6; 1.8; 2.4 to yield | 1.5 |
 | **Front: arm at the sleeve's mouth** | **1.6 to yield** | 1.5 |
 | Front: base plate; rail's web with the new plate; rail's flanges | 2.1; 3.6; 2.0 to yield | 1.5 |
 
-Glass fibre: 207 MPa in bending and a factor of 2.5, as [Strongwell](https://www.strongwell.com/wp-content/uploads/2013/05/Section07.pdf) gives for beams; 90 MPa against a pin, the lower class of EN 13706, both read as search summaries. **Still without a sum: the glued plug, the grating's clips, the socket's foot plate, the twist after one sling is lost, and one wheel over a hole.**
+Glass fibre: 207 MPa in bending and a factor of 2.5, as [Strongwell](https://www.strongwell.com/wp-content/uploads/2013/05/Section07.pdf) gives for beams; 90 MPa against a pin, the lower class of EN 13706, both read as search summaries. **Still without a sum: the glued plug, the grating's clips and how the straps are fastened.**
 
 ## A house that moves
 
@@ -80,8 +81,8 @@ This table and the room for sinking hold **on the board only.** If the house sli
 
 ## Road
 
-- **Folded: 1,344 x 680 x 190,** posts, knees and rail tube flat under it; its foot panels with wheels (80 thick) go in a crate; in the plan's 200 of height. The plan's packet is 1,250 long; the floor behind it is free on the drawing, to x 3,834.
-- **Rear flight in the aisle,** x 2,490 to 3,834, 12 of width to spare, with table and stools on it as before. **The two crates fit on it behind the table,** if each is 560 x 320 at most. Straps for about 60 kg at 3 g are still to be sized.
+- **Folded: 1,344 x 685 x 191,** posts and rail tube flat under it, at the rear flight its knees too; its foot panels with wheels (80 thick) go in a crate; in the plan's 200 of height. The plan's packet is 1,250 long; the floor behind it is free on the drawing, to x 3,834.
+- **Rear flight in the aisle,** x 2,490 to 3,834, 7 of width to spare, with table and stools on it as before. **The two crates fit on it behind the table,** if each is 560 x 320 at most. Straps for about 70 kg at 3 g are still to be sized.
 - **Front flight in the truck, across the front of the bed on the spare wheel,** about 380 high without its rail, 427 allowed. It lies ahead of the house's front, so it can be reached while hitched. By the loading program's own check it fits, once table and seats ride in the house (they do since floor plan 5) and three boxes change. **Price: about 100 litres of boxes, box A with 15 kg of belongings among them.** The loading thread settles it.
 - Its rail tubes, knees, foot panels with wheels (80 thick) and both arms, each 0.7 m long, need a tied place there as well.
 
@@ -97,50 +98,65 @@ This table and the room for sinking hold **on the board only.** If the house sli
 
 **Arriving:** truck pulled clear, front arms and front steps first, from the truck. One goes in, hands the rear flight out. Both hung, clicked in, flags down, then stepped on. **A bar with a red tag stays across a doorway until its flight hangs. While only one flight hangs, that door alone counts, and nobody sleeps, cooks or plugs in.**
 
-The links close like scissors: fold by the marked handles on the treads' front edges, fingers and bare feet clear. One person lifts about half of 36 kg at a time. One person alone: still to be tried.
+The links close like scissors: fold by the marked handles on the treads' front edges, fingers and bare feet clear. One person lifts about half of 45 kg at a time. One person alone: still to be tried.
 
 ## Front door
 
-**The door may stay hinged at its front edge,** so that road wind presses it shut, as the window study wants. For that the rail goes on the rear side of the flight and stands farther out than at the rear door, 520 off the flight's middle. As the flight gets steeper the rail's upper end moves towards the wall, so the open leaf was checked at every angle, slings stretched too: **20 to spare at the front with a leaf 850 wide (ASSUMED), 120 at the rear.** 850 is the most that fits; the window thread settles the width. Hinged at the rear edge also works, with the rail on the other side.
+**The door may stay hinged at its front edge,** so that road wind presses it shut, as the window study wants. For that the rail goes on the rear side of the flight and stands farther out than at the rear door, 530 off the flight's middle. As the flight gets steeper the rail's upper end moves towards the wall, so the open leaf was checked at every angle, slings stretched too: **26 to spare at the front with a leaf 835 wide (ASSUMED), 101 at the rear.** 835 is the most that may be built; the window thread settles the width. Hinged at the rear edge also works, with the rail on the other side.
 
 ## Electric
 
-Wet with salty water, by the ladder study's method, 24,000 ohm asked: 35,000 to a hand on the rail, **5,400 to a hand on the first tread, 16,900 from house to ground through the whole flight. Two of three fail today.** Dry rings under rubber skirts have to give the rest. The wet test decides, as for the ladders. The slings must be plain polyester, and the plate's pivots count as house metal.
+Wet with salty water, by the ladder study's method, 24,000 ohm asked: 35,000 to a hand on the rail's post 0.6 m above the knee, **5,400 to a hand on the first tread or on the steel knee, 16,900 from house to ground through the whole flight. Two of three fail today.** Dry rings under rubber skirts have to give the rest. The wet test decides, as for the ladders. The slings must be plain polyester, and the plate's pivots count as house metal.
 
 ## Weight
 
 | kg | |
 | --- | --- |
-| One flight with plate and rail | 36.0 |
+| One flight with plate and rail | 45.3 |
 | Two rear holders; two front arms | 10.8; 21.9 |
 | New plate on the rail; thicker base plates | 2.3; 3.4 |
-| **House: 52.5 instead of 30** | **about 5,752 in the middle, 82 over 5,670** |
-| Truck: 57.9 instead of 41 | |
+| **House: 61.7 instead of 30** | **about 5,758 in the middle, 88 over 5,670** (on revision 18's 5,726) |
+| Truck: 67.2 instead of 41 | |
 
 Savings to look at with the first sample: shorter pivots, arm tops in aluminium, front arms.
 
 ## Changes for others
 
-- **CAD:** `sim/door-steps/steps.yaml` replaces `cad/route/door_steps.yaml` for flight, plate, rail, head, tail, lugs and pads. The tail falls away.
+- **CAD, all but the cage and its straps:** `sim/door-steps/steps.yaml` replaces `cad/route/door_steps.yaml` for flight, plate, rail, head, tail, lugs and pads. The tail falls away.
 - **Frame 1.1,** `steps_at_the_doors`: jaws, latch, base plates and new plate as above.
-- **Shared numbers:** rear steps 46.8, frame 5.7 more, front steps in the truck 57.9. SAF-40: "gives way" now has a design; "one person at a time" stays until 4 kN have hung on the real thing for a test.
+- **Shared numbers:** rear steps 56.0, frame 5.7 more, front steps in the truck 67.2. SAF-40: "gives way" now has a design; "one person at a time" stays until 4 kN have hung on the real thing for a test.
 - **Loading:** three boxes; **layout:** packet 1,344 long, crates on it.
 
-## Prepared for the computer
+## Simulated on the computer
 
-`python sim/door-steps/ccx_flight.py FOLDER` writes six CalculiX files: two on the ground, two in the air, push on the rail, one sling, one foot over a hole. **NOT RUN,** the computer is busy with the battery guard. Hand figure to meet: 62 MPa in the links with two people in the air. Beams only: the joints need the pull test.
+Two programs with the same beams, fourteen cases: our own frame program (CALCULATED, `flight3d.py`, results in `flight3d.txt`), in which feet only press and slings only pull, and CalculiX (SIMULATED, `ccx_flight.py`, `simulated.txt`). **They agree within about 12% on every stress above 10 MPa.** The table takes the frame program.
+
+| Times to breaking (glass fibre) or yield (metal) | Hand | Frame program | Asked |
+| --- | --- | --- | --- |
+| Link, two people of 2 kN, lower end in the air | 4.9 | 3.6 | 2.5 |
+| Crossbar, push on the rail and people of 1,334 N | 2.6 | 6.3 | 2.5 |
+| **Knee, 890 N on the rail, steep flight** | 1.8 | **1.57** | 1.5 |
+| Post, the same | 3.6 | 2.9 | 2.5 |
+| Pivot, the same with two people | none | 2.4 | 1.5 |
+| Fault, one of a side's two slings gone: link; pivot, with push on the rail | none | 3.6; 1.9 | 1.5 |
+| Fault, one side of the foot over a hole 50 deep: link; pivot | none | 7.7; 2.4 | 1.5 |
+
+- **For the two faults 1.5 is asked of every part, glass fibre too.** That is our own choice; the loads already hold 1.5 times two people of 300 lb.
+- **Both slings of one side gone, or a hole deeper than 50: outside the design.** The flight then hangs crooked, a bolt of 16 reached 0.8 to yield in the first case, and a person would fall. So: two slings a side, looked at at every hanging, and a board on filled ground.
+- **The rail's upper end moves 50 to 65 sideways under 890 N,** and with one person alone on the first tread the far foot lifts about 30. The trial decides whether that is stiff enough.
+- **Outside these runs:** glue, clips, local pressing, play at the pivots. The grating's stiffness is ASSUMED.
 
 ## Before anybody relies on it
 
 1. One crossbar end with plug, pivot and link pulled to breaking; one crossbar with sling and jaw; one with its socket.
-2. Whole flight on a stand: 4 kN on treads 2 and 3 in the air, 890 N on the rail, 2 kN on every edge, the same with one sling off and with one foot over a hole.
+2. Whole flight on a stand: 4 kN on treads 2 and 3 in the air, 890 N on the rail, 2 kN on every edge, the same with one sling off and with one side of the foot 50 lower.
 3. Stand lowered by 100, with and without a person, wheels free and stuck: 1 kN at most at the holders. Raised by 280.
 4. Wet test, 24,000 ohm. Ice on latches, wheels and pivots.
 5. Dark, wet, barefoot: each adult three times, both doors; hanging and folding by two people, then by one; one latch left open on purpose.
 
 ## What the separate reader found
 
-First look: ten faults. Second look, at the mended design: rail, slings, packet, front plate and guard bar held; five more faults, the last rows. **Those last five were mended after the second look; sums and tests cover them, a further reader has yet to.** The reader's word on CAD was yes for all but the posts, and yes for those once a test covers post against links and leaf. It passes.
+First look: ten faults. Second look, at the mended design: rail, slings, packet, front plate and guard bar held; five more faults, the last rows. The third and fourth looks follow below the table.
 
 | Fault in the first draft | Now |
 | --- | --- |
@@ -154,8 +170,25 @@ First look: ten faults. Second look, at the mended design: rail, slings, packet,
 | 7 of room at the guard bar | 14, stop at 65 degrees |
 | Front steps when the front falls | Said openly: lost |
 | Page kinder to B than to C | Table and electric part mended |
-| **Leaning posts stood in the links' way: the flight jammed on ground 100 lower** | Upright post with a knee, 12 clear of the link at the worst angle, with a test |
+| **Leaning posts stood in the links' way: the flight jammed on ground 100 lower** | Upright post with a knee, 13 clear of the link at the worst angle, with a test |
 | Links pull the plate's crossbars apart, only clips held them | Tie bars |
 | Latch without a size | 1 kN, second catch, side stop by the tie bar |
 | First step 15 shorter than the others | Plate ends 15 earlier: all 255 |
 | Wheels counted as turning on any ground | Said openly: on the board only |
+
+**Third and fourth reader.** The third held the design back. The fourth looked twice; the second time it found the handrail's strength, hinges, sling room and load cases mended, and asked for the last five rows here. **Those five were mended after its last look and are covered by sums and tests.**
+
+| Fault | Now |
+| --- | --- |
+| Third: aluminium knee 1.31 to yield, too thick for its post | Steel tube 38 x 38 x 3, 1.57 at the worst |
+| Third: crossbar 2.44 to 2.53 | Wall 6.35, longer cage: 2.6 by hand, with the lever rule's share |
+| Third: post 4.6 from the link | 13 at the worst angle, slings stretched |
+| Third: socket touched a crossbar | Socket in a cage between them |
+| Fourth: simulation read too low; feet pulled, slings pushed | Read from the middle of each piece, second program beside it; both let go |
+| Fourth: rail welded to its posts would lock the moving flight | Clamp rings that turn on a bolt; links thicker, 50 x 25 x 6 |
+| Fourth: missing load cases | Two people and the push together, a sling gone, holes on either side |
+| Fourth, last look: pivot 1.2 to yield with a side's sling gone | Two slings a side, bolts of 18 with 600 yield: 1.9 |
+| Fourth, last look: knee without play in its socket | Hollow of 42 at both ends |
+| Fourth, last look: front leaf 5 over the knee | Leaf 835 at most: 26 to spare |
+| Fourth, last look: hole case proved less than the page said | Hole of 50 calculated, deeper ones outside the design |
+| **Fourth, last look: the cage's straps have no way past the front cheek** | **OPEN. To be drawn and calculated before the cage goes into CAD: a way for the outer strap beside the socket, spacer blocks of 20 at the rear cheek, the bolts** |
