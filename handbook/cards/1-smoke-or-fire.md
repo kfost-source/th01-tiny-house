@@ -13,14 +13,14 @@
 7. **Never fight a battery fire. Never go back in.** <!-- brief -->
 8. Press the red switch only if you pass it on your way.† <!-- electrical, M-39 -->
 
-**What the house does:** both fresh-air fans and the bed fan stop and stay off.* **Nobody goes back in** until the fire service or a qualified technician says so, not even when the noise stops.* <!-- M-28, M-41 -->
+**What the house does:** both fresh-air fans and the bed fan stop and stay off.* **Nobody goes back in** until the fire service or a qualified technician says so, not even when the noise stops.* <!-- M-28, SAF-45, M-41 -->
 
 **Small pan fire only:** hob off, lid on, never water. Not out at once: everybody out. The extinguisher hangs by the front door.† <!-- NO RULE, SAF-10, FM-C25, M-53 -->
 
 ## Smoke from a fire outdoors
 
-1. Shut the air intakes by hand, for 60 minutes at most, and get ready to leave.* <!-- SAF-14 -->
-2. If the air alarm sounds while there is smoke outside, everybody leaves.* <!-- SAF-14 -->
+1. Get ready and leave while the way is clear. Meanwhile shut the air intakes by hand, 60 minutes at most.* <!-- SAF-14 -->
+2. Air alarm sounds and leaving is not yet safe: card 9, step 4.* <!-- SAF-14 -->
 
 ---
 \* provisional, may still change. † rests on something nobody has designed yet, or on rules that disagree: see M-39 and M-53 in the [list](../../interfaces/mismatches.md).

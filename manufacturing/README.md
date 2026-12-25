@@ -66,7 +66,7 @@ Middle amounts, from [results.md](results.md):
 | Licensed trades | $62,700 | $55,700 |
 | Tests, inspections, engineers' reviews | $32,500 | $31,000 |
 | Tools and jigs | $14,300 | $14,300 |
-| Hall rent, about 17 months | $48,100 | $46,300 |
+| Hall rent, 17 to 18 months | $48,100 | $46,300 |
 | Shipping and tax | $25,800 | $25,800 |
 | Reserve for forgotten things | $38,400 | $38,600 |
 | **Two owners do all work that needs no licence** | **$435,200** (329,500 to 568,400) | **$425,900** (323,600 to 555,700) |

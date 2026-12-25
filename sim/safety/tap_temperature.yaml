@@ -1,0 +1,127 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# How hot the water at each tap can get, and what stops it. Read by tap_temperature.py.
+# Branches read: W = gate1/dark-days at 9877817 (newest water draft, unmerged), M = this branch at 67f9761.
+# Nothing here is measured on TH-01. Where a drawing is silent, the reading that is worse for people is taken and marked ASSUMED.
+
+limit_c: 49            # SAF-18 on M
+grace_s: 5             # SAF-18 on M: "within 5 seconds of losing the cold water"
+reaction_s: 5          # ASSUMED: time to feel it, step aside or shut the tap in a small shower. A child or a frail person may need longer
+watch_s: 180
+
+supply:
+  tank_c: 60                 # W, SAF-12: set to 60 or more
+  tank_max_setting_c: 63     # SOURCED in the water report: Bosch ES4 top setting
+  stuck_thermostat_c: 88     # SOURCED in safety/fmea.csv FM-W11 (M): maker's own high-limit switch, about 88
+  relief_c: 99               # SAF-34 on M: temperature valve, if thermostat AND cut-out are stuck
+  tank_l: 15
+  heater_w: [750, 1440]      # W asks for 750 W, the Bosch example draws 1,440 W
+  cold_c: 18                 # sim/water/inputs.yaml on M; up to 25 allowed by SAF-12
+  heater_vessel: {volume_l: 3.0, full_bar: 2.7, precharge_bar: 1.2}    # 3 L from W; charge ASSUMED the same as the pump's 5 L tank
+  pump_vessel_l: 5.0         # W
+  cold_pipe_before_tank_water_l: {shower: 0.43, basin: 0.31, kitchen: 0.37}   # CALCULATED: own cold branch (0.31, 0.19, 0.25 L) + 2 m heater pipe (0.12 L), 8.9 mm bore
+  air_push_l: 15             # ASSUMED worst: drinking tank empty, the pump pushes air, and the air pushes the hot tank out
+
+taps:                        # flow alone, with a second outlet open, and with a third (stuck top-up valve). SIMULATED, water report on M
+  shower:  {alone: 5.0, two: 3.6, three: 1.9, thin: 1.0, branch_l: 0.31}
+  basin:   {alone: 2.0, two: 2.0, three: 1.0, thin: 0.5, branch_l: 0.19}     # 2.0 is the flow wanted; "three" and "thin" ASSUMED
+  kitchen: {alone: 4.0, two: 3.4, three: 2.1, thin: 0.5, branch_l: 0.25}
+
+# What a mixer promises on paper. A mixer counts as a barrier only inside these limits.
+mixers:
+  none_chosen: {known: false}                                  # HV-1 on W: "type ASSE 1016, 49 °C", no product
+  caleffi_5213:                                                # SOURCED: maker's manual https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Caleffi-521359A-Install.pdf ; ASSE 1070
+    {known: true, min_l_min: 2.0, min_bar: 0.10, max_hot_c: 85, shut_diff_k: 10, swing_k: 2, top_setting_c: 50, shut_s: 5, capped: true}
+    # shut_s: NOT in the manual; 5 s ASSUMED as in ASSE 1016. capped: flow is cut before the outlet passes 48.9 °C, ASSUMED as in ASSE 1016
+  rada_215_t3:                                                 # SOURCED: https://www.radacontrols.com/media/55124/p5714_1_rada_215_t3_c.pdf ; 2 s: https://www.showerspares.com/downloads/rada_215-t3_dk_1.0.407.06.3.pdf ; British TMV3, NOT ASSE 1016
+    {known: true, min_l_min: 3.0, min_bar: 0.15, max_hot_c: 85, shut_diff_k: 12, swing_k: 2, top_setting_c: 50, shut_s: 2, capped: false}
+    # swing 2 K: ASSUMED from the TMV3 site limit. capped false: no peak temperature published, so full hot water is counted for 2 s
+spike: {k: 3.0, s: 1.5}      # SOURCED: ASSE 1016 report form 4.6, https://iapmo.org/media/huwj3vcz/lerf-1016-2017.pdf ; ASSUMED for all types
+capped_c: 48.9               # SOURCED: same form, 4.7: flow down to 1.9 L/min or less within 5 s and before the outlet passes 48.9 °C
+limiter: {trip_c: 48.3, shut_s: 5, left_l_min: 0.95, max_hot_c: 85}   # SOURCED: ASSE 1062 shower limiter, 47 °C ± 1.1, https://bim.rwc.com/item/thermostatic-mixing-valves-tmv/tmv-tafr-lf/24718 ; 5 s from https://iapmo.org/media/tcze5uck/lerf-1062-2017.pdf
+
+designs:
+  A today:
+    note: "W as drawn: HV-1 not chosen, sinks Caleffi 521342A, all at 49 °C"
+    set_c: 49
+    local: {shower: none_chosen, basin: caleffi_5213, kitchen: caleffi_5213}
+    central: null
+    heater_check: false      # no check valve is drawn at the heater's cold inlet (W)
+    cutout_c: 88
+    limiter: false
+    open_shut_taps: false
+    topup_limited: false
+  B 43 degrees and a known shower valve:
+    note: "A, but every mixer at 43 °C and a shower valve with published low-pressure limits"
+    set_c: 43
+    local: {shower: rada_215_t3, basin: caleffi_5213, kitchen: caleffi_5213}
+    central: null
+    heater_check: false
+    cutout_c: 88
+    limiter: false
+    open_shut_taps: false
+    topup_limited: false
+  C B plus a limiter at each tap:
+    note: "B, plus an ASSE 1062 limiter behind each mixer, check valve at the heater, cut-out at 80 °C"
+    set_c: 43
+    local: {shower: rada_215_t3, basin: caleffi_5213, kitchen: caleffi_5213}
+    central: null
+    heater_check: true
+    cutout_c: 80
+    limiter: true
+    open_shut_taps: true
+    topup_limited: true
+  D B plus one mixer for the whole hot side:
+    note: "B, plus a second Caleffi 521342A at 45 °C right behind XV-105, check valves, cut-out at 80 °C, open-or-shut taps, slow top-up"
+    set_c: 43
+    local: {shower: rada_215_t3, basin: caleffi_5213, kitchen: caleffi_5213}
+    central: {mixer: caleffi_5213, set_c: 45}
+    heater_check: true
+    cutout_c: 80             # below the 85 °C the mixers may see; 5 K for tolerance ASSUMED
+    limiter: false
+    open_shut_taps: true     # 2.5 L/min or nothing at the sinks: no thin warm stream
+    topup_limited: true      # about 1.5 L/min, so that a stuck top-up valve leaves the shower 3 L/min or more: CALCULATED 7.1 - 1.5 - 2.5 (kitchen)
+
+events:                      # loss: true = the cold water is lost, the 5 s of SAF-18 apply
+  normal use at every setting:            {loss: false, seen: "the person"}
+  first water after a long pause:         {loss: false, seen: "nobody"}
+  another tap opened:                     {loss: false, flow: two, seen: "the person"}
+  top-up valve stuck open, kitchen on:    {loss: false, flow: three, seen: "weak shower"}
+  thin stream:                            {loss: false, flow: thin, seen: "the person"}
+  cool setting, 30 °C:                    {loss: false, set_c: 30, seen: "the person"}
+  hot water lost:                         {loss: false, hot_lost: true, seen: "the person: cold"}
+  leak alarm shuts main valve and XV-102: {loss: true, push: vessel, seen: "alarm"}
+  frost valve opens:                      {loss: true, push: vessel, seen: "no water"}
+  pump stops, pressure tank runs out:     {loss: true, push: vessel, after_pump_vessel: true, seen: "no water"}
+  cool setting, then the main valve shuts: {loss: true, set_c: 30, push: vessel, seen: "alarm"}
+  drinking tank empty:                    {loss: true, push: air, seen: "sputtering"}
+  cold zone valve of this tap shuts:      {loss: true, push: pump, seen: "nobody at once"}   # also a NORMAL action: W shuts shower and basin when the grey tank is 95% full; only the cold side has zone valves
+
+faults:                      # hidden: true = nobody notices until the day it matters
+  this tap's mixer stuck on hot:          {hidden: true}
+  this tap's limit stop moved up:         {hidden: true}
+  this tap's check valve leaks:           {hidden: true}
+  tank thermostat stuck on:               {hidden: true}
+  heater cut-out dead:                    {hidden: true}
+  heater inlet check valve leaks:         {hidden: true, needs: heater_check}
+  central mixer stuck on hot:             {hidden: true, needs: central}
+  central mixer set too high:             {hidden: true, needs: central}
+  limiter dead:                           {hidden: true, needs: limiter}
+
+# Seconds in water until a burn. Between the points the script draws a straight line through the logarithm.
+burn_s:
+  adult_deep:  {44: 21600, 45: 10800, 50: 300, 55: 30, 60: 5, 65: 2, 70: 1}   # SOURCED: Moritz and Henriques 1947 as shown in https://pmc.ncbi.nlm.nih.gov/articles/PMC11076053/ ; CPSC 5098 agrees at 49, 54 and 60 °C
+  adult_first: {46.7: 2100, 50: 60, 55: 5, 60: 2, 65: 1}                      # SOURCED: CPSC memorandum of 1978 in https://hotwater.com/info-center/technical-bulletins/bulletin-34.html ; its columns had to be read from a damaged table
+  child_deep:  {44: 5400, 45: 2700, 50: 75, 55: 7.5, 60: 1}                   # 60 °C SOURCED https://www.sa.gov.au/topics/energy-and-environment/safe-energy-use/hot-water-safety ; the rest CALCULATED as a quarter of the adult time, https://www.canada.ca/en/public-health/services/water-temperature-burns-scalds.html ; Victoria's health service says 10 s at 55 and 5 min at 50
+
+loop:                        # W: E-201, 1.7 kW, flow switch, 45 °C cut-out by hand. No thermostat is named anywhere.
+  power_w: 1700              # CALCULATED, water report on M
+  flow_l_min: 8
+  water_l: 8                 # going round
+  start_c: 40
+  drop_k: 3                  # ASSUMED 2 to 5, water report on M
+  switch_l_min: 4            # SAF-18
+  switch_delay_s: 1          # ASSUMED
+  cutout_c: 45               # SAF-18
+  cutout_lag_s: 5            # ASSUMED, clip-on type
+  heater_l: 0.5              # ASSUMED, no product
+  element: {j_per_k: 160, w_per_k: 17}      # ASSUMED: 100 K hotter than the water at full power, 16 kJ stored
