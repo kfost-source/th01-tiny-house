@@ -98,7 +98,7 @@ x behind the hitch pin, z above the road, mm. "Yes" means on paper.
 | US side underride | **Nothing.** "There are currently no Federal requirements for side underride guards on trailers" ([notice of 2023](https://www.govinfo.gov/content/pkg/FR-2023-04-21/html/2023-08451.htm)). Tests with cars were run at 35 and 40 mph (56 and 64 km/h); no force is given | Under study for new trailers over 10,000 lb |
 | FMVSS 305a | No crash test over 4,536 kg | Trailers not named |
 
-So **100 kN is our own choice,** a hundred times the published side guard for trailers, and far below what a car at 35 mph brings. It stands for "the battery isn't touched in a slow hit", no more.
+So **100 kN is our own choice,** a hundred times the published side guard for trailers, and far below what a car at 35 mph brings. It stands for "the battery isn't touched in a slow hit", no more. **Low tubes are adopted provisionally** for RoyPow and EPT (coordinator, 05:37 UTC).
 
 - **From the separate reading, taken in for both:** steel angles, never aluminium; a hook over the rail's lower flange at every tube end that alone carries the half at 4.5 g, 8 kN; slots of 12 x 50 mm every 30 mm instead of 20 every 50, so that no rod of 15 mm gets through (open area the same; the prepared simulation still has 20); 185 kg for one half instead of 160, so loads are 16% higher than in our table.
 - **A jack springs the tube 14 mm, and 6 mm above the battery lies the fire floor.** Posts can't lead it to the tube's ends without another beam. So the battery hangs 10 mm lower: 16 mm above it, and 37 or 30 over the guard. After any jack mark: look at the fire floor.
@@ -231,9 +231,22 @@ CALCULATED for a thin steel probe that follows the air in 30 seconds (ASSUMED), 
 
 **Out in time?** By the bed fire thread's page (`wheel-fire-sleepers.md`, `gate3/bed-fire-simulated` 3bd4bac) both are on the ground after 66 to 87 seconds in the middle and 131 at the slowest 1 in 100, through the bed window away from the fire. Against the battery's 4½ minutes that leaves time. **Not shown for the garden window over the wheels.** Its rules are part of ours: a siren with its own sound, the window to use lights up by itself, the same signal shuts the bed door, and **without a working sensor at every wheel nobody sleeps in the house.**
 
+### The smallest package against a wheel fire at night
+
+**Not an hour is needed but about 3 to 4 minutes:** 30 s until the siren, 131 s until the slowest are on the ground, 188 until they are 40 m away. Once they are out of the bed window, smoke inside no longer reaches them. So **about 160 s have to be held at the beds.** DRAFT, being settled with the windows thread; hand sums.
+
+| Step | What it does | kg |
+| --- | --- | --- |
+| **1. Siren from the wheel sensors, and the bed door shuts itself** | Without the door: if the garden window went after 20 s, the bus tests give at least 5 to 6 minutes from then near the fire. Our house has roughly 33 m³ against some 58 of a bus (ASSUMED), so perhaps 3½ minutes. **That is only just more than 160 s; the shut door is the reserve** | 0 to 1, a seal round the door |
+| **2. Steel shutter inside the garden window, shut every night** | Flames and most smoke stay out after the glass has gone. It gets hot and shines into the room, so nothing that burns within reach. Its minutes are in no test we read | about 16 |
+| 3. Window off the wheels | Best, but it changes the plan and the garden's light | about 0 |
+| Not now: steel field, below | Buys nothing while the window beside it breaks first | 42 |
+
+**Proposal: step 1 always, step 2 if the windows thread finds room for it.** What isn't known: how tight the bed door is, and how fast our foam wall smokes when it burns.
+
 ### A steel field on the wall above the wheels
 
-**Proposal, firm, asked by the bed fire thread and the coordinator:** a field that can't burn over each wheel pair. Our wall is glass-epoxy over foam, so it stands on the bad side of NIST's test. CALCULATED by hand from ASSUMED values (`hand.txt`).
+**Worked out, not adopted (coordinator, 05:37 UTC):** by itself it buys nothing while the window beside it breaks first. The idea is a field that can't burn over each wheel pair. Our wall is glass-epoxy over foam, so it stands on the bad side of NIST's test. CALCULATED by hand from ASSUMED values (`hand.txt`).
 
 - **Build:** 0.5 mm stainless steel, 25 mm of rock wool that drains, then the wall's skin. **It must sit in a recess of about 30 mm:** the body is 2,420 mm wide and 2,438 are allowed, so only 9 mm a side are free.
 - **Where first:** on both sides from the wheel arch to the garden window's sill, 0.72 to 1.64 m above the road, room x 2,120 to 4,340, and the floor's underside over the tyres. **6.3 m², about 42 kg.** The flame of one tyre reaches about 2.3 m: fields up to 2.6 m, beside the window and on the door side, make it 9.2 m² and 61 kg.
