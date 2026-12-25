@@ -10,7 +10,7 @@
 - **The case of 7 to 11 m/s is therefore not solved.** If one strap goes at a real 15 m/s, shell's sums leave 1.5 to 2.2 on paper to get out; unreviewed, one strap only, stiff anchors, no jerk. At 18 on wet ground at 2 degrees nothing is left.
 - **A test pull of 9 kN is not enough once a strap is lost; keep 14.** At a real 22 m/s with one strap lost there is next to nothing in hand with 9 (1.04 on the wind force). **With 14 it is 1.35 by shell's newer sums and only 0.7 to 1.0 by its first table: the two disagree, and the lower one counts.** So no night may lean on five straps. [Sums](#one-strap-gone-the-next-one-and-the-slide).
 - **After a slide:** steps travel with the house, hose and cord have 60 cm of free length, so that a slide of 40 cm in any direction pulls at nothing. People leave **by the rear door.**
-- **The worst open point is electric:** somebody who steps off with a hand on metal and a foot on wet grass. Electrical has to answer it before any of this is used.
+- **The worst open point is electric:** somebody who steps off with a hand on metal and a foot on wet grass. Electrical has a first answer, **a draft under review, not a rule** ([below](#if-the-frame-may-be-live)).
 
 CALCULATED by `sim/slide-out/slide.py` unless marked.
 
@@ -109,7 +109,7 @@ Shell's sums of 05:01 UTC, **their review still running:** empty house on four l
 | Part | Now proposed |
 | --- | --- |
 | **Shore cord, water hose, waste hose** | **60 cm of free length at the house,** laid in a flat loop beside the wall, not under it. That follows 40 cm in any direction |
-| **Shore power** | goes off at the house by the strap alarm or the tilt alarm, through the shore contactor that exists for the red switch, if electrical agrees. **That does not cut the earth wire of the plug.** Batteries stay on for lamps and alarms |
+| **Shore power** | **The strap alarm only sounds, it switches nothing** (electrical, draft). People switch the main switch off on the way out. **Neither that nor the post's breaker cuts the earth wire: only a pulled plug does.** Batteries stay on for lamps and alarms |
 | **More than 60 cm** | the cord is held at the house, so that the straight plug at the post comes out and not the inlet. The hose has a [coupling whose socket shuts when the plug leaves](https://www.mcmaster.com/quick-disconnect-garden-hose-fittings), shut half on the tap, sleeve pulled by a cord. On the house's side spring valve and check valve hold the water. None was found that is made to break away by itself. Pull both off by hand once |
 | **Waste hose** | both valves shut except while emptying; it may tear |
 
@@ -127,11 +127,21 @@ Shell's sums of 05:01 UTC, **their review still running:** empty house on four l
 Proposal for the guides, not a card yet:
 
 1. **Strap or wind alarm: get up, shoes on, take nothing.** Shoes and torch lie at the bed. **This alarm must sound different from fire and battery, best a voice: "Straps. Rear door."** In the older cards an unknown alarm sends people out of the bed window; in wind that is wrong.
-2. **Look at the voltage meter beside the door.** Over 12 V direct or 5 V alternating: today's rule says stay inside and call the electrician. **In a house that may slide that is no answer. Open: electrical.**
+2. **Look at the voltage meter beside the door.** Over 12 V direct or 5 V alternating: or nobody knows: go on as [below](#if-the-frame-may-be-live), **not by point 4.** Main switch off in passing.
 3. **Always the rear door.** Nobody can judge wind and sliding side in the dark. The front door only if the rear one is blocked: its steps stand 20 cm from a strap, so turn away from the strap.
-4. **Hold only the insulated rail. Sit down at the last step and feel for the ground.** Then off, both feet, and no hand on the house any more.
+4. **Only if the meter shows less: hold the insulated rail. Sit down at the last step and feel for the ground.** Then off, both feet, and no hand on the house any more.
 5. **Straight on, 10 m behind the house,** then to the solid building. Not across a strap, chain, cord or hose. Count who is there. Nobody goes back before daylight and calm.
 6. If the house is already sliding or tipping: **stay on the floor at the wall the wind comes from, away from hob and glass, and leave when it is still.**
+
+### If the frame may be live
+
+**Electrical's draft, a judgment, not reviewed, no test, no sum** (`reports/gate-4/leaving-a-live-house.md`, branch `gate4/driver-cards`, 99832df). Not to be printed or practised with power on.
+
+1. Shoes on, lamp, down to the **lowest step.** Standing on the house is not the danger; touching house and ground at once is. **So nobody sits there feeling for the ground with a foot: shine down and look.**
+2. Let go of everything. **One person at a time jumps, feet together,** and goes on in small shuffling steps, 10 m away, clear of straps and cord.
+3. Then the next. Never hand each other down, never reach back. Nobody goes back.
+
+**Two things clash, and nobody has weighed them:** after a slide the ground can be half a metre lower than the step should be, so this is a jump in the dark onto wet grass. And children, pets or somebody who cannot jump have no answer. Electrical would like a handrail on feet of its own; after a slide it would stand somewhere else. **Ours hangs on the house, insulated.** To be settled with electrical.
 
 **A battery or fire alarm goes before all this:** then the fire rules count, the nearest way without smoke, also after a slide. The window ladders may hang crooked then: shine down first. If the ladder is no use, the other window or a door; last of all, out feet first, hang from the sill by the hands and let go. The bed's sills are 2.3 m up, so an adult's feet are then perhaps half a metre above the ground (ASSUMED).
 
@@ -144,7 +154,7 @@ On the way, at a stop without anchors, people sleep aboard only within the limit
 ## For others to answer
 
 - **Shell:** answered on strap and sliding. New: why 16 m/s on wet ground with one lost in the older table; the pull when a slack strap catches the house with a jerk; two more straps at x 4,560.
-- **Electrical and controls:** what counts when the voltage is high **and** the house must be left; insulated rail and steps; strap switches; power off by the strap alarm; a voice for this alarm.
+- **Electrical and controls:** the draft for a live frame, reviewed; a jump against a step half a metre deeper; people who cannot jump; rail on the house or on its own feet; strap switches; a voice for this alarm.
 - **Layout and windows:** steps that hang, how the doors open, latch in wind.
 - **Trailer:** what happens to the front legs in a slide of 40 cm.
 
