@@ -30,3 +30,12 @@ def test_loop_never_heats_the_box_from_hot_rooms():
 
 def test_stop_leaves_room_for_the_errors():
     assert B.I["stop"]["opens_c"] + sum(B.I["errors_k"].values()) <= B.I["limit_cell_c"]
+
+
+def test_cold_floor_without_fans_beats_the_first_loop():
+    by_hand = 1 / (1 / 5.70 + 1 / 25 + 1 / 105)      # upper packs 7.0 K over the plate at 40 W, worked by hand from two equations
+    assert B.floor_loop_w_k() == pytest.approx(by_hand, abs=.05) and B.floor_loop_w_k() > B.loop_w_k() and B.floor_loop_w_k(4) > B.loop_w_k(4)
+
+
+def test_fan_heat_warms_the_box():
+    k = dict(way="loop", add_k=0, load=0.0); hot = np.full(H, 45.0); assert B.run(hot, DARK, fans_w=4, **k).t.iloc[-1] - B.run(hot, DARK, fans_w=0, **k).t.iloc[-1] == pytest.approx(4 / (3.4 + .27 + B.loop_w_k()), abs=.05)

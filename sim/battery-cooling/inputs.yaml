@@ -4,7 +4,7 @@
 box:
   outer_mm: [620, 1406, 392]      # SOURCED from interior/short/battery_places.py and plan.py, branch gate2/interior-short
   wall_mm: 38                     # tray, foam and barrier together, DEC-018
-  ua_out_w_k: 3.4                 # digital twin's figure for the box behind the wheels, 30 mm foam. The plain foam sum gives 2.3 (report); the rest is ribs, bolts, cables and vent, ASSUMED
+  ua_out_w_k: 3.4                 # digital twin's figure for the box behind the wheels, 30 mm foam. Plain foam gives 2.0 (leaks.py); the other 1.4 is ribs, cables, rim, bolts and vent, ASSUMED
   ua_floor_w_k: 0.27              # 0.87 m2 x 0.29 W/m2K is 0.25; the twin's old box had 0.27
   heat_kj_k: 250                  # 271 kg of packs. 0.93 kJ/kgK measured on iron phosphate pouch cells (SOURCED, Energies 11, 1243), steel case 0.47; ASSUMED range 230 to 300
 packs:
@@ -25,7 +25,8 @@ loop:                             # liquid loop to the rooms
   flow_w_k: 105                   # 1.6 L/min of 40% glycol, 3.6 kJ/kgK, CALCULATED
   plate_box_w_k: 13               # both end walls of the inner case, 2 x 0.43 m2 at 15 W/m2K, inside air stirred by a small fan, ASSUMED
   packs_air_w_k: 8.2              # only the front and rear faces of the packs are open: 2 x 1.33 x 0.31 = 0.82 m2 at 10 W/m2K, ASSUMED
-  power_w: 9                      # pump 5, two fans 2 each, ASSUMED; a D5 pump starts at 3 W (SOURCED, Koolance)
+  inside_fans_w: 4                # two fans of 2 W in the box; their heat stays in it. ASSUMED
+  power_w: 15                     # pump 5, inside fans 4, radiator fan 2, two valves held open 2 each, ASSUMED; a D5 pump starts at 3 W (SOURCED, Koolance)
   on_c: 34
   off_c: 32
   room_c: 28                      # what the strict saver mode holds on a hot day, DEC-024
@@ -33,8 +34,17 @@ loop:                             # liquid loop to the rooms
 night_air: {l_s: 30, effect: 0.7, power_w: 12, margin_k: 2}      # outside air through a closed jacket, ASSUMED
 small_cooler: {w_at_35: 300, loss_per_k: 0.012, power_w: 105, fan_w: 10, on_c: 35, off_c: 33}      # 300 W and 105 W SOURCED (BTB300DC page); loss_per_k and idle fan ASSUMED
 peltier: {w_at_0: 100, loss_per_k: 3.0, power_w: 118, on_c: 35, off_c: 33}                          # 100 W and 118 W SOURCED (AutomationDirect 3102303); slope ASSUMED from AHP-1501 style data
+cold_floor:                       # second loop design: the tubes also run under the metal floor the packs stand on, and no fan is needed inside. All ASSUMED
+  gap_w_m2k: 18                   # steel pack on aluminium sheet with 1.5 mm of air on average; 9 for 3 mm
+  pack_up_w_k: 4.7                # three packs side by side, from bottom to top: 0.64 m2 x 1 W/mK / 0.155 m, and the steel cases
+  face_w_m2k: 10                  # pack faces and end walls with fans; still air is still_air_w_m2k
+  wall_w_m2k: 15
+  floor_m2: 0.64                  # 3 x 0.483 x 0.442
+  end_m2: [0.82, 0.87]            # pack faces, end walls
+  power_w: 11                     # as the loop, without the inside fans
 wax: {kg: 20, kj_kg: 200, melts_c: 37, w_k: 15}                                                     # ASSUMED, typical paraffin
 four_packs:                       # two wide, two high, box 442 mm narrower: outside area 1.84 instead of 2.46 m2. CALCULATED from the six-pack figures
   {ua_out_w_k: 2.55, ua_floor_w_k: 0.18, heat_kj_k: 167, own_w: 5.3, plate_box_w_k: 9.0, packs_air_w_k: 5.5}
-loop_weight_kg:                   # ASSUMED, no part chosen except as an example. Total 9, range 7 to 13; four packs about 8
-  {two end walls of the inner case 1 mm aluminium: 2.3, tubes on them with clamps: 0.8, two small pumps: 0.6, two inside fans: 0.3, radiator with fans: 1.0, metal tubes to the rooms: 0.6, liquid 1 litre: 1.1, tank: 0.2, two spring-shut valves and relief: 0.7, thermostat and leak alarm and wires: 0.6, fire-stop: 0.2, box 30 mm longer: 0.8}
+loop_weight_kg:                   # ASSUMED, no part chosen except as an example. First design, 13.4; the review found the old 9.2 too low
+  {watertight inner case 1 mm aluminium 1.9 m2: 5.2, tubes on two end walls with clamps: 0.8, two small pumps: 0.6, two inside fans: 0.3, radiator with fans: 1.0, metal tubes to the rooms with foam: 0.8, liquid 1 litre: 1.1, tank and expansion vessel: 0.5, two spring-shut valves and relief: 1.2, thermostat and leak alarm and wires: 0.6, fire-stop: 0.2, drain and relief pipe: 0.3, box 30 mm longer: 0.8}
+cold_floor_change_kg: {two inside fans: -0.3, tubes under the floor with clamps and liquid: 0.7, box 30 mm longer: -0.8}      # still air needs no wide gap for fans; 10 mm stay free

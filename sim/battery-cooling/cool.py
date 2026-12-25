@@ -17,16 +17,23 @@ def loop_w_k(packs=6):
     l = I["loop"] | (I["four_packs"] if packs == 4 else {}); return 1 / sum(1 / l[k] for k in ("coil_room_w_k", "flow_w_k", "plate_box_w_k", "packs_air_w_k"))
 
 
+def floor_loop_w_k(packs=6, fans=False, gap=None):
+    """Loop with tubes under the floor too. Upper and lower packs apart; counts for the hotter, upper ones. Heat shared equally."""
+    c = I["cold_floor"]; f = 1 if packs == 6 else 2 / 3; h1, h2 = (c["face_w_m2k"], c["wall_w_m2k"]) if fans else (I["still_air_w_m2k"],) * 2
+    side = f / 2 / (1 / (h1 * c["end_m2"][0]) + 1 / (h2 * c["end_m2"][1])); down = f * c["floor_m2"] * (gap or c["gap_w_m2k"]); link = 1 / (1 / down + 1 / (f * c["pack_up_w_k"]))
+    up, _ = np.linalg.solve([[side + link, -link], [-link, side + down + link]], [.5, .5]); return 1 / (up + 1 / I["loop"]["coil_room_w_k"] + 1 / I["loop"]["flow_w_k"])
+
+
 def pack_heat(charge_w, load_w, mohm, packs=6):
     """Own use plus current squared times resistance; the packs share the net current."""
     amps = (charge_w - load_w) / I["packs"]["half_v"] / packs; return (I["four_packs"] if packs == 4 else I["packs"])["own_w"] + I["extra_w"] + packs * amps ** 2 * mohm / 1000
 
 
-def run(t_out, sun, way="none", add_k=None, ua=None, mohm=None, stop=None, room=None, t0=None, heat=None, loop_ua=None, dead_from=None, load=850.0, winter=False, packs=6):
+def run(t_out, sun, way="none", add_k=None, ua=None, mohm=None, stop=None, room=None, t0=None, heat=None, loop_ua=None, dead_from=None, load=850.0, winter=False, packs=6, fans_w=None):
     """t_out, sun: hourly. Charge: what 5.6 kW of panels give at 78%, as long as the packs still need the day's load."""
     b = I["box"] | (I["four_packs"] if packs == 4 else {}); add_k = I["under_house_k"] if add_k is None else add_k; ua = b["ua_out_w_k"] if ua is None else ua; mohm = mohm or I["packs"]["mohm"]; opens, closes = stop or (I["stop"]["opens_c"], I["stop"]["closes_c"])
     room = I["loop"]["room_c"] if room is None else room; room = np.broadcast_to(np.asarray(room, float), (len(t_out),)); C = (heat or b["heat_kj_k"]) * 1e3; ul = loop_ua or loop_w_k(packs); T = float(np.mean(t_out[:24]) + add_k) if t0 is None else t0
-    n = int(3600 / DT); on = False; blocked = False; soc = .8; E = 5.12 * packs * 3.6e6; melt = 0.0; W = I["wax"]; wkg = W["kg"]; out = []; q_cool = 0.0
+    n = int(3600 / DT); on = False; blocked = False; soc = .8; E = 5.12 * packs * 3.6e6; fans_w = I["loop"]["inside_fans_w"] if fans_w is None else fans_w; loop_p = I["loop"]["power_w"] - I["loop"]["inside_fans_w"] + fans_w; melt = 0.0; W = I["wax"]; wkg = W["kg"]; out = []; q_cool = 0.0
     for h in range(len(t_out)):
         to = t_out[h] + add_k; pv = min(4500.0, sun[h] * 6.02 * .78); acc = np.zeros(4)
         alive = dead_from is None or h < dead_from
@@ -36,12 +43,12 @@ def run(t_out, sun, way="none", add_k=None, ua=None, mohm=None, stop=None, room=
             ch = 0.0 if blocked else min(pv, load + max(0.0, (1 - soc) * E / DT)); soc = min(1.0, max(.1, soc + (ch - load) * DT / E)); q = pack_heat(ch, load if soc > .1 else 0.0, mohm, packs); p = cool = 0.0
             if way == "loop" and alive:
                 on = T > I["loop"]["off_c"] if on else T >= I["loop"]["on_c"]; on = on and T > room[h] + 1
-                if on: cool = ul * (T - room[h]); p = I["loop"]["power_w"]
+                if on: cool = ul * (T - room[h]) - fans_w; p = loop_p
             elif way == "night" and alive:
                 a = I["night_air"]
-                if T > to + a["margin_k"] and T > 25: cool = 1.15 * a["l_s"] * a["effect"] * (T - to); p = a["power_w"]
+                if T > to + a["margin_k"] and T > 25: cool = 1.15 * a["l_s"] * a["effect"] * (T - to) - fans_w; p = a["power_w"]
             elif way == "cooler" and alive:
-                a = I["small_cooler"]; on = T > a["off_c"] if on else T >= a["on_c"]; p = a["fan_w"] if T > 30 else 0
+                a = I["small_cooler"]; on = T > a["off_c"] if on else T >= a["on_c"]; p = a["fan_w"] if T > 30 else 0; cool = -p
                 if on: cool = a["w_at_35"] * (1 - a["loss_per_k"] * max(0.0, to - T)); p = a["power_w"]
             elif way == "peltier" and alive:
                 a = I["peltier"]; on = T > a["off_c"] if on else T >= a["on_c"]
@@ -50,7 +57,7 @@ def run(t_out, sun, way="none", add_k=None, ua=None, mohm=None, stop=None, room=
                 f = W["w_k"] * (T - W["melts_c"]) * DT; m = min(max(melt + f, 0.0), wkg * W["kj_kg"] * 1e3); cool = (m - melt) / DT; melt = m
             if winter:                                                                                      # box held at 10 C: by the loop from warm rooms, the rest by the electric warmer
                 w = I["winter"]
-                if way == "loop" and T < w["loop_below_c"] and to < 10: cool = -ul * (w["room_c"] - T); p = I["loop"]["power_w"]
+                if way == "loop" and T < w["loop_below_c"] and to < 10: cool = -ul * (w["room_c"] - T) - fans_w; p = loop_p
                 if T < w["hold_c"]: cool -= w["warmer_w"]; p += w["warmer_w"]
             T += (q + ua * (to - T) + b["ua_floor_w_k"] * (room[h] - T) - cool) * DT / C; acc += (T, cool, p, blocked)
         out.append((*(acc / n), soc, to))
@@ -83,7 +90,8 @@ if __name__ == "__main__":
     for u in (6.8, 3.4, 1.7): add("foam, no cooling, never stopped", f"{u} W/K", ua=u, stop=(99, 98)); add("foam, loop, hard", f"{u} W/K", hot, ua=u, way="loop", **hard)
     for u in (2, 2.5, 3, 3.5, 4, 5): add("loop conductance, hard", f"{u} W/K", hot, way="loop", loop_ua=u, **hard)
     for r_ in (26, 28, 30, 32, 35): add("room temperature, loop, week, air 3 K warmer", f"{r_} C", way="loop", room=r_); add("room temperature, loop, hard", f"{r_} C", hot, way="loop", room=r_, **hard)
-    l = I["loop"]; h = I["still_air_w_m2k"]; still = 1 / (1 / l["coil_room_w_k"] + 1 / l["flow_w_k"] + 1 / (h * .87) + 1 / (h * .82)); add("both inside fans dead", f"week, {still:.1f} W/K", way="loop", loop_ua=still); add("both inside fans dead", f"hard, {still:.1f} W/K", hot, way="loop", loop_ua=still, **hard)
+    l = I["loop"]; h = I["still_air_w_m2k"]; still = 1 / (1 / l["coil_room_w_k"] + 1 / l["flow_w_k"] + 1 / (h * .87) + 1 / (h * .82)); add("both inside fans dead", f"week, {still:.1f} W/K", way="loop", loop_ua=still, fans_w=0); add("both inside fans dead", f"hard, {still:.1f} W/K", hot, way="loop", loop_ua=still, fans_w=0, **hard)
+    half = 1 / (1 / l["coil_room_w_k"] + 1 / l["flow_w_k"] + 2 / l["plate_box_w_k"] + 2 / l["packs_air_w_k"]); add("one inside fan dead, its half not cooled", f"week, {half:.1f} W/K", way="loop", loop_ua=half, fans_w=2); add("one inside fan dead, its half not cooled", f"hard, {half:.1f} W/K", hot, way="loop", loop_ua=half, fans_w=2, **hard)
     for d in (240, 246, 252, 258): add("hours until charging stops when the loop dies", f"week, at {d - 240} h", trim=d, way="loop", dead_from=d); add("hours until charging stops when the loop dies", f"hard, at {d - 240} h", hot, trim=d, way="loop", dead_from=d, **hard)
     for d in (240, 252): add("hours until charging again, box at 47 C, loop started", f"week, at {d - 240} h", trim=0, span=(a + d, b), way="loop", t0=47.0); add("hours until charging again, box at 47 C, loop started", f"hard, at {d - 240} h", hot, trim=0, span=(a + d, b), way="loop", t0=47.0, **hard)
     for n, st in (("40/35", old), ("44/42", (44, 42))): add("as the twin: starts at 37.6 C, air as in the file, rooms 27", f"nothing, stop {n}", trim=0, span=(a + 240, b), add_k=0, t0=37.6, room=27, heat=300, stop=st)

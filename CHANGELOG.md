@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Battery box cooling compared (`reports/gate-2/battery-cooling.md`, `sim/battery-cooling/`): a small liquid loop to the rooms, about 9 kg, is the lightest that holds in the model, on open conditions. Foam of 30, 60 and 100 mm for summer and winter. Nothing in the shared numbers changed.
+- Battery box cooling compared (`reports/gate-2/battery-cooling.md`, `sim/battery-cooling/`): a small liquid loop to the rooms with a cold floor under the packs, about 13 kg, on open conditions. Lower tray ribs halve the heat leaks (drawing). Hot switch sheets read. Nothing in the shared numbers changed.
 - First build plan (`manufacturing/`) and draft build guide (`docs/build-guide/`): 69 steps, 11 jigs, an inspection point for each step, licensed work, hours, calendar and a cost range. Panels bought cut to size (DEC-034). Nothing may be built from it. 20 service jobs and one-person set-up timed on paper (`reports/gate-4/service-and-setup.md`, `sim/service/`): both rules are missed.
 - The garden's year (VT-21): 52-week calendars for five cities with and without mushrooms, light and nutrient recipes, menu check, draft food-safety plan and a priced grow trial (`garden/garden_year.py`, `garden/*.md`, `tests/grow-trial/`, `reports/gate-3/vt-21-food-year.md`). 800 g/day is missed everywhere; a move costs mushrooms 6.4 weeks, not four. No shared number changed.
 - What could give more time in a fire (`reports/gate-3/fire-options.md`) and how hot the taps can get when a part fails (`reports/gate-3/tap-temperature.md`). No design changed.

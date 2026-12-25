@@ -4,13 +4,14 @@
 
 ## Battery box cooling, draft (2026-12-25)
 
-- **Result, on paper:** without cooling the box behind the wheels reaches 46.5 °C in a Phoenix heat wave and cannot charge all week. **Lightest way that holds in the model: a small liquid loop to the rooms,** about 9 kg and $600 (ASSUMED): 38 °C, 40 in the hard case. Four packs: 8 kg, 41 °C in the hard case, no reserve.
-- **Open conditions:** hot switches at 41 ± 1 °C; rooms at 30 °C or less; a fire engineer's yes to two tubes through the fire barrier. SAF-02 is not met when the loop or the room unit dies.
-- **Under 36 °C, as the electrical draft asks, this loop misses.** It takes 60 mm of foam and a stronger loop nobody has designed, or a compressor cooler of 13 to 20 kg.
-- **Files:** `reports/gate-2/battery-cooling.md`, `sim/battery-cooling/`, `tests/test_battery_cooling.py`.
-- **Unproven:** every heat path, weight and price; no part chosen. Not in `params/th01.yaml` or the weight list.
-- **Checked:** first version by a separate reviewer, 12 findings, worked in. The corrections, the four-pack figures and the foam and 36 °C figures were not reviewed.
-- **Next:** electrical decides on switches or 36 °C; digital twin with the weaker loop; valves and relief in the barrier design; bench test.
+- **Result, on paper, six packs:** without cooling the box behind the wheels reaches 46.5 °C in a Phoenix heat wave and cannot charge all week. **A small liquid loop to the rooms, with tubes under the packs' metal floor, and lower tray ribs** hold it at 36 °C, 38 in the hard case, with 30 mm of foam. About 13 kg (the earlier 9 was too low) and $600, all ASSUMED.
+- **Lower ribs with foam over them save as much heat as 60 mm of foam,** for 0.3 instead of 2.9 kg. 60 mm all round does not fit as drawn.
+- **Open conditions:** hot switches: no sheet read promises a mechanical switch that opens within 1.7 °C at 42 °C; rooms at 30 °C or less; a fire engineer's yes to two tubes through the fire barrier; packs that touch the cold floor. SAF-02 is not met when the loop or the room unit dies.
+- **Fallback:** compressor cooler, 13 to 20 kg, no longer clearly heavier.
+- **Files:** `reports/gate-2/battery-cooling.md`, `reports/gate-2/battery-box-leaks.svg`, `sim/battery-cooling/`, `tests/test_battery_cooling.py`.
+- **Unproven:** every heat path, weight and price; no part chosen. Not in `params/th01.yaml`; the weight list has 8 kg.
+- **Checked:** two rounds by a separate reviewer, 24 findings, worked in. The latest corrections, the cold floor, the leak design and the switch table were not reviewed.
+- **Next:** electrical picks switches; layout decides the foam; trailer checks the tray between the rails; digital twin with the new loop; bench test.
 
 ## First build plan, service jobs and set-up time (2026-12-25)
 
