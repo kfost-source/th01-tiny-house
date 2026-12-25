@@ -42,7 +42,7 @@ A hand does not reach bolts at the floor there (87 mm wide, 515 deep, machine th
 
 - **Against rattling:** a soft hollow rubber seal under the fold, 9 wide at x 3,194 to 3,203, 5 high, squeezed to 3; and a rubber disc of 1.5 on the angle under each head. 3 seal + 1.5 fold + 4 angle + 1.5 disc = 10, the height of the head. **The entry of each slot is bevelled,** so that the push squeezes the seal.
 - **The bottom seal still closes:** it runs in one length behind the keyholes, on the machine's side of them, and no hole goes through the sheet itself.
-- **Two pipes of plumbing cross the wall at the floor,** the garden tray's drain and the pump's suction pipe, y 255 to 305, up to about z 145 (81e31f4d). So the piece has a corner cut out, y 252 to 312, z 0 to 150. A block of rubber, split round both pipes, fills it and stays there, glued to the floor, not screwed to the wheel cover. The push toward the sun wall presses the piece's edge on it. With 20 mm of travel the edge stands at y 332 and clears the pipes.
+- **Two pipes of plumbing cross the wall at the floor,** the garden tray's drain and the pump's suction pipe, y 255 to 305, up to about z 145 (81e31f4d). So the piece has a corner cut out, y 252 to 312, z 0 to 150. A block of rubber, split round both pipes, fills it and stays there: pressed in, in a small angle frame glued to the floor on both faces, so that the road cannot shake it out, and not screwed to the wheel cover. Not drawn yet. Without the block the opening is 90 cm². The push toward the sun wall presses the piece's edge on it. With 20 mm of travel the edge stands at y 332 and clears the pipes.
 - **Top screws:** two M6 on brackets of about 43 mm to the rack's rear end frame, y 500 and 590, z 500, on the walkway side of the hoses. Nearer to the sun wall the hoses run at z 480 to 547, so there the upper piece holds the joint: three M5 through the overlap at y 100, 230 and 330, from the garden side.
 - **Nothing goes through the wheel cover.** There the piece only rests on its seal.
 
@@ -62,9 +62,9 @@ A hand does not reach bolts at the floor there (87 mm wide, 515 deep, machine th
 
 ## Smoke test of side wall 1
 
-Limit from the climate thread (`gate2/cold-nights` 7456eca, provisional, CALCULATED by hand): **all leaks through the wall together at most 5 cm².** On the garden's side no plug, switch or pump motor right behind a seal.
+Limit from the climate thread (`gate2/cold-nights` 7456eca, provisional, CALCULATED by hand): **all leaks through the wall together at most 5 cm², of it at most 2 at the block round the floor pipes** (e19973b): no gap over 0.3 mm on average along its 0.7 m of edges, pipes and split included. On the garden's side no plug, switch or pump motor right behind a seal, none within 0.3 m of the floor block (ASSUMED) or on the floor. The garden's gas sensor sits 50 to 100 mm above the floor, near this block.
 
-1. No gap that a 3 mm rod goes through.
+1. The floor block first, from the machine's side; also every time the pipes have been out. No gap anywhere that a 3 mm rod goes through.
 2. Garden fan running, smoke along each of these places and all edges: no steady stream. Once while the hoses are moved by hand, once after the first drive.
 3. If it is measured: 5 cm² let through about 1.2 L/s at 10 Pa, with the slot, the floor gap and the fan's opening taped shut.
 4. A look at every seal once a year, and at once after acid got on one.
