@@ -141,6 +141,16 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **Files:** `reports/gate-1/electrical.md`, `decisions/DEC-024.md`, `electronics/power/`, `tests/test_power.py`.
 - **Checked:** by a separate reviewer twice, 12 and 8 findings, acted on or stated. The last corrections and the locker study were tested, not reviewed again.
 
+## Towing range (VT-06, 2026-12-24)
+
+- **Result:** at 88 km/h on an ordinary day with 15% left: about 130 km with a 170 kWh electric pickup, 100 km with a 131 kWh one, 520 km with a diesel, 400 km with a petrol pickup (182 L tanks). Examples, CALCULATED from mostly ASSUMED inputs. Drag area of truck and house about 4.3 m² (3.2 to 5.8).
+- **Trailer choice:** weight makes no difference to range (under 0.5%). The drag difference is unknown, perhaps 7% of range or more, so this study does not settle it.
+- **Nose:** a 300 mm rounded cap outside keeps floor, bed and roof panels and costs up to 0.3 m of length. Its gain, about 14%, is ASSUMED. On the gooseneck it takes 15 mm more of the cab clearance, which already misses SAF-28.
+- **Unproven:** the drag factor (0.60 is cautious; tested campers and box trailers ask for 0.4 to 0.5) and fuel use on short, cold, hilly trips, where one test used far more than the model.
+- **Checked:** the first version by a separate reviewer, nine corrections made; the corrections are not reviewed again.
+- **Next:** airflow simulation of sharp against rounded corners and of the two gaps, before the nose is drawn.
+- **Files:** `reports/gate-2/towing-range.md`, `sim/range/`, `tests/test_towing_range.py`.
+
 ## First failure analysis (Gate 3 work, 2026-12-24)
 
 - **Result:** SYS-006 is not met. 116 failures in water, power, climate and controls: at least 72 can alone hurt somebody or stop something people need, 8 could not be judged. Worst patterns: house power goes off at night, the air stops and nobody is woken; and below about -25 °C one diesel heater is the only heat. **Nobody sleeps there when the forecast low is under -20 °C, except on shore power with two fixed heaters tried that evening.**
