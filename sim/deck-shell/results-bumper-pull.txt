@@ -1,0 +1,73 @@
+Bumper-pull, not chosen. First part: 90 mm mesh with wheel cut-outs. Second part: 60 mm on the road without them, does not count.
+
+#### body: bumper
+
+== lean patches, slotted bolts, mesh 90 mm: neck corner at 3 g 0.0 kNm a side; in a 0.5 g side load the floor shifts 17.7 mm on the rails, the deck nan mm over the pin, and the axles turn 0.23 mrad against the body
+  rail to floor, sun                 glue            0.29  storm on the sun side, lightest, at [2368.0, -750.0, 767.0], [0.38]
+  rail to floor, far                 glue            0.32  storm on the far side, lightest, at [2368.0, 750.0, 767.0], [0.38]
+  wheel box                          skin wrinkles   1.24  3 g on the road, at [8620.0, -1114.0, 1009.0], [41.66]
+  far                                skin wrinkles   1.29  3 g on the road, at [8898.0, 1142.0, 2912.0], [40.18]
+  far, round kitchen window          skin wrinkles   1.40  3 g on the road, at [8898.0, 1142.0, 2862.0], [37.05]
+  rear                               skin wrinkles   1.51  storm on the sun side, at [10232.0, 770.0, 1229.0], [34.15]
+  sun, round garden window           skin wrinkles   1.67  storm on the sun side, at [7095.0, -1142.0, 3300.0], [30.96]
+  rail                               metal yields    1.69  0.5 g sideways and braking 0.4 g, at [8360.0, 750.0, 547.0], [142.42]
+  far                                skin breaks     1.75  3 g on the road, at [8898.0, 1142.0, 2912.0], [[-0.1, 0.5, -40.0, -0.3, -2.6, -38.7]]
+  slotted, bracket 0, sun            kN each         1.77  storm on the far side, at [0.0, 0.37, -1.65], []
+  slotted, bracket 0, far            kN each         1.78  storm on the sun side, at [0.0, -0.37, -1.65], []
+  floor                              core shears     1.83  storm on the sun side, at [2400.0, 770.0, 767.0], [0.25]
+  front                              skin wrinkles   1.83  storm on the sun side, at [2368.0, 770.0, 802.0], [28.19]
+  far, round kitchen window          skin breaks     1.90  3 g on the road, at [8898.0, 1142.0, 2862.0], [[-0.5, 0.2, -36.9, -0.2, -0.9, -36.3]]
+  far, round bench window            skin wrinkles   1.93  parked on three legs, at [9894.0, 1142.0, 2717.0], [26.73]
+130 s
+
+#### body: bumper
+
+== lean patches, slotted bolts, mesh 60 mm: neck corner at 3 g 0.0 kNm a side; in a 0.5 g side load the floor shifts 18.5 mm on the rails, the deck nan mm over the pin, and the axles turn 0.23 mrad against the body
+  rail to floor, sun                 glue            0.29  storm on the sun side, lightest, at [2368.0, -750.0, 767.0], [0.38]
+  rail to floor, far                 glue            0.31  storm on the far side, lightest, at [2368.0, 750.0, 767.0], [0.37]
+  slotted, bracket 0, far            kN each         1.62  storm on the sun side, at [0.0, -0.39, -1.81], []
+  slotted, bracket 0, sun            kN each         1.64  storm on the far side, at [0.0, 0.43, -1.78], []
+  sun, round garden window           skin wrinkles   1.65  storm on the sun side, at [7083.0, -1142.0, 3313.0], [31.33]
+  rear                               skin wrinkles   1.75  storm on the sun side, at [10232.0, 726.0, 1274.0], [29.59]
+  front                              skin wrinkles   1.92  storm on the sun side, at [2368.0, 770.0, 785.0], [26.87]
+  floor                              core shears     2.01  storm on the sun side, at [2392.0, 770.0, 767.0], [0.23]
+  rear, round rear window            skin wrinkles   2.18  storm on the far side, at [10232.0, 355.0, 1712.0], [23.68]
+140 s
+
+#### body: bumper
+
+== glue whole, mesh 60 mm: neck corner at 3 g 0.0 kNm a side; in a 0.5 g side load the floor shifts 18.5 mm on the rails, the deck nan mm over the pin, and the axles turn 0.23 mrad against the body
+  rail to floor, sun                 glue            1.82  0.5 g sideways, at [8366.0, -750.0, 767.0], [0.55]
+  rail to floor, far                 glue            1.85  0.5 g sideways and braking 0.4 g, at [8366.0, 750.0, 767.0], [0.54]
+
+== one rail's glue gone, mesh 60 mm: neck corner at 3 g 0.0 kNm a side; in a 0.5 g side load the floor shifts 19.7 mm on the rails, the deck nan mm over the pin, and the axles turn 0.45 mrad against the body
+  rail to floor, far                 glue            1.57  0.5 g sideways and braking 0.4 g, at [8366.0, 750.0, 767.0], [0.64]
+  rail                               metal yields    1.62  0.5 g sideways and braking 0.4 g, at [8360.0, 750.0, 547.0], [148.23]
+  bolts, sun                         kN each         2.08  0.5 g sideways and braking 0.4 g, at [-1.44, -0.02, 0.07], []
+
+== both rails' glue gone, mesh 60 mm: neck corner at 3 g 0.0 kNm a side; in a 0.5 g side load the floor shifts 20.6 mm on the rails, the deck nan mm over the pin, and the axles turn 0.47 mrad against the body
+  rail                               metal yields    1.60  0.5 g sideways and braking 0.4 g, at [8200.0, 750.0, 547.0], [149.81]
+  bolts, sun                         kN each         1.92  0.5 g sideways and braking 0.4 g, at [-1.56, -0.03, 0.07], []
+  bolts, far                         kN each         1.99  braking 0.8 g, at [-1.5, -0.0, 0.05], []
+  floor                              skin wrinkles   2.04  0.5 g sideways and braking 0.4 g, at [5924.0, -724.0, 767.0], [25.4]
+
+== all glue gone, mesh 60 mm: neck corner at 3 g 0.0 kNm a side; in a 0.5 g side load the floor shifts 20.6 mm on the rails, the deck nan mm over the pin, and the axles turn 0.47 mrad against the body
+  rail                               metal yields    1.60  0.5 g sideways and braking 0.4 g, at [8200.0, 750.0, 547.0], [149.81]
+  bolts, sun                         kN each         1.92  0.5 g sideways and braking 0.4 g, at [-1.56, -0.03, 0.07], []
+  bolts, far                         kN each         1.99  braking 0.8 g, at [-1.5, -0.0, 0.05], []
+  floor                              skin wrinkles   2.04  0.5 g sideways and braking 0.4 g, at [5924.0, -724.0, 767.0], [25.4]
+833 s
+
+#### body: bumper
+
+== storm with all glue counted as gone, slotted bolts, mesh 60 mm: neck corner at 3 g nan kNm a side; in a 0.5 g side load the floor shifts nan mm on the rails, the deck nan mm over the pin, and the axles turn nan mrad against the body
+  slotted, bracket 0, far            kN each         1.56  storm on the sun side, at [0.0, -0.52, -1.86], []
+  slotted, bracket 0, sun            kN each         1.57  storm on the far side, at [0.0, 0.56, -1.83], []
+  sun, round garden window           skin wrinkles   1.60  storm on the sun side, at [7083.0, -1142.0, 3313.0], [32.39]
+  rear                               skin wrinkles   1.67  storm on the sun side, at [10232.0, 726.0, 1274.0], [30.96]
+  floor                              core shears     1.82  storm on the sun side, lightest, at [2536.0, -724.0, 767.0], [0.25]
+  slotted, rail 2560, sun            kN each         1.88  storm on the sun side, lightest, at [-0.0, 0.7, 1.44], []
+  slotted, rail 2560, far            kN each         1.96  storm on the far side, lightest, at [-0.0, -0.69, 1.36], []
+  front                              skin wrinkles   1.98  storm on the sun side, at [2368.0, 770.0, 785.0], [26.16]
+  rear, round rear window            skin wrinkles   2.16  storm on the far side, at [10232.0, 355.0, 1712.0], [23.92]
+533 s

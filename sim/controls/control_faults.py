@@ -138,7 +138,7 @@ def one(job):
 
 
 def trip(**k):
-    h = H.House(knob="TRAVEL", people=0, **k); h.level = {"fresh": .01, "grey": 0, "waste": 0, "garden": 25 / H.TANK["garden"]}; h.confirm = L.BY_HAND; return h
+    h = H.House(knob="TRAVEL", people=0, **k); h.level = {"fresh": .01, "grey": 0, "waste": 0, "garden": 24 / H.TANK["garden"]}; h.confirm = L.BY_HAND; return h
 
 
 def travel_signal(k): return k.endswith(("_yes", "_no")) or k.startswith(("load_l", "load_r", "load_p", "lvl_", "low_", "ticket", "truck", "km_h", "knob"))
@@ -191,7 +191,7 @@ def story(job):
         def tell(x):
             note(x)
             for a in x.bus.d.get("trv_alarm", ([], 0))[0]: said.append((x.now, a))
-        h.run(1800, 5, tell); h.knob = "TRAVEL"; h.level = {"fresh": .01, "grey": 0, "waste": 0, "garden": 25 / H.TANK["garden"]}; h.run(300, 5, tell); steps_ok = [not h.act["ready"]]     # nobody has confirmed yet
+        h.run(1800, 5, tell); h.knob = "TRAVEL"; h.level = {"fresh": .01, "grey": 0, "waste": 0, "garden": 24 / H.TANK["garden"]}; h.run(300, 5, tell); steps_ok = [not h.act["ready"]]     # nobody has confirmed yet
         h.confirm = L.BY_HAND; h.run(60, 5, tell); steps_ok.append(h.act["ready"]); h.km_h = 88; h.run(3600, 5, tell); steps_ok.append(not said); h.is_so["panel_rack_a"] = False; h.run(10, 5, tell); steps_ok.append(bool(said) and "panel rack a" in said[-1][1])
         h.km_h = 0; h.is_so["panel_rack_a"] = True; h.run(600, 5, tell); h.km_h = 88; h.run(3 * 3600, 5, tell); h.km_h = 0; h.confirm = (); h.level.update(fresh=.8, garden=.8); h.knob = "ARRIVAL"; h.people = 2; h.leak = {"bath": .2}; h.faults["hidden_leak"] = True; h.run(300, 5, tell); steps_ok.append(not h.act["water"])
         h.leak = {}; h.btn["water"] = True; h.run(10, 5, tell); h.btn = {}; h.run(1200, 5, tell); steps_ok.append(h.act["water"]); h.knob = "HOME"; h.run(7200, 5, tell); steps_ok.append(h.t_room > 18); seen.add(f"steps as expected: {sum(steps_ok)} of {len(steps_ok)}")

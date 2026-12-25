@@ -103,6 +103,8 @@ What stays to the end takes 113 W: 46 on half A, 67 on half B with the refrigera
 
 A battery that will not carry the coming hot hours is told ahead. The rule counts the load that is coming (1.2 kW from 9 to 22 h, electrical design, not final), not the small load of a cool morning, less the sun of the last day and hour. In the simulated hottest day the warning came at least 2 hours before the cooling stopped.
 
+**NOT IN FORCE, to be changed by the control thread:** on carbon monoxide all fans that move room air stop (SAF-14, SAF-23), after smoke only a person starts heating, cooling and fans again (SAF-22), and there is no backup heater any more. The next lines describe the older draft.
+
 **Smoke and carbon monoxide act differently.** Smoke stops both fans and the room unit. Carbon monoxide stops the backup heater and runs both fans at full, by relay too. A false alarm must not cook or freeze the house, so once smoke has cleared the room unit goes on by itself, and the backup heater may start 30 minutes later. The fans wait for a person, and the alarm at the bed sounds until then. After carbon monoxide the heater waits for a person, always. A broken alarm wire is told, here and by message, but starts no Emergency.
 
 **No heat.** If the backup heater is asked for and does not light in 10 minutes, the room unit heats instead, also in the strict saver, and the panel says so. Below 9 °C in the rooms, or when the heater has failed and it is under -24 °C outdoors, the alarm says "no heat, someone must come". The separate alarm does the same at 8 °C without software.
@@ -169,11 +171,11 @@ READY lights only when every line is known to be good. Unknown counts as no.
 1. **Weight** at most the cap in `params/th01.yaml` less 2% for sensor error, and within 1.5% of the cap of the last scale ticket, at most 90 days old, plus what is in the tanks. New cargo needs a new ticket.
 2. **Hitch load:** the scale must show at least 18.8% of the weight and at most 1,225 kg (`tongue_fraction_min.shown_min` and `tongue_load.shown_max` in `params/th01.yaml`). No upper share. Planning figures, not proven: the frame at the neck is still being repaired.
 3. **Left and right** wheels within 5%, and no axle or wheel over its limit.
-4. **Tanks, one by one:** drinking 8 L, grey 3, waste 3, garden 26 at most on the probe, and a float of its own in each tank must agree. A sum would let 27 L of waste through.
+4. **Tanks, one by one:** drinking 8 L, grey 3, waste 3, garden 25 at most on the probe, and a float of its own in each tank must agree. A sum would let 27 L of waste through.
 5. **Twelve latches**, each with a two-way contact, so that a stuck contact shows as broken and not as shut.
 6. Jacks up, panels stowed, shore cable off, backup heater off and cooled, dosing machine empty and locked, main valve shut, breakaway battery, tyres. Two-way contacts here too.
 7. **The truck** can carry the hitch load: door sticker less people, 60 kg of hitch parts and the 350 kg that the loading plan puts in the truck. **These two figures are typed in, and nothing can catch a wrong one.**
-8. **Five things only a person can see**, confirmed at most two hours before: hitch locked with chains and breakaway cable; lights and brakes tried; nobody and no animal inside; cargo where the plan says and nothing heavy on the raised deck; chocks and tie-downs off after one walk round.
+8. **Eight things only a person can see**, confirmed at most two hours before: hitch locked with chains and breakaway cable; lights and brakes tried; nobody and no animal inside; cargo where the plan says and nothing heavy on the raised deck; chocks and tie-downs off after one walk round; highest forecast gust of the whole trip 10 m/s or less; house level within half a degree while weighed; both parts of every waste tank empty.
 
 The lamp needs three things at once: the travel controller, the panel's own run through the whole list, and the hard-wired loop. If something opens on the move, or the speed passes 88 km/h, the driver gets a warning. **It is a lamp and a list. It cannot stop a truck, and it never touches the brakes**, because a false signal at speed would be worse.
 

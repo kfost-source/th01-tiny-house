@@ -19,7 +19,8 @@ DIGITS = dict(SYS=3, DEC=3)  # all others have two
 SHORT = r"\b(?:SYS|SAF|LEG|VT|IT|PT|HZ)-\d+\s*(?:,|;|/|to|and)\s*\d{2,3}\b(?!\s*%)"  # "SAF-37, 38": the 38 would be lost
 STATES = ("misses", "part", "part, already misses", "not started", "passed")
 SYSTEM_HARM = {"SYS-006": 5, "SYS-007": 5, "SYS-008": 4, "SYS-009": 4, "SYS-011": 5}  # as in interfaces/coverage.py
-OVERVIEW = {"closing.md", "combined.md", "failure-analysis.md", "virtual-tests.md", "physical-tests.md", "clean-rebuild.md", "concept-0.1-gaps.md"}  # name many rules, design none
+OVERVIEW = {"closing.md", "combined.md", "failure-analysis.md", "virtual-tests.md", "physical-tests.md", "clean-rebuild.md", "concept-0.1-gaps.md", "which-tests-can-run.md", "before-people.md"}  # name many rules, design none
+MAY_BE_READ = {"LEG-02": {"virtual"}, "LEG-03": {"virtual"}, "SYS-012": {"virtual", "real"}}  # only these may do without a numbered test; anybody who adds one has to change this line in sight of the reviewer
 WALK = "IT-26"  # reading through the handbook; proves no limit
 KINDS = {"test": "no test of any kind", "virtual": "no numbered virtual test", "real": "no real test", "design": "nothing designed, or no file names it", "loose": "test tied to no requirement", "decision": "decision not in this repository version"}
 text = lambda p: p.read_text(encoding="utf-8")
@@ -33,7 +34,8 @@ def read():
             r = dict(re.findall(r"^([A-Z_]+): (.+)$", block, re.M)); assert r["UID"] not in d["req"], r["UID"] + " appears twice"
             d["req"][r["UID"]] = r
     for num, name, state in re.findall(r"^\| \*\*(VT-\d\d)\*\* ([^|]+) \| ([^|]+) \|", text(ROOT / "reports/gate-4/virtual-tests.md"), re.M): d["vt"][num] = (name.strip(), state.replace("*", "").strip().lower())
-    for num, about in re.findall(r"^\| \*\*(IT-\d\d)\*\* \| ([^|]+) \|", text(ROOT / "interfaces/test-plan.md"), re.M): d["it"][num] = about
+    for f in sorted((ROOT / "interfaces").glob("test-plan*.md")):
+        for num, about in re.findall(r"^\| \*\*(IT-\d\d)\*\* \| ([^|]+) \|", text(f), re.M): assert num not in d["it"], num + " appears twice in the test plans"; d["it"][num] = about
     for r in csv.DictReader(open(ROOT / "tests/physical/tests.csv", encoding="utf-8")): d["pt"][r["id"]] = r["proves"]
     for l in text(ROOT / "safety/hazard-list.md").splitlines():
         if l.startswith("| HZ-"): c = [x.strip() for x in l.strip("| ").split("|")]; d["hz"][c[0]] = c[5]
@@ -42,7 +44,7 @@ def read():
         if p.name not in OVERVIEW: d["named"][p.relative_to(ROOT).as_posix()] = set(re.findall(REQ, text(p)))
     for s in yaml.safe_load(text(ROOT / "manufacturing/plan.yaml"))["steps"]: d["steps"][s["id"]] = str(s)
     d["all"] = {f.relative_to(ROOT).as_posix(): text(f) for f in sorted([*(ROOT / "requirements").glob("*.sdoc"), *(ROOT / "decisions").glob("DEC-*.md"), *(ROOT / "reports").glob("gate-[1-4]/*.md"),
-                *(ROOT / x for x in ("interfaces/test-plan.md", "interfaces/safety-coverage.yaml", "tests/physical/tests.csv", "safety/hazard-list.md", "safety/fmea.csv", "manufacturing/plan.yaml"))])}
+                *(ROOT / "interfaces").glob("test-plan*.md"), *(ROOT / x for x in ("interfaces/safety-coverage.yaml", "tests/physical/tests.csv", "safety/hazard-list.md", "safety/fmea.csv", "manufacturing/plan.yaml"))])}
     d["also"] = {}  # rows of the list of 25 that name a requirement themselves
     for l in text(ROOT / "reports/gate-4/virtual-tests.md").splitlines():
         if m := re.match(r"\| \**(VT-\d\d)\b", l): d["also"].setdefault(m[1], set()).update(re.findall(REQ, l))
@@ -73,7 +75,10 @@ def link(d):
         if not (x["vt"] or x["it"]): gaps["virtual"].add(i)
         if not x["pt"]: gaps["real"].add(i)
         if not ([n for n in x["dec"] if n in d["dec"]] or x["study"] or x["other"]) or x["part"] == "none" or r["STANDING"].startswith("Not designed"): gaps["design"].add(i)
-    gaps["loose"] = {t for t in d["vt"] if t not in used} | {p for p, t in d["pt"].items() if not re.findall(REQ, t)} | {t for t, a in d["it"].items() if t not in used and t != WALK and not re.search(r"\bM-\d\d\b", a)}
+    for i, why in d["gaps"].get("enough", {}).items():  # a check by reading, measuring or a script is enough, with the reason
+        gaps["test"].discard(i)
+        for k in set(why) & {"virtual", "real"}: gaps[k].discard(i)
+    gaps["loose"] = {t for t in d["vt"] if t not in used} | {p for p, t in d["pt"].items() if not re.findall(REQ, t)} | {t for t, a in d["it"].items() if t not in used and t != WALK and not re.search(r"\b[MN]-\d\d\b", a)}
     gaps["decision"] = {x for t in d["all"].values() for x in re.findall(DEC, t)} - d["dec"]
     return rows, gaps
 
@@ -100,6 +105,9 @@ def faults(d):
     for k in KINDS:
         listed = set(d["gaps"].get(k, ()))
         bad += [f"{x}: {KINDS[k]}, and trace-gaps.yaml does not say so" for x in sorted(gaps[k] - listed)]
+    for i, why in d["gaps"].get("enough", {}).items():
+        if i not in rows or not why or set(why) - MAY_BE_READ.get(i, set()): bad.append(f"trace-gaps.yaml enough {i}: this rule needs a numbered test")
+        elif not all(isinstance(w, str) and len(w) > 30 for w in why.values()): bad.append(f"trace-gaps.yaml enough {i}: no proper reason")
     if len(d["vt"]) != 25: bad.append(f"{len(d['vt'])} virtual tests read, the brief has 25")
     return bad
 
@@ -113,7 +121,7 @@ def stale(d):
 
 def page(d):
     rows, gaps = link(d); n = len(rows); up = lambda p: f"[{Path(p).stem}](../{p})"; none = "**none**"
-    full = [i for i in rows if not any(i in gaps[k] for k in ("virtual", "real", "design"))]
+    full = [i for i, x in rows.items() if (x["vt"] or x["it"]) and x["pt"] and i not in gaps["design"]]
     states = lambda i: [d["vt"].get(v, ("", "?"))[1] for v in rows[i]["vt"] + rows[i]["also"]]
     bad = [i for i in full if any("misses" in s for s in states(i))]; passed = [i for i in rows if rows[i]["vt"] and set(states(i)) == {"passed"}]
     harm = lambda ids: ", ".join(f"{i} ({rows[i]['harm']})" if rows.get(i, {}).get("harm") else i for i in sorted(ids, key=lambda i: (-rows.get(i, {}).get("harm", 0), i))) or "–"
@@ -126,6 +134,8 @@ def page(d):
     out += [f"| {KINDS[k][0].upper() + KINDS[k][1:]} | {len(gaps[k])} | {harm(gaps[k])} |" for k in KINDS]
     out += ["", "## No real test planned, worst first", "", "| Requirement | Harm | Any virtual test | Why, and what would close it | Owner |", "| --- | --- | --- | --- | --- |"]
     out += [f"| **{i}** {rows[i]['title']} | {rows[i]['harm'] or '–'} | {'**no**' if i in gaps['test'] else 'yes'} | {d['gaps']['real'].get(i, '')} | {rows[i]['owner']} |" for i in sorted(gaps["real"], key=lambda i: (-rows[i]["harm"], i))]
+    out += ["", "## Where reading, measuring or a script is enough", "", "No numbered test is asked for here, so these are not counted as gaps, nor as rules with a test. **None of them has been done.**", "", "| Requirement | Instead of | Why |", "| --- | --- | --- |"]
+    out += [f"| **{i}** {rows[i]['title']} | a {k} test | {w} |" for i, why in sorted(d["gaps"].get("enough", {}).items()) for k, w in why.items()]
     out += ["", "## How to read the tables", "",
             "- **Named in:** decisions (DEC) and studies that name the requirement or are named by it. *By coverage* = only the [safety coverage](../interfaces/safety-coverage.md) points there. Steps are those of the [build plan](../manufacturing/results.md). **Nothing designed** = the requirement says so itself, or no part is chosen for it.",
             "- **Virtual test:** VT from the [list of 25](../reports/gate-4/virtual-tests.md) with its state. *Also* = that list names the requirement, but the requirement's own proof line does not, so it closes no gap. IT from the [interface test plan](../interfaces/test-plan.md); beside it how much of the rule the plan checks. IT-26, reading the handbook, is left out: it proves no limit.",

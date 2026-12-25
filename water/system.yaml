@@ -1,87 +1,112 @@
 # Concept water system: what is joined to what. Places and pipe routes wait for the new floor plan.
 # kind: drink, loop (one person's shower), flush (toilet cup), grey, waste, caught, feed (nutrients), air (open to the room or outside)
+# A link with breaker: true is a pipe with a vacuum breaker: it stops suction, but is NOT an open drop and never counts as the barrier for drinking water.
+# cut: true marks a valve that is shut, or a check valve that blocks, when there is no power. drain: true marks a frost valve that opens by itself, air: true a place where air comes in, needs_own: true a vessel that must hang directly on its own frost valve. hand: true marks a tap a person must open.
 # A link with gap: true is a drop through open air, not a pipe. at: position on the drawing.
 nodes:
   FILL:   {kind: drink, at: [1, 94], name: "Fill port\noutside, locked"}
-  T-101:  {kind: drink, at: [18, 94], name: "T-101 tank\nhand valve"}
-  XV-101: {kind: drink, at: [33, 94], name: "XV-101 main\nfail-shut"}
-  P-101:  {kind: drink, at: [47, 94], name: "P-101 pump\n12 or 24 V"}
-  AC-101: {kind: drink, at: [43, 82], name: "AC-101\n5 L pressure tank"}
-  FT-101: {kind: drink, at: [61, 94], name: "FT-101 flow\nPT-101 pressure"}
-  F-101:  {kind: drink, at: [75, 94], name: "F-101\n5 µm filter"}
-  UV-101: {kind: drink, at: [88, 94], name: "UV-101 two LEDs\nAT-101 salt"}
-  M-1:    {kind: drink, at: [88, 80], name: "M-1, 5 zone valves\nopen without power"}
-  E-101:  {kind: drink, at: [70, 72], name: "E-101 heater, 15 L\n4 bar relief valve"}
-  TMV-3:  {kind: drink, at: [104, 88], name: "TMV-3 mixer\nwith checks"}
-  KIT:    {kind: drink, at: [122, 88], name: "Kitchen taps"}
-  TMV-2:  {kind: drink, at: [104, 76], name: "TMV-2 mixer\nwith checks"}
-  BAS:    {kind: drink, at: [122, 76], name: "Basin tap"}
-  TMV-1:  {kind: drink, at: [57, 62], name: "HV-1 shower valve\n49 °C, checks"}
-  SH-1:   {kind: drink, at: [38, 62], name: "Fixed fresh head\nno hose"}
-  XV-103: {kind: drink, at: [104, 66], name: "XV-103, XV-104\ntwo top-up valves"}
-  DV-101: {kind: drink, at: [18, 80], name: "DV-101 frost\nvalve, tank"}
+  T-101:  {kind: drink, at: [18, 94], name: "T-101 tank\nhand valve", air: true}
+  XV-101: {kind: drink, at: [37, 94], name: "XV-101 main valve\nspring, 25 s", cut: true}
+  P-101:  {kind: drink, at: [57, 94], name: "P-101 pump\n12 or 24 V", cut: true}
+  AC-101: {kind: drink, at: [74, 94], name: "AC-101\n5 L pressure tank"}
+  FT-101: {kind: drink, at: [102.5, 94], name: "FT-101 flow\nPT-101 pressure"}
+  F-101:  {kind: drink, at: [115, 94], name: "F-101\n5 µm filter"}
+  UV-101: {kind: drink, at: [128, 94], name: "UV-101 two LEDs\nAT-101 salt"}
+  M-1:    {kind: drink, at: [128, 80], name: "M-1, 5 zone valves\nopen without power"}
+  E-101:  {kind: drink, at: [72, 64], name: "E-101 heater, 750 W\nT+P valve, 5 L vessel", needs_own: true}
+  XV-105: {kind: drink, at: [110, 64], name: "XV-105 hot valve\nTMV-4 mixer, 45 °C", cut: true}
+  HOT:    {kind: drink, at: [136, 71.8], name: "Hot\nbranches"}
+  DV-105: {kind: drink, at: [160, 82], name: "DV-105 frost valve\nand air inlet", drain: true, air: true}
+  OUT-7:  {kind: air, at: [178, 83], name: "Outside"}
+  XV-102: {kind: drink, at: [88, 94], name: "XV-102, quick\nvalve, fail-shut", cut: true}
+  DV-104: {kind: drink, at: [74, 82], name: "DV-104 frost valve\nand air inlet, pump", drain: true, air: true}
+  DV-106: {kind: drink, at: [50, 82], name: "DV-106 the same,\nsuction pipe", drain: true, air: true}
+  OUT-8:  {kind: air, at: [50, 73], name: "Outside"}
+  CV-101: {kind: drink, at: [91, 72], name: "CV-101\ncheck", cut: true}
+  OUT-5:  {kind: air, at: [74, 75.6], name: "Outside"}
+  TMV-3:  {kind: drink, at: [144, 88], name: "TMV-3 mixer\nwith checks", cut: true}
+  KIT:    {kind: drink, at: [162, 88], name: "Kitchen taps", hand: true}
+  TMV-2:  {kind: drink, at: [144, 76], name: "TMV-2 mixer\nwith checks", cut: true}
+  BAS:    {kind: drink, at: [162, 76], name: "Basin tap", hand: true}
+  TMV-1:  {kind: drink, at: [110, 56], name: "HV-1 shower valve\n43 °C, checks", cut: true}
+  SH-1:   {kind: drink, at: [72, 56], name: "Fixed fresh head\nno hose", hand: true}
+  XV-103: {kind: drink, at: [144, 66], name: "XV-103, XV-104\ntwo top-up valves", cut: true}
+  DV-101: {kind: drink, at: [18, 80], name: "DV-101 frost\nvalve, tank", drain: true}
   OUT-1:  {kind: air, at: [0, 80], name: "Outside"}
-  VB-101: {kind: drink, at: [104, 98], name: "Air inlets at\nhigh points"}
-  DV-102: {kind: drink, at: [71, 85], name: "DV-102 frost\nvalve, lowest"}
-  OUT-2:  {kind: air, at: [56.5, 87], name: "Outside"}
-  DV-103: {kind: drink, at: [40, 72], name: "DV-103 heater\ndrain, relief"}
-  OUT-3:  {kind: air, at: [22, 72], name: "Outside"}
+  VB-101: {kind: drink, at: [144, 98], name: "Air inlets at\nhigh points", air: true}
+  DV-102: {kind: drink, at: [107, 80], name: "DV-102 frost\nvalve, lowest", drain: true}
+  OUT-2:  {kind: air, at: [92, 80], name: "Outside"}
+  DV-103: {kind: drink, at: [50, 64], name: "DV-103 heater drain,\nair inlet, relief", drain: true, air: true}
+  OUT-3:  {kind: air, at: [30, 64], name: "Outside"}
   OF-101: {kind: air, at: [18, 101], name: "Vent and overflow, outside"}
   PAN:    {kind: loop, at: [38, 46], name: "Shower pan\nand sump"}
   P-201:  {kind: loop, at: [54, 46], name: "Hair screen\nP-201, drain low"}
-  F-201:  {kind: loop, at: [70, 46], name: "F-201\nfine filter"}
-  UV-201: {kind: loop, at: [84, 46], name: "UV-201\ntwo LEDs"}
-  E-201:  {kind: loop, at: [98, 46], name: "E-201 heater\nflow, 45 °C cut-out"}
-  SH-2:   {kind: loop, at: [98, 56], name: "Loop hand shower"}
+  F-201:  {kind: loop, at: [110, 46], name: "F-201\nfine filter"}
+  UV-201: {kind: loop, at: [124, 46], name: "UV-201\ntwo LEDs"}
+  E-201:  {kind: loop, at: [138, 46], name: "E-201 heater\nflow, 45 °C cut-out"}
+  SH-2:   {kind: loop, at: [138, 38], name: "Loop hand shower"}
   XV-201: {kind: loop, at: [54, 35], name: "XV-201 dump\nand dry trap"}
-  BASW:   {kind: grey, at: [122, 51], name: "Basin drain\ndry trap"}
+  BASW:   {kind: grey, at: [162, 51], name: "Basin drain\ndry trap"}
   T-301:  {kind: grey, at: [54, 22], name: "T-301 grey tank\nroof vent, heated"}
   X-301:  {kind: grey, at: [36, 22], name: "Cap and valve\nto sewer"}
-  SPOOL:  {kind: grey, at: [74, 22], name: "Capped port for\nlater reuse"}
-  T-402:  {kind: flush, at: [140, 62], name: "T-402 flush cup\n3 L"}
-  P-402:  {kind: flush, at: [140, 49], name: "P-402\nflush pump"}
-  WC:     {kind: waste, at: [140, 35], name: "Gravity toilet\nvacuum breaker"}
-  KITW:   {kind: waste, at: [140, 76], name: "Kitchen drain\ndry trap"}
-  T-401:  {kind: waste, at: [140, 20], name: "T-401 waste tank\nroof vent, heated"}
-  X-401:  {kind: waste, at: [120, 20], name: "Cap and valve\nto sewer"}
-  COIL:   {kind: caught, at: [156, 94], name: "Drying coils"}
-  T-501:  {kind: caught, at: [156, 80], name: "T-501 feed tank\n25 L"}
-  OUT-4:  {kind: air, at: [174, 80], name: "Spare coil\nwater, outside"}
-  P-501:  {kind: caught, at: [156, 67], name: "P-501 pump\nF-501, UV-501"}
-  DOSE:   {kind: feed, at: [174, 54], name: "Dosing machine\nown open tank"}
-  GARD:   {kind: feed, at: [174, 38], name: "Three garden\nloops and tanks"}
+  SPOOL:  {kind: grey, at: [114, 22], name: "Capped port for\nlater reuse"}
+  T-402:  {kind: flush, at: [180, 62], name: "T-402 flush cup\n3 L"}
+  P-402:  {kind: flush, at: [180, 49], name: "P-402 flush pump\n8 L pressure tank"}
+  WC:     {kind: waste, at: [180, 35], name: "Gravity toilet\nwith vacuum breaker"}
+  KITW:   {kind: waste, at: [180, 76], name: "Kitchen drain\ndry trap"}
+  T-401:  {kind: waste, at: [180, 20], name: "T-401 waste tank, 120 L\nLSH-401 cuts P-501"}
+  OUT-6:  {kind: air, at: [167, 69], name: "Cup overflow\nto its pan"}
+  RINSE:  {kind: waste, at: [208, 20], name: "Rinse port, own\nvacuum breaker"}
+  X-401:  {kind: waste, at: [160, 20], name: "X-401 3 in valve\nand cap to sewer"}
+  COIL:   {kind: caught, at: [196, 94], name: "Drying coils"}
+  T-501:  {kind: caught, at: [196, 80], name: "T-501 feed tank 25 L\nopen rim, spill pan"}
+  OUT-4:  {kind: air, at: [217, 80], name: "Spill pan drain,\noutside"}
+  P-501:  {kind: caught, at: [196, 67], name: "P-501 pump\nF-501, UV-501"}
+  DOSE:   {kind: feed, at: [217, 54], name: "Dosing machine\nown open tank"}
+  GARD:   {kind: feed, at: [217, 38], name: "Three garden\nloops and tanks"}
 links:
   - [FILL, T-101, {gap: true, tag: AG-1}]
   - [T-101, XV-101]
-  - [XV-101, P-101]
-  - [P-101, FT-101]
+  - [DV-106, P-101]
+  - [AC-101, XV-102]
+  - [XV-102, FT-101]
+  - [AC-101, DV-104]
+  - [DV-104, OUT-5, {gap: true, tag: AG-15}]
   - [P-101, AC-101]
   - [FT-101, F-101]
   - [F-101, UV-101]
   - [UV-101, M-1]
-  - [M-1, E-101]
+  - [XV-101, DV-106]
+  - [DV-106, OUT-8, {gap: true, tag: AG-17}]
+  - [M-1, CV-101, {via: [[119, 80], [119, 72]]}]
+  - [CV-101, E-101, {via: [[72, 72]]}]
+  - [M-1, XV-105, {via: [[123, 80], [123, 65]]}]
   - [M-1, TMV-3]
   - [M-1, TMV-2]
-  - [M-1, TMV-1, {via: [[80, 80], [80, 62]]}]
-  - [M-1, XV-103, {via: [[88, 66]]}]
-  - [E-101, TMV-1, {hot: true, via: [[57, 72]]}]
-  - [E-101, TMV-2, {hot: true, via: [[96, 72], [96, 76]]}]
-  - [E-101, TMV-3, {hot: true, via: [[95, 72], [95, 88]]}]
+  - [M-1, TMV-1, {via: [[126, 80], [126, 54.6], [110, 54.6]]}]
+  - [M-1, XV-103, {via: [[128, 66]]}]
+  - [E-101, XV-105, {hot: true}]
+  - [XV-105, HOT, {hot: true}]
+  - [HOT, TMV-1, {hot: true, via: [[136, 57.4], [110, 57.4]]}]
+  - [HOT, TMV-2, {hot: true, via: [[136, 76]]}]
+  - [HOT, TMV-3, {hot: true, via: [[135, 88]]}]
+  - [HOT, DV-105, {hot: true, via: [[153, 71.8], [153, 82]]}]
+  - [DV-105, OUT-7, {gap: true, tag: AG-16}]
   - [TMV-3, KIT]
   - [TMV-2, BAS]
   - [TMV-1, SH-1]
   - [T-101, DV-101]
   - [T-101, OF-101, {gap: true, tag: ""}]
-  - [M-1, VB-101, {via: [[95.5, 80], [95.5, 98]]}]
+  - [M-1, VB-101, {via: [[135.5, 80], [135.5, 98]]}]
   - [E-101, DV-103]
   - [DV-103, OUT-3, {gap: true, tag: AG-13}]
   - [T-501, OUT-4, {gap: true, tag: AG-14}]
   - [M-1, DV-102]
   - [DV-102, OUT-2, {gap: true, tag: AG-12}]
   - [DV-101, OUT-1, {gap: true, tag: AG-8}]
-  - [SH-1, PAN, {gap: true, tag: AG-2}]
-  - [XV-103, T-402, {gap: true, tag: AG-3, via: [[104, 62]]}]
-  - [XV-103, T-501, {gap: true, tag: AG-4, via: [[104, 71], [148, 71], [148, 80]]}]
+  - [SH-1, PAN, {gap: true, tag: AG-2, via: [[38, 56]]}]
+  - [XV-103, T-402, {gap: true, tag: AG-3, via: [[144, 62]]}]
+  - [XV-103, T-501, {gap: true, tag: AG-4, via: [[144, 71], [188, 71], [188, 80]]}]
   - [KIT, KITW, {gap: true, tag: AG-5}]
   - [BAS, BASW, {gap: true, tag: AG-6}]
   - [PAN, P-201]
@@ -89,19 +114,21 @@ links:
   - [F-201, UV-201]
   - [UV-201, E-201]
   - [E-201, SH-2]
-  - [SH-2, PAN, {gap: true, tag: "", via: [[38, 56]]}]
+  - [SH-2, PAN, {gap: true, tag: "", via: [[38, 38]]}]
   - [P-201, XV-201]
   - [XV-201, T-301, {gap: true, tag: AG-7}]
-  - [BASW, T-301, {via: [[122, 28], [54, 28]]}]
+  - [BASW, T-301, {via: [[162, 28], [54, 28]]}]
   - [T-301, X-301]
   - [T-301, SPOOL]
   - [T-402, P-402]
-  - [P-402, WC, {gap: true, tag: AG-9}]
+  - [P-402, WC, {breaker: true, tag: VB-402}]
+  - [T-402, OUT-6, {gap: true, tag: AG-9}]
+  - [RINSE, T-401, {breaker: true, tag: VB-403}]
   - [WC, T-401]
-  - [KITW, T-401, {via: [[151, 76], [151, 20]]}]
+  - [KITW, T-401, {via: [[191, 76], [191, 20]]}]
   - [T-401, X-401]
   - [COIL, T-501]
   - [T-501, P-501]
-  - [P-501, DOSE, {gap: true, tag: AG-10, via: [[174, 67]]}]
+  - [P-501, DOSE, {gap: true, tag: AG-10, via: [[217, 67]]}]
   - [DOSE, GARD]
-  - [DOSE, T-401, {gap: true, tag: AG-11, via: [[162, 54], [162, 20]]}]
+  - [DOSE, T-401, {gap: true, tag: AG-11, via: [[202, 54], [202, 20]]}]

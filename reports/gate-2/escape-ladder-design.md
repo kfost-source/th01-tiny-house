@@ -1,0 +1,165 @@
+# Escape ladders at the bed windows and the bath window
+
+**Question (SAF-40, SYS-011):** how do two people get from a bed window, 2.39 m above the road, to the ground: half asleep, in the dark, wet, one hand free? And what must the wall hold?
+
+**Answer, on paper only (DEC-050):**
+
+- **Beds: a bought 8 ft fire-service ladder that leans out from two pivots 0.19 m under the sill,** foot on a plate about 1 m from the wall, with a post beside the window to hold on to.
+- **Bath: a short ladder, 1.5 m, that hangs upright on the wall.** The wall is long enough there, so it needs no foot and no firm ground.
+- **SAF-40 and SYS-011 are not met.** With a window each, both are down after about 53 s of 60. With one window jammed it takes 71, or 63 if both may be on the ladder at once. With a person who needs help it takes 83 to 99. **Nobody has climbed it.**
+- **Cheapest step against that: open both bed windows every evening.** A jam is then found while everybody is awake.
+- **Weight:** 11.6 kg for each bed ladder and 7.3 for the bath, **30.4 kg in the truck;** 6.9 kg in the house, 5.1 less than its list has for ladders at these windows.
+- **It may not be for sale to us.** The one dealer whose page we read [sells it to fire departments only](https://fire-end.com/products/duo-safety-750-a-wall-ladders). Fallback below.
+
+![Side view](../../sim/ladders/ladder.svg)
+
+CALCULATED by `sim/ladders/ladders.py` unless marked. It builds on `reports/gate-4/escape-ladders.md` (branch `gate4/spare-wheel`), which chose the ladder and first had it lean. Window: `latches-and-hinges.md`.
+
+## Three ways compared
+
+| | **Leaning ladder on pivots** | Fold-out steps fixed on the wall | Rope or chain ladder |
+| --- | --- | --- | --- |
+| Reaches the ground at the beds | yes | **no: the wall ends 1.71 m above the road** | yes |
+| Ready when the window opens | yes, set up on arrival | steps must be folded out, from above, in the dark | only if hung out on arrival; thrown out it costs about 25 s (fire study) |
+| Under a person | stands still | stands still, upright, no rail | **swings in under you; needs both hands** |
+| Holds | label 750 lb (340 kg) | 500 lb a step (227 kg); wall not shown | 750 lb a rung (340 kg) |
+| Weight, one window | 11.6 kg truck, 2.3 house | about 5 kg, all in the house (ASSUMED) | 4.0 kg |
+| Can be forgotten | **yes** | no | yes |
+| Road width | nothing outside | 9 mm a side are free: needs pockets in the wall | nothing outside |
+
+**The rope ladder is 7 kg lighter and loses for one reason: it swings.** In a test 40 young adults could pull down on a rung with [63% of their body weight on average](https://pmc.ncbi.nlm.nih.gov/articles/PMC8829586), in another study [74%](https://pmc.ncbi.nlm.nih.gov/articles/PMC6380680) (SOURCED). So a hand alone does not hold a person whose feet slip away.
+
+**Fold-out steps plus one ground step, checked too.** At the beds the lowest wall step can sit at 1.75 m. One ground step half way, 0.87 m high, leaves two steps of 0.88 m each, more than twice a stair, in the dark, with the hands at the sill. Three ground steps would do, but that is a free-standing stair of about 6 kg (ASSUMED) that must stand level and in the right place, plus wall steps, pockets and holds: about as heavy as the ladder, and in two pieces that can part. **At the bath the idea is right,** and the short hanging ladder is its simplest form: rungs on the wall, lowest rung 0.30 m above the ground, no pockets.
+
+**Against stiff hooks:** hung upright on hooks that cannot turn, with no legs against the wall, the same ladder twists the wall with 1.6 kN m; on pivots 0.3. The loading plan's version with legs on the wall lies between.
+
+## The hardest moment: from the sill to the third rung
+
+The rails end below the sill, because the window swings over it. So on the first three or four rungs there is no ladder in front of a person's chest, and they are 2 m up. **This is where a fall is most likely.** Answer:
+
+- **A post beside the window, held by the wall and not by the ladder:** aluminium tube, 38 x 3 mm, from just below the sill to 0.9 m above it, 0.10 m off the wall, in two flush sockets 0.8 m apart. It is put in on arrival. It stands 40 mm behind the window's rear edge, outside the path of the opening leaf (from the drawing's hinge side, not checked in CAD). A pull of 1.1 kN, as from a slipping person of 150 kg, is held 2.6 times to yield; the sockets are not sized. (An earlier post on the ladder's rail would have tipped the ladder at a pull of 62 N.)
+- **Two grab bars inside,** upright, one each side of the window, 0.10 to 0.50 m above the sill. At the bath the bar on the latch side stands outside the opening, or it keeps the hand from the small pulls; the other one may stand at most 40 mm into it.
+- **The way down:** sit up, lift the flap, push the window, turn onto the belly, one hand on the post, feet out. The top rung is about 0.19 m below the sill (rung spacing is on no page: **ask**). Then down the post, and from its lower end to the ladder's rails, which begin right there.
+- **Bare wet feet:** grit tape on every rung, glowing strips on the top three and on the post. Behind the top rung there is about 0.10 m; the US standard for home escape ladders asks [91 mm at least](https://cdn.standards.iteh.ai/samples/116920/0f4f8d58505f4644aa25895ce7ab1cc0/ASTM-F2175-23.pdf), [work ladders](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.23) 180 (SOURCED).
+
+## Parts
+
+| Part | What | kg |
+| --- | --- | --- |
+| Ladder, beds | [Duo-Safety 750-A, 8 ft](https://cdn.shopify.com/s/files/1/0565/0720/3649/files/750A.pdf), 14 lb, rails 2.75 in high. [A dealer](https://fire-end.com/products/duo-safety-750-a-wall-ladders) gives 8 ft 2.25 in long, 19 in wide, 20 to 22 weeks, and **sells to fire departments only** (SOURCED) | 6.4 |
+| Two arms, beds | stainless 50 x 5 mm, on edge, with a pin each, 0.10 m below the top of the rails and 0.10 m off the wall | 0.8 |
+| Holds against lifting | a spring latch **and** a pin through each hook | 0.4 |
+| Foot | hinged plate 300 x 600 x 4 mm | 2.2 |
+| Pegs | two, through the plate | 0.5 |
+| Post, beds | see above | 1.3 |
+| **Bath, all in one** | the same rails cut to 1.5 m with five rungs (**ask the maker**), 0.18 m off the wall, two hooks, two legs that rest on the wall 0.85 m lower, two holds against lifting, post | 7.3 |
+| In the wall | two flush plates with slots, inserts, stiffening 1.1; two grab bars 0.7; two sockets for the post 0.5 | 2.3 |
+
+Weights of our own parts ASSUMED from sizes.
+
+**If it cannot be bought:** [Werner 7108-1](https://acmetools.com/werner-8-ft-fiberglass-type-iaa-straight-ladder-7108-1/051751012606.html), fibreglass, 8 ft, 375 lb, 9.1 kg, $177 (SOURCED on the ladder page). It holds SAF-40's 1.5 kN and does not conduct, which also answers HZ-59 at the ladder. But it weighs 2.7 kg more each, its label carries one person at a time, and so the jammed case stays at 71 s.
+
+## Where it stands
+
+| Bed windows | |
+| --- | --- |
+| Sill above the road | 2.39 m, with the neck 86 mm higher |
+| Angle on level ground | 66° |
+| Foot from the wall | 1.06 m |
+| **Ground may be lower / higher by** | **0.12 / 0.12 m** |
+
+The bath ladder ends 0.22 m above level ground, its lowest rung 0.30. Ground may be up to 0.2 m higher; lower by more than 0.15 asks for a block to step on.
+
+Outside that range the ladder is steeper than 75° or flatter than 60 (limits ASSUMED). Then dig, or put blocks under the plate. **If neither works, nobody sleeps there.** Levelling the house can use up most of it. In snow: clear the ground first.
+
+- **Soft ground is the main danger.** The foot comes in by 0.13 m if it sinks 50 mm, by 0.28 at 100. At 200 the ladder hangs. The plate presses with up to 24 kPa; wet clay holds perhaps 50 to 100 (ASSUMED). Only on ground that a heel does not dent.
+- **Ground that slopes along the wall:** 5% is 24 mm across the ladder. One rail then carries everything, and the rail's factor falls to 1.1. So pack the plate level across, within 5 mm.
+- **Sliding in:** on level ground the foot would have to go down to come nearer. That starts where the ground falls towards the house by more than 24°, 14 when the ladder stands steepest.
+
+## What it must hold
+
+Load: 150 kg, doubled for a hard step or a caught slip (ASSUMED): 2.9 kN, 70% on the worse side, the person's middle 0.35 m outside the rung. That is also two people of 100 kg with half as much again. **Two people of 150 kg at once are not covered.**
+
+| Case | Load | Holds |
+| --- | --- | --- |
+| One wall plate, person on the top rung | 2.1 kN down, 0.6 kN out or in | |
+| Its upper pair of M8 bolts, 120 mm above the lower | 1.2 kN pull and 0.5 kN shear each | 1.8 times, if an insert holds 3.0 kN (**ASSUMED, untested**) |
+| Hook tongue | 2.3 kN | 2.3 times to yield. **Pin, arm and slot not sized** |
+| Rail, person on the worst rung, 60° | 135 MPa | 1.6 times to yield, rail wall of 3 mm ASSUMED |
+| Foot plate | 100 MPa | about 2 times |
+| **Person on the lowest rung** | **lifts a pivot with 0.5 kN,** 0.9 when steepest | the two holds against lifting |
+| The same person pushes along the wall, foot loose | 2.0 kN more on one pivot | the same: **2.9 kN together** |
+| **Bath,** one plate | 2.1 kN down, 1.3 out; each leg pushes 1.3 kN in | 1.6 times, rows of bolts 250 mm apart |
+| Empty, 45 m/s along the wall, foot loose | 2.0 kN up, 0.9 out, 0.8 sideways | the same; people are gone by then |
+
+- **The holds against lifting are needed in every descent,** not only in a storm. An open one lets the ladder tip out with a person on it. So two that do not share a part, each for 3.5 kN. Pegs do not hold in rock, frost or paving, so nothing counts on them.
+- **The label and our angle:** flatter means more bending. For the same person climbing at the usual 75.5°, ours uses 59% of what the label allows. Against a bare bench test at that angle it would be 1.5 times too much. The sheet does not say which. **Ask the maker, and load one with 300 kg hung 0.35 m outside the rungs, at 60°,** before anyone uses it.
+
+### What the wall must give (shell)
+
+1. Under each window two flush plates, 0.45 m apart, centre 0.19 m under the sill (bath 0.16), four M8 each, 120 mm between the rows (bath 250).
+2. Each plate: 2.1 kN down with 0.6 out (bath 1.3); **3.2 kN up** (2.9 worked out); 0.9 out and 0.8 along the wall in a storm. Solid inlay or a tie to the frame under the sill, not foam.
+3. Two grab bars inside and two sockets for the post outside, behind the window's rear edge at sill height and 0.8 m higher: 1.5 kN each in any direction (ASSUMED). At the bath two pads, 0.85 m lower, for 1.3 kN of push each.
+4. **Electrics:** the ladder joins hand, wall and ground, and the house frame may stand at up to 122 V after one fault (HZ-59). The plates must not touch the metal frame, or the bond must be shown first.
+
+## Winning seconds
+
+SYS-011 allows 60 s from the alarm, 20 of them for waking. Times CALCULATED from the fire study's inputs, most ASSUMED: crawl 2 s, flap and reach 3, window 10 as the rule allows, through it 10, ladder at 0.3 m/s. **Jammed:** each goes to their own window; one gives up after 5 s, crosses over in 4 and waits there. If both first try the jammed one together, it takes longer than any row here.
+
+| Second person, s | Head out of the window | **On the ground** | On the ground, if the window takes 5 s |
+| --- | --- | --- | --- |
+| Each at their own window | 45 | **53** | 48 |
+| One jammed, one after the other | 63 | **71** | 66 |
+| One jammed, both on the ladder | 55 | **63** | 58 |
+| One needs help, helper after them | 91 | **99** | 94 |
+| One needs help, both on the ladder | 75 | **83** | 78 |
+
+In smoke the second column counts; for SYS-011 the third. **The last column counts only after a trial in the dark with the flap.** The first row has 7 s to spare: a climb through the window of more than 17 s misses. With the times of bus trials in the dark (window 3 to 14 s, climb 7.6 to 13), 93% of random mixes are in time; if the climb may take 5 to 30 s, only 32%. Shares of guesses, not chances. **So the trial decides, not this table.**
+
+| Idea | What it gives | Verdict |
+| --- | --- | --- |
+| **Each person at their own window, a ladder at both** | 18 s against one window | **already the design; the biggest step** |
+| **Try both windows each evening,** a push and shut again | finds a jam while awake. Not one that comes later from ice or a twisted frame | **do it, on three conditions:** soft seals and a pull handle (shutting takes 360 N now), and a light at the bed that shows "fully shut" |
+| **Second person starts when the first stands on the ladder** | 8 s | **do it, once a test has shown it.** The sums hold two people of 100 kg, one of them stepping hard. Two of 150 are not covered |
+| Hang from the sill and let go | nothing here: the ladder is in the way | **only where no ladder hangs.** See below |
+| Landing mat | 0 s | **no.** 5 to 8 kg (ASSUMED), wet and in the wind, and the ladder's foot needs firm ground in the same place |
+| Window faster than 10 s | up to 5 s | measure in the mock-up |
+
+### Is the ladder needed at all?
+
+**The drop is small.** Somebody who hangs from the bed sill at full length has the ground this far under the feet ([standing grip reach](https://multisite.eos.ncsu.edu/www-ergocenter-ncsu-edu/wp-content/uploads/sites/18/2016/06/Anthropometric-Detailed-Data-Tables.pdf), SOURCED):
+
+| | Small woman | Middle woman | Middle man | Tall man |
+| --- | --- | --- | --- | --- |
+| Bed window, 2.39 m | 0.58 m | 0.44 | 0.28 | 0.13 |
+| Bath window, 1.78 m | stands | stands | stands | stands |
+
+**Yes, it is needed.** Getting into that hang is the hard part: from lying on the sill the arms must let the whole body down about 1.5 m, wet, on a sill 137 mm deep, not a bar. Whoever slips there falls from 2 m or more. Half asleep, hurt, older or heavier people may not manage it. SAF-40 asks for a ladder above 1.0 m. Fire services name [lowering oneself from the sill](https://www.firescotland.gov.uk/at-home/in-an-emergency) only when there is no other choice (SOURCED). So **a missing ladder is not a dead end** for an able adult. With a ladder below, even a broken one, nobody may let go: they would fall onto it.
+
+### What stays unmet
+
+- **One jammed window:** 63 s at best by the rule's own window time, 3 too many.
+- **A person who needs help: 83 s at best.** Even a window that opened in no time would leave 73. No ladder solves that. **Proposal, for the owner to decide:** such a person does not sleep in the raised bed. **There is no other bed, so they could not sleep in the house at all.** The bed fire study sees it the same way.
+- **The bath:** no time worked out. Its sill is 940 mm above the floor; the code draft behind our rule asks 914 at most. A step of 30 mm or a lower sill (layout).
+
+## Setting up and carrying
+
+- **Before the first night, beds:** lay the plate, lift the ladder into the slots, hear two latches, put in two pins, **pull up hard at both rails,** pack the plate level, peg it. Climb it once by day. About 5 minutes a window (ASSUMED). The bath ladder: hooks, latches, pins, pull.
+- **Truck:** 23.1 kg for the two bed ladders, where the loading plan has 18.4. With the bath ladder **12 kg more.** That one is only 1.5 m long and may ride indoors or in the bed, not checked. With a 4,200 lb door sticker only 41 kg are free.
+- **House:** the interior list has 4 kg at each of these three windows, 12 in all. The ladders ride in the truck; plates, bars and sockets take 6.9.
+
+**The bath window counts as a way out** (coordinator, DEC-050): for somebody in the bath while the entrance or the battery burns. It is not one of the bed's two ways. The bed fire study looks again once the new plan is drawn.
+
+**One person alone (wish, not tried).** To lift are only about 7 kg: ladder and arms. Foot on its plate, walk it up rung by rung until it leans on the wall, then the pins drop into the plates from above at about 2.2 m. That asks for funnel mouths about 60 mm wide, and holds against lifting that snap shut by themselves and show a color from the ground. Until a trial shows it: two people.
+
+## Checks
+
+- Sums: `sim/ladders/results.csv`, `tests/test_ladders.py`.
+- **Review:** a separate reviewer found 12 faults, all acted on. The worst: nothing to hold on the first rungs, which the first draft praised; the ladder is 58 mm longer than drawn; the rails' bending without the person's overhang; a foot plate narrower than the ladder; a latch too weak; missed times not named. They recomputed the lean, sinking, wall plate and wind and found them right. ****A second reviewer** looked at the bath ladder, the times and the window latches: 10 findings, all acted on. The worst: a post on the ladder that would have tipped it; a ladder that private people may not get; people letting go above a ladder; a helped person counted without the helper; the last step at the bath too high. They recomputed the main sums and found them right. **The post on the wall and these last corrections were not reviewed again.**
+
+## Before anyone relies on it
+
+0. A seller who may sell it to us, or the fallback. Contacting anyone and buying need the owner's yes.
+1. One ladder and one mock-up of wall and window at full height, with a rescue line: from sill to third rung first, then the trials of SAF-40 in the dark, wet, one hand (PT-06).
+2. Pull test of the inserts, load test of the ladder at 60°.
+3. Maker: label at our angle, a piece of 1.5 m, rung spacing, holes in the rails for the arms.

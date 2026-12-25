@@ -9,9 +9,9 @@
 | Gate 1, requirements | State | Where | Missing |
 | --- | --- | --- | --- |
 | Requirement set, each testable | Exists | main, `requirements/` | 67 with pass limits, all still "Draft". Update in `gate3/rules-next`, not at GitHub yet |
-| Traceability matrix | Exists | `gate3/traceability` | 7 requirements have no test of any kind, 37 nothing designed or no file that names it |
+| Traceability matrix | Exists | `gate3/traceability` | Every requirement now has a test or a check written down; 13 have no numbered virtual test, 37 nothing designed or no file that names it |
 | Legal path | Exists | main, `reports/gate-1/legal-path.md` | NFPA 1192 and the electrical code unread; list of trucks by rating |
-| Budgets close, 10% weight margin | **Not met** | main; newest in `gate1/weight-gooseneck` | The chosen gooseneck is 1.2% over the limit in the middle estimate (frame not final, not reviewed). Power closes only with a smaller harvest |
+| Budgets close, 10% weight margin | **Not met** | main; newest in `gate1/weight-gooseneck` | Today, before the weight plan, the chosen gooseneck is 1.2% over the limit in the middle estimate (frame not final, not reviewed). Power closes only with a smaller harvest |
 | Hazard list | Exists | main, `safety/hazard-list.md` | All open |
 
 | Gate 2, concept | State | Where | Missing |

@@ -10,8 +10,8 @@
 4. **Cook every mushroom.** Eat only what you planted. Throw away a bag with green, black or pink growth, closed, outdoors.
 5. **Cook beans. Never leave cooked rice, oats, lentils or beans warm:** eat at once, or into the refrigerator in shallow boxes within 2 hours, 1 hour above 32 °C. Heating again does not remove the poison that forms in warm rice.
 6. **Hands washed 20 seconds** before picking, sowing or touching nutrient water. Anyone with vomiting or diarrhoea does not touch the garden until two days after it ends.
-7. **Wash all food under running drinking water,** no soap. Eat shoots and cut leaves the same day, or keep them at 4 °C or colder.
-8. **Nutrient water never touches what you eat.** Splashed leaves are thrown away.
+7. **Cook all food from the nutrient loops until three monthly water tests in a row are clean.** Pregnant women, small children, older people and anyone with a weak immune system cook it always. **Wash all food under running drinking water,** no soap. Eat shoots and cut leaves the same day, or keep them at 4 °C or colder.
+8. **Nutrient water never touches what you eat raw.** Splashed leaves are thrown away. **Radish, beet, carrot and the white end of green onions stand in it: cook them.**
 9. **No chlorine or bleach aboard,** because acid from the dosing machine turns it into poison gas (SAF-15).
 10. **If in doubt, throw it out,** and write it down.
 
@@ -20,7 +20,7 @@
 | Danger | Stops it | Check | If it fails |
 | --- | --- | --- | --- |
 | Germs in seed for shoots and sprouts | Seed sold for sprouting or shoots, tested, untreated, lot number kept | Lot number in the log | Throw away the lot and all trays from it |
-| Germs in water | Shoots, sprouts and seedlings: drinking water only. Loops: filter and UV lamp clean the water **going into** the dosing machine. **They do nothing for germs already in the 43 L of the loops: open** | UV lamp alarm; loop water tested; a loop emptied and washed after every crop change, ASSUMED | No raw food from that loop until it is cleaned and refilled |
+| Germs in water | Shoots, sprouts and seedlings: drinking water only. Loops: filter and UV lamp clean the water **going into** the dosing machine. **They do nothing for germs already in the 43 L of a loop.** Proposed in [loop hygiene](loop-hygiene.md), untested: one loop emptied and scrubbed every two weeks | UV lamp alarm; loop water tested for E. coli | No raw food from that loop until it is cleaned and refilled |
 | Germs in the drinking tank | **Open (M-16):** the water design cleans it with chlorine twice a year, and rule 9 forbids chlorine aboard. The peroxide cleaner is not tested | Settled before anyone drinks from it | Bottled water |
 | Cooked rice, lentils, beans, oats left warm (*Bacillus cereus*) | Cook what is eaten. Leftovers in the refrigerator within 2 hours, in boxes under 10 cm deep, 3 to 4 days at most, heated once to 74 °C (SOURCED, [Utah State](https://extension.usu.edu/answers/articles/how-long-can-cooked-rice-sit-out), [Western Australia](https://www.healthywa.wa.gov.au/Articles/S_T/Safe-cooling-of-cooked-rice)) | Time written on the box | Throw away; reheating does not help |
 | Caught water from the air | Garden loops only (SAF requirement), used within 24 h | Timer drain | Drain it |
@@ -29,7 +29,7 @@
 | Poisonous plant parts | Labels on every potato and tomato plant; tubers dark; potatoes stored dark and cool | Weekly look | Throw away; poison help line in the US 1-800-222-1222 |
 | Dosing chemicals in food | Loops only through the dosing machine; its outlet check stops acid or strong feed | pH 5.0 to 6.5, strength within 20% | Stop picking from the loop for a day, flush it |
 | Acid and salts on people | Goggles and gloves. 15 minutes of rinsing within 10 seconds' walk, or no acid aboard (SAF-15); a bottle is only for the way there | Before each refill | Rinse 15 minutes, get medical help |
-| Mushroom spores | Box closed, 5 Pa under the room (SAF-20), filtered to outdoors. **The fan keeps running, faster, while the door is open,** and stops only when the box is empty, wiped and shut. Never open the box while the backup heater runs: no exhaust fan may run with it (SAF-23, M-01 open). Bags changed with a fitted N95 mask, best outdoors | Fan and filter alarm; air samples (SAF-20) | Harvest stops, bags go outdoors closed, by someone in a mask |
+| Mushroom spores | Box closed, 5 Pa under the room (SAF-20), filtered to outdoors. Outlet at the rear far corner, x 4,420, 5 m of insulated duct that slopes outward, a flap that shuts by itself, a fan that still moves air against 50 Pa (climate thread). **The fan keeps running, faster, while the door is open,** and stops only when the box is empty, wiped and shut. How it is built and what happens when its fan stops: [mushroom-box.md](mushroom-box.md). Bags changed with a fitted N95 mask, best outdoors | Fan and filter alarm; air samples (SAF-20) | Harvest stops, bags go outdoors closed, by someone in a mask |
 | Mold on frames and walls | Humidity limits, gutter under the glass | Weekly look | Clean with peroxide, find the wet spot |
 | Pests | New plants stand apart for two weeks; insect screens; sticky cards | Weekly count | Soap spray, remove the plant; no other pesticide on food |
 | Metal or plastic in water | Food-grade tubs, hose and clay | Paper from the maker | Do not use the part |

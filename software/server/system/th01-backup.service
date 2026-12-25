@@ -1,0 +1,15 @@
+[Unit]
+Description=TH-01: nightly backup of the home server
+
+[Service]
+Type=oneshot
+# + : outside this unit's own walls, because it mounts the stick and may renew the certificate
+ExecStartPre=-+/opt/th01/th01-server nightly
+ExecStart=/usr/bin/python3 -B /opt/th01/server/backup.py make /srv/th01/home /srv/th01/backup /etc/th01/backup.key --stick /media/th01-stick
+Nice=15
+IOSchedulingClass=idle
+UMask=0077
+ProtectHome=yes
+PrivateTmp=yes
+PrivateNetwork=yes
+NoNewPrivileges=yes

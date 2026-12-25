@@ -339,7 +339,8 @@ TANKS = {"fresh": PARAMS["water"]["tank_fresh"]["value"], "grey": PARAMS["water"
 LATCHES = ("door", "bed_window", "lounge_window", "desk_window", "kitchen_window", "garden_vent", "panel_rack_a", "panel_rack_b", "drawers", "fridge", "doser_bay", "battery_hatch")
 STATES = {"jacks_up": "jacks up", "panels_in": "solar panels stowed", "screens_in": "outside screens in and locked", "shore_off": "shore cable off", "heater_cold": "backup heater off and cooled", "doser_empty": "dosing machine emptied and locked",
           "water_shut": "main valve shut and pump off", "breakaway_ok": "breakaway battery charged", "tyres_ok": "tyre pressures right"}
-BY_HAND = ("hitch locked, chains and breakaway cable on", "lights and brakes tried", "nobody and no animal inside", "cargo where the plan says, at most 100 kg on the deck over the truck", "chocks and tie-downs off, walked once round")
+BY_HAND = ("hitch locked, chains and breakaway cable on", "lights and brakes tried", "nobody and no animal inside", "cargo where the plan says, at most 100 kg on the deck over the truck", "chocks and tie-downs off, walked once round",
+           "highest forecast gust of the whole trip 10 m/s (22 mph) or less, looked up today", "house level within half a degree while weighed", "both parts of every waste tank looked at and empty")
 CELLS = ("load_left_front", "load_left_rear", "load_right_front", "load_right_rear")
 
 

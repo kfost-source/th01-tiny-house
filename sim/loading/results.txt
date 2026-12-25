@@ -1,0 +1,57 @@
+Made by loading.py from plan.yaml. CALCULATED from ASSUMED and SOURCED sizes.
+
+TRUCK
+faults in the plan: none
+NO PLACE YET: house anchors at their real length: 48 inch is 1,220 mm, 60 inch 1,520; the place drawn for them is 850
+NO PLACE YET: push pole of the pull test and the long bar of the battery driver: sizes not known, weight counted
+  table, folded, on the wheel: 11 kg, top 315 of 427 mm allowed, 112 spare
+  spare wheel of the house and its carrier: 44 kg, top 235 of 427 mm allowed, 192 spare
+  closed box A, on the table: 21 kg, top 410 of 427 mm allowed, 17 spare
+  closed box B, with 8 L of water: 45 kg, top 400 of 451 mm allowed, 51 spare
+  closed box C, the two seats: 15 kg, top 235 of 442 mm allowed, 207 spare
+  closed box D, on box C: 17 kg, top 410 of 442 mm allowed, 32 spare
+  neck prop, folded: 10.9 kg, top 200 of 511 mm allowed, 311 spare
+  shore cord and surge guard: 7.5 kg, top 200 of 528 mm allowed, 328 spare
+  closed box E, on prop and cord: 17 kg, top 400 of 512 mm allowed, 112 spare
+  closed box F, by the tailgate: 12.5 kg, top 300 of 446 mm allowed, 146 spare
+  ground panel anchors, on the wheel box: 8 kg, top 380 of 491 mm allowed, 111 spare
+  six house anchors, strap gear, battery driver: 77 kg, top 380 of 439 mm allowed, 59 spare
+  six side plates of the anchors, on edge: 18 kg, top 460 of 508 mm allowed, 48 spare
+  pads and small parts of the test tripod, on box E: 8.9 kg, top 490 of 507 mm allowed, 17 spare
+  closed box G, hoist, scale and tools of the pull test: 17 kg, top 400 of 496 mm allowed, 96 spare
+  four pads, on edge: 6.7 kg, top 305 of 472 mm allowed, 167 spare
+  four chocks, two and two, on the ramps: 16.4 kg, top 410 of 427 mm allowed, 17 spare
+  jack, wheel wrench, torque wrench: 10 kg, top 250 of 462 mm allowed, 212 spare
+  two levelling ramps: 6 kg, top 100 of 429 mm allowed, 329 spare
+  two blankets, head plate and chain of the pull test, in a bag: 7.5 kg, top 350 of 462 mm allowed, 112 spare
+lowest limit anywhere in the bed: 426 mm above its floor
+in the bed 376.4 kg, in the cab 54.0 kg, covers, straps, roof 58.0 kg, together 488 kg = 1077 lb
+with people and hitch kit 698 kg; a door sticker of 1950 kg then leaves 1252 kg = 2759 lb for the hitch load
+to hold the bed's load at 0.8 g forward: 3.0 kN in all, 0.5 g sideways 1.8, 3 g upward 11.1 kN
+to hold it by SAF-08, 1.5 on yield at 3 g with one fixing open: 16.6 kN upward
+behind people: soft things only, 54 kg; in a crash of 20 g one bag of 7 kg pulls 1.4 kN
+on the rack over the cab: 50.0 kg with the rack
+spare wheel standing upright at the bed's front: nose within 75 mm from 48 degrees of turn, touches from 52; full-lock circles of 55 and 60 ft hold 65 and 53 degrees
+
+TRUCK'S REAR AXLE
+added to the empty axle: 3784 lb with each thing in its place, 4007 with the whole load counted on it; a full tank presses 195 lb (gas) or 226 (diesel) on it
+Ford F-350 gas: left 566 lb; 371 if the published empty weight leaves the fuel out; 343 with the whole load on the axle
+Ford F-350 diesel (guess): left 396 lb; 169 if the published empty weight leaves the fuel out; 173 with the whole load on the axle
+Chevrolet 3500 HD gas: left 548 lb; 353 if the published empty weight leaves the fuel out; 325 with the whole load on the axle
+Ram 3500 gas: left 310 lb; 115 if the published empty weight leaves the fuel out; 87 with the whole load on the axle
+Ram 3500 diesel: left 223 lb; -4 if the published empty weight leaves the fuel out; 0 with the whole load on the axle
+
+HOUSE
+stays: 150 kg, of it within a metre of the rear wall 55 (was 130, limit 134), above 0.9 m 5, over the truck 0
+middle of it 2876 mm from the front wall, axles at 3370
+its part of the hitch load +13 kg; the older plan of 270 kg +17
+garden water 33 kg on board, not in these sums, +9 kg on the hitch
+
+LADDER ARM
+worse side 2335 N, arm of 15 x 60 mm, aluminium 2.3 kg a pair, steel 6.8
+hanging free: 138 N/mm2, aluminium 1.7 times to yield
+hanging free in side wind: 277 N/mm2, aluminium 0.9 times to yield
+resting on the wall 650 mm lower: 47 N/mm2, aluminium 5.1 times to yield
+the same in side wind, foot tied: 79 N/mm2, aluminium 3.0 times to yield
+the same in side wind, foot not tied: 115 N/mm2, aluminium 2.1 times to yield
+worst case at rest on the wall: 4157 N on one arm, pushes 2.2 kN on the wall, the socket pulls 6.0 kN out; in a 40 mm hook at least 19 kN of local force; pin 74 N/mm2, 1.6 times

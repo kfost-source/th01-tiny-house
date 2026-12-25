@@ -1,0 +1,84 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# What runs in the house without garden lamps, plants and garden pumps, and what real products would change.
+# S = read in a data sheet, page or our own file named in reports/gate-2/daily-power.md, A = ASSUMED.
+# w: watts at the machine; h: hours a day; bus: the way from the battery (efficiency below).
+bus: {24 V: 0.89, 48 V: 1.0, 120 V: 0.93}        # S  electronics/power/system.yaml, gate1/solar-safety
+cities: [Denver, Minneapolis, Seattle, Phoenix, Atlanta]
+
+climate_kwh:         # S  electrical's yearly average, in words, SIMULATED, not reviewed; at the machine
+  Denver:      {heat: 1.3, cool: 1.2, dry: 0.0, frost: 0.1}
+  Minneapolis: {heat: 2.4, cool: 0.9, dry: 0.5, frost: 0.3}
+  Seattle:     {heat: 0.7, cool: 0.4, dry: 0.6, frost: 0.0}
+  Phoenix:     {heat: 0.0, cool: 4.1, dry: 0.0, frost: 0.0}
+  Atlanta:     {heat: 0.4, cool: 1.7, dry: 1.0, frost: 0.0}
+roof_kwh:   {Denver: 9.9, Minneapolis: 7.7, Seattle: 7.3, Phoenix: 11.8, Atlanta: 9.1}      # S  same source
+yearly_sum: {hot water: 1.7, automation: 1.2, cooking: 1.2, room devices: 0.8, refrigerator: 0.6, fans: 0.7, losses: 0.8}   # S  same source, Denver
+
+battery_way: 0.96     # S  2% lost on the way in and 2% on the way out, electronics/power/size.py
+
+loads:               # today; S = system.yaml of electronics/power (itself mostly ASSUMED). half: the share on battery half A
+  hot water:              {kwh: 1.7, bus: 120 V, a: 1, owner: plumbing}
+  cooking:                {kwh: 1.2, bus: 120 V, a: 0}
+  refrigerator:           {w: 29, h: 24, bus: 24 V, a: 0}
+  air exchanger:          {w: 30, h: 24, bus: 120 V, a: 1}
+  bed fan:                {w: 5, h: 24, bus: 24 V, a: 0, keep: true}
+  other small fans:       {kwh: 0.13, bus: 24 V, a: 0.5}
+  water valves held open: {w: 28, h: 24, bus: 24 V, a: 1}
+  dish and server:        {w: 45, h: 24, bus: 24 V, a: 1}
+  lights and chargers:    {kwh: 0.5, bus: 24 V, a: 0.5}
+  small controllers:      {w: 22, h: 24, bus: 24 V, a: 0.5, owner: controls}
+  alarms, sensors, escape lights: {w: 25.5, h: 24, bus: 24 V, a: 0.66, keep: true}      # 3.5 + 8 (all on A) + 6 + 8
+  drinking pump:          {w: 5, h: 24, bus: 24 V, a: 1}
+  contactor coils:        {w: 16, h: 24, bus: 48 V, a: 0.5}
+  standby of packs and converters: {w: 15, h: 24, bus: 48 V, a: 0.5}
+  inverters idle:         {w: 22, h: 24, bus: 48 V, a: 0.5}
+climate_a: {heat: 1, cool: 0.5, dry: 0, frost: 0.5}    # S  size.py: rooms' unit on A, dryer on B
+not_counted: {router: {w: [1.3, 12]}, solar controllers at rest: {w: [5.5, 8]}}       # S network study and RUT241 page; S one maker's staff in a forum, 2.75 to 4 W each, two of them
+
+better_guess:        # today's figure looks too high. Nothing is bought, nothing is saved
+  Dish draws 25 W, not 42: {line: dish and server, after: {w: 28.1, h: 24}}      # S  low end of the maker's 25 to 40, owners measure about 20; server 3.1 W
+  Cooking for two takes 0.9: {line: cooking, after: {kwh: 0.9}}                  # A  see the report
+
+changes:             # in this order, each on top of the better guess and the ones before; kg and usd are EXTRA against today's design
+  Water valves that hold with little power:
+    line: water valves held open
+    after: {w: 7.3, h: 24}     # main valve 1.3 W (S, Belimo TFB24), three quick valves at 2 W (S for one coil of this kind, Burkert; the two hot ones need another valve, not found yet)
+    kg: 0.5                    # A  against the valves of today
+    usd: 760                   # S  216 + 3 x GBP 137, at 1.33 A
+    state: plumbing agrees, with conditions
+  Dish off for 8 hours at night:
+    line: dish and server
+    after: {kwh: 0.474}        # 25 W x 16 h + 3.1 W x 24 h
+    kg: 0.1
+    usd: 30                    # A  a switched 24 V output and a timer. The router with the phone network is already planned
+    state: buyable
+  Refrigerator Dometic NRX 80E:
+    line: refrigerator
+    after: {kwh: 0.37}         # A  between the sister model's 0.30 at 25 C standing free and 0.47 at 32 C built in
+    kg: -12                    # S  18.0 kg against 30
+    usd: 940                   # S  whole price; the planned one is sold out and has no price
+    state: buyable
+  Pressure cooker beside the hob:
+    line: cooking
+    after: {kwh: 0.7}          # A  0.03 kWh less per person and meal (S), six meals a day
+    kg: 3.7                    # S  8.2 lb
+    usd: 108                   # S
+    state: buyable
+  Inverter B off when nothing needs it:
+    line: inverters idle
+    after: {kwh: 0.33}         # A on 24 h, B on 6 h a day (A; more in hot and damp places), 11 W each (S)
+    kg: 0
+    usd: 30                    # A  a relay on the maker's remote on/off terminals
+    state: electrical decides
+  Battery contactors that hold at 2 W:
+    line: contactor coils
+    after: {w: 12, h: 24}      # 2 battery + 4 solar, 2 W each (S)
+    kg: 0
+    usd: 0                     # A  same class of part
+    state: electrical decides
+  Air exchanger RenewAire EV Premium S:
+    line: air exchanger
+    after: {w: 16, h: 24}      # A  between 13 W at 28 CFM and 28 W at 51 CFM (S); 32 CFM needed, with easy ducts; more with a silencer. Preheater in frost not in here: up to 435 W, 78 kWh a year in Minneapolis
+    kg: 0.5                    # S  14.5 kg against 14
+    usd: 1106                  # S  whole price; the planned one is no longer made
+    state: buyable

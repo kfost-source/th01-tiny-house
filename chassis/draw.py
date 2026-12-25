@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Plan and side view of the chassis with the boxes it carries. Run:  python chassis/draw.py     writes chassis/chassis.png"""
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt

@@ -117,7 +117,7 @@ travel:
   wheel_max_kg: 1551     # SOURCED in DEC-018 for the load range E tyre
   hitch_kit_kg: 60
   truck_cargo_kg: 350    # rides in the truck by the loading plan (DEC-040, reports/gate-4/loading-plan.md), provisional; comes off the door sticker on top of people and extras
-  tank_l: {fresh: 8, grey: 3, waste: 3, garden: 26}   # most each probe may show on the road. Provisional: 8 L of drinking water, 5 and 3 L in the front and rear part of a waste tank; one probe a tank, so the stricter 3 counts here (SAF-48). Garden 25 L (DEC-040) and 1 for the probe, ASSUMED
+  tank_l: {fresh: 8, grey: 3, waste: 3, garden: 25}   # most each probe may show on the road. Provisional: 8 L of drinking water, 5 and 3 L in the front and rear part of a waste tank; one probe a tank, so the stricter 3 counts here (SAF-48). Garden 25 L (DEC-040): pump down to 24 for the probe's error
   confirm_s: 7200        # what a person confirmed by hand counts for this long while parked
   weigh_disagree: 0.015  # share of the cap, load cells against the last scale ticket plus the tanks
   top_km_h: 88           # sway study: a true 18% on the hitch at least, 18.8% shown; 105 km/h is not supported at all
