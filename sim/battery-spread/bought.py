@@ -22,14 +22,14 @@ def order(n, first):
     return sorted(range(n), key=lambda i: (abs(i // 2 - first // 2) + abs(i % 2 - first % 2), i))
 
 
-def fire(cells, step, heat="high", board=None, first=0, name="roypow", dt=1.0, burnt=0.0, stays=None, **change):
+def fire(cells, step, heat="high", board=None, first=0, name="roypow", dt=1.0, burnt=0.0, stays=None, floor=None, **change):
     """Forced: so many cells fail, one every `step` seconds. Whether they do is cell_spread.py's question; here only what follows. Hottest value of each part, C.
-    stays: share of the hot gas's heat left in the lid. burnt: share of the gas that burns in the case and heats its lid. change: other values for the tray."""
-    m = M[name]; c = S.I["cells"][m["cell"]]; k, g, t, f, o = M["case"], M["gas"], dict(M["tray"], **change), M["floor"], M["other"]; n = m["cells"]; board = f["board_mm"] if board is None else board
+    stays: share of the hot gas's heat left in the lid. burnt: share of the gas that burns in the case and heats its lid. change: other values for the tray; floor: for what lies above."""
+    m = M[name]; c = S.I["cells"][m["cell"]]; k, g, t, f, o = M["case"], M["gas"], dict(M["tray"], **change), dict(M["floor"], **(floor or {})), M["other"]; n = m["cells"]; board = f["board_mm"] if board is None else board
     L, W, H = m["size"]; T = np.full(n, float(M["start"])); lid = side = tray = other = float(M["start"]); Cc = c["kg"] * CP; Cl = m["case_kg"] * k["lid_share"] * k["cp"]; Cs = m["case_kg"] * k["cp"] - Cl
     Ct = t["kg"] * t["cp"]; Co = m["kg"] * 1000; face = c["w"] * c["h"]; foot = c["t"] * c["w"]; top = foot; out = M["outside"]
     ks = S.I["between"]["aerogel"]; when = {i: j * step for j, i in enumerate(order(n, first)[:cells])}; put = {i: 0.0 for i in when}
-    Q = S.I["heat"][heat] * c["kg"] * 1000; blow = g["gone"] * c["kg"] * g["cp"] * g["over"] * 1000 * (stays or g["lid"]) + burnt * M["gas_litres_per_ah"]["usual"] * c["ah"] * g["kj_per_l"] * 1000; best = {}; under = floor = float(M["start"]); Rboard = board / 1000 / f["board_k"]; Cb = max(board, 1) / 1000 * 800 * 1000 * L * W
+    Q = S.I["heat"][heat] * c["kg"] * 1000; blow = g["gone"] * c["kg"] * g["cp"] * g["over"] * 1000 * (stays or g["lid"]) + burnt * M["gas_litres_per_ah"]["usual"] * c["ah"] * g["kj_per_l"] * 1000; best = {}; under = above = float(M["start"]); Rboard = board / 1000 / f["board_k"]; Cb = max(board, 1) / 1000 * f.get("board_rho", 800) * 1000 * L * W
     pairs = [(i, i + 2, face, 1) for i in range(n - 2)] + [(i, i + 1, c["t"] * c["h"], 0) for i in range(0, n, 2)]
     for s in range(int(M["hours"] * 3600 / dt)):
         now = s * dt; q = np.zeros(n); ql = qs = qt = qo = 0.0
@@ -49,12 +49,12 @@ def fire(cells, step, heat="high", board=None, first=0, name="roypow", dt=1.0, b
         x = gap(f["gap_mm"], lid, under) * L * W * (lid - under); ql -= x; qb = x
         x = gap(o["gap_mm"], tray, other) * o["area"] * (tray - other); qt -= x; qo += x
         qt -= t["under_w_m2k"] * L * W * 1.2 * (tray - out); qo -= 5.0 * (2 * L * W * .5) * (other - max(out, M["start"]))
-        Uf = f["foam_k"] / (f["foam_mm"] / 1000)
-        if board: x = (under - floor) / Rboard * L * W; dead = Uf * L * W * (floor - f["room"]); under += (qb - x) * dt / (Cb / 2); floor += (x - dead) * dt / (Cb / 2)
-        else: under += (qb - Uf * L * W * (under - f["room"])) * dt / (4000 * L * W); floor = under
+        Uf = f.get("back") or f["foam_k"] / (f["foam_mm"] / 1000)
+        if board: x = (under - above) / Rboard * L * W; dead = Uf * L * W * (above - f["room"]); under += (qb - x) * dt / (Cb / 2); above += (x - dead) * dt / (Cb / 2)
+        else: under += (qb - Uf * L * W * (under - f["room"])) * dt / (4000 * L * W); above = under
         T += q * dt / Cc; lid += ql * dt / Cl; side += qs * dt / Cs; tray += qt * dt / Ct; other += qo * dt / Co
         rest = [T[i] for i in range(n) if i not in when]
-        for key, v in (("rest", max(rest) if rest else None), ("lid", lid), ("case", side), ("tray", tray), ("board", under), ("floor", floor), ("other", other)):
+        for key, v in (("rest", max(rest) if rest else None), ("lid", lid), ("case", side), ("tray", tray), ("board", under), ("floor", above), ("other", other)):
             if key == "floor" and v >= M["marks"]["foam"]: best.setdefault("foam after", (now / 60, now / 3600))
             if v is not None and v > best.get(key, (-1, 0))[0]: best[key] = (float(v), now / 3600)
     return best
@@ -89,6 +89,21 @@ def small(k, heat, corner=False, others=0, hours=2):
     finally: S.I["round"].clear(); S.I["round"].update(keep)
 
 
+def open_frame(cells, step, tray=None, **k):
+    """The same module in the open frame, fire floor 6 mm over its lid. One lump a side is too rough for the fire floor's cold side: use barrier() for that."""
+    p = M["open"]; return fire(cells, step, floor=p["floor"], **dict(p["tray"], **(tray or {})), **k)
+
+
+def flame():
+    """Hand sum: minutes until the near face of the cells behind the long side of the other battery reaches its valves' heat, if burning gas reaches it. Thick wall heated evenly, or the whole cell warm, whichever comes later in heat; case not counted."""
+    p = M["open"]["flame"]; c = S.I["cells"]["280 Ah"]; k = p["k_near"]; rho = c["kg"] / (c["t"] * c["w"] * c["h"]); a = k / rho / S.I["cp"]; d = c["w"]; rise = M["marks"]["valve"] - M["start"]; out = {}
+    for q in p["kw_m2"]:
+        t = 0                                                   # face of a slab with a dry back: q d / k (Fo + 1/3) once warm through, 2 q sqrt(a t / pi) / k before
+        while max(0, q * 1000 / k * (d * (a * t / d ** 2 + 1 / 3) if a * t / d ** 2 > .25 else 2 * math.sqrt(a * t / math.pi))) < rise: t += 1
+        out[q] = t / 60
+    return out
+
+
 def report():
     o = ["A bought module in our floor tray. Lumps of heat, inside of the case ASSUMED. SIMULATED, sim/battery-spread/bought.py. Degrees C, hottest value and after how many hours.", "", "RoyPow size, 16 cells of 280 Ah, high heat, 25 mm of fire board under the floor"]
     names = dict(rest="hottest cell that did not fail itself", lid="lid", case="rest of case", tray="tray", board="fire board, underside", floor="above the board, at the floor's foam", other="module beside it")
@@ -104,6 +119,10 @@ def report():
     for n, c, step, k in (("one cell, 30% of the gas heat stays", 1, 0, {}), ("one cell, all of it stays because there is no outlet", 1, 0, dict(stays=1.0)), ("all 16 fast, 30% stays", 16, 60, {}), ("all 16 fast, all stays", 16, 60, dict(stays=1.0)), ("all 16 fast, all stays, still air under the tray", 16, 60, dict(stays=1.0, under_w_m2k=3)),
                        ("one cell, all stays and a fifth of the gas burns in the case", 1, 0, dict(stays=1.0, burnt=.2)), ("one cell, all stays and half burns", 1, 0, dict(stays=1.0, burnt=.5)), ("all 16 fast, all stays, a fifth burns, still air", 16, 60, dict(stays=1.0, burnt=.2, under_w_m2k=3))):
         b = fire(c, step, name="ept", **k); o.append(f"  {n}: lid {b['lid'][0]:.0f}, tray {b['tray'][0]:.0f}, floor foam behind 25 mm of plain board {b['floor'][0]:.0f}" + (f" (75 after {b['foam after'][0]:.0f} min)" if "foam after" in b else "") + f", other module {b['other'][0]:.0f}")
+    o += ["", "The open frame as drawn, RoyPow size: lid, frame and tubes, underside of the fire floor. How its cold side warms: the barrier's own table below, which counts 800 and 1,000 C on that underside"]
+    for n, c, step, k in (("one cell", 1, 0, {}), ("one cell, a fifth of the gas burns in the case", 1, 0, dict(burnt=.2)), ("all 16 fast", 16, 60, {}), ("all 16 fast, a fifth burns, still air", 16, 60, dict(burnt=.2, tray=dict(under_w_m2k=3))), ("all 16 at once", 16, 0, {}), ("all 16 fast, half the gas burns", 16, 60, dict(burnt=.5)), ("all 16, one every 10 s, a fifth burns", 16, 10, dict(burnt=.2)), ("EPT, all 16 fast, all stays, a fifth burns, still air", 16, 60, dict(name="ept", stays=1.0, burnt=.2, tray=dict(under_w_m2k=3)))):
+        b = open_frame(c, step, **k); o.append(f"  {n}: {b['lid'][0]:.0f}, {b['tray'][0]:.0f}, {b['board'][0]:.0f}")
+    o.append("  flame on the other battery, near face of its cells at 140: " + ", ".join(f"{k} kW/m2 {v:.1f} min" for k, v in flame().items()))
     m, t, h = barrier(); o += ["", f"Barrier under the floor: {t:.0f} mm, {m:.1f} kg/m2, cold side after 30 and 60 min, with open air above (without)"]
     for x, v in h.items(): o.append(f"  {dict(shell='800 C at once', jet='1,000 C at once', furnace='furnace curve')[x]}: {v[0]:.0f} ({v[1]:.0f}), {v[2]:.0f} ({v[3]:.0f})")
     o.append("  hotter by, K, steady: stainless M5 screw through it, plain steel screw, 2 mm joint in one board only, 2 mm slit through both")

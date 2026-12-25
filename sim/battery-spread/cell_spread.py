@@ -26,7 +26,7 @@ def layer(kind, mm, worn=1.0):
     return lambda a, c: np.full_like(a, b[kind] / d)
 
 
-def run(cell, n, between, heat, first=(0,), heater=0.0, start=None, base=True, air=None, react=None, hours=None, lid=0.0, extra=0.0, weak=(), kx=None, dt=0.5, plate_m=None, stop_all=True, pad=None, loss=1.0):
+def run(cell, n, between, heat, first=(0,), heater=0.0, start=None, base=True, air=None, react=None, hours=None, lid=0.0, extra=0.0, weak=(), kx=None, dt=0.5, plate_m=None, stop_all=True, plate=None, pad=None, loss=1.0):
     """first: cells that fail at time 0 from inside (heater = 0), or, with a heater in W on the outer face of cell 0, none.
     lid: kJ of hot gas put on the top of each cell next to a failed one. extra: kJ put into each cell next to a failed one by a shared wire. weak: joints (0 = between cells 0 and 1) left bare. loss: share of the heat losses to the surroundings.
     Returns times at which each cell ran away (None: it did not), the hottest mean, the hottest face and the last temperature of each."""
@@ -34,7 +34,7 @@ def run(cell, n, between, heat, first=(0,), heater=0.0, start=None, base=True, a
     rho = c["kg"] / (c["t"] * c["w"] * c["h"]); dx = c["t"] / NX; dz = c["h"] / NZ; C = c["kg"] * cp / NX / NZ
     T = np.full((n, NX, NZ), float(T0)); left = np.ones_like(T); amb = T0
     gx = kx * c["w"] * dz / dx; gz = I["kz"] * c["w"] * dx / dz; face = c["w"] * dz; ghalf = 2 * kx * face / dx
-    p = I["plate"]; pm = plate_m or p["m"]; P = np.full(n, float(T0)); pitch = c["t"] + .003
+    p = dict(I["plate"], **(plate or {})); pm = plate_m or p["m"]; P = np.full(n, float(T0)); pitch = c["t"] + .003
     Cp = p["rho"] * p["cp"] * pm * c["w"] * pitch; gp = p["k"] * pm * c["w"] / pitch
     gb = 1 / (pad or I["base"]["pad_m"] / I["base"]["pad_k"]) * c["w"] * dx
     A, B1 = 1 / 60, math.log(50) / (1 / (r["T1"] + 273.15) - 1 / (r["T2"] + 273.15)); rise = heat * 1000 / cp
@@ -178,7 +178,13 @@ def tail(row):
         o.append(f"    usual heat, 45: {say(row('280 Ah', air=dict.fromkeys(('h_under', 'h_side', 'h_top'), u)))}")
     o += [f"  no insulation, moving air, {s}, high heat: {say(row('280 Ah', heat='high', start=s))}" for s in I["bare_start"]]
     u = dict.fromkeys(("h_under", "h_side", "h_top"), 1.5); o += [f"  fire board, 45, high heat, aluminium {mm} mm under all cells: {say(row('280 Ah', heat='high', air=u, plate_m=mm / 1000))}" for mm in I["wrapped_plates_mm"]]
-    r = I["round"]; o += ["", "7. Round cells of 15 Ah, 6 mm of foam, six neighbours, no metal floor counted; hottest neighbour"]
+    o += ["", "7. The open frame as drawn, 280 Ah, 3 mm, end cell, by warmth at the start; under the cells only the maker's thin steel case"]
+    st = dict(plate=I["steel_case"], plate_m=I["steel_case"]["m"])
+    for n, a in I["open_frame"].items():
+        o += [f"  {n}, {s}, high heat: {say(row('280 Ah', heat='high', air=a, start=s, **st))}" for s in I["open_start"]] + [f"    usual heat, 45: {say(row('280 Ah', air=a, **st))}"]
+        o += [f"    high heat, 25, 5% of the hot gas on the neighbours: {say(row('280 Ah', heat='high', air=a, start=25, lid_share=.05, **st))}", f"    high heat, 25, one narrow side of the cells cooled instead of two: {say(row('280 Ah', heat='high', air=dict(a, h_side=a['h_side'] / 2), start=25, **st))}",
+              f"    high heat, 45, if the maker has 6 mm of aluminium under all cells: {say(row('280 Ah', heat='high', air=a))}"]
+    r = I["round"]; o += ["", "8. Round cells of 15 Ah, 6 mm of foam, six neighbours, no metal floor counted; hottest neighbour"]
     for n, k in (("usual", dict()), ("high heat, worn foam", dict(heat="high", worn=1)), ("the same, corner cell", dict(heat="high", worn=1, corner=True)), ("corner, and its 17 parallel cells empty a tenth of themselves into it", dict(heat="high", worn=1, corner=True, fed_kj=17 * r["ah"] * 3.2 * 3.6 / 10))):
         w = k.pop("worn", 0); o.append(f"  {n}: {rounds(r['k'][w], **k):.0f}")
     return o

@@ -51,3 +51,8 @@ def test_output_and_report_agree():
 def test_wrapped_tray_loses_the_margin():
     u = lambda v: dict.fromkeys(("h_under", "h_side", "h_top"), v); more = lambda **k: S.count(S.row("280 Ah", heat="high", air=u(1.5), **k)) > 1
     assert more() and not more(start=40) and not more(plate_m=.012) and "**40 °C, barely;** at 45 all go" in TEXT
+
+
+def test_open_frame_without_a_plate_under_the_cells():
+    a, c = S.I["open_frame"]["still air"], S.I["steel_case"]; assert S.count(S.row("280 Ah", heat="high", air=a, start=25, plate=c, plate_m=c["m"])) > 1
+    f = M.flame(); assert f[25] > f[50] > f[100] and f"about {f[25]:.0f} minutes at 25 kW/m²" in TEXT and M.open_frame(16, 60, burnt=.5)["board"][0] > 1000

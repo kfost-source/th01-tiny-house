@@ -8,7 +8,7 @@
 
 **Expect most reports to end at "whole module".** An ordinary report is about the maker's setup, not our tray, so line 14 will probably need a test of our own arrangement. We have read no such report yet.
 
-**How to use it:** a person reads the whole report with its appendices and writes the page number beside every line. "Passed" on a certificate or data sheet fills in no line.
+**How to use it:** a person reads the whole report with its appendices and writes the page number beside every line. "Passed" on a certificate or data sheet fills in no line. **IEC 62619 test 7.3.3** passes when no fire comes out of the battery ([summary](https://publications.jrc.ec.europa.eu/repository/bitstream/JRC135870/JRC135870_01.pdf), table 7); it does not count cells, so it never fills in line 6 by itself.
 
 | | Pass | Not enough | Stop |
 | --- | --- | --- | --- |
@@ -51,6 +51,6 @@ These need a test of our own arrangement or a fire engineer's written judgment. 
 3. How many cells ran away in each run, and how was that checked? How hot did the cells beside it get, and at what temperature does this cell's valve open?
 4. How many litres of which gas, how fast at its strongest, and how many grams of hydrogen fluoride, measured how? Did the gas burn, or was it kept from burning?
 5. Where does the gas leave the case? Was a pipe fitted, and which back pressure is allowed?
-6. How hot did the case get, where, and for how long was it watched? Was a fan, cooling fluid or extinguisher running? Was a second module connected?
+6. How hot did the case get, where, and for how long was it watched? Was a fan, cooling fluid or extinguisher running, and is there a result without it? Was a second module connected?
 7. May the module lie flat in a closed, ventilated tray under a floor, be towed on roads, and run alone at 48 V? In writing, please.
 8. Has it been tested with two cells failing at once, crushed, in salt water, or with aged cells? What happened?

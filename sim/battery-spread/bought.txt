@@ -77,6 +77,17 @@ EPT Svenner size, same cells assumed, 102 kg, no gas outlet
   one cell, all stays and half burns: lid 786, tray 67, floor foam behind 25 mm of plain board 139 (75 after 6 min), other module 48
   all 16 fast, all stays, a fifth burns, still air: lid 1079, tray 510, floor foam behind 25 mm of plain board 518 (75 after 4 min), other module 234
 
+The open frame as drawn, RoyPow size: lid, frame and tubes, underside of the fire floor. How its cold side warms: the barrier's own table below, which counts 800 and 1,000 C on that underside
+  one cell: 134, 57, 98
+  one cell, a fifth of the gas burns in the case: 283, 58, 168
+  all 16 fast: 627, 323, 610
+  all 16 fast, a fifth burns, still air: 923, 416, 919
+  all 16 at once: 947, 324, 650
+  all 16 fast, half the gas burns: 1150, 464, 1147
+  all 16, one every 10 s, a fifth burns: 1403, 379, 1392
+  EPT, all 16 fast, all stays, a fifth burns, still air: 1101, 485, 1098
+  flame on the other battery, near face of its cells at 140: 25 kW/m2 10.9 min, 50 kW/m2 2.7 min, 100 kW/m2 0.7 min
+
 Barrier under the floor: 41 mm, 19.1 kg/m2, cold side after 30 and 60 min, with open air above (without)
   800 C at once: 48 (52), 76 (156)
   1,000 C at once: 52 (60), 91 (207)

@@ -121,15 +121,22 @@
 - **What decides:** hydrogen fluoride at the bed windows in wind from the rear, 2.5 to 6 times the danger mark scaled to five minutes. CALCULATED with a rough rule, yields SOURCED. Two things could change it: an alarm some three minutes before the first gas, or a pack whose own gas outlet is piped above the roof. Neither is shown for any unit.
 - **No product fits yet:** too wide, or salt spray forbidden. A battery fire in two standing units: about 1 in 10,000 a year or more.
 - **Files:** `reports/gate-3/battery-on-board.md`, `wall-battery-places.md`, `sim/fire/on_board.py`, `side_door.py`, `tests/test_battery_on_board.py`. **Next:** one mock-up test with gas and poison measured at the ways out; the full test reports from makers, once contact is allowed.
+## Second reading of the sway study (2026-12-25)
+
+- **Three hitch shares for one house (18.2, 19.9, 20.7%):** plan version 3 puts 818 kg of frame in the middle of the floor; the trailer's parts list has 411 there and the rest ahead. With the parts in place about 20 to 21%. **Don't move the axles back because of the 18.2%:** the front case would pass 1,225 kg.
+- **Also found:** the balance rule fails for added parts, leftover water has no reserve, three wind rows have almost none in bends.
+- **Unproven:** hand sums, not checked by a second person; the trailer's present list was not available. **Next:** one shared weight list with the frame in parts. File: `reports/gate-2/sway-second-reading.md`.
+
 ## One failed battery cell in a bought floor module (2026-12-25)
 
 - **Result, on paper:** two modules have ship approval with a test for "no propagation between cells" (RoyPow 14.3 kWh; EPTechnologies' ship version, not its 48 V version). Our simulation gives 280 Ah cells no margin. Plan for a whole module lost, and do not count on the second one.
 - **Small round cells** (Expion360 Edge): with copper bars between them a published test lost all ten; plan for one whole battery lost.
 - **Floor barrier, provisional:** 41 mm, 19.1 kg/m², 20 mm of open air above; 48 to 60 °C after 30 minutes by hand sum. No screw through it; upper skin plain steel, joints staggered and gas-tight.
-- **The gap above the barrier** needs mesh and a strip that swells shut at the edges. The floor is not shown to stand a 60 minute tyre fire. Tray figures are for the old closed tray; the open frame is not drawn or run.
+- **The gap above the barrier** needs mesh and a strip that swells shut at the edges. The floor is not shown to stand a 60 minute tyre fire. **Open frame as drawn (gate2/floor-pack 32eeccb), read and run:** in still air one failed big cell takes others even from 25 °C in the hard case; no minutes can be promised for the house floor until rails and the gap between the halves are counted.
 - **A tray wrapped in fire board or foam loses the margin:** in the hard case one failed cell takes the row from 45 °C at the start (fire board) or 40 °C (thick foam).
 - **The day a maker's test report arrives:** `reports/gate-3/battery-test-report-check.md`, 14 points with pass, not enough, stop. Gas path, barrier and way out stay sized for a whole module even if all pass.
-- **Unproven:** everything by test. No test report of any module was read. Two separate reviews, 20 findings, acted on; the wrapped tray and the last corrections not reviewed again.
+- **MG RS230 (first candidate):** its test IEC 62619 7.3.3 passes on "no fire outside", not on cells lost, and a fluid may have helped. Plan for a whole module stays.
+- **Unproven:** everything by test. No test report of any module was read. Three separate reviews, 28 findings, acted on; the last corrections not reviewed again.
 - **Files:** `reports/gate-3/battery-spread.md`, `sim/battery-spread/`, `tests/test_battery_spread.py`, on branch `gate3/battery-spread`, still to be copied to the owner's computer. **Next:** the maker's test report, once contact is allowed.
 
 ## Escape ladders at the bed windows and the bath window (2026-12-25)

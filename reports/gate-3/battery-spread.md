@@ -8,7 +8,7 @@
 - **Our own model does not back that up with any margin** for cells this big. One failed 280 Ah cell stays alone only if everything else is right. Ten degrees less heat resistance, a warmer start, or worn sheets with some hot gas, and all go.
 - **Several cells at once are not covered by any paper.** A crash, water or a missing sheet can take the whole module: up to 16 cells, 230 to 750 g of hydrogen fluoride. **We can't rule that out.** So the gas path and the way out must be planned for a whole module, whatever a maker's report says ([how to read such a report](battery-test-report-check.md)).
 - **Insulation round the tray takes away what little margin there is.** With 25 mm of fire board at the sides and below, one failed cell takes the row in the hard case.
-- **Even one contained cell can kill or explode** if its gas reaches the room or a closed bay: 14 g of fluoride spread in 40 m³ of room air would be about 430 ppm (CALCULATED), over the 170 ppm that endanger life within ten minutes. One cell's gas already overfills one floor bay ([open unit](open-unit.md)). **So the frame round the battery must stay open:** stone guard, tyre shield and frost jacket together would build a closed box again. The guard is a grating, not a plate. An Australian guide says "not under the floor of a living room" ([list](../gate-2/battery-house-changed.md)).
+- **Even one contained cell can kill or explode** if its gas reaches the room or a closed bay: 14 g of fluoride spread in 40 m³ of room air would be about 430 ppm (CALCULATED), over the 170 ppm that endanger life within ten minutes. One cell's gas already overfills one floor bay ([open unit](open-unit.md)). **So the frame round the battery must stay open:** stone guard, tyre shield and frost jacket together would build a closed box again. Whether a plate with open strips is enough is not shown. An Australian guide says "not under the floor of a living room" ([list](../gate-2/battery-house-changed.md)).
 - **Leave at the first alarm, smell, hiss or smoke.** No minute of warning may be counted on. How long the floor stays cool is **not** time to get out.
 - **Small round cells are not safer by themselves.** Joined by copper bars, one failed cell took all ten in a published test.
 - **Don't count on the second module staying whole.**
@@ -21,7 +21,23 @@
 | [Transfluid / Flash Battery](https://www.transfluid.eu/wp-content/uploads/2024/05/TAE00003SJ-DNV-TA-Battery-Systems-extension-2_watermark.pdf) 51.2 V 210 Ah | 10.7 kWh, 112 or [101 kg](https://www.transfluid.eu/wp-content/uploads/2024/10/BATTERIE-TF_GB_2405_LQ_.pdf) | 100, 105 or 200 Ah named | **"successful passed with no propagation between the cells"** | Certificate read ended in November 2024; two give only 21 kWh |
 | **[EPTechnologies Svenner](https://approvalfinder.dnv.com/api/approval/document?id=TAE000054J)**, ship version | 14.3 kWh, 110 to 112 kg | 16 x 280 Ah, semi-solid | **"Propagation test passed",** "no propagation between cells and without integrated off-gas duct"; valid to October 2030 | Report; **the 48 V version of 102 kg is not named in it;** no gas outlet; ship rules ask for an extraction fan |
 | [XTronica / EVE](https://approvalfinder.dnv.com/api/approval/document?id=TAE000055H) | 16.1 kWh, 125 kg | 18 x 280 Ah | Names the test, states no result | **Out:** 18 cells, up to 65.7 V, against our 16 |
-| [MG RS230](https://bis-electronics.com/images/PDFDaten/RS-230-data-sheet-EN.pdf) | 11.8 kWh, 95 kg | 16 x 230 Ah | "Patented cell-level propagation protection"; no result | Needs a cooling fluid under pressure, by the cooling thread |
+| **[MG RS230](https://s3.us-east-1.amazonaws.com/medusajs.cloud-data-prod-use1-20241127093450366600000001/ebc77ce6215f8f313ff%2Foffgridcentrum-6091628818836-mg-rs230-battery-51-2v-230ah-11-8-kwh-slp-handleiding-01KZ2SFKEY2J5ACW8B4D57CE2W.pdf)**, first candidate to draw with, not chosen | 11.8 kWh, 95 kg | 16 x 230 Ah in one row of wiring, iron phosphate | "No thermal runaway propagation between cells" by IEC 62619 test 7.3.3, page 23 | Report; **whether its fire fluid ran in that test;** number of cells lost; gas and poison figures. Has an outlet for an 80 mm pipe |
+
+### What MG's test 7.3.3 shows, and what it does not
+
+By reading only; the rule itself is not free to read. A [report of the EU's research centre](https://publications.jrc.ec.europa.eu/repository/bitstream/JRC135870/JRC135870_01.pdf) sums the test up: one cell is made to run away in a fully charged battery at about 25 °C, three times, watched for 8 hours. **It passes when no fire comes out of the battery system.** The same table seems to add that the case must not burst.
+
+| Our [14 points](battery-test-report-check.md) | From the manual alone |
+| --- | --- |
+| Outlet for a pipe (13) | Outlet for 80 mm; not said whether it was fitted in the test: not enough |
+| Charge and warmth (4), time watched (8) | By the rule 25 °C and 8 hours; we ask 45 °C and 24 hours: not enough |
+| Cells lost (6) | **Not enough.** The rule's pass mark is fire outside, not cells lost. MG's sentence says more than the rule asks, but names no count |
+| Help during the test (14) | **Open, and it can be a stop.** Page 30 says a fluid is released into the module by itself to prevent spreading after one cell fails. The pack lead reads the fluid as optional. If it ran in the test, the result does not hold for a battery without it |
+| All others | Nothing: not enough |
+
+- **So planning for a whole module stays right.** One MG module, 16 cells: about 190 to 420 g of hydrogen fluoride (610 at the review's middle value) and 2,800 to 5,500 L of gas, both scaled from other cells (CALCULATED). One cell: 12 to 26 g, 170 to 345 L.
+- **What speaks for MG:** an outlet, smaller cells than 280 Ah, and a test by a known rule. Our model was not run for 230 Ah; it lies between our 100 and 280 Ah cells, and those differ a lot.
+- **To ask MG:** the full report; did the fluid run, and is there a result without it; how many cells ran away in each of the runs; where the first one sat; was a pipe fitted; what the relief does when the pipe is blocked; grams and litres; may it be towed under a floor in an open frame.
 
 **Home batteries spread the failure.** One cell heated, cells that ran away, from the test reports:
 
@@ -83,7 +99,7 @@ High heat, row of eight, warm start at 45 °C, the end cell fails (one neighbour
 
 ## 4. The module in our floor tray
 
-**The first two tables and the EPTechnologies figures are for the OLD build, a closed tray.** Since 05:12 UTC the plan is an open frame with the gas pipe straight on the battery's own valves. That probably cools better, but flame from a tyre reaches the case directly. The open frame is not drawn yet and was not run.
+**The first two tables and the EPTechnologies figures are for the OLD build, a closed tray.** Since 05:12 UTC the plan is an open frame with the gas pipe straight on the battery's own valves. That probably cools better, but flame from a tyre reaches the case directly. It is read in the next part.
 
 `bought.py`, each part one lump of heat. The inside is **assumed**: two rows of eight, 3 mm of insulation. Around it 10 mm of air to the tray, 40 mm to the floor, 25 mm of plain fire board, 40 mm to the second module. Hottest value, °C, SIMULATED, high heat:
 
@@ -130,8 +146,40 @@ Heat loss of the module in its tray by the cooling thread, liquid loop counted a
 
 - With the usual heat all three stay at 45 °C (faces 135 to 139).
 - **A thick metal plate helps on paper:** with the fire board and 45 °C, 12 mm of aluminium under all cells keeps it to one (149 / 163), 6 mm does not. That is 12 mm in direct touch with every cell. A plate outside the maker's case, between case and tray, touches worse and was not modelled, so don't count on it.
-- **Which gives way, the frost jacket or the Phoenix heat? The jacket.** Without insulation and with moving air, one cell stays alone in the hard case from 46 °C (153 / 169) and still from 53 (168 / 182, barely); at 55 all go. The cooling thread expects 46 to 53 °C in Phoenix. So any jacket must be off or wide open outside frost, and heat has to be held down by shade, moving air and the liquid loop. Above 45 °C there is next to no margin.
+- **Which gives way, the frost jacket or the Phoenix heat? The jacket.** Without insulation, with free air on all sides **and** 6 mm of aluminium under the cells, one cell stays alone in the hard case from 46 °C (153 / 169) and still from 53 (168 / 182, barely); at 55 all go. The cooling thread expects 46 to 53 °C in Phoenix. So any jacket must be off or wide open outside frost, and heat has to be held down by shade, moving air and the liquid loop. Above 45 °C there is next to no margin.
 - **A start temperature is not a safe limit.** Below these figures the neighbour may still open its valve, and two cells at once still take all.
+
+### The open frame as drawn
+
+Read: `floor-pack.md` and its sheet, branch `gate2/floor-pack` at 32eeccb. Battery on steel at its two ends, a steel tube 20 mm ahead and behind, 6 mm to the fire floor, 20 mm of air to the fire board on the guard. We have no drawing of either battery's inside.
+
+**The place decides whether one big cell stays alone, so plan with 16.** One failed 280 Ah cell, 3 mm between cells, high heat, SIMULATED; heat losses ASSUMED; under the cells only a thin steel case floor. More cells that run away, or average / hot face of the neighbour:
+
+| Air around the battery | Start 25 °C | 35 °C | 40 °C | 45 °C |
+| --- | --- | --- | --- | --- |
+| Still | **1 more** | **4 more** | **4 more** | **5 more** |
+| Moving at the sides and below | 130 / 146 | 145 / 159 | 158 / 170 | **4 more** |
+| The same, and 18 mm with moving air over the lid | 125 / 142 | 139 / 154 | 147 / 162 | 173 / 176, a hair from going |
+
+- With the usual heat all three stay at 45 °C (faces 128 to 144).
+- If the maker has 6 mm of aluminium under all cells, the two rows with moving air stay at 45 °C; still air does not. **The tables before this one count such a plate,** so they are too kind for this frame. Ask the maker.
+- Hot gas on the neighbours, or cells cooled on one side only, make it worse again.
+- **So yes, the 6 mm over the lid matters,** at 45 °C it can decide. 12 mm more would help and give a bulging case room. RoyPow then has 303 mm to the road, EPT exactly the 300 asked, with nothing left for sag.
+
+**The house floor: no minutes can be promised yet.**
+
+- **The space above the fire floor lies between the two rails,** is closed at the front, and gets mesh and swelling strips at its sides. Air there can hardly move. So the figures "no heat leaving" count: 52 to 60 °C after 30 minutes, 156 to 207 after 60. **76 °C after 60 minutes should not be used.** The 6 mm under it change nothing here, because the table already has the flame right on it.
+- **Two ways round it are not counted.** The aluminium rails touch the house floor almost directly and sit behind 10 mm of board. And about 270 mm of house floor between the two halves, round the drains, has no fire floor in the drawing.
+- **It can get hotter than the table.** All 16, one a minute: underside 610 °C, 919 with a fifth of the gas burning and still air, but 1,147 with half of it burning and 1,392 if one cell goes every 10 seconds and a fifth burns. The table ends at 1,000.
+
+**The rest**
+
+- **Both halves count as one fire.** They are 546 mm apart, with tubes between. If flame reaches the other battery, the near face of its cells is where valves open after about 11 minutes at 25 kW/m², 3 at 50 and under one at 100 (CALCULATED, flame ASSUMED, case not counted). Wind can carry it there, and so can the fire floor, along its underside.
+- **Drips and falling parts.** Hot liquid, plastic and copper fall 20 mm onto a flat board and burn there, under the battery. So: a slope and holes at the low edge, outside the battery's outline.
+- **Guard as plate or grating is still open.** The drawing's strips give at most 0.38 m² at one half and 0.29 at the other, less pipe and skirt. That lets pressure out far better than a tray. But hot gas rises, and fire floor and rails form a trough upside down that can hold it; how much was not calculated. Snow, a skirt, a winter cover or mud would close the strips: then nobody sleeps aboard.
+- **Wind cools the cells and feeds the flames.** Don't count it as help.
+- **What holds the battery in a fire:** the steel tubes alone would on paper. But they are bolted to aluminium rails, which the road study gives 21 to 35 minutes, and bolts and angles are not checked.
+- **Missing from the drawing:** the way from the battery's valves into the pipe within 20 mm, the joints of the fire floor, and what closes the holes where pipe and cables pass its edge.
 
 ### The barrier under the floor
 
@@ -144,9 +192,10 @@ Heat loss of the module in its tray by the cooling thread, liquid loop counted a
 | 800 °C at once | 48 / 52 | 76 / 156 |
 | 1,000 °C at once | 52 / 60 | 91 / 207 |
 
-- **The table is for flame touching the underside,** so it covers burning gas in a gap below the barrier. The first figure needs open air above it. **Pressed against the floor, the second figure counts:** 52 to 60 °C after 30 minutes, but 156 to 207 after 60. So the open air belongs between barrier and floor; a gap below, over the tray, is welcome but does not replace it.
+- **The table is for flame touching the underside,** so it covers burning gas in a gap below the barrier. The first figure needs air that really moves above it, which the drawn frame does not have. **Pressed against the floor, the second figure counts:** 52 to 60 °C after 30 minutes, but 156 to 207 after 60. So the open air belongs between barrier and floor; a gap below, over the tray, is welcome but does not replace it.
+- **10 instead of 20 mm of air above it is allowed,** because the figures without heat leaving already count that air as nothing. Both boards stay, and the barrier may not touch the floor anywhere, also when it sags or shakes.
 - **No blanket in the air gap.** Spacers only.
-- **The gap is open at the long sides, where the tyres stand.** Flame or gas entering there meets the bare floor. So: steel mesh and a strip that swells shut in heat at the edges, and closed towards the front door. Once the strip has shut, the second figure counts. **The floor is not shown to stand a tyre fire of 60 minutes.** The strip is not chosen or tested.
+- **The gap must let no flame in.** It lies between the rails; flame or gas entering at any edge meets the bare floor. So: steel mesh and a strip that swells shut in heat at the edges, and closed towards the front door. Once the strip has shut, the second figure counts. **The floor is not shown to stand a tyre fire of 60 minutes.** The strip is not chosen or tested.
 - **From rail to rail,** not only over the battery.
 - **No screw through it.** At 800 °C a stainless M5 screw makes its spot on the cold skin about 103 degrees hotter, plain steel 182; at 1,000 °C 131 and 230. **The upper skin must be plain steel:** with a stainless one the spots are nearly twice as hot. Hold the boards by the edges, outside the space over the battery. Where a screw can't be avoided, no floor spacer may touch it.
 - **Joints:** 2 mm open in one board only, 3 degrees more (up to 5 by the reviewer's finer sum). The same slit through both: 32 at 800 °C, 64 at 1,000, which breaks the limit, and hot gas flowing through it is not counted. So stagger them and make them gas-tight.
@@ -200,4 +249,4 @@ The upper gas figure comes from Pytes' 5,620 L for 16 cells of 230 Ah. No measur
 
 ## Not shown
 
-Every number in sections 3 and 4 by test. The inside of any module. Flame, jets, pressure, water, crash. **Reviewed** by one separate reviewer, 10 findings, all acted on. The worst: the time the floor's foam lasts was offered as time to get out, and the second module's margin rested on free air under the tray. A second separate reviewer read the parts added later (barrier, EPTechnologies, tyre shield, round cells) and the page on test reports: 10 findings, all acted on. The worst: a good report would have let us shrink the gas path to one cell. The bed fire thread then read the page for fire, and its six points are in; it judged by hand. The wrapped tray's figures and the last corrections were not checked by a separate reviewer.
+Every number in sections 3 and 4 by test. The inside of any module. Flame, jets, pressure, water, crash. **Reviewed** by one separate reviewer, 10 findings, all acted on. The worst: the time the floor's foam lasts was offered as time to get out, and the second module's margin rested on free air under the tray. A second separate reviewer read the parts added later (barrier, EPTechnologies, tyre shield, round cells) and the page on test reports: 10 findings, all acted on. The worst: a good report would have let us shrink the gas path to one cell. The bed fire thread then read the page for fire, and its six points are in; it judged by hand. A third separate reviewer read the wrapped tray, the open frame and the barrier: 8 findings, all acted on. The worst: the model counted a metal plate that nobody had drawn, and the house floor was offered 30 minutes without counting the rails. These last corrections were not reviewed again.
