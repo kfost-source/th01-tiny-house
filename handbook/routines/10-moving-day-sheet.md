@@ -9,7 +9,8 @@
 **Days before**
 
 - [ ] New ground: land owner's yes, **buried lines marked 3 working days ahead, six anchors with plates delivered there.*** <!-- SAF-17, guides -->
-- [ ] Two evenings before: feed the garden for the last time. <!-- food -->
+- [ ] [Old acid](14-plant-food.md) handed in. <!-- dosing -->
+- [ ] Two evenings before: feed the garden last. <!-- food -->
 
 **The evening before, by daylight: 2 h 30 of work**
 
@@ -58,7 +59,7 @@ Firm ground, no rain or wind forecast.* <!-- SAF-17, anchors -->
 
 **[Anchors](16-anchors.md) first, at every night's stop.** <!-- SAF-17 -->
 
-**Arrive 5½ hours before sunset and by 16:45. One with a helper: 6½ hours, by 15:30.*** 100 miles is no winter trip. **Rain, ice, dark or gusts over 13 mph: do not unhitch, sleep elsewhere.** <!-- guides -->
+**Arrive 5½ hours before sunset and by 16:45. One with a helper: 6½ hours, by 15:30.*** **Rain, ice, dark or gusts over 13 mph: do not unhitch, sleep elsewhere.** <!-- guides -->
 
 **Too late, something missing?** Sleep elsewhere.† <!-- SAF-17, M-45 -->
 
