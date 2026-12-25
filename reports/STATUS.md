@@ -4,21 +4,21 @@
 
 ## Hot water with less power (2026-12-25)
 
-- **Result, on paper:** today's design needs 1.6 to 2.0 kWh a day. A foam jacket round the heater (2.2 kg) brings it to about 1.6. The goal of 0.9 is not reached; saver mode, heated once a day, needs about 1.0 and gives warm water only from 13:00 to 17:45.
+- **Result, on paper:** today's design needs 1.7 to 2.1 kWh a day. A foam jacket round the heater (2.2 kg) brings it to about 1.6. The goal of 0.9 is not reached; saver mode, heated once a day, needs about 1.1 and gives warm water only from about 13:00 to 17:30. It is allowed on paper only under six conditions (report).
 - **Rejected:** heat from the shower drain (0.14 to 0.21 kWh for 6 to 10 kg), heat pump tank (48 kg, the smallest found).
 - **Not shown:** the heater's real loss; its maker names none. Jacket not in the design or the shared numbers yet.
-- **Files:** `reports/gate-2/hot-water-power.md`, `water/hotwater/`, `tests/test_hot_water.py`. One separate review, 8 findings, acted on, not reviewed again.
+- **Files:** `reports/gate-2/hot-water-power.md`, `water/hotwater/`, `tests/test_hot_water.py`. Two separate reviews, 8 findings and 11 together with the plumbing (a kitchen drain that missed its tank, a germ guard not specified, a flow limiter that alone could scald), acted on; the last corrections not reviewed again.
 - **Next:** electrical takes the figure; layout checks a box of 630 x 500 x 280 mm under the stairs; a 120 V heater of 9 to 11 kg that drains from below would be better still.
 
 ## Plumbing drawn for the shorter gooseneck (2026-12-25)
 
 - **On paper only.** Every drinking pipe has a height, a fall, a drain and an air inlet, and empties without power (CALCULATED). About 0.5 L stays in six parts.
-- **Hot taps:** one mixer at 43 °C and two wired trips hold 48 °C, also when the cold water fails with one part already dead (42 of 42, CALCULATED, provisional, DEC-041). SAF-18 stays not met until tried with real parts.
-- **Germs:** 1.3 L stands at 43 °C, flushed after a day without use. A water specialist must decide.
+- **Hot taps:** one mixer at 43 °C and two wired trips hold it under 49 °C, also when the cold water fails with one part already dead (45 of 45, CALCULATED, provisional, DEC-041). SAF-18 stays not met until tried with real parts.
+- **Germs:** 1.5 L stands at 43 °C, flushed after a day without use. A water specialist must decide.
 - **Heater drain:** Truma frost valve on the cold side. The ThermOmegaTech valve shuts again in warm water and is out.
 - **Used water:** no sewage stands in a pipe. Every fixture drains into the tank under it, nothing under the floor; front tank in two chambers, two walls in each tank. It lasts 2.8 days, like the drinking water; rear tank shorter.
 - **Not shown:** the drinking water drains in about 8 minutes on guessed hand times. All water takes about 38, so SAF-22 is missed; new wording proposed, not applied. Dirty tanks reach 0 °C within 6 hours without heat, so they must survive freezing solid: untested, and no maker shows it. A freezer test of one tank cell is described, about $600 to $1,200 (ASSUMED), not ordered.
-- **Weight:** about 17 kg more than the water study, about 8 kg more once the shower that reuses its water (9.6 kg) is left out. An earlier 7 kg was wrong: the drinking tank's stand did not fit over the wheel cover and tank floors were not carried. It is prepared for, not fitted; the brief's wish is not met until then.
+- **Weight:** about 20 kg more than the water study, about 11 kg more once the shower that reuses its water (9.6 kg) is left out. An earlier 7 kg was wrong: the drinking tank's stand did not fit over the wheel cover and tank floors were not carried. It is prepared for, not fitted; the brief's wish is not met until then.
 - **Files:** `reports/gate-2/plumbing.md`, `water/plumbing/`, `tests/test_plumbing.py`, `decisions/DEC-041.md`.
 - **Checked:** four separate reviews, 49 findings; the serious ones were acted on, the newest changes (by-pass checks, reset, trays, stepped drinking tank) tested, not reviewed again.
 - **Next:** bench trial of mixer, probes and valves; layout takes the pipe chases; climate study takes over the changed parts.

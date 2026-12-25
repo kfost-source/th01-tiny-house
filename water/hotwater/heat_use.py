@@ -29,11 +29,13 @@ def day(ua, cold=18.0, shower_l=24.0, shower_c=40.0, sink_l=12.0, visits=VISITS,
 
 WINDOW = [(h, 1.0, 38.0) for h in (13.5, 14.5, 15.5, 16.75, 17.0, 17.25)]      # saver mode: 6 L of warm sink water a day, all while the hot valve is open
 
+FLUSH = 3.4                                            # L a day through QV-1 and QV-3 into the drains when the hot valve opens: once the content of the hot main to each
+
 
 def saver(ua, cold=18.0):
     """The project's layered tank, heater free only from 11 to 15 h, showers at 16 h. The germ rule stays: colder than 55 C for 2 h shuts the hot valve until 60 C has held for an hour. Steady state: the first day, which starts with a hot tank, is taken off."""
     a = dict(setting=TANK, ua=ua, cold=cold, allowed=lambda h: 11 <= h % 24 < 15, showers=[(16.0, 12.0, 40.0), (16.25, 12.0, 40.0)], sinks=WINDOW, shut_sinks=True); one, all_ = G.week(750, days=1, **a), G.week(750, days=8, **a); d = lambda k: (all_[k] - one[k]) / 7
-    heat = (8 * all_["kwh_day"] - one["kwh_day"]) / 7; pipes = kwh(2 * V["KIT"] + V["SH-1"], MAIN - cold); return dict(tank_kwh=round(heat, 2), left_in_pipes=round(pipes, 2), total=round(heat + pipes, 2), hot_valve_shut_h_a_day=round(d("blocked_h"), 1), showers_refused=all_["refused"], showers_cool=all_["cool"])
+    heat = (8 * all_["kwh_day"] - one["kwh_day"]) / 7; pipes = kwh(2 * V["KIT"] + V["SH-1"], MAIN - cold); flush = kwh(FLUSH, MAIN - cold); return dict(daily_flush=round(flush, 2), tank_kwh=round(heat, 2), left_in_pipes=round(pipes, 2), total=round(heat + pipes + flush, 2), hot_valve_shut_h_a_day=round(d("blocked_h"), 1), showers_refused=all_["refused"], showers_cool=all_["cool"])
 
 
 START_UP = .7                                          # share of the steady recovery that a 2.4 to 3.4 minute shower reaches, ASSUMED: unit and 0.9 L in it warm up first

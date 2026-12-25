@@ -1,7 +1,7 @@
 {
  "limit_c": 49.0,
  "tank_c": 65.0,
- "litres_probe_to_nearest_tap": 0.84,
+ "litres_probe_to_nearest_tap": 1.04,
  "single_faults": {
   "1 One mixer at each tap, 49 C (first concept)": {
    "nothing fails": {
@@ -102,13 +102,13 @@
    },
    "cold water lost": {
     "peak_c": 65.0,
-    "seconds_over_49": 11.7,
-    "litres_over_49": 1.16
+    "seconds_over_49": 9.7,
+    "litres_over_49": 0.97
    },
    "cold half lost, mixture slowly hotter": {
     "peak_c": 65,
-    "seconds_over_49": 51.6,
-    "litres_over_49": 5.16
+    "seconds_over_49": 49.6,
+    "litres_over_49": 4.96
    },
    "thermostat stuck on": {
     "peak_c": 45,
@@ -201,6 +201,11 @@
     "peak_c": 45,
     "seconds_over_49": 0,
     "litres_over_49": 0
+   },
+   "flow limiter FL-101 lets everything through": {
+    "peak_c": 45,
+    "seconds_over_49": 0,
+    "litres_over_49": 0
    }
   },
   "6 Tank at 46 C by day, one hour at 60 C at night behind a shut valve": {
@@ -262,46 +267,49 @@
   "5 One central mixer at 43 C and two wired trips": {
    "nothing fails, cold there": 45,
    "nothing fails, cold gone": 45,
-   "nothing fails, cold weak": 48.0,
+   "nothing fails, cold weak": 47.2,
    "tap mixer stuck on hot, cold there": 45,
    "tap mixer stuck on hot, cold gone": 45,
-   "tap mixer stuck on hot, cold weak": 48.0,
+   "tap mixer stuck on hot, cold weak": 47.2,
    "central mixer stuck on hot, cold there": 45,
    "central mixer stuck on hot, cold gone": 45,
    "central mixer stuck on hot, cold weak": 45,
    "thermostat stuck on, cold there": 45,
    "thermostat stuck on, cold gone": 45,
-   "thermostat stuck on, cold weak": 48.0,
+   "thermostat stuck on, cold weak": 47.2,
    "trip A dead, cold there": 45,
    "trip A dead, cold gone": 45,
-   "trip A dead, cold weak": 48.0,
+   "trip A dead, cold weak": 47.2,
    "trip B dead, cold there": 45,
    "trip B dead, cold gone": 45,
-   "trip B dead, cold weak": 48.0,
+   "trip B dead, cold weak": 47.2,
    "hot valve XV-105 stuck open, cold there": 45,
    "hot valve XV-105 stuck open, cold gone": 45,
-   "hot valve XV-105 stuck open, cold weak": 48.0,
+   "hot valve XV-105 stuck open, cold weak": 47.2,
    "second hot valve XV-106 stuck open, cold there": 45,
    "second hot valve XV-106 stuck open, cold gone": 45,
-   "second hot valve XV-106 stuck open, cold weak": 48.0,
+   "second hot valve XV-106 stuck open, cold weak": 47.2,
    "house valve XV-102 stuck open, cold there": 45,
    "house valve XV-102 stuck open, cold gone": 45,
-   "house valve XV-102 stuck open, cold weak": 48.0,
+   "house valve XV-102 stuck open, cold weak": 47.2,
    "one check valve at the heater leaks, cold there": 45,
    "one check valve at the heater leaks, cold gone": 45,
-   "one check valve at the heater leaks, cold weak": 48.0,
+   "one check valve at the heater leaks, cold weak": 47.2,
    "cold by-pass HV-102 stuck open, cold there": 45,
    "cold by-pass HV-102 stuck open, cold gone": 45,
-   "cold by-pass HV-102 stuck open, cold weak": 48.0,
+   "cold by-pass HV-102 stuck open, cold weak": 47.2,
    "by-pass check CV-103 leaks, cold there": 45,
    "by-pass check CV-103 leaks, cold gone": 45,
-   "by-pass check CV-103 leaks, cold weak": 48.0,
+   "by-pass check CV-103 leaks, cold weak": 47.2,
    "mixer feed check CV-102 leaks, cold there": 45,
    "mixer feed check CV-102 leaks, cold gone": 45,
-   "mixer feed check CV-102 leaks, cold weak": 48.0,
+   "mixer feed check CV-102 leaks, cold weak": 47.2,
    "mixer's own check leaks, cold there": 45,
    "mixer's own check leaks, cold gone": 45,
-   "mixer's own check leaks, cold weak": 48.0
+   "mixer's own check leaks, cold weak": 47.2,
+   "flow limiter FL-101 lets everything through, cold there": 45,
+   "flow limiter FL-101 lets everything through, cold gone": 45,
+   "flow limiter FL-101 lets everything through, cold weak": 48.5
   }
  },
  "pairs_over_49": {

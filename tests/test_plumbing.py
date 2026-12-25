@@ -46,11 +46,13 @@ def test_water_behind_the_central_mixer(): assert max(C.behind_mixer(D).values()
 def test_one_tap_gets_its_flow(): assert all(C.at_tap(D, t, h)["l_min"] >= w[0] for t, w in C.OUT.items() for h in (True, False))
 def test_no_single_fault_scalds_with_the_chosen_way(): assert all(v["peak_c"] <= 49 for v in S.table()[BEST].values())
 def test_the_old_ways_fail(): t = S.table(); assert all(max(v["peak_c"] for v in t[w].values()) > 49 for w in S.WAYS if w[0] in "1234")
-def test_probe_and_valves_must_be_quick(): assert S.slug(1) < S.COIL < S.slug(1.5) and S.slug(1, act=2) < S.COIL < S.slug(1, act=2.5)
+def test_probe_and_valves_must_be_quick(): q = S.OPEN; assert S.slug(1, q=q) < S.COIL < S.slug(1.5, q=q) and S.slug(1, act=2, q=q) < S.COIL < S.slug(1, act=2.5, q=q)      # with the flow limiter dead
 def test_no_drain_pipe_runs_under_the_floor():
     for q in D["used"]:
         x0, x1, y0, y1, *_ = D["used_tanks"][q["into"].split(",")[0]]["box"]; x, y = q["at"]; run = abs(q["fixture"][0] - x) + abs(q["fixture"][1] - y)
-        assert x0 + 30 < x < x1 - 30 and y0 + 30 < y < y1 - 30 and run <= 800 and run * .02 + 48 < 175      # above the floor, under the cabinets, with 2% of fall
+        t = D["used_tanks"][q["into"].split(",")[0]]; r = {"1 1/4 in": 21, "1 1/2 in": 24, "3 in": 44.5}[q["size"]] + 25; w = 30 + t["wall_mm"]      # the pipe with 25 mm for its flange, not only its middle
+        assert x0 + w + r <= x <= x1 - w - r and y0 + w + r <= y <= y1 - w - r and run * .02 + 48 < 175 and run < 900, q["id"]      # above the floor, under the cabinets, with 2% of fall
+        assert all(abs(y - v) >= r + t["wall_mm"] / 2 for v in t["walls_y"]), q["id"]
 def test_a_leaning_house_leaves_little_in_the_dirty_tanks(): assert max(C.held_back(D).values()) < 5
 def test_by_pass_needs_its_checks():
     e = dict(cold_lost=1, bypass=1); assert S.cold_tap(e | dict(no_by_pass_checks=1)) > 49 and S.cold_tap(e) < 49 and all(S.cold_tap(e | {k: 1}) < 49 for k in ("cv102", "cv103"))
@@ -64,7 +66,7 @@ def test_dirty_tanks_hold_what_the_report_says():
 def test_a_tank_at_its_stop_has_room_for_ice(): r = F.main(); assert r["room_for_ice"]["stopped at 90%"] > 0 > r["room_for_ice"]["stopped at 95%"] and r["garden"]["155 L, -37 C, 30 mm foam and lids"]["hours_to_0"] is None
 def test_freezing_by_hand(): v = F.under_floor([0, 1000, 0, 1000, -300, -100], 100, -20, .03, start=10, hours=5); assert v["hours_to_0"] is None and v["w_per_k"] == pytest.approx(1.8 / (.03 / .035 + .05) + 1 / (.1 / .035), abs=.06)
 def test_straps_hold_full_tanks(): o = P.main()["loads"]; assert all(o[k]["edge_mpa"] < P.LIMIT and o[k]["at_3g"]["skin_mpa"] < P.LIMIT and o[k]["at_3g"]["foam_shear_mpa"] < P.FOAM_SHEAR / 1.5 and o[k]["rest"]["sag_mm"] < 2 for k in ("front tank", "rear tank", "drinking tank")) and max(o[k]["web_share"] for k in ("drinking tank", "garden tanks")) < .7
-def test_no_dead_part_and_ordinary_loss_of_cold_water_scalds(): h = S.hidden(BEST); assert len(h) == 42 and max(h.values()) <= 49
+def test_no_dead_part_and_ordinary_loss_of_cold_water_scalds(): h = S.hidden(BEST); assert len(h) == 45 and max(h.values()) <= 49
 def test_the_second_trip_is_needed(): assert any({"trip A dead", "trip B dead"} == set(p[:2]) for p in S.pairs(BEST))
 def test_leaving_out_the_loop_costs_time_not_litres(): l = LO.lost(); a, b, c = l.values(); assert a == b and c["drinking_days"] < 2 and LO.main()["left_out_kg"] == 9.6
 def test_tank_table(): rows, a, f = TK.main(); assert rows["Drinking tank"]["litres"] >= 200 and sum(r["litres"] for r in a.values()) > 155 > sum(r["litres"] for r in f.values())

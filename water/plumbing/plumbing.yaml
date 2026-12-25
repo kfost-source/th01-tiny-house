@@ -63,9 +63,9 @@ nodes:
   FL-101: {z: 0.595}                   # flow limiter 10 L/min, so that two taps and a purge together cannot outrun the trips
   TS-105: {z: 0.585}                   # probe A, 25 bores behind the mixer
   TS-106: {z: 0.575}                   # probe B, another type, 50 bores behind
-  HC:     {z: 0.40}
+  HC:     {z: 0.39}
   DV-107: {z: 0.04, drain: true}       # the coil's own drain: XV-106 is shut without power
-  XV-106: {z: 0.41, cut: true}         # second hot valve, behind the coil: holds a hot slug whoever pushes
+  XV-106: {z: 0.405, cut: true}         # second hot valve, behind the coil: holds a hot slug whoever pushes
   VB-HX:  {z: 0.42, air: true}
   HB:     {z: 0.32}
   HS:     {z: 0.365}
@@ -134,7 +134,7 @@ pipes:
   - [VB-M, FL-101, m, h, 0.05]
   - [FL-101, TS-105, m, h, 0.25]
   - [TS-105, TS-106, m, h, 0.30]
-  - [TS-106, HC, m, h, 5.50, {coil: true}]
+  - [TS-106, HC, m, h, 7.20, {coil: true}]
   - [HC, DV-107, m, h, 0.36]
   - [XV-106, HC, m, h, 0.10]
   - [VB-HX, XV-106, m, t, 0.05]
@@ -156,8 +156,8 @@ pipes:
   - [SM, QV-3, w, t, 0.05]
   - [SH-1, SM, w, t, 0.95]
 # Used water: every fixture drops through the floor into the tank under it, no pipe lies under the floor. Places from interior/short/plan.py (83a4a1b), x from the front step wall, y from the sun wall, mm. ASSUMED, no route is in CAD
-used_tanks:                  # litres are worked out in empties.py from these walls. foam 30 mm on sides and floor inside the outline, between two aluminium skins: that is the tray they hang in. Floors fall 2% across and 1% along to one low point at each valve. Stop at 90%
-  front: {box: [120, 760, 383, 1763, -370, -140], wall_mm: 5, was: "waste tank 620 x 1200", toilet_chamber: {x: [155, 725], y: [925, 1280]}, walls_y: [925, 1280], drain: "3 in from the toilet, 1 1/2 in from the grey side"}      # 1,380 wide between the rails and ending at x 760: trailer thread; 25 mm deeper than before: coordinator, 2026-12-25
+used_tanks:                  # litres are worked out in empties.py from these walls. foam 30 mm on sides and floor inside the outline, between two aluminium skins: that is the tray they hang in. Floors fall 2% across and 1% along to one low point at each valve; the foam under them is cut to the same slope, 30 mm at its thinnest, so that the whole floor is carried. Stop at 90%
+  front: {box: [120, 760, 383, 1763, -370, -140], wall_mm: 5, was: "waste tank 620 x 1200", toilet_chamber: {x: [155, 725], y: [945, 1300]}, walls_y: [945, 1300], drain: "3 in from the toilet, 1 1/2 in from the grey side"}      # 1,380 wide between the rails and ending at x 760: trailer thread; 25 mm deeper than before: coordinator, 2026-12-25
   # two full walls along the house, against water that swings at the house's own rate (sway study). Toilet water in the middle, grey on both sides; two 40 mm tubes welded through the toilet chamber, one at the floor and one at the top, join the grey sides, so one valve empties both
   rear:  {box: [2900, 3575, 423, 1723, -290, -140], wall_mm: 4, was: "greywater tank 900 x 1300, 120 L nominal", walls_y: [856, 1290], drain: "1 1/2 in"}      # each wall with a 40 mm hole at the floor and one at the top
 water_tanks:                 # for tanks.py; only these lengths need to change when layout's redraw is ready
@@ -168,13 +168,13 @@ level_reading:               # SAF-05: the departure check may trust "empty" onl
   - "sensor strip on the outside of the wall; it reads through 4 or 5 mm of plastic. If the two differ by more than 5 L, or one is lost: not empty"
   - "bookkeeping: litres that went in since the dump valve last stood open for 3 minutes (flush, shower, basin and kitchen valves count them); more than 5 L: not empty"
 used:                        # fixture: where the water leaves the fixture (centre of basin and sink from interior/check.py and render.py; the dosing machine's outlet ASSUMED). at: where the pipe goes through the floor. Between them it lies above the floor
-  - {id: D1, a: "Shower pan, dry trap", fixture: [430, 450], at: [430, 450], into: "front, grey", size: "1 1/2 in", m: 0.3}
-  - {id: D2, a: "Basin, dry trap", fixture: [985, 685], at: [700, 870], into: "front, grey", size: "1 1/4 in", m: 1.0}
+  - {id: D1, a: "Shower pan, dry trap", fixture: [430, 470], at: [430, 470], into: "front, grey", size: "1 1/2 in", m: 0.3}
+  - {id: D2, a: "Basin, dry trap", fixture: [985, 685], at: [670, 870], into: "front, grey", size: "1 1/4 in", m: 1.0}
   - {id: D4, a: "Toilet, straight down", fixture: [300, 1227], at: [300, 1227], into: "front, toilet", size: "3 in", m: 0.3}
-  - {id: D3, a: "Kitchen sink, dry trap", fixture: [4080, 1881], at: [3500, 1690], into: "rear, kitchen", size: "1 1/2 in", m: 1.5}
-  - {id: D5, a: "Garden tray, hand valve shut, dry trap, backwater valve", fixture: [3300, 900], at: [3300, 900], into: "rear, kitchen", size: "1 1/4 in", m: 0.4}
-  - {id: D6, a: "Dosing machine, open drop, dry trap", fixture: [3866, 520], at: [3500, 520], into: "rear, kitchen", size: "1 1/4 in", m: 0.8}
-  - {id: D7, a: "Funnel of the heater's relief valves, metal pipe, dry trap", fixture: [200, 1750], at: [600, 1690], into: "front, grey", size: "1 1/4 in", m: 0.8}
+  - {id: D3, a: "Kitchen sink, dry trap", fixture: [4080, 1881], at: [3490, 1640], into: "rear, kitchen", size: "1 1/2 in", m: 1.5}
+  - {id: D5, a: "Garden tray, hand valve shut, dry trap, backwater valve", fixture: [3300, 910], at: [3300, 910], into: "rear, kitchen", size: "1 1/4 in", m: 0.4}
+  - {id: D6, a: "Dosing machine, open drop, dry trap", fixture: [3866, 520], at: [3490, 520], into: "rear, kitchen", size: "1 1/4 in", m: 0.8}
+  - {id: D7, a: "Funnel of the heater's relief valves, metal pipe, dry trap", fixture: [200, 1750], at: [600, 1680], into: "front, grey", size: "1 1/4 in", m: 0.8}
 used_l_day: {"front, toilet": 12, "front, grey": 32, "rear, kitchen": 21}      # toilet sized for 12, 8 likely; shower 24 and basin 8; kitchen 12, cleaning 2, dosing machine 4.2, old plant water 2.9
 # Water that stays in a part after draining. Litres ASSUMED. breaks: what a freeze may crack
 pockets:
@@ -212,7 +212,7 @@ guards:                      # wired, without software, each with its own relay;
   - {id: ZS-107, on: "drain knob DV-107", does: "Not shut: XV-105 and XV-106 get no power, by wire"}
   - {id: LS-105, on: "leak tray of the drinking tank, one sensor at each end", does: "Wet: XV-101 and pump off, alarm"}
   - {id: TS-107, on: "water bay, heater bay, and the kitchen pipe at its coldest place on the rear wall", does: "Any of three sensors at 5 °C, before the frost valves open at 3 °C: heater, pump and XV-101 off and stay off until a person resets them with all drain knobs shut; alarm"}
-  - {id: TS-108, on: "heater", does: "Under 55 °C hot valves stay shut (SAF-12); own cut-out at 80 °C, reset by hand"}
+  - {id: TS-108, on: "heater", does: "Two probes, one at the lowest water under the element and one at the top; the colder one counts. Under 55 °C for 2 h: hot valves shut, by wire. They open only when BOTH have read 60 °C or more for 60 min without a break (SAF-12). A lost probe counts as cold. Own cut-out at 80 °C, reset by hand"}
 loop_shower:                 # left out of the first version (coordinator, 2026-12-25, provisional); parts from water/parts.yaml on gate1/dark-days
   parts_kg: {"screen and pump": 2.5, "fine filter": 2.0, "two UV lamps": 0.6, "loop heater": 2.5, "dump valve, sensors, pipes": 2.0}
   now_kg: {"second outlet of the pan, capped": 0.2, "return pipe 2 m, two caps": 0.25, "empty conduit": 0.15}      # ASSUMED

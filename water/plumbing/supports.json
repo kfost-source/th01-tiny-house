@@ -16,7 +16,7 @@
    "hanger_n": 510,
    "stop_n": 1089,
    "side_n": 680,
-   "kg": 5.9
+   "kg": 6.2
   },
   "rear tank": {
    "full_kg": 79,
@@ -34,7 +34,7 @@
    "hanger_n": 291,
    "stop_n": 620,
    "side_n": 387,
-   "kg": 5.8
+   "kg": 6.1
   },
   "drinking tank": {
    "full_kg": 219,
@@ -56,7 +56,7 @@
    "web_share": 0.54,
    "end_stop_each_n": 859,
    "side_stop_each_n": 537,
-   "kg": 10.9
+   "kg": 11.0
   },
   "garden tanks": {
    "full_kg": 180,
@@ -71,7 +71,7 @@
    "kg": 0.8
   }
  },
- "straps_kg": 25.1,
+ "straps_kg": 25.8,
  "straps_kg_before": 15,
  "drains": {
   "D1": 0.23,
@@ -98,5 +98,5 @@
   "rear_before": 8.4,
   "second_dump_valve": 0.8
  },
- "net_kg": 12.7
+ "net_kg": 13.4
 }

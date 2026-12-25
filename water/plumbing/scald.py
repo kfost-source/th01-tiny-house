@@ -24,10 +24,13 @@ WAYS = {
 EVENTS = {
  "nothing fails": {}, "tap mixer stuck on hot": dict(tap_stuck=1), "central mixer stuck on hot": dict(central_stuck=1), "cold water lost": dict(cold_lost=1),
  "cold half lost, mixture slowly hotter": dict(creep=1), "thermostat stuck on": dict(thermostat=1), "trip A dead": dict(a_dead=1), "trip B dead": dict(b_dead=1), "hot valve XV-105 stuck open": dict(valve_dead=1), "second hot valve XV-106 stuck open": dict(b_valve=1), "house valve XV-102 stuck open": dict(house=1), "one check valve at the heater leaks": dict(check_leaks=1),
- "cold by-pass HV-102 stuck open": dict(bypass=1), "by-pass check CV-103 leaks": dict(cv103=1), "mixer feed check CV-102 leaks": dict(cv102=1), "mixer's own check leaks": dict(own=1),
+ "cold by-pass HV-102 stuck open": dict(bypass=1), "by-pass check CV-103 leaks": dict(cv103=1), "mixer feed check CV-102 leaks": dict(cv102=1), "mixer's own check leaks": dict(own=1), "flow limiter FL-101 lets everything through": dict(no_limit=1),
 }
 # Ordinary states, not faults: each is combined with every dead part. Cold water goes away at every power cut, leak alarm, empty tank or pump stop
 LOSS = {"cold there": {}, "cold gone": dict(cold_lost=1), "cold weak": dict(creep=1)}; STARTS = ((None, .10), (20.0, .10), (None, 1 / 6), (20.0, 1 / 6))      # pipe warm or cooled to 20 C; 6 L/min, and 10, the most the flow limiter lets through
+
+
+OPEN = 13 / 60                                         # L/s that shower and kitchen draw together without the limiter
 
 
 def cold_tap(e):
@@ -84,17 +87,17 @@ def table():
         out[w] = {}
         for e, b in EVENTS.items():
             if ("central" in e or "creep" in b) and not a.get("central"): continue
-            if ("trip" in e or "XV-106" in e or "HV-102" in e or "CV-10" in e or "own" in e or "XV-102" in e) and not a.get("trip"): continue
+            if ("trip" in e or "XV-106" in e or "HV-102" in e or "CV-10" in e or "own" in e or "FL-101" in e or "XV-102" in e) and not a.get("trip"): continue
             if "XV-105" in e and not (a.get("trip") or a.get("night")): continue
             if "check" in e and a.get("apart"): continue
-            out[w][e] = max((run(a, b, m) for m in range(46, 66)), key=lambda r: (r["peak_c"], r["seconds_over_49"])) if "creep" in b else run(a, b)
+            out[w][e] = max((run(a, b, m) for m in range(46, 66)), key=lambda r: (r["peak_c"], r["seconds_over_49"])) if "creep" in b else run(a, b, Q=OPEN if "no_limit" in b else Q)
     return out
 
 
 def worst(a, e):
     """Highest temperature over all starts, flows and mixtures."""
     mixes = [x / 4 for x in range(184, 264)] if "creep" in e else (None,)
-    return max(run(a, e, m, st, q)["peak_c"] for m in mixes for st, q in STARTS)
+    return max(run(a, e, m, st, q)["peak_c"] for m in mixes for st, q in STARTS + (((None, OPEN), (20.0, OPEN)) if "no_limit" in e else ()))
 
 
 def hidden(way):

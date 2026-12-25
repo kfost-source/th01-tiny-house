@@ -50,7 +50,7 @@ def main():
             s = f"{SIZE[q['bore']]} in, {q['m']:.2g} m" + (f", falls {fall * 100:.1f}%" if fall < .12 else "")
             if flat: T(m[0] + (0 if u not in ("HK", "CK") else 1.6), m[1] + (.24 if q["kind"] == "m" else -.24), s, fontsize=9.5, color=c, bbox=dict(fc="white", ec="none", pad=.4, alpha=.85))
             else: T(m[0] + (-.16 if q["kind"] == "c" else .16), m[1] + (.9 if u == "XV-103" else 0), f"{SIZE[q['bore']]} in, {q['m']:.2g} m", fontsize=9, color=c, rotation=90, bbox=dict(fc="white", ec="none", pad=.3, alpha=.85))
-    T(7.3, Y(.60) - .1, "coil, 1/2 in, 5.5 m,\nfalls all the way", fontsize=10, color=COL["m"])
+    T(7.3, Y(.60) - .1, "coil, 1/2 in, 7.2 m,\nfalls all the way", fontsize=10, color=COL["m"])
     # symbols
     def valve(n, label, dx=0, dy=.42, col="#222", ha="center", tri=.2):
         x, y = P(n); a.add_patch(Polygon([(x - tri * 1.2, y - tri), (x - tri * 1.2, y + tri), (x + tri * 1.2, y - tri), (x + tri * 1.2, y + tri)], fc=col, ec="white", lw=.8, zorder=7)); T(x + dx, y + dy, label, fontsize=10, ha=ha, bbox=dict(fc="white", ec="none", pad=.3, alpha=.85))

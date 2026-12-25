@@ -8,11 +8,11 @@
 
 - **Frost:** on paper, yes. Every drinking pipe falls to a drain and has air at its top (CALCULATED). About 0.5 L stays in pump, filter and mixers; **they may still crack.**
 - **Heater drain:** the Truma frost valve, on the heater's cold side. Truma uses it that way on its own 10 L water heater. The ThermOmegaTech valve is not suitable here.
-- **Scalding:** one central mixer at 43 °C and **two separate wired trips at 46 °C** keep the taps at 48 °C or less, also when the cold water goes away while one part is already dead (42 of 42 cases, 28 of them hard, CALCULATED). **SAF-18 is not met until tried with real parts:** probe within 1 second, relay and valve together within 2.
-- **Germs:** the tank stays at 65 °C. Behind the mixer stands at most 1.3 L at 43 °C, flushed by itself after a day without use. A German rule allows 3 L; the American advice is stricter, and 43 °C is worse than 45 for this. **A water specialist must decide.**
+- **Scalding:** one central mixer at 43 °C and **two separate wired trips at 46 °C** keep the taps under 49 °C, also when the cold water goes away while one part is already dead (45 of 45 cases, 30 of them hard, highest 48.5, CALCULATED). **SAF-18 is not met until tried with real parts:** probe within 1 second, relay and valve together within 2.
+- **Germs:** the tank stays at 65 °C. Behind the mixer stands at most 1.5 L at 43 °C, flushed by itself after a day without use. A German rule allows 3 L; the American advice is stricter, and 43 °C is worse than 45 for this. **A water specialist must decide.**
 - **Draining the drinking water takes one person about 8 minutes, tank and pump included and without power.** The minutes of hand work are ASSUMED. For **all** water aboard the service study counts about 38 minutes, so SAF-22 as written is not met. New wording [below](#the-10-minute-rule).
 - **No sewage stands in any pipe any more:** every fixture drains into the tank below it. Four of the seven drains first run up to 0.8 m above the floor, none under it.
-- **Weight: about 17 kg more than the water study counted,** and about 8 kg more once the shower that reuses its water is left out: 4.6 kg for pipes, valves and guards, 12.7 kg for tanks, trays and drains, less 9.6 for that shower, plus 0.6 to prepare for it. An earlier version said 7 and minus 2; **the fourth review showed that its tank stand did not fit over the wheel cover and that the tank floors were not carried.**
+- **Weight: about 20 kg more than the water study counted,** and about 11 kg more once the shower that reuses its water is left out: 6.9 kg for pipes, valves and guards, 13.4 kg for tanks, trays and drains, less 9.6 for that shower, plus 0.6 to prepare for it. An earlier version said 7 and minus 2; **the fourth review showed that its tank stand did not fit over the wheel cover and that the tank floors were not carried.**
 
 ![All pipes](../../water/plumbing/plumbing.svg)
 
@@ -52,24 +52,25 @@ Tank 65 °C, 6 L/min. **When the cold water fails no mixer is counted on,** beca
 | 1. One mixer per tap, 49 °C | 0 of 5 | 65 °C | Hot pipes stay hot | Out |
 | 2. One mixer per tap, 43 °C | 2 of 5 | 65 °C | The same | Out |
 | 3. And a self-shutting limiter | 2 of 5 | 65 °C, then a trickle | The same | Out |
-| 4. Two mixers in a row, 45 and 43 °C | 4 of 7 | 65 °C | 1.3 L at 45 °C | Better, not enough |
-| **5. One central mixer at 43 °C and two wired trips** | **16 of 16** | **47 °C** | 1.3 L at 43 °C, flushed daily | **Chosen, provisional** |
+| 4. Two mixers in a row, 45 and 43 °C | 4 of 7 | 65 °C | 1.5 L at 45 °C | Better, not enough |
+| **5. One central mixer at 43 °C and two wired trips** | **17 of 17** | **47 °C** | 1.5 L at 43 °C, flushed after a day without use | **Chosen, provisional** |
 | 6. Tank at 46 °C, one hour at 60 °C each night | 6 of 6 | 46 °C | **15 L all day where germs grow** | Best against scalding, weakest against germs, and the night valve can hide a fault. No hot water for 7 to 9 hours a night |
 | 7. Heat kept in a closed store at 48 °C, drinking water warmed only on its way to the tap | 4 of 4 | 46 °C | No stored hot drinking water at all | **Best idea on paper,** saves about 0.4 kWh a day and needs no heater drain. But no product found, 7.7 kW through a small exchanger that must also survive frost, and 1.4 to 1.5 showers in a row. Worth its own study |
 
 **Why two trips.** The cold water goes away at every power cut, leak alarm, empty tank or pump stop. That is ordinary, not a fault. So way 5 was tried in **every such state with every single dead part**, with pipes warm or cooled to 20 °C, at 6 and 10 L/min, and with probes that read 1 K too low. All 42 cases stay at 48 °C or less; in 14 of them the cold water is there and nothing much is asked.
 
 - **Trip A:** its probe cuts the hot valve XV-105 and the house valve XV-102 at 46 °C. Nothing pushes any more.
-- **Trip B:** its own probe of another type, own relay, own fuse and another make of controller and valve cut a second hot valve, XV-106, at the end of a 5.5 m coil of 1/2 in pipe. It holds the hot water whoever pushes. The probes sit 0.3 m and 0.6 m behind the mixer, where hot and cold have mixed.
-- **A limiter of 10 L/min** sits before them, because shower and kitchen together could draw about 13.
+- **Trip B:** its own probe of another type, own relay, own fuse and another make of controller and valve cut a second hot valve, XV-106, at the end of a 7.2 m coil of 1/2 in pipe. It holds the hot water whoever pushes. The probes sit 0.3 m and 0.6 m behind the mixer, where hot and cold have mixed.
+- **A limiter of 10 L/min** sits before them, because shower and kitchen together could draw about 13. **It may fail too:** with the earlier 5.5 m coil that alone gave 51 °C (found by the fifth review), so the coil grew to 7.2 m. Once a month the flow meter checks the limiter with both taps open.
 - Both work by wire, without the home server or the house controller; the limit controllers themselves are small electronics. A power cut or broken probe shuts them. While the house valve is shut, the hot valves get no power either.
-- **Limits for the parts:** probe 1 second (time constant), **relay and valve together 2 seconds.** Then at most 0.78 L slips past, and there are 0.84 L before the nearest tap. At 2.5 seconds, or with a probe of 1.5 seconds, it fails. One maker's page for the hot valve gives 0.1 to 0.2 s; for the house valve and the relays no figure was found.
+- **Limits for the parts:** probe 1 second (time constant), **relay and valve together 2 seconds.** Then at most 0.78 L slips past at 10 L/min, about 1.0 at 13, and there are 1.04 L before the nearest tap. At 2.5 seconds, or with a probe of 1.5 seconds, it fails. One maker's page for the hot valve gives 0.1 to 0.2 s; for the house valve and the relays no figure was found.
 - **Hot water running backwards to a cold tap.** When the cold water is gone, the heater's vessel could push up to 2 L out of the hot main through the by-pass or the mixer's cold port, past no probe at all. So the by-pass branches off behind check valve CV-102 and has a check of its own, CV-103; two or three parts must fail together. The hot valves also shut as soon as the pressure drops. Once a month: cold taps open, house valve shut, by-pass held; nothing may run.
 - **Seven pairs of dead parts still scald at 65 °C,** and so do two leaking check valves in a row. So hidden faults must be found. The two probes are compared all the time (2 K apart for 10 s trips both). Once a week the purge into the drain shuts each valve in turn, and the flow meter or probe must show it. Once a month a resistor in place of each probe plays 47 °C and the closing time is measured. Once a year real warm water does it. A proposal for controls, not written.
 - **Reset after a trip,** all taps shut. **First send everyone 2 m away from the outlets under the house:** up to 0.6 L at 65 °C comes out.
   1. Knob DV-107 open. First button: house valve on, toilet and garden valves locked shut, so that the meter counts only this water. Hold the cold by-pass HV-102 until 2 L have run and **three** probes read under 40 °C: the two trips and one more at the end of the coil.
-  2. Knob shut, by-pass **still held**. The second button works only when step 1 is done, by wire. It opens XV-106 and the purge valves for 1.5 L: the main behind runs cold too.
-  3. By-pass let go. Only then XV-105 can open. A switch on knob DV-107 keeps both hot valves without power while it is not shut, also after a power cut halfway. After any power cut the reset starts again at step 1.
+  2. Knob still open: let the by-pass go for 10 seconds, XV-105 without power. If any probe rises, XV-105 leaks or sticks open, and the reset is refused.
+  3. Hold the by-pass again, shut the knob, by-pass **still held**. The second button works only when steps 1 and 2 are done, by wire. It opens XV-106 and the purge valves for 1.5 L: the main behind runs cold too.
+  4. By-pass let go. Only then XV-105 can open. A switch on knob DV-107 keeps both hot valves without power while it is not shut, also after a power cut halfway. After any power cut the reset starts again at step 1.
   The mixer cannot do this rinse: with no hot water it shuts its cold side. Only cold water runs in the by-pass as long as its two checks hold.
 - **Filling after a drain:** heater off, its hand vent open until water comes. Then coil and main through the by-pass, each tap until no air has come for 10 seconds; a button lets the pump run 4 minutes past its low-pressure guard. Only then the hot valves.
 - **Nuisance:** the mixer may run 2 K over its setting, 45 °C, only 1 K under the trip. A cold mixer may also pass hot water for a moment at the first draw. False trips are likely until it is tuned on a bench.
@@ -82,18 +83,18 @@ Tank 65 °C, 6 L/min. **When the cold water fails no mixer is counted on,** beca
 
 | Place | Water | What renews it |
 | --- | --- | --- |
-| Hot main, central mixer to taps | 0.9 to 1.0 L to shower and basin, 1.3 L to the kitchen | Use. After 24 h without it QV-1 and QV-3 run about 1.5 L each into the drains, through open air |
+| Hot main, central mixer to taps | 1.1 to 1.2 L to shower and basin, 1.5 L to the kitchen | Use. After 24 h without it QV-1 and QV-3 run about 1.7 L each into the drains, through open air |
 | Shower valve | 0.05 L | The same flush runs through it |
 | Cold pipe to the kitchen | 0.2 L | Use, or QV-2 |
 | Cold pipe to the bath | 0.7 L | Toilet cup and garden feed hang at its end and draw every day |
 | Basin, main pipe to tap | 0.9 m each, under the 1 m of SAF-12; the spout is 0.35 m more | Use only |
-| Pressure tanks AC-101 and AC-102 | about 1.6 and 2.0 L | **Open:** a type that water flows through was not found |
+| Pressure tanks AC-101 and AC-102 | about 1.6 and 2.0 L | **Found, a candidate:** [Reflex Refix DD, 8 L](https://completepumpsupplies.co.uk/reflex-8-litre-flow-through-potable-expansion-vessel), 70 °C, 2.7 kg, £140 each. Water passes through it by its T-piece. 206 mm across and 335 high, larger than the 5 L drawn. The heater's one then sits **in** the cold feed, not on a side pipe. Not shown: US listing, whether it empties, how much really passes |
 | Last piece to spout and shower head | 0.35 to 0.95 m | Use only; the shower riser stays open to the air |
 
 - The German rule [W 551](https://www.weilheim-schongau.de/media/5621/09-arbeitsblatt-w-551.pdf), 5.5.2, allows 3 L between a central mixer and the farthest tap. That is the source for this layout.
 - The [CDC](https://www.cdc.gov/control-legionella/php/toolkit/potable-water-systems-module.html) wants mixers as close to the taps as possible and circulating hot water at 49 °C or more, and names 25 to 45 °C as the range germs like best. **Our 43 °C pipe lies inside that range.** It is a compromise between two dangers.
 - No bypass for a 60 °C flush is drawn: it would be a way for scalding water.
-- Under 55 °C in the tank the hot valves stay shut (SAF-12).
+- **The germ guard TS-108 has two probes,** one in the lowest water under the element, one at the top; the colder counts. Under 55 °C for 2 hours it shuts the hot valves, by wire. They open only after both have read 60 °C or more for 60 minutes without a break (SAF-12). The drawing had one probe and only the 55 °C. Water under a real element may stay cool: [a study of 151 L tanks](https://pmc.ncbi.nlm.nih.gov/articles/PMC11731276/) found that. **First bench test: the temperature at the very bottom while heating.**
 - A house left alone for three days is drained, not flushed.
 
 ## Draining the drinking water, one person, no power needed
@@ -170,9 +171,10 @@ The first drawing sent the sink 3.9 m under the floor into the toilet's tank. Se
 - **Full walls part toilet and shower water,** each side with its own dump valve, vent and level stop. The front tank's two vents join at the ceiling, far above the highest water. If a wall cracks, sewage could reach the shower pan. The dry trap and the 90% stop stand between; the walls must be welded in and tested with water on one side.
 - **They must empty below 5 L (SAF-05):** floors fall 2% across and 1% along the house's width to a low point at each valve. With the house 1° out of level at most about 2 L stay (CALCULATED); with level floors it was about 7.
 - **The emergency rinse (SAF-46) gets its own 25 L container.** This tank has no 25 L to keep free: it would then last 2 days instead of 2.8.
-- **Runs above the floor,** at 2%: kitchen sink 0.8 m under the low shelves, basin 0.5 m between shower and toilet, dosing machine 0.4 m (its outlet is ASSUMED), relief funnel 0.4 m. All fit under 175 mm. Holes in cabinets and walls are for layout.
+- **Drain places corrected (fifth review):** the kitchen pipe met the rear tank's wall, and four others left no room for a flange, because the test looked only at the middle of each pipe. Every pipe now has 25 mm round it: kitchen x 3,490 y 1,640, basin x 670 y 870, shower y 470, garden tray y 910, dosing machine x 3,490, relief funnel y 1,680. The front tank's two walls moved 20 mm for the toilet's flange.
+- **Runs above the floor,** at 2%: kitchen sink 0.85 m under the low shelves, basin 0.5 m between shower and toilet, dosing machine 0.4 m (its outlet is ASSUMED), relief funnel 0.4 m. All fit under 175 mm. Holes in cabinets and walls are for layout.
 - **Two walls run lengthwise through each dirty tank,** for the day somebody drives off with water in it. The sway study found that with one wall a half full tank swings at the house's own rate (its runs with two are going, not reviewed). Rule stays: **empty before driving, the drinking tank too.**
-  - **Front:** full walls at y 925 and 1,280, toilet water between them, grey water on both sides. Widths 510, 355 and 450 mm. Two 40 mm tubes, welded through the toilet chamber at floor and top, join the grey sides, so two dump valves stay enough.
+  - **Front:** full walls at y 945 and 1,300, toilet water between them, grey water on both sides. Widths about 530, 355 and 430 mm. Two 40 mm tubes, welded through the toilet chamber at floor and top, join the grey sides, so two dump valves stay enough.
   - **Rear:** walls at y 856 and 1,290, widths about 400, 430 and 400 mm, each with a 40 mm hole at the floor and one at the top.
   - **Weight:** about 0.5 kg for each front wall and 0.3 for each rear one, counted.
   - **Cleaning still works, with two demands:** each of the six cells needs its own rinse nozzle from above, and the sink a strainer, or food blocks the lower hole. The toilet chamber has no holes at all, only a tube along one side that must not trap paper. To be tried with clean water.
@@ -186,19 +188,19 @@ The first drawing sent the sink 3.9 m under the floor into the toilet's tank. Se
 
 Every tank is taken **full**, although it travels empty: somebody will forget. Loads from SAF-06: 3 g up and down, 0.8 g braking, 0.5 g sideways, more than the 0.4 g stop asked for. Aluminium up to 160 MPa.
 
-**A plastic tank must lie on its whole floor.** [Den Hartog](https://www.denhartogindustries.com/frequently-asked-questions/) says so, and between the bars drawn before the floors would have sagged 12 to 25 mm over the years (the reviewer's sum), more than their fall. **Now the 30 mm of foam that each tank needs anyway gets an aluminium skin of 0.5 mm on both sides and becomes its tray.**
+**A plastic tank must lie on its whole floor.** [Den Hartog](https://www.denhartogindustries.com/frequently-asked-questions/) says so, and between the bars drawn before the floors would have sagged 12 to 25 mm over the years (the reviewer's sum), more than their fall. **Now the 30 mm of foam that each tank needs anyway gets an aluminium skin of 0.5 mm on both sides and becomes its tray.** Because the floors fall 2% and 1%, the foam is cut to that slope, 30 mm at its thinnest; on flat foam up to 18 mm of air would have stood under the high side (fifth review).
 
 | | Full, kg | Held by | Worst stress or load (CALCULATED) | Weight, kg |
 | --- | --- | --- | --- | --- |
-| Front tank | 139 | Tray, hung by an edge angle and four hangers on each long side; corner stops | At 3 g: skins 16 MPa, foam 0.05 MPa of shear, edge 32 MPa. Sag at rest 0.5 mm | 5.9 |
-| Rear tank | 79 | The same | 10, 0.03 and 17 MPa; 0.4 mm | 5.8 |
-| Drinking tank | 219 | Tray with sides as high as the tank, on two rows of legs; 3 [webbing straps](https://uline.com/Product/Detail/H-5565/Cargo-Control/LiftAll-Endless-Cam-Buckle-Style-Tie-Downs-1-x-15-1000-lb-Capacity) of 1.3 kN, end and side stops | 19 and 0.07 MPa, edge of the row beside the wheel cover 118 MPa, straps 54% | 10.9 |
+| Front tank | 139 | Tray, hung by an edge angle and four hangers on each long side; corner stops | At 3 g: skins 16 MPa, foam 0.05 MPa of shear, edge 32 MPa. Sag at rest 0.5 mm | 6.2 |
+| Rear tank | 79 | The same | 10, 0.03 and 17 MPa; 0.4 mm | 6.1 |
+| Drinking tank | 219 | Tray with sides as high as the tank, on two rows of legs; 3 [webbing straps](https://uline.com/Product/Detail/H-5565/Cargo-Control/LiftAll-Endless-Cam-Buckle-Style-Tie-Downs-1-x-15-1000-lb-Capacity) of 1.3 kN, end and side stops | 19 and 0.07 MPa, edge of the row beside the wheel cover 118 MPa, straps 54% | 11.0 |
 | Garden tanks | 180 | 4 webbing straps, floor rings, stops | Straps 33% | 1.7 |
 | Vessels, feed tank, flush cup | | Clips and one strap | | 0.8 |
-| **All of these** | | | | **25.1, was 15** |
+| **All of these** | | | | **25.8, was 15** |
 | **Drains, traps, vents** | | [Pipe by its sheet](https://www.westlakepipe.com/sites/default/files/PL-LC-001-US-EN-0522.1_D1785-D2665.pdf), vents in thin 32 mm pipe | | **8.5, was 11** |
 | **Dirty tanks** and a second dump valve | | 16.7 and 10.0 kg, by wall area | | **27.5, was 22.4** |
-| **Together** | | | | **+12.7** |
+| **Together** | | | | **+13.4** |
 
 - **The drinking tank steps over the wheel cover.** The old stand would have stood inside it. Now 0.5 m of the tank's width goes down to 150 mm above the floor and 0.2 m lies over the cover with 5 mm of air. Top still at 500 mm, 200 L (corners ASSUMED). It is a tank made to order.
 - **Its tray is also the leak tray of SAF-35:** sides as high as the tank, so a hole in the side cannot spray past; a 40 mm drain through the floor; a sensor at each end that shuts the main valve. Sizes from the safety sums on `gate4/run-tests-2`, which must be run again for the stepped tray. Where the drain comes out is open: not over the battery.
@@ -318,14 +320,14 @@ Kurt decided on 2026-12-25: storage tanks pumped down to 25 L, roots stay wet, p
 
 ## Parts
 
-[tanks.md](../../water/plumbing/tanks.md) has every tank with litres, walls, slope, drain and weight; when layout's redraw is ready only the lengths in `plumbing.yaml` change. [parts.csv](../../water/plumbing/parts.csv) has each valve with link, price and limits. **25.6 kg, against about 21 kg for the same things in the water study.** Prices found: $3,444, €1,062 and £770, together roughly $5,700 at guessed exchange rates, without main valve, vessels, pipe, straps and shipping. Several kinds of valve show no American drinking water certificate.
+[tanks.md](../../water/plumbing/tanks.md) has every tank with litres, walls, slope, drain and weight; when layout's redraw is ready only the lengths in `plumbing.yaml` change. [parts.csv](../../water/plumbing/parts.csv) has each valve with link, price and limits. **27.9 kg, against about 21 kg for the same things in the water study.** Prices found: $3,802, €1,062 and £1,050, together roughly $6,400 at guessed exchange rates, without main valve, pipe, straps and shipping. Several kinds of valve show no American drinking water certificate.
 
 **A doubt to clear first:** the house valve XV-102 needs 0.55 bar "operating pressure". If that means a loss across the valve, the taps would go weak.
 
 ## What does not fit or is not settled
 
 1. **Tanks:** the front tank grows by 180 x 20 mm and 25 mm in depth, the rear one shrinks by 225. Layout, trailer and sway must agree, also on where the trays hang. The toilet's outlet at x 300, y 1,227 is ASSUMED.
-2. **Shower valve, riser and head sit on the front wall** (moved 2026-12-25): the sun wall there holds the bath window, a way out in a fire. Pipes on that wall stay below 360 mm. The shower's drain is at x 430, y 450, as in the floor plan, straight down into the tank. **Room behind the shower.** The pipes need 35 to 40 mm at the front wall and the sun wall. The shower then has 800 by 806 mm inside: exactly the least the brief allows, less wall thickness.
+2. **Shower valve, riser and head sit on the front wall** (moved 2026-12-25): the sun wall there holds the bath window, a way out in a fire. Pipes on that wall stay below 360 mm. The shower's drain is at x 430, y 470, 20 mm further in than the floor plan has it, so that its flange fits the tank, straight down into the tank. **Room behind the shower.** The pipes need 35 to 40 mm at the front wall and the sun wall. The shower then has 800 by 806 mm inside: exactly the least the brief allows, less wall thickness.
    - **The battery's place is open.** The place under the neck, outside the front wall, was ruled out by the fire review, so the two pipes may pass on the room side of that wall as drawn. No pipe goes through it.
 3. **The garden tank by the wall** (x 1,610 to 1,970) stands in the way: a notch of about 60 by 200 mm costs 4 L.
 4. **Under the dosing machine** there are 175 mm of height, and the wheel cover takes the wall side of it.
@@ -337,7 +339,7 @@ Kurt decided on 2026-12-25: storage tanks pumped down to 25 L, roots stay wet, p
 
 | Who | Question |
 | --- | --- |
-| Water hygiene | Is 1.3 L at 43 °C with a daily flush acceptable next to a tank at 65 °C, or should the pipe be hotter and the scald risk solved otherwise? |
+| Water hygiene | Is 1.5 L at 43 °C with a daily flush acceptable next to a tank at 65 °C, or should the pipe be hotter and the scald risk solved otherwise? |
 | Water hygiene | How are pipes and tank disinfected after a drain without chlorine? |
 | Water hygiene | Is way 7, no stored hot drinking water, better? |
 | Plumber | May a Caleffi 521 (ASSE 1070) be the central mixer? Which shower valve is accepted at 1 bar? |
@@ -355,6 +357,6 @@ Kurt decided on 2026-12-25: storage tanks pumped down to 25 L, roots stay wet, p
 
 **First tests, on a board:** (1) central mixer, both probes, valves, limiter and coil: shut the cold ten times, also with one trip dead and the pipe cold, fast thermometer at the tap. (2) Fill, cut the power, let it cool to 2 °C, weigh what stays. (3) Freeze the rest to -20 °C and look for cracks.
 
-**Reviews.** Four by separate reviewers, 49 findings. The first three (15, 12 and 10) found among others: scalding with one dead part, drain steps that needed power, a reset that did not rinse, the toilet dropping into the shower's side, a weight saving that was not there. The fourth, 12 points, looked at the last changes and found four serious ones: hot water running backwards through the by-pass, a reset that could be passed without rinsing, a tank stand inside the wheel cover, tank floors without support. All 12 are acted on above; **these newest changes were tested, not reviewed again.** Still open: vessels, outlet places, how fast house valve and relays are, frame bolts, the glued trays.
+**Reviews.** Five by separate reviewers, 60 findings. The first three (15, 12 and 10) found among others: scalding with one dead part, drain steps that needed power, a reset that did not rinse, the toilet dropping into the shower's side, a weight saving that was not there. The fourth, 12 points, looked at the last changes and found four serious ones: hot water running backwards through the by-pass, a reset that could be passed without rinsing, a tank stand inside the wheel cover, tank floors without support. All 12 were acted on. **The fifth** (11 points, with the [hot water study](hot-water-power.md)) confirmed the by-pass, volumes and tray sums, and found three serious ones: a kitchen drain that missed its tank, a germ guard that was not specified, and water behind the mixer that no heating reaches. All are acted on above; **these last corrections were tested, not reviewed again.** Still open: room for the larger vessels, outlet places, how fast house valve and relays are, frame bolts, the glued trays.
 
 **Files:** `water/plumbing/`, `tests/test_plumbing.py`, [DEC-041](../../decisions/DEC-041.md).

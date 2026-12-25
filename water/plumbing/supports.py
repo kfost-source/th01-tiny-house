@@ -21,12 +21,13 @@ def tray(load_kg_m2, span_m, g=1.0):
 SKINS = 3.2                                                                  # kg/m2, two skins of 0.5 mm and glue, CALCULATED; the foam is counted with the heated covers
 FOAM_G, FOAM_SHEAR = 8e6, .20                                                # Pa, MPa: shear stiffness and strength of XPS of 300 kPa, ASSUMED from memory
 EDGE = angle(30)
+def wedge(x, y): return x * y * (.02 * x / 2 + .01 * y / 4) * 35                 # kg of foam that fills the slope under a floor falling 2% and 1%, so that all of it is carried
 
 
 def slung(kg, box, wall, litres):
     """Tank lying with its whole floor on its tray; the tray hangs by an angle along both long edges, four hangers each. Angle and hangers lie within the 30 mm of side foam, so nothing stands outside the tank's own outline."""
     x, y = (box[1] - box[0]) / 1000, (box[3] - box[2]) / 1000; m = kg + litres; rest, bump = tray(m / x / y, x), tray(m / x / y, x, DOWN); each = m * G * DOWN / 8
-    return dict(full_kg=round(m), rest=rest, at_3g=bump, edge_mpa=beam(each, y / 4, EDGE), hanger_n=round(each), stop_n=round(m * G * STOP), side_n=round(m * G * SIDE), kg=round(x * y * SKINS + 2 * y * EDGE["kg_m"] + 8 * .15 + .6, 1))      # 0.15 kg for hanger and bolts, four corner stops of 0.15 kg
+    return dict(full_kg=round(m), rest=rest, at_3g=bump, edge_mpa=beam(each, y / 4, EDGE), hanger_n=round(each), stop_n=round(m * G * STOP), side_n=round(m * G * SIDE), kg=round(x * y * SKINS + 2 * y * EDGE["kg_m"] + 8 * .15 + .6 + wedge(x, y), 1))      # 0.15 kg for hanger and bolts, four corner stops of 0.15 kg
 
 
 def shell_kg(t):
@@ -40,7 +41,7 @@ def main():
     # Drinking tank with a step: low part y 262 to 760, floor at 150; 202 mm of it reach over the wheel cover (top at 172), floor at 208. One tray of the same kind under both, on two rows of legs at y 262 and 760
     m = 219; over = 48; low = m - over; sec = angle(40); row = (low * 249 + over * (498 + 101)) / 498 * G * DOWN      # N on the row beside the wheel cover
     o["drinking tank"] = dict(full_kg=m, rest=tray(low / 1.11 / .498, .498), at_3g=tray(low / 1.11 / .498, .498, DOWN), row_n=round(row), edge_mpa=beam(row / 2, .555, sec), arm_mpa=round(over * G * DOWN / 3 * .101 / sec["z_mm3"] * 1e3), webs=3, up_n=round(m * G * UP), web_share=round(m * G * UP / 6 / WEB["wll_n"], 2), end_stop_each_n=round(m * G * STOP / 2), side_stop_each_n=round(m * G * SIDE / 2),
-                              kg=round(1.11 * .70 * (SKINS + 1.05) + 3.62 * .32 * .8 * 2.7 + (2 * 1.11 + 3 * .17 + 3 * .12 + 3 * .2) * sec["kg_m"] + .8 + 3 * WEB["kg"] + 6 * .06 + 8 * .1 + .3, 1))      # tray, its sides as high as the tank, 0.8 mm; rows, legs, arms; feet and bolts; webs, anchors, stops; 40 mm drain and two sensors
+                              kg=round(1.11 * .70 * (SKINS + 1.05) + 3.62 * .32 * .8 * 2.7 + (2 * 1.11 + 3 * .17 + 3 * .12 + 3 * .2) * sec["kg_m"] + .8 + 3 * WEB["kg"] + 6 * .06 + 8 * .1 + .3 + 1.11 * .70 * .0055 * 35, 1))      # tray, its sides as high as the tank, 0.8 mm; rows, legs, arms; feet and bolts; webs, anchors, stops; 40 mm drain and two sensors
     o["garden tanks"] = dict(full_kg=180, webs=4, up_n=round(180 * G * UP), web_share=round(180 * G * UP / 8 / WEB["wll_n"], 2), stop_n=round(180 * G * STOP), side_n=round(180 * G * SIDE), kg=round(4 * WEB["kg"] + 8 * .06 + 6 * .1, 1)); o["vessels, feed tank, flush cup"] = dict(kg=.8)
     straps = round(sum(v["kg"] for v in o.values()), 1)
     dr = {q["id"]: round(q["m"] * PIPE[q["size"]], 2) for q in D["used"]}; dr |= {"three vents, two and two joined at the ceiling, two through the roof": round(7.2 * VENT, 2), "six dry traps": 1.2, "backwater valve and hand valve": .6, "hose to pump the garden low": .3, "fittings": .8, "caps and hose ends": .5}
@@ -60,7 +61,7 @@ def draw(out):
         for ex in (x[0], x[1] - 30): a.add_patch(R((ex, x[2]), 30, x[3] - x[2], fc="#555", ec="none", zorder=4)); [a.add_patch(R((ex - 6, x[2] + (i + .5) * (x[3] - x[2]) / 4 - 25), 42, 50, fc="#111", ec="none", zorder=5)) for i in range(4)]
         for cx, sx in ((x[0], 1), (x[1], -1)):
             for cy, sy in ((x[2], 1), (x[3], -1)): a.plot([cx, cx, cx + 80 * sx], [cy + 80 * sy, cy, cy], color="#c0281c", lw=5, zorder=5)
-    c = t["front"]["toilet_chamber"]; a.add_patch(R((c["x"][0], c["y"][0]), c["x"][1] - c["x"][0], c["y"][1] - c["y"][0], fc="#c9a27a", ec="#7a4a1e", lw=3, zorder=3)); [a.plot([680, 680], [900, 1285], color="#7a4a1e", lw=6, zorder=4), T(a, 630, 1120, "40 mm tubes", fontsize=8, rotation=90)]; [a.plot([2935, 3540], [w, w], color="#7a4a1e", lw=3, ls=(0, (3, 1)), zorder=3) for w in t["rear"]["walls_y"]]; l = C.used_litres(D); T(a, 430, 1050, f"toilet\n{l['front, toilet']} L", fontsize=9); T(a, 455, 440, f"grey {l['front, grey']} L, both sides", fontsize=9); T(a, 455, 1520, "grey", fontsize=9); T(a, 3237, 1420, f"REAR TANK under the floor\nkitchen, {l['rear, kitchen']} L", fontsize=9, bbox=dict(fc="white", ec="none", alpha=.85)); T(a, 455, 1870, "FRONT TANK under the floor", fontsize=9, bbox=dict(fc="white", ec="none", alpha=.85))
+    c = t["front"]["toilet_chamber"]; a.add_patch(R((c["x"][0], c["y"][0]), c["x"][1] - c["x"][0], c["y"][1] - c["y"][0], fc="#c9a27a", ec="#7a4a1e", lw=3, zorder=3)); [a.plot([680, 680], [920, 1305], color="#7a4a1e", lw=6, zorder=4), T(a, 630, 1140, "40 mm tubes", fontsize=8, rotation=90)]; [a.plot([2935, 3540], [w, w], color="#7a4a1e", lw=3, ls=(0, (3, 1)), zorder=3) for w in t["rear"]["walls_y"]]; l = C.used_litres(D); T(a, 430, 1070, f"toilet\n{l['front, toilet']} L", fontsize=9); T(a, 455, 440, f"grey {l['front, grey']} L, both sides", fontsize=9); T(a, 455, 1520, "grey", fontsize=9); T(a, 3237, 1420, f"REAR TANK under the floor\nkitchen, {l['rear, kitchen']} L", fontsize=9, bbox=dict(fc="white", ec="none", alpha=.85)); T(a, 455, 1870, "FRONT TANK under the floor", fontsize=9, bbox=dict(fc="white", ec="none", alpha=.85))
     a.add_patch(R((2170, 60), 1110, 700, fc="#d9ebf8", ec="#1f6fb4", lw=2, zorder=6, alpha=.9)); T(a, 2725, 180, "DRINKING TANK, 200 L, steps over the wheel cover", fontsize=9)
     for x in (2355, 2725, 3095): a.add_patch(R((x - 12, 40), 24, 740, fc="#e07b16", zorder=7))
     for x, y in ((2146, 200), (2146, 540), (3280, 200), (3280, 540)): a.add_patch(R((x, y), 24, 80, fc="#c0281c", zorder=8))

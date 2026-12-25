@@ -12,7 +12,7 @@
    "minutes": 0.0
   },
   "coil": {
-   "litres": 0.76,
+   "litres": 0.95,
    "pushed_out_by_vessel": 0,
    "top_m": 0.61,
    "bottom_m": 0.04,
@@ -20,7 +20,7 @@
    "air": [
     "VB-M"
    ],
-   "metres": 6.64,
+   "metres": 8.34,
    "minutes": 0.2
   },
   "cold": {
@@ -126,13 +126,13 @@
  },
  "tank_minutes_frost_valve": 49,
  "litres_behind_central_mixer": {
-  "KIT": 1.33,
-  "BAS": 0.97,
-  "SH-1": 0.91
+  "KIT": 1.52,
+  "BAS": 1.17,
+  "SH-1": 1.11
  },
  "taps_hot": {
   "KIT": {
-   "l_min": 5.3,
+   "l_min": 5.2,
    "wanted": 4.0,
    "pump_bar": 2.33
   },
@@ -166,10 +166,10 @@
  },
  "pipe_m": {
   "q": 0.8,
-  "h": 15.9,
+  "h": 17.6,
   "t": 18.9
  },
- "pipe_kg": 2.83,
+ "pipe_kg": 2.97,
  "used_tanks_l": {
   "front, toilet": 33,
   "front, grey": 89,

@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Hot water power checked and compared (`water/hotwater/`, `reports/gate-2/hot-water-power.md`): 1.6 to 2.0 kWh a day today, 1.6 planned with a foam jacket, 0.9 not reached. No shared number changed.
+- Hot water power checked and compared (`water/hotwater/`, `reports/gate-2/hot-water-power.md`): 1.7 to 2.1 kWh a day today, 1.6 planned with a foam jacket, 0.9 not reached. Plumbing after its fifth review: used-water drains moved clear of the tank walls, coil 7.2 m, germ guard with two probes, sloped foam trays. No shared number changed.
 - Complete plumbing on paper for the shorter gooseneck (`water/plumbing/`, `reports/gate-2/plumbing.md`): drawing, pipe list, parts, drain-down steps, seven ways against scalding compared, each drain into the tank under it, tank trays and straps, dirty tanks in frost, the shower that reuses its water prepared but left out (DEC-041 provisional). No shared number changed.
 - **Correction, safety:** nobody sleeps in the house when the forecast low is under -20 °C, also not on shore power. The exception named in an earlier entry below was wrong and is withdrawn after climate's review.
 - Control system concept (DEC-025): `software/control/`, `sim/controls/`, `reports/gate-1/controls.md`. Hard-wired safety, six small controllers, server on top; tested against a simulated house with single faults. New hazards HZ-60 and HZ-61. SYS-003 and SYS-009 are not fully met.
