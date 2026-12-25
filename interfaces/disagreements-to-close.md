@@ -18,7 +18,8 @@ When the commit is in main the point can be closed, unless the last column names
 
 | Point | Settled by | Rest |
 | --- | --- | --- |
-| N-13 roof anchor | c1dab8c, SAF-26: platform with a rail, the leash is only an extra, its anchor tested to 22 kN | Build plan names a platform and 22 kN |
+| N-13 roof anchor | c1dab8c, SAF-26: platform with a rail, the leash is only an extra, its anchor tested to 22 kN | Build plan names both (f7df8ef). Whether plate and roof carry 22 kN is not calculated |
+| N-10 front legs | f7df8ef: 52 kN each in the build plan and in T-04, until the newer sum is reviewed | The review of that sum |
 | N-01, M-59 bed door | c1dab8c, SAF-14: the tight door stands open, shuts on smoke, 10 cm² of cracks at most, then a no-air sound within 60 s | Cracks not measured; the sounder is not drawn |
 | M-55 eye rinse | c1dab8c, SAF-15 and 46: own container of 25 L, 15 minutes, no power | No acid aboard until it is shown |
 | M-30 vent too weak | 2e830c2, card 5: bed window wide open, the small vent is not enough | |
@@ -102,7 +103,6 @@ When the commit is in main the point can be closed, unless the last column names
 | **N-27** | Guides | Routines 1 and 5 still allow sleeping on battery at 14 °F (-10 °C) and 32 °F. "On battery nobody sleeps here with a forecast low under 50 °F (10 °C). On shore power 5 °F (-15 °C) with both units, 23 °F (-5 °C) with the room unit alone, and only with 90% in both halves at bedtime." |
 | **N-49** | Guides | Card 4: "At the bed too cold: dress, go to the warm vehicle, then pack in turns. Its engine runs only with everybody out of the house, or unhitched and 10 m away." The marks 15 °C for 20 minutes and 13 °C at once are climate's, taken over by the project lead, provisional |
 | **N-28** | Guides | Card 4, line 9: "Leave while one unopened 10 L can is left." |
-| **N-10** | Build plan | "Front legs 52 kN each until the newer sum is reviewed." The parts list still says 44 |
 | **M-52** | Plumbing | The proposed wording of SAF-22 (8 minutes for the drinking side, dirty tanks survive freezing) goes to requirements |
 | **M-12, M-21** | Plumbing | "The waste sum counts the dosing machine's rinse water." "The house has ... water zones": one number, in every text |
 | **N-03** | Garden | "The mushroom boxes are opened only while their fan runs, and an alarm says when it stands still." Agreed by the garden |
