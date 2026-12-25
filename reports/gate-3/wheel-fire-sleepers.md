@@ -2,7 +2,7 @@
 
 2026-12-25. Judgment asked by the project lead, by reading and hand sums only. Fire and sensor times: `floor-pack-road.md` (gate3/floor-pack-road 62a1ce1). People: `sim/fire/wheel_fire.py`. **Nobody has tried it, and nothing here is safe.**
 
-**Result: it can't be shown, and no margin can be stated.** People need about one and a half minutes to the ground. The bare battery leaves more than that on paper. But the first danger is another one: the fire may break a window over the wheels, and for ours nobody knows when. On burning test buses it took 4 min 40 s and more, counted from a steadily burning tire. Without a siren outside sensors set off, there is no time to speak of.
+**Result: it can't be shown, and no margin can be stated.** People need about one and a half minutes to the ground. The bare battery leaves more than that on paper. But the first danger is another one: the fire may break the garden window over the wheels. By the windows study all its strong panes can be gone 70 to 124 s after full flames, and it is counted as open after 60. **From then on the shut bed door is what holds,** and how tight it is has not been shown. Without a siren outside sensors set off, there is no time to speak of.
 
 **The way out: the bed window on the side away from the burning wheel, both people by the same one.** The front door is lost if the door-side wheel burns, the glass door is 0.8 m behind the rear tires. Each bed window ends 3.3 m (door side) or 3.5 m (sun side) ahead of the front tire on its own side; the window on the other side has the house between.
 
@@ -17,12 +17,26 @@ Seconds after the siren, ladder hanging, one at a time on it, 2,000 random mixes
 | One person needs help, the helper follows behind | 89 (77 to 103) | 112 | 169 |
 | Needs help, and both wake twice as slowly | 117 (90 to 147) | 158 | 215 |
 
-- **Against the windows over the wheels: unknown, and this decides.** In the bus tests nobody could have survived 7 minutes near the fire and 11 anywhere, **counted from when the fire came in through the windows,** by the road study's reading of the abstract; when they broke is not in it. The garden window stands in the flames on the sun side.
+- **Against the garden window over the wheels: it does not hold long enough** (`window-over-wheels.md`, gate2/wind-on-glass 3633372, hand sum), so the bed door decides, next section. In the bus tests nobody could have survived 7 minutes near the fire and 11 anywhere, **counted from when the fire came in through the windows,** by the road study's reading of the abstract; when they broke is not in it. The garden window stands in the flames on the sun side.
   - **The road thread since found bus figures in two NIST papers** (read through a reader that sums up: [1](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=911549), [2](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=911743)): windows broke after 4 min 40 s and 6 min 3 s over plastic and glass fibre panels, 9:48 with a steel deflector, not within 41 min over steel panels. The clock there starts when the tire burns steadily by itself; the glass was laminated and double.
   - **They do not carry over to our window,** whose glass and height differ. They make "a minute or two" look gloomy, and they show what helps: **steel outside above the wheels.** Our slowest are 40 m away 188 s after the siren, the siren up to 30 s after the heat.
 - **Against the battery:** about 270 s from the siren until bare cells pass 80 °C (road study, one simple model). The slowest are 40 m away 55 to 120 s before that.
 - **Against SYS-011 (60 s to the ground): not met,** as before.
 - **No siren, no time.** The smoke alarms indoors ring only once smoke is inside.
+
+## How long does the bed door hold?
+
+Harsh reading: 60 s after full flames the window is open and the whole room beyond is at once full of black smoke of 300 °C. The door shut before that, 10 s after the siren. Seconds from the window's opening until sight in the bed space is under 3 m, for thin / middle / thick smoke, bed window already open (`wheel_fire.py`, CALCULATED, leak and smoke ASSUMED, not reviewed):
+
+| Cracks of door and fan hole together | Holds | Needed: middle 28 to 49, slowest 93, with help 120 |
+| --- | --- | --- |
+| **10 cm², as asked** | 489 / 231 / **112** | Yes, except help in thick smoke |
+| 30 cm² | 163 / 77 / 37 | Middle case, not the slowest |
+| 92 cm², worn | 53 / 25 / 12 | **No** |
+
+- **So 10 cm² is a condition for sleeping, not a wish:** measured on the built door, and again every year. The door is not designed; its leak and its force on the handle are unsolved (`bed-fan-hole.md`).
+- **If it sticks open** (we count 15% of the times), smoke reaches the bed soon after the window goes. Nothing here holds then. A fire curtain inside the garden window (windows study, about 12 kg, untested) would be the second barrier for that. First the door, which helps in every fire; the curtain is for the fire engineer to judge.
+- The garden's sun roller of plastic is up at night.
 
 ## If the fire is on the ladder's side
 
@@ -37,7 +51,7 @@ Seconds after the siren, ladder hanging, one at a time on it, 2,000 random mixes
 3. A ladder at each bed window that is there whenever somebody sleeps, checked every evening.
 4. On the ground: walk forward and away from the house, not back along the wall for shoes or the fire extinguisher. 40 m away, upwind.
 5. Nothing that burns within 1.5 m, an hour's wait after a drive (road study).
-6. Fire people should judge first: how soon does the garden window over the wheels break, and does steel cladding or a shutter there buy the two to three minutes people need?
+6. Fire people should judge first: does the bed door hold at 10 cm², and is a second barrier at the garden window needed?
 
 **Unsolved:** somebody who can't climb at all, a siren that doesn't sound, deep frost and dark with bare feet on a steel ladder.
 
