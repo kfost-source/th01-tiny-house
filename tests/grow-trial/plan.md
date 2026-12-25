@@ -29,14 +29,14 @@ One lamp over 0.53 m² on a table: 9 lettuce plants in turn, 4 chard and one tra
 
 | It would show | It would not show |
 | --- | --- |
-| Whether lettuce, chard and pea shoots, 58% of the plant harvest, are nearer the low or the expected yield. Low is about 36% under expected, more than the error of the light | A yield per mole good enough for `crops.csv`: a lux meter under a grow lamp may be 20% off (ASSUMED) |
-| Whether a pea tray gives more food than its seed: five trays, weighed | Cucumber, tomato and potato, 30% of the plant harvest, and mushrooms |
+| Whether lettuce, chard and pea shoots, 58% of the plant harvest, give a fair harvest at all: a yield under half of what is expected would stand out | **Whether yields are nearer low or expected.** For shoots low is only 22% under expected, and a lux meter under a grow lamp may be 20% off (ASSUMED) |
+| Whether a pea tray gives more food than its seed: five trays, one sample of each dried in the oven and compared by dry weight | Cucumber, tomato and potato, 30% of the plant harvest, and mushrooms |
 | Real minutes of work a day, real kWh, waste | The 33 minutes for the whole garden |
 | How often a beginner loses a batch | Disease over months, a sealed garden, sun, the dosing machine |
 
 Expected by week 9: lettuce 0.76 kg (0.49 to 1.09), chard 0.30 (0.19 to 0.42), pea shoots 1.4 (1.1 to 1.7).
 
-**What to decide with it:** if lettuce and shoots both come in at the low value, lower the harvest target now and skip the dearer trial's first stage. If they come in near the expected value, buy or borrow the light sensor for one day, measure the same lamp, and the old numbers become usable. Nothing but the lux meter, the drops and the salt meter is lost by starting small, about 100 USD.
+**What to decide with it:** only whether the routine works and whether a crop fails badly. It does not set the harvest target. **A light sensor borrowed for one day at the start changes that:** then the lamp is known to about 5%, and low can be told from expected for lettuce and chard. If the trial grows into stage 1, the lux meter, drops and salt meter are lost, about 120 USD. Open a window or run a fan: 1.2 L of water a day goes into the room.
 
 ## What to expect
 

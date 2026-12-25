@@ -43,6 +43,7 @@ def test_small_trial_fits_its_lamp_and_price():
 def test_spore_free_winter_by_hand():
     t = pd.read_csv(ROOT / "garden/spore_free_winter.csv", index_col=0); c = G.C.yield_exp
     assert t.exp["all 2.5 m2 of shelves open"] == pytest.approx(14 * c.lettuce + 14 * c.chard + 7 * c.basil + 5 * c.pea_shoot, abs=1)
+    assert t.exp["all 2.5 m2 of shelves open, 0.5 m2 a crop"] < 300 < t.exp["all 2.5 m2 of shelves open"]             # the answer hangs on allowing 1.0 m2 of one crop
 
 
 @pytest.mark.parametrize("mode,full", [("full garden", True), ("winter mode", False)])
