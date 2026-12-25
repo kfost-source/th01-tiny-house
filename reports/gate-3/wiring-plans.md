@@ -7,10 +7,10 @@
 - The missing circuits are drawn, nine sheets. A small program tries every sheet: each wire broken, each contact stuck, each relay stuck, against 19 events in three states of the household. **No single one of these keeps a danger running,** except the hand switch for the garden lamps, where one stuck contact leaves half the lamps on.
 - **One whole sensor or switch that always says "well" goes unnoticed** for refrigerant, wet floor, the truck plug's socket, one gas fan's air switch, and the main or red switch itself. Smoke, carbon monoxide, battery gas, wheels, frame watch, water and heat at the batteries have two devices each.
 - **That checks the plan on paper, not a house.** Still to be tried: two faults at once, shorts between wires, wrong wiring, timing, fire in the bay.
-- **72 hours without sun is not reachable where the house needs heat.** Aged battery, everything off that may go off: about 58 h with no heating at all, 23 h in a Minneapolis January.
-- Weight of the power equipment: 160 kg, was 154. The old packs' cables are out, 170 relays and contactors are in.
-- The relays need more power than planned: 56 W off the grid instead of 12.
-- **New on 2026-12-25, evening: a lock in the wires.** After heat, battery gas, water or fire at the batteries, or when a half drops out by itself, START stays dead until a professional turns a key inside the closed bay (section "The lock"). It holds after a power loss, and a dead sensor locks too. No single fault gets past it on paper.
+- **72 hours without sun is not reachable where the house needs heat.** Aged battery, everything off that may go off: about 57 h with no heating at all, 22 h in a Minneapolis January.
+- Weight of the power equipment: 161 kg, was 154. The old packs' cables are out, 194 relays and contactors are in.
+- The relays need more power than planned: 63 W off the grid instead of 12.
+- **New on 2026-12-25, evening: a lock in the wires.** After heat, battery gas, water or fire at the batteries, or when a half drops out by itself, START stays dead until a professional turns a key inside the closed bay (section "The lock"). It holds after a power loss, and a dead sensor locks too. **Two readers got past the first versions. The lock is now a new, simpler one (DEC-063):** a permit for one start, spent when BOX is pressed. A program walked it through every order of switching, with all parts well and with every single fault: no way past on paper. **It stands on a proof that the maker's box is really closed; that part is still to be found.**
 - **Also new:** an air switch at every gas fan, the fans in two groups on two supplies, garden lamps off at 30 °C, drying by the climate units and the exchanger, a rounded saddle for the roof leads, shore plug before the start.
 - **2026-12-25, 10:10 UTC: a tripped battery box is set back with two buttons on the bath wall, nobody opens the power bay** (section "Reset"). On the way a real mistake turned up: as drawn before, no start would ever have held, because the plan waited for a "yes" that the maker's box gives only minutes later. Mended and tried by the program.
 
@@ -34,7 +34,7 @@ Data `electronics/power/wiring.yaml`, program `wiring.py`, all faults and the re
 
 **Choices made here, easy to change:**
 
-- **Main switch and red switch have six poles,** two for each half and two for shore, and four small contacts that open the other way for "switched off on purpose". With four, one welded pole kept half the house on.
+- **Main switch and red switch have six poles,** two for each half and two for shore, and eight small contacts that close when it is off, four for the alarms ("switched off on purpose") and four for the lock. With four, one welded pole kept half the house on.
 - **Gas, smoke and carbon monoxide relays are fed from both batteries and one alarm battery.** Before, one flat alarm battery stopped all fresh air.
 - **"Fire outside" (SAF-49) stops every fan that moves room air and shuts the bed door, by relay, without program.** Today it listens to the four wheel sensors and the heat loops under the house. Other places are for safety to name.
 - **Wind meter at 12 m/s, and a bed door that fell shut at night,** sound both sirens by relay.
@@ -64,7 +64,7 @@ Data `electronics/power/wiring.yaml`, program `wiring.py`, all faults and the re
 1. **Hold START for a second.** The capacitor row fills with 5 A, 4 to 5 minutes (25 F). Then the FULL lamp in the button lights. Before that BOX is dead.
 2. **Hold BOX for 2 seconds.** Its lamp turns steady: the half runs. After our own switching off it may still flash 8: tap it once, then hold.
 
-If the box still rests 10 minutes after START, everything lets go by itself, and one more start is allowed.
+**BOX works for 60 seconds from the first press (A), then this half locks.** Nobody pressed BOX: after 10 minutes everything lets go by itself, and one more start is allowed.
 
 **Names, settled:** FULL is the lamp in the START button ("filled, now BOX"). LOCKED is the lamp beside it. READY is only the lamp in the cab that belongs to driving.
 
@@ -75,8 +75,8 @@ If the box still rests 10 minutes after START, everything lets go by itself, and
 
 | Flashes | Meaning (S) | Then |
 | --- | --- | --- |
-| 8 | Stop line open: main or red switch, service plug, heat in the bay, gas | **You switched it off yourselves: one start. Heat, gas or unsure: no start, also when the cause seems gone. Professional** |
-| 5 | Filling unfinished | One more start |
+| 8, **and a hand moved the switch before** | Stop line open: main or red switch, service plug, heat in the bay, gas | **You switched it off yourselves: one start. Heat, gas or unsure: no start, also when the cause seems gone. Professional** |
+| 5 | Filling unfinished | One more start, if LOCKED stays dark |
 | 4 | Too hot or too cold | No start. Professional. The rules for 42, 45 and 53 °C count besides |
 | 3 | Voltage too low or too high | No start. Professional: the box's contactor is open, so nothing can charge the battery until the maker says how |
 | 2, 6, 7, 9 to 13, or unknown | Fault in battery or box, blown fuse | No start. Professional, by the outside hatch |
@@ -85,7 +85,7 @@ If the box still rests 10 minutes after START, everything lets go by itself, and
 
 **What the wires add:**
 
-- **START is dead after heat, gas, water or fire at the batteries, until the key** (relays KBS and KLK, see "The lock").
+- **START is dead after heat, gas, water or fire at the batteries, until the key** (relays KBS and KPM, see "The lock").
 - **BOX alone starts nothing, also when it sticks,** and cannot wipe out a code: it is dead until FULL.
 - **A dead short is found while filling:** 5 A cannot lift the voltage, so our cut-off never closes.
 - **A low half can charge again.** Before, it dropped off as soon as the box forbade giving power. Now, as long as the box itself has not tripped, it stays connected with its loads off, and sun or post fills it.
@@ -95,7 +95,7 @@ If the box still rests 10 minutes after START, everything lets go by itself, and
 
 **Before the panels come off** (professional only): red switch off, post unplugged, both service plugs pulled, dark or covered roof, 45 minutes, then measure. The leads from the batteries are live until the service plugs are out. A sign on each panel says so.
 
-**Still unknown, ask or measure:** whether the outside lamp shows the same flashes as the box; what "allowed" contacts do while the box is off; how long the box waits for the voltage; the buzzer stays in the bay; whether a stuck BOX button makes the box toggle; whether the box starts with our cut-off in its minus. The button's wires are joined to the battery's minus, so A's and B's never share a cable or a switch block.
+**Still unknown, ask or measure:** whether 8 hides the true code after a trip, because our own relays open the box's loop half a second later; whether the outside lamp shows the same flashes as the box; what "allowed" contacts do while the box is off; how long the box waits for the voltage; the buzzer stays in the bay; whether a stuck BOX button makes the box toggle; whether the box starts with our cut-off in its minus. The button's wires are joined to the battery's minus, so A's and B's never share a cable or a switch block.
 
 **What people must reach, and where**
 
@@ -110,34 +110,49 @@ If the box still rests 10 minutes after START, everything lets go by itself, and
 
 ## The lock: START stays dead after heat or gas
 
-**What it does.** Each half has two lock relays, one a way, KLK1 and KLK2 (sheet E1, lines 124 and 125). They hold themselves in. When one lets go, START inside and outside is dead for this half, BOX too, a filling under way stops, and the LOCKED lamp lights. A half that already runs goes on in heat, as before; gas, 75 °C in the bay and the box itself stop it.
+**What it does (DEC-063, sheet E1).** A half starts only with a **permit**: two relays, KPM1 and KPM2, one a way. **Pressing BOX spends it.** Two things bring it back:
 
-| What drops the lock | Which half |
-| --- | --- |
-| Battery gas, unknown gas, or their detector dead | both |
-| Battery at 45 or 53 °C, bay at 75 °C, water or fire at the batteries; also a dead sensor or a broken wire | both |
-| A half drops out at any moment of its run and nobody touched the main or red switch: box fault, blown fuse, service plug, cause unknown | that half |
-| BOX was pressed at FULL and 60 s later (A) the box still refuses | that half |
-| The whole 12 V supply of the detectors gone (both batteries and the alarm battery) | both |
+1. **A hand opens the main or red switch while the box is closed and allows giving or charging,** and the batteries were well all through the run (relay KWL remembers).
+2. **A professional turns the key of this half** inside the closed bay.
 
-**What stays allowed to the owner,** as SAF-45 says: a start after our own switching off, by main or red switch, and after an unfinished filling. A relay (KMU) remembers that a hand switched off, until BOX is pressed.
+**Every other ending leaves the half locked, with the limits named below:** a trip, also one in the moment of closing, a box that takes back both "allowed" (in frost from the next switching off), a box that refuses for 60 s (A), a blown fuse, a pulled service plug, a dead 12 V supply. Without a permit START and BOX are dead, inside and outside, and the LOCKED lamp lights.
 
-**How a professional clears it:** check the battery and mend the cause; main switch off; open the bay's panel and turn the key switch of this half; main switch on; START, then BOX. The key springs back and counts for one second. A key left turned, stuck or turned too early frees nothing, and it clears only while every sensor is well. **The key stays with the service firm, and none lies in the house.**
+**These take the permit away as well, also from a half that is switched off:** battery gas, unknown gas, 45 or 53 °C at the battery, 75 °C in the bay, water or fire at the batteries: both halves. A dead sensor or a broken wire in the chain of these sensors does the same; a broken wire inside one half's lock blocks that half. A half that already runs goes on in heat, as before; gas, 75 °C in the bay and the box itself stop it. **LOCKED also lights while a half runs and has lost its good record: heat, gas, water, fire, or a broken sensor. It counts as an alarm: out, professional.** Keeping the half running to avoid the lock is forbidden.
 
-**Tried on paper:** the danger comes, goes away again, and the owner tries everything within reach: both switches, START and BOX inside and outside, jammed buttons, every reset, a power loss of the whole house. The danger comes while the house runs and again in the middle of a filling; the half also trips right after its start, or the box refuses. SIMULATED for these 15 cases with each single broken wire, stuck contact, stuck relay and blind sensor: **no try in this search brings a battery back** ([faults.md](../../electronics/power/wiring/faults.md), second table). With both lock relays of a half stuck in it does come back; the program finds that, so its search works. **The first version had three gaps** (BOX alone within ten minutes of START, heat during the filling, a trip in the first seconds); the separate reader found them, and they are closed.
+**What stays allowed to the owner,** as SAF-45 says: a start after our own switching off, and after a filling in which nobody pressed BOX.
+
+**How a professional clears it:** check the battery and mend the cause; main switch off; box's lamp dark; open the bay's panel, turn the key of this half and let go; main switch on; START, then BOX. One turn gives one permit. No timer sits in it: a relay (KAK) has to see the key at rest first, so a key left turned, turned too early or turned while the power returns frees nothing. **The key stays with the service firm, and none lies in the house.**
+
+**What it stands on: "RUNS", two proofs a half that the box is closed.** They must open in the moment the maker's contactor opens, for whatever reason; a helper contact on it would do. The box's "allowed" contacts and any voltage reading are forbidden for this: both can stand after a trip. **Still to be found and to be tried with every kind of trip.** **Without this proof no half starts or runs by these sheets, and bridging it is forbidden.** If it cannot be had, the lock has to be drawn anew.
+
+**Compared** (`electronics/power/lock-options.yaml`, DEC-063)
+
+| Lock | All parts well | Each single fault |
+| --- | --- | --- |
+| The older one, listening for trips and refusals | **FAIL** | |
+| Plain latch that drops at a trip or refusal | **FAIL:** switch off while the box still refuses, start again | |
+| Permit, trusting the box's "allowed" contacts | **FAIL:** a danger in frost leaves the half armed. A contact that stays closed after a trip also gives the permit back | |
+| Permit, key for every start | PASS | PASS |
+| **Permit with a proof of its own** | **PASS** | **PASS** |
+
+**Tried on paper, two ways.** `lock_walk.py` moves owner, professional, box, danger, timers and both 12 V supplies one step at a time, in every possible order, and goes on until no new state appears. SIMULATED: eleven dangers and the buttons outside, each with all parts well, more than a million states a walk; then again with each of 278 single faults arriving at any moment (for ten of the dangers only the faults between their sensors and the lock, because the rest is the same). **No way past** ([lock-walk.md](../../electronics/power/wiring/lock-walk.md), with everything it takes for granted). It finds the holes of three other locks, and it notices each contact of the lock that is bridged in both ways at once. The house program tells 15 single stories with every fault ([faults.md](../../electronics/power/wiring/faults.md), second table).
 
 **What it cannot do, and what it costs**
 
-- **It counts no tries.** "One more start, then leave it off" stays a rule for people. 
+- **It counts no tries inside the 60 seconds.** A box that refuses without closing may be asked again until they are over, because the first tap has to clear an old code. 
+- **A box that opens by itself in the second and a half after our own OFF** counts as switched off. The program also takes it that nobody switches on again, presses START or turns the key inside that time.
+- **A welded contactor in the box holds both proofs closed.** START is then dead, and our own cut-off opens as soon as the box takes back both "allowed". In frost only the hand switches, gas and 75 °C open it.
+- **A closing shorter than about 10 ms** is too short for any relay (A).
 - **A hand on the red switch before the sensor speaks** counts as switching off on purpose. Smell, hissing or warmth without an alarm: the table above still decides.
 - **A false alarm of a battery sensor needs a professional too.** Until then the room climate unit and fresh air run on the post alone (knob POST DIRECT); without a post the house is dark, people leave. **Storage:** with the main switch off, relays, sensors, boards and gas fans still take about 40 to 50 W (A) ahead of every cut-off. Both batteries are empty in about three weeks, sooner when aged, and then both halves lock. So an electrician pulls the service plugs before a long pause (handbook page 5).
-- **One loose wire or fuse can do the same:** lines 402, 403, 404, 427 and 428 stop both halves and lock them; 440, 441 and 809 lock them without a stop, which shows only by the LOCKED lamps. **Look at both lamps before switching off;** the program chirps as soon as one lights.
+- **One loose wire or fuse can do the same:** lines 402, 403, 404, 427 and 428 stop both halves and lock them; 440, 441 and 809 lock them without a stop, which shows by the LOCKED lamps; the program chirps as soon as one lights.
 - **Smoke alone leaves the lock open, on purpose:** burnt toast would otherwise need a service visit. After smoke or fire the page's rule counts: back in and START only when the fire service or a qualified technician says so. Heat, gas or water at the batteries lock by wire.
-- **Frost with a low battery:** the box then forbids charging and giving. The half stays connected without loads and charges once it is warm for 6 hours. In that time only one signal (DROP) tells a real drop-out.
+- **Frost with a low battery:** the box then forbids charging and giving. The half stays connected without loads for as long as the box stays closed, and charges again once it is warm for 6 hours. Switched off in that state it needs the key.
 - A hot wheel or brake counts as fire outside, so it locks the next start. That is on purpose: the battery hangs beside the wheels.
-- **Two heat probes, two water tapes and two heat switches a half are needed,** one a way. The parts list has to follow. Somebody with tools can bridge any lock.
-- "A half dropped out" (DROP) must be told to these relays within 10 s and must be true again by the time the lamp FULL lights. The box's "allowed" contacts must be open while it rests and open when it trips; if they rest closed, every start ends locked. How long the box takes from BOX to "allowed" sets the 60 s. All to be measured.
-- A lock relay that sticks in stays unnoticed until the professional tests both ways at each visit.
+- **Two heat probes, two water tapes, two heat switches, two heat loops under the house and two RUNS proofs a half are needed,** one a way, and a key switch a half. The parts list has to follow. Somebody with tools can bridge any lock.
+- **To be measured on the maker's box:** how fast it opens after its loop opens (longer than 1 s would lock at every OFF); the time from BOX to closed (sets the 60 s).
+- **Contacts of way 1 and way 2 sit on different relays.** A lock relay that sticks in stays unnoticed until the professional tests both ways at each visit.
+- "A half dropped out" (DROP) now serves the alarms only. It must be told within 10 s and be true again when FULL lights.
 
 ## Before anybody plugs in
 
@@ -177,11 +192,11 @@ Nothing is ordered. Prices are not quotes.
 
 | Off the grid, mean of a January day | Before | Now | How |
 | --- | --- | --- | --- |
-| Small relays and ten timers | 32 W | 46 W | Real relays with a small coil, 0.36 and 0.5 W (S). My first guess of 0.3 W was too low |
+| Small relays and the timers | 32 W | 53 W | Real relays with a small coil, 0.36 and 0.5 W (S). My first guess of 0.3 W was too low |
 | Solar cut-offs, four | 8 W | 3.2 W | Open at dusk by a light switch, close at dawn (9.5 h of light, A) |
 | Room unit's contactors, three | 7.2 W | 2.7 W | Eaton instead of Schneider |
 | Battery cut-offs in minus, two | 4 W | 4 W | Stay |
-| **Together** | **51 W** | **56 W** | Reset and quiet moving day add 7 W, the lock and the air switches 7 W: 1.1 kWh a day more than the 12 W of the yearly runs, CALCULATED |
+| **Together** | **51 W** | **63 W** | Reset and quiet moving day add 7 W, the lock and the air switches 14 W: 1.2 kWh a day more than the 12 W of the yearly runs, CALCULATED |
 
 - **All of them still fall open without power.** No latching relay: what carries no safety takes under 2 W, and a relay that stays put without power could stay put when it must not.
 - **A saving resistor for each small relay was worked out and dropped.** It would save about another 8 W. The separate reader showed that a hot relay would hold with no reserve, and after a blink of a quarter second would stay off for ever, with false alarms. An electronic holding circuit for each relay may save about 15 W without that (A, still to be designed).
@@ -210,9 +225,9 @@ From the [manual, version 2.0](https://manuals.plus/_mg/master-lv-battery-manage
 | --- | --- | --- |
 | Bus and truck cables | 26.2 | 8.2 |
 | Fuses, breakers, buses, solar shutdown | 19.0 with contactors | 15.0 |
-| Relays and contactors, counted | | 24.4 |
+| Relays and contactors, counted | | 26.0 |
 | Charge meters, earth-fault switch | | 2.4 |
-| **All power equipment and wiring** | **153.8** | **159.6** |
+| **All power equipment and wiring** | **153.8** | **161.1** |
 
 - Buttons, lamps, key switches, start timers and the emptying resistor, about 2.5 kg (A), are not in it.
 - The capacitor row (12 kg, A) and the alarm boards (9 kg, A) are not in it.
@@ -281,16 +296,16 @@ Checked against `gate2/interior-short` 3e8c066, by its numbers, not in CAD.
 
 | Average January day | Needs a day | New battery lasts | Aged battery lasts |
 | --- | --- | --- | --- |
-| Neither heating nor cooling | 6.2 kWh | 73 h | **58 h** |
-| Phoenix | 6.8 | 67 h | 54 h |
-| Atlanta | 8.1 | 56 h | 45 h |
-| Seattle | 8.4 | 54 h | 43 h |
-| Denver | 11.8 | 39 h | 31 h |
-| Minneapolis | 16.1 | 28 h | **23 h** |
+| Neither heating nor cooling | 6.4 kWh | 71 h | **57 h** |
+| Phoenix | 6.9 | 65 h | 52 h |
+| Atlanta | 8.3 | 55 h | 44 h |
+| Seattle | 8.6 | 53 h | 42 h |
+| Denver | 11.9 | 38 h | 30 h |
+| Minneapolis | 16.3 | 28 h | **22 h** |
 
 - **Stays on:** refrigerator, fresh air, gas fans, leak sensors, garden fan, alarms, controls, one lamp, phones, router, water by hand for 2 h a day, one simple hot meal.
-- **The household switches off:** hot water, dish and server, garden lamps, garden climate unit, extra drying air, dosing machine, three quarters of the garden pumping. Normal life without a post needs 12.1 kWh a day before any heating.
-- **Not reachable, said plainly:** an aged battery misses 72 hours in every city's January, and by 14 hours even with no heating at all. Minneapolis would need about 75 kWh of battery. The two halves cannot help each other except by the changeover knob, so real life is worse. Hot summers were not counted; there cooling alone empties it.
+- **The household switches off:** hot water, dish and server, garden lamps, garden climate unit, extra drying air, dosing machine, three quarters of the garden pumping. Normal life without a post needs 12.2 kWh a day before any heating.
+- **Not reachable, said plainly:** an aged battery misses 72 hours in every city's January, and by 15 hours even with no heating at all. Minneapolis would need about 75 kWh of battery. The two halves cannot help each other except by the changeover knob, so real life is worse. Hot summers were not counted; there cooling alone empties it.
 - **Proposal for the requirement:** 72 hours only where no heating or cooling is needed and with a new battery. Otherwise the house says in the morning how many hours are left, and people plug in or leave.
 
 ## Gas fans, garden lamps and drying (climate study of 2026-12-25)
@@ -319,7 +334,7 @@ The climate study's worst hour, 2.5 kW for the whole house, fits the 30 A post: 
 
 Nothing of it replaces a wire. The program's files are untouched.
 
-1. Keep the box's flash code and show it to a person later; show LOCKED for each half with the text "professional", and chirp as soon as it lights.
+1. Keep the box's flash code and show it to a person later; show LOCKED for each half with the text "professional"; lit while the half runs it counts as an alarm: "out, professional", and chirp as soon as it lights.
 2. Air at each of the seven gas fans: one still: chirp by day, "nobody sleeps here until it is mended". A second one: "everybody out".
 3. Shed loads early, well above the box's own low limit, and warn before it in frost. Drying: ask for garden flap and fast step from 6 to 22 h while the rooms are over 50%; exchanger halved under -10 °C outdoors; frost heater holds 0 °C, and "no air through the exchanger" is a fault of its own; units dry from 55 to 52% as in `garden-dryer.md`. Their slow fan step is forbidden. No line for a dryer any more.
 4. Garden fan 60 L/s. Lamps off at 30 °C is a wire; the program shows it and lowers the lamps before.
@@ -336,17 +351,17 @@ Half A carries the room unit. Flat out with the few loads that stay: 1.31 kW. Th
 | 50%, awake on the units | 2.7 | 2.5 | Holds |
 | **40%, on battery** | 2.0 | **1.8** | **Just misses the 2 hours if the unit runs flat out.** At 10 °C outside it needs far less, so the mark may stay for the nights that are allowed. **Never use it in frost** |
 
-**10 °C line: it holds, and the bedtime mark stays at 90%.** The climate study's table for this battery asks 6.3 kWh above empty in the half with the room unit for lows of 10 to 15 °C (`nights-on-27-kwh.md`, `gate2/cold-nights`). It counts 110 W of small loads; ours are 166 W by night, so in the worst case, all that can hang on that half, it needs 7.1. A cold, aged half at 90% holds 7.3. **Only 0.2 kWh are left over**, and climate's 72% for cold and age is assumed. A line at 7 °C does not fit. **It holds only with the refrigerator and the garden's stirring fans on half B;** on A they take 0.3 to 0.4 more and it no longer fits. The other half needs 5.7 and holds 7.3. **The 40% alarm may still sound before morning:** in the worst case half A falls from 90 to about 36% in 12 hours, and even a full battery falls to about 37% in 14. The alarm stays, because it means get up and look, but people must know it. A fourth separate reader checked this sum. *Corrected on 2026-12-25: an earlier version asked for 95%. It used the table for a larger battery and took the reserve off twice.*
+**10 °C line: it holds, and the bedtime mark stays at 90%.** The climate study's table for this battery asks 6.3 kWh above empty in the half with the room unit for lows of 10 to 15 °C (`nights-on-27-kwh.md`, `gate2/cold-nights`). It counts 110 W of small loads; ours are 170 W by night, so in the worst case, all that can hang on that half, it needs 7.2. A cold, aged half at 90% holds 7.3. **Only 0.1 kWh is left over**, and climate's 72% for cold and age is assumed. A line at 7 °C does not fit. **It holds only with the refrigerator and the garden's stirring fans on half B;** on A they take 0.3 to 0.4 more and it no longer fits. The other half needs 5.7 and holds 7.3. **The 40% alarm may still sound before morning:** in the worst case half A falls from 90 to about 36% in 12 hours, and even a full battery falls to about 37% in 14. The alarm stays, because it means get up and look, but people must know it. A fourth separate reader checked this sum. *Corrected on 2026-12-25: an earlier version asked for 95%. It used the table for a larger battery and took the reserve off twice.*
 
 ## Open
 
 **Paused again on 2026-12-25, evening. Whoever goes on starts here, in this order:**
 
-1. A second reading of the corrections after the last reader.
+1. Find the proof RUNS: ask the maker for a helper contact on the box's contactor, then try it with every kind of trip. Without it no half may start by these sheets (DEC-063). Then the walk's assumptions, one by one, on the real box.
 2. Controls: write down the box's flash code before it goes dark; show it to a person. Ask the maker the points under "Reset".
 3. CAD: a hand at the red switch, also with the truck hitched and turned; two lines of the parts list (contactors with their own contact, relays).
 4. Choose: small relays for real direct current. At 24 to 57 V a contact carries far less than its 10 A label (Elesta: 7.5 A at 24 V, nothing found for 57 V, S). Fuses behind them are 5 A now; the lamp supplies and the filling converter must be switched by their on/off input. Then: fresh-air sensor, off-delay timers, a place for the shutdown units, a way to start from flat batteries.
-5. Run the year again with 56 W for the relays instead of 12, and with the drying of `garden-dryer.md`. The yearly tables still hold the dryer.
+5. Run the year again with 63 W for the relays instead of 12, and with the drying of `garden-dryer.md`. The yearly tables still hold the dryer.
 6. Copy the branch to the owner's computer.
 
 - **Not on the sheets:** the double earth link with its watch relay (`electrical-safety.md`, section 9), exit lights, chargers of the alarm batteries, minus wires.
@@ -361,10 +376,12 @@ Half A carries the room unit. Flat out with the few loads that stay: 1.31 kW. Th
 - Whether the contacts of the control box rest open. How the climate units report a fault. Whether anything may switch at all in battery gas: a fire engineer's question.
 - The bedtime mark is still read by eye. Exit lights have no product. Which bed window lights up is still to be drawn.
 - Steps, rail and frame rod are still to be designed. The acid rinse and the 90% waste switch disagree (SAF-46).
-- The yearly runs still count 12 W for relays. 56 W is about 1.1 kWh a day more; off-grid days shrink a little.
+- The yearly runs still count 12 W for relays. 63 W is about 1.2 kWh a day more; off-grid days shrink a little.
 - **On a 15 or 20 A outlet and on battery there is no frost heater,** so under 3 °C outdoors the garden flap stays shut and the garden dries by the climate units alone. How the exchanger's core is kept free of ice then: climate.
 - **Places:** where the key switches and the LOCKED lamps sit is still to be drawn (bay; beside the START buttons).
 - The parts list needs the products above; its owner adds them.
+
+**Review:** a seventh separate reader (Claude, a program run, no person) attacked the new lock with all orders of switching and 2,600 further part faults. With the box behaving as assumed they found no way past. **Five weak points were real:** the box's "allowed" contacts as proof, a refused start that stayed armed in frost, one key for both halves, a BOX window too short for people, a lost good record without a lamp. The first two led to the proof RUNS; all five are mended, the walk was made stricter in the places they named (both supplies apart, each half's sensors apart, contacts bridged on purpose), and it was run again. An eighth separate reader then attacked the mended lock: a box that closes and trips within a tenth of a second was forgotten, a box that takes back both "allowed" for a fault was treated as healthy, one jam in the key switch reached both ways, a welded contactor in the box was missing, and several sentences were too strong. **All mended; the last corrections were walked by the program and are still to be read.**
 
 **Review:** a sixth separate reader (Claude, a second program run, no person) read the evening's changes: 12 findings. Three ways past the lock, the frost heater without air, an overloaded inverter, frost with a low battery and storage are mended or written into the pages; smoke and the lock was decided the other way, reason above. **The corrections were tried by the program; a second reading is still to come.**
 

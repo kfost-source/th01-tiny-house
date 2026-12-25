@@ -1,7 +1,7 @@
 <!-- written by wiring.py, do not edit -->
 # One fault at a time
 
-SIMULATED by `electronics/power/wiring.py` on the plan as written: 228 lines, 136 relays and contactors, 865 contacts, both halves and both boards. Timers count as finished. **It checks the plan, not a real house.**
+SIMULATED by `electronics/power/wiring.py` on the plan as written: 236 lines, 144 relays and contactors, 911 contacts, both halves and both boards. Timers count as finished. **It checks the plan, not a real house.**
 
 | What happens | All parts well | One wire broken | One contact stuck closed, and what then still runs | One relay stuck in, and what then still runs | One whole sensor or switch says "well" for ever |
 | --- | --- | --- | --- | --- | --- |
@@ -27,9 +27,9 @@ SIMULATED by `electronics/power/wiring.py` on the plan as written: 228 lines, 13
 
 **Single faults that stop all fresh air by themselves** (danger comes first, so a broken wire in the alarm chain stops the fans; 'fresh air stopped' must then wake people): line 112; line 427; line 428; line 429; line 430; line 432; line 433; line 402; line 403; line 408; line 409; line 410; line 411; line 412; line 413; line 414; line 415; line 8091; line 8092.
 
-## The lock after heat or gas
+## The lock after heat or gas: chosen stories
 
-The danger comes, goes away again, and the owner then tries everything within reach: both switches off and on, START and BOX inside and outside, jammed buttons, every reset, a power loss of the whole house. **"nothing" means: no fault of this kind lets a battery half come back without the professional's key.**
+Every order of switching stands in `lock-walk.md`; this table tells single stories with the whole house in it. The danger comes, goes away again, and the owner then tries everything within reach: both switches off and on, START and BOX inside and outside, jammed buttons, every reset, a power loss of the whole house. **"nothing" means: no fault of this kind lets a battery half come back without the professional's key.**
 
 | What happened | All parts well | One wire broken | One contact stuck closed | One relay stuck in | One whole sensor or switch says "well" for ever |
 | --- | --- | --- | --- | --- | --- |
@@ -53,11 +53,11 @@ The danger comes, goes away again, and the owner then tries everything within re
 
 | Part | Number | kg | W held, day on a post | W held, off the grid, room unit only | W held, night on battery, both units |
 | --- | --- | --- | --- | --- | --- |
-| Small relay with linked contacts, 3 make + 1 break or 2 + 2, Elesta SIR 4 sensitive, full coil power (coil S; weight with holder A) | 81 | 4.9 | 27.0 | 23.0 | 24.5 |
+| Small relay with linked contacts, 3 make + 1 break or 2 + 2, Elesta SIR 4 sensitive, full coil power (coil S; weight with holder A) | 95 | 5.7 | 29.9 | 25.9 | 27.4 |
 | Sealed contactor Gigavac GV200, 48 V, about 2 W held (S), with own contact | 12 | 4.6 | 12.0 | 12.0 | 4.0 |
-| The same with six contacts, Elesta SIR 6 sensitive | 46 | 3.0 | 20.0 | 19.5 | 19.5 |
+| The same with six contacts, Elesta SIR 6 sensitive | 44 | 2.9 | 18.0 | 17.5 | 17.5 |
 | Contactor inside the maker's box: counted with the battery | 2 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Contactor Eaton DILM25-01(RDC24), 24 V, 0.9 W held (S) | 19 | 10.1 | 15.3 | 0.9 | 6.3 |
-| Real off-delay timer, 0.5 s or 10 s, lets go late without power (A, none chosen) | 6 | 0.5 | 3.6 | 3.6 | 3.6 |
+| Real off-delay timer, 0.5, 1.5 or 10 s, lets go late without power (A, none chosen) | 6 | 0.5 | 3.6 | 3.6 | 3.6 |
 | Half of a mechanically locked pair of the same make (weight and 0.9 W: A) | 4 | 2.2 | 1.8 | 1.8 | 1.8 |
-| **Together** | 170 | 25.2 | 80 | 61 | 60 |
+| **Together** | 182 | 25.9 | 81 | 62 | 61 |

@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- House wiring, fourth round (DEC-063, `reports/gate-3/wiring-plans.md`): the start lock replaced by a permit for one start, spent when BOX is pressed; `lock_walk.py` tries every order of switching with every single fault; own key switch for each half; needs a proof that the maker's contactor is closed, still to be found.
 - House wiring, third round (`reports/gate-3/wiring-plans.md`): a lock that keeps START and BOX dead after heat, gas, water, fire or a drop-out until a professional's key, lamps FULL, LOCKED and READY, shore plug before the start, an air switch at each gas fan with two supplies, garden lamps off at 30 °C, shared drying in place of the dryer, a rounded saddle for the roof leads (`electronics/power/roof_edge.py`). Relays 56 W, power equipment 159.6 kg.
 - Shared numbers, revision 17 (`params/th01.yaml`): no separate dryer (DEC-061), garden areas and food of floor plan 5, gas fans with trays, relays 49 W, battery 530 kg with guard version 3 (runs still to come). House weighed again: 5,729 kg in the middle, 59 over the limit; hitch 1,212 kg at 5,670. Rules: window ladders in wind above 10 m/s (SAF-40), an air contact for each gas fan (SAF-25). The wiring plans and SAF-45 now forbid a battery restart after heat or gas, as the owner's page does.
 - Battery guard version 3 (`reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg3*.py`): fewer, shorter slots and four shoes under the rear strips, after 4 of 26 runs of version 2 failed. Hand sums set on the simulated tears; 22 runs prepared.

@@ -268,8 +268,7 @@
 <text x="1010" y="1084" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KMUA1</text>
 <text x="1106" y="1076" font-size="11.5" text-anchor="start" fill="#222">Half A was switched off on purpose. Lasts</text>
 <text x="1106" y="1090" font-size="11.5" text-anchor="start" fill="#222">through the filling, ends when BOX is</text>
-<text x="1106" y="1104" font-size="11.5" text-anchor="start" fill="#222">pressed. The start lock listens to it, so</text>
-<text x="1106" y="1118" font-size="11.5" text-anchor="start" fill="#222">it hangs on the detectors&#x27; supply</text>
+<text x="1106" y="1104" font-size="11.5" text-anchor="start" fill="#222">pressed. Only the alarms listen to it</text>
 <rect x="8" y="1412" width="1355" height="364" fill="#f6f7f9"/>
 <text x="14" y="1452" font-size="13" text-anchor="start" fill="#777" font-weight="bold">812</text>
 <text x="142" y="1440" font-size="11.5" text-anchor="end" fill="#8a5a00" font-weight="bold">V12G1</text>
@@ -516,11 +515,13 @@
 <path d="M386 2736H437.0M453.0 2736H504M437.0 2724V2748M453.0 2724V2748" stroke="#8a5a00" stroke-width="2" fill="none"/>
 <text x="445" y="2719" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">H60.A1</text>
 <text x="445" y="2761" font-size="9.3" text-anchor="middle" fill="#444">Heat under the house,</text>
-<text x="445" y="2772" font-size="9.3" text-anchor="middle" fill="#444">60 °C</text>
+<text x="445" y="2772" font-size="9.3" text-anchor="middle" fill="#444">60 °C, own loop for</text>
+<text x="445" y="2783" font-size="9.3" text-anchor="middle" fill="#444">each half and board</text>
 <path d="M504 2736H555.0M571.0 2736H622M555.0 2724V2748M571.0 2724V2748" stroke="#8a5a00" stroke-width="2" fill="none"/>
 <text x="563" y="2719" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">H60.B1</text>
 <text x="563" y="2761" font-size="9.3" text-anchor="middle" fill="#444">Heat under the house,</text>
-<text x="563" y="2772" font-size="9.3" text-anchor="middle" fill="#444">60 °C</text>
+<text x="563" y="2772" font-size="9.3" text-anchor="middle" fill="#444">60 °C, own loop for</text>
+<text x="563" y="2783" font-size="9.3" text-anchor="middle" fill="#444">each half and board</text>
 <path d="M622 2736H986" stroke="#8a5a00" stroke-width="2"/>
 <circle cx="1010" cy="2736" r="22" fill="#fff" stroke="#8a5a00" stroke-width="2"/>
 <text x="1010" y="2740" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KFO1</text>

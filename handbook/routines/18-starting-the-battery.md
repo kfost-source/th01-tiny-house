@@ -12,8 +12,8 @@
 
 1. **Hold START for 1 second. Wait 4 to 5 minutes until FULL lights.** Until then BOX does nothing.* <!-- electrical -->
 2. **Hold BOX for 2 seconds.** Its lamp stays lit: this half runs.* <!-- electrical -->
-3. BOX flashes 8 times after you switched off yourselves: tap it once, then hold it again.* <!-- electrical -->
-4. Ten minutes are over and the half does not run? It has let go by itself. **Count the flashes, table below.*** <!-- electrical -->
+3. BOX flashes 8 times after you switched off yourselves: tap once, then hold again. **From the first press you have 60 seconds, then it locks.*** <!-- electrical -->
+4. Still dark after ten minutes? It let go by itself. **Count the flashes, table below.*** <!-- electrical -->
 
 ## At home: from inside only
 
@@ -37,19 +37,19 @@ The buttons sit under the main switch, bath wall (planned). <!-- electrical -->
 
 **1. Everybody out, 130 ft (40 m) away.** On the road: stop at the first safe place, then the same. <!-- electrical, SAF-01 -->
 
-**2. Back in only when for one hour nobody has seen, smelled or heard anything, and no alarm sounds.*** A guess; a fire engineer still has to set the time. After smoke, fire or a gas alarm: only when the fire service or a qualified technician says so. <!-- electrical, SAF-45 -->
+**2. Back in only when for one hour nobody has seen, smelled or heard anything, and no alarm sounds.*** A guess; a fire engineer will set the time. After smoke, fire or a gas alarm: only when the fire service or a qualified technician says so. <!-- electrical, SAF-45 -->
 
 **3. The number of flashes decides.** They stop after 10 minutes. **Number unknown: this half stays off.*** <!-- electrical -->
 
 | Flashes* | Means | Do |
 | --- | --- | --- |
-| 8 | Stop line open | **You switched it off yourselves: one start. Heat, gas or unsure: no start. Professional** |
-| 5 | Filling was unfinished | One more start |
+| 8 | Stop line open | **You switched it off yourselves before: one start. Heat, gas or unsure: no start. Professional** |
+| 5 | Filling was unfinished | LOCKED dark: one more start |
 | 4 | Too hot or too cold | No start. Professional. Hot: [card 3](../cards/3-cooling-lost.md) |
 | 3 | Voltage too low or too high | No start. Professional |
 | Any other, or unknown | Fault in battery or box | No start. Professional |
 
-**LOCKED lamp lit: only a professional unlocks START (planned). Look at both LOCKED lamps before you switch off.*** <!-- electrical -->
+**LOCKED lamp lit: only a professional unlocks START (planned). Lit while a half runs: out, professional.*** <!-- electrical -->
 
 **4. One try. The same half switches itself off again within a day: it stays off,** call a professional.* <!-- electrical -->
 

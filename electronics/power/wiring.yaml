@@ -18,16 +18,15 @@ primary:
   SUNA: "Roof panels of half A"
   SUNB: "Roof panels of half B"
 inputs:      # plain contact: closed = well or allowed. What opens it
-  RED: "Red switch outside, 6 poles"
-  MAIN: "Main switch on the bath wall, 6 poles"
+  RED: "Red switch outside, 6 poles and 8 small contacts"
+  MAIN: "Main switch on the bath wall, 6 poles and 8 small contacts"
   PLUG: "Service plug at the battery, lock contact"
   HOT75: "Power bay heat, 75 °C, two switches a half, one a way"
   START: "Start button inside, one a half"
   OUTS: "Start button outside, under a locked cover, one a half"
-  KEY: "Key switch in the closed bay, springs back. Key: service firm"
-  KEYW: "Key window, 1 s from the turn"
+  KEY: "Key switch in the closed bay, one a half, springs back; for each way one changeover contact in a block of its own. Key: service firm"
   TW: "Start window, 10 s from the press"
-  TB: "Box window, 60 s from the first press of BOX (A)"
+  TB: "Box window, 60 s from the press of BOX (A), a timer each way"
   TF: "Fill window, 10 min from the press, a timer each way"
   BOXB: "BOX button inside, one a half"
   BOXO: "BOX button outside, under the locked cover"
@@ -87,9 +86,10 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   GUOK: "Garden unit: power there, no fault"
   ARMED: "Siren current between its marks"
   WET: "No water at the batteries, own tape for each way"
+  RUNS: "Maker's contactor is closed: own proof for each way, opens at once (to be found)"
   DROP: "Half has not dropped out"
   MUTE: "Mute: half switched off by hand"
-  H60: "Heat under the house, 60 °C"
+  H60: "Heat under the house, 60 °C, own loop for each half and board"
   H53: "Battery under 53 °C, own probe a half and way"
   H45: "Battery under 45 °C, same probe as 53 °C"
   WHEEL: "Wheel heat, four sensors, own set for each board"
@@ -124,15 +124,18 @@ sheets:
     notes:
       - "Either switch, the red one outside or the main one inside, opens the same loops. Each has six poles: two for half A, two for half B, two for shore. One welded pole changes nothing."
       - "The outside start works only while the truck plug is out of its parking socket: then fans, climate units, heaters, lamps and water stay off by relay, and refrigerator, garden pumps, gas fans and alarms run. Wall sockets, router and dish are live too: pull what is plugged in. Parked, the house starts from inside only."
-      - "Chargers stop at once. The two battery cut-offs follow 0.5 s later by two separate timers, so the panels never push into an empty bus."
+      - "Chargers stop at once. The box follows after 0.5 s and our own cut-off after 1.5 s, by two separate timers, so the panels never push into an empty bus."
       - "The button must have been let go before each start, and holds only for 10 s. A stuck button starts nothing."
       - "START IN TWO STEPS. 1: hold START one second. The capacitor row fills, about 5 min, then the FULL lamp in the button lights. 2: hold BOX two seconds. It is the maker's own button, led out of the closed bay. Its lamp burns steady: the half runs. Not there after 10 min: all lets go by itself."
-      - "AFTER A FAULT the box's lamp flashes a code for 10 min, then goes dark, and the code is gone. Nobody opens the bay to start again. BOX is dead until FULL, so no tap can wipe out a code. Who may start: report, section 'Reset'."
+      - "AFTER A FAULT the box's lamp flashes a code for 10 min, then goes dark, and the code is gone. Nobody opens the bay to start again. BOX is dead until FULL. Who may start: report, section 'Reset'."
       - "After our own OFF the box flashes 8 (loop open). At FULL tap BOX shortly (under 1 s), then hold it."
-      - "LOCK AFTER HEAT OR GAS (KLK, two a half). Held in by its own contact. It drops for good at battery gas, 45 °C, 53 °C, 75 °C in the bay, water or fire at the batteries, and when a half drops out that nobody switched off. A power loss, a dead sensor or a broken wire drops it too. Dropped means LOCKED: START is dead, also after days."
-      - "TO CLEAR IT, professional only: battery checked, cause mended, main switch off, turn the key inside the closed bay, main switch on, START. The key springs back and counts for 1 s, so a key left turned or stuck frees nothing. It clears only while every sensor is well."
-      - "What the lock leaves to the owner: a start after our own OFF (KMU remembers it) and after an unfinished filling. A box that refuses after BOX was pressed, or trips at any moment of its run, locks. A running half runs on in heat; only gas, 75 °C in the bay and the box itself stop it."
-      - "In frost the box may forbid charging and, with a low battery, giving too. For that time (W6H) only DROP tells a real drop-out, so an empty half in frost stays connected and unlocked. KMU gets a diode over its coil, so it lets go a little later than KBO pulls in."
+      - "START LOCK (DEC-063). A half starts only with a PERMIT, two relays KPM a half, one a way. The permit is spent the moment BOX is pressed. It comes back in two ways only: a hand opens the main or red switch while the box is closed and allows something, and the batteries were well all through the run (KWL), or a professional turns the key of this half."
+      - "So a trip, a refusal, a blown fuse, a pulled plug or any other end leaves no permit: START and BOX are dead, also after days. Battery gas, 45 °C, 53 °C, 75 °C in the bay, water or fire at the batteries take the permit away, also from a half that is switched off. A power loss, a dead sensor or a broken wire does the same."
+      - "THE PROOF 'RUNS' CARRIES THE LOCK: two devices a half that open in the moment the maker's contactor opens, for whatever reason. A helper contact of that contactor would do. The box's 'allowed' contacts and any voltage reading are forbidden for it: both can stand after a trip. Until such a proof is found and tried with every kind of trip, nobody starts a half with this sheet; bridging it or taking another signal is forbidden."
+      - "BOX works once a permit, for 60 s (A), and only until the box closes. START works only while both proofs say 'open', so a stuck one is found at the next start. An unfinished filling spends nothing."
+      - "TO CLEAR IT, professional only: battery checked, cause mended, half at rest, turn the key of this half inside the closed bay. It counts once for each turn from rest, by relay and without a timer (KAK): left turned, turned too early or turned while the power returns it frees nothing."
+      - "A running half runs on in heat; only gas, 75 °C in the bay and the box itself stop it. In frost with an empty battery the box forbids charging and giving; the half stays connected without loads for as long as the box stays closed. Switched off in that state it asks for the key. Outside frost, taking back both opens our own cut-off and locks."
+      - "WIRING OF THE LOCK: contacts of way 1 and of way 2 sit on different relays, also where KR1, KAD or KAC is several relays side by side; make and break contacts of one way sit on the same one. KBO gets a diode over its coil, so it lets go a little later than KRN pulls in."
       - "A short on the bus is found while filling: 5 A cannot lift the voltage, so our cut-off never closes."
       - "Loads and converters wait for the box's 'giving power allowed'. If only that is missing (battery flat), the half stays connected and sun or shore may charge it."
       - "Battery minus and frame are joined at the bus side of our cut-off, once, over two links with a watch relay (electrical-safety.md, section 9; not drawn here). So no converter may join the minus on both sides: the filling converter must be isolated."
@@ -141,13 +144,13 @@ sheets:
       - {n: 101, from: [L48$h], row: [F2, RED.$h1, MAIN.$h1, PLUG.$h1, HOT75.$h1, KGD1], to: [">STOP$h1"], does: "Stop line 1 of the half"}
       - {n: 102, from: [L48$h], row: [F2, RED.$h2, MAIN.$h2, PLUG.$h2, HOT75.$h2, KGD2], to: [">STOP$h2"], does: "Stop line 2: own fuse, own poles, own wires"}
       - {n: 103, from: [STOP$h1], row: [[[/START.$h3, /OUTS.$h3], [KARM$h]]], to: [KARM$h], does: "Armed: both buttons have been let go"}
-      - {n: 113, from: [STOP$h1], row: [[[START.$h1, KLK$h1, KARM$h, TW.$h], [OUTS.$h1, KLK$h1, /PARK.$h3, KARM$h, TW.$h], [KS$h, KR1$h, [[KAD$h], [KAC$h], [/W6H1.$h, DROP.$h5]]], [KS$h, TF.$h1, KLK$h1]]], to: [KS$h], does: "Stop relay 1, held in while the half runs"}
-      - {n: 114, from: [STOP$h2], row: [[[START.$h2, KLK$h2, KARM$h, TW.$h], [OUTS.$h2, KLK$h2, /PARK.$h4, KARM$h, TW.$h], [KSC$h, KR1$h, [[KAD$h], [KAC$h], [/W6H2.$h, DROP.$h6]]], [KSC$h, TF.$h2, KLK$h2]]], to: [KSC$h], does: "Stop relay 2"}
-      - {n: 104, from: [L48$h], row: [F2, KS$h], to: [KST$h], does: "Timer 1, lets go 0.5 s later"}
-      - {n: 105, from: [L48$h], row: [F2, KSC$h], to: [KSU$h], does: "Timer 2, lets go 0.5 s later"}
+      - {n: 113, from: [STOP$h1], row: [[[[[START.$h1], [OUTS.$h1, /PARK.$h3]], KPM$h1, KARM$h, TW.$h, /KRN$h1, /KAD$h, /KAC$h], [KS$h, KPM$h1, TF.$h1], [KS$h, KBO$h1], [KS$h, KR1$h, KRN$h1, [[KAD$h], [KAC$h], [/W6H1.$h], [/KAL$h1]]]]], to: [KS$h], does: "Stop relay 1: in by START with a permit and the box open and silent, held by the filling, by BOX, then by the closed box"}
+      - {n: 114, from: [STOP$h2], row: [[[[[START.$h2], [OUTS.$h2, /PARK.$h4]], KPM$h2, KARM$h, TW.$h, /KRN$h2, /KAD$h, /KAC$h], [KSC$h, KPM$h2, TF.$h2], [KSC$h, KBO$h2], [KSC$h, KR1$h, KRN$h2, [[KAD$h], [KAC$h], [/W6H2.$h], [/KAL$h2]]]]], to: [KSC$h], does: "Stop relay 2: in by START with a permit and the box open and silent, held by the filling, by BOX, then by the closed box"}
+      - {n: 104, from: [L48$h], row: [F2, KS$h], to: [KST$h], does: "Timer 1, lets go 1.5 s later: our own cut-off opens second"}
+      - {n: 105, from: [L48$h], row: [F2, KSC$h], to: [KSU$h], does: "Timer 2, lets go 0.5 s later: the box opens first"}
       - {n: 106, from: [L48$h], row: [F2, KST$h, [[VEQ.$h], [KR1$h]]], to: [K1$h], does: "Our own cut-off, in minus"}
       - {n: 107, from: [L48$h], row: ["[interlock loop of the box]", KSU$h], to: [KBX$h], does: "Maker's cut-off in the box, in plus"}
-      - {n: 108, from: [L48$h], row: [F10, KS$h, KSC$h, [[/KR1$h], [/KHR$h1]], "[isolated converter, 5 A]"], to: [">BUS$h", "=FILL$h"], does: "Fills the capacitor row, holds it full until the box runs. The relays work its on/off input. It feeds the bus, so both stop relays cut it"}
+      - {n: 108, from: [L48$h], row: [F10, KS$h, KSC$h, [[/KR1$h], [KPM$h1], [KBO$h1]], "[isolated converter, 5 A]"], to: [">BUS$h", "=FILL$h"], does: "Fills the capacitor row, holds it full until the box runs or the start is over. The relays work its on/off input. It feeds the bus, so both stop relays cut it"}
       - {n: 109, from: [L48$h], row: ["[box: fuse, plus]", KBX$h, "[minus]", K1$h], to: [">BUS$h"], does: "48 V bus of the half"}
       - {n: 110, from: [BUS$h], row: [F15, KAD$h, "[converter 48/24 V]"], to: [">V24$h"], does: "24 V of the half"}
       - {n: 111, from: [BUS$h], row: [F125, KS$h, KSC$h, KR1$h, KAD$h, "[inverter]"], to: [">INV$h"], does: "120 V panel of the half. The relay works the inverter's own on/off input"}
@@ -157,16 +160,24 @@ sheets:
       - {n: 115, from: [BUSA], row: ["[the same fuse]", KSA, KSCA, KR1A, KACA, KIA1, KIA2, "[inverter]"], to: [">INVA"], once: true, does: "Flat battery on a post: inverter A runs as a charger"}
       - {n: 116, from: [BUSB], row: ["[the same fuse]", KSB, KSCB, KR1B, KACB, KPB1, KPB2, "[inverter]"], to: [">INVB"], once: true, does: "The same for B, 30 A post only"}
       - {n: 117, from: [BUS$h], row: [F2, /KST$h, /KSU$h, "[47 ohm, 70 W, on metal]"], to: ["=DRAIN$h"], does: "Empties the capacitor row after OFF, 1.2 A, under 10 V in about 35 min. Two contacts, so one stuck one heats nothing"}
-      - {n: 118, from: [L48$h], row: [F1, KS$h, KR1$h], to: ["=FULL$h"], does: "FULL lamp in both START buttons: filled, now hold BOX. READY is only the lamp in the cab"}
-      - {n: 119, from: [BX$h], row: [KR1$h, KLK$h1, KLK$h2, [[BOXB.$h0], [BOXO.$h0]]], to: ["=BOXKEY$h"], does: "The box's own button input. Dead until FULL and dead while LOCKED, so nobody can press too early, wipe out a fault code or bring a tripped half back"}
+      - {n: 118, from: [L48$h], row: [F1, KS$h, KR1$h, VEQ.$h3, KPM$h1, KPM$h2], to: ["=FULL$h"], does: "FULL lamp in both START buttons: filled, now hold BOX. READY is only the lamp in the cab"}
+      - {n: 119, from: [BX$h], row: [KBO$h1, KBO$h2, [[BOXB.$h0], [BOXO.$h0]]], to: ["=BOXKEY$h"], does: "The box's own button input. Only through both relays that spend the permit, so it is dead before FULL, after 60 s and in every locked half"}
       - {n: 120, from: [BX$h], row: ["[lamp output of the box]"], to: ["=BOXLAMP$h"], does: "Steady: runs. Flashing red: count the flashes. In both BOX buttons"}
-      - {n: 124, from: [V12G1], row: [F1, KBS1, [[DROP.$h3, KR1$h, [[KAD$h], [KAC$h], [/W6H1.$h]]], [KMU$h1], [KBO$h1, TB.$h1, /KHR$h1]], [[KEY.$h1, KEYW.$h1], [KLK$h1]]], to: [KLK$h1], does: "START UNLOCKED, way 1. Holds while the half runs or was switched off on purpose; once dropped only the key brings it back"}
-      - {n: 125, from: [V12G2], row: [F1, KBS2, [[DROP.$h4, KR1$h, [[KAD$h], [KAC$h], [/W6H2.$h]]], [KMU$h2], [KBO$h2, TB.$h2, /KHR$h2]], [[KEY.$h2, KEYW.$h2], [KLK$h2]]], to: [KLK$h2], does: "START UNLOCKED, way 2: own supply, own contacts of the key"}
-      - {n: 127, from: [STOP$h1], row: [KS$h, KR1$h, [[BOXB.$h1], [BOXO.$h1], [KBO$h1]]], to: [KBO$h1], does: "BOX has been pressed in this start, way 1. From here a box that refuses locks the half"}
-      - {n: 128, from: [STOP$h2], row: [KSC$h, KR1$h, [[BOXB.$h2], [BOXO.$h2], [KBO$h2]]], to: [KBO$h2], does: "The same, way 2"}
-      - {n: 129, from: [STOP$h1], row: [KS$h, KR1$h, [[KAD$h], [KAC$h], [KHR$h1]]], to: [KHR$h1], does: "The box has run in this start, way 1. From here every drop-out locks at once"}
-      - {n: 130, from: [STOP$h2], row: [KSC$h, KR1$h, [[KAD$h], [KAC$h], [KHR$h2]]], to: [KHR$h2], does: "The same, way 2"}
-      - {n: 126, from: [V12G1, V12G2], row: [F1, [[/KLK$h1], [/KLK$h2]]], to: ["=LOCKED$h"], does: "LOCKED lamp beside the START button of the half: professional"}
+      - {n: 124, from: [V12G1], row: [F1, KBS1, /KBO$h1, [[KEY.$h1, KAK$h1, /KS$h], [KWL$h1, [[/RED.P$h1], [/MAIN.P$h1]], /KS$h, KRN$h1, KR1$h, [[KAD$h], [KAC$h]]], [KPM$h1, [[/KRN$h1], [/KS$h, KR1$h]]]]], to: [KPM$h1], does: "PERMIT for one start, way 1. Given by the key, or by a hand that switches a well running half off. Spent by BOX"}
+      - {n: 125, from: [V12G2], row: [F1, KBS2, /KBO$h2, [[KEY.$h2, KAK$h2, /KSC$h], [KWL$h2, [[/RED.P$h2], [/MAIN.P$h2]], /KSC$h, KRN$h2, KR1$h, [[KAD$h], [KAC$h]]], [KPM$h2, [[/KRN$h2], [/KSC$h, KR1$h]]]]], to: [KPM$h2], does: "PERMIT for one start, way 2. Given by the key, or by a hand that switches a well running half off. Spent by BOX"}
+      - {n: 127, from: [STOP$h1], row: [KS$h, KR1$h, VEQ.$h1, KBS1, [[[[BOXB.$h1], [BOXO.$h1]], KPM$h1], [KBO$h1, TB.$h1, /KRX$h1]]], to: [KBO$h1], does: "BOX pressed, way 1: spends the permit, lets go after 60 s or as soon as the box closes"}
+      - {n: 128, from: [STOP$h2], row: [KSC$h, KR1$h, VEQ.$h2, KBS2, [[[[BOXB.$h2], [BOXO.$h2]], KPM$h2], [KBO$h2, TB.$h2, /KRX$h2]]], to: [KBO$h2], does: "BOX pressed, way 2: spends the permit, lets go after 60 s or as soon as the box closes"}
+      - {n: 129, from: [V12G1], row: [F1, [[/KEY.$h3], [KAK$h1, KBS1, /KPM$h1, /KS$h]]], to: [KAK$h1], does: "Key has been at rest, way 1. One turn, one permit"}
+      - {n: 130, from: [V12G2], row: [F1, [[/KEY.$h4], [KAK$h2, KBS2, /KPM$h2, /KSC$h]]], to: [KAK$h2], does: "Key has been at rest, way 2. One turn, one permit"}
+      - {n: 131, from: [V12G1], row: [F1, KBS1, [[KPM$h1], [KWL$h1]]], to: [KWL$h1], does: "Well ever since the last permit, way 1. Remembers heat, gas, water or fire that came and went while the half ran"}
+      - {n: 132, from: [V12G2], row: [F1, KBS2, [[KPM$h2], [KWL$h2]]], to: [KWL$h2], does: "Well ever since the last permit, way 2. Remembers heat, gas, water or fire that came and went while the half ran"}
+      - {n: 133, from: [L48$h], row: [F1, RUNS.$h1], to: [KRN$h1], does: "The box is closed, way 1: proof of its own, opens in the moment the box opens"}
+      - {n: 134, from: [L48$h], row: [F1, RUNS.$h2], to: [KRN$h2], does: "The box is closed, way 2: proof of its own, opens in the moment the box opens"}
+      - {n: 135, from: [L48$h], row: [F1, RUNS.$h1], to: [KRX$h1], does: "The same, stretched: lets go 0.3 s late, so a box that closes and trips at once is caught too"}
+      - {n: 136, from: [L48$h], row: [F1, RUNS.$h2], to: [KRX$h2], does: "The same, stretched: lets go 0.3 s late, so a box that closes and trips at once is caught too"}
+      - {n: 137, from: [STOP$h1], row: [KS$h, [[KAD$h], [KAC$h], [KAL$h1]]], to: [KAL$h1], does: "The box has allowed something in this run, way 1. From here taking back both ends the run, except in frost: our own cut-off opens even if the box's contactor is welded"}
+      - {n: 138, from: [STOP$h2], row: [KSC$h, [[KAD$h], [KAC$h], [KAL$h2]]], to: [KAL$h2], does: "The box has allowed something in this run, way 2. From here taking back both ends the run, except in frost: our own cut-off opens even if the box's contactor is welded"}
+      - {n: 126, from: [V12G1, V12G2], row: [F1, [[/KWL$h1], [/KWL$h2], [[[/KS$h], [/KSC$h]], [[/KPM$h1], [/KPM$h2]]]]], to: ["=LOCKED$h"], does: "LOCKED lamp beside the START button of the half. At rest: no permit, professional. While the half runs: the next switching off will lock"}
       - {n: 112, from: [V24A, V24B, PSD], row: [F10], to: [">V24E"], once: true, does: "Essential 24 V, from either half or from the post"}
   - id: E2
     title: "Shore inlet, its two cut-offs and the direct circuit"
@@ -372,7 +383,7 @@ sheets:
       - {n: 802, from: [ALM$b], row: [F1, [[DROP.A$b], [MUTE.A$b], [KMUA$b, /NLslp.6$b]], [[DROP.B$b], [MUTE.B$b], [KMUB$b, /NLslp.7$b]], KRG$b, [[WIND.$b], [KRO$b]]], to: [KO$b2], does: "OUT AT ONCE: a half gone, refrigerant, wind at 12 m/s"}
       - {n: 803, from: [ALM$b], row: [F1, H45.A$b, H45.B$b, [[STRAP.$b], [KRO$b]]], to: [KL$bD], does: "LEAVE: battery 45 °C, a strap"}
       - {n: 804, from: [ALM$b], row: [F1, [[AIR.$b], [KRO$b]], [[KW$b], [NLnop.$b]], [[BEDC.$b], [KRO$b]], [[BDOOR.$b], [/NLslp.4$b]], [[KGR$b], [/NLslp.3$b]], KAP$b], to: [KC$b], does: "Fans locked off, reset needed (day too). NIGHT: air, shore, cold at the bed, bed door fallen shut, green lamp lost"}
-      - {n: 811, from: [V12G$b], row: [F1, [[/RED.MA$b], [/MAIN.MA$b], [KMUA$b, /KBOA$b, [[/KADA, /KACA], [/KSA]]]]], to: [KMUA$b], does: "Half A was switched off on purpose. Lasts through the filling, ends when BOX is pressed. The start lock listens to it, so it hangs on the detectors' supply"}
+      - {n: 811, from: [V12G$b], row: [F1, [[/RED.MA$b], [/MAIN.MA$b], [KMUA$b, /KBOA$b, [[/KADA, /KACA], [/KSA]]]]], to: [KMUA$b], does: "Half A was switched off on purpose. Lasts through the filling, ends when BOX is pressed. Only the alarms listen to it"}
       - {n: 812, from: [V12G$b], row: [F1, [[/RED.MB$b], [/MAIN.MB$b], [KMUB$b, /KBOB$b, [[/KADB, /KACB], [/KSB]]]]], to: [KMUB$b], does: "The same for half B"}
       - {n: 813, from: [ALM$b], row: [F1, /NLslp.5$b, [[/PARK.M$b], [KMUA$b, KMUB$b]]], to: [KRO$b], does: "On the road, or both halves off on purpose, nobody asleep: strap, wind, bed cold and fresh air stay silent"}
       - {n: 805, from: [ALM$b], row: [F1, "[rod 2 m away, wire tested]", FV.$b], to: [KFV$b], does: "Frame against soil. Opens shore, sheet E2"}
@@ -410,6 +421,6 @@ parts:
   pair: {name: "Half of a mechanically locked pair of the same make (weight and 0.9 W: A)", kg: 0.56, w: 0.9, coils: [KRA, KRB, KRN, KRD]}
   dc: {name: "Sealed contactor Gigavac GV200, 48 V, about 2 W held (S), with own contact", kg: 0.38, w: 2.0, coils: [K1A, K1B, KV1A, KV1B, KV2A, KV2B, KWMA, KWMB, KWNA, KWNB, KTR1, KTR2]}
   box: {name: "Contactor inside the maker's box: counted with the battery", kg: 0, w: 0, coils: [KBXA, KBXB]}
-  timer: {name: "Real off-delay timer, 0.5 s or 10 s, lets go late without power (A, none chosen)", kg: 0.08, w: 0.6, coils: [KSTA, KSTB, KSUA, KSUB, KGD1, KGD2]}
+  timer: {name: "Real off-delay timer, 0.3, 0.5, 1.5 or 10 s, lets go late without power (A, none chosen)", kg: 0.08, w: 0.6, coils: [KSTA, KSTB, KSUA, KSUB, KGD1, KGD2, KRXA1, KRXA2, KRXB1, KRXB2]}
   relay4: {name: "Small relay with linked contacts, 3 make + 1 break or 2 + 2, Elesta SIR 4 sensitive, full coil power (coil S; weight with holder A)", kg: 0.06, w: 0.36, sets: [[3, 1], [2, 2]]}
   relay6: {name: "The same with six contacts, Elesta SIR 6 sensitive", kg: 0.065, w: 0.5, sets: [[5, 1], [4, 2], [3, 3]]}

@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## House wiring plans, fourth round: a simpler start lock (2026-12-25, night)
+
+- **On paper only, branch `gate3/wiring-plans`, on main 87362d45.** The lock of the third round fell to a second reading, so it was replaced (DEC-063). **A half now starts only with a permit, spent when BOX is pressed.** Our own OFF gives it back while the box is closed and well; after every other ending the professional's key is needed, one key switch a half. Wins over the section below.
+- **Tried:** `lock_walk.py` goes through every order of switching: twelve walks with all parts well, more than a million states each, then with 278 single faults. **No way past, SIMULATED on the plan as written** (`electronics/power/wiring/lock-walk.md`). Older lock, plain latch and a permit that trusts the box's "allowed" contacts FAIL in the same walk; a key for every start holds too, but would call a professional at each departure.
+- **What it stands on, still to be found:** two proofs a half that open in the moment the maker's contactor opens. **Until it is found and tried with every kind of trip, nobody starts a half by these sheets.**
+- **Numbers now:** relays and contactors 194 (170), 63 W off the grid (56), power equipment 161.1 kg (159.6), bedtime needs 7.2 of 7.3 kWh with 0.1 to spare, aged battery without heating 57 h (58). CALCULATED.
+- **Checked:** two fresh separate readers one after the other, five and then four real weak points, all mended and walked again. The last corrections are still to be read.
+- **Next:** ask the maker for that contact once contact is allowed; parts list (proofs, key switches, probes, tapes, heat loops for each way); copy to the owner's computer.
+
 ## House wiring plans, third round: start lock, fan switches, roof edge (2026-12-25, evening)
 
 - **On paper only, branch `gate3/wiring-plans`, on main 87362d45.** After heat, battery gas, water or fire at the batteries, a drop-out nobody switched, or a box that refuses, START and BOX of the half stay dead until a professional turns a key inside the closed bay (SAF-45). A power loss, a dead sensor or a broken wire locks too. Tried by `wiring.py`: 15 cases with every single fault, none lets an owner start.
