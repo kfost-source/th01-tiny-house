@@ -13,13 +13,13 @@ leave:
   - {id: look, min: [5, 10, 20], needs: [], text: "Wind: [card 10](../cards/10-sway-or-burst-tyre.md). Too much: stay"}
   - {id: garden, min: [15, 20, 30], needs: [look], src: "garden study: 15 to 20 minutes", text: "Lamps off; garden tanks down to 12, 8, 5 L"}
   - {id: bring, min: [5, 10, 18], needs: [look], text: "Bedding, seats to the truck"}
-  - {id: outside, min: [6, 12, 20], needs: [bring], text: "Shore lead, screens in"}
+  - {id: outside, min: [6, 12, 20], needs: [bring], text: "Post breaker off, shore lead in; screens in"}
   - {id: lids, min: [3, 6, 12], needs: [garden], text: "Garden lids, plugs, pump pulses; sink washed"}
   - {id: water, min: [20, 38, 60], needs: [lids], src: "service study: whole drain about 38 minutes", text: "Knob to Travel. House water, drinking tank out: hot"}
   - {id: waste, min: [8, 13, 20], needs: [water], src: "sim/service J05", text: "Both waste tanks empty"}
   - {id: inside, min: [6, 10, 20], needs: [water, bring], text: "Heaters, hob off; latches, windows; 12 L water to cab. **All out for good**"}
   - {id: ladders, min: [8, 15, 25], needs: [inside, outside, waste], people: 2, text: "Window ladders onto the rack, tied"}
-  - {id: straps, min: [5, 10, 20], needs: [ladders], text: "Measure volts, then house straps off. Somebody stays here now"}
+  - {id: straps, min: [5, 10, 20], needs: [ladders], text: "Roof solar off, one minute, measure volts; house straps off. Somebody stays here now"}
   - {id: anchors, min: [18, 36, 60], needs: [straps], both: true, prepared: [3, 6, 12], text: "Six anchors out (staying: caps on, 6 minutes)"}
   - {id: prop, min: [3, 6, 12], needs: [anchors], text: "Steps in, neck prop out, rear jacks up"}
   - {id: bed, min: [10, 20, 35], needs: [prop], both: true, text: "Rest of packing part 1, strapped"}
