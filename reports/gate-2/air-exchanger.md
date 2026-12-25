@@ -4,6 +4,8 @@
 
 Proposal for climate, which owns this choice. Nothing was bought, measured or tried in frost.
 
+> **Corrected 2026-12-25 by [quiet-air.md](quiet-air.md):** all fresh air into the rooms, not 10 L/s to the bed; preheater of another make, set to -7 °C, not -10, 126 kWh a year in Minneapolis instead of 78; two soft silencers; a way out for the spare fan's air. Where the two differ, the newer one counts.
+
 ## What it must do
 
 - Bring 15 L/s of outdoor air (32 CFM), 10 of it to the bed. After any one failure, and in frost, still 7.5 L/s at the bed (SAF-14).

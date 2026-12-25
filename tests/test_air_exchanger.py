@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Fresh-air exchanger in frost against hand sums."""
 import pathlib, sys
 import pytest

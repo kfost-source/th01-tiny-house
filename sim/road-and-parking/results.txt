@@ -23,9 +23,10 @@ IT-46 chains, truck stops at 0.8 g; two chains of the label's strength break tog
     200 mm slack: 58 to 169 kN, hitch end runs 217 to 258 mm; load FAILS, cab PASSES, tailgate, if the truck pulls away instead, PASSES
     300 mm slack: 70 to 206 kN, hitch end runs 321 to 370 mm; load FAILS, cab PASSES, tailgate, if the truck pulls away instead, PASSES
     slack at which both chains just hold: 827 mm at 1 kN/mm, 276 mm at 3 kN/mm, 83 mm at 10 kN/mm
-IT-47 rolling over. Steady side pull that lifts a wheel, on springs: 0.56 to 0.60 g with the balance point at 1.45 m PASSES, 0.51 to 0.55 g with the balance point at 1.57 m PASSES, 0.47 to 0.50 g with the balance point at 1.70 m FAILS. The sway study's 3D model: 0.57 g in one turn, 0.49 g with 3% of the wheel's load left in a swerve
+IT-47 rolling over. Steady side pull that lifts a wheel, on springs: 0.56 to 0.60 g with the balance point at 1.45 m PASSES, 0.51 to 0.55 g with the balance point at 1.57 m PASSES, 0.47 to 0.50 g with the balance point at 1.70 m FAILS. The sway study's 3D model: 0.57 g in one turn, about 0.52 in its newest, unmerged state; 0.49 g with 3% of the wheel's load left in a swerve
   20 m/s gust at 88 km/h, 20.4 m2 of side. Share of the resistance used, 1.00 lifts a wheel: full, mild 0.51 PASSES; full, middle 1.00 PASSES; full, severe 1.67 FAILS; lightest, mild 0.64 PASSES; lightest, middle 1.26 FAILS; lightest, severe 2.11 FAILS
   highest gust without a lifted wheel, lightest house, middle case: 16.5 m/s at 88 km/h (12.0 with 1.5 in reserve), 19.5 m/s at 72 km/h (13.5 with 1.5 in reserve), 23.0 m/s at 56 km/h (16.5 with 1.5 in reserve)
+  the handbook's steps on a straight road, worse of full and light house, worst direction of the gust, middle and severe case: 8 m/s at 88 km/h 0.43 and 0.78 PASSES; 10 m/s at 88 km/h 0.55 and 1.01 FAILS; 12 m/s at 72 km/h 0.60 and 1.09 FAILS; 14 m/s at 48 km/h 0.59 and 1.07 FAILS
 IT-48 legs, full tanks and four people over the hitch end or at the rear wall
   least distance of the balance point inside its feet: all legs 828 mm; without front leg left 287, without front leg right 330, without rear leg left 828, without rear leg right 828  PASSES
   rating over load, all legs: front legs 1.88 FAILS; rear jacks as drawn 1.56 FAILS; rear legs of 40 kN, already in the weight list, 2.83 PASSES

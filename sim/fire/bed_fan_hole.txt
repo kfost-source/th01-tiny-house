@@ -1,0 +1,22 @@
+The bed fan's hole. HAND SUM, CALCULATED from ASSUMED inputs. Shares are shares of our guesses, NOT chances of survival. Written by sim/fire/bed_fan_hole.py.
+
+1 FIRE IN THE ROOMS, door shuts at the alarm, with failures; sleepers go out by their windows
+  door and hole leak 10 cm2 together | out in time 91% | s until the first limit, middle 122
+  16 cm2, a new sliding door with seals | out in time 90% | s until the first limit, middle 111
+  30 cm2 | out in time 89% | s until the first limit, middle 98
+  92 cm2, the same door worn | out in time 86% | s until the first limit, middle 81
+  door 10 cm2, hole of 150 cm2 stays open, fan off | out in time 84% | s until the first limit, middle 75
+  round duct of 125 mm stays open | out in time 85% | s until the first limit, middle 77
+  the same when nothing fails: 10 cm2 99%, 30 cm2 98%, 160 cm2 91%
+
+2 FIRE IN THE BED, wool, push windows with flap; the open hole counts as a slot of the doorway's height, but a slot at the ceiling lies wholly in smoke and lets out more
+  wool | door shuts 10 s after the alarm 93% | shut from the start 92% | shut from the start, hole open 93%
+  hard start | door shuts 10 s after the alarm 79% | shut from the start 75% | shut from the start, hole open 77%
+
+3 THE LEAF OVER THE HOLE
+  edges to seal: doorway 3.60 m, hole 0.62 m. 10 cm2 over both is a mean gap of 0.24 mm; the hole's part 1.5 cm2
+  10 L/s through the slot: 0.7 m/s, 0.4 Pa
+  20 L/s through the slot: 1.3 m/s, 1.6 Pa
+  30 L/s through the slot: 2.0 m/s, 3.6 Pa
+  push on the leaf by the fan at 40 Pa 0.6 N, by hot smoke 1.29 m deep at 300 C 0.11 N; a seal that rubs with 5 N a metre (ASSUMED) adds 3.1 N to the slide
+  push on the whole shut leaf by a fire in the rooms, fire-options.md: 6 Pa 4 N, 46 Pa 30 N, 107 Pa 70 N; seals of doorway and slot at 5 N a metre 21 N, 22 allowed at the handle

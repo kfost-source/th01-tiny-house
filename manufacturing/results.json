@@ -4,37 +4,37 @@
   15
  ],
  "own_hours": [
-  1337,
-  2417,
-  4258
+  1329,
+  2403,
+  4233
  ],
  "paid_hours": [
-  351,
-  669,
-  1254
+  347,
+  661,
+  1242
  ],
  "working_days": [
-  307,
-  421,
-  615
+  308,
+  416,
+  616
  ],
  "months": [
   14.2,
-  19.4,
+  19.2,
   28.4
  ],
- "longest_chain_days": 353,
+ "longest_chain_days": 351,
  "modules": {
   "house": {
    "own": [
-    1033,
-    1862,
-    3262
+    1025,
+    1848,
+    3237
    ],
    "paid": [
-    340,
-    645,
-    1208
+    336,
+    637,
+    1196
    ]
   },
   "garden": {
@@ -76,94 +76,94 @@
  },
  "cost": {
   "parts": [
-   193400,
-   234700,
-   282300
+   190300,
+   233500,
+   283600
   ],
   "shipping, tax, forgotten things": [
-   37600,
-   64200,
-   101000
+   37300,
+   63700,
+   101100
   ],
   "paid professionals": [
-   61700,
-   94900,
-   139500
+   60600,
+   93400,
+   137900
   ],
   "workshop rent": [
-   35600,
-   48400,
-   64800
+   35300,
+   48200,
+   64700
   ],
   "all bills": [
-   335100,
-   443000,
-   578800
+   330700,
+   439900,
+   579100
   ],
   "builders' own hours, if they were paid": [
-   96500,
-   160100,
-   251500
+   95900,
+   159000,
+   249500
   ]
  },
  "share": {
   "owners": {
-   "parts and materials": 181900,
+   "parts and materials": 180700,
    "chassis": 31500,
    "tools and jigs": 14300,
-   "tests and reviews": 36300,
-   "licensed trades": 66000,
-   "hall rent": 49000,
-   "shipping and tax": 25700,
-   "reserve": 38400,
+   "tests and reviews": 36100,
+   "licensed trades": 64500,
+   "hall rent": 48600,
+   "shipping and tax": 25600,
+   "reserve": 38500,
    "builders": 0
   },
   "paid": {
-   "parts and materials": 182200,
-   "chassis": 31500,
+   "parts and materials": 180900,
+   "chassis": 31600,
    "tools and jigs": 14300,
-   "tests and reviews": 36300,
-   "licensed trades": 65900,
-   "hall rent": 49000,
-   "shipping and tax": 25800,
-   "reserve": 38800,
-   "builders": 161500
+   "tests and reviews": 36200,
+   "licensed trades": 64800,
+   "hall rent": 48800,
+   "shipping and tax": 25700,
+   "reserve": 38500,
+   "builders": 160300
   },
   "owners_total": [
-   335100,
-   443000,
-   578800
+   330700,
+   439900,
+   579100
   ],
   "paid_total": [
-   439800,
-   605500,
-   818200
+   435700,
+   601200,
+   816400
   ],
   "no_hall": [
-   296900,
-   394500,
-   517500
+   292200,
+   391400,
+   517200
   ],
   "guesses": [
    [
     "Things forgotten so far",
-    44200
+    44500
    ],
    [
     "Paid: electrician",
-    34000
+    34300
    ],
    [
     "Paid: trailer engineer",
-    29300
+    29500
    ],
    [
     "Hall rent",
-    29200
+    29400
    ],
    [
     "Shipping and tax",
-    23300
+    23600
    ]
   ]
  },
@@ -185,9 +185,9 @@
    "Parts already priced in the parts list, without lamps and controls",
    "house",
    [
-    20300,
-    22600,
-    29400
+    9100,
+    10100,
+    13100
    ],
    "SOURCED"
   ],
@@ -210,6 +210,16 @@
     1800
    ],
    "SOURCED"
+  ],
+  [
+   "Two lithium wall units, about 27 kWh",
+   "house",
+   [
+    7700,
+    9500,
+    23500
+   ],
+   "ASSUMED"
   ],
   [
    "14 solar panels",
@@ -295,9 +305,9 @@
    "Windows and skylight",
    "house",
    [
-    14000,
-    20600,
-    32700
+    13200,
+    19400,
+    30800
    ],
    "ASSUMED"
   ],
@@ -332,7 +342,7 @@
    "ASSUMED"
   ],
   [
-   "Battery box, power bay, fire barriers",
+   "Battery frame and shield, power bay",
    "house",
    [
     1800,

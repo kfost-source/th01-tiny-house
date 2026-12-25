@@ -38,7 +38,7 @@ CALCULATED by `sim/ladders/ladders.py` unless marked. It builds on `reports/gate
 The rails end below the sill, because the window swings over it. So on the first three or four rungs there is no ladder in front of a person's chest, and they are 2 m up. **This is where a fall is most likely.** Answer:
 
 - **A post beside the window, held by the wall and not by the ladder:** aluminium tube, 38 x 3 mm, from just below the sill to 0.9 m above it, 0.10 m off the wall, in two flush sockets 0.8 m apart. It is put in on arrival. It stands 40 mm behind the window's rear edge, outside the path of the opening leaf (from the drawing's hinge side, not checked in CAD). A pull of 1.1 kN, as from a slipping person of 150 kg, is held 2.6 times to yield; the sockets are not sized. (An earlier post on the ladder's rail would have tipped the ladder at a pull of 62 N.)
-- **Two grab bars inside,** upright, one each side of the window, 0.10 to 0.50 m above the sill. At the bath they may stand at most 40 mm into the opening.
+- **Two grab bars inside,** upright, one each side of the window, 0.10 to 0.50 m above the sill. At the bath the bar on the latch side stands outside the opening, or it keeps the hand from the small pulls; the other one may stand at most 40 mm into it.
 - **The way down:** sit up, lift the flap, push the window, turn onto the belly, one hand on the post, feet out. The top rung is about 0.19 m below the sill (rung spacing is on no page: **ask**). Then down the post, and from its lower end to the ladder's rails, which begin right there.
 - **Bare wet feet:** grit tape on every rung, glowing strips on the top three and on the post. Behind the top rung there is about 0.10 m; the US standard for home escape ladders asks [91 mm at least](https://cdn.standards.iteh.ai/samples/116920/0f4f8d58505f4644aa25895ce7ab1cc0/ASTM-F2175-23.pdf), [work ladders](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.23) 180 (SOURCED).
 
@@ -149,6 +149,8 @@ In smoke the second column counts; for SYS-011 the third. **The last column coun
 - **House:** the interior list has 4 kg at each of these three windows, 12 in all. The ladders ride in the truck; plates, bars and sockets take 6.9.
 
 **The bath window counts as a way out** (coordinator, DEC-050): for somebody in the bath while the entrance or the battery burns. It is not one of the bed's two ways. The bed fire study looks again once the new plan is drawn.
+
+**One person alone (wish, not tried).** To lift are only about 7 kg: ladder and arms. Foot on its plate, walk it up rung by rung until it leans on the wall, then the pins drop into the plates from above at about 2.2 m. That asks for funnel mouths about 60 mm wide, and holds against lifting that snap shut by themselves and show a color from the ground. Until a trial shows it: two people.
 
 ## Checks
 

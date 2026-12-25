@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """One picture of all models from the same camera: Blender as the solid image, the FreeCAD edges and the corners read from STEP (and Onshape, when there) on top."""
 import json
 import numpy as np

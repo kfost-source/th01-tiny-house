@@ -1,0 +1,30 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Ways to connect the eight ground boards so that wet grass does not matter. S = read in a source linked in reports/gate-2/ground-panels-wet.md, A = ASSUMED.
+cold_k: 59                 # 25 C to -34 C
+volt_tol: 1.05             # A
+body_ohm: 500              # S  worst case, as in inputs.yaml
+foot: 1.5                  # A  ohm for each ohm-metre of soil, two bare feet
+bare_end: 13               # CALCULATED  as in cut_lead.yaml
+soil: 10                   # S  ohm-metre, wet topsoil
+trip_ma: 6                 # S  class A earth-fault device trips between 4 and 6 mA
+micro_stop_s: [1, 2]       # S  plug-in standard as told: under 34 V within 1 s; ordinary grid rule 2 s
+lead_m: 15                 # A
+eff: {micro: 0.955, inverter: 0.93, controller: 0.97}      # micro S peak; others A
+boards: 8
+back_kg: 6.45              # A  board, backing and feet of today's 13.75 kg set, without its panel
+now: {panels_kg: 110, leads_kg: 7, controllers_kg: 2.5}
+panels:                    # one board
+  today: {name: "today's 430 W panel", w: 430, voc: 49.8, vmp: 42.0, imp: 10.24, isc: 10.74, tc: 0.0028, kg: 13.75, usd: null}
+  fold:  {name: "Renogy 400 W folding", w: 400, voc: 40.1, vmp: 33.7, imp: 11.87, isc: 12.6, tc: 0.0025, kg: 11.2, usd: 517}      # isc A
+  two200: {name: "two Renogy 200 W flexible, side by side", w: 400, voc: 23.9, vmp: 20.1, imp: 20.04, isc: 21.5, tc: 0.0028, kg: 16.3, usd: 486}      # S  volts, amperes, 4.9 kg and $243 each from a review page, not the maker; isc, tc A
+  two:   {name: "two Sunman 175 W, side by side", w: 350, voc: 23.9, vmp: 19.5, imp: 17.96, isc: 19.0, tc: 0.0028, kg: 11.8, usd: null}      # 2 x 3.0 S + back; tc A
+micro: {name: "Hoymiles HMS-500-1WM-LV", w: 500, vmax: 64, start: 22, vmin: 16, amax: 16, iscmax: 25, kg: 1.8, usd: 165}      # S, maker's sheet; price ussolarsupplier.com
+wire:                      # two current-carrying cores; ohm/km of one core, kg/m of the whole lead
+  ac12: {ohm_km: 5.2, kg_m: 0.20}       # A  three cores 12 AWG, rubber, outdoor
+  dc6:  {ohm_km: 3.3, kg_m: 0.17}       # A  two cores 6 mm2
+  dc4:  {ohm_km: 4.95, kg_m: 0.106}     # A  two cores 4 mm2
+box_kg: {ac: 5, dc: 6}                  # A  earth-fault devices or insulation testers, contactors, box, plugs
+drops_kg: 2                             # A  short cords from board to board
+box_usd: {ac: [700, 1200, 2500], dc: [900, 1500, 3000]}     # A
+mw_ohm: [500, 1000, 2000, 10000]        # test resistors
+bus: {c_f: 0.02, volts: 56.8, ms: 20}   # A  capacitance on the 48 V bus with the battery gone; time until the converters are cut off

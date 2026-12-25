@@ -1,0 +1,39 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Outside of the shorter gooseneck house: colors, heat of the skin, shapes for the drawing. Read by outside.py. mm, x and z as in cad/route/plans/gooseneck-7400.yaml (af72790), without the kitchen window.
+heat:
+  air: 43                    # degrees C, hot day, A
+  sun: {west wall: 750, roof: 950}      # W/m2, A
+  film: [15, 11]             # W/m2K, air and radiation together: light wind, nearly calm, A
+  foam_limit: 74             # XPS in the walls, S: https://cdn.shopify.com/s/files/1/0211/4276/5617/files/Foamular_250_XPS_Data_Sheet.pdf
+  roof_foam_limit: 85        # outer skin of the roof's foam outdoors, S (read as a summary): https://www.boatbuildercentral.com/MSDS/Diab-Divinycell-H-June-2020-rev19-SI.pdf
+  reflect:                   # share of the sun sent back, new paint unless said
+    white, new: [.71, "S, 'Bone White', https://industrial.sherwin-williams.com/na/us/en/coil-extrusion/sustainability/cool-roof-wall-coatings.html"]
+    white, dirty: [.60, A]
+    pale sage, new: [.60, A]
+    pale sage, dirty: [.52, A]
+    pale grey, dirty: [.57, A]
+    slate grey: [.38, "S, 'Slate Gray', same page"]
+    dark green or black: [.10, A]
+  walls_sun_kwh: 81          # a summer day on all walls: 11, 12, 3 and 5 m2 at 2.6, 1.8, 4.0 and 4.0 kWh/m2, A
+  roof_free: [9, 7.5]        # m2 not under panels or skylight, kWh/m2, A
+  u: {wall: .29, roof: .27}  # W/m2K, sim/moisture/house.py
+  cop: 3                     # heat moved per electricity, A
+paint: {kg_m2: .35, list_kg: [11, 20, 29]}       # sim/weight/chosen/items.yaml, "outside finish"
+lamps: {number: 2, watts: 3, hours: 5}           # in the head of each door's opening, A
+choices:
+  A White over pale grey:  {body: "#eceae2", trim: "#eceae2", door: "#eceae2", low: "#cbc9c0", reflect: "white, dirty"}
+  B Pale sage:        {body: "#cdd5c6", trim: "#f1f0ea", door: "#f1f0ea", low: "#cbc9c0", reflect: "pale sage, dirty"}
+shape:
+  body: {x: [-155, 4823], z: [-145, 2560]}
+  deck: {x: [-2587, 4823], z: [1080, 2560]}
+  neck: {x: [-2500, -155], z: [870, 1080]}
+  beam: {x: [-155, 4823], z: [-445, -145]}
+  wheels: {x: [2783, 3683], z: -447, r: 385}
+  ground: -837
+  tape: [-60, -10]            # red and white, 777 to 827 above the road: over the wheels, under the doors, one line
+  openings:
+    sun:  {garden window: [1665, 3515, 800, 2300], bath window: [500, 1160, 920, 2100], bed window: [-2050, -1100, 1390, 2190]}
+    far:  {front door: [1040, 1946, 0, 2050], bed window: [-1800, -850, 1390, 2190], power bay hatch: [2246, 3046, 1450, 2350]}
+    rear: {glass door: [700, 1460, 0, 1930]}
+  climate: {front: [-487, -157, -290, 205], rear_y: [1500, 2220, 0, 495], rear_x: [4823, 5193]}
+  guard: [-387, -287]          # bar across the rear, lower edge 450 above the road, at most 560 by law

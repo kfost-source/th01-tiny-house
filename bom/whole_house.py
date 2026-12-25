@@ -19,6 +19,9 @@ import yaml
 HERE = Path(__file__).resolve().parent
 DATA = yaml.load((HERE / "whole-house.yaml").read_text(encoding="utf-8"), Loader=yaml.BaseLoader)  # all text: part numbers keep their zeros
 OFFERS = yaml.load((HERE / "candidates.yaml").read_text(encoding="utf-8"), Loader=yaml.BaseLoader)
+RISK = yaml.load((HERE / "at-risk.yaml").read_text(encoding="utf-8"), Loader=yaml.BaseLoader)
+RISKS = {"gone": "Ended, or the end has a date", "going": "May go soon", "hard": "No US seller found", "builders": "Sold only to trailer or RV builders"}
+HURTS = {"1": "**much**", "2": "one field", "3": "a swap"}
 NOTES, OFFERS = OFFERS["notes"], OFFERS["offers"]
 FITS = {"near": "meets what was read, a point open", "partly": "misses something", "miss": "does not do it"}
 FIELDS = ["id", "group", "function", "part", "part_number", "quantity", "state", "owner", "mass_kg", "mass_label", "counted_kg", "price", "currency",
@@ -101,7 +104,7 @@ def page():
          "- **Weight** is for one piece. SOURCED is a page's figure, often packed weight. **Counted** is the whole line in the newest weight list.", "",
          "**No total is given.** Alternatives stand side by side and too many prices are missing. The cost range is in `manufacturing/cost.yaml`.", "",
          "## 1. Parts without a product", "",
-         "Products found since then, for the owner to judge: [candidates.md](candidates.md). A line leaves this list only when its owner says yes.", "",
+         "Products found since then, for the owner to judge: [candidates.md](candidates.md). A line leaves this list only when its owner says yes. Products that may be gone when the house is ordered: [at-risk.md](at-risk.md).", "",
          "| Line | Needed for | Pieces | What is known | Found | Owner |", "| --- | --- | --- | --- | --- | --- |"]
     o += [f"| {r['id']} | {r['function']} | {r['quantity']} | {r['note'] or 'nothing yet'}{'. ' + r['on_sale'][0].upper() + r['on_sale'][1:] if r['on_sale'] else ''} | {sum(x['line'] == r['id'] and x['fits'] != 'miss' for x in OFFERS) or ''} | {names[r['owner']]} |"
           for r in all_rows if r["state"] == "none"]
@@ -153,6 +156,21 @@ def offers():
     return "\n".join(o).rstrip() + "\n"
 
 
+def at_risk():
+    """The page of named products that may be gone when the house is ordered."""
+    R = RISK["rows"]
+    none = [x for x in R if x["second"].startswith("none")]
+    o = ["# Parts that may disappear", "", "Made by `python bom/whole_house.py` from `at-risk.yaml`. Read on public pages on 2026-12-25, some of them stored copies. Nobody was asked, nothing is bought.", "",
+         f"**The house will not be ordered for a long time. {len(R)} named products are gone, going, hard to get in the US or sold only to builders. For {len(none)} of them no second product was found.**", "",
+         "The ones that would change the design most: " + "; ".join(x["part"] for x in R if x["hurts"] == "1") + ".", "",
+         "**Rule for the drawings:** leave room for the second choice, and look at this page again before every order. A price or a stock figure here is worth nothing in a year."]
+    for k, title in RISKS.items():
+        o += ["", f"## {title}", "", "| Line | Product | What was read | Second choice | What changes in the design | How much |", "| --- |" + " --- |" * 5]
+        o += [f"| {x['line'] or 'not in the list'} | {x['part']} | " + (f"[{x['found']}]({x['link']})" if "link" in x else x["found"]) + f" | {x['second']} | {x['change']} | {HURTS[x['hurts']]} |" for x in sorted((x for x in R if x["risk"] == k), key=lambda x: x["hurts"])]
+    o += ["", "## The rest", "", RISK["ok"], "", RISK["unknown"], "", "What each thing is for, and its weight and price: [whole-house.md](whole-house.md). Products for empty lines: [candidates.md](candidates.md). A sealed lead battery: [lead-battery.md](lead-battery.md)."]
+    return "\n".join(o) + "\n"
+
+
 def table():
     f = io.StringIO()
     w = csv.DictWriter(f, FIELDS, lineterminator="\n")
@@ -162,7 +180,7 @@ def table():
 
 
 def main():
-    files = {HERE / "whole-house.md": page(), HERE / "candidates.md": offers(), HERE / "whole-house.csv": table()}
+    files = {HERE / "whole-house.md": page(), HERE / "candidates.md": offers(), HERE / "at-risk.md": at_risk(), HERE / "whole-house.csv": table()}
     if "--check" in sys.argv:
         old = [p.name for p, text in files.items() if not p.exists() or p.read_text(encoding="utf-8") != text]
         sys.exit(f"out of date: {', '.join(old)}; run python bom/whole_house.py" if old else 0)

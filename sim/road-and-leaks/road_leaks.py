@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Virtual tests IT-51 to IT-54: things coming loose, a burst tyre, a cracked drinking tank, a water heater that sticks on.
 
     python sim/road-and-leaks/road_leaks.py --write     # writes results.txt
@@ -93,12 +93,14 @@ def tank():
     return s[1] - s[0], s[3] - s[2], s[4], D["flood"]["tank"]["area"]
 
 
-def flood(drain, dt=0.1):
+def flood(drain, dt=0.02):
     """Tank empties into the pan, the pan through its drain. Highest water in the pan, m, and the time until the sensor is wet, s."""
     f = D["flood"]; a = tank()[3]; pan = f["pan"]["area"]
     hole, out = (math.pi * d * d / 4 for d in (f["hole"], drain)); h, p, t, top, wet = f["tank"]["litres"] / 1000 / a, 0.0, 0.0, 0.0, None
-    while h > 1e-4 or p > 1e-3:
-        q = min(f["cd"] * hole * math.sqrt(2 * G * max(h, 0)), h * a / dt); e = min(f["drain_cd"] * out * math.sqrt(2 * G * max(p, 0)), p * pan / dt + q)
+    while (h > 1e-4 or p > 1e-3) and t < 3600:
+        if h - p < 1e-3 and drain == 0:                                       # nothing runs out: tank and tray stand level
+            break
+        q = min(f["cd"] * hole * math.sqrt(2 * G * max(h - p, 0)), h * a / dt); e = min(f["drain_cd"] * out * math.sqrt(2 * G * max(p, 0)), p * pan / dt + q)
         h -= q * dt / a; p = max(0.0, p + (q - e) * dt / pan); t += dt; top = max(top, p)
         if wet is None and p >= f["sensor"]:
             wet = t
@@ -169,12 +171,14 @@ def report():
     say.append("  the driver holds the truck in its lane in all of these. NOT TESTED: the truck itself, cab warning, wheel nuts, stability control")
     say.append("  not in the limit: the good tyre on that side then carries " + ", ".join(f"{v:.2f} times its rating ({k})" for k, v in load.items()))
     f = D["flood"]; L = tank()[0]; low = f["tilt"] * (L + 2 * f["pan"]["beyond"]); rim = f["pan"]["rim"]
-    say.append(f"IT-53 cracked tank, 200 L through 25 mm. Rim {rim*1000:.0f} mm; {low*1000:.0f} mm of it lost when the house stands 3% off level")
+    say.append(f"IT-53 cracked tank, 200 L through 25 mm, second run with the stepped tray. Sides {rim*1000:.0f} mm; {low*1000:.0f} mm of it lost when the house stands 3% off level")
     for d in f["drain"]:
-        top, wet, t = flood(d); say.append(f"  drain {d*1000:.0f} mm inside: water stands {top*1000:.0f} mm high  level {word(top <= rim)}, off level {word(top + low <= rim)}; sensor at the low end wet after {wet:.0f} s {word(wet <= LIM['IT-53']['alarm_s'])}, at the high end {'also wet' if top >= low + f['sensor'] else 'it stays dry'} {word(top >= low + f['sensor'])}; empty after {t/60:.0f} min")
-    say.append(f"  hole in the side: the jet flies {jet()*1000:.0f} mm, the pan reaches {f['pan']['beyond']*1000:.0f} mm past the tank  {word(jet() <= f['pan']['beyond'])}")
-    depth, wet, dry, under = on_the_floor(); say.append("  if it all ends on the floor: " + ", ".join(f"{k} {v*1000:.0f} mm" for k, v in depth.items()))
-    say.append(f"  the two places the rule names: power bay, {float(by_name('power bay')['z0']):.0f} mm up  {word(any(x.startswith('power bay') for x in dry))}; battery box, under the floor and partly under the tank, not kept dry by anything drawn  {word(False)}")
+        top, wet, t = flood(d); name = f"drain {d*1000:.0f} mm inside" if d else "drain blocked"
+        say.append(f"  {name}: water stands {top*1000:.0f} mm high  level {word(top <= rim)}, off level {word(top + low <= rim)}; a sensor at each end, the first wet after {wet:.0f} s {word(wet <= LIM['IT-53']['alarm_s'])}; " + (f"empty after {t/60:.0f} min" if d else "200 L stay in tank and tray"))
+    say.append(f"  hole in the side: the jet would fly {jet()*1000:.0f} mm; the tray's side stands {f['pan']['beyond']*1000:.0f} mm away and {rim*1000:.0f} mm high, the water in the tank {200 / 1000 / f['tank']['area']*1000:.0f}  {word(rim >= 0.2 / f['tank']['area'])}")
+    say.append("  the 55 mm are a least figure: friction in the narrow gap is left out. NOT SHOWN: splash, pipe openings in the tray's side, relay and sounder of the alarm, where the drain comes out under the house. The battery box where interior/cad_blocks.csv still has it lies partly under the tank and is not kept dry  FAILS; that place is withdrawn, no other is settled")
+    depth, wet, dry, under = on_the_floor(); say.append("  a burst pipe outside the tray, if 200 L end on the floor: " + ", ".join(f"{k} {v*1000:.0f} mm" for k, v in depth.items()))
+    say.append(f"  the two places the rule names: power bay, {float(by_name('power bay')['z0']):.0f} mm up  {word(any(x.startswith('power bay') for x in dry))}")
     say.append(f"  other blocks with electrical parts whose underside (mm) is lower than the water; the height of their sockets and pumps is not drawn: {', '.join(wet)}. Higher: {', '.join(dry)}. Under the floor: {', '.join(under)}")
     h = D["heater"]; s = stuck(); lim = LIM["IT-54"]
     say.append("IT-54 water heater, as the plumbing design has it")
@@ -185,6 +189,7 @@ def report():
     for k, stops in h["stops"].items():
         one = [d for d in stops if dead_parts(k, {d}) is None]
         say.append(f"  {k}: {len(stops)} {'part sees' if len(stops) == 1 else 'parts see'} it, by the design's intent; with any one dead " + (f"nothing stops the heat  {word(False)}" if one else f"another still acts  {word(True)}, if they share no contact and no supply"))
+    say.append("  half full, house valve shut: only LS-103 surely sees it, because LS-104 sits at the element, which may still be under water  NOT SHOWN")
     say.append(f"  temperature valve, 99 C and water at {lim['boil_c']} C or less with everything else stuck: NOT SHOWN, no valve chosen; it must carry {h['watts']} W or more. The heater's own valve opens at 6 bar, not 4")
     return "\n".join(say) + "\n"
 

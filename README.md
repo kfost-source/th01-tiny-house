@@ -62,4 +62,4 @@ Every engineering number is MEASURED, SIMULATED, CALCULATED, SOURCED or ASSUMED.
 
 ## Licenses
 
-Hardware CERN-OHL-S 2.0, software GPL 3.0 or later, documents and pictures CC BY-SA 4.0. See [LICENSES](LICENSES/README.md).
+Hardware CERN-OHL-S 2.0, software GPL 3.0 or later, documents and pictures CC BY-SA 4.0. The build guide and the programs that draw parts are free under two licenses each. See [LICENSES](LICENSES/README.md) and [material of others](THIRD-PARTY.md).
