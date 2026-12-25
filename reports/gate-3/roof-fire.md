@@ -19,7 +19,7 @@ Shorter gooseneck, 2026-12-25. Asked by the coordinator: the maker gives our kin
 | **Both people on the ground, a window each** | **63 to 73 s** | the same |
 | One window jammed, one after the other | 81 to 91 s | the same |
 
-**So in a fast fire flames may leave the window before both are down, and with one window jammed they probably do.** People's times are from the ladder study (DEC-050, branch gate2/escape-times) plus 10 to 20 s until the alarm (ASSUMED). At the panel's edge the heat is then about 33 kW/m², 10 either way; a thin module of [another make](https://pmc.ncbi.nlm.nih.gov/articles/PMC6119912/) took fire between 20 and 25. Along one panel, 2 m, fire took 11 to 15 minutes in tests at 80 to 120 mm of gap. **Our gap is 30 mm:** nobody measured that. Ten times faster (ASSUMED) would be a little over a minute.
+**So in a fast fire flames may leave the window before both are down, and with one window jammed they probably do.** People's times are from the ladder study (`escape-ladder-design.md`, branch gate2/escape-times) plus 10 to 20 s until the alarm (ASSUMED). At the panel's edge the heat is then about 33 kW/m², 10 either way; a thin module of [another make](https://pmc.ncbi.nlm.nih.gov/articles/PMC6119912/) took fire between 20 and 25. Along one panel, 2 m, fire took 11 to 15 minutes in tests at 80 to 120 mm of gap. **Our gap is 30 mm:** nobody measured that. Ten times faster (ASSUMED) would be a little over a minute.
 
 ## Why the gap matters
 
