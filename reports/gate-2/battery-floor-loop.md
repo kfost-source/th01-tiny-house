@@ -9,7 +9,7 @@
 3. **And the loop doesn't rescue the worst case.** With the air under the house 8 K warmer and heavy use the best acceptable loop ends at 47 °C. Without a loop that case gives 57 in Phoenix, 49 in Atlanta, 46 to 48 in Minneapolis and Denver. **So the real temperature under a parked house decides. A $20 thermometer under any parked trailer in summer would tell.**
 4. **In frost the battery follows the weather within hours,** time constant about 6 h (4.5 to 9). EPT gets too cold to give power on about 30 days a year in Minneapolis, 4 in Denver, none in Atlanta or Seattle. RoyPow, good to -20 °C: 3 days in Minneapolis.
 5. **To give power, the battery needs no heater on nights when people may sleep on battery.** The rule in force is a forecast of +10 °C or more (later +2). The older handbook cards still say -10 °C, and even there EPT's cells rest near -7.5. **So the heater runs only with outside power, and climate's +5 °C limit stays as it is.** What is lost is charging on frosty mornings.
-6. **The target of 40 °C or less at the start of a fire** is met without a loop in Denver, Minneapolis and Seattle in every month, in Atlanta except about 8 hours from June to July, in Phoenix from November to April. All for the milder case.
+6. **The target of 40 °C or less** (it makes a spreading fire less likely, no more) is met without a loop in Denver, Minneapolis and Seattle in every month, in Atlanta except about 8 hours from June to July, in Phoenix from November to April. All for the milder case.
 
 ## Which months, which city
 
@@ -73,7 +73,7 @@ SIMULATED, EPT, highest °C, milder / hard:
 | 8 as 5, liquid chilled to 5 C | 37 / 42 |
 | 5 without outside power | 41 / 47 |
 
-- **Without fire board the best open way gives 41 / 47.** That is the cell thread's edge: by its model one failed cell stays alone up to a start of 46 °C, barely at 53, no more at 55.
+- **Without fire board the best open way gives 41 / 47,** over our 45 °C. This limit is for the battery's life and the charging stops, **not a pass mark for fire:** in the cell thread's model several cells can go in still air from any start temperature, so a whole battery lost is planned for everywhere.
 - **The board helps heat and hurts fire,** so way 6 is out. **The lid plate is out too:** it would sit in the gas and could block outlets.
 - **Chilled liquid** holds 42 in the hard case, but needs a small cooling machine of its own, 10 kg or more, not studied.
 - **Weight of way 5:** about 16 kg for both halves instead of the 13 listed (ASSUMED: plates 2.3, pads 0.5, liquid 1.5, pump and valves 0.8, radiator and fan 1.5, heater, clips and pipes 1.3 for one half), four tube holes through the floor.
@@ -86,13 +86,9 @@ SIMULATED, EPT, highest °C, milder / hard:
 - **Heat and frost:** as EPT within 1 °C (`floor_loop.csv`).
 - **It doesn't fit the frame as now drawn.** Two side by side are 1,028 mm across with 20 mm between them; the pack thread's bay has 858. In a frame of its own the height would be close: about 307 mm above the road with a guessed 30 mm for the terminals on the lid, against a limit of 300.
 
-## MG RS230, asked by the pack thread
+## MG RS230
 
-653 x 389 x 288 mm, 95 kg, 11.8 kWh, iron phosphate. By its [data sheet](https://downloads.mgenergysystems.eu/api/v1/resources/232f487f-84dd-46da-ac12-a6ba2c848fde?inline=true): charging 0 to 55 °C, giving power -20 to 55 °C, 230 A lasting "depending on battery temperature", **below 69 A only recommended when cooled by air.** Recommended for storage +10 to +35 °C.
-
-- **Heat and frost:** Phoenix 50 / 58 °C, Minneapolis -28, so as EPT.
-- **Current: enough for the daily load.** One MultiPlus-II 48/3000 gives 2,400 W lasting (from memory of its data sheet, to be checked), about 52 A at 50 V and 93%; its half of the roof panels brings at most about 55 A (CALCULATED). Both stay under 69. The 100 A that electrical asks for is allowed by the sheet, above its recommendation, and shorter when the battery is hot. **Heat inside at 69 or 100 A is not published and not simulated.**
-- **For Phoenix it's the interesting one:** it has its own cooling water path to the cells, so a loop would need no plates and no board outside. Not simulated.
+On [its own page](battery-mg-rs230.md), with its own heat and what it does when too hot.
 
 ## Not shown
 

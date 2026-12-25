@@ -30,18 +30,18 @@ def lowest(stack, top=639):      # 700 less fire floor 41 and air 20
     return top - sum(STACKS[stack])
 
 
-def paths(size, board=False, air=AIR, floor=CELLS_FLOOR, plate=True, ends=False, lid=False):
-    """W/K: cells to outside air, cells to all plates together, plates to outside air. ends, lid: more plates; the lid's is always bare on top."""
+def paths(size, board=False, air=AIR, floor=CELLS_FLOOR, plate=True, ends=False, lid=False, top=None):
+    """W/K: cells to outside air, cells to all plates together, plates to outside air. ends, lid: more plates; the lid's is always bare on top. top: another film over the lid."""
     a, b, c = size; skin = 1 / (1 / air + BOARD_R) if board else air; e = 2 * b * c; f = a * b
-    case = 2 * a * c * air + e * (0 if ends else skin) + f * air * ((not plate) + (not lid)) + BRIDGES; g = out = 0.0
+    case = 2 * a * c * air + e * (0 if ends else skin) + f * (air * (not plate) + (air if top is None else top) * (not lid)) + BRIDGES; g = out = 0.0
     for there, area, inside, film in ((plate, f, floor, skin), (ends, e, ENDS, skin), (lid, f, LID, air)):
         if there: g += 1 / (1 / inside + 1 / (PAD * area)); out += area * film
     return 1 / (1 / case + 1 / CELLS_CASE), g, out
 
 
-def run(air, size, kg, board=False, loop=True, own=OWN_W, add_k=0.0, supply=None, heater=0.0, film=AIR, floor=CELLS_FLOOR, t0=15.0, ends=False, lid=False, cool_on=ON, warm_on=WARM_ON, room_hot=ROOM_HOT, room_cold=ROOM_COLD):
+def run(air, size, kg, board=False, loop=True, own=OWN_W, add_k=0.0, supply=None, heater=0.0, film=AIR, floor=CELLS_FLOOR, t0=15.0, ends=False, lid=False, cool_on=ON, warm_on=WARM_ON, room_hot=ROOM_HOT, room_cold=ROOM_COLD, top=None):
     """heater: W put into the liquid indoors whenever the loop warms. The plates have no heat of their own."""
-    ua, g, out = paths(size, board, film, floor, loop, ends, lid); link = 1 / (1 / TUBES + 1 / RADIATOR + 1 / FLOW) if loop else 0.0
+    ua, g, out = paths(size, board, film, floor, loop, ends, lid, top); link = 1 / (1 / TUBES + 1 / RADIATOR + 1 / FLOW) if loop else 0.0
     n, dt, t = 12, 300.0, t0; hot = warm = False; rows = []
     for a in air + add_k:
         low = high = t; into = heat = 0.0

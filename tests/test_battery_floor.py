@@ -61,3 +61,12 @@ def test_open_frame_loop():
 def test_heights_in_the_freed_bay():
     import floor_loop as L
     h = {k: L.lowest(k) for k in L.STACKS}; assert h == {"EPT, one bare plate": 320, "EPT, board under it": 310, "Epoch, one bare plate": 296}
+
+
+def test_mg_own_heat_and_stops():
+    import mg_heat as M
+    assert abs(M.heat_w(115, 12) - 159) < 1 and abs(M.heat_w(230, 18) - 952) < 1      # the maker's own table
+    n = 24 * 15; dark = np.zeros(n); mild = M.run(np.full(n, 25.0), dark, 0.0, 12.0, 5.0); assert abs(mild.high.iloc[-1] - 25 - M.rise_k(M.LOAD_W / M.VOLT, 12.0)) < .1 and mild.no_charge.sum() == 0
+    warm = M.run(np.full(n, 46.0), np.full(n, 600.0), 0.0, 18.0, 5.0); assert warm.no_charge.iloc[-1] == 1 and warm.no_power.sum() == 0
+    fire = M.run(np.full(n, 56.0), dark, 0.0, 18.0, 5.0); assert fire.no_power.iloc[-1] == 1
+    assert abs(M.dew_c(20.0, 50.0) - 9.3) < .1
