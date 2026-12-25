@@ -7,13 +7,13 @@
 
 ## What
 
-One fixed garden window ready made; glass panes for our own frames in both bed windows, bath window and rear door; one skylight pane; latches, hinges and push bars. The kitchen window is out. All windows, the rear door and the air flap together: 220 kg (207 to 239), front door 33 kg (CALCULATED, window study). A glass-fibre shop makes the frames for beds, bath and rear door, not the glass maker. The window study writes one sheet for each opening; those (07a to 07e, on branch `gate2/wind-on-glass`) count before this overview.
+One fixed garden window ready made; glass panes for our own frames in both bed windows, bath window and rear door; one skylight pane; latches, hinges and push bars. The kitchen window is out. All windows, the rear door and the air flap together: 201 kg (189 to 219), front door 33 kg (CALCULATED, window study). A glass-fibre shop makes the frames for beds, bath and rear door, not the glass maker. The window study writes one sheet for each opening; those (07a to 07e, on branch `gate2/wind-on-glass`) count before this overview.
 
 ## Sizes and loads we have
 
 | | Value | How firm |
 | --- | --- | --- |
-| Garden window | hole 1,850 x 1,500 mm, 800 above the floor, fixed; about 86 kg; thin triple glass, laminated inside, outer pane 3.9 mm tempered | DEC-049, provisional |
+| Garden window | hole 1,435 x 1,500 mm, 800 above the floor, fixed; about 67 kg; thin triple glass, laminated inside, outer pane 3.9 mm tempered | DEC-049, provisional |
 | Two bed windows | hole 950 x 800 mm, 31 kg each, laminated inside, open outward, hinges at the front edge | DEC-049, provisional |
 | Bath window | hole 660 x 1,160 mm, 25 kg, tempered | DEC-049, provisional |
 | Rear glass door | hole 760 x 1,930 mm, 44 kg, tempered, hinges on the sun side | DEC-049, provisional |

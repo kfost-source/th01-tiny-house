@@ -19,7 +19,7 @@ sheets:
     what: "One window that never opens, frame and glass. Thought of: Alpen Zenith ZR-6, glass-fibre frame with thin triple glass."
     rows: [garden]
     glass: true
-    most: {garden: 92}
+    most: {garden: 73}
     must: ["Inner side laminated. **It must stay in its frame with both sheets broken,** at the road pull. Two toughened sheets on a soft plastic sheet can sag when both break: propose a stiffer plastic (ionoplast) or one sheet heat-strengthened if it still carries the pressures above, and show it by a test.", "White on both sides. Frame about 89 mm deep, flush with the wall inside, so 48 mm back from the outer face.", "The frame itself holds the glass against the pull, not only the glue of the seal."]
     open: [["Wind on our own shape. If the simulation finds more pull, the glass gets thicker", "wind simulation"], ["Place of the hole", "layout"]]
     pieces: {garden: "1"}

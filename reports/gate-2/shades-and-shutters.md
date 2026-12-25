@@ -2,16 +2,18 @@
 
 **Question:** what covers the glass against the sun by day and the cold at night, for how much weight? (brief 4.13; SAF-21, SAF-40, SYS-005, SYS-011, SYS-016)
 
-**Answer, provisional: about 20 kg (17 to 24) in place of the 68 kg in the weight list** (CALCULATED from partly ASSUMED parts), in two kinds:
+**Floor plan 5 (2026-12-25):** garden window 1,435 x 1,500 mm; skylight 1,824 x 906 (plan c9a4e168). The sums below follow these sizes unless a line says otherwise.
+
+**Answer, provisional: about 18 kg (16 to 22) in place of the 68 kg in the weight list** (CALCULATED from partly ASSUMED parts), in two kinds:
 
 - **Beds, bath, kitchen and the new rear glass door: framed sun screens, bought to size.** They are screwed to the opening leaf for the hot season and open with it. No cord, no crank, nothing extra to do. 7 kg for five.
-- **Garden window and skylight: our own hand-cranked roller,** because plants and people need the light on dull days. These two do not open, so nothing here can block a way out. 13 kg with the skylight's surround.
+- **Garden window and skylight: our own hand-cranked roller,** because plants and people need the light on dull days. These two do not open, so nothing here can block a way out. 11 kg with the skylight's surround.
 
 **Real products exist.** [Metro Screenworks](https://www.metroscreenworks.com/solar-screens-for-windows/) makes framed screens up to 72 x 96 in from $49 ($39 on sale), [Quality Window Screen](https://www.qualitywindowscreen.com/store/custom-90-solar-screens-p-304.html) for $73, less for several, and names 3.0 lb (1.4 kg) without saying for which size. Our sums give 1.0 to 2.2 kg. No maker gives the weight of our sizes. For the rollers no product fits inside the wall; they are self-built from bought parts.
 
-**If the rollers fail, all seven can be framed screens: about 13 kg.** The price is a garden window and skylight that stay dark all summer.
+**If the rollers fail, all seven can be framed screens: about 12 kg.** The price is a garden window and skylight that stay dark all summer.
 
-**No night shutters.** Inside ones make the glass behind them wet, outside foam ones weigh 36 kg, and shutters on all glass would keep in only about 1.3 kWh of heat in an average January night in Minneapolis.
+**No night shutters.** Inside ones make the glass behind them wet, outside foam ones weigh 34 kg, and shutters on all glass would keep in only about 1.2 kWh of heat in an average January night in Minneapolis.
 
 **Escape windows: worked out on paper, not proven.** One push frees the window and a gas spring swings it open in gusts of up to about 11 m/s on that side. A thick ice crust is not shown to break. Nothing is built or tried.
 
@@ -19,7 +21,7 @@
 
 ![Drawing of the way out and the rail](../../sim/covers/escape.svg)
 
-Numbers: `sim/covers/results.md` and `escape.md`, CALCULATED by `covers.py` and `escape.py` from `covers.yaml`, where every input has its label. For the shorter gooseneck, 9.0 m² of glass in seven holes. The rear door's size, 760 x 1,930 mm, is new and not drawn yet.
+Numbers: `sim/covers/results.md` and `escape.md`, CALCULATED by `covers.py` and `escape.py` from `covers.yaml`, where every input has its label. For the shorter gooseneck, 8.1 m² of holes, seven of them. The rear door's size, 760 x 1,930 mm, is new and not drawn yet.
 
 Parts list with prices and links: `sim/covers/parts.csv`.
 
@@ -33,7 +35,7 @@ Parts list with prices and links: `sim/covers/parts.csv`.
 
 | | **Chosen: framed on what opens, roller on what does not** | Framed screens everywhere | Finished zip screens | Loose fabric with snaps | Fixed louvre |
 | --- | --- | --- | --- | --- | --- |
-| Weight | **20 kg** (17 to 24) | 13 | about 50 | about 13 | about 54 |
+| Weight | **18 kg** (16 to 22) | 12 | about 47 | about 12 | about 48 |
 | Sun let in, of what bare glass lets in | rollers 0.14, framed at most 0.22 | at most 0.22 | about 0.14 | 0.15 to 0.25, ASSUMED | 0.2 to 0.5, ASSUMED |
 | Price | about $1,800, rough | about $600 | $7,000 to 14,000, ASSUMED | from [$25 a window](https://ezsnapdirect.com/pages/lp-rv-window-shades) | $5,000 or more, ASSUMED |
 | Can be ordered | framed yes, rollers in parts | yes | yes | yes, made for RVs | made to order |
@@ -45,8 +47,8 @@ Parts list with prices and links: `sim/covers/parts.csv`.
 
 | | Chosen screens | Inside foam panels, 25 mm | Inside cellular blinds | Outside folding foam panels | Outside roller shutters |
 | --- | --- | --- | --- | --- | --- |
-| Weight, all glass | **0 more** | 5 kg | about 14 | about 36 | about 59 |
-| Heat loss saved, of 8.1 W/K | 0.3, two rollers down | 2.9 | 2.0 | 2.5 | 1.3 |
+| Weight, all glass | **0 more** | 5 kg | about 13 | about 34 | about 54 |
+| Heat loss saved, of 7.3 W/K | 0.3, two rollers down | 2.5 | 1.7 | 2.3 | 1.1 |
 | Glass at -10 °C | dry | **wet** | **wet** | dry | dry |
 | Escape | opens with it | opens with it | raise it first | in the way | **may stick shut** |
 
@@ -76,12 +78,12 @@ White fabric on a 38 mm tube with a spring, zip edges held in side rails, two fl
 
 | | Garden | Skylight |
 | --- | --- | --- |
-| Hole, mm | 1,850 x 1,500 | 1,870 x 1,070 |
-| Weight | 5.6 kg | 4.9, and 2.1 for deeper surround, rod and pole |
-| Roll at 2.0 mm a turn | 74 mm, 79 free | 66 mm |
+| Hole, mm | 1,435 x 1,500 | 1,824 x 906 |
+| Weight | 4.8 kg | 4.5, and 2.1 for deeper surround, rod and pole |
+| Roll at 2.0 mm a turn | 74 mm, 79 free | 63 mm |
 | Crank | 18 turns, 13 N | 13 turns, 12 N, by pole |
 
-- **Garden roll: 5 mm to spare instead of 1.** The head of the window frame gets a 16 mm notch outside, which costs 0.2 °C: 15.5 °C at the coldest spot inside, dew point 11.6 (SIMULATED, `frame_notch.csv`). It just fits at 2.4 mm a turn. No maker's figure for the zip's thickness was found; if thicker, two half screens, 3.0 kg more.
+- **Garden roll: 5 mm to spare instead of 1.** The head of the window frame gets a 16 mm notch outside, which costs 0.2 °C: 15.5 °C at the coldest spot inside, dew point 11.6 (SIMULATED, `frame_notch.csv`). It just fits at 2.4 mm a turn. No maker's figure for the zip's thickness was found; if thicker, two half screens, 2.5 kg more.
 - **Side rail, our own:** aluminium angle 30 x 15 x 2 with its short leg cut to a 2.3 mm lip, on a flat bar 10 x 4, slippery tape, M4 screws every 150 mm. **0.33 kg per metre.** The zip, 2.0 mm, cannot pass the 1.2 mm slit. At 22 m/s the rail is pulled with 1.4 kN per metre; screws hold at least 2.4 times that if an insert carries 1,200 N (ASSUMED), the aluminium 8 times. The screws must sit 20 mm or more from the edge of the frame. **What they go into is not designed:** the 1,200 N are for a threaded insert glued into the wall's outer skin, and nobody has a value for that skin. Until shell has one, the rails want a solid glass-fibre strip in the hole's side edges, as at the ladders, or screws into the window's frame. The limit of 10 m/s (about 60 N a screw) stays.
 - **Cords and children:** no cord in the room.
 - **Skylight:** the surround grows by about 70 mm; the roof is about 3.4 m above the road, the limit 4.11.
@@ -113,7 +115,7 @@ SYS-011 asks for 10 seconds, 89 N, no key; the bed fire study for one push and a
 - **Nothing outside above the sill,** at beds and bath. The ladder now proposed (`reports/gate-4/escape-ladders.md`, branch `gate4/handbook-gooseneck`) ends about 70 mm above it and would stop the window. Grab handles must stand clear of the swing.
 - **Falling out:** the bar lies between two ribs as deep as itself and mostly inside the wall's depth, and needs about 50 N (ASSUMED). No child alone in that bed. **Safety must decide this before the window counts as a way out.**
 - **On the road** the same two latches hold the window, each strong enough alone, with a contact for the departure check. No separate travel lock: a forgotten one would lock people in.
-- The spring takes a band of about 40 mm at the head and pulls the leaf off its hinges with 320 N at all times: the hinges must carry it. Hinges, bars and springs weigh about 5 kg (3 to 8) for three windows. They belong to the windows, cost about $700 (ASSUMED) and are **not** in the 20 kg.
+- The spring takes a band of about 40 mm at the head and pulls the leaf off its hinges with 320 N at all times: the hinges must carry it. Hinges, bars and springs weigh about 5 kg (3 to 8) for three windows. They belong to the windows, cost about $700 (ASSUMED) and are **not** in the 18 kg.
 
 ## Stones on the road
 
@@ -124,9 +126,9 @@ SYS-011 asks for 10 seconds, 89 N, no key; the bed fire study for one push and a
 | None: vacuum pane outside, laminated pane inside | 0 | a stone of about 21 mm may crack the outer pane. The inner one keeps the room shut |
 | **Tempered vacuum pane outside, laminated inside. Recommended** | **0** (same thickness ASSUMED) | holds up to about 29 mm. Then the outer pane falls to crumbs and its insulation is lost |
 | Laminated glass turned outside | 0, not on the roof | cracks as easily, but holds together. Frame 0.4 to 0.7 °C colder |
-| Clear film outside | about 3 kg | against scratches and small chips; about 5 years (ASSUMED) |
-| Laminated outside and inside | 27 kg | holds together on both sides; cracks as easily |
-| Board covers for the road, all but the roof | about 18 kg | protects best; must be fitted by hand and stowed |
+| Clear film outside | about 2.4 kg | against scratches and small chips; about 5 years (ASSUMED) |
+| Laminated outside and inside | 24 kg | holds together on both sides; cracks as easily |
+| Board covers for the road, all but the roof | about 17 kg | protects best; must be fitted by hand and stowed |
 
 A rough guide, CALCULATED from [steel balls dropped 5 m on panes of 8 mm](https://www.glassonweb.com/article/small-hard-body-impact-annealed-heat-strengthened-and-fully-tempered-laminated-glass) (TU Delft; read by a page reader), at 10 m/s square to the glass. Ours are about 4 mm thick and may break earlier. [Tempered vacuum glass is sold](https://www.glassonweb.com/news/performance-characteristics-landvac-tempered-vacuum-insulated-glass); whether in our build-up is not known. The framed screens may stop small stones in summer; nothing is counted for it. **The brief's wish for protection on the road is met only in part.** What glass the law asks for is not judged here.
 
@@ -151,7 +153,7 @@ CALCULATED for a fabric that bulges by 6 mm of play and by its stretch, ASSUMED.
 
 ## Checks
 
-- **Hand sums:** bed screen 0.878 x 0.728 x 0.583 = 0.37 kg of fabric, 3.2 m of frame at 0.18 = 0.58, corners and screws 0.20, a tenth more: 1.3 kg. 9.03 m² x (0.9 - 1/(1.11 + 0.60)) = 2.9 W/K, as the script.
+- **Hand sums:** bed screen 0.878 x 0.728 x 0.583 = 0.37 kg of fabric, 3.2 m of frame at 0.18 = 0.58, corners and screws 0.20, a tenth more: 1.3 kg. 8.06 m² x (0.9 - 1/(1.11 + 0.60)) = 2.5 W/K, as the script.
 - **Against the climate study:** it lets 0.15 of the sun through closed screens. Ours let in 2.0 to 2.5 kWh on a July day instead of 1.8 to 2.2, by the framed screens' worst case. Its runs were not repeated.
 - **Tests:** `tests/test_covers.py`.
 - **Review:** a separate reviewer checked three times: 12 faults, 12 more, then 8, the last ones a crank and a spring that would have caught in an escape window. That led to the framed screens. **This last version was checked by our own sums and tests, not reviewed again.** Confirmed on the way: wind formula, swing sums, push, reel, rail, stones, heat runs.
@@ -166,7 +168,7 @@ CALCULATED for a fabric that bulges by 6 mm of play and by its stretch, ASSUMED.
 
 ## Next
 
-1. **Weight:** take out 32 kg of shutters and 36 of screens, put in 20 (17 to 24). Add 5 (3 to 8) to the windows for hinges, bars and springs.
+1. **Weight:** take out 32 kg of shutters and 36 of screens, put in 18 (16 to 22). Add 5 (3 to 8) to the windows for hinges, bars and springs.
 2. **Shell:** garden window flush inside with a 16 mm notch; opening windows stay 30 mm behind the wall's face, with three hollow seals and a 10 mm taper.
 3. **Layout:** beds and bath hinged at the side, opening outwards; screws for a screen on the rear door's leaf.
 4. **Climate and controls:** 0.22 for the five framed screens, 0.14 for the two rollers; empty house in wind. **Owner guides:** screens up in spring, down in autumn; no night shutters.
