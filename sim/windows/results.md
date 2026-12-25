@@ -9,11 +9,11 @@ CALCULATED from `windows.yaml`; labels of the inputs stand there. Heat through o
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | garden | 1,850 x 1,500 | 1,696 x 1,346 | bought fixed | triple laminated | 63 | 17 | 0.0 | 80 (75 to 86) | 79 | +1 | 0.78 | 0.49 |
 | kitchen | 586 x 860 | 432 x 706 | bought fixed | triple laminated | 9 | 7 | 0.0 | 16 (14 to 19) | 17 | -1 | 0.88 | 0.37 |
-| bath | 660 x 1,160 | 520 x 1,020 | own frame | triple tempered | 11 | 10 | 3.3 | 24 (23 to 27) | 25 | -1 | 1.10 | 0.41 |
-| bed, sun | 950 x 800 | 810 x 660 | own frame | triple laminated | 16 | 9 | 4.4 | 30 (28 to 32) | 25 | +5 | 1.09 | 0.41 |
-| bed, door | 950 x 800 | 810 x 660 | own frame | triple laminated | 16 | 9 | 4.4 | 30 (28 to 32) | 25 | +5 | 1.09 | 0.41 |
-| rear door | 760 x 1,930 | 620 x 1,790 | own door | triple tempered | 22 | 15 | 6.0 | 44 (41 to 47) | 45 | -1 | 1.02 | 0.44 |
-| **all six** |  | 5.30 m² |  |  | 137 | 68 | 18 | **223** (209 to 242) | 215 | **+8** (-6 to +28) | **0.94** |  |
+| bath | 660 x 1,160 | 520 x 1,020 | own frame | triple tempered | 11 | 10 | 3.9 | 25 (23 to 27) | 25 | -0 | 1.10 | 0.41 |
+| bed, sun | 950 x 800 | 810 x 660 | own frame | triple laminated | 16 | 9 | 5.0 | 30 (29 to 33) | 25 | +6 | 1.09 | 0.41 |
+| bed, door | 950 x 800 | 810 x 660 | own frame | triple laminated | 16 | 9 | 5.0 | 30 (29 to 33) | 25 | +6 | 1.09 | 0.41 |
+| rear door | 760 x 1,930 | 620 x 1,790 | own door | triple tempered | 22 | 15 | 6.6 | 44 (42 to 47) | 45 | -0 | 1.02 | 0.44 |
+| **all six** |  | 5.30 m² |  |  | 137 | 68 | 20 | **225** (211 to 245) | 215 | **+10** (-4 to +30) | **0.94** |  |
 
 Not chosen:
 
@@ -21,9 +21,9 @@ Not chosen:
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | garden, tempered instead of laminated | bought fixed | triple tempered | 61 (56 to 67) | 79 | -18 | 0.78 | 0.49 |
 | garden, own frame | own fixed | triple laminated | 80 (79 to 81) | 79 | +1 | 0.84 | 0.49 |
-| bed, tempered instead of laminated | own frame | triple tempered | 25 (23 to 27) | 25 | +0 | 1.09 | 0.41 |
-| bath, laminated inside | own frame | triple laminated | 29 (27 to 31) | 25 | +4 | 1.10 | 0.41 |
-| bed, vacuum glass alone in our frame | own frame | vacuum | 26 (24 to 28) | 25 | +1 | 0.99 | 0.35 |
+| bed, tempered instead of laminated | own frame | triple tempered | 25 (24 to 28) | 25 | +1 | 1.09 | 0.41 |
+| bath, laminated inside | own frame | triple laminated | 29 (28 to 32) | 25 | +4 | 1.10 | 0.41 |
+| bed, vacuum glass alone in our frame | own frame | vacuum | 26 (25 to 29) | 25 | +2 | 0.99 | 0.35 |
 | rear door with the maker's 6 mm panes | bought door | door 6 | 71 (64 to 81) | 45 | +27 | 0.81 | 0.17 |
 | rear door, bought (reserve), 3.9 mm panes | bought door | door 3.9 | 58 (50 to 68) | 45 | +13 | 0.82 | 0.18 |
 
@@ -34,7 +34,7 @@ The weight list's own rates, 24.5 kg/m² of glass, 1.5 kg/m of frame and 4 kg of
 | Way of building | Hole in the wall, mm | All, kg | Weight list, kg |
 | --- | --- | --- | --- |
 | bought | 920 x 2,057 | 42 (34 to 52) | 28 |
-| own | 906 x 2,050 | 32 (30 to 35) | 28 |
+| own | 906 x 2,050 | 33 (31 to 35) | 28 |
 
 Straight-fibre strips in the rear door's two uprights: 0.6 kg, counted above.
 
@@ -74,10 +74,10 @@ Three latches and three hinges, corners and middle. The glass is not counted as 
 
 | Opening | Upright, kN m² | Load on the side, N | End one open: corner moves, mm | Middle one open: edge bows, mm | Glass follows, MPa |
 | --- | --- | --- | --- | --- | --- |
-| bath | 4.0 | 1,352 | 11 | 6 | 6 |
-| bed, sun | 4.0 | 1,345 | 5 | 1 | 11 |
-| bed, door | 4.0 | 1,345 | 5 | 1 | 11 |
-| rear door | 15.7 | 2,114 | 18 | 11 | 4 |
+| bath | 4.0 | 1,353 | 11 | 6 | 6 |
+| bed, sun | 4.0 | 1,347 | 5 | 1 | 11 |
+| bed, door | 4.0 | 1,347 | 5 | 1 | 11 |
+| rear door | 15.7 | 2,116 | 18 | 11 | 4 |
 
 ## Height above sea
 

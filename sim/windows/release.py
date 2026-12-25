@@ -16,15 +16,21 @@ def side_load(v):
 
 
 def pull(v, friction):
-    """Hand at the handle, N. Each slide rubs on two faces with the latch's load, prying counted; all three springs and the handle's own come on top."""
-    h = R["handle"]; return (2 * friction * R["pry"] * side_load(v) + 3 * R["slide"]["spring_n"] + h["spring_n"]) / h["ratio"]
+    """Hand at the handle, N. Each slide rubs on two faces with the latch's load; the claw grips between the studs, so nothing levers; all three springs and the handle's own come on top."""
+    h = R["handle"]; return (2 * friction * side_load(v) + 3 * R["slide"]["spring_n"] + h["spring_n"]) / h["ratio"]
 
 
 def holds():
-    """Stress in MPa at the load a latch must hold, and times to yield: neck of a stud in tension, edge of the slot in bending, stud's head on the slide."""
-    s, p = R["studs"], R["slide"]; f = R["hold_n"] * R["pry"] / s["n"]; y = R["yield_mpa"]; lip = (s["head"] - p["slot"]) / 2
-    x = {"neck of a stud, pulled": f / (pi * s["neck"] ** 2 / 4), "edge of the slot, bent": f / 2 * (lip / 2 + p["slot"] / 2 - s["neck"] / 2) * 6 / (s["head"] * p["thick"] ** 2), "stud's head on the slide": f / (2 * lip * s["head"] * pi / 4)}
+    """Stress in MPa and times to yield. The claw grips up to claw_off beside the middle between the two studs, so one takes more than half: neck of that stud, edge of the slot, stud's head on the slide."""
+    s, p = R["studs"], R["slide"]; f = R["hold_n"] * (.5 + R["claw_off"] / s["apart"]); y = R["yield_mpa"]; lip = (s["head"] - p["slot"]) / 2
+    x = {"neck of the worse stud, pulled": f / (pi * s["neck"] ** 2 / 4), "edge of the slot, bent": f / 2 * (lip / 2 + p["slot"] / 2 - s["neck"] / 2) * 6 / (s["head"] * p["thick"] ** 2), "stud's head on the slide": f / (2 * lip * s["head"] * pi / 4)}
     return {k: (v, y / v) for k, v in x.items()}
+
+
+def striker(name):
+    """The bracket sticks out from the fixed frame to the claw and bends: its lever in mm, what it bears to yield in N, times the whole latch side of that opening, upper wind case."""
+    s, l = R["striker"], K.S; arm = W.ESCAPE.E["stop"]["over"] + l["free"] + s["claw_in"]; bears = s["wide"] * s["thick"] ** 2 / 6 * s["yield_mpa"] / arm; p = W.PICK[name]; high = W.C["wind"]["out_high"].get(name)
+    load = W.upright(p)[1] + ((W.wind_pa(p, high) - W.wind_pa(p)) * W.area(W.HOLE[name]) / 2 if high else 0); return arm, bears, bears / load
 
 
 def shake():
@@ -51,6 +57,7 @@ def text():
     for f, n in zip(R["friction"], ("greased", "plain", "dirty")): t(f"Pull at the handle, slides {n} ({f:.2f}), calm / {R['wind']} m/s", f"{pull(0, f):.0f} / {pull(R['wind'], f):.0f} N, 89 allowed")
     t("Way of the hand", f"{R['slide']['stroke'] * R['handle']['ratio']} mm")
     for k, (s, n) in holds().items(): t(f"{R['hold_n']:,} N on one latch: {k}", f"{s:.0f} MPa, {n:.1f} times to yield")
+    for n in ("bath", "bed, sun", "rear door"): a, b, c = striker(n); t(f"Striker's bracket {R['striker']['wide']} x {R['striker']['thick']} mm, {a} mm out from the frame, {n}: whole latch side on it", f"bears {b:,.0f} N, {c:.1f} times to yield")
     a, b = shake(); t(f"Springs against {R['shake_g']} g: one slide / rod and handle", f"{a:.1f} / {b:.1f} times"); t("Way left with the latches behind, flap flat / standing out", f"{way_left(False):.0f} / {way_left(True):.0f} mm, 432 asked")
     t("If the push bar drew the slides itself, at 70 N: further way, slides plain / dirty", f"{bar_way(R['friction'][1]):.0f} / {bar_way(R['friction'][2]):.0f} mm; the bar is {W.ESCAPE.E['bar']['deep']} mm deep")
     a, b = seconds(); t("Seconds more than a normal opening", " + ".join(f"{v} {k}" for k, v in R["seconds"].items()) + f" = {a}"); t("Second person on the ground, one window jammed", f"about {b} s, 60 asked"); return "\n".join(o + [""])
@@ -71,10 +78,10 @@ def picture():
         ax.add_patch(B((-60, 0), 90, 34, fc="#efe6c8", ec=dark)); ax.add_patch(B((-60, 0), 90, 4, fc="#7d9a7d", ec=dark)); ax.add_patch(B((48, 0), 40, 34, fc="#7d9a7d", ec=dark)); base = -5
         ax.add_patch(B((-45, base), 66, 5, fc=steel, ec=dark)); ax.add_patch(B((-45 - (12 if off else 0), base - 4.5), 62, 4, fc=red, ec=dark)); d = -46 if off else 0
         for s in (-24, 2): ax.add_patch(B((s - 4, base - 12 + d), 8, 12, fc=steel, ec=dark)); ax.add_patch(B((s - 7, base + d), 14, 4, fc=steel, ec=dark))
-        ax.add_patch(B((-38, base - 16 + d), 52, 4, fc=steel, ec=dark)); ax.add_patch(B((-38, base - 44 + d), 52, 28, fc=dark)); ax.add_patch(B((0, base - 34 + d), 62, 8, fc="#d9a441", ec=dark)); ax.add_patch(B((58, base - 34 + d), 10, 36 - d, fc="#d9a441", ec=dark)); ax.set_xlim(-75, 95); ax.set_ylim(-112, 48); ax.set_title(title, loc="left", weight="bold")
+        ax.add_patch(B((-38, base - 16 + d), 52, 4, fc=steel, ec=dark)); ax.add_patch(B((-38, base - 44 + d), 52, 28, fc=dark)); ax.add_patch(B((-18, base - 34 + d), 80, 8, fc="#d9a441", ec=dark)); ax.add_patch(B((58, base - 34 + d), 10, 36 - d, fc="#d9a441", ec=dark)); ax.set_xlim(-75, 95); ax.set_ylim(-112, 48); ax.set_title(title, loc="left", weight="bold")
         return base, d
-    latch(b, False, "Latch held on the leaf"); note(b, (-30, -8), (-70, -68), "red slide with keyhole slots:\nholds two headed studs"); note(b, (-20, -30), (-70, -100), "latch, 6.7 kN"); note(b, (62, -20), (30, -92), "striker on the\nfixed frame"); b.text(-55, 38, "outdoors"); b.text(-20, 15, "leaf")
-    latch(c, True, "Slide drawn 10 mm: the leaf goes, the latch stays"); c.annotate("", (-15, 46), (-15, 24), arrowprops=dict(arrowstyle="->", color=red, lw=2)); note(c, (-15, -75), (-70, -104), "stuck latch stays on its striker"); 
+    latch(b, False, "Latch held on the leaf"); note(b, (-30, -8), (-70, -68), "red slide with keyhole slots:\nholds two headed studs"); note(b, (-20, -30), (-70, -100), "latch, 6.7 kN"); note(b, (62, -20), (30, -92), "striker on the fixed\nframe; its grip lies\nbetween the studs"); b.text(-55, 38, "outdoors"); b.text(-20, 15, "leaf")
+    latch(c, True, "Slide drawn 11 mm: the leaf goes, the latch stays"); c.annotate("", (-15, 46), (-15, 24), arrowprops=dict(arrowstyle="->", color=red, lw=2)); note(c, (-15, -75), (-70, -104), "stuck latch stays on its striker"); 
     for x in (a, b, c): x.set_aspect("equal"); x.axis("off")
     fig.suptitle("TH-01: one handle frees a jammed bed window", x=.02, ha="left", fontsize=16, weight="bold"); fig.text(.02, .03, "Concept, nothing built or tried. Sketch of the principle, sizes ASSUMED. Not for making parts.", color="#b3261e"); fig.savefig(HERE / "release.svg", metadata={"Date": None})
     for f in sys.argv[1:]: fig.savefig(f, dpi=100)

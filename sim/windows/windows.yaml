@@ -32,9 +32,9 @@ frame:
 # own fixed and own door use the numbers of own frame, fixed without the moving leaf
 grp: {kg_m3: 1850, e_gpa: 17, foam_kg_m3: 60}   # flat glass-fibre sheet and strips, book values; stiffness ASSUMED low for sheet stock
 hardware_kg:                                    # each opening; all ASSUMED
-  own frame: [2.1, 3.3, 5.1]                    # hinges, two latches, bar, gas spring 1.7, as in sim/covers; third latch 0.4; third hinge 0.2; flap, own cable, own small pull and contact for each latch, pull handle 1.0
+  own frame: [2.7, 3.9, 5.7]                    # hinges, two latches, bar, gas spring 1.7, as in sim/covers; third latch 0.4; third hinge 0.2; flap, own cable, own small pull and contact for each latch, pull handle 1.0; three striker brackets 0.6
   bought door: [4.0, 6.0, 8.0]                  # hinges 1.5; push bar (30 in rim exit device about 4.5 kg shipped, SOURCED)
-  own door: [4.0, 6.0, 8.0]
+  own door: [4.6, 6.6, 8.6]                     # as bought door, and three striker brackets
 upright:                                        # what the leaf's uprights stand when a latch or hinge is open
   ei_knm2: 4.0                                  # leaf of glass-fibre sheet, cautious; the whole section by hand gives 6
   strips: {out: [8, 7], in: [8, 7], e_gpa: 130, kg_m3: 1600}       # rear door, both uprights: pultruded carbon strips, wide x deep, just under the sheet; narrow, so that they fit beside the glass and leave room for screws; book values, ASSUMED
@@ -65,7 +65,7 @@ price_usd:                                      # none is an offer
 front:                                          # front door; 813 x 1,981.2 mm is what NOAH asks, plus 5 mm each way (coordinator, 2026-12-25)
   clear: [818, 1986]
   bought: {face: 51, sill: 20, leaf_kg_m2: [13, 16, 20], frame_kg_m: [1.3, 1.6, 2.0], hardware: [5, 6.5, 8]}      # face 2 in SOURCED (Special-Lite AF-250 frame); weights ASSUMED: two 3 mm skins, foam core, stiles
-  own: {side: 44, sill: 20, leaf: 60, skins_mm: 2.0,  core_kg_m3: 33, hardware: [6, 7.5, 9]}                       # skins of the house wall, 1.2 outside and 0.8 inside, 2.0 together; box edges as in the windows; hardware: own bar, flap, three latches, three hinges; ASSUMED
+  own: {side: 44, sill: 20, leaf: 60, skins_mm: 2.0,  core_kg_m3: 33, hardware: [6.6, 8.1, 9.6]}                       # skins of the house wall, 1.2 outside and 0.8 inside, 2.0 together; box edges as in the windows; hardware: own bar, flap, three latches, three hinges; ASSUMED
 travel_sun:                                     # covers for a drive on a 40 degree day
   sun: {garden: 400, skylight: 950}             # W/m2 at noon on the window's outside, ASSUMED
   skylight: {seen_m2: 1.61, g: 0.50}            # 1,870 x 1,070 less 70 of frame all round; brief
@@ -83,9 +83,10 @@ latch_place:                                    # for clash.py; places of our ow
   post: {beside: 40, out: 100, od: 38}          # ladder's post: beside the hole, its middle from the wall's face, diameter; ladder study
 release:                                        # bed windows: one red handle that lets all three latches go of the leaf when the bar, a cable or a latch is jammed; own design, sizes ASSUMED
   hold_n: 6700                                  # what a slide must hold, as the latch
-  studs: {n: 2, neck: 8, head: 14}              # headed stainless studs on the latch's plate, through keyhole slots
-  slide: {thick: 4, stroke: 10, slot: 8.4, spring_n: 10, kg: 0.06}      # one for each latch, pushed shut by its own spring
-  pry: 1.25                                     # the striker pulls 5 mm beside the studs, plate leans on its far edge 20 mm away
+  studs: {apart: 26, neck: 10, head: 16}        # headed stainless studs on the latch's plate, through keyhole slots
+  slide: {thick: 5, stroke: 11, slot: 10.4, spring_n: 10, kg: 0.06}      # one for each latch, pushed shut by its own spring
+  claw_off: 8                                   # how far the claw's grip may lie from the middle between the studs, mm. RULE: it must lie between them; the first drawing had it outside, which put about 15 kN on one stud (latch study)
+  striker: {wide: 40, thick: 12, claw_in: 20, yield_mpa: 205, kg: 0.2}      # stainless bracket from the fixed frame to the claw; claw_in: from the latch's edge
   yield_mpa: 205                                # stainless 304, book value
   friction: [0.15, 0.30, 0.50]                  # greased, plain, dirty; two faces of the slide
   handle: {ratio: 8, spring_n: 25, rod_kg: 0.4}

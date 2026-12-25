@@ -247,10 +247,10 @@ z
 " clip-path="url(#p710fdd8259)" style="fill: #333333"/>
    </g>
    <g id="patch_27">
-    <path d="M 528.247059 294.391059 
+    <path d="M 497.371765 294.391059 
 L 634.595294 294.391059 
 L 634.595294 280.668706 
-L 528.247059 280.668706 
+L 497.371765 280.668706 
 z
 " clip-path="url(#p710fdd8259)" style="fill: #d9a441; stroke: #333333; stroke-linejoin: miter"/>
    </g>
@@ -280,13 +280,14 @@ Q 468.479225 335.486347 493.120094 280.776453
     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="408.176471" y="401.622047" transform="rotate(-0 408.176471 401.622047)">latch, 6.7 kN</text>
    </g>
    <g id="patch_31">
-    <path d="M 615.945894 369.331735 
-Q 625.099569 316.552222 634.253244 263.772708 
+    <path d="M 628.328621 363.306749 
+Q 631.400281 313.552626 634.471942 263.798504 
 " style="fill: none; stroke: #888888; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_7">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(579.705882 381.898327)">striker on the</text>
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(579.705882 393.901061)">fixed frame</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(579.705882 375.89696)">striker on the fixed</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(579.705882 387.899694)">frame; its grip lies</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(579.705882 399.902428)">between the studs</text>
    </g>
    <g id="text_8">
     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="433.905882" y="162.313412" transform="rotate(-0 433.905882 162.313412)">outdoors</text>
@@ -388,10 +389,10 @@ z
 " clip-path="url(#p5cde293870)" style="fill: #333333"/>
    </g>
    <g id="patch_43">
-    <path d="M 876.070588 390.129882 
+    <path d="M 839.477647 390.129882 
 L 1002.112941 390.129882 
 L 1002.112941 373.866353 
-L 876.070588 373.866353 
+L 839.477647 373.866353 
 z
 " clip-path="url(#p5cde293870)" style="fill: #d9a441; stroke: #333333; stroke-linejoin: miter"/>
    </g>
@@ -421,7 +422,7 @@ Q 829.306442 395.778635 844.514024 371.496866
     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="733.764706" y="431.353812" transform="rotate(-0 733.764706 431.353812)">stuck latch stays on its striker</text>
    </g>
    <g id="text_12">
-    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start" x="723.6" y="113.748706" transform="rotate(-0 723.6 113.748706)">Slide drawn 10 mm: the leaf goes, the latch stays</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start" x="723.6" y="113.748706" transform="rotate(-0 723.6 113.748706)">Slide drawn 11 mm: the leaf goes, the latch stays</text>
    </g>
   </g>
   <g id="text_13">

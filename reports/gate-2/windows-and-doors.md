@@ -8,12 +8,12 @@
 | --- | --- | --- | --- | --- | --- |
 | Garden window, fixed | bought: [Alpen Zenith ZR-6](https://www.thinkalpen.com/zenith-residential-windows), glass fibre, thin triple glass | laminated | 80 kg | +1 | 0.78 |
 | Kitchen window, fixed | the same maker, with a breathing tube | laminated | 16 kg | -1 | 0.88 |
-| Both bed windows | **our own frame**, bought triple glass, side hinged, one push | laminated | 30 kg each | +5 each | 1.09 |
-| Bath window | the same frame | tempered | 24 kg | -1 | 1.10 |
-| Rear glass door | **our own frame**, bought triple glass, push bar, three latches | tempered | 44 kg | -1 | 1.02 |
-| Front door | **our own**, a flat foam leaf with push bar, three latches | none | 32 kg | +4 | not calculated |
+| Both bed windows | **our own frame**, bought triple glass, side hinged, one push | laminated | 30 kg each | +6 each | 1.09 |
+| Bath window | the same frame | tempered | 25 kg | 0 | 1.10 |
+| Rear glass door | **our own frame**, bought triple glass, push bar, three latches | tempered | 44 kg | 0 | 1.02 |
+| Front door | **our own**, a flat foam leaf with push bar, three latches | none | 33 kg | +5 | not calculated |
 
-**Windows and rear door together 223 kg (209 to 242), 8 kg over the weight list** (CALCULATED; frame weights of bought products are ASSUMED, no maker publishes them). **Average heat loss 0.95 with the breathing tube, over the 0.9 asked:** our own frames cost warmth. With the bought rear door it would be about 0.90 and 14 kg more.
+**Windows and rear door together 225 kg (211 to 245), 10 kg over the weight list** (CALCULATED; frame weights of bought products are ASSUMED, no maker publishes them). **Average heat loss 0.95 with the breathing tube, over the 0.9 asked:** our own frames cost warmth. With the bought rear door it would be about 0.90 and 14 kg more.
 
 **One more lighter way:** a tempered instead of laminated inside pane at the garden window saves 18 kg. If it breaks: the pieces are small and dull but fall on whoever sits or works beside it, and into the plants, whose food must then be thrown away; the thin middle pane may leave sharp pieces. For people on the road nothing changes, because the outside pane is tempered either way and drops small pieces when a stone breaks it. My advice: keep laminated unless the last 18 kg are needed.
 
@@ -72,12 +72,15 @@ Each latch gets a contact that says "fully shut" in the cab. Rear and front door
 
 ![One handle for a jammed window](../../sim/windows/release.svg)
 
-Each latch hangs on two headed studs in a slide on the window's leaf. The handle draws the three slides by 10 mm through a rod. Then the leaf goes, and a stuck latch stays on its striker at the fixed frame. It works whether bar, cable or latch is jammed (`sim/windows/release.md`, CALCULATED from ASSUMED sizes):
+Each latch hangs on two headed studs in a slide on the window's leaf. The handle draws the three slides by 11 mm through a rod. Then the leaf goes, and a stuck latch stays on its striker at the fixed frame. It works whether bar, cable or latch is jammed (`sim/windows/release.md`, CALCULATED from ASSUMED sizes):
 
-- **Hand force for all three slides together, seals and 18 m/s of wind pulling:** 52 N, 83 with dirty slides, of 89 allowed. Hand's way 80 mm. Frozen slides are not covered; they sit on the warm side of the seals. **A bent or frozen leaf stays shut with this handle too,** and 83 N leaves almost nothing for a weak person. So the trial needs somebody weak, one hand, lying on their side.
-- **It holds 6.7 kN at each latch** with at least 2.3 times to yield. How base plate and slide are fixed in the 3.2 mm sheet of the leaf is not worked out; the same is true for every latch and hinge here.
-- **It does not open by itself:** each slide has its own spring, 5 times stronger than 3 g. The rod can only push, so if it breaks nothing opens, and one failed slide frees one latch only.
-- **But handle and rod are a second single part that frees everything.** So it has its own cover with a contact to the cab, its own way apart from the bar's cables, and its place above the bar, 100 to 150 mm away, where a blanket or a hanging hand does not reach it. It is a loop to pull, so that it feels different from the bar in the dark (place: judgment of the bed fire study; check it against the mattress in a mock-up).
+- **Hand force for all three slides together, seals and 18 m/s of wind pulling:** 43 N, 68 with dirty slides, of 89 allowed. Hand's way 88 mm. Frozen slides are not covered; they sit on the warm side of the seals. **A bent or frozen leaf stays shut with this handle too,** and 68 N is still much for a weak person. So the trial needs somebody weak, one hand, lying on their side.
+- **It holds 6.7 kN at each latch,** 2.7 times to yield, **if the latch's claw grips between the two studs.** Beside them it would lever: about 15 kN on one stud and more than 89 N at the hand (found by the latch study in the first drawing).
+- **Fixing in the leaf:** never in the 3.2 mm sheet alone. Bolts through a plate behind it, or into the solid upright. Not worked out, and open for every latch and hinge here.
+- **The strikers of all openings are levers too:** the claw sits 46 mm in from the frame's edge. A stainless bracket of 40 x 12 mm bears 4.3 kN there, 2.4 times the whole latch side of a bed or bath window in the upper wind case and 2.0 times at the rear door. Less than the latch's own 6.7 kN. The front door needs a thicker one. How the brackets hold in the frame is not worked out.
+- **Half home:** the "fully shut" light also reads all three slides, and the evening check covers them.
+- **It does not open by itself:** each slide has its own spring, 5 times stronger than 3 g; a shaking test must confirm it. The rod can only push, so if it breaks nothing opens, and one failed slide frees one latch only.
+- **But handle and rod are a second single part that frees everything.** So it has its own cover, latched for driving, with a contact to the cab, its own way apart from the bar's cables, and its place above the bar, 100 to 150 mm away, where a blanket or a hanging hand does not reach it. It is a loop to pull, so that it feels different from the bar in the dark (place: judgment of the bed fire study; check it against the mattress in a mock-up).
 - **From outside** nothing can be reached: all of it lies inside the inner seal. A wire past the seals was not tried.
 - **Left behind on the frame:** three latches, 754 mm of way left of 786. They need round covers, so that clothes do not catch.
 - Weight 1.1 kg a window.
@@ -86,7 +89,7 @@ Each latch hangs on two headed studs in a slide on the window's leaf. The handle
 | --- | --- | --- |
 | **Latches let go of the leaf, one handle** | frees every kind of jam; leaf stays on its hinges | three slides to build and to test |
 | Strikers let go of the frame | the same | a striker that leaves with the leaf hits the seal strip; the way gets about 35 mm narrower |
-| The push bar, pushed further, draws the slides | no searching, saves perhaps 3 to 4 s | 55 mm more of push, 92 when dirty; the bar is 45 mm deep. And one jammed bar stops both |
+| The push bar, pushed further, draws the slides | no searching, saves perhaps 3 to 4 s | 51 mm more of push, 81 when dirty; the bar is 45 mm deep. And one jammed bar stops both |
 | Hinge pins pulled out | simple | a leaf of 30 kg falls 2.4 m, onto the ladder or a person; on the road a wrong pull loses the window |
 
 **SYS-011 stays not met, SAF-10 too** (bed fire study, by message): the bed windows are the planned ways out in size, place and way of opening, not shown ones. Missing: the push measured on a sample with frost and wind, trials in the dark, a fire engineer. Nobody sleeps in the house when gusts over 18 m/s are forecast (coordinator, provisional), because 89 N no longer opens the window then.
@@ -172,7 +175,7 @@ That is 5 mm more each way than the 813 x 1,981.2 mm (32 x 78 in) that the inspe
 
 | | Hole in the wall | Weight | One push | Price |
 | --- | --- | --- | --- | --- |
-| **Our own:** foam leaf 60 mm with the skins of the house wall, 1.2 mm outside and 0.8 inside | 906 x 2,050 mm | **32 kg** (30 to 35) | our own bar | about $900, ASSUMED |
+| **Our own:** foam leaf 60 mm with the skins of the house wall, 1.2 mm outside and 0.8 inside | 906 x 2,050 mm | **33 kg** (31 to 35) | our own bar | about $900, ASSUMED |
 | [Special-Lite AF-200](https://special-lite.com/products/af-200-smooth-composite-fiberglass-door/), glass fibre, any size up to 1,213 x 2,432 mm | 920 x 2,057 mm | 42 kg (34 to 52), ASSUMED | push bar to be asked for | not public |
 | House door 36 x 80 in, [Therma-Tru](https://www.lowes.com/pd/Therma-Tru-Benchmark-Doors-Right-Hand-Outswing-Ready-To-Paint-Fiberglass-Prehung-Entry-Door-with-Insulating-Core-Common-36-in-x-80-in-Actual-37-5-in-x-80-5-in/3040803) | about 953 x 2,045 mm, less clear than asked | not given | no | not shown |
 | Camper doors, [30 x 72 in](https://www.campingworld.com/right-hinge-rv-radius-entry-door-with-screen-door---30-x-72-polar-white-white-window-frame-151948.html) | too low by 150 mm | | | |

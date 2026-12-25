@@ -494,13 +494,14 @@ L 1011.024 261.96
 " clip-path="url(#p0846e7ab97)" style="fill: none; stroke: #b3261e; stroke-width: 5; stroke-linecap: square"/>
    </g>
    <g id="patch_47">
-    <path d="M 819.529558 291.743547 
-Q 843.133339 294.299962 866.737121 296.856377 
+    <path d="M 844.161967 295.460332 
+Q 855.447888 296.200751 866.733809 296.94117 
 " style="fill: none; stroke: #888888; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_14">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(728.28 288.12468)">red flap, glows in the dark. Down, it</text>
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(728.28 300.127414)">blocks the bar: lift it, then push</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(728.28 282.123312)">red flap, glows in the</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(728.28 294.126047)">dark. Down, it blocks</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(728.28 306.128781)">the bar: lift, then push</text>
    </g>
    <g id="patch_48">
     <path d="M 821.907915 354.236053 
