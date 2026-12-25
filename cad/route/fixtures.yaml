@@ -1,0 +1,30 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Things on and beside the walls that the plan has as plain blocks: entrance cupboard, control cabinet, stair wall, coat hooks, breaker panel, main switch, extinguisher, indoor climate units. mm, plan axes. Read by models/fixtures.py.
+# Outer sizes are the plan's blocks (floor plan 5). Every size without a source word is ASSUMED, chosen here for a believable drawing. Bought things are our own simplified drawings, not the makers' models.
+plan: gooseneck-7400
+blocks:              # last read from floor plan 5, 5844de14; the plan file wins when it is there
+  entrance cupboard: [1215, 1560, 0, 760, 0, 1990]
+  control cabinet: [1215, 1560, 0, 600, 1995, 2440]
+  stair wall: [0, 1170, 1608, 1638, 0, 2100]
+  coat hooks: [620, 1160, 1450, 1608, 1000, 1850]
+  breaker panel: [2089, 2179, 1840, 2120, 1400, 2000]
+  inside main switch: [3060, 3240, 1530, 1536, 1400, 1650]
+  extinguisher: [1172, 1262, 1612, 1712, 700, 1150]
+  "climate unit, room": [4476, 4676, 30, 759, 1998, 2290]
+  "climate unit, garden": [4476, 4676, 1387, 2116, 1998, 2290]
+cupboard: {board: 10, door: 16, gap: 3, split: 700, shelves: [700, 1560], kg_m2: 4.0, louvre: {n: 18, high: 8, step: 26, side: 45, from: 110}}
+angle: [40, 2.2]     # leg and thickness of the shell's glued inside angles, with a little air: parts at the walls are cut out for them
+# split: below it the louvred door of the dryer's place. PLACE OPEN: the climate thread judges it for fire; the dryer stays a plain block of the plan behind it. Shelves keep clear of the closed box behind the sunk grab bar (ladder_parts.yaml).
+cabinet: {sheet: 1.5, door: 14, back: 10, down: 4.8, vent: {n: 9, high: 4, step: 11, side: 60}, screen: [110, 66]}      # down: it stands on the cupboard, no air between. The plan's 35 kg hold the electronics, a plain block inside it
+wall: {trim: 14, kg_m2: 4.7}                  # 12 kg of the plan spread over the board
+hooks: {rail: [540, 18, 70], top: 1850, n: 5, d: 9, out: 75}
+panel: {cover: 18, kg: 8, back: 4.8}      # back: reaches to the side of the power bay
+switch: {plate: 3, disc: 52, kg: 2}
+extinguisher: {d: 80, body: 330, kg: 1.9, back: 28}      # Hangs on the end of the stair wall, y 1623. The plan's place, y 1662, lies 1 mm on the wall and could not be screwed on: to be told to layout. The plan says 1 kg; a small one of 1 kg powder weighs about 1.9 with its bottle and hook. ASSUMED, to be told to layout
+indoor: {panel: 9, kg: 10.8, flap: 0.86}       # 729 x 200 x 292 and 10.8 kg SOURCED: size climate/sleeves/sleeves.yaml, weight reports/gate-1/climate-units.md, an example type. Shape and flap ASSUMED
+not_drawn:
+  - ["Handle of the inside main switch", "the plan leaves 6 mm of depth; a handle one can grip stands out several centimetres over the aisle, or needs a recess"]
+  - ["Fixings of control cabinet, breaker panel, extinguisher and climate units", "not designed, not calculated; the cabinet is 35 kg at head height"]
+  - ["Dryer, its ducts and drain", "its place is open for fire"]
+  - ["Electronics, breakers, cables, terminals", "no agreed parts"]
+  - ["Pipes, drain and cables of the climate units", "no way agreed"]

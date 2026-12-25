@@ -14,7 +14,7 @@ ledge: {deep: 90, t: 18}
 pillow: {size: [420, 640, 120], n: 2}
 cushion: {size: [150, 620, 420], n: 2}
 lamp: {plate: [70, 110, 12], arm: 60, hood: [58, 90], y: [200, 1330], z: 1690}
-cupboard: {t: 15, fixed: 215, shelves: 2, kg: 15}
+cupboard: {t: 15, fixed: 290, shelves: 2, kg: 15}
 board: {t: 15, kg_m2: 4.45}
 not_drawn:
   - ["Cover and duvet", "cloth is only a picture, made in Blender"]

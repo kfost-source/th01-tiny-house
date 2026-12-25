@@ -9,6 +9,8 @@ wall_angle: 40
 tread: {t: 20, nose: 12, strip: [25, 3]}
 riser: {t: 15, kg_m2: 4.45}
 lamp: [10, 6]
-rail: {d: 30, brackets: 3, from_wall: 25}
+rail: {d: 30, brackets: 3, from_wall: 25, low: 1171}      # low: height of its lower end; from there it rises like the stairs, within the plan's place
 not_drawn:
+  - ["Upright grip on the stair wall at the two top steps", "asked for by reports/gate-3/plan-5-against-rules.md, has no place in the plan; the handrail ends before those steps"]
+  - ["Hinges or catches of the treads", "heater and catch tank below are reached by lifting them, not designed"]
   - ["Drawer boxes and frame of the stairs", "the water heater and the catch tank stand there; what is left for drawers is not agreed"]
