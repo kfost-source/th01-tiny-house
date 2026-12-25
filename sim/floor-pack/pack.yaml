@@ -30,8 +30,8 @@ packs:                           # finished products only (owner, 2026-12-25). s
   AllSpark chassis mount: {size: [550, 300, 200], kg: 51.3, kwh: 5.12, cell_ah: 100, n: 3}
 case: {ends: 24, sides: 22, between: 10, over: 6}      # mm from pack to the outside of its tray, between packs in one tray, air and lid over it
 places:                          # the three layouts looked at: free length for a tray and room x of its front edge
-  split: {one between the axle tubes: [2803, 3363], one behind the wheels: [3770, 4331]}      # the trailer thread wants the front half here; the drain outlets keep x 3,370 to 3,650 (plumbing thread)
-fire_floor: {t: 41, kg_m2: 19.1, wide: 1450, bays: [798, 610]}      # steel 0.5, two microporous boards of 20 with staggered joints, steel 0.5, over the whole of both bays, no screw through it (spread thread, battery-spread.md)
+  split: {one between the axle tubes: [2743, 3370], one behind the wheels: [3754, 4390]}      # with both cross tubes. Front half: the drain outlets keep x 3,370 to 3,650 (plumbing thread). Rear half: behind the cross-member; the end leaves the battery 580 to the back of the guard bar (road thread)
+fire_floor: {t: 41, kg_m2: 19.1, wide: 1440, bays: [798, 610]}      # steel 0.5, two microporous boards of 20 with staggered joints, steel 0.5, over the whole of both bays, no screw through it (spread thread, battery-spread.md)
 rear_strip: 100                 # room beside each half for the front half's gas pipe. The rear dirty tank moves to x 1,860 to 2,460, ahead of the axles (plumbing thread, hand sums)
 fuse_box: {x: [4823, 5023], y: [1800, 2200], z: [1600, 2000]}      # rear wall, 268 over the outdoor unit (top 1,332), because its refrigerant sinks, two compartments, reached standing
 cable: {kg_m: 0.75, to_box: [3600, 2400], box_to_inverter: 2500}      # 2/0 copper; mm of way for each half, ASSUMED
@@ -41,7 +41,7 @@ gas: {hf_g_kwh: [16, 36]}
 house:                         # weight list of version 3, six roof panels: 5,659 kg. Battery lines taken out: 316 + 59 battery, 12 heating and stone guard, and by ASSUMPTION half of 25 fire barrier and of 8 doors, which it shares with the power bay
   {kg: 5659, cg_x: 2175, cg_z: 1575, old: {kg: 403, x: 4167, z: 501}, cap: 5670}
 stack:                           # from the floor's underside down, mm; the pack itself comes between lid and tray floor
-  above: [[fire floor under the house floor, 41], [open air, 20], [lid or straps, 1], [air over the battery, 5]]
+  above: [[open air under the house floor, 20], [fire floor, 41], [lid or straps, 1], [air over the battery, 5]]
   below: [[tray floor, 1.2], [moving air, 20], [fire board on the guard, 20], [guard, 27]]      # an open frame has 4 of steel instead of the tray floor
 duct:                            # one pipe a half, never joined. Room x, room y, z above the road
   pipe: {outside: 80, wall: 0.6, rho: 7900}        # stainless steel; size asked by the gas thread
@@ -56,15 +56,16 @@ duct:                            # one pipe a half, never joined. Room x, room y
   brackets_kg: 13              # joints and lever 8, membranes, flaps, fan and switch 5 (gas thread)
   things: {axle tubes top: 436, cross-members underside: 573, rear guard bar underside: 560}
   guard_bar_rear: 4890
-arms: {n: 4, high: 80, wide: 60, wall: 2, z: 598, E: 210000, rho: 7850, yield: 460, plates_kg: 0.7}      # a half hangs on four short bolted arms between the frame's ends and the rail webs, over the gas pipe. Steel, because aluminium is lost in minutes beside a burning tire (road thread); tube of strength 460, ASSUMED
+arms: {n: 2, high: 80, wide: 60, wall: 3, z: 598, E: 210000, rho: 7850, yield: 460, plates_kg: 0.7}      # two steel tubes a half, rail to rail, one ahead of the battery and one behind it, bolted to angles on the rail webs, over the gas pipe. A push from the side goes through them past the battery. Strength 460 ASSUMED
 tray_ribs: {pitch: 170, high: 15, wide: 8, t: 1.2, kpa: 10, yield: 235, kg: 4}      # flat steel ribs under the tray floor, inside the air gap; kg ASSUMED
 loads: {along_g: 20, side_g: 8, up_g: 4.5, hertz: 30, lid_kpa: 16}      # asked by the road thread, 2026-12-25
 air: 20                         # moving air between battery and anything ahead of, behind and below it; no board on the battery (spread thread). Open at front and rear
 road:                           # second state of the road thread (floor-pack-road.md): guard clamped to the axle tubes, shields on the frame. kg for both halves
   guard: [858, 770]             # across, along; 2.5 mm steel of strength 700 with 25 mm runners
-  kg: {"guard, 2.5 mm strong steel with runners": 41.4, "clamps and hangers of the guard": 7.0, "fire board on the guard": 7.1, "fire shields on the rails, outside with skirt": 16.4, "fire shields on the rails, inside": 6.0, "warning in the cab": 2.0}
+  kg: {"guard, 2.5 mm strong steel with runners": 41.4, "clamps and hangers of the guard": 7.0, "fire board on the guard": 7.1, "fire shields on the rails, outside with skirt": 16.4, "fire shields on the rails, inside": 6.0, "warning in the cab": 2.0, "rear hangers of the rear guard": 3.0}
   rail_board: {outside: 25, inside: 10}
 rail_angles: 13.6               # kg, eight angles 102 x 76 x 12.7 over the web's height (trailer thread); counted here and nowhere else
-open_frame: {under: 4, kg: 10}      # coordinator's decision, provisional: no gas-tight tray. One frame for either battery: two steel angles below, end plates to the arms, straps over the top; kg a half, ASSUMED. No closed space, so no gas can light in a tray (fire review)
+open_frame: {under: 4, inside: [810, 465], kg: 20}      # one frame for either battery, packers for the smaller one. No gas-tight tray. kg a half, ASSUMED from: two end plates 505 x 257 x 4 joined to both tubes 8, two angles 50 x 50 x 4 below 3, two straps over the top 3, stops and packers 3, bolts and joints 3
 tray_steel: {t: 1.2, rho: 7850}      # stainless; the spread thread wants the battery on steel, not aluminium
 lid: {t: 1.0, rib_pitch: 100, rib_z_mm3: 400, rib_kg_m: 0.45, yield: 235}
+parts_x: {gas pipes to above the roof: 4850, jackets on the gas pipes: 5027, second: 5027, contactors: 4923, cables: 4400, fire shields: 3233}      # middle of parts that are not at the batteries, room x; cables ASSUMED

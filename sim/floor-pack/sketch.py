@@ -26,11 +26,10 @@ for a in (ax - 450, ax + 450):
     for y in (mid - 1010, mid + 1010): r(a - 390, a + 390, y - 118, y + 118, "#666")
 for y in ys[:1]:
     for x in xs:
-        for e in (0.2, 0.8):
-            for a, b in ((mid - 750, y), (y + long, mid + 750)): r(x + short * e - 30, x + short * e + 30, a, b, "#8a97a5")
+        for e in (x, x + short - 60): r(e, e + 60, mid - 750, mid + 750, "#8a97a5")
 r(3370, 3650, 380, 780, "#d9e8f5", extra='stroke-dasharray="4 3"'); t(px(3510), py(600), "drains", 11, "middle")
 r(120, 760, 383, 1763, "#d9e8f5"); t(px(440), py(1090), "dirty water", 11, "middle"); r(1860, 2460, 383, 1763, "#d9e8f5"); t(px(2160), py(1090), "dirty water 2,", 11, "middle"); t(px(2160), py(1160), "moved here", 11, "middle")
-tl, ts, _ = K.tray(NAME); GL, GS = B["road"]["guard"]; OUT = B["road"]["rail_board"]["outside"]; backs = (sum(K.between_tubes()) / 2, 3600 + GS / 2)      # the rear guard's place along the house is ASSUMED
+tl, ts, _ = K.tray(NAME); GL, GS = B["road"]["guard"]; OUT = B["road"]["rail_board"]["outside"]; backs = (sum(K.between_tubes()) / 2, 3584 + GS / 2)      # the rear guard hangs on the rear axle tube and on the rear half's rear cross tube
 for m in backs: r(m - GS / 2, m + GS / 2, mid - GL / 2, mid + GL / 2, "#777", "#333", 'fill-opacity="0.35"')
 for s in (-1, 1): r(2300, 4300, mid + s * (750 + OUT / 2) - 15, mid + s * (750 + OUT / 2) + 15, "#8c5a2b", "#5c3a1a")
 for i, (x, y) in enumerate(zip(xs, ys)):
@@ -38,20 +37,20 @@ for i, (x, y) in enumerate(zip(xs, ys)):
     for q in range(n): v = y + (long - n * across - (n - 1) * 10) / 2 + q * (across + 10); r(x + (short - deep) / 2, x + (short + deep) / 2, v, v + across, "#f7ddb0", "#a15c00")
     t(px(x + short / 2), py(y + long / 2), "AB"[i], 20, "middle"); t(px(x + short / 2), py(y + long / 2) + 17, f"{n * layers * P['kwh']:.1f} kWh", 11, "middle")
 (ya, yb), yp, (ra, rb), rise = d["leave_y"], d["pass_y"], d["under_bar_y"], d["rise"]["x"]
-way([(xs[0] + short - B["air"], ya), (3430, ya), (3430, yp), (4720, yp), (4720, ra), (rise[0], ra), (rise[0], d["rise"]["y"])], pipe * .7); way([(xs[1] + short - B["air"], yb), (4560, yb), (4560, rb), (rise[1], rb), (rise[1], d["rise"]["y"])], pipe * .7)
+way([(xs[0] + short - B["air"] - B["arms"]["wide"], ya), (3430, ya), (3430, yp), (4720, yp), (4720, ra), (rise[0], ra), (rise[0], d["rise"]["y"])], pipe * .7); way([(xs[1] + short - B["air"] - B["arms"]["wide"], yb), (4560, yb), (4560, rb), (rise[1], rb), (rise[1], d["rise"]["y"])], pipe * .7)
 t(px(5150), py(-20), "two gas pipes", 12, fill="#c0392b"); t(px(5150), py(-20) + 15, "up over the roof", 12, fill="#c0392b")
 r(1040, 1946, 2146, 2283, "#8fbf8f"); t(px(1493), py(2146) + 44, "front door", 12, "middle"); r(4676, 4813, 700, 1460, "#8fbf8f"); t(px(4905), py(1090), "glass door")
 r(4818, 4890, -60, 2206, "#777"); f0 = B["fuse_box"]; r(*f0["x"], *f0["y"], "#c9b6e4", "#6b4fa0"); t(px(5040), py(1980), "fuse box, on the wall"); t(px(4905), py(2270), "guard bar")
 t(X0, SIDE + 5, "From the side"); r(-137, F["body_rear"], 697, 837, "#eee", f=pz); t(px(100), pz(745), "house floor", 11, fill="#666")
 r(0, 4800, *F["rail_z"], "none", "#9aa5b1", 'stroke-dasharray="6 4"', pz); t(px(100), pz(430), "main rail", 11, fill="#666")
 low = K.lowest(NAME); s = B["stack"]; above = [q[1] for q in s["above"]]; top = F["floor_underside"]
-for a, b in ((K.between_tubes()[0] - 14, K.between_tubes()[1] + 14), (3754, 4364)): r(a, b, top, top - above[0], "#c0392b", "#c0392b", f=pz)
+for a, b in ((K.between_tubes()[0] - 14, K.between_tubes()[1] + 14), (3754, 4364)): r(a, b, top - above[0], top - sum(above[:2]), "#c0392b", "#c0392b", f=pz)
 for x in xs:
     z = top - sum(above[:2]); floor = low + sum(q[1] for q in s["below"][1:]); r(x + (short - ts) / 2, x + (short + ts) / 2, z, floor, "#f2c57c", "#a15c00", f=pz)
 for m in backs: r(m - GS / 2, m + GS / 2, low + 27, low + 47, "#8c5a2b", "#5c3a1a", f=pz); r(m - GS / 2, m + GS / 2, low, low + 27, "#333", f=pz)
 for a in (ax - 450, ax + 450): r(a - 201, a - 99, 284, 436, "#c9d1d9", f=pz); S.append(f'<circle cx="{px(a):.1f}" cy="{pz(390):.1f}" r="{390 * k:.1f}" fill="none" stroke="#555" stroke-dasharray="3 3"/>')
-way([(xs[1] + short - B["air"], d["run_z"]), (rise[0], d["run_z"]), (rise[0], 1000)], pipe, pz); r(4818, 4890, 560, 660, "#777", f=pz)
+way([(xs[1] + short - B["air"] - B["arms"]["wide"], d["run_z"]), (rise[0], d["run_z"]), (rise[0], 1000)], pipe, pz); r(4818, 4890, 560, 660, "#777", f=pz)
 S.append(f'<line x1="{px(-137)}" x2="{px(4950)}" y1="{pz(0)}" y2="{pz(0)}" stroke="#333" stroke-width="2"/>'); t(px(100), pz(25), "road", 11); m = px(xs[1] + short * .8)
 S.append(f'<line x1="{m}" x2="{m}" y1="{pz(low)}" y2="{pz(0)}" stroke="#333"/>'); t(m + 6, pz(150), f"{low:.0f} mm free")
-t(px(100), pz(-90), "Red under the floor: the fire floor, 41 mm. Orange: battery. Brown: fire board on rails and guard. Dark: the guard. Draft: hand sums, no test. Not shown fit to sleep over.", 12)
+t(px(100), pz(-90), "Red under the floor: the fire floor. Orange: battery. Brown: fire board on rails and guard. Dark: the guard. Draft: hand sums, no test. Not shown fit to sleep over.", 12)
 out = Path(__file__).parents[2] / f"reports/gate-3/floor-pack-{NAME.split()[0].lower()}.svg"; out.write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1290 880" font-family="sans-serif"><rect width="1290" height="880" fill="#fff"/>' + "".join(S) + "</svg>\n", encoding="utf-8", newline="\n")

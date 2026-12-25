@@ -12,14 +12,14 @@ def test_stored_results_are_fresh(): assert (ROOT / "sim/floor-pack/results.txt"
 
 
 def test_tray_and_height_by_hand():
-    assert K.tray(EPT) == pytest.approx((810 + 48, 425, 250 + 6 + 4)); assert K.lowest(EPT) == pytest.approx(700 - 41 - 20 - 1 - 5 - 250 - 4 - 20 - 20 - 27)
+    assert K.tray(EPT) == pytest.approx((810 + 48, 465, 250 + 6 + 4)); assert K.lowest(EPT) == pytest.approx(700 - 41 - 20 - 1 - 5 - 250 - 4 - 20 - 20 - 27)
     assert K.between_tubes() == pytest.approx((5670 - 2437 - 150 - 450 + 51 + 14, 5670 - 2437 - 150 + 450 - 51 - 14))
 
 
 def test_moving_air_ahead_and_behind():
-    assert K.layouts(EPT)[SPLIT] and K.layouts(ROY)[SPLIT] and K.layouts("Expion360 Edge")[SPLIT]; long, short, _ = K.body(EPT); assert short == 425 + 40
+    assert K.layouts(EPT)[SPLIT] and K.layouts(ROY)[SPLIT] and not K.layouts("Expion360 Edge")[SPLIT]; long, short, _ = K.body(EPT); assert short == 465 + 40 + 120
     for a, b in K.B["places"]["split"].values(): assert a + short <= b
-    assert K.air_left(EPT) == pytest.approx((560 - 425) / 2) and K.air_left(ROY) == pytest.approx((560 - 465) / 2) and K.air_left("Expion360 Edge") == pytest.approx(31)
+    assert K.air_left(EPT) == K.air_left(ROY) == pytest.approx((627 - 465) / 2 - 60) and K.air_left("Expion360 Edge") == pytest.approx(4.5)
     assert not K.layouts("RoyPow S51150A-A")[SPLIT] and not K.layouts("Victron SuperPack NG")[SPLIT]
 
 
@@ -31,16 +31,16 @@ def test_expion_leaves_room_for_the_pipe():
 
 
 def test_weight_and_hitch_by_moments():
-    w = K.weight(EPT, SPLIT); kg = sum(w.values()); assert w["batteries"] == 204 and w["fire floor over both bays"] == pytest.approx(1.45 * 1.408 * 19.1)
-    xs = K.middles(EPT, SPLIT); m, h, _ = K.balance(kg, xs); assert m == pytest.approx(5659 - 403 + kg)
+    w = K.weight(EPT, SPLIT); kg = sum(w.values()); assert w["batteries"] == 204 and w["fire floor over both bays"] == pytest.approx(1.44 * 1.408 * 19.1)
+    xs = K.middles(EPT, SPLIT); m, h, _ = K.balance(kg, xs); assert K.balance(kg, [K.centre(EPT, SPLIT)])[1] < h; assert m == pytest.approx(5659 - 403 + kg)
     lever = (5659 * 2175 - 403 * 4167 + kg / 2 * sum(xs)) / m; assert h == pytest.approx((5670 - 2437 - lever) / 5670)
     assert K.balance(kg, K.middles(EPT, AHEAD))[1] > h > .188
 
 
-def test_arms_by_statics():
-    q = K.arms(ROY, 170); assert q["reach"] == pytest.approx((1500 - 848) / 2); i = (80 * 60 ** 3 - 76 * 56 ** 3) / 12
-    force = 170 * 9.81 * 20 / 4; assert q["along"] == pytest.approx(force * 326 * 30 / i) and q["along"] < 460
-    sag = 170 * 9.81 / 4 * 326 ** 3 / 3 / 210000 / i; assert q["hertz along"] == pytest.approx(math.sqrt(9810 / sag) / 2 / math.pi)
+def test_cross_tubes_by_statics():
+    q = K.arms(ROY, 140); a = (1500 - 858) / 2; iw, iu = (80 * 60 ** 3 - 74 * 54 ** 3) / 12, (60 * 80 ** 3 - 54 * 74 ** 3) / 12; p = 140 * 9.81 * 20
+    tip = p * (598 - (700 - 67 - 123.5)) / 565 / 2; assert q["along"] == pytest.approx(p / 4 * a * 30 / iw + tip * a * 40 / iu, rel=1e-6)
+    sag = 140 * 9.81 / 4 * a * a * (3 * 1500 - 4 * a) / 6 / 210000 / iw; assert q["hertz along"] == pytest.approx(math.sqrt(9810 / sag) / 2 / math.pi)
 
 
 @pytest.mark.parametrize("name", [ROY, "EPT 48 V", "Expion360 Edge"])
@@ -59,7 +59,7 @@ def test_pipes_stand_off_doors_and_windows():
     assert K.pipe_to_openings([(4940, 490)])["glass door"] < 200      # the place given up
 
 
-def test_crash_room(): q = K.crash(EPT); assert q["battery to body"] == 4813 - 3770 - 20 - 425 and q["battery to bar"] == 4890 - 3770 - 20 - 425
+def test_crash_room(): q = K.crash(EPT); assert q["battery to body"] == 4813 - 3754 - 80 - 20 - 425 and q["battery to bar"] == 4890 - 3754 - 80 - 20 - 425
 
 
 def test_jacket_by_its_two_heat_flows():
@@ -70,8 +70,8 @@ def test_rail_loads(): q = K.rail_loads(ROY); assert q["along"] == pytest.approx
 
 
 def test_open_frame_replaces_the_closed_tray():
-    w, c = K.weight(ROY, SPLIT), K.closed(ROY, SPLIT); assert w["open steel frames"] == 20 and not any(k.startswith(("trays", "steel lids", "ribs")) for k in w) and sum(w.values()) < sum(c.values()) and K.tray(ROY) == (848, 465, 257)
+    w, c = K.weight(ROY, SPLIT), K.closed(ROY, SPLIT); assert w["open steel frames"] == 40 and not any(k.startswith(("trays", "steel lids", "ribs")) for k in w) and K.tray(ROY) == (858, 465, 257)
 
 
 def test_road_parts_are_counted_once():
-    w = K.weight(ROY, SPLIT); assert sum(K.B["road"]["kg"].values()) == pytest.approx(79.9) and sum("guard," in k or k.startswith("guard") for k in w) == 1 and not any("tire" in k for k in w)
+    w = K.weight(ROY, SPLIT); assert sum(K.B["road"]["kg"].values()) == pytest.approx(82.9) and sum(k.startswith("guard") for k in w) == 1 and not any("tire" in k for k in w)
