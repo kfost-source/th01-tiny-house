@@ -17,7 +17,7 @@ finishes:
   FIN-QO-MOSS: {material: wool cloth, color: [0.100, 0.160, 0.100], hex: "#596f59", roughness: 1.00, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "moss green wool"}
   FIN-QO-LINEN: {material: bedding, color: [0.740, 0.700, 0.610], hex: "#dfdacd", roughness: 1.00, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "natural cotton and wool"}
   FIN-QO-TERRA: {material: small things, color: [0.450, 0.200, 0.110], hex: "#b37c5d", roughness: 1.00, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "terracotta, cups and one cushion only"}
-  FIN-QO-FILM: {material: ETFE film, color: [0.950, 0.960, 0.950], hex: "#f9faf9", roughness: 0.08, metallic: 0.0, see_through: 0.94, label: ASSUMED, look: "clear film: transparent, 6% mirror"}
+  FIN-QO-FILM: {material: clear polyester film, color: [0.950, 0.960, 0.950], hex: "#f9faf9", roughness: 0.08, metallic: 0.0, see_through: 0.94, label: ASSUMED, look: "clear film: transparent, 6% mirror"}
   FIN-QO-GLASS: {material: glass, color: [0.950, 0.970, 0.960], hex: "#f9fcfa", roughness: 0.02, metallic: 0.0, see_through: 0.94, label: ASSUMED, look: "clear window glass: transparent, 6% mirror"}
   FIN-QO-MIRROR: {material: mirror glass, color: [0.900, 0.910, 0.900], hex: "#f3f5f3", roughness: 0.02, metallic: 1.0, see_through: 0.00, label: ASSUMED, look: "mirror"}
   FIN-QO-FRAME: {material: window frame, color: [0.860, 0.860, 0.840], hex: "#efefec", roughness: 0.50, metallic: 0.0, see_through: 0.00, label: ASSUMED, look: "one plain white for all windows and doors"}

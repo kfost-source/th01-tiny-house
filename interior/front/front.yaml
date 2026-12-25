@@ -21,8 +21,10 @@ panes:                       # kg/m2, heat MJ/kg, modulus N/mm2, thickness, usd/
   polycarbonate 3 mm:         {kg: 3.6, mj_kg: 31, e: 2340, t: 3, usd: 131, stiles: 2, note: "the maker's 3.2 mm kind as below"}
   polycarbonate 2 mm:         {kg: 2.4, mj_kg: 31, e: 2340, t: 2, usd: 110, stiles: 2, note: "low flame kind; its page names an aircraft cabin fire rule from 2 mm (0.080 in) up; price of this thickness A. The 3.2 mm kind: UL 94 V-0 and 389 USD a 4 x 8 ft sheet, S: https://www.curbellplastics.com/product/w01-02989/ ; density and modulus S: https://plaskolite.com/docs/default-source/pds/pds329_tuf_gp_metric.pdf ; heat A"}
   ETFE film 0.1 mm in frames: {kg: .175, mj_kg: 13, e: 0, t: .1, usd: 45, stiles: 0, film: true, note: "ASTM E84 Class A, 94% light, S: https://ceresgs.com/etfe-glazing/ ; E84 Class A and NFPA 701, S: https://www.birdair.com/membrane/etfe-film/ ; 175 g/m2 S: https://seele.com/fileadmin/user_upload/images/03_Unternehmen/se_cover/Data-Sheet-ETFE-100-300-D-E-F-2016-04-08.pdf ; heat and price A"}
+  polyester film 0.05 mm in frames: {kg: .07, mj_kg: 23, e: 0, t: .05, usd: 15, stiles: 0, film: true, note: "clear, flame retardant with phosphorus, no halogen, UL 94 VTM-0, 90% light, 1.4 g/cm3, 3,600 to 4,000 N/mm2, from 50 to 250 (its page prints mm, taken as micrometres), S: https://www.mueller-ahlhorn.com/wp-content/uploads/2025/09/TDS-Tecfilm-FI-13036_ENG.pdf ; a second maker's kind, 12 to 50 micrometres, S: https://www.tekra.com/node/2165 ; heat and price A",
+    pull: {fitted_at: 20, when_fitted: .3, modulus: 4000, expansion_gap: -6.0e-6, poisson: .38, used: 40, parked: 60}}      # shrinks less than aluminium, so it is tightest when hot; damp air slackens it by about 0.12 N/mm, A
 film_frame: {wide: 25.4, deep: 19.05, t: 1.588, kg_m: .354, usd_m: 10, clamp_kg_m: .12, clamp_usd_m: 4, bar_z: 1000}       # 1 x 3/4 x 1/16 in, weight C; clamp with an elastic cord, A; the bar stands at hip height
-film_pull:                   # N/mm. Aluminium and film shrink differently: 1,000 N/mm2 (S, https://www.buitink-technology.com/pdf/Nowoflon_ET_6235 Z.pdf) and 9.4e-5 against 2.3e-5 a kelvin (S, https://knowde.com/stores/agc-chemicals/products/fluon-etfe-film-advanced-fluoropolymer-film-40n)
+film_pull:                   # N/mm, for the ETFE. Aluminium and film shrink differently: 1,000 N/mm2 (S, https://www.buitink-technology.com/pdf/Nowoflon_ET_6235 Z.pdf) and 9.4e-5 against 2.3e-5 a kelvin (S, https://knowde.com/stores/agc-chemicals/products/fluon-etfe-film-advanced-fluoropolymer-film-40n)
   fitted_at: 35              # degrees C, A
   when_fitted: .1            # A
   modulus: 1000
@@ -30,7 +32,7 @@ film_pull:                   # N/mm. Aluminium and film shrink differently: 1,00
   poisson: .42               # A
   used: 5                    # coldest room in use, A
   parked: -20                # coldest empty house, A
-chosen: ETFE film 0.1 mm in frames
+chosen: polyester film 0.05 mm in frames      # the ETFE was chosen until 2026-12-25: it gives off hydrogen fluoride when it burns
 other:                       # [number, kg each, usd each, how known]
   double track, lower, 1.9 m: [1, .76, 40, "A, 0.4 kg/m"]
   double track, upper, 37 mm deep: [1, 1.5, 55, "A; a leaf stands 22 mm in it with 15 mm free above, because the two beams come up to 10 mm closer on the road"]

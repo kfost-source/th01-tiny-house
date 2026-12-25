@@ -270,14 +270,71 @@
      "parked": 0.77
     },
     "leaf": {
-     "film alone, 5 C": 35.0,
-     "film alone, -20 C": 57.9,
+     "film alone, in use": 35.0,
+     "film alone, empty house": 57.9,
      "push alone": 37.6,
-     "push and film, 5 C": 72.6,
+     "push and film, in use": 72.6,
      "bar alone, push": 44.8,
      "bow under the push, mm": 7.2
     },
     "leaf_reserve": 1.52
+   }
+  },
+  "polyester film 0.05 mm in frames": {
+   "kg": 44.8,
+   "usd": 1530.0,
+   "heat_mj": 7,
+   "leaf_kg": 2.621,
+   "checks": {
+    "mass": {
+     "on_lower_beam": 13.3,
+     "on_upper_beam": 16.9,
+     "all": 39.2
+    },
+    "stress": {
+     "lower beam, 3 g, middle foot missing": 20.5,
+     "lower beam, someone steps on it": 52.4,
+     "upper beam, 3 g": 26.0,
+     "post, 0.5 g sideways": 7.8,
+     "one post alone, 0.8 g along the house": 25.0
+    },
+    "sag_mm": {
+     "lower": 2.2,
+     "upper": 2.7
+    },
+    "reserve": {
+     "lower beam, 3 g, middle foot missing": 5.4,
+     "lower beam, someone steps on it": 2.1,
+     "upper beam, 3 g": 4.2,
+     "post, 0.5 g sideways": 14.1,
+     "one post alone, 0.8 g along the house": 4.4
+    },
+    "insert": {
+     "floor, pulled up, ceiling not helping": 865.8,
+     "floor, along the house": 194.6,
+     "ceiling, along the house": 267.2,
+     "ceiling, sideways": 83.5
+    },
+    "one_pin": {
+     "up": 115.7,
+     "along": 30.9,
+     "across": 19.3
+    },
+    "one_pin_alone": 596.8,
+    "one_pin_alone_up": 393.4,
+    "film_n_mm": {
+     "used": 0.34,
+     "parked": 0.38
+    },
+    "leaf": {
+     "film alone, in use": 25.4,
+     "film alone, empty house": 28.3,
+     "push alone": 37.6,
+     "push and film, in use": 63.0,
+     "bar alone, push": 44.8,
+     "bow under the push, mm": 7.2
+    },
+    "leaf_reserve": 1.75
    }
   }
  },

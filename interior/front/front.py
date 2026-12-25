@@ -30,9 +30,9 @@ def sizes():
                 skirt=(span, C["skirt"]["z"][1] - C["skirt"]["z"][0]))
 
 
-def film_pull(temperature, t):
+def film_pull(temperature, t, f=None):
     """N/mm along the edge, stretched in both directions."""
-    f = C["film_pull"]
+    f = f or C["film_pull"]
     return max(0.0, f["when_fitted"] + (f["fitted_at"] - temperature) * f["expansion_gap"] * f["modulus"] * t / (1 - f["poisson"]))
 
 
@@ -94,10 +94,10 @@ def checks(pane):
     lever = w / 2 / C["pin_from_corner"]      # one pin gone: the leaf turns about its near corner
     out["one_pin_alone"] = k * G * one * ((g["up_down"] * w / 2 + g["forward"] * h / 2) / C["pin_from_corner"]); out["one_pin_alone_up"] = out["one_pin"]["up"] * lever
     if q.get("film"):
-        f, n = C["film_frame"], C["film_pull"]; fi, fz = box(f["deep"], f["wide"], f["t"]); oi, oz = box(f["wide"], f["deep"], f["t"]); low_part = f["bar_z"] - p["beams_z"][0] - t["a"]; up = h - low_part
-        pull = {k: film_pull(n[k], q["t"]) for k in ("used", "parked")}; bend = lambda x: x * up ** 2 / 12 / fz; push = C["push"] * low_part * up / h / 2 / oz
-        out["film_n_mm"] = pull; out["leaf"] = {"film alone, 5 C": bend(pull["used"]), "film alone, -20 C": bend(pull["parked"]), "push alone": push, "push and film, 5 C": push + bend(pull["used"]), "bar alone, push": C["push"] * w / 4 / oz, "bow under the push, mm": C["push"] * low_part ** 2 * up ** 2 / (3 * E * 2 * oi * h)}
-        out["leaf_reserve"] = t["yield"] / max(out["leaf"]["push and film, 5 C"], out["leaf"]["film alone, -20 C"])
+        f, n = C["film_frame"], q.get("pull") or C["film_pull"]; fi, fz = box(f["deep"], f["wide"], f["t"]); oi, oz = box(f["wide"], f["deep"], f["t"]); low_part = f["bar_z"] - p["beams_z"][0] - t["a"]; up = h - low_part
+        pull = {k: film_pull(n[k], q["t"], n) for k in ("used", "parked")}; bend = lambda x: x * up ** 2 / 12 / fz; push = C["push"] * low_part * up / h / 2 / oz
+        out["film_n_mm"] = pull; out["leaf"] = {"film alone, in use": bend(pull["used"]), "film alone, empty house": bend(pull["parked"]), "push alone": push, "push and film, in use": push + bend(pull["used"]), "bar alone, push": C["push"] * w / 4 / oz, "bow under the push, mm": C["push"] * low_part ** 2 * up ** 2 / (3 * E * 2 * oi * h)}
+        out["leaf_reserve"] = t["yield"] / max(out["leaf"]["push and film, in use"], out["leaf"]["film alone, empty house"])
     else:
         si, sz = box(C["stile"]["wide"], C["stile"]["deep"], C["stile"]["t"]); ei = q["e"] * w * q["t"] ** 3 / 12 + q["stiles"] * E * si; m = C["push"] * h / 4
         out["push"] = dict(bow=C["push"] * h ** 3 / (48 * ei), stile=m * E * C["stile"]["deep"] / 2 / ei if q["stiles"] else 0, pane=m * q["e"] * q["t"] / 2 / ei)

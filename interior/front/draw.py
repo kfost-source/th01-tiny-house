@@ -76,7 +76,7 @@ def section(ox, oy):
 
 def main():
     text(24, 34, "Garden front: two posts, two beams, sliding panes", 21, weight="bold")
-    text(24, 56, "Eighth version: closed up to the ceiling; slot open at 612 to 674, floor gap open to x 2,600. Heights in mm: lower beam 545, upper beam 1,917, ceiling 2,440. Nothing is carried by the garden rack.", 13, SOFT)
+    text(24, 56, "Tenth version: clear film without fluorine; slot open at 612 to 674, floor gap open to x 2,600. Heights in mm: lower beam 545, upper beam 1,917, ceiling 2,440. Nothing is carried by the garden rack.", 13, SOFT)
     elevation(24, 130); section(890, 130)
     (HERE / "front.svg").write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 810" font-family="Helvetica, Arial, sans-serif"><rect width="1160" height="810" fill="#fbfaf6"/>' + "\n".join(OUT) + "</svg>\n", encoding="utf-8")
 
