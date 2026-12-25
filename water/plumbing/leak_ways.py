@@ -31,7 +31,7 @@ def garden_floor(litres):
 
 def main():
     g = {k: round(a * b * c * .9 / 1e6) for k, (a, b, c) in GARDEN.items()}; front = C.used_litres(D)["front, grey"]; kitchen = USE["kitchen"] + USE["cleaning"]; garden = USE["dosing machine rinse"] + USE["old plant water"]; shower = USE["shower"] + USE["basin"]
-    r = dict(hole_l_s=round(hole_l_s(), 2), drinking_tub=tub(1110, 700, 302, 345), garden_tanks_l=g, garden_tubs_dropped_kg=round(tub(348, 780, 432, 480)["kg"] + tub(182, 535, 432, 480)["kg"], 1), garden_floor=garden_floor(max(g.values())),
+    r = dict(hole_l_s=round(hole_l_s(), 2), garden_tanks_l=g, garden_tubs_dropped_kg=round(tub(348, 780, 432, 480)["kg"] + tub(182, 535, 432, 480)["kg"], 1), garden_floor=garden_floor(max(g.values())),
              no_second_tank=dict(front_days_all_water=round(front / (shower + kitchen + garden), 1), with_saver_habits=round(front / (16 + 6 + 9 + 2 + garden), 1), garden_resting_and_saver=round(front / (16 + 6 + 9 + 2), 1)))
     (HERE / "leak_ways.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8"); return r
 

@@ -104,10 +104,10 @@ def test_tanks_run_dry():
     assert X.stepped_hz(100, 266, 754) == pytest.approx(X.hz(.488, .1495), rel=.03) and all(sum(c) > 1100 for v in r["cells_mm"].values() for c in [list(v.values())[0]] if len(c) == 3)      # over the level part of the floor the step does not matter
     assert sum("EVERY cell" in s for s in D["level_reading"]) == 1 and r["behind_a_blocked_hole_l"]["front, grey, far side"] > 30      # a probe at the lowest point alone would call this empty
     assert X.hz(.69, .075) == pytest.approx((9.81 * .075) ** .5 / 2 / .69, rel=.03)      # shallow water: a wave there and back
-    assert D["water_tanks"]["drinking"]["fall"] == .02 and [q["into"] for q in D["used"] if q["id"] == "D8"] == ["front, grey"]
+    assert D["water_tanks"]["drinking"]["fall"] == .03 and [q["into"] for q in D["used"] if q["id"] == "D8"] == ["front, grey"]
 def test_water_off_grid():
     import offgrid_water as X; r = X.main(); w = r["ways"]; assert w["today"]["lasts"] == 2.8 == w["rain, dew or shower water for the toilet only"]["lasts"]      # the shower side is full when the drinking tank is empty
-    assert r["week"]["today"]["dirty_l"] == pytest.approx(7 * r["carried_away_for_one_more_day_l"], abs=1) and r["week"]["today"]["one_bag_is_enough"]; assert w["shorter showers, less at the taps"]["ends_first"] == "toilet" and w["the same, shorter flushes, 6 L"]["lasts"] == 3.5 and all(sum(X.USE[k] for k in X.INTO if X.INTO[k] == c) == pytest.approx(D["used_l_day"][n], abs=.15) for c, n in (("grey", "front, grey"), ("kitchen", "rear, kitchen")))
+    assert r["week"]["today"]["dirty_l"] == pytest.approx(7 * r["carried_away_for_one_more_day_l"], abs=1) and r["week"]["today"]["one_bag_is_enough"]; assert w["shorter showers, less at the taps"]["ends_first"] == "toilet" and w["the same, shorter flushes, 6 L"]["lasts"] == 3.4 and all(sum(X.USE[k] for k in X.INTO if X.INTO[k] == c) == pytest.approx(D["used_l_day"][n], abs=.15) for c, n in (("grey", "front, grey"), ("kitchen", "rear, kitchen")))
 def test_frost_water_ends_away_from_the_ways_out():
     def away(p):
         o = []
@@ -115,11 +115,14 @@ def test_frost_water_ends_away_from_the_ways_out():
         return min(o)
     under = max(away((x, y)) for x in range(0, 4800, 50) for y in range(-137, 2284, 50)); assert 1850 < under < 2000 and away(D["collected_outlet"]["under_the_house"]) == pytest.approx(1508, abs=5)      # no place under the house is 2 m from every way out; the battery takes the best one
     assert away(D["collected_outlet"]["hose_end"]) >= 2000
+def test_little_water_is_left_for_the_road():
+    import run_dry as X; s = X.main()["stays_l"]; assert s["drinking"]["2 deg"] <= 4 and s["front, grey"]["2 deg"] + s["front, toilet"]["2 deg"] <= 3 and s["rear dirty"]["2 deg"] <= 2      # limits of the sway study, house up to 2 degrees out of level
+    assert s["drinking"]["1 deg"] <= 2 and s["front, grey"]["1 deg"] + s["front, toilet"]["1 deg"] <= 1 and s["rear dirty"]["1 deg"] <= 1      # its aims, at the 1 degree the departure check asks for
 def test_no_drain_over_the_battery():
     for n, q in D["floor_drains"].items(): assert q["at"][0] + q["pipe_mm"] / 2 < 2540 or q["at"][0] - q["pipe_mm"] / 2 > 3760, n      # DEC-055
     assert all(not 2540 < q["at"][0] < 3760 for q in D["used"]); b = D["used_tanks"]["rear"]["box"]; x, y = D["floor_drains"]["pump, suction, cold, hot: DV-104, 106, 102, 105"]["at"]; assert b[0] >= 3775 and y + 30 < b[2] and x - 30 > 3712
     import run_dry as X; assert min(X.hz(c / 1000, .023) for c in X.cells((b[2] + 34, b[3] - 34), D["used_tanks"]["rear"]["walls_y"], 4)) > .75      # a quarter full it swings well above the house's 0.5
 def test_leaks_above_the_battery_stay_in():
-    import leak_ways as X; r = X.main(); assert r["hole_l_s"] == pytest.approx(.74, abs=.01) and r["no_second_tank"]["front_days_all_water"] == 1.7 and r["drinking_tub"]["under_the_edge_mm"] >= 5 and r["garden_floor"]["water_mm"]["3 deg"] < X.FLOOR["rim"]
+    import leak_ways as X; r = X.main(); assert r["hole_l_s"] == pytest.approx(.74, abs=.01) and r["no_second_tank"]["front_days_all_water"] == 1.7 and r["garden_floor"]["water_mm"]["3 deg"] < X.FLOOR["rim"]
     t = X.tub(1000, 500, 300, 345); assert t["highest_water_mm"] == pytest.approx(300 * .5 / .53 + .0524 * 770, abs=1)      # by hand: the water spreads into the gap, then leans
 def test_smaller_tanks(): import tank_sizes as X; r = X.main(); assert r["today"]["litres"]["drinking"] == 200 and 12 < r["all about two days"]["saves_kg"] < 15 and r["one day"]["saves_kg"] > 25

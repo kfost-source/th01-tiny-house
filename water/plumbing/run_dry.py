@@ -22,9 +22,9 @@ def left(floor, walls, holes, drain, slope, turn):
 
 
 def tank(x, y, low, along, across, walls_y=(), hole_x=None, hole=.04, step=None):
-    """x, y inside sizes in m; low: place of the drain; the floor rises from it by `across` per m of x and `along` per m of y. step: (y from which the floor is higher, its height, its own fall)."""
+    """x, y inside sizes in m; low: place of the drain; the floor rises from it by `across` per m of x and `along` per m of y. step: (y from which the floor is higher, its height, its own fall along y; along x it falls like the rest)."""
     nx, ny = round(x / S), round(y / S); di, dj = min(nx - 1, int(low[0] / S)), min(ny - 1, int(low[1] / S)); f = {(i, j): across * abs(i - di) * S + along * abs(j - dj) * S for i in range(nx) for j in range(ny)}
-    if step: f = {p: (h if p[1] * S >= step[0] else step[1] + step[2] * (step[0] - p[1] * S)) for p, h in f.items()}
+    if step: f = {p: (h if p[1] * S >= step[0] else step[1] + step[2] * (step[0] - p[1] * S) + across * abs(p[0] - di) * S) for p, h in f.items()}
     rows = [round(w / S) for w in walls_y]; w = {(i, j) for i in range(nx) for j in rows}; hx = di if hole_x is None else int(hole_x / S); k = int(hole / S / 2); holes = {(i, j) for j in rows for i in range(hx - k, hx + k)}
     return f, w, holes, (di, dj)
 
@@ -38,7 +38,7 @@ def tanks(more=1.0, drinking=None):
     fall = drinking or D["water_tanks"]["drinking"]["fall"]; r = D["used_tanks"]["rear"]; b = r["box"]; X, Y = (b[1] - b[0] - 68) / 1000, (b[3] - b[2] - 68) / 1000; y0 = b[2] + 34; w = [(v - y0) / 1000 for v in r["walls_y"]]
     f = D["used_tanks"]["front"]; c = f["box"]; XF, YF = (c[1] - c[0] - 70) / 1000, (c[3] - c[2] - 70) / 1000; yf = c[2] + 35; a, e = ((v - yf) / 1000 for v in f["walls_y"]); d = D["water_tanks"]["drinking"]
     XD = (d["x"][1] - d["x"][0]) / 1000 - .012; low = (d["y_low"][0] - d["y_step"]) / 1000; YD = (d["y_low"][1] - d["y_step"]) / 1000 - .012
-    return {"rear dirty": tank(X, Y, (X / 2, sum(w) / len(w)), .01 * more, .02 * more, w), "front, grey": tank(XF, YF, (XF / 2, a - .05), .01 * more, .02 * more, (a, e)), "front, toilet": tank(XF, e - a, (XF / 2, .05), .01 * more, .02 * more), "drinking": tank(XD, YD, (.02, YD - .02), fall, fall, [w / 1000 - (d["y_low"][0] - d["y_step"]) / 1000 + low - .004 for w in d["walls_y"]], step=(low, .058, .02))}
+    return {"rear dirty": tank(X, Y, (X / 2, sum(w) / len(w)), r["falls"][1] * more, r["falls"][0] * more, w), "front, grey": tank(XF, YF, (XF / 2, a - .05), .02 * more, .04 * more, (a, e)), "front, toilet": tank(XF, e - a, (XF / 2, .05), .02 * more, .04 * more), "drinking": tank(XD, YD, (.02, YD - .02), fall, fall, [(w - d["y_step"] - 6) / 1000 for w in d["walls_y"]], step=(low - .006, .058, fall))}
 
 
 def cells(ends, walls, thick):
@@ -59,7 +59,7 @@ def stepped_hz(litres, y0, y1, step=262.0, high=60.0, x=1.098, whole=(66.0, 754.
 
 
 def main():
-    deg = (0, 1, 2, 3); r = {"stays_l": {n: {f"{g} deg": worst(t, g) for g in deg} for n, t in tanks().items()}, "stays_l_floors_twice_as_steep": {n: {f"{g} deg": worst(t, g) for g in deg} for n, t in tanks(2).items() if n != "drinking"}, "stays_l_drinking_floor_1_percent": {f"{g} deg": worst(tanks(1, .01)["drinking"], g) for g in deg}}
+    deg = (0, 1, 2, 3); r = {"stays_l": {n: {f"{g} deg": worst(t, g) for g in deg} for n, t in tanks().items()}, "stays_l_floors_as_before_2_and_1_percent": {n: {f"{g} deg": worst(t, g) for g in deg} for n, t in tanks(.5).items() if n != "drinking"}, "stays_l_drinking_floor_1_percent": {f"{g} deg": worst(tanks(1, .01)["drinking"], g) for g in deg}}
     deep = {"rear dirty": .092, "front, grey": .163}; b, f = D["used_tanks"]["rear"], D["used_tanks"]["front"]; er, ef = (b["box"][2] + 34, b["box"][3] - 34), (f["box"][2] + 35, f["box"][3] - 35); tw, (p, q) = f["wall_mm"], f["walls_y"]
     front = lambda one, two: cells((ef[0], p - tw / 2), one, tw) + cells((q + tw / 2, ef[1]), two, tw)
     wide = {"rear dirty": {"two walls, before": cells(er, [860, 1290], 4), "three walls": cells(er, [741, 960, 1290], 4), "four walls, taken": cells(er, b["walls_y"], 4)}, "front, grey": {"today": front([], []), "one more wall": front([690], []), "two more walls, taken": front([690], [1510])}}

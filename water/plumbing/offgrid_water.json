@@ -17,7 +17,7 @@
    "days": {
     "drinking": 2.8,
     "grey": 2.8,
-    "kitchen": 3.0,
+    "kitchen": 2.9,
     "toilet": 3.0
    },
    "ends_first": "drinking",
@@ -28,7 +28,7 @@
    "days": {
     "drinking": 2.6,
     "grey": 2.8,
-    "kitchen": 3.0,
+    "kitchen": 2.9,
     "toilet": 2.2
    },
    "ends_first": "toilet",
@@ -39,7 +39,7 @@
    "days": {
     "drinking": 3.1,
     "grey": 2.8,
-    "kitchen": 3.0,
+    "kitchen": 2.9,
     "toilet": 3.0
    },
    "ends_first": "grey",
@@ -50,7 +50,7 @@
    "days": {
     "drinking": 2.9,
     "grey": 2.8,
-    "kitchen": 3.3,
+    "kitchen": 3.1,
     "toilet": 3.0
    },
    "ends_first": "grey",
@@ -61,7 +61,7 @@
    "days": {
     "drinking": 3.1,
     "grey": 2.8,
-    "kitchen": 4.6,
+    "kitchen": 4.4,
     "toilet": 3.0
    },
    "ends_first": "grey",
@@ -72,7 +72,7 @@
    "days": {
     "drinking": 2.4,
     "grey": 2.8,
-    "kitchen": 3.0,
+    "kitchen": 2.9,
     "toilet": 3.0
    },
    "ends_first": "drinking",
@@ -83,7 +83,7 @@
    "days": {
     "drinking": 3.4,
     "grey": 4.0,
-    "kitchen": 3.5,
+    "kitchen": 3.4,
     "toilet": 3.0
    },
    "ends_first": "toilet",
@@ -94,18 +94,18 @@
    "days": {
     "drinking": 3.5,
     "grey": 4.0,
-    "kitchen": 3.5,
+    "kitchen": 3.4,
     "toilet": 3.7
    },
-   "ends_first": "drinking",
-   "lasts": 3.5
+   "ends_first": "kitchen",
+   "lasts": 3.4
   },
   "thrift and plant water every two weeks": {
    "litres_a_day": 57.0,
    "days": {
     "drinking": 3.5,
     "grey": 4.0,
-    "kitchen": 3.8,
+    "kitchen": 3.7,
     "toilet": 3.0
    },
    "ends_first": "toilet",
@@ -116,7 +116,7 @@
    "days": {
     "drinking": 4.1,
     "grey": 4.0,
-    "kitchen": 3.8,
+    "kitchen": 3.7,
     "toilet": 3.0
    },
    "ends_first": "toilet",
@@ -127,7 +127,7 @@
    "days": {
     "drinking": 3.9,
     "grey": 4.0,
-    "kitchen": 5.8,
+    "kitchen": 5.5,
     "toilet": 3.0
    },
    "ends_first": "toilet",
@@ -138,7 +138,7 @@
    "days": {
     "drinking": 4.6,
     "grey": 4.0,
-    "kitchen": 5.8,
+    "kitchen": 5.5,
     "toilet": 3.0
    },
    "ends_first": "toilet",
@@ -202,16 +202,16 @@
  "shower_water_to_toilet_days": {
   "grey": 3.7,
   "drinking": 3.1,
-  "kitchen": 3.0,
+  "kitchen": 2.9,
   "toilet": 3.0,
-  "lasts": 3.0
+  "lasts": 2.9
  },
  "week": {
   "today": {
    "fresh_l": 500,
    "fresh_to_bring_l": 300,
    "dirty_l": 449,
-   "dirty_while_parked_l": 263,
+   "dirty_while_parked_l": 266,
    "tote_loads": 4,
    "one_bag_is_enough": true
   },
@@ -219,7 +219,7 @@
    "fresh_l": 396,
    "fresh_to_bring_l": 196,
    "dirty_l": 344,
-   "dirty_while_parked_l": 158,
+   "dirty_while_parked_l": 161,
    "tote_loads": 3,
    "one_bag_is_enough": true
   }
