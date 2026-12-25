@@ -17,8 +17,8 @@ V = C.behind_mixer(C.load())                           # litres in the hot main 
 VISITS = {"KIT": 3, "BAS": 2}                          # times a day that a sink finds its pipe cold, ASSUMED
 
 
-def jacket(ua, mm=50, k=.024, fittings=FITTINGS):
-    """The same heater in a further shell of closed foam. Mean surface half way out."""
+def jacket(ua, mm=75, k=.038, fittings=FITTINGS):
+    """The same heater in a further shell of mineral wool: foam may not stand under the stairs (fire study, 2026-12-25). 0.038 W/mK ASSUMED. Mean surface half way out."""
     m = [x + mm / 1000 for x in BODY]; a = 2 * (m[0] * m[1] + m[0] * m[2] + m[1] * m[2]); return 1 / (1 / (ua - fittings) + mm / 1000 / k / a) + fittings, a
 
 
@@ -42,12 +42,12 @@ START_UP = .7                                          # share of the steady rec
 
 
 def main():
-    j, area = jacket(UA_STUDY); jl, _ = jacket(UA_LOW); r = dict(ua=dict(study=round(UA_STUDY, 2), low=round(UA_LOW, 2), study_with_jacket=round(j, 2), low_with_jacket=round(jl, 2), others={k: round(v, 2) for k, v in SMALL.items()}), jacket=dict(area_m2=round(area, 2), kg=round(area * .05 * 35 + .5, 1), outside_mm=[round(x * 1000 + 100) for x in BODY]))
+    j, area = jacket(UA_STUDY); jl, _ = jacket(UA_LOW); r = dict(ua=dict(study=round(UA_STUDY, 2), low=round(UA_LOW, 2), study_with_jacket=round(j, 2), low_with_jacket=round(jl, 2), others={k: round(v, 2) for k, v in SMALL.items()}), jacket=dict(area_m2=round(area, 2), kg=round(area * .075 * 50 + .5, 1), outside_mm=[round(x * 1000 + 150) for x in BODY]))
     less = dict(sink_l=6.0, visits={"KIT": 2, "BAS": 0})
     r["days"] = {c: {"today, study's tank loss": day(UA_STUDY, t), "today, low tank loss": day(UA_LOW, t), "jacket": day(j, t), "jacket, if the loss is low already": day(jl, t), "jacket, half the warm sink water": day(j, t, **less), "and showers of 10 L at 39 C": day(j, t, shower_l=20, shower_c=39, **less), "and heat back from the shower drain": day(j, t, shower_l=20, shower_c=39, recovery=.33 * START_UP, **less)} for c, t in COLD.items()}
     base = day(UA_STUDY)["total"]; d = lambda **k: round(base - day(UA_STUDY, **k)["total"], 2)
     r["each_alone_saves"] = {"jacket": [round(day(UA_LOW)["total"] - day(jl)["total"], 2), round(base - day(j)["total"], 2)], "drain heat, 33% unit": d(recovery=.33 * START_UP), "drain heat, 47.6% unit": d(recovery=.476 * START_UP), "half the warm sink water": d(**less), "showers of 10 L at 39 C": d(shower_l=20, shower_c=39)}
-    need = day(UA_STUDY); r["heat_pump_80_l_kwh"] = round((need["total"] - need["tank_loss"]) / 2.787, 2); bad = jacket(UA_STUDY, k=.036, fittings=.53)[0]; r["jacket_at_worst"] = dict(ua=round(bad, 2), **day(bad)); r["saver"] = {"with jacket": saver(j), "with jacket, 8 C": saver(j, 8.0), "jacket at worst": saver(bad)}
+    need = day(UA_STUDY); r["heat_pump_80_l_kwh"] = round((need["total"] - need["tank_loss"]) / 2.787, 2); bad = jacket(UA_STUDY, k=.045, fittings=.53)[0]; r["jacket_at_worst"] = dict(ua=round(bad, 2), **day(bad)); r["saver"] = {"with jacket": saver(j), "with jacket, 8 C": saver(j, 8.0), "jacket at worst": saver(bad)}
     r["closed_store_48_c_and_jacket"] = round(day(j, tank=48.0)["total"], 2)
     (HERE / "heat_use.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8"); print(json.dumps(r, indent=1)); return r
 

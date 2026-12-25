@@ -2,7 +2,7 @@
 
 ## Unreleased, Concept stage
 
-- Hot water power checked and compared (`water/hotwater/`, `reports/gate-2/hot-water-power.md`): 1.7 to 2.1 kWh a day today, 1.6 planned with a foam jacket, 0.9 not reached. Plumbing after its fifth review: used-water drains moved clear of the tank walls, coil 7.2 m, germ guard with two probes, sloped foam trays. No shared number changed.
+- Hot water power checked and compared (`water/hotwater/`, `reports/gate-2/hot-water-power.md`): 1.7 to 2.1 kWh a day today, 1.6 planned with a mineral wool jacket, 0.9 not reached. `reports/gate-2/water-tests.md`: which result of each water test changes the design. Plumbing after its fifth review: used-water drains moved clear of the tank walls, coil 7.2 m, germ guard with two probes, sloped foam trays. No shared number changed.
 - Complete plumbing on paper for the shorter gooseneck (`water/plumbing/`, `reports/gate-2/plumbing.md`): drawing, pipe list, parts, drain-down steps, seven ways against scalding compared, each drain into the tank under it, tank trays and straps, dirty tanks in frost, the shower that reuses its water prepared but left out (DEC-041 provisional). No shared number changed.
 - Handbook: stricter cold limits for sleeping (-15, -10, -5, 0 °C) and stricter wind steps for towing, both provisional and not reviewed.
 - Handbook, cards 1, 4 and 5, Winter: **nobody sleeps while the diesel heater runs** until a gas test on the finished house has passed, because its exhaust can reach the bed's air intake (climate study, reviewed there).

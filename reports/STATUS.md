@@ -4,11 +4,12 @@
 
 ## Hot water with less power (2026-12-25)
 
-- **Result, on paper:** today's design needs 1.7 to 2.1 kWh a day. A foam jacket round the heater (2.2 kg) brings it to about 1.6. The goal of 0.9 is not reached; saver mode, heated once a day, needs about 1.1 and gives warm water only from about 13:00 to 17:30. It is allowed on paper only under six conditions (report).
+- **Result, on paper:** today's design needs 1.7 to 2.1 kWh a day. A mineral wool jacket round the heater (4.7 kg; foam is ruled out under the stairs) brings it to about 1.6. The goal of 0.9 is not reached; saver mode, heated once a day, needs about 1.1 and gives warm water only from about 13:00 to 17:30. It is allowed on paper only under six conditions (report).
 - **Rejected:** heat from the shower drain (0.14 to 0.21 kWh for 6 to 10 kg), heat pump tank (48 kg, the smallest found).
 - **Not shown:** the heater's real loss; its maker names none. Jacket not in the design or the shared numbers yet.
+- **Real tests:** `reports/gate-2/water-tests.md` says for each water test which result changes the design, and where the owner's pages differ from it.
 - **Files:** `reports/gate-2/hot-water-power.md`, `water/hotwater/`, `tests/test_hot_water.py`. Two separate reviews, 8 findings and 11 together with the plumbing (a kitchen drain that missed its tank, a germ guard not specified, a flow limiter that alone could scald), acted on; the last corrections not reviewed again.
-- **Next:** electrical takes the figure; layout checks a box of 630 x 500 x 280 mm under the stairs; a 120 V heater of 9 to 11 kg that drains from below would be better still.
+- **Next:** electrical takes the figure; layout checks a box of 680 x 550 x 330 mm under the stairs; a 120 V heater of 9 to 11 kg that drains from below would be better still.
 
 ## Plumbing drawn for the shorter gooseneck (2026-12-25)
 
@@ -20,7 +21,7 @@
 - **Not shown:** the drinking water drains in about 8 minutes on guessed hand times. All water takes about 38, so SAF-22 is missed; new wording proposed, not applied. Dirty tanks reach 0 °C within 6 hours without heat, so they must survive freezing solid: untested, and no maker shows it. A freezer test of one tank cell is described, about $600 to $1,200 (ASSUMED), not ordered.
 - **Weight:** about 20 kg more than the water study, about 11 kg more once the shower that reuses its water (9.6 kg) is left out. An earlier 7 kg was wrong: the drinking tank's stand did not fit over the wheel cover and tank floors were not carried. It is prepared for, not fitted; the brief's wish is not met until then.
 - **Files:** `reports/gate-2/plumbing.md`, `water/plumbing/`, `tests/test_plumbing.py`, `decisions/DEC-041.md`.
-- **Checked:** four separate reviews, 49 findings; the serious ones were acted on, the newest changes (by-pass checks, reset, trays, stepped drinking tank) tested, not reviewed again.
+- **Checked:** five separate reviews, 60 findings, acted on; the last corrections tested, not reviewed again.
 - **Next:** bench trial of mixer, probes and valves; layout takes the pipe chases; climate study takes over the changed parts.
 ## What holds the roof panels (2026-12-25)
 

@@ -2,8 +2,8 @@
  "ua": {
   "study": 0.9,
   "low": 0.52,
-  "study_with_jacket": 0.44,
-  "low_with_jacket": 0.36,
+  "study_with_jacket": 0.47,
+  "low_with_jacket": 0.37,
   "others": {
    "Stiebel SHC 4, 15 L": 0.46,
    "Stiebel SH 15, 15 L": 0.37,
@@ -11,12 +11,12 @@
   }
  },
  "jacket": {
-  "area_m2": 1.0,
-  "kg": 2.2,
+  "area_m2": 1.13,
+  "kg": 4.7,
   "outside_mm": [
-   630,
-   500,
-   280
+   680,
+   550,
+   330
   ]
  },
  "days": {
@@ -39,36 +39,36 @@
     "shower": 0.61,
     "sinks": 0.28,
     "left_in_pipes": 0.23,
-    "tank_loss": 0.47,
-    "total": 1.59
+    "tank_loss": 0.5,
+    "total": 1.63
    },
    "jacket, if the loss is low already": {
     "shower": 0.61,
     "sinks": 0.28,
     "left_in_pipes": 0.23,
-    "tank_loss": 0.38,
-    "total": 1.5
+    "tank_loss": 0.39,
+    "total": 1.52
    },
    "jacket, half the warm sink water": {
     "shower": 0.61,
     "sinks": 0.14,
     "left_in_pipes": 0.12,
-    "tank_loss": 0.47,
-    "total": 1.34
+    "tank_loss": 0.5,
+    "total": 1.37
    },
    "and showers of 10 L at 39 C": {
     "shower": 0.49,
     "sinks": 0.14,
     "left_in_pipes": 0.12,
-    "tank_loss": 0.47,
-    "total": 1.21
+    "tank_loss": 0.5,
+    "total": 1.25
    },
    "and heat back from the shower drain": {
     "shower": 0.38,
     "sinks": 0.14,
     "left_in_pipes": 0.12,
-    "tank_loss": 0.47,
-    "total": 1.1
+    "tank_loss": 0.5,
+    "total": 1.14
    }
   },
   "just filled, 8 C": {
@@ -90,43 +90,43 @@
     "shower": 0.89,
     "sinks": 0.42,
     "left_in_pipes": 0.33,
-    "tank_loss": 0.47,
-    "total": 2.1
+    "tank_loss": 0.5,
+    "total": 2.14
    },
    "jacket, if the loss is low already": {
     "shower": 0.89,
     "sinks": 0.42,
     "left_in_pipes": 0.33,
-    "tank_loss": 0.38,
-    "total": 2.01
+    "tank_loss": 0.39,
+    "total": 2.03
    },
    "jacket, half the warm sink water": {
     "shower": 0.89,
     "sinks": 0.21,
     "left_in_pipes": 0.17,
-    "tank_loss": 0.47,
-    "total": 1.74
+    "tank_loss": 0.5,
+    "total": 1.77
    },
    "and showers of 10 L at 39 C": {
     "shower": 0.72,
     "sinks": 0.21,
     "left_in_pipes": 0.17,
-    "tank_loss": 0.47,
-    "total": 1.57
+    "tank_loss": 0.5,
+    "total": 1.6
    },
    "and heat back from the shower drain": {
     "shower": 0.55,
     "sinks": 0.21,
     "left_in_pipes": 0.17,
-    "tank_loss": 0.47,
-    "total": 1.4
+    "tank_loss": 0.5,
+    "total": 1.43
    }
   }
  },
  "each_alone_saves": {
   "jacket": [
-   0.17,
-   0.48
+   0.15,
+   0.44
   ],
   "drain heat, 33% unit": 0.14,
   "drain heat, 47.6% unit": 0.2,
@@ -139,7 +139,7 @@
   "shower": 0.61,
   "sinks": 0.28,
   "left_in_pipes": 0.23,
-  "tank_loss": 0.82,
+  "tank_loss": 0.81,
   "total": 1.94
  },
  "saver": {
@@ -147,7 +147,7 @@
    "daily_flush": 0.1,
    "tank_kwh": 0.86,
    "left_in_pipes": 0.12,
-   "total": 1.07,
+   "total": 1.08,
    "hot_valve_shut_h_a_day": 19.4,
    "showers_refused": 0,
    "showers_cool": 0
@@ -171,5 +171,5 @@
    "showers_cool": 0
   }
  },
- "closed_store_48_c_and_jacket": 1.41
+ "closed_store_48_c_and_jacket": 1.43
 }
